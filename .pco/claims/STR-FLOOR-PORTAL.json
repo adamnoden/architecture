@@ -9,12 +9,12 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T22:51:42.185Z",
-  "expiresAt": "2026-11-28T23:36:42.185Z",
+  "heartbeatAt": "2026-11-28T23:03:54.537Z",
+  "expiresAt": "2026-11-28T23:48:54.537Z",
   "checkpoint": {
-    "evidence": "PR #1633 remains at tested head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. Publication validation, owner-feedback proof, finite-contour runtime, native wet-beam edits, lower-masonry compute and wet-beam browser proof have passed. Located floor geometry and balanced floor-layer ledger are published.",
-    "next": "Finish exact-head repository/editor gates, run fresh canonical merge preflight, merge and reconcile issue #1103; release this directed floor-layout checkpoint.",
-    "blocker": "Repository/editor CI is still running. Product and connection design remain open, including 0.4 mm portal-to-cap envelope gap, cap eccentricity, ties/diaphragm and whole-house adoption."
+    "evidence": "PR #1633 remains at head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. Both complete ADE editor proofs, publication validation and owner-feedback proof have passed. The main validation run passed finite-contour, native wet-beam and lower-masonry gates and is now exercising current ground-load controls.",
+    "next": "Finish the remaining exact-head main validation run, perform fresh canonical merge preflight, merge, reconcile issue #1103, release and clean up.",
+    "blocker": "Main repository CI is still running without a reported failure. The candidate still requires product, connection, restraint, masonry/arch, diaphragm and whole-house engineering; the cap-to-portal gap is only 0.4 mm."
   },
   "branch": "work/solo-precast-layout-20261128",
   "predecessor": {
