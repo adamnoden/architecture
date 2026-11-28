@@ -9,12 +9,12 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T22:38:34.862Z",
-  "expiresAt": "2026-11-28T23:23:34.862Z",
+  "heartbeatAt": "2026-11-28T22:51:42.185Z",
+  "expiresAt": "2026-11-28T23:36:42.185Z",
   "checkpoint": {
-    "evidence": "Published PR #1633 at head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964, exact local/remote tree 27de306e10c71707e7e91fac31efbb827e6bf030. Located 45 units, closed floor-layer force and first moments, joined actual floor reactions into 15 steel screens; 19 selected tests, 4 discovery checks, typecheck, generated-output check and rendered drawing review passed.",
-    "next": "Observe exact-head repository/publication CI, resolve concrete failures if any, run fresh merge preflight, merge and reconcile issue #1103.",
-    "blocker": "Exact-head CI pending. Product, connection, diaphragm and whole-house acceptance remain explicit design work; the portal/cap envelope has only 0.4 mm gap."
+    "evidence": "PR #1633 remains at tested head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. Publication validation, owner-feedback proof, finite-contour runtime, native wet-beam edits, lower-masonry compute and wet-beam browser proof have passed. Located floor geometry and balanced floor-layer ledger are published.",
+    "next": "Finish exact-head repository/editor gates, run fresh canonical merge preflight, merge and reconcile issue #1103; release this directed floor-layout checkpoint.",
+    "blocker": "Repository/editor CI is still running. Product and connection design remain open, including 0.4 mm portal-to-cap envelope gap, cap eccentricity, ties/diaphragm and whole-house adoption."
   },
   "branch": "work/solo-precast-layout-20261128",
   "predecessor": {
