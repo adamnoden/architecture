@@ -2,6 +2,7 @@
 <title id="title">Ordinary steel and precast: critical members</title>
 <desc id="desc">Selected-source geometry, floor and half-landing members. Secondary fields are inherited RC span references, not a precast layout.</desc>
 <style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<rect x="0" y="0" width="210" height="297" class="fill-paper" data-entity="paper-background"/>
 <text x="16" y="12" class="text-label" text-anchor="start" data-entity="title">Steel + precast · critical-member comparison</text>
 <text x="16" y="19" class="text-note" text-anchor="start" data-entity="scope">Source-ground datum · north up · not a complete framing plan</text>
 <rect x="20.433" y="28.433" width="151.133" height="151.133" class="line-secondary fill-faint" data-entity="floor-envelope"/>
@@ -39,11 +40,11 @@
 <rect x="53.5" y="64.767" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-0"/>
 <rect x="53.5" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-1"/>
 <text x="56.7" y="47.2" class="text-marker" text-anchor="start" data-entity="rear-wet-label">B3</text>
-<line x1="80" y1="179.567" x2="80" y2="131.767" class="line-cut" data-entity="entrance-west" data-memberId="entrance-west" data-section="254x146x43 UB" data-spanMm="3585"/>
+<line x1="80" y1="179.567" x2="80" y2="131.767" class="line-cut" data-entity="entrance-west" data-memberId="entrance-west" data-section="254x254x73 UC" data-spanMm="3585"/>
 <rect x="78.8" y="178.367" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-0"/>
 <rect x="78.8" y="130.567" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-1"/>
 <text x="82" y="155.667" class="text-marker" text-anchor="start" data-entity="entrance-west-label">B4</text>
-<line x1="112" y1="179.567" x2="112" y2="131.767" class="line-cut" data-entity="entrance-east" data-memberId="entrance-east" data-section="254x146x43 UB" data-spanMm="3585"/>
+<line x1="112" y1="179.567" x2="112" y2="131.767" class="line-cut" data-entity="entrance-east" data-memberId="entrance-east" data-section="254x254x73 UC" data-spanMm="3585"/>
 <rect x="110.8" y="178.367" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-east-support-0"/>
 <rect x="110.8" y="130.567" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-east-support-1"/>
 <text x="114" y="155.667" class="text-marker" text-anchor="start" data-entity="entrance-east-label">B5</text>
@@ -71,28 +72,38 @@
 <rect x="19.233" y="100.133" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-sill-support-0"/>
 <rect x="19.233" y="72.133" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-sill-support-1"/>
 <text x="22.433" y="90.333" class="text-marker" text-anchor="start" data-entity="stair-west-sill-label">B11</text>
+<line x1="20.433" y1="140.7" x2="55.233" y2="140.7" class="line-cut" data-entity="study-north-cap" data-memberId="study-north-cap" data-section="254x254x73 UC" data-spanMm="2610"/>
+<rect x="19.233" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-0"/>
+<rect x="54.033" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-1"/>
+<text x="35.833" y="138.7" class="text-marker" text-anchor="start" data-entity="study-north-cap-label">B12</text>
 <line x1="171.488" y1="104" x2="171.488" y2="80" class="line-cut" data-entity="east-arch-lintel" data-memberId="east-arch-lintel" data-section="203x102x23 UB" data-spanMm="1800"/>
 <rect x="170.288" y="102.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-0"/>
 <rect x="170.288" y="78.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-1"/>
-<text x="173.488" y="92" class="text-marker" text-anchor="start" data-entity="east-arch-lintel-label">B12</text>
+<text x="173.488" y="92" class="text-marker" text-anchor="start" data-entity="east-arch-lintel-label">B13</text>
 <line x1="20.512" y1="132" x2="20.512" y2="113.333" class="line-cut" data-entity="stair-west-upper-lintel" data-memberId="stair-west-upper-lintel" data-section="203x102x23 UB" data-spanMm="1400"/>
 <rect x="19.312" y="130.8" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-0"/>
 <rect x="19.312" y="112.133" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-1"/>
-<text x="22.512" y="122.667" class="text-marker" text-anchor="start" data-entity="stair-west-upper-lintel-label">B13</text>
+<text x="22.512" y="122.667" class="text-marker" text-anchor="start" data-entity="stair-west-upper-lintel-label">B14</text>
+<line x1="140" y1="150" x2="140" y2="132.667" class="line-cut" data-entity="service-spine-bridge" data-memberId="service-spine-bridge" data-section="254x254x73 UC" data-spanMm="1300"/>
+<rect x="138.8" y="148.8" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-0"/>
+<rect x="138.8" y="131.467" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-1"/>
+<text x="142" y="141.333" class="text-marker" text-anchor="start" data-entity="service-spine-bridge-label">B15</text>
 <text x="16" y="196" class="text-note" text-anchor="start" data-entity="legend">Solid: beam screens. Squares: receiving locations, bearings unqualified.</text>
 <text x="16" y="204" class="text-note" text-anchor="start" data-entity="schedule-0">B1  portal-court · 3.245 m · 203x203x60 UC</text>
-<text x="16" y="209" class="text-note" text-anchor="start" data-entity="schedule-1">B2  portal-garden · 3.245 m · 203x203x60 UC</text>
-<text x="16" y="214" class="text-note" text-anchor="start" data-entity="schedule-2">B3  rear-wet · 2.815 m · 254x254x73 UC</text>
-<text x="16" y="219" class="text-note" text-anchor="start" data-entity="schedule-3">B4  entrance-west · 3.585 m · 254x146x43 UB</text>
-<text x="16" y="224" class="text-note" text-anchor="start" data-entity="schedule-4">B5  entrance-east · 3.585 m · 254x146x43 UB</text>
-<text x="16" y="229" class="text-note" text-anchor="start" data-entity="schedule-5">B6  bath-north · 2.362 m · 254x254x73 UC</text>
-<text x="16" y="234" class="text-note" text-anchor="start" data-entity="schedule-6">B7  stair-east-south · 4.607 m · 254x146x43 UB</text>
-<text x="16" y="239" class="text-note" text-anchor="start" data-entity="schedule-7">B8  stair-east-north · 1.595 m · 254x146x43 UB</text>
-<text x="16" y="244" class="text-note" text-anchor="start" data-entity="schedule-8">B9  stair-upper-header · 2.604 m · 254x254x73 UC</text>
-<text x="16" y="249" class="text-note" text-anchor="start" data-entity="schedule-9">B10  stair-midlanding · 2.610 m · 254x254x73 UC</text>
-<text x="16" y="254" class="text-note" text-anchor="start" data-entity="schedule-10">B11  stair-west-sill · 2.100 m · 152x89x16 UB</text>
-<text x="16" y="259" class="text-note" text-anchor="start" data-entity="schedule-11">B12  east-arch-lintel · 1.800 m · 203x102x23 UB</text>
-<text x="16" y="264" class="text-note" text-anchor="start" data-entity="schedule-12">B13  stair-west-upper-lintel · 1.400 m · 203x102x23 UB</text>
+<text x="16" y="208.2" class="text-note" text-anchor="start" data-entity="schedule-1">B2  portal-garden · 3.245 m · 203x203x60 UC</text>
+<text x="16" y="212.4" class="text-note" text-anchor="start" data-entity="schedule-2">B3  rear-wet · 2.815 m · 254x254x73 UC</text>
+<text x="16" y="216.6" class="text-note" text-anchor="start" data-entity="schedule-3">B4  entrance-west · 3.585 m · 254x254x73 UC</text>
+<text x="16" y="220.8" class="text-note" text-anchor="start" data-entity="schedule-4">B5  entrance-east · 3.585 m · 254x254x73 UC</text>
+<text x="16" y="225" class="text-note" text-anchor="start" data-entity="schedule-5">B6  bath-north · 2.362 m · 254x254x73 UC</text>
+<text x="16" y="229.2" class="text-note" text-anchor="start" data-entity="schedule-6">B7  stair-east-south · 4.607 m · 254x146x43 UB</text>
+<text x="16" y="233.4" class="text-note" text-anchor="start" data-entity="schedule-7">B8  stair-east-north · 1.595 m · 254x146x43 UB</text>
+<text x="16" y="237.6" class="text-note" text-anchor="start" data-entity="schedule-8">B9  stair-upper-header · 2.604 m · 254x254x73 UC</text>
+<text x="16" y="241.8" class="text-note" text-anchor="start" data-entity="schedule-9">B10  stair-midlanding · 2.610 m · 254x254x73 UC</text>
+<text x="16" y="246" class="text-note" text-anchor="start" data-entity="schedule-10">B11  stair-west-sill · 2.100 m · 152x89x16 UB</text>
+<text x="16" y="250.2" class="text-note" text-anchor="start" data-entity="schedule-11">B12  study-north-cap · 2.610 m · 254x254x73 UC</text>
+<text x="16" y="254.4" class="text-note" text-anchor="start" data-entity="schedule-12">B13  east-arch-lintel · 1.800 m · 203x102x23 UB</text>
+<text x="16" y="258.6" class="text-note" text-anchor="start" data-entity="schedule-13">B14  stair-west-upper-lintel · 1.400 m · 203x102x23 UB</text>
+<text x="16" y="262.8" class="text-note" text-anchor="start" data-entity="schedule-14">B15  service-spine-bridge · 1.300 m · 254x254x73 UC</text>
 <text x="16" y="276" class="text-note" text-anchor="start" data-entity="half-level">B10–11: half-landing level. Stair post continues down to ground support.</text>
-<text x="16" y="289" class="text-note" text-anchor="start" data-entity="coverage">Panel joints, cuts, wall-head closures and remaining supports are unresolved.</text>
+<text x="16" y="289" class="text-note" text-anchor="start" data-entity="coverage">See the located unit plan. Connections, ties and receiving resistance remain open.</text>
 </svg>
