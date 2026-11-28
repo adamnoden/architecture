@@ -9,8 +9,8 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T23:15:31.527Z",
-  "expiresAt": "2026-11-29T00:00:31.527Z",
+  "heartbeatAt": "2026-11-28T23:29:16.340Z",
+  "expiresAt": "2026-11-29T00:14:16.340Z",
   "checkpoint": {
     "evidence": "PR #1633 remains unchanged at head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. Ground-load/browser controls, finite-contour, wet-beam, lower-masonry, full ADE editor, publication and owner-feedback gates passed. The main workflow is now running the final full repository-health suite; the preceding successful run spent approximately 48 minutes in this gate.",
     "next": "Observe completion of the full repository-health and final control checks; run fresh canonical merge preflight, merge, record the verified result, release and clean up.",
