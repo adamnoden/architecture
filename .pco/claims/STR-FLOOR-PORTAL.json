@@ -9,12 +9,12 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T23:43:30.220Z",
-  "expiresAt": "2026-11-29T00:28:30.220Z",
+  "heartbeatAt": "2026-11-28T23:47:44.781Z",
+  "expiresAt": "2026-11-29T00:32:44.781Z",
   "checkpoint": {
-    "evidence": "PR #1633 remains unchanged at head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. Ground-load/browser controls, finite-contour, wet-beam, lower-masonry, full ADE editor, publication and owner-feedback gates passed. The main workflow is now running the final full repository-health suite; the preceding successful run spent approximately 48 minutes in this gate.",
-    "next": "Observe completion of the full repository-health and final control checks; run fresh canonical merge preflight, merge, record the verified result, release and clean up.",
-    "blocker": "Full repository health is still running; no failure has been reported. Product, cap/portal connection, restraint, masonry/arch receivers, diaphragm and whole-house adoption remain open design work."
+    "evidence": "PR #1633 merged into main at 2dc165b3f122c229f9bf8f1889fbd8105915bbd7 from exact tested head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. All three exact-head workflows passed, including full repository health, publication, ADE editor and owner-feedback proof. The main unit suite had 848 passes, zero failures and five skips. Fresh canonical preflight passed at 23:46:56 UTC. Main ancestry and exact tree 27de306e10c71707e7e91fac31efbb827e6bf030 were verified, and the remote task branch was automatically deleted. The result locates 45 spanning precast pieces, closes floor-layer force and first moments, and feeds actual floor reactions into 15 ordinary steel screens.",
+    "next": "Resolve the cap-to-portal connection and insulation, one-sided erection restraint, actual cap-to-wall contacts and complete steel self-weight. Join combined masonry and arch receivers, product prestress/lifting/rips and service penetrations, diaphragm/ties, signed roof-to-ground response, and the occupied house consequences before adoption. Preserve held PR #1630. STR-FLOOR-PORTAL remains planned.",
+    "blocker": "No blocker for integration of this bounded floor-layout checkpoint. The 0.4 mm cap/portal envelope gap is not a connection design. The 700 mm floor zone and 2095.4 mm entrance opening remain an unadopted higher-house comparison; complete structural and product acceptance is still open."
   },
   "branch": "work/solo-precast-layout-20261128",
   "predecessor": {
