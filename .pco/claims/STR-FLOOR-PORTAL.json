@@ -9,12 +9,12 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T23:03:54.537Z",
-  "expiresAt": "2026-11-28T23:48:54.537Z",
+  "heartbeatAt": "2026-11-28T23:15:31.527Z",
+  "expiresAt": "2026-11-29T00:00:31.527Z",
   "checkpoint": {
-    "evidence": "PR #1633 remains at head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. Both complete ADE editor proofs, publication validation and owner-feedback proof have passed. The main validation run passed finite-contour, native wet-beam and lower-masonry gates and is now exercising current ground-load controls.",
-    "next": "Finish the remaining exact-head main validation run, perform fresh canonical merge preflight, merge, reconcile issue #1103, release and clean up.",
-    "blocker": "Main repository CI is still running without a reported failure. The candidate still requires product, connection, restraint, masonry/arch, diaphragm and whole-house engineering; the cap-to-portal gap is only 0.4 mm."
+    "evidence": "PR #1633 remains unchanged at head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964. Ground-load/browser controls, finite-contour, wet-beam, lower-masonry, full ADE editor, publication and owner-feedback gates passed. The main workflow is now running the final full repository-health suite; the preceding successful run spent approximately 48 minutes in this gate.",
+    "next": "Observe completion of the full repository-health and final control checks; run fresh canonical merge preflight, merge, record the verified result, release and clean up.",
+    "blocker": "Full repository health is still running; no failure has been reported. Product, cap/portal connection, restraint, masonry/arch receivers, diaphragm and whole-house adoption remain open design work."
   },
   "branch": "work/solo-precast-layout-20261128",
   "predecessor": {
