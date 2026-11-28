@@ -1,7 +1,7 @@
 import type { DrawingSceneV2, DrawingPrimitiveV2 } from '../../publication-drawing-v2/model.js'
 import type { calculateSteelPrecast } from './steel-precast-kernel.js'
 
-/** Inspection drawings: the result owns every dimension; these are not an erection or panel schedule. */
+/** Inspection drawings: the result owns every dimension; manufacturing and erection remain unqualified. */
 export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSteelPrecast>) {
   const g = result.geometry, s = result.settings
   const p = (x: number, y: number) => ({ x: 16 + x / 75, y: 184 - y / 75 })
@@ -29,10 +29,10 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
             + (['stair-east-north', 'stair-west-sill'].includes(b.id) ? 3 : 0), 'B' + (i + 1), 'marker')]
       }),
       text('legend', 16, 196, 'Solid: beam screens. Squares: receiving locations, bearings unqualified.', 'note'),
-      ...result.beams.map((b, i) => text('schedule-' + i, 16, 204 + i * 5,
+      ...result.beams.map((b, i) => text('schedule-' + i, 16, 204 + i * 4.2,
         `B${i + 1}  ${b.id} · ${(b.spanMm / 1000).toFixed(3)} m · ${b.section.id}`)),
       text('half-level', 16, 276, 'B10–11: half-landing level. Stair post continues down to ground support.'),
-      text('coverage', 16, 289, 'Panel joints, cuts, wall-head closures and remaining supports are unresolved.'),
+      text('coverage', 16, 289, 'See the located unit plan. Connections, ties and receiving resistance remain open.'),
     ] }
   const z = (v: number) => 159 - (v - 2700) / 10
   const box = (id: string, x: number, width: number, bottom: number, top: number, fill: 'context' | 'faint' | 'none' = 'context'): DrawingPrimitiveV2 => ({
@@ -53,8 +53,11 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       text('ceiling-label', 17, z(s.groundCeilingMm) + 5, `Ceiling ${s.groundCeilingMm} · spare ${v.ordinaryMarginMm.toFixed(1)} mm`),
       box('portal-finish', 157, 118, v.plankEndTopMm, s.firstFflMm, 'faint'),
       box('portal-beam', 205, s.sections.portal.widthMm / 10, v.portalSteelBottomMm, v.portalSteelTopMm),
-      box('portal-plank-left', 157, 48, v.plankEndBottomMm, v.plankEndTopMm),
-      box('portal-plank-right', 205 + s.sections.portal.widthMm / 10, 70 - s.sections.portal.widthMm / 10, v.plankEndBottomMm, v.plankEndTopMm),
+      box('portal-plank-left', 157, 48 - s.layout.steelSideClearanceMm / 10, v.plankEndBottomMm, v.plankEndTopMm),
+      box('portal-plank-right', 205 + (s.sections.portal.widthMm + s.layout.steelSideClearanceMm) / 10,
+        70 - (s.sections.portal.widthMm + s.layout.steelSideClearanceMm) / 10, v.plankEndBottomMm, v.plankEndTopMm),
+      box('portal-side-grout-left', 205 - s.layout.steelSideClearanceMm / 10, s.layout.steelSideClearanceMm / 10, v.plankEndBottomMm, v.plankEndTopMm, 'faint'),
+      box('portal-side-grout-right', 205 + s.sections.portal.widthMm / 10, s.layout.steelSideClearanceMm / 10, v.plankEndBottomMm, v.plankEndTopMm, 'faint'),
       box('insulation-plank-left', 157, 48, v.plankEndBottomMm - g.loggiaSoffitLayersMm, v.plankEndBottomMm, 'faint'),
       box('insulation-plank-right', 205 + s.sections.portal.widthMm / 10, 70 - s.sections.portal.widthMm / 10,
         v.plankEndBottomMm - g.loggiaSoffitLayersMm, v.plankEndBottomMm, 'faint'),
@@ -72,5 +75,62 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       text('stair', 16, 185, `Stair: ${g.stair.risers} rises of ${result.stair.riseMm.toFixed(1)} mm; going ${g.stair.goingMm}; pitch ${result.stair.pitchDegrees.toFixed(1)}°.`),
       text('limitations', 16, 194, 'This is a selected-source comparison, not an adopted whole-house section, fire detail or precast shop drawing.'),
     ] }
-  return { plan, section }
+  const floor = result.precastFloor
+  const up = (x: number, y: number) => ({ x: 14 + x / 50, y: 265 - y / 50 })
+  const ur = (id: string, r: readonly number[], fill: 'paper' | 'faint' | 'context', outline = false): DrawingPrimitiveV2[] => {
+    const a = up(r[0], r[3]), width = (r[2] - r[0]) / 50, height = (r[3] - r[1]) / 50
+    return [{ kind: 'rect', id, ...a, width, height, fill },
+      ...(outline ? [{ kind: 'rect' as const, id: id + '-edge', ...a, width, height, stroke: 'secondary' as const }] : [])]
+  }
+  const unitNumber = (id: string) => 'U' + String(floor.units.findIndex(u => u.id === id) + 1).padStart(2, '0')
+  const units: DrawingSceneV2 = { widthMm: 420, heightMm: 297, viewId: 'STR-PRECAST-UNIT-PLAN',
+    title: 'Located precast units and floor-layer support routes', scaleDenominator: 50, sourceId: result.caseId,
+    description: `${floor.units.length} candidate spanning units, located joints and closures, actual source openings and receiving lines. Numbers identify computed units, not approved manufacturing marks.`,
+    primitives: [text('unit-title', 14, 12, 'Precast floor · located unit layout', 'label'),
+      text('unit-subtitle', 14, 19, 'North up · 1:50 on A3 · candidate dimensions in mm · no site cutting authorised'),
+      ...floor.coverage.cells.filter(c => !['hollowcore', 'solid-precast'].includes(c.kind)).flatMap((c, i) =>
+        ur('allocation-' + i, c.rect, ['continuing-wall-core', 'portal-steel-at-floor-depth'].includes(c.kind) ? 'context' : 'faint')),
+      ...floor.topology.supports.filter(v => v.material === 'steel').flatMap(v => ur('support-' + v.id,
+        v.axis === 'x' ? [v.atMm - v.widthMm / 2, v.extentMm[0], v.atMm + v.widthMm / 2, v.extentMm[1]]
+          : [v.extentMm[0], v.atMm - v.widthMm / 2, v.extentMm[1], v.atMm + v.widthMm / 2], 'context', true)),
+      ...floor.units.flatMap((u): DrawingPrimitiveV2[] => {
+        const centre = up((u.rect[0] + u.rect[2]) / 2, (u.rect[1] + u.rect[3]) / 2)
+        const a = u.direction === 'EW' ? { x: centre.x - 4, y: centre.y + 1.7 } : { x: centre.x, y: centre.y + 2 }
+        const b = u.direction === 'EW' ? { x: centre.x + 4, y: centre.y + 1.7 } : { x: centre.x, y: centre.y + 9 }
+        return [...ur(u.id, u.rect, u.type === 'hollowcore' ? 'paper' : 'context', true),
+          { kind: 'text', id: u.id + '-mark', x: centre.x, y: centre.y + (u.direction === 'EW' && u.widthMm < 350 ? 0.7 : -0.8), value: unitNumber(u.id), role: 'note', anchor: 'middle' },
+          { kind: 'line', id: u.id + '-span', a, b, role: 'secondary' },
+          { kind: 'line', id: u.id + '-arrow-1', a: b, b: { x: b.x - 1.4, y: b.y - 1.4 }, role: 'secondary' },
+          { kind: 'line', id: u.id + '-arrow-2', a: b, b: { x: b.x + (u.direction === 'EW' ? -1.4 : 1.4), y: b.y + (u.direction === 'EW' ? 1.4 : -1.4) }, role: 'secondary' }]
+      }),
+      text('unit-court', up(4900, 6200).x, up(4900, 6200).y, 'OPEN COURT', 'label'),
+      text('unit-stair', up(700, 6500).x, up(700, 6500).y, 'STAIR VOID', 'label'),
+      text('unit-entry', up(5100, 1650).x, up(5100, 1650).y, `ENTRY ${result.entrance.revisedWidthMm.toFixed(0)}`),
+      text('unit-schedule-title', 274, 30, `${floor.units.length} spanning units / ${floor.topology.bays.length} bays`, 'label'),
+      text('unit-schedule-marks', 274, 37, 'Marks'), text('unit-schedule-bay', 298, 37, 'Bay / body widths'),
+      { kind: 'text', id: 'unit-schedule-length', x: 408, y: 37, value: 'Length', role: 'note', anchor: 'end' },
+      ...floor.topology.bays.flatMap((bay, i) => {
+        const row = floor.units.filter(u => u.bayId === bay.id), y = 44 + i * 8
+        return [text('bay-mark-' + i, 274, y, unitNumber(row[0].id) + (row.length > 1 ? '–' + unitNumber(row.at(-1)!.id).slice(1) : '')),
+          text('bay-name-' + i, 298, y, bay.id),
+          { kind: 'text' as const, id: 'bay-length-' + i, x: 408, y, value: row[0].lengthMm.toFixed(1), role: 'note' as const, anchor: 'end' as const },
+          text('bay-width-' + i, 298, y + 3.5, row.map(u => u.widthMm.toFixed(1)).join(' / ') + ' wide')]
+      }),
+      text('unit-key-1', 274, 194, 'White: hollowcore. Grey units: solid precast.'),
+      text('unit-key-2', 274, 201, 'Arrows: span. Grey rails: steel support envelopes.'),
+      text('unit-key-3', 274, 208, 'Pale gaps: grout / closures / no-deck wall lining.'),
+      text('unit-seat-1', 274, 221, `Opposed UC flange: ${s.sections.floor.widthMm.toFixed(1)} mm.`),
+      text('unit-seat-2', 274, 228, `Two ${(s.sections.floor.widthMm / 2 - s.opposedJointMm / 2).toFixed(1)} mm seats + ${s.opposedJointMm} mm joint.`),
+      text('unit-seat-3', 274, 235, `After ${s.bearingToleranceEachMm} mm position loss: ${(s.sections.floor.widthMm / 2 - s.opposedJointMm / 2 - s.bearingToleranceEachMm).toFixed(1)} mm each.`),
+      text('unit-seat-4', 274, 242, `Masonry nominal end bearing: ${s.layout.nominalMasonryBearingMm} mm.`),
+      text('unit-mass-1', 274, 255, `Floor-layer G / Q: ${floor.gravity.floorLayerPermanentKn.toFixed(2)} / ${floor.gravity.floorLayerVariableKn.toFixed(2)} kN.`),
+      text('unit-mass-2', 274, 262, 'Includes joint/head-closure quantity envelopes.'),
+      text('unit-note', 14, 278, floor.coverage.geometricAllocationComplete
+        ? 'The reference floor domain is fully allocated; wall cores, court weather layers and the stair arrival are separately identified.'
+        : 'Layout checks fail for this case. Inspect the unit, bearing and coverage diagnostics before using these quantities.'),
+      text('unit-open', 14, 285, 'Product reinforcement, lifting, holes, ties, erection restraint, connections and masonry/arch receivers remain to be designed.'),
+    ] }
+  for (const scene of [plan, section, units]) scene.primitives.unshift({ kind: 'rect', id: 'paper-background', x: 0, y: 0,
+    width: scene.widthMm, height: scene.heightMm, fill: 'paper' })
+  return { plan, section, units }
 }

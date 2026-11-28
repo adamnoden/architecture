@@ -1,5 +1,5 @@
 {
-  "schema": "str-steel-precast-settings/1",
+  "schema": "str-steel-precast-settings/2",
   "caseId": "ordinary-steel-precast-700",
   "firstFflMm": 3800,
   "groundCeilingMm": 3100,
@@ -28,8 +28,6 @@
   "plasterEachMm": 27,
   "roofPermanentChallengeKnM2": 3,
   "roofVariableChallengeKnM2": 1.5,
-  "entranceFloorTributaryChallengeMm": 2000,
-  "bathFloorTributaryChallengeMm": 2000,
   "stairBeamOffsetFromVoidMm": 125,
   "padstoneLengthMm": 300,
   "padstoneWidthMm": 140,
@@ -85,5 +83,16 @@
     "postAreaCm2": 35.8,
     "postIxxCm4": 1223
   },
-  "bathReceiver": "pier-lintel"
+  "bathReceiver": "pier-lintel",
+  "layout": {
+    "schema": "str-precast-layout-settings/1",
+    "moduleWidthMm": 1200,
+    "jointMm": 10,
+    "minimumHollowcoreWidthMm": 600,
+    "minimumHollowcoreLengthMm": 1000,
+    "nominalMasonryBearingMm": 100,
+    "solidConcreteWeightKnM3": 25,
+    "useWideEntranceBeams": true,
+    "steelSideClearanceMm": 25
+  }
 }

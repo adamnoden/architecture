@@ -11,7 +11,8 @@ export const steelPrecastDefaultsPath = 'project/str/studies/steel-precast-input
 const root = new URL('../../../', import.meta.url)
 const inputPaths = [steelPrecastDefaultsPath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
-  'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts'] as const
+  'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
+  'compiler/reference-house/current-design/precast-floor-kernel.ts'] as const
 const read = (path: string) => readFileSync(new URL(path, root))
 type Wall = { id: string; a: [number, number]; b: [number, number]; structuralCore: [number, number]; holes: number[][] }
 type FloorSource = { floor_fields: Array<{ id: string; direction: string; rectangle: number[]; axis_span: number }>;
@@ -96,7 +97,11 @@ function geometryFrom(bound: ReturnType<typeof bind>): SteelPrecastGeometry {
   const headerY = m.stairGuard.treadGeometry.bearingAxesY[0]
   const stairUpperWindow = m.archOpeningRegister.GROUND.find(o => o.wall === 'outer-west' && o.centre - o.width / 2 < headerY && o.centre + o.width / 2 > headerY)
   if (!stairUpperWindow) throw new Error('Expected actual west stair-header window in the source arch register')
-  return { referenceGroundFflMm: m.sections.groundFFL, referenceFirstFflMm: m.sections.firstFFL, referenceAtticDatumMm: m.sections.atticDatum,
+  const openingRanges = (id: string) => m.openings.GROUND.filter(o => o.wall === id).map(o => [o.centre - o.width / 2, o.centre + o.width / 2])
+  return { floorSupportWalls: m.groundWalls.map(w => ({ id: w.id, a: w.a, b: w.b, core: w.structuralCore, holes: w.holes ?? [] })),
+    floorLiningDepthMm: m.finishRewind.dry.total,
+    floorOuterOpenings: { south: openingRanges('outer-south'), north: openingRanges('outer-north'), courtWest: openingRanges('court-west'), courtEast: openingRanges('court-east'), courtSouth: openingRanges('court-south') },
+    referenceGroundFflMm: m.sections.groundFFL, referenceFirstFflMm: m.sections.firstFFL, referenceAtticDatumMm: m.sections.atticDatum,
     referenceEavesMm: m.roofDevelopment.eavesDatum, referenceRidgeMm: m.roofSelectionComparison.retained.ridge,
     stair: { risers: layoutRevision.stair.risers, goingMm: layoutRevision.stair.going, footprintXYWHMm: m.stair,
       finishedFlightWidthBeforeRailMm: m.stairFinishRewind.provisionalEqualFlightWidth,

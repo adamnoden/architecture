@@ -7,6 +7,7 @@ import { compileEngineeringDocument, readSteelPrecastDocument } from './current-
 import { analyseSimpleBeam } from './current-design/steel-precast-kernel.js'
 import { resolveCurrentDesign } from './current-design/resolve.js'
 import { runSteelPrecastCase } from './current-design/structural-steel-precast.js'
+import { admitPrecastLayoutSettings, calculatePrecastFloor, partitionPrecastWidth } from './current-design/precast-floor-kernel.js'
 
 const close = (a: number, b: number) => assert.ok(Math.abs(a - b) < 1e-8 * Math.max(1, Math.abs(b)), `${a} != ${b}`)
 const design = readGeorgianDesignSnapshot()
@@ -39,7 +40,7 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   assert.deepEqual(r.geometry.stair.footprintXYWHMm, [417.5, 4432.5, 2400, 4335])
   close(r.section.requiredOrdinaryFloorZoneMm, 664.6); close(r.section.ordinaryMarginMm, 35.4)
   close(r.section.archClearanceMm, 120.4); close(r.stair.riseMm, 190)
-  close(r.entrance.widthLossMm, 27.3); close(r.stair.finishedTrimmerClearanceMm, 26.35)
+  close(r.entrance.widthLossMm, 134.6); close(r.stair.finishedTrimmerClearanceMm, 26.35)
   close(r.floorCoverage.areaResidualM2, 0)
   assert.equal(r.floorCoverage.precastPanelizationComplete, false)
   assert.equal(r.evidence.structuralAcceptance, false)
@@ -83,6 +84,89 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   close(r.stairSouthBearing.loadEccentricityMm, -25)
   assert.deepEqual(r.stairSouthBearing.padXMm, [2817.5, 3117.5])
   assert.ok(r.stairSouthBearing.footprintScreen && r.stairSouthBearing.linearFullCompressionScreen)
+})
+
+test('located floor units close the actual domain, preserve finite seats and independently balance force and both first moments', async () => {
+  const c = prepareCurrentDesignCompile(design), q = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(q.comparison), f = r.precastFloor
+  assert.equal(f.units.length, 45); assert.equal(f.quantities.hollowcoreUnits, 43); assert.equal(f.quantities.solidSpanningUnits, 2)
+  assert.equal(f.quantities.headBlockPieces, 1); assert.deepEqual(f.diagnostics, [])
+  assert.ok(f.coverage.geometricAllocationComplete); close(f.coverage.referenceDomainAreaM2, 100.6602)
+  close(f.coverage.sourceAreaResidualM2, 0)
+  assert.ok(f.units.every(u => u.bearings.every(b => b.finiteExtent && b.geometryScreen)))
+  assert.ok(f.units.every(u => !u.productResistanceAndLiftingAccepted))
+  close(f.coverage.areasM2['precast-stair-arrival-counted-in-stair'], 1.094 * .100)
+  assert.ok(!f.closures.some(v => v.kind === 'precast-stair-arrival-counted-in-stair'))
+  const all = [...f.units, ...f.closures]
+  close(f.gravity.floorLayerPermanentKn, all.reduce((n, u) => n + u.permanentKn, 0))
+  close(f.gravity.floorLayerVariableKn, all.reduce((n, u) => n + u.variableKn, 0))
+  close(f.quantities.siteClosureVolumeEnvelopeM3, f.closures.filter(v => v.kind !== 'precast-head-block-on-bath-beam').reduce((n, u) => n + u.areaM2 * .2, 0))
+  for (const key of ['permanentKn', 'variableKn'] as const) {
+    close(all.reduce((n, u) => n + u[key], 0), f.receiverLoads.reduce((n, p) => n + p[key], 0))
+    for (const axis of [0, 1] as const) {
+      const applied = all.reduce((n, u) => n + u[key] * (u.rect[axis] + u.rect[axis + 2]) / 2000, 0)
+      const reacted = f.receiverLoads.reduce((n, p) => n + p.loads.reduce((v, l) => v + l[key] *
+        ((axis === 0 ? p.axis === 'x' : p.axis === 'y') ? l.bearingCentreMm : (l.crossMm[0] + l.crossMm[1]) / 2) / 1000, 0), 0)
+      close(applied, reacted)
+    }
+  }
+  assert.ok(f.receiverLoads.some(p => p.loads.some(l => Math.abs(l.permanentEccentricMomentKnm) > .01)))
+  assert.equal(f.gravity.receiverEccentricityResistanceAccepted, false)
+  assert.equal(f.evidence.wholeStructureGravityJoined, false)
+  const shiftedHole = calculatePrecastFloor({ ...r.geometry, entranceVoidXYWHMm: [4885, 417.5, 2600, 2317.5] }, r.settings)
+  assert.ok(shiftedHole.diagnostics.some(d => d.code === 'PRECAST_UNIT_OVER_VOID'))
+  assert.ok(shiftedHole.diagnostics.some(d => d.code === 'PRECAST_REFERENCE_AREA_MISMATCH'))
+})
+
+test('unit reactions replace floor tributary guesses and the study cap joins the actual stair transfer network', async () => {
+  const c = prepareCurrentDesignCompile(design), q = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(q.comparison)
+  const receiver = (id: string) => r.precastFloor.receiverLoads.find(p => p.id === id)!
+  const beam = (id: string) => r.beams.find(b => b.id === id)!
+  assert.equal(r.beams.length, 15)
+  for (const id of ['entrance-west', 'entrance-east', 'rear-wet', 'bath-north', 'study-north-cap']) {
+    close(beam(id).floorPermanentKn, receiver(id).permanentKn)
+    close(beam(id).floorVariableKn, receiver(id).variableKn)
+  }
+  close(beam('stair-upper-header').floorPermanentKn, receiver('stair-header').permanentKn)
+  close(beam('stair-east-south').floorPermanentKn + beam('stair-east-north').floorPermanentKn, receiver('stair-edge').permanentKn)
+  close(beam('stair-east-south').points[1].permanentKn, beam('study-north-cap').permanent.reactionsKn[1])
+  close(beam('stair-east-south').points[1].atMm, 597.5)
+  close(beam('bath-north').floorPermanentKn, r.precastFloor.quantities.headBlockVolumeM3 * 25 + r.precastFloor.coverage.areasM2['precast-head-block-on-bath-beam'] * 2.1)
+  assert.equal(beam('stair-west-upper-lintel').floorPermanentKn, 0, 'NS arrival units deliver their reaction through the header, not a second west-wall floor strip')
+  assert.ok(r.beams.every(b => b.floorTributaryMm === 0 && !b.loads.some(v => v.source === 'explicit floor tributary challenge')))
+  const bridge = beam('service-spine-bridge'), a = bridge.a[1], b = bridge.b[1]
+  const expected = receiver('service-spine-cap').loads.reduce((n, l) => n + l.permanentKn *
+    Math.max(0, Math.min(b, l.crossMm[1]) - Math.max(a, l.crossMm[0])) / (l.crossMm[1] - l.crossMm[0]), 0)
+  close(bridge.floorPermanentKn, expected); close(bridge.spanMm, 1300)
+  close(r.stair.network.permanentBalanceResidualKn, 0); close(r.stair.network.variableBalanceResidualKn, 0)
+})
+
+test('module, joint and material changes recalculate units and loads; inadequate opposed steel seats fail', async () => {
+  const c = prepareCurrentDesignCompile(design), { comparison } = await c.readSteelPrecastCase()
+  const run = (layout: Partial<typeof comparison.settings.layout>) => c.steelPrecastCase({ ...comparison,
+    settings: { ...comparison.settings, layout: { ...comparison.settings.layout, ...layout } } })
+  const base = await run({}), changed = await run({ moduleWidthMm: 900 }), joint = await run({ jointMm: 20 }), dense = await run({ solidConcreteWeightKnM3: 30 })
+  assert.notEqual(changed.precastFloor.units.length, base.precastFloor.units.length)
+  assert.deepEqual(changed.precastFloor.diagnostics, []); close(changed.precastFloor.coverage.sourceAreaResidualM2, 0)
+  assert.deepEqual(changed.vertical, base.vertical)
+  assert.deepEqual(changed.beams.filter(b => b.role === 'portal'), base.beams.filter(b => b.role === 'portal'))
+  assert.ok(joint.precastFloor.quantities.siteClosureVolumeEnvelopeM3 > base.precastFloor.quantities.siteClosureVolumeEnvelopeM3)
+  const solidVolume = base.precastFloor.units.filter(u => u.type === 'solid-precast').reduce((n, u) => n + u.areaM2 * .2, 0)
+    + base.precastFloor.closures.reduce((n, u) => n + u.concreteVolumeM3, 0)
+  close(dense.precastFloor.gravity.floorLayerPermanentKn - base.precastFloor.gravity.floorLayerPermanentKn, 5 * solidVolume)
+  close(dense.precastFloor.gravity.floorLayerVariableKn, base.precastFloor.gravity.floorLayerVariableKn)
+  const narrow = await run({ useWideEntranceBeams: false })
+  assert.ok(narrow.precastFloor.diagnostics.some(d => d.code === 'PRECAST_BEARING_GEOMETRY_FAIL' && d.detail.includes('entrance')))
+  assert.equal(narrow.precastFloor.coverage.geometricAllocationComplete, false)
+  close(narrow.entrance.widthLossMm, 27.3); close(base.entrance.revisedWidthMm, base.precastFloor.entrance.clearWidthBetweenFireEnvelopesMm)
+  await assert.rejects(run({ jointMm: 0 }), /Unsupported/)
+  await assert.rejects(c.steelPrecastCase({ ...comparison, settings: { ...comparison.settings, schema: 'str-steel-precast-settings/1' } }), /Unsupported/)
+  assert.throws(() => admitPrecastLayoutSettings({ ...comparison.settings.layout, typo: 1 }), /Unsupported/)
+  const partition = (width: number) => partitionPrecastWidth(width, comparison.settings.layout)
+  assert.deepEqual(partition(2400).map(p => p.widthMm), [1190, 1190])
+  assert.deepEqual(partition(2500).map(p => p.widthMm), [1190, 640, 640])
+  assert.deepEqual(partition(405).map(p => p.widthMm), [395])
+  close(partition(2500).reduce((n, p) => n + p.widthMm + comparison.settings.layout.jointMm, 0), 2500)
+  assert.throws(() => partition(10), /narrower/)
 })
 
 test('datum, portal position and adverse actions recompute their own consequences and preserve independent controls', async () => {

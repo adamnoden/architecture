@@ -123,8 +123,11 @@ house without the unlocated independent sliding interface?
 
 **28 November direction:** the [ordinary steel/precast comparison](steel-precast-simplification.md)
 is now the preferred development route under the owner's prefab and simplicity
-priorities. Allow its priced deeper floor zone; locate ordinary units, beams,
-receiving supports and ties before continuing bespoke joint refinements.
+priorities. Its 45-unit candidate floor layout now closes geometric coverage and
+floor-layer force/moment accounting. Fifteen affected ordinary member screens
+consume the located reactions; the wide entrance beams cost 134.6 mm of clear void.
+Complete actual receivers, product/penetration design, connections and ties
+before continuing bespoke joint refinements.
 Its member screens and section fit do not close the assembled-path question.
 Preserve the monolithic and genuinely separated comparisons as controls;
 do not cut a nominal receiver pocket through continuous concrete and retain the old model.

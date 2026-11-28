@@ -2,6 +2,7 @@
 <title id="title">Floor depth and independent portal beam</title>
 <desc id="desc">Section envelopes at 1:10. Fire, bedding, camber and setting are authored allowances; no product or thermal acceptance is implied.</desc>
 <style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<rect x="0" y="0" width="297" height="210" class="fill-paper" data-entity="paper-background"/>
 <text x="16" y="12" class="text-label" text-anchor="start" data-entity="title">Ordinary floor / insulated loggia beam</text>
 <text x="16" y="19" class="text-note" text-anchor="start" data-entity="sub">Comparison envelopes · 1:10 · all levels from the source ground floor</text>
 <text x="16" y="28" class="text-label" text-anchor="start" data-entity="left-title">A · top-bearing floor beam</text>
@@ -13,8 +14,10 @@
 <text x="17" y="124" class="text-note" text-anchor="start" data-entity="ceiling-label">Ceiling 3100 · spare 35.4 mm</text>
 <rect x="157" y="49" width="118" height="12.5" class="line-secondary fill-faint" data-entity="portal-finish"/>
 <rect x="205" y="61.5" width="20.58" height="20.96" class="line-secondary fill-context" data-entity="portal-beam"/>
-<rect x="157" y="61.5" width="48" height="20" class="line-secondary fill-context" data-entity="portal-plank-left"/>
-<rect x="225.58" y="61.5" width="49.42" height="20" class="line-secondary fill-context" data-entity="portal-plank-right"/>
+<rect x="157" y="61.5" width="45.5" height="20" class="line-secondary fill-context" data-entity="portal-plank-left"/>
+<rect x="228.08" y="61.5" width="46.92" height="20" class="line-secondary fill-context" data-entity="portal-plank-right"/>
+<rect x="202.5" y="61.5" width="2.5" height="20" class="line-secondary fill-faint" data-entity="portal-side-grout-left"/>
+<rect x="225.58" y="61.5" width="2.5" height="20" class="line-secondary fill-faint" data-entity="portal-side-grout-right"/>
 <rect x="157" y="81.5" width="48" height="28" class="line-secondary fill-faint" data-entity="insulation-plank-left"/>
 <rect x="225.58" y="81.5" width="49.42" height="28" class="line-secondary fill-faint" data-entity="insulation-plank-right"/>
 <rect x="205" y="82.46" width="20.58" height="28" class="line-secondary fill-faint" data-entity="insulated-portal"/>
