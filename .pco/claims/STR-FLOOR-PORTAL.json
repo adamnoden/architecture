@@ -9,12 +9,12 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T21:51:15.788Z",
-  "expiresAt": "2026-11-28T22:36:15.788Z",
+  "heartbeatAt": "2026-11-28T22:07:17.961Z",
+  "expiresAt": "2026-11-28T22:52:17.961Z",
   "checkpoint": {
-    "evidence": "Current main 3d377435f486d9c7b6e93861f54788d8fbc83a0e contains merged PR #1632. The predecessor lease was released and the current operational snapshot lists STR-FLOOR-PORTAL as the unoccupied highest-priority READY packet. Reviewed the ordinary steel/precast comparison and the unresolved physical floor coverage.",
-    "next": "Develop the actual precast unit/support arrangement from the bound occupied house, close floor coverage and bearing geometry, and recompute supported member reactions. Integrate drawings and change/adverse tests, then validate and merge a bounded result.",
-    "blocker": "No execution blocker. Product reinforcement, connections, arch/masonry resistance and whole-house response remain explicit design work."
+    "evidence": "Reviewed current main 3d377435 and primary Bison/MPA bearing guidance. Local current-model development has 45 located units, finite bearing checks, a balanced unit reaction ledger and a full reference-domain partition. The first exact audit has no unit overlaps or void clashes and identifies 0.631625 m2 unallocated edges; these are being resolved. TypeScript typecheck passed. This local implementation is not yet published and does not claim structural acceptance.",
+    "next": "Resolve audited edge gaps and actual narrow shared bearings; draw and inspect the unit layout, include joint/head-block mass, test changed and adverse cases, then publish the recoverable bounded result and run exact-head integration checks.",
+    "blocker": "No environment blocker. Complete connections, masonry/arch resistance, service holes and whole-house response remain explicit design duties."
   },
   "branch": "work/solo-precast-layout-20261128",
   "predecessor": {
