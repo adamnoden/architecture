@@ -9,12 +9,12 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T22:19:54.238Z",
-  "expiresAt": "2026-11-28T23:04:54.238Z",
+  "heartbeatAt": "2026-11-28T22:38:34.862Z",
+  "expiresAt": "2026-11-28T23:23:34.862Z",
   "checkpoint": {
-    "evidence": "45 located precast units; exact floor coverage closes, 181 compact allocations, floor-layer G/Q balances including joints and head closures.",
-    "next": "Join located floor reactions to steel member screens, add drawings and perturbation tests.",
-    "blocker": "Unit product design, final connections, ties and complete structural receivers remain unqualified."
+    "evidence": "Published PR #1633 at head 2314a53ff8697a9c3f1b35ea7902dd52dfa89964, exact local/remote tree 27de306e10c71707e7e91fac31efbb827e6bf030. Located 45 units, closed floor-layer force and first moments, joined actual floor reactions into 15 steel screens; 19 selected tests, 4 discovery checks, typecheck, generated-output check and rendered drawing review passed.",
+    "next": "Observe exact-head repository/publication CI, resolve concrete failures if any, run fresh merge preflight, merge and reconcile issue #1103.",
+    "blocker": "Exact-head CI pending. Product, connection, diaphragm and whole-house acceptance remain explicit design work; the portal/cap envelope has only 0.4 mm gap."
   },
   "branch": "work/solo-precast-layout-20261128",
   "predecessor": {
@@ -38,5 +38,6 @@
       "next": "Develop one complete precast unit and ordinary support layout under the 700 mm floor-zone comparison, then concentrated receivers, connections, diaphragm and ties. Join masonry arches, signed roof/floor/ground response and the occupied house, elevations, services and interiors before adoption. Preserve PR #1630 and historical recovery evidence. STR-FLOOR-PORTAL remains planned.",
       "blocker": "No blocker for integration of this bounded comparison. Structural completion still requires actual panel/support coverage, member and connection resistance, restraint and fire, receiving masonry and arch behaviour, and signed whole-house adoption. The higher house is not yet adopted."
     }
-  }
+  },
+  "pr": 1633
 }
