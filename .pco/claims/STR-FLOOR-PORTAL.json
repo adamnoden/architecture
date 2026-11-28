@@ -9,12 +9,12 @@
     "label": "solo-precast-layout-20261128"
   },
   "claimedAt": "2026-11-28T21:51:15.788Z",
-  "heartbeatAt": "2026-11-28T22:07:17.961Z",
-  "expiresAt": "2026-11-28T22:52:17.961Z",
+  "heartbeatAt": "2026-11-28T22:19:54.238Z",
+  "expiresAt": "2026-11-28T23:04:54.238Z",
   "checkpoint": {
-    "evidence": "Reviewed current main 3d377435 and primary Bison/MPA bearing guidance. Local current-model development has 45 located units, finite bearing checks, a balanced unit reaction ledger and a full reference-domain partition. The first exact audit has no unit overlaps or void clashes and identifies 0.631625 m2 unallocated edges; these are being resolved. TypeScript typecheck passed. This local implementation is not yet published and does not claim structural acceptance.",
-    "next": "Resolve audited edge gaps and actual narrow shared bearings; draw and inspect the unit layout, include joint/head-block mass, test changed and adverse cases, then publish the recoverable bounded result and run exact-head integration checks.",
-    "blocker": "No environment blocker. Complete connections, masonry/arch resistance, service holes and whole-house response remain explicit design duties."
+    "evidence": "45 located precast units; exact floor coverage closes, 181 compact allocations, floor-layer G/Q balances including joints and head closures.",
+    "next": "Join located floor reactions to steel member screens, add drawings and perturbation tests.",
+    "blocker": "Unit product design, final connections, ties and complete structural receivers remain unqualified."
   },
   "branch": "work/solo-precast-layout-20261128",
   "predecessor": {
