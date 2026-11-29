@@ -31,7 +31,8 @@ test('actual saved200/95case specifies two source-bound ways and complete ordina
  assert.deepEqual(c.nets.find(n=>n.id==='L-SL')!.ends,['SWITCH/L1','SOURCE/L-SL','LIGHTING-OUTLET/L'])
  assert.deepEqual(c.sourceBox.terminalNets,['S-L','S-N','L-L','L-N','L-SL'])
  assert.ok(c.homeRuns.every(p=>p.transition.straightAboveMm>=5&&p.fillFraction<0.4&&p.insideRadiusMm>=p.requiredInsideRadiusMm&&p.transition.counterholdRearReserveMm>=5&&p.transition.sideToolReserveMm>=5))
- assert.ok(c.pairReserveMm>20)
+ assert.ok(c.pairReserveMm>components.circuitDesign.clearanceMm)
+ assert.ok(Math.abs(c.pairReserveMm-8.365732497555741)<1e-8)
  assert.ok(c.neighbourToolChecks.every(p=>p.reserveMm>=5))
  assert.ok(c.retainedChecks.every(p=>p.reserveMm>=5))
  assert.ok(c.sourceBox.renewal.cradleInFloor&&c.sourceBox.renewal.moduleReserveMm>=5)
@@ -43,6 +44,31 @@ test('actual saved200/95case specifies two source-bound ways and complete ordina
  for(const[k,v]of Object.entries(c.qualifications))assert.equal(v,k==='designNetsSpecified',k)
  assert.equal(c.sourceBinding.CUCatastrophicWaterExposureQualified,false)
  assert.ok(c.calculations.every(q=>q.actualPfcA===null&&!q.adiabaticQualified))
+})
+
+test('both actual feeder risers retain all four core hard lands; the old routing is a rejected adverse control',()=>{
+ const r=run(),h=r.construction.localHomeRunComparison,c=r.circuit
+ assert.equal(h.hardLands.length,4)
+ const lands=c.retainedChecks.filter(v=>v.bodyId.startsWith('hard-land/'))
+ assert.equal(lands.length,8)
+ for(const f of c.feeders)assert.deepEqual(lands.filter(v=>v.way===f.way).map(v=>v.bodyId).sort(),h.hardLands.map(v=>v.id).sort())
+ assert.ok(Math.min(...lands.map(v=>v.reserveMm))>10.68)
+ const right=h.hardLands.find(v=>v.box[0]===1254)!,f=c.feeders[0]!,independentGap=right.box[0]-1230-f.cable.diameterMm/2-2*components.circuitDesign.settingMm-f.chordErrorMm
+ assert.ok(Math.abs(Math.min(...lands.filter(v=>v.way===f.way).map(v=>v.reserveMm))-independentGap)<1e-9)
+ const old=structuredClone(components);old.circuitDesign={...old.circuitDesign,riserXMm:1220,localRiserPitchMm:40}
+ const rejected=run(old).circuit
+ assert.ok(rejected.issues.includes('feeder-retained-body-or-renewal-rejected'))
+ assert.equal(rejected.status,'DESIGN_REJECTED')
+ assert.equal(rejected.retainedChecks.filter(v=>v.bodyId.startsWith('hard-land/')&&v.reserveMm < -13).length,2)
+ assert.notEqual(c.designDigest,rejected.designDigest)
+ assert.deepEqual(c.feeders.map(v=>v.wallCrossings),rejected.feeders.map(v=>v.wallCrossings))
+ assert.deepEqual(c.feeders.map(v=>v.entryMm),rejected.feeders.map(v=>v.entryMm))
+ assert.deepEqual(c.homeRuns,rejected.homeRuns)
+ assert.deepEqual(r.commonRoom,run(old).commonRoom)
+ assert.deepEqual(r.kitchen,run(old).kitchen)
+ assert.equal(c.consumedCableRenewal.newCoilFeedAndFormAccessQualified,false)
+ const malformed=structuredClone(components);malformed.circuitDesign={...malformed.circuitDesign,localRiserPitchMm:NaN}
+ assert.throws(()=>run(malformed),/COMPONENT_DOMAIN_INVALID/)
 })
 
 test('source change recomputes the feed and evidence while unrelated room/kitchen remain controls',()=>{

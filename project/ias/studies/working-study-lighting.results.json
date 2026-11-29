@@ -10294,13 +10294,13 @@
     "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "0c6e4fb27babcf1a2ca898438ed3087eb7bc332c9c634a83d908027dc305b974",
     "project/ias/studies/study-structural-renewal.py": "8d1ba4401464dad6e5f8f8e53399620cf089a99d603c265093982f720ee40980",
     "project/ias/studies/study-floor-handling.py": "4672ae114b1eff5a2317a7f805ed3eb3b3811ccedbee4b547226bcfb6cad7b18",
-    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "5481f7ab09e5850bd955f7a9a9f58a63357d42f492855c56c284a50f79bf300a",
+    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "da9cb8c09317d5c1f0e17a010021b8c74f0924b7e248dd3d29a9ee244c6272a1",
     "project/had/studies/service-interface-geometry.mjs": "dc287c2f14c329d8709b2090e67a74b4f589c2ae3083883e54df2593c7a9a210",
     "compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts": "31d3aabf1d34296ba2247f0ced2b221e475793d5968f7c61808fed30140c089c",
     "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "105716ebc3bf7677357459197c727650c74ffaa698fbdd6bcfb1612c68fab2b8",
-    "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "3f7807bd8d8784f67c55ac2339af2ac0e4c2c0a5de81c6b43bf95fa798b9f039",
+    "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "5a98200b9a377eab51d1e0c098efebd4762d4461f8f9f81eec745643da5ea659",
     "compiler/reference-house/current-design/assemblies/study-lighting.ts": "768e59dbf57175e01cc1f21d6f583ea87cac96598d5573f3dec69f6eb9910420",
-    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "041d44cde739a269229612c950f91ff0d2822f99c65394d2d3596521b543f676",
+    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "1da9f6e3c1aa9a6eea8665e4c359d4b52eb23e3bc80cfb0caf8491880d02c3a7",
     "project/ias/studies/adaptable-study-lighting.mjs": "05ae2d54ff233ffc277803c03c3fb2c83182e56156a432f82b01af39f8e1e734"
   },
   "lighting": {
@@ -10340,14 +10340,14 @@
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "inputsSHA256": {
         "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-        "project/ias/studies/lighting-component-references.json": "bd2735566aa0c9155c8ad7613a92920b552212a1b8bd5e90659cd8e31f39b6ae"
+        "project/ias/studies/lighting-component-references.json": "18898fad425dcc175c558a2aaf2fa1bdb09d986a83ba27765aabf7e9035f26dc"
       }
     },
-    "caseDigest": "9c71a94024566e2d5e9ecd6b0ae1be047766b4e6993cb93b0811d46f346cb094",
+    "caseDigest": "0bc38a506345b3b33763884d3bb8f6ac5e7e0785b284bff6cb7813d919c341f9",
     "circuit": {
       "schema": "ias-study-circuit/1",
       "status": "SPECIFIED_DEVELOPMENT",
-      "designDigest": "abad721c0d058db2e6695b50e597d2d6a1ee5baa8fc7f77fa11b9480c73ce76f",
+      "designDigest": "8a2f5613de960681ba71c461b6a355dec335ac447277d165ee3b7bd7c2b9cea3",
       "source": {
         "room": {
           "currentPlanBasis": "RH-LAYOUT-REVISION-02",
@@ -10370,7 +10370,7 @@
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "inputsSHA256": {
           "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-          "project/ias/studies/lighting-component-references.json": "bd2735566aa0c9155c8ad7613a92920b552212a1b8bd5e90659cd8e31f39b6ae"
+          "project/ias/studies/lighting-component-references.json": "18898fad425dcc175c558a2aaf2fa1bdb09d986a83ba27765aabf7e9035f26dc"
         }
       },
       "sourceBinding": {
@@ -14597,12 +14597,12 @@
               2965
             ],
             [
-              1260,
+              1230,
               3118.5,
               2965
             ],
             [
-              1260,
+              1230,
               3118.5,
               200
             ],
@@ -15549,312 +15549,312 @@
               2965
             ],
             [
-              1210,
+              1180,
               3118.5,
               2965
             ],
             [
-              1212.6167978121473,
+              1182.6167978121473,
               3118.5,
               2964.9314767377286
             ],
             [
-              1215.2264231633826,
+              1185.2264231633826,
               3118.5,
               2964.7260947684135
             ],
             [
-              1217.8217232520115,
+              1187.8217232520115,
               3118.5,
               2964.384417029757
             ],
             [
-              1220.395584540888,
+              1190.395584540888,
               3118.5,
               2963.9073800366905
             ],
             [
-              1222.9409522551261,
+              1192.9409522551261,
               3118.5,
               2963.2962913144534
             ],
             [
-              1225.4508497187473,
+              1195.4508497187473,
               3118.5,
               2962.552825814758
             ],
             [
-              1227.918397477265,
+              1197.918397477265,
               3118.5,
               2961.67902132486
             ],
             [
-              1230.33683215379,
+              1200.33683215379,
               3118.5,
               2960.67727288213
             ],
             [
-              1232.6995249869774,
+              1202.6995249869774,
               3118.5,
               2959.5503262094185
             ],
             [
-              1235,
+              1205,
               3118.5,
               2958.301270189222
             ],
             [
-              1237.2319517507513,
+              1207.2319517507513,
               3118.5,
               2956.9335283972714
             ],
             [
-              1239.3892626146237,
+              1209.3892626146237,
               3118.5,
               2955.4508497187476
             ],
             [
-              1241.4660195524918,
+              1211.4660195524918,
               3118.5,
               2953.8572980728486
             ],
             [
-              1243.456530317943,
+              1213.456530317943,
               3118.5,
               2952.1572412738697
             ],
             [
-              1245.3553390593274,
+              1215.3553390593274,
               3118.5,
               2950.3553390593274
             ],
             [
-              1247.1572412738697,
+              1217.1572412738697,
               3118.5,
               2948.456530317943
             ],
             [
-              1248.8572980728486,
+              1218.8572980728486,
               3118.5,
               2946.466019552492
             ],
             [
-              1250.4508497187473,
+              1220.4508497187473,
               3118.5,
               2944.3892626146235
             ],
             [
-              1251.9335283972712,
+              1221.9335283972712,
               3118.5,
               2942.2319517507513
             ],
             [
-              1253.301270189222,
+              1223.301270189222,
               3118.5,
               2940
             ],
             [
-              1254.5503262094185,
+              1224.5503262094185,
               3118.5,
               2937.6995249869774
             ],
             [
-              1255.67727288213,
+              1225.67727288213,
               3118.5,
               2935.33683215379
             ],
             [
-              1256.67902132486,
+              1226.67902132486,
               3118.5,
               2932.918397477265
             ],
             [
-              1257.5528258147576,
+              1227.5528258147576,
               3118.5,
               2930.4508497187476
             ],
             [
-              1258.2962913144534,
+              1228.2962913144534,
               3118.5,
               2927.940952255126
             ],
             [
-              1258.9073800366903,
+              1228.9073800366903,
               3118.5,
               2925.3955845408877
             ],
             [
-              1259.3844170297568,
+              1229.3844170297568,
               3118.5,
               2922.8217232520115
             ],
             [
-              1259.7260947684138,
+              1229.7260947684138,
               3118.5,
               2920.2264231633826
             ],
             [
-              1259.9314767377286,
+              1229.9314767377286,
               3118.5,
               2917.616797812147
             ],
             [
-              1260,
+              1230,
               3118.5,
               2915
             ],
             [
-              1260,
+              1230,
               3118.5,
               250
             ],
             [
-              1259.9314767377286,
+              1229.9314767377286,
               3118.5,
               247.38320218785282
             ],
             [
-              1259.7260947684138,
+              1229.7260947684138,
               3118.5,
               244.77357683661734
             ],
             [
-              1259.3844170297568,
+              1229.3844170297568,
               3118.5,
               242.17827674798846
             ],
             [
-              1258.9073800366903,
+              1228.9073800366903,
               3118.5,
               239.60441545911203
             ],
             [
-              1258.2962913144534,
+              1228.2962913144534,
               3118.5,
               237.05904774487396
             ],
             [
-              1257.5528258147576,
+              1227.5528258147576,
               3118.5,
               234.54915028125262
             ],
             [
-              1256.67902132486,
+              1226.67902132486,
               3118.5,
               232.08160252273498
             ],
             [
-              1255.67727288213,
+              1225.67727288213,
               3118.5,
               229.66316784621
             ],
             [
-              1254.5503262094185,
+              1224.5503262094185,
               3118.5,
               227.30047501302266
             ],
             [
-              1253.301270189222,
+              1223.301270189222,
               3118.5,
               225
             ],
             [
-              1251.9335283972712,
+              1221.9335283972712,
               3118.5,
               222.76804824924864
             ],
             [
-              1250.4508497187473,
+              1220.4508497187473,
               3118.5,
               220.61073738537635
             ],
             [
-              1248.8572980728486,
+              1218.8572980728486,
               3118.5,
               218.53398044750813
             ],
             [
-              1247.1572412738697,
+              1217.1572412738697,
               3118.5,
               216.5434696820571
             ],
             [
-              1245.3553390593274,
+              1215.3553390593274,
               3118.5,
               214.64466094067262
             ],
             [
-              1243.456530317943,
+              1213.456530317943,
               3118.5,
               212.84275872613028
             ],
             [
-              1241.4660195524918,
+              1211.4660195524918,
               3118.5,
               211.14270192715145
             ],
             [
-              1239.3892626146237,
+              1209.3892626146237,
               3118.5,
               209.54915028125262
             ],
             [
-              1237.2319517507513,
+              1207.2319517507513,
               3118.5,
               208.0664716027288
             ],
             [
-              1235,
+              1205,
               3118.5,
               206.69872981077808
             ],
             [
-              1232.6995249869774,
+              1202.6995249869774,
               3118.5,
               205.4496737905816
             ],
             [
-              1230.33683215379,
+              1200.33683215379,
               3118.5,
               204.32272711786996
             ],
             [
-              1227.918397477265,
+              1197.918397477265,
               3118.5,
               203.3209786751399
             ],
             [
-              1225.4508497187473,
+              1195.4508497187473,
               3118.5,
               202.44717418524232
             ],
             [
-              1222.9409522551261,
+              1192.9409522551261,
               3118.5,
               201.7037086855466
             ],
             [
-              1220.395584540888,
+              1190.395584540888,
               3118.5,
               201.09261996330972
             ],
             [
-              1217.8217232520115,
+              1187.8217232520115,
               3118.5,
               200.6155829702431
             ],
             [
-              1215.2264231633826,
+              1185.2264231633826,
               3118.5,
               200.27390523158633
             ],
             [
-              1212.6167978121473,
+              1182.6167978121473,
               3118.5,
               200.0685232622713
             ],
             [
-              1210,
+              1180,
               3118.5,
               200
             ],
@@ -15866,7 +15866,7 @@
           ],
           "radiusMm": 50,
           "chordErrorMm": 0.017133751222137006,
-          "lengthMm": 14791.74675938898,
+          "lengthMm": 14731.74675938898,
           "issues": [],
           "insideRadiusMm": 46.7,
           "requiredInsideRadiusMm": 39.599999999999994,
@@ -15994,12 +15994,12 @@
               2925
             ],
             [
-              1220,
+              1205,
               3118.5,
               2925
             ],
             [
-              1220,
+              1205,
               3118.5,
               250
             ],
@@ -16946,312 +16946,312 @@
               2925
             ],
             [
-              1170,
+              1155,
               3118.5,
               2925
             ],
             [
-              1172.6167978121473,
+              1157.6167978121473,
               3118.5,
               2924.9314767377286
             ],
             [
-              1175.2264231633826,
+              1160.2264231633826,
               3118.5,
               2924.7260947684135
             ],
             [
-              1177.8217232520115,
+              1162.8217232520115,
               3118.5,
               2924.384417029757
             ],
             [
-              1180.395584540888,
+              1165.395584540888,
               3118.5,
               2923.9073800366905
             ],
             [
-              1182.9409522551261,
+              1167.9409522551261,
               3118.5,
               2923.2962913144534
             ],
             [
-              1185.4508497187473,
+              1170.4508497187473,
               3118.5,
               2922.552825814758
             ],
             [
-              1187.918397477265,
+              1172.918397477265,
               3118.5,
               2921.67902132486
             ],
             [
-              1190.33683215379,
+              1175.33683215379,
               3118.5,
               2920.67727288213
             ],
             [
-              1192.6995249869774,
+              1177.6995249869774,
               3118.5,
               2919.5503262094185
             ],
             [
-              1195,
+              1180,
               3118.5,
               2918.301270189222
             ],
             [
-              1197.2319517507513,
+              1182.2319517507513,
               3118.5,
               2916.9335283972714
             ],
             [
-              1199.3892626146237,
+              1184.3892626146237,
               3118.5,
               2915.4508497187476
             ],
             [
-              1201.4660195524918,
+              1186.4660195524918,
               3118.5,
               2913.8572980728486
             ],
             [
-              1203.456530317943,
+              1188.456530317943,
               3118.5,
               2912.1572412738697
             ],
             [
-              1205.3553390593274,
+              1190.3553390593274,
               3118.5,
               2910.3553390593274
             ],
             [
-              1207.1572412738697,
+              1192.1572412738697,
               3118.5,
               2908.456530317943
             ],
             [
-              1208.8572980728486,
+              1193.8572980728486,
               3118.5,
               2906.466019552492
             ],
             [
-              1210.4508497187473,
+              1195.4508497187473,
               3118.5,
               2904.3892626146235
             ],
             [
-              1211.9335283972712,
+              1196.9335283972712,
               3118.5,
               2902.2319517507513
             ],
             [
-              1213.301270189222,
+              1198.301270189222,
               3118.5,
               2900
             ],
             [
-              1214.5503262094185,
+              1199.5503262094185,
               3118.5,
               2897.6995249869774
             ],
             [
-              1215.67727288213,
+              1200.67727288213,
               3118.5,
               2895.33683215379
             ],
             [
-              1216.67902132486,
+              1201.67902132486,
               3118.5,
               2892.918397477265
             ],
             [
-              1217.5528258147576,
+              1202.5528258147576,
               3118.5,
               2890.4508497187476
             ],
             [
-              1218.2962913144534,
+              1203.2962913144534,
               3118.5,
               2887.940952255126
             ],
             [
-              1218.9073800366903,
+              1203.9073800366903,
               3118.5,
               2885.3955845408877
             ],
             [
-              1219.3844170297568,
+              1204.3844170297568,
               3118.5,
               2882.8217232520115
             ],
             [
-              1219.7260947684138,
+              1204.7260947684138,
               3118.5,
               2880.2264231633826
             ],
             [
-              1219.9314767377286,
+              1204.9314767377286,
               3118.5,
               2877.616797812147
             ],
             [
-              1220,
+              1205,
               3118.5,
               2875
             ],
             [
-              1220,
+              1205,
               3118.5,
               300
             ],
             [
-              1219.9314767377286,
+              1204.9314767377286,
               3118.5,
               297.3832021878528
             ],
             [
-              1219.7260947684138,
+              1204.7260947684138,
               3118.5,
               294.77357683661734
             ],
             [
-              1219.3844170297568,
+              1204.3844170297568,
               3118.5,
               292.17827674798843
             ],
             [
-              1218.9073800366903,
+              1203.9073800366903,
               3118.5,
               289.60441545911203
             ],
             [
-              1218.2962913144534,
+              1203.2962913144534,
               3118.5,
               287.05904774487396
             ],
             [
-              1217.5528258147576,
+              1202.5528258147576,
               3118.5,
               284.54915028125265
             ],
             [
-              1216.67902132486,
+              1201.67902132486,
               3118.5,
               282.081602522735
             ],
             [
-              1215.67727288213,
+              1200.67727288213,
               3118.5,
               279.66316784621
             ],
             [
-              1214.5503262094185,
+              1199.5503262094185,
               3118.5,
               277.30047501302266
             ],
             [
-              1213.301270189222,
+              1198.301270189222,
               3118.5,
               275
             ],
             [
-              1211.9335283972712,
+              1196.9335283972712,
               3118.5,
               272.76804824924864
             ],
             [
-              1210.4508497187473,
+              1195.4508497187473,
               3118.5,
               270.61073738537635
             ],
             [
-              1208.8572980728486,
+              1193.8572980728486,
               3118.5,
               268.5339804475081
             ],
             [
-              1207.1572412738697,
+              1192.1572412738697,
               3118.5,
               266.5434696820571
             ],
             [
-              1205.3553390593274,
+              1190.3553390593274,
               3118.5,
               264.6446609406726
             ],
             [
-              1203.456530317943,
+              1188.456530317943,
               3118.5,
               262.8427587261303
             ],
             [
-              1201.4660195524918,
+              1186.4660195524918,
               3118.5,
               261.14270192715145
             ],
             [
-              1199.3892626146237,
+              1184.3892626146237,
               3118.5,
               259.54915028125265
             ],
             [
-              1197.2319517507513,
+              1182.2319517507513,
               3118.5,
               258.0664716027288
             ],
             [
-              1195,
+              1180,
               3118.5,
               256.69872981077805
             ],
             [
-              1192.6995249869774,
+              1177.6995249869774,
               3118.5,
               255.4496737905816
             ],
             [
-              1190.33683215379,
+              1175.33683215379,
               3118.5,
               254.32272711786996
             ],
             [
-              1187.918397477265,
+              1172.918397477265,
               3118.5,
               253.3209786751399
             ],
             [
-              1185.4508497187473,
+              1170.4508497187473,
               3118.5,
               252.44717418524232
             ],
             [
-              1182.9409522551261,
+              1167.9409522551261,
               3118.5,
               251.7037086855466
             ],
             [
-              1180.395584540888,
+              1165.395584540888,
               3118.5,
               251.09261996330972
             ],
             [
-              1177.8217232520115,
+              1162.8217232520115,
               3118.5,
               250.6155829702431
             ],
             [
-              1175.2264231633826,
+              1160.2264231633826,
               3118.5,
               250.27390523158633
             ],
             [
-              1172.6167978121473,
+              1157.6167978121473,
               3118.5,
               250.0685232622713
             ],
             [
-              1170,
+              1155,
               3118.5,
               250
             ],
@@ -17263,7 +17263,7 @@
           ],
           "radiusMm": 50,
           "chordErrorMm": 0.017133751222137006,
-          "lengthMm": 14621.74675938898,
+          "lengthMm": 14591.74675938898,
           "issues": [],
           "insideRadiusMm": 46.7,
           "requiredInsideRadiusMm": 39.599999999999994,
@@ -18156,142 +18156,162 @@
           "reserveMm": 6.394862772683972
         }
       ],
-      "pairReserveMm": 23.365732497555726,
+      "pairReserveMm": 8.365732497555724,
       "retainedChecks": [
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "carrier/0",
-          "reserveMm": 213.90137341690965
+          "reserveMm": 184.08664027488882
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "carrier/1",
+          "reserveMm": 20.27229911028629
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-SOCKETS",
+          "bodyId": "carrier/2",
           "reserveMm": 10.182866248149427
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
-          "bodyId": "carrier/2",
-          "reserveMm": 10.936731919419238
-        },
-        {
-          "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "carrier/3",
-          "reserveMm": 10.936731919419238
+          "reserveMm": 10.182866248149427
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "carrier/4",
-          "reserveMm": 56.74177003631891
+          "reserveMm": 29.674144433381365
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "carrier/5",
-          "reserveMm": 10.936731919419163
+          "reserveMm": 10.182866248149352
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "carrier/6",
-          "reserveMm": 10.936731919419238
+          "reserveMm": 10.182866248149427
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-SOCKETS",
+          "bodyId": "hard-land/1024/1590",
+          "reserveMm": 182.68286624814942
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-SOCKETS",
+          "bodyId": "hard-land/1024/2010",
+          "reserveMm": 182.68286624814942
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-SOCKETS",
+          "bodyId": "hard-land/1264/1590",
+          "reserveMm": 10.682866248149278
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-SOCKETS",
+          "bodyId": "hard-land/1264/2010",
+          "reserveMm": 10.682866248149352
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/normal-draw/base",
-          "reserveMm": 66.68286624814944
+          "reserveMm": 36.68286624814942
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/lower-to-rest/base",
-          "reserveMm": 42.68286624875546
+          "reserveMm": 42.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/normal-draw/extension",
-          "reserveMm": 69.14497876050265
+          "reserveMm": 40.53451431949447
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/lower-to-rest/extension",
-          "reserveMm": 89.68286624875547
+          "reserveMm": 89.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/normal-draw/device-shadow",
-          "reserveMm": 60.831365895815935
+          "reserveMm": 31.605021138581833
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/lower-to-rest/device-shadow",
-          "reserveMm": 82.68286624875547
+          "reserveMm": 82.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/normal-draw/base",
-          "reserveMm": 66.68286624814944
+          "reserveMm": 36.68286624814942
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/lower-to-rest/base",
-          "reserveMm": 42.68286624875546
+          "reserveMm": 42.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/normal-draw/extension",
-          "reserveMm": 69.14497876050265
+          "reserveMm": 40.53451431949447
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/lower-to-rest/extension",
-          "reserveMm": 89.68286624875547
+          "reserveMm": 89.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/normal-draw/device-shadow",
-          "reserveMm": 60.831365895815935
+          "reserveMm": 31.605021138581833
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/lower-to-rest/device-shadow",
-          "reserveMm": 82.68286624875547
+          "reserveMm": 82.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/normal-draw/base",
-          "reserveMm": 66.68286624814944
+          "reserveMm": 36.68286624814942
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/lower-to-rest/base",
-          "reserveMm": 42.68286624875546
+          "reserveMm": 42.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/normal-draw/extension",
-          "reserveMm": 69.14497876050265
+          "reserveMm": 40.53451431949447
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/lower-to-rest/extension",
-          "reserveMm": 89.68286624875547
+          "reserveMm": 89.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/normal-draw/device-shadow",
-          "reserveMm": 60.831365895815935
+          "reserveMm": 31.605021138581833
         },
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/lower-to-rest/device-shadow",
-          "reserveMm": 82.68286624875547
+          "reserveMm": 82.68286624876254
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "carrier/0",
-          "reserveMm": 174.1615317010696
+          "reserveMm": 159.2900793071851
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "carrier/1",
-          "reserveMm": 28.013847364035776
+          "reserveMm": 41.0266791434764
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -18306,7 +18326,7 @@
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "carrier/4",
-          "reserveMm": 21.72926406592076
+          "reserveMm": 12.629927738828894
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -18320,93 +18340,113 @@
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+          "bodyId": "hard-land/1024/1590",
+          "reserveMm": 157.6828662481705
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+          "bodyId": "hard-land/1024/2010",
+          "reserveMm": 157.68286624817065
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+          "bodyId": "hard-land/1264/1590",
+          "reserveMm": 35.68286624817065
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+          "bodyId": "hard-land/1264/2010",
+          "reserveMm": 35.68286624817065
+        },
+        {
+          "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/normal-draw/base",
-          "reserveMm": 26.682866248170647
+          "reserveMm": 11.682866248170647
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/lower-to-rest/base",
-          "reserveMm": 42.682866248764896
+          "reserveMm": 42.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/normal-draw/extension",
-          "reserveMm": 31.404225798166443
+          "reserveMm": 18.69848743533489
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/lower-to-rest/extension",
-          "reserveMm": 89.6828662487649
+          "reserveMm": 89.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/normal-draw/device-shadow",
-          "reserveMm": 22.151161950107046
+          "reserveMm": 8.886469559345162
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/0/lower-to-rest/device-shadow",
-          "reserveMm": 82.6828662487649
+          "reserveMm": 82.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/normal-draw/base",
-          "reserveMm": 26.682866248170647
+          "reserveMm": 11.682866248170647
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/lower-to-rest/base",
-          "reserveMm": 42.682866248764896
+          "reserveMm": 42.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/normal-draw/extension",
-          "reserveMm": 31.404225798166443
+          "reserveMm": 18.69848743533489
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/lower-to-rest/extension",
-          "reserveMm": 89.6828662487649
+          "reserveMm": 89.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/normal-draw/device-shadow",
-          "reserveMm": 22.151161950107046
+          "reserveMm": 8.886469559345162
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/1/lower-to-rest/device-shadow",
-          "reserveMm": 82.6828662487649
+          "reserveMm": 82.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/normal-draw/base",
-          "reserveMm": 26.682866248170647
+          "reserveMm": 11.682866248170647
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/lower-to-rest/base",
-          "reserveMm": 42.682866248764896
+          "reserveMm": 42.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/normal-draw/extension",
-          "reserveMm": 31.404225798166443
+          "reserveMm": 18.69848743533489
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/lower-to-rest/extension",
-          "reserveMm": 89.6828662487649
+          "reserveMm": 89.68286624876843
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/normal-draw/device-shadow",
-          "reserveMm": 22.151161950107046
+          "reserveMm": 8.886469559345162
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
           "bodyId": "IAS/STUDY/local-home-runs/enclosure/2/lower-to-rest/device-shadow",
-          "reserveMm": 82.6828662487649
+          "reserveMm": 82.68286624876843
         }
       ],
       "serviceChecks": [
@@ -18542,16 +18582,16 @@
       "calculations": [
         {
           "way": "DB-UTILITY/L3/STUDY-SOCKETS",
-          "lengthM": 15.793571526079003,
+          "lengthM": 15.733571526079002,
           "loadA": 16,
           "conditionalRatingA": 18,
-          "dropV": 4.295851455093489,
+          "dropV": 4.279531455093488,
           "limitV": 11.5,
-          "lineLengthM": 15.793571526079003,
-          "cpcLengthM": 15.793571526079003,
-          "hotCableLoopOhm": 0.18995560217276258,
+          "lineLengthM": 15.733571526079002,
+          "cpcLengthM": 15.733571526079002,
+          "hotCableLoopOhm": 0.1892339581727626,
           "maximumZsOhm": 2.73125,
-          "maximumZePlusJointsOhm": 2.5412943978272375,
+          "maximumZePlusJointsOhm": 2.5420160418272375,
           "actualZeOhm": null,
           "actualPfcA": null,
           "maximumPfcA": 6000,
@@ -18571,16 +18611,16 @@
         },
         {
           "way": "DB-UTILITY/L3/STUDY-LIGHTING",
-          "lengthM": 17.785408581788843,
+          "lengthM": 17.755408581788846,
           "loadA": 6,
           "conditionalRatingA": 18,
-          "dropV": 1.814111675342462,
+          "dropV": 1.8110516753424621,
           "limitV": 6.8999999999999995,
-          "lineLengthM": 19.006019774806475,
-          "cpcLengthM": 16.564797388771208,
-          "hotCableLoopOhm": 0.22111968814913763,
+          "lineLengthM": 18.976019774806478,
+          "cpcLengthM": 16.53479738877121,
+          "hotCableLoopOhm": 0.22075886614913764,
           "maximumZsOhm": 7.283333333333333,
-          "maximumZePlusJointsOhm": 7.062213645184196,
+          "maximumZePlusJointsOhm": 7.062574467184196,
           "actualZeOhm": null,
           "actualPfcA": null,
           "maximumPfcA": 6000,
@@ -18605,8 +18645,8 @@
         "references": [
           "Pyrotenax2L2.5"
         ],
-        "orderLengthM": 33.57898010786785,
-        "knownCableKg": 6.279269280171286,
+        "orderLengthM": 33.488980107867846,
+        "knownCableKg": 6.262439280171288,
         "glandFamily": "Matched 20mm RGM/RPSL ends for each listed cable family; supplied assembly unqualified",
         "completeInstalledMassQualified": false
       },
@@ -44402,6 +44442,52 @@
             1254,
             1870
           ]
+        ],
+        "hardLands": [
+          {
+            "id": "hard-land/1024/1590",
+            "box": [
+              1014,
+              3093,
+              1580,
+              20,
+              84.5,
+              20
+            ]
+          },
+          {
+            "id": "hard-land/1024/2010",
+            "box": [
+              1014,
+              3093,
+              2000,
+              20,
+              84.5,
+              20
+            ]
+          },
+          {
+            "id": "hard-land/1264/1590",
+            "box": [
+              1254,
+              3093,
+              1580,
+              20,
+              84.5,
+              20
+            ]
+          },
+          {
+            "id": "hard-land/1264/2010",
+            "box": [
+              1254,
+              3093,
+              2000,
+              20,
+              84.5,
+              20
+            ]
+          }
         ],
         "cableOpening": {
           "centreXMm": 1144,

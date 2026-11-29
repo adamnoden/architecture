@@ -1090,7 +1090,7 @@
   "bindings": {
     "disciplines": {
       "had-closed-service-floor": "474d0cbba814fe8e07cd2890a42ceee767e967e6f25cbaaf16f1a1bde00b8fe7",
-      "had-fixed-inlet-arrangement": "f0fbfb03c0df01ed8bcfaba6c58b165eb12ebbb1a5389dde673920aaaf481adb",
+      "had-fixed-inlet-arrangement": "f4202fc8f716cc6109dda6001c191c759b5a2de3eae2f460d521889419f4a207",
       "had-house-vertical-profile": "6eeee59a1f2024e2bd6433faf1dd2b0e13d30518aed0a0f27318676547f733a0",
       "had-inlet-indoor-reference": "17c2db4157befd9b00eab6e7d18e3fe46a2d7e9145581fc387c62c2f1475e732",
       "had-inlet-south-development": "0519b492e2ef81c613841a8878a9435a2fe3986149e8ba16e251108029eeba58",
@@ -1099,7 +1099,7 @@
       "had-inlet-south-sill-insert": "d1778ea01f5bf146c3eb2981f1f21c9bcc8606c43addf27c1ec5ae732d99e85e",
       "had-occupied-services": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "had-selected-water": "3c8bac4e6cdbae0d451901a086250233e07a1f1138a80b1cd0824d22e92f4576",
-      "ias-study-lighting": "47c59b81c9da88bf24b5448017fb0b4262dd584dbec129820988a483f227bc47",
+      "ias-study-lighting": "d819c4e28757dae463b053e96d351771974d2e322995d62f0f0d5a0e48567e7a",
       "ias-study-room-perspective": "6d3a99c541b7f8a5e0f676f503312e6965f987f710c10019501f09aca85cad1a",
       "mat-roof-pitch-reference": "81ab4011418fcc6ac5c74728810229109f074c6899de1936bf3ab0ae54cfa387",
       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
@@ -1112,7 +1112,7 @@
     "authoredDefaults": {
       "project/ias/studies/crafted-study-handling-plan.json": "0f6a79b10a36e95004e341c65650437b4f34d294",
       "project/ias/studies/adaptable-study-lighting.json": "63b335e82c72518bb1346c3d70e9ce3bfa02bd9d",
-      "project/ias/studies/lighting-component-references.json": "16bd75c2b82ba928bc0c77af522c8965136a450c",
+      "project/ias/studies/lighting-component-references.json": "08acef3742dbcd7d457889e504ec79dee67d7c6e",
       "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704"
     },
     "implementations": {
@@ -1167,10 +1167,10 @@
       "compiler/reference-house/current-design/assemblies/study-ground-support.ts": "2f09beddc104e3aec4ae8fa24540c1c03506d482",
       "compiler/reference-house/current-design/assemblies/study-installed-inlet.ts": "1840c74f7af5b2c63b49019fa6b5f9eb45cb6d52",
       "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "ab75ad0f9728bf7b54717c53cdfe316340987437",
-      "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "27e73086b825f596f58f32a8914928f78e396140",
+      "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "ad2716705cd4d96d7047a6c550780125cd3677b4",
       "compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts": "20ce3c781fd5eb947c92bc9de09c259b7774a940",
-      "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "f3b22497c99cdc0059b6be119b4bd5f7a57fd36b",
-      "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "a38d59a52350d2addda35407200ddf407b1c28bf",
+      "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "d5fe826ee07521dc727cae34466746bec6b548da",
+      "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "ad52eea6c8dc7decde84c5a2ace9b5df76b401a6",
       "compiler/reference-house/current-design/assemblies/study-lighting.ts": "d44c852a7c5d71f80c47b0e5bfa2e682376b4610",
       "compiler/reference-house/current-design/assemblies/study-linings-views.ts": "e5597cbc4b114f88ad94a1ceecbe573d59e6e4be",
       "compiler/reference-house/current-design/assemblies/study-linings.ts": "1a83ae87f3ecc101f046f1a7c6b7a9bd1a1d0a87",
