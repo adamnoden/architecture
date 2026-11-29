@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T12:59:37.234Z",
-  "heartbeatAt": "2026-11-29T13:42:22.046Z",
-  "expiresAt": "2026-11-29T14:27:22.046Z",
+  "heartbeatAt": "2026-11-29T13:59:05.861Z",
+  "expiresAt": "2026-11-29T14:44:05.861Z",
   "predecessor": {
     "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
     "generation": 68,
@@ -34,9 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1637 final combined head9a92f15882f8d684fb041d2a3a7d9d979baef764 treec6f40fbcca634b6e349cdcb5a78e5dc134c6651a exactly matches reviewed source. Separate service-spine and recovery histories preserved. Structural15, inventory8, room30, current-assets7, tsc, owning generation, sourceaudit0, independent DEV/receiver proofs pass. Authored saved design/stages unchanged.",
-    "next": "Require new exact-head full native/health/browser/publication checks, confirm final PDF page identity, then fresh shared STR70/HAD69/IAS12 publication preflights and merge. Reconcile owning records, supersede preserved recovery, release and clean.",
-    "blocker": "Exact-head hosted checks pending; no strategic closure, higher-house adoption, installed acceptance or owner verdict claimed."
+    "evidence": "Frozen PR #1637 head9a92f15882f8d684fb041d2a3a7d9d979baef764 exact reviewed treec6f40fb. Final publication263pages and102-104text/pixel parity verified. Hosted recovered19-command masonry, finite-contour, wet-end, lower-masonry and fitted-room proofs now passed; six full workflows green. Local structural15, room30, inventory8, current-assets7, TypeScript and sourceaudit0 pass.",
+    "next": "Observe remaining current-ground/browser, finite-wind and complete health workflows; triage actual failures without weakening gates. Then fresh shared STR70/HAD69/IAS12 preflights, merge exact validated head, reconcile records and release/cleanup.",
+    "blocker": "Remaining exact-head hosted computation is in progress; no strategic completion or installed/adopted-house acceptance claimed."
   },
   "branch": "work/completion-native-recovery-20261129",
   "pr": 1637
