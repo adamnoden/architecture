@@ -9,12 +9,12 @@
     "label": "ovid-completion-root-spine-20261129"
   },
   "claimedAt": "2026-11-29T13:17:25.921Z",
-  "heartbeatAt": "2026-11-29T14:26:24.350Z",
-  "expiresAt": "2026-11-29T15:11:24.350Z",
+  "heartbeatAt": "2026-11-29T14:55:46.054Z",
+  "expiresAt": "2026-11-29T15:40:46.054Z",
   "checkpoint": {
-    "evidence": "Frozen9a92:8 workflows green; main passed ground/editor and finite joint stillcomputing, ADE fullhealth live. Isolated NS floor comparison source-integrated incl identicalwallinventory, actualserviceproposals, directbathpad, shorttransversecap, adverseerectionhold; localfinaltests pending.",
-    "next": "Finish exact-head9a92 CI then freshthreeleasepreflight andmerge; preserve isolatedNS work after verified checkpoint and publish separately under rebound STRlease.",
-    "blocker": "Main/ADE exact-head validation still running; neither frozen source nor current house adoption changed."
+    "evidence": "Frozen9a92 held for newly discovered introduced IAS feeder/hardland collision despite8green workflows. NS3d28316e/tree1eaf preserved with20focused+5final+16source/discovery tests; saved binding refresh and live reference-grid cut extension in isolated worktree.",
+    "next": "Repair IAS under owned peer lease before any1637merge; combine bounded checkpoints, refresh sole saved bindings, exact-head validation and fresh three-lease preflight. Finish live loggia gravity-to52head cut as explicit unqualified comparison.",
+    "blocker": "IAS source proof omission must be repaired; two9a92health tails still running. No installed or house adoption claimed."
   },
   "branch": "work/completion-native-recovery-20261129",
   "predecessor": {
