@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T12:59:37.234Z",
-  "heartbeatAt": "2026-11-29T14:43:46.415Z",
-  "expiresAt": "2026-11-29T15:28:46.415Z",
+  "heartbeatAt": "2026-11-29T15:01:11.746Z",
+  "expiresAt": "2026-11-29T15:46:11.746Z",
   "predecessor": {
     "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
     "generation": 68,
@@ -34,9 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Frozen 9a92 tree c6f40f; eight exact-head workflows green including DEV browser, publication accepted; two health tails active without reported failure. Read actual HAD source8 rejection and IAS completion brief for next computable design.",
-    "next": "Await exact-head health and final canonical preflight; merge with three fresh lease checks; resolve joined inlet reroute or progressive MI installation as separate bounded successor.",
-    "blocker": "Exact-head health remains in progress; no source mutation."
+    "evidence": "Recovery9a92 remains frozen/held for actual introduced IAS hardland collision. Separate HAD successor remote work/completion-inlet-simplification-20261129 head8e871cc1637 treef1b61794 verifies inside-room split and44.095882mm cylinder gap;14tests,typecheck,owning regeneration,audit0 pass.",
+    "next": "Preserve separate HAD checkpoint; finish IAS actual hardland audit and corrected local25mm feeder pitch, then coordinate final joined source/bindings/CI under all three leases.",
+    "blocker": "Do not merge9a92: newly discovered introduced circuit hardland omission requires owning correction; no physical acceptance claim."
   },
   "branch": "work/completion-native-recovery-20261129",
   "pr": 1637
