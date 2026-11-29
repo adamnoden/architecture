@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 13,
-  "state": "released",
-  "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
+  "generation": 14,
+  "state": "claimed",
+  "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-evening-recovery-20261129"
+    "label": "recovery_review IAS hand dressing 20261129"
   },
-  "claimedAt": "2026-11-29T18:09:04.817Z",
-  "heartbeatAt": "2026-11-29T20:49:53.000Z",
-  "expiresAt": "2026-11-29T20:49:53.000Z",
-  "branch": "work/completion-evening-recovery-20261129",
+  "claimedAt": "2026-11-29T20:57:43.546Z",
+  "heartbeatAt": "2026-11-29T20:57:43.546Z",
+  "expiresAt": "2026-11-29T21:42:43.546Z",
+  "branch": "work/ias-hand-dressing-20261129",
   "predecessor": {
-    "leaseId": "99d39368-ed2e-4cf5-a3e9-ad55c3529e43",
-    "generation": 12,
-    "branch": "work/completion-native-recovery-20261129",
-    "pr": 1637,
+    "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
+    "generation": 13,
+    "branch": "work/completion-evening-recovery-20261129",
+    "pr": 1639,
     "checkpoint": {
-      "evidence": "PR1637 exact final heade54b436d8cb3ebe0dcaaddfeab8efcc78c7ca8e1 treea7f6643820829cf2fee21fe97f8adb7dd72224a0 corrects actual hardland omission with local25mm riser pitch and unchanged paid bay/ports.46joined controls,typescript,all owning regen/checks,audit0 pass; component25lighting+11circuit pass; final circuit sheet raster inspected without prior overlap.",
-      "next": "Complete exact-head hosted health/native/browser/publication, inspect final PDF, obtain rootSTR70 fresh preflight and run ownedHAD69/IAS12 preflights before merge. Preserve explicit coil/feed/form and physical/owner holds.",
-      "blocker": "Hosted validation/final publication/preflights pending; known hardland source error is fixed in e54. Strategic node remains planned."
+      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
+      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
+      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
     }
   },
   "recoverySource": {
-    "leaseId": "99d39368-ed2e-4cf5-a3e9-ad55c3529e43",
-    "generation": 12,
-    "branch": "work/completion-native-recovery-20261129",
-    "pr": 1637,
+    "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
+    "generation": 13,
+    "branch": "work/completion-evening-recovery-20261129",
+    "pr": 1639,
     "checkpoint": {
-      "evidence": "PR1637 exact final heade54b436d8cb3ebe0dcaaddfeab8efcc78c7ca8e1 treea7f6643820829cf2fee21fe97f8adb7dd72224a0 corrects actual hardland omission with local25mm riser pitch and unchanged paid bay/ports.46joined controls,typescript,all owning regen/checks,audit0 pass; component25lighting+11circuit pass; final circuit sheet raster inspected without prior overlap.",
-      "next": "Complete exact-head hosted health/native/browser/publication, inspect final PDF, obtain rootSTR70 fresh preflight and run ownedHAD69/IAS12 preflights before merge. Preserve explicit coil/feed/form and physical/owner holds.",
-      "blocker": "Hosted validation/final publication/preflights pending; known hardland source error is fixed in e54. Strategic node remains planned."
+      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
+      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
+      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
     }
-  },
-  "pr": 1639,
-  "checkpoint": {
-    "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
-    "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
-    "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
-  },
-  "releasedAt": "2026-11-29T20:49:53.000Z",
-  "releaseReason": "handoff"
+  }
 }
