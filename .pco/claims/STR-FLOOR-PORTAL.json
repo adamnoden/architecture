@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 70,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-completion-root-spine-20261129"
   },
   "claimedAt": "2026-11-29T13:17:25.921Z",
-  "heartbeatAt": "2026-11-29T15:34:31.000Z",
-  "expiresAt": "2026-11-29T16:19:31.000Z",
+  "heartbeatAt": "2026-11-29T15:36:42.000Z",
+  "expiresAt": "2026-11-29T15:36:42.000Z",
   "checkpoint": {
     "evidence": "PR #1637 final e54b436d/tree a7f66438 preserves native recovery, NS/precast/ground-cut comparisons, HAD inlet and IAS hardland fixes. 46 focused controls, owning regen, tsc/audit/integrity, native receiver and final DEV passed.",
     "next": "Check exact-e54 CI, final rendered publication and fresh canonical runner preflight. Merge only with all gates; otherwise preserve head and hand off.",
@@ -39,5 +39,7 @@
       "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
     }
   },
-  "pr": 1637
+  "pr": 1637,
+  "releasedAt": "2026-11-29T15:36:42.000Z",
+  "releaseReason": "handoff"
 }
