@@ -1,43 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 69,
-  "state": "released",
-  "leaseId": "d7c7ca52-9ee2-46c9-93b5-50956f80d139",
+  "generation": 70,
+  "state": "claimed",
+  "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
   "holder": {
     "kind": "chatgpt",
-    "label": "completion-native-recovery-20261129"
+    "label": "ovid-completion-root-spine-20261129"
   },
-  "claimedAt": "2026-11-29T13:02:44.895Z",
-  "heartbeatAt": "2026-11-29T13:16:28.046Z",
-  "expiresAt": "2026-11-29T13:16:28.046Z",
+  "claimedAt": "2026-11-29T13:17:25.921Z",
+  "heartbeatAt": "2026-11-29T13:17:25.921Z",
+  "expiresAt": "2026-11-29T14:02:25.921Z",
+  "checkpoint": {
+    "evidence": "Merged steel/stair baseline70d9ff27; coordinated native recovery #1637 frozen at e53352f5",
+    "next": "Complete service-cap gravity and finite wall contact ledger in separate checkpoint; coordinate shared recovery STR preflight"
+  },
+  "branch": "work/completion-service-spine-20261129",
   "predecessor": {
-    "leaseId": "e4b2d854-dd95-4cd7-962e-c0e85c2e289e",
-    "generation": 68,
-    "branch": "work/completion-steel-stability-20261129",
-    "pr": 1636,
+    "leaseId": "d7c7ca52-9ee2-46c9-93b5-50956f80d139",
+    "generation": 69,
+    "branch": "work/completion-native-recovery-20261129",
+    "pr": 1637,
     "checkpoint": {
-      "evidence": "Recovery PR #1636 preserves exact cefedb0979a252e262da9cdf016e27d053395999; predecessor #1635 preserved",
-      "next": "Complete fresh exact-head checks then canonical preflight and merge; coordinate shared native recovery"
+      "evidence": "Draft PR #1637 head101c9d5f8020a65eda51648aa3e65fb734a18440 exactly matches locally typechecked treecce90052. Browser pure-choice repair and actual owning inlet regeneration are published. Preserved #1630/current steel-precast parents retain provenance.",
+      "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
+      "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
     }
   },
   "recoverySource": {
-    "leaseId": "e4b2d854-dd95-4cd7-962e-c0e85c2e289e",
-    "generation": 68,
-    "branch": "work/completion-steel-stability-20261129",
-    "pr": 1636,
+    "leaseId": "d7c7ca52-9ee2-46c9-93b5-50956f80d139",
+    "generation": 69,
+    "branch": "work/completion-native-recovery-20261129",
+    "pr": 1637,
     "checkpoint": {
-      "evidence": "Recovery PR #1636 preserves exact cefedb0979a252e262da9cdf016e27d053395999; predecessor #1635 preserved",
-      "next": "Complete fresh exact-head checks then canonical preflight and merge; coordinate shared native recovery"
+      "evidence": "Draft PR #1637 head101c9d5f8020a65eda51648aa3e65fb734a18440 exactly matches locally typechecked treecce90052. Browser pure-choice repair and actual owning inlet regeneration are published. Preserved #1630/current steel-precast parents retain provenance.",
+      "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
+      "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
     }
-  },
-  "branch": "work/completion-native-recovery-20261129",
-  "pr": 1637,
-  "checkpoint": {
-    "evidence": "Draft PR #1637 head101c9d5f8020a65eda51648aa3e65fb734a18440 exactly matches locally typechecked treecce90052. Browser pure-choice repair and actual owning inlet regeneration are published. Preserved #1630/current steel-precast parents retain provenance.",
-    "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
-    "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
-  },
-  "releasedAt": "2026-11-29T13:16:28.046Z",
-  "releaseReason": "handoff"
+  }
 }
