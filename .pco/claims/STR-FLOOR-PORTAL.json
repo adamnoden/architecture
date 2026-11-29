@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 70,
-  "state": "released",
-  "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
+  "generation": 71,
+  "state": "claimed",
+  "leaseId": "e9b75a4d-e9ae-44af-bdd3-de2ea32ed744",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-completion-root-spine-20261129"
+    "label": "ovid-evening-recovery-20261129"
   },
-  "claimedAt": "2026-11-29T13:17:25.921Z",
-  "heartbeatAt": "2026-11-29T15:36:42.000Z",
-  "expiresAt": "2026-11-29T15:36:42.000Z",
-  "checkpoint": {
-    "evidence": "PR #1637 final e54b436d/tree a7f66438 preserves native recovery, NS/precast/ground-cut comparisons, HAD inlet and IAS hardland fixes. 46 focused controls, owning regen, tsc/audit/integrity, native receiver and final DEV passed.",
-    "next": "Check exact-e54 CI, final rendered publication and fresh canonical runner preflight. Merge only with all gates; otherwise preserve head and hand off.",
-    "blocker": "Executor unavailable. Hosted CI pending; final publication visual inspection and fresh three-lease preflight required. No physical or whole-house acceptance."
-  },
-  "branch": "work/completion-native-recovery-20261129",
+  "claimedAt": "2026-11-29T18:07:27.026Z",
+  "heartbeatAt": "2026-11-29T18:07:27.026Z",
+  "expiresAt": "2026-11-29T18:52:27.026Z",
+  "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
-    "leaseId": "d7c7ca52-9ee2-46c9-93b5-50956f80d139",
-    "generation": 69,
+    "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
+    "generation": 70,
     "branch": "work/completion-native-recovery-20261129",
     "pr": 1637,
     "checkpoint": {
-      "evidence": "Draft PR #1637 head101c9d5f8020a65eda51648aa3e65fb734a18440 exactly matches locally typechecked treecce90052. Browser pure-choice repair and actual owning inlet regeneration are published. Preserved #1630/current steel-precast parents retain provenance.",
-      "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
-      "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
+      "evidence": "PR #1637 final e54b436d/tree a7f66438 preserves native recovery, NS/precast/ground-cut comparisons, HAD inlet and IAS hardland fixes. 46 focused controls, owning regen, tsc/audit/integrity, native receiver and final DEV passed.",
+      "next": "Check exact-e54 CI, final rendered publication and fresh canonical runner preflight. Merge only with all gates; otherwise preserve head and hand off.",
+      "blocker": "Executor unavailable. Hosted CI pending; final publication visual inspection and fresh three-lease preflight required. No physical or whole-house acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "d7c7ca52-9ee2-46c9-93b5-50956f80d139",
-    "generation": 69,
+    "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
+    "generation": 70,
     "branch": "work/completion-native-recovery-20261129",
     "pr": 1637,
     "checkpoint": {
-      "evidence": "Draft PR #1637 head101c9d5f8020a65eda51648aa3e65fb734a18440 exactly matches locally typechecked treecce90052. Browser pure-choice repair and actual owning inlet regeneration are published. Preserved #1630/current steel-precast parents retain provenance.",
-      "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
-      "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
+      "evidence": "PR #1637 final e54b436d/tree a7f66438 preserves native recovery, NS/precast/ground-cut comparisons, HAD inlet and IAS hardland fixes. 46 focused controls, owning regen, tsc/audit/integrity, native receiver and final DEV passed.",
+      "next": "Check exact-e54 CI, final rendered publication and fresh canonical runner preflight. Merge only with all gates; otherwise preserve head and hand off.",
+      "blocker": "Executor unavailable. Hosted CI pending; final publication visual inspection and fresh three-lease preflight required. No physical or whole-house acceptance."
     }
-  },
-  "pr": 1637,
-  "releasedAt": "2026-11-29T15:36:42.000Z",
-  "releaseReason": "handoff"
+  }
 }
