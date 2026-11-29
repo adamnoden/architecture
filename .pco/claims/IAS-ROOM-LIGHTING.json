@@ -9,8 +9,8 @@
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:09:04.817Z",
-  "heartbeatAt": "2026-11-29T19:26:59.000Z",
-  "expiresAt": "2026-11-29T20:11:59.000Z",
+  "heartbeatAt": "2026-11-29T19:41:34.000Z",
+  "expiresAt": "2026-11-29T20:26:34.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "99d39368-ed2e-4cf5-a3e9-ad55c3529e43",
@@ -36,8 +36,8 @@
   },
   "pr": 1639,
   "checkpoint": {
-    "evidence": "PR1639 frozen f8a58079 unchanged:273-page publication review,14 affected controls,tsc/integrity pass;8 workflows green,main native proof and ADE full health still running. Exact artifact provenance in PR.",
-    "next": "Observe exact-head full health/native results; fresh three-lease canonical preflight then expected-head merge. Preserve component source and acceptance limits.",
-    "blocker": "Two hosted workflows pending; no new HAD/IAS source edits."
+    "evidence": "PR1639 f8a58079:9/10 workflows green, main finalhealth active; allnative/browser/publication pass and273pages reviewed. Long-unit successor7fe70e65 and fallbackstudycd24c8b5 preserved separately; no frozenhead changes.",
+    "next": "Complete exact-f8health, fresh three-lease preflight, expected-head merge and cleanup; then integrate long-unit brief and continue actual IAS feed/form and HAD support gaps.",
+    "blocker": "Final hosted health pending. Floorproduct/end-zone, IAS new-coil staging and HAD fixed/sliding thermal/reaction duties remain open."
   }
 }
