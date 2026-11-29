@@ -14,23 +14,30 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
     scaleDenominator: 75, sourceId: result.caseId, primitives: [
       text('title', 16, 12, 'Steel + precast · critical-member comparison', 'label'),
       text('scope', 16, 19, 'Source-ground datum · north up · not a complete framing plan'),
-      rect('floor-envelope', g.floorEnvelopeXYXYMm, 'faint'),
+      rect('floor-envelope', g.floorEnvelopeXYXYMm, 'paper'),
       ...g.floorFields.map(f => rect('field-' + f.id, f.rectangleXYXYMm)),
       rect('court', xyxy(g.courtXYWHMm), 'paper'), rect('stair-void', xyxy(g.stair.footprintXYWHMm), 'paper'),
       rect('entrance-void', xyxy(g.entranceVoidXYWHMm), 'paper'),
+      ...result.portalBearings.walls.map(w => {
+        const wall = g.floorSupportWalls.find(v => v.id === w.id)!
+        return rect('portal-wall-' + w.id, [wall.core[0], wall.a[1], wall.core[1], wall.b[1]], 'faint')
+      }),
       text('court-label', p(5100, 6000).x, p(5100, 6000).y, 'COURT'),
       text('stair-label', p(700, 6600).x, p(700, 6600).y, 'STAIR'),
       rect('straight-stair-post', xyxy(result.stair.post.fireEnvelopeXYWHMm)),
       ...result.beams.flatMap((b, i): DrawingPrimitiveV2[] => {
         const a = p(...b.a), z = p(...b.b), vertical = b.a[0] === b.b[0]
         return [{ kind: 'line', id: b.id, role: 'cut', a, b: z, metadata: { memberId: b.id, spanMm: b.spanMm, section: b.section.id } },
-          ...[a, z].map((v, n): DrawingPrimitiveV2 => ({ kind: 'rect', id: `${b.id}-support-${n}`, x: v.x - 1.2, y: v.y - 1.2, width: 2.4, height: 2.4, fill: 'ink' })),
+          ...b.supportPositionsMm.map((distance, n): DrawingPrimitiveV2 => {
+            const v = p(b.a[0] + (b.b[0] - b.a[0]) * distance / b.spanMm, b.a[1] + (b.b[1] - b.a[1]) * distance / b.spanMm)
+            return { kind: 'rect', id: `${b.id}-support-${n}`, x: v.x - 1.2, y: v.y - 1.2, width: 2.4, height: 2.4, fill: 'ink' }
+          }),
           text(b.id + '-label', (a.x + z.x) / 2 + (vertical ? 2 : -2), (a.y + z.y) / 2 - (vertical ? 0 : 2)
             + (['stair-east-north', 'stair-west-sill'].includes(b.id) ? 3 : 0), 'B' + (i + 1), 'marker')]
       }),
       text('legend', 16, 196, 'Solid: beam screens. Squares: receiving locations, bearings unqualified.', 'note'),
       ...result.beams.map((b, i) => text('schedule-' + i, 16, 204 + i * 4.2,
-        `B${i + 1}  ${b.id} · ${(b.spanMm / 1000).toFixed(3)} m · ${b.section.id}`)),
+        `B${i + 1}  ${b.id} · ${(b.supportSpanMm / 1000).toFixed(3)} m seats · ${b.section.id}`)),
       text('half-level', 16, 276, 'B10–11: half-landing level. Stair post continues down to ground support.'),
       text('coverage', 16, 289, 'See the located unit plan. Connections, ties and receiving resistance remain open.'),
     ] }
@@ -117,12 +124,12 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
           text('bay-width-' + i, 298, y + 3.5, row.map(u => u.widthMm.toFixed(1)).join(' / ') + ' wide')]
       }),
       text('unit-key-1', 274, 194, 'White: hollowcore. Grey units: solid precast.'),
-      text('unit-key-2', 274, 201, 'Arrows: span. Grey rails: steel support envelopes.'),
+      text('unit-key-2', 274, 201, 'Arrows: span. Grey support zones: masonry / steel.'),
       text('unit-key-3', 274, 208, 'Pale gaps: grout / closures / no-deck wall lining.'),
       text('unit-seat-1', 274, 221, `Opposed UC flange: ${s.sections.floor.widthMm.toFixed(1)} mm.`),
       text('unit-seat-2', 274, 228, `Two ${(s.sections.floor.widthMm / 2 - s.opposedJointMm / 2).toFixed(1)} mm seats + ${s.opposedJointMm} mm joint.`),
       text('unit-seat-3', 274, 235, `After ${s.bearingToleranceEachMm} mm position loss: ${(s.sections.floor.widthMm / 2 - s.opposedJointMm / 2 - s.bearingToleranceEachMm).toFixed(1)} mm each.`),
-      text('unit-seat-4', 274, 242, `Masonry nominal end bearing: ${s.layout.nominalMasonryBearingMm} mm.`),
+      text('unit-seat-4', 274, 242, `Masonry seat ${s.layout.nominalMasonryBearingMm}; loggia core ${result.portalBearings.walls[0].widthMm} mm.`),
       text('unit-mass-1', 274, 255, `Floor-layer G / Q: ${floor.gravity.floorLayerPermanentKn.toFixed(2)} / ${floor.gravity.floorLayerVariableKn.toFixed(2)} kN.`),
       text('unit-mass-2', 274, 262, 'Includes joint/head-closure quantity envelopes.'),
       text('unit-note', 14, 278, floor.coverage.geometricAllocationComplete
@@ -130,7 +137,58 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
         : 'Layout checks fail for this case. Inspect the unit, bearing and coverage diagnostics before using these quantities.'),
       text('unit-open', 14, 285, 'Product reinforcement, lifting, holes, ties, erection restraint, connections and masonry/arch receivers remain to be designed.'),
     ] }
-  for (const scene of [plan, section, units]) scene.primitives.unshift({ kind: 'rect', id: 'paper-background', x: 0, y: 0,
+  const pad = result.portalBearings.pads[0]
+  const portalBearing: DrawingSceneV2 = { widthMm: 297, heightMm: 210, viewId: 'STR-PORTAL-PADSTONE',
+    title: 'Direct portal bearing on a precast padstone', description: 'Located west court seat: plan and longitudinal section, mirrored at the other three ends. Geometry and conditional compression-only demand, not a manufacture or construction detail.',
+    scaleDenominator: 5, sourceId: result.caseId, primitives: [
+      text('bearing-title', 16, 12, 'Portal end · direct precast padstone', 'label'),
+      text('bearing-subtitle', 16, 20, 'West court end shown · 1:5 · four mirrored seats · candidate dimensions in mm'),
+    ] }
+  if (pad) {
+    const wall = g.floorSupportWalls.find(w => w.id === pad.wallId)!, axis = wall.a[0], y = (pad.rect[1] + pad.rect[3]) / 2
+    const pp = (x: number, yy: number) => ({ x: 66 + (x - axis) / 5, y: 88 - (yy - y) / 5 })
+    const pr = (id: string, r: readonly number[], fill: 'paper' | 'faint' | 'context'): DrawingPrimitiveV2 => ({ kind: 'path', id,
+      rings: [[pp(r[0], r[1]), pp(r[2], r[1]), pp(r[2], r[3]), pp(r[0], r[3])]], fill, stroke: 'secondary' })
+    const planWindow = [axis - 250, y - 260, axis + 350, y + 260]
+    portalBearing.primitives.push(text('bearing-plan-label', 16, 29, 'A · plan at the bearing', 'label'),
+      pr('bearing-wall-plan', [wall.core[0], planWindow[1], wall.core[1], planWindow[3]], 'faint'),
+      pr('bearing-pad-plan', pad.rect, 'context'))
+    for (const unit of floor.units) {
+      const r = [Math.max(unit.rect[0], planWindow[0]), Math.max(unit.rect[1], planWindow[1]), Math.min(unit.rect[2], planWindow[2]), Math.min(unit.rect[3], planWindow[3])]
+      if (r[2] > r[0] && r[3] > r[1]) portalBearing.primitives.push(pr('bearing-unit-' + unit.id, r, 'paper'))
+    }
+    portalBearing.primitives.push(pr('bearing-steel-plan', [axis, y - s.sections.portal.widthMm / 2, planWindow[2], y + s.sections.portal.widthMm / 2], 'faint'),
+      text('bearing-beam-label', 108, 86, 'PORTAL'),
+      text('bearing-plank-label', 20, 80, 'PLANK'),
+      text('bearing-pad-label', 16, 147, `Pad ${s.portalBearing.padstoneWidthMm} × ${s.portalBearing.padstoneLengthMm}; wall ${s.portalBearing.wallCoreMm}.`),
+      text('bearing-seat-label', 16, 154, `Plank ${s.layout.nominalMasonryBearingMm} · gap ${pad.plankBeamGapMm} · beam ${pad.nominalBearingMm}.`),
+      text('bearing-loss-label', 16, 161, `Beam seat after end-position loss: ${pad.afterPositionLossMm} mm.`))
+    const sx = (x: number) => 209 + (x - axis) / 5, sz = (z: number) => 30 + (3825 - z) / 5
+    const sr = (id: string, lo: number, hi: number, bottom: number, top: number, fill: 'paper' | 'faint' | 'context'): DrawingPrimitiveV2 => ({
+      kind: 'path', id, rings: [[{ x: sx(lo), y: sz(top) }, { x: sx(hi), y: sz(top) }, { x: sx(hi), y: sz(bottom) }, { x: sx(lo), y: sz(bottom) }]], fill, stroke: 'secondary' })
+    const pressures = pad.transversePlacementChallenges.map(c => c.action.compressionOnly.peakPressureMpa)
+    const pressureLabel = pressures.every(v => v !== null) ? Math.max(...pressures as number[]).toFixed(2) + ' MPa with shifts.' : 'unavailable for this case.'
+    portalBearing.primitives.push(text('bearing-section-label', 159, 29, 'B · section along beam', 'label'),
+      sr('bearing-masonry-section', wall.core[0], wall.core[1], 3150, pad.topMm, 'faint'),
+      sr('bearing-pad-section', pad.rect[0], pad.rect[2], pad.bottomMm, pad.topMm, 'context'),
+      sr('bearing-finish-section', planWindow[0], planWindow[2], v.plankEndTopMm, s.firstFflMm, 'faint'),
+      sr('bearing-plank-section', planWindow[0], axis - s.portalBearing.wallCoreMm / 2 + s.layout.nominalMasonryBearingMm, v.plankEndBottomMm, v.plankEndTopMm, 'paper'),
+      sr('bearing-bed-section', pad.beamFootprint[0], pad.beamFootprint[2], pad.topMm, v.portalSteelBottomMm, 'faint'),
+      sr('bearing-beam-section', axis, planWindow[2], v.portalSteelBottomMm, v.portalSteelTopMm, 'context'),
+      text('bearing-section-finish-label', 163, 47, 'FINISH / ALLOWANCES'),
+      text('bearing-section-plank-label', 162, 78, 'PLANK'),
+      text('bearing-section-beam-label', 250, 78, 'BEAM'),
+      text('bearing-section-pad-label', 213, 126, 'PAD'),
+      text('bearing-section-wall-label', 184, 155, 'MASONRY'),
+      text('bearing-pad-level', 159, 173, `Pad top ${pad.topMm}; depth ${s.portalBearing.padstoneDepthMm}; bed ${s.bearingBedMm}.`),
+      text('bearing-flat-bottom', 159, 180, `Beam and plank underside: ${v.portalSteelBottomMm} mm.`),
+      text('bearing-top-margin', 159, 187, `Finish + setting spare above steel: ${v.portalFinishAndSettingMarginMm.toFixed(1)} mm.`),
+      text('bearing-demand', 16, 173, `Factored local pad action: ${pad.ultimate.forceKn.toFixed(2)} kN.`),
+      text('bearing-pressure', 16, 180, `Peak contact demand: ${pressureLabel}`),
+      text('bearing-pressure-scope', 16, 187, 'Compression-only bed; pad/masonry resistance remains open.'),
+      text('bearing-open', 16, 200, 'Beam restraint, ties, thermal wall returns and installed tolerances remain to be designed. Source house unchanged.'))
+  } else portalBearing.primitives.push(text('bearing-cap-control', 16, 40, 'Steel-cap control: no direct masonry padstones selected.'))
+  for (const scene of [plan, section, units, portalBearing]) scene.primitives.unshift({ kind: 'rect', id: 'paper-background', x: 0, y: 0,
     width: scene.widthMm, height: scene.heightMm, fill: 'paper' })
-  return { plan, section, units }
+  return { plan, section, units, portalBearing }
 }

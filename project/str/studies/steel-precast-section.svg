@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" role="img" aria-labelledby="title desc" data-view-id="STR-STEEL-PRECAST-SECTION" data-source-id="ordinary-steel-precast-700" data-scale-denominator="10">
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" role="img" aria-labelledby="title desc" data-view-id="STR-STEEL-PRECAST-SECTION" data-source-id="ordinary-steel-precast-direct-portal-700" data-scale-denominator="10">
 <title id="title">Floor depth and independent portal beam</title>
 <desc id="desc">Section envelopes at 1:10. Fire, bedding, camber and setting are authored allowances; no product or thermal acceptance is implied.</desc>
 <style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
@@ -13,18 +13,18 @@
 <line x1="16" y1="119" x2="118" y2="119" class="line-secondary dash-datum" data-entity="ceiling"/>
 <text x="17" y="124" class="text-note" text-anchor="start" data-entity="ceiling-label">Ceiling 3100 · spare 35.4 mm</text>
 <rect x="157" y="49" width="118" height="12.5" class="line-secondary fill-faint" data-entity="portal-finish"/>
-<rect x="205" y="61.5" width="20.58" height="20.96" class="line-secondary fill-context" data-entity="portal-beam"/>
+<rect x="205" y="60.54" width="20.58" height="20.96" class="line-secondary fill-context" data-entity="portal-beam"/>
 <rect x="157" y="61.5" width="45.5" height="20" class="line-secondary fill-context" data-entity="portal-plank-left"/>
 <rect x="228.08" y="61.5" width="46.92" height="20" class="line-secondary fill-context" data-entity="portal-plank-right"/>
 <rect x="202.5" y="61.5" width="2.5" height="20" class="line-secondary fill-faint" data-entity="portal-side-grout-left"/>
 <rect x="225.58" y="61.5" width="2.5" height="20" class="line-secondary fill-faint" data-entity="portal-side-grout-right"/>
 <rect x="157" y="81.5" width="48" height="28" class="line-secondary fill-faint" data-entity="insulation-plank-left"/>
 <rect x="225.58" y="81.5" width="49.42" height="28" class="line-secondary fill-faint" data-entity="insulation-plank-right"/>
-<rect x="205" y="82.46" width="20.58" height="28" class="line-secondary fill-faint" data-entity="insulated-portal"/>
+<rect x="205" y="81.5" width="20.58" height="28" class="line-secondary fill-faint" data-entity="insulated-portal"/>
 <line x1="157" y1="122.5" x2="275" y2="122.5" class="line-secondary dash-datum" data-entity="arch-crown"/>
 <text x="158" y="127.5" class="text-note" text-anchor="start" data-entity="arch-crown-label">Arch outer crown 3065</text>
 <text x="16" y="35" class="text-note" text-anchor="start" data-entity="ffl">First FFL 3800 · change +350 mm</text>
-<text x="157" y="35" class="text-note" text-anchor="start" data-entity="clearance">Insulated beam / arch gap 120.4 mm</text>
+<text x="157" y="35" class="text-note" text-anchor="start" data-entity="clearance">Insulated beam / arch gap 130.0 mm</text>
 <text x="16" y="155" class="text-note" text-anchor="start" data-entity="left-key-1">Plank 200; finish 80; camber reserve 20 mm.</text>
 <text x="16" y="162" class="text-note" text-anchor="start" data-entity="left-key-2">Setting 25; bed 10; soffit allowance 70 mm.</text>
 <text x="16" y="169" class="text-note" text-anchor="start" data-entity="left-key-3">Deepest beam 259.6; total required 664.6 mm.</text>

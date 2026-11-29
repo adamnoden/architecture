@@ -1,4 +1,5 @@
 import { admitPrecastLayoutSettings, calculatePrecastFloor, type PrecastLayoutSettings } from './precast-floor-kernel.js'
+import { admitPortalBearingSettings, calculatePortalBearings, portalSupportGeometry, type PortalBearingSettings } from './portal-bearing-kernel.js'
 /** Conventional simply-supported comparison. No filesystem, UI or inherited RC reactions. */
 export interface SteelSection {
   readonly id: string
@@ -24,8 +25,9 @@ export interface PrecastStairConstruction {
 const stairConstructionFields = ['waistNormalMm', 'landingDepthMm', 'concreteWeightKnM3', 'flightFinishKnM2',
   'landingFinishKnM2', 'imposedKnM2', 'finishDepthMm', 'endBlockLengthMm', 'postWidthMm', 'postMassKgM', 'postAreaCm2', 'postIxxCm4'] as const
 export interface SteelPrecastSettings {
-  readonly schema: 'str-steel-precast-settings/2'
+  readonly schema: 'str-steel-precast-settings/3'
   readonly layout: PrecastLayoutSettings
+  readonly portalBearing: PortalBearingSettings
   readonly caseId: string
   readonly firstFflMm: number
   readonly groundCeilingMm: number
@@ -62,7 +64,7 @@ export interface SteelPrecastSettings {
   readonly minimumArchClearanceMm: number
   readonly sections: Readonly<Record<'floor' | 'edge' | 'portal' | 'sill' | 'lintel', SteelSection>>
 }
-export const steelPrecastStageFields = ['schema', 'layout', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
+export const steelPrecastStageFields = ['schema', 'layout', 'portalBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
   'plankSelfWeightKnM2', 'finishDepthMm', 'finishLoadKnM2', 'camberReserveMm', 'settingReserveMm',
   'bearingBedMm', 'soffitReserveMm', 'fireSideMm', 'portalPlacement', 'bathReceiver', 'nominalSteelBearingMm',
   'opposedJointMm', 'bearingToleranceEachMm', 'steelYieldMpa', 'steelEMpa', 'permanentFactor',
@@ -77,15 +79,16 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
   if (Object.keys(value).length !== steelPrecastStageFields.length || steelPrecastStageFields.some(key => !Object.hasOwn(value, key))) {
     throw new TypeError('Steel/precast settings require exactly the authored fields; derived identities are not editable')
   }
-  if (value.schema !== 'str-steel-precast-settings/2' || typeof value.caseId !== 'string' || !value.caseId.trim()
+  if (value.schema !== 'str-steel-precast-settings/3' || typeof value.caseId !== 'string' || !value.caseId.trim()
     || !['beside-planks', 'below-planks'].includes(String(value.portalPlacement))
     || !['pier-lintel', 'direct-wall'].includes(String(value.bathReceiver))) throw new TypeError('Unsupported steel/precast case')
   for (const key of steelPrecastStageFields) {
-    if (['schema', 'layout', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
+    if (['schema', 'layout', 'portalBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
     if (typeof value[key] !== 'number' || !Number.isFinite(value[key]) || value[key] < 0) throw new TypeError(`Invalid finite nonnegative ${key}`)
   }
   const s = value as unknown as SteelPrecastSettings
   admitPrecastLayoutSettings(s.layout)
+  admitPortalBearingSettings(s.portalBearing)
   if (s.firstFflMm <= s.groundCeilingMm || s.plankDepthMm <= 0 || s.steelEMpa <= 0 || s.steelYieldMpa <= 0
     || s.deflectionRatio <= 0 || s.padstoneLengthMm <= 0 || s.padstoneWidthMm <= 0
     || s.permanentFactor < 1 || s.variableFactor < 1) throw new TypeError('Unsupported comparison dimensions or action factors')
@@ -129,8 +132,11 @@ export interface BeamModel {
 
 /** Macaulay integration: exact equilibrium and elastic deflection, constant EI, downward loads only. */
 export function analyseSimpleBeam(spanMm: number, section: SteelSection, eMpa: number,
-  loads: readonly { fromMm: number; toMm: number; knM: number }[], points: readonly { atMm: number; kn: number }[]) {
+  loads: readonly { fromMm: number; toMm: number; knM: number }[], points: readonly { atMm: number; kn: number }[],
+  supportPositionsMm: readonly [number, number] = [0, spanMm]) {
+  const [a, b] = supportPositionsMm
   if (!Number.isFinite(spanMm) || spanMm <= 0 || !Number.isFinite(eMpa) || eMpa <= 0 || !Number.isFinite(section.ixxCm4) || section.ixxCm4 <= 0
+    || ![a, b].every(Number.isFinite) || a < 0 || b > spanMm || a >= b
     || loads.some(q => ![q.fromMm, q.toMm, q.knM].every(Number.isFinite) || q.fromMm < 0 || q.toMm > spanMm || q.fromMm >= q.toMm || q.knM < 0)
     || points.some(p => ![p.atMm, p.kn].every(Number.isFinite) || p.atMm < 0 || p.atMm > spanMm || p.kn < 0)) {
     throw new TypeError('Simple beam supports finite downward loads within a positive span only')
@@ -138,27 +144,55 @@ export function analyseSimpleBeam(spanMm: number, section: SteelSection, eMpa: n
   const totalN = loads.reduce((s, q) => s + q.knM * (q.toMm - q.fromMm), 0) + points.reduce((s, p) => s + p.kn * 1000, 0)
   const momentAtLeft = loads.reduce((s, q) => s + q.knM * (q.toMm - q.fromMm) * (q.fromMm + q.toMm) / 2, 0)
     + points.reduce((s, p) => s + p.kn * 1000 * p.atMm, 0)
-  const rb = momentAtLeft / spanMm, ra = totalN - rb
+  const rb = (momentAtLeft - totalN * a) / (b - a), ra = totalN - rb
   const pos = (v: number) => Math.max(0, v)
-  const moment = (x: number) => ra * x - loads.reduce((s, q) => s + q.knM / 2 * (pos(x - q.fromMm) ** 2 - pos(x - q.toMm) ** 2), 0)
+  const moment = (x: number) => ra * pos(x - a) + rb * pos(x - b) - loads.reduce((s, q) => s + q.knM / 2 * (pos(x - q.fromMm) ** 2 - pos(x - q.toMm) ** 2), 0)
     - points.reduce((s, p) => s + p.kn * 1000 * pos(x - p.atMm), 0)
-  const shear = (x: number) => ra - loads.reduce((s, q) => s + q.knM * (pos(x - q.fromMm) - pos(x - q.toMm)), 0)
+  const shear = (x: number) => (x >= a ? ra : 0) + (x >= b ? rb : 0) - loads.reduce((s, q) => s + q.knM * (pos(x - q.fromMm) - pos(x - q.toMm)), 0)
     - points.reduce((s, p) => s + (x >= p.atMm ? p.kn * 1000 : 0), 0)
-  const integral = (x: number) => ra * x ** 3 / 6 - loads.reduce((s, q) => s + q.knM / 24 * (pos(x - q.fromMm) ** 4 - pos(x - q.toMm) ** 4), 0)
+  const integral = (x: number) => (ra * pos(x - a) ** 3 + rb * pos(x - b) ** 3) / 6 - loads.reduce((s, q) => s + q.knM / 24 * (pos(x - q.fromMm) ** 4 - pos(x - q.toMm) ** 4), 0)
     - points.reduce((s, p) => s + p.kn * 1000 / 6 * pos(x - p.atMm) ** 3, 0)
-  const c1 = -integral(spanMm) / spanMm
-  const slopeNumerator = (x: number) => ra * x ** 2 / 2 - loads.reduce((s, q) => s + q.knM / 6 * (pos(x - q.fromMm) ** 3 - pos(x - q.toMm) ** 3), 0)
+  const c1 = (integral(a) - integral(b)) / (b - a), c0 = -integral(a) - c1 * a
+  const deflection = (x: number) => (integral(x) + c1 * x + c0) / (eMpa * section.ixxCm4 * 1e4)
+  const slopeNumerator = (x: number) => (ra * pos(x - a) ** 2 + rb * pos(x - b) ** 2) / 2 - loads.reduce((s, q) => s + q.knM / 6 * (pos(x - q.fromMm) ** 3 - pos(x - q.toMm) ** 3), 0)
     - points.reduce((s, p) => s + p.kn * 1000 / 2 * pos(x - p.atMm) ** 2, 0) + c1
-  const root = (f: (x: number) => number, increasing: boolean) => {
-    let lo = 0, hi = spanMm
-    for (let i = 0; i < 64; i++) { const mid = (lo + hi) / 2; if ((f(mid) < 0) === increasing) lo = mid; else hi = mid }
+  const root = (f: (x: number) => number, left: number, right: number) => {
+    let lo = left, hi = right
+    const negativeAtLeft = f(lo) < 0
+    for (let i = 0; i < 64; i++) { const mid = (lo + hi) / 2; if ((f(mid) < 0) === negativeAtLeft) lo = mid; else hi = mid }
     return (lo + hi) / 2
   }
-  const maxMomentAtMm = root(shear, false), maxDeflectionAtMm = root(slopeNumerator, true)
+  // Each interval has constant distributed load: shear is linear and moment quadratic.
+  // Split slope searches at the exact moment zeros so overhangs and point loads cannot hide an extremum.
+  const knots = [...new Set([0, spanMm, a, b, ...loads.flatMap(q => [q.fromMm, q.toMm]), ...points.map(p => p.atMm)])].sort((x, y) => x - y)
+  const momentCandidates = [...knots], slopeKnots = [...knots]
+  for (let k = 0; k < knots.length - 1; k++) {
+    const lo = knots[k], hi = knots[k + 1], mid = (lo + hi) / 2
+    const w = loads.filter(q => q.fromMm < mid && mid < q.toMm).reduce((n, q) => n + q.knM, 0)
+    const m = moment(mid), v = shear(mid)
+    if (w > 0) {
+      const xm = mid + v / w
+      if (xm > lo && xm < hi) momentCandidates.push(xm)
+      const d = v * v + 2 * w * m
+      if (d >= 0) for (const x of [mid + (v - Math.sqrt(d)) / w, mid + (v + Math.sqrt(d)) / w]) if (x > lo && x < hi) slopeKnots.push(x)
+    } else if (v !== 0) {
+      const x = mid - m / v
+      if (x > lo && x < hi) slopeKnots.push(x)
+    }
+  }
+  slopeKnots.sort((x, y) => x - y)
+  const deflectionCandidates = [...slopeKnots]
+  for (let k = 0; k < slopeKnots.length - 1; k++) if (slopeNumerator(slopeKnots[k]) * slopeNumerator(slopeKnots[k + 1]) < 0) {
+    deflectionCandidates.push(root(slopeNumerator, slopeKnots[k], slopeKnots[k + 1]))
+  }
+  const maxMomentAtMm = momentCandidates.reduce((best, x) => Math.abs(moment(x)) > Math.abs(moment(best)) ? x : best, 0)
+  const maxDeflectionAtMm = deflectionCandidates.reduce((best, x) => Math.abs(deflection(x)) > Math.abs(deflection(best)) ? x : best, 0)
   return { reactionsKn: [ra / 1000, rb / 1000] as const, totalKn: totalN / 1000,
-    equilibriumResidualKn: (ra + rb - totalN) / 1000, momentResidualKnm: (rb * spanMm - momentAtLeft) / 1e6,
-    maximumMomentKnm: moment(maxMomentAtMm) / 1e6, maxMomentAtMm,
-    maximumDeflectionMm: Math.abs((integral(maxDeflectionAtMm) + c1 * maxDeflectionAtMm) / (eMpa * section.ixxCm4 * 1e4)), maxDeflectionAtMm }
+    equilibriumResidualKn: (ra + rb - totalN) / 1000, momentResidualKnm: (ra * a + rb * b - momentAtLeft) / 1e6,
+    maximumMomentKnm: Math.abs(moment(maxMomentAtMm)) / 1e6, maxMomentAtMm,
+    minimumSignedMomentKnm: Math.min(...momentCandidates.map(moment)) / 1e6,
+    maximumDeflectionMm: Math.abs(deflection(maxDeflectionAtMm)), maxDeflectionAtMm,
+    supportPositionsMm, supportDeflectionsMm: [deflection(a), deflection(b)] }
 }
 
 export interface SteelPrecastGeometry {
@@ -198,8 +232,9 @@ export interface SteelPrecastGeometry {
   readonly beams: readonly BeamModel[]
 }
 
-export function calculateSteelPrecast(geometry: SteelPrecastGeometry, input: unknown) {
+export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, input: unknown) {
   const s = admitSteelPrecastSettings(input)
+  const geometry = portalSupportGeometry(sourceGeometry, s)
   const precastFloor = calculatePrecastFloor(geometry, s)
   const er = geometry.eastArchReceiver
   // Shift a narrow lintel roomward only as far as necessary to keep its fire envelope out of the cold-side layers.
@@ -207,6 +242,12 @@ export function calculateSteelPrecast(geometry: SteelPrecastGeometry, input: unk
   const eastLintelAxisXMm = er.wallAxisXMm - Math.max(0, eastLintelHalfMm - er.coreWidthMm / 2)
   const screenBeam = (beam: BeamModel, extraLoads: BeamLoad[] = [], points: BeamPoint[] = []) => {
     const section = s.sections[beam.role], spanMm = Math.hypot(beam.b[0] - beam.a[0], beam.b[1] - beam.a[1])
+    const directBeam = beam.role === 'portal' && s.portalBearing.support === 'masonry-padstones'
+    const portalWall = (id: string) => geometry.floorSupportWalls.find(w => w.id === id)!
+    const bearingLengthsMm = directBeam ? [portalWall('loggia-west-weather').core[1] - beam.a[0], beam.b[0] - portalWall('loggia-east-weather').core[0]] : [0, 0]
+    const supportPositionsMm = [bearingLengthsMm[0] / 2, spanMm - bearingLengthsMm[1] / 2] as const
+    const supportSpanMm = supportPositionsMm[1] - supportPositionsMm[0]
+    const nominalSupportAreasMm2 = directBeam ? bearingLengthsMm.map(v => v * section.widthMm) : [0, 1].map(() => s.padstoneLengthMm * s.padstoneWidthMm)
     const receiverId = ({ 'stair-east-south': 'stair-edge', 'stair-east-north': 'stair-edge', 'stair-upper-header': 'stair-header',
       'east-arch-lintel': 'outer-east', 'stair-west-upper-lintel': 'outer-west', 'service-spine-bridge': 'service-spine-cap' } as Record<string, string>)[beam.id] ?? beam.id
     const receiver = precastFloor.receiverLoads.find(r => r.id === receiverId), axis = beam.a[0] === beam.b[0] ? 1 : 0
@@ -225,7 +266,7 @@ export function calculateSteelPrecast(geometry: SteelPrecastGeometry, input: unk
       variableKnM: s.roofVariableChallengeKnM2 * beam.roofTributaryMm / 1000, source: 'authored roof action challenge; not inherited roof reactions' })
     const analyse = (g: number, q: number) => analyseSimpleBeam(spanMm, section, s.steelEMpa,
       loads.map(v => ({ fromMm: v.fromMm, toMm: v.toMm, knM: g * v.permanentKnM + q * v.variableKnM })),
-      points.map(v => ({ atMm: v.atMm, kn: g * v.permanentKn + q * v.variableKn })))
+      points.map(v => ({ atMm: v.atMm, kn: g * v.permanentKn + q * v.variableKn })), supportPositionsMm)
     const permanent = analyse(1, 0), variable = analyse(0, 1), service = analyse(1, 1), ultimate = analyse(s.permanentFactor, s.variableFactor)
     const elasticModulusMm3 = 2 * section.ixxCm4 * 1e4 / section.depthMm
     const elasticStressMpa = ultimate.maximumMomentKnm * 1e6 / elasticModulusMm3
@@ -234,12 +275,12 @@ export function calculateSteelPrecast(geometry: SteelPrecastGeometry, input: unk
       floorVariableKn: floorLoads.reduce((n, r) => n + r.variableKnM * (r.toMm - r.fromMm) / 1000, 0),
       floorLoadBasis: 'located unit and closure reactions; clipped to this member span' as const,
       receiverEccentricityAndRestraintAccepted: false as const,
-      loads, points, section, spanMm, permanent, variable, service, ultimate, elasticStressMpa,
+      loads, points, section, spanMm, supportSpanMm, supportPositionsMm, nominalSupportAreasMm2, permanent, variable, service, ultimate, elasticStressMpa,
       elasticYieldRatio: elasticStressMpa / s.steelYieldMpa,
-      deflectionComparatorMm: spanMm / s.deflectionRatio,
-      deflectionRatio: service.maximumDeflectionMm / (spanMm / s.deflectionRatio),
-      nominalSupportPressureMpa: ultimate.reactionsKn.map(v => v * 1000 / (s.padstoneLengthMm * s.padstoneWidthMm)),
-      screen: elasticStressMpa <= s.steelYieldMpa && service.maximumDeflectionMm <= spanMm / s.deflectionRatio ? 'within-elastic-screen' as const : 'fails-elastic-screen' as const }
+      deflectionComparatorMm: supportSpanMm / s.deflectionRatio,
+      deflectionRatio: service.maximumDeflectionMm / (supportSpanMm / s.deflectionRatio),
+      nominalSupportPressureMpa: ultimate.reactionsKn.map((v, i) => v * 1000 / nominalSupportAreasMm2[i]),
+      screen: elasticStressMpa <= s.steelYieldMpa && service.maximumDeflectionMm <= supportSpanMm / s.deflectionRatio ? 'within-elastic-screen' as const : 'fails-elastic-screen' as const }
   }
   const beams = geometry.beams.filter(b => b.id !== 'stair-east').map(original => screenBeam(
     original.id.startsWith('entrance-') ? { ...original, role: s.layout.useWideEntranceBeams ? 'floor' : 'edge' }
@@ -252,7 +293,9 @@ export function calculateSteelPrecast(geometry: SteelPrecastGeometry, input: unk
   const plankEndTopMm = s.firstFflMm - s.finishDepthMm - s.camberReserveMm - s.settingReserveMm
   const plankEndBottomMm = plankEndTopMm - s.plankDepthMm
   const topBearingSteelTopMm = plankEndBottomMm - s.bearingBedMm
-  const portalSteelTopMm = s.portalPlacement === 'beside-planks' ? plankEndTopMm : topBearingSteelTopMm
+  const directPortal = s.portalBearing.support === 'masonry-padstones'
+  const portalSteelTopMm = s.portalPlacement === 'beside-planks'
+    ? (directPortal ? plankEndBottomMm + s.sections.portal.depthMm : plankEndTopMm) : topBearingSteelTopMm
   const portalSteelBottomMm = portalSteelTopMm - s.sections.portal.depthMm
   const portalInsulatedSoffitMm = portalSteelBottomMm - geometry.loggiaSoffitLayersMm
   const archClearanceMm = portalInsulatedSoffitMm - geometry.archOuterCrownMm
@@ -402,7 +445,13 @@ export function calculateSteelPrecast(geometry: SteelPrecastGeometry, input: unk
     && !rw.openingsXMm.some(h => rearPadXMm[0] < h[1] && rearPadXMm[1] > h[0])
     && rearPadXMm[0] <= rearSteelFootprintXMm[0] && rearPadXMm[1] >= rearSteelFootprintXMm[1]
     && s.padstoneWidthMm <= rw.coreYMm[1] - rw.coreYMm[0]
+  const portalBearings = calculatePortalBearings(sourceGeometry, geometry, s, beams, precastFloor,
+    directPortal ? portalSteelBottomMm - s.bearingBedMm : topBearingSteelTopMm)
+  const portalFinishAndSettingMarginMm = s.firstFflMm - portalSteelTopMm - s.finishDepthMm - s.settingReserveMm
   const diagnostics = [
+    ...(directPortal && !portalBearings.geometryScreen ? [{ code: 'PORTAL_PADSTONE_GEOMETRY_FAIL', message: 'The beam bearing, opposing plank clearance, finite pad or receiving wall does not fit the authored geometry.' }] : []),
+    ...(directPortal ? [{ code: 'PORTAL_PADSTONE_RESISTANCE_REQUIRED', message: 'Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified.' }] : []),
+    ...(portalFinishAndSettingMarginMm < 0 ? [{ code: 'PORTAL_FINISH_ZONE_CLASH', message: 'The portal top intrudes into the finish and setting allowances.' }] : []),
     ...(s.firstFflMm - s.groundCeilingMm < requiredOrdinaryFloorZoneMm ? [{ code: 'FLOOR_ZONE_TOO_SHALLOW', message: 'The ordinary top-bearing beam, precast and explicit allowances do not fit.' }] : []),
     ...(archClearanceMm < s.minimumArchClearanceMm ? [{ code: 'PORTAL_THERMAL_ARCH_CLASH', message: 'The insulated beam envelope conflicts with the retained arch or its clearance allowance.' }] : []),
     ...(s.sections.floor.widthMm < requiredOpposedSeatMm ? [{ code: 'OPPOSED_BEARING_TOO_NARROW', message: 'Opposed nominal seats, joint and authored setting tolerances exceed the flange width.' }] : []),
@@ -426,12 +475,13 @@ export function calculateSteelPrecast(geometry: SteelPrecastGeometry, input: unk
     { code: 'SOURCE_HOUSE_NOT_ADOPTED', message: 'This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services.' },
   ]
   return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, beams,
-    precastFloor,
+    precastFloor, portalBearings,
     section: { availableOrdinaryFloorZoneMm: s.firstFflMm - s.groundCeilingMm, requiredOrdinaryFloorZoneMm,
       ordinaryMarginMm: s.firstFflMm - s.groundCeilingMm - requiredOrdinaryFloorZoneMm,
       plankEndTopMm, plankEndBottomMm, topBearingSteelTopMm, deepestSteelBottomMm: topBearingSteelTopMm - deepestTopBearingBeamMm,
       portalSteelTopMm, portalSteelBottomMm, portalInsulatedSoffitMm, archClearanceMm,
-      portalToWallCapEnvelopeGapMm: portalSteelBottomMm - topBearingSteelTopMm,
+      portalToWallCapEnvelopeGapMm: directPortal ? null : portalSteelBottomMm - topBearingSteelTopMm,
+      portalPadstoneBedMm: directPortal ? s.bearingBedMm : null, portalFinishAndSettingMarginMm,
       capPortalConnectionAndThermalAccepted: false as const,
       ordinaryPlankGuideCamberMm: Math.max(...precastFloor.units.map(u => u.bearingSpanMm)) / 300,
       guideCamberIsNotAnAcceptanceTolerance: true as const },

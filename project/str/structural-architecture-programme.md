@@ -121,11 +121,16 @@ gates. No current structural acceptance is inferred from the old complete marker
 receivers and their gravity/lateral connections form one coherent provisional
 house without the unlocated independent sliding interface?
 
-**28 November direction:** the [ordinary steel/precast comparison](steel-precast-simplification.md)
+**29 November direction:** the [ordinary steel/precast comparison](steel-precast-simplification.md)
 is now the preferred development route under the owner's prefab and simplicity
 priorities. Its 45-unit candidate floor layout now closes geometric coverage and
 floor-layer force/moment accounting. Fifteen affected ordinary member screens
 consume the located reactions; the wide entrance beams cost 134.6 mm of clear void.
+Two widened loggia masonry cores and four repeated precast padstones now remove
+both loggia steel caps and four crossed joints. Actual bearing centres, local
+compression-only demands and the two gross wall-boundary force/moment ledgers
+are derived; the gross-strip/floor change adds 118.355 kN permanent action.
+This remains a candidate architectural and foundation consequence, not adopted mass or resistance.
 Complete actual receivers, product/penetration design, connections and ties
 before continuing bespoke joint refinements.
 Its member screens and section fit do not close the assembled-path question.
