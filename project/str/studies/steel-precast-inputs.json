@@ -1,5 +1,5 @@
 {
-  "schema": "str-steel-precast-settings/5",
+  "schema": "str-steel-precast-settings/6",
   "caseId": "ordinary-steel-precast-direct-portal-700",
   "portalBearing": {
     "schema": "str-portal-bearing-settings/1",
@@ -158,5 +158,12 @@
     "requiredRemainingBeamBearingMm": 75,
     "padstoneLengthMm": 400,
     "padstoneDepthMm": 200
+  },
+  "serviceSpineSupport": "steel-cap",
+  "bathWestPad": {
+    "lengthMm": 400,
+    "depthMm": 200,
+    "requiredNominalBearingMm": 100,
+    "requiredRemainingBearingMm": 75
   }
 }

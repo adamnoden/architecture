@@ -9,6 +9,18 @@ const request = await compile.readSteelPrecastCase()
 const baseline = await compile.steelPrecastCase(request.comparison)
 const variant = (changes: Partial<typeof request.comparison.settings>) => compile.steelPrecastCase({ ...request.comparison,
   settings: { ...request.comparison.settings, ...changes } })
+const eastNs = await variant({ caseId: 'east-ns-uncapped-long-25-camber', serviceSpineSupport: 'masonry-ns-east', camberReserveMm: 25 })
+const eastSplit = await variant({ caseId: 'east-ns-transverse-arch-cap', serviceSpineSupport: 'masonry-ns-east-split' })
+assert.equal(eastNs.precastFloor.units.length, 41)
+assert.equal(eastSplit.precastFloor.units.length, 43)
+assert.equal(eastNs.precastFloor.diagnostics.length, 0)
+assert.equal(eastSplit.precastFloor.diagnostics.length, 0)
+assert.ok(eastSplit.transverseCapBoundary?.geometry.finitePierGeometryScreen)
+assert.equal(eastSplit.transverseCapBoundary!.erection.allSampledGlobalCompressionEquilibriaAvailable, false)
+assert.ok(eastSplit.upperWallFloor.productDemands.every(p => p.ultimate.maximumMomentKnm < 17))
+assert.ok(Math.abs(eastSplit.transverseCapBoundary!.permanentForceResidualKn) < 1e-9)
+assert.ok(eastSplit.transverseCapBoundary!.permanentFirstMomentResidualKnm.every(v => Math.abs(v) < 1e-9))
+assert.deepEqual(eastNs.upperWallFloor.inventory.inventoryFirstMomentsKnm, eastSplit.upperWallFloor.inventory.inventoryFirstMomentsKnm)
 const shallow = await variant({ caseId: 'retained-350-floor-zone', firstFflMm: baseline.geometry.referenceFirstFflMm })
 const stackedPortal = await variant({ caseId: 'portal-below-planks', portalPlacement: 'below-planks' })
 const overload = await variant({ caseId: 'adverse-floor-action', imposedLoadKnM2: 50 })
@@ -87,7 +99,12 @@ const outcome = (r: typeof baseline) => ({ caseId: r.caseId, section: r.section,
     contactsRemainCompression: r.stability.allPlacementContactsRemainCompression, structuralAndErectionAcceptance: false },
   diagnostics: r.diagnostics, source: r.source })
 const { drawings, ...record } = baseline
+const withoutDrawings = (r: typeof baseline) => { const { drawings, ...record } = r; return record }
 const outputs = new Map([
+  ['steel-precast-east-ns.json', JSON.stringify(withoutDrawings(eastNs), null, 2) + '\n'],
+  ['steel-precast-east-split.json', JSON.stringify(withoutDrawings(eastSplit), null, 2) + '\n'],
+  ['steel-precast-east-ns-units.svg', renderDrawingSceneV2Svg(eastNs.drawings.units)],
+  ['steel-precast-east-split-units.svg', renderDrawingSceneV2Svg(eastSplit.drawings.units)],
   ['steel-precast-comparison.json', JSON.stringify({ ...record, adverseCases: [outcome(shallow), outcome(stackedPortal), outcome(overload), outcome(directBath), outcome(narrow), outcome(narrowWall), outcome(heavierFlight), outcome(shortStairPad), outcome(shortStairPocket), outcome(shortStairSeat)],
     changedModuleCase: outcome(changedModule), steelCapControl: outcome(steelCaps), fullWidthPadControl: outcome(fullWidthPad),
     steelSillControl: outcome(steelSill), heavierDirectStairControl: outcome(heavierDirectStair),

@@ -2,7 +2,7 @@
   "schema": "str-steel-precast-result/1",
   "caseId": "ordinary-steel-precast-direct-portal-700",
   "settings": {
-    "schema": "str-steel-precast-settings/5",
+    "schema": "str-steel-precast-settings/6",
     "caseId": "ordinary-steel-precast-direct-portal-700",
     "portalBearing": {
       "schema": "str-portal-bearing-settings/1",
@@ -161,6 +161,13 @@
       "requiredRemainingBeamBearingMm": 75,
       "padstoneLengthMm": 400,
       "padstoneDepthMm": 200
+    },
+    "serviceSpineSupport": "steel-cap",
+    "bathWestPad": {
+      "lengthMm": 400,
+      "depthMm": 200,
+      "requiredNominalBearingMm": 100,
+      "requiredRemainingBearingMm": 75
     }
   },
   "geometry": {
@@ -570,6 +577,369 @@
           9370
         ],
         "holes": []
+      }
+    ],
+    "upperWalls": [
+      {
+        "id": "bed2-east",
+        "a": [
+          4800,
+          0
+        ],
+        "b": [
+          4800,
+          2650
+        ],
+        "core": [
+          4730,
+          4870
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "bed2-north-main",
+        "a": [
+          2817.5,
+          2650
+        ],
+        "b": [
+          4800,
+          2650
+        ],
+        "core": [
+          2580,
+          2720
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "bed2-L-return",
+        "a": [
+          2817.5,
+          2650
+        ],
+        "b": [
+          2817.5,
+          3247.5
+        ],
+        "core": [
+          2747.5,
+          2887.5
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "bed2-L-north",
+        "a": [
+          0,
+          3247.5
+        ],
+        "b": [
+          2817.5,
+          3247.5
+        ],
+        "core": [
+          3177.5,
+          3317.5
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "bed3-west",
+        "a": [
+          7200,
+          0
+        ],
+        "b": [
+          7200,
+          2650
+        ],
+        "core": [
+          7130,
+          7270
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "bed3-north-main",
+        "a": [
+          7200,
+          2650
+        ],
+        "b": [
+          9300,
+          2650
+        ],
+        "core": [
+          2580,
+          2720
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "wet-spine",
+        "a": [
+          9300,
+          2650
+        ],
+        "b": [
+          9300,
+          6500
+        ],
+        "core": [
+          9230,
+          9370
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "bed3-L-north",
+        "a": [
+          9300,
+          3700
+        ],
+        "b": [
+          12000,
+          3700
+        ],
+        "core": [
+          3630,
+          3770
+        ],
+        "faceFinish": [
+          27,
+          30
+        ]
+      },
+      {
+        "id": "bath-north",
+        "a": [
+          9300,
+          6500
+        ],
+        "b": [
+          12000,
+          6500
+        ],
+        "core": [
+          6430,
+          6570
+        ],
+        "faceFinish": [
+          30,
+          30
+        ]
+      },
+      {
+        "id": "rear-west",
+        "a": [
+          2902.5,
+          8852.5
+        ],
+        "b": [
+          4377.5,
+          8852.5
+        ],
+        "core": [
+          8782.5,
+          8922.5
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "rear-west-return",
+        "a": [
+          4377.5,
+          8012.5
+        ],
+        "b": [
+          4377.5,
+          8852.5
+        ],
+        "core": [
+          4307.5,
+          4447.5
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "rear-east",
+        "a": [
+          7552.5,
+          8290
+        ],
+        "b": [
+          9300,
+          8290
+        ],
+        "core": [
+          8182.5,
+          8397.5
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "rear-divider",
+        "a": [
+          7622.5,
+          8167.5
+        ],
+        "b": [
+          7622.5,
+          12000
+        ],
+        "core": [
+          7552.5,
+          7692.5
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "rear-wet-east",
+        "a": [
+          2902.5,
+          8852.5
+        ],
+        "b": [
+          2902.5,
+          12000
+        ],
+        "core": [
+          2832.5,
+          2972.5
+        ],
+        "faceFinish": [
+          27,
+          27
+        ]
+      },
+      {
+        "id": "wet-spine-principal",
+        "a": [
+          9300,
+          6500
+        ],
+        "b": [
+          9300,
+          8290
+        ],
+        "core": [
+          9230,
+          9370
+        ],
+        "faceFinish": [
+          27,
+          30
+        ]
+      },
+      {
+        "id": "rear-east-principal",
+        "a": [
+          9300,
+          8290
+        ],
+        "b": [
+          12000,
+          8290
+        ],
+        "core": [
+          8182.5,
+          8397.5
+        ],
+        "faceFinish": [
+          30,
+          27
+        ]
+      },
+      {
+        "id": "rear-wet-south",
+        "a": [
+          0,
+          8852.5
+        ],
+        "b": [
+          2902.5,
+          8852.5
+        ],
+        "core": [
+          8782.5,
+          8922.5
+        ],
+        "faceFinish": [
+          27,
+          30
+        ]
+      }
+    ],
+    "serviceRiserReservationXYWHMm": [
+      9400,
+      4700,
+      550,
+      700
+    ],
+    "easternFloorPenetrationRequirements": [
+      {
+        "id": "plant-riser-proposed-trimmed-aperture",
+        "rectXYXYMm": [
+          9440,
+          4760,
+          9905,
+          5305
+        ],
+        "status": "New trimmed-opening structural proposal, not permission to drill, not inherited three-bore acceptance. Complete230 clamp/tool envelopes are above/below slab and used one at a time, not six floor circles. Old south100plinths overlap the opening40: real rim/frame feet MUST be redesigned before fit acceptance; no support removed for service. Exact seals/fire/weather/vapour boundaries remain independent."
+      },
+      {
+        "id": "family-bath-formed-port-requirement",
+        "rectXYXYMm": [
+          10895,
+          4095,
+          11005,
+          4205
+        ],
+        "status": "100EoffsetisAUTHORREQUIREMENT, notnativeholeorprovenwastepart. STRformedopening/rebar/support/lining/sealqualificationrequired; nodrillingpermission."
+      },
+      {
+        "id": "family-wet-room-port-trial",
+        "rectXYXYMm": [
+          11352.5,
+          6180,
+          11512.5,
+          6340
+        ],
+        "status": "Shared MAT/IAS/HAD trial only; no selected pan/outlet/door or port acceptance."
       }
     ],
     "floorLiningDepthMm": 27,
@@ -1158,6 +1528,8 @@
       "floorReceiverId": null,
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -1333,6 +1705,8 @@
       "floorReceiverId": null,
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -1508,6 +1882,8 @@
       "floorReceiverId": "rear-wet",
       "floorPermanentKn": 29.86067623775401,
       "floorVariableKn": 11.399781171728824,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -1781,6 +2157,8 @@
       "floorReceiverId": "entrance-west",
       "floorPermanentKn": 14.933832399207645,
       "floorVariableKn": 5.55519397151814,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -2026,6 +2404,8 @@
       "floorReceiverId": "entrance-east",
       "floorPermanentKn": 15.516330000000002,
       "floorVariableKn": 5.778549999999998,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -2271,6 +2651,8 @@
       "floorReceiverId": "bath-north",
       "floorPermanentKn": 4.268969856000006,
       "floorVariableKn": 1.2025267200000018,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -2446,6 +2828,8 @@
       "floorReceiverId": "stair-edge",
       "floorPermanentKn": 16.301263153068213,
       "floorVariableKn": 6.022680148137029,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -2746,6 +3130,8 @@
       "floorReceiverId": "stair-edge",
       "floorPermanentKn": 5.56784705701608,
       "floorVariableKn": 2.101264787773689,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -2963,6 +3349,8 @@
       "floorReceiverId": "stair-header",
       "floorPermanentKn": 8.317375123499994,
       "floorVariableKn": 3.061250819999999,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -3208,6 +3596,8 @@
       "floorReceiverId": null,
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -3389,6 +3779,8 @@
       "floorReceiverId": "study-north-cap",
       "floorPermanentKn": 26.63389924159734,
       "floorVariableKn": 10.15494866624268,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -3683,6 +4075,8 @@
       "floorReceiverId": "outer-east",
       "floorPermanentKn": 9.601847684841035,
       "floorVariableKn": 3.675637450249029,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -3907,6 +4301,8 @@
       "floorReceiverId": "outer-west",
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -4089,6 +4485,8 @@
       "floorReceiverId": "service-spine-cap",
       "floorPermanentKn": 14.452751491627355,
       "floorVariableKn": 5.524715134124667,
+      "remappedFloorPermanentKn": 0,
+      "remappedFloorVariableKn": 0,
       "floorLoadBasis": "located unit and closure reactions; clipped to this member span",
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
@@ -34324,6 +34722,1006 @@
     },
     "structuralAcceptance": false
   },
+  "masonryServiceSpine": null,
+  "upperWallFloor": {
+    "schema": "str-east-upper-wall-transfer/1",
+    "scope": "Gross source wall portions on eastern factory bodies and associated grouted joints. No opening/intersection deductions; selected height/density budgets. Other wall portions, direct upper-wall beams, roof and complete house mass are separate.",
+    "axisDomainXYXYMm": [
+      9300,
+      332.5,
+      11667.5,
+      8290
+    ],
+    "walls": [
+      {
+        "id": "wet-spine",
+        "alongAxis": 1,
+        "axisNormalMm": 9300,
+        "extentMm": [
+          2650,
+          6500
+        ],
+        "coreMm": [
+          9230,
+          9370
+        ],
+        "faceFinishMm": [
+          27,
+          27
+        ],
+        "heightBudgetMm": 3100,
+        "lineKnM": 12.895999999999999,
+        "normalCentroidMm": 9300,
+        "grossPermanentKn": 49.6496,
+        "grossCentroidXYMm": [
+          9300,
+          4575
+        ],
+        "supported": [],
+        "directRemainder": [
+          {
+            "extentMm": [
+              2650,
+              6500
+            ],
+            "permanentKn": 49.6496,
+            "atXYMm": [
+              9300,
+              4575
+            ],
+            "collinearReceiverCandidates": [
+              "service-spine-cap"
+            ],
+            "actualReceiverAndStrengthAccepted": false
+          }
+        ]
+      },
+      {
+        "id": "bed3-L-north",
+        "alongAxis": 0,
+        "axisNormalMm": 3700,
+        "extentMm": [
+          9300,
+          11667.5
+        ],
+        "coreMm": [
+          3630,
+          3770
+        ],
+        "faceFinishMm": [
+          27,
+          30
+        ],
+        "heightBudgetMm": 3100,
+        "lineKnM": 13.081999999999999,
+        "normalCentroidMm": 3701.400473933649,
+        "grossPermanentKn": 30.971635,
+        "grossCentroidXYMm": [
+          10483.75,
+          3701.400473933649
+        ],
+        "supported": [
+          {
+            "wallId": "bed3-L-north",
+            "partId": "east-south/P3",
+            "partKind": "factory-unit",
+            "extentMm": [
+              9310,
+              11667.5
+            ],
+            "lineKnM": 13.081999999999999,
+            "forceKn": 30.840815,
+            "atXYMm": [
+              10488.75,
+              3701.400473933649
+            ],
+            "unitLoading": "distributed",
+            "normalExtentMm": [
+              9310,
+              11667.5
+            ],
+            "receiverLoading": "point",
+            "receiverCrossMm": [
+              3701.400473933649,
+              3701.400473933649
+            ],
+            "reactions": [
+              {
+                "supportId": "service-spine-cap",
+                "bearingCentreMm": 9368.65,
+                "crossMm": [
+                  3701.400473933649,
+                  3701.400473933649
+                ],
+                "crossCentreMm": 3701.400473933649,
+                "forceKn": 15.681942374991767
+              },
+              {
+                "supportId": "outer-east",
+                "bearingCentreMm": 11647.5,
+                "crossMm": [
+                  3701.400473933649,
+                  3701.400473933649
+                ],
+                "crossCentreMm": 3701.400473933649,
+                "forceKn": 15.15887262500823
+              }
+            ]
+          }
+        ],
+        "directRemainder": [
+          {
+            "extentMm": [
+              9300,
+              9310
+            ],
+            "permanentKn": 0.13082,
+            "atXYMm": [
+              9305,
+              3701.400473933649
+            ],
+            "collinearReceiverCandidates": [],
+            "actualReceiverAndStrengthAccepted": false
+          }
+        ]
+      },
+      {
+        "id": "bath-north",
+        "alongAxis": 0,
+        "axisNormalMm": 6500,
+        "extentMm": [
+          9300,
+          11667.5
+        ],
+        "coreMm": [
+          6430,
+          6570
+        ],
+        "faceFinishMm": [
+          30,
+          30
+        ],
+        "heightBudgetMm": 3100,
+        "lineKnM": 13.267999999999999,
+        "normalCentroidMm": 6500.000000000001,
+        "grossPermanentKn": 31.41199,
+        "grossCentroidXYMm": [
+          10483.75,
+          6500.000000000001
+        ],
+        "supported": [],
+        "directRemainder": [
+          {
+            "extentMm": [
+              9300,
+              11661.6
+            ],
+            "permanentKn": 31.333708800000004,
+            "atXYMm": [
+              10480.8,
+              6500.000000000001
+            ],
+            "collinearReceiverCandidates": [
+              "bath-north"
+            ],
+            "actualReceiverAndStrengthAccepted": false
+          },
+          {
+            "extentMm": [
+              11661.6,
+              11667.5
+            ],
+            "permanentKn": 0.07828119999999517,
+            "atXYMm": [
+              11664.55,
+              6500.000000000001
+            ],
+            "collinearReceiverCandidates": [],
+            "actualReceiverAndStrengthAccepted": false
+          }
+        ]
+      },
+      {
+        "id": "wet-spine-principal",
+        "alongAxis": 1,
+        "axisNormalMm": 9300,
+        "extentMm": [
+          6500,
+          8290
+        ],
+        "coreMm": [
+          9230,
+          9370
+        ],
+        "faceFinishMm": [
+          27,
+          30
+        ],
+        "heightBudgetMm": 3100,
+        "lineKnM": 13.081999999999999,
+        "normalCentroidMm": 9301.40047393365,
+        "grossPermanentKn": 23.41678,
+        "grossCentroidXYMm": [
+          9301.40047393365,
+          7395
+        ],
+        "supported": [],
+        "directRemainder": [
+          {
+            "extentMm": [
+              6500,
+              8290
+            ],
+            "permanentKn": 23.41678,
+            "atXYMm": [
+              9301.40047393365,
+              7395
+            ],
+            "collinearReceiverCandidates": [
+              "service-spine-cap"
+            ],
+            "actualReceiverAndStrengthAccepted": false
+          }
+        ]
+      },
+      {
+        "id": "rear-east-principal",
+        "alongAxis": 0,
+        "axisNormalMm": 8290,
+        "extentMm": [
+          9300,
+          11667.5
+        ],
+        "coreMm": [
+          8182.5,
+          8397.5
+        ],
+        "faceFinishMm": [
+          30,
+          27
+        ],
+        "heightBudgetMm": 3100,
+        "lineKnM": 18.197,
+        "normalCentroidMm": 8288.609880749575,
+        "grossPermanentKn": 43.0813975,
+        "grossCentroidXYMm": [
+          10483.75,
+          8288.609880749575
+        ],
+        "supported": [],
+        "directRemainder": [
+          {
+            "extentMm": [
+              9300,
+              11667.5
+            ],
+            "permanentKn": 43.0813975,
+            "atXYMm": [
+              10483.75,
+              8288.609880749575
+            ],
+            "collinearReceiverCandidates": [
+              "rear-east"
+            ],
+            "actualReceiverAndStrengthAccepted": false
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "wallId": "bed3-L-north",
+        "partId": "east-south/P3",
+        "partKind": "factory-unit",
+        "extentMm": [
+          9310,
+          11667.5
+        ],
+        "lineKnM": 13.081999999999999,
+        "forceKn": 30.840815,
+        "atXYMm": [
+          10488.75,
+          3701.400473933649
+        ],
+        "unitLoading": "distributed",
+        "normalExtentMm": [
+          9310,
+          11667.5
+        ],
+        "receiverLoading": "point",
+        "receiverCrossMm": [
+          3701.400473933649,
+          3701.400473933649
+        ],
+        "reactions": [
+          {
+            "supportId": "service-spine-cap",
+            "bearingCentreMm": 9368.65,
+            "crossMm": [
+              3701.400473933649,
+              3701.400473933649
+            ],
+            "crossCentreMm": 3701.400473933649,
+            "forceKn": 15.681942374991767
+          },
+          {
+            "supportId": "outer-east",
+            "bearingCentreMm": 11647.5,
+            "crossMm": [
+              3701.400473933649,
+              3701.400473933649
+            ],
+            "crossCentreMm": 3701.400473933649,
+            "forceKn": 15.15887262500823
+          }
+        ]
+      }
+    ],
+    "receiverLoads": [
+      {
+        "id": "bed3-L-north/east-south/P3/service-spine-cap",
+        "wallId": "bed3-L-north",
+        "partId": "east-south/P3",
+        "supportId": "service-spine-cap",
+        "kind": "point",
+        "crossMm": [
+          3701.400473933649,
+          3701.400473933649
+        ],
+        "crossCentreMm": 3701.400473933649,
+        "bearingCentreMm": 9368.65,
+        "permanentKn": 15.681942374991767,
+        "variableKn": 0
+      },
+      {
+        "id": "bed3-L-north/east-south/P3/outer-east",
+        "wallId": "bed3-L-north",
+        "partId": "east-south/P3",
+        "supportId": "outer-east",
+        "kind": "point",
+        "crossMm": [
+          3701.400473933649,
+          3701.400473933649
+        ],
+        "crossCentreMm": 3701.400473933649,
+        "bearingCentreMm": 11647.5,
+        "permanentKn": 15.15887262500823,
+        "variableKn": 0
+      }
+    ],
+    "productDemands": [
+      {
+        "id": "east-south/P1",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [],
+        "permanent": {
+          "reactionsKn": [
+            7.414964099216708,
+            7.3588859007832905
+          ],
+          "totalKn": 14.773849999999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -3.725290298461914e-15,
+          "maximumMomentKnm": 4.007718415105237,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 7.052037899216709,
+          "minimumSignedMomentKnm": -0.010642810814999869
+        },
+        "variable": {
+          "reactionsKn": [
+            2.8519092689295036,
+            2.8303407310704967
+          ],
+          "totalKn": 5.68225,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 1.5414301596558602,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 2.7123222689295043,
+          "minimumSignedMomentKnm": -0.0040933887749999495
+        },
+        "ultimate": {
+          "reactionsKn": [
+            14.28806543733681,
+            14.180007062663188
+          ],
+          "totalKn": 28.468072499999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.722565099875858,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 13.588734567336815,
+          "minimumSignedMomentKnm": -0.020507877762749746
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            14.28806543733681,
+            14.180007062663188
+          ],
+          "totalKn": 28.468072499999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.722565099875858,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 13.588734567336815,
+          "minimumSignedMomentKnm": -0.020507877762749746
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      },
+      {
+        "id": "east-south/P2",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [],
+        "permanent": {
+          "reactionsKn": [
+            7.414964099216708,
+            7.3588859007832905
+          ],
+          "totalKn": 14.773849999999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -3.725290298461914e-15,
+          "maximumMomentKnm": 4.007718415105237,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 7.052037899216709,
+          "minimumSignedMomentKnm": -0.010642810814999869
+        },
+        "variable": {
+          "reactionsKn": [
+            2.8519092689295036,
+            2.8303407310704967
+          ],
+          "totalKn": 5.68225,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 1.5414301596558602,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 2.7123222689295043,
+          "minimumSignedMomentKnm": -0.0040933887749999495
+        },
+        "ultimate": {
+          "reactionsKn": [
+            14.28806543733681,
+            14.180007062663188
+          ],
+          "totalKn": 28.468072499999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.722565099875858,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 13.588734567336815,
+          "minimumSignedMomentKnm": -0.020507877762749746
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            14.28806543733681,
+            14.180007062663188
+          ],
+          "totalKn": 28.468072499999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.722565099875858,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 13.588734567336815,
+          "minimumSignedMomentKnm": -0.020507877762749746
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      },
+      {
+        "id": "east-south/P3",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [
+          "bed3-L-north/east-south/P3"
+        ],
+        "permanent": {
+          "reactionsKn": [
+            23.09690647420847,
+            22.517758525791525
+          ],
+          "totalKn": 45.614664999999995,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 12.487273251020254,
+          "maxMomentAtMm": 1198.5940048888672,
+          "maximumShearKn": 21.966720974208478,
+          "minimumSignedMomentKnm": -0.03314268978749958
+        },
+        "variable": {
+          "reactionsKn": [
+            2.8519092689295036,
+            2.8303407310704967
+          ],
+          "totalKn": 5.68225,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 1.5414301596558602,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 2.7123222689295043,
+          "minimumSignedMomentKnm": -0.0040933887749999495
+        },
+        "ultimate": {
+          "reactionsKn": [
+            35.45868764357571,
+            34.64448510642429
+          ],
+          "totalKn": 70.10317275,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -1.4901161193847656e-14,
+          "maximumMomentKnm": 19.169963974785816,
+          "maxMomentAtMm": 1198.556258972628,
+          "maximumShearKn": 33.723556718575715,
+          "minimumSignedMomentKnm": -0.05088271437562437
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            14.28806543733681,
+            14.180007062663188
+          ],
+          "totalKn": 28.468072499999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.722565099875858,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 13.588734567336815,
+          "minimumSignedMomentKnm": -0.020507877762749746
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      },
+      {
+        "id": "east-south/P4",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [],
+        "permanent": {
+          "reactionsKn": [
+            7.414964099216708,
+            7.3588859007832905
+          ],
+          "totalKn": 14.773849999999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -3.725290298461914e-15,
+          "maximumMomentKnm": 4.007718415105237,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 7.052037899216709,
+          "minimumSignedMomentKnm": -0.010642810814999869
+        },
+        "variable": {
+          "reactionsKn": [
+            2.8519092689295036,
+            2.8303407310704967
+          ],
+          "totalKn": 5.68225,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 1.5414301596558602,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 2.7123222689295043,
+          "minimumSignedMomentKnm": -0.0040933887749999495
+        },
+        "ultimate": {
+          "reactionsKn": [
+            14.28806543733681,
+            14.180007062663188
+          ],
+          "totalKn": 28.468072499999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.722565099875858,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 13.588734567336815,
+          "minimumSignedMomentKnm": -0.020507877762749746
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            14.28806543733681,
+            14.180007062663188
+          ],
+          "totalKn": 28.468072499999998,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.722565099875858,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 13.588734567336815,
+          "minimumSignedMomentKnm": -0.020507877762749746
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      },
+      {
+        "id": "east-south/P5",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [],
+        "permanent": {
+          "reactionsKn": [
+            3.801571089858922,
+            3.7728204101410827
+          ],
+          "totalKn": 7.574391500000005,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 2.054713449626645,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 3.6155027918589235,
+          "minimumSignedMomentKnm": -0.005456452838849936
+        },
+        "variable": {
+          "reactionsKn": [
+            1.462142726868816,
+            1.4510847731311858
+          ],
+          "totalKn": 2.913227500000002,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 0.7902744037025551,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 1.3905779968688163,
+          "minimumSignedMomentKnm": -0.0020986357072499753
+        },
+        "ultimate": {
+          "reactionsKn": [
+            7.32533506161277,
+            7.26993471338724
+          ],
+          "totalKn": 14.595269775000009,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -3.725290298461914e-15,
+          "maximumMomentKnm": 3.9592747625498044,
+          "maxMomentAtMm": 1198.2812054325648,
+          "maximumShearKn": 6.966795764312772,
+          "minimumSignedMomentKnm": -0.010514164893322377
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            7.32533506161277,
+            7.26993471338724
+          ],
+          "totalKn": 14.595269775000009,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -3.725290298461914e-15,
+          "maximumMomentKnm": 3.9592747625498044,
+          "maxMomentAtMm": 1198.2812054325648,
+          "maximumShearKn": 6.966795764312772,
+          "minimumSignedMomentKnm": -0.010514164893322377
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      },
+      {
+        "id": "east-south/P6",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [],
+        "permanent": {
+          "reactionsKn": [
+            3.801571089858922,
+            3.7728204101410827
+          ],
+          "totalKn": 7.574391500000005,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 2.054713449626645,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 3.6155027918589235,
+          "minimumSignedMomentKnm": -0.005456452838849936
+        },
+        "variable": {
+          "reactionsKn": [
+            1.462142726868816,
+            1.4510847731311858
+          ],
+          "totalKn": 2.913227500000002,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 0.7902744037025551,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 1.3905779968688163,
+          "minimumSignedMomentKnm": -0.0020986357072499753
+        },
+        "ultimate": {
+          "reactionsKn": [
+            7.32533506161277,
+            7.26993471338724
+          ],
+          "totalKn": 14.595269775000009,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -3.725290298461914e-15,
+          "maximumMomentKnm": 3.9592747625498044,
+          "maxMomentAtMm": 1198.2812054325648,
+          "maximumShearKn": 6.966795764312772,
+          "minimumSignedMomentKnm": -0.010514164893322377
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            7.32533506161277,
+            7.26993471338724
+          ],
+          "totalKn": 14.595269775000009,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -3.725290298461914e-15,
+          "maximumMomentKnm": 3.9592747625498044,
+          "maxMomentAtMm": 1198.2812054325648,
+          "maximumShearKn": 6.966795764312772,
+          "minimumSignedMomentKnm": -0.010514164893322377
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      },
+      {
+        "id": "east-bath-north/P1",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [],
+        "permanent": {
+          "reactionsKn": [
+            5.117882994026588,
+            5.079177255973406
+          ],
+          "totalKn": 10.197060249999993,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 1.862645149230957e-15,
+          "maximumMomentKnm": 2.7661676640728428,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 4.86738767102659,
+          "minimumSignedMomentKnm": -0.007345775346974905
+        },
+        "variable": {
+          "reactionsKn": [
+            1.9684165361640724,
+            1.9535297138359253
+          ],
+          "totalKn": 3.9219462499999977,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 9.313225746154785e-16,
+          "maximumMomentKnm": 1.063910640028017,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 1.872072181164073,
+          "minimumSignedMomentKnm": -0.002825298210374963
+        },
+        "ultimate": {
+          "reactionsKn": [
+            9.861766846182002,
+            9.787183866317982
+          ],
+          "totalKn": 19.648950712499985,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 5.330192306540363,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 9.379081627632004,
+          "minimumSignedMomentKnm": -0.014154744033978563
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            9.861766846182002,
+            9.787183866317982
+          ],
+          "totalKn": 19.648950712499985,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 5.330192306540363,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 9.379081627632004,
+          "minimumSignedMomentKnm": -0.014154744033978563
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      },
+      {
+        "id": "east-bath-north/P2",
+        "lengthMm": 2387.5,
+        "bearingSpanMm": 2278.8500000000004,
+        "wallActionIds": [],
+        "permanent": {
+          "reactionsKn": [
+            5.117882994026594,
+            5.079177255973412
+          ],
+          "totalKn": 10.197060250000005,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 2.766167664072846,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 4.867387671026596,
+          "minimumSignedMomentKnm": -0.007345775346974914
+        },
+        "variable": {
+          "reactionsKn": [
+            1.9684165361640744,
+            1.9535297138359273
+          ],
+          "totalKn": 3.9219462500000017,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 9.313225746154785e-16,
+          "maximumMomentKnm": 1.0639106400280178,
+          "maxMomentAtMm": 1198.2812054325643,
+          "maximumShearKn": 1.8720721811640748,
+          "minimumSignedMomentKnm": -0.0028252982103749665
+        },
+        "ultimate": {
+          "reactionsKn": [
+            9.861766846182014,
+            9.787183866317996
+          ],
+          "totalKn": 19.64895071250001,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 5.330192306540371,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 9.379081627632017,
+          "minimumSignedMomentKnm": -0.01415474403397858
+        },
+        "floorOnlyUltimateControl": {
+          "reactionsKn": [
+            9.861766846182014,
+            9.787183866317996
+          ],
+          "totalKn": 19.64895071250001,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 5.330192306540371,
+          "maxMomentAtMm": 1198.2812054325645,
+          "maximumShearKn": 9.379081627632017,
+          "minimumSignedMomentKnm": -0.01415474403397858
+        },
+        "stiffnessPrestressShearAndResistanceAccepted": false,
+        "adjacentJointLoadRedistributionIncluded": false
+      }
+    ],
+    "inventory": {
+      "grossPermanentKn": 178.5314025,
+      "spanningPermanentKn": 30.840815,
+      "directRemainderPermanentKn": 147.6905875,
+      "forceResidualKn": -2.842170943040401e-14,
+      "inventoryFirstMomentsKnm": [
+        1785.219058224375,
+        1076.2152645625001
+      ],
+      "firstMomentResidualKnm": [
+        0,
+        0
+      ],
+      "directRemainderIsNotAnAcceptedLoadPath": true
+    },
+    "gravity": {
+      "appliedKn": 30.840815,
+      "reactedKn": 30.840815,
+      "appliedFirstMomentsKnm": [
+        323.48159833125004,
+        114.15420725749999
+      ],
+      "reactedFirstMomentsKnm": [
+        323.48159833125,
+        114.15420725749999
+      ],
+      "forceResidualKn": 0,
+      "firstMomentResidualKnm": [
+        -5.684341886080802e-14,
+        0
+      ]
+    },
+    "floorLayerMassChanged": false,
+    "wholeHouseWallInventoryJoined": false,
+    "productAndJointLoadTransferAccepted": false,
+    "receiverActionsJoinedToSteelComparison": false
+  },
+  "servicePenetrations": [
+    {
+      "id": "plant-riser-proposed-trimmed-aperture",
+      "rectXYXYMm": [
+        9440,
+        4760,
+        9905,
+        5305
+      ],
+      "status": "New trimmed-opening structural proposal, not permission to drill, not inherited three-bore acceptance. Complete230 clamp/tool envelopes are above/below slab and used one at a time, not six floor circles. Old south100plinths overlap the opening40: real rim/frame feet MUST be redesigned before fit acceptance; no support removed for service. Exact seals/fire/weather/vapour boundaries remain independent.",
+      "boundingRectangleIntersectionOnly": true,
+      "bodyIntersections": [
+        {
+          "unitId": "east-south/P4",
+          "intersectionXYXYMm": [
+            9440,
+            4760,
+            9905,
+            5127.5
+          ],
+          "requirementEdgeToBodyEdgesMm": [
+            130,
+            822.5,
+            1792.5,
+            -177.5
+          ],
+          "prestressCuttingAndTrimmerAccepted": false
+        },
+        {
+          "unitId": "east-south/P5",
+          "intersectionXYXYMm": [
+            9440,
+            5137.5,
+            9905,
+            5305
+          ],
+          "requirementEdgeToBodyEdgesMm": [
+            130,
+            -377.5,
+            1792.5,
+            442.60000000000036
+          ],
+          "prestressCuttingAndTrimmerAccepted": false
+        }
+      ],
+      "openingMassDeducted": false,
+      "productOpeningAndServiceBoundaryAccepted": false
+    },
+    {
+      "id": "family-bath-formed-port-requirement",
+      "rectXYXYMm": [
+        10895,
+        4095,
+        11005,
+        4205
+      ],
+      "status": "100EoffsetisAUTHORREQUIREMENT, notnativeholeorprovenwastepart. STRformedopening/rebar/support/lining/sealqualificationrequired; nodrillingpermission.",
+      "boundingRectangleIntersectionOnly": true,
+      "bodyIntersections": [
+        {
+          "unitId": "east-south/P4",
+          "intersectionXYXYMm": [
+            10895,
+            4095,
+            11005,
+            4205
+          ],
+          "requirementEdgeToBodyEdgesMm": [
+            1585,
+            157.5,
+            692.5,
+            922.5
+          ],
+          "prestressCuttingAndTrimmerAccepted": false
+        }
+      ],
+      "openingMassDeducted": false,
+      "productOpeningAndServiceBoundaryAccepted": false
+    },
+    {
+      "id": "family-wet-room-port-trial",
+      "rectXYXYMm": [
+        11352.5,
+        6180,
+        11512.5,
+        6340
+      ],
+      "status": "Shared MAT/IAS/HAD trial only; no selected pan/outlet/door or port acceptance.",
+      "boundingRectangleIntersectionOnly": true,
+      "bodyIntersections": [
+        {
+          "unitId": "east-south/P6",
+          "intersectionXYXYMm": [
+            11352.5,
+            6180,
+            11512.5,
+            6340
+          ],
+          "requirementEdgeToBodyEdgesMm": [
+            2042.5,
+            422.39999999999964,
+            185,
+            27.700000000000728
+          ],
+          "prestressCuttingAndTrimmerAccepted": false
+        }
+      ],
+      "openingMassDeducted": false,
+      "productOpeningAndServiceBoundaryAccepted": false
+    }
+  ],
+  "transverseCapBoundary": null,
   "section": {
     "availableOrdinaryFloorZoneMm": 700,
     "requiredOrdinaryFloorZoneMm": 664.6,
@@ -34704,6 +36102,10 @@
   },
   "diagnostics": [
     {
+      "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+      "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+    },
+    {
       "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
       "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
     },
@@ -34748,23 +36150,28 @@
   },
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-    "caseDigest": "666ae42f43a119395a8e8ec575ea606f86bbc5196f86c4a1911cef5f702d1d0e",
+    "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+    "caseDigest": "19dfbde364ce09761dae42aadb1eb7ce75655abf62ef04d2ee94040f342e8844",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
-      "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-      "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+      "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+      "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-      "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-      "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+      "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+      "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-      "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+      "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+      "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+      "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+      "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
     }
   },
   "adverseCases": [
@@ -37646,6 +39053,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -37696,23 +39107,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "b1970e6dc5adcccf520f5da316a1f6f5e426a5048ab7d0f9d56308f9395e9d06",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "7fa96af9400dac9379511b45b4064f2f811da0da1e81aa8743b68aa6d3d716d3",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -40594,6 +42010,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -40636,23 +42056,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "d763867c9bf785ded2b149ea8626f42f11f2fb39ad122c8f7f13810ae5d6ceca",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "14ce498d8b4e031cbdf8452cead6334cc11c815bfe332a39dbf3ba2e2886b4fc",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -43534,6 +44959,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -43592,23 +45021,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "ff806ba7221d9aac2a9846241136b5f67205064fa1fd4faba432a27ca07357b8",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "7a83e3e2f45051b749d3401235fdaecd44162905578a1deedddbb86ae733afba",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -46384,6 +47818,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -46426,23 +47864,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "e954bc8b6a2002556ede5f9f352a7e7258a5149494273559b63a7143e2b381e5",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "95e496107bc230d259da143e4dcf38afac5c202c81b8447c4b7be16a315d45de",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -49351,6 +50794,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -49409,23 +50856,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "ed90717cb126b05a5fcc54c1de64faec030566afc9078c420b00d6eeb66c75e1",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "af2b0b43336aa6aac18f754a3db7377e7acf41f95ee5894a856b535763c6ed93",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -52275,6 +53727,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_GEOMETRY_FAIL",
           "message": "The beam bearing, opposing plank clearance, finite pad or receiving wall does not fit the authored geometry."
         },
@@ -52317,23 +53773,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "5482ce147de853ee339609ef1f40811f15598b6183b3b78d8d7c82e8da92a605",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "3de8cea965fc7a07d2d393e357d5b0a305dcda6e224b4f1158dae5dbda167ce1",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -54765,6 +56226,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -54803,23 +56268,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "d6743fca3c1b76c759a8c9a0ea8a20febf8d8196cb1fbb1fe7173d5cdab83629",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "2d1c1653bbe35d1e02434c5fb3a6f62b64ab047e2feb36926f6e7ecf2b76a01a",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -57709,6 +59179,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -57751,23 +59225,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "26b763a4dd30d71247bd5c89afdc7a85ab693f4e18ffb665926ab3a5014bb34c",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "98ec6795e3e35d0f7b0380955ee432615f491a2ac123cc091458682da44f8b1e",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -60649,6 +62128,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -60691,23 +62174,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "8f4642a0bb4757ec44e98bda9b458976c7bbe351a112c7542bcdc6804b0d7c50",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "5a78fcf42bbbaa9de87a548eb4384e83d5be83db84ebc173c5cac084f534befa",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     },
@@ -63589,6 +65077,10 @@
       },
       "diagnostics": [
         {
+          "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+          "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+        },
+        {
           "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
           "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
         },
@@ -63631,23 +65123,28 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-        "caseDigest": "c9ac6c8286507f3cba08de7326688ee40b669fd581896fd4d393835754dc19d6",
+        "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+        "caseDigest": "a96c19c9bb6e71ca15c67aa7fe0699e3be6c219c51c9a72a6d5c161cad7f117c",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
-          "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-          "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+          "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-          "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
       }
     }
@@ -66530,6 +68027,10 @@
     },
     "diagnostics": [
       {
+        "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+        "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+      },
+      {
         "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
         "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
       },
@@ -66568,23 +68069,28 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-      "caseDigest": "1df1a3dc1c3da85d57f75000c0725412f85bb221705d92ce365d611399497abd",
+      "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+      "caseDigest": "ebd5f6aed6c8e772e07779511a8940a87e79baedca10300b02a21efaca0eedb5",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
-        "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-        "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+        "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-        "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
     }
   },
@@ -69098,6 +70604,10 @@
     },
     "diagnostics": [
       {
+        "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+        "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+      },
+      {
         "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
         "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
       },
@@ -69132,23 +70642,28 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-      "caseDigest": "0c74fe73ec4997ca389e98b68b87d5e0e28a4bdd0d80152adff93e23d9d7e76b",
+      "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+      "caseDigest": "235b6f9797b0dac55dd200cc6c1ce178019ea1e8b4827586ca37134ab12968a2",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
-        "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-        "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+        "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-        "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
     }
   },
@@ -71998,6 +73513,10 @@
     },
     "diagnostics": [
       {
+        "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+        "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+      },
+      {
         "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
         "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
       },
@@ -72036,23 +73555,28 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-      "caseDigest": "7d62217af1d09820d5bb46600602626b6374ed95e5b40102eebdc57aa628f75a",
+      "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+      "caseDigest": "1978c49505bf25ca9a0b0bdfe9b6c64d0b4d60a3e7620f17a8934563c07e455e",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
-        "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-        "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+        "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-        "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
     }
   },
@@ -74484,6 +76008,10 @@
     },
     "diagnostics": [
       {
+        "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+        "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+      },
+      {
         "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
         "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
       },
@@ -74518,23 +76046,28 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-      "caseDigest": "0072869e2bdbe78f10424516245dc0be0cf0abe0da45baeb2b7d150083373669",
+      "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+      "caseDigest": "d9ec9d6bfda2a427ac59d92e2ada836aed65f95f9f3eb8cbaac78bc558e440d3",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
-        "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-        "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+        "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-        "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
     }
   },
@@ -77416,6 +78949,10 @@
     },
     "diagnostics": [
       {
+        "code": "EAST_UPPER_WALL_TRANSFER_NOT_JOINED_TO_CAP_CONTROL",
+        "message": "The bounded eastern upper-wall inventory and product demands are reported separately. Their receiver actions are not added to the retained steel-cap control; its floor/bath boundary and older wall challenges are not complete upper-wall or house gravity."
+      },
+      {
         "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
         "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
       },
@@ -77454,23 +78991,28 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "aa63f61f00a7825dbd5ebd11847980b966c8d37a3eb41960d3859f7018b710af",
-      "caseDigest": "5fabd3e96b6e6487c6147cc6d47b0363c2835004985e508621acd3ae54733f67",
+      "bindingDigest": "8df17bf4d603eeb11e22b7c4b9977ee2e79bdae9d4ca56e91c57553e1cacbc14",
+      "caseDigest": "59e1587a7eb3c10ac061dc46e35af816fd27ebe82cf1a0a95fea6cec9cc368f5",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
-        "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-        "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
+        "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-        "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
     }
   },

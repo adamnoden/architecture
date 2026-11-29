@@ -1410,7 +1410,8 @@
       "authority": "Selected occupied geometry and conventional steel/precast comparison only; no adopted house or structural acceptance",
       "decisions": [
         "project/owner-house-charter.md",
-        "project/str/steel-precast-simplification.md"
+        "project/str/steel-precast-simplification.md",
+        "project/str/steel-precast-east-strip.md"
       ],
       "authorRoots": [
         "compiler/reference-house/current-design/steel-precast-kernel.ts",
@@ -1421,7 +1422,11 @@
         "compiler/reference-house/current-design/portal-bearing-kernel.ts",
         "compiler/reference-house/current-design/steel-stability-kernel.ts",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts",
-        "compiler/reference-house/current-design/service-spine-kernel.ts"
+        "compiler/reference-house/current-design/service-spine-kernel.ts",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts"
       ],
       "authoredInputs": [
         "project/str/studies/steel-precast-inputs.json",
@@ -1430,7 +1435,8 @@
       ],
       "inputReceipts": [
         "project/str/studies/open-loggia-support.json",
-        "project/str/studies/physical-slab-join.json"
+        "project/str/studies/physical-slab-join.json",
+        "project/mat/studies/whole-house-service-baseline.json"
       ],
       "receipts": [],
       "consumers": [
@@ -3586,14 +3592,14 @@
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
     "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
-    "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
-    "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
-    "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
-    "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-    "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
-    "project/str/studies/steel-precast-comparison.ts": "fe16b02ceb58b20e8837f88a846f00800deefe81",
-    "project/str/steel-precast-simplification.md": "e58289c6aa15665097ff27448c21ea59da466523",
-    "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "3606df9fe7d8cad5c539ab427a28e680b88f1681",
+    "compiler/reference-house/current-design/structural-steel-precast.ts": "3f719bfa94d691e3eedb47d251d074e840bdccad",
+    "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+    "project/str/studies/steel-precast-inputs.json": "65c9a29e2ae49ede31bde9d34bcb01a0bfdfd44c",
+    "project/str/studies/steel-precast-sources.json": "4919ec27743473a4be86e87adf1ebb2382c72572",
+    "project/str/studies/steel-precast-comparison.ts": "1514c84d571ac6950faba39dcc0f634763aac8d1",
+    "project/str/steel-precast-simplification.md": "74c58bfa327098f57db50f59fd69e3655adce995",
+    "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
     "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
     "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
     "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
@@ -3657,6 +3663,11 @@
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
     "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec",
-    "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
+    "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+    "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+    "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+    "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+    "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b",
+    "project/str/steel-precast-east-strip.md": "d1f1e7d0079048dd9121b5b29060944d413b3e21"
   }
 }
