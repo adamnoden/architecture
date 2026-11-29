@@ -9,8 +9,8 @@
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:08:07.063Z",
-  "heartbeatAt": "2026-11-29T18:11:34.000Z",
-  "expiresAt": "2026-11-29T18:56:34.000Z",
+  "heartbeatAt": "2026-11-29T18:31:02.000Z",
+  "expiresAt": "2026-11-29T19:16:02.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
@@ -36,8 +36,8 @@
   },
   "pr": 1639,
   "checkpoint": {
-    "evidence": "PR1639 f8a58079/tree785cda1f preserves all e54 engineering. Test-only gravity oracle repair passes14 affected controls,tsc,integrity; independent old/new/density checks agree. e54 PDF273-page visual gate passed.",
-    "next": "Finish exact-f8 CI and artifact provenance/parity review; fresh three-lease preflight before merge, then continue actual internal structural/service design.",
-    "blocker": "Full exact-head hosted health is pending. No strategic node, physical event, product resistance or whole-house selection is accepted."
+    "evidence": "PR1639 exact f8a58079/tree785cda1f:14 affected controls,tsc,integrity pass; final273-page PDF rendered/provenance+parity reviewed and passed. Current native lower-masonry CI step running, no observed failure.",
+    "next": "Complete exact-head full CI and fresh three-lease preflight, then integrate. Read-only simpler east-receiver probes remain unadopted and cannot change this frozen candidate.",
+    "blocker": "Full hosted health still pending. Wider-wall probe exposes actual door/pipe clashes; no replacement receiver or house acceptance claimed."
   }
 }
