@@ -9,12 +9,12 @@
     "label": "ovid-completion-root-spine-20261129"
   },
   "claimedAt": "2026-11-29T13:17:25.921Z",
-  "heartbeatAt": "2026-11-29T14:55:46.054Z",
-  "expiresAt": "2026-11-29T15:40:46.054Z",
+  "heartbeatAt": "2026-11-29T15:34:31.000Z",
+  "expiresAt": "2026-11-29T16:19:31.000Z",
   "checkpoint": {
-    "evidence": "Frozen9a92 held for newly discovered introduced IAS feeder/hardland collision despite8green workflows. NS3d28316e/tree1eaf preserved with20focused+5final+16source/discovery tests; saved binding refresh and live reference-grid cut extension in isolated worktree.",
-    "next": "Repair IAS under owned peer lease before any1637merge; combine bounded checkpoints, refresh sole saved bindings, exact-head validation and fresh three-lease preflight. Finish live loggia gravity-to52head cut as explicit unqualified comparison.",
-    "blocker": "IAS source proof omission must be repaired; two9a92health tails still running. No installed or house adoption claimed."
+    "evidence": "PR #1637 final e54b436d/tree a7f66438 preserves native recovery, NS/precast/ground-cut comparisons, HAD inlet and IAS hardland fixes. 46 focused controls, owning regen, tsc/audit/integrity, native receiver and final DEV passed.",
+    "next": "Check exact-e54 CI, final rendered publication and fresh canonical runner preflight. Merge only with all gates; otherwise preserve head and hand off.",
+    "blocker": "Executor unavailable. Hosted CI pending; final publication visual inspection and fresh three-lease preflight required. No physical or whole-house acceptance."
   },
   "branch": "work/completion-native-recovery-20261129",
   "predecessor": {
