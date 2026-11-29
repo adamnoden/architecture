@@ -1,0 +1,581 @@
+{
+  "schema": "str-east-web-junction-study/1",
+  "question": "Can a shallower, one-top-cope rolled secondary and bearing/slip seat be drawn without moving the actual rooms or inventing gross-section notch capacity?",
+  "geometry": {
+    "schema": "str-east-web-junction-geometry/1",
+    "source": {
+      "primary": {
+        "id": "254x254x73 UC",
+        "depthMm": 254.1,
+        "widthMm": 254.6,
+        "massKgM": 73.1,
+        "ixxCm4": 11643,
+        "iyyCm4": 3910,
+        "webThicknessMm": 8.6,
+        "flangeThicknessMm": 14.2,
+        "rootRadiusMm": 20,
+        "plasticModulusCm3": 1014,
+        "warpingDm6": 0.563,
+        "torsionCm4": 66.1,
+        "areaCm2": 95.2
+      },
+      "secondary": {
+        "id": "203x203x60 UC",
+        "depthMm": 209.6,
+        "widthMm": 205.8,
+        "massKgM": 60,
+        "ixxCm4": 6162,
+        "iyyCm4": 2065,
+        "webThicknessMm": 9.4,
+        "flangeThicknessMm": 14.2,
+        "rootRadiusMm": 12.7,
+        "plasticModulusCm3": 660,
+        "warpingDm6": 0.197,
+        "torsionCm4": 49.1,
+        "areaCm2": 76.9
+      },
+      "primaryAxisXMm": 9300,
+      "secondaryAxisYMm": 3700,
+      "bearingTopMm": 3465,
+      "primaryPhysicalCutsYMm": [
+        2550,
+        3850
+      ],
+      "primaryOpeningYMm": [
+        2750,
+        3650
+      ],
+      "primaryMasonryExtentYMm": [
+        0,
+        8290
+      ],
+      "serviceCoreEastFaceXMm": 9370,
+      "secondaryEastCutXMm": 11661.6,
+      "yieldMpa": 275,
+      "shearModulusMpa": 81000
+    },
+    "choice": {
+      "schema": "str-east-web-junction/1",
+      "primarySetdownMm": 15,
+      "secondarySetdownMm": 10,
+      "primaryLiningMm": 15,
+      "secondaryLiningMm": 10,
+      "bridgeThicknessMm": 10,
+      "primaryBridgePackerMm": 5,
+      "primaryLiningCutout": true,
+      "primaryEndMarginMm": 25,
+      "copeClearanceMm": 20,
+      "topCopeDepthMm": 44,
+      "copeRootRadiusMm": 10,
+      "webDoublerEachMm": 0,
+      "endplateWidthMm": 230,
+      "endplateHeightMm": 175,
+      "endplateThicknessMm": 12,
+      "endplateBelowSecondaryMm": 9,
+      "boltGaugeMm": 100,
+      "boltPitchMm": 60,
+      "boltDiameterMm": 20,
+      "boltHoleMm": 22,
+      "boltStressAreaMm2": 245,
+      "boltUltimateMpa": 800,
+      "boltFactor": 1.25,
+      "slipFactor": 0.3,
+      "slipResistanceFactor": 1.25,
+      "weldLegMm": 6,
+      "weldEndAllowanceMm": 6,
+      "shopRelativeAllowanceMm": 3,
+      "toolDiameterMm": 49,
+      "bodySettingMm": 25,
+      "headSettingMm": 25,
+      "remainingFloorBearingMm": 75,
+      "residualBodyJointMm": 20,
+      "steelDensityKgM3": 7850
+    },
+    "primaryTopMm": 3450,
+    "primaryBottomMm": 3195.9,
+    "primaryFlatWebZMm": [
+      3230.1,
+      3415.8
+    ],
+    "secondaryTopMm": 3455,
+    "secondaryBottomMm": 3245.4,
+    "copedTopMm": 3411,
+    "plateBottomMm": 3236.4,
+    "plateTopMm": 3411.4,
+    "plateCentreZMm": 3323.9,
+    "primaryEastFlangeEdgeXMm": 9427.3,
+    "primaryWebEastFaceXMm": 9304.3,
+    "secondaryWebCutXMm": 9316.3,
+    "secondaryFullFlangeStartXMm": 9447.3,
+    "copeLengthMm": 131,
+    "webWeldZMm": [
+      3278.2999999999997,
+      3405
+    ],
+    "actualFlatWebWeldLengthMm": 126.70000000000027,
+    "nominalJointMm": 70,
+    "nominalBearingEachMm": 125,
+    "minimumBodyJointMm": 20,
+    "minimumBearingEachMm": 75,
+    "seatWidthMm": 320,
+    "requiredPrimaryNorthCutMm": 3885,
+    "primaryBearingIntervalsYMm": [
+      [
+        2550,
+        2750
+      ],
+      [
+        3650,
+        3885
+      ]
+    ],
+    "primaryBearingCentresYMm": [
+      2650,
+      3767.5
+    ],
+    "shiftedPrimaryBeds": [
+      {
+        "shiftYMm": -25,
+        "intervalsYMm": [
+          [
+            2525,
+            2750
+          ],
+          [
+            3650,
+            3860
+          ]
+        ],
+        "lengthsMm": [
+          225,
+          210
+        ],
+        "centresYMm": [
+          2637.5,
+          3755
+        ]
+      },
+      {
+        "shiftYMm": 0,
+        "intervalsYMm": [
+          [
+            2550,
+            2750
+          ],
+          [
+            3650,
+            3885
+          ]
+        ],
+        "lengthsMm": [
+          200,
+          235
+        ],
+        "centresYMm": [
+          2650,
+          3767.5
+        ]
+      },
+      {
+        "shiftYMm": 25,
+        "intervalsYMm": [
+          [
+            2575,
+            2750
+          ],
+          [
+            3650,
+            3910
+          ]
+        ],
+        "lengthsMm": [
+          175,
+          260
+        ],
+        "centresYMm": [
+          2662.5,
+          3780
+        ]
+      }
+    ],
+    "headPlacementLaw": "Common global placement of the bolted primary/secondary steel assembly versus independent floor-body placement; relative shop allowance is separate. Joint slip/flexibility remains unresolved.",
+    "bridge": {
+      "fromXMm": 9370,
+      "primaryEdgeXMm": 9427.3,
+      "secondaryEdgeXMm": 9447.3,
+      "primaryBearingMm": 57.29999999999927,
+      "clearSpanMm": 20,
+      "primaryBridgeTopMm": 3465,
+      "secondaryBridgeTopMm": 3465,
+      "secondaryWeldedPrimaryBearingSlipOnly": true
+    },
+    "bolts": [
+      {
+        "yMm": -50,
+        "zMm": -30,
+        "absoluteYMm": 3650,
+        "absoluteZMm": 3293.9
+      },
+      {
+        "yMm": -50,
+        "zMm": 30,
+        "absoluteYMm": 3650,
+        "absoluteZMm": 3353.9
+      },
+      {
+        "yMm": 50,
+        "zMm": -30,
+        "absoluteYMm": 3750,
+        "absoluteZMm": 3293.9
+      },
+      {
+        "yMm": 50,
+        "zMm": 30,
+        "absoluteYMm": 3750,
+        "absoluteZMm": 3353.9
+      }
+    ],
+    "toolVerticalReserveMm": 37.40000000000009,
+    "toolDoublerReserveMm": 14.8,
+    "eastToolFlangeReserveMm": 3.8000000000000007,
+    "netT": {
+      "webHeightMm": 151.39999999999992,
+      "effectiveWebMm": 9.4,
+      "openTorsionMm4": 238338.36266666662,
+      "webOnlyControlMm4": 41916.80586666665,
+      "doublerTorsionBenefitCredited": false,
+      "additiveStripTorsionApproximationOnly": true,
+      "warpingAndTransitionQualified": false
+    },
+    "stockMm3": {
+      "primaryLining": 4823325.000000004,
+      "secondarySeatIncludingBridge": 7333120.000000002,
+      "primaryBridgePacker": 91679.99999999884,
+      "endplate": 483000,
+      "twoWebDoublers": 0
+    },
+    "plateStockKg": 99.93933125000004,
+    "stockExclusions": [
+      "bolt/nut/washer stock",
+      "weld metal",
+      "main-member extension and flange copes",
+      "holes and doubler weld cutbacks"
+    ],
+    "geometryChecks": {
+      "sourceBridgeHasPositiveBearing": true,
+      "shiftedPrimaryBedsRemainNonzero": true,
+      "lowerFlangeClearsPrimaryRoot": true,
+      "copeClearsUpperPrimaryRoot": true,
+      "endplateFitsPrimaryChannel": true,
+      "positiveActualFlatWebWeld": true,
+      "copeRoundingFits": true,
+      "flangeWeldFitsPlateWidth": true,
+      "boltEdgesExceedHole": true,
+      "westToolEnvelopeFits": true,
+      "eastRadialToolEnvelopeFits": true,
+      "primaryLiningRestoresDatum": true,
+      "secondaryLiningRestoresDatum": true,
+      "bridgeRestoresDatumOnce": true
+    },
+    "allNecessaryGeometryChecks": true,
+    "actualToolProductSelected": false,
+    "connectionClassificationAccepted": false,
+    "installedAcceptance": false
+  },
+  "references": [
+    {
+      "id": "old-UC-erection-reference-0",
+      "basis": "Entire scoped old-cap torque allocated to this joint as a demand reference; new coupled receiver forces are not derived here.",
+      "result": {
+        "schema": "str-east-web-junction-inplane/1",
+        "applied": {
+          "fyKn": 0,
+          "fzKn": 0,
+          "mxKnm": -0.963075550127952
+        },
+        "bolts": [
+          {
+            "yMm": -50,
+            "zMm": -30,
+            "absoluteYMm": 3650,
+            "absoluteZMm": 3293.9,
+            "fyKn": -2.1244313605763643,
+            "fzKn": 3.5407189342939414,
+            "resultantKn": 4.129152355807178
+          },
+          {
+            "yMm": -50,
+            "zMm": 30,
+            "absoluteYMm": 3650,
+            "absoluteZMm": 3353.9,
+            "fyKn": 2.1244313605763643,
+            "fzKn": 3.5407189342939414,
+            "resultantKn": 4.129152355807178
+          },
+          {
+            "yMm": 50,
+            "zMm": -30,
+            "absoluteYMm": 3750,
+            "absoluteZMm": 3293.9,
+            "fyKn": -2.1244313605763643,
+            "fzKn": -3.5407189342939414,
+            "resultantKn": 4.129152355807178
+          },
+          {
+            "yMm": 50,
+            "zMm": 30,
+            "absoluteYMm": 3750,
+            "absoluteZMm": 3353.9,
+            "fyKn": 2.1244313605763643,
+            "fzKn": -3.5407189342939414,
+            "resultantKn": 4.129152355807178
+          }
+        ],
+        "forceResidualKn": [
+          0,
+          0
+        ],
+        "momentResidualKnm": 0,
+        "maximumBoltKn": 4.129152355807178,
+        "referenceOnly": {
+          "preloadReferenceKn": 137.2,
+          "nominalShearReferenceKn": 94.08,
+          "slipReferenceKn": 32.928,
+          "maximumNominalShearRatio": 0.0438897997003314,
+          "maximumSlipRatio": 0.12539942771523258
+        },
+        "notchNominalTorsion": {
+          "netTMaxShearMpa": 57.37923454204194,
+          "webOnlyControlMpa": 215.97328288799463,
+          "elasticShearYieldReferenceMpa": 158.7713240271471,
+          "tongueTwistRad": -0.006535106698841502,
+          "nominalStripScreenOnly": true
+        },
+        "oneHoleRadialClearanceRollReferenceRad": 0.017149858514250885,
+        "unpreloadedRelativeHoleClearanceRollRad": 0.03429971702850177,
+        "preloadAndSurfaceConditionVerified": false,
+        "weldAndCombinedNotchResistanceAccepted": false,
+        "outOfPlaneActionsAndPryingAccepted": false,
+        "primaryWebAndFiniteBedResponseAccepted": false,
+        "installedAcceptance": false
+      }
+    },
+    {
+      "id": "old-UC-erection-reference-1",
+      "basis": "Entire scoped old-cap torque allocated to this joint as a demand reference; new coupled receiver forces are not derived here.",
+      "result": {
+        "schema": "str-east-web-junction-inplane/1",
+        "applied": {
+          "fyKn": 0,
+          "fzKn": 0,
+          "mxKnm": 0.7868646578100293
+        },
+        "bolts": [
+          {
+            "yMm": -50,
+            "zMm": -30,
+            "absoluteYMm": 3650,
+            "absoluteZMm": 3293.9,
+            "fyKn": 1.7357308628162413,
+            "fzKn": -2.892884771360402,
+            "resultantKn": 3.37365438782661
+          },
+          {
+            "yMm": -50,
+            "zMm": 30,
+            "absoluteYMm": 3650,
+            "absoluteZMm": 3353.9,
+            "fyKn": -1.7357308628162413,
+            "fzKn": -2.892884771360402,
+            "resultantKn": 3.37365438782661
+          },
+          {
+            "yMm": 50,
+            "zMm": -30,
+            "absoluteYMm": 3750,
+            "absoluteZMm": 3293.9,
+            "fyKn": 1.7357308628162413,
+            "fzKn": 2.892884771360402,
+            "resultantKn": 3.37365438782661
+          },
+          {
+            "yMm": 50,
+            "zMm": 30,
+            "absoluteYMm": 3750,
+            "absoluteZMm": 3353.9,
+            "fyKn": -1.7357308628162413,
+            "fzKn": 2.892884771360402,
+            "resultantKn": 3.37365438782661
+          }
+        ],
+        "forceResidualKn": [
+          0,
+          0
+        ],
+        "momentResidualKnm": -1.1102230246251565e-16,
+        "maximumBoltKn": 3.37365438782661,
+        "referenceOnly": {
+          "preloadReferenceKn": 137.2,
+          "nominalShearReferenceKn": 94.08,
+          "slipReferenceKn": 32.928,
+          "maximumNominalShearRatio": 0.03585942163931346,
+          "maximumSlipRatio": 0.10245549039803846
+        },
+        "notchNominalTorsion": {
+          "netTMaxShearMpa": 46.880737183419065,
+          "webOnlyControlMpa": 176.4573332935225,
+          "elasticShearYieldReferenceMpa": 158.7713240271471,
+          "tongueTwistRad": 0.005339398861961309,
+          "nominalStripScreenOnly": true
+        },
+        "oneHoleRadialClearanceRollReferenceRad": 0.017149858514250885,
+        "unpreloadedRelativeHoleClearanceRollRad": 0.03429971702850177,
+        "preloadAndSurfaceConditionVerified": false,
+        "weldAndCombinedNotchResistanceAccepted": false,
+        "outOfPlaneActionsAndPryingAccepted": false,
+        "primaryWebAndFiniteBedResponseAccepted": false,
+        "installedAcceptance": false
+      }
+    },
+    {
+      "id": "old-UC-gravity-shear-reference",
+      "basis": "Old finite-bridge left reaction, not the force in the new web connection; new spans/receivers and three-dimensional redistribution remain to solve.",
+      "result": {
+        "schema": "str-east-web-junction-inplane/1",
+        "applied": {
+          "fyKn": 0,
+          "fzKn": -46.169037627390615,
+          "mxKnm": 0
+        },
+        "bolts": [
+          {
+            "yMm": -50,
+            "zMm": -30,
+            "absoluteYMm": 3650,
+            "absoluteZMm": 3293.9,
+            "fyKn": 0,
+            "fzKn": -11.542259406847654,
+            "resultantKn": 11.542259406847654
+          },
+          {
+            "yMm": -50,
+            "zMm": 30,
+            "absoluteYMm": 3650,
+            "absoluteZMm": 3353.9,
+            "fyKn": 0,
+            "fzKn": -11.542259406847654,
+            "resultantKn": 11.542259406847654
+          },
+          {
+            "yMm": 50,
+            "zMm": -30,
+            "absoluteYMm": 3750,
+            "absoluteZMm": 3293.9,
+            "fyKn": 0,
+            "fzKn": -11.542259406847654,
+            "resultantKn": 11.542259406847654
+          },
+          {
+            "yMm": 50,
+            "zMm": 30,
+            "absoluteYMm": 3750,
+            "absoluteZMm": 3353.9,
+            "fyKn": 0,
+            "fzKn": -11.542259406847654,
+            "resultantKn": 11.542259406847654
+          }
+        ],
+        "forceResidualKn": [
+          0,
+          0
+        ],
+        "momentResidualKnm": 0,
+        "maximumBoltKn": 11.542259406847654,
+        "referenceOnly": {
+          "preloadReferenceKn": 137.2,
+          "nominalShearReferenceKn": 94.08,
+          "slipReferenceKn": 32.928,
+          "maximumNominalShearRatio": 0.12268558042992829,
+          "maximumSlipRatio": 0.35053022979979515
+        },
+        "notchNominalTorsion": {
+          "netTMaxShearMpa": 0,
+          "webOnlyControlMpa": 0,
+          "elasticShearYieldReferenceMpa": 158.7713240271471,
+          "tongueTwistRad": 0,
+          "nominalStripScreenOnly": true
+        },
+        "oneHoleRadialClearanceRollReferenceRad": 0.017149858514250885,
+        "unpreloadedRelativeHoleClearanceRollRad": 0.03429971702850177,
+        "preloadAndSurfaceConditionVerified": false,
+        "weldAndCombinedNotchResistanceAccepted": false,
+        "outOfPlaneActionsAndPryingAccepted": false,
+        "primaryWebAndFiniteBedResponseAccepted": false,
+        "installedAcceptance": false
+      }
+    }
+  ],
+  "source": {
+    "currentSteelCase": {
+      "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+      "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
+      "caseDigest": "34b31178558f6c85d7e42241683c4c14a4851637a9d99e0553d98145b2bbb0d1",
+      "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "files": {
+        "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+        "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+        "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+        "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+        "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+        "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+        "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+        "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+        "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+        "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+        "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+        "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+        "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+        "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+        "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+        "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+        "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+        "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+        "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+        "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+        "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+        "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+        "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+        "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+        "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+        "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+        "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
+        "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
+      }
+    },
+    "authoredChoiceSha256": "99ce55d5404c683ce6332208b107848481f4e75070f174c58662b63add8d334b",
+    "methodSha256": "ff2dab7eec8e3c949867de3d9e038c573ab38db38074ecd8546d5092523b90be",
+    "driverSha256": "f4e2f6dbe04f1991a012e53b1958c8a5354385a9413e46dc6eb4cade00503c49",
+    "displaySha256": "d35ae44035ff787a0b35386b6d870b7578d32904c2b6e8b705764360dd652c2c"
+  },
+  "currentFloorWasRecompiledForNewSeat": false,
+  "coupledConnectionForcesDerived": false,
+  "activeSavedHouseDependency": false,
+  "constructionAcceptance": false,
+  "remaining": [
+    "Recompute the new 320 mm/70 mm seat in the shared floor path, then integrate this choice into the saved steel stage before adoption.",
+    "Solve actual primary/secondary forces, torsion/warping, joint stiffness, bolt slip and finite masonry contacts, including construction sequence and head/body setting.",
+    "Check actual notch transition, combined section/weld/plate/bolt/prying and primary-web resistance; in-plane bolt balance is not connection approval.",
+    "Select real prepared faying faces/preloading system and real tool, then join fire protection, access, bearings and lifting."
+  ]
+}

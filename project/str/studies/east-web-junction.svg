@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820"><rect width="1000" height="820" fill="#fcfaf5"/>
+<text x="30" y="32" font-family="Arial,sans-serif" font-size="22" fill="#25333d" font-weight="bold">Eastern web junction — fabrication investigation</text>
+<text x="30" y="54" font-family="Arial,sans-serif" font-size="13" fill="#25333d">Dimensions in mm. Source-coordinate sections and reservations; no connection, erection or product release.</text>
+<text x="35" y="82" font-family="Arial,sans-serif" font-size="15" fill="#25333d" font-weight="bold">A · XZ at the primary web / secondary centre</text>
+<text x="555" y="82" font-family="Arial,sans-serif" font-size="15" fill="#25333d" font-weight="bold">B · YZ at endplate (looking along secondary)</text>
+<rect x="81.16000000000058" y="307.9200000000001" width="203.67999999999884" height="11.359999999999856" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<rect x="81.16000000000058" y="116" width="203.67999999999884" height="11.359999999999856" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<rect x="179.56000000000057" y="127.35999999999984" width="6.879999999998836" height="180.56000000000023" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<rect x="163.56000000000057" y="127.35999999999984" width="16" height="16" fill="#e8cfa8" stroke="#9d7846" stroke-width=".7" stroke-dasharray="3 2"/>
+<rect x="163.56000000000057" y="291.9200000000001" width="16" height="16" fill="#e8cfa8" stroke="#9d7846" stroke-width=".7" stroke-dasharray="3 2"/>
+<rect x="186.43999999999943" y="127.35999999999984" width="16" height="16" fill="#e8cfa8" stroke="#9d7846" stroke-width=".7" stroke-dasharray="3 2"/>
+<rect x="186.43999999999943" y="291.9200000000001" width="16" height="16" fill="#e8cfa8" stroke="#9d7846" stroke-width=".7" stroke-dasharray="3 2"/>
+<rect x="196.03999999999942" y="268.32000000000005" width="180.8" height="11.359999999999856" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<rect x="196.03999999999942" y="147.2" width="104.80000000000001" height="121.12000000000008" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<rect x="300.83999999999946" y="112" width="76" height="156.32000000000008" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<path d="M300.83999999999946,147.2 L300.83999999999946,112" fill="none" stroke="#8f9ca5" stroke-dasharray="5 4"/>
+<rect x="186.43999999999943" y="146.8799999999999" width="9.600000000000001" height="140" fill="#c8a56a" stroke="#70552e"/>
+<rect x="81.16000000000058" y="104" width="157.83999999999943" height="12" fill="#c8a56a" stroke="#70552e"/>
+<rect x="239" y="112" width="45.83999999999942" height="4" fill="#c8a56a" stroke="#70552e"/>
+<rect x="239" y="104" width="61.83999999999942" height="8" fill="#c8a56a" stroke="#70552e"/>
+<rect x="300.83999999999946" y="104" width="76" height="8" fill="#c8a56a" stroke="#70552e"/>
+<path d="M35,104 L455,104" fill="none" stroke="#56835d" stroke-dasharray="6 3"/>
+<text x="40" y="101" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Bearing datum 3465; primary 15 down / secondary 10 down</text>
+<text x="40" y="370" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Cope 131 long × 44 deep; r10 specified, transition unqualified.</text>
+<text x="40" y="389" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Blue: section envelopes. Ochre dashed: reserved fillet boxes, not square fillets.</text>
+<rect x="670.75" y="128.5999999999999" width="218.5" height="175" fill="#c8a56a" stroke="#70552e"/>
+<rect x="682.2449999999999" y="280.4000000000001" width="195.51000000000016" height="14.199999999999818" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<rect x="775.5350000000002" y="129" width="8.929999999999653" height="151.4000000000001" fill="#c2d5de" stroke="#344f60" stroke-width="1.1"/>
+<path d="M775.5350000000002,261.7000000000003 L775.5350000000002,135" fill="none" stroke="#9b4435" stroke-width="3"/>
+<path d="M784.4649999999998,261.7000000000003 L784.4649999999998,135" fill="none" stroke="#9b4435" stroke-width="3"/>
+<ellipse cx="732.5" cy="246.0999999999999" rx="23.275" ry="24.5" fill="#e8e8e8" fill-opacity=".4" stroke="#737373" stroke-dasharray="4 3"/>
+<ellipse cx="732.5" cy="246.0999999999999" rx="10.45" ry="11" fill="#fcfaf5" stroke="#344f60"/>
+<ellipse cx="732.5" cy="186.0999999999999" rx="23.275" ry="24.5" fill="#e8e8e8" fill-opacity=".4" stroke="#737373" stroke-dasharray="4 3"/>
+<ellipse cx="732.5" cy="186.0999999999999" rx="10.45" ry="11" fill="#fcfaf5" stroke="#344f60"/>
+<ellipse cx="827.5" cy="246.0999999999999" rx="23.275" ry="24.5" fill="#e8e8e8" fill-opacity=".4" stroke="#737373" stroke-dasharray="4 3"/>
+<ellipse cx="827.5" cy="246.0999999999999" rx="10.45" ry="11" fill="#fcfaf5" stroke="#344f60"/>
+<ellipse cx="827.5" cy="186.0999999999999" rx="23.275" ry="24.5" fill="#e8e8e8" fill-opacity=".4" stroke="#737373" stroke-dasharray="4 3"/>
+<ellipse cx="827.5" cy="186.0999999999999" rx="10.45" ry="11" fill="#fcfaf5" stroke="#344f60"/>
+<path d="M550,309.9000000000001 L970,309.9000000000001" fill="none" stroke="#8f9ca5" stroke-dasharray="5 4"/>
+<path d="M550,124.19999999999982 L970,124.19999999999982" fill="none" stroke="#8f9ca5" stroke-dasharray="5 4"/>
+<text x="555" y="370" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Plate 230 × 175 × 12; bolts g100 / p60.</text>
+<text x="555" y="389" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Flat-web weld 126.7 after end allowances; bottom-flange weld/detail not released.</text>
+<text x="555" y="408" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Dashed Ø49 is a radial tool reference; actual axial hold/preload access remains open.</text>
+<path d="M30,434 L970,434" fill="none" stroke="#344f60" stroke-width="1"/>
+<text x="35" y="462" font-family="Arial,sans-serif" font-size="15" fill="#25333d" font-weight="bold">C · Plan of the seat reservation / finite primary beds</text>
+<rect x="92" y="690.25" width="21" height="30" fill="#e6e4d5" stroke="#77715c"/>
+<rect x="92" y="520" width="21" height="35.25" fill="#e6e4d5" stroke="#77715c"/>
+<rect x="83.40500000000011" y="520" width="38.18999999999978" height="200.25" fill="none" stroke="#8f9ca5" stroke-dasharray="5 4"/>
+<rect x="113" y="523.75" width="343.74000000000007" height="48" fill="#c8a56a" stroke="#70552e"/>
+<rect x="113" y="523.75" width="8.59499999999989" height="48" fill="#e8cfa8" stroke="#9d7846" stroke-width=".7" stroke-dasharray="3 2"/>
+<path d="M113,553 L456.74000000000007,553" fill="none" stroke="#56835d" stroke-dasharray="6 3"/>
+<path d="M113,542.5 L456.74000000000007,542.5" fill="none" stroke="#56835d" stroke-dasharray="6 3"/>
+<text x="35" y="755" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Primary cut N 3885; bearing centres 2650 / 3767.5.</text>
+<text x="35" y="775" font-family="Arial,sans-serif" font-size="10" fill="#25333d">This panel reserves the new seat; the complete changed floor layout is NOT yet recomputed.</text>
+<text x="555" y="491" font-family="Arial,sans-serif" font-size="15" fill="#25333d" font-weight="bold">What this inspection establishes</text>
+<text x="555" y="518" font-family="Arial,sans-serif" font-size="10" fill="#25333d">One top cope retains the shallower 203x203x60 UC bottom flange.</text>
+<text x="555" y="539" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Seat width 320; nominal gap 70.</text>
+<text x="555" y="560" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Independent head/body shifts leave 75 bearing and 20 body gap.</text>
+<text x="555" y="581" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Primary lining cutout: 5 mm packer + 10 mm bridge, once.</text>
+<text x="555" y="602" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Bridge bears/slides on primary; welded continuity is not assumed.</text>
+<text x="555" y="623" font-family="Arial,sans-serif" font-size="10" fill="#25333d">No monolithic torsion benefit is credited to edge-welded doublers.</text>
+<text x="555" y="644" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Bolts, welds, notch transition, slip and actual receiver response</text>
+<text x="555" y="665" font-family="Arial,sans-serif" font-size="10" fill="#25333d">remain a coupled design obligation; old actions are references only.</text>
+<text x="555" y="686" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Prepared surfaces, preload, fire enclosure and real tools</text>
+<text x="555" y="707" font-family="Arial,sans-serif" font-size="10" fill="#25333d">are unqualified. No saved-house or fabrication acceptance.</text>
+<text x="30" y="807" font-family="Arial,sans-serif" font-size="10" fill="#25333d">Source: current shared steel/precast case + east-web-junction-inputs.json. Reproduce with east-web-junction.ts.</text>
+</svg>
