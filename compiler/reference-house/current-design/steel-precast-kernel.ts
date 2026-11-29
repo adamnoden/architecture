@@ -1,13 +1,9 @@
 import { admitPrecastLayoutSettings, calculatePrecastFloor, type PrecastLayoutSettings } from './precast-floor-kernel.js'
 import { admitPortalBearingSettings, calculatePortalBearings, portalSupportGeometry, type PortalBearingSettings } from './portal-bearing-kernel.js'
+import { admitSteelSection, admitSteelStabilitySettings, calculateSteelStability, type SteelSection, type SteelStabilitySettings } from './steel-stability-kernel.js'
+import { admitStairWestBearingSettings, stairWestBearingGeometry, calculateStairWestBearing, type StairWestBearingSettings } from './stair-bearing-kernel.js'
+export type { SteelSection } from './steel-stability-kernel.js'
 /** Conventional simply-supported comparison. No filesystem, UI or inherited RC reactions. */
-export interface SteelSection {
-  readonly id: string
-  readonly depthMm: number
-  readonly widthMm: number
-  readonly massKgM: number
-  readonly ixxCm4: number
-}
 export interface PrecastStairConstruction {
   readonly waistNormalMm: number
   readonly landingDepthMm: number
@@ -25,9 +21,11 @@ export interface PrecastStairConstruction {
 const stairConstructionFields = ['waistNormalMm', 'landingDepthMm', 'concreteWeightKnM3', 'flightFinishKnM2',
   'landingFinishKnM2', 'imposedKnM2', 'finishDepthMm', 'endBlockLengthMm', 'postWidthMm', 'postMassKgM', 'postAreaCm2', 'postIxxCm4'] as const
 export interface SteelPrecastSettings {
-  readonly schema: 'str-steel-precast-settings/3'
+  readonly schema: 'str-steel-precast-settings/5'
   readonly layout: PrecastLayoutSettings
   readonly portalBearing: PortalBearingSettings
+  readonly stability: SteelStabilitySettings
+  readonly stairWestBearing: StairWestBearingSettings
   readonly caseId: string
   readonly firstFflMm: number
   readonly groundCeilingMm: number
@@ -64,7 +62,7 @@ export interface SteelPrecastSettings {
   readonly minimumArchClearanceMm: number
   readonly sections: Readonly<Record<'floor' | 'edge' | 'portal' | 'sill' | 'lintel', SteelSection>>
 }
-export const steelPrecastStageFields = ['schema', 'layout', 'portalBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
+export const steelPrecastStageFields = ['schema', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
   'plankSelfWeightKnM2', 'finishDepthMm', 'finishLoadKnM2', 'camberReserveMm', 'settingReserveMm',
   'bearingBedMm', 'soffitReserveMm', 'fireSideMm', 'portalPlacement', 'bathReceiver', 'nominalSteelBearingMm',
   'opposedJointMm', 'bearingToleranceEachMm', 'steelYieldMpa', 'steelEMpa', 'permanentFactor',
@@ -79,29 +77,25 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
   if (Object.keys(value).length !== steelPrecastStageFields.length || steelPrecastStageFields.some(key => !Object.hasOwn(value, key))) {
     throw new TypeError('Steel/precast settings require exactly the authored fields; derived identities are not editable')
   }
-  if (value.schema !== 'str-steel-precast-settings/3' || typeof value.caseId !== 'string' || !value.caseId.trim()
+  if (value.schema !== 'str-steel-precast-settings/5' || typeof value.caseId !== 'string' || !value.caseId.trim()
     || !['beside-planks', 'below-planks'].includes(String(value.portalPlacement))
     || !['pier-lintel', 'direct-wall'].includes(String(value.bathReceiver))) throw new TypeError('Unsupported steel/precast case')
   for (const key of steelPrecastStageFields) {
-    if (['schema', 'layout', 'portalBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
+    if (['schema', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
     if (typeof value[key] !== 'number' || !Number.isFinite(value[key]) || value[key] < 0) throw new TypeError(`Invalid finite nonnegative ${key}`)
   }
   const s = value as unknown as SteelPrecastSettings
   admitPrecastLayoutSettings(s.layout)
   admitPortalBearingSettings(s.portalBearing)
+  admitSteelStabilitySettings(s.stability)
+  admitStairWestBearingSettings(s.stairWestBearing)
   if (s.firstFflMm <= s.groundCeilingMm || s.plankDepthMm <= 0 || s.steelEMpa <= 0 || s.steelYieldMpa <= 0
     || s.deflectionRatio <= 0 || s.padstoneLengthMm <= 0 || s.padstoneWidthMm <= 0
     || s.permanentFactor < 1 || s.variableFactor < 1) throw new TypeError('Unsupported comparison dimensions or action factors')
   if (!s.stairConstruction || Object.keys(s.stairConstruction).sort().join(',') !== [...stairConstructionFields].sort().join(',')
     || stairConstructionFields.some(k => !Number.isFinite(s.stairConstruction[k]) || s.stairConstruction[k] <= 0)) throw new TypeError('Unsupported positive stair construction')
   if (!s.sections || Object.keys(s.sections).sort().join(',') !== 'edge,floor,lintel,portal,sill') throw new TypeError('Expected five explicit section roles')
-  for (const section of Object.values(s.sections)) {
-    if (!section || Object.keys(section).sort().join(',') !== 'depthMm,id,ixxCm4,massKgM,widthMm'
-      || typeof section.id !== 'string' || !section.id
-      || [section.depthMm, section.widthMm, section.massKgM, section.ixxCm4].some(v => !Number.isFinite(v) || v <= 0)) {
-      throw new TypeError('Unsupported positive section properties')
-    }
-  }
+  for (const section of Object.values(s.sections)) admitSteelSection(section)
   return structuredClone(s)
 }
 
@@ -131,7 +125,7 @@ export interface BeamModel {
 }
 
 /** Macaulay integration: exact equilibrium and elastic deflection, constant EI, downward loads only. */
-export function analyseSimpleBeam(spanMm: number, section: SteelSection, eMpa: number,
+export function analyseSimpleBeam(spanMm: number, section: Pick<SteelSection, 'ixxCm4'>, eMpa: number,
   loads: readonly { fromMm: number; toMm: number; knM: number }[], points: readonly { atMm: number; kn: number }[],
   supportPositionsMm: readonly [number, number] = [0, spanMm]) {
   const [a, b] = supportPositionsMm
@@ -187,9 +181,12 @@ export function analyseSimpleBeam(spanMm: number, section: SteelSection, eMpa: n
   }
   const maxMomentAtMm = momentCandidates.reduce((best, x) => Math.abs(moment(x)) > Math.abs(moment(best)) ? x : best, 0)
   const maxDeflectionAtMm = deflectionCandidates.reduce((best, x) => Math.abs(deflection(x)) > Math.abs(deflection(best)) ? x : best, 0)
+  const shearSides = knots.flatMap(x => [shear(x), shear(x) - (x === a ? ra : 0) - (x === b ? rb : 0)
+    + points.filter(p => p.atMm === x).reduce((n, p) => n + p.kn * 1000, 0)])
   return { reactionsKn: [ra / 1000, rb / 1000] as const, totalKn: totalN / 1000,
     equilibriumResidualKn: (ra + rb - totalN) / 1000, momentResidualKnm: (ra * a + rb * b - momentAtLeft) / 1e6,
     maximumMomentKnm: Math.abs(moment(maxMomentAtMm)) / 1e6, maxMomentAtMm,
+    maximumShearKn: Math.max(...shearSides.map(Math.abs)) / 1000,
     minimumSignedMomentKnm: Math.min(...momentCandidates.map(moment)) / 1e6,
     maximumDeflectionMm: Math.abs(deflection(maxDeflectionAtMm)), maxDeflectionAtMm,
     supportPositionsMm, supportDeflectionsMm: [deflection(a), deflection(b)] }
@@ -210,6 +207,9 @@ export interface SteelPrecastGeometry {
     readonly sourcePostXYWHMm: readonly number[]; readonly westSillXYWHMm: readonly number[]; readonly headerFloorTributaryMm: number
     readonly finishedWestEdgeMm: number; readonly referenceWindowSillMm: number; readonly referenceWindowHeadMm: number
     readonly referenceGuardBaseMm: number; readonly referenceUpperHeadroomMm: number; readonly groundSupportTopMm: number
+    readonly westWindowYMm: readonly number[]; readonly guardLegsYMm: readonly number[]
+    readonly referenceGuardBasePlateXMm: readonly number[]; readonly referenceGuardSubstrate: string
+    readonly referenceWestSillZMm: readonly number[]
     readonly upperWindowYMm: readonly number[]; readonly upperWindowOuterCrownMm: number
     readonly allWestOpeningsYMm: readonly (readonly number[])[]; readonly westRoofTributaryMm: number
     readonly southWallExtentXMm: readonly number[]; readonly southWallOpeningsXMm: readonly (readonly number[])[]
@@ -240,14 +240,15 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   // Shift a narrow lintel roomward only as far as necessary to keep its fire envelope out of the cold-side layers.
   const eastLintelHalfMm = s.sections.lintel.widthMm / 2 + s.fireSideMm
   const eastLintelAxisXMm = er.wallAxisXMm - Math.max(0, eastLintelHalfMm - er.coreWidthMm / 2)
-  const screenBeam = (beam: BeamModel, extraLoads: BeamLoad[] = [], points: BeamPoint[] = []) => {
+  const screenBeam = (beam: BeamModel, extraLoads: BeamLoad[] = [], points: BeamPoint[] = [],
+    supportDetail?: { positionsMm: readonly [number, number]; areasMm2: readonly [number, number] }) => {
     const section = s.sections[beam.role], spanMm = Math.hypot(beam.b[0] - beam.a[0], beam.b[1] - beam.a[1])
     const directBeam = beam.role === 'portal' && s.portalBearing.support === 'masonry-padstones'
     const portalWall = (id: string) => geometry.floorSupportWalls.find(w => w.id === id)!
     const bearingLengthsMm = directBeam ? [portalWall('loggia-west-weather').core[1] - beam.a[0], beam.b[0] - portalWall('loggia-east-weather').core[0]] : [0, 0]
-    const supportPositionsMm = [bearingLengthsMm[0] / 2, spanMm - bearingLengthsMm[1] / 2] as const
+    const supportPositionsMm = supportDetail?.positionsMm ?? [bearingLengthsMm[0] / 2, spanMm - bearingLengthsMm[1] / 2] as const
     const supportSpanMm = supportPositionsMm[1] - supportPositionsMm[0]
-    const nominalSupportAreasMm2 = directBeam ? bearingLengthsMm.map(v => v * section.widthMm) : [0, 1].map(() => s.padstoneLengthMm * s.padstoneWidthMm)
+    const nominalSupportAreasMm2 = supportDetail?.areasMm2 ?? (directBeam ? bearingLengthsMm.map(v => v * section.widthMm) : [0, 1].map(() => s.padstoneLengthMm * s.padstoneWidthMm))
     const receiverId = ({ 'stair-east-south': 'stair-edge', 'stair-east-north': 'stair-edge', 'stair-upper-header': 'stair-header',
       'east-arch-lintel': 'outer-east', 'stair-west-upper-lintel': 'outer-west', 'service-spine-bridge': 'service-spine-cap' } as Record<string, string>)[beam.id] ?? beam.id
     const receiver = precastFloor.receiverLoads.find(r => r.id === receiverId), axis = beam.a[0] === beam.b[0] ? 1 : 0
@@ -324,6 +325,8 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const landingAreaM2 = crossSpanMm * landingSpanMm / 1e6
   const midlandingFflMm = (s.firstFflMm + geometry.referenceGroundFflMm) / 2
   const midlandingSteelTopMm = midlandingFflMm - sc.finishDepthMm - sc.landingDepthMm - s.bearingBedMm
+  const westBearingGeometry = stairWestBearingGeometry(geometry, s, midlandingSteelTopMm)
+  const directStairWest = westBearingGeometry.active, midBeamStartX = directStairWest ? westBearingGeometry.beamCutXMm : westX
   const model = (id: string, role: BeamModel['role'], a: readonly [number, number], b: readonly [number, number],
     supports: readonly [string, string], floorTributaryMm = 0): BeamModel => ({ id, role, a, b, supports,
     floorTributaryMm, wallCoreMm: 0, wallLoadedLengthMm: 0, roofTributaryMm: 0 })
@@ -333,14 +336,18 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const header = screenBeam(model('stair-upper-header', 'floor', [westLintelAxisXMm, headerY], [stairAxis, headerY],
     ['stair-west-upper-lintel bolted beam joint', 'stair-east-south bolted beam joint'], st.headerFloorTributaryMm), [],
   [point(st.flightCentreXMm[1] - westLintelAxisXMm, flightEndG + upperEndExtraG - upperExtraToMidG, flightEndQ, 'upper flight top, including formed end-block mass')])
-  const midBeam = screenBeam(model('stair-midlanding', 'floor', [westX, midY], [stairAxis, midY],
-    ['west sill beam joint', 'straight stair post']), [{ fromMm: 0, toMm: crossSpanMm,
+  const midBeam = screenBeam(model('stair-midlanding', 'floor', [midBeamStartX, midY], [stairAxis, midY],
+    [directStairWest ? 'precast padstone on new west masonry spandrel' : 'west sill beam joint', 'straight stair post at half height; joint unqualified']),
+  [{ fromMm: westX - midBeamStartX, toMm: stairAxis - midBeamStartX,
     permanentKnM: landingPermanentKnM2 * landingSpanMm / 2000, variableKnM: sc.imposedKnM2 * landingSpanMm / 2000,
     source: 'half of precast landing on actual NS bearing axes; conservative full beam-width strip' }],
-  [point(st.flightCentreXMm[0] - westX, flightEndG, flightEndQ, 'lower flight at midlanding'),
-    point(st.flightCentreXMm[1] - westX, flightEndG + upperExtraToMidG, flightEndQ, 'upper flight at midlanding')])
+  [point(st.flightCentreXMm[0] - midBeamStartX, flightEndG, flightEndQ, 'lower flight at midlanding'),
+    point(st.flightCentreXMm[1] - midBeamStartX, flightEndG + upperExtraToMidG, flightEndQ, 'upper flight at midlanding')],
+  directStairWest ? { positionsMm: [westBearingGeometry.beamBearingCentreXMm - midBeamStartX, stairAxis - midBeamStartX],
+    areasMm2: [westBearingGeometry.nominalBearingMm * s.sections.floor.widthMm, s.padstoneLengthMm * s.padstoneWidthMm] } : undefined)
+  const stairWestBearing = calculateStairWestBearing(geometry, s, westBearingGeometry, midBeam)
   const sillY = st.westSillXYWHMm[1], sillEndY = sillY + st.westSillXYWHMm[3]
-  const sill = screenBeam(model('stair-west-sill', 'sill', [westX, sillY], [westX, sillEndY],
+  const sill = directStairWest ? null : screenBeam(model('stair-west-sill', 'sill', [westX, sillY], [westX, sillEndY],
     ['outer-west masonry south of landing window', 'outer-west masonry north of landing window']), [], [transfer(midBeam, 0, midY - sillY)])
   const oldTrimmer = geometry.beams.find(b => b.id === 'stair-east')!
   const studySupport = precastFloor.topology.supports.find(p => p.id === 'study-north-cap')!
@@ -351,7 +358,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     transfer(studyCap, 1, studySupport.atMm - oldTrimmer.a[1])])
   const stairNorth = screenBeam(model('stair-east-north', 'edge', [stairAxis, midY], [stairAxis, oldTrimmer.b[1]],
     ['straight stair post', 'rear-west wall beside rear-wet bearing']))
-  const stairBeams = [stairSouth, stairNorth, header, midBeam, sill, studyCap]
+  const stairBeams = [stairSouth, stairNorth, header, midBeam, ...(sill ? [sill] : []), studyCap]
   beams.push(...stairBeams)
   const postHeightMm = topBearingSteelTopMm - s.sections.edge.depthMm - st.groundSupportTopMm
   const postSelfG = postHeightMm / 1000 * sc.postMassKgM * 9.81 / 1000
@@ -363,23 +370,25 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const postFits = postXYWHMm[0] >= st.sourcePostXYWHMm[0] && postXYWHMm[1] >= st.sourcePostXYWHMm[1]
     && postXYWHMm[0] + postXYWHMm[2] <= st.sourcePostXYWHMm[0] + st.sourcePostXYWHMm[2]
     && postXYWHMm[1] + postXYWHMm[3] <= st.sourcePostXYWHMm[1] + st.sourcePostXYWHMm[3]
-  const sillEnvelopeWidthMm = s.sections.sill.widthMm + 2 * s.fireSideMm
-  const sillFits = sillEnvelopeWidthMm <= st.westSillXYWHMm[2]
+  const sillEnvelopeWidthMm = directStairWest ? null : s.sections.sill.widthMm + 2 * s.fireSideMm
+  const sillFits = directStairWest ? westBearingGeometry.geometryScreen : sillEnvelopeWidthMm! <= st.westSillXYWHMm[2]
   const landingRearG = landingPermanentKnM2 * landingAreaM2 / 2, landingRearQ = sc.imposedKnM2 * landingAreaM2 / 2
   const externalReceivers = [
     { id: 'ground-flight-toe', permanentKn: flightEndG, variableKn: flightEndQ },
     { id: 'landing-rear-wall-at-half-height', permanentKn: landingRearG, variableKn: landingRearQ },
     { id: 'straight-post-base', permanentKn: postG, variableKn: postQ },
-    ...[[header, 0], [stairSouth, 0], [stairNorth, 1], [sill, 0], [sill, 1], [studyCap, 0]].map(([b, end]) => {
+    ...[[header, 0], [stairSouth, 0], [stairNorth, 1], ...(sill ? [[sill, 0], [sill, 1]] : []), [studyCap, 0]].map(([b, end]) => {
       const beam = b as ReturnType<typeof screenBeam>, n = end as number
       return { id: beam.id === header.id ? 'stair-upper-header-to-west-lintel' : `${beam.id}-wall-${n}`,
         permanentKn: beam.permanent.reactionsKn[n], variableKn: beam.variable.reactionsKn[n] }
     }),
+    ...(stairWestBearing.pad ? [{ id: 'stair-west-pad-underface', permanentKn: stairWestBearing.pad.permanentKn,
+      variableKn: stairWestBearing.pad.variableKn }] : []),
   ].map(v => ({ ...v, ultimateKn: s.permanentFactor * v.permanentKn + s.variableFactor * v.variableKn }))
   const beamSelfG = stairBeams.reduce((v, b) => v + b.section.massKgM * 9.81 / 1000 * b.spanMm / 1000, 0)
   const stairFloorG = stairBeams.reduce((v, b) => v + b.floorPermanentKn, 0), stairFloorQ = stairBeams.reduce((v, b) => v + b.floorVariableKn, 0)
   const totalNetworkG = 4 * flightEndG + upperEndExtraG + landingPermanentKnM2 * landingAreaM2 + beamSelfG + postSelfG
-    + stairFloorG
+    + stairFloorG + (stairWestBearing.pad?.selfPermanentKn ?? 0)
   const totalNetworkQ = 4 * flightEndQ + sc.imposedKnM2 * landingAreaM2 + stairFloorQ
   const landingDeltaMm = midlandingFflMm - (geometry.referenceFirstFflMm + geometry.referenceGroundFflMm) / 2
   const bathBeam = beams.find(b => b.id === 'bath-north')!
@@ -448,6 +457,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const portalBearings = calculatePortalBearings(sourceGeometry, geometry, s, beams, precastFloor,
     directPortal ? portalSteelBottomMm - s.bearingBedMm : topBearingSteelTopMm)
   const portalFinishAndSettingMarginMm = s.firstFflMm - portalSteelTopMm - s.finishDepthMm - s.settingReserveMm
+  const stability = calculateSteelStability(beams, precastFloor, s)
   const diagnostics = [
     ...(directPortal && !portalBearings.geometryScreen ? [{ code: 'PORTAL_PADSTONE_GEOMETRY_FAIL', message: 'The beam bearing, opposing plank clearance, finite pad or receiving wall does not fit the authored geometry.' }] : []),
     ...(directPortal ? [{ code: 'PORTAL_PADSTONE_RESISTANCE_REQUIRED', message: 'Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified.' }] : []),
@@ -458,24 +468,29 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     ...(stairClearanceMm < 0 ? [{ code: 'STAIR_TRIMMER_CLASH', message: 'The fire-envelope allowance intrudes into the selected stair footprint.' }] : []),
     ...(!privateStairDimensionScreen ? [{ code: 'PRIVATE_STAIR_DIMENSION_SCREEN_FAIL', message: 'Rise, going, pitch or 2R+G falls outside the stated England AD K comparison.' }] : []),
     ...(!postFits ? [{ code: 'STAIR_POST_ENVELOPE_FAIL', message: 'The proposed post and fire envelope exceed the source post territory.' }] : []),
-    ...(!sillFits ? [{ code: 'STAIR_SILL_ENVELOPE_FAIL', message: 'The proposed sill steel and fire envelope exceed the source wall core.' }] : []),
+    ...(!sillFits ? [{ code: directStairWest ? 'STAIR_WEST_PAD_GEOMETRY_FAIL' : 'STAIR_SILL_ENVELOPE_FAIL',
+      message: directStairWest ? 'The stair pad, residual contact, placement envelope or below-window receiver fails the authored geometry.' : 'The proposed sill steel and fire envelope exceed the source wall core.' }] : []),
+    ...(directStairWest ? [{ code: 'STAIR_WEST_PAD_RESISTANCE_REQUIRED', message: 'A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support.' }] : []),
     ...(s.bathReceiver === 'direct-wall' && directBathAboveOpening ? [{ code: 'BATH_DIRECT_PIER_UNAVAILABLE', message: 'The bath transfer at Y6500 is above the actual east arched opening, not a solid pier. The direct-wall route has no proved receiver.' }] : []),
     ...(!eastPadsClear || !eastEnvelopeFits || eastArchClearanceMm < s.minimumArchClearanceMm ? [{ code: 'EAST_ARCH_LINTEL_GEOMETRY_FAIL', message: 'The proposed lintel pads, fire envelope or retained arch clearance do not fit.' }] : []),
     ...(!westPadsClear || !westEnvelopeFits || westArchClearanceMm < s.minimumArchClearanceMm ? [{ code: 'WEST_STAIR_LINTEL_GEOMETRY_FAIL', message: 'The upper stair header is above a window; the proposed independent lintel pads, fire envelope or arch clearance do not fit.' }] : []),
     ...(!southPadFits || Math.abs(southEccentricityMm) > s.padstoneLengthMm / 6 ? [{ code: 'STAIR_SOUTH_BEARING_GEOMETRY_FAIL', message: 'The shifted end pad cannot retain the steel footprint and full-compression geometric comparison.' }] : []),
     { code: 'EAST_ARCH_RECEIVER_CAPACITY_REQUIRED', message: 'The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified.' },
     { code: 'PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED', message: 'Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified.' },
-    ...(landingDeltaMm !== 0 ? [{ code: 'STAIR_WINDOW_AND_GUARD_CHANGE', message: 'The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source guard mounting does not transfer to the lower steel sill.' }] : []),
+    ...(landingDeltaMm !== 0 ? [{ code: 'STAIR_WINDOW_AND_GUARD_CHANGE', message: 'The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver.' }] : []),
     ...beams.filter(b => b.screen !== 'within-elastic-screen').map(b => ({ code: 'BEAM_ELASTIC_SCREEN_FAIL', message: b.id })),
     ...(!rearPadFits ? [{ code: 'REAR_COMMON_BEARING_GEOMETRY_FAIL', message: 'The combined rear-wet/stair bearing does not fit the receiving wall, opening or steel footprints.' }] : []),
     { code: 'REAR_COMMON_BEARING_RESISTANCE_REQUIRED', message: 'The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities.' },
     ...precastFloor.diagnostics.map(d => ({ code: d.code, message: `${d.objectId}: ${d.detail}` })),
     { code: 'PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED', message: 'Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified.' },
-    { code: 'CONNECTION_AND_STABILITY_UNQUALIFIED', message: 'Section classification, lateral torsional buckling, erection torsion/restraint, connections, concentrated bearing, diaphragm/ties, fire and installed materials have not been qualified.' },
+    ...stability.members.filter(b => b.bearingOnly.screen !== 'within-buckling-comparison')
+      .map(b => ({ code: 'BEAM_BUCKLING_COMPARISON_FAIL', message: `${b.id}: ${b.bearingOnly.screen}` })),
+    ...(!stability.allPlacementContactsRemainCompression ? [{ code: 'PRECAST_ERECTION_CONTACT_CHALLENGE_FAIL', message: 'A shifted prefab body loses its compression bearing; the remaining torque envelope cannot qualify that placement.' }] : []),
+    { code: 'CONNECTION_AND_STABILITY_UNQUALIFIED', message: 'Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified.' },
     { code: 'SOURCE_HOUSE_NOT_ADOPTED', message: 'This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services.' },
   ]
   return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, beams,
-    precastFloor, portalBearings,
+    precastFloor, portalBearings, stability, stairWestBearing,
     section: { availableOrdinaryFloorZoneMm: s.firstFflMm - s.groundCeilingMm, requiredOrdinaryFloorZoneMm,
       ordinaryMarginMm: s.firstFflMm - s.groundCeilingMm - requiredOrdinaryFloorZoneMm,
       plankEndTopMm, plankEndBottomMm, topBearingSteelTopMm, deepestSteelBottomMm: topBearingSteelTopMm - deepestTopBearingBeamMm,
@@ -545,6 +560,6 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
       residualAreaM2: geometry.residualAreaM2, grossSourceFloorAreaM2: geometry.grossSourceFloorAreaM2,
       areaResidualM2: geometry.grossSourceFloorAreaM2 - fieldAreaM2 - geometry.bridgeAreaM2 - geometry.residualAreaM2,
       precastPanelizationComplete: false as const }, diagnostics,
-    evidence: { scope: 'located precast floor and joint gravity, affected simple-beam elastic screens, actual stair network and explicit architectural trade',
+    evidence: { scope: 'located floor gravity, conditional steel bending/buckling, floor-body erection torque envelopes, actual stair network and explicit architectural trade',
       completeLoadPath: false as const, structuralAcceptance: false as const, ownerAcceptance: false as const } }
 }

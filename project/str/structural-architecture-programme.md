@@ -124,13 +124,21 @@ house without the unlocated independent sliding interface?
 **29 November direction:** the [ordinary steel/precast comparison](steel-precast-simplification.md)
 is now the preferred development route under the owner's prefab and simplicity
 priorities. Its 45-unit candidate floor layout now closes geometric coverage and
-floor-layer force/moment accounting. Fifteen affected ordinary member screens
+floor-layer force/moment accounting. Fourteen affected ordinary member screens
 consume the located reactions; the wide entrance beams cost 134.6 mm of clear void.
 Two widened loggia masonry cores and four repeated precast padstones now remove
 both loggia steel caps and four crossed joints. Actual bearing centres, local
 compression-only demands and the two gross wall-boundary force/moment ledgers
 are derived; the gross-strip/floor change adds 118.355 kN permanent action.
 This remains a candidate architectural and foundation consequence, not adopted mass or resistance.
+The conditional unrestrained steel check now identifies the narrow stair-window
+sill control as governing at 0.994; a thicker-flight challenge fails before its elastic
+screen does. A 140×400×200 mm precast pad in a new masonry spandrel removes
+that sill and one crossed joint, retaining the 140 mm core. The south stair
+trimmer now governs at 0.760. Both old RC-sill guard fixings, the half-height
+post joint and actual pad/masonry/erection resistance remain open.
+A separate 46-body floor erection ledger retains one-sided placement torques;
+the service spine reaches 2.273 kNm under shifted static selfweight.
 Complete actual receivers, product/penetration design, connections and ties
 before continuing bespoke joint refinements.
 Its member screens and section fit do not close the assembled-path question.

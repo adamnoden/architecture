@@ -1,5 +1,5 @@
 {
-  "schema": "str-steel-precast-settings/3",
+  "schema": "str-steel-precast-settings/5",
   "caseId": "ordinary-steel-precast-direct-portal-700",
   "portalBearing": {
     "schema": "str-portal-bearing-settings/1",
@@ -47,35 +47,75 @@
       "depthMm": 254.1,
       "widthMm": 254.6,
       "massKgM": 73.1,
-      "ixxCm4": 11643
+      "ixxCm4": 11643,
+      "iyyCm4": 3910,
+      "webThicknessMm": 8.6,
+      "flangeThicknessMm": 14.2,
+      "rootRadiusMm": 20,
+      "plasticModulusCm3": 1014,
+      "warpingDm6": 0.563,
+      "torsionCm4": 66.1,
+      "areaCm2": 95.2
     },
     "edge": {
       "id": "254x146x43 UB",
       "depthMm": 259.6,
       "widthMm": 147.3,
       "massKgM": 43,
-      "ixxCm4": 6544
+      "ixxCm4": 6544,
+      "iyyCm4": 677,
+      "webThicknessMm": 7.2,
+      "flangeThicknessMm": 12.7,
+      "rootRadiusMm": 7.6,
+      "plasticModulusCm3": 566,
+      "warpingDm6": 0.103,
+      "torsionCm4": 23.9,
+      "areaCm2": 54.8
     },
     "portal": {
       "id": "203x203x60 UC",
       "depthMm": 209.6,
       "widthMm": 205.8,
       "massKgM": 60,
-      "ixxCm4": 6162
+      "ixxCm4": 6162,
+      "iyyCm4": 2065,
+      "webThicknessMm": 9.4,
+      "flangeThicknessMm": 14.2,
+      "rootRadiusMm": 12.7,
+      "plasticModulusCm3": 660,
+      "warpingDm6": 0.197,
+      "torsionCm4": 49.1,
+      "areaCm2": 76.9
     },
     "sill": {
       "id": "152x89x16 UB",
       "depthMm": 152.4,
       "widthMm": 88.7,
       "massKgM": 16,
-      "ixxCm4": 834
+      "ixxCm4": 834,
+      "iyyCm4": 90,
+      "webThicknessMm": 4.5,
+      "flangeThicknessMm": 7.7,
+      "rootRadiusMm": 7.6,
+      "plasticModulusCm3": 123,
+      "warpingDm6": 0.0047,
+      "torsionCm4": 3.56,
+      "areaCm2": 20.3
     },
     "lintel": {
       "id": "203x102x23 UB",
       "depthMm": 203.2,
       "widthMm": 101.8,
       "massKgM": 23.1,
-      "ixxCm4": 2105
+      "ixxCm4": 2105,
+      "iyyCm4": 164,
+      "webThicknessMm": 5.4,
+      "flangeThicknessMm": 9.3,
+      "rootRadiusMm": 7.6,
+      "plasticModulusCm3": 234,
+      "warpingDm6": 0.0154,
+      "torsionCm4": 7.02,
+      "areaCm2": 29.4
     }
   },
   "stairConstruction": {
@@ -103,5 +143,20 @@
     "solidConcreteWeightKnM3": 25,
     "useWideEntranceBeams": true,
     "steelSideClearanceMm": 25
+  },
+  "stability": {
+    "schema": "str-steel-stability-settings/1",
+    "shearModulusMpa": 81000,
+    "crossSectionResistanceFactor": 1,
+    "memberResistanceFactor": 1
+  },
+  "stairWestBearing": {
+    "schema": "str-stair-west-bearing-settings/1",
+    "support": "masonry-padstone",
+    "coldFaceEndAllowanceMm": 25,
+    "requiredNominalBeamBearingMm": 100,
+    "requiredRemainingBeamBearingMm": 75,
+    "padstoneLengthMm": 400,
+    "padstoneDepthMm": 200
   }
 }
