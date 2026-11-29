@@ -9,8 +9,8 @@
     "label": "recovery_review IAS hand dressing 20261129"
   },
   "claimedAt": "2026-11-29T20:57:43.546Z",
-  "heartbeatAt": "2026-11-29T21:28:42.578Z",
-  "expiresAt": "2026-11-29T22:13:42.578Z",
+  "heartbeatAt": "2026-11-29T21:40:59.781Z",
+  "expiresAt": "2026-11-29T22:25:59.781Z",
   "branch": "work/ias-hand-dressing-20261129",
   "predecessor": {
     "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
@@ -35,8 +35,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "Remote b7a8ecf178e9221d05f984f012d2366bc0cf2089 tree50f4c034:3 new tests+11 circuit tests+tsc+source audit0+owning check+rendered SVG passed; design/stages unchanged.",
-    "next": "Run room/current-assets controls; review supported raw-to-dressed transitions and first-light hand access before coordinated integration.",
-    "blocker": "Complete installation remains unqualified; candidate receiving poses are not a proved transfer operation."
+    "evidence": "Remote b7a8ecf178e9221d05f984f012d2366bc0cf2089 tree50f4c03471da845ea593d7995ffa299aa6c485fb preserves D80 length geometry and whole raw receiving poses; follow-up actual fixed rails/saddle and serializable upstream refusal have typechecked, owning regeneration completed, source saved bindings reviewed unchanged design/stages; focused consumer tests and owning check running.",
+    "next": "Finish consumer regression and publish exact follow-up tree; retain installation acceptance false pending supported transition and first-lighting hand operation."
   }
 }
