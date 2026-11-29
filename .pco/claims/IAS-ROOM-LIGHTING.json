@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T13:00:09.588Z",
-  "heartbeatAt": "2026-11-29T13:00:09.588Z",
-  "expiresAt": "2026-11-29T13:45:09.588Z",
+  "heartbeatAt": "2026-11-29T13:02:04.840Z",
+  "expiresAt": "2026-11-29T13:47:04.840Z",
   "predecessor": {
     "leaseId": "02cf4f76-dbdc-478c-a8c0-6cc06cde16d9",
     "generation": 11,
@@ -32,5 +32,10 @@
       "next": "Restore executor; publish tested local ae94 pure-choice extraction and four owning inlet regenerations; run fresh exact-head CI/preflight before merge. Nodes remain planned.",
       "blocker": "HOLD MERGE: introduced engineering.html dev import reaches node:crypto; production pass does not fix it. Executor unavailable prevents narrow fix publication/validation."
     }
+  },
+  "checkpoint": {
+    "evidence": "Preserved PR #1630 b372d651e963e797dc18c560b9b5752493a70e07 inspected. Browser dev import hold isolated; current-main test inventories require both steel-precast and room-perspective bindings. No source edits yet.",
+    "next": "After root integrates steel stability #1636 and releases STR, acquire STR and repair the three-scope recovery in an isolated branch, regenerate owners, prove live dev browser and exact-head checks.",
+    "blocker": "Awaiting preceding STR integration and coordinated lease transfer."
   }
 }
