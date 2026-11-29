@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 12,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "99d39368-ed2e-4cf5-a3e9-ad55c3529e43",
   "holder": {
     "kind": "chatgpt",
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T13:00:09.588Z",
-  "heartbeatAt": "2026-11-29T15:26:26.185Z",
-  "expiresAt": "2026-11-29T16:11:26.185Z",
+  "heartbeatAt": "2026-11-29T15:37:04.000Z",
+  "expiresAt": "2026-11-29T15:37:04.000Z",
   "predecessor": {
     "leaseId": "02cf4f76-dbdc-478c-a8c0-6cc06cde16d9",
     "generation": 11,
@@ -39,5 +39,7 @@
     "blocker": "Hosted validation/final publication/preflights pending; known hardland source error is fixed in e54. Strategic node remains planned."
   },
   "branch": "work/completion-native-recovery-20261129",
-  "pr": 1637
+  "pr": 1637,
+  "releasedAt": "2026-11-29T15:37:04.000Z",
+  "releaseReason": "handoff"
 }
