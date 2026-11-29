@@ -50,3 +50,14 @@ test('missing profiles, new source holes, duplicate choices and a still-open ret
  assert.throws(()=>deriveInternalOpeningProfiles(rawSource(),duplicate),/unmatched-or-duplicate-choice/);
  assert.throws(()=>assertInternalOpeningCoverage(rawSource(),current.internalOpeningProfiles),/live-model-profile-coverage/);
 });
+
+test('packet height and vertical jamb limits cannot borrow a circular continuation outside the opening',()=>{
+ const bad=structuredClone(contract);bad.crossovers.find(c=>c.id==='utility-north').bandZ[1]+=1000;
+ assert.throws(()=>deriveInternalOpeningProfiles(rawSource(),bad),/invalid-crossover/);
+ const badTop=structuredClone(contract),g=badTop.crossovers.find(c=>c.id==='utility-north');g.bandZ=[g.bandZ[0]+100,g.bandZ[1]+100];
+ assert.throws(()=>deriveInternalOpeningProfiles(rawSource(),badTop),/invalid-crossover/);
+ const p=current.internalOpeningProfiles.profiles.find(p=>p.id==='UTILITY');
+ assert.equal(internalOpeningIntrados(p,11155),null);
+ assert.equal(internalOpeningIntrados(p,10260),null);
+ assert.ok(Number.isFinite(internalOpeningIntrados(p,10700)));
+});

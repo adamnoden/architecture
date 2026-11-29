@@ -1,10 +1,10 @@
 {
   "schema": "closed-service-floor/2",
   "sources": {
-    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/rwt/studies/open-loggia-event.json": "ab123fbc8ef4b916088c75a8d15d7f0f105f2e95f0383f951ea86322ac41520e",
     "project/rwt/studies/selected-receiving-interface.json": "b0c85061120dcf1ef79e0d40606848b2f82802801a58ae197b3950c371130b65",
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
     "project/mat/studies/upper-access-renewal.json": "54481965f1ac39b83b8725e2550ab5c0f3e3e5b60df4e23ad55c9f4fc20b2114",
     "project/owner-house-charter.md": "4285320c4eb036e2b7be8e2740c4d316eed34a2f802716c6ddb4670d8a7df83b",
     "project/had/studies/closed_service_tool_geometry.py": "3bc2dbbc687c07bf63976808b4099d0fdeecac90e563c0bfc19b806a44fa88ad",

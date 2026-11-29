@@ -3,14 +3,14 @@
   "sources": {
     "project/had/studies/service-interface-geometry.mjs": "0d5383132ae49bd1323492ae5eaa7337319c68f2",
     "project/had/studies/incoming-water-geometry.mjs": "ed658b7df0edf5d8e6d1826d32730a14b00199c7",
-    "project/had/studies/current-house-services.json": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+    "project/had/studies/current-house-services.json": "f14e3ad86cc43e1d163e5fb0484ec69671936934",
     "project/had/studies/south-utility-inlet.json": "4577b705131feaf2e895bb981238a85e835e2a5d",
     "project/had/studies/south-inlet-relief.json": "ac660745da4eb1272c26b1a7de9bf17f42383eb8",
     "project/had/studies/utility-dry-bowl-release.json": "7f1e60c8dbbb93a4a50ed7bb7db13e426ef25603",
     "project/had/studies/utility-wide-capture.json": "999fe25948911c6325590186db1e94f884d44ae2",
     "project/str/studies/floor-portal-interface-review.json": "ad8aac21e936f0199b331c3bd886c8bb41f30ee3",
     "project/str/studies/house-corner-rewind.json": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640",
-    "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+    "project/had/studies/water-replan.json": "293ba9f68634b543148fd9540ddae761758aaab8"
   },
   "sillBay": [
     9400,

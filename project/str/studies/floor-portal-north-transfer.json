@@ -96,12 +96,12 @@
   "sourcesSHA256": {
     "project/had/studies/open-north-loggia.json": "542781c6bb1d277b20492e8433cea498e98eaea5db2e737a5ec7e9655f9d18fd",
     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
-    "project/str/studies/reconciled-house-interface.json": "4e4587c3fcccb58632abdd9d49505d6b5de2f9be88f4cccedb27b6378ba0f146",
-    "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
-    "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+    "project/str/studies/reconciled-house-interface.json": "4017a99767c3bd2614c1947b437bbe00a9d7b00828b4bf1d72558cfb99f6e0f7",
+    "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
+    "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
-    "project/str/studies/floor-portal-fixed-wall-head.json": "01ae1c87c23fd99ae9510f357768ad83c91be8786e375b85a9cfe1de67d9b7eb"
+    "project/str/studies/floor-portal-fixed-wall-head.json": "0061e9b6fdf7fd513d1875e002fcfd4e2a3c83affca1e427d219eb1cef0f250e"
   },
   "northSupportAxesXmm": [
     4377.5,

@@ -3,7 +3,7 @@
   "acceptedHouse": "RH-LAYOUT-REVISION-02",
   "inputMain": "d59be85e5aa06bfd3ec8abd26439ec1280025acf",
   "sourceGitBlobs": {
-    "project/had/studies/water-replan.json": "b5697f0e509bd501fae2befd39aed5656b6415a4",
+    "project/had/studies/water-replan.json": "293ba9f68634b543148fd9540ddae761758aaab8",
     "project/str/studies/house-corner-rewind.json": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640",
     "project/mat/studies/raised-roof-edge.json": "8406cb6c76245ea63c5935f8a3915a4a55f03942",
     "project/oas/studies/north-export-occurrence.json": "5a0860a715688f8ef4eda3184fd8fe8bc26774b6",
@@ -12,7 +12,7 @@
     "project/str/studies/current-house-guard-bracket.json": "1a771395a3d326e93a94f01e1f020499ebbee981",
     "project/str/studies/current-house-window-renewal.json": "9e190c8683dbd4ff2f341589fd1676abd31f090b",
     "project/str/studies/reconciled-corner-portals.json": "0fe6b9c2007cf5ea39b584cc2a2ac0568a0116be",
-    "project/str/studies/current-house-grid.json": "9a4e5c58d6457e07f6ad888a1925751e924c4cb7",
+    "project/str/studies/current-house-grid.json": "77eb7d2ab335c1ea78b3b972cef929bd95b6a2e3",
     "project/str/studies/p32-court-hold.json": "e4895257d44765754dc449a8b0c4e6c59ccd80dd",
     "project/mat/studies/study-coupled-window.json": "00184ad7c13d39b38a1ac95a82fa462a8d13eea7",
     "project/str/studies/current-house-roof-route.json": "c61d588392724f831b7ad72c9474eab2ce3a733f",

@@ -10,7 +10,7 @@ ROOT=D.parents[2]
 def read(path,sha):
     raw=(ROOT/path).read_bytes(); assert hashlib.sha256(raw).hexdigest()==sha,path
     return json.loads(raw)
-src={'project/had/studies/water-replan.json':'70a2c46c81b6ea189eb38ac9ab12163ad96aa2912e2e89432770d78bb32fae8f','project/str/studies/open-loggia-support.json':'b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5'}
+src={'project/had/studies/water-replan.json':'25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82','project/str/studies/open-loggia-support.json':'b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5'}
 H,O=(read(p,s) for p,s in src.items())
 B=H['bridge'];grid=O['lower_grid'];lat=json.loads((D/'current-house-lateral.json').read_text());src['project/str/studies/current-house-lateral.json']=hashlib.sha256((D/'current-house-lateral.json').read_bytes()).hexdigest()
 hd={}; beams={}

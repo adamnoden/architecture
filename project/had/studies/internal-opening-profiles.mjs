@@ -11,6 +11,7 @@ export function internalOpeningIntrados(profile,atMm,faceIndex=0,rough=profile.r
  const half=(rough[1]-rough[0])/2,rise=profile.riseMm;
  if(!(rise>0&&rise<=half))fail('invalid-segmental-rise');
  const radius=(half*half+rise*rise)/(2*rise),inside=radius-profile.faceFinishMm[faceIndex],dx=atMm-(rough[0]+rough[1])/2;
+ if(atMm<rough[0]+profile.faceFinishMm[faceIndex]||atMm>rough[1]-profile.faceFinishMm[faceIndex])return null;
  return inside>0&&Math.abs(dx)<=inside?profile.headLocalMm-radius+Math.sqrt(inside*inside-dx*dx):null;
 }
 
@@ -65,7 +66,9 @@ export function deriveInternalOpeningProfiles(model,contract){
  const gateIds=new Set(),crossoverChecks=[];
  for(const gate of contract.crossovers){
   if(!gate||typeof gate.id!=='string'||gateIds.has(gate.id)||![0,1].includes(gate.level)||!finiteTuple(gate.xy,2)
-   ||!finiteTuple(gate.rough,2)||!finiteTuple(gate.bandZ,2)||gate.bandZ[1]<=gate.bandZ[0]||!['x','y'].includes(gate.orientation)||!Number.isFinite(gate.bandWidth)||gate.bandWidth<=0||!Number.isFinite(gate.requiredIntradosMinimum))fail('invalid-crossover');
+   ||!finiteTuple(gate.rough,2)||!finiteTuple(gate.bandZ,2)||gate.bandZ[1]<=gate.bandZ[0]||!['x','y'].includes(gate.orientation)||!Number.isFinite(gate.bandWidth)||gate.bandWidth<=0||!Number.isFinite(gate.bandHeight)||gate.bandHeight<=0
+   ||Math.abs(gate.bandZ[1]-gate.bandZ[0]-gate.bandHeight)>1e-9
+   ||!Number.isFinite(gate.requiredIntradosMinimum)||gate.requiredIntradosMinimum<gate.bandZ[1])fail('invalid-crossover');
   gateIds.add(gate.id);const matches=profiles.filter(p=>p.crossoverId===gate.id&&p.levelIndex===gate.level);
   if(matches.length!==1)fail('unmatched-crossover/'+gate.id);const p=matches[0],normal=1-p.alongAxis;
   if(gate.xy[normal]!==p.wallAxisMm||(gate.orientation==='y'?0:1)!==p.alongAxis||!same(gate.rough,p.roughIntervalMm))fail('crossover-host-or-rough-drift/'+gate.id);

@@ -9813,13 +9813,13 @@
     }
   ],
   "sources": {
-    "project/had/studies/water-replan.json": "70a2c46c81b6ea189eb38ac9ab12163ad96aa2912e2e89432770d78bb32fae8f",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
-    "project/str/studies/current-house-grid.json": "6b8024d402cb1afa4fdd61424a2c259bc6b6042a5310ac24238cac8d0713427a",
-    "project/str/studies/current-house-head-actions.json": "5d66a4cfe0cf86dc4dcbbbb1d53dc5e1be94640086ca52135964a296ecf8c28d",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
     "project/str/studies/current-house-ring-space.json": "28dd034381847b786a31a4f38ffe95d83b948f08bda5f9fe8a6337118584a574",
-    "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b"
+    "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
   },
   "status": "Proposed fixed-base 52-shaft load paths; no geotechnical, section, floor-edge or capillary joint acceptance.",
   "units": "kN, kNm, mm. N positive down; Cx=N*deltaX and Cy=N*deltaY are first-moment residuals in x and y (not textbook Mx/My order). Vx/Vy horizontal kN. Positive yaw counterclockwise."

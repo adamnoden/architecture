@@ -2,7 +2,7 @@
   "identity": "RWT-06-SELECTED-WATER-EVENT-2026-11-06",
   "source": {
     "path": "project/had/studies/water-replan.json",
-    "blob": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+    "blob": "293ba9f68634b543148fd9540ddae761758aaab8",
     "startingMain": "8ab19d48ef16abaff39e7f49a3801d5dc5f65521",
     "authority": "Composed HAD consumer for this result; canonicalMain metadata records INTEGRATION BASELINE4fef04ad/HAD265ac194. Only conditional receiver/garden/maintenance refinements are integrated; separate construction comparisons and hydraulic/physical/site acceptance remain unadopted/unaccepted",
     "canonicalMain": "4fef04ad7a82a149903aa077af04f95b3a392294",

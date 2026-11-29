@@ -2,7 +2,7 @@
 """Source-bound four-corner RC stability candidate: explicit force, geometry and ground conditions."""
 from pathlib import Path
 import hashlib,json,math,sys
-R=Path(__file__).resolve().parents[3];P=R/'project/had/studies/water-replan.json';raw=P.read_bytes();assert hashlib.sha256(raw).hexdigest()=='735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc'
+R=Path(__file__).resolve().parents[3];P=R/'project/had/studies/water-replan.json';raw=P.read_bytes();assert hashlib.sha256(raw).hexdigest()=='25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82'
 h=json.loads(raw)['model'];roof=json.loads(Path(__file__).with_name('current-house-roof.json').read_text());top=roof['sourceRewind']['ridgeNew'];base=-180
 # Entire facade rectangle up to ridge is loaded, including portions that are
 # actually open or triangular. No favourable dead weight stabilises uplift.
