@@ -1,6 +1,7 @@
+import {produceInletCabinetOutputs} from './inlet-cabinet-copper.js'
 import {drawOpenClosedOutfallProfiles} from '../../../compiler/reference-house/current-design/inlet-open-closed-outfall.js'
 import { readFileSync, writeFileSync } from 'node:fs'
-import { readCurrentDesignResolution, type CurrentDesignResolution } from '../../../compiler/reference-house/current-design/resolve.js'
+import { readCurrentDesignResolution, readFixedInletProductionResolution, type CurrentDesignResolution } from '../../../compiler/reference-house/current-design/resolve.js'
 import { fileURLToPath } from 'node:url'
 import {sha256SemanticFingerprint} from '../../../compiler/core/identity.js'
 import {readHouseVerticalProfileCase,runHouseVerticalProfileCase} from '../../../compiler/reference-house/current-design/house-vertical-profile.js'
@@ -48,4 +49,12 @@ for (const [name, content] of [['inlet-open-closed-outfalls.svg',outfallReview+'
 console.log(result.state + '; whole internal wet station, actual source and material acceptance remain open.')
 
 }
-if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1])produceInletSourceEnvelopeOutputs(readCurrentDesignResolution(),process.argv.includes('--check'))
+if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]) {
+  if(process.argv.slice(2).length===1 && process.argv[2]==='--write-fixed-inlet-outputs') {
+    const resolved=readFixedInletProductionResolution()
+    produceInletCabinetOutputs(resolved)
+    produceInletSourceEnvelopeOutputs(resolved)
+  } else if(process.argv.slice(2).every(arg=>arg==='--check') && process.argv.slice(2).length<=1) {
+    produceInletSourceEnvelopeOutputs(readCurrentDesignResolution(),process.argv.includes('--check'))
+  } else throw new Error('Use --check or --write-fixed-inlet-outputs')
+}

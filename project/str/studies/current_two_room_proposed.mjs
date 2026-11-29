@@ -41,31 +41,19 @@ console.log('PROPOSED_CURRENT_GROUND_PREPARATION '+JSON.stringify({...report,pri
 if(!sameGeometry)throw Error('Current pure owning functions do not reconstruct the previous two-room physical stock; stop before any native solve')
 
 if(process.argv.includes('--capture')){
- const actual58=python("import json,sys;from pathlib import Path;sys.path.insert(0,'project/str/studies');from floor_section_model import load_source;print(json.dumps(load_source(Path('.'))['identities']))")
- if(Object.keys(actual58).length!==58)throw Error('Exact actual58 native source inventory required')
- // The prior authored native input is an explicit comparison recipe only.
- // Every source identity is replaced before genuine execution; no response or
- // force array is read. The owning native solver revalidates this request.
- const changedNativeSources=Object.keys(actual58).filter(p=>prior.nativeCase.sourceSHA256[p]!==actual58[p]).sort()
- // A restart may read a proposed capture that already includes both corrections.
- // Accept exactly unchanged native sources or the original complete two-file correction; no other drift.
- if(changedNativeSources.length!==0&&JSON.stringify(changedNativeSources)!==JSON.stringify(['project/str/studies/distributed_floor_compatibility.py','project/str/studies/perforated_floor_condensation.py']))throw Error('Only unchanged native sources or the exact two approved native corrections may differ from the previous authored recipe')
- const nativeCase=structuredClone(prior.nativeCase),rebound=[]
- const rebind=(node,path='')=>{
-  if(!node||typeof node!=='object')return
-  for(const [key,value] of Object.entries(node)){
-   const here=path+'/'+key
-   if(key==='sourceSHA256'){
-    if(!value||typeof value!=='object'||Array.isArray(value))throw Error('Unsupported authored source tuple')
-    for(const p of Object.keys(value)){if(!actual58[p])throw Error('Authored native source outside actual58: '+p);value[p]=actual58[p]}
-    rebound.push(here)
-   }else rebind(value,here)
-  }
+ // Build the complete current native request through its owning producer.
+ // The dated request remains only a check that authored physical settings match.
+ const ownerNative=python("import json,sys;from pathlib import Path;sys.path.insert(0,'project/str/studies');from floor_section_proof import cases,load_source;s=load_source(Path('.'));print(json.dumps({'identities':s['identities'],'request':dict(cases(s))['wet-aligned-quadrature8']}))")
+ const actual58=ownerNative.identities,nativeCase=ownerNative.request
+ if(Object.keys(actual58).length!==58||digest(nativeCase.sourceSHA256)!==digest(actual58))throw Error('Exact actual58 native source inventory required')
+ const physicalRequest=node=>{
+  if(Array.isArray(node))return node.map(physicalRequest)
+  if(!node||typeof node!=='object')return node
+  return Object.fromEntries(Object.entries(node).filter(([key])=>key!=='sourceSHA256').map(([key,value])=>[key,physicalRequest(value)]))
  }
- rebind(nativeCase)
- if(digest(nativeCase.sourceSHA256)!==digest(actual58))throw Error('Native comparison lost complete current58')
+ if(digest(physicalRequest(prior.nativeCase))!==digest(physicalRequest(nativeCase)))throw Error('Current owning native recipe changes physical comparison settings; re-author the comparison explicitly before capture')
  const controls=readGroundPocketSettings({schema:'str-ground-pocket-settings/1',id:'STR/HAD/known-ground-stock',execution:'compute',settings:prior.settings})
- const stockSource={schema:'str-proposed-current-ground-stock-source/1',currentSavedDocumentAdmitted:false,proposedRecipe:authored,actualSource:source,sourceAuditFindings:audit.findings,nativeInputRecipe:{origin:'previous authored comparison request; no retained response consumed',sourceArchive:'project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz',sourceArchiveSHA256:sha('project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz'),previousNativeInputDigest:digest(prior.nativeCase),currentNativeInputDigest:digest(nativeCase),sourceIdentityLocationsRebound:rebound},newWaterLayoutCredit:false,legacyHost40mmMechanicalCredit:false}
+ const stockSource={schema:'str-proposed-current-ground-stock-source/1',currentSavedDocumentAdmitted:false,proposedRecipe:authored,actualSource:source,sourceAuditFindings:audit.findings,nativeInputRecipe:{origin:'fresh owning floor_section_proof.cases wet-aligned-quadrature8; previous request verifies unchanged physical settings only',sourceArchive:'project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz',sourceArchiveSHA256:sha('project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz'),previousNativeInputDigest:digest(prior.nativeCase),currentNativeInputDigest:digest(nativeCase),owningNativeCase:'wet-aligned-quadrature8'},newWaterLayoutCredit:false,legacyHost40mmMechanicalCredit:false}
  const request={schema:'str-service-room-ground-request/1',caseId:prior.caseId,nativeCase,structuralFloorBodies:bodies,settings:controls.settings,stockSource}
  const method={id:'str-proposed-current-known-ground-stock/1',sourceSHA256:Object.fromEntries(groundPocketPaths.map(p=>[p,sha(p)]))}
  const before={...actual58,...source.actualSourceSHA256,...method.sourceSHA256}

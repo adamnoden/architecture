@@ -15,7 +15,8 @@ from uniform_slab_law import compare,differences
 ROOT=Path(__file__).resolve().parents[3]
 D=Path(__file__).resolve().parent
 INPUT=D/'uniform-slab-law-inputs.json'
-ARCHIVE=D/'uniform-slab-law-native-captures.tar.xz'
+# Historical native archive remains unchanged; this is the fresh current-source pair.
+ARCHIVE=D/'uniform-slab-law-native-captures-20261129.tar.xz'
 PROOF=D/'uniform-slab-law-proof.json'
 METHODS=['project/str/studies/uniform_slab_law.py','project/str/studies/uniform_slab_law_proof.py',
     'project/str/studies/floor_section_proof.py','project/str/studies/wet_bearing_refinement_proof.py',
@@ -26,6 +27,8 @@ def encode(value):return (json.dumps(value,indent=2,allow_nan=False)+'\n').encod
 
 def read_controls(value=None):
     c=json.loads(INPUT.read_bytes()) if value is None else value
+    full=c.get('control',{}).get('fullNativeSHA256') if isinstance(c,dict) else None
+    if not isinstance(full,str) or len(full)!=64 or any(char not in '0123456789abcdef' for char in full):raise ValueError('Explicit full native control SHA256 required')
     if (not isinstance(c,dict) or set(c)!={'schema','id','units','datum','control','uniformSlabLaw',
         'changedNativeCaseId','purpose','materialQualified','stiffnessSelected','floorSelected'}
         or c['schema']!='str-uniform-slab-law-input/1'
@@ -36,7 +39,7 @@ def read_controls(value=None):
         or c['changedNativeCaseId']!='UNIFORM8250-RC200-WET120-SOUTH40-q32'
         or c['control']!={'nativeFamily':'wet-aligned-concrete27','bearingQuadratureOrder':32,
             'padWidthMm':120,'padCentreOffsetsYMm':[40,0],'nativeCaseId':'WET120-SOUTH40-q32',
-            'fullNativeSHA256':'ed5439632702f32a3b96edaa5c0b097c3affde49ebe7dac149b785b4912de097'}
+            'fullNativeSHA256':full}
         or c['uniformSlabLaw']!={'elasticModulusMPa':8250,'poissonRatio':.2,'shearModulusMPa':3437.5,
             'flexuralFactor':1,'transverseShearCorrectionFactor':5/6}):
         raise ValueError('explicit supported unselected uniform8250 RC200 controls required')

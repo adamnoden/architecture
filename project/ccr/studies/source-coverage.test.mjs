@@ -243,3 +243,53 @@ test('wet-bearing methods, numerical choices and native contact laws invalidate 
   assert.notEqual(digest(changed, 'str-masonry-frame-comparison'), digest(baseline, 'str-masonry-frame-comparison'))
   assert.equal(digest(changed, 'had-inlet-indoor-reference'), digest(baseline, 'had-inlet-indoor-reference'))
 })
+
+
+test('fixed-inlet batch can replace only its nineteen declared outputs and cannot bypass any input', async () => {
+  const sandbox = mkdtempSync(join(tmpdir(), 'ovid-fixed-inlet-production-'))
+  try {
+    const folder = join(sandbox, 'project/ccr/studies')
+    mkdirSync(folder, { recursive: true })
+    const method = join(folder, 'source-coverage.ts')
+    copyFileSync(new URL('./source-coverage.ts', import.meta.url), method)
+    const loaded = await import(pathToFileURL(method).href)
+    const outputs = [...loaded.fixedInletOutputPaths]
+    assert.equal(outputs.length, 19)
+    const author = 'project/author.json', unrelated = 'project/unrelated.json'
+    const contents = new Map([[author, Buffer.from('actual author')], [unrelated, Buffer.from('unrelated input')],
+      ...outputs.map(path => [path, Buffer.from('{}')])])
+    const hash = bytes => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')
+    const family = (id, authorRoots, receipts) => ({ id, state: 'candidate-interface', authority: 'test',
+      decisions: [], authorRoots, authoredInputs: [], inputReceipts: [], receipts, consumers: [] })
+    const contract = { families: [family('had-fixed-inlet-arrangement', [author], outputs), family('other', [unrelated], [])],
+      gitBlobs: Object.fromEntries([...contents].map(([path, bytes]) => [path, hash(bytes)])),
+      receiptEdges: [{ receipt: outputs[0], location: ['sources'], format: 'map', algorithm: 'gitBlob' }] }
+    const manifest = join(folder, 'source-coverage.json')
+    const bind = () => writeFileSync(manifest, JSON.stringify(contract))
+    bind()
+    const readFixture = path => contents.get(path)
+    // A malformed output and a missing output are precisely what this batch replaces.
+    contents.set(outputs[0], Buffer.from('{broken'))
+    contents.delete(outputs[1])
+    assert.ok(loaded.auditSourceCoverage(readFixture).findings.length >= 2)
+    assert.deepEqual(loaded.auditFixedInletProductionSources(readFixture).findings, [])
+    contents.set(author, Buffer.from('changed actual author'))
+    assert.ok(loaded.auditFixedInletProductionSources(readFixture).findings.some(row => row.path === author))
+    contents.set(author, Buffer.from('actual author'))
+    contents.set(unrelated, Buffer.from('changed unrelated input'))
+    assert.ok(loaded.auditFixedInletProductionSources(readFixture).findings.some(row => row.path === unrelated))
+    contents.set(unrelated, Buffer.from('unrelated input'))
+    // A broken edge on another receipt remains a gate even when its file identity is current.
+    contract.receiptEdges.push({ receipt: unrelated, location: ['missing'], format: 'map', algorithm: 'gitBlob' })
+    bind()
+    assert.ok(loaded.auditFixedInletProductionSources(readFixture).findings.some(row => row.receipt === unrelated))
+    contract.receiptEdges.pop()
+    contract.families[1].inputReceipts.push(outputs[0])
+    bind()
+    assert.throws(() => loaded.auditFixedInletProductionSources(readFixture), /input role/)
+    contract.families[1].inputReceipts = []
+    contract.families[1].historicalInputs = [outputs[1]]
+    bind()
+    assert.throws(() => loaded.auditFixedInletProductionSources(readFixture), /input role/)
+  } finally { rmSync(sandbox, { recursive: true, force: true }) }
+})

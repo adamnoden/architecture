@@ -1046,7 +1046,10 @@
         "project/str/studies/wet-masonry-arch-native-captures.tar.xz",
         "project/str/studies/wet-masonry-arch-released-captures.tar.xz",
         "project/str/studies/wet-masonry-arch-rise-captures.tar.xz",
-        "project/str/studies/wet-masonry-arch-bed-captures.tar.xz"
+        "project/str/studies/wet-masonry-arch-bed-captures.tar.xz",
+        "project/str/studies/service-room-ground-receiver-captures-20261129.tar.xz",
+        "project/str/studies/service-room-ground-baseline-two-room-20261129.tar.xz",
+        "project/str/studies/captures/current-positive-wet-pad-20261129.tar.xz"
       ],
       "receipts": [
         "project/str/studies/masonry-frame-a-proof.json",
@@ -1089,11 +1092,9 @@
         "project/str/studies/wet-masonry-arch-bed-proof.json",
         "project/str/studies/wet-masonry-arch-bed.svg",
         "project/str/studies/service-room-ground-observed-two-room-20261126.json",
-        "project/str/studies/service-room-ground-observed-two-room-20261126.tar.xz",
         "project/str/studies/service-room-ground-comparison.json",
         "project/str/studies/service-room-ground-comparison-captures.tar.xz",
-        "project/str/studies/service-room-ground-receiver-proof.json",
-        "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz"
+        "project/str/studies/service-room-ground-receiver-proof.json"
       ],
       "consumers": [
         "compiler/reference-house/current-design/structural-masonry-frame.ts",
@@ -1215,7 +1216,9 @@
         "project/str/studies/floor-refinement-execution-limit.json",
         "project/str/studies/global-mmd-native-controls.json",
         "project/str/studies/global-mmd-mesh-cut-controls.json",
-        "project/str/studies/four-l-joint-default-thread-attempt.json"
+        "project/str/studies/four-l-joint-default-thread-attempt.json",
+        "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz",
+        "project/str/studies/service-room-ground-observed-two-room-20261126.tar.xz"
       ]
     },
     {
@@ -1241,7 +1244,9 @@
         "project/ias/studies/study-floor-handling.py",
         "compiler/reference-house/current-design/assemblies/study-ordinary-handling.ts",
         "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts",
-        "project/ias/studies/study-furniture-motion.py"
+        "project/ias/studies/study-furniture-motion.py",
+        "compiler/reference-house/current-design/assemblies/study-cable-installation.ts",
+        "project/had/studies/incoming-water-geometry.mjs"
       ],
       "authoredInputs": [
         "project/ias/studies/adaptable-study-lighting.json",
@@ -1273,12 +1278,14 @@
         "scripts/compile-current-design.ts",
         "project/had/owner-design-pack-preparation.md",
         "compiler/reference-house/current-design-engineering-browser-boundary.test.ts",
-        "compiler/reference-house/current-design-study-lighting-circuit.test.ts"
+        "compiler/reference-house/current-design-study-lighting-circuit.test.ts",
+        "compiler/reference-house/current-design-study-cable-installation.test.ts"
       ],
       "producerChecks": [
         "node --import tsx project/ias/studies/adaptable-study-lighting.mjs --check",
         "node --import tsx --test compiler/reference-house/current-design-study-lighting.test.ts",
-        "node --import tsx --test compiler/reference-house/current-design-study-lighting-circuit.test.ts"
+        "node --import tsx --test compiler/reference-house/current-design-study-lighting-circuit.test.ts",
+        "node --import tsx --test compiler/reference-house/current-design-study-cable-installation.test.ts"
       ]
     },
     {
@@ -2948,7 +2955,7 @@
       ],
       "format": "value",
       "algorithm": "sha256",
-      "source": "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz"
+      "source": "project/str/studies/service-room-ground-receiver-captures-20261129.tar.xz"
     },
     {
       "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
@@ -2957,7 +2964,7 @@
       ],
       "format": "value",
       "algorithm": "sha256",
-      "source": "project/str/studies/service-room-ground-observed-two-room-20261126.tar.xz"
+      "source": "project/str/studies/service-room-ground-baseline-two-room-20261129.tar.xz"
     },
     {
       "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
@@ -2986,6 +2993,17 @@
       "format": "path-and-blob",
       "algorithm": "gitBlob",
       "source": "project/mat/studies/internal-opening-profile-inputs.json"
+    },
+    {
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "location": [
+        "upstreamEvidence",
+        "captureArchive",
+        "sha256"
+      ],
+      "format": "value",
+      "algorithm": "sha256",
+      "source": "project/str/studies/captures/current-positive-wet-pad-20261129.tar.xz"
     }
   ],
   "gitBlobs": {
@@ -3241,7 +3259,7 @@
     "project/str/studies/dry-side-ground-section.json": "c51203bc337988e8ce27135f014ac233c5ade595",
     "project/triad-interface-contract.md": "a82cfbf0c4a7be0f18cfed6307583e3cff3ddfe9",
     "project/str/studies/dry_side_ground_section.py": "ab7455c6b2a7f3406bed27babed2b6cbd17276e7",
-    "project/str/studies/distributed-floor-compatibility-proof.json": "7f8791eb163832d1685100da549535b710104269",
+    "project/str/studies/distributed-floor-compatibility-proof.json": "8572f240105c443316eb0ef9e66bc6567f94124e",
     "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
     "project/str/studies/distributed-floor-compatibility.svg": "ea960660b19f1a43fd65e6e00e5db601eeb4becc",
     "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
@@ -3294,11 +3312,11 @@
     "scripts/compile-current-design.ts": "565d993c27fa9605a63b784b58b10b579928134c",
     "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
     "project/str/vertical-rc-floor-gravity-result.md": "0e1e13b47a082c77ebc9d652b54b5b10a36b814d",
-    "project/str/studies/vertical-rc-floor-proof.json": "55d3f2ddae0c23fd04524b41988fa0a13f9d9869",
+    "project/str/studies/vertical-rc-floor-proof.json": "f1aae919cc2845430e1b9a367a61ef41dc96768e",
     "project/str/studies/vertical_floor_views.py": "d7a071e9026343b27618668b658dd5d4c894e79b",
     "project/str/studies/vertical-floor-requirements.txt": "871c966c09f89af68c058514f0f7ecce9f1578d3",
     "project/str/studies/vertical_rc_floor_proof.py": "931d6f005da92f55922bd0976fc52e687a2a0080",
-    "project/str/studies/vertical-rc-floor.svg": "e760b741681d775434f30a789ca17770e0f348f7",
+    "project/str/studies/vertical-rc-floor.svg": "6ed2706df136121d312d39057260def89a569816",
     "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
     "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
     "compiler/reference-house/current-design/structural-vertical-floor.ts": "ea73d31c283052b1cc123a78f2aee0666204c14f",
@@ -3344,7 +3362,7 @@
     "project/str/studies/roof_surface_pressure_proof.py": "c6de2ceb21f113e4672d870f3512754318b99c23",
     "project/str/studies/straight_frame_cage_proof.py": "04a03d0ec19f885e611cd1549d9d0a5fc2c4eeb1",
     "compiler/reference-house/current-design/inlet-source-envelope.ts": "e5ec1559cc8215c21ebbf708adee3a690ac90a56",
-    "project/had/studies/inlet-source-envelope.ts": "04791c290b094f44bd77187d82ba0b309c455707",
+    "project/had/studies/inlet-source-envelope.ts": "16cc508d2c4e3630fe51964cf9509aae86c98f2a",
     "project/had/inlet-source-and-room-decision.md": "60c2f3c38881c4b00b5cc2e3cdf43c3e82bce6a8",
     "project/had/studies/inlet-source-envelope.results.json": "b5ea4f74cbbebf85db825b62d6ba95ce61b31ba0",
     "project/had/studies/inlet-source-envelope.svg": "3fdd623d686501381fc3fa4953e46fe2a9c5774a",
@@ -3365,8 +3383,8 @@
     "project/str/floor-section-result.md": "57386497f30c777bcafc8090cac8b462add8b87c",
     "compiler/reference-house/current-design/structural-floor-section.ts": "bc74cf0217b80be3e8a2a45f38211814362732ef",
     "project/str/studies/floor_section_proof.py": "9ab873623174bd4ec52c84473527d818874d7bc0",
-    "project/str/studies/floor-section-proof.json": "ff34a52e0b089db21f43048c546d3b3b06ef76b4",
-    "project/str/studies/floor-section-250.svg": "b9743f51fd2b5eca6f8d6749c1134415f44a67c1",
+    "project/str/studies/floor-section-proof.json": "b401acb6ebd570ebf32a94189e0db6f9c949a9e5",
+    "project/str/studies/floor-section-250.svg": "df2d6f6ef62885310358d41db5e248c854003ef0",
     "project/str/seated-wet-support-result.md": "050fd3a05d62bbd7f044e0b6de508f5d526c7a1b",
     "project/str/studies/seated_wet_support.py": "f2dca4fc0895dfa7e3841728bcec7386a4630472",
     "compiler/reference-house/current-design/structural-floor-cuts.ts": "1485f67dd29c197b36a56f0577f71106723d435e",
@@ -3375,7 +3393,7 @@
     "project/str/studies/floor-section-cuts-inputs.json": "2e3cacf69a359f114b6b744b399f1f045ec73514",
     "project/str/studies/seated-pre-nodal-history.json": "8ad773610e8c3bc6693e30bb9a4538eda7094fbd",
     "project/str/studies/floor-section-cuts-proof.json": "752bba078a64d6d417b4724363e0cc8836b72a2e",
-    "project/str/studies/seated-wet-support-floor.svg": "8d6fa5285ee3e12584fd336a2abbeee32b0feac8",
+    "project/str/studies/seated-wet-support-floor.svg": "9ab0cc2cf68f25030fc5199133941c5f332525e2",
     "project/str/studies/floor-section-cuts.ts": "f5e058d4cc5ea964ff06cd1713e47f464860fb8b",
     "compiler/reference-house/current-design/inlet-room-catchment.ts": "a2b5cd0b166996cb4dc0ede9ed4d6dbfd4e2fb58",
     "project/had/inlet-whole-room-convergence.md": "5142ba87553d42094e62a908e207f5335f1d8731",
@@ -3396,7 +3414,7 @@
     "compiler/reference-house/current-design/inlet-room-pan.ts": "2741dc2a938ed0b21b8b0479b4afd29f519e072b",
     "project/had/studies/inlet-local-pan.svg": "e3da3b38a4eb4532e8f3d3a9ab713a6d20aa2be9",
     "project/str/studies/floor-refinement-execution-limit.json": "abf0adbf9e94371b785cc5cd03096d053612dbfb",
-    "project/str/studies/wet-support-cage-comparison-proof.json": "d391fb9202c21e321eeda03a918428d40be5def8",
+    "project/str/studies/wet-support-cage-comparison-proof.json": "226753f92665361918ad70af7d0d708cf750feea",
     "project/str/studies/wet_support_cage_comparison_proof.py": "0053acaa5e6e8108be490bd751511cfd3d597c1b",
     "project/str/wet-bearing-and-post-head-result.md": "d5a10da9e1e84f766359e0af1bdf70a2e5ea717a",
     "project/str/sparse-inplane-condensation-result.md": "0b0a15c07f9cddaba282b3bdf2046667babee2e2",
@@ -3411,17 +3429,17 @@
     "project/str/studies/global-mmd-mesh-cut-controls.json": "ca43d2e938f0d604abbd1bbc73e1d67cd82b6f48",
     "project/str/studies/wet-post-head-duties-proof.json": "47ed42d1b6ba8d2d703e65367b8b74b9ab8e8b50",
     "project/ias/adaptable-room-lighting-brief.md": "70f7030deee8a50c4c6491dfc20092db7b8fe8bd",
-    "project/ias/adaptable-room-lighting-result.md": "c711e7d1b2db48dde66f6ce6cc6b0c6edb5d8466",
-    "compiler/reference-house/current-design/assemblies/study-lighting.ts": "d44c852a7c5d71f80c47b0e5bfa2e682376b4610",
-    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "ad52eea6c8dc7decde84c5a2ace9b5df76b401a6",
-    "project/ias/studies/adaptable-study-lighting.mjs": "d31032661fd7d19cac1a4f76e5d608377f355c12",
+    "project/ias/adaptable-room-lighting-result.md": "1f27e9c409d44c2cb6c350b41e451b31eba971b9",
+    "compiler/reference-house/current-design/assemblies/study-lighting.ts": "b52c49c624ebec090313e4d29a1279226de23946",
+    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "db84fb9d27ec646b6bbe7abc397cd86c627a3061",
+    "project/ias/studies/adaptable-study-lighting.mjs": "e212db7152a7e36b4b1b77f3fa6d6122c1b604e7",
     "project/ias/studies/adaptable-study-lighting.json": "63b335e82c72518bb1346c3d70e9ce3bfa02bd9d",
-    "project/ias/studies/lighting-component-references.json": "08acef3742dbcd7d457889e504ec79dee67d7c6e",
+    "project/ias/studies/lighting-component-references.json": "5953ccb88936b5f3b8bb88769ba3302392899af8",
     "project/ias/studies/study-door-reveal.json": "58afaada3083a21bf103fe3a658db31807a75e26",
-    "project/ias/studies/adaptable-study-lighting.results.json": "af62b69b9ae8e94a8880f8accc1bb3b8962f3ff2",
-    "project/ias/studies/adaptable-study-lighting-comparison.svg": "5f9ef7a3364dc66397de14976ddba1b9f47117a2",
+    "project/ias/studies/adaptable-study-lighting.results.json": "6085990cc0a9cf3300cac619d384976d40021f3a",
+    "project/ias/studies/adaptable-study-lighting-comparison.svg": "da3e0cdf87da9277dedba321cd271f4530e860dd",
     "project/ias/studies/adaptable-study-lighting-corner.svg": "d02a91918ce127e33b89e6e6eb391b7282b4157c",
-    "project/ias/studies/adaptable-study-lighting-routes.svg": "cf9dac0d6b27bbc26d21e764f0544615d9ff372a",
+    "project/ias/studies/adaptable-study-lighting-routes.svg": "f1b6bbde2f055c540cfe7f49c8884d27464e24ba",
     "project/ias/studies/adaptable-kitchen-lighting.svg": "1861c38180fc9bcfec15c2e68e9c1a5f16a884c7",
     "compiler/reference-house/current-design/assemblies/study-room-kit-projection.ts": "53f370329e52a1fac329ff8c1be90f3e795661cf",
     "compiler/reference-house/current-design-study-lighting.test.ts": "4d8a47d03240b9839b8c9c77ea72d6d5a59608c5",
@@ -3477,7 +3495,7 @@
     "project/str/studies/four_l_joint_recovery_test.py": "5b21f896fb60b7bf19a7bfa7fdb8d2f8f9002db9",
     "project/str/studies/four_l_joint_material_audit_test.py": "1b1e36c15e5ebc7169e98d52858713e461c41c1d",
     "project/str/studies/four-l-joint-proof.json": "48d45f1e40a207325a8c376680b05e3d27f0ac5e",
-    "project/str/studies/four-l-joint-material-audit.json": "e4a0c53427a4a546cfe229c999fbf81e0e0c6e55",
+    "project/str/studies/four-l-joint-material-audit.json": "91127a1d297d25113d9c465ca6d449eb6a5d5a27",
     "project/str/studies/four-l-joint-default-thread-attempt.json": "980256752350cc54e2071bddf34e766dd6bd0133",
     "compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts": "20ce3c781fd5eb947c92bc9de09c259b7774a940",
     "project/ias/studies/adaptable-study-lighting-common-depth.svg": "2ad54ec8195668e3b0a9b9daa991c8c194abc478",
@@ -3544,8 +3562,8 @@
     "compiler/reference-house/current-design/inlet-split-plant-room.ts": "d5d388a990dadd4f62d278df8fc3a221276243c1",
     "project/had/studies/inlet-split-plant-room-candidate.json": "0c1ae72ef1555b4ceca31f61d6fa7b6cf02a8eb8",
     "project/had/studies/inlet-split-plant-room.svg": "f99d1f31b90254e09d6ba87259c7953551d811c7",
-    "project/str/studies/wet_pad_fan_recovery_proof.py": "f3d6a3b4646ef6f41ad3f4ab48d2b7be542ba3e4",
-    "project/str/studies/wet-pad-fan-recovery-proof.json": "93e1aa82b3d01545d0fe09fb39e3ad25ede687c1",
+    "project/str/studies/wet_pad_fan_recovery_proof.py": "e362c66a88fba98836ca0265abbd1af6dd458486",
+    "project/str/studies/wet-pad-fan-recovery-proof.json": "2f0d10c4f0c79501eabd64a72a71e833787de23d",
     "compiler/reference-house/current-design/inlet-split-plant-room-choice.ts": "a9e7a5a4bf0d1f97d2f0ff635f013af7f1cd5990",
     "project/str/studies/wet_beam_rectangular_return.py": "ca5b6ed8e11cd67b23e58ce7ebf0436bf08cac21",
     "compiler/reference-house/current-design/structural-wet-beam-end-settings.ts": "bda148e3ae2f64764491ed95631fe11611366c7a",
@@ -3563,8 +3581,8 @@
     "project/str/studies/uniform-slab-law-end-consequence.json": "f0cbabb097efdb4959bfc688fa85d6888b6e5c5c",
     "project/str/uniform-slab-law-comparison.md": "e2c33f84d6f187d3a45a8e328d7e7af8b9e3f3c7",
     "project/str/studies/uniform_slab_law.py": "48fddeb0a0e0b8436649e60816e655a1fb4a94b9",
-    "project/str/studies/uniform_slab_law_proof.py": "746cb407265b7d2e395d94d259bc8d73e423aec8",
-    "project/str/studies/uniform-slab-law-inputs.json": "1cc9682b87e12b967290e93e28d95736721bf337",
+    "project/str/studies/uniform_slab_law_proof.py": "626126d26c970efeda041db78be78188be174710",
+    "project/str/studies/uniform-slab-law-inputs.json": "3d43419db0c6a6d826483255db5c4003c4335e5b",
     "project/str/studies/uniform_slab_law_test.py": "58964d692ec1b8aba47764043b9c4bc2e5342c61",
     "project/str/studies/uniform_slab_end_consequence.py": "b96759bbb94c05e624d5abc8de4e372c08eec042",
     "project/str/studies/uniform-slab-law-native-captures.tar.xz": "0949de6e5a10d114f53cf79f477ff34d8a9c8662",
@@ -3643,9 +3661,9 @@
     "compiler/reference-house/current-design-inlet-open-closed-outfall.test.ts": "a3bd891e5985278a7f0d12c7f0055ab75eeda382",
     "project/had/studies/inlet-open-closed-outfalls.svg": "c64f07aba94faf52155f011af736d7e928ee7fb1",
     "project/str/studies/service_room_ground_receivers_test.py": "bfaba02d53038942daa121e6e305bb2512a1e275",
-    "project/str/studies/service_room_ground_receiver_proof.py": "07cf5de4146ce5c9629b805529721aa81c5a01ca",
+    "project/str/studies/service_room_ground_receiver_proof.py": "faf879ea2054a7ff486b4311cb5c00c9d637381f",
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
-    "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
+    "project/str/studies/service-room-ground-receiver-proof.json": "f2ca5c703c97f3f574d6441bcbd9c104623c53f6",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
     "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
     "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
@@ -3698,14 +3716,14 @@
     "project/str/studies/current_finite_joint_signed_proof_test.py": "c8b2921ba44c5a30361962ea29143bcb04a5755e",
     "compiler/reference-house/current-design/assemblies/study-ordinary-handling.ts": "9f429c29f558d0870ad93dd8d34f99429399a05c",
     "compiler/reference-house/current-design-study-plan-applicability.test.ts": "dbb8baa4bc9242b7fb0e4383bea65c545b7b0ffc",
-    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "ad2716705cd4d96d7047a6c550780125cd3677b4",
-    "compiler/reference-house/current-design-study-lighting-circuit.test.ts": "cd9de2eb24817b1e0a69bff31c7c014a4c2652f2",
-    "project/ias/studies/working-study-lighting-circuit.svg": "253aa88431833ad9b241857863cf52bbc27857fd",
-    "project/ias/studies/working-study-lighting.results.json": "4b2bf2a54c13a361059e49b7308d2aa495277878",
+    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "709374565df1133e4dc8de54fccdbd1d4a3f2dfb",
+    "compiler/reference-house/current-design-study-lighting-circuit.test.ts": "080ef4f9ffc69afd39eedfb13bc62ff6b25b86aa",
+    "project/ias/studies/working-study-lighting-circuit.svg": "e3754095c73bf1cb948e18bcbe52985674494687",
+    "project/ias/studies/working-study-lighting.results.json": "3b03bcb01e6fd09662230c507c774d7327953304",
     "project/ias/studies/study-floor-handling.py": "99f909611ae0f1d1df9dcec6b7516a775b6b1b4b",
     "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts": "93aa13c887624fae405ee78aada387ff46984a12",
     "project/ias/studies/study-furniture-motion.py": "76ec30124e3a955ae551cc6e4a2bdf2dddb7e409",
-    "project/str/studies/current_two_room_proposed.mjs": "2efc9ecf2b9980c603b31d63284e3b8c51f27f23",
+    "project/str/studies/current_two_room_proposed.mjs": "3df95efd9d9db0f7ff4f4a94eee9cd0629a877f1",
     "project/str/studies/current_two_room_pure_source_test.mjs": "3a3114b694285e697035872a58ff112eb106f521",
     "project/str/studies/service_room_ground_history_test.py": "a4a53a3cdb5986783d5389d2a8cb8369e3308530",
     "project/str/studies/service_room_ground_proposed_test.py": "c0532802c37f549c0cb971467a4904d8f3fa7832",
@@ -3713,7 +3731,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "3da8c4f06fd4f7c73ae735c22d6f6e608f5ca1d7",
+    "project/ccr/studies/working-house-comparison.json": "32c53cb3d5ed3733bec330bfe3239f62a2229814",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3734,6 +3752,11 @@
     "project/mat/studies/internal-opening-profile-inputs.json": "e05074c4ce5b121528fa2a05baf49bc418e46cb8",
     "project/had/studies/internal-opening-profiles.svg": "2ef4ae07ea92f5d7fb744707cdbffdd69eb80299",
     "project/str/east-precast-product-brief.md": "4a3d341eb3103f0ee2951f7da23e158a8631ea08",
-    "project/str/internal-opening-profiles.md": "4cb27c77694dd6740df6d1e6789b6aca114e15d2"
+    "project/str/internal-opening-profiles.md": "4cb27c77694dd6740df6d1e6789b6aca114e15d2",
+    "project/str/studies/service-room-ground-baseline-two-room-20261129.tar.xz": "8707450a4aae753e4b27421f824c4db3c17661d1",
+    "project/str/studies/captures/current-positive-wet-pad-20261129.tar.xz": "20b8fb9023c116f4c2cf9ddf7d0eaba199f8a8fc",
+    "project/str/studies/service-room-ground-receiver-captures-20261129.tar.xz": "ebb049375c51918bbc0cff07a8bf979b315ee689",
+    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "0ee5fb1e4fe734b4d2146d5af3f6c037e73d4ff5",
+    "compiler/reference-house/current-design-study-cable-installation.test.ts": "aa3dda5fad2866f4273ecac25e9b77970f57065f"
   }
 }

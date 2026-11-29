@@ -110,6 +110,34 @@ export function auditSourceCoverage(read: FileReader = readSource) {
   }
 }
 
+/** Only this exact batch may replace its own stale outputs during production.
+ * The public audit stays strict, and every input and unrelated receipt still gates the write.
+ */
+export const fixedInletOutputPaths = Object.freeze([
+  'inlet-cabinet-copper.results.json', 'inlet-cabinet-copper.svg',
+  'inlet-source-envelope.results.json', 'inlet-source-envelope.svg',
+  'inlet-bank-carrier.results.json', 'inlet-local-pocket.results.json',
+  'inlet-open-closed-outfalls.svg', 'inlet-indoor-cuts.svg', 'inlet-split-plant-branch.svg',
+  'inlet-store-drain.svg', 'inlet-split-plant-room.svg', 'inlet-split-plant-station.svg',
+  'inlet-indoor-routes.svg', 'inlet-route-candidate.svg', 'inlet-bank-receiver.svg',
+  'inlet-bank-carrier.svg', 'inlet-local-pan.svg', 'inlet-local-pocket.svg', 'inlet-frame-support.svg',
+].map(name => `project/had/studies/${name}`))
+
+export function auditFixedInletProductionSources(read: FileReader = readSource) {
+  const audit = auditSourceCoverage(read)
+  const owner = audit.families.find(family => family.id === 'had-fixed-inlet-arrangement')
+  const outputs = new Set(fixedInletOutputPaths)
+  for (const path of outputs) {
+    if (!owner?.receipts.includes(path) || audit.families.some(family =>
+      [...family.decisions, ...family.authorRoots, ...family.authoredInputs, ...family.inputReceipts, ...(family.historicalInputs ?? [])].includes(path))) {
+      throw new Error(`Fixed-inlet production output has an input role or lacks its owner: ${path}`)
+    }
+  }
+  return { ...audit, findings: audit.findings.filter(finding =>
+    !(typeof finding.path === 'string' && outputs.has(finding.path)) &&
+    !(typeof finding.receipt === 'string' && outputs.has(finding.receipt))) }
+}
+
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const audit = auditSourceCoverage()
   process.stdout.write(JSON.stringify(audit, null, 2) + '\n')

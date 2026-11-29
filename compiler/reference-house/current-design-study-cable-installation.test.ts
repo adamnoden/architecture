@@ -1,0 +1,88 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import {cableBowLength,cableEntryBow} from './current-design/assemblies/study-cable-installation.js'
+
+test('inextensible local family closes by independent fine midpoint integration; smaller offset preserves gland straight',()=>{
+ for(const [top,entry,run]of [[2915,200,115],[2875,250,90]]){
+  const p=cableEntryBow(top!,entry!,run!,50,80)
+  assert.equal(p.status,'closed')
+  const H=p.heightMm!,R=p.radiusMm!,n=40000
+  let integral=0
+  for(let j=0;j<n;j++){const t=(j+.5)/n;integral+=Math.hypot(H,480*t*(1-t))/n}
+  assert.ok(Math.abs(integral-H-(2-Math.PI/2)*(R-50))<1e-7)
+  assert.ok(p.straightMm!>=36)
+  assert.ok(Math.abs(p.closureMm!)<1e-8)
+  assert.ok(R>=50&&R<54)
+ }
+ const tooFar=cableEntryBow(2875,250,90,50,100)
+ assert.ok(tooFar.straightMm!<36)
+})
+
+test('radius and length recompute throughout seating; no bend or physical acceptance is inferred',()=>{
+ let before=Infinity
+ for(let D=80;D>=0;D-=2){const p=cableEntryBow(2875,250,90,50,D);assert.ok(p.radiusMm!<=before+1e-8);assert.ok(p.radiusMm!>=50-1e-8);before=p.radiusMm!}
+ assert.equal(cableBowLength(2500,0),2500)
+ assert.throws(()=>cableEntryBow(2875,250,40,50,80),/DOMAIN/)
+ assert.throws(()=>cableEntryBow(2875,250,90,50,NaN),/DOMAIN/)
+ assert.equal(cableEntryBow(2875,250,90,50,1500).status,'entry-run-too-short')
+})
+
+test('actual saved source computes both full-cut receiving poses, hand bounds and explicitly designed clear guides; adverse edits withdraw the witness',async()=>{
+ const {readFileSync}=await import('node:fs')
+ const {readEngineeringEditDocument}=await import('./current-design/engineering-edit.js')
+ const {prepareCurrentDesignCompile}=await import('./current-design/compile.js')
+ const {resolveCurrentDesign}=await import('./current-design/resolve.js')
+ const {deriveStudyLighting,lightingBasis,readLightingComponents}=await import('./current-design/assemblies/study-lighting.js')
+ const d=readEngineeringEditDocument(JSON.parse(readFileSync(new URL('../../project/ccr/studies/working-house-comparison.json',import.meta.url),'utf8')))
+ const kit=await prepareCurrentDesignCompile(d.design).studyRoomKit({schema:'ias-study-room-kit-case/1',units:'mm',...d.stages.studyRoomKit!},d.stages.distributedFloor)
+ const b=lightingBasis(resolveCurrentDesign(d.design),kit),c=readLightingComponents(),input={schema:'ias-study-lighting-case/1',units:'mm',...d.stages.studyLighting!}
+ const run=(q=c)=>deriveStudyLighting(input,b,q),a=run(),ins=a.circuit.installation
+ assert.ok(ins.sourceSupported)
+ assert.deepEqual(ins.issues,[])
+ assert.ok(ins.rawPoses.every(p=>!p.geometricFailure&&Math.abs(p.stockResidualMm)<.2))
+ assert.ok(ins.rawPoses.every(p=>p.wallChecks.filter(w=>w.crossingObserved).length===3&&p.missingCrossings.length===0))
+ assert.ok(ins.rawPoses.every(p=>p.minimumFurniture&&p.minimumFurniture.reserveMm>=5&&p.freeCUEndWorkingReserveMm>=5))
+ assert.ok(ins.rawPoses.every(p=>p.furnitureChecks.some(v=>v.id==='service-emitter-guest-WC-E')&&p.furnitureChecks.some(v=>v.id==='service-utility-electricalStation'&&v.authority.includes('ceiling'))))
+ assert.ok(ins.rawPoses.every(p=>p.pathMm.length<500&&p.drawingPathToleranceMm===1))
+ assert.ok(ins.offsetFamily.every(r=>r.phases.every(p=>!('pathMm'in p))))
+ assert.ok(ins.guides.every(g=>g.boreDiameterMm===20&&g.sleeveClearMm===16&&g.mouthClearMm===14&&g.capDiametralReserveMm===2&&!g.suppliedHardwareQualified))
+ assert.ok(ins.handChecks.every(h=>h.reachMm<=600&&h.minimumFixed!.reserveMm>=5&&h.retainedLightingReserveMm>=5))
+ const seat=ins.handChecks.find(h=>h.id==='east-seat-finger-sweep')!
+ const independent=seat.boxMm[0]!-a.circuit.feeders[1]!.verticesMm.at(-2)![0]!-3.3-10-a.circuit.feeders[1]!.chordErrorMm
+ assert.ok(Math.abs(independent-seat.retainedLightingReserveMm)<1e-7)
+ assert.equal(ins.qualifications.wholeRawCutStagingQualified,false)
+ assert.equal(ins.qualifications.physicalAcceptance,false)
+ assert.equal(a.circuit.consumedCableRenewal.newCoilFeedAndFormAccessQualified,false)
+ const edit=(v:Partial<typeof c.circuitDesign.installation>)=>{const q=structuredClone(c);q.circuitDesign={...q.circuitDesign,installation:{...q.circuitDesign.installation,...v}};return run(q)}
+ for(const v of [{roomwardMm:100},{carrierReleased:false},{releasedFrontIndices:[]},{capOuterMm:15},{glandBareClearRequirementMm:6},{rawCuEndLiftMm:0},{rawCuWorkOffsetXMm:0},{rawPark:{...c.circuitDesign.installation.rawPark,slackLoopRadiusMm:150}},{carrierParkXYXYMm:[1000,1500,1280,1760]},{rawPark:{...c.circuitDesign.installation.rawPark,laneScale:0}}]){
+  const bad=edit(v)
+  assert.ok(bad.circuit.installation.issues.length>0,JSON.stringify(v))
+  assert.notEqual(bad.circuit.installation.designDigest,ins.designDigest)
+  assert.deepEqual(bad.circuit.feeders,a.circuit.feeders)
+  assert.deepEqual(bad.circuit.homeRuns,a.circuit.homeRuns)
+  assert.deepEqual(bad.commonRoom,a.commonRoom)
+  assert.deepEqual(bad.kitchen,a.kitchen)
+ }
+ const changed=structuredClone(c);changed.circuitDesign={...changed.circuitDesign,highLevelMm:changed.circuitDesign.highLevelMm+10}
+ const raised=run(changed)
+ assert.ok(raised.circuit.installation.sourceSupported)
+ assert.notEqual(raised.circuit.installation.designDigest,ins.designDigest)
+ assert.notEqual(raised.circuit.installation.rawStock[0]!.initialCutLengthMm,ins.rawStock[0]!.initialCutLengthMm)
+ assert.deepEqual(raised.circuit.homeRuns,a.circuit.homeRuns)
+ assert.deepEqual(raised.commonRoom,a.commonRoom)
+ const tallerBasis=structuredClone(b);const radiator=tallerBasis.electrical.furnitureSolids.find(v=>v.id==='service-emitter-guest-WC-E')!;radiator.box[5]=3000
+ const blockedRadiator=deriveStudyLighting(input,tallerBasis,c).circuit.installation
+ assert.ok(blockedRadiator.sourceSupported&&blockedRadiator.rawPoses.some(p=>p.furnitureChecks.some(v=>v.id===radiator.id&&v.reserveMm<5)))
+ const former=structuredClone(c);former.circuitDesign={...former.circuitDesign,spineYMm:2350}
+ const formerBores=run(former).circuit.installation
+ assert.ok(formerBores.sourceSupported&&formerBores.rawPoses.some(p=>p.furnitureChecks.some(v=>v.id==='service-utility-electricalStation'&&v.reserveMm<5)))
+ assert.deepEqual(run(former).circuit.homeRuns,a.circuit.homeRuns)
+ const fourth=structuredClone(c);fourth.circuitDesign={...fourth.circuitDesign,spineYMm:2450,spinePitchMm:40}
+ const unsupported=run(fourth).circuit.installation
+ assert.equal(unsupported.sourceSupported,false,'The Utility north-wall fourth crossing must withhold this three-bore method')
+ assert.deepEqual(JSON.parse(JSON.stringify(ins)),ins,'The computed contract must survive the actual CLI JSON boundary')
+ const narrow=structuredClone(c);narrow.localHomeRunCandidate={...narrow.localHomeRunCandidate,bayWidthMm:310}
+ const rejected=run(narrow)
+ assert.equal(rejected.construction.localHomeRunComparison.status,'GEOMETRY_REJECTED')
+ assert.equal(rejected.circuit.installation.sourceSupported,false)
+})

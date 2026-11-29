@@ -10,9 +10,10 @@ from service_room_ground_receiver_replay import check,extract,adversarial,FIELDS
 
 D=Path(__file__).resolve().parent
 ROOT=D.parents[2]
-ARCHIVE=D/'service-room-ground-receiver-captures-20261126.tar.xz'
+# The20261126 archives remain unchanged historical captures. Current source uses this fresh three-solve programme.
+ARCHIVE=D/'service-room-ground-receiver-captures-20261129.tar.xz'
 PROOF=D/'service-room-ground-receiver-proof.json'
-OLD=D/'service-room-ground-observed-two-room-20261126.tar.xz'
+OLD=D/'service-room-ground-baseline-two-room-20261129.tar.xz'
 METHOD='project/str/studies/service_room_ground.py'
 
 def sha(data):return hashlib.sha256(data).hexdigest()

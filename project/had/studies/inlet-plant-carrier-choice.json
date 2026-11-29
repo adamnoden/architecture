@@ -1,0 +1,40 @@
+{
+  "schema": "had-plant-carrier-choice/1",
+  "sourceGuideXMm": 11510,
+  "upperStoreGuideXMm": 10450,
+  "lowerStoreGuideZMm": 700,
+  "treeTipOffsetMm": 200,
+  "lowerPostReleaseZMm": 2000,
+  "clearanceTargetMm": 5,
+  "sectionsMm": {
+    "post": [
+      40,
+      3
+    ],
+    "brace": [
+      20,
+      2
+    ]
+  },
+  "dimensionsMm": {
+    "collarAxialWidth": 40,
+    "collarLoadOffset": 50,
+    "wallPlate": 150,
+    "hangerPlate": 100,
+    "lowerHeadPlate": 140,
+    "plateThickness": 8,
+    "lowerJointPlate": 80,
+    "lowerPostOffsetX": 130,
+    "lowerPostOffsetY": 55,
+    "lowerBraceOffsetX": 100,
+    "lowerBraceOffsetY": 200,
+    "hangerHalfSpread": 100,
+    "hangerKneeRise": 100,
+    "railKneeOffset": 85,
+    "railBraceRise": 150,
+    "backingToolSize": 200,
+    "backingToolStandOff": 15,
+    "lowerReleaseToolSize": 120
+  },
+  "hangerLaw": "braced-rhs"
+}

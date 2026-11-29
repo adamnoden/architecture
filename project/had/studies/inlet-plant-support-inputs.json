@@ -1,0 +1,16 @@
+{
+  "schema": "had-plant-support-choice/1",
+  "receiverWallId": "plant-intermediate-arch",
+  "elasticModulusMpa": 117200,
+  "poissonRatio": 0.34,
+  "supports": [
+    {"id": "F", "pathId": "plant/outlet-stem", "stationAxis": 2, "stationMm": 1750, "axes": [0, 1, 2]},
+    {"id": "G", "pathId": "plant/outlet-stem", "stationAxis": 2, "stationMm": 2000, "axes": [0, 1]},
+    {"id": "H", "pathId": "plant/store-fixed", "stationAxis": 0, "stationMm": 11100, "axes": [1, 2]}
+  ],
+  "terminalMovementsMmRad": {
+    "source": [0, 0, 0, 0, 0, 0],
+    "store": [0, 0, 0, 0, 0, 0],
+    "tree": [0, 0, 0, 0, 0, 0]
+  }
+}

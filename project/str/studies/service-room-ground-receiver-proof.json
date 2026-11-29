@@ -5,121 +5,2285 @@
   "sourceAuditFindings": [
     {
       "kind": "changed-file",
-      "path": "project/ade/browser-editor/engineering_browser_test.py",
-      "expected": "c1a2350d11860e13d4f13503a6aaca0c3cd0d221",
-      "observed": "06e97f2b50531cc7cc87e73a347685284be072e4"
+      "path": "project/had/studies/inlet-source-envelope.ts",
+      "expected": "04791c290b094f44bd77187d82ba0b309c455707",
+      "observed": "16cc508d2c4e3630fe51964cf9509aae86c98f2a"
+    },
+    {
+      "kind": "changed-file",
+      "path": "project/str/studies/floor-section-250.svg",
+      "expected": "b9743f51fd2b5eca6f8d6749c1134415f44a67c1",
+      "observed": "df2d6f6ef62885310358d41db5e248c854003ef0"
+    },
+    {
+      "kind": "changed-file",
+      "path": "project/str/studies/seated-wet-support-floor.svg",
+      "expected": "8d6fa5285ee3e12584fd336a2abbeee32b0feac8",
+      "observed": "9ab0cc2cf68f25030fc5199133941c5f332525e2"
     },
     {
       "kind": "changed-file",
       "path": "project/str/studies/current_two_room_proposed.mjs",
-      "expected": "7d5d303bbfff02823fe753527fc44ad251068966",
-      "observed": "2efc9ecf2b9980c603b31d63284e3b8c51f27f23"
+      "expected": "2efc9ecf2b9980c603b31d63284e3b8c51f27f23",
+      "observed": "3df95efd9d9db0f7ff4f4a94eee9cd0629a877f1"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/south-inlet-under-sill.json",
+      "source": "project/had/studies/south-utility-inlet.json",
+      "algorithm": "gitBlob",
+      "expected": "4577b705131feaf2e895bb981238a85e835e2a5d",
+      "observed": "6b54dfe9993247ea16b4955d0f86e43788f336c0"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/south-inlet-under-sill.json",
+      "source": "project/had/studies/south-inlet-relief.json",
+      "algorithm": "gitBlob",
+      "expected": "ac660745da4eb1272c26b1a7de9bf17f42383eb8",
+      "observed": "ff78020d76582fba7311954f4f7ecfeba5f91f90"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/mat/studies/rear-wc-west-roof-interface.json",
+      "source": "project/had/studies/current-house-services.json",
+      "algorithm": "sha256",
+      "expected": "85042874ecad912f0d8f98b74e95c6bfe0b7165489ec41151f1bd65a11be4b8f",
+      "observed": "16ea34ff663e9190b36a5b4bfef78ec1b06ac9bde44bad7ae1751541539f2f1b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/receiver-selection.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "gitBlob",
+      "expected": "b5697f0e509bd501fae2befd39aed5656b6415a4",
+      "observed": "293ba9f68634b543148fd9540ddae761758aaab8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/receiver-selection.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "gitBlob",
+      "expected": "9a4e5c58d6457e07f6ad888a1925751e924c4cb7",
+      "observed": "77eb7d2ab335c1ea78b3b972cef929bd95b6a2e3"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/distributed-floor-compatibility-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/distributed-floor-compatibility-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/distributed-floor-compatibility-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/distributed-floor-compatibility-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/distributed-floor-compatibility-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/distributed-floor-compatibility-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/had/studies/house_vertical_profile.py",
+      "algorithm": "sha256",
+      "expected": "b7529c39fd9b3ea8fb2a3de019ee3321549cfc0e78adc9fc4264a30dc9fe5dda",
+      "observed": "3e15f5d0de15d7c07d51d460058011636a5953b6210b43ab1cb1594afec8d6bd"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/dry-side-ground-section.json",
+      "algorithm": "sha256",
+      "expected": "0af014135f5d520f9398929e2a9194d2f279e064bcd49a2278536b3705bad8f8",
+      "observed": "400ed3fae7ffd4045b568beeca78166f0244d76d95610bc4a9fff1143c150e34"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-occupied-interfaces.json",
+      "algorithm": "sha256",
+      "expected": "8083132336cdbdd1d51f7652e620e75741a4e66b0ac2cedae552c026cbfc3f77",
+      "observed": "48004fabaf0d640868d1f4ebe4fbbcc565ddfc6455baf9bbfd6893acd1e02183"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-bridge.py",
+      "algorithm": "sha256",
+      "expected": "6da4f723a2a28d4e7307f01c55d150d565cbc7575e9c5d6e19cd3b68a5ee98ed",
+      "observed": "153403ffd666109bdd522e9fc70b50d815f80327359cc92e179392ea44dcfc75"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-grid.py",
+      "algorithm": "sha256",
+      "expected": "16253b545126847df0250bda3d1260c3210434387feea9abf4b5a0758308f635",
+      "observed": "0d05f1e6d7e4cafb0c2dc2d37b098648f5e3eacce7c24bd059d05b01f41da0ca"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/had/studies/water-replan.mjs",
+      "algorithm": "sha256",
+      "expected": "9ef245c2f354dcd4952e3ffe2d07a24b3d8fff4a73257bca8d9d27627015c078",
+      "observed": "2fb6cf75853ee85dff5ad3753a647ff4f1a4e07c5be5750ecba24f1e86659c2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/had/studies/house_vertical_profile.py",
+      "algorithm": "sha256",
+      "expected": "b7529c39fd9b3ea8fb2a3de019ee3321549cfc0e78adc9fc4264a30dc9fe5dda",
+      "observed": "3e15f5d0de15d7c07d51d460058011636a5953b6210b43ab1cb1594afec8d6bd"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/dry-side-ground-section.json",
+      "algorithm": "sha256",
+      "expected": "0af014135f5d520f9398929e2a9194d2f279e064bcd49a2278536b3705bad8f8",
+      "observed": "400ed3fae7ffd4045b568beeca78166f0244d76d95610bc4a9fff1143c150e34"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-occupied-interfaces.json",
+      "algorithm": "sha256",
+      "expected": "8083132336cdbdd1d51f7652e620e75741a4e66b0ac2cedae552c026cbfc3f77",
+      "observed": "48004fabaf0d640868d1f4ebe4fbbcc565ddfc6455baf9bbfd6893acd1e02183"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-bridge.py",
+      "algorithm": "sha256",
+      "expected": "6da4f723a2a28d4e7307f01c55d150d565cbc7575e9c5d6e19cd3b68a5ee98ed",
+      "observed": "153403ffd666109bdd522e9fc70b50d815f80327359cc92e179392ea44dcfc75"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-grid.py",
+      "algorithm": "sha256",
+      "expected": "16253b545126847df0250bda3d1260c3210434387feea9abf4b5a0758308f635",
+      "observed": "0d05f1e6d7e4cafb0c2dc2d37b098648f5e3eacce7c24bd059d05b01f41da0ca"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/had/studies/water-replan.mjs",
+      "algorithm": "sha256",
+      "expected": "9ef245c2f354dcd4952e3ffe2d07a24b3d8fff4a73257bca8d9d27627015c078",
+      "observed": "2fb6cf75853ee85dff5ad3753a647ff4f1a4e07c5be5750ecba24f1e86659c2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/house-vertical-profile.results.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/vertical-rc-floor-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/vertical-rc-floor-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/vertical-rc-floor-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/vertical-rc-floor-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/vertical-rc-floor-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/vertical-rc-floor-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/masonry-frame-a-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/floor-section-cuts-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-support-cage-comparison-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-native96-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-native96-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-native96-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-native96-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-native96-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-native96-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-replay.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-replay.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-replay.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-replay.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-replay.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-replay.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-governing-actions.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-replay.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-replay.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-replay.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-replay.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-replay.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-replay.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-actions.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-actions.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-actions.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-actions.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-actions.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/monolithic-rc-translation-actions.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-bearing-refinement-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/four-l-joint-material-audit.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/fixed-normal-experiment.results.json",
+      "source": "project/str/studies/fixed-normal-experiment-inputs.json",
+      "algorithm": "sha256",
+      "expected": "7f0d04fd4552abca8aabb1d72deae6ff6a75fbc7e04dbda507f26d41878f51e3",
+      "observed": "4aac1265a36762b27ef5ac789919d1ec5876bbbbaab3613a9ad2ada6c54bacef"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour140.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour70.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour50.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-pad-fan-recovery-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-cabinet-copper.results.json",
+      "source": "project/had/studies/south-inlet-under-sill.json",
+      "algorithm": "gitBlob",
+      "expected": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9",
+      "observed": "696fc635b7d5c958d88f7c80d01d1d54ca1c18f4"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-cabinet-copper.results.json",
+      "source": "project/had/studies/current-house-services.json",
+      "algorithm": "gitBlob",
+      "expected": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+      "observed": "f14e3ad86cc43e1d163e5fb0484ec69671936934"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-cabinet-copper.results.json",
+      "source": "project/had/studies/south-inlet-wet-box.json",
+      "algorithm": "gitBlob",
+      "expected": "0fd78b5fd807351913fdb1333f6ecb4d667025e2",
+      "observed": "3255babe22b73fd2151284b364afd65e4ea275cb"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-cabinet-copper.results.json",
+      "source": "project/str/studies/reconciled-house-interface.json",
+      "algorithm": "gitBlob",
+      "expected": "4b680b7012bda54d4aff83da8f8718b3b191ea69",
+      "observed": "2be99cc301d30db6cf4b21a0a493fde653f06edc"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-cabinet-copper.results.json",
+      "source": "project/had/studies/south-inlet-relief.json",
+      "algorithm": "gitBlob",
+      "expected": "ac660745da4eb1272c26b1a7de9bf17f42383eb8",
+      "observed": "ff78020d76582fba7311954f4f7ecfeba5f91f90"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-cabinet-copper.results.json",
+      "source": "project/had/studies/south-utility-inlet.json",
+      "algorithm": "gitBlob",
+      "expected": "4577b705131feaf2e895bb981238a85e835e2a5d",
+      "observed": "6b54dfe9993247ea16b4955d0f86e43788f336c0"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-source-envelope.results.json",
-      "source": "compiler/reference-house/current-design/inlet-store-drain.ts",
+      "source": "project/had/studies/south-inlet-under-sill.json",
       "algorithm": "gitBlob",
-      "expected": "938289be42dc3cf6b118c253d606d4ed00278767",
-      "observed": "23e863185acc740248e05929482059d46d386532"
+      "expected": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9",
+      "observed": "696fc635b7d5c958d88f7c80d01d1d54ca1c18f4"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-source-envelope.results.json",
+      "source": "project/had/studies/south-inlet-wet-box.json",
+      "algorithm": "gitBlob",
+      "expected": "0fd78b5fd807351913fdb1333f6ecb4d667025e2",
+      "observed": "3255babe22b73fd2151284b364afd65e4ea275cb"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-source-envelope.results.json",
+      "source": "project/had/studies/south-inlet-relief.json",
+      "algorithm": "gitBlob",
+      "expected": "ac660745da4eb1272c26b1a7de9bf17f42383eb8",
+      "observed": "ff78020d76582fba7311954f4f7ecfeba5f91f90"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-source-envelope.results.json",
+      "source": "project/had/studies/south-utility-inlet.json",
+      "algorithm": "gitBlob",
+      "expected": "4577b705131feaf2e895bb981238a85e835e2a5d",
+      "observed": "6b54dfe9993247ea16b4955d0f86e43788f336c0"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-source-envelope.results.json",
+      "source": "project/had/studies/current-house-services.json",
+      "algorithm": "gitBlob",
+      "expected": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+      "observed": "f14e3ad86cc43e1d163e5fb0484ec69671936934"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-source-envelope.results.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "gitBlob",
+      "expected": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "observed": "1d7caaf8d02155b932d31daee543753cb7a7b520"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-source-envelope.results.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "gitBlob",
+      "expected": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+      "observed": "77eb7d2ab335c1ea78b3b972cef929bd95b6a2e3"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-source-envelope.results.json",
+      "source": "project/had/studies/house_vertical_profile.py",
+      "algorithm": "gitBlob",
+      "expected": "9a7c4087c5f1a885c19e04abd67e4f6a84a2e5c3",
+      "observed": "bd8f10a2dcad5e2eccaec5e75a83589e43bc19ed"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-source-envelope.results.json",
       "source": "compiler/reference-house/current-design/inlet-source-envelope.ts",
       "algorithm": "gitBlob",
-      "expected": "213f5878a8e44f5d392a0caa196db49e5ce5c264",
-      "observed": "41df4d2592e68396427e5beb134b19b60f908553"
+      "expected": "41df4d2592e68396427e5beb134b19b60f908553",
+      "observed": "e5ec1559cc8215c21ebbf708adee3a690ac90a56"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-local-pocket.results.json",
-      "source": "compiler/reference-house/current-design/inlet-store-drain.ts",
+      "source": "project/had/studies/south-inlet-under-sill.json",
       "algorithm": "gitBlob",
-      "expected": "938289be42dc3cf6b118c253d606d4ed00278767",
-      "observed": "23e863185acc740248e05929482059d46d386532"
+      "expected": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9",
+      "observed": "696fc635b7d5c958d88f7c80d01d1d54ca1c18f4"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/had/studies/south-inlet-wet-box.json",
+      "algorithm": "gitBlob",
+      "expected": "0fd78b5fd807351913fdb1333f6ecb4d667025e2",
+      "observed": "3255babe22b73fd2151284b364afd65e4ea275cb"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/had/studies/south-inlet-relief.json",
+      "algorithm": "gitBlob",
+      "expected": "ac660745da4eb1272c26b1a7de9bf17f42383eb8",
+      "observed": "ff78020d76582fba7311954f4f7ecfeba5f91f90"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/had/studies/south-utility-inlet.json",
+      "algorithm": "gitBlob",
+      "expected": "4577b705131feaf2e895bb981238a85e835e2a5d",
+      "observed": "6b54dfe9993247ea16b4955d0f86e43788f336c0"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/had/studies/current-house-services.json",
+      "algorithm": "gitBlob",
+      "expected": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+      "observed": "f14e3ad86cc43e1d163e5fb0484ec69671936934"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "gitBlob",
+      "expected": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "observed": "1d7caaf8d02155b932d31daee543753cb7a7b520"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "gitBlob",
+      "expected": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+      "observed": "77eb7d2ab335c1ea78b3b972cef929bd95b6a2e3"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/had/studies/house_vertical_profile.py",
+      "algorithm": "gitBlob",
+      "expected": "9a7c4087c5f1a885c19e04abd67e4f6a84a2e5c3",
+      "observed": "bd8f10a2dcad5e2eccaec5e75a83589e43bc19ed"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-local-pocket.results.json",
       "source": "compiler/reference-house/current-design/inlet-source-envelope.ts",
       "algorithm": "gitBlob",
-      "expected": "213f5878a8e44f5d392a0caa196db49e5ce5c264",
-      "observed": "41df4d2592e68396427e5beb134b19b60f908553"
+      "expected": "41df4d2592e68396427e5beb134b19b60f908553",
+      "observed": "e5ec1559cc8215c21ebbf708adee3a690ac90a56"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-local-pocket.results.json",
       "source": "project/str/studies/dry-side-ground-section.json",
       "algorithm": "gitBlob",
-      "expected": "5867083e33d0a1388ffb961c3f169d58f7b34987",
-      "observed": "9f3c33fed8a6fdbd2677bc2b0a22006b92d13d22"
+      "expected": "9f3c33fed8a6fdbd2677bc2b0a22006b92d13d22",
+      "observed": "c51203bc337988e8ce27135f014ac233c5ade595"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-local-pocket.results.json",
-      "source": "project/owner-house-charter.md",
+      "source": "project/had/studies/water-replan.json",
       "algorithm": "gitBlob",
-      "expected": "285202ef6be2ccd9954de51213d1faa23a158813",
-      "observed": "f62e5df863f65468913b509e0c16eeecdb88f7ff"
+      "expected": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+      "observed": "293ba9f68634b543148fd9540ddae761758aaab8"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-local-pocket.results.json",
-      "source": "docs/reference-house/structural-brief.md",
+      "source": "project/str/studies/current-house-grid.json",
       "algorithm": "gitBlob",
-      "expected": "ee6ffe9704e1da927ff3a6a1d052da2f0dba7abf",
-      "observed": "f48be3e54b29180323812e965be4f4451aea693e"
+      "expected": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+      "observed": "77eb7d2ab335c1ea78b3b972cef929bd95b6a2e3"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/str/studies/current-house-occupied-interfaces.json",
+      "algorithm": "gitBlob",
+      "expected": "fb9f19324385a50c22761b38333c478075987a08",
+      "observed": "092b6db9e9cf0f7c3d8a89c53ab58ab7578f62aa"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/str/studies/current-house-bridge.py",
+      "algorithm": "gitBlob",
+      "expected": "7562197dc35a2753c9e593a8e38199b148de7207",
+      "observed": "b777fd929ca9a3eddf3b239e03a014fdcb16293c"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/str/studies/current-house-grid.py",
+      "algorithm": "gitBlob",
+      "expected": "abb96e665bdc4d1b900d73125acb3bde68ca0b0b",
+      "observed": "c040392e02c3cac81446e6e0d75be64139808ad6"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-local-pocket.results.json",
+      "source": "project/had/studies/water-replan.mjs",
+      "algorithm": "gitBlob",
+      "expected": "5525676d6cc2bb167eccd35249afaa6928142011",
+      "observed": "695963cba7877b7a5dc73900c62a3a16a8d34eb7"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-bank-carrier.results.json",
-      "source": "compiler/reference-house/current-design/inlet-store-drain.ts",
+      "source": "project/had/studies/south-inlet-under-sill.json",
       "algorithm": "gitBlob",
-      "expected": "938289be42dc3cf6b118c253d606d4ed00278767",
-      "observed": "23e863185acc740248e05929482059d46d386532"
+      "expected": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9",
+      "observed": "696fc635b7d5c958d88f7c80d01d1d54ca1c18f4"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-bank-carrier.results.json",
+      "source": "project/had/studies/south-inlet-wet-box.json",
+      "algorithm": "gitBlob",
+      "expected": "0fd78b5fd807351913fdb1333f6ecb4d667025e2",
+      "observed": "3255babe22b73fd2151284b364afd65e4ea275cb"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-bank-carrier.results.json",
+      "source": "project/had/studies/south-inlet-relief.json",
+      "algorithm": "gitBlob",
+      "expected": "ac660745da4eb1272c26b1a7de9bf17f42383eb8",
+      "observed": "ff78020d76582fba7311954f4f7ecfeba5f91f90"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-bank-carrier.results.json",
+      "source": "project/had/studies/south-utility-inlet.json",
+      "algorithm": "gitBlob",
+      "expected": "4577b705131feaf2e895bb981238a85e835e2a5d",
+      "observed": "6b54dfe9993247ea16b4955d0f86e43788f336c0"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-bank-carrier.results.json",
+      "source": "project/had/studies/current-house-services.json",
+      "algorithm": "gitBlob",
+      "expected": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+      "observed": "f14e3ad86cc43e1d163e5fb0484ec69671936934"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-bank-carrier.results.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "gitBlob",
+      "expected": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "observed": "1d7caaf8d02155b932d31daee543753cb7a7b520"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-bank-carrier.results.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "gitBlob",
+      "expected": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+      "observed": "77eb7d2ab335c1ea78b3b972cef929bd95b6a2e3"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/had/studies/inlet-bank-carrier.results.json",
+      "source": "project/had/studies/house_vertical_profile.py",
+      "algorithm": "gitBlob",
+      "expected": "9a7c4087c5f1a885c19e04abd67e4f6a84a2e5c3",
+      "observed": "bd8f10a2dcad5e2eccaec5e75a83589e43bc19ed"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/had/studies/inlet-bank-carrier.results.json",
       "source": "compiler/reference-house/current-design/inlet-source-envelope.ts",
       "algorithm": "gitBlob",
-      "expected": "213f5878a8e44f5d392a0caa196db49e5ce5c264",
-      "observed": "41df4d2592e68396427e5beb134b19b60f908553"
+      "expected": "41df4d2592e68396427e5beb134b19b60f908553",
+      "observed": "e5ec1559cc8215c21ebbf708adee3a690ac90a56"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/wet-beam-end-development-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/uniform-slab-law-end-consequence.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/finite-floor-contour-captures/contour35.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/str/studies/current-house-grid.json",
+      "algorithm": "sha256",
+      "expected": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "observed": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/str/studies/current-house-lateral.json",
+      "algorithm": "sha256",
+      "expected": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "observed": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/str/studies/floor-portal-monolithic-drag.json",
+      "algorithm": "sha256",
+      "expected": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "observed": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/had/studies/water-replan.json",
+      "algorithm": "sha256",
+      "expected": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "observed": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/str/studies/current-house-head-actions.json",
+      "algorithm": "sha256",
+      "expected": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "observed": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/mat/studies/whole-house-service-baseline.json",
+      "algorithm": "sha256",
+      "expected": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "observed": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/str/studies/current-house-welded-network.json",
+      "algorithm": "sha256",
+      "expected": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "observed": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e"
+    },
+    {
+      "kind": "source-contradiction",
+      "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
+      "source": "project/str/studies/current-house-welded-heel.json",
+      "algorithm": "sha256",
+      "expected": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "observed": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
       "source": "project/str/studies/current_two_room_proposed.mjs",
       "algorithm": "sha256",
-      "expected": "fa8bf48920d69831e4f34b4bdf29636f781d4a4806fc294a6bf38120ee9929bb",
-      "observed": "91871aeac5bf5e712a3a510aad08731ed0e59435f21601bfa159f1c61f50616f"
+      "expected": "91871aeac5bf5e712a3a510aad08731ed0e59435f21601bfa159f1c61f50616f",
+      "observed": "6c77761f342744bffe0a2a81774a1a431bfc00873526f6bee693afed56907655"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
       "source": "compiler/reference-house/current-design/inlet-source-envelope.ts",
       "algorithm": "sha256",
-      "expected": "4d17c1d6cc67f9a692a8fcfde288f291737e6e34a6aac8cc0801f794145f03d9",
-      "observed": "c8303efd0a8ad2ff27458d39d68fd3e95d53930ec7a0ec3653ed43f6e5ff078b"
+      "expected": "c8303efd0a8ad2ff27458d39d68fd3e95d53930ec7a0ec3653ed43f6e5ff078b",
+      "observed": "4697f6f3d8a87954ca5bcf9b2f660a5b7d48bd9233805640bb93f44c5a0245f8"
     },
     {
       "kind": "source-contradiction",
       "receipt": "project/str/studies/service-room-ground-receiver-proof.json",
       "source": "project/str/studies/dry-side-ground-section.json",
       "algorithm": "sha256",
-      "expected": "54fdbc4ce7dbceb48f1945d1b664cc481070f8bab9ee65c6c8253db1015e139d",
-      "observed": "0af014135f5d520f9398929e2a9194d2f279e064bcd49a2278536b3705bad8f8"
+      "expected": "0af014135f5d520f9398929e2a9194d2f279e064bcd49a2278536b3705bad8f8",
+      "observed": "400ed3fae7ffd4045b568beeca78166f0244d76d95610bc4a9fff1143c150e34"
     }
   ],
   "capturedProposedGeometrySourceSHA256": {
-    "project/str/studies/current_two_room_proposed.mjs": "91871aeac5bf5e712a3a510aad08731ed0e59435f21601bfa159f1c61f50616f",
+    "project/str/studies/current_two_room_proposed.mjs": "6c77761f342744bffe0a2a81774a1a431bfc00873526f6bee693afed56907655",
     "compiler/reference-house/current-design/inlet-room-pocket.ts": "00f167f89c2c77290c0dba1c10fbc3c51521a8c32ee18501fe00cc21189abc5a",
     "compiler/reference-house/current-design/inlet-known-gravity.ts": "e025808df488e7324429c1bd29614cbabdf4b67ca7d3167e5d40de2bc9840512",
-    "compiler/reference-house/current-design/inlet-source-envelope.ts": "c8303efd0a8ad2ff27458d39d68fd3e95d53930ec7a0ec3653ed43f6e5ff078b",
+    "compiler/reference-house/current-design/inlet-source-envelope.ts": "4697f6f3d8a87954ca5bcf9b2f660a5b7d48bd9233805640bb93f44c5a0245f8",
     "project/had/studies/inlet-split-plant-room-candidate.json": "3aa2dd79aba4594bca05c31f86fe079fc4850c7430255cc5e2434f76f7f21fa8",
     "project/str/studies/dry_side_ground_section.py": "1ebd67c260283463ab190aa2b8bf29c514c1fbcdf4e489fb44a1b0f8cc7643c7",
-    "project/str/studies/dry-side-ground-section.json": "0af014135f5d520f9398929e2a9194d2f279e064bcd49a2278536b3705bad8f8",
+    "project/str/studies/dry-side-ground-section.json": "400ed3fae7ffd4045b568beeca78166f0244d76d95610bc4a9fff1143c150e34",
     "project/ias/studies/utility-host-revised-route.py": "90eafac079f3fc963888e0933e01a6c7929cae9ac40fdd1161d3ce36b6d2d8c3",
     "project/ias/studies/utility-host-revised-route.json": "c13ce695b2bbf2ca9fea0eb8dd8d954d6431f788824a7f3a713dc72ed1ebe434",
     "project/ias/studies/utility-host-revised-route.svg": "f30327ab602ffec45d49c07643582c70745f353ff5db5814f057280630f8a2dd"
@@ -130,21 +2294,21 @@
     "project/str/studies/service_room_ground.py": "d858edb93b85a274e68571d618ace587570d52fc8b08a84787c17edbf2efdbc5"
   },
   "nativeSourceSHA256": {
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+    "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
     "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+    "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
     "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
     "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
     "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
     "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
     "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
     "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
     "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
     "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -166,8 +2330,8 @@
     "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
     "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
     "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-    "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-    "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+    "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+    "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
     "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
     "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
     "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -189,30 +2353,30 @@
     "project/str/studies/finite_mapped_frame.py": "04a6a1b45d455c13d6b8728cda12eaa47c7f2252e05dae7ea1c3c6f8fe91731a",
     "project/str/studies/grid_origin_recovery.py": "c75b239227dcc0be248f54015330e90bc8b193e4de31393652e355c06d95a5bc"
   },
-  "captureArchiveSHA256": "925829b762b369a5a7c92ac085cec125fd1c4ee4a868cbbff891ded7a264cc3c",
+  "captureArchiveSHA256": "ec6a0d64d1bc00fe7e6ca2214002bd907838814c9386dcea5f0e8f49b5342a06",
   "replayMethodSHA256": {
-    "project/str/studies/service_room_ground_receiver_proof.py": "699c52600fd6e8d03938723134dc227b86e27bc8368d729338e831d2e1b48c5a",
+    "project/str/studies/service_room_ground_receiver_proof.py": "024d9828b04d32ad5597bbbf49656dc444ba3d5ec09ceffa0b7956e3cb4e2fe7",
     "project/str/studies/service_room_ground_receiver_replay.py": "b476685ebb82791034d2f4d2f30bd88a7b085ae313bc190fba0f91c4ce6ebcaa"
   },
-  "priorTwoRoomArchiveSHA256": "fd4a7053e01fa444bce2e3e832dd9cd7ed58f28ae4af950abcc631d1dac1597d",
+  "priorTwoRoomArchiveSHA256": "a4c299daae4373901b92fe10678be1f79ac6b7397be03a5fa1d0420262ca1d78",
   "priorMaximum312HeadComponentDifferenceKN_KNm": 0.0,
   "controls": [
     {
       "id": "saved-current",
-      "captureSHA256": "5554c8ffab65d6f3bd11b76bb5b7dd81f9dbb0a0ecd9367b4c129efb34151968",
+      "captureSHA256": "f38ad015303678342e7fb87bd62b9d92186fb95a345f9f80543aa2279cb4fdb2",
       "contactCount": 696,
       "receiverCount": 11,
       "originCount": 6508,
       "knownUnfactoredGKN": 48.631071,
-      "factoredKnownGridGKN": 65.65194585000647,
-      "memberLoadEquilibriumResidualKN_KNm": 2.5579538487363607e-13,
+      "factoredKnownGridGKN": 65.65194585000401,
+      "memberLoadEquilibriumResidualKN_KNm": 2.7000623958883807e-13,
       "independentRightEndReplay": {
         "receiverMemberCount": 13,
-        "interiorCutCount": 1178,
-        "maximumEndpointResidualKN_KNm": 2.651628916439108e-13,
+        "interiorCutCount": 1179,
+        "maximumEndpointResidualKN_KNm": 2.3925306180672123e-13,
         "governingEndpoint": "GRID/plant-intermediate/0",
         "maximumEndpointProjectionResidualKN_KNm": 0.0,
-        "maximumOppositeEndCutResidualKN_KNm": 1.0160761121369433e-12,
+        "maximumOppositeEndCutResidualKN_KNm": 7.922551503725117e-13,
         "governingCut": {
           "memberId": "GRID/rear-W/0",
           "fraction": 0.044805281509984154,
@@ -228,23 +2392,23 @@
     },
     {
       "id": "contact125",
-      "captureSHA256": "6741c8a1090de6fb291f527eba2da64013602ab80e28d9db7058b48f095554af",
+      "captureSHA256": "16ae43f9441390d05871a2ab4691c9b7bd96d2cf02b813c5b3276a970772afc2",
       "contactCount": 1416,
       "receiverCount": 11,
       "originCount": 7948,
       "knownUnfactoredGKN": 48.631071,
-      "factoredKnownGridGKN": 65.65194585000573,
-      "memberLoadEquilibriumResidualKN_KNm": 5.456968210637569e-13,
+      "factoredKnownGridGKN": 65.65194585001251,
+      "memberLoadEquilibriumResidualKN_KNm": 6.184563972055912e-13,
       "independentRightEndReplay": {
         "receiverMemberCount": 13,
         "interiorCutCount": 1362,
-        "maximumEndpointResidualKN_KNm": 1.3366356632626974e-12,
+        "maximumEndpointResidualKN_KNm": 1.3577854118818067e-12,
         "governingEndpoint": "GRID/spine/0",
         "maximumEndpointProjectionResidualKN_KNm": 0.0,
-        "maximumOppositeEndCutResidualKN_KNm": 8.384404281969182e-13,
+        "maximumOppositeEndCutResidualKN_KNm": 8.313350008393172e-13,
         "governingCut": {
           "memberId": "GRID/rear-W/0",
-          "fraction": 0.044805281509984154,
+          "fraction": 0.02764259831246871,
           "side": "left"
         },
         "sourceProvenanceAuthenticatedByThisMethod": false,
@@ -257,12 +2421,12 @@
     }
   ],
   "contactEditMaximumPhysicalEndChanges": {
-    "axialCompressionKN": 0.015676869879825972,
-    "shearYKN": 0.15701554902092596,
-    "shearZKN": 0.0038483414815644323,
-    "torsionKNm": 0.0285588043237891,
-    "bendingYKNm": 0.0017715654763605926,
-    "bendingZKNm": 0.028500259635224623
+    "axialCompressionKN": 0.01594522296318246,
+    "shearYKN": 0.15713690990171614,
+    "shearZKN": 0.0037481006136985684,
+    "torsionKNm": 0.02856054979439751,
+    "bendingYKNm": 0.0017428417065659119,
+    "bendingZKNm": 0.028255692023714474
   },
   "contactConverged": false,
   "completeSignedDemandEnvelopeAvailable": false,

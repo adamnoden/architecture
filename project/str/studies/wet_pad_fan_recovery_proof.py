@@ -19,6 +19,7 @@ from wet_support_cage_comparison import build_paths, comparison_settings
 ROOT=Path(__file__).resolve().parents[3]
 D=Path(__file__).resolve().parent
 PROOF=D/'wet-pad-fan-recovery-proof.json'
+CURRENT_CAPTURE_ARCHIVE=D/'captures/current-positive-wet-pad-20261129.tar.xz'
 METHODS=[
  'project/str/studies/wet_pad_fan_recovery_proof.py',
  'project/str/studies/wet_post_head_fan.py','project/str/studies/wet_post_head_fan_driver.py',
@@ -116,18 +117,25 @@ def evaluate(natives,settings,source):
                        'actualAffinePressureComparisons':pressures,'contact':contact}
     return {'controls':records,'width120Order32To64':compare_contacts(natives['width120-q32'],natives['width120-q64'],criteria)}
 
-def write(width120,alternatives):
+def write(width120=None,alternatives=None,captures_dir=None):
     before=methods();source=load_source(ROOT)
-    files={'width120':archive(width120,'width120'),'alternatives':archive(alternatives,'alternatives')}
     settings=comparison_settings();settings['postTopLevelRaiseMm']=10.
-    archived=json.loads(files['width120']['width120-q64.cage.json'])['settings']
-    if settings!=archived:raise ValueError('archived authored cage choices differ from explicit current10mm comparison')
+    if captures_dir is None:
+        files={'width120':archive(width120,'width120'),'alternatives':archive(alternatives,'alternatives')}
+        archived=json.loads(files['width120']['width120-q64.cage.json'])['settings']
+        if settings!=archived:raise ValueError('archived authored cage choices differ from explicit current10mm comparison')
+    else:
+        directory=Path(captures_dir);files={'width120':{},'alternatives':{}}
+        for name,(group,_,_,stem) in CASES.items():
+            files[group][stem+'.full.json']=(directory/name/'result.full.json').read_bytes()
+            files[group][stem+'.capture.json']=(directory/name/'capture.json').read_bytes()
     natives={};provenance={}
     for name,(group,_,_,stem) in CASES.items():
         full=files[group][stem+'.full.json'];capture=files[group][stem+'.capture.json'];manifest=json.loads(capture)
         native=json.loads(full);case=expected(name,source);identity=native['nativeVertical']['native']['caseId']
         summary=validate_full(native,case,source,identity)
-        if (manifest['fullResultSHA256']!=sha(full) or manifest['sourceSHA256']!=source['identities']
+        if (manifest.get('schema')!='str-full-native-control-capture/1' or manifest.get('drawings')!=native['drawings']
+            or manifest['fullResultSHA256']!=sha(full) or manifest['sourceSHA256']!=source['identities']
             or manifest['request']!=case or manifest['nativeCaseId']!=identity or manifest['summary']!=summary):
             raise ValueError('full native/capture manifest join failed: '+name)
         natives[name]=crop(native)
@@ -145,22 +153,47 @@ def write(width120,alternatives):
         raise ValueError('current shared Node fan differs from pure current source replay')
     result={'schema':'str-current-wet-pad-fan-recovery-proof/1','nativeSourceSHA256':source['identities'],
             'processingMethodSHA256':before,'authoredCageComparisonSettings':settings,
-            'upstreamEvidence':{'repository':'adamnoden/architecture','immutableRef':EVIDENCE_REF,'archives':ARCHIVES},
+            'upstreamEvidence':({'repository':'adamnoden/architecture','immutableRef':EVIDENCE_REF,'archives':ARCHIVES} if captures_dir is None else current_capture_evidence(provenance,source)),
             'actualNativeCaptures':provenance,**evaluated,
             'sharedAdapterReplay':{'fullOutputSHA256':sha(shared_bytes),'sourceBoundCoreMatchesPure':True,
                                    'cageGeometry':shared['cageGeometry'],'nativeSolveExecuted':False},
             'completeSignedLoadEnvelope':False,'toleranceDomainAccepted':False,'resistanceAccepted':False,
             'wholeHouseAccepted':False,'nativeSolveExecuted':False,
-            'scope':'Current methods replay immutable actually executed120/140/220 native controls. Lossless cropped mechanics inputs reproduce the retained comparisons, not omitted full response bytes. Positive virtual-domain containment is not a finite node, placement, anchorage or resistance pass.'}
+            'scope':'Current methods replay source/request/checksum-authenticated actually executed120/140/220 native controls. Lossless cropped mechanics inputs reproduce the retained comparisons, not omitted full response bytes. Positive virtual-domain containment is not a finite node, placement, anchorage or resistance pass.'}
     if before!=methods() or source['identities']!=load_source(ROOT)['identities']:raise ValueError('source changed during recovery')
     PROOF.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
     check()
     return result
 
+def current_capture_evidence(records,source):
+    if set(records)!=set(CASES):raise ValueError('Complete four-case current native capture set required')
+    for record in records.values():
+        for key in ['fullNativeResponseSHA256','captureManifestSHA256']:
+            value=record[key]
+            if not isinstance(value,str) or len(value)!=64 or any(c not in '0123456789abcdef' for c in value):raise ValueError('Exact native capture checksum required')
+    raw=CURRENT_CAPTURE_ARCHIVE.read_bytes()
+    with tarfile.open(fileobj=io.BytesIO(raw),mode='r:xz') as archive:
+        manifest=json.load(archive.extractfile('archive-manifest.json'))
+        expected_files={name+suffix for name in CASES for suffix in ['.full.json','.capture.json','.request.json']}
+        if manifest.get('schema')!='str-current-native-pad-archive/1' or manifest.get('candidateAccepted') is not False or manifest.get('nativeSourceSHA256')!=source['identities'] or set(manifest['files'])!=expected_files:raise ValueError('Current four-case native archive source/extent mismatch')
+        for name,identity in manifest['files'].items():
+            data=archive.extractfile(name).read()
+            if identity!={'bytes':len(data),'sha256':sha(data)}:raise ValueError('Current native archive file identity mismatch')
+        for name,record in records.items():
+            if manifest['files'][name+'.full.json']['sha256']!=record['fullNativeResponseSHA256'] or manifest['files'][name+'.capture.json']['sha256']!=record['captureManifestSHA256']:raise ValueError('Current proof/capture archive join failed')
+    return {'schema':'str-current-native-pad-capture-set/1',
+        'nativeSourceIdentitySHA256':sha(encoded(source['identities'])),
+        'captureArchive':{'repositoryPath':str(CURRENT_CAPTURE_ARCHIVE.relative_to(ROOT)),'sha256':sha(raw),'gitBlob':hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()},
+        'captures':{name:{key:record[key] for key in ['fullNativeResponseSHA256','captureManifestSHA256','nativeCaseId']} for name,record in records.items()},
+        'fullResponseRetention':'Complete actual full responses, authored requests and capture receipts retained in the declared current archive; canonical proof also retains lossless cropped mechanics.',
+        'historicalArchivesReplaced':False}
+
 def check():
     value=json.loads(PROOF.read_bytes());source=load_source(ROOT)
+    evidence=value['upstreamEvidence']
+    expected_evidence=(current_capture_evidence(value['actualNativeCaptures'],source) if evidence.get('schema')=='str-current-native-pad-capture-set/1' else {'repository':'adamnoden/architecture','immutableRef':EVIDENCE_REF,'archives':ARCHIVES})
     if (value['schema']!='str-current-wet-pad-fan-recovery-proof/1' or value['processingMethodSHA256']!=methods()
-        or value['nativeSourceSHA256']!=source['identities'] or value['upstreamEvidence']!={'repository':'adamnoden/architecture','immutableRef':EVIDENCE_REF,'archives':ARCHIVES}
+        or value['nativeSourceSHA256']!=source['identities'] or evidence!=expected_evidence
         or any(value[k] for k in ['completeSignedLoadEnvelope','toleranceDomainAccepted','resistanceAccepted','wholeHouseAccepted','nativeSolveExecuted'])
         or value['sharedAdapterReplay']['nativeSolveExecuted'] or not value['sharedAdapterReplay']['sourceBoundCoreMatchesPure']):
         raise ValueError('stale or overclaimed current pad recovery proof')
@@ -175,9 +208,13 @@ def check():
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--write',action='store_true');p.add_argument('--check',action='store_true')
-    p.add_argument('--width120-archive',type=Path);p.add_argument('--alternatives-archive',type=Path);a=p.parse_args()
+    p.add_argument('--captures-dir',type=Path);p.add_argument('--width120-archive',type=Path);p.add_argument('--alternatives-archive',type=Path);a=p.parse_args()
     if a.write:
-        if not a.width120_archive or not a.alternatives_archive:p.error('both immutable archive files required')
-        write(a.width120_archive,a.alternatives_archive)
+        if a.captures_dir:
+            if a.width120_archive or a.alternatives_archive:p.error('choose fresh captures or immutable archives')
+            write(captures_dir=a.captures_dir)
+        else:
+            if not a.width120_archive or not a.alternatives_archive:p.error('both immutable archive files required')
+            write(a.width120_archive,a.alternatives_archive)
     elif not a.check:p.error('--write or --check required')
     print(json.dumps(check()))
