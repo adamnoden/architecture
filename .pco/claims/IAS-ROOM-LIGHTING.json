@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 13,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:09:04.817Z",
-  "heartbeatAt": "2026-11-29T20:25:21.000Z",
-  "expiresAt": "2026-11-29T21:10:21.000Z",
+  "heartbeatAt": "2026-11-29T20:49:53.000Z",
+  "expiresAt": "2026-11-29T20:49:53.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "99d39368-ed2e-4cf5-a3e9-ad55c3529e43",
@@ -39,5 +39,7 @@
     "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
     "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
     "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
-  }
+  },
+  "releasedAt": "2026-11-29T20:49:53.000Z",
+  "releaseReason": "handoff"
 }
