@@ -9,8 +9,8 @@
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:08:07.063Z",
-  "heartbeatAt": "2026-11-29T19:01:28.000Z",
-  "expiresAt": "2026-11-29T19:46:28.000Z",
+  "heartbeatAt": "2026-11-29T19:26:55.000Z",
+  "expiresAt": "2026-11-29T20:11:55.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
@@ -36,8 +36,8 @@
   },
   "pr": 1639,
   "checkpoint": {
-    "evidence": "FrozenPR1639 f8a58079:finalpublication273-page review passed;14 affected tests/tsc/integrity pass;8 hosted workflows green,last2active. Sharedcurrent-root geometry studies rejected unsafe cap/room shortcuts; no newsourcecandidatepublished.",
-    "next": "Complete exact-f8 fullhealth and freshthree-leasepreflight; mergeverifiedhead. Develop ordinaryone-top-cope factoryT detail separately withactualbearing/notch/torsion/slip checks.",
-    "blocker": "MainCIandADEhealthpending. Additionaljoint is only exploratory; currenthouse/product/erection acceptance notclaimed."
+    "evidence": "PR1639 frozen f8a58079 unchanged:273-page publication review,14 affected controls,tsc/integrity pass;8 workflows green,main native proof and ADE full health still running. Exact artifact provenance in PR.",
+    "next": "Observe exact-head full health/native results; fresh three-lease canonical preflight then expected-head merge. Preserve component source and acceptance limits.",
+    "blocker": "Two hosted workflows pending; no new HAD/IAS source edits."
   }
 }
