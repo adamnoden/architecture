@@ -1,0 +1,240 @@
+import { simpleBeamStatics } from './beam-statics-kernel.js'
+import { calculateWholeInternalUpperWallLoads } from './upper-wall-floor-kernel.js'
+import type { SteelPrecastGeometry, SteelPrecastSettings } from './steel-precast-kernel.js'
+import type { calculatePrecastFloor } from './precast-floor-kernel.js'
+
+type XY = readonly [number, number]
+type Floor = ReturnType<typeof calculatePrecastFloor>
+export interface GravityBeam {
+  readonly id: string; readonly a: XY; readonly b: XY; readonly spanMm: number
+  readonly section: { readonly widthMm: number; readonly massKgM: number }
+  readonly supportPositionsMm: readonly number[]; readonly floorReceiverId: string | null
+}
+export interface GravityOrigin {
+  readonly id: string; readonly kind: string; readonly permanentKn: number; readonly variableKn: number
+  readonly atXYMm: XY; readonly basis: string
+}
+export interface GravityCut {
+  readonly originId: string; readonly receiverId: string; readonly permanentKn: number; readonly variableKn: number
+  readonly atXYMm: XY; readonly status: 'located-cut' | 'unlocated-cut'; readonly openingTransferRequired: boolean
+}
+export interface GravityCouple {
+  readonly originId: string; readonly interfaceId: string
+  readonly permanentFirstMomentsKnm: readonly number[]; readonly variableFirstMomentsKnm: readonly number[]
+}
+const EPS = 1e-7
+const total = (rows: readonly { permanentKn: number; variableKn: number; atXYMm: XY }[]) => ({
+  permanentKn: rows.reduce((v, r) => v + r.permanentKn, 0), variableKn: rows.reduce((v, r) => v + r.variableKn, 0),
+  permanentFirstMomentsKnm: [0, 1].map(k => rows.reduce((v, r) => v + r.permanentKn * r.atXYMm[k] / 1000, 0)),
+  variableFirstMomentsKnm: [0, 1].map(k => rows.reduce((v, r) => v + r.variableKn * r.atXYMm[k] / 1000, 0)),
+})
+
+/** Independent root/terminal accounting. Unlocated cuts and required couples
+ * remain explicit obligations; balancing them does not qualify a receiver. */
+export function auditWholeFloorGravity(origins: readonly GravityOrigin[], cuts: readonly GravityCut[], couples: readonly GravityCouple[]) {
+  const ids = new Set(origins.map(v => v.id))
+  if (ids.size !== origins.length) throw new Error('Duplicate whole-floor gravity origin')
+  for (const v of [...cuts, ...couples]) if (!ids.has(v.originId)) throw new Error(`Unknown gravity origin ${v.originId}`)
+  const perOrigin = origins.map(origin => {
+    const delivered = total(cuts.filter(v => v.originId === origin.id)), source = total([origin])
+    const correction = couples.filter(v => v.originId === origin.id)
+    const permanentFirstMomentResidualKnm = source.permanentFirstMomentsKnm.map((v, k) => delivered.permanentFirstMomentsKnm[k]
+      + correction.reduce((n, r) => n + r.permanentFirstMomentsKnm[k], 0) - v)
+    const variableFirstMomentResidualKnm = source.variableFirstMomentsKnm.map((v, k) => delivered.variableFirstMomentsKnm[k]
+      + correction.reduce((n, r) => n + r.variableFirstMomentsKnm[k], 0) - v)
+    const residuals = [delivered.permanentKn - origin.permanentKn, delivered.variableKn - origin.variableKn,
+      ...permanentFirstMomentResidualKnm, ...variableFirstMomentResidualKnm]
+    if (residuals.some(v => !Number.isFinite(v) || Math.abs(v) > EPS)) throw new Error(`Gravity origin force/first-moment closure failed: ${origin.id}`)
+    return { id: origin.id, permanentForceResidualKn: residuals[0], variableForceResidualKn: residuals[1],
+      permanentFirstMomentResidualKnm, variableFirstMomentResidualKnm }
+  })
+  return { source: total(origins), delivered: total(cuts), perOrigin,
+    maximumAbsoluteResidualKnOrKnm: Math.max(0, ...perOrigin.flatMap(v => [Math.abs(v.permanentForceResidualKn), Math.abs(v.variableForceResidualKn),
+      ...v.permanentFirstMomentResidualKnm.map(Math.abs), ...v.variableFirstMomentResidualKnm.map(Math.abs)])),
+    balanceIncludesExplicitUnlocatedCutsAndCoupleObligations: true as const }
+}
+
+/** Nominal vertical gravity only, for the preferred long-NS arrangement.
+ * Existing component wall/roof proxy loads and aggregate reactions are not
+ * physical roots here. Each root retains its identity through named transfers. */
+export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: Floor,
+  beams: readonly GravityBeam[], pads: readonly { id: string; permanentKn: number; atXYMm: XY }[] = []) {
+  if (s.serviceSpineSupport !== 'masonry-ns-east') return { status: 'unsupported' as const,
+    diagnostic: 'Whole-floor boundary currently supports the long-NS masonry-spine arrangement only', completeHouseProof: false as const }
+  const upper = calculateWholeInternalUpperWallLoads(g, s, floor)
+  const byBeam = new Map(beams.map(b => [b.id, b]))
+  if (byBeam.size !== beams.length) throw new Error('Duplicate physical steel member')
+  const origins: GravityOrigin[] = [], cuts: GravityCut[] = [], couples: GravityCouple[] = []
+  const diagnostics = new Set<string>()
+  type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number }
+  const inbox = new Map<string, Action[]>()
+  const axis = (b: GravityBeam) => b.a[0] === b.b[0] ? 1 : 0
+  const centre = (a: XY, b: XY): XY => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]
+  const origin = (id: string, kind: string, permanentKn: number, variableKn: number, atXYMm: XY, basis: string) => {
+    if (origins.some(v => v.id === id) || ![permanentKn, variableKn, ...atXYMm].every(Number.isFinite)) throw new Error(`Invalid/duplicate physical origin ${id}`)
+    origins.push({ id, kind, permanentKn, variableKn, atXYMm, basis }); return id
+  }
+  const cut = (a: Action, receiverId: string, located: boolean, opening = false) => {
+    cuts.push({ originId: a.originId, receiverId, permanentKn: a.permanentKn, variableKn: a.variableKn,
+      atXYMm: centre(a.a, a.b), status: located ? 'located-cut' : 'unlocated-cut', openingTransferRequired: opening })
+    if (!located) diagnostics.add(`UNLOCATED_RECEIVER/${receiverId}`)
+    if (opening) diagnostics.add(`OPENING_TRANSFER_UNPROVED/${receiverId}`)
+  }
+  const intoBeam = (id: string, a: Action) => {
+    const b = byBeam.get(id)
+    if (!b) { cut(a, `missing-beam/${id}`, false); return }
+    const n = axis(b), c = 1 - n
+    if (b.a[c] !== b.b[c] || b.b[n] <= b.a[n] || b.supportPositionsMm.length !== 2) throw new Error(`Unsupported physical beam ${id}`)
+    if (Math.min(a.a[n], a.b[n]) < b.a[n] - EPS || Math.max(a.a[n], a.b[n]) > b.b[n] + EPS
+      || Math.max(Math.abs(a.a[c] - b.a[c]), Math.abs(a.b[c] - b.a[c])) > b.section.widthMm / 2 + EPS) {
+      cut(a, `outside-finite-beam-contact/${id}`, false); return
+    }
+    const at = centre(a.a, a.b), delta = [0, 0]; delta[c] = (at[c] - b.a[c]) / 1000
+    if (Math.abs(delta[c]) > 1e-12) couples.push({ originId: a.originId, interfaceId: `${id}/transverse-load-entry`,
+      permanentFirstMomentsKnm: delta.map(v => v * a.permanentKn), variableFirstMomentsKnm: delta.map(v => v * a.variableKn) })
+    const projectedA: [number, number] = [...a.a], projectedB: [number, number] = [...a.b]
+    projectedA[c] = projectedB[c] = b.a[c]
+    inbox.set(id, [...(inbox.get(id) ?? []), { ...a, a: projectedA, b: projectedB }])
+  }
+  const support = (id: string, a: Action) => {
+    const p = floor.topology.supports.find(v => v.id === id)
+    if (!p) { cut(a, `missing-floor-support/${id}`, false); return }
+    const n = p.axis === 'x' ? 1 : 0, c = 1 - n
+    const lo = Math.min(a.a[n], a.b[n]), hi = Math.max(a.a[n], a.b[n])
+    const receivers = beams.filter(b => b.floorReceiverId === id).map(b => ({ id: b.id, lo: b.a[n], hi: b.b[n] }))
+    if (id === 'service-spine-wall') {
+      const bath = byBeam.get('bath-north')
+      if (bath) receivers.push({ id: bath.id, lo: bath.a[1] - bath.section.widthMm / 2, hi: bath.a[1] + bath.section.widthMm / 2 })
+    }
+    const emit = (from: number, to: number, fraction: number) => {
+      const aa: [number, number] = [...a.a], bb: [number, number] = [...a.b]; aa[n] = from; bb[n] = to
+      const row = { ...a, a: aa, b: bb, permanentKn: a.permanentKn * fraction, variableKn: a.variableKn * fraction }
+      const mid = (from + to) / 2, matches = receivers.filter(v => mid >= v.lo - EPS && mid <= v.hi + EPS)
+      if (matches.length > 1) { cut(row, `ambiguous-beam-contact/${id}`, false); return }
+      if (matches.length === 1) { intoBeam(matches[0].id, row); return }
+      const located = p.material === 'masonry' && from >= p.extentMm[0] - EPS && to <= p.extentMm[1] + EPS
+        && Math.max(Math.abs(aa[c] - p.atMm), Math.abs(bb[c] - p.atMm)) <= p.widthMm / 2 + EPS
+      cut(row, id, located, p.openingsMm.some(h => from === to ? mid > h[0] && mid < h[1] : from < h[1] && to > h[0]))
+    }
+    if (hi - lo <= EPS) emit(lo, hi, 1)
+    else {
+      const stops = [...new Set([lo, hi, ...receivers.flatMap(v => [v.lo, v.hi]), ...p.openingsMm.flatMap(v => [...v])]
+        .filter(v => v >= lo && v <= hi))].sort((a, b) => a - b)
+      for (let i = 0; i < stops.length - 1; i++) emit(stops[i], stops[i + 1], (stops[i + 1] - stops[i]) / (hi - lo))
+    }
+  }
+  const floorAction = (originId: string, r: { supportId: string; bearingCentreMm: number; crossMm: readonly number[]; permanentKn: number; variableKn: number }) => {
+    const p = floor.topology.supports.find(v => v.id === r.supportId)
+    if (!p) throw new Error(`Missing authored floor receiver ${r.supportId}`)
+    const n = p.axis === 'x' ? 1 : 0, c = 1 - n
+    const a: [number, number] = [0, 0], b: [number, number] = [0, 0]
+    a[n] = r.crossMm[0]; b[n] = r.crossMm[1]; a[c] = b[c] = r.bearingCentreMm
+    support(r.supportId, { originId, a, b, permanentKn: r.permanentKn, variableKn: r.variableKn })
+  }
+  for (const p of [...floor.units, ...floor.closures]) {
+    const id = origin(`floor/${p.id}`, 'floor-body-or-closure-envelope', p.permanentKn, p.variableKn,
+      [(p.rect[0] + p.rect[2]) / 2, (p.rect[1] + p.rect[3]) / 2], 'Current authored full-rectangle floor/finish/closure budgets; no hole-volume deduction')
+    for (const r of p.reactions) floorAction(id, r)
+  }
+  for (const w of upper.walls) {
+    const id = origin(`internal-wall/${w.id}`, 'gross-internal-wall-budget', w.grossPermanentKn, 0,
+      w.grossCentroidXYMm, 'Source INTERNAL wall axis interval; authored height/density/finish; no opening/intersection deductions')
+    for (const r of upper.receiverLoads.filter(v => v.wallId === w.id)) floorAction(id, r)
+    for (const r of w.directRemainder) {
+      const a: [number, number] = [...r.atXYMm], b: [number, number] = [...r.atXYMm]
+      a[w.alongAxis] = r.extentMm[0]; b[w.alongAxis] = r.extentMm[1]
+      const action = { originId: id, a, b, permanentKn: r.permanentKn, variableKn: 0 }
+      if (r.collinearReceiverCandidates.length === 1) support(r.collinearReceiverCandidates[0], action)
+      else cut(action, `internal-wall/${w.id}/unassigned-junction`, false)
+    }
+  }
+  for (const b of beams) {
+    const id = origin(`steel/${b.id}`, 'steel-selfweight', b.section.massKgM * b.spanMm * 9.81 / 1e6, 0,
+      centre(b.a, b.b), 'Physical member span and authored section mass once')
+    intoBeam(b.id, { originId: id, a: b.a, b: b.b, permanentKn: origins.at(-1)!.permanentKn, variableKn: 0 })
+  }
+  const st = g.stair, sc = s.stairConstruction, stairAxis = st.footprintXYWHMm[0] + st.footprintXYWHMm[2] + s.stairBeamOffsetFromVoidMm
+  const [headerY, midY] = st.bearingAxesYMm, westX = g.floorEnvelopeXYXYMm[0]
+  const run = midY - headerY, rise = (s.firstFflMm - g.referenceGroundFflMm) / st.risers
+  const pitch = Math.atan(rise / st.goingMm), flightArea = run * st.finishedFlightWidthBeforeRailMm / 1e6
+  const waist = sc.waistNormalMm / Math.cos(pitch), flightG = ((waist + rise / 2) / 1000 * sc.concreteWeightKnM3 + sc.flightFinishKnM2) * flightArea
+  const flightQ = sc.imposedKnM2 * flightArea
+  const point = (originId: string, beamId: string, at: XY, permanentKn: number, variableKn: number) => intoBeam(beamId,
+    { originId, a: at, b: at, permanentKn, variableKn })
+  for (const [i, x] of st.flightCentreXMm.entries()) {
+    const id = origin(`stair/flight-${i}`, 'stair-flight', flightG, flightQ, [x, (headerY + midY) / 2], 'Actual projected flight area, waist and steps, with authored finish and Q')
+    if (i === 0) cut({ originId: id, a: [x, headerY], b: [x, headerY], permanentKn: flightG / 2, variableKn: flightQ / 2 }, 'ground-flight-toe', true)
+    else point(id, 'stair-upper-header', [x, headerY], flightG / 2, flightQ / 2)
+    point(id, 'stair-midlanding', [x, midY], flightG / 2, flightQ / 2)
+  }
+  const steelTop = s.firstFflMm - s.finishDepthMm - s.camberReserveMm - s.settingReserveMm - s.plankDepthMm - s.bearingBedMm
+  const extraG = Math.max(0, s.firstFflMm - sc.finishDepthMm - steelTop - s.bearingBedMm - waist)
+    * sc.endBlockLengthMm * st.finishedFlightWidthBeforeRailMm / 1e9 * sc.concreteWeightKnM3
+  const block = origin('stair/formed-upper-end-block', 'stair-end-block', extraG, 0,
+    [st.flightCentreXMm[1], headerY + sc.endBlockLengthMm / 2], 'Additional formed depth beyond the already counted inclined waist')
+  const toMid = extraG * sc.endBlockLengthMm / (2 * run)
+  point(block, 'stair-upper-header', [st.flightCentreXMm[1], headerY], extraG - toMid, 0)
+  point(block, 'stair-midlanding', [st.flightCentreXMm[1], midY], toMid, 0)
+  const landingEnd = st.landingNorthAxisYMm, area = (stairAxis - westX) * (landingEnd - midY) / 1e6
+  const landingG = (sc.landingDepthMm / 1000 * sc.concreteWeightKnM3 + sc.landingFinishKnM2) * area, landingQ = sc.imposedKnM2 * area
+  const landing = origin('stair/landing', 'stair-landing', landingG, landingQ, [(westX + stairAxis) / 2, (midY + landingEnd) / 2], 'Actual landing rectangle, thickness and finish once')
+  intoBeam('stair-midlanding', { originId: landing, a: [westX, midY], b: [stairAxis, midY], permanentKn: landingG / 2, variableKn: landingQ / 2 })
+  cut({ originId: landing, a: [westX, landingEnd], b: [stairAxis, landingEnd], permanentKn: landingG / 2, variableKn: landingQ / 2 }, 'landing-rear-wall-at-half-height', true)
+  const height = steelTop - s.sections.edge.depthMm - st.groundSupportTopMm
+  const post = origin('stair/post-self', 'stair-post', height * sc.postMassKgM * 9.81 / 1e6, 0, [stairAxis, midY], 'Authored post mass and actual height; incoming beam reactions are transfers')
+  cut({ originId: post, a: [stairAxis, midY], b: [stairAxis, midY], permanentKn: origins.at(-1)!.permanentKn, variableKn: 0 }, 'straight-post-base', true)
+  for (const p of pads) {
+    const id = origin(`pad/${p.id}`, 'declared-pad-selfweight', p.permanentKn, 0, p.atXYMm, 'Only an explicitly dimensioned selected pad; ordinary nominal contact areas do not invent mass')
+    cut({ originId: id, a: p.atXYMm, b: p.atXYMm, permanentKn: p.permanentKn, variableKn: 0 }, `pad/${p.id}`, true)
+  }
+  // Stable scheme connections, not parsed descriptions or nearest-member rules.
+  const parent = (id: string, end: number): string | null => {
+    if (id === 'stair-upper-header') return end === 0 ? 'stair-west-upper-lintel' : 'stair-east-south'
+    if (id === 'study-north-cap' && end === 1) return 'stair-east-south'
+    if (id === 'bath-north' && end === 1) return byBeam.has('east-arch-lintel') ? 'east-arch-lintel' : null
+    if (id === 'stair-midlanding' && end === 0 && byBeam.has('stair-west-sill')) return 'stair-west-sill'
+    return null
+  }
+  const state = new Map<string, number>(), ordered: string[] = []
+  const visit = (id: string) => {
+    if (state.get(id) === 1) throw new Error('Cycle in physical steel gravity transfers')
+    if (state.get(id) === 2) return
+    state.set(id, 1)
+    for (const child of beams.filter(b => [0, 1].some(i => parent(b.id, i) === id))) visit(child.id)
+    state.set(id, 2); ordered.push(id)
+  }
+  beams.forEach(b => visit(b.id))
+  const beamTransfers: Array<{ id: string; originIds: string[]; permanent: ReturnType<typeof simpleBeamStatics>['summary']; variable: ReturnType<typeof simpleBeamStatics>['summary'] }> = []
+  for (const id of ordered) {
+    const b = byBeam.get(id)!, n = axis(b), rows = inbox.get(id) ?? []
+    const analysed = (actions: Action[], field: 'permanentKn' | 'variableKn') => simpleBeamStatics(b.spanMm,
+      actions.filter(a => Math.abs(a.b[n] - a.a[n]) > EPS).map(a => ({ fromMm: Math.min(a.a[n], a.b[n]) - b.a[n],
+        toMm: Math.max(a.a[n], a.b[n]) - b.a[n], knM: a[field] * 1000 / Math.abs(a.b[n] - a.a[n]) })),
+      actions.filter(a => Math.abs(a.b[n] - a.a[n]) <= EPS).map(a => ({ atMm: a.a[n] - b.a[n], kn: a[field] })),
+      b.supportPositionsMm as [number, number]).summary
+    const ids = [...new Set(rows.map(r => r.originId))]
+    beamTransfers.push({ id, originIds: ids, permanent: analysed(rows, 'permanentKn'), variable: analysed(rows, 'variableKn') })
+    for (const originId of ids) {
+      const own = rows.filter(r => r.originId === originId), gg = analysed(own, 'permanentKn'), qq = analysed(own, 'variableKn')
+      for (const end of [0, 1]) {
+        const at: [number, number] = [...b.a]; at[n] += b.supportPositionsMm[end]
+        const action = { originId, a: at, b: at, permanentKn: gg.reactionsKn[end], variableKn: qq.reactionsKn[end] }
+        const next = parent(id, end)
+        if (next) { intoBeam(next, action); continue }
+        const postEnd = id === 'stair-midlanding' && end === 1 || id === 'stair-east-south' && end === 1 || id === 'stair-east-north' && end === 0
+        const receiver = postEnd ? 'straight-post-base' : `${id}/physical-end-${end}`
+        // This is a member/end action cut, not an admitted wall/arch/soil reaction.
+        cut(action, receiver, postEnd)
+      }
+    }
+  }
+  const audit = auditWholeFloorGravity(origins, cuts, couples)
+  return { schema: 'str-whole-floor-known-gravity-boundary/1' as const, status: 'computed-boundary-ledger' as const,
+    scope: 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
+    origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, internalUpperWallInventory: upper, audit,
+    unresolvedReceiverIds: [...new Set(cuts.filter(r => r.status === 'unlocated-cut').map(r => r.receiverId))],
+    excludedInventory: ['FIRST exterior/court enclosure and roof cut actions', 'unquantified bearing beds, ties, core fills, fire encasement and unspecified pads',
+      'permanent service/fixture loads beyond the authored finish budget', 'lower masonry/arch and foundation selfweight'],
+    diagnostics: [...diagnostics], actualReceiverAndCoupleResistanceAccepted: false as const,
+    completeHouseInventory: false as const, completeSignedLoadEnvelope: false as const, completeHouseProof: false as const }
+}

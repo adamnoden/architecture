@@ -2,23 +2,33 @@ import { simpleBeamStatics } from './beam-statics-kernel.js'
 import type { SteelPrecastGeometry, SteelPrecastSettings } from './steel-precast-kernel.js'
 import type { calculatePrecastFloor } from './precast-floor-kernel.js'
 
-/** Gross source-wall portions on the eastern spanning field; not a whole-house wall inventory. */
-export function calculateEastUpperWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: ReturnType<typeof calculatePrecastFloor>) {
+function calculateWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: ReturnType<typeof calculatePrecastFloor>, wholeInternal: boolean) {
   const bayIds = ['east-south', 'east-plant-bath', 'east-bath-north']
-  const units = floor.units.filter(u => bayIds.includes(u.bayId))
+  const units = wholeInternal ? floor.units : floor.units.filter(u => bayIds.includes(u.bayId))
   const parts = [
     ...units.map(u => ({ id: u.id, rect: u.rect, direction: u.direction, bearings: u.bearings,
       kind: 'factory-unit' as const })),
-    ...floor.closures.filter(c => c.kind === 'grouted-unit-joint' && bayIds.includes(c.references[0])).map(c => {
+    ...(wholeInternal ? floor.closures.flatMap(c => {
+      if (c.reactions.length !== 2) return []
+      const supports = c.reactions.map(r => floor.topology.supports.find(p => p.id === r.supportId))
+      if (supports.some(p => !p) || supports[0]!.axis !== supports[1]!.axis || c.reactions[0].bearingCentreMm === c.reactions[1].bearingCentreMm) return []
+      return [{ id: c.id, rect: c.rect, direction: supports[0]!.axis === 'y' ? 'NS' as const : 'EW' as const,
+        bearings: c.reactions.map(r => ({ supportId: r.supportId, centreMm: r.bearingCentreMm })), kind: 'joint-closure' as const }]
+    }) : floor.closures.filter(c => c.kind === 'grouted-unit-joint' && bayIds.includes(c.references[0])).map(c => {
       const unit = units.find(u => u.bayId === c.references[0])!
       return { id: c.id, rect: c.rect, direction: unit.direction, bearings: unit.bearings, kind: 'joint-closure' as const }
-    }),
+    })),
   ]
   const spine = floor.topology.supports.find(v => v.id === 'service-spine-wall' || v.id === 'service-spine-cap')!
   const rear = g.floorSupportWalls.find(v => v.id === 'rear-east')!
   // Identical axis domain in both orientations. Gross drawing endpoints outside
   // these axes do not acquire fictitious slab-supported mass.
-  const domain = [spine.atMm, g.floorEnvelopeXYXYMm[1], g.floorEnvelopeXYXYMm[2], rear.a[1]]
+  const domain = wholeInternal ? [
+    Math.min(g.floorEnvelopeXYXYMm[0], ...g.upperWalls.flatMap(w => [w.a[0], w.b[0]])),
+    Math.min(g.floorEnvelopeXYXYMm[1], ...g.upperWalls.flatMap(w => [w.a[1], w.b[1]])),
+    Math.max(g.floorEnvelopeXYXYMm[2], ...g.upperWalls.flatMap(w => [w.a[0], w.b[0]])),
+    Math.max(g.floorEnvelopeXYXYMm[3], ...g.upperWalls.flatMap(w => [w.a[1], w.b[1]])),
+  ] : [spine.atMm, g.floorEnvelopeXYXYMm[1], g.floorEnvelopeXYXYMm[2], rear.a[1]]
   const walls = g.upperWalls.flatMap(w => {
     const along = w.a[0] !== w.b[0] ? 0 : 1, normal = 1 - along
     if (w.a[normal] !== w.b[normal] || w.a[along] === w.b[along]
@@ -107,9 +117,7 @@ export function calculateEastUpperWallLoads(g: SteelPrecastGeometry, s: SteelPre
   const inventoryFirstMomentsKnm = [0, 1].map(axis => walls.reduce((n, w) => n + w.grossPermanentKn * w.grossCentroidXYMm[axis] / 1000, 0))
   const allocatedFirstMomentsKnm = [0, 1].map(axis => appliedFirstMomentsKnm[axis]
     + direct.reduce((n, a) => n + a.permanentKn * a.atXYMm[axis] / 1000, 0))
-  return { schema: 'str-east-upper-wall-transfer/1' as const,
-    scope: 'Gross source wall portions on eastern factory bodies and associated grouted joints. No opening/intersection deductions; selected height/density budgets. Other wall portions, direct upper-wall beams, roof and complete house mass are separate.',
-    axisDomainXYXYMm: domain, walls, actions, receiverLoads, productDemands,
+  return { axisDomainXYXYMm: domain, walls, actions, receiverLoads, productDemands,
     inventory: { grossPermanentKn, spanningPermanentKn: appliedKn,
       directRemainderPermanentKn: direct.reduce((n, a) => n + a.permanentKn, 0),
       forceResidualKn: appliedKn + direct.reduce((n, a) => n + a.permanentKn, 0) - grossPermanentKn,
@@ -120,4 +128,18 @@ export function calculateEastUpperWallLoads(g: SteelPrecastGeometry, s: SteelPre
       firstMomentResidualKnm: reactedFirstMomentsKnm.map((v, i) => v - appliedFirstMomentsKnm[i]) },
     floorLayerMassChanged: false as const, wholeHouseWallInventoryJoined: false as const,
     productAndJointLoadTransferAccepted: false as const }
+}
+
+/** Retained eastern comparison: unchanged source domain and quantities. */
+export function calculateEastUpperWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: ReturnType<typeof calculatePrecastFloor>) {
+  return { schema: 'str-east-upper-wall-transfer/1' as const,
+    scope: 'Gross source wall portions on eastern factory bodies and associated grouted joints. No opening/intersection deductions; selected height/density budgets. Other wall portions, direct upper-wall beams, roof and complete house mass are separate.',
+    ...calculateWallLoads(g, s, floor, false) }
+}
+
+/** All source INTERNAL wall axis intervals; enclosure and roof are not inferred. */
+export function calculateWholeInternalUpperWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: ReturnType<typeof calculatePrecastFloor>) {
+  return { schema: 'str-whole-internal-upper-wall-transfer/1' as const,
+    scope: 'All source internal upper-wall axis intervals at authored gross height/density/finish budgets. No opening or intersection deductions. Exterior/court enclosure, roof, actual receiver resistance and complete house mass remain separate.',
+    ...calculateWallLoads(g, s, floor, true), wholeInternalWallInventoryJoined: true as const }
 }
