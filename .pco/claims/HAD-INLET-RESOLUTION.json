@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 70,
-  "state": "released",
-  "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
+  "generation": 71,
+  "state": "claimed",
+  "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-evening-recovery-20261129"
+    "label": "had-plant-motion-worker"
   },
-  "claimedAt": "2026-11-29T18:08:07.063Z",
-  "heartbeatAt": "2026-11-29T20:49:51.000Z",
-  "expiresAt": "2026-11-29T20:49:51.000Z",
-  "branch": "work/completion-evening-recovery-20261129",
+  "claimedAt": "2026-11-29T20:57:16.012Z",
+  "heartbeatAt": "2026-11-29T20:57:16.012Z",
+  "expiresAt": "2026-11-29T21:42:16.012Z",
+  "branch": "work/had-plant-motion-20261129",
   "predecessor": {
-    "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
-    "generation": 69,
-    "branch": "work/completion-native-recovery-20261129",
-    "pr": 1637,
+    "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
+    "generation": 70,
+    "branch": "work/completion-evening-recovery-20261129",
+    "pr": 1639,
     "checkpoint": {
-      "evidence": "PR #1637 e54b436d, tree a7f66438: 46 joined controls, owning regeneration, strict checks, integrity and audit0 pass. Final source preserved remotely before executor loss.",
-      "next": "Monitor exact-head CI and final publication; verify fresh capable-runner canonical preflight for all three leases before merge.",
-      "blocker": "Executor unavailable; hosted validation and final review remain pending. No source edits."
+      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
+      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
+      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
     }
   },
   "recoverySource": {
-    "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
-    "generation": 69,
-    "branch": "work/completion-native-recovery-20261129",
-    "pr": 1637,
+    "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
+    "generation": 70,
+    "branch": "work/completion-evening-recovery-20261129",
+    "pr": 1639,
     "checkpoint": {
-      "evidence": "PR #1637 e54b436d, tree a7f66438: 46 joined controls, owning regeneration, strict checks, integrity and audit0 pass. Final source preserved remotely before executor loss.",
-      "next": "Monitor exact-head CI and final publication; verify fresh capable-runner canonical preflight for all three leases before merge.",
-      "blocker": "Executor unavailable; hosted validation and final review remain pending. No source edits."
+      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
+      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
+      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
     }
-  },
-  "pr": 1639,
-  "checkpoint": {
-    "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
-    "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
-    "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
-  },
-  "releasedAt": "2026-11-29T20:49:51.000Z",
-  "releaseReason": "handoff"
+  }
 }
