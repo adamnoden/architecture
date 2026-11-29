@@ -40,7 +40,8 @@ def condense_tube_route(points, masses_kg, pipe, pressure_end_force_n,
     Masses describe uniform gravity on each chord. Pressure is a uniform pA
     endpoint/tangent-change reference. Independent chord temperatures have their
     own equivalent load vectors; their later absolute-sum bounds are not one
-    simultaneous load state. Physical member end actions are K*u - equivalentF.
+    simultaneous load state. Loaded-model end actions are K*u - equivalentF;
+    nominal wall tractions additionally restore the pressure cut completions.
     """
     required = {'areaMm2', 'inertiaMm4', 'torsionMm4', 'elasticModulusMpa',
                 'shearModulusMpa', 'alphaPerK'}
@@ -150,7 +151,35 @@ def condense_tube_route(points, masses_kg, pipe, pressure_end_force_n,
             'gravityEquivalentN_Nmm': equivalent(gravity_free, gravity_wrench),
             'pressureEquivalentN_Nmm': equivalent(pressure_free, pressure_wrench),
             'thermalEquivalentPerChordPerKelvinN_Nmm': thermal,
+            'physicalEndPointsMm': [pa, pb], 'masterPointsMm': masters,
+            'pressureCutCompletionAtEndsN': [pressure[0], pressure[-1]],
             'representedChordCount': len(chords),
             'representedLengthMm': math.fsum(c['length'] for c in chords),
             'representedMassKg': math.fsum(masses_kg),
             'flexibilityInverseResidual': inverse_error}
+
+
+def recover_tube_end_actions(element, displacements_mm_rad, equivalent_n_nmm, pressure_fraction):
+    """Separate loaded-model actions from nominal wall tractions at real ports.
+
+    Uniform pressure was completed by endpoint pA forces during assembly. Add
+    those completions back for nominal wall actions, after recovering physical
+    endpoints from rigid masters. Neither vector is an installed valve rating.
+    The axial EB model excludes pressure hoop/Poisson strain.
+    """
+    if (len(displacements_mm_rad) != 12 or len(equivalent_n_nmm) != 12
+            or not finite([*displacements_mm_rad, *equivalent_n_nmm, pressure_fraction])
+            or pressure_fraction < 0):
+        raise ValueError('Finite matching end-displacement/load vectors required')
+    actions = sub([dot(row, displacements_mm_rad) for row in element['stiffnessN_Nmm']], equivalent_n_nmm)
+    result = []
+    for i, offset in enumerate([0, 6]):
+        force, moment = actions[offset:offset + 3], actions[offset + 3:offset + 6]
+        arm = sub(element['physicalEndPointsMm'][i], element['masterPointsMm'][i])
+        at_port = sub(moment, cross(arm, force))
+        completion = [pressure_fraction * v for v in element['pressureCutCompletionAtEndsN'][i]]
+        result.append({'pointMm': element['physicalEndPointsMm'][i],
+                       'jointOnLoadedModelWrenchN_Nmm': force + at_port,
+                       'jointOnNominalTubeWallWrenchN_Nmm': add(force, completion) + at_port,
+                       'pressureCutCompletionN': completion})
+    return result

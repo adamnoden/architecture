@@ -67,6 +67,10 @@ The [whole-room/floor continuation](inlet-whole-room-convergence.md) now binds t
 
 The proposed horizontal joint-free Plant transfer is **[10900,2360,2235] → [10600,3900,2235]**, about 1569 mm long. It passes both existing arches and the dry mainboard. The Lawton28mm comparison requires **80.1 mm** complete maximum jacket:28.1 mm tube including ovality +2×25 mm source radial insulation +2×1 mm metal jacket. The old74 mm reservation belongs to22 mm tube and is not transferred. Its full north draw leaves only19.95 mm below-jacket clearance to the retained2175 mm buffer top; two5 mm settings leave9.95 mm. The2300 mm cargo height leaves14.95 mm after settings. Arch head/jamb checks consume the actual source's radial finish. These necessary envelopes do not prove coupling tools, retained-end clamps, cradles, operators, rotation or export. The old sloping 2400→2260 alternative fails its full draw against the buffer. The actual transplanted post base leaves only 9.298 mm to the retained purge body and fails two 5 mm settings: no shifted witness or inherited support pass.
 
+## Plant support continuation
+
+The [three-point Plant support study](plant-branch-support-study.md) now compares the current independent connected branch on captive F/G/H supports reacting to the actual solid Plant wall pier. It retains every formed route chord, separate gravity/pressure/thermal and endpoint-movement families, three explicit terminal laws and a seized-guide adverse case. This is local development with explicit shared-model/CLI integration debt; it changes neither active structural actions nor the existing room/containment/material holds. Actual brackets, collar travel/grip, endpoint laws and receiver resistance remain open.
+
 ## Complete proof still required
 
 The current whole arrangement remains rejected until one implementation joins:

@@ -1,6 +1,6 @@
 import math
 import unittest
-from tube_route_condensation import condense_tube_route, FrameModel, cross, dot
+from tube_route_condensation import condense_tube_route, recover_tube_end_actions, FrameModel, cross, dot
 
 
 D, wall, E, nu = 28., 1.2, 117200., .34
@@ -60,6 +60,21 @@ class TubeCondensationTests(unittest.TestCase):
                 self.close(a, b)
         for a, b in zip(e['thermalEquivalentPerChordPerKelvinN_Nmm'][0], thermal):
             self.close(a, b)
+
+    def test_closed_end_pressure_completion_is_not_lost_or_counted_as_wall_stress(self):
+        length, pressure = 1200., 500.
+        e = condense_tube_route([[0., 0., 0.], [length, 0., 0.]], [0.], pipe, pressure)
+        u = [0.] * 12
+        u[6] = pressure * length / (E * A)
+        free = recover_tube_end_actions(e, u, e['pressureEquivalentN_Nmm'], 1.)
+        for end in free:
+            self.assertLess(max(map(abs, end['jointOnLoadedModelWrenchN_Nmm'])), 1e-8)
+        self.close(free[0]['jointOnNominalTubeWallWrenchN_Nmm'][0], -pressure)
+        self.close(free[1]['jointOnNominalTubeWallWrenchN_Nmm'][0], pressure)
+        fixed = recover_tube_end_actions(e, [0.] * 12, e['pressureEquivalentN_Nmm'], 1.)
+        for end in fixed:
+            self.assertLess(max(map(abs, end['jointOnNominalTubeWallWrenchN_Nmm'])), 1e-8)
+        self.close(fixed[0]['jointOnLoadedModelWrenchN_Nmm'][0], pressure)
 
     def test_reversing_a_three_dimensional_route_preserves_physical_member(self):
         points = [[10., 20., 30.], [400., 20., 30.], [400., 600., 100.], [500., 650., 900.]]
