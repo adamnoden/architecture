@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 71,
-  "state": "released",
-  "leaseId": "e9b75a4d-e9ae-44af-bdd3-de2ea32ed744",
+  "generation": 72,
+  "state": "claimed",
+  "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-evening-recovery-20261129"
+    "label": "ovid-restored-root-20261129"
   },
-  "claimedAt": "2026-11-29T18:07:27.026Z",
-  "heartbeatAt": "2026-11-29T20:49:58.000Z",
-  "expiresAt": "2026-11-29T20:49:58.000Z",
-  "branch": "work/completion-evening-recovery-20261129",
+  "claimedAt": "2026-11-29T20:55:04.498Z",
+  "heartbeatAt": "2026-11-29T20:55:04.498Z",
+  "expiresAt": "2026-11-29T21:40:04.498Z",
+  "checkpoint": {
+    "evidence": "Main14047640 includes merged1639 and ten green workflows. Earlier164.30min execution handed off after environment loss; new run restores the source.",
+    "next": "Recover long-unit product brief and implement source-bound opening profiles with actual service/drop and threshold controls."
+  },
+  "branch": "work/restored-floor-convergence-20261129",
   "predecessor": {
-    "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
-    "generation": 70,
-    "branch": "work/completion-native-recovery-20261129",
-    "pr": 1637,
+    "leaseId": "e9b75a4d-e9ae-44af-bdd3-de2ea32ed744",
+    "generation": 71,
+    "branch": "work/completion-evening-recovery-20261129",
+    "pr": 1639,
     "checkpoint": {
-      "evidence": "PR #1637 final e54b436d/tree a7f66438 preserves native recovery, NS/precast/ground-cut comparisons, HAD inlet and IAS hardland fixes. 46 focused controls, owning regen, tsc/audit/integrity, native receiver and final DEV passed.",
-      "next": "Check exact-e54 CI, final rendered publication and fresh canonical runner preflight. Merge only with all gates; otherwise preserve head and hand off.",
-      "blocker": "Executor unavailable. Hosted CI pending; final publication visual inspection and fresh three-lease preflight required. No physical or whole-house acceptance."
+      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
+      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
+      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
     }
   },
   "recoverySource": {
-    "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
-    "generation": 70,
-    "branch": "work/completion-native-recovery-20261129",
-    "pr": 1637,
+    "leaseId": "e9b75a4d-e9ae-44af-bdd3-de2ea32ed744",
+    "generation": 71,
+    "branch": "work/completion-evening-recovery-20261129",
+    "pr": 1639,
     "checkpoint": {
-      "evidence": "PR #1637 final e54b436d/tree a7f66438 preserves native recovery, NS/precast/ground-cut comparisons, HAD inlet and IAS hardland fixes. 46 focused controls, owning regen, tsc/audit/integrity, native receiver and final DEV passed.",
-      "next": "Check exact-e54 CI, final rendered publication and fresh canonical runner preflight. Merge only with all gates; otherwise preserve head and hand off.",
-      "blocker": "Executor unavailable. Hosted CI pending; final publication visual inspection and fresh three-lease preflight required. No physical or whole-house acceptance."
+      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
+      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
+      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
     }
-  },
-  "pr": 1639,
-  "checkpoint": {
-    "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
-    "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
-    "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
-  },
-  "releasedAt": "2026-11-29T20:49:58.000Z",
-  "releaseReason": "handoff"
+  }
 }
