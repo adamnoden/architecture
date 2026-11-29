@@ -60,6 +60,13 @@ test('complete service cap stock partitions into bridge and direct support with 
   assert.deepEqual(wider.bridge, p.bridge)
   assert.ok(Math.max(...wider.erectionBed.strips.map(v => v.sampledPlacement.contact.peakPressureMpa!))
     < Math.max(...p.erectionBed.strips.map(v => v.sampledPlacement.contact.peakPressureMpa!)))
+  const withBed = (core: number[]) => ({ ...r.geometry, floorSupportWalls: r.geometry.floorSupportWalls.map(w => w.id === 'service-spine' ? { ...w, core } : w) })
+  const narrow = calculateServiceSpine(withBed([9240, 9360]), r.settings, r.precastFloor, r.beams, r.stability)
+  assert.ok(narrow.erectionBed.strips.some(v => v.sampledPlacement.lossOfContactPatterns > 0
+    && !v.sampledPlacement.contact.equilibriumAvailable))
+  assert.throws(() => calculateServiceSpine(withBed([9250, 9390]), r.settings, r.precastFloor, r.beams, r.stability), /centred wall bed/)
+  assert.throws(() => calculateServiceSpine(withBed([9100, 9500]), r.settings, r.precastFloor, r.beams, r.stability), /within its flange/)
+  assert.throws(() => calculateServiceSpine(withBed([NaN, 9370]), r.settings, r.precastFloor, r.beams, r.stability), /finite/)
   assert.throws(() => calculateServiceSpine({ ...r.geometry, floorSupportWalls: r.geometry.floorSupportWalls.filter(w => w.id !== 'service-spine') },
     r.settings, r.precastFloor, r.beams, r.stability), /located/)
   const changed = await c.steelPrecastCase({ ...q.comparison, settings: { ...r.settings, imposedLoadKnM2: r.settings.imposedLoadKnM2 + 1 } })

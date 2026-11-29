@@ -34748,8 +34748,8 @@
   },
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-    "caseDigest": "381481cac1f223153c545514a1313551ab9175b2154b19cf6a254f7b52fef475",
+    "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+    "caseDigest": "3dc931398124217a3899e3f9c4665bb3125a6a258b8910b2c1c962efecff7902",
     "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
     "files": {
       "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -34764,7 +34764,7 @@
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-      "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+      "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
     }
   },
   "adverseCases": [
@@ -37696,8 +37696,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "4fefa2044fda605768c2349e4059a3df0f0fda9669600337bc82a1fde3cae3a8",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "0434eb0a194ba00f358976ed056ea9049437fc1d971f904020031bc307f98658",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -37712,7 +37712,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -40636,8 +40636,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "1855e7f46ba7d974a070b080e8d7174661257229c1c63ac16d1bfa6a186cc576",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "cf9daa5bc10f934707623441e41eda622464eab19aed0930c2318ae04b28a223",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -40652,7 +40652,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -43592,8 +43592,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "4fa7509f70c764f28dbad2d9f71b4a240a6d6d0c34d35cd5fcbb6cb18080a32e",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "2ab11a78782a8cded5fdfc05c6ffc73f56483f4e7426335ac002e32e5dbe726f",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -43608,7 +43608,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -46426,8 +46426,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "29d2ecd209ac3d438376f3274d311c9a9bc9ce0f12d1880fc3db580385bc2b16",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "a41fa168bd5bf898388b2782197d1233a58c414b04bedecfd7fd3e6ab923d074",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -46442,7 +46442,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -49409,8 +49409,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "7395cb75d2707319d13fb5300d798a2252da2f087d5671bc383c5103a70f04df",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "20b02c438ece2da1835164008dd7ead0089ce01748427537bc4de93be656a5cf",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -49425,7 +49425,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -52317,8 +52317,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "8037f1b700a57b0cba68182013c5f5b326c8df3ae7b26533730494e64d54da41",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "b116dc176444033fd4936be5ef179700d7a3287628380c576fb229728c8aa5ad",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -52333,7 +52333,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -54803,8 +54803,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "7fd639d443d8e0f6d0a11fa40a68a4a782a0d10a88eecac843efc3e8d2c37a41",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "36dad3e097c93f3e080915730a805f2fd8a224a93652faa3ca9ccab708855fb8",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -54819,7 +54819,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -57751,8 +57751,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "3c97b349631171238688fda2886bd9d5c73ebd884b8430b63f208de524a80cf2",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "347381ee2871ba8b3288c8cdc91cc50a655ae168da8d6f3bc53f04a678b37ba9",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -57767,7 +57767,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -60691,8 +60691,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "8cf8b72ad2b40b347bb4427a0c2f69886c71ba2748248c9ac4b696c05a5a4360",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "ee484790a6a2128fe6137f7a215215534271afd6af744c879b56a066d02295b7",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -60707,7 +60707,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     },
@@ -63631,8 +63631,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-        "caseDigest": "c08d7c6efb6be52fa1184b43d918ed51bb1dd26fe50a9d95966d0e8c95eaa11e",
+        "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+        "caseDigest": "668d7328466fe812abea38ce6b6ba78cb21d2e4ee6ad6670cac5b297feb2cb8f",
         "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
         "files": {
           "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -63647,7 +63647,7 @@
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-          "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
         }
       }
     }
@@ -66568,8 +66568,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-      "caseDigest": "7b47d2f5b375784f2bd3cacf3655e325a922d40fa62c318f2e16921269a97024",
+      "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+      "caseDigest": "7c5ad6428644f73a6eeb8abae73bb0cbe0bd98e7798dc0bb774e763590a9b024",
       "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
       "files": {
         "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -66584,7 +66584,7 @@
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
       }
     }
   },
@@ -69132,8 +69132,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-      "caseDigest": "e0fcdb7704b383797a12d16857277df7cc64648c6b1f62a0c6f5f642c92a5fb7",
+      "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+      "caseDigest": "bcdf36d54f2e0a0466e9ba549dfda978675b451bc7d03e53afff5c6a46553ca3",
       "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
       "files": {
         "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -69148,7 +69148,7 @@
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
       }
     }
   },
@@ -72036,8 +72036,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-      "caseDigest": "7f420a11568063c87daa36798d0b501fe1a519e0ae427fdb7aeebd61ff0e32d8",
+      "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+      "caseDigest": "8b43b26ff7ccfb1af21f8b25c610f3abdea5a812009d8cfc5bcbcf1a7753698a",
       "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
       "files": {
         "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -72052,7 +72052,7 @@
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
       }
     }
   },
@@ -74518,8 +74518,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-      "caseDigest": "4c59ebd4984ad7f1aa6dd22652ca44af99287e7513ed809684ed92d4d6d97e8d",
+      "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+      "caseDigest": "695ace9f8cd9e33da6bd8047d3b1fe99d5094ef4f9d0fb997e2f80ff57a727c4",
       "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
       "files": {
         "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -74534,7 +74534,7 @@
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
       }
     }
   },
@@ -77454,8 +77454,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d71e5abdd33bdf0f784a586a46312fda6db94921bd2437842ec3fe5534ee47ad",
-      "caseDigest": "07be80ddd5185b54bc320058d60d1ffa70fcf846f531c2203728c589b1b4aac5",
+      "bindingDigest": "eb06786890118437047aac6345d31b90fe7d19276bdcaddb151d463e2f3cdee3",
+      "caseDigest": "d5230db397333e6012848f7d7c556b80f42346c5090f0dd8819100a0d826f73a",
       "occupiedBindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
       "files": {
         "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
@@ -77470,7 +77470,7 @@
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
-        "compiler/reference-house/current-design/service-spine-kernel.ts": "17836c420b0f7e0003eade885f0c9dd67ce45118"
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
       }
     }
   },

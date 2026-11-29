@@ -53,11 +53,13 @@ export function calculateServiceSpine(g: SteelPrecastGeometry, s: SteelPrecastSe
   }
   const bridge = bridges[0], [start, end] = receiver.extentMm, bridgeExtent = [bridge.a[1], bridge.b[1]] as const
   const widthMm = wall.core[1] - wall.core[0], x = receiver.atMm
-  if (widthMm <= 0 || start >= bridgeExtent[0] || bridgeExtent[0] >= bridgeExtent[1] || bridgeExtent[1] >= end
+  if (wall.core.length !== 2 || !wall.core.every(Number.isFinite) || widthMm <= 0 || widthMm > s.sections.floor.widthMm
+    || (wall.core[0] + wall.core[1]) / 2 !== x
+    || start >= bridgeExtent[0] || bridgeExtent[0] >= bridgeExtent[1] || bridgeExtent[1] >= end
     || bridge.a[0] !== x || bridge.b[0] !== x || bath.a[0] !== x || bath.a[1] < start || bath.a[1] > end
     || bridge.section.massKgM !== s.sections.floor.massKgM
     || receiver.loads.some(r => r.crossMm[0] < start || r.crossMm[1] > end || r.crossMm[0] >= r.crossMm[1])) {
-    throw new TypeError('Unsupported finite service cap, bridge or incoming bath geometry')
+    throw new TypeError('Unsupported finite service cap, centred wall bed within its flange, bridge or incoming bath geometry')
   }
   const steelKnM = s.sections.floor.massKgM * 9.81 / 1000
   const steel = (id: string, lo: number, hi: number): Action => ({ id,
