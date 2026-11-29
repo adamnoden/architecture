@@ -9,8 +9,8 @@
     "label": "solo-convergence-20261129"
   },
   "claimedAt": "2026-11-29T00:07:59.602Z",
-  "heartbeatAt": "2026-11-29T01:25:19.422Z",
-  "expiresAt": "2026-11-29T02:10:19.422Z",
+  "heartbeatAt": "2026-11-29T01:49:54.854Z",
+  "expiresAt": "2026-11-29T02:34:54.854Z",
   "branch": "work/solo-portal-junction-20261129",
   "predecessor": {
     "leaseId": "6889902d-e235-4302-8030-e43a90c6dda4",
@@ -35,9 +35,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1634 publication and PLT proof are green; full validation and ADE proof continue at immutable f2db6b3cfe4f0e20fa1a9531d02ce873e238f06a. The separate stability worktree passes 12 focused tests, including a published SCI benchmark and one-sided erection patterns, plus typecheck and repository integrity. Forty-six prefab floor bodies weigh 287.394 kN; shifted service-spine applied torque reaches 2.273 kNm. The 152 UB sill is marginal and the 180 mm flight-waist challenge fails its buckling comparison.",
-    "next": "Finish metadata and checkpoint the stability work. Investigate a direct precast bearing in the solid wall below the high stair window to remove the sill beam and crossed steel joint; retain explicit guard and wall-capacity consequences. Merge #1634 only after exact-head CI and fresh preflight.",
-    "blocker": "No development blocker. Actual masonry replacement, guard fixings, restraint, complete loads and occupied-house adoption remain open."
+    "evidence": "PR #1634 remains immutable at f2db6b3cfe4f0e20fa1a9531d02ce873e238f06a; publication, PLT and ADE proofs are green, with full repository health still running. Solo follow-on commits a0919d2e and ac83eb9d22dd4d14624bdc5a5bffbd903646af3c add primary-source steel stability and replace the marginal stair sill with a 140x400x200 precast pad. Thirteen focused tests passed; final saved-document/CLI test, typecheck, regeneration and repository integrity passed. The stair network balances 143.155 kN G and 53.029 kN Q. The source RC-sill guard fixings, masonry and pocket closure remain explicitly open.",
+    "next": "Integrate PR #1634 only after exact-head green CI and fresh canonical preflight. Publish the frozen stability/stair checkpoint under its correctly associated lease. Continue solo in a dependent receiver-load worktree: complete the full service-cap selfweight, bath-beam transfer and wall-interface force/moment ledger.",
+    "blocker": "No development blocker. Actual installed restraint, guard fixings, complete receiver resistance and occupied-house adoption remain open."
   },
   "pr": 1634
 }
