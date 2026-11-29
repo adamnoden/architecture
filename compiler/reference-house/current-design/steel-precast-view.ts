@@ -105,11 +105,19 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
         const a = u.direction === 'EW' ? { x: centre.x - 4, y: centre.y + 1.7 } : { x: centre.x, y: centre.y + 2 }
         const b = u.direction === 'EW' ? { x: centre.x + 4, y: centre.y + 1.7 } : { x: centre.x, y: centre.y + 9 }
         return [...ur(u.id, u.rect, u.type === 'hollowcore' ? 'paper' : 'context', true),
-          { kind: 'text', id: u.id + '-mark', x: centre.x, y: centre.y + (u.direction === 'EW' && u.widthMm < 350 ? 0.7 : -0.8), value: unitNumber(u.id), role: 'note', anchor: 'middle' },
+          { kind: 'text', id: u.id + '-mark', x: centre.x, y: centre.y + (u.bayId === 'east-plant-bath' ? -8 : u.direction === 'EW' && u.widthMm < 350 ? 0.7 : -0.8), value: unitNumber(u.id), role: 'note', anchor: 'middle' },
           { kind: 'line', id: u.id + '-span', a, b, role: 'secondary' },
           { kind: 'line', id: u.id + '-arrow-1', a: b, b: { x: b.x - 1.4, y: b.y - 1.4 }, role: 'secondary' },
           { kind: 'line', id: u.id + '-arrow-2', a: b, b: { x: b.x + (u.direction === 'EW' ? -1.4 : 1.4), y: b.y + (u.direction === 'EW' ? 1.4 : -1.4) }, role: 'secondary' }]
       }),
+      ...(s.serviceSpineSupport !== 'steel-cap' ? result.servicePenetrations.flatMap((v, i): DrawingPrimitiveV2[] => {
+        const r = v.rectXYXYMm, a = up(r[0], r[3])
+        return [{ kind: 'rect', id: 'service-requirement-' + v.id, ...a,
+          width: (r[2] - r[0]) / 50, height: (r[3] - r[1]) / 50, stroke: 'primary', dash: 'provisional', fill: 'none' },
+          text('service-requirement-label-' + i, a.x, a.y - 1.4, String.fromCharCode(65 + i), 'marker')]
+      }) : []),
+      ...(s.serviceSpineSupport !== 'steel-cap' ? [text('unit-service-requirements', 14, 270,
+        'Dashed A/B/C: source aperture requirements only; no cuts, strand layout, opening support or product acceptance.')] : []),
       text('unit-court', up(4900, 6200).x, up(4900, 6200).y, 'OPEN COURT', 'label'),
       text('unit-stair', up(700, 6500).x, up(700, 6500).y, 'STAIR VOID', 'label'),
       text('unit-entry', up(5100, 1650).x, up(5100, 1650).y, `ENTRY ${result.entrance.revisedWidthMm.toFixed(0)}`),

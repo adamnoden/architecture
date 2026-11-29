@@ -79,6 +79,9 @@ export function partitionPrecastWidth(widthMm: number, s: PrecastLayoutSettings)
 /** Located topology from the occupied house. No RC forces or resistance flags enter this method. */
 export function precastFloorTopology(g: SteelPrecastGeometry, s: SteelPrecastSettings) {
   const l = s.layout, [west, south, east, north] = g.floorEnvelopeXYXYMm
+  const masonrySpine = s.serviceSpineSupport !== 'steel-cap'
+  const splitEast = s.serviceSpineSupport === 'masonry-ns-east-split'
+  const spineSupportId = masonrySpine ? 'service-spine-wall' : 'service-spine-cap'
   const field = (id: string) => { const f = g.floorFields.find(v => v.id === id); if (!f) throw new Error(`Missing floor field ${id}`); return f.rectangleXYXYMm }
   const wall = (id: string) => { const w = g.floorSupportWalls.find(v => v.id === id); if (!w) throw new Error(`Missing floor support wall ${id}`); return w }
   const beam = (id: string) => { const b = g.beams.find(v => v.id === id); if (!b) throw new Error(`Missing floor beam ${id}`); return b }
@@ -105,8 +108,9 @@ export function precastFloorTopology(g: SteelPrecastGeometry, s: SteelPrecastSet
   }
   add('study-north-cap', 'y', wall('study-L-north').a[1], [west, stairX], s.sections.floor.widthMm, 'steel', true,
     'ordinary UC over study-L-north; east end joins stair trimmer', wall('study-L-north').holes)
-  add('service-spine-cap', 'x', spine, [south, rearEastY], s.sections.floor.widthMm, 'steel', true,
-    'ordinary UC on service-spine; bridge its actual opening', wall('service-spine').holes)
+  add(spineSupportId, 'x', spine, [south, rearEastY], masonrySpine ? wall('service-spine').core[1] - wall('service-spine').core[0] : s.sections.floor.widthMm,
+    masonrySpine ? 'masonry' : 'steel', !masonrySpine,
+    masonrySpine ? 'single-sided source masonry; actual local door lintel remains' : 'ordinary UC on service-spine; bridge its actual opening', wall('service-spine').holes)
   const directPortal = s.portalBearing.support === 'masonry-padstones'
   const loggiaWestSupport = directPortal ? 'loggia-west-weather' : 'loggia-west-cap'
   const loggiaEastSupport = directPortal ? 'loggia-east-weather' : 'loggia-east-cap'
@@ -129,16 +133,28 @@ export function precastFloorTopology(g: SteelPrecastGeometry, s: SteelPrecastSet
   bay('south-east-front', 'NS', 'outer-south', 'wc-north', entryE, spine)
   bay('west-arrival', 'NS', 'study-north-cap', 'stair-header', headerWest, stairEastUnitStart - l.jointMm / 2)
   bay('south-west-gallery', 'EW', 'stair-edge', 'entrance-west', wall('study-cloak-north').core[1], courtS)
-  bay('south-east-gallery', 'EW', 'entrance-east', 'service-spine-cap', wall('wc-north').core[1], courtS)
+  bay('south-east-gallery', 'EW', 'entrance-east', spineSupportId, wall('wc-north').core[1], courtS)
   bay('south-west-corner', 'EW', 'stair-edge', 'court-west', courtS, headerY)
   const northColdFace = courtN - beam('portal-court').wallCoreMm / 2
   bay('west-gallery', 'EW', 'stair-edge', 'court-west', headerY, northColdFace)
   bay('west-gallery-north', 'EW', 'stair-edge', loggiaWestSupport, northColdFace, rearY)
-  bay('east-gallery', 'EW', 'court-east', 'service-spine-cap', courtS, northColdFace)
-  bay('east-gallery-north', 'EW', loggiaEastSupport, 'service-spine-cap', northColdFace, rearEastY)
+  bay('east-gallery', 'EW', 'court-east', spineSupportId, courtS, northColdFace)
+  bay('east-gallery-north', 'EW', loggiaEastSupport, spineSupportId, northColdFace, rearEastY)
   const bathY = beam('bath-north').a[1], halfBath = s.sections.floor.widthMm / 2
-  bay('east-south', 'EW', 'service-spine-cap', 'outer-east', south, bathY - halfBath)
-  bay('east-bath-north', 'EW', 'service-spine-cap', 'outer-east', bathY + halfBath, rearEastY)
+  if (masonrySpine) {
+    const eastLimit = east - Math.max(0, s.sections.lintel.widthMm / 2 + s.fireSideMm - core / 2)
+    if (splitEast) {
+      const crossWall = wall('plant-intermediate-arch')
+      add('plant-intermediate-cap', 'y', crossWall.a[1], [spine, eastLimit], s.sections.floor.widthMm, 'steel', true,
+        'short UC head on actual transverse wall; local bridge over retained arch', crossWall.holes)
+      bay('east-south', 'NS', 'outer-south', 'plant-intermediate-cap', wall('service-spine').core[1], eastLimit)
+      bay('east-plant-bath', 'NS', 'plant-intermediate-cap', 'bath-north', wall('service-spine').core[1], eastLimit)
+    } else bay('east-south', 'NS', 'outer-south', 'bath-north', wall('service-spine').core[1], eastLimit)
+    bay('east-bath-north', 'NS', 'bath-north', 'rear-east', wall('service-spine').core[1], eastLimit)
+  } else {
+    bay('east-south', 'EW', spineSupportId, 'outer-east', south, bathY - halfBath)
+    bay('east-bath-north', 'EW', spineSupportId, 'outer-east', bathY + halfBath, rearEastY)
+  }
   bay('north-west-outer', 'EW', 'outer-west', 'rear-wet', rearY, north)
   bay('north-west-inner', 'EW', 'rear-wet', loggiaWestSupport, rearY, north)
   const loggiaStart = courtN + s.sections.portal.widthMm / 2, loggiaEnd = north - s.sections.portal.widthMm / 2
@@ -147,8 +163,9 @@ export function precastFloorTopology(g: SteelPrecastGeometry, s: SteelPrecastSet
   bay('entrance-bridge', 'EW', 'entrance-west', 'entrance-east', g.entranceVoidXYWHMm[1] + g.entranceVoidXYWHMm[3], courtS)
   const portalRects: Rect[] = [courtN, north].map(y => [loggiaW, y - s.sections.portal.widthMm / 2, loggiaE, y + s.sections.portal.widthMm / 2])
   const bathEnd = east - Math.max(0, s.sections.lintel.widthMm / 2 + s.fireSideMm - core / 2)
-  const bathHead: Rect = [spine, bathY - halfBath, bathEnd, bathY + halfBath]
-  add('bath-north', 'y', bathY, [spine, bathEnd], s.sections.floor.widthMm, 'steel', false, 'bath-north transfer; direct head-block weight only')
+  const bathHead: Rect = masonrySpine ? [spine, bathY, spine, bathY] : [spine, bathY - halfBath, bathEnd, bathY + halfBath]
+  add('bath-north', 'y', bathY, [masonrySpine ? wall('service-spine').core[0] : spine, bathEnd], s.sections.floor.widthMm, 'steel', masonrySpine,
+    masonrySpine ? 'bath transfer; opposed NS floor pieces' : 'bath-north transfer; direct head-block weight only')
   const courtColdSide: Rect = [courtW + core / 2, courtS + core / 2, courtE - core / 2, courtN - g.beams.find(b => b.id === 'portal-court')!.wallCoreMm / 2]
   const sideGroutRects: Rect[] = [[loggiaW, loggiaStart, loggiaE, loggiaStart + l.steelSideClearanceMm],
     [loggiaW, loggiaEnd - l.steelSideClearanceMm, loggiaE, loggiaEnd]]

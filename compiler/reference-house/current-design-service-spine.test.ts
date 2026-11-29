@@ -27,7 +27,7 @@ test('transverse bed demand matches independent rectangular and triangular integ
 
 test('complete service cap stock partitions into bridge and direct support with independent global first moments', async () => {
   const c = prepareCurrentDesignCompile(readGeorgianDesignSnapshot()), q = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(q.comparison)
-  const p = r.serviceSpine, floor = r.precastFloor.receiverLoads.find(v => v.id === 'service-spine-cap')!
+  const p = r.serviceSpine!, floor = r.precastFloor.receiverLoads.find(v => v.id === 'service-spine-cap')!
   const length = floor.extentMm[1] - floor.extentMm[0], mass = length / 1000 * r.settings.sections.floor.massKgM
   close(p.capStock.massKg, mass); close(p.capStock.permanentKn, mass * 9.81 / 1000)
   const floorG = floor.loads.reduce((n, a) => n + a.permanentKn, 0), floorQ = floor.loads.reduce((n, a) => n + a.variableKn, 0)
@@ -70,7 +70,7 @@ test('complete service cap stock partitions into bridge and direct support with 
   assert.throws(() => calculateServiceSpine({ ...r.geometry, floorSupportWalls: r.geometry.floorSupportWalls.filter(w => w.id !== 'service-spine') },
     r.settings, r.precastFloor, r.beams, r.stability), /located/)
   const changed = await c.steelPrecastCase({ ...q.comparison, settings: { ...r.settings, imposedLoadKnM2: r.settings.imposedLoadKnM2 + 1 } })
-  assert.ok(changed.serviceSpine.capApplied.variableKn > p.capApplied.variableKn)
-  assert.deepEqual(changed.serviceSpine.capStock, p.capStock)
-  assert.deepEqual(changed.serviceSpine.erectionBed, p.erectionBed)
+  assert.ok(changed.serviceSpine!.capApplied.variableKn > p.capApplied.variableKn)
+  assert.deepEqual(changed.serviceSpine!.capStock, p.capStock)
+  assert.deepEqual(changed.serviceSpine!.erectionBed, p.erectionBed)
 })
