@@ -26,7 +26,7 @@ def global_wrench(model, rows, origin=(0., 0., 0.)):
     return [math.fsum(row) for row in terms]
 
 
-def make_graph(request):
+def make_graph(request, additional_supports=()):
     required = {'schema', 'source', 'paths', 'supports', 'valve', 'terminals',
                 'pipe', 'pressureEndForceN', 'temperatureExcursionK', 'entryWallCut'}
     required.add('terminalMovementsMmRad')
@@ -48,9 +48,14 @@ def make_graph(request):
             or any(len(p) != 3 or not finite(p) for p in valve['portPointsMm'])
             or not finite([valve['knownKg']]) or valve['knownKg'] <= 0):
         raise ValueError('Current valve master and both real port points required')
-    supports = request['supports']
-    if len(supports) != 3 or {s['id'] for s in supports} != {'F', 'G', 'H'}:
+    base_supports = request['supports']
+    if len(base_supports) != 3 or {s['id'] for s in base_supports} != {'F', 'G', 'H'}:
         raise ValueError('This comparison requires the three named support objects')
+    # A separate prospective carrier case may supply its source-bound stations;
+    # the ordinary JSON request still admits precisely its original F/G/H core.
+    supports = [*base_supports, *additional_supports]
+    if len({s['id'] for s in supports}) != len(supports):
+        raise ValueError('Distinct guide identities required')
     for s in supports:
         if (set(s) != {'id', 'pointMm', 'axes', 'receiverPointMm'}
                 or any(len(s[k]) != 3 or not finite(s[k]) for k in ['pointMm', 'receiverPointMm'])
@@ -126,7 +131,7 @@ def make_graph(request):
                               'massKg': mass * (tb - ta)})
     if any(count != 1 for count in port_ends.values()):
         raise ValueError('Each real valve port must have exactly one incident tube path')
-    if located != {'F', 'G', 'H'}:
+    if located != {s['id'] for s in supports}:
         raise ValueError('A support is not on the current tube route')
     adjacency = {name: [] for name in points}
     for index, edge in enumerate(edges):

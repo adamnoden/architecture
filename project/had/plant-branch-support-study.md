@@ -67,6 +67,8 @@ node --import tsx --test compiler/reference-house/current-design-inlet-plant-sup
 node --import tsx project/had/studies/inlet-plant-supports.ts --check
 ```
 
+The separate [finite carrier successor](plant-carrier-development.md) now tests ordinary authored metalwork on a source RC-floor reference. It retains this failed three-guide core as its control and qualifies no actual anchor, collar, apparatus or installed arrangement.
+
 ## Next design and integration boundary
 
 Develop the independently supported tails using the recovered route, then draw the core brackets/collars, actual movement releases and renewal sequence against the existing valve, insulation, wall finish, approach and goods transit. Include bracket dead load, lever geometry, attachments and receiver resistance; compare a conventional independent support frame if the wall detail becomes elaborate. Establish actual endpoint mechanical laws and the pressure/thermal operating combinations before selecting installed actions. Retain the full current branch's separate material, containment, backfeed, hydraulic, infill-weathering and renewal holds.
