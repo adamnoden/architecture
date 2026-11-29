@@ -1,8 +1,8 @@
 # Plant branch: three-point support comparison
 
-Develop the current independent Plant branch with three captive pipe supports on separate dry brackets, reacting to the **solid east pier of the actual Plant intermediate wall**. F fixes translations; G guides horizontally and slides vertically; H guides vertically/laterally and slides along the horizontal store leg. All pipe rotations remain free. This is the next support detail to draw, not an accepted installation or a complete Plant arrangement.
+Use the three-point comparison to develop the Plant branch’s support layout, with the F/G/H core reacting to the **solid east pier of the actual Plant intermediate wall**. The three points alone do not establish a serviceable independently supported route. F fixes translations; G guides horizontally and slides vertically; H guides vertically/laterally and slides along the horizontal store leg. All pipe rotations remain free. Additional tail retention and full deformed-route recovery are required before selecting the complete support detail. This is not an accepted installation or a complete Plant arrangement.
 
-The house decision improved here is whether the connected route has a mechanically coherent support direction without using the removable service infill, catchment pan or suspended floor as an assumed anchor. The comparison supports that direction, but also establishes that ordinary one-way gravity seats are insufficient: different endpoint restraints reverse some vertical forces. Use captive collars and a positive F hold-down; develop sliding travel and low-friction metal interfaces explicitly. No collar, bracket, anchor or masonry resistance is qualified by this calculation.
+The house decision improved here is whether the connected route has a mechanically coherent support direction without using the removable service infill, catchment pan or suspended floor as an assumed anchor. The comparison establishes stability rather than independent tail serviceability. It also establishes that ordinary one-way gravity seats are insufficient: different endpoint restraints reverse some vertical forces. Use captive collars and a positive F hold-down; develop sliding travel and low-friction metal interfaces explicitly. No collar, bracket, anchor or masonry resistance is qualified by this calculation.
 
 ## Source and method
 
@@ -30,6 +30,16 @@ Pipe-on-receiver force reverses the table sign. Receiver moments include the act
 
 Pressure is represented by current pA = **490.711834 N** at actual chord end/tangent cuts. The receipt distinguishes loaded-model end actions, which subtract all applied equivalents, from nominal tube-wall cuts, which restore the physical endpoint pressure completion. Port moments are transferred from the valve master to its actual ports. Wall cuts cannot replace loaded-model joint equilibrium; neither convention is an accepted component-port load rating. No flow momentum, valve-state transient or full connected pressure network is qualified.
 
+## Displacement development hold
+
+An additional instrumented local replay, before execution-environment loss on29 November2026, exposed about **135.29 mm** maximum retained-node translation under gravity with free terminal cuts; the combined free state reached about **135.89 mm**, including approximately133.08 mm downward tree-end displacement. The store tail also moves substantially. These findings reject treating the three-point core alone as the finished independently supported route. Force equilibrium would have concealed this failure.
+
+The instrumented fixedXYZ/fixed6 combined retained-node maxima were approximately0.983/0.381 mm. Neither is a full-route clearance result: the condensed member interiors are absent, and actual apparatus/end restraints remain unqualified. The free-tail state is a linear adverse comparison, not a qualified large-deflection shape. Recover displacement/rotation at every original chord node and the actual inside-entry cut before selecting supports or claiming clearances.
+
+The committed force receipt does not yet export these instrumented movement fields. The additional local export was small, but its regenerated output was not published before the executor became unavailable. On recovery, expose `raw['displacements']` from each native solve, compute retained-node translation norms, regenerate the owning receipt and rerun the controls; do not hand-edit the result or present the small retained-node maxima as member-interior extrema.
+
+The store drop lies over the actual south arch, outside the solid pier. The tree turn is far from the north core. Additional short south-wall guides cannot be invented there: investigate actual upper-floor hangers or independently supported apparatus-side pipework, with the real floor datum/receiver. No ceiling finish or unqualified factory port is a gravity anchor. Candidate guide stations and an entry-motion conflict screen are retained in the linked merged-integration handoff discussion; they have not been computed as an accepted successor.
+
 ## Adverse controls and consequence
 
 The source graph must have exactly the actual source/store/tree leaves. Each distinct real valve port must appear once at a raw path end; direct tube attachment to the valve master, missing ports, extra free stubs and an interior point masquerading as an endpoint reject.
@@ -49,7 +59,7 @@ node --import tsx project/had/studies/inlet-plant-supports.ts --check
 
 ## Next design and integration boundary
 
-Draw the three independent dry brackets/collars, actual movement releases and renewal sequence against the existing valve, insulation, wall finish, approach and goods transit. Include bracket dead load, lever geometry, attachments and receiver resistance; compare a conventional independent support frame if the wall detail becomes elaborate. Establish actual endpoint mechanical laws and the pressure/thermal operating combinations before selecting installed actions. Retain the full current branch's separate material, containment, backfeed, hydraulic, infill-weathering and renewal holds.
+Develop the independently supported tails and recover the full deformed route, then draw the core brackets/collars, actual movement releases and renewal sequence against the existing valve, insulation, wall finish, approach and goods transit. Include bracket dead load, lever geometry, attachments and receiver resistance; compare a conventional independent support frame if the wall detail becomes elaborate. Establish actual endpoint mechanical laws and the pressure/thermal operating combinations before selecting installed actions. Retain the full current branch's separate material, containment, backfeed, hydraulic, infill-weathering and renewal holds.
 
 This is a local engineering exploration. It changes no active inlet reaction, accepted house action, saved stage, public compiler case or packet closure. **Before it becomes an active or recurring house dependency**, admit its source-bound authored case, method fingerprints and recomputation through the shared current model and public CLI. That integration debt is also returned in the receipt; a local generated result cannot discharge it.
 
