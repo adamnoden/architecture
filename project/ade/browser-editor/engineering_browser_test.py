@@ -241,8 +241,13 @@ def main():
             edited=json.loads(Path(download.value.path()).read_text())
             expected=json.loads(json.dumps(initial));expected['stages']['roofPitch']['pitchDeg']=before+1
             assert edited==expected
-            compiled=json.loads(subprocess.run(['node','--import','tsx','scripts/compile-current-design.ts','--bundle','-'],input=json.dumps(edited),text=True,capture_output=True,check=True,timeout=600).stdout)
-            assert compiled['engineering']['roofPitch']['schedule']['fieldSectionQZMm']
+            cli_result=subprocess.run(['node','--import','tsx','scripts/compile-current-design.ts','--bundle','-'],input=json.dumps(edited),text=True,capture_output=True,timeout=600)
+            assert cli_result.returncode==0,cli_result.stderr
+            compiled=json.loads(cli_result.stdout)
+            cli_roof=subprocess.run(['node','--import','tsx','--input-type=module','-e',
+                'import {readFileSync} from "node:fs"; import {renderDrawingSceneV2Svg} from "./compiler/publication-drawing-v2/svg.ts"; process.stdout.write(renderDrawingSceneV2Svg(JSON.parse(readFileSync(0,"utf8"))));'],
+                input=json.dumps(compiled['engineering']['roofPitch']['drawing']),text=True,capture_output=True,check=True,timeout=120).stdout
+            assert changed==cli_roof
             page.get_by_role('button',name='Undo',exact=True).click();ready(page,2)
             assert roof_svg(page)==original
             with page.expect_download() as download:
