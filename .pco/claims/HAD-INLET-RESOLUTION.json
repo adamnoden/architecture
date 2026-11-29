@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 69,
-  "state": "released",
-  "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
+  "generation": 70,
+  "state": "claimed",
+  "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
   "holder": {
     "kind": "chatgpt",
-    "label": "completion-native-recovery-20261129"
+    "label": "ovid-evening-recovery-20261129"
   },
-  "claimedAt": "2026-11-29T12:59:37.234Z",
-  "heartbeatAt": "2026-11-29T15:37:00.000Z",
-  "expiresAt": "2026-11-29T15:37:00.000Z",
+  "claimedAt": "2026-11-29T18:08:07.063Z",
+  "heartbeatAt": "2026-11-29T18:08:07.063Z",
+  "expiresAt": "2026-11-29T18:53:07.063Z",
+  "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
-    "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
-    "generation": 68,
-    "branch": "work/prefab-owner-direction-20261128",
-    "pr": 1631,
+    "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
+    "generation": 69,
+    "branch": "work/completion-native-recovery-20261129",
+    "pr": 1637,
     "checkpoint": {
-      "evidence": "PR #1631 merged into main at 076cfef8a48004b3a21c946e4660401bc5fba104 from validated head 64511a0d, tree dff2608d. All three exact-head hosted workflows and both fresh local canonical preflights passed. Main ancestry and exact tree were verified; issue #1103 now records the owner preference. The preference changes prose and dependent identities only, with numerical results, drawing geometry and acceptance states preserved. Remote task branch was automatically deleted.",
-      "next": "This bounded owner-preference amendment is complete. Resume HAD installation resolution from the preserved recoverySource, coordinating future floor interfaces with the owner's preferred steel/precast comparison. Actual system selection and installation acceptance remain open.",
-      "blocker": "No blocker for the merged preference amendment. Continue the installation work and limitations recorded in the preserved recovery evidence."
+      "evidence": "PR #1637 e54b436d, tree a7f66438: 46 joined controls, owning regeneration, strict checks, integrity and audit0 pass. Final source preserved remotely before executor loss.",
+      "next": "Monitor exact-head CI and final publication; verify fresh capable-runner canonical preflight for all three leases before merge.",
+      "blocker": "Executor unavailable; hosted validation and final review remain pending. No source edits."
     }
   },
   "recoverySource": {
-    "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
-    "generation": 68,
-    "branch": "work/prefab-owner-direction-20261128",
-    "pr": 1631,
+    "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
+    "generation": 69,
+    "branch": "work/completion-native-recovery-20261129",
+    "pr": 1637,
     "checkpoint": {
-      "evidence": "PR #1631 merged into main at 076cfef8a48004b3a21c946e4660401bc5fba104 from validated head 64511a0d, tree dff2608d. All three exact-head hosted workflows and both fresh local canonical preflights passed. Main ancestry and exact tree were verified; issue #1103 now records the owner preference. The preference changes prose and dependent identities only, with numerical results, drawing geometry and acceptance states preserved. Remote task branch was automatically deleted.",
-      "next": "This bounded owner-preference amendment is complete. Resume HAD installation resolution from the preserved recoverySource, coordinating future floor interfaces with the owner's preferred steel/precast comparison. Actual system selection and installation acceptance remain open.",
-      "blocker": "No blocker for the merged preference amendment. Continue the installation work and limitations recorded in the preserved recovery evidence."
+      "evidence": "PR #1637 e54b436d, tree a7f66438: 46 joined controls, owning regeneration, strict checks, integrity and audit0 pass. Final source preserved remotely before executor loss.",
+      "next": "Monitor exact-head CI and final publication; verify fresh capable-runner canonical preflight for all three leases before merge.",
+      "blocker": "Executor unavailable; hosted validation and final review remain pending. No source edits."
     }
-  },
-  "checkpoint": {
-    "evidence": "PR #1637 e54b436d, tree a7f66438: 46 joined controls, owning regeneration, strict checks, integrity and audit0 pass. Final source preserved remotely before executor loss.",
-    "next": "Monitor exact-head CI and final publication; verify fresh capable-runner canonical preflight for all three leases before merge.",
-    "blocker": "Executor unavailable; hosted validation and final review remain pending. No source edits."
-  },
-  "branch": "work/completion-native-recovery-20261129",
-  "pr": 1637,
-  "releasedAt": "2026-11-29T15:37:00.000Z",
-  "releaseReason": "handoff"
+  }
 }
