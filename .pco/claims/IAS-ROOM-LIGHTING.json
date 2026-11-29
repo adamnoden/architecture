@@ -9,8 +9,8 @@
     "label": "recovery_review IAS hand dressing 20261129"
   },
   "claimedAt": "2026-11-29T20:57:43.546Z",
-  "heartbeatAt": "2026-11-29T21:46:06.036Z",
-  "expiresAt": "2026-11-29T22:31:06.036Z",
+  "heartbeatAt": "2026-11-29T22:03:01.605Z",
+  "expiresAt": "2026-11-29T22:48:01.605Z",
   "branch": "work/ias-hand-dressing-20261129",
   "predecessor": {
     "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
@@ -35,7 +35,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "Durable remote head205fe648eeb04688e645ec4d0c1203a1aa93c40c treecd722e8c76ef2aadecf30783f2b3621f9e1370ec; full24 room plus7 current-assets plus3 new analytic/source/adverse tests pass; targeted CLI/rejected-source regressions pass; tsc/repository integrity/sourceaudit0/owning lighting --check pass. Final circuit SVG rendered and visually inspected. Working document design/stages invariant; only public bindings refreshed. No source changes after tests.",
-    "next": "Root review and coordinated integration of frozen necessary receiving/seating geometry. Internal full supported transition and first-lighting hand operation remain explicit; installation/material/physical/owner flags false. No PR opened."
+    "evidence": "Frozen remote163bb968a8dd6d6c3e8c48e3edf107ea3adab847 treedb6f923302a126d43a53ff806992a8fbc535cd40 parent205fe648 preserved. Final static packet: actual emitter z-bodies, conservative actual furniture ceiling extrusions including CU; independent whole cut receiving ends inside actual working field, both service-spine boresY2425/40vertical, raw east75/R100. Tests31room-assets+3installation+11circuit pass; final publicCLI, strict owning producer --check, tsc, integrity and sourceaudit0 pass. Actual circuit SVG rendered/visually inspected. Existing electrical calculations/local home runs identical205fe648. Saved design/stages invariant; public bindings refreshed.",
+    "next": "Root coordinated integration/review; no further IAS source widening. Continuous supported transfer/first-lighting hand operation and supplied/material/physical/owner duties remain explicit, installation flagfalse. No PR opened."
   }
 }
