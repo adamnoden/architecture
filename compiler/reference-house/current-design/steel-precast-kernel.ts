@@ -2,6 +2,7 @@ import { admitPrecastLayoutSettings, calculatePrecastFloor, type PrecastLayoutSe
 import { admitPortalBearingSettings, calculatePortalBearings, portalSupportGeometry, type PortalBearingSettings } from './portal-bearing-kernel.js'
 import { admitSteelSection, admitSteelStabilitySettings, calculateSteelStability, type SteelSection, type SteelStabilitySettings } from './steel-stability-kernel.js'
 import { admitStairWestBearingSettings, stairWestBearingGeometry, calculateStairWestBearing, type StairWestBearingSettings } from './stair-bearing-kernel.js'
+import { calculateServiceSpine } from './service-spine-kernel.js'
 export type { SteelSection } from './steel-stability-kernel.js'
 /** Conventional simply-supported comparison. No filesystem, UI or inherited RC reactions. */
 export interface PrecastStairConstruction {
@@ -458,6 +459,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     directPortal ? portalSteelBottomMm - s.bearingBedMm : topBearingSteelTopMm)
   const portalFinishAndSettingMarginMm = s.firstFflMm - portalSteelTopMm - s.finishDepthMm - s.settingReserveMm
   const stability = calculateSteelStability(beams, precastFloor, s)
+  const serviceSpine = calculateServiceSpine(geometry, s, precastFloor, beams, stability)
   const diagnostics = [
     ...(directPortal && !portalBearings.geometryScreen ? [{ code: 'PORTAL_PADSTONE_GEOMETRY_FAIL', message: 'The beam bearing, opposing plank clearance, finite pad or receiving wall does not fit the authored geometry.' }] : []),
     ...(directPortal ? [{ code: 'PORTAL_PADSTONE_RESISTANCE_REQUIRED', message: 'Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified.' }] : []),
@@ -490,7 +492,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     { code: 'SOURCE_HOUSE_NOT_ADOPTED', message: 'This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services.' },
   ]
   return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, beams,
-    precastFloor, portalBearings, stability, stairWestBearing,
+    precastFloor, portalBearings, stability, stairWestBearing, serviceSpine,
     section: { availableOrdinaryFloorZoneMm: s.firstFflMm - s.groundCeilingMm, requiredOrdinaryFloorZoneMm,
       ordinaryMarginMm: s.firstFflMm - s.groundCeilingMm - requiredOrdinaryFloorZoneMm,
       plankEndTopMm, plankEndBottomMm, topBearingSteelTopMm, deepestSteelBottomMm: topBearingSteelTopMm - deepestTopBearingBeamMm,

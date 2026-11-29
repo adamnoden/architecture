@@ -13,7 +13,8 @@ const inputPaths = [steelPrecastDefaultsPath, 'project/str/studies/steel-precast
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
   'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',
-  'compiler/reference-house/current-design/steel-stability-kernel.ts', 'compiler/reference-house/current-design/stair-bearing-kernel.ts'] as const
+  'compiler/reference-house/current-design/steel-stability-kernel.ts', 'compiler/reference-house/current-design/stair-bearing-kernel.ts',
+  'compiler/reference-house/current-design/service-spine-kernel.ts'] as const
 const read = (path: string) => readFileSync(new URL(path, root))
 type Wall = { id: string; a: [number, number]; b: [number, number]; structuralCore: [number, number]; holes: number[][] }
 type FloorSource = { floor_fields: Array<{ id: string; direction: string; rectangle: number[]; axis_span: number }>;

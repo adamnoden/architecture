@@ -1420,7 +1420,8 @@
         "project/str/studies/steel-precast-comparison.ts",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts",
         "compiler/reference-house/current-design/steel-stability-kernel.ts",
-        "compiler/reference-house/current-design/stair-bearing-kernel.ts"
+        "compiler/reference-house/current-design/stair-bearing-kernel.ts",
+        "compiler/reference-house/current-design/service-spine-kernel.ts"
       ],
       "authoredInputs": [
         "project/str/studies/steel-precast-inputs.json",
@@ -3002,7 +3003,7 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/selected-water-event.json": "b5f8b7c6460c8d5838ccd5bc3107c2656081cf35",
     "project/rwt/studies/selected-water-event.mjs": "de40b284d0891a17180401c51581107a3e6b54db",
-    "project/str/structural-architecture-programme.md": "e4029b48c8e69edea85fa36a540a645a91f8d3e1",
+    "project/str/structural-architecture-programme.md": "c26669d442f630a31e3dee7240bf04d028be725e",
     "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
     "project/str/studies/current-house-floor-closure.json": "402cec2347ab9bf4efd624e269918096a1e70f97",
     "project/str/studies/current-house-floor-closure.py": "98efe8a379a709399a9d89689495a40dfa18d443",
@@ -3448,7 +3449,7 @@
     "project/str/studies/fixed-normal-experiment.results.json": "b95f471040d56e8b5475bc504dfbc96997edafc9",
     "project/str/studies/finite-joint-solid-captures/finite-joint-solid-70.json": "a427298f215d2ad68be3885e98777c9c7f8474fa",
     "compiler/reference-house/current-design/structural-slab-constitutive.ts": "3719c065d8ebf6c7f187ad2d843706c09d54986a",
-    "project/str/floor-portal-reconciliation.md": "ca56ab1b8f0966bf842911ecba5fc6b7c5fc84dd",
+    "project/str/floor-portal-reconciliation.md": "0dba93bcede8b582252517f42e7e0e39f077a0cd",
     "project/str/studies/slab-constitutive-compiled-control.json": "ca832a34e53b0474231c5c5258e75a8fd4431948",
     "project/str/studies/slab-constitutive-compiled-control.tar.xz": "742987eb64ef9a608fd841bf43e1c746eeb10210",
     "project/had/studies/inlet-route-candidate.json": "6bd208ae8dbe70564122af3d16d3d86f60dde141",
@@ -3585,13 +3586,13 @@
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
     "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
-    "compiler/reference-house/current-design/steel-precast-kernel.ts": "a822bade8aeacc704c92b2394a57f3a99e706c7c",
-    "compiler/reference-house/current-design/structural-steel-precast.ts": "a55217358fdb612ed674e5799a1cc5079c44b464",
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "b0227849f193ad576c7cfcabbdc1d09f54eb8bb7",
+    "compiler/reference-house/current-design/structural-steel-precast.ts": "08f9444873f2bed32c61f892b6194a956b629773",
     "compiler/reference-house/current-design/steel-precast-view.ts": "189ca0b121d8decbe21a995209645de24f671086",
     "project/str/studies/steel-precast-inputs.json": "19003eb8ec79af00d6bd5ca48d76835b6ebd9704",
-    "project/str/studies/steel-precast-sources.json": "cfce44c310e3b2b6be19a278eadbbe283cfb5993",
+    "project/str/studies/steel-precast-sources.json": "b99c332902a36062dbe34f1b040e1aabc72f5332",
     "project/str/studies/steel-precast-comparison.ts": "fe16b02ceb58b20e8837f88a846f00800deefe81",
-    "project/str/steel-precast-simplification.md": "dffc8e0078b09c61201f4dc1517f861871a403fb",
+    "project/str/steel-precast-simplification.md": "e58289c6aa15665097ff27448c21ea59da466523",
     "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
     "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
     "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
@@ -3655,6 +3656,7 @@
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
-    "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec"
+    "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec",
+    "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf"
   }
 }

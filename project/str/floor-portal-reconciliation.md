@@ -11,6 +11,10 @@ This supersedes further optimisation of the monolithic floor/portal joint as the
 The dated instructions below explain earlier investigations. Where they call for the next local RC joint repair, the current ordinary steel/precast route above takes precedence.
 
 
+### Complete service-cap cut — 29 November 2026
+
+The [ordinary comparison](steel-precast-simplification.md#complete-service-cap-boundary) now includes the entire 7957.5 mm cap stock, closing the missing 4.774 kN outside its door bridge. Located floor actions and steel give G76.366/Q26.795 kN; the separate bath transfer gives receiving-wall G94.575/Q27.396 kN before wall/upper/roof weight. Bridge/direct support partition closes force and both first moments while retaining the unresolved transverse bridge couple. Outside the bridge span, every local subset and sampled placement is checked on independent compression-only strips. The controlling 140 mm bed narrows to 3.833 mm at 2.444 MPa conditional demand; no installed pressure, torsional redistribution or resistance is accepted. Resolve actual restraint/bearing or a coordinated masonry/lintel alternative next. No plan, datum, member selection or house acceptance changes in this checkpoint.
+
 ## Assembled load-path continuation —26 November2026
 
 The [source-bound Utility/Plant ground comparison](service-room-ground-load-development.md) now transfers the actual known room-floor stock through the same52-head grid, with explicit characteristic/factored gravity, opening normal contacts and independent force/moment closure. CLI/API/editor consume its saved source inputs. It does not transform the source-ground-zero house, select a raised foundation or qualify complete installed loads/receiver resistance. Actual physical end/interior demand is now recovered in13 declared service/wet-post grid members with independent opposite-end checks; a contact-pitch change recomputes those cuts at unchanged stock. Complete signed load envelopes and resistance remain open.
