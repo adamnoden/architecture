@@ -1,3 +1,4 @@
+import {deriveStudyCableInstallation,type StudyCableInstallationDesign} from './study-cable-installation.js'
 import {sha256SemanticFingerprint} from '../../../core/identity.js'
 import type {LightingBasis} from './study-lighting.js'
 import type {deriveLightingCornerDetail} from './study-lighting-corner.js'
@@ -6,6 +7,7 @@ type P=readonly number[]
 type Closed6=readonly[number,number,number,number,number,number]
 type H=ReturnType<typeof deriveLightingCornerDetail>['localHomeRunComparison']
 export interface StudyCircuitDesign{
+ readonly installation:StudyCableInstallationDesign
  readonly schema:'ias-study-circuit-design/1';readonly nominalVoltageV:number;readonly cmin:number;readonly phase:'L3'
  readonly bendRadiusMm:number;readonly pitchMm:number;readonly localRiserPitchMm:number;readonly highLevelMm:number;readonly corridorYMm:number;readonly spineYMm:number;readonly wcXMm:number;readonly studyXMm:number;readonly riserXMm:number
  readonly boxSizeMm:P;readonly boxRearMm:number;readonly boxBottomMm:number;readonly toolDiameterMm:number;readonly tailOrderAllowanceMm:number;readonly clearanceMm:number;readonly settingMm:number;readonly combinedRatingFactor:number;readonly maximumFillFraction:number
@@ -276,6 +278,7 @@ export function deriveStudyLightingCircuit(b:LightingBasis,h:H,s:StudyCircuitDes
   scope:'Conditional complete plug/flex/guide installation envelope. Standard manufacturer-supported workshop cable/plug preparation, not stock-cord shortening. Actual grommet/connector/strain relief, supplied plug/flex and loaded cassette handling remain unqualified.'}
  const phaseAfterA=e.phaseLoadA.map((n,i)=>n+(i===2?s.socket.ratedA+s.lighting.ratedA:0));if(phaseAfterA.some(n=>n>e.nominalAperPhase))issues.push('phase-budget-rejected')
  return{schema:'ias-study-circuit/1',status:issues.length?'DESIGN_REJECTED':'SPECIFIED_DEVELOPMENT',designDigest:sha256SemanticFingerprint({source:b.source,room:b.room,electrical:e,specification:s,fitting,homeRuns:{routes:h.routes,boxes:h.boxes,caseRenewal:h.caseRenewal,carrierDepthMm:h.carrierDepthMm,carrierStripsXZMm:h.carrierStripsXZMm,hardLands:h.hardLands,moduleSweepPlanMm:h.moduleSweepPlanMm,parkedModulePlanMm:h.parkedModulePlanMm}}),source:b.source,
+  installation:deriveStudyCableInstallation(b,h,feeders,box,s,s.installation),
   sourceBinding:{wallPlan:e.walls,consumerStationXYWHMm:cu,incoming:e.incoming,dryDistribution:e.dryDistribution,phaseBeforeA:e.phaseLoadA,phaseAfterA,nominalAperPhase:e.nominalAperPhase,CUCatastrophicWaterExposureQualified:false},
   applianceLead,choice:'Two independent protected radials; one-way mechanical switch. No shared downstream neutral, dimmer, automation or exposed custom busbar.',feeders,homeRuns:runs,portPitchMm,neighbourToolChecks,pairReserveMm,retainedChecks,serviceChecks,calculations,physicalMILengths:5,cableEnds:10,cableStock:{references:[...new Set(feeders.map(f=>f.cable.reference))],orderLengthM:calculations.reduce((n,q)=>n+q.lengthM,0),knownCableKg:calculations.reduce((n,q,i)=>n+q.lengthM*feeders[i]!.cable.kgKm/1000,0),glandFamily:`Matched ${s.gland.threadMm}mm RGM/RPSL ends for each listed cable family; supplied assembly unqualified`,completeInstalledMassQualified:false},
   sourceBox:{id:'IAS/STUDY/fixed-sourcebox',boxMm:box,openingXZMm:[box[0]!,box[2]!,right,top],skirtReserveMm,terminalNets:['S-L','S-N','L-L','L-N','L-SL'],terminal:s.terminal,terminalReservationMm:terminalBox,

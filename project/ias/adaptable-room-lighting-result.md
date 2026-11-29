@@ -686,3 +686,70 @@ physical trials and owner appearance acceptance remain unearned. Eleven focused
 circuit tests, including the old collision, independent radial-gap arithmetic
 and unchanged downstream controls, and TypeScript pass; the owning producer,
 strict saved bindings and rendered sheet are checked before integration.
+
+## Ordinary cable dressing: calculated receiving poses —29 November2026
+
+The current circuit now derives a bounded installation comparison from its actual
+two feeders, three wall crossings, fixed cases, core lands and furnished Study.
+The method is `study-cable-installation.ts`; its authored dimensions remain in
+`lighting-component-references.json`. It consumes no previous lighting receipt.
+This is further design evidence, **not a completed installation operation**.
+
+Use ordinary hand dressing for the6.6mm cable. The matched UK Pyro Mi CDE0923
+guide describes hand bending and lists benders starting at10mm; it does not
+require a full forming wheel inside these close curves. CDE0937 section6 uses
+the normal6D minimum. All declared curves retain that normal domain; its special
+3D/re-straightening condition is not turned into an invented fatigue prohibition.
+One-off dressing does not establish unlimited bending cycles or physical fit.
+
+The upper Study corner has an80mm roomward working pose and a gentle vertical
+Hermite bow returning to the same X-axis sourcebox entry. The bottom radius is
+derived by length closure, not copied: approximately53.360mm socket and53.478mm
+lighting, returning to50mm as the upper assembly seats. The minimum exposed
+lighting straight leaves only0.522mm after the existing21mm gland projection,
+two5mm settings and5mm clearance. The100mm work-offset control fails that same
+entry; no allowance is reduced. The extra upper incoming straight draws80mm
+from still-raw upstream stock, independently of the local bow compensation.
+
+Every intermediate declared pose is checked against retained volumes with a
+spatial and inter-phase coverage allowance. Carrier strips and the switch and
+lighting-outlet fronts must be positively supported and released;72mm cases,
+extensions and core lands remain. Authored palm/finger volumes permit the second
+socket cable to be worked below its horizontal tail and from its outer east
+side beside retained lighting. Release upper grips before the final seating
+contact. Contact reach and clearance are not measured grip strength or a human
+trial. The upper platform must leave before low work. Separate carrier, removed
+front and raw-coil rests do not borrow the ordinary north receiving rest or
+the operator's body field. Their support and access equipment remain unqualified.
+
+The source also computes complete raw-cut receiving paths through all three
+straight wall crossings. CU ends remain deliberately raised and unmade; the
+source does not borrow slack from an already finished CU riser. Actual order
+length, inside-box cutback allowance, diagonal raw corridor route and supported
+normal-radius slack loops are accounted together. Socket's temporary Study
+parking route leaves the lighting work area; raw sibling and subsequently seated
+lighting checks remain separate. These are receiving **poses**. Continuous
+supported transfer from the raw parking route into the dressed family, the first
+lighting hand operation and all independent temporary supports remain unfinished.
+No multi-corner pull through finished MI is credited. The active
+`newCoilFeedAndFormAccessQualified` flag correctly remains false.
+
+The20mm masonry bore is not treated as20mm clear sleeve. Explicit project
+requirements reserve an18mm-OD/1mm-wall sleeve,14mm clear mouth and10×20mm
+temporary sealed-tip envelope, with0.5mm guide eccentricity and0.5mm radial
+clearance. Both the140mm core and complete194/197mm wall are retained. These
+dimensions are not a catalogue selection or an accepted wall/seal assembly.
+Actual sleeves, bushes, cap retention/moisture performance and materials must
+match them before installation. Nominal20mm gland thread likewise supplies no
+clear-bore measurement. CDE0923 supports loading the gland before the permanent
+sealpot: remove temporary protection only at controlled dry termination, load
+the gland and protect the raw end again inside the accessible case. The cap is
+not required to pass through the gland. Supplied bare-cable fit, actual port and
+terminal CAD and that controlled operation remain unqualified. Final permanent
+sealing and actual insulation tests, including the delayed24h check, remain work
+to perform; no valid open-end insulation test is inferred.
+
+Primary scope: [UK CDE0937, sections3/5/6/9](https://www.nvent.com/sites/default/files/acquiadam/assets/Pyrotenax-IM-CDE0937-MI-EN.pdf)
+and [UK CDE0923, pp5/11](https://www.nvent.com/sites/default/files/acquiadam_assets/2021-01/PYROTENAX-IM-CDE0923-MiFireSurvivalCable-EN.pdf).
+No US-family gland-straight recommendation is imported as a UK requirement.
+Physical, electrical, material and owner acceptance remain separate and unearned.

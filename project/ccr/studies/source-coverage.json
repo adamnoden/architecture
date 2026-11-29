@@ -1229,7 +1229,9 @@
         "project/ias/studies/study-floor-handling.py",
         "compiler/reference-house/current-design/assemblies/study-ordinary-handling.ts",
         "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts",
-        "project/ias/studies/study-furniture-motion.py"
+        "project/ias/studies/study-furniture-motion.py",
+        "compiler/reference-house/current-design/assemblies/study-cable-installation.ts",
+        "project/had/studies/incoming-water-geometry.mjs"
       ],
       "authoredInputs": [
         "project/ias/studies/adaptable-study-lighting.json",
@@ -1261,12 +1263,14 @@
         "scripts/compile-current-design.ts",
         "project/had/owner-design-pack-preparation.md",
         "compiler/reference-house/current-design-engineering-browser-boundary.test.ts",
-        "compiler/reference-house/current-design-study-lighting-circuit.test.ts"
+        "compiler/reference-house/current-design-study-lighting-circuit.test.ts",
+        "compiler/reference-house/current-design-study-cable-installation.test.ts"
       ],
       "producerChecks": [
         "node --import tsx project/ias/studies/adaptable-study-lighting.mjs --check",
         "node --import tsx --test compiler/reference-house/current-design-study-lighting.test.ts",
-        "node --import tsx --test compiler/reference-house/current-design-study-lighting-circuit.test.ts"
+        "node --import tsx --test compiler/reference-house/current-design-study-lighting-circuit.test.ts",
+        "node --import tsx --test compiler/reference-house/current-design-study-cable-installation.test.ts"
       ]
     },
     {
@@ -3377,17 +3381,17 @@
     "project/str/studies/global-mmd-mesh-cut-controls.json": "ca43d2e938f0d604abbd1bbc73e1d67cd82b6f48",
     "project/str/studies/wet-post-head-duties-proof.json": "47ed42d1b6ba8d2d703e65367b8b74b9ab8e8b50",
     "project/ias/adaptable-room-lighting-brief.md": "70f7030deee8a50c4c6491dfc20092db7b8fe8bd",
-    "project/ias/adaptable-room-lighting-result.md": "c711e7d1b2db48dde66f6ce6cc6b0c6edb5d8466",
-    "compiler/reference-house/current-design/assemblies/study-lighting.ts": "d44c852a7c5d71f80c47b0e5bfa2e682376b4610",
-    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "ad52eea6c8dc7decde84c5a2ace9b5df76b401a6",
-    "project/ias/studies/adaptable-study-lighting.mjs": "d31032661fd7d19cac1a4f76e5d608377f355c12",
+    "project/ias/adaptable-room-lighting-result.md": "11c893db2f381a016d94313013e42aaabab890c5",
+    "compiler/reference-house/current-design/assemblies/study-lighting.ts": "7346158706c0409e05de063bc195f5519911f422",
+    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "f17aab7439f5dd9a00cab55e23f53fedd65f0aac",
+    "project/ias/studies/adaptable-study-lighting.mjs": "e212db7152a7e36b4b1b77f3fa6d6122c1b604e7",
     "project/ias/studies/adaptable-study-lighting.json": "63b335e82c72518bb1346c3d70e9ce3bfa02bd9d",
-    "project/ias/studies/lighting-component-references.json": "08acef3742dbcd7d457889e504ec79dee67d7c6e",
+    "project/ias/studies/lighting-component-references.json": "c7cabf0bde6a443f2ebc9e199bd8cbde58e78d43",
     "project/ias/studies/study-door-reveal.json": "58afaada3083a21bf103fe3a658db31807a75e26",
-    "project/ias/studies/adaptable-study-lighting.results.json": "af62b69b9ae8e94a8880f8accc1bb3b8962f3ff2",
-    "project/ias/studies/adaptable-study-lighting-comparison.svg": "5f9ef7a3364dc66397de14976ddba1b9f47117a2",
+    "project/ias/studies/adaptable-study-lighting.results.json": "d193a7a332854d0a769663afa232116081d59f9a",
+    "project/ias/studies/adaptable-study-lighting-comparison.svg": "95ea73efec73ebc304d84633f6155f7bad6b7f70",
     "project/ias/studies/adaptable-study-lighting-corner.svg": "d02a91918ce127e33b89e6e6eb391b7282b4157c",
-    "project/ias/studies/adaptable-study-lighting-routes.svg": "cf9dac0d6b27bbc26d21e764f0544615d9ff372a",
+    "project/ias/studies/adaptable-study-lighting-routes.svg": "52d56a2065881c881b3945ec44dd701815d887a8",
     "project/ias/studies/adaptable-kitchen-lighting.svg": "1861c38180fc9bcfec15c2e68e9c1a5f16a884c7",
     "compiler/reference-house/current-design/assemblies/study-room-kit-projection.ts": "53f370329e52a1fac329ff8c1be90f3e795661cf",
     "compiler/reference-house/current-design-study-lighting.test.ts": "4d8a47d03240b9839b8c9c77ea72d6d5a59608c5",
@@ -3664,10 +3668,10 @@
     "project/str/studies/current_finite_joint_signed_proof_test.py": "c8b2921ba44c5a30361962ea29143bcb04a5755e",
     "compiler/reference-house/current-design/assemblies/study-ordinary-handling.ts": "9f429c29f558d0870ad93dd8d34f99429399a05c",
     "compiler/reference-house/current-design-study-plan-applicability.test.ts": "dbb8baa4bc9242b7fb0e4383bea65c545b7b0ffc",
-    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "ad2716705cd4d96d7047a6c550780125cd3677b4",
+    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "febb5014d03cb23f7a39fb18ccc7ef47072558f3",
     "compiler/reference-house/current-design-study-lighting-circuit.test.ts": "cd9de2eb24817b1e0a69bff31c7c014a4c2652f2",
-    "project/ias/studies/working-study-lighting-circuit.svg": "253aa88431833ad9b241857863cf52bbc27857fd",
-    "project/ias/studies/working-study-lighting.results.json": "4b2bf2a54c13a361059e49b7308d2aa495277878",
+    "project/ias/studies/working-study-lighting-circuit.svg": "52c1cd527a78be0401208e97d81018d94d68e252",
+    "project/ias/studies/working-study-lighting.results.json": "e8f522d32e7b9031ef71cb69952134e98c2ef111",
     "project/ias/studies/study-floor-handling.py": "99f909611ae0f1d1df9dcec6b7516a775b6b1b4b",
     "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts": "93aa13c887624fae405ee78aada387ff46984a12",
     "project/ias/studies/study-furniture-motion.py": "76ec30124e3a955ae551cc6e4a2bdf2dddb7e409",
@@ -3679,7 +3683,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "3da8c4f06fd4f7c73ae735c22d6f6e608f5ca1d7",
+    "project/ccr/studies/working-house-comparison.json": "372fa3aaabc8d3d245ec2079de6c2e2423a6a15a",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3693,6 +3697,7 @@
     "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
     "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
     "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
-    "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1"
+    "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "dce8b461af9a408359553050be2f15146da43fc4"
   }
 }

@@ -70,7 +70,7 @@ export function lightingBasis(resolved: CurrentDesignResolution, projection: Pro
       southModuleXZMm: wallTransition.field.moduleXZMm, grilleXZMm: kit.grilleKeepOut.box,
       skirtingTopMm: roomAssembly.design.bottomMm, settingMm: roomAssembly.design.settingMm,
       retainedSkirtingEndXMm: skirting[0], retainedSkirtingDrawMm: wallTransition.field.retainedSkirtingFirstDrawMm },
-    electrical:{consumerStationXYWHMm:furniture['service-utility-electricalStation'],incoming:model.architecturalServices.otherServiceDuties.find(r=>r.id==='power-incoming'),dryDistribution:model.architecturalServices.otherServiceDuties.find(r=>r.id==='power-distribution'),phaseLoadA:model.architecturalServices.electrical.phaseHotA,nominalAperPhase:model.architecturalServices.electrical.nominalAperPhase,walls:model.groundWalls,arch:model.internalArchControls,serviceRoutes:model.architecturalServices.otherServiceDuties.filter(r=>r.path?.length)},
+    electrical:{furnitureXYWHMm:Object.entries(furniture),consumerStationXYWHMm:furniture['service-utility-electricalStation'],incoming:model.architecturalServices.otherServiceDuties.find(r=>r.id==='power-incoming'),dryDistribution:model.architecturalServices.otherServiceDuties.find(r=>r.id==='power-distribution'),phaseLoadA:model.architecturalServices.electrical.phaseHotA,nominalAperPhase:model.architecturalServices.electrical.nominalAperPhase,walls:model.groundWalls,arch:model.internalArchControls,serviceRoutes:model.architecturalServices.otherServiceDuties.filter(r=>r.path?.length)},
     kitchen: { tableXYWHMm: table as number[], workerXYWHMm: worker as number[], sinkXYWHMm: kitchen.station as number[],
       cookingXYWHMm: kitchen.cooking.footprint as number[], cookingTopMm: kitchen.cooking.top as number },
   }
