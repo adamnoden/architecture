@@ -9,8 +9,8 @@
     "label": "recovery_review IAS hand dressing 20261129"
   },
   "claimedAt": "2026-11-29T20:57:43.546Z",
-  "heartbeatAt": "2026-11-29T21:40:59.781Z",
-  "expiresAt": "2026-11-29T22:25:59.781Z",
+  "heartbeatAt": "2026-11-29T21:46:06.036Z",
+  "expiresAt": "2026-11-29T22:31:06.036Z",
   "branch": "work/ias-hand-dressing-20261129",
   "predecessor": {
     "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
@@ -35,7 +35,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "Remote b7a8ecf178e9221d05f984f012d2366bc0cf2089 tree50f4c03471da845ea593d7995ffa299aa6c485fb preserves D80 length geometry and whole raw receiving poses; follow-up actual fixed rails/saddle and serializable upstream refusal have typechecked, owning regeneration completed, source saved bindings reviewed unchanged design/stages; focused consumer tests and owning check running.",
-    "next": "Finish consumer regression and publish exact follow-up tree; retain installation acceptance false pending supported transition and first-lighting hand operation."
+    "evidence": "Durable remote head205fe648eeb04688e645ec4d0c1203a1aa93c40c treecd722e8c76ef2aadecf30783f2b3621f9e1370ec; full24 room plus7 current-assets plus3 new analytic/source/adverse tests pass; targeted CLI/rejected-source regressions pass; tsc/repository integrity/sourceaudit0/owning lighting --check pass. Final circuit SVG rendered and visually inspected. Working document design/stages invariant; only public bindings refreshed. No source changes after tests.",
+    "next": "Root review and coordinated integration of frozen necessary receiving/seating geometry. Internal full supported transition and first-lighting hand operation remain explicit; installation/material/physical/owner flags false. No PR opened."
   }
 }
