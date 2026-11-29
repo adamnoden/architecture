@@ -9,8 +9,8 @@
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:07:27.026Z",
-  "heartbeatAt": "2026-11-29T19:26:56.000Z",
-  "expiresAt": "2026-11-29T20:11:56.000Z",
+  "heartbeatAt": "2026-11-29T19:41:24.000Z",
+  "expiresAt": "2026-11-29T20:26:24.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
@@ -36,8 +36,8 @@
   },
   "pr": 1639,
   "checkpoint": {
-    "evidence": "PR1639 frozen f8a58079:8/10 CI green,2active;273-page review passed. Separate work/east-factory-t-joint-20261129 cd24c8b5 preserves tested/inspected fallback. Long-NS product challenge now preferred over more joint detail.",
-    "next": "Complete exact-f8 CI and fresh three-lease preflight, merge. Preserve long-NS actual load/hole requirements and reassess simpler factory-product route.",
-    "blocker": "Hosted full health/native joint proof pending. Factory openings and concentrated-wall product resistance remain unqualified."
+    "evidence": "PR1639 f8a58079:9/10 workflows green, main finalhealth active; allnative/browser/publication pass and273pages reviewed. Long-unit successor7fe70e65 and fallbackstudycd24c8b5 preserved separately; no frozenhead changes.",
+    "next": "Complete exact-f8health, fresh three-lease preflight, expected-head merge and cleanup; then integrate long-unit brief and continue actual IAS feed/form and HAD support gaps.",
+    "blocker": "Final hosted health pending. Floorproduct/end-zone, IAS new-coil staging and HAD fixed/sliding thermal/reaction duties remain open."
   }
 }
