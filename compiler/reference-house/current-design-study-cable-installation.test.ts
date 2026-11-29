@@ -37,6 +37,7 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  const kit=await prepareCurrentDesignCompile(d.design).studyRoomKit({schema:'ias-study-room-kit-case/1',units:'mm',...d.stages.studyRoomKit!},d.stages.distributedFloor)
  const b=lightingBasis(resolveCurrentDesign(d.design),kit),c=readLightingComponents(),input={schema:'ias-study-lighting-case/1',units:'mm',...d.stages.studyLighting!}
  const run=(q=c)=>deriveStudyLighting(input,b,q),a=run(),ins=a.circuit.installation
+ assert.ok(ins.sourceSupported)
  assert.deepEqual(ins.issues,[])
  assert.ok(ins.rawPoses.every(p=>!p.geometricFailure&&Math.abs(p.stockResidualMm)<.2))
  assert.ok(ins.rawPoses.every(p=>p.wallChecks.filter(w=>w.crossingObserved).length===3&&p.missingCrossings.length===0))
@@ -49,7 +50,7 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  assert.equal(ins.qualifications.physicalAcceptance,false)
  assert.equal(a.circuit.consumedCableRenewal.newCoilFeedAndFormAccessQualified,false)
  const edit=(v:Partial<typeof c.circuitDesign.installation>)=>{const q=structuredClone(c);q.circuitDesign={...q.circuitDesign,installation:{...q.circuitDesign.installation,...v}};return run(q)}
- for(const v of [{roomwardMm:100},{carrierReleased:false},{releasedFrontIndices:[]},{capOuterMm:15},{rawCuEndLiftMm:0},{carrierParkXYXYMm:[1000,1500,1280,1760]},{rawPark:{...c.circuitDesign.installation.rawPark,laneScale:0}}]){
+ for(const v of [{roomwardMm:100},{carrierReleased:false},{releasedFrontIndices:[]},{capOuterMm:15},{glandBareClearRequirementMm:6},{rawCuEndLiftMm:0},{carrierParkXYXYMm:[1000,1500,1280,1760]},{rawPark:{...c.circuitDesign.installation.rawPark,laneScale:0}}]){
   const bad=edit(v)
   assert.ok(bad.circuit.installation.issues.length>0,JSON.stringify(v))
   assert.notEqual(bad.circuit.installation.designDigest,ins.designDigest)
@@ -60,8 +61,14 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  }
  const changed=structuredClone(c);changed.circuitDesign={...changed.circuitDesign,highLevelMm:changed.circuitDesign.highLevelMm+10}
  const raised=run(changed)
+ assert.ok(raised.circuit.installation.sourceSupported)
  assert.notEqual(raised.circuit.installation.designDigest,ins.designDigest)
  assert.notEqual(raised.circuit.installation.rawStock[0]!.initialCutLengthMm,ins.rawStock[0]!.initialCutLengthMm)
  assert.deepEqual(raised.circuit.homeRuns,a.circuit.homeRuns)
  assert.deepEqual(raised.commonRoom,a.commonRoom)
+ assert.deepEqual(JSON.parse(JSON.stringify(ins)),ins,'The computed contract must survive the actual CLI JSON boundary')
+ const narrow=structuredClone(c);narrow.localHomeRunCandidate={...narrow.localHomeRunCandidate,bayWidthMm:310}
+ const rejected=run(narrow)
+ assert.equal(rejected.construction.localHomeRunComparison.status,'GEOMETRY_REJECTED')
+ assert.equal(rejected.circuit.installation.sourceSupported,false)
 })

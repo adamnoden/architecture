@@ -741,7 +741,9 @@ clearance. Both the140mm core and complete194/197mm wall are retained. These
 dimensions are not a catalogue selection or an accepted wall/seal assembly.
 Actual sleeves, bushes, cap retention/moisture performance and materials must
 match them before installation. Nominal20mm gland thread likewise supplies no
-clear-bore measurement. CDE0923 supports loading the gland before the permanent
+clear-bore measurement. A7mm bare-gland clear requirement leaves0.2mm radial
+space around6.6mm cable; the actual supplied bore and alignment remain unknown,
+not inferred from nominal thread. CDE0923 supports loading the gland before the permanent
 sealpot: remove temporary protection only at controlled dry termination, load
 the gland and protect the raw end again inside the accessible case. The cap is
 not required to pass through the gland. Supplied bare-cable fit, actual port and

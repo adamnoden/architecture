@@ -123,14 +123,15 @@ function betweenPaths(a:readonly P[],b:readonly P[]){
  return d
 }
 /** Inputs are current public-compiler volumes; no generated receipt is consumed. */
-function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feeder[],sourceBox:P,s:{bendRadiusMm:number;settingMm:number;clearanceMm:number;tailOrderAllowanceMm:number;gland:{projectionMm:number;locknutCornersMm:number}},q:StudyCableInstallationDesign){
+function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feeder[],sourceBox:P,s:{bendRadiusMm:number;settingMm:number;clearanceMm:number;tailOrderAllowanceMm:number;gland:{projectionMm:number;locknutCornersMm:number};retainedFixedSolids:readonly{id:string;box:P}[]},q:StudyCableInstallationDesign){
  if(!q||q.schema!=='ias-study-cable-installation/1')throw TypeError('IAS_CABLE_INSTALLATION_INPUT_REQUIRED')
  const numbers=[q.roomwardMm,q.phaseStepMm,q.spatialStepMm,q.rawCuEndLiftMm,q.coilRadiusMm,q.coilPitchMm,q.coilTurns,q.coilFootprintMm,q.coilStackMm,q.sleeveOuterMm,q.sleeveWallMm,q.mouthClearMm,q.capOuterMm,q.capLengthMm,q.guideEccentricityMm,q.guideRadialClearanceMm,q.glandBareClearRequirementMm,q.platformFootprintMm,q.platformDeckMm,q.standingBodyHeightMm,q.upperShoulderMm,q.lowShoulderMm,q.reachMm,...q.carrierParkXYXYMm,...q.rawCoilCentresXYMm.flat(),...q.accessoryRestXYXYMm,...q.upperOperatorXYMm,...q.lowOperatorXYMm]
  if(!numbers.every(Number.isFinite)||numbers.some(v=>v<0)||q.phaseStepMm<=0||q.phaseStepMm>10||q.spatialStepMm<=0||q.spatialStepMm>5||q.roomwardMm>250||q.coilPitchMm<=0||q.coilTurns<=0||q.sleeveWallMm<=0||q.reachMm!==600||q.releasedFrontIndices.some(i=>![0,1,2].includes(i))||[q.carrierParkXYXYMm,q.accessoryRestXYXYMm].some(p=>p.length!==4||p[2]!<=p[0]!||p[3]!<=p[1]!)||[q.upperOperatorXYMm,q.lowOperatorXYMm,...q.rawCoilCentresXYMm].some(p=>p.length!==2))throw TypeError('IAS_CABLE_INSTALLATION_DOMAIN')
  if(feeders.length!==2||feeders.some(f=>f.wallCrossings.length!==3)||!b.electrical.furnitureXYWHMm)throw Error('IAS_CABLE_INSTALLATION_CURRENT_SOURCE_REQUIRED')
- const settings=2*s.settingMm,coreY=h.bayPlanMm[3]!+b.room.generalDepthMm,issues:string[]=[],bodies=staticBodies(h,coreY,q.releasedFrontIndices,q.carrierReleased)
+ const settings=2*s.settingMm,coreY=h.bayPlanMm[3]!+b.room.generalDepthMm,issues:string[]=[],bodies=[...staticBodies(h,coreY,q.releasedFrontIndices,q.carrierReleased),...s.retainedFixedSolids]
  const rows=feeders.map((f,i)=>{
-  const phases=Array.from({length:Math.ceil(q.roomwardMm/q.phaseStepMm)+1},(_,j)=>q.roomwardMm*(1-j/Math.ceil(q.roomwardMm/q.phaseStepMm))).map(D=>{
+  const count=Math.max(1,Math.ceil(q.roomwardMm/q.phaseStepMm))
+  const phases=Array.from({length:count+1},(_,j)=>q.roomwardMm*(1-j/count)).map(D=>{
    const pose=cableStudyPose(f,D,s.bendRadiusMm,q.spatialStepMm)
    if(!pose.pathMm.length)return{offsetMm:D,...pose,minimumRetained:null,glandReserveMm:-Infinity}
    // For D/H<=.2 implicit radius derivative is <1; fixed-t bow/arc
@@ -139,6 +140,7 @@ function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feed
    const checks=bodies.map(body=>({id:body.id,reserveMm:pathBoxBound(pose.pathMm,body.box)-f.cable.diameterMm/2-settings-pose.errorMm-q.phaseStepMm}))
    return{offsetMm:D,...pose,minimumRetained:worst(checks),glandReserveMm:pose.bow.straightMm!-s.gland.projectionMm-settings-s.clearanceMm}
   })
+  if(s.bendRadiusMm-f.cable.diameterMm/2<6*f.cable.diameterMm)issues.push(f.way+'/normal-bend-domain')
   if(phases.some(p=>p.glandReserveMm<0))issues.push(f.way+'/entry-gland-straight')
   if(phases.some(p=>p.minimumRetained&&p.minimumRetained.reserveMm<s.clearanceMm))issues.push(f.way+'/staged-retained-volume')
   return{way:f.way,phases,maximumLocalLengthResidualMm:Math.max(...phases.map(p=>Math.abs(p.bow.closureMm??Infinity))),minimumGlandReserveMm:Math.min(...phases.map(p=>p.glandReserveMm)),minimumRetained:worst(phases.flatMap(p=>p.minimumRetained?[p.minimumRetained]:[]))}
@@ -152,6 +154,10 @@ function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feed
  const restPairs=rests.flatMap((a,i)=>rests.slice(i+1).map(z=>({a:a.id,b:z.id,reserveMm:boxGap([a.box[0]!,a.box[1]!,0,a.box[2]!-a.box[0]!,a.box[3]!-a.box[1]!,1],[z.box[0]!,z.box[1]!,0,z.box[2]!-z.box[0]!,z.box[3]!-z.box[1]!,1])-settings})))
  if(restPairs.some(p=>p.reserveMm<s.clearanceMm))issues.push('separate-supported-rests-overlap')
  const clearID=q.sleeveOuterMm-2*q.sleeveWallMm,minimumID=Math.min(clearID,q.mouthClearMm),requiredID=q.capOuterMm+2*q.guideEccentricityMm+2*q.guideRadialClearanceMm
+ const maximumCableDiameterMm=Math.max(...feeders.map(f=>f.cable.diameterMm))
+ if(q.capOuterMm<maximumCableDiameterMm||q.capLengthMm<=0)issues.push('temporary-cap-envelope-too-small')
+ const bareGlandRadialReserveMm=(q.glandBareClearRequirementMm-maximumCableDiameterMm)/2
+ if(bareGlandRadialReserveMm<0)issues.push('bare-gland-clearance-requirement-rejected')
  const guides=feeders.flatMap(f=>f.wallCrossings.map(w=>({way:f.way,...w,sleeveOuterMm:q.sleeveOuterMm,sleeveClearMm:clearID,mouthClearMm:q.mouthClearMm,capEnvelopeMm:[q.capOuterMm,q.capLengthMm],capDiametralReserveMm:minimumID-requiredID,boreDiametralReserveMm:w.boreDiameterMm-q.sleeveOuterMm,
   fullWallLengthMm:Math.abs(b.electrical.walls.find(p=>p.id===w.wallId)!.t),coreLengthMm:w.coreNormalRangeMm[1]!-w.coreNormalRangeMm[0]!,suppliedHardwareQualified:false})))
  if(guides.some(g=>g.capDiametralReserveMm<0||g.boreDiametralReserveMm<0))issues.push('capped-tip-or-sleeve-rejected')
@@ -202,7 +208,7 @@ function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feed
    const intended=f.wallCrossings.find(g=>g.wallId===w.id),inWall=dense.filter(p=>p[normal]!>=wallLo-q.capOuterMm/2&&p[normal]!<=wallHi+q.capOuterMm/2&&p[along]!>=lo&&p[along]!<=hi)
    const maxAxisError=intended&&inWall.length?Math.max(...inWall.map(p=>Math.hypot(p[along]!-intended.centreMm[along]!,p[2]!-intended.centreMm[2]!))):null
    return{wallId:w.id,crossingObserved:inWall.length>0,intended:Boolean(intended),coreLengthMm:core[1]!-core[0]!,maximumAxisErrorMm:maxAxisError,
-    reserveMm:!inWall.length?null:intended?minimumID/2-q.capOuterMm/2-q.guideRadialClearanceMm-q.guideEccentricityMm-(maxAxisError??Infinity):-Infinity}
+    reserveMm:!inWall.length||!intended?null:minimumID/2-q.capOuterMm/2-q.guideRadialClearanceMm-q.guideEccentricityMm-(maxAxisError??0)}
   })
   const missingCrossings=f.wallCrossings.filter(c=>!walls.find(w=>w.wallId===c.wallId)?.crossingObserved).map(w=>w.wallId)
   const geometricFailure=loop.status!=='stored'||Math.abs(loop.residualMm)>.2||minRadius-f.cable.diameterMm/2<6*f.cable.diameterMm||retained.some(r=>r.reserveMm<s.clearanceMm)||missingCrossings.length>0||walls.some(w=>w.crossingObserved&&(!w.intended||w.reserveMm!<0))
@@ -213,15 +219,15 @@ function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feed
  const rawPairReserveMm=betweenPaths(rawPoses[0]!.pathMm,rawPoses[1]!.pathMm)-q.capOuterMm-settings-.05
  const parkedSocketToSeatedLightingReserveMm=betweenPaths(rawPoses[0]!.pathMm,light.pathMm)-(socket.cable.diameterMm+light.cable.diameterMm)/2-settings-.05
  if(rawPairReserveMm<s.clearanceMm||parkedSocketToSeatedLightingReserveMm<s.clearanceMm)issues.push('raw-park-sibling-cable')
- const offsetFamily=rows.map(r=>({...r,phases:r.phases.map((p,i)=>({...p,pathMm:i===0||i===r.phases.length-1?p.pathMm:undefined}))}))
- return{schema:'ias-study-cable-installation-result/1',designDigest:sha256SemanticFingerprint({q,feeders,basis:b.source,room:b.room,electrical:b.electrical,corner:h,sourceBox,settings:s}),status:issues.length?'NECESSARY_GEOMETRY_REJECTED':'NECESSARY_LOCAL_GEOMETRY_COMPARISON',issues,offsetFamily,rests,floorChecks,restPairs,upperFoot,lowFoot,
+ const offsetFamily=rows.map(r=>({...r,phases:r.phases.map((p,i)=>{const{pathMm,...summary}=p;return i===0||i===r.phases.length-1?{...summary,pathMm}:summary})}))
+ return{schema:'ias-study-cable-installation-result/1',sourceSupported:true as const,designDigest:sha256SemanticFingerprint({q,feeders,basis:b.source,room:b.room,electrical:b.electrical,corner:h,sourceBox,settings:s}),status:issues.length?'NECESSARY_GEOMETRY_REJECTED':'NECESSARY_LOCAL_GEOMETRY_COMPARISON',issues,offsetFamily,rests,floorChecks,restPairs,upperFoot,lowFoot,
   rawPoses,rawPairReserveMm,parkedSocketToSeatedLightingReserveMm,rawPhaseAuthority:'Whole cut length is conserved at the declared all-bores-threaded receiving poses. CU ends are deliberately still raw/raised; slack is not borrowed from a completed CU riser. The supported transfer from these poses into the local D80 family remains a separate unqualified operation; no installed multi-corner pull is credited.',
   handChecks,crew,handAuthority:'Authored palm and finger envelopes; only declared local own-cable contacts are intended. Contact reach is not grip strength or measured human fit. Upper grips are released before the final east-side seating contact.',
-  guides,rawStock,coil:{capacityMm:coilCapacityMm,envelopeOK:coilEnvelopeOK,radiusMm:q.coilRadiusMm,pitchMm:q.coilPitchMm,turns:q.coilTurns},
+  guides,bareGland:{clearRequirementMm:q.glandBareClearRequirementMm,cableDiameterMm:maximumCableDiameterMm,radialReserveMm:bareGlandRadialReserveMm,actualSuppliedClearMm:null,capPassageRequired:false,scope:'Geometric bare-cable fit requirement only. Actual matched gland clearance, alignment and controlled dry preload/protection remain unqualified.'},rawStock,coil:{capacityMm:coilCapacityMm,envelopeOK:coilEnvelopeOK,radiusMm:q.coilRadiusMm,pitchMm:q.coilPitchMm,turns:q.coilTurns},
   capAndGlandSequence:['Keep both cut ends temporarily moisture sealed while feeding only raw ends through the straight designed sleeves.','At the controlled dry sourcebox work position, remove the temporary cap and sacrificial end as required, preload the matched gland before the permanent seal per CDE0923, then protect the raw end again inside the accessible box. No capped-tip passage through the gland is claimed.','Dress lighting then socket, keep closures/terminals dead and unmade; seat before final cut, strip, permanent manufacturer sealing and termination.','Test sealed ends and repeat the insulation test after24hours per matched manufacturer instructions; do not infer a valid test from an open raw end.'],
   guideAuthority:'Dimensions are explicit project-designed sleeve, mouth and temporary-cap requirements, not catalogue qualification.20mm formed bore and20mm nominal gland thread are never used as clear IDs.',
   qualifications:{localLengthFamilyComputed:true,wholeRawCutStagingQualified:false,handFitAndForceQualified:false,accessPlatformQualified:false,suppliedSleeveAndCapQualified:false,suppliedGlandBareBoreQualified:false,newCoilFeedAndFormAccessQualified:false,materialAdmission:false,physicalAcceptance:false,ownerAcceptance:false},
-  remaining:['Complete the source-bound whole raw-cut parking path, free-end/slack balance and hand/crew trajectory before promoting full installation access.','Match the actual supplied sleeve/bush and temporary cap to the explicit envelopes; qualify the dry gland-preload/protection operation and actual bare-cable gland clearance.','Support rests, platform/guards, clip/anchor capacities and actual hand/force/loaded operation remain trial and selected-detail duties.'],evidence:q.evidence}
+  remaining:['Complete continuous supported transfer from the computed whole-cut receiving poses into the dressed family, including the first-lighting hand/crew operation, before promoting full installation access.','Match the actual supplied sleeve/bush and temporary cap to the explicit envelopes; qualify the dry gland-preload/protection operation and actual bare-cable gland clearance.','Rest/support construction, platform/guards, clip/anchor capacities and actual hand/force/loaded operation remain trial and selected-detail duties.'],evidence:q.evidence}
 }
 // Reference lighting arrangements repeatedly ask the identical installation
 // question. Bounded content-keyed reuse avoids rerunning the same interval
@@ -229,6 +235,10 @@ function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feed
 const recent=new Map<string,ReturnType<typeof computeStudyCableInstallation>>()
 export function deriveStudyCableInstallation(...args:Parameters<typeof computeStudyCableInstallation>){
  const key=sha256SemanticFingerprint(args)
+ const [,h,f,,s,q]=args
+ if(!q||q.schema!=='ias-study-cable-installation/1')throw TypeError('IAS_CABLE_INSTALLATION_INPUT_REQUIRED')
+ const admission=[...h.issues.map(v=>'upstream/'+v),...f.flatMap(v=>v.verticesMm.at(-2)![0]!-v.entryMm[0]!<s.bendRadiusMm?[v.way+'/insufficient-entry-run']:[])]
+ if(admission.length)return{schema:'ias-study-cable-installation-result/1',sourceSupported:false as const,status:'WITHHELD_UPSTREAM_GEOMETRY',designDigest:key,issues:admission,qualifications:{newCoilFeedAndFormAccessQualified:false,physicalAcceptance:false,ownerAcceptance:false},remaining:['Resolve the explicit upstream geometry before computing installation access.'],evidence:q.evidence}
  let result=recent.get(key)
  if(!result){result=computeStudyCableInstallation(...args);if(recent.size>=4)recent.clear();recent.set(key,result)}
  return structuredClone(result)

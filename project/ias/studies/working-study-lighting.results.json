@@ -10290,19 +10290,19 @@
     }
   },
   "methodSHA256": {
-    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "cc184a721af550e37840e7fa53eee5acaeabe32af96a2c4f156bc600ae7dd272",
+    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "e06eeb5851214f3c1ffe1c64dd56e31680e3866774943702ade4ecc9e216997e",
     "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
     "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "abb1ed93eeaef7afb34c4fb881a4bec91868c0c0963d286f59ce99a4fad6b676",
     "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "0c6e4fb27babcf1a2ca898438ed3087eb7bc332c9c634a83d908027dc305b974",
     "project/ias/studies/study-structural-renewal.py": "8d1ba4401464dad6e5f8f8e53399620cf089a99d603c265093982f720ee40980",
     "project/ias/studies/study-floor-handling.py": "4672ae114b1eff5a2317a7f805ed3eb3b3811ccedbee4b547226bcfb6cad7b18",
-    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "7d4a5fa726c7f9fa58a5dec590255e828f914ddf197e093c7aaadbceb3daf62b",
+    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "367bb62229d828bf17da5b1831b5f9e9e9d34ac4986f8126170762a561e16b95",
     "project/had/studies/service-interface-geometry.mjs": "dc287c2f14c329d8709b2090e67a74b4f589c2ae3083883e54df2593c7a9a210",
     "compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts": "31d3aabf1d34296ba2247f0ced2b221e475793d5968f7c61808fed30140c089c",
     "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "105716ebc3bf7677357459197c727650c74ffaa698fbdd6bcfb1612c68fab2b8",
     "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "5a98200b9a377eab51d1e0c098efebd4762d4461f8f9f81eec745643da5ea659",
-    "compiler/reference-house/current-design/assemblies/study-lighting.ts": "a22b746c5a29e3b6807b615f8fdb820ce79857b662ff6e291aeada889b18de7c",
-    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "6d3df28721122bfedb46ab1a13330e2880d6185d044ddc560fe2b6c06ac0d470",
+    "compiler/reference-house/current-design/assemblies/study-lighting.ts": "312e0acc423fa6b66382684a1d16b3ee22899f6ea7ccac3c6452c72d56cd5a8f",
+    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "3fd5f8cc0e7907168c027cd218dd861205a77f4ef4a80f27645b157ad2a8af40",
     "project/ias/studies/adaptable-study-lighting.mjs": "8a228d3697cbac4ef4e828c14ac169ad04338555c7027d95ec3efc3c2ee4ea08"
   },
   "lighting": {
@@ -10377,7 +10377,8 @@
       },
       "installation": {
         "schema": "ias-study-cable-installation-result/1",
-        "designDigest": "d6078001325880cf92933547dd42f1b5b9bdcabc26d1abd72849655ae9a50def",
+        "sourceSupported": true,
+        "designDigest": "ce012670686bb9cba1d26c27591acff5e7eb68e97753d86d151a36b6d30f5a8f",
         "status": "NECESSARY_LOCAL_GEOMETRY_COMPARISON",
         "issues": [],
         "offsetFamily": [
@@ -10394,6 +10395,12 @@
                   "closureMm": 2.6645352591003757e-15,
                   "straightMm": 61.63991349799653
                 },
+                "errorMm": 0.0025084694000930964,
+                "minimumRetained": {
+                  "id": "hard-land/1264/1590",
+                  "reserveMm": 13.133329089657616
+                },
+                "glandReserveMm": 25.63991349799653,
                 "pathMm": [
                   [
                     1000,
@@ -27055,13 +27062,7 @@
                     3118.5,
                     200
                   ]
-                ],
-                "errorMm": 0.0025084694000930964,
-                "minimumRetained": {
-                  "id": "hard-land/1264/1590",
-                  "reserveMm": 13.133329089657616
-                },
-                "glandReserveMm": 25.63991349799653
+                ]
               },
               {
                 "offsetMm": 79,
@@ -28416,6 +28417,12 @@
                   "closureMm": -1.0251975475166862e-12,
                   "straightMm": 64.99999999997112
                 },
+                "errorMm": 0.0025,
+                "minimumRetained": {
+                  "id": "hard-land/1264/2010",
+                  "reserveMm": 9.197499999999886
+                },
+                "glandReserveMm": 28.999999999971124,
                 "pathMm": [
                   [
                     1000,
@@ -44682,13 +44689,7 @@
                     3118.5,
                     200
                   ]
-                ],
-                "errorMm": 0.0025,
-                "minimumRetained": {
-                  "id": "hard-land/1264/2010",
-                  "reserveMm": 9.197499999999886
-                },
-                "glandReserveMm": 28.999999999971124
+                ]
               }
             ],
             "maximumLocalLengthResidualMm": 1.0825784713119901e-12,
@@ -44711,6 +44712,12 @@
                   "closureMm": -1.5565326805244695e-13,
                   "straightMm": 36.52225691652916
                 },
+                "errorMm": 0.002509073412914273,
+                "minimumRetained": {
+                  "id": "IAS/STUDY/local-home-runs/enclosure/0/device-shadow",
+                  "reserveMm": 5.405485431681661
+                },
+                "glandReserveMm": 0.5222569165291588,
                 "pathMm": [
                   [
                     960,
@@ -60877,13 +60884,7 @@
                     3118.5,
                     250
                   ]
-                ],
-                "errorMm": 0.002509073412914273,
-                "minimumRetained": {
-                  "id": "IAS/STUDY/local-home-runs/enclosure/0/device-shadow",
-                  "reserveMm": 5.405485431681661
-                },
-                "glandReserveMm": 0.5222569165291588
+                ]
               },
               {
                 "offsetMm": 79,
@@ -62238,6 +62239,12 @@
                   "closureMm": 3.661116634627496e-12,
                   "straightMm": 39.99999999998522
                 },
+                "errorMm": 0.0025,
+                "minimumRetained": {
+                  "id": "IAS/STUDY/local-home-runs/enclosure/0/device-shadow",
+                  "reserveMm": 7.401103311174458
+                },
+                "glandReserveMm": 3.9999999999852207,
                 "pathMm": [
                   [
                     960,
@@ -78004,13 +78011,7 @@
                     3118.5,
                     250
                   ]
-                ],
-                "errorMm": 0.0025,
-                "minimumRetained": {
-                  "id": "IAS/STUDY/local-home-runs/enclosure/0/device-shadow",
-                  "reserveMm": 7.401103311174458
-                },
-                "glandReserveMm": 3.9999999999852207
+                ]
               }
             ],
             "maximumLocalLengthResidualMm": 3.661116634627496e-12,
@@ -116881,8 +116882,8 @@
             },
             "minimumCentrelineRadiusMm": 50,
             "minimumRetained": {
-              "id": "IAS/STUDY/local-home-runs/enclosure/0/device-shadow",
-              "reserveMm": 343.43214123719906
+              "id": "IAS/STUDY/service-corner/rail/0",
+              "reserveMm": 35.69552497285252
             },
             "wallChecks": [
               {
@@ -155712,8 +155713,8 @@
             ],
             "reachMm": 436.11036447211393,
             "minimumFixed": {
-              "id": "core",
-              "reserveMm": 39.000000000000114
+              "id": "IAS/STUDY/service-corner/rail/1",
+              "reserveMm": 29.815198103237023
             },
             "retainedLightingReserveMm": 8.682866248170647
           },
@@ -155952,6 +155953,14 @@
             "suppliedHardwareQualified": false
           }
         ],
+        "bareGland": {
+          "clearRequirementMm": 7,
+          "cableDiameterMm": 6.6,
+          "radialReserveMm": 0.20000000000000018,
+          "actualSuppliedClearMm": null,
+          "capPassageRequired": false,
+          "scope": "Geometric bare-cable fit requirement only. Actual matched gland clearance, alignment and controlled dry preload/protection remain unqualified."
+        },
         "rawStock": [
           {
             "way": "DB-UTILITY/L3/STUDY-SOCKETS",
@@ -155993,9 +156002,9 @@
           "ownerAcceptance": false
         },
         "remaining": [
-          "Complete the source-bound whole raw-cut parking path, free-end/slack balance and hand/crew trajectory before promoting full installation access.",
+          "Complete continuous supported transfer from the computed whole-cut receiving poses into the dressed family, including the first-lighting hand/crew operation, before promoting full installation access.",
           "Match the actual supplied sleeve/bush and temporary cap to the explicit envelopes; qualify the dry gland-preload/protection operation and actual bare-cable gland clearance.",
-          "Support rests, platform/guards, clip/anchor capacities and actual hand/force/loaded operation remain trial and selected-detail duties."
+          "Rest/support construction, platform/guards, clip/anchor capacities and actual hand/force/loaded operation remain trial and selected-detail duties."
         ],
         "evidence": [
           {

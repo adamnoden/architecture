@@ -488,7 +488,8 @@ export function drawStudyLightingCircuit(r:StudyLightingResult){
  out+=text(650,2020,'Loaded handling, packing, tabletop and supplied fit unqualified')
  out+=text(650,2060,'No new room appearance or photometric acceptance')
  const ins=c.installation
- out+=line([45,2140],[1550,2140],'#b5ad9f')+text(50,2180,'Continuous MI: supported receiving poses and ordinary hand dressing','heading')
+ out+=line([45,2140],[1550,2140],'#b5ad9f')+text(50,2180,'Continuous MI: receiving poses and hand-dressing requirements','heading')
+ if(!ins.sourceSupported){out+=text(60,2220,'Installation comparison withheld until the rejected upstream geometry is resolved.');return page(1600,2300,'Actual saved Study electrical source design',out)}
  out+=text(60,2220,'Calculated receiving geometry; transfer between poses, supplied fit and physical operation remain unqualified.')
  const IP=(p:readonly number[])=>[55+p[0]!*.085,2700-p[1]!*.085]
  for(const raw of ins.rawPoses)out+=`<polyline points="${raw.pathMm.map(p=>IP(p).map(n).join(',')).join(' ')}" fill="none" stroke="${raw.way===ins.rawPoses[0]!.way?'#855a37':'#2d7180'}" stroke-width="2"/>`
@@ -502,7 +503,7 @@ export function drawStudyLightingCircuit(r:StudyLightingResult){
  }
  out+=text(60,2740,`Designed sleeve OD${ins.guides[0]!.sleeveOuterMm}/ID${ins.guides[0]!.sleeveClearMm}; mouth${ins.guides[0]!.mouthClearMm}; capped-tip envelope ${ins.guides[0]!.capEnvelopeMm.join(' × ')}mm.`)
  out+=text(60,2780,'Temporary cap removal / gland preload / reprotection is controlled dry termination work; no cap-through-gland fit is claimed.')
- out+=text(60,2820,'Hand envelopes, separate supported rests and clear floor space are design requirements, not measured human or platform acceptance.')
+ out+=text(60,2820,'Hand envelopes, separate rest/support requirements and floor space do not establish actual human or platform acceptance.')
  out+=text(60,2860,'Fixed cases/core anchors remain; carrier and switch/outlet fronts are supported and released for the declared phase.')
  return page(1600,2920,'Actual saved Study electrical source design',out)
 }
