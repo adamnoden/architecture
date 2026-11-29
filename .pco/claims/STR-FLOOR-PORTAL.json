@@ -9,8 +9,8 @@
     "label": "solo-convergence-20261129"
   },
   "claimedAt": "2026-11-29T02:25:31.887Z",
-  "heartbeatAt": "2026-11-29T02:25:31.887Z",
-  "expiresAt": "2026-11-29T03:10:31.887Z",
+  "heartbeatAt": "2026-11-29T02:27:16.285Z",
+  "expiresAt": "2026-11-29T03:12:16.285Z",
   "branch": "work/solo-steel-stability-20261129",
   "predecessor": {
     "leaseId": "cc7e3feb-80f3-478e-9737-d2ff58b3f4d1",
@@ -33,5 +33,6 @@
       "next": "Integrate PR #1634 only after exact-head green CI and fresh canonical preflight. Publish the frozen stability/stair checkpoint under its correctly associated lease. Continue solo in a dependent receiver-load worktree: complete the full service-cap selfweight, bath-beam transfer and wall-interface force/moment ledger.",
       "blocker": "No development blocker. Actual installed restraint, guard fixings, complete receiver resistance and occupied-house adoption remain open."
     }
-  }
+  },
+  "pr": 1635
 }
