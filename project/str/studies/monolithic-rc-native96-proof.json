@@ -1,21 +1,21 @@
 {
   "schema": "str-monolithic-rc-native96-sweep/1",
   "sourceSHA256": {
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+    "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
     "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+    "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
     "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
     "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
     "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
     "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
     "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
     "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
     "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
     "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -37,21 +37,21 @@
   "authoredBaseCase": {
     "schema": "str-monolithic-rc-portal-case/1",
     "sourceSHA256": {
-      "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+      "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
       "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-      "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
       "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
       "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-      "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
       "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
       "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
       "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-      "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
       "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
       "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
       "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-      "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
       "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
       "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
       "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -72,21 +72,21 @@
     "houseCase": {
       "schema": "str-rc-floor-house-load-case/1",
       "sourceSHA256": {
-        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+        "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
         "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+        "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
         "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
         "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
         "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+        "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
         "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
         "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+        "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
         "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
         "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -106,21 +106,21 @@
       "joinedCase": {
         "schema": "str-joined-rc-floor-case/1",
         "sourceSHA256": {
-          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+          "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
           "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-          "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+          "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
           "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
           "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-          "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+          "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
           "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
           "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
           "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-          "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+          "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
           "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
           "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
           "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-          "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+          "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
           "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
           "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
           "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -139,21 +139,21 @@
         "portal": {
           "schema": "str-continuous-rc-portal-case/1",
           "sourceSHA256": {
-            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+            "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
             "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-            "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+            "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
             "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
             "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-            "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+            "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
             "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
             "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
             "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-            "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+            "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
             "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
             "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
             "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-            "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+            "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
             "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
             "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
             "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -203,21 +203,21 @@
         "floor": {
           "schema": "str-distributed-floor-case/1",
           "sourceSHA256": {
-            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+            "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
             "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-            "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+            "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
             "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
             "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-            "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+            "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
             "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
             "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
             "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-            "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+            "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
             "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
             "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
             "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-            "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+            "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
             "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
             "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
             "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -268,16 +268,16 @@
           "componentCase": {
             "schema": "str-retained-components-case/1",
             "sourceSHA256": {
-              "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+              "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
               "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
               "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
               "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-              "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+              "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
               "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
               "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
               "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-              "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
-              "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+              "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
+              "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
               "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8"
             },
             "edits": {
@@ -3748,17 +3748,17 @@
       "externalWrenchKN_KNm": [
         4.173483780789411e-11,
         94.58100000003004,
-        -56.46680713205123,
-        -879.0781160541038,
-        338.8008427924437,
+        -56.46680713205121,
+        -879.0781160541043,
+        338.80084279244386,
         567.4859999999394
       ],
       "equilibriumResidualKN_KNm": [
         8.813616503289268e-11,
         1.8674484181246953e-10,
-        7.887024366937112e-13,
-        -6.861519068479538e-10,
-        2.9831426218152046e-10,
+        8.100187187665142e-13,
+        -6.866175681352615e-10,
+        2.9848888516426087e-10,
         1.0203802958130837e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -8588,19 +8588,19 @@
         2
       ],
       "externalWrenchKN_KNm": [
-        2.5990681828957918e-11,
+        2.5991125918167768e-11,
         47.290500000027905,
-        -56.46680713205123,
-        -719.7091310540972,
-        338.8008427923922,
+        -56.46680713205121,
+        -719.7091310540978,
+        338.80084279239236,
         137.14245000000338
       ],
       "equilibriumResidualKN_KNm": [
-        1.5451548374123547e-10,
+        1.5451592783044532e-10,
         1.6353141063518706e-10,
-        2.7711166694643907e-13,
-        -5.754409357905387e-10,
-        5.281763151288032e-10,
+        2.984279490192421e-13,
+        -5.760230123996735e-10,
+        5.283509381115437e-10,
         -6.055342964828015e-10
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -13432,17 +13432,17 @@
       "externalWrenchKN_KNm": [
         1.5761170146788572e-11,
         47.29050000000216,
-        -56.46680713205123,
-        -719.7091310540129,
-        338.8008427923588,
+        -56.46680713205121,
+        -719.7091310540134,
+        338.80084279235894,
         430.3435499999359
       ],
       "equilibriumResidualKN_KNm": [
         -6.204381453045471e-11,
         1.695354967523599e-11,
-        4.781952611665474e-12,
-        -4.586763679981232e-11,
-        -2.2974563762545586e-10,
+        4.803268893738277e-12,
+        -4.633329808712006e-11,
+        -2.296292223036289e-10,
         1.570966560393572e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -18272,20 +18272,20 @@
         4
       ],
       "externalWrenchKN_KNm": [
-        -7.585043704239069e-13,
-        -93.94433100856229,
-        -56.46680713205123,
-        -259.92774757562887,
+        -7.582823258189819e-13,
+        -93.9443310085623,
+        -56.46680713205121,
+        -259.92774757562876,
         338.8008427923049,
-        -563.6659860514244
+        -563.6659860514242
       ],
       "equilibriumResidualKN_KNm": [
-        -7.952716263304183e-11,
-        -1.9262813566456316e-10,
-        4.874323167314287e-12,
-        7.78149114921689e-10,
+        -7.95269405884369e-11,
+        -1.9264234651927836e-10,
+        4.89563944938709e-12,
+        7.78265530243516e-10,
         -3.0029332265257834e-10,
-        -9.967479854822158e-10
+        -9.96515154838562e-10
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         -7.58948459633757e-13,
@@ -23326,17 +23326,17 @@
       "externalWrenchKN_KNm": [
         6.641354133307686e-13,
         -46.97216550428955,
-        -56.46680713205123,
-        -410.1339468147898,
-        338.8008427923095,
+        -56.46680713205121,
+        -410.1339468147899,
+        338.80084279230954,
         -429.9974808501176
       ],
       "equilibriumResidualKN_KNm": [
         4.567846101366513e-11,
         6.0893512454640586e-12,
-        1.3571366253017914e-12,
-        5.419133231043816e-11,
-        1.5826663002371787e-10,
+        1.3784529073745944e-12,
+        5.4074916988611224e-11,
+        1.5832483768463136e-10,
         -1.3177050277590753e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -28273,18 +28273,18 @@
       "externalWrenchKN_KNm": [
         -1.4184695085184273e-12,
         -46.97216550427275,
-        -56.46680713205123,
+        -56.46680713205121,
         -410.13394681484505,
-        338.8008427923027,
-        -133.6685052013069
+        338.80084279230283,
+        -133.66850520130689
       ],
       "equilibriumResidualKN_KNm": [
         -1.219362319448969e-10,
         -1.935589466484089e-10,
-        6.387779194483301e-12,
+        6.409095476556104e-12,
         7.55535438656807e-10,
-        -4.4330954551696775e-10,
-        2.8303475119173526e-10
+        -4.4319313019514083e-10,
+        2.8306385502219203e-10
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         -1.4184521612836676e-12,
@@ -33220,16 +33220,16 @@
       "externalWrenchKN_KNm": [
         94.5810000000107,
         -2.4590551817027517e-11,
-        -56.46680713205123,
-        -560.3401460539254,
+        -56.46680713205121,
+        -560.3401460539258,
         657.5388127923424,
         -567.4860000004911
       ],
       "equilibriumResidualKN_KNm": [
         1.4129284409136744e-09,
         -1.768651891609352e-11,
-        -2.334132886971929e-11,
-        -2.0780134946107863e-10,
+        -2.3320012587646488e-11,
+        -2.0815059542655945e-10,
         4.989327862858772e-09,
         -1.4347606338560582e-08
       ],
@@ -38062,18 +38062,18 @@
       "externalWrenchKN_KNm": [
         94.58100000005244,
         94.58100000000545,
-        -56.46680713205123,
-        -879.0781160540239,
-        657.5388127924787,
-        -5.517358658835292e-10
+        -56.46680713205121,
+        -879.0781160540242,
+        657.5388127924788,
+        -5.517649697139859e-10
       ],
       "equilibriumResidualKN_KNm": [
         1.4264998071666923e-09,
         1.8677326352189993e-10,
-        -5.2104098813288147e-11,
-        -1.2393575161695481e-09,
-        5.194568075239659e-09,
-        -1.2442285878933035e-08
+        -5.2082782531215344e-11,
+        -1.2397067621350287e-09,
+        5.194684490561485e-09,
+        -1.2442314982763491e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         5.242384304438019e-11,
@@ -42904,16 +42904,16 @@
       "externalWrenchKN_KNm": [
         94.58100000003668,
         47.29050000000333,
-        -56.46680713205123,
-        -719.7091310540164,
+        -56.46680713205121,
+        -719.709131054017,
         657.5388127924273,
         -430.34355000048765
       ],
       "equilibriumResidualKN_KNm": [
         1.5522374496867997e-09,
         1.630624524295854e-10,
-        -2.2865265236760024e-11,
-        -8.200295269489288e-10,
+        -2.284394895468722e-11,
+        -8.206116035580636e-10,
         5.462905392050743e-09,
         -1.4762452337890863e-08
       ],
@@ -47746,18 +47746,18 @@
       "externalWrenchKN_KNm": [
         94.58100000002646,
         47.29049999997757,
-        -56.46680713205123,
-        -719.7091310539322,
-        657.5388127923939,
-        -137.14245000055507
+        -56.46680713205121,
+        -719.7091310539328,
+        657.538812792394,
+        -137.14245000055502
       ],
       "equilibriumResidualKN_KNm": [
         1.3224195072325529e-09,
         9.130474154517287e-12,
-        -2.510347485440434e-11,
-        -3.4365803003311157e-10,
-        4.712375812232494e-09,
-        -1.2473959941416978e-08
+        -2.5082158572331537e-11,
+        -3.441236913204193e-10,
+        4.712492227554321e-09,
+        -1.2473901733756066e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         2.6474822334421333e-11,
@@ -52587,17 +52587,17 @@
       ],
       "externalWrenchKN_KNm": [
         94.58100000000994,
-        -93.94433100858687,
-        -56.46680713205123,
-        -259.9277475755484,
+        -93.94433100858689,
+        -56.46680713205121,
+        -259.92774757554827,
         657.5388127923399,
         -1131.1519860519152
       ],
       "equilibriumResidualKN_KNm": [
         1.3389040987021872e-09,
-        -2.3278801108972402e-10,
-        -1.8552270830696216e-11,
-        6.943591870367527e-10,
+        -2.3280222194443922e-10,
+        -1.8530954548623413e-11,
+        6.944756023585796e-10,
         4.737637937068939e-09,
         -1.541711390018463e-08
       ],
@@ -57639,18 +57639,18 @@
       ],
       "externalWrenchKN_KNm": [
         94.58100000001137,
-        -46.972165504314134,
-        -56.46680713205123,
-        -410.13394681470936,
-        657.5388127923444,
+        -46.97216550431414,
+        -56.46680713205121,
+        -410.1339468147094,
+        657.5388127923446,
         -997.4834808506084
       ],
       "equilibriumResidualKN_KNm": [
         1.4332215414469829e-09,
-        -3.1590730031894054e-11,
-        -3.204547738278052e-11,
-        -1.7887214198708534e-10,
-        5.106558091938496e-09,
+        -3.1597835459251655e-11,
+        -3.2024161100707715e-11,
+        -1.789303496479988e-10,
+        5.106790922582149e-09,
         -1.534726470708847e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -62587,17 +62587,17 @@
       "externalWrenchKN_KNm": [
         94.58100000000928,
         -46.972165504297344,
-        -56.46680713205123,
+        -56.46680713205121,
         -410.13394681476433,
-        657.5388127923376,
+        657.5388127923378,
         -701.1545052017981
       ],
       "equilibriumResidualKN_KNm": [
         1.3044001434536767e-09,
         -2.297539936080284e-10,
-        -2.7320368189975852e-11,
+        -2.729905190790305e-11,
         5.311449058353901e-10,
-        4.65975608676672e-09,
+        4.659988917410374e-09,
         -1.417601015418768e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -67533,19 +67533,19 @@
       ],
       "externalWrenchKN_KNm": [
         47.29050000006025,
-        -1.3659962050383001e-11,
-        -56.46680713205123,
-        -560.3401460539609,
-        498.1698277925044,
-        -430.3435500005783
+        -1.3660850228802701e-11,
+        -56.46680713205121,
+        -560.3401460539612,
+        498.16982779250446,
+        -430.34355000057843
       ],
       "equilibriumResidualKN_KNm": [
         8.163567599694943e-10,
-        -8.55403664568044e-11,
-        -1.752908929120167e-11,
-        9.627547115087509e-11,
-        2.923188731074333e-09,
-        -8.663570042699575e-09
+        -8.554125463522411e-11,
+        -1.750777300912887e-11,
+        9.592622518539428e-11,
+        2.9232469387352465e-09,
+        -8.663686458021403e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         6.02611294198141e-11,
@@ -72374,18 +72374,18 @@
         1
       ],
       "externalWrenchKN_KNm": [
-        47.290500000101986,
-        94.58100000001637,
-        -56.46680713205123,
-        -879.0781160540595,
+        47.29050000010198,
+        94.58100000001639,
+        -56.46680713205121,
+        -879.0781160540597,
         498.1698277926409,
         137.14244999936085
       ],
       "equilibriumResidualKN_KNm": [
-        8.430731668340741e-10,
-        1.127489213104127e-10,
-        -2.574296331658843e-11,
-        -7.214257493615151e-10,
+        8.430660614067165e-10,
+        1.127631321651279e-10,
+        -2.5721647034515627e-11,
+        -7.216585800051689e-10,
         3.0532246455550194e-09,
         -6.9527595769613984e-09
       ],
@@ -77216,20 +77216,20 @@
         2
       ],
       "externalWrenchKN_KNm": [
-        47.29050000008624,
+        47.29050000008623,
         47.29050000001425,
-        -56.46680713205123,
-        -719.7091310540526,
-        498.16982779258933,
-        -293.201100000575
+        -56.46680713205121,
+        -719.7091310540529,
+        498.16982779258944,
+        -293.20110000057497
       ],
       "equilibriumResidualKN_KNm": [
-        9.379661491948355e-10,
+        9.379590437674779e-10,
         8.829914577290765e-11,
-        -1.3798739928461146e-11,
-        -5.022156983613968e-10,
-        3.3125397749245166e-09,
-        -8.909613825380802e-09
+        -1.3777423646388343e-11,
+        -5.025649443268776e-10,
+        3.3126561902463437e-09,
+        -8.909555617719889e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         8.623857183920336e-11,
@@ -82060,18 +82060,18 @@
       "externalWrenchKN_KNm": [
         47.290500000076015,
         47.2904999999885,
-        -56.46680713205123,
-        -719.7091310539682,
-        498.1698277925558,
-        -6.424306775443256e-10
+        -56.46680713205121,
+        -719.7091310539688,
+        498.1698277925559,
+        -6.424597813747824e-10
       ],
       "equilibriumResidualKN_KNm": [
         7.156089054660697e-10,
         -5.901057420487632e-11,
-        -1.6441958905488718e-11,
-        -2.735760062932968e-11,
-        2.5586923584342e-09,
-        -6.661677616648376e-09
+        -1.6420642623415915e-11,
+        -2.7939677238464354e-11,
+        2.5588087737560273e-09,
+        -6.6617067204788325e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         7.598544016218511e-11,
@@ -86902,17 +86902,17 @@
       "externalWrenchKN_KNm": [
         47.29050000005949,
         -93.94433100857596,
-        -56.46680713205123,
-        -259.9277475755841,
-        498.16982779250185,
+        -56.46680713205121,
+        -259.927747575584,
+        498.1698277925019,
         -994.0095360520025
       ],
       "equilibriumResidualKN_KNm": [
         7.694893611187581e-10,
         -2.8120439310441725e-10,
-        -1.84456894203322e-11,
-        8.319912012666464e-10,
-        2.761662472039461e-09,
+        -1.8424373138259398e-11,
+        8.320494089275598e-10,
+        2.7617206797003745e-09,
         -1.0029179975390435e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -91953,19 +91953,19 @@
       ],
       "externalWrenchKN_KNm": [
         47.290500000060916,
-        -46.97216550430321,
-        -56.46680713205123,
+        -46.972165504303206,
+        -56.46680713205121,
         -410.1339468147452,
         498.1698277925065,
-        -860.3410308506957
+        -860.3410308506958
       ],
       "equilibriumResidualKN_KNm": [
         8.313421062666748e-10,
-        -9.234923936674022e-11,
-        -1.3244516594568267e-11,
+        -9.234213393938262e-11,
+        -1.3223200312495464e-11,
         2.0157312974333764e-10,
         2.953223884105682e-09,
-        -9.69134271144867e-09
+        -9.691459126770496e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         6.090061788199819e-11,
@@ -96900,19 +96900,19 @@
       ],
       "externalWrenchKN_KNm": [
         47.290500000058834,
-        -46.972165504286416,
-        -56.46680713205123,
-        -410.13394681479997,
-        498.16982779249963,
-        -564.0120552018853
+        -46.97216550428642,
+        -56.46680713205121,
+        -410.13394681480025,
+        498.1698277924998,
+        -564.0120552018855
       ],
       "equilibriumResidualKN_KNm": [
         7.112390676411451e-10,
-        -2.972768697873107e-10,
-        -1.1546319456101628e-11,
-        9.051291272044182e-10,
-        2.536980900913477e-09,
-        -8.60053114593029e-09
+        -2.972839752146683e-10,
+        -1.1525003174028825e-11,
+        9.048380888998508e-10,
+        2.5371555238962174e-09,
+        -8.600647561252118e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         5.88258330935787e-11,
@@ -101847,18 +101847,18 @@
       ],
       "externalWrenchKN_KNm": [
         47.290499999950455,
-        -1.090472157017075e-11,
-        -56.46680713205123,
-        -560.3401460539703,
-        498.16982779214527,
+        -1.090383339175105e-11,
+        -56.46680713205121,
+        -560.3401460539704,
+        498.1698277921454,
         -137.14244999991269
       ],
       "equilibriumResidualKN_KNm": [
         5.934310820521205e-10,
-        6.461080281905396e-11,
-        -5.7553961596568115e-12,
-        -2.6996713131666183e-10,
-        2.073007635772228e-09,
+        6.461169099747366e-11,
+        -5.7340798775840085e-12,
+        -2.7008354663848875e-10,
+        2.073124051094055e-09,
         -5.628622602671385e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -106690,17 +106690,17 @@
       "externalWrenchKN_KNm": [
         47.290499999992186,
         94.58100000001912,
-        -56.46680713205123,
-        -879.0781160540686,
-        498.16982779228175,
+        -56.46680713205121,
+        -879.078116054069,
+        498.169827792282,
         430.3435500000267
       ],
       "equilibriumResidualKN_KNm": [
         7.139817626011791e-10,
         2.56918042396137e-10,
-        -1.0629719326971099e-11,
-        -1.0274816304445267e-09,
-        2.5126500986516477e-09,
+        -1.0608403044898296e-11,
+        -1.0279472917318344e-09,
+        2.5128829292953014e-09,
         -4.897417966276407e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -111532,17 +111532,17 @@
       "externalWrenchKN_KNm": [
         47.29049999997644,
         47.290500000017005,
-        -56.46680713205123,
-        -719.7091310540615,
-        498.1698277922303,
+        -56.46680713205121,
+        -719.7091310540619,
+        498.16982779223036,
         9.071118256542832e-11
       ],
       "equilibriumResidualKN_KNm": [
         7.106564225978218e-10,
         2.4370194751099916e-10,
-        -7.005951374594588e-12,
-        -9.18051227927208e-10,
-        2.484419383108616e-09,
+        -6.984635092521785e-12,
+        -9.185168892145156e-10,
+        2.4844775907695293e-09,
         -5.767688890045974e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -116374,17 +116374,17 @@
       "externalWrenchKN_KNm": [
         47.290499999966215,
         47.290499999991255,
-        -56.46680713205123,
-        -719.7091310539771,
-        498.1698277921969,
+        -56.46680713205121,
+        -719.7091310539774,
+        498.16982779219694,
         293.2011000000233
       ],
       "equilibriumResidualKN_KNm": [
         5.406519676398602e-10,
         8.969891496235505e-11,
-        -1.1354472917446401e-11,
-        -4.4365879148244857e-10,
-        1.9300496205687524e-09,
+        -1.1333156635373598e-11,
+        -4.440080374479294e-10,
+        1.9301078282296657e-09,
         -4.147063009440899e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -121216,17 +121216,17 @@
       "externalWrenchKN_KNm": [
         47.290499999949695,
         -93.94433100857319,
-        -56.46680713205123,
-        -259.9277475755932,
-        498.169827792143,
+        -56.46680713205121,
+        -259.9277475755931,
+        498.1698277921429,
         -700.8084360513368
       ],
       "equilibriumResidualKN_KNm": [
         4.946656417814665e-10,
         -1.3385204056248767e-10,
-        -7.709388682997087e-12,
-        4.71918610855937e-10,
-        1.74384331330657e-09,
+        -7.688072400924284e-12,
+        4.719768185168504e-10,
+        1.7437268979847432e-09,
         -6.4760679379105565e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -126268,17 +126268,17 @@
       "externalWrenchKN_KNm": [
         47.290499999951116,
         -46.97216550430045,
-        -56.46680713205123,
-        -410.1339468147543,
-        498.16982779214743,
+        -56.46680713205121,
+        -410.13394681475427,
+        498.16982779214754,
         -567.1399308500302
       ],
       "equilibriumResidualKN_KNm": [
         6.304361477305065e-10,
         6.122036211309023e-11,
-        -1.9049650745728286e-11,
-        -3.3568358048796656e-10,
-        2.2703316062688826e-09,
+        -1.9028334463655483e-11,
+        -3.3562537282705307e-10,
+        2.2704480215907097e-09,
         -6.850459612905979e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -131214,18 +131214,18 @@
       ],
       "externalWrenchKN_KNm": [
         47.29049999994904,
-        -46.97216550428367,
-        -56.46680713205123,
-        -410.1339468148091,
-        498.16982779214067,
+        -46.97216550428366,
+        -56.46680713205121,
+        -410.13394681480935,
+        498.1698277921409,
         -270.8109552012196
       ],
       "equilibriumResidualKN_KNm": [
         4.976428158443014e-10,
-        -1.3243806051832507e-10,
-        -8.86757334228605e-12,
-        3.948807716369629e-10,
-        1.7633428797125817e-09,
+        -1.3242384966360987e-10,
+        -8.846257060213247e-12,
+        3.9464794099330904e-10,
+        1.7635757103562354e-09,
         -5.593581590801477e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -136162,17 +136162,17 @@
       "externalWrenchKN_KNm": [
         -94.5810000000605,
         -3.2951419370874646e-13,
-        -56.46680713205123,
-        -560.3401460540047,
-        20.062872792109555,
+        -56.46680713205121,
+        -560.340146054005,
+        20.062872792109527,
         567.4860000003248
       ],
       "equilibriumResidualKN_KNm": [
         -1.3475016658048844e-09,
         2.7372021316196538e-11,
-        3.941380555261276e-11,
-        3.183959051966667e-10,
-        -4.855690349359065e-09,
+        3.943512183468556e-11,
+        3.1804665923118594e-10,
+        -4.855719453189522e-09,
         1.4070305041968822e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -141002,18 +141002,18 @@
         1
       ],
       "externalWrenchKN_KNm": [
-        -94.58100000001876,
-        94.58100000002972,
-        -56.46680713205123,
-        -879.0781160541028,
+        -94.58100000001878,
+        94.58100000002969,
+        -56.46680713205121,
+        -879.0781160541031,
         20.062872792245965,
         1134.972000000264
       ],
       "equilibriumResidualKN_KNm": [
-        -1.1790177723014494e-09,
-        2.0413892798387678e-10,
-        1.6086687537608668e-11,
-        -5.633337423205376e-10,
+        -1.1790319831561646e-09,
+        2.0411050627444638e-10,
+        1.610800381968147e-11,
+        -5.636829882860183e-10,
         -4.198696842649951e-09,
         1.4294171705842018e-08
       ],
@@ -145846,17 +145846,17 @@
       "externalWrenchKN_KNm": [
         -94.58100000003452,
         47.29050000002758,
-        -56.46680713205123,
-        -719.7091310540961,
-        20.06287279219454,
+        -56.46680713205121,
+        -719.7091310540964,
+        20.06287279219445,
         704.628450000328
       ],
       "equilibriumResidualKN_KNm": [
         -1.1681748901537503e-09,
         1.9374368775970652e-10,
-        1.6576962025283137e-11,
-        -4.851026460528374e-10,
-        -4.131434252485633e-09,
+        1.659827830735594e-11,
+        -4.853354766964912e-10,
+        -4.131521563977003e-09,
         1.3205455616116523e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -150686,18 +150686,18 @@
         3
       ],
       "externalWrenchKN_KNm": [
-        -94.58100000004475,
+        -94.58100000004474,
         47.29050000000183,
-        -56.46680713205123,
-        -719.7091310540117,
+        -56.46680713205121,
+        -719.7091310540121,
         20.062872792161013,
         997.8295500002606
       ],
       "equilibriumResidualKN_KNm": [
-        -1.387007841913146e-09,
+        -1.3869936310584308e-09,
         3.820588290182059e-11,
-        3.922195901395753e-11,
-        2.611195668578148e-10,
+        3.9243275296030333e-11,
+        2.6065390557050704e-10,
         -4.999546945327893e-09,
         1.5374040231108667e-08
       ],
@@ -155528,20 +155528,20 @@
         4
       ],
       "externalWrenchKN_KNm": [
-        -94.58100000006128,
+        -94.58100000006127,
         -93.94433100856263,
-        -56.46680713205123,
-        -259.9277475756278,
-        20.06287279210704,
-        3.820013948900427
+        -56.46680713205121,
+        -259.92774757562773,
+        20.06287279210698,
+        3.8200139489004123
       ],
       "equilibriumResidualKN_KNm": [
-        -1.428446694262675e-09,
+        -1.4284324834079598e-09,
         -1.240891833731439e-10,
-        4.3947068206762196e-11,
-        9.463110473006964e-10,
-        -5.15823921887204e-09,
-        1.3129574654158206e-08
+        4.3968384488835e-11,
+        9.4636925496161e-10,
+        -5.158297426532954e-09,
+        1.3129560102242976e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         -6.124878382252064e-11,
@@ -160581,18 +160581,18 @@
       ],
       "externalWrenchKN_KNm": [
         -94.58100000005984,
-        -46.97216550428988,
-        -56.46680713205123,
-        -410.1339468147887,
-        20.06287279211161,
+        -46.972165504289876,
+        -56.46680713205121,
+        -410.1339468147888,
+        20.062872792111637,
         137.48851915020728
       ],
       "equilibriumResidualKN_KNm": [
         -1.304769625676272e-09,
-        7.062794793455396e-11,
-        2.0406787371030077e-11,
-        3.6263372749090195e-11,
-        -4.613670171238482e-09,
+        7.063505336191156e-11,
+        2.042810365310288e-11,
+        3.614695742726326e-11,
+        -4.613641067408026e-09,
         1.2852338841184974e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -165529,17 +165529,17 @@
       "externalWrenchKN_KNm": [
         -94.58100000006192,
         -46.97216550427309,
-        -56.46680713205123,
-        -410.13394681484374,
-        20.062872792104898,
+        -56.46680713205121,
+        -410.13394681484385,
+        20.06287279210487,
         433.81749479901777
       ],
       "equilibriumResidualKN_KNm": [
         -1.4380248103407212e-09,
         -1.3787371244688984e-10,
-        2.83719714389008e-11,
-        7.90401827543974e-10,
-        -5.0977978389710186e-09,
+        2.8393287720973603e-11,
+        7.90285412222147e-10,
+        -5.0978269428014754e-09,
         1.4078104868531228e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -170475,18 +170475,18 @@
       ],
       "externalWrenchKN_KNm": [
         -47.29050000003164,
-        4.503064587879635e-13,
-        -56.46680713205123,
-        -560.3401460540074,
-        179.4318577922038,
+        4.4986236957811343e-13,
+        -56.46680713205121,
+        -560.3401460540076,
+        179.43185779220386,
         137.14245000012914
       ],
       "equilibriumResidualKN_KNm": [
         -5.37717426141171e-10,
-        -8.219316893764983e-11,
-        1.808331262509455e-11,
-        4.4924672693014145e-10,
-        -1.939828507602215e-09,
+        -8.219361302685968e-11,
+        1.8104628907167353e-11,
+        4.490138962864876e-10,
+        -1.9397702999413015e-09,
         5.452544428408146e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -175318,18 +175318,18 @@
       "externalWrenchKN_KNm": [
         -47.290499999989905,
         94.58100000003049,
-        -56.46680713205123,
-        -879.0781160541055,
+        -56.46680713205121,
+        -879.0781160541061,
         179.43185779234037,
-        704.6284500000684
+        704.6284500000683
       ],
       "equilibriumResidualKN_KNm": [
         -4.6414783128057024e-10,
         9.00968188943807e-11,
-        1.4161116723698797e-11,
-        -2.5273766368627546e-10,
+        1.41824330057716e-11,
+        -2.532033249735832e-10,
         -1.6562698874622583e-09,
-        6.648944690823555e-09
+        6.648828275501728e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         1.0089706847793423e-11,
@@ -180159,18 +180159,18 @@
       ],
       "externalWrenchKN_KNm": [
         -47.29050000000566,
-        47.290500000028366,
-        -56.46680713205123,
-        -719.7091310540984,
-        179.43185779228887,
+        47.29050000002836,
+        -56.46680713205121,
+        -719.7091310540989,
+        179.431857792289,
         274.2849000001325
       ],
       "equilibriumResidualKN_KNm": [
         -3.9683811792201595e-10,
-        8.533618256478803e-11,
-        9.43600753089413e-12,
-        -2.3958273231983183e-10,
-        -1.421663910150528e-09,
+        8.532907713743043e-11,
+        9.457323812966933e-12,
+        -2.4004839360713957e-10,
+        -1.421547494828701e-09,
         5.0391536206007005e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -185000,19 +185000,19 @@
         3
       ],
       "externalWrenchKN_KNm": [
-        -47.29050000001588,
-        47.290500000002616,
-        -56.46680713205123,
-        -719.7091310540144,
-        179.43185779225539,
+        -47.290500000015875,
+        47.29050000000261,
+        -56.46680713205121,
+        -719.7091310540147,
+        179.43185779225556,
         567.4860000000652
       ],
       "equilibriumResidualKN_KNm": [
-        -5.610161224467447e-10,
-        -7.2319039645663e-11,
-        1.829647544582258e-11,
-        3.825407475233078e-10,
-        -2.026674337685108e-09,
+        -5.610090170193871e-10,
+        -7.23261450730206e-11,
+        1.8317791727895383e-11,
+        3.82191501557827e-10,
+        -2.0264997147023677e-09,
         6.641377694904804e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -189844,17 +189844,17 @@
       "externalWrenchKN_KNm": [
         -47.2905000000324,
         -93.94433100856185,
-        -56.46680713205123,
+        -56.46680713205121,
         -259.92774757563035,
-        179.43185779220138,
+        179.43185779220144,
         -426.52353605129525
       ],
       "equilibriumResidualKN_KNm": [
         -6.189964096847689e-10,
         -2.4927260255935835e-10,
-        1.3251622021925868e-11,
+        1.3272938303998671e-11,
         1.0769872460514308e-09,
-        -2.190761733800173e-09,
+        -2.1907035261392595e-09,
         4.515808541327715e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -194896,17 +194896,17 @@
       "externalWrenchKN_KNm": [
         -47.29050000003098,
         -46.972165504289094,
-        -56.46680713205123,
+        -56.46680713205121,
         -410.13394681479144,
-        179.43185779220602,
+        179.43185779220607,
         -292.85503084998834
       ],
       "equilibriumResidualKN_KNm": [
         -5.294324978422082e-10,
         -5.206146624914254e-11,
-        1.6214585230045486e-11,
+        1.623590151211829e-11,
         3.870809450745583e-10,
-        -1.9066501408815384e-09,
+        -1.906591933220625e-09,
         4.605681169778109e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -199842,19 +199842,19 @@
       ],
       "externalWrenchKN_KNm": [
         -47.29050000003306,
-        -46.972165504272304,
-        -56.46680713205123,
-        -410.1339468148463,
+        -46.97216550427232,
+        -56.46680713205121,
+        -410.13394681484635,
         179.43185779219914,
-        3.47394479882222
+        3.4739447988222127
       ],
       "equilibriumResidualKN_KNm": [
         -6.496208015960292e-10,
-        -2.639239937707316e-10,
-        2.1280754936015e-11,
-        1.1478550732135772e-09,
+        -2.639382046254468e-10,
+        2.1302071218087804e-11,
+        1.1477968655526639e-09,
         -2.3530737962573766e-09,
-        5.66888456887682e-09
+        5.668877292919206e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         -3.305444806755986e-11,
@@ -204790,17 +204790,17 @@
       "externalWrenchKN_KNm": [
         -47.29050000002891,
         -7.807088309164101e-13,
-        -56.46680713205123,
-        -560.3401460540032,
-        179.4318577922128,
+        -56.46680713205121,
+        -560.3401460540035,
+        179.43185779221292,
         430.3435500001958
       ],
       "equilibriumResidualKN_KNm": [
         -8.03986210939911e-10,
         1.1294323809529772e-10,
-        1.7678303265711293e-11,
-        -1.7182901501655578e-10,
-        -2.8744107112288474e-09,
+        1.7699619547784096e-11,
+        -1.721782609820366e-10,
+        -2.8742942959070207e-09,
         8.57166014611721e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -209630,19 +209630,19 @@
         1
       ],
       "externalWrenchKN_KNm": [
-        -47.290499999987176,
+        -47.29049999998718,
         94.58100000002925,
-        -56.46680713205123,
-        -879.0781160541017,
-        179.43185779234926,
+        -56.46680713205121,
+        -879.078116054102,
+        179.43185779234938,
         997.8295500001351
       ],
       "equilibriumResidualKN_KNm": [
-        -6.646843075941433e-10,
+        -6.646914130215009e-10,
         2.781916919047944e-10,
-        1.1254996934439987e-11,
-        -8.669449016451836e-10,
-        -2.361251972615719e-09,
+        1.127631321651279e-11,
+        -8.672941476106644e-10,
+        -2.361135557293892e-09,
         9.029987268149852e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -214474,18 +214474,18 @@
       "externalWrenchKN_KNm": [
         -47.29050000000292,
         47.29050000002712,
-        -56.46680713205123,
-        -719.7091310540945,
-        179.4318577922977,
-        567.4860000001992
+        -56.46680713205121,
+        -719.7091310540951,
+        179.43185779229788,
+        567.486000000199
       ],
       "equilibriumResidualKN_KNm": [
         -6.202895974638523e-10,
         2.731681547629705e-10,
-        1.9880985746567603e-11,
-        -7.170019671320915e-10,
-        -2.252927515655756e-09,
-        7.660710252821446e-09
+        1.9902302028640406e-11,
+        -7.175840437412262e-10,
+        -2.2527528926730155e-09,
+        7.660593837499619e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         -2.9416469260468148e-12,
@@ -219316,17 +219316,17 @@
       "externalWrenchKN_KNm": [
         -47.290500000013154,
         47.29050000000137,
-        -56.46680713205123,
-        -719.7091310540101,
-        179.43185779226434,
+        -56.46680713205121,
+        -719.7091310540108,
+        179.4318577922644,
         860.6871000001316
       ],
       "equilibriumResidualKN_KNm": [
         -8.384901661884214e-10,
         1.1124257071060129e-10,
-        2.2154722500999924e-11,
-        -1.6612466424703599e-10,
-        -2.9893126338720323e-09,
+        2.2176038783072727e-11,
+        -1.6670674085617065e-10,
+        -2.9892544262111185e-09,
         9.78400930762291e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -224158,17 +224158,17 @@
       "externalWrenchKN_KNm": [
         -47.29050000002967,
         -93.94433100856307,
-        -56.46680713205123,
-        -259.9277475756263,
-        179.43185779221028,
+        -56.46680713205121,
+        -259.92774757562626,
+        179.43185779221034,
         -133.32243605122846
       ],
       "equilibriumResidualKN_KNm": [
         -9.180070037473342e-10,
         -5.6360249800491147e-11,
-        2.965805379062658e-11,
-        5.917099770158529e-10,
-        -3.3129472285509108e-09,
+        2.9679370072699385e-11,
+        5.917681846767663e-10,
+        -3.3128890208899974e-09,
         7.946800906211138e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
@@ -229210,18 +229210,18 @@
       "externalWrenchKN_KNm": [
         -47.29050000002825,
         -46.97216550429033,
-        -56.46680713205123,
-        -410.13394681478724,
-        179.43185779221486,
-        0.34606915007831957
+        -56.46680713205121,
+        -410.1339468147874,
+        179.4318577922151,
+        0.3460691500783523
       ],
       "equilibriumResidualKN_KNm": [
         -7.780940336488129e-10,
         1.3800161013932666e-10,
-        1.4864554032101296e-11,
-        -2.3882603272795676e-10,
-        -2.767803380265832e-09,
-        7.476244718418457e-09
+        1.48858703141741e-11,
+        -2.3900065571069717e-10,
+        -2.767570549622178e-09,
+        7.476277460227721e-09
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         -2.8244073746463982e-11,
@@ -234157,16 +234157,16 @@
       "externalWrenchKN_KNm": [
         -47.290500000030335,
         -46.97216550427355,
-        -56.46680713205123,
-        -410.13394681484215,
+        -56.46680713205121,
+        -410.13394681484243,
         179.4318577922082,
         296.67504479888885
       ],
       "equilibriumResidualKN_KNm": [
         -8.91120066626172e-10,
         -6.897238336023293e-11,
-        2.5536905923218e-11,
-        5.4558040574193e-10,
+        2.5558222205290804e-11,
+        5.453475750982761e-10,
         -3.202992957085371e-09,
         8.465489372611046e-09
       ],
@@ -239540,18 +239540,18 @@
       "externalWrenchKN_KNm": [
         94.58100000005244,
         94.58100000000545,
-        -218.2167406734208,
-        -2486.599807227024,
-        1628.974485036133,
-        -5.517358658835292e-10
+        -218.21674067342084,
+        -2486.5998072270254,
+        1628.9744850361326,
+        -5.517649697139859e-10
       ],
       "equilibriumResidualKN_KNm": [
         1.4246950286178617e-09,
         1.794546733435709e-10,
-        -2.560796019679401e-11,
-        -9.73232090473175e-10,
-        5.039852112531662e-09,
-        -1.2427311958163045e-08
+        -2.566480361565482e-11,
+        -9.746290743350983e-10,
+        5.039386451244354e-09,
+        -1.2427341061993502e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         5.242384304438019e-11,
@@ -244338,20 +244338,20 @@
         4
       ],
       "externalWrenchKN_KNm": [
-        -94.58100000006128,
+        -94.58100000006127,
         -93.94433100856263,
-        -218.2167406734208,
-        -1867.4494387486288,
-        991.4985450357616,
-        3.820013948900427
+        -218.21674067342084,
+        -1867.449438748629,
+        991.4985450357606,
+        3.8200139489004123
       ],
       "equilibriumResidualKN_KNm": [
-        -1.431899931958469e-09,
+        -1.4318857211037539e-09,
         -1.326725396211259e-10,
-        2.680167199287098e-11,
-        8.356291800737381e-10,
-        -5.0640664994716644e-09,
-        1.3153612599126063e-08
+        2.674482857401017e-11,
+        8.353963494300842e-10,
+        -5.06499782204628e-09,
+        1.3153598047210835e-08
       ],
       "nativeFloorLoadWorkResidualKN_KNm": [
         -6.124878382252064e-11,

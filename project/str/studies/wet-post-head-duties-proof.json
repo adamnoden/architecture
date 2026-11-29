@@ -55,45 +55,45 @@
   "controls": [
     {
       "nativeCaseId": "wet-aligned-G135-Q2-rho27",
-      "fullResultSHA256": "1a64f2bc5946b006249d77de87d11f43f86a36bd8bcef2ae467ab307054a730f",
-      "assessmentInputSHA256": "748528b3d99dd6d91649b06c5575d74e9d51ad8160127cd94449e370fe038fef",
+      "fullResultSHA256": "b4574e1605c3105874e5fb6c603df172413a709f3ef8f8fae78b79d062950f98",
+      "assessmentInputSHA256": "7d24659fe6c5293656daaa39642e3e3eb3d36171799cfaff291cc1cd3672add7",
       "actualWetConcreteWeightKNPerM3": 25.0,
       "posts": [
         {
           "id": "WET-SUPPORT/post/0",
           "headWrenchKN_KNmm": [
-            1.5772496156363225e-13,
-            3.6887159993170826e-14,
-            -52.70144721403797,
-            -119.53014928407282,
-            53.75062448626032,
-            6.844924627102955e-11
+            5.037940550844944e-14,
+            -6.045164369083977e-14,
+            -52.705872239483405,
+            -119.51717797070575,
+            53.80748188866456,
+            1.2020429096537555e-10
           ],
           "baseWrenchKN_KNmm": [
-            -1.5772496156363225e-13,
-            -3.6887159993170826e-14,
-            65.29795971403797,
-            119.53014928419057,
-            -53.750624486763435,
-            -6.844924627102955e-11
+            -5.037940550844944e-14,
+            6.045164369083977e-14,
+            65.3023847394834,
+            119.5171779705131,
+            -53.807481888825265,
+            -1.2020429096537555e-10
           ],
-          "compressionKN": 52.70144721403797,
-          "bodyGravityKN": 12.596512500000003,
-          "bodyGravityKNPerMm": 0.003948750000000001,
+          "compressionKN": 52.705872239483405,
+          "bodyGravityKN": 12.596512499999996,
+          "bodyGravityKNPerMm": 0.003948749999999998,
           "transportedBaseWrenchKN_KNmm": [
-            1.5772496156363225e-13,
-            3.6887159993170826e-14,
-            -65.29795971403797,
-            -119.53014928419049,
-            53.75062448676346,
-            6.844924627102955e-11
+            5.037940550844944e-14,
+            -6.045164369083977e-14,
+            -65.3023847394834,
+            -119.5171779705129,
+            53.80748188882527,
+            1.2020429096537555e-10
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 2.8341343503936454,
+          "fullCompressionRequiredAxialAtHeadKN": 2.835273493450387,
           "headResultantFromAxisMm": [
-            1.0199079404396865,
-            2.2680619907575106
+            1.0209010799437241,
+            2.267625463584913
           ],
-          "headGrossFullCompressionRatio": 0.05377716363050317,
+          "headGrossFullCompressionRatio": 0.053794261872141196,
           "fullCompressionFirstPossibleDepthMm": 0.0,
           "withinPostHeight": true,
           "status": "loaded-compression",
@@ -103,39 +103,39 @@
         {
           "id": "WET-SUPPORT/post/1",
           "headWrenchKN_KNmm": [
-            4.27920199275178e-12,
-            -4.0245584642661925e-15,
-            -0.4721639346175275,
-            14.218804364931941,
-            42.51726012464243,
-            -1.5759837879159022e-11
+            2.05568895239594e-12,
+            9.742207041085749e-15,
+            -0.47538541883200036,
+            14.301971576143615,
+            42.82241519841793,
+            -1.575273245180142e-11
           ],
           "baseWrenchKN_KNmm": [
-            -4.27920199275178e-12,
-            4.0245584642661925e-15,
-            13.06867643461753,
-            -14.218804364943992,
-            -42.517260138292755,
-            1.5759837879159022e-11
+            -2.05568895239594e-12,
+            -9.742207041085749e-15,
+            13.071897918832,
+            -14.301971576111896,
+            -42.82241520497561,
+            1.575273245180142e-11
           ],
-          "compressionKN": 0.4721639346175275,
-          "bodyGravityKN": 12.596512500000003,
-          "bodyGravityKNPerMm": 0.003948750000000001,
+          "compressionKN": 0.47538541883200036,
+          "bodyGravityKN": 12.5965125,
+          "bodyGravityKNPerMm": 0.00394875,
           "transportedBaseWrenchKN_KNmm": [
-            4.27920199275178e-12,
-            -4.0245584642661925e-15,
-            -13.06867643461753,
-            14.218804364944779,
-            42.51726013829309,
-            -1.5759837879159022e-11
+            2.05568895239594e-12,
+            9.742207041085749e-15,
+            -13.071897918832,
+            14.301971576112537,
+            42.82241520497558,
+            -1.575273245180142e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 1.170751599536995,
+          "fullCompressionRequiredAxialAtHeadKN": 1.1789025358505338,
           "headResultantFromAxisMm": [
-            90.04766566739832,
-            -30.11412630752869
+            90.0793619283288,
+            -30.08500263067152
           ],
-          "headGrossFullCompressionRatio": 2.4795447379634212,
-          "fullCompressionFirstPossibleDepthMm": 176.9136220163209,
+          "headGrossFullCompressionRatio": 2.4798878744473107,
+          "fullCompressionFirstPossibleDepthMm": 178.1619796206299,
           "withinPostHeight": true,
           "status": "loaded-compression",
           "headDRegionAccepted": false,
@@ -145,45 +145,45 @@
     },
     {
       "nativeCaseId": "wet-south-pad-north160",
-      "fullResultSHA256": "4291d6c0ce44d2f630272fef255a29c554d50fcad9493edf0c485dc33d9a3f2b",
-      "assessmentInputSHA256": "9bb4a76cec6792feb455459ec42b9d387451aa48df9eee168ebf784f8f967c30",
+      "fullResultSHA256": "03fd2dcf4ebc24768e4a3608a9bc7a22a73a9dfa8ae8dacd991cd58c212ab9fe",
+      "assessmentInputSHA256": "5c350700952e2011645a2c92ea01bf3abde31e5e094bbe15a0ba0e693e1c0202",
       "actualWetConcreteWeightKNPerM3": 25.0,
       "posts": [
         {
           "id": "WET-SUPPORT/post/0",
           "headWrenchKN_KNmm": [
-            1.6291828996983782e-13,
-            -2.483291350330319e-13,
-            -45.0660711732936,
-            -7049.094254594078,
-            27.408981569986743,
-            1.6208101527581675e-10
+            -1.0955125695488732e-13,
+            -1.6282808434908702e-13,
+            -45.06869593054572,
+            -7049.484563989703,
+            27.462858168842274,
+            -1.0746070699951815e-11
           ],
           "baseWrenchKN_KNmm": [
-            -1.6291828996983782e-13,
-            2.483291350330319e-13,
-            57.662583673293604,
-            7049.0942545932785,
-            -27.408981570506526,
-            -1.6208101527581675e-10
+            1.0955125695488732e-13,
+            1.6282808434908702e-13,
+            57.665208430545725,
+            7049.4845639891755,
+            -27.462858168492808,
+            1.0746070699951815e-11
           ],
-          "compressionKN": 45.0660711732936,
+          "compressionKN": 45.06869593054572,
           "bodyGravityKN": 12.596512500000003,
           "bodyGravityKNPerMm": 0.003948750000000001,
           "transportedBaseWrenchKN_KNmm": [
-            1.6291828996983782e-13,
-            -2.483291350330319e-13,
-            -57.662583673293604,
-            -7049.094254593286,
-            27.40898157050645,
-            1.6208101527581675e-10
+            -1.0955125695488732e-13,
+            -1.6282808434908702e-13,
+            -57.665208430545725,
+            -7049.484563989184,
+            27.462858168492804,
+            -1.0746070699951815e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 94.62043835389508,
+          "fullCompressionRequiredAxialAtHeadKN": 94.62688578529752,
           "headResultantFromAxisMm": [
-            0.6081954973308047,
-            156.4168801732912
+            0.6093555094463932,
+            156.41643092698962
           ],
-          "headGrossFullCompressionRatio": 2.099593683018183,
+          "headGrossFullCompressionRatio": 2.099614462577855,
           "fullCompressionFirstPossibleDepthMm": null,
           "withinPostHeight": false,
           "status": "loaded-compression",
@@ -193,39 +193,39 @@
         {
           "id": "WET-SUPPORT/post/1",
           "headWrenchKN_KNmm": [
-            -2.2905149998919683e-12,
-            5.828670879282072e-15,
-            -0.24249298880112402,
-            8.223046369732401,
-            20.76168109696826,
-            -1.7145396213891217e-11
+            -4.047318036271008e-13,
+            -3.0253577421035516e-15,
+            -0.24571952852844614,
+            8.3063552361873,
+            21.06731505416971,
+            -1.7124079931818414e-11
           ],
           "baseWrenchKN_KNmm": [
-            2.2905149998919683e-12,
-            -5.828670879282072e-15,
-            12.839005488801124,
-            -8.223046369713131,
-            -20.76168108966138,
-            1.7145396213891217e-11
+            4.047318036271008e-13,
+            3.0253577421035516e-15,
+            12.842232028528446,
+            -8.30635523619651,
+            -21.067315052878627,
+            1.7124079931818414e-11
           ],
-          "compressionKN": 0.24249298880112402,
+          "compressionKN": 0.24571952852844614,
           "bodyGravityKN": 12.5965125,
           "bodyGravityKNPerMm": 0.00394875,
           "transportedBaseWrenchKN_KNmm": [
-            -2.2905149998919683e-12,
-            5.828670879282072e-15,
-            -12.839005488801124,
-            8.223046369713808,
-            20.76168108966152,
-            -1.7145396213891217e-11
+            -4.047318036271008e-13,
+            -3.0253577421035516e-15,
+            -12.842232028528446,
+            8.306355236196952,
+            21.067315052878616,
+            -1.7124079931818414e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 0.5887563358854431,
+          "fullCompressionRequiredAxialAtHeadKN": 0.5969202120915419,
           "headResultantFromAxisMm": [
-            85.61765517268442,
-            -33.91044999027322
+            85.7372435163647,
+            -33.80421281911137
           ],
-          "headGrossFullCompressionRatio": 2.427931375650206,
-          "fullCompressionFirstPossibleDepthMm": 87.68935665202339,
+          "headGrossFullCompressionRatio": 2.4292746110427212,
+          "fullCompressionFirstPossibleDepthMm": 88.93971093694678,
           "withinPostHeight": true,
           "status": "loaded-compression",
           "headDRegionAccepted": false,
@@ -235,45 +235,45 @@
     },
     {
       "nativeCaseId": "wet-shifted-quadrature8",
-      "fullResultSHA256": "198fd101d921c3dfb6a4a627432fbf7ab0833df69a16d34373905a355ed183a2",
-      "assessmentInputSHA256": "ff981756c3b21bff7469c897cdf98ed49ae67dc95d5082556d961bbbb2536932",
+      "fullResultSHA256": "84558410bb4b0044d4f38821e1f64f6a4a58cd798a65672a0dfd4b544d9b03ac",
+      "assessmentInputSHA256": "3912960577e4d03be0c92c49e89b2c858ab87107a7c9c69d80f4c09187e875c3",
       "actualWetConcreteWeightKNPerM3": 25.0,
       "posts": [
         {
           "id": "WET-SUPPORT/post/0",
           "headWrenchKN_KNmm": [
-            -4.912042994575927e-14,
-            -3.3431590829025026e-13,
-            -45.066682037800206,
-            -7049.193763486187,
-            27.40740588795859,
-            -1.0741540990011345e-10
+            2.586889036315654e-13,
+            -1.3904155604649304e-13,
+            -45.06935996498818,
+            -7049.592782792475,
+            27.46118770026662,
+            -4.2175152259460447e-11
           ],
           "baseWrenchKN_KNmm": [
-            4.912042994575927e-14,
-            3.3431590829025026e-13,
-            57.66319453780021,
-            7049.193763485118,
-            -27.407405887801858,
-            1.0741540990011345e-10
+            -2.586889036315654e-13,
+            1.3904155604649304e-13,
+            57.66587246498818,
+            7049.59278279203,
+            -27.461187701091852,
+            4.2175152259460447e-11
           ],
-          "compressionKN": 45.066682037800206,
+          "compressionKN": 45.06935996498818,
           "bodyGravityKN": 12.596512500000003,
           "bodyGravityKNPerMm": 0.003948750000000001,
           "transportedBaseWrenchKN_KNmm": [
-            -4.912042994575927e-14,
-            -3.3431590829025026e-13,
-            -57.66319453780021,
-            -7049.19376348512,
-            27.407405887801897,
-            -1.0741540990011345e-10
+            2.586889036315654e-13,
+            -1.3904155604649304e-13,
+            -57.66587246498818,
+            -7049.592782792031,
+            27.461187701091838,
+            -4.2175152259460447e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 94.62172877723026,
+          "fullCompressionRequiredAxialAtHeadKN": 94.628290153393,
           "headResultantFromAxisMm": [
-            0.608152290088059,
-            156.41696802914387
+            0.6093094670436778,
+            156.4165275093523
           ],
-          "headGrossFullCompressionRatio": 2.099593857339335,
+          "headGrossFullCompressionRatio": 2.099614687825705,
           "fullCompressionFirstPossibleDepthMm": null,
           "withinPostHeight": false,
           "status": "loaded-compression",
@@ -283,39 +283,39 @@
         {
           "id": "WET-SUPPORT/post/1",
           "headWrenchKN_KNmm": [
-            -5.39905620211556e-12,
-            -3.0253577421035516e-15,
-            -0.23580787745096732,
-            7.630816886480261,
-            20.761918074317833,
-            -1.7138290786533616e-11
+            -6.811148867136296e-12,
+            7.382983113757291e-15,
+            -0.23832310325959316,
+            7.707554534757151,
+            21.000950012378695,
+            -1.7124079931818414e-11
           ],
           "baseWrenchKN_KNmm": [
-            5.39905620211556e-12,
-            3.0253577421035516e-15,
-            12.83232037745097,
-            -7.630816886489811,
-            -20.761918057095016,
-            1.7138290786533616e-11
+            6.811148867136296e-12,
+            -7.382983113757291e-15,
+            12.834835603259595,
+            -7.70755453473339,
+            -21.000949990651208,
+            1.7124079931818414e-11
           ],
-          "compressionKN": 0.23580787745096732,
+          "compressionKN": 0.23832310325959316,
           "bodyGravityKN": 12.596512500000003,
           "bodyGravityKNPerMm": 0.003948750000000001,
           "transportedBaseWrenchKN_KNmm": [
-            -5.39905620211556e-12,
-            -3.0253577421035516e-15,
-            -12.83232037745097,
-            7.630816886489912,
-            20.761918057094842,
-            -1.7138290786533616e-11
+            -6.811148867136296e-12,
+            7.382983113757291e-15,
+            -12.834835603259595,
+            7.707554534733599,
+            21.00094999065113,
+            -1.7124079931818414e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 0.5808654114834817,
+          "fullCompressionRequiredAxialAtHeadKN": 0.5874047017747319,
           "headResultantFromAxisMm": [
-            88.04590541567026,
-            -32.360313696759235
+            88.11965657187434,
+            -32.34077783202456
           ],
-          "headGrossFullCompressionRatio": 2.463299435805591,
-          "fullCompressionFirstPossibleDepthMm": 87.38399088866865,
+          "headGrossFullCompressionRatio": 2.464740907367684,
+          "fullCompressionFirstPossibleDepthMm": 88.4030638812877,
           "withinPostHeight": true,
           "status": "loaded-compression",
           "headDRegionAccepted": false,
@@ -325,40 +325,40 @@
     },
     {
       "nativeCaseId": "wet-zeroG-roof-suction",
-      "fullResultSHA256": "c0ff8da2a9685c0c946dbf2fca269297b2e60ed30550ca947ed3ef106675628b",
-      "assessmentInputSHA256": "1446c8f417e62376549a1c4c862b9c6a7adca5b2dce3d599caff99c64e213b5f",
+      "fullResultSHA256": "75f8062043cb5025007c63b2db128df13c50e181f76020088fae854cebdbb8e1",
+      "assessmentInputSHA256": "014724623ce184b29fdeed10a2b2aa78ce6775185f7d892fbe5e8db08b2b6cd2",
       "actualWetConcreteWeightKNPerM3": 25.0,
       "posts": [
         {
           "id": "WET-SUPPORT/post/0",
           "headWrenchKN_KNmm": [
-            -5.551115123125783e-17,
-            -3.969047313034935e-15,
-            2.4868995751603507e-14,
-            -1.6058265828178264e-12,
-            -1.9326762412674725e-12,
-            -3.7121417051366734e-12
+            -6.938893903907228e-17,
+            1.27675647831893e-15,
+            2.4646951146678475e-14,
+            -1.6484591469634324e-12,
+            -1.9042545318370685e-12,
+            -2.3598900611432327e-12
           ],
           "baseWrenchKN_KNmm": [
-            5.551115123125783e-17,
-            3.969047313034935e-15,
-            -2.4868995751603507e-14,
-            -1.0871303857129533e-11,
+            6.938893903907228e-17,
+            -1.27675647831893e-15,
+            -2.4646951146678475e-14,
+            5.7696070143720135e-12,
             2.1316282072803006e-12,
-            3.7121417051366734e-12
+            2.3598900611432327e-12
           ],
-          "compressionKN": -2.4868995751603507e-14,
+          "compressionKN": -2.4646951146678475e-14,
           "bodyGravityKN": 0.0,
           "bodyGravityKNPerMm": 0.0,
           "transportedBaseWrenchKN_KNmm": [
-            -5.551115123125783e-17,
-            -3.969047313034935e-15,
-            2.4868995751603507e-14,
-            1.1055434345763615e-11,
-            -2.109756813695185e-12,
-            -3.7121417051366734e-12
+            -6.938893903907228e-17,
+            1.27675647831893e-15,
+            2.4646951146678475e-14,
+            -5.721312312800819e-12,
+            -2.125605247371709e-12,
+            -2.3598900611432327e-12
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 6.601124205656398e-14,
+          "fullCompressionRequiredAxialAtHeadKN": 6.592379064293196e-14,
           "headResultantFromAxisMm": null,
           "headGrossFullCompressionRatio": null,
           "fullCompressionFirstPossibleDepthMm": 0.0,
@@ -370,33 +370,33 @@
         {
           "id": "WET-SUPPORT/post/1",
           "headWrenchKN_KNmm": [
-            -1.8318679906315083e-15,
-            -1.5557000132560006e-14,
-            1.1901590823981678e-13,
-            -1.3812950783176348e-11,
-            -9.890754881780595e-12,
-            -3.0023983299543033e-11
+            3.164135620181696e-15,
+            -1.5501488981328748e-14,
+            1.163513729807164e-13,
+            -1.503508428868372e-11,
+            -1.000444171950221e-11,
+            -3.0027536013221834e-11
           ],
           "baseWrenchKN_KNmm": [
-            1.8318679906315083e-15,
-            1.5557000132560006e-14,
-            -1.1901590823981678e-13,
-            -3.5413449950283393e-11,
-            1.5575096767861396e-11,
-            3.0023983299543033e-11
+            -3.164135620181696e-15,
+            1.5501488981328748e-14,
+            -1.163513729807164e-13,
+            -3.4077629607054405e-11,
+            -4.547473508864641e-13,
+            3.0027536013221834e-11
           ],
-          "compressionKN": -1.1901590823981678e-13,
+          "compressionKN": -1.163513729807164e-13,
           "bodyGravityKN": 0.0,
           "bodyGravityKNPerMm": 0.0,
           "transportedBaseWrenchKN_KNmm": [
-            -1.8318679906315083e-15,
-            -1.5557000132560006e-14,
-            1.1901590823981678e-13,
-            3.581387963969007e-11,
-            -1.5734413771895106e-11,
-            -3.0023983299543033e-11
+            3.164135620181696e-15,
+            -1.5501488981328748e-14,
+            1.163513729807164e-13,
+            3.441466556175499e-11,
+            8.915090887740007e-14,
+            -3.0027536013221834e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 4.124208666885701e-13,
+          "fullCompressionRequiredAxialAtHeadKN": 4.313395225042955e-13,
           "headResultantFromAxisMm": null,
           "headGrossFullCompressionRatio": null,
           "fullCompressionFirstPossibleDepthMm": 0.0,
@@ -409,45 +409,45 @@
     },
     {
       "nativeCaseId": "wet-heavy-roof3",
-      "fullResultSHA256": "b0f6a62fc059f4bc182ff2fd42d20a71b7c6ee165ac32272a538bec973fb2ca0",
-      "assessmentInputSHA256": "5f0a528dc816546697536b4ab467700bd4b72ebfb4cfe4ba00d9ddfd224c7911",
+      "fullResultSHA256": "2f6d04d344bfd27befef426885db773429127cf3604f8845fbb69170212f124b",
+      "assessmentInputSHA256": "fc9db83e42f928c03a69da60204de2c0492b04bc17a58cb70d29518b836fb4d3",
       "actualWetConcreteWeightKNPerM3": 25.0,
       "posts": [
         {
           "id": "WET-SUPPORT/post/0",
           "headWrenchKN_KNmm": [
-            -3.2959746043559335e-14,
-            6.808720254269929e-13,
-            -44.36393325532555,
-            -6942.602626288325,
-            27.172289518776452,
-            -8.44169179003984e-11
+            -2.7219893006247275e-13,
+            7.926437284311305e-13,
+            -44.36664042237428,
+            -6943.003479177029,
+            27.231172271078016,
+            -4.671818487622659e-13
           ],
           "baseWrenchKN_KNmm": [
-            3.2959746043559335e-14,
-            -6.808720254269929e-13,
-            56.96044575532555,
-            6942.6026262904925,
-            -27.172289518671278,
-            8.44169179003984e-11
+            2.7219893006247275e-13,
+            -7.926437284311305e-13,
+            56.963152922374285,
+            6943.0034791795515,
+            -27.23117227020974,
+            4.671818487622659e-13
           ],
-          "compressionKN": 44.36393325532555,
+          "compressionKN": 44.36664042237428,
           "bodyGravityKN": 12.596512500000003,
           "bodyGravityKNPerMm": 0.003948750000000001,
           "transportedBaseWrenchKN_KNmm": [
-            -3.2959746043559335e-14,
-            6.808720254269929e-13,
-            -56.96044575532555,
-            -6942.602626290497,
-            27.17228951867131,
-            -8.44169179003984e-11
+            -2.7219893006247275e-13,
+            7.926437284311305e-13,
+            -56.963152922374285,
+            -6943.003479179557,
+            27.2311722702097,
+            -4.671818487622659e-13
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 93.19508785222635,
+          "fullCompressionRequiredAxialAtHeadKN": 93.20179139015448,
           "headResultantFromAxisMm": [
-            0.6124860336975335,
-            156.49204470514164
+            0.6137758462627525,
+            156.49153086821607
           ],
-          "headGrossFullCompressionRatio": 2.100694889153883,
+          "headGrossFullCompressionRatio": 2.1007178029002267,
           "fullCompressionFirstPossibleDepthMm": null,
           "withinPostHeight": false,
           "status": "loaded-compression",
@@ -457,39 +457,39 @@
         {
           "id": "WET-SUPPORT/post/1",
           "headWrenchKN_KNmm": [
-            -4.301697886788247e-13,
-            3.164135620181696e-15,
-            -0.5876334178024623,
-            17.451275561074397,
-            52.04691883414989,
-            -1.411137873219559e-11
+            -2.3886170819054087e-12,
+            -9.18709552877317e-15,
+            -0.5917314245386569,
+            17.55880834009656,
+            52.399022574138655,
+            -1.4097167877480388e-11
           ],
           "baseWrenchKN_KNmm": [
-            4.301697886788247e-13,
-            -3.164135620181696e-15,
-            13.184145917802464,
-            -17.45127556106371,
-            -52.04691883277792,
-            1.411137873219559e-11
+            2.3886170819054087e-12,
+            9.18709552877317e-15,
+            13.188243924538657,
+            -17.558808340125438,
+            -52.39902256651882,
+            1.4097167877480388e-11
           ],
-          "compressionKN": 0.5876334178024623,
-          "bodyGravityKN": 12.596512500000003,
-          "bodyGravityKNPerMm": 0.003948750000000001,
+          "compressionKN": 0.5917314245386569,
+          "bodyGravityKN": 12.5965125,
+          "bodyGravityKNPerMm": 0.00394875,
           "transportedBaseWrenchKN_KNmm": [
-            -4.301697886788247e-13,
-            3.164135620181696e-15,
-            -13.184145917802464,
-            17.451275561064303,
-            52.04691883277765,
-            -1.411137873219559e-11
+            -2.3886170819054087e-12,
+            -9.18709552877317e-15,
+            -13.188243924538657,
+            17.558808340125868,
+            52.399022566518966,
+            -1.4097167877480388e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 1.4337664164741946,
+          "fullCompressionRequiredAxialAtHeadKN": 1.4433256577839744,
           "headResultantFromAxisMm": [
-            88.57038632824298,
-            -29.697554686960952
+            88.55203628063445,
+            -29.67361139183419
           ],
-          "headGrossFullCompressionRatio": 2.4398993880163684,
-          "fullCompressionFirstPossibleDepthMm": 214.2786954528891,
+          "headGrossFullCompressionRatio": 2.439156681444225,
+          "fullCompressionFirstPossibleDepthMm": 215.6617241490234,
           "withinPostHeight": true,
           "status": "loaded-compression",
           "headDRegionAccepted": false,
@@ -499,45 +499,45 @@
     },
     {
       "nativeCaseId": "wet-aligned-quadrature8",
-      "fullResultSHA256": "5ec504afd0d2ca3af8f3364bb61ca5207cc00ecb627a677182df9ad30027215d",
-      "assessmentInputSHA256": "ab85c4ef8446d9f81a0b41d73a63adf1cb0c1322b24521c65ce9dc90c70e2cc9",
+      "fullResultSHA256": "6f6f80c77b280d1fba74818602f9bf2f3175c90bcfdabf8123b38069f56b9dda",
+      "assessmentInputSHA256": "57cf97170d3a045251d6f213bdace9dd9df124bddd7ead171137612066168119",
       "actualWetConcreteWeightKNPerM3": 25.0,
       "posts": [
         {
           "id": "WET-SUPPORT/post/0",
           "headWrenchKN_KNmm": [
-            1.0120073182240397e-13,
-            9.12880881998035e-14,
-            -52.702973432656734,
-            -119.54717758760117,
-            53.75008408277922,
-            -2.40485853453265e-10
+            7.43688964577327e-14,
+            2.298161660974074e-14,
+            -52.70735548242395,
+            -119.53373928293652,
+            53.80699049265491,
+            7.418599068387266e-11
           ],
           "baseWrenchKN_KNmm": [
-            -1.0120073182240397e-13,
-            -9.12880881998035e-14,
-            65.29948593265674,
-            119.54717758789275,
-            -53.750084083102045,
-            2.40485853453265e-10
+            -7.43688964577327e-14,
+            -2.298161660974074e-14,
+            65.30386798242395,
+            119.53373928300996,
+            -53.80699049289211,
+            -7.418599068387266e-11
           ],
-          "compressionKN": 52.702973432656734,
+          "compressionKN": 52.70735548242395,
           "bodyGravityKN": 12.596512500000003,
           "bodyGravityKNPerMm": 0.003948750000000001,
           "transportedBaseWrenchKN_KNmm": [
-            1.0120073182240397e-13,
-            9.12880881998035e-14,
-            -65.29948593265674,
-            -119.54717758789238,
-            53.750084083102045,
-            -2.40485853453265e-10
+            7.43688964577327e-14,
+            2.298161660974074e-14,
+            -65.30386798242395,
+            -119.53373928300984,
+            53.80699049289215,
+            7.418599068387266e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 2.8343489235911257,
+          "fullCompressionRequiredAxialAtHeadKN": 2.835482971038882,
           "headResultantFromAxisMm": [
-            1.019868151300049,
-            2.268319409726611
+            1.020863027563537,
+            2.2678758626544417
           ],
-          "headGrossFullCompressionRatio": 0.05377967767250978,
+          "headGrossFullCompressionRatio": 0.0537967223945511,
           "fullCompressionFirstPossibleDepthMm": 0.0,
           "withinPostHeight": true,
           "status": "loaded-compression",
@@ -547,39 +547,39 @@
         {
           "id": "WET-SUPPORT/post/1",
           "headWrenchKN_KNmm": [
-            4.2288395007972213e-13,
-            -8.465450562766819e-15,
-            -0.4466716094633876,
-            13.761985731789935,
-            40.052712385084305,
-            -1.589484099895344e-11
+            8.834183384820449e-13,
+            8.326672684688674e-16,
+            -0.45057395254299504,
+            13.864394493398777,
+            40.38799805141872,
+            -1.588773557159584e-11
           ],
           "baseWrenchKN_KNmm": [
-            -4.2288395007972213e-13,
-            8.465450562766819e-15,
-            13.04318410946339,
-            -13.761985731816651,
-            -40.052712386432916,
-            1.589484099895344e-11
+            -8.834183384820449e-13,
+            -8.326672684688674e-16,
+            13.047086452542995,
+            -13.864394493396162,
+            -40.38799805423719,
+            1.588773557159584e-11
           ],
-          "compressionKN": 0.4466716094633876,
-          "bodyGravityKN": 12.596512500000003,
-          "bodyGravityKNPerMm": 0.003948750000000001,
+          "compressionKN": 0.45057395254299504,
+          "bodyGravityKN": 12.5965125,
+          "bodyGravityKNPerMm": 0.00394875,
           "transportedBaseWrenchKN_KNmm": [
-            4.2288395007972213e-13,
-            -8.465450562766819e-15,
-            -13.04318410946339,
-            13.761985731816939,
-            40.052712386433306,
-            -1.589484099895344e-11
+            8.834183384820449e-13,
+            8.326672684688674e-16,
+            -13.047086452542995,
+            13.864394493396121,
+            40.387998054236824,
+            -1.588773557159584e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 1.1077865058232472,
+          "fullCompressionRequiredAxialAtHeadKN": 1.116889317508826,
           "headResultantFromAxisMm": [
-            89.66925933170891,
-            -30.81007487429748
+            89.63677954189947,
+            -30.770519279131648
           ],
-          "headGrossFullCompressionRatio": 2.4800915982864797,
-          "fullCompressionFirstPossibleDepthMm": 167.4238420668597,
+          "headGrossFullCompressionRatio": 2.478814656739948,
+          "fullCompressionFirstPossibleDepthMm": 168.74083316727297,
           "withinPostHeight": true,
           "status": "loaded-compression",
           "headDRegionAccepted": false,
@@ -589,45 +589,45 @@
     },
     {
       "nativeCaseId": "wet-aligned-concrete27",
-      "fullResultSHA256": "cd3dd3f7cb5750609d2cca419853a347d3508c9ef0d63cc4202d4be1c018419c",
-      "assessmentInputSHA256": "3be2e4cb5a172569766c4f1934e37f140938f78f8d4f09497d699e55bdac25c2",
+      "fullResultSHA256": "22a23f20768217d06c49f8977fd0b92912791c3650c29ad8dcaabe9922276be7",
+      "assessmentInputSHA256": "066b3f4c74a7294c48bd2e5a8d012abeb1f4abfda84c525dff4cbe08399f3dd8",
       "actualWetConcreteWeightKNPerM3": 27.0,
       "posts": [
         {
           "id": "WET-SUPPORT/post/0",
           "headWrenchKN_KNmm": [
-            3.30521200686551e-14,
-            -2.0788926136106056e-14,
-            -52.92059655948859,
-            -120.36795387539414,
-            53.837057457528246,
-            2.0444979043077183e-11
+            1.2151737949217534e-14,
+            4.754530102957233e-14,
+            -52.92497457644515,
+            -120.35452087405983,
+            53.89396718246902,
+            2.2657431486550195e-10
           ],
           "baseWrenchKN_KNmm": [
-            -3.30521200686551e-14,
-            2.0788926136106056e-14,
-            66.52483005948858,
-            120.36795387532814,
-            -53.837057457633684,
-            -2.0444979043077183e-11
+            -1.2151737949217534e-14,
+            -4.754530102957233e-14,
+            66.52920807644514,
+            120.35452087421137,
+            -53.893967182507765,
+            -2.2657431486550195e-10
           ],
-          "compressionKN": 52.92059655948859,
+          "compressionKN": 52.92497457644515,
           "bodyGravityKN": 13.604233499999992,
           "bodyGravityKNPerMm": 0.0042646499999999974,
           "transportedBaseWrenchKN_KNmm": [
-            3.30521200686551e-14,
-            -2.0788926136106056e-14,
-            -66.52483005948858,
-            -120.36795387532781,
-            53.837057457633684,
-            2.0444979043077183e-11
+            1.2151737949217534e-14,
+            4.754530102957233e-14,
+            -66.52920807644514,
+            -120.3545208742115,
+            53.89396718250779,
+            2.2657431486550195e-10
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 2.8472996853071892,
+          "fullCompressionRequiredAxialAtHeadKN": 2.848433879967519,
           "headResultantFromAxisMm": [
-            1.0173176599966982,
-            2.2745010771011867
+            1.0183087968162223,
+            2.274059115516797
           ],
-          "headGrossFullCompressionRatio": 0.05380324241255501,
+          "headGrossFullCompressionRatio": 0.05382022197957268,
           "fullCompressionFirstPossibleDepthMm": 0.0,
           "withinPostHeight": true,
           "status": "loaded-compression",
@@ -637,39 +637,39 @@
         {
           "id": "WET-SUPPORT/post/1",
           "headWrenchKN_KNmm": [
-            5.115213808082331e-12,
-            -8.354428260304303e-15,
-            -0.549406017944257,
-            16.500851710670133,
-            48.88034607437464,
-            -1.5404566511278972e-11
+            1.3076761895547406e-12,
+            -2.9976021664879227e-15,
+            -0.5533082484779808,
+            16.603257455040136,
+            49.21562212991944,
+            -1.539035565656377e-11
           ],
           "baseWrenchKN_KNmm": [
-            -5.115213808082331e-12,
-            8.354428260304303e-15,
-            14.153639517944256,
-            -16.500851710696963,
-            -48.880346090691944,
-            1.5404566511278972e-11
+            -1.3076761895547406e-12,
+            2.9976021664879227e-15,
+            14.15754174847798,
+            -16.603257455048777,
+            -49.215622134090836,
+            1.539035565656377e-11
           ],
-          "compressionKN": 0.549406017944257,
+          "compressionKN": 0.5533082484779808,
           "bodyGravityKN": 13.6042335,
           "bodyGravityKNPerMm": 0.00426465,
           "transportedBaseWrenchKN_KNmm": [
-            5.115213808082331e-12,
-            -8.354428260304303e-15,
-            -14.153639517944256,
-            16.500851710696782,
-            48.88034609069217,
-            -1.5404566511278972e-11
+            1.3076761895547406e-12,
+            -2.9976021664879227e-15,
+            -14.15754174847798,
+            16.6032574550497,
+            49.21562213409093,
+            -1.539035565656377e-11
           ],
-          "fullCompressionRequiredAxialAtHeadKN": 1.3480193424739908,
+          "fullCompressionRequiredAxialAtHeadKN": 1.3571218921422656,
           "headResultantFromAxisMm": [
-            88.96944059199232,
-            -30.033984287999402
+            88.94792778762994,
+            -30.00724731776861
           ],
-          "headGrossFullCompressionRatio": 2.453594060578276,
-          "fullCompressionFirstPossibleDepthMm": 187.26350920986712,
+          "headGrossFullCompressionRatio": 2.452741118310426,
+          "fullCompressionFirstPossibleDepthMm": 188.48291036075187,
           "withinPostHeight": true,
           "status": "loaded-compression",
           "headDRegionAccepted": false,
@@ -13588,6 +13588,6 @@
     "project/str/studies/wet_post_head_duties.py": "cc46128890cf6c970c274fcdfda69341cf9cc23f7e8bf0d26d2ab168f539b10a",
     "project/str/studies/wet_support_cage_comparison.py": "6638d031196a7b329b8d543969d964929e660553a13e102b8631ff8cd0a307a1",
     "project/str/studies/wet-support-cage-comparison-settings.json": "d5c5ca39227e4219032b51954e8ca974251fb6e5754afd0101c0b67440bc7d84",
-    "project/str/studies/wet-support-cage-comparison-proof.json": "4ce93cee1ec650c2ee4fd971e67312ea0af8e7d00cce9fdd137dbca96dcde92a"
+    "project/str/studies/wet-support-cage-comparison-proof.json": "0f0ab5c7b8f78fc3a8d58c6865b8de51a2281932f49247570640310f83a5eb5c"
   }
 }

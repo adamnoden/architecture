@@ -14,7 +14,8 @@ from wet_beam_end_views import drawing
 ROOT=Path(__file__).resolve().parents[3]
 D=Path(__file__).resolve().parent
 INPUT=D/'wet-beam-rectangular-return-inputs.json'
-ARCHIVE=D/'wet-beam-end-native-captures.tar.xz'
+# Original archive remains untouched; current evidence was independently rerun on the new source.
+ARCHIVE=D/'wet-beam-end-native-captures-20261129.tar.xz'
 PROOF=D/'wet-beam-end-development-proof.json'
 DRAWING=D/'wet-beam-rectangular-return.svg'
 METHODS=['project/str/studies/wet_beam_end_development_proof.py',
@@ -71,7 +72,8 @@ def load_captures(source,controls):
             native=json.loads(full);receipt=json.loads(capture);case=expected_case(source,controls,order)
             name='WET120-SOUTH40-q'+str(order)
             summary=validate_full(native,case,source,name)
-            if (receipt['fullResultSHA256']!=sha(full) or receipt['nativeCaseId']!=name
+            if (receipt.get('schema')!='str-full-native-control-capture/1' or receipt.get('drawings')!=native['drawings']
+                or receipt['fullResultSHA256']!=sha(full) or receipt['nativeCaseId']!=name
                 or receipt['sourceSHA256']!=source['identities'] or receipt['request']!=case or receipt['summary']!=summary):
                 raise ValueError('actual current native/capture join failed')
             natives[order]=native

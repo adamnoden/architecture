@@ -2,11 +2,11 @@
   "disposition": "Reject the straight tall stack. Retain the rear floor port in source pending coordinated redesign.",
   "sourceSHA256": {
     "project/mat/studies/rear-wc-west-gravity.json": "ae8ac6c5983636b3aad27df4718ecaeedb9d797318d7017149d5dfc66c663ebd",
-    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/rof/studies/outer_66_checkpoint/outer-66-pieces.json": "db90a5429c27a3244e617b444a09972d5aa7fb2b1151d601562c007d9efca8d8",
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-    "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
-    "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+    "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
+    "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5"
   },
   "existingStackXYmm": [
@@ -125,16 +125,16 @@
       "installedAcceptance": false,
       "sourceSHA256": {
         "project/mat/studies/rear-wc-west-gravity.json": "ae8ac6c5983636b3aad27df4718ecaeedb9d797318d7017149d5dfc66c663ebd",
-        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
         "project/rof/studies/outer_66_checkpoint/outer-66-pieces.json": "db90a5429c27a3244e617b444a09972d5aa7fb2b1151d601562c007d9efca8d8",
-        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-        "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
-        "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+        "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
+        "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
         "project/str/studies/court_tie_starter_paths.py": "5b570b78dc7f5ec495eabfd4dd2bfaa8c96dc36c83088a655f5076a4bf46d535",
         "project/rof/studies/outer_physical_checkpoint/outer-renewal-path-checks.json": "f1672d280a2a7e0a2cc2e10cadc937333b4dbdd4622b95888a455e1de6ead1a2",
-        "project/had/studies/current-house-services.json": "85042874ecad912f0d8f98b74e95c6bfe0b7165489ec41151f1bd65a11be4b8f",
+        "project/had/studies/current-house-services.json": "ac13b243759f7b2b570c04f0cadacfd36697cd6b78ed57d41d7f3eb5394c77f5",
         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c"
       },

@@ -8,6 +8,9 @@ from skfem import LinearForm, asm
 from finite_floor_contour import solid_boxes, contour_ports, condense, rigid_port_modes, memory_phase
 
 
+# The original archive remains unchanged historical evidence.
+FIXED_NORMAL_CAPTURE_ARCHIVE='project/str/studies/fixed-normal-experiment-captures-20261129.tar.xz'
+
 def sha(value):return hashlib.sha256(value).hexdigest()
 def source_input(root, capture_archive=None):
     root=Path(root);authored_path=root/'project/str/studies/finite-floor-contour-inputs.json'
@@ -35,7 +38,7 @@ def source_input(root, capture_archive=None):
     audit=json.loads(audit_path.read_bytes())
     for p,expected in audit['sourceSHA256'].items():
         if sha((root/p).read_bytes()) != expected:raise ValueError('stale native source: '+p)
-    archive=Path(capture_archive or root/'project/str/studies/fixed-normal-experiment-captures.tar.xz')
+    archive=Path(capture_archive or root/FIXED_NORMAL_CAPTURE_ARCHIVE)
     raw=archive.read_bytes();sources={};capture_ids={}
     with tarfile.open(fileobj=io.BytesIO(raw),mode='r:xz') as tar:
         for pitch in [500,250]:
@@ -85,7 +88,7 @@ def source_input(root, capture_archive=None):
 
 
 def reference_case(root):
-    archive=Path(root)/'project/str/studies/fixed-normal-experiment-captures.tar.xz'
+    archive=Path(root)/FIXED_NORMAL_CAPTURE_ARCHIVE
     with tarfile.open(archive,mode='r:xz') as tar:
         return json.load(tar.extractfile('v500.input.json'))['nativeRequest']
 

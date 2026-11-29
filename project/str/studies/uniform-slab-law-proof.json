@@ -1,21 +1,21 @@
 {
   "schema": "str-isolated-uniform200-native-comparison/1",
   "sourceSHA256": {
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+    "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
     "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+    "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
     "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
     "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
     "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
     "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
     "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
     "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
     "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
     "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -37,8 +37,8 @@
     "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
     "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
     "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-    "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-    "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+    "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+    "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
     "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
     "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
     "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -61,29 +61,23 @@
     "project/str/studies/grid_origin_recovery.py": "c75b239227dcc0be248f54015330e90bc8b193e4de31393652e355c06d95a5bc"
   },
   "provenance": {
-    "archiveSHA256": "2ee5871922bb0474436a7c55fcdc7731a81d8494586479c108d368b42e95998e",
+    "archiveSHA256": "673eebd50d7f6de2632ac7fdc8e285007b96a643a8de6c8c95db8790faeb8f5b",
     "actualNativeCaptures": {
       "control": {
         "nativeCaseId": "WET120-SOUTH40-q32",
-        "fullSHA256": "ed5439632702f32a3b96edaa5c0b097c3affde49ebe7dac149b785b4912de097",
-        "captureSHA256": "36b3ec0aa9f1778d4525d5480345b02d52e9996e182ad3c2c625da02c5addf9e"
+        "fullSHA256": "ae555603d5aac60669f7de5262169c3c13f7ec9e931ddde6483f360b4c57f23c",
+        "captureSHA256": "e8c44470c6bacb9bc9065e000c1e24f3cd7949396f2fd879af8e6fc39e6940b7"
       },
       "uniform200": {
         "nativeCaseId": "UNIFORM8250-RC200-WET120-SOUTH40-q32",
-        "fullSHA256": "53cec76f8c001c66776b38423e99dccb190b27a25622cacf912539e2bc37afad",
-        "captureSHA256": "14483256f562860dad133424396f49a9b620981c5c68b442d52d2da81286cf26"
+        "fullSHA256": "dfc0df40486d8d7d4454754ee2c8a9e0a210432ea3364b5ac649d4af3fea1e43",
+        "captureSHA256": "e97abb588b455aa85bc9558438f648d61d7e603edb9856a6e9ad8c2f1aad3f20"
       }
     },
     "originalNativeControlProvenance": {
-      "repository": "adamnoden/architecture",
-      "immutableRef": "026b677544246c0c6669f23fad33c3b3b73ada95",
-      "actualCaptureSourceCommit": "8c1607f3f108fc8da90e7f8a74b0ed87d930006e",
-      "actualCaptureRun": 45843306053,
-      "sourceArchive": "project/str/studies/wet-beam-end-native-captures.tar.xz",
-      "sourceArchiveSHA256": "8523c4b3ee0e279d93a3bf9bfc2bc3eec98566bbf623fcc32540bb3882e0008b",
-      "nativeCaseId": "WET120-SOUTH40-q32",
-      "fullNativeSHA256": "ed5439632702f32a3b96edaa5c0b097c3affde49ebe7dac149b785b4912de097",
-      "fullBytesReusedUnchanged": true
+      "origin": "Fresh current-source independently executed south40/quadrature32 control; earlier archive retained unchanged",
+      "fullNativeSHA256": "ae555603d5aac60669f7de5262169c3c13f7ec9e931ddde6483f360b4c57f23c",
+      "nativeSourceIdentitySHA256": "2fa069e48c69aecfffcbb2b3d34e3454a5aa80c2edeec280eee4004526c51b81"
     }
   },
   "exactAuthoredChanges": [
@@ -191,7 +185,7 @@
     "mass": {
       "sourceRCAndInfillBeforeSlabKN": 101.6809482729886,
       "newPlatePhysicalSelfGKN": 526.84374375,
-      "joinedPhysicalGKN": 2971.8802633494515,
+      "joinedPhysicalGKN": 2984.8447633494507,
       "newPlateAreaM2": 97.56365625,
       "newPlateCentroidXYMm": [
         6332.533610828443,
@@ -203,33 +197,33 @@
       "sourceSelfGCondensationResidualKN_KNm": [
         0.0,
         0.0,
-        2.2737367544323206e-12,
-        -5.002220859751105e-12,
-        -9.549694368615746e-12,
+        1.8189894035458565e-12,
+        6.821210263296962e-12,
+        -7.73070496506989e-12,
         0.0
       ],
-      "appliedPhysicalGKN": 4012.03835552176,
+      "appliedPhysicalGKN": 4029.5404305217585,
       "upperClearMasonryPhysicalGKN": 438.47708500000005,
       "upperBearingPadsPhysicalGKN": 0.1413
     },
-    "frameStrainEnergyKNmm": 2893.1636412744424,
-    "frameRecoveredInternalStrainEnergyKNmm": 2893.1636412626895,
-    "frameEnergyRelativeResidual": 4.062316115131143e-12,
-    "nativeMaximumFreeResidualKNOrKNmm": 4.637986421585083e-07,
+    "frameStrainEnergyKNmm": 2887.20462710565,
+    "frameRecoveredInternalStrainEnergyKNmm": 2887.2046270932315,
+    "frameEnergyRelativeResidual": 4.301286887936266e-12,
+    "nativeMaximumFreeResidualKNOrKNmm": 5.029141902923584e-07,
     "nativeWrenchResidualKN_KNm": [
-      -6.769084848201601e-09,
-      -6.488676262961235e-10,
-      -1.3906173990108073e-09,
-      -1.0516494512557983e-08,
-      -8.221715688705444e-09,
-      6.472502718679607e-08
+      -7.142347158151097e-09,
+      -7.055689366097795e-10,
+      -1.861735654529184e-09,
+      -1.1391937732696533e-08,
+      -3.5576522350311278e-09,
+      6.864991155453027e-08
     ],
-    "plateStrainEnergyKNmm": 548.9812679339226,
-    "plateExternalLoadWorkKNmm": 1204.146218514186,
-    "plateWorkRelativeResidual": 4.564195628774831e-13,
-    "maximumPlateDeflectionMm": 2.908641709260954,
-    "maximumFrameTranslationMm": 15.719173431721163,
-    "rawPointMomentInspectionKNmPerM": 84.43141315033398,
+    "plateStrainEnergyKNmm": 549.9388282115382,
+    "plateExternalLoadWorkKNmm": 1189.712580186152,
+    "plateWorkRelativeResidual": 1.6517434063523792e-13,
+    "maximumPlateDeflectionMm": 2.8660080519787585,
+    "maximumFrameTranslationMm": 15.70622443747636,
+    "rawPointMomentInspectionKNmPerM": 84.39564820382785,
     "necessaryZeroAxialStrip": {
       "schema": "str-necessary-zero-axial-strip-section/1",
       "breadthMm": 1000.0,
@@ -243,9 +237,9 @@
       "steelYields": false,
       "forceResidualN": 6.984919309616089e-10,
       "strainCompatibleCapacityKNmPerM": 86.83330174800258,
-      "rawPointBendingPlusTwistingDemandKNmPerM": 84.43141315033398,
+      "rawPointBendingPlusTwistingDemandKNmPerM": 84.39564820382785,
       "necessaryCapacityComparatorPasses": true,
-      "reserveRatio": 0.02844780761150978,
+      "reserveRatio": 0.028883640283056344,
       "localStressConvergenceProven": false,
       "reinforcementAccepted": false,
       "scope": "Single tension direction, no compression-mat/axial benefit, same source rectangular material law. Raw local point demand is not a converged design strip. No adopted ductility, shear, punching, crack, deflection, development or joint acceptance."
@@ -270,28 +264,28 @@
       "sourceUpperMaterialResidualKN_KNm": [
         4.773959005888173e-15,
         -7.88865500700453e-16,
-        4.524736141320318e-11,
-        1.1095835361629725e-10,
-        1.3005774235352874e-10,
+        4.433786671143025e-11,
+        1.1823431123048067e-10,
+        1.2641976354643703e-10,
         0.0
       ]
     },
     "externalWrenchKN_KNm": [
       -186.74654243403356,
       -186.10987344258362,
-      -4306.945574271728,
-      -25360.675275004607,
-      26120.30979920464,
+      -4324.447649271739,
+      -25505.767476754587,
+      26311.082416704598,
       3.820013948606473
     ],
-    "contactNormalCompressionKN": 44.13166212283045,
-    "activeContactFibreCount": 1137
+    "contactNormalCompressionKN": 44.136507553471944,
+    "activeContactFibreCount": 1138
   },
   "uniform8250": {
     "mass": {
       "sourceRCAndInfillBeforeSlabKN": 101.6809482729886,
       "newPlatePhysicalSelfGKN": 526.84374375,
-      "joinedPhysicalGKN": 2971.88026334945,
+      "joinedPhysicalGKN": 2984.84476334945,
       "newPlateAreaM2": 97.56365625,
       "newPlateCentroidXYMm": [
         6332.533610828443,
@@ -303,33 +297,33 @@
       "sourceSelfGCondensationResidualKN_KNm": [
         0.0,
         0.0,
-        3.296918293926865e-12,
-        2.319211489520967e-11,
-        -2.2737367544323206e-11,
+        3.751665644813329e-12,
+        2.955857780762017e-11,
+        -1.9099388737231493e-11,
         0.0
       ],
-      "appliedPhysicalGKN": 4012.038355521758,
+      "appliedPhysicalGKN": 4029.540430521758,
       "upperClearMasonryPhysicalGKN": 438.47708500000005,
       "upperBearingPadsPhysicalGKN": 0.1413
     },
-    "frameStrainEnergyKNmm": 2906.380716469348,
-    "frameRecoveredInternalStrainEnergyKNmm": 2906.3807164645264,
-    "frameEnergyRelativeResidual": 1.6590001902113262e-12,
-    "nativeMaximumFreeResidualKNOrKNmm": 6.593763828277588e-07,
+    "frameStrainEnergyKNmm": 2900.495151218273,
+    "frameRecoveredInternalStrainEnergyKNmm": 2900.4951512097978,
+    "frameEnergyRelativeResidual": 2.921958471439364e-12,
+    "nativeMaximumFreeResidualKNOrKNmm": 1.0300427675247192e-06,
     "nativeWrenchResidualKN_KNm": [
-      -7.365969167949515e-09,
-      1.1594067927944707e-09,
-      -2.02817318495363e-10,
-      -1.2684613466262817e-08,
-      -1.7046928405761717e-08,
-      7.679392001591623e-08
+      -7.033264637357206e-09,
+      -3.943512183468556e-10,
+      -2.1373125491663814e-10,
+      -7.174909114837646e-09,
+      -1.5392899513244628e-08,
+      6.894741090945899e-08
     ],
-    "plateStrainEnergyKNmm": 547.5757412353039,
-    "plateExternalLoadWorkKNmm": 1210.8754062819426,
-    "plateWorkRelativeResidual": 5.813317165994273e-15,
-    "maximumPlateDeflectionMm": 2.9245080547544524,
-    "maximumFrameTranslationMm": 15.893407786545566,
-    "rawPointMomentInspectionKNmPerM": 81.67604662348253,
+    "plateStrainEnergyKNmm": 548.4842703965173,
+    "plateExternalLoadWorkKNmm": 1196.4228092707128,
+    "plateWorkRelativeResidual": 1.8592528344075943e-13,
+    "maximumPlateDeflectionMm": 2.881890119294305,
+    "maximumFrameTranslationMm": 15.880878885821915,
+    "rawPointMomentInspectionKNmPerM": 81.64334964547268,
     "necessaryZeroAxialStrip": {
       "schema": "str-necessary-zero-axial-strip-section/1",
       "breadthMm": 1000.0,
@@ -343,9 +337,9 @@
       "steelYields": false,
       "forceResidualN": 6.984919309616089e-10,
       "strainCompatibleCapacityKNmPerM": 86.83330174800258,
-      "rawPointBendingPlusTwistingDemandKNmPerM": 81.67604662348253,
+      "rawPointBendingPlusTwistingDemandKNmPerM": 81.64334964547268,
       "necessaryCapacityComparatorPasses": true,
-      "reserveRatio": 0.06314281037982195,
+      "reserveRatio": 0.06356858366378515,
       "localStressConvergenceProven": false,
       "reinforcementAccepted": false,
       "scope": "Single tension direction, no compression-mat/axial benefit, same source rectangular material law. Raw local point demand is not a converged design strip. No adopted ductility, shear, punching, crack, deflection, development or joint acceptance."
@@ -371,28 +365,28 @@
         4.773959005888173e-15,
         -7.88865500700453e-16,
         4.388311936054379e-11,
-        9.822542779147625e-11,
-        1.3005774235352874e-10,
+        1.255102688446641e-10,
+        1.2641976354643703e-10,
         0.0
       ]
     },
     "externalWrenchKN_KNm": [
       -186.7465424339941,
       -186.1098734425793,
-      -4306.945574271726,
-      -25360.675275004563,
-      26120.309799204755,
+      -4324.447649271738,
+      -25505.767476754565,
+      26311.08241670469,
       3.8200139485172984
     ],
-    "contactNormalCompressionKN": 45.49029175494816,
-    "activeContactFibreCount": 1461
+    "contactNormalCompressionKN": 45.49385470554209,
+    "activeContactFibreCount": 1462
   },
   "actualNativeResponseDifferences": {
     "heads": {
       "reactionKN_KNm": {
-        "absoluteDifference": 7.449746424493583,
-        "control": -302.53929215913047,
-        "changed": -309.98903858362405,
+        "absoluteDifference": 7.45782586268291,
+        "control": -302.8488016462933,
+        "changed": -310.3066275089762,
         "component": 1,
         "identity": {
           "id": "P04"
@@ -401,18 +395,18 @@
     },
     "ports": {
       "displacementMmMrad": {
-        "absoluteDifference": 0.18798531801674567,
-        "control": -6.551312535548685,
-        "changed": -6.73929785356543,
+        "absoluteDifference": 0.18841663409593146,
+        "control": -6.542059361262151,
+        "changed": -6.730475995358082,
         "component": 1,
         "identity": {
           "id": "SE"
         }
       },
       "forceOnFloorKN_KNm": {
-        "absoluteDifference": 20.091578276624098,
-        "control": 6.353729898130261,
-        "changed": 26.44530817475436,
+        "absoluteDifference": 20.090334183416033,
+        "control": 6.354649698472847,
+        "changed": 26.44498388188888,
         "component": 1,
         "identity": {
           "id": "RC-FLOOR/WET-SUPPORT/beam/9252.5"
@@ -421,9 +415,9 @@
     },
     "memberCuts": {
       "axialCompressionKN": {
-        "absoluteDifference": 54.46845187278814,
-        "control": -9.682997342126328,
-        "changed": -64.15144921491446,
+        "absoluteDifference": 54.46236862600199,
+        "control": -9.679229577930528,
+        "changed": -64.14159820393252,
         "component": 0,
         "identity": {
           "memberId": "WET-SUPPORT/beam/7",
@@ -438,9 +432,9 @@
         }
       },
       "shearYKN": {
-        "absoluteDifference": 12.266335995067493,
-        "control": 2.3463865811063442,
-        "changed": -9.919949413961149,
+        "absoluteDifference": 12.264395229169168,
+        "control": 2.340790145593928,
+        "changed": -9.92360508357524,
         "component": 0,
         "identity": {
           "memberId": "court-north/upstand/0",
@@ -455,9 +449,9 @@
         }
       },
       "shearZKN": {
-        "absoluteDifference": 5.9341953684429445,
-        "control": -13.430939867065893,
-        "changed": -19.365135235508838,
+        "absoluteDifference": 5.933110443301048,
+        "control": -13.430853113558078,
+        "changed": -19.363963556859126,
         "component": 0,
         "identity": {
           "memberId": "WET-SUPPORT/beam/2",
@@ -472,9 +466,9 @@
         }
       },
       "torsionKNm": {
-        "absoluteDifference": 0.7160989598998277,
-        "control": -9.776475845129417,
-        "changed": -9.060376885229589,
+        "absoluteDifference": 0.7136840656972776,
+        "control": -9.75919369204885,
+        "changed": -9.045509626351572,
         "component": 0,
         "identity": {
           "memberId": "outer-north/upstand/9",
@@ -489,9 +483,9 @@
         }
       },
       "bendingYKNm": {
-        "absoluteDifference": 4.93486810300784,
-        "control": 20.32932631484929,
-        "changed": 15.39445821184145,
+        "absoluteDifference": 4.931568642110706,
+        "control": 20.327861251192697,
+        "changed": 15.396292609081991,
         "component": 0,
         "identity": {
           "memberId": "outer-north/upstand/5",
@@ -506,9 +500,9 @@
         }
       },
       "bendingZKNm": {
-        "absoluteDifference": 2.3733131279363295,
-        "control": 0.44729431679612025,
-        "changed": -1.9260188111402095,
+        "absoluteDifference": 2.3723955751783214,
+        "control": 0.44418151264311745,
+        "changed": -1.928214062535204,
         "component": 0,
         "identity": {
           "memberId": "court-north/upstand/0",
@@ -525,9 +519,9 @@
     },
     "capCuts": {
       "axialCompressionKN": {
-        "absoluteDifference": 2.2189774860067075,
-        "control": 144.5497626032809,
-        "changed": 142.3307851172742,
+        "absoluteDifference": 2.272633895250607,
+        "control": 145.2296697157059,
+        "changed": 142.9570358204553,
         "component": 0,
         "identity": {
           "memberId": "court-north/east/finite-cap",
@@ -542,9 +536,9 @@
         }
       },
       "shearYKN": {
-        "absoluteDifference": 0.06663658780712467,
-        "control": 8.35090907466909,
-        "changed": 8.284272486861965,
+        "absoluteDifference": 0.06658051287394073,
+        "control": 8.339407219265354,
+        "changed": 8.272826706391413,
         "component": 0,
         "identity": {
           "memberId": "outer-north/east/finite-cap",
@@ -559,9 +553,9 @@
         }
       },
       "shearZKN": {
-        "absoluteDifference": 0.22255404959150837,
-        "control": -11.283533693952222,
-        "changed": -11.50608774354373,
+        "absoluteDifference": 0.22330457295652195,
+        "control": -11.285099383711895,
+        "changed": -11.508403956668417,
         "component": 0,
         "identity": {
           "memberId": "outer-north/east/finite-cap",
@@ -576,9 +570,9 @@
         }
       },
       "torsionKNm": {
-        "absoluteDifference": 0.017308818900583,
-        "control": 0.29948344578759406,
-        "changed": 0.28217462688701106,
+        "absoluteDifference": 0.017271983785740297,
+        "control": 0.29848656632909476,
+        "changed": 0.28121458254335446,
         "component": 0,
         "identity": {
           "memberId": "outer-north/east/finite-cap",
@@ -593,9 +587,9 @@
         }
       },
       "bendingYKNm": {
-        "absoluteDifference": 0.5198007165317939,
-        "control": 26.64135396651687,
-        "changed": 27.161154683048665,
+        "absoluteDifference": 0.5219355386996334,
+        "control": 26.638894775236302,
+        "changed": 27.160830313935936,
         "component": 0,
         "identity": {
           "memberId": "outer-north/east/finite-cap",
@@ -610,9 +604,9 @@
         }
       },
       "bendingZKNm": {
-        "absoluteDifference": 0.14038254043889253,
-        "control": 17.369272944229394,
-        "changed": 17.2288904037905,
+        "absoluteDifference": 0.14010857702078994,
+        "control": 17.344088593830538,
+        "changed": 17.203980016809748,
         "component": 0,
         "identity": {
           "memberId": "outer-north/east/finite-cap",
@@ -629,9 +623,9 @@
     },
     "adjacentGridMemberCuts": {
       "axialCompressionKN": {
-        "absoluteDifference": 1.3651413963777657,
-        "control": -42.45061327743667,
-        "changed": -43.81575467381444,
+        "absoluteDifference": 1.3700780291200374,
+        "control": -42.32164713212126,
+        "changed": -43.691725161241294,
         "component": 0,
         "identity": {
           "memberId": "GRID/outer-NE/0",
@@ -646,9 +640,9 @@
         }
       },
       "shearYKN": {
-        "absoluteDifference": 0.5358818666505769,
-        "control": 46.09615476611127,
-        "changed": 46.632036632761846,
+        "absoluteDifference": 0.554241630843272,
+        "control": 45.71509135267839,
+        "changed": 46.269332983521664,
         "component": 0,
         "identity": {
           "memberId": "GRID/loggia-E/0",
@@ -663,9 +657,9 @@
         }
       },
       "shearZKN": {
-        "absoluteDifference": 0.18958688771989074,
-        "control": -39.936025051063304,
-        "changed": -39.74643816334341,
+        "absoluteDifference": 0.17616428327361433,
+        "control": -37.22487573691985,
+        "changed": -37.048711453646234,
         "component": 0,
         "identity": {
           "memberId": "GRID/loggia-E/0",
@@ -680,9 +674,9 @@
         }
       },
       "torsionKNm": {
-        "absoluteDifference": 0.11332704324495424,
-        "control": 15.185380502388956,
-        "changed": 15.29870754563391,
+        "absoluteDifference": 0.11499827637633153,
+        "control": 15.249612843758388,
+        "changed": 15.36461112013472,
         "component": 0,
         "identity": {
           "memberId": "GRID/loggia-E/0",
@@ -697,9 +691,9 @@
         }
       },
       "bendingYKNm": {
-        "absoluteDifference": 0.10006560147639698,
-        "control": 3.1377604205003844,
-        "changed": 3.0376948190239874,
+        "absoluteDifference": 0.10002488313140079,
+        "control": 3.1381311968623478,
+        "changed": 3.038106313730947,
         "component": 0,
         "identity": {
           "memberId": "GRID/loggia-W/2",
@@ -714,9 +708,9 @@
         }
       },
       "bendingZKNm": {
-        "absoluteDifference": 0.16082623478138558,
-        "control": 17.150938726656015,
-        "changed": 17.3117649614374,
+        "absoluteDifference": 0.16303718407504064,
+        "control": 17.150892664875094,
+        "changed": 17.313929848950135,
         "component": 0,
         "identity": {
           "memberId": "GRID/outer-NW/2",
@@ -737,9 +731,9 @@
       "changedCutCount": 140,
       "commonPhysicalCuts": {
         "axialCompressionKN": {
-          "absoluteDifference": 50.78382873041846,
-          "control": -8.377954946598038,
-          "changed": -59.1617836770165,
+          "absoluteDifference": 50.77695277277962,
+          "control": -8.37399808052578,
+          "changed": -59.1509508533054,
           "component": 0,
           "identity": {
             "memberId": "WET-SUPPORT/beam/8",
@@ -754,9 +748,9 @@
           }
         },
         "shearYKN": {
-          "absoluteDifference": 12.266335995067493,
-          "control": 2.3463865811063442,
-          "changed": -9.919949413961149,
+          "absoluteDifference": 12.264395229169168,
+          "control": 2.340790145593928,
+          "changed": -9.92360508357524,
           "component": 0,
           "identity": {
             "memberId": "court-north/upstand/0",
@@ -771,9 +765,9 @@
           }
         },
         "shearZKN": {
-          "absoluteDifference": 5.934195368442946,
-          "control": -12.670833617065892,
-          "changed": -18.605028985508838,
+          "absoluteDifference": 5.93311044330105,
+          "control": -12.670746863558076,
+          "changed": -18.603857306859126,
           "component": 0,
           "identity": {
             "memberId": "WET-SUPPORT/beam/2",
@@ -788,9 +782,9 @@
           }
         },
         "torsionKNm": {
-          "absoluteDifference": 0.7160989598998277,
-          "control": -9.795783774816917,
-          "changed": -9.079684814917089,
+          "absoluteDifference": 0.7136840656972776,
+          "control": -9.77850162173635,
+          "changed": -9.064817556039072,
           "component": 0,
           "identity": {
             "memberId": "outer-north/upstand/9",
@@ -805,9 +799,9 @@
           }
         },
         "bendingYKNm": {
-          "absoluteDifference": 4.8536232658636305,
-          "control": 20.24135005918389,
-          "changed": 15.38772679332026,
+          "absoluteDifference": 4.850302334517561,
+          "control": 20.2398623974965,
+          "changed": 15.389560062978937,
           "component": 0,
           "identity": {
             "memberId": "outer-north/upstand/5",
@@ -822,9 +816,9 @@
           }
         },
         "bendingZKNm": {
-          "absoluteDifference": 2.1126534880411456,
-          "control": 0.39743360194761046,
-          "changed": -1.715219886093535,
+          "absoluteDifference": 2.1117771765584767,
+          "control": 0.3944397220492465,
+          "changed": -1.7173374545092301,
           "component": 0,
           "identity": {
             "memberId": "court-north/upstand/0",
@@ -854,12 +848,12 @@
             ],
             "breadthMm": 290.0,
             "depthMm": 750,
-            "axialCompressionKN": 13.453109184629284,
-            "shearYKN": 0.3430596819225167,
-            "shearZKN": 8.135522376064266,
-            "torsionKNm": -1.5635551621273451,
-            "bendingYKNm": 17.57943491170036,
-            "bendingZKNm": 0.61000969475327,
+            "axialCompressionKN": 13.476481296514976,
+            "shearYKN": 0.34289748769055506,
+            "shearZKN": 8.135380601938657,
+            "torsionKNm": -1.5661284935879491,
+            "bendingYKNm": 17.576519597830814,
+            "bendingZKNm": 0.6098224242175047,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "shearYKN": {
@@ -875,12 +869,12 @@
             ],
             "breadthMm": 290.0,
             "depthMm": 650,
-            "axialCompressionKN": 0.9542149659828283,
-            "shearYKN": -4.063976497942349,
-            "shearZKN": -25.233306702747498,
-            "torsionKNm": -7.003335200489614,
-            "bendingYKNm": -12.147419744132229,
-            "bendingZKNm": 1.1434565943970119,
+            "axialCompressionKN": 0.8774951357627288,
+            "shearYKN": -4.0600961527525214,
+            "shearZKN": -25.288101471526673,
+            "torsionKNm": -7.008240696454893,
+            "bendingYKNm": -12.299032787855559,
+            "bendingZKNm": 1.1426246768655983,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "shearZKN": {
@@ -896,12 +890,12 @@
             ],
             "breadthMm": 290.0,
             "depthMm": 750,
-            "axialCompressionKN": 2.001506907574367,
-            "shearYKN": -2.044943585125473,
-            "shearZKN": -43.976926024937896,
-            "torsionKNm": -9.831550923254415,
-            "bendingYKNm": -1.4740063515990176,
-            "bendingZKNm": 0.42271348066764614,
+            "axialCompressionKN": 2.0188412865973078,
+            "shearYKN": -2.0442566692139716,
+            "shearZKN": -43.995571545151236,
+            "torsionKNm": -9.814268770173848,
+            "bendingYKNm": -1.492663824317299,
+            "bendingZKNm": 0.4227227767254647,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "torsionKNm": {
@@ -917,33 +911,33 @@
             ],
             "breadthMm": 290.0,
             "depthMm": 750,
-            "axialCompressionKN": 2.001506907574367,
-            "shearYKN": -2.044943585125473,
-            "shearZKN": -43.976926024937896,
-            "torsionKNm": -9.831550923254415,
-            "bendingYKNm": -1.4740063515990176,
-            "bendingZKNm": 0.42271348066764614,
+            "axialCompressionKN": 2.0188412865973078,
+            "shearYKN": -2.0442566692139716,
+            "shearZKN": -43.995571545151236,
+            "torsionKNm": -9.814268770173848,
+            "bendingYKNm": -1.492663824317299,
+            "bendingZKNm": 0.4227227767254647,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "bendingYKNm": {
             "memberId": "outer-north/upstand/5",
             "end": null,
-            "fraction": 0.15303132204339057,
+            "fraction": 0.1529840613168249,
             "cutSide": "right",
             "kind": "upstand",
             "physicalPointMm": [
-              6061.2125288173565,
+              6061.19362452673,
               11667.5,
               3545.0
             ],
             "breadthMm": 290.0,
             "depthMm": 750,
-            "axialCompressionKN": 13.1200391426828,
-            "shearYKN": -4.163336342344337e-17,
-            "shearZKN": -1.9156772404112212,
-            "torsionKNm": -2.17005494587099,
-            "bendingYKNm": 20.244369695205716,
-            "bendingZKNm": 0.647559319609974,
+            "axialCompressionKN": 13.141587563775829,
+            "shearYKN": -2.7755575615628914e-17,
+            "shearZKN": -1.9157112192024068,
+            "torsionKNm": -2.170792689661428,
+            "bendingYKNm": 20.242918815201797,
+            "bendingZKNm": 0.6471632497712477,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "bendingZKNm": {
@@ -959,12 +953,12 @@
             ],
             "breadthMm": 290.0,
             "depthMm": 650,
-            "axialCompressionKN": 0.9542149659828283,
-            "shearYKN": -4.063976497942349,
-            "shearZKN": -26.016936983997493,
-            "torsionKNm": -7.003335200489614,
-            "bendingYKNm": -13.35393589759101,
-            "bendingZKNm": 1.334802154508463,
+            "axialCompressionKN": 0.8774951357627288,
+            "shearYKN": -4.0600961527525214,
+            "shearZKN": -26.071731752776667,
+            "torsionKNm": -7.008240696454893,
+            "bendingYKNm": -13.50812886167769,
+            "bendingZKNm": 1.3337875373910284,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           }
         },
@@ -972,22 +966,22 @@
           "axialCompressionKN": {
             "memberId": "WET-SUPPORT/beam/7",
             "end": null,
-            "fraction": 0.1773860801418114,
+            "fraction": 0.17727728305190366,
             "cutSide": "right",
             "kind": "seated-wet-beam",
             "physicalPointMm": [
               2902.5,
-              9971.865974238466,
+              9971.836463027828,
               3195.0
             ],
             "breadthMm": 250.0,
             "depthMm": 350.0,
-            "axialCompressionKN": -64.15144921491446,
-            "shearYKN": -0.9893868563769702,
-            "shearZKN": 1.3877787807814457e-17,
-            "torsionKNm": -1.157305467143511,
-            "bendingYKNm": -6.06322101035433,
-            "bendingZKNm": 0.013708109435170904,
+            "axialCompressionKN": -64.14159820393252,
+            "shearYKN": -0.9889321015687861,
+            "shearZKN": -1.3877787807814457e-17,
+            "torsionKNm": -1.1570979809530264,
+            "bendingYKNm": -6.062261295263287,
+            "bendingZKNm": 0.01367673843543558,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "shearYKN": {
@@ -1003,54 +997,54 @@
             ],
             "breadthMm": 290.0,
             "depthMm": 650,
-            "axialCompressionKN": -5.4907738713664,
-            "shearYKN": -9.919949413961149,
-            "shearZKN": 39.069968176684384,
-            "torsionKNm": 8.35612957370418,
-            "bendingYKNm": -11.939903333636098,
-            "bendingZKNm": -1.715219886093535,
+            "axialCompressionKN": -5.540995300572831,
+            "shearYKN": -9.92360508357524,
+            "shearZKN": 39.01567974695196,
+            "torsionKNm": 8.355205922630294,
+            "bendingYKNm": -11.927866438645031,
+            "bendingZKNm": -1.7173374545092301,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "shearZKN": {
             "memberId": "outer-north/upstand/9",
             "end": null,
-            "fraction": 0.7165276717986397,
+            "fraction": 0.6930268436936462,
             "cutSide": "right",
             "kind": "upstand",
             "physicalPointMm": [
-              7556.131065128606,
+              7553.63410214245,
               11667.5,
               3545.0
             ],
             "breadthMm": 290.0,
             "depthMm": 750,
-            "axialCompressionKN": 5.06472982786363,
-            "shearYKN": -9.71445146547012e-17,
-            "shearZKN": -41.71816326900192,
-            "torsionKNm": -9.116139378449411,
-            "bendingYKNm": -1.0245168213198963,
-            "bendingZKNm": -0.8713318394378606,
+            "axialCompressionKN": 5.06256828608457,
+            "shearYKN": -1.734723475976807e-16,
+            "shearZKN": -41.69009810050508,
+            "torsionKNm": -9.10079940702367,
+            "bendingYKNm": -0.93318145810359,
+            "bendingZKNm": -0.8696947190665691,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "torsionKNm": {
             "memberId": "outer-north/upstand/9",
             "end": null,
-            "fraction": 0.7165276717986397,
+            "fraction": 0.6930268436936462,
             "cutSide": "right",
             "kind": "upstand",
             "physicalPointMm": [
-              7556.131065128606,
+              7553.63410214245,
               11667.5,
               3545.0
             ],
             "breadthMm": 290.0,
             "depthMm": 750,
-            "axialCompressionKN": 5.06472982786363,
-            "shearYKN": -9.71445146547012e-17,
-            "shearZKN": -41.71816326900192,
-            "torsionKNm": -9.116139378449411,
-            "bendingYKNm": -1.0245168213198963,
-            "bendingZKNm": -0.8713318394378606,
+            "axialCompressionKN": 5.06256828608457,
+            "shearYKN": -1.734723475976807e-16,
+            "shearZKN": -41.69009810050508,
+            "torsionKNm": -9.10079940702367,
+            "bendingYKNm": -0.93318145810359,
+            "bendingZKNm": -0.8696947190665691,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "bendingYKNm": {
@@ -1066,33 +1060,33 @@
             ],
             "breadthMm": 290.0,
             "depthMm": 750,
-            "axialCompressionKN": 30.767638489298406,
-            "shearYKN": -1.3856127930099722,
-            "shearZKN": -10.436681742753429,
-            "torsionKNm": -3.4056751913024947,
-            "bendingYKNm": 15.465738875797193,
-            "bendingZKNm": 0.5516936428602613,
+            "axialCompressionKN": 30.77928884724679,
+            "shearYKN": -1.3863313017133299,
+            "shearZKN": -10.439619905669993,
+            "torsionKNm": -3.403255444924007,
+            "bendingYKNm": 15.468156612311157,
+            "bendingZKNm": 0.5503114762678027,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           },
           "bendingZKNm": {
-            "memberId": "court-north/upstand/2",
+            "memberId": "court-north/upstand/0",
             "end": null,
-            "fraction": 0.9597222222222217,
-            "cutSide": "left",
+            "fraction": 0.2,
+            "cutSide": "right",
             "kind": "upstand",
             "physicalPointMm": [
-              5183.888888888889,
+              4435.0,
               8082.5,
               3495.0
             ],
             "breadthMm": 290.0,
             "depthMm": 650,
-            "axialCompressionKN": 12.701058586215368,
-            "shearYKN": -7.19241594228879,
-            "shearZKN": 21.673865935435487,
-            "torsionKNm": 4.584711652687726,
-            "bendingYKNm": 4.5435280107636045,
-            "bendingZKNm": 1.7173016154797538,
+            "axialCompressionKN": -5.540995300572831,
+            "shearYKN": -9.92360508357524,
+            "shearZKN": 39.01567974695196,
+            "torsionKNm": 8.355205922630294,
+            "bendingYKNm": -11.927866438645031,
+            "bendingZKNm": -1.7173374545092301,
             "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
           }
         }
@@ -1105,37 +1099,37 @@
     "massRoundoffDifferences": [
       {
         "path": "/joinedPhysicalGKN",
-        "control": 2971.8802633494515,
-        "changed": 2971.88026334945
+        "control": 2984.8447633494507,
+        "changed": 2984.84476334945
       },
       {
         "path": "/sourceSelfGCondensationResidualKN_KNm/2",
-        "control": 2.2737367544323206e-12,
-        "changed": 3.296918293926865e-12
+        "control": 1.8189894035458565e-12,
+        "changed": 3.751665644813329e-12
       },
       {
         "path": "/sourceSelfGCondensationResidualKN_KNm/3",
-        "control": -5.002220859751105e-12,
-        "changed": 2.319211489520967e-11
+        "control": 6.821210263296962e-12,
+        "changed": 2.955857780762017e-11
       },
       {
         "path": "/sourceSelfGCondensationResidualKN_KNm/4",
-        "control": -9.549694368615746e-12,
-        "changed": -2.2737367544323206e-11
+        "control": -7.73070496506989e-12,
+        "changed": -1.9099388737231493e-11
       },
       {
         "path": "/appliedPhysicalGKN",
-        "control": 4012.03835552176,
-        "changed": 4012.038355521758
+        "control": 4029.5404305217585,
+        "changed": 4029.540430521758
       }
     ],
     "externalOriginWrenchWithin1eMinus8KN_KNm": true,
     "externalWrenchRoundoffDifferencesKN_KNm": [
       3.944933268940076e-11,
       4.320099833421409e-12,
-      1.8189894035458565e-12,
-      4.3655745685100555e-11,
-      1.1641532182693481e-10,
+      9.094947017729282e-13,
+      2.1827872842550278e-11,
+      9.094947017729282e-11,
       -8.917444560552212e-11
     ],
     "slab200AndDatums": true,
@@ -1158,12 +1152,12 @@
   ],
   "processingMethodSHA256": {
     "project/str/studies/uniform_slab_law.py": "5c9597f0699e0ebaf6d91ef7288702c64c7e6112131b8317617ee63b2de3db2b",
-    "project/str/studies/uniform_slab_law_proof.py": "f4e987da7693182f387d42563316ee4117f90dce98d14f7b216ebc136b699914",
+    "project/str/studies/uniform_slab_law_proof.py": "2aca14c2c19eca424925d5eb86bdba90f123bad53abb1c57b4b04456d3655487",
     "project/str/studies/floor_section_proof.py": "2ad5273957ea953d06d69e3108cffb38f03652cd194d9323121d5383a79cf905",
     "project/str/studies/wet_bearing_refinement_proof.py": "34d667830aa77b218bceca01283674caaf3ada3f3ff64a45dd2fd3e78db0327c",
     "compiler/reference-house/current-design/structural-slab-constitutive.ts": "52897d9d35f4978cc348d6c25e57317194fd98f128590e1a84c2ae133a9ef2a1"
   },
-  "authoredInputSHA256": "0fb0b27d08980f094975b879f38d6aa3110985b2ecd87731ff93ec6b7f9b458d",
+  "authoredInputSHA256": "ed1bf04e15dc185e186b24e7e9986585105af4783738e8ad8cd5af78ad7927a7",
   "authoredControls": {
     "schema": "str-uniform-slab-law-input/1",
     "id": "STR/FLOOR/RC200/uniform8250-constitutive-comparison",
@@ -1178,7 +1172,7 @@
         0
       ],
       "nativeCaseId": "WET120-SOUTH40-q32",
-      "fullNativeSHA256": "ed5439632702f32a3b96edaa5c0b097c3affde49ebe7dac149b785b4912de097"
+      "fullNativeSHA256": "ae555603d5aac60669f7de5262169c3c13f7ec9e931ddde6483f360b4c57f23c"
     },
     "uniformSlabLaw": {
       "elasticModulusMPa": 8250,

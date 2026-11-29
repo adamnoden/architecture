@@ -3,9 +3,9 @@
   "sources": {
     "project/had/studies/service-interface-geometry.mjs": "0d5383132ae49bd1323492ae5eaa7337319c68f2",
     "project/had/studies/incoming-water-geometry.mjs": "ed658b7df0edf5d8e6d1826d32730a14b00199c7",
-    "project/had/studies/south-inlet-under-sill.json": "696fc635b7d5c958d88f7c80d01d1d54ca1c18f4",
+    "project/had/studies/south-inlet-under-sill.json": "7ef7f70ad88256d8ed56062f59df7dfdc7c18269",
     "project/had/studies/south-inlet-relief.json": "ff78020d76582fba7311954f4f7ecfeba5f91f90",
-    "project/had/studies/current-house-services.json": "f14e3ad86cc43e1d163e5fb0484ec69671936934",
+    "project/had/studies/current-house-services.json": "b4628ed67eba8d42ee0d1789e7df0eab61841cb4",
     "project/had/studies/utility-dry-bowl-release.json": "7f1e60c8dbbb93a4a50ed7bb7db13e426ef25603",
     "project/had/studies/utility-wide-capture.json": "999fe25948911c6325590186db1e94f884d44ae2"
   },

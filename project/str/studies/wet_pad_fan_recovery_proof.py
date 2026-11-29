@@ -181,6 +181,12 @@ def current_capture_evidence(records,source):
             if identity!={'bytes':len(data),'sha256':sha(data)}:raise ValueError('Current native archive file identity mismatch')
         for name,record in records.items():
             if manifest['files'][name+'.full.json']['sha256']!=record['fullNativeResponseSHA256'] or manifest['files'][name+'.capture.json']['sha256']!=record['captureManifestSHA256']:raise ValueError('Current proof/capture archive join failed')
+            native=json.load(archive.extractfile(name+'.full.json'))
+            capture=json.load(archive.extractfile(name+'.capture.json'))
+            case=expected(name,source);summary=validate_full(native,case,source,record['nativeCaseId'])
+            if capture.get('schema')!='str-full-native-control-capture/1' or capture.get('sourceSHA256')!=source['identities'] or capture.get('nativeCaseId')!=record['nativeCaseId'] or capture.get('request')!=case or capture.get('fullResultSHA256')!=record['fullNativeResponseSHA256'] or capture.get('summary')!=summary or capture.get('drawings')!=native['drawings']:raise ValueError('Archived actual native/capture request or result join failed')
+            if pack_native(crop(native))!=record['exactLosslessCroppedNative']:raise ValueError('Retained mechanics crop differs from archived actual full response')
+
     return {'schema':'str-current-native-pad-capture-set/1',
         'nativeSourceIdentitySHA256':sha(encoded(source['identities'])),
         'captureArchive':{'repositoryPath':str(CURRENT_CAPTURE_ARCHIVE.relative_to(ROOT)),'sha256':sha(raw),'gitBlob':hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()},

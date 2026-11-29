@@ -1,21 +1,21 @@
 {
   "schema": "str-wet-beam-end-development-proof/1",
   "nativeSourceSHA256": {
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+    "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
     "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+    "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
     "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
     "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
     "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
     "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
     "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
     "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
     "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
     "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -37,8 +37,8 @@
     "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
     "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
     "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-    "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-    "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+    "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+    "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
     "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
     "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
     "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -61,7 +61,7 @@
     "project/str/studies/grid_origin_recovery.py": "c75b239227dcc0be248f54015330e90bc8b193e4de31393652e355c06d95a5bc"
   },
   "processingMethodSHA256": {
-    "project/str/studies/wet_beam_end_development_proof.py": "0a6327be0492a95e82b4c10645fbadcb44d2fbe2a8fcc31d6c21bf5dfdc116fb",
+    "project/str/studies/wet_beam_end_development_proof.py": "1162cce026a0bd4b45f68f19c0996a57719577237c1eecda6625b821fa6928da",
     "project/str/studies/wet_beam_rectangular_return.py": "f3dca0d8d0ac3e255726cfcbd85ecce9e926bf02e36d3d33b85d4e02d589b0e1",
     "project/str/studies/wet_beam_end_views.py": "a13ac05d7d59a9a392b4b8b564d9b5f65822f107bc3f7890e389ddc770165c52",
     "project/str/studies/wet_support_cage_comparison.py": "6638d031196a7b329b8d543969d964929e660553a13e102b8631ff8cd0a307a1",
@@ -105,21 +105,21 @@
     "reviewBoundaryPolicy": "first-actual-cut-at-or-beyond-south-pad-centre-plus-beam-depth"
   },
   "actualNativeProvenance": {
-    "archiveSHA256": "8523c4b3ee0e279d93a3bf9bfc2bc3eec98566bbf623fcc32540bb3882e0008b",
+    "archiveSHA256": "85eb961ce2be4dc45505b5c76dde6600efff2ae6bbaca04eee26864b45e4233f",
     "controls": {
       "32": {
         "caseId": "WET120-SOUTH40-q32",
-        "fullNativeResponseSHA256": "ed5439632702f32a3b96edaa5c0b097c3affde49ebe7dac149b785b4912de097",
-        "captureManifestSHA256": "36b3ec0aa9f1778d4525d5480345b02d52e9996e182ad3c2c625da02c5addf9e"
+        "fullNativeResponseSHA256": "ae555603d5aac60669f7de5262169c3c13f7ec9e931ddde6483f360b4c57f23c",
+        "captureManifestSHA256": "e8c44470c6bacb9bc9065e000c1e24f3cd7949396f2fd879af8e6fc39e6940b7"
       },
       "64": {
         "caseId": "WET120-SOUTH40-q64",
-        "fullNativeResponseSHA256": "c0637a9cece3b7ae68c99971fb0d0bc417a16ecc059e64a8b25193350358cf93",
-        "captureManifestSHA256": "0e32995ab287f8e3609ad4548320982785a221800f2a6f6cd60d38b817317504"
+        "fullNativeResponseSHA256": "7936ac7e3a558d506173b81c71d10c8104a88e44a8e62dddb95f36fc7a389e53",
+        "captureManifestSHA256": "82030a96891f2bc2d77bec77121f398904a26e0c0255217a4bc0d153427c8bf7"
       }
     }
   },
-  "drawingSHA256": "d2e7e1279679eb11809e3c377c19067cb0c846640254e7a0cba0879e35920372",
+  "drawingSHA256": "d371554f797e732c1e3e1bf9cf0e353603e3dfd9b210eb74bac8e969e94e7e5d",
   "current32To64Comparison": {
     "schema": "str-wet-bearing-coupled-refinement/1",
     "coarseOrder": 32,
@@ -136,21 +136,21 @@
         "maximumRawTensileResidualKN": 1e-07
       },
       "sourceSHA256": {
-        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+        "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
         "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+        "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
         "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
         "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
         "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+        "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
         "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
         "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+        "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
         "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
         "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -172,8 +172,8 @@
         "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
         "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
         "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-        "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-        "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+        "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+        "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
         "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
         "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
         "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -198,21 +198,21 @@
       "executedRequest": {
         "schema": "str-coupled-floor-section-case/1",
         "sourceSHA256": {
-          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+          "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
           "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-          "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+          "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
           "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
           "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-          "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+          "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
           "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
           "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
           "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-          "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+          "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
           "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
           "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
           "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-          "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+          "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
           "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
           "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
           "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -234,8 +234,8 @@
           "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
           "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
           "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-          "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-          "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+          "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+          "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
           "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
           "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
           "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -260,21 +260,21 @@
         "bearingCase": {
           "schema": "str-upper-masonry-roof-bearing-case/1",
           "sourceSHA256": {
-            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+            "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
             "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-            "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+            "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
             "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
             "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-            "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+            "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
             "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
             "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
             "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-            "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+            "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
             "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
             "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
             "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-            "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+            "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
             "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
             "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
             "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -296,8 +296,8 @@
             "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
             "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
             "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-            "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-            "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+            "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+            "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
             "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
             "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
             "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -317,21 +317,21 @@
           "masonryCase": {
             "schema": "str-masonry-frame-a-case/1",
             "sourceSHA256": {
-              "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-              "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+              "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+              "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
               "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-              "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+              "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
               "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
               "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-              "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+              "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
               "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
               "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
               "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-              "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+              "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
               "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
               "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
               "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-              "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+              "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
               "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
               "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
               "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -353,8 +353,8 @@
               "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
               "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
               "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-              "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-              "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+              "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+              "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
               "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
               "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
               "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -370,21 +370,21 @@
             "verticalCase": {
               "schema": "str-vertical-rc-floor-case/1",
               "sourceSHA256": {
-                "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                 "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                 "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                 "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                 "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                 "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                 "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                 "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                 "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                 "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                 "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                 "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                 "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -410,21 +410,21 @@
               "monolithicCase": {
                 "schema": "str-monolithic-rc-portal-case/1",
                 "sourceSHA256": {
-                  "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                  "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                  "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                  "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                   "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                  "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                  "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                   "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                   "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                  "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                  "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                   "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                   "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                   "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                  "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                  "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                   "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                   "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                   "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                  "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                  "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                   "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                   "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                   "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -445,21 +445,21 @@
                 "houseCase": {
                   "schema": "str-rc-floor-house-load-case/1",
                   "sourceSHA256": {
-                    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                    "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                     "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                    "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                     "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                     "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                     "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                     "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                     "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                    "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                     "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                     "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                     "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -479,21 +479,21 @@
                   "joinedCase": {
                     "schema": "str-joined-rc-floor-case/1",
                     "sourceSHA256": {
-                      "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                      "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                      "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                       "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                      "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                      "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                       "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                       "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                      "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                      "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                       "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                       "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                       "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                      "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                      "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                       "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                       "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                       "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                      "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                      "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                       "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                       "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                       "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -512,21 +512,21 @@
                     "portal": {
                       "schema": "str-continuous-rc-portal-case/1",
                       "sourceSHA256": {
-                        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                        "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                         "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                        "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                         "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                         "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                         "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                        "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                         "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                         "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                        "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                         "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                         "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -576,21 +576,21 @@
                     "floor": {
                       "schema": "str-distributed-floor-case/1",
                       "sourceSHA256": {
-                        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                        "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                         "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                        "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                         "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                         "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                         "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                        "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                         "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                         "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                        "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                         "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                         "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -641,16 +641,16 @@
                       "componentCase": {
                         "schema": "str-retained-components-case/1",
                         "sourceSHA256": {
-                          "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                          "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                           "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                           "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                           "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                          "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                          "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                           "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                           "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                           "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
-                          "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                          "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
+                          "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                           "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8"
                         },
                         "edits": {
@@ -1076,43 +1076,43 @@
             8852.5
           ],
           "reconstructedActualGapPlaneMm": [
-            2.211151665440366,
-            -6.16926512210997e-05,
-            -0.00026980718864465643
+            2.210535219916732,
+            -6.178122924822644e-05,
+            -0.0002697120927566726
           ],
-          "normalCompressionKN": 44.06060157017841,
-          "exactSamePlaneCompressionKN": 44.060601570177944,
+          "normalCompressionKN": 44.06394993779457,
+          "exactSamePlaneCompressionKN": 44.06394993779471,
           "padRelativeFirstMomentsKNmm": [
-            8.883741775845442,
-            26.980718864467857
+            8.896497011741998,
+            26.97120927566654
           ],
           "exactSamePlanePadRelativeFirstMomentsKNmm": [
-            8.883741775833187,
-            26.98071886447724
+            8.896497011752217,
+            26.971209275652654
           ],
           "postRelativeFirstMomentsKNmm": [
-            8.883741775845442,
-            1789.4047816716045
+            8.896497011741998,
+            1789.5292067874493
           ],
           "exactSamePlanePostRelativeFirstMomentsKNmm": [
-            8.883741775833187,
-            1789.404781671595
+            8.896497011752217,
+            1789.5292067874411
           ],
-          "minimumRawNormalCompressionKN": 0.0005172789146850194,
+          "minimumRawNormalCompressionKN": 0.0005173193254219625,
           "maximumRawTensileResidualKN": 0,
-          "forceErrorKN": 4.689582056016661e-13,
-          "forceErrorLimitKN": 0.04407060157017795,
+          "forceErrorKN": -1.4210854715202004e-13,
+          "forceErrorLimitKN": 0.04407394993779471,
           "centreOfPressureFromPadCentreMm": [
-            0.20162552165103062,
-            0.6123547546552167
+            0.20189967137084291,
+            0.6120924091857859
           ],
           "exactSamePlaneCentreFromPadCentreMm": [
-            0.20162552165075465,
-            0.6123547546554361
+            0.2018996713710742,
+            0.6120924091854688
           ],
           "centreOfPressureErrorMm": [
-            2.759736883461983e-13,
-            -2.1938006966593093e-13
+            -2.3128721160503574e-13,
+            3.170796958329447e-13
           ],
           "loadedForCentroidComparison": true,
           "forceComparisonPassing": true,
@@ -1142,43 +1142,43 @@
             11512.5
           ],
           "reconstructedActualGapPlaneMm": [
-            -7.2515478130047475,
-            -0.0009555889755850943,
-            0.0008767322667705093
+            -7.249340026460514,
+            -0.0009553120480869157,
+            0.000876448315885489
           ],
-          "normalCompressionKN": 0.07106055265203742,
-          "exactSamePlaneCompressionKN": 0.07107956511554368,
+          "normalCompressionKN": 0.07255761567737871,
+          "exactSamePlaneCompressionKN": 0.07260130617829025,
           "padRelativeFirstMomentsKNmm": [
-            3.651601553177833,
-            -2.885795500533999
+            3.7240027642209115,
+            -2.9421720777095683
           ],
           "exactSamePlanePadRelativeFirstMomentsKNmm": [
-            3.6522942275225034,
-            -2.8864097726758473
+            3.725999468087508,
+            -2.9432912504804563
           ],
           "postRelativeFirstMomentsKNmm": [
-            3.651601553177833,
-            -2.885795500533999
+            3.7240027642209115,
+            -2.9421720777095683
           ],
           "exactSamePlanePostRelativeFirstMomentsKNmm": [
-            3.6522942275225034,
-            -2.8864097726758473
+            3.725999468087508,
+            -2.9432912504804563
           ],
           "minimumRawNormalCompressionKN": -0.0,
           "maximumRawTensileResidualKN": 0,
-          "forceErrorKN": -1.9012463506259958e-05,
-          "forceErrorLimitKN": 8.107956511554369e-05,
+          "forceErrorKN": -4.369050091153348e-05,
+          "forceErrorLimitKN": 8.260130617829025e-05,
           "centreOfPressureFromPadCentreMm": [
-            51.38718201445251,
-            -40.6103723209822
+            51.32476762714163,
+            -40.54945921585526
           ],
           "exactSamePlaneCentreFromPadCentreMm": [
-            51.38318195370922,
-            -40.60815183637986
+            51.32138337755806,
+            -40.54047241591612
           ],
           "centreOfPressureErrorMm": [
-            0.004000060743294398,
-            -0.0022204846023399227
+            0.003384249583575638,
+            -0.008986799939137313
           ],
           "loadedForCentroidComparison": true,
           "forceComparisonPassing": true,
@@ -1202,21 +1202,21 @@
         "maximumRawTensileResidualKN": 1e-07
       },
       "sourceSHA256": {
-        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+        "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
         "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+        "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
         "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
         "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
         "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+        "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
         "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
         "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+        "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
         "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
         "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1238,8 +1238,8 @@
         "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
         "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
         "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-        "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-        "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+        "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+        "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
         "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
         "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
         "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -1264,21 +1264,21 @@
       "executedRequest": {
         "schema": "str-coupled-floor-section-case/1",
         "sourceSHA256": {
-          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+          "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
           "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-          "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+          "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
           "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
           "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-          "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+          "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
           "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
           "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
           "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-          "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+          "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
           "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
           "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
           "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-          "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+          "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
           "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
           "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
           "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1300,8 +1300,8 @@
           "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
           "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
           "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-          "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-          "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+          "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+          "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
           "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
           "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
           "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -1326,21 +1326,21 @@
         "bearingCase": {
           "schema": "str-upper-masonry-roof-bearing-case/1",
           "sourceSHA256": {
-            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+            "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
             "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-            "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+            "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
             "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
             "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-            "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+            "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
             "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
             "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
             "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-            "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+            "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
             "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
             "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
             "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-            "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+            "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
             "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
             "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
             "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1362,8 +1362,8 @@
             "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
             "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
             "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-            "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-            "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+            "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+            "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
             "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
             "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
             "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -1383,21 +1383,21 @@
           "masonryCase": {
             "schema": "str-masonry-frame-a-case/1",
             "sourceSHA256": {
-              "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-              "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+              "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+              "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
               "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-              "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+              "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
               "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
               "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-              "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+              "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
               "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
               "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
               "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-              "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+              "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
               "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
               "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
               "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-              "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+              "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
               "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
               "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
               "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1419,8 +1419,8 @@
               "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
               "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
               "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-              "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-              "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+              "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+              "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
               "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
               "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
               "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -1436,21 +1436,21 @@
             "verticalCase": {
               "schema": "str-vertical-rc-floor-case/1",
               "sourceSHA256": {
-                "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                 "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                 "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                 "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                 "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                 "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                 "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                 "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                 "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                 "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                 "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                 "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                 "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1476,21 +1476,21 @@
               "monolithicCase": {
                 "schema": "str-monolithic-rc-portal-case/1",
                 "sourceSHA256": {
-                  "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                  "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                  "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                  "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                   "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                  "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                  "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                   "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                   "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                  "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                  "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                   "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                   "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                   "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                  "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                  "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                   "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                   "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                   "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                  "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                  "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                   "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                   "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                   "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1511,21 +1511,21 @@
                 "houseCase": {
                   "schema": "str-rc-floor-house-load-case/1",
                   "sourceSHA256": {
-                    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                    "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                     "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                    "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                     "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                     "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                     "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                     "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                     "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                    "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                     "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                     "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                     "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1545,21 +1545,21 @@
                   "joinedCase": {
                     "schema": "str-joined-rc-floor-case/1",
                     "sourceSHA256": {
-                      "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                      "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                      "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                       "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                      "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                      "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                       "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                       "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                      "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                      "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                       "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                       "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                       "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                      "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                      "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                       "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                       "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                       "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                      "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                      "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                       "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                       "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                       "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1578,21 +1578,21 @@
                     "portal": {
                       "schema": "str-continuous-rc-portal-case/1",
                       "sourceSHA256": {
-                        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                        "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                         "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                        "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                         "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                         "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                         "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                        "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                         "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                         "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                        "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                         "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                         "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1642,21 +1642,21 @@
                     "floor": {
                       "schema": "str-distributed-floor-case/1",
                       "sourceSHA256": {
-                        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-                        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                        "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+                        "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
                         "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-                        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                        "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
                         "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
                         "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-                        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                        "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                         "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                         "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                         "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                        "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                         "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                         "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                         "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                        "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                         "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
                         "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
                         "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -1707,16 +1707,16 @@
                       "componentCase": {
                         "schema": "str-retained-components-case/1",
                         "sourceSHA256": {
-                          "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                          "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
                           "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
                           "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
                           "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-                          "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                          "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
                           "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
                           "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
                           "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-                          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
-                          "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                          "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
+                          "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
                           "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8"
                         },
                         "edits": {
@@ -2142,43 +2142,43 @@
             8852.5
           ],
           "reconstructedActualGapPlaneMm": [
-            2.211151492677185,
-            -6.169265252215716e-05,
-            -0.0002698071684478519
+            2.2105344772913695,
+            -6.178123391916709e-05,
+            -0.00026971200628651354
           ],
-          "normalCompressionKN": 44.06060120290608,
-          "exactSamePlaneCompressionKN": 44.06060120290789,
+          "normalCompressionKN": 44.06394840741984,
+          "exactSamePlaneCompressionKN": 44.06394840742013,
           "padRelativeFirstMomentsKNmm": [
-            8.883741963189628,
-            26.98071684475509
+            8.896497684360398,
+            26.97120062864541
           ],
           "exactSamePlanePadRelativeFirstMomentsKNmm": [
-            8.883741963218199,
-            26.980716844729614
+            8.896497684370843,
+            26.971200628613587
           ],
           "postRelativeFirstMomentsKNmm": [
-            8.883741963189628,
-            1789.4047649609981
+            8.896497684360398,
+            1789.5291369254392
           ],
           "exactSamePlanePostRelativeFirstMomentsKNmm": [
-            8.883741963218199,
-            1789.4047649610452
+            8.896497684370843,
+            1789.5291369254187
           ],
-          "minimumRawNormalCompressionKN": 3.339015519445646e-05,
+          "minimumRawNormalCompressionKN": 3.3392763216468894e-05,
           "maximumRawTensileResidualKN": 0,
-          "forceErrorKN": -1.8118839761882555e-12,
-          "forceErrorLimitKN": 0.04407060120290789,
+          "forceErrorKN": -2.8421709430404007e-13,
+          "forceErrorLimitKN": 0.044073948407420134,
           "centreOfPressureFromPadCentreMm": [
-            0.2016255275836701,
-            0.6123547139201437
+            0.20189969364757004,
+            0.6120922342062243
           ],
           "exactSamePlaneCentreFromPadCentreMm": [
-            0.20162552758431027,
-            0.6123547139195403
+            0.20189969364780577,
+            0.6120922342054982
           ],
           "centreOfPressureErrorMm": [
-            -6.401545959988653e-13,
-            6.034062138837726e-13
+            -2.3572810370353636e-13,
+            7.260858581048524e-13
           ],
           "loadedForCentroidComparison": true,
           "forceComparisonPassing": true,
@@ -2208,43 +2208,43 @@
             11512.5
           ],
           "reconstructedActualGapPlaneMm": [
-            -7.251548113632963,
-            -0.0009555889332145373,
-            0.0008767322949550889
+            -7.249343420064408,
+            -0.0009553114663072249,
+            0.0008764485196640575
           ],
-          "normalCompressionKN": 0.07106647071903205,
-          "exactSamePlaneCompressionKN": 0.07107860805777054,
+          "normalCompressionKN": 0.07258339093569997,
+          "exactSamePlaneCompressionKN": 0.07259696131519909,
           "padRelativeFirstMomentsKNmm": [
-            3.6517155620229373,
-            -2.886012502678008
+            3.7251409126171757,
+            -2.9427784329465765
           ],
           "exactSamePlanePadRelativeFirstMomentsKNmm": [
-            3.652247775087517,
-            -2.886373928655189
+            3.7257887477176155,
+            -2.9431290530952765
           ],
           "postRelativeFirstMomentsKNmm": [
-            3.6517155620229373,
-            -2.886012502678008
+            3.7251409126171757,
+            -2.9427784329465765
           ],
           "exactSamePlanePostRelativeFirstMomentsKNmm": [
-            3.652247775087517,
-            -2.886373928655189
+            3.7257887477176155,
+            -2.9431290530952765
           ],
           "minimumRawNormalCompressionKN": -0.0,
           "maximumRawTensileResidualKN": 0,
-          "forceErrorKN": -1.2137338738490988e-05,
-          "forceErrorLimitKN": 8.107860805777054e-05,
+          "forceErrorKN": -1.3570379499117102e-05,
+          "forceErrorLimitKN": 8.25969613151991e-05,
           "centreOfPressureFromPadCentreMm": [
-            51.38450699853011,
-            -40.61004399793721
+            51.32222213091692,
+            -40.54341351389217
           ],
           "exactSamePlaneCentreFromPadCentreMm": [
-            51.38322028083443,
-            -40.60819432914656
+            51.321552310448766,
+            -40.540664509591466
           ],
           "centreOfPressureErrorMm": [
-            0.0012867176956774529,
-            -0.0018496687906477405
+            0.0006698204681541142,
+            -0.0027490043007034615
           ],
           "loadedForCentroidComparison": true,
           "forceComparisonPassing": true,
@@ -2259,26 +2259,26 @@
     "posts": [
       {
         "id": "WET-SUPPORT/post/0",
-        "normalForceDifferenceKN": -3.672723352110552e-07,
-        "forceDifferenceLimitKN": 0.04407060157017842,
+        "normalForceDifferenceKN": -1.5303747247230604e-06,
+        "forceDifferenceLimitKN": 0.04407394993779457,
         "centreOfPressureDifferenceMm": [
-          5.932639490779934e-09,
-          -4.0735072981412657e-08
+          2.227672712962203e-08,
+          -1.7497956161793837e-07
         ],
         "coupledLocalComparisonPassing": true
       },
       {
         "id": "WET-SUPPORT/post/1",
-        "normalForceDifferenceKN": 5.918066994625715e-06,
-        "forceDifferenceLimitKN": 8.106647071903204e-05,
+        "normalForceDifferenceKN": 2.577525832125893e-05,
+        "forceDifferenceLimitKN": 8.258339093569997e-05,
         "centreOfPressureDifferenceMm": [
-          -0.0026750159224064873,
-          0.00032832304498953135
+          -0.0025454962247124513,
+          0.006045701963088845
         ],
         "coupledLocalComparisonPassing": true
       }
     ],
-    "maximum52HeadComponentDifferenceKN_KNm": 5.759497454960183e-06,
+    "maximum52HeadComponentDifferenceKN_KNm": 2.511980137143155e-05,
     "numericalRefinementPassing": true,
     "scope": "Tested coupled quadrature refinement at fixed physical laws and floor discretisation; no asymptotic error bound, local concrete/material, corner-stress, resistance or whole-house acceptance.",
     "physicalContactAccepted": false,
@@ -2396,19 +2396,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 5.9556405652547255,
-              "shearYKN": -1.0389415080972029,
-              "shearZKN": 2.4537165051738756,
-              "torsionKNm": 0.6129138618473353,
-              "bendingYKNm": 1.388869783176988,
-              "bendingZKNm": -0.2222370266110961,
+              "axialCompressionKN": 5.961422734893858,
+              "shearYKN": -1.0374710043236917,
+              "shearZKN": 2.4548984895471935,
+              "torsionKNm": 0.6129196528664627,
+              "bendingYKNm": 1.3884184757124005,
+              "bendingZKNm": -0.2224793044329008,
               "globalPhysicalEndWrenchKN_KNm": [
-                -1.0389415080972029,
-                5.9556405652547255,
-                -2.4537165051738756,
-                1.388869783176988,
-                0.6129138618473353,
-                0.2222370266110961
+                -1.0374710043236917,
+                5.961422734893858,
+                -2.4548984895471935,
+                1.3884184757124005,
+                0.6129196528664627,
+                0.2224793044329008
               ]
             },
             "actualStraightBarIntersections": [],
@@ -2437,19 +2437,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 5.9556405652547255,
-              "shearYKN": 1.0389415080972029,
-              "shearZKN": -4.2272977551738755,
-              "torsionKNm": -0.6129138618473353,
-              "bendingYKNm": -1.6227052822891548,
-              "bendingZKNm": 0.14951112104369646,
+              "axialCompressionKN": 5.961422734893858,
+              "shearYKN": 1.0374710043236917,
+              "shearZKN": -4.228479739547193,
+              "torsionKNm": -0.6129196528664627,
+              "bendingYKNm": -1.6223367137307052,
+              "bendingZKNm": 0.1498563341298211,
               "globalPhysicalEndWrenchKN_KNm": [
-                1.0389415080972029,
-                -5.9556405652547255,
-                4.2272977551738755,
-                -1.6227052822891548,
-                -0.6129138618473353,
-                -0.14951112104369646
+                1.0374710043236917,
+                -5.961422734893858,
+                4.228479739547193,
+                -1.6223367137307052,
+                -0.6129196528664627,
+                -0.1498563341298211
               ]
             },
             "actualStraightBarIntersections": [],
@@ -2478,19 +2478,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 4.610657131241169,
-              "shearYKN": -0.7587632314245525,
-              "shearZKN": 29.616186400396302,
-              "torsionKNm": 0.4298043192801797,
-              "bendingYKNm": 0.08247442330199396,
-              "bendingZKNm": -0.15922642989447694,
+              "axialCompressionKN": 4.616359331761487,
+              "shearYKN": -0.7574610095597976,
+              "shearZKN": 29.619620548479688,
+              "torsionKNm": 0.4298644959080211,
+              "bendingYKNm": 0.08228489750288122,
+              "bendingZKNm": -0.15950444536814257,
               "globalPhysicalEndWrenchKN_KNm": [
-                -0.7587632314245525,
-                4.610657131241169,
-                -29.616186400396302,
-                0.08247442330199396,
-                0.4298043192801797,
-                0.15922642989447694
+                -0.7574610095597976,
+                4.616359331761487,
+                -29.619620548479688,
+                0.08228489750288122,
+                0.4298644959080211,
+                0.15950444536814257
               ]
             },
             "actualStraightBarIntersections": [],
@@ -2519,19 +2519,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 4.610657131241169,
-              "shearYKN": 0.7587632314245525,
-              "shearZKN": -30.6296614003963,
-              "torsionKNm": -0.4298043192801797,
-              "bendingYKNm": -1.2873913793178564,
-              "bendingZKNm": 0.1288759006374944,
+              "axialCompressionKN": 4.616359331761487,
+              "shearYKN": 0.7574610095597976,
+              "shearZKN": -30.633095548479687,
+              "torsionKNm": -0.4298644959080211,
+              "bendingYKNm": -1.2873392194420796,
+              "bendingZKNm": 0.12920600498644808,
               "globalPhysicalEndWrenchKN_KNm": [
-                0.7587632314245525,
-                -4.610657131241169,
-                30.6296614003963,
-                -1.2873913793178564,
-                -0.4298043192801797,
-                -0.1288759006374944
+                0.7574610095597976,
+                -4.616359331761487,
+                30.633095548479687,
+                -1.2873392194420796,
+                -0.4298644959080211,
+                -0.12920600498644808
               ]
             },
             "actualStraightBarIntersections": [],
@@ -2560,19 +2560,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 2.3438893620550516,
-              "shearYKN": -1.017723377249279,
-              "shearZKN": -13.430939802502001,
-              "torsionKNm": 0.40149856638074366,
-              "bendingYKNm": 1.4843796788398822,
-              "bendingZKNm": -0.2547096249519168,
+              "axialCompressionKN": 2.3486673643710674,
+              "shearYKN": -1.0168693613648578,
+              "shearZKN": -13.430852858942961,
+              "torsionKNm": 0.4015123718392789,
+              "bendingYKNm": 1.48438731762531,
+              "bendingZKNm": -0.25473347141102703,
               "globalPhysicalEndWrenchKN_KNm": [
-                -1.017723377249279,
-                2.3438893620550516,
-                13.430939802502001,
-                1.4843796788398822,
-                0.40149856638074366,
-                0.2547096249519168
+                -1.0168693613648578,
+                2.3486673643710674,
+                13.430852858942961,
+                1.48438731762531,
+                0.4015123718392789,
+                0.25473347141102703
               ]
             },
             "actualStraightBarIntersections": [],
@@ -2601,19 +2601,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 2.3438893620550516,
-              "shearYKN": 1.017723377249279,
-              "shearZKN": 7.416581802502002,
-              "torsionKNm": -0.40149856638074366,
-              "bendingYKNm": 2.221570455060856,
-              "bendingZKNm": -0.11167079085795763,
+              "axialCompressionKN": 2.3486673643710674,
+              "shearYKN": 1.0168693613648578,
+              "shearZKN": 7.416494858942961,
+              "torsionKNm": -0.4015123718392789,
+              "bendingYKNm": 2.221531516594171,
+              "bendingZKNm": -0.11133949868008881,
               "globalPhysicalEndWrenchKN_KNm": [
-                1.017723377249279,
-                -2.3438893620550516,
-                -7.416581802502002,
-                2.221570455060856,
-                -0.40149856638074366,
-                0.11167079085795763
+                1.0168693613648578,
+                -2.3486673643710674,
+                -7.416494858942961,
+                2.221531516594171,
+                -0.4015123718392789,
+                0.11133949868008881
               ]
             },
             "actualStraightBarIntersections": [
@@ -2713,49 +2713,49 @@
                     -106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": -4.095226665245638
+                  "axialCompressionKN": -4.095596789549646
                 },
                 {
                   "uvMm": [
                     -106.0,
                     50.0
                   ],
-                  "axialCompressionKN": -5.211934573825214
+                  "axialCompressionKN": -5.208991776350533
                 },
                 {
                   "uvMm": [
                     106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": 6.38387925485274
+                  "axialCompressionKN": 6.383325458536067
                 },
                 {
                   "uvMm": [
                     106.0,
                     50.0
                   ],
-                  "axialCompressionKN": 5.267171346273164
+                  "axialCompressionKN": 5.269930471735179
                 }
               ],
-              "maximumNecessaryTieTensionKN": 5.211934573825214,
+              "maximumNecessaryTieTensionKN": 5.208991776350533,
               "normalAndTwoMomentResidualKN_KNm": [
                 0.0,
                 0.0,
-                8.326672684688674e-17
+                2.7755575615628914e-17
               ],
               "scope": "Explicit four-corner axial strut/tie equilibrium witness at declared coordinates; not compatible bar stresses, a joint-panel solution or a concrete-strut resistance proof."
             },
             "comparisons": [
               {
                 "cotTheta": 1,
-                "fourCornerWitnessMaximumTieKN": 5.211934573825214,
-                "orthogonalShearShiftPerTensionBarKN": 2.10857629493782,
-                "thinCellTorsionPerCornerKN": 1.0406220041446965,
-                "declaredNominalForceComparisonKN": 8.361132872907731,
-                "requiredStressAtComparisonFractionMPa": 80.3572238267757,
-                "basicPoorBondLengthMm": 114.796034038251,
+                "fourCornerWitnessMaximumTieKN": 5.208991776350533,
+                "orthogonalShearShiftPerTensionBarKN": 2.108341055076955,
+                "thinCellTorsionPerCornerKN": 1.0406577857517356,
+                "declaredNominalForceComparisonKN": 8.357990617179224,
+                "requiredStressAtComparisonFractionMPa": 80.32702421737649,
+                "basicPoorBondLengthMm": 114.75289173910926,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 31.184958498696787,
+                "bendPressureMandrelComparisonMm": 31.173238661687222,
                 "barDamageMandrelComparisonMm": 48.0,
                 "necessaryMandrelComparisonMm": 48.0,
                 "authoredEndMandrelMm": 80,
@@ -2765,16 +2765,16 @@
               },
               {
                 "cotTheta": 2.5,
-                "fourCornerWitnessMaximumTieKN": 5.211934573825214,
-                "orthogonalShearShiftPerTensionBarKN": 5.27144073734455,
-                "thinCellTorsionPerCornerKN": 2.6015550103617415,
-                "declaredNominalForceComparisonKN": 13.084930321531505,
-                "requiredStressAtComparisonFractionMPa": 125.75672347130207,
-                "basicPoorBondLengthMm": 179.6524621018601,
+                "fourCornerWitnessMaximumTieKN": 5.208991776350533,
+                "orthogonalShearShiftPerTensionBarKN": 5.270852637692387,
+                "thinCellTorsionPerCornerKN": 2.6016444643793393,
+                "declaredNominalForceComparisonKN": 13.08148887842226,
+                "requiredStressAtComparisonFractionMPa": 125.72364843010607,
+                "basicPoorBondLengthMm": 179.60521204300863,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 48.80355512080165,
+                "bendPressureMandrelComparisonMm": 48.79071938882983,
                 "barDamageMandrelComparisonMm": 48.0,
-                "necessaryMandrelComparisonMm": 48.80355512080165,
+                "necessaryMandrelComparisonMm": 48.79071938882983,
                 "authoredEndMandrelMm": 80,
                 "necessaryMandrelScreenPasses": true,
                 "bendPressureAccepted": false,
@@ -2806,19 +2806,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": -4.009840566417552,
-              "shearYKN": -0.665366470676851,
-              "shearZKN": -8.60662231861961,
-              "torsionKNm": -0.02529452395283451,
-              "bendingYKNm": -3.4491406452469113,
-              "bendingZKNm": 0.026408368814517188,
+              "axialCompressionKN": -4.005982484959532,
+              "shearYKN": -0.6645764771121385,
+              "shearZKN": -8.605973936904615,
+              "torsionKNm": -0.02515676915724117,
+              "bendingYKNm": -3.4487837282319185,
+              "bendingZKNm": 0.026265448383073816,
               "globalPhysicalEndWrenchKN_KNm": [
-                -0.665366470676851,
-                -4.009840566417552,
-                8.60662231861961,
-                -3.4491406452469113,
-                -0.02529452395283451,
-                -0.026408368814517188
+                -0.6645764771121385,
+                -4.005982484959532,
+                8.605973936904615,
+                -3.4487837282319185,
+                -0.02515676915724117,
+                -0.026265448383073816
               ]
             },
             "actualStraightBarIntersections": [
@@ -2918,49 +2918,49 @@
                     -106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": 7.000263687075175
+                  "axialCompressionKN": 7.001101024184178
                 },
                 {
                   "uvMm": [
                     -106.0,
                     50.0
                   ],
-                  "axialCompressionKN": 7.264347375220347
+                  "axialCompressionKN": 7.263755508014916
                 },
                 {
                   "uvMm": [
                     106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": -9.269267658429122
+                  "axialCompressionKN": -9.266746750494681
                 },
                 {
                   "uvMm": [
                     106.0,
                     50.0
                   ],
-                  "axialCompressionKN": -9.005183970283952
+                  "axialCompressionKN": -9.004092266663944
                 }
               ],
-              "maximumNecessaryTieTensionKN": 9.269267658429122,
+              "maximumNecessaryTieTensionKN": 9.266746750494681,
               "normalAndTwoMomentResidualKN_KNm": [
                 0.0,
-                4.440892098500626e-16,
-                0.0
+                0.0,
+                -5.551115123125783e-17
               ],
               "scope": "Explicit four-corner axial strut/tie equilibrium witness at declared coordinates; not compatible bar stresses, a joint-panel solution or a concrete-strut resistance proof."
             },
             "comparisons": [
               {
                 "cotTheta": 1,
-                "fourCornerWitnessMaximumTieKN": 9.269267658429122,
-                "orthogonalShearShiftPerTensionBarKN": 2.3179971973241154,
-                "thinCellTorsionPerCornerKN": 0.06555948243342746,
-                "declaredNominalForceComparisonKN": 11.652824338186663,
-                "requiredStressAtComparisonFractionMPa": 111.99303106304053,
-                "basicPoorBondLengthMm": 159.9900443757722,
+                "fourCornerWitnessMaximumTieKN": 9.266746750494681,
+                "orthogonalShearShiftPerTensionBarKN": 2.3176376035041883,
+                "thinCellTorsionPerCornerKN": 0.06520244337158698,
+                "declaredNominalForceComparisonKN": 11.649586797370457,
+                "requiredStressAtComparisonFractionMPa": 111.96191568717333,
+                "basicPoorBondLengthMm": 159.94559383881904,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 43.46215386152315,
+                "bendPressureMandrelComparisonMm": 43.45007863469373,
                 "barDamageMandrelComparisonMm": 48.0,
                 "necessaryMandrelComparisonMm": 48.0,
                 "authoredEndMandrelMm": 80,
@@ -2970,16 +2970,16 @@
               },
               {
                 "cotTheta": 2.5,
-                "fourCornerWitnessMaximumTieKN": 9.269267658429122,
-                "orthogonalShearShiftPerTensionBarKN": 5.794992993310288,
-                "thinCellTorsionPerCornerKN": 0.16389870608356868,
-                "declaredNominalForceComparisonKN": 15.228159357822978,
-                "requiredStressAtComparisonFractionMPa": 146.35488140027957,
-                "basicPoorBondLengthMm": 209.07840200039936,
+                "fourCornerWitnessMaximumTieKN": 9.266746750494681,
+                "orthogonalShearShiftPerTensionBarKN": 5.794094008760471,
+                "thinCellTorsionPerCornerKN": 0.16300610842896746,
+                "declaredNominalForceComparisonKN": 15.22384686768412,
+                "requiredStressAtComparisonFractionMPa": 146.31343489528956,
+                "basicPoorBondLengthMm": 209.0191927075565,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 56.79726955709764,
+                "bendPressureMandrelComparisonMm": 56.78118503505374,
                 "barDamageMandrelComparisonMm": 48.0,
-                "necessaryMandrelComparisonMm": 56.79726955709764,
+                "necessaryMandrelComparisonMm": 56.78118503505374,
                 "authoredEndMandrelMm": 80,
                 "necessaryMandrelScreenPasses": true,
                 "bendPressureAccepted": false,
@@ -3013,12 +3013,12 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 2.3438893620550516,
-              "shearYKN": -1.017723377249279,
-              "shearZKN": -12.670833552502,
-              "torsionKNm": 0.40149856638074366,
-              "bendingYKNm": 1.0928530785148223,
-              "bendingZKNm": -0.22417792363443842,
+              "axialCompressionKN": 2.3486673643710674,
+              "shearYKN": -1.0168693613648578,
+              "shearZKN": -12.67074660894296,
+              "torsionKNm": 0.4015123718392789,
+              "bendingYKNm": 1.0928633256070213,
+              "bendingZKNm": -0.2242273905700813,
               "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
             },
             "actualStraightBarIntersections": [
@@ -3109,31 +3109,31 @@
                     -106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": -0.8706217170565504
+                  "axialCompressionKN": -0.8692040494696127
                 },
                 {
                   "uvMm": [
                     -106.0,
                     50.0
                   ],
-                  "axialCompressionKN": -3.1124009534009347
+                  "axialCompressionKN": -3.1114779551704257
                 },
                 {
                   "uvMm": [
                     106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": 4.28434563442846
+                  "axialCompressionKN": 4.285811637355959
                 },
                 {
                   "uvMm": [
                     106.0,
                     50.0
                   ],
-                  "axialCompressionKN": 2.0425663980840763
+                  "axialCompressionKN": 2.0435377316551464
                 }
               ],
-              "maximumNecessaryTieTensionKN": 3.1124009534009347,
+              "maximumNecessaryTieTensionKN": 3.1114779551704257,
               "normalAndTwoMomentResidualKN_KNm": [
                 -4.440892098500626e-16,
                 0.0,
@@ -3144,14 +3144,14 @@
             "comparisons": [
               {
                 "cotTheta": 1,
-                "fourCornerWitnessMaximumTieKN": 3.1124009534009347,
-                "orthogonalShearShiftPerTensionBarKN": 3.4221392324378197,
-                "thinCellTorsionPerCornerKN": 1.0406220041446965,
-                "declaredNominalForceComparisonKN": 7.57516218998345,
-                "requiredStressAtComparisonFractionMPa": 72.80341227407567,
-                "basicPoorBondLengthMm": 104.00487467725095,
+                "fourCornerWitnessMaximumTieKN": 3.1114779551704257,
+                "orthogonalShearShiftPerTensionBarKN": 3.4219039925769543,
+                "thinCellTorsionPerCornerKN": 1.0406577857517356,
+                "declaredNominalForceComparisonKN": 7.574039733499115,
+                "requiredStressAtComparisonFractionMPa": 72.79262456285059,
+                "basicPoorBondLengthMm": 103.98946366121513,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 28.253482166391812,
+                "bendPressureMandrelComparisonMm": 28.2492956812094,
                 "barDamageMandrelComparisonMm": 48.0,
                 "necessaryMandrelComparisonMm": 48.0,
                 "authoredEndMandrelMm": 80,
@@ -3161,16 +3161,16 @@
               },
               {
                 "cotTheta": 2.5,
-                "fourCornerWitnessMaximumTieKN": 3.1124009534009347,
-                "orthogonalShearShiftPerTensionBarKN": 8.55534808109455,
-                "thinCellTorsionPerCornerKN": 2.6015550103617415,
-                "declaredNominalForceComparisonKN": 14.269304044857225,
-                "requiredStressAtComparisonFractionMPa": 137.13950925242773,
-                "basicPoorBondLengthMm": 195.91358464632532,
+                "fourCornerWitnessMaximumTieKN": 3.1114779551704257,
+                "orthogonalShearShiftPerTensionBarKN": 8.554759981442386,
+                "thinCellTorsionPerCornerKN": 2.6016444643793393,
+                "declaredNominalForceComparisonKN": 14.26788240099215,
+                "requiredStressAtComparisonFractionMPa": 137.12584610940584,
+                "basicPoorBondLengthMm": 195.89406587057977,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 53.22097629688863,
+                "bendPressureMandrelComparisonMm": 53.21567391674396,
                 "barDamageMandrelComparisonMm": 48.0,
-                "necessaryMandrelComparisonMm": 53.22097629688863,
+                "necessaryMandrelComparisonMm": 53.21567391674396,
                 "authoredEndMandrelMm": 80,
                 "necessaryMandrelScreenPasses": true,
                 "bendPressureAccepted": false,
@@ -3201,33 +3201,33 @@
           ],
           "breadthMm": 250.0,
           "depthMm": 350.0,
-          "axialCompressionKN": -4.009840566417552,
-          "shearYKN": -0.665366470676851,
-          "shearZKN": -8.60662231861961,
-          "torsionKNm": -0.02529452395283451,
-          "bendingYKNm": -3.4491406452469113,
-          "bendingZKNm": 0.026408368814517188,
+          "axialCompressionKN": -4.005982484959532,
+          "shearYKN": -0.6645764771121385,
+          "shearZKN": -8.605973936904615,
+          "torsionKNm": -0.02515676915724117,
+          "bendingYKNm": -3.4487837282319185,
+          "bendingZKNm": 0.026265448383073816,
           "globalPhysicalEndWrenchKN_KNm": [
-            -0.665366470676851,
-            -4.009840566417552,
-            8.60662231861961,
-            -3.4491406452469113,
-            -0.02529452395283451,
-            -0.026408368814517188
+            -0.6645764771121385,
+            -4.005982484959532,
+            8.605973936904615,
+            -3.4487837282319185,
+            -0.02515676915724117,
+            -0.026265448383073816
           ]
         },
         "comparison": {
           "cotTheta": 2.5,
-          "fourCornerWitnessMaximumTieKN": 9.269267658429122,
-          "orthogonalShearShiftPerTensionBarKN": 5.794992993310288,
-          "thinCellTorsionPerCornerKN": 0.16389870608356868,
-          "declaredNominalForceComparisonKN": 15.228159357822978,
-          "requiredStressAtComparisonFractionMPa": 146.35488140027957,
-          "basicPoorBondLengthMm": 209.07840200039936,
+          "fourCornerWitnessMaximumTieKN": 9.266746750494681,
+          "orthogonalShearShiftPerTensionBarKN": 5.794094008760471,
+          "thinCellTorsionPerCornerKN": 0.16300610842896746,
+          "declaredNominalForceComparisonKN": 15.22384686768412,
+          "requiredStressAtComparisonFractionMPa": 146.31343489528956,
+          "basicPoorBondLengthMm": 209.0191927075565,
           "conservativeAbMm": 46.0,
-          "bendPressureMandrelComparisonMm": 56.79726955709764,
+          "bendPressureMandrelComparisonMm": 56.78118503505374,
           "barDamageMandrelComparisonMm": 48.0,
-          "necessaryMandrelComparisonMm": 56.79726955709764,
+          "necessaryMandrelComparisonMm": 56.78118503505374,
           "authoredEndMandrelMm": 80,
           "necessaryMandrelScreenPasses": true,
           "bendPressureAccepted": false,
@@ -3275,45 +3275,45 @@
               {
                 "axis": "X",
                 "fixedSign": -1,
-                "forceKN": 3.12853759969853,
+                "forceKN": 3.1287813383619723,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.15560069488777326,
-                "requiredStressAtComparisonFractionMPa": 67.65247603816228,
-                "basicPoorBondLengthMm": 64.43092956015455,
+                "necessarySteelOnlyRatio": 0.15561281745436994,
+                "requiredStressAtComparisonFractionMPa": 67.65774671929128,
+                "basicPoorBondLengthMm": 64.43594925646788,
                 "anchorageAccepted": false
               },
               {
                 "axis": "X",
                 "fixedSign": 1,
-                "forceKN": 5.033607380128332,
+                "forceKN": 5.033983483428504,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.2503510925410216,
-                "requiredStressAtComparisonFractionMPa": 108.84830110479199,
-                "basicPoorBondLengthMm": 103.66504867123047,
+                "necessarySteelOnlyRatio": 0.25036979838456397,
+                "requiredStressAtComparisonFractionMPa": 108.85643408024521,
+                "basicPoorBondLengthMm": 103.67279436213829,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": -1,
-                "forceKN": 10.189295785929888,
+                "forceKN": 10.190041826737465,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.5067739971738001,
-                "requiredStressAtComparisonFractionMPa": 220.33652051034787,
-                "basicPoorBondLengthMm": 209.84430524795033,
+                "necessarySteelOnlyRatio": 0.5068111021995108,
+                "requiredStressAtComparisonFractionMPa": 220.35265313022205,
+                "basicPoorBondLengthMm": 209.85966964783051,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": 1,
-                "forceKN": 10.241516107784214,
+                "forceKN": 10.24233712914253,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.5093712229091019,
-                "requiredStressAtComparisonFractionMPa": 221.46574909091387,
-                "basicPoorBondLengthMm": 210.9197610389656,
+                "necessarySteelOnlyRatio": 0.5094120571614644,
+                "requiredStressAtComparisonFractionMPa": 221.48350311368017,
+                "basicPoorBondLengthMm": 210.93666963207633,
                 "anchorageAccepted": false
               }
             ]
@@ -3356,45 +3356,45 @@
               {
                 "axis": "X",
                 "fixedSign": -1,
-                "forceKN": 0.007194757237890777,
+                "forceKN": 0.00732499724053437,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.000357837868361409,
-                "requiredStressAtComparisonFractionMPa": 0.15558168189626478,
-                "basicPoorBondLengthMm": 0.14817303037739502,
+                "necessarySteelOnlyRatio": 0.00036431547467673063,
+                "requiredStressAtComparisonFractionMPa": 0.15839803246814377,
+                "basicPoorBondLengthMm": 0.15085526901727978,
                 "anchorageAccepted": false
               },
               {
                 "axis": "X",
                 "fixedSign": 1,
-                "forceKN": 0.005004449726696488,
-                "oppositeNodeResidualKN": 8.673617379884035e-19,
+                "forceKN": 0.005087697840733069,
+                "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.0002489009098308221,
-                "requiredStressAtComparisonFractionMPa": 0.10821778688296613,
-                "basicPoorBondLengthMm": 0.10306455893615821,
+                "necessarySteelOnlyRatio": 0.000253041331347072,
+                "requiredStressAtComparisonFractionMPa": 0.11001797015090085,
+                "basicPoorBondLengthMm": 0.10477901919133414,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": -1,
-                "forceKN": 0.009121257436111991,
+                "forceKN": 0.00926193133617511,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.00045365412755341597,
-                "requiredStressAtComparisonFractionMPa": 0.19724092502322432,
-                "basicPoorBondLengthMm": 0.1878485000221184,
+                "necessarySteelOnlyRatio": 0.00046065067335312245,
+                "requiredStressAtComparisonFractionMPa": 0.2002829014578793,
+                "basicPoorBondLengthMm": 0.1907456204360755,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": 1,
-                "forceKN": 0.031168713034872866,
+                "forceKN": 0.03175660679007044,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.0015502046091602523,
-                "requiredStressAtComparisonFractionMPa": 0.6740020039827184,
-                "basicPoorBondLengthMm": 0.6419066704597317,
+                "necessarySteelOnlyRatio": 0.0015794440457704243,
+                "requiredStressAtComparisonFractionMPa": 0.6867148025088802,
+                "basicPoorBondLengthMm": 0.654014097627505,
                 "anchorageAccepted": false
               }
             ]
@@ -3523,19 +3523,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 5.9556405652547255,
-              "shearYKN": -1.0389415080972029,
-              "shearZKN": 2.4537165051738756,
-              "torsionKNm": 0.6129138618473353,
-              "bendingYKNm": 1.388869783176988,
-              "bendingZKNm": -0.2222370266110961,
+              "axialCompressionKN": 5.961422734893858,
+              "shearYKN": -1.0374710043236917,
+              "shearZKN": 2.4548984895471935,
+              "torsionKNm": 0.6129196528664627,
+              "bendingYKNm": 1.3884184757124005,
+              "bendingZKNm": -0.2224793044329008,
               "globalPhysicalEndWrenchKN_KNm": [
-                -1.0389415080972029,
-                5.9556405652547255,
-                -2.4537165051738756,
-                1.388869783176988,
-                0.6129138618473353,
-                0.2222370266110961
+                -1.0374710043236917,
+                5.961422734893858,
+                -2.4548984895471935,
+                1.3884184757124005,
+                0.6129196528664627,
+                0.2224793044329008
               ]
             },
             "actualStraightBarIntersections": [],
@@ -3564,19 +3564,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 5.9556405652547255,
-              "shearYKN": 1.0389415080972029,
-              "shearZKN": -4.2272977551738755,
-              "torsionKNm": -0.6129138618473353,
-              "bendingYKNm": -1.6227052822891548,
-              "bendingZKNm": 0.14951112104369646,
+              "axialCompressionKN": 5.961422734893858,
+              "shearYKN": 1.0374710043236917,
+              "shearZKN": -4.228479739547193,
+              "torsionKNm": -0.6129196528664627,
+              "bendingYKNm": -1.6223367137307052,
+              "bendingZKNm": 0.1498563341298211,
               "globalPhysicalEndWrenchKN_KNm": [
-                1.0389415080972029,
-                -5.9556405652547255,
-                4.2272977551738755,
-                -1.6227052822891548,
-                -0.6129138618473353,
-                -0.14951112104369646
+                1.0374710043236917,
+                -5.961422734893858,
+                4.228479739547193,
+                -1.6223367137307052,
+                -0.6129196528664627,
+                -0.1498563341298211
               ]
             },
             "actualStraightBarIntersections": [],
@@ -3605,19 +3605,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 4.610657131241169,
-              "shearYKN": -0.7587632314245525,
-              "shearZKN": 29.616186400396302,
-              "torsionKNm": 0.4298043192801797,
-              "bendingYKNm": 0.08247442330199396,
-              "bendingZKNm": -0.15922642989447694,
+              "axialCompressionKN": 4.616359331761487,
+              "shearYKN": -0.7574610095597976,
+              "shearZKN": 29.619620548479688,
+              "torsionKNm": 0.4298644959080211,
+              "bendingYKNm": 0.08228489750288122,
+              "bendingZKNm": -0.15950444536814257,
               "globalPhysicalEndWrenchKN_KNm": [
-                -0.7587632314245525,
-                4.610657131241169,
-                -29.616186400396302,
-                0.08247442330199396,
-                0.4298043192801797,
-                0.15922642989447694
+                -0.7574610095597976,
+                4.616359331761487,
+                -29.619620548479688,
+                0.08228489750288122,
+                0.4298644959080211,
+                0.15950444536814257
               ]
             },
             "actualStraightBarIntersections": [],
@@ -3646,19 +3646,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 4.610657131241169,
-              "shearYKN": 0.7587632314245525,
-              "shearZKN": -30.6296614003963,
-              "torsionKNm": -0.4298043192801797,
-              "bendingYKNm": -1.2873913793178564,
-              "bendingZKNm": 0.1288759006374944,
+              "axialCompressionKN": 4.616359331761487,
+              "shearYKN": 0.7574610095597976,
+              "shearZKN": -30.633095548479687,
+              "torsionKNm": -0.4298644959080211,
+              "bendingYKNm": -1.2873392194420796,
+              "bendingZKNm": 0.12920600498644808,
               "globalPhysicalEndWrenchKN_KNm": [
-                0.7587632314245525,
-                -4.610657131241169,
-                30.6296614003963,
-                -1.2873913793178564,
-                -0.4298043192801797,
-                -0.1288759006374944
+                0.7574610095597976,
+                -4.616359331761487,
+                30.633095548479687,
+                -1.2873392194420796,
+                -0.4298644959080211,
+                -0.12920600498644808
               ]
             },
             "actualStraightBarIntersections": [],
@@ -3687,19 +3687,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 2.3438893620550516,
-              "shearYKN": -1.017723377249279,
-              "shearZKN": -13.430939802502001,
-              "torsionKNm": 0.40149856638074366,
-              "bendingYKNm": 1.4843796788398822,
-              "bendingZKNm": -0.2547096249519168,
+              "axialCompressionKN": 2.3486673643710674,
+              "shearYKN": -1.0168693613648578,
+              "shearZKN": -13.430852858942961,
+              "torsionKNm": 0.4015123718392789,
+              "bendingYKNm": 1.48438731762531,
+              "bendingZKNm": -0.25473347141102703,
               "globalPhysicalEndWrenchKN_KNm": [
-                -1.017723377249279,
-                2.3438893620550516,
-                13.430939802502001,
-                1.4843796788398822,
-                0.40149856638074366,
-                0.2547096249519168
+                -1.0168693613648578,
+                2.3486673643710674,
+                13.430852858942961,
+                1.48438731762531,
+                0.4015123718392789,
+                0.25473347141102703
               ]
             },
             "actualStraightBarIntersections": [],
@@ -3728,19 +3728,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 2.3438893620550516,
-              "shearYKN": 1.017723377249279,
-              "shearZKN": 7.416581802502002,
-              "torsionKNm": -0.40149856638074366,
-              "bendingYKNm": 2.221570455060856,
-              "bendingZKNm": -0.11167079085795763,
+              "axialCompressionKN": 2.3486673643710674,
+              "shearYKN": 1.0168693613648578,
+              "shearZKN": 7.416494858942961,
+              "torsionKNm": -0.4015123718392789,
+              "bendingYKNm": 2.221531516594171,
+              "bendingZKNm": -0.11133949868008881,
               "globalPhysicalEndWrenchKN_KNm": [
-                1.017723377249279,
-                -2.3438893620550516,
-                -7.416581802502002,
-                2.221570455060856,
-                -0.40149856638074366,
-                0.11167079085795763
+                1.0168693613648578,
+                -2.3486673643710674,
+                -7.416494858942961,
+                2.221531516594171,
+                -0.4015123718392789,
+                0.11133949868008881
               ]
             },
             "actualStraightBarIntersections": [
@@ -3840,49 +3840,49 @@
                     -106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": -4.095226665245638
+                  "axialCompressionKN": -4.095596789549646
                 },
                 {
                   "uvMm": [
                     -106.0,
                     50.0
                   ],
-                  "axialCompressionKN": -5.211934573825214
+                  "axialCompressionKN": -5.208991776350533
                 },
                 {
                   "uvMm": [
                     106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": 6.38387925485274
+                  "axialCompressionKN": 6.383325458536067
                 },
                 {
                   "uvMm": [
                     106.0,
                     50.0
                   ],
-                  "axialCompressionKN": 5.267171346273164
+                  "axialCompressionKN": 5.269930471735179
                 }
               ],
-              "maximumNecessaryTieTensionKN": 5.211934573825214,
+              "maximumNecessaryTieTensionKN": 5.208991776350533,
               "normalAndTwoMomentResidualKN_KNm": [
                 0.0,
                 0.0,
-                8.326672684688674e-17
+                2.7755575615628914e-17
               ],
               "scope": "Explicit four-corner axial strut/tie equilibrium witness at declared coordinates; not compatible bar stresses, a joint-panel solution or a concrete-strut resistance proof."
             },
             "comparisons": [
               {
                 "cotTheta": 1,
-                "fourCornerWitnessMaximumTieKN": 5.211934573825214,
-                "orthogonalShearShiftPerTensionBarKN": 2.10857629493782,
-                "thinCellTorsionPerCornerKN": 1.0406220041446965,
-                "declaredNominalForceComparisonKN": 8.361132872907731,
-                "requiredStressAtComparisonFractionMPa": 80.3572238267757,
-                "basicPoorBondLengthMm": 114.796034038251,
+                "fourCornerWitnessMaximumTieKN": 5.208991776350533,
+                "orthogonalShearShiftPerTensionBarKN": 2.108341055076955,
+                "thinCellTorsionPerCornerKN": 1.0406577857517356,
+                "declaredNominalForceComparisonKN": 8.357990617179224,
+                "requiredStressAtComparisonFractionMPa": 80.32702421737649,
+                "basicPoorBondLengthMm": 114.75289173910926,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 31.184958498696787,
+                "bendPressureMandrelComparisonMm": 31.173238661687222,
                 "barDamageMandrelComparisonMm": 48.0,
                 "necessaryMandrelComparisonMm": 48.0,
                 "authoredEndMandrelMm": 100,
@@ -3892,16 +3892,16 @@
               },
               {
                 "cotTheta": 2.5,
-                "fourCornerWitnessMaximumTieKN": 5.211934573825214,
-                "orthogonalShearShiftPerTensionBarKN": 5.27144073734455,
-                "thinCellTorsionPerCornerKN": 2.6015550103617415,
-                "declaredNominalForceComparisonKN": 13.084930321531505,
-                "requiredStressAtComparisonFractionMPa": 125.75672347130207,
-                "basicPoorBondLengthMm": 179.6524621018601,
+                "fourCornerWitnessMaximumTieKN": 5.208991776350533,
+                "orthogonalShearShiftPerTensionBarKN": 5.270852637692387,
+                "thinCellTorsionPerCornerKN": 2.6016444643793393,
+                "declaredNominalForceComparisonKN": 13.08148887842226,
+                "requiredStressAtComparisonFractionMPa": 125.72364843010607,
+                "basicPoorBondLengthMm": 179.60521204300863,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 48.80355512080165,
+                "bendPressureMandrelComparisonMm": 48.79071938882983,
                 "barDamageMandrelComparisonMm": 48.0,
-                "necessaryMandrelComparisonMm": 48.80355512080165,
+                "necessaryMandrelComparisonMm": 48.79071938882983,
                 "authoredEndMandrelMm": 100,
                 "necessaryMandrelScreenPasses": true,
                 "bendPressureAccepted": false,
@@ -3933,19 +3933,19 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": -4.009840566417552,
-              "shearYKN": -0.665366470676851,
-              "shearZKN": -8.60662231861961,
-              "torsionKNm": -0.02529452395283451,
-              "bendingYKNm": -3.4491406452469113,
-              "bendingZKNm": 0.026408368814517188,
+              "axialCompressionKN": -4.005982484959532,
+              "shearYKN": -0.6645764771121385,
+              "shearZKN": -8.605973936904615,
+              "torsionKNm": -0.02515676915724117,
+              "bendingYKNm": -3.4487837282319185,
+              "bendingZKNm": 0.026265448383073816,
               "globalPhysicalEndWrenchKN_KNm": [
-                -0.665366470676851,
-                -4.009840566417552,
-                8.60662231861961,
-                -3.4491406452469113,
-                -0.02529452395283451,
-                -0.026408368814517188
+                -0.6645764771121385,
+                -4.005982484959532,
+                8.605973936904615,
+                -3.4487837282319185,
+                -0.02515676915724117,
+                -0.026265448383073816
               ]
             },
             "actualStraightBarIntersections": [
@@ -4045,49 +4045,49 @@
                     -106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": 7.000263687075175
+                  "axialCompressionKN": 7.001101024184178
                 },
                 {
                   "uvMm": [
                     -106.0,
                     50.0
                   ],
-                  "axialCompressionKN": 7.264347375220347
+                  "axialCompressionKN": 7.263755508014916
                 },
                 {
                   "uvMm": [
                     106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": -9.269267658429122
+                  "axialCompressionKN": -9.266746750494681
                 },
                 {
                   "uvMm": [
                     106.0,
                     50.0
                   ],
-                  "axialCompressionKN": -9.005183970283952
+                  "axialCompressionKN": -9.004092266663944
                 }
               ],
-              "maximumNecessaryTieTensionKN": 9.269267658429122,
+              "maximumNecessaryTieTensionKN": 9.266746750494681,
               "normalAndTwoMomentResidualKN_KNm": [
                 0.0,
-                4.440892098500626e-16,
-                0.0
+                0.0,
+                -5.551115123125783e-17
               ],
               "scope": "Explicit four-corner axial strut/tie equilibrium witness at declared coordinates; not compatible bar stresses, a joint-panel solution or a concrete-strut resistance proof."
             },
             "comparisons": [
               {
                 "cotTheta": 1,
-                "fourCornerWitnessMaximumTieKN": 9.269267658429122,
-                "orthogonalShearShiftPerTensionBarKN": 2.3179971973241154,
-                "thinCellTorsionPerCornerKN": 0.06555948243342746,
-                "declaredNominalForceComparisonKN": 11.652824338186663,
-                "requiredStressAtComparisonFractionMPa": 111.99303106304053,
-                "basicPoorBondLengthMm": 159.9900443757722,
+                "fourCornerWitnessMaximumTieKN": 9.266746750494681,
+                "orthogonalShearShiftPerTensionBarKN": 2.3176376035041883,
+                "thinCellTorsionPerCornerKN": 0.06520244337158698,
+                "declaredNominalForceComparisonKN": 11.649586797370457,
+                "requiredStressAtComparisonFractionMPa": 111.96191568717333,
+                "basicPoorBondLengthMm": 159.94559383881904,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 43.46215386152315,
+                "bendPressureMandrelComparisonMm": 43.45007863469373,
                 "barDamageMandrelComparisonMm": 48.0,
                 "necessaryMandrelComparisonMm": 48.0,
                 "authoredEndMandrelMm": 100,
@@ -4097,16 +4097,16 @@
               },
               {
                 "cotTheta": 2.5,
-                "fourCornerWitnessMaximumTieKN": 9.269267658429122,
-                "orthogonalShearShiftPerTensionBarKN": 5.794992993310288,
-                "thinCellTorsionPerCornerKN": 0.16389870608356868,
-                "declaredNominalForceComparisonKN": 15.228159357822978,
-                "requiredStressAtComparisonFractionMPa": 146.35488140027957,
-                "basicPoorBondLengthMm": 209.07840200039936,
+                "fourCornerWitnessMaximumTieKN": 9.266746750494681,
+                "orthogonalShearShiftPerTensionBarKN": 5.794094008760471,
+                "thinCellTorsionPerCornerKN": 0.16300610842896746,
+                "declaredNominalForceComparisonKN": 15.22384686768412,
+                "requiredStressAtComparisonFractionMPa": 146.31343489528956,
+                "basicPoorBondLengthMm": 209.0191927075565,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 56.79726955709764,
+                "bendPressureMandrelComparisonMm": 56.78118503505374,
                 "barDamageMandrelComparisonMm": 48.0,
-                "necessaryMandrelComparisonMm": 56.79726955709764,
+                "necessaryMandrelComparisonMm": 56.78118503505374,
                 "authoredEndMandrelMm": 100,
                 "necessaryMandrelScreenPasses": true,
                 "bendPressureAccepted": false,
@@ -4140,12 +4140,12 @@
               ],
               "breadthMm": 250.0,
               "depthMm": 350.0,
-              "axialCompressionKN": 2.3438893620550516,
-              "shearYKN": -1.017723377249279,
-              "shearZKN": -12.670833552502,
-              "torsionKNm": 0.40149856638074366,
-              "bendingYKNm": 1.0928530785148223,
-              "bendingZKNm": -0.22417792363443842,
+              "axialCompressionKN": 2.3486673643710674,
+              "shearYKN": -1.0168693613648578,
+              "shearZKN": -12.67074660894296,
+              "torsionKNm": 0.4015123718392789,
+              "bendingYKNm": 1.0928633256070213,
+              "bendingZKNm": -0.2242273905700813,
               "signConvention": "Left-resultant interiorsection, positivecompression. Bothsides of pointloads, distributedsegmentboundaries and exactcomponentmomentstationarycuts; endpointcuts separate."
             },
             "actualStraightBarIntersections": [
@@ -4236,31 +4236,31 @@
                     -106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": -0.8706217170565504
+                  "axialCompressionKN": -0.8692040494696127
                 },
                 {
                   "uvMm": [
                     -106.0,
                     50.0
                   ],
-                  "axialCompressionKN": -3.1124009534009347
+                  "axialCompressionKN": -3.1114779551704257
                 },
                 {
                   "uvMm": [
                     106.0,
                     -50.0
                   ],
-                  "axialCompressionKN": 4.28434563442846
+                  "axialCompressionKN": 4.285811637355959
                 },
                 {
                   "uvMm": [
                     106.0,
                     50.0
                   ],
-                  "axialCompressionKN": 2.0425663980840763
+                  "axialCompressionKN": 2.0435377316551464
                 }
               ],
-              "maximumNecessaryTieTensionKN": 3.1124009534009347,
+              "maximumNecessaryTieTensionKN": 3.1114779551704257,
               "normalAndTwoMomentResidualKN_KNm": [
                 -4.440892098500626e-16,
                 0.0,
@@ -4271,14 +4271,14 @@
             "comparisons": [
               {
                 "cotTheta": 1,
-                "fourCornerWitnessMaximumTieKN": 3.1124009534009347,
-                "orthogonalShearShiftPerTensionBarKN": 3.4221392324378197,
-                "thinCellTorsionPerCornerKN": 1.0406220041446965,
-                "declaredNominalForceComparisonKN": 7.57516218998345,
-                "requiredStressAtComparisonFractionMPa": 72.80341227407567,
-                "basicPoorBondLengthMm": 104.00487467725095,
+                "fourCornerWitnessMaximumTieKN": 3.1114779551704257,
+                "orthogonalShearShiftPerTensionBarKN": 3.4219039925769543,
+                "thinCellTorsionPerCornerKN": 1.0406577857517356,
+                "declaredNominalForceComparisonKN": 7.574039733499115,
+                "requiredStressAtComparisonFractionMPa": 72.79262456285059,
+                "basicPoorBondLengthMm": 103.98946366121513,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 28.253482166391812,
+                "bendPressureMandrelComparisonMm": 28.2492956812094,
                 "barDamageMandrelComparisonMm": 48.0,
                 "necessaryMandrelComparisonMm": 48.0,
                 "authoredEndMandrelMm": 100,
@@ -4288,16 +4288,16 @@
               },
               {
                 "cotTheta": 2.5,
-                "fourCornerWitnessMaximumTieKN": 3.1124009534009347,
-                "orthogonalShearShiftPerTensionBarKN": 8.55534808109455,
-                "thinCellTorsionPerCornerKN": 2.6015550103617415,
-                "declaredNominalForceComparisonKN": 14.269304044857225,
-                "requiredStressAtComparisonFractionMPa": 137.13950925242773,
-                "basicPoorBondLengthMm": 195.91358464632532,
+                "fourCornerWitnessMaximumTieKN": 3.1114779551704257,
+                "orthogonalShearShiftPerTensionBarKN": 8.554759981442386,
+                "thinCellTorsionPerCornerKN": 2.6016444643793393,
+                "declaredNominalForceComparisonKN": 14.26788240099215,
+                "requiredStressAtComparisonFractionMPa": 137.12584610940584,
+                "basicPoorBondLengthMm": 195.89406587057977,
                 "conservativeAbMm": 46.0,
-                "bendPressureMandrelComparisonMm": 53.22097629688863,
+                "bendPressureMandrelComparisonMm": 53.21567391674396,
                 "barDamageMandrelComparisonMm": 48.0,
-                "necessaryMandrelComparisonMm": 53.22097629688863,
+                "necessaryMandrelComparisonMm": 53.21567391674396,
                 "authoredEndMandrelMm": 100,
                 "necessaryMandrelScreenPasses": true,
                 "bendPressureAccepted": false,
@@ -4328,33 +4328,33 @@
           ],
           "breadthMm": 250.0,
           "depthMm": 350.0,
-          "axialCompressionKN": -4.009840566417552,
-          "shearYKN": -0.665366470676851,
-          "shearZKN": -8.60662231861961,
-          "torsionKNm": -0.02529452395283451,
-          "bendingYKNm": -3.4491406452469113,
-          "bendingZKNm": 0.026408368814517188,
+          "axialCompressionKN": -4.005982484959532,
+          "shearYKN": -0.6645764771121385,
+          "shearZKN": -8.605973936904615,
+          "torsionKNm": -0.02515676915724117,
+          "bendingYKNm": -3.4487837282319185,
+          "bendingZKNm": 0.026265448383073816,
           "globalPhysicalEndWrenchKN_KNm": [
-            -0.665366470676851,
-            -4.009840566417552,
-            8.60662231861961,
-            -3.4491406452469113,
-            -0.02529452395283451,
-            -0.026408368814517188
+            -0.6645764771121385,
+            -4.005982484959532,
+            8.605973936904615,
+            -3.4487837282319185,
+            -0.02515676915724117,
+            -0.026265448383073816
           ]
         },
         "comparison": {
           "cotTheta": 2.5,
-          "fourCornerWitnessMaximumTieKN": 9.269267658429122,
-          "orthogonalShearShiftPerTensionBarKN": 5.794992993310288,
-          "thinCellTorsionPerCornerKN": 0.16389870608356868,
-          "declaredNominalForceComparisonKN": 15.228159357822978,
-          "requiredStressAtComparisonFractionMPa": 146.35488140027957,
-          "basicPoorBondLengthMm": 209.07840200039936,
+          "fourCornerWitnessMaximumTieKN": 9.266746750494681,
+          "orthogonalShearShiftPerTensionBarKN": 5.794094008760471,
+          "thinCellTorsionPerCornerKN": 0.16300610842896746,
+          "declaredNominalForceComparisonKN": 15.22384686768412,
+          "requiredStressAtComparisonFractionMPa": 146.31343489528956,
+          "basicPoorBondLengthMm": 209.0191927075565,
           "conservativeAbMm": 46.0,
-          "bendPressureMandrelComparisonMm": 56.79726955709764,
+          "bendPressureMandrelComparisonMm": 56.78118503505374,
           "barDamageMandrelComparisonMm": 48.0,
-          "necessaryMandrelComparisonMm": 56.79726955709764,
+          "necessaryMandrelComparisonMm": 56.78118503505374,
           "authoredEndMandrelMm": 100,
           "necessaryMandrelScreenPasses": true,
           "bendPressureAccepted": false,
@@ -4402,45 +4402,45 @@
               {
                 "axis": "X",
                 "fixedSign": -1,
-                "forceKN": 3.12853759969853,
+                "forceKN": 3.1287813383619723,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.15560069488777326,
-                "requiredStressAtComparisonFractionMPa": 67.65247603816228,
-                "basicPoorBondLengthMm": 64.43092956015455,
+                "necessarySteelOnlyRatio": 0.15561281745436994,
+                "requiredStressAtComparisonFractionMPa": 67.65774671929128,
+                "basicPoorBondLengthMm": 64.43594925646788,
                 "anchorageAccepted": false
               },
               {
                 "axis": "X",
                 "fixedSign": 1,
-                "forceKN": 5.033607380128332,
+                "forceKN": 5.033983483428504,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.2503510925410216,
-                "requiredStressAtComparisonFractionMPa": 108.84830110479199,
-                "basicPoorBondLengthMm": 103.66504867123047,
+                "necessarySteelOnlyRatio": 0.25036979838456397,
+                "requiredStressAtComparisonFractionMPa": 108.85643408024521,
+                "basicPoorBondLengthMm": 103.67279436213829,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": -1,
-                "forceKN": 10.189295785929888,
+                "forceKN": 10.190041826737465,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.5067739971738001,
-                "requiredStressAtComparisonFractionMPa": 220.33652051034787,
-                "basicPoorBondLengthMm": 209.84430524795033,
+                "necessarySteelOnlyRatio": 0.5068111021995108,
+                "requiredStressAtComparisonFractionMPa": 220.35265313022205,
+                "basicPoorBondLengthMm": 209.85966964783051,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": 1,
-                "forceKN": 10.241516107784214,
+                "forceKN": 10.24233712914253,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.5093712229091019,
-                "requiredStressAtComparisonFractionMPa": 221.46574909091387,
-                "basicPoorBondLengthMm": 210.9197610389656,
+                "necessarySteelOnlyRatio": 0.5094120571614644,
+                "requiredStressAtComparisonFractionMPa": 221.48350311368017,
+                "basicPoorBondLengthMm": 210.93666963207633,
                 "anchorageAccepted": false
               }
             ]
@@ -4483,45 +4483,45 @@
               {
                 "axis": "X",
                 "fixedSign": -1,
-                "forceKN": 0.007194757237890777,
+                "forceKN": 0.00732499724053437,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.000357837868361409,
-                "requiredStressAtComparisonFractionMPa": 0.15558168189626478,
-                "basicPoorBondLengthMm": 0.14817303037739502,
+                "necessarySteelOnlyRatio": 0.00036431547467673063,
+                "requiredStressAtComparisonFractionMPa": 0.15839803246814377,
+                "basicPoorBondLengthMm": 0.15085526901727978,
                 "anchorageAccepted": false
               },
               {
                 "axis": "X",
                 "fixedSign": 1,
-                "forceKN": 0.005004449726696488,
-                "oppositeNodeResidualKN": 8.673617379884035e-19,
+                "forceKN": 0.005087697840733069,
+                "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.0002489009098308221,
-                "requiredStressAtComparisonFractionMPa": 0.10821778688296613,
-                "basicPoorBondLengthMm": 0.10306455893615821,
+                "necessarySteelOnlyRatio": 0.000253041331347072,
+                "requiredStressAtComparisonFractionMPa": 0.11001797015090085,
+                "basicPoorBondLengthMm": 0.10477901919133414,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": -1,
-                "forceKN": 0.009121257436111991,
+                "forceKN": 0.00926193133617511,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.00045365412755341597,
-                "requiredStressAtComparisonFractionMPa": 0.19724092502322432,
-                "basicPoorBondLengthMm": 0.1878485000221184,
+                "necessarySteelOnlyRatio": 0.00046065067335312245,
+                "requiredStressAtComparisonFractionMPa": 0.2002829014578793,
+                "basicPoorBondLengthMm": 0.1907456204360755,
                 "anchorageAccepted": false
               },
               {
                 "axis": "Y",
                 "fixedSign": 1,
-                "forceKN": 0.031168713034872866,
+                "forceKN": 0.03175660679007044,
                 "oppositeNodeResidualKN": 0.0,
                 "nominalSingleLegSteelOnlyCapacityKN": 20.106192982974676,
-                "necessarySteelOnlyRatio": 0.0015502046091602523,
-                "requiredStressAtComparisonFractionMPa": 0.6740020039827184,
-                "basicPoorBondLengthMm": 0.6419066704597317,
+                "necessarySteelOnlyRatio": 0.0015794440457704243,
+                "requiredStressAtComparisonFractionMPa": 0.6867148025088802,
+                "basicPoorBondLengthMm": 0.654014097627505,
                 "anchorageAccepted": false
               }
             ]

@@ -6,21 +6,21 @@
     "project/str/studies/floor-section-cuts-inputs.json": "9c767245298e51e98aeebe9c7841ce945ba6c24f31005371ce47b1a84a0678da"
   },
   "methodSourceSHA256": {
-    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
-    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+    "project/str/studies/current-house-grid.json": "a87fa231711a90da55765d12891b46c21c17e32cd710ad760a31a526edeebe74",
+    "project/str/studies/current-house-lateral.json": "08b628da799ae0f9b79f5b1771e26538101924f06011afe49af78c2d047c8d06",
     "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
-    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+    "project/str/studies/floor-portal-monolithic-drag.json": "99277331db906731b19b41c24dbbd1a0eece2893a0af8ef82e23cb84ebc22e0e",
     "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
     "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
-    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/had/studies/water-replan.json": "25bdfea7a5b826a3944ac435347767f1c0c2fd644f919d68c23a15792ec63b82",
     "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
     "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
     "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
-    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+    "project/str/studies/current-house-head-actions.json": "745576efae91d2580f63057988488bdde022718e6a90e660073a5504f5dda5e8",
     "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
     "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
     "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
-    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "project/mat/studies/whole-house-service-baseline.json": "d9da539854fcad5e95b8ae3c8bcda16cbe6c6a479962d594d0b2b4ae4eb7a5ad",
     "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
     "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
     "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
@@ -42,8 +42,8 @@
     "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
     "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
     "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
-    "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
-    "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+    "project/str/studies/current-house-welded-network.json": "dd3f1ad0e5e33408f8863bc7bec8ca4cbe7ea8c3c9a6333b904f792e041fce2e",
+    "project/str/studies/current-house-welded-heel.json": "840bf717e557b88dd5e94b24ea5d5304a37fc2cc711dfd5d1c0ab46c20f1573b",
     "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
     "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
     "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
@@ -65,7 +65,7 @@
     "project/str/studies/finite_mapped_frame.py": "04a6a1b45d455c13d6b8728cda12eaa47c7f2252e05dae7ea1c3c6f8fe91731a",
     "project/str/studies/grid_origin_recovery.py": "c75b239227dcc0be248f54015330e90bc8b193e4de31393652e355c06d95a5bc",
     "project/str/studies/fixed_normal_experiment.py": "1c93c7fa0be3c4aad78b8681caf5158a785ad3639d769a2465f3be4f2100c24a",
-    "project/str/studies/fixed-normal-experiment-inputs.json": "7f0d04fd4552abca8aabb1d72deae6ff6a75fbc7e04dbda507f26d41878f51e3",
+    "project/str/studies/fixed-normal-experiment-inputs.json": "4aac1265a36762b27ef5ac789919d1ec5876bbbbaab3613a9ad2ada6c54bacef",
     "project/str/studies/four_l_joint_observer.py": "adb94b4ae63e83e409f5323b01d252a914591eb61bdd12b3af2ec27b6586304b",
     "compiler/reference-house/current-design/structural-floor-cuts.ts": "07da46f924013115ad45741443732aed3b6a6db9ccd0b9e38d1f427b7a9d4b85",
     "project/str/studies/floor-section-cuts-inputs.json": "9c767245298e51e98aeebe9c7841ce945ba6c24f31005371ce47b1a84a0678da"
@@ -73,15 +73,15 @@
   "captures": [
     {
       "file": "v500.full.json",
-      "fullSHA256": "e9effb2eef951bcbde518ecf263c7e05443f92a4ad6bc5e5721aac067b06c7de"
+      "fullSHA256": "306c0bc996c99fdd20f82bb3e4c29afb86de1ba4372d663dbcd89552aa734ef8"
     },
     {
       "file": "v250.full.json",
-      "fullSHA256": "c469fb6f2be513bbb4760c862d773d6ceef30c66fba1ecff991239385dc2870e"
+      "fullSHA256": "32860fd54f70294d7f54ef16d1de2715ee1595cf05ee13395a361380c4de8c0b"
     }
   ],
-  "fixedNormalLedgerSHA256": "7bdd8940c0fda5b0f64997bcac1cfecc675103c7bce225b242ddf21702d6d901",
-  "physicalBodyLedgerSHA256": "6a1448e5faa0c48e3182be31adb4a0fbf35abdb42d08f346310aff2d182e0826",
+  "fixedNormalLedgerSHA256": "288db285e4eae18683ae36bf4ce01b83ce6d13eec04e5b0c9890b307b8ae4200",
+  "physicalBodyLedgerSHA256": "65350ecc2a4dc35d70d6d5e7f7c9be9bf067ace8be185411a433852ac9ee8d89",
   "controls": [
     {
       "pitchMm": 500,
@@ -89,9 +89,9 @@
         {
           "id": "P01",
           "reactionKN_KNm": [
-            -105.54211863447935,
-            -78.17685291958612,
-            284.430879625317,
+            -105.46044013950527,
+            -78.10225461501001,
+            284.33841717221185,
             0,
             0,
             0
@@ -100,9 +100,9 @@
         {
           "id": "P02",
           "reactionKN_KNm": [
-            95.94188701173319,
-            2.6296542193755275,
-            -25.50451482440658,
+            95.88088564097716,
+            2.6280650202322433,
+            -25.471368730292536,
             0,
             0,
             0
@@ -111,9 +111,9 @@
         {
           "id": "P03",
           "reactionKN_KNm": [
-            0.1301981372510399,
-            74.67716004176626,
-            -15.401611723726774,
+            0.12972601209301526,
+            74.62682977309645,
+            -15.374179094537467,
             0,
             0,
             0
@@ -122,9 +122,9 @@
         {
           "id": "P04",
           "reactionKN_KNm": [
-            -470.84129321106826,
-            -305.99715773878717,
-            84.07280799603404,
+            -470.55328599835616,
+            -306.29698566183197,
+            83.58183409886618,
             0,
             0,
             0
@@ -133,9 +133,9 @@
         {
           "id": "P05",
           "reactionKN_KNm": [
-            277.2651842750009,
-            2.4316451787244864,
-            135.4647537955058,
+            277.09136555391075,
+            2.428617122928408,
+            135.38973506254334,
             0,
             0,
             0
@@ -144,9 +144,9 @@
         {
           "id": "P06",
           "reactionKN_KNm": [
-            -0.5962751620788751,
-            213.71778181514145,
-            -75.62963107472804,
+            -0.6084083735362071,
+            212.51138896422776,
+            -75.21261485249651,
             0,
             0,
             0
@@ -155,9 +155,9 @@
         {
           "id": "P07",
           "reactionKN_KNm": [
-            -244.4609609698621,
-            -433.736867725204,
-            93.38793284745596,
+            -244.40611527617062,
+            -433.59100399535043,
+            93.43893398981514,
             0,
             0,
             0
@@ -166,9 +166,9 @@
         {
           "id": "P08",
           "reactionKN_KNm": [
-            183.1007834811239,
-            6.282906752598796,
-            -64.53614564941986,
+            183.08582094030854,
+            6.282838405793752,
+            -64.52762278105703,
             0,
             0,
             0
@@ -177,9 +177,9 @@
         {
           "id": "P09",
           "reactionKN_KNm": [
-            5.688447149383926,
-            259.265776140272,
-            161.32674385280197,
+            5.689036258550239,
+            259.1773129234256,
+            161.27852807643185,
             0,
             0,
             0
@@ -188,9 +188,9 @@
         {
           "id": "P10",
           "reactionKN_KNm": [
-            -155.09132981166786,
-            -203.90991038196188,
-            -67.00099428406372,
+            -155.60469021947608,
+            -205.11114019993397,
+            -66.70881906826011,
             0,
             0,
             0
@@ -199,9 +199,9 @@
         {
           "id": "P11",
           "reactionKN_KNm": [
-            132.6278168000809,
-            2.3412228724066875,
-            64.3537341833522,
+            133.83845400966723,
+            1.9061892996667762,
+            64.85413201965855,
             0,
             0,
             0
@@ -210,9 +210,9 @@
         {
           "id": "P12",
           "reactionKN_KNm": [
-            -2.3164987329710294,
-            73.20119491666202,
-            153.524461447726,
+            -4.161045265551998,
+            69.34990035744158,
+            153.09509150369774,
             0,
             0,
             0
@@ -221,9 +221,9 @@
         {
           "id": "P13",
           "reactionKN_KNm": [
-            40.953054020707796,
-            36.26171410860846,
-            104.33095395479879,
+            40.959714071509005,
+            36.233603912698605,
+            104.33600562985099,
             0,
             0,
             0
@@ -232,9 +232,9 @@
         {
           "id": "P14",
           "reactionKN_KNm": [
-            17.465297241163732,
-            64.13990238950927,
-            37.797479586406524,
+            17.466500558170583,
+            64.11761375882291,
+            37.80214138400194,
             0,
             0,
             0
@@ -243,9 +243,9 @@
         {
           "id": "P15",
           "reactionKN_KNm": [
-            -0.6153064266504292,
-            29.708726165342583,
-            74.49802781424306,
+            -0.6149713599398312,
+            29.69138552961857,
+            74.49726475567911,
             0,
             0,
             0
@@ -254,9 +254,9 @@
         {
           "id": "P16",
           "reactionKN_KNm": [
-            53.196370059948606,
-            107.2141282907791,
-            152.47364348930597,
+            53.19444869671668,
+            107.17187412612977,
+            152.45879317493564,
             0,
             0,
             0
@@ -265,9 +265,9 @@
         {
           "id": "P17",
           "reactionKN_KNm": [
-            -34.48358006041278,
-            84.10708730043635,
-            95.0669722059404,
+            -34.59872832378106,
+            82.76487120657505,
+            95.08285587027281,
             0,
             0,
             0
@@ -276,9 +276,9 @@
         {
           "id": "P18",
           "reactionKN_KNm": [
-            -62.552431634927615,
-            4.396639957887004,
-            124.31487133758205,
+            -62.408959097538755,
+            1.4448216002079022,
+            123.16816420541812,
             0,
             0,
             0
@@ -287,9 +287,9 @@
         {
           "id": "P19",
           "reactionKN_KNm": [
-            -45.222199614194665,
-            188.51524747414157,
-            151.3978189386247,
+            -58.876477350891165,
+            199.66201621401547,
+            164.93987423085224,
             0,
             0,
             0
@@ -298,9 +298,9 @@
         {
           "id": "P20",
           "reactionKN_KNm": [
-            31.48778971908284,
-            -0.8558302931193125,
-            33.264652629360334,
+            31.456164547845546,
+            -0.8547436824594477,
+            33.26118385503758,
             0,
             0,
             0
@@ -309,9 +309,9 @@
         {
           "id": "P21",
           "reactionKN_KNm": [
-            53.87888581536103,
-            4.120147014672647,
-            48.45560444545042,
+            53.84650410940225,
+            4.124744334659654,
+            48.459790570714944,
             0,
             0,
             0
@@ -320,9 +320,9 @@
         {
           "id": "P22",
           "reactionKN_KNm": [
-            60.37408562456585,
-            56.53331773578009,
-            108.07119178881524,
+            60.33428720859358,
+            56.519526114279444,
+            108.05328681085717,
             0,
             0,
             0
@@ -331,9 +331,9 @@
         {
           "id": "P23",
           "reactionKN_KNm": [
-            120.829266550206,
-            44.637630730427034,
-            141.3874152319509,
+            120.74758725551273,
+            44.39891831976573,
+            141.28138142357483,
             0,
             0,
             0
@@ -342,9 +342,9 @@
         {
           "id": "P24",
           "reactionKN_KNm": [
-            104.13117315787537,
-            -30.099508289494004,
-            43.706597360439645,
+            104.13040256810334,
+            -30.096520830496196,
+            43.714420653531064,
             0,
             0,
             0
@@ -353,9 +353,9 @@
         {
           "id": "P25",
           "reactionKN_KNm": [
-            0.6731756752736064,
-            -53.00729200498066,
-            92.55897824732509,
+            0.7356143675785809,
+            -52.9756340607166,
+            92.57267181974743,
             0,
             0,
             0
@@ -364,9 +364,9 @@
         {
           "id": "P26",
           "reactionKN_KNm": [
-            -37.73411475413994,
-            -53.42842126267459,
-            159.12492959968455,
+            -37.68143804880988,
+            -53.09170035053533,
+            159.2951443113646,
             0,
             0,
             0
@@ -375,9 +375,9 @@
         {
           "id": "P27",
           "reactionKN_KNm": [
-            82.18191527888203,
-            -2.1424922713471286,
-            56.83173211141329,
+            82.82429848361522,
+            -2.166854065852357,
+            56.92909524622226,
             0,
             0,
             0
@@ -386,9 +386,9 @@
         {
           "id": "P28",
           "reactionKN_KNm": [
-            -5.66944398962287,
-            0.6826179242175723,
-            121.03195896771666,
+            -5.1060352453132065,
+            0.7290399033115165,
+            120.91344512359456,
             0,
             0,
             0
@@ -397,9 +397,9 @@
         {
           "id": "P29",
           "reactionKN_KNm": [
-            -9.751813649553013,
-            56.396876365235514,
-            85.13212748062486,
+            -9.754794870657767,
+            56.367850285989526,
+            85.1332827007158,
             0,
             0,
             0
@@ -408,9 +408,9 @@
         {
           "id": "P30",
           "reactionKN_KNm": [
-            -50.62692438534479,
-            9.199342995772849,
-            257.4408054324618,
+            -49.04141196539954,
+            9.49829960843225,
+            259.1564884149386,
             0,
             0,
             0
@@ -419,9 +419,9 @@
         {
           "id": "P31",
           "reactionKN_KNm": [
-            11.808608547176336,
-            52.493638621870005,
-            103.18537111425339,
+            11.981236313567525,
+            52.711056883102344,
+            103.3255400365338,
             0,
             0,
             0
@@ -430,9 +430,9 @@
         {
           "id": "P32",
           "reactionKN_KNm": [
-            -1.596534533370067,
-            -6.121105640170872,
-            54.19235416673944,
+            -1.5992225778948077,
+            -6.131001674503582,
+            54.19083669142698,
             0,
             0,
             0
@@ -441,9 +441,9 @@
         {
           "id": "P33",
           "reactionKN_KNm": [
-            -0.04007509711786006,
-            14.558563697839098,
-            33.46627745556633,
+            -0.04077233521428436,
+            14.5485643492636,
+            33.46360334929021,
             0,
             0,
             0
@@ -452,9 +452,9 @@
         {
           "id": "P34",
           "reactionKN_KNm": [
-            24.469446421090517,
-            -5.553277499983455,
-            56.692940031662026,
+            24.527402760086353,
+            -5.559911106202087,
+            56.765694415230236,
             0,
             0,
             0
@@ -463,9 +463,9 @@
         {
           "id": "P35",
           "reactionKN_KNm": [
-            2.173104502514878,
-            23.38122670640206,
-            70.04972153327994,
+            2.206493783952205,
+            23.478710154262828,
+            70.10211508786175,
             0,
             0,
             0
@@ -474,9 +474,9 @@
         {
           "id": "P36",
           "reactionKN_KNm": [
-            0.5688757854713781,
-            3.415373909296221,
-            36.87718931034898,
+            0.5368124029656518,
+            3.5928623065798497,
+            36.95741130534685,
             0,
             0,
             0
@@ -485,9 +485,9 @@
         {
           "id": "P37",
           "reactionKN_KNm": [
-            13.72411382244852,
-            -18.643414943618577,
-            -16.955591586773757,
+            14.2490100031738,
+            -19.787080037697947,
+            -18.512087362272496,
             0,
             0,
             0
@@ -496,9 +496,9 @@
         {
           "id": "P38",
           "reactionKN_KNm": [
-            -14.917547512320043,
-            -1.0299791279752453,
-            52.42126127640883,
+            -14.906451351938895,
+            -1.0340661785416292,
+            52.42481403792303,
             0,
             0,
             0
@@ -507,9 +507,9 @@
         {
           "id": "P39",
           "reactionKN_KNm": [
-            4.994132226838309,
-            0.6506828599167838,
-            10.97422840990712,
+            5.00672539032087,
+            0.655285575126622,
+            10.972404979696293,
             0,
             0,
             0
@@ -518,9 +518,9 @@
         {
           "id": "P40",
           "reactionKN_KNm": [
-            5.78496012630224,
-            0.10437769259375429,
-            37.86029182087499,
+            5.817010585967216,
+            0.13321641579910404,
+            37.8860657289217,
             0,
             0,
             0
@@ -529,9 +529,9 @@
         {
           "id": "P41",
           "reactionKN_KNm": [
-            18.40981205807243,
-            -63.002602253349345,
-            141.63286784718642,
+            18.389603855798967,
+            -63.747560446350015,
+            141.4867252011785,
             0,
             0,
             0
@@ -540,9 +540,9 @@
         {
           "id": "P42",
           "reactionKN_KNm": [
-            11.825479732331232,
-            14.03614073684336,
-            115.4359999980589,
+            11.830247212297657,
+            12.911839141001074,
+            115.46549704819655,
             0,
             0,
             0
@@ -551,9 +551,9 @@
         {
           "id": "P43",
           "reactionKN_KNm": [
-            59.92733897957598,
-            -73.50786726626269,
-            138.02326311763284,
+            60.32999144632546,
+            -75.51387523235005,
+            137.72285791583906,
             0,
             0,
             0
@@ -562,9 +562,9 @@
         {
           "id": "P44",
           "reactionKN_KNm": [
-            80.53081139206031,
-            100.78644218296003,
-            175.5702798028903,
+            91.23064646122586,
+            105.08991354400162,
+            180.2909824209181,
             0,
             0,
             0
@@ -573,9 +573,9 @@
         {
           "id": "P45",
           "reactionKN_KNm": [
-            -30.34233403552357,
-            17.956863690224594,
-            103.42408389108678,
+            -30.344505130387116,
+            17.951005059622776,
+            103.42455049684455,
             0,
             0,
             0
@@ -584,9 +584,9 @@
         {
           "id": "P46",
           "reactionKN_KNm": [
-            -0.014125772607141818,
-            -24.75276204080555,
-            71.67921362139487,
+            -0.014239232180127404,
+            -24.75607274518051,
+            71.67833216519708,
             0,
             0,
             0
@@ -595,9 +595,9 @@
         {
           "id": "P47",
           "reactionKN_KNm": [
-            -41.17676751822908,
-            46.32670527722715,
-            141.0598264339965,
+            -41.1712882907109,
+            46.32132671719564,
+            141.06446399310207,
             0,
             0,
             0
@@ -606,9 +606,9 @@
         {
           "id": "P48",
           "reactionKN_KNm": [
-            -13.184845309104478,
-            2.848540446215534,
-            66.26746757999807,
+            -13.186621032847166,
+            2.844098053336324,
+            66.26966341316377,
             0,
             0,
             0
@@ -617,9 +617,9 @@
         {
           "id": "P49",
           "reactionKN_KNm": [
-            -2.3597762551739674,
-            -7.313182311872276,
-            42.63007293567565,
+            -2.3576843158897014,
+            -7.314361559631093,
+            42.62815953491006,
             0,
             0,
             0
@@ -628,9 +628,9 @@
         {
           "id": "P50",
           "reactionKN_KNm": [
-            20.74384796612462,
-            15.05751485874586,
-            48.89330346916198,
+            20.74229729961408,
+            15.060904090596129,
+            48.90163097640554,
             0,
             0,
             0
@@ -639,9 +639,9 @@
         {
           "id": "P51",
           "reactionKN_KNm": [
-            -23.41201009752423,
-            -4.936881629003558,
-            112.75991851718855,
+            -23.417754391199338,
+            -4.939058612405578,
+            112.76729551019191,
             0,
             0,
             0
@@ -650,9 +650,9 @@
         {
           "id": "P52",
           "reactionKN_KNm": [
-            24.408988037097323,
-            -59.75151202941079,
-            92.73869096085009,
+            24.403594822433522,
+            -59.75479057587679,
+            92.7413689975706,
             0,
             0,
             0
@@ -661,7 +661,7 @@
       ],
       "sectionCuts": {
         "schema": "str-physical-floor-section-cuts/1",
-        "rawPointEnvelopeKNmPerM": 107.241754570358,
+        "rawPointEnvelopeKNmPerM": 107.1970885705824,
         "localStressConvergenceProven": false,
         "stripResistanceAccepted": false,
         "cuts": [
@@ -676,9 +676,9 @@
             "grossWidthMm": 3000,
             "materialWidthMm": 3000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 20.568247452698873,
-            "signedTwistingMomentKNm": 9.166842067298868,
-            "absoluteBendingPlusTwistingKNm": 32.70578841826494,
+            "signedNormalMomentKNm": 20.559069838002046,
+            "signedTwistingMomentKNm": 9.160196981527543,
+            "absoluteBendingPlusTwistingKNm": 32.69131973145773,
             "intervals": [
               {
                 "cellIndex": 3,
@@ -691,12 +691,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -5.689730645507695e-15,
-                  -5.689730645507696e-15
+                  0,
+                  0
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": -3.982811451855388e-16,
-                "absoluteBendingPlusTwistingKNm": 3.982811451855388e-16
+                "signedTwistingMomentKNm": 0,
+                "absoluteBendingPlusTwistingKNm": 0
               },
               {
                 "cellIndex": 61,
@@ -709,12 +709,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -5.689730645507695e-15,
-                  -5.689730645507696e-15
+                  0,
+                  0
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": -3.982811451855388e-16,
-                "absoluteBendingPlusTwistingKNm": 3.982811451855388e-16
+                "signedTwistingMomentKNm": 0,
+                "absoluteBendingPlusTwistingKNm": 0
               },
               {
                 "cellIndex": 119,
@@ -723,16 +723,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -0.2521494680631825,
-                  -0.6320592954916286
+                  -0.25202823773527594,
+                  -0.6317681127864597
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.3301148353036092,
-                  0.3021233759929942
+                  0.3299924769097101,
+                  0.3020211363664571
                 ],
-                "signedNormalMomentKNm": -0.006631565726661084,
-                "signedTwistingMomentKNm": 0.004741786584724525,
-                "absoluteBendingPlusTwistingKNm": 0.011373352311385608
+                "signedNormalMomentKNm": -0.006628472628913017,
+                "signedTwistingMomentKNm": 0.004740102099571254,
+                "absoluteBendingPlusTwistingKNm": 0.011368574728484272
               },
               {
                 "cellIndex": 177,
@@ -741,16 +741,16 @@
                   462.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -0.4810204320295998,
-                  -1.3154495308647283
+                  -0.480797642322383,
+                  -1.3148456085500033
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.1960444725089141,
-                  0.26209243934462484
+                  0.19597645550773024,
+                  0.2620147178465279
                 ],
-                "signedNormalMomentKNm": -0.04042057416512238,
-                "signedTwistingMomentKNm": 0.010308080516704626,
-                "absoluteBendingPlusTwistingKNm": 0.05072865468182701
+                "signedNormalMomentKNm": -0.04040197314462869,
+                "signedTwistingMomentKNm": 0.010304801400470808,
+                "absoluteBendingPlusTwistingKNm": 0.0507067745450995
               },
               {
                 "cellIndex": 215,
@@ -759,16 +759,16 @@
                   487.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -1.1624054837514037,
-                  -1.403509395311774
+                  -1.1618707449534835,
+                  -1.402859548595899
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.21014203133959147,
-                  0.33326909532294247
+                  0.2100848792186244,
+                  0.3331659140124392
                 ],
-                "signedNormalMomentKNm": -0.032073935988289726,
-                "signedTwistingMomentKNm": 0.006792639083281674,
-                "absoluteBendingPlusTwistingKNm": 0.0388665750715714
+                "signedNormalMomentKNm": -0.03205912866936728,
+                "signedTwistingMomentKNm": 0.006790634915388296,
+                "absoluteBendingPlusTwistingKNm": 0.03884976358475558
               },
               {
                 "cellIndex": 253,
@@ -777,16 +777,16 @@
                   647.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -1.1400964772725763,
-                  1.2027361701927868
+                  -1.1395561402628058,
+                  1.2023171630955107
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.07634139393571573,
-                  1.2853334935508163
+                  0.07635237073859433,
+                  1.284816230535374
                 ],
-                "signedNormalMomentKNm": 0.005011175433616835,
-                "signedTwistingMomentKNm": 0.10893399099892256,
-                "absoluteBendingPlusTwistingKNm": 0.202714288129427
+                "signedNormalMomentKNm": 0.005020881826616392,
+                "signedTwistingMomentKNm": 0.10889348810191747,
+                "absoluteBendingPlusTwistingKNm": 0.20263569878597115
               },
               {
                 "cellIndex": 290,
@@ -795,16 +795,16 @@
                   955
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.8931901031783728,
-                  12.548663627748969
+                  0.89287149427004,
+                  12.543288805815568
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  1.8695212945860402,
-                  5.129354690559406
+                  1.8687482634149508,
+                  5.127132103728725
                 ],
-                "signedNormalMomentKNm": 2.0666850111300787,
-                "signedTwistingMomentKNm": 1.0760771827161124,
-                "absoluteBendingPlusTwistingKNm": 3.142762193846191
+                "signedNormalMomentKNm": 2.065809646138162,
+                "signedTwistingMomentKNm": 1.0756166064483401,
+                "absoluteBendingPlusTwistingKNm": 3.141426252586502
               },
               {
                 "cellIndex": 328,
@@ -813,16 +813,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  13.719825274558296,
-                  26.8452004375592
+                  13.714019709854355,
+                  26.83340571163184
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.672715448487226,
-                  10.035247254007565
+                  6.6698075265263945,
+                  10.03076536210611
                 ],
-                "signedNormalMomentKNm": 6.236872703238065,
-                "signedTwistingMomentKNm": 2.568849265508574,
-                "absoluteBendingPlusTwistingKNm": 8.805721968746639
+                "signedNormalMomentKNm": 6.2341666585535025,
+                "signedTwistingMomentKNm": 2.5677130816272475,
+                "absoluteBendingPlusTwistingKNm": 8.80187974018075
               },
               {
                 "cellIndex": 366,
@@ -831,16 +831,16 @@
                   1537.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  32.11531928363182,
-                  14.812163880460208
+                  32.10152879725693,
+                  14.80578667644524
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  18.64596692337783,
-                  13.8738033779684
+                  18.637319931067005,
+                  13.86660685634064
                 ],
-                "signedNormalMomentKNm": 6.452528935062654,
-                "signedTwistingMomentKNm": 4.471468416435107,
-                "absoluteBendingPlusTwistingKNm": 10.92399735149776
+                "signedNormalMomentKNm": 6.449755877634049,
+                "signedTwistingMomentKNm": 4.469289933268551,
+                "absoluteBendingPlusTwistingKNm": 10.919045810902599
               },
               {
                 "cellIndex": 404,
@@ -849,16 +849,16 @@
                   1812.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  11.590909842506505,
-                  7.602431608185979
+                  11.585479687771482,
+                  7.598946246809886
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.678453850878922,
-                  5.0982499127940075
+                  6.6739844493271585,
+                  5.094367151297203
                 ],
-                "signedNormalMomentKNm": 2.639084449470217,
-                "signedTwistingMomentKNm": 1.619296767505028,
-                "absoluteBendingPlusTwistingKNm": 4.258381216975245
+                "signedNormalMomentKNm": 2.6378585660049385,
+                "signedTwistingMomentKNm": 1.6181483450858498,
+                "absoluteBendingPlusTwistingKNm": 4.256006911090788
               },
               {
                 "cellIndex": 442,
@@ -867,16 +867,16 @@
                   2067.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  6.3060239257592166,
-                  4.564542867361754
+                  6.30287729009917,
+                  4.562311347390805
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  3.0520567466662962,
-                  1.7226148252809783
+                  3.049014241327004,
+                  1.7201629026139105
                 ],
-                "signedNormalMomentKNm": 1.3859972661229238,
-                "signedTwistingMomentKNm": 0.6087706254232775,
-                "absoluteBendingPlusTwistingKNm": 1.9947678915462013
+                "signedNormalMomentKNm": 1.3853115512799719,
+                "signedTwistingMomentKNm": 0.6080700858524666,
+                "absoluteBendingPlusTwistingKNm": 1.9933816371324384
               },
               {
                 "cellIndex": 477,
@@ -885,16 +885,16 @@
                   2177.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.6959620432449913,
-                  3.387897390306035
+                  3.6940294663805693,
+                  3.386148021219255
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.6571661425609355,
-                  0.306782420001379
+                  0.6552073170252869,
+                  0.3049900591693944
                 ],
-                "signedNormalMomentKNm": 0.3896122688453065,
-                "signedTwistingMomentKNm": 0.0530171709409273,
-                "absoluteBendingPlusTwistingKNm": 0.44262943978623376
+                "signedNormalMomentKNm": 0.38940976181799036,
+                "signedTwistingMomentKNm": 0.052810855690707474,
+                "absoluteBendingPlusTwistingKNm": 0.44222061750869784
               },
               {
                 "cellIndex": 512,
@@ -903,16 +903,16 @@
                   2212.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.089416073749207,
-                  3.014261554387864
+                  3.0877752374802565,
+                  3.012669298266276
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.046596618998820685,
-                  -0.04281726242245569
+                  0.04492808526310916,
+                  -0.04444082570111767
                 ],
-                "signedNormalMomentKNm": 0.10681435849239874,
-                "signedTwistingMomentKNm": 0.00006613874008638742,
-                "absoluteBendingPlusTwistingKNm": 0.10759812773490175
+                "signedNormalMomentKNm": 0.10675777937556434,
+                "signedTwistingMomentKNm": 0.000008527042334851107,
+                "absoluteBendingPlusTwistingKNm": 0.10753978059218525
               },
               {
                 "cellIndex": 547,
@@ -921,16 +921,16 @@
                   2495
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.5544938816320277,
-                  2.114744881382806
+                  2.5530839760853943,
+                  2.1136311613612353
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.410813988241807,
-                  -0.9135486580161964
+                  -0.41223323282032387,
+                  -0.9146706618418361
                 ],
-                "signedNormalMomentKNm": 0.6595299752758452,
-                "signedTwistingMomentKNm": -0.18706622378394297,
-                "absoluteBendingPlusTwistingKNm": 0.8465961990597882
+                "signedNormalMomentKNm": 0.6591735131643365,
+                "signedTwistingMomentKNm": -0.1874251751210301,
+                "absoluteBendingPlusTwistingKNm": 0.8465986882853666
               },
               {
                 "cellIndex": 585,
@@ -939,16 +939,16 @@
                   2777.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.4759570072606663,
-                  1.2026638757624508
+                  1.4751481129212376,
+                  1.2020043549961459
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.2953185169630452,
-                  -1.487523730557145
+                  -1.29616070315591,
+                  -1.488175756115012
                 ],
-                "signedNormalMomentKNm": 0.37835519972701526,
-                "signedTwistingMomentKNm": -0.3930764674622268,
-                "absoluteBendingPlusTwistingKNm": 0.771431667189242
+                "signedNormalMomentKNm": 0.3781477860933304,
+                "signedTwistingMomentKNm": -0.3932875248720177,
+                "absoluteBendingPlusTwistingKNm": 0.771435310965348
               },
               {
                 "cellIndex": 623,
@@ -957,16 +957,16 @@
                   2817.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.9553283801387269,
-                  0.924682930239189
+                  0.9548262929696544,
+                  0.9241926499013235
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.5970688838203482,
-                  -1.6089886578987587
+                  -1.5976024477106847,
+                  -1.6095018560701675
                 ],
-                "signedNormalMomentKNm": 0.03760022620755832,
-                "signedTwistingMomentKNm": -0.06412115083438213,
-                "absoluteBendingPlusTwistingKNm": 0.10172137704194045
+                "signedNormalMomentKNm": 0.037580378857419564,
+                "signedTwistingMomentKNm": -0.06414208607561704,
+                "absoluteBendingPlusTwistingKNm": 0.1017224649330366
               },
               {
                 "cellIndex": 646,
@@ -975,16 +975,16 @@
                   2902.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.8659105081369359,
-                  0.8071431398756189
+                  0.865473565044141,
+                  0.8067240269230405
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6331414195303278,
-                  -1.6488269366842498
+                  -1.6336159558512704,
+                  -1.6492609984169844
                 ],
-                "signedNormalMomentKNm": 0.07110478004053358,
-                "signedTwistingMomentKNm": -0.13948365513911956,
-                "absoluteBendingPlusTwistingKNm": 0.21058843517965314
+                "signedNormalMomentKNm": 0.07106839765860522,
+                "signedTwistingMomentKNm": -0.13952227055640082,
+                "absoluteBendingPlusTwistingKNm": 0.21059066821500605
               },
               {
                 "cellIndex": 689,
@@ -993,16 +993,16 @@
                   2917.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.7618956779686328,
-                  0.7523270860775381
+                  0.7615185920278937,
+                  0.7519520449285553
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6587133264742773,
-                  -1.6599689180689223
+                  -1.6591192047541825,
+                  -1.6603679955435862
                 ],
-                "signedNormalMomentKNm": 0.011356670730346281,
-                "signedTwistingMomentKNm": -0.024890116834073998,
-                "absoluteBendingPlusTwistingKNm": 0.03624678756442028
+                "signedNormalMomentKNm": 0.011351029777173368,
+                "signedTwistingMomentKNm": -0.024896154002233262,
+                "absoluteBendingPlusTwistingKNm": 0.03624718377940663
               },
               {
                 "cellIndex": 732,
@@ -1011,16 +1011,16 @@
                   3027.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.7058436016462312,
-                  0.6436992430065941
+                  0.7055167766702097,
+                  0.6433826757433649
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.666739024319281,
-                  -1.6585446234330643
+                  -1.667106397461511,
+                  -1.6588629521320446
                 ],
-                "signedNormalMomentKNm": 0.07422485645590539,
-                "signedTwistingMomentKNm": -0.182890600626379,
-                "absoluteBendingPlusTwistingKNm": 0.2571154570822844
+                "signedNormalMomentKNm": 0.0741894698827466,
+                "signedTwistingMomentKNm": -0.18292831422764555,
+                "absoluteBendingPlusTwistingKNm": 0.25711778411039216
               },
               {
                 "cellIndex": 775,
@@ -1029,16 +1029,16 @@
                   3262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.6351470098450223,
-                  0.49332662714627196
+                  0.6349830306878186,
+                  0.4931711342530226
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6013761430905198,
-                  -1.5471496651967551
+                  -1.6015807727243159,
+                  -1.5472528881297902
                 ],
-                "signedNormalMomentKNm": 0.13259565234647705,
-                "signedTwistingMomentKNm": -0.36995178247375476,
-                "absoluteBendingPlusTwistingKNm": 0.5025474348202318
+                "signedNormalMomentKNm": 0.13255811438054885,
+                "signedTwistingMomentKNm": -0.3699879551503575,
+                "absoluteBendingPlusTwistingKNm": 0.5025460695309063
               }
             ]
           },
@@ -1053,9 +1053,9 @@
             "grossWidthMm": 3000,
             "materialWidthMm": 3000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 20.489202850333,
-            "signedTwistingMomentKNm": 9.26571537496969,
-            "absoluteBendingPlusTwistingKNm": 32.9776253439612,
+            "signedNormalMomentKNm": 20.480020959823936,
+            "signedTwistingMomentKNm": 9.259043284295824,
+            "absoluteBendingPlusTwistingKNm": 32.96305298241903,
             "intervals": [
               {
                 "cellIndex": 3,
@@ -1068,12 +1068,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.764015452701462e-16,
-                  6.764015452701464e-16
+                  0,
+                  0
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": 4.7348108168910244e-17,
-                "absoluteBendingPlusTwistingKNm": 4.7348108168910244e-17
+                "signedTwistingMomentKNm": 0,
+                "absoluteBendingPlusTwistingKNm": 0
               },
               {
                 "cellIndex": 61,
@@ -1086,12 +1086,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.764015452701462e-16,
-                  6.764015452701464e-16
+                  0,
+                  0
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": 4.7348108168910244e-17,
-                "absoluteBendingPlusTwistingKNm": 4.7348108168910244e-17
+                "signedTwistingMomentKNm": 0,
+                "absoluteBendingPlusTwistingKNm": 0
               },
               {
                 "cellIndex": 119,
@@ -1100,16 +1100,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -0.43875919680034925,
-                  -0.8186690242287957
+                  -0.4385038413568054,
+                  -0.8182437164079891
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6960709109814525,
-                  -1.7240623702920126
+                  -1.6952868566966388,
+                  -1.723258197239892
                 ],
-                "signedNormalMomentKNm": -0.009430711657718588,
-                "signedTwistingMomentKNm": -0.025650999609550987,
-                "absoluteBendingPlusTwistingKNm": 0.035081711267269576
+                "signedNormalMomentKNm": -0.009425606683235959,
+                "signedTwistingMomentKNm": -0.025639087904523978,
+                "absoluteBendingPlusTwistingKNm": 0.03506469458775994
               },
               {
                 "cellIndex": 177,
@@ -1118,16 +1118,16 @@
                   462.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -0.33424717239466806,
-                  -1.168676271229797
+                  -0.3340459482361828,
+                  -1.1680939144638032
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.2873850365313124,
-                  -1.221337069695585
+                  -1.286775484452481,
+                  -1.2207372221136887
                 ],
-                "signedNormalMomentKNm": -0.03381577748155046,
-                "signedTwistingMomentKNm": -0.05644624739010518,
-                "absoluteBendingPlusTwistingKNm": 0.09026202487165563
+                "signedNormalMomentKNm": -0.033798146910749685,
+                "signedTwistingMomentKNm": -0.05641903589773882,
+                "absoluteBendingPlusTwistingKNm": 0.0902171828084885
               },
               {
                 "cellIndex": 215,
@@ -1136,16 +1136,16 @@
                   487.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -0.6698972278179446,
-                  -0.9110011393783154
+                  -0.669546605778202,
+                  -0.9105354094206175
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.5613904856536029,
-                  -0.4382634216702023
+                  -0.5610792924371032,
+                  -0.43799825764327194
                 ],
-                "signedNormalMomentKNm": -0.01976122958995325,
-                "signedTwistingMomentKNm": -0.012495673841547567,
-                "absoluteBendingPlusTwistingKNm": 0.03225690343150082
+                "signedNormalMomentKNm": -0.019751025189985245,
+                "signedTwistingMomentKNm": -0.01248846937600469,
+                "absoluteBendingPlusTwistingKNm": 0.032239494565989936
               },
               {
                 "cellIndex": 253,
@@ -1154,16 +1154,16 @@
                   647.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -0.3844764150131408,
-                  1.9583562324522221
+                  -0.38426622788981457,
+                  1.957607075468502
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  1.2477577176683976,
-                  2.4567498172834967
+                  1.2472890224177466,
+                  2.4557528822145285
                 ],
-                "signedNormalMomentKNm": 0.1259103853951265,
-                "signedTwistingMomentKNm": 0.29636060279615156,
-                "absoluteBendingPlusTwistingKNm": 0.43236626248148613
+                "signedNormalMomentKNm": 0.125867267806295,
+                "signedTwistingMomentKNm": 0.296243352370582,
+                "absoluteBendingPlusTwistingKNm": 0.43219899062355605
               },
               {
                 "cellIndex": 290,
@@ -1172,16 +1172,16 @@
                   955
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.9532985246331287,
-                  13.608772049203722
+                  1.9525085155102935,
+                  13.60292582705582
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  4.901839609921479,
-                  8.161673005894848
+                  4.8997511412154156,
+                  8.15813498152919
                 ],
-                "signedNormalMomentKNm": 2.3926683507274156,
-                "signedTwistingMomentKNm": 2.0085150646817604,
-                "absoluteBendingPlusTwistingKNm": 4.401183415409176
+                "signedNormalMomentKNm": 2.39164803016954,
+                "signedTwistingMomentKNm": 2.007649991371983,
+                "absoluteBendingPlusTwistingKNm": 4.399298021541523
               },
               {
                 "cellIndex": 328,
@@ -1190,16 +1190,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  14.81333155277629,
-                  27.938706715777187
+                  14.807014127929058,
+                  27.926400129706547
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  10.087447198211038,
-                  13.449979003731379
+                  10.082981120484765,
+                  13.443938956064482
                 ],
-                "signedNormalMomentKNm": 6.573125883790097,
-                "signedTwistingMomentKNm": 3.6188792785486465,
-                "absoluteBendingPlusTwistingKNm": 10.192005162338743
+                "signedNormalMomentKNm": 6.570262442111473,
+                "signedTwistingMomentKNm": 3.6172639617694466,
+                "absoluteBendingPlusTwistingKNm": 10.18752640388092
               },
               {
                 "cellIndex": 366,
@@ -1208,16 +1208,16 @@
                   1537.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  30.379987085301114,
-                  13.076831682129507
+                  30.36672404281099,
+                  13.07098192199929
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  13.61232171518246,
-                  8.84015816977303
+                  13.605831314103611,
+                  8.835118239377245
                 ],
-                "signedNormalMomentKNm": 5.97531258052171,
-                "signedTwistingMomentKNm": 3.08721598418138,
-                "absoluteBendingPlusTwistingKNm": 9.06252856470309
+                "signedNormalMomentKNm": 5.972684570161413,
+                "signedTwistingMomentKNm": 3.085630563603618,
+                "absoluteBendingPlusTwistingKNm": 9.058315133765031
               },
               {
                 "cellIndex": 404,
@@ -1226,16 +1226,16 @@
                   1812.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  11.016290228657446,
-                  7.02781199433692
+                  11.011073397578773,
+                  7.0245399566171765
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  5.518169273622042,
-                  3.9379653355371285
+                  5.514265630138332,
+                  3.934648332108377
                 ],
-                "signedNormalMomentKNm": 2.481064055661726,
-                "signedTwistingMomentKNm": 1.300218508759386,
-                "absoluteBendingPlusTwistingKNm": 3.7812825644211117
+                "signedNormalMomentKNm": 2.4798968362019433,
+                "signedTwistingMomentKNm": 1.2992256698089224,
+                "absoluteBendingPlusTwistingKNm": 3.7791225060108657
               },
               {
                 "cellIndex": 442,
@@ -1244,16 +1244,16 @@
                   2067.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  5.784674152666935,
-                  4.0431930942694745
+                  5.781759118054817,
+                  4.041193175346455
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  2.5057097479533663,
-                  1.1762678265680484
+                  2.5029543377322234,
+                  1.1741029990191292
                 ],
-                "signedNormalMomentKNm": 1.2530530739843924,
-                "signedTwistingMomentKNm": 0.4694521407514804,
-                "absoluteBendingPlusTwistingKNm": 1.7225052147358728
+                "signedNormalMomentKNm": 1.2524264174086621,
+                "signedTwistingMomentKNm": 0.4688248104357975,
+                "absoluteBendingPlusTwistingKNm": 1.7212512278444596
               },
               {
                 "cellIndex": 477,
@@ -1262,16 +1262,16 @@
                   2177.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.3774313863726677,
-                  3.0693667334337107
+                  3.375650141057028,
+                  3.0677686958957127
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.43311912224169336,
-                  0.08273539968213761
+                  0.4312935387261474,
+                  0.08107628087025359
                 ],
-                "signedNormalMomentKNm": 0.3545738965893508,
-                "signedTwistingMomentKNm": 0.028371998705810704,
-                "absoluteBendingPlusTwistingKNm": 0.3829458952951615
+                "signedNormalMomentKNm": 0.35438803603240077,
+                "signedTwistingMomentKNm": 0.028180340077802058,
+                "absoluteBendingPlusTwistingKNm": 0.38256837611020283
               },
               {
                 "cellIndex": 512,
@@ -1280,16 +1280,16 @@
                   2212.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.8339478411169927,
-                  2.7587933217556486
+                  2.8324354918681847,
+                  2.7573295526542028
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.12518513954139762,
-                  -0.21459902096266947
+                  -0.12674263294027546,
+                  -0.21611154390450435
                 ],
-                "signedNormalMomentKNm": 0.09787297035027125,
-                "signedTwistingMomentKNm": -0.005946222808821175,
-                "absoluteBendingPlusTwistingKNm": 0.10381919315909242
+                "signedNormalMomentKNm": 0.09782088827914179,
+                "signedTwistingMomentKNm": -0.005999948094783648,
+                "absoluteBendingPlusTwistingKNm": 0.10382083637392543
               },
               {
                 "cellIndex": 547,
@@ -1298,16 +1298,16 @@
                   2495
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.376534706490652,
-                  1.93678570624143
+                  2.3752300189096385,
+                  1.9357772041854795
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.5353446785778715,
-                  -1.038079348352258
+                  -0.536680047609466,
+                  -1.039117476630977
                 ],
-                "signedNormalMomentKNm": 0.6092565082984066,
-                "signedTwistingMomentKNm": -0.22224614380388075,
-                "absoluteBendingPlusTwistingKNm": 0.8315026521022874
+                "signedNormalMomentKNm": 0.6089297702621853,
+                "signedTwistingMomentKNm": -0.22258140029896253,
+                "absoluteBendingPlusTwistingKNm": 0.8315111705611479
               },
               {
                 "cellIndex": 585,
@@ -1316,16 +1316,16 @@
                   2777.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.4079197635105434,
-                  1.1346266320123273
+                  1.4071781826702279,
+                  1.1340344247451366
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.3727112621660813,
-                  -1.56491647576018
+                  -1.3735111478780602,
+                  -1.5655262008371618
                 ],
-                "signedNormalMomentKNm": 0.35913467836760543,
-                "signedTwistingMomentKNm": -0.4149399179820844,
-                "absoluteBendingPlusTwistingKNm": 0.7740745963496898
+                "signedNormalMomentKNm": 0.3589462807974202,
+                "signedTwistingMomentKNm": -0.41513902550602505,
+                "absoluteBendingPlusTwistingKNm": 0.7740853063034452
               },
               {
                 "cellIndex": 623,
@@ -1334,16 +1334,16 @@
                   2817.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.925528944942703,
-                  0.8948834950431654
+                  0.925077772070955,
+                  0.8944441290026237
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6583597836194237,
-                  -1.6702795576978344
+                  -1.658869733847348,
+                  -1.6707691422068294
                 ],
-                "signedNormalMomentKNm": 0.036408248799717366,
-                "signedTwistingMomentKNm": -0.06657278682634515,
-                "absoluteBendingPlusTwistingKNm": 0.10298103562606252
+                "signedNormalMomentKNm": 0.03639043802147158,
+                "signedTwistingMomentKNm": -0.06659277752108354,
+                "absoluteBendingPlusTwistingKNm": 0.10298321554255513
               },
               {
                 "cellIndex": 646,
@@ -1352,16 +1352,16 @@
                   2902.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.8474569585440876,
-                  0.7886895902827711
+                  0.8470676326138882,
+                  0.7883180944927873
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6884518837762739,
-                  -1.7041374009301946
+                  -1.6889096387887765,
+                  -1.7045546813544912
                 ],
-                "signedNormalMomentKNm": 0.0695362283251415,
-                "signedTwistingMomentKNm": -0.1441850446000249,
-                "absoluteBendingPlusTwistingKNm": 0.2137212729251664
+                "signedNormalMomentKNm": 0.06950389340203372,
+                "signedTwistingMomentKNm": -0.14422223360608888,
+                "absoluteBendingPlusTwistingKNm": 0.2137261270081226
               },
               {
                 "cellIndex": 689,
@@ -1370,16 +1370,16 @@
                   2917.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.753525067337674,
-                  0.7439564754465795
+                  0.7531933200985407,
+                  0.7436267729992025
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.7097458165601165,
-                  -1.7110014081547564
+                  -1.7101407892839882,
+                  -1.7113895800733916
                 ],
-                "signedNormalMomentKNm": 0.011231111570881901,
-                "signedTwistingMomentKNm": -0.025655604185361548,
-                "absoluteBendingPlusTwistingKNm": 0.03688671575624345
+                "signedNormalMomentKNm": 0.011226150698233075,
+                "signedTwistingMomentKNm": -0.02566147777018035,
+                "absoluteBendingPlusTwistingKNm": 0.036887628468413425
               },
               {
                 "cellIndex": 732,
@@ -1388,16 +1388,16 @@
                   3027.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.7132930569973369,
-                  0.6511486983577
+                  0.7130108178788145,
+                  0.65087671695197
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.711934921511744,
-                  -1.7037405206255278
+                  -1.7122948344992164,
+                  -1.704051389169751
                 ],
-                "signedNormalMomentKNm": 0.07504429654452703,
-                "signedTwistingMomentKNm": -0.18786214931754996,
-                "absoluteBendingPlusTwistingKNm": 0.262906445862077
+                "signedNormalMomentKNm": 0.07501381441569316,
+                "signedTwistingMomentKNm": -0.18789904230179322,
+                "absoluteBendingPlusTwistingKNm": 0.2629128567174864
               },
               {
                 "cellIndex": 775,
@@ -1406,16 +1406,16 @@
                   3262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.6582221068210924,
-                  0.5164017241223422
+                  0.6581012794514456,
+                  0.5162893830166496
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.649655422307116,
-                  -1.5954289444133511
+                  -1.6498571629999907,
+                  -1.5955292784054662
                 ],
-                "signedNormalMomentKNm": 0.13801830013585353,
-                "signedTwistingMomentKNm": -0.38129741308965487,
-                "absoluteBendingPlusTwistingKNm": 0.5193157132255084
+                "signedNormalMomentKNm": 0.13799090284000118,
+                "signedTwistingMomentKNm": -0.38133290686514115,
+                "absoluteBendingPlusTwistingKNm": 0.5193238097051424
               }
             ]
           },
@@ -1430,9 +1430,9 @@
             "grossWidthMm": 3000,
             "materialWidthMm": 3000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 28.851998765158797,
-            "signedTwistingMomentKNm": 7.704275882596125,
-            "absoluteBendingPlusTwistingKNm": 42.837278919544936,
+            "signedNormalMomentKNm": 28.837353758847577,
+            "signedTwistingMomentKNm": 7.69876262138857,
+            "absoluteBendingPlusTwistingKNm": 42.81697740863117,
             "intervals": [
               {
                 "cellIndex": 5,
@@ -1441,16 +1441,16 @@
                   332.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  31.122436035156984,
-                  31.55347229677266
+                  31.10811316711706,
+                  31.538947851132118
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  10.795904669807355,
-                  10.556276950347785
+                  10.790930537184769,
+                  10.551427216341072
                 ],
-                "signedNormalMomentKNm": 2.193656791617538,
-                "signedTwistingMomentKNm": 0.7473263567054299,
-                "absoluteBendingPlusTwistingKNm": 2.940983148322968
+                "signedNormalMomentKNm": 2.192647135638721,
+                "signedTwistingMomentKNm": 0.7469825213734045,
+                "absoluteBendingPlusTwistingKNm": 2.9396296570121256
               },
               {
                 "cellIndex": 63,
@@ -1459,16 +1459,16 @@
                   402.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  31.647018428312695,
-                  34.58299089924997
+                  31.632452299554195,
+                  34.56702110981116
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  11.093048995202421,
-                  11.202660166825638
+                  11.087941671964339,
+                  11.197521625229777
                 ],
-                "signedNormalMomentKNm": 2.3180503264646934,
-                "signedTwistingMomentKNm": 0.7803498206709822,
-                "absoluteBendingPlusTwistingKNm": 3.098400147135676
+                "signedNormalMomentKNm": 2.3169815693277878,
+                "signedTwistingMomentKNm": 0.7799912154017942,
+                "absoluteBendingPlusTwistingKNm": 3.096972784729582
               },
               {
                 "cellIndex": 121,
@@ -1477,16 +1477,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  46.229695490760285,
-                  44.36650963268972
+                  46.208709154674224,
+                  44.34631457279757
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  31.75170875676709,
-                  30.76738612072624
+                  31.737534413181415,
+                  30.753638117121938
                 ],
-                "signedNormalMomentKNm": 0.679471538425875,
-                "signedTwistingMomentKNm": 0.46889321158119995,
-                "absoluteBendingPlusTwistingKNm": 1.148364750007075
+                "signedNormalMomentKNm": 0.6791626779560385,
+                "signedTwistingMomentKNm": 0.4686837939772751,
+                "absoluteBendingPlusTwistingKNm": 1.1478464719333137
               },
               {
                 "cellIndex": 179,
@@ -1495,16 +1495,16 @@
                   462.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  42.38247438621287,
-                  38.5698199081067
+                  42.36312017051959,
+                  38.552071637095914
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  25.19985039187923,
-                  22.911765707571515
+                  25.188511409717037,
+                  22.901419966985625
                 ],
-                "signedNormalMomentKNm": 1.8214266216221904,
-                "signedTwistingMomentKNm": 1.0825113622376417,
-                "absoluteBendingPlusTwistingKNm": 2.903937983859832
+                "signedNormalMomentKNm": 1.820591815671349,
+                "signedTwistingMomentKNm": 1.08202345597581,
+                "absoluteBendingPlusTwistingKNm": 2.902615271647159
               },
               {
                 "cellIndex": 217,
@@ -1513,16 +1513,16 @@
                   487.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  36.51070244003392,
-                  35.05348076872659
+                  36.49382633882256,
+                  35.03721207318368
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  19.116647016739428,
-                  18.21527296285144
+                  19.107941712761935,
+                  18.206960353800447
                 ],
-                "signedNormalMomentKNm": 0.8945522901095064,
-                "signedTwistingMomentKNm": 0.46664899974488583,
-                "absoluteBendingPlusTwistingKNm": 1.3612012898543924
+                "signedNormalMomentKNm": 0.8941379801500781,
+                "signedTwistingMomentKNm": 0.4664362758320298,
+                "absoluteBendingPlusTwistingKNm": 1.360574255982108
               },
               {
                 "cellIndex": 255,
@@ -1531,16 +1531,16 @@
                   647.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  32.10675579932156,
-                  25.93992594972644
+                  32.09173006761712,
+                  25.92744970800134
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  14.520756823287016,
-                  11.74241433106526
+                  14.514029988172526,
+                  11.736902471510868
                 ],
-                "signedNormalMomentKNm": 4.64373453992384,
-                "signedTwistingMomentKNm": 2.101053692348182,
-                "absoluteBendingPlusTwistingKNm": 6.744788232272022
+                "signedNormalMomentKNm": 4.641534382049477,
+                "signedTwistingMomentKNm": 2.1000745967746717,
+                "absoluteBendingPlusTwistingKNm": 6.741608978824149
               },
               {
                 "cellIndex": 292,
@@ -1549,16 +1549,16 @@
                   955
                 ],
                 "normalMomentEndsKNmPerM": [
-                  23.28109827626654,
-                  14.548636197420965
+                  23.26971179178141,
+                  14.540912593406997
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  9.081564753182834,
-                  7.879338680252456
+                  9.077169620515674,
+                  7.875442392955556
                 ],
-                "signedNormalMomentKNm": 5.816321675329454,
-                "signedTwistingMomentKNm": 2.607738902890676,
-                "absoluteBendingPlusTwistingKNm": 8.42406057822013
+                "signedNormalMomentKNm": 5.813383499222717,
+                "signedTwistingMomentKNm": 2.6064640970712016,
+                "absoluteBendingPlusTwistingKNm": 8.41984759629392
               },
               {
                 "cellIndex": 330,
@@ -1567,16 +1567,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  13.760835180065683,
-                  10.53704624137383
+                  13.753375957519085,
+                  10.531067061067919
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  5.020362220062575,
-                  4.259463949262223
+                  5.017606189756461,
+                  4.2569805858111955
                 ],
-                "signedNormalMomentKNm": 3.7357992685463253,
-                "signedTwistingMomentKNm": 1.4267732735336875,
-                "absoluteBendingPlusTwistingKNm": 5.162572542080013
+                "signedNormalMomentKNm": 3.733733114107752,
+                "signedTwistingMomentKNm": 1.425967716743527,
+                "absoluteBendingPlusTwistingKNm": 5.159700830851279
               },
               {
                 "cellIndex": 368,
@@ -1585,16 +1585,16 @@
                   1537.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  10.531459086790106,
-                  5.641568353626102
+                  10.525426360181644,
+                  5.63780068304152
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  4.405085919165768,
-                  3.375763750583287
+                  4.4024571569175786,
+                  3.3735022576881653
                 ],
-                "signedNormalMomentKNm": 2.2237912730572287,
-                "signedTwistingMomentKNm": 1.0698668295904952,
-                "absoluteBendingPlusTwistingKNm": 3.293658102647724
+                "signedNormalMomentKNm": 2.222443718443185,
+                "signedTwistingMomentKNm": 1.0691944195082899,
+                "absoluteBendingPlusTwistingKNm": 3.291638137951475
               },
               {
                 "cellIndex": 406,
@@ -1603,16 +1603,16 @@
                   1812.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  5.464609224883309,
-                  4.606374629818605
+                  5.460859088723221,
+                  4.603263474038179
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.8711402417111017,
-                  -0.24348986207715148
+                  0.8698575030693386,
+                  -0.24435521522055675
                 ],
-                "signedNormalMomentKNm": 1.3847602800215133,
-                "signedTwistingMomentKNm": 0.08630192719966816,
-                "absoluteBendingPlusTwistingKNm": 1.4856894911977532
+                "signedNormalMomentKNm": 1.3838168523796925,
+                "signedTwistingMomentKNm": 0.08600656457920752,
+                "absoluteBendingPlusTwistingKNm": 1.484560373656639
               },
               {
                 "cellIndex": 444,
@@ -1621,16 +1621,16 @@
                   2067.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  4.0448252213304094,
-                  3.673968951049366
+                  4.041913347491218,
+                  3.6715368992255017
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.1687086121281969,
-                  -1.7576125697173488
+                  -1.1692455988143764,
+                  -1.7579242386616287
                 ],
-                "signedNormalMomentKNm": 0.9841462569784214,
-                "signedTwistingMomentKNm": -0.37310595068530705,
-                "absoluteBendingPlusTwistingKNm": 1.3572522076637283
+                "signedNormalMomentKNm": 0.9834649064563818,
+                "signedTwistingMomentKNm": -0.37321415427819066,
+                "absoluteBendingPlusTwistingKNm": 1.3566790607345725
               },
               {
                 "cellIndex": 479,
@@ -1639,16 +1639,16 @@
                   2177.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.230392290998255,
-                  3.0275981084159582
+                  3.228128478504211,
+                  3.0255633214814712
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.0445739492473334,
-                  -2.15398254519113
+                  -2.044774364150257,
+                  -2.1541326479554876
                 ],
-                "signedNormalMomentKNm": 0.3441894719677817,
-                "signedTwistingMomentKNm": -0.2309206071941155,
-                "absoluteBendingPlusTwistingKNm": 0.5751100791618973
+                "signedNormalMomentKNm": 0.34395304899921253,
+                "signedTwistingMomentKNm": -0.23093988566581594,
+                "absoluteBendingPlusTwistingKNm": 0.5748929346650284
               },
               {
                 "cellIndex": 514,
@@ -1657,16 +1657,16 @@
                   2212.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.898988735426145,
-                  2.831004481524689
+                  2.8970063889412843,
+                  2.8290962637523625
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.215804498143803,
-                  -2.242639649768847
+                  -2.2159229040301414,
+                  -2.242743605066811
                 ],
-                "signedNormalMomentKNm": 0.10027488129663961,
-                "signedTwistingMomentKNm": -0.07802277258847139,
-                "absoluteBendingPlusTwistingKNm": 0.17829765388511098
+                "signedNormalMomentKNm": 0.10020679642213882,
+                "signedTwistingMomentKNm": -0.07802666390919667,
+                "absoluteBendingPlusTwistingKNm": 0.1782334603313355
               },
               {
                 "cellIndex": 549,
@@ -1675,16 +1675,16 @@
                   2495
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.634025506429486,
-                  2.113139310933573
+                  2.6322207384102025,
+                  2.1119195009939435
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.3418335973072066,
-                  -2.468800252994468
+                  -2.3418712087413245,
+                  -2.468734017962604
                 ],
-                "signedNormalMomentKNm": 0.670537030452532,
-                "signedTwistingMomentKNm": -0.6795020313551114,
-                "absoluteBendingPlusTwistingKNm": 1.3500390618076434
+                "signedNormalMomentKNm": 0.6701098088158356,
+                "signedTwistingMomentKNm": -0.6794979882719299,
+                "absoluteBendingPlusTwistingKNm": 1.3496077970877653
               },
               {
                 "cellIndex": 587,
@@ -1693,16 +1693,16 @@
                   2777.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.8541630006317027,
-                  1.451555506516549
+                  1.8531251448946617,
+                  1.4510720809567832
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.5518053700649492,
-                  -2.523552393274954
+                  -2.5516385741699588,
+                  -2.5233074096095933
                 ],
-                "signedNormalMomentKNm": 0.4669327391346906,
-                "signedTwistingMomentKNm": -0.7168942840717614,
-                "absoluteBendingPlusTwistingKNm": 1.1838270232064518
+                "signedNormalMomentKNm": 0.46671785815151656,
+                "signedTwistingMomentKNm": -0.7168361202088616,
+                "absoluteBendingPlusTwistingKNm": 1.1835539783603781
               },
               {
                 "cellIndex": 625,
@@ -1711,16 +1711,16 @@
                   2817.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.3583578562531216,
-                  1.3117183356011413
+                  1.357976032897152,
+                  1.3114137455297903
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.514371305433977,
-                  -2.498623208474301
+                  -2.5140809763345664,
+                  -2.498323749936317
                 ],
-                "signedNormalMomentKNm": 0.05340152383708526,
-                "signedTwistingMomentKNm": -0.10025989027816558,
-                "absoluteBendingPlusTwistingKNm": 0.15366141411525083
+                "signedNormalMomentKNm": 0.05338779556853884,
+                "signedTwistingMomentKNm": -0.10024809452541768,
+                "absoluteBendingPlusTwistingKNm": 0.1536358900939565
               },
               {
                 "cellIndex": 648,
@@ -1729,16 +1729,16 @@
                   2902.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.2994427696248754,
-                  1.2090326952104942
+                  1.2991765095895802,
+                  1.2089299507126123
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.4826352358536234,
-                  -2.4397405896163744
+                  -2.482320637538346,
+                  -2.439407221188251
                 ],
-                "signedNormalMomentKNm": 0.10661020725550321,
-                "signedTwistingMomentKNm": -0.20920097258247491,
-                "absoluteBendingPlusTwistingKNm": 0.31581117983797813
+                "signedNormalMomentKNm": 0.10659452456284318,
+                "signedTwistingMomentKNm": -0.2091734339958804,
+                "absoluteBendingPlusTwistingKNm": 0.3157679585587236
               },
               {
                 "cellIndex": 691,
@@ -1747,16 +1747,16 @@
                   2917.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.2015867349638598,
-                  1.1868091512313768
+                  1.2015145205823605,
+                  1.1867657952660031
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.418543066776632,
-                  -2.409609178450967
+                  -2.418199150748645,
+                  -2.409262005357447
                 ],
-                "signedNormalMomentKNm": 0.017912969146464272,
-                "signedTwistingMomentKNm": -0.03621114183920699,
-                "absoluteBendingPlusTwistingKNm": 0.05412411098567126
+                "signedNormalMomentKNm": 0.017912102368862724,
+                "signedTwistingMomentKNm": -0.036205958670795686,
+                "absoluteBendingPlusTwistingKNm": 0.05411806103965841
               },
               {
                 "cellIndex": 734,
@@ -1765,16 +1765,16 @@
                   3027.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.1880127151718503,
-                  1.092060421976028
+                  1.1880073009844556,
+                  1.0922609356658457
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.3701719468974214,
-                  -2.2906698927002953
+                  -2.3698087580309055,
+                  -2.290281485836957
                 ],
-                "signedNormalMomentKNm": 0.1254040225431333,
-                "signedTwistingMomentKNm": -0.25634630117787444,
-                "absoluteBendingPlusTwistingKNm": 0.3817503237210077
+                "signedNormalMomentKNm": 0.12541475301576657,
+                "signedTwistingMomentKNm": -0.25630496341273246,
+                "absoluteBendingPlusTwistingKNm": 0.381719716428499
               },
               {
                 "cellIndex": 777,
@@ -1783,16 +1783,16 @@
                   3262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.1891639198586876,
-                  1.1174323135743378
+                  1.1895565416354816,
+                  1.1181831991277433
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.065620863819869,
-                  -1.7873539628544781
+                  -2.065168309978259,
+                  -1.786872310530826
                 ],
-                "signedNormalMomentKNm": 0.2710250574283805,
-                "signedTwistingMomentKNm": -0.4527245421342358,
-                "absoluteBendingPlusTwistingKNm": 0.7237495995626163
+                "signedNormalMomentKNm": 0.27115941953967887,
+                "signedTwistingMomentKNm": -0.45261477290981744,
+                "absoluteBendingPlusTwistingKNm": 0.7237741924494963
               }
             ]
           },
@@ -1807,9 +1807,9 @@
             "grossWidthMm": 2000,
             "materialWidthMm": 2000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 25.643136729526187,
-            "signedTwistingMomentKNm": 9.421212288522977,
-            "absoluteBendingPlusTwistingKNm": 36.29983896562375,
+            "signedNormalMomentKNm": 25.63062110020818,
+            "signedTwistingMomentKNm": 9.41566919770475,
+            "absoluteBendingPlusTwistingKNm": 36.281636793626014,
             "intervals": [
               {
                 "cellIndex": 363,
@@ -1818,16 +1818,16 @@
                   332.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  31.43432268973672,
-                  32.128389058989725
+                  31.423478337278723,
+                  32.11719738026648
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  13.901696814122955,
-                  13.53634066181424
+                  13.895236035651592,
+                  13.53000841657506
                 ],
-                "signedNormalMomentKNm": 2.2246949112054257,
-                "signedTwistingMomentKNm": 0.9603313116578018,
-                "absoluteBendingPlusTwistingKNm": 3.1850262228632276
+                "signedNormalMomentKNm": 2.223923650114082,
+                "signedTwistingMomentKNm": 0.9598835558279328,
+                "absoluteBendingPlusTwistingKNm": 3.1838072059420153
               },
               {
                 "cellIndex": 364,
@@ -1836,16 +1836,16 @@
                   402.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  33.30563491792043,
-                  39.52329291338873
+                  33.29396724292029,
+                  39.50848472760564
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  19.4544745470449,
-                  19.96812863607112
+                  19.44514960410818,
+                  19.95857681581317
                 ],
-                "signedNormalMomentKNm": 2.5490124740958207,
-                "signedTwistingMomentKNm": 1.379791111409061,
-                "absoluteBendingPlusTwistingKNm": 3.9288035855048817
+                "signedNormalMomentKNm": 2.548085818968408,
+                "signedTwistingMomentKNm": 1.3791304246972476,
+                "absoluteBendingPlusTwistingKNm": 3.9272162436656557
               },
               {
                 "cellIndex": 365,
@@ -1854,16 +1854,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  42.49202474026469,
-                  37.30202275363134
+                  42.47597557577442,
+                  37.287789568602214
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  24.32195991413336,
-                  22.487001098870515
+                  24.31069756786912,
+                  22.476515681834165
                 ],
-                "signedNormalMomentKNm": 0.5984553562042202,
-                "signedTwistingMomentKNm": 0.351067207597529,
-                "absoluteBendingPlusTwistingKNm": 0.9495225638017493
+                "signedNormalMomentKNm": 0.5982282385828247,
+                "signedTwistingMomentKNm": 0.3509040993727746,
+                "absoluteBendingPlusTwistingKNm": 0.9491323379555994
               },
               {
                 "cellIndex": 366,
@@ -1872,16 +1872,16 @@
                   840
                 ],
                 "normalMomentEndsKNmPerM": [
-                  36.419487851339106,
-                  18.09004150647108
+                  36.4055426956218,
+                  18.081667476786475
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  16.21018639783951,
-                  5.576610895526792
+                  16.202177916737398,
+                  5.573158213402226
                 ],
-                "signedNormalMomentKNm": 11.515138076837403,
-                "signedTwistingMomentKNm": 4.602460928223631,
-                "absoluteBendingPlusTwistingKNm": 16.117599005061034
+                "signedNormalMomentKNm": 11.510423148921246,
+                "signedTwistingMomentKNm": 4.600039757491996,
+                "absoluteBendingPlusTwistingKNm": 16.110462906413243
               },
               {
                 "cellIndex": 367,
@@ -1890,16 +1890,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  16.60451952270127,
-                  7.809365796140185
+                  16.596658627128676,
+                  7.804655229511118
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  2.8645562217717595,
-                  5.040270560297392
+                  2.8623411660225044,
+                  5.037196445755094
                 ],
-                "signedNormalMomentKNm": 5.157433273605257,
-                "signedTwistingMomentKNm": 1.6698946577121083,
-                "absoluteBendingPlusTwistingKNm": 6.827327931317365
+                "signedNormalMomentKNm": 5.154777552215156,
+                "signedTwistingMomentKNm": 1.6687773204880174,
+                "absoluteBendingPlusTwistingKNm": 6.823554872703173
               },
               {
                 "cellIndex": 368,
@@ -1908,16 +1908,16 @@
                   1725
                 ],
                 "normalMomentEndsKNmPerM": [
-                  7.713455567889328,
-                  3.3856237227129986
+                  7.708744663746273,
+                  3.382457019258981
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  3.96999666239575,
-                  0.6804338055399735
+                  3.9674947625597117,
+                  0.6794556706654566
                 ],
-                "signedNormalMomentKNm": 2.566662085951788,
-                "signedTwistingMomentKNm": 1.075412045710136,
-                "absoluteBendingPlusTwistingKNm": 3.642074131661924
+                "signedNormalMomentKNm": 2.564840389194965,
+                "signedTwistingMomentKNm": 1.0746072876833201,
+                "absoluteBendingPlusTwistingKNm": 3.639447676878285
               },
               {
                 "cellIndex": 369,
@@ -1926,16 +1926,16 @@
                   2187.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.8826936625341006,
-                  1.4019941700502336
+                  2.8797399619101496,
+                  1.3995538285184397
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.785834357181856,
-                  -1.3087052941996127
+                  -0.7860112060358553,
+                  -1.3084439491693727
                 ],
-                "signedNormalMomentKNm": 0.9908340612851273,
-                "signedTwistingMomentKNm": -0.4843622943819647,
-                "absoluteBendingPlusTwistingKNm": 1.475196355667092
+                "signedNormalMomentKNm": 0.9895866890366113,
+                "signedTwistingMomentKNm": -0.484342754641209,
+                "absoluteBendingPlusTwistingKNm": 1.4739294436778203
               },
               {
                 "cellIndex": 370,
@@ -1944,16 +1944,16 @@
                   2262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.6375830343885125,
-                  0.45325670804207746
+                  0.6355426756760986,
+                  0.4512736756542509
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.7656057429348062,
-                  -1.791265707873901
+                  -1.7649331032952542,
+                  -1.7905467157801946
                 ],
-                "signedNormalMomentKNm": 0.04090649034114712,
-                "signedTwistingMomentKNm": -0.1333826794053265,
-                "absoluteBendingPlusTwistingKNm": 0.17428916974647363
+                "signedNormalMomentKNm": 0.04075561317488811,
+                "signedTwistingMomentKNm": -0.13333049321532933,
+                "absoluteBendingPlusTwistingKNm": 0.17408610639021743
               }
             ]
           }
@@ -1967,9 +1967,9 @@
         {
           "id": "P01",
           "reactionKN_KNm": [
-            -106.70698811870619,
-            -78.49819609524378,
-            284.1761207970056,
+            -106.62261350367127,
+            -78.4207550839304,
+            284.08057931929136,
             0,
             0,
             0
@@ -1978,9 +1978,9 @@
         {
           "id": "P02",
           "reactionKN_KNm": [
-            96.57602622093277,
-            2.6341459272757994,
-            -25.854469280706628,
+            96.51310102877353,
+            2.632507073329808,
+            -25.82027485458895,
             0,
             0,
             0
@@ -1989,9 +1989,9 @@
         {
           "id": "P03",
           "reactionKN_KNm": [
-            0.14041851551642726,
-            74.83273284516382,
-            -15.457647281482096,
+            0.13992671853901983,
+            74.78054760829232,
+            -15.429169022971948,
             0,
             0,
             0
@@ -2000,9 +2000,9 @@
         {
           "id": "P04",
           "reactionKN_KNm": [
-            -473.6297603436492,
-            -307.97404717918516,
-            84.39281929644088,
+            -473.33217234357966,
+            -308.2653477141995,
+            83.90240825149692,
             0,
             0,
             0
@@ -2011,9 +2011,9 @@
         {
           "id": "P05",
           "reactionKN_KNm": [
-            278.7156390823084,
-            2.411120822540629,
-            136.10309654777868,
+            278.53634345955413,
+            2.40811021336442,
+            136.02568695447633,
             0,
             0,
             0
@@ -2022,9 +2022,9 @@
         {
           "id": "P06",
           "reactionKN_KNm": [
-            -0.6984439438875114,
-            214.92353586492231,
-            -76.22544841894924,
+            -0.7105099396156831,
+            213.71316481849274,
+            -75.80609226937372,
             0,
             0,
             0
@@ -2033,9 +2033,9 @@
         {
           "id": "P07",
           "reactionKN_KNm": [
-            -246.1788789779966,
-            -435.52960922977405,
-            93.14922335139265,
+            -246.11833194765654,
+            -435.37507739670957,
+            93.20094429430584,
             0,
             0,
             0
@@ -2044,9 +2044,9 @@
         {
           "id": "P08",
           "reactionKN_KNm": [
-            184.18693232499533,
-            6.27173303260415,
-            -65.02558457567471,
+            184.16822303370785,
+            6.271618536951998,
+            -65.0153813877269,
             0,
             0,
             0
@@ -2055,9 +2055,9 @@
         {
           "id": "P09",
           "reactionKN_KNm": [
-            5.679599633366591,
-            260.34984188415444,
-            161.86608585262687,
+            5.680158169529863,
+            260.2560815074769,
+            161.81504255353767,
             0,
             0,
             0
@@ -2066,9 +2066,9 @@
         {
           "id": "P10",
           "reactionKN_KNm": [
-            -155.63717766683789,
-            -205.0198455646766,
-            -67.39866875219471,
+            -156.1408226839655,
+            -206.19855086303014,
+            -67.12688037798071,
             0,
             0,
             0
@@ -2077,9 +2077,9 @@
         {
           "id": "P11",
           "reactionKN_KNm": [
-            133.00651997219882,
-            2.3505914275055115,
-            64.49609340025556,
+            134.21320512156294,
+            1.9161546909719327,
+            64.99479030931253,
             0,
             0,
             0
@@ -2088,9 +2088,9 @@
         {
           "id": "P12",
           "reactionKN_KNm": [
-            -2.3016901353298365,
-            74.01823961705892,
-            153.92790994307975,
+            -4.145417225980239,
+            70.14644382933074,
+            153.50833630756557,
             0,
             0,
             0
@@ -2099,9 +2099,9 @@
         {
           "id": "P13",
           "reactionKN_KNm": [
-            41.2481523130506,
-            36.31403121213525,
-            104.94823945302335,
+            41.25489019455223,
+            36.2845934036214,
+            104.95331978137905,
             0,
             0,
             0
@@ -2110,9 +2110,9 @@
         {
           "id": "P14",
           "reactionKN_KNm": [
-            17.49347955552888,
-            64.12614942164586,
-            37.62633787876473,
+            17.49469818486355,
+            64.10292429905464,
+            37.63122472256712,
             0,
             0,
             0
@@ -2121,9 +2121,9 @@
         {
           "id": "P15",
           "reactionKN_KNm": [
-            -0.615060835074547,
-            30.196405668308344,
-            74.57543667425858,
+            -0.6147008616170024,
+            30.177985161267287,
+            74.57458488425915,
             0,
             0,
             0
@@ -2132,9 +2132,9 @@
         {
           "id": "P16",
           "reactionKN_KNm": [
-            53.08805996625338,
-            107.38137684807883,
-            152.12038750106186,
+            53.08619679976046,
+            107.33690606248702,
+            152.10489529431413,
             0,
             0,
             0
@@ -2143,9 +2143,9 @@
         {
           "id": "P17",
           "reactionKN_KNm": [
-            -34.805619839988566,
-            84.56898304834897,
-            95.60617067786497,
+            -34.91934892871427,
+            83.22431545190574,
+            95.62111392113924,
             0,
             0,
             0
@@ -2154,9 +2154,9 @@
         {
           "id": "P18",
           "reactionKN_KNm": [
-            -62.598276016338446,
-            4.826990762542195,
-            124.16559166516913,
+            -62.458199706158254,
+            1.8748123625718804,
+            123.02733901946999,
             0,
             0,
             0
@@ -2165,9 +2165,9 @@
         {
           "id": "P19",
           "reactionKN_KNm": [
-            -45.06097257094087,
-            188.64503178828258,
-            151.2533154448888,
+            -58.715556728531304,
+            199.78648739223934,
+            164.76641791361268,
             0,
             0,
             0
@@ -2176,9 +2176,9 @@
         {
           "id": "P20",
           "reactionKN_KNm": [
-            31.79321610949549,
-            -0.8610548240297489,
-            33.29314098280578,
+            31.76060791671165,
+            -0.8599347923550935,
+            33.289567962237015,
             0,
             0,
             0
@@ -2187,9 +2187,9 @@
         {
           "id": "P21",
           "reactionKN_KNm": [
-            54.14600660763192,
-            4.08973212025939,
-            48.493696083028,
+            54.11263470988875,
+            4.094433134820019,
+            48.49800683921987,
             0,
             0,
             0
@@ -2198,9 +2198,9 @@
         {
           "id": "P22",
           "reactionKN_KNm": [
-            60.692404060027926,
-            56.43945897531535,
-            108.27113488122507,
+            60.65140678446176,
+            56.42546248660645,
+            108.25279795742938,
             0,
             0,
             0
@@ -2209,9 +2209,9 @@
         {
           "id": "P23",
           "reactionKN_KNm": [
-            121.62001319318162,
-            43.9493551898143,
-            140.37928401110662,
+            121.53575534935963,
+            43.705994118491574,
+            140.27173467736938,
             0,
             0,
             0
@@ -2220,9 +2220,9 @@
         {
           "id": "P24",
           "reactionKN_KNm": [
-            104.88232678779926,
-            -30.324775118751127,
-            44.18573717576403,
+            104.87935873188455,
+            -30.32171936104415,
+            44.194295125075136,
             0,
             0,
             0
@@ -2231,9 +2231,9 @@
         {
           "id": "P25",
           "reactionKN_KNm": [
-            0.4984474339652927,
-            -53.23160292006839,
-            92.4790278943394,
+            0.5611227735192621,
+            -53.199460512959796,
+            92.492947943041,
             0,
             0,
             0
@@ -2242,9 +2242,9 @@
         {
           "id": "P26",
           "reactionKN_KNm": [
-            -37.78392584677355,
-            -53.72544555620979,
-            158.56125007606,
+            -37.731334051411245,
+            -53.38933211225437,
+            158.73555592689874,
             0,
             0,
             0
@@ -2253,9 +2253,9 @@
         {
           "id": "P27",
           "reactionKN_KNm": [
-            82.40532882743267,
-            -2.1504741809629557,
-            56.87519294692025,
+            83.04468319464695,
+            -2.174714357825499,
+            56.97627293923,
             0,
             0,
             0
@@ -2264,9 +2264,9 @@
         {
           "id": "P28",
           "reactionKN_KNm": [
-            -5.848019057133303,
-            0.5631245661777093,
-            120.6154454219656,
+            -5.287471195159581,
+            0.6108234841179847,
+            120.50576431065443,
             0,
             0,
             0
@@ -2275,9 +2275,9 @@
         {
           "id": "P29",
           "reactionKN_KNm": [
-            -9.754020859314922,
-            56.73958668416514,
-            85.15306361163078,
+            -9.757030750008116,
+            56.70892622981485,
+            85.15480408260649,
             0,
             0,
             0
@@ -2286,9 +2286,9 @@
         {
           "id": "P30",
           "reactionKN_KNm": [
-            -50.792415806790316,
-            9.154359384920712,
-            257.31103710603907,
+            -49.20695512067129,
+            9.453366497355692,
+            258.97546827972815,
             0,
             0,
             0
@@ -2297,9 +2297,9 @@
         {
           "id": "P31",
           "reactionKN_KNm": [
-            11.870812706277258,
-            52.823100067053716,
-            103.63360730328952,
+            12.042534963458795,
+            53.03731003920485,
+            103.76700942937671,
             0,
             0,
             0
@@ -2308,9 +2308,9 @@
         {
           "id": "P32",
           "reactionKN_KNm": [
-            -1.611039439892059,
-            -6.0667890055050755,
-            54.11716473200538,
+            -1.613690418491633,
+            -6.0768642606371674,
+            54.11570162401078,
             0,
             0,
             0
@@ -2319,9 +2319,9 @@
         {
           "id": "P33",
           "reactionKN_KNm": [
-            -0.032117638651090075,
-            14.604589384098162,
-            33.539821952534524,
+            -0.032860273229395665,
+            14.59421560244867,
+            33.53712780804132,
             0,
             0,
             0
@@ -2330,9 +2330,9 @@
         {
           "id": "P34",
           "reactionKN_KNm": [
-            24.7336617733628,
-            -5.594729410278227,
-            57.147722788018754,
+            24.79059633490597,
+            -5.601166221905245,
+            57.21885244322722,
             0,
             0,
             0
@@ -2341,9 +2341,9 @@
         {
           "id": "P35",
           "reactionKN_KNm": [
-            2.1702109846343878,
-            23.413333473220604,
-            70.07569303136816,
+            2.2033641465707516,
+            23.509672713022052,
+            70.12820046288041,
             0,
             0,
             0
@@ -2352,9 +2352,9 @@
         {
           "id": "P36",
           "reactionKN_KNm": [
-            0.5645810377234476,
-            3.520178253720946,
-            36.92743036688336,
+            0.5330186042083727,
+            3.6945774676725343,
+            37.006788536990854,
             0,
             0,
             0
@@ -2363,9 +2363,9 @@
         {
           "id": "P37",
           "reactionKN_KNm": [
-            13.751713240797299,
-            -18.676542775880954,
-            -17.115731281779006,
+            14.272032262803606,
+            -19.816044188510556,
+            -18.668246567310504,
             0,
             0,
             0
@@ -2374,9 +2374,9 @@
         {
           "id": "P38",
           "reactionKN_KNm": [
-            -14.907927601709762,
-            -1.0287818381865002,
-            52.363573232061015,
+            -14.896930265524027,
+            -1.0328531409933317,
+            52.367106149882,
             0,
             0,
             0
@@ -2385,9 +2385,9 @@
         {
           "id": "P39",
           "reactionKN_KNm": [
-            4.982074950306965,
-            0.6494347722447991,
-            10.974429230049674,
+            4.9944904546642785,
+            0.6540505176578661,
+            10.972611195101596,
             0,
             0,
             0
@@ -2396,9 +2396,9 @@
         {
           "id": "P40",
           "reactionKN_KNm": [
-            5.775870372227793,
-            0.10447983676322048,
-            37.857442381280485,
+            5.807537284947971,
+            0.13337127671756344,
+            37.88308509118473,
             0,
             0,
             0
@@ -2407,9 +2407,9 @@
         {
           "id": "P41",
           "reactionKN_KNm": [
-            18.778222049895845,
-            -62.25391610258034,
-            141.66467657219368,
+            18.757180891214666,
+            -63.01429051827785,
+            141.51474010638904,
             0,
             0,
             0
@@ -2418,9 +2418,9 @@
         {
           "id": "P42",
           "reactionKN_KNm": [
-            11.917030853158616,
-            13.916260511814023,
-            115.50090548571299,
+            11.922258714151436,
+            12.768615617655186,
+            115.52861427387859,
             0,
             0,
             0
@@ -2429,9 +2429,9 @@
         {
           "id": "P43",
           "reactionKN_KNm": [
-            59.967805760338145,
-            -73.05307138416146,
-            138.10870847855,
+            60.371577024389374,
+            -75.10743501784575,
+            137.79504842777064,
             0,
             0,
             0
@@ -2440,9 +2440,9 @@
         {
           "id": "P44",
           "reactionKN_KNm": [
-            80.49764344568757,
-            100.44177264125378,
-            175.44679701683526,
+            91.20657118964411,
+            104.84386846749791,
+            180.2621863427255,
             0,
             0,
             0
@@ -2451,9 +2451,9 @@
         {
           "id": "P45",
           "reactionKN_KNm": [
-            -30.44788931179565,
-            17.817702142920513,
-            103.4036948009683,
+            -30.450178169654166,
+            17.81188375738776,
+            103.40422481294067,
             0,
             0,
             0
@@ -2462,9 +2462,9 @@
         {
           "id": "P46",
           "reactionKN_KNm": [
-            -0.042952184043233727,
-            -24.74792340882141,
-            71.32972789894188,
+            -0.04310474493341021,
+            -24.75146889061284,
+            71.32831632137093,
             0,
             0,
             0
@@ -2473,9 +2473,9 @@
         {
           "id": "P47",
           "reactionKN_KNm": [
-            -41.03683501207047,
-            46.6517489407476,
-            141.44479996084974,
+            -41.03145379785655,
+            46.64612402233816,
+            141.44890393285579,
             0,
             0,
             0
@@ -2484,9 +2484,9 @@
         {
           "id": "P48",
           "reactionKN_KNm": [
-            -13.117878002479546,
-            2.889129850197418,
-            65.91699555605622,
+            -13.119705165018487,
+            2.884577718399532,
+            65.91924961093571,
             0,
             0,
             0
@@ -2495,9 +2495,9 @@
         {
           "id": "P49",
           "reactionKN_KNm": [
-            -2.2958764955057154,
-            -7.331380346043059,
-            42.73121581491148,
+            -2.293766094281475,
+            -7.332588752184839,
+            42.72931194050932,
             0,
             0,
             0
@@ -2506,9 +2506,9 @@
         {
           "id": "P50",
           "reactionKN_KNm": [
-            20.730166380002444,
-            15.200821312987285,
-            49.09819876237803,
+            20.728553005366667,
+            15.204261539913018,
+            49.10664354237892,
             0,
             0,
             0
@@ -2517,9 +2517,9 @@
         {
           "id": "P51",
           "reactionKN_KNm": [
-            -23.66005337624059,
-            -4.984551249439239,
-            113.30129428769415,
+            -23.66586226576728,
+            -4.986769971696888,
+            113.30876307966598,
             0,
             0,
             0
@@ -2528,9 +2528,9 @@
         {
           "id": "P52",
           "reactionKN_KNm": [
-            24.397997350316196,
-            -59.65646864694203,
-            92.72201978511083,
+            24.39253156149369,
+            -59.65994050434062,
+            92.72494329921678,
             0,
             0,
             0
@@ -2539,7 +2539,7 @@
       ],
       "sectionCuts": {
         "schema": "str-physical-floor-section-cuts/1",
-        "rawPointEnvelopeKNmPerM": 119.24065353466457,
+        "rawPointEnvelopeKNmPerM": 119.18966960642166,
         "localStressConvergenceProven": false,
         "stripResistanceAccepted": false,
         "cuts": [
@@ -2554,9 +2554,9 @@
             "grossWidthMm": 3000,
             "materialWidthMm": 3000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 22.656902037716947,
-            "signedTwistingMomentKNm": 9.462867101323726,
-            "absoluteBendingPlusTwistingKNm": 34.81236767250323,
+            "signedNormalMomentKNm": 22.646720326270792,
+            "signedTwistingMomentKNm": 9.455863876325301,
+            "absoluteBendingPlusTwistingKNm": 34.79667843173591,
             "intervals": [
               {
                 "cellIndex": 3,
@@ -2569,12 +2569,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -9.051844208762253e-15,
-                  4.396610044255956e-15
+                  1.0344964810014e-14,
+                  3.620737683504895e-15
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": -1.629331957577204e-16,
-                "absoluteBendingPlusTwistingKNm": 2.6354792561665493e-16
+                "signedTwistingMomentKNm": 4.887995872731614e-16,
+                "absoluteBendingPlusTwistingKNm": 4.887995872731614e-16
               },
               {
                 "cellIndex": 80,
@@ -2587,12 +2587,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -9.051844208762253e-15,
-                  4.396610044255956e-15
+                  1.0344964810014e-14,
+                  3.620737683504895e-15
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": -1.629331957577204e-16,
-                "absoluteBendingPlusTwistingKNm": 2.6354792561665493e-16
+                "signedTwistingMomentKNm": 4.887995872731614e-16,
+                "absoluteBendingPlusTwistingKNm": 4.887995872731614e-16
               },
               {
                 "cellIndex": 157,
@@ -2601,16 +2601,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  -0.037703410904170835,
-                  -0.005974707771719688
+                  -0.037673975995772394,
+                  -0.005950415707540435
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.041417131475460126,
-                  -0.04818478773385997
+                  -0.041379831826035086,
+                  -0.048137856769969116
                 ],
-                "signedNormalMomentKNm": -0.0003275858900691789,
-                "signedTwistingMomentKNm": -0.0006720143940699007,
-                "absoluteBendingPlusTwistingKNm": 0.0009996002841390797
+                "signedNormalMomentKNm": -0.0003271829377748462,
+                "signedTwistingMomentKNm": -0.0006713826644700315,
+                "absoluteBendingPlusTwistingKNm": 0.0009985656022448778
               },
               {
                 "cellIndex": 234,
@@ -2619,16 +2619,16 @@
                   462.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.038219060411377695,
-                  0.1867794235105406
+                  0.03822079958975099,
+                  0.186739319264911
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.02879008599215694,
-                  -0.0009378735136132341
+                  -0.02875831800675812,
+                  -0.0009018629331338616
                 ],
-                "signedNormalMomentKNm": 0.005062465888243162,
-                "signedTwistingMomentKNm": -0.0006688790888798289,
-                "absoluteBendingPlusTwistingKNm": 0.00573134497712299
+                "signedNormalMomentKNm": 0.005061602674229895,
+                "signedTwistingMomentKNm": -0.0006673540711475696,
+                "absoluteBendingPlusTwistingKNm": 0.005728956745377465
               },
               {
                 "cellIndex": 284,
@@ -2637,16 +2637,16 @@
                   487.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.22873594500937436,
-                  0.34182581076555557
+                  0.22867458967881155,
+                  0.34172720108738464
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.05305511341020144,
-                  0.10233011541250683
+                  0.05306511184791299,
+                  0.10232522840019978
                 ],
-                "signedNormalMomentKNm": 0.007132021947186625,
-                "signedTwistingMomentKNm": 0.0019423153602838535,
-                "absoluteBendingPlusTwistingKNm": 0.009074337307470478
+                "signedNormalMomentKNm": 0.007130022384577453,
+                "signedTwistingMomentKNm": 0.0019423792531014098,
+                "absoluteBendingPlusTwistingKNm": 0.009072401637678862
               },
               {
                 "cellIndex": 334,
@@ -2655,16 +2655,16 @@
                   647.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.39118900191895767,
-                  2.0474579774489854
+                  0.39106277273374135,
+                  2.0466849689864297
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.21014971810028937,
-                  0.9726361976971227
+                  0.21010204624269516,
+                  0.9722664635575791
                 ],
-                "signedNormalMomentKNm": 0.19509175834943546,
-                "signedTwistingMomentKNm": 0.09462287326379297,
-                "absoluteBendingPlusTwistingKNm": 0.2897146316132284
+                "signedNormalMomentKNm": 0.19501981933761367,
+                "signedTwistingMomentKNm": 0.09458948078402195,
+                "absoluteBendingPlusTwistingKNm": 0.2896093001216356
               },
               {
                 "cellIndex": 383,
@@ -2673,16 +2673,16 @@
                   852.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.145683801142636,
-                  8.449738035494772
+                  2.144863885982269,
+                  8.446198162756147
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  1.3733511393552285,
-                  2.6433626810052573
+                  1.372796638722214,
+                  2.642194499989264
                 ],
-                "signedNormalMomentKNm": 1.086030738255334,
-                "signedTwistingMomentKNm": 0.41171316658694973,
-                "absoluteBendingPlusTwistingKNm": 1.4977439048422838
+                "signedNormalMomentKNm": 1.0855838599956875,
+                "signedTwistingMomentKNm": 0.4115365917179265,
+                "absoluteBendingPlusTwistingKNm": 1.497120451713614
               },
               {
                 "cellIndex": 433,
@@ -2691,16 +2691,16 @@
                   1057.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  8.430928336122738,
-                  21.233081817947095
+                  8.427380876030773,
+                  21.223826784696797
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  3.3909359999971653,
-                  6.525662411036789
+                  3.389430149932284,
+                  6.522772225058944
                 ],
-                "signedNormalMomentKNm": 3.040561040792158,
-                "signedTwistingMomentKNm": 1.0164513371309802,
-                "absoluteBendingPlusTwistingKNm": 4.057012377923138
+                "signedNormalMomentKNm": 3.0392487852245758,
+                "signedTwistingMomentKNm": 1.0160007434366007,
+                "absoluteBendingPlusTwistingKNm": 4.055249528661177
               },
               {
                 "cellIndex": 483,
@@ -2709,16 +2709,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  22.81212512599088,
-                  38.63631716460435
+                  22.80227200232421,
+                  38.619152047596806
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  8.0504089148571,
-                  13.304312082062829
+                  8.046824168271296,
+                  13.298405223826988
                 ],
-                "signedNormalMomentKNm": 6.298465334786011,
-                "signedTwistingMomentKNm": 2.188858902184293,
-                "absoluteBendingPlusTwistingKNm": 8.487324236970304
+                "signedNormalMomentKNm": 6.295695965116904,
+                "signedTwistingMomentKNm": 2.1878860126900737,
+                "absoluteBendingPlusTwistingKNm": 8.483581977806978
               },
               {
                 "cellIndex": 533,
@@ -2727,16 +2727,16 @@
                   1445.8333333333333
                 ],
                 "normalMomentEndsKNmPerM": [
-                  44.07387271705985,
-                  18.337090940169286
+                  44.0546348769731,
+                  18.329161851948673
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  23.091210742960342,
-                  17.401375650366575
+                  23.080545463386986,
+                  17.39251005930066
                 ],
-                "signedNormalMomentKNm": 5.721005001912668,
-                "signedTwistingMomentKNm": 3.7118204193882995,
-                "absoluteBendingPlusTwistingKNm": 9.432825421300969
+                "signedNormalMomentKNm": 5.71851470015116,
+                "signedTwistingMomentKNm": 3.7100300895796994,
+                "absoluteBendingPlusTwistingKNm": 9.428544789730859
               },
               {
                 "cellIndex": 583,
@@ -2745,16 +2745,16 @@
                   1629.1666666666667
                 ],
                 "normalMomentEndsKNmPerM": [
-                  15.420974180287468,
-                  10.427425368028088
+                  15.413972190217898,
+                  10.422750766954628
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  9.832611066629122,
-                  8.458984681341393
+                  9.826750545952251,
+                  8.453575650392459
                 ],
-                "signedNormalMomentKNm": 2.3694366252622614,
-                "signedTwistingMomentKNm": 1.676729610230632,
-                "absoluteBendingPlusTwistingKNm": 4.046166235492893
+                "signedNormalMomentKNm": 2.36836627107415,
+                "signedTwistingMomentKNm": 1.6756965679982665,
+                "absoluteBendingPlusTwistingKNm": 4.044062839072417
               },
               {
                 "cellIndex": 633,
@@ -2763,16 +2763,16 @@
                   1812.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  9.18857203972862,
-                  6.247424412271892
+                  9.18420397187933,
+                  6.244511386458067
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.471846497190005,
-                  4.889278863696545
+                  6.467190567411114,
+                  4.885299369764239
                 ],
-                "signedNormalMomentKNm": 1.4149663414333797,
-                "signedTwistingMomentKNm": 1.0414364914146002,
-                "absoluteBendingPlusTwistingKNm": 2.4564028328479797
+                "signedNormalMomentKNm": 1.414298907847594,
+                "signedTwistingMomentKNm": 1.0406449109077403,
+                "absoluteBendingPlusTwistingKNm": 2.4549438187553343
               },
               {
                 "cellIndex": 683,
@@ -2781,16 +2781,16 @@
                   1940
                 ],
                 "normalMomentEndsKNmPerM": [
-                  5.385769483416239,
-                  4.551841503467496
+                  5.383111946752656,
+                  4.549620590132488
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  3.4695196368691565,
-                  2.6594870415022873
+                  3.4661699259141967,
+                  2.6564993948778435
                 ],
-                "signedNormalMomentKNm": 0.6335227004138381,
-                "signedTwistingMomentKNm": 0.39072417574617957,
-                "absoluteBendingPlusTwistingKNm": 1.0242468761600176
+                "signedNormalMomentKNm": 0.633211699226428,
+                "signedTwistingMomentKNm": 0.39032016920049256,
+                "absoluteBendingPlusTwistingKNm": 1.0235318684269206
               },
               {
                 "cellIndex": 730,
@@ -2799,16 +2799,16 @@
                   2067.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.9049274843753783,
-                  3.4566328701696305
+                  3.9029253056174285,
+                  3.454888193437822
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  1.8820908155053355,
-                  1.317122325681203
+                  1.879458568651696,
+                  1.3147568578705615
                 ],
-                "signedNormalMomentKNm": 0.46929947260224436,
-                "signedTwistingMomentKNm": 0.20394983775064182,
-                "absoluteBendingPlusTwistingKNm": 0.6732493103528862
+                "signedNormalMomentKNm": 0.4690606105647722,
+                "signedTwistingMomentKNm": 0.2036312334407939,
+                "absoluteBendingPlusTwistingKNm": 0.6726918440055661
               },
               {
                 "cellIndex": 777,
@@ -2817,16 +2817,16 @@
                   2177.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.974099302410523,
-                  2.726633023811028
+                  2.9725255896975185,
+                  2.7252096212426533
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.8034500388942096,
-                  0.4120158873350689
+                  0.8013336615882135,
+                  0.4100932074610054
                 ],
-                "signedNormalMomentKNm": 0.3135402779421853,
-                "signedTwistingMomentKNm": 0.06685062594261032,
-                "absoluteBendingPlusTwistingKNm": 0.38039090388479563
+                "signedNormalMomentKNm": 0.31337543660170947,
+                "signedTwistingMomentKNm": 0.06662847779770704,
+                "absoluteBendingPlusTwistingKNm": 0.3800039143994165
               },
               {
                 "cellIndex": 824,
@@ -2835,16 +2835,16 @@
                   2212.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.4560748365684884,
-                  2.401713015352537
+                  2.4547522551991996,
+                  2.4004262332443944
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.15977441318508542,
-                  0.053884281996368875
+                  0.15797938354328478,
+                  0.05214353937189497
                 ],
-                "signedNormalMomentKNm": 0.08501128740861795,
-                "signedTwistingMomentKNm": 0.0037390271656754506,
-                "absoluteBendingPlusTwistingKNm": 0.0887503145742934
+                "signedNormalMomentKNm": 0.0849656235477629,
+                "signedTwistingMomentKNm": 0.003677151151015646,
+                "absoluteBendingPlusTwistingKNm": 0.08864277469877854
               },
               {
                 "cellIndex": 871,
@@ -2853,16 +2853,16 @@
                   2400.8333333333335
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.051943668382785,
-                  1.8789223327820288
+                  2.0507967796020288,
+                  1.8779031836044684
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.25366858191852815,
-                  -0.6875634284236584
+                  -0.25524252535350567,
+                  -0.6888941145331409
                 ],
-                "signedNormalMomentKNm": 0.3701565484430203,
-                "signedTwistingMomentKNm": -0.08863268097388931,
-                "absoluteBendingPlusTwistingKNm": 0.45878922941690964
+                "signedNormalMomentKNm": 0.36995257986861213,
+                "signedTwistingMomentKNm": -0.08890620025599262,
+                "absoluteBendingPlusTwistingKNm": 0.45885878012460474
               },
               {
                 "cellIndex": 921,
@@ -2871,16 +2871,16 @@
                   2589.1666666666665
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.3639350059587034,
-                  1.3020358204383433
+                  1.3631356924550282,
+                  1.3012913487746747
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.0292606684934882,
-                  -1.245375228537016
+                  -1.0303710451976216,
+                  -1.24630729398153
                 ],
-                "signedNormalMomentKNm": 0.25104558615238814,
-                "signedTwistingMomentKNm": -0.21419488030370545,
-                "absoluteBendingPlusTwistingKNm": 0.4652404664560936
+                "signedNormalMomentKNm": 0.25090021304912996,
+                "signedTwistingMomentKNm": -0.2143872102727031,
+                "absoluteBendingPlusTwistingKNm": 0.46528742332183304
               },
               {
                 "cellIndex": 971,
@@ -2889,16 +2889,16 @@
                   2777.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.9569285260170787,
-                  0.8490792052385145
+                  0.9563788065049792,
+                  0.8485386787552106
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.3885168237935428,
-                  -1.485778738880241
+                  -1.3892853313577744,
+                  -1.486414440210794
                 ],
-                "signedNormalMomentKNm": 0.1700657280265685,
-                "signedTwistingMomentKNm": -0.27066283215178155,
-                "absoluteBendingPlusTwistingKNm": 0.44072856017835005
+                "signedNormalMomentKNm": 0.1699630631953347,
+                "signedTwistingMomentKNm": -0.2707950618227071,
+                "absoluteBendingPlusTwistingKNm": 0.4407581250180418
               },
               {
                 "cellIndex": 1021,
@@ -2907,16 +2907,16 @@
                   2817.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.7104464746395068,
-                  0.6918790994178452
+                  0.7100155594753315,
+                  0.6914454933146144
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.548999657828985,
-                  -1.566739288963847
+                  -1.5495559008402784,
+                  -1.5672717773358034
                 ],
-                "signedNormalMomentKNm": 0.028046511481147042,
-                "signedTwistingMomentKNm": -0.06231477893585664,
-                "absoluteBendingPlusTwistingKNm": 0.09036129041700369
+                "signedNormalMomentKNm": 0.028029221055798918,
+                "signedTwistingMomentKNm": -0.062336553563521635,
+                "absoluteBendingPlusTwistingKNm": 0.09036577461932055
               },
               {
                 "cellIndex": 1051,
@@ -2925,16 +2925,16 @@
                   2902.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.6348333980026082,
-                  0.6012520302228432
+                  0.634454330857559,
+                  0.6008632911502205
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.591547244895123,
-                  -1.6196359674585055
+                  -1.592041506548851,
+                  -1.6200834211055954
                 ],
-                "signedNormalMomentKNm": 0.05253363069958169,
-                "signedTwistingMomentKNm": -0.13647528652502922,
-                "absoluteBendingPlusTwistingKNm": 0.1890089172246109
+                "signedNormalMomentKNm": 0.05250099893533063,
+                "signedTwistingMomentKNm": -0.13651530942531398,
+                "absoluteBendingPlusTwistingKNm": 0.18901630836064462
               },
               {
                 "cellIndex": 1108,
@@ -2943,16 +2943,16 @@
                   2917.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.5566063827102001,
-                  0.5515495883208468
+                  0.5562604574423363,
+                  0.5512015033104672
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6316635826733097,
-                  -1.63487102166208
+                  -1.6320835635313504,
+                  -1.6352832122133825
                 ],
-                "signedNormalMomentKNm": 0.008311169782732851,
-                "signedTwistingMomentKNm": -0.024499009532515423,
-                "absoluteBendingPlusTwistingKNm": 0.032810179315248274
+                "signedNormalMomentKNm": 0.008305964705646027,
+                "signedTwistingMomentKNm": -0.024505250818085494,
+                "absoluteBendingPlusTwistingKNm": 0.03281121552373152
               },
               {
                 "cellIndex": 1165,
@@ -2961,16 +2961,16 @@
                   3027.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.5035448167240504,
-                  0.47324334989752126
+                  0.5032462598655879,
+                  0.47292664431251197
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6438713720830473,
-                  -1.6414356967980865
+                  -1.6442515462463174,
+                  -1.641762103260737
                 ],
-                "signedNormalMomentKNm": 0.05372334916418644,
-                "signedTwistingMomentKNm": -0.18069188878846237,
-                "absoluteBendingPlusTwistingKNm": 0.23441523795264882
+                "signedNormalMomentKNm": 0.05368950972979549,
+                "signedTwistingMomentKNm": -0.180730750722888,
+                "absoluteBendingPlusTwistingKNm": 0.2344202604526835
               },
               {
                 "cellIndex": 1222,
@@ -2979,16 +2979,16 @@
                   3232.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.4235886386515019,
-                  0.3017677861627531
+                  0.42338283576143565,
+                  0.30152871807209775
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6007182845340446,
-                  -1.545425632702882
+                  -1.6009730502984902,
+                  -1.5455911768553703
                 ],
-                "signedNormalMomentKNm": 0.07434903354346113,
-                "signedTwistingMomentKNm": -0.322479751516785,
-                "absoluteBendingPlusTwistingKNm": 0.3968287850602461
+                "signedNormalMomentKNm": 0.07430343426793716,
+                "signedTwistingMomentKNm": -0.3225228332832707,
+                "absoluteBendingPlusTwistingKNm": 0.39682626755120787
               },
               {
                 "cellIndex": 1299,
@@ -2997,16 +2997,16 @@
                   3262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.3396655357694458,
-                  0.31853441892147827
+                  0.33954036350636885,
+                  0.31840768008126863
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.4922828656053853,
-                  -1.4863623764105747
+                  -1.4923669236154655,
+                  -1.4864347251869703
                 ],
-                "signedNormalMomentKNm": 0.00987299932036386,
-                "signedTwistingMomentKNm": -0.044679678630239396,
-                "absoluteBendingPlusTwistingKNm": 0.05455267795060326
+                "signedNormalMomentKNm": 0.009869220653814561,
+                "signedTwistingMomentKNm": -0.04468202473203653,
+                "absoluteBendingPlusTwistingKNm": 0.05455124538585109
               }
             ]
           },
@@ -3021,9 +3021,9 @@
             "grossWidthMm": 3000,
             "materialWidthMm": 3000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 18.849973225037942,
-            "signedTwistingMomentKNm": 8.99319201116594,
-            "absoluteBendingPlusTwistingKNm": 30.87662693950728,
+            "signedNormalMomentKNm": 18.840779100896665,
+            "signedTwistingMomentKNm": 8.986379202433344,
+            "absoluteBendingPlusTwistingKNm": 30.862154803894498,
             "intervals": [
               {
                 "cellIndex": 4,
@@ -3036,12 +3036,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -9.409939144493504e-15,
-                  4.038515108524704e-15
+                  1.1419249617207752e-14,
+                  4.695022490698648e-15
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": -1.8799984125890802e-16,
-                "absoluteBendingPlusTwistingKNm": 2.728922964247899e-16
+                "signedTwistingMomentKNm": 5.63999523776724e-16,
+                "absoluteBendingPlusTwistingKNm": 5.63999523776724e-16
               },
               {
                 "cellIndex": 81,
@@ -3054,12 +3054,12 @@
                   0
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -9.409939144493504e-15,
-                  4.038515108524704e-15
+                  1.1419249617207752e-14,
+                  4.695022490698648e-15
                 ],
                 "signedNormalMomentKNm": 0,
-                "signedTwistingMomentKNm": -1.8799984125890802e-16,
-                "absoluteBendingPlusTwistingKNm": 2.728922964247899e-16
+                "signedTwistingMomentKNm": 5.63999523776724e-16,
+                "absoluteBendingPlusTwistingKNm": 5.63999523776724e-16
               },
               {
                 "cellIndex": 158,
@@ -3068,16 +3068,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.00047977942165833287,
-                  0.2770962907255341
+                  0.0005378105570743932,
+                  0.27702914460013217
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.26657237652807103,
-                  0.3774059890438615
+                  0.2665142281722338,
+                  0.3773071954814144
                 ],
-                "signedNormalMomentKNm": 0.0020818205261039432,
-                "signedTwistingMomentKNm": 0.0048298377417894936,
-                "absoluteBendingPlusTwistingKNm": 0.006911658267893437
+                "signedNormalMomentKNm": 0.002081752163679049,
+                "signedTwistingMomentKNm": 0.004828660677402361,
+                "absoluteBendingPlusTwistingKNm": 0.006910412841081411
               },
               {
                 "cellIndex": 235,
@@ -3086,16 +3086,16 @@
                   462.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.43923716187093975,
-                  0.9146221873008391
+                  0.4390871687076006,
+                  0.9142539113700301
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.4146520422874362,
-                  0.8416234971295465
+                  0.414525818010926,
+                  0.8413273351055748
                 ],
-                "signedNormalMomentKNm": 0.030461835356365027,
-                "signedTwistingMomentKNm": 0.02826619963688211,
-                "absoluteBendingPlusTwistingKNm": 0.058728034993247136
+                "signedNormalMomentKNm": 0.03045017430174669,
+                "signedTwistingMomentKNm": 0.028256695945121264,
+                "absoluteBendingPlusTwistingKNm": 0.05870687024686795
               },
               {
                 "cellIndex": 285,
@@ -3104,16 +3104,16 @@
                   487.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.0992078907914844,
-                  1.3609337868921116
+                  1.0987454507996246,
+                  1.3603500691477692
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.982199445284845,
-                  1.2706731938063398
+                  0.9818372049889457,
+                  1.2701900231168741
                 ],
-                "signedNormalMomentKNm": 0.03075177097104495,
-                "signedTwistingMomentKNm": 0.02816090798863981,
-                "absoluteBendingPlusTwistingKNm": 0.05891267895968476
+                "signedNormalMomentKNm": 0.030738693999342426,
+                "signedTwistingMomentKNm": 0.028150340351322745,
+                "absoluteBendingPlusTwistingKNm": 0.05888903435066517
               },
               {
                 "cellIndex": 335,
@@ -3122,16 +3122,16 @@
                   647.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.6728100255934601,
-                  5.18540587805399
+                  1.6720633647905774,
+                  5.183051340379432
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  1.8928208288591124,
-                  3.9310678442470683
+                  1.8920682072460542,
+                  3.9294112041881437
                 ],
-                "signedNormalMomentKNm": 0.548657272291796,
-                "signedTwistingMomentKNm": 0.4659110938484945,
-                "absoluteBendingPlusTwistingKNm": 1.0145683661402904
+                "signedNormalMomentKNm": 0.5484091764136008,
+                "signedTwistingMomentKNm": 0.46571835291473584,
+                "absoluteBendingPlusTwistingKNm": 1.0141275293283365
               },
               {
                 "cellIndex": 384,
@@ -3140,16 +3140,16 @@
                   852.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  5.410019400905105,
-                  12.275452562475026
+                  5.407528577488658,
+                  12.269803781201993
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  5.888426345630165,
-                  8.473185307703387
+                  5.885879779179182,
+                  8.469447062888438
                 ],
-                "signedNormalMomentKNm": 1.8127608762464633,
-                "signedTwistingMomentKNm": 1.4720651944666892,
-                "absoluteBendingPlusTwistingKNm": 3.2848260707131525
+                "signedNormalMomentKNm": 1.8119265667657918,
+                "signedTwistingMomentKNm": 1.4714210013119309,
+                "absoluteBendingPlusTwistingKNm": 3.2833475680777227
               },
               {
                 "cellIndex": 434,
@@ -3158,16 +3158,16 @@
                   1057.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  13.018694217485846,
-                  15.68935512748114
+                  13.012723004780023,
+                  15.681985172217487
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  11.313239270870323,
-                  12.915563992641436
+                  11.30819427806044,
+                  12.909735255746043
                 ],
-                "signedNormalMomentKNm": 2.942575057859116,
-                "signedTwistingMomentKNm": 2.483452334509955,
-                "absoluteBendingPlusTwistingKNm": 5.426027392369071
+                "signedNormalMomentKNm": 2.9412075881422446,
+                "signedTwistingMomentKNm": 2.4823377772151645,
+                "absoluteBendingPlusTwistingKNm": 5.423545365357409
               },
               {
                 "cellIndex": 484,
@@ -3176,16 +3176,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  18.002120209378,
-                  11.377663818261556
+                  17.99381762930853,
+                  11.371953434434879
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  15.108931275734784,
-                  13.04175397939148
+                  15.102013865727784,
+                  13.035486628279475
                 ],
-                "signedNormalMomentKNm": 3.011427862833054,
-                "signedTwistingMomentKNm": 2.885445238650442,
-                "absoluteBendingPlusTwistingKNm": 5.8968731014834965
+                "signedNormalMomentKNm": 3.0099915340336993,
+                "signedTwistingMomentKNm": 2.884093800635744,
+                "absoluteBendingPlusTwistingKNm": 5.894085334669443
               },
               {
                 "cellIndex": 534,
@@ -3194,16 +3194,16 @@
                   1445.8333333333333
                 ],
                 "normalMomentEndsKNmPerM": [
-                  11.748864538203486,
-                  15.277454859958691
+                  11.74297238394895,
+                  15.270065112352134
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  7.710409189580769,
-                  5.827435666159069
+                  7.7061671957820606,
+                  5.8237960847858865
                 ],
-                "signedNormalMomentKNm": 2.477412611498199,
-                "signedTwistingMomentKNm": 1.2409691117761514,
-                "absoluteBendingPlusTwistingKNm": 3.7183817232743506
+                "signedNormalMomentKNm": 2.4761951038275987,
+                "signedTwistingMomentKNm": 1.2402466340520615,
+                "absoluteBendingPlusTwistingKNm": 3.71644173787966
               },
               {
                 "cellIndex": 584,
@@ -3212,16 +3212,16 @@
                   1629.1666666666667
                 ],
                 "normalMomentEndsKNmPerM": [
-                  14.48935575299115,
-                  11.595072376747744
+                  14.482227169133543,
+                  11.589444603407308
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.050744158084232,
-                  4.579574539177399
+                  6.046745932487438,
+                  4.576028824095406
                 ],
-                "signedNormalMomentKNm": 2.3910725785594007,
-                "signedTwistingMomentKNm": 0.974445880582317,
-                "absoluteBendingPlusTwistingKNm": 3.3655184591417178
+                "signedNormalMomentKNm": 2.389903245816247,
+                "signedTwistingMomentKNm": 0.9737543526867615,
+                "absoluteBendingPlusTwistingKNm": 3.3636575985030084
               },
               {
                 "cellIndex": 634,
@@ -3230,16 +3230,16 @@
                   1812.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  10.303523871561971,
-                  8.090959786024875
+                  10.298298692389116,
+                  8.086915075448015
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  3.4244798023954206,
-                  2.801624689769133
+                  3.4213321209524854,
+                  2.7986948471803457
                 ],
-                "signedNormalMomentKNm": 1.6861610019454603,
-                "signedTwistingMomentKNm": 0.5707262451150839,
-                "absoluteBendingPlusTwistingKNm": 2.2568872470605443
+                "signedNormalMomentKNm": 1.6853112620517363,
+                "signedTwistingMomentKNm": 0.5701691387455093,
+                "absoluteBendingPlusTwistingKNm": 2.2554804007972455
               },
               {
                 "cellIndex": 684,
@@ -3248,16 +3248,16 @@
                   1940
                 ],
                 "normalMomentEndsKNmPerM": [
-                  7.428825600013849,
-                  6.247197120310589
+                  7.424965306980898,
+                  6.243967205384982
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  2.0850665924306973,
-                  1.6019310277151573
+                  2.082431212329533,
+                  1.5995058351051927
                 ],
-                "signedNormalMomentKNm": 0.8718464484206829,
-                "signedTwistingMomentKNm": 0.23504609828429823,
-                "absoluteBendingPlusTwistingKNm": 1.106892546704981
+                "signedNormalMomentKNm": 0.871394447663325,
+                "signedTwistingMomentKNm": 0.2347234867739638,
+                "absoluteBendingPlusTwistingKNm": 1.1061179344372887
               },
               {
                 "cellIndex": 731,
@@ -3266,16 +3266,16 @@
                   2067.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  5.777829113976546,
-                  4.9474627521219645
+                  5.77474959809112,
+                  4.9448411774557615
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  1.064209418599284,
-                  0.6502044132976692
+                  1.0620276815509315,
+                  0.6482143547164801
                 ],
-                "signedNormalMomentKNm": 0.6837373564637801,
-                "signedTwistingMomentKNm": 0.10929388178343077,
-                "absoluteBendingPlusTwistingKNm": 0.7930312382472109
+                "signedNormalMomentKNm": 0.6833739119411136,
+                "signedTwistingMomentKNm": 0.10902792981204751,
+                "absoluteBendingPlusTwistingKNm": 0.7924018417531611
               },
               {
                 "cellIndex": 778,
@@ -3284,16 +3284,16 @@
                   2177.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  4.5498895922636855,
-                  4.028063853318692
+                  4.5474070443739905,
+                  4.025882168488134
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.24211049244278826,
-                  -0.0429224871425012
+                  0.2403155419577487,
+                  -0.04457597837248255
                 ],
-                "signedNormalMomentKNm": 0.4717874395070307,
-                "signedTwistingMomentKNm": 0.01095534029151579,
-                "absoluteBendingPlusTwistingKNm": 0.483453776082449
+                "signedNormalMomentKNm": 0.4715309067074169,
+                "signedTwistingMomentKNm": 0.01076567599718964,
+                "absoluteBendingPlusTwistingKNm": 0.48306379389787646
               },
               {
                 "cellIndex": 825,
@@ -3302,16 +3302,16 @@
                   2212.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.8087226359002417,
-                  3.668601565332864
+                  3.8066218555650297,
+                  3.666583849611465
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.23907081981522715,
-                  -0.3179875330193658
+                  -0.24062430530495363,
+                  -0.31949984084822786
                 ],
-                "signedNormalMomentKNm": 0.13085317352157938,
-                "signedTwistingMomentKNm": -0.009748521174605377,
-                "absoluteBendingPlusTwistingKNm": 0.14060169469618475
+                "signedNormalMomentKNm": 0.13078109984058867,
+                "signedTwistingMomentKNm": -0.009802172557680677,
+                "absoluteBendingPlusTwistingKNm": 0.14058327239826934
               },
               {
                 "cellIndex": 872,
@@ -3320,16 +3320,16 @@
                   2400.8333333333335
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.388595012542345,
-                  2.816638024352765
+                  3.386692341209535,
+                  2.8150913674557407
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.5719584083127979,
-                  -0.903141742549755
+                  -0.5733326588234751,
+                  -0.9043238911935209
                 ],
-                "signedNormalMomentKNm": 0.58432611097429,
-                "signedTwistingMomentKNm": -0.13890526420622384,
-                "absoluteBendingPlusTwistingKNm": 0.7232313751805138
+                "signedNormalMomentKNm": 0.5840012992326473,
+                "signedTwistingMomentKNm": -0.13914599179326725,
+                "absoluteBendingPlusTwistingKNm": 0.7231472910259146
               },
               {
                 "cellIndex": 922,
@@ -3338,16 +3338,16 @@
                   2589.1666666666665
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.4128980241635154,
-                  2.025824373506333
+                  2.411537810168952,
+                  2.024711589382473
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.194307608638482,
-                  -1.3854940725778335
+                  -1.1953020239417045,
+                  -1.3863419782319697
                 ],
-                "signedNormalMomentKNm": 0.41797969244724337,
-                "signedTwistingMomentKNm": -0.24293132498120265,
-                "absoluteBendingPlusTwistingKNm": 0.660911017428446
+                "signedNormalMomentKNm": 0.41774681845775846,
+                "signedTwistingMomentKNm": -0.24310481020468727,
+                "absoluteBendingPlusTwistingKNm": 0.6608516286624457
               },
               {
                 "cellIndex": 972,
@@ -3356,16 +3356,16 @@
                   2777.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.7427865851599944,
-                  1.4388612745147586
+                  1.741844931488641,
+                  1.4380912200909335
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.54232774100707,
-                  -1.6330622675885142
+                  -1.5430328416143706,
+                  -1.6336567871707202
                 ],
-                "signedNormalMomentKNm": 0.29960517345270615,
-                "signedTwistingMomentKNm": -0.2990158924760844,
-                "absoluteBendingPlusTwistingKNm": 0.5986210659287905
+                "signedNormalMomentKNm": 0.29944398760707686,
+                "signedTwistingMomentKNm": -0.29913827337726295,
+                "absoluteBendingPlusTwistingKNm": 0.5985822609843399
               },
               {
                 "cellIndex": 1022,
@@ -3374,16 +3374,16 @@
                   2817.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.309368606844255,
-                  1.2545008449133175
+                  1.3086972184763639,
+                  1.2538582030232774
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.686470220964347,
-                  -1.695875189634617
+                  -1.6869952184958836,
+                  -1.696380457498436
                 ],
-                "signedNormalMomentKNm": 0.051277389035151444,
-                "signedTwistingMomentKNm": -0.06764690821197927,
-                "absoluteBendingPlusTwistingKNm": 0.11892429724713072
+                "signedNormalMomentKNm": 0.05125110842999282,
+                "signedTwistingMomentKNm": -0.0676675135198864,
+                "absoluteBendingPlusTwistingKNm": 0.11891862194987922
               },
               {
                 "cellIndex": 1052,
@@ -3392,16 +3392,16 @@
                   2902.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.2086756751756238,
-                  1.103188798680824
+                  1.208083336632688,
+                  1.1026492658929248
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.714631107022832,
-                  -1.72567259347046
+                  -1.7151023019638034,
+                  -1.7261048715161487
                 ],
-                "signedNormalMomentKNm": 0.09825424013889904,
-                "signedTwistingMomentKNm": -0.14621290727096492,
-                "absoluteBendingPlusTwistingKNm": 0.24446714740986397
+                "signedNormalMomentKNm": 0.09820613560733855,
+                "signedTwistingMomentKNm": -0.14625130487289797,
+                "absoluteBendingPlusTwistingKNm": 0.24445744048023654
               },
               {
                 "cellIndex": 1109,
@@ -3410,16 +3410,16 @@
                   2917.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.0698559003721937,
-                  1.0526241813346298
+                  1.0693561171460904,
+                  1.0521326188059101
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.7327723586531398,
-                  -1.7334654103195555
+                  -1.733179945064864,
+                  -1.7338665020956012
                 ],
-                "signedNormalMomentKNm": 0.015918600612801176,
-                "signedTwistingMomentKNm": -0.025996783267295213,
-                "absoluteBendingPlusTwistingKNm": 0.041915383880096385
+                "signedNormalMomentKNm": 0.015911165519640003,
+                "signedTwistingMomentKNm": -0.026002848353703485,
+                "absoluteBendingPlusTwistingKNm": 0.04191401387334349
               },
               {
                 "cellIndex": 1166,
@@ -3428,16 +3428,16 @@
                   3027.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.0266664461254673,
-                  0.9118254506797873
+                  1.0262215074377428,
+                  0.9114315488392303
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.7371670970546984,
-                  -1.732341094436532
+                  -1.7375383889811173,
+                  -1.7326665534415313
                 ],
-                "signedNormalMomentKNm": 0.106617054324289,
-                "signedTwistingMomentKNm": -0.19082295053201767,
-                "absoluteBendingPlusTwistingKNm": 0.2974400048563067
+                "signedNormalMomentKNm": 0.10657091809523352,
+                "signedTwistingMomentKNm": -0.19086127183324567,
+                "absoluteBendingPlusTwistingKNm": 0.2974321899284792
               },
               {
                 "cellIndex": 1223,
@@ -3446,16 +3446,16 @@
                   3232.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.8861574254100305,
-                  0.701084854189718
+                  0.8858696555884416,
+                  0.7008614305986989
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.7132161289281886,
-                  -1.6683462589697986
+                  -1.713471028557551,
+                  -1.6685154121127046
                 ],
-                "signedNormalMomentKNm": 0.1626923336589742,
-                "signedTwistingMomentKNm": -0.34661014475954366,
-                "absoluteBendingPlusTwistingKNm": 0.5093024784185178
+                "signedNormalMomentKNm": 0.1626399363341819,
+                "signedTwistingMomentKNm": -0.34665361016870117,
+                "absoluteBendingPlusTwistingKNm": 0.509293546502883
               },
               {
                 "cellIndex": 1300,
@@ -3464,16 +3464,16 @@
                   3262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.7335493176880672,
-                  0.7141523085461724
+                  0.7334361497109256,
+                  0.7140483799334889
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.6208993291697482,
-                  -1.6114111128189545
+                  -1.6209791777873646,
+                  -1.6114773558310946
                 ],
-                "signedNormalMomentKNm": 0.02171552439351359,
-                "signedTwistingMomentKNm": -0.048484656629830536,
-                "absoluteBendingPlusTwistingKNm": 0.07020018102334413
+                "signedNormalMomentKNm": 0.021712267944666217,
+                "signedTwistingMomentKNm": -0.04848684800427688,
+                "absoluteBendingPlusTwistingKNm": 0.0701991159489431
               }
             ]
           },
@@ -3488,9 +3488,9 @@
             "grossWidthMm": 3000,
             "materialWidthMm": 3000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 32.33103536107886,
-            "signedTwistingMomentKNm": 9.470649760612817,
-            "absoluteBendingPlusTwistingKNm": 47.79375643194013,
+            "signedNormalMomentKNm": 32.31459739427325,
+            "signedTwistingMomentKNm": 9.464015312251162,
+            "absoluteBendingPlusTwistingKNm": 47.7707887537158,
             "intervals": [
               {
                 "cellIndex": 7,
@@ -3499,16 +3499,16 @@
                   332.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  36.99071291905199,
-                  37.75987446429852
+                  36.97375197521862,
+                  37.74255003163651
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  15.898653248531602,
-                  15.460504642231472
+                  15.891213409971671,
+                  15.45328673600626
                 ],
-                "signedNormalMomentKNm": 2.616270558417268,
-                "signedTwistingMomentKNm": 1.0975705261767077,
-                "absoluteBendingPlusTwistingKNm": 3.7138410845939758
+                "signedNormalMomentKNm": 2.6150705702399297,
+                "signedTwistingMomentKNm": 1.0970575051092277,
+                "absoluteBendingPlusTwistingKNm": 3.7121280753491575
               },
               {
                 "cellIndex": 84,
@@ -3517,16 +3517,16 @@
                   402.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  38.095890003791496,
-                  46.08833805420948
+                  38.07841436448437,
+                  46.06702433624664
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  17.00835175048249,
-                  17.82466115828951
+                  17.000389289294343,
+                  17.81635612462769
                 ],
-                "signedNormalMomentKNm": 2.946447982030034,
-                "signedTwistingMomentKNm": 1.21915545180702,
-                "absoluteBendingPlusTwistingKNm": 4.165603433837054
+                "signedNormalMomentKNm": 2.9450903545255853,
+                "signedTwistingMomentKNm": 1.2185860894872713,
+                "absoluteBendingPlusTwistingKNm": 4.163676444012856
               },
               {
                 "cellIndex": 161,
@@ -3535,16 +3535,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  59.088039439137006,
-                  54.141219027549326
+                  59.06092429173693,
+                  54.11629845664075
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  42.13425807601767,
-                  39.85822727577036
+                  42.11490233815374,
+                  39.83989058779787
                 ],
-                "signedNormalMomentKNm": 0.8492194385001475,
-                "signedTwistingMomentKNm": 0.6149436401384102,
-                "absoluteBendingPlusTwistingKNm": 1.4641630786385575
+                "signedNormalMomentKNm": 0.8488291706128326,
+                "signedTwistingMomentKNm": 0.614660946944637,
+                "absoluteBendingPlusTwistingKNm": 1.4634901175574697
               },
               {
                 "cellIndex": 238,
@@ -3553,16 +3553,16 @@
                   462.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  51.298887937892836,
-                  43.3208140686744
+                  51.27522475558529,
+                  43.30065273952851
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  31.099447672991406,
-                  26.445456476852073
+                  31.08504468596465,
+                  26.433140412085773
                 ],
-                "signedNormalMomentKNm": 2.1289432951477627,
-                "signedTwistingMomentKNm": 1.294760343371478,
-                "absoluteBendingPlusTwistingKNm": 3.4237036385192408
+                "signedNormalMomentKNm": 2.1279572436400604,
+                "signedTwistingMomentKNm": 1.2941591647061346,
+                "absoluteBendingPlusTwistingKNm": 3.422116408346195
               },
               {
                 "cellIndex": 288,
@@ -3571,16 +3571,16 @@
                   487.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  40.54556206749196,
-                  38.31877238922208
+                  40.52662737746034,
+                  38.30079487131969
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  21.0621308468138,
-                  19.56043173865366
+                  21.05223010829385,
+                  19.55120639615918
                 ],
-                "signedNormalMomentKNm": 0.9858041807089255,
-                "signedTwistingMomentKNm": 0.5077820323183433,
-                "absoluteBendingPlusTwistingKNm": 1.4935862130272688
+                "signedNormalMomentKNm": 0.9853427781097506,
+                "signedTwistingMomentKNm": 0.5075429563056629,
+                "absoluteBendingPlusTwistingKNm": 1.4928857344154136
               },
               {
                 "cellIndex": 338,
@@ -3589,16 +3589,16 @@
                   647.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  35.090022989685686,
-                  28.085149384199113
+                  35.07346089872635,
+                  28.07152781491296
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  14.905601959148015,
-                  11.31769070843377
+                  14.89845096079649,
+                  11.312156618151624
                 ],
-                "signedNormalMomentKNm": 5.054013789910784,
-                "signedTwistingMomentKNm": 2.0978634134065426,
-                "absoluteBendingPlusTwistingKNm": 7.151877203317326
+                "signedNormalMomentKNm": 5.051599097091145,
+                "signedTwistingMomentKNm": 2.096848606315849,
+                "absoluteBendingPlusTwistingKNm": 7.148447703406994
               },
               {
                 "cellIndex": 387,
@@ -3607,16 +3607,16 @@
                   852.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  25.514936851810212,
-                  19.167571212215375
+                  25.502410656606013,
+                  19.157733538167758
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  9.171057448306643,
-                  8.835552305665344
+                  9.166467701343183,
+                  8.831105111264202
                 ],
-                "signedNormalMomentKNm": 4.579957076562622,
-                "signedTwistingMomentKNm": 1.8456774997821286,
-                "absoluteBendingPlusTwistingKNm": 6.425634576344751
+                "signedNormalMomentKNm": 4.577664779964311,
+                "signedTwistingMomentKNm": 1.8447512132922572,
+                "absoluteBendingPlusTwistingKNm": 6.4224159932565685
               },
               {
                 "cellIndex": 437,
@@ -3625,16 +3625,16 @@
                   1057.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  18.761773093844702,
-                  13.791604436126287
+                  18.752067167160696,
+                  13.784047122496045
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  7.893029958716429,
-                  7.17524092155589
+                  7.888969907392222,
+                  7.171464771944641
                 ],
-                "signedNormalMomentKNm": 3.336721196822026,
-                "signedTwistingMomentKNm": 1.5444977652279126,
-                "absoluteBendingPlusTwistingKNm": 4.881218962049939
+                "signedNormalMomentKNm": 3.3349517146898155,
+                "signedTwistingMomentKNm": 1.5436945546320284,
+                "absoluteBendingPlusTwistingKNm": 4.878646269321844
               },
               {
                 "cellIndex": 487,
@@ -3643,16 +3643,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  13.76693024946372,
-                  10.154255033799211
+                  13.759341478682103,
+                  10.148289247306405
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.174094025411693,
-                  5.261304952741216
+                  6.170702457858419,
+                  5.258257563087998
                 ],
-                "signedNormalMomentKNm": 2.45192149153445,
-                "signedTwistingMomentKNm": 1.1721283952606731,
-                "absoluteBendingPlusTwistingKNm": 3.624049886795123
+                "signedNormalMomentKNm": 2.4505321494138217,
+                "signedTwistingMomentKNm": 1.1714684021470076,
+                "absoluteBendingPlusTwistingKNm": 3.6220005515608293
               },
               {
                 "cellIndex": 537,
@@ -3661,16 +3661,16 @@
                   1445.8333333333333
                 ],
                 "normalMomentEndsKNmPerM": [
-                  10.118404064840874,
-                  7.900692844457598
+                  10.112412613097035,
+                  7.895776254846785
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  4.179770812063862,
-                  3.2788221730902136
+                  4.177127411038647,
+                  3.2765126165771292
                 ],
-                "signedNormalMomentKNm": 1.651750550019026,
-                "signedTwistingMomentKNm": 0.6837043569724567,
-                "absoluteBendingPlusTwistingKNm": 2.3354549069914827
+                "signedNormalMomentKNm": 1.6507506462281831,
+                "signedTwistingMomentKNm": 0.6832503358647792,
+                "absoluteBendingPlusTwistingKNm": 2.334000982092962
               },
               {
                 "cellIndex": 587,
@@ -3679,16 +3679,16 @@
                   1629.1666666666667
                 ],
                 "normalMomentEndsKNmPerM": [
-                  7.727814809731486,
-                  6.2715542647871505
+                  7.722931420629274,
+                  6.2674721555796395
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  2.2793000161588917,
-                  1.4449661843518995
+                  2.277359338574659,
+                  1.4433347015044282
                 ],
-                "signedNormalMomentKNm": 1.2832754984975427,
-                "signedTwistingMomentKNm": 0.34139106838015615,
-                "absoluteBendingPlusTwistingKNm": 1.624666566877699
+                "signedNormalMomentKNm": 1.2824536611524846,
+                "signedTwistingMomentKNm": 0.3410636203405833,
+                "absoluteBendingPlusTwistingKNm": 1.6235172814930678
               },
               {
                 "cellIndex": 637,
@@ -3697,16 +3697,16 @@
                   1812.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  5.979632230183699,
-                  5.064555352815065
+                  5.975636569408086,
+                  5.061165256840246
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.5940085247071605,
-                  -0.09109200635136849
+                  0.5926938528691785,
+                  -0.09214786496981694
                 ],
-                "signedNormalMomentKNm": 1.0123838617748862,
-                "signedTwistingMomentKNm": 0.046100680849280914,
-                "absoluteBendingPlusTwistingKNm": 1.060705026716024
+                "signedNormalMomentKNm": 1.0117068340727635,
+                "signedTwistingMomentKNm": 0.04588338222410813,
+                "absoluteBendingPlusTwistingKNm": 1.0598633332515013
               },
               {
                 "cellIndex": 687,
@@ -3715,16 +3715,16 @@
                   1940
                 ],
                 "normalMomentEndsKNmPerM": [
-                  4.753325657134986,
-                  4.3422285494980954
+                  4.750041499033683,
+                  4.339282654656473
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.6626420661000322,
-                  -1.015069845056484
+                  -0.6634796905066467,
+                  -1.0157692362304616
                 ],
-                "signedNormalMomentKNm": 0.579841580672859,
-                "signedTwistingMomentKNm": -0.1069541343362279,
-                "absoluteBendingPlusTwistingKNm": 0.6867957150090869
+                "signedNormalMomentKNm": 0.5794444147977476,
+                "signedTwistingMomentKNm": -0.10705211907949065,
+                "absoluteBendingPlusTwistingKNm": 0.6864965338772382
               },
               {
                 "cellIndex": 734,
@@ -3733,16 +3733,16 @@
                   2067.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  4.0809623106485295,
-                  3.747461155880365
+                  4.078113941364201,
+                  3.7449230976736154
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.340951843916026,
-                  -1.5966007766608206
+                  -1.341520749679638,
+                  -1.597062344301145
                 ],
-                "signedNormalMomentKNm": 0.49906199599121703,
-                "signedTwistingMomentKNm": -0.18726897956177396,
-                "absoluteBendingPlusTwistingKNm": 0.6863309755529909
+                "signedNormalMomentKNm": 0.4987186112386608,
+                "signedTwistingMomentKNm": -0.1873346722412749,
+                "absoluteBendingPlusTwistingKNm": 0.6860532834799357
               },
               {
                 "cellIndex": 781,
@@ -3751,16 +3751,16 @@
                   2177.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.522343042143419,
-                  3.263807047206824
+                  3.51989594897962,
+                  3.2616163489494046
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.8083311020690964,
-                  -1.9639351882354767
+                  -1.8086999352595132,
+                  -1.9642308287600991
                 ],
-                "signedNormalMomentKNm": 0.37323825491426343,
-                "signedTwistingMomentKNm": -0.20747464596675153,
-                "absoluteBendingPlusTwistingKNm": 0.580712900881015
+                "signedNormalMomentKNm": 0.37298317638609635,
+                "signedTwistingMomentKNm": -0.2075111920210787,
+                "absoluteBendingPlusTwistingKNm": 0.580494368407175
               },
               {
                 "cellIndex": 828,
@@ -3769,16 +3769,16 @@
                   2212.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  3.1379151737158066,
-                  3.059697561019826
+                  3.1357788630889694,
+                  3.0576411224061615
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.0561380952311614,
-                  -2.095081866398199
+                  -2.0563877107779494,
+                  -2.095311154592106
                 ],
-                "signedNormalMomentKNm": 0.10845822285787358,
-                "signedTwistingMomentKNm": -0.07264634932851381,
-                "absoluteBendingPlusTwistingKNm": 0.1811045721863874
+                "signedNormalMomentKNm": 0.1083848497461648,
+                "signedTwistingMomentKNm": -0.07265473014397597,
+                "absoluteBendingPlusTwistingKNm": 0.18103957989014077
               },
               {
                 "cellIndex": 875,
@@ -3787,16 +3787,16 @@
                   2400.8333333333335
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.9037551420972436,
-                  2.514655550499995
+                  2.9017782552389066,
+                  2.513095121192425
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.2022663324761664,
-                  -2.34511283453941
+                  -2.202434129538386,
+                  -2.345188110344448
                 ],
-                "signedNormalMomentKNm": 0.510233673552907,
-                "signedTwistingMomentKNm": -0.4282115382273004,
-                "absoluteBendingPlusTwistingKNm": 0.9384452117802075
+                "signedNormalMomentKNm": 0.5099005762806175,
+                "signedTwistingMomentKNm": -0.42823442758896724,
+                "absoluteBendingPlusTwistingKNm": 0.9381350038695847
               },
               {
                 "cellIndex": 925,
@@ -3805,16 +3805,16 @@
                   2589.1666666666665
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.2987827547336845,
-                  1.9687407634396066
+                  2.2973526605830603,
+                  1.9677062871409412
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.447124477490458,
-                  -2.494271027602044
+                  -2.447115866991001,
+                  -2.494192690500238
                 ],
-                "signedNormalMomentKNm": 0.4018584646279843,
-                "signedTwistingMomentKNm": -0.4653147433962098,
-                "absoluteBendingPlusTwistingKNm": 0.8671732080241941
+                "signedNormalMomentKNm": 0.4016263842440094,
+                "signedTwistingMomentKNm": -0.4653065558304242,
+                "absoluteBendingPlusTwistingKNm": 0.8669329400744337
               },
               {
                 "cellIndex": 975,
@@ -3823,16 +3823,16 @@
                   2777.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.8318372834010737,
-                  1.567113214861906
+                  1.8309278302824343,
+                  1.566584915722625
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.516111800161047,
-                  -2.487411597801932
+                  -2.515968847105092,
+                  -2.487214664765323
                 ],
-                "signedNormalMomentKNm": 0.32006783858643084,
-                "signedTwistingMomentKNm": -0.4711651199748476,
-                "absoluteBendingPlusTwistingKNm": 0.7912329585612785
+                "signedNormalMomentKNm": 0.31993245024881,
+                "signedTwistingMomentKNm": -0.4711331140344644,
+                "absoluteBendingPlusTwistingKNm": 0.7910655642832745
               },
               {
                 "cellIndex": 1025,
@@ -3841,16 +3841,16 @@
                   2817.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.511892974965767,
-                  1.464737216772785
+                  1.511439289391042,
+                  1.4643636005483647
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.467582975112929,
-                  -2.4526654386491775
+                  -2.467354312190263,
+                  -2.4524269590556265
                 ],
-                "signedNormalMomentKNm": 0.05953260383477105,
-                "signedTwistingMomentKNm": -0.09840496827524213,
-                "absoluteBendingPlusTwistingKNm": 0.1579375721100132
+                "signedNormalMomentKNm": 0.05951605779878813,
+                "signedTwistingMomentKNm": -0.09839562542491778,
+                "absoluteBendingPlusTwistingKNm": 0.1579116832237059
               },
               {
                 "cellIndex": 1055,
@@ -3859,16 +3859,16 @@
                   2902.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.4525272274604155,
-                  1.3635431424664775
+                  1.4521944108922367,
+                  1.3633802496316585
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.4324481344122013,
-                  -2.3913188582381757
+                  -2.432194181754598,
+                  -2.3910454240578205
                 ],
-                "signedNormalMomentKNm": 0.11968299072189297,
-                "signedTwistingMomentKNm": -0.20501009718764104,
-                "absoluteBendingPlusTwistingKNm": 0.324693087909534
+                "signedNormalMomentKNm": 0.11966192307226554,
+                "signedTwistingMomentKNm": -0.2049876832470278,
+                "absoluteBendingPlusTwistingKNm": 0.32464960631929335
               },
               {
                 "cellIndex": 1112,
@@ -3877,16 +3877,16 @@
                   2917.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.3563345225920707,
-                  1.3423318814957197
+                  1.3562043725410844,
+                  1.3422318113554867
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.367660978670951,
-                  -2.3590757293352507
+                  -2.367376485095869,
+                  -2.3587879808745527
                 ],
-                "signedNormalMomentKNm": 0.020239998030658426,
-                "signedTwistingMomentKNm": -0.03545052531004651,
-                "absoluteBendingPlusTwistingKNm": 0.05569052334070494
+                "signedNormalMomentKNm": 0.020238271379224283,
+                "signedTwistingMomentKNm": -0.035446233494778163,
+                "absoluteBendingPlusTwistingKNm": 0.05568450487400245
               },
               {
                 "cellIndex": 1169,
@@ -3895,16 +3895,16 @@
                   3027.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.3452648938805847,
-                  1.2595043112668423
+                  1.3452064961801447,
+                  1.2596677814789043
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.3235253683319614,
-                  -2.248492673443511
+                  -2.323223712905785,
+                  -2.2481675895829354
                 ],
-                "signedNormalMomentKNm": 0.1432623062831085,
-                "signedTwistingMomentKNm": -0.25146099229765095,
-                "absoluteBendingPlusTwistingKNm": 0.39472329858075944
+                "signedNormalMomentKNm": 0.1432680852712477,
+                "signedTwistingMomentKNm": -0.2514265216368796,
+                "absoluteBendingPlusTwistingKNm": 0.3946946069081273
               },
               {
                 "cellIndex": 1226,
@@ -3913,16 +3913,16 @@
                   3232.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.2970802125809193,
-                  1.2289828292787923
+                  1.2973577262977152,
+                  1.2296707326989582
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -2.126146816943021,
-                  -1.9225670448480143
+                  -2.125784233632387,
+                  -1.9221482557923084
                 ],
-                "signedNormalMomentKNm": 0.2589214617906205,
-                "signedTwistingMomentKNm": -0.41499317083358106,
-                "absoluteBendingPlusTwistingKNm": 0.6739146326242016
+                "signedNormalMomentKNm": 0.259020417047159,
+                "signedTwistingMomentKNm": -0.4149130801660313,
+                "absoluteBendingPlusTwistingKNm": 0.6739334972131903
               },
               {
                 "cellIndex": 1303,
@@ -3931,16 +3931,16 @@
                   3262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.3258297254120919,
-                  1.3359735605081577
+                  1.326676211143999,
+                  1.3368689236407572
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.7058490989806474,
-                  -1.6654941265199656
+                  -1.7053651117236281,
+                  -1.665002235548248
                 ],
-                "signedNormalMomentKNm": 0.039927049288803744,
-                "signedTwistingMomentKNm": -0.0505701483825092,
-                "absoluteBendingPlusTwistingKNm": 0.09049719767131295
+                "signedNormalMomentKNm": 0.039953177021771334,
+                "signedTwistingMomentKNm": -0.05055551020907814,
+                "absoluteBendingPlusTwistingKNm": 0.09050868723084948
               }
             ]
           },
@@ -3955,9 +3955,9 @@
             "grossWidthMm": 2000,
             "materialWidthMm": 2000,
             "gapsMm": [],
-            "signedNormalMomentKNm": 20.35577960656715,
-            "signedTwistingMomentKNm": 6.338435440583706,
-            "absoluteBendingPlusTwistingKNm": 28.082239571878638,
+            "signedNormalMomentKNm": 20.34430968353485,
+            "signedTwistingMomentKNm": 6.333795489975144,
+            "absoluteBendingPlusTwistingKNm": 28.06598394146985,
             "intervals": [
               {
                 "cellIndex": 580,
@@ -3966,16 +3966,16 @@
                   332.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  27.58374353615639,
-                  27.25860350473252
+                  27.571934125485306,
+                  27.24692625507228
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  7.522493472158038,
-                  7.3955122991247375
+                  7.51817245487414,
+                  7.391337778490734
                 ],
-                "signedNormalMomentKNm": 1.919482146431112,
-                "signedTwistingMomentKNm": 0.5221302019948972,
-                "absoluteBendingPlusTwistingKNm": 2.441612348426009
+                "signedNormalMomentKNm": 1.9186601133195158,
+                "signedTwistingMomentKNm": 0.5218328581677706,
+                "absoluteBendingPlusTwistingKNm": 2.4404929714872865
               },
               {
                 "cellIndex": 581,
@@ -3984,16 +3984,16 @@
                   402.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  29.551787351847548,
-                  22.3309627186015
+                  29.539155296527962,
+                  22.321304206076775
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  17.304054216068835,
-                  15.781331100087128
+                  17.294947613725004,
+                  15.77293653887497
                 ],
-                "signedNormalMomentKNm": 1.815896252465717,
-                "signedTwistingMomentKNm": 1.1579884860654588,
-                "absoluteBendingPlusTwistingKNm": 2.9738847385311757
+                "signedNormalMomentKNm": 1.815116082591166,
+                "signedTwistingMomentKNm": 1.157375945340999,
+                "absoluteBendingPlusTwistingKNm": 2.972492027932165
               },
               {
                 "cellIndex": 582,
@@ -4002,16 +4002,16 @@
                   417.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  19.817605658409995,
-                  21.203849309036727
+                  19.809068976037324,
+                  21.194778946812505
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  4.938153212489763,
-                  5.2795473715151955
+                  4.934008475963353,
+                  5.275258093524146
                 ],
-                "signedNormalMomentKNm": 0.3076609122558504,
-                "signedTwistingMomentKNm": 0.0766327543800372,
-                "absoluteBendingPlusTwistingKNm": 0.3842936666358876
+                "signedNormalMomentKNm": 0.3075288594213737,
+                "signedTwistingMomentKNm": 0.07656949927115624,
+                "absoluteBendingPlusTwistingKNm": 0.38409835869252995
               },
               {
                 "cellIndex": 583,
@@ -4020,16 +4020,16 @@
                   628.75
                 ],
                 "normalMomentEndsKNmPerM": [
-                  24.203262941222505,
-                  20.246282388149325
+                  24.192840079978637,
+                  20.237160125155825
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  10.155480291832799,
-                  7.853908248364151
+                  10.149464999248192,
+                  7.8489656705259385
                 ],
-                "signedNormalMomentKNm": 4.6949832254149,
-                "signedTwistingMomentKNm": 1.902241664558303,
-                "absoluteBendingPlusTwistingKNm": 6.597224889973202
+                "signedNormalMomentKNm": 4.692918771667327,
+                "signedTwistingMomentKNm": 1.9010842394948924,
+                "absoluteBendingPlusTwistingKNm": 6.594003011162219
               },
               {
                 "cellIndex": 584,
@@ -4038,16 +4038,16 @@
                   840
                 ],
                 "normalMomentEndsKNmPerM": [
-                  20.220481584183915,
-                  15.982510011537546
+                  20.211280980001202,
+                  15.974612946167344
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  6.151497986916726,
-                  4.817496467139088
+                  6.1474404626167445,
+                  4.814130680050201
                 ],
-                "signedNormalMomentKNm": 3.8239409872980787,
-                "signedTwistingMomentKNm": 1.1586000392096454,
-                "absoluteBendingPlusTwistingKNm": 4.982541026507724
+                "signedNormalMomentKNm": 3.8221350459515526,
+                "signedTwistingMomentKNm": 1.157815951944196,
+                "absoluteBendingPlusTwistingKNm": 4.979950997895749
               },
               {
                 "cellIndex": 585,
@@ -4056,16 +4056,16 @@
                   1051.25
                 ],
                 "normalMomentEndsKNmPerM": [
-                  15.081712461678123,
-                  11.056808262032241
+                  15.074165417358728,
+                  11.05065081570674
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  4.250441642600961,
-                  4.275771895111178
+                  4.247376669204511,
+                  4.272770790632546
                 ],
-                "signedNormalMomentKNm": 2.760881251441907,
-                "signedTwistingMomentKNm": 0.9005813049208445,
-                "absoluteBendingPlusTwistingKNm": 3.6614625563627516
+                "signedNormalMomentKNm": 2.75943371461754,
+                "signedTwistingMomentKNm": 0.8999405754452892,
+                "absoluteBendingPlusTwistingKNm": 3.659374290062829
               },
               {
                 "cellIndex": 586,
@@ -4074,16 +4074,16 @@
                   1262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  11.123436656769025,
-                  7.585680046563976
+                  11.117222389695685,
+                  7.58076233679701
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  3.821350362632564,
-                  3.2196657991653925
+                  3.8185973156215027,
+                  3.21724007018591
                 ],
-                "signedNormalMomentKNm": 1.9761504517895483,
-                "signedTwistingMomentKNm": 0.7437073320899091,
-                "absoluteBendingPlusTwistingKNm": 2.7198577838794575
+                "signedNormalMomentKNm": 1.9749746367357908,
+                "signedTwistingMomentKNm": 0.7431603238759079,
+                "absoluteBendingPlusTwistingKNm": 2.7181349606116987
               },
               {
                 "cellIndex": 587,
@@ -4092,16 +4092,16 @@
                   1493.75
                 ],
                 "normalMomentEndsKNmPerM": [
-                  7.546116501726466,
-                  4.915120611653288
+                  7.541190783728904,
+                  4.911169911149493
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  2.379486473658723,
-                  1.6447368350731757
+                  2.3774872639634865,
+                  1.6431419075066271
                 ],
-                "signedNormalMomentKNm": 1.4408305412345341,
-                "signedTwistingMomentKNm": 0.4653008200721258,
-                "absoluteBendingPlusTwistingKNm": 1.90613136130666
+                "signedNormalMomentKNm": 1.4398042053453148,
+                "signedTwistingMomentKNm": 0.464885247951232,
+                "absoluteBendingPlusTwistingKNm": 1.9046894532965468
               },
               {
                 "cellIndex": 588,
@@ -4110,16 +4110,16 @@
                   1725
                 ],
                 "normalMomentEndsKNmPerM": [
-                  4.729373758257368,
-                  3.0317413274461944
+                  4.725488510348124,
+                  3.0284874554940915
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  0.7937223094168431,
-                  0.11516878336747041
+                  0.7925797611305263,
+                  0.11442030332471512
                 ],
-                "signedNormalMomentKNm": 0.8973789317844744,
-                "signedTwistingMomentKNm": 0.10509053260318625,
-                "absoluteBendingPlusTwistingKNm": 1.0024694643876606
+                "signedNormalMomentKNm": 0.8965534710505062,
+                "signedTwistingMomentKNm": 0.10487188245263729,
+                "absoluteBendingPlusTwistingKNm": 1.0014253535031434
               },
               {
                 "cellIndex": 589,
@@ -4128,16 +4128,16 @@
                   1956.25
                 ],
                 "normalMomentEndsKNmPerM": [
-                  2.701943696481823,
-                  1.6590461517862343
+                  2.698832810612069,
+                  1.6563136439412547
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -0.5646999255429324,
-                  -1.047251063206129
+                  -0.5650517998054139,
+                  -1.047280622696218
                 ],
-                "signedNormalMomentKNm": 0.5042394512059941,
-                "signedTwistingMomentKNm": -0.18638183307411021,
-                "absoluteBendingPlusTwistingKNm": 0.6906212842801043
+                "signedNormalMomentKNm": 0.503563808807728,
+                "signedTwistingMomentKNm": -0.18642593635175117,
+                "absoluteBendingPlusTwistingKNm": 0.6899897451594792
               },
               {
                 "cellIndex": 590,
@@ -4146,16 +4146,16 @@
                   2187.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  1.2651594261641224,
-                  0.5419838366212117
+                  1.2626172860692144,
+                  0.5396863104524714
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.4601440139069206,
-                  -1.7074071396627497
+                  -1.4598787137563285,
+                  -1.7069145923836753
                 ],
-                "signedNormalMomentKNm": 0.20895093975955426,
-                "signedTwistingMomentKNm": -0.36624810213149317,
-                "absoluteBendingPlusTwistingKNm": 0.5751990418910474
+                "signedNormalMomentKNm": 0.20839135334781994,
+                "signedTwistingMomentKNm": -0.36616047602243795,
+                "absoluteBendingPlusTwistingKNm": 0.5745518293702578
               },
               {
                 "cellIndex": 591,
@@ -4164,16 +4164,16 @@
                   2262.5
                 ],
                 "normalMomentEndsKNmPerM": [
-                  0.17451167847399807,
-                  -0.030924598861106666
+                  0.17241553048350514,
+                  -0.032958979037837906
                 ],
                 "twistingMomentEndsKNmPerM": [
-                  -1.873353836299054,
-                  -1.892186433170211
+                  -1.8726684476924722,
+                  -1.8914547948340996
                 ],
-                "signedNormalMomentKNm": 0.005384515485483428,
-                "signedTwistingMomentKNm": -0.14120776010509745,
-                "absoluteBendingPlusTwistingKNm": 0.14694140969695407
+                "signedNormalMomentKNm": 0.005229620679212521,
+                "signedTwistingMomentKNm": -0.14115462159474643,
+                "absoluteBendingPlusTwistingKNm": 0.14678094229593894
               }
             ]
           }
@@ -4183,38 +4183,38 @@
     }
   ],
   "fixedNormal500To250": {
-    "maximumHeadComponentDifferenceKN_KNm": 2.7884671325809336,
+    "maximumHeadComponentDifferenceKN_KNm": 2.7788863452234978,
     "governingHeadChange": {
       "id": "P04",
       "component": 0,
-      "coarse": -470.84129321106826,
-      "fine": -473.6297603436492,
-      "difference": 2.7884671325809336
+      "coarse": -470.55328599835616,
+      "fine": -473.33217234357966,
+      "difference": 2.7788863452234978
     },
     "relativeCutIntegralChanges": [
       {
         "id": "STR/SW/normal-y-450",
-        "signedNormalMomentKNm": 0.09218623894569035,
-        "signedTwistingMomentKNm": 0.03128280581933228,
-        "absoluteBendingPlusTwistingKNm": 0.060512380946217165
+        "signedNormalMomentKNm": 0.09218334744245579,
+        "signedTwistingMomentKNm": 0.03126809973840901,
+        "absoluteBendingPlusTwistingKNm": 0.060504588229835544
       },
       {
         "id": "STR/SW/normal-y-650",
-        "signedNormalMomentKNm": 0.08000455836515949,
-        "signedTwistingMomentKNm": 0.029412015454299546,
-        "absoluteBendingPlusTwistingKNm": 0.06370981483779432
+        "signedNormalMomentKNm": 0.08004102447663526,
+        "signedTwistingMomentKNm": 0.02944840773397648,
+        "absoluteBendingPlusTwistingKNm": 0.06373493922559459
       },
       {
         "id": "STR/SW/normal-y-1300",
-        "signedNormalMomentKNm": 0.10760671772696274,
-        "signedTwistingMomentKNm": 0.18651031583522473,
-        "absoluteBendingPlusTwistingKNm": 0.10370554403802475
+        "signedNormalMomentKNm": 0.10760597116527608,
+        "signedTwistingMomentKNm": 0.18652259454583436,
+        "absoluteBendingPlusTwistingKNm": 0.1036995928751397
       },
       {
         "id": "STR/SW/normal-x-1450",
-        "signedNormalMomentKNm": 0.2061899516712023,
-        "signedTwistingMomentKNm": 0.32721657824171346,
-        "absoluteBendingPlusTwistingKNm": 0.22638115286206217
+        "signedNormalMomentKNm": 0.20624983670920072,
+        "signedTwistingMomentKNm": 0.3273132947874668,
+        "absoluteBendingPlusTwistingKNm": 0.22644107538167896
       }
     ],
     "declaredScreenPasses": false,
@@ -4222,38 +4222,38 @@
     "stripResistanceAccepted": false
   },
   "retainedOrdinary500ToCommonStation500": {
-    "maximumHeadComponentDifferenceKN_KNm": 0.029913179704919912,
+    "maximumHeadComponentDifferenceKN_KNm": 0.029987326596199182,
     "governingHeadChange": {
       "id": "P10",
       "component": 0,
-      "coarse": -155.06141663196294,
-      "fine": -155.09132981166786,
-      "difference": 0.029913179704919912
+      "coarse": -155.57470289287988,
+      "fine": -155.60469021947608,
+      "difference": 0.029987326596199182
     },
     "relativeCutIntegralChanges": [
       {
         "id": "STR/SW/normal-y-450",
-        "signedNormalMomentKNm": 8.457541656510361e-7,
-        "signedTwistingMomentKNm": 0.000001297035116681168,
-        "absoluteBendingPlusTwistingKNm": 8.442393733576336e-7
+        "signedNormalMomentKNm": 8.33096203526837e-7,
+        "signedTwistingMomentKNm": 0.0000012673550224918899,
+        "absoluteBendingPlusTwistingKNm": 8.324208915748269e-7
       },
       {
         "id": "STR/SW/normal-y-650",
-        "signedNormalMomentKNm": 8.481667749152962e-7,
-        "signedTwistingMomentKNm": 0.0000012960817566748153,
-        "absoluteBendingPlusTwistingKNm": 8.497975991547131e-7
+        "signedNormalMomentKNm": 8.353471337795979e-7,
+        "signedTwistingMomentKNm": 0.0000012665014302899711,
+        "absoluteBendingPlusTwistingKNm": 8.379159007307507e-7
       },
       {
         "id": "STR/SW/normal-y-1300",
-        "signedNormalMomentKNm": 0.0000016232143798526172,
-        "signedTwistingMomentKNm": 9.593263512183321e-7,
-        "absoluteBendingPlusTwistingKNm": 0.0000013509750570643003
+        "signedNormalMomentKNm": 0.0000015945775005991067,
+        "signedTwistingMomentKNm": 9.29908057957044e-7,
+        "absoluteBendingPlusTwistingKNm": 0.0000013289991778531288
       },
       {
         "id": "STR/SW/normal-x-1450",
-        "signedNormalMomentKNm": 6.201061831484147e-7,
-        "signedTwistingMomentKNm": 6.716602525384661e-7,
-        "absoluteBendingPlusTwistingKNm": 7.51363514501634e-7
+        "signedNormalMomentKNm": 6.194679157859874e-7,
+        "signedTwistingMomentKNm": 6.564974993037686e-7,
+        "absoluteBendingPlusTwistingKNm": 7.460465676155046e-7
       }
     ],
     "declaredScreenPasses": true,

@@ -427,7 +427,7 @@
 <circle cx="745.600" cy="514.000" r="2.3" fill="#737c74"/>
 <text x="35" y="765" class="small ">Source programme 31 / [4, 4] / courtyard projection False</text>
 <text x="35" y="788" class="small ">58 roof ring points; 4 finite upper L + 18 explicit axial paths; 52 actual named heads</text>
-<text x="35" y="811" class="small ">Upper L selfG 98.333 kN; modeled steel G 194.813 kN; roof translation 22.2022 mm</text>
+<text x="35" y="811" class="small ">Upper L selfG 98.333 kN; modeled steel G 194.813 kN; roof translation 22.1951 mm</text>
 <text x="35" y="834" class="small ">Datums: RC3170..3370; upper-L3370..6540; metal ring6540..6660; heel6860 mm.</text>
 <text x="35" y="857" class="small ">Blue: modeled roof. Green: finite RC paths. Gray: actual grid/heads. Brown dashed: unqualified axial work paths.</text>
 <text x="35" y="880" class="small hold">Modeled steel G is joined; weather-layer G and ordinary lower P0 remain absent. No weather or hardware approval.</text>

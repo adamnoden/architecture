@@ -1,6 +1,6 @@
 import copy, unittest, json, os, tarfile, tempfile
 from pathlib import Path
-from finite_floor_contour_run import source_input, same_physics
+from finite_floor_contour_run import FIXED_NORMAL_CAPTURE_ARCHIVE, source_input, same_physics
 import numpy as np
 from skfem import LinearForm,asm
 from scipy.sparse import csc_matrix
@@ -95,7 +95,7 @@ class DistributedContourControls(unittest.TestCase):
     def test_authored_extent_edit_source_identity_and_unchanged_restoration(self):
         root=Path(os.environ.get('STR_CONTOUR_TEST_ROOT',Path(__file__).resolve().parents[3]))
         authored='project/str/studies/finite-floor-contour-inputs.json'
-        archive='project/str/studies/fixed-normal-experiment-captures.tar.xz'
+        archive=FIXED_NORMAL_CAPTURE_ARCHIVE
         audit='project/str/studies/four-l-joint-material-audit.json'
         with tarfile.open(root/archive,mode='r:xz') as tar:
             capture=json.load(tar.extractfile('v500.full.json'))
