@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 69,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d7c7ca52-9ee2-46c9-93b5-50956f80d139",
   "holder": {
     "kind": "chatgpt",
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T13:02:44.895Z",
-  "heartbeatAt": "2026-11-29T13:09:25.085Z",
-  "expiresAt": "2026-11-29T13:54:25.085Z",
+  "heartbeatAt": "2026-11-29T13:16:28.046Z",
+  "expiresAt": "2026-11-29T13:16:28.046Z",
   "predecessor": {
     "leaseId": "e4b2d854-dd95-4cd7-962e-c0e85c2e289e",
     "generation": 68,
@@ -37,5 +37,7 @@
     "evidence": "Draft PR #1637 head101c9d5f8020a65eda51648aa3e65fb734a18440 exactly matches locally typechecked treecce90052. Browser pure-choice repair and actual owning inlet regeneration are published. Preserved #1630/current steel-precast parents retain provenance.",
     "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
     "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
-  }
+  },
+  "releasedAt": "2026-11-29T13:16:28.046Z",
+  "releaseReason": "handoff"
 }
