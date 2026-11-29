@@ -9,8 +9,8 @@
     "label": "recovery_review IAS hand dressing 20261129"
   },
   "claimedAt": "2026-11-29T20:57:43.546Z",
-  "heartbeatAt": "2026-11-29T21:10:04.639Z",
-  "expiresAt": "2026-11-29T21:55:04.639Z",
+  "heartbeatAt": "2026-11-29T21:28:42.578Z",
+  "expiresAt": "2026-11-29T22:13:42.578Z",
   "branch": "work/ias-hand-dressing-20261129",
   "predecessor": {
     "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
@@ -35,7 +35,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR1639 handoff7262377602 recovered; fresh source implementation in isolated branch, publication checkpoint pending.",
-    "next": "Execute source-bound raw-cut and D80 hand geometry, regenerate owning outputs and publish bounded checkpoint."
+    "evidence": "Remote b7a8ecf178e9221d05f984f012d2366bc0cf2089 tree50f4c034:3 new tests+11 circuit tests+tsc+source audit0+owning check+rendered SVG passed; design/stages unchanged.",
+    "next": "Run room/current-assets controls; review supported raw-to-dressed transitions and first-light hand access before coordinated integration.",
+    "blocker": "Complete installation remains unqualified; candidate receiving poses are not a proved transfer operation."
   }
 }
