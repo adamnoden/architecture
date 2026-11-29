@@ -9,12 +9,12 @@
     "label": "ovid-restored-root-20261129"
   },
   "claimedAt": "2026-11-29T20:55:04.498Z",
-  "heartbeatAt": "2026-11-29T21:12:05.329Z",
-  "expiresAt": "2026-11-29T21:57:05.329Z",
+  "heartbeatAt": "2026-11-29T21:31:04.394Z",
+  "expiresAt": "2026-11-29T22:16:04.394Z",
   "checkpoint": {
-    "evidence": "Main14047640 retained. Restored7fe product brief with primary200capacity. Local17profiles/16crossovers/oneinfill and4adverse controls pass; actual MAT/HAD producers reproduce; tsc/integrity pass.",
-    "next": "Finish profile drawing/stage projection and source-account admission, regenerate affected receipts, publish tested source checkpoint; join HAD/IAS work.",
-    "blocker": "New raw-profile sources are local; active public source bindings and historical applicability not yet rebased. No packet closure or net masonry claim."
+    "evidence": "Remote e8570524/tree433c0fa7 preserves17rawprofiles,16crossovers,infill,typedtransfer and200product evidence. Four controls,owningMAT/HAD,tsc/integrity pass. Joined replays remain pending.",
+    "next": "Stabilize58nativeinputs; genuine upperbearing/floor/fixednormal/contour replays. Join separate HADmotion/IAShand work and regenerate actual bindings before CI.",
+    "blocker": "Current-source account has stale dependent receipts; no archived physics promoted. Clear-core infill changes modeled G by12.9645kN; no net physical quantity claim."
   },
   "branch": "work/restored-floor-convergence-20261129",
   "predecessor": {
