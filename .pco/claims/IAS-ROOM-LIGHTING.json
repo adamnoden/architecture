@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T13:00:09.588Z",
-  "heartbeatAt": "2026-11-29T13:27:04.180Z",
-  "expiresAt": "2026-11-29T14:12:04.180Z",
+  "heartbeatAt": "2026-11-29T13:42:22.981Z",
+  "expiresAt": "2026-11-29T14:27:22.981Z",
   "predecessor": {
     "leaseId": "02cf4f76-dbdc-478c-a8c0-6cc06cde16d9",
     "generation": 11,
@@ -34,9 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1637 head dd9be0f6c7faed376bca2ac85362e20932352cf1 tree3a003b67 matches local226b183d. Pure browser drain boundary, owning inlet/Study outputs, exact native3solve archives and independent receiver proof published. Current source audit0, independent live DEV exact CLI/render/undo proof passes; inventory8/8 and steel13/drain3/editor controls pass.",
-    "next": "Complete targeted room regeneration checks and exact-head hosted full health/native/browser/publication; review final PDF identity then run fresh shared STR70/HAD69/IAS12 preflight and merge. Coordinator retains STR70 bound to this PR.",
-    "blocker": "Only pending integration checks; no owner, physical or professional acceptance invented. Strategic nodes remain planned."
+    "evidence": "PR #1637 final combined head9a92f15882f8d684fb041d2a3a7d9d979baef764 treec6f40fbcca634b6e349cdcb5a78e5dc134c6651a exactly matches reviewed source. Separate service-spine and recovery histories preserved. Structural15, inventory8, room30, current-assets7, tsc, owning generation, sourceaudit0, independent DEV/receiver proofs pass. Authored saved design/stages unchanged.",
+    "next": "Require new exact-head full native/health/browser/publication checks, confirm final PDF page identity, then fresh shared STR70/HAD69/IAS12 publication preflights and merge. Reconcile owning records, supersede preserved recovery, release and clean.",
+    "blocker": "Exact-head hosted checks pending; no strategic closure, higher-house adoption, installed acceptance or owner verdict claimed."
   },
   "branch": "work/completion-native-recovery-20261129",
   "pr": 1637
