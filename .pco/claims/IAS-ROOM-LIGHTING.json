@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T13:00:09.588Z",
-  "heartbeatAt": "2026-11-29T15:01:12.472Z",
-  "expiresAt": "2026-11-29T15:46:12.472Z",
+  "heartbeatAt": "2026-11-29T15:26:26.185Z",
+  "expiresAt": "2026-11-29T16:11:26.185Z",
   "predecessor": {
     "leaseId": "02cf4f76-dbdc-478c-a8c0-6cc06cde16d9",
     "generation": 11,
@@ -34,9 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Recovery9a92 held: feeder proof omitted two actual carrier lands. Isolated lighting-hardlands correction exports all4 solids, uses local25mm pitch socket1230/light1205 at unchanged59depth/global40.11focused tests incl136floor witnesses and typecheck pass; full originalcollision adverse retained.",
-    "next": "Finish strict owning regeneration/binding refresh and visual crop check; publish immutable IAS correction, reconcile frozen recovery head, rerun exact-head CI before fresh final preflight.",
-    "blocker": "Known introduced false feeder clearance pass at9a92; merge explicitly held until owning correction. Coil/feed/form installation still unqualified."
+    "evidence": "PR1637 exact final heade54b436d8cb3ebe0dcaaddfeab8efcc78c7ca8e1 treea7f6643820829cf2fee21fe97f8adb7dd72224a0 corrects actual hardland omission with local25mm riser pitch and unchanged paid bay/ports.46joined controls,typescript,all owning regen/checks,audit0 pass; component25lighting+11circuit pass; final circuit sheet raster inspected without prior overlap.",
+    "next": "Complete exact-head hosted health/native/browser/publication, inspect final PDF, obtain rootSTR70 fresh preflight and run ownedHAD69/IAS12 preflights before merge. Preserve explicit coil/feed/form and physical/owner holds.",
+    "blocker": "Hosted validation/final publication/preflights pending; known hardland source error is fixed in e54. Strategic node remains planned."
   },
   "branch": "work/completion-native-recovery-20261129",
   "pr": 1637
