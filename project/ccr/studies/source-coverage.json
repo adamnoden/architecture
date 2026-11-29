@@ -1316,7 +1316,8 @@
         "compiler/reference-house/current-design/precast-floor-kernel.ts",
         "compiler/reference-house/current-design/structural-steel-precast.ts",
         "compiler/reference-house/current-design/steel-precast-view.ts",
-        "project/str/studies/steel-precast-comparison.ts"
+        "project/str/studies/steel-precast-comparison.ts",
+        "compiler/reference-house/current-design/portal-bearing-kernel.ts"
       ],
       "authoredInputs": [
         "project/str/studies/steel-precast-inputs.json",
@@ -2890,7 +2891,7 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/selected-water-event.json": "b5f8b7c6460c8d5838ccd5bc3107c2656081cf35",
     "project/rwt/studies/selected-water-event.mjs": "de40b284d0891a17180401c51581107a3e6b54db",
-    "project/str/structural-architecture-programme.md": "63684057ef633ad0bd4528ba5c0e4790b6e4aec6",
+    "project/str/structural-architecture-programme.md": "3959d690490639ed92ed4fcbcee117cccca1ddab",
     "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
     "project/str/studies/current-house-floor-closure.json": "402cec2347ab9bf4efd624e269918096a1e70f97",
     "project/str/studies/current-house-floor-closure.py": "98efe8a379a709399a9d89689495a40dfa18d443",
@@ -3336,7 +3337,7 @@
     "project/str/studies/fixed-normal-experiment.results.json": "d70a4ee929a02d0f46a2563484b41ec98aab8b5f",
     "project/str/studies/finite-joint-solid-captures/finite-joint-solid-70.json": "a427298f215d2ad68be3885e98777c9c7f8474fa",
     "compiler/reference-house/current-design/structural-slab-constitutive.ts": "3719c065d8ebf6c7f187ad2d843706c09d54986a",
-    "project/str/floor-portal-reconciliation.md": "724fabd1bab07ed0775a10911c66672fafbfd1fd",
+    "project/str/floor-portal-reconciliation.md": "0a6b4291f40b360b3c1e265939f3684a417cf674",
     "project/str/studies/slab-constitutive-compiled-control.json": "ca832a34e53b0474231c5c5258e75a8fd4431948",
     "project/str/studies/slab-constitutive-compiled-control.tar.xz": "742987eb64ef9a608fd841bf43e1c746eeb10210",
     "project/had/studies/inlet-route-candidate.json": "6bd208ae8dbe70564122af3d16d3d86f60dde141",
@@ -3473,13 +3474,14 @@
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
     "project/str/studies/service-room-ground-receiver-proof.json": "705b0cdaa444410f2458f8a5944f03ad4ab97dda",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "e05b8f704d694960f63894996e8b9f7d50327b5d",
-    "compiler/reference-house/current-design/steel-precast-kernel.ts": "cc7d7bac474d619e71da8bbfcab3e211bbf717fb",
-    "compiler/reference-house/current-design/structural-steel-precast.ts": "8640b0f3a89d9ed3f3d7bd75bd90ecf5726854f9",
-    "compiler/reference-house/current-design/steel-precast-view.ts": "cef0e6e7dd815ba3fa2814dd004420585e4af91f",
-    "project/str/studies/steel-precast-inputs.json": "2020addebadbc9b97eb55c41aa0737a20db13b62",
-    "project/str/studies/steel-precast-sources.json": "b654b5d36c4db5c41244749d35451017dec30007",
-    "project/str/studies/steel-precast-comparison.ts": "3c8bcfd0b88ab99cd26d4fd7ffe78b433e66e27e",
-    "project/str/steel-precast-simplification.md": "10df187c1ee83f9d74c82db4f247e551a9d53287",
-    "compiler/reference-house/current-design/precast-floor-kernel.ts": "13363cde9d6602fc79a6097db7b9e49b86d9d08b"
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "58562718ecad528bd7a47fd43414535699ed468f",
+    "compiler/reference-house/current-design/structural-steel-precast.ts": "b421e3ec21f081a4c65833f8a77bd0651603502f",
+    "compiler/reference-house/current-design/steel-precast-view.ts": "0828c16df92cc18defa06ec71c0799a6aaeac173",
+    "project/str/studies/steel-precast-inputs.json": "e8de5d0b5d8a5ef58700e0ce891dcc8052161d11",
+    "project/str/studies/steel-precast-sources.json": "4befb77e06d4cb5023f8d5cf0f404bb964deda9e",
+    "project/str/studies/steel-precast-comparison.ts": "b4d6069ff258b5466d1030818cf91388a574b80a",
+    "project/str/steel-precast-simplification.md": "b9be9ce4fa88695dafc80eb68275521f466fee94",
+    "compiler/reference-house/current-design/precast-floor-kernel.ts": "24e031e278a402114801a067679bd0417423e367",
+    "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976"
   }
 }

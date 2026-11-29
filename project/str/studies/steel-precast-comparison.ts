@@ -15,12 +15,20 @@ const overload = await variant({ caseId: 'adverse-floor-action', imposedLoadKnM2
 const directBath = await variant({ caseId: 'bath-direct-wall-rejected', bathReceiver: 'direct-wall' })
 const narrow = await variant({ caseId: 'narrow-opposed-entrance-rejected', layout: { ...baseline.settings.layout, useWideEntranceBeams: false } })
 const changedModule = await variant({ caseId: '900-module-control', layout: { ...baseline.settings.layout, moduleWidthMm: 900 } })
+const steelCaps = await variant({ caseId: 'prior-steel-cap-control', portalBearing: { ...baseline.settings.portalBearing, support: 'steel-caps' } })
+const narrowWall = await variant({ caseId: '215-portal-wall-rejected', portalBearing: { ...baseline.settings.portalBearing, wallCoreMm: 215 } })
+const fullWidthPad = await variant({ caseId: 'full-width-pad-contact-control', portalBearing: { ...baseline.settings.portalBearing, padstoneWidthMm: baseline.settings.portalBearing.wallCoreMm } })
 assert.ok(shallow.diagnostics.some(d => d.code === 'FLOOR_ZONE_TOO_SHALLOW'))
 assert.ok(stackedPortal.diagnostics.some(d => d.code === 'PORTAL_THERMAL_ARCH_CLASH'))
 assert.ok(overload.diagnostics.some(d => d.code === 'BEAM_ELASTIC_SCREEN_FAIL'))
 assert.ok(directBath.diagnostics.some(d => d.code === 'BATH_DIRECT_PIER_UNAVAILABLE'))
 assert.ok(narrow.precastFloor.diagnostics.some(d => d.code === 'PRECAST_BEARING_GEOMETRY_FAIL'))
 assert.notEqual(changedModule.precastFloor.units.length, baseline.precastFloor.units.length)
+assert.ok(baseline.portalBearings.geometryScreen)
+assert.ok(narrowWall.diagnostics.some(d => d.code === 'PORTAL_PADSTONE_GEOMETRY_FAIL'))
+assert.ok(fullWidthPad.portalBearings.pads.every(p => !p.ultimate.fullCompressionLinearScreen))
+assert.ok(Math.abs(steelCaps.section.portalToWallCapEnvelopeGapMm! - .4) < 1e-9)
+assert.ok(baseline.portalBearings.pads.every(p => p.transversePlacementChallenges.every(c => c.action.compressionOnly.converged)))
 assert.equal(changedModule.precastFloor.diagnostics.length, 0)
 assert.equal(baseline.precastFloor.diagnostics.length, 0)
 assert.ok(Math.abs(baseline.precastFloor.coverage.sourceAreaResidualM2) < 1e-9)
@@ -38,19 +46,33 @@ assert.ok(Math.abs(baseline.stair.network.variableBalanceResidualKn) < 1e-9)
 assert.deepEqual(stackedPortal.floorCoverage, baseline.floorCoverage)
 assert.ok(Math.abs(baseline.floorCoverage.areaResidualM2) < 1e-9)
 const outcome = (r: typeof baseline) => ({ caseId: r.caseId, section: r.section, vertical: r.vertical, stair: r.stair,
+  portalBearings: { selected: r.portalBearings.selected, quantities: r.portalBearings.quantities, geometryScreen: r.portalBearings.geometryScreen,
+    pads: r.portalBearings.pads.map(p => ({ id: p.id, nominalBearingMm: p.nominalBearingMm, afterPositionLossMm: p.afterPositionLossMm,
+      plankBeamGapMm: p.plankBeamGapMm, geometryScreen: p.geometryScreen, ultimateKn: p.ultimate.forceKn,
+      nominalFullCompression: p.ultimate.fullCompressionLinearScreen, nominalPeakPressureMpa: p.ultimate.compressionOnly.peakPressureMpa,
+      positionLossPeakPressureMpa: p.ultimateAfterPositionLoss.compressionOnly.peakPressureMpa,
+      transverseChallenges: p.transversePlacementChallenges.map(c => ({ shiftMm: c.beamShiftMm, linearFullCompression: c.action.fullCompressionLinearScreen,
+        compressionOnly: c.action.compressionOnly })), resistanceAccepted: false })),
+    wallBoundary: r.portalBearings.wallBoundary.map(w => ({ id: w.id, permanentKn: w.permanentKn, variableKn: w.variableKn,
+      permanentFirstMomentsKnm: w.permanentFirstMomentsKnm, variableFirstMomentsKnm: w.variableFirstMomentsKnm })),
+    connectionThermalAndStructuralAcceptance: false },
   precast: { units: r.precastFloor.units.length, gravity: r.precastFloor.gravity, coverage: r.precastFloor.coverage.areasM2,
     entrance: r.entrance, diagnostics: r.precastFloor.diagnostics },
   beamScreens: r.beams.map(b => ({ id: b.id, screen: b.screen, elasticYieldRatio: b.elasticYieldRatio, deflectionRatio: b.deflectionRatio })),
   diagnostics: r.diagnostics, source: r.source })
 const { drawings, ...record } = baseline
 const outputs = new Map([
-  ['steel-precast-comparison.json', JSON.stringify({ ...record, adverseCases: [outcome(shallow), outcome(stackedPortal), outcome(overload), outcome(directBath), outcome(narrow)],
-    changedModuleCase: outcome(changedModule),
+  ['steel-precast-comparison.json', JSON.stringify({ ...record, adverseCases: [outcome(shallow), outcome(stackedPortal), outcome(overload), outcome(directBath), outcome(narrow), outcome(narrowWall)],
+    changedModuleCase: outcome(changedModule), steelCapControl: outcome(steelCaps), fullWidthPadControl: outcome(fullWidthPad),
+    portalSupportChange: { floorPermanentDeltaKn: baseline.precastFloor.gravity.floorLayerPermanentKn - steelCaps.precastFloor.gravity.floorLayerPermanentKn,
+      floorVariableDeltaKn: baseline.precastFloor.gravity.floorLayerVariableKn - steelCaps.precastFloor.gravity.floorLayerVariableKn,
+      grossStripAndFloorPermanentDeltaKn: baseline.portalBearings.quantities.extraScopedPermanentKn + baseline.precastFloor.gravity.floorLayerPermanentKn - steelCaps.precastFloor.gravity.floorLayerPermanentKn },
     controls: { independentNonStairBeamResultsUnchangedByDatum: true, stairMassRecomputedWithPitch: true,
       actualStairNetworkGravityBalances: true, floorCoverageUnchangedByPortalPlacement: true } }, null, 2) + '\n'],
   ['steel-precast-plan.svg', renderDrawingSceneV2Svg(drawings.plan)],
   ['steel-precast-section.svg', renderDrawingSceneV2Svg(drawings.section)],
   ['steel-precast-units.svg', renderDrawingSceneV2Svg(drawings.units)],
+  ['steel-precast-portal-bearing.svg', renderDrawingSceneV2Svg(drawings.portalBearing)],
 ])
 const check = process.argv.includes('--check')
 for (const [name, bytes] of outputs) {

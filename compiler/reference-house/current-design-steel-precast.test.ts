@@ -8,6 +8,7 @@ import { analyseSimpleBeam } from './current-design/steel-precast-kernel.js'
 import { resolveCurrentDesign } from './current-design/resolve.js'
 import { runSteelPrecastCase } from './current-design/structural-steel-precast.js'
 import { admitPrecastLayoutSettings, calculatePrecastFloor, partitionPrecastWidth } from './current-design/precast-floor-kernel.js'
+import { compressionOnlyPadContact } from './current-design/portal-bearing-kernel.js'
 
 const close = (a: number, b: number) => assert.ok(Math.abs(a - b) < 1e-8 * Math.max(1, Math.abs(b)), `${a} != ${b}`)
 const design = readGeorgianDesignSnapshot()
@@ -32,6 +33,39 @@ test('simple beam equilibrium, moment and deflection match independent closed-fo
   close(partial.equilibriumResidualKn, 0); close(partial.momentResidualKnm, 0)
   assert.throws(() => analyseSimpleBeam(l, section, e, [{ fromMm: 0, toMm: l + 1, knM: w }], []), /within/)
   assert.throws(() => analyseSimpleBeam(l, { ...section, ixxCm4: NaN }, e, [], []), /positive/)
+  const overhang = 250, supported = l - 2 * overhang
+  const finite = analyseSimpleBeam(l, section, e, [{ fromMm: 0, toMm: l, knM: w }], [], [overhang, l - overhang])
+  close(finite.reactionsKn[0], 30); close(finite.reactionsKn[1], 30)
+  close(finite.maximumMomentKnm, w * (supported ** 2 / 8 - overhang ** 2 / 2) / 1e6)
+  close(finite.minimumSignedMomentKnm, -w * overhang ** 2 / 2 / 1e6)
+  close(finite.maximumDeflectionMm, w * (5 * supported ** 4 / 384 - overhang ** 2 * supported ** 2 / 16) / (e * i))
+  finite.supportDeflectionsMm.forEach(v => close(v, 0))
+  const endLoad = analyseSimpleBeam(l, section, e, [], [{ atMm: 0, kn: 30 }], [1000, 5000])
+  close(endLoad.reactionsKn[0], 37.5); close(endLoad.reactionsKn[1], -7.5)
+  close(endLoad.maximumMomentKnm, 30); close(endLoad.maxDeflectionAtMm, 0)
+  close(endLoad.maximumDeflectionMm, 30000 * 1000 ** 2 * 5000 / (3 * e * i))
+  assert.throws(() => analyseSimpleBeam(l, section, e, [], [], [2000, 1000]), /within/)
+})
+
+test('compression-only pad demand reproduces independent rectangular, triangular-strip and corner-triangle solutions', () => {
+  const central = compressionOnlyPadContact(60, [0, 0], 200, 300)
+  close(central.contactAreaMm2!, 60000); close(central.peakPressureMpa!, 1)
+  const full = compressionOnlyPadContact(60, [10, 15], 200, 300)
+  close(full.contactAreaMm2!, 60000); close(full.peakPressureMpa!, 1.6)
+  const strip = compressionOnlyPadContact(60, [60, 0], 200, 300)
+  close(strip.contactAreaMm2!, 3 * (100 - 60) * 300)
+  close(strip.peakPressureMpa!, 2 * 60000 / (120 * 300))
+  // For a triangular footprint with a plane pressure peak at the corner, the force centroid is a/4,b/4 from that corner.
+  const corner = compressionOnlyPadContact(60, [60, 90], 200, 300)
+  close(corner.contactAreaMm2!, 160 * 240 / 2); close(corner.peakPressureMpa!, 3 * 60000 / (160 * 240 / 2))
+  for (const sx of [-1, 1]) for (const sy of [-1, 1]) {
+    const reflected = compressionOnlyPadContact(60, [sx * 60, sy * 90], 200, 300)
+    close(reflected.contactAreaMm2!, corner.contactAreaMm2!); close(reflected.peakPressureMpa!, corner.peakPressureMpa!)
+    close(reflected.forceResidualKn!, 0); reflected.firstMomentResidualKnm!.forEach(v => close(v, 0))
+    assert.equal(reflected.resistanceAccepted, false)
+  }
+  assert.equal(compressionOnlyPadContact(60, [100, 0], 200, 300).converged, false)
+  assert.throws(() => compressionOnlyPadContact(-1, [0, 0], 200, 300), /finite/)
 })
 
 test('the real occupied stair, void, transfer walls and independent load cases drive the comparison', async () => {
@@ -39,7 +73,7 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   const r = await compile.steelPrecastCase(request.comparison)
   assert.deepEqual(r.geometry.stair.footprintXYWHMm, [417.5, 4432.5, 2400, 4335])
   close(r.section.requiredOrdinaryFloorZoneMm, 664.6); close(r.section.ordinaryMarginMm, 35.4)
-  close(r.section.archClearanceMm, 120.4); close(r.stair.riseMm, 190)
+  close(r.section.archClearanceMm, 130); close(r.stair.riseMm, 190)
   close(r.entrance.widthLossMm, 134.6); close(r.stair.finishedTrimmerClearanceMm, 26.35)
   close(r.floorCoverage.areaResidualM2, 0)
   assert.equal(r.floorCoverage.precastPanelizationComplete, false)
@@ -84,6 +118,60 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   close(r.stairSouthBearing.loadEccentricityMm, -25)
   assert.deepEqual(r.stairSouthBearing.padXMm, [2817.5, 3117.5])
   assert.ok(r.stairSouthBearing.footprintScreen && r.stairSouthBearing.linearFullCompressionScreen)
+})
+
+test('direct portal seats remove two caps, retain actual finite contacts and count floor, pad and wall actions once', async () => {
+  const c = prepareCurrentDesignCompile(design), { comparison } = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(comparison)
+  const p = r.portalBearings, s = r.settings, q = p.quantities
+  assert.equal(q.removedCapCount, 2); assert.equal(q.removedCrossedSteelJoints, 4)
+  assert.ok(p.geometryScreen); assert.equal(p.pads.length, 4)
+  assert.ok(!r.precastFloor.topology.supports.some(v => v.id === 'loggia-west-cap' || v.id === 'loggia-east-cap'))
+  close(q.extraPlanEnvelopeM2, 2 * .1875 * 4.25)
+  close(q.removedCapMassKg, 2 * 3.9175 * 73.1)
+  close(q.padVolumeM3, 4 * .2 * .3 * .2)
+  assert.equal(r.section.portalToWallCapEnvelopeGapMm, null)
+  close(r.section.portalPadstoneBedMm!, 10); close(r.section.portalFinishAndSettingMarginMm, 10.4)
+  close(r.section.portalSteelBottomMm, r.section.plankEndBottomMm)
+  for (const pad of p.pads) {
+    close(pad.nominalBearingMm, 163.75); close(pad.afterPositionLossMm, 138.75); close(pad.plankBeamGapMm, 63.75)
+    assert.ok(pad.geometryScreen && pad.ultimate.fullCompressionLinearScreen && pad.ultimateAfterPositionLoss.fullCompressionLinearScreen)
+    for (const challenge of pad.transversePlacementChallenges) {
+      assert.ok(!challenge.action.fullCompressionLinearScreen)
+      assert.ok(challenge.action.compressionOnly.converged)
+      assert.ok(challenge.action.compressionOnly.contactAreaMm2! < 200 * 300)
+      assert.ok(challenge.action.compressionOnly.peakPressureMpa! > pad.ultimateAfterPositionLoss.compressionOnly.peakPressureMpa!)
+      close(challenge.action.compressionOnly.forceResidualKn!, 0)
+      challenge.action.compressionOnly.firstMomentResidualKnm!.forEach(v => close(v, 0))
+    }
+  }
+  for (const b of r.beams.filter(v => v.role === 'portal')) {
+    close(b.spanMm, 3245); close(b.supportSpanMm, 3081.25)
+    close(b.nominalSupportAreasMm2[0], 163.75 * 205.8)
+    const end = p.pads.filter(v => v.id.startsWith(b.id))
+    close(end[1].bearingCentreXYMm[0] - end[0].bearingCentreXYMm[0], b.supportSpanMm)
+  }
+  for (const key of ['permanentKn', 'variableKn'] as const) {
+    const total = p.wallBoundary.reduce((n, w) => n + w[key], 0)
+    const portal = r.beams.filter(b => b.role === 'portal').reduce((n, b) => n + b[key === 'permanentKn' ? 'permanent' : 'variable'].totalKn, 0)
+    const floor = r.precastFloor.receiverLoads.filter(v => p.walls.some(w => w.id === v.id)).reduce((n, v) => n + v[key], 0)
+    const wallG = p.walls.reduce((n, w) => n + w.widthMm * w.lengthMm * (r.section.topBearingSteelTopMm - r.geometry.referenceGroundFflMm) / 1e9 * s.masonryWeightKnM3, 0)
+      + q.padVolumeM3 * (s.layout.solidConcreteWeightKnM3 - s.masonryWeightKnM3)
+    close(total, portal + floor + (key === 'permanentKn' ? wallG : 0))
+  }
+  for (const balance of [p.boundaryBalance.permanent, p.boundaryBalance.variable]) {
+    close(balance.forceResidualKn, 0); balance.firstMomentResidualKnm.forEach(v => close(v, 0))
+  }
+  const run = (changes: object) => c.steelPrecastCase({ ...comparison, settings: { ...s, portalBearing: { ...s.portalBearing, ...changes } } })
+  const caps = await run({ support: 'steel-caps' })
+  close(caps.section.portalToWallCapEnvelopeGapMm!, .4); close(caps.portalBearings.quantities.extraPlanEnvelopeM2, 0)
+  close(caps.precastFloor.gravity.floorLayerPermanentKn, 498.9585591080001)
+  const narrow = await run({ wallCoreMm: 215 })
+  assert.ok(narrow.diagnostics.some(d => d.code === 'PORTAL_PADSTONE_GEOMETRY_FAIL'))
+  close(narrow.portalBearings.pads[0].nominalBearingMm, 107.5); close(narrow.portalBearings.pads[0].plankBeamGapMm, 7.5)
+  const fullWidth = await run({ padstoneWidthMm: 327.5 })
+  assert.ok(fullWidth.portalBearings.pads.every(v => !v.ultimate.fullCompressionLinearScreen))
+  assert.equal(p.connectionThermalAndStructuralAcceptance, false)
+  await assert.rejects(run({ accidentalField: 0 }), /Unsupported/)
 })
 
 test('located floor units close the actual domain, preserve finite seats and independently balance force and both first moments', async () => {

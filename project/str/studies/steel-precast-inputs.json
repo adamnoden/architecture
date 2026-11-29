@@ -1,6 +1,15 @@
 {
-  "schema": "str-steel-precast-settings/2",
-  "caseId": "ordinary-steel-precast-700",
+  "schema": "str-steel-precast-settings/3",
+  "caseId": "ordinary-steel-precast-direct-portal-700",
+  "portalBearing": {
+    "schema": "str-portal-bearing-settings/1",
+    "support": "masonry-padstones",
+    "wallCoreMm": 327.5,
+    "requiredNominalBeamBearingMm": 150,
+    "padstoneWidthMm": 200,
+    "padstoneLengthMm": 300,
+    "padstoneDepthMm": 200
+  },
   "firstFflMm": 3800,
   "groundCeilingMm": 3100,
   "plankDepthMm": 200,

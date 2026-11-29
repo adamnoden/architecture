@@ -107,8 +107,12 @@ export function precastFloorTopology(g: SteelPrecastGeometry, s: SteelPrecastSet
     'ordinary UC over study-L-north; east end joins stair trimmer', wall('study-L-north').holes)
   add('service-spine-cap', 'x', spine, [south, rearEastY], s.sections.floor.widthMm, 'steel', true,
     'ordinary UC on service-spine; bridge its actual opening', wall('service-spine').holes)
-  for (const [id, x, source] of [['loggia-west-cap', loggiaW, 'loggia-west-weather'], ['loggia-east-cap', loggiaE, 'loggia-east-weather']] as const) {
-    const w = wall(source); add(id, 'x', x, [w.a[1], north], s.sections.floor.widthMm, 'steel', true, source, w.holes)
+  const directPortal = s.portalBearing.support === 'masonry-padstones'
+  const loggiaWestSupport = directPortal ? 'loggia-west-weather' : 'loggia-west-cap'
+  const loggiaEastSupport = directPortal ? 'loggia-east-weather' : 'loggia-east-cap'
+  for (const [id, x, source] of [[loggiaWestSupport, loggiaW, 'loggia-west-weather'], [loggiaEastSupport, loggiaE, 'loggia-east-weather']] as const) {
+    const w = wall(source); add(id, 'x', x, [w.a[1], north], directPortal ? w.core[1] - w.core[0] : s.sections.floor.widthMm,
+      directPortal ? 'masonry' : 'steel', true, source, w.holes)
   }
   const wet = beam('rear-wet')
   add('rear-wet', 'x', wet.a[0], [wet.a[1], wet.b[1]], s.sections.floor.widthMm, 'steel', true, 'rear-wet steel beam')
@@ -129,16 +133,16 @@ export function precastFloorTopology(g: SteelPrecastGeometry, s: SteelPrecastSet
   bay('south-west-corner', 'EW', 'stair-edge', 'court-west', courtS, headerY)
   const northColdFace = courtN - beam('portal-court').wallCoreMm / 2
   bay('west-gallery', 'EW', 'stair-edge', 'court-west', headerY, northColdFace)
-  bay('west-gallery-north', 'EW', 'stair-edge', 'loggia-west-cap', northColdFace, rearY)
+  bay('west-gallery-north', 'EW', 'stair-edge', loggiaWestSupport, northColdFace, rearY)
   bay('east-gallery', 'EW', 'court-east', 'service-spine-cap', courtS, northColdFace)
-  bay('east-gallery-north', 'EW', 'loggia-east-cap', 'service-spine-cap', northColdFace, rearEastY)
+  bay('east-gallery-north', 'EW', loggiaEastSupport, 'service-spine-cap', northColdFace, rearEastY)
   const bathY = beam('bath-north').a[1], halfBath = s.sections.floor.widthMm / 2
   bay('east-south', 'EW', 'service-spine-cap', 'outer-east', south, bathY - halfBath)
   bay('east-bath-north', 'EW', 'service-spine-cap', 'outer-east', bathY + halfBath, rearEastY)
   bay('north-west-outer', 'EW', 'outer-west', 'rear-wet', rearY, north)
-  bay('north-west-inner', 'EW', 'rear-wet', 'loggia-west-cap', rearY, north)
+  bay('north-west-inner', 'EW', 'rear-wet', loggiaWestSupport, rearY, north)
   const loggiaStart = courtN + s.sections.portal.widthMm / 2, loggiaEnd = north - s.sections.portal.widthMm / 2
-  bay('over-loggia', 'EW', 'loggia-west-cap', 'loggia-east-cap', loggiaStart + l.steelSideClearanceMm - l.jointMm / 2, loggiaEnd - l.steelSideClearanceMm + l.jointMm / 2)
+  bay('over-loggia', 'EW', loggiaWestSupport, loggiaEastSupport, loggiaStart + l.steelSideClearanceMm - l.jointMm / 2, loggiaEnd - l.steelSideClearanceMm + l.jointMm / 2)
   bay('north-east', 'NS', 'rear-east', 'outer-north', loggiaE, east)
   bay('entrance-bridge', 'EW', 'entrance-west', 'entrance-east', g.entranceVoidXYWHMm[1] + g.entranceVoidXYWHMm[3], courtS)
   const portalRects: Rect[] = [courtN, north].map(y => [loggiaW, y - s.sections.portal.widthMm / 2, loggiaE, y + s.sections.portal.widthMm / 2])
@@ -217,6 +221,7 @@ export function calculatePrecastFloor(g: SteelPrecastGeometry, s: SteelPrecastSe
     let kind: string, references: string[] = hit.map(u => u.id)
     if (hit.length > 1) kind = 'unit-overlap'
     else if (hit.length && inside(x, y, t.courtColdSide)) kind = 'cold-side-unit-clash'
+    else if (hit.length && t.portalRects.some(p => inside(x, y, p))) kind = 'portal-unit-clash'
     else if (hit.length) kind = hit[0].type
     else if (inside(x, y, t.courtColdSide)) kind = 'court-weather-zone-no-floor'
     else if (t.portalRects.some(p => inside(x, y, p))) kind = 'portal-steel-at-floor-depth'
@@ -236,7 +241,7 @@ export function calculatePrecastFloor(g: SteelPrecastGeometry, s: SteelPrecastSe
   if (Math.abs(referenceAreaM2 - g.grossSourceFloorAreaM2) > 1e-7) diagnostics.push({ code: 'PRECAST_REFERENCE_AREA_MISMATCH', objectId: 'floor', detail: 'Selected occupied voids and the declared source floor area disagree' })
   const cells = mergeCells(rawCells)
   const areasM2 = Object.fromEntries([...new Set(cells.map(c => c.kind))].sort().map(k => [k, cells.filter(c => c.kind === k).reduce((n, c) => n + c.areaM2, 0)]))
-  for (const kind of ['unit-overlap', 'cold-side-unit-clash', 'unallocated']) if ((areasM2[kind] ?? 0) > 1e-8) diagnostics.push({ code: 'PRECAST_LAYOUT_' + kind.toUpperCase().replaceAll('-', '_'), objectId: 'floor', detail: `${areasM2[kind].toFixed(6)} m2` })
+  for (const kind of ['unit-overlap', 'cold-side-unit-clash', 'portal-unit-clash', 'unallocated']) if ((areasM2[kind] ?? 0) > 1e-8) diagnostics.push({ code: 'PRECAST_LAYOUT_' + kind.toUpperCase().replaceAll('-', '_'), objectId: 'floor', detail: `${areasM2[kind].toFixed(6)} m2` })
   for (const u of units) for (let h = 0; h < holes.length; h++) {
     const r = holes[h], overlap = Math.max(0, Math.min(u.rect[2], r[2]) - Math.max(u.rect[0], r[0])) * Math.max(0, Math.min(u.rect[3], r[3]) - Math.max(u.rect[1], r[1]))
     if (overlap > 1e-6) diagnostics.push({ code: 'PRECAST_UNIT_OVER_VOID', objectId: u.id, detail: `opening ${h}; ${overlap / 1e6} m2` })
