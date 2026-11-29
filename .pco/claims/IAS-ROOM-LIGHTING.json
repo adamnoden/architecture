@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T13:00:09.588Z",
-  "heartbeatAt": "2026-11-29T14:30:58.104Z",
-  "expiresAt": "2026-11-29T15:15:58.104Z",
+  "heartbeatAt": "2026-11-29T14:43:50.425Z",
+  "expiresAt": "2026-11-29T15:28:50.425Z",
   "predecessor": {
     "leaseId": "02cf4f76-dbdc-478c-a8c0-6cc06cde16d9",
     "generation": 11,
@@ -34,9 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Frozen exact head 9a92f15882f8d684fb041d2a3a7d9d979baef764, tree c6f40fb, PR #1637. Eight hosted workflows pass, including all finite-wind programmes and production/live-development browser editor; final 263-page publication scope verified. Main recovered masonry, finite-contour, wet-end, lower-masonry, incident and two-room ground/editor proofs passed. Local structural15, room30, inventory8, current-assets7, TypeScript, audit0 and integrity pass.",
-    "next": "Observe saved finite-joint/actual room editor and remaining complete repository-health runs. After all exact-head checks pass, obtain fresh root STR70 preflight, run owned HAD69/IAS12 preflights, merge exact head, reconcile records, release with handoff and clean owned residue.",
-    "blocker": "Only hosted native/full-health computation remains in progress. No code, source, owner verdict, whole-house adoption or installed acceptance change is claimed."
+    "evidence": "Frozen 9a92 tree c6f40f; eight exact-head workflows green including production and live DEV browser. Final263page PDF room102-104 text/pixel parity independently verified; final health tails active.",
+    "next": "Complete exact-head CI plus fresh three-scope preflight, integrate; assess component-grounded progressive MI feed/form proof as separate design continuation.",
+    "blocker": "Exact-head health remains in progress; source frozen."
   },
   "branch": "work/completion-native-recovery-20261129",
   "pr": 1637
