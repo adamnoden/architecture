@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 69,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
   "holder": {
     "kind": "chatgpt",
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T12:59:37.234Z",
-  "heartbeatAt": "2026-11-29T15:34:32.000Z",
-  "expiresAt": "2026-11-29T16:19:32.000Z",
+  "heartbeatAt": "2026-11-29T15:37:00.000Z",
+  "expiresAt": "2026-11-29T15:37:00.000Z",
   "predecessor": {
     "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
     "generation": 68,
@@ -39,5 +39,7 @@
     "blocker": "Executor unavailable; hosted validation and final review remain pending. No source edits."
   },
   "branch": "work/completion-native-recovery-20261129",
-  "pr": 1637
+  "pr": 1637,
+  "releasedAt": "2026-11-29T15:37:00.000Z",
+  "releaseReason": "handoff"
 }
