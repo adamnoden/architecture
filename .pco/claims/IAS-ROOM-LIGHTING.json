@@ -9,9 +9,9 @@
     "label": "recovery_review IAS hand dressing 20261129"
   },
   "claimedAt": "2026-11-29T20:57:43.546Z",
-  "heartbeatAt": "2026-11-29T22:03:01.605Z",
-  "expiresAt": "2026-11-29T22:48:01.605Z",
-  "branch": "work/ias-hand-dressing-20261129",
+  "heartbeatAt": "2026-11-29T22:42:42.294Z",
+  "expiresAt": "2026-11-29T23:27:42.294Z",
+  "branch": "work/steel-whole-floor-boundary-20261129",
   "predecessor": {
     "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
     "generation": 13,
@@ -35,7 +35,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "Frozen remote163bb968a8dd6d6c3e8c48e3edf107ea3adab847 treedb6f923302a126d43a53ff806992a8fbc535cd40 parent205fe648 preserved. Final static packet: actual emitter z-bodies, conservative actual furniture ceiling extrusions including CU; independent whole cut receiving ends inside actual working field, both service-spine boresY2425/40vertical, raw east75/R100. Tests31room-assets+3installation+11circuit pass; final publicCLI, strict owning producer --check, tsc, integrity and sourceaudit0 pass. Actual circuit SVG rendered/visually inspected. Existing electrical calculations/local home runs identical205fe648. Saved design/stages invariant; public bindings refreshed.",
-    "next": "Root coordinated integration/review; no further IAS source widening. Continuous supported transfer/first-lighting hand operation and supplied/material/physical/owner duties remain explicit, installation flagfalse. No PR opened."
+    "evidence": "Owner-directed integration rebind to selected-steel cut8907dcd9 branchwork/steel-whole-floor-boundary-20261129, retaining frozen IAS163bb968 treedb6f9233. Own IAS45tests/strict producer/CLI/tsc/audit0/integrity and visual review passed before join. Joint QA pending; separate opening/nativeRC research is not adopted.",
+    "next": "Read-only45IASchecks and strict producer on joined integration cut; report actual binding/numeric differences, root owns shared regeneration. No PR exists yet."
   }
 }
