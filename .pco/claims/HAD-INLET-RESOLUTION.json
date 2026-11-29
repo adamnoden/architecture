@@ -9,9 +9,9 @@
     "label": "had-plant-motion-worker"
   },
   "claimedAt": "2026-11-29T20:57:16.012Z",
-  "heartbeatAt": "2026-11-29T21:39:12.384Z",
-  "expiresAt": "2026-11-29T22:24:12.384Z",
-  "branch": "work/had-plant-motion-20261129",
+  "heartbeatAt": "2026-11-29T22:08:45.797Z",
+  "expiresAt": "2026-11-29T22:53:45.797Z",
+  "branch": "work/restored-floor-convergence-20261129",
   "predecessor": {
     "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
     "generation": 70,
@@ -35,8 +35,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Verified remote21f907ab/tree80ab31e9 preserves exact tested full-motion recovery. Ordinary finite carrier prototype now closes pipe+steel wrenches and identifies explicit collar/finish/release holds; source packaging in progress.",
-    "next": "Package finite carrier comparison with source-derived receiver geometry, drawing, controls and explicit unqualified anchors/joints; coordinate root integration.",
-    "blocker": "No physical hanger, port, anchor or installed clearance accepted. Root raw-profile source reconciliation and shared-stage integration remain separate."
+    "evidence": "Frozen remote work/had-plant-motion-20261129 at17b1f9848409693e748db3c1b3fdcb59c5828434, exact treeb38b1f87469325c5e7dbd0f4cbe84157d617ebe0 read back by Git; motion and prospective finite carriers tested, no active adoption.",
+    "next": "Root joins frozen HAD source into work/restored-floor-convergence-20261129; rederive affected bindings/receipts and request this workers independent HAD preflight on the final exact validated head. No PR binding until a concrete PR exists.",
+    "blocker": "Joined source reconciliation and exact-head validation remain pending; actual anchors/collars/joints/ports/operating envelope/installed clearances remain explicitly unqualified."
   }
 }
