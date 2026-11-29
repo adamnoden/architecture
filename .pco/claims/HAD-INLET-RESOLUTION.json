@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T12:59:37.234Z",
-  "heartbeatAt": "2026-11-29T13:01:30.434Z",
-  "expiresAt": "2026-11-29T13:46:30.434Z",
+  "heartbeatAt": "2026-11-29T13:09:26.877Z",
+  "expiresAt": "2026-11-29T13:54:26.877Z",
   "predecessor": {
     "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
     "generation": 68,
@@ -34,8 +34,10 @@
     }
   },
   "checkpoint": {
-    "evidence": "Read-only recovery inspection verified preserved PR #1630 head b372d651e963e797dc18c560b9b5752493a70e07 and the introduced browser dev import. Five merge conflicts mapped against current main; no source changes yet.",
-    "next": "Await root merge of steel stability PR #1636 and release of STR; acquire STR then implement pure-choice extraction and full owning regeneration on isolated recovery branch.",
-    "blocker": "Coordinated dependency: root currently integrates the preceding steel stability result."
-  }
+    "evidence": "Draft PR #1637 head101c9d5f8020a65eda51648aa3e65fb734a18440 exactly matches locally typechecked treecce90052. Browser pure-choice repair and actual owning inlet regeneration are published. Preserved #1630/current steel-precast parents retain provenance.",
+    "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
+    "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
+  },
+  "branch": "work/completion-native-recovery-20261129",
+  "pr": 1637
 }
