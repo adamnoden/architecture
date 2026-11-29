@@ -12,13 +12,14 @@ const root = new URL('../../../', import.meta.url)
 const inputPaths = [steelPrecastDefaultsPath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
-  'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts'] as const
+  'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',
+  'compiler/reference-house/current-design/steel-stability-kernel.ts', 'compiler/reference-house/current-design/stair-bearing-kernel.ts'] as const
 const read = (path: string) => readFileSync(new URL(path, root))
 type Wall = { id: string; a: [number, number]; b: [number, number]; structuralCore: [number, number]; holes: number[][] }
 type FloorSource = { floor_fields: Array<{ id: string; direction: string; rectangle: number[]; axis_span: number }>;
   actual_roof: { north_frames_x: number[]; seat_y: number[] };
   finite_floor_frame: { stair: { midlanding_slab: { NSsupport_axes: number[] }; midlanding_post_core: number[];
-    midlanding_beam: { west_RC_sill_receiver: number[] } } } }
+    midlanding_beam: { west_RC_sill_receiver: number[]; receiver_top: number; receiver_bottom: number } } } }
 type SurfaceSource = { inner_axis_rectangle_mm: number[]; gross_surface_m2: number; bridge_m2: number; residual_m2: number }
 interface ComparisonOccupiedModel {
   upperWalls: Wall[]; groundWalls: Wall[]; stair: number[]; void: number[]; court: number[]; envelope: number; shell: number
@@ -35,7 +36,8 @@ interface ComparisonOccupiedModel {
   stairFinishRewind: { provisionalEqualFlightWidth: number }
   stairGuard: { finishedAperture: number[]; lowerFlightX: number[]; upperFlightX: number[];
     treadGeometry: { bearingAxesY: number[] }; minimumDeclaredHeadrooms: { upperArrivalBelowRoofControl: number } }
-  lowCillWindowGuard: { opening: { sill: number; head: number }; supportEnquiry: { retainedPlateAtZ: number } }
+  lowCillWindowGuard: { opening: { sill: number; head: number; rawJambs: number[] };
+    supportEnquiry: { retainedPlateAtZ: number; legsY: number[]; retainedBasePlateEW: number[]; substrate: string } }
 }
 
 function bind(resolved: CurrentDesignResolution, reader = read) {
@@ -112,6 +114,10 @@ function geometryFrom(bound: ReturnType<typeof bind>): SteelPrecastGeometry {
       headerFloorTributaryMm: floor.floor_fields.find(f => f.id === 'west-south')!.axis_span / 2,
       finishedWestEdgeMm: m.stairGuard.finishedAperture[0], referenceWindowSillMm: m.lowCillWindowGuard.opening.sill,
       referenceWindowHeadMm: m.lowCillWindowGuard.opening.head, referenceGuardBaseMm: m.lowCillWindowGuard.supportEnquiry.retainedPlateAtZ,
+      westWindowYMm: m.lowCillWindowGuard.opening.rawJambs, guardLegsYMm: m.lowCillWindowGuard.supportEnquiry.legsY,
+      referenceGuardBasePlateXMm: m.lowCillWindowGuard.supportEnquiry.retainedBasePlateEW,
+      referenceGuardSubstrate: m.lowCillWindowGuard.supportEnquiry.substrate,
+      referenceWestSillZMm: [stairSource.midlanding_beam.receiver_bottom, stairSource.midlanding_beam.receiver_top],
       referenceUpperHeadroomMm: m.stairGuard.minimumDeclaredHeadrooms.upperArrivalBelowRoofControl,
       groundSupportTopMm: m.sections.groundFloorRC.top,
       upperWindowYMm: [stairUpperWindow.centre - stairUpperWindow.width / 2, stairUpperWindow.centre + stairUpperWindow.width / 2],

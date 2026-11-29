@@ -38,7 +38,7 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       text('legend', 16, 196, 'Solid: beam screens. Squares: receiving locations, bearings unqualified.', 'note'),
       ...result.beams.map((b, i) => text('schedule-' + i, 16, 204 + i * 4.2,
         `B${i + 1}  ${b.id} · ${(b.supportSpanMm / 1000).toFixed(3)} m seats · ${b.section.id}`)),
-      text('half-level', 16, 276, 'B10–11: half-landing level. Stair post continues down to ground support.'),
+      text('half-level', 16, 276, `${result.beams.flatMap((b, i) => ['stair-midlanding', 'stair-west-sill'].includes(b.id) ? ['B' + (i + 1)] : []).join(', ')}: half-landing level. Stair post continues to ground support.`),
       text('coverage', 16, 289, 'See the located unit plan. Connections, ties and receiving resistance remain open.'),
     ] }
   const z = (v: number) => 159 - (v - 2700) / 10
@@ -188,7 +188,106 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       text('bearing-pressure-scope', 16, 187, 'Compression-only bed; pad/masonry resistance remains open.'),
       text('bearing-open', 16, 200, 'Beam restraint, ties, thermal wall returns and installed tolerances remain to be designed. Source house unchanged.'))
   } else portalBearing.primitives.push(text('bearing-cap-control', 16, 40, 'Steel-cap control: no direct masonry padstones selected.'))
-  for (const scene of [plan, section, units, portalBearing]) scene.primitives.unshift({ kind: 'rect', id: 'paper-background', x: 0, y: 0,
+  const governingStability = result.stability.members.reduce((a, b) => (b.bearingOnly.momentRatio ?? -1) > (a.bearingOnly.momentRatio ?? -1) ? b : a)
+  const stability: DrawingSceneV2 = { widthMm: 297, heightMm: 210, viewId: 'STR-STEEL-PRECAST-STABILITY',
+    title: 'Conditional steel buckling and prefab placement actions', scaleDenominator: 'NTS', sourceId: result.caseId,
+    description: 'Source-bound comparison tables. No intermediate floor restraint is credited. Placement torques are static floor-body actions, not prop loads or complete erection design.',
+    primitives: [text('stability-title', 14, 13, 'Steel stability / prefab placement actions', 'label'),
+      text('stability-subtitle', 14, 21, 'Candidate comparison · NTS · first-generation UK SCI method · installed restraint remains open'),
+      text('stability-member-title', 14, 32, 'A · unrestrained member comparison', 'label'),
+      text('stability-member-heading', 14, 41, 'Member'), text('stability-moment-heading', 93, 41, 'MEd'),
+      text('stability-capacity-heading', 111, 41, 'Mb'), text('stability-ratio-heading', 132, 41, 'Use'),
+      ...result.stability.members.flatMap((b, i): DrawingPrimitiveV2[] => {
+        const y = 49 + i * 6, r = b.bearingOnly
+        return [...(r.momentRatio !== null && r.momentRatio > .95 ? [{ kind: 'rect' as const, id: 'governing-' + b.id, x: 12, y: y - 4,
+          width: 137, height: 6, fill: 'faint' as const }] : []),
+          text('stability-member-' + b.id, 14, y, `B${i + 1} ${b.id}`),
+          text('stability-moment-' + b.id, 93, y, r.ultimateMomentKnm.toFixed(1)),
+          text('stability-capacity-' + b.id, 111, y, r.bucklingResistanceKnm?.toFixed(1) ?? '—'),
+          text('stability-ratio-' + b.id, 132, y, r.momentRatio === null ? '—' : (100 * r.momentRatio).toFixed(1) + '%')]
+      }),
+      text('stability-method-1', 14, 147, 'MEd and Mb in kNm. Bearing-only ends; kL = 1.4L + 2h.'),
+      text('stability-method-2', 14, 154, 'Top-flange load; C1 = 1; no floor or grout restraint credited.'),
+      text('stability-method-3', 14, 161, 'Finite-bearing overhangs and all connection notches remain open.'),
+      text('stability-erection-title', 161, 32, 'B · one-sided placement envelope', 'label'),
+      text('stability-erection-heading', 161, 41, 'Support line'), text('stability-nominal-heading', 241, 41, 'Nominal'),
+      text('stability-shift-heading', 270, 41, 'Shifted'),
+      ...result.stability.supportLines.flatMap((r, i): DrawingPrimitiveV2[] => {
+        const y = 49 + i * 7
+        return [text('erection-line-' + r.id, 161, y, r.id),
+          text('erection-nominal-' + r.id, 241, y, r.nominal.maximumAbsoluteTorqueKnm.toFixed(3)),
+          text('erection-shift-' + r.id, 270, y, r.placementChallenge.maximumAbsoluteTorqueKnm.toFixed(3))]
+      }),
+      text('erection-method-1', 161, 127, 'Maximum applied torque in kNm, static prefab selfweight only.'),
+      text('erection-method-2', 161, 134, `Sampled spanwise positions: 0 and ±${s.bearingToleranceEachMm} mm.`),
+      text('erection-method-3', 161, 141, 'Both finite contact centres and reactions are recomputed.'),
+      text('erection-method-4', 161, 148, 'Opposite sides may be placed separately; no cancellation credit.'),
+      text('erection-method-5', 161, 155, 'These are applied actions, not support torque or prop reactions.'),
+      text('stability-weight', 14, 177, `${result.stability.bodies.length} factory floor bodies · own weight ${result.stability.nominalFloorPrecastBalance.appliedKn.toFixed(3)} kN · no finishes, site grout or construction live load.`),
+      text('stability-open-1', 14, 187, 'Still open: stair erection, temporary works, end restraint, combined torsion, ties, local bearing, fire and actual materials.'),
+      text('stability-open-2', 14, 197, `Governing conditional member: ${governingStability.id}. Current section sizes remain authored inputs; complete acceptance is withheld.`),
+    ] }
+  const stairPad = result.stairWestBearing
+  const stairBearing: DrawingSceneV2 = { widthMm: 297, heightMm: 210, viewId: 'STR-STEEL-PRECAST-STAIR-BEARING',
+    title: 'Direct precast bearing below the stair window', scaleDenominator: 10, sourceId: result.caseId,
+    description: 'Local plan and section of the candidate midlanding bearing. Window and guard locations are projected references above the beam; no guard fixings or installed connection are accepted.',
+    primitives: [text('stair-bearing-title', 14, 13, 'Stair landing · direct precast wall bearing', 'label'),
+      text('stair-bearing-scope', 14, 21, 'Candidate detail · dimensions in mm · 1:10 at A4 · new masonry receiver, no inherited RC capacity')] }
+  if (stairPad.pad) {
+    const d = stairPad, pad = d.pad!, midY = g.stair.bearingAxesYMm[1], flange = s.sections.floor.widthMm
+    const pp = (x: number, y: number) => ({ x: 22 + (x - 200) / 10, y: 166 - (y - 6800) / 10 })
+    const sp = (x: number, level: number) => ({ x: 158 + (x - 200) / 10, y: 166 - (level - 1000) / 10 })
+    const detailRect = (id: string, a: { x: number; y: number }, b: { x: number; y: number }, fill: 'paper' | 'faint' | 'context' = 'faint'): DrawingPrimitiveV2 => ({
+      kind: 'path', id, rings: [[a, { x: b.x, y: a.y }, b, { x: a.x, y: b.y }]], stroke: 'secondary', fill })
+    const detailLine = (id: string, a: { x: number; y: number }, b: { x: number; y: number }, dashed = false): DrawingPrimitiveV2 => ({
+      kind: 'line', id, a, b, role: 'secondary', ...(dashed ? { dash: 'datum' as const } : {}) })
+    const [cold, south, warm, north] = d.padXYXYMm
+    stairBearing.primitives.push(
+      text('stair-plan-title', 14, 33, 'A · plan at the beam bearing', 'label'),
+      text('stair-section-title', 150, 33, 'B · west bearing section', 'label'),
+      detailRect('stair-plan-wall', pp(cold, 8000), pp(warm, 6800)),
+      detailRect('stair-plan-pad', pp(cold, north), pp(warm, south), 'context'),
+      detailRect('stair-plan-beam', pp(d.beamCutXMm, midY + flange / 2), pp(1200, midY - flange / 2), 'paper'),
+      detailLine('stair-plan-axis', pp(220, midY), pp(1300, midY), true),
+      text('stair-plan-beam-note', 68, 118, 'UC continues to post'),
+      text('stair-plan-pad-note', 48, 94, `Pad ${d.padWidthMm} × ${d.padLengthMm}`),
+      detailLine('stair-plan-pad-leader', { x: 61, y: 96 }, pp(warm, north)),
+      text('stair-plan-seat-note', 48, 145, `Seat ${d.nominalBearingMm}; ${d.remainingBearingMm} after contact loss`),
+      text('stair-plan-wall-note', 14, 171, '140 mm wall core retained; no room or stair shift.'),
+      ...g.stair.westWindowYMm.flatMap((y, i) => [detailLine('stair-window-jamb-' + i, pp(230, y), pp(450, y), true),
+        text('stair-jamb-label-' + i, 50, pp(450, y).y + (i ? -2 : 2), `Window jamb Y${y} above`)]),
+      ...g.stair.guardLegsYMm.flatMap((y, i) => {
+        const v = pp((g.stair.referenceGuardBasePlateXMm[0] + g.stair.referenceGuardBasePlateXMm[1]) / 2, y)
+        return [detailLine('stair-guard-cross-x-' + i, { x: v.x - 2, y: v.y }, { x: v.x + 2, y: v.y }),
+          detailLine('stair-guard-cross-y-' + i, { x: v.x, y: v.y - 2 }, { x: v.x, y: v.y + 2 }),
+          text('stair-guard-note-' + i, 50, v.y + (i ? 2 : 3), `Guard leg Y${y} above; fixing open`)]
+      }),
+      detailRect('stair-section-wall', sp(cold, d.windowSillMm), sp(warm, 1000)),
+      detailRect('stair-section-pocket', sp(cold, d.pocketZMm[1]), sp(warm, d.pocketZMm[0]), 'paper'),
+      detailRect('stair-section-pad', sp(cold, d.padTopMm), sp(warm, d.padBottomMm), 'context'),
+      detailRect('stair-section-bed', sp(d.beamCutXMm, d.steelBottomMm), sp(warm, d.padTopMm), 'faint'),
+      detailRect('stair-section-steel', sp(d.beamCutXMm, d.steelTopMm), sp(1200, d.steelBottomMm), 'paper'),
+      detailLine('stair-section-top-flange', sp(d.beamCutXMm, d.steelTopMm - s.sections.floor.flangeThicknessMm), sp(1200, d.steelTopMm - s.sections.floor.flangeThicknessMm)),
+      detailLine('stair-section-bottom-flange', sp(d.beamCutXMm, d.steelBottomMm + s.sections.floor.flangeThicknessMm), sp(1200, d.steelBottomMm + s.sections.floor.flangeThicknessMm)),
+      detailRect('stair-section-landing', sp(warm, result.stair.landing.firstFflMm - s.stairConstruction.finishDepthMm),
+        sp(1200, d.steelTopMm + s.bearingBedMm)),
+      detailLine('stair-section-ffl', sp(warm, result.stair.landing.firstFflMm), sp(1200, result.stair.landing.firstFflMm), true),
+      text('stair-section-ffl-note', 263, sp(1200, result.stair.landing.firstFflMm).y + 3, `${result.stair.landing.firstFflMm} FFL`),
+      text('stair-section-steel-note', 263, sp(1200, d.steelTopMm).y + 2, `${d.steelTopMm} steel`),
+      text('stair-section-pad-top-note', 222, 133, `${d.padTopMm.toFixed(1)} pad top / ${d.bedMm} bed`),
+      text('stair-section-pad-bottom-note', 222, 148, `${d.padBottomMm.toFixed(1)} pad bottom`),
+      detailLine('stair-section-pad-top-leader', { x: 219, y: 131 }, sp(warm, d.padTopMm)),
+      detailLine('stair-section-pad-bottom-leader', { x: 219, y: 146 }, sp(warm, d.padBottomMm)),
+      text('stair-section-window-note', 150, 66, `Window sill ${d.windowSillMm}; head ${d.windowHeadMm} retained`),
+      text('stair-section-guard-note', 150, 52, `Guard base ${d.guard.baseMm}: ${d.guard.baseAbovePadTopMm.toFixed(1)} above pad`),
+      text('stair-section-wall-note', 150, 171, 'New masonry spandrel; pocket closure and capacity open.'),
+      text('stair-result-1', 14, 177, `One ${d.padWidthMm} × ${d.padLengthMm} × ${d.padDepthMm} factory pad removes the 2.1 m sill beam and one crossed steel joint.`),
+      text('stair-result-2', 14, 185, `Pad ULS ${pad.ultimateKn.toFixed(2)} kN; nominal / worst challenged bed peaks ${pad.nominal.compressionOnly.peakPressureMpa!.toFixed(3)} / ${Math.max(...pad.cases.map(c => c.compressionOnly.peakPressureMpa ?? 0)).toFixed(3)} MPa.`),
+      text('stair-result-3', 14, 193, 'Pocket includes steel, fire-side allowance and transverse position reserve. Bedding / lining / closure mass remains open.'),
+      text('stair-result-4', 14, 201, 'Still open: both guard fixings, masonry/pad resistance, beam restraint, half-height post joint and thermal/fire assembly.'),
+    )
+  } else stairBearing.primitives.push(text('stair-sill-control', 14, 43, 'Steel-sill control retained. No direct stair padstone selected.'))
+  for (const scene of [plan, section, units, portalBearing, stability, stairBearing]) scene.primitives.unshift({ kind: 'rect', id: 'paper-background', x: 0, y: 0,
     width: scene.widthMm, height: scene.heightMm, fill: 'paper' })
-  return { plan, section, units, portalBearing }
+  return { plan, section, units, portalBearing, stability, stairBearing }
 }

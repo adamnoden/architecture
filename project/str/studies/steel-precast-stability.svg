@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" role="img" aria-labelledby="title desc" data-view-id="STR-STEEL-PRECAST-STABILITY" data-source-id="ordinary-steel-precast-direct-portal-700" data-scale="NTS">
+<title id="title">Conditional steel buckling and prefab placement actions</title>
+<desc id="desc">Source-bound comparison tables. No intermediate floor restraint is credited. Placement torques are static floor-body actions, not prop loads or complete erection design.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<rect x="0" y="0" width="297" height="210" class="fill-paper" data-entity="paper-background"/>
+<text x="14" y="13" class="text-label" text-anchor="start" data-entity="stability-title">Steel stability / prefab placement actions</text>
+<text x="14" y="21" class="text-note" text-anchor="start" data-entity="stability-subtitle">Candidate comparison · NTS · first-generation UK SCI method · installed restraint remains open</text>
+<text x="14" y="32" class="text-label" text-anchor="start" data-entity="stability-member-title">A · unrestrained member comparison</text>
+<text x="14" y="41" class="text-note" text-anchor="start" data-entity="stability-member-heading">Member</text>
+<text x="93" y="41" class="text-note" text-anchor="start" data-entity="stability-moment-heading">MEd</text>
+<text x="111" y="41" class="text-note" text-anchor="start" data-entity="stability-capacity-heading">Mb</text>
+<text x="132" y="41" class="text-note" text-anchor="start" data-entity="stability-ratio-heading">Use</text>
+<text x="14" y="49" class="text-note" text-anchor="start" data-entity="stability-member-portal-court">B1 portal-court</text>
+<text x="93" y="49" class="text-note" text-anchor="start" data-entity="stability-moment-portal-court">43.1</text>
+<text x="111" y="49" class="text-note" text-anchor="start" data-entity="stability-capacity-portal-court">152.1</text>
+<text x="132" y="49" class="text-note" text-anchor="start" data-entity="stability-ratio-portal-court">28.3%</text>
+<text x="14" y="55" class="text-note" text-anchor="start" data-entity="stability-member-portal-garden">B2 portal-garden</text>
+<text x="93" y="55" class="text-note" text-anchor="start" data-entity="stability-moment-portal-garden">43.1</text>
+<text x="111" y="55" class="text-note" text-anchor="start" data-entity="stability-capacity-portal-garden">152.1</text>
+<text x="132" y="55" class="text-note" text-anchor="start" data-entity="stability-ratio-portal-garden">28.3%</text>
+<text x="14" y="61" class="text-note" text-anchor="start" data-entity="stability-member-rear-wet">B3 rear-wet</text>
+<text x="93" y="61" class="text-note" text-anchor="start" data-entity="stability-moment-rear-wet">38.4</text>
+<text x="111" y="61" class="text-note" text-anchor="start" data-entity="stability-capacity-rear-wet">250.5</text>
+<text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.3%</text>
+<text x="14" y="67" class="text-note" text-anchor="start" data-entity="stability-member-entrance-west">B4 entrance-west</text>
+<text x="93" y="67" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-west">31.6</text>
+<text x="111" y="67" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-west">235.1</text>
+<text x="132" y="67" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-west">13.4%</text>
+<text x="14" y="73" class="text-note" text-anchor="start" data-entity="stability-member-entrance-east">B5 entrance-east</text>
+<text x="93" y="73" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-east">31.9</text>
+<text x="111" y="73" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-east">235.1</text>
+<text x="132" y="73" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-east">13.6%</text>
+<text x="14" y="79" class="text-note" text-anchor="start" data-entity="stability-member-bath-north">B6 bath-north</text>
+<text x="93" y="79" class="text-note" text-anchor="start" data-entity="stability-moment-bath-north">15.0</text>
+<text x="111" y="79" class="text-note" text-anchor="start" data-entity="stability-capacity-bath-north">259.7</text>
+<text x="132" y="79" class="text-note" text-anchor="start" data-entity="stability-ratio-bath-north">5.8%</text>
+<text x="14" y="85" class="text-note" text-anchor="start" data-entity="stability-member-stair-east-south">B7 stair-east-south</text>
+<text x="93" y="85" class="text-note" text-anchor="start" data-entity="stability-moment-stair-east-south">57.6</text>
+<text x="111" y="85" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-south">75.8</text>
+<text x="132" y="85" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-south">76.0%</text>
+<text x="14" y="91" class="text-note" text-anchor="start" data-entity="stability-member-stair-east-north">B8 stair-east-north</text>
+<text x="93" y="91" class="text-note" text-anchor="start" data-entity="stability-moment-stair-east-north">2.3</text>
+<text x="111" y="91" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-north">133.5</text>
+<text x="132" y="91" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-north">1.8%</text>
+<text x="14" y="97" class="text-note" text-anchor="start" data-entity="stability-member-stair-upper-header">B9 stair-upper-header</text>
+<text x="93" y="97" class="text-note" text-anchor="start" data-entity="stability-moment-stair-upper-header">17.5</text>
+<text x="111" y="97" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-upper-header">254.7</text>
+<text x="132" y="97" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-upper-header">6.9%</text>
+<text x="14" y="103" class="text-note" text-anchor="start" data-entity="stability-member-stair-midlanding">B10 stair-midlanding</text>
+<text x="93" y="103" class="text-note" text-anchor="start" data-entity="stability-moment-stair-midlanding">25.2</text>
+<text x="111" y="103" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-midlanding">253.7</text>
+<text x="132" y="103" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-midlanding">10.0%</text>
+<text x="14" y="109" class="text-note" text-anchor="start" data-entity="stability-member-study-north-cap">B11 study-north-cap</text>
+<text x="93" y="109" class="text-note" text-anchor="start" data-entity="stability-moment-study-north-cap">18.1</text>
+<text x="111" y="109" class="text-note" text-anchor="start" data-entity="stability-capacity-study-north-cap">254.6</text>
+<text x="132" y="109" class="text-note" text-anchor="start" data-entity="stability-ratio-study-north-cap">7.1%</text>
+<text x="14" y="115" class="text-note" text-anchor="start" data-entity="stability-member-east-arch-lintel">B12 east-arch-lintel</text>
+<text x="93" y="115" class="text-note" text-anchor="start" data-entity="stability-moment-east-arch-lintel">22.7</text>
+<text x="111" y="115" class="text-note" text-anchor="start" data-entity="stability-capacity-east-arch-lintel">44.0</text>
+<text x="132" y="115" class="text-note" text-anchor="start" data-entity="stability-ratio-east-arch-lintel">51.5%</text>
+<text x="14" y="121" class="text-note" text-anchor="start" data-entity="stability-member-stair-west-upper-lintel">B13 stair-west-upper-lintel</text>
+<text x="93" y="121" class="text-note" text-anchor="start" data-entity="stability-moment-stair-west-upper-lintel">11.1</text>
+<text x="111" y="121" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-west-upper-lintel">49.7</text>
+<text x="132" y="121" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-west-upper-lintel">22.4%</text>
+<text x="14" y="127" class="text-note" text-anchor="start" data-entity="stability-member-service-spine-bridge">B14 service-spine-bridge</text>
+<text x="93" y="127" class="text-note" text-anchor="start" data-entity="stability-moment-service-spine-bridge">4.9</text>
+<text x="111" y="127" class="text-note" text-anchor="start" data-entity="stability-capacity-service-spine-bridge">278.9</text>
+<text x="132" y="127" class="text-note" text-anchor="start" data-entity="stability-ratio-service-spine-bridge">1.8%</text>
+<text x="14" y="147" class="text-note" text-anchor="start" data-entity="stability-method-1">MEd and Mb in kNm. Bearing-only ends; kL = 1.4L + 2h.</text>
+<text x="14" y="154" class="text-note" text-anchor="start" data-entity="stability-method-2">Top-flange load; C1 = 1; no floor or grout restraint credited.</text>
+<text x="14" y="161" class="text-note" text-anchor="start" data-entity="stability-method-3">Finite-bearing overhangs and all connection notches remain open.</text>
+<text x="161" y="32" class="text-label" text-anchor="start" data-entity="stability-erection-title">B · one-sided placement envelope</text>
+<text x="161" y="41" class="text-note" text-anchor="start" data-entity="stability-erection-heading">Support line</text>
+<text x="241" y="41" class="text-note" text-anchor="start" data-entity="stability-nominal-heading">Nominal</text>
+<text x="270" y="41" class="text-note" text-anchor="start" data-entity="stability-shift-heading">Shifted</text>
+<text x="161" y="49" class="text-note" text-anchor="start" data-entity="erection-line-study-north-cap">study-north-cap</text>
+<text x="241" y="49" class="text-note" text-anchor="start" data-entity="erection-nominal-study-north-cap">0.769</text>
+<text x="270" y="49" class="text-note" text-anchor="start" data-entity="erection-shift-study-north-cap">0.901</text>
+<text x="161" y="56" class="text-note" text-anchor="start" data-entity="erection-line-service-spine-cap">service-spine-cap</text>
+<text x="241" y="56" class="text-note" text-anchor="start" data-entity="erection-nominal-service-spine-cap">1.944</text>
+<text x="270" y="56" class="text-note" text-anchor="start" data-entity="erection-shift-service-spine-cap">2.273</text>
+<text x="161" y="63" class="text-note" text-anchor="start" data-entity="erection-line-rear-wet">rear-wet</text>
+<text x="241" y="63" class="text-note" text-anchor="start" data-entity="erection-nominal-rear-wet">0.770</text>
+<text x="270" y="63" class="text-note" text-anchor="start" data-entity="erection-shift-rear-wet">0.901</text>
+<text x="161" y="70" class="text-note" text-anchor="start" data-entity="erection-line-entrance-west">entrance-west</text>
+<text x="241" y="70" class="text-note" text-anchor="start" data-entity="erection-nominal-entrance-west">0.297</text>
+<text x="270" y="70" class="text-note" text-anchor="start" data-entity="erection-shift-entrance-west">0.347</text>
+<text x="161" y="77" class="text-note" text-anchor="start" data-entity="erection-line-entrance-east">entrance-east</text>
+<text x="241" y="77" class="text-note" text-anchor="start" data-entity="erection-nominal-entrance-east">0.297</text>
+<text x="270" y="77" class="text-note" text-anchor="start" data-entity="erection-shift-entrance-east">0.347</text>
+<text x="161" y="84" class="text-note" text-anchor="start" data-entity="erection-line-stair-edge">stair-edge</text>
+<text x="241" y="84" class="text-note" text-anchor="start" data-entity="erection-nominal-stair-edge">0.156</text>
+<text x="270" y="84" class="text-note" text-anchor="start" data-entity="erection-shift-stair-edge">0.305</text>
+<text x="161" y="91" class="text-note" text-anchor="start" data-entity="erection-line-stair-header">stair-header</text>
+<text x="241" y="91" class="text-note" text-anchor="start" data-entity="erection-nominal-stair-header">0.286</text>
+<text x="270" y="91" class="text-note" text-anchor="start" data-entity="erection-shift-stair-header">0.329</text>
+<text x="161" y="98" class="text-note" text-anchor="start" data-entity="erection-line-bath-north">bath-north</text>
+<text x="241" y="98" class="text-note" text-anchor="start" data-entity="erection-nominal-bath-north">0.000</text>
+<text x="270" y="98" class="text-note" text-anchor="start" data-entity="erection-shift-bath-north">0.075</text>
+<text x="161" y="127" class="text-note" text-anchor="start" data-entity="erection-method-1">Maximum applied torque in kNm, static prefab selfweight only.</text>
+<text x="161" y="134" class="text-note" text-anchor="start" data-entity="erection-method-2">Sampled spanwise positions: 0 and ±25 mm.</text>
+<text x="161" y="141" class="text-note" text-anchor="start" data-entity="erection-method-3">Both finite contact centres and reactions are recomputed.</text>
+<text x="161" y="148" class="text-note" text-anchor="start" data-entity="erection-method-4">Opposite sides may be placed separately; no cancellation credit.</text>
+<text x="161" y="155" class="text-note" text-anchor="start" data-entity="erection-method-5">These are applied actions, not support torque or prop reactions.</text>
+<text x="14" y="177" class="text-note" text-anchor="start" data-entity="stability-weight">46 factory floor bodies · own weight 287.394 kN · no finishes, site grout or construction live load.</text>
+<text x="14" y="187" class="text-note" text-anchor="start" data-entity="stability-open-1">Still open: stair erection, temporary works, end restraint, combined torsion, ties, local bearing, fire and actual materials.</text>
+<text x="14" y="197" class="text-note" text-anchor="start" data-entity="stability-open-2">Governing conditional member: stair-east-south. Current section sizes remain authored inputs; complete acceptance is withheld.</text>
+</svg>

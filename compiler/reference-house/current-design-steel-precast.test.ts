@@ -9,6 +9,7 @@ import { resolveCurrentDesign } from './current-design/resolve.js'
 import { runSteelPrecastCase } from './current-design/structural-steel-precast.js'
 import { admitPrecastLayoutSettings, calculatePrecastFloor, partitionPrecastWidth } from './current-design/precast-floor-kernel.js'
 import { compressionOnlyPadContact } from './current-design/portal-bearing-kernel.js'
+import { classifyRolledSection, unrestrainedRolledBeam, erectionTorqueEnvelope, calculateSteelStability } from './current-design/steel-stability-kernel.js'
 
 const close = (a: number, b: number) => assert.ok(Math.abs(a - b) < 1e-8 * Math.max(1, Math.abs(b)), `${a} != ${b}`)
 const design = readGeorgianDesignSnapshot()
@@ -18,6 +19,7 @@ test('simple beam equilibrium, moment and deflection match independent closed-fo
   const l = 6000, e = 210000, i = 1e8, w = 10
   const full = analyseSimpleBeam(l, section, e, [{ fromMm: 0, toMm: l, knM: w }], [])
   close(full.reactionsKn[0], 30); close(full.reactionsKn[1], 30)
+  close(full.maximumShearKn, 30)
   close(full.maximumMomentKnm, w * l ** 2 / 8 / 1e6)
   close(full.maximumDeflectionMm, 5 * w * l ** 4 / (384 * e * i))
   close(full.maxDeflectionAtMm, l / 2)
@@ -42,9 +44,157 @@ test('simple beam equilibrium, moment and deflection match independent closed-fo
   finite.supportDeflectionsMm.forEach(v => close(v, 0))
   const endLoad = analyseSimpleBeam(l, section, e, [], [{ atMm: 0, kn: 30 }], [1000, 5000])
   close(endLoad.reactionsKn[0], 37.5); close(endLoad.reactionsKn[1], -7.5)
+  close(endLoad.maximumShearKn, 30)
   close(endLoad.maximumMomentKnm, 30); close(endLoad.maxDeflectionAtMm, 0)
   close(endLoad.maximumDeflectionMm, 30000 * 1000 ** 2 * 5000 / (3 * e * i))
   assert.throws(() => analyseSimpleBeam(l, section, e, [], [], [2000, 1000]), /within/)
+})
+
+test('unrestrained steel comparison reproduces the published SCI P360 example and refuses unsupported capacity', () => {
+  const section = { id: '305x165x46 UB', depthMm: 306.6, widthMm: 165.7, massKgM: 46.1, ixxCm4: 9899,
+    iyyCm4: 896, webThicknessMm: 6.7, flangeThicknessMm: 11.8, rootRadiusMm: 8.9,
+    plasticModulusCm3: 720, warpingDm6: .195, torsionCm4: 22.2, areaCm2: 58.7 }
+  const input = { lengthMm: 7000, elasticModulusMpa: 210000, shearModulusMpa: 81000, yieldMpa: 275,
+    memberResistanceFactor: 1, crossSectionResistanceFactor: 1, ultimateMomentKnm: 96.25, ultimateShearKn: 27.5,
+    uniformMomentFactor: 1.35, endConnection: 'positive-bottom-flange' as const, loading: 'normal' as const }
+  const normal = unrestrainedRolledBeam(section, input), top = unrestrainedRolledBeam(section, { ...input, loading: 'top-flange' })
+  // P360 Appendix A Example 1 rounds effective lengths to 7610/9010 and printed results to 3 significant figures.
+  assert.ok(Math.abs(normal.elasticCriticalMomentKnm - 121) < .4)
+  assert.ok(Math.abs(normal.bucklingResistanceKnm! - 106) < .4)
+  assert.ok(Math.abs(top.elasticCriticalMomentKnm - 97.8) < .1)
+  assert.ok(Math.abs(top.bucklingResistanceKnm! - 91.5) < .1)
+  assert.equal(normal.screen, 'within-buckling-comparison'); assert.equal(top.screen, 'fails-buckling-comparison')
+  assert.equal(normal.classification.sectionClass, 1)
+  const bearing = unrestrainedRolledBeam(section, { ...input, loading: 'top-flange', endConnection: 'bearing-only' })
+  close(bearing.effectiveLengthMm, 1.4 * 7000 + 2 * 306.6)
+  assert.ok(bearing.bucklingResistanceKnm! < top.bucklingResistanceKnm!)
+  const short = unrestrainedRolledBeam(section, { ...input, lengthMm: 500, uniformMomentFactor: 1 })
+  close(short.reduction!, 1); close(short.bucklingResistanceKnm!, 720 * .275)
+  for (const r of [normal, top, bearing, short]) {
+    assert.ok(r.reduction! <= 1 && r.reduction! <= 1 / r.slenderness! ** 2)
+    assert.ok(r.bucklingResistanceKnm! <= r.elasticCriticalMomentKnm)
+    assert.equal(r.installedRestraintAndMemberAcceptance, false)
+  }
+  const class3 = { ...section, flangeThicknessMm: 6.2 }
+  assert.equal(classifyRolledSection(class3, 275).sectionClass, 3)
+  close(unrestrainedRolledBeam(class3, input).modulusMm3!, 2 * section.ixxCm4 * 1e4 / section.depthMm)
+  const class4 = unrestrainedRolledBeam({ ...section, flangeThicknessMm: 2 }, input)
+  assert.equal(class4.screen, 'unsupported-section-class'); assert.equal(class4.bucklingResistanceKnm, null)
+  assert.equal(unrestrainedRolledBeam(section, { ...input, yieldMpa: 460 }).bucklingResistanceKnm, null)
+  assert.equal(unrestrainedRolledBeam(section, { ...input, ultimateShearKn: 1000 }).screen, 'shear-interaction-required')
+  assert.throws(() => unrestrainedRolledBeam({ ...section, torsionCm4: 0 }, input), /positive/)
+})
+
+test('erection patterns retain one-sided torque even when the completed load cancels', () => {
+  const pieces = [{ partId: 'left', cases: [{ shiftMm: 0, reactionKn: 10, eccentricityMm: -100 }, { shiftMm: -25, reactionKn: 11, eccentricityMm: -125 }] },
+    { partId: 'right', cases: [{ shiftMm: 0, reactionKn: 10, eccentricityMm: 100 }, { shiftMm: 25, reactionKn: 9, eccentricityMm: 125 }] }]
+  const r = erectionTorqueEnvelope(pieces)
+  close(r.allPlacedNominalTorqueKnm, 0); close(r.allPlacedNominalReactionKn, 20)
+  close(r.nominal.maximumAbsoluteTorqueKnm, 1); close(r.placementChallenge.maximumAbsoluteTorqueKnm, 1.375)
+  assert.deepEqual(r.placementChallenge.negativeFirst.pieces.map(p => p.partId), ['left'])
+  const mirror = erectionTorqueEnvelope(pieces.map(p => ({ ...p, cases: p.cases.map(c => ({ ...c, shiftMm: -c.shiftMm, eccentricityMm: -c.eccentricityMm })) })))
+  close(mirror.placementChallenge.positiveFirst.torqueKnm, 1.375)
+  close(erectionTorqueEnvelope([]).nominal.maximumAbsoluteTorqueKnm, 0)
+  assert.throws(() => erectionTorqueEnvelope([pieces[0], pieces[0]]), /unique/)
+  assert.throws(() => erectionTorqueEnvelope([{ ...pieces[0], cases: [{ shiftMm: 0, reactionKn: -1, eccentricityMm: 10 }] }]), /compression/)
+})
+
+test('located prefab erection reactions balance each shifted body and flag the governing sill independently of elastic screening', async () => {
+  const c = prepareCurrentDesignCompile(design), q = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(q.comparison), st = r.stability
+  assert.equal(st.bodies.length, r.precastFloor.units.length + 1)
+  const ownWeight = r.precastFloor.units.reduce((n, u) => n + u.areaM2 * u.selfWeightKnM2, 0)
+    + r.precastFloor.quantities.headBlockVolumeM3 * r.settings.layout.solidConcreteWeightKnM3
+  close(st.nominalFloorPrecastBalance.appliedKn, ownWeight)
+  close(st.nominalFloorPrecastBalance.forceResidualKn, 0); st.nominalFloorPrecastBalance.firstMomentResidualKnm.forEach(v => close(v, 0))
+  assert.ok(st.allPlacementContactsRemainCompression)
+  for (const body of st.bodies) for (const v of body.cases) {
+    close(v.forceResidualKn!, 0); close(v.normalFirstMomentResidualKnm!, 0)
+    if (v.contacts.length === 2) {
+      const [a, b] = v.contacts
+      const expectedRight = body.selfWeightKn * (v.centroidMm - a.centreMm) / (b.centreMm - a.centreMm)
+      close(v.reactions[1].reactionKn, expectedRight); close(v.reactions[0].reactionKn, body.selfWeightKn - expectedRight)
+    }
+  }
+  for (const b of st.members) {
+    assert.equal(b.bearingOnly.classification.sectionClass, 1)
+    assert.equal(b.bearingOnly.screen, 'within-buckling-comparison')
+    const beam = r.beams.find(v => v.id === b.id)!
+    close(b.floorEccentricActions.reduce((n, x) => n + x.permanentKn, 0), beam.floorPermanentKn)
+    close(b.floorEccentricActions.reduce((n, x) => n + x.variableKn, 0), beam.floorVariableKn)
+    assert.equal(b.finiteBearingOverhangsPresent, beam.role === 'portal' || beam.id === 'stair-midlanding')
+    assert.equal(b.connectionNotchesOverhangsAndCombinedTorsionAccepted, false)
+  }
+  const spine = st.supportLines.find(v => v.id === 'service-spine-cap')!
+  assert.ok(spine.nominal.maximumAbsoluteTorqueKnm > Math.abs(spine.allPlacedNominalTorqueKnm))
+  assert.ok(spine.placementChallenge.maximumAbsoluteTorqueKnm > spine.nominal.maximumAbsoluteTorqueKnm)
+  const priorSill = await c.steelPrecastCase({ ...q.comparison, settings: { ...r.settings,
+    stairWestBearing: { ...r.settings.stairWestBearing, support: 'steel-sill' } } })
+  const sill = priorSill.stability.members.find(v => v.id === 'stair-west-sill')!
+  assert.ok(sill.bearingOnly.momentRatio! > .99 && sill.bearingOnly.momentRatio! < 1)
+  const moreStair = await c.steelPrecastCase({ ...q.comparison, settings: { ...r.settings,
+    stairWestBearing: { ...r.settings.stairWestBearing, support: 'steel-sill' },
+    stairConstruction: { ...r.settings.stairConstruction, waistNormalMm: 180 } } })
+  assert.equal(moreStair.beams.find(v => v.id === sill.id)!.screen, 'within-elastic-screen')
+  assert.equal(moreStair.stability.members.find(v => v.id === sill.id)!.bearingOnly.screen, 'fails-buckling-comparison')
+  const noFinish = await c.steelPrecastCase({ ...q.comparison, settings: { ...r.settings, finishLoadKnM2: 0, imposedLoadKnM2: 0 } })
+  assert.deepEqual(noFinish.stability.bodies, st.bodies)
+  assert.deepEqual(noFinish.stability.supportLines, st.supportLines)
+  const lostContact = calculateSteelStability(r.beams, r.precastFloor, { ...r.settings, bearingToleranceEachMm: 150 })
+  assert.equal(lostContact.allPlacementContactsRemainCompression, false)
+  assert.equal(st.structuralAndErectionAcceptance, false)
+})
+
+test('direct stair pad removes the sill, recomputes finite reactions and keeps masonry and guard consequences explicit', async () => {
+  const c = prepareCurrentDesignCompile(design), q = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(q.comparison)
+  const p = r.stairWestBearing, b = r.beams.find(v => v.id === 'stair-midlanding')!, d = p.pad!, w = p.wallContinuation!
+  assert.equal(p.selected, 'masonry-padstone'); assert.ok(p.geometryScreen)
+  assert.ok(!r.beams.some(v => v.id === 'stair-west-sill')); assert.equal(p.quantities!.removedCrossedSteelJoints, 1)
+  assert.deepEqual(p.padXYXYMm, [262.5, 7057.5, 402.5, 7457.5])
+  close(p.nominalBearingMm, 115); close(p.remainingBearingMm, 90); close(p.beamBearingCentreXMm, 345)
+  close(p.padTopMm, 1400.9); close(p.padBottomMm, 1200.9); close(b.supportSpanMm, 2597.5)
+  close(b.spanMm, 2655); close(b.supportPositionsMm[0], 57.5)
+  close(d.selfPermanentKn, .14 * .4 * .2 * 25)
+  close(d.permanentKn, b.permanent.reactionsKn[0] + d.selfPermanentKn)
+  for (const v of d.cases) {
+    assert.ok(v.contactGeometryScreen && v.fullFlangeContact && v.compressionOnly.converged)
+    for (const [key, pointKey, actions] of [['permanentKnM', 'permanentKn', v.permanent], ['variableKnM', 'variableKn', v.variable]] as const) {
+      // Independent moment sum about the unchanged eastern post axis, in global coordinates.
+      const atX = v.actionXYMm[0], right = b.b[0]
+      const moment = b.loads.reduce((n, l) => n + l[key] * (l.toMm - l.fromMm) / 1000
+        * (right - b.a[0] - (l.fromMm + l.toMm) / 2), 0)
+        + b.points.reduce((n, x) => n + x[pointKey] * (right - b.a[0] - x.atMm), 0)
+      close(actions.reactionsKn[0], moment / (right - atX))
+      close(actions.forceResidualKn, 0); close(actions.firstMomentResidualKnm, 0)
+    }
+    close(v.compressionOnly.forceResidualKn!, 0); v.compressionOnly.firstMomentResidualKnm!.forEach(n => close(n, 0))
+  }
+  const n = d.nominal, expectedPeak = n.forceKn * 1000 / (140 * 400) * (1 + 6 * Math.abs(n.eccentricityMm[0]) / 140)
+  close(n.compressionOnly.peakPressureMpa!, expectedPeak)
+  assert.ok(d.cases.some(v => v.compressionOnly.contactAreaMm2! < 140 * 400))
+  d.independentReactionResidualKn.forEach(v => close(v, 0))
+  assert.deepEqual(p.windowYMm, [6900, 7900]); close(p.guard.baseMm, 1900)
+  assert.deepEqual(p.guard.sourceLegsYMm, [7100, 7700]); assert.deepEqual(p.guard.legCentresInsidePadPlan, [true, false])
+  assert.match(p.guard.sourceSubstrate, /RC140/); assert.equal(p.guard.sourceFixingsTransferToPad, false)
+  close(p.guard.baseAbovePadTopMm, 499.1); assert.equal(p.structuralAcceptance, false)
+  close(w.grossStripVolumeM3, .14 * 2.1 * 2.105)
+  close(w.netMasonryVolumeM3, w.grossStripVolumeM3 - p.quantities!.padVolumeM3 - w.pocketVolumeM3)
+  close(w.permanentKn, d.permanentKn + w.netMasonryVolumeM3 * r.settings.masonryWeightKnM3)
+  assert.equal(w.includedInStairNetwork, false)
+  close(r.stair.network.externalReceivers.find(v => v.id === 'stair-west-pad-underface')!.permanentKn, d.permanentKn)
+  close(r.stair.network.permanentBalanceResidualKn, 0); close(r.stair.network.variableBalanceResidualKn, 0)
+  const run = (changes: object) => c.steelPrecastCase({ ...q.comparison, settings: { ...r.settings,
+    stairWestBearing: { ...r.settings.stairWestBearing, ...changes } } })
+  const control = await run({ support: 'steel-sill' })
+  assert.ok(control.beams.some(v => v.id === 'stair-west-sill')); assert.equal(control.stairWestBearing.pad, null)
+  close(r.stair.network.totalPermanentKn - control.stair.network.totalPermanentKn,
+    d.selfPermanentKn + (p.quantities!.additionalMidbeamModelMassKg - p.quantities!.removedSillMassKg) * 9.81 / 1000)
+  close(r.stair.network.totalVariableKn, control.stair.network.totalVariableKn)
+  assert.deepEqual(r.precastFloor, control.precastFloor)
+  for (const bad of [{ padstoneLengthMm: 300 }, { padstoneLengthMm: 350 }, { coldFaceEndAllowanceMm: 50 }]) {
+    const rejected = await run(bad)
+    assert.ok(!rejected.stairWestBearing.geometryScreen)
+    assert.ok(rejected.diagnostics.some(d => d.code === 'STAIR_WEST_PAD_GEOMETRY_FAIL'))
+  }
 })
 
 test('compression-only pad demand reproduces independent rectangular, triangular-strip and corner-triangle solutions', () => {
@@ -209,7 +359,7 @@ test('unit reactions replace floor tributary guesses and the study cap joins the
   const c = prepareCurrentDesignCompile(design), q = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(q.comparison)
   const receiver = (id: string) => r.precastFloor.receiverLoads.find(p => p.id === id)!
   const beam = (id: string) => r.beams.find(b => b.id === id)!
-  assert.equal(r.beams.length, 15)
+  assert.equal(r.beams.length, 14)
   for (const id of ['entrance-west', 'entrance-east', 'rear-wet', 'bath-north', 'study-north-cap']) {
     close(beam(id).floorPermanentKn, receiver(id).permanentKn)
     close(beam(id).floorVariableKn, receiver(id).variableKn)
