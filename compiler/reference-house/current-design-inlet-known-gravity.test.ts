@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import {normalizeKnownGravity,type GravityReference} from './current-design/inlet-known-gravity.js'
+import {inletCabinetProductFacts} from './current-design/inlet-cabinet-copper.js'
 const global:GravityReference={id:'independent1000kg',force:[0,0,-9810],forceUnit:'N',moment:[-29430,19620,0],momentUnit:'Nm',wrenchOriginXYZMm:[0,0,0],applicationXYZMm:[2000,3000,4000],referenceCentre:true,massKg:1000,gravityMps2:9.81,basis:'independent uniform mass',datum:'absolute test datum',event:'G'}
 test('kg/N/global-Nm normalize to kN/kNmm without duplicating the orbital moment',()=>{
  const r=normalizeKnownGravity(global)
@@ -33,10 +34,24 @@ test('saved inlet model emits separate current component references, finite rece
  const rows=ledger.groups.flatMap(g=>g.rows);assert.equal(new Set(rows.map(r=>r.id)).size,rows.length)
  const branch=ledger.groups.find(g=>g.id==='HAD/plant/independent-branch-reference')!,valve=branch.rows.find(r=>r.id==='HAD/plant/nominal-valve-reference')!
  assert.equal(valve.forceKN[2],-.05886);assert.ok(valve.intrinsicMomentKNmm.every(v=>Math.abs(v)<1e-9))
- assert.ok(Math.abs(branch.rows.reduce((s,r)=>s-r.forceKN[2],0)-.3947797202554922)<1e-9)
+ const branchInput=result.engineering.inletSourceEnvelope!.joinedDirection.room.indoorRoutes.splitStationComparison.branchDevelopment.comparison!.resolvedInput,
+  pathKeys=['upstreamPathMm','outletStemMm','storeFixedPathMm','treeFixedPathMm','storeRemovableDropMm','storeTerminalMm'] as const,
+  lengths=pathKeys.map(key=>branchInput.choice[key].slice(1).reduce((sum,b,k)=>sum+Math.hypot(...b.map((v,j)=>v-branchInput.choice[key][k][j])),0)),
+  allLengthMm=lengths.reduce((sum,v)=>sum+v,0),wrappedLengthMm=allLengthMm-lengths.at(-1)!,
+  pipe=inletCabinetProductFacts.pipe,diameterMm=pipe.maximumOuterDiameterIncludingOvalityMm,wallMm=pipe.maximumWallMm,
+  waterRadiusMm=diameterMm/2-pipe.minimumWallMm,insulationMm=branchInput.envelope.insulationRadialThicknessMm,jacketMm=branchInput.envelope.jacketThicknessMm,
+  copperAreaMm2=Math.PI*wallMm*(diameterMm-wallMm),waterAreaMm2=Math.PI*waterRadiusMm**2,
+  insulationAreaMm2=Math.PI*insulationMm*(diameterMm+insulationMm),jacketAreaMm2=Math.PI*jacketMm*(diameterMm+2*insulationMm+jacketMm),
+  jacketVolumeM3=wrappedLengthMm*jacketAreaMm2/1e9,
+  expectedMassKg=allLengthMm*(copperAreaMm2*pipe.densityKgM3+waterAreaMm2*1000)/1e9
+   +wrappedLengthMm*(insulationAreaMm2*branchInput.comparison.insulationDensityKgM3+jacketAreaMm2*branchInput.comparison.jacketDensityKgM3)/1e9+branchInput.valve.knownKg,
+  branchGKN=branch.rows.reduce((sum,row)=>sum-row.forceKN[2],0)
+ // Independent annular-volume reference from the current path inputs, not returned stock/wrenches.
+ // The terminal has copper/water only; fitting and terminal-wrapper mass remain unqualified.
+ assert.ok(Math.abs(branchGKN-expectedMassKg*9.81/1000)<1e-9,'Current route lengths, material reference densities and valve close the ledger')
  const threshold=ledger.groups.find(g=>g.id==='HAD/plant/threshold-piece-reference')!
- assert.ok(Math.abs(threshold.rows.reduce((s,r)=>s+r.massKg!,0)-145.34278)<1e-8,'Actual joint gaps are removed from cut sheet reference; gross slab not added again')
- assert.equal(threshold.rows[0].applicationXYZMm[2],515.5)
+ assert.ok(Math.abs(threshold.rows.reduce((s,r)=>s+r.massKg!,0)-155.36642)<1e-8,'Actual joint gaps are removed from cut sheet reference; gross slab not added again')
+ assert.equal(threshold.rows[0].applicationXYZMm[2],514.5)
  const floor=ledger.groups.find(g=>g.id==='HAD/utility/local-floor-force-density')!
  assert.ok(Math.abs(floor.rows.reduce((s,r)=>s-r.forceKN[2],0)-25.00609925)<1e-8);assert.ok(floor.rows.every(r=>r.massKg===null&&r.gravityMps2===null))
  const body=ledger.structuralFloorBodies.find(b=>b.id==='HAD/local-utility-service-pocket')!
@@ -52,7 +67,7 @@ test('saved inlet model emits separate current component references, finite rece
  const changed=structuredClone(doc);changed.stages.inletSourceEnvelope.pipeJacketDensityComparisonKgM3+=100
  const second=await compileEngineeringDocument(changed),other=second.engineering.inletSourceEnvelope!.knownGravityInventory,
   changedBranch=other.groups.find(g=>g.id===branch.id)!
- assert.ok(changedBranch.rows.reduce((s,r)=>s-r.forceKN[2],0)>branch.rows.reduce((s,r)=>s-r.forceKN[2],0))
+ assert.ok(Math.abs(changedBranch.rows.reduce((s,r)=>s-r.forceKN[2],0)-branchGKN-jacketVolumeM3*100*9.81/1000)<1e-9,'Jacket density changes gravity by its actual current volume')
  assert.deepEqual(other.groups.find(g=>g.id===floor.id),floor);assert.deepEqual(second.engineering.groundSection,result.engineering.groundSection);assert.deepEqual(second.engineering.roofPitch,result.engineering.roofPitch)
  assert.notEqual(other.source.inletCaseDigest,ledger.source.inletCaseDigest)
  assert.deepEqual(other.structuralFloorBodies.map(({source,...body})=>body),ledger.structuralFloorBodies.map(({source,...body})=>body))

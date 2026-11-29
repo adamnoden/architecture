@@ -83,7 +83,7 @@ The ledger is specifically for the floor layer. Continuing masonry, complete ste
 | West upper-stair lintel | 1.400 m | 203×102×23 UB | 11.11 kNm | 0.36 mm |
 | Service-spine door bridge | 1.300 m | 254×254×73 UC | 4.93 kNm | 0.03 mm |
 
-All fourteen are within the authored elastic-stress and L/360 screens. Gross upper masonry and roof budgets remain explicit challenges. The conditional section-class, buckling and floor-body placement comparisons below distinguish the rejected narrow-sill control from the retained main beams. Actual combined torsion, connections, vibration, fire and receiver resistance remain unqualified. Complete service-cap contact and selfweight outside the screened span still need joining. The old 0.4 mm portal/cap gap remains only in the recomputed steel-cap control. The direct masonry candidate removes that crossing and supplies an explicit 10 mm bed.
+All fourteen are within the authored elastic-stress and L/360 screens. Gross upper masonry and roof budgets remain explicit challenges. The conditional section-class, buckling and floor-body placement comparisons below distinguish the rejected narrow-sill control from the retained main beams. Actual combined torsion, connections, vibration, fire and receiver resistance remain unqualified. The service-cap boundary below now joins its complete untrimmed stock, bridge/direct support split and separate bath transfer. The old 0.4 mm portal/cap gap remains only in the recomputed steel-cap control. The direct masonry candidate removes that crossing and supplies an explicit 10 mm bed.
 
 The newly explicit study cap increases the south stair-trimmer moment. Its shifted 300×140 mm pad retains 25 mm eccentricity and now has a **0.700–2.101 MPa** linear pressure demand. The rear wet/stair shared pad receives **60.71 kN factored**, at **1.446 MPa** nominal pressure, separately from the 24.82 kN half-landing reaction entering that wall lower down. Geometric fit does not settle either receiving wall's capacity.
 
@@ -126,6 +126,28 @@ These are **unfactored static applied torques along the stated receiving lines**
 The [MPA installation note](https://www.mpaprecast.org/MPAPrecast/media/root/Resources/MPA-Precast-Datasheet-Supporting-Steelwork-6pp-DIGITAL-(1).pdf) distinguishes restraint against erection rotation from lateral buckling; a central prop does not necessarily restrain an eccentrically loaded seat. The present ledger supplies actions for that next detail. It excludes stair erection, incoming steel-joint eccentricities, construction live load, wind, impact and restraint stiffness/capacity. No propping sequence is approved by the envelope.
 
 The method is explicitly a **first-generation UK SCI comparison**. [BSI's second-generation annex](https://knowledge.bsigroup.com/products/uk-national-annex-to-eurocode-3-design-of-steel-structures-general-rules-and-rules-for-buildings-1) was published on 31 July 2026; the generations coexist until 30 March 2028. No second-generation clause or compliance claim is imported into this calculation.
+
+## Complete service-cap boundary
+
+The cap at X9300 runs **7957.5 mm**, Y332.5–8290. Its untrimmed UC stock weighs **581.693 kg / 5.706 kN**. The earlier 1300 mm door-bridge calculation omitted **4.774 kN** in the supported lengths. Actual joint cuts, including the coplanar bath/cap intersection, remain to be designed; this is a stock envelope, not a complete fabricated steel take-off.
+
+| Boundary contribution | G kN | Q kN |
+|---|---:|---:|
+| Complete located floor receiver | 70.660 | 26.795 |
+| Complete cap stock | 5.706 | 0 |
+| **Cap applied boundary** | **76.366** | **26.795** |
+| Door-bridge input, included above | 15.385 | 5.525 |
+| Remaining direct support, included above | 60.981 | 21.270 |
+| Separate bath west transfer | 18.209 | 0.601 |
+| **Receiving wall before masonry/upper/roof** | **94.575** | **27.396** |
+
+The shared kernel partitions load strips at the actual bridge axes, integrates full cap weight, and checks force and both global horizontal first moments independently. Bridge reactions replace their applied load once. Moving eccentric floor forces to the steel axis leaves an explicit **unresolved transverse couple**; it does not assign that couple safely to the door piers. The bath is a separate wall input, with its crossing/direct-bearing detail still unqualified.
+
+Outside the bridge model span, every local subset of the actual prefab bodies is enumerated at nominal or supplied discrete positions. Independent transverse strips include local cap weight and assume rigid transverse steel on linear compression-only bedding. Longitudinal torsional redistribution and substrate flexibility are omitted. For partial contact, width is `3 × (B/2 − |e|)` and peak pressure is `2N / contact width`, with N in kN/m and width in mm. These are conditional demands, not installed pressure predictions or material resistance.
+
+At Y7980–8285, nominal placement gives **0.270 MPa**; a sampled one-sided shift gives **2.444 MPa** over only **3.833 mm** of the 140 mm bed. Every sampled local case retains compression-only equilibrium. That tiny footprint still requires a deliberate support/restraint solution. Bridge-end couples, bath/stair erection, grout, finishes, imposed loads, wind and impact are excluded.
+
+Next compare an actual retained-cap restraint/bearing detail against wider ordinary masonry with a local door lintel. Charge the latter's opposed-unit tolerance, bath seat, mass, room territory and riser conflicts together. The wider-bed control changes only the contact calculation; no wider wall or source-house change is adopted.
 
 ## Four direct portal seats
 
@@ -173,9 +195,13 @@ The versioned [settings](studies/steel-precast-inputs.json), [primary evidence a
 
 ```sh
 node --import tsx project/str/studies/steel-precast-comparison.ts --check
-node --import tsx --test compiler/reference-house/current-design-steel-precast.test.ts
+node --import tsx --test compiler/reference-house/current-design-steel-precast.test.ts compiler/reference-house/current-design-service-spine.test.ts
 ```
 
 Changing module width, joint size, solid density, floor datum or floor action recomputes its affected quantities and members. The 900 mm module leaves the vertical profile and parallel portal beams unchanged. A narrow entrance flange fails the bearing budget; enlarged voids expose clashes; shallow floors, a stacked portal and excessive loading fail their own checks. Old or unknown settings and stale bindings are rejected. Force and first-moment checks are independent of stored golden outputs. Beam integration is checked against independent overhang solutions. Pad contact is checked against full rectangular contact, a triangular strip and a biaxial corner triangle, including mirrored loads. The prior cap arrangement, narrow masonry and full-width pad are retained as controls. Buckling reproduces SCI P360 Appendix A Example 1, including the failed top-loaded case. Independent opposite-side erection pieces prove that zero completed torque cannot hide a one-sided peak. Heavier stair geometry exposes the retained sill-control failure; the direct pad removes that member, independently reproduces support reactions and rejects short seats/pads/fire pockets. New spandrel mass deducts both pad and beam pocket; removing finishes/imposed load leaves prefab erection actions unchanged; a lost-bearing challenge is explicitly rejected.
 
 The next internal design work is to close the actual remaining receivers and connections, product/penetration schedule and diaphragm/ties, then join the complete vertical and lateral structure, roof, ground and occupied architecture. The 350 mm datum rise and 134.6 mm entrance reduction must propagate into elevations, stair/headroom, rooms and services before adoption. This checkpoint closes the candidate floor geometry and its floor-layer accounting; it does not close structural acceptance or STR-FLOOR-PORTAL.
+
+### Eastern floor direction development
+
+The [eastern strip comparison](steel-precast-east-strip.md) now tests removing the long service cap by turning only the eastern units NS. Prefer the short transverse-cap development at the existing Y3700 wall/arch over the long-plank variant: it reduces calculated wall-loaded plank bending, while preserving explicit erection-restraint, factory-aperture and local masonry/arch duties. The saved steel-cap case remains the numerical control; neither NS option adopts the occupied house or closes the structural gate.

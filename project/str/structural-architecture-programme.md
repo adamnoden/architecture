@@ -139,6 +139,11 @@ trimmer now governs at 0.760. Both old RC-sill guard fixings, the half-height
 post joint and actual pad/masonry/erection resistance remain open.
 A separate 46-body floor erection ledger retains one-sided placement torques;
 the service spine reaches 2.273 kNm under shifted static selfweight.
+Its complete cap stock and bridge/direct support cut now close force and both
+first moments, including 4.774 kN previously outside the door-bridge calculation.
+The separate bath transfer enters the wall boundary once. Local sampled placement
+on a 140 mm bed leaves only 3.833 mm compression width at 2.444 MPa conditional
+demand; bridge couples, actual restraint and masonry resistance remain unresolved.
 Complete actual receivers, product/penetration design, connections and ties
 before continuing bespoke joint refinements.
 Its member screens and section fit do not close the assembled-path question.

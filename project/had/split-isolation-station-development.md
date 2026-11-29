@@ -4,6 +4,49 @@
 
 The earlier4000mm-axis station,100mm/110mm bores and150mm outfall results below are retained **reference/history**, not substitutes for the current saved case. The separate station/branch JSON files retain their authored reference geometry; one saved complete Plant room choice derives their current coordinated shift.
 
+## Keep the separate Plant branch inside the room —29 November2026
+
+Continue the conventional separate-Plant station instead of forcing both cuts
+back into the rejected Utility bank. Move its high store split25mm north and
+the removable insulated drop40mm east. The current high split is now
+[10262.5,3867.9,2260]mm, with the drop atX10210/Y3950. The existing source
+entry, valve, cold-tree interface, factory-port trial, actual cylinder, goods
+profiles and all setting/insulation requirements remain unchanged. The final
+formed terminal returns to the same port; it does not move the vessel.
+
+The earlier full-jacket drop had13.378506mm cylinder reserve against25mm and
+the high split breached the finished south-room boundary by4.152856mm. The
+revised source-derived comparison gives44.095882mm cylinder reserve and
+20.847144mm at the formerly failing room boundary, including the unchanged
+finite-bend chord allowance. All existing fixed-route, fitting, arm, goods,
+room and source-entry screens pass their necessary declared geometry checks.
+Installed removable tubes now also retain every actual non-vessel room object:
+their minimum after-setting reserve is247.768943mm. The exact cylinder/drop
+comparison replaces its conservative rectangular body box; the low terminal's
+explicit factory-port connection does not confer a general body exemption.
+
+The represented straight copper/water/jacket/insulation stock reduces from
+34.242581kg to33.865409kg, before unchanged nominal6kg valve and unknown
+fittings, tee, supports, complete terminal wrapper and capture equipment.
+The same full source-pressure nodal account closes all six force/moment
+components; no new action enters native STR. Old coordinates remain an adverse
+control, and a retained object inserted on the revised drop rejects the real
+joined geometry without changing its stock or pressure inputs.
+
+This earns a bounded route choice for further development, not a complete
+occupied inlet. Actual joints and factory-port admission, independent fixed and
+sliding receivers, pressure/thermal compatibility, loaded disconnection and
+renewal, infill/frame/weather seals, full stored/backfeed release, passive wet
+receiving and constituents remain unqualified. The Utility branch and original
+two-valve bank stay rejected comparisons. HAD-INLET-RESOLUTION remains open.
+
+Validation:14 focused branch/incident tests, TypeScript, strict owning inlet
+regeneration and the complete source audit pass. The saved document's global
+bindings were refreshed through the public reader with its design/stages
+unchanged; strict matched Study views also remain unchanged. Final combined
+publication and exact-head integration checks remain the integrating worker's
+responsibility.
+
 
 ## Actual open-chute and downstream roof comparison —26 November2026
 
@@ -188,3 +231,10 @@ The current row consumes the existing `indoorCutProductEvidence.bellows` record.
 ### Inventory force unit correction —26 November2026
 
 The nominal shield/frame stock187.050835779kg now exports **1.834968699kN downward** at the declared9.81m/s², agreeing with the frame's independent1834.968699N gravity ledger. Its former `forceKN` field incorrectly contained the N number, a1000-fold unit error. The source frame's N actions, stock geometry, masses, source-pressure forces and all actual origins are unchanged. Every mass-based Utility inventory row is checked against kg×9.81/1000; pan/closed-body kN rows are not divided again. Local RC/mineral loads already use kN/m³ and retain25.00609925kN; native steel78.5kN/m³ is a separate declared convention, not a mass conversion or permission to rewrite the HAD8000kg/m³/9.81m/s² reference. Complete installed mass, frame centroid, actual reactions and foundation admission remain unknown.
+
+
+## Dedicated lowest-point draining and actual cold cargo —26 November2026
+
+The [factory-drain development](store-drain-development.md) now owns the concrete cold pre-removal method. Keep the SE380mm cold port and520mm separating face intact while a separately capped, closed factory bottom drain receives its supported temporary continuation. Its declared full residual includes the vessel bottom, the entire factory passage and retained boss, with a2kg cargo design ceiling. This is not an actual measured empty vessel or a charged unattended failure bound.
+
+The same optional saved choice derives a250kg complete dry payload plus2kg residual and applies1.5×the entire mass to one wheel:3708.18N. The older3442.929N W9/fixture/cart case remains a labelled coarse control, not cylinder evidence. The current owning Plant choice is now31mm bridge/138mm clear channels; earlier29/140 results above are reference history. Actual pan/outfall geometry, all11piece masses and removal checks, threshold resistance and the saved ground profile regenerate through the same compiler. Higher payload inputs must invalidate the previous bridge result. No complete installed arrangement or physical/owner acceptance follows.

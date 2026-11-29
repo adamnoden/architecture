@@ -5,23 +5,31 @@ import { layoutRevision } from '../georgian/layout-revision.js'
 import { readBoundOccupiedServices } from './occupied-services.js'
 import type { CurrentDesignResolution } from './resolve.js'
 import { admitSteelPrecastSettings, calculateSteelPrecast, type BeamModel, type SteelPrecastGeometry } from './steel-precast-kernel.js'
+import { runSteelGroundCut, steelGroundCutPaths } from './structural-steel-ground-cut.js'
 import { drawSteelPrecastComparison } from './steel-precast-view.js'
 
 export const steelPrecastDefaultsPath = 'project/str/studies/steel-precast-inputs.json'
 const root = new URL('../../../', import.meta.url)
-const inputPaths = [steelPrecastDefaultsPath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
+const serviceBaselinePath = 'project/mat/studies/whole-house-service-baseline.json'
+const inputPaths = [...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
   'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',
-  'compiler/reference-house/current-design/steel-stability-kernel.ts', 'compiler/reference-house/current-design/stair-bearing-kernel.ts'] as const
+  'compiler/reference-house/current-design/steel-stability-kernel.ts', 'compiler/reference-house/current-design/stair-bearing-kernel.ts',
+  'compiler/reference-house/current-design/service-spine-kernel.ts',
+  'compiler/reference-house/current-design/beam-statics-kernel.ts',
+  'compiler/reference-house/current-design/upper-wall-floor-kernel.ts',
+  'compiler/reference-house/current-design/masonry-spine-kernel.ts',
+  'compiler/reference-house/current-design/transverse-cap-kernel.ts'] as const
 const read = (path: string) => readFileSync(new URL(path, root))
-type Wall = { id: string; a: [number, number]; b: [number, number]; structuralCore: [number, number]; holes: number[][] }
+type Wall = { id: string; a: [number, number]; b: [number, number]; structuralCore: [number, number]; holes: number[][]; faceFinish: [number, number] }
 type FloorSource = { floor_fields: Array<{ id: string; direction: string; rectangle: number[]; axis_span: number }>;
   actual_roof: { north_frames_x: number[]; seat_y: number[] };
   finite_floor_frame: { stair: { midlanding_slab: { NSsupport_axes: number[] }; midlanding_post_core: number[];
     midlanding_beam: { west_RC_sill_receiver: number[]; receiver_top: number; receiver_bottom: number } } } }
 type SurfaceSource = { inner_axis_rectangle_mm: number[]; gross_surface_m2: number; bridge_m2: number; residual_m2: number }
 interface ComparisonOccupiedModel {
+  servicesInterface: { plant: { riser: number[] } }
   upperWalls: Wall[]; groundWalls: Wall[]; stair: number[]; void: number[]; court: number[]; envelope: number; shell: number
   finishRewind: { dry: { total: number } }
   openings: { GROUND: { wall: string; centre: number; width: number }[] }
@@ -54,6 +62,14 @@ function bind(resolved: CurrentDesignResolution, reader = read) {
 
 /** Source geometry only. RC section resistances, forces and previous pass/fail flags are deliberately not inputs. */
 function geometryFrom(bound: ReturnType<typeof bind>): SteelPrecastGeometry {
+  const service = JSON.parse(bound.observed[serviceBaselinePath].bytes.toString()) as {
+    plant: { formedOpeningProposal: number[]; openingStatus: string };
+    interfaces: { familyBathDrop: { port: { centre: number[]; formedDiameter: number; scope: string } };
+      familyWetRoom: { port: number[]; status: string } }
+  }
+  const rectangular = (r: number[]) => [r[0], r[1], r[0] + r[2], r[1] + r[3]]
+  const round = (x: number, y: number, diameter: number) => [x - diameter / 2, y - diameter / 2, x + diameter / 2, y + diameter / 2]
+  const bathPort = service.interfaces.familyBathDrop.port, wetPort = service.interfaces.familyWetRoom.port
   const m = bound.occupied.house.model as unknown as ComparisonOccupiedModel
   if (!Array.isArray(m.upperWalls) || !Array.isArray(m.groundWalls) || !m.insulatedPortal || !m.sections.loggiaSoffit
     || !m.roofDevelopment || !m.roofSelectionComparison || !m.stairFinishRewind || !m.stairGuard || !m.lowCillWindowGuard
@@ -101,6 +117,13 @@ function geometryFrom(bound: ReturnType<typeof bind>): SteelPrecastGeometry {
   if (!stairUpperWindow) throw new Error('Expected actual west stair-header window in the source arch register')
   const openingRanges = (id: string) => m.openings.GROUND.filter(o => o.wall === id).map(o => [o.centre - o.width / 2, o.centre + o.width / 2])
   return { floorSupportWalls: m.groundWalls.map(w => ({ id: w.id, a: w.a, b: w.b, core: w.structuralCore, holes: w.holes ?? [] })),
+    upperWalls: m.upperWalls.map(w => ({ id: w.id, a: w.a, b: w.b, core: w.structuralCore, faceFinish: w.faceFinish })),
+    serviceRiserReservationXYWHMm: m.servicesInterface?.plant?.riser ?? null,
+    easternFloorPenetrationRequirements: [
+      { id: 'plant-riser-proposed-trimmed-aperture', rectXYXYMm: rectangular(service.plant.formedOpeningProposal), status: service.plant.openingStatus },
+      { id: 'family-bath-formed-port-requirement', rectXYXYMm: round(bathPort.centre[0], bathPort.centre[1], bathPort.formedDiameter), status: bathPort.scope },
+      { id: 'family-wet-room-port-trial', rectXYXYMm: round(wetPort[0], wetPort[1], wetPort[2]), status: service.interfaces.familyWetRoom.status },
+    ],
     floorLiningDepthMm: m.finishRewind.dry.total,
     floorOuterOpenings: { south: openingRanges('outer-south'), north: openingRanges('outer-north'), courtWest: openingRanges('court-west'), courtEast: openingRanges('court-east'), courtSouth: openingRanges('court-south') },
     referenceGroundFflMm: m.sections.groundFFL, referenceFirstFflMm: m.sections.firstFFL, referenceAtticDatumMm: m.sections.atticDatum,
@@ -160,7 +183,7 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
     throw new Error('Stale or unsupported steel/precast case binding')
   }
   const result = calculateSteelPrecast(geometryFrom(bound), trial.settings)
-  return { ...result, source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
+  return { ...result, groundCut: runSteelGroundCut(result), source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
     occupiedBindingDigest: bound.occupied.binding.digest, files: Object.fromEntries(inputPaths.map(p => [p, bound.observed[p].blob])) },
     drawings: drawSteelPrecastComparison(result) }
 }
