@@ -9,9 +9,9 @@
     "label": "had-plant-motion-worker"
   },
   "claimedAt": "2026-11-29T20:57:16.012Z",
-  "heartbeatAt": "2026-11-29T22:08:45.797Z",
-  "expiresAt": "2026-11-29T22:53:45.797Z",
-  "branch": "work/restored-floor-convergence-20261129",
+  "heartbeatAt": "2026-11-29T22:47:26.819Z",
+  "expiresAt": "2026-11-29T23:32:26.819Z",
+  "branch": "work/steel-whole-floor-boundary-20261129",
   "predecessor": {
     "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
     "generation": 70,
@@ -35,8 +35,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Frozen remote work/had-plant-motion-20261129 at17b1f9848409693e748db3c1b3fdcb59c5828434, exact treeb38b1f87469325c5e7dbd0f4cbe84157d617ebe0 read back by Git; motion and prospective finite carriers tested, no active adoption.",
-    "next": "Root joins frozen HAD source into work/restored-floor-convergence-20261129; rederive affected bindings/receipts and request this workers independent HAD preflight on the final exact validated head. No PR binding until a concrete PR exists.",
-    "blocker": "Joined source reconciliation and exact-head validation remain pending; actual anchors/collars/joints/ports/operating envelope/installed clearances remain explicitly unqualified."
+    "evidence": "Frozen HAD source remote17b1f984/treeb38b1f87 retained; clean joined8907dcd9 has global source audit0; read-only HAD verification in progress.",
+    "next": "Verify own producer/check/tests on work/steel-whole-floor-boundary-20261129; no PR until joined exact-head integration.",
+    "blocker": "Actual anchors joints apparatus supports and house adoption remain unqualified; no HAD source edits."
   }
 }
