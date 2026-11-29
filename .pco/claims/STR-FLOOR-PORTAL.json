@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 66,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "cc7e3feb-80f3-478e-9737-d2ff58b3f4d1",
   "holder": {
     "kind": "chatgpt",
     "label": "solo-convergence-20261129"
   },
   "claimedAt": "2026-11-29T00:07:59.602Z",
-  "heartbeatAt": "2026-11-29T02:14:06.721Z",
-  "expiresAt": "2026-11-29T02:59:06.721Z",
+  "heartbeatAt": "2026-11-29T02:24:13.518Z",
+  "expiresAt": "2026-11-29T02:24:13.518Z",
   "branch": "work/solo-portal-junction-20261129",
   "predecessor": {
     "leaseId": "6889902d-e235-4302-8030-e43a90c6dda4",
@@ -39,5 +39,7 @@
     "next": "Integrate PR #1634 only after exact-head green CI and fresh canonical preflight. Publish the frozen stability/stair checkpoint under its correctly associated lease. Continue solo in a dependent receiver-load worktree: complete the full service-cap selfweight, bath-beam transfer and wall-interface force/moment ledger.",
     "blocker": "No development blocker. Actual installed restraint, guard fixings, complete receiver resistance and occupied-house adoption remain open."
   },
-  "pr": 1634
+  "pr": 1634,
+  "releasedAt": "2026-11-29T02:24:13.518Z",
+  "releaseReason": "handoff"
 }
