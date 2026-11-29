@@ -9,8 +9,8 @@
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:07:27.026Z",
-  "heartbeatAt": "2026-11-29T19:01:25.000Z",
-  "expiresAt": "2026-11-29T19:46:25.000Z",
+  "heartbeatAt": "2026-11-29T19:26:56.000Z",
+  "expiresAt": "2026-11-29T20:11:56.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "27ffe3e5-e8d3-486f-9377-a93847cf904f",
@@ -36,8 +36,8 @@
   },
   "pr": 1639,
   "checkpoint": {
-    "evidence": "FrozenPR1639 f8a58079:finalpublication273-page review passed;14 affected tests/tsc/integrity pass;8 hosted workflows green,last2active. Sharedcurrent-root geometry studies rejected unsafe cap/room shortcuts; no newsourcecandidatepublished.",
-    "next": "Complete exact-f8 fullhealth and freshthree-leasepreflight; mergeverifiedhead. Develop ordinaryone-top-cope factoryT detail separately withactualbearing/notch/torsion/slip checks.",
-    "blocker": "MainCIandADEhealthpending. Additionaljoint is only exploratory; currenthouse/product/erection acceptance notclaimed."
+    "evidence": "PR1639 frozen f8a58079:8/10 CI green,2active;273-page review passed. Separate work/east-factory-t-joint-20261129 cd24c8b5 preserves tested/inspected fallback. Long-NS product challenge now preferred over more joint detail.",
+    "next": "Complete exact-f8 CI and fresh three-lease preflight, merge. Preserve long-NS actual load/hole requirements and reassess simpler factory-product route.",
+    "blocker": "Hosted full health/native joint proof pending. Factory openings and concentrated-wall product resistance remain unqualified."
   }
 }
