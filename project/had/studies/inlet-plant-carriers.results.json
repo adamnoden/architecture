@@ -1,0 +1,3193 @@
+{
+  "schema": "had-plant-carrier-result/1",
+  "source": {
+    "receiverGeometrySourceSha256": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+    "currentBranch": {
+      "branchBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+      "branchId": "HAD/plant-independent-east-entry-development",
+      "branchGeometryDigest": "f04758e74c216f9aea0a412a466df5b2b6584e022dc089e9aa1b91eacd4818ff",
+      "receiverWallDigest": "066fb1ecd622700401fd4622fc31f33d6ce49ddf6965d2beeee5f5f6ec76611d",
+      "choiceDigest": "1d88dd2e39eb04f8083d2d667d41d9330238355249d034d88b4e24ca7aa1302e",
+      "referenceVirtualStraightStockAndValveKg": 39.86540938199864,
+      "massScope": "Source per-path adverse straight-stock line densities integrated over actual formed chords; known valve mass at its reference axis. Formed total differs from virtual-corner stock. Fittings, actual centroid, terminal wrapper and supports are excluded.",
+      "mechanicsScope": "Nominal copper Euler-Bernoulli/chord law; fixed corners treated as rigid joints, real formed chords retained. Actual elbow/tee/valve compliance, ovality, stress intensification and pressure-hoop/Poisson coupling excluded.",
+      "receiverScope": "Candidate points on the actual solid pier/core axis. Bracket bodies, anchors, collar grip, sliding travel and receiver capacity remain unqualified.",
+      "mechanicsInputDigest": "b2bc305d2c5d6f1387f328616794b93ff144135b6e2a3e7be923dc3ff4ae1d3c"
+    },
+    "mechanicsInputDigest": "2094c0fa603bda6b6d76ff0851c13c31d1a9e96d5f5001bc0133e25ee1692a66",
+    "methodFingerprints": {
+      "project/had/studies/inlet-plant-carriers.ts": "4e87bf9ebedeee290c239993f3cdcde7333cbec550c833ac662e9d3564eb44b7",
+      "project/had/studies/plant_carrier_comparison.py": "8a9afbef7baa27bfc3a911632f5b9ebe4721ad07695beada65bea188e900efbb",
+      "project/had/studies/plant-carrier-geometry.ts": "7e8242bd87606bf13afc36095568defb50a522659d28d537d05196d484283f03",
+      "project/had/studies/inlet-plant-supports.ts": "fba25bae4e8983ef27541f04a70fe92fc97a7ebe77e377f4bde1d691e676583a",
+      "compiler/core/identity.ts": "369ad150f7403edbe5c81a204873ec16155ca55114a4cfd5166e77b5def1e6a8",
+      "project/had/studies/inlet-plant-support-input.ts": "8d8982113a4bb1a00b0ada4f5bd64b450259996410435b0ba76538e6d114db33",
+      "project/had/studies/inlet_plant_supports.py": "10f5804a62c19912c2d458c8ebe1a2d9bb6b3cbfc3b531fd820ec138c83c65ad",
+      "project/had/studies/tube_route_condensation.py": "00c96878a7a54635b80bf2270ffe623b6780593b9cce201e7691ef3e3485c372",
+      "project/had/studies/tube_route_motion.py": "8897b02d59040c0b4e4f60cf083d2a38456f31cd2b3fe6a73fc46fcd4be998f8",
+      "project/had/studies/service-interface-geometry.mjs": "dc287c2f14c329d8709b2090e67a74b4f589c2ae3083883e54df2593c7a9a210",
+      "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+      "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+      "compiler/reference-house/current-design/inlet-fixed-receiver.ts": "88fd473ccac1cfb0135b486f60c727d105ccb0843969112012f040f910b25a90"
+    },
+    "receiverReference": "Occupied RC floor top3370/soffit3170 reference, explicitly unadopted; no floor stiffness or rated anchor is supplied. Optional steel/precast remains a separate receiver case."
+  },
+  "choice": {
+    "schema": "had-plant-carrier-choice/1",
+    "sourceGuideXMm": 11510,
+    "upperStoreGuideXMm": 10450,
+    "lowerStoreGuideZMm": 700,
+    "treeTipOffsetMm": 200,
+    "lowerPostReleaseZMm": 2000,
+    "clearanceTargetMm": 5,
+    "sectionsMm": {
+      "post": [
+        40,
+        3
+      ],
+      "brace": [
+        20,
+        2
+      ]
+    },
+    "dimensionsMm": {
+      "collarAxialWidth": 40,
+      "collarLoadOffset": 50,
+      "wallPlate": 150,
+      "hangerPlate": 100,
+      "lowerHeadPlate": 140,
+      "plateThickness": 8,
+      "lowerJointPlate": 80,
+      "lowerPostOffsetX": 130,
+      "lowerPostOffsetY": 55,
+      "lowerBraceOffsetX": 100,
+      "lowerBraceOffsetY": 200,
+      "hangerHalfSpread": 100,
+      "hangerKneeRise": 100,
+      "railKneeOffset": 85,
+      "railBraceRise": 150,
+      "backingToolSize": 200,
+      "backingToolStandOff": 15,
+      "lowerReleaseToolSize": 120
+    },
+    "hangerLaw": "braced-rhs"
+  },
+  "scope": "Prospective finite-carrier comparison only. RC200 reference/core face rigid attachment laws unqualified; no actual anchor/joint/port/hanger/installed or deformed-clearance acceptance. Authored RHS sections use sharp-corner I/thin-wall J. Known stock only; collars, bolts, welds, actual shop cuts and thermal interfaces unresolved. Steel temperature0; pipe source uniform temperature excursion.",
+  "steelLaw": {
+    "elasticModulusMpa": 200000,
+    "poissonRatio": 0.3,
+    "shearAreaFactor": 0.5,
+    "densityKgM3": 8000,
+    "scope": "Existing bare-stainless receiver E/density reference; authored nu.3 from the shared service-frame law. Sharp-corner authored RHS sections; half-area/two-wall shear reference; actual stock, joints and certificates unqualified."
+  },
+  "carrierLaw": {
+    "elasticModulusMPa": 200000,
+    "poissonRatio": 0.3,
+    "flexuralFactor": 1,
+    "torsionFactor": 1,
+    "shearAreaFactor": 0.5
+  },
+  "knownRhsAndPlateMassKg": 38.3738692883606,
+  "guideDOFs": [
+    [
+      "F",
+      0
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "F",
+      2
+    ],
+    [
+      "G",
+      0
+    ],
+    [
+      "G",
+      1
+    ],
+    [
+      "I",
+      1
+    ],
+    [
+      "I",
+      2
+    ],
+    [
+      "H",
+      1
+    ],
+    [
+      "H",
+      2
+    ],
+    [
+      "S",
+      1
+    ],
+    [
+      "S",
+      2
+    ],
+    [
+      "C",
+      0
+    ],
+    [
+      "C",
+      2
+    ],
+    [
+      "T",
+      1
+    ],
+    [
+      "T",
+      2
+    ],
+    [
+      "L",
+      0
+    ],
+    [
+      "L",
+      1
+    ]
+  ],
+  "supports": [
+    {
+      "id": "F",
+      "pointMm": [
+        11360,
+        3975,
+        1750
+      ],
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "receiverPointMm": [
+        11360,
+        3700,
+        1750
+      ]
+    },
+    {
+      "id": "G",
+      "pointMm": [
+        11360,
+        3975,
+        2000
+      ],
+      "axes": [
+        0,
+        1
+      ],
+      "receiverPointMm": [
+        11360,
+        3700,
+        2000
+      ]
+    },
+    {
+      "id": "H",
+      "pointMm": [
+        11100,
+        3975,
+        2260
+      ],
+      "axes": [
+        1,
+        2
+      ],
+      "receiverPointMm": [
+        11100,
+        3700,
+        2260
+      ]
+    },
+    {
+      "id": "I",
+      "pointMm": [
+        11510,
+        3975,
+        1000
+      ],
+      "axes": [
+        1,
+        2
+      ],
+      "receiverPointMm": [
+        11360,
+        3700,
+        1750
+      ]
+    },
+    {
+      "id": "S",
+      "pointMm": [
+        10450,
+        3975,
+        2260
+      ],
+      "axes": [
+        1,
+        2
+      ],
+      "receiverPointMm": [
+        10450,
+        3975,
+        3170
+      ]
+    },
+    {
+      "id": "L",
+      "pointMm": [
+        10210,
+        3950,
+        700
+      ],
+      "axes": [
+        0,
+        1
+      ],
+      "receiverPointMm": [
+        10080,
+        3895,
+        3170
+      ]
+    },
+    {
+      "id": "C",
+      "pointMm": [
+        11360,
+        4860,
+        2945
+      ],
+      "axes": [
+        0,
+        2
+      ],
+      "receiverPointMm": [
+        11360,
+        4860,
+        3170
+      ]
+    },
+    {
+      "id": "T",
+      "pointMm": [
+        10550,
+        5000,
+        2945
+      ],
+      "axes": [
+        1,
+        2
+      ],
+      "receiverPointMm": [
+        10550,
+        5000,
+        3170
+      ]
+    }
+  ],
+  "supportReceiverPointIsWrenchReferenceOnly": true,
+  "anchorMovementLaw": "Rigid reference plates; actual RC and masonry movement/resistance unqualified",
+  "geometry": [
+    {
+      "id": "high-wall-rail",
+      "contacts": [
+        [
+          "F",
+          0
+        ],
+        [
+          "F",
+          1
+        ],
+        [
+          "F",
+          2
+        ],
+        [
+          "G",
+          0
+        ],
+        [
+          "G",
+          1
+        ],
+        [
+          "I",
+          1
+        ],
+        [
+          "I",
+          2
+        ]
+      ],
+      "anchors": [
+        {
+          "id": "wallF",
+          "pointMm": [
+            11360,
+            3770,
+            1750
+          ]
+        },
+        {
+          "id": "wallG",
+          "pointMm": [
+            11360,
+            3770,
+            2000
+          ]
+        }
+      ],
+      "knownRhsAndPlateMassKg": 11.414374889387105,
+      "members": [
+        {
+          "id": "post/1000.0",
+          "a": "post1000.0",
+          "b": "post1750",
+          "pa": [
+            11360,
+            3844,
+            1000
+          ],
+          "pb": [
+            11360,
+            3844,
+            1750
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 2.6639999999999997
+        },
+        {
+          "id": "post/1750",
+          "a": "post1750",
+          "b": "post1900",
+          "pa": [
+            11360,
+            3844,
+            1750
+          ],
+          "pb": [
+            11360,
+            3844,
+            1900
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.5327999999999999
+        },
+        {
+          "id": "post/1900",
+          "a": "post1900",
+          "b": "post2000",
+          "pa": [
+            11360,
+            3844,
+            1900
+          ],
+          "pb": [
+            11360,
+            3844,
+            2000
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.35519999999999996
+        },
+        {
+          "id": "wallarmF",
+          "a": "wallF",
+          "b": "post1750",
+          "pa": [
+            11360,
+            3770,
+            1750
+          ],
+          "pb": [
+            11360,
+            3844,
+            1750
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.26284799999999997
+        },
+        {
+          "id": "clamp-armF",
+          "a": "post1750",
+          "b": "arm-kneeF",
+          "pa": [
+            11360,
+            3844,
+            1750
+          ],
+          "pb": [
+            11360,
+            3890,
+            1750
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.16339199999999998
+        },
+        {
+          "id": "clamp-toeF",
+          "a": "arm-kneeF",
+          "b": "F",
+          "pa": [
+            11360,
+            3890,
+            1750
+          ],
+          "pb": [
+            11360,
+            3925,
+            1750
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.12432
+        },
+        {
+          "id": "wallarmG",
+          "a": "wallG",
+          "b": "post2000",
+          "pa": [
+            11360,
+            3770,
+            2000
+          ],
+          "pb": [
+            11360,
+            3844,
+            2000
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.26284799999999997
+        },
+        {
+          "id": "clamp-armG",
+          "a": "post2000",
+          "b": "arm-kneeG",
+          "pa": [
+            11360,
+            3844,
+            2000
+          ],
+          "pb": [
+            11360,
+            3890,
+            2000
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.16339199999999998
+        },
+        {
+          "id": "clamp-toeG",
+          "a": "arm-kneeG",
+          "b": "G",
+          "pa": [
+            11360,
+            3890,
+            2000
+          ],
+          "pb": [
+            11360,
+            3925,
+            2000
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.12432
+        },
+        {
+          "id": "low-cross",
+          "a": "post1000.0",
+          "b": "low-turn",
+          "pa": [
+            11360,
+            3844,
+            1000
+          ],
+          "pb": [
+            11510,
+            3844,
+            1000
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.5327999999999999
+        },
+        {
+          "id": "low-to-clamp",
+          "a": "low-turn",
+          "b": "I",
+          "pa": [
+            11510,
+            3844,
+            1000
+          ],
+          "pb": [
+            11510,
+            3925,
+            1000
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.28771199999999997
+        },
+        {
+          "id": "fixed-brace",
+          "a": "post1900",
+          "b": "arm-kneeF",
+          "pa": [
+            11360,
+            3844,
+            1900
+          ],
+          "pb": [
+            11360,
+            3890,
+            1750
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 0.18074288938710698
+        }
+      ],
+      "plates": [
+        {
+          "node": "wallF",
+          "pointMm": [
+            11360,
+            3774,
+            1750
+          ],
+          "boxMm": [
+            11285,
+            3770,
+            1675,
+            150,
+            8,
+            150
+          ],
+          "size": 150,
+          "kg": 1.44
+        },
+        {
+          "node": "wallF",
+          "pointMm": [
+            11360,
+            3626,
+            1750
+          ],
+          "boxMm": [
+            11285,
+            3622,
+            1675,
+            150,
+            8,
+            150
+          ],
+          "size": 150,
+          "kg": 1.44
+        },
+        {
+          "node": "wallG",
+          "pointMm": [
+            11360,
+            3774,
+            2000
+          ],
+          "boxMm": [
+            11285,
+            3770,
+            1925,
+            150,
+            8,
+            150
+          ],
+          "size": 150,
+          "kg": 1.44
+        },
+        {
+          "node": "wallG",
+          "pointMm": [
+            11360,
+            3626,
+            2000
+          ],
+          "boxMm": [
+            11285,
+            3622,
+            1925,
+            150,
+            8,
+            150
+          ],
+          "size": 150,
+          "kg": 1.44
+        }
+      ]
+    },
+    {
+      "id": "H-wall-cantilever",
+      "contacts": [
+        [
+          "H",
+          1
+        ],
+        [
+          "H",
+          2
+        ]
+      ],
+      "anchors": [
+        {
+          "id": "wallH",
+          "pointMm": [
+            11100,
+            3770,
+            2260
+          ]
+        }
+      ],
+      "knownRhsAndPlateMassKg": 3.43056,
+      "members": [
+        {
+          "id": "H-arm",
+          "a": "wallH",
+          "b": "H",
+          "pa": [
+            11100,
+            3770,
+            2260
+          ],
+          "pb": [
+            11100,
+            3925,
+            2260
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.5505599999999999
+        }
+      ],
+      "plates": [
+        {
+          "node": "wallH",
+          "pointMm": [
+            11100,
+            3774,
+            2260
+          ],
+          "boxMm": [
+            11025,
+            3770,
+            2185,
+            150,
+            8,
+            150
+          ],
+          "size": 150,
+          "kg": 1.44
+        },
+        {
+          "node": "wallH",
+          "pointMm": [
+            11100,
+            3626,
+            2260
+          ],
+          "boxMm": [
+            11025,
+            3622,
+            2185,
+            150,
+            8,
+            150
+          ],
+          "size": 150,
+          "kg": 1.44
+        }
+      ]
+    },
+    {
+      "id": "S-braced-hanger",
+      "contacts": [
+        [
+          "S",
+          1
+        ],
+        [
+          "S",
+          2
+        ]
+      ],
+      "anchors": [
+        {
+          "id": "head-1",
+          "pointMm": [
+            10450,
+            3875,
+            3170
+          ]
+        },
+        {
+          "id": "head1",
+          "pointMm": [
+            10450,
+            4075,
+            3170
+          ]
+        }
+      ],
+      "knownRhsAndPlateMassKg": 3.3380084390365834,
+      "members": [
+        {
+          "id": "brace-1",
+          "a": "head-1",
+          "b": "knee",
+          "pa": [
+            10450,
+            3875,
+            3170
+          ],
+          "pb": [
+            10450,
+            3975,
+            2360
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 0.9402042195182917
+        },
+        {
+          "id": "brace1",
+          "a": "head1",
+          "b": "knee",
+          "pa": [
+            10450,
+            4075,
+            3170
+          ],
+          "pb": [
+            10450,
+            3975,
+            2360
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 0.9402042195182917
+        },
+        {
+          "id": "neck",
+          "a": "knee",
+          "b": "S",
+          "pa": [
+            10450,
+            3975,
+            2360
+          ],
+          "pb": [
+            10450,
+            3975,
+            2310
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.17759999999999998
+        }
+      ],
+      "plates": [
+        {
+          "node": "head-1",
+          "pointMm": [
+            10450,
+            3875,
+            3166
+          ],
+          "boxMm": [
+            10400,
+            3825,
+            3162,
+            100,
+            100,
+            8
+          ],
+          "size": 100,
+          "kg": 0.64
+        },
+        {
+          "node": "head1",
+          "pointMm": [
+            10450,
+            4075,
+            3166
+          ],
+          "boxMm": [
+            10400,
+            4025,
+            3162,
+            100,
+            100,
+            8
+          ],
+          "size": 100,
+          "kg": 0.64
+        }
+      ]
+    },
+    {
+      "id": "C-braced-hanger",
+      "contacts": [
+        [
+          "C",
+          0
+        ],
+        [
+          "C",
+          2
+        ]
+      ],
+      "anchors": [
+        {
+          "id": "head-1",
+          "pointMm": [
+            11260,
+            4860,
+            3170
+          ]
+        },
+        {
+          "id": "head1",
+          "pointMm": [
+            11460,
+            4860,
+            3170
+          ]
+        }
+      ],
+      "knownRhsAndPlateMassKg": 1.826419956076132,
+      "members": [
+        {
+          "id": "brace-1",
+          "a": "head-1",
+          "b": "knee",
+          "pa": [
+            11260,
+            4860,
+            3170
+          ],
+          "pb": [
+            11360,
+            4860,
+            3045
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 0.18440997803806602
+        },
+        {
+          "id": "brace1",
+          "a": "head1",
+          "b": "knee",
+          "pa": [
+            11460,
+            4860,
+            3170
+          ],
+          "pb": [
+            11360,
+            4860,
+            3045
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 0.18440997803806602
+        },
+        {
+          "id": "neck",
+          "a": "knee",
+          "b": "C",
+          "pa": [
+            11360,
+            4860,
+            3045
+          ],
+          "pb": [
+            11360,
+            4860,
+            2995
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.17759999999999998
+        }
+      ],
+      "plates": [
+        {
+          "node": "head-1",
+          "pointMm": [
+            11260,
+            4860,
+            3166
+          ],
+          "boxMm": [
+            11210,
+            4810,
+            3162,
+            100,
+            100,
+            8
+          ],
+          "size": 100,
+          "kg": 0.64
+        },
+        {
+          "node": "head1",
+          "pointMm": [
+            11460,
+            4860,
+            3166
+          ],
+          "boxMm": [
+            11410,
+            4810,
+            3162,
+            100,
+            100,
+            8
+          ],
+          "size": 100,
+          "kg": 0.64
+        }
+      ]
+    },
+    {
+      "id": "T-braced-hanger",
+      "contacts": [
+        [
+          "T",
+          1
+        ],
+        [
+          "T",
+          2
+        ]
+      ],
+      "anchors": [
+        {
+          "id": "head-1",
+          "pointMm": [
+            10550,
+            4900,
+            3170
+          ]
+        },
+        {
+          "id": "head1",
+          "pointMm": [
+            10550,
+            5100,
+            3170
+          ]
+        }
+      ],
+      "knownRhsAndPlateMassKg": 1.826419956076132,
+      "members": [
+        {
+          "id": "brace-1",
+          "a": "head-1",
+          "b": "knee",
+          "pa": [
+            10550,
+            4900,
+            3170
+          ],
+          "pb": [
+            10550,
+            5000,
+            3045
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 0.18440997803806602
+        },
+        {
+          "id": "brace1",
+          "a": "head1",
+          "b": "knee",
+          "pa": [
+            10550,
+            5100,
+            3170
+          ],
+          "pb": [
+            10550,
+            5000,
+            3045
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 0.18440997803806602
+        },
+        {
+          "id": "neck",
+          "a": "knee",
+          "b": "T",
+          "pa": [
+            10550,
+            5000,
+            3045
+          ],
+          "pb": [
+            10550,
+            5000,
+            2995
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.17759999999999998
+        }
+      ],
+      "plates": [
+        {
+          "node": "head-1",
+          "pointMm": [
+            10550,
+            4900,
+            3166
+          ],
+          "boxMm": [
+            10500,
+            4850,
+            3162,
+            100,
+            100,
+            8
+          ],
+          "size": 100,
+          "kg": 0.64
+        },
+        {
+          "node": "head1",
+          "pointMm": [
+            10550,
+            5100,
+            3166
+          ],
+          "boxMm": [
+            10500,
+            5050,
+            3162,
+            100,
+            100,
+            8
+          ],
+          "size": 100,
+          "kg": 0.64
+        }
+      ]
+    },
+    {
+      "id": "L-offset-removable",
+      "contacts": [
+        [
+          "L",
+          0
+        ],
+        [
+          "L",
+          1
+        ]
+      ],
+      "anchors": [
+        {
+          "id": "head",
+          "pointMm": [
+            10080,
+            3895,
+            3170
+          ]
+        },
+        {
+          "id": "head0",
+          "pointMm": [
+            10180,
+            3895,
+            3170
+          ]
+        },
+        {
+          "id": "head1",
+          "pointMm": [
+            10080,
+            4095,
+            3170
+          ]
+        }
+      ],
+      "knownRhsAndPlateMassKg": 16.538086047784653,
+      "members": [
+        {
+          "id": "upper-post",
+          "a": "split",
+          "b": "head",
+          "pa": [
+            10080,
+            3895,
+            2000
+          ],
+          "pb": [
+            10080,
+            3895,
+            3170
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 4.1558399999999995
+        },
+        {
+          "id": "removable-lower",
+          "a": "low",
+          "b": "split",
+          "pa": [
+            10080,
+            3895,
+            700
+          ],
+          "pb": [
+            10080,
+            3895,
+            2000
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 4.6175999999999995
+        },
+        {
+          "id": "upper-brace0",
+          "a": "head0",
+          "b": "split",
+          "pa": [
+            10180,
+            3895,
+            3170
+          ],
+          "pb": [
+            10080,
+            3895,
+            2000
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 1.3527541186778917
+        },
+        {
+          "id": "upper-brace1",
+          "a": "head1",
+          "b": "split",
+          "pa": [
+            10080,
+            4095,
+            3170
+          ],
+          "pb": [
+            10080,
+            3895,
+            2000
+          ],
+          "section": {
+            "A": 144,
+            "Iy": 7872,
+            "Iz": 7872,
+            "J": 11664
+          },
+          "size": 20,
+          "kg": 1.3673905168604907
+        },
+        {
+          "id": "lower-arm",
+          "a": "low",
+          "b": "L",
+          "pa": [
+            10080,
+            3895,
+            700
+          ],
+          "pb": [
+            10210,
+            3900,
+            700
+          ],
+          "section": {
+            "A": 444,
+            "Iy": 101972,
+            "Iz": 101972,
+            "J": 151959
+          },
+          "size": 40,
+          "kg": 0.462101412246273
+        }
+      ],
+      "plates": [
+        {
+          "node": "head",
+          "pointMm": [
+            10080,
+            3895,
+            3166
+          ],
+          "boxMm": [
+            10010,
+            3825,
+            3162,
+            140,
+            140,
+            8
+          ],
+          "size": 140,
+          "kg": 1.2544
+        },
+        {
+          "node": "head0",
+          "pointMm": [
+            10180,
+            3895,
+            3166
+          ],
+          "boxMm": [
+            10110,
+            3825,
+            3162,
+            140,
+            140,
+            8
+          ],
+          "size": 140,
+          "kg": 1.2544
+        },
+        {
+          "node": "head1",
+          "pointMm": [
+            10080,
+            4095,
+            3166
+          ],
+          "boxMm": [
+            10010,
+            4025,
+            3162,
+            140,
+            140,
+            8
+          ],
+          "size": 140,
+          "kg": 1.2544
+        },
+        {
+          "node": "split",
+          "pointMm": [
+            10080,
+            3895,
+            1996
+          ],
+          "boxMm": [
+            10040,
+            3855,
+            1992,
+            80,
+            80,
+            8
+          ],
+          "size": 80,
+          "kg": 0.40959999999999996
+        },
+        {
+          "node": "split",
+          "pointMm": [
+            10080,
+            3895,
+            2004
+          ],
+          "boxMm": [
+            10040,
+            3855,
+            2000,
+            80,
+            80,
+            8
+          ],
+          "size": 80,
+          "kg": 0.40959999999999996
+        }
+      ]
+    }
+  ],
+  "carrierNumericalVerification": {
+    "high-wall-rail": {
+      "maximumFreeResidualNOrNmm": 1.802618991575411e-8,
+      "maximumClosureNOrNm": 3.10592440655455e-10
+    },
+    "H-wall-cantilever": {
+      "maximumFreeResidualNOrNmm": 1.2101430968414206e-11,
+      "maximumClosureNOrNm": 1.1368683772161603e-12
+    },
+    "S-braced-hanger": {
+      "maximumFreeResidualNOrNmm": 8.881784197001252e-12,
+      "maximumClosureNOrNm": 1.3642420526593924e-12
+    },
+    "C-braced-hanger": {
+      "maximumFreeResidualNOrNmm": 3.481659405224491e-10,
+      "maximumClosureNOrNm": 4.547473508864641e-13
+    },
+    "T-braced-hanger": {
+      "maximumFreeResidualNOrNmm": 4.973799150320701e-11,
+      "maximumClosureNOrNm": 3.410605131648481e-13
+    },
+    "L-offset-removable": {
+      "maximumFreeResidualNOrNmm": 2.6076918402395677e-9,
+      "maximumClosureNOrNm": 3.036859652638668e-10
+    }
+  },
+  "cases": {
+    "free": {
+      "continuousTranslationUpperBoundMm": 2.157699660269796,
+      "observedVertexMaximumMm": 2.157699660269796,
+      "retainedMotionsMmRad": {
+        "F": [
+          0.00202293536579116,
+          -0.00014862400307389583,
+          -0.011009149230415747,
+          -0.00009313874510662285,
+          -0.00007963615777822353,
+          -0.0003919182578567518
+        ],
+        "G": [
+          -0.001984842918754411,
+          0.00009507031924746695,
+          0.166535838763676,
+          0.00011893592226575636,
+          -0.00021193669653433837,
+          -0.00035739061931792677
+        ],
+        "H": [
+          -0.3702183000138913,
+          -4.26448207556122e-7,
+          0.011998399615179633,
+          0.0006215123443024565,
+          -0.0007665227979297424,
+          -0.00014614265789072626
+        ],
+        "I": [
+          0.710861879555021,
+          -0.21591493371849368,
+          -0.20309134780184593,
+          -0.00023691801603640584,
+          -0.0012267564901949815,
+          -0.0004811335531379768
+        ],
+        "S": [
+          -0.8393189746362649,
+          -0.0002517335013329749,
+          -0.00236494569808852,
+          0.0014187208457050447,
+          -0.0019149999138259558,
+          0.00009545659443807608
+        ],
+        "L": [
+          0.2943381867773928,
+          0.08454231531275565,
+          -1.9146896115665255,
+          -0.00031664781824521353,
+          0.0002477997817238351,
+          0.00007926256031815728
+        ],
+        "C": [
+          -0.0006799776544556311,
+          0.6999985809820182,
+          -0.00022533494643167752,
+          -0.0009622479005795798,
+          -0.0005493871306078949,
+          -0.000058166932733896445
+        ],
+        "T": [
+          -0.6019125126879542,
+          0.0005946251440695991,
+          -0.00015291865799498897,
+          -0.0011328955157339903,
+          0.0008487395606261118,
+          0.001332610821630291
+        ],
+        "source": [
+          1.1581554640429907,
+          -0.5142177366640537,
+          -0.18982011872142676,
+          -0.00023691801603639896,
+          0.0003803785524726828,
+          -0.00048113355313801273
+        ],
+        "store": [
+          0.1563936215362508,
+          0.023244327194612068,
+          -2.150765612330976,
+          -0.0003358351401602128,
+          0.00022756518766960034,
+          0.00007932415269905804
+        ],
+        "tree": [
+          -0.7462007657485895,
+          -0.26592753918198864,
+          0.16150294364009415,
+          -0.0011328955157339903,
+          0.0007947925617785576,
+          0.0013326108216302917
+        ],
+        "valve": [
+          0.13396366364219572,
+          -0.04708170844617558,
+          -0.16989712979705396,
+          -0.00018988484473342183,
+          -0.0006483197416884275,
+          -0.00042230257977091796
+        ],
+        "path-node/13": [
+          -0.18257803016494184,
+          -0.060057187804926276,
+          0.3514239452835431,
+          0.0003026289437414211,
+          -0.0011862612921900147,
+          -0.00032148187523754876
+        ]
+      },
+      "entryCutMotion": {
+        "pointMm": [
+          11570.5,
+          3975,
+          1000
+        ],
+        "chordIndex": 0,
+        "fraction": 0.09758064516129032,
+        "motionMmRad": [
+          0.7545090761058632,
+          -0.24502351368334147,
+          -0.1422012215207863,
+          -0.00023691801603640517,
+          -0.0008006967140712375,
+          -0.0004811335531379831
+        ]
+      },
+      "fixedBoreMarginMm": 2.1667020832061543,
+      "pipeClosureN_Nm": [
+        -7.150724457005708e-12,
+        -6.6846528312680675e-12,
+        2.1600499167107046e-12,
+        2.3646862246096134e-11,
+        -1.6370904631912708e-11,
+        -4.1798564609507594e-11
+      ],
+      "fullPipeCarrierClosureN_Nm": [
+        -4.143441145743054e-11,
+        2.0196067040956223e-11,
+        7.389644451905042e-13,
+        -8.86757334228605e-12,
+        -2.546585164964199e-11,
+        4.0529180012072175e-10
+      ],
+      "maximumFreeResidualNOrNmm": 2.213340621892712e-9,
+      "carrierCompatibilityMm": 7.316369732279782e-14,
+      "pipeOnCarrierSelectedForcesN": [
+        26.538071079264476,
+        2.1054986366945356,
+        -152.6736877375311,
+        -25.685293013426225,
+        -6.727552261956557,
+        0.7319371347982941,
+        -103.53575572919439,
+        -0.2443135537482815,
+        82.51503513500136,
+        -0.1280586764000758,
+        -147.62532920543873,
+        -3.837695889506351,
+        -41.3160571220198,
+        3.355978621120885,
+        -26.992875214131995,
+        2.9849178236757337,
+        0.9065100994979097
+      ],
+      "anchorWrenchesKN_KNmm": {
+        "high-wall-rail": {
+          "wallF": [
+            0.021979144867705355,
+            0.12533844192830365,
+            0.08199944841325331,
+            11.872403744853873,
+            -6.0096159598720735,
+            1.0386506892829057
+          ],
+          "wallG": [
+            -0.022831922933543285,
+            -0.12144832543781302,
+            0.2861850127183582,
+            8.399852186497881,
+            1.793180779233179,
+            -0.9736217559993573
+          ]
+        },
+        "H-wall-cantilever": {
+          "wallH": [
+            0,
+            0.0002443135537482815,
+            -0.04886124153500146,
+            -18.474701198675294,
+            0,
+            0
+          ]
+        },
+        "S-braced-hanger": {
+          "head-1": [
+            0,
+            -0.009715799800412874,
+            0.08958092000615882,
+            0.0786047075387532,
+            0,
+            0
+          ],
+          "head1": [
+            0,
+            0.009843858476812945,
+            0.0907902719862289,
+            -0.08300651002169449,
+            0,
+            0
+          ]
+        },
+        "C-braced-hanger": {
+          "head-1": [
+            -0.015372615214063136,
+            0,
+            0.024496894939874617,
+            0,
+            0.024188119556485126,
+            0
+          ],
+          "head1": [
+            0.019210311103569484,
+            0,
+            0.03473634195125202,
+            0,
+            0.1362750064423306,
+            0
+          ]
+        },
+        "T-braced-hanger": {
+          "head-1": [
+            0,
+            -0.013449433251827654,
+            0.02693211038870939,
+            0.1131257916754454,
+            0,
+            0
+          ],
+          "head1": [
+            0,
+            0.010093454630706771,
+            0.01797794459452945,
+            0.027195597990352687,
+            0,
+            0
+          ]
+        },
+        "L-offset-removable": {
+          "head": [
+            0.001831439371804305,
+            0.0004923716124643146,
+            0.19249703236138105,
+            -0.23991336104772554,
+            0.876175692846084,
+            0.05750155210297762
+          ],
+          "head0": [
+            -0.004946362617919296,
+            0.000041246538177348854,
+            -0.04062130177160853,
+            -0.016634237629888755,
+            0.17590005515254076,
+            0.0038414017770873627
+          ],
+          "head1": [
+            0.00013000542240465706,
+            -0.0014401282501396038,
+            0.010362893538995001,
+            -0.24123512070581926,
+            0.06978983867466042,
+            0.0068576441526211444
+          ]
+        }
+      },
+      "anchorCoreReferenceWrenchesN_Nm": {
+        "high-wall-rail": {
+          "wallF": {
+            "referencePointMm": [
+              11360,
+              3700,
+              1750
+            ],
+            "wrenchN_Nm": [
+              21.979144867705354,
+              125.33844192830365,
+              81.9994484132533,
+              17.612365133781605,
+              -6.0096159598720735,
+              -0.49988945145646935
+            ]
+          },
+          "wallG": {
+            "referencePointMm": [
+              11360,
+              3700,
+              2000
+            ],
+            "wrenchN_Nm": [
+              -22.831922933543286,
+              -121.44832543781301,
+              286.1850127183582,
+              28.43280307678296,
+              1.793180779233179,
+              0.6246128493486728
+            ]
+          }
+        },
+        "H-wall-cantilever": {
+          "wallH": {
+            "referencePointMm": [
+              11100,
+              3700,
+              2260
+            ],
+            "wrenchN_Nm": [
+              0,
+              0.2443135537482815,
+              -48.86124153500146,
+              -21.894988106125396,
+              0,
+              0
+            ]
+          }
+        },
+        "S-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              10450,
+              3875,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              -9.715799800412874,
+              89.58092000615882,
+              0.0786047075387532,
+              0,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10450,
+              4075,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              9.843858476812946,
+              90.7902719862289,
+              -0.08300651002169449,
+              0,
+              0
+            ]
+          }
+        },
+        "C-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              11260,
+              4860,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -15.372615214063137,
+              0,
+              24.49689493987462,
+              0,
+              0.024188119556485126,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              11460,
+              4860,
+              3170
+            ],
+            "wrenchN_Nm": [
+              19.210311103569484,
+              0,
+              34.736341951252015,
+              0,
+              0.1362750064423306,
+              0
+            ]
+          }
+        },
+        "T-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              10550,
+              4900,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              -13.449433251827655,
+              26.93211038870939,
+              0.1131257916754454,
+              0,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10550,
+              5100,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              10.093454630706772,
+              17.97794459452945,
+              0.027195597990352687,
+              0,
+              0
+            ]
+          }
+        },
+        "L-offset-removable": {
+          "head": {
+            "referencePointMm": [
+              10080,
+              3895,
+              3170
+            ],
+            "wrenchN_Nm": [
+              1.831439371804305,
+              0.49237161246431466,
+              192.49703236138106,
+              -0.23991336104772554,
+              0.876175692846084,
+              0.05750155210297762
+            ]
+          },
+          "head0": {
+            "referencePointMm": [
+              10180,
+              3895,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -4.946362617919296,
+              0.04124653817734886,
+              -40.621301771608536,
+              -0.016634237629888755,
+              0.17590005515254076,
+              0.0038414017770873627
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10080,
+              4095,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0.13000542240465707,
+              -1.4401282501396038,
+              10.362893538995001,
+              -0.24123512070581926,
+              0.06978983867466042,
+              0.0068576441526211444
+            ]
+          }
+        }
+      },
+      "terminalSupportWrenchesKN_KNmm": {}
+    },
+    "fixedXYZ": {
+      "continuousTranslationUpperBoundMm": 2.6230734720502484,
+      "observedVertexMaximumMm": 2.6230734720502484,
+      "retainedMotionsMmRad": {
+        "F": [
+          -0.004559166753271986,
+          -0.00007078856337568245,
+          -0.006613377521991288,
+          -0.00024772639839384757,
+          0.0005893245407858565,
+          -0.0005219136859158038
+        ],
+        "G": [
+          0.0015738574240845267,
+          0.00003161591818934587,
+          0.17224186329213173,
+          0.00042826861098239823,
+          -0.0004941821694610262,
+          -0.0007787212134587963
+        ],
+        "H": [
+          -0.4442718050739849,
+          -0.000030883929602265515,
+          -0.0068184450080698705,
+          0.0006058096201628952,
+          -0.0013868536871584575,
+          -0.0007756222277034917
+        ],
+        "I": [
+          -0.4462532880831994,
+          -0.240121609372008,
+          -0.24909006756733926,
+          -0.0003949386994770708,
+          -0.0011533104053562343,
+          0.00020705516409737538
+        ],
+        "S": [
+          -0.9125897043519454,
+          -0.0036468413756445958,
+          0.0010866080182324596,
+          -0.0015892674432213087,
+          0.0025752420891804297,
+          0.0006253027839614994
+        ],
+        "L": [
+          0.6628789505466348,
+          -1.0119619688441068,
+          -0.3352601724447851,
+          0.002163776151986465,
+          0.0001780243680714664,
+          0.001266207335770291
+        ],
+        "C": [
+          0.032454640850644735,
+          -0.883613657975881,
+          -0.0001525896464041198,
+          -0.0015263284397235082,
+          -0.0007942757334912966,
+          -0.00479260513804205
+        ],
+        "T": [
+          0.14137121384106247,
+          0.0063930776683973085,
+          -0.00027702278394010535,
+          -0.0016355494302469696,
+          0.0002655170120880747,
+          0.00020855026047470742
+        ],
+        "source": [
+          0,
+          0,
+          0,
+          -0.00039493869947691243,
+          -0.00022687393789891567,
+          0.00047741179546423296
+        ],
+        "store": [
+          0,
+          0,
+          0,
+          0.00484316203025919,
+          0.003467011691142714,
+          0.0013306011476504436
+        ],
+        "tree": [
+          0,
+          0,
+          0,
+          -0.0016355494302469696,
+          -0.00012393746030854192,
+          -0.00005632704772437387
+        ],
+        "valve": [
+          -0.3164218155731526,
+          -0.09383362975611267,
+          -0.16493123911968702,
+          -0.0003467825130534352,
+          0.001213088252387094,
+          -0.00029592306167797026
+        ],
+        "path-node/13": [
+          -0.25694464536280076,
+          -0.2577860248486519,
+          0.3584926327448314,
+          0.0014838404455165765,
+          -0.001502999930670155,
+          -0.0010458010421035087
+        ]
+      },
+      "entryCutMotion": {
+        "pointMm": [
+          11570.5,
+          3975,
+          1000
+        ],
+        "chordIndex": 0,
+        "fraction": 0.09758064516129032,
+        "motionMmRad": [
+          -0.40270760432669367,
+          -0.22605060236251862,
+          -0.18875554981066045,
+          -0.00039493869947705533,
+          -0.0008536150416996251,
+          0.0002572439820609065
+        ]
+      },
+      "fixedBoreMarginMm": 2.1555046139363463,
+      "pipeClosureN_Nm": [
+        -5.5422333389287814e-12,
+        1.3695711231775931e-12,
+        -6.252776074688882e-13,
+        -1.0459189070388675e-11,
+        2.3646862246096134e-11,
+        3.7402969610411674e-11
+      ],
+      "fullPipeCarrierClosureN_Nm": [
+        -8.108713700494263e-11,
+        -2.0248691612323455e-11,
+        2.6147972675971687e-12,
+        4.547473508864641e-11,
+        -7.09405867382884e-11,
+        9.674749890109524e-11
+      ],
+      "maximumFreeResidualNOrNmm": 1.0098276381764748e-9,
+      "carrierCompatibilityMm": 1.2867484855405564e-13,
+      "pipeOnCarrierSelectedForcesN": [
+        -24.580264514016363,
+        17.796967449027836,
+        -59.92841701801784,
+        5.5230915101003815,
+        -25.269006329023824,
+        2.2478096937914205,
+        -130.44884504342303,
+        -17.693502894717277,
+        -44.76150969851105,
+        -1.8551749255986067,
+        83.27760319141485,
+        183.1693158911757,
+        -26.927800174143684,
+        36.08160904779276,
+        -51.539368963054166,
+        7.215475305307817,
+        -14.29284569960002
+      ],
+      "anchorWrenchesKN_KNmm": {
+        "high-wall-rail": {
+          "wallF": [
+            0.07756887588992986,
+            0.07082264875194248,
+            0.07947752992640268,
+            8.938340659616415,
+            -8.42539250770937,
+            -8.058442537993862
+          ],
+          "wallG": [
+            -0.058511702886014275,
+            -0.0655984195657601,
+            0.22287474979992886,
+            6.028526615638662,
+            1.2898427871718148,
+            3.8145506181291813
+          ]
+        },
+        "H-wall-cantilever": {
+          "wallH": [
+            0,
+            0.017693502894717276,
+            0.07841530329851104,
+            7.616990492194767,
+            0,
+            0
+          ]
+        },
+        "S-braced-hanger": {
+          "head-1": [
+            0,
+            0.0053868474830100575,
+            -0.034025758765502956,
+            0.04317914300282228,
+            0,
+            0
+          ],
+          "head1": [
+            0,
+            -0.0035316725574114985,
+            -0.016505981638963066,
+            -0.10694767336212509,
+            0,
+            0
+          ]
+        },
+        "C-braced-hanger": {
+          "head-1": [
+            -0.10333102258020177,
+            0,
+            0.26678167816399645,
+            0,
+            -3.8722764589886087,
+            0
+          ],
+          "head1": [
+            -0.07983829331097386,
+            0,
+            -0.2219366982207459,
+            0,
+            -3.786465103971275,
+            0
+          ]
+        },
+        "T-braced-hanger": {
+          "head-1": [
+            0,
+            -0.03927223564461012,
+            0.08286337086243595,
+            0.819706873609068,
+            0,
+            0
+          ],
+          "head1": [
+            0,
+            0.0031906265968173735,
+            -0.013406822130274939,
+            0.6889503899086841,
+            0,
+            0
+          ]
+        },
+        "L-offset-removable": {
+          "head": [
+            0.006681604264776063,
+            -0.019088967307760808,
+            0.08428113546170138,
+            -5.959673864497958,
+            0.10456359820669281,
+            2.066648009475949
+          ],
+          "head0": [
+            -0.014161911869398835,
+            -0.0013488651426872963,
+            -0.15289651227873086,
+            -0.39992055450557296,
+            0.11212640313383265,
+            0.21174528877113422
+          ],
+          "head1": [
+            0.0002648322992397391,
+            0.034730678150048724,
+            0.2308540009457972,
+            -0.694000957966763,
+            0.12713151435203682,
+            0.1643807586141583
+          ]
+        }
+      },
+      "anchorCoreReferenceWrenchesN_Nm": {
+        "high-wall-rail": {
+          "wallF": {
+            "referencePointMm": [
+              11360,
+              3700,
+              1750
+            ],
+            "wrenchN_Nm": [
+              77.56887588992986,
+              70.82264875194248,
+              79.47752992640268,
+              14.501767754464602,
+              -8.42539250770937,
+              -13.488263850288952
+            ]
+          },
+          "wallG": {
+            "referencePointMm": [
+              11360,
+              3700,
+              2000
+            ],
+            "wrenchN_Nm": [
+              -58.51170288601428,
+              -65.5984195657601,
+              222.87474979992885,
+              21.629759101633685,
+              1.2898427871718148,
+              7.910369820150181
+            ]
+          }
+        },
+        "H-wall-cantilever": {
+          "wallH": {
+            "referencePointMm": [
+              11100,
+              3700,
+              2260
+            ],
+            "wrenchN_Nm": [
+              0,
+              17.693502894717277,
+              78.41530329851103,
+              13.10606172309054,
+              0,
+              0
+            ]
+          }
+        },
+        "S-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              10450,
+              3875,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              5.386847483010057,
+              -34.02575876550296,
+              0.04317914300282228,
+              0,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10450,
+              4075,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              -3.5316725574114987,
+              -16.505981638963068,
+              -0.10694767336212509,
+              0,
+              0
+            ]
+          }
+        },
+        "C-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              11260,
+              4860,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -103.33102258020178,
+              0,
+              266.78167816399645,
+              0,
+              -3.8722764589886087,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              11460,
+              4860,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -79.83829331097387,
+              0,
+              -221.9366982207459,
+              0,
+              -3.786465103971275,
+              0
+            ]
+          }
+        },
+        "T-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              10550,
+              4900,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              -39.27223564461012,
+              82.86337086243594,
+              0.819706873609068,
+              0,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10550,
+              5100,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              3.1906265968173737,
+              -13.40682213027494,
+              0.6889503899086841,
+              0,
+              0
+            ]
+          }
+        },
+        "L-offset-removable": {
+          "head": {
+            "referencePointMm": [
+              10080,
+              3895,
+              3170
+            ],
+            "wrenchN_Nm": [
+              6.6816042647760625,
+              -19.088967307760807,
+              84.28113546170138,
+              -5.959673864497958,
+              0.10456359820669281,
+              2.066648009475949
+            ]
+          },
+          "head0": {
+            "referencePointMm": [
+              10180,
+              3895,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -14.161911869398836,
+              -1.3488651426872964,
+              -152.89651227873085,
+              -0.39992055450557296,
+              0.11212640313383265,
+              0.21174528877113422
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10080,
+              4095,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0.2648322992397391,
+              34.730678150048725,
+              230.8540009457972,
+              -0.694000957966763,
+              0.12713151435203682,
+              0.1643807586141583
+            ]
+          }
+        }
+      },
+      "terminalSupportWrenchesKN_KNmm": {
+        "source": [
+          -0.01986821873105349,
+          0.001498396032383757,
+          0.0037726318721589894,
+          0,
+          0,
+          0
+        ],
+        "store": [
+          0.018490484596238282,
+          -0.018590288871722205,
+          0.17339731440984285,
+          0,
+          0,
+          0
+        ],
+        "tree": [
+          0.17270535232737672,
+          0.01410774918101208,
+          -0.0178696141144249,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "fixed6": {
+      "continuousTranslationUpperBoundMm": 2.787386151400757,
+      "observedVertexMaximumMm": 2.5966224769056256,
+      "retainedMotionsMmRad": {
+        "F": [
+          -0.005031811397028062,
+          -0.00005085228881975686,
+          -0.005426139629569431,
+          -0.0002416585364467361,
+          0.0005935650450872002,
+          -0.0004729388904162532
+        ],
+        "G": [
+          0.0014694974264203215,
+          0.00002230085800692786,
+          0.17368800120677208,
+          0.0004180428405662513,
+          -0.0004880015564637319,
+          -0.0007530386953864439
+        ],
+        "H": [
+          -0.43696527818773606,
+          -0.000039027330559025753,
+          -0.011521454603442477,
+          0.000709288499976973,
+          -0.0016414484271207823,
+          -0.0007389488320693744
+        ],
+        "I": [
+          -0.4462296063551111,
+          -0.19840538418904863,
+          -0.23872073746013933,
+          -0.0002384443573117287,
+          -0.0012253789445593472,
+          0.0003255471256749326
+        ],
+        "S": [
+          -0.9053250268385309,
+          0.009819147876232153,
+          0.0020259539184334786,
+          -0.0012511201968947918,
+          0.004046619276131856,
+          0.00036813076404204484
+        ],
+        "L": [
+          -0.12487340473646683,
+          -0.24539733458053498,
+          0.182449730305156,
+          0.0004625855571522625,
+          -0.0013639600073813872,
+          0.00009984035120384815
+        ],
+        "C": [
+          0.032768137229792244,
+          -0.8698130286192287,
+          -0.00014561659664563215,
+          -0.0012876938170311315,
+          -0.0008298588217463518,
+          -0.004787604145141133
+        ],
+        "T": [
+          0.1413439709042864,
+          0.007412819907200289,
+          -0.0003274274844805011,
+          -0.000250726180008442,
+          0.0002046328220785455,
+          0.00019614988407023903
+        ],
+        "source": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "store": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "tree": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "valve": [
+          -0.32001608413985966,
+          -0.09011375287290932,
+          -0.16372665545792967,
+          -0.00032911261679971764,
+          0.0012250799020051615,
+          -0.00022645106204248537
+        ],
+        "path-node/13": [
+          -0.2496213787274182,
+          -0.25552778541432025,
+          0.36020802668257895,
+          0.0014934519787256784,
+          -0.0014423273795618047,
+          -0.0010443424925554424
+        ]
+      },
+      "entryCutMotion": {
+        "pointMm": [
+          11570.5,
+          3975,
+          1000
+        ],
+        "chordIndex": 0,
+        "fraction": 0.09758064516129032,
+        "motionMmRad": [
+          -0.40268623347691074,
+          -0.17706712433060734,
+          -0.17390374581475046,
+          -0.00021517680309018097,
+          -0.0009285719083171362,
+          0.0003768555143510098
+        ]
+      },
+      "fixedBoreMarginMm": 2.201816037328939,
+      "pipeClosureN_Nm": [
+        -1.7621459846850485e-12,
+        2.2168933355715126e-12,
+        -2.9558577807620168e-12,
+        -1.9667822925839573e-11,
+        5.638867150992155e-11,
+        2.9672264645341784e-11
+      ],
+      "fullPipeCarrierClosureN_Nm": [
+        1.3528733688872308e-11,
+        5.098144129078719e-12,
+        1.2505552149377763e-12,
+        5.229594535194337e-12,
+        1.77351466845721e-11,
+        6.934897101018578e-12
+      ],
+      "maximumFreeResidualNOrNmm": 8.504759396732453e-10,
+      "carrierCompatibilityMm": 8.89843754237063e-14,
+      "pipeOnCarrierSelectedForcesN": [
+        -25.796944644688093,
+        16.95791867680181,
+        -46.73212347097053,
+        5.368716427774959,
+        -23.228797594024357,
+        6.367996032703461,
+        -129.36468157598267,
+        -22.35888357188056,
+        -76.5725185898897,
+        4.995072462539148,
+        146.118207950297,
+        184.9386442768161,
+        -25.548604107903827,
+        41.836887287550795,
+        -61.50888977719923,
+        -1.187860458726904,
+        -3.4520777878292606
+      ],
+      "anchorWrenchesKN_KNmm": {
+        "high-wall-rail": {
+          "wallF": [
+            0.0780473759552244,
+            0.05209002877822718,
+            0.08996670564889296,
+            7.651840561959378,
+            -8.397277180629885,
+            -8.77207061850088
+          ],
+          "wallG": [
+            -0.05761914773831117,
+            -0.05218714589370549,
+            0.19810511706295206,
+            5.160263872914329,
+            1.239806963863955,
+            3.6290844291337683
+          ]
+        },
+        "H-wall-cantilever": {
+          "wallH": [
+            0,
+            0.02235888357188056,
+            0.11022631218988974,
+            14.138247314927401,
+            0,
+            0
+          ]
+        },
+        "S-braced-hanger": {
+          "head-1": [
+            0,
+            0.005836914825572366,
+            -0.03310010663526071,
+            0.15934928323210312,
+            0,
+            0
+          ],
+          "head1": [
+            0,
+            -0.010831987288111387,
+            -0.08027223852808753,
+            0.012347965140077244,
+            0,
+            0
+          ]
+        },
+        "C-braced-hanger": {
+          "head-1": [
+            -0.10368415761704447,
+            0,
+            0.2684524735507967,
+            0,
+            -3.908007028188679,
+            0
+          ],
+          "head1": [
+            -0.08125448665977159,
+            0,
+            -0.22498668967378602,
+            0,
+            -3.8247143319861476,
+            0
+          ]
+        },
+        "T-braced-hanger": {
+          "head-1": [
+            0,
+            -0.04599203405826521,
+            0.09552602814675636,
+            0.9491308238537038,
+            0,
+            0
+          ],
+          "head1": [
+            0,
+            0.004155146770714439,
+            -0.016099958600450305,
+            0.8001682111680765,
+            0,
+            0
+          ]
+        },
+        "L-offset-removable": {
+          "head": [
+            -0.001522565416889898,
+            -0.004766743909085146,
+            0.03713054181685954,
+            -1.4734167882590108,
+            0.11184423215414374,
+            0.3337062706411771
+          ],
+          "head0": [
+            0.0028615420404334295,
+            -0.00034745031494885217,
+            0.053818765600961174,
+            -0.10405230640970832,
+            0.12057020222489616,
+            0.03934192603710872
+          ],
+          "head1": [
+            -0.00015111616480145026,
+            0.00856627201186339,
+            0.0712893167109467,
+            -0.3398861774065157,
+            0.0266955318938095,
+            0.01491138904326357
+          ]
+        }
+      },
+      "anchorCoreReferenceWrenchesN_Nm": {
+        "high-wall-rail": {
+          "wallF": {
+            "referencePointMm": [
+              11360,
+              3700,
+              1750
+            ],
+            "wrenchN_Nm": [
+              78.0473759552244,
+              52.09002877822718,
+              89.96670564889295,
+              13.949509957381885,
+              -8.397277180629885,
+              -14.235386935366588
+            ]
+          },
+          "wallG": {
+            "referencePointMm": [
+              11360,
+              3700,
+              2000
+            ],
+            "wrenchN_Nm": [
+              -57.61914773831117,
+              -52.18714589370549,
+              198.10511706295205,
+              19.027622067320973,
+              1.239806963863955,
+              7.662424770815551
+            ]
+          }
+        },
+        "H-wall-cantilever": {
+          "wallH": {
+            "referencePointMm": [
+              11100,
+              3700,
+              2260
+            ],
+            "wrenchN_Nm": [
+              0,
+              22.35888357188056,
+              110.22631218988974,
+              21.854089168219684,
+              0,
+              0
+            ]
+          }
+        },
+        "S-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              10450,
+              3875,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              5.836914825572366,
+              -33.10010663526071,
+              0.15934928323210312,
+              0,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10450,
+              4075,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              -10.831987288111387,
+              -80.27223852808753,
+              0.012347965140077244,
+              0,
+              0
+            ]
+          }
+        },
+        "C-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              11260,
+              4860,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -103.68415761704448,
+              0,
+              268.4524735507967,
+              0,
+              -3.908007028188679,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              11460,
+              4860,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -81.25448665977159,
+              0,
+              -224.986689673786,
+              0,
+              -3.8247143319861476,
+              0
+            ]
+          }
+        },
+        "T-braced-hanger": {
+          "head-1": {
+            "referencePointMm": [
+              10550,
+              4900,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              -45.99203405826521,
+              95.52602814675636,
+              0.9491308238537038,
+              0,
+              0
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10550,
+              5100,
+              3170
+            ],
+            "wrenchN_Nm": [
+              0,
+              4.155146770714438,
+              -16.099958600450304,
+              0.8001682111680765,
+              0,
+              0
+            ]
+          }
+        },
+        "L-offset-removable": {
+          "head": {
+            "referencePointMm": [
+              10080,
+              3895,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -1.522565416889898,
+              -4.766743909085146,
+              37.13054181685954,
+              -1.4734167882590108,
+              0.11184423215414374,
+              0.3337062706411771
+            ]
+          },
+          "head0": {
+            "referencePointMm": [
+              10180,
+              3895,
+              3170
+            ],
+            "wrenchN_Nm": [
+              2.8615420404334295,
+              -0.34745031494885215,
+              53.81876560096117,
+              -0.10405230640970832,
+              0.12057020222489616,
+              0.03934192603710872
+            ]
+          },
+          "head1": {
+            "referencePointMm": [
+              10080,
+              4095,
+              3170
+            ],
+            "wrenchN_Nm": [
+              -0.15111616480145026,
+              8.56627201186339,
+              71.2893167109467,
+              -0.3398861774065157,
+              0.0266955318938095,
+              0.01491138904326357
+            ]
+          }
+        }
+      },
+      "terminalSupportWrenchesKN_KNmm": {
+        "source": [
+          -0.020320506897608226,
+          0.0052286599542327354,
+          0.005790403008502434,
+          0.3057268156351059,
+          1.1391254854721675,
+          -2.1802107650506803
+        ],
+        "store": [
+          0.009324772997721165,
+          -0.0036076996215005375,
+          0.21809365816377269,
+          -12.922348705617011,
+          -9.632688045751713,
+          0.1976573386320093
+        ],
+        "tree": [
+          0.17431828950106087,
+          0.019497155173131026,
+          -0.02786400087061453,
+          0.9965701187945496,
+          1.9838255616214207,
+          0.904992817145944
+        ]
+      }
+    }
+  },
+  "actualAnchorsJointsAndGripQualified": false,
+  "installedClearanceAccepted": false,
+  "actualApparatusPortLawQualified": false,
+  "nativeHouseActionsAdopted": false,
+  "independentSegmentThermalEnvelopeComputed": false,
+  "loadFamily": "gravity-plus-uniform-source-pressure-plus-uniform-pipe-temperature; steel temperature0; reference attachment movements0",
+  "geometryCheck": {
+    "scope": "Necessary nominal envelopes only. Local core finish relief and collar assembly are explicit unresolved interfaces. Carrier/collar/tool dimensions are authored proposals; no installed clearance, grip, material or capacity acceptance.",
+    "targetMm": 5,
+    "independentPositionLossMm": 20,
+    "unexpected": [],
+    "intendedInterfaces": [
+      {
+        "body": "high-wall-rail/wallarmF",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/clamp-toeF",
+        "obstacle": "plant/outlet-stem/1",
+        "reserveMm": -10.05000000017214,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/wallarmG",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/clamp-toeG",
+        "obstacle": "plant/outlet-stem/1",
+        "reserveMm": -10.05000000017214,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/low-to-clamp",
+        "obstacle": "plant/upstream/1",
+        "reserveMm": -10.05000000018157,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/plate/0",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/plate/1",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/plate/2",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "high-wall-rail/plate/3",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "H-wall-cantilever/H-arm",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "H-wall-cantilever/H-arm",
+        "obstacle": "plant/store-fixed/1",
+        "reserveMm": -10.050000000258798,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      },
+      {
+        "body": "H-wall-cantilever/plate/0",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "H-wall-cantilever/plate/1",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -47,
+        "kind": "local-finish-relief-at-real-core-mount",
+        "targetMm": 5
+      },
+      {
+        "body": "S-braced-hanger/neck",
+        "obstacle": "plant/store-fixed/1",
+        "reserveMm": -10.050000000258798,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      },
+      {
+        "body": "C-braced-hanger/neck",
+        "obstacle": "plant/tree-fixed/2",
+        "reserveMm": -10.050000000241702,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      },
+      {
+        "body": "T-braced-hanger/neck",
+        "obstacle": "plant/tree-fixed/3",
+        "reserveMm": -10.050000000238164,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      },
+      {
+        "body": "L-offset-removable/lower-arm",
+        "obstacle": "plant/store-removable-drop/92",
+        "reserveMm": -38.3342712474619,
+        "kind": "intended-local-collar-assembly-unqualified",
+        "targetMm": 5
+      }
+    ],
+    "cargo": [
+      {
+        "body": "L-offset-removable/removable-lower",
+        "goods": "actual-cylinder-full-profile",
+        "reserveMm": -102.00000000015729,
+        "requiresPriorRelease": true,
+        "targetMm": 5
+      },
+      {
+        "body": "L-offset-removable/lower-arm",
+        "goods": "actual-cylinder-full-profile",
+        "reserveMm": -115.2842712474619,
+        "requiresPriorRelease": true,
+        "targetMm": 5
+      }
+    ],
+    "summary": {
+      "unexpectedConflicts": 0,
+      "unqualifiedInterfaces": 17,
+      "cargoConflicts": 2,
+      "unreleasedCargoConflicts": 0,
+      "unexpectedToolConflicts": 0,
+      "minimumNormalNonInterfaceReserveMm": 5.91038555982772
+    },
+    "actualInstalledClearanceAccepted": false,
+    "pipeAndFinishInterfacesQualified": false,
+    "closestNormalNonInterface": {
+      "reserveMm": 5.91038555982772,
+      "body": "L-offset-removable/lower-arm",
+      "obstacle": "actual-cylinder"
+    },
+    "tools": [
+      {
+        "id": "F-opposed-backing",
+        "box": [
+          11260,
+          3388,
+          1650,
+          200,
+          200,
+          200
+        ],
+        "wallMount": true
+      },
+      {
+        "id": "G-opposed-backing",
+        "box": [
+          11260,
+          3388,
+          1900,
+          200,
+          200,
+          200
+        ],
+        "wallMount": true
+      },
+      {
+        "id": "H-opposed-backing",
+        "box": [
+          11000,
+          3388,
+          2160,
+          200,
+          200,
+          200
+        ],
+        "wallMount": true
+      },
+      {
+        "id": "lower-L-captured-joint",
+        "box": [
+          10020,
+          3835,
+          1940,
+          120,
+          120,
+          120
+        ],
+        "wallMount": false
+      }
+    ],
+    "unexpectedToolConflicts": [],
+    "unqualifiedToolMountInterfaces": [
+      {
+        "tool": "F-opposed-backing",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -5
+      },
+      {
+        "tool": "G-opposed-backing",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -5
+      },
+      {
+        "tool": "H-opposed-backing",
+        "obstacle": "actual-plant-south-east-pier",
+        "reserveMm": -5
+      }
+    ]
+  },
+  "integration": {
+    "state": "prospective-local-carrier-comparison",
+    "savedHouseStage": false,
+    "publicCompilerCase": false,
+    "debt": "Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Before recurring house use, admit the authored case and full method/source closure through the shared saved model and public CLI. Independent chord-temperature, seizure and operating combinations for this finite carrier remain to be computed."
+  }
+}
