@@ -9,7 +9,7 @@ type H=ReturnType<typeof deriveLightingCornerDetail>['localHomeRunComparison']
 export interface StudyCircuitDesign{
  readonly installation:StudyCableInstallationDesign
  readonly schema:'ias-study-circuit-design/1';readonly nominalVoltageV:number;readonly cmin:number;readonly phase:'L3'
- readonly bendRadiusMm:number;readonly pitchMm:number;readonly localRiserPitchMm:number;readonly highLevelMm:number;readonly corridorYMm:number;readonly spineYMm:number;readonly wcXMm:number;readonly studyXMm:number;readonly riserXMm:number
+ readonly bendRadiusMm:number;readonly pitchMm:number;readonly localRiserPitchMm:number;readonly highLevelMm:number;readonly corridorYMm:number;readonly spineYMm:number;readonly spinePitchMm:number;readonly wcXMm:number;readonly studyXMm:number;readonly riserXMm:number
  readonly boxSizeMm:P;readonly boxRearMm:number;readonly boxBottomMm:number;readonly toolDiameterMm:number;readonly tailOrderAllowanceMm:number;readonly clearanceMm:number;readonly settingMm:number;readonly combinedRatingFactor:number;readonly maximumFillFraction:number
  readonly socket:{way:string;article:string;ratedA:number;cable:string;dropFraction:number};readonly lighting:{way:string;article:string;ratedA:number;cable:string;dropFraction:number}
  readonly cables:Readonly<Record<string,{diameterMm:number;areaMm2:number;exposedRatingA:number;mVPerAM:number;r1OhmKm:number;r2OhmKm:number;sheathMm2:number;kgKm:number}>>
@@ -129,8 +129,8 @@ function applianceFloorPreparation(b:LightingBasis,h:H,s:StudyCircuitDesign,fitt
 export function deriveStudyLightingCircuit(b:LightingBasis,h:H,s:StudyCircuitDesign,fitting:{manufacturer:string;reference:string;leadLengthMm:number;shadeWidthMm:number;shadeHeightMm:number;projectionMm:number;wallPlateDiameterMm:number;authoredDownwardEnvelopeZFromMountMm:readonly number[];plugSpaceWitnessMm:readonly number[]},retainedFixedSolids:readonly{id:string;box:readonly number[]}[]){
  if(!s||s.schema!=='ias-study-circuit-design/1'||s.phase!=='L3')throw TypeError('IAS_CIRCUIT_UNSUPPORTED_SPECIFICATION')
  const finite=(n:unknown)=>typeof n==='number'&&Number.isFinite(n)
- if(![s.nominalVoltageV,s.cmin,s.bendRadiusMm,s.pitchMm,s.localRiserPitchMm,s.highLevelMm,s.corridorYMm,s.spineYMm,s.wcXMm,s.studyXMm,s.riserXMm,s.boxRearMm,s.boxBottomMm,s.toolDiameterMm,s.tailOrderAllowanceMm,s.clearanceMm,s.settingMm,s.combinedRatingFactor,s.maximumFillFraction,...s.boxSizeMm,...Object.values(s.gland),s.terminal.maximumMm2,s.terminal.ratedA,s.terminal.ratedV,...s.terminal.reservationMm].every(finite)
-  ||s.boxSizeMm.length!==3||s.boxSizeMm.some(n=>n<=0)||s.bendRadiusMm<=0||s.pitchMm<=0||s.localRiserPitchMm<=0||s.boxRearMm<0||s.boxBottomMm<0||s.combinedRatingFactor<=0||s.combinedRatingFactor>1||s.maximumFillFraction<=0||s.maximumFillFraction>1||s.cmin<=0||s.cmin>1)throw TypeError('IAS_CIRCUIT_COMPONENT_DOMAIN_INVALID')
+ if(![s.nominalVoltageV,s.cmin,s.bendRadiusMm,s.pitchMm,s.localRiserPitchMm,s.highLevelMm,s.corridorYMm,s.spineYMm,s.spinePitchMm,s.wcXMm,s.studyXMm,s.riserXMm,s.boxRearMm,s.boxBottomMm,s.toolDiameterMm,s.tailOrderAllowanceMm,s.clearanceMm,s.settingMm,s.combinedRatingFactor,s.maximumFillFraction,...s.boxSizeMm,...Object.values(s.gland),s.terminal.maximumMm2,s.terminal.ratedA,s.terminal.ratedV,...s.terminal.reservationMm].every(finite)
+  ||s.boxSizeMm.length!==3||s.boxSizeMm.some(n=>n<=0)||s.bendRadiusMm<=0||s.pitchMm<=0||s.spinePitchMm<0||s.localRiserPitchMm<=0||s.boxRearMm<0||s.boxBottomMm<0||s.combinedRatingFactor<=0||s.combinedRatingFactor>1||s.maximumFillFraction<=0||s.maximumFillFraction>1||s.cmin<=0||s.cmin>1)throw TypeError('IAS_CIRCUIT_COMPONENT_DOMAIN_INVALID')
  if(!s.deviceTerminalLimitsMm2||['socket','switch','lamp'].some(id=>{const n=s.deviceTerminalLimitsMm2[id as keyof typeof s.deviceTerminalLimitsMm2];return n!==null&&(!finite(n)||n<=0)}))throw TypeError('IAS_CIRCUIT_DEVICE_TERMINAL_REFERENCE_INVALID')
  const e=b.electrical,cu=e?.consumerStationXYWHMm
  if(!cu||cu.length!==4||!cu.every(finite)||!e.incoming?.path.length||!e.dryDistribution?.path.length||!e.phaseLoadA||e.phaseLoadA.length!==3||!e.phaseLoadA.every(finite))throw Error('IAS_CIRCUIT_CURRENT_SOURCE_UNAVAILABLE')
@@ -140,7 +140,7 @@ export function deriveStudyLightingCircuit(b:LightingBasis,h:H,s:StudyCircuitDes
   const cable=s.cables[way.cable];if(!cable||!Object.values(cable).every(n=>finite(n)&&n>0))throw Error('IAS_CIRCUIT_CABLE_REFERENCE_MISSING')
   const offset=i*s.pitchMm,z=s.highLevelMm+(1-i)*s.pitchMm,y=coreY-59,x=s.riserXMm+(1-i)*s.localRiserPitchMm
   const origin=[cu[0]!+cu[2]!-offset,e.incoming!.path.at(-1)![1]!+offset,1500+offset],entry=[right,y,box[2]!+25+offset*1.25]
-  const route=round([origin,[origin[0]!,origin[1]!,z],[origin[0]!,s.spineYMm+offset,z],[s.wcXMm-offset,s.spineYMm+offset,z],[s.wcXMm-offset,s.corridorYMm+offset,z],[s.studyXMm-offset,s.corridorYMm+offset,z],[s.studyXMm-offset,y,z],[x,y,z],[x,y,entry[2]!],entry],s.bendRadiusMm)
+  const route=round([origin,[origin[0]!,origin[1]!,z],[origin[0]!,s.spineYMm+i*s.spinePitchMm,z],[s.wcXMm-offset,s.spineYMm+i*s.spinePitchMm,z],[s.wcXMm-offset,s.corridorYMm+offset,z],[s.studyXMm-offset,s.corridorYMm+offset,z],[s.studyXMm-offset,y,z],[x,y,z],[x,y,entry[2]!],entry],s.bendRadiusMm)
   issues.push(...route.issues.map(q=>way.way+':'+q))
   const insideRadiusMm=s.bendRadiusMm-cable.diameterMm/2,requiredInsideRadiusMm=6*cable.diameterMm,ceilingReserveMm=b.room.ceilingZMm-Math.max(...route.pathMm.map(p=>p[2]!))-cable.diameterMm/2-s.settingMm
   if(insideRadiusMm<requiredInsideRadiusMm)issues.push(way.way+':bend-rejected')

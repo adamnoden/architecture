@@ -41,6 +41,10 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  assert.deepEqual(ins.issues,[])
  assert.ok(ins.rawPoses.every(p=>!p.geometricFailure&&Math.abs(p.stockResidualMm)<.2))
  assert.ok(ins.rawPoses.every(p=>p.wallChecks.filter(w=>w.crossingObserved).length===3&&p.missingCrossings.length===0))
+ assert.ok(ins.rawPoses.every(p=>p.minimumFurniture&&p.minimumFurniture.reserveMm>=5&&p.freeCUEndWorkingReserveMm>=5))
+ assert.ok(ins.rawPoses.every(p=>p.furnitureChecks.some(v=>v.id==='service-emitter-guest-WC-E')&&p.furnitureChecks.some(v=>v.id==='service-utility-electricalStation'&&v.authority.includes('ceiling'))))
+ assert.ok(ins.rawPoses.every(p=>p.pathMm.length<500&&p.drawingPathToleranceMm===1))
+ assert.ok(ins.offsetFamily.every(r=>r.phases.every(p=>!('pathMm'in p))))
  assert.ok(ins.guides.every(g=>g.boreDiameterMm===20&&g.sleeveClearMm===16&&g.mouthClearMm===14&&g.capDiametralReserveMm===2&&!g.suppliedHardwareQualified))
  assert.ok(ins.handChecks.every(h=>h.reachMm<=600&&h.minimumFixed!.reserveMm>=5&&h.retainedLightingReserveMm>=5))
  const seat=ins.handChecks.find(h=>h.id==='east-seat-finger-sweep')!
@@ -50,7 +54,7 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  assert.equal(ins.qualifications.physicalAcceptance,false)
  assert.equal(a.circuit.consumedCableRenewal.newCoilFeedAndFormAccessQualified,false)
  const edit=(v:Partial<typeof c.circuitDesign.installation>)=>{const q=structuredClone(c);q.circuitDesign={...q.circuitDesign,installation:{...q.circuitDesign.installation,...v}};return run(q)}
- for(const v of [{roomwardMm:100},{carrierReleased:false},{releasedFrontIndices:[]},{capOuterMm:15},{glandBareClearRequirementMm:6},{rawCuEndLiftMm:0},{carrierParkXYXYMm:[1000,1500,1280,1760]},{rawPark:{...c.circuitDesign.installation.rawPark,laneScale:0}}]){
+ for(const v of [{roomwardMm:100},{carrierReleased:false},{releasedFrontIndices:[]},{capOuterMm:15},{glandBareClearRequirementMm:6},{rawCuEndLiftMm:0},{rawCuWorkOffsetXMm:0},{rawPark:{...c.circuitDesign.installation.rawPark,slackLoopRadiusMm:150}},{carrierParkXYXYMm:[1000,1500,1280,1760]},{rawPark:{...c.circuitDesign.installation.rawPark,laneScale:0}}]){
   const bad=edit(v)
   assert.ok(bad.circuit.installation.issues.length>0,JSON.stringify(v))
   assert.notEqual(bad.circuit.installation.designDigest,ins.designDigest)
@@ -66,6 +70,16 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  assert.notEqual(raised.circuit.installation.rawStock[0]!.initialCutLengthMm,ins.rawStock[0]!.initialCutLengthMm)
  assert.deepEqual(raised.circuit.homeRuns,a.circuit.homeRuns)
  assert.deepEqual(raised.commonRoom,a.commonRoom)
+ const tallerBasis=structuredClone(b);const radiator=tallerBasis.electrical.furnitureSolids.find(v=>v.id==='service-emitter-guest-WC-E')!;radiator.box[5]=3000
+ const blockedRadiator=deriveStudyLighting(input,tallerBasis,c).circuit.installation
+ assert.ok(blockedRadiator.sourceSupported&&blockedRadiator.rawPoses.some(p=>p.furnitureChecks.some(v=>v.id===radiator.id&&v.reserveMm<5)))
+ const former=structuredClone(c);former.circuitDesign={...former.circuitDesign,spineYMm:2350}
+ const formerBores=run(former).circuit.installation
+ assert.ok(formerBores.sourceSupported&&formerBores.rawPoses.some(p=>p.furnitureChecks.some(v=>v.id==='service-utility-electricalStation'&&v.reserveMm<5)))
+ assert.deepEqual(run(former).circuit.homeRuns,a.circuit.homeRuns)
+ const fourth=structuredClone(c);fourth.circuitDesign={...fourth.circuitDesign,spineYMm:2450,spinePitchMm:40}
+ const unsupported=run(fourth).circuit.installation
+ assert.equal(unsupported.sourceSupported,false,'The Utility north-wall fourth crossing must withhold this three-bore method')
  assert.deepEqual(JSON.parse(JSON.stringify(ins)),ins,'The computed contract must survive the actual CLI JSON boundary')
  const narrow=structuredClone(c);narrow.localHomeRunCandidate={...narrow.localHomeRunCandidate,bayWidthMm:310}
  const rejected=run(narrow)

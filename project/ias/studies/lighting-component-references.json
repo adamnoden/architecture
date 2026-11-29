@@ -247,7 +247,7 @@
     "localRiserPitchMm": 25,
     "highLevelMm": 2925,
     "corridorYMm": 3475,
-    "spineYMm": 2350,
+    "spineYMm": 2425,
     "wcXMm": 9100,
     "studyXMm": 1000,
     "riserXMm": 1205,
@@ -647,9 +647,11 @@
         "northTurnRadiusMm": 100,
         "returnFromPortXMm": 135,
         "returnYMm": 2980,
-        "slackLoopRadiusMm": 150,
+        "slackLoopRadiusMm": 100,
         "laneScale": 1
-      }
-    }
+      },
+      "rawCuWorkOffsetXMm": 75
+    },
+    "spinePitchMm": 0
   }
 }

@@ -755,3 +755,36 @@ Primary scope: [UK CDE0937, sections3/5/6/9](https://www.nvent.com/sites/default
 and [UK CDE0923, pp5/11](https://www.nvent.com/sites/default/files/acquiadam_assets/2021-01/PYROTENAX-IM-CDE0923-MiFireSurvivalCable-EN.pdf).
 No US-family gland-straight recommendation is imported as a UK requirement.
 Physical, electrical, material and owner acceptance remain separate and unearned.
+
+
+### Static receiving poses clear the actual CU territory
+
+The two planned service-spine bore axes shareY2425 with their existing40mm
+vertical separation; their horizontal local pitch becomes0, independently
+of the retained40mm CU/sourcebox/global offsets.
+Study and WC crossings, local station geometry and circuit duties remain.
+The raw Utility ends and first two bend vertices park75mm east into the
+existing electrical working field. The +100mm trial entered the Utility north wall and is rejected.
+The open slack loops useR100 rather than
+R150 so that the complete uncut stock still fits without borrowing cable from
+a completed CU riser. These are unconnected receiving ends, not invented
+consumer-unit ports or a cabinet-height exemption.
+
+Raw receiving checks use the current complete emitter plans and actual local
+z-ranges; every other actual ground-furniture footprint, including the CU
+station, is conservatively extended from floor to ceiling. Actual cabinet
+height is not inferred. The current guest-WC emitter occupiesZ100–700.
+The temporary CU tips must fit inside the actual1000mm-deep electrical
+working field after cap radius and independent settings. Adjacent doors are
+held closed; gross-wall checking retains their entire opening planes. Moving
+doors and actual projecting handles/closers are not silently qualified.
+The supported transfer between receiving and dressed poses and the first
+lighting hand/crew operation remain internally unqualified. Supplied fit,
+materials, physical operation and owner acceptance remain unearned.
+
+The evidence retains all phase summaries, governing clearances, full-cut
+length residuals and explicit route recipes. Output polylines are reduced
+only for drawing to1mm tolerance; the producer computes lengths and all
+clearance/pair/wall checks on the complete unreduced paths. Intermediate
+local-phase polylines are reproducible through the pure method rather than
+duplicated as hundreds of thousands of JSON lines.
