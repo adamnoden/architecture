@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 70,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:08:07.063Z",
-  "heartbeatAt": "2026-11-29T20:25:09.000Z",
-  "expiresAt": "2026-11-29T21:10:09.000Z",
+  "heartbeatAt": "2026-11-29T20:49:51.000Z",
+  "expiresAt": "2026-11-29T20:49:51.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "84b3be0d-b528-4611-83d1-b51fb83a0031",
@@ -39,5 +39,7 @@
     "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
     "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
     "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
-  }
+  },
+  "releasedAt": "2026-11-29T20:49:51.000Z",
+  "releaseReason": "handoff"
 }
