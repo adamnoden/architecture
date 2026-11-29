@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 71,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
   "holder": {
     "kind": "chatgpt",
     "label": "had-plant-motion-worker"
   },
   "claimedAt": "2026-11-29T20:57:16.012Z",
-  "heartbeatAt": "2026-11-29T22:47:26.819Z",
-  "expiresAt": "2026-11-29T23:32:26.819Z",
+  "heartbeatAt": "2026-11-29T23:03:27.229Z",
+  "expiresAt": "2026-11-29T23:03:27.229Z",
   "branch": "work/steel-whole-floor-boundary-20261129",
   "predecessor": {
     "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
@@ -38,5 +38,7 @@
     "evidence": "Frozen HAD source remote17b1f984/treeb38b1f87 retained; clean joined8907dcd9 has global source audit0; read-only HAD verification in progress.",
     "next": "Verify own producer/check/tests on work/steel-whole-floor-boundary-20261129; no PR until joined exact-head integration.",
     "blocker": "Actual anchors joints apparatus supports and house adoption remain unqualified; no HAD source edits."
-  }
+  },
+  "releasedAt": "2026-11-29T23:03:27.229Z",
+  "releaseReason": "handoff"
 }
