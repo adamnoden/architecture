@@ -4,6 +4,49 @@
 
 The earlier4000mm-axis station,100mm/110mm bores and150mm outfall results below are retained **reference/history**, not substitutes for the current saved case. The separate station/branch JSON files retain their authored reference geometry; one saved complete Plant room choice derives their current coordinated shift.
 
+## Keep the separate Plant branch inside the room —29 November2026
+
+Continue the conventional separate-Plant station instead of forcing both cuts
+back into the rejected Utility bank. Move its high store split25mm north and
+the removable insulated drop40mm east. The current high split is now
+[10262.5,3867.9,2260]mm, with the drop atX10210/Y3950. The existing source
+entry, valve, cold-tree interface, factory-port trial, actual cylinder, goods
+profiles and all setting/insulation requirements remain unchanged. The final
+formed terminal returns to the same port; it does not move the vessel.
+
+The earlier full-jacket drop had13.378506mm cylinder reserve against25mm and
+the high split breached the finished south-room boundary by4.152856mm. The
+revised source-derived comparison gives44.095882mm cylinder reserve and
+20.847144mm at the formerly failing room boundary, including the unchanged
+finite-bend chord allowance. All existing fixed-route, fitting, arm, goods,
+room and source-entry screens pass their necessary declared geometry checks.
+Installed removable tubes now also retain every actual non-vessel room object:
+their minimum after-setting reserve is247.768943mm. The exact cylinder/drop
+comparison replaces its conservative rectangular body box; the low terminal's
+explicit factory-port connection does not confer a general body exemption.
+
+The represented straight copper/water/jacket/insulation stock reduces from
+34.242581kg to33.865409kg, before unchanged nominal6kg valve and unknown
+fittings, tee, supports, complete terminal wrapper and capture equipment.
+The same full source-pressure nodal account closes all six force/moment
+components; no new action enters native STR. Old coordinates remain an adverse
+control, and a retained object inserted on the revised drop rejects the real
+joined geometry without changing its stock or pressure inputs.
+
+This earns a bounded route choice for further development, not a complete
+occupied inlet. Actual joints and factory-port admission, independent fixed and
+sliding receivers, pressure/thermal compatibility, loaded disconnection and
+renewal, infill/frame/weather seals, full stored/backfeed release, passive wet
+receiving and constituents remain unqualified. The Utility branch and original
+two-valve bank stay rejected comparisons. HAD-INLET-RESOLUTION remains open.
+
+Validation:14 focused branch/incident tests, TypeScript, strict owning inlet
+regeneration and the complete source audit pass. The saved document's global
+bindings were refreshed through the public reader with its design/stages
+unchanged; strict matched Study views also remain unchanged. Final combined
+publication and exact-head integration checks remain the integrating worker's
+responsibility.
+
 
 ## Actual open-chute and downstream roof comparison —26 November2026
 
