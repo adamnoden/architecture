@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T12:59:37.234Z",
-  "heartbeatAt": "2026-11-29T15:26:26.179Z",
-  "expiresAt": "2026-11-29T16:11:26.179Z",
+  "heartbeatAt": "2026-11-29T15:34:32.000Z",
+  "expiresAt": "2026-11-29T16:19:32.000Z",
   "predecessor": {
     "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
     "generation": 68,
@@ -34,9 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR1637 exact final heade54b436d8cb3ebe0dcaaddfeab8efcc78c7ca8e1 treea7f6643820829cf2fee21fe97f8adb7dd72224a0 joins HAD8e871cc, IASd5b4dd34 and STRd304543a with preserved parents.46joined tests,typecheck,all owning regeneration/checks,integrity,audit0,receiver replay pass. SeparatePlant drop now44.095882mm gap; old failures retained.",
-    "next": "Monitor ten exact-head hosted workflows including Validate46278347039, review final publication; fresh rootSTR70 and ownedHAD69/IAS12 preflights before safe merge. Keep draft until green.",
-    "blocker": "Final exact-head CI/publication and fresh three-scope preflights pending; strategic node remains planned."
+    "evidence": "PR #1637 e54b436d, tree a7f66438: 46 joined controls, owning regeneration, strict checks, integrity and audit0 pass. Final source preserved remotely before executor loss.",
+    "next": "Monitor exact-head CI and final publication; verify fresh capable-runner canonical preflight for all three leases before merge.",
+    "blocker": "Executor unavailable; hosted validation and final review remain pending. No source edits."
   },
   "branch": "work/completion-native-recovery-20261129",
   "pr": 1637
