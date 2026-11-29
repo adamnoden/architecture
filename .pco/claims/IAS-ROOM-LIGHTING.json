@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 14,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
   "holder": {
     "kind": "chatgpt",
     "label": "recovery_review IAS hand dressing 20261129"
   },
   "claimedAt": "2026-11-29T20:57:43.546Z",
-  "heartbeatAt": "2026-11-29T22:46:25.961Z",
-  "expiresAt": "2026-11-29T23:31:25.961Z",
+  "heartbeatAt": "2026-11-29T23:03:53.000Z",
+  "expiresAt": "2026-11-29T23:03:53.000Z",
   "branch": "work/steel-whole-floor-boundary-20261129",
   "predecessor": {
     "leaseId": "61dc3440-673c-471a-8c70-7aef162e6a95",
@@ -37,5 +37,7 @@
   "checkpoint": {
     "evidence": "Joint read-only IAS QA passed exact8907dcd9534ad6538375bbc2ca90368531da702f treea7baac04dff2f1ea1ab6d59c9ad29fbd81d1d0fd:45tests(room24,circuit11,installation3,current-assets7), strict owning lighting producer --check; sharedworktree clean. No IAS output/binding/numeric repair needed. Frozen source163bb968 ancestry retained; rootopening/nativeRC research not adopted. IAS physical/material/owner/full installation flagsfalse.",
     "next": "Root selected-steel boundary implementation and coordinated PR publication; own fresh exact-head IASpreflight after concrete PR exists. No source widening or PR binding yet."
-  }
+  },
+  "releasedAt": "2026-11-29T23:03:53.000Z",
+  "releaseReason": "handoff"
 }
