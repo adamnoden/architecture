@@ -5,12 +5,13 @@ import { layoutRevision } from '../georgian/layout-revision.js'
 import { readBoundOccupiedServices } from './occupied-services.js'
 import type { CurrentDesignResolution } from './resolve.js'
 import { admitSteelPrecastSettings, calculateSteelPrecast, type BeamModel, type SteelPrecastGeometry } from './steel-precast-kernel.js'
+import { runSteelGroundCut, steelGroundCutPaths } from './structural-steel-ground-cut.js'
 import { drawSteelPrecastComparison } from './steel-precast-view.js'
 
 export const steelPrecastDefaultsPath = 'project/str/studies/steel-precast-inputs.json'
 const root = new URL('../../../', import.meta.url)
 const serviceBaselinePath = 'project/mat/studies/whole-house-service-baseline.json'
-const inputPaths = [steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
+const inputPaths = [...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
   'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',
@@ -182,7 +183,7 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
     throw new Error('Stale or unsupported steel/precast case binding')
   }
   const result = calculateSteelPrecast(geometryFrom(bound), trial.settings)
-  return { ...result, source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
+  return { ...result, groundCut: runSteelGroundCut(result), source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
     occupiedBindingDigest: bound.occupied.binding.digest, files: Object.fromEntries(inputPaths.map(p => [p, bound.observed[p].blob])) },
     drawings: drawSteelPrecastComparison(result) }
 }

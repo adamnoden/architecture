@@ -21,6 +21,10 @@ assert.ok(eastSplit.upperWallFloor.productDemands.every(p => p.ultimate.maximumM
 assert.ok(Math.abs(eastSplit.transverseCapBoundary!.permanentForceResidualKn) < 1e-9)
 assert.ok(eastSplit.transverseCapBoundary!.permanentFirstMomentResidualKnm.every(v => Math.abs(v) < 1e-9))
 assert.deepEqual(eastNs.upperWallFloor.inventory.inventoryFirstMomentsKnm, eastSplit.upperWallFloor.inventory.inventoryFirstMomentsKnm)
+const ground = await variant({ caseId: 'steel-loggia-gravity-cut', groundCut: JSON.parse(readFileSync(new URL('steel-precast-ground-cut-inputs.json', import.meta.url), 'utf8')) })
+assert.equal(ground.groundCut?.headCount, 52)
+assert.deepEqual(ground.precastFloor, baseline.precastFloor)
+assert.deepEqual(ground.beams, baseline.beams)
 const shallow = await variant({ caseId: 'retained-350-floor-zone', firstFflMm: baseline.geometry.referenceFirstFflMm })
 const stackedPortal = await variant({ caseId: 'portal-below-planks', portalPlacement: 'below-planks' })
 const overload = await variant({ caseId: 'adverse-floor-action', imposedLoadKnM2: 50 })
@@ -101,6 +105,10 @@ const outcome = (r: typeof baseline) => ({ caseId: r.caseId, section: r.section,
 const { drawings, ...record } = baseline
 const withoutDrawings = (r: typeof baseline) => { const { drawings, ...record } = r; return record }
 const outputs = new Map([
+  ['steel-precast-ground-cut.json', JSON.stringify({ schema: 'str-steel-ground-cut-witness/1', source: ground.source,
+    caseId: ground.caseId, numericalPresentation: { derivedDisplayDecimalPlaces: 8, solverChecksUseUnroundedValues: true, unroundedEquilibriumCheckToleranceKnKnm: 1e-7 },
+    result: ground.groundCut, controls: { floorAndBeamsUnchangedByGroundCut: true } },
+    (key, value) => typeof value === 'number' && key !== 'classificationToleranceKn' ? Number(value.toFixed(8)) : value, 2) + '\n'],
   ['steel-precast-east-ns.json', JSON.stringify(withoutDrawings(eastNs), null, 2) + '\n'],
   ['steel-precast-east-split.json', JSON.stringify(withoutDrawings(eastSplit), null, 2) + '\n'],
   ['steel-precast-east-ns-units.svg', renderDrawingSceneV2Svg(eastNs.drawings.units)],

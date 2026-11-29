@@ -1,3 +1,4 @@
+import { admitSteelGroundCutSettings, type SteelGroundCutSettings } from './steel-precast-ground-settings.js'
 import { simpleBeamStatics } from './beam-statics-kernel.js'
 import { admitPrecastLayoutSettings, calculatePrecastFloor, type PrecastLayoutSettings } from './precast-floor-kernel.js'
 import { admitPortalBearingSettings, calculatePortalBearings, portalSupportGeometry, type PortalBearingSettings } from './portal-bearing-kernel.js'
@@ -26,7 +27,8 @@ export interface PrecastStairConstruction {
 const stairConstructionFields = ['waistNormalMm', 'landingDepthMm', 'concreteWeightKnM3', 'flightFinishKnM2',
   'landingFinishKnM2', 'imposedKnM2', 'finishDepthMm', 'endBlockLengthMm', 'postWidthMm', 'postMassKgM', 'postAreaCm2', 'postIxxCm4'] as const
 export interface SteelPrecastSettings {
-  readonly schema: 'str-steel-precast-settings/6'
+  readonly schema: 'str-steel-precast-settings/7'
+  readonly groundCut: SteelGroundCutSettings | null
   readonly bathWestPad: { readonly lengthMm: number; readonly depthMm: number; readonly requiredNominalBearingMm: number; readonly requiredRemainingBearingMm: number }
   readonly serviceSpineSupport: 'steel-cap' | 'masonry-ns-east' | 'masonry-ns-east-split'
   readonly layout: PrecastLayoutSettings
@@ -69,7 +71,7 @@ export interface SteelPrecastSettings {
   readonly minimumArchClearanceMm: number
   readonly sections: Readonly<Record<'floor' | 'edge' | 'portal' | 'sill' | 'lintel', SteelSection>>
 }
-export const steelPrecastStageFields = ['schema', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
+export const steelPrecastStageFields = ['schema', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
   'plankSelfWeightKnM2', 'finishDepthMm', 'finishLoadKnM2', 'camberReserveMm', 'settingReserveMm',
   'bearingBedMm', 'soffitReserveMm', 'fireSideMm', 'portalPlacement', 'bathReceiver', 'nominalSteelBearingMm',
   'opposedJointMm', 'bearingToleranceEachMm', 'steelYieldMpa', 'steelEMpa', 'permanentFactor',
@@ -84,17 +86,18 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
   if (Object.keys(value).length !== steelPrecastStageFields.length || steelPrecastStageFields.some(key => !Object.hasOwn(value, key))) {
     throw new TypeError('Steel/precast settings require exactly the authored fields; derived identities are not editable')
   }
-  if (value.schema !== 'str-steel-precast-settings/6' || typeof value.serviceSpineSupport !== 'string' || !['steel-cap', 'masonry-ns-east', 'masonry-ns-east-split'].includes(String(value.serviceSpineSupport)) || typeof value.caseId !== 'string' || !value.caseId.trim()
+  if (value.schema !== 'str-steel-precast-settings/7' || typeof value.serviceSpineSupport !== 'string' || !['steel-cap', 'masonry-ns-east', 'masonry-ns-east-split'].includes(String(value.serviceSpineSupport)) || typeof value.caseId !== 'string' || !value.caseId.trim()
     || !['beside-planks', 'below-planks'].includes(String(value.portalPlacement))
     || !['pier-lintel', 'direct-wall'].includes(String(value.bathReceiver))) throw new TypeError('Unsupported steel/precast case')
   for (const key of steelPrecastStageFields) {
-    if (['schema', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
+    if (['schema', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
     if (typeof value[key] !== 'number' || !Number.isFinite(value[key]) || value[key] < 0) throw new TypeError(`Invalid finite nonnegative ${key}`)
   }
   const s = value as unknown as SteelPrecastSettings
   if (!s.bathWestPad || Object.keys(s.bathWestPad).sort().join(',') !== 'depthMm,lengthMm,requiredNominalBearingMm,requiredRemainingBearingMm'
     || Object.values(s.bathWestPad).some(v => !Number.isFinite(v) || v <= 0)
     || s.bathWestPad.requiredRemainingBearingMm > s.bathWestPad.requiredNominalBearingMm) throw new TypeError('Unsupported bath west pad settings')
+  admitSteelGroundCutSettings(s.groundCut)
   admitPrecastLayoutSettings(s.layout)
   admitPortalBearingSettings(s.portalBearing)
   admitSteelStabilitySettings(s.stability)

@@ -2,7 +2,7 @@
 
 **Develop the short transverse-cap option next.** It puts the upstairs masonry wall over the existing downstairs wall/arch and reduces the long-plank bending demand substantially. Its erection restraint, factory apertures and masonry/arch bearings remain design work. This is a preferred development direction, not an adopted floor or a completed STR-FLOOR-PORTAL gate.
 
-The [retained comparison](steel-precast-simplification.md) remains the saved numerical control. The shared version 6 settings expose `serviceSpineSupport` as `steel-cap`, `masonry-ns-east` or `masonry-ns-east-split`. All use the actual occupied source geometry; none adopts a different house, foundation stiffness or roof reaction set.
+The [retained comparison](steel-precast-simplification.md) remains the saved numerical control. The shared version 7 settings expose `serviceSpineSupport` as `steel-cap`, `masonry-ns-east` or `masonry-ns-east-split`. All use the actual occupied source geometry; none adopts a different house, foundation stiffness or roof reaction set.
 
 ## The architectural choice
 
@@ -50,3 +50,18 @@ Bounding rectangles locate these requirements without removing floor mass, cutti
 `steel-precast-comparison.ts` genuinely regenerates the retained comparison and the separate [long NS](studies/steel-precast-east-ns.json)/[split NS](studies/steel-precast-east-split.json) receipts and [long](studies/steel-precast-east-ns-units.svg)/[split](studies/steel-precast-east-split-units.svg) unit drawings. The long witness uses 25 mm camber allowance; the split and retained controls keep 20 mm. A guide exceeding the edited allowance remains a review diagnostic, never a fabricated maximum-camber criterion.
 
 The shared saved engineering document and public CLI execute the same kernels. Tests independently check gross wall take-off, asymmetric finite reactions, force/first-moment balances, zero-wall and reduced-seat/pocket controls, complete stock and the failing erection sample. Changed source bindings invalidate old documents. Product openings, wall heads, actual arch crown/room/service junctions, diaphragm/ties, restraint, installed materials and complete house/roof/ground coupling remain open.
+
+
+## Imposed loggia cut to the reference ground grid
+
+The optional saved `groundCut` setting transfers the live loggia wall-boundary actions into the existing ground-grid operator. Its [authored rigidity input](studies/steel-precast-ground-cut-inputs.json) is a numerical comparison law: E30000 MPa, Poisson 0.2, flexural/torsion factors 0.5 and shear-area factor 0.8. It is not selected material, reinforcement or soil data. The default is `null`, so ordinary floor cases run without a native ground solve.
+
+The [ground-cut witness](studies/steel-precast-ground-cut.json) locates all 37 current actions on real finite grid-beam footprints and solves 95 members/75 nodes with all 52 named bilateral ideal pinned heads. Input G438.436/Q44.188 kN includes the existing local gross-wall, portal and roof challenge budgets. Independent origin, mapped-node and head sums close all six global wrench components. Support forces and moments, rather than only axial head force, remain visible. A point outside every actual receiver rejects; no nearest-head fallback is supplied.
+
+This is imposed cut demand through an unchanged reference grid. It does not prove the physical lower-wall transfer, full house mass, precast/roof compatibility, diaphragm/ties, grid resistance, soil or pile capacity. No old monolithic RC floor stiffness or reaction is reused. Only the existing grid construction and work-dual vertical point-load operators enter; their complete imported method identities and the separately loaded factorisation are bound.
+
+Doubling E preserves head reactions and halves displacements; changing torsional rigidity changes the six-component head distribution while retaining equilibrium. Module/load changes regenerate the live actions and response. Ground-only law changes leave the floor, steel and stair computations unchanged. The public saved-document CLI executes the same optional comparison.
+
+The head translations are constrained bilaterally. The partial gravity cut produces minimum vertical reactions G−0.531/Q−0.0867 kN: these require tension in the ideal boundary, not compression-only ground contact. Signed values and affected head IDs are retained; no unmodelled house dead load is added to suppress them. At21 of37 origins, multiple grid footprints overlap. The existing operator chooses the closest centreline, then member ID on ties; the output preserves overlap counts and states that this conditional routing is not proved physical lower-wall load partition.
+
+The saved ground-cut inspection receipt prints derived numbers to eight decimal places for stable cross-runtime presentation. Native/API results and independent equilibrium checks use unrounded values; the solver threshold remains1e−7 kN/kNm. Rounded displayed residuals do not assert exact arithmetic or installed adequacy.
