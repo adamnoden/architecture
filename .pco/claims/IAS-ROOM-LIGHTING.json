@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T13:00:09.588Z",
-  "heartbeatAt": "2026-11-29T13:59:06.973Z",
-  "expiresAt": "2026-11-29T14:44:06.973Z",
+  "heartbeatAt": "2026-11-29T14:14:43.175Z",
+  "expiresAt": "2026-11-29T14:59:43.175Z",
   "predecessor": {
     "leaseId": "02cf4f76-dbdc-478c-a8c0-6cc06cde16d9",
     "generation": 11,
@@ -34,9 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Frozen PR #1637 head9a92f15882f8d684fb041d2a3a7d9d979baef764 exact reviewed treec6f40fb. Final publication263pages and102-104text/pixel parity verified. Hosted recovered19-command masonry, finite-contour, wet-end, lower-masonry and fitted-room proofs now passed; six full workflows green. Local structural15, room30, inventory8, current-assets7, TypeScript and sourceaudit0 pass.",
-    "next": "Observe remaining current-ground/browser, finite-wind and complete health workflows; triage actual failures without weakening gates. Then fresh shared STR70/HAD69/IAS12 preflights, merge exact validated head, reconcile records and release/cleanup.",
-    "blocker": "Remaining exact-head hosted computation is in progress; no strategic completion or installed/adopted-house acceptance claimed."
+    "evidence": "PR #1637 remains frozen at 9a92f15882f8d684fb041d2a3a7d9d979baef764 / tree c6f40fb. Eight exact-head hosted workflows now pass including live/production browser and complete finite-wind programmes; final publication263pages and102-104text/pixel parity verified. Local structural15, room30, inventory8, current-assets7, TypeScript and audit0 pass.",
+    "next": "Observe the remaining two complete-health/native runs. Require every exact-head check plus fresh shared STR70/HAD69/IAS12 preflight before merge; preserve final head and investigate actual failures only. Then reconcile owning records and release with handoff.",
+    "blocker": "Two hosted runs still compute; running job log blob is not published yet. No source or acceptance gate is weakened, and no house/installed or owner approval is claimed."
   },
   "branch": "work/completion-native-recovery-20261129",
   "pr": 1637
