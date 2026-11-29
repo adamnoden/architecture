@@ -652,3 +652,37 @@ at the actual compiler join (zero witnesses and an explicit source diagnostic),
 rather than leaving136 apparently usable nested witnesses behind a rejected
 overall status. The negative carry perturbation exercises that real join and
 leaves all physical floor geometry unchanged.
+
+## Retain the actual carrier hard lands in the feeder proof —29 November2026
+
+The circuit's former retained-volume screen omitted the local carrier's four
+20mm-square hard lands reaching the masonry core. The old socket riser atX1260
+intersected both right-hand lands, with−13.317134mm after the existing cable,
+two settings and chord allowances. Its earlier positive circuit geometry result
+did not establish clearance to those actual supports.
+
+The sole corner method now exports those same four hard-land solids to the
+circuit check and design fingerprint. Keep the paid410mm-wide/95mm-deep bay,
+59mm feeder depth, R50 bends, actual furniture and all wall crossings. Author
+local risers atX1230 socket andX1205 lighting, with25mm local pitch independent
+of the unchanged40mm global feeder offsets. The recomputed after-setting
+minimums are10.682866mm to the lands,8.886470mm to other retained/renewal
+volumes and8.365732mm between feeders, each against the unchanged5mm necessary
+clearance comparison. The original positions remain a rejected adverse case;
+wall bores, sourcebox entries and downstream home runs are unchanged controls.
+The two feeder paths shorten60/30mm; cable quantities, voltage-drop and loop
+comparisons recompute normally.
+
+All136 floor/preparation/furniture witnesses still replay with the full paid
+bay and closed sourcebox. The circuit sheet's lamp elevation is explicitly
+cropped above1100mm so it cannot overlap the following preparation plan; this
+presentation crop removes no computational solid or handling duty.
+
+This resolves the demonstrated static feeder/support collision. It does not
+qualify49mm gland-tool access between25mm risers or progressive new-coil feed,
+forming, supports and work platforms. `newCoilFeedAndFormAccessQualified`
+remains false. Actual terminations, electrical/fault performance, constituents,
+physical trials and owner appearance acceptance remain unearned. Eleven focused
+circuit tests, including the old collision, independent radial-gap arithmetic
+and unchanged downstream controls, and TypeScript pass; the owning producer,
+strict saved bindings and rendered sheet are checked before integration.

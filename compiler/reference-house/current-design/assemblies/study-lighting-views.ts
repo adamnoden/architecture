@@ -457,9 +457,9 @@ export function drawStudyLightingCircuit(r:StudyLightingResult){
  if(c.closedSourceFloorRenewal)out+=text(600,1220,`Closed bay + sourcebox: ${c.closedSourceFloorRenewal.ordinaryHandling?.witnessCount??0} / ${c.closedSourceFloorRenewal.ordinaryHandling?.partCount??0} floor trajectories · ${c.closedSourceFloorRenewal.status==='computed-geometry-witnesses'?'nominal geometry only':'REJECTED'}`)
  out+=text(60,1310,'Isolate/prove dead; support retained circuits. Cut spent MI for scrap; progressively feed/form each new continuous length. No installed splice.')
  out+=text(60,1345,'CU water exposure, fault energy, supplied revision, port/tool/physical proof, materials and owner acceptance remain open.')
- const a=c.applianceLead,AX=(x:number)=>80+(x-h.bayPlanMm[0]!)*.6,AZ=(z:number)=>1450+(2100-z)*.35
+ const a=c.applianceLead,AX=(x:number)=>80+(x-h.bayPlanMm[0]!)*.6,AZ=(z:number)=>1450+(2100-z)*.35,elevationCropBottomMm=1100
  out+=text(60,1410,'Short-flex fitting — explicit removal before floor renewal','heading')
- out+=rect(AX(h.bayPlanMm[0]!),AZ(2100),(h.bayPlanMm[2]!-h.bayPlanMm[0]!)*.6,(2100-h.finishBottomZMm)*.35,'#e9dec9')
+ out+=rect(AX(h.bayPlanMm[0]!),AZ(2100),(h.bayPlanMm[2]!-h.bayPlanMm[0]!)*.6,(2100-elevationCropBottomMm)*.35,'#e9dec9')
  out+=`<polyline points="${a.pathMm.map(p=>[AX(p[0]!),AZ(p[2]!)].map(n).join(',')).join(' ')}" fill="none" stroke="#343a38" stroke-width="3"/>`
  const outlet=h.boxes[2]!,ox=(outlet.xMm[0]!+outlet.xMm[1]!)/2,oz=(outlet.zMm[0]!+outlet.zMm[1]!)/2
  out+=rect(AX(ox-43),AZ(oz+43),86*.6,86*.35,'#ab996d')
@@ -472,7 +472,7 @@ export function drawStudyLightingCircuit(r:StudyLightingResult){
  out+=text(450,1680,'Before floor work: unplug, remove fitting and clips, park tray on desk')
  out+=text(450,1720,'Factory fit, supplied revision, guide loads and physical renewal remain unqualified')
  out+=text(450,1760,'No diffuse-light equivalence, material admission or owner appearance acceptance')
- out+=text(450,1800,'Elevation schematic uses different horizontal/vertical scales; not product CAD','small')
+ out+=text(450,1800,'Partial elevation above1100mm; unequal horizontal/vertical scales; not product CAD','small')
  const fc=h.cableOpening.centreXMm,fz=h.cableOpening.centreZMm
  out+=rect(AX(fc-a.fitting.shadeWidthMm/2),AZ(fz+a.fitting.authoredDownwardEnvelopeZFromMountMm[1]!),a.fitting.shadeWidthMm*.6,(a.fitting.authoredDownwardEnvelopeZFromMountMm[1]!-a.fitting.authoredDownwardEnvelopeZFromMountMm[0]!)*.35,'none')
  out+=text(AX(fc-110),AZ(fz+125),'Authored downward maintenance envelope','small')
