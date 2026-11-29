@@ -20,7 +20,7 @@
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
         "occupiedHouse": "HAD-SERVICES-02",
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "floor": {
           "path": "project/ias/studies/workable-study-floor.json",
           "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
@@ -31,7 +31,7 @@
         },
         "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e"
       },
-      "caseDigest": "c9b855c6f00413d251dbb9f1f3c3f1bec36d78a4cba56e9f1d8d726c63a0a890",
+      "caseDigest": "ee4a17969035538f7dfae8adb307f8df1c3084b0ddee0e91814aaf57f752cfe0",
       "floorParts": 144,
       "ordinaryHandlingWitnesses": null,
       "directRestWitnesses": 135,
@@ -9287,7 +9287,7 @@
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
         "occupiedHouse": "HAD-SERVICES-02",
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "floor": {
           "path": "project/ias/studies/workable-study-floor.json",
           "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
@@ -9298,7 +9298,7 @@
         },
         "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e"
       },
-      "caseDigest": "06557a8d2358dde373656627ae4568282c08bed3d05654abd695ddd77d90edc8",
+      "caseDigest": "9061eab65e787165638f595c3796efa90ed5aae3b24b381a58f47303ec5f9810",
       "floorParts": 144,
       "ordinaryHandlingWitnesses": 144,
       "directRestWitnesses": 137,
@@ -18555,7 +18555,7 @@
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
         "occupiedHouse": "HAD-SERVICES-02",
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "floor": {
           "path": "project/ias/studies/workable-study-floor.json",
           "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
@@ -18566,7 +18566,7 @@
         },
         "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e"
       },
-      "caseDigest": "8da8b4a7c9d7339ad34426e4486b53856b5419b0eb3e20865e31e35946fa6978",
+      "caseDigest": "557b894da44a601c7777f322a80299a0583ecff3deb797f93ad8708b0b187f7e",
       "floorParts": 144,
       "ordinaryHandlingWitnesses": 144,
       "directRestWitnesses": 137,
@@ -18645,7 +18645,7 @@
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
         "occupiedHouse": "HAD-SERVICES-02",
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "floor": {
           "path": "project/ias/studies/workable-study-floor.json",
           "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
@@ -18656,7 +18656,7 @@
         },
         "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e"
       },
-      "caseDigest": "7282635a135b69c3e462dd35d0692b92a4451aaee38a96a4c68fe468389c5a4e",
+      "caseDigest": "c913f852b5f369022cdb81710cf8a9e9aef18b5fcc96863fbcac5f83f2f96784",
       "floorParts": 145,
       "ordinaryHandlingWitnesses": null,
       "directRestWitnesses": 137,
@@ -18735,7 +18735,7 @@
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
         "occupiedHouse": "HAD-SERVICES-02",
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "floor": {
           "path": "project/ias/studies/workable-study-floor.json",
           "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
@@ -18746,7 +18746,7 @@
         },
         "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e"
       },
-      "caseDigest": "66b93c87c4f619f6b1876742baca3e184c7c22d72cc34e4842a0b80dbe7a6766",
+      "caseDigest": "4031972ab959de2a98a6eb5c6500aae43a84e1e5cff2a5bbad57ad0606bba052",
       "floorParts": 144,
       "ordinaryHandlingWitnesses": null,
       "directRestWitnesses": 119,
@@ -18850,7 +18850,7 @@
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
         "occupiedHouse": "HAD-SERVICES-02",
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "floor": {
           "path": "project/ias/studies/workable-study-floor.json",
           "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
@@ -18861,7 +18861,7 @@
         },
         "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e"
       },
-      "caseDigest": "4427a0e0fdbac1b1d7589612fb9b8955ba0e1fee143ad099ee9f9bb7a9c0bd0f",
+      "caseDigest": "8b1dad2bcc68aa3ee0f1d14571ad933e5c3c7dd3c594ae51228b5e9e64760fc8",
       "floorParts": 144,
       "ordinaryHandlingWitnesses": null,
       "directRestWitnesses": 140,
@@ -54415,7 +54415,7 @@
       "state": "candidate-unqualified",
       "source": {
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "jointInterfaceDigest": "2c9d1200bea048920e5be51737773ddedc33443021900731eb8bb1c566b655f6",
         "inputDigest": "efa4891193343fe175e9661603ee2afa8a368a0cf2126789946bfaa907a2b186",
         "method": "ias-whole-study-assembly/1"
@@ -60598,7 +60598,7 @@
       "state": "candidate-unqualified",
       "source": {
         "roomId": "GROUND/G-STUDY",
-        "bindingDigest": "06a32088f84f025058dc0b98dcde08c319ce4dd22d0a3e19f27e9f95066d350a",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "jointInterfaceDigest": "2c9d1200bea048920e5be51737773ddedc33443021900731eb8bb1c566b655f6",
         "inputDigest": "3308d609efb3e9837d2268130253db26b7379af570535319ec39fcab4e75b0d9",
         "method": "ias-whole-study-assembly/1"
