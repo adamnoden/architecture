@@ -9,11 +9,12 @@
     "label": "ovid-restored-root-20261129"
   },
   "claimedAt": "2026-11-29T20:55:04.498Z",
-  "heartbeatAt": "2026-11-29T20:55:04.498Z",
-  "expiresAt": "2026-11-29T21:40:04.498Z",
+  "heartbeatAt": "2026-11-29T21:12:05.329Z",
+  "expiresAt": "2026-11-29T21:57:05.329Z",
   "checkpoint": {
-    "evidence": "Main14047640 includes merged1639 and ten green workflows. Earlier164.30min execution handed off after environment loss; new run restores the source.",
-    "next": "Recover long-unit product brief and implement source-bound opening profiles with actual service/drop and threshold controls."
+    "evidence": "Main14047640 retained. Restored7fe product brief with primary200capacity. Local17profiles/16crossovers/oneinfill and4adverse controls pass; actual MAT/HAD producers reproduce; tsc/integrity pass.",
+    "next": "Finish profile drawing/stage projection and source-account admission, regenerate affected receipts, publish tested source checkpoint; join HAD/IAS work.",
+    "blocker": "New raw-profile sources are local; active public source bindings and historical applicability not yet rebased. No packet closure or net masonry claim."
   },
   "branch": "work/restored-floor-convergence-20261129",
   "predecessor": {
