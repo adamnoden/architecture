@@ -9,8 +9,8 @@
     "label": "had-plant-motion-worker"
   },
   "claimedAt": "2026-11-29T20:57:16.012Z",
-  "heartbeatAt": "2026-11-29T20:57:16.012Z",
-  "expiresAt": "2026-11-29T21:42:16.012Z",
+  "heartbeatAt": "2026-11-29T21:09:36.243Z",
+  "expiresAt": "2026-11-29T21:54:36.243Z",
   "branch": "work/had-plant-motion-20261129",
   "predecessor": {
     "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
@@ -33,5 +33,10 @@
       "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
       "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote21f907ab tree80ab31e9 equals tested localec931714. Original chord motion, actual entry cut and Bernstein bounds pass9+7+9native/4TS controls, tsc and receiptcheck. FixedXYZ hiddeninterior34.731mm; FREE entrymargin−2.741mm.",
+    "next": "Inspect actual receiver geometry, coordinate the joined source integration and retain the rejected free-tail layout.",
+    "blocker": "No installed hanger/apparatus restraint or large-deflection/clearance acceptance; public saved-stage method integration remains explicit debt."
   }
 }
