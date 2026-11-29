@@ -9,8 +9,8 @@
     "label": "completion-native-recovery-20261129"
   },
   "claimedAt": "2026-11-29T12:59:37.234Z",
-  "heartbeatAt": "2026-11-29T12:59:37.234Z",
-  "expiresAt": "2026-11-29T13:44:37.234Z",
+  "heartbeatAt": "2026-11-29T13:01:30.434Z",
+  "expiresAt": "2026-11-29T13:46:30.434Z",
   "predecessor": {
     "leaseId": "e5507c8c-d310-4c2d-beda-3c7811eee788",
     "generation": 68,
@@ -32,5 +32,10 @@
       "next": "This bounded owner-preference amendment is complete. Resume HAD installation resolution from the preserved recoverySource, coordinating future floor interfaces with the owner's preferred steel/precast comparison. Actual system selection and installation acceptance remain open.",
       "blocker": "No blocker for the merged preference amendment. Continue the installation work and limitations recorded in the preserved recovery evidence."
     }
+  },
+  "checkpoint": {
+    "evidence": "Read-only recovery inspection verified preserved PR #1630 head b372d651e963e797dc18c560b9b5752493a70e07 and the introduced browser dev import. Five merge conflicts mapped against current main; no source changes yet.",
+    "next": "Await root merge of steel stability PR #1636 and release of STR; acquire STR then implement pure-choice extraction and full owning regeneration on isolated recovery branch.",
+    "blocker": "Coordinated dependency: root currently integrates the preceding steel stability result."
   }
 }
