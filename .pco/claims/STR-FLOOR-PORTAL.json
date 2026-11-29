@@ -9,13 +9,13 @@
     "label": "ovid-completion-root-spine-20261129"
   },
   "claimedAt": "2026-11-29T13:17:25.921Z",
-  "heartbeatAt": "2026-11-29T13:17:25.921Z",
-  "expiresAt": "2026-11-29T14:02:25.921Z",
+  "heartbeatAt": "2026-11-29T13:25:39.282Z",
+  "expiresAt": "2026-11-29T14:10:39.282Z",
   "checkpoint": {
-    "evidence": "Merged steel/stair baseline70d9ff27; coordinated native recovery #1637 frozen at e53352f5",
-    "next": "Complete service-cap gravity and finite wall contact ledger in separate checkpoint; coordinate shared recovery STR preflight"
+    "evidence": "Recovery #1637 e53352f5 independently passed live Vite edit/export/CLI/render/undo and receiver replay; next immutable dd9be0f6 tree3a003b67 completes IAS outputs",
+    "next": "Publish and verify coordinated recovery with HAD69 and IAS12; separate service-spine implementation remains isolated on root branch"
   },
-  "branch": "work/completion-service-spine-20261129",
+  "branch": "work/completion-native-recovery-20261129",
   "predecessor": {
     "leaseId": "d7c7ca52-9ee2-46c9-93b5-50956f80d139",
     "generation": 69,
@@ -37,5 +37,6 @@
       "next": "Finish three genuine native ground captures and independent receiver proof; clear source audit, run live-development browser regression and focused/full checks, publish verified head then fresh three-lease preflight.",
       "blocker": "Draft intentionally unmerged: native captures, receiver archive/proof regeneration and exact-head validation still pending."
     }
-  }
+  },
+  "pr": 1637
 }
