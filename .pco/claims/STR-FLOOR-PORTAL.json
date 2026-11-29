@@ -9,11 +9,12 @@
     "label": "ovid-completion-root-spine-20261129"
   },
   "claimedAt": "2026-11-29T13:17:25.921Z",
-  "heartbeatAt": "2026-11-29T13:25:39.282Z",
-  "expiresAt": "2026-11-29T14:10:39.282Z",
+  "heartbeatAt": "2026-11-29T13:41:32.683Z",
+  "expiresAt": "2026-11-29T14:26:32.683Z",
   "checkpoint": {
-    "evidence": "Recovery #1637 e53352f5 independently passed live Vite edit/export/CLI/render/undo and receiver replay; next immutable dd9be0f6 tree3a003b67 completes IAS outputs",
-    "next": "Publish and verify coordinated recovery with HAD69 and IAS12; separate service-spine implementation remains isolated on root branch"
+    "evidence": "Combined immutable9a92f158 treec6f40fbc passed15 focused structural/service tests, tsc, owning regeneration, audit0 and integrity; shared room/current-assets and independent DEV/receiver/PDF checks passed within recorded scope",
+    "next": "Require final exact-head native/full repository/browser/publication CI; reconcile any failure then fresh three-lease preflight and merge. Floor-direction simplification is independent read-only investigation.",
+    "blocker": "Hosted exact-head checks pending; no construction or house-adoption acceptance claimed"
   },
   "branch": "work/completion-native-recovery-20261129",
   "predecessor": {
