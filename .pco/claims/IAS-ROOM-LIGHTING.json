@@ -9,8 +9,8 @@
     "label": "ovid-evening-recovery-20261129"
   },
   "claimedAt": "2026-11-29T18:09:04.817Z",
-  "heartbeatAt": "2026-11-29T20:10:31.000Z",
-  "expiresAt": "2026-11-29T20:55:31.000Z",
+  "heartbeatAt": "2026-11-29T20:25:21.000Z",
+  "expiresAt": "2026-11-29T21:10:21.000Z",
   "branch": "work/completion-evening-recovery-20261129",
   "predecessor": {
     "leaseId": "99d39368-ed2e-4cf5-a3e9-ad55c3529e43",
@@ -36,8 +36,8 @@
   },
   "pr": 1639,
   "checkpoint": {
-    "evidence": "PR1639 f8 frozen:9/10CI green,finalhealth active;273pages reviewed. Long-floorbrief7fe70e65, fallbackcd24c8b5 preserved. HAD kernel8838ba5d on work/plant-branch-supports-20261129:8analytic controls/live7subroute parity pass; integration unfinished.",
-    "next": "Complete exact-f8CI and fresh3leasepreflight, merge/cleanup. Then integrate long-floorpriority and source-bound Plantsupport comparison; finish IAS actual stagedfeed/tool geometry.",
-    "blocker": "Finalhealth pending; no strategicclosure. Plantport/support law and IAS actualtool/coil/sleeve qualification remain open."
+    "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
+    "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
+    "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
   }
 }
