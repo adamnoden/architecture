@@ -10,6 +10,10 @@
       "blob": "5f5dd336be7cdadfd83cb869fb8257fad6b5b273",
       "scope": "Onlyactualgroundreceivers/table/reading+familysofas/side-tables used bynamed renewalchecks anddrawnplan; Room source is068e33 plus declaredservicesrewinds; no livegeometrysubstitution."
     },
+    "internalOpeningChoiceSource": {
+      "path": "project/mat/studies/internal-opening-profile-inputs.json",
+      "blob": "e05074c4ce5b121528fa2a05baf49bc418e46cb8"
+    },
     "mergedInterfaceMain": "546c98f93a3dccbfe48119bd2e92117b6e2d766f",
     "units": "mm, local proposed groundFFL0; first3450; all z use one datum"
   },
@@ -2369,8 +2373,8 @@
       ],
       "orientation": "y",
       "rough": [
-        2947.5,
-        3832.5
+        2971.5,
+        3820.5
       ],
       "bandWidth": 320,
       "bandHeight": 260,
@@ -2385,8 +2389,8 @@
       "clearAboveAssemblyAndTrim": 30,
       "ceilingLossFrom3100": 750,
       "roughSideReserves": [
-        282.5,
-        282.5
+        258.5,
+        270.5
       ],
       "requiredIntradosMinimum": 2680,
       "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
@@ -2823,6 +2827,37 @@
         290
       ],
       "requiredIntradosMinimum": 6130,
+      "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+    },
+    {
+      "id": "living-arch",
+      "level": 0,
+      "xy": [
+        3500,
+        8852.5
+      ],
+      "orientation": "y",
+      "rough": [
+        3100,
+        4000
+      ],
+      "bandWidth": 320,
+      "bandHeight": 260,
+      "completeDoorAssemblyMaximum": 2250,
+      "trimAllowance": 70,
+      "bandZ": [
+        2370,
+        2630
+      ],
+      "panelThickness": 20,
+      "finishedUnderside": 2350,
+      "clearAboveAssemblyAndTrim": 30,
+      "ceilingLossFrom3100": 750,
+      "roughSideReserves": [
+        240,
+        340
+      ],
+      "requiredIntradosMinimum": 2680,
       "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
     }
   ],
@@ -4991,6 +5026,772 @@
         "parkedSofaToPlatformReserve": 45.5
       },
       "sourceOrder": "Servicesownsvalues; HADimportsimmutableobject. Finalsourceequivalence comparesrelevantgeometryonly, excludingcommit-pinmetadata. NoHADcommitaddedasfakeparent.",
+      "internalOpeningChoices": {
+        "schema": "internal-opening-profile-choices/1",
+        "rawBottomRule": "host-structural-floor-top",
+        "finishedSillLocalMm": 0,
+        "choices": [
+          {
+            "id": "CLOAK",
+            "level": 0,
+            "wallId": "cloak-east",
+            "roughIntervalMm": [
+              1700,
+              2500
+            ],
+            "crossoverId": null,
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2700,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "STUDY",
+            "level": 0,
+            "wallId": "study-L-north",
+            "roughIntervalMm": [
+              1350,
+              2250
+            ],
+            "crossoverId": "STUDY",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "GUEST-WC",
+            "level": 0,
+            "wallId": "wc-north",
+            "roughIntervalMm": [
+              7650,
+              8550
+            ],
+            "crossoverId": "GUEST-WC",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PLANT",
+            "level": 0,
+            "wallId": "service-spine",
+            "roughIntervalMm": [
+              2750,
+              3650
+            ],
+            "crossoverId": "PLANT",
+            "disposition": "active",
+            "profileSource": "east-water-controls"
+          },
+          {
+            "id": "UTILITY",
+            "level": 0,
+            "wallId": "utility-north",
+            "roughIntervalMm": [
+              10250,
+              11150
+            ],
+            "crossoverId": "utility-north",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PLANT-SERVICE",
+            "level": 0,
+            "wallId": "plant-intermediate-arch",
+            "roughIntervalMm": [
+              9650,
+              10925
+            ],
+            "crossoverId": "plant-intermediate",
+            "disposition": "active",
+            "profileSource": "east-water-controls"
+          },
+          {
+            "id": "LIVING",
+            "level": 0,
+            "wallId": "rear-west",
+            "roughIntervalMm": [
+              3100,
+              4000
+            ],
+            "crossoverId": "living-arch",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "KITCHEN",
+            "level": 0,
+            "wallId": "rear-east",
+            "roughIntervalMm": [
+              8250,
+              9150
+            ],
+            "crossoverId": "kitchen-arch",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "FORMER-PANTRY",
+            "level": 0,
+            "wallId": "rear-east",
+            "roughIntervalMm": [
+              10450,
+              11350
+            ],
+            "crossoverId": null,
+            "disposition": "retired-infill",
+            "reason": "Former pantry and leaf removed; opening faces136mm blind strip. Retain full wall; kitchen-side larder approach is separate."
+          },
+          {
+            "id": "FD-WEST-CROSS",
+            "level": 0,
+            "wallId": "protected-west-cross",
+            "roughIntervalMm": [
+              2971.5,
+              3820.5
+            ],
+            "crossoverId": "FD-WEST-CROSS",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "FD-EAST-CROSS",
+            "level": 0,
+            "wallId": "protected-east-cross",
+            "roughIntervalMm": [
+              8241.25,
+              9141.25
+            ],
+            "crossoverId": "FD-EAST-CROSS",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "BED2",
+            "level": 1,
+            "wallId": "bed2-north-main",
+            "roughIntervalMm": [
+              3450,
+              4350
+            ],
+            "crossoverId": "BED2",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "BED3",
+            "level": 1,
+            "wallId": "bed3-north-main",
+            "roughIntervalMm": [
+              8250,
+              9150
+            ],
+            "crossoverId": "BED3",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "FAMILY-BATH",
+            "level": 1,
+            "wallId": "wet-spine",
+            "roughIntervalMm": [
+              5450,
+              6350
+            ],
+            "crossoverId": "FAMILY-BATH",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "BED4",
+            "level": 1,
+            "wallId": "rear-west",
+            "roughIntervalMm": [
+              3100,
+              4000
+            ],
+            "crossoverId": "BED4",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PRINCIPAL",
+            "level": 1,
+            "wallId": "rear-east",
+            "roughIntervalMm": [
+              8250,
+              9150
+            ],
+            "crossoverId": "PRINCIPAL",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "REAR-ENSUITE",
+            "level": 1,
+            "wallId": "rear-wet-east",
+            "roughIntervalMm": [
+              10350,
+              11250
+            ],
+            "crossoverId": "rear-ensuite",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PRINCIPAL-ENSUITE",
+            "level": 1,
+            "wallId": "rear-east-principal",
+            "roughIntervalMm": [
+              9900,
+              10800
+            ],
+            "crossoverId": "principal-ensuite",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          }
+        ],
+        "crossovers": [
+          {
+            "id": "FD-WEST-CROSS",
+            "level": 0,
+            "xy": [
+              3390,
+              4250
+            ],
+            "orientation": "y",
+            "rough": [
+              2971.5,
+              3820.5
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              258.5,
+              270.5
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "FD-EAST-CROSS",
+            "level": 0,
+            "xy": [
+              8691.25,
+              4250
+            ],
+            "orientation": "y",
+            "rough": [
+              8241.25,
+              9141.25
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290.0,
+              290.0
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "PLANT",
+            "level": 0,
+            "xy": [
+              9300,
+              3200
+            ],
+            "orientation": "x",
+            "rough": [
+              2750,
+              3650
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "plant-intermediate",
+            "level": 0,
+            "xy": [
+              10350,
+              3700
+            ],
+            "orientation": "y",
+            "rough": [
+              9650,
+              10925
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              540,
+              415
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "utility-north",
+            "level": 0,
+            "xy": [
+              10700,
+              2550
+            ],
+            "orientation": "y",
+            "rough": [
+              10250,
+              11150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "STUDY",
+            "level": 0,
+            "xy": [
+              1800,
+              3247.5
+            ],
+            "orientation": "y",
+            "rough": [
+              1350,
+              2250
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "GUEST-WC",
+            "level": 0,
+            "xy": [
+              8100,
+              2650
+            ],
+            "orientation": "y",
+            "rough": [
+              7650,
+              8550
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "kitchen-arch",
+            "level": 0,
+            "xy": [
+              8700,
+              8290
+            ],
+            "orientation": "y",
+            "rough": [
+              8250,
+              9150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "FAMILY-BATH",
+            "level": 1,
+            "xy": [
+              9300,
+              5900
+            ],
+            "orientation": "x",
+            "rough": [
+              5450,
+              6350
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "BED2",
+            "level": 1,
+            "xy": [
+              3900,
+              2650
+            ],
+            "orientation": "y",
+            "rough": [
+              3450,
+              4350
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "BED3",
+            "level": 1,
+            "xy": [
+              8700,
+              2650
+            ],
+            "orientation": "y",
+            "rough": [
+              8250,
+              9150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "BED4",
+            "level": 1,
+            "xy": [
+              3550,
+              8852.5
+            ],
+            "orientation": "y",
+            "rough": [
+              3100,
+              4000
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "rear-ensuite",
+            "level": 1,
+            "xy": [
+              2902.5,
+              10800
+            ],
+            "orientation": "x",
+            "rough": [
+              10350,
+              11250
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "PRINCIPAL",
+            "level": 1,
+            "xy": [
+              8700,
+              8290
+            ],
+            "orientation": "y",
+            "rough": [
+              8250,
+              9150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "principal-ensuite",
+            "level": 1,
+            "xy": [
+              10350,
+              8290
+            ],
+            "orientation": "y",
+            "rough": [
+              9900,
+              10800
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "living-arch",
+            "level": 0,
+            "xy": [
+              3500,
+              8852.5
+            ],
+            "orientation": "y",
+            "rough": [
+              3100,
+              4000
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              240,
+              340
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          }
+        ]
+      },
       "eastWaterJoin": {
         "status": "Proposed full Services plant reservation for the joined HAD east-water hypothesis. No source adoption or MAT-SERVICES completion.",
         "source": "project/mat/studies/east-water-plant.json",
@@ -5412,12 +6213,37 @@
               2945
             ],
             [
+              3500.0,
+              8602.5,
+              2945
+            ],
+            [
+              3500.0,
+              8602.5,
+              2500
+            ],
+            [
+              3500,
+              8852.5,
+              2500
+            ],
+            [
+              3500.0,
+              9102.5,
+              2500
+            ],
+            [
+              3500.0,
+              9102.5,
+              2945
+            ],
+            [
               3500,
               9200,
               2945
             ]
           ],
-          "profileLengthMM": 18090.0,
+          "profileLengthMM": 18980.0,
           "profileRule": "Separate low2500 crossings at retained3700arch and9300spine; full300shoulders, normal2945corner whollysouthofwall. Actual1275/900arches with27radialfinish checked. No packet through a solid westpier."
         },
         "checks": {
@@ -8547,12 +9373,37 @@
           2945
         ],
         [
+          3500.0,
+          8602.5,
+          2945
+        ],
+        [
+          3500.0,
+          8602.5,
+          2500
+        ],
+        [
+          3500,
+          8852.5,
+          2500
+        ],
+        [
+          3500.0,
+          9102.5,
+          2500
+        ],
+        [
+          3500.0,
+          9102.5,
+          2945
+        ],
+        [
           3500,
           9200,
           2945
         ]
       ],
-      "profileLengthMM": 18090.0,
+      "profileLengthMM": 18980.0,
       "profileRule": "Separate low2500 crossings at retained3700arch and9300spine; full300shoulders, normal2945corner whollysouthofwall. Actual1275/900arches with27radialfinish checked. No packet through a solid westpier."
     },
     {
@@ -9769,14 +10620,15 @@
       "point": [
         3500,
         8852.5,
-        2945
+        2500
       ],
       "planInsideExistingAperture": true,
       "requiredServiceTerritory": [
         320,
         260
       ],
-      "status": "Wall-body/lintel/support and actual fire-boundary design enquiry. Plan doorway alignment never proves a high-level pipe port."
+      "status": "Wall-body/lintel/support and actual fire-boundary design enquiry. Plan doorway alignment never proves a high-level pipe port.",
+      "selectedCrossover": "living-arch"
     },
     {
       "route": "ground-rear-east",

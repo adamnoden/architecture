@@ -403,8 +403,16 @@ gates=[
  {'id':'rear-ensuite','level':1,'xy':[2902.5,10800],'orientation':'x','rough':[10350,11250]},
  {'id':'PRINCIPAL','level':1,'xy':[8700,8290],'orientation':'y','rough':[8250,9150]},
  {'id':'principal-ensuite','level':1,'xy':[10350,8290],'orientation':'y','rough':[9900,10800]},
+ {'id':'living-arch','level':0,'xy':[3500,8852.5],'orientation':'y','rough':[3100,4000]},
 ]
+opening_choice_path=ROOT/'project/mat/studies/internal-opening-profile-inputs.json'
+opening_choice_raw=opening_choice_path.read_bytes()
+opening_choices=json.loads(opening_choice_raw)
+assert opening_choices['schema']=='internal-opening-profile-choices/1'
+opening_by_gate={c['crossoverId']:c for c in opening_choices['choices'] if c['crossoverId'] is not None}
+assert len(opening_by_gate)==len(gates)==16
 for g in gates:
+ g['rough']=opening_by_gate[g['id']]['roughIntervalMm']
  local=2500;g['bandWidth']=320;g['bandHeight']=260
  g['completeDoorAssemblyMaximum']=2250;g['trimAllowance']=70
  g['bandZ']=[g['level']*3450+2370,g['level']*3450+2630]
@@ -879,6 +887,7 @@ architecture_contract={'schemaVersion':1,'authority':'MAT-SERVICES numeric inter
  'familyBathDrop':bath_drop,'utility':rewinds['utility'],'kitchenStationPlan':sink['station'],'kitchenStationTopZ':900,'supply':supplies,'eastFoulExit':east_exit,'otherServiceDuties':other,
  'livingSupplyHostCorrection':{'oldNorth2675':'REJECTED:360holecrossesactualNorthRCreceiver','selectedPoint':[0,9200,2850],'formedHole':360,'face':400,'maintenanceField':[654.5,9000,750,1100],'sofaAEastMove':650,'radiatorToPlatformReserve':25,'parkedSofaToPlatformReserve':45.5},
  'sourceOrder':'Servicesownsvalues; HADimportsimmutableobject. Finalsourceequivalence comparesrelevantgeometryonly, excludingcommit-pinmetadata. NoHADcommitaddedasfakeparent.'}
+architecture_contract['internalOpeningChoices']={**opening_choices,'crossovers':gates}
 architecture_contract['eastWaterJoin']={'status':east_join['status'],'source':'project/mat/studies/east-water-plant.json','plantDryRoom':east_join['plantDryRoom'],'intermediateArch':east_join['intermediateArch'],'replacementDoor':east_join['replacementDoor'],'waterHypothesis':east_join['eastWaterHypothesis'],'rearWarmTrunk':{k:v for k,v in east_join['rearWarmTrunk'].items() if k!='source'},'operatorEntry':east_join['operatorEntry'],'rejected3300Pier':east_join['rejected3300Pier'],'archControls':east_join['archControls'],'updatedFrontTrunk':next(t for t in trunks if t['id']=='ground-front-west'),'checks':{'count':len(east_join['checks']),'minimumFixedPlanReserve':min(c['minimumPlanReserve'] for c in east_join['checks'])},'retainedHolds':east_join['retainedHolds']}
 assert architecture_contract['plant']=={k:plant[k] for k in architecture_contract['plant']}
 assert len(architecture_contract['emitters'])==16
@@ -899,7 +908,7 @@ assert living_pull_witness['failed9300Reserve']<0
 
 result={'status':'Constructive provisional whole-house service baseline; no accepted apparatus, materials, fire route, site loading or commissioning.',
  'basis':{'HADHead':HEAD,'HADPath':PATH,'HADBlob':BLOB,'HADStatus':b['status'],
-  'narrowObstacleFurnitureRewind':{'head':REWIND_HEAD,'blob':REWIND_BLOB,'scope':'Onlyactualgroundreceivers/table/reading+familysofas/side-tables used bynamed renewalchecks anddrawnplan; Room source is068e33 plus declaredservicesrewinds; no livegeometrysubstitution.'},'mergedInterfaceMain':'546c98f93a3dccbfe48119bd2e92117b6e2d766f','units':'mm, local proposed groundFFL0; first3450; all z use one datum'},
+  'narrowObstacleFurnitureRewind':{'head':REWIND_HEAD,'blob':REWIND_BLOB,'scope':'Onlyactualgroundreceivers/table/reading+familysofas/side-tables used bynamed renewalchecks anddrawnplan; Room source is068e33 plus declaredservicesrewinds; no livegeometrysubstitution.'},'internalOpeningChoiceSource':{'path':'project/mat/studies/internal-opening-profile-inputs.json','blob':hashlib.sha1(b'blob '+str(len(opening_choice_raw)).encode()+b'\0'+opening_choice_raw).hexdigest()},'mergedInterfaceMain':'546c98f93a3dccbfe48119bd2e92117b6e2d766f','units':'mm, local proposed groundFFL0; first3450; all z use one datum'},
  'selection':'Local continuousMEV + background vents + separate cooker capture +8kW compatibility monobloc/radiators +300L hotwater.',
  'livingWestPullWitness':living_pull_witness,'air':air,'extract':extract,'supply':supplies,
  'cooker':{'extractPoint':[11200,12000,2400],'duct':160,'exhaustRadialInsulation':50,'metalJacketEachSide':1,'fullInsulatedOD':262,'formedWallTerritory':320,'minimumCaptureLps':30,'makeupPoint':[12000,8600,2400],

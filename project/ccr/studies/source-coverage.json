@@ -7,7 +7,8 @@
       "state": "selected-reference",
       "authority": "Selected architectural development and conditional reserves. Ground, moisture, structural and capacity admission remain open.",
       "decisions": [
-        "project/had/water-replan-result.md"
+        "project/had/water-replan-result.md",
+        "project/str/internal-opening-profiles.md"
       ],
       "authorRoots": [
         "project/had/studies/open-north-loggia.mjs",
@@ -19,7 +20,10 @@
         "project/had/studies/north-protective-return.mjs",
         "project/had/studies/maintenance-rain.mjs",
         "compiler/reference-house/georgian/layout-revision.ts",
-        "project/str/studies/house-plan.py"
+        "project/str/studies/house-plan.py",
+        "project/had/studies/internal-opening-profiles.mjs",
+        "project/had/studies/internal-opening-profiles.d.mts",
+        "project/had/studies/internal-opening-profile-view.mjs"
       ],
       "inputReceipts": [
         "project/had/studies/open-north-loggia.json",
@@ -33,10 +37,12 @@
         "project/ias/studies/selected-family-convergence.json"
       ],
       "authoredInputs": [
-        "project/rwt/studies/selected-receiving-interface.json"
+        "project/rwt/studies/selected-receiving-interface.json",
+        "project/mat/studies/internal-opening-profile-inputs.json"
       ],
       "receipts": [
-        "project/had/studies/water-replan.json"
+        "project/had/studies/water-replan.json",
+        "project/had/studies/internal-opening-profiles.svg"
       ],
       "consumers": [
         "project/had/studies/current-house.mjs",
@@ -77,7 +83,9 @@
         "project/had/studies/service-interface-geometry.mjs",
         "project/had/studies/current-house-service-outputs.mjs",
         "project/had/studies/occupied-service-plate.mjs",
-        "project/had/studies/selected-service-plate.mjs"
+        "project/had/studies/selected-service-plate.mjs",
+        "project/had/studies/internal-opening-profiles.mjs",
+        "project/had/studies/internal-opening-profiles.d.mts"
       ],
       "inputReceipts": [
         "project/had/studies/receiver-selection.json",
@@ -98,7 +106,9 @@
         "project/str/studies/house-corner-rewind.json",
         "project/str/studies/reconciled-house-interface.json"
       ],
-      "authoredInputs": [],
+      "authoredInputs": [
+        "project/mat/studies/internal-opening-profile-inputs.json"
+      ],
       "receipts": [
         "project/had/studies/current-house-services.json",
         "project/ias/studies/workable-study-floor.json",
@@ -638,7 +648,9 @@
         "compiler/reference-house/current-design/inlet-known-gravity.ts",
         "compiler/reference-house/current-design/inlet-open-closed-outfall.ts",
         "compiler/reference-house/current-design/inlet-store-drain.ts",
-        "compiler/reference-house/current-design/inlet-store-drain-choice.ts"
+        "compiler/reference-house/current-design/inlet-store-drain-choice.ts",
+        "project/had/studies/internal-opening-profiles.mjs",
+        "project/had/studies/internal-opening-profiles.d.mts"
       ],
       "authoredInputs": [
         "compiler/reference-house/current-design/inlet-electrical-screen.ts",
@@ -1411,7 +1423,9 @@
       "decisions": [
         "project/owner-house-charter.md",
         "project/str/steel-precast-simplification.md",
-        "project/str/steel-precast-east-strip.md"
+        "project/str/steel-precast-east-strip.md",
+        "project/str/east-precast-product-brief.md",
+        "project/str/internal-opening-profiles.md"
       ],
       "authorRoots": [
         "compiler/reference-house/current-design/steel-precast-kernel.ts",
@@ -2952,6 +2966,26 @@
       ],
       "format": "map",
       "algorithm": "sha256"
+    },
+    {
+      "receipt": "project/had/studies/water-replan.json",
+      "location": [
+        "sources",
+        "internalOpeningMethod"
+      ],
+      "format": "path-and-blob",
+      "algorithm": "gitBlob",
+      "source": "project/had/studies/internal-opening-profiles.mjs"
+    },
+    {
+      "receipt": "project/mat/studies/whole-house-service-baseline.json",
+      "location": [
+        "basis",
+        "internalOpeningChoiceSource"
+      ],
+      "format": "path-and-blob",
+      "algorithm": "gitBlob",
+      "source": "project/mat/studies/internal-opening-profile-inputs.json"
     }
   ],
   "gitBlobs": {
@@ -2976,14 +3010,14 @@
     "project/had/studies/north-protective-return.mjs": "3a9ef1ab2babd302786cf2aad0dac7fe7eb9e1b0",
     "project/had/studies/open-north-loggia.json": "25faad2c4d40df2b7da7212f73808843a88d2f52",
     "project/had/studies/open-north-loggia.mjs": "88b2589aef8c5bc4816e08b911eafa845909f43b",
-    "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+    "project/had/studies/receiver-selection.json": "7fb58bd8524cade81ae95791877d7cde6f19c796",
     "project/had/studies/receiver-selection.mjs": "141b3dbc780ea0661c483278a090e0e6ec40023e",
     "project/had/studies/selected-service-interfaces.mjs": "712065e8dfefc0c2d357e232ca17bbed5a376ea2",
     "project/had/studies/selected-water-duties.mjs": "332755d589080661042af6491d0f23d7947829bf",
     "project/had/studies/service-apertures.mjs": "ecfe9aed698346a8a260ac6f0f35981717dd08c0",
     "project/had/studies/south-court-threshold.mjs": "d1067300b8513d5d98a76897e5bba87bbc7286c4",
-    "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
-    "project/had/studies/water-replan.mjs": "5525676d6cc2bb167eccd35249afaa6928142011",
+    "project/had/studies/water-replan.json": "b5697f0e509bd501fae2befd39aed5656b6415a4",
+    "project/had/studies/water-replan.mjs": "695963cba7877b7a5dc73900c62a3a16a8d34eb7",
     "project/had/water-replan-result.md": "fff4ce4ddef614e4f5912ffc1f7fe072319091ef",
     "project/ias/studies/bedroom4-wet-section.json": "2b9ca6642cf7baf330bbe36039241609355e892c",
     "project/ias/studies/fitted-wc-schedule.json": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
@@ -3011,8 +3045,8 @@
     "project/mat/studies/tempered-kitchen-air.json": "b18044acaec99caf00eab9a542fff78e510857c9",
     "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
     "project/mat/studies/whole-house-leakage-duty.json": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
-    "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
-    "project/mat/studies/whole-house-service-baseline.py": "e1c4e1a645ee707622c9bcc7a064fcd430715a63",
+    "project/mat/studies/whole-house-service-baseline.json": "1d7caaf8d02155b932d31daee543753cb7a7b520",
+    "project/mat/studies/whole-house-service-baseline.py": "c1ad775951223f1a1868704553da38e83b9e5737",
     "project/mra/studies/internal-leak-study.mjs": "13b386c13babd955150969cee325d30c9c441cb5",
     "project/oas/studies/north-export-occurrence.json": "5a0860a715688f8ef4eda3184fd8fe8bc26774b6",
     "project/rwt/rwt-06-finite-exit-map.md": "86f2166ab4db6f9f4d1a227f4d1293b4aea4a534",
@@ -3034,12 +3068,12 @@
     "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
     "project/str/studies/current-house-floor-closure.json": "402cec2347ab9bf4efd624e269918096a1e70f97",
     "project/str/studies/current-house-floor-closure.py": "98efe8a379a709399a9d89689495a40dfa18d443",
-    "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
-    "project/str/studies/current-house-grid.py": "abb96e665bdc4d1b900d73125acb3bde68ca0b0b",
+    "project/str/studies/current-house-grid.json": "9a4e5c58d6457e07f6ad888a1925751e924c4cb7",
+    "project/str/studies/current-house-grid.py": "00127983e5bd205eafcfaa5996698ffec3cfe1f5",
     "project/str/studies/current-house-guard-bracket.json": "1a771395a3d326e93a94f01e1f020499ebbee981",
-    "project/str/studies/current-house-head-actions.json": "0d5c8c0d67378b0acd1a7680053e3b0783045c7c",
+    "project/str/studies/current-house-head-actions.json": "18d04490b4309c34350907fed69260539670da06",
     "project/str/studies/current-house-head-actions.py": "6635d8b11ea9edf948583097ad674d7741d62bf1",
-    "project/str/studies/current-house-joined-foundation.json": "ffc3ccb68655eead7c7f56a8dd3179d7d8d6f7bc",
+    "project/str/studies/current-house-joined-foundation.json": "cd53c12d75f69c58e8cf637d9579b95722063d80",
     "project/str/studies/current-house-joined-foundation.py": "2dbd7d33959639f68bca70caf512165c54b88c37",
     "project/str/studies/current-house-lateral.json": "a3a4ae8393c14e04e874de02beebf901a4b87227",
     "project/str/studies/current-house-lateral.py": "afd974189c5dad52b21e4432131d56d9df623a43",
@@ -3058,7 +3092,7 @@
     "project/str/studies/open-loggia-support.py": "15a83176f8b1ad894d20eada0251d31fc1e0e025",
     "project/str/studies/p32-court-hold.json": "e4895257d44765754dc449a8b0c4e6c59ccd80dd",
     "project/str/studies/reconciled-corner-portals.json": "0fe6b9c2007cf5ea39b584cc2a2ac0568a0116be",
-    "project/str/studies/reconciled-house-interface.json": "4b680b7012bda54d4aff83da8f8718b3b191ea69",
+    "project/str/studies/reconciled-house-interface.json": "ffe9adeb6033a2d27b4f9fb0c75ab6b54eebbc10",
     "project/str/studies/reconciled-house-interface.py": "c4f0b0777a061c3b9dfc09ca3fa7895d99fd3b9c",
     "project/str/studies/current-house-bridge.py": "7562197dc35a2753c9e593a8e38199b148de7207",
     "project/str/studies/current-house-bridge.json": "aceadbc891a23f0dd5c4b2c49b0422881b44bd55",
@@ -3251,7 +3285,7 @@
     "project/str/studies/native_rc_cage_envelope.py": "da55f544c1431ff503a897fb2f10e9f31b759684",
     "project/str/studies/continuous-rc-closed-links-proof.json": "e5ae759e6dbd12c00025e004628086fade7df848",
     "project/had/house-vertical-profile-comparison.md": "5ee3ea06bbc74078bac03b7361f606bd1c0c2cd5",
-    "project/had/studies/house_vertical_profile.py": "9a7c4087c5f1a885c19e04abd67e4f6a84a2e5c3",
+    "project/had/studies/house_vertical_profile.py": "bd8f10a2dcad5e2eccaec5e75a83589e43bc19ed",
     "project/had/studies/house-vertical-profile.results.json": "f98cd4559dad7fa3638b4953e41f25c7a1904803",
     "project/had/studies/house-vertical-profile.svg": "fcad5781dd5d8278c737b04482500bb2ac02d7f7",
     "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
@@ -3309,7 +3343,7 @@
     "project/str/studies/roof-surface-pressure.svg": "03610ad976377889fb0d27bfaaa107b9cdce2099",
     "project/str/studies/roof_surface_pressure_proof.py": "c6de2ceb21f113e4672d870f3512754318b99c23",
     "project/str/studies/straight_frame_cage_proof.py": "04a03d0ec19f885e611cd1549d9d0a5fc2c4eeb1",
-    "compiler/reference-house/current-design/inlet-source-envelope.ts": "41df4d2592e68396427e5beb134b19b60f908553",
+    "compiler/reference-house/current-design/inlet-source-envelope.ts": "e5ec1559cc8215c21ebbf708adee3a690ac90a56",
     "project/had/studies/inlet-source-envelope.ts": "04791c290b094f44bd77187d82ba0b309c455707",
     "project/had/inlet-source-and-room-decision.md": "60c2f3c38881c4b00b5cc2e3cdf43c3e82bce6a8",
     "project/had/studies/inlet-source-envelope.results.json": "b5ea4f74cbbebf85db825b62d6ba95ce61b31ba0",
@@ -3619,7 +3653,7 @@
     "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
     "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
     "project/str/studies/steel-precast-comparison.ts": "950c9fd8912feabed9abea77333229f8e96bb62f",
-    "project/str/steel-precast-simplification.md": "74c58bfa327098f57db50f59fd69e3655adce995",
+    "project/str/steel-precast-simplification.md": "99c95be1f73e58e69e9796059b3c2f38d3f6aa4c",
     "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
     "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
     "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
@@ -3689,10 +3723,17 @@
     "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
     "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
     "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b",
-    "project/str/steel-precast-east-strip.md": "3696e0c74e52dc95ed193a42e765f1bcdbca9e17",
+    "project/str/steel-precast-east-strip.md": "22d428a5dbe26a9981657d3146b80bca294e307f",
     "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
     "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
     "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
-    "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1"
+    "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+    "project/had/studies/internal-opening-profiles.mjs": "283e589c7c186a5edb91d68a43aad7590fd17b16",
+    "project/had/studies/internal-opening-profiles.d.mts": "264e592441bb913e84995a3b0a20936a721b92cb",
+    "project/had/studies/internal-opening-profile-view.mjs": "40c4545998432cc7f2ed2f232226e0f71d73feee",
+    "project/mat/studies/internal-opening-profile-inputs.json": "e05074c4ce5b121528fa2a05baf49bc418e46cb8",
+    "project/had/studies/internal-opening-profiles.svg": "2ef4ae07ea92f5d7fb744707cdbffdd69eb80299",
+    "project/str/east-precast-product-brief.md": "4a3d341eb3103f0ee2951f7da23e158a8631ea08",
+    "project/str/internal-opening-profiles.md": "4cb27c77694dd6740df6d1e6789b6aca114e15d2"
   }
 }

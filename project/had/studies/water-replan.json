@@ -7,8 +7,12 @@
     },
     "services": {
       "path": "project/mat/studies/whole-house-service-baseline.json",
-      "blob": "049161ebac29b24e0acc7d8085302fca906fe9d2",
-      "projectionSha256": "3854b83ddfe3b34cca23073af6aa3bb9897764d517440128988adf95b0138a7d"
+      "blob": "1d7caaf8d02155b932d31daee543753cb7a7b520",
+      "projectionSha256": "ca8a0e14e7105ea28c61af5298239826022e3fee4ca8d0a0f9cdcd63f9aaf394"
+    },
+    "internalOpeningMethod": {
+      "path": "project/had/studies/internal-opening-profiles.mjs",
+      "blob": "283e589c7c186a5edb91d68a43aad7590fd17b16"
     }
   },
   "model": {
@@ -568,10 +572,6 @@
           [
             8250,
             9150
-          ],
-          [
-            10450,
-            11350
           ]
         ],
         "structuralCore": [
@@ -4443,8 +4443,8 @@
     "servicesProjection": {
       "source": {
         "path": "project/mat/studies/whole-house-service-baseline.json",
-        "blob": "049161ebac29b24e0acc7d8085302fca906fe9d2",
-        "projectionSha256": "3854b83ddfe3b34cca23073af6aa3bb9897764d517440128988adf95b0138a7d"
+        "blob": "1d7caaf8d02155b932d31daee543753cb7a7b520",
+        "projectionSha256": "ca8a0e14e7105ea28c61af5298239826022e3fee4ca8d0a0f9cdcd63f9aaf394"
       },
       "keyedFieldsEqual": true,
       "method": "Exact full canonical object import, no numeric whitelist or local copied service inventory."
@@ -4497,7 +4497,7 @@
           "doorMode": "Roomdoor closed before deployingplatform where required; firstopening/closing/carrying and actualframe mustqualify separately. No furnituremoved and no standingonfixtures is credited bythis platformtest."
         }
       ],
-      "sourceBlob": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "sourceBlob": "1d7caaf8d02155b932d31daee543753cb7a7b520",
       "fields": [
         "interfaces.architecturalServices.plant.cylinder",
         "interfaces.architecturalServices.emitters",
@@ -4549,8 +4549,8 @@
     "servicesInterface": {
       "source": {
         "path": "project/mat/studies/whole-house-service-baseline.json",
-        "blob": "049161ebac29b24e0acc7d8085302fca906fe9d2",
-        "projectionSha256": "3854b83ddfe3b34cca23073af6aa3bb9897764d517440128988adf95b0138a7d"
+        "blob": "1d7caaf8d02155b932d31daee543753cb7a7b520",
+        "projectionSha256": "ca8a0e14e7105ea28c61af5298239826022e3fee4ca8d0a0f9cdcd63f9aaf394"
       },
       "emitters": [
         {
@@ -13242,6 +13242,1184 @@
       "rule": "Historical−30 DPC remains behind the new shoe/cavitytray/portalcollar. Actual15crests control; quiet−35+25splash+25tolerance. No oldDPC relabelling or certified first harm. Materials/seams/endclosures/anchors remain RWT/MAT/OAS.",
       "activationReferenceZ": -95
     },
+    "internalArchControls": {
+      "status": "Explicit joined HAD reference geometry; no masonry capacity or classified closure acceptance.",
+      "head": 2850,
+      "spring": 2550,
+      "rise": 300,
+      "radialRing": 215,
+      "actualRadialFinish": 27,
+      "plantAxisY": 3700,
+      "upperRCUnderside": 3170,
+      "ringCrown": 3065,
+      "ringToSlabReserve": 105,
+      "plant": {
+        "rawSpan": 1275,
+        "centre": 10287.5,
+        "fullPacketPlanX": [
+          10190,
+          10510
+        ],
+        "minimumFinishedIntrados": 2791.4500247953365
+      },
+      "elbowOutsideArch": {
+        "plan": [
+          10050,
+          2900,
+          600,
+          600
+        ],
+        "fullZ": [
+          2815,
+          3075
+        ],
+        "planReserveToWallSouthFace": 103,
+        "topReserveTo3100Ceiling": 25
+      },
+      "spine": {
+        "rawSpan": 900,
+        "centre": 3200,
+        "fullPacketPlanY": [
+          3040,
+          3360
+        ],
+        "minimumFinishedIntrados": 2794.3104329448283
+      },
+      "requiredFinishedIntrados": 2680,
+      "rejectedTurnY3000": {
+        "fullPacketPlanY": [
+          2840,
+          3160
+        ],
+        "minimumFinishedIntrados": 2649.658928121694
+      },
+      "lowProfile": "SeparateZ2500 crossings through retained3700arch and9300spine atY3200; normal2945corner lies wholly south of the wall.300shoulders keep completeband43fromfinishedwall."
+    },
+    "internalOpeningProfiles": {
+      "schema": "had-internal-opening-profiles/1",
+      "datum": "storey-local-Z with explicit source storey and host structural floor top",
+      "sourceFloorScope": "Occupied RC reference. No steel nominal end/camber datum is an admitted masonry bedding surface.",
+      "profiles": [
+        {
+          "id": "CLOAK",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "cloak-east",
+          "alongAxis": 1,
+          "wallAxisMm": 4800,
+          "roughIntervalMm": [
+            1700,
+            2500
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2700,
+          "springLocalMm": 2400,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            4730,
+            4870
+          ],
+          "ringCrownLocalMm": 2915,
+          "hostJambPlanWidthsMm": [
+            500,
+            150
+          ],
+          "radialSideExtensionMm": 206.39999999999998,
+          "ringNeedsReturnOrJunctionUnion": true,
+          "crossoverId": null,
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "STUDY",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "study-L-north",
+          "alongAxis": 0,
+          "wallAxisMm": 3247.5,
+          "roughIntervalMm": [
+            1350,
+            2250
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            3177.5,
+            3317.5
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            1350,
+            567.5
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "STUDY",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "GUEST-WC",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "wc-north",
+          "alongAxis": 0,
+          "wallAxisMm": 2650,
+          "roughIntervalMm": [
+            7650,
+            8550
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            30,
+            27
+          ],
+          "coreIntervalMm": [
+            2580,
+            2720
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            450,
+            750
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "GUEST-WC",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "PLANT",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "service-spine",
+          "alongAxis": 1,
+          "wallAxisMm": 9300,
+          "roughIntervalMm": [
+            2750,
+            3650
+          ],
+          "profileSource": "east-water-controls",
+          "headLocalMm": 2850,
+          "springLocalMm": 2550,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            9230,
+            9370
+          ],
+          "ringCrownLocalMm": 3065,
+          "hostJambPlanWidthsMm": [
+            2750,
+            4640
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "PLANT",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "UTILITY",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "utility-north",
+          "alongAxis": 0,
+          "wallAxisMm": 2550,
+          "roughIntervalMm": [
+            10250,
+            11150
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            2480,
+            2620
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            950,
+            850
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "utility-north",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "PLANT-SERVICE",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "plant-intermediate-arch",
+          "alongAxis": 0,
+          "wallAxisMm": 3700,
+          "roughIntervalMm": [
+            9650,
+            10925
+          ],
+          "profileSource": "east-water-controls",
+          "headLocalMm": 2850,
+          "springLocalMm": 2550,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            3630,
+            3770
+          ],
+          "ringCrownLocalMm": 3065,
+          "hostJambPlanWidthsMm": [
+            350,
+            1075
+          ],
+          "radialSideExtensionMm": 165.6657223796034,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "plant-intermediate",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "LIVING",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "rear-west",
+          "alongAxis": 0,
+          "wallAxisMm": 8852.5,
+          "roughIntervalMm": [
+            3100,
+            4000
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            8782.5,
+            8922.5
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            3100,
+            377.5
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "living-arch",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "KITCHEN",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "rear-east",
+          "alongAxis": 0,
+          "wallAxisMm": 8290,
+          "roughIntervalMm": [
+            8250,
+            9150
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            8182.5,
+            8397.5
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            697.5,
+            2850
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "kitchen-arch",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "FD-WEST-CROSS",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "protected-west-cross",
+          "alongAxis": 0,
+          "wallAxisMm": 4250,
+          "roughIntervalMm": [
+            2971.5,
+            3820.5
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            4200,
+            4300
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            154,
+            0
+          ],
+          "radialSideExtensionMm": 202.66635578612528,
+          "ringNeedsReturnOrJunctionUnion": true,
+          "crossoverId": "FD-WEST-CROSS",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "FD-EAST-CROSS",
+          "level": "GROUND",
+          "levelIndex": 0,
+          "wallId": "protected-east-cross",
+          "alongAxis": 0,
+          "wallAxisMm": 4250,
+          "roughIntervalMm": [
+            8241.25,
+            9141.25
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 0,
+          "hostStructuralFloorTopMm": -180,
+          "rawBottomLocalMm": -180,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            4200,
+            4300
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            228.75,
+            228.75
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "FD-EAST-CROSS",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "BED2",
+          "level": "FIRST",
+          "levelIndex": 1,
+          "wallId": "bed2-north-main",
+          "alongAxis": 0,
+          "wallAxisMm": 2650,
+          "roughIntervalMm": [
+            3450,
+            4350
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 3450,
+          "hostStructuralFloorTopMm": 3370,
+          "rawBottomLocalMm": -80,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            2580,
+            2720
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            632.5,
+            450
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "BED2",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "BED3",
+          "level": "FIRST",
+          "levelIndex": 1,
+          "wallId": "bed3-north-main",
+          "alongAxis": 0,
+          "wallAxisMm": 2650,
+          "roughIntervalMm": [
+            8250,
+            9150
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 3450,
+          "hostStructuralFloorTopMm": 3370,
+          "rawBottomLocalMm": -80,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            2580,
+            2720
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            1050,
+            150
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": true,
+          "crossoverId": "BED3",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "FAMILY-BATH",
+          "level": "FIRST",
+          "levelIndex": 1,
+          "wallId": "wet-spine",
+          "alongAxis": 1,
+          "wallAxisMm": 9300,
+          "roughIntervalMm": [
+            5450,
+            6350
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 3450,
+          "hostStructuralFloorTopMm": 3370,
+          "rawBottomLocalMm": -80,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            9230,
+            9370
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            2800,
+            150
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": true,
+          "crossoverId": "FAMILY-BATH",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "BED4",
+          "level": "FIRST",
+          "levelIndex": 1,
+          "wallId": "rear-west",
+          "alongAxis": 0,
+          "wallAxisMm": 8852.5,
+          "roughIntervalMm": [
+            3100,
+            4000
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 3450,
+          "hostStructuralFloorTopMm": 3370,
+          "rawBottomLocalMm": -80,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            8782.5,
+            8922.5
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            197.5,
+            377.5
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": true,
+          "crossoverId": "BED4",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "PRINCIPAL",
+          "level": "FIRST",
+          "levelIndex": 1,
+          "wallId": "rear-east",
+          "alongAxis": 0,
+          "wallAxisMm": 8290,
+          "roughIntervalMm": [
+            8250,
+            9150
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 3450,
+          "hostStructuralFloorTopMm": 3370,
+          "rawBottomLocalMm": -80,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            8182.5,
+            8397.5
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            697.5,
+            150
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": true,
+          "crossoverId": "PRINCIPAL",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "REAR-ENSUITE",
+          "level": "FIRST",
+          "levelIndex": 1,
+          "wallId": "rear-wet-east",
+          "alongAxis": 1,
+          "wallAxisMm": 2902.5,
+          "roughIntervalMm": [
+            10350,
+            11250
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 3450,
+          "hostStructuralFloorTopMm": 3370,
+          "rawBottomLocalMm": -80,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            27,
+            27
+          ],
+          "coreIntervalMm": [
+            2832.5,
+            2972.5
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            1497.5,
+            750
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "rear-ensuite",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        },
+        {
+          "id": "PRINCIPAL-ENSUITE",
+          "level": "FIRST",
+          "levelIndex": 1,
+          "wallId": "rear-east-principal",
+          "alongAxis": 0,
+          "wallAxisMm": 8290,
+          "roughIntervalMm": [
+            9900,
+            10800
+          ],
+          "profileSource": "authored",
+          "headLocalMm": 2800,
+          "springLocalMm": 2500,
+          "riseMm": 300,
+          "radialRingMm": 215,
+          "rawBottomRule": "host-structural-floor-top",
+          "sourceStoreyFFLMm": 3450,
+          "hostStructuralFloorTopMm": 3370,
+          "rawBottomLocalMm": -80,
+          "finishedSillLocalMm": 0,
+          "faceFinishMm": [
+            30,
+            27
+          ],
+          "coreIntervalMm": [
+            8182.5,
+            8397.5
+          ],
+          "ringCrownLocalMm": 3015,
+          "hostJambPlanWidthsMm": [
+            600,
+            1200
+          ],
+          "radialSideExtensionMm": 198.46153846153845,
+          "ringNeedsReturnOrJunctionUnion": false,
+          "crossoverId": "principal-ensuite",
+          "rawGeometrySelected": true,
+          "physicalArchSupportAccepted": false,
+          "netMasonryInventoryAccepted": false
+        }
+      ],
+      "retired": [
+        {
+          "id": "FORMER-PANTRY",
+          "level": "GROUND",
+          "wallId": "rear-east",
+          "formerRoughIntervalMm": [
+            10450,
+            11350
+          ],
+          "disposition": "retired-infill",
+          "priorRawHeightKnown": false,
+          "netAddedMasonryQuantity": null,
+          "reason": "Former pantry and leaf removed; opening faces136mm blind strip. Retain full wall; kitchen-side larder approach is separate.",
+          "structuralResistanceAccepted": false
+        }
+      ],
+      "crossoverChecks": [
+        {
+          "id": "FD-WEST-CROSS",
+          "openingId": "FD-WEST-CROSS",
+          "packetAlongMm": [
+            3230,
+            3550
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2739.0959148806596
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2739.0959148806596
+            }
+          ],
+          "minimumReserveMm": 59.09591488065962,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "FD-EAST-CROSS",
+          "openingId": "FD-EAST-CROSS",
+          "packetAlongMm": [
+            8531.25,
+            8851.25
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "PLANT",
+          "openingId": "PLANT",
+          "packetAlongMm": [
+            3040,
+            3360
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2794.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2794.3104329448283
+            }
+          ],
+          "minimumReserveMm": 114.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "plant-intermediate",
+          "openingId": "PLANT-SERVICE",
+          "packetAlongMm": [
+            10190,
+            10510
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2791.4500247953365
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2791.4500247953365
+            }
+          ],
+          "minimumReserveMm": 111.4500247953365,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "utility-north",
+          "openingId": "UTILITY",
+          "packetAlongMm": [
+            10540,
+            10860
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "STUDY",
+          "openingId": "STUDY",
+          "packetAlongMm": [
+            1640,
+            1960
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "GUEST-WC",
+          "openingId": "GUEST-WC",
+          "packetAlongMm": [
+            7940,
+            8260
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2741.1096709128246
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 61.10967091282464,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "kitchen-arch",
+          "openingId": "KITCHEN",
+          "packetAlongMm": [
+            8540,
+            8860
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "FAMILY-BATH",
+          "openingId": "FAMILY-BATH",
+          "packetAlongMm": [
+            5740,
+            6060
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "BED2",
+          "openingId": "BED2",
+          "packetAlongMm": [
+            3740,
+            4060
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "BED3",
+          "openingId": "BED3",
+          "packetAlongMm": [
+            8540,
+            8860
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "BED4",
+          "openingId": "BED4",
+          "packetAlongMm": [
+            3390,
+            3710
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "rear-ensuite",
+          "openingId": "REAR-ENSUITE",
+          "packetAlongMm": [
+            10640,
+            10960
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "PRINCIPAL",
+          "openingId": "PRINCIPAL",
+          "packetAlongMm": [
+            8540,
+            8860
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 64.31043294482834,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "principal-ensuite",
+          "openingId": "PRINCIPAL-ENSUITE",
+          "packetAlongMm": [
+            10190,
+            10510
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2741.1096709128246
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2744.3104329448283
+            }
+          ],
+          "minimumReserveMm": 61.10967091282464,
+          "actualSupportFireAndClosureAccepted": false
+        },
+        {
+          "id": "living-arch",
+          "openingId": "LIVING",
+          "packetAlongMm": [
+            3340,
+            3660
+          ],
+          "bandLocalMm": [
+            2370,
+            2630
+          ],
+          "requiredIntradosLocalMm": 2680,
+          "faces": [
+            {
+              "face": 0,
+              "minimumIntradosLocalMm": 2722.3295377348977
+            },
+            {
+              "face": 1,
+              "minimumIntradosLocalMm": 2722.3295377348977
+            }
+          ],
+          "minimumReserveMm": 42.32953773489771,
+          "actualSupportFireAndClosureAccepted": false
+        }
+      ],
+      "rawGeometrySelected": true,
+      "physicalArchSupportAccepted": false,
+      "netMasonryInventoryAccepted": false
+    },
     "outerServiceArch": {
       "sourceOpening": "east-outdoor-water-portal",
       "rawY": [
@@ -15465,6 +16643,772 @@
         "parkedSofaToPlatformReserve": 45.5
       },
       "sourceOrder": "Servicesownsvalues; HADimportsimmutableobject. Finalsourceequivalence comparesrelevantgeometryonly, excludingcommit-pinmetadata. NoHADcommitaddedasfakeparent.",
+      "internalOpeningChoices": {
+        "schema": "internal-opening-profile-choices/1",
+        "rawBottomRule": "host-structural-floor-top",
+        "finishedSillLocalMm": 0,
+        "choices": [
+          {
+            "id": "CLOAK",
+            "level": 0,
+            "wallId": "cloak-east",
+            "roughIntervalMm": [
+              1700,
+              2500
+            ],
+            "crossoverId": null,
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2700,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "STUDY",
+            "level": 0,
+            "wallId": "study-L-north",
+            "roughIntervalMm": [
+              1350,
+              2250
+            ],
+            "crossoverId": "STUDY",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "GUEST-WC",
+            "level": 0,
+            "wallId": "wc-north",
+            "roughIntervalMm": [
+              7650,
+              8550
+            ],
+            "crossoverId": "GUEST-WC",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PLANT",
+            "level": 0,
+            "wallId": "service-spine",
+            "roughIntervalMm": [
+              2750,
+              3650
+            ],
+            "crossoverId": "PLANT",
+            "disposition": "active",
+            "profileSource": "east-water-controls"
+          },
+          {
+            "id": "UTILITY",
+            "level": 0,
+            "wallId": "utility-north",
+            "roughIntervalMm": [
+              10250,
+              11150
+            ],
+            "crossoverId": "utility-north",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PLANT-SERVICE",
+            "level": 0,
+            "wallId": "plant-intermediate-arch",
+            "roughIntervalMm": [
+              9650,
+              10925
+            ],
+            "crossoverId": "plant-intermediate",
+            "disposition": "active",
+            "profileSource": "east-water-controls"
+          },
+          {
+            "id": "LIVING",
+            "level": 0,
+            "wallId": "rear-west",
+            "roughIntervalMm": [
+              3100,
+              4000
+            ],
+            "crossoverId": "living-arch",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "KITCHEN",
+            "level": 0,
+            "wallId": "rear-east",
+            "roughIntervalMm": [
+              8250,
+              9150
+            ],
+            "crossoverId": "kitchen-arch",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "FORMER-PANTRY",
+            "level": 0,
+            "wallId": "rear-east",
+            "roughIntervalMm": [
+              10450,
+              11350
+            ],
+            "crossoverId": null,
+            "disposition": "retired-infill",
+            "reason": "Former pantry and leaf removed; opening faces136mm blind strip. Retain full wall; kitchen-side larder approach is separate."
+          },
+          {
+            "id": "FD-WEST-CROSS",
+            "level": 0,
+            "wallId": "protected-west-cross",
+            "roughIntervalMm": [
+              2971.5,
+              3820.5
+            ],
+            "crossoverId": "FD-WEST-CROSS",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "FD-EAST-CROSS",
+            "level": 0,
+            "wallId": "protected-east-cross",
+            "roughIntervalMm": [
+              8241.25,
+              9141.25
+            ],
+            "crossoverId": "FD-EAST-CROSS",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "BED2",
+            "level": 1,
+            "wallId": "bed2-north-main",
+            "roughIntervalMm": [
+              3450,
+              4350
+            ],
+            "crossoverId": "BED2",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "BED3",
+            "level": 1,
+            "wallId": "bed3-north-main",
+            "roughIntervalMm": [
+              8250,
+              9150
+            ],
+            "crossoverId": "BED3",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "FAMILY-BATH",
+            "level": 1,
+            "wallId": "wet-spine",
+            "roughIntervalMm": [
+              5450,
+              6350
+            ],
+            "crossoverId": "FAMILY-BATH",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "BED4",
+            "level": 1,
+            "wallId": "rear-west",
+            "roughIntervalMm": [
+              3100,
+              4000
+            ],
+            "crossoverId": "BED4",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PRINCIPAL",
+            "level": 1,
+            "wallId": "rear-east",
+            "roughIntervalMm": [
+              8250,
+              9150
+            ],
+            "crossoverId": "PRINCIPAL",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "REAR-ENSUITE",
+            "level": 1,
+            "wallId": "rear-wet-east",
+            "roughIntervalMm": [
+              10350,
+              11250
+            ],
+            "crossoverId": "rear-ensuite",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          },
+          {
+            "id": "PRINCIPAL-ENSUITE",
+            "level": 1,
+            "wallId": "rear-east-principal",
+            "roughIntervalMm": [
+              9900,
+              10800
+            ],
+            "crossoverId": "principal-ensuite",
+            "disposition": "active",
+            "profileSource": "authored",
+            "headLocalMm": 2800,
+            "riseMm": 300,
+            "radialRingMm": 215
+          }
+        ],
+        "crossovers": [
+          {
+            "id": "FD-WEST-CROSS",
+            "level": 0,
+            "xy": [
+              3390,
+              4250
+            ],
+            "orientation": "y",
+            "rough": [
+              2971.5,
+              3820.5
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              258.5,
+              270.5
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "FD-EAST-CROSS",
+            "level": 0,
+            "xy": [
+              8691.25,
+              4250
+            ],
+            "orientation": "y",
+            "rough": [
+              8241.25,
+              9141.25
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "PLANT",
+            "level": 0,
+            "xy": [
+              9300,
+              3200
+            ],
+            "orientation": "x",
+            "rough": [
+              2750,
+              3650
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "plant-intermediate",
+            "level": 0,
+            "xy": [
+              10350,
+              3700
+            ],
+            "orientation": "y",
+            "rough": [
+              9650,
+              10925
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              540,
+              415
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "utility-north",
+            "level": 0,
+            "xy": [
+              10700,
+              2550
+            ],
+            "orientation": "y",
+            "rough": [
+              10250,
+              11150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "STUDY",
+            "level": 0,
+            "xy": [
+              1800,
+              3247.5
+            ],
+            "orientation": "y",
+            "rough": [
+              1350,
+              2250
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "GUEST-WC",
+            "level": 0,
+            "xy": [
+              8100,
+              2650
+            ],
+            "orientation": "y",
+            "rough": [
+              7650,
+              8550
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "kitchen-arch",
+            "level": 0,
+            "xy": [
+              8700,
+              8290
+            ],
+            "orientation": "y",
+            "rough": [
+              8250,
+              9150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "FAMILY-BATH",
+            "level": 1,
+            "xy": [
+              9300,
+              5900
+            ],
+            "orientation": "x",
+            "rough": [
+              5450,
+              6350
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "BED2",
+            "level": 1,
+            "xy": [
+              3900,
+              2650
+            ],
+            "orientation": "y",
+            "rough": [
+              3450,
+              4350
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "BED3",
+            "level": 1,
+            "xy": [
+              8700,
+              2650
+            ],
+            "orientation": "y",
+            "rough": [
+              8250,
+              9150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "BED4",
+            "level": 1,
+            "xy": [
+              3550,
+              8852.5
+            ],
+            "orientation": "y",
+            "rough": [
+              3100,
+              4000
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "rear-ensuite",
+            "level": 1,
+            "xy": [
+              2902.5,
+              10800
+            ],
+            "orientation": "x",
+            "rough": [
+              10350,
+              11250
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "PRINCIPAL",
+            "level": 1,
+            "xy": [
+              8700,
+              8290
+            ],
+            "orientation": "y",
+            "rough": [
+              8250,
+              9150
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "principal-ensuite",
+            "level": 1,
+            "xy": [
+              10350,
+              8290
+            ],
+            "orientation": "y",
+            "rough": [
+              9900,
+              10800
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              5820,
+              6080
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 5800,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              290,
+              290
+            ],
+            "requiredIntradosMinimum": 6130,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          },
+          {
+            "id": "living-arch",
+            "level": 0,
+            "xy": [
+              3500,
+              8852.5
+            ],
+            "orientation": "y",
+            "rough": [
+              3100,
+              4000
+            ],
+            "bandWidth": 320,
+            "bandHeight": 260,
+            "completeDoorAssemblyMaximum": 2250,
+            "trimAllowance": 70,
+            "bandZ": [
+              2370,
+              2630
+            ],
+            "panelThickness": 20,
+            "finishedUnderside": 2350,
+            "clearAboveAssemblyAndTrim": 30,
+            "ceilingLossFrom3100": 750,
+            "roughSideReserves": [
+              240,
+              340
+            ],
+            "requiredIntradosMinimum": 2680,
+            "scope": "Explicit lower crossover through independent classified upperclosure, not archcore. Actual intrados≥2680 across320 on BOTHfaces; support/fire/weather/thermal details unearned. Door2250+70trim stays below2350 finishedcover by30.750 local ceiling cost is real."
+          }
+        ]
+      },
       "eastWaterJoin": {
         "status": "Proposed full Services plant reservation for the joined HAD east-water hypothesis. No source adoption or MAT-SERVICES completion.",
         "source": "project/mat/studies/east-water-plant.json",
@@ -15887,11 +17831,36 @@
             ],
             [
               3500,
+              8602.5,
+              2945
+            ],
+            [
+              3500,
+              8602.5,
+              2500
+            ],
+            [
+              3500,
+              8852.5,
+              2500
+            ],
+            [
+              3500,
+              9102.5,
+              2500
+            ],
+            [
+              3500,
+              9102.5,
+              2945
+            ],
+            [
+              3500,
               9200,
               2945
             ]
           ],
-          "profileLengthMM": 18090,
+          "profileLengthMM": 18980,
           "profileRule": "Separate low2500 crossings at retained3700arch and9300spine; full300shoulders, normal2945corner whollysouthofwall. Actual1275/900arches with27radialfinish checked. No packet through a solid westpier."
         },
         "checks": {
@@ -16343,59 +18312,6 @@
         "siteAccepted": false,
         "accessClassAccepted": false
       }
-    },
-    "internalArchControls": {
-      "status": "Explicit joined HAD reference geometry; no masonry capacity or classified closure acceptance.",
-      "head": 2850,
-      "spring": 2550,
-      "rise": 300,
-      "radialRing": 215,
-      "actualRadialFinish": 27,
-      "plantAxisY": 3700,
-      "upperRCUnderside": 3170,
-      "ringCrown": 3065,
-      "ringToSlabReserve": 105,
-      "plant": {
-        "rawSpan": 1275,
-        "centre": 10287.5,
-        "fullPacketPlanX": [
-          10190,
-          10510
-        ],
-        "minimumFinishedIntrados": 2791.4500247953365
-      },
-      "elbowOutsideArch": {
-        "plan": [
-          10050,
-          2900,
-          600,
-          600
-        ],
-        "fullZ": [
-          2815,
-          3075
-        ],
-        "planReserveToWallSouthFace": 103,
-        "topReserveTo3100Ceiling": 25
-      },
-      "spine": {
-        "rawSpan": 900,
-        "centre": 3200,
-        "fullPacketPlanY": [
-          3040,
-          3360
-        ],
-        "minimumFinishedIntrados": 2794.3104329448283
-      },
-      "requiredFinishedIntrados": 2680,
-      "rejectedTurnY3000": {
-        "fullPacketPlanY": [
-          2840,
-          3160
-        ],
-        "minimumFinishedIntrados": 2649.658928121694
-      },
-      "lowProfile": "SeparateZ2500 crossings through retained3700arch and9300spine atY3200; normal2945corner lies wholly south of the wall.300shoulders keep completeband43fromfinishedwall."
     },
     "plantReferenceDoor": {
       "status": "Explicit geometric reference only, not a classified/installed doorset or universal person proof.",

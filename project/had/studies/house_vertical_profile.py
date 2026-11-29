@@ -213,6 +213,25 @@ def derive_profile(case,source):
             arches.append({'id':level+'/'+row['id'],'wall':row['wall'],'sourceDatum':'storey-local','outputDatum':'source-ground',
                            'sourceStoreyFFLMm':storey_ffl[level],'raisedStoreyFFLMm':storey_ffl[level]+z,
                            'datumsMm':datums,'role':'Absolute source-ground Z from storey-local opening datums and raised storey FFL; ring/support/weather applicability remains open'})
+    internal=h.get('internalOpeningProfiles')
+    if not internal or internal.get('schema')!='had-internal-opening-profiles/1':
+        raise ValueError('Current explicit internal opening profiles are required')
+    internal_profiles=[]
+    for row in internal['profiles']:
+        level=row['level']
+        if level not in storey_ffl or row['sourceStoreyFFLMm']!=storey_ffl[level] or row['rawBottomRule']!='host-structural-floor-top':
+            raise ValueError('Stale internal opening floor datum')
+        candidate_ffl=storey_ffl[level]+z
+        host_top=g['dryRC'][1] if level=='GROUND' else floor['top']+z
+        datums={'sill':candidate_ffl+row['finishedSillLocalMm'],
+                'spring':candidate_ffl+row['springLocalMm'],
+                'head':candidate_ffl+row['headLocalMm'],'rawBottom':host_top}
+        internal_profiles.append({'id':level+'/internal/'+row['id'],'wall':row['wallId'],
+            'sourceStoreyFFLMm':storey_ffl[level],'raisedStoreyFFLMm':candidate_ffl,
+            'sourceRawBottomLocalMm':row['rawBottomLocalMm'],'rawBottomLocalMm':host_top-candidate_ffl,
+            'rawBottomRule':row['rawBottomRule'],'hostStructuralFloorTopMm':host_top,'datumsMm':datums,
+            'role':'Actual candidate floor top controls rough threshold; finished sill remains at occupied FFL. Source RC reference only, not a steel bedding or net masonry acceptance.',
+            'physicalArchSupportAccepted':False,'netMasonryInventoryAccepted':False})
     portal=h['insulatedPortal']
     exposed_top=min(g['ffl'],floor['bottom']+z)
     exposed=max(0,exposed_top-grade)
@@ -244,7 +263,7 @@ def derive_profile(case,source):
             'waterstop':{'sourceReferenceIntervalMm':lateral['capillarySplice']['plateZ'],'candidateConceptIntervalMm':g['mineralCourse'],'candidateConceptIsNativeDPCRelocation':False,
                          'oldColumnCutRetained':False,
                          'status':'Full mineral-course separation below the dry slab; no inherited20mm column joint, through-bar, mineral bearing/shear/uplift, thermal or air/water acceptance'},
-            'arches':arches,'roof':{'coherentWeatherProfile':None,'wholeHouseWeatherHeightAboveAuthoredGradeMm':None,'historicalNominalEaveMm':int(h['exterior']['source'].split('from')[1].split(';')[0]),'assemblyDatums':roof_rows,'owner':'Joined ROF/MAT/HAD/STR assembly gate'},
+            'arches':arches,'internalOpeningProfiles':internal_profiles,'roof':{'coherentWeatherProfile':None,'wholeHouseWeatherHeightAboveAuthoredGradeMm':None,'historicalNominalEaveMm':int(h['exterior']['source'].split('from')[1].split(';')[0]),'assemblyDatums':roof_rows,'owner':'Joined ROF/MAT/HAD/STR assembly gate'},
             'heights':{'firstAboveAuthoredGradeMm':first-grade,'atticDatumAboveAuthoredGradeMm':attic-grade,'actualLowestAdjacentGroundMm':None,'regulatoryHeightOrSiteAccepted':False},
             'approaches':native['approaches'],'groundQuantityReceipt':native['quantities'],'spineSection':{'coreWidthMm':next(w for w in h['groundWalls'] if w['id']=='service-spine')['structuralCore'][1]-next(w for w in h['groundWalls'] if w['id']=='service-spine')['structuralCore'][0],'coldGirderWidthMm':json.loads(source['raw']['project/str/studies/current-house-grid.json'])['girders']['spine']['width'],'coldGirderZMm':json.loads(source['raw']['project/str/studies/current-house-grid.json'])['girders']['spine']['z'],'wallBaseAboveDryRCMm':g['dryRC'][1]},'wind':{'appliedRaisedPressure':None,'occlusionAccepted':False,'exposedGradeToFFLEnvelopeMm':exposed,'occlusionEnvelopeMm':[grade,exposed_top]},
             'diagnostics':diagnostics,'groundDiagnostics':native['diagnostics'],'groundHolds':native['holds'],'groundInvalidatedEvidence':native['invalidatedEvidence'],'forceReplay':{'raisedCaseSolved':False,'old52HeadActionsReusable':False,'oldMemberStiffnessReusable':False,'oldRoofPressureReusable':False,'groundVerticalConsumer':'vertical_rc_floor.py baseline0 only; rebuild actual endpoints/offsets/loads before raised use'},

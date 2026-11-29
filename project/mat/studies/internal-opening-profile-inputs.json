@@ -1,0 +1,268 @@
+{
+  "schema": "internal-opening-profile-choices/1",
+  "rawBottomRule": "host-structural-floor-top",
+  "finishedSillLocalMm": 0,
+  "choices": [
+    {
+      "id": "CLOAK",
+      "level": 0,
+      "wallId": "cloak-east",
+      "roughIntervalMm": [
+        1700,
+        2500
+      ],
+      "crossoverId": null,
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2700,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "STUDY",
+      "level": 0,
+      "wallId": "study-L-north",
+      "roughIntervalMm": [
+        1350,
+        2250
+      ],
+      "crossoverId": "STUDY",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "GUEST-WC",
+      "level": 0,
+      "wallId": "wc-north",
+      "roughIntervalMm": [
+        7650,
+        8550
+      ],
+      "crossoverId": "GUEST-WC",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "PLANT",
+      "level": 0,
+      "wallId": "service-spine",
+      "roughIntervalMm": [
+        2750,
+        3650
+      ],
+      "crossoverId": "PLANT",
+      "disposition": "active",
+      "profileSource": "east-water-controls"
+    },
+    {
+      "id": "UTILITY",
+      "level": 0,
+      "wallId": "utility-north",
+      "roughIntervalMm": [
+        10250,
+        11150
+      ],
+      "crossoverId": "utility-north",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "PLANT-SERVICE",
+      "level": 0,
+      "wallId": "plant-intermediate-arch",
+      "roughIntervalMm": [
+        9650,
+        10925
+      ],
+      "crossoverId": "plant-intermediate",
+      "disposition": "active",
+      "profileSource": "east-water-controls"
+    },
+    {
+      "id": "LIVING",
+      "level": 0,
+      "wallId": "rear-west",
+      "roughIntervalMm": [
+        3100,
+        4000
+      ],
+      "crossoverId": "living-arch",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "KITCHEN",
+      "level": 0,
+      "wallId": "rear-east",
+      "roughIntervalMm": [
+        8250,
+        9150
+      ],
+      "crossoverId": "kitchen-arch",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "FORMER-PANTRY",
+      "level": 0,
+      "wallId": "rear-east",
+      "roughIntervalMm": [
+        10450,
+        11350
+      ],
+      "crossoverId": null,
+      "disposition": "retired-infill",
+      "reason": "Former pantry and leaf removed; opening faces136mm blind strip. Retain full wall; kitchen-side larder approach is separate."
+    },
+    {
+      "id": "FD-WEST-CROSS",
+      "level": 0,
+      "wallId": "protected-west-cross",
+      "roughIntervalMm": [
+        2971.5,
+        3820.5
+      ],
+      "crossoverId": "FD-WEST-CROSS",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "FD-EAST-CROSS",
+      "level": 0,
+      "wallId": "protected-east-cross",
+      "roughIntervalMm": [
+        8241.25,
+        9141.25
+      ],
+      "crossoverId": "FD-EAST-CROSS",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "BED2",
+      "level": 1,
+      "wallId": "bed2-north-main",
+      "roughIntervalMm": [
+        3450,
+        4350
+      ],
+      "crossoverId": "BED2",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "BED3",
+      "level": 1,
+      "wallId": "bed3-north-main",
+      "roughIntervalMm": [
+        8250,
+        9150
+      ],
+      "crossoverId": "BED3",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "FAMILY-BATH",
+      "level": 1,
+      "wallId": "wet-spine",
+      "roughIntervalMm": [
+        5450,
+        6350
+      ],
+      "crossoverId": "FAMILY-BATH",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "BED4",
+      "level": 1,
+      "wallId": "rear-west",
+      "roughIntervalMm": [
+        3100,
+        4000
+      ],
+      "crossoverId": "BED4",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "PRINCIPAL",
+      "level": 1,
+      "wallId": "rear-east",
+      "roughIntervalMm": [
+        8250,
+        9150
+      ],
+      "crossoverId": "PRINCIPAL",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "REAR-ENSUITE",
+      "level": 1,
+      "wallId": "rear-wet-east",
+      "roughIntervalMm": [
+        10350,
+        11250
+      ],
+      "crossoverId": "rear-ensuite",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    },
+    {
+      "id": "PRINCIPAL-ENSUITE",
+      "level": 1,
+      "wallId": "rear-east-principal",
+      "roughIntervalMm": [
+        9900,
+        10800
+      ],
+      "crossoverId": "principal-ensuite",
+      "disposition": "active",
+      "profileSource": "authored",
+      "headLocalMm": 2800,
+      "riseMm": 300,
+      "radialRingMm": 215
+    }
+  ]
+}

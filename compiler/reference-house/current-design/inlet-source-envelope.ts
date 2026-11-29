@@ -1,3 +1,4 @@
+import {internalOpeningIntrados} from '../../../project/had/studies/internal-opening-profiles.mjs'
 import {admitStoreDrainChoice,storeDrainCargoDemand,inletStoreDrain,drawInletStoreDrain} from './inlet-store-drain.js'
 import {inletOpenClosedOutfall} from './inlet-open-closed-outfall.js'
 import {inletKnownGravityInventory} from './inlet-known-gravity.js'
@@ -47,7 +48,7 @@ const paths = ['project/had/studies/south-inlet-under-sill.json', 'project/had/s
   'project/had/studies/south-inlet-relief.json', 'project/had/studies/south-utility-inlet.json',
   'project/had/studies/current-house-services.json', 'project/mat/studies/whole-house-service-baseline.json',
   'project/ias/studies/utility-first-release.json', 'project/had/studies/boundary-service-lodge.json', 'project/str/studies/current-house-grid.json', 'project/had/studies/inlet-bank-shelf-candidate.json', 'project/had/studies/utility-wide-capture.json', 'project/had/studies/inlet-route-candidate.json', 'project/had/studies/inlet-split-plant-station-candidate.json', 'project/had/studies/inlet-split-plant-branch-candidate.json','project/had/studies/inlet-fixed-station.json','project/had/studies/inlet-split-plant-room-candidate.json','project/had/studies/inlet-store-drain-candidate.json'] as const
-const methodPaths = ['compiler/reference-house/current-design/inlet-store-drain-choice.ts','compiler/reference-house/current-design/inlet-store-drain.ts','compiler/reference-house/current-design/inlet-open-closed-outfall.ts','compiler/reference-house/current-design/inlet-known-gravity.ts','compiler/reference-house/current-design/inlet-store-impulse.ts','compiler/reference-house/current-design/house-vertical-profile.ts','project/had/studies/house_vertical_profile.py','compiler/reference-house/current-design/inlet-split-plant-room-choice.ts','compiler/reference-house/current-design/inlet-split-plant-room.ts','compiler/reference-house/current-design/inlet-split-plant-branch.ts', 'project/had/studies/plant-release-profiles.mjs', 'project/had/studies/incoming-water-geometry.mjs', 'compiler/reference-house/current-design/inlet-bank-carrier.ts', 'compiler/reference-house/current-design/inlet-bank-receiver.ts', 'project/had/studies/service-interface-geometry.mjs', 'compiler/reference-house/current-design/inlet-indoor-routes.ts', 'compiler/reference-house/current-design/inlet-indoor-cuts.ts', 'compiler/reference-house/current-design/inlet-source-envelope.ts',
+const methodPaths = ['project/had/studies/internal-opening-profiles.mjs','project/had/studies/internal-opening-profiles.d.mts','compiler/reference-house/current-design/inlet-store-drain-choice.ts','compiler/reference-house/current-design/inlet-store-drain.ts','compiler/reference-house/current-design/inlet-open-closed-outfall.ts','compiler/reference-house/current-design/inlet-known-gravity.ts','compiler/reference-house/current-design/inlet-store-impulse.ts','compiler/reference-house/current-design/house-vertical-profile.ts','project/had/studies/house_vertical_profile.py','compiler/reference-house/current-design/inlet-split-plant-room-choice.ts','compiler/reference-house/current-design/inlet-split-plant-room.ts','compiler/reference-house/current-design/inlet-split-plant-branch.ts', 'project/had/studies/plant-release-profiles.mjs', 'project/had/studies/incoming-water-geometry.mjs', 'compiler/reference-house/current-design/inlet-bank-carrier.ts', 'compiler/reference-house/current-design/inlet-bank-receiver.ts', 'project/had/studies/service-interface-geometry.mjs', 'compiler/reference-house/current-design/inlet-indoor-routes.ts', 'compiler/reference-house/current-design/inlet-indoor-cuts.ts', 'compiler/reference-house/current-design/inlet-source-envelope.ts',
   'compiler/reference-house/current-design/inlet-room-catchment.ts',
   'compiler/reference-house/current-design/inlet-room-pocket.ts',
   'compiler/reference-house/current-design/inlet-room-pan.ts',
@@ -371,7 +372,7 @@ function inletVerticalInventory(c:Extract<ReturnType<typeof runInletRoomCatchmen
 }
 
 function joinedServiceDirection(resolved: CurrentDesignResolution, b: ReturnType<typeof binding>, s: InletSourceEnvelopeSettings, branches: readonly any[], maximumAbsoluteBar: number, groundFflMm: number,plantRoomChoice:SplitPlantRoomChoice,profileArch?:{id:string;datumsMm:{spring:number;head:number}}) {
-  const model = b.occupied.house.model as unknown as { architecturalServices: any; groundWalls: any[]; shell: number; envelope: number; groundFurniture: Record<string, readonly number[]>; plantReferenceDoor: any; archOpeningRegister: any; serviceMaintenanceFields: any[]; internalArchControls: any }, services = model.architecturalServices, utilityWall = model.groundWalls.find((w: any) => w.id === 'utility-north'),
+  const model = b.occupied.house.model as unknown as { architecturalServices: any; groundWalls: any[]; shell: number; envelope: number; groundFurniture: Record<string, readonly number[]>; plantReferenceDoor: any; archOpeningRegister: any; serviceMaintenanceFields: any[]; internalArchControls: any; internalOpeningProfiles: any }, services = model.architecturalServices, utilityWall = model.groundWalls.find((w: any) => w.id === 'utility-north'),
     spine = model.groundWalls.find((w: any) => w.id === 'service-spine'), plantWall = model.groundWalls.find((w: any) => w.id === 'plant-intermediate-arch')
   if (!utilityWall || !spine || !plantWall || utilityWall.holes.length !== 1 || plantWall.holes.length !== 1) throw new Error('Unsupported joined Utility/Plant room topology')
   const west = spine.finishedFaces[1], east = model.shell - model.envelope, north = utilityWall.finishedFaces[0], lobbySouth = utilityWall.finishedFaces[1],
@@ -421,15 +422,21 @@ function joinedServiceDirection(resolved: CurrentDesignResolution, b: ReturnType
       + 2 * insulation.selectedInternalRadialThickness + 2 * insulation.jacketThicknessEachSide, jacketR = jacketMaximumMm / 2,
     buffer = services.plant.primaryBuffer, bufferReserve = s.plantTransferZMm - jacketR - buffer.maxRetainedHeight,
     doorReserve = services.plant.cylinder.minDoor[1] - s.plantWithdrawalLoweringZMm - jacketR
-  const crossing = (wall: any) => wall.finishedFaces.map((y: number) => {
-    const t = (y - transfer[0][1]) / delta[1], x = transfer[0][0] + delta[0] * t
-    const [lo, hi] = wall.holes[0], half = (hi - lo) / 2, rise = model.internalArchControls.rise,
-      finish = model.internalArchControls.actualRadialFinish, radius = (half * half + rise * rise) / (2 * rise),
-      insideRadius = radius - finish, zCentre = model.internalArchControls.head - radius,
-      roof = Math.abs(x - (lo + hi) / 2) < insideRadius ? zCentre + Math.sqrt(insideRadius ** 2 - (x - (lo + hi) / 2) ** 2) : null
-    return { wallYmm: y, centreXMm: round(x), horizontalAfterJacketAnd10Mm: round(Math.min(x - lo, hi - x) - finish - jacketR - 10),
-      archHeadAfterJacketAnd10Mm: roof === null ? null : round(roof - s.plantTransferZMm - jacketR - 10) }
-  })
+  const crossing = (wall: any) => {
+    const matches=model.internalOpeningProfiles.profiles.filter((p:any)=>p.level==='GROUND'&&p.wallId===wall.id)
+    if(matches.length!==1)throw Error('Missing actual internal opening profile for '+wall.id)
+    const profile=matches[0],rough=wall.holes[0]
+    return wall.finishedFaces.map((y:number,face:number)=>{
+      const t=(y-transfer[0][1])/delta[1],x=transfer[0][0]+delta[0]*t
+      // The Utility case explicitly shifts its plan opening; retain its own
+      // vertical profile and actual face finish while evaluating that candidate.
+      const finish=profile.faceFinishMm[face],roof=internalOpeningIntrados(profile,x,face,rough)
+      return {wallYmm:y,centreXMm:round(x),sourceOpeningProfileId:profile.id,
+        rawHeadLocalMm:profile.headLocalMm,rawSpringLocalMm:profile.springLocalMm,
+        horizontalAfterJacketAnd10Mm:round(Math.min(x-rough[0],rough[1]-x)-finish-jacketR-10),
+        archHeadAfterJacketAnd10Mm:roof===null?null:round(roof-s.plantTransferZMm-jacketR-10)}
+    })
+  }
   const rejectedBase = { rectangleMm: [10080 - 90, 600 - 80 - 75, 180, 150], body: model.archOpeningRegister.GROUND.find((o: any) => o.id === 'south-window-4').selectedPurge.body }
   const baseGap = Math.hypot(rejectedBase.rectangleMm[0] - rejectedBase.body[0], rejectedBase.rectangleMm[1] + rejectedBase.rectangleMm[3] - rejectedBase.body[1]) - 300
   const airSlotAreaEachM2 = .75 * .05, airLps = .6 * airSlotAreaEachM2 / Math.sqrt(2) * Math.sqrt(2 * 2 / 1.2) * 1000,

@@ -9,6 +9,8 @@ import { deriveCourtEastWindow } from './court-east-window.mjs';
 import { renderNorthIntake } from './north-intake.mjs';
 import { deriveNorthProtectiveReturn, renderNorthProtectiveReturn, verifyNorthProtectiveReturn } from './north-protective-return.mjs';
 import { deriveMaintenanceRain, renderMaintenanceRain } from './maintenance-rain.mjs';
+import { deriveInternalOpeningProfiles, assertInternalOpeningCoverage } from './internal-opening-profiles.mjs';
+import {drawInternalOpeningProfiles} from './internal-opening-profile-view.mjs';
 
 const root = new URL('../../../', import.meta.url);
 const load = path => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
@@ -143,11 +145,11 @@ export function deriveWaterReplan({servicesText} = {}) {
   const canonicalServicesPath = 'project/mat/studies/whole-house-service-baseline.json';
   const canonicalBytes = Buffer.from(servicesText ?? readFileSync(new URL(canonicalServicesPath, root), 'utf8'));
   assert.equal(createHash('sha1').update(`blob ${canonicalBytes.length}\0`).update(canonicalBytes).digest('hex'),
-    '049161ebac29b24e0acc7d8085302fca906fe9d2', 'Authenticate complete current Services source');
+    '1d7caaf8d02155b932d31daee543753cb7a7b520', 'Authenticate complete current Services source');
   const currentServices = JSON.parse(canonicalBytes);
   const services = currentServices.interfaces.architecturalServices;
   const servicesProjection = createHash('sha256').update(JSON.stringify(sorted(services))).digest('hex');
-  assert.equal(servicesProjection, '3854b83ddfe3b34cca23073af6aa3bb9897764d517440128988adf95b0138a7d');
+  assert.equal(servicesProjection, 'ca8a0e14e7105ea28c61af5298239826022e3fee4ca8d0a0f9cdcd63f9aaf394');
   assert.deepEqual(s.eastWaterHypothesis.finishedPassageY, [6300, 7500]);
   assert.deepEqual(s.plantDryRoom, [9397, 3797, 2173.5, 1983.5]);
   const floorZ = x => -800 - (x - 7750) * 50 / 4250;
@@ -429,6 +431,16 @@ export function deriveWaterReplan({servicesText} = {}) {
     t: 519.5, finishedFaces: [9203, 9722.5], structuralCore: [9230, 9370],
     replacesLocalSegmentOf: 'service-spine',
     scope: 'Same retained spine core, new local outside layers; not a second added core. Permanent warm gallery above deep water passage; exterior wall displaces pantry, not indoor gallery.' });
+  model.internalArchControls = services.eastWaterJoin.archControls;
+  model.internalOpeningProfiles=deriveInternalOpeningProfiles(model,services.internalOpeningChoices);
+  for(const retired of model.internalOpeningProfiles.retired){
+    const walls=retired.level==='GROUND'?model.groundWalls:model.upperWalls;
+    const host=walls.find(w=>w.id===retired.wallId);
+    const before=host.holes.length;
+    host.holes=host.holes.filter(h=>h[0]!==retired.formerRoughIntervalMm[0]||h[1]!==retired.formerRoughIntervalMm[1]);
+    assert.equal(host.holes.length,before-1,'Retired raw opening must be filled exactly once');
+  }
+  assertInternalOpeningCoverage(model,model.internalOpeningProfiles);
   renewal.servicePlatformRegions=deriveClearWorkingDomains(model,renewal.servicePlatform);
   renewal.clearWorkingDomainProof=verifyClearWorkingDomains(model,renewal.servicePlatformRegions);
   const cylinder = services.plant.cylinder, buffer = services.plant.primaryBuffer;
@@ -511,7 +523,6 @@ export function deriveWaterReplan({servicesText} = {}) {
   model.protectedRoute.measurement='D6 lowest SIDE outsideground, not merely solum; comparator5250onlyif actual exterior−1800. No automatic fire-strategy acceptance.';
   model.qualityCosts.height='One D1800 uniform-grade comparator: eaves/ridge500higher above grade than D1300. Actual folded front/garden bypass travel and footprint below govern; nominal straight ramp budgets are comparisons only. Local solum clearance need not prescribe all real site terrain; DPL must earn any different coherent site.';
   model.gardenFailureBypass=deriveGardenFailureBypass(model,renewal);
-  model.internalArchControls = services.eastWaterJoin.archControls;
   model.plantReferenceDoor={...services.eastWaterJoin.operatorEntry,
     frameApertureWidth:services.eastWaterJoin.operatorEntry.clearReferenceY[1]-services.eastWaterJoin.operatorEntry.clearReferenceY[0],
     effectiveOpenWidth:services.eastWaterJoin.operatorEntry.fullyOpenEastLeaf[1]-services.eastWaterJoin.operatorEntry.clearReferenceY[0],
@@ -598,7 +609,8 @@ export function deriveWaterReplan({servicesText} = {}) {
     selectedCorrection: 'Retain original3700 wall and upper bearing alignment; narrow only its raw opening to1275, move full radiator5east, and reprove the full700 station/body entry and900x700 cylinder task.' };
   model.selection = { decision:'SELECT joined architectural-development reference',source:'project/had/studies/water-replan.json',result:'project/had/water-replan-result.md' };
   return { status:'SELECTED architectural-development source; HAD-WATER-REPLAN bounded exit, technical admission unearned',
-    sources: { had: { path: hadPath, blob: blob(hadPath) }, services: { path: canonicalServicesPath, blob: blob(canonicalServicesPath), projectionSha256: servicesProjection } },
+    sources: { had: { path: hadPath, blob: blob(hadPath) }, services: { path: canonicalServicesPath, blob: blob(canonicalServicesPath), projectionSha256: servicesProjection },
+      internalOpeningMethod:{path:'project/had/studies/internal-opening-profiles.mjs',blob:blob('project/had/studies/internal-opening-profiles.mjs')} },
     model, passage, bridge, renewal, hydraulicProbe,
     groundEnvelope: { routeLocalLowestTrial: -1000, heaveStress: 300, constructionLoss: 50,
       ventilationReserve: 150, routeLocalDMinimum: 1500, routeLocalDTrial: 1800,
@@ -683,6 +695,7 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
   const v=deriveWaterReplan();
   const outputs = new Map([
     ['water-replan.json', JSON.stringify(v,null,2)+'\n'],
+    ['internal-opening-profiles.svg',drawInternalOpeningProfiles(v.model.internalOpeningProfiles)+'\n'],
     ['north-intake.svg',renderNorthIntake(v.model,v.renewal)],
     ['north-protective-return.svg',renderNorthProtectiveReturn(v.model.northProtectiveReturn)],
     ['maintenance-rain.svg',renderMaintenanceRain(v.model.maintenanceRainReference)],
