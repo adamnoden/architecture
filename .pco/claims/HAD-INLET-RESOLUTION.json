@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 72,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8b3dafb2-c73b-4824-89f3-5aae1c3d53e1",
   "holder": {
     "kind": "chatgpt",
     "label": "plant-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T09:00:22.727Z",
-  "heartbeatAt": "2026-11-30T11:33:58.905Z",
-  "expiresAt": "2026-11-30T12:18:58.905Z",
+  "heartbeatAt": "2026-11-30T12:01:46.592Z",
+  "expiresAt": "2026-11-30T12:01:46.592Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
@@ -33,9 +33,11 @@
     }
   },
   "checkpoint": {
-    "evidence": "Executor unavailable; no local CLI, test rerun or local publication preflight claimed. Own HAD caaf9173 remains durably included in exact9ac5ca3f PR1640. Root reports all native/real browser/site reviews passed; final canonical npm check started about10:38 and still ran11:31. A prior75-minute health duration is context, not an ETA or pass.",
-    "next": "Root requests comfortable HAD runway beyond12:10 for capable-runner final all-three canonical publication preflight after full exact-head success. This is one ordinary owner-directed exact-CAS maintenance checkpoint after fresh main policy/dependency/claim reads, not an independent timer. Await verified main merge before release; actual anchor/collar/port/operating/receiver acceptance remains unqualified.",
-    "blocker": "Local executor unavailable; connected GitHub only. Root's separate PR1641 existing-PDF dependency review helper changes no numeric source and is not claimed as merged or as preflight evidence here."
+    "evidence": "Root verified PR1640 merged main077cb9ea44cab58dec2b59737eb37040b248057e at12:00UTC: all four exact9ac5ca3f workflows succeeded and actual hosted all-three canonical publication preflights observed11:58:51/52 were parsed before expected-head merge. Root postmerge readback/zero-file comparison verifies accepted source tree. Own HAD caaf9173/tree9cbad12c ancestry and partial finite carrier G/P/T+202chord force evidence are preserved.",
+    "next": "HAD-INLET-RESOLUTION remains planned on fresh current main. Actual anchors/collars/ports, sliding/seizure/steel thermal and operating envelope, full deformed clearances and actual receiving floor/body stay unqualified. The finite carrier remains local development until shared saved-stage/public-CLI admission; occupied RC receiver reference is not adopted as steel/precast evidence. No further codework assigned; accepted main/PR1640 is the recovery anchor.",
+    "blocker": "Local executor remains unavailable. This own-generation release is exact-CAS connector-only handoff after fresh policy/claim reads and readback, not claimed local CLI execution or a new preflight/test. Local temporary worktree/mailbox cleanup cannot be verified in the unavailable executor; retained unmerged research and runtime/claims are untouched."
   },
-  "pr": 1640
+  "pr": 1640,
+  "releasedAt": "2026-11-30T12:01:46.592Z",
+  "releaseReason": "handoff"
 }
