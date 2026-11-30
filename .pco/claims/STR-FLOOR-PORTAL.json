@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T10:40:37.059Z",
-  "expiresAt": "2026-11-30T11:25:37.059Z",
+  "heartbeatAt": "2026-11-30T10:59:53.527Z",
+  "expiresAt": "2026-11-30T11:44:53.527Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -33,8 +33,8 @@
   },
   "branch": "work/dynamic-floor-gravity-20261130",
   "checkpoint": {
-    "evidence": "Exact9ac all native structural/browser and publication proofs pass; final canonical health running. Follow-on97b81dee remote preserves33 controls, real drag/zoom/stale/overload browser proof and six pad cuts. Isolated occupied-plan continuation8 tests+independent review pass; same actual wall geometry drives plan/calculation once.",
-    "next": "Merge frozen9ac after exact health and fresh three-lease preflights. Finish occupied-plan browser, strict checks and remote checkpoint; integrate STR continuation on new main without fabricating room/vertical/adoption acceptance."
+    "evidence": "Frozen9ac native/browser/wind/publication/site review green; canonical health running. Complete continuation f633ce72/treef74f5ba2 remote:36 structural+187 control tests, real occupied drag/CLI/undo/adverse browser proofs, strict producers and final rendered review. Parallel CI preserves46 prior steps and pinned runtime/browser prerequisites; actual scheduling awaits its exact-head CI.",
+    "next": "After final9ac health, run fresh3lease preflights and merge/verify/release worker leases. Reconcile continuation with merged main, bind this lease to its new PR and require full exact-head independent parallel CI plus rendered/publication preflight before second merge."
   },
   "pr": 1640
 }
