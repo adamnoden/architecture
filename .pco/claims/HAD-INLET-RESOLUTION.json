@@ -9,8 +9,8 @@
     "label": "plant-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T09:00:22.727Z",
-  "heartbeatAt": "2026-11-30T09:18:43.040Z",
-  "expiresAt": "2026-11-30T10:03:43.040Z",
+  "heartbeatAt": "2026-11-30T09:20:10.578Z",
+  "expiresAt": "2026-11-30T10:05:10.578Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
@@ -33,7 +33,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Joint remote f18f58bc/treee2cda876 preserves HAD caaf9173/tree9cbad12c and recovered17b1f984 ancestry. Own five TS+five native finite carrier tests, nine condensation+seven motion analytics, tsc, owning check and repository integrity pass.",
-    "next": "Root opens coordinated draft PR on joint branch; exact-head CI/publication/browser review and fresh HAD72 canonical preflight required before merge. Own source branch work/plant-dynamic-20261130 remains recovery provenance. No anchor/collar/port/operating or source-floor receiver admission."
-  }
+    "evidence": "Joint draft PR1640 exact remote f18f58bc/treee2cda876 preserves HAD caaf9173/tree9cbad12c; own five TS+five native finite carrier and16analytic tests, tsc, producer check/integrity pass. Four exact-head hosted workflows running; no fresh final preflight yet.",
+    "next": "Check own source-study receipt on joined source; root completes exact-head hosted CI, browser/publication review and all fresh canonical preflights before merge. Preserve work/plant-dynamic-20261130 provenance; no anchor/collar/port/operating/receiver admission."
+  },
+  "pr": 1640
 }
