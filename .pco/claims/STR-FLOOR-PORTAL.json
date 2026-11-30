@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T11:35:43.048Z",
-  "expiresAt": "2026-11-30T12:20:43.048Z",
+  "heartbeatAt": "2026-11-30T12:03:39.258Z",
+  "expiresAt": "2026-11-30T13:03:39.258Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -31,11 +31,11 @@
       "blocker": "Executor unavailable: exec-server transportdisconnected and recoverytimedout45s. Draft is unused/unadmitted; no ledger result, finalCI, publicationpreflight or mainmerge. Product/connection/diaphragm/physical/owner gates open."
     }
   },
-  "branch": "work/dynamic-floor-gravity-20261130",
+  "branch": "work/occupied-plan-editing-20261130",
   "checkpoint": {
-    "evidence": "Exact9ac/base140 remain unchanged; native/browser/wind/publication/site proof verified, canonical health still active. Historical accepted health cost75m confirmed, not evidence of current success. Source continuation1641 safely remote86edfdff/tree0cf5c0b7: prior36structural+187control and actual occupied UI proofs apply to unchanged engineering tree; added byte-bound PDF review helper uses existing locked dependencies and awaits hosted execution. Exact-CAS connector-only renewal after executor loss; no postoutage localCLI or test claim.",
-    "next": "Inspect complete9ac CI and real hosted all-three publication preflight, then expected-head merge and readback. Reconcile1641 onto verified main without changing tested engineering bytes; bind root lease and require its independent parallel CI, actual review images and canonical preflight.",
-    "blocker": "Executor unavailable; source/reviews safely remote. Hosted reviewer and preflight routes must actually complete before admission."
+    "evidence": "PR1640 merged and verified as main077cb9ea after exact9ac all workflows, actual 273-page review and fresh canonical three-lease preflight. Main tree equals9ac. Follow-on1641 head9fba/treeca322 preserves exact-tested occupied-plan/signed-member engineering and byte-bound review helper. Manual connector-only rebind/renewal after executor outage; no localCLI preflight claim.",
+    "next": "Reconcile verified main ancestry without changing follow-on tree; execute this head's independent full hosted validation, actual byte-bound rendered review and real canonical STR preflight; expected-head merge then handoff.",
+    "blocker": "Local executor unavailable. No house/member/pad/room/vertical/adoption acceptance; actual independent hosted checks required."
   },
-  "pr": 1640
+  "pr": 1641
 }
