@@ -56,12 +56,12 @@
 <text x="132" y="109" class="text-note" text-anchor="start" data-entity="stability-ratio-study-north-cap">7.1%</text>
 <text x="14" y="115" class="text-note" text-anchor="start" data-entity="stability-member-east-arch-lintel">B12 east-arch-lintel</text>
 <text x="93" y="115" class="text-note" text-anchor="start" data-entity="stability-moment-east-arch-lintel">22.7</text>
-<text x="111" y="115" class="text-note" text-anchor="start" data-entity="stability-capacity-east-arch-lintel">44.0</text>
-<text x="132" y="115" class="text-note" text-anchor="start" data-entity="stability-ratio-east-arch-lintel">51.5%</text>
+<text x="111" y="115" class="text-note" text-anchor="start" data-entity="stability-capacity-east-arch-lintel">40.1</text>
+<text x="132" y="115" class="text-note" text-anchor="start" data-entity="stability-ratio-east-arch-lintel">56.5%</text>
 <text x="14" y="121" class="text-note" text-anchor="start" data-entity="stability-member-stair-west-upper-lintel">B13 stair-west-upper-lintel</text>
 <text x="93" y="121" class="text-note" text-anchor="start" data-entity="stability-moment-stair-west-upper-lintel">11.1</text>
-<text x="111" y="121" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-west-upper-lintel">49.7</text>
-<text x="132" y="121" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-west-upper-lintel">22.4%</text>
+<text x="111" y="121" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-west-upper-lintel">45.4</text>
+<text x="132" y="121" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-west-upper-lintel">24.5%</text>
 <text x="14" y="127" class="text-note" text-anchor="start" data-entity="stability-member-service-spine-bridge">B14 service-spine-bridge</text>
 <text x="93" y="127" class="text-note" text-anchor="start" data-entity="stability-moment-service-spine-bridge">4.9</text>
 <text x="111" y="127" class="text-note" text-anchor="start" data-entity="stability-capacity-service-spine-bridge">278.9</text>

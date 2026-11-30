@@ -218,7 +218,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const eastLintelHalfMm = s.sections.lintel.widthMm / 2 + s.fireSideMm
   const eastLintelAxisXMm = er.wallAxisXMm - Math.max(0, eastLintelHalfMm - er.coreWidthMm / 2)
   const screenBeam = (beam: BeamModel, extraLoads: BeamLoad[] = [], points: BeamPoint[] = [],
-    supportDetail?: { positionsMm: readonly [number, number]; areasMm2: readonly [number, number] }) => {
+    supportDetail?: { positionsMm: readonly [number, number]; areasMm2: readonly [number, number]; sourceAxisDomainMm?: readonly [number, number] }) => {
     const section = s.sections[beam.role], spanMm = Math.hypot(beam.b[0] - beam.a[0], beam.b[1] - beam.a[1])
     const directBeam = beam.role === 'portal' && s.portalBearing.support === 'masonry-padstones'
     const portalWall = (id: string) => geometry.floorSupportWalls.find(w => w.id === id)!
@@ -229,18 +229,20 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     const receiverId = ({ 'stair-east-south': 'stair-edge', 'stair-east-north': 'stair-edge', 'stair-upper-header': 'stair-header',
       'east-arch-lintel': 'outer-east', 'stair-west-upper-lintel': 'outer-west', 'service-spine-bridge': spineId, 'plant-intermediate-bridge': 'plant-intermediate-cap' } as Record<string, string>)[beam.id] ?? beam.id
     const receiver = precastFloor.receiverLoads.find(r => r.id === receiverId), axis = beam.a[0] === beam.b[0] ? 1 : 0
+    const sourceDomain: readonly [number, number] = supportDetail?.sourceAxisDomainMm ?? [beam.a[axis], beam.b[axis]]
+    const sourceFromMm = sourceDomain[0] - beam.a[axis], sourceToMm = sourceDomain[1] - beam.a[axis]
     const floorLoads: BeamLoad[] = (receiver?.loads ?? []).flatMap(r => {
-      const fromMm = Math.max(beam.a[axis], r.crossMm[0]) - beam.a[axis], toMm = Math.min(beam.b[axis], r.crossMm[1]) - beam.a[axis]
+      const fromMm = Math.max(sourceDomain[0], r.crossMm[0]) - beam.a[axis], toMm = Math.min(sourceDomain[1], r.crossMm[1]) - beam.a[axis]
       return toMm > fromMm ? [{ fromMm, toMm, permanentKnM: r.permanentKn * 1000 / (r.crossMm[1] - r.crossMm[0]),
         variableKnM: r.variableKn * 1000 / (r.crossMm[1] - r.crossMm[0]), source: `precast floor ${receiverId}/${r.partId}` }] : []
     })
     const masonryActions = masonrySpine ? upperWallFloor.receiverLoads.filter(v => v.supportId === receiverId) : []
     const wallLoads: BeamLoad[] = masonryActions.filter(v => v.kind === 'strip').flatMap(r => {
-      const lo = Math.max(beam.a[axis], r.crossMm[0]), hi = Math.min(beam.b[axis], r.crossMm[1])
+      const lo = Math.max(sourceDomain[0], r.crossMm[0]), hi = Math.min(sourceDomain[1], r.crossMm[1])
       return hi <= lo ? [] : [{ fromMm: lo - beam.a[axis], toMm: hi - beam.a[axis],
         permanentKnM: r.permanentKn * 1000 / (r.crossMm[1] - r.crossMm[0]), variableKnM: 0, source: `upper wall ${r.wallId}/${r.partId}` }]
     })
-    const wallPoints: BeamPoint[] = masonryActions.filter(v => v.kind === 'point' && v.crossCentreMm >= beam.a[axis] && v.crossCentreMm <= beam.b[axis])
+    const wallPoints: BeamPoint[] = masonryActions.filter(v => v.kind === 'point' && v.crossCentreMm >= sourceDomain[0] && v.crossCentreMm <= sourceDomain[1])
       .map(v => ({ atMm: v.crossCentreMm - beam.a[axis], permanentKn: v.permanentKn, variableKn: 0, source: `upper wall ${v.wallId}/${v.partId}` }))
     const bathRemappedPoints: BeamPoint[] = beam.id === 'bath-north' ? bathRemap.map(r => ({
       atMm: r.bearingCentreMm - beam.a[0], permanentKn: r.permanentKn, variableKn: r.variableKn,
@@ -251,7 +253,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     points = [...points, ...wallPoints, ...bathRemappedPoints, ...upperRemappedPoints]
     const loads: BeamLoad[] = [...floorLoads, ...wallLoads, ...extraLoads,
     { fromMm: 0, toMm: spanMm, permanentKnM: section.massKgM * 9.81 / 1000, variableKnM: 0, source: 'section self weight' }]
-    if (beam.wallCoreMm) loads.push({ fromMm: 0, toMm: Math.min(spanMm, beam.wallLoadedLengthMm),
+    if (beam.wallCoreMm) loads.push({ fromMm: sourceFromMm, toMm: Math.min(sourceToMm, sourceFromMm + beam.wallLoadedLengthMm),
       permanentKnM: (beam.wallCoreMm * s.masonryWeightKnM3 + 2 * s.plasterEachMm * s.plasterWeightKnM3) * s.upperWallHeightMm / 1e6,
       variableKnM: 0, source: 'gross upper masonry and finishes; no opening relief' })
     if (masonrySpine && ['bath-north', 'service-spine-bridge', 'plant-intermediate-bridge'].includes(beam.id)) {
@@ -263,7 +265,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
         }
       }
     }
-    if (beam.roofTributaryMm) loads.push({ fromMm: 0, toMm: spanMm,
+    if (beam.roofTributaryMm) loads.push({ fromMm: sourceFromMm, toMm: sourceToMm,
       permanentKnM: s.roofPermanentChallengeKnM2 * beam.roofTributaryMm / 1000,
       variableKnM: s.roofVariableChallengeKnM2 * beam.roofTributaryMm / 1000, source: 'authored roof action challenge; not inherited roof reactions' })
     const analyse = (g: number, q: number) => analyseSimpleBeam(spanMm, section, s.steelEMpa,
@@ -272,7 +274,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     const permanent = analyse(1, 0), variable = analyse(0, 1), service = analyse(1, 1), ultimate = analyse(s.permanentFactor, s.variableFactor)
     const elasticModulusMm3 = 2 * section.ixxCm4 * 1e4 / section.depthMm
     const elasticStressMpa = ultimate.maximumMomentKnm * 1e6 / elasticModulusMm3
-    return { ...beam, floorTributaryMm: 0, floorReceiverId: receiver?.id ?? null,
+    return { ...beam, sourceAxisDomainMm: sourceDomain, floorTributaryMm: 0, floorReceiverId: receiver?.id ?? null,
       floorPermanentKn: floorLoads.reduce((n, r) => n + r.permanentKnM * (r.toMm - r.fromMm) / 1000, 0),
       floorVariableKn: floorLoads.reduce((n, r) => n + r.variableKnM * (r.toMm - r.fromMm) / 1000, 0),
       remappedFloorPermanentKn: bathRemappedPoints.reduce((n, p) => n + p.permanentKn, 0),
@@ -403,11 +405,18 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const bathBeam = beams.find(b => b.id === 'bath-north')!
   const [eastSouthY, eastNorthY] = er.groundSupportAxesYMm
   const directBathAboveOpening = er.openingYMm[0] < bathBeam.b[1] && bathBeam.b[1] < er.openingYMm[1]
-  const eastLintel = s.bathReceiver === 'pier-lintel' ? screenBeam({ ...model('east-arch-lintel', 'lintel',
+  // Existing support axes stay fixed; physical lintel stock includes full finite seats.
+  const finiteLintel = (beam: BeamModel) => ({ ...beam,
+    a: [beam.a[0], beam.a[1] - s.padstoneLengthMm / 2] as [number, number],
+    b: [beam.b[0], beam.b[1] + s.padstoneLengthMm / 2] as [number, number] })
+  const lintelSeats = (axisFromMm: number, axisToMm: number) => ({ sourceAxisDomainMm: [axisFromMm, axisToMm] as const,
+    positionsMm: [s.padstoneLengthMm / 2, axisToMm - axisFromMm + s.padstoneLengthMm / 2] as const,
+    areasMm2: [s.padstoneLengthMm * s.sections.lintel.widthMm, s.padstoneLengthMm * s.sections.lintel.widthMm] as const })
+  const eastLintel = s.bathReceiver === 'pier-lintel' ? screenBeam({ ...finiteLintel(model('east-arch-lintel', 'lintel',
     [eastLintelAxisXMm, eastSouthY], [eastLintelAxisXMm, eastNorthY],
-    ['south pier over reserved ground node', 'north pier over reserved ground node'], er.floorTributaryMm),
+    ['south pier over reserved ground node', 'north pier over reserved ground node'], er.floorTributaryMm)),
   wallCoreMm: er.coreWidthMm, wallLoadedLengthMm: eastNorthY - eastSouthY, roofTributaryMm: er.roofTributaryMm }, [],
-  [transfer(bathBeam, 1, bathBeam.b[1] - eastSouthY)]) : null
+  [transfer(bathBeam, 1, bathBeam.b[1] - eastSouthY + s.padstoneLengthMm / 2)], lintelSeats(eastSouthY, eastNorthY)) : null
   if (eastLintel) beams.push(eastLintel)
   const eastPadYMm = [eastSouthY, eastNorthY].map(y => [y - s.padstoneLengthMm / 2, y + s.padstoneLengthMm / 2])
   const eastPadsClear = eastPadYMm.every(pad => !er.allOpeningsYMm.some(h => pad[0] < h[1] && pad[1] > h[0]))
@@ -417,10 +426,10 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     - s.fireSideMm - er.archOuterCrownMm
   const westSeatOffsetMm = s.padstoneLengthMm / 2 + 2 * s.bearingToleranceEachMm
   const westSeatYMm = [st.upperWindowYMm[0] - westSeatOffsetMm, st.upperWindowYMm[1] + westSeatOffsetMm]
-  const westLintel = screenBeam({ ...model('stair-west-upper-lintel', 'lintel', [westLintelAxisXMm, westSeatYMm[0]],
-    [westLintelAxisXMm, westSeatYMm[1]], ['outer-west south window pier', 'outer-west north window pier'], crossSpanMm / 2),
+  const westLintel = screenBeam({ ...finiteLintel(model('stair-west-upper-lintel', 'lintel', [westLintelAxisXMm, westSeatYMm[0]],
+    [westLintelAxisXMm, westSeatYMm[1]], ['outer-west south window pier', 'outer-west north window pier'], crossSpanMm / 2)),
   wallCoreMm: er.coreWidthMm, wallLoadedLengthMm: westSeatYMm[1] - westSeatYMm[0], roofTributaryMm: st.westRoofTributaryMm }, [],
-  [transfer(header, 0, headerY - westSeatYMm[0])])
+  [transfer(header, 0, headerY - westSeatYMm[0] + s.padstoneLengthMm / 2)], lintelSeats(westSeatYMm[0], westSeatYMm[1]))
   beams.push(westLintel)
   const spine = precastFloor.topology.supports.find(p => p.id === spineId)!
   for (const opening of spine.openingsMm) {
@@ -533,7 +542,17 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     ...(s.upperWallEdits.walls.length ? [{ code: 'UPPER_WALL_EDIT_SOURCE_SCREENS_WITHHELD', message: 'Edited upper walls recompute the known-gravity ledger. Earlier gross-wall member, stability, product, bearing and room/junction comparisons are withheld for this load placement; their reference numbers are not new acceptance.' }] : []),
     { code: 'SOURCE_HOUSE_NOT_ADOPTED', message: 'This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services.' },
   ]
+  const lintelPads = [
+    ...(eastLintel ? [{ beam: eastLintel, intervals: eastPadYMm, core: [er.wallAxisXMm - er.coreWidthMm / 2, er.wallAxisXMm + er.coreWidthMm / 2], clear: eastPadsClear && eastEnvelopeFits }] : []),
+    { beam: westLintel, intervals: westPadYMm, core: [westX - er.coreWidthMm / 2, westX + er.coreWidthMm / 2], clear: westPadsClear && westEnvelopeFits },
+  ].flatMap(({ beam, intervals, core, clear }) => intervals.map((interval, end) => ({
+    id: `${beam.id}/seat-${end}`, // Contact geometry only: pad depth and selfweight remain unquantified.
+    atXYMm: [(core[0] + core[1]) / 2, (interval[0] + interval[1]) / 2] as const,
+    receiver: { memberId: beam.id, end: end as 0 | 1, rectXYXYMm: [core[0], interval[0], core[1], interval[1]],
+      beamContactXYXYMm: [beam.a[0] - beam.section.widthMm / 2, interval[0], beam.a[0] + beam.section.widthMm / 2, interval[1]], sourcePlanGeometryScreen: clear },
+  })))
   const wholeFloorGravity = calculateWholeFloorGravity(geometry, s, precastFloor, beams, [
+    ...lintelPads,
     ...portalBearings.pads.map(p => ({ id: p.id, permanentKn: p.volumeM3 * s.layout.solidConcreteWeightKnM3, atXYMm: [p.padCentreXYMm[0], p.padCentreXYMm[1]] as const,
       receiver: { memberId: p.id.split('/')[0], end: p.id.endsWith('/west') ? 0 as const : 1 as const,
         rectXYXYMm: p.rect, beamContactXYXYMm: p.beamFootprint, sourcePlanGeometryScreen: p.geometryScreen } })),

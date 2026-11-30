@@ -158,6 +158,7 @@ export function erectionTorqueEnvelope(pieces: readonly ErectionPiece[]) {
 
 type Floor = ReturnType<typeof calculatePrecastFloor>
 export interface StabilityMember {
+  readonly sourceAxisDomainMm?: readonly [number, number]
   readonly id: string
   readonly section: SteelSection
   readonly a: readonly [number, number]
@@ -220,7 +221,7 @@ export function calculateSteelStability(members: readonly StabilityMember[], flo
   const supportLines = floor.topology.supports.filter(p => p.material === 'steel').map(p => ({ id: p.id,
     axis: p.axis, atMm: p.atMm, extentMm: p.extentMm, ...erectionTorqueEnvelope(piecesFor(p.id, p.atMm, p.extentMm)) }))
   const beamComparisons = members.map(b => {
-    const normal = b.a[0] === b.b[0] ? 0 : 1, along = 1 - normal, extent = [b.a[along], b.b[along]] as const
+    const normal = b.a[0] === b.b[0] ? 0 : 1, along = 1 - normal, extent = b.sourceAxisDomainMm ?? [b.a[along], b.b[along]] as const
     const p = b.floorReceiverId ? floor.receiverLoads.find(r => r.id === b.floorReceiverId) : undefined
     const floorActions = (p?.loads ?? []).flatMap(r => {
       const overlap = Math.max(0, Math.min(extent[1], r.crossMm[1]) - Math.max(extent[0], r.crossMm[0]))

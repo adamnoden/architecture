@@ -108,11 +108,11 @@
 <rect x="19.233" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-0"/>
 <rect x="54.033" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-1"/>
 <text x="35.833" y="138.7" class="text-marker" text-anchor="start" data-entity="study-north-cap-label">B11</text>
-<line x1="171.488" y1="104" x2="171.488" y2="80" class="line-cut" data-entity="east-arch-lintel" data-memberId="east-arch-lintel" data-section="203x102x23 UB" data-spanMm="1800"/>
+<line x1="171.488" y1="106" x2="171.488" y2="78" class="line-cut" data-entity="east-arch-lintel" data-memberId="east-arch-lintel" data-section="203x102x23 UB" data-spanMm="2100"/>
 <rect x="170.288" y="102.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-0"/>
 <rect x="170.288" y="78.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-1"/>
 <text x="173.488" y="92" class="text-marker" text-anchor="start" data-entity="east-arch-lintel-label">B12</text>
-<line x1="20.512" y1="132" x2="20.512" y2="113.333" class="line-cut" data-entity="stair-west-upper-lintel" data-memberId="stair-west-upper-lintel" data-section="203x102x23 UB" data-spanMm="1400"/>
+<line x1="20.512" y1="134" x2="20.512" y2="111.333" class="line-cut" data-entity="stair-west-upper-lintel" data-memberId="stair-west-upper-lintel" data-section="203x102x23 UB" data-spanMm="1700"/>
 <rect x="19.312" y="130.8" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-0"/>
 <rect x="19.312" y="112.133" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-1"/>
 <text x="22.512" y="122.667" class="text-marker" text-anchor="start" data-entity="stair-west-upper-lintel-label">B13</text>

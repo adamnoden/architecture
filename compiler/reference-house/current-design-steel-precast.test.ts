@@ -121,7 +121,7 @@ test('located prefab erection reactions balance each shifted body and flag the g
     const beam = r.beams.find(v => v.id === b.id)!
     close(b.floorEccentricActions.reduce((n, x) => n + x.permanentKn, 0), beam.floorPermanentKn)
     close(b.floorEccentricActions.reduce((n, x) => n + x.variableKn, 0), beam.floorVariableKn)
-    assert.equal(b.finiteBearingOverhangsPresent, beam.role === 'portal' || beam.id === 'stair-midlanding')
+    assert.equal(b.finiteBearingOverhangsPresent, beam.supportSpanMm < beam.spanMm)
     assert.equal(b.connectionNotchesOverhangsAndCombinedTorsionAccepted, false)
   }
   const spine = st.supportLines.find(v => v.id === 'service-spine-cap')!
@@ -253,7 +253,7 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   assert.deepEqual(r.eastArchReceiver.openingYMm, [6273, 7527])
   assert.deepEqual(r.eastArchReceiver.supportingAxesYMm, [6000, 7800])
   assert.equal(r.eastArchReceiver.directPierAvailable, false)
-  close(lintel.spanMm, 1800); close(lintel.points[0].atMm, 500)
+  close(lintel.supportSpanMm, 1800); close(lintel.spanMm, 2100); close(lintel.points[0].atMm, 650)
   close(lintel.points[0].permanentKn, bath.permanent.reactionsKn[1])
   close(lintel.points[0].variableKn, bath.variable.reactionsKn[1])
   close(r.eastArchReceiver.roomwardShiftMm, 5.9)
@@ -264,7 +264,8 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   assert.ok(r.westStairReceiver.padsClearOpeningsScreen && r.westStairReceiver.envelopeFitsScreen)
   const westLintel = r.beams.find(b => b.id === 'stair-west-upper-lintel')!
   close(westLintel.points[0].permanentKn, header.permanent.reactionsKn[0])
-  close(westLintel.points[0].atMm, 432.5)
+  close(westLintel.supportSpanMm, 1400); close(westLintel.spanMm, 1700)
+  close(westLintel.points[0].atMm, 582.5)
   close(r.stairSouthBearing.loadEccentricityMm, -25)
   assert.deepEqual(r.stairSouthBearing.padXMm, [2817.5, 3117.5])
   assert.ok(r.stairSouthBearing.footprintScreen && r.stairSouthBearing.linearFullCompressionScreen)

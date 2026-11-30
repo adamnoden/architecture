@@ -23,7 +23,7 @@ export interface GravityCouple {
   readonly permanentFirstMomentsKnm: readonly number[]; readonly variableFirstMomentsKnm: readonly number[]
 }
 export interface GravityPad {
-  readonly id: string; readonly permanentKn: number; readonly atXYMm: XY
+  readonly id: string; readonly permanentKn?: number; readonly atXYMm: XY
   readonly receiver?: { readonly memberId: string; readonly end: 0 | 1
     readonly rectXYXYMm: readonly number[]; readonly beamContactXYXYMm: readonly number[]; readonly sourcePlanGeometryScreen: boolean }
 }
@@ -195,6 +195,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   const post = origin('stair/post-self', 'stair-post', height * sc.postMassKgM * 9.81 / 1e6, 0, [stairAxis, midY], 'Authored post mass and actual height; incoming beam reactions are transfers')
   cut({ originId: post, a: [stairAxis, midY], b: [stairAxis, midY], permanentKn: origins.at(-1)!.permanentKn, variableKn: 0 }, 'straight-post-base', true)
   for (const p of pads) {
+    if (p.permanentKn === undefined) { diagnostics.add(`PAD_SELFWEIGHT_UNQUANTIFIED/${p.id}`); continue }
     const id = origin(`pad/${p.id}`, 'declared-pad-selfweight', p.permanentKn, 0, p.atXYMm, 'Only an explicitly dimensioned selected pad; ordinary nominal contact areas do not invent mass')
     cut({ originId: id, a: p.atXYMm, b: p.atXYMm, permanentKn: p.permanentKn, variableKn: 0 }, `pad/${p.id}`, true)
   }
