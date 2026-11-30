@@ -3491,7 +3491,7 @@
     "project/had/studies/inlet-split-plant-station-candidate.json": "c2db4f10bd5c8db24523aec26c8ad6bc0d599521",
     "project/had/studies/inlet-split-plant-station.svg": "bee70b5c62401e14b44de2add9c069c262a3944f",
     "project/had/split-isolation-station-development.md": "9269b228d859a1e009979ccc1ec10b79461e3cc8",
-    "project/ccr/studies/roof-pitch-27deg-field-section.svg": "6c35fd1433e438512e06037851d39dd75a13bb25",
+    "project/ccr/studies/roof-pitch-27deg-field-section.svg": "7681e83fa4cc67bdd7f348482b6e8a12ca0a6838",
     "project/str/finite-floor-contour-development.md": "07e5508aa7133b1422e596a95bc8fe0d4ccafe31",
     "project/str/studies/finite_floor_contour.py": "1b255aa800553cd53715265fcfe79b5df44e85cf",
     "project/str/studies/finite_floor_contour_run.py": "2b4675f8d5ee3fc0d0421d8ab90de945cdac1986",
@@ -3619,7 +3619,7 @@
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
     "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
-    "compiler/reference-house/current-design/steel-precast-kernel.ts": "26ea271aef8dadcca4aec5a06e83a98c498fdacf",
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
     "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
     "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
     "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
@@ -3685,7 +3685,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "0947ff3b8c57f98df8f10f70c2e8d1f07788d296",
+    "project/ccr/studies/working-house-comparison.json": "f85d193ffc0aacf6f2794b88b421ad7001a7cc25",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3703,6 +3703,6 @@
     "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "8670b1a86b8257eaa14ae4e139aa0dac9db9198c",
     "compiler/reference-house/current-design-study-cable-installation.test.ts": "ab4c880748234554697417cce8ad676739cc5d76",
     "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
-    "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4f7b3f563c67a0d695f3f75851c206f21cd02cbd"
+    "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "80841639ed7ce9eae93134fb6d6679c5a3074c24"
   }
 }

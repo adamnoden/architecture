@@ -33,3 +33,9 @@ The same constant-EI Macaulay implementation now serves the existing downward-on
 The inherited component beam and floor payloads are exact unchanged controls. The study cap and stair trimmer now expose the larger demands caused by the previously omitted internal wall, instead of borrowing the earlier proxy screen. These are known-load comparisons only: missing roof/exterior actions, axial/torsion, lateral stability, connections, finite bearings and receiver resistance remain unqualified. The support-span deflection ratio is an authored comparator, not a free-tip or finish-movement approval.
 
 Independent controls cover upward UDL and load reversal, exact signed cancellation and E scaling, opposite point forces with two off-knot deflection extrema, and a short overhang whose maximum deflection occurs inside the supported span. Real-house mutations change wall placement, finish load and steel stiffness; excessive loading exposes failed comparators without granting acceptance.
+
+### Six nominal pad contact cuts
+
+Four portal ends, the west stair half-landing end and the west bath-beam end now bind to their existing finite pad plan geometries. The ledger checks the complete nominal contact footprint against the actual member cut/seat and pad rectangle, preserving the eccentric reaction position. Missing/moved pads, ambiguous end references or a fictitiously shrunken contact revert to an unresolved cut. Earlier pad reactions or pressures are not imported.
+
+This locates six nominal beam-to-pad plan cuts, reducing the default long-NS unlocated interface count from31to25. It does not join every direct floor/wall load on each pad, establish a complete underface demand, qualify the bed/receiver or resolve transfer through the lower masonry to the ground. Those boundaries remain explicitly false.

@@ -1106,7 +1106,7 @@
       "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
       "str-masonry-frame-comparison": "ae223478a947443a850ae1d52fc910d3e1928900dfd31230f5f757a8cc050a58",
-      "str-steel-precast-comparison": "c42e58381466c769eebb3f7c1777e7511c1d655107fc830c984e59af748cd808",
+      "str-steel-precast-comparison": "a353dcaf8815c2a43409d4c57b4b9aa2440e867ce3a743f18a196c8c051fd5d0",
       "str-vertical-floor-comparison": "e342caffc8b8dbe6f1a7bacf5d8cb2087ce7cb7de3cdfdf0f41f1bab31f87e47"
     },
     "authoredDefaults": {
@@ -1255,7 +1255,7 @@
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/stair-correspondence.ts": "16b0b9082501de09f3ca0f6f437dce52a629b423",
       "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "26ea271aef8dadcca4aec5a06e83a98c498fdacf",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
       "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/structural-current-finite-joint-settings.ts": "72a952f60e866534d126324c59b0b1defa2902b3",
@@ -1295,7 +1295,7 @@
       "compiler/reference-house/current-design/structural.ts": "3af4689ff6441f7d5d1661a952df80105e5641f1",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4f7b3f563c67a0d695f3f75851c206f21cd02cbd",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "80841639ed7ce9eae93134fb6d6679c5a3074c24",
       "compiler/reference-house/georgian/analysis-family.ts": "caae373f0f4c22ab00e09dd2e2887d3a5941cfe0",
       "compiler/reference-house/georgian/audit.ts": "060a14274bae35590ae2237bbbf713076c43be2d",
       "compiler/reference-house/georgian/book-composition.ts": "b5f8d85fd3e0f10aaf70e92b58a80a60cfc547d5",

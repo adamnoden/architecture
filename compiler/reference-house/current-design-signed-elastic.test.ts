@@ -3,6 +3,7 @@ import test from 'node:test'
 import { elasticBeamResponse, signedElasticBeamResponse } from './current-design/beam-statics-kernel.js'
 import { readFileSync } from 'node:fs'
 import { calculateSteelPrecast } from './current-design/steel-precast-kernel.js'
+import { calculateWholeFloorGravity, type GravityPad } from './current-design/whole-floor-gravity-kernel.js'
 const E = 210000, I = 10000, EI = E * I * 1e4
 const close = (a: number, b: number) => assert.ok(Math.abs(a - b) < 1e-8 * Math.max(1, Math.abs(b)), `${a} != ${b}`)
 test('signed elastic full UDL, reversal, cancellation and rigidity scaling match independent closed forms', () => {
@@ -63,4 +64,36 @@ test('actual known member response recomputes after wall/load/stiffness edits wi
   assert.equal(adverse.status, 'computed-boundary-ledger'); if (adverse.status !== 'computed-boundary-ledger') return
   assert.ok(adverse.beamTransfers.some(b => b.elastic.exceedsEitherKnownLoadComparator))
   assert.equal(adverse.completeHouseProof, false)
+})
+test('six actual pad plan interfaces retain reaction eccentricity and reject missing, shifted or fictitiously shortened contacts', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
+  assert.equal(x.status, 'computed-boundary-ledger'); if (x.status !== 'computed-boundary-ledger') return
+  assert.equal(x.locatedPadInterfaces.length, 6)
+  assert.ok(x.locatedPadInterfaces.every(p => p.planContactContained && !p.completePadDemand && !p.belowPadLoadPathAccepted && !p.receiverResistanceAccepted))
+  const portal = x.locatedPadInterfaces.find(p => p.padId === 'portal-court/west')!
+  assert.deepEqual(portal.reactionXYMm, r.portalBearings.pads.find(p => p.id === portal.padId)!.bearingCentreXYMm)
+  assert.notEqual(portal.reactionXYMm[0], (portal.rectXYXYMm[0] + portal.rectXYXYMm[2]) / 2)
+  const pads: GravityPad[] = x.origins.filter(o => o.kind === 'declared-pad-selfweight').map(o => {
+    const id = o.id.slice('pad/'.length), p = x.locatedPadInterfaces.find(p => p.padId === id)!
+    return { id, permanentKn: o.permanentKn, atXYMm: o.atXYMm, receiver: { memberId: p.memberId, end: p.end as 0 | 1,
+      rectXYXYMm: p.rectXYXYMm, beamContactXYXYMm: p.beamContactXYXYMm, sourcePlanGeometryScreen: true } }
+  })
+  const run = (values: GravityPad[]) => calculateWholeFloorGravity(r.geometry, r.settings, r.precastFloor, r.beams, values)
+  const unchanged = run(pads); assert.equal(unchanged.status, 'computed-boundary-ledger')
+  if (unchanged.status !== 'computed-boundary-ledger') return
+  assert.deepEqual(unchanged.audit, x.audit)
+  const without = run(pads.map(p => p.id === portal.padId ? { ...p, receiver: undefined } : p))
+  assert.equal(without.status, 'computed-boundary-ledger'); if (without.status !== 'computed-boundary-ledger') return
+  assert.ok(without.unresolvedReceiverIds.includes('portal-court/physical-end-0'))
+  const moved = run(pads.map(p => p.id === portal.padId ? { ...p, atXYMm: [p.atXYMm[0] + 300, p.atXYMm[1]],
+    receiver: { ...p.receiver!, rectXYXYMm: p.receiver!.rectXYXYMm.map((v, k) => k % 2 === 0 ? v + 300 : v) } } : p))
+  assert.equal(moved.status, 'computed-boundary-ledger'); if (moved.status !== 'computed-boundary-ledger') return
+  assert.ok(moved.unresolvedReceiverIds.includes('portal-court/physical-end-0'))
+  const tiny = run(pads.map(p => p.id === portal.padId ? { ...p, receiver: { ...p.receiver!, beamContactXYXYMm:
+    [portal.reactionXYMm[0] - 1, portal.reactionXYMm[1] - 1, portal.reactionXYMm[0] + 1, portal.reactionXYMm[1] + 1] } } : p))
+  assert.equal(tiny.status, 'computed-boundary-ledger'); if (tiny.status !== 'computed-boundary-ledger') return
+  assert.ok(tiny.unresolvedReceiverIds.includes('portal-court/physical-end-0'))
+  close(tiny.audit.source.permanentKn, x.audit.source.permanentKn)
+  assert.ok(tiny.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
 })

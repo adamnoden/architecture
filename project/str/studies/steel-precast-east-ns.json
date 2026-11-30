@@ -9133,50 +9133,50 @@
       },
       {
         "originId": "steel/portal-court",
-        "receiverId": "portal-court/physical-end-0",
+        "receiverId": "pad/portal-court/west/beam-seat",
         "permanentKn": 0.9550035000000001,
         "variableKn": 0,
         "atXYMm": [
           4459.375,
           8082.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/portal-court",
-        "receiverId": "portal-court/physical-end-1",
+        "receiverId": "pad/portal-court/east/beam-seat",
         "permanentKn": 0.9550034999999999,
         "variableKn": 0,
         "atXYMm": [
           7540.625,
           8082.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/portal-garden",
-        "receiverId": "portal-garden/physical-end-0",
+        "receiverId": "pad/portal-garden/west/beam-seat",
         "permanentKn": 0.9550035000000001,
         "variableKn": 0,
         "atXYMm": [
           4459.375,
           11667.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/portal-garden",
-        "receiverId": "portal-garden/physical-end-1",
+        "receiverId": "pad/portal-garden/east/beam-seat",
         "permanentKn": 0.9550034999999999,
         "variableKn": 0,
         "atXYMm": [
           7540.625,
           11667.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -10285,230 +10285,230 @@
       },
       {
         "originId": "floor/east-gallery/P3",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.8528156030826571,
         "variableKn": 0.32800600118563733,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/east-south/P1",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 13.732335486470657,
         "variableKn": 5.281667494796407,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/east-south/P2",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 4.0271701293840305,
         "variableKn": 1.548911588224627,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/east-bath-north/P1",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 3.9486609509591015,
         "variableKn": 1.518715750368885,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/east-bath-north/P2",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 1.157991621194697,
         "variableKn": 0.4453813927671913,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-49",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.10660793761786244,
         "variableKn": 0.030030404962778152,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-50",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.03065455258857266,
         "variableKn": 0.008635085236217654,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-52",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.10167596409388725,
         "variableKn": 0.028641116646165428,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-53",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.029236389503023822,
         "variableKn": 0.008235602676908123,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-55",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.00011642996987664844,
         "variableKn": 0.00003279717461314036,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-56",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.00003347882638217925,
         "variableKn": 0.000009430655318920955,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-84",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.03260789004065046,
         "variableKn": 0.009185321138211397,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-85",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.16344065792682927,
         "variableKn": 0.046039621951219516,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-86",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.03260789004065046,
         "variableKn": 0.009185321138211397,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/wet-spine",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 1.6416608000000021,
         "variableKn": 0,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bed3-L-north",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 8.01302043108012,
         "variableKn": 0,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bath-north",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 15.666854400000004,
         "variableKn": 0,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/wet-spine-principal",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 1.6643510223831315,
         "variableKn": 0,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/bath-north",
-        "receiverId": "bath-north/physical-end-0",
+        "receiverId": "pad/bath-west/beam-seat",
         "permanentKn": 0.8977063928777441,
         "variableKn": 0,
         "atXYMm": [
           9300,
           6500
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -12109,14 +12109,14 @@
       },
       {
         "originId": "steel/stair-midlanding",
-        "receiverId": "stair-midlanding/physical-end-0",
+        "receiverId": "pad/stair-west/beam-seat",
         "permanentKn": 0.9730381841722812,
         "variableKn": 0,
         "atXYMm": [
           345,
           7257.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -12133,14 +12133,14 @@
       },
       {
         "originId": "stair/flight-0",
-        "receiverId": "stair-midlanding/physical-end-0",
+        "receiverId": "pad/stair-west/beam-seat",
         "permanentKn": 10.058088572523701,
         "variableKn": 3.6329749951876806,
         "atXYMm": [
           345,
           7257.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -12157,14 +12157,14 @@
       },
       {
         "originId": "stair/flight-1",
-        "receiverId": "stair-midlanding/physical-end-0",
+        "receiverId": "pad/stair-west/beam-seat",
         "permanentKn": 3.4379631336398395,
         "variableKn": 1.2417900288739174,
         "atXYMm": [
           345,
           7257.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -12181,14 +12181,14 @@
       },
       {
         "originId": "stair/formed-upper-end-block",
-        "receiverId": "stair-midlanding/physical-end-0",
+        "receiverId": "pad/stair-west/beam-seat",
         "permanentKn": 0.011296504628730837,
         "variableKn": 0,
         "atXYMm": [
           345,
           7257.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -12205,14 +12205,14 @@
       },
       {
         "originId": "stair/landing",
-        "receiverId": "stair-midlanding/physical-end-0",
+        "receiverId": "pad/stair-west/beam-seat",
         "permanentKn": 5.751602237728585,
         "variableKn": 3.137237584215592,
         "atXYMm": [
           345,
           7257.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -19187,6 +19187,158 @@
           "torsionAndConnectionResistanceAccepted": false,
           "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
+      }
+    ],
+    "locatedPadInterfaces": [
+      {
+        "padId": "portal-court/west",
+        "memberId": "portal-court",
+        "end": 0,
+        "reactionXYMm": [
+          4459.375,
+          8082.5
+        ],
+        "rectXYXYMm": [
+          4341.25,
+          7932.5,
+          4541.25,
+          8232.5
+        ],
+        "beamContactXYXYMm": [
+          4377.5,
+          7979.6,
+          4541.25,
+          8185.4
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "portal-court/east",
+        "memberId": "portal-court",
+        "end": 1,
+        "reactionXYMm": [
+          7540.625,
+          8082.5
+        ],
+        "rectXYXYMm": [
+          7458.75,
+          7932.5,
+          7658.75,
+          8232.5
+        ],
+        "beamContactXYXYMm": [
+          7458.75,
+          7979.6,
+          7622.5,
+          8185.4
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "portal-garden/west",
+        "memberId": "portal-garden",
+        "end": 0,
+        "reactionXYMm": [
+          4459.375,
+          11667.5
+        ],
+        "rectXYXYMm": [
+          4341.25,
+          11517.5,
+          4541.25,
+          11817.5
+        ],
+        "beamContactXYXYMm": [
+          4377.5,
+          11564.6,
+          4541.25,
+          11770.4
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "portal-garden/east",
+        "memberId": "portal-garden",
+        "end": 1,
+        "reactionXYMm": [
+          7540.625,
+          11667.5
+        ],
+        "rectXYXYMm": [
+          7458.75,
+          11517.5,
+          7658.75,
+          11817.5
+        ],
+        "beamContactXYXYMm": [
+          7458.75,
+          11564.6,
+          7622.5,
+          11770.4
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "bath-west",
+        "memberId": "bath-north",
+        "end": 0,
+        "reactionXYMm": [
+          9300,
+          6500
+        ],
+        "rectXYXYMm": [
+          9230,
+          6300,
+          9370,
+          6700
+        ],
+        "beamContactXYXYMm": [
+          9230,
+          6372.7,
+          9370,
+          6627.3
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "stair-west",
+        "memberId": "stair-midlanding",
+        "end": 0,
+        "reactionXYMm": [
+          345,
+          7257.5
+        ],
+        "rectXYXYMm": [
+          262.5,
+          7057.5,
+          402.5,
+          7457.5
+        ],
+        "beamContactXYXYMm": [
+          287.5,
+          7130.2,
+          402.5,
+          7384.8
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
       }
     ],
     "internalUpperWallInventory": {
@@ -26183,21 +26335,15 @@
       "internal-wall/rear-divider/unassigned-junction",
       "internal-wall/rear-wet-east/unassigned-junction",
       "internal-wall/rear-wet-south/unassigned-junction",
-      "portal-court/physical-end-0",
-      "portal-court/physical-end-1",
-      "portal-garden/physical-end-0",
-      "portal-garden/physical-end-1",
       "rear-wet/physical-end-0",
       "rear-wet/physical-end-1",
       "entrance-west/physical-end-0",
       "entrance-west/physical-end-1",
       "entrance-east/physical-end-0",
       "entrance-east/physical-end-1",
-      "bath-north/physical-end-0",
       "study-north-cap/physical-end-0",
       "stair-east-south/physical-end-0",
       "stair-east-north/physical-end-1",
-      "stair-midlanding/physical-end-0",
       "east-arch-lintel/physical-end-0",
       "east-arch-lintel/physical-end-1",
       "stair-west-upper-lintel/physical-end-0",
@@ -26289,30 +26435,6 @@
         "objectId": "internal-wall/rear-wet-south",
         "interfaceId": "internal-wall/rear-wet-south/unassigned-junction",
         "message": "A physical receiving path is unresolved for internal-wall/rear-wet-south at internal-wall/rear-wet-south/unassigned-junction."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/portal-court",
-        "interfaceId": "portal-court/physical-end-0",
-        "message": "A physical receiving path is unresolved for steel/portal-court at portal-court/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/portal-court",
-        "interfaceId": "portal-court/physical-end-1",
-        "message": "A physical receiving path is unresolved for steel/portal-court at portal-court/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/portal-garden",
-        "interfaceId": "portal-garden/physical-end-0",
-        "message": "A physical receiving path is unresolved for steel/portal-garden at portal-garden/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/portal-garden",
-        "interfaceId": "portal-garden/physical-end-1",
-        "message": "A physical receiving path is unresolved for steel/portal-garden at portal-garden/physical-end-1."
       },
       {
         "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
@@ -26868,120 +26990,6 @@
       },
       {
         "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/east-gallery/P3",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/east-gallery/P3 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/east-south/P1",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/east-south/P1 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/east-south/P2",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/east-south/P2 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/east-bath-north/P1",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/east-bath-north/P1 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/east-bath-north/P2",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/east-bath-north/P2 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-49",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-49 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-50",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-50 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-52",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-52 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-53",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-53 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-55",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-55 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-56",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-56 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-84",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-84 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-85",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-85 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-86",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-86 at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/wet-spine",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for internal-wall/wet-spine at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bed3-L-north",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for internal-wall/bed3-L-north at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bath-north",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for internal-wall/bath-north at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/wet-spine-principal",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for internal-wall/wet-spine-principal at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/bath-north",
-        "interfaceId": "bath-north/physical-end-0",
-        "message": "A physical receiving path is unresolved for steel/bath-north at bath-north/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
         "objectId": "floor/south-west/P1",
         "interfaceId": "study-north-cap/physical-end-0",
         "message": "A physical receiving path is unresolved for floor/south-west/P1 at study-north-cap/physical-end-0."
@@ -27441,36 +27449,6 @@
         "objectId": "steel/stair-east-north",
         "interfaceId": "stair-east-north/physical-end-1",
         "message": "A physical receiving path is unresolved for steel/stair-east-north at stair-east-north/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/stair-midlanding",
-        "interfaceId": "stair-midlanding/physical-end-0",
-        "message": "A physical receiving path is unresolved for steel/stair-midlanding at stair-midlanding/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "stair/flight-0",
-        "interfaceId": "stair-midlanding/physical-end-0",
-        "message": "A physical receiving path is unresolved for stair/flight-0 at stair-midlanding/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "stair/flight-1",
-        "interfaceId": "stair-midlanding/physical-end-0",
-        "message": "A physical receiving path is unresolved for stair/flight-1 at stair-midlanding/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "stair/formed-upper-end-block",
-        "interfaceId": "stair-midlanding/physical-end-0",
-        "message": "A physical receiving path is unresolved for stair/formed-upper-end-block at stair-midlanding/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "stair/landing",
-        "interfaceId": "stair-midlanding/physical-end-0",
-        "message": "A physical receiving path is unresolved for stair/landing at stair-midlanding/physical-end-0."
       },
       {
         "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
@@ -28961,21 +28939,15 @@
       "UNLOCATED_RECEIVER/internal-wall/rear-divider/unassigned-junction",
       "UNLOCATED_RECEIVER/internal-wall/rear-wet-east/unassigned-junction",
       "UNLOCATED_RECEIVER/internal-wall/rear-wet-south/unassigned-junction",
-      "UNLOCATED_RECEIVER/portal-court/physical-end-0",
-      "UNLOCATED_RECEIVER/portal-court/physical-end-1",
-      "UNLOCATED_RECEIVER/portal-garden/physical-end-0",
-      "UNLOCATED_RECEIVER/portal-garden/physical-end-1",
       "UNLOCATED_RECEIVER/rear-wet/physical-end-0",
       "UNLOCATED_RECEIVER/rear-wet/physical-end-1",
       "UNLOCATED_RECEIVER/entrance-west/physical-end-0",
       "UNLOCATED_RECEIVER/entrance-west/physical-end-1",
       "UNLOCATED_RECEIVER/entrance-east/physical-end-0",
       "UNLOCATED_RECEIVER/entrance-east/physical-end-1",
-      "UNLOCATED_RECEIVER/bath-north/physical-end-0",
       "UNLOCATED_RECEIVER/study-north-cap/physical-end-0",
       "UNLOCATED_RECEIVER/stair-east-south/physical-end-0",
       "UNLOCATED_RECEIVER/stair-east-north/physical-end-1",
-      "UNLOCATED_RECEIVER/stair-midlanding/physical-end-0",
       "UNLOCATED_RECEIVER/east-arch-lintel/physical-end-0",
       "UNLOCATED_RECEIVER/east-arch-lintel/physical-end-1",
       "UNLOCATED_RECEIVER/stair-west-upper-lintel/physical-end-0",
@@ -57519,8 +57491,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "7dbd0ef012532a4009cb94ea3a48c29fca9c9863be304289af9f51828997fc5f",
-    "caseDigest": "8ce3dd03d25dc490cd0207990c17eeb94626516f2e6f9bba057cad71292efcb3",
+    "bindingDigest": "ad30e746e540ffb23d91d3cd994451cc4ecfbc6d41e355aea95998a2515f06ce",
+    "caseDigest": "5135fd3fbf94e73e2eafe19fd39a8128fe84024fd31ab85dc8f1d9b59d546216",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -57550,7 +57522,7 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "26ea271aef8dadcca4aec5a06e83a98c498fdacf",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
       "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
@@ -57560,7 +57532,7 @@
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
       "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4f7b3f563c67a0d695f3f75851c206f21cd02cbd",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "80841639ed7ce9eae93134fb6d6679c5a3074c24",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"

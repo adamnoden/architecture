@@ -22,6 +22,11 @@ export interface GravityCouple {
   readonly originId: string; readonly interfaceId: string
   readonly permanentFirstMomentsKnm: readonly number[]; readonly variableFirstMomentsKnm: readonly number[]
 }
+export interface GravityPad {
+  readonly id: string; readonly permanentKn: number; readonly atXYMm: XY
+  readonly receiver?: { readonly memberId: string; readonly end: 0 | 1
+    readonly rectXYXYMm: readonly number[]; readonly beamContactXYXYMm: readonly number[]; readonly sourcePlanGeometryScreen: boolean }
+}
 const EPS = 1e-7
 const total = (rows: readonly { permanentKn: number; variableKn: number; atXYMm: XY }[]) => ({
   permanentKn: rows.reduce((v, r) => v + r.permanentKn, 0), variableKn: rows.reduce((v, r) => v + r.variableKn, 0),
@@ -58,7 +63,7 @@ export function auditWholeFloorGravity(origins: readonly GravityOrigin[], cuts: 
  * Existing component wall/roof proxy loads and aggregate reactions are not
  * physical roots here. Each root retains its identity through named transfers. */
 export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: Floor,
-  beams: readonly GravityBeam[], pads: readonly { id: string; permanentKn: number; atXYMm: XY }[] = []) {
+  beams: readonly GravityBeam[], pads: readonly GravityPad[] = []) {
   if (s.serviceSpineSupport !== 'masonry-ns-east') return { status: 'unsupported' as const,
     diagnostic: 'Whole-floor boundary currently supports the long-NS masonry-spine arrangement only', completeHouseProof: false as const }
   const upper = calculateWholeInternalUpperWallLoads(g, s, floor)
@@ -66,6 +71,12 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   if (byBeam.size !== beams.length) throw new Error('Duplicate physical steel member')
   const origins: GravityOrigin[] = [], cuts: GravityCut[] = [], couples: GravityCouple[] = []
   const diagnostics = new Set<string>()
+  const finiteRect = (r: readonly number[]) => r.length === 4 && r.every(Number.isFinite) && r[0] < r[2] && r[1] < r[3]
+  const containsPoint = (r: readonly number[], p: XY) => p[0] >= r[0] - EPS && p[0] <= r[2] + EPS && p[1] >= r[1] - EPS && p[1] <= r[3] + EPS
+  for (const p of pads) if (p.receiver && (!finiteRect(p.receiver.rectXYXYMm) || !finiteRect(p.receiver.beamContactXYXYMm)
+    || ![0, 1].includes(p.receiver.end) || typeof p.receiver.sourcePlanGeometryScreen !== 'boolean')) throw new TypeError(`Invalid finite pad interface ${p.id}`)
+  const locatedPadInterfaces: Array<{ padId: string; memberId: string; end: number; reactionXYMm: XY; rectXYXYMm: readonly number[];
+    beamContactXYXYMm: readonly number[]; planContactContained: boolean; completePadDemand: false; belowPadLoadPathAccepted: false; receiverResistanceAccepted: false }> = []
   type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number }
   const inbox = new Map<string, Action[]>()
   const axis = (b: GravityBeam) => b.a[0] === b.b[0] ? 1 : 0
@@ -233,6 +244,23 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
         const action = { originId, a: at, b: at, permanentKn: gg.reactionsKn[end], variableKn: qq.reactionsKn[end] }
         const next = parent(id, end)
         if (next) { intoBeam(next, action); continue }
+        const padMatches = pads.filter(p => p.receiver?.memberId === id && p.receiver.end === end)
+        if (padMatches.length === 1) {
+          const pad = padMatches[0], r = pad.receiver!, c = r.beamContactXYXYMm
+          const along = end === 0 ? [b.a[n], b.a[n] + 2 * b.supportPositionsMm[0]]
+            : [b.a[n] + 2 * b.supportPositionsMm[1] - b.spanMm, b.b[n]]
+          const footprint = n === 0 ? [along[0], b.a[1] - b.section.widthMm / 2, along[1], b.a[1] + b.section.widthMm / 2]
+            : [b.a[0] - b.section.widthMm / 2, along[0], b.a[0] + b.section.widthMm / 2, along[1]]
+          const contained = finiteRect(footprint) && footprint.every((v, k) => Math.abs(v - c[k]) <= EPS)
+            && r.sourcePlanGeometryScreen && containsPoint(r.rectXYXYMm, [c[0], c[1]])
+            && containsPoint(r.rectXYXYMm, [c[2], c[3]]) && containsPoint(c, at)
+          if (!locatedPadInterfaces.some(p => p.padId === pad.id && p.memberId === id && p.end === end)) {
+            locatedPadInterfaces.push({ padId: pad.id, memberId: id, end, reactionXYMm: at, rectXYXYMm: r.rectXYXYMm,
+              beamContactXYXYMm: c, planContactContained: contained, completePadDemand: false, belowPadLoadPathAccepted: false, receiverResistanceAccepted: false })
+          }
+          if (contained) { cut(action, `pad/${pad.id}/beam-seat`, true); continue }
+          diagnostics.add(`PAD_PLAN_CONTACT_UNRESOLVED/${pad.id}`)
+        } else if (padMatches.length > 1) diagnostics.add(`AMBIGUOUS_PAD_RECEIVER/${id}/${end}`)
         const postEnd = id === 'stair-midlanding' && end === 1 || id === 'stair-east-south' && end === 1 || id === 'stair-east-north' && end === 0
         const receiver = postEnd ? 'straight-post-base' : `${id}/physical-end-${end}`
         // This is a member/end action cut, not an admitted wall/arch/soil reaction.
@@ -257,7 +285,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   ]
   return { schema: 'str-whole-floor-known-gravity-boundary/1' as const, status: 'computed-boundary-ledger' as const,
     scope: 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
-    origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, internalUpperWallInventory: upper, audit,
+    origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, internalUpperWallInventory: upper, audit,
     unresolvedReceiverIds: [...new Set(cuts.filter(r => r.status === 'unlocated-cut').map(r => r.receiverId))],
     excludedInventory: ['FIRST exterior/court enclosure and roof cut actions', 'unquantified bearing beds, ties, core fills, fire encasement and unspecified pads',
       'permanent service/fixture loads beyond the authored finish budget', 'lower masonry/arch and foundation selfweight'],

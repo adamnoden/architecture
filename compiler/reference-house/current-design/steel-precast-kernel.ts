@@ -534,9 +534,15 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     { code: 'SOURCE_HOUSE_NOT_ADOPTED', message: 'This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services.' },
   ]
   const wholeFloorGravity = calculateWholeFloorGravity(geometry, s, precastFloor, beams, [
-    ...portalBearings.pads.map(p => ({ id: p.id, permanentKn: p.volumeM3 * s.layout.solidConcreteWeightKnM3, atXYMm: [p.padCentreXYMm[0], p.padCentreXYMm[1]] as const })),
-    ...(masonryServiceSpine ? [{ id: 'bath-west', permanentKn: masonryServiceSpine.bathWest.padSelfKn, atXYMm: [(masonryServiceSpine.bathWest.padXYXYMm[0] + masonryServiceSpine.bathWest.padXYXYMm[2]) / 2, (masonryServiceSpine.bathWest.padXYXYMm[1] + masonryServiceSpine.bathWest.padXYXYMm[3]) / 2] as const }] : []),
-    ...(stairWestBearing.pad ? [{ id: 'stair-west', permanentKn: stairWestBearing.pad.selfPermanentKn, atXYMm: [(stairWestBearing.padXYXYMm[0] + stairWestBearing.padXYXYMm[2]) / 2, (stairWestBearing.padXYXYMm[1] + stairWestBearing.padXYXYMm[3]) / 2] as const }] : []),
+    ...portalBearings.pads.map(p => ({ id: p.id, permanentKn: p.volumeM3 * s.layout.solidConcreteWeightKnM3, atXYMm: [p.padCentreXYMm[0], p.padCentreXYMm[1]] as const,
+      receiver: { memberId: p.id.split('/')[0], end: p.id.endsWith('/west') ? 0 as const : 1 as const,
+        rectXYXYMm: p.rect, beamContactXYXYMm: p.beamFootprint, sourcePlanGeometryScreen: p.geometryScreen } })),
+    ...(masonryServiceSpine ? [{ id: 'bath-west', permanentKn: masonryServiceSpine.bathWest.padSelfKn, atXYMm: [(masonryServiceSpine.bathWest.padXYXYMm[0] + masonryServiceSpine.bathWest.padXYXYMm[2]) / 2, (masonryServiceSpine.bathWest.padXYXYMm[1] + masonryServiceSpine.bathWest.padXYXYMm[3]) / 2] as const,
+      receiver: { memberId: 'bath-north', end: 0 as const, rectXYXYMm: masonryServiceSpine.bathWest.padXYXYMm,
+        beamContactXYXYMm: [bathBeam.a[0], bathBeam.a[1] - bathBeam.section.widthMm / 2, bathBeam.a[0] + masonryServiceSpine.bathWest.nominalBearingMm, bathBeam.a[1] + bathBeam.section.widthMm / 2],
+        sourcePlanGeometryScreen: masonryServiceSpine.bathWest.geometryScreen } }] : []),
+    ...(stairWestBearing.pad ? [{ id: 'stair-west', permanentKn: stairWestBearing.pad.selfPermanentKn, atXYMm: [(stairWestBearing.padXYXYMm[0] + stairWestBearing.padXYXYMm[2]) / 2, (stairWestBearing.padXYXYMm[1] + stairWestBearing.padXYXYMm[3]) / 2] as const,
+      receiver: { memberId: 'stair-midlanding', end: 0 as const, rectXYXYMm: stairWestBearing.padXYXYMm, beamContactXYXYMm: stairWestBearing.nominalContactXYXYMm, sourcePlanGeometryScreen: stairWestBearing.geometryScreen } }] : []),
   ])
   return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, beams: beams.map(b => ({ ...b, sourceBudgetScreenApplicable: s.upperWallEdits.walls.length === 0,
       screen: s.upperWallEdits.walls.length ? 'withheld-for-wall-edit' as const : b.screen })),
