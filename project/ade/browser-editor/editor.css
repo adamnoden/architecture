@@ -42,4 +42,4 @@ th, td { padding: .5rem; text-align: left; border-bottom: 1px solid #cac7b9; }
 #steel-drag-status { min-height: 1.5em; }
 
 .table-scroll { overflow-x: auto; }
-#steel-member-rows tr[data-exceeds="true"], #steel-critical { color: #8b3528; background: #f8e9e3; }
+#steel-member-rows tr[data-exceeds="true"], #steel-critical, #occupied-plan-diagnostics { color: #8b3528; background: #f8e9e3; }

@@ -1,5 +1,6 @@
 import type { EngineeringReply } from './engineering-api.js'
-type Steel = NonNullable<EngineeringReply['steelPrecast']>
+type NativeSteel = NonNullable<EngineeringReply['steelPrecast']>
+type Steel = Pick<NativeSteel, 'walls' | 'planSvg'> & { interaction: Omit<NativeSteel['interaction'], 'schema'> }
 type Context = { key: object; steel: Steel }
 type Wall = Steel['walls'][number]
 const ns = 'http://www.w3.org/2000/svg'

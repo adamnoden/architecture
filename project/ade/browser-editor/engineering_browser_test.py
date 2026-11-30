@@ -217,12 +217,18 @@ def check_steel(page, args):
     expect(page.locator('#steel-diagnostics')).to_contain_text('opening transfers')
     image = page.locator('#current-steel-plan')
     original = image.get_attribute('src')
+    occupied_first = page.locator('#current-occupied-first').get_attribute('src')
+    occupied_ground = page.locator('#current-occupied-ground').get_attribute('src')
+    expect(page.locator('#occupied-plan-status')).to_contain_text('22 ground and 17 upper walls')
+    assert page.locator('#steel-wall-canvas image').get_attribute('href') == occupied_first
     page.locator('#steel-wall').select_option('FIRST/bed2-L-north')
     old_end = float(page.locator('#steel-x2').input_value())
     page.locator('#steel-x2').fill(str(old_end + 100))
     page.get_by_role('button', name='Apply wall placement', exact=True).click()
     ready(page, 1)
     assert image.get_attribute('src') != original
+    assert page.locator('#current-occupied-first').get_attribute('src') != occupied_first
+    assert page.locator('#current-occupied-ground').get_attribute('src') == occupied_ground
     expect(page.locator('#steel-diagnostics')).to_contain_text('source-house room/opening/junction')
     with page.expect_download() as download:
         page.get_by_role('button', name='Export JSON').click()
@@ -233,6 +239,9 @@ def check_steel(page, args):
         input=json.dumps(saved), text=True, capture_output=True, check=True).stdout)['engineering']['steelPrecast']
     ledger = cli['wholeFloorGravity']
     assert ledger['audit']['maximumAbsoluteResidualKnOrKnm'] < 1e-9
+    occupied_wall = next(w for l in cli['occupiedPlan']['levels'] if l['level'] == 'FIRST' for w in l['walls'] if w['id'] == 'FIRST/bed2-L-north')
+    assert occupied_wall['b'][0] == old_end + 100
+    assert not cli['occupiedPlan']['roomFitAndServicesRecomputed']
     assert not cli['upperWallEditAssessment']['sourceBudgetMemberScreensApplicable']
     cap=next(b for b in ledger['beamTransfers'] if b['id']=='study-north-cap')
     expect(page.locator('#steel-member-rows')).to_contain_text(f"{cap['elastic']['service']['maximumDeflectionMm']:.3f}")
@@ -344,6 +353,20 @@ def check_steel(page, args):
         else:
             expect(page.locator('#steel-critical')).to_be_hidden(timeout=120000)
         ready(page, 0)
+    clipped = json.loads(json.dumps(baseline))
+    clipped['stages']['steelPrecast']['upperWallEdits']['walls'] = [{'id':'FIRST/bed2-north-main','fromMm':[2817.5,2650],'toMm':[4000,2650]}]
+    for document, adverse in [(clipped, True), (baseline, False)]:
+        with page.expect_file_chooser() as chooser:
+            page.get_by_role('button', name='Import JSON', exact=True).click()
+        chooser.value.set_files({'name':'occupied-host.json','mimeType':'application/json','buffer':json.dumps(document).encode()})
+        if adverse:
+            expect(page.locator('#occupied-plan-diagnostics')).to_contain_text('extends beyond its edited host', timeout=120000)
+            expect(page.locator('#occupied-plan-diagnostics')).to_be_visible()
+        else:
+            expect(page.locator('#occupied-plan-diagnostics')).to_be_hidden(timeout=120000)
+        ready(page, 0)
+    assert page.locator('#current-occupied-first').get_attribute('src') == occupied_first
+    assert page.locator('#current-occupied-ground').get_attribute('src') == occupied_ground
     page.set_viewport_size({'width': 1440, 'height': 1000}); page.evaluate("document.body.style.zoom = '1'")
     if args.screenshot:
         page.screenshot(path=args.screenshot, full_page=True)

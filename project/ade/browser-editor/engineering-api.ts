@@ -83,6 +83,7 @@ export async function runEditorEngineeringRequest(input: unknown) {
     storeDrain: inlet?.storeDrain ?? null,
     inletBank: inlet&&bank?{settings:inlet.settings,receiver:bank,carrier:inlet.joinedDirection.room.bankShelfCarrier,route:inlet.joinedDirection.room.indoorRoutes,sourceOnlyBound:inlet.bound}:null,
     steelPrecast: steel ? { settings: steel.settings, walls: steel.geometry.upperWalls.map(w => ({ ...w, id: `FIRST/${w.id}` })),
+      occupied: { ...steel.occupiedPlan, interaction: steel.occupiedPlanInteraction, groundSvg: renderDrawingSceneV2Svg(steel.drawings.occupiedGround), firstSvg: renderDrawingSceneV2Svg(steel.drawings.occupiedFirst) },
       interaction: steelPlanInteraction(steel.geometry), floor: steel.precastFloor, gravity: steel.wholeFloorGravity, applicability: steel.upperWallEditAssessment,
       diagnostics: [...steel.diagnostics, ...(steel.wholeFloorGravity.status === 'computed-boundary-ledger' ? steel.wholeFloorGravity.obligations : [])],
       planSvg: renderDrawingSceneV2Svg(steel.drawings.plan), unitsSvg: renderDrawingSceneV2Svg(steel.drawings.units) } : null,

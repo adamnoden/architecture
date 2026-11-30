@@ -29,7 +29,11 @@ let comparison: EngineeringReply | undefined
 let comparisonLabel = 'Starting document'
 const id = () => crypto.randomUUID()
 const wallDrag = installSteelWallDrag(document.getElementById('steel-wall-canvas') as unknown as SVGSVGElement,
-  () => current && active && currentEngineeringReply(state, active, current) && current.steelPrecast ? { key: state, steel: current.steelPrecast } : undefined,
+  () => {
+    if (!current || !active || !currentEngineeringReply(state, active, current) || !current.steelPrecast) return
+    const steel = current.steelPrecast
+    return { key: state, steel: { walls: steel.walls, planSvg: steel.occupied.firstSvg, interaction: steel.occupied.interaction } }
+  },
   wallId => { element<HTMLSelectElement>('steel-wall').value = wallId; steelWallFields() },
   (wallId, fromMm, toMm) => changed(applyEngineeringEdit(state, { schema: 'current-engineering-edit/1', units: 'mm', base: engineeringBase(state),
     operation: { kind: 'set-steel-upper-wall', wallId, fromMm, toMm } })), element('steel-drag-status'))
@@ -117,6 +121,14 @@ function draw() {
   wallDrag.render()
   const steel = current?.steelPrecast
   element('steel-views').hidden = !steel
+  for (const level of ['ground', 'first'] as const) {
+    const image = element<HTMLImageElement>(`current-occupied-${level}`), drawing = steel?.occupied[level === 'ground' ? 'groundSvg' : 'firstSvg']
+    if (drawing) image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(drawing)
+    else image.removeAttribute('src')
+  }
+  element('occupied-plan-status').textContent = steel ? `Occupied comparison: ${steel.occupied.levels[0].walls.length} ground and ${steel.occupied.levels[1].walls.length} upper walls. Ground support cores and upper walls match this structural case. Ground supports and hosted aperture intervals stay fixed during wall edits; room fit, services and vertical coordination remain held.` : ''
+  element('occupied-plan-diagnostics').hidden = !steel?.occupied.diagnostics.length
+  element('occupied-plan-diagnostics').textContent = steel?.occupied.diagnostics.map(d => d.message).join(' ') ?? ''
   const ledger = steel?.gravity
   element('steel-result').textContent = ledger?.status === 'computed-boundary-ledger'
     ? `Known floor and internal-wall gravity: G ${ledger.audit.source.permanentKn.toFixed(3)} kN; Q ${ledger.audit.source.variableKn.toFixed(3)} kN. ${ledger.origins.length} physical origins. ${ledger.unresolvedReceiverIds.length} receiver boundaries need engineering. Ground supports and beams stay fixed; roof, exterior walls and whole-house acceptance remain separate.`
