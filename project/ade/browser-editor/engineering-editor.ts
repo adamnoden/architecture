@@ -107,6 +107,13 @@ function draw() {
   element('steel-result').textContent = ledger?.status === 'computed-boundary-ledger'
     ? `Known floor and internal-wall gravity: G ${ledger.audit.source.permanentKn.toFixed(3)} kN; Q ${ledger.audit.source.variableKn.toFixed(3)} kN. ${ledger.origins.length} physical origins. ${ledger.unresolvedReceiverIds.length} receiver boundaries need engineering. Ground supports and beams stay fixed; roof, exterior walls and whole-house acceptance remain separate.`
     : steel ? 'The selected structural arrangement is outside the whole-floor ledger domain.' : ''
+  element('steel-member-rows').replaceChildren(...(ledger?.status === 'computed-boundary-ledger' ? ledger.beamTransfers : []).map(member => {
+    const row = document.createElement('tr')
+    for (const value of [member.id, member.elastic.ultimate.maximumMomentKnm.toFixed(3), member.elastic.service.maximumDeflectionMm.toFixed(3), member.elastic.serviceDeflectionComparatorMm.toFixed(3)]) {
+      const cell = document.createElement('td'); cell.textContent = value; row.append(cell)
+    }
+    return row
+  }))
   element('steel-diagnostics').textContent = ledger?.status === 'computed-boundary-ledger'
     ? `${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_OPENING_TRANSFER_REQUIRED').length} opening transfers and ${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_COUPLE_RESISTANCE_REQUIRED').length} eccentric-entry obligations remain. ${steel?.applicability.invalidatedEvidence.join('; ') ?? ''}` : ''
   for (const [name, result] of [['current', current], ['comparison', comparison]] as const) for (const [view, field] of [['plan', 'planSvg'], ['units', 'unitsSvg']] as const) {

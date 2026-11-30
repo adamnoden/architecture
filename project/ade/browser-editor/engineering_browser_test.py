@@ -234,6 +234,8 @@ def check_steel(page, args):
     ledger = cli['wholeFloorGravity']
     assert ledger['audit']['maximumAbsoluteResidualKnOrKnm'] < 1e-9
     assert not cli['upperWallEditAssessment']['sourceBudgetMemberScreensApplicable']
+    cap=next(b for b in ledger['beamTransfers'] if b['id']=='study-north-cap')
+    expect(page.locator('#steel-member-rows')).to_contain_text(f"{cap['elastic']['service']['maximumDeflectionMm']:.3f}")
     assert all(b['screen'] == 'withheld-for-wall-edit' for b in cli['beams'])
     assert page.locator('#steel-result').inner_text().startswith(f"Known floor and internal-wall gravity: G {ledger['audit']['source']['permanentKn']:.3f} kN")
     changed_wall = image.get_attribute('src')

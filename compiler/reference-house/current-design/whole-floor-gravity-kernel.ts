@@ -1,4 +1,4 @@
-import { signedSimpleBeamStatics } from './beam-statics-kernel.js'
+import { signedSimpleBeamStatics, signedElasticBeamResponse } from './beam-statics-kernel.js'
 import { calculateWholeInternalUpperWallLoads } from './upper-wall-floor-kernel.js'
 import type { SteelPrecastGeometry, SteelPrecastSettings } from './steel-precast-kernel.js'
 import type { calculatePrecastFloor } from './precast-floor-kernel.js'
@@ -7,7 +7,7 @@ type XY = readonly [number, number]
 type Floor = ReturnType<typeof calculatePrecastFloor>
 export interface GravityBeam {
   readonly id: string; readonly a: XY; readonly b: XY; readonly spanMm: number
-  readonly section: { readonly widthMm: number; readonly massKgM: number }
+  readonly section: { readonly widthMm: number; readonly massKgM: number; readonly ixxCm4: number; readonly depthMm: number }
   readonly supportPositionsMm: readonly number[]; readonly floorReceiverId: string | null
 }
 export interface GravityOrigin {
@@ -204,7 +204,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     state.set(id, 2); ordered.push(id)
   }
   beams.forEach(b => visit(b.id))
-  const beamTransfers: Array<{ id: string; originIds: string[]; loads: Action[]; permanent: ReturnType<typeof signedSimpleBeamStatics>['summary']; variable: ReturnType<typeof signedSimpleBeamStatics>['summary']; ultimate: ReturnType<typeof signedSimpleBeamStatics>['summary'] }> = []
+  const beamTransfers: Array<{ id: string; originIds: string[]; loads: Action[]; permanent: ReturnType<typeof signedSimpleBeamStatics>['summary']; variable: ReturnType<typeof signedSimpleBeamStatics>['summary']; ultimate: ReturnType<typeof signedSimpleBeamStatics>['summary']; elastic: { service: ReturnType<typeof signedElasticBeamResponse>; ultimate: ReturnType<typeof signedElasticBeamResponse>; elasticStressMpa: number; elasticYieldComparatorMpa: number; serviceDeflectionComparatorMm: number; exceedsEitherKnownLoadComparator: boolean; fullMemberAcceptance: false; supportSettlementIncluded: false; torsionAndConnectionResistanceAccepted: false; deflectionBasis: string } }> = []
   for (const id of ordered) {
     const b = byBeam.get(id)!, n = axis(b), rows = inbox.get(id) ?? []
     const analysed = (actions: Action[], field: 'permanentKn' | 'variableKn', factor = 1) => signedSimpleBeamStatics(b.spanMm,
@@ -213,8 +213,19 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       actions.filter(a => Math.abs(a.b[n] - a.a[n]) <= EPS).map(a => ({ atMm: a.a[n] - b.a[n], kn: factor * a[field] })),
       b.supportPositionsMm as [number, number]).summary
     const ids = [...new Set(rows.map(r => r.originId))]
+    const response = (gf: number, qf: number) => signedElasticBeamResponse(b.spanMm, b.section, s.steelEMpa,
+      rows.filter(a => Math.abs(a.b[n] - a.a[n]) > EPS).map(a => ({ fromMm: Math.min(a.a[n], a.b[n]) - b.a[n],
+        toMm: Math.max(a.a[n], a.b[n]) - b.a[n], knM: (gf * a.permanentKn + qf * a.variableKn) * 1000 / Math.abs(a.b[n] - a.a[n]) })),
+      rows.filter(a => Math.abs(a.b[n] - a.a[n]) <= EPS).map(a => ({ atMm: a.a[n] - b.a[n], kn: gf * a.permanentKn + qf * a.variableKn })),
+      b.supportPositionsMm as [number, number])
+    const service = response(1, 1), ultimate = response(s.permanentFactor, s.variableFactor)
+    const elasticStressMpa = ultimate.maximumMomentKnm * 1e6 / (2 * b.section.ixxCm4 * 1e4 / b.section.depthMm)
+    const serviceDeflectionComparatorMm = (b.supportPositionsMm[1] - b.supportPositionsMm[0]) / s.deflectionRatio
     beamTransfers.push({ id, originIds: ids, loads: rows, permanent: analysed(rows, 'permanentKn'), variable: analysed(rows, 'variableKn'),
-      ultimate: analysed(rows.map(a => ({ ...a, permanentKn: s.permanentFactor * a.permanentKn + s.variableFactor * a.variableKn })), 'permanentKn') })
+      ultimate: analysed(rows.map(a => ({ ...a, permanentKn: s.permanentFactor * a.permanentKn + s.variableFactor * a.variableKn })), 'permanentKn'),
+      elastic: { service, ultimate, elasticStressMpa, elasticYieldComparatorMpa: s.steelYieldMpa, serviceDeflectionComparatorMm,
+        exceedsEitherKnownLoadComparator: elasticStressMpa > s.steelYieldMpa || service.maximumDeflectionMm > serviceDeflectionComparatorMm, fullMemberAcceptance: false, supportSettlementIncluded: false, torsionAndConnectionResistanceAccepted: false,
+        deflectionBasis: 'Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility' } })
     for (const originId of ids) {
       const own = rows.filter(r => r.originId === originId), gg = analysed(own, 'permanentKn'), qq = analysed(own, 'variableKn')
       for (const end of [0, 1]) {
@@ -231,6 +242,11 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   }
   const audit = auditWholeFloorGravity(origins, cuts, couples)
   const obligations = [
+    ...beamTransfers.filter(b => b.elastic.exceedsEitherKnownLoadComparator).map(b => ({ code: 'STR_KNOWN_GRAVITY_ELASTIC_COMPARATOR_EXCEEDED',
+      objectId: `steel/${b.id}`, interfaceId: b.id, message: `The known-load bending/deflection comparison is exceeded at ${b.id}; this member needs redesign before adding excluded actions.` })),
+    ...beamTransfers.filter(b => [...b.elastic.service.reactionsKn, ...b.elastic.ultimate.reactionsKn].some(v => v < -EPS)).map(b => ({
+      code: 'STR_KNOWN_GRAVITY_UPLIFT_RESTRAINT_REQUIRED', objectId: `steel/${b.id}`, interfaceId: b.id,
+      message: `The known-load bilateral comparison requires uplift restraint at ${b.id}; excluded house weight supplies no automatic acceptance.` })),
     ...cuts.filter(c => c.status === 'unlocated-cut').map(c => ({ code: 'STR_GRAVITY_RECEIVER_UNLOCATED', objectId: c.originId, interfaceId: c.receiverId,
       message: `A physical receiving path is unresolved for ${c.originId} at ${c.receiverId}.` })),
     ...cuts.filter(c => c.openingTransferRequired).map(c => ({ code: 'STR_GRAVITY_OPENING_TRANSFER_REQUIRED', objectId: c.originId, interfaceId: c.receiverId,

@@ -14677,6 +14677,62 @@
           "maxMomentAtMm": 1622.5,
           "maximumShearKn": 1.2241960312500002,
           "minimumSignedMomentKnm": -0.002663340275390626
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              0.9550035000000001,
+              0.9550034999999999
+            ],
+            "totalKn": 1.910007,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 0.6965556778125,
+            "maxMomentAtMm": 1622.5000000000002,
+            "maximumShearKn": 0.906811875,
+            "minimumSignedMomentKnm": -0.0019728446484375,
+            "maximumDeflectionMm": 0.05320487279624127,
+            "maxDeflectionAtMm": 1622.5,
+            "supportPositionsMm": [
+              81.875,
+              3163.125
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -2.12251899603561e-17
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              1.2892547250000002,
+              1.2892547250000002
+            ],
+            "totalKn": 2.5785094500000003,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 0.9403501650468752,
+            "maxMomentAtMm": 1622.5,
+            "maximumShearKn": 1.2241960312500002,
+            "minimumSignedMomentKnm": -0.002663340275390626,
+            "maximumDeflectionMm": 0.0718265782749257,
+            "maxDeflectionAtMm": 1622.4999999999995,
+            "supportPositionsMm": [
+              81.875,
+              3163.125
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -1.5329303860257184e-17
+            ]
+          },
+          "elasticStressMpa": 1.5992972622024102,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 8.559027777777779,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -14737,6 +14793,62 @@
           "maxMomentAtMm": 1622.5,
           "maximumShearKn": 1.2241960312500002,
           "minimumSignedMomentKnm": -0.002663340275390626
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              0.9550035000000001,
+              0.9550034999999999
+            ],
+            "totalKn": 1.910007,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 0.6965556778125,
+            "maxMomentAtMm": 1622.5000000000002,
+            "maximumShearKn": 0.906811875,
+            "minimumSignedMomentKnm": -0.0019728446484375,
+            "maximumDeflectionMm": 0.05320487279624127,
+            "maxDeflectionAtMm": 1622.5,
+            "supportPositionsMm": [
+              81.875,
+              3163.125
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -2.12251899603561e-17
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              1.2892547250000002,
+              1.2892547250000002
+            ],
+            "totalKn": 2.5785094500000003,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 0.9403501650468752,
+            "maxMomentAtMm": 1622.5,
+            "maximumShearKn": 1.2241960312500002,
+            "minimumSignedMomentKnm": -0.002663340275390626,
+            "maximumDeflectionMm": 0.0718265782749257,
+            "maxDeflectionAtMm": 1622.4999999999995,
+            "supportPositionsMm": [
+              81.875,
+              3163.125
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -1.5329303860257184e-17
+            ]
+          },
+          "elasticStressMpa": 1.5992972622024102,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 8.559027777777779,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -15049,6 +15161,62 @@
           "maxMomentAtMm": 1407.019910623253,
           "maximumShearKn": 77.5041504477853,
           "minimumSignedMomentKnm": -4.470348358154297e-14
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              65.87288404328004,
+              39.804451320756655
+            ],
+            "totalKn": 105.67733536403668,
+            "equilibriumResidualKn": 1.4551915228366852e-14,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 28.01267193063779,
+            "maxMomentAtMm": 1407.01225837954,
+            "maximumShearKn": 56.77716063696718,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 0.9457515260432667,
+            "maxDeflectionAtMm": 1407.4344408101547,
+            "supportPositionsMm": [
+              0,
+              2815
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              89.78337704630766,
+              54.590992870901154
+            ],
+            "totalKn": 144.3743699172088,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 38.418801735211325,
+            "maxMomentAtMm": 1407.019910623253,
+            "maximumShearKn": 77.5041504477853,
+            "minimumSignedMomentKnm": -4.470348358154297e-14,
+            "maximumDeflectionMm": 1.2970777233730613,
+            "maxDeflectionAtMm": 1407.435467563168,
+            "supportPositionsMm": [
+              0,
+              2815
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -6.390514635812239e-16
+            ]
+          },
+          "elasticStressMpa": 41.92311913131151,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 7.819444444444445,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -15277,6 +15445,62 @@
           "maxMomentAtMm": 1802.433506565105,
           "maximumShearKn": 37.21291112491067,
           "minimumSignedMomentKnm": 0
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              25.87259751991551,
+              27.07375178581028
+            ],
+            "totalKn": 52.94634930572579,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 23.206971058743342,
+            "maxMomentAtMm": 1796.106009255099,
+            "maximumShearKn": 27.07375178581028,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 1.2744469794740345,
+            "maxDeflectionAtMm": 1795.2956969147417,
+            "supportPositionsMm": [
+              0,
+              3585
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              35.097939533546864,
+              37.21291112491067
+            ],
+            "totalKn": 72.31085065845754,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 31.59199472338277,
+            "maxMomentAtMm": 1802.433506565105,
+            "maximumShearKn": 37.21291112491067,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 1.736191243603541,
+            "maxDeflectionAtMm": 1796.8981386278815,
+            "supportPositionsMm": [
+              0,
+              3585
+            ],
+            "supportDeflectionsMm": [
+              0,
+              6.390514635812239e-16
+            ]
+          },
+          "elasticStressMpa": 34.473614443062615,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 9.958333333333334,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -15519,6 +15743,62 @@
           "maxMomentAtMm": 1814.5717278672898,
           "maximumShearKn": 38.384347935147765,
           "minimumSignedMomentKnm": 0
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              26.042218290186177,
+              27.91536647095049
+            ],
+            "totalKn": 53.95758476113667,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 23.51262787344566,
+            "maxMomentAtMm": 1807.8961918262876,
+            "maximumShearKn": 27.91536647095049,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 1.292944136894022,
+            "maxDeflectionAtMm": 1798.2568972330482,
+            "supportPositionsMm": [
+              0,
+              3585
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              35.33399668013377,
+              38.38434793514777
+            ],
+            "totalKn": 73.71834461528155,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 32.018904690797775,
+            "maxMomentAtMm": 1814.5717278672898,
+            "maximumShearKn": 38.384347935147765,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 1.761939942428599,
+            "maxDeflectionAtMm": 1799.9033819886363,
+            "supportPositionsMm": [
+              0,
+              3585
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -6.390514635812239e-16
+            ]
+          },
+          "elasticStressMpa": 34.93946440750543,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 9.958333333333334,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -15883,6 +16163,62 @@
           "maxMomentAtMm": 1252.3742402729813,
           "maximumShearKn": 81.3206912369232,
           "minimumSignedMomentKnm": -0.03496204493250005
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              61.36222495696225,
+              59.186767292109714
+            ],
+            "totalKn": 120.54899224907196,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 34.91294774983112,
+            "maxMomentAtMm": 1252.3786338574291,
+            "maximumShearKn": 59.186767292109714,
+            "minimumSignedMomentKnm": -0.025175029950000035,
+            "maximumDeflectionMm": 0.8291653888458765,
+            "maxDeflectionAtMm": 1251.1267032527808,
+            "supportPositionsMm": [
+              70,
+              2431.6000000000004
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -1.3979250765839274e-16
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              84.22840523123745,
+              81.32069123692321
+            ],
+            "totalKn": 165.54909646816066,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 47.96905318376752,
+            "maxMomentAtMm": 1252.3742402729813,
+            "maximumShearKn": 81.3206912369232,
+            "minimumSignedMomentKnm": -0.03496204493250005,
+            "maximumDeflectionMm": 1.1392418068385453,
+            "maxDeflectionAtMm": 1251.1287283305628,
+            "supportPositionsMm": [
+              70,
+              2431.6000000000004
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -6.590218218181372e-16
+            ]
+          },
+          "elasticStressMpa": 52.34448344067391,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 6.560000000000001,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -16125,6 +16461,62 @@
           "maxMomentAtMm": 1932.1,
           "maximumShearKn": 28.10665504232004,
           "minimumSignedMomentKnm": 0
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              11.8786981825012,
+              20.263931291295762
+            ],
+            "totalKn": 32.14262947379696,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 12.668994808467167,
+            "maxMomentAtMm": 1932.1,
+            "maximumShearKn": 20.263931291295762,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 0.3285971407738647,
+            "maxDeflectionAtMm": 1390.8266117473104,
+            "supportPositionsMm": [
+              0,
+              2604.1
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              16.46507112030586,
+              28.10665504232004
+            ],
+            "totalKn": 44.5717261626259,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 17.575175887081656,
+            "maxMomentAtMm": 1932.1,
+            "maximumShearKn": 28.10665504232004,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 0.4557091504038367,
+            "maxDeflectionAtMm": 1390.9226631675642,
+            "supportPositionsMm": [
+              0,
+              2604.1
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "elasticStressMpa": 19.178271033700288,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 7.233611111111111,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -16569,6 +16961,62 @@
           "maxMomentAtMm": 1302.3363525267841,
           "maximumShearKn": 50.47352562716301,
           "minimumSignedMomentKnm": -4.470348358154297e-14
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              36.80221569156226,
+              33.90485192627774
+            ],
+            "totalKn": 70.70706761784,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 23.983507883231056,
+            "maxMomentAtMm": 1302.328512029646,
+            "maximumShearKn": 36.80221569156226,
+            "minimumSignedMomentKnm": -8.940696716308594e-14,
+            "maximumDeflectionMm": 0.6954614615509619,
+            "maxDeflectionAtMm": 1304.2429601978092,
+            "supportPositionsMm": [
+              0,
+              2610
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              50.47352562716301,
+              46.50425795685741
+            ],
+            "totalKn": 96.97778358402041,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 32.89317744609505,
+            "maxMomentAtMm": 1302.3363525267841,
+            "maximumShearKn": 50.47352562716301,
+            "minimumSignedMomentKnm": -4.470348358154297e-14,
+            "maximumDeflectionMm": 0.9538221133053988,
+            "maxDeflectionAtMm": 1304.243490408152,
+            "supportPositionsMm": [
+              0,
+              2610
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "elasticStressMpa": 35.89348273234026,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 7.25,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -17364,6 +17812,62 @@
           "maxMomentAtMm": 1682.5,
           "maximumShearKn": 76.7808053365252,
           "minimumSignedMomentKnm": 0
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              55.6807161189333,
+              22.75559212484544
+            ],
+            "totalKn": 78.43630824377874,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 47.327617981494335,
+            "maxMomentAtMm": 1682.5,
+            "maximumShearKn": 55.6807161189333,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 6.832630454507835,
+            "maxDeflectionAtMm": 2132.622320039628,
+            "supportPositionsMm": [
+              0,
+              4607.5
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              76.7808053365252,
+              31.4946684702499
+            ],
+            "totalKn": 108.27547380677508,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 65.44186558700244,
+            "maxMomentAtMm": 1682.5,
+            "maximumShearKn": 76.7808053365252,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 9.44664162702595,
+            "maxDeflectionAtMm": 2133.103328772033,
+            "supportPositionsMm": [
+              0,
+              4607.5
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "elasticStressMpa": 129.80370038497733,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 12.79861111111111,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -17536,6 +18040,62 @@
           "maxMomentAtMm": 833.2145964065118,
           "maximumShearKn": 6.1479543489008535,
           "minimumSignedMomentKnm": 0
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              3.912651110089525,
+              4.429279584700242
+            ],
+            "totalKn": 8.341930694789768,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 1.6847653908535347,
+            "maxMomentAtMm": 833.0974925903521,
+            "maximumShearKn": 4.429279584700242,
+            "minimumSignedMomentKnm": -1.862645149230957e-15,
+            "maximumDeflectionMm": 0.032288248408056094,
+            "maxDeflectionAtMm": 805.3741176333062,
+            "supportPositionsMm": [
+              0,
+              1595
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              5.428841807231389,
+              6.1479543489008535
+            ],
+            "totalKn": 11.576796156132243,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 2.3382362832106245,
+            "maxMomentAtMm": 833.2145964065118,
+            "maximumShearKn": 6.1479543489008535,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 0.04481110593747391,
+            "maxDeflectionAtMm": 805.3987866065318,
+            "supportPositionsMm": [
+              0,
+              1595
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "elasticStressMpa": 4.637883092309583,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 4.430555555555555,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -17652,6 +18212,62 @@
           "maxMomentAtMm": 1395.200133214668,
           "maximumShearKn": 39.15664548142652,
           "minimumSignedMomentKnm": -0.0023433734629687503
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              28.24399124097032,
+              27.573696723006016
+            ],
+            "totalKn": 55.81768796397633,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": -1.4901161193847656e-14,
+            "maximumMomentKnm": 18.130767919176076,
+            "maxMomentAtMm": 1395.4710413930295,
+            "maximumShearKn": 28.118022983470322,
+            "minimumSignedMomentKnm": -0.001715063965625,
+            "maximumDeflectionMm": 0.5545708465951849,
+            "maxDeflectionAtMm": 1357.4570575673479,
+            "supportPositionsMm": [
+              57.5,
+              2655
+            ],
+            "supportDeflectionsMm": [
+              0,
+              -5.991107471073974e-17
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              39.331188566551525,
+              38.39933143481654
+            ],
+            "totalKn": 77.73052000136806,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 25.248606900120762,
+            "maxMomentAtMm": 1395.200133214668,
+            "maximumShearKn": 39.15664548142652,
+            "minimumSignedMomentKnm": -0.0023433734629687503,
+            "maximumDeflectionMm": 0.772193678819553,
+            "maxDeflectionAtMm": 1357.4508042192165,
+            "supportPositionsMm": [
+              57.5,
+              2655
+            ],
+            "supportDeflectionsMm": [
+              0,
+              9.985179118456624e-17
+            ]
+          },
+          "elasticStressMpa": 27.551623350170427,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 7.215277777777778,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -17978,6 +18594,62 @@
           "maxMomentAtMm": 500,
           "maximumShearKn": 59.006942702777884,
           "minimumSignedMomentKnm": 0
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              42.949948499856994,
+              16.644718592252694
+            ],
+            "totalKn": 59.59466709210969,
+            "equilibriumResidualKn": 7.275957614183426e-15,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 21.446647874928498,
+            "maxMomentAtMm": 500,
+            "maximumShearKn": 42.949948499856994,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 1.240450698528017,
+            "maxDeflectionAtMm": 802.212845054137,
+            "supportPositionsMm": [
+              0,
+              1800
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              59.006942702777884,
+              22.864413264145337
+            ],
+            "totalKn": 81.87135596692322,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 29.465230745138943,
+            "maxMomentAtMm": 500,
+            "maximumShearKn": 59.006942702777884,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 1.704173305168688,
+            "maxDeflectionAtMm": 802.2033906137656,
+            "supportPositionsMm": [
+              0,
+              1800
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "elasticStressMpa": 142.21698069862788,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 5,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -18234,6 +18906,62 @@
           "maxMomentAtMm": 432.5,
           "maximumShearKn": 11.59268761563994,
           "minimumSignedMomentKnm": 0
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              8.367656622549935,
+              3.8282969599512637
+            ],
+            "totalKn": 12.195953582501199,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 3.597816987318472,
+            "maxMomentAtMm": 432.5,
+            "maximumShearKn": 8.367656622549935,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 0.1282524208407821,
+            "maxDeflectionAtMm": 632.5710145163755,
+            "supportPositionsMm": [
+              0,
+              1400
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              11.59268761563994,
+              5.300678294665916
+            ],
+            "totalKn": 16.893365910305857,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 4.985224816152868,
+            "maxMomentAtMm": 432.5,
+            "maximumShearKn": 11.59268761563994,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 0.17767922083654214,
+            "maxDeflectionAtMm": 632.5371449131601,
+            "supportPositionsMm": [
+              0,
+              1400
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "elasticStressMpa": 24.06170267558819,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 3.888888888888889,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       },
       {
@@ -18402,6 +19130,62 @@
           "maxMomentAtMm": 658.438824316299,
           "maximumShearKn": 19.11430393628942,
           "minimumSignedMomentKnm": -2.91038304567337e-17
+        },
+        "elastic": {
+          "service": {
+            "reactionsKn": [
+              11.394933230379232,
+              14.008898044538112
+            ],
+            "totalKn": 25.403831274917344,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 4.425233880014289,
+            "maxMomentAtMm": 658.4092298100468,
+            "maximumShearKn": 14.008898044538112,
+            "minimumSignedMomentKnm": 0,
+            "maximumDeflectionMm": 0.03177722191942164,
+            "maxDeflectionAtMm": 652.7470142336506,
+            "supportPositionsMm": [
+              0,
+              1300
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              15.538662909354928,
+              19.11430393628942
+            ],
+            "totalKn": 34.65296684564435,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 6.038685079221698,
+            "maxMomentAtMm": 658.438824316299,
+            "maximumShearKn": 19.11430393628942,
+            "minimumSignedMomentKnm": -2.91038304567337e-17,
+            "maximumDeflectionMm": 0.04336132300138225,
+            "maxDeflectionAtMm": 652.7572627667571,
+            "supportPositionsMm": [
+              0,
+              1300
+            ],
+            "supportDeflectionsMm": [
+              0,
+              0
+            ]
+          },
+          "elasticStressMpa": 6.589495313193479,
+          "elasticYieldComparatorMpa": 275,
+          "serviceDeflectionComparatorMm": 3.611111111111111,
+          "exceedsEitherKnownLoadComparator": false,
+          "fullMemberAcceptance": false,
+          "supportSettlementIncluded": false,
+          "torsionAndConnectionResistanceAccepted": false,
+          "deflectionBasis": "Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility"
         }
       }
     ],
@@ -56735,8 +57519,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
-    "caseDigest": "3443b7dc162520da70df550e0517d18d68cc726c0757ac26b4a9b0c91962345f",
+    "bindingDigest": "7dbd0ef012532a4009cb94ea3a48c29fca9c9863be304289af9f51828997fc5f",
+    "caseDigest": "8ce3dd03d25dc490cd0207990c17eeb94626516f2e6f9bba057cad71292efcb3",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -56766,7 +57550,7 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "26ea271aef8dadcca4aec5a06e83a98c498fdacf",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
       "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
@@ -56774,9 +57558,9 @@
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-      "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+      "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4f7b3f563c67a0d695f3f75851c206f21cd02cbd",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"

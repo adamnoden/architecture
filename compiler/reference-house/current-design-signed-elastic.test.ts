@@ -1,0 +1,66 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { elasticBeamResponse, signedElasticBeamResponse } from './current-design/beam-statics-kernel.js'
+import { readFileSync } from 'node:fs'
+import { calculateSteelPrecast } from './current-design/steel-precast-kernel.js'
+const E = 210000, I = 10000, EI = E * I * 1e4
+const close = (a: number, b: number) => assert.ok(Math.abs(a - b) < 1e-8 * Math.max(1, Math.abs(b)), `${a} != ${b}`)
+test('signed elastic full UDL, reversal, cancellation and rigidity scaling match independent closed forms', () => {
+  const L = 6000, w = 10
+  const run = (load: number, e = E) => signedElasticBeamResponse(L, { ixxCm4: I }, e, [{ fromMm: 0, toMm: L, knM: load }], [])
+  const down = run(w), up = run(-w), stiff = run(w, 2 * E)
+  close(down.maximumDeflectionMm, 5 * w * L ** 4 / (384 * EI)); close(down.maxDeflectionAtMm, L / 2)
+  close(up.maximumDeflectionMm, down.maximumDeflectionMm); close(up.reactionsKn[0], -down.reactionsKn[0])
+  close(stiff.maximumDeflectionMm, down.maximumDeflectionMm / 2); close(stiff.maximumMomentKnm, down.maximumMomentKnm)
+  const zero = signedElasticBeamResponse(L, { ixxCm4: I }, E, [{ fromMm: 0, toMm: L, knM: w }, { fromMm: 0, toMm: L, knM: -w }], [])
+  close(zero.maximumMomentKnm, 0); close(zero.maximumDeflectionMm, 0)
+  assert.throws(() => elasticBeamResponse(L, { ixxCm4: I }, E, [], [{ atMm: 1, kn: -1 }]), /downward/)
+  assert.throws(() => signedElasticBeamResponse(L, { ixxCm4: 0 }, E, [], []), /positive/)
+})
+test('opposite point forces have zero total load but nonzero off-knot opposite deflection extrema', () => {
+  const L = 6000, P = 30000
+  const r = signedElasticBeamResponse(L, { ixxCm4: I }, E, [], [{ atMm: L / 3, kn: P / 1000 }, { atMm: 2 * L / 3, kn: -P / 1000 }])
+  close(r.totalKn, 0); close(r.reactionsKn[0], P / 3000); close(r.reactionsKn[1], -P / 3000)
+  close(r.maximumMomentKnm, P * L / 9e6)
+  close(r.maximumDeflectionMm, 2 * Math.sqrt(6) * P * L ** 3 / (2187 * EI))
+  const x = L * Math.sqrt(2 / 27)
+  assert.ok(Math.min(Math.abs(r.maxDeflectionAtMm - x), Math.abs(r.maxDeflectionAtMm - (L - x))) < 1e-7)
+})
+test('a short loaded overhang governs deflection between supports and retains the negative remote reaction', () => {
+  const a = 100, l = 4000, P = 30000
+  const r = signedElasticBeamResponse(a + l, { ixxCm4: I }, E, [], [{ atMm: 0, kn: P / 1000 }], [a, a + l])
+  close(r.reactionsKn[0], P * (a + l) / l / 1000); close(r.reactionsKn[1], -P * a / l / 1000)
+  close(r.maximumMomentKnm, P * a / 1e6)
+  close(r.maximumDeflectionMm, P * a * l ** 2 / (9 * Math.sqrt(3) * EI))
+  close(r.maxDeflectionAtMm, a + l * (1 - 1 / Math.sqrt(3)))
+  assert.ok(r.maximumDeflectionMm > P * a ** 2 * (a + l) / (3 * EI))
+  r.supportDeflectionsMm.forEach(v => close(v, 0))
+})
+test('actual known member response recomputes after wall/load/stiffness edits without borrowing the earlier proxy screen', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const run = (settings: object) => calculateSteelPrecast(source.geometry, { ...source.settings, ...settings })
+  const baseline = run({}), x = baseline.wholeFloorGravity
+  assert.equal(x.status, 'computed-boundary-ledger'); if (x.status !== 'computed-boundary-ledger') return
+  const cap = x.beamTransfers.find(b => b.id === 'study-north-cap')!, trimmer = x.beamTransfers.find(b => b.id === 'stair-east-south')!
+  assert.ok(cap.elastic.ultimate.maximumMomentKnm > baseline.beams.find(b => b.id === cap.id)!.ultimate.maximumMomentKnm * 1.7)
+  assert.ok(trimmer.elastic.service.maximumDeflectionMm > baseline.beams.find(b => b.id === trimmer.id)!.service.maximumDeflectionMm)
+  const stiffer = run({ steelEMpa: source.settings.steelEMpa * 2 }).wholeFloorGravity
+  assert.equal(stiffer.status, 'computed-boundary-ledger'); if (stiffer.status !== 'computed-boundary-ledger') return
+  close(stiffer.audit.source.permanentKn, x.audit.source.permanentKn)
+  for (const member of x.beamTransfers) {
+    const changed: typeof member = stiffer.beamTransfers.find(b => b.id === member.id)!
+    close(changed.elastic.service.maximumDeflectionMm, member.elastic.service.maximumDeflectionMm / 2)
+    close(changed.elastic.ultimate.maximumMomentKnm, member.elastic.ultimate.maximumMomentKnm)
+    assert.equal(changed.elastic.fullMemberAcceptance, false)
+  }
+  const wall = source.geometry.upperWalls.find((w: { id: string }) => w.id === 'bed2-L-north')
+  const moved = run({ upperWallEdits: { schema: 'str-occupied-upper-wall-edits/1', units: 'mm', walls: [{ id: `FIRST/${wall.id}`,
+    fromMm: [wall.a[0], wall.a[1] + 250], toMm: [wall.b[0], wall.b[1] + 250] }] } }).wholeFloorGravity
+  assert.equal(moved.status, 'computed-boundary-ledger'); if (moved.status !== 'computed-boundary-ledger') return
+  assert.notEqual(moved.beamTransfers.find(b => b.id === cap.id)!.elastic.service.maximumDeflectionMm, cap.elastic.service.maximumDeflectionMm)
+  close(moved.audit.source.permanentKn, x.audit.source.permanentKn)
+  const adverse = run({ finishLoadKnM2: 50 }).wholeFloorGravity
+  assert.equal(adverse.status, 'computed-boundary-ledger'); if (adverse.status !== 'computed-boundary-ledger') return
+  assert.ok(adverse.beamTransfers.some(b => b.elastic.exceedsEitherKnownLoadComparator))
+  assert.equal(adverse.completeHouseProof, false)
+})
