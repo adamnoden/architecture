@@ -6,23 +6,6 @@
 <text x="16" y="12" class="text-label" text-anchor="start" data-entity="title">Steel + precast · critical-member comparison</text>
 <text x="16" y="19" class="text-note" text-anchor="start" data-entity="scope">Source-ground datum · north up · not a complete framing plan</text>
 <rect x="20.433" y="28.433" width="151.133" height="151.133" class="line-secondary fill-paper" data-entity="floor-envelope"/>
-<line x1="80" y1="184" x2="80" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed2-east" data-objectId="FIRST/bed2-east" data-scope="upper-wall load placement only"/>
-<line x1="53.567" y1="148.667" x2="80" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed2-north-main" data-objectId="FIRST/bed2-north-main" data-scope="upper-wall load placement only"/>
-<line x1="53.567" y1="148.667" x2="53.567" y2="140.7" class="line-secondary" data-entity="upper-wall-FIRST/bed2-L-return" data-objectId="FIRST/bed2-L-return" data-scope="upper-wall load placement only"/>
-<line x1="16" y1="140.7" x2="53.567" y2="140.7" class="line-secondary" data-entity="upper-wall-FIRST/bed2-L-north" data-objectId="FIRST/bed2-L-north" data-scope="upper-wall load placement only"/>
-<line x1="112" y1="184" x2="112" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-west" data-objectId="FIRST/bed3-west" data-scope="upper-wall load placement only"/>
-<line x1="112" y1="148.667" x2="140" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-north-main" data-objectId="FIRST/bed3-north-main" data-scope="upper-wall load placement only"/>
-<line x1="140" y1="148.667" x2="140" y2="97.333" class="line-secondary" data-entity="upper-wall-FIRST/wet-spine" data-objectId="FIRST/wet-spine" data-scope="upper-wall load placement only"/>
-<line x1="140" y1="134.667" x2="176" y2="134.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-L-north" data-objectId="FIRST/bed3-L-north" data-scope="upper-wall load placement only"/>
-<line x1="140" y1="97.333" x2="176" y2="97.333" class="line-secondary" data-entity="upper-wall-FIRST/bath-north" data-objectId="FIRST/bath-north" data-scope="upper-wall load placement only"/>
-<line x1="54.7" y1="65.967" x2="74.367" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-west" data-objectId="FIRST/rear-west" data-scope="upper-wall load placement only"/>
-<line x1="74.367" y1="77.167" x2="74.367" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-west-return" data-objectId="FIRST/rear-west-return" data-scope="upper-wall load placement only"/>
-<line x1="116.7" y1="73.467" x2="140" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/rear-east" data-objectId="FIRST/rear-east" data-scope="upper-wall load placement only"/>
-<line x1="117.633" y1="75.1" x2="117.633" y2="24" class="line-secondary" data-entity="upper-wall-FIRST/rear-divider" data-objectId="FIRST/rear-divider" data-scope="upper-wall load placement only"/>
-<line x1="54.7" y1="65.967" x2="54.7" y2="24" class="line-secondary" data-entity="upper-wall-FIRST/rear-wet-east" data-objectId="FIRST/rear-wet-east" data-scope="upper-wall load placement only"/>
-<line x1="140" y1="97.333" x2="140" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/wet-spine-principal" data-objectId="FIRST/wet-spine-principal" data-scope="upper-wall load placement only"/>
-<line x1="140" y1="73.467" x2="176" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/rear-east-principal" data-objectId="FIRST/rear-east-principal" data-scope="upper-wall load placement only"/>
-<line x1="16" y1="65.967" x2="54.7" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-wet-south" data-objectId="FIRST/rear-wet-south" data-scope="upper-wall load placement only"/>
 <rect x="20.433" y="140.7" width="33.133" height="38.867" class="line-secondary" data-entity="field-SW-L"/>
 <rect x="53.567" y="148.667" width="26.433" height="30.9" class="line-secondary" data-entity="field-SW-main"/>
 <rect x="112" y="148.667" width="28" height="30.9" class="line-secondary" data-entity="field-SE-front"/>
@@ -44,6 +27,40 @@
 <rect x="81.133" y="147.533" width="29.733" height="30.9" class="line-secondary fill-paper" data-entity="entrance-void"/>
 <rect x="72.183" y="24" width="4.367" height="56.667" class="line-secondary fill-faint" data-entity="portal-wall-loggia-west-weather"/>
 <rect x="115.45" y="24" width="4.367" height="56.667" class="line-secondary fill-faint" data-entity="portal-wall-loggia-east-weather"/>
+<rect x="79.067" y="148.667" width="1.867" height="35.333" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-east"/>
+<line x1="80" y1="184" x2="80" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed2-east" data-objectId="FIRST/bed2-east" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="53.567" y="147.733" width="26.433" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-north-main"/>
+<line x1="53.567" y1="148.667" x2="80" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed2-north-main" data-objectId="FIRST/bed2-north-main" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="52.633" y="140.7" width="1.867" height="7.967" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-L-return"/>
+<line x1="53.567" y1="148.667" x2="53.567" y2="140.7" class="line-secondary" data-entity="upper-wall-FIRST/bed2-L-return" data-objectId="FIRST/bed2-L-return" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="16" y="139.767" width="37.567" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-L-north"/>
+<line x1="16" y1="140.7" x2="53.567" y2="140.7" class="line-secondary" data-entity="upper-wall-FIRST/bed2-L-north" data-objectId="FIRST/bed2-L-north" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="111.067" y="148.667" width="1.867" height="35.333" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed3-west"/>
+<line x1="112" y1="184" x2="112" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-west" data-objectId="FIRST/bed3-west" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="112" y="147.733" width="28" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed3-north-main"/>
+<line x1="112" y1="148.667" x2="140" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-north-main" data-objectId="FIRST/bed3-north-main" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="139.067" y="97.333" width="1.867" height="51.333" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/wet-spine"/>
+<line x1="140" y1="148.667" x2="140" y2="97.333" class="line-secondary" data-entity="upper-wall-FIRST/wet-spine" data-objectId="FIRST/wet-spine" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="140" y="133.733" width="36" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed3-L-north"/>
+<line x1="140" y1="134.667" x2="176" y2="134.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-L-north" data-objectId="FIRST/bed3-L-north" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="140" y="96.4" width="36" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bath-north"/>
+<line x1="140" y1="97.333" x2="176" y2="97.333" class="line-secondary" data-entity="upper-wall-FIRST/bath-north" data-objectId="FIRST/bath-north" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="54.7" y="65.033" width="19.667" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-west"/>
+<line x1="54.7" y1="65.967" x2="74.367" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-west" data-objectId="FIRST/rear-west" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="73.433" y="65.967" width="1.867" height="11.2" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-west-return"/>
+<line x1="74.367" y1="77.167" x2="74.367" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-west-return" data-objectId="FIRST/rear-west-return" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="116.7" y="72.033" width="23.3" height="2.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-east"/>
+<line x1="116.7" y1="73.467" x2="140" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/rear-east" data-objectId="FIRST/rear-east" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="116.7" y="24" width="1.867" height="51.1" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-divider"/>
+<line x1="117.633" y1="75.1" x2="117.633" y2="24" class="line-secondary" data-entity="upper-wall-FIRST/rear-divider" data-objectId="FIRST/rear-divider" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="53.767" y="24" width="1.867" height="41.967" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-wet-east"/>
+<line x1="54.7" y1="65.967" x2="54.7" y2="24" class="line-secondary" data-entity="upper-wall-FIRST/rear-wet-east" data-objectId="FIRST/rear-wet-east" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="139.067" y="73.467" width="1.867" height="23.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/wet-spine-principal"/>
+<line x1="140" y1="97.333" x2="140" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/wet-spine-principal" data-objectId="FIRST/wet-spine-principal" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="140" y="72.033" width="36" height="2.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-east-principal"/>
+<line x1="140" y1="73.467" x2="176" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/rear-east-principal" data-objectId="FIRST/rear-east-principal" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="16" y="65.033" width="38.7" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-wet-south"/>
+<line x1="16" y1="65.967" x2="54.7" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-wet-south" data-objectId="FIRST/rear-wet-south" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
 <text x="84" y="104" class="text-note" text-anchor="start" data-entity="court-label">COURT</text>
 <text x="25.333" y="96" class="text-note" text-anchor="start" data-entity="stair-label">STAIR</text>
 <rect x="53.9" y="85.9" width="2.667" height="2.667" class="line-secondary" data-entity="straight-stair-post"/>
@@ -103,7 +120,7 @@
 <rect x="138.8" y="148.8" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-0"/>
 <rect x="138.8" y="131.467" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-1"/>
 <text x="142" y="141.333" class="text-marker" text-anchor="start" data-entity="service-spine-bridge-label">B14</text>
-<text x="16" y="196" class="text-note" text-anchor="start" data-entity="legend">Solid: beam screens. Squares: receiving locations, bearings unqualified.</text>
+<text x="16" y="196" class="text-note" text-anchor="start" data-entity="legend">Grey: upper-wall cores. Black: beam comparisons; seats unqualified.</text>
 <text x="16" y="204" class="text-note" text-anchor="start" data-entity="schedule-0">B1  portal-court · 3.081 m seats · 203x203x60 UC</text>
 <text x="16" y="208.2" class="text-note" text-anchor="start" data-entity="schedule-1">B2  portal-garden · 3.081 m seats · 203x203x60 UC</text>
 <text x="16" y="212.4" class="text-note" text-anchor="start" data-entity="schedule-2">B3  rear-wet · 2.815 m seats · 254x254x73 UC</text>

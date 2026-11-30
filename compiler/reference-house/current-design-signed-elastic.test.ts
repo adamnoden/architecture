@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { elasticBeamResponse, signedElasticBeamResponse } from './current-design/beam-statics-kernel.js'
 import { readFileSync } from 'node:fs'
+import { drawSteelPrecastComparison } from './current-design/steel-precast-view.js'
 import { calculateSteelPrecast } from './current-design/steel-precast-kernel.js'
 import { calculateWholeFloorGravity, type GravityPad } from './current-design/whole-floor-gravity-kernel.js'
 const E = 210000, I = 10000, EI = E * I * 1e4
@@ -96,4 +97,31 @@ test('six actual pad plan interfaces retain reaction eccentricity and reject mis
   assert.ok(tiny.unresolvedReceiverIds.includes('portal-court/physical-end-0'))
   close(tiny.audit.source.permanentKn, x.audit.source.permanentKn)
   assert.ok(tiny.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+})
+test('wall centroid allocations do not conceal a core overhanging its beam flange', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const wall = source.geometry.upperWalls.find((w: { id: string }) => w.id === 'bed2-L-north')
+  const run = (offset: number) => calculateSteelPrecast(source.geometry, { ...source.settings, upperWallEdits: {
+    schema: 'str-occupied-upper-wall-edits/1', units: 'mm', walls: [{ id: `FIRST/${wall.id}`,
+      fromMm: [wall.a[0], wall.a[1] + offset], toMm: [wall.b[0], wall.b[1] + offset] }] } })
+  const inside = run(50), overhanging = run(100), a = inside.wholeFloorGravity, b = overhanging.wholeFloorGravity
+  assert.equal(a.status, 'computed-boundary-ledger'); assert.equal(b.status, 'computed-boundary-ledger')
+  if (a.status !== 'computed-boundary-ledger' || b.status !== 'computed-boundary-ledger') return
+  const warning = (x: typeof a) => x.obligations.filter(o => o.code === 'STR_WALL_CORE_OVERHANGS_LINE_RECEIVER'
+    && 'objectId' in o && o.objectId === `FIRST/${wall.id}` && 'interfaceId' in o && o.interfaceId === 'study-north-cap')
+  assert.equal(warning(a).length, 0); assert.equal(warning(b).length, 1)
+  close(a.audit.source.permanentKn, b.audit.source.permanentKn)
+  assert.ok(b.beamTransfers.find(v => v.id === 'study-north-cap')!.originIds.includes(`internal-wall/${wall.id}`))
+  assert.equal(b.completeHouseProof, false)
+})
+test('authored wall cores draw above void masks and retain their actual thickness', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const result = calculateSteelPrecast(source.geometry, source.settings), view = drawSteelPrecastComparison(result)
+  const plan = view.plan.primitives, lastMask = Math.max(...['court', 'stair-void', 'entrance-void'].map(id => plan.findIndex(p => p.id === id)))
+  for (const wall of result.geometry.upperWalls) {
+    const index = plan.findIndex(p => p.id === `upper-wall-core-FIRST/${wall.id}`), primitive = plan[index]
+    assert.ok(index > lastMask)
+    assert.equal(primitive.kind, 'rect'); if (primitive.kind !== 'rect') continue
+    close(wall.a[1] === wall.b[1] ? primitive.height : primitive.width, (wall.core[1] - wall.core[0]) / 75)
+  }
 })

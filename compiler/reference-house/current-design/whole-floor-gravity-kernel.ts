@@ -270,6 +270,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   }
   const audit = auditWholeFloorGravity(origins, cuts, couples)
   const obligations = [
+    ...upper.footprintDiagnostics,
     ...beamTransfers.filter(b => b.elastic.exceedsEitherKnownLoadComparator).map(b => ({ code: 'STR_KNOWN_GRAVITY_ELASTIC_COMPARATOR_EXCEEDED',
       objectId: `steel/${b.id}`, interfaceId: b.id, message: `The known-load bending/deflection comparison is exceeded at ${b.id}; this member needs redesign before adding excluded actions.` })),
     ...beamTransfers.filter(b => [...b.elastic.service.reactionsKn, ...b.elastic.ultimate.reactionsKn].some(v => v < -EPS)).map(b => ({

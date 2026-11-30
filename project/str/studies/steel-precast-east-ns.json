@@ -19375,6 +19375,18 @@
             4800.000000000001,
             1325
           ],
+          "directSeatFootprints": [
+            {
+              "id": "entrance-west",
+              "from": 332.5,
+              "to": 3917.5,
+              "normalBandMm": [
+                4672.7,
+                4927.3
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -19431,6 +19443,18 @@
             3808.75,
             2650.0000000000005
           ],
+          "directSeatFootprints": [
+            {
+              "id": "study-cloak-north",
+              "from": 2817.5,
+              "to": 4800,
+              "normalBandMm": [
+                2580,
+                2720
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -19474,11 +19498,17 @@
             2817.5000000000005,
             2948.75
           ],
+          "directSeatFootprints": [],
           "supported": [
             {
               "wallId": "bed2-L-return",
               "partId": "closure-12",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                2817.5,
+                2822.5
+              ],
+              "coreNormalBandContained": false,
               "extentMm": [
                 2650,
                 2680
@@ -19563,6 +19593,18 @@
             1408.75,
             3247.5
           ],
+          "directSeatFootprints": [
+            {
+              "id": "study-north-cap",
+              "from": 332.5,
+              "to": 2942.5,
+              "normalBandMm": [
+                3120.2,
+                3374.8
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -19619,11 +19661,28 @@
             7200,
             1325
           ],
+          "directSeatFootprints": [
+            {
+              "id": "entrance-east",
+              "from": 332.5,
+              "to": 3917.5,
+              "normalBandMm": [
+                7072.7,
+                7327.3
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [
             {
               "wallId": "bed3-west",
               "partId": "closure-35",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                7200,
+                7205
+              ],
+              "coreNormalBandContained": false,
               "extentMm": [
                 302.5,
                 332.5
@@ -19723,6 +19782,18 @@
             8250,
             2650.0000000000005
           ],
+          "directSeatFootprints": [
+            {
+              "id": "wc-north",
+              "from": 7200,
+              "to": 9300,
+              "normalBandMm": [
+                2580,
+                2720
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -19765,6 +19836,18 @@
           "grossCentroidXYMm": [
             9300,
             4575
+          ],
+          "directSeatFootprints": [
+            {
+              "id": "service-spine-wall",
+              "from": 332.5,
+              "to": 8290,
+              "normalBandMm": [
+                9230,
+                9370
+              ],
+              "coreNormalBandContained": true
+            }
           ],
           "supported": [],
           "directRemainder": [
@@ -19809,11 +19892,17 @@
             10650,
             3701.400473933649
           ],
+          "directSeatFootprints": [],
           "supported": [
             {
               "wallId": "bed3-L-north",
               "partId": "south-east-gallery/P1",
               "partKind": "factory-unit",
+              "assignedPartNormalBandMm": [
+                2725,
+                3912.5
+              ],
+              "coreNormalBandContained": true,
               "extentMm": [
                 9300,
                 9330
@@ -19861,6 +19950,11 @@
               "wallId": "bed3-L-north",
               "partId": "east-south/P1",
               "partKind": "factory-unit",
+              "assignedPartNormalBandMm": [
+                302.5,
+                6490
+              ],
+              "coreNormalBandContained": true,
               "extentMm": [
                 9375,
                 10565
@@ -19908,6 +20002,11 @@
               "wallId": "bed3-L-north",
               "partId": "east-south/P2",
               "partKind": "factory-unit",
+              "assignedPartNormalBandMm": [
+                302.5,
+                6490
+              ],
+              "coreNormalBandContained": true,
               "extentMm": [
                 10575,
                 11656.6
@@ -19955,6 +20054,11 @@
               "wallId": "bed3-L-north",
               "partId": "closure-49",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                302.5,
+                6490
+              ],
+              "coreNormalBandContained": true,
               "extentMm": [
                 9370,
                 9375
@@ -20002,6 +20106,11 @@
               "wallId": "bed3-L-north",
               "partId": "closure-52",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                302.5,
+                6490
+              ],
+              "coreNormalBandContained": true,
               "extentMm": [
                 10565,
                 10575
@@ -20049,6 +20158,11 @@
               "wallId": "bed3-L-north",
               "partId": "closure-55",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                302.5,
+                6490
+              ],
+              "coreNormalBandContained": true,
               "extentMm": [
                 11656.6,
                 11661.6
@@ -20146,6 +20260,18 @@
             10650,
             6500.000000000001
           ],
+          "directSeatFootprints": [
+            {
+              "id": "bath-north",
+              "from": 9230,
+              "to": 11661.6,
+              "normalBandMm": [
+                6372.7,
+                6627.3
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -20202,11 +20328,17 @@
             3640,
             8852.5
           ],
+          "directSeatFootprints": [],
           "supported": [
             {
               "wallId": "rear-west",
               "partId": "closure-25",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                8852.5,
+                8857.5
+              ],
+              "coreNormalBandContained": false,
               "extentMm": [
                 2912.5,
                 4313.75
@@ -20304,6 +20436,18 @@
             4377.500000000001,
             8432.5
           ],
+          "directSeatFootprints": [
+            {
+              "id": "loggia-west-weather",
+              "from": 7750,
+              "to": 11667.5,
+              "normalBandMm": [
+                4213.75,
+                4541.25
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -20346,6 +20490,18 @@
           "grossCentroidXYMm": [
             8426.25,
             8290
+          ],
+          "directSeatFootprints": [
+            {
+              "id": "rear-east",
+              "from": 7552.5,
+              "to": 12000,
+              "normalBandMm": [
+                8182.5,
+                8397.5
+              ],
+              "coreNormalBandContained": true
+            }
           ],
           "supported": [],
           "directRemainder": [
@@ -20390,11 +20546,28 @@
             7622.5,
             10083.75
           ],
+          "directSeatFootprints": [
+            {
+              "id": "loggia-east-weather",
+              "from": 7750,
+              "to": 11667.5,
+              "normalBandMm": [
+                7458.75,
+                7786.25
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [
             {
               "wallId": "rear-divider",
               "partId": "closure-38",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                7622.5,
+                7627.5
+              ],
+              "coreNormalBandContained": false,
               "extentMm": [
                 11667.5,
                 11697.5
@@ -20494,6 +20667,18 @@
             2902.5,
             10426.25
           ],
+          "directSeatFootprints": [
+            {
+              "id": "rear-wet",
+              "from": 8852.5,
+              "to": 11667.5,
+              "normalBandMm": [
+                2775.2,
+                3029.8
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -20550,6 +20735,18 @@
             9301.40047393365,
             7395
           ],
+          "directSeatFootprints": [
+            {
+              "id": "service-spine-wall",
+              "from": 332.5,
+              "to": 8290,
+              "normalBandMm": [
+                9230,
+                9370
+              ],
+              "coreNormalBandContained": true
+            }
+          ],
           "supported": [],
           "directRemainder": [
             {
@@ -20592,6 +20789,18 @@
           "grossCentroidXYMm": [
             10650,
             8288.609880749575
+          ],
+          "directSeatFootprints": [
+            {
+              "id": "rear-east",
+              "from": 7552.5,
+              "to": 12000,
+              "normalBandMm": [
+                8182.5,
+                8397.5
+              ],
+              "coreNormalBandContained": true
+            }
           ],
           "supported": [],
           "directRemainder": [
@@ -20636,11 +20845,17 @@
             1451.25,
             8853.900473933649
           ],
+          "directSeatFootprints": [],
           "supported": [
             {
               "wallId": "rear-wet-south",
               "partId": "closure-1",
               "partKind": "joint-closure",
+              "assignedPartNormalBandMm": [
+                8852.5,
+                8857.5
+              ],
+              "coreNormalBandContained": false,
               "extentMm": [
                 302.5,
                 2892.5
@@ -20720,6 +20935,11 @@
           "wallId": "bed2-L-return",
           "partId": "closure-12",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            2817.5,
+            2822.5
+          ],
+          "coreNormalBandContained": false,
           "extentMm": [
             2650,
             2680
@@ -20767,6 +20987,11 @@
           "wallId": "bed3-west",
           "partId": "closure-35",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            7200,
+            7205
+          ],
+          "coreNormalBandContained": false,
           "extentMm": [
             302.5,
             332.5
@@ -20814,6 +21039,11 @@
           "wallId": "bed3-L-north",
           "partId": "south-east-gallery/P1",
           "partKind": "factory-unit",
+          "assignedPartNormalBandMm": [
+            2725,
+            3912.5
+          ],
+          "coreNormalBandContained": true,
           "extentMm": [
             9300,
             9330
@@ -20861,6 +21091,11 @@
           "wallId": "bed3-L-north",
           "partId": "east-south/P1",
           "partKind": "factory-unit",
+          "assignedPartNormalBandMm": [
+            302.5,
+            6490
+          ],
+          "coreNormalBandContained": true,
           "extentMm": [
             9375,
             10565
@@ -20908,6 +21143,11 @@
           "wallId": "bed3-L-north",
           "partId": "east-south/P2",
           "partKind": "factory-unit",
+          "assignedPartNormalBandMm": [
+            302.5,
+            6490
+          ],
+          "coreNormalBandContained": true,
           "extentMm": [
             10575,
             11656.6
@@ -20955,6 +21195,11 @@
           "wallId": "bed3-L-north",
           "partId": "closure-49",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            302.5,
+            6490
+          ],
+          "coreNormalBandContained": true,
           "extentMm": [
             9370,
             9375
@@ -21002,6 +21247,11 @@
           "wallId": "bed3-L-north",
           "partId": "closure-52",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            302.5,
+            6490
+          ],
+          "coreNormalBandContained": true,
           "extentMm": [
             10565,
             10575
@@ -21049,6 +21299,11 @@
           "wallId": "bed3-L-north",
           "partId": "closure-55",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            302.5,
+            6490
+          ],
+          "coreNormalBandContained": true,
           "extentMm": [
             11656.6,
             11661.6
@@ -21096,6 +21351,11 @@
           "wallId": "rear-west",
           "partId": "closure-25",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            8852.5,
+            8857.5
+          ],
+          "coreNormalBandContained": false,
           "extentMm": [
             2912.5,
             4313.75
@@ -21143,6 +21403,11 @@
           "wallId": "rear-divider",
           "partId": "closure-38",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            7622.5,
+            7627.5
+          ],
+          "coreNormalBandContained": false,
           "extentMm": [
             11667.5,
             11697.5
@@ -21190,6 +21455,11 @@
           "wallId": "rear-wet-south",
           "partId": "closure-1",
           "partKind": "joint-closure",
+          "assignedPartNormalBandMm": [
+            8852.5,
+            8857.5
+          ],
+          "coreNormalBandContained": false,
           "extentMm": [
             302.5,
             2892.5
@@ -24034,6 +24304,79 @@
           "adjacentJointLoadRedistributionIncluded": false
         }
       ],
+      "footprintDiagnostics": [
+        {
+          "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+          "objectId": "FIRST/bed2-L-return",
+          "interfaceId": "closure-12",
+          "coreNormalBandMm": [
+            2747.5,
+            2887.5
+          ],
+          "receiverNormalBandMm": [
+            2817.5,
+            2822.5
+          ],
+          "message": "The core of FIRST/bed2-L-return crosses the normal edge of closure-12. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+        },
+        {
+          "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+          "objectId": "FIRST/bed3-west",
+          "interfaceId": "closure-35",
+          "coreNormalBandMm": [
+            7130,
+            7270
+          ],
+          "receiverNormalBandMm": [
+            7200,
+            7205
+          ],
+          "message": "The core of FIRST/bed3-west crosses the normal edge of closure-35. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+        },
+        {
+          "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+          "objectId": "FIRST/rear-west",
+          "interfaceId": "closure-25",
+          "coreNormalBandMm": [
+            8782.5,
+            8922.5
+          ],
+          "receiverNormalBandMm": [
+            8852.5,
+            8857.5
+          ],
+          "message": "The core of FIRST/rear-west crosses the normal edge of closure-25. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+        },
+        {
+          "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+          "objectId": "FIRST/rear-divider",
+          "interfaceId": "closure-38",
+          "coreNormalBandMm": [
+            7552.5,
+            7692.5
+          ],
+          "receiverNormalBandMm": [
+            7622.5,
+            7627.5
+          ],
+          "message": "The core of FIRST/rear-divider crosses the normal edge of closure-38. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+        },
+        {
+          "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+          "objectId": "FIRST/rear-wet-south",
+          "interfaceId": "closure-1",
+          "coreNormalBandMm": [
+            8782.5,
+            8922.5
+          ],
+          "receiverNormalBandMm": [
+            8852.5,
+            8857.5
+          ],
+          "message": "The core of FIRST/rear-wet-south crosses the normal edge of closure-1. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+        }
+      ],
+      "loadPlacementBasis": "Centroid-line gravity and first moments, not full-width contact or adjacent unit/joint redistribution",
       "inventory": {
         "grossPermanentKn": 547.6928875,
         "spanningPermanentKn": 83.48471119999999,
@@ -26358,6 +26701,76 @@
       "lower masonry/arch and foundation selfweight"
     ],
     "obligations": [
+      {
+        "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+        "objectId": "FIRST/bed2-L-return",
+        "interfaceId": "closure-12",
+        "coreNormalBandMm": [
+          2747.5,
+          2887.5
+        ],
+        "receiverNormalBandMm": [
+          2817.5,
+          2822.5
+        ],
+        "message": "The core of FIRST/bed2-L-return crosses the normal edge of closure-12. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+      },
+      {
+        "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+        "objectId": "FIRST/bed3-west",
+        "interfaceId": "closure-35",
+        "coreNormalBandMm": [
+          7130,
+          7270
+        ],
+        "receiverNormalBandMm": [
+          7200,
+          7205
+        ],
+        "message": "The core of FIRST/bed3-west crosses the normal edge of closure-35. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+      },
+      {
+        "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+        "objectId": "FIRST/rear-west",
+        "interfaceId": "closure-25",
+        "coreNormalBandMm": [
+          8782.5,
+          8922.5
+        ],
+        "receiverNormalBandMm": [
+          8852.5,
+          8857.5
+        ],
+        "message": "The core of FIRST/rear-west crosses the normal edge of closure-25. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+      },
+      {
+        "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+        "objectId": "FIRST/rear-divider",
+        "interfaceId": "closure-38",
+        "coreNormalBandMm": [
+          7552.5,
+          7692.5
+        ],
+        "receiverNormalBandMm": [
+          7622.5,
+          7627.5
+        ],
+        "message": "The core of FIRST/rear-divider crosses the normal edge of closure-38. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+      },
+      {
+        "code": "STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED",
+        "objectId": "FIRST/rear-wet-south",
+        "interfaceId": "closure-1",
+        "coreNormalBandMm": [
+          8782.5,
+          8922.5
+        ],
+        "receiverNormalBandMm": [
+          8852.5,
+          8857.5
+        ],
+        "message": "The core of FIRST/rear-wet-south crosses the normal edge of closure-1. Actual unit/joint load distribution needs resolution beyond this centroid-line budget."
+      },
       {
         "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
         "objectId": "internal-wall/bed2-east",
@@ -55842,6 +56255,18 @@
           9300,
           4575
         ],
+        "directSeatFootprints": [
+          {
+            "id": "service-spine-wall",
+            "from": 332.5,
+            "to": 8290,
+            "normalBandMm": [
+              9230,
+              9370
+            ],
+            "coreNormalBandContained": true
+          }
+        ],
         "supported": [],
         "directRemainder": [
           {
@@ -55885,11 +56310,17 @@
           10483.75,
           3701.400473933649
         ],
+        "directSeatFootprints": [],
         "supported": [
           {
             "wallId": "bed3-L-north",
             "partId": "east-south/P1",
             "partKind": "factory-unit",
+            "assignedPartNormalBandMm": [
+              302.5,
+              6490
+            ],
+            "coreNormalBandContained": true,
             "extentMm": [
               9375,
               10565
@@ -55937,6 +56368,11 @@
             "wallId": "bed3-L-north",
             "partId": "east-south/P2",
             "partKind": "factory-unit",
+            "assignedPartNormalBandMm": [
+              302.5,
+              6490
+            ],
+            "coreNormalBandContained": true,
             "extentMm": [
               10575,
               11656.6
@@ -55984,6 +56420,11 @@
             "wallId": "bed3-L-north",
             "partId": "closure-49",
             "partKind": "joint-closure",
+            "assignedPartNormalBandMm": [
+              302.5,
+              6490
+            ],
+            "coreNormalBandContained": true,
             "extentMm": [
               9370,
               9375
@@ -56031,6 +56472,11 @@
             "wallId": "bed3-L-north",
             "partId": "closure-52",
             "partKind": "joint-closure",
+            "assignedPartNormalBandMm": [
+              302.5,
+              6490
+            ],
+            "coreNormalBandContained": true,
             "extentMm": [
               10565,
               10575
@@ -56078,6 +56524,11 @@
             "wallId": "bed3-L-north",
             "partId": "closure-55",
             "partKind": "joint-closure",
+            "assignedPartNormalBandMm": [
+              302.5,
+              6490
+            ],
+            "coreNormalBandContained": true,
             "extentMm": [
               11656.6,
               11661.6
@@ -56175,6 +56626,18 @@
           10483.75,
           6500.000000000001
         ],
+        "directSeatFootprints": [
+          {
+            "id": "bath-north",
+            "from": 9230,
+            "to": 11661.6,
+            "normalBandMm": [
+              6372.7,
+              6627.3
+            ],
+            "coreNormalBandContained": true
+          }
+        ],
         "supported": [],
         "directRemainder": [
           {
@@ -56231,6 +56694,18 @@
           9301.40047393365,
           7395
         ],
+        "directSeatFootprints": [
+          {
+            "id": "service-spine-wall",
+            "from": 332.5,
+            "to": 8290,
+            "normalBandMm": [
+              9230,
+              9370
+            ],
+            "coreNormalBandContained": true
+          }
+        ],
         "supported": [],
         "directRemainder": [
           {
@@ -56274,6 +56749,18 @@
           10483.75,
           8288.609880749575
         ],
+        "directSeatFootprints": [
+          {
+            "id": "rear-east",
+            "from": 7552.5,
+            "to": 12000,
+            "normalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "coreNormalBandContained": true
+          }
+        ],
         "supported": [],
         "directRemainder": [
           {
@@ -56299,6 +56786,11 @@
         "wallId": "bed3-L-north",
         "partId": "east-south/P1",
         "partKind": "factory-unit",
+        "assignedPartNormalBandMm": [
+          302.5,
+          6490
+        ],
+        "coreNormalBandContained": true,
         "extentMm": [
           9375,
           10565
@@ -56346,6 +56838,11 @@
         "wallId": "bed3-L-north",
         "partId": "east-south/P2",
         "partKind": "factory-unit",
+        "assignedPartNormalBandMm": [
+          302.5,
+          6490
+        ],
+        "coreNormalBandContained": true,
         "extentMm": [
           10575,
           11656.6
@@ -56393,6 +56890,11 @@
         "wallId": "bed3-L-north",
         "partId": "closure-49",
         "partKind": "joint-closure",
+        "assignedPartNormalBandMm": [
+          302.5,
+          6490
+        ],
+        "coreNormalBandContained": true,
         "extentMm": [
           9370,
           9375
@@ -56440,6 +56942,11 @@
         "wallId": "bed3-L-north",
         "partId": "closure-52",
         "partKind": "joint-closure",
+        "assignedPartNormalBandMm": [
+          302.5,
+          6490
+        ],
+        "coreNormalBandContained": true,
         "extentMm": [
           10565,
           10575
@@ -56487,6 +56994,11 @@
         "wallId": "bed3-L-north",
         "partId": "closure-55",
         "partKind": "joint-closure",
+        "assignedPartNormalBandMm": [
+          302.5,
+          6490
+        ],
+        "coreNormalBandContained": true,
         "extentMm": [
           11656.6,
           11661.6
@@ -56929,6 +57441,8 @@
         "adjacentJointLoadRedistributionIncluded": false
       }
     ],
+    "footprintDiagnostics": [],
+    "loadPlacementBasis": "Centroid-line gravity and first moments, not full-width contact or adjacent unit/joint redistribution",
     "inventory": {
       "grossPermanentKn": 178.5314025,
       "spanningPermanentKn": 29.9787112,
@@ -57491,8 +58005,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "ad30e746e540ffb23d91d3cd994451cc4ecfbc6d41e355aea95998a2515f06ce",
-    "caseDigest": "5135fd3fbf94e73e2eafe19fd39a8128fe84024fd31ab85dc8f1d9b59d546216",
+    "bindingDigest": "5ca7115e9fa30dad93766aaaacd0a74174e467fa51ae75aee82fbe03005dbce9",
+    "caseDigest": "cb3df6e34f2f570cfc61fcf459302e1c4a99319653628d1259dd300f1eff1df5",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -57524,15 +58038,15 @@
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
       "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "4d6afae267c4c2caa98e44af8591e546ea5429b8",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
       "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
-      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "80841639ed7ce9eae93134fb6d6679c5a3074c24",
+      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "54c809c9c06f418a53b16c775a98bcf7540a66df",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"

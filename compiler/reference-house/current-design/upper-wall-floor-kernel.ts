@@ -46,7 +46,8 @@ function calculateWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, fl
     if (to <= from || w.a[normal] < domain[normal] || w.a[normal] > domain[normal + 2]) return []
     const directSeats = floor.topology.supports.filter(p => p.axis === (normal === 0 ? 'x' : 'y')
       && normalCentroidMm >= p.atMm - p.widthMm / 2 && normalCentroidMm <= p.atMm + p.widthMm / 2)
-      .map(p => ({ id: p.id, from: p.extentMm[0], to: p.extentMm[1] }))
+      .map(p => ({ id: p.id, from: p.extentMm[0], to: p.extentMm[1], normalBandMm: [p.atMm - p.widthMm / 2, p.atMm + p.widthMm / 2],
+        coreNormalBandContained: w.core[0] >= p.atMm - p.widthMm / 2 - 1e-7 && w.core[1] <= p.atMm + p.widthMm / 2 + 1e-7 }))
     const supported = parts.flatMap(p => {
       const pn = p.direction === 'NS' ? 1 : 0, pc = 1 - pn
       const lo = Math.max(from, p.rect[along]), hi = Math.min(to, p.rect[along + 2])
@@ -59,7 +60,8 @@ function calculateWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, fl
       const at: [number, number] = [0, 0]; at[along] = (subLo + subHi) / 2; at[normal] = normalCentroidMm
       const a = p.bearings[0].centreMm, b = p.bearings[1].centreMm
       const fraction = (at[pn] - a) / (b - a)
-      return [{ wallId: w.id, partId: p.id, partKind: p.kind, extentMm: [subLo, subHi], lineKnM, forceKn, atXYMm: at,
+      return [{ wallId: w.id, partId: p.id, partKind: p.kind, assignedPartNormalBandMm: [p.rect[normal], p.rect[normal + 2]],
+        coreNormalBandContained: w.core[0] >= p.rect[normal] - 1e-7 && w.core[1] <= p.rect[normal + 2] + 1e-7, extentMm: [subLo, subHi], lineKnM, forceKn, atXYMm: at,
         unitLoading: along === pn ? 'distributed' as const : 'point' as const,
         normalExtentMm: along === pn ? [subLo, subHi] : [normalCentroidMm, normalCentroidMm],
         receiverLoading: along === pn ? 'point' as const : 'strip' as const,
@@ -85,8 +87,16 @@ function calculateWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, fl
     return [{ id: w.id, alongAxis: along, axisNormalMm: w.a[normal], extentMm: [from, to],
       coreMm: w.core, faceFinishMm: w.faceFinish, heightBudgetMm: s.upperWallHeightMm,
       lineKnM, normalCentroidMm, grossPermanentKn: lineKnM * (to - from) / 1000, grossCentroidXYMm: centre,
-      supported, directRemainder }]
+      directSeatFootprints: directSeats.filter(p => p.from < to && p.to > from), supported, directRemainder }]
   })
+  const footprintDiagnostics = walls.flatMap(w => [
+    ...w.directSeatFootprints.filter(p => !p.coreNormalBandContained).map(p => ({ code: 'STR_WALL_CORE_OVERHANGS_LINE_RECEIVER',
+      objectId: `FIRST/${w.id}`, interfaceId: p.id, coreNormalBandMm: w.coreMm, receiverNormalBandMm: p.normalBandMm,
+      message: `The full core of FIRST/${w.id} projects beyond ${p.id}. Its centroid-line reaction is not a full-width bearing or load-spread proof.` })),
+    ...w.supported.filter(p => !p.coreNormalBandContained).map(p => ({ code: 'STR_WALL_FOOTPRINT_DISTRIBUTION_REQUIRED',
+      objectId: `FIRST/${w.id}`, interfaceId: p.partId, coreNormalBandMm: w.coreMm, receiverNormalBandMm: p.assignedPartNormalBandMm,
+      message: `The core of FIRST/${w.id} crosses the normal edge of ${p.partId}. Actual unit/joint load distribution needs resolution beyond this centroid-line budget.` })),
+  ])
   const actions = walls.flatMap(w => w.supported)
   const receiverLoads = actions.flatMap(a => a.reactions.map(r => ({
     id: `${a.wallId}/${a.partId}/${r.supportId}`, wallId: a.wallId, partId: a.partId,
@@ -117,7 +127,8 @@ function calculateWallLoads(g: SteelPrecastGeometry, s: SteelPrecastSettings, fl
   const inventoryFirstMomentsKnm = [0, 1].map(axis => walls.reduce((n, w) => n + w.grossPermanentKn * w.grossCentroidXYMm[axis] / 1000, 0))
   const allocatedFirstMomentsKnm = [0, 1].map(axis => appliedFirstMomentsKnm[axis]
     + direct.reduce((n, a) => n + a.permanentKn * a.atXYMm[axis] / 1000, 0))
-  return { axisDomainXYXYMm: domain, walls, actions, receiverLoads, productDemands,
+  return { axisDomainXYXYMm: domain, walls, actions, receiverLoads, productDemands, footprintDiagnostics,
+    loadPlacementBasis: 'Centroid-line gravity and first moments, not full-width contact or adjacent unit/joint redistribution' as const,
     inventory: { grossPermanentKn, spanningPermanentKn: appliedKn,
       directRemainderPermanentKn: direct.reduce((n, a) => n + a.permanentKn, 0),
       forceResidualKn: appliedKn + direct.reduce((n, a) => n + a.permanentKn, 0) - grossPermanentKn,

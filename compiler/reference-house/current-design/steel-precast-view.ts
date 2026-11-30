@@ -15,13 +15,19 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       text('title', 16, 12, 'Steel + precast · critical-member comparison', 'label'),
       text('scope', 16, 19, 'Source-ground datum · north up · not a complete framing plan'),
       rect('floor-envelope', g.floorEnvelopeXYXYMm, 'paper'),
-      ...g.upperWalls.map(w => ({ kind: 'line' as const, id: 'upper-wall-FIRST/' + w.id, role: 'secondary' as const, a: p(...w.a), b: p(...w.b), metadata: { objectId: 'FIRST/' + w.id, scope: 'upper-wall load placement only' } })),
       ...g.floorFields.map(f => rect('field-' + f.id, f.rectangleXYXYMm)),
       rect('court', xyxy(g.courtXYWHMm), 'paper'), rect('stair-void', xyxy(g.stair.footprintXYWHMm), 'paper'),
       rect('entrance-void', xyxy(g.entranceVoidXYWHMm), 'paper'),
       ...result.portalBearings.walls.map(w => {
         const wall = g.floorSupportWalls.find(v => v.id === w.id)!
         return rect('portal-wall-' + w.id, [wall.core[0], wall.a[1], wall.core[1], wall.b[1]], 'faint')
+      }),
+      ...g.upperWalls.flatMap((w): DrawingPrimitiveV2[] => {
+        const horizontal = w.a[1] === w.b[1]
+        const r = horizontal ? [Math.min(w.a[0], w.b[0]), w.core[0], Math.max(w.a[0], w.b[0]), w.core[1]]
+          : [w.core[0], Math.min(w.a[1], w.b[1]), w.core[1], Math.max(w.a[1], w.b[1])]
+        return [rect('upper-wall-core-FIRST/' + w.id, r, 'faint'), { kind: 'line', id: 'upper-wall-FIRST/' + w.id,
+          role: 'secondary', a: p(...w.a), b: p(...w.b), metadata: { objectId: 'FIRST/' + w.id, scope: 'Authored upper-wall core; coordination and footprint load spread unqualified' } }]
       }),
       text('court-label', p(5100, 6000).x, p(5100, 6000).y, 'COURT'),
       text('stair-label', p(700, 6600).x, p(700, 6600).y, 'STAIR'),
@@ -36,7 +42,7 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
           text(b.id + '-label', (a.x + z.x) / 2 + (vertical ? 2 : -2), (a.y + z.y) / 2 - (vertical ? 0 : 2)
             + (['stair-east-north', 'stair-west-sill'].includes(b.id) ? 3 : 0), 'B' + (i + 1), 'marker')]
       }),
-      text('legend', 16, 196, 'Solid: beam screens. Squares: receiving locations, bearings unqualified.', 'note'),
+      text('legend', 16, 196, 'Grey: upper-wall cores. Black: beam comparisons; seats unqualified.', 'note'),
       ...result.beams.map((b, i) => text('schedule-' + i, 16, 204 + i * 4.2,
         `B${i + 1}  ${b.id} · ${(b.supportSpanMm / 1000).toFixed(3)} m seats · ${b.section.id}`)),
       text('half-level', 16, 276, `${result.beams.flatMap((b, i) => ['stair-midlanding', 'stair-west-sill'].includes(b.id) ? ['B' + (i + 1)] : []).join(', ')}: half-landing level. Stair post continues to ground support.`),

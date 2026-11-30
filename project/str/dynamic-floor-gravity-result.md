@@ -39,3 +39,9 @@ Independent controls cover upward UDL and load reversal, exact signed cancellati
 Four portal ends, the west stair half-landing end and the west bath-beam end now bind to their existing finite pad plan geometries. The ledger checks the complete nominal contact footprint against the actual member cut/seat and pad rectangle, preserving the eccentric reaction position. Missing/moved pads, ambiguous end references or a fictitiously shrunken contact revert to an unresolved cut. Earlier pad reactions or pressures are not imported.
 
 This locates six nominal beam-to-pad plan cuts, reducing the default long-NS unlocated interface count from31to25. It does not join every direct floor/wall load on each pad, establish a complete underface demand, qualify the bed/receiver or resolve transfer through the lower masonry to the ground. Those boundaries remain explicitly false.
+
+### Full wall footprint remains visible
+
+The mass and first-moment calculation is explicitly a centroid-line gravity budget. It does not establish full-width bearing, load spread across adjacent factory units/joints or wall coordination. A moved core extending beyond the selected direct flange produces an object/interface-specific warning even while its centroid remains over that flange. A core crossing the normal edge of an assigned unit/closure similarly identifies the outstanding distribution. The plan draws the actual core widths above the void masks, so unsupported edits remain visible rather than disappearing behind a courtyard or stair blank.
+
+An adverse control moves the study wall 100 mm while retaining its centroid over the 254.6 mm flange: the core projection is flagged, conserved gravity remains calculable and no bearing acceptance is granted. A 50 mm move keeps that core inside the flange. Drawing controls verify all authored core widths and their order above the void masks.
