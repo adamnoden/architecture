@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T10:59:53.527Z",
-  "expiresAt": "2026-11-30T11:44:53.527Z",
+  "heartbeatAt": "2026-11-30T11:18:20.673Z",
+  "expiresAt": "2026-11-30T12:03:20.673Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -33,8 +33,9 @@
   },
   "branch": "work/dynamic-floor-gravity-20261130",
   "checkpoint": {
-    "evidence": "Frozen9ac native/browser/wind/publication/site review green; canonical health running. Complete continuation f633ce72/treef74f5ba2 remote:36 structural+187 control tests, real occupied drag/CLI/undo/adverse browser proofs, strict producers and final rendered review. Parallel CI preserves46 prior steps and pinned runtime/browser prerequisites; actual scheduling awaits its exact-head CI.",
-    "next": "After final9ac health, run fresh3lease preflights and merge/verify/release worker leases. Reconcile continuation with merged main, bind this lease to its new PR and require full exact-head independent parallel CI plus rendered/publication preflight before second merge."
+    "evidence": "Executor became unavailable after all source was safely published. First PR1640 exact9ac native/browser/wind/publication/site review verified; full canonical health still running. Complete continuation f633ce72/treef74f5ba2 preserved in stacked draftPR1641:36 structural+187 control tests and actual occupied browser/CLI/adverse/rendered proofs pass. This renewal is exact-CAS connector-only runtime maintenance, not canonical CLI or publication preflight.",
+    "next": "Await exact9ac full CI and hosted canonical all-three lease preflight; inspect fresh reports and merge only if all conditions hold. Then reconcile1641 with verified main and require its own exact-head CI/publication admission. Keep unadmitted rendering/engineering holds explicit.",
+    "blocker": "No usable executor. Local CLI and additional rendered/PDF inspection unavailable; do not infer acceptance from this lease or old CI."
   },
   "pr": 1640
 }
