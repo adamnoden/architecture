@@ -1,10 +1,24 @@
 import type { DrawingSceneV2, DrawingPrimitiveV2 } from '../../publication-drawing-v2/model.js'
 import type { calculateSteelPrecast } from './steel-precast-kernel.js'
 
+const planTransform = { xScale: 1 / 75, yScale: -1 / 75, xOffset: 16, yOffset: 184 }
+const planPoint = (x: number, y: number) => ({ x: planTransform.xOffset + x * planTransform.xScale, y: planTransform.yOffset + y * planTransform.yScale })
+
+/** Interaction coordinates come from the same owner as the printed plan. */
+export function steelPlanInteraction(g: ReturnType<typeof calculateSteelPrecast>['geometry']) {
+  const xs = [...g.upperWalls.flatMap(w => [w.a[0], w.b[0]]), g.floorEnvelopeXYXYMm[0], g.floorEnvelopeXYXYMm[2]]
+  const ys = [...g.upperWalls.flatMap(w => [w.a[1], w.b[1]]), g.floorEnvelopeXYXYMm[1], g.floorEnvelopeXYXYMm[3]]
+  const topLeft = planPoint(Math.min(...xs) - 300, Math.max(...ys) + 300)
+  const bottomRight = planPoint(Math.max(...xs) + 300, Math.min(...ys) - 300)
+  return { schema: 'str-steel-plan-interaction/1' as const, units: 'mm' as const,
+    paperWidthMm: 210, paperHeightMm: 297, modelToPaper: { ...planTransform },
+    viewBox: [topLeft.x, topLeft.y, bottomRight.x - topLeft.x, bottomRight.y - topLeft.y] }
+}
+
 /** Inspection drawings: the result owns every dimension; manufacturing and erection remain unqualified. */
 export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSteelPrecast>) {
   const g = result.geometry, s = result.settings
-  const p = (x: number, y: number) => ({ x: 16 + x / 75, y: 184 - y / 75 })
+  const p = planPoint
   const rect = (id: string, r: readonly number[], fill: 'none' | 'paper' | 'faint' = 'none'): DrawingPrimitiveV2 => ({ kind: 'rect', id,
     ...p(r[0], r[3]), width: (r[2] - r[0]) / 75, height: (r[3] - r[1]) / 75, stroke: 'secondary', fill })
   const xyxy = (r: readonly number[]) => [r[0], r[1], r[0] + r[2], r[1] + r[3]]

@@ -1,3 +1,4 @@
+import { steelPlanInteraction } from '../../../compiler/reference-house/current-design/steel-precast-view.js'
 import {readWetBeamEndDevelopmentControls} from '../../../compiler/reference-house/current-design/structural-wet-beam-end-settings.js'
 import type { IncomingMessage, ServerResponse } from 'node:http'
 import { compileEngineeringDocument, readEngineeringDocument, readSteelPrecastDocument } from '../../../compiler/reference-house/current-design/engineering-document.js'
@@ -82,7 +83,7 @@ export async function runEditorEngineeringRequest(input: unknown) {
     storeDrain: inlet?.storeDrain ?? null,
     inletBank: inlet&&bank?{settings:inlet.settings,receiver:bank,carrier:inlet.joinedDirection.room.bankShelfCarrier,route:inlet.joinedDirection.room.indoorRoutes,sourceOnlyBound:inlet.bound}:null,
     steelPrecast: steel ? { settings: steel.settings, walls: steel.geometry.upperWalls.map(w => ({ ...w, id: `FIRST/${w.id}` })),
-      floor: steel.precastFloor, gravity: steel.wholeFloorGravity, applicability: steel.upperWallEditAssessment,
+      interaction: steelPlanInteraction(steel.geometry), floor: steel.precastFloor, gravity: steel.wholeFloorGravity, applicability: steel.upperWallEditAssessment,
       diagnostics: [...steel.diagnostics, ...(steel.wholeFloorGravity.status === 'computed-boundary-ledger' ? steel.wholeFloorGravity.obligations : [])],
       planSvg: renderDrawingSceneV2Svg(steel.drawings.plan), unitsSvg: renderDrawingSceneV2Svg(steel.drawings.units) } : null,
     roof: roof ? { ...roof, svg: renderDrawingSceneV2Svg(roof.drawing) } : null,

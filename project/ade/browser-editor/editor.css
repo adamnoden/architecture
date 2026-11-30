@@ -34,3 +34,12 @@ th, td { padding: .5rem; text-align: left; border-bottom: 1px solid #cac7b9; }
 #identity { overflow-wrap: anywhere; font-size: .8rem; }
 @media (max-width: 760px) { .workspace { grid-template-columns: 1fr; } }
 @media (max-width: 440px) { .plans { grid-template-columns: 1fr; } }
+
+#steel-wall-canvas { display: block; width: 100%; max-height: 720px; aspect-ratio: 1; background: white; touch-action: none; }
+#steel-wall-canvas [data-wall-id] { cursor: grab; stroke: transparent; pointer-events: stroke; }
+#steel-wall-canvas [data-wall-id]:hover { stroke: #05664d88; }
+#steel-wall-drag-ghost { stroke: #05664d; opacity: .7; pointer-events: none; }
+#steel-drag-status { min-height: 1.5em; }
+
+.table-scroll { overflow-x: auto; }
+#steel-member-rows tr[data-exceeds="true"], #steel-critical { color: #8b3528; background: #f8e9e3; }

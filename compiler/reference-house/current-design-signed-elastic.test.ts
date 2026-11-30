@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { elasticBeamResponse, signedElasticBeamResponse } from './current-design/beam-statics-kernel.js'
 import { readFileSync } from 'node:fs'
-import { drawSteelPrecastComparison } from './current-design/steel-precast-view.js'
+import { drawSteelPrecastComparison, steelPlanInteraction } from './current-design/steel-precast-view.js'
 import { calculateSteelPrecast } from './current-design/steel-precast-kernel.js'
 import { calculateWholeFloorGravity, type GravityPad } from './current-design/whole-floor-gravity-kernel.js'
 const E = 210000, I = 10000, EI = E * I * 1e4
@@ -123,5 +123,23 @@ test('authored wall cores draw above void masks and retain their actual thicknes
     assert.ok(index > lastMask)
     assert.equal(primitive.kind, 'rect'); if (primitive.kind !== 'rect') continue
     close(wall.a[1] === wall.b[1] ? primitive.height : primitive.width, (wall.core[1] - wall.core[0]) / 75)
+  }
+})
+test('interactive wall coordinates use the same transform and occupied source as the printed plan', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const result = calculateSteelPrecast(source.geometry, source.settings), plan = drawSteelPrecastComparison(result).plan
+  const interaction = steelPlanInteraction(result.geometry), t = interaction.modelToPaper
+  const originalScale = t.xScale
+  t.xScale = 999
+  assert.equal(steelPlanInteraction(result.geometry).modelToPaper.xScale, originalScale)
+  t.xScale = originalScale
+  assert.equal(interaction.schema, 'str-steel-plan-interaction/1')
+  assert.equal(interaction.paperWidthMm, plan.widthMm); assert.equal(interaction.paperHeightMm, plan.heightMm)
+  assert.ok(interaction.viewBox.every(Number.isFinite) && interaction.viewBox[2] > 0 && interaction.viewBox[3] > 0)
+  for (const wall of result.geometry.upperWalls) {
+    const p = plan.primitives.find(p => p.id === `upper-wall-FIRST/${wall.id}`)!
+    assert.equal(p.kind, 'line'); if (p.kind !== 'line') continue
+    close(p.a.x, t.xOffset + wall.a[0] * t.xScale); close(p.a.y, t.yOffset + wall.a[1] * t.yScale)
+    close((p.b.x - t.xOffset) / t.xScale, wall.b[0]); close((p.b.y - t.yOffset) / t.yScale, wall.b[1])
   }
 })

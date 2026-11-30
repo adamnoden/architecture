@@ -1090,7 +1090,7 @@
   "bindings": {
     "disciplines": {
       "had-closed-service-floor": "474d0cbba814fe8e07cd2890a42ceee767e967e6f25cbaaf16f1a1bde00b8fe7",
-      "had-fixed-inlet-arrangement": "7e293e591a4026ef2471370cbd2876534e3466eea20a393fdce64bc13023db9d",
+      "had-fixed-inlet-arrangement": "b38a4ccf12f79d470eca05808fd724c37a641421be3c121830aaa8452844493d",
       "had-house-vertical-profile": "6eeee59a1f2024e2bd6433faf1dd2b0e13d30518aed0a0f27318676547f733a0",
       "had-inlet-indoor-reference": "17c2db4157befd9b00eab6e7d18e3fe46a2d7e9145581fc387c62c2f1475e732",
       "had-inlet-south-development": "0519b492e2ef81c613841a8878a9435a2fe3986149e8ba16e251108029eeba58",
@@ -1100,13 +1100,13 @@
       "had-occupied-services": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "had-selected-water": "3c8bac4e6cdbae0d451901a086250233e07a1f1138a80b1cd0824d22e92f4576",
       "ias-study-lighting": "9f938967c0a4e8b0c4623d19d60ffeb6da72ef157e8c4205e06f86129d40aae9",
-      "ias-study-room-perspective": "157103ea8828f6ee0b41b43554c4ea344c7944974be99d467494a12ee26651a5",
-      "mat-roof-pitch-reference": "6246cc9a65f1c884405559b6351beb83f985459a4df3f92e70ca43a437a2156e",
+      "ias-study-room-perspective": "0bb78e402622ec24a68aef3d2d069137ab3952b84be4937ec8bcae2a0a25f7bf",
+      "mat-roof-pitch-reference": "274298d3192f6a368b8194ada2205430363a4cb431bc58e351c97faac6de2535",
       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
       "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
-      "str-masonry-frame-comparison": "d58d013664ddf792b38db4acd52fa7fe4f71daabf7165fbbf0b6357ce075e18e",
-      "str-steel-precast-comparison": "879de5a7fc7ed65061aa163bd083de6b77794098a6efaecf7180b2ce4291ed24",
+      "str-masonry-frame-comparison": "886d5f42da863da8b2804eb1f4f9d9a3f5cdad9b0097a2235034fa5248090e22",
+      "str-steel-precast-comparison": "ffe9e18246d59ffba772b31506422cd9754bda4fe92f896cc358b0ac3f60a537",
       "str-vertical-floor-comparison": "e342caffc8b8dbe6f1a7bacf5d8cb2087ce7cb7de3cdfdf0f41f1bab31f87e47"
     },
     "authoredDefaults": {
@@ -1256,7 +1256,7 @@
       "compiler/reference-house/current-design/stair-correspondence.ts": "16b0b9082501de09f3ca0f6f437dce52a629b423",
       "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
       "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "4d6afae267c4c2caa98e44af8591e546ea5429b8",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/structural-current-finite-joint-settings.ts": "72a952f60e866534d126324c59b0b1defa2902b3",
       "compiler/reference-house/current-design/structural-current-finite-joint.ts": "4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e",

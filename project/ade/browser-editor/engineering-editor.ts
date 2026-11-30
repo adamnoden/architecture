@@ -1,3 +1,4 @@
+import { installSteelWallDrag } from './steel-wall-drag.js'
 import {readWetBeamEndDevelopmentControls} from '../../../compiler/reference-house/current-design/structural-wet-beam-end-settings.js'
 import {readGroundPocketSettings} from '../../../compiler/reference-house/current-design/structural-ground-pocket-settings.js'
 import {readCurrentFiniteJointSettings,currentFiniteJointDefaults} from '../../../compiler/reference-house/current-design/structural-current-finite-joint-settings.js'
@@ -27,6 +28,18 @@ let current: EngineeringReply | undefined
 let comparison: EngineeringReply | undefined
 let comparisonLabel = 'Starting document'
 const id = () => crypto.randomUUID()
+const wallDrag = installSteelWallDrag(document.getElementById('steel-wall-canvas') as unknown as SVGSVGElement,
+  () => current && active && currentEngineeringReply(state, active, current) && current.steelPrecast ? { key: state, steel: current.steelPrecast } : undefined,
+  wallId => { element<HTMLSelectElement>('steel-wall').value = wallId; steelWallFields() },
+  (wallId, fromMm, toMm) => changed(applyEngineeringEdit(state, { schema: 'current-engineering-edit/1', units: 'mm', base: engineeringBase(state),
+    operation: { kind: 'set-steel-upper-wall', wallId, fromMm, toMm } })), element('steel-drag-status'))
+
+function showDiagnostic(message: string, expanded = true, label = 'Engineering diagnostic') {
+  const details = element<HTMLDetailsElement>('diagnostic-details')
+  details.hidden = !message; details.open = expanded
+  element('diagnostic-summary').textContent = label
+  element('diagnostic').textContent = message
+}
 async function request(ticket: EngineeringTicket) {
   const response = await fetch('/api/engineering/compile', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ticket }) })
   const result = await response.json()
@@ -101,6 +114,7 @@ function steelWallFields() {
   if (wall) for (const [id, value] of [['steel-x1', wall.a[0]], ['steel-y1', wall.a[1]], ['steel-x2', wall.b[0]], ['steel-y2', wall.b[1]]] as const) element<HTMLInputElement>(id).value = String(value)
 }
 function draw() {
+  wallDrag.render()
   const steel = current?.steelPrecast
   element('steel-views').hidden = !steel
   const ledger = steel?.gravity
@@ -109,11 +123,16 @@ function draw() {
     : steel ? 'The selected structural arrangement is outside the whole-floor ledger domain.' : ''
   element('steel-member-rows').replaceChildren(...(ledger?.status === 'computed-boundary-ledger' ? ledger.beamTransfers : []).map(member => {
     const row = document.createElement('tr')
-    for (const value of [member.id, member.elastic.ultimate.maximumMomentKnm.toFixed(3), member.elastic.service.maximumDeflectionMm.toFixed(3), member.elastic.serviceDeflectionComparatorMm.toFixed(3)]) {
+    row.dataset.exceeds = String(member.elastic.exceedsEitherKnownLoadComparator)
+    for (const value of [member.id, member.elastic.ultimate.maximumMomentKnm.toFixed(3), `${member.elastic.elasticStressMpa.toFixed(1)} / ${member.elastic.elasticYieldComparatorMpa.toFixed(0)}`,  member.elastic.service.maximumDeflectionMm.toFixed(3), member.elastic.serviceDeflectionComparatorMm.toFixed(3)]) {
       const cell = document.createElement('td'); cell.textContent = value; row.append(cell)
     }
     return row
   }))
+  const critical = ledger?.status === 'computed-boundary-ledger' ? ledger.obligations.filter(o =>
+    o.code === 'STR_KNOWN_GRAVITY_ELASTIC_COMPARATOR_EXCEEDED' || o.code === 'STR_KNOWN_GRAVITY_UPLIFT_RESTRAINT_REQUIRED') : []
+  element('steel-critical').hidden = !critical.length
+  element('steel-critical').textContent = critical.map(o => o.message).join(' ')
   element('steel-diagnostics').textContent = ledger?.status === 'computed-boundary-ledger'
     ? `${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_OPENING_TRANSFER_REQUIRED').length} opening transfers and ${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_COUPLE_RESISTANCE_REQUIRED').length} eccentric-entry obligations and ${ledger.obligations.filter(o => o.code.startsWith('STR_WALL_')).length} wall-footprint warnings remain. ${steel?.applicability.invalidatedEvidence.join('; ') ?? ''}` : ''
   for (const [name, result] of [['current', current], ['comparison', comparison]] as const) for (const [view, field] of [['plan', 'planSvg'], ['units', 'unitsSvg']] as const) {
@@ -253,20 +272,21 @@ async function refresh() {
     controls()
     if (!comparison) comparison = accepted
     element('analysis').textContent = `Engineering ready for revision ${state.revision}.`
-    element('diagnostic').textContent = accepted.coordinationDiagnostics.map(issue => issue.message).join(' ')
+    showDiagnostic(accepted.coordinationDiagnostics.map(issue => issue.message).join(' '), false, `${accepted.coordinationDiagnostics.length} engineering notes`)
     draw()
   } catch (error) {
     if (active === ticket) {
       element('analysis').textContent = `Revision ${state.revision} could not compile.`
-      element('diagnostic').textContent = error instanceof Error ? error.message : String(error)
+      showDiagnostic(error instanceof Error ? error.message : String(error))
     }
   }
 }
 function changed(result: ReturnType<typeof applyEngineeringEdit>) {
-  if (result.status === 'rejected') { element('diagnostic').textContent = result.message; return }
+  wallDrag.cancel()
+  if (result.status === 'rejected') { showDiagnostic(result.message); return }
   if (result.state === state) return
   state = result.state
-  element('diagnostic').textContent = ''
+  showDiagnostic('')
   controls()
   void refresh()
 }
@@ -319,6 +339,7 @@ for (const direction of ['undo', 'redo'] as const) button(direction).addEventLis
 button('pin').addEventListener('click', () => { if (current) { comparison = current; comparisonLabel = `Comparison · revision ${state.revision}`; draw() } })
 button('save').addEventListener('click', () => { localStorage.setItem(storageKey, saveEngineeringEdit(state)); element('storage').textContent = `Saved document revision ${state.revision}.` })
 async function load(saved: string) {
+  wallDrag.cancel()
   const next = beginEngineeringEdit(JSON.parse(saved), id())
   // Keep the previous document until the exact shared compiler admits the imported one.
   const starting = state
@@ -327,7 +348,7 @@ async function load(saved: string) {
   if (state !== starting) throw new Error('The document changed while loading. Import again to replace it.')
   if (!currentEngineeringReply(next, ticket, reply)) throw new Error('Imported compilation returned a different document')
   state = next; active = ticket; current = reply; comparison = reply; comparisonLabel = 'Loaded document'
-  element('diagnostic').textContent = ''
+  showDiagnostic('')
   element('stale').textContent = ''
   element('analysis').textContent = 'Engineering ready for revision 0.'
   element('storage').textContent = 'Loaded saved document; all stages and bindings retained.'
@@ -347,7 +368,7 @@ button('open-steel').addEventListener('click', () => {
   void fetch('/api/engineering/steel-document').then(async response => {
     if (!response.ok) throw new Error('Steel comparison document unavailable')
     await load(JSON.stringify(await response.json()))
-  }).catch(error => { element('diagnostic').textContent = String(error) })
+  }).catch(error => { showDiagnostic(String(error)) })
 })
 element('steel-wall').addEventListener('change', steelWallFields)
 element('steel-wall-edit').addEventListener('submit', event => {
@@ -380,7 +401,7 @@ lightingDepth.disabled = true
 void fetch('/api/engineering/document').then(async response => {
   if (!response.ok) throw new Error('The local engineering compiler is unavailable')
   state = beginEngineeringEdit(await response.json(), id()); controls(); await refresh()
-}).catch(error => { element('analysis').textContent = 'Engineering document unavailable.'; element('diagnostic').textContent = String(error) })
+}).catch(error => { element('analysis').textContent = 'Engineering document unavailable.'; showDiagnostic(String(error)) })
 
 drainField.addEventListener('change',()=>controls())
 button('apply-store-drain').addEventListener('click',()=>changed(applyEngineeringEdit(state,{schema:'current-engineering-edit/1',units:drainField.value.endsWith('Kg')?'kg':'mm',base:engineeringBase(state),operation:{kind:'set-store-drain-field',assemblyId:editableStoreDrainId,inputId:drainField.value,value:drainValue.valueAsNumber}})))

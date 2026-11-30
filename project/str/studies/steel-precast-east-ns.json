@@ -58005,8 +58005,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "5ca7115e9fa30dad93766aaaacd0a74174e467fa51ae75aee82fbe03005dbce9",
-    "caseDigest": "cb3df6e34f2f570cfc61fcf459302e1c4a99319653628d1259dd300f1eff1df5",
+    "bindingDigest": "7a390e9be7ad6865b223c9c0866728ab1ddd8019aebbe86fa828821bf414440d",
+    "caseDigest": "c6a2bd5ae21741d00f3b531fdd134bd45cd32e9da87ab33ad942ec2da02ce424",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -58038,7 +58038,7 @@
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
       "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "4d6afae267c4c2caa98e44af8591e546ea5429b8",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
