@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T12:35:07.249Z",
-  "expiresAt": "2026-11-30T13:35:07.249Z",
+  "heartbeatAt": "2026-11-30T12:48:37.163Z",
+  "expiresAt": "2026-11-30T13:48:37.163Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -33,7 +33,7 @@
   },
   "branch": "work/occupied-plan-editing-20261130",
   "checkpoint": {
-    "evidence": "Exact1519cb69/treeca322/base077 unchanged. All96wind, all browser editor, owner-feedback, native adapters, ground/saved editor, finite joint/saved room and publication/rendered page review completed success. Actual PDF hash/PNG review comment7277976934; independent171-origin/42statics/28quadrature checks7278128353; hosted native/editor/ground checkpoint7278465928. Only fullhealth141835489807 remains active, then strict aggregate and canonical preflight. First merged branch auto-deleted (repo policy confirmed), source retained via main/PR. Exact-CAS connector-only renewal, no localCLI claim.",
+    "evidence": "Exact1519cb69/treeca322/base077 unchanged. All96wind, all browser editor, owner-feedback, native adapters, ground/saved editor, finite joint/saved room and publication/rendered page review completed success. Actual PDF hash/PNG review comment7277976934; independent171-origin/42statics/28quadrature checks7278128353; hosted native/editor/ground checkpoint7278465928. Only fullhealth141835489807 remains active, then strict aggregate and canonical preflight. First merged branch auto-deleted (repo policy confirmed), source retained via main/PR. Exact-CAS connector-only renewal, no localCLI claim. Fresh12:48 main/head/lease identity rechecked unchanged; fullhealth still executing canonical npm run check, not counted as success. Manual exact-CAS foreground checkpoint after lost local executor.",
     "next": "Inspect complete exact1519 fullhealth and strict gates; read fresh real hosted STR73 merge-check report, verify live head/base/lease, expected-head merge, source readback and own handoff release.",
     "blocker": "Local executor remains unavailable (rechecked after host reset); fullhealth is still running without observed failure. Ground/beam topology and missing exterior/roof/coupled/local/ground/adoption proof remain open; no canonical node closes."
   },
