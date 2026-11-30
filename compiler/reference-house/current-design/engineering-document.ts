@@ -689,6 +689,7 @@ export async function compileEngineeringDocument(input: unknown) {
     }
   }
   if (engineering.steelPrecast) {
+    coordinationDiagnostics.push(...engineering.steelPrecast.occupiedPlan.diagnostics.map(d => ({ ...d, state: 'uncoordinated-comparisons' as const, stages: ['steelPrecast'] })))
     const reason = 'Steel/precast is a separately computed structural and vertical comparison. Returned source plans, roof, stair, services, RC actions and foundation results have not been recomputed for this scheme.'
     for (const row of manifest.filter(v => v.stage !== 'steelPrecast')) {
       const previous = row.applicability

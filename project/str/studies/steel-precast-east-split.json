@@ -33278,6 +33278,18 @@
           9300,
           4575
         ],
+        "directSeatFootprints": [
+          {
+            "id": "service-spine-wall",
+            "from": 332.5,
+            "to": 8290,
+            "normalBandMm": [
+              9230,
+              9370
+            ],
+            "coreNormalBandContained": true
+          }
+        ],
         "supported": [],
         "directRemainder": [
           {
@@ -33320,6 +33332,18 @@
         "grossCentroidXYMm": [
           10483.75,
           3701.400473933649
+        ],
+        "directSeatFootprints": [
+          {
+            "id": "plant-intermediate-cap",
+            "from": 9300,
+            "to": 11661.6,
+            "normalBandMm": [
+              3572.7,
+              3827.3
+            ],
+            "coreNormalBandContained": true
+          }
         ],
         "supported": [],
         "directRemainder": [
@@ -33377,6 +33401,18 @@
           10483.75,
           6500.000000000001
         ],
+        "directSeatFootprints": [
+          {
+            "id": "bath-north",
+            "from": 9230,
+            "to": 11661.6,
+            "normalBandMm": [
+              6372.7,
+              6627.3
+            ],
+            "coreNormalBandContained": true
+          }
+        ],
         "supported": [],
         "directRemainder": [
           {
@@ -33433,6 +33469,18 @@
           9301.40047393365,
           7395
         ],
+        "directSeatFootprints": [
+          {
+            "id": "service-spine-wall",
+            "from": 332.5,
+            "to": 8290,
+            "normalBandMm": [
+              9230,
+              9370
+            ],
+            "coreNormalBandContained": true
+          }
+        ],
         "supported": [],
         "directRemainder": [
           {
@@ -33475,6 +33523,18 @@
         "grossCentroidXYMm": [
           10483.75,
           8288.609880749575
+        ],
+        "directSeatFootprints": [
+          {
+            "id": "rear-east",
+            "from": 7552.5,
+            "to": 12000,
+            "normalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "coreNormalBandContained": true
+          }
         ],
         "supported": [],
         "directRemainder": [
@@ -33860,6 +33920,8 @@
         "adjacentJointLoadRedistributionIncluded": false
       }
     ],
+    "footprintDiagnostics": [],
+    "loadPlacementBasis": "Centroid-line gravity and first moments, not full-width contact or adjacent unit/joint redistribution",
     "inventory": {
       "grossPermanentKn": 178.5314025,
       "spanningPermanentKn": 0,
@@ -34833,11 +34895,2258 @@
     "structuralAcceptance": false,
     "ownerAcceptance": false
   },
+  "occupiedPlan": {
+    "schema": "occupied-wall-plan/1",
+    "units": "mm",
+    "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+    "shellMm": 12000,
+    "envelopeReservationMm": 429.5,
+    "courtXYWHMm": [
+      4250,
+      4250,
+      3500,
+      3500
+    ],
+    "stairReservationXYWHMm": [
+      417.5,
+      4432.5,
+      2400,
+      4335
+    ],
+    "entranceVoidXYWHMm": [
+      4885,
+      417.5,
+      2230,
+      2317.5
+    ],
+    "levels": [
+      {
+        "level": "GROUND",
+        "walls": [
+          {
+            "id": "GROUND/study-east",
+            "a": [
+              4800,
+              0
+            ],
+            "b": [
+              4800,
+              1200
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              4730,
+              4870
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              4703,
+              4897
+            ],
+            "sourceCoreNormalBandMm": [
+              4730,
+              4870
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                0,
+                1200
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/cloak-east",
+            "a": [
+              4800,
+              1200
+            ],
+            "b": [
+              4800,
+              2650
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              4730,
+              4870
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              4703,
+              4897
+            ],
+            "sourceCoreNormalBandMm": [
+              4730,
+              4870
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/cloak-east/aperture-0",
+                "hostId": "GROUND/cloak-east",
+                "alongIntervalMm": [
+                  1700,
+                  2500
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                1200,
+                1700
+              ],
+              [
+                2500,
+                2650
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/cloak-west",
+            "a": [
+              3400,
+              1200
+            ],
+            "b": [
+              3400,
+              2650
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              3330,
+              3470
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              3303,
+              3497
+            ],
+            "sourceCoreNormalBandMm": [
+              3330,
+              3470
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                1200,
+                2650
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/cloak-south",
+            "a": [
+              3400,
+              1200
+            ],
+            "b": [
+              4800,
+              1200
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              1130,
+              1270
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              1103,
+              1297
+            ],
+            "sourceCoreNormalBandMm": [
+              1130,
+              1270
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                3400,
+                4800
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/study-cloak-north",
+            "a": [
+              2817.5,
+              2650
+            ],
+            "b": [
+              4800,
+              2650
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2553,
+              2747
+            ],
+            "sourceCoreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                2817.5,
+                4800
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/study-L-return",
+            "a": [
+              2817.5,
+              2650
+            ],
+            "b": [
+              2817.5,
+              3247.5
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              2747.5,
+              2887.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2720.5,
+              2914.5
+            ],
+            "sourceCoreNormalBandMm": [
+              2747.5,
+              2887.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                2650,
+                3247.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/study-L-north",
+            "a": [
+              0,
+              3247.5
+            ],
+            "b": [
+              2817.5,
+              3247.5
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              3177.5,
+              3317.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              3150.5,
+              3344.5
+            ],
+            "sourceCoreNormalBandMm": [
+              3177.5,
+              3317.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/study-L-north/aperture-0",
+                "hostId": "GROUND/study-L-north",
+                "alongIntervalMm": [
+                  1350,
+                  2250
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                0,
+                1350
+              ],
+              [
+                2250,
+                2817.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/wc-west",
+            "a": [
+              7200,
+              0
+            ],
+            "b": [
+              7200,
+              2650
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              7130,
+              7270
+            ],
+            "faceFinishMm": [
+              27,
+              30
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              30
+            ],
+            "finishedNormalBandMm": [
+              7103,
+              7300
+            ],
+            "sourceCoreNormalBandMm": [
+              7130,
+              7270
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                0,
+                2650
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/wc-north",
+            "a": [
+              7200,
+              2650
+            ],
+            "b": [
+              9300,
+              2650
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "faceFinishMm": [
+              30,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              30,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2550,
+              2747
+            ],
+            "sourceCoreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/wc-north/aperture-0",
+                "hostId": "GROUND/wc-north",
+                "alongIntervalMm": [
+                  7650,
+                  8550
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                7200,
+                7650
+              ],
+              [
+                8550,
+                9300
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/service-spine",
+            "a": [
+              9300,
+              0
+            ],
+            "b": [
+              9300,
+              8290
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              9203,
+              9397
+            ],
+            "sourceCoreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/service-spine/aperture-0",
+                "hostId": "GROUND/service-spine",
+                "alongIntervalMm": [
+                  2750,
+                  3650
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                0,
+                2750
+              ],
+              [
+                3650,
+                8290
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/utility-north",
+            "a": [
+              9300,
+              2550
+            ],
+            "b": [
+              12000,
+              2550
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              2480,
+              2620
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2453,
+              2647
+            ],
+            "sourceCoreNormalBandMm": [
+              2480,
+              2620
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/utility-north/aperture-0",
+                "hostId": "GROUND/utility-north",
+                "alongIntervalMm": [
+                  10250,
+                  11150
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                9300,
+                10250
+              ],
+              [
+                11150,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/plant-intermediate-arch",
+            "a": [
+              9300,
+              3700
+            ],
+            "b": [
+              12000,
+              3700
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              3630,
+              3770
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              3603,
+              3797
+            ],
+            "sourceCoreNormalBandMm": [
+              3630,
+              3770
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/plant-intermediate-arch/aperture-0",
+                "hostId": "GROUND/plant-intermediate-arch",
+                "alongIntervalMm": [
+                  9650,
+                  10925
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                9300,
+                9650
+              ],
+              [
+                10925,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/plant-north",
+            "a": [
+              9300,
+              5877.5
+            ],
+            "b": [
+              12000,
+              5877.5
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              5807.5,
+              5947.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              352.5
+            ],
+            "finishedNormalBandMm": [
+              5780.5,
+              6300
+            ],
+            "sourceCoreNormalBandMm": [
+              5807.5,
+              5947.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                9300,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/rear-west",
+            "a": [
+              0,
+              8852.5
+            ],
+            "b": [
+              4377.5,
+              8852.5
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              8782.5,
+              8922.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              8755.5,
+              8949.5
+            ],
+            "sourceCoreNormalBandMm": [
+              8782.5,
+              8922.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/rear-west/aperture-0",
+                "hostId": "GROUND/rear-west",
+                "alongIntervalMm": [
+                  3100,
+                  4000
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                0,
+                3100
+              ],
+              [
+                4000,
+                4377.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/rear-east",
+            "a": [
+              7552.5,
+              8290
+            ],
+            "b": [
+              12000,
+              8290
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              8155.5,
+              8424.5
+            ],
+            "sourceCoreNormalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/rear-east/aperture-0",
+                "hostId": "GROUND/rear-east",
+                "alongIntervalMm": [
+                  8250,
+                  9150
+                ],
+                "containedInHost": true
+              },
+              {
+                "id": "GROUND/rear-east/aperture-1",
+                "hostId": "GROUND/rear-east",
+                "alongIntervalMm": [
+                  10450,
+                  11350
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                7552.5,
+                8250
+              ],
+              [
+                9150,
+                10450
+              ],
+              [
+                11350,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/loggia-west-weather",
+            "a": [
+              4377.5,
+              7750
+            ],
+            "b": [
+              4377.5,
+              12000
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              4213.75,
+              4541.25
+            ],
+            "faceFinishMm": null,
+            "surfaceBuildUpMm": [
+              27,
+              352.5
+            ],
+            "finishedNormalBandMm": [
+              4186.75,
+              4893.75
+            ],
+            "sourceCoreNormalBandMm": [
+              4307.5,
+              4447.5
+            ],
+            "sourceGeometryChanged": true,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                7750,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/loggia-east-weather",
+            "a": [
+              7622.5,
+              7750
+            ],
+            "b": [
+              7622.5,
+              12000
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              7458.75,
+              7786.25
+            ],
+            "faceFinishMm": null,
+            "surfaceBuildUpMm": [
+              352.5,
+              27
+            ],
+            "finishedNormalBandMm": [
+              7106.25,
+              7813.25
+            ],
+            "sourceCoreNormalBandMm": [
+              7552.5,
+              7692.5
+            ],
+            "sourceGeometryChanged": true,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                7750,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/protected-stair-east",
+            "a": [
+              2894.5,
+              4173
+            ],
+            "b": [
+              2894.5,
+              8949.5
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              2844.5,
+              2944.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2817.5,
+              2971.5
+            ],
+            "sourceCoreNormalBandMm": [
+              2844.5,
+              2944.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                4173,
+                8949.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/protected-west-cross",
+            "a": [
+              2817.5,
+              4250
+            ],
+            "b": [
+              3820.5,
+              4250
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              4200,
+              4300
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              4173,
+              4327
+            ],
+            "sourceCoreNormalBandMm": [
+              4200,
+              4300
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/protected-west-cross/aperture-0",
+                "hostId": "GROUND/protected-west-cross",
+                "alongIntervalMm": [
+                  2971.5,
+                  3820.5
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                2817.5,
+                2971.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/protected-east-cross",
+            "a": [
+              8012.5,
+              4250
+            ],
+            "b": [
+              9370,
+              4250
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              4200,
+              4300
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              4173,
+              4327
+            ],
+            "sourceCoreNormalBandMm": [
+              4200,
+              4300
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "GROUND/protected-east-cross/aperture-0",
+                "hostId": "GROUND/protected-east-cross",
+                "alongIntervalMm": [
+                  8241.25,
+                  9141.25
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                8012.5,
+                8241.25
+              ],
+              [
+                9141.25,
+                9370
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/east-passage-north-weather",
+            "a": [
+              9397,
+              7922.5
+            ],
+            "b": [
+              12000,
+              7922.5
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              7852.5,
+              7992.5
+            ],
+            "faceFinishMm": null,
+            "surfaceBuildUpMm": [
+              352.5,
+              27
+            ],
+            "finishedNormalBandMm": [
+              7500,
+              8019.5
+            ],
+            "sourceCoreNormalBandMm": [
+              7852.5,
+              7992.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                9397,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "GROUND/gallery-east-water-weather",
+            "a": [
+              9300,
+              6300
+            ],
+            "b": [
+              9300,
+              7500
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "faceFinishMm": null,
+            "surfaceBuildUpMm": [
+              27,
+              352.5
+            ],
+            "finishedNormalBandMm": [
+              9203,
+              9722.5
+            ],
+            "sourceCoreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                6300,
+                7500
+              ]
+            ],
+            "edited": false
+          }
+        ],
+        "envelopeOpenings": [
+          {
+            "id": "GROUND/south-window-0",
+            "wall": "outer-south",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/south-window-1",
+            "wall": "outer-south",
+            "centre": 3900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/front-door",
+            "wall": "outer-south",
+            "centre": 6000,
+            "width": 1800,
+            "kind": "door"
+          },
+          {
+            "id": "GROUND/south-window-3",
+            "wall": "outer-south",
+            "centre": 8100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/south-window-4",
+            "wall": "outer-south",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/east-window-0",
+            "wall": "outer-east",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/plant-replacement",
+            "wall": "outer-east",
+            "centre": 4600,
+            "width": 1400,
+            "kind": "door"
+          },
+          {
+            "id": "GROUND/east-window-3",
+            "wall": "outer-east",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-0",
+            "wall": "outer-west",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-1",
+            "wall": "outer-west",
+            "centre": 4600,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-2",
+            "wall": "outer-west",
+            "centre": 7400,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-3",
+            "wall": "outer-west",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/north-window-0",
+            "wall": "outer-north",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/north-window-1",
+            "wall": "outer-north",
+            "centre": 3700,
+            "width": 700,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/garden-entry",
+            "wall": "outer-north",
+            "centre": 6000,
+            "width": 2960,
+            "kind": "open-loggia"
+          },
+          {
+            "id": "GROUND/north-window-3",
+            "wall": "outer-north",
+            "centre": 8300,
+            "width": 700,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/north-window-4",
+            "wall": "outer-north",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/grand-court-entry-south",
+            "wall": "court-south",
+            "centre": 6000,
+            "width": 1800,
+            "kind": "door"
+          },
+          {
+            "id": "GROUND/grand-court-entry-north",
+            "wall": "court-north",
+            "centre": 6000,
+            "width": 2960,
+            "kind": "open-loggia"
+          },
+          {
+            "id": "GROUND/court-east-0",
+            "wall": "court-east",
+            "centre": 5150,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/court-east-1",
+            "wall": "court-east",
+            "centre": 6850,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/court-west-0",
+            "wall": "court-west",
+            "centre": 5150,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/court-west-1",
+            "wall": "court-west",
+            "centre": 6850,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/east-outdoor-water-portal",
+            "wall": "outer-east",
+            "centre": 6900,
+            "width": 1254,
+            "kind": "open-service-portal"
+          }
+        ]
+      },
+      {
+        "level": "FIRST",
+        "walls": [
+          {
+            "id": "FIRST/bed2-east",
+            "a": [
+              4800,
+              0
+            ],
+            "b": [
+              4800,
+              2650
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              4730,
+              4870
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              4703,
+              4897
+            ],
+            "sourceCoreNormalBandMm": [
+              4730,
+              4870
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                0,
+                2650
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/bed2-north-main",
+            "a": [
+              2817.5,
+              2650
+            ],
+            "b": [
+              4800,
+              2650
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2553,
+              2747
+            ],
+            "sourceCoreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "FIRST/bed2-north-main/aperture-0",
+                "hostId": "FIRST/bed2-north-main",
+                "alongIntervalMm": [
+                  3450,
+                  4350
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                2817.5,
+                3450
+              ],
+              [
+                4350,
+                4800
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/bed2-L-return",
+            "a": [
+              2817.5,
+              2650
+            ],
+            "b": [
+              2817.5,
+              3247.5
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              2747.5,
+              2887.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2720.5,
+              2914.5
+            ],
+            "sourceCoreNormalBandMm": [
+              2747.5,
+              2887.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                2650,
+                3247.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/bed2-L-north",
+            "a": [
+              0,
+              3247.5
+            ],
+            "b": [
+              2817.5,
+              3247.5
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              3177.5,
+              3317.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              3150.5,
+              3344.5
+            ],
+            "sourceCoreNormalBandMm": [
+              3177.5,
+              3317.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                0,
+                2817.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/bed3-west",
+            "a": [
+              7200,
+              0
+            ],
+            "b": [
+              7200,
+              2650
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              7130,
+              7270
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              7103,
+              7297
+            ],
+            "sourceCoreNormalBandMm": [
+              7130,
+              7270
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                0,
+                2650
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/bed3-north-main",
+            "a": [
+              7200,
+              2650
+            ],
+            "b": [
+              9300,
+              2650
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2553,
+              2747
+            ],
+            "sourceCoreNormalBandMm": [
+              2580,
+              2720
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "FIRST/bed3-north-main/aperture-0",
+                "hostId": "FIRST/bed3-north-main",
+                "alongIntervalMm": [
+                  8250,
+                  9150
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                7200,
+                8250
+              ],
+              [
+                9150,
+                9300
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/wet-spine",
+            "a": [
+              9300,
+              2650
+            ],
+            "b": [
+              9300,
+              6500
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              9203,
+              9397
+            ],
+            "sourceCoreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "FIRST/wet-spine/aperture-0",
+                "hostId": "FIRST/wet-spine",
+                "alongIntervalMm": [
+                  5450,
+                  6350
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                2650,
+                5450
+              ],
+              [
+                6350,
+                6500
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/bed3-L-north",
+            "a": [
+              9300,
+              3700
+            ],
+            "b": [
+              12000,
+              3700
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              3630,
+              3770
+            ],
+            "faceFinishMm": [
+              27,
+              30
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              30
+            ],
+            "finishedNormalBandMm": [
+              3603,
+              3800
+            ],
+            "sourceCoreNormalBandMm": [
+              3630,
+              3770
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                9300,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/bath-north",
+            "a": [
+              9300,
+              6500
+            ],
+            "b": [
+              12000,
+              6500
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              6430,
+              6570
+            ],
+            "faceFinishMm": [
+              30,
+              30
+            ],
+            "surfaceBuildUpMm": [
+              30,
+              30
+            ],
+            "finishedNormalBandMm": [
+              6400,
+              6600
+            ],
+            "sourceCoreNormalBandMm": [
+              6430,
+              6570
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                9300,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/rear-west",
+            "a": [
+              2902.5,
+              8852.5
+            ],
+            "b": [
+              4377.5,
+              8852.5
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              8782.5,
+              8922.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              8755.5,
+              8949.5
+            ],
+            "sourceCoreNormalBandMm": [
+              8782.5,
+              8922.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "FIRST/rear-west/aperture-0",
+                "hostId": "FIRST/rear-west",
+                "alongIntervalMm": [
+                  3100,
+                  4000
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                2902.5,
+                3100
+              ],
+              [
+                4000,
+                4377.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/rear-west-return",
+            "a": [
+              4377.5,
+              8012.5
+            ],
+            "b": [
+              4377.5,
+              8852.5
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              4307.5,
+              4447.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              4280.5,
+              4474.5
+            ],
+            "sourceCoreNormalBandMm": [
+              4307.5,
+              4447.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                8012.5,
+                8852.5
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/rear-east",
+            "a": [
+              7552.5,
+              8290
+            ],
+            "b": [
+              9300,
+              8290
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              8155.5,
+              8424.5
+            ],
+            "sourceCoreNormalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "FIRST/rear-east/aperture-0",
+                "hostId": "FIRST/rear-east",
+                "alongIntervalMm": [
+                  8250,
+                  9150
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                7552.5,
+                8250
+              ],
+              [
+                9150,
+                9300
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/rear-divider",
+            "a": [
+              7622.5,
+              8167.5
+            ],
+            "b": [
+              7622.5,
+              12000
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              7552.5,
+              7692.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              7525.5,
+              7719.5
+            ],
+            "sourceCoreNormalBandMm": [
+              7552.5,
+              7692.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                8167.5,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/rear-wet-east",
+            "a": [
+              2902.5,
+              8852.5
+            ],
+            "b": [
+              2902.5,
+              12000
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              2832.5,
+              2972.5
+            ],
+            "faceFinishMm": [
+              27,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              27
+            ],
+            "finishedNormalBandMm": [
+              2805.5,
+              2999.5
+            ],
+            "sourceCoreNormalBandMm": [
+              2832.5,
+              2972.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "FIRST/rear-wet-east/aperture-0",
+                "hostId": "FIRST/rear-wet-east",
+                "alongIntervalMm": [
+                  10350,
+                  11250
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                8852.5,
+                10350
+              ],
+              [
+                11250,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/wet-spine-principal",
+            "a": [
+              9300,
+              6500
+            ],
+            "b": [
+              9300,
+              8290
+            ],
+            "alongAxis": 1,
+            "coreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "faceFinishMm": [
+              27,
+              30
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              30
+            ],
+            "finishedNormalBandMm": [
+              9203,
+              9400
+            ],
+            "sourceCoreNormalBandMm": [
+              9230,
+              9370
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                6500,
+                8290
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/rear-east-principal",
+            "a": [
+              9300,
+              8290
+            ],
+            "b": [
+              12000,
+              8290
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "faceFinishMm": [
+              30,
+              27
+            ],
+            "surfaceBuildUpMm": [
+              30,
+              27
+            ],
+            "finishedNormalBandMm": [
+              8152.5,
+              8424.5
+            ],
+            "sourceCoreNormalBandMm": [
+              8182.5,
+              8397.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [
+              {
+                "id": "FIRST/rear-east-principal/aperture-0",
+                "hostId": "FIRST/rear-east-principal",
+                "alongIntervalMm": [
+                  9900,
+                  10800
+                ],
+                "containedInHost": true
+              }
+            ],
+            "solidIntervalsMm": [
+              [
+                9300,
+                9900
+              ],
+              [
+                10800,
+                12000
+              ]
+            ],
+            "edited": false
+          },
+          {
+            "id": "FIRST/rear-wet-south",
+            "a": [
+              0,
+              8852.5
+            ],
+            "b": [
+              2902.5,
+              8852.5
+            ],
+            "alongAxis": 0,
+            "coreNormalBandMm": [
+              8782.5,
+              8922.5
+            ],
+            "faceFinishMm": [
+              27,
+              30
+            ],
+            "surfaceBuildUpMm": [
+              27,
+              30
+            ],
+            "finishedNormalBandMm": [
+              8755.5,
+              8952.5
+            ],
+            "sourceCoreNormalBandMm": [
+              8782.5,
+              8922.5
+            ],
+            "sourceGeometryChanged": false,
+            "apertures": [],
+            "solidIntervalsMm": [
+              [
+                0,
+                2902.5
+              ]
+            ],
+            "edited": false
+          }
+        ],
+        "envelopeOpenings": [
+          {
+            "id": "FIRST/south-window-0",
+            "wall": "outer-south",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-1",
+            "wall": "outer-south",
+            "centre": 3900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-2",
+            "wall": "outer-south",
+            "centre": 6000,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-3",
+            "wall": "outer-south",
+            "centre": 8100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-4",
+            "wall": "outer-south",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-0",
+            "wall": "outer-east",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-1",
+            "wall": "outer-east",
+            "centre": 4600,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-2",
+            "wall": "outer-east",
+            "centre": 7400,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-3",
+            "wall": "outer-east",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-0",
+            "wall": "outer-west",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-1",
+            "wall": "outer-west",
+            "centre": 4600,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-2",
+            "wall": "outer-west",
+            "centre": 7400,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-3",
+            "wall": "outer-west",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-0",
+            "wall": "outer-north",
+            "centre": 2100,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-1",
+            "wall": "outer-north",
+            "centre": 3700,
+            "width": 700,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-3",
+            "wall": "outer-north",
+            "centre": 8300,
+            "width": 700,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-4",
+            "wall": "outer-north",
+            "centre": 9900,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-south-0",
+            "wall": "court-south",
+            "centre": 5150,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-south-1",
+            "wall": "court-south",
+            "centre": 6850,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-north-0",
+            "wall": "court-north",
+            "centre": 5150,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-north-1",
+            "wall": "court-north",
+            "centre": 6700,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-east-0",
+            "wall": "court-east",
+            "centre": 5150,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-east-1",
+            "wall": "court-east",
+            "centre": 6850,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-west-0",
+            "wall": "court-west",
+            "centre": 5150,
+            "width": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-west-1",
+            "wall": "court-west",
+            "centre": 6850,
+            "width": 1000,
+            "kind": "window"
+          }
+        ]
+      }
+    ],
+    "datums": {
+      "occupiedGroundFflMm": 0,
+      "occupiedFirstFflMm": 3450,
+      "steelFirstFflMm": 3800,
+      "verticallyCoordinated": false
+    },
+    "diagnostics": [],
+    "aperturePlacementBasis": "Authored absolute along-host intervals; normal translation follows the host. Apertures do not move along or resize with endpoints.",
+    "roomFitAndServicesRecomputed": false,
+    "architecturalAdoptionAccepted": false,
+    "structuralWallMassBasis": "Gross internal wall line budget; drawn apertures do not deduct structural wall mass"
+  },
+  "occupiedPlanInteraction": {
+    "schema": "occupied-plan-interaction/1",
+    "units": "mm",
+    "paperWidthMm": 210,
+    "paperHeightMm": 240,
+    "modelToPaper": {
+      "xScale": 0.013333333333333334,
+      "yScale": -0.013333333333333334,
+      "xOffset": 16,
+      "yOffset": 184
+    },
+    "viewBox": [
+      12,
+      22,
+      168,
+      168
+    ]
+  },
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
-    "caseDigest": "7d9800d8feecf271f167ba41612a1fa3479faec7b551552dbc9e972493856f5a",
+    "bindingDigest": "3a7e2fe808f559c3294a777526a08f7200f9e22b3521ea88b49e65727c114f94",
+    "caseDigest": "1e6680e5938744e5cf0830ee8cc924d05f33ba96cb92f9453cb6e9df92167c95",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -34867,18 +37176,19 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
-      "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
+      "compiler/reference-house/current-design/structural-steel-precast.ts": "f2460297890946e449599c4dfc8fac0fc538207c",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-      "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
-      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+      "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "54c809c9c06f418a53b16c775a98bcf7540a66df",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+      "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
     }

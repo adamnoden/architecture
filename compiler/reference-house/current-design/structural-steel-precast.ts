@@ -1,3 +1,4 @@
+import { projectOccupiedPlan, drawOccupiedPlan, type OccupiedPlanSource } from './occupied-plan.js'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { sha256SemanticFingerprint } from '../../core/identity.js'
@@ -21,6 +22,7 @@ const inputPaths = [...steelGroundCutPaths, 'project/str/studies/steel-precast-g
   'compiler/reference-house/current-design/upper-wall-floor-kernel.ts',
   'compiler/reference-house/current-design/whole-floor-gravity-kernel.ts',
   'compiler/reference-house/current-design/occupied-upper-wall-edits.ts',
+  'compiler/reference-house/current-design/occupied-plan.ts',
   'compiler/reference-house/current-design/masonry-spine-kernel.ts',
   'compiler/reference-house/current-design/transverse-cap-kernel.ts'] as const
 const read = (path: string) => readFileSync(new URL(path, root))
@@ -185,7 +187,10 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
     throw new Error('Stale or unsupported steel/precast case binding')
   }
   const result = calculateSteelPrecast(geometryFrom(bound), trial.settings)
-  return { ...result, groundCut: runSteelGroundCut(result), source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
+  const occupiedPlan = projectOccupiedPlan(bound.occupied.house.model as unknown as OccupiedPlanSource, result.geometry,
+    result.upperWallEditAssessment.editedObjectIds, result.settings.firstFflMm, bound.occupied.binding.digest)
+  const occupiedGround = drawOccupiedPlan(occupiedPlan, 'GROUND'), occupiedFirst = drawOccupiedPlan(occupiedPlan, 'FIRST')
+  return { ...result, occupiedPlan, occupiedPlanInteraction: occupiedFirst.interaction, groundCut: runSteelGroundCut(result), source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
     occupiedBindingDigest: bound.occupied.binding.digest, files: Object.fromEntries(inputPaths.map(p => [p, bound.observed[p].blob])) },
-    drawings: drawSteelPrecastComparison(result) }
+    drawings: { ...drawSteelPrecastComparison(result), occupiedGround: occupiedGround.drawing, occupiedFirst: occupiedFirst.drawing } }
 }

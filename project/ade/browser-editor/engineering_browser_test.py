@@ -217,12 +217,18 @@ def check_steel(page, args):
     expect(page.locator('#steel-diagnostics')).to_contain_text('opening transfers')
     image = page.locator('#current-steel-plan')
     original = image.get_attribute('src')
+    occupied_first = page.locator('#current-occupied-first').get_attribute('src')
+    occupied_ground = page.locator('#current-occupied-ground').get_attribute('src')
+    expect(page.locator('#occupied-plan-status')).to_contain_text('22 ground and 17 upper walls')
+    assert page.locator('#steel-wall-canvas image').get_attribute('href') == occupied_first
     page.locator('#steel-wall').select_option('FIRST/bed2-L-north')
     old_end = float(page.locator('#steel-x2').input_value())
     page.locator('#steel-x2').fill(str(old_end + 100))
     page.get_by_role('button', name='Apply wall placement', exact=True).click()
     ready(page, 1)
     assert image.get_attribute('src') != original
+    assert page.locator('#current-occupied-first').get_attribute('src') != occupied_first
+    assert page.locator('#current-occupied-ground').get_attribute('src') == occupied_ground
     expect(page.locator('#steel-diagnostics')).to_contain_text('source-house room/opening/junction')
     with page.expect_download() as download:
         page.get_by_role('button', name='Export JSON').click()
@@ -233,7 +239,12 @@ def check_steel(page, args):
         input=json.dumps(saved), text=True, capture_output=True, check=True).stdout)['engineering']['steelPrecast']
     ledger = cli['wholeFloorGravity']
     assert ledger['audit']['maximumAbsoluteResidualKnOrKnm'] < 1e-9
+    occupied_wall = next(w for l in cli['occupiedPlan']['levels'] if l['level'] == 'FIRST' for w in l['walls'] if w['id'] == 'FIRST/bed2-L-north')
+    assert occupied_wall['b'][0] == old_end + 100
+    assert not cli['occupiedPlan']['roomFitAndServicesRecomputed']
     assert not cli['upperWallEditAssessment']['sourceBudgetMemberScreensApplicable']
+    cap=next(b for b in ledger['beamTransfers'] if b['id']=='study-north-cap')
+    expect(page.locator('#steel-member-rows')).to_contain_text(f"{cap['elastic']['service']['maximumDeflectionMm']:.3f}")
     assert all(b['screen'] == 'withheld-for-wall-edit' for b in cli['beams'])
     assert page.locator('#steel-result').inner_text().startswith(f"Known floor and internal-wall gravity: G {ledger['audit']['source']['permanentKn']:.3f} kN")
     changed_wall = image.get_attribute('src')
@@ -259,6 +270,104 @@ def check_steel(page, args):
     expect(page.locator('#diagnostic')).to_contain_text('orthogonal')
     ready(page, 0)
     assert image.get_attribute('src') == original
+    # Real pointer gestures use the compiler-owned transform, including responsive scaling.
+    with page.expect_download() as download:
+        page.get_by_role('button', name='Export JSON').click()
+    baseline = json.loads(Path(download.value.path()).read_text())
+    revision = 0
+    for width, zoom in [(1440, 1), (980, .8)]:
+        page.set_viewport_size({'width': width, 'height': 1000})
+        page.evaluate("z => document.body.style.zoom = String(z)", zoom)
+        canvas = page.locator('#steel-wall-canvas')
+        canvas.scroll_into_view_if_needed()
+        def pointer_start(delta):
+            return canvas.evaluate("""(svg, delta) => {
+              const wall = [...svg.querySelectorAll('[data-wall-id]')].find(x => x.dataset.wallId === 'FIRST/bed2-L-north');
+              const matrix = svg.getScreenCTM(), x = Number(wall.getAttribute('x1')) * .6 + Number(wall.getAttribute('x2')) * .4,
+                y = Number(wall.getAttribute('y1'));
+              const a = new DOMPoint(x, y).matrixTransform(matrix), b = new DOMPoint(x, y + delta).matrixTransform(matrix);
+              return {x:a.x, y:a.y, endX:b.x, endY:b.y};
+            }""", delta)
+        # Derive paper/mm from actual API output, rather than baking view scale into the client or test.
+        before_y = float(page.locator('#steel-y1').input_value())
+        paper_scale = canvas.evaluate("""svg => {
+          const wall = [...svg.querySelectorAll('[data-wall-id]')].find(x => x.dataset.wallId === 'FIRST/bed2-L-north');
+          return Number(wall.dataset.modelNormalScale);
+        }""")
+        start = pointer_start(150 * paper_scale)
+        canvas.evaluate("svg => svg.addEventListener('pointerdown', e => svg.testPointerId = e.pointerId, {once:true})")
+        page.mouse.move(start['x'], start['y']); page.mouse.down()
+        preview = pointer_start((100 if width == 1440 else 150) * paper_scale)
+        page.mouse.move(preview['endX'], preview['endY'], steps=8)
+        expect(page.locator('#steel-drag-status')).to_contain_text('+100 mm preview' if width == 1440 else '+150 mm preview')
+        ready(page, revision)  # Preview performs no solve and creates no revision.
+        if width == 1440:
+            # A release without an intervening final move must use its own position.
+            canvas.evaluate('''(svg, end) => svg.dispatchEvent(new PointerEvent('pointerup', {
+              pointerId: svg.testPointerId, clientX:end.endX, clientY:end.endY, button:0, bubbles:true
+            }))''', start)
+        page.mouse.up(); revision += 1; ready(page, revision)
+        expect(page.locator('#steel-wall')).to_have_value('FIRST/bed2-L-north')
+        expect(page.locator('#steel-y1')).to_have_value(str(before_y + 150).removesuffix('.0'))
+        with page.expect_download() as download:
+            page.get_by_role('button', name='Export JSON').click()
+        dragged = json.loads(Path(download.value.path()).read_text())
+        walls = dragged['stages']['steelPrecast']['upperWallEdits']['walls']
+        assert len(walls) == 1 and walls[0]['id'] == 'FIRST/bed2-L-north'
+        expected = json.loads(json.dumps(baseline))
+        expected['stages']['steelPrecast']['upperWallEdits']['walls'] = walls
+        assert dragged == expected
+        assert walls[0]['fromMm'][1] == before_y + 150 and walls[0]['toMm'][1] == before_y + 150
+        assert walls[0]['fromMm'][0] == 0 and walls[0]['toMm'][0] == old_end
+        direct = json.loads(subprocess.run(['node', '--import', 'tsx', 'scripts/compile-current-design.ts', '--bundle', '-'],
+            input=json.dumps(dragged), text=True, capture_output=True, check=True).stdout)['engineering']['steelPrecast']
+        assert direct['wholeFloorGravity']['audit']['maximumAbsoluteResidualKnOrKnm'] < 1e-9
+        assert image.get_attribute('src') != original
+        page.get_by_role('button', name='Undo', exact=True).click(); revision += 1; ready(page, revision)
+        assert image.get_attribute('src') == original
+        with page.expect_download() as download:
+            page.get_by_role('button', name='Export JSON').click()
+        assert json.loads(Path(download.value.path()).read_text()) == baseline
+        # Escape clears a preview; a later pointerup cannot commit it.
+        canvas.scroll_into_view_if_needed(); start = pointer_start(150 * paper_scale)
+        page.mouse.move(start['x'], start['y']); page.mouse.down(); page.mouse.move(start['endX'], start['endY'], steps=3)
+        page.keyboard.press('Escape'); page.mouse.up(); ready(page, revision)
+        assert page.locator('#steel-wall-drag-ghost').count() == 0
+        # A keyboard redo while the pointer is held invalidates the captured base revision.
+        page.mouse.move(start['x'], start['y']); page.mouse.down(); page.mouse.move(start['endX'], start['endY'], steps=3)
+        page.get_by_role('button', name='Redo', exact=True).focus(); page.keyboard.press('Enter')
+        page.mouse.up(); revision += 1; ready(page, revision)
+        expect(page.locator('#steel-y1')).to_have_value(str(before_y + 150).removesuffix('.0'))
+        page.get_by_role('button', name='Undo', exact=True).click(); revision += 1; ready(page, revision)
+        assert image.get_attribute('src') == original
+    # A deliberately excessive admitted load must expose the failed comparisons in the UI.
+    overloaded = json.loads(json.dumps(baseline))
+    overloaded['stages']['steelPrecast']['finishLoadKnM2'] = 50
+    for document, adverse in [(overloaded, True), (baseline, False)]:
+        with page.expect_file_chooser() as chooser:
+            page.get_by_role('button', name='Import JSON', exact=True).click()
+        chooser.value.set_files({'name':'known-load.json','mimeType':'application/json','buffer':json.dumps(document).encode()})
+        if adverse:
+            expect(page.locator('#steel-critical')).to_be_visible(timeout=120000)
+            assert page.locator('#steel-member-rows tr[data-exceeds="true"]').count() > 0
+        else:
+            expect(page.locator('#steel-critical')).to_be_hidden(timeout=120000)
+        ready(page, 0)
+    clipped = json.loads(json.dumps(baseline))
+    clipped['stages']['steelPrecast']['upperWallEdits']['walls'] = [{'id':'FIRST/bed2-north-main','fromMm':[2817.5,2650],'toMm':[4000,2650]}]
+    for document, adverse in [(clipped, True), (baseline, False)]:
+        with page.expect_file_chooser() as chooser:
+            page.get_by_role('button', name='Import JSON', exact=True).click()
+        chooser.value.set_files({'name':'occupied-host.json','mimeType':'application/json','buffer':json.dumps(document).encode()})
+        if adverse:
+            expect(page.locator('#occupied-plan-diagnostics')).to_contain_text('extends beyond its edited host', timeout=120000)
+            expect(page.locator('#occupied-plan-diagnostics')).to_be_visible()
+        else:
+            expect(page.locator('#occupied-plan-diagnostics')).to_be_hidden(timeout=120000)
+        ready(page, 0)
+    assert page.locator('#current-occupied-first').get_attribute('src') == occupied_first
+    assert page.locator('#current-occupied-ground').get_attribute('src') == occupied_ground
+    page.set_viewport_size({'width': 1440, 'height': 1000}); page.evaluate("document.body.style.zoom = '1'")
     if args.screenshot:
         page.screenshot(path=args.screenshot, full_page=True)
     print('PASS actual steel-only wall/module authoring, per-origin gravity, CLI export, undo/save/load and invalid-edit isolation', flush=True)

@@ -124,6 +124,8 @@ const outputs = new Map([
       grossStripAndFloorPermanentDeltaKn: baseline.portalBearings.quantities.extraScopedPermanentKn + baseline.precastFloor.gravity.floorLayerPermanentKn - steelCaps.precastFloor.gravity.floorLayerPermanentKn },
     controls: { independentNonStairBeamResultsUnchangedByDatum: true, stairMassRecomputedWithPitch: true,
       actualStairNetworkGravityBalances: true, floorCoverageUnchangedByPortalPlacement: true } }, null, 2) + '\n'],
+  ['occupied-ground-wall-plan.svg', renderDrawingSceneV2Svg(drawings.occupiedGround)],
+  ['occupied-first-wall-plan.svg', renderDrawingSceneV2Svg(drawings.occupiedFirst)],
   ['steel-precast-plan.svg', renderDrawingSceneV2Svg(drawings.plan)],
   ['steel-precast-section.svg', renderDrawingSceneV2Svg(drawings.section)],
   ['steel-precast-units.svg', renderDrawingSceneV2Svg(drawings.units)],
