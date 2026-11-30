@@ -9,8 +9,8 @@
     "label": "finite-lintel-seats-20261130"
   },
   "claimedAt": "2026-11-30T23:04:16.460Z",
-  "heartbeatAt": "2026-11-30T23:26:59.441Z",
-  "expiresAt": "2026-12-01T00:11:59.441Z",
+  "heartbeatAt": "2026-11-30T23:37:56.949Z",
+  "expiresAt": "2026-12-01T00:22:56.949Z",
   "predecessor": {
     "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
     "generation": 73,
@@ -35,9 +35,9 @@
   },
   "branch": "work/finite-lintel-seats-20261130",
   "checkpoint": {
-    "evidence": "PR1642 remote69858d4b/tree1239e249 verified local27focused/typecheck/strictproducers/audit0/integrity. Published entrance continuation54dd3c12/tree97a73b46 separately preserves28focused/typecheck/strictSTR/IAS/audit0/integrity and21to17receivers; no secondPR. Current1642 frozen; CI still awaited by coordinator.",
-    "next": "Observe exact1642 CI/render proof and perform fresh canonical preflight before merge. Separate bounded3contact extension is local only, stock/seat geometry fits17to14, final tests/producers pending; do not substitute it for tested1642.",
-    "blocker": "Current1642 full hosted validation pending; no complete-house/receiver resistance acceptance."
+    "evidence": "PR1642 final remotedffb960f7192bdc6272187b243e00554bc6dd165/tree1c192e803354c22d917c3fe8718a725a2a8cc3dd equals locally validated31d9879c.29focused tests/typecheck/STR14file strict/IASlighting strict/shared witness unchanged/audit0/integrity pass. Source design/stages unchanged;11new contacts reduce25to14 receivers. Independent rear-core shift defect fixed and tested. Intermediate698 and54dd checkpoints preserved.",
+    "next": "Wait finaldff exact-head fullCI and source-bound actual rendered review. Then own fresh canonical merge-check from clean exactdff checkout, expected-head merge by coordinator and postmerge verification/release. No new source edits.",
+    "blocker": "Final-head hosted validation pending; whole-house/pad underface/receiver resistance and higher datum adoption remain open."
   },
   "pr": 1642
 }
