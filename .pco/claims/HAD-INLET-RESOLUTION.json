@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 73,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "fd116c3b-5555-4532-b9a0-7dfc09a2e29c",
   "holder": {
     "kind": "chatgpt",
     "label": "plant-request-cache-20261130"
   },
   "claimedAt": "2026-11-30T23:04:28.873Z",
-  "heartbeatAt": "2026-11-30T23:04:28.873Z",
-  "expiresAt": "2026-11-30T23:49:28.873Z",
+  "heartbeatAt": "2026-11-30T23:10:30.383Z",
+  "expiresAt": "2026-11-30T23:10:30.383Z",
   "branch": "work/plant-request-cache-20261130",
   "predecessor": {
     "leaseId": "8b3dafb2-c73b-4824-89f3-5aae1c3d53e1",
@@ -33,5 +33,7 @@
       "next": "HAD-INLET-RESOLUTION remains planned on fresh current main. Actual anchors/collars/ports, sliding/seizure/steel thermal and operating envelope, full deformed clearances and actual receiving floor/body stay unqualified. The finite carrier remains local development until shared saved-stage/public-CLI admission; occupied RC receiver reference is not adopted as steel/precast evidence. No further codework assigned; accepted main/PR1640 is the recovery anchor.",
       "blocker": "Local executor remains unavailable. This own-generation release is exact-CAS connector-only handoff after fresh policy/claim reads and readback, not claimed local CLI execution or a new preflight/test. Local temporary worktree/mailbox cleanup cannot be verified in the unavailable executor; retained unmerged research and runtime/claims are untouched."
     }
-  }
+  },
+  "releasedAt": "2026-11-30T23:10:30.383Z",
+  "releaseReason": "handoff"
 }
