@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T09:14:20.570Z",
-  "expiresAt": "2026-11-30T09:59:20.570Z",
+  "heartbeatAt": "2026-11-30T09:38:14.487Z",
+  "expiresAt": "2026-11-30T10:23:14.487Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -33,7 +33,8 @@
   },
   "branch": "work/dynamic-floor-gravity-20261130",
   "checkpoint": {
-    "evidence": "Local joined code preserves HADcaaf and IAS2d23; initial five dynamic-ledger/editor tests pass, read-only challenge24walltranslations+100signedbeamcases passed. Fresh joined focused checks and browser proof in progress; no full health or merge claimed.",
-    "next": "Publish joint draft, finish owning regeneration/saved bindings and actual browser proof, require exact-head full CI and fresh three-lease publication preflights."
-  }
+    "evidence": "PR1640 exact9ac5/tree782525:25structural+4roofeditor+14IAS tests, strict producers/audit0. Hosted steel editor and publication validation pass;273pages rasterized,271nonprovenance text/RGB parity,2provenance pages inspected. Full native/health/editor CI still running. Separate elastic continuation local4analytic/mutation tests+tsc pass; not yet admitted.",
+    "next": "Finish exact-head CI, run all three fresh canonical publication preflights from clean9ac primary, merge/verify/reconcile. Preserve and validate separate actual known-load elastic-response continuation before next integration."
+  },
+  "pr": 1640
 }
