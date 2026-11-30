@@ -9,8 +9,8 @@
     "label": "ias-lighting-recovery-20261130"
   },
   "claimedAt": "2026-11-30T09:00:21.556Z",
-  "heartbeatAt": "2026-11-30T09:20:22.464Z",
-  "expiresAt": "2026-11-30T10:05:22.464Z",
+  "heartbeatAt": "2026-11-30T09:39:41.808Z",
+  "expiresAt": "2026-11-30T10:24:41.808Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
@@ -31,9 +31,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "DraftPR1640 exactheadf18f58bc/treee2cda876 contains recovered IAS2d23 ancestry; owning lighting genuinely regenerated and saved bindings refreshed. Three inspected IASSVGs byte-identical to original recovered163bb968. Exacthead14focused installation/circuit plus strictproducer replay running; no final CI/preflight acceptance.",
-    "next": "Report focused IAS verdict, inspect hosted exacthead proofs with root, then fresh IAS15 publication preflight against the actual validated PR head.",
-    "blocker": "Hosted fullhealth/browser/publication pending; real raw-to-dressed installation/physical/product/owner acceptance remain open."
+    "evidence": "Exact-f18 IAS installation/circuit14tests and strict owning producer pass. Native f18-to9ac diff verified CSS+browserproof workflow only; IAS source/result/SVG unchanged. At09:39Z exact9ac ownerfeedback workflow succeeded; browser/fullhealth/finitewind still running. Three current IAS SVGs rendered/inspected without clipping.",
+    "next": "Await actual validated PR1640 head; inspect changed dependencies only, then fresh IAS15 canonical publication preflight immediately before coordinator expected-head merge.",
+    "blocker": "Hosted final proof suites pending; installation, physical and owner acceptance remain distinct and unearned."
   },
   "pr": 1640
 }
