@@ -9,8 +9,8 @@
     "label": "plant-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T09:00:22.727Z",
-  "heartbeatAt": "2026-11-30T09:36:37.329Z",
-  "expiresAt": "2026-11-30T10:21:37.329Z",
+  "heartbeatAt": "2026-11-30T10:05:11.363Z",
+  "expiresAt": "2026-11-30T10:50:11.363Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
@@ -33,8 +33,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR1640 head9ac5ca3f/tree78252526 adds CSS hidden rule and independent steel browser workflow to reviewedf18; HAD numeric/method/source bytes unchanged. Own finite Plant producer genuinely passes on joint sources; five TS+five native+16analytics, tsc and integrity passed. Exact-head CI running; no final preflight yet.",
-    "next": "Await root exact-head CI and actual publication/browser review, then fresh HAD72 canonical preflight on the same remote head before coordinated merge. Actual anchor/collar/port/thermal operating/receiver admission remains unqualified."
+    "evidence": "Fresh remote observation retains PR1640 branch9ac5ca3f and main14047640. HAD numeric/source/method unchanged from own tested caaf9173; owning producer genuinely passed on joined source. Own5TS+5native+16analytic controls, tsc/integrity passed. Root awaits final exact-head checks; no merge or final preflight claimed.",
+    "next": "Root final hosted CI/publication review, three fresh canonical preflights and verified coordinated merge; then release HAD72 for handoff. All actual anchor/collar/port/operating/receiver holds remain explicit; no new source edits."
   },
   "pr": 1640
 }
