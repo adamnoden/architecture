@@ -20,8 +20,8 @@
 <text x="132" y="55" class="text-note" text-anchor="start" data-entity="stability-ratio-portal-garden">28.3%</text>
 <text x="14" y="61" class="text-note" text-anchor="start" data-entity="stability-member-rear-wet">B3 rear-wet</text>
 <text x="93" y="61" class="text-note" text-anchor="start" data-entity="stability-moment-rear-wet">38.4</text>
-<text x="111" y="61" class="text-note" text-anchor="start" data-entity="stability-capacity-rear-wet">250.5</text>
-<text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.3%</text>
+<text x="111" y="61" class="text-note" text-anchor="start" data-entity="stability-capacity-rear-wet">249.1</text>
+<text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.4%</text>
 <text x="14" y="67" class="text-note" text-anchor="start" data-entity="stability-member-entrance-west">B4 entrance-west</text>
 <text x="93" y="67" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-west">31.6</text>
 <text x="111" y="67" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-west">232.3</text>
@@ -36,11 +36,11 @@
 <text x="132" y="79" class="text-note" text-anchor="start" data-entity="stability-ratio-bath-north">5.8%</text>
 <text x="14" y="85" class="text-note" text-anchor="start" data-entity="stability-member-stair-east-south">B7 stair-east-south</text>
 <text x="93" y="85" class="text-note" text-anchor="start" data-entity="stability-moment-stair-east-south">57.6</text>
-<text x="111" y="85" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-south">75.8</text>
-<text x="132" y="85" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-south">76.0%</text>
+<text x="111" y="85" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-south">74.9</text>
+<text x="132" y="85" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-south">76.8%</text>
 <text x="14" y="91" class="text-note" text-anchor="start" data-entity="stability-member-stair-east-north">B8 stair-east-north</text>
 <text x="93" y="91" class="text-note" text-anchor="start" data-entity="stability-moment-stair-east-north">2.3</text>
-<text x="111" y="91" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-north">133.5</text>
+<text x="111" y="91" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-north">131.8</text>
 <text x="132" y="91" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-north">1.8%</text>
 <text x="14" y="97" class="text-note" text-anchor="start" data-entity="stability-member-stair-upper-header">B9 stair-upper-header</text>
 <text x="93" y="97" class="text-note" text-anchor="start" data-entity="stability-moment-stair-upper-header">17.5</text>

@@ -298,6 +298,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     b: [b.b[0], b.b[1] + entranceReceivers[1].widthMm / 2] })
   const beams = geometry.beams.filter(b => b.id !== 'stair-east').map(original => screenBeam(
     original.id.startsWith('entrance-') ? entranceStock(original)
+      : original.id === 'rear-wet' ? { ...original, a: [original.a[0], original.a[1] - s.padstoneWidthMm / 2] }
       : original.id === 'bath-north' ? { ...original,
         a: masonrySpine ? [spineWall.core[0], original.a[1]] : original.a,
         wallCoreMm: masonrySpine ? 0 : original.wallCoreMm,
@@ -307,6 +308,10 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
       sourceAxisDomainMm: [original.a[1], original.b[1]],
       positionsMm: [entranceReceivers[0].widthMm / 2, original.b[1] - original.a[1] + entranceReceivers[0].widthMm / 2],
       areasMm2: entranceReceivers.map(p => p.widthMm * s.sections[s.layout.useWideEntranceBeams ? 'floor' : 'edge'].widthMm) as [number, number],
+    } : original.id === 'rear-wet' ? {
+      sourceAxisDomainMm: [original.a[1], original.b[1]],
+      positionsMm: [s.padstoneWidthMm / 2, original.b[1] - original.a[1] + s.padstoneWidthMm / 2],
+      areasMm2: [s.padstoneWidthMm * s.sections.floor.widthMm, s.padstoneLengthMm * s.padstoneWidthMm],
     } : masonrySpine && original.id === 'bath-north' ? {
       positionsMm: [(spineWall.core[1] - spineWall.core[0]) / 2,
         (s.bathReceiver === 'pier-lintel' ? eastLintelAxisXMm : er.wallAxisXMm) - spineWall.core[0]],
@@ -376,11 +381,16 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const studySupport = precastFloor.topology.supports.find(p => p.id === 'study-north-cap')!
   const studyCap = screenBeam(model('study-north-cap', 'floor', [westX, studySupport.atMm], [stairAxis, studySupport.atMm],
     ['outer-west solid pier', 'stair-east-south bolted beam joint']))
-  const stairSouth = screenBeam(model('stair-east-south', 'edge', [stairAxis, oldTrimmer.a[1]], [stairAxis, midY],
-    ['study-cloak-north solid wall', 'straight stair post']), [], [transfer(header, 1, headerY - oldTrimmer.a[1]),
-    transfer(studyCap, 1, studySupport.atMm - oldTrimmer.a[1])])
-  const stairNorth = screenBeam(model('stair-east-north', 'edge', [stairAxis, midY], [stairAxis, oldTrimmer.b[1]],
-    ['straight stair post', 'rear-west wall beside rear-wet bearing']))
+  const southSeatMm = s.padstoneWidthMm, rearSeatMm = s.padstoneWidthMm
+  const stairSouth = screenBeam(model('stair-east-south', 'edge', [stairAxis, oldTrimmer.a[1] - southSeatMm / 2], [stairAxis, midY],
+    ['study-cloak-north solid wall', 'straight stair post']), [], [transfer(header, 1, headerY - oldTrimmer.a[1] + southSeatMm / 2),
+    transfer(studyCap, 1, studySupport.atMm - oldTrimmer.a[1] + southSeatMm / 2)], {
+      sourceAxisDomainMm: [oldTrimmer.a[1], midY], positionsMm: [southSeatMm / 2, midY - oldTrimmer.a[1] + southSeatMm / 2],
+      areasMm2: [southSeatMm * s.sections.edge.widthMm, s.padstoneLengthMm * s.padstoneWidthMm] })
+  const stairNorth = screenBeam(model('stair-east-north', 'edge', [stairAxis, midY], [stairAxis, oldTrimmer.b[1] + rearSeatMm / 2],
+    ['straight stair post', 'rear-west wall beside rear-wet bearing']), [], [], {
+      sourceAxisDomainMm: [midY, oldTrimmer.b[1]], positionsMm: [0, oldTrimmer.b[1] - midY],
+      areasMm2: [s.padstoneLengthMm * s.padstoneWidthMm, rearSeatMm * s.sections.edge.widthMm] })
   const stairBeams = [stairSouth, stairNorth, header, midBeam, ...(sill ? [sill] : []), studyCap]
   beams.push(...stairBeams)
   const postHeightMm = topBearingSteelTopMm - s.sections.edge.depthMm - st.groundSupportTopMm
@@ -491,7 +501,9 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const rearSteelFootprintXMm = [Math.min(rearWet.a[0] - rearWet.section.widthMm / 2, stair.b[0] - stair.section.widthMm / 2),
     Math.max(rearWet.a[0] + rearWet.section.widthMm / 2, stair.b[0] + stair.section.widthMm / 2)]
   const rw = geometry.rearReceivingWall
-  const rearPadFits = rearPadXMm[0] >= rw.extentXMm[0] && rearPadXMm[1] <= rw.extentXMm[1]
+  const rearPadYMm = [rw.axisYMm - s.padstoneWidthMm / 2, rw.axisYMm + s.padstoneWidthMm / 2]
+  const rearPadFits = rearPadYMm[0] >= rw.coreYMm[0] && rearPadYMm[1] <= rw.coreYMm[1]
+    && rearPadXMm[0] >= rw.extentXMm[0] && rearPadXMm[1] <= rw.extentXMm[1]
     && !rw.openingsXMm.some(h => rearPadXMm[0] < h[1] && rearPadXMm[1] > h[0])
     && rearPadXMm[0] <= rearSteelFootprintXMm[0] && rearPadXMm[1] >= rearSteelFootprintXMm[1]
     && s.padstoneWidthMm <= rw.coreYMm[1] - rw.coreYMm[0]
@@ -574,8 +586,18 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
         beamContactXYXYMm: [beam.a[0] - beam.section.widthMm / 2, p.atMm - p.widthMm / 2, beam.a[0] + beam.section.widthMm / 2, p.atMm + p.widthMm / 2],
         sourcePlanGeometryScreen: clear } }
   }))
+  // Retained component-derived pad placement is a candidate geometry, never a known-load resistance result.
+  const southPadYMm = [(st.southWallCoreYMm[0] + st.southWallCoreYMm[1] - s.padstoneWidthMm) / 2, (st.southWallCoreYMm[0] + st.southWallCoreYMm[1] + s.padstoneWidthMm) / 2]
+  const receiverPads = [
+    { id: 'rear-common/rear-wet-seat', beam: rearWet, end: 0 as const, xs: rearPadXMm, ys: rearPadYMm, clear: rearPadFits },
+    { id: 'rear-common/stair-seat', beam: stairNorth, end: 1 as const, xs: rearPadXMm, ys: rearPadYMm, clear: rearPadFits },
+    { id: 'stair-south-seat', beam: stairSouth, end: 0 as const, xs: southPadXMm, ys: southPadYMm, clear: southPadFits },
+  ].map(({ id, beam, end, xs, ys, clear }) => ({ id, atXYMm: [(xs[0] + xs[1]) / 2, (ys[0] + ys[1]) / 2] as const,
+    receiver: { memberId: beam.id, end, rectXYXYMm: [xs[0], ys[0], xs[1], ys[1]],
+      beamContactXYXYMm: [beam.a[0] - beam.section.widthMm / 2, ys[0], beam.a[0] + beam.section.widthMm / 2, ys[1]],
+      sourcePlanGeometryScreen: clear } }))
   const wholeFloorGravity = calculateWholeFloorGravity(geometry, s, precastFloor, beams, [
-    ...lintelPads, ...entrancePads,
+    ...lintelPads, ...entrancePads, ...receiverPads,
     ...portalBearings.pads.map(p => ({ id: p.id, permanentKn: p.volumeM3 * s.layout.solidConcreteWeightKnM3, atXYMm: [p.padCentreXYMm[0], p.padCentreXYMm[1]] as const,
       receiver: { memberId: p.id.split('/')[0], end: p.id.endsWith('/west') ? 0 as const : 1 as const,
         rectXYXYMm: p.rect, beamContactXYXYMm: p.beamFootprint, sourcePlanGeometryScreen: p.geometryScreen } })),
@@ -586,7 +608,25 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     ...(stairWestBearing.pad ? [{ id: 'stair-west', permanentKn: stairWestBearing.pad.selfPermanentKn, atXYMm: [(stairWestBearing.padXYXYMm[0] + stairWestBearing.padXYXYMm[2]) / 2, (stairWestBearing.padXYXYMm[1] + stairWestBearing.padXYXYMm[3]) / 2] as const,
       receiver: { memberId: 'stair-midlanding', end: 0 as const, rectXYXYMm: stairWestBearing.padXYXYMm, beamContactXYXYMm: stairWestBearing.nominalContactXYXYMm, sourcePlanGeometryScreen: stairWestBearing.geometryScreen } }] : []),
   ])
-  return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, beams: beams.map(b => ({ ...b, sourceBudgetScreenApplicable: s.upperWallEdits.walls.length === 0,
+  const knownReceiverContactDemands = wholeFloorGravity.status !== 'computed-boundary-ledger' ? [] : [
+    { id: 'rear-common', members: [[rearWet, 0], [stairNorth, 1]] as const, rect: [rearPadXMm[0], rearPadYMm[0], rearPadXMm[1], rearPadYMm[1]],
+      placementBasis: 'Retained component-reaction-derived candidate pad placement; not adopted from known-load demand' },
+    { id: 'stair-south', members: [[stairSouth, 0]] as const, rect: [southPadXMm[0], southPadYMm[0], southPadXMm[1], southPadYMm[1]],
+      placementBasis: 'Existing shifted candidate pad at the actual source-wall end' },
+  ].map(group => {
+    const contacts = group.members.map(([beam, end]) => {
+      const response = wholeFloorGravity.beamTransfers.find(b => b.id === beam.id)!
+      const atXYMm = [beam.a[0], beam.a[1] + beam.supportPositionsMm[end]] as const
+      return { memberId: beam.id, end, atXYMm, permanentKn: response.permanent.reactionsKn[end], variableKn: response.variable.reactionsKn[end],
+        planContactContained: wholeFloorGravity.locatedPadInterfaces.some(p => p.memberId === beam.id && p.end === end && p.planContactContained) }
+    })
+    return { id: group.id, candidatePadXYXYMm: group.rect, placementBasis: group.placementBasis, contacts,
+      permanentKn: contacts.reduce((n, c) => n + c.permanentKn, 0), variableKn: contacts.reduce((n, c) => n + c.variableKn, 0),
+      permanentFirstMomentsKnm: [0, 1].map(k => contacts.reduce((n, c) => n + c.permanentKn * c.atXYMm[k] / 1000, 0)),
+      variableFirstMomentsKnm: [0, 1].map(k => contacts.reduce((n, c) => n + c.variableKn * c.atXYMm[k] / 1000, 0)),
+      knownIncludedLoadsOnly: true, completePadUnderfaceDemand: false, padSelfweightIncluded: false, receiverResistanceAccepted: false }
+  })
+  return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, knownReceiverContactDemands, beams: beams.map(b => ({ ...b, sourceBudgetScreenApplicable: s.upperWallEdits.walls.length === 0,
       screen: s.upperWallEdits.walls.length ? 'withheld-for-wall-edit' as const : b.screen })),
     upperWallEditAssessment: { editedObjectIds: s.upperWallEdits.walls.map(w => w.id),
       sourceBudgetMemberScreensApplicable: s.upperWallEdits.walls.length === 0,

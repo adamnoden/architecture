@@ -1106,7 +1106,7 @@
       "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
       "str-masonry-frame-comparison": "39cf9056b7c776ac0e5ab226d8dd602165592a48aa84849854a68856b92692c9",
-      "str-steel-precast-comparison": "b7928b8a5393d1c7fc83e939d0aacb47148a1a999bb4e08cee750ea3fa2b606c",
+      "str-steel-precast-comparison": "c9f71fb990fcc6897aa9ff385eef50dbb11ce379ca2a73aa54bd206b6bde7ebc",
       "str-vertical-floor-comparison": "a6eb4ee12c3eae1591b58a7612691dc3e0fdb75033ef84f024f9de1bb02923ae"
     },
     "authoredDefaults": {
@@ -1256,7 +1256,7 @@
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/stair-correspondence.ts": "16b0b9082501de09f3ca0f6f437dce52a629b423",
       "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "7472439a93c7ba084ba1ebc2f348cbfb2afa8003",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "d7ce7b8d2e7a28ca4ea3340074c6d8d46b11e80e",
       "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "eaf70802058b2dd5b7464c1b59c92af6a0640c59",
       "compiler/reference-house/current-design/structural-current-finite-joint-settings.ts": "72a952f60e866534d126324c59b0b1defa2902b3",

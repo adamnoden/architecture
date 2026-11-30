@@ -230,7 +230,7 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   assert.equal(r.evidence.structuralAcceptance, false)
   assert.ok(r.beams.every(b => b.screen === 'within-elastic-screen'))
   const wet = r.beams.find(b => b.id === 'rear-wet')!
-  close(wet.spanMm, 2815); assert.ok(wet.loads.some(q => q.source.startsWith('gross upper masonry')))
+  close(wet.supportSpanMm, 2815); close(wet.spanMm, 2885); assert.ok(wet.loads.some(q => q.source.startsWith('gross upper masonry')))
   close(r.rearCommonBearing.combinedUltimateReactionKn, wet.ultimate.reactionsKn[0] + r.beams.find(b => b.id === 'stair-east-north')!.ultimate.reactionsKn[1])
   assert.ok(r.rearCommonBearing.planFootprintScreen)
   assert.equal(r.rearCommonBearing.receivingCapacityAndStairLandingAccepted, false)
@@ -247,7 +247,7 @@ test('the real occupied stair, void, transfer walls and independent load cases d
     assert.ok(r.beams.find(b => b.id === id)!.section.widthMm >= r.bearing.requiredOpposedSeatMm, 'Flights and adjacent units need opposed seats')
   }
   close(trimmer.points[0].permanentKn, header.permanent.reactionsKn[1])
-  close(trimmer.points[0].atMm, 1682.5)
+  close(trimmer.a[1] + trimmer.points[0].atMm, 4332.5)
   assert.equal(r.stair.post.stabilityConnectionsAndBaseAccepted, false)
   const lintel = r.beams.find(b => b.id === 'east-arch-lintel')!, bath = r.beams.find(b => b.id === 'bath-north')!
   assert.deepEqual(r.eastArchReceiver.openingYMm, [6273, 7527])
@@ -368,7 +368,7 @@ test('unit reactions replace floor tributary guesses and the study cap joins the
   close(beam('stair-upper-header').floorPermanentKn, receiver('stair-header').permanentKn)
   close(beam('stair-east-south').floorPermanentKn + beam('stair-east-north').floorPermanentKn, receiver('stair-edge').permanentKn)
   close(beam('stair-east-south').points[1].permanentKn, beam('study-north-cap').permanent.reactionsKn[1])
-  close(beam('stair-east-south').points[1].atMm, 597.5)
+  close(beam('stair-east-south').a[1] + beam('stair-east-south').points[1].atMm, 3247.5)
   close(beam('bath-north').floorPermanentKn, r.precastFloor.quantities.headBlockVolumeM3 * 25 + r.precastFloor.coverage.areasM2['precast-head-block-on-bath-beam'] * 2.1)
   assert.equal(beam('stair-west-upper-lintel').floorPermanentKn, 0, 'NS arrival units deliver their reaction through the header, not a second west-wall floor strip')
   assert.ok(r.beams.every(b => b.floorTributaryMm === 0 && !b.loads.some(v => v.source === 'explicit floor tributary challenge')))
