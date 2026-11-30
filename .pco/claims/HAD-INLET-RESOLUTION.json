@@ -9,8 +9,8 @@
     "label": "plant-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T09:00:22.727Z",
-  "heartbeatAt": "2026-11-30T10:05:11.363Z",
-  "expiresAt": "2026-11-30T10:50:11.363Z",
+  "heartbeatAt": "2026-11-30T10:27:38.625Z",
+  "expiresAt": "2026-11-30T11:12:38.625Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
@@ -33,8 +33,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Fresh remote observation retains PR1640 branch9ac5ca3f and main14047640. HAD numeric/source/method unchanged from own tested caaf9173; owning producer genuinely passed on joined source. Own5TS+5native+16analytic controls, tsc/integrity passed. Root awaits final exact-head checks; no merge or final preflight claimed.",
-    "next": "Root final hosted CI/publication review, three fresh canonical preflights and verified coordinated merge; then release HAD72 for handoff. All actual anchor/collar/port/operating/receiver holds remain explicit; no new source edits."
+    "evidence": "HAD caaf9173/tree9cbad12c remains frozen on coordinated PR1640. Own5TS+5native+16analytic controls, tsc/integrity and genuine producer replay on joined source passed. No new HAD source or numerical changes; all actual anchor/collar/port/operating/receiver holds remain.",
+    "next": "Root owns final exact-head CI/publication/browser review and all canonical preflights on the current joint head. Release HAD72 only after root verified merge, as directed. Source branch retained as recovery provenance."
   },
   "pr": 1640
 }
