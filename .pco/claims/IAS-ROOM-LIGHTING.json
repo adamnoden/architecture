@@ -9,9 +9,9 @@
     "label": "ias-lighting-recovery-20261130"
   },
   "claimedAt": "2026-11-30T09:00:21.556Z",
-  "heartbeatAt": "2026-11-30T09:06:31.232Z",
-  "expiresAt": "2026-11-30T09:51:31.232Z",
-  "branch": "work/ias-lighting-recovery-20261130",
+  "heartbeatAt": "2026-11-30T09:18:55.439Z",
+  "expiresAt": "2026-11-30T10:03:55.439Z",
+  "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
     "generation": 14,
@@ -31,8 +31,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Remote2d23f512/tree35330676 preserves three original IAS recovery commits plus mixed-cable coil-envelope correction. Original45focusedtests, strictproducer and tsc pass. Correctedmethod tsc/diffcheck, actual-source pure adverse496mm/106mm and unchanged defaultinstallation payload pass; no postcorrection source-account or receipt regeneration.",
-    "next": "Root integrates source author identity, genuinely regenerates owning lighting outputs and saved bindings, then exact-head checks and fresh IAS15 publication preflight.",
-    "blocker": "Continuous supported raw-to-dressed cable transfer, first-lighting handling, actual product/material/physical/owner acceptance remain open."
+    "evidence": "Joint remote f18f58bce2eeb5c7af856f80e6c3ff0354133b8e/treee2cda876 preserves IAS2d23 parent; root genuinely regenerated source account and lighting outputs, refreshed saved bindings. OriginalIAS45tests and corrected pure mixed-coil controls previously pass; exact-joint IAS replay starting.",
+    "next": "Run exact-joint installation and circuit tests plus strict owning lighting producer; inspect any genuinely changed sheet; bind concrete PR before fresh IAS15 publication preflight.",
+    "blocker": "No strategic closure or full installed raw-to-dressed transfer/physical/product/owner acceptance."
   }
 }
