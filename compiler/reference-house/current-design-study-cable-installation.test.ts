@@ -70,6 +70,23 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  assert.notEqual(raised.circuit.installation.rawStock[0]!.initialCutLengthMm,ins.rawStock[0]!.initialCutLengthMm)
  assert.deepEqual(raised.circuit.homeRuns,a.circuit.homeRuns)
  assert.deepEqual(raised.commonRoom,a.commonRoom)
+ // The socket may use smaller stock than the lighting way. The temporary
+ // storage envelope must fit each real cut, regardless of feeder ordering.
+ const mixed=structuredClone(c);mixed.circuitDesign={...mixed.circuitDesign,socket:{...mixed.circuitDesign.socket,cable:'Pyrotenax2L1.5'}}
+ const mixedControl=run(mixed)
+ assert.deepEqual(mixedControl.circuit.feeders.map(f=>f.cable.diameterMm),[5.7,6.6])
+ assert.ok(mixedControl.circuit.installation.sourceSupported)
+ assert.equal(mixedControl.circuit.installation.coil.envelopeOK,true)
+ for(const envelope of [{coilFootprintMm:496},{coilStackMm:106}]){
+  const changed=structuredClone(mixed);changed.circuitDesign={...changed.circuitDesign,installation:{...changed.circuitDesign.installation,...envelope}}
+  const bad=run(changed)
+  assert.ok(bad.circuit.installation.sourceSupported)
+  assert.equal(bad.circuit.installation.coil.envelopeOK,false)
+  assert.ok(bad.circuit.installation.issues.includes('raw-coil-envelope'))
+  assert.deepEqual(bad.circuit.feeders,mixedControl.circuit.feeders)
+  assert.deepEqual(bad.circuit.homeRuns,mixedControl.circuit.homeRuns)
+  assert.deepEqual(bad.commonRoom,mixedControl.commonRoom)
+ }
  const tallerBasis=structuredClone(b);const radiator=tallerBasis.electrical.furnitureSolids.find(v=>v.id==='service-emitter-guest-WC-E')!;radiator.box[5]=3000
  const blockedRadiator=deriveStudyLighting(input,tallerBasis,c).circuit.installation
  assert.ok(blockedRadiator.sourceSupported&&blockedRadiator.rawPoses.some(p=>p.furnitureChecks.some(v=>v.id===radiator.id&&v.reserveMm<5)))

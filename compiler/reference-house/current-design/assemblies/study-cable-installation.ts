@@ -171,7 +171,7 @@ function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feed
  const guides=feeders.flatMap(f=>f.wallCrossings.map(w=>({way:f.way,...w,sleeveOuterMm:q.sleeveOuterMm,sleeveClearMm:clearID,mouthClearMm:q.mouthClearMm,capEnvelopeMm:[q.capOuterMm,q.capLengthMm],capDiametralReserveMm:minimumID-requiredID,boreDiametralReserveMm:w.boreDiameterMm-q.sleeveOuterMm,
   fullWallLengthMm:Math.abs(b.electrical.walls.find(p=>p.id===w.wallId)!.t),coreLengthMm:w.coreNormalRangeMm[1]!-w.coreNormalRangeMm[0]!,suppliedHardwareQualified:false})))
  if(guides.some(g=>g.capDiametralReserveMm<0||g.boreDiametralReserveMm<0))issues.push('capped-tip-or-sleeve-rejected')
- const coilCapacityMm=q.coilTurns*Math.hypot(2*Math.PI*q.coilRadiusMm,q.coilPitchMm),coilEnvelopeOK=2*q.coilRadiusMm+feeders[0]!.cable.diameterMm<=q.coilFootprintMm&&q.coilTurns*q.coilPitchMm+feeders[0]!.cable.diameterMm<=q.coilStackMm
+ const coilCapacityMm=q.coilTurns*Math.hypot(2*Math.PI*q.coilRadiusMm,q.coilPitchMm),coilEnvelopeOK=2*q.coilRadiusMm+maximumCableDiameterMm<=q.coilFootprintMm&&q.coilTurns*q.coilPitchMm+maximumCableDiameterMm<=q.coilStackMm
  if(!coilEnvelopeOK)issues.push('raw-coil-envelope')
  const rawStock=feeders.map(f=>({way:f.way,initialCutLengthMm:f.lengthMm+2*s.tailOrderAllowanceMm,knownCableKg:(f.lengthMm+2*s.tailOrderAllowanceMm)*f.cable.kgKm/1e6,coilCapacityReserveMm:coilCapacityMm-f.lengthMm-2*s.tailOrderAllowanceMm}))
  if(rawStock.some(r=>r.coilCapacityReserveMm<0))issues.push('raw-cut-storage-capacity')
