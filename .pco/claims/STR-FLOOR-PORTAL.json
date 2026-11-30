@@ -9,8 +9,8 @@
     "label": "finite-lintel-seats-20261130"
   },
   "claimedAt": "2026-11-30T23:04:16.460Z",
-  "heartbeatAt": "2026-11-30T23:04:16.460Z",
-  "expiresAt": "2026-11-30T23:49:16.460Z",
+  "heartbeatAt": "2026-11-30T23:12:02.386Z",
+  "expiresAt": "2026-11-30T23:57:02.386Z",
   "predecessor": {
     "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
     "generation": 73,
@@ -32,5 +32,10 @@
       "next": "STR-FLOOR-PORTAL remains planned: resolve25 remaining receiver cuts,46 opening transfers and119 couple obligations; join exterior/roof/lower-path inventory and complete member/connection/product/diaphragm/lateral proof and inhabited datum coordination before selection. Next engine performance seam is documented in7278382977, not implemented. Recover capable executor for further source/adverse iterations and owned scratch cleanup.",
       "blocker": "No local executor; connector/hosted-CI alternatives completed this bounded integration. No complete-house, member/pad/ground/room/physical or owner adoption acceptance. Owned inaccessible scratch worktrees/symlinks/mailboxes remain; retained unmerged research untouched. Handoff release via exact-CAS connector/readback, not localCLI."
     }
+  },
+  "branch": "work/finite-lintel-seats-20261130",
+  "checkpoint": {
+    "evidence": "Local96c47588 contains finite lintel stock/contact implementation and genuine producer outputs; remote publication pending coordinator. Signed9 tests passed before source-domain stability fix; final focused and strict checks running.",
+    "next": "Finish focused/strict checks and shared witnesses, publish verified checkpoint, exact-head CI and preflight before integration."
   }
 }
