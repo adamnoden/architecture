@@ -9,8 +9,8 @@
     "label": "ias-lighting-recovery-20261130"
   },
   "claimedAt": "2026-11-30T09:00:21.556Z",
-  "heartbeatAt": "2026-11-30T09:18:55.439Z",
-  "expiresAt": "2026-11-30T10:03:55.439Z",
+  "heartbeatAt": "2026-11-30T09:20:22.464Z",
+  "expiresAt": "2026-11-30T10:05:22.464Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
@@ -31,8 +31,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Joint remote f18f58bce2eeb5c7af856f80e6c3ff0354133b8e/treee2cda876 preserves IAS2d23 parent; root genuinely regenerated source account and lighting outputs, refreshed saved bindings. OriginalIAS45tests and corrected pure mixed-coil controls previously pass; exact-joint IAS replay starting.",
-    "next": "Run exact-joint installation and circuit tests plus strict owning lighting producer; inspect any genuinely changed sheet; bind concrete PR before fresh IAS15 publication preflight.",
-    "blocker": "No strategic closure or full installed raw-to-dressed transfer/physical/product/owner acceptance."
-  }
+    "evidence": "DraftPR1640 exactheadf18f58bc/treee2cda876 contains recovered IAS2d23 ancestry; owning lighting genuinely regenerated and saved bindings refreshed. Three inspected IASSVGs byte-identical to original recovered163bb968. Exacthead14focused installation/circuit plus strictproducer replay running; no final CI/preflight acceptance.",
+    "next": "Report focused IAS verdict, inspect hosted exacthead proofs with root, then fresh IAS15 publication preflight against the actual validated PR head.",
+    "blocker": "Hosted fullhealth/browser/publication pending; real raw-to-dressed installation/physical/product/owner acceptance remain open."
+  },
+  "pr": 1640
 }
