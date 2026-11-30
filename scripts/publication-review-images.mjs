@@ -44,12 +44,19 @@ for (const [edition, file, fallbackPage] of [
     const width = png.readUInt32BE(16), height = png.readUInt32BE(20)
     if (width < 300 || height < 300 || width > 3000 || height > 3000) throw new Error('Unexpected review image dimensions')
     const name = edition + '-page-' + page + '.png'
-    const image = { edition, page, file: name, pdfSha256, pngSha256: hash(png), width, height }
+    const image = { edition, page, file: name, pdfSha256, pngSha256: hash(png), pngGitBlob: createHash('sha1').update('blob ' + png.length + '\0').update(png).digest('hex'), width, height }
     await writeFile(join(output, name), png)
     report.images.push(image)
-    if (flags.includes('--inline')) process.stdout.write('PUBLICATION_REVIEW_PNG ' + JSON.stringify({
-      source: manifest.source, ...image, base64: png.toString('base64'),
-    }) + '\n')
+    if (flags.includes('--inline')) {
+      const base64 = png.toString('base64'), chunkSize = 6000
+      const chunks = Math.ceil(base64.length / chunkSize)
+      process.stdout.write('PUBLICATION_REVIEW_PNG ' + JSON.stringify({
+        source: manifest.source, ...image, chunks, base64Length: base64.length,
+      }) + '\n')
+      for (let index = 0; index < chunks; index++) process.stdout.write('PUBLICATION_REVIEW_PNG_CHUNK ' + JSON.stringify({
+        file: name, index, data: base64.slice(index * chunkSize, (index + 1) * chunkSize),
+      }) + '\n')
+    }
   }
 }
 await writeFile(join(output, 'review.json'), JSON.stringify(report, null, 2) + '\n')
