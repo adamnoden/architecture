@@ -16,7 +16,9 @@ if (manifest.schemaVersion !== 1 || checkout !== process.env.GITHUB_SHA
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
 const output = resolve(directory)
 await mkdir(output, { recursive: true })
-const report = { schemaVersion: 1, source: manifest.source, books: [], images: [], visualAcceptance: false }
+const runtime = { runId: process.env.GITHUB_RUN_ID, attempt: Number(process.env.GITHUB_RUN_ATTEMPT), job: process.env.GITHUB_JOB }
+if (!/^\d+$/.test(runtime.runId ?? '') || !Number.isSafeInteger(runtime.attempt) || runtime.attempt < 1 || !runtime.job) throw new Error('Review requires an identified workflow attempt')
+const report = { schemaVersion: 1, source: manifest.source, runtime, books: [], images: [], visualAcceptance: false }
 for (const [edition, file, fallbackPage] of [
   ['workingEdition', 'publication/dist/ovids-house.pdf', 2],
   ['primer', 'publication/dist/ovids-house-primer.pdf', 1],
@@ -28,7 +30,8 @@ for (const [edition, file, fallbackPage] of [
   const extracted = await extractText(new Uint8Array(bytes), { mergePages: false })
   if (extracted.totalPages !== entry.pages || !Array.isArray(extracted.text) || extracted.text.length !== entry.pages) throw new Error('Actual PDF pagination differs: ' + edition)
   const texts = extracted.text
-  const tracePages = texts.flatMap((text, i) => text.includes(checkout.slice(0, 7)) ? [i + 1] : [])
+  const tracePages = texts.flatMap((text, i) => text.normalize('NFKC').includes(checkout.slice(0, 7)) ? [i + 1] : [])
+  if (tracePages.length === 0) throw new Error('No rendered page identifies the checked-out publication revision: ' + edition)
   const selected = [...new Set([fallbackPage, ...tracePages])].sort((a, b) => a - b)
   if (selected.length > 4) throw new Error('Unexpected provenance fan-out; inspect the publication before selecting review pages')
   report.books.push({ edition, file, pdfSha256, bytes: bytes.length, pages: entry.pages,
@@ -44,14 +47,14 @@ for (const [edition, file, fallbackPage] of [
     const width = png.readUInt32BE(16), height = png.readUInt32BE(20)
     if (width < 300 || height < 300 || width > 3000 || height > 3000) throw new Error('Unexpected review image dimensions')
     const name = edition + '-page-' + page + '.png'
-    const image = { edition, page, file: name, pdfSha256, pngSha256: hash(png), pngGitBlob: createHash('sha1').update('blob ' + png.length + '\0').update(png).digest('hex'), width, height }
+    const image = { edition, page, selection: tracePages.includes(page) ? 'checkout-provenance' : 'fixed-reference-page', file: name, pdfSha256, pngSha256: hash(png), pngGitBlob: createHash('sha1').update('blob ' + png.length + '\0').update(png).digest('hex'), width, height }
     await writeFile(join(output, name), png)
     report.images.push(image)
     if (flags.includes('--inline')) {
       const base64 = png.toString('base64'), chunkSize = 6000
       const chunks = Math.ceil(base64.length / chunkSize)
       process.stdout.write('PUBLICATION_REVIEW_PNG ' + JSON.stringify({
-        source: manifest.source, ...image, chunks, base64Length: base64.length,
+        source: manifest.source, runtime, ...image, chunks, base64Length: base64.length,
       }) + '\n')
       for (let index = 0; index < chunks; index++) process.stdout.write('PUBLICATION_REVIEW_PNG_CHUNK ' + JSON.stringify({
         file: name, index, data: base64.slice(index * chunkSize, (index + 1) * chunkSize),
