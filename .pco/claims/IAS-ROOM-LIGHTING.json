@@ -9,8 +9,8 @@
     "label": "ias-lighting-recovery-20261130"
   },
   "claimedAt": "2026-11-30T09:00:21.556Z",
-  "heartbeatAt": "2026-11-30T11:06:52.097Z",
-  "expiresAt": "2026-11-30T11:51:52.097Z",
+  "heartbeatAt": "2026-11-30T11:25:16.303Z",
+  "expiresAt": "2026-11-30T12:10:16.303Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
@@ -31,9 +31,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Fresh11:06:38Z exact9ac workflow observation: ownerfeedback, ADEbrowser and finitewind successful; fullValidate still inprogress. Worker remains present under coordinator instruction; IAS14/strict, unchanged-source parity and rendered sheets remain established. No new edits or results claimed.",
-    "next": "Coordinator runs all-three fresh preflights after actual fullhealth success; release IAS15 only after verified PR1640 merge, then clean own temporary checkouts.",
-    "blocker": "FullValidate remains inprogress; installation/physical/product/owner gates remain unearned."
+    "evidence": "Executor unavailable after observed transport failure. Fresh connector reads at 2026-11-30T11:25:16.303Z retain IAS15 UUID/generation/holder and PR1640 branch. Prior exact-f18 IAS14 tests and strict producer pass; exact9ac only CSS/workflow diff was independently verified. No new CLI or local validation executed after outage.",
+    "next": "Coordinator waits complete exact9ac fullhealth, then obtains fresh hosted canonical all-three publication preflight on capable runner before expected-head merge; release IAS15 only after verified merge.",
+    "blocker": "Local executor unavailable; final hosted fullhealth still pending. No installation/physical/owner acceptance."
   },
   "pr": 1640
 }
