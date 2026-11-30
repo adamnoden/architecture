@@ -9,8 +9,8 @@
     "label": "ias-lighting-recovery-20261130"
   },
   "claimedAt": "2026-11-30T09:00:21.556Z",
-  "heartbeatAt": "2026-11-30T10:08:54.668Z",
-  "expiresAt": "2026-11-30T10:53:54.668Z",
+  "heartbeatAt": "2026-11-30T10:40:14.549Z",
+  "expiresAt": "2026-11-30T11:25:14.549Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
@@ -31,9 +31,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Exact9ac ADEbrowser, finitewind and ownerfeedback hosted suites now green. FullValidate workflow remains running. IAS14tests and strict producer passed exactf18; native diff independently limits9ac successor to browserCSS/workflow, preserving all IAS source/result applicability. No new changes.",
-    "next": "Wait final fullhealth and publication disposition from coordinator, then run fresh IAS15 exact-head merge-check immediately before expected-head merge; release after verified integration.",
-    "blocker": "Fullhealth still pending; no strategic/installation/physical/owner acceptance follows from these tests."
+    "evidence": "At10:39:59Z exact9ac fullValidate remains inprogress while ADEbrowser/finitewind/ownerfeedback are successful. No source mutation or head change reported; IAS14tests+strict replay and byte-identical inspected sheets remain the measured scope. Worker is present awaiting coordinated final preflight.",
+    "next": "On coordinator final-head signal verify source applicability and execute fresh IAS15 merge-check; release promptly after verified PR1640 integration or explicit handoff.",
+    "blocker": "Final fullhealth still pending; no physical, installed or owner acceptance is implied."
   },
   "pr": 1640
 }
