@@ -1,0 +1,27 @@
+# Editable upper-wall loads and known-floor gravity
+
+30 November 2026 · STR-FLOOR-PORTAL remains open.
+
+## Result
+
+The steel/precast comparison now counts the floor bodies and closures, all seventeen source internal upper-wall axis budgets, the complete physical steel stock, stair flights/end block/landing/post and the explicitly dimensioned portal, stair and bathroom pads as separate physical origins. Reactions passed between members are transfers, never additional mass. Every origin independently closes G, Q and both horizontal first moments at its terminal cuts, including explicit eccentric-entry couple obligations. Signed overhang reactions remain signed.
+
+The added whole-floor boundary currently supports the long north–south eastern precast option. It excludes the exterior/court upper enclosure, roof, lower masonry, ground selfweight and unquantified installation stock. An unlocated end, interrupted masonry opening or unqualified couple remains a named obligation. This ledger is not a complete house inventory or a foundation response. The earlier optional loggia-to-grid calculation is not reused as its ground result.
+
+The new wall inventory exposes the previously omitted load of `bed2-L-north` on the study cap. The earlier component member comparisons retain their stated proxy/challenge scope. Their favourable results do not qualify the newly joined demands, product openings, connections or the whole structure.
+
+## Editing and propagation
+
+Settings version 8 adds an explicit `str-occupied-upper-wall-edits/1` placement overlay. Actual level-qualified `FIRST/…` wall IDs retain their source core width and asymmetric finishes. Supported edits translate or resize orthogonal upper-wall axis intervals. The normal core band translates with the axis. Missing/duplicate IDs, rotation, nonfinite/zero/reversed geometry and out-of-domain endpoints reject. Old settings versions do not silently acquire these semantics.
+
+Ground walls, floor support topology, steel, rooms, openings and junctions remain fixed in this comparison. A moved upper wall changes its load placement; it does not summon a new beam underneath. The engine recomputes wall quantities, spanning/direct partitions, factory-unit demands, per-origin member transfers and receiving obligations. The plan draws the effective upper walls over the retained steel. Earlier member screens and source-house coordination evidence are explicitly withheld after a wall edit.
+
+The engineering editor can open the actual steel/precast document directly, edit an upper wall or floor module, compare the revised drawings, undo/redo, save/reload and export that same document to the public CLI. Roof-only and steel-only documents use the same revision-bound transport; a roof stage is no longer required to import an unrelated engineering stage. Earlier asynchronous responses cannot replace later edits.
+
+This is a bounded occupied-house engineering editor path. The schematic plan editor remains a separate nominal geometry client. Arbitrary ground-wall topology, new wall/beam families, opening/room coordination and automatic structural redesign are not implemented by this overlay. Their evidence must not survive an unsupported edit by implication.
+
+## Validation and remaining work
+
+The regression suite checks signed finite-seat statics against independent solutions; per-origin force/first-moment closure; a real wall translation and 100 mm extension with independently calculated mass/moment changes; unchanged floor layout; missing receivers, duplicate origins, invalid geometry; and saved steel-document/API/compiler parity with undo and stale-response protection. The public browser path also requires real HTTP/edit/export/CLI and rendered inspection.
+
+Finish the remaining physical receiver and opening transfers, complete member/connection/product and diaphragm/tie/lateral design, join the missing exterior/roof inventory to the ground, and propagate the higher floor datum through the inhabited architecture before structural selection. Product, material, physical and owner acceptance remain distinct. No canonical packet is closed by this development result.

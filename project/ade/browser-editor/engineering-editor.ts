@@ -36,7 +36,16 @@ async function request(ticket: EngineeringTicket) {
 function controls() {
   for (const control of document.querySelectorAll<HTMLButtonElement>('button')) control.disabled = false
   pitch.disabled = false
-  pitch.value = String(state.document.stages.roofPitch.pitchDeg)
+  element('edit').hidden = !state.document.stages.roofPitch
+  pitch.value = String(state.document.stages.roofPitch?.pitchDeg ?? '')
+  element('steel-controls').hidden = !record(state.document.stages.steelPrecast)
+  if (current?.steelPrecast) {
+    const select = element<HTMLSelectElement>('steel-wall'), previous = select.value
+    select.replaceChildren(...current.steelPrecast.walls.map(w => { const o = document.createElement('option'); o.value = w.id; o.textContent = w.id; return o }))
+    if (current.steelPrecast.walls.some(w => w.id === previous)) select.value = previous
+    steelWallFields()
+    element<HTMLInputElement>('steel-module').value = String(current.steelPrecast.settings.layout.moduleWidthMm)
+  }
   const floor = state.document.stages.floorSection
   const distributed=state.document.stages.distributedFloor
   const widths=record(distributed)&&record(distributed.cornerWidthsMm)?distributed.cornerWidthsMm:undefined
@@ -87,7 +96,26 @@ function controls() {
   button('redo').disabled = !state.redo.length
   element('stage-scope').textContent = `Saved stages: ${Object.keys(state.document.stages).join(', ')}. All are retained and compiled.`
 }
+function steelWallFields() {
+  const wall = current?.steelPrecast?.walls.find(w => w.id === element<HTMLSelectElement>('steel-wall').value)
+  if (wall) for (const [id, value] of [['steel-x1', wall.a[0]], ['steel-y1', wall.a[1]], ['steel-x2', wall.b[0]], ['steel-y2', wall.b[1]]] as const) element<HTMLInputElement>(id).value = String(value)
+}
 function draw() {
+  const steel = current?.steelPrecast
+  element('steel-views').hidden = !steel
+  const ledger = steel?.gravity
+  element('steel-result').textContent = ledger?.status === 'computed-boundary-ledger'
+    ? `Known floor and internal-wall gravity: G ${ledger.audit.source.permanentKn.toFixed(3)} kN; Q ${ledger.audit.source.variableKn.toFixed(3)} kN. ${ledger.origins.length} physical origins. ${ledger.unresolvedReceiverIds.length} receiver boundaries need engineering. Ground supports and beams stay fixed; roof, exterior walls and whole-house acceptance remain separate.`
+    : steel ? 'The selected structural arrangement is outside the whole-floor ledger domain.' : ''
+  element('steel-diagnostics').textContent = ledger?.status === 'computed-boundary-ledger'
+    ? `${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_OPENING_TRANSFER_REQUIRED').length} opening transfers and ${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_COUPLE_RESISTANCE_REQUIRED').length} eccentric-entry obligations remain. ${steel?.applicability.invalidatedEvidence.join('; ') ?? ''}` : ''
+  for (const [name, result] of [['current', current], ['comparison', comparison]] as const) for (const [view, field] of [['plan', 'planSvg'], ['units', 'unitsSvg']] as const) {
+    const image = element<HTMLImageElement>(`${name}-steel-${view}`), svg = result?.steelPrecast?.[field]
+    image.hidden = !svg
+    if (svg) image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg)
+    else image.removeAttribute('src')
+  }
+
   const finite=current?.currentFiniteJoint
   element('finite-joint-result').textContent=finite
     ?`${finite.status==='analysis-pending'?'Finite joint analysis prepared for this saved revision.':finite.status==='computed-unselected-comparison'?`${finite.controls.enabled?'Finite southwest joint':'Matched conventional RC reference'} computed in the ${finite.headCount}-head house.`:'Finite joint comparison unsupported for this saved revision.'} ${finite.diagnostics.map(d=>d.message).join(' ')}`:''
@@ -104,7 +132,8 @@ function draw() {
   element('floor-result').textContent=floor?`Actual floor: ${floor.headCount} foundation heads; ${floor.lowerMasonryStatus?`Separate lower-masonry candidate: ${floor.lowerMasonryStatus}; no accepted replacement or joint resistance.`:''} normal-bearing analysis ${floor.contactComputed?'computed':'not applicable'}. ${floor.contourStatus==='deferred'?'Finite floor-contour analysis pending for this saved revision.':floor.contourStatus==='computed-local-comparison'?'Finite contour component computed; exterior band/chord, native insertion and joint resistance remain unavailable.':floor.contourStatus==='unsupported'?'The finite contour component does not support this saved revision or numerical runtime.':''} ${floor.slabSolidCompatibility.status==='common-modulus-ruled-out'?'The authored slab laws cannot describe one common positive 3D modulus; a solid replacement requires a declared constitutive change.':''} ${floor.jointStatus==='computed-rigid-joint-demand'?'Four rigid-joint demands computed; finite-node resistance remains unqualified.':floor.jointDiagnostics.includes('FOUR_L_JOINT/runtime-not-admitted')?'Joint demand unavailable for this numerical runtime; ordinary floor and cage remain computed.':'Joint-demand evidence unavailable for this request.'} ${floor.nominalHeadFanStatus==='computed-nominal-demand'?`Nominal post-head fan computed; necessary virtual-domain reserve ${floor.nominalHeadFanPlacementReserveMm ?? 'unavailable'} mm. Finite nodes, anchorage and tolerance remain unqualified.`:floor.nominalHeadFanStatus==='unsupported'?'This nominal post-head fan does not support the current input.':''}`:''
   for (const [name, result] of [['current', current], ['comparison', comparison]] as const) {
     const image = element<HTMLImageElement>(`${name}-roof`)
-    if (result) image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(result.roof.svg)
+    image.hidden = !result?.roof
+    if (result?.roof) image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(result.roof.svg)
     else image.removeAttribute('src')
     const lightingImage = element<HTMLImageElement>(`${name}-lighting`)
     if (result?.studyLighting) lightingImage.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(result.studyLighting.svg)
@@ -187,7 +216,7 @@ function draw() {
   element('current-caption').textContent = `Draft revision ${state.revision}`
   element('comparison-caption').textContent = comparisonLabel
   button('pin').disabled = !current
-  const rows = (result: EngineeringReply | undefined) => result ? [result.roof.schedule.pitchDeg,
+  const rows = (result: EngineeringReply | undefined) => result?.roof ? [result.roof.schedule.pitchDeg,
     result.roof.schedule.fieldSectionQZMm[2][1].toFixed(2), result.roof.schedule.slateStockComparisons.severe.court.rowsPerFace,
     result.roof.schedule.roofSlopeAreaM2.toFixed(3)] : ['—', '—', '—', '—']
   const values = rows(current), previous = rows(comparison)
@@ -199,7 +228,7 @@ function draw() {
   element('identity').textContent = current ? `Compiled document ${current.documentIdentity.digest}` : ''
   element('affected').textContent = current && comparison ? current.documentIdentity.digest === comparison.documentIdentity.digest
     ? 'Document matches the comparison.' : 'Saved engineering choices recomputed. Nominal plans remain on their admitted basis.' : ''
-  element('evidence').textContent = current ? current.roof.evidence.state === 'withheld-for-pitch-change'
+  element('evidence').textContent = current?.roof ? current.roof.evidence.state === 'withheld-for-pitch-change'
     ? `Evidence withheld: ${current.roof.evidence.invalidated.join('; ')}. Nominal water-event applicability is withheld.`
     : 'Native comparison only. No installed roof, structure or water-system acceptance.' : ''
 }
@@ -214,6 +243,7 @@ async function refresh() {
     const accepted = currentEngineeringReply(state, active, reply)
     if (!accepted) { element('stale').textContent = `Ignored analysis from earlier revision ${reply.ticket.base.revision}.`; return }
     current = accepted
+    controls()
     if (!comparison) comparison = accepted
     element('analysis').textContent = `Engineering ready for revision ${state.revision}.`
     element('diagnostic').textContent = accepted.coordinationDiagnostics.map(issue => issue.message).join(' ')
@@ -305,6 +335,25 @@ button('export').addEventListener('click', () => {
   const url = URL.createObjectURL(new Blob([saveEngineeringEdit(state)], { type: 'application/json' }))
   const link = document.createElement('a'); link.href = url; link.download = 'ovid-engineering-document.json'; link.click()
   setTimeout(() => URL.revokeObjectURL(url), 1000)
+})
+button('open-steel').addEventListener('click', () => {
+  void fetch('/api/engineering/steel-document').then(async response => {
+    if (!response.ok) throw new Error('Steel comparison document unavailable')
+    await load(JSON.stringify(await response.json()))
+  }).catch(error => { element('diagnostic').textContent = String(error) })
+})
+element('steel-wall').addEventListener('change', steelWallFields)
+element('steel-wall-edit').addEventListener('submit', event => {
+  event.preventDefault()
+  changed(applyEngineeringEdit(state, { schema: 'current-engineering-edit/1', units: 'mm', base: engineeringBase(state),
+    operation: { kind: 'set-steel-upper-wall', wallId: element<HTMLSelectElement>('steel-wall').value,
+      fromMm: ['steel-x1', 'steel-y1'].map(k => element<HTMLInputElement>(k).valueAsNumber),
+      toMm: ['steel-x2', 'steel-y2'].map(k => element<HTMLInputElement>(k).valueAsNumber) } }))
+})
+element('steel-module-edit').addEventListener('submit', event => {
+  event.preventDefault()
+  changed(applyEngineeringEdit(state, { schema: 'current-engineering-edit/1', units: 'mm', base: engineeringBase(state),
+    operation: { kind: 'set-steel-floor-input', inputId: 'layout.moduleWidthMm', value: element<HTMLInputElement>('steel-module').valueAsNumber } }))
 })
 const file = element<HTMLInputElement>('document-file')
 button('import').addEventListener('click', () => file.click())

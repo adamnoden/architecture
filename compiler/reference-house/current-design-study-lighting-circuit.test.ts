@@ -38,7 +38,14 @@ test('actual saved200/95case specifies two source-bound ways and complete ordina
  assert.ok(c.sourceBox.renewal.cradleInFloor&&c.sourceBox.renewal.moduleReserveMm>=5)
  assert.ok(c.sourceBox.renewal.checks.every(p=>p.reserveMm>=5))
  assert.deepEqual(c.feeders.map(f=>f.wallCrossings.map(w=>w.wallId).sort()),Array.from({length:2},()=>['service-spine','study-L-north','wc-north']))
- assert.ok(c.feeders.every(f=>f.wallCrossings.every(w=>w.straightThroughCore&&w.archReserveMm!>100)))
+ for(const f of c.feeders)for(const w of f.wallCrossings){
+  const wall=basis.electrical.walls.find(v=>v.id===w.wallId)!,along=wall.a[0]===wall.b[0]?1:0,axis=w.centreMm[along]!
+  const expanded=(wall.holes??[]).map(h=>[h[0]!-basis.electrical.arch.radialRing,h[1]!+basis.electrical.arch.radialRing])
+  const independent=Math.min(...expanded.map(h=>Math.max(h[0]!-axis,axis-h[1]!)))-w.boreDiameterMm/2-2*components.circuitDesign.settingMm
+  assert.equal(w.straightThroughCore,true)
+  assert.ok(Math.abs(w.archReserveMm!-independent)<1e-9)
+  assert.ok(independent>=components.circuitDesign.clearanceMm)
+ }
  assert.ok(c.calculations.every(q=>q.loadA<=q.conditionalRatingA&&q.dropV<q.limitV&&q.maximumZePlusJointsOhm>2))
  assert.ok(Math.abs(c.calculations[1]!.lineLengthM-c.calculations[1]!.cpcLengthM-2*c.homeRuns[1]!.lengthMm/1000)<1e-9)
  for(const[k,v]of Object.entries(c.qualifications))assert.equal(v,k==='designNetsSpecified',k)

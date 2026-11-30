@@ -2,7 +2,7 @@
   "schema": "str-steel-precast-result/1",
   "caseId": "east-ns-transverse-arch-cap",
   "settings": {
-    "schema": "str-steel-precast-settings/7",
+    "schema": "str-steel-precast-settings/8",
     "caseId": "east-ns-transverse-arch-cap",
     "portalBearing": {
       "schema": "str-portal-bearing-settings/1",
@@ -169,7 +169,12 @@
       "requiredNominalBearingMm": 100,
       "requiredRemainingBearingMm": 75
     },
-    "groundCut": null
+    "groundCut": null,
+    "upperWallEdits": {
+      "schema": "str-occupied-upper-wall-edits/1",
+      "units": "mm",
+      "walls": []
+    }
   },
   "geometry": {
     "floorSupportWalls": [
@@ -1682,7 +1687,8 @@
         1.752611984510271,
         1.752611984510271
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -1859,7 +1865,8 @@
         1.752611984510271,
         1.752611984510271
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2134,7 +2141,8 @@
         1.299172256418437,
         1.2995136901604
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2381,7 +2389,8 @@
         0.8356652269892111,
         0.886021693450254
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2628,7 +2637,8 @@
         0.8412988672240459,
         0.9141193271058288
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2908,7 +2918,8 @@
         1.5245050313247568,
         1.181039873249659
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-east-south",
@@ -3210,7 +3221,8 @@
         1.4007483471228177,
         0.6859433025725583
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-east-north",
@@ -3429,7 +3441,8 @@
         0.12925813826741403,
         0.14637986545002032
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-upper-header",
@@ -3676,7 +3689,8 @@
         0.39170266698136513,
         0.6682778712313395
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-midlanding",
@@ -3859,7 +3873,8 @@
         1.343299080554397,
         0.9142196673692423
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "study-north-cap",
@@ -4155,7 +4170,8 @@
         0.6620502308602031,
         0.6168766163783783
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "east-arch-lintel",
@@ -4339,7 +4355,8 @@
         1.4745791314342775,
         0.9496725211010959
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-west-upper-lintel",
@@ -4523,7 +4540,8 @@
         0.7541657691460506,
         0.6044793928353146
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "service-spine-bridge",
@@ -4707,7 +4725,8 @@
         0.36850111011740083,
         0.4437352303366742
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "plant-intermediate-bridge",
@@ -4954,9 +4973,22 @@
         1.0992628006521574,
         1.114542625476776
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     }
   ],
+  "upperWallEditAssessment": {
+    "editedObjectIds": [],
+    "sourceBudgetMemberScreensApplicable": true,
+    "sourceBudgetStabilityProductAndBearingEvidenceApplicable": true,
+    "invalidatedEvidence": [],
+    "occupiedHouseAdopted": false
+  },
+  "wholeFloorGravity": {
+    "status": "unsupported",
+    "diagnostic": "Whole-floor boundary currently supports the long-NS masonry-spine arrangement only",
+    "completeHouseProof": false
+  },
   "precastFloor": {
     "schema": "str-precast-floor-layout/1",
     "settings": {
@@ -34804,8 +34836,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-    "caseDigest": "a94931b12fb742d7e3065c76e6496da0764e5d22f217502f6887542e6e0b9153",
+    "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+    "caseDigest": "7d9800d8feecf271f167ba41612a1fa3479faec7b551552dbc9e972493856f5a",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -34829,22 +34861,24 @@
       "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
       "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
       "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-      "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+      "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
       "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
       "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-      "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+      "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-      "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+      "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+      "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
     }

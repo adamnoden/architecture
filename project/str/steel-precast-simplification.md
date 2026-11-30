@@ -1,5 +1,9 @@
 # Ordinary steel and precast: development choice
 
+## Editable floor-load boundary — 30 November 2026
+
+The [dynamic gravity result](dynamic-floor-gravity-result.md) adds settings version8, actual occupied upper-wall placement edits, a per-origin floor/internal-wall/steel/stair/pad ledger and a shared engineering-editor/CLI path. Its long-NS boundary recomputes load placement and preserves unlocated receivers, opening transfers and eccentric-entry obligations. Earlier member screens are withheld after wall edits; whole-house selection and STR-FLOOR-PORTAL remain open.
+
 ## Decision — 29 November 2026
 
 **Develop ordinary rolled steel with precast floors, retaining a 700 mm intermediate floor zone and genuine, separately supported masonry arches.** The floor now has a located candidate unit layout, a complete floor-layer gravity ledger and fourteen affected steel member screens. The entrance beams use the same wide UC as the main floor supports to provide opposed seats. The loggia wall beams now bear directly on four precast padstones in two widened masonry walls, removing both loggia steel caps and all four crossed-steel joints. A fifth precast pad below the stair window now removes the 2.1 m steel sill and its crossed landing-beam joint, while retaining the 140 mm wall core.

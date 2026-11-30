@@ -19,6 +19,8 @@ const inputPaths = [...steelGroundCutPaths, 'project/str/studies/steel-precast-g
   'compiler/reference-house/current-design/service-spine-kernel.ts',
   'compiler/reference-house/current-design/beam-statics-kernel.ts',
   'compiler/reference-house/current-design/upper-wall-floor-kernel.ts',
+  'compiler/reference-house/current-design/whole-floor-gravity-kernel.ts',
+  'compiler/reference-house/current-design/occupied-upper-wall-edits.ts',
   'compiler/reference-house/current-design/masonry-spine-kernel.ts',
   'compiler/reference-house/current-design/transverse-cap-kernel.ts'] as const
 const read = (path: string) => readFileSync(new URL(path, root))

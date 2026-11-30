@@ -116,6 +116,7 @@ jobs:
                   time.sleep(1)
           PYTHON
           "$RUNNER_TEMP/ade-browser-proof/bin/python" project/ade/browser-editor/engineering_browser_test.py http://127.0.0.1:4188/engineering.html --dev-smoke --screenshot "$RUNNER_TEMP/ade-browser-review/engineering-dev.png"
+          "$RUNNER_TEMP/ade-browser-proof/bin/python" project/ade/browser-editor/engineering_browser_test.py http://127.0.0.1:4188/engineering.html --steel-only --screenshot "$RUNNER_TEMP/ade-browser-review/engineering-steel.png"
       - name: Retain browser evidence
         uses: actions/upload-artifact@v6
         with:

@@ -205,12 +205,72 @@ def check_wet_beam_end(page,saved,args):
         page.screenshot(path=str(Path(args.screenshot).with_name('wet-beam-end-comparison.png')),full_page=True)
 
 
+def check_steel(page, args):
+    """Actual occupied wall and module edits through HTTP, saved document and CLI."""
+    from playwright.sync_api import expect
+    page.get_by_role('button', name='Open steel/precast comparison', exact=True).click()
+    expect(page.locator('#stage-scope')).to_contain_text('steelPrecast', timeout=120000)
+    ready(page, 0)
+    expect(page.locator('#edit')).to_be_hidden()
+    expect(page.locator('#steel-controls')).to_be_visible()
+    expect(page.locator('#steel-result')).to_contain_text('Known floor and internal-wall gravity')
+    expect(page.locator('#steel-diagnostics')).to_contain_text('opening transfers')
+    image = page.locator('#current-steel-plan')
+    original = image.get_attribute('src')
+    page.locator('#steel-wall').select_option('FIRST/bed2-L-north')
+    old_end = float(page.locator('#steel-x2').input_value())
+    page.locator('#steel-x2').fill(str(old_end + 100))
+    page.get_by_role('button', name='Apply wall placement', exact=True).click()
+    ready(page, 1)
+    assert image.get_attribute('src') != original
+    expect(page.locator('#steel-diagnostics')).to_contain_text('source-house room/opening/junction')
+    with page.expect_download() as download:
+        page.get_by_role('button', name='Export JSON').click()
+    saved = json.loads(Path(download.value.path()).read_text())
+    assert list(saved['stages']) == ['steelPrecast']
+    assert saved['stages']['steelPrecast']['upperWallEdits']['walls'][0]['toMm'][0] == old_end + 100
+    cli = json.loads(subprocess.run(['node', '--import', 'tsx', 'scripts/compile-current-design.ts', '--bundle', '-'],
+        input=json.dumps(saved), text=True, capture_output=True, check=True).stdout)['engineering']['steelPrecast']
+    ledger = cli['wholeFloorGravity']
+    assert ledger['audit']['maximumAbsoluteResidualKnOrKnm'] < 1e-9
+    assert not cli['upperWallEditAssessment']['sourceBudgetMemberScreensApplicable']
+    assert all(b['screen'] == 'withheld-for-wall-edit' for b in cli['beams'])
+    assert page.locator('#steel-result').inner_text().startswith(f"Known floor and internal-wall gravity: G {ledger['audit']['source']['permanentKn']:.3f} kN")
+    changed_wall = image.get_attribute('src')
+    initial_units = page.locator('#current-steel-units').get_attribute('src')
+    page.locator('#steel-module').fill('900')
+    page.get_by_role('button', name='Apply floor module', exact=True).click()
+    ready(page, 2)
+    assert page.locator('#current-steel-units').get_attribute('src') != initial_units
+    page.get_by_role('button', name='Undo', exact=True).click(); ready(page, 3)
+    assert image.get_attribute('src') == changed_wall
+    assert page.locator('#current-steel-units').get_attribute('src') == initial_units
+    page.get_by_role('button', name='Undo', exact=True).click(); ready(page, 4)
+    assert image.get_attribute('src') == original
+    page.get_by_role('button', name='Save document', exact=True).click()
+    page.get_by_role('button', name='Load saved document', exact=True).click()
+    expect(page.locator('#storage')).to_contain_text('all stages and bindings retained', timeout=120000)
+    ready(page, 0)
+    assert image.get_attribute('src') == original
+    # Rotation is invalid data: atomic rejection retains the previous document.
+    page.locator('#steel-wall').select_option('FIRST/bed2-L-north')
+    page.locator('#steel-y2').fill(str(float(page.locator('#steel-y2').input_value()) + 100))
+    page.get_by_role('button', name='Apply wall placement', exact=True).click()
+    expect(page.locator('#diagnostic')).to_contain_text('orthogonal')
+    ready(page, 0)
+    assert image.get_attribute('src') == original
+    if args.screenshot:
+        page.screenshot(path=args.screenshot, full_page=True)
+    print('PASS actual steel-only wall/module authoring, per-origin gravity, CLI export, undo/save/load and invalid-edit isolation', flush=True)
+
+
 def main():
     from playwright.sync_api import expect, sync_playwright
     parser = argparse.ArgumentParser()
     parser.add_argument('url', nargs='?', default='http://127.0.0.1:4187/engineering.html')
     parser.add_argument('--chromium')
     parser.add_argument('--dev-smoke',action='store_true',help='Exercise browser module loading, a real compiled roof edit, CLI export parity and undo on the live development server')
+    parser.add_argument('--steel-only', action='store_true', help='Exercise occupied upper-wall and precast module edits through the same saved compiler')
     parser.add_argument('--screenshot')
     parser.add_argument('--wet-beam-end-only',action='store_true',help='Run only the actual end-return extension after the initial roof control')
     parser.add_argument('--ground-pocket-document',help='Run ground-control browser proof on this actual saved engineering document')
@@ -223,6 +283,11 @@ def main():
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.goto(args.url)
         ready(page, 0)
+        if args.steel_only:
+            check_steel(page, args)
+            assert not errors, errors
+            browser.close()
+            return
         if args.dev_smoke:
             # Production tree shaking can hide an accidental Node-only import.
             # Loading and editing this page on Vite dev must use browser-safe admission.

@@ -1,6 +1,6 @@
 import {readWetBeamEndDevelopmentControls} from '../../../compiler/reference-house/current-design/structural-wet-beam-end-settings.js'
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { compileEngineeringDocument, readEngineeringDocument } from '../../../compiler/reference-house/current-design/engineering-document.js'
+import { compileEngineeringDocument, readEngineeringDocument, readSteelPrecastDocument } from '../../../compiler/reference-house/current-design/engineering-document.js'
 import { readGeorgianDesignSnapshot } from '../../../compiler/reference-house/current-design/georgian-source.js'
 import { isEngineeringTicket, readEngineeringEditDocument } from '../../../compiler/reference-house/current-design/engineering-edit.js'
 import { renderDrawingSceneV2Svg } from '../../../compiler/publication-drawing-v2/svg.js'
@@ -39,6 +39,11 @@ export async function readEditorEngineeringDocument() {
   // Explicit initial scope, not a fallback or silent stage deletion on import.
   return { ...document, stages: { roofPitch: document.stages.roofPitch } }
 }
+export function readEditorSteelDocument() {
+  const document = readSteelPrecastDocument(readGeorgianDesignSnapshot())
+  return { ...document, stages: { steelPrecast: { ...document.stages.steelPrecast,
+    serviceSpineSupport: 'masonry-ns-east', camberReserveMm: 25 } } }
+}
 export async function runEditorEngineeringRequest(input: unknown) {
   if (!input || typeof input !== 'object' || Object.keys(input).length !== 1 || !Object.hasOwn(input, 'ticket')) throw new TypeError('Expected one revision-bound engineering ticket')
   const { ticket } = input as { ticket: unknown }
@@ -46,7 +51,7 @@ export async function runEditorEngineeringRequest(input: unknown) {
   const document = readEngineeringEditDocument(JSON.parse(ticket.documentJson))
   const bundle = await compileEngineeringDocument(document)
   const roof = bundle.engineering.roofPitch
-  if (!roof) throw new TypeError('The saved document has no compiled roof-pitch stage')
+  const steel = bundle.engineering.steelPrecast
   const floor = bundle.engineering.floorSection
   const cage = floor?.cageComparison
   const fanReserves = floor?.wetPostHeadFan?.posts.flatMap((post: any) =>
@@ -76,7 +81,11 @@ export async function runEditorEngineeringRequest(input: unknown) {
     plantRoom: inlet?.splitPlantRoom ?? null,
     storeDrain: inlet?.storeDrain ?? null,
     inletBank: inlet&&bank?{settings:inlet.settings,receiver:bank,carrier:inlet.joinedDirection.room.bankShelfCarrier,route:inlet.joinedDirection.room.indoorRoutes,sourceOnlyBound:inlet.bound}:null,
-    roof: { ...roof, svg: renderDrawingSceneV2Svg(roof.drawing) },
+    steelPrecast: steel ? { settings: steel.settings, walls: steel.geometry.upperWalls.map(w => ({ ...w, id: `FIRST/${w.id}` })),
+      floor: steel.precastFloor, gravity: steel.wholeFloorGravity, applicability: steel.upperWallEditAssessment,
+      diagnostics: [...steel.diagnostics, ...(steel.wholeFloorGravity.status === 'computed-boundary-ledger' ? steel.wholeFloorGravity.obligations : [])],
+      planSvg: renderDrawingSceneV2Svg(steel.drawings.plan), unitsSvg: renderDrawingSceneV2Svg(steel.drawings.units) } : null,
+    roof: roof ? { ...roof, svg: renderDrawingSceneV2Svg(roof.drawing) } : null,
     wetCage: cage ? { settings: cage.settings, geometry: cage.geometry, quantities: cage.quantities,
       nativeCaseId: cage.nativeCaseId, nativeSourceSHA256: cage.nativeSourceSHA256, method: cage.method, evidence: cage.evidence } : null }
 }
@@ -92,6 +101,9 @@ export function engineeringApi(request: IncomingMessage, response: ServerRespons
     try {
       if (request.method === 'GET' && path === '/api/engineering/document') {
         send(response, 200, await readEditorEngineeringDocument()); return
+      }
+      if (request.method === 'GET' && path === '/api/engineering/steel-document') {
+        send(response, 200, readEditorSteelDocument()); return
       }
       if (request.method !== 'POST' || path !== '/api/engineering/compile') { send(response, 404, { error: 'Unknown engineering request' }); return }
       const chunks: Buffer[] = []
