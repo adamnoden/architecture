@@ -1,44 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 72,
-  "state": "released",
-  "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
+  "generation": 73,
+  "state": "claimed",
+  "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-restored-root-20261129"
+    "label": "ovid-dynamic-20261130"
   },
-  "claimedAt": "2026-11-29T20:55:04.498Z",
-  "heartbeatAt": "2026-11-29T23:13:38.817Z",
-  "expiresAt": "2026-11-29T23:13:38.817Z",
-  "checkpoint": {
-    "evidence": "Remote draft078092a0/treeab0330e8 preserves unfinished whole-floor ledger and handoff; exact-content readback verified. Clean tested ancestorf7e3e846/treea7baac04 equals local8907: globalaudit0, IAS45+strictproducer and HADbothchecks+8focusedtests pass. Separate opening/RCvariant remoted9152cb3/treee0aca2e4 preserves actual experiments and failed fixednormal250 screen. Drafttypes passed; easternhelper exact and17internalwallinventory balanced; whole-ledger runtime call neverexecuted because executor becameunavailable.",
-    "next": "Recover capable executor and fresh canonical lease; read project/str/studies/steel-whole-floor-handoff-20261129.md. Complete and runtime/adverse-test preferred longNS gravity/physical-receiver ledger; wire sharedsteel/kernel/sourceaccount/CLI/drawing, then genuine regeneration, exactheadCI/publication review and freshpreflight. Preserve cleanancestor and separatevariant; no oldRCreaction inheritance.",
-    "blocker": "Executor unavailable: exec-server transportdisconnected and recoverytimedout45s. Draft is unused/unadmitted; no ledger result, finalCI, publicationpreflight or mainmerge. Product/connection/diaphragm/physical/owner gates open."
-  },
-  "branch": "work/steel-whole-floor-boundary-20261129",
+  "claimedAt": "2026-11-30T08:58:37.778Z",
+  "heartbeatAt": "2026-11-30T08:58:37.778Z",
+  "expiresAt": "2026-11-30T09:43:37.778Z",
   "predecessor": {
-    "leaseId": "e9b75a4d-e9ae-44af-bdd3-de2ea32ed744",
-    "generation": 71,
-    "branch": "work/completion-evening-recovery-20261129",
-    "pr": 1639,
+    "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
+    "generation": 72,
+    "branch": "work/steel-whole-floor-boundary-20261129",
     "checkpoint": {
-      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
-      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
-      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
+      "evidence": "Remote draft078092a0/treeab0330e8 preserves unfinished whole-floor ledger and handoff; exact-content readback verified. Clean tested ancestorf7e3e846/treea7baac04 equals local8907: globalaudit0, IAS45+strictproducer and HADbothchecks+8focusedtests pass. Separate opening/RCvariant remoted9152cb3/treee0aca2e4 preserves actual experiments and failed fixednormal250 screen. Drafttypes passed; easternhelper exact and17internalwallinventory balanced; whole-ledger runtime call neverexecuted because executor becameunavailable.",
+      "next": "Recover capable executor and fresh canonical lease; read project/str/studies/steel-whole-floor-handoff-20261129.md. Complete and runtime/adverse-test preferred longNS gravity/physical-receiver ledger; wire sharedsteel/kernel/sourceaccount/CLI/drawing, then genuine regeneration, exactheadCI/publication review and freshpreflight. Preserve cleanancestor and separatevariant; no oldRCreaction inheritance.",
+      "blocker": "Executor unavailable: exec-server transportdisconnected and recoverytimedout45s. Draft is unused/unadmitted; no ledger result, finalCI, publicationpreflight or mainmerge. Product/connection/diaphragm/physical/owner gates open."
     }
   },
   "recoverySource": {
-    "leaseId": "e9b75a4d-e9ae-44af-bdd3-de2ea32ed744",
-    "generation": 71,
-    "branch": "work/completion-evening-recovery-20261129",
-    "pr": 1639,
+    "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
+    "generation": 72,
+    "branch": "work/steel-whole-floor-boundary-20261129",
     "checkpoint": {
-      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
-      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
-      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
+      "evidence": "Remote draft078092a0/treeab0330e8 preserves unfinished whole-floor ledger and handoff; exact-content readback verified. Clean tested ancestorf7e3e846/treea7baac04 equals local8907: globalaudit0, IAS45+strictproducer and HADbothchecks+8focusedtests pass. Separate opening/RCvariant remoted9152cb3/treee0aca2e4 preserves actual experiments and failed fixednormal250 screen. Drafttypes passed; easternhelper exact and17internalwallinventory balanced; whole-ledger runtime call neverexecuted because executor becameunavailable.",
+      "next": "Recover capable executor and fresh canonical lease; read project/str/studies/steel-whole-floor-handoff-20261129.md. Complete and runtime/adverse-test preferred longNS gravity/physical-receiver ledger; wire sharedsteel/kernel/sourceaccount/CLI/drawing, then genuine regeneration, exactheadCI/publication review and freshpreflight. Preserve cleanancestor and separatevariant; no oldRCreaction inheritance.",
+      "blocker": "Executor unavailable: exec-server transportdisconnected and recoverytimedout45s. Draft is unused/unadmitted; no ledger result, finalCI, publicationpreflight or mainmerge. Product/connection/diaphragm/physical/owner gates open."
     }
-  },
-  "releasedAt": "2026-11-29T23:13:38.817Z",
-  "releaseReason": "handoff"
+  }
 }
