@@ -43,7 +43,10 @@ jobs:
           - mode: wet-beam-end
             check: wet-beam-end-proof
             artifact: wet-beam-end-browser-review
-    # Both modes retain every native and browser assertion. One BLAS thread
+          - mode: steel
+            check: steel-editor-proof
+            artifact: steel-editor-browser-review
+    # Existing modes retain every native and browser assertion. One BLAS thread
     # avoids oversubscription; the budget includes repeated complete houses.
     timeout-minutes: 45
     env:
@@ -95,8 +98,10 @@ jobs:
           PY
           if [ "$ADE_PROOF_MODE" = full ]; then
             "$RUNNER_TEMP/ade-browser-proof/bin/python" project/ade/browser-editor/engineering_browser_test.py --screenshot "$RUNNER_TEMP/ade-browser-review/engineering-editor.png"
-          else
+          elif [ "$ADE_PROOF_MODE" = wet-beam-end ]; then
             "$RUNNER_TEMP/ade-browser-proof/bin/python" project/ade/browser-editor/engineering_browser_test.py --wet-beam-end-only --screenshot "$RUNNER_TEMP/ade-browser-review/wet-beam-end-editor.png"
+          else
+            "$RUNNER_TEMP/ade-browser-proof/bin/python" project/ade/browser-editor/engineering_browser_test.py --steel-only --screenshot "$RUNNER_TEMP/ade-browser-review/engineering-steel.png"
           fi
       - name: Exercise live development server
         if: matrix.mode == 'full'
