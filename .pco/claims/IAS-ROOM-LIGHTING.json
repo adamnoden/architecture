@@ -9,8 +9,8 @@
     "label": "ias-lighting-recovery-20261130"
   },
   "claimedAt": "2026-11-30T09:00:21.556Z",
-  "heartbeatAt": "2026-11-30T10:40:14.549Z",
-  "expiresAt": "2026-11-30T11:25:14.549Z",
+  "heartbeatAt": "2026-11-30T11:06:52.097Z",
+  "expiresAt": "2026-11-30T11:51:52.097Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "509f5c43-91f4-48ed-b0c9-5ff61caf84d5",
@@ -31,9 +31,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "At10:39:59Z exact9ac fullValidate remains inprogress while ADEbrowser/finitewind/ownerfeedback are successful. No source mutation or head change reported; IAS14tests+strict replay and byte-identical inspected sheets remain the measured scope. Worker is present awaiting coordinated final preflight.",
-    "next": "On coordinator final-head signal verify source applicability and execute fresh IAS15 merge-check; release promptly after verified PR1640 integration or explicit handoff.",
-    "blocker": "Final fullhealth still pending; no physical, installed or owner acceptance is implied."
+    "evidence": "Fresh11:06:38Z exact9ac workflow observation: ownerfeedback, ADEbrowser and finitewind successful; fullValidate still inprogress. Worker remains present under coordinator instruction; IAS14/strict, unchanged-source parity and rendered sheets remain established. No new edits or results claimed.",
+    "next": "Coordinator runs all-three fresh preflights after actual fullhealth success; release IAS15 only after verified PR1640 merge, then clean own temporary checkouts.",
+    "blocker": "FullValidate remains inprogress; installation/physical/product/owner gates remain unearned."
   },
   "pr": 1640
 }
