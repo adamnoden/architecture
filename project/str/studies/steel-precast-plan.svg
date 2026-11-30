@@ -76,11 +76,11 @@
 <rect x="53.5" y="64.767" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-0"/>
 <rect x="53.5" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-1"/>
 <text x="56.7" y="47.2" class="text-marker" text-anchor="start" data-entity="rear-wet-label">B3</text>
-<line x1="80" y1="179.567" x2="80" y2="131.767" class="line-cut" data-entity="entrance-west" data-memberId="entrance-west" data-section="254x254x73 UC" data-spanMm="3585"/>
+<line x1="80" y1="180.5" x2="80" y2="130.833" class="line-cut" data-entity="entrance-west" data-memberId="entrance-west" data-section="254x254x73 UC" data-spanMm="3725"/>
 <rect x="78.8" y="178.367" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-0"/>
 <rect x="78.8" y="130.567" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-1"/>
 <text x="82" y="155.667" class="text-marker" text-anchor="start" data-entity="entrance-west-label">B4</text>
-<line x1="112" y1="179.567" x2="112" y2="131.767" class="line-cut" data-entity="entrance-east" data-memberId="entrance-east" data-section="254x254x73 UC" data-spanMm="3585"/>
+<line x1="112" y1="180.5" x2="112" y2="130.833" class="line-cut" data-entity="entrance-east" data-memberId="entrance-east" data-section="254x254x73 UC" data-spanMm="3725"/>
 <rect x="110.8" y="178.367" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-east-support-0"/>
 <rect x="110.8" y="130.567" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-east-support-1"/>
 <text x="114" y="155.667" class="text-marker" text-anchor="start" data-entity="entrance-east-label">B5</text>

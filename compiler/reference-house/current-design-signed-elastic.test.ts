@@ -70,7 +70,7 @@ test('actual pad plan interfaces retain reaction eccentricity and reject missing
   const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
   const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
   assert.equal(x.status, 'computed-boundary-ledger'); if (x.status !== 'computed-boundary-ledger') return
-  assert.equal(x.locatedPadInterfaces.length, 10)
+  assert.equal(x.locatedPadInterfaces.length, 14)
   assert.ok(x.locatedPadInterfaces.every(p => p.planContactContained && !p.completePadDemand && !p.belowPadLoadPathAccepted && !p.receiverResistanceAccepted))
   const portal = x.locatedPadInterfaces.find(p => p.padId === 'portal-court/west')!
   assert.deepEqual(portal.reactionXYMm, r.portalBearings.pads.find(p => p.id === portal.padId)!.bearingCentreXYMm)
@@ -149,7 +149,7 @@ test('finite lintel stock retains support axes and source loading, with contact-
   const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
   const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
   if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
-  assert.equal(x.unresolvedReceiverIds.length, 21)
+  assert.equal(x.unresolvedReceiverIds.length, 17)
   for (const id of ['east-arch-lintel', 'stair-west-upper-lintel']) {
     const b = r.beams.find(b => b.id === id)!, h = source.settings.padstoneLengthMm / 2
     const axes = id === 'east-arch-lintel' ? r.eastArchReceiver.supportingAxesYMm : r.westStairReceiver.supportingAxesYMm
@@ -187,4 +187,35 @@ test('finite lintel stock retains support axes and source loading, with contact-
   assert.ok(failed.unresolvedReceiverIds.includes('east-arch-lintel/physical-end-0'))
   assert.ok(failed.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
   assert.ok(x.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+})
+
+test('entrance finite ends retain actual pier axes and restore unresolved cuts for an opening or narrow pad', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
+  if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  for (const id of ['entrance-west', 'entrance-east']) {
+    const b = r.beams.find(b => b.id === id)!, original = source.geometry.beams.find((b: {id:string}) => b.id === id)
+    close(b.a[1], original.a[1] - 70); close(b.b[1], original.b[1] + 70)
+    close(b.a[1] + b.supportPositionsMm[0], original.a[1]); close(b.a[1] + b.supportPositionsMm[1], original.b[1])
+    close((b.spanMm - b.supportSpanMm) * b.section.massKgM * 9.81 / 1e6, 0.10039554)
+    for (const end of [0, 1]) {
+      const p = x.locatedPadInterfaces.find(p => p.padId === `${id}/seat-${end}`)!
+      assert.ok(p.planContactContained)
+      assert.ok(x.diagnostics.includes(`PAD_SELFWEIGHT_UNQUANTIFIED/${p.padId}`))
+    }
+  }
+  const narrow = calculateSteelPrecast(source.geometry, { ...source.settings, padstoneLengthMm: 250 })
+  if (narrow.wholeFloorGravity.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  for (const id of ['entrance-west', 'entrance-east']) for (const end of [0, 1])
+    assert.ok(narrow.wholeFloorGravity.unresolvedReceiverIds.includes(`${id}/physical-end-${end}`))
+  assert.deepEqual(narrow.precastFloor, r.precastFloor)
+  assert.ok(narrow.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+  const blocked = calculateSteelPrecast({ ...source.geometry, floorOuterOpenings: { ...source.geometry.floorOuterOpenings,
+    south: [...source.geometry.floorOuterOpenings.south, [4650, 4950]] } }, source.settings)
+  const adverse = blocked.wholeFloorGravity
+  if (adverse.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.ok(adverse.unresolvedReceiverIds.includes('entrance-west/physical-end-0'))
+  assert.deepEqual(blocked.precastFloor.units, r.precastFloor.units)
+  assert.deepEqual(blocked.precastFloor.gravity, r.precastFloor.gravity)
+  assert.ok(adverse.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
 })

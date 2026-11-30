@@ -2,8 +2,8 @@
   "schema": "str-steel-ground-cut-witness/1",
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "bcaba4c7fee38e4c6b2ddc7ec80c10435e555c3da52f1edd8dddea7fee317897",
-    "caseDigest": "7d32dfd9dae7254511edc4603ad323e2b64bd2981b3b780af4a756fe7bd1e829",
+    "bindingDigest": "39adc7b444faf3924e882365b54a9fb753b3a2f036fddfc23c976f4712ddbd15",
+    "caseDigest": "9173dad3a21db310f2267d703c3460da6e68f327e1d339f44b4dc56c7b39f3e2",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -33,7 +33,7 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "39dd68d12d42fa3c7c57d9aa7991a2d802b5b616",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "7472439a93c7ba084ba1ebc2f348cbfb2afa8003",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "f2460297890946e449599c4dfc8fac0fc538207c",
       "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",

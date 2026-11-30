@@ -288,14 +288,26 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
       nominalSupportPressureMpa: ultimate.reactionsKn.map((v, i) => v * 1000 / nominalSupportAreasMm2[i]),
       screen: elasticStressMpa <= s.steelYieldMpa && service.maximumDeflectionMm <= supportSpanMm / s.deflectionRatio ? 'within-elastic-screen' as const : 'fails-elastic-screen' as const }
   }
+  const entranceReceivers = ['outer-south', 'court-south'].map(id => {
+    const p = precastFloor.topology.supports.find(p => p.id === id)
+    if (!p || p.axis !== 'y' || p.material !== 'masonry') throw new TypeError(`Missing entrance receiving wall ${id}`)
+    return p
+  })
+  const entranceStock = (b: BeamModel): BeamModel => ({ ...b, role: s.layout.useWideEntranceBeams ? 'floor' : 'edge',
+    a: [b.a[0], b.a[1] - entranceReceivers[0].widthMm / 2],
+    b: [b.b[0], b.b[1] + entranceReceivers[1].widthMm / 2] })
   const beams = geometry.beams.filter(b => b.id !== 'stair-east').map(original => screenBeam(
-    original.id.startsWith('entrance-') ? { ...original, role: s.layout.useWideEntranceBeams ? 'floor' : 'edge' }
+    original.id.startsWith('entrance-') ? entranceStock(original)
       : original.id === 'bath-north' ? { ...original,
         a: masonrySpine ? [spineWall.core[0], original.a[1]] : original.a,
         wallCoreMm: masonrySpine ? 0 : original.wallCoreMm,
         b: [s.bathReceiver === 'pier-lintel' ? eastLintelAxisXMm : er.wallAxisXMm, original.b[1]],
         supports: [original.supports[0], s.bathReceiver === 'pier-lintel' ? 'east-arch-lintel bolted beam joint' : 'outer-east wall above actual arched water opening; direct pier unavailable'] } : original, [], [],
-    masonrySpine && original.id === 'bath-north' ? {
+    original.id.startsWith('entrance-') ? {
+      sourceAxisDomainMm: [original.a[1], original.b[1]],
+      positionsMm: [entranceReceivers[0].widthMm / 2, original.b[1] - original.a[1] + entranceReceivers[0].widthMm / 2],
+      areasMm2: entranceReceivers.map(p => p.widthMm * s.sections[s.layout.useWideEntranceBeams ? 'floor' : 'edge'].widthMm) as [number, number],
+    } : masonrySpine && original.id === 'bath-north' ? {
       positionsMm: [(spineWall.core[1] - spineWall.core[0]) / 2,
         (s.bathReceiver === 'pier-lintel' ? eastLintelAxisXMm : er.wallAxisXMm) - spineWall.core[0]],
       areasMm2: [(spineWall.core[1] - spineWall.core[0]) * s.sections.floor.widthMm, s.padstoneLengthMm * s.padstoneWidthMm] } : undefined))
@@ -551,8 +563,19 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     receiver: { memberId: beam.id, end: end as 0 | 1, rectXYXYMm: [core[0], interval[0], core[1], interval[1]],
       beamContactXYXYMm: [beam.a[0] - beam.section.widthMm / 2, interval[0], beam.a[0] + beam.section.widthMm / 2, interval[1]], sourcePlanGeometryScreen: clear },
   })))
+  const entrancePads = beams.filter(b => b.id.startsWith('entrance-')).flatMap(beam => entranceReceivers.map((p, end) => {
+    const lo = beam.a[0] - s.padstoneLengthMm / 2, hi = beam.a[0] + s.padstoneLengthMm / 2
+    const clear = lo >= p.extentMm[0] && hi <= p.extentMm[1] && !p.openingsMm.some(h => lo < h[1] && hi > h[0])
+      && Math.abs(beam.a[1] + beam.supportPositionsMm[end] - p.atMm) < 1e-7
+    return { id: `${beam.id}/seat-${end}`, // Plan contact only; pad depth/selfweight remains unquantified.
+      atXYMm: [beam.a[0], p.atMm] as const,
+      receiver: { memberId: beam.id, end: end as 0 | 1,
+        rectXYXYMm: [lo, p.atMm - p.widthMm / 2, hi, p.atMm + p.widthMm / 2],
+        beamContactXYXYMm: [beam.a[0] - beam.section.widthMm / 2, p.atMm - p.widthMm / 2, beam.a[0] + beam.section.widthMm / 2, p.atMm + p.widthMm / 2],
+        sourcePlanGeometryScreen: clear } }
+  }))
   const wholeFloorGravity = calculateWholeFloorGravity(geometry, s, precastFloor, beams, [
-    ...lintelPads,
+    ...lintelPads, ...entrancePads,
     ...portalBearings.pads.map(p => ({ id: p.id, permanentKn: p.volumeM3 * s.layout.solidConcreteWeightKnM3, atXYMm: [p.padCentreXYMm[0], p.padCentreXYMm[1]] as const,
       receiver: { memberId: p.id.split('/')[0], end: p.id.endsWith('/west') ? 0 as const : 1 as const,
         rectXYXYMm: p.rect, beamContactXYXYMm: p.beamFootprint, sourcePlanGeometryScreen: p.geometryScreen } })),

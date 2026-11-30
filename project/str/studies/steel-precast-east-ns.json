@@ -2165,11 +2165,11 @@
       "role": "floor",
       "a": [
         4800,
-        332.5
+        262.5
       ],
       "b": [
         4800,
-        3917.5
+        3987.5
       ],
       "supports": [
         "outer-south pier beside entrance",
@@ -2188,92 +2188,92 @@
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
         {
-          "fromMm": 2392.5,
-          "toMm": 3580,
+          "fromMm": 2462.5,
+          "toMm": 3650,
           "permanentKnM": 4.923051629183439,
           "variableKnM": 1.8934813958397843,
           "source": "precast floor entrance-west/south-west-gallery/P1"
         },
         {
-          "fromMm": 2407.5,
-          "toMm": 3580,
+          "fromMm": 2477.5,
+          "toMm": 3650,
           "permanentKnM": 6.188000000000001,
           "variableKnM": 2.3800000000000003,
           "source": "precast floor entrance-west/entrance-bridge/P1"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2392.5,
+          "fromMm": 2457.5,
+          "toMm": 2462.5,
           "permanentKnM": 6.721858955231231,
           "variableKnM": 1.893481395839784,
           "source": "precast floor entrance-west/closure-14"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 6.721858955231231,
           "variableKnM": 1.893481395839784,
           "source": "precast floor entrance-west/closure-15"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 2407.5,
+          "fromMm": 2472.5,
+          "toMm": 2477.5,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-west/closure-33"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-west/closure-34"
         },
         {
-          "fromMm": 2347.5,
-          "toMm": 2387.5,
+          "fromMm": 2417.5,
+          "toMm": 2457.5,
           "permanentKnM": 1.507330000000001,
           "variableKnM": 0.4246000000000003,
           "source": "precast floor entrance-west/closure-74"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2402.5,
+          "fromMm": 2457.5,
+          "toMm": 2472.5,
           "permanentKnM": 0.6745,
           "variableKnM": 0.19,
           "source": "precast floor entrance-west/closure-75"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 3585,
+          "fromMm": 2472.5,
+          "toMm": 3655,
           "permanentKnM": 0.14200000000000002,
           "variableKnM": 0.04,
           "source": "precast floor entrance-west/closure-76"
         },
         {
-          "fromMm": 0,
-          "toMm": 85,
+          "fromMm": 70,
+          "toMm": 155,
           "permanentKnM": 0.9038300000000011,
           "variableKnM": 0.2546000000000003,
           "source": "precast floor entrance-west/closure-77"
         },
         {
-          "fromMm": 85,
-          "toMm": 2347.5,
+          "fromMm": 155,
+          "toMm": 2417.5,
           "permanentKnM": 0.6034999999999999,
           "variableKnM": 0.17,
           "source": "precast floor entrance-west/closure-78"
         },
         {
           "fromMm": 0,
-          "toMm": 3585,
+          "toMm": 3725,
           "permanentKnM": 0.7171109999999999,
           "variableKnM": 0,
           "source": "section self weight"
         },
         {
-          "fromMm": 0,
-          "toMm": 2317.5,
+          "fromMm": 70,
+          "toMm": 2387.5,
           "permanentKnM": 12.896,
           "variableKnM": 0,
           "source": "gross upper masonry and finishes; no opening relief"
@@ -2295,37 +2295,37 @@
         "torsionCm4": 66.1,
         "areaCm2": 95.2
       },
-      "spanMm": 3585,
+      "spanMm": 3725,
       "supportSpanMm": 3585,
       "supportPositionsMm": [
-        0,
-        3585
+        70,
+        3655
       ],
       "nominalSupportAreasMm2": [
-        42000,
-        42000
+        35644,
+        35644
       ],
       "permanent": {
         "reactionsKn": [
-          24.739711642175894,
-          22.651443692031755
+          24.7899094121759,
+          22.701641462031752
         ],
-        "totalKn": 47.39115533420765,
+        "totalKn": 47.49155087420765,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 21.48267681475119,
-        "maxMomentAtMm": 1738.401901281247,
-        "maximumShearKn": 24.739711642175894,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.169981083050227,
-        "maxDeflectionAtMm": 1779.5731526548898,
+        "maximumMomentKnm": 21.480919892801197,
+        "maxMomentAtMm": 1808.4019012812473,
+        "maximumShearKn": 24.739711642175898,
+        "minimumSignedMomentKnm": -0.00175692195,
+        "maximumDeflectionMm": 1.1698656489770143,
+        "maxDeflectionAtMm": 1849.572094776172,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -4.992589559228312e-17
         ]
       },
       "variable": {
@@ -2335,75 +2335,75 @@
         ],
         "totalKn": 5.555193971518142,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
+        "momentResidualKnm": 1.862645149230957e-15,
         "maximumMomentKnm": 2.266940213902519,
-        "maxMomentAtMm": 2559.770565130126,
+        "maxMomentAtMm": 2629.770565130126,
         "maximumShearKn": 4.422308093778536,
         "minimumSignedMomentKnm": 0,
         "maximumDeflectionMm": 0.1058700134270095,
-        "maxDeflectionAtMm": 1980.4959937735016,
+        "maxDeflectionAtMm": 2050.495993773502,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -3.120368474517695e-17
         ]
       },
       "service": {
         "reactionsKn": [
-          25.872597519915505,
-          27.07375178581029
+          25.922795289915502,
+          27.12394955581029
         ],
-        "totalKn": 52.946349305725796,
+        "totalKn": 53.04674484572579,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
-        "maximumMomentKnm": 23.20697105874334,
-        "maxMomentAtMm": 1796.1060092550988,
+        "momentResidualKnm": 1.4901161193847656e-14,
+        "maximumMomentKnm": 23.205214136793337,
+        "maxMomentAtMm": 1866.1060092550983,
         "maximumShearKn": 27.07375178581029,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.2744469794740334,
-        "maxDeflectionAtMm": 1795.2956969147417,
+        "minimumSignedMomentKnm": -0.0017569219500124455,
+        "maximumDeflectionMm": 1.274331539677401,
+        "maxDeflectionAtMm": 1865.295908583647,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          1.9970358236913248e-16
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          35.097939533546864,
-          37.21291112491067
+          35.16570652304687,
+          37.28067811441066
         ],
-        "totalKn": 72.31085065845754,
+        "totalKn": 72.44638463745754,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 31.59199472338277,
-        "maxMomentAtMm": 1802.433506565105,
-        "maximumShearKn": 37.21291112491067,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.736191243603541,
-        "maxDeflectionAtMm": 1796.8981386278815,
+        "maximumMomentKnm": 31.58962287875028,
+        "maxMomentAtMm": 1872.4335065651053,
+        "maximumShearKn": 37.21291112491066,
+        "minimumSignedMomentKnm": -0.0023718446325,
+        "maximumDeflectionMm": 1.7360354004372636,
+        "maxDeflectionAtMm": 1866.8984688565747,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          6.390514635812239e-16
+          -3.5946644826443846e-16
         ]
       },
-      "elasticStressMpa": 34.473614443062615,
-      "elasticYieldRatio": 0.12535859797477314,
+      "elasticStressMpa": 34.47102625393131,
+      "elasticYieldRatio": 0.12534918637793205,
       "deflectionComparatorMm": 9.958333333333334,
-      "deflectionRatio": 0.1279779393614092,
+      "deflectionRatio": 0.12796634708057583,
       "nominalSupportPressureMpa": [
-        0.8356652269892111,
-        0.886021693450254
+        0.9865813747909009,
+        1.0459173525533236
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -2417,11 +2417,11 @@
       "role": "floor",
       "a": [
         7200,
-        332.5
+        262.5
       ],
       "b": [
         7200,
-        3917.5
+        3987.5
       ],
       "supports": [
         "outer-south pier beside entrance",
@@ -2440,92 +2440,92 @@
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
         {
-          "fromMm": 2392.5,
-          "toMm": 3580,
+          "fromMm": 2462.5,
+          "toMm": 3650,
           "permanentKnM": 5.535704874835309,
           "variableKnM": 2.129117259552042,
           "source": "precast floor entrance-east/south-east-gallery/P1"
         },
         {
-          "fromMm": 2407.5,
-          "toMm": 3580,
+          "fromMm": 2477.5,
+          "toMm": 3650,
           "permanentKnM": 6.188000000000001,
           "variableKnM": 2.3800000000000003,
           "source": "precast floor entrance-east/entrance-bridge/P1"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 2407.5,
+          "fromMm": 2472.5,
+          "toMm": 2477.5,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-east/closure-33"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-east/closure-34"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2392.5,
+          "fromMm": 2457.5,
+          "toMm": 2462.5,
           "permanentKnM": 7.558366271409748,
           "variableKnM": 2.129117259552042,
           "source": "precast floor entrance-east/closure-36"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 7.558366271409748,
           "variableKnM": 2.129117259552042,
           "source": "precast floor entrance-east/closure-37"
         },
         {
-          "fromMm": 0,
-          "toMm": 85,
+          "fromMm": 70,
+          "toMm": 155,
           "permanentKnM": 0.9038300000000011,
           "variableKnM": 0.2546000000000003,
           "source": "precast floor entrance-east/closure-79"
         },
         {
-          "fromMm": 85,
-          "toMm": 2347.5,
+          "fromMm": 155,
+          "toMm": 2417.5,
           "permanentKnM": 0.6034999999999999,
           "variableKnM": 0.17,
           "source": "precast floor entrance-east/closure-80"
         },
         {
-          "fromMm": 2347.5,
-          "toMm": 2387.5,
+          "fromMm": 2417.5,
+          "toMm": 2457.5,
           "permanentKnM": 1.507330000000001,
           "variableKnM": 0.4246000000000003,
           "source": "precast floor entrance-east/closure-81"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2402.5,
+          "fromMm": 2457.5,
+          "toMm": 2472.5,
           "permanentKnM": 0.6745,
           "variableKnM": 0.19,
           "source": "precast floor entrance-east/closure-82"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 3585,
+          "fromMm": 2472.5,
+          "toMm": 3655,
           "permanentKnM": 0.14200000000000002,
           "variableKnM": 0.04,
           "source": "precast floor entrance-east/closure-83"
         },
         {
           "fromMm": 0,
-          "toMm": 3585,
+          "toMm": 3725,
           "permanentKnM": 0.7171109999999999,
           "variableKnM": 0,
           "source": "section self weight"
         },
         {
-          "fromMm": 0,
-          "toMm": 2317.5,
+          "fromMm": 70,
+          "toMm": 2387.5,
           "permanentKnM": 12.896,
           "variableKnM": 0,
           "source": "gross upper masonry and finishes; no opening relief"
@@ -2547,37 +2547,37 @@
         "torsionCm4": 66.1,
         "areaCm2": 95.2
       },
-      "spanMm": 3585,
+      "spanMm": 3725,
       "supportSpanMm": 3585,
       "supportPositionsMm": [
-        0,
-        3585
+        70,
+        3655
       ],
       "nominalSupportAreasMm2": [
-        42000,
-        42000
+        35644,
+        35644
       ],
       "permanent": {
         "reactionsKn": [
-          24.86261669598931,
-          23.264429440591723
+          24.912814465989307,
+          23.314627210591723
         ],
-        "totalKn": 48.127046136581036,
+        "totalKn": 48.22744167658103,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 21.696866461670375,
-        "maxMomentAtMm": 1747.0470737357382,
+        "maximumMomentKnm": 21.695109539720377,
+        "maxMomentAtMm": 1817.0470737357382,
         "maximumShearKn": 24.86261669598931,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.1833515635856948,
-        "maxDeflectionAtMm": 1782.0593754251363,
+        "minimumSignedMomentKnm": -0.00175692195,
+        "maximumDeflectionMm": 1.1832361274249819,
+        "maxDeflectionAtMm": 1852.0585295786186,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          2.995553735536987e-17
         ]
       },
       "variable": {
@@ -2589,73 +2589,73 @@
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
         "maximumMomentKnm": 2.3840836819625633,
-        "maxMomentAtMm": 2561.206943742472,
+        "maxMomentAtMm": 2631.206943742472,
         "maximumShearKn": 4.657354662430656,
-        "minimumSignedMomentKnm": -1.862645149230957e-15,
-        "maximumDeflectionMm": 0.1110953375257369,
-        "maxDeflectionAtMm": 1981.9487983008148,
+        "minimumSignedMomentKnm": -2.7939677238464356e-15,
+        "maximumDeflectionMm": 0.11109533752573687,
+        "maxDeflectionAtMm": 2051.948798300815,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -9.985179118456624e-18
         ]
       },
       "service": {
         "reactionsKn": [
-          26.042629951872215,
-          27.921784103022386
+          26.092827721872215,
+          27.971981873022386
         ],
-        "totalKn": 53.964414054894604,
+        "totalKn": 54.0648095948946,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
-        "maximumMomentKnm": 23.51337212092985,
-        "maxMomentAtMm": 1807.9248060486389,
+        "momentResidualKnm": 1.4901161193847656e-14,
+        "maximumMomentKnm": 23.511615198979847,
+        "maxMomentAtMm": 1877.9248060486389,
         "maximumShearKn": 27.921784103022386,
-        "minimumSignedMomentKnm": -1.4901161193847656e-14,
-        "maximumDeflectionMm": 1.2929924372827375,
-        "maxDeflectionAtMm": 1798.265955733349,
+        "minimumSignedMomentKnm": -0.0017569219500124455,
+        "maximumDeflectionMm": 1.2928769983998447,
+        "maxDeflectionAtMm": 1868.2663866107368,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -5.991107471073974e-17
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          35.33455242340993,
-          38.39301173844481
+          35.40231941290992,
+          38.46077872794481
         ],
-        "totalKn": 73.72756416185474,
+        "totalKn": 73.86309814085473,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 32.019913134775294,
-        "maxMomentAtMm": 1814.6003045698835,
-        "maximumShearKn": 38.39301173844481,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.7620051672595933,
-        "maxDeflectionAtMm": 1799.9123110815071,
+        "maximumMomentKnm": 32.01754129014278,
+        "maxMomentAtMm": 1884.6003045698833,
+        "maximumShearKn": 38.39301173844482,
+        "minimumSignedMomentKnm": -0.002371844632536173,
+        "maximumDeflectionMm": 1.7618493258200991,
+        "maxDeflectionAtMm": 1869.9128602180572,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          6.390514635812239e-16
+          -7.988143294765299e-17
         ]
       },
-      "elasticStressMpa": 34.940564835293316,
-      "elasticYieldRatio": 0.1270565994010666,
+      "elasticStressMpa": 34.93797664616199,
+      "elasticYieldRatio": 0.12704718780422541,
       "deflectionComparatorMm": 9.958333333333334,
-      "deflectionRatio": 0.1298402447480573,
+      "deflectionRatio": 0.1298286525589802,
       "nominalSupportPressureMpa": [
-        0.8412988672240459,
-        0.9141193271058288
+        0.9932195997337538,
+        1.0790253262244647
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -6474,7 +6474,7 @@
       {
         "id": "steel/entrance-west",
         "kind": "steel-selfweight",
-        "permanentKn": 2.570842935,
+        "permanentKn": 2.671238475,
         "variableKn": 0,
         "atXYMm": [
           4800,
@@ -6485,7 +6485,7 @@
       {
         "id": "steel/entrance-east",
         "kind": "steel-selfweight",
-        "permanentKn": 2.570842935,
+        "permanentKn": 2.671238475,
         "variableKn": 0,
         "atXYMm": [
           7200,
@@ -9693,650 +9693,650 @@
       },
       {
         "originId": "floor/south-west-gallery/P1",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.9763923656990601,
         "variableKn": 0.37553552526886913,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/south-west-gallery/P1",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 4.869731443956273,
         "variableKn": 1.8729736322908748,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/entrance-bridge/P1",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 1.1965893967921901,
-        "variableKn": 0.460226691073919,
+        "variableKn": 0.4602266910739195,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/entrance-bridge/P1",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 6.05884060320781,
-        "variableKn": 2.330323308926081,
+        "variableKn": 2.3303233089260806,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-14",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.011203098258718718,
         "variableKn": 0.00315580232639964,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-14",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 0.022406196517437436,
         "variableKn": 0.006311604652799279,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-15",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.00002343744405590087,
-        "variableKn": 0.000006602096917152522,
+        "variableKn": 0.000006602096917156075,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-15",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 0.033585857332100254,
-        "variableKn": 0.009460804882281766,
+        "variableKn": 0.009460804882281763,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-33",
-        "receiverId": "entrance-west/physical-end-0",
-        "permanentKn": 0.013904909344490936,
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
+        "permanentKn": 0.013904909344490932,
         "variableKn": 0.003916875871687587,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-33",
-        "receiverId": "entrance-west/physical-end-1",
-        "permanentKn": 0.028340090655509062,
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
+        "permanentKn": 0.028340090655509066,
         "variableKn": 0.007983124128312412,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-34",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.00002945955369595765,
         "variableKn": 0.0000082984658298475,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-34",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 0.04221554044630404,
         "variableKn": 0.011891701534170152,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-74",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.020476142538354267,
         "variableKn": 0.005767927475592751,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-74",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 0.03981705746164577,
         "variableKn": 0.011216072524407261,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-75",
-        "receiverId": "entrance-west/physical-end-0",
-        "permanentKn": 0.0033583891213389123,
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
+        "permanentKn": 0.0033583891213389114,
         "variableKn": 0.0009460251046025105,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-75",
-        "receiverId": "entrance-west/physical-end-1",
-        "permanentKn": 0.006759110878661088,
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
+        "permanentKn": 0.006759110878661089,
         "variableKn": 0.0019039748953974896,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-76",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.02769309449093444,
         "variableKn": 0.007800871687587176,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-76",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 0.14022190550906558,
         "variableKn": 0.039499128312412826,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-77",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.07591478685495127,
         "variableKn": 0.021384447001394725,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-77",
-        "receiverId": "entrance-west/physical-end-1",
-        "permanentKn": 0.0009107631450488156,
-        "variableKn": 0.0002565529986053002,
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
+        "permanentKn": 0.0009107631450488157,
+        "variableKn": 0.00025655299860530013,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-78",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 0.9021856803521616,
         "variableKn": 0.25413681136680616,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-78",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 0.4632330696478381,
         "variableKn": 0.13048818863319386,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bed2-east",
-        "receiverId": "entrance-west/physical-end-0",
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
         "permanentKn": 20.22651941422594,
         "variableKn": 0,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bed2-east",
-        "receiverId": "entrance-west/physical-end-1",
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
         "permanentKn": 9.659960585774057,
         "variableKn": 0,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/entrance-west",
-        "receiverId": "entrance-west/physical-end-0",
-        "permanentKn": 1.2854214675,
+        "receiverId": "pad/entrance-west/seat-0/beam-seat",
+        "permanentKn": 1.3356192375,
         "variableKn": 0,
         "atXYMm": [
           4800,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/entrance-west",
-        "receiverId": "entrance-west/physical-end-1",
-        "permanentKn": 1.2854214675,
+        "receiverId": "pad/entrance-west/seat-1/beam-seat",
+        "permanentKn": 1.3356192375,
         "variableKn": 0,
         "atXYMm": [
           4800,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/south-east-gallery/P1",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 1.0979003239599925,
         "variableKn": 0.42226935536922794,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/south-east-gallery/P1",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 5.475749214906937,
         "variableKn": 2.106057390348822,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/entrance-bridge/P1",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 1.1965893967921901,
-        "variableKn": 0.460226691073919,
+        "variableKn": 0.4602266910739195,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/entrance-bridge/P1",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 6.05884060320781,
-        "variableKn": 2.330323308926081,
+        "variableKn": 2.3303233089260806,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-33",
-        "receiverId": "entrance-east/physical-end-0",
-        "permanentKn": 0.013904909344490936,
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
+        "permanentKn": 0.013904909344490932,
         "variableKn": 0.003916875871687587,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-33",
-        "receiverId": "entrance-east/physical-end-1",
-        "permanentKn": 0.028340090655509062,
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
+        "permanentKn": 0.028340090655509066,
         "variableKn": 0.007983124128312412,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-34",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 0.00002945955369595765,
         "variableKn": 0.0000082984658298475,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-34",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 0.04221554044630404,
         "variableKn": 0.011891701534170152,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-36",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 0.012597277119016247,
         "variableKn": 0.0035485287659200704,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-36",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 0.025194554238032494,
         "variableKn": 0.00709705753184014,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-37",
-        "receiverId": "entrance-east/physical-end-0",
-        "permanentKn": 0.00002635413623225702,
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
+        "permanentKn": 0.000026354136232249913,
         "variableKn": 0.000007423700347114704,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-37",
-        "receiverId": "entrance-east/physical-end-1",
-        "permanentKn": 0.03776547722081649,
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
+        "permanentKn": 0.037765477220816496,
         "variableKn": 0.010638162597413096,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-79",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 0.07591478685495127,
         "variableKn": 0.021384447001394725,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-79",
-        "receiverId": "entrance-east/physical-end-1",
-        "permanentKn": 0.0009107631450488156,
-        "variableKn": 0.0002565529986053002,
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
+        "permanentKn": 0.0009107631450488157,
+        "variableKn": 0.00025655299860530013,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-80",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 0.9021856803521616,
         "variableKn": 0.25413681136680616,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-80",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 0.4632330696478381,
         "variableKn": 0.13048818863319386,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-81",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 0.020476142538354267,
         "variableKn": 0.005767927475592751,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-81",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 0.03981705746164577,
         "variableKn": 0.011216072524407261,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-82",
-        "receiverId": "entrance-east/physical-end-0",
-        "permanentKn": 0.0033583891213389123,
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
+        "permanentKn": 0.0033583891213389114,
         "variableKn": 0.0009460251046025105,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-82",
-        "receiverId": "entrance-east/physical-end-1",
-        "permanentKn": 0.006759110878661088,
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
+        "permanentKn": 0.006759110878661089,
         "variableKn": 0.0019039748953974896,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-83",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 0.02769309449093444,
         "variableKn": 0.007800871687587176,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "floor/closure-83",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 0.14022190550906558,
         "variableKn": 0.039499128312412826,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bed3-west",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": 20.22651941422594,
         "variableKn": 0,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bed3-west",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": 9.659960585774057,
         "variableKn": 0,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bed3-L-north",
-        "receiverId": "entrance-east/physical-end-0",
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
         "permanentKn": -0.0004116616860405067,
         "variableKn": 0,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "internal-wall/bed3-L-north",
-        "receiverId": "entrance-east/physical-end-1",
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
         "permanentKn": -0.00641763207188327,
         "variableKn": 0,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/entrance-east",
-        "receiverId": "entrance-east/physical-end-0",
-        "permanentKn": 1.2854214675,
+        "receiverId": "pad/entrance-east/seat-0/beam-seat",
+        "permanentKn": 1.3356192375,
         "variableKn": 0,
         "atXYMm": [
           7200,
           332.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
         "originId": "steel/entrance-east",
-        "receiverId": "entrance-east/physical-end-1",
-        "permanentKn": 1.2854214675,
+        "receiverId": "pad/entrance-east/seat-1/beam-seat",
+        "permanentKn": 1.3356192375,
         "variableKn": 0,
         "atXYMm": [
           7200,
           3917.5
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -15453,28 +15453,28 @@
             "originId": "steel/entrance-west",
             "a": [
               4800,
-              332.5
+              262.5
             ],
             "b": [
               4800,
-              3917.5
+              3987.5
             ],
-            "permanentKn": 2.570842935,
+            "permanentKn": 2.671238475,
             "variableKn": 0
           }
         ],
         "permanent": {
           "reactionsKn": [
-            24.73971164217589,
-            22.65144369203175
+            24.78990941217589,
+            22.701641462031752
           ],
-          "totalKn": 47.391155334207646,
+          "totalKn": 47.49155087420764,
           "equilibriumResidualKn": 0,
           "momentResidualKnm": 0,
-          "maximumMomentKnm": 21.482676814751187,
-          "maxMomentAtMm": 1738.401901281247,
+          "maximumMomentKnm": 21.48091989280119,
+          "maxMomentAtMm": 1808.4019012812469,
           "maximumShearKn": 24.73971164217589,
-          "minimumSignedMomentKnm": 0
+          "minimumSignedMomentKnm": -0.0017569219500124455
         },
         "variable": {
           "reactionsKn": [
@@ -15483,73 +15483,73 @@
           ],
           "totalKn": 5.555193971518142,
           "equilibriumResidualKn": 0,
-          "momentResidualKnm": 0,
+          "momentResidualKnm": 1.862645149230957e-15,
           "maximumMomentKnm": 2.266940213902519,
-          "maxMomentAtMm": 2559.770565130126,
+          "maxMomentAtMm": 2629.770565130126,
           "maximumShearKn": 4.422308093778536,
           "minimumSignedMomentKnm": 0
         },
         "ultimate": {
           "reactionsKn": [
-            35.097939533546864,
-            37.21291112491067
+            35.16570652304688,
+            37.280678114410655
           ],
-          "totalKn": 72.31085065845754,
+          "totalKn": 72.44638463745754,
           "equilibriumResidualKn": 0,
           "momentResidualKnm": 0,
-          "maximumMomentKnm": 31.59199472338277,
-          "maxMomentAtMm": 1802.433506565105,
-          "maximumShearKn": 37.21291112491067,
-          "minimumSignedMomentKnm": 0
+          "maximumMomentKnm": 31.58962287875029,
+          "maxMomentAtMm": 1872.4335065651057,
+          "maximumShearKn": 37.212911124910654,
+          "minimumSignedMomentKnm": -0.0023718446325000004
         },
         "elastic": {
           "service": {
             "reactionsKn": [
-              25.87259751991551,
-              27.07375178581028
+              25.922795289915502,
+              27.12394955581028
             ],
-            "totalKn": 52.94634930572579,
+            "totalKn": 53.04674484572578,
             "equilibriumResidualKn": 0,
             "momentResidualKnm": 0,
-            "maximumMomentKnm": 23.206971058743342,
-            "maxMomentAtMm": 1796.106009255099,
-            "maximumShearKn": 27.07375178581028,
-            "minimumSignedMomentKnm": 0,
-            "maximumDeflectionMm": 1.2744469794740345,
-            "maxDeflectionAtMm": 1795.2956969147417,
+            "maximumMomentKnm": 23.205214136793334,
+            "maxMomentAtMm": 1866.1060092550988,
+            "maximumShearKn": 27.073751785810284,
+            "minimumSignedMomentKnm": -0.0017569219500000002,
+            "maximumDeflectionMm": 1.274331539677401,
+            "maxDeflectionAtMm": 1865.295908583647,
             "supportPositionsMm": [
-              0,
-              3585
+              70,
+              3655
             ],
             "supportDeflectionsMm": [
               0,
-              0
+              1.9970358236913248e-16
             ]
           },
           "ultimate": {
             "reactionsKn": [
-              35.097939533546864,
-              37.21291112491067
+              35.16570652304688,
+              37.280678114410655
             ],
-            "totalKn": 72.31085065845754,
+            "totalKn": 72.44638463745754,
             "equilibriumResidualKn": 0,
             "momentResidualKnm": 0,
-            "maximumMomentKnm": 31.59199472338277,
-            "maxMomentAtMm": 1802.433506565105,
-            "maximumShearKn": 37.21291112491067,
-            "minimumSignedMomentKnm": 0,
-            "maximumDeflectionMm": 1.736191243603541,
-            "maxDeflectionAtMm": 1796.8981386278815,
+            "maximumMomentKnm": 31.58962287875029,
+            "maxMomentAtMm": 1872.4335065651057,
+            "maximumShearKn": 37.212911124910654,
+            "minimumSignedMomentKnm": -0.0023718446325000004,
+            "maximumDeflectionMm": 1.736035400437264,
+            "maxDeflectionAtMm": 1866.8984688565752,
             "supportPositionsMm": [
-              0,
-              3585
+              70,
+              3655
             ],
             "supportDeflectionsMm": [
               0,
-              6.390514635812239e-16
+              -3.3949609002752524e-16
             ]
           },
-          "elasticStressMpa": 34.473614443062615,
+          "elasticStressMpa": 34.47102625393133,
           "elasticYieldComparatorMpa": 275,
           "serviceDeflectionComparatorMm": 9.958333333333334,
           "exceedsEitherKnownLoadComparator": false,
@@ -15751,28 +15751,28 @@
             "originId": "steel/entrance-east",
             "a": [
               7200,
-              332.5
+              262.5
             ],
             "b": [
               7200,
-              3917.5
+              3987.5
             ],
-            "permanentKn": 2.570842935,
+            "permanentKn": 2.671238475,
             "variableKn": 0
           }
         ],
         "permanent": {
           "reactionsKn": [
-            24.862205034303265,
-            23.258011808519836
+            24.91240280430325,
+            23.308209578519847
           ],
-          "totalKn": 48.120216842823105,
+          "totalKn": 48.2206123828231,
           "equilibriumResidualKn": 0,
           "momentResidualKnm": 0,
-          "maximumMomentKnm": 21.696147275286524,
-          "maxMomentAtMm": 1747.0181173490128,
-          "maximumShearKn": 24.862205034303265,
-          "minimumSignedMomentKnm": 0
+          "maximumMomentKnm": 21.6943903533365,
+          "maxMomentAtMm": 1817.0181173490118,
+          "maximumShearKn": 24.862205034303255,
+          "minimumSignedMomentKnm": -0.0017569219500202919
         },
         "variable": {
           "reactionsKn": [
@@ -15783,71 +15783,71 @@
           "equilibriumResidualKn": 0,
           "momentResidualKnm": 0,
           "maximumMomentKnm": 2.384083681962563,
-          "maxMomentAtMm": 2561.2069437424716,
+          "maxMomentAtMm": 2631.2069437424716,
           "maximumShearKn": 4.657354662430656,
-          "minimumSignedMomentKnm": -1.862645149230957e-15
+          "minimumSignedMomentKnm": -2.7939677238464356e-15
         },
         "ultimate": {
           "reactionsKn": [
-            35.33399668013377,
-            38.38434793514777
+            35.40176366963378,
+            38.452114924647766
           ],
-          "totalKn": 73.71834461528155,
+          "totalKn": 73.85387859428154,
           "equilibriumResidualKn": 0,
           "momentResidualKnm": 0,
-          "maximumMomentKnm": 32.018904690797775,
-          "maxMomentAtMm": 1814.5717278672898,
-          "maximumShearKn": 38.384347935147765,
-          "minimumSignedMomentKnm": 0
+          "maximumMomentKnm": 32.01653284616528,
+          "maxMomentAtMm": 1884.57172786729,
+          "maximumShearKn": 38.38434793514776,
+          "minimumSignedMomentKnm": -0.0023718446325000004
         },
         "elastic": {
           "service": {
             "reactionsKn": [
-              26.042218290186177,
-              27.91536647095049
+              26.092416060186174,
+              27.965564240950496
             ],
-            "totalKn": 53.95758476113667,
+            "totalKn": 54.057980301136666,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": -1.4901161193847656e-14,
+            "maximumMomentKnm": 23.510870951495647,
+            "maxMomentAtMm": 1877.8961918262873,
+            "maximumShearKn": 27.915366470950495,
+            "minimumSignedMomentKnm": -0.0017569219500053908,
+            "maximumDeflectionMm": 1.2928286980073775,
+            "maxDeflectionAtMm": 1868.257327447082,
+            "supportPositionsMm": [
+              70,
+              3655
+            ],
+            "supportDeflectionsMm": [
+              0,
+              2.1967394060604573e-16
+            ]
+          },
+          "ultimate": {
+            "reactionsKn": [
+              35.40176366963378,
+              38.452114924647766
+            ],
+            "totalKn": 73.85387859428154,
             "equilibriumResidualKn": 0,
             "momentResidualKnm": 0,
-            "maximumMomentKnm": 23.51262787344566,
-            "maxMomentAtMm": 1807.8961918262876,
-            "maximumShearKn": 27.91536647095049,
-            "minimumSignedMomentKnm": 0,
-            "maximumDeflectionMm": 1.292944136894022,
-            "maxDeflectionAtMm": 1798.2568972330482,
+            "maximumMomentKnm": 32.01653284616528,
+            "maxMomentAtMm": 1884.57172786729,
+            "maximumShearKn": 38.38434793514776,
+            "minimumSignedMomentKnm": -0.0023718446325000004,
+            "maximumDeflectionMm": 1.7617841009826896,
+            "maxDeflectionAtMm": 1869.9039304808607,
             "supportPositionsMm": [
-              0,
-              3585
+              70,
+              3655
             ],
             "supportDeflectionsMm": [
               0,
               0
             ]
           },
-          "ultimate": {
-            "reactionsKn": [
-              35.33399668013377,
-              38.38434793514777
-            ],
-            "totalKn": 73.71834461528155,
-            "equilibriumResidualKn": 0,
-            "momentResidualKnm": 0,
-            "maximumMomentKnm": 32.018904690797775,
-            "maxMomentAtMm": 1814.5717278672898,
-            "maximumShearKn": 38.384347935147765,
-            "minimumSignedMomentKnm": 0,
-            "maximumDeflectionMm": 1.761939942428599,
-            "maxDeflectionAtMm": 1799.9033819886363,
-            "supportPositionsMm": [
-              0,
-              3585
-            ],
-            "supportDeflectionsMm": [
-              0,
-              -6.390514635812239e-16
-            ]
-          },
-          "elasticStressMpa": 34.93946440750543,
+          "elasticStressMpa": 34.936876218374124,
           "elasticYieldComparatorMpa": 275,
           "serviceDeflectionComparatorMm": 9.958333333333334,
           "exceedsEitherKnownLoadComparator": false,
@@ -19340,6 +19340,106 @@
           11564.6,
           7622.5,
           11770.4
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "entrance-west/seat-0",
+        "memberId": "entrance-west",
+        "end": 0,
+        "reactionXYMm": [
+          4800,
+          332.5
+        ],
+        "rectXYXYMm": [
+          4650,
+          262.5,
+          4950,
+          402.5
+        ],
+        "beamContactXYXYMm": [
+          4672.7,
+          262.5,
+          4927.3,
+          402.5
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "entrance-west/seat-1",
+        "memberId": "entrance-west",
+        "end": 1,
+        "reactionXYMm": [
+          4800,
+          3917.5
+        ],
+        "rectXYXYMm": [
+          4650,
+          3847.5,
+          4950,
+          3987.5
+        ],
+        "beamContactXYXYMm": [
+          4672.7,
+          3847.5,
+          4927.3,
+          3987.5
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "entrance-east/seat-0",
+        "memberId": "entrance-east",
+        "end": 0,
+        "reactionXYMm": [
+          7200,
+          332.5
+        ],
+        "rectXYXYMm": [
+          7050,
+          262.5,
+          7350,
+          402.5
+        ],
+        "beamContactXYXYMm": [
+          7072.7,
+          262.5,
+          7327.3,
+          402.5
+        ],
+        "planContactContained": true,
+        "completePadDemand": false,
+        "belowPadLoadPathAccepted": false,
+        "receiverResistanceAccepted": false
+      },
+      {
+        "padId": "entrance-east/seat-1",
+        "memberId": "entrance-east",
+        "end": 1,
+        "reactionXYMm": [
+          7200,
+          3917.5
+        ],
+        "rectXYXYMm": [
+          7050,
+          3847.5,
+          7350,
+          3987.5
+        ],
+        "beamContactXYXYMm": [
+          7072.7,
+          3847.5,
+          7327.3,
+          3987.5
         ],
         "planContactContained": true,
         "completePadDemand": false,
@@ -24572,11 +24672,11 @@
     },
     "audit": {
       "source": {
-        "permanentKn": 1140.727935742436,
+        "permanentKn": 1140.9287268224364,
         "variableKn": 218.26061342000003,
         "permanentFirstMomentsKnm": [
-          7136.911071306741,
-          6979.106557836355
+          7138.115817786741,
+          6979.533238881354
         ],
         "variableFirstMomentsKnm": [
           1267.7829022047094,
@@ -24584,11 +24684,11 @@
         ]
       },
       "delivered": {
-        "permanentKn": 1140.727935742436,
+        "permanentKn": 1140.9287268224364,
         "variableKn": 218.26061342,
         "permanentFirstMomentsKnm": [
-          7137.929077685989,
-          6983.31262196396
+          7139.133824165987,
+          6983.739303008959
         ],
         "variableFirstMomentsKnm": [
           1267.9582519007104,
@@ -25126,7 +25226,7 @@
           ],
           "variableFirstMomentResidualKnm": [
             7.105427357601002e-15,
-            3.552713678800501e-15
+            0
           ]
         },
         {
@@ -25320,7 +25420,7 @@
             -1.1102230246251565e-16
           ],
           "variableFirstMomentResidualKnm": [
-            -1.3877787807814457e-17,
+            0,
             -2.7755575615628914e-17
           ]
         },
@@ -25550,8 +25650,8 @@
           "permanentForceResidualKn": 0,
           "variableForceResidualKn": -6.938893903907228e-18,
           "permanentFirstMomentResidualKnm": [
-            0,
-            0
+            1.1102230246251565e-16,
+            2.7755575615628914e-17
           ],
           "variableFirstMomentResidualKnm": [
             -2.7755575615628914e-17,
@@ -25603,7 +25703,7 @@
           "variableForceResidualKn": 3.469446951953614e-18,
           "permanentFirstMomentResidualKnm": [
             1.1102230246251565e-16,
-            0
+            5.551115123125783e-17
           ],
           "variableFirstMomentResidualKnm": [
             0,
@@ -26096,8 +26196,8 @@
           "permanentForceResidualKn": 0,
           "variableForceResidualKn": 0,
           "permanentFirstMomentResidualKnm": [
-            0,
-            3.469446951953614e-18
+            6.938893903907228e-18,
+            6.938893903907228e-18
           ],
           "variableFirstMomentResidualKnm": [
             0,
@@ -26188,7 +26288,7 @@
           "variableForceResidualKn": 0,
           "permanentFirstMomentResidualKnm": [
             -1.3877787807814457e-17,
-            3.469446951953614e-18
+            6.938893903907228e-18
           ],
           "variableFirstMomentResidualKnm": [
             0,
@@ -26539,7 +26639,7 @@
           "variableForceResidualKn": 0,
           "permanentFirstMomentResidualKnm": [
             0,
-            0
+            -8.881784197001252e-16
           ],
           "variableFirstMomentResidualKnm": [
             0,
@@ -26552,7 +26652,7 @@
           "variableForceResidualKn": 0,
           "permanentFirstMomentResidualKnm": [
             0,
-            0
+            -8.881784197001252e-16
           ],
           "variableFirstMomentResidualKnm": [
             0,
@@ -26836,10 +26936,6 @@
       "internal-wall/rear-wet-south/unassigned-junction",
       "rear-wet/physical-end-0",
       "rear-wet/physical-end-1",
-      "entrance-west/physical-end-0",
-      "entrance-west/physical-end-1",
-      "entrance-east/physical-end-0",
-      "entrance-east/physical-end-1",
       "study-north-cap/physical-end-0",
       "stair-east-south/physical-end-0",
       "stair-east-north/physical-end-1",
@@ -27228,330 +27324,6 @@
         "objectId": "steel/rear-wet",
         "interfaceId": "rear-wet/physical-end-1",
         "message": "A physical receiving path is unresolved for steel/rear-wet at rear-wet/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/south-west-gallery/P1",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/south-west-gallery/P1 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/south-west-gallery/P1",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/south-west-gallery/P1 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/entrance-bridge/P1",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/entrance-bridge/P1 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/entrance-bridge/P1",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/entrance-bridge/P1 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-14",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-14 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-14",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-14 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-15",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-15 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-15",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-15 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-33",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-33 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-33",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-33 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-34",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-34 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-34",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-34 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-74",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-74 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-74",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-74 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-75",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-75 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-75",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-75 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-76",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-76 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-76",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-76 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-77",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-77 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-77",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-77 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-78",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-78 at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-78",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-78 at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bed2-east",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for internal-wall/bed2-east at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bed2-east",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for internal-wall/bed2-east at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/entrance-west",
-        "interfaceId": "entrance-west/physical-end-0",
-        "message": "A physical receiving path is unresolved for steel/entrance-west at entrance-west/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/entrance-west",
-        "interfaceId": "entrance-west/physical-end-1",
-        "message": "A physical receiving path is unresolved for steel/entrance-west at entrance-west/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/south-east-gallery/P1",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/south-east-gallery/P1 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/south-east-gallery/P1",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/south-east-gallery/P1 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/entrance-bridge/P1",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/entrance-bridge/P1 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/entrance-bridge/P1",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/entrance-bridge/P1 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-33",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-33 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-33",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-33 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-34",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-34 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-34",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-34 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-36",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-36 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-36",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-36 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-37",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-37 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-37",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-37 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-79",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-79 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-79",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-79 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-80",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-80 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-80",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-80 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-81",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-81 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-81",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-81 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-82",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-82 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-82",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-82 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-83",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for floor/closure-83 at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "floor/closure-83",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for floor/closure-83 at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bed3-west",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for internal-wall/bed3-west at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bed3-west",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for internal-wall/bed3-west at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bed3-L-north",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for internal-wall/bed3-L-north at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/bed3-L-north",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for internal-wall/bed3-L-north at entrance-east/physical-end-1."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/entrance-east",
-        "interfaceId": "entrance-east/physical-end-0",
-        "message": "A physical receiving path is unresolved for steel/entrance-east at entrance-east/physical-end-0."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "steel/entrance-east",
-        "interfaceId": "entrance-east/physical-end-1",
-        "message": "A physical receiving path is unresolved for steel/entrance-east at entrance-east/physical-end-1."
       },
       {
         "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
@@ -29088,12 +28860,12 @@
       "PAD_SELFWEIGHT_UNQUANTIFIED/east-arch-lintel/seat-1",
       "PAD_SELFWEIGHT_UNQUANTIFIED/stair-west-upper-lintel/seat-0",
       "PAD_SELFWEIGHT_UNQUANTIFIED/stair-west-upper-lintel/seat-1",
+      "PAD_SELFWEIGHT_UNQUANTIFIED/entrance-west/seat-0",
+      "PAD_SELFWEIGHT_UNQUANTIFIED/entrance-west/seat-1",
+      "PAD_SELFWEIGHT_UNQUANTIFIED/entrance-east/seat-0",
+      "PAD_SELFWEIGHT_UNQUANTIFIED/entrance-east/seat-1",
       "UNLOCATED_RECEIVER/rear-wet/physical-end-0",
       "UNLOCATED_RECEIVER/rear-wet/physical-end-1",
-      "UNLOCATED_RECEIVER/entrance-west/physical-end-0",
-      "UNLOCATED_RECEIVER/entrance-west/physical-end-1",
-      "UNLOCATED_RECEIVER/entrance-east/physical-end-0",
-      "UNLOCATED_RECEIVER/entrance-east/physical-end-1",
       "UNLOCATED_RECEIVER/study-north-cap/physical-end-0",
       "UNLOCATED_RECEIVER/stair-east-south/physical-end-0",
       "UNLOCATED_RECEIVER/stair-east-north/physical-end-1",
@@ -51847,10 +51619,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 5527.2,
+          "effectiveLengthMm": 5723.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -51872,22 +51644,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 493.3042050111625,
+          "elasticCriticalMomentKnm": 469.6859431563497,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.7518443071684514,
-          "phi": 0.77178973055174,
-          "reduction": 0.8430529228307416,
-          "bucklingResistanceKnm": 235.0853075313523,
-          "ultimateMomentKnm": 31.59199472338277,
-          "momentRatio": 0.1343852368109797,
+          "slenderness": 0.7705157900086124,
+          "phi": 0.7856231527961876,
+          "reduction": 0.8331452114878694,
+          "bucklingResistanceKnm": 232.32254222339236,
+          "ultimateMomentKnm": 31.58962287875028,
+          "momentRatio": 0.13597312846368098,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 37.21291112491067,
-          "shearRatio": 0.07866491988948697,
+          "ultimateShearKn": 37.21291112491066,
+          "shearRatio": 0.07866491988948694,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -51895,10 +51667,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 4810.2,
+          "effectiveLengthMm": 4978.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -51920,28 +51692,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 603.4535323362666,
+          "elasticCriticalMomentKnm": 573.6284792959781,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.6797722122677601,
-          "phi": 0.7208451237997959,
-          "reduction": 0.8796328767359869,
-          "bucklingResistanceKnm": 245.28562767782995,
-          "ultimateMomentKnm": 31.59199472338277,
-          "momentRatio": 0.12879676246207636,
+          "slenderness": 0.697220217474798,
+          "phi": 0.7328209488415675,
+          "reduction": 0.8710199529403915,
+          "bucklingResistanceKnm": 242.88391387742814,
+          "ultimateMomentKnm": 31.58962287875028,
+          "momentRatio": 0.1300605806883203,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 37.21291112491067,
-          "shearRatio": 0.07866491988948697,
+          "ultimateShearKn": 37.21291112491066,
+          "shearRatio": 0.07866491988948694,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": 0,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.0023718446325,
         "floorEccentricActions": [
           {
             "partId": "south-west-gallery/P1",
@@ -52108,10 +51880,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 5527.2,
+          "effectiveLengthMm": 5723.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -52133,22 +51905,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 493.3042050111625,
+          "elasticCriticalMomentKnm": 469.6859431563497,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.7518443071684514,
-          "phi": 0.77178973055174,
-          "reduction": 0.8430529228307416,
-          "bucklingResistanceKnm": 235.0853075313523,
-          "ultimateMomentKnm": 32.019913134775294,
-          "momentRatio": 0.13620550544403945,
+          "slenderness": 0.7705157900086124,
+          "phi": 0.7856231527961876,
+          "reduction": 0.8331452114878694,
+          "bucklingResistanceKnm": 232.32254222339236,
+          "ultimateMomentKnm": 32.01754129014278,
+          "momentRatio": 0.13781504361878044,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 38.39301173844481,
-          "shearRatio": 0.08115955192495422,
+          "ultimateShearKn": 38.39301173844482,
+          "shearRatio": 0.08115955192495423,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -52156,10 +51928,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 4810.2,
+          "effectiveLengthMm": 4978.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -52181,28 +51953,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 603.4535323362666,
+          "elasticCriticalMomentKnm": 573.6284792959781,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.6797722122677601,
-          "phi": 0.7208451237997959,
-          "reduction": 0.8796328767359869,
-          "bucklingResistanceKnm": 245.28562767782995,
-          "ultimateMomentKnm": 32.019913134775294,
-          "momentRatio": 0.13054133435340046,
+          "slenderness": 0.697220217474798,
+          "phi": 0.7328209488415675,
+          "reduction": 0.8710199529403915,
+          "bucklingResistanceKnm": 242.88391387742814,
+          "ultimateMomentKnm": 32.01754129014278,
+          "momentRatio": 0.1318224034643171,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 38.39301173844481,
-          "shearRatio": 0.08115955192495422,
+          "ultimateShearKn": 38.39301173844482,
+          "shearRatio": 0.08115955192495423,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": 0,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.002371844632536173,
         "floorEccentricActions": [
           {
             "partId": "south-east-gallery/P1",
@@ -59984,8 +59756,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "bcaba4c7fee38e4c6b2ddc7ec80c10435e555c3da52f1edd8dddea7fee317897",
-    "caseDigest": "15be5407a013ce647b2761870b89c94c0d35af0b7ee8473e7a1ea2b2fe22fb2d",
+    "bindingDigest": "39adc7b444faf3924e882365b54a9fb753b3a2f036fddfc23c976f4712ddbd15",
+    "caseDigest": "f4733f5ba8a73d0872875dc2ff12aa76fd13fcc372b877f214e244b391927b6e",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -60015,7 +59787,7 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "39dd68d12d42fa3c7c57d9aa7991a2d802b5b616",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "7472439a93c7ba084ba1ebc2f348cbfb2afa8003",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "f2460297890946e449599c4dfc8fac0fc538207c",
       "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",

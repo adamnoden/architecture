@@ -24,12 +24,12 @@
 <text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.3%</text>
 <text x="14" y="67" class="text-note" text-anchor="start" data-entity="stability-member-entrance-west">B4 entrance-west</text>
 <text x="93" y="67" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-west">31.6</text>
-<text x="111" y="67" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-west">235.1</text>
-<text x="132" y="67" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-west">13.4%</text>
+<text x="111" y="67" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-west">232.3</text>
+<text x="132" y="67" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-west">13.6%</text>
 <text x="14" y="73" class="text-note" text-anchor="start" data-entity="stability-member-entrance-east">B5 entrance-east</text>
 <text x="93" y="73" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-east">31.9</text>
-<text x="111" y="73" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-east">235.1</text>
-<text x="132" y="73" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-east">13.6%</text>
+<text x="111" y="73" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-east">232.3</text>
+<text x="132" y="73" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-east">13.7%</text>
 <text x="14" y="79" class="text-note" text-anchor="start" data-entity="stability-member-bath-north">B6 bath-north</text>
 <text x="93" y="79" class="text-note" text-anchor="start" data-entity="stability-moment-bath-north">15.0</text>
 <text x="111" y="79" class="text-note" text-anchor="start" data-entity="stability-capacity-bath-north">259.7</text>
