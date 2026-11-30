@@ -1,44 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 71,
-  "state": "released",
-  "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
+  "generation": 72,
+  "state": "claimed",
+  "leaseId": "8b3dafb2-c73b-4824-89f3-5aae1c3d53e1",
   "holder": {
     "kind": "chatgpt",
-    "label": "had-plant-motion-worker"
+    "label": "plant-dynamic-20261130"
   },
-  "claimedAt": "2026-11-29T20:57:16.012Z",
-  "heartbeatAt": "2026-11-29T23:03:27.229Z",
-  "expiresAt": "2026-11-29T23:03:27.229Z",
-  "branch": "work/steel-whole-floor-boundary-20261129",
+  "claimedAt": "2026-11-30T09:00:22.727Z",
+  "heartbeatAt": "2026-11-30T09:00:22.727Z",
+  "expiresAt": "2026-11-30T09:45:22.727Z",
+  "branch": "work/plant-dynamic-20261130",
   "predecessor": {
-    "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
-    "generation": 70,
-    "branch": "work/completion-evening-recovery-20261129",
-    "pr": 1639,
+    "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
+    "generation": 71,
+    "branch": "work/steel-whole-floor-boundary-20261129",
     "checkpoint": {
-      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
-      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
-      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
+      "evidence": "Frozen HAD source remote17b1f984/treeb38b1f87 retained; clean joined8907dcd9 has global source audit0; read-only HAD verification in progress.",
+      "next": "Verify own producer/check/tests on work/steel-whole-floor-boundary-20261129; no PR until joined exact-head integration.",
+      "blocker": "Actual anchors joints apparatus supports and house adoption remain unqualified; no HAD source edits."
     }
   },
   "recoverySource": {
-    "leaseId": "1aeace22-0c94-40ee-b0dc-7cb5861e0cc8",
-    "generation": 70,
-    "branch": "work/completion-evening-recovery-20261129",
-    "pr": 1639,
+    "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
+    "generation": 71,
+    "branch": "work/steel-whole-floor-boundary-20261129",
     "checkpoint": {
-      "evidence": "f8 integration remains 9/10 workflows green, final health running. HAD pure tube kernel now passes nine analytic controls; native graph adapter retains separate pressure-cut conventions and imposed movement family.",
-      "next": "Finish source-bound Plant request/controls; merge unchanged f8 only after final CI and fresh three-lease preflight.",
-      "blocker": "No engineering acceptance invented; product, physical and installation evidence remain open."
+      "evidence": "Frozen HAD source remote17b1f984/treeb38b1f87 retained; clean joined8907dcd9 has global source audit0; read-only HAD verification in progress.",
+      "next": "Verify own producer/check/tests on work/steel-whole-floor-boundary-20261129; no PR until joined exact-head integration.",
+      "blocker": "Actual anchors joints apparatus supports and house adoption remain unqualified; no HAD source edits."
     }
-  },
-  "checkpoint": {
-    "evidence": "Frozen HAD source remote17b1f984/treeb38b1f87 retained; clean joined8907dcd9 has global source audit0; read-only HAD verification in progress.",
-    "next": "Verify own producer/check/tests on work/steel-whole-floor-boundary-20261129; no PR until joined exact-head integration.",
-    "blocker": "Actual anchors joints apparatus supports and house adoption remain unqualified; no HAD source edits."
-  },
-  "releasedAt": "2026-11-29T23:03:27.229Z",
-  "releaseReason": "handoff"
+  }
 }
