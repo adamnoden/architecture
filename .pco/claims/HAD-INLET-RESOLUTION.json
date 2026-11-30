@@ -9,8 +9,8 @@
     "label": "plant-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T09:00:22.727Z",
-  "heartbeatAt": "2026-11-30T09:00:22.727Z",
-  "expiresAt": "2026-11-30T09:45:22.727Z",
+  "heartbeatAt": "2026-11-30T09:07:51.401Z",
+  "expiresAt": "2026-11-30T09:52:51.401Z",
   "branch": "work/plant-dynamic-20261130",
   "predecessor": {
     "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
@@ -31,5 +31,9 @@
       "next": "Verify own producer/check/tests on work/steel-whole-floor-boundary-20261129; no PR until joined exact-head integration.",
       "blocker": "Actual anchors joints apparatus supports and house adoption remain unqualified; no HAD source edits."
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote caaf9173/tree9cbad12c exact tested finite Plant thermal continuation; five TS+five native tests, nine condensation+seven motion analytics, tsc, owning producer check and repository integrity pass. Prior uniform answers and SVG unchanged.",
+    "next": "Root coordinated integration with recovered HAD17b1f984 ancestry; shared source/save reconciliation and exact-head CI before publication. New202chord collar/terminal bounds remain local development; actual anchors/collars/port/operating and source RC receiver not admitted."
   }
 }
