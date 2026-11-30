@@ -9,8 +9,8 @@
     "label": "plant-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T09:00:22.727Z",
-  "heartbeatAt": "2026-11-30T10:58:36.545Z",
-  "expiresAt": "2026-11-30T11:43:36.545Z",
+  "heartbeatAt": "2026-11-30T11:15:20.585Z",
+  "expiresAt": "2026-11-30T12:00:20.585Z",
   "branch": "work/dynamic-floor-gravity-20261130",
   "predecessor": {
     "leaseId": "eeebe0bc-36d4-4c2f-9f4c-a03eff96c65a",
@@ -33,8 +33,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Root reports all native and actual structural/room browser proofs passed exact9ac5ca3f, with eight homepage screenshots reviewed in PR1640 comment7275907120. Final canonical npm check remains running as of latest coordinator report. Own HAD numeric/source proof and joint producer replay unchanged; no merge claimed.",
-    "next": "Maintain HAD72 for root-coordinated all-three fresh publication preflight after exact full CI success; release only after verified main merge. Actual anchors/collars/ports, thermal operating envelope and RC receiver admission stay unqualified."
+    "evidence": "Executor is unavailable; no local CLI, test rerun or fresh local preflight is claimed. HAD source is durably retained at caaf9173 and joint PR1640 exact9ac5ca3f. Earlier own five TS+five native+16analytic controls, tsc/integrity and genuine joined-source producer replay passed. Root reports all native/real browser reviews passed; final hosted canonical health/publication preflight remains to verify.",
+    "next": "Owner-directed bounded HAD72 maintenance uses exact previous-blob CAS after fresh current-main node/policy/dependency and claim checks. Await root verification of final capable-runner exact-head CI and all-three canonical publication preflights, then verified merge before release. No actual anchor/collar/port/operating/receiver acceptance.",
+    "blocker": "Local executor unavailable; connected GitHub read/write only. This renewal is a documented connector-only lease CAS, not execution of canonical CLI or publication preflight."
   },
   "pr": 1640
 }
