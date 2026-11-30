@@ -2,10 +2,24 @@
 export function simpleBeamStatics(spanMm: number,
   loads: readonly { fromMm: number; toMm: number; knM: number }[], points: readonly { atMm: number; kn: number }[],
   supportPositionsMm: readonly [number, number] = [0, spanMm]) {
+  return beamStatics(spanMm, loads, points, supportPositionsMm, false)
+}
+
+/** Linear signed-load superposition, including uplift transferred from finite overhangs.
+ * This does not qualify a hold-down or compression-only support. */
+export function signedSimpleBeamStatics(spanMm: number,
+  loads: readonly { fromMm: number; toMm: number; knM: number }[], points: readonly { atMm: number; kn: number }[],
+  supportPositionsMm: readonly [number, number] = [0, spanMm]) {
+  return beamStatics(spanMm, loads, points, supportPositionsMm, true)
+}
+
+function beamStatics(spanMm: number,
+  loads: readonly { fromMm: number; toMm: number; knM: number }[], points: readonly { atMm: number; kn: number }[],
+  supportPositionsMm: readonly [number, number], signed: boolean) {
   const [a, b] = supportPositionsMm
   if (!Number.isFinite(spanMm) || spanMm <= 0 || ![a, b].every(Number.isFinite) || a < 0 || b > spanMm || a >= b
-    || loads.some(q => ![q.fromMm, q.toMm, q.knM].every(Number.isFinite) || q.fromMm < 0 || q.toMm > spanMm || q.fromMm >= q.toMm || q.knM < 0)
-    || points.some(p => ![p.atMm, p.kn].every(Number.isFinite) || p.atMm < 0 || p.atMm > spanMm || p.kn < 0)) {
+    || loads.some(q => ![q.fromMm, q.toMm, q.knM].every(Number.isFinite) || q.fromMm < 0 || q.toMm > spanMm || q.fromMm >= q.toMm || (!signed && q.knM < 0))
+    || points.some(p => ![p.atMm, p.kn].every(Number.isFinite) || p.atMm < 0 || p.atMm > spanMm || (!signed && p.kn < 0))) {
     throw new TypeError('Simple beam supports finite downward loads within a positive span only')
   }
   const totalN = loads.reduce((s, q) => s + q.knM * (q.toMm - q.fromMm), 0) + points.reduce((s, p) => s + p.kn * 1000, 0)
@@ -25,7 +39,7 @@ export function simpleBeamStatics(spanMm: number,
     const lo = knots[k], hi = knots[k + 1], mid = (lo + hi) / 2
     const w = loads.filter(q => q.fromMm < mid && mid < q.toMm).reduce((n, q) => n + q.knM, 0)
     const m = moment(mid), v = shear(mid)
-    if (w > 0) {
+    if (w !== 0) {
       const xm = mid + v / w
       if (xm > lo && xm < hi) momentCandidates.push(xm)
       const d = v * v + 2 * w * m

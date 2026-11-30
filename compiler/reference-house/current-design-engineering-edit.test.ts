@@ -40,7 +40,7 @@ test('engineering transactions retain the whole saved document and reverse witho
     assert.equal(result.status, 'rejected')
   }
   assert.throws(() => readEngineeringEditDocument({ ...source, schema: 'current-design-draft/1' }), /shared engineering/)
-  assert.throws(() => readEngineeringEditDocument({ ...source, stages: {} }), /explicit finite roof/)
+  assert.throws(() => readEngineeringEditDocument({ ...source, stages: {} }), /explicit engineering stage/)
   assert.throws(() => readEngineeringEditDocument({ ...source, stages: { ...source.stages, other: { value: Infinity } } }), /finite/)
 })
 
@@ -88,6 +88,7 @@ test('real editor compiler equals public CLI, changes native roof outputs and wi
   const after = await runEditorEngineeringRequest(JSON.parse(JSON.stringify(request)))
   const cli = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', 'scripts/compile-current-design.ts', '--bundle', '-'],
     { input: saveEngineeringEdit(changed.state), encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }))
+  assert.ok(before.roof); assert.ok(after.roof)
   const { svg: _svg, ...roof } = after.roof
   assert.deepEqual(JSON.parse(JSON.stringify(roof)), cli.engineering.roofPitch)
   assert.deepEqual(after.documentIdentity, cli.documentIdentity)

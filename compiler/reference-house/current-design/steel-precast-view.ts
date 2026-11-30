@@ -15,6 +15,7 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       text('title', 16, 12, 'Steel + precast · critical-member comparison', 'label'),
       text('scope', 16, 19, 'Source-ground datum · north up · not a complete framing plan'),
       rect('floor-envelope', g.floorEnvelopeXYXYMm, 'paper'),
+      ...g.upperWalls.map(w => ({ kind: 'line' as const, id: 'upper-wall-FIRST/' + w.id, role: 'secondary' as const, a: p(...w.a), b: p(...w.b), metadata: { objectId: 'FIRST/' + w.id, scope: 'upper-wall load placement only' } })),
       ...g.floorFields.map(f => rect('field-' + f.id, f.rectangleXYXYMm)),
       rect('court', xyxy(g.courtXYWHMm), 'paper'), rect('stair-void', xyxy(g.stair.footprintXYWHMm), 'paper'),
       rect('entrance-void', xyxy(g.entranceVoidXYWHMm), 'paper'),

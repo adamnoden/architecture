@@ -9,13 +9,14 @@ import { sameEditBase, type EditBase } from './edit.js'
 import { readFloorSectionCuts } from './structural-floor-cuts.js'
 import {admitSplitPlantRoomChoice} from './inlet-split-plant-room-choice.js'
 import { admitStudyLightingCase } from './assemblies/study-lighting-case.js'
+import { admitSteelPrecastSettings } from './steel-precast-kernel.js'
 
 /** Transport envelope only. The engineering compiler owns stage/source admission. */
 export interface EngineeringDocument {
   readonly schema: 'current-engineering-document/1'
   readonly design: DesignSnapshot
   readonly bindings: Readonly<Record<string, unknown>>
-  readonly stages: Readonly<Record<string, unknown>> & { readonly roofPitch: { readonly pitchDeg: number } }
+  readonly stages: Readonly<Record<string, unknown>> & { readonly roofPitch?: { readonly pitchDeg: number } }
 }
 interface History { readonly before: EngineeringDocument; readonly after: EngineeringDocument }
 export interface EngineeringEditorState extends EditBase {
@@ -69,8 +70,9 @@ export function readEngineeringEditDocument(input: unknown): EngineeringDocument
       || !record(input.bindings) || !record(input.stages)) throw new TypeError('Expected the shared engineering document')
   const design = admitDesignSnapshot(input.design)
   if (design.source.kind !== 'georgian-layout-revision') throw new TypeError('Engineering edits retain the admitted current design basis')
-  if (!exact(input.stages.roofPitch, ['pitchDeg']) || typeof input.stages.roofPitch.pitchDeg !== 'number'
-      || !Number.isFinite(input.stages.roofPitch.pitchDeg)) throw new TypeError('The document needs an explicit finite roof pitch')
+  if (!Object.keys(input.stages).length) throw new TypeError('The document needs an explicit engineering stage')
+  if (Object.hasOwn(input.stages, 'roofPitch') && (!exact(input.stages.roofPitch, ['pitchDeg']) || typeof input.stages.roofPitch.pitchDeg !== 'number'
+      || !Number.isFinite(input.stages.roofPitch.pitchDeg))) throw new TypeError('The document needs an explicit finite roof pitch')
   return JSON.parse(finiteJson(input)) as EngineeringDocument
 }
 export function beginEngineeringEdit(document: unknown, sessionId: string): EngineeringEditorState {
@@ -88,11 +90,33 @@ export function applyEngineeringEdit(state: EngineeringEditorState, transaction:
         || !sameEditBase(state, transaction.base as unknown as EditBase)) throw new TypeError('Invalid transaction or stale edit revision')
     const operation = transaction.operation
     let stages: EngineeringDocument['stages']
-    if (record(operation) && operation.kind === 'set-roof-pitch') {
+    if (record(operation) && operation.kind === 'set-steel-floor-input') {
+      if (!exact(operation, ['kind', 'inputId', 'value']) || typeof operation.inputId !== 'string'
+        || !['layout.moduleWidthMm', 'upperWallHeightMm', 'firstFflMm', 'finishLoadKnM2', 'imposedLoadKnM2'].includes(operation.inputId)
+        || typeof operation.value !== 'number' || !Number.isFinite(operation.value)
+        || transaction.units !== (operation.inputId.endsWith('KnM2') ? 'kN/m2' : 'mm')) throw new TypeError('Unsupported steel floor input')
+      const current = admitSteelPrecastSettings(state.document.stages.steelPrecast)
+      const changed = operation.inputId === 'layout.moduleWidthMm'
+        ? { ...current, layout: { ...current.layout, moduleWidthMm: operation.value } }
+        : { ...current, [operation.inputId]: operation.value }
+      const choice = admitSteelPrecastSettings(changed)
+      if (finiteJson(choice) === finiteJson(current)) return { status: 'applied', state }
+      stages = { ...state.document.stages, steelPrecast: choice }
+    } else if (record(operation) && operation.kind === 'set-steel-upper-wall') {
+      if (transaction.units !== 'mm' || !exact(operation, ['kind', 'wallId', 'fromMm', 'toMm']) || typeof operation.wallId !== 'string') {
+        throw new TypeError('Expected one occupied upper-wall placement in mm')
+      }
+      const current = admitSteelPrecastSettings(state.document.stages.steelPrecast)
+      const choice = admitSteelPrecastSettings({ ...current, upperWallEdits: { ...current.upperWallEdits,
+        walls: [...current.upperWallEdits.walls.filter(w => w.id !== operation.wallId), { id: operation.wallId, fromMm: operation.fromMm, toMm: operation.toMm }] } })
+      if (finiteJson(choice) === finiteJson(current)) return { status: 'applied', state }
+      stages = { ...state.document.stages, steelPrecast: choice }
+    } else if (record(operation) && operation.kind === 'set-roof-pitch') {
       if (transaction.units !== 'degrees' || !exact(operation, ['kind', 'roofId', 'pitchDeg'])
         || operation.roofId !== editableRoofId || typeof operation.pitchDeg !== 'number' || !Number.isFinite(operation.pitchDeg)) {
         throw new TypeError('Expected a finite pitch for MAT/ring-roof-field; unsupported fields are not edited')
       }
+      if (!state.document.stages.roofPitch) throw new TypeError('The document has no roof-pitch stage')
       if (operation.pitchDeg === state.document.stages.roofPitch.pitchDeg) return { status: 'applied', state }
       stages = { ...state.document.stages, roofPitch: { pitchDeg: operation.pitchDeg } }
     } else if(record(operation)&&operation.kind==='set-store-drain-field'){

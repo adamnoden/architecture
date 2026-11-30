@@ -2,7 +2,7 @@
   "schema": "str-steel-precast-result/1",
   "caseId": "ordinary-steel-precast-direct-portal-700",
   "settings": {
-    "schema": "str-steel-precast-settings/7",
+    "schema": "str-steel-precast-settings/8",
     "caseId": "ordinary-steel-precast-direct-portal-700",
     "portalBearing": {
       "schema": "str-portal-bearing-settings/1",
@@ -169,7 +169,12 @@
       "requiredNominalBearingMm": 100,
       "requiredRemainingBearingMm": 75
     },
-    "groundCut": null
+    "groundCut": null,
+    "upperWallEdits": {
+      "schema": "str-occupied-upper-wall-edits/1",
+      "units": "mm",
+      "walls": []
+    }
   },
   "geometry": {
     "floorSupportWalls": [
@@ -1682,7 +1687,8 @@
         1.752611984510271,
         1.752611984510271
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -1859,7 +1865,8 @@
         1.752611984510271,
         1.752611984510271
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2134,7 +2141,8 @@
         1.299172256418437,
         1.2995136901604
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2381,7 +2389,8 @@
         0.8356652269892111,
         0.886021693450254
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2628,7 +2637,8 @@
         0.8401245596917463,
         0.9082624989332535
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "floorTributaryMm": 0,
@@ -2805,7 +2815,8 @@
         0.6067580398971433,
         0.606758039897143
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-east-south",
@@ -3107,7 +3118,8 @@
         1.4007483471228177,
         0.6859433025725583
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-east-north",
@@ -3326,7 +3338,8 @@
         0.12925813826741403,
         0.14637986545002032
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-upper-header",
@@ -3573,7 +3586,8 @@
         0.39170266698136513,
         0.6682778712313395
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-midlanding",
@@ -3756,7 +3770,8 @@
         1.343299080554397,
         0.9142196673692423
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "study-north-cap",
@@ -4052,7 +4067,8 @@
         0.6620502308602031,
         0.6168766163783783
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "east-arch-lintel",
@@ -4278,7 +4294,8 @@
         1.263655922418184,
         1.026217481286315
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "stair-west-upper-lintel",
@@ -4462,7 +4479,8 @@
         0.7541657691460506,
         0.6044793928353146
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     },
     {
       "id": "service-spine-bridge",
@@ -4681,9 +4699,22 @@
         0.32832792444531755,
         0.36350105221858536
       ],
-      "screen": "within-elastic-screen"
+      "screen": "within-elastic-screen",
+      "sourceBudgetScreenApplicable": true
     }
   ],
+  "upperWallEditAssessment": {
+    "editedObjectIds": [],
+    "sourceBudgetMemberScreensApplicable": true,
+    "sourceBudgetStabilityProductAndBearingEvidenceApplicable": true,
+    "invalidatedEvidence": [],
+    "occupiedHouseAdopted": false
+  },
+  "wholeFloorGravity": {
+    "status": "unsupported",
+    "diagnostic": "Whole-floor boundary currently supports the long-NS masonry-spine arrangement only",
+    "completeHouseProof": false
+  },
   "precastFloor": {
     "schema": "str-precast-floor-layout/1",
     "settings": {
@@ -36152,8 +36183,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-    "caseDigest": "d0ea005ba530444c60c3dde69cc5f31cf260d1df6757e18ef6a63c93c9613b72",
+    "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+    "caseDigest": "2454bf0aa034cd6b621d8cd33b5eda955c1577c8c81bcbeed53489a40a6ab3b2",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -36177,22 +36208,24 @@
       "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
       "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
       "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-      "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+      "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
       "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
       "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-      "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+      "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-      "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+      "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+      "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
     }
@@ -39130,8 +39163,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "b49bf83e22ffdd4a005211484497494f812fefedf55a57cea82ab297b8fb4aee",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "c1c89a13cafc86e16e5f768cafa9522266c818a3b77939ce3a45d7cd265a729c",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -39155,22 +39188,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -42100,8 +42135,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "c9ab644ed672cbaf8c0ae18ad31b10e751adadd93563719f79b6c1ae523ea429",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "98dc79b3a0b6850b8d57eae3561cafd13d21e1a8233c3079b984581da3c82081",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -42125,22 +42160,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -45086,8 +45123,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "6b4746da7fcbe4ba78b6d2f543b1afbfd6963c00e5e7938707679bf6337732e3",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "05855a7a87ddbced2db635112e0d5dc2a3dc13c926c1148b758a72e8cad7978b",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -45111,22 +45148,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -47950,8 +47989,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "586bec7452d166da9e22a963a1e79f5f0c399af254aa1e13e25d34574b3597ca",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "5bee71ab36794471dccf9f75ed3d682a9b105e8e71712c4affdcb246b6ebc126",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -47975,22 +48014,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -50963,8 +51004,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "5ad67b1fb42730ef73c67f0992fb4000db747ff02e20f22d129809f59f13109c",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "021b72fa8b47fa14cb131a80e46c202e44a938c5b073d9175dd69915cdfe1b62",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -50988,22 +51029,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -53901,8 +53944,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "27d2b4ca126ebac30c31938c1f8aede534bc2ab18211496242396a7502079ed2",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "83e3a22dc82df43908aaa0e78e28701540aedff1be295e3e70782b5c44a53381",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -53926,22 +53969,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -56417,8 +56462,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "372f89a96ab192b2e22eda5a13bb081e0657239b4c100b96cd0b5248b166dd5b",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "ce50c039d453a08f13533cdd139eb5cd4336a3a685985dabb34bc177a6cccbae",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -56442,22 +56487,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -59395,8 +59442,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "3cc9fe726b85a4e16b16d3663f018522f2a481cb33e7d28d030ecb39930df20e",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "f82964f05005c779c4cc551aebe68700f4388dc48129f7ea31fa7dd5139e7afe",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -59420,22 +59467,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -62365,8 +62414,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "20260340d2c56f47cc1d7db790b1a4523023bbd492df4e11a4b40c5aa55d8619",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "8e8a16277f249911b04c30da069458d78c372a6e132509b788082afd12e67b03",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -62390,22 +62439,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -65335,8 +65386,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-        "caseDigest": "d8deed429e8a582e85eeb667a4726de328f74216a39e8240f75b2f76effc8d68",
+        "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+        "caseDigest": "5824ab33cede7a7691d508ae66e7bb49efb8658cf1dbc6a4fe2bc38c68c0a542",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -65360,22 +65411,24 @@
           "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
           "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
           "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-          "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
           "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
           "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
           "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
           "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
           "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-          "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-          "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-          "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
           "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
           "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
           "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
           "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
           "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-          "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
           "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
           "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
         }
@@ -68302,8 +68355,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-      "caseDigest": "861f87d2c3cf7819102adc70c893bb54510b92c7394b5f2fae180fc11c07df4a",
+      "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+      "caseDigest": "506ee223d0864fb242ef37bb057235467470ff48ae92d62117c0b6cbcb27b8b4",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -68327,22 +68380,24 @@
         "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
         "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
         "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-        "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+        "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
         "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
         "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
         "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
         "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+        "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
         "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
         "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
@@ -70896,8 +70951,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-      "caseDigest": "c84e77de7724fd180bb9dbc2545981852997c28e0254c4175cec7ba5a0e88071",
+      "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+      "caseDigest": "0911e195ea1de4ffd1324f4cdf352727211914cc3cc33584880d61c15eaca572",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -70921,22 +70976,24 @@
         "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
         "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
         "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-        "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+        "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
         "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
         "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
         "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
         "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+        "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
         "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
         "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
@@ -73830,8 +73887,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-      "caseDigest": "620b13014dcd3b23e1bd4049c3034bdafece5a6db1e114ed7623c5d7248d453b",
+      "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+      "caseDigest": "208e88d01da1aa68a4137b463fdd836960d00814383a17a4fbe79bf6ae8ebc5a",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -73855,22 +73912,24 @@
         "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
         "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
         "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-        "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+        "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
         "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
         "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
         "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
         "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+        "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
         "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
         "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
@@ -76342,8 +76401,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-      "caseDigest": "45965a969280d2b8b81914d2dbde4782d71bd1768928e7521e49645b41ebc811",
+      "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+      "caseDigest": "d75dcc2ae89a87464dde15d9d881e13baa3ca89361496128528b27325ae977d8",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -76367,22 +76426,24 @@
         "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
         "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
         "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-        "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+        "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
         "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
         "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
         "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
         "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+        "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
         "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
         "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }
@@ -79308,8 +79369,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "8a7d4f7ca8c491d9dfed964e3f5b90b8d2801871a52788784bb45d209fc31374",
-      "caseDigest": "a43baf7d9dc6ac60847ef81b8e6806ba27888d9011d03feffc7ee25575578868",
+      "bindingDigest": "2726601e66e4df0caadb91335befab654ef1814e9e6c2d15a69f89941bb91e1f",
+      "caseDigest": "4d90569c021c886d6fbc091a2554394d63bbf73e8407e118a6b727f038fddff3",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -79333,22 +79394,24 @@
         "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
         "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
         "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
-        "project/str/studies/steel-precast-inputs.json": "0cd9197e59f4304e9f111456779826dbb0d6e93f",
+        "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
         "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
         "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
         "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
         "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
         "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-        "compiler/reference-house/current-design/steel-precast-kernel.ts": "bacdf632571090900d81b00e16a17f94359160fc",
-        "compiler/reference-house/current-design/structural-steel-precast.ts": "26fda3bcd40417f8fb8505d096411158a08a1736",
-        "compiler/reference-house/current-design/steel-precast-view.ts": "f9d30181c305f614df8f4f1a6687d0dc4a15cb74",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "395408b6d39e2cc79d05fdc19c2e0482a9445385",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "949f961b2b845ec7b3bf15ee651b94b10eca4beb",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "b2deeb9fb796d5e27b31934c1006176d46ae0c15",
         "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
         "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
         "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
         "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
         "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
-        "compiler/reference-house/current-design/beam-statics-kernel.ts": "818cc62e562e8a93b593c1a664058b69640f51a6",
-        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "50687b6f53640e990e6b7c0360acdf22f29acbf4",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "2f3f690a000f3f8c98ac49178b211802745d77b7",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c2d07318350e4f0f32df4bd3e0890b86d72f54ae",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "cee42c264c2223f5f821dcbee7fc31d30165ba17",
+        "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
         "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",
         "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
       }

@@ -1,3 +1,5 @@
+import { admitOccupiedUpperWallEdits, applyOccupiedUpperWallEdits, type OccupiedUpperWallEdits } from './occupied-upper-wall-edits.js'
+import { calculateWholeFloorGravity } from './whole-floor-gravity-kernel.js'
 import { admitSteelGroundCutSettings, type SteelGroundCutSettings } from './steel-precast-ground-settings.js'
 import { simpleBeamStatics } from './beam-statics-kernel.js'
 import { admitPrecastLayoutSettings, calculatePrecastFloor, type PrecastLayoutSettings } from './precast-floor-kernel.js'
@@ -27,7 +29,8 @@ export interface PrecastStairConstruction {
 const stairConstructionFields = ['waistNormalMm', 'landingDepthMm', 'concreteWeightKnM3', 'flightFinishKnM2',
   'landingFinishKnM2', 'imposedKnM2', 'finishDepthMm', 'endBlockLengthMm', 'postWidthMm', 'postMassKgM', 'postAreaCm2', 'postIxxCm4'] as const
 export interface SteelPrecastSettings {
-  readonly schema: 'str-steel-precast-settings/7'
+  readonly schema: 'str-steel-precast-settings/8'
+  readonly upperWallEdits: OccupiedUpperWallEdits
   readonly groundCut: SteelGroundCutSettings | null
   readonly bathWestPad: { readonly lengthMm: number; readonly depthMm: number; readonly requiredNominalBearingMm: number; readonly requiredRemainingBearingMm: number }
   readonly serviceSpineSupport: 'steel-cap' | 'masonry-ns-east' | 'masonry-ns-east-split'
@@ -71,7 +74,7 @@ export interface SteelPrecastSettings {
   readonly minimumArchClearanceMm: number
   readonly sections: Readonly<Record<'floor' | 'edge' | 'portal' | 'sill' | 'lintel', SteelSection>>
 }
-export const steelPrecastStageFields = ['schema', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
+export const steelPrecastStageFields = ['schema', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
   'plankSelfWeightKnM2', 'finishDepthMm', 'finishLoadKnM2', 'camberReserveMm', 'settingReserveMm',
   'bearingBedMm', 'soffitReserveMm', 'fireSideMm', 'portalPlacement', 'bathReceiver', 'nominalSteelBearingMm',
   'opposedJointMm', 'bearingToleranceEachMm', 'steelYieldMpa', 'steelEMpa', 'permanentFactor',
@@ -86,17 +89,18 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
   if (Object.keys(value).length !== steelPrecastStageFields.length || steelPrecastStageFields.some(key => !Object.hasOwn(value, key))) {
     throw new TypeError('Steel/precast settings require exactly the authored fields; derived identities are not editable')
   }
-  if (value.schema !== 'str-steel-precast-settings/7' || typeof value.serviceSpineSupport !== 'string' || !['steel-cap', 'masonry-ns-east', 'masonry-ns-east-split'].includes(String(value.serviceSpineSupport)) || typeof value.caseId !== 'string' || !value.caseId.trim()
+  if (value.schema !== 'str-steel-precast-settings/8' || typeof value.serviceSpineSupport !== 'string' || !['steel-cap', 'masonry-ns-east', 'masonry-ns-east-split'].includes(String(value.serviceSpineSupport)) || typeof value.caseId !== 'string' || !value.caseId.trim()
     || !['beside-planks', 'below-planks'].includes(String(value.portalPlacement))
     || !['pier-lintel', 'direct-wall'].includes(String(value.bathReceiver))) throw new TypeError('Unsupported steel/precast case')
   for (const key of steelPrecastStageFields) {
-    if (['schema', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
+    if (['schema', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
     if (typeof value[key] !== 'number' || !Number.isFinite(value[key]) || value[key] < 0) throw new TypeError(`Invalid finite nonnegative ${key}`)
   }
   const s = value as unknown as SteelPrecastSettings
   if (!s.bathWestPad || Object.keys(s.bathWestPad).sort().join(',') !== 'depthMm,lengthMm,requiredNominalBearingMm,requiredRemainingBearingMm'
     || Object.values(s.bathWestPad).some(v => !Number.isFinite(v) || v <= 0)
     || s.bathWestPad.requiredRemainingBearingMm > s.bathWestPad.requiredNominalBearingMm) throw new TypeError('Unsupported bath west pad settings')
+  admitOccupiedUpperWallEdits(s.upperWallEdits)
   admitSteelGroundCutSettings(s.groundCut)
   admitPrecastLayoutSettings(s.layout)
   admitPortalBearingSettings(s.portalBearing)
@@ -223,7 +227,7 @@ export interface SteelPrecastGeometry {
 
 export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, input: unknown) {
   const s = admitSteelPrecastSettings(input)
-  const geometry = portalSupportGeometry(sourceGeometry, s)
+  const geometry = portalSupportGeometry(applyOccupiedUpperWallEdits(sourceGeometry, s.upperWallEdits), s)
   const precastFloor = calculatePrecastFloor(geometry, s)
   const er = geometry.eastArchReceiver
   const masonrySpine = s.serviceSpineSupport !== 'steel-cap'
@@ -560,10 +564,22 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
       .map(b => ({ code: 'BEAM_BUCKLING_COMPARISON_FAIL', message: `${b.id}: ${b.bearingOnly.screen}` })),
     ...(!stability.allPlacementContactsRemainCompression ? [{ code: 'PRECAST_ERECTION_CONTACT_CHALLENGE_FAIL', message: 'A shifted prefab body loses its compression bearing; the remaining torque envelope cannot qualify that placement.' }] : []),
     { code: 'CONNECTION_AND_STABILITY_UNQUALIFIED', message: 'Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified.' },
+    ...(s.upperWallEdits.walls.length ? [{ code: 'UPPER_WALL_EDIT_SOURCE_SCREENS_WITHHELD', message: 'Edited upper walls recompute the known-gravity ledger. Earlier gross-wall member, stability, product, bearing and room/junction comparisons are withheld for this load placement; their reference numbers are not new acceptance.' }] : []),
     { code: 'SOURCE_HOUSE_NOT_ADOPTED', message: 'This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services.' },
   ]
-  return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, beams,
-    precastFloor, portalBearings, stability, stairWestBearing, serviceSpine, masonryServiceSpine, upperWallFloor: { ...upperWallFloor, receiverActionsJoinedToSteelComparison: masonrySpine }, servicePenetrations, transverseCapBoundary,
+  const wholeFloorGravity = calculateWholeFloorGravity(geometry, s, precastFloor, beams, [
+    ...portalBearings.pads.map(p => ({ id: p.id, permanentKn: p.volumeM3 * s.layout.solidConcreteWeightKnM3, atXYMm: [p.padCentreXYMm[0], p.padCentreXYMm[1]] as const })),
+    ...(masonryServiceSpine ? [{ id: 'bath-west', permanentKn: masonryServiceSpine.bathWest.padSelfKn, atXYMm: [(masonryServiceSpine.bathWest.padXYXYMm[0] + masonryServiceSpine.bathWest.padXYXYMm[2]) / 2, (masonryServiceSpine.bathWest.padXYXYMm[1] + masonryServiceSpine.bathWest.padXYXYMm[3]) / 2] as const }] : []),
+    ...(stairWestBearing.pad ? [{ id: 'stair-west', permanentKn: stairWestBearing.pad.selfPermanentKn, atXYMm: [(stairWestBearing.padXYXYMm[0] + stairWestBearing.padXYXYMm[2]) / 2, (stairWestBearing.padXYXYMm[1] + stairWestBearing.padXYXYMm[3]) / 2] as const }] : []),
+  ])
+  return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, beams: beams.map(b => ({ ...b, sourceBudgetScreenApplicable: s.upperWallEdits.walls.length === 0,
+      screen: s.upperWallEdits.walls.length ? 'withheld-for-wall-edit' as const : b.screen })),
+    upperWallEditAssessment: { editedObjectIds: s.upperWallEdits.walls.map(w => w.id),
+      sourceBudgetMemberScreensApplicable: s.upperWallEdits.walls.length === 0,
+      sourceBudgetStabilityProductAndBearingEvidenceApplicable: s.upperWallEdits.walls.length === 0,
+      invalidatedEvidence: s.upperWallEdits.walls.length ? ['source-house room/opening/junction coordination', 'member comparisons using fixed gross-wall proxy challenges', 'product, restraint and connection evidence for former load placement'] : [],
+      occupiedHouseAdopted: false as const },
+    wholeFloorGravity, precastFloor, portalBearings, stability, stairWestBearing, serviceSpine, masonryServiceSpine, upperWallFloor: { ...upperWallFloor, receiverActionsJoinedToSteelComparison: masonrySpine }, servicePenetrations, transverseCapBoundary,
     section: { availableOrdinaryFloorZoneMm: s.firstFflMm - s.groundCeilingMm, requiredOrdinaryFloorZoneMm,
       ordinaryMarginMm: s.firstFflMm - s.groundCeilingMm - requiredOrdinaryFloorZoneMm,
       plankEndTopMm, plankEndBottomMm, topBearingSteelTopMm, deepestSteelBottomMm: topBearingSteelTopMm - deepestTopBearingBeamMm,

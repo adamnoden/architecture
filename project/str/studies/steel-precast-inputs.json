@@ -1,5 +1,5 @@
 {
-  "schema": "str-steel-precast-settings/7",
+  "schema": "str-steel-precast-settings/8",
   "caseId": "ordinary-steel-precast-direct-portal-700",
   "portalBearing": {
     "schema": "str-portal-bearing-settings/1",
@@ -166,5 +166,10 @@
     "requiredNominalBearingMm": 100,
     "requiredRemainingBearingMm": 75
   },
-  "groundCut": null
+  "groundCut": null,
+  "upperWallEdits": {
+    "schema": "str-occupied-upper-wall-edits/1",
+    "units": "mm",
+    "walls": []
+  }
 }
