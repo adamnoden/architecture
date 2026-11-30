@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T12:48:37.163Z",
-  "expiresAt": "2026-11-30T13:48:37.163Z",
+  "heartbeatAt": "2026-11-30T13:00:42.079Z",
+  "expiresAt": "2026-11-30T14:00:42.079Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -33,9 +33,9 @@
   },
   "branch": "work/occupied-plan-editing-20261130",
   "checkpoint": {
-    "evidence": "Exact1519cb69/treeca322/base077 unchanged. All96wind, all browser editor, owner-feedback, native adapters, ground/saved editor, finite joint/saved room and publication/rendered page review completed success. Actual PDF hash/PNG review comment7277976934; independent171-origin/42statics/28quadrature checks7278128353; hosted native/editor/ground checkpoint7278465928. Only fullhealth141835489807 remains active, then strict aggregate and canonical preflight. First merged branch auto-deleted (repo policy confirmed), source retained via main/PR. Exact-CAS connector-only renewal, no localCLI claim. Fresh12:48 main/head/lease identity rechecked unchanged; fullhealth still executing canonical npm run check, not counted as success. Manual exact-CAS foreground checkpoint after lost local executor.",
-    "next": "Inspect complete exact1519 fullhealth and strict gates; read fresh real hosted STR73 merge-check report, verify live head/base/lease, expected-head merge, source readback and own handoff release.",
-    "blocker": "Local executor remains unavailable (rechecked after host reset); fullhealth is still running without observed failure. Ground/beam topology and missing exterior/roof/coupled/local/ground/adoption proof remain open; no canonical node closes."
+    "evidence": "Fresh13:00 exact1519cb69/treeca322/base077/main and own STR73 identity unchanged. Three other exact-head workflows completed success: owner feedback46415048894, all browser editor46415048899, all96signedwind46415048875. Validation46415048891: publication/native/ground/finite jobs completed success; only fullhealth141835489807 still running canonical npm run check (not counted as success). Actual byte-bound review7277976934, independent171origin/42statics/28quadrature7278128353, full native/browser/ground checkpoint7278465928 safely remote. Manual exact-CAS foreground renewal after executor loss, no localCLI or post-outage local proof claim.",
+    "next": "Finish actual fullhealth and strict aggregate; inspect fresh real hosted STR73 canonical preflight, current head/base/time/runway then expected-head merge, source readback, own handoff release and cleanup verification.",
+    "blocker": "Local executor unavailable; waiting for actual final health result. Fixed supports/beams, missing exterior/roof/coupled/local/ground/adoption proof remain open. No canonical packet closes."
   },
   "pr": 1641
 }
