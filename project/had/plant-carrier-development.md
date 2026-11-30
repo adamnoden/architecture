@@ -43,6 +43,22 @@ These are explicit comparison laws, not actual apparatus restraints or proven in
 
 The geometry screen finds no **non-interface** body conflict below5mm after20mm position loss; its closest conservative reserve is about5.910mm beside the cylinder. Local collar/insulation bands, finish relief and tool-to-mount interfaces remain explicitly unqualified. Positive nominal geometry does not qualify operating deformation, contact/grip, heat flow, fire/material constituents, anchor groups or release handling.
 
+## Finite carrier thermal continuation — 30 November 2026
+
+The same source-bound carrier now calculates gravity, pressure and uniform copper temperature separately, then recombines them. The prior uniform combined motion and fixed-bore margins above are unchanged. Every physical steel member and plate retains its gravity in the gravity family alone; a thermal influence does not inherit steel selfweight or the valve load.
+
+Each of the **202 represented copper chords** independently varies between −40 and +40 K in the authored comparison, with steel temperature and reference attachment movements held at zero. A unit-temperature solve for every chord gives exact linear component bounds at the selected collar DOFs and constrained terminal cuts. These are separate maxima: no simultaneous vector formed from all component maxima is an actual load state. Anchor-group thermal envelopes, steel expansion and actual hot/cold operating combinations remain outside this result.
+
+| Terminal law | Governing collar component | Independent signed chord thermal bound, N | Same component under uniform +40 K, N |
+| --- | --- | ---: | ---: |
+| Free | F vertical | 69.070 | −24.681 |
+| Translations fixed | C horizontal X | 203.459 | 169.269 |
+| All six movements fixed | F vertical | 207.025 | 106.246 |
+
+For each terminal law the producer actually replays the sign pattern attaining its largest collar bound. A second full solve adds gravity and pressure to that same pattern, recovers every original tube chord and the source-wall cut, and checks carrier compatibility and both pipe/full-system wrench closure. Those three sampled adverse combined cases have continuous translation bounds 2.092 / 2.163 / 1.731 mm and fixed-bore margins +2.201 / +2.319 / +2.210 mm. They are force-governing witnesses, **not a worst-case displacement or clearance envelope**. No thermal clearance pass or installed acceptance follows.
+
+The request still takes the current branch geometry and finite authored carrier/stock laws, rather than importing the rejected rigid three-guide envelope. Changing the steel stiffness or density genuinely reruns these coupled families and influences. The ordinary driver and deterministic receipt retain source/method fingerprints; the saved-house/public-stage integration remains outstanding.
+
 ## Controls and remaining work
 
 Independent controls close gravity about its original tube/member/plate centroids, vary finite steel stiffness and density, reject absent floor receivers and unbraced-rod lateral credit, and retain the permanent-low-post cargo failure and a displaced carrier/cylinder clash. Stale mechanics/method fingerprints reject. The three-guide study's large free-tail and negative inlet margin remain executable.
@@ -54,6 +70,6 @@ node --import tsx --test compiler/reference-house/current-design-inlet-plant-car
 node --import tsx project/had/studies/inlet-plant-carriers.ts --check
 ```
 
-Before adoption, draw/qualify actual collars and insulation interfaces, welds/bolts and plate/anchor groups, finite wall/floor movement, sliding/friction/seizure laws, apparatus port laws and cold release/capture. Compute independent chord-temperature and other operating combinations for **this finite carrier**; the former three-guide thermal envelope cannot be inherited. Separate local design work from actual procurement/physical admission. Keep all existing water, material, backfeed, hydraulic and whole-room obligations visible.
+Before adoption, draw/qualify actual collars and insulation interfaces, welds/bolts and plate/anchor groups, finite wall/floor movement, sliding/friction/seizure laws, apparatus port laws and cold release/capture. The independent signed copper-chord collar/terminal force comparison above now uses **this finite carrier**. Complete its anchor thermal envelope, guide seizure, steel thermal movement and actual operating combinations; the former three-guide thermal envelope cannot be inherited. Separate local design work from actual procurement/physical admission. Keep all existing water, material, backfeed, hydraulic and whole-room obligations visible.
 
 This is a separate local development case with source/method fingerprints. It changes no active house action, saved stage or public compiler case. Before recurring house use, integrate the authored case and full recomputation into the shared saved model/public CLI. Reference design — not released for construction.

@@ -334,58 +334,104 @@ def solve_carrier_comparison(payload):
             for (n, ax), v in zip(DOFs, mode):
                 terms.setdefault(n, [0.0] * 6)[ax] = float(v)
             model.springs.append({'id': 'carrier-mode/' + str(i), 'terms': list(terms.items()), 'stiffness': float(value) / 1000, 'mode': 'bilateral', 'gap': 0.0})
-        equivalent = {}
-        model.load('valve', [0, 0, -q['valve']['knownKg'] * 9.81 / 1000, 0, 0, 0])
-        for e in elements:
-            f = [g + p + q['temperatureExcursionK'] * math.fsum((row[i] for row in e['thermalEquivalentPerChordPerKelvinN_Nmm'])) for i, (g, p) in enumerate(zip(e['gravityEquivalentN_Nmm'], e['pressureEquivalentN_Nmm']))]
-            equivalent[e['id']] = f
-            model.load(e['a'], [v / 1000 for v in f[:6]])
-            model.load(e['b'], [v / 1000 for v in f[6:]])
-        physical_external = global_wrench(model, model.loads)
-        offset = matvec(K, g)
-        for (n, ax), f in zip(DOFs, offset):
-            row = [0.0] * 6
-            row[ax] = float(f) / 1000
-            model.load(n, row)
-        raw = model.solve()
-        u = [raw['displacements'][n][ax] for n, ax in DOFs]
-        carrier_force = [-v for v in matvec(K, sub(u, g))]
-        carrier_rows = {}
-        for (n, ax), f in zip(DOFs, carrier_force):
-            carrier_rows.setdefault(n, [0.0] * 6)[ax] = float(f) / 1000
-        pipe_closure = add(add(physical_external, global_wrench(model, raw['supportWrenches'])), global_wrench(model, carrier_rows))
-        anchor_wrench = [0.0] * 6
-        carrier_gravity = [0.0] * 6
-        compatible = []
-        anchor_demands = {}
-        core_demands = {}
-        for frame in frames:
-            forces = [-v for v in carrier_force[frame.slice]]
-            result = frame.solve(gravity=1.0, contact_force=forces)
-            compatible.extend(sub(frame.projected(result), u[frame.slice]))
-            anchor_demands[frame.name] = result['supportWrenches']
-            core_demands[frame.name] = {}
-            for name, w in result['supportWrenches'].items():
-                point = frame.m.nodes[name]
-                reference = [point[0], (core_s + core_n) / 2, point[2]] if name.startswith('wall') else point
-                force = [v * 1000 for v in w[:3]]
-                lever = cross([v / 1000 for v in sub(point, reference)], force)
-                core_demands[frame.name][name] = {'referencePointMm': reference, 'wrenchN_Nm': force + add(w[3:], lever)}
-            anchor_wrench = add(anchor_wrench, global_wrench(frame.m, result['supportWrenches']))
-            frame.loads(gravity=1.0)
-            carrier_gravity = add(carrier_gravity, global_wrench(frame.m, frame.m.loads))
-        motions = {}
-        for e in elements:
-            disp = raw['displacements'][e['a']] + raw['displacements'][e['b']]
-            motions[e['id']] = recover_tube_route_motion(e, disp, equivalent[e['id']], 1.0, 1.0, [q['temperatureExcursionK']] * len(e['chordIds']), [{'id': q['entryWallCut']['id'], 'pointMm': q['entryWallCut']['pointMm']}])
-        cut = next((v['requestedCuts'][q['entryWallCut']['id']] for v in motions.values() if q['entryWallCut']['id'] in v['requestedCuts']))
-        radial = math.hypot(*cut['motionMmRad'][1:3])
-        fullclosure = add(add(add(physical_external, global_wrench(model, raw['supportWrenches'])), anchor_wrench), carrier_gravity)
-        rows[law] = {'continuousTranslationUpperBoundMm': max((m['continuousTranslationUpperBoundMm'] for m in motions.values())), 'observedVertexMaximumMm': max((m['maximumVertexTranslationMm'] for m in motions.values())), 'retainedMotionsMmRad': raw['displacements'], 'entryCutMotion': cut, 'fixedBoreMarginMm': q['entryWallCut']['radialPositionReserveMm'] - radial, 'pipeClosureN_Nm': pipe_closure, 'fullPipeCarrierClosureN_Nm': fullclosure, 'maximumFreeResidualNOrNmm': raw['maximumFreeResidualKNOrKNmm'] * 1000, 'carrierCompatibilityMm': max(map(abs, compatible)), 'pipeOnCarrierSelectedForcesN': [-v for v in carrier_force], 'anchorWrenchesKN_KNmm': anchor_demands, 'anchorCoreReferenceWrenchesN_Nm': core_demands, 'terminalSupportWrenchesKN_KNmm': raw['supportWrenches']}
-        if max(max(map(abs, pipe_closure)), max(map(abs, fullclosure))) > 1e-07 or raw['maximumFreeResidualKNOrKNmm'] * 1000 > 1e-07 or max(map(abs, compatible)) > 1e-07:
-            raise ValueError('Finite carrier solve fails wrench/free-node/compatibility boundary')
+        def run(gravity=0.0, pressure=0.0, temperature=None, recover=True):
+            model.loads = {}
+            equivalent = {}
+            model.load('valve', [0, 0, -gravity * q['valve']['knownKg'] * 9.81 / 1000, 0, 0, 0])
+            for ei, e in enumerate(elements):
+                f = [gravity * g + pressure * p for g, p in zip(e['gravityEquivalentN_Nmm'], e['pressureEquivalentN_Nmm'])]
+                for j, influence in enumerate(e['thermalEquivalentPerChordPerKelvinN_Nmm']):
+                    t = 0.0 if temperature is None else temperature.get((ei, j), 0.0)
+                    f = [v + t * a for v, a in zip(f, influence)]
+                equivalent[e['id']] = f
+                model.load(e['a'], [v / 1000 for v in f[:6]])
+                model.load(e['b'], [v / 1000 for v in f[6:]])
+            physical_external = global_wrench(model, model.loads)
+            offset = [gravity * v for v in matvec(K, g)]
+            for (n, ax), f in zip(DOFs, offset):
+                row = [0.0] * 6
+                row[ax] = float(f) / 1000
+                model.load(n, row)
+            raw = model.solve()
+            u = [raw['displacements'][n][ax] for n, ax in DOFs]
+            carrier_force = [-v for v in matvec(K, sub(u, [gravity * v for v in g]))]
+            carrier_rows = {}
+            for (n, ax), f in zip(DOFs, carrier_force):
+                carrier_rows.setdefault(n, [0.0] * 6)[ax] = float(f) / 1000
+            pipe_closure = add(add(physical_external, global_wrench(model, raw['supportWrenches'])), global_wrench(model, carrier_rows))
+            free = raw['maximumFreeResidualKNOrKNmm'] * 1000
+            if not finite(pipe_closure + [free]) or max(map(abs, pipe_closure)) > 1e-7 or free > 1e-7:
+                raise ValueError('Finite carrier load family fails wrench/free-node boundary')
+            if not recover:
+                return {'pipeOnCarrierSelectedForcesN': [-v for v in carrier_force],
+                        'terminalSupportWrenchesKN_KNmm': raw['supportWrenches'],
+                        'pipeClosureN_Nm': pipe_closure, 'maximumFreeResidualNOrNmm': free}
+            anchor_wrench = [0.0] * 6
+            carrier_gravity = [0.0] * 6
+            compatible = []
+            anchor_demands = {}
+            core_demands = {}
+            for frame in frames:
+                forces = [-v for v in carrier_force[frame.slice]]
+                result = frame.solve(gravity=gravity, contact_force=forces)
+                compatible.extend(sub(frame.projected(result), u[frame.slice]))
+                anchor_demands[frame.name] = result['supportWrenches']
+                core_demands[frame.name] = {}
+                for name, w in result['supportWrenches'].items():
+                    point = frame.m.nodes[name]
+                    reference = [point[0], (core_s + core_n) / 2, point[2]] if name.startswith('wall') else point
+                    force = [v * 1000 for v in w[:3]]
+                    lever = cross([v / 1000 for v in sub(point, reference)], force)
+                    core_demands[frame.name][name] = {'referencePointMm': reference, 'wrenchN_Nm': force + add(w[3:], lever)}
+                anchor_wrench = add(anchor_wrench, global_wrench(frame.m, result['supportWrenches']))
+                frame.loads(gravity=gravity)
+                carrier_gravity = add(carrier_gravity, global_wrench(frame.m, frame.m.loads))
+            motions = {}
+            for ei, e in enumerate(elements):
+                disp = raw['displacements'][e['a']] + raw['displacements'][e['b']]
+                motions[e['id']] = recover_tube_route_motion(e, disp, equivalent[e['id']], gravity, pressure, [0.0 if temperature is None else temperature.get((ei, j), 0.0) for j in range(len(e['chordIds']))], [{'id': q['entryWallCut']['id'], 'pointMm': q['entryWallCut']['pointMm']}])
+            cut = next((v['requestedCuts'][q['entryWallCut']['id']] for v in motions.values() if q['entryWallCut']['id'] in v['requestedCuts']))
+            radial = math.hypot(*cut['motionMmRad'][1:3])
+            fullclosure = add(add(add(physical_external, global_wrench(model, raw['supportWrenches'])), anchor_wrench), carrier_gravity)
+            result = {'continuousTranslationUpperBoundMm': max((m['continuousTranslationUpperBoundMm'] for m in motions.values())), 'observedVertexMaximumMm': max((m['maximumVertexTranslationMm'] for m in motions.values())), 'retainedMotionsMmRad': raw['displacements'], 'entryCutMotion': cut, 'fixedBoreMarginMm': q['entryWallCut']['radialPositionReserveMm'] - radial, 'pipeClosureN_Nm': pipe_closure, 'fullPipeCarrierClosureN_Nm': fullclosure, 'maximumFreeResidualNOrNmm': raw['maximumFreeResidualKNOrKNmm'] * 1000, 'carrierCompatibilityMm': max(map(abs, compatible)), 'pipeOnCarrierSelectedForcesN': [-v for v in carrier_force], 'anchorWrenchesKN_KNmm': anchor_demands, 'anchorCoreReferenceWrenchesN_Nm': core_demands, 'terminalSupportWrenchesKN_KNmm': raw['supportWrenches']}
+            if max(max(map(abs, pipe_closure)), max(map(abs, fullclosure))) > 1e-07 or raw['maximumFreeResidualKNOrKNmm'] * 1000 > 1e-07 or max(map(abs, compatible)) > 1e-07:
+                raise ValueError('Finite carrier solve fails wrench/free-node/compatibility boundary')
+            return result
+        thermal_terms = [(i, j, chord_id) for i, e in enumerate(elements) for j, chord_id in enumerate(e['chordIds'])]
+        uniform = {(i, j): q['temperatureExcursionK'] for i, j, _ in thermal_terms}
+        families = {'gravity': run(gravity=1.0), 'pressure': run(pressure=1.0),
+                    'uniformThermal': run(temperature=uniform)}
+        combined = run(gravity=1.0, pressure=1.0, temperature=uniform)
+        influences = [run(temperature={(i, j): 1.0}, recover=False) for i, j, _ in thermal_terms]
+        bounds = [q['temperatureExcursionK'] * math.fsum(abs(v['pipeOnCarrierSelectedForcesN'][axis]) for v in influences)
+                  for axis in range(len(DOFs))]
+        terminal_bounds = {name: [q['temperatureExcursionK'] * math.fsum(abs(v['terminalSupportWrenchesKN_KNmm'][name][axis]) for v in influences)
+                                  * (1000 if axis < 3 else 1) for axis in range(6)]
+                           for name in combined['terminalSupportWrenchesKN_KNmm']}
+        governing = max(range(len(bounds)), key=lambda i: bounds[i])
+        # Each force bound has its own sign pattern. Replay one attaining pattern
+        # through the complete solve/motion path, rather than only summing receipts.
+        signed = {(i, j): math.copysign(q['temperatureExcursionK'], value['pipeOnCarrierSelectedForcesN'][governing])
+                  for (i, j, _), value in zip(thermal_terms, influences)}
+        witness = run(temperature=signed)
+        if abs(witness['pipeOnCarrierSelectedForcesN'][governing] - bounds[governing]) > 1e-7:
+            raise ValueError('Independent chord-temperature attaining witness fails its force bound')
+        combined_witness = run(gravity=1.0, pressure=1.0, temperature=signed)
+        rows[law] = {**combined, 'families': families,
+                     'independentSignedChordThermal': {
+                         'scope': 'Each represented copper chord independently ranges within plus/minus the authored excursion; steel temperature and reference plate movement remain zero. Separate component bounds are not one simultaneous wrench or an installed operating envelope.',
+                         'excursionK': q['temperatureExcursionK'], 'chordIds': [key for _, _, key in thermal_terms],
+                         'pipeOnCarrierSelectedForceComponentBoundsN': bounds,
+                         'terminalSupportWrenchComponentBoundsN_Nm': terminal_bounds,
+                         'maximumInfluencePipeClosureNOrNm': max(abs(v) for r in influences for v in r['pipeClosureN_Nm']),
+                         'maximumInfluenceFreeResidualNOrNmm': max(r['maximumFreeResidualNOrNmm'] for r in influences),
+                         'governingSelectedDof': list(DOFs[governing]), 'governingBoundN': bounds[governing],
+                         'attainingChordTemperaturesK': [signed[i, j] for i, j, _ in thermal_terms],
+                         'attainingThermalWitness': witness, 'gravityPressurePlusAttainingWitness': combined_witness,
+                         'thermalBoundsAreNotOneSimultaneousWrenchState': True,
+                         'anchorEnvelopeComputed': False, 'operatingEnvelopeAccepted': False}}
         geometry = [{'id': f.name, 'contacts': f.contacts, 'anchors': [{'id': n, 'pointMm': f.m.nodes[n]} for n, ax in f.m.fixed if ax == 0], 'knownRhsAndPlateMassKg': f.kg(), 'members': f.edges, 'plates': f.plates} for f in frames]
-    return {'schema': 'had-plant-carrier-result/1', 'source': payload['source'], 'choice': choice, 'scope': 'Prospective finite-carrier comparison only. RC200 reference/core face rigid attachment laws unqualified; no actual anchor/joint/port/hanger/installed or deformed-clearance acceptance. Authored RHS sections use sharp-corner I/thin-wall J. Known stock only; collars, bolts, welds, actual shop cuts and thermal interfaces unresolved. Steel temperature0; pipe source uniform temperature excursion.', 'steelLaw': payload['steelLaw'], 'carrierLaw': material, 'knownRhsAndPlateMassKg': sum((f.kg() for f in frames)), 'guideDOFs': DOFs, 'supports': q['supports'], 'supportReceiverPointIsWrenchReferenceOnly': True, 'anchorMovementLaw': 'Rigid reference plates; actual RC and masonry movement/resistance unqualified', 'geometry': geometry, 'carrierNumericalVerification': {f.name: {'maximumFreeResidualNOrNmm': f.maximumFreeResidualNOrNmm, 'maximumClosureNOrNm': f.maximumClosureNOrNm} for f in frames}, 'cases': rows, 'actualAnchorsJointsAndGripQualified': False, 'installedClearanceAccepted': False, 'actualApparatusPortLawQualified': False, 'nativeHouseActionsAdopted': False, 'independentSegmentThermalEnvelopeComputed': False, 'loadFamily': 'gravity-plus-uniform-source-pressure-plus-uniform-pipe-temperature; steel temperature0; reference attachment movements0'}
+    return {'schema': 'had-plant-carrier-result/1', 'source': payload['source'], 'choice': choice, 'scope': 'Prospective finite-carrier comparison only. RC200 reference/core face rigid attachment laws unqualified; no actual anchor/joint/port/hanger/installed or deformed-clearance acceptance. Authored RHS sections use sharp-corner I/thin-wall J. Known stock only; collars, bolts, welds, actual shop cuts and thermal interfaces unresolved. Steel temperature0; separately recovered gravity, pressure, uniform copper temperature and independent signed chord-temperature force influences.', 'steelLaw': payload['steelLaw'], 'carrierLaw': material, 'knownRhsAndPlateMassKg': sum((f.kg() for f in frames)), 'guideDOFs': DOFs, 'supports': q['supports'], 'supportReceiverPointIsWrenchReferenceOnly': True, 'anchorMovementLaw': 'Rigid reference plates; actual RC and masonry movement/resistance unqualified', 'geometry': geometry, 'carrierNumericalVerification': {f.name: {'maximumFreeResidualNOrNmm': f.maximumFreeResidualNOrNmm, 'maximumClosureNOrNm': f.maximumClosureNOrNm} for f in frames}, 'cases': rows, 'actualAnchorsJointsAndGripQualified': False, 'installedClearanceAccepted': False, 'actualApparatusPortLawQualified': False, 'nativeHouseActionsAdopted': False, 'independentSegmentThermalEnvelopeComputed': True, 'loadFamily': 'separate gravity, uniform-source-pressure, uniform and independent signed chord copper-temperature comparisons; steel temperature0; reference attachment movements0'}
 if __name__ == '__main__':
     try:
         json.dump(solve_carrier_comparison(json.load(sys.stdin)), sys.stdout, allow_nan=False)

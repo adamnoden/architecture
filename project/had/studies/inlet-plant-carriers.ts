@@ -38,7 +38,7 @@ export function runPlantCarrierCase(request:ReturnType<typeof readPlantCarrierRe
  for(const [path,digest] of Object.entries(source.methodFingerprints))if(createHash('sha256').update(readFileSync(new URL(path,root))).digest('hex')!==digest)throw Error('Stale finite carrier method: '+path)
  const result=JSON.parse(execFileSync('python',['-B',fileURLToPath(new URL('plant_carrier_comparison.py',import.meta.url))],{input:JSON.stringify(request),encoding:'utf8',maxBuffer:8*1024*1024}))
  return {...result,geometryCheck:checkPlantCarrierGeometry(request,result),integration:{state:'prospective-local-carrier-comparison',savedHouseStage:false,publicCompilerCase:false,
-  debt:'Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Before recurring house use, admit the authored case and full method/source closure through the shared saved model and public CLI. Independent chord-temperature, seizure and operating combinations for this finite carrier remain to be computed.'}}
+  debt:'Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Before recurring house use, admit the authored case and full method/source closure through the shared saved model and public CLI. Independent signed copper-chord thermal collar/terminal force bounds are computed for this finite carrier; anchor thermal envelopes, guide seizure, steel thermal movement and actual operating combinations remain unqualified.'}}
 }
 export function producePlantCarrierCase(check=false){
  const request=readPlantCarrierRequest(),result=runPlantCarrierCase(request),output=JSON.stringify(result,null,2)+'\n',drawing=drawPlantCarriers(request,result)

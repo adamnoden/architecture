@@ -24,6 +24,24 @@ test('finite carriers retain source RC reference and separate non-interface/body
  assert.ok(result.cases.free.continuousTranslationUpperBoundMm<3)
  assert.ok(result.cases.free.fixedBoreMarginMm>2)
 })
+test('finite carrier thermal families preserve the prior uniform control and expose attained chord bounds',()=>{
+ const controls={free:[2.1576996602697913,2.1667020832061787],fixedXYZ:[2.6230734720502484,2.1555046139363427],fixed6:[2.787386151400757,2.201816037328947]}
+ for(const [law,control] of Object.entries(controls)){
+  const c=result.cases[law],e=c.independentSignedChordThermal
+  assert.ok(Math.abs(c.continuousTranslationUpperBoundMm-control[0])<1e-9)
+  assert.ok(Math.abs(c.fixedBoreMarginMm-control[1])<1e-9)
+  assert.equal(e.chordIds.length,202)
+  assert.equal(e.attainingChordTemperaturesK.length,e.chordIds.length)
+  const at=result.guideDOFs.findIndex((v:any)=>JSON.stringify(v)===JSON.stringify(e.governingSelectedDof))
+  assert.ok(at>=0)
+  assert.ok(Math.abs(e.attainingThermalWitness.pipeOnCarrierSelectedForcesN[at]-e.governingBoundN)<1e-7)
+  assert.ok(e.governingBoundN>Math.abs(c.families.uniformThermal.pipeOnCarrierSelectedForcesN[at]))
+  assert.equal(e.thermalBoundsAreNotOneSimultaneousWrenchState,true)
+  assert.equal(e.anchorEnvelopeComputed,false)
+  assert.equal(e.operatingEnvelopeAccepted,false)
+  assert.equal(result.nativeHouseActionsAdopted,false)
+ }
+})
 test('a permanent lower carrier and cylinder clash remain adverse geometry controls',()=>{
  const permanent=structuredClone(result)
  for(const g of permanent.geometry)if(g.id==='L-offset-removable')for(const e of g.members)if(e.id==='removable-lower'||e.id==='lower-arm')e.id='retained-'+e.id

@@ -40,7 +40,38 @@ class CarrierTests(unittest.TestCase):
             self.assertLess(c['carrierCompatibilityMm'],1e-7)
             self.assertLess(c['maximumFreeResidualNOrNmm'],1e-7)
         self.assertFalse(r['actualAnchorsJointsAndGripQualified']);self.assertFalse(r['installedClearanceAccepted'])
-        self.assertFalse(r['independentSegmentThermalEnvelopeComputed'])
+        self.assertTrue(r['independentSegmentThermalEnvelopeComputed'])
+
+    def test_actual_finite_carrier_families_superpose_and_signed_chord_bound_is_attained(self):
+        for law, case in self.result['cases'].items():
+            families = case['families']
+            for node, motion in case['retainedMotionsMmRad'].items():
+                for axis, value in enumerate(motion):
+                    self.assertAlmostEqual(value, math.fsum(f['retainedMotionsMmRad'][node][axis] for f in families.values()), places=8)
+            for axis, value in enumerate(case['pipeOnCarrierSelectedForcesN']):
+                self.assertAlmostEqual(value, math.fsum(f['pipeOnCarrierSelectedForcesN'][axis] for f in families.values()), places=7)
+            envelope = case['independentSignedChordThermal']
+            self.assertEqual(len(envelope['chordIds']), len(envelope['attainingChordTemperaturesK']))
+            self.assertEqual(len(envelope['chordIds']), len(set(envelope['chordIds'])))
+            self.assertTrue(all(abs(t) == REQUEST['pipeRequest']['temperatureExcursionK'] for t in envelope['attainingChordTemperaturesK']))
+            self.assertGreater(envelope['governingBoundN'], 0.)
+            self.assertLess(envelope['maximumInfluencePipeClosureNOrNm'], 1e-7)
+            self.assertLess(envelope['maximumInfluenceFreeResidualNOrNmm'], 1e-7)
+            self.assertTrue(envelope['thermalBoundsAreNotOneSimultaneousWrenchState'])
+            self.assertFalse(envelope['anchorEnvelopeComputed'])
+            self.assertFalse(envelope['operatingEnvelopeAccepted'])
+            dof = self.result['guideDOFs'].index(tuple(envelope['governingSelectedDof']))
+            self.assertAlmostEqual(envelope['attainingThermalWitness']['pipeOnCarrierSelectedForcesN'][dof], envelope['governingBoundN'], places=7)
+            for i, bound in enumerate(envelope['pipeOnCarrierSelectedForceComponentBoundsN']):
+                self.assertLessEqual(abs(families['uniformThermal']['pipeOnCarrierSelectedForcesN'][i]), bound + 1e-7)
+            # The signed adverse temperature state is actually solved with gravity
+            # and pressure, with full route motion and receiver compatibility.
+            combined = envelope['gravityPressurePlusAttainingWitness']
+            for i, value in enumerate(combined['pipeOnCarrierSelectedForcesN']):
+                expected = families['gravity']['pipeOnCarrierSelectedForcesN'][i] + families['pressure']['pipeOnCarrierSelectedForcesN'][i] + envelope['attainingThermalWitness']['pipeOnCarrierSelectedForcesN'][i]
+                self.assertAlmostEqual(value, expected, places=7)
+            self.assertLess(combined['carrierCompatibilityMm'], 1e-7)
+            self.assertLess(max(map(abs, combined['fullPipeCarrierClosureN_Nm'])), 1e-7)
 
     def test_finite_stiffness_and_actual_stock_density_change_the_coupled_result(self):
         a=copy.deepcopy(REQUEST);a['steelLaw']['elasticModulusMpa']/=2;soft=solve_carrier_comparison(a)
