@@ -9,8 +9,8 @@
     "label": "finite-lintel-seats-20261130"
   },
   "claimedAt": "2026-11-30T23:04:16.460Z",
-  "heartbeatAt": "2026-11-30T23:37:56.949Z",
-  "expiresAt": "2026-12-01T00:22:56.949Z",
+  "heartbeatAt": "2026-11-30T23:55:04.883Z",
+  "expiresAt": "2026-12-01T00:40:04.883Z",
   "predecessor": {
     "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
     "generation": 73,
@@ -35,9 +35,9 @@
   },
   "branch": "work/finite-lintel-seats-20261130",
   "checkpoint": {
-    "evidence": "PR1642 final remotedffb960f7192bdc6272187b243e00554bc6dd165/tree1c192e803354c22d917c3fe8718a725a2a8cc3dd equals locally validated31d9879c.29focused tests/typecheck/STR14file strict/IASlighting strict/shared witness unchanged/audit0/integrity pass. Source design/stages unchanged;11new contacts reduce25to14 receivers. Independent rear-core shift defect fixed and tested. Intermediate698 and54dd checkpoints preserved.",
-    "next": "Wait finaldff exact-head fullCI and source-bound actual rendered review. Then own fresh canonical merge-check from clean exactdff checkout, expected-head merge by coordinator and postmerge verification/release. No new source edits.",
-    "blocker": "Final-head hosted validation pending; whole-house/pad underface/receiver resistance and higher datum adoption remain open."
+    "evidence": "Final PR1642 dffb960f/tree1c192e80 remains exact locally validated source. Hosted publication46538174287 attempt1 and native adapters passed; final steel browser proof and owner-feedback workflow passed. Coordinator verified actual final PDF provenance frame SHA256/GitBlob and visually reviewed PDF frames plus actual final plan/stability.29focused/typecheck/strictproducers/audit0/integrity local results retained.",
+    "next": "Await remaining finaldff hosted jobs, then require all-green exact-head CI plus fresh own canonical merge-check from clean exactdff checkout before coordinator expected-head merge and verified release.",
+    "blocker": "Other final-head hosted jobs still running with no observed failure; no fullCI/preflight/mainmerge claim yet. Whole-house/underface/resistance/adoption gates remain open."
   },
   "pr": 1642
 }
