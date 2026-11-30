@@ -1,7 +1,7 @@
 /** Factory lowest-point drain on the current bespoke vessel. The SE cold port,
  * terminal and safety network stay unchanged. This is a concrete unprocured
  * design requirement, not a rated or physically validated installation. */
-import {inletSplitPlantBranch,type SplitPlantBranchInputs} from './inlet-split-plant-branch.js'
+import {inletSplitPlantBranch,type SplitPlantBranchInputs,type PlantBranchRequestScope} from './inlet-split-plant-branch.js'
 import type {inletSplitPlantRoom} from './inlet-split-plant-room.js'
 import {inletOpenClosedOutfall} from './inlet-open-closed-outfall.js'
 import {rectangularCatchmentScreen} from './inlet-room-catchment.js'
@@ -24,12 +24,12 @@ function panSurface(cells:readonly{id:string;cornersMm:readonly(readonly number[
  const z=cells.flatMap(c=>{const[a,b,,d]=c.cornersMm,ux=b[0]-a[0],uy=b[1]-a[1],vx=d[0]-a[0],vy=d[1]-a[1],det=ux*vy-uy*vx;if(Math.abs(det)<1e-9)return[];const u=((x-a[0])*vy-(y-a[1])*vx)/det,v=(ux*(y-a[1])-uy*(x-a[0]))/det;return u>=-1e-8&&u<=1+1e-8&&v>=-1e-8&&v<=1+1e-8?[a[2]+u*(b[2]-a[2])+v*(d[2]-a[2])]:[]})
  return z.length?Math.max(...z):null
 }
-export function inletStoreDrain(i:{choice:StoreDrainChoice;plant:ReturnType<typeof inletSplitPlantRoom>;cylinderWorkingFieldLocalMm:readonly[number,number,number,number]}){
+export function inletStoreDrain(i:{choice:StoreDrainChoice;plant:ReturnType<typeof inletSplitPlantRoom>;cylinderWorkingFieldLocalMm:readonly[number,number,number,number]},scope?:PlantBranchRequestScope){
  const c=admitStoreDrainChoice(i.choice),p=i.plant,working=i.cylinderWorkingFieldLocalMm
  if(!Array.isArray(working)||working.length!==4||![...working].every(Number.isFinite)||working.slice(2).some(v=>v<=0))throw Error('Actual source cylinder working field required')
  if(p.state!=='unadopted-threshold-drainage-successor'||!p.ground||!p.pan||!p.bridge||!p.outfalls||!p.receiverCases)throw Error('Factory drain requires actual saved Plant room and ground')
  const b=p.resolvedInput.branch,source=b.resolvedInput as SplitPlantBranchInputs,{reviewSvg:_reviewSvg,...originalBranch}=b as typeof b&{reviewSvg?:string}
- if(p.ground.ffl!==b.groundFflMm||p.ground.ffl!==source.groundFflMm||p.sourceBindingDigest!==b.sourceBindingDigest||sha256SemanticFingerprint(inletSplitPlantBranch(source))!==sha256SemanticFingerprint(originalBranch))throw Error('Unsupported mixed or modified factory drain source')
+ if(p.ground.ffl!==b.groundFflMm||p.ground.ffl!==source.groundFflMm||p.sourceBindingDigest!==b.sourceBindingDigest||sha256SemanticFingerprint(inletSplitPlantBranch(source,scope))!==sha256SemanticFingerprint(originalBranch))throw Error('Unsupported mixed or modified factory drain source')
  const [cx,cy]=source.cylindricalStore.centreXYMm,R=source.cylindricalStore.radiusMm,top=source.cylindricalStore.heightMm,ref=indoorCutProductEvidence.bellows,
   caseX=cx+Math.sqrt(R*R-c.frontPortOffsetYMm*c.frontPortOffsetYMm),port:P=[caseX,cy+c.frontPortOffsetYMm,c.factoryPortAxisZMm],factoryLowPoint:P=[cx,cy,c.lowestWettedPointZMm],
   boss:P=[port[0]+c.retainedBossAndCapProjectionMm,port[1],port[2]],axis:P=[port[0]+c.drainValveFromCaseMm,port[1],port[2]],valveIn:P=[axis[0]-ref.faceMm/2,axis[1],axis[2]],valveFaceOut:P=[axis[0]+ref.faceMm/2,axis[1],axis[2]],valveOut:P=[valveFaceOut[0]+c.closedTailExtensionMm,axis[1],axis[2]],

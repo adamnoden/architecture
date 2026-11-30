@@ -28,7 +28,45 @@ const segments=(p:Path)=>p.slice(1).map((b,k)=>({a:p[k],b,index:k,lengthMm:lengt
 const direction=(a:Point,b:Point)=>{const l=length(a,b);return a.map((v,k)=>(b[k]-v)/l) as unknown as Point}
 const cross=(p:Point,f:Point)=>[p[1]*f[2]-p[2]*f[1],p[2]*f[0]-p[0]*f[2],p[0]*f[1]-p[1]*f[0]]
 const gap=(a:Box,b:Box)=>{const d=[0,1,2].map(k=>Math.max(a[k]-b[k]-b[k+3],b[k]-a[k]-a[k+3]));return d.some(v=>v>0)?Math.hypot(...d.map(v=>Math.max(0,v))):Math.max(...d)}
-export function inletSplitPlantBranch(i:SplitPlantBranchInputs){
+/** One synchronous compile request owns this capability; no shared design cache. */
+export type PlantBranchRequestScope=Readonly<{computations:number;reuses:number}>
+type BranchResult=ReturnType<typeof calculatePlantBranch>
+const requestScopes=new WeakMap<PlantBranchRequestScope,{results:Map<string,BranchResult>;computations:number;reuses:number}>()
+export function createPlantBranchRequestScope():PlantBranchRequestScope{
+ const state={results:new Map<string,BranchResult>(),computations:0,reuses:0},scope=Object.freeze({get computations(){return state.computations},get reuses(){return state.reuses}})
+ requestScopes.set(scope,state);return scope
+}
+/** Only exact ordinary JSON data may reuse an admitted result. Undefined fields,
+ * accessors, sparse arrays and non-JSON values fall through to original admission. */
+function requestKey(input:unknown):string|null{
+ const ancestors=new Set<object>()
+ const safe=(v:unknown):boolean=>{
+  if(v===null||typeof v==='string'||typeof v==='boolean')return true
+  if(typeof v==='number')return Number.isFinite(v)&&!Object.is(v,-0)
+  if(typeof v!=='object'||ancestors.has(v))return false
+  if(Object.getPrototypeOf(v)!==(Array.isArray(v)?Array.prototype:Object.prototype))return false
+  const names=Reflect.ownKeys(v),descriptors=Object.getOwnPropertyDescriptors(v)
+  if(Array.isArray(v)&&(names.length!==v.length+1||Array.from({length:v.length},(_,k)=>String(k)).some(k=>!Object.hasOwn(v,k))))return false
+  ancestors.add(v)
+  const valid=names.every(k=>{
+   if(Array.isArray(v)&&k==='length')return true
+   const d=typeof k==='string'?descriptors[k]:null
+   return !!d&&d.enumerable&&Object.hasOwn(d,'value')&&safe(d.value)
+  })
+  ancestors.delete(v);return valid
+ }
+ return safe(input)?JSON.stringify(input):null
+}
+export function inletSplitPlantBranch(i:SplitPlantBranchInputs,scope?:PlantBranchRequestScope){
+ const state=scope?requestScopes.get(scope):undefined
+ if(scope&&!state)throw Error('Unsupported Plant branch request scope')
+ const key=state?requestKey(i):null,cached=key===null?undefined:state!.results.get(key)
+ if(cached){state!.reuses++;return structuredClone(cached)}
+ const result=calculatePlantBranch(i)
+ if(state){state.computations++;if(key!==null)state.results.set(key,structuredClone(result))}
+ return state?structuredClone(result):result
+}
+function calculatePlantBranch(i:SplitPlantBranchInputs){
  const q=i?.choice
  if(!i||!q||!i.envelope||!i.operating||!i.valve||!keys(i.operating,['plantDutyLmin','temperatureChangeK','maximumGaugeBar'])||!keys(i.envelope,['backboneRadiusMm','terminalRadiusMm','settingsEachMm','insulationRadialThicknessMm','jacketThicknessMm'])||!keys(i.comparison,['frictionFactor','cornerK','jacketDensityKgM3','insulationDensityKgM3'])||Object.keys(q).sort().join(',')!==choiceKeys.join(',')||typeof i.sourceBindingDigest!=='string'||!i.sourceBindingDigest||!i.fittedFrame||i.fittedFrame.sourceAxisYMm!==q.sourceEntryMm[1]||i.fittedFrame.sourceOpeningDiameterMm!==q.sourceEntryOpeningDiameterMm)throw Error('Unsupported independent Plant branch input ownership')
  admitResolvedPlantFittedFrame(i.fittedFrame)
