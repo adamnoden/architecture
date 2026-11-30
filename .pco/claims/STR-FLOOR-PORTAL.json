@@ -9,8 +9,8 @@
     "label": "finite-lintel-seats-20261130"
   },
   "claimedAt": "2026-11-30T23:04:16.460Z",
-  "heartbeatAt": "2026-11-30T23:12:02.386Z",
-  "expiresAt": "2026-11-30T23:57:02.386Z",
+  "heartbeatAt": "2026-11-30T23:13:27.774Z",
+  "expiresAt": "2026-11-30T23:58:27.774Z",
   "predecessor": {
     "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
     "generation": 73,
@@ -35,7 +35,9 @@
   },
   "branch": "work/finite-lintel-seats-20261130",
   "checkpoint": {
-    "evidence": "Local96c47588 contains finite lintel stock/contact implementation and genuine producer outputs; remote publication pending coordinator. Signed9 tests passed before source-domain stability fix; final focused and strict checks running.",
-    "next": "Finish focused/strict checks and shared witnesses, publish verified checkpoint, exact-head CI and preflight before integration."
-  }
+    "evidence": "PR1642 remote69858d4b/tree1239e249 preserves tested finite-lintel implementation and genuinely regenerated outputs.27focused tests/typecheck/STR14file strict/IASlighting strict/HADcabinet strict/repo integrity/source audit0 pass; common witnesses unchanged; saved document design/stages equal main.",
+    "next": "Finish running HAD source-envelope strict; observe exact-head full CI and source-bound render proof, independent review and fresh canonical preflight before merge.",
+    "blocker": "Hosted CI and actual rendered review pending; no complete-house/member/receiver resistance acceptance."
+  },
+  "pr": 1642
 }
