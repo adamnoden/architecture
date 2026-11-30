@@ -529,6 +529,17 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
+      - name: Render byte-bound publication pages for remote visual review
+        run: node scripts/publication-review-images.mjs "$RUNNER_TEMP/publication-review-images" "$RUNNER_TEMP/publication-review-manifest.json" --inline
+
+      - name: Retain rendered publication review images
+        uses: actions/upload-artifact@v6
+        with:
+          name: publication-review-images
+          path: ${{ runner.temp }}/publication-review-images
+          if-no-files-found: error
+          retention-days: 7
+
   publication-preflight:
     name: Canonical publication preflight
     if: always()
