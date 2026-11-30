@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T11:18:20.673Z",
-  "expiresAt": "2026-11-30T12:03:20.673Z",
+  "heartbeatAt": "2026-11-30T11:35:43.048Z",
+  "expiresAt": "2026-11-30T12:20:43.048Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -33,9 +33,9 @@
   },
   "branch": "work/dynamic-floor-gravity-20261130",
   "checkpoint": {
-    "evidence": "Executor became unavailable after all source was safely published. First PR1640 exact9ac native/browser/wind/publication/site review verified; full canonical health still running. Complete continuation f633ce72/treef74f5ba2 preserved in stacked draftPR1641:36 structural+187 control tests and actual occupied browser/CLI/adverse/rendered proofs pass. This renewal is exact-CAS connector-only runtime maintenance, not canonical CLI or publication preflight.",
-    "next": "Await exact9ac full CI and hosted canonical all-three lease preflight; inspect fresh reports and merge only if all conditions hold. Then reconcile1641 with verified main and require its own exact-head CI/publication admission. Keep unadmitted rendering/engineering holds explicit.",
-    "blocker": "No usable executor. Local CLI and additional rendered/PDF inspection unavailable; do not infer acceptance from this lease or old CI."
+    "evidence": "Exact9ac/base140 remain unchanged; native/browser/wind/publication/site proof verified, canonical health still active. Historical accepted health cost75m confirmed, not evidence of current success. Source continuation1641 safely remote86edfdff/tree0cf5c0b7: prior36structural+187control and actual occupied UI proofs apply to unchanged engineering tree; added byte-bound PDF review helper uses existing locked dependencies and awaits hosted execution. Exact-CAS connector-only renewal after executor loss; no postoutage localCLI or test claim.",
+    "next": "Inspect complete9ac CI and real hosted all-three publication preflight, then expected-head merge and readback. Reconcile1641 onto verified main without changing tested engineering bytes; bind root lease and require its independent parallel CI, actual review images and canonical preflight.",
+    "blocker": "Executor unavailable; source/reviews safely remote. Hosted reviewer and preflight routes must actually complete before admission."
   },
   "pr": 1640
 }
