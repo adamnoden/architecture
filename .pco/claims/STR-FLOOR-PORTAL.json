@@ -9,8 +9,8 @@
     "label": "ovid-dynamic-20261130"
   },
   "claimedAt": "2026-11-30T08:58:37.778Z",
-  "heartbeatAt": "2026-11-30T12:20:33.323Z",
-  "expiresAt": "2026-11-30T13:20:33.323Z",
+  "heartbeatAt": "2026-11-30T12:35:07.249Z",
+  "expiresAt": "2026-11-30T13:35:07.249Z",
   "predecessor": {
     "leaseId": "e1e9447c-6f00-4845-8782-04d4f8b385fd",
     "generation": 72,
@@ -33,9 +33,9 @@
   },
   "branch": "work/occupied-plan-editing-20261130",
   "checkpoint": {
-    "evidence": "PR1640 merged verified main077cb9ea. Continuation1641 now reconciled exact1519cb69/treeca322, base077, all4 workflows active. Actual hosted steel-only occupied drag/adverse/undo/CLI, wet-beam browser, owner feedback and publication passed. Byte-bound PDF pages22779ad displayed/hash-verified/reviewed; comment7277976934. Independent171-origin/544cut/119couple arithmetic,42reaction/moment and28quadrature-deflection cases verified; comment7278128353. Remote source and review records survive executor and tool-host resets. Exact-CAS connector-only renewal, no localCLI claim.",
-    "next": "Finish actual exact1519 fullhealth/native/ground/finite/editor/wind, inspect real hosted STR73 canonical preflight with fresh head/base/time, expected-head merge then readback and handoff release.",
-    "blocker": "Local executor unavailable; long actual hosted suites still running, no failures observed. Fixed support/beam topology; missing exterior/roof/coupled/local/ground and adoption gates stay open."
+    "evidence": "Exact1519cb69/treeca322/base077 unchanged. All96wind, all browser editor, owner-feedback, native adapters, ground/saved editor, finite joint/saved room and publication/rendered page review completed success. Actual PDF hash/PNG review comment7277976934; independent171-origin/42statics/28quadrature checks7278128353; hosted native/editor/ground checkpoint7278465928. Only fullhealth141835489807 remains active, then strict aggregate and canonical preflight. First merged branch auto-deleted (repo policy confirmed), source retained via main/PR. Exact-CAS connector-only renewal, no localCLI claim.",
+    "next": "Inspect complete exact1519 fullhealth and strict gates; read fresh real hosted STR73 merge-check report, verify live head/base/lease, expected-head merge, source readback and own handoff release.",
+    "blocker": "Local executor remains unavailable (rechecked after host reset); fullhealth is still running without observed failure. Ground/beam topology and missing exterior/roof/coupled/local/ground/adoption proof remain open; no canonical node closes."
   },
   "pr": 1641
 }
