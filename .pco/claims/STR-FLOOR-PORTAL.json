@@ -9,8 +9,8 @@
     "label": "structural-junctions-20261201"
   },
   "claimedAt": "2026-12-01T09:16:43.866Z",
-  "heartbeatAt": "2026-12-01T10:45:45.882Z",
-  "expiresAt": "2026-12-01T11:30:45.882Z",
+  "heartbeatAt": "2026-12-01T11:06:40.630Z",
+  "expiresAt": "2026-12-01T11:51:40.630Z",
   "predecessor": {
     "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
     "generation": 74,
@@ -35,9 +35,9 @@
   },
   "branch": "work/remaining-gravity-interfaces-20261201",
   "checkpoint": {
-    "evidence": "PR #1643 head 55412b3 frozen and remotely saved. 34 focused tests, 96 wind cases, both browser workflows and four specialist validation jobs pass; final-head publication bytes/images reviewed. Rear-gap rejection and north-only widening screen recorded in PR comments.",
-    "next": "Observe long full repository health job 142549819713 and aggregate/preflight, fresh canonical merge-check, then integrate and reconcile parent #1103 and cleanup.",
-    "blocker": "Health job still executing npm run check after 50 minutes; no completed failure reported. Rear joint, wall tails and wider house adoption remain unaccepted."
+    "evidence": "Frozen remote PR #1643 head 55412b3. Focused 34/34 and independent current-source 19-junction/2-tail per-origin audit recorded in PR; 96 wind cases, both browser workflows and four specialist CI jobs pass; byte-bound publication provenance review recorded.",
+    "next": "Wait for full health job 142549819713 and aggregate/preflight; fresh exact-head merge-check, merge, parent #1103 reconciliation, canonical handoff release and verified cleanup.",
+    "blocker": "Long full health suite remains running after 75 minutes; no completed failure yet. Rear joint redesign and broader STR obligations remain explicit."
   },
   "pr": 1643
 }
