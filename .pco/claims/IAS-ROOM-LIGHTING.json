@@ -9,9 +9,9 @@
     "label": "water-20261201"
   },
   "claimedAt": "2026-12-01T17:23:22.703Z",
-  "heartbeatAt": "2026-12-01T17:57:58.082Z",
-  "expiresAt": "2026-12-01T18:42:58.082Z",
-  "branch": "work/water-development-20261201",
+  "heartbeatAt": "2026-12-01T18:03:53.078Z",
+  "expiresAt": "2026-12-01T18:48:53.078Z",
+  "branch": "work/mvb-chat-7319132547",
   "predecessor": {
     "leaseId": "3f50f982-ff82-4b41-bca6-a8d9d12e9019",
     "generation": 15,
@@ -34,10 +34,10 @@
       "blocker": "Executor unavailable: this is documented connector-only exact-CAS release with verified readback, not a CLI release or local cleanup. Temporary IAS worktrees/symlinks could not be cleaned after outage; no local cleanup claim."
     }
   },
-  "pr": 1646,
+  "pr": 1645,
   "checkpoint": {
-    "evidence": "Draft PR1646 frozen f73ca53e/tree5248b62e; actual14/14 focused installation+circuit tests passed209.05s; strict owningproducer, TypeScript, sourceaudit0, diff and actualSVG rasterinspection passed. Source and saved design/stages are frozen for coordinator integration.",
-    "next": "Keep own current binding until coordinator confirms combined PR1645 branch pushed; then renew to integration branch/PR and run own canonical publication preflight on its exact validated head.",
-    "blocker": "Combined-tree reconciliation/CI pending. Whole-cut raw-to-dressed transfer and actual installation remain unqualified; no packet closure."
+    "evidence": "Combined PR1645 pushed ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44ea32a29b4699cabe63db67f5191d9cf8d preserving original IAS PR1646/f73ca53e and HAD9cf/STR87e as parents. Own frozen IAS14/14 focused tests209.05s plus strict producer/type/sourceaudit0/render proof retained; coordinator reports combined sourceaudit0/savedidentity/strictproducers/rearCLIAPI4of4.",
+    "next": "Observe exact combined-head CI, then own canonical IAS publication preflight on detached ddda60 and coordinate expected-head merge with root. Keep original1646/f73 provenance.",
+    "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
   }
 }
