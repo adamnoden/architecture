@@ -20,8 +20,8 @@
 <text x="132" y="55" class="text-note" text-anchor="start" data-entity="stability-ratio-portal-garden">28.3%</text>
 <text x="14" y="61" class="text-note" text-anchor="start" data-entity="stability-member-rear-wet">B3 rear-wet</text>
 <text x="93" y="61" class="text-note" text-anchor="start" data-entity="stability-moment-rear-wet">38.4</text>
-<text x="111" y="61" class="text-note" text-anchor="start" data-entity="stability-capacity-rear-wet">249.1</text>
-<text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.4%</text>
+<text x="111" y="61" class="text-note" text-anchor="start" data-entity="stability-capacity-rear-wet">247.7</text>
+<text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.5%</text>
 <text x="14" y="67" class="text-note" text-anchor="start" data-entity="stability-member-entrance-west">B4 entrance-west</text>
 <text x="93" y="67" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-west">31.6</text>
 <text x="111" y="67" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-west">232.3</text>
@@ -52,8 +52,8 @@
 <text x="132" y="103" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-midlanding">10.0%</text>
 <text x="14" y="109" class="text-note" text-anchor="start" data-entity="stability-member-study-north-cap">B11 study-north-cap</text>
 <text x="93" y="109" class="text-note" text-anchor="start" data-entity="stability-moment-study-north-cap">18.1</text>
-<text x="111" y="109" class="text-note" text-anchor="start" data-entity="stability-capacity-study-north-cap">254.6</text>
-<text x="132" y="109" class="text-note" text-anchor="start" data-entity="stability-ratio-study-north-cap">7.1%</text>
+<text x="111" y="109" class="text-note" text-anchor="start" data-entity="stability-capacity-study-north-cap">253.2</text>
+<text x="132" y="109" class="text-note" text-anchor="start" data-entity="stability-ratio-study-north-cap">7.2%</text>
 <text x="14" y="115" class="text-note" text-anchor="start" data-entity="stability-member-east-arch-lintel">B12 east-arch-lintel</text>
 <text x="93" y="115" class="text-note" text-anchor="start" data-entity="stability-moment-east-arch-lintel">22.7</text>
 <text x="111" y="115" class="text-note" text-anchor="start" data-entity="stability-capacity-east-arch-lintel">40.1</text>
@@ -64,7 +64,7 @@
 <text x="132" y="121" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-west-upper-lintel">24.5%</text>
 <text x="14" y="127" class="text-note" text-anchor="start" data-entity="stability-member-service-spine-bridge">B14 service-spine-bridge</text>
 <text x="93" y="127" class="text-note" text-anchor="start" data-entity="stability-moment-service-spine-bridge">4.9</text>
-<text x="111" y="127" class="text-note" text-anchor="start" data-entity="stability-capacity-service-spine-bridge">278.9</text>
+<text x="111" y="127" class="text-note" text-anchor="start" data-entity="stability-capacity-service-spine-bridge">275.4</text>
 <text x="132" y="127" class="text-note" text-anchor="start" data-entity="stability-ratio-service-spine-bridge">1.8%</text>
 <text x="14" y="147" class="text-note" text-anchor="start" data-entity="stability-method-1">MEd and Mb in kNm. Bearing-only ends; kL = 1.4L + 2h.</text>
 <text x="14" y="154" class="text-note" text-anchor="start" data-entity="stability-method-2">Top-flange load; C1 = 1; no floor or grout restraint credited.</text>

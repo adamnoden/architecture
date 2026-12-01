@@ -25,7 +25,8 @@ export interface GravityCouple {
 export interface GravityPad {
   readonly id: string; readonly permanentKn?: number; readonly atXYMm: XY
   readonly receiver?: { readonly memberId: string; readonly end: 0 | 1
-    readonly rectXYXYMm: readonly number[]; readonly beamContactXYXYMm: readonly number[]; readonly sourcePlanGeometryScreen: boolean }
+    readonly rectXYXYMm: readonly number[]; readonly beamContactXYXYMm: readonly number[]; readonly sourcePlanGeometryScreen: boolean
+    readonly coreWallId?: string }
 }
 const EPS = 1e-7
 const total = (rows: readonly { permanentKn: number; variableKn: number; atXYMm: XY }[]) => ({
@@ -76,7 +77,8 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   for (const p of pads) if (p.receiver && (!finiteRect(p.receiver.rectXYXYMm) || !finiteRect(p.receiver.beamContactXYXYMm)
     || ![0, 1].includes(p.receiver.end) || typeof p.receiver.sourcePlanGeometryScreen !== 'boolean')) throw new TypeError(`Invalid finite pad interface ${p.id}`)
   const locatedPadInterfaces: Array<{ padId: string; memberId: string; end: number; reactionXYMm: XY; rectXYXYMm: readonly number[];
-    beamContactXYXYMm: readonly number[]; planContactContained: boolean; completePadDemand: false; belowPadLoadPathAccepted: false; receiverResistanceAccepted: false }> = []
+    beamContactXYXYMm: readonly number[]; coreWallId?: string; fullFlangeWidthMm: number; contactWidthMm: number;
+    planContactContained: boolean; completePadDemand: false; belowPadLoadPathAccepted: false; receiverResistanceAccepted: false }> = []
   type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number }
   const inbox = new Map<string, Action[]>()
   const axis = (b: GravityBeam) => b.a[0] === b.b[0] ? 1 : 0
@@ -142,6 +144,53 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     a[n] = r.crossMm[0]; b[n] = r.crossMm[1]; a[c] = b[c] = r.bearingCentreMm
     support(r.supportId, { originId, a, b, permanentKn: r.permanentKn, variableKn: r.variableKn })
   }
+  // Only previously unassigned wall portions enter this geometric cut. Existing
+  // floor/beam allocations retain priority; no mass or stiffness is invented.
+  // At a true junction the union is one terminal interface, not an arbitrary
+  // stiffness-free division between overlapping walls.
+  const receivingWalls = [
+    // Floor support extents are clipped to the floor domain. An actual wall's
+    // authored body controls junctions beyond those extents.
+    ...floor.topology.supports.filter(p => p.material === 'masonry'
+      && !g.floorSupportWalls.some(w => p.id === w.id || p.id === `${w.id}-wall`)).map(p => ({ id: p.id,
+      along: p.axis === 'x' ? 1 : 0, rect: p.axis === 'x'
+        ? [p.atMm - p.widthMm / 2, p.extentMm[0], p.atMm + p.widthMm / 2, p.extentMm[1]]
+        : [p.extentMm[0], p.atMm - p.widthMm / 2, p.extentMm[1], p.atMm + p.widthMm / 2], holes: p.openingsMm })),
+    ...g.floorSupportWalls.map(w => {
+      const along = w.a[0] === w.b[0] ? 1 : 0
+      if (w.a[1 - along] !== w.b[1 - along] || w.core.length !== 2 || w.core[0] >= w.core[1]) throw new TypeError(`Unsupported receiving wall ${w.id}`)
+      const lo = Math.min(w.a[along], w.b[along]), hi = Math.max(w.a[along], w.b[along])
+      return { id: w.id, along, rect: along === 0 ? [lo, w.core[0], hi, w.core[1]] : [w.core[0], lo, w.core[1], hi], holes: w.holes }
+    }),
+  ]
+  if (new Set(receivingWalls.map(w => w.id)).size !== receivingWalls.length
+    || receivingWalls.some(w => !finiteRect(w.rect))) throw new TypeError('Invalid or duplicate receiving-wall footprint')
+  const locatedWallJunctions: Array<{ originId: string; receiverId: string; extentMm: readonly number[];
+    coreNormalMm: readonly number[]; receivingWallIds: string[]; permanentKn: number; atXYMm: XY;
+    openingTransferRequired: boolean; lowerPathAndResistanceAccepted: false; junctionLoadSharingAccepted: false }> = []
+  const wallJunction = (a: Action, along: number, core: readonly number[]) => {
+    const normal = 1 - along, lo = Math.min(a.a[along], a.b[along]), hi = Math.max(a.a[along], a.b[along])
+    const candidates = receivingWalls.filter(w => core[0] >= w.rect[normal] - EPS && core[1] <= w.rect[normal + 2] + EPS)
+    const edges = [lo, hi, ...candidates.flatMap(w => [w.rect[along], w.rect[along + 2],
+      ...w.holes.flatMap(h => w.along === along ? [...h] : [])])]
+    const stops = [...new Set(edges.filter(v => v >= lo && v <= hi))].sort((x, y) => x - y)
+    for (let i = 0; i < stops.length - 1; i++) {
+      const from = stops[i], to = stops[i + 1]
+      const matches = candidates.filter(w => from >= w.rect[along] - EPS && to <= w.rect[along + 2] + EPS)
+      const aa: [number, number] = [...a.a], bb: [number, number] = [...a.b]; aa[along] = from; bb[along] = to
+      const row = { ...a, a: aa, b: bb, permanentKn: a.permanentKn * (to - from) / (hi - lo), variableKn: 0 }
+      if (!matches.length) { cut(row, `${a.originId}/unassigned-junction`, false); continue }
+      const ids = matches.map(w => w.id).sort(), receiverId = `wall-junction/${ids.join('+')}`
+      // A perpendicular wall's aperture must clear the full upper-wall core;
+      // a parallel aperture is checked against this actual interval.
+      const opening = matches.some(w => w.holes.some(h => w.along === along
+        ? from < h[1] && to > h[0] : core[0] < h[1] && core[1] > h[0]))
+      cut(row, receiverId, true, opening)
+      locatedWallJunctions.push({ originId: a.originId, receiverId, extentMm: [from, to], coreNormalMm: core,
+        receivingWallIds: ids, permanentKn: row.permanentKn, atXYMm: centre(aa, bb), openingTransferRequired: opening,
+        lowerPathAndResistanceAccepted: false, junctionLoadSharingAccepted: false })
+    }
+  }
   for (const p of [...floor.units, ...floor.closures]) {
     const id = origin(`floor/${p.id}`, 'floor-body-or-closure-envelope', p.permanentKn, p.variableKn,
       [(p.rect[0] + p.rect[2]) / 2, (p.rect[1] + p.rect[3]) / 2], 'Current authored full-rectangle floor/finish/closure budgets; no hole-volume deduction')
@@ -156,7 +205,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       a[w.alongAxis] = r.extentMm[0]; b[w.alongAxis] = r.extentMm[1]
       const action = { originId: id, a, b, permanentKn: r.permanentKn, variableKn: 0 }
       if (r.collinearReceiverCandidates.length === 1) support(r.collinearReceiverCandidates[0], action)
-      else cut(action, `internal-wall/${w.id}/unassigned-junction`, false)
+      else wallJunction(action, w.alongAxis, w.coreMm)
     }
   }
   for (const b of beams) {
@@ -252,12 +301,30 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
             : [b.a[n] + 2 * b.supportPositionsMm[1] - b.spanMm, b.b[n]]
           const footprint = n === 0 ? [along[0], b.a[1] - b.section.widthMm / 2, along[1], b.a[1] + b.section.widthMm / 2]
             : [b.a[0] - b.section.widthMm / 2, along[0], b.a[0] + b.section.widthMm / 2, along[1]]
-          const contained = finiteRect(footprint) && footprint.every((v, k) => Math.abs(v - c[k]) <= EPS)
+          // Explicit narrow-wall seats use the actual source core intersection,
+          // never a caller-supplied smaller flange or an assumed load spread.
+          const coreWall = r.coreWallId === undefined ? undefined : g.floorSupportWalls.find(w => w.id === r.coreWallId)
+          let coreScreen = r.coreWallId === undefined
+          if (coreWall) {
+            const wa = coreWall.a[0] === coreWall.b[0] ? 1 : 0
+            if (wa === n && coreWall.core.length === 2 && coreWall.core.every(Number.isFinite) && coreWall.core[0] < coreWall.core[1]) {
+              const caxis = 1 - n
+              footprint[caxis] = Math.max(footprint[caxis], coreWall.core[0])
+              footprint[caxis + 2] = Math.min(footprint[caxis + 2], coreWall.core[1])
+              coreScreen = r.rectXYXYMm[n] >= Math.min(coreWall.a[n], coreWall.b[n]) - EPS
+                && r.rectXYXYMm[n + 2] <= Math.max(coreWall.a[n], coreWall.b[n]) + EPS
+                && r.rectXYXYMm[caxis] >= coreWall.core[0] - EPS && r.rectXYXYMm[caxis + 2] <= coreWall.core[1] + EPS
+                && !coreWall.holes.some(h => r.rectXYXYMm[n] < h[1] && r.rectXYXYMm[n + 2] > h[0])
+            }
+          }
+          const contained = coreScreen && finiteRect(footprint) && footprint.every((v, k) => Math.abs(v - c[k]) <= EPS)
             && r.sourcePlanGeometryScreen && containsPoint(r.rectXYXYMm, [c[0], c[1]])
             && containsPoint(r.rectXYXYMm, [c[2], c[3]]) && containsPoint(c, at)
           if (!locatedPadInterfaces.some(p => p.padId === pad.id && p.memberId === id && p.end === end)) {
             locatedPadInterfaces.push({ padId: pad.id, memberId: id, end, reactionXYMm: at, rectXYXYMm: r.rectXYXYMm,
-              beamContactXYXYMm: c, planContactContained: contained, completePadDemand: false, belowPadLoadPathAccepted: false, receiverResistanceAccepted: false })
+              beamContactXYXYMm: c, ...(r.coreWallId === undefined ? {} : { coreWallId: r.coreWallId }),
+              fullFlangeWidthMm: b.section.widthMm, contactWidthMm: c[3 - n] - c[1 - n],
+              planContactContained: contained, completePadDemand: false, belowPadLoadPathAccepted: false, receiverResistanceAccepted: false })
           }
           if (contained) { cut(action, `pad/${pad.id}/beam-seat`, true); continue }
           diagnostics.add(`PAD_PLAN_CONTACT_UNRESOLVED/${pad.id}`)
@@ -287,7 +354,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   ]
   return { schema: 'str-whole-floor-known-gravity-boundary/1' as const, status: 'computed-boundary-ledger' as const,
     scope: 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
-    origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, internalUpperWallInventory: upper, audit,
+    origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit,
     unresolvedReceiverIds: [...new Set(cuts.filter(r => r.status === 'unlocated-cut').map(r => r.receiverId))],
     excludedInventory: ['FIRST exterior/court enclosure and roof cut actions', 'unquantified bearing beds, ties, core fills, fire encasement and unspecified pads',
       'permanent service/fixture loads beyond the authored finish budget', 'lower masonry/arch and foundation selfweight'],

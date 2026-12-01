@@ -6,6 +6,7 @@ import { compressionOnlyPadContact } from './portal-bearing-kernel.js'
 
 interface Beam {
   readonly id: string; readonly a: readonly [number, number]; readonly b: readonly [number, number]
+  readonly sourceAxisDomainMm: readonly [number, number]; readonly supportPositionsMm: readonly [number, number]
   readonly section: { readonly widthMm: number; readonly massKgM: number }
   readonly loads: readonly BeamLoad[]; readonly points: readonly BeamPoint[]
   readonly permanent: { readonly reactionsKn: readonly number[] }
@@ -28,7 +29,11 @@ export function calculateMasonrySpineBoundary(g: SteelPrecastGeometry, s: SteelP
   if (!receiver || !wall || !bath || !bridge || receiver.openingsMm.length !== 1 || wall.core.length !== 2
     || !wall.core.every(Number.isFinite) || wall.core[0] >= wall.core[1] || (wall.core[0] + wall.core[1]) / 2 !== receiver.atMm
     || receiver.material !== 'masonry' || receiver.opposed || bath.a[0] !== wall.core[0]) throw new TypeError('Unsupported single-sided masonry service boundary')
-  const x = receiver.atMm, [start, end] = receiver.extentMm, bridgeRange = [bridge.a[1], bridge.b[1]]
+  const x = receiver.atMm, [start, end] = receiver.extentMm, bridgeRange = bridge.sourceAxisDomainMm
+  if (![...bridgeRange, ...bridge.supportPositionsMm].every(Number.isFinite)
+    || bridgeRange[0] < bridge.a[1] || bridgeRange[0] >= bridgeRange[1] || bridgeRange[1] > bridge.b[1]
+    || bridge.supportPositionsMm[0] < 0 || bridge.supportPositionsMm[0] >= bridge.supportPositionsMm[1]
+    || bridge.supportPositionsMm[1] > bridge.b[1] - bridge.a[1]) throw new TypeError('Unsupported finite masonry bridge action domain or support axes')
   const bathRange = [bath.a[1] - s.sections.floor.widthMm / 2, bath.a[1] + s.sections.floor.widthMm / 2]
   const floorActions = (lo: number, hi: number): Action[] => receiver.loads.flatMap(r => {
     const a = Math.max(lo, r.crossMm[0]), b = Math.min(hi, r.crossMm[1])
@@ -59,7 +64,7 @@ export function calculateMasonrySpineBoundary(g: SteelPrecastGeometry, s: SteelP
   const padSelfKn = width * pad.lengthMm * pad.depthMm / 1e9 * s.layout.solidConcreteWeightKnM3
   const padSelf: Action = { id: 'bath-west-pad-selfweight', permanentKn: padSelfKn, variableKn: 0, atXYMm: [x, bath.a[1]] }
   const input = aggregate([...remainingFloor, ...upperDirect, ...upperSpanning, bridgeSelf, bathReaction, padSelf])
-  const bridgeOutputs: Action[] = [bridge.a, bridge.b].map((atXYMm, i) => ({ id: `door-pier-${i}`, atXYMm,
+  const bridgeOutputs: Action[] = bridge.supportPositionsMm.map((offset, i) => ({ id: `door-pier-${i}`, atXYMm: [x, bridge.a[1] + offset],
     permanentKn: bridge.permanent.reactionsKn[i], variableKn: bridge.variable.reactionsKn[i] }))
   const delivered = aggregate([...directFloor, ...upperDirectOutsideBridge, ...upperSpanning, ...bridgeOutputs, bathReaction, padSelf])
   // Beam-axis remapping cannot magically supply the source's transverse couple.

@@ -230,7 +230,7 @@ test('the real occupied stair, void, transfer walls and independent load cases d
   assert.equal(r.evidence.structuralAcceptance, false)
   assert.ok(r.beams.every(b => b.screen === 'within-elastic-screen'))
   const wet = r.beams.find(b => b.id === 'rear-wet')!
-  close(wet.supportSpanMm, 2815); close(wet.spanMm, 2885); assert.ok(wet.loads.some(q => q.source.startsWith('gross upper masonry')))
+  close(wet.supportSpanMm, 2815); close(wet.spanMm, 2955); assert.ok(wet.loads.some(q => q.source.startsWith('gross upper masonry')))
   close(r.rearCommonBearing.combinedUltimateReactionKn, wet.ultimate.reactionsKn[0] + r.beams.find(b => b.id === 'stair-east-north')!.ultimate.reactionsKn[1])
   assert.ok(r.rearCommonBearing.planFootprintScreen)
   assert.equal(r.rearCommonBearing.receivingCapacityAndStairLandingAccepted, false)
@@ -372,10 +372,10 @@ test('unit reactions replace floor tributary guesses and the study cap joins the
   close(beam('bath-north').floorPermanentKn, r.precastFloor.quantities.headBlockVolumeM3 * 25 + r.precastFloor.coverage.areasM2['precast-head-block-on-bath-beam'] * 2.1)
   assert.equal(beam('stair-west-upper-lintel').floorPermanentKn, 0, 'NS arrival units deliver their reaction through the header, not a second west-wall floor strip')
   assert.ok(r.beams.every(b => b.floorTributaryMm === 0 && !b.loads.some(v => v.source === 'explicit floor tributary challenge')))
-  const bridge = beam('service-spine-bridge'), a = bridge.a[1], b = bridge.b[1]
+  const bridge = beam('service-spine-bridge'), [a, b] = bridge.sourceAxisDomainMm
   const expected = receiver('service-spine-cap').loads.reduce((n, l) => n + l.permanentKn *
     Math.max(0, Math.min(b, l.crossMm[1]) - Math.max(a, l.crossMm[0])) / (l.crossMm[1] - l.crossMm[0]), 0)
-  close(bridge.floorPermanentKn, expected); close(bridge.spanMm, 1300)
+  close(bridge.floorPermanentKn, expected); close(bridge.supportSpanMm, 1300); close(bridge.spanMm, 1600)
   close(r.stair.network.permanentBalanceResidualKn, 0); close(r.stair.network.variableBalanceResidualKn, 0)
 })
 
