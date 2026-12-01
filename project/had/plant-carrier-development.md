@@ -115,9 +115,10 @@ source/method bindings reject before the native solve.
 The nominal physical results above are unchanged. The geometry still contains
 17 explicitly unqualified local interfaces and the lower carrier still requires
 capture/release before cargo transit. A low release-joint perturbation restores
-its cylinder/tool conflict; no previous clearance pass transfers. A wider RHS
-requires a correspondingly widened collar and changes the coupled response,
-rather than inheriting the old40mm result. The native solver and its202-chord
+its cylinder/tool conflict; no previous clearance pass transfers. The successful40mm RHS wall3→3.5mm edit changes actual mass and stiffness
+while retaining its outer body. A45mm outer-section trial, even with a widened
+collar, rejects because it cannot fit the actual wall/valve corridor. No extra
+space or relaxed allowance is invented. The native solver and its202-chord
 thermal mechanics are unchanged by this migration.
 
 **Receiver boundary:** the returned evidence remains

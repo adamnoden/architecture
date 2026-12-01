@@ -30,9 +30,7 @@ test('finite carrier public compiler, saved document and browser API use the sam
 
 test('saved carrier section edit recomputes actual mass and flexibility while branch, source duty and plans remain controls',async()=>{
  const document=await readPlantCarrierDocument(design),before=await compileEngineeringDocument(document),edit=structuredClone(document) as any
- edit.stages.plantCarrier.choice.sectionsMm.post=[45,3]
- // Wider steel conflicts with the existing40mm collar requirement unless its complete interface also changes.
- edit.stages.plantCarrier.choice.dimensionsMm.collarAxialWidth=45
+ edit.stages.plantCarrier.choice.sectionsMm.post=[40,3.5]
  const state=beginEngineeringEdit(document,'carrier-edit'),ticket=engineeringTicket(state,'before-edit'),transaction={schema:'current-engineering-edit/1',units:'mm',base:engineeringBase(state),operation:{kind:'replace-plant-carrier-choice',assemblyId:editablePlantCarrierId,choice:edit.stages.plantCarrier.choice}},applied=applyEngineeringEdit(state,transaction)
  assert.equal(applied.status,'applied');if(applied.status!=='applied')throw Error('Atomic carrier edit required')
  assert.deepEqual(applied.state.document,edit)
@@ -62,6 +60,8 @@ test('carrier missing, stale, unbraced and low-release cases cannot inherit curr
  assert.throws(()=>admitPlantCarrierChoice({...request.choice,capacityAccepted:true}),/Complete/)
  assert.throws(()=>admitPlantCarrierChoice({...request.choice,hangerLaw:'unbraced-axial-rods'}),/unsupported/)
  assert.throws(()=>admitPlantCarrierChoice({...request.choice,clearanceTargetMm:1}),/domain/)
+ const wide=structuredClone(request.choice) as any;wide.sectionsMm.post=[45,3];wide.dimensionsMm.collarAxialWidth=45
+ await assert.rejects(compile.plantCarrierCase({...request,choice:wide}),/No declared wall rail fits/)
  const low=await compile.plantCarrierCase({...request,choice:{...request.choice,lowerPostReleaseZMm:1600}})
  assert.ok(low.geometryCheck.unexpectedToolConflicts.some((v:any)=>v.obstacle==='actual-cylinder'))
  assert.equal(low.evidence.installedAcceptance,false)
