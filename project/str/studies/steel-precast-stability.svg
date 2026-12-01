@@ -20,27 +20,27 @@
 <text x="132" y="55" class="text-note" text-anchor="start" data-entity="stability-ratio-portal-garden">28.3%</text>
 <text x="14" y="61" class="text-note" text-anchor="start" data-entity="stability-member-rear-wet">B3 rear-wet</text>
 <text x="93" y="61" class="text-note" text-anchor="start" data-entity="stability-moment-rear-wet">38.4</text>
-<text x="111" y="61" class="text-note" text-anchor="start" data-entity="stability-capacity-rear-wet">250.5</text>
-<text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.3%</text>
+<text x="111" y="61" class="text-note" text-anchor="start" data-entity="stability-capacity-rear-wet">249.1</text>
+<text x="132" y="61" class="text-note" text-anchor="start" data-entity="stability-ratio-rear-wet">15.4%</text>
 <text x="14" y="67" class="text-note" text-anchor="start" data-entity="stability-member-entrance-west">B4 entrance-west</text>
 <text x="93" y="67" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-west">31.6</text>
-<text x="111" y="67" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-west">235.1</text>
-<text x="132" y="67" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-west">13.4%</text>
+<text x="111" y="67" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-west">232.3</text>
+<text x="132" y="67" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-west">13.6%</text>
 <text x="14" y="73" class="text-note" text-anchor="start" data-entity="stability-member-entrance-east">B5 entrance-east</text>
 <text x="93" y="73" class="text-note" text-anchor="start" data-entity="stability-moment-entrance-east">31.9</text>
-<text x="111" y="73" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-east">235.1</text>
-<text x="132" y="73" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-east">13.6%</text>
+<text x="111" y="73" class="text-note" text-anchor="start" data-entity="stability-capacity-entrance-east">232.3</text>
+<text x="132" y="73" class="text-note" text-anchor="start" data-entity="stability-ratio-entrance-east">13.7%</text>
 <text x="14" y="79" class="text-note" text-anchor="start" data-entity="stability-member-bath-north">B6 bath-north</text>
 <text x="93" y="79" class="text-note" text-anchor="start" data-entity="stability-moment-bath-north">15.0</text>
 <text x="111" y="79" class="text-note" text-anchor="start" data-entity="stability-capacity-bath-north">259.7</text>
 <text x="132" y="79" class="text-note" text-anchor="start" data-entity="stability-ratio-bath-north">5.8%</text>
 <text x="14" y="85" class="text-note" text-anchor="start" data-entity="stability-member-stair-east-south">B7 stair-east-south</text>
 <text x="93" y="85" class="text-note" text-anchor="start" data-entity="stability-moment-stair-east-south">57.6</text>
-<text x="111" y="85" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-south">75.8</text>
-<text x="132" y="85" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-south">76.0%</text>
+<text x="111" y="85" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-south">74.9</text>
+<text x="132" y="85" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-south">76.8%</text>
 <text x="14" y="91" class="text-note" text-anchor="start" data-entity="stability-member-stair-east-north">B8 stair-east-north</text>
 <text x="93" y="91" class="text-note" text-anchor="start" data-entity="stability-moment-stair-east-north">2.3</text>
-<text x="111" y="91" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-north">133.5</text>
+<text x="111" y="91" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-east-north">131.8</text>
 <text x="132" y="91" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-east-north">1.8%</text>
 <text x="14" y="97" class="text-note" text-anchor="start" data-entity="stability-member-stair-upper-header">B9 stair-upper-header</text>
 <text x="93" y="97" class="text-note" text-anchor="start" data-entity="stability-moment-stair-upper-header">17.5</text>
@@ -56,12 +56,12 @@
 <text x="132" y="109" class="text-note" text-anchor="start" data-entity="stability-ratio-study-north-cap">7.1%</text>
 <text x="14" y="115" class="text-note" text-anchor="start" data-entity="stability-member-east-arch-lintel">B12 east-arch-lintel</text>
 <text x="93" y="115" class="text-note" text-anchor="start" data-entity="stability-moment-east-arch-lintel">22.7</text>
-<text x="111" y="115" class="text-note" text-anchor="start" data-entity="stability-capacity-east-arch-lintel">44.0</text>
-<text x="132" y="115" class="text-note" text-anchor="start" data-entity="stability-ratio-east-arch-lintel">51.5%</text>
+<text x="111" y="115" class="text-note" text-anchor="start" data-entity="stability-capacity-east-arch-lintel">40.1</text>
+<text x="132" y="115" class="text-note" text-anchor="start" data-entity="stability-ratio-east-arch-lintel">56.5%</text>
 <text x="14" y="121" class="text-note" text-anchor="start" data-entity="stability-member-stair-west-upper-lintel">B13 stair-west-upper-lintel</text>
 <text x="93" y="121" class="text-note" text-anchor="start" data-entity="stability-moment-stair-west-upper-lintel">11.1</text>
-<text x="111" y="121" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-west-upper-lintel">49.7</text>
-<text x="132" y="121" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-west-upper-lintel">22.4%</text>
+<text x="111" y="121" class="text-note" text-anchor="start" data-entity="stability-capacity-stair-west-upper-lintel">45.4</text>
+<text x="132" y="121" class="text-note" text-anchor="start" data-entity="stability-ratio-stair-west-upper-lintel">24.5%</text>
 <text x="14" y="127" class="text-note" text-anchor="start" data-entity="stability-member-service-spine-bridge">B14 service-spine-bridge</text>
 <text x="93" y="127" class="text-note" text-anchor="start" data-entity="stability-moment-service-spine-bridge">4.9</text>
 <text x="111" y="127" class="text-note" text-anchor="start" data-entity="stability-capacity-service-spine-bridge">278.9</text>

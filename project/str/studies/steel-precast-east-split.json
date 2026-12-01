@@ -1511,6 +1511,7 @@
       }
     ]
   },
+  "knownReceiverContactDemands": [],
   "beams": [
     {
       "floorTributaryMm": 0,
@@ -1530,6 +1531,10 @@
       "supports": [
         "west weather wall / arch-pier junction",
         "east weather wall / arch-pier junction"
+      ],
+      "sourceAxisDomainMm": [
+        4377.5,
+        7622.5
       ],
       "floorReceiverId": null,
       "floorPermanentKn": 0,
@@ -1709,6 +1714,10 @@
         "west weather wall / arch-pier junction",
         "east weather wall / arch-pier junction"
       ],
+      "sourceAxisDomainMm": [
+        4377.5,
+        7622.5
+      ],
       "floorReceiverId": null,
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
@@ -1877,7 +1886,7 @@
       "role": "floor",
       "a": [
         2902.5,
-        8852.5
+        8782.5
       ],
       "b": [
         2902.5,
@@ -1886,6 +1895,10 @@
       "supports": [
         "rear-west wall beside stair landing",
         "outer-north solid pier between windows"
+      ],
+      "sourceAxisDomainMm": [
+        8852.5,
+        11667.5
       ],
       "floorReceiverId": "rear-wet",
       "floorPermanentKn": 29.86067623775401,
@@ -1896,120 +1909,120 @@
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
         {
-          "fromMm": 5,
-          "toMm": 1195,
+          "fromMm": 75,
+          "toMm": 1265,
           "permanentKnM": 6.75747476172245,
           "variableKnM": 2.5990287545086344,
           "source": "precast floor rear-wet/north-west-outer/P1"
         },
         {
-          "fromMm": 1205,
-          "toMm": 2002.5,
+          "fromMm": 1275,
+          "toMm": 2072.5,
           "permanentKnM": 6.757474761722451,
           "variableKnM": 2.599028754508634,
           "source": "precast floor rear-wet/north-west-outer/P2"
         },
         {
-          "fromMm": 2012.5,
-          "toMm": 2810,
+          "fromMm": 2082.5,
+          "toMm": 2880,
           "permanentKnM": 6.757474761722451,
           "variableKnM": 2.599028754508634,
           "source": "precast floor rear-wet/north-west-outer/P3"
         },
         {
-          "fromMm": 5,
-          "toMm": 1195,
+          "fromMm": 75,
+          "toMm": 1265,
           "permanentKnM": 3.6676304057713147,
           "variableKnM": 1.4106270791428133,
           "source": "precast floor rear-wet/north-west-inner/P1"
         },
         {
-          "fromMm": 1205,
-          "toMm": 2002.5,
+          "fromMm": 1275,
+          "toMm": 2072.5,
           "permanentKnM": 3.667630405771314,
           "variableKnM": 1.410627079142813,
           "source": "precast floor rear-wet/north-west-inner/P2"
         },
         {
-          "fromMm": 2012.5,
-          "toMm": 2810,
+          "fromMm": 2082.5,
+          "toMm": 2880,
           "permanentKnM": 3.667630405771314,
           "variableKnM": 1.410627079142813,
           "source": "precast floor rear-wet/north-west-inner/P3"
         },
         {
-          "fromMm": 0,
-          "toMm": 5,
+          "fromMm": 70,
+          "toMm": 75,
           "permanentKnM": 9.226552078505652,
           "variableKnM": 2.599028754508635,
           "source": "precast floor rear-wet/closure-1"
         },
         {
-          "fromMm": 1195,
-          "toMm": 1205,
+          "fromMm": 1265,
+          "toMm": 1275,
           "permanentKnM": 9.226552078505652,
           "variableKnM": 2.599028754508635,
           "source": "precast floor rear-wet/closure-2"
         },
         {
-          "fromMm": 2002.5,
-          "toMm": 2012.5,
+          "fromMm": 2072.5,
+          "toMm": 2082.5,
           "permanentKnM": 9.226552078505652,
           "variableKnM": 2.599028754508635,
           "source": "precast floor rear-wet/closure-3"
         },
         {
-          "fromMm": 2810,
-          "toMm": 2815,
+          "fromMm": 2880,
+          "toMm": 2885,
           "permanentKnM": 9.226552078505652,
           "variableKnM": 2.599028754508635,
           "source": "precast floor rear-wet/closure-4"
         },
         {
-          "fromMm": 0,
-          "toMm": 5,
+          "fromMm": 70,
+          "toMm": 75,
           "permanentKnM": 5.007726130956987,
           "variableKnM": 1.4106270791428133,
           "source": "precast floor rear-wet/closure-25"
         },
         {
-          "fromMm": 1195,
-          "toMm": 1205,
+          "fromMm": 1265,
+          "toMm": 1275,
           "permanentKnM": 5.007726130956987,
           "variableKnM": 1.4106270791428133,
           "source": "precast floor rear-wet/closure-26"
         },
         {
-          "fromMm": 2002.5,
-          "toMm": 2012.5,
+          "fromMm": 2072.5,
+          "toMm": 2082.5,
           "permanentKnM": 5.007726130956987,
           "variableKnM": 1.4106270791428133,
           "source": "precast floor rear-wet/closure-27"
         },
         {
-          "fromMm": 2810,
-          "toMm": 2815,
+          "fromMm": 2880,
+          "toMm": 2885,
           "permanentKnM": 5.007726130956987,
           "variableKnM": 1.4106270791428133,
           "source": "precast floor rear-wet/closure-28"
         },
         {
-          "fromMm": 0,
-          "toMm": 2815,
+          "fromMm": 70,
+          "toMm": 2885,
           "permanentKnM": 0.142,
           "variableKnM": 0.04,
           "source": "precast floor rear-wet/closure-76"
         },
         {
           "fromMm": 0,
-          "toMm": 2815,
+          "toMm": 2885,
           "permanentKnM": 0.7171109999999999,
           "variableKnM": 0,
           "source": "section self weight"
         },
         {
-          "fromMm": 0,
-          "toMm": 2815,
+          "fromMm": 70,
+          "toMm": 2885,
           "permanentKnM": 12.896,
           "variableKnM": 0,
           "source": "gross upper masonry and finishes; no opening relief"
@@ -2031,115 +2044,115 @@
         "torsionCm4": 66.1,
         "areaCm2": 95.2
       },
-      "spanMm": 2815,
+      "spanMm": 2885,
       "supportSpanMm": 2815,
       "supportPositionsMm": [
-        0,
-        2815
+        70,
+        2885
       ],
       "nominalSupportAreasMm2": [
-        42000,
+        35644,
         42000
       ],
       "permanent": {
         "reactionsKn": [
-          34.085480659835355,
-          34.09610304291866
+          34.1363025584144,
+          34.09547891433961
         ],
-        "totalKn": 68.18158370275401,
+        "totalKn": 68.23178147275401,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 23.989466954856447,
-        "maxMomentAtMm": 1407.280349708007,
-        "maximumShearKn": 34.09610304291866,
-        "minimumSignedMomentKnm": -2.980232238769531e-14,
-        "maximumDeflectionMm": 0.8098481742478802,
-        "maxDeflectionAtMm": 1407.539852350074,
+        "maximumMomentKnm": 23.988588364846283,
+        "maxMomentAtMm": 1477.3061612464446,
+        "maximumShearKn": 34.09547891433961,
+        "minimumSignedMomentKnm": -0.00175692195,
+        "maximumDeflectionMm": 0.8098125864962427,
+        "maxDeflectionAtMm": 1477.5484442402972,
         "supportPositionsMm": [
-          0,
-          2815
+          70,
+          2885
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          8.986661206610962e-17
         ]
       },
       "variable": {
         "reactionsKn": [
-          5.699890585864409,
-          5.699890585864413
+          5.69989058586441,
+          5.699890585864412
         ],
         "totalKn": 11.399781171728822,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": -1.862645149230957e-15,
-        "maximumMomentKnm": 4.011297999802076,
-        "maxMomentAtMm": 1407.4999999999995,
-        "maximumShearKn": 5.699890585864413,
-        "minimumSignedMomentKnm": -7.450580596923828e-15,
-        "maximumDeflectionMm": 0.13542108844472936,
-        "maxDeflectionAtMm": 1407.4999999999995,
+        "momentResidualKnm": 0,
+        "maximumMomentKnm": 4.011297999802078,
+        "maxMomentAtMm": 1477.4999999999998,
+        "maximumShearKn": 5.699890585864412,
+        "minimumSignedMomentKnm": -5.587935447692871e-15,
+        "maximumDeflectionMm": 0.13542108844472944,
+        "maxDeflectionAtMm": 1477.4999999999995,
         "supportPositionsMm": [
-          0,
-          2815
+          70,
+          2885
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          4.368515864324773e-17
         ]
       },
       "service": {
         "reactionsKn": [
-          39.78537124569979,
-          39.795993628783066
+          39.83619314427882,
+          39.795369500204025
         ],
-        "totalKn": 79.58136487448286,
+        "totalKn": 79.63156264448286,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 1.4901161193847656e-14,
-        "maximumMomentKnm": 28.000764870982163,
-        "maxMomentAtMm": 1407.3118591702641,
-        "maximumShearKn": 39.795993628783066,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 0.9452692625809938,
-        "maxDeflectionAtMm": 1407.5341432325936,
+        "momentResidualKnm": 0,
+        "maximumMomentKnm": 27.99988629948245,
+        "maxMomentAtMm": 1477.3339679697306,
+        "maximumShearKn": 39.795369500204025,
+        "minimumSignedMomentKnm": -0.00175692195,
+        "maximumDeflectionMm": 0.9452336747760416,
+        "maxDeflectionAtMm": 1477.5415040589546,
         "supportPositionsMm": [
-          0,
-          2815
+          70,
+          2885
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          2.995553735536987e-17
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          54.56523476957435,
-          54.5795749867368
+          54.63384433265606,
+          54.578732413155095
         ],
-        "totalKn": 109.14480975631115,
+        "totalKn": 109.21257674581115,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 38.40272726521395,
-        "maxMomentAtMm": 1407.3148109369806,
-        "maximumShearKn": 54.5795749867368,
-        "minimumSignedMomentKnm": -2.980232238769531e-14,
-        "maximumDeflectionMm": 1.2964266677369305,
-        "maxDeflectionAtMm": 1407.533608275729,
+        "maximumMomentKnm": 38.401541196030315,
+        "maxMomentAtMm": 1477.3365728685264,
+        "maximumShearKn": 54.578732413155095,
+        "minimumSignedMomentKnm": -0.0023718446325,
+        "maximumDeflectionMm": 1.296378624193502,
+        "maxDeflectionAtMm": 1477.5408537524295,
         "supportPositionsMm": [
-          0,
-          2815
+          70,
+          2885
         ],
         "supportDeflectionsMm": [
           0,
-          6.390514635812239e-16
+          2.3964429884295897e-16
         ]
       },
-      "elasticStressMpa": 41.905578450961364,
-      "elasticYieldRatio": 0.1523839216398595,
+      "elasticStressMpa": 41.904284196132025,
+      "elasticYieldRatio": 0.1523792152586619,
       "deflectionComparatorMm": 7.819444444444445,
-      "deflectionRatio": 0.1208870104899317,
+      "deflectionRatio": 0.12088245929640318,
       "nominalSupportPressureMpa": [
-        1.299172256418437,
-        1.2995136901604
+        1.5327641211047036,
+        1.299493628884645
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -2153,15 +2166,19 @@
       "role": "floor",
       "a": [
         4800,
-        332.5
+        262.5
       ],
       "b": [
         4800,
-        3917.5
+        3987.5
       ],
       "supports": [
         "outer-south pier beside entrance",
         "court-south pier beside door"
+      ],
+      "sourceAxisDomainMm": [
+        332.5,
+        3917.5
       ],
       "floorReceiverId": "entrance-west",
       "floorPermanentKn": 14.933832399207645,
@@ -2172,92 +2189,92 @@
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
         {
-          "fromMm": 2392.5,
-          "toMm": 3580,
+          "fromMm": 2462.5,
+          "toMm": 3650,
           "permanentKnM": 4.923051629183439,
           "variableKnM": 1.8934813958397843,
           "source": "precast floor entrance-west/south-west-gallery/P1"
         },
         {
-          "fromMm": 2407.5,
-          "toMm": 3580,
+          "fromMm": 2477.5,
+          "toMm": 3650,
           "permanentKnM": 6.188000000000001,
           "variableKnM": 2.3800000000000003,
           "source": "precast floor entrance-west/entrance-bridge/P1"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2392.5,
+          "fromMm": 2457.5,
+          "toMm": 2462.5,
           "permanentKnM": 6.721858955231231,
           "variableKnM": 1.893481395839784,
           "source": "precast floor entrance-west/closure-14"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 6.721858955231231,
           "variableKnM": 1.893481395839784,
           "source": "precast floor entrance-west/closure-15"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 2407.5,
+          "fromMm": 2472.5,
+          "toMm": 2477.5,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-west/closure-33"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-west/closure-34"
         },
         {
-          "fromMm": 2347.5,
-          "toMm": 2387.5,
+          "fromMm": 2417.5,
+          "toMm": 2457.5,
           "permanentKnM": 1.507330000000001,
           "variableKnM": 0.4246000000000003,
           "source": "precast floor entrance-west/closure-77"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2402.5,
+          "fromMm": 2457.5,
+          "toMm": 2472.5,
           "permanentKnM": 0.6745,
           "variableKnM": 0.19,
           "source": "precast floor entrance-west/closure-78"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 3585,
+          "fromMm": 2472.5,
+          "toMm": 3655,
           "permanentKnM": 0.14200000000000002,
           "variableKnM": 0.04,
           "source": "precast floor entrance-west/closure-79"
         },
         {
-          "fromMm": 0,
-          "toMm": 85,
+          "fromMm": 70,
+          "toMm": 155,
           "permanentKnM": 0.9038300000000011,
           "variableKnM": 0.2546000000000003,
           "source": "precast floor entrance-west/closure-80"
         },
         {
-          "fromMm": 85,
-          "toMm": 2347.5,
+          "fromMm": 155,
+          "toMm": 2417.5,
           "permanentKnM": 0.6034999999999999,
           "variableKnM": 0.17,
           "source": "precast floor entrance-west/closure-81"
         },
         {
           "fromMm": 0,
-          "toMm": 3585,
+          "toMm": 3725,
           "permanentKnM": 0.7171109999999999,
           "variableKnM": 0,
           "source": "section self weight"
         },
         {
-          "fromMm": 0,
-          "toMm": 2317.5,
+          "fromMm": 70,
+          "toMm": 2387.5,
           "permanentKnM": 12.896,
           "variableKnM": 0,
           "source": "gross upper masonry and finishes; no opening relief"
@@ -2279,37 +2296,37 @@
         "torsionCm4": 66.1,
         "areaCm2": 95.2
       },
-      "spanMm": 3585,
+      "spanMm": 3725,
       "supportSpanMm": 3585,
       "supportPositionsMm": [
-        0,
-        3585
+        70,
+        3655
       ],
       "nominalSupportAreasMm2": [
-        42000,
-        42000
+        35644,
+        35644
       ],
       "permanent": {
         "reactionsKn": [
-          24.739711642175894,
-          22.651443692031755
+          24.7899094121759,
+          22.701641462031752
         ],
-        "totalKn": 47.39115533420765,
+        "totalKn": 47.49155087420765,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 21.48267681475119,
-        "maxMomentAtMm": 1738.401901281247,
-        "maximumShearKn": 24.739711642175894,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.169981083050227,
-        "maxDeflectionAtMm": 1779.5731526548898,
+        "maximumMomentKnm": 21.480919892801197,
+        "maxMomentAtMm": 1808.4019012812473,
+        "maximumShearKn": 24.739711642175898,
+        "minimumSignedMomentKnm": -0.00175692195,
+        "maximumDeflectionMm": 1.1698656489770143,
+        "maxDeflectionAtMm": 1849.572094776172,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -4.992589559228312e-17
         ]
       },
       "variable": {
@@ -2319,75 +2336,75 @@
         ],
         "totalKn": 5.555193971518142,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
+        "momentResidualKnm": 1.862645149230957e-15,
         "maximumMomentKnm": 2.266940213902519,
-        "maxMomentAtMm": 2559.770565130126,
+        "maxMomentAtMm": 2629.770565130126,
         "maximumShearKn": 4.422308093778536,
         "minimumSignedMomentKnm": 0,
         "maximumDeflectionMm": 0.1058700134270095,
-        "maxDeflectionAtMm": 1980.4959937735016,
+        "maxDeflectionAtMm": 2050.495993773502,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -3.120368474517695e-17
         ]
       },
       "service": {
         "reactionsKn": [
-          25.872597519915505,
-          27.07375178581029
+          25.922795289915502,
+          27.12394955581029
         ],
-        "totalKn": 52.946349305725796,
+        "totalKn": 53.04674484572579,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
-        "maximumMomentKnm": 23.20697105874334,
-        "maxMomentAtMm": 1796.1060092550988,
+        "momentResidualKnm": 1.4901161193847656e-14,
+        "maximumMomentKnm": 23.205214136793337,
+        "maxMomentAtMm": 1866.1060092550983,
         "maximumShearKn": 27.07375178581029,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.2744469794740334,
-        "maxDeflectionAtMm": 1795.2956969147417,
+        "minimumSignedMomentKnm": -0.0017569219500124455,
+        "maximumDeflectionMm": 1.274331539677401,
+        "maxDeflectionAtMm": 1865.295908583647,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          1.9970358236913248e-16
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          35.097939533546864,
-          37.21291112491067
+          35.16570652304687,
+          37.28067811441066
         ],
-        "totalKn": 72.31085065845754,
+        "totalKn": 72.44638463745754,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 31.59199472338277,
-        "maxMomentAtMm": 1802.433506565105,
-        "maximumShearKn": 37.21291112491067,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.736191243603541,
-        "maxDeflectionAtMm": 1796.8981386278815,
+        "maximumMomentKnm": 31.58962287875028,
+        "maxMomentAtMm": 1872.4335065651053,
+        "maximumShearKn": 37.21291112491066,
+        "minimumSignedMomentKnm": -0.0023718446325,
+        "maximumDeflectionMm": 1.7360354004372636,
+        "maxDeflectionAtMm": 1866.8984688565747,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          6.390514635812239e-16
+          -3.5946644826443846e-16
         ]
       },
-      "elasticStressMpa": 34.473614443062615,
-      "elasticYieldRatio": 0.12535859797477314,
+      "elasticStressMpa": 34.47102625393131,
+      "elasticYieldRatio": 0.12534918637793205,
       "deflectionComparatorMm": 9.958333333333334,
-      "deflectionRatio": 0.1279779393614092,
+      "deflectionRatio": 0.12796634708057583,
       "nominalSupportPressureMpa": [
-        0.8356652269892111,
-        0.886021693450254
+        0.9865813747909009,
+        1.0459173525533236
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -2401,15 +2418,19 @@
       "role": "floor",
       "a": [
         7200,
-        332.5
+        262.5
       ],
       "b": [
         7200,
-        3917.5
+        3987.5
       ],
       "supports": [
         "outer-south pier beside entrance",
         "court-south pier beside door"
+      ],
+      "sourceAxisDomainMm": [
+        332.5,
+        3917.5
       ],
       "floorReceiverId": "entrance-east",
       "floorPermanentKn": 15.669723201581029,
@@ -2420,92 +2441,92 @@
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
         {
-          "fromMm": 2392.5,
-          "toMm": 3580,
+          "fromMm": 2462.5,
+          "toMm": 3650,
           "permanentKnM": 5.535704874835309,
           "variableKnM": 2.129117259552042,
           "source": "precast floor entrance-east/south-east-gallery/P1"
         },
         {
-          "fromMm": 2407.5,
-          "toMm": 3580,
+          "fromMm": 2477.5,
+          "toMm": 3650,
           "permanentKnM": 6.188000000000001,
           "variableKnM": 2.3800000000000003,
           "source": "precast floor entrance-east/entrance-bridge/P1"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 2407.5,
+          "fromMm": 2472.5,
+          "toMm": 2477.5,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-east/closure-33"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 8.449,
           "variableKnM": 2.38,
           "source": "precast floor entrance-east/closure-34"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2392.5,
+          "fromMm": 2457.5,
+          "toMm": 2462.5,
           "permanentKnM": 7.558366271409748,
           "variableKnM": 2.129117259552042,
           "source": "precast floor entrance-east/closure-36"
         },
         {
-          "fromMm": 3580,
-          "toMm": 3585,
+          "fromMm": 3650,
+          "toMm": 3655,
           "permanentKnM": 7.558366271409748,
           "variableKnM": 2.129117259552042,
           "source": "precast floor entrance-east/closure-37"
         },
         {
-          "fromMm": 0,
-          "toMm": 85,
+          "fromMm": 70,
+          "toMm": 155,
           "permanentKnM": 0.9038300000000011,
           "variableKnM": 0.2546000000000003,
           "source": "precast floor entrance-east/closure-82"
         },
         {
-          "fromMm": 85,
-          "toMm": 2347.5,
+          "fromMm": 155,
+          "toMm": 2417.5,
           "permanentKnM": 0.6034999999999999,
           "variableKnM": 0.17,
           "source": "precast floor entrance-east/closure-83"
         },
         {
-          "fromMm": 2347.5,
-          "toMm": 2387.5,
+          "fromMm": 2417.5,
+          "toMm": 2457.5,
           "permanentKnM": 1.507330000000001,
           "variableKnM": 0.4246000000000003,
           "source": "precast floor entrance-east/closure-84"
         },
         {
-          "fromMm": 2387.5,
-          "toMm": 2402.5,
+          "fromMm": 2457.5,
+          "toMm": 2472.5,
           "permanentKnM": 0.6745,
           "variableKnM": 0.19,
           "source": "precast floor entrance-east/closure-85"
         },
         {
-          "fromMm": 2402.5,
-          "toMm": 3585,
+          "fromMm": 2472.5,
+          "toMm": 3655,
           "permanentKnM": 0.14200000000000002,
           "variableKnM": 0.04,
           "source": "precast floor entrance-east/closure-86"
         },
         {
           "fromMm": 0,
-          "toMm": 3585,
+          "toMm": 3725,
           "permanentKnM": 0.7171109999999999,
           "variableKnM": 0,
           "source": "section self weight"
         },
         {
-          "fromMm": 0,
-          "toMm": 2317.5,
+          "fromMm": 70,
+          "toMm": 2387.5,
           "permanentKnM": 12.896,
           "variableKnM": 0,
           "source": "gross upper masonry and finishes; no opening relief"
@@ -2527,37 +2548,37 @@
         "torsionCm4": 66.1,
         "areaCm2": 95.2
       },
-      "spanMm": 3585,
+      "spanMm": 3725,
       "supportSpanMm": 3585,
       "supportPositionsMm": [
-        0,
-        3585
+        70,
+        3655
       ],
       "nominalSupportAreasMm2": [
-        42000,
-        42000
+        35644,
+        35644
       ],
       "permanent": {
         "reactionsKn": [
-          24.86261669598931,
-          23.264429440591723
+          24.912814465989307,
+          23.314627210591723
         ],
-        "totalKn": 48.127046136581036,
+        "totalKn": 48.22744167658103,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 21.696866461670375,
-        "maxMomentAtMm": 1747.0470737357382,
+        "maximumMomentKnm": 21.695109539720377,
+        "maxMomentAtMm": 1817.0470737357382,
         "maximumShearKn": 24.86261669598931,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.1833515635856948,
-        "maxDeflectionAtMm": 1782.0593754251363,
+        "minimumSignedMomentKnm": -0.00175692195,
+        "maximumDeflectionMm": 1.1832361274249819,
+        "maxDeflectionAtMm": 1852.0585295786186,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          2.995553735536987e-17
         ]
       },
       "variable": {
@@ -2569,73 +2590,73 @@
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
         "maximumMomentKnm": 2.3840836819625633,
-        "maxMomentAtMm": 2561.206943742472,
+        "maxMomentAtMm": 2631.206943742472,
         "maximumShearKn": 4.657354662430656,
-        "minimumSignedMomentKnm": -1.862645149230957e-15,
-        "maximumDeflectionMm": 0.1110953375257369,
-        "maxDeflectionAtMm": 1981.9487983008148,
+        "minimumSignedMomentKnm": -2.7939677238464356e-15,
+        "maximumDeflectionMm": 0.11109533752573687,
+        "maxDeflectionAtMm": 2051.948798300815,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -9.985179118456624e-18
         ]
       },
       "service": {
         "reactionsKn": [
-          26.042629951872215,
-          27.921784103022386
+          26.092827721872215,
+          27.971981873022386
         ],
-        "totalKn": 53.964414054894604,
+        "totalKn": 54.0648095948946,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
-        "maximumMomentKnm": 23.51337212092985,
-        "maxMomentAtMm": 1807.9248060486389,
+        "momentResidualKnm": 1.4901161193847656e-14,
+        "maximumMomentKnm": 23.511615198979847,
+        "maxMomentAtMm": 1877.9248060486389,
         "maximumShearKn": 27.921784103022386,
-        "minimumSignedMomentKnm": -1.4901161193847656e-14,
-        "maximumDeflectionMm": 1.2929924372827375,
-        "maxDeflectionAtMm": 1798.265955733349,
+        "minimumSignedMomentKnm": -0.0017569219500124455,
+        "maximumDeflectionMm": 1.2928769983998447,
+        "maxDeflectionAtMm": 1868.2663866107368,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -5.991107471073974e-17
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          35.33455242340993,
-          38.39301173844481
+          35.40231941290992,
+          38.46077872794481
         ],
-        "totalKn": 73.72756416185474,
+        "totalKn": 73.86309814085473,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 32.019913134775294,
-        "maxMomentAtMm": 1814.6003045698835,
-        "maximumShearKn": 38.39301173844481,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.7620051672595933,
-        "maxDeflectionAtMm": 1799.9123110815071,
+        "maximumMomentKnm": 32.01754129014278,
+        "maxMomentAtMm": 1884.6003045698833,
+        "maximumShearKn": 38.39301173844482,
+        "minimumSignedMomentKnm": -0.002371844632536173,
+        "maximumDeflectionMm": 1.7618493258200991,
+        "maxDeflectionAtMm": 1869.9128602180572,
         "supportPositionsMm": [
-          0,
-          3585
+          70,
+          3655
         ],
         "supportDeflectionsMm": [
           0,
-          6.390514635812239e-16
+          -7.988143294765299e-17
         ]
       },
-      "elasticStressMpa": 34.940564835293316,
-      "elasticYieldRatio": 0.1270565994010666,
+      "elasticStressMpa": 34.93797664616199,
+      "elasticYieldRatio": 0.12704718780422541,
       "deflectionComparatorMm": 9.958333333333334,
-      "deflectionRatio": 0.1298402447480573,
+      "deflectionRatio": 0.1298286525589802,
       "nominalSupportPressureMpa": [
-        0.8412988672240459,
-        0.9141193271058288
+        0.9932195997337538,
+        1.0790253262244647
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -2658,6 +2679,10 @@
       "supports": [
         "service-spine solid wall",
         "east-arch-lintel bolted beam joint"
+      ],
+      "sourceAxisDomainMm": [
+        9230,
+        11661.6
       ],
       "floorReceiverId": "bath-north",
       "floorPermanentKn": 27.663813121429214,
@@ -2926,7 +2951,7 @@
       "role": "edge",
       "a": [
         2942.5,
-        2650
+        2580
       ],
       "b": [
         2942.5,
@@ -2940,6 +2965,10 @@
       "wallCoreMm": 0,
       "wallLoadedLengthMm": 0,
       "roofTributaryMm": 0,
+      "sourceAxisDomainMm": [
+        2650,
+        7257.5
+      ],
       "floorReceiverId": "stair-edge",
       "floorPermanentKn": 16.301263153068213,
       "floorVariableKn": 6.022680148137029,
@@ -2949,134 +2978,134 @@
       "receiverEccentricityAndRestraintAccepted": false,
       "loads": [
         {
-          "fromMm": 75,
-          "toMm": 1262.5,
+          "fromMm": 145,
+          "toMm": 1332.5,
           "permanentKnM": 4.936928370816561,
           "variableKnM": 1.8988186041602162,
           "source": "precast floor stair-edge/south-west-gallery/P1"
         },
         {
-          "fromMm": 1272.5,
-          "toMm": 1677.5,
+          "fromMm": 1342.5,
+          "toMm": 1747.5,
           "permanentKnM": 3.784708005172413,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/south-west-corner/P1"
         },
         {
-          "fromMm": 1687.5,
-          "toMm": 2877.5,
+          "fromMm": 1757.5,
+          "toMm": 2947.5,
           "permanentKnM": 2.7718988206896547,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/west-gallery/P1"
         },
         {
-          "fromMm": 2887.5,
-          "toMm": 4077.5,
+          "fromMm": 2957.5,
+          "toMm": 4147.5,
           "permanentKnM": 2.7718988206896547,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/west-gallery/P2"
         },
         {
-          "fromMm": 4087.5,
-          "toMm": 4607.5,
+          "fromMm": 4157.5,
+          "toMm": 4677.5,
           "permanentKnM": 2.7718988206896547,
           "variableKnM": 1.0661149310344826,
           "source": "precast floor stair-edge/west-gallery/P3"
         },
         {
-          "fromMm": 70,
-          "toMm": 75,
+          "fromMm": 140,
+          "toMm": 145,
           "permanentKnM": 6.740806044768766,
           "variableKnM": 1.8988186041602155,
           "source": "precast floor stair-edge/closure-14"
         },
         {
-          "fromMm": 1262.5,
-          "toMm": 1267.5,
+          "fromMm": 1332.5,
+          "toMm": 1337.5,
           "permanentKnM": 6.740806044768766,
           "variableKnM": 1.8988186041602155,
           "source": "precast floor stair-edge/closure-15"
         },
         {
-          "fromMm": 1267.5,
-          "toMm": 1272.5,
+          "fromMm": 1337.5,
+          "toMm": 1342.5,
           "permanentKnM": 3.784708005172413,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/closure-16"
         },
         {
-          "fromMm": 1677.5,
-          "toMm": 1682.5,
+          "fromMm": 1747.5,
+          "toMm": 1752.5,
           "permanentKnM": 3.784708005172413,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/closure-17"
         },
         {
-          "fromMm": 1682.5,
-          "toMm": 1687.5,
+          "fromMm": 1752.5,
+          "toMm": 1757.5,
           "permanentKnM": 3.784708005172413,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/closure-18"
         },
         {
-          "fromMm": 2877.5,
-          "toMm": 2887.5,
+          "fromMm": 2947.5,
+          "toMm": 2957.5,
           "permanentKnM": 3.784708005172413,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/closure-19"
         },
         {
-          "fromMm": 4077.5,
-          "toMm": 4087.5,
+          "fromMm": 4147.5,
+          "toMm": 4157.5,
           "permanentKnM": 3.784708005172413,
           "variableKnM": 1.0661149310344824,
           "source": "precast floor stair-edge/closure-20"
         },
         {
-          "fromMm": 30,
-          "toMm": 70,
+          "fromMm": 100,
+          "toMm": 140,
           "permanentKnM": 1.0458300000000011,
           "variableKnM": 0.29460000000000036,
           "source": "precast floor stair-edge/closure-68"
         },
         {
-          "fromMm": 70,
-          "toMm": 470.1999999999998,
+          "fromMm": 140,
+          "toMm": 540.1999999999998,
           "permanentKnM": 0.17750000000000002,
           "variableKnM": 0.05000000000000001,
           "source": "precast floor stair-edge/closure-69"
         },
         {
-          "fromMm": 1672.5,
-          "toMm": 1809.8000000000002,
+          "fromMm": 1742.5,
+          "toMm": 1879.8000000000002,
           "permanentKnM": 0.17750000000000002,
           "variableKnM": 0.05,
           "source": "precast floor stair-edge/closure-71"
         },
         {
-          "fromMm": 1809.8000000000002,
-          "toMm": 4607.5,
+          "fromMm": 1879.8000000000002,
+          "toMm": 4677.5,
           "permanentKnM": 0.17750000000000002,
           "variableKnM": 0.05,
           "source": "precast floor stair-edge/closure-72"
         },
         {
-          "fromMm": 724.8000000000002,
-          "toMm": 1555.1999999999998,
+          "fromMm": 794.8000000000002,
+          "toMm": 1625.1999999999998,
           "permanentKnM": 0.035500000000000004,
           "variableKnM": 0.01,
           "source": "precast floor stair-edge/closure-74"
         },
         {
-          "fromMm": 1555.1999999999998,
-          "toMm": 1672.5,
+          "fromMm": 1625.1999999999998,
+          "toMm": 1742.5,
           "permanentKnM": 0.0355,
           "variableKnM": 0.01,
           "source": "precast floor stair-edge/closure-75"
         },
         {
           "fromMm": 0,
-          "toMm": 4607.5,
+          "toMm": 4677.5,
           "permanentKnM": 0.42183000000000004,
           "variableKnM": 0,
           "source": "section self weight"
@@ -3084,13 +3113,13 @@
       ],
       "points": [
         {
-          "atMm": 1682.5,
+          "atMm": 1752.5,
           "permanentKn": 15.23273526000639,
           "variableKn": 5.002318660471754,
           "source": "reaction from stair-upper-header end 1"
         },
         {
-          "atMm": 597.5,
+          "atMm": 667.5,
           "permanentKn": 13.76425135116086,
           "variableKn": 4.88471904254982,
           "source": "reaction from study-north-cap end 1"
@@ -3111,115 +3140,115 @@
         "torsionCm4": 23.9,
         "areaCm2": 54.8
       },
-      "spanMm": 4607.5,
+      "spanMm": 4677.5,
       "supportSpanMm": 4607.5,
       "supportPositionsMm": [
-        0,
-        4607.5
+        70,
+        4677.5
       ],
       "nominalSupportAreasMm2": [
-        42000,
+        20622,
         42000
       ],
       "permanent": {
         "reactionsKn": [
-          31.639292458893227,
-          15.602539030342243
+          31.66904486350527,
+          15.602314725730194
         ],
-        "totalKn": 47.241831489235466,
+        "totalKn": 47.271359589235466,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 31.179468083488405,
-        "maxMomentAtMm": 1682.5,
-        "maximumShearKn": 31.639292458893227,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 4.469633996544965,
-        "maxDeflectionAtMm": 2155.144450138496,
+        "maximumMomentKnm": 31.178811992498176,
+        "maxMomentAtMm": 1752.5,
+        "maximumShearKn": 31.63951676350527,
+        "minimumSignedMomentKnm": -0.0010334835000000001,
+        "maximumDeflectionMm": 4.469532493300514,
+        "maxDeflectionAtMm": 2225.1486902703436,
         "supportPositionsMm": [
-          0,
-          4607.5
+          70,
+          4677.5
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          8.172130595820235e-16
         ]
       },
       "variable": {
         "reactionsKn": [
           10.74559050643499,
-          5.164127344723614
+          5.164127344723616
         ],
         "totalKn": 15.909717851158604,
-        "equilibriumResidualKn": -1.8189894035458565e-15,
+        "equilibriumResidualKn": 1.8189894035458565e-15,
         "momentResidualKnm": 0,
         "maximumMomentKnm": 10.330542079900622,
-        "maxMomentAtMm": 1682.5,
+        "maxMomentAtMm": 1752.5,
         "maximumShearKn": 10.74559050643499,
         "minimumSignedMomentKnm": 0,
         "maximumDeflectionMm": 1.4840720440580748,
-        "maxDeflectionAtMm": 2152.8278890060956,
+        "maxDeflectionAtMm": 2222.8278890060956,
         "supportPositionsMm": [
-          0,
-          4607.5
+          70,
+          4677.5
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          5.507305401531028e-16
         ]
       },
       "service": {
         "reactionsKn": [
-          42.3848829653282,
-          20.76666637506586
+          42.414635369940235,
+          20.766442070453817
         ],
-        "totalKn": 63.15154934039406,
+        "totalKn": 63.18107744039406,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
-        "maximumMomentKnm": 41.51001016338901,
-        "maxMomentAtMm": 1682.5,
-        "maximumShearKn": 42.3848829653282,
-        "minimumSignedMomentKnm": -5.960464477539062e-14,
-        "maximumDeflectionMm": 5.953704674937079,
-        "maxDeflectionAtMm": 2154.567879890452,
+        "momentResidualKnm": 1.4901161193847656e-14,
+        "maximumMomentKnm": 41.509354072398764,
+        "maxMomentAtMm": 1752.5,
+        "maximumShearKn": 42.385107269940235,
+        "minimumSignedMomentKnm": -0.0010334835000000001,
+        "maximumDeflectionMm": 5.953603166696051,
+        "maxDeflectionAtMm": 2224.5710559602285,
         "supportPositionsMm": [
-          0,
-          4607.5
+          70,
+          4677.5
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          2.0963291528408428e-15
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          58.831430579158344,
-          28.80961870804745
+          58.87159632538459,
+          28.80931589682119
         ],
-        "totalKn": 87.64104928720579,
+        "totalKn": 87.68091222220578,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 57.588095032560304,
-        "maxMomentAtMm": 1682.5,
-        "maximumShearKn": 58.831430579158344,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 8.260111968045598,
-        "maxDeflectionAtMm": 2154.5210561807417,
+        "maximumMomentKnm": 57.58720930972345,
+        "maxMomentAtMm": 1752.5,
+        "maximumShearKn": 58.831733390384585,
+        "minimumSignedMomentKnm": -0.0013952027250000003,
+        "maximumDeflectionMm": 8.259974931373195,
+        "maxDeflectionAtMm": 2224.5241460912957,
         "supportPositionsMm": [
-          0,
-          4607.5
+          70,
+          4677.5
         ],
         "supportDeflectionsMm": [
           0,
-          -4.5479683315869135e-15
+          1.7054881243450926e-15
         ]
       },
-      "elasticStressMpa": 114.22577529380085,
-      "elasticYieldRatio": 0.4153664556138213,
+      "elasticStressMpa": 114.22401846580233,
+      "elasticYieldRatio": 0.4153600671483721,
       "deflectionComparatorMm": 12.79861111111111,
-      "deflectionRatio": 0.46518365338629375,
+      "deflectionRatio": 0.46517572219437403,
       "nominalSupportPressureMpa": [
-        1.4007483471228177,
-        0.6859433025725583
+        2.854795670904111,
+        0.685936092781457
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -3233,7 +3262,7 @@
       ],
       "b": [
         2942.5,
-        8852.5
+        8922.5
       ],
       "supports": [
         "straight stair post",
@@ -3243,6 +3272,10 @@
       "wallCoreMm": 0,
       "wallLoadedLengthMm": 0,
       "roofTributaryMm": 0,
+      "sourceAxisDomainMm": [
+        7257.5,
+        8852.5
+      ],
       "floorReceiverId": "stair-edge",
       "floorPermanentKn": 5.56784705701608,
       "floorVariableKn": 2.101264787773689,
@@ -3309,7 +3342,7 @@
         },
         {
           "fromMm": 0,
-          "toMm": 1595,
+          "toMm": 1665,
           "permanentKnM": 0.42183000000000004,
           "variableKnM": 0,
           "source": "section self weight"
@@ -3331,7 +3364,7 @@
         "torsionCm4": 23.9,
         "areaCm2": 54.8
       },
-      "spanMm": 1595,
+      "spanMm": 1665,
       "supportSpanMm": 1595,
       "supportPositionsMm": [
         0,
@@ -3339,29 +3372,29 @@
       ],
       "nominalSupportAreasMm2": [
         42000,
-        42000
+        20622
       ],
       "permanent": {
         "reactionsKn": [
-          2.934232386019333,
-          3.3064335209967473
+          2.933584433981717,
+          3.336609573034364
         ],
-        "totalKn": 6.240665907016081,
+        "totalKn": 6.270194007016081,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 1.2594169669722715,
-        "maxMomentAtMm": 831.6420623228851,
-        "maximumShearKn": 3.3064335209967473,
-        "minimumSignedMomentKnm": -9.313225746154785e-16,
-        "maximumDeflectionMm": 0.024141782441150072,
-        "maxDeflectionAtMm": 805.0688229052207,
+        "maximumMomentKnm": 1.2588781513678757,
+        "maxMomentAtMm": 831.4921609397063,
+        "maximumShearKn": 3.307081473034364,
+        "minimumSignedMomentKnm": -0.0010334834999991582,
+        "maximumDeflectionMm": 0.024129788260387176,
+        "maxDeflectionAtMm": 805.0173232682187,
         "supportPositionsMm": [
           0,
           1595
         ],
         "supportDeflectionsMm": [
           0,
-          8.88275064763069e-18
+          -8.88275064763069e-18
         ]
       },
       "variable": {
@@ -3389,18 +3422,18 @@
       },
       "service": {
         "reactionsKn": [
-          3.912651110089525,
-          4.429279584700242
+          3.912003158051907,
+          4.45945563673786
         ],
-        "totalKn": 8.341930694789768,
+        "totalKn": 8.371458794789767,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 1.6847653908535347,
-        "maxMomentAtMm": 833.0974925903521,
-        "maximumShearKn": 4.429279584700242,
-        "minimumSignedMomentKnm": -1.862645149230957e-15,
-        "maximumDeflectionMm": 0.032288248408056094,
-        "maxDeflectionAtMm": 805.3741176333062,
+        "maximumMomentKnm": 1.6842256198007608,
+        "maxMomentAtMm": 832.9858636965769,
+        "maximumShearKn": 4.4299275367378605,
+        "minimumSignedMomentKnm": -0.0010334835000019521,
+        "maximumDeflectionMm": 0.0322762527594424,
+        "maxDeflectionAtMm": 805.3357143985256,
         "supportPositionsMm": [
           0,
           1595
@@ -3412,18 +3445,18 @@
       },
       "ultimate": {
         "reactionsKn": [
-          5.428841807231389,
-          6.1479543489008535
+          5.427967071980604,
+          6.188692019151637
         ],
-        "totalKn": 11.576796156132243,
+        "totalKn": 11.616659091132242,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 2.338236283210624,
-        "maxMomentAtMm": 833.2145964065116,
-        "maximumShearKn": 6.1479543489008535,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 0.04481110593747391,
-        "maxDeflectionAtMm": 805.3987866065318,
+        "maximumMomentKnm": 2.337507488507712,
+        "maxMomentAtMm": 833.1060469145211,
+        "maximumShearKn": 6.148829084151638,
+        "minimumSignedMomentKnm": -0.0013952027250006794,
+        "maximumDeflectionMm": 0.04479491165195159,
+        "maxDeflectionAtMm": 805.3614386895717,
         "supportPositionsMm": [
           0,
           1595
@@ -3433,13 +3466,13 @@
           0
         ]
       },
-      "elasticStressMpa": 4.637883092309582,
-      "elasticYieldRatio": 0.016865029426580296,
+      "elasticStressMpa": 4.636437530689197,
+      "elasticYieldRatio": 0.01685977283886981,
       "deflectionComparatorMm": 4.430555555555555,
-      "deflectionRatio": 0.007287629734733664,
+      "deflectionRatio": 0.0072849222529149,
       "nominalSupportPressureMpa": [
-        0.12925813826741403,
-        0.14637986545002032
+        0.12923731123763343,
+        0.30010144598737454
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -3463,6 +3496,10 @@
       "wallCoreMm": 0,
       "wallLoadedLengthMm": 0,
       "roofTributaryMm": 0,
+      "sourceAxisDomainMm": [
+        338.4,
+        2942.5
+      ],
       "floorReceiverId": "stair-header",
       "floorPermanentKn": 8.317375123499994,
       "floorVariableKn": 3.061250819999999,
@@ -3711,6 +3748,10 @@
       "wallCoreMm": 0,
       "wallLoadedLengthMm": 0,
       "roofTributaryMm": 0,
+      "sourceAxisDomainMm": [
+        287.5,
+        2942.5
+      ],
       "floorReceiverId": null,
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
@@ -3895,6 +3936,10 @@
       "wallCoreMm": 0,
       "wallLoadedLengthMm": 0,
       "roofTributaryMm": 0,
+      "sourceAxisDomainMm": [
+        332.5,
+        2942.5
+      ],
       "floorReceiverId": "study-north-cap",
       "floorPermanentKn": 26.63389924159734,
       "floorVariableKn": 10.15494866624268,
@@ -4178,11 +4223,11 @@
       "role": "lintel",
       "a": [
         11661.6,
-        6000
+        5850
       ],
       "b": [
         11661.6,
-        7800
+        7950
       ],
       "supports": [
         "south pier over reserved ground node",
@@ -4192,6 +4237,10 @@
       "wallCoreMm": 140,
       "wallLoadedLengthMm": 1800,
       "roofTributaryMm": 1792.5,
+      "sourceAxisDomainMm": [
+        6000,
+        7800
+      ],
       "floorReceiverId": "outer-east",
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
@@ -4202,21 +4251,21 @@
       "loads": [
         {
           "fromMm": 0,
-          "toMm": 1800,
+          "toMm": 2100,
           "permanentKnM": 0.226611,
           "variableKnM": 0,
           "source": "section self weight"
         },
         {
-          "fromMm": 0,
-          "toMm": 1800,
+          "fromMm": 150,
+          "toMm": 1950,
           "permanentKnM": 12.896,
           "variableKnM": 0,
           "source": "gross upper masonry and finishes; no opening relief"
         },
         {
-          "fromMm": 0,
-          "toMm": 1800,
+          "fromMm": 150,
+          "toMm": 1950,
           "permanentKnM": 5.3775,
           "variableKnM": 2.68875,
           "source": "authored roof action challenge; not inherited roof reactions"
@@ -4224,7 +4273,7 @@
       ],
       "points": [
         {
-          "atMm": 500,
+          "atMm": 650,
           "permanentKn": 30.713898659856458,
           "variableKn": 5.426607657119638,
           "source": "reaction from bath-north end 1"
@@ -4245,56 +4294,56 @@
         "torsionCm4": 7.02,
         "areaCm2": 29.4
       },
-      "spanMm": 1800,
+      "spanMm": 2100,
       "supportSpanMm": 1800,
       "supportPositionsMm": [
-        0,
-        1800
+        150,
+        1950
       ],
       "nominalSupportAreasMm2": [
-        42000,
-        42000
+        30540,
+        30540
       ],
       "permanent": {
         "reactionsKn": [
-          38.83236004322966,
-          25.1817384166268
+          38.86635169322966,
+          25.215730066626794
         ],
-        "totalKn": 64.01409845985646,
-        "equilibriumResidualKn": 7.275957614183426e-15,
+        "totalKn": 64.08208175985646,
+        "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 17.103666146614835,
-        "maxMomentAtMm": 500,
-        "maximumShearKn": 38.83236004322966,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 1.207845611419296,
-        "maxDeflectionAtMm": 848.2378631702854,
+        "maximumMomentKnm": 17.10111677286483,
+        "maxMomentAtMm": 650,
+        "maximumShearKn": 38.832360043229656,
+        "minimumSignedMomentKnm": -0.0025493737500086426,
+        "maximumDeflectionMm": 1.2076128141073235,
+        "maxDeflectionAtMm": 998.2293961698151,
         "supportPositionsMm": [
-          0,
-          1800
+          150,
+          1950
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -6.627502544960978e-16
         ]
       },
       "variable": {
         "reactionsKn": [
           6.339091641253074,
-          3.927266015866566
+          3.9272660158665658
         ],
         "totalKn": 10.26635765711964,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
         "maximumMomentKnm": 2.833452070626537,
-        "maxMomentAtMm": 500,
+        "maxMomentAtMm": 650,
         "maximumShearKn": 6.339091641253074,
         "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 0.19555179565640235,
-        "maxDeflectionAtMm": 843.4253862069036,
+        "maximumDeflectionMm": 0.19555179565640232,
+        "maxDeflectionAtMm": 993.4253862069036,
         "supportPositionsMm": [
-          0,
-          1800
+          150,
+          1950
         ],
         "supportDeflectionsMm": [
           0,
@@ -4303,57 +4352,57 @@
       },
       "service": {
         "reactionsKn": [
-          45.17145168448273,
-          29.109004432493364
+          45.20544333448272,
+          29.14299608249336
         ],
-        "totalKn": 74.2804561169761,
+        "totalKn": 74.34843941697609,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 19.937118217241366,
-        "maxMomentAtMm": 500,
-        "maximumShearKn": 45.17145168448273,
-        "minimumSignedMomentKnm": -7.450580596923828e-15,
-        "maximumDeflectionMm": 1.4033917151582052,
-        "maxDeflectionAtMm": 847.5673635641199,
+        "maximumMomentKnm": 19.934568843491363,
+        "maxMomentAtMm": 650,
+        "maximumShearKn": 45.171451684482726,
+        "minimumSignedMomentKnm": -0.0025493737500086426,
+        "maximumDeflectionMm": 1.403158937976874,
+        "maxDeflectionAtMm": 997.5599830861761,
         "supportPositionsMm": [
-          0,
-          1800
+          150,
+          1950
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          -2.7614593937337406e-16
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          61.932323520239656,
-          39.88624588624602
+          61.97821224773965,
+          39.93213461374604
         ],
-        "totalKn": 101.81856940648568,
+        "totalKn": 101.91034686148568,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": 0,
-        "maximumMomentKnm": 27.340127403869825,
-        "maxMomentAtMm": 500,
-        "maximumShearKn": 61.932323520239656,
-        "minimumSignedMomentKnm": -7.450580596923828e-15,
-        "maximumDeflectionMm": 1.923910861133926,
-        "maxDeflectionAtMm": 847.5042197470761,
+        "momentResidualKnm": 1.4901161193847656e-14,
+        "maximumMomentKnm": 27.33668574930733,
+        "maxMomentAtMm": 650,
+        "maximumShearKn": 61.93232352023965,
+        "minimumSignedMomentKnm": -0.00344165456251055,
+        "maximumDeflectionMm": 1.9235966145164165,
+        "maxDeflectionAtMm": 997.4969431487425,
         "supportPositionsMm": [
-          0,
-          1800
+          150,
+          1950
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          2.2091675149869924e-16
         ]
       },
-      "elasticStressMpa": 131.95994984480637,
-      "elasticYieldRatio": 0.47985436307202317,
+      "elasticStressMpa": 131.94333834345008,
+      "elasticYieldRatio": 0.47979395761254573,
       "deflectionComparatorMm": 5,
-      "deflectionRatio": 0.280678343031641,
+      "deflectionRatio": 0.2806317875953748,
       "nominalSupportPressureMpa": [
-        1.4745791314342775,
-        0.9496725211010959
+        2.0294110100766094,
+        1.3075355145299945
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -4363,11 +4412,11 @@
       "role": "lintel",
       "a": [
         338.4,
-        3900
+        3750
       ],
       "b": [
         338.4,
-        5300
+        5450
       ],
       "supports": [
         "outer-west south window pier",
@@ -4377,6 +4426,10 @@
       "wallCoreMm": 140,
       "wallLoadedLengthMm": 1400,
       "roofTributaryMm": 1792.5,
+      "sourceAxisDomainMm": [
+        3900,
+        5300
+      ],
       "floorReceiverId": "outer-west",
       "floorPermanentKn": 0,
       "floorVariableKn": 0,
@@ -4387,21 +4440,21 @@
       "loads": [
         {
           "fromMm": 0,
-          "toMm": 1400,
+          "toMm": 1700,
           "permanentKnM": 0.226611,
           "variableKnM": 0,
           "source": "section self weight"
         },
         {
-          "fromMm": 0,
-          "toMm": 1400,
+          "fromMm": 150,
+          "toMm": 1550,
           "permanentKnM": 12.896,
           "variableKnM": 0,
           "source": "gross upper masonry and finishes; no opening relief"
         },
         {
-          "fromMm": 0,
-          "toMm": 1400,
+          "fromMm": 150,
+          "toMm": 1550,
           "permanentKnM": 5.3775,
           "variableKnM": 2.68875,
           "source": "authored roof action challenge; not inherited roof reactions"
@@ -4409,7 +4462,7 @@
       ],
       "points": [
         {
-          "atMm": 432.5,
+          "atMm": 582.5,
           "permanentKn": 9.009797239944419,
           "variableKn": 2.858857159528244,
           "source": "reaction from stair-upper-header end 0"
@@ -4430,37 +4483,37 @@
         "torsionCm4": 7.02,
         "areaCm2": 29.4
       },
-      "spanMm": 1400,
+      "spanMm": 1700,
       "supportSpanMm": 1400,
       "supportPositionsMm": [
-        0,
-        1400
+        150,
+        1550
       ],
       "nominalSupportAreasMm2": [
-        42000,
-        42000
+        30540,
+        30540
       ],
       "permanent": {
         "reactionsKn": [
-          19.176491149747307,
-          15.733461490197115
+          19.210482799747307,
+          15.767453140197114
         ],
-        "totalKn": 34.90995263994442,
+        "totalKn": 34.97793593994442,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 6.690279060042281,
-        "maxMomentAtMm": 549.5477248651582,
+        "maximumMomentKnm": 6.687729686292282,
+        "maxMomentAtMm": 699.5477248651582,
         "maximumShearKn": 19.176491149747307,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 0.3039289781399136,
-        "maxDeflectionAtMm": 678.4108308400989,
+        "minimumSignedMomentKnm": -0.00254937375,
+        "maximumDeflectionMm": 0.3037878171365645,
+        "maxDeflectionAtMm": 828.4024075595805,
         "supportPositionsMm": [
-          0,
-          1400
+          150,
+          1550
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          4.142189090600611e-17
         ]
       },
       "variable": {
@@ -4470,75 +4523,75 @@
         ],
         "totalKn": 6.623107159528245,
         "equilibriumResidualKn": 0,
-        "momentResidualKnm": -4.656612873077392e-16,
+        "momentResidualKnm": -9.313225746154785e-16,
         "maximumMomentKnm": 1.4170245382257836,
-        "maxMomentAtMm": 432.5,
+        "maxMomentAtMm": 582.5,
         "maximumShearKn": 3.8577995013168405,
         "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 0.06050402446998114,
-        "maxDeflectionAtMm": 665.4772398185819,
+        "maximumDeflectionMm": 0.060504024469981134,
+        "maxDeflectionAtMm": 815.4772398185819,
         "supportPositionsMm": [
-          0,
-          1400
+          150,
+          1550
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          6.903648484334351e-18
         ]
       },
       "service": {
         "reactionsKn": [
-          23.034290651064143,
-          18.49876914840852
+          23.068282301064144,
+          18.532760798408518
         ],
-        "totalKn": 41.53305979947266,
+        "totalKn": 41.60104309947266,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": -3.725290298461914e-15,
-        "maximumMomentKnm": 8.075102762864669,
-        "maxMomentAtMm": 526.9578318339754,
+        "maximumMomentKnm": 8.07255338911467,
+        "maxMomentAtMm": 676.9578318339757,
         "maximumShearKn": 23.034290651064143,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 0.36441244575959086,
-        "maxDeflectionAtMm": 676.2638918479645,
+        "minimumSignedMomentKnm": -0.00254937375,
+        "maximumDeflectionMm": 0.36427131281695513,
+        "maxDeflectionAtMm": 826.2561698994202,
         "supportPositionsMm": [
-          0,
-          1400
+          150,
+          1550
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          8.284378181201222e-17
         ]
       },
       "ultimate": {
         "reactionsKn": [
-          31.674962304134127,
-          25.388134499083215
+          31.72085103163412,
+          25.434023226583218
         ],
-        "totalKn": 57.06309680321734,
+        "totalKn": 57.15487425821733,
         "equilibriumResidualKn": 0,
         "momentResidualKnm": 0,
-        "maximumMomentKnm": 11.109888069464757,
-        "maxMomentAtMm": 524.7968164131205,
-        "maximumShearKn": 31.674962304134127,
-        "minimumSignedMomentKnm": 0,
-        "maximumDeflectionMm": 0.5010298797891635,
-        "maxDeflectionAtMm": 676.0684954674848,
+        "maximumMomentKnm": 11.106446414902257,
+        "maxMomentAtMm": 674.7968164131205,
+        "maximumShearKn": 31.67496230413412,
+        "minimumSignedMomentKnm": -0.0034416545625000003,
+        "maximumDeflectionMm": 0.5008393539422853,
+        "maxDeflectionAtMm": 826.0608511695398,
         "supportPositionsMm": [
-          0,
-          1400
+          150,
+          1550
         ],
         "supportDeflectionsMm": [
           0,
-          0
+          8.284378181201222e-17
         ]
       },
-      "elasticStressMpa": 53.623022701074554,
-      "elasticYieldRatio": 0.19499280982208927,
+      "elasticStressMpa": 53.60641119971826,
+      "elasticYieldRatio": 0.19493240436261186,
       "deflectionComparatorMm": 3.888888888888889,
-      "deflectionRatio": 0.09370605748103765,
+      "deflectionRatio": 0.09366976615293132,
       "nominalSupportPressureMpa": [
-        0.7541657691460506,
-        0.6044793928353146
+        1.0386657181281638,
+        0.832810190785305
       ],
       "screen": "within-elastic-screen",
       "sourceBudgetScreenApplicable": true
@@ -4562,6 +4615,10 @@
       "wallCoreMm": 0,
       "wallLoadedLengthMm": 0,
       "roofTributaryMm": 0,
+      "sourceAxisDomainMm": [
+        2550,
+        3850
+      ],
       "floorReceiverId": "service-spine-wall",
       "floorPermanentKn": 6.211800184453231,
       "floorVariableKn": 2.385297496706193,
@@ -4747,6 +4804,10 @@
       "wallCoreMm": 0,
       "wallLoadedLengthMm": 0,
       "roofTributaryMm": 0,
+      "sourceAxisDomainMm": [
+        9350,
+        11225
+      ],
       "floorReceiverId": "plant-intermediate-cap",
       "floorPermanentKn": 30.176531296912795,
       "floorVariableKn": 11.54167395188862,
@@ -28500,10 +28561,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 2815,
+          "comparisonLengthMm": 2885,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 4449.2,
+          "effectiveLengthMm": 4547.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -28525,22 +28586,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 678.6089105922869,
+          "elasticCriticalMomentKnm": 656.523747851499,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.641025853284731,
-          "phi": 0.6950671992756858,
-          "reduction": 0.8982168596844633,
-          "bucklingResistanceKnm": 250.46777132301258,
-          "ultimateMomentKnm": 38.40272726521395,
-          "momentRatio": 0.15332402672952425,
+          "slenderness": 0.6517185827125048,
+          "phi": 0.7020685757059243,
+          "reduction": 0.8931618417110423,
+          "bucklingResistanceKnm": 249.05817956112415,
+          "ultimateMomentKnm": 38.401541196030315,
+          "momentRatio": 0.15418703077208418,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 54.5795749867368,
-          "shearRatio": 0.11537656593224145,
+          "ultimateShearKn": 54.578732413155095,
+          "shearRatio": 0.1153747848035605,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -28548,10 +28609,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 2815,
+          "comparisonLengthMm": 2885,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 3886.2,
+          "effectiveLengthMm": 3970.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -28573,28 +28634,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 837.7894935835609,
+          "elasticCriticalMomentKnm": 809.8601291507986,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.5769230217468904,
-          "phi": 0.6548919785800575,
-          "reduction": 0.9274070072970343,
-          "bucklingResistanceKnm": 258.607443984778,
-          "ultimateMomentKnm": 38.40272726521395,
-          "momentRatio": 0.14849815099473465,
+          "slenderness": 0.5867867723765539,
+          "phi": 0.6608732698925492,
+          "reduction": 0.923034636094961,
+          "bucklingResistanceKnm": 257.3882082750798,
+          "ultimateMomentKnm": 38.401541196030315,
+          "momentRatio": 0.14919697158383122,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 54.5795749867368,
-          "shearRatio": 0.11537656593224145,
+          "ultimateShearKn": 54.578732413155095,
+          "shearRatio": 0.1153747848035605,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": -2.980232238769531e-14,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.0023718446325,
         "floorEccentricActions": [
           {
             "partId": "north-west-outer/P1",
@@ -28849,10 +28910,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 5527.2,
+          "effectiveLengthMm": 5723.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -28874,22 +28935,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 493.3042050111625,
+          "elasticCriticalMomentKnm": 469.6859431563497,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.7518443071684514,
-          "phi": 0.77178973055174,
-          "reduction": 0.8430529228307416,
-          "bucklingResistanceKnm": 235.0853075313523,
-          "ultimateMomentKnm": 31.59199472338277,
-          "momentRatio": 0.1343852368109797,
+          "slenderness": 0.7705157900086124,
+          "phi": 0.7856231527961876,
+          "reduction": 0.8331452114878694,
+          "bucklingResistanceKnm": 232.32254222339236,
+          "ultimateMomentKnm": 31.58962287875028,
+          "momentRatio": 0.13597312846368098,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 37.21291112491067,
-          "shearRatio": 0.07866491988948697,
+          "ultimateShearKn": 37.21291112491066,
+          "shearRatio": 0.07866491988948694,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -28897,10 +28958,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 4810.2,
+          "effectiveLengthMm": 4978.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -28922,28 +28983,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 603.4535323362666,
+          "elasticCriticalMomentKnm": 573.6284792959781,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.6797722122677601,
-          "phi": 0.7208451237997959,
-          "reduction": 0.8796328767359869,
-          "bucklingResistanceKnm": 245.28562767782995,
-          "ultimateMomentKnm": 31.59199472338277,
-          "momentRatio": 0.12879676246207636,
+          "slenderness": 0.697220217474798,
+          "phi": 0.7328209488415675,
+          "reduction": 0.8710199529403915,
+          "bucklingResistanceKnm": 242.88391387742814,
+          "ultimateMomentKnm": 31.58962287875028,
+          "momentRatio": 0.1300605806883203,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 37.21291112491067,
-          "shearRatio": 0.07866491988948697,
+          "ultimateShearKn": 37.21291112491066,
+          "shearRatio": 0.07866491988948694,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": 0,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.0023718446325,
         "floorEccentricActions": [
           {
             "partId": "south-west-gallery/P1",
@@ -29110,10 +29171,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 5527.2,
+          "effectiveLengthMm": 5723.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -29135,22 +29196,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 493.3042050111625,
+          "elasticCriticalMomentKnm": 469.6859431563497,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.7518443071684514,
-          "phi": 0.77178973055174,
-          "reduction": 0.8430529228307416,
-          "bucklingResistanceKnm": 235.0853075313523,
-          "ultimateMomentKnm": 32.019913134775294,
-          "momentRatio": 0.13620550544403945,
+          "slenderness": 0.7705157900086124,
+          "phi": 0.7856231527961876,
+          "reduction": 0.8331452114878694,
+          "bucklingResistanceKnm": 232.32254222339236,
+          "ultimateMomentKnm": 32.01754129014278,
+          "momentRatio": 0.13781504361878044,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 38.39301173844481,
-          "shearRatio": 0.08115955192495422,
+          "ultimateShearKn": 38.39301173844482,
+          "shearRatio": 0.08115955192495423,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -29158,10 +29219,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 3585,
+          "comparisonLengthMm": 3725,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 4810.2,
+          "effectiveLengthMm": 4978.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 103,
@@ -29183,28 +29244,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 603.4535323362666,
+          "elasticCriticalMomentKnm": 573.6284792959781,
           "modulusMm3": 1014000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.6797722122677601,
-          "phi": 0.7208451237997959,
-          "reduction": 0.8796328767359869,
-          "bucklingResistanceKnm": 245.28562767782995,
-          "ultimateMomentKnm": 32.019913134775294,
-          "momentRatio": 0.13054133435340046,
+          "slenderness": 0.697220217474798,
+          "phi": 0.7328209488415675,
+          "reduction": 0.8710199529403915,
+          "bucklingResistanceKnm": 242.88391387742814,
+          "ultimateMomentKnm": 32.01754129014278,
+          "momentRatio": 0.1318224034643171,
           "shearAreaMm2": 2979.4800000000005,
           "plasticShearResistanceKn": 473.0559845124043,
-          "ultimateShearKn": 38.39301173844481,
-          "shearRatio": 0.08115955192495422,
+          "ultimateShearKn": 38.39301173844482,
+          "shearRatio": 0.08115955192495423,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": 0,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.002371844632536173,
         "floorEccentricActions": [
           {
             "partId": "south-east-gallery/P1",
@@ -29676,10 +29737,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 4607.5,
+          "comparisonLengthMm": 4677.5,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 6969.7,
+          "effectiveLengthMm": 7067.7,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 62.45000000000001,
@@ -29701,22 +29762,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 82.83336372500231,
+          "elasticCriticalMomentKnm": 81.47644255361189,
           "modulusMm3": 566000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 1.3707931124882484,
-          "phi": 1.3696874880899597,
-          "reduction": 0.4871228794937417,
-          "bucklingResistanceKnm": 75.82067619320088,
-          "ultimateMomentKnm": 57.588095032560304,
-          "momentRatio": 0.7595302221496733,
+          "slenderness": 1.3821606780025193,
+          "phi": 1.3833553676915722,
+          "reduction": 0.4815049149992278,
+          "bucklingResistanceKnm": 74.94624001962983,
+          "ultimateMomentKnm": 57.58720930972345,
+          "momentRatio": 0.7683802322123202,
           "shearAreaMm2": 2023.06,
           "plasticShearResistanceKn": 321.2039147863602,
-          "ultimateShearKn": 58.831430579158344,
-          "shearRatio": 0.18315913309552415,
+          "ultimateShearKn": 58.831733390384585,
+          "shearRatio": 0.18316007583380442,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -29724,10 +29785,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 4607.5,
+          "comparisonLengthMm": 4677.5,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 6048.2,
+          "effectiveLengthMm": 6132.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 62.45000000000001,
@@ -29749,28 +29810,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 98.3068051926072,
+          "elasticCriticalMomentKnm": 96.6541605876407,
           "modulusMm3": 566000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 1.2582958703185136,
-          "phi": 1.239650984426882,
-          "reduction": 0.5462607897567888,
-          "bucklingResistanceKnm": 85.02549192564418,
-          "ultimateMomentKnm": 57.588095032560304,
-          "momentRatio": 0.6773038735597295,
+          "slenderness": 1.2690077832522821,
+          "phi": 1.2516241058859645,
+          "reduction": 0.5403640157536544,
+          "bucklingResistanceKnm": 84.1076590520563,
+          "ultimateMomentKnm": 57.58720930972345,
+          "momentRatio": 0.6846844860357046,
           "shearAreaMm2": 2023.06,
           "plasticShearResistanceKn": 321.2039147863602,
-          "ultimateShearKn": 58.831430579158344,
-          "shearRatio": 0.18315913309552415,
+          "ultimateShearKn": 58.831733390384585,
+          "shearRatio": 0.18316007583380442,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": 0,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.0013952027250000003,
         "floorEccentricActions": [
           {
             "partId": "south-west-gallery/P1",
@@ -30033,10 +30094,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 1595,
+          "comparisonLengthMm": 1665,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 2752.2,
+          "effectiveLengthMm": 2850.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 62.45000000000001,
@@ -30058,22 +30119,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 296.7667728725853,
+          "elasticCriticalMomentKnm": 280.7636549661414,
           "modulusMm3": 566000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.7242140157232495,
-          "phi": 0.7517986103867005,
-          "reduction": 0.8573899011414653,
-          "bucklingResistanceKnm": 133.45273811266907,
-          "ultimateMomentKnm": 2.338236283210624,
-          "momentRatio": 0.017521081367671453,
+          "slenderness": 0.7445675741510231,
+          "phi": 0.7664693147846011,
+          "reduction": 0.8468664716057492,
+          "bucklingResistanceKnm": 131.81476630543486,
+          "ultimateMomentKnm": 2.337507488507712,
+          "momentRatio": 0.017733274913156176,
           "shearAreaMm2": 2023.06,
           "plasticShearResistanceKn": 321.2039147863602,
-          "ultimateShearKn": 6.1479543489008535,
-          "shearRatio": 0.01914034688210445,
+          "ultimateShearKn": 6.148829084151638,
+          "shearRatio": 0.019143070184064723,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -30081,10 +30142,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 1595,
+          "comparisonLengthMm": 1665,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 2433.2,
+          "effectiveLengthMm": 2517.2,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 62.45000000000001,
@@ -30106,28 +30167,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 362.407545971207,
+          "elasticCriticalMomentKnm": 342.7528083491399,
           "modulusMm3": 566000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.6553539879978859,
-          "phi": 0.7044684965539156,
-          "reduction": 0.8914305498552395,
-          "bucklingResistanceKnm": 138.75116508496802,
-          "ultimateMomentKnm": 2.338236283210624,
-          "momentRatio": 0.01685201188601726,
+          "slenderness": 0.6738823032678932,
+          "phi": 0.7168540010521571,
+          "reduction": 0.8825057244679724,
+          "bucklingResistanceKnm": 137.3620160134399,
+          "ultimateMomentKnm": 2.337507488507712,
+          "momentRatio": 0.01701713149200579,
           "shearAreaMm2": 2023.06,
           "plasticShearResistanceKn": 321.2039147863602,
-          "ultimateShearKn": 6.1479543489008535,
-          "shearRatio": 0.01914034688210445,
+          "ultimateShearKn": 6.148829084151638,
+          "shearRatio": 0.019143070184064723,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": 0,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.0013952027250006794,
         "floorEccentricActions": [
           {
             "partId": "west-gallery/P3",
@@ -31076,9 +31137,57 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 1800,
+          "comparisonLengthMm": 2100,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
+          "effectiveLengthMm": 3346.4,
+          "classification": {
+            "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
+            "flangeOutstandMm": 40.599999999999994,
+            "clearWebMm": 169.39999999999998,
+            "flangeRatio": 4.365591397849461,
+            "webRatio": 31.370370370370363,
+            "strengthColumnMpa": 275,
+            "flangeLimits": [
+              8,
+              9,
+              12
+            ],
+            "webLimits": [
+              66,
+              76,
+              114
+            ],
+            "flangeClass": 1,
+            "webClass": 1,
+            "sectionClass": 1
+          },
+          "elasticCriticalMomentKnm": 50.902888497160816,
+          "modulusMm3": 234000,
+          "curve": "b",
+          "alpha": 0.34,
+          "beta": 0.75,
+          "plateau": 0.4,
+          "slenderness": 1.124353981231253,
+          "phi": 1.0972046299757765,
+          "reduction": 0.6238687419477751,
+          "bucklingResistanceKnm": 40.14595354433933,
+          "ultimateMomentKnm": 27.33668574930733,
+          "momentRatio": 0.6809325308244388,
+          "shearAreaMm2": 1238.1,
+          "plasticShearResistanceKn": 196.57477627801083,
+          "ultimateShearKn": 61.93232352023965,
+          "shearRatio": 0.31505732674801723,
+          "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
+          "screen": "within-buckling-comparison",
+          "installedRestraintAndMemberAcceptance": false
+        },
+        "positiveBottomConnectionControl": {
+          "endConnection": "positive-bottom-flange",
+          "loading": "top-flange",
+          "comparisonLengthMm": 2100,
+          "uniformMomentFactor": 1,
+          "lengthFactor": 1.2,
           "effectiveLengthMm": 2926.4,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
@@ -31111,66 +31220,18 @@
           "phi": 1.0012121862421068,
           "reduction": 0.6837257102830768,
           "bucklingResistanceKnm": 43.997749456715994,
-          "ultimateMomentKnm": 27.340127403869825,
-          "momentRatio": 0.6213983156289945,
+          "ultimateMomentKnm": 27.33668574930733,
+          "momentRatio": 0.6213200922060923,
           "shearAreaMm2": 1238.1,
           "plasticShearResistanceKn": 196.57477627801083,
-          "ultimateShearKn": 61.932323520239656,
-          "shearRatio": 0.3150573267480173,
+          "ultimateShearKn": 61.93232352023965,
+          "shearRatio": 0.31505732674801723,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "positiveBottomConnectionControl": {
-          "endConnection": "positive-bottom-flange",
-          "loading": "top-flange",
-          "comparisonLengthMm": 1800,
-          "uniformMomentFactor": 1,
-          "lengthFactor": 1.2,
-          "effectiveLengthMm": 2566.4,
-          "classification": {
-            "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
-            "flangeOutstandMm": 40.599999999999994,
-            "clearWebMm": 169.39999999999998,
-            "flangeRatio": 4.365591397849461,
-            "webRatio": 31.370370370370363,
-            "strengthColumnMpa": 275,
-            "flangeLimits": [
-              8,
-              9,
-              12
-            ],
-            "webLimits": [
-              66,
-              76,
-              114
-            ],
-            "flangeClass": 1,
-            "webClass": 1,
-            "sectionClass": 1
-          },
-          "elasticCriticalMomentKnm": 73.72561567683557,
-          "modulusMm3": 234000,
-          "curve": "b",
-          "alpha": 0.34,
-          "beta": 0.75,
-          "plateau": 0.4,
-          "slenderness": 0.934254227312104,
-          "phi": 0.9181348291120088,
-          "reduction": 0.7395760409649447,
-          "bucklingResistanceKnm": 47.59171823609418,
-          "ultimateMomentKnm": 27.340127403869825,
-          "momentRatio": 0.5744723749674311,
-          "shearAreaMm2": 1238.1,
-          "plasticShearResistanceKn": 196.57477627801083,
-          "ultimateShearKn": 61.932323520239656,
-          "shearRatio": 0.3150573267480173,
-          "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
-          "screen": "within-buckling-comparison",
-          "installedRestraintAndMemberAcceptance": false
-        },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": -7.450580596923828e-15,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.00344165456251055,
         "floorEccentricActions": [],
         "floorPermanentTorqueKnm": 0,
         "floorVariableTorqueKnm": 0,
@@ -31216,10 +31277,10 @@
         "bearingOnly": {
           "endConnection": "bearing-only",
           "loading": "top-flange",
-          "comparisonLengthMm": 1400,
+          "comparisonLengthMm": 1700,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.4,
-          "effectiveLengthMm": 2366.3999999999996,
+          "effectiveLengthMm": 2786.4,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 40.599999999999994,
@@ -31241,22 +31302,22 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 83.13422183198058,
+          "elasticCriticalMomentKnm": 65.49227765853692,
           "modulusMm3": 234000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.8798008103060129,
-          "phi": 0.871834687432691,
-          "reduction": 0.7718561078024118,
-          "bucklingResistanceKnm": 49.6689405370852,
-          "ultimateMomentKnm": 11.109888069464757,
-          "momentRatio": 0.2236787809309036,
+          "slenderness": 0.9912409344459234,
+          "phi": 0.9689704301512673,
+          "reduction": 0.7050209495633134,
+          "bucklingResistanceKnm": 45.368098104399216,
+          "ultimateMomentKnm": 11.106446414902257,
+          "momentRatio": 0.2448074060619547,
           "shearAreaMm2": 1238.1,
           "plasticShearResistanceKn": 196.57477627801083,
-          "ultimateShearKn": 31.674962304134127,
-          "shearRatio": 0.1611344186872532,
+          "ultimateShearKn": 31.67496230413412,
+          "shearRatio": 0.16113441868725317,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
@@ -31264,10 +31325,10 @@
         "positiveBottomConnectionControl": {
           "endConnection": "positive-bottom-flange",
           "loading": "top-flange",
-          "comparisonLengthMm": 1400,
+          "comparisonLengthMm": 1700,
           "uniformMomentFactor": 1,
           "lengthFactor": 1.2,
-          "effectiveLengthMm": 2086.4,
+          "effectiveLengthMm": 2446.4,
           "classification": {
             "basis": "SCI P362 Table 5.1; rounded tabular limits; pure bending",
             "flangeOutstandMm": 40.599999999999994,
@@ -31289,28 +31350,28 @@
             "webClass": 1,
             "sectionClass": 1
           },
-          "elasticCriticalMomentKnm": 100.82438444012311,
+          "elasticCriticalMomentKnm": 79.11015092296002,
           "modulusMm3": 234000,
           "curve": "b",
           "alpha": 0.34,
           "beta": 0.75,
           "plateau": 0.4,
-          "slenderness": 0.7988982797785114,
-          "phi": 0.8071521305997462,
-          "reduction": 0.8177529405882265,
-          "bucklingResistanceKnm": 52.62240172685237,
-          "ultimateMomentKnm": 11.109888069464757,
-          "momentRatio": 0.2111246865381205,
+          "slenderness": 0.9018995476389827,
+          "phi": 0.8903564708604028,
+          "reduction": 0.7588677211299169,
+          "bucklingResistanceKnm": 48.83313785471015,
+          "ultimateMomentKnm": 11.106446414902257,
+          "momentRatio": 0.22743667318587013,
           "shearAreaMm2": 1238.1,
           "plasticShearResistanceKn": 196.57477627801083,
-          "ultimateShearKn": 31.674962304134127,
-          "shearRatio": 0.1611344186872532,
+          "ultimateShearKn": 31.67496230413412,
+          "shearRatio": 0.16113441868725317,
           "shearInteractionMayBeIgnoredInThisPureBendingComparison": true,
           "screen": "within-buckling-comparison",
           "installedRestraintAndMemberAcceptance": false
         },
-        "finiteBearingOverhangsPresent": false,
-        "minimumSignedMomentKnm": 0,
+        "finiteBearingOverhangsPresent": true,
+        "minimumSignedMomentKnm": -0.0034416545625000003,
         "floorEccentricActions": [],
         "floorPermanentTorqueKnm": 0,
         "floorVariableTorqueKnm": 0,
@@ -34620,10 +34681,10 @@
       ],
       "sourceTerritoryScreen": true,
       "heightToBeamUndersideMm": 3385.4,
-      "permanentKn": 39.2098589375571,
-      "variableKn": 13.974818460516616,
-      "ultimateKn": 73.89553725647701,
-      "grossStressMpa": 20.64121152415559,
+      "permanentKn": 39.208986680907444,
+      "variableKn": 13.97481846051662,
+      "ultimateKn": 73.89435970999997,
+      "grossStressMpa": 20.640882600558655,
       "pinnedEulerLoadKn": 2211.696432519618,
       "stabilityConnectionsAndBaseAccepted": false
     },
@@ -34665,9 +34726,9 @@
         },
         {
           "id": "straight-post-base",
-          "permanentKn": 39.2098589375571,
-          "variableKn": 13.974818460516616,
-          "ultimateKn": 73.89553725647701
+          "permanentKn": 39.208986680907444,
+          "variableKn": 13.97481846051662,
+          "ultimateKn": 73.89435970999997
         },
         {
           "id": "stair-upper-header-to-west-lintel",
@@ -34677,15 +34738,15 @@
         },
         {
           "id": "stair-east-south-wall-0",
-          "permanentKn": 31.639292458893227,
+          "permanentKn": 31.66904486350527,
           "variableKn": 10.74559050643499,
-          "ultimateKn": 58.831430579158344
+          "ultimateKn": 58.8715963253846
         },
         {
           "id": "stair-east-north-wall-1",
-          "permanentKn": 3.3064335209967473,
+          "permanentKn": 3.336609573034364,
           "variableKn": 1.1228460637034963,
-          "ultimateKn": 6.1479543489008535
+          "ultimateKn": 6.188692019151636
         },
         {
           "id": "study-north-cap-wall-0",
@@ -34700,9 +34761,9 @@
           "ultimateKn": 39.70845377955219
         }
       ],
-      "totalPermanentKn": 143.15509963901783,
+      "totalPermanentKn": 143.21415583901785,
       "totalVariableKn": 53.02869442215339,
-      "permanentBalanceResidualKn": 2.842170943040401e-14,
+      "permanentBalanceResidualKn": 0,
       "variableBalanceResidualKn": 1.4210854715202004e-14,
       "fullHouseLoadPathAccepted": false
     }
@@ -34728,11 +34789,11 @@
       "rear-wet",
       "stair-east-north"
     ],
-    "combinedUltimateReactionKn": 60.713189118475206,
-    "reactionCentreXMm": 2906.5504901410486,
+    "combinedUltimateReactionKn": 60.8225363518077,
+    "reactionCentreXMm": 2906.5699993064113,
     "padXMm": [
-      2756.5504901410486,
-      3056.5504901410486
+      2756.5699993064113,
+      3056.5699993064113
     ],
     "steelFootprintXMm": [
       2775.2,
@@ -34742,7 +34803,7 @@
       8782.5,
       8922.5
     ],
-    "nominalPressureMpa": 1.4455521218684573,
+    "nominalPressureMpa": 1.4481556274239928,
     "planFootprintScreen": true,
     "rawStairEndToWallCoreMm": 15,
     "receivingCapacityAndStairLandingAccepted": false
@@ -34776,8 +34837,8 @@
     "fireEnvelopeToArchMm": 120.90000000000009,
     "bathReactionUltimateKn": 49.603674676485674,
     "pierReactionsUltimateKn": [
-      61.932323520239656,
-      39.88624588624602
+      61.97821224773965,
+      39.93213461374604
     ],
     "connectionsArchPierAndGroundAccepted": false
   },
@@ -34807,8 +34868,8 @@
     "fireEnvelopeToArchMm": 220.9000000000001,
     "headerReactionUltimateKn": 16.451512013217336,
     "pierReactionsUltimateKn": [
-      31.674962304134127,
-      25.388134499083215
+      31.72085103163412,
+      25.434023226583218
     ],
     "completeThermalArchPierAndGroundAccepted": false
   },
@@ -34824,10 +34885,10 @@
     "loadEccentricityMm": -25,
     "footprintScreen": true,
     "linearFullCompressionScreen": true,
-    "meanPressureMpa": 1.4007483471228177,
+    "meanPressureMpa": 1.4017046744139188,
     "linearPressureRangeMpa": [
-      0.7003741735614089,
-      2.1011225206842266
+      0.7008523372069594,
+      2.102557011620878
     ],
     "padAndMasonryResistanceAccepted": false
   },
@@ -37145,8 +37206,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "3a7e2fe808f559c3294a777526a08f7200f9e22b3521ea88b49e65727c114f94",
-    "caseDigest": "1e6680e5938744e5cf0830ee8cc924d05f33ba96cb92f9453cb6e9df92167c95",
+    "bindingDigest": "e8b7a1a77432874675ab5ad775a985cd368f66879d8ce7d5aa25b90147a6f51c",
+    "caseDigest": "2a078ce6d8d95a70282b005552289b680ee5009cff31ce020a832e500064a4f8",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -37176,17 +37237,17 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "9f03cc055a38906afa9d2af54fe0142603cb6676",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "d7ce7b8d2e7a28ca4ea3340074c6d8d46b11e80e",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "f2460297890946e449599c4dfc8fac0fc538207c",
       "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
-      "compiler/reference-house/current-design/steel-stability-kernel.ts": "70cc6409bb8207b29d1e688c96fca3a94ea6461a",
+      "compiler/reference-house/current-design/steel-stability-kernel.ts": "eaf70802058b2dd5b7464c1b59c92af6a0640c59",
       "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
       "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "54c809c9c06f418a53b16c775a98bcf7540a66df",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "324572c0f544021711c23cd8f653e51beece8a02",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
       "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",

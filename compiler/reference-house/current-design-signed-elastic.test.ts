@@ -66,11 +66,11 @@ test('actual known member response recomputes after wall/load/stiffness edits wi
   assert.ok(adverse.beamTransfers.some(b => b.elastic.exceedsEitherKnownLoadComparator))
   assert.equal(adverse.completeHouseProof, false)
 })
-test('six actual pad plan interfaces retain reaction eccentricity and reject missing, shifted or fictitiously shortened contacts', () => {
+test('actual pad plan interfaces retain reaction eccentricity and reject missing, shifted or fictitiously shortened contacts', () => {
   const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
   const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
   assert.equal(x.status, 'computed-boundary-ledger'); if (x.status !== 'computed-boundary-ledger') return
-  assert.equal(x.locatedPadInterfaces.length, 6)
+  assert.equal(x.locatedPadInterfaces.length, 17)
   assert.ok(x.locatedPadInterfaces.every(p => p.planContactContained && !p.completePadDemand && !p.belowPadLoadPathAccepted && !p.receiverResistanceAccepted))
   const portal = x.locatedPadInterfaces.find(p => p.padId === 'portal-court/west')!
   assert.deepEqual(portal.reactionXYMm, r.portalBearings.pads.find(p => p.id === portal.padId)!.bearingCentreXYMm)
@@ -80,6 +80,7 @@ test('six actual pad plan interfaces retain reaction eccentricity and reject mis
     return { id, permanentKn: o.permanentKn, atXYMm: o.atXYMm, receiver: { memberId: p.memberId, end: p.end as 0 | 1,
       rectXYXYMm: p.rectXYXYMm, beamContactXYXYMm: p.beamContactXYXYMm, sourcePlanGeometryScreen: true } }
   })
+  for (const p of x.locatedPadInterfaces.filter(p => !x.origins.some(o => o.id === `pad/${p.padId}`))) pads.push({ id: p.padId, atXYMm: p.reactionXYMm, receiver: { memberId: p.memberId, end: p.end as 0 | 1, rectXYXYMm: p.rectXYXYMm, beamContactXYXYMm: p.beamContactXYXYMm, sourcePlanGeometryScreen: true } })
   const run = (values: GravityPad[]) => calculateWholeFloorGravity(r.geometry, r.settings, r.precastFloor, r.beams, values)
   const unchanged = run(pads); assert.equal(unchanged.status, 'computed-boundary-ledger')
   if (unchanged.status !== 'computed-boundary-ledger') return
@@ -142,4 +143,125 @@ test('interactive wall coordinates use the same transform and occupied source as
     close(p.a.x, t.xOffset + wall.a[0] * t.xScale); close(p.a.y, t.yOffset + wall.a[1] * t.yScale)
     close((p.b.x - t.xOffset) / t.xScale, wall.b[0]); close((p.b.y - t.yOffset) / t.yScale, wall.b[1])
   }
+})
+
+test('finite lintel stock retains support axes and source loading, with contact-only pad masses explicit', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
+  if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.equal(x.unresolvedReceiverIds.length, 14)
+  for (const id of ['east-arch-lintel', 'stair-west-upper-lintel']) {
+    const b = r.beams.find(b => b.id === id)!, h = source.settings.padstoneLengthMm / 2
+    const axes = id === 'east-arch-lintel' ? r.eastArchReceiver.supportingAxesYMm : r.westStairReceiver.supportingAxesYMm
+    close(b.a[1], axes[0] - h); close(b.b[1], axes[1] + h)
+    close(b.a[1] + b.supportPositionsMm[0], axes[0]); close(b.a[1] + b.supportPositionsMm[1], axes[1])
+    close((b.spanMm - b.supportSpanMm) * b.section.massKgM * 9.81 / 1e6, 0.0679833)
+    close(b.spanMm - b.supportSpanMm, 2 * h)
+    close(b.supportPositionsMm[0], h); close(b.supportPositionsMm[1], b.spanMm - h)
+    for (const q of b.loads.filter(q => q.source.includes('authored roof') || q.source.includes('gross upper masonry'))) {
+      close(q.fromMm, h); close(q.toMm, b.spanMm - h)
+    }
+    const stock = x.origins.find(o => o.id === `steel/${id}`)!
+    close(stock.permanentKn, b.spanMm * b.section.massKgM * 9.81 / 1e6)
+    for (const end of [0, 1]) {
+      const p = x.locatedPadInterfaces.find(p => p.padId === `${id}/seat-${end}`)!
+      assert.ok(p.planContactContained)
+      close(p.beamContactXYXYMm[3] - p.beamContactXYXYMm[1], 2 * h)
+      assert.ok(x.diagnostics.includes(`PAD_SELFWEIGHT_UNQUANTIFIED/${p.padId}`))
+      assert.ok(!x.origins.some(o => o.id === `pad/${p.padId}`))
+    }
+  }
+  const blocked = calculateSteelPrecast({ ...source.geometry, eastArchReceiver: { ...source.geometry.eastArchReceiver,
+    allOpeningsYMm: [...source.geometry.eastArchReceiver.allOpeningsYMm, [5900, 6100]] } }, source.settings)
+  if (blocked.wholeFloorGravity.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.ok(blocked.wholeFloorGravity.unresolvedReceiverIds.includes('east-arch-lintel/physical-end-0'))
+  assert.deepEqual(blocked.precastFloor.units, r.precastFloor.units)
+  assert.deepEqual(blocked.precastFloor.gravity, r.precastFloor.gravity)
+  const contacts: GravityPad[] = x.locatedPadInterfaces.map(p => ({ id: p.padId, atXYMm: p.reactionXYMm,
+    receiver: { memberId: p.memberId, end: p.end as 0 | 1, rectXYXYMm: p.rectXYXYMm,
+      beamContactXYXYMm: p.beamContactXYXYMm, sourcePlanGeometryScreen: p.planContactContained } }))
+  const bad = contacts.map(p => p.id === 'east-arch-lintel/seat-0' ? { ...p, receiver: { ...p.receiver!,
+    rectXYXYMm: p.receiver!.rectXYXYMm.map((v, i) => i === 1 ? v + 1 : v) } } : p)
+  const failed = calculateWholeFloorGravity(r.geometry, r.settings, r.precastFloor, r.beams, bad)
+  if (failed.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.ok(failed.unresolvedReceiverIds.includes('east-arch-lintel/physical-end-0'))
+  assert.ok(failed.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+  assert.ok(x.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+})
+
+test('entrance finite ends retain actual pier axes and restore unresolved cuts for an opening or narrow pad', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
+  if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  for (const id of ['entrance-west', 'entrance-east']) {
+    const b = r.beams.find(b => b.id === id)!, original = source.geometry.beams.find((b: {id:string}) => b.id === id)
+    close(b.a[1], original.a[1] - 70); close(b.b[1], original.b[1] + 70)
+    close(b.a[1] + b.supportPositionsMm[0], original.a[1]); close(b.a[1] + b.supportPositionsMm[1], original.b[1])
+    close((b.spanMm - b.supportSpanMm) * b.section.massKgM * 9.81 / 1e6, 0.10039554)
+    for (const end of [0, 1]) {
+      const p = x.locatedPadInterfaces.find(p => p.padId === `${id}/seat-${end}`)!
+      assert.ok(p.planContactContained)
+      assert.ok(x.diagnostics.includes(`PAD_SELFWEIGHT_UNQUANTIFIED/${p.padId}`))
+    }
+  }
+  const narrow = calculateSteelPrecast(source.geometry, { ...source.settings, padstoneLengthMm: 250 })
+  if (narrow.wholeFloorGravity.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  for (const id of ['entrance-west', 'entrance-east']) for (const end of [0, 1])
+    assert.ok(narrow.wholeFloorGravity.unresolvedReceiverIds.includes(`${id}/physical-end-${end}`))
+  assert.deepEqual(narrow.precastFloor, r.precastFloor)
+  assert.ok(narrow.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+  const blocked = calculateSteelPrecast({ ...source.geometry, floorOuterOpenings: { ...source.geometry.floorOuterOpenings,
+    south: [...source.geometry.floorOuterOpenings.south, [4650, 4950]] } }, source.settings)
+  const adverse = blocked.wholeFloorGravity
+  if (adverse.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.ok(adverse.unresolvedReceiverIds.includes('entrance-west/physical-end-0'))
+  assert.deepEqual(blocked.precastFloor.units, r.precastFloor.units)
+  assert.deepEqual(blocked.precastFloor.gravity, r.precastFloor.gravity)
+  assert.ok(adverse.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+})
+
+test('shared rear and south contacts carry actual known cut actions while retained placement and underface stay unqualified', () => {
+  const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
+  const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
+  if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  for (const [id, end] of [['rear-wet', 0], ['stair-east-south', 0], ['stair-east-north', 1]] as const) {
+    const b = r.beams.find(b => b.id === id)!
+    close(b.spanMm - b.supportSpanMm, 70)
+    const p = x.locatedPadInterfaces.find(p => p.memberId === id && p.end === end)!
+    assert.ok(p.planContactContained)
+    close(p.reactionXYMm[1], id === 'stair-east-south' ? 2650 : 8852.5)
+    assert.ok(!x.origins.some(o => o.id === `pad/${p.padId}`))
+  }
+  for (const group of r.knownReceiverContactDemands) {
+    const ids = group.contacts.map(c => x.locatedPadInterfaces.find(p => p.memberId === c.memberId && p.end === c.end)!.padId)
+    const cuts = x.terminalCuts.filter(c => ids.some(id => c.receiverId === `pad/${id}/beam-seat`))
+    close(group.permanentKn, cuts.reduce((n, c) => n + c.permanentKn, 0))
+    close(group.variableKn, cuts.reduce((n, c) => n + c.variableKn, 0))
+    for (const k of [0, 1]) close(group.permanentFirstMomentsKnm[k], cuts.reduce((n, c) => n + c.permanentKn * c.atXYMm[k] / 1000, 0))
+    assert.equal(group.completePadUnderfaceDemand, false); assert.equal(group.padSelfweightIncluded, false)
+    assert.equal(group.receiverResistanceAccepted, false)
+  }
+  const thinner = calculateSteelPrecast(source.geometry, { ...source.settings, padstoneWidthMm: 100 })
+  close(thinner.beams.find(b => b.id === 'rear-wet')!.spanMm - thinner.beams.find(b => b.id === 'rear-wet')!.supportSpanMm, 50)
+  const tooWide = calculateSteelPrecast(source.geometry, { ...source.settings, padstoneWidthMm: 200 }).wholeFloorGravity
+  if (tooWide.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.ok(tooWide.unresolvedReceiverIds.includes('rear-wet/physical-end-0'))
+  assert.ok(tooWide.unresolvedReceiverIds.includes('stair-east-south/physical-end-0'))
+  const shiftedCore = calculateSteelPrecast({ ...source.geometry, rearReceivingWall: { ...source.geometry.rearReceivingWall,
+    coreYMm: source.geometry.rearReceivingWall.coreYMm.map((y: number) => y + 200) } }, source.settings).wholeFloorGravity
+  if (shiftedCore.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.ok(shiftedCore.unresolvedReceiverIds.includes('rear-wet/physical-end-0'))
+  assert.ok(shiftedCore.unresolvedReceiverIds.includes('stair-east-north/physical-end-1'))
+  assert.ok(shiftedCore.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+  const loaded = calculateSteelPrecast(source.geometry, { ...source.settings, finishLoadKnM2: source.settings.finishLoadKnM2 + 1 })
+  assert.notEqual(loaded.knownReceiverContactDemands.find(p => p.id === 'rear-common')!.permanentKn,
+    r.knownReceiverContactDemands.find(p => p.id === 'rear-common')!.permanentKn)
+  const blocked = calculateSteelPrecast({ ...source.geometry, rearReceivingWall: { ...source.geometry.rearReceivingWall,
+    openingsXMm: [...source.geometry.rearReceivingWall.openingsXMm, [2750, 3060]] } }, source.settings)
+  if (blocked.wholeFloorGravity.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
+  assert.ok(blocked.wholeFloorGravity.unresolvedReceiverIds.includes('rear-wet/physical-end-0'))
+  assert.ok(blocked.wholeFloorGravity.unresolvedReceiverIds.includes('stair-east-north/physical-end-1'))
+  assert.ok(blocked.knownReceiverContactDemands.find(p => p.id === 'rear-common')!.contacts.every(p => !p.planContactContained))
+  assert.ok(blocked.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+  assert.deepEqual(blocked.precastFloor, r.precastFloor)
 })
