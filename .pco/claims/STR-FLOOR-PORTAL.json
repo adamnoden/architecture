@@ -9,8 +9,8 @@
     "label": "issue-comment-7319132547"
   },
   "claimedAt": "2026-12-01T17:20:48.000Z",
-  "heartbeatAt": "2026-12-01T17:44:01.018Z",
-  "expiresAt": "2026-12-01T18:29:01.018Z",
+  "heartbeatAt": "2026-12-01T18:03:52.423Z",
+  "expiresAt": "2026-12-01T18:48:52.423Z",
   "branch": "work/mvb-chat-7319132547",
   "predecessor": {
     "leaseId": "eb23b12f-2e18-4f4e-aebe-05cc4004d2ec",
@@ -35,8 +35,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Pushed 87e8d6124234edf61be7203378928226745ff5d7, tree6aa96892; new rear-endplate finite geometry and per-origin gravity tests4/4 pass; original controls retained",
-    "next": "Inspect exact-head CI and focused suite; reconcile any earlier parallel merges; fresh preflight then expected-head merge",
-    "blocker": "CI and browser proof pending; packet remains planned"
-  }
+    "evidence": "PR1645 combined ddda60bbe3e8fc0d72cd5272abe6722bdecb1544 tree24c2f44; HAD9cf and IASf73 retained as parents. New rear4/4 including public CLI and editor API pass; source audit and saved identity valid; strict producers passed",
+    "next": "Observe final combined CI; collect all three workers canonical publication preflights; merge exact validated head; reconcile partial packet issues and release leases",
+    "blocker": "Combined full CI pending; three larger packet exits remain open"
+  },
+  "pr": 1645
 }
