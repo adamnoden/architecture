@@ -1,3 +1,4 @@
+import { drawRearEndPlate } from './rear-endplate-view.js'
 import { projectOccupiedPlan, drawOccupiedPlan, type OccupiedPlanSource } from './occupied-plan.js'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
@@ -12,7 +13,7 @@ import { drawSteelPrecastComparison } from './steel-precast-view.js'
 export const steelPrecastDefaultsPath = 'project/str/studies/steel-precast-inputs.json'
 const root = new URL('../../../', import.meta.url)
 const serviceBaselinePath = 'project/mat/studies/whole-house-service-baseline.json'
-const inputPaths = [...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
+const inputPaths = ['project/str/studies/rear-endplate-inputs.json', ...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
   'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',
@@ -22,6 +23,8 @@ const inputPaths = [...steelGroundCutPaths, 'project/str/studies/steel-precast-g
   'compiler/reference-house/current-design/upper-wall-floor-kernel.ts',
   'compiler/reference-house/current-design/whole-floor-gravity-kernel.ts',
   'compiler/reference-house/current-design/occupied-upper-wall-edits.ts',
+  'compiler/reference-house/current-design/rear-endplate-kernel.ts',
+  'compiler/reference-house/current-design/rear-endplate-view.ts',
   'compiler/reference-house/current-design/occupied-plan.ts',
   'compiler/reference-house/current-design/masonry-spine-kernel.ts',
   'compiler/reference-house/current-design/transverse-cap-kernel.ts'] as const
@@ -192,5 +195,5 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
   const occupiedGround = drawOccupiedPlan(occupiedPlan, 'GROUND'), occupiedFirst = drawOccupiedPlan(occupiedPlan, 'FIRST')
   return { ...result, occupiedPlan, occupiedPlanInteraction: occupiedFirst.interaction, groundCut: runSteelGroundCut(result), source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
     occupiedBindingDigest: bound.occupied.binding.digest, files: Object.fromEntries(inputPaths.map(p => [p, bound.observed[p].blob])) },
-    drawings: { ...drawSteelPrecastComparison(result), occupiedGround: occupiedGround.drawing, occupiedFirst: occupiedFirst.drawing } }
+    drawings: { ...drawSteelPrecastComparison(result), rearJoint: drawRearEndPlate(result), occupiedGround: occupiedGround.drawing, occupiedFirst: occupiedFirst.drawing } }
 }

@@ -238,6 +238,11 @@ def check_steel(page, args):
     cli = json.loads(subprocess.run(['node', '--import', 'tsx', 'scripts/compile-current-design.ts', '--bundle', '-'],
         input=json.dumps(saved), text=True, capture_output=True, check=True).stdout)['engineering']['steelPrecast']
     ledger = cli['wholeFloorGravity']
+    # Every top-level design diagnostic must survive the real CLI/API/view
+    # path; ledger summaries cannot substitute for physical geometry failures.
+    assert page.locator('#steel-design-diagnostics li').all_text_contents() == [
+        f"{issue['code']}: {issue['message']}" for issue in cli['diagnostics']]
+    expect(page.locator('#steel-design-diagnostics')).to_be_visible()
     assert ledger['audit']['maximumAbsoluteResidualKnOrKnm'] < 1e-9
     occupied_wall = next(w for l in cli['occupiedPlan']['levels'] if l['level'] == 'FIRST' for w in l['walls'] if w['id'] == 'FIRST/bed2-L-north')
     assert occupied_wall['b'][0] == old_end + 100
@@ -353,6 +358,47 @@ def check_steel(page, args):
         else:
             expect(page.locator('#steel-critical')).to_be_hidden(timeout=120000)
         ready(page, 0)
+    # A real admitted input creates a top-level diagnostic, then restoring
+    # the source removes it without suppressing unrelated design obligations.
+    camber_adverse = json.loads(json.dumps(baseline))
+    camber_adverse['stages']['steelPrecast']['camberReserveMm'] = 0
+    for document, adverse in [(camber_adverse, True), (baseline, False)]:
+        with page.expect_file_chooser() as chooser:
+            page.get_by_role('button', name='Import JSON', exact=True).click()
+        chooser.value.set_files({'name':'camber.json','mimeType':'application/json','buffer':json.dumps(document).encode()})
+        diagnostic = page.locator('#steel-design-diagnostics li[data-code="PRECAST_CAMBER_ALLOWANCE_REVIEW_REQUIRED"]')
+        if adverse:
+            expect(diagnostic).to_contain_text('authored camber allowance', timeout=120000)
+        else:
+            expect(diagnostic).to_have_count(0, timeout=120000)
+        ready(page, 0)
+    baseline_diagnostics = page.locator('#steel-design-diagnostics li').all_text_contents()
+    assert baseline_diagnostics
+    # Hold the real reply for an edited wall. Undo compiles the newer baseline;
+    # late delivery must not resurrect that wall's invalidated source screens.
+    held_diagnostics = []
+    def hold_wall_diagnostics(route):
+        payload = route.request.post_data_json
+        if payload['ticket']['base']['revision'] == 1 and not held_diagnostics:
+            held_diagnostics.append((route, route.fetch(timeout=120000)))
+        else:
+            route.continue_()
+    page.route('**/api/engineering/compile', hold_wall_diagnostics)
+    page.locator('#steel-wall').select_option('FIRST/bed2-L-north')
+    page.locator('#steel-x2').fill(str(old_end + 100))
+    page.get_by_role('button', name='Apply wall placement', exact=True).click()
+    expect(page.locator('#analysis')).to_have_text('Compiling revision 1…')
+    expect(page.locator('#steel-design-diagnostics')).to_be_hidden()
+    page.get_by_role('button', name='Undo', exact=True).click()
+    ready(page, 2)
+    assert held_diagnostics
+    assert page.locator('#steel-design-diagnostics li').all_text_contents() == baseline_diagnostics
+    held_diagnostics[0][0].fulfill(response=held_diagnostics[0][1])
+    expect(page.locator('#stale')).to_have_text('Ignored analysis from earlier revision 1.')
+    ready(page, 2)
+    assert page.locator('#steel-design-diagnostics li').all_text_contents() == baseline_diagnostics
+    expect(page.locator('#steel-design-diagnostics li[data-code="UPPER_WALL_EDIT_SOURCE_SCREENS_WITHHELD"]')).to_have_count(0)
+    page.unroute('**/api/engineering/compile', hold_wall_diagnostics)
     clipped = json.loads(json.dumps(baseline))
     clipped['stages']['steelPrecast']['upperWallEdits']['walls'] = [{'id':'FIRST/bed2-north-main','fromMm':[2817.5,2650],'toMm':[4000,2650]}]
     for document, adverse in [(clipped, True), (baseline, False)]:

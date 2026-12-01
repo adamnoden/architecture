@@ -61,6 +61,7 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
         metadata: { memberId: pad.memberId, interfaceId: pad.padId, planContactContained: pad.planContactContained,
           fullFlangeWidthMm: pad.fullFlangeWidthMm, contactWidthMm: pad.contactWidthMm, resistanceAccepted: false },
       })) : []),
+      ...(result.rearEndPlate ? result.rearEndPlate.plates.map(plate => rect('joint-plate-' + plate.id, [plate.xyzxyzMm[0], plate.xyzxyzMm[1], plate.xyzxyzMm[3], plate.xyzxyzMm[4]], 'faint')) : []),
       text('legend', 16, 196, 'Grey: upper-wall cores. Black: beam comparisons; seats unqualified.', 'note'),
       ...result.beams.map((b, i) => text('schedule-' + i, 16, 204 + i * 4.2,
         `B${i + 1}  ${b.id} · ${(b.supportSpanMm / 1000).toFixed(3)} m seats · ${b.section.id}`)),
@@ -161,6 +162,9 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
           text('unit-rear-stock-clash', 274, 276, 'Rear joint: steel stock clashes; assembly unresolved.'),
         ] : []),
       ] : []),
+      ...(result.rearEndPlate ? result.rearEndPlate.plates.map((plate): DrawingPrimitiveV2 => ({ kind: 'rect', id: 'joint-plate-' + plate.id,
+        ...up(plate.xyzxyzMm[0], plate.xyzxyzMm[4]), width: (plate.xyzxyzMm[3] - plate.xyzxyzMm[0]) / 50, height: (plate.xyzxyzMm[4] - plate.xyzxyzMm[1]) / 50,
+        stroke: 'primary', fill: 'faint', metadata: { objectId: plate.id, connectionResistanceAccepted: false } })) : []),
       text('unit-court', up(4900, 6200).x, up(4900, 6200).y, 'OPEN COURT', 'label'),
       text('unit-stair', up(700, 6500).x, up(700, 6500).y, 'STAIR VOID', 'label'),
       text('unit-entry', up(5100, 1650).x, up(5100, 1650).y, `ENTRY ${result.entrance.revisedWidthMm.toFixed(0)}`),
@@ -338,6 +342,12 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       text('stair-result-4', 14, 201, 'Still open: both guard fixings, masonry/pad resistance, beam restraint, half-height post joint and thermal/fire assembly.'),
     )
   } else stairBearing.primitives.push(text('stair-sill-control', 14, 43, 'Steel-sill control retained. No direct stair padstone selected.'))
+  if (!result.stability.sourceBudgetComparisonApplicable) stability.primitives = [
+    text('stability-withdrawn-title', 16, 16, 'Member and erection comparisons withdrawn for the joint edit', 'label'),
+    text('stability-withdrawn-reason', 16, 28, 'The former component load paths do not include the replacement endplates and transferred stair reaction.'),
+    text('stability-withdrawn-known', 16, 40, 'Use the source-bound known-gravity ledger for its explicitly force-only bending and unresolved offset duties.'),
+    text('stability-withdrawn-limits', 16, 52, 'Joint moment/stiffness, restraint, torsion, member stability, temporary erection and local bearing remain unqualified.'),
+  ]
   for (const scene of [plan, section, units, portalBearing, stability, stairBearing]) scene.primitives.unshift({ kind: 'rect', id: 'paper-background', x: 0, y: 0,
     width: scene.widthMm, height: scene.heightMm, fill: 'paper' })
   return { plan, section, units, portalBearing, stability, stairBearing }

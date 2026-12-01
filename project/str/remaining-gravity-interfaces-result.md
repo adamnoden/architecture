@@ -32,6 +32,10 @@ The saved design and stages remain byte-for-byte equivalent as semantic objects;
 
 Full-suite review also caught old service-spine boundary consumers treating the new stock ends as load-domain limits and reaction axes. Both masonry and retained full-cap comparisons now separate physical stock, retained action territory and actual finite support positions. Steel selfweight follows the complete physical bridge; floor and upper-wall actions retain their declared domains; direct cap steel and direct floor actions partition at their own respective ends. Reactions are located at the support axes. Independent global force/first-moment tests and a longer-seat perturbation retain equilibrium; an action domain outside the stock fails explicitly. The retained local lintel is now 1.6 m, so removal of the former 7.9575 m cap leaves 6.3575 m of removed steel, rather than the older short-stock quantity.
 
+## Constructive successor
+
+The [paired endplate development](rear-endplate-joint-result.md) now carries a finite candidate on the existing rear core. It removes the stock overlap in that explicit version9 comparison and preserves every floor/wall origin through real replacement contacts and unresolved offset duties. This original independent-seat arrangement remains the adverse control; no joint or whole-house acceptance follows.
+
 ## Remaining work
 
 Resolve the rear steel stock clash and two gross-wall/enclosure terminations; join exterior enclosure, roof and the lower masonry/ground inventory; complete opening/couple, pad/member, connection, product, diaphragm and lateral checks; and reconcile the 350 mm higher floor with occupied architecture before selection. The 700 mm floor-zone development choice and the current occupied house remain distinct. No new canonical packet, external review, owner aesthetic acceptance or construction release is claimed.
