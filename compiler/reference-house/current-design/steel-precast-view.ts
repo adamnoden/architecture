@@ -56,6 +56,11 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
           text(b.id + '-label', (a.x + z.x) / 2 + (vertical ? 2 : -2), (a.y + z.y) / 2 - (vertical ? 0 : 2)
             + (['stair-east-north', 'stair-west-sill'].includes(b.id) ? 3 : 0), 'B' + (i + 1), 'marker')]
       }),
+      ...(result.wholeFloorGravity.status === 'computed-boundary-ledger' ? result.wholeFloorGravity.locatedPadInterfaces.map(pad => ({
+        ...rect('finite-seat-' + pad.padId, pad.beamContactXYXYMm),
+        metadata: { memberId: pad.memberId, interfaceId: pad.padId, planContactContained: pad.planContactContained,
+          fullFlangeWidthMm: pad.fullFlangeWidthMm, contactWidthMm: pad.contactWidthMm, resistanceAccepted: false },
+      })) : []),
       text('legend', 16, 196, 'Grey: upper-wall cores. Black: beam comparisons; seats unqualified.', 'note'),
       ...result.beams.map((b, i) => text('schedule-' + i, 16, 204 + i * 4.2,
         `B${i + 1}  ${b.id} · ${(b.supportSpanMm / 1000).toFixed(3)} m seats · ${b.section.id}`)),
@@ -139,6 +144,20 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
       }) : []),
       ...(s.serviceSpineSupport !== 'steel-cap' ? [text('unit-service-requirements', 14, 270,
         'Dashed A/B/C: source aperture requirements only; no cuts, strand layout, opening support or product acceptance.')] : []),
+      ...(result.wholeFloorGravity.status === 'computed-boundary-ledger' ? [
+        ...result.wholeFloorGravity.locatedPadInterfaces.map((pad): DrawingPrimitiveV2 => ({ kind: 'rect', id: 'finite-seat-' + pad.padId,
+          ...up(pad.beamContactXYXYMm[0], pad.beamContactXYXYMm[3]),
+          width: (pad.beamContactXYXYMm[2] - pad.beamContactXYXYMm[0]) / 50,
+          height: (pad.beamContactXYXYMm[3] - pad.beamContactXYXYMm[1]) / 50, stroke: 'primary', fill: 'none',
+          metadata: { memberId: pad.memberId, planContactContained: pad.planContactContained, resistanceAccepted: false } })),
+        ...result.wholeFloorGravity.terminalCuts.filter(c => c.status === 'unlocated-cut').flatMap((cut, i): DrawingPrimitiveV2[] => {
+          const at = up(...cut.atXYMm)
+          return [[-1, 1], [1, -1]].map(([a, b], n) => ({ kind: 'line', id: `unlocated-gravity-${i}-${n}`, role: 'cut',
+            a: { x: at.x - 1.5, y: at.y + a * 1.5 }, b: { x: at.x + 1.5, y: at.y + b * 1.5 },
+            metadata: { objectId: cut.originId, interfaceId: cut.receiverId, permanentKn: cut.permanentKn, resistanceAccepted: false } }))
+        }),
+        text('unit-gravity-boundary', 274, 269, `${result.wholeFloorGravity.locatedPadInterfaces.filter(p => p.planContactContained).length} finite seats; crosses: unsupported gravity cuts.`),
+      ] : []),
       text('unit-court', up(4900, 6200).x, up(4900, 6200).y, 'OPEN COURT', 'label'),
       text('unit-stair', up(700, 6500).x, up(700, 6500).y, 'STAIR VOID', 'label'),
       text('unit-entry', up(5100, 1650).x, up(5100, 1650).y, `ENTRY ${result.entrance.revisedWidthMm.toFixed(0)}`),

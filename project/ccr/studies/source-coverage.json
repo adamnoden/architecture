@@ -3620,9 +3620,9 @@
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
     "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
-    "compiler/reference-house/current-design/steel-precast-kernel.ts": "d7ce7b8d2e7a28ca4ea3340074c6d8d46b11e80e",
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "e3a9c575eae43936f9e8dd519454fd0f1cb5ad75",
     "compiler/reference-house/current-design/structural-steel-precast.ts": "f2460297890946e449599c4dfc8fac0fc538207c",
-    "compiler/reference-house/current-design/steel-precast-view.ts": "503d24456409cc2f799a2f8477688d21282ffd94",
+    "compiler/reference-house/current-design/steel-precast-view.ts": "9de104e0d2fba1d8100f0d47d5790d02d54a5845",
     "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
     "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
     "project/str/studies/steel-precast-comparison.ts": "24e936dd3cb27bf8a51acde16d9a3d9463171e3e",
@@ -3686,7 +3686,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "e90dcc2b2cbd0ffb35d442001c08b7cf4d1175d0",
+    "project/ccr/studies/working-house-comparison.json": "4a6f80030efaecf3a830ad163d796c0730abcdd2",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3704,7 +3704,7 @@
     "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "8670b1a86b8257eaa14ae4e139aa0dac9db9198c",
     "compiler/reference-house/current-design-study-cable-installation.test.ts": "ab4c880748234554697417cce8ad676739cc5d76",
     "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
-    "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "324572c0f544021711c23cd8f653e51beece8a02",
+    "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "fa22b63c173f772a0657c26b82db063ffada3d74",
     "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e"
   }
 }

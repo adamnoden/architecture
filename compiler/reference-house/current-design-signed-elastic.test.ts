@@ -70,7 +70,7 @@ test('actual pad plan interfaces retain reaction eccentricity and reject missing
   const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
   const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
   assert.equal(x.status, 'computed-boundary-ledger'); if (x.status !== 'computed-boundary-ledger') return
-  assert.equal(x.locatedPadInterfaces.length, 17)
+  assert.equal(x.locatedPadInterfaces.length, 21)
   assert.ok(x.locatedPadInterfaces.every(p => p.planContactContained && !p.completePadDemand && !p.belowPadLoadPathAccepted && !p.receiverResistanceAccepted))
   const portal = x.locatedPadInterfaces.find(p => p.padId === 'portal-court/west')!
   assert.deepEqual(portal.reactionXYMm, r.portalBearings.pads.find(p => p.id === portal.padId)!.bearingCentreXYMm)
@@ -80,7 +80,7 @@ test('actual pad plan interfaces retain reaction eccentricity and reject missing
     return { id, permanentKn: o.permanentKn, atXYMm: o.atXYMm, receiver: { memberId: p.memberId, end: p.end as 0 | 1,
       rectXYXYMm: p.rectXYXYMm, beamContactXYXYMm: p.beamContactXYXYMm, sourcePlanGeometryScreen: true } }
   })
-  for (const p of x.locatedPadInterfaces.filter(p => !x.origins.some(o => o.id === `pad/${p.padId}`))) pads.push({ id: p.padId, atXYMm: p.reactionXYMm, receiver: { memberId: p.memberId, end: p.end as 0 | 1, rectXYXYMm: p.rectXYXYMm, beamContactXYXYMm: p.beamContactXYXYMm, sourcePlanGeometryScreen: true } })
+  for (const p of x.locatedPadInterfaces.filter(p => !x.origins.some(o => o.id === `pad/${p.padId}`))) pads.push({ id: p.padId, atXYMm: p.reactionXYMm, receiver: { memberId: p.memberId, end: p.end as 0 | 1, rectXYXYMm: p.rectXYXYMm, beamContactXYXYMm: p.beamContactXYXYMm, sourcePlanGeometryScreen: true, ...(p.coreWallId ? { coreWallId: p.coreWallId } : {}) } })
   const run = (values: GravityPad[]) => calculateWholeFloorGravity(r.geometry, r.settings, r.precastFloor, r.beams, values)
   const unchanged = run(pads); assert.equal(unchanged.status, 'computed-boundary-ledger')
   if (unchanged.status !== 'computed-boundary-ledger') return
@@ -149,7 +149,7 @@ test('finite lintel stock retains support axes and source loading, with contact-
   const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
   const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
   if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
-  assert.equal(x.unresolvedReceiverIds.length, 14)
+  assert.deepEqual(x.unresolvedReceiverIds, ['internal-wall/bath-north/unassigned-junction', 'internal-wall/rear-divider/unassigned-junction', 'internal-wall/rear-wet-east/unassigned-junction'])
   for (const id of ['east-arch-lintel', 'stair-west-upper-lintel']) {
     const b = r.beams.find(b => b.id === id)!, h = source.settings.padstoneLengthMm / 2
     const axes = id === 'east-arch-lintel' ? r.eastArchReceiver.supportingAxesYMm : r.westStairReceiver.supportingAxesYMm
@@ -226,7 +226,7 @@ test('shared rear and south contacts carry actual known cut actions while retain
   if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
   for (const [id, end] of [['rear-wet', 0], ['stair-east-south', 0], ['stair-east-north', 1]] as const) {
     const b = r.beams.find(b => b.id === id)!
-    close(b.spanMm - b.supportSpanMm, 70)
+    close(b.spanMm - b.supportSpanMm, id === 'rear-wet' ? 140 : 70)
     const p = x.locatedPadInterfaces.find(p => p.memberId === id && p.end === end)!
     assert.ok(p.planContactContained)
     close(p.reactionXYMm[1], id === 'stair-east-south' ? 2650 : 8852.5)
@@ -242,7 +242,7 @@ test('shared rear and south contacts carry actual known cut actions while retain
     assert.equal(group.receiverResistanceAccepted, false)
   }
   const thinner = calculateSteelPrecast(source.geometry, { ...source.settings, padstoneWidthMm: 100 })
-  close(thinner.beams.find(b => b.id === 'rear-wet')!.spanMm - thinner.beams.find(b => b.id === 'rear-wet')!.supportSpanMm, 50)
+  close(thinner.beams.find(b => b.id === 'rear-wet')!.spanMm - thinner.beams.find(b => b.id === 'rear-wet')!.supportSpanMm, 100)
   const tooWide = calculateSteelPrecast(source.geometry, { ...source.settings, padstoneWidthMm: 200 }).wholeFloorGravity
   if (tooWide.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
   assert.ok(tooWide.unresolvedReceiverIds.includes('rear-wet/physical-end-0'))

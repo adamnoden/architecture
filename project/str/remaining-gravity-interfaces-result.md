@@ -1,0 +1,31 @@
+# Remaining known-gravity interfaces — 1 December 2026
+
+## Result and decision
+
+Develop the four remaining finite beam-end contacts and locate previously unassigned gross upper-wall portions against actual receiving wall footprints. Preserve the source support axes and the actual floor bodies. This reduces unresolved receiver identities from **14 to 3** and increases nominal beam-seat interfaces from **17 to 21** in the long north–south comparison. It does not close STR-FLOOR-PORTAL or adopt the higher house.
+
+The unresolved identities are the bath-north, rear-divider and rear-wet-east gross wall tails. Each extends 262.5 mm beyond the declared outer masonry core, to its authored 12000 mm endpoint. Together these retain **10.25325 kN** in explicit unresolved cuts. No wall mass is deleted, no outer leaf is invented, and no material outside the declared core is accepted as a receiver. Resolve the authored wall termination and the enclosure junction together before architectural selection.
+
+## Four finite ends
+
+The north rear-wet end and west Study cap gain 70 mm of actual steel stock each. The service-spine bridge gains 150 mm at each end. Their support axes and earlier component load domains remain fixed. Added stock is **32.164 kg / 0.31552884 kN**, counted once by the physical-origin ledger; non-steel roots and the complete floor layout/quantities remain unchanged.
+
+The two external-wall ends have full-flange plan contacts. The service-spine bridge has a **140 mm actual source-core contact below its 254.6 mm flange**, over the full 300 mm seat length. This is an explicitly named core-overlap contact, derived again inside the gravity kernel from the source wall ID, core, span and apertures. It is not a fictitiously shortened flange. Missing/displaced cores, altered apertures or shortened asserted contacts restore the unresolved receiver. Projection of the flange beyond that contact, eccentric incoming load, flange/web transfer, torsion, restraint, pad bending and masonry resistance remain unqualified. A located plan cut is not a capacity result.
+
+The four new pads have no authored depths or mass volumes. Their selfweight remains explicitly unquantified; no zero-mass pad roots are invented.
+
+## Wall junction partition
+
+Only previously unassigned remainders enter the new method. Existing floor, beam and direct-line allocations retain priority. The method partitions each remainder at actual source receiving-wall rectangle edges and aperture intervals. A receiver must contain the full upper-wall core in the transverse direction and the complete partition interval. Intersecting receivers form one named junction cut; the algorithm does not guess a stiffness-based split between them. Perpendicular apertures are checked against the full upper-wall core.
+
+The current source yields **18 located junction intervals**. Their forces stay at their actual original centroids, with force and both horizontal first moments independently conserved for every origin. Opening transfers, joint load sharing, lower wall/arch paths and receiver resistance remain explicit obligations. Removing a required wall ID fails before compilation; displacing a core restores unassigned cuts and the affected floor-allocation diagnostic. Unsupported geometry does not acquire a former pass.
+
+## Shared computation and views
+
+The existing pure steel/precast and gravity kernels own these methods. The Node producer, saved engineering document, public compiler and engineering editor share them. Unit sheets draw the finite contacts and mark unresolved terminal cuts with crosses; the member plan exposes the same contact identities and widths. Ordinary wall edits continue to recompute locations, loads and views and invalidate former coordination evidence.
+
+The saved design and stages remain byte-for-byte equivalent as semantic objects; only implementation/source bindings refresh. Structural outputs are genuinely regenerated. The added regression suite checks unchanged floor bodies, independent stock quantities, support-axis positions, per-origin equilibrium, missing/displaced receivers, real apertures, and false shortened-contact controls. Existing editor/serialization/undo tests exercise the joined contract. Verification and integration evidence belongs to the associated PR; passing software never supplies missing installed, product or physical evidence.
+
+## Remaining work
+
+Resolve the three gross-wall/enclosure terminations; join exterior enclosure, roof and the lower masonry/ground inventory; complete opening/couple, pad/member, connection, product, diaphragm and lateral checks; and reconcile the 350 mm higher floor with occupied architecture before selection. The 700 mm floor-zone development choice and the current occupied house remain distinct. No new canonical packet, external review, owner aesthetic acceptance or construction release is claimed.

@@ -72,10 +72,10 @@
 <rect x="74.258" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="portal-garden-support-0"/>
 <rect x="115.342" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="portal-garden-support-1"/>
 <text x="94" y="26.433" class="text-marker" text-anchor="start" data-entity="portal-garden-label">B2</text>
-<line x1="54.7" y1="66.9" x2="54.7" y2="28.433" class="line-cut" data-entity="rear-wet" data-memberId="rear-wet" data-section="254x254x73 UC" data-spanMm="2885"/>
+<line x1="54.7" y1="66.9" x2="54.7" y2="27.5" class="line-cut" data-entity="rear-wet" data-memberId="rear-wet" data-section="254x254x73 UC" data-spanMm="2955"/>
 <rect x="53.5" y="64.767" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-0"/>
 <rect x="53.5" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-1"/>
-<text x="56.7" y="47.667" class="text-marker" text-anchor="start" data-entity="rear-wet-label">B3</text>
+<text x="56.7" y="47.2" class="text-marker" text-anchor="start" data-entity="rear-wet-label">B3</text>
 <line x1="80" y1="180.5" x2="80" y2="130.833" class="line-cut" data-entity="entrance-west" data-memberId="entrance-west" data-section="254x254x73 UC" data-spanMm="3725"/>
 <rect x="78.8" y="178.367" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-0"/>
 <rect x="78.8" y="130.567" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-1"/>
@@ -104,10 +104,10 @@
 <rect x="19.4" y="86.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-midlanding-support-0"/>
 <rect x="54.033" y="86.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-midlanding-support-1"/>
 <text x="35.533" y="85.233" class="text-marker" text-anchor="start" data-entity="stair-midlanding-label">B10</text>
-<line x1="20.433" y1="140.7" x2="55.233" y2="140.7" class="line-cut" data-entity="study-north-cap" data-memberId="study-north-cap" data-section="254x254x73 UC" data-spanMm="2610"/>
+<line x1="19.5" y1="140.7" x2="55.233" y2="140.7" class="line-cut" data-entity="study-north-cap" data-memberId="study-north-cap" data-section="254x254x73 UC" data-spanMm="2680"/>
 <rect x="19.233" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-0"/>
 <rect x="54.033" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-1"/>
-<text x="35.833" y="138.7" class="text-marker" text-anchor="start" data-entity="study-north-cap-label">B11</text>
+<text x="35.367" y="138.7" class="text-marker" text-anchor="start" data-entity="study-north-cap-label">B11</text>
 <line x1="171.488" y1="106" x2="171.488" y2="78" class="line-cut" data-entity="east-arch-lintel" data-memberId="east-arch-lintel" data-section="203x102x23 UB" data-spanMm="2100"/>
 <rect x="170.288" y="102.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-0"/>
 <rect x="170.288" y="78.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-1"/>
@@ -116,7 +116,7 @@
 <rect x="19.312" y="130.8" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-0"/>
 <rect x="19.312" y="112.133" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-1"/>
 <text x="22.512" y="122.667" class="text-marker" text-anchor="start" data-entity="stair-west-upper-lintel-label">B13</text>
-<line x1="140" y1="150" x2="140" y2="132.667" class="line-cut" data-entity="service-spine-bridge" data-memberId="service-spine-bridge" data-section="254x254x73 UC" data-spanMm="1300"/>
+<line x1="140" y1="152" x2="140" y2="130.667" class="line-cut" data-entity="service-spine-bridge" data-memberId="service-spine-bridge" data-section="254x254x73 UC" data-spanMm="1600"/>
 <rect x="138.8" y="148.8" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-0"/>
 <rect x="138.8" y="131.467" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-1"/>
 <text x="142" y="141.333" class="text-marker" text-anchor="start" data-entity="service-spine-bridge-label">B14</text>
