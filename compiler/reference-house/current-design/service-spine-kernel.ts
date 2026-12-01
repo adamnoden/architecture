@@ -23,6 +23,8 @@ interface Beam {
   readonly id: string
   readonly a: readonly [number, number]
   readonly b: readonly [number, number]
+  readonly sourceAxisDomainMm: readonly [number, number]
+  readonly supportPositionsMm: readonly [number, number]
   readonly section: { readonly massKgM: number }
   readonly permanent: { readonly reactionsKn: readonly number[] }
   readonly variable: { readonly reactionsKn: readonly number[] }
@@ -52,10 +54,15 @@ export function calculateServiceSpine(g: SteelPrecastGeometry, s: SteelPrecastSe
     throw new TypeError('Service cap requires its located steel receiver, one actual door bridge, bath transfer and vertical masonry wall')
   }
   const bridge = bridges[0], [start, end] = receiver.extentMm, bridgeExtent = [bridge.a[1], bridge.b[1]] as const
+  const bridgeLoadExtent = bridge.sourceAxisDomainMm
+  const bridgeSupportAxes = bridge.supportPositionsMm.map(offset => bridge.a[1] + offset)
   const widthMm = wall.core[1] - wall.core[0], x = receiver.atMm
   if (wall.core.length !== 2 || !wall.core.every(Number.isFinite) || widthMm <= 0 || widthMm > s.sections.floor.widthMm
     || (wall.core[0] + wall.core[1]) / 2 !== x
     || start >= bridgeExtent[0] || bridgeExtent[0] >= bridgeExtent[1] || bridgeExtent[1] >= end
+    || ![...bridgeLoadExtent, ...bridgeSupportAxes].every(Number.isFinite)
+    || bridgeLoadExtent[0] < bridgeExtent[0] || bridgeLoadExtent[0] >= bridgeLoadExtent[1] || bridgeLoadExtent[1] > bridgeExtent[1]
+    || bridgeSupportAxes[0] < bridgeExtent[0] || bridgeSupportAxes[0] >= bridgeSupportAxes[1] || bridgeSupportAxes[1] > bridgeExtent[1]
     || bridge.a[0] !== x || bridge.b[0] !== x || bath.a[0] !== x || bath.a[1] < start || bath.a[1] > end
     || bridge.section.massKgM !== s.sections.floor.massKgM
     || receiver.loads.some(r => r.crossMm[0] < start || r.crossMm[1] > end || r.crossMm[0] >= r.crossMm[1])) {
@@ -72,11 +79,15 @@ export function calculateServiceSpine(g: SteelPrecastGeometry, s: SteelPrecastSe
       atXYMm: [r.bearingCentreMm, (a + b) / 2] as const }]
   })
   const applied = [...floorActions(start, end), steel('complete-cap-selfweight', start, end)]
-  const bridgeInput = [...floorActions(...bridgeExtent), steel('bridge-selfweight', ...bridgeExtent)]
-  const directRanges = [[start, bridgeExtent[0]], [bridgeExtent[1], end]]
-  const directlySupported = directRanges.flatMap(([lo, hi], i) => [...floorActions(lo, hi), steel(`direct-cap-selfweight-${i}`, lo, hi)])
-  const bridgeOutputs: Action[] = [bridge.a, bridge.b].map((point, i) => ({ id: `door-pier-${i}`,
-    permanentKn: bridge.permanent.reactionsKn[i], variableKn: bridge.variable.reactionsKn[i], atXYMm: point }))
+  const bridgeInput = [...floorActions(...bridgeLoadExtent), steel('bridge-selfweight', ...bridgeExtent)]
+  // Retained action territory and physical steel stock have different ends.
+  // Partition each once; extending a seat does not extend its floor-load domain.
+  const directFloorRanges = [[start, bridgeLoadExtent[0]], [bridgeLoadExtent[1], end]]
+  const directSteelRanges = [[start, bridgeExtent[0]], [bridgeExtent[1], end]]
+  const directlySupported = [...directFloorRanges.flatMap(([lo, hi]) => floorActions(lo, hi)),
+    ...directSteelRanges.map(([lo, hi], i) => steel(`direct-cap-selfweight-${i}`, lo, hi))]
+  const bridgeOutputs: Action[] = bridgeSupportAxes.map((y, i) => ({ id: `door-pier-${i}`,
+    permanentKn: bridge.permanent.reactionsKn[i], variableKn: bridge.variable.reactionsKn[i], atXYMm: [x, y] }))
   const bridgeIn = aggregate(bridgeInput), bridgeOut = aggregate(bridgeOutputs), capIn = aggregate(applied)
   // Moving the eccentric floor action onto the beam axis leaves a free transverse couple.
   // Keep it explicit at the boundary; no share is assigned to an unmodelled end restraint.
@@ -131,7 +142,8 @@ export function calculateServiceSpine(g: SteelPrecastGeometry, s: SteelPrecastSe
   })
   return { schema: 'str-service-spine-boundary/1' as const,
     scope: 'Located floor actions, complete untrimmed cap stock and separate bath transfer. Excludes wall/upper/roof gravity, connections, actual cut/joint detailing and installed restraint.',
-    geometry: { axisXMm: x, capExtentYMm: [start, end], doorYMm: receiver.openingsMm[0], bridgeSupportAxesYMm: bridgeExtent,
+    geometry: { axisXMm: x, capExtentYMm: [start, end], doorYMm: receiver.openingsMm[0], bridgeSupportAxesYMm: bridgeSupportAxes,
+      bridgeStockExtentYMm: bridgeExtent, bridgeLoadExtentYMm: bridgeLoadExtent,
       sourceWallCoreXMm: wall.core, wallWidthMm: widthMm },
     capStock: { lengthMm: end - start, massKg: (end - start) / 1000 * s.sections.floor.massKgM,
       permanentKn: steelKnM * (end - start) / 1000, atXYMm: [x, (start + end) / 2],

@@ -45,7 +45,8 @@ test('eastern NS alternative preserves the bounded actual wall inventory and ind
   assert.ok(ns.upperWallFloor.actions.some(v => v.partKind === 'joint-closure'))
   assert.equal(ns.serviceSpine, null); assert.ok(ns.masonryServiceSpine)
   assert.ok(!ns.precastFloor.topology.supports.some(v => v.id === 'service-spine-cap'))
-  close(ns.masonryServiceSpine.removedCapStock.removedSteelMassKg, 6.6575 * 73.1)
+  // Full 7.9575 m cap less the 1.6 m finite lintel, including both 150 mm seats.
+  close(ns.masonryServiceSpine.removedCapStock.removedSteelMassKg, (7.9575 - 1.6) * 73.1)
   assert.deepEqual(ns.geometry.serviceRiserReservationXYWHMm, ew.geometry.serviceRiserReservationXYWHMm)
   assert.deepEqual(ns.geometry.stair, ew.geometry.stair)
 })
@@ -62,12 +63,16 @@ test('direct bath cut and local service lintel count remapped floor and actual u
   close(boundary.bathFloorRemap.permanentKn, bath.remappedFloorPermanentKn)
   assert.ok(bath.points.some(p => p.source.includes('gallery floor') && p.atMm < bath.supportPositionsMm[0]))
   close(boundary.forceResidualKn.permanent, 0); close(boundary.forceResidualKn.variable, 0)
+  close(boundary.unresolvedFirstMomentCouplesKnm.permanent[1], 0)
+  close(boundary.unresolvedFirstMomentCouplesKnm.variable[1], 0)
   assert.ok(boundary.unresolvedFirstMomentCouplesKnm.permanent.some(v => Math.abs(v) > 0))
   assert.equal(boundary.actualCoupleRestraintAccepted, false)
   const bridge = ns.beams.find(b => b.id === 'service-spine-bridge')!
   const wallLoad = bridge.loads.filter(v => v.source.includes('direct gross upper wall'))
   close(wallLoad.reduce((n, v) => n + v.permanentKnM * (v.toMm - v.fromMm) / 1000, 0), 12.896 * 1.2)
-  close(wallLoad[0].fromMm, 100)
+  close(wallLoad[0].fromMm, 2650 - bridge.a[1])
+  close(wallLoad.at(-1)!.toMm + bridge.a[1], 3850)
+  assert.deepEqual(boundary.bridgeOutputs.map(v => v.atXYMm), [[9300, 2550], [9300, 3850]])
   for (const v of boundary.bathWest.cases) {
     close(v.permanent.totalKn, bath.permanent.totalKn); close(v.variable.totalKn, bath.variable.totalKn)
     close(v.independentForceResidualKn, 0); close(v.independentFirstMomentResidualKnm, 0)
@@ -92,6 +97,10 @@ test('direct bath cut and local service lintel count remapped floor and actual u
   assert.deepEqual(zero.precastFloor, ns.precastFloor)
   assert.ok(zero.beams.find(v => v.id === 'bath-north')!.ultimate.maximumMomentKnm < bath.ultimate.maximumMomentKnm)
   await assert.rejects(run({ serviceSpineSupport: 'pretend-rigid-wall' }), /Unsupported/)
+  const longer = (await run({ padstoneLengthMm: 400 })).masonryServiceSpine!
+  close(longer.forceResidualKn.permanent, 0); close(longer.forceResidualKn.variable, 0)
+  close(longer.unresolvedFirstMomentCouplesKnm.permanent[1], 0)
+  close(longer.unresolvedFirstMomentCouplesKnm.variable[1], 0)
 })
 
 test('source service aperture proposals are visible against the actual units without cutting or deducting the gross reservation', async () => {

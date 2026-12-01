@@ -259,7 +259,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     if (masonrySpine && ['bath-north', 'service-spine-bridge', 'plant-intermediate-bridge'].includes(beam.id)) {
       for (const w of upperWallFloor.walls.filter(w => beam.id === 'bath-north' ? w.id === 'bath-north' : beam.id === 'plant-intermediate-bridge' ? w.id === 'bed3-L-north' : ['wet-spine', 'wet-spine-principal'].includes(w.id))) {
         for (const r of w.directRemainder) {
-          const lo = Math.max(beam.a[axis], r.extentMm[0]), hi = Math.min(beam.b[axis], r.extentMm[1])
+          const lo = Math.max(sourceDomain[0], r.extentMm[0]), hi = Math.min(sourceDomain[1], r.extentMm[1])
           if (hi > lo) loads.push({ fromMm: lo - beam.a[axis], toMm: hi - beam.a[axis],
             permanentKnM: w.lineKnM, variableKnM: 0, source: `direct gross upper wall ${w.id}; source finishes; no opening relief` })
         }

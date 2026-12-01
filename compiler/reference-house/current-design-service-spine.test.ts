@@ -29,6 +29,11 @@ test('complete service cap stock partitions into bridge and direct support with 
   const c = prepareCurrentDesignCompile(readGeorgianDesignSnapshot()), q = await c.readSteelPrecastCase(), r = await c.steelPrecastCase(q.comparison)
   const p = r.serviceSpine!, floor = r.precastFloor.receiverLoads.find(v => v.id === 'service-spine-cap')!
   const length = floor.extentMm[1] - floor.extentMm[0], mass = length / 1000 * r.settings.sections.floor.massKgM
+  assert.deepEqual(p.geometry.bridgeSupportAxesYMm, [2550, 3850])
+  assert.deepEqual(p.geometry.bridgeStockExtentYMm, [2400, 4000])
+  assert.deepEqual(p.geometry.bridgeLoadExtentYMm, [2550, 3850])
+  close(p.bridge.applied.permanentKn, r.beams.find(b => b.id === 'service-spine-bridge')!.permanent.totalKn)
+  close(p.bridge.applied.variableKn, r.beams.find(b => b.id === 'service-spine-bridge')!.variable.totalKn)
   close(p.capStock.massKg, mass); close(p.capStock.permanentKn, mass * 9.81 / 1000)
   const floorG = floor.loads.reduce((n, a) => n + a.permanentKn, 0), floorQ = floor.loads.reduce((n, a) => n + a.variableKn, 0)
   close(p.capApplied.permanentKn, floorG + p.capStock.permanentKn); close(p.capApplied.variableKn, floorQ)
@@ -73,4 +78,14 @@ test('complete service cap stock partitions into bridge and direct support with 
   assert.ok(changed.serviceSpine!.capApplied.variableKn > p.capApplied.variableKn)
   assert.deepEqual(changed.serviceSpine!.capStock, p.capStock)
   assert.deepEqual(changed.serviceSpine!.erectionBed, p.erectionBed)
+  const longerSeats = await c.steelPrecastCase({ ...q.comparison, settings: { ...r.settings, padstoneLengthMm: 400 } })
+  const longer = longerSeats.serviceSpine!
+  close(longer.capStock.massKg, p.capStock.massKg)
+  assert.ok(longer.capStock.outsideBridgePermanentKn < p.capStock.outsideBridgePermanentKn)
+  for (const key of ['permanent', 'variable'] as const) {
+    close(longer.capBoundary[`${key}Residual`].forceKn, 0)
+    longer.capBoundary[`${key}Residual`].firstMomentsKnm.forEach(v => close(v, 0))
+  }
+  assert.throws(() => calculateServiceSpine(r.geometry, r.settings, r.precastFloor,
+    r.beams.map(b => b.id === 'service-spine-bridge' ? { ...b, sourceAxisDomainMm: [2399, 3850] } : b), r.stability), /Unsupported finite/)
 })
