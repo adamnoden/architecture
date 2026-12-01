@@ -9,8 +9,8 @@
     "label": "zerg-lighting-20261201"
   },
   "claimedAt": "2026-12-01T17:22:35.519Z",
-  "heartbeatAt": "2026-12-01T17:45:17.322Z",
-  "expiresAt": "2026-12-01T18:30:17.322Z",
+  "heartbeatAt": "2026-12-01T18:03:40.906Z",
+  "expiresAt": "2026-12-01T18:48:40.906Z",
   "predecessor": {
     "leaseId": "fd116c3b-5555-4532-b9a0-7dfc09a2e29c",
     "generation": 73,
@@ -27,11 +27,11 @@
       "blocker": "Local executor remains unavailable. This own-generation release is exact-CAS connector-only handoff after fresh policy/claim reads and readback, not claimed local CLI execution or a new preflight/test. Local temporary worktree/mailbox cleanup cannot be verified in the unavailable executor; retained unmerged research and runtime/claims are untouched."
     }
   },
-  "branch": "work/plant-carrier-integration-20261201",
+  "branch": "work/mvb-chat-7319132547",
   "checkpoint": {
-    "evidence": "PR1644 head9cf14031/tree75414dbe; all focused integration/native/browser-boundary/current-view/lighting/projection and strict source checks pass; physical baseline unchanged; working design/stages preserved",
-    "next": "Await final-head full repository/publication and browser CI, then coordinate HAD-first merge and run fresh canonical preflight",
-    "blocker": "Exact final-head CI pending; receiver/physical/material/owner and overall inlet resolution remain open"
+    "evidence": "Original HAD PR1644/head9cf14031/tree75414dbe preserved as explicit merge parent of shared PR1645 head ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44e; focused HAD integration/native/current-source proofs pass; shared final CI pending",
+    "next": "Use own detached combined-head checkout for fresh canonical HAD74 publication preflight once root confirms exact combined-head CI; root coordinates expected-head shared merge and all-worker closeout",
+    "blocker": "No final combined-head CI or publication preflight yet; no actual receiver/installed/material/owner acceptance"
   },
-  "pr": 1644
+  "pr": 1645
 }
