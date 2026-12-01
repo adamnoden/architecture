@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 75,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "eb23b12f-2e18-4f4e-aebe-05cc4004d2ec",
   "holder": {
     "kind": "chatgpt",
     "label": "structural-junctions-20261201"
   },
   "claimedAt": "2026-12-01T09:16:43.866Z",
-  "heartbeatAt": "2026-12-01T12:07:30.000Z",
-  "expiresAt": "2026-12-01T12:52:30.000Z",
+  "heartbeatAt": "2026-12-01T12:10:14.000Z",
+  "expiresAt": "2026-12-01T12:10:14.000Z",
   "predecessor": {
     "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
     "generation": 74,
@@ -39,5 +39,7 @@
     "next": "Wait for health and fresh hosted canonical preflight; reverify main/head/live claim and merge expected head. Reconcile #1103, canonical gateway release and remote branch cleanup.",
     "blocker": "Local execution/rendering environment unavailable. SVG bytes already inspected and unchanged; fresh PDF images and local branch/mailbox/scratch cleanup unavailable."
   },
-  "pr": 1643
+  "pr": 1643,
+  "releasedAt": "2026-12-01T12:10:14.000Z",
+  "releaseReason": "handoff"
 }
