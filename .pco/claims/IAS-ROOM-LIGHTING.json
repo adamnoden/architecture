@@ -9,8 +9,8 @@
     "label": "water-20261201"
   },
   "claimedAt": "2026-12-01T17:23:22.703Z",
-  "heartbeatAt": "2026-12-01T17:44:50.359Z",
-  "expiresAt": "2026-12-01T18:29:50.359Z",
+  "heartbeatAt": "2026-12-01T17:57:58.082Z",
+  "expiresAt": "2026-12-01T18:42:58.082Z",
   "branch": "work/water-development-20261201",
   "predecessor": {
     "leaseId": "3f50f982-ff82-4b41-bca6-a8d9d12e9019",
@@ -36,8 +36,8 @@
   },
   "pr": 1646,
   "checkpoint": {
-    "evidence": "Draft PR1646 remote f73ca53e tree5248b62e exactly equals reviewed local745b9924; typecheck/sourceaudit0/render pass; focused tests and strict producer pending.",
-    "next": "Inspect local proof and exact-head CI, reconcile any main movement, then canonical publication preflight with coordinator.",
-    "blocker": "Draft until remaining proof passes; continuous whole-cut transfer remains outside this bounded result."
+    "evidence": "Draft PR1646 frozen f73ca53e/tree5248b62e; actual14/14 focused installation+circuit tests passed209.05s; strict owningproducer, TypeScript, sourceaudit0, diff and actualSVG rasterinspection passed. Source and saved design/stages are frozen for coordinator integration.",
+    "next": "Keep own current binding until coordinator confirms combined PR1645 branch pushed; then renew to integration branch/PR and run own canonical publication preflight on its exact validated head.",
+    "blocker": "Combined-tree reconciliation/CI pending. Whole-cut raw-to-dressed transfer and actual installation remain unqualified; no packet closure."
   }
 }
