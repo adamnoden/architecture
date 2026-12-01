@@ -17,5 +17,6 @@
   ],
   "requiredHoleEdgeMm": 20,
   "requiredToolRadiusMm": 20,
-  "requiredHoleClearSpacingMm": 25
+  "requiredHoleClearSpacingMm": 25,
+  "requiredRemainingSeatMm": 75
 }

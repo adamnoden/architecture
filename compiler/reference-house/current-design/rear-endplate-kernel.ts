@@ -7,6 +7,7 @@ export interface RearEndPlateSettings {
   readonly plateWidthMm: number
   readonly parentPlateWidthMm: number
   readonly parentSeatLengthMm: number
+  readonly requiredRemainingSeatMm: number
   readonly plateHeightMm: number
   readonly steelDensityKgM3: number
   readonly holeDiameterMm: number
@@ -20,7 +21,7 @@ export function admitRearEndPlateSettings(input: unknown): RearEndPlateSettings 
   if (input === null) return null
   if (!input || typeof input !== 'object' || Array.isArray(input)) throw new TypeError('Expected rear endplate settings or null')
   const p = input as RearEndPlateSettings
-  const numbers = ['plateThicknessMm', 'plateWidthMm', 'parentPlateWidthMm', 'parentSeatLengthMm', 'plateHeightMm', 'steelDensityKgM3', 'holeDiameterMm',
+  const numbers = ['plateThicknessMm', 'plateWidthMm', 'parentPlateWidthMm', 'parentSeatLengthMm', 'requiredRemainingSeatMm', 'plateHeightMm', 'steelDensityKgM3', 'holeDiameterMm',
     'requiredHoleEdgeMm', 'requiredHoleClearSpacingMm', 'requiredToolRadiusMm'] as const
   if (Object.keys(p).sort().join(',') !== ['schema', ...numbers, 'boltRowsBelowTopMm', 'boltColumnOffsetsMm'].sort().join(',')
     || p.schema !== 'str-rear-endplate-settings/1' || numbers.some(k => !Number.isFinite(p[k]) || p[k] <= 0)
@@ -79,7 +80,7 @@ export function calculateRearEndPlateGeometry(g: SteelPrecastGeometry, s: SteelP
     h[1] <= stairX ? plates[0].xyzxyzMm[0] - h[1] : Infinity]))
   const plateClearsSourceOpenings = !wall.holes.some(h => plates[0].xyzxyzMm[0] < h[1] && plates[0].xyzxyzMm[3] > h[0])
   const parentFullSeatScreen = parentStartY >= wall.core[0] && parentStartY + p.parentSeatLengthMm <= wall.core[1]
-    && p.parentSeatLengthMm - s.bearingToleranceEachMm >= s.nominalSteelBearingMm
+    && p.parentSeatLengthMm - s.bearingToleranceEachMm >= p.requiredRemainingSeatMm
     && wet.a[0] - s.sections.floor.widthMm / 2 >= wall.a[0] && wet.a[0] + s.sections.floor.widthMm / 2 <= wall.b[0]
     && !wall.holes.some(h => wet.a[0] - s.sections.floor.widthMm / 2 < h[1] && wet.a[0] + s.sections.floor.widthMm / 2 > h[0])
   const topEdgeContactXYXYMm = [Math.max(...plates.map(plate => plate.xyzxyzMm[0])), childEndY,

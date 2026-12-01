@@ -20,7 +20,7 @@ test('finite carriers retain source RC reference and separate non-interface/body
  assert.ok(result.geometryCheck.intendedInterfaces.length>0)
  assert.equal(result.geometryCheck.actualInstalledClearanceAccepted,false)
  assert.equal(result.nativeHouseActionsAdopted,false)
- assert.equal(result.integration.savedHouseStage,false)
+ assert.equal(result.integration.savedHouseStage,true)
  assert.ok(result.cases.free.continuousTranslationUpperBoundMm<3)
  assert.ok(result.cases.free.fixedBoreMarginMm>2)
 })
@@ -46,7 +46,7 @@ test('a permanent lower carrier and cylinder clash remain adverse geometry contr
  const permanent=structuredClone(result)
  for(const g of permanent.geometry)if(g.id==='L-offset-removable')for(const e of g.members)if(e.id==='removable-lower'||e.id==='lower-arm')e.id='retained-'+e.id
  assert.ok(checkPlantCarrierGeometry(request,permanent).summary.unreleasedCargoConflicts>0)
- const q=structuredClone(request);q.choice.dimensionsMm.lowerPostOffsetX=200
+ const q:any=structuredClone(request);q.choice.dimensionsMm.lowerPostOffsetX=200
  const {source,...payload}=q;q.source={...source,mechanicsInputDigest:sha256SemanticFingerprint(payload)}
  const clash=runPlantCarrierCase(q)
  assert.ok(clash.geometryCheck.unexpected.some((c:any)=>c.obstacle==='actual-cylinder'))
@@ -62,7 +62,7 @@ test('stale mechanics/method data reject and independent carrier controls pass',
 })
 
 test('a lowered carrier release joint keeps its actual cylinder/tool conflict visible',()=>{
- const q=structuredClone(request);q.choice.lowerPostReleaseZMm=1600
+ const q:any=structuredClone(request);q.choice.lowerPostReleaseZMm=1600
  const {source,...payload}=q;q.source={...source,mechanicsInputDigest:sha256SemanticFingerprint(payload)}
  const low=runPlantCarrierCase(q)
  assert.ok(low.geometryCheck.unexpectedToolConflicts.some((v:any)=>v.obstacle==='actual-cylinder'))

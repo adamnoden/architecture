@@ -1,5 +1,8 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { execFileSync } from 'node:child_process'
+import { beginEngineeringEdit, engineeringTicket } from './current-design/engineering-edit.js'
+import { runEditorEngineeringRequest } from '../../project/ade/browser-editor/engineering-api.js'
 import { readFileSync } from 'node:fs'
 import { calculateSteelPrecast, admitSteelPrecastSettings } from './current-design/steel-precast-kernel.js'
 import { calculateWholeFloorGravity } from './current-design/whole-floor-gravity-kernel.js'
@@ -73,6 +76,10 @@ test('authored changes recompute mass/geometry and adverse joint contacts cannot
   assert.equal(thicker.rearEndPlate!.geometryScreen, false, 'Thicker plates now intrude into the unchanged stair void')
   assert.equal(tool.rearEndPlate!.geometryScreen, false)
   assert.equal(short.rearEndPlate!.parentFullSeatScreen, false)
+  assert.equal(run({ requiredRemainingSeatMm: 100 }).rearEndPlate!.parentFullSeatScreen, false)
+  const dFloor = source()
+  const differentPlankTarget = calculateSteelPrecast(dFloor.geometry, { ...r.settings, nominalSteelBearingMm: 120 })
+  assert.equal(differentPlankTarget.rearEndPlate!.parentFullSeatScreen, true, 'Precast-on-steel seat targets do not set the independent rear steel-to-masonry comparator')
   assert.ok(tool.diagnostics.some(d => d.code === 'REAR_ENDPLATE_GEOMETRY_FAIL'))
   assert.equal(run({ boltRowsBelowTopMm: [80, 81] }).rearEndPlate!.geometryScreen, false)
   assert.equal(run({ holeDiameterMm: 70, requiredToolRadiusMm: 1, requiredHoleEdgeMm: 1 }).rearEndPlate!.geometryScreen, false)
@@ -117,6 +124,18 @@ test('same versioned saved engineering document compiles the joint, reverses it 
   const r = await compileEngineeringDocument(loaded)
   assert.ok(r.engineering.steelPrecast!.rearEndPlate!.geometryScreen)
   assert.equal(r.engineering.steelPrecast!.rearCommonBearing.steelStockClash, false)
+  const cli = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', 'scripts/compile-current-design.ts', '--bundle', '-'],
+    { input: JSON.stringify(loaded), encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 })).engineering.steelPrecast
+  // Compare the actual JSON wire contract; JSON serializes signed zero as zero.
+  const wire = (v: unknown) => JSON.parse(JSON.stringify(v))
+  assert.deepEqual(cli.wholeFloorGravity, wire(r.engineering.steelPrecast!.wholeFloorGravity))
+  assert.deepEqual(cli.rearEndPlate, wire(r.engineering.steelPrecast!.rearEndPlate))
+  const ticket = engineeringTicket(beginEngineeringEdit(loaded, 'rear-endplate-shared-clients'), 'joint')
+  const api = await runEditorEngineeringRequest({ ticket })
+  assert.deepEqual(wire(api.steelPrecast!.gravity), cli.wholeFloorGravity)
+  assert.deepEqual(api.steelPrecast!.designDiagnostics, cli.diagnostics)
+  assert.ok(api.steelPrecast!.unitsSvg.includes('joint-plate-stair-north-endplate'))
+  assert.ok(!api.steelPrecast!.designDiagnostics.some(d => d.code === 'REAR_COMMON_STEEL_STOCK_CLASH'))
   const control = await compileEngineeringDocument({ ...candidate, stages: { steelPrecast: { ...stage, rearEndPlate: null } } })
   assert.ok(control.engineering.steelPrecast!.rearCommonBearing.steelStockClash)
   await assert.rejects(() => compileEngineeringDocument({ ...candidate, bindings: { ...candidate.bindings, implementations: {} } }), /Stale engineering/)

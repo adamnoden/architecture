@@ -88,6 +88,7 @@ export const steelPrecastStageFields = ['schema', 'rearEndPlate', 'upperWallEdit
 export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings {
   if (!input || typeof input !== 'object' || Array.isArray(input)) throw new TypeError('Expected steel/precast settings')
   const value = input as Record<string, unknown>
+  if (typeof value.schema !== 'string' || !['str-steel-precast-settings/8', 'str-steel-precast-settings/9'].includes(value.schema)) throw new TypeError('Unsupported steel/precast case schema')
   const fields = value.schema === 'str-steel-precast-settings/8' ? steelPrecastStageFields.filter(k => k !== 'rearEndPlate') : steelPrecastStageFields
   if (Object.keys(value).length !== fields.length || fields.some(key => !Object.hasOwn(value, key))) {
     throw new TypeError('Steel/precast settings require exactly the authored fields; derived identities are not editable')

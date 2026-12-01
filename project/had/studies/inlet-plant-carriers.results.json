@@ -1,7 +1,7 @@
 {
   "schema": "had-plant-carrier-result/1",
   "source": {
-    "receiverGeometrySourceSha256": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+    "receiverGeometrySemanticSha256": "1cb5610d410a7409f2b4d4d932ad2f586c2f8c79bfab40de6b25a0a3a9ec67a5",
     "currentBranch": {
       "branchBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
       "branchId": "HAD/plant-independent-east-entry-development",
@@ -16,7 +16,9 @@
     },
     "mechanicsInputDigest": "2094c0fa603bda6b6d76ff0851c13c31d1a9e96d5f5001bc0133e25ee1692a66",
     "methodFingerprints": {
-      "project/had/studies/inlet-plant-carriers.ts": "e03e4f4ff72646af7abf892a572772b7ab528759fa6196515effa246debb13dc",
+      "compiler/reference-house/current-design/inlet-plant-carrier.ts": "32c665692affb44076513348f2dd4e6697c2ba7858b9b4906e090b0e20bf2c01",
+      "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts": "0f40bb63b58a330d635100649b8643c429e050d52dfa6ab3ec264702f9b526c6",
+      "project/had/studies/inlet-plant-carriers.ts": "f036299914ffaa1a6dd9e031fbcad49f7d9fec8c28484044ad44a148b101355a",
       "project/had/studies/plant_carrier_comparison.py": "56061874cb3002e903752c677a8bab3124a571441ee940d75458be7604e6cdf3",
       "project/had/studies/plant-carrier-geometry.ts": "7e8242bd87606bf13afc36095568defb50a522659d28d537d05196d484283f03",
       "project/had/studies/inlet-plant-supports.ts": "fba25bae4e8983ef27541f04a70fe92fc97a7ebe77e377f4bde1d691e676583a",
@@ -11867,9 +11869,9 @@
     ]
   },
   "integration": {
-    "state": "prospective-local-carrier-comparison",
-    "savedHouseStage": false,
-    "publicCompilerCase": false,
-    "debt": "Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Before recurring house use, admit the authored case and full method/source closure through the shared saved model and public CLI. Independent signed copper-chord thermal collar/terminal force bounds are computed for this finite carrier; anchor thermal envelopes, guide seizure, steel thermal movement and actual operating combinations remain unqualified."
+    "state": "source-bound-finite-carrier-comparison",
+    "savedHouseStage": true,
+    "publicCompilerCase": true,
+    "debt": "Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Independent signed copper-chord thermal collar/terminal force bounds are computed for this finite carrier; anchor thermal envelopes, guide seizure, steel thermal movement and actual operating combinations remain unqualified."
   }
 }

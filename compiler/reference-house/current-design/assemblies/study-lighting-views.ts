@@ -493,6 +493,7 @@ export function drawStudyLightingCircuit(r:StudyLightingResult){
  out+=text(60,2220,'Calculated receiving geometry; transfer between poses, supplied fit and physical operation remain unqualified.')
  const IP=(p:readonly number[])=>[55+p[0]!*.085,2700-p[1]!*.085]
  for(const raw of ins.rawPoses)out+=`<polyline points="${raw.pathMm.map(p=>IP(p).map(n).join(',')).join(' ')}" fill="none" stroke="${raw.way===ins.rawPoses[0]!.way?'#855a37':'#2d7180'}" stroke-width="2"/>`
+ for(const crew of ins.firstLightingOperation.crew){const b=crew.boxMm;out+=`<rect x="${n(IP(b)[0]!)}" y="${n(IP([b[0]!,b[1]!+b[4]!])[1]!)}" width="${n(b[3]!*.085)}" height="${n(b[4]!*.085)}" fill="none" stroke="#a24c32" stroke-width="1.4" stroke-dasharray="5 3"/>`}
  for(const rest of ins.rests){const p=IP(rest.box);out+=rect(p[0]!,IP([rest.box[0]!,rest.box[3]!])[1]!,(rest.box[2]!-rest.box[0]!)*.085,(rest.box[3]!-rest.box[1]!)*.085,'#ddd1ba')}
  out+=text(60,2690,'Raw cuts occupy all three straight crossings; raised CU ends and open slack loops conserve their full order lengths.','small')
  for(const [i,row]of ins.offsetFamily.entries()){
@@ -501,9 +502,14 @@ export function drawStudyLightingCircuit(r:StudyLightingResult){
   out+=text(1030,2330+i*150,`Lower radius ${n(a.bow.radiusMm!)} → 50mm`)
   out+=text(1030,2370+i*150,`Gland straight reserve ${n(row.minimumGlandReserveMm)}mm`)
  }
+ out+=text(1030,2600,`First lighting: ${ins.firstLightingOperation.necessaryLocalDressingGeometry?'local contacts fit':'REJECTED'}`,'heading')
+ out+=text(1030,2640,`Hands/arms ${n(ins.firstLightingOperation.minimumReserveMm)}mm; ${ins.firstLightingOperation.phaseCount} phases`)
+ out+=text(1030,2680,`Grip on actual ${ins.firstLightingOperation.lowerContact.angleDeg}° entry bend`)
  out+=text(60,2740,`Designed sleeve OD${ins.guides[0]!.sleeveOuterMm}/ID${ins.guides[0]!.sleeveClearMm}; mouth${ins.guides[0]!.mouthClearMm}; capped-tip envelope ${ins.guides[0]!.capEnvelopeMm.join(' × ')}mm.`)
  out+=text(60,2780,'Temporary cap removal / gland preload / reprotection is controlled dry termination work; no cap-through-gland fit is claimed.')
  out+=text(60,2820,'Hand envelopes, separate rest/support requirements and floor space do not establish actual human or platform acceptance.')
+ out+=text(60,2900,'Dashed crew boxes are ALTERNATIVE platform/low-worker stages; actual raw socket stays retained.')
+ out+=text(60,2940,`Minimum raw-socket / crew reserve ${n(Math.min(...ins.firstLightingOperation.crew.map(c=>c.rawSiblingReserveMm)))}mm; continuous approach and whole-cut transfer remain unqualified.`)
  out+=text(60,2860,'Fixed cases/core anchors remain; carrier and switch/outlet fronts are supported and released for the declared phase.')
- return page(1600,2920,'Actual saved Study electrical source design',out)
+ return page(1600,3000,'Actual saved Study electrical source design',out)
 }

@@ -4,7 +4,7 @@
 
 Carry a **paired fabricated endplate candidate** for the rear stair-to-wet-beam junction. It removes the coincident rolled-steel stock without widening the 140 mm rear wall or changing the precast floor bodies. This is a finite geometry and known-gravity development, not an adopted joint or completion of STR-FLOOR-PORTAL. The earlier two independent masonry seats remain an explicit adverse control with `REAR_COMMON_STEEL_STOCK_CLASH`.
 
-The existing rear-wet UC receives the shortened north stair UB through two proposed plates. The UC's actual masonry seat becomes 120 mm long, retaining 95 mm after the authored 25 mm longitudinal position-loss challenge. Its reaction axis moves 10 mm north. The UB no longer has a fictitious second masonry seat.
+The existing rear-wet UC receives the shortened north stair UB through two proposed plates. The UC's actual masonry seat becomes 120 mm long, retaining 95 mm after the authored 25 mm longitudinal position-loss challenge. The rear joint has its own authored 75 mm remaining-seat comparator, independent of the precast-on-steel bearing setting; this is not a qualified resistance minimum. Its reaction axis moves 10 mm north. The UB no longer has a fictitious second masonry seat.
 
 | Physical item | Source-derived candidate |
 |---|---|
