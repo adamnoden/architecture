@@ -9,8 +9,8 @@
     "label": "structural-junctions-20261201"
   },
   "claimedAt": "2026-12-01T09:16:43.866Z",
-  "heartbeatAt": "2026-12-01T11:19:16.378Z",
-  "expiresAt": "2026-12-01T12:04:16.378Z",
+  "heartbeatAt": "2026-12-01T11:27:23.000Z",
+  "expiresAt": "2026-12-01T12:12:23.000Z",
   "predecessor": {
     "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
     "generation": 74,
@@ -35,9 +35,9 @@
   },
   "branch": "work/remaining-gravity-interfaces-20261201",
   "checkpoint": {
-    "evidence": "PR #1643 now frozen at 8eb0db7436d3b0b836897f27e2604de198171bf4, exact local/remote tree ba47d1a. First full suite exposed three service-spine failures; owning stock/load-domain/reaction-axis consumers corrected. 41 focused tests pass, 14 outputs regenerated/strict, typecheck/source audit/integrity/witness/lighting pass; saved design/stages and complete physical-origin ledger unchanged by correction.",
-    "next": "Observe new exact-head validation run 46635219052, wind 46635219049, PLT 46635219181 and ADE 46635219382. Inspect final-head publication provenance; fresh canonical merge-check; integrate, reconcile #1103 and release/clean.",
-    "blocker": "All revised-head hosted workflows are pending. Earlier-head CI/artifacts do not validate this head. Rear-joint clash and two gross-wall tails remain explicit unadopted design work."
+    "evidence": "PR #1643 head 8eb0db7/tree ba47d1a pushed and verified. 41 focused tests, strict outputs, source audit, typecheck and integrity pass; full CI run 46635219052 active. Consumer correction preserves physical ledger and SVG bytes.",
+    "next": "Observe revised-head CI; require fresh hosted canonical merge-check, then integrate and reconcile #1103. Use gateway for release. Local execution environment is unavailable.",
+    "blocker": "Local terminal unavailable; fresh PDF-image inspection and local scratch cleanup cannot run. All source safely pushed. Hosted canonical preflight remains mandatory before merge."
   },
   "pr": 1643
 }
