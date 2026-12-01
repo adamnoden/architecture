@@ -1,45 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 74,
-  "state": "released",
-  "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
+  "generation": 75,
+  "state": "claimed",
+  "leaseId": "eb23b12f-2e18-4f4e-aebe-05cc4004d2ec",
   "holder": {
     "kind": "chatgpt",
-    "label": "finite-lintel-seats-20261130"
+    "label": "structural-junctions-20261201"
   },
-  "claimedAt": "2026-11-30T23:04:16.460Z",
-  "heartbeatAt": "2026-12-01T00:24:30.443Z",
-  "expiresAt": "2026-12-01T00:24:30.443Z",
+  "claimedAt": "2026-12-01T09:16:43.866Z",
+  "heartbeatAt": "2026-12-01T09:16:43.866Z",
+  "expiresAt": "2026-12-01T10:01:43.866Z",
   "predecessor": {
-    "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
-    "generation": 73,
-    "branch": "work/occupied-plan-editing-20261130",
-    "pr": 1641,
+    "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
+    "generation": 74,
+    "branch": "work/finite-lintel-seats-20261130",
+    "pr": 1642,
     "checkpoint": {
-      "evidence": "PR1640 accepted main077cb9ea and PR1641 accepted main2de0cca902afad9c02becf3f44e8d8dcc3b64f87; both merged/source-identity readbacks verified. Exact1519 all4 workflows and all7 validation jobs success. Actual canonical STR73 preflight observed13:06:50, then fresh head/base/claim/CI guard and expected-head merge13:07:39; no atomic fence claimed. Actual image review7277976934 and independent arithmetic7278128353 retained. Shared signed beam statics, six nominal pad contacts, occupied-plan projection and drag/undo/export/CLI proof integrated.",
-      "next": "STR-FLOOR-PORTAL remains planned: resolve25 remaining receiver cuts,46 opening transfers and119 couple obligations; join exterior/roof/lower-path inventory and complete member/connection/product/diaphragm/lateral proof and inhabited datum coordination before selection. Next engine performance seam is documented in7278382977, not implemented. Recover capable executor for further source/adverse iterations and owned scratch cleanup.",
-      "blocker": "No local executor; connector/hosted-CI alternatives completed this bounded integration. No complete-house, member/pad/ground/room/physical or owner adoption acceptance. Owned inaccessible scratch worktrees/symlinks/mailboxes remain; retained unmerged research untouched. Handoff release via exact-CAS connector/readback, not localCLI."
+      "evidence": "PR1642 accepted maina35452575216a9b96223323a58880c4ecc1a21a2 exact tree1c192e803354c22d917c3fe8718a725a2a8cc3dd; finaldff-to-merge files0/behind0 verified by coordinator, temporary PRhead auto-deleted. All4finalhead workflows and all7validation jobs succeeded; actual local canonical preflight observed00:21:48 and fresh finalhead/base/claim/CI guards preceded expected-head merge. Actual final SVG/PDF provenance and visuals reviewed.29focused/typecheck/strict/audit0/integrity retained.",
+      "next": "STR-FLOOR-PORTAL remains planned:14receiver identities remain, comprising10gross-wall junctions, rearWet north, studycap west and2spine ends. Join missing exterior/roof/lowerpath inventory, complete member/connection/product/diaphragm/lateral and inhabited datum coordination before selection. Accepted maina354 is recovery anchor; no further work in this session.",
+      "blocker": "No complete-house inventory, full pad underface/lower receiver/ground resistance, installed/material/physical or owner adoption acceptance. Handoff release follows accepted bounded integration."
     }
   },
   "recoverySource": {
-    "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
-    "generation": 73,
-    "branch": "work/occupied-plan-editing-20261130",
-    "pr": 1641,
+    "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
+    "generation": 74,
+    "branch": "work/finite-lintel-seats-20261130",
+    "pr": 1642,
     "checkpoint": {
-      "evidence": "PR1640 accepted main077cb9ea and PR1641 accepted main2de0cca902afad9c02becf3f44e8d8dcc3b64f87; both merged/source-identity readbacks verified. Exact1519 all4 workflows and all7 validation jobs success. Actual canonical STR73 preflight observed13:06:50, then fresh head/base/claim/CI guard and expected-head merge13:07:39; no atomic fence claimed. Actual image review7277976934 and independent arithmetic7278128353 retained. Shared signed beam statics, six nominal pad contacts, occupied-plan projection and drag/undo/export/CLI proof integrated.",
-      "next": "STR-FLOOR-PORTAL remains planned: resolve25 remaining receiver cuts,46 opening transfers and119 couple obligations; join exterior/roof/lower-path inventory and complete member/connection/product/diaphragm/lateral proof and inhabited datum coordination before selection. Next engine performance seam is documented in7278382977, not implemented. Recover capable executor for further source/adverse iterations and owned scratch cleanup.",
-      "blocker": "No local executor; connector/hosted-CI alternatives completed this bounded integration. No complete-house, member/pad/ground/room/physical or owner adoption acceptance. Owned inaccessible scratch worktrees/symlinks/mailboxes remain; retained unmerged research untouched. Handoff release via exact-CAS connector/readback, not localCLI."
+      "evidence": "PR1642 accepted maina35452575216a9b96223323a58880c4ecc1a21a2 exact tree1c192e803354c22d917c3fe8718a725a2a8cc3dd; finaldff-to-merge files0/behind0 verified by coordinator, temporary PRhead auto-deleted. All4finalhead workflows and all7validation jobs succeeded; actual local canonical preflight observed00:21:48 and fresh finalhead/base/claim/CI guards preceded expected-head merge. Actual final SVG/PDF provenance and visuals reviewed.29focused/typecheck/strict/audit0/integrity retained.",
+      "next": "STR-FLOOR-PORTAL remains planned:14receiver identities remain, comprising10gross-wall junctions, rearWet north, studycap west and2spine ends. Join missing exterior/roof/lowerpath inventory, complete member/connection/product/diaphragm/lateral and inhabited datum coordination before selection. Accepted maina354 is recovery anchor; no further work in this session.",
+      "blocker": "No complete-house inventory, full pad underface/lower receiver/ground resistance, installed/material/physical or owner adoption acceptance. Handoff release follows accepted bounded integration."
     }
-  },
-  "branch": "work/finite-lintel-seats-20261130",
-  "checkpoint": {
-    "evidence": "PR1642 accepted maina35452575216a9b96223323a58880c4ecc1a21a2 exact tree1c192e803354c22d917c3fe8718a725a2a8cc3dd; finaldff-to-merge files0/behind0 verified by coordinator, temporary PRhead auto-deleted. All4finalhead workflows and all7validation jobs succeeded; actual local canonical preflight observed00:21:48 and fresh finalhead/base/claim/CI guards preceded expected-head merge. Actual final SVG/PDF provenance and visuals reviewed.29focused/typecheck/strict/audit0/integrity retained.",
-    "next": "STR-FLOOR-PORTAL remains planned:14receiver identities remain, comprising10gross-wall junctions, rearWet north, studycap west and2spine ends. Join missing exterior/roof/lowerpath inventory, complete member/connection/product/diaphragm/lateral and inhabited datum coordination before selection. Accepted maina354 is recovery anchor; no further work in this session.",
-    "blocker": "No complete-house inventory, full pad underface/lower receiver/ground resistance, installed/material/physical or owner adoption acceptance. Handoff release follows accepted bounded integration."
-  },
-  "pr": 1642,
-  "releasedAt": "2026-12-01T00:24:30.443Z",
-  "releaseReason": "handoff"
+  }
 }
