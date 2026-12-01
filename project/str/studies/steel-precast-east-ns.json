@@ -8904,7 +8904,7 @@
       },
       {
         "originId": "internal-wall/bed3-L-north",
-        "receiverId": "wall-junction/plant-intermediate-arch+service-spine-wall",
+        "receiverId": "wall-junction/plant-intermediate-arch+service-spine",
         "permanentKn": 0.52328,
         "variableKn": 0,
         "atXYMm": [
@@ -9084,7 +9084,7 @@
       },
       {
         "originId": "internal-wall/rear-divider",
-        "receiverId": "wall-junction/outer-north",
+        "receiverId": "wall-junction/loggia-east-weather+outer-north",
         "permanentKn": 0.51584,
         "variableKn": 0,
         "atXYMm": [
@@ -9096,14 +9096,14 @@
       },
       {
         "originId": "internal-wall/rear-divider",
-        "receiverId": "internal-wall/rear-divider/unassigned-junction",
+        "receiverId": "wall-junction/loggia-east-weather",
         "permanentKn": 3.3851999999999998,
         "variableKn": 0,
         "atXYMm": [
           7622.5,
           11868.75
         ],
-        "status": "unlocated-cut",
+        "status": "located-cut",
         "openingTransferRequired": false
       },
       {
@@ -20280,7 +20280,7 @@
       },
       {
         "originId": "internal-wall/bed3-L-north",
-        "receiverId": "wall-junction/plant-intermediate-arch+service-spine-wall",
+        "receiverId": "wall-junction/plant-intermediate-arch+service-spine",
         "extentMm": [
           9330,
           9370
@@ -20291,7 +20291,7 @@
         ],
         "receivingWallIds": [
           "plant-intermediate-arch",
-          "service-spine-wall"
+          "service-spine"
         ],
         "permanentKn": 0.52328,
         "atXYMm": [
@@ -20422,7 +20422,7 @@
       },
       {
         "originId": "internal-wall/rear-divider",
-        "receiverId": "wall-junction/outer-north",
+        "receiverId": "wall-junction/loggia-east-weather+outer-north",
         "extentMm": [
           11697.5,
           11737.5
@@ -20432,12 +20432,36 @@
           7692.5
         ],
         "receivingWallIds": [
+          "loggia-east-weather",
           "outer-north"
         ],
         "permanentKn": 0.51584,
         "atXYMm": [
           7622.5,
           11717.5
+        ],
+        "openingTransferRequired": false,
+        "lowerPathAndResistanceAccepted": false,
+        "junctionLoadSharingAccepted": false
+      },
+      {
+        "originId": "internal-wall/rear-divider",
+        "receiverId": "wall-junction/loggia-east-weather",
+        "extentMm": [
+          11737.5,
+          12000
+        ],
+        "coreNormalMm": [
+          7552.5,
+          7692.5
+        ],
+        "receivingWallIds": [
+          "loggia-east-weather"
+        ],
+        "permanentKn": 3.3851999999999998,
+        "atXYMm": [
+          7622.5,
+          11868.75
         ],
         "openingTransferRequired": false,
         "lowerPathAndResistanceAccepted": false,
@@ -27866,7 +27890,6 @@
     },
     "unresolvedReceiverIds": [
       "internal-wall/bath-north/unassigned-junction",
-      "internal-wall/rear-divider/unassigned-junction",
       "internal-wall/rear-wet-east/unassigned-junction"
     ],
     "excludedInventory": [
@@ -27951,12 +27974,6 @@
         "objectId": "internal-wall/bath-north",
         "interfaceId": "internal-wall/bath-north/unassigned-junction",
         "message": "A physical receiving path is unresolved for internal-wall/bath-north at internal-wall/bath-north/unassigned-junction."
-      },
-      {
-        "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
-        "objectId": "internal-wall/rear-divider",
-        "interfaceId": "internal-wall/rear-divider/unassigned-junction",
-        "message": "A physical receiving path is unresolved for internal-wall/rear-divider at internal-wall/rear-divider/unassigned-junction."
       },
       {
         "code": "STR_GRAVITY_RECEIVER_UNLOCATED",
@@ -28231,8 +28248,8 @@
       {
         "code": "STR_GRAVITY_OPENING_TRANSFER_REQUIRED",
         "objectId": "internal-wall/bed3-L-north",
-        "interfaceId": "wall-junction/plant-intermediate-arch+service-spine-wall",
-        "message": "Load crosses an opening at wall-junction/plant-intermediate-arch+service-spine-wall; the arch/lintel transfer is not qualified."
+        "interfaceId": "wall-junction/plant-intermediate-arch+service-spine",
+        "message": "Load crosses an opening at wall-junction/plant-intermediate-arch+service-spine; the arch/lintel transfer is not qualified."
       },
       {
         "code": "STR_GRAVITY_OPENING_TRANSFER_REQUIRED",
@@ -28993,10 +29010,9 @@
       "OPENING_TRANSFER_UNPROVED/rear-east",
       "OPENING_TRANSFER_UNPROVED/outer-west",
       "OPENING_TRANSFER_UNPROVED/outer-north",
-      "OPENING_TRANSFER_UNPROVED/wall-junction/plant-intermediate-arch+service-spine-wall",
+      "OPENING_TRANSFER_UNPROVED/wall-junction/plant-intermediate-arch+service-spine",
       "OPENING_TRANSFER_UNPROVED/wall-junction/outer-east",
       "UNLOCATED_RECEIVER/internal-wall/bath-north/unassigned-junction",
-      "UNLOCATED_RECEIVER/internal-wall/rear-divider/unassigned-junction",
       "UNLOCATED_RECEIVER/internal-wall/rear-wet-east/unassigned-junction",
       "PAD_SELFWEIGHT_UNQUANTIFIED/east-arch-lintel/seat-0",
       "PAD_SELFWEIGHT_UNQUANTIFIED/east-arch-lintel/seat-1",
@@ -57463,6 +57479,18 @@
       "stair-east-north"
     ],
     "combinedUltimateReactionKn": 60.82169377822599,
+    "steelStockClash": true,
+    "steelOverlapXYXYMm": [
+      2868.85,
+      8782.5,
+      3016.15,
+      8922.5
+    ],
+    "topFlangeOverlapZMm": [
+      3447.3,
+      3460
+    ],
+    "assembledJointGeometryAccepted": false,
     "reactionCentreXMm": 2906.5700556888255,
     "padXMm": [
       2756.5700556888255,
@@ -57597,6 +57625,10 @@
     {
       "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
       "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+    },
+    {
+      "code": "REAR_COMMON_STEEL_STOCK_CLASH",
+      "message": "The rear-wet and north stair beam stock overlaps at their common top-bearing plane. Individually contained pad contacts do not make an assemblable joint; separate the actual ends/seats or redesign the joint before selection."
     },
     {
       "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
@@ -59871,8 +59903,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "8dc66d5ec547fe32de4ae82ebb85730395c170dbb420ad0c85f1b0bcd0c96e56",
-    "caseDigest": "90ecb30978b2465b49b0d298495d13997001061d4eb54a4e025cdec95b39c035",
+    "bindingDigest": "2f9d7a601f919141ea0fb424909992b4a9bc879e26dd8507fcbbc16492ce028a",
+    "caseDigest": "c6110f36f72086af5ceec00a835c8be05c6f3f00393f74fb2c8841767dca3003",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
@@ -59902,9 +59934,9 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "e3a9c575eae43936f9e8dd519454fd0f1cb5ad75",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "b764da50c5380c7af210578ccc11dce186154585",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "f2460297890946e449599c4dfc8fac0fc538207c",
-      "compiler/reference-house/current-design/steel-precast-view.ts": "9de104e0d2fba1d8100f0d47d5790d02d54a5845",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "2a6398b06a8b2702591f992b0d92015d27edae4a",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
       "compiler/reference-house/current-design/steel-stability-kernel.ts": "eaf70802058b2dd5b7464c1b59c92af6a0640c59",
@@ -59912,7 +59944,7 @@
       "compiler/reference-house/current-design/service-spine-kernel.ts": "8f1e296ef0a68bc6f9e9b14889ea616ecd2197bf",
       "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "fa22b63c173f772a0657c26b82db063ffada3d74",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "b5e55ab05f4c5a3407489e18a17632a54bc6165a",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
       "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "971d0fbe784a24e7969229c67c63cba258efd605",

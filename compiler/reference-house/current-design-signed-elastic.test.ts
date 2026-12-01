@@ -149,7 +149,7 @@ test('finite lintel stock retains support axes and source loading, with contact-
   const source = JSON.parse(readFileSync('project/str/studies/steel-precast-east-ns.json', 'utf8'))
   const r = calculateSteelPrecast(source.geometry, source.settings), x = r.wholeFloorGravity
   if (x.status !== 'computed-boundary-ledger') throw new Error('Expected ledger')
-  assert.deepEqual(x.unresolvedReceiverIds, ['internal-wall/bath-north/unassigned-junction', 'internal-wall/rear-divider/unassigned-junction', 'internal-wall/rear-wet-east/unassigned-junction'])
+  assert.deepEqual(x.unresolvedReceiverIds, ['internal-wall/bath-north/unassigned-junction', 'internal-wall/rear-wet-east/unassigned-junction'])
   for (const id of ['east-arch-lintel', 'stair-west-upper-lintel']) {
     const b = r.beams.find(b => b.id === id)!, h = source.settings.padstoneLengthMm / 2
     const axes = id === 'east-arch-lintel' ? r.eastArchReceiver.supportingAxesYMm : r.westStairReceiver.supportingAxesYMm

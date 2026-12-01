@@ -36,15 +36,17 @@ test('wall junction partition conserves every gross-wall origin and retains unsu
   if (x.status !== 'computed-boundary-ledger') throw Error('Expected known ledger')
   assert.equal(x.locatedPadInterfaces.length, 21)
   assert.deepEqual(x.unresolvedReceiverIds, ['internal-wall/bath-north/unassigned-junction',
-    'internal-wall/rear-divider/unassigned-junction', 'internal-wall/rear-wet-east/unassigned-junction'])
+    'internal-wall/rear-wet-east/unassigned-junction'])
   const missing = x.terminalCuts.filter(c => c.status === 'unlocated-cut')
-  for (const id of ['bath-north', 'rear-divider', 'rear-wet-east']) {
+  for (const id of ['bath-north', 'rear-wet-east']) {
     const w = x.internalUpperWallInventory.walls.find(w => w.id === id)!
     const cuts = missing.filter(c => c.originId === `internal-wall/${id}`)
     close(cuts.reduce((n, c) => n + c.permanentKn, 0), w.lineKnM * .2625)
     assert.ok(cuts.every(c => c.atXYMm[w.alongAxis] > 11737.5))
   }
   assert.ok(x.locatedWallJunctions.some(j => j.receivingWallIds.includes('study-L-return')))
+  assert.ok(x.locatedWallJunctions.some(j => j.originId === 'internal-wall/rear-divider' && j.extentMm[1] === 12000
+    && j.receivingWallIds.includes('loggia-east-weather')), 'Actual wall body, not its clipped floor-support interval, controls the junction')
   assert.ok(x.locatedWallJunctions.some(j => j.receivingWallIds.length > 1))
   assert.ok(x.locatedWallJunctions.every(j => !j.lowerPathAndResistanceAccepted && !j.junctionLoadSharingAccepted))
   assert.ok(x.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
@@ -94,4 +96,22 @@ test('source-derived narrow contact rejects shortened, shifted, missing-core and
     ? { ...w, core: w.core.map(v => v + 200) } : w) })
   fail(pads, { ...r.geometry, floorSupportWalls: r.geometry.floorSupportWalls.map(w => w.id === 'service-spine'
     ? { ...w, holes: [...w.holes, [2450, 2600]] } : w) })
+})
+
+test('individually located rear pad contacts do not conceal coincident physical top flanges', () => {
+  const r = current(), joint = r.rearCommonBearing
+  assert.ok(joint.planFootprintScreen)
+  assert.equal(joint.assembledJointGeometryAccepted, false)
+  assert.ok(joint.steelStockClash)
+  const overlap = joint.steelOverlapXYXYMm!, z = joint.topFlangeOverlapZMm!
+  close(overlap[2] - overlap[0], 147.3); close(overlap[3] - overlap[1], 140); close(z[1] - z[0], 12.7)
+  assert.ok(r.diagnostics.some(d => d.code === 'REAR_COMMON_STEEL_STOCK_CLASH'))
+  const thinner = calculateSteelPrecast(r.geometry, { ...r.settings, padstoneWidthMm: 100 })
+  close(thinner.rearCommonBearing.steelOverlapXYXYMm![3] - thinner.rearCommonBearing.steelOverlapXYXYMm![1], 100)
+  const separated = calculateSteelPrecast({ ...r.geometry, beams: r.geometry.beams.map(b => b.id === 'rear-wet'
+    ? { ...b, a: [b.a[0], b.a[1] + 200] as const } : b) }, r.settings)
+  assert.equal(separated.rearCommonBearing.steelStockClash, false)
+  assert.equal(separated.rearCommonBearing.steelOverlapXYXYMm, null)
+  assert.equal(separated.rearCommonBearing.assembledJointGeometryAccepted, false)
+  assert.equal(separated.wholeFloorGravity.completeHouseProof, false)
 })

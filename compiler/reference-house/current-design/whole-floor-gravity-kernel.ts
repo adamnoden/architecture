@@ -149,11 +149,14 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   // At a true junction the union is one terminal interface, not an arbitrary
   // stiffness-free division between overlapping walls.
   const receivingWalls = [
-    ...floor.topology.supports.filter(p => p.material === 'masonry').map(p => ({ id: p.id,
+    // Floor support extents are clipped to the floor domain. An actual wall's
+    // authored body controls junctions beyond those extents.
+    ...floor.topology.supports.filter(p => p.material === 'masonry'
+      && !g.floorSupportWalls.some(w => p.id === w.id || p.id === `${w.id}-wall`)).map(p => ({ id: p.id,
       along: p.axis === 'x' ? 1 : 0, rect: p.axis === 'x'
         ? [p.atMm - p.widthMm / 2, p.extentMm[0], p.atMm + p.widthMm / 2, p.extentMm[1]]
         : [p.extentMm[0], p.atMm - p.widthMm / 2, p.extentMm[1], p.atMm + p.widthMm / 2], holes: p.openingsMm })),
-    ...g.floorSupportWalls.filter(w => !floor.topology.supports.some(p => p.id === w.id || p.id === `${w.id}-wall`)).map(w => {
+    ...g.floorSupportWalls.map(w => {
       const along = w.a[0] === w.b[0] ? 1 : 0
       if (w.a[1 - along] !== w.b[1 - along] || w.core.length !== 2 || w.core[0] >= w.core[1]) throw new TypeError(`Unsupported receiving wall ${w.id}`)
       const lo = Math.min(w.a[along], w.b[along]), hi = Math.max(w.a[along], w.b[along])

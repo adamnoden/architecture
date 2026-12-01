@@ -156,7 +156,10 @@ export function drawSteelPrecastComparison(result: ReturnType<typeof calculateSt
             a: { x: at.x - 1.5, y: at.y + a * 1.5 }, b: { x: at.x + 1.5, y: at.y + b * 1.5 },
             metadata: { objectId: cut.originId, interfaceId: cut.receiverId, permanentKn: cut.permanentKn, resistanceAccepted: false } }))
         }),
-        text('unit-gravity-boundary', 274, 269, `${result.wholeFloorGravity.locatedPadInterfaces.filter(p => p.planContactContained).length} finite seats; crosses: unsupported gravity cuts.`),
+        text('unit-gravity-boundary', 274, 269, `${result.wholeFloorGravity.locatedPadInterfaces.filter(p => p.planContactContained).length} finite plan seats; crosses: unsupported cuts.`),
+        ...(result.rearCommonBearing.steelStockClash ? [
+          text('unit-rear-stock-clash', 274, 276, 'Rear joint: steel stock clashes; assembly unresolved.'),
+        ] : []),
       ] : []),
       text('unit-court', up(4900, 6200).x, up(4900, 6200).y, 'OPEN COURT', 'label'),
       text('unit-stair', up(700, 6500).x, up(700, 6500).y, 'STAIR VOID', 'label'),

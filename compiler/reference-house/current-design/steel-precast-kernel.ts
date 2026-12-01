@@ -506,6 +506,14 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const rearPadXMm = [rearBearingCentreXMm - s.padstoneLengthMm / 2, rearBearingCentreXMm + s.padstoneLengthMm / 2]
   const rearSteelFootprintXMm = [Math.min(rearWet.a[0] - rearWet.section.widthMm / 2, stair.b[0] - stair.section.widthMm / 2),
     Math.max(rearWet.a[0] + rearWet.section.widthMm / 2, stair.b[0] + stair.section.widthMm / 2)]
+  // Both members use the same upper-floor top-bearing plane. Their actual
+  // finite stock must coexist; separate pad containment does not prove this.
+  const rearSteelOverlapXYXYMm = [Math.max(rearWet.a[0] - rearWet.section.widthMm / 2, stair.a[0] - stair.section.widthMm / 2),
+    Math.max(rearWet.a[1], stair.a[1]), Math.min(rearWet.a[0] + rearWet.section.widthMm / 2, stair.a[0] + stair.section.widthMm / 2),
+    Math.min(rearWet.b[1], stair.b[1])]
+  const rearTopFlangeOverlapZMm = [topBearingSteelTopMm - Math.min(rearWet.section.flangeThicknessMm, stair.section.flangeThicknessMm), topBearingSteelTopMm]
+  const rearSteelStockClash = rearSteelOverlapXYXYMm[0] < rearSteelOverlapXYXYMm[2]
+    && rearSteelOverlapXYXYMm[1] < rearSteelOverlapXYXYMm[3]
   const rw = geometry.rearReceivingWall
   const rearPadYMm = [rw.axisYMm - s.padstoneWidthMm / 2, rw.axisYMm + s.padstoneWidthMm / 2]
   const rearPadFits = rearPadYMm[0] >= rw.coreYMm[0] && rearPadYMm[1] <= rw.coreYMm[1]
@@ -562,6 +570,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     ...(landingDeltaMm !== 0 ? [{ code: 'STAIR_WINDOW_AND_GUARD_CHANGE', message: 'The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver.' }] : []),
     ...beams.filter(b => b.screen !== 'within-elastic-screen').map(b => ({ code: 'BEAM_ELASTIC_SCREEN_FAIL', message: b.id })),
     ...(!rearPadFits ? [{ code: 'REAR_COMMON_BEARING_GEOMETRY_FAIL', message: 'The combined rear-wet/stair bearing does not fit the receiving wall, opening or steel footprints.' }] : []),
+    ...(rearSteelStockClash ? [{ code: 'REAR_COMMON_STEEL_STOCK_CLASH', message: 'The rear-wet and north stair beam stock overlaps at their common top-bearing plane. Individually contained pad contacts do not make an assemblable joint; separate the actual ends/seats or redesign the joint before selection.' }] : []),
     { code: 'REAR_COMMON_BEARING_RESISTANCE_REQUIRED', message: 'The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities.' },
     ...precastFloor.diagnostics.map(d => ({ code: d.code, message: `${d.objectId}: ${d.detail}` })),
     { code: 'PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED', message: 'Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified.' },
@@ -708,6 +717,8 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
       revisedWidthMm: revisedEntranceEdgesMm[1] - revisedEntranceEdgesMm[0],
       widthLossMm: geometry.entranceVoidXYWHMm[2] - (revisedEntranceEdgesMm[1] - revisedEntranceEdgesMm[0]) },
     rearCommonBearing: { memberIds: [rearWet.id, stair.id], combinedUltimateReactionKn: combinedRearReactionKn,
+      steelStockClash: rearSteelStockClash, steelOverlapXYXYMm: rearSteelStockClash ? rearSteelOverlapXYXYMm : null,
+      topFlangeOverlapZMm: rearSteelStockClash ? rearTopFlangeOverlapZMm : null, assembledJointGeometryAccepted: false as const,
       reactionCentreXMm: rearBearingCentreXMm, padXMm: rearPadXMm, steelFootprintXMm: rearSteelFootprintXMm,
       sourceWallCoreYMm: rw.coreYMm, nominalPressureMpa: combinedRearReactionKn * 1000 / (s.padstoneLengthMm * s.padstoneWidthMm),
       planFootprintScreen: rearPadFits, rawStairEndToWallCoreMm: rw.coreYMm[0] - (geometry.stair.footprintXYWHMm[1] + geometry.stair.footprintXYWHMm[3]),

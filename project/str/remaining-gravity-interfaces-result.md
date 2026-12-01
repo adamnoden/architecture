@@ -2,9 +2,9 @@
 
 ## Result and decision
 
-Develop the four remaining finite beam-end contacts and locate previously unassigned gross upper-wall portions against actual receiving wall footprints. Preserve the source support axes and the actual floor bodies. This reduces unresolved receiver identities from **14 to 3** and increases nominal beam-seat interfaces from **17 to 21** in the long north–south comparison. It does not close STR-FLOOR-PORTAL or adopt the higher house.
+Develop the four remaining finite beam-end contacts and locate previously unassigned gross upper-wall portions against actual receiving wall footprints. Preserve the source support axes and the actual floor bodies. This reduces unresolved receiver identities from **14 to 2** and increases nominal beam-seat interfaces from **17 to 21** in the long north–south comparison. It does not close STR-FLOOR-PORTAL or adopt the higher house.
 
-The unresolved identities are the bath-north, rear-divider and rear-wet-east gross wall tails. Each extends 262.5 mm beyond the declared outer masonry core, to its authored 12000 mm endpoint. Together these retain **10.25325 kN** in explicit unresolved cuts. No wall mass is deleted, no outer leaf is invented, and no material outside the declared core is accepted as a receiver. Resolve the authored wall termination and the enclosure junction together before architectural selection.
+The unresolved identities are the bath-north and rear-wet-east gross wall tails. Each extends 262.5 mm beyond the declared outer masonry core, to its authored 12000 mm endpoint. Together these retain **6.86805 kN** in explicit unresolved cuts. No wall mass is deleted, no outer leaf is invented, and no material outside the declared core is accepted as a receiver. Resolve the authored wall termination and the enclosure junction together before architectural selection.
 
 ## Four finite ends
 
@@ -18,7 +18,11 @@ The four new pads have no authored depths or mass volumes. Their selfweight rema
 
 Only previously unassigned remainders enter the new method. Existing floor, beam and direct-line allocations retain priority. The method partitions each remainder at actual source receiving-wall rectangle edges and aperture intervals. A receiver must contain the full upper-wall core in the transverse direction and the complete partition interval. Intersecting receivers form one named junction cut; the algorithm does not guess a stiffness-based split between them. Perpendicular apertures are checked against the full upper-wall core.
 
-The current source yields **18 located junction intervals**. Their forces stay at their actual original centroids, with force and both horizontal first moments independently conserved for every origin. Opening transfers, joint load sharing, lower wall/arch paths and receiver resistance remain explicit obligations. Removing a required wall ID fails before compilation; displacing a core restores unassigned cuts and the affected floor-allocation diagnostic. Unsupported geometry does not acquire a former pass.
+Actual source wall bodies control beyond the floor-support projections; those floor projections are clipped for a different purpose. In particular the retained loggia-east weather wall receives the rear-divider continuation to its actual 12000 mm endpoint. The current source yields **19 located junction intervals**. Their forces stay at their actual original centroids, with force and both horizontal first moments independently conserved for every origin. Opening transfers, joint load sharing, lower wall/arch paths and receiver resistance remain explicit obligations. Removing a required wall ID fails before compilation; displacing a core restores unassigned cuts and the affected floor-allocation diagnostic. Unsupported geometry does not acquire a former pass.
+
+## Shared rear-joint challenge
+
+The actual rear-wet and north stair beam stock overlaps at their common upper-floor top-bearing plane. The intersection is 147.3 × 140 mm in plan, with 12.7 mm of coincident top flange depth. This pre-existing consequence of the finite-end development is now an explicit `REAR_COMMON_STEEL_STOCK_CLASH`, with numerical overlap geometry, separate from individually contained pad contacts. No cutback, end plate, height offset or connection is silently invented. Assembly selection is blocked. To retain two opposed 140 mm seats and a 20 mm end joint requires at least 300 mm of longitudinal receiving territory before the actual pad, masonry, tolerance and stair/room checks; the current 140 mm core cannot provide it. Develop separated seats in a wider rear wall or another genuine joint, and recompute its reactions, stock, pad and occupied-space consequences.
 
 ## Shared computation and views
 
@@ -28,4 +32,4 @@ The saved design and stages remain byte-for-byte equivalent as semantic objects;
 
 ## Remaining work
 
-Resolve the three gross-wall/enclosure terminations; join exterior enclosure, roof and the lower masonry/ground inventory; complete opening/couple, pad/member, connection, product, diaphragm and lateral checks; and reconcile the 350 mm higher floor with occupied architecture before selection. The 700 mm floor-zone development choice and the current occupied house remain distinct. No new canonical packet, external review, owner aesthetic acceptance or construction release is claimed.
+Resolve the rear steel stock clash and two gross-wall/enclosure terminations; join exterior enclosure, roof and the lower masonry/ground inventory; complete opening/couple, pad/member, connection, product, diaphragm and lateral checks; and reconcile the 350 mm higher floor with occupied architecture before selection. The 700 mm floor-zone development choice and the current occupied house remain distinct. No new canonical packet, external review, owner aesthetic acceptance or construction release is claimed.
