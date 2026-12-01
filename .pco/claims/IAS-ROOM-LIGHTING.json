@@ -9,8 +9,8 @@
     "label": "water-20261201"
   },
   "claimedAt": "2026-12-01T17:23:22.703Z",
-  "heartbeatAt": "2026-12-01T17:37:19.177Z",
-  "expiresAt": "2026-12-01T18:22:19.177Z",
+  "heartbeatAt": "2026-12-01T17:44:50.359Z",
+  "expiresAt": "2026-12-01T18:29:50.359Z",
   "branch": "work/water-development-20261201",
   "predecessor": {
     "leaseId": "3f50f982-ff82-4b41-bca6-a8d9d12e9019",
@@ -33,5 +33,11 @@
       "next": "IAS-ROOM-LIGHTING remainsplanned. Continue only under a fresh canonical lease: complete supported continuous raw-receiving-to-dressed cable transfer and first-lighting handling, then actual supplied sleeve/cap/gland and physical/material/owner boundaries. Root STR continuation1641 remains separate.",
       "blocker": "Executor unavailable: this is documented connector-only exact-CAS release with verified readback, not a CLI release or local cleanup. Temporary IAS worktrees/symlinks could not be cleaned after outage; no local cleanup claim."
     }
+  },
+  "pr": 1646,
+  "checkpoint": {
+    "evidence": "Draft PR1646 remote f73ca53e tree5248b62e exactly equals reviewed local745b9924; typecheck/sourceaudit0/render pass; focused tests and strict producer pending.",
+    "next": "Inspect local proof and exact-head CI, reconcile any main movement, then canonical publication preflight with coordinator.",
+    "blocker": "Draft until remaining proof passes; continuous whole-cut transfer remains outside this bounded result."
   }
 }
