@@ -9,8 +9,8 @@
     "label": "issue-comment-7319132547"
   },
   "claimedAt": "2026-12-01T17:20:48.000Z",
-  "heartbeatAt": "2026-12-01T17:20:48.000Z",
-  "expiresAt": "2026-12-01T18:05:48.000Z",
+  "heartbeatAt": "2026-12-01T17:44:01.018Z",
+  "expiresAt": "2026-12-01T18:29:01.018Z",
   "branch": "work/mvb-chat-7319132547",
   "predecessor": {
     "leaseId": "eb23b12f-2e18-4f4e-aebe-05cc4004d2ec",
@@ -33,5 +33,10 @@
       "next": "Wait for health and fresh hosted canonical preflight; reverify main/head/live claim and merge expected head. Reconcile #1103, canonical gateway release and remote branch cleanup.",
       "blocker": "Local execution/rendering environment unavailable. SVG bytes already inspected and unchanged; fresh PDF images and local branch/mailbox/scratch cleanup unavailable."
     }
+  },
+  "checkpoint": {
+    "evidence": "Pushed 87e8d6124234edf61be7203378928226745ff5d7, tree6aa96892; new rear-endplate finite geometry and per-origin gravity tests4/4 pass; original controls retained",
+    "next": "Inspect exact-head CI and focused suite; reconcile any earlier parallel merges; fresh preflight then expected-head merge",
+    "blocker": "CI and browser proof pending; packet remains planned"
   }
 }
