@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 74,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
   "holder": {
     "kind": "chatgpt",
     "label": "finite-lintel-seats-20261130"
   },
   "claimedAt": "2026-11-30T23:04:16.460Z",
-  "heartbeatAt": "2026-12-01T00:23:08.660Z",
-  "expiresAt": "2026-12-01T01:08:08.660Z",
+  "heartbeatAt": "2026-12-01T00:24:30.443Z",
+  "expiresAt": "2026-12-01T00:24:30.443Z",
   "predecessor": {
     "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
     "generation": 73,
@@ -39,5 +39,7 @@
     "next": "STR-FLOOR-PORTAL remains planned:14receiver identities remain, comprising10gross-wall junctions, rearWet north, studycap west and2spine ends. Join missing exterior/roof/lowerpath inventory, complete member/connection/product/diaphragm/lateral and inhabited datum coordination before selection. Accepted maina354 is recovery anchor; no further work in this session.",
     "blocker": "No complete-house inventory, full pad underface/lower receiver/ground resistance, installed/material/physical or owner adoption acceptance. Handoff release follows accepted bounded integration."
   },
-  "pr": 1642
+  "pr": 1642,
+  "releasedAt": "2026-12-01T00:24:30.443Z",
+  "releaseReason": "handoff"
 }
