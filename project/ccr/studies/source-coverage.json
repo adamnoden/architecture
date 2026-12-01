@@ -598,7 +598,8 @@
         "project/had/inlet-isolation-product-recovery-20261123.md",
         "project/had/inlet-retained-service-route-comparison.md",
         "project/had/split-isolation-station-development.md",
-        "project/had/store-drain-development.md"
+        "project/had/store-drain-development.md",
+        "project/had/plant-carrier-development.md"
       ],
       "authorRoots": [
         "compiler/reference-house/current-design/inlet-fixed-entry.ts",
@@ -638,7 +639,20 @@
         "compiler/reference-house/current-design/inlet-known-gravity.ts",
         "compiler/reference-house/current-design/inlet-open-closed-outfall.ts",
         "compiler/reference-house/current-design/inlet-store-drain.ts",
-        "compiler/reference-house/current-design/inlet-store-drain-choice.ts"
+        "compiler/reference-house/current-design/inlet-store-drain-choice.ts",
+        "compiler/reference-house/current-design/inlet-plant-carrier.ts",
+        "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts",
+        "project/had/studies/inlet-plant-carriers.ts",
+        "project/had/studies/inlet-plant-supports.ts",
+        "project/had/studies/inlet-plant-support-input.ts",
+        "project/had/studies/plant-carrier-geometry.ts",
+        "project/had/studies/plant_carrier_comparison.py",
+        "project/had/studies/inlet_plant_supports.py",
+        "project/had/studies/tube_route_condensation.py",
+        "project/had/studies/tube_route_motion.py",
+        "project/str/studies/joined_successor_kernel.py",
+        "project/str/studies/structural-linear.py",
+        "compiler/core/identity.ts"
       ],
       "authoredInputs": [
         "compiler/reference-house/current-design/inlet-electrical-screen.ts",
@@ -649,7 +663,9 @@
         "project/had/studies/inlet-split-plant-station-candidate.json",
         "project/had/studies/inlet-split-plant-branch-candidate.json",
         "project/had/studies/inlet-split-plant-room-candidate.json",
-        "project/had/studies/inlet-store-drain-candidate.json"
+        "project/had/studies/inlet-store-drain-candidate.json",
+        "project/had/studies/inlet-plant-carrier-choice.json",
+        "project/had/studies/inlet-plant-support-inputs.json"
       ],
       "inputReceipts": [
         "project/had/studies/south-inlet-under-sill.json",
@@ -665,7 +681,8 @@
         "project/ias/studies/utility-first-release.json",
         "project/had/studies/boundary-service-lodge.json",
         "project/str/studies/current-house-grid.json",
-        "project/had/studies/inlet-fixed-station.json"
+        "project/had/studies/inlet-fixed-station.json",
+        "project/str/studies/open-loggia-support.json"
       ],
       "receipts": [
         "project/had/studies/inlet-cabinet-copper.results.json",
@@ -686,7 +703,9 @@
         "project/had/studies/inlet-split-plant-branch.svg",
         "project/had/studies/inlet-split-plant-room.svg",
         "project/had/studies/inlet-open-closed-outfalls.svg",
-        "project/had/studies/inlet-store-drain.svg"
+        "project/had/studies/inlet-store-drain.svg",
+        "project/had/studies/inlet-plant-carriers.results.json",
+        "project/had/studies/inlet-plant-carriers.svg"
       ],
       "consumers": [
         "compiler/reference-house/current-design/compile.ts",
@@ -697,7 +716,10 @@
         "project/ade/browser-editor/engineering.html",
         "compiler/reference-house/current-design-inlet-room-pocket.test.ts",
         "compiler/reference-house/current-design-inlet-open-closed-outfall.test.ts",
-        "compiler/reference-house/current-design-inlet-store-drain.test.ts"
+        "compiler/reference-house/current-design-inlet-store-drain.test.ts",
+        "compiler/reference-house/current-design-inlet-plant-carriers.test.ts",
+        "compiler/reference-house/current-design-inlet-plant-carrier-integration.test.ts",
+        "scripts/compile-current-design.ts"
       ],
       "producerChecks": [
         "node --import tsx --test compiler/reference-house/current-design-inlet-fixed-entry.test.ts compiler/reference-house/current-design-inlet-fixed-pipeline.test.ts",
@@ -724,7 +746,8 @@
         "node --import tsx --test compiler/reference-house/current-design-inlet-incident-stations.test.ts",
         "node --import tsx --test compiler/reference-house/current-design-inlet-known-gravity.test.ts",
         "node --import tsx --test compiler/reference-house/current-design-inlet-open-closed-outfall.test.ts",
-        "node --import tsx --test compiler/reference-house/current-design-inlet-store-drain.test.ts"
+        "node --import tsx --test compiler/reference-house/current-design-inlet-store-drain.test.ts",
+        "node --import tsx project/had/studies/inlet-plant-carriers.ts --check"
       ]
     },
     {
@@ -2959,6 +2982,15 @@
       ],
       "format": "map",
       "algorithm": "sha256"
+    },
+    {
+      "receipt": "project/had/studies/inlet-plant-carriers.results.json",
+      "location": [
+        "source",
+        "methodFingerprints"
+      ],
+      "format": "map",
+      "algorithm": "sha256"
     }
   ],
   "gitBlobs": {
@@ -3191,7 +3223,7 @@
     "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
     "compiler/reference-house/current-design/structural-successor.ts": "9ae813ed40695e6e94df43caa0b45e7db54d02c4",
     "compiler/reference-house/current-design/inlet-support.ts": "a2404befdbeda6464bc9f772d25bccd8d78d2479",
-    "compiler/reference-house/current-design/engineering-document.ts": "42b3a502b1a18ceea13efac2ffbb01ce371e17b2",
+    "compiler/reference-house/current-design/engineering-document.ts": "ddadf5b6f6cee634a2d27d53eb9c4fb607d4ca68",
     "project/had/inlet-assembly-convergence.md": "21719c69b3ec916043e53d7ae0891d5c6ce7aae5",
     "project/str/studies/floor-portal-fixed-wall-head.py": "807159aa9439837489d3e95f9bf359983635c342",
     "project/str/studies/floor-portal-north-transfer.py": "20f79473e3fd3e88351b3fa4d68ac1f1ef476d03",
@@ -3204,7 +3236,7 @@
     "compiler/reference-house/current-design/inlet-fixed-entry.ts": "9ad3f449b36d8770ac1a1bfe167210fbca7581bf",
     "compiler/reference-house/current-design/inlet-fixed-case.ts": "6a6670cf3dab365e41b4bf5e7c4a82ee2a0cd82f",
     "compiler/reference-house/current-design/inlet-fixed-operating.ts": "8d2a9e0132d300e697cff2661f01222a7b661b45",
-    "compiler/reference-house/current-design/compile.ts": "6591ff499379b120356965e645ae13dd8d87cb28",
+    "compiler/reference-house/current-design/compile.ts": "7a2522f1a3f6d0e3828ff63903767c39f67ac465",
     "project/mat/envelope-ground-boundary.md": "7aae65350ded7bff6e21c4425153af3cdaec41d2",
     "project/owner-house-charter.md": "f62e5df863f65468913b509e0c16eeecdb88f7ff",
     "project/mat/studies/conventional-ground-junction.json": "5d899197848d0f951d8ff4573983aff81d4fd32f",
@@ -3264,7 +3296,7 @@
     "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
     "compiler/reference-house/current-design/inlet-fixed-shared-service-frame.ts": "43a0ff67f3a38aa1f050859c893efbb8f5087f32",
     "project/had/fixed-inlet-shared-service-frame-development.md": "6b52562f403e1b2c2c8df405c0471408f0952feb",
-    "scripts/compile-current-design.ts": "565d993c27fa9605a63b784b58b10b579928134c",
+    "scripts/compile-current-design.ts": "98b337157de38d07643ada762cd0bbbf044856fb",
     "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
     "project/str/vertical-rc-floor-gravity-result.md": "0e1e13b47a082c77ebc9d652b54b5b10a36b814d",
     "project/str/studies/vertical-rc-floor-proof.json": "55d3f2ddae0c23fd04524b41988fa0a13f9d9869",
@@ -3321,8 +3353,8 @@
     "project/had/inlet-source-and-room-decision.md": "60c2f3c38881c4b00b5cc2e3cdf43c3e82bce6a8",
     "project/had/studies/inlet-source-envelope.results.json": "b5ea4f74cbbebf85db825b62d6ba95ce61b31ba0",
     "project/had/studies/inlet-source-envelope.svg": "3fdd623d686501381fc3fa4953e46fe2a9c5774a",
-    "compiler/reference-house/current-design/engineering-edit.ts": "b79253fdbedb76ee8930cdede35d12993c1b0bd4",
-    "project/ade/browser-editor/engineering-api.ts": "1555c8515ba138755417ade662a96a43c9690406",
+    "compiler/reference-house/current-design/engineering-edit.ts": "c6bec2cd04d3a73ec76a609a238df310d9507e3f",
+    "project/ade/browser-editor/engineering-api.ts": "09ecdd47d92c928dc85db0b1c77ce4edd9a4a7e2",
     "project/ade/browser-editor/engineering-editor.ts": "eced0c481ab184ac61c91860f76aa66b60d203a0",
     "compiler/reference-house/current-design/structural-upper-bearing.ts": "6a00ab6cfc80888a76de7959ecbd0d2e52e15ddf",
     "project/str/studies/named_plate_load.py": "bb85eb7836d4ff1bccff91729a31112ac1f961cb",
@@ -3705,6 +3737,24 @@
     "compiler/reference-house/current-design-study-cable-installation.test.ts": "ab4c880748234554697417cce8ad676739cc5d76",
     "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
     "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "b5e55ab05f4c5a3407489e18a17632a54bc6165a",
-    "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e"
+    "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+    "compiler/reference-house/current-design/inlet-plant-carrier.ts": "8efe349e90c11e2ff291027c773dd2666a531387",
+    "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts": "eb713229ce5f792c840bed395945c2e415ba8ebb",
+    "project/had/studies/inlet-plant-carriers.ts": "bb2b291555cb5070f64ad32ab2431103ff4c9aa7",
+    "project/had/studies/inlet-plant-supports.ts": "f6af08410b71d713aece169e7107800737ee42cc",
+    "project/had/studies/inlet-plant-support-input.ts": "2b5807af873e24e087f89e9e5f2299150951fb3d",
+    "project/had/studies/plant-carrier-geometry.ts": "8e4cd59378656ee1b9528c5080261f099d10fa11",
+    "project/had/studies/plant_carrier_comparison.py": "41c28282439c6fc1e24eb82617f3de2165b46cb5",
+    "project/had/studies/inlet_plant_supports.py": "f75ea011439628dbcc6a5ae9bd73c91fb27157ba",
+    "project/had/studies/tube_route_condensation.py": "51b2c974edfbcbc9ee3426b5242fec828fc9fc1b",
+    "project/had/studies/tube_route_motion.py": "7a07b58b91a71c1239cd5ed6f11d13820a60cfec",
+    "project/had/studies/inlet-plant-carrier-choice.json": "acca86beb2a4ef90f62f35769c5da1addbe2ad2c",
+    "project/had/studies/inlet-plant-support-inputs.json": "12c3f806e14f2e03c442efc4a18aa351665cee62",
+    "project/had/plant-carrier-development.md": "38e66ff5ded094e43416a7c83a07c01d411b22e0",
+    "project/had/studies/inlet-plant-carriers.results.json": "1212ba1e8fe2b9bc271d1c8dd99ce85c77eb8f9e",
+    "project/had/studies/inlet-plant-carriers.svg": "b0ddccc702c60b890f9b2876d5177e189194c1d0",
+    "compiler/reference-house/current-design-inlet-plant-carriers.test.ts": "b0f755f4549f03f6e71dbc7003a54cec703a9737",
+    "compiler/core/identity.ts": "543e3e90b97cba03ae57543410b25a282693e96d",
+    "compiler/reference-house/current-design-inlet-plant-carrier-integration.test.ts": "1cc4454958385ce02ea1fbf054c0861ebe1a62df"
   }
 }
