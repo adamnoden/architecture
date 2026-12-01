@@ -1,7 +1,7 @@
 {
   "schema": "ias-study-lighting-review/1",
   "methodSHA256": {
-    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "0f14a99422af81dd33f03bc0a7d8922f579f920671bf3888e6f19a7e1fe9a3b3",
+    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "e890d25b6be81fca8cf2fe3e9e6398c11c29833b03b292d6da1704d798ba7308",
     "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
     "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "abb1ed93eeaef7afb34c4fb881a4bec91868c0c0963d286f59ce99a4fad6b676",
     "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "0c6e4fb27babcf1a2ca898438ed3087eb7bc332c9c634a83d908027dc305b974",
@@ -13,7 +13,7 @@
     "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "105716ebc3bf7677357459197c727650c74ffaa698fbdd6bcfb1612c68fab2b8",
     "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "5a98200b9a377eab51d1e0c098efebd4762d4461f8f9f81eec745643da5ea659",
     "compiler/reference-house/current-design/assemblies/study-lighting.ts": "322634effb83407d9459d73f5d3ff82b13c7aba1a08afaf4ceee5c721a52b960",
-    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "3fd5f8cc0e7907168c027cd218dd861205a77f4ef4a80f27645b157ad2a8af40",
+    "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "3265aba1044aae2f7db171e672a3e0e7a06e0271909d10c25f155eab8e970763",
     "project/ias/studies/adaptable-study-lighting.mjs": "8a228d3697cbac4ef4e828c14ac169ad04338555c7027d95ec3efc3c2ee4ea08"
   },
   "reference": {
@@ -52,14 +52,14 @@
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "inputsSHA256": {
         "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-        "project/ias/studies/lighting-component-references.json": "e59669f868ac15e63050282957a13171a4f5ae99c15d3c223aeb379380349d10"
+        "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
       }
     },
-    "caseDigest": "c5ccc7f29082118b8da8aed6c562b92426d8c8c42ff4efba91735a80d87c2004",
+    "caseDigest": "269e00879e43fceed1b87b32cae857dd8b8d08552f6f44f2322933c2744a0f0f",
     "circuit": {
       "schema": "ias-study-circuit/1",
       "status": "SPECIFIED_DEVELOPMENT",
-      "designDigest": "b3e997b1fbcb24a63a6fe5fa8c848315a27c3d636b41b8183416a953fa8cb6c6",
+      "designDigest": "eb02978948fde8f5ccece3342beaef4e5dbd9bc36d4986ce486d0050cbb09d57",
       "source": {
         "room": {
           "currentPlanBasis": "RH-LAYOUT-REVISION-02",
@@ -81,13 +81,13 @@
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "inputsSHA256": {
           "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-          "project/ias/studies/lighting-component-references.json": "e59669f868ac15e63050282957a13171a4f5ae99c15d3c223aeb379380349d10"
+          "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
         }
       },
       "installation": {
         "schema": "ias-study-cable-installation-result/1",
         "sourceSupported": true,
-        "designDigest": "e52460daa0515a98021c40a30c81bb5336ba95f876d27007e6c5c8b68eb5dfed",
+        "designDigest": "1850009a2f88cd6eedf6796605fab8fb1e04e7dc2eb25463902f643cac5b7780",
         "status": "NECESSARY_LOCAL_GEOMETRY_COMPARISON",
         "issues": [],
         "offsetFamily": [
@@ -2972,6 +2972,353 @@
           1650,
           3050
         ],
+        "firstLightingOperation": {
+          "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+          "rawSiblingErrorMm": 0.004535926586839071,
+          "rawSiblingState": "whole-cut-raw-socket-park",
+          "phaseCount": 81,
+          "contactCount": 648,
+          "lowerContact": {
+            "kind": "actual-entry-quarter-circle",
+            "angleDeg": -45,
+            "notSocketStraightTailProxy": true
+          },
+          "hands": [
+            {
+              "id": "lower-bend-fingers",
+              "offsetMm": 80,
+              "contactMm": [
+                1189.3367316934034,
+                3118.5,
+                265.6632683065966
+              ],
+              "boxMm": [
+                1179.3367316934034,
+                3070,
+                255.6632683065966,
+                20,
+                58.5,
+                20
+              ],
+              "shoulderMm": [
+                1350,
+                2690,
+                600
+              ],
+              "reachMm": 567.7503735705732,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "DB-UTILITY/L3/STUDY-LIGHTING/gland",
+                "reserveMm": 32.33673169340341
+              },
+              "rawSiblingReserveMm": 39.15873238000975,
+              "minimumArmFixed": {
+                "id": "DB-UTILITY/L3/STUDY-LIGHTING/gland",
+                "reserveMm": 12.36754528429752
+              },
+              "rawSiblingArmReserveMm": 19.658732380009752,
+              "minimumReserveMm": 12.36754528429752,
+              "maximumReachMm": 568.0642566786036
+            },
+            {
+              "id": "lower-bend-palm",
+              "offsetMm": 80,
+              "contactMm": [
+                1189.3367316934034,
+                3118.5,
+                265.6632683065966
+              ],
+              "boxMm": [
+                1149.3367316934034,
+                2990,
+                275.6632683065966,
+                80,
+                80,
+                60
+              ],
+              "shoulderMm": [
+                1350,
+                2690,
+                600
+              ],
+              "reachMm": 567.7503735705732,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "DB-UTILITY/L3/STUDY-LIGHTING/gland",
+                "reserveMm": 27.96208696085821
+              },
+              "rawSiblingReserveMm": 59.15873238000975,
+              "minimumArmFixed": {
+                "id": "DB-UTILITY/L3/STUDY-LIGHTING/gland",
+                "reserveMm": 12.36754528429752
+              },
+              "rawSiblingArmReserveMm": 19.658732380009752,
+              "minimumReserveMm": 12.36754528429752,
+              "maximumReachMm": 568.0642566786036
+            },
+            {
+              "id": "upper-0/fingers",
+              "offsetMm": 0,
+              "contactMm": [
+                1095,
+                3118.5,
+                2925
+              ],
+              "boxMm": [
+                1080,
+                3108.5,
+                2905,
+                30,
+                20,
+                40
+              ],
+              "shoulderMm": [
+                1300,
+                2650,
+                2700
+              ],
+              "reachMm": 559.6969214162541,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "core",
+                "reserveMm": 38
+              },
+              "rawSiblingReserveMm": 66.09906791265905,
+              "minimumArmFixed": {
+                "id": "core",
+                "reserveMm": 17.99999999986825
+              },
+              "rawSiblingArmReserveMm": 57.085699276845716,
+              "minimumReserveMm": 17.99999999986825,
+              "maximumReachMm": 559.6969214162541
+            },
+            {
+              "id": "upper-0/palm",
+              "offsetMm": 0,
+              "contactMm": [
+                1095,
+                3118.5,
+                2925
+              ],
+              "boxMm": [
+                1055,
+                3028.5,
+                2885,
+                80,
+                80,
+                80
+              ],
+              "shoulderMm": [
+                1300,
+                2650,
+                2700
+              ],
+              "reachMm": 559.6969214162541,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "core",
+                "reserveMm": 58
+              },
+              "rawSiblingReserveMm": 39.271591456445464,
+              "minimumArmFixed": {
+                "id": "core",
+                "reserveMm": 17.99999999986825
+              },
+              "rawSiblingArmReserveMm": 57.085699276845716,
+              "minimumReserveMm": 17.99999999986825,
+              "maximumReachMm": 559.6969214162541
+            },
+            {
+              "id": "upper-1/fingers",
+              "offsetMm": 0,
+              "contactMm": [
+                1205,
+                3118.5,
+                2810
+              ],
+              "boxMm": [
+                1190,
+                3108.5,
+                2790,
+                30,
+                20,
+                40
+              ],
+              "shoulderMm": [
+                1300,
+                2650,
+                2700
+              ],
+              "reachMm": 491.5275221636397,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "core",
+                "reserveMm": 38
+              },
+              "rawSiblingReserveMm": 216.71419581643914,
+              "minimumArmFixed": {
+                "id": "core",
+                "reserveMm": 17.99999999988433
+              },
+              "rawSiblingArmReserveMm": 211.00478911188654,
+              "minimumReserveMm": 17.99999999988433,
+              "maximumReachMm": 491.5275221636397
+            },
+            {
+              "id": "upper-1/palm",
+              "offsetMm": 0,
+              "contactMm": [
+                1205,
+                3118.5,
+                2810
+              ],
+              "boxMm": [
+                1165,
+                3028.5,
+                2770,
+                80,
+                80,
+                80
+              ],
+              "shoulderMm": [
+                1300,
+                2650,
+                2700
+              ],
+              "reachMm": 491.5275221636397,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "door-stop-reservation",
+                "reserveMm": 44
+              },
+              "rawSiblingReserveMm": 185.03505480024776,
+              "minimumArmFixed": {
+                "id": "core",
+                "reserveMm": 17.99999999988433
+              },
+              "rawSiblingArmReserveMm": 211.00478911188654,
+              "minimumReserveMm": 17.99999999988433,
+              "maximumReachMm": 491.5275221636397
+            },
+            {
+              "id": "east-seat-fingers",
+              "offsetMm": 0,
+              "contactMm": [
+                1205,
+                3118.5,
+                800
+              ],
+              "boxMm": [
+                1202,
+                3062.5,
+                790,
+                23,
+                66,
+                20
+              ],
+              "shoulderMm": [
+                1350,
+                2690,
+                600
+              ],
+              "reachMm": 495.60817825830577,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "core",
+                "reserveMm": 38
+              },
+              "rawSiblingReserveMm": 573.4954640734131,
+              "minimumArmFixed": {
+                "id": "core",
+                "reserveMm": 17.999999999883364
+              },
+              "rawSiblingArmReserveMm": 458.7194912507612,
+              "minimumReserveMm": 17.999999999883364,
+              "maximumReachMm": 495.60817825830577
+            },
+            {
+              "id": "east-seat-palm",
+              "offsetMm": 0,
+              "contactMm": [
+                1205,
+                3118.5,
+                800
+              ],
+              "boxMm": [
+                1225,
+                2982.5,
+                760,
+                80,
+                80,
+                80
+              ],
+              "shoulderMm": [
+                1350,
+                2690,
+                600
+              ],
+              "reachMm": 495.60817825830577,
+              "phaseCoverMm": 1,
+              "minimumFixed": {
+                "id": "door-stop-reservation",
+                "reserveMm": 9
+              },
+              "rawSiblingReserveMm": 543.4954640734131,
+              "minimumArmFixed": {
+                "id": "core",
+                "reserveMm": 17.999999999883364
+              },
+              "rawSiblingArmReserveMm": 458.7194912507612,
+              "minimumReserveMm": 9,
+              "maximumReachMm": 495.60817825830577
+            }
+          ],
+          "minimumReserveMm": 9,
+          "maximumReachMm": 568.0642566786036,
+          "necessaryHandAndArmGeometry": true,
+          "phaseBound": "Within the admitted D/H<=.2 local family, contact speed is bounded by2mm/mm normal offset; full phase step covers the nearest phase. The implicit-radius and Hermite contact bounds remain below the retained2mm/mm envelope.",
+          "scope": "Declared local hand and arm contacts only. Whole raw-to-dressed transfer, own-cable grip/force, physical handling and access equipment remain unqualified.",
+          "crew": [
+            {
+              "id": "upper-platform-and-worker",
+              "boxMm": [
+                1000,
+                2350,
+                0,
+                600,
+                600,
+                2900
+              ],
+              "contained": true,
+              "ceilingReserveMm": 190,
+              "minimumFixed": {
+                "id": "study-chair",
+                "reserveMm": 40
+              },
+              "rawSiblingReserveMm": 54.49546407341316
+            },
+            {
+              "id": "first-lighting-low-worker",
+              "boxMm": [
+                1050,
+                2390,
+                0,
+                600,
+                600,
+                1200
+              ],
+              "contained": true,
+              "ceilingReserveMm": 1890,
+              "minimumFixed": {
+                "id": "study-chair",
+                "reserveMm": 80
+              },
+              "rawSiblingReserveMm": 14.49546407341316
+            }
+          ],
+          "necessaryLocalDressingGeometry": true,
+          "crewMode": "Upper platform/worker and low worker are alternative stages; remove the platform before low work. Full bodies retain the raw socket cable, furniture and separate rests. No concurrent-crew or continuous approach pass is claimed."
+        },
         "rawPoses": [
           {
             "way": "DB-UTILITY/L3/STUDY-SOCKETS",
@@ -3110,149 +3457,149 @@
                 2965
               ],
               [
-                8851.232780378783,
-                2874.123125868096,
-                2964.8764774739884
+                8850.24531963638,
+                2874.224834730425,
+                2964.8221436781932
               ],
               [
-                8828.841294089725,
-                2876.4294581591103,
-                2961.150490432742
+                8826.945075763948,
+                2876.6247694260396,
+                2960.585146140576
               ],
               [
-                8807.01064836887,
-                2878.6780236410855,
-                2951.9320274439583
+                8805.301063957544,
+                2878.8541115381176,
+                2950.932168057966
               ],
               [
-                8793.165599112726,
-                2880.1040694049943,
-                2942.3798228602896
+                8791.647670693437,
+                2880.2604166560727,
+                2941.105125464952
               ],
               [
-                8781.11610154182,
-                2881.3451726073245,
-                2930.6225749270375
+                8779.833084550446,
+                2881.4773238847756,
+                2929.109363759222
               ],
               [
-                8771.20552248619,
-                2882.365966323453,
-                2916.9953224231285
+                8770.193978237809,
+                2882.4701557967965,
+                2915.2867184942147
               ],
               [
-                8763.716277382178,
-                2883.1373616473597,
-                2901.8863924524007
+                8762.663203877248,
+                2883.245828651197,
+                2899.0981913967657
               ],
               [
-                8757.192915256137,
-                2883.8092706275434,
-                2874.925379890806
+                8757.016181425615,
+                2883.827474284727,
+                2872.9450166971715
               ],
               [
-                8756.622584691875,
-                2883.8680149100765,
-                2831.039026487616
+                8756.657207722821,
+                2883.8644487236584,
+                2820.6194363585773
               ],
               [
-                8754.729412371986,
-                2884.063012437148,
-                2815.212678107787
+                8755.27541777267,
+                2884.006773656461,
+                2806.7374687273027
               ],
               [
-                8748.890674891503,
-                2884.6644047974473,
-                2796.183812800257
+                8750.005555065412,
+                2884.549571681302,
+                2787.541527479737
               ],
               [
-                8738.854113658126,
-                2885.6981747296645,
-                2777.874068300133
+                8740.518347797162,
+                2885.5267579293186,
+                2768.938140943683
               ],
               [
-                8723.048357469108,
-                2887.3261741135398,
-                2760.049172130953
+                8725.25009954755,
+                2887.0993937745106,
+                2750.6458844937724
               ],
               [
-                8703.489529505756,
-                2889.3407414327407,
-                2746.499522638841
+                8705.236747096431,
+                2889.160777302768,
+                2736.0284053323317
               ],
               [
-                8681.292872640617,
-                2891.6270062130134,
-                2737.997719800127
+                8682.254273120303,
+                2891.5279815684557,
+                2726.8275081304505
               ],
               [
                 8657.724038548191,
                 2894.0546058116824,
-                2735.028535761557
+                2723.612226309348
               ],
               [
-                8637.031704750141,
-                2896.1859246977456,
-                2737.110070560663
+                8635.093012235846,
+                2896.38561082355,
+                2726.118191757335
               ],
               [
-                8616.31573738087,
-                2898.319677851358,
-                2743.876707196559
+                8614.515418148205,
+                2898.505111472281,
+                2733.2988544350983
               ],
               [
-                8597.561478520383,
-                2900.251374222274,
-                2755.013937626606
+                8595.985856360314,
+                2900.413663952366,
+                2744.809907614845
               ],
               [
-                8581.66817908607,
-                2901.888390596396,
-                2769.987741031539
+                8580.392803754168,
+                2902.01975477978,
+                2760.0994059912996
               ],
               [
-                8568.936530731498,
-                2903.1997556098177,
-                2788.9630473826633
+                8568.040164432832,
+                2903.2920817070008,
+                2779.3262176128123
               ],
               [
-                8561.079861329887,
-                2904.0089957873943,
-                2809.3863050605237
+                8560.359868863712,
+                2904.083155307338,
+                2800.8730053472214
               ],
               [
-                8557.996582918307,
-                2904.3265747310616,
-                2828.051645053314
+                8557.877923595172,
+                2904.3387966901155,
+                2818.6263944094476
               ],
               [
-                8556.336950270294,
-                2904.4975175759414,
-                2881.8206272590924
+                8556.7923058763,
+                2904.450615761364,
+                2878.873553198907
               ],
               [
-                8551.450967658882,
-                2905.00077579313,
-                2900.0310847563824
+                8552.44868920676,
+                2904.8980100636195,
+                2897.2223866697072
               ],
               [
-                8542.732081720382,
-                2905.89882462839,
-                2917.8419578452617
+                8544.262020627715,
+                2905.7412402921063,
+                2915.2867184942147
               ],
               [
-                8527.91633637106,
-                2907.4248524888667,
-                2936.410159909675
+                8529.31488971107,
+                2907.280800920019,
+                2935.0042074569424
               ],
               [
-                8508.302614732132,
-                2909.4450738792143,
-                2951.4363693307605
+                8510.00222678295,
+                2909.2700131394135,
+                2950.4194734595976
               ],
               [
-                8485.614704775799,
-                2911.7819379297925,
-                2961.150490432742
+                8486.564211683175,
+                2911.6841383280707,
+                2960.8725561912865
               ],
               [
                 8462.235269222108,
@@ -3416,172 +3763,152 @@
               ],
               [
                 700,
-                2564.3688155553023,
-                377.89601414827183
+                2564.6445596113526,
+                376.9352023475724
               ],
               [
                 700,
-                2573.937470907279,
-                350.55036823680723
+                2574.7156957248944,
+                348.70886724478873
               ],
               [
                 700,
-                2586.6672111056546,
-                324.52543346182705
+                2588.1577597609257,
+                321.92333588169356
               ],
               [
                 700,
-                2602.380033236805,
-                300.1851225304743
+                2604.769618182245,
+                296.97940003062587
               ],
               [
                 700,
-                2620.1758245364554,
-                278.60208559342954
+                2624.3027078340538,
+                274.2502956794532
               ],
               [
                 700,
-                2641.075335903707,
-                258.5383386808953
+                2646.4647551932085,
+                254.07611830334412
               ],
               [
                 700,
-                2664.197127758619,
-                241.08192848354236
+                2670.924149655486,
+                236.75873401786893
               ],
               [
                 700,
-                2689.217882715742,
-                226.47695203934006
+                2696.4081983590663,
+                222.97806722581336
               ],
               [
                 700,
-                2728.103445069643,
-                210.78666692703814
+                2734.8209728361644,
+                208.82909912951595
               ],
               [
                 700,
-                2768.1036719166964,
-                202.08515019702426
+                2776.047975419751,
+                201.1736262860247
               ],
               [
-                700,
-                2796.001786836943,
-                200.03262606726022
-              ],
-              [
-                700.4000284142003,
-                2888.935639882398,
+                700.3161160985304,
+                2927.9450166971715,
                 200
               ],
               [
-                703.5810786053987,
-                2906.5215308212346,
+                703.0728317028081,
+                2944.599269214508,
                 200
               ],
               [
-                709.8415817668545,
-                2923.2603701058742,
+                708.9992926052117,
+                2961.4592722276707,
                 200
               ],
               [
-                718.9815882955538,
-                2938.6175482674676,
+                717.2695967456942,
+                2976.175442832077,
                 200
               ],
               [
-                730.7091822496272,
-                2952.1025836949316,
+                728.5898400903251,
+                2990.0042074569424,
                 200
               ],
               [
-                744.6498046367784,
-                2963.2847877661534,
+                742.1907999775152,
+                3001.597159219916,
                 200
               ],
               [
-                760.3582161782806,
-                2971.807020294921,
+                758.5407277723291,
+                3011.000707394788,
                 200
               ],
               [
-                777.3327174786226,
-                2977.3970959684943,
+                775.4007307854922,
+                3016.927168297192,
                 200
               ],
               [
-                795.0311724332734,
-                2979.8764774739884,
+                794.038487483018,
+                3019.8221436781932,
                 200
               ],
               [
-                1258.9564804493416,
-                2980.581637867497,
+                1255.9745426800698,
+                3020.363730559962,
                 200
               ],
               [
-                1279.0148422076347,
-                2986.371534436136,
+                1271.2402045702938,
+                3024.815596551635,
                 200
               ],
               [
-                1296.436092736841,
-                2997.876351196985,
+                1284.2916219556262,
+                3033.8996511523237,
                 200
               ],
               [
-                1309.1234082738597,
-                3013.1946939538366,
+                1293.301573502731,
+                3045.7864914774536,
                 200
               ],
               [
-                1317.1822351126873,
-                3032.453875885681,
+                1298.520918642841,
+                3060.8070766878527,
                 200
               ],
               [
-                1319.1852929792904,
-                3046.25705239442,
+                1298.1389044202808,
+                3079.652325759899,
                 200
               ],
               [
-                1318.3817350343643,
-                3060.181642771789,
+                1295.0595254378093,
+                3089.1296797589753,
                 200
               ],
               [
-                1315.149229605656,
-                3072.726379230825,
+                1290.1354041896445,
+                3097.793157332956,
                 200
               ],
               [
-                1309.1234082738597,
-                3085.3053060461634,
+                1276.4736975319922,
+                3110.779577881127,
                 200
               ],
               [
-                1301.373648803015,
-                3095.6860927368407,
+                1267.571936820871,
+                3115.258581116606,
                 200
               ],
               [
-                1291.0263973288909,
-                3105.0388628868877,
-                200
-              ],
-              [
-                1279.9179380750124,
-                3111.703818789084,
-                200
-              ],
-              [
-                1266.7961241143191,
-                3116.432235112687,
-                200
-              ],
-              [
-                1250,
-                3118.5,
+                1257.9507789516886,
+                3117.8539876353925,
                 200
               ],
               [
@@ -3638,229 +3965,230 @@
               "prefixRadiusMm": 50,
               "studyEnd": "socket-park"
             },
-            "referencePathLengthMm": 15031.744163582329,
-            "stockResidualMm": -0.0025958066507882904,
+            "chordErrorMm": 0.004535926586839071,
+            "referencePathLengthMm": 15031.74416358233,
+            "stockResidualMm": -0.002595806648969301,
             "slackStorage": {
               "status": "stored",
-              "slackMm": 288.26394586250535,
-              "residualMm": -0.0025958066507882904
+              "slackMm": 311.0965647669236,
+              "residualMm": -0.002595806648969301
             },
-            "minimumCentrelineRadiusMm": 50,
+            "minimumCentrelineRadiusMm": 49.25,
             "minimumRetained": {
               "id": "IAS/STUDY/service-corner/rail/0",
-              "reserveMm": 35.69552497285252
+              "reserveMm": 35.69546407341316
             },
             "furnitureChecks": [
               {
                 "id": "study-desk",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1241.1955249728526
+                "reserveMm": 1241.1954640734132
               },
               {
                 "id": "study-chair",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 310.2711334348286
+                "reserveMm": 310.27107253538924
               },
               {
                 "id": "cloak-hanging",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1345.0634244111511
+                "reserveMm": 1345.0633635117117
               },
               {
                 "id": "guest-WC-pan",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1175.9815629480145
+                "reserveMm": 1175.981502048575
               },
               {
                 "id": "guest-WC-basin",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1893.1289172833604
+                "reserveMm": 1893.128856383921
               },
               {
                 "id": "plant-water-reserve",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1075.63046801173
+                "reserveMm": 1075.6304071122906
               },
               {
                 "id": "plant-riser",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1864.2852165985703
+                "reserveMm": 1864.2851556991309
               },
               {
                 "id": "rear-stack",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 7318.4381603597985
+                "reserveMm": 7318.438099460359
               },
               {
                 "id": "reading-sofa1900x850",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 5511.477359508615
+                "reserveMm": 5511.477298609176
               },
               {
                 "id": "reading-side-table300",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 7436.477359508615
+                "reserveMm": 7436.477298609176
               },
               {
                 "id": "family-sofa1900x750",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6309.460032684941
+                "reserveMm": 6309.459971785502
               },
               {
                 "id": "family-side-table300",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6018.171985800746
+                "reserveMm": 6018.171924901307
               },
               {
                 "id": "dining-table1200x800",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6141.322566610704
+                "reserveMm": 6141.322505711264
               },
               {
                 "id": "dining-chair-west-south",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6139.829787198351
+                "reserveMm": 6139.829726298912
               },
               {
                 "id": "dining-chair-west-north",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6736.672407564566
+                "reserveMm": 6736.6723466651265
               },
               {
                 "id": "dining-chair-east-south",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6275.0255978482055
+                "reserveMm": 6275.025536948766
               },
               {
                 "id": "dining-chair-east-north",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6871.229697491843
+                "reserveMm": 6871.229636592403
               },
               {
                 "id": "north-sink-station",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 8022.469873436175
+                "reserveMm": 8022.469812536735
               },
               {
                 "id": "north-cooking-station",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 8278.18618316792
+                "reserveMm": 8278.186122268482
               },
               {
                 "id": "cold-storage",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 6146.493839827815
+                "reserveMm": 6146.493778928375
               },
               {
                 "id": "service-kitchen-feed-column",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 8650.97118402764
+                "reserveMm": 8650.971123128202
               },
               {
                 "id": "service-emitter-study-W",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 156.47544158077193
+                "reserveMm": 156.47538068133258
               },
               {
                 "id": "service-emitter-living-W",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 6676.1134990589335
+                "reserveMm": 6676.113438159494
               },
               {
                 "id": "service-emitter-living-N2",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 8198.823956244572
+                "reserveMm": 8198.823895345135
               },
               {
                 "id": "service-emitter-utility-E",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 2547.0084453010963
+                "reserveMm": 2547.008384401657
               },
               {
                 "id": "service-emitter-plant-N",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 2816.8320941157112
+                "reserveMm": 2816.832033216272
               },
               {
                 "id": "service-emitter-protected-G",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 2169.246191795942
+                "reserveMm": 2190.23825983238
               },
               {
                 "id": "service-emitter-guest-WC-E",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 2066.0610532049113
+                "reserveMm": 2066.060992305472
               },
               {
                 "id": "plant-controls",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 3188.0646896032517
+                "reserveMm": 3188.0646287038126
               },
               {
                 "id": "service-utility-washer",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 842.2904232088606
+                "reserveMm": 842.2903623094212
               },
               {
                 "id": "service-utility-sink",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1432.9105587957445
+                "reserveMm": 1432.910497896305
               },
               {
                 "id": "service-utility-rearServiceChase",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1512.0211969646225
+                "reserveMm": 1512.021136065183
               },
               {
                 "id": "service-utility-valveBay",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1211.7055015295207
+                "reserveMm": 1211.7054406300813
               },
               {
                 "id": "service-utility-electricalStation",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 11.695524972717632
+                "reserveMm": 11.695464073278277
               },
               {
                 "id": "service-utility-PVinverter",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 994.259578045934
+                "reserveMm": 994.2595171464945
               },
               {
                 "id": "low-food-larder",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 8518.238032792551
+                "reserveMm": 8518.237971893113
               },
               {
                 "id": "supplement-protected-ground-fan",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 428.7226364515319
+                "reserveMm": 428.72257555209256
               },
               {
                 "id": "supplement-protected-ground-panel",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 575.235649573509
+                "reserveMm": 575.2355886740696
               },
               {
                 "id": "plant-primary-buffer-FCBVS0300",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 2452.382420577629
+                "reserveMm": 2452.38235967819
               },
               {
                 "id": "guest-WC-cistern",
                 "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-                "reserveMm": 1614.4390451756954
+                "reserveMm": 1614.438984276256
               },
               {
                 "id": "service-emitter-kitchen-W",
                 "authority": "actual complete emitter plan and local z-range",
-                "reserveMm": 7500.00873684338
+                "reserveMm": 7500.00867594394
               }
             ],
             "minimumFurniture": {
               "id": "service-utility-electricalStation",
               "authority": "actual footprint conservatively extruded from floor to ceiling; no cabinet height inferred",
-              "reserveMm": 11.695524972717632
+              "reserveMm": 11.695464073278277
             },
             "wallChecks": [
               {
@@ -4585,6 +4913,7 @@
               "prefixRadiusMm": 50,
               "studyEnd": "lighting-D80"
             },
+            "chordErrorMm": 0.0029759639632756497,
             "referencePathLengthMm": 14891.744163582287,
             "stockResidualMm": -0.0025958066926250467,
             "slackStorage": {
@@ -4993,8 +5322,8 @@
             "continuousTransferToFinishedPoseQualified": false
           }
         ],
-        "rawPairReserveMm": 15.835097271561413,
-        "parkedSocketToSeatedLightingReserveMm": 23.349999999999998,
+        "rawPairReserveMm": 15.877585381011297,
+        "parkedSocketToSeatedLightingReserveMm": 23.378330322191022,
         "doorBoundaryScope": "Adjacent openings are held closed. Raw wall checks retain every gross wall plane including openings; no open doorway exemption or moving-door/handle operation is qualified.",
         "rawPhaseAuthority": "Whole cut length is conserved at the declared all-bores-threaded receiving poses. CU ends are deliberately still raw/raised; slack is not borrowed from a completed CU riser. The supported transfer from these poses into the local D80 family remains a separate unqualified operation; no installed multi-corner pull is credited.",
         "handChecks": [
@@ -5471,7 +5800,7 @@
           "ownerAcceptance": false
         },
         "remaining": [
-          "Complete continuous supported transfer from the computed whole-cut receiving poses into the dressed family, including the first-lighting hand/crew operation, before promoting full installation access.",
+          "Complete continuous supported transfer from the computed whole-cut receiving poses into the dressed family, before promoting full installation access; the separately computed first-lighting local hand/arm/body family does not supply that transfer.",
           "Match the actual supplied sleeve/bush and temporary cap to the explicit envelopes; qualify the dry gland-preload/protection operation and actual bare-cable gland clearance.",
           "Rest/support construction, platform/guards, clip/anchor capacities and actual hand/force/loaded operation remain trial and selected-detail duties."
         ],
@@ -22506,7 +22835,7 @@
         "automationConnected": false,
         "localWallModule": true
       },
-      "caseDigest": "e2f918b1e92ac392e96a24a7eb75d666c592069ddb09ae4ead46b8176febc51b",
+      "caseDigest": "236714e6e6b41d7fdf71b963606dbd0689187426559600654d641296d23da197",
       "status": "GEOMETRY_REJECTED",
       "corner": {
         "id": "IAS/STUDY/service-corner",
@@ -26124,7 +26453,7 @@
         "automationConnected": false,
         "localWallModule": true
       },
-      "caseDigest": "22d3877abfc21ffcc0064472f382662dcd9cce6ed06fa281ef8de0b15f2ca000",
+      "caseDigest": "ec181677274e68b2d3ac3fd28dd7df7f3859f681a27b5a400432a420c1a6771c",
       "status": "GEOMETRY_REJECTED",
       "corner": {
         "id": "IAS/STUDY/service-corner",
@@ -29720,7 +30049,7 @@
         "automationConnected": false,
         "localWallModule": true
       },
-      "caseDigest": "e83f11ac3dae115a68b1e483af55e44c9969a69e91fdeae659aed7647fe12c42",
+      "caseDigest": "77e812c722e46e0b8b98e7c4bf0585601b1dd381106909863360dc3a23e291fa",
       "status": "DEVELOPMENT_COMPARISON",
       "corner": {
         "id": "IAS/STUDY/service-corner",
@@ -33284,7 +33613,7 @@
         "automationConnected": false,
         "localWallModule": true
       },
-      "caseDigest": "db81de57d64fd4fd0cd35eb6b57686cc80955cb338b8f0345b9ea058f22f6cdf",
+      "caseDigest": "f5357dccc845c4df746523e93c00ade50f945ccecef8c859afa0e404a214a209",
       "status": "DEVELOPMENT_COMPARISON",
       "corner": {
         "id": "IAS/STUDY/service-corner",
@@ -36855,7 +37184,7 @@
         "automationConnected": false,
         "localWallModule": true
       },
-      "caseDigest": "bd001019c7203920128a8fa9be70dbd1a0c336bc82ed7e0074ff99e957f2f091",
+      "caseDigest": "379349b15a3ea0e9a845f78999192133b5f3fc8467fd0bd6cadc0e1174965f91",
       "status": "DEVELOPMENT_COMPARISON",
       "corner": {
         "id": "IAS/STUDY/service-corner",
@@ -40433,7 +40762,7 @@
         "automationConnected": true,
         "localWallModule": true
       },
-      "caseDigest": "b40d79b9390b8068b598ff59db707415876e90b56f5fbc2caf6233f531930c69",
+      "caseDigest": "f1db966edfb824e7ed872e6feca365dfe1b624ad1e48f8c632672d1a00710a48",
       "status": "DEVELOPMENT_COMPARISON",
       "corner": {
         "id": "IAS/STUDY/service-corner",
@@ -43997,7 +44326,7 @@
         "automationConnected": false,
         "localWallModule": true
       },
-      "caseDigest": "e2b4c8fd28226897262872fa0a005cffdc88798d44f788d7ad530fec7162afdc",
+      "caseDigest": "257d235cf8e070eabb8ae923264bf80eb1ea5675c786809427462eedf913825e",
       "status": "DEVELOPMENT_COMPARISON",
       "corner": {
         "id": "IAS/STUDY/service-corner",
@@ -47568,7 +47897,7 @@
         "automationConnected": false,
         "localWallModule": false
       },
-      "caseDigest": "a2dba5734b3e1e7733f69a7d1b7f3a484a3c78faeaeaa412947afb3126451330",
+      "caseDigest": "ebe337e6d30dbb1c84c5d4d03164846e19c54fa74f8fff55b4fac92df814d941",
       "status": "GEOMETRY_REJECTED",
       "corner": {
         "id": "IAS/STUDY/service-corner",
