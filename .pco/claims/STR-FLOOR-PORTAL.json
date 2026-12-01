@@ -9,8 +9,8 @@
     "label": "finite-lintel-seats-20261130"
   },
   "claimedAt": "2026-11-30T23:04:16.460Z",
-  "heartbeatAt": "2026-12-01T00:19:41.447Z",
-  "expiresAt": "2026-12-01T01:04:41.447Z",
+  "heartbeatAt": "2026-12-01T00:23:08.660Z",
+  "expiresAt": "2026-12-01T01:08:08.660Z",
   "predecessor": {
     "leaseId": "ff54b175-0d77-4ea1-ab2a-098dd229b12b",
     "generation": 73,
@@ -35,9 +35,9 @@
   },
   "branch": "work/finite-lintel-seats-20261130",
   "checkpoint": {
-    "evidence": "Final PR1642 dffb960f/tree1c192e80 exact source retained. Coordinator observes all three other workflows green including96wind; all four native/publication/ground/finite validation jobs green. Actual PDF byte provenance and visual reviews retained. Only Full repository health still running, begun23:38:51; at00:19 no failure. Prior successful comparable health step46415048891 took59m48s, so historical lease runway could be insufficient for five-minute final preflight requirement.",
-    "next": "Await final Full repository health completion, freshly verify all exactdff checks then own canonical merge-check from clean exacthead before coordinator expected-head merge and release. Do not alter tests/source.",
-    "blocker": "Only final full repository health pending; no all-green CI/preflight/mainmerge claim. Full-house/underface/receiver resistance and adoption remain open."
+    "evidence": "PR1642 accepted maina35452575216a9b96223323a58880c4ecc1a21a2 exact tree1c192e803354c22d917c3fe8718a725a2a8cc3dd; finaldff-to-merge files0/behind0 verified by coordinator, temporary PRhead auto-deleted. All4finalhead workflows and all7validation jobs succeeded; actual local canonical preflight observed00:21:48 and fresh finalhead/base/claim/CI guards preceded expected-head merge. Actual final SVG/PDF provenance and visuals reviewed.29focused/typecheck/strict/audit0/integrity retained.",
+    "next": "STR-FLOOR-PORTAL remains planned:14receiver identities remain, comprising10gross-wall junctions, rearWet north, studycap west and2spine ends. Join missing exterior/roof/lowerpath inventory, complete member/connection/product/diaphragm/lateral and inhabited datum coordination before selection. Accepted maina354 is recovery anchor; no further work in this session.",
+    "blocker": "No complete-house inventory, full pad underface/lower receiver/ground resistance, installed/material/physical or owner adoption acceptance. Handoff release follows accepted bounded integration."
   },
   "pr": 1642
 }
