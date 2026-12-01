@@ -9,8 +9,8 @@
     "label": "structural-junctions-20261201"
   },
   "claimedAt": "2026-12-01T09:16:43.866Z",
-  "heartbeatAt": "2026-12-01T09:40:14.988Z",
-  "expiresAt": "2026-12-01T10:25:14.988Z",
+  "heartbeatAt": "2026-12-01T09:54:52.501Z",
+  "expiresAt": "2026-12-01T10:39:52.501Z",
   "predecessor": {
     "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
     "generation": 74,
@@ -35,9 +35,9 @@
   },
   "branch": "work/remaining-gravity-interfaces-20261201",
   "checkpoint": {
-    "evidence": "PR1643/bac4b009 tree3ee4c8f:33focused tests,typecheck,strict14outputs,witnesses,lighting,publicationintegrity,repo integrity and independent arithmetic passed. Floor/nonsteel roots unchanged;+0.31552884kN;18junction intervals; actual SVG raster and hash/run/head/base/attempt-bound PDF pages inspected.",
-    "next": "Await four exact-head workflows; parse actual canonical preflight, verify current main and expected head, merge, reconcile issue/release, then continue STR.",
-    "blocker": "Full/native/ground/finite and96signed CI still running. Three gross-wall tails and complete-house/loadpath/resistance/datum remain open."
+    "evidence": "PR1643 head55412b3/tree57f3d314:34focused/typecheck/strict14outputs/audit0/integrity/witnesses/lighting/publication integrity passed. Independent roots and +0.31552884kN verified. Actual19wall junctions reduce14to2. Rear147.3x140x12.7 steel clash explicitly exposed; final sheet inspected.",
+    "next": "Observe all four revised-head workflows; inspect final PDF artifact provenance, run fresh canonical preflight and merge only validated head; reconcile owning issue and release.",
+    "blocker": "Final554 CI pending; earlier bac4 checks superseded. Rear joint redesign,2wall tails,whole-house inventory/resistance/datum remain open."
   },
   "pr": 1643
 }
