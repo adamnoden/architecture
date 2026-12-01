@@ -9,8 +9,8 @@
     "label": "zerg-lighting-20261201"
   },
   "claimedAt": "2026-12-01T17:22:35.519Z",
-  "heartbeatAt": "2026-12-01T17:24:21.862Z",
-  "expiresAt": "2026-12-01T18:09:21.862Z",
+  "heartbeatAt": "2026-12-01T17:35:26.039Z",
+  "expiresAt": "2026-12-01T18:20:26.039Z",
   "predecessor": {
     "leaseId": "fd116c3b-5555-4532-b9a0-7dfc09a2e29c",
     "generation": 73,
@@ -29,7 +29,9 @@
   },
   "branch": "work/plant-carrier-integration-20261201",
   "checkpoint": {
-    "evidence": "Fresh main1d20096; accepted PR1640 and plant-carrier-development read; no new engineering result yet",
-    "next": "Integrate finite Plant carrier into saved current request and public compile, test source perturbations and retained unknowns"
-  }
+    "evidence": "PR1644 head e7449c2/tree012756cc exact local tree; shared optional finite carrier stage and native unchanged baseline; TypeScript/source audit pass",
+    "next": "Inspect final frozen focused tests and exact-head CI, reconcile moved main then canonical publication preflight",
+    "blocker": "Focused and full CI pending; no receiver or installed acceptance"
+  },
+  "pr": 1644
 }
