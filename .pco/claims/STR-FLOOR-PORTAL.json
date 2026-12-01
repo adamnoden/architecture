@@ -9,8 +9,8 @@
     "label": "structural-junctions-20261201"
   },
   "claimedAt": "2026-12-01T09:16:43.866Z",
-  "heartbeatAt": "2026-12-01T10:26:39.318Z",
-  "expiresAt": "2026-12-01T11:11:39.318Z",
+  "heartbeatAt": "2026-12-01T10:45:45.882Z",
+  "expiresAt": "2026-12-01T11:30:45.882Z",
   "predecessor": {
     "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
     "generation": 74,
@@ -35,9 +35,9 @@
   },
   "branch": "work/remaining-gravity-interfaces-20261201",
   "checkpoint": {
-    "evidence": "PR #1643 head 55412b3: 34 focused tests, all 96 wind cases, both browser workflows, native/publication/editor CI pass; final-head PDFs inspected; rejected rear-gap and wall-termination trials recorded in PR comments.",
-    "next": "Observe remaining full repository health and aggregate/preflight CI, then canonical merge-check, integrate and reconcile #1103.",
-    "blocker": "Exact-head full repository health is still running; rear steel clash and two enclosure tails remain unadopted."
+    "evidence": "PR #1643 head 55412b3 frozen and remotely saved. 34 focused tests, 96 wind cases, both browser workflows and four specialist validation jobs pass; final-head publication bytes/images reviewed. Rear-gap rejection and north-only widening screen recorded in PR comments.",
+    "next": "Observe long full repository health job 142549819713 and aggregate/preflight, fresh canonical merge-check, then integrate and reconcile parent #1103 and cleanup.",
+    "blocker": "Health job still executing npm run check after 50 minutes; no completed failure reported. Rear joint, wall tails and wider house adoption remain unaccepted."
   },
   "pr": 1643
 }
