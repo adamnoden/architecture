@@ -9,8 +9,8 @@
     "label": "structural-junctions-20261201"
   },
   "claimedAt": "2026-12-01T09:16:43.866Z",
-  "heartbeatAt": "2026-12-01T10:11:57.966Z",
-  "expiresAt": "2026-12-01T10:56:57.966Z",
+  "heartbeatAt": "2026-12-01T10:26:39.318Z",
+  "expiresAt": "2026-12-01T11:11:39.318Z",
   "predecessor": {
     "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
     "generation": 74,
@@ -35,9 +35,9 @@
   },
   "branch": "work/remaining-gravity-interfaces-20261201",
   "checkpoint": {
-    "evidence": "Head55412b3/tree57f3d314 frozen.34tests and strict/audit0/witness/light/publication/integrity pass. Final PDF/run46620751480 attempt1 hashes and rendered provenance inspected. Read-only cutback and two semantic wall-termination trials retained in PR comments; no candidate adoption.",
-    "next": "Finish exact554 CI, fresh canonical preflight, expected-head merge, owning-issue closeout and release. Earlier heads cannot supply final CI.",
-    "blocker": "Long native/full/finite/ground and some wind cases pending. Rear steel clash remains; wall terminations have an unadmitted executable candidate, not architectural acceptance."
+    "evidence": "PR #1643 head 55412b3: 34 focused tests, all 96 wind cases, both browser workflows, native/publication/editor CI pass; final-head PDFs inspected; rejected rear-gap and wall-termination trials recorded in PR comments.",
+    "next": "Observe remaining full repository health and aggregate/preflight CI, then canonical merge-check, integrate and reconcile #1103.",
+    "blocker": "Exact-head full repository health is still running; rear steel clash and two enclosure tails remain unadopted."
   },
   "pr": 1643
 }
