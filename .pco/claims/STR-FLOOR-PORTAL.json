@@ -9,8 +9,8 @@
     "label": "structural-junctions-20261201"
   },
   "claimedAt": "2026-12-01T09:16:43.866Z",
-  "heartbeatAt": "2026-12-01T11:54:35.000Z",
-  "expiresAt": "2026-12-01T12:39:35.000Z",
+  "heartbeatAt": "2026-12-01T12:07:30.000Z",
+  "expiresAt": "2026-12-01T12:52:30.000Z",
   "predecessor": {
     "leaseId": "7f80f469-d861-42e7-bbf9-0c8029a41ca9",
     "generation": 74,
@@ -35,9 +35,9 @@
   },
   "branch": "work/remaining-gravity-interfaces-20261201",
   "checkpoint": {
-    "evidence": "PR #1643 head 8eb0db7/tree ba47d1a. 41 focused tests pass. All 96 wind cases, both browser workflows and four specialist jobs pass. Only health and aggregate/preflight remain; main stays a354525.",
-    "next": "Observe run 46635219052, require fresh hosted preflight, verify main/head/lease and expected-head merge. Reconcile #1103, gateway release; report local residue.",
-    "blocker": "Local execution environment unavailable. Inspected SVG bytes unchanged; new PDF provenance images not inspected. Local branch/mailbox/scratch cleanup unavailable."
+    "evidence": "PR #1643 frozen at 8eb0db7/tree ba47d1a; main a354525 verified again. 41 focused tests, 96 wind cases, both browser workflows and four specialist jobs pass. Health run 46635219052 remains active.",
+    "next": "Wait for health and fresh hosted canonical preflight; reverify main/head/live claim and merge expected head. Reconcile #1103, canonical gateway release and remote branch cleanup.",
+    "blocker": "Local execution/rendering environment unavailable. SVG bytes already inspected and unchanged; fresh PDF images and local branch/mailbox/scratch cleanup unavailable."
   },
   "pr": 1643
 }
