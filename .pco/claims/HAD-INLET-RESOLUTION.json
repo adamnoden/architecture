@@ -9,8 +9,8 @@
     "label": "zerg-lighting-20261201"
   },
   "claimedAt": "2026-12-01T17:22:35.519Z",
-  "heartbeatAt": "2026-12-01T17:22:35.519Z",
-  "expiresAt": "2026-12-01T18:07:35.519Z",
+  "heartbeatAt": "2026-12-01T17:24:21.862Z",
+  "expiresAt": "2026-12-01T18:09:21.862Z",
   "predecessor": {
     "leaseId": "fd116c3b-5555-4532-b9a0-7dfc09a2e29c",
     "generation": 73,
@@ -26,5 +26,10 @@
       "next": "HAD-INLET-RESOLUTION remains planned on fresh current main. Actual anchors/collars/ports, sliding/seizure/steel thermal and operating envelope, full deformed clearances and actual receiving floor/body stay unqualified. The finite carrier remains local development until shared saved-stage/public-CLI admission; occupied RC receiver reference is not adopted as steel/precast evidence. No further codework assigned; accepted main/PR1640 is the recovery anchor.",
       "blocker": "Local executor remains unavailable. This own-generation release is exact-CAS connector-only handoff after fresh policy/claim reads and readback, not claimed local CLI execution or a new preflight/test. Local temporary worktree/mailbox cleanup cannot be verified in the unavailable executor; retained unmerged research and runtime/claims are untouched."
     }
+  },
+  "branch": "work/plant-carrier-integration-20261201",
+  "checkpoint": {
+    "evidence": "Fresh main1d20096; accepted PR1640 and plant-carrier-development read; no new engineering result yet",
+    "next": "Integrate finite Plant carrier into saved current request and public compile, test source perturbations and retained unknowns"
   }
 }
