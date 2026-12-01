@@ -9,8 +9,8 @@
     "label": "zerg-lighting-20261201"
   },
   "claimedAt": "2026-12-01T17:22:35.519Z",
-  "heartbeatAt": "2026-12-01T17:35:26.039Z",
-  "expiresAt": "2026-12-01T18:20:26.039Z",
+  "heartbeatAt": "2026-12-01T17:45:17.322Z",
+  "expiresAt": "2026-12-01T18:30:17.322Z",
   "predecessor": {
     "leaseId": "fd116c3b-5555-4532-b9a0-7dfc09a2e29c",
     "generation": 73,
@@ -29,9 +29,9 @@
   },
   "branch": "work/plant-carrier-integration-20261201",
   "checkpoint": {
-    "evidence": "PR1644 head e7449c2/tree012756cc exact local tree; shared optional finite carrier stage and native unchanged baseline; TypeScript/source audit pass",
-    "next": "Inspect final frozen focused tests and exact-head CI, reconcile moved main then canonical publication preflight",
-    "blocker": "Focused and full CI pending; no receiver or installed acceptance"
+    "evidence": "PR1644 head9cf14031/tree75414dbe; all focused integration/native/browser-boundary/current-view/lighting/projection and strict source checks pass; physical baseline unchanged; working design/stages preserved",
+    "next": "Await final-head full repository/publication and browser CI, then coordinate HAD-first merge and run fresh canonical preflight",
+    "blocker": "Exact final-head CI pending; receiver/physical/material/owner and overall inlet resolution remain open"
   },
   "pr": 1644
 }
