@@ -9,12 +9,12 @@
     "label": "zerg-20261202-ias-normal"
   },
   "claimedAt": "2026-12-02T17:53:11.470Z",
-  "heartbeatAt": "2026-12-02T19:12:11.107Z",
-  "expiresAt": "2026-12-02T21:12:11.107Z",
+  "heartbeatAt": "2026-12-02T19:17:12.175Z",
+  "expiresAt": "2026-12-02T21:17:12.175Z",
   "checkpoint": {
-    "evidence": "PR1652 published nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef with exact tested treee11e128c2c14a9f3272ab8af1c7843bcac0f247b and ordered pair5f/STR821 parents.30 targeted tests, TypeScript,6 strict checks, sourceaudit0, author invariance,266 hashes and43 leaf blobs passed; renderer scope correction verified.",
-    "next": "Monitor exact PR1652 head CI/publication and preserve source freeze; after all CI is green run own fresh canonical IAS publication preflight when root requests, then coordinate expected-head merge.",
-    "blocker": "Exact-head full CI and final fresh publication preflight remain unearned. All normal-shell/Gjoint/core-stock comparisons remain unadopted; physical/material/support/owner acceptance remains open."
+    "evidence": "PR1652 OPEN at nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b.30 focused tests123.6s,TypeScript,6strict checks,audit0,266bindings/43leafblobs,author invariance and rendered views passed. Nativeparents pair5f+STR821 verified; clean native checkout preserved.",
+    "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
+    "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
   },
   "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
