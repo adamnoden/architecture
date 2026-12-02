@@ -9,8 +9,8 @@
     "label": "zerg-20261202-lighting"
   },
   "claimedAt": "2026-12-02T13:33:49.899Z",
-  "heartbeatAt": "2026-12-02T17:22:54.003Z",
-  "expiresAt": "2026-12-02T18:07:54.003Z",
+  "heartbeatAt": "2026-12-02T17:51:49.316Z",
+  "expiresAt": "2026-12-02T18:36:49.316Z",
   "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
@@ -36,8 +36,8 @@
   },
   "pr": 1648,
   "checkpoint": {
-    "evidence": "PR1648 head37bd3437201aecc3a29671c26d4b91c36dc774c5 retains tested treebfcf96f7. IAS9 tests, strict producers, TypeScript and source audit0 passed; 16/17 hosted workflows green. Profile limits and actual publication pages reviewed; actual design/stages unchanged.",
-    "next": "Observe exact-head full health, audit fresh hosted canonical IAS merge-check and coordinate expected-head merge; then verified provenance cleanup and handoff.",
-    "blocker": "Executor unavailable; full health and fresh final preflight remain. Optional profile is unadopted; physical/material/support/electrical/owner acceptance remains false."
+    "evidence": "PR1648 merged0ed27d9f with exact reviewed treebfcf96f7 and all17CI green. Own final canonical IAS preflight passed17:36:12Z. Isolated v2 normal-shell proof:6 geometry tests+TypeScript+sourceaudit0 pass; originalv1 and actual design/stages unchanged; normal20mm bore allowance budget rejected.",
+    "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
+    "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
   }
 }
