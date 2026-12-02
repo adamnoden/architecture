@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 77,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ae74edb2-7947-4290-9cc3-2c70241d9820",
   "holder": {
     "kind": "chatgpt",
     "label": "zerg-20261202-root"
   },
   "claimedAt": "2026-12-02T13:33:00.471Z",
-  "heartbeatAt": "2026-12-02T17:40:59.244Z",
-  "expiresAt": "2026-12-02T18:25:59.244Z",
+  "heartbeatAt": "2026-12-02T17:42:49.739Z",
+  "expiresAt": "2026-12-02T17:42:49.739Z",
   "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
@@ -39,5 +39,7 @@
     "evidence": "PR1648 merged 0ed27d9fad36fa0a598d99c6809c36e3a066c401 with all17 workflows green and three own local preflights; exact tested tree preserved",
     "next": "Continue upper-envelope core stock inventory on current main, including finite receiver and vertical budget constraints",
     "blocker": "STR gate remains open; no execution blocker after clean environment restoration"
-  }
+  },
+  "releasedAt": "2026-12-02T17:42:49.739Z",
+  "releaseReason": "handoff"
 }
