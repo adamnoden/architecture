@@ -9,8 +9,8 @@
     "label": "zerg-20261202-root"
   },
   "claimedAt": "2026-12-02T13:33:00.471Z",
-  "heartbeatAt": "2026-12-02T14:55:14.616Z",
-  "expiresAt": "2026-12-02T16:55:14.616Z",
+  "heartbeatAt": "2026-12-02T15:08:40.911Z",
+  "expiresAt": "2026-12-02T17:08:40.911Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "PR #1647 exact head69ed;16 workflows green, publication pages inspected; full health remains running",
-    "next": "Observe full health, fresh three-owner preflights, expected-head merge; next isolated wall termination, seized guide and lining candidates",
+    "evidence": "PR #1647 head69ed still16/17green; successor walltermination preserved9c8d66e900b21903598de5a3e227a94cc4f76e3c,7checks and coldreview; issue1103 records next vertical/inventory duty",
+    "next": "Observe full health, run three-owner preflights and merge69ed; integrate isolated seized-guide/lining/termination successor and verify exact head",
     "blocker": "Full health CI pending"
   }
 }
