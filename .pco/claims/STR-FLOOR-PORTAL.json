@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 78,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "f650a990-bfcb-45ed-81c2-30d3c2b01db4",
   "holder": {
     "kind": "chatgpt",
     "label": "zerg-20261202-root-envelope"
   },
   "claimedAt": "2026-12-02T17:43:38.441Z",
-  "heartbeatAt": "2026-12-02T19:12:07.383Z",
-  "expiresAt": "2026-12-02T21:12:07.383Z",
+  "heartbeatAt": "2026-12-02T19:17:04.350Z",
+  "expiresAt": "2026-12-02T19:17:04.350Z",
   "checkpoint": {
     "evidence": "PR1652 native cd52be39 preserves tested tree e11e128c; 30 focused tests, tsc, six strict producers, audit0 and independent source/render review passed",
     "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
@@ -39,5 +39,7 @@
       "blocker": "STR gate remains open; no execution blocker after clean environment restoration"
     }
   },
-  "pr": 1652
+  "pr": 1652,
+  "releasedAt": "2026-12-02T19:17:04.350Z",
+  "releaseReason": "handoff"
 }
