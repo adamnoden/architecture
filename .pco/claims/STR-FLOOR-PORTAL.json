@@ -9,8 +9,8 @@
     "label": "zerg-20261202-root"
   },
   "claimedAt": "2026-12-02T13:33:00.471Z",
-  "heartbeatAt": "2026-12-02T17:14:56.257Z",
-  "expiresAt": "2026-12-02T17:59:56.257Z",
+  "heartbeatAt": "2026-12-02T17:40:59.244Z",
+  "expiresAt": "2026-12-02T18:25:59.244Z",
   "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
@@ -36,8 +36,8 @@
   },
   "pr": 1648,
   "checkpoint": {
-    "evidence": "PR #1647 merged ff0aa804; PR #1648 head37bd3437201aecc3a29671c26d4b91c36dc774c5 has16/17 workflows green, including all96wind and focused numerical/browser checks",
-    "next": "Finish full health and fresh hosted publication preflight, merge expected head, then record handoff and release",
-    "blocker": "Local executor unavailable; finish the validated remote integration"
+    "evidence": "PR1648 merged 0ed27d9fad36fa0a598d99c6809c36e3a066c401 with all17 workflows green and three own local preflights; exact tested tree preserved",
+    "next": "Continue upper-envelope core stock inventory on current main, including finite receiver and vertical budget constraints",
+    "blocker": "STR gate remains open; no execution blocker after clean environment restoration"
   }
 }
