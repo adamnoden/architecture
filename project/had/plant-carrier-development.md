@@ -117,6 +117,54 @@ resistance, house-load, installed or owner acceptance is inferred. The returned
 `anchorEnvelopeIsReferenceRestraintOnly`; installed and operating acceptance
 remain false. HAD-INLET-RESOLUTION remains open.
 
+## G vertical-slide seizure — adverse reference, 2 December 2026
+
+A separate **`had-plant-carrier-choice/2`** adds the explicit law
+`referenceGuideLaw: G-Z-seized`. The existing G pipe/collar point couples Z to
+the **same finite carrier** as well as X/Y. It is not fixed to space. No member,
+plate, anchor position, mass, pipe/valve body or source pressure/temperature is
+changed. Version 1 keeps its exact field set and default sliding G law; no
+saved document silently gains a seizure. The same complete-choice edit,
+ordinary CLI/batch compiler and revision-bound API recompute the adverse case.
+
+| Terminal law | Sliding maximum collar thermal bound, N | G-seized maximum collar thermal bound, N | G-seized reference anchor force bound, N | G-seized reference anchor moment bound, Nm | Uniform G-seized fixed-bore margin, mm |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Free | 69.070 | 1243.852 | 1068.239 | 66.518 | +2.044 |
+| Translations fixed | 203.459 | 1327.471 | 1106.146 | 70.470 | +2.042 |
+| All six fixed | 207.025 | 1332.580 | 1102.139 | 71.424 | +2.110 |
+
+The maximum reference thermal force moves to **wall G, vertical**; the maximum
+moment moves to **wall F, X**. These forces and moments have separate attaining
+chord-temperature patterns. The retained 38.373869 kg carrier stock and nominal
+body/cargo checks are unchanged, while reactions and deformations—including
+those under unchanged gravity/pressure **source loads**—correctly recompute for
+the different support law. Reusing sliding reactions would erase the defect.
+
+The same full thermal and gravity/pressure-plus-thermal witnesses are replayed
+with six-wrench closure and finite carrier compatibility. Their actual source
+cut motions recompute each fixed-bore radial reserve. The uniform combined
+whole-route translation bounds are 2.174 / 2.510 / 2.761 mm; the three sampled
+loaded force-governing witnesses per terminal law retain positive fixed-bore
+margins of at least +2.044 / +2.044 / +2.164 mm respectively. Those sampled
+margins are **not worst-case independent-temperature displacement envelopes**,
+and nominal carrier/body fit is not a deformed operating-clearance pass.
+
+The [adverse receipt](studies/inlet-plant-G-seizure.results.json) is generated
+beside the sliding control by the same existing producer. Its explicit choice,
+source/method identities and computed 18 guide DOFs distinguish it from the
+17-DOF sliding control. Missing/unknown guide laws, adding the new field to
+version 1, stale mechanics and a source G guide that no longer slides in Z
+reject. Save/load, atomic edit/undo, stale replies and actual public CLI/API
+parity preserve the same house and inlet inputs.
+
+This is a **locked-translation adverse reference**, not a measured friction,
+slip-force, actual seized component, anchor resistance or failure probability.
+The sharp demand increase means the free slide must not be treated as a harmless
+modelling convenience: actual guide travel, restraint and seizure consequences
+still need resolution before a carrier/receiver is adopted. No capacity,
+material, installed or owner acceptance follows. HAD-INLET-RESOLUTION remains
+open; steel thermal movement and actual receiver/operating/release duties remain.
+
 ## Controls and remaining work
 
 Independent controls close gravity about its original tube/member/plate centroids, vary finite steel stiffness and density, reject absent floor receivers and unbraced-rod lateral credit, and retain the permanent-low-post cargo failure and a displaced carrier/cylinder clash. Stale mechanics/method fingerprints reject. The three-guide study's large free-tail and negative inlet margin remain executable.

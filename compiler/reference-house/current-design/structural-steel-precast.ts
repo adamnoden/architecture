@@ -13,7 +13,7 @@ import { drawSteelPrecastComparison } from './steel-precast-view.js'
 export const steelPrecastDefaultsPath = 'project/str/studies/steel-precast-inputs.json'
 const root = new URL('../../../', import.meta.url)
 const serviceBaselinePath = 'project/mat/studies/whole-house-service-baseline.json'
-const inputPaths = ['project/str/studies/rear-endplate-inputs.json', ...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
+const inputPaths = ['project/str/studies/rear-endplate-inputs.json', 'project/str/studies/upper-wall-termination-inputs.json', ...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
   'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',

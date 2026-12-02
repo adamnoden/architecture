@@ -344,6 +344,14 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const { readStudyLightingReferenceCase } = await import('./assemblies/study-lighting.js')
       return readStudyLightingReferenceCase()
     },
+    readStudyLightingLiningCase: async () => {
+      const {readFirstLightingLiningCase}=await import('./assemblies/first-lighting-lining-case.js')
+      return readFirstLightingLiningCase()
+    },
+    studyLightingLining: async (input:unknown,lightingInput:unknown,kit:ReturnType<typeof import('./assemblies/study-room-kit-projection.js').compileStudyRoomKitProjection>) => {
+      const {compileFirstLightingLiningCase}=await import('./assemblies/first-lighting-lining-case.js')
+      return compileFirstLightingLiningCase(resolved,input,lightingInput,kit)
+    },
     studyLighting: async (input: unknown, kit: ReturnType<typeof import('./assemblies/study-room-kit-projection.js').compileStudyRoomKitProjection>) => {
       const { compileStudyLighting } = await import('./assemblies/study-lighting.js')
       const { drawStudyLightingComparison, drawStudyLightingServiceCorner, drawKitchenLightingCheck, drawStudyLightingRoutes, drawStudyLightingConstruction, drawCommonDepthCornerComparison } = await import('./assemblies/study-lighting-views.js')

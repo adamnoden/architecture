@@ -80,9 +80,10 @@
       "decision": "project/ias/adaptable-room-lighting-result.md",
       "entries": [
         "project/ias/studies/adaptable-study-lighting.mjs",
-        "project/ias/studies/first-lighting-whole-cut.ts"
+        "project/ias/studies/first-lighting-whole-cut.ts",
+        "project/ias/studies/first-lighting-lining.ts"
       ],
-      "boundary": "Compile the unselected furnished Study/kitchen arrangements and local enclosure, carrier, entry branches and first rest through the shared saved current-design stage. Whole-cut transfer remains a separate current-input negative study without editor-stage admission. Local geometric fit supplies neither connected common riser/feeder, material admission, measured lighting performance, installed resistance, physical trial nor owner acceptance."
+      "boundary": "Compile the unselected furnished Study/kitchen arrangements and local enclosure, carrier, entry branches and first rest through the shared saved current-design stage. The straight-sleeve whole-cut failure remains a current-input negative control; the shaped lining comparator is available only through its explicit optional saved stage. Local geometric fit supplies neither connected common riser/feeder, material admission, measured lighting performance, installed resistance, physical trial nor owner acceptance."
     },
     {
       "id": "ias-comparison-and-proof-support",
