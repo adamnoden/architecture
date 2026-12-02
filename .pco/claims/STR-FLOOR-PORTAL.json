@@ -9,14 +9,14 @@
     "label": "zerg-20261202-root-envelope"
   },
   "claimedAt": "2026-12-02T17:43:38.441Z",
-  "heartbeatAt": "2026-12-02T18:44:18.442Z",
-  "expiresAt": "2026-12-02T20:44:18.442Z",
+  "heartbeatAt": "2026-12-02T18:48:26.211Z",
+  "expiresAt": "2026-12-02T20:48:26.211Z",
   "checkpoint": {
-    "evidence": "Native8217604969dbf3310aece2f5c938e00ca59d90fb preserves exact tested tree2c81bee7; focused19/tsc/audit0/strict22 outputs and independent source/method/render review pass",
-    "next": "Combine frozen STR source with pair5f37a9d7; regenerate dependent metadata and run full exact-head CI before any merge",
-    "blocker": "No execution blocker; vertical contact, distribution, lower path and whole-house proof remain open"
+    "evidence": "Frozen STR native82176049 tree2c81bee7 verified; preferred native IAS/HAD pair5f37a9d7; shared remote integration branch created at pair; final union validation in progress",
+    "next": "Publish exact union tree, bind actual PR, require all exact-head CI and three own canonical merge preflights",
+    "blocker": "No execution blocker; shared branch currently preserved pair until tested STR union is published"
   },
-  "branch": "work/upper-envelope-inventory-20261202",
+  "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
     "leaseId": "ae74edb2-7947-4290-9cc3-2c70241d9820",
     "generation": 77,
