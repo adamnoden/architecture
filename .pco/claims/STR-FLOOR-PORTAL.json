@@ -11,7 +11,7 @@
   "claimedAt": "2026-12-02T13:33:00.471Z",
   "heartbeatAt": "2026-12-02T15:42:30.864Z",
   "expiresAt": "2026-12-02T17:42:30.864Z",
-  "branch": "work/zerg-recovery-20261202",
+  "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
     "generation": 76,
@@ -34,10 +34,10 @@
       "blocker": "Corrected combined head and its CI pending; larger packets remain planned"
     }
   },
-  "pr": 1647,
+  "pr": 1648,
   "checkpoint": {
-    "evidence": "PR #1647 head69ed still16/17 green; combined successor remotely preserved cf0541410cd586a0d6ce9221ec654534dabe00be on work/assembly-cases-20261202, exact tested tree bfcf96f7; all focused suites and strict producers pass",
-    "next": "Observe first full health; fresh three-owner preflights and expected-head merge; then reconcile successor with main, bind its PR and require exact-head CI",
-    "blocker": "First full repository health remains running; all successor source and metadata recoverable remotely"
+    "evidence": "PR #1647 merged ff0aa804; PR #1648 head37bd3437201aecc3a29671c26d4b91c36dc774c5 preserves tested tree bfcf96f7 and all3 reviewed native source branches",
+    "next": "Observe exact-head CI and fresh hosted canonical publication preflight, then expected-head merge PR #1648",
+    "blocker": "Local executor unavailable; all successor sources and metadata preserved remotely"
   }
 }
