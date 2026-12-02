@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 76,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ad5e1ecc-01a3-4bea-8bec-6e7327050936",
   "holder": {
     "kind": "chatgpt",
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T17:46:49.349Z",
-  "heartbeatAt": "2026-12-02T19:21:25.472Z",
-  "expiresAt": "2026-12-02T21:21:25.472Z",
+  "heartbeatAt": "2026-12-02T19:22:17.028Z",
+  "expiresAt": "2026-12-02T19:22:17.028Z",
   "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
     "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
@@ -39,5 +39,7 @@
     "next": "Handoff: restore exact-head CI for PR1652, verify all checks and own fresh canonical preflight before expected-head merge. Only after trio merge resume independent review and current-source/compiler/API integration of separate WIP.",
     "blocker": "Coordination stop: PR1652 has zero CI jobs after one verified reopen; browser fallback requires sign-in. No merge, WIP source-family/saved adoption unfinished and all physical qualifications withheld."
   },
-  "pr": 1652
+  "pr": 1652,
+  "releasedAt": "2026-12-02T19:22:17.028Z",
+  "releaseReason": "handoff"
 }
