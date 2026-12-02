@@ -9,12 +9,12 @@
     "label": "zerg-20261202-ias-normal"
   },
   "claimedAt": "2026-12-02T17:53:11.470Z",
-  "heartbeatAt": "2026-12-02T17:53:11.470Z",
-  "expiresAt": "2026-12-02T19:53:11.470Z",
+  "heartbeatAt": "2026-12-02T18:06:41.876Z",
+  "expiresAt": "2026-12-02T20:06:41.876Z",
   "checkpoint": {
-    "evidence": "Currentmain0ed27d9f contains merged1648. Local normal-shell continuation derives18.034mm body and rejects20mm bore allowance budget;6geometry tests+TypeScript+audit0 passed. Originalv1 controls and actual authored design/stages unchanged.",
-    "next": "Finish same-stage CLI/API/edit tests and cold normal-envelope review; preserve source checkpoint on this branch and publish only a reviewable validated negative comparison.",
-    "blocker": "Supplied manufacturing/tolerances, joints/support, electrical/material/owner acceptance remain unknown. No larger bore or opening adopted."
+    "evidence": "Native c7ce0ffae1fec2699c769438258b648354817826/tree373f60a87a0759316b895cae242b1d6cf46d0bca published on own branch.12 focused tests, TypeScript,4 strict checks, audit0, exact receipt hashes, v1 control equality and rendered normal section pass; cold normal-envelope review passed.",
+    "next": "Prepare isolated IAS+HAD frozen-source pair from0ed, preserving native parents; reconcile actual source bindings/receipts and verify. No PR or lease branch rebind before coordinator handoff.",
+    "blocker": "Normal shell rejects authored bore allowance budget; no physical bore clash or enlarged bore adoption. Supplied fabrication/tolerances, joints/support, electrical/material/owner acceptance remain open."
   },
   "branch": "work/ias-normal-shell-20261202",
   "predecessor": {
