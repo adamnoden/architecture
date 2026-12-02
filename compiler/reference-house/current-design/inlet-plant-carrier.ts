@@ -39,7 +39,7 @@ export function runPlantCarrierCase(request:ReturnType<typeof makeCurrentPlantCa
  const result=JSON.parse(execFileSync('python',['-B',fileURLToPath(new URL('project/had/studies/plant_carrier_comparison.py',root))],{input:JSON.stringify(request),encoding:'utf8',maxBuffer:8*1024*1024}))
  const geometryCheck=checkPlantCarrierGeometry(request,result)
  const comparison={...result,geometryCheck,integration:{state:'source-bound-finite-carrier-comparison',savedHouseStage:true,publicCompilerCase:true,
-  debt:'Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Independent signed copper-chord thermal collar/terminal force bounds are computed for this finite carrier; anchor thermal envelopes, guide seizure, steel thermal movement and actual operating combinations remain unqualified.'}}
+  debt:'Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Independent signed copper-chord thermal collar/terminal force bounds are computed for this finite carrier; reference anchor-core wrench bounds are computed separately by component with attained force/moment witnesses; actual anchor resistance/movement, guide seizure, steel thermal movement and operating combinations remain unqualified.'}}
  return comparison
 }
 

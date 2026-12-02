@@ -4,6 +4,8 @@
 
 ## Decision earned
 
+The [2 December whole-cut transfer development](first-lighting-whole-cut-result.md) now replays the complete first-lighting stock through the local seating family with the raw socket, retained fittings and alternative crews. Its full-wall sleeve clearance comparison fails near the final bend; a roomward inlet trial clears that sleeve but conflicts with a retained device. Resolve the actual sleeve/lining or coordinated inlet interface next. These findings preserve the earlier local contact result and do not establish complete installation access.
+
 Develop **a desk task lamp, portable floor fill and one ordinary switched door-side wall source** for the furnished Study. Retain the simple ceiling fitting plus lamps as an equally serious fallback until task, glare and surrounding-brightness trials discriminate them. Do not mandate a panelled ceiling. For the actual central kitchen table task, retain independently supported fixed task lighting; reject a portable flex crossing occupied circulation or wet/hot work as the fallback.
 
 This recommendation concerns the present furnished Study and kitchen comparison. It does not establish that lamps alone light any room adequately. No lux, luminance, glare score, reflectance, acoustic gain or lighting energy saving is inferred from a fixture symbol.

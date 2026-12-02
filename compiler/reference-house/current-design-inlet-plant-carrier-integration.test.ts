@@ -41,6 +41,8 @@ test('saved carrier section edit recomputes actual mass and flexibility while br
  assert.notEqual(a.knownRhsAndPlateMassKg,b.knownRhsAndPlateMassKg)
  assert.notEqual(a.cases.free.continuousTranslationUpperBoundMm,b.cases.free.continuousTranslationUpperBoundMm)
  assert.notEqual(a.source.mechanicsInputDigest,b.source.mechanicsInputDigest)
+ assert.notDeepEqual(a.cases.free.independentSignedChordThermal.anchorCoreReferenceWrenchComponentBoundsN_Nm,
+  b.cases.free.independentSignedChordThermal.anchorCoreReferenceWrenchComponentBoundsN_Nm)
  assert.notEqual(before.documentIdentity.digest,after.documentIdentity.digest)
  assert.notEqual(before.manifest.find(v=>v.stage==='plantCarrier')?.resultDigest,after.manifest.find(v=>v.stage==='plantCarrier')?.resultDigest)
  assert.deepEqual(a.currentSource.inletCaseDigest,b.currentSource.inletCaseDigest)

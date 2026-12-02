@@ -66,7 +66,7 @@ export function cableStudyPose(f:Feeder,offsetMm:number,finalRadiusMm:number,ste
  // Circular sagitta <= ds²/(8R); Hermite second derivative <=6D/H².
  return{bow,pathMm:path,errorMm:stepMm**2/(8*R)+6*offsetMm/H**2*stepMm**2/8}
 }
-function staticBodies(h:H,coreY:number,released:readonly number[],carrierReleased:boolean){
+export function staticBodies(h:H,coreY:number,released:readonly number[],carrierReleased:boolean){
  const bodies=h.hardLands.map(v=>({...v}))
  if(!carrierReleased)for(const [i,p]of h.carrierStripsXZMm.entries())bodies.push({id:'carrier/'+i,box:[p[0]!,coreY-h.carrierDepthMm[1]!,p[1]!,p[2]!-p[0]!,h.carrierDepthMm[1]!-h.carrierDepthMm[0]!,p[3]!-p[1]!]})
  for(const [i,c]of h.boxes.entries())for(const part of h.caseRenewal[i]!.parts){
@@ -76,7 +76,7 @@ function staticBodies(h:H,coreY:number,released:readonly number[],carrierRelease
  }
  return bodies
 }
-function rawPrefix(b:LightingBasis,f:Feeder,lift:number,workOffset:number,q:StudyCableInstallationDesign['rawPark'],laneOffsetMm:number){
+export function rawPrefix(b:LightingBasis,f:Feeder,lift:number,workOffset:number,q:StudyCableInstallationDesign['rawPark'],laneOffsetMm:number){
  const v=f.verticesMm,returnWall=b.electrical.walls.find(w=>w.id==='study-L-return'),wc=b.electrical.walls.find(w=>w.id==='wc-north'),study=b.electrical.walls.find(w=>w.id==='study-L-north')
  if(!returnWall||!wc||!study)throw Error('IAS_RAW_ROUTE_CURRENT_WALL_REQUIRED')
  const high=v[1]![2]!,north=Math.max(wc.a[1]!,wc.b[1]!)+wc.t/2,inside=study.a[1]!-study.t/2
@@ -85,7 +85,7 @@ function rawPrefix(b:LightingBasis,f:Feeder,lift:number,workOffset:number,q:Stud
  const formed=finiteBends(vertices,q.prefixRadiusMm,.5)
  return{...formed,vertices,insideFaceMm:inside}
 }
-function parkedSocketTail(f:Feeder,start:P,step:number,q:StudyCableInstallationDesign['rawPark']){
+export function parkedSocketTail(f:Feeder,start:P,step:number,q:StudyCableInstallationDesign['rawPark']){
  const out:number[][]=[],y=f.entryMm[1]!,z=f.entryMm[2]!,sx=start[0]!-q.westShiftMm,high=start[2]!+q.upperRiseMm,H=start[1]!-q.bowEndYMm,T=q.turnRadiusMm,X=f.entryMm[0]!+q.returnFromPortXMm
  const n=Math.ceil(Math.hypot(H,q.westShiftMm,q.upperRiseMm)/step)
  for(let i=0;i<=n;i++){const t=i/n;out.push([start[0]!-q.westShiftMm*h3(t),start[1]!-H*t,start[2]!+q.upperRiseMm*h3(t)])}
@@ -100,7 +100,7 @@ function parkedSocketTail(f:Feeder,start:P,step:number,q:StudyCableInstallationD
  line(out,[X,y,z],f.entryMm,step)
  return{path:out,minimumCentrelineRadiusMm:Math.min(T,q.northTurnRadiusMm,r,H*H/(6*Math.hypot(q.westShiftMm,q.upperRiseMm))),scope:'Temporary supported normal-radius raw route; not a finished multi-bend pulling route.'}
 }
-function insertSlackLoop(path:readonly P[],slack:number,R:number){
+export function insertSlackLoop(path:readonly P[],slack:number,R:number){
  if(slack<2*Math.PI*R-4*R)return{path:[...path],status:'insufficient-loop-stock',slackMm:slack,residualMm:slack}
  // The long straight diagonal lies entirely between WC and Study crossings.
  let k=-1
@@ -116,7 +116,7 @@ function insertSlackLoop(path:readonly P[],slack:number,R:number){
  arc(out,at(4*R,R),u,down,R,Math.PI,1.5*Math.PI,1)
  line(out,at(4*R,0),z,5)
  const joined=[...path.slice(0,k),...out,...path.slice(k+2)]
- return{path:joined,status:'stored',slackMm:slack,loopRadiusMm:R,loopDropMm:2*R+L,residualMm:length(joined)-length(path)-slack}
+ return{path:joined,status:'stored',slackMm:slack,loopRadiusMm:R,loopDropMm:2*R+L,anchorSegmentMm:[Array.from(a),Array.from(z)],residualMm:length(joined)-length(path)-slack}
 }
 // Presentation-only reduction; no check or length uses these compact samples.
 function drawingPath(path:readonly P[]){
@@ -127,7 +127,7 @@ function drawingPath(path:readonly P[]){
  }
  return[...keep].sort((a,b)=>a-b).map(i=>Array.from(path[i]!))
 }
-function betweenPaths(a:readonly P[],b:readonly P[]){
+export function betweenPaths(a:readonly P[],b:readonly P[]){
  const blocks=(p:readonly P[])=>Array.from({length:Math.ceil((p.length-1)/32)},(_,i)=>{const j=i*32,end=Math.min(j+32,p.length-1),pts=p.slice(j,end+1),lo=[0,1,2].map(k=>Math.min(...pts.map(v=>v[k]!))),hi=[0,1,2].map(k=>Math.max(...pts.map(v=>v[k]!)));return{j,end,box:[...lo,...hi.map((v,k)=>v-lo[k]!)]}})
  let d=Infinity
  for(const x of blocks(a))for(const y of blocks(b)){if(boxGap(x.box,y.box)>=d)continue;for(let i=x.j;i<x.end;i++)for(let j=y.j;j<y.end;j++)d=Math.min(d,segmentDistance(a[i]!,a[i+1]!,b[j]!,b[j+1]!))}
@@ -137,7 +137,7 @@ function betweenPaths(a:readonly P[],b:readonly P[]){
 // segments use the endpoint1-Lipschitz bound (at most half a spatial step);
 // long segments and arm/segment queries use the existing finite-segment method.
 // The caller separately charges the constructed curve's Hausdorff bound.
-function cablePathIndex(path:readonly P[]){
+export function cablePathIndex(path:readonly P[]){
  if(!Array.isArray(path)||path.length<2||![...path].every(p=>Array.isArray(p)&&p.length===3&&[...p].every(Number.isFinite)))throw TypeError('IAS_RAW_SIBLING_PATH_REQUIRED')
  const blocks=Array.from({length:Math.ceil((path.length-1)/32)},(_,i)=>{const first=i*32,last=Math.min(first+32,path.length-1),pts=path.slice(first,last+1),lo=[0,1,2].map(k=>Math.min(...pts.map(p=>p[k]!))),hi=[0,1,2].map(k=>Math.max(...pts.map(p=>p[k]!)));return{first,last,box:[...lo,...hi.map((v,k)=>v-lo[k]!)]}})
  const query=(box:P,distance:(a:P,b:P)=>number,cover=0)=>{let best=Infinity;for(const block of blocks){if(boxGap(box,block.box)-cover>=best)continue;for(let k=block.first;k<block.last;k++)best=Math.min(best,distance(path[k]!,path[k+1]!))}return best}

@@ -37,7 +37,14 @@ test('finite carrier thermal families preserve the prior uniform control and exp
   assert.ok(Math.abs(e.attainingThermalWitness.pipeOnCarrierSelectedForcesN[at]-e.governingBoundN)<1e-7)
   assert.ok(e.governingBoundN>Math.abs(c.families.uniformThermal.pipeOnCarrierSelectedForcesN[at]))
   assert.equal(e.thermalBoundsAreNotOneSimultaneousWrenchState,true)
-  assert.equal(e.anchorEnvelopeComputed,false)
+  assert.equal(e.anchorEnvelopeComputed,true)
+  assert.equal(e.anchorEnvelopeIsReferenceRestraintOnly,true)
+  assert.ok(e.maximumAnchorCoreUniformInfluenceResidualNOrNm<1e-7)
+  assert.deepEqual(e.anchorCoreAttainingWitnesses.map((w:any)=>w.kind),['force','moment'])
+  for(const w of e.anchorCoreAttainingWitnesses){
+   assert.equal(w.unit,w.componentIndex<3?'N':'Nm')
+   assert.ok(Math.abs(w.attainingThermalWitness.anchorCoreReferenceWrenchesN_Nm[w.frameId][w.anchorId].wrenchN_Nm[w.componentIndex]-w.bound)<1e-7)
+  }
   assert.equal(e.operatingEnvelopeAccepted,false)
   assert.equal(result.nativeHouseActionsAdopted,false)
  }
