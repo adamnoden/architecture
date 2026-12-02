@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 74,
+  "generation": 75,
   "state": "claimed",
-  "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
+  "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-lighting-20261201"
+    "label": "zerg-20261202-water"
   },
-  "claimedAt": "2026-12-01T17:22:35.519Z",
-  "heartbeatAt": "2026-12-01T18:03:40.906Z",
-  "expiresAt": "2026-12-01T18:48:40.906Z",
+  "claimedAt": "2026-12-02T13:33:41.942Z",
+  "heartbeatAt": "2026-12-02T13:33:41.942Z",
+  "expiresAt": "2026-12-02T14:18:41.942Z",
+  "branch": "work/zerg-recovery-20261202",
   "predecessor": {
-    "leaseId": "fd116c3b-5555-4532-b9a0-7dfc09a2e29c",
-    "generation": 73,
-    "branch": "work/plant-request-cache-20261130"
-  },
-  "recoverySource": {
-    "leaseId": "8b3dafb2-c73b-4824-89f3-5aae1c3d53e1",
-    "generation": 72,
-    "branch": "work/dynamic-floor-gravity-20261130",
-    "pr": 1640,
+    "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
+    "generation": 74,
+    "branch": "work/mvb-chat-7319132547",
+    "pr": 1645,
     "checkpoint": {
-      "evidence": "Root verified PR1640 merged main077cb9ea44cab58dec2b59737eb37040b248057e at12:00UTC: all four exact9ac5ca3f workflows succeeded and actual hosted all-three canonical publication preflights observed11:58:51/52 were parsed before expected-head merge. Root postmerge readback/zero-file comparison verifies accepted source tree. Own HAD caaf9173/tree9cbad12c ancestry and partial finite carrier G/P/T+202chord force evidence are preserved.",
-      "next": "HAD-INLET-RESOLUTION remains planned on fresh current main. Actual anchors/collars/ports, sliding/seizure/steel thermal and operating envelope, full deformed clearances and actual receiving floor/body stay unqualified. The finite carrier remains local development until shared saved-stage/public-CLI admission; occupied RC receiver reference is not adopted as steel/precast evidence. No further codework assigned; accepted main/PR1640 is the recovery anchor.",
-      "blocker": "Local executor remains unavailable. This own-generation release is exact-CAS connector-only handoff after fresh policy/claim reads and readback, not claimed local CLI execution or a new preflight/test. Local temporary worktree/mailbox cleanup cannot be verified in the unavailable executor; retained unmerged research and runtime/claims are untouched."
+      "evidence": "Original HAD PR1644/head9cf14031/tree75414dbe preserved as explicit merge parent of shared PR1645 head ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44e; focused HAD integration/native/current-source proofs pass; shared final CI pending",
+      "next": "Use own detached combined-head checkout for fresh canonical HAD74 publication preflight once root confirms exact combined-head CI; root coordinates expected-head shared merge and all-worker closeout",
+      "blocker": "No final combined-head CI or publication preflight yet; no actual receiver/installed/material/owner acceptance"
     }
   },
-  "branch": "work/mvb-chat-7319132547",
-  "checkpoint": {
-    "evidence": "Original HAD PR1644/head9cf14031/tree75414dbe preserved as explicit merge parent of shared PR1645 head ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44e; focused HAD integration/native/current-source proofs pass; shared final CI pending",
-    "next": "Use own detached combined-head checkout for fresh canonical HAD74 publication preflight once root confirms exact combined-head CI; root coordinates expected-head shared merge and all-worker closeout",
-    "blocker": "No final combined-head CI or publication preflight yet; no actual receiver/installed/material/owner acceptance"
-  },
-  "pr": 1645
+  "recoverySource": {
+    "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
+    "generation": 74,
+    "branch": "work/mvb-chat-7319132547",
+    "pr": 1645,
+    "checkpoint": {
+      "evidence": "Original HAD PR1644/head9cf14031/tree75414dbe preserved as explicit merge parent of shared PR1645 head ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44e; focused HAD integration/native/current-source proofs pass; shared final CI pending",
+      "next": "Use own detached combined-head checkout for fresh canonical HAD74 publication preflight once root confirms exact combined-head CI; root coordinates expected-head shared merge and all-worker closeout",
+      "blocker": "No final combined-head CI or publication preflight yet; no actual receiver/installed/material/owner acceptance"
+    }
+  }
 }
