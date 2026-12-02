@@ -1,45 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 17,
-  "state": "released",
-  "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
+  "generation": 18,
+  "state": "claimed",
+  "leaseId": "66786118-7750-445f-8acf-8a30f5f50e9d",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-20261202-lighting"
+    "label": "zerg-20261202-ias-normal"
   },
-  "claimedAt": "2026-12-02T13:33:49.899Z",
-  "heartbeatAt": "2026-12-02T17:52:25.956Z",
-  "expiresAt": "2026-12-02T17:52:25.956Z",
-  "branch": "work/assembly-cases-20261202",
+  "claimedAt": "2026-12-02T17:53:11.470Z",
+  "heartbeatAt": "2026-12-02T17:53:11.470Z",
+  "expiresAt": "2026-12-02T19:53:11.470Z",
+  "checkpoint": {
+    "evidence": "Currentmain0ed27d9f contains merged1648. Local normal-shell continuation derives18.034mm body and rejects20mm bore allowance budget;6geometry tests+TypeScript+audit0 passed. Originalv1 controls and actual authored design/stages unchanged.",
+    "next": "Finish same-stage CLI/API/edit tests and cold normal-envelope review; preserve source checkpoint on this branch and publish only a reviewable validated negative comparison.",
+    "blocker": "Supplied manufacturing/tolerances, joints/support, electrical/material/owner acceptance remain unknown. No larger bore or opening adopted."
+  },
+  "branch": "work/ias-normal-shell-20261202",
   "predecessor": {
-    "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
-    "generation": 16,
-    "branch": "work/mvb-chat-7319132547",
-    "pr": 1645,
+    "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
+    "generation": 17,
+    "branch": "work/assembly-cases-20261202",
+    "pr": 1648,
     "checkpoint": {
-      "evidence": "Combined PR1645 pushed ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44ea32a29b4699cabe63db67f5191d9cf8d preserving original IAS PR1646/f73ca53e and HAD9cf/STR87e as parents. Own frozen IAS14/14 focused tests209.05s plus strict producer/type/sourceaudit0/render proof retained; coordinator reports combined sourceaudit0/savedidentity/strictproducers/rearCLIAPI4of4.",
-      "next": "Observe exact combined-head CI, then own canonical IAS publication preflight on detached ddda60 and coordinate expected-head merge with root. Keep original1646/f73 provenance.",
-      "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
+      "evidence": "PR1648 merged0ed27d9f with exact reviewed treebfcf96f7 and all17CI green. Own final canonical IAS preflight passed17:36:12Z. Isolated v2 normal-shell proof:6 geometry tests+TypeScript+sourceaudit0 pass; originalv1 and actual design/stages unchanged; normal20mm bore allowance budget rejected.",
+      "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
+      "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
     }
   },
   "recoverySource": {
-    "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
-    "generation": 16,
-    "branch": "work/mvb-chat-7319132547",
-    "pr": 1645,
+    "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
+    "generation": 17,
+    "branch": "work/assembly-cases-20261202",
+    "pr": 1648,
     "checkpoint": {
-      "evidence": "Combined PR1645 pushed ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44ea32a29b4699cabe63db67f5191d9cf8d preserving original IAS PR1646/f73ca53e and HAD9cf/STR87e as parents. Own frozen IAS14/14 focused tests209.05s plus strict producer/type/sourceaudit0/render proof retained; coordinator reports combined sourceaudit0/savedidentity/strictproducers/rearCLIAPI4of4.",
-      "next": "Observe exact combined-head CI, then own canonical IAS publication preflight on detached ddda60 and coordinate expected-head merge with root. Keep original1646/f73 provenance.",
-      "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
+      "evidence": "PR1648 merged0ed27d9f with exact reviewed treebfcf96f7 and all17CI green. Own final canonical IAS preflight passed17:36:12Z. Isolated v2 normal-shell proof:6 geometry tests+TypeScript+sourceaudit0 pass; originalv1 and actual design/stages unchanged; normal20mm bore allowance budget rejected.",
+      "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
+      "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
     }
-  },
-  "pr": 1648,
-  "checkpoint": {
-    "evidence": "PR1648 merged0ed27d9f with exact reviewed treebfcf96f7 and all17CI green. Own final canonical IAS preflight passed17:36:12Z. Isolated v2 normal-shell proof:6 geometry tests+TypeScript+sourceaudit0 pass; originalv1 and actual design/stages unchanged; normal20mm bore allowance budget rejected.",
-    "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
-    "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
-  },
-  "releasedAt": "2026-12-02T17:52:25.956Z",
-  "releaseReason": "handoff"
+  }
 }
