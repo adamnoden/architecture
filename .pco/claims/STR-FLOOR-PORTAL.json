@@ -9,12 +9,12 @@
     "label": "zerg-20261202-root-envelope"
   },
   "claimedAt": "2026-12-02T17:43:38.441Z",
-  "heartbeatAt": "2026-12-02T18:12:32.653Z",
-  "expiresAt": "2026-12-02T20:12:32.653Z",
+  "heartbeatAt": "2026-12-02T18:44:18.442Z",
+  "expiresAt": "2026-12-02T20:44:18.442Z",
   "checkpoint": {
-    "evidence": "PR1648 merged 0ed27d9f; WIP branch checkpoint 6a73fddf07f012948206f42d200b5e1ebf01109b preserves exact source tree bdd4912e; tsc and independent stock arithmetic passed",
-    "next": "Verify finite receiving ledger and line-profile error bounds; integrate saved edit, source registration, receipts, drawing and cold review before any PR",
-    "blocker": "WIP source is deliberately unadmitted; no execution blocker"
+    "evidence": "Native8217604969dbf3310aece2f5c938e00ca59d90fb preserves exact tested tree2c81bee7; focused19/tsc/audit0/strict22 outputs and independent source/method/render review pass",
+    "next": "Combine frozen STR source with pair5f37a9d7; regenerate dependent metadata and run full exact-head CI before any merge",
+    "blocker": "No execution blocker; vertical contact, distribution, lower path and whole-house proof remain open"
   },
   "branch": "work/upper-envelope-inventory-20261202",
   "predecessor": {
