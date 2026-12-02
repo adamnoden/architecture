@@ -9,9 +9,9 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T17:46:49.349Z",
-  "heartbeatAt": "2026-12-02T18:08:58.732Z",
-  "expiresAt": "2026-12-02T20:08:58.732Z",
-  "branch": "work/plant-G-joint-resumed-20261202",
+  "heartbeatAt": "2026-12-02T18:48:51.490Z",
+  "expiresAt": "2026-12-02T20:48:51.490Z",
+  "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
     "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
     "generation": 75,
@@ -35,8 +35,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Published HAD source 7af9bf0b14f3bbe65f9993ce64dd5e0e4f9d2fef / tree 06bfcdec7eafa4fd3c03cea0542bfdd1ab5199bb; exact reviewed local tree and scoped tests/source/type/producer checks verified; physical acceptance withheld.",
-    "next": "Verify the root-coordinated IAS/HAD combined head and source bindings, then exact-head CI and own publication preflight; retain conditional scope.",
-    "blocker": "Combined-head CI/preflight pending; added hardware/joint motion not coupled into native carrier and physical receiver/grip remains unadopted."
+    "evidence": "Published HAD source 7af9bf0b14f3bbe65f9993ce64dd5e0e4f9d2fef and validated IAS/HAD pair 5f37a9d73340506618fb3c018e5eb29b019f2ce9 retained; current trio integration uses those frozen sources. Further coupled replay work is local, separate and unpublished.",
+    "next": "Verify final shared trio source/bindings, exact-head CI and own HAD76 publication preflight when the concrete PR/head is confirmed.",
+    "blocker": "Final trio integration/CI/preflight pending. Coupled replay investigation is outside this publication; physical acceptance remains withheld."
   }
 }
