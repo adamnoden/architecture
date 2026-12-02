@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T17:46:49.349Z",
-  "heartbeatAt": "2026-12-02T17:46:49.349Z",
-  "expiresAt": "2026-12-02T18:31:49.349Z",
+  "heartbeatAt": "2026-12-02T18:08:58.732Z",
+  "expiresAt": "2026-12-02T20:08:58.732Z",
   "branch": "work/plant-G-joint-resumed-20261202",
   "predecessor": {
     "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
@@ -33,5 +33,10 @@
       "next": "Continue bounded conditional G component on isolated work/plant-G-joint-resumed-20261202, restore strict source and saved/API/CLI proofs, then publish reviewed checkpoint.",
       "blocker": "Source registration, final propagation tests and exact-head review pending; no capacity or operating acceptance."
     }
+  },
+  "checkpoint": {
+    "evidence": "Published HAD source 7af9bf0b14f3bbe65f9993ce64dd5e0e4f9d2fef / tree 06bfcdec7eafa4fd3c03cea0542bfdd1ab5199bb; exact reviewed local tree and scoped tests/source/type/producer checks verified; physical acceptance withheld.",
+    "next": "Verify the root-coordinated IAS/HAD combined head and source bindings, then exact-head CI and own publication preflight; retain conditional scope.",
+    "blocker": "Combined-head CI/preflight pending; added hardware/joint motion not coupled into native carrier and physical receiver/grip remains unadopted."
   }
 }
