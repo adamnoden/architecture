@@ -9,8 +9,8 @@
     "label": "zerg-20261202-root"
   },
   "claimedAt": "2026-12-02T13:33:00.471Z",
-  "heartbeatAt": "2026-12-02T13:55:09.156Z",
-  "expiresAt": "2026-12-02T15:55:09.156Z",
+  "heartbeatAt": "2026-12-02T14:35:58.548Z",
+  "expiresAt": "2026-12-02T16:35:58.548Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "PR1647/tree67e247ee reviewed; publication PDF/image byte hashes and selected actual pages inspected; native/PLT and steel-browser proofs pass; reviewed HAD anchor commit30fc isolated in advance-work",
-    "next": "Integrate reviewed IAS whole-cut negative study and anchor computation into same final revision; refresh source/output identities then require full final-head CI and each own preflight",
-    "blocker": "Final combined source not frozen yet; current head health/browser/wind CI still running; broader structural gate unresolved"
+    "evidence": "PR1647 final69ed19c7/tree1469c8b0; source classification regression13of13 passes; current publication/PDF/provenance images and14specialised proofs verified; all3cold reviews passed",
+    "next": "Require final full health/browser/wind plus own3canonicalpreflights; expected-head merge, reconcile priorPRs/issues, release/clean then integrate separately preserved G-seizure and lining comparison",
+    "blocker": "Long exact-head health/browser/wind jobs stillrunning; rootread-onlyslimfloor investigation finds retainedportal lowerbound3700, no source schemechangeadopted"
   }
 }
