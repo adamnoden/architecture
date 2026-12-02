@@ -1,0 +1,4784 @@
+{
+  "schema": "ias-first-lighting-lining-development/1",
+  "source": {
+    "savedDocument": "project/ccr/studies/working-house-comparison.json",
+    "savedDocumentDigest": "0ebe60d523d93181c668e55cb9ee4d7945415117881fa96ccac8d50d11aef59d",
+    "currentLightingSource": {
+      "room": {
+        "currentPlanBasis": "RH-LAYOUT-REVISION-02",
+        "occupiedHouse": "HAD-SERVICES-02",
+        "roomId": "GROUND/G-STUDY",
+        "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "floor": {
+          "path": "project/ias/studies/workable-study-floor.json",
+          "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
+        },
+        "release": {
+          "path": "project/ias/studies/workable-study-release.json",
+          "sha256": "c902cc720c22b53340b1b70e219d332b1625b211711137d16ec40be6d357067c"
+        },
+        "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e",
+        "structuralConsequenceDigest": "b933b2d892cc512b799cb5774c71da4cd2833d1a6cbef9a3deb0ac91c13695b3"
+      },
+      "roomKitCaseDigest": "9ca4d63094b2863d4fece636872cceceda0cfc88562a85f053e78fc79cea1936",
+      "wallTransitionDigest": "6c11ef7c4ea9de265ce3f79c380ccddcfdfe315dec07e9fe42cfa3bfeb98a275",
+      "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "inputsSHA256": {
+        "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
+        "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
+      }
+    },
+    "methodSHA256": {
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "74c0aa2376c2493d4cb399a1cfa0ffba85951d50557b42c90d285af1a21350d8",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "53b3e0c10ac825bb48253b2701fc0c36f911773b3d17c752ea32be6021a8f710",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "14ac14ea96d3f9336d24eb818a330f3ba222720e00e876f0b8a467bcd4101077",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "526037d855c4167761253c59d128c90c151dd1386dd4d2b6096d673694a7ab76",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "25b726cb398f6d0c0e1ca252be72fc92b08ef5fe19fdcfab758715740cf6b409",
+      "compiler/reference-house/current-design/assemblies/first-lighting-whole-cut.ts": "9dafc80066a40b352e28d4160995bbcf81d2f58984939b9152a786f1858048ea",
+      "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
+      "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
+      "project/had/studies/service-interface-geometry.mjs": "dc287c2f14c329d8709b2090e67a74b4f589c2ae3083883e54df2593c7a9a210",
+      "project/ias/studies/first-lighting-lining.ts": "aca29f3aaa65e5034ddb276c0fd8ce89841a50843399b806e2ad4db9c2132aaa",
+      "project/ias/studies/first-lighting-lining-inputs.json": "92bf73bb0e5344e0d1229cd204708b923d6fc49602756c80d298a6667b291038"
+    }
+  },
+  "choice": {
+    "schema": "ias-study-lining-bellmouth/1",
+    "units": "mm",
+    "wallId": "study-L-north",
+    "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+    "roomMouthClearDiameterMm": 26,
+    "farMouthClearDiameterMm": 14,
+    "liningRadialShellThicknessMm": 1,
+    "liningOpeningRadialAllowanceMm": 1
+  },
+  "originalStraightControl": {
+    "designDigest": "08a461dc5b5428fcd4311b7829d7aeb583bd3da22596c72db9a40fb6ee1877a0",
+    "phaseCount": 81,
+    "failedPhases": 11,
+    "failures": [
+      "wall/study-L-north"
+    ]
+  },
+  "unchanged": {
+    "physicalCutLengthsMm": [
+      15031.74675938898,
+      14891.74675938898
+    ],
+    "rawSiblingDigest": "a82fa13777eef5ffed85165d3b6aa1970be8571d1fbdb49a092315ef6286a122",
+    "crewDigest": "e7155810f65b4d88829f9f0d612344a5dcb6ce33177efb09d34a11bf1e46d497",
+    "entryMm": [
+      1115,
+      3118.5,
+      250
+    ],
+    "inletAndPortGeometryChanged": false,
+    "wholeCutOutsideSleeveClear": true
+  },
+  "nominal": {
+    "schema": "ias-first-lighting-lining-result/1",
+    "units": "mm",
+    "designDigest": "ff00d6e56773458114c3d32e160af19dfebc7abd05ef498ac7b5f23d6cde8983",
+    "profile": {
+      "wallId": "study-L-north",
+      "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+      "fullWallYMm": [
+        3150.5,
+        3344.5
+      ],
+      "coreYMm": [
+        3177.5,
+        3317.5
+      ],
+      "axisXZMm": [
+        960,
+        2925
+      ],
+      "pieces": [
+        {
+          "id": "room-lining",
+          "fromYMm": 3150.5,
+          "toYMm": 3177.5,
+          "clearRadiusMm": [
+            13,
+            8
+          ]
+        },
+        {
+          "id": "structural-core",
+          "fromYMm": 3177.5,
+          "toYMm": 3317.5,
+          "clearRadiusMm": [
+            8,
+            8
+          ]
+        },
+        {
+          "id": "far-lining",
+          "fromYMm": 3317.5,
+          "toYMm": 3344.5,
+          "clearRadiusMm": [
+            8,
+            7
+          ]
+        }
+      ],
+      "maximumRadiusSlope": 0.18518518518518517,
+      "gradientBound": 1.0170022383515542,
+      "coreBoreDiameterMm": 20,
+      "coreOuterDiameterMm": 18,
+      "coreBodyToBoreReserveMm": 0,
+      "radialShellThicknessMm": 1,
+      "conicalInteriorNormalThicknessMm": [
+        {
+          "id": "room-lining",
+          "thicknessMm": 0.9832820049844601
+        },
+        {
+          "id": "structural-core",
+          "thicknessMm": 1
+        },
+        {
+          "id": "far-lining",
+          "thicknessMm": 0.9993148337667671
+        }
+      ],
+      "liningOpenings": [
+        {
+          "id": "room-lining",
+          "fromYMm": 3150.5,
+          "toYMm": 3177.5,
+          "clearRadiusMm": [
+            13,
+            8
+          ],
+          "requiredOpeningDiameterMm": [
+            30,
+            20
+          ]
+        },
+        {
+          "id": "far-lining",
+          "fromYMm": 3317.5,
+          "toYMm": 3344.5,
+          "clearRadiusMm": [
+            8,
+            7
+          ],
+          "requiredOpeningDiameterMm": [
+            20,
+            18
+          ]
+        }
+      ],
+      "shellVolumeMm3": 10700.264578126837
+    },
+    "phases": [
+      {
+        "offsetMm": 80,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002509073412914273,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158375226354185
+        }
+      },
+      {
+        "offsetMm": 79,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025089593926413334,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158376385942903
+        }
+      },
+      {
+        "offsetMm": 78,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508845395194584,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158377545299487
+        }
+      },
+      {
+        "offsetMm": 77,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508731420279615,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115837870442693
+        }
+      },
+      {
+        "offsetMm": 76,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508617467602228,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158379863328207
+        }
+      },
+      {
+        "offsetMm": 75,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025085035368684317,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158381022006312
+        }
+      },
+      {
+        "offsetMm": 74,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025083896277844405,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158382180464255
+        }
+      },
+      {
+        "offsetMm": 73,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508275740056671,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158383338704994
+        }
+      },
+      {
+        "offsetMm": 72,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025081618733917388,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158384496731522
+        }
+      },
+      {
+        "offsetMm": 71,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508048027496458,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158385654546832
+        }
+      },
+      {
+        "offsetMm": 70,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507934202077834,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158386812153882
+        }
+      },
+      {
+        "offsetMm": 69,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507820396843066,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158387969555674
+        }
+      },
+      {
+        "offsetMm": 68,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025077066114995395,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158389126755157
+        }
+      },
+      {
+        "offsetMm": 67,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507592845754827,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158390283755324
+        }
+      },
+      {
+        "offsetMm": 66,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025074790993166833,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115839144055915
+        }
+      },
+      {
+        "offsetMm": 65,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025073653718930434,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158392597169593
+        }
+      },
+      {
+        "offsetMm": 64,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025072516631920194,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158393753589628
+        }
+      },
+      {
+        "offsetMm": 63,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507137972921898,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158394909822213
+        }
+      },
+      {
+        "offsetMm": 62,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025070243007911377,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158396065870333
+        }
+      },
+      {
+        "offsetMm": 61,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506910646508366,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158397221736935
+        }
+      },
+      {
+        "offsetMm": 60,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025067970097823766,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158398377424987
+        }
+      },
+      {
+        "offsetMm": 59,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025066833903221275,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158399532937437
+        }
+      },
+      {
+        "offsetMm": 58,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025065697878367357,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158400688277252
+        }
+      },
+      {
+        "offsetMm": 57,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506456202035478,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158401843447399
+        }
+      },
+      {
+        "offsetMm": 56,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506342632627785,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158402998450816
+        }
+      },
+      {
+        "offsetMm": 55,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506229079323242,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158404153290453
+        }
+      },
+      {
+        "offsetMm": 54,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025061155418315815,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158405307969295
+        }
+      },
+      {
+        "offsetMm": 53,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506002019862684,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158406462490262
+        }
+      },
+      {
+        "offsetMm": 52,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025058885131265763,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158407616856305
+        }
+      },
+      {
+        "offsetMm": 51,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025057750213334233,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115840877107038
+        }
+      },
+      {
+        "offsetMm": 50,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002505661544193532,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158409925135437
+        }
+      },
+      {
+        "offsetMm": 49,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025055480814173436,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158411079054416
+        }
+      },
+      {
+        "offsetMm": 48,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025054346327154334,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158412232830246
+        }
+      },
+      {
+        "offsetMm": 47,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025053211977985076,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158413386465895
+        }
+      },
+      {
+        "offsetMm": 46,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025052077763774005,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158414539964276
+        }
+      },
+      {
+        "offsetMm": 45,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025050943681630715,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158415693328356
+        }
+      },
+      {
+        "offsetMm": 44,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025049809728666023,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158416846561066
+        }
+      },
+      {
+        "offsetMm": 43,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504867590199195,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158417999665327
+        }
+      },
+      {
+        "offsetMm": 42,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025047542198721696,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158419152644097
+        }
+      },
+      {
+        "offsetMm": 41,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504640861596959,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115842030550029
+        }
+      },
+      {
+        "offsetMm": 40,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504527515085109,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158421458236853
+        }
+      },
+      {
+        "offsetMm": 39,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025044141800482744,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115842261085672
+        }
+      },
+      {
+        "offsetMm": 38,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504300856198216,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115842376336281
+        }
+      },
+      {
+        "offsetMm": 37,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025041875432467997,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158424915758056
+        }
+      },
+      {
+        "offsetMm": 36,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025040742409059907,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158426068045397
+        }
+      },
+      {
+        "offsetMm": 35,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025039609488878537,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158427220227756
+        }
+      },
+      {
+        "offsetMm": 34,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025038476669045485,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158428372308062
+        }
+      },
+      {
+        "offsetMm": 33,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503734394668329,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158429524289248
+        }
+      },
+      {
+        "offsetMm": 32,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025036211318915378,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158430676174218
+        }
+      },
+      {
+        "offsetMm": 30.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503507878286606,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158431827965911
+        }
+      },
+      {
+        "offsetMm": 30,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025033946335660502,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115843297966725
+        }
+      },
+      {
+        "offsetMm": 29.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503281397442469,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158434131281174
+        }
+      },
+      {
+        "offsetMm": 28,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.00250316816962854,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115843528281057
+        }
+      },
+      {
+        "offsetMm": 27,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025030549498370187,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158436434258387
+        }
+      },
+      {
+        "offsetMm": 25.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025029417377807344,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115843758562753
+        }
+      },
+      {
+        "offsetMm": 25,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025028285331725876,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158438736920937
+        }
+      },
+      {
+        "offsetMm": 24.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025027153357255485,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158439888141505
+        }
+      },
+      {
+        "offsetMm": 23,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502602145152654,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158441039292164
+        }
+      },
+      {
+        "offsetMm": 22,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502488961167003,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158442190375828
+        }
+      },
+      {
+        "offsetMm": 20.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502375783481757,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158443341395428
+        }
+      },
+      {
+        "offsetMm": 20,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502262611810136,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115844449235385
+        }
+      },
+      {
+        "offsetMm": 19.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025021494458654136,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158445643254051
+        }
+      },
+      {
+        "offsetMm": 18,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502036285360918,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115844679409891
+        }
+      },
+      {
+        "offsetMm": 17,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501923130010028,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158447944891368
+        }
+      },
+      {
+        "offsetMm": 15.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025018099795261696,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158449095634309
+        }
+      },
+      {
+        "offsetMm": 15,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501696833622813,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158450246330682
+        }
+      },
+      {
+        "offsetMm": 14.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025015836920134725,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158451396983384
+        }
+      },
+      {
+        "offsetMm": 12.999999999999998,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025014705544117006,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158452547595337
+        }
+      },
+      {
+        "offsetMm": 12.000000000000002,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025013574205310874,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158453698169426
+        }
+      },
+      {
+        "offsetMm": 10.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025012442900852585,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.11584548487086
+        }
+      },
+      {
+        "offsetMm": 10,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501131162787869,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115845599921574
+        }
+      },
+      {
+        "offsetMm": 9.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501018038352605,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158457149693772
+        }
+      },
+      {
+        "offsetMm": 7.999999999999998,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500904916493179,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158458300145622
+        }
+      },
+      {
+        "offsetMm": 7.000000000000002,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500791796923326,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158459450574174
+        }
+      },
+      {
+        "offsetMm": 5.9999999999999964,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025006786793568036,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115846060098236
+        }
+      },
+      {
+        "offsetMm": 5,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500565563507387,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158461751373077
+        }
+      },
+      {
+        "offsetMm": 4.0000000000000036,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500452449088868,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158462901749253
+        }
+      },
+      {
+        "offsetMm": 2.9999999999999982,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025003393358150505,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158464052113777
+        }
+      },
+      {
+        "offsetMm": 2.0000000000000018,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025002262233997504,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.115846520246957
+        }
+      },
+      {
+        "offsetMm": 0.9999999999999964,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025001131115567907,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158466352819545
+        }
+      },
+      {
+        "offsetMm": 0,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025,
+        "profileGradientBound": 1.0170022383515542,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1158467503166607
+        }
+      }
+    ],
+    "minimumCableReserveMm": 1.1158375226354185,
+    "hardware": [
+      {
+        "id": "room-lining",
+        "axisMm": [
+          [
+            960,
+            3150.5,
+            2925
+          ],
+          [
+            960,
+            3177.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 14,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 19.840620433559586
+        },
+        "rawSocketReserveMm": 27.562756568336965
+      },
+      {
+        "id": "structural-core",
+        "axisMm": [
+          [
+            960,
+            3177.5,
+            2925
+          ],
+          [
+            960,
+            3317.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 9,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 24.84062043353294
+        },
+        "rawSocketReserveMm": 32.562756568336965
+      },
+      {
+        "id": "far-lining",
+        "axisMm": [
+          [
+            960,
+            3317.5,
+            2925
+          ],
+          [
+            960,
+            3344.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 9,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 24.840620433559586
+        },
+        "rawSocketReserveMm": 32.562756568336965
+      }
+    ],
+    "handProjection": {
+      "minimumHandXMm": 1055,
+      "minimumArmXMm": 1065,
+      "maximumHardwareXMm": 974,
+      "handReserveMm": 71,
+      "armReserveMm": 81,
+      "scope": "Uniform X-projection bound for every declared existing contact/arm pose. B<=entry run bounds the lower contact; upper/vertical/seat X and hand widths are fixed in the same family. Existing reach/retained/raw-sibling checks remain required."
+    },
+    "axialCapEnvelopeReserveMm": 1,
+    "coreBoreUnchanged": true,
+    "necessaryGeometry": true,
+    "continuousBound": "g=r(y)-radialDistance has Lipschitz bound sqrt(1+maxRadiusSlope²). This multiplies cable radius plus spatial/curve/nearest-phase allowances. The same2mm/mm local family bound gives one full phase-step cover. Endpoint radii extend constantly only for tube points straddling the actual wall faces.",
+    "qualifications": {
+      "wholeCutTransferAccepted": false,
+      "ownCableSelfContactAccepted": false,
+      "suppliedHardwareAccepted": false,
+      "sealFireAirAcousticAccepted": false,
+      "materialAdmission": false,
+      "installedAcceptance": false,
+      "ownerAcceptance": false
+    }
+  },
+  "narrowMouthControl": {
+    "schema": "ias-first-lighting-lining-result/1",
+    "units": "mm",
+    "designDigest": "58fb7e0a46056afd8890f6002cc1a96e420457c48ef396234f1d291487edc9c4",
+    "profile": {
+      "wallId": "study-L-north",
+      "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+      "fullWallYMm": [
+        3150.5,
+        3344.5
+      ],
+      "coreYMm": [
+        3177.5,
+        3317.5
+      ],
+      "axisXZMm": [
+        960,
+        2925
+      ],
+      "pieces": [
+        {
+          "id": "room-lining",
+          "fromYMm": 3150.5,
+          "toYMm": 3177.5,
+          "clearRadiusMm": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "structural-core",
+          "fromYMm": 3177.5,
+          "toYMm": 3317.5,
+          "clearRadiusMm": [
+            8,
+            8
+          ]
+        },
+        {
+          "id": "far-lining",
+          "fromYMm": 3317.5,
+          "toYMm": 3344.5,
+          "clearRadiusMm": [
+            8,
+            7
+          ]
+        }
+      ],
+      "maximumRadiusSlope": 0.037037037037037035,
+      "gradientBound": 1.0006856360078737,
+      "coreBoreDiameterMm": 20,
+      "coreOuterDiameterMm": 18,
+      "coreBodyToBoreReserveMm": 0,
+      "radialShellThicknessMm": 1,
+      "conicalInteriorNormalThicknessMm": [
+        {
+          "id": "room-lining",
+          "thicknessMm": 0.9993148337667671
+        },
+        {
+          "id": "structural-core",
+          "thicknessMm": 1
+        },
+        {
+          "id": "far-lining",
+          "thicknessMm": 0.9993148337667671
+        }
+      ],
+      "liningOpenings": [
+        {
+          "id": "room-lining",
+          "fromYMm": 3150.5,
+          "toYMm": 3177.5,
+          "clearRadiusMm": [
+            7,
+            8
+          ],
+          "requiredOpeningDiameterMm": [
+            18,
+            20
+          ]
+        },
+        {
+          "id": "far-lining",
+          "fromYMm": 3317.5,
+          "toYMm": 3344.5,
+          "clearRadiusMm": [
+            8,
+            7
+          ],
+          "requiredOpeningDiameterMm": [
+            20,
+            18
+          ]
+        }
+      ],
+      "shellVolumeMm3": 10191.326568245291
+    },
+    "phases": [
+      {
+        "offsetMm": 80,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002509073412914273,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941981534382142
+        }
+      },
+      {
+        "offsetMm": 79,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025089593926413334,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941982675366631
+        }
+      },
+      {
+        "offsetMm": 78,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508845395194584,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941983816122708
+        }
+      },
+      {
+        "offsetMm": 77,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508731420279615,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194198495665331
+        }
+      },
+      {
+        "offsetMm": 76,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508617467602228,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941986096961381
+        }
+      },
+      {
+        "offsetMm": 75,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025085035368684317,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941987237049867
+        }
+      },
+      {
+        "offsetMm": 74,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025083896277844405,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941988376921717
+        }
+      },
+      {
+        "offsetMm": 73,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508275740056671,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941989516579845
+        }
+      },
+      {
+        "offsetMm": 72,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025081618733917388,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941990656027208
+        }
+      },
+      {
+        "offsetMm": 71,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508048027496458,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941991795266729
+        }
+      },
+      {
+        "offsetMm": 70,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507934202077834,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941992934301338
+        }
+      },
+      {
+        "offsetMm": 69,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507820396843066,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941994073133984
+        }
+      },
+      {
+        "offsetMm": 68,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025077066114995395,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941995211767562
+        }
+      },
+      {
+        "offsetMm": 67,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507592845754827,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194199635020503
+        }
+      },
+      {
+        "offsetMm": 66,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025074790993166833,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941997488449294
+        }
+      },
+      {
+        "offsetMm": 65,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025073653718930434,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941998626503292
+        }
+      },
+      {
+        "offsetMm": 64,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025072516631920194,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1941999764369928
+        }
+      },
+      {
+        "offsetMm": 63,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507137972921898,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942000902052126
+        }
+      },
+      {
+        "offsetMm": 62,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025070243007911377,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942002039552815
+        }
+      },
+      {
+        "offsetMm": 61,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506910646508366,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.19420031768749
+        }
+      },
+      {
+        "offsetMm": 60,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025067970097823766,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942004314021295
+        }
+      },
+      {
+        "offsetMm": 59,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025066833903221275,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942005450994921
+        }
+      },
+      {
+        "offsetMm": 58,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025065697878367357,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942006587798666
+        }
+      },
+      {
+        "offsetMm": 57,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506456202035478,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194200772443546
+        }
+      },
+      {
+        "offsetMm": 56,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506342632627785,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942008860908215
+        }
+      },
+      {
+        "offsetMm": 55,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506229079323242,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194200999721982
+        }
+      },
+      {
+        "offsetMm": 54,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025061155418315815,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942011133373196
+        }
+      },
+      {
+        "offsetMm": 53,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506002019862684,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194201226937123
+        }
+      },
+      {
+        "offsetMm": 52,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025058885131265763,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942013405216834
+        }
+      },
+      {
+        "offsetMm": 51,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025057750213334233,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942014540912904
+        }
+      },
+      {
+        "offsetMm": 50,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002505661544193532,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942015676462345
+        }
+      },
+      {
+        "offsetMm": 49,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025055480814173436,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942016811868053
+        }
+      },
+      {
+        "offsetMm": 48,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025054346327154334,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942017947132912
+        }
+      },
+      {
+        "offsetMm": 47,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025053211977985076,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194201908225983
+        }
+      },
+      {
+        "offsetMm": 46,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025052077763774005,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942020217251699
+        }
+      },
+      {
+        "offsetMm": 45,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025050943681630715,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942021352111407
+        }
+      },
+      {
+        "offsetMm": 44,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025049809728666023,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194202248684186
+        }
+      },
+      {
+        "offsetMm": 43,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504867590199195,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942023621445914
+        }
+      },
+      {
+        "offsetMm": 42,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025047542198721696,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942024755926504
+        }
+      },
+      {
+        "offsetMm": 41,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504640861596959,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942025890286478
+        }
+      },
+      {
+        "offsetMm": 40,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504527515085109,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942027024528743
+        }
+      },
+      {
+        "offsetMm": 39,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025044141800482744,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942028158656184
+        }
+      },
+      {
+        "offsetMm": 38,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504300856198216,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194202929267167
+        }
+      },
+      {
+        "offsetMm": 37,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025041875432467997,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942030426578096
+        }
+      },
+      {
+        "offsetMm": 36,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025040742409059907,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942031560378341
+        }
+      },
+      {
+        "offsetMm": 35,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025039609488878537,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194203269407529
+        }
+      },
+      {
+        "offsetMm": 34,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025038476669045485,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942033827671832
+        }
+      },
+      {
+        "offsetMm": 33,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503734394668329,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942034961170833
+        }
+      },
+      {
+        "offsetMm": 32,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025036211318915378,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942036094575164
+        }
+      },
+      {
+        "offsetMm": 30.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503507878286606,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942037227887718
+        }
+      },
+      {
+        "offsetMm": 30,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025033946335660502,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942038361111367
+        }
+      },
+      {
+        "offsetMm": 29.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503281397442469,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942039494249004
+        }
+      },
+      {
+        "offsetMm": 28,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.00250316816962854,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942040627303472
+        }
+      },
+      {
+        "offsetMm": 27,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025030549498370187,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942041760277666
+        }
+      },
+      {
+        "offsetMm": 25.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025029417377807344,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942042893174447
+        }
+      },
+      {
+        "offsetMm": 25,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025028285331725876,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.19420440259967
+        }
+      },
+      {
+        "offsetMm": 24.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025027153357255485,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942045158747288
+        }
+      },
+      {
+        "offsetMm": 23,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502602145152654,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1942046291429103
+        }
+      },
+      {
+        "offsetMm": 22,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502488961167003,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960,
+            3146.5,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.194204742404498
+        }
+      },
+      {
+        "offsetMm": 20.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502375783481757,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.0098835114967,
+            3146.5058906167465,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.009883511496695974,
+          "reserveMm": 1.1843213441630862
+        }
+      },
+      {
+        "offsetMm": 20,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502262611810136,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.0395301386349,
+            3146.512174245154,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.03953013863485921,
+          "reserveMm": 1.154674830274189
+        }
+      },
+      {
+        "offsetMm": 19.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025021494458654136,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.0889281609034,
+            3146.519243741509,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.08892816090337874,
+          "reserveMm": 1.1052769212492048
+        }
+      },
+      {
+        "offsetMm": 18,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502036285360918,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.1580580492653,
+            3146.5274916514145,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.15805804926526434,
+          "reserveMm": 1.0361471461254101
+        }
+      },
+      {
+        "offsetMm": 17,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501923130010028,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.2468924738786,
+            3146.537310054597,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.2468924738785745,
+          "reserveMm": 0.947312834745035
+        }
+      },
+      {
+        "offsetMm": 15.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025018099795261696,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.3553963149013,
+            3146.5490904099047,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.35539631490132706,
+          "reserveMm": 0.8388091069503458
+        }
+      },
+      {
+        "offsetMm": 15,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501696833622813,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.4835266763749,
+            3146.5632234005466,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.48352667637493596,
+          "reserveMm": 0.7106788587002173
+        }
+      },
+      {
+        "offsetMm": 14.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025015836920134725,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.6312329031833,
+            3146.5800987796392,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.6312329031833315,
+          "reserveMm": 0.5629727451110051
+        }
+      },
+      {
+        "offsetMm": 12.999999999999998,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025014705544117006,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.798456601079,
+            3146.6001052161223,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.7984566010790104,
+          "reserveMm": 0.39574916043050035
+        }
+      },
+      {
+        "offsetMm": 12.000000000000002,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025013574205310874,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            960.9851316597682,
+            3146.6236301411022,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0.9851316597681716,
+          "reserveMm": 0.20907421495278733
+        }
+      },
+      {
+        "offsetMm": 10.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025012442900852585,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            961.1911842790474,
+            3146.6510595946843,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 1.1911842790474338,
+          "reserveMm": 0.0030217088815378546
+        }
+      },
+      {
+        "offsetMm": 10,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501131162787869,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            961.6610887270981,
+            3145.719168377976,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 1.6610887270981038,
+          "reserveMm": -0.46688262596427066
+        }
+      },
+      {
+        "offsetMm": 9.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501018038352605,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            961.9247547836289,
+            3145.7606114624487,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 1.9247547836289414,
+          "reserveMm": -0.7305485692931111
+        }
+      },
+      {
+        "offsetMm": 7.999999999999998,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500904916493179,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            962.2074269297119,
+            3145.807486283104,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 2.2074269297119145,
+          "reserveMm": -1.0132206021766645
+        }
+      },
+      {
+        "offsetMm": 7.000000000000002,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500791796923326,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            962.5089934136108,
+            3145.8601696488886,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 2.508993413610824,
+          "reserveMm": -1.3147869728784451
+        }
+      },
+      {
+        "offsetMm": 5.9999999999999964,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025006786793568036,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            962.8293350138932,
+            3145.9190360723965,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 2.8293350138932283,
+          "reserveMm": -1.6351284599657259
+        }
+      },
+      {
+        "offsetMm": 5,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500565563507387,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            963.1683250865636,
+            3145.984457621809,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 3.168325086563641,
+          "reserveMm": -1.9741184194427328
+        }
+      },
+      {
+        "offsetMm": 4.0000000000000036,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500452449088868,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            963.5258296151306,
+            3146.0568037737994,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 3.5258296151306467,
+          "reserveMm": -2.3316228348177637
+        }
+      },
+      {
+        "offsetMm": 2.9999999999999982,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025003393358150505,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            963.9017072635896,
+            3146.136441267468,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 3.9017072635896284,
+          "reserveMm": -2.707500370085918
+        }
+      },
+      {
+        "offsetMm": 2.0000000000000018,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025002262233997504,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            964.2958094322983,
+            3146.2237339593503,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 4.295809432298256,
+          "reserveMm": -3.101602425604576
+        }
+      },
+      {
+        "offsetMm": 0.9999999999999964,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025001131115567907,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            964.7079803167238,
+            3146.3190426795736,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 4.70798031672382,
+          "reserveMm": -3.5137731968407433
+        }
+      },
+      {
+        "offsetMm": 0,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025,
+        "profileGradientBound": 1.0006856360078737,
+        "minimum": {
+          "centreMm": [
+            965.1380569690393,
+            3146.4227250892045,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 5.138056969039326,
+          "reserveMm": -3.94384973596714
+        }
+      }
+    ],
+    "minimumCableReserveMm": -3.94384973596714,
+    "hardware": [
+      {
+        "id": "room-lining",
+        "axisMm": [
+          [
+            960,
+            3150.5,
+            2925
+          ],
+          [
+            960,
+            3177.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 9,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 24.840620433559586
+        },
+        "rawSocketReserveMm": 32.562756568336965
+      },
+      {
+        "id": "structural-core",
+        "axisMm": [
+          [
+            960,
+            3177.5,
+            2925
+          ],
+          [
+            960,
+            3317.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 9,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 24.84062043353294
+        },
+        "rawSocketReserveMm": 32.562756568336965
+      },
+      {
+        "id": "far-lining",
+        "axisMm": [
+          [
+            960,
+            3317.5,
+            2925
+          ],
+          [
+            960,
+            3344.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 9,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 24.840620433559586
+        },
+        "rawSocketReserveMm": 32.562756568336965
+      }
+    ],
+    "handProjection": {
+      "minimumHandXMm": 1055,
+      "minimumArmXMm": 1065,
+      "maximumHardwareXMm": 969,
+      "handReserveMm": 76,
+      "armReserveMm": 86,
+      "scope": "Uniform X-projection bound for every declared existing contact/arm pose. B<=entry run bounds the lower contact; upper/vertical/seat X and hand widths are fixed in the same family. Existing reach/retained/raw-sibling checks remain required."
+    },
+    "axialCapEnvelopeReserveMm": 1,
+    "coreBoreUnchanged": true,
+    "necessaryGeometry": false,
+    "continuousBound": "g=r(y)-radialDistance has Lipschitz bound sqrt(1+maxRadiusSlope²). This multiplies cable radius plus spatial/curve/nearest-phase allowances. The same2mm/mm local family bound gives one full phase-step cover. Endpoint radii extend constantly only for tube points straddling the actual wall faces.",
+    "qualifications": {
+      "wholeCutTransferAccepted": false,
+      "ownCableSelfContactAccepted": false,
+      "suppliedHardwareAccepted": false,
+      "sealFireAirAcousticAccepted": false,
+      "materialAdmission": false,
+      "installedAcceptance": false,
+      "ownerAcceptance": false
+    }
+  },
+  "oversizeCoreBodyControl": {
+    "schema": "ias-first-lighting-lining-result/1",
+    "units": "mm",
+    "designDigest": "80d90d34652ff7b363889e1e501e85a1b990a063f8def4940e54e2c2a458651c",
+    "profile": {
+      "wallId": "study-L-north",
+      "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+      "fullWallYMm": [
+        3150.5,
+        3344.5
+      ],
+      "coreYMm": [
+        3177.5,
+        3317.5
+      ],
+      "axisXZMm": [
+        960,
+        2925
+      ],
+      "pieces": [
+        {
+          "id": "room-lining",
+          "fromYMm": 3150.5,
+          "toYMm": 3177.5,
+          "clearRadiusMm": [
+            13,
+            9
+          ]
+        },
+        {
+          "id": "structural-core",
+          "fromYMm": 3177.5,
+          "toYMm": 3317.5,
+          "clearRadiusMm": [
+            9,
+            9
+          ]
+        },
+        {
+          "id": "far-lining",
+          "fromYMm": 3317.5,
+          "toYMm": 3344.5,
+          "clearRadiusMm": [
+            9,
+            7
+          ]
+        }
+      ],
+      "maximumRadiusSlope": 0.14814814814814814,
+      "gradientBound": 1.0109143751078653,
+      "coreBoreDiameterMm": 20,
+      "coreOuterDiameterMm": 20,
+      "coreBodyToBoreReserveMm": -1,
+      "radialShellThicknessMm": 1,
+      "conicalInteriorNormalThicknessMm": [
+        {
+          "id": "room-lining",
+          "thicknessMm": 0.9892034623538707
+        },
+        {
+          "id": "structural-core",
+          "thicknessMm": 1
+        },
+        {
+          "id": "far-lining",
+          "thicknessMm": 0.997267754456709
+        }
+      ],
+      "liningOpenings": [
+        {
+          "id": "room-lining",
+          "fromYMm": 3150.5,
+          "toYMm": 3177.5,
+          "clearRadiusMm": [
+            13,
+            9
+          ],
+          "requiredOpeningDiameterMm": [
+            30,
+            22
+          ]
+        },
+        {
+          "id": "far-lining",
+          "fromYMm": 3317.5,
+          "toYMm": 3344.5,
+          "clearRadiusMm": [
+            9,
+            7
+          ],
+          "requiredOpeningDiameterMm": [
+            22,
+            18
+          ]
+        }
+      ],
+      "shellVolumeMm3": 11749.556524425827
+    },
+    "phases": [
+      {
+        "offsetMm": 80,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002509073412914273,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450745411009313
+        }
+      },
+      {
+        "offsetMm": 79,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025089593926413334,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450746563656633
+        }
+      },
+      {
+        "offsetMm": 78,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508845395194584,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450747716073213
+        }
+      },
+      {
+        "offsetMm": 77,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508731420279615,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145074886826201
+        }
+      },
+      {
+        "offsetMm": 76,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508617467602228,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145075002022601
+        }
+      },
+      {
+        "offsetMm": 75,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025085035368684317,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145075117196817
+        }
+      },
+      {
+        "offsetMm": 74,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025083896277844405,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450752323491482
+        }
+      },
+      {
+        "offsetMm": 73,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508275740056671,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450753474798896
+        }
+      },
+      {
+        "offsetMm": 72,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025081618733917388,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450754625893378
+        }
+      },
+      {
+        "offsetMm": 71,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002508048027496458,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450755776777894
+        }
+      },
+      {
+        "offsetMm": 70,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507934202077834,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450756927455412
+        }
+      },
+      {
+        "offsetMm": 69,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507820396843066,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450758077928898
+        }
+      },
+      {
+        "offsetMm": 68,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025077066114995395,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145075922820129
+        }
+      },
+      {
+        "offsetMm": 67,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507592845754827,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450760378275548
+        }
+      },
+      {
+        "offsetMm": 66,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025074790993166833,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450761528154647
+        }
+      },
+      {
+        "offsetMm": 65,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025073653718930434,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450762677841526
+        }
+      },
+      {
+        "offsetMm": 64,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025072516631920194,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450763827339125
+        }
+      },
+      {
+        "offsetMm": 63,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002507137972921898,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450764976650403
+        }
+      },
+      {
+        "offsetMm": 62,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025070243007911377,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450766125778324
+        }
+      },
+      {
+        "offsetMm": 61,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506910646508366,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450767274725804
+        }
+      },
+      {
+        "offsetMm": 60,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025067970097823766,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450768423495807
+        }
+      },
+      {
+        "offsetMm": 59,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025066833903221275,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450769572091266
+        }
+      },
+      {
+        "offsetMm": 58,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025065697878367357,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145077072051511
+        }
+      },
+      {
+        "offsetMm": 57,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506456202035478,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450771868770309
+        }
+      },
+      {
+        "offsetMm": 56,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506342632627785,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145077301685978
+        }
+      },
+      {
+        "offsetMm": 55,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506229079323242,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145077416478645
+        }
+      },
+      {
+        "offsetMm": 54,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025061155418315815,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450775312553283
+        }
+      },
+      {
+        "offsetMm": 53,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002506002019862684,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450776460163183
+        }
+      },
+      {
+        "offsetMm": 52,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025058885131265763,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450777607619091
+        }
+      },
+      {
+        "offsetMm": 51,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025057750213334233,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450778754923947
+        }
+      },
+      {
+        "offsetMm": 50,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002505661544193532,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450779902080663
+        }
+      },
+      {
+        "offsetMm": 49,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025055480814173436,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145078104909218
+        }
+      },
+      {
+        "offsetMm": 48,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025054346327154334,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145078219596141
+        }
+      },
+      {
+        "offsetMm": 47,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025053211977985076,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450783342691295
+        }
+      },
+      {
+        "offsetMm": 46,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025052077763774005,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450784489284747
+        }
+      },
+      {
+        "offsetMm": 45,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025050943681630715,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450785635744687
+        }
+      },
+      {
+        "offsetMm": 44,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025049809728666023,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450786782074038
+        }
+      },
+      {
+        "offsetMm": 43,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504867590199195,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450787928275723
+        }
+      },
+      {
+        "offsetMm": 42,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025047542198721696,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450789074352663
+        }
+      },
+      {
+        "offsetMm": 41,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504640861596959,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450790220307763
+        }
+      },
+      {
+        "offsetMm": 40,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504527515085109,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450791366143944
+        }
+      },
+      {
+        "offsetMm": 39,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025044141800482744,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145079251186413
+        }
+      },
+      {
+        "offsetMm": 38,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002504300856198216,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450793657471214
+        }
+      },
+      {
+        "offsetMm": 37,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025041875432467997,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145079480296813
+        }
+      },
+      {
+        "offsetMm": 36,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025040742409059907,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145079594835778
+        }
+      },
+      {
+        "offsetMm": 35,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025039609488878537,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450797093643068
+        }
+      },
+      {
+        "offsetMm": 34,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025038476669045485,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450798238826927
+        }
+      },
+      {
+        "offsetMm": 33,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503734394668329,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450799383912251
+        }
+      },
+      {
+        "offsetMm": 32,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025036211318915378,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450800528901937
+        }
+      },
+      {
+        "offsetMm": 30.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503507878286606,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450801673798905
+        }
+      },
+      {
+        "offsetMm": 30,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025033946335660502,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145080281860606
+        }
+      },
+      {
+        "offsetMm": 29.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002503281397442469,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450803963326326
+        }
+      },
+      {
+        "offsetMm": 28,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.00250316816962854,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145080510796257
+        }
+      },
+      {
+        "offsetMm": 27,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025030549498370187,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450806252517722
+        }
+      },
+      {
+        "offsetMm": 25.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025029417377807344,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450807396994662
+        }
+      },
+      {
+        "offsetMm": 25,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025028285331725876,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145080854139633
+        }
+      },
+      {
+        "offsetMm": 24.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025027153357255485,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450809685725591
+        }
+      },
+      {
+        "offsetMm": 23,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502602145152654,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450810829985363
+        }
+      },
+      {
+        "offsetMm": 22,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502488961167003,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450811974178539
+        }
+      },
+      {
+        "offsetMm": 20.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502375783481757,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450813118308032
+        }
+      },
+      {
+        "offsetMm": 20,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502262611810136,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145081426237673
+        }
+      },
+      {
+        "offsetMm": 19.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025021494458654136,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450815406387536
+        }
+      },
+      {
+        "offsetMm": 18,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002502036285360918,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450816550343337
+        }
+      },
+      {
+        "offsetMm": 17,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501923130010028,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450817694247055
+        }
+      },
+      {
+        "offsetMm": 15.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025018099795261696,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145081883810155
+        }
+      },
+      {
+        "offsetMm": 15,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501696833622813,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450819981909754
+        }
+      },
+      {
+        "offsetMm": 14.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025015836920134725,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450821125674553
+        }
+      },
+      {
+        "offsetMm": 12.999999999999998,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025014705544117006,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450822269398833
+        }
+      },
+      {
+        "offsetMm": 12.000000000000002,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025013574205310874,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145082341308549
+        }
+      },
+      {
+        "offsetMm": 10.999999999999996,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025012442900852585,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450824556737436
+        }
+      },
+      {
+        "offsetMm": 10,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501131162787869,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.145082570035754
+        }
+      },
+      {
+        "offsetMm": 9.000000000000004,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002501018038352605,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450826843948718
+        }
+      },
+      {
+        "offsetMm": 7.999999999999998,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500904916493179,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450827987513854
+        }
+      },
+      {
+        "offsetMm": 7.000000000000002,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500791796923326,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450829131055853
+        }
+      },
+      {
+        "offsetMm": 5.9999999999999964,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025006786793568036,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450830274577593
+        }
+      },
+      {
+        "offsetMm": 5,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500565563507387,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450831418081977
+        }
+      },
+      {
+        "offsetMm": 4.0000000000000036,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.002500452449088868,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450832561571893
+        }
+      },
+      {
+        "offsetMm": 2.9999999999999982,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025003393358150505,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450833705050236
+        }
+      },
+      {
+        "offsetMm": 2.0000000000000018,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025002262233997504,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450834848519902
+        }
+      },
+      {
+        "offsetMm": 0.9999999999999964,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025001131115567907,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450835991983785
+        }
+      },
+      {
+        "offsetMm": 0,
+        "spatialCoverMm": 0.5,
+        "phaseCoverMm": 1,
+        "curveErrorMm": 0.0025,
+        "profileGradientBound": 1.0109143751078653,
+        "minimum": {
+          "centreMm": [
+            960,
+            3345.330303030303,
+            2925
+          ],
+          "profileClearRadiusMm": 7,
+          "axisDistanceMm": 0,
+          "reserveMm": 1.1450837135444765
+        }
+      }
+    ],
+    "minimumCableReserveMm": 1.1450745411009313,
+    "hardware": [
+      {
+        "id": "room-lining",
+        "axisMm": [
+          [
+            960,
+            3150.5,
+            2925
+          ],
+          [
+            960,
+            3177.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 14,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 19.840620433559586
+        },
+        "rawSocketReserveMm": 27.562756568336965
+      },
+      {
+        "id": "structural-core",
+        "axisMm": [
+          [
+            960,
+            3177.5,
+            2925
+          ],
+          [
+            960,
+            3317.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 10,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 23.84062043353294
+        },
+        "rawSocketReserveMm": 31.562756568336965
+      },
+      {
+        "id": "far-lining",
+        "axisMm": [
+          [
+            960,
+            3317.5,
+            2925
+          ],
+          [
+            960,
+            3344.5,
+            2925
+          ]
+        ],
+        "maximumOuterRadiusMm": 10,
+        "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+        "minimumRetained": {
+          "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+          "reserveMm": 23.840620433559586
+        },
+        "rawSocketReserveMm": 31.562756568336965
+      }
+    ],
+    "handProjection": {
+      "minimumHandXMm": 1055,
+      "minimumArmXMm": 1065,
+      "maximumHardwareXMm": 974,
+      "handReserveMm": 71,
+      "armReserveMm": 81,
+      "scope": "Uniform X-projection bound for every declared existing contact/arm pose. B<=entry run bounds the lower contact; upper/vertical/seat X and hand widths are fixed in the same family. Existing reach/retained/raw-sibling checks remain required."
+    },
+    "axialCapEnvelopeReserveMm": 1,
+    "coreBoreUnchanged": true,
+    "necessaryGeometry": false,
+    "continuousBound": "g=r(y)-radialDistance has Lipschitz bound sqrt(1+maxRadiusSlope²). This multiplies cable radius plus spatial/curve/nearest-phase allowances. The same2mm/mm local family bound gives one full phase-step cover. Endpoint radii extend constantly only for tube points straddling the actual wall faces.",
+    "qualifications": {
+      "wholeCutTransferAccepted": false,
+      "ownCableSelfContactAccepted": false,
+      "suppliedHardwareAccepted": false,
+      "sealFireAirAcousticAccepted": false,
+      "materialAdmission": false,
+      "installedAcceptance": false,
+      "ownerAcceptance": false
+    }
+  },
+  "necessaryCombinedGeometry": true,
+  "acceptance": "Explicit unadopted geometry only; no supplied fabrication/support, seal/fire/air/acoustic, material, own-cable self-contact, installed or owner acceptance."
+}

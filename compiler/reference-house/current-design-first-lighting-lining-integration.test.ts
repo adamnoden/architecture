@@ -1,0 +1,66 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import {execFileSync}from 'node:child_process'
+import {readGeorgianDesignSnapshot}from './current-design/georgian-source.js'
+import {prepareCurrentDesignCompile}from './current-design/compile.js'
+import {readStudyLightingLiningDocument,compileEngineeringDocument}from './current-design/engineering-document.js'
+import {beginEngineeringEdit,engineeringTicket,engineeringBase,applyEngineeringEdit,replayEngineeringEdit,currentEngineeringReply,saveEngineeringEdit,readEngineeringEditDocument,editableStudyLightingLiningId}from './current-design/engineering-edit.js'
+import {runEditorEngineeringRequest}from '../../project/ade/browser-editor/engineering-api.js'
+const design=readGeorgianDesignSnapshot()
+test('optional saved lining stage, shared compiler, public CLI and revision-bound browser API agree',async()=>{
+ const doc=await readStudyLightingLiningDocument(design),bundle=await compileEngineeringDocument(JSON.parse(JSON.stringify(doc))),a=bundle.engineering.studyLightingLining!
+ assert.equal(a.status,'computed-unadopted-comparison');assert.equal(a.necessaryGeometry,true)
+ assert.equal(a.enabled,true);assert.equal(a.installedAcceptance,false);assert.equal(a.candidateAdopted,false)
+ assert.ok(a.comparison!.minimumCableReserveMm>1)
+ const row=bundle.manifest.find(r=>r.stage==='studyLightingLining')!
+ assert.ok(row.dependsOn.includes('studyLighting')&&row.dependsOn.includes('studyRoomKit'))
+ const compile=prepareCurrentDesignCompile(doc.design),kit=await compile.studyRoomKit({schema:'ias-study-room-kit-case/1',units:'mm',...doc.stages.studyRoomKit})
+ const direct=await compile.studyLightingLining({schema:'ias-first-lighting-lining-case/1',units:'mm',...doc.stages.studyLightingLining},{schema:'ias-study-lighting-case/1',units:'mm',...doc.stages.studyLighting},kit)
+ assert.deepEqual(direct,a)
+ const state=beginEngineeringEdit(doc,'lining-parity'),ticket=engineeringTicket(state,'first'),reply=await runEditorEngineeringRequest({ticket})
+ assert.deepEqual(reply.studyLightingLining,a);assert.deepEqual(reply.ticket,ticket)
+ const cliDoc=JSON.parse(execFileSync(process.execPath,['--import','tsx','scripts/compile-current-design.ts','--read-study-lighting-lining','-'],{input:JSON.stringify(design),encoding:'utf8',maxBuffer:8e6}))
+ assert.deepEqual(cliDoc,doc)
+ const cli=JSON.parse(execFileSync(process.execPath,['--import','tsx','scripts/compile-current-design.ts','--bundle','-'],{input:JSON.stringify(doc),encoding:'utf8',maxBuffer:32e6}))
+ assert.deepEqual(cli.engineering.studyLightingLining,a)
+ assert.deepEqual(JSON.parse(JSON.stringify(a)),a)
+})
+test('whole-choice edits recompute profile, retain raw cut/crew, save/reverse and reject stale replies',async()=>{
+ const doc=await readStudyLightingLiningDocument(design),before=await compileEngineeringDocument(doc),choice={...doc.stages.studyLightingLining.choice!,roomMouthClearDiameterMm:24},state=beginEngineeringEdit(doc,'lining-edit'),ticket=engineeringTicket(state,'before')
+ const transaction={schema:'current-engineering-edit/1',units:'mm',base:engineeringBase(state),operation:{kind:'replace-study-lighting-lining-choice',assemblyId:editableStudyLightingLiningId,choice}},edit=applyEngineeringEdit(state,transaction)
+ assert.equal(edit.status,'applied');if(edit.status!=='applied')throw Error('Expected applied lining choice')
+ const after=await compileEngineeringDocument(edit.state.document),a=before.engineering.studyLightingLining!,z=after.engineering.studyLightingLining!
+ assert.equal(z.choice!.roomMouthClearDiameterMm,24)
+ assert.equal(z.comparison!.profile.liningOpenings[0]!.requiredOpeningDiameterMm[0],28)
+ assert.notEqual(a.comparison!.designDigest,z.comparison!.designDigest)
+ assert.notEqual(before.documentIdentity.digest,after.documentIdentity.digest)
+ assert.notEqual(before.manifest.find(r=>r.stage==='studyLightingLining')!.resultDigest,after.manifest.find(r=>r.stage==='studyLightingLining')!.resultDigest)
+ assert.deepEqual(a.unchanged,z.unchanged);assert.deepEqual(before.engineering.studyLighting,after.engineering.studyLighting);assert.deepEqual(before.plans,after.plans)
+ assert.deepEqual(readEngineeringEditDocument(JSON.parse(saveEngineeringEdit(edit.state))),edit.state.document)
+ assert.equal(currentEngineeringReply(edit.state,engineeringTicket(edit.state,'after'),{ticket}),undefined)
+ assert.equal(applyEngineeringEdit(edit.state,transaction).status,'rejected')
+ const undo=replayEngineeringEdit(edit.state,engineeringBase(edit.state),'undo');assert.equal(undo.status,'applied');if(undo.status==='applied')assert.deepEqual(undo.state.document,state.document)
+ const bad=applyEngineeringEdit(edit.state,{...transaction,base:engineeringBase(edit.state),operation:{...transaction.operation,choice:{roomMouthClearDiameterMm:26}}})
+ assert.equal(bad.status,'rejected');assert.deepEqual(bad.state.document,edit.state.document)
+})
+test('null/absent retain original straight control; adverse geometry and missing/stale sources cannot inherit a pass',async()=>{
+ const doc=await readStudyLightingLiningDocument(design),nullDoc=structuredClone(doc);nullDoc.stages.studyLightingLining.choice=null
+ const disabled=await compileEngineeringDocument(nullDoc),control=disabled.engineering.studyLightingLining!
+ assert.equal(control.status,'original-straight-control');assert.equal(control.enabled,false);assert.equal(control.comparison,null)
+ assert.equal(control.originalStraightControl.failedPhases,11);assert.equal(control.necessaryGeometry,false)
+ const absent=structuredClone(doc) as any;delete absent.stages.studyLightingLining
+ const without=await compileEngineeringDocument(absent)
+ assert.equal(without.engineering.studyLightingLining,undefined);assert.deepEqual(without.engineering.studyLighting,disabled.engineering.studyLighting)
+ const narrow=structuredClone(doc);narrow.stages.studyLightingLining.choice={...narrow.stages.studyLightingLining.choice!,roomMouthClearDiameterMm:14}
+ const rejected=await compileEngineeringDocument(narrow)
+ assert.equal(rejected.engineering.studyLightingLining!.status,'geometry-rejected');assert.ok(rejected.engineering.studyLightingLining!.comparison!.minimumCableReserveMm<0)
+ assert.deepEqual(rejected.engineering.studyLightingLining!.unchanged,control.unchanged)
+ const missing=structuredClone(doc)as any;delete missing.stages.studyLighting
+ await assert.rejects(compileEngineeringDocument(missing),/same explicit saved/)
+ const wrong=structuredClone(doc);wrong.stages.studyLightingLining.choice={...wrong.stages.studyLightingLining.choice!,wallId:'missing-wall'}
+ await assert.rejects(compileEngineeringDocument(wrong),/CURRENT_SOURCE|GUIDE_SOURCE/)
+ const stale=structuredClone(doc)as any;stale.bindings.implementations['compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts']='0'.repeat(40)
+ await assert.rejects(compileEngineeringDocument(stale),/Stale engineering source/)
+ const unknown=structuredClone(doc)as any;unknown.stages.studyLightingLining.choice.installedAcceptance=true
+ await assert.rejects(compileEngineeringDocument(unknown),/PROFILE_DOMAIN/)
+})
