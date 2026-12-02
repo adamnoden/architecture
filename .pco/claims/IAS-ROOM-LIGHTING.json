@@ -9,14 +9,14 @@
     "label": "zerg-20261202-ias-normal"
   },
   "claimedAt": "2026-12-02T17:53:11.470Z",
-  "heartbeatAt": "2026-12-02T18:06:41.876Z",
-  "expiresAt": "2026-12-02T20:06:41.876Z",
+  "heartbeatAt": "2026-12-02T18:48:45.315Z",
+  "expiresAt": "2026-12-02T20:48:45.315Z",
   "checkpoint": {
-    "evidence": "Native c7ce0ffae1fec2699c769438258b648354817826/tree373f60a87a0759316b895cae242b1d6cf46d0bca published on own branch.12 focused tests, TypeScript,4 strict checks, audit0, exact receipt hashes, v1 control equality and rendered normal section pass; cold normal-envelope review passed.",
-    "next": "Prepare isolated IAS+HAD frozen-source pair from0ed, preserving native parents; reconcile actual source bindings/receipts and verify. No PR or lease branch rebind before coordinator handoff.",
-    "blocker": "Normal shell rejects authored bore allowance budget; no physical bore clash or enlarged bore adoption. Supplied fabrication/tolerances, joints/support, electrical/material/owner acceptance remain open."
+    "evidence": "Frozen native IASc7ce0ffa and paired5f37a9d7 are preserved; root STR82176049/tree2c81 verified. Shared branch exists atpair5f. Isolated trio source merge has only source-account/binding conflicts, all exclusive frozen blobs exact and author controls unchanged; final metadata/tests pending.",
+    "next": "Finish sequential STR/HAD/IAS producer and binding refresh, freeze final trio tree, pass30 targeted tests/tsc/6strict checks, then coordinator publishes native head and opens real PR before setting PR binding.",
+    "blocker": "No PR yet; final combined validation/fullCI/preflight unearned. All stock/normal-shell/Gjoint comparisons remain unadopted with physical/material/support/owner acceptance open."
   },
-  "branch": "work/ias-normal-shell-20261202",
+  "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
     "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
     "generation": 17,
