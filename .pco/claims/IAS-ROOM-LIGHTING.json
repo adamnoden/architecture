@@ -9,12 +9,12 @@
     "label": "zerg-20261202-ias-normal"
   },
   "claimedAt": "2026-12-02T17:53:11.470Z",
-  "heartbeatAt": "2026-12-02T18:48:45.315Z",
-  "expiresAt": "2026-12-02T20:48:45.315Z",
+  "heartbeatAt": "2026-12-02T19:12:11.107Z",
+  "expiresAt": "2026-12-02T21:12:11.107Z",
   "checkpoint": {
-    "evidence": "Frozen native IASc7ce0ffa and paired5f37a9d7 are preserved; root STR82176049/tree2c81 verified. Shared branch exists atpair5f. Isolated trio source merge has only source-account/binding conflicts, all exclusive frozen blobs exact and author controls unchanged; final metadata/tests pending.",
-    "next": "Finish sequential STR/HAD/IAS producer and binding refresh, freeze final trio tree, pass30 targeted tests/tsc/6strict checks, then coordinator publishes native head and opens real PR before setting PR binding.",
-    "blocker": "No PR yet; final combined validation/fullCI/preflight unearned. All stock/normal-shell/Gjoint comparisons remain unadopted with physical/material/support/owner acceptance open."
+    "evidence": "PR1652 published nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef with exact tested treee11e128c2c14a9f3272ab8af1c7843bcac0f247b and ordered pair5f/STR821 parents.30 targeted tests, TypeScript,6 strict checks, sourceaudit0, author invariance,266 hashes and43 leaf blobs passed; renderer scope correction verified.",
+    "next": "Monitor exact PR1652 head CI/publication and preserve source freeze; after all CI is green run own fresh canonical IAS publication preflight when root requests, then coordinate expected-head merge.",
+    "blocker": "Exact-head full CI and final fresh publication preflight remain unearned. All normal-shell/Gjoint/core-stock comparisons remain unadopted; physical/material/support/owner acceptance remains open."
   },
   "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
@@ -38,5 +38,6 @@
       "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
       "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
     }
-  }
+  },
+  "pr": 1652
 }
