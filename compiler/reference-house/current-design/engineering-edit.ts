@@ -1,4 +1,5 @@
 import {admitPlantCarrierChoice} from './inlet-plant-carrier-choice.js'
+import {admitFirstLightingLiningChoice}from './assemblies/first-lighting-lining-choice.js'
 import {readCurrentFiniteJointSettings} from './structural-current-finite-joint-settings.js'
 import {admitStoreDrainChoice} from './inlet-store-drain-choice.js'
 import {readLowerMasonrySettings} from './structural-lower-masonry-settings.js'
@@ -31,6 +32,7 @@ export interface EngineeringTicket {
   readonly documentJson: string
 }
 export const editablePlantCarrierId='HAD/plant-pipe-carriers'
+export const editableStudyLightingLiningId='IAS/STUDY/first-lighting-lining-entry'
 export const editableStoreDrainId='HAD/store-factory-lowpoint-drain'
 export const editableStoreDrainFields=['restrictionMaximumBoreMm','maximumCompleteDryCargoKg','cargoResidualBudgetKg','retainedBlankWidthMm','maximumPickupAboveLowPointMm'] as const
 export const editablePlantRoomId='HAD/plant-wet-floor-threshold-successor'
@@ -151,6 +153,12 @@ export function applyEngineeringEdit(state: EngineeringEditorState, transaction:
         ||transaction.units!==(operation.inputId.endsWith('KgM3')?'kg/m3':'mm'))throw new TypeError('Expected one finite supported input on an existing explicit inlet stage')
       if(current[operation.inputId]===operation.value)return{status:'applied',state}
       stages={...state.document.stages,inletSourceEnvelope:{...current,[operation.inputId]:operation.value}}
+    } else if(record(operation)&&operation.kind==='replace-study-lighting-lining-choice'){
+      const current=state.document.stages.studyLightingLining
+      if(transaction.units!=='mm'||!exact(operation,['kind','assemblyId','choice'])||operation.assemblyId!==editableStudyLightingLiningId||!record(current)||!Object.hasOwn(current,'choice')||!record(state.document.stages.studyLighting)||!record(state.document.stages.studyRoomKit))throw TypeError('Existing explicit Study lining, lighting and room-kit stages required')
+      const choice=admitFirstLightingLiningChoice(operation.choice)
+      if(finiteJson(choice)===finiteJson(current.choice))return{status:'applied',state}
+      stages={...state.document.stages,studyLightingLining:{choice}}
     } else if (record(operation) && operation.kind === 'set-lighting-service-depth') {
       const current = state.document.stages.studyLighting
       if (transaction.units !== 'mm' || !exact(operation, ['kind', 'assemblyId', 'totalDepthMm'])

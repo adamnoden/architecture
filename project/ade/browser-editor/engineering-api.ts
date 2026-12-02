@@ -81,6 +81,7 @@ export async function runEditorEngineeringRequest(input: unknown) {
     studyRoom: bundle.engineering.studyRoomKit?.eyeLevel ?? null,
     plantRoom: inlet?.splitPlantRoom ?? null,
     plantCarrier: bundle.engineering.plantCarrier ?? null,
+    studyLightingLining:bundle.engineering.studyLightingLining??null,
     storeDrain: inlet?.storeDrain ?? null,
     inletBank: inlet&&bank?{settings:inlet.settings,receiver:bank,carrier:inlet.joinedDirection.room.bankShelfCarrier,route:inlet.joinedDirection.room.indoorRoutes,sourceOnlyBound:inlet.bound}:null,
     steelPrecast: steel ? { settings: steel.settings, walls: steel.geometry.upperWalls.map(w => ({ ...w, id: `FIRST/${w.id}` })),

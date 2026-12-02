@@ -1,4 +1,6 @@
 import {admitPlantCarrierChoice} from './inlet-plant-carrier-choice.js'
+import {admitFirstLightingLiningChoice}from './assemblies/first-lighting-lining-choice.js'
+import {firstLightingLiningDefaultsPath}from './assemblies/first-lighting-lining-case.js'
 import {admitStoreDrainChoice} from './inlet-store-drain-choice.js'
 import {readGroundPocketSettings} from './structural-ground-pocket-settings.js'
 import {runGroundPocketComparison} from './structural-ground-pockets.js'
@@ -71,10 +73,10 @@ const additionalImplementationFiles = [
   'project/str/studies/distributed_floor_views.py',
   'project/mat/studies/ring-roof-pitch-case.py',
 ] as const
-const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting'] as const
+const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
 const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
   'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier',
-  'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting'] as const
+  'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
 type Settings = Readonly<Record<string, unknown>>
 type EngineeringStages = Partial<Readonly<Record<Exclude<typeof stageKeys[number], 'inletCovers' | 'inletRemovals'>, Settings>>> & {
   readonly inletRemovals?: readonly Settings[]
@@ -131,7 +133,7 @@ function sourceBindings(resolved: CurrentDesignResolution): SourceBindings {
   const paths = [...implementationRoots.flatMap(implementationFiles), ...additionalImplementationFiles].sort()
   return {
     disciplines: Object.fromEntries(resolved.disciplineBindings.map(binding => [binding.id, binding.digest]).sort(([a], [b]) => a.localeCompare(b))),
-    authoredDefaults: Object.fromEntries(['project/ias/studies/crafted-study-handling-plan.json', studyLightingDefaultsPath, studyLightingComponentsPath, steelPrecastDefaultsPath].map(path => {
+    authoredDefaults: Object.fromEntries(['project/ias/studies/crafted-study-handling-plan.json', studyLightingDefaultsPath, studyLightingComponentsPath,firstLightingLiningDefaultsPath, steelPrecastDefaultsPath].map(path => {
       const bytes = readFileSync(new URL(path, repository))
       return [path, createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')]
     })),
@@ -195,6 +197,12 @@ export async function readStudyLightingDocument(design: unknown) {
   return { ...document, stages: { roofPitch: document.stages.roofPitch, studyRoomKit: document.stages.studyRoomKit, studyLighting: lighting } }
 }
 
+/** Explicit optional lining comparison; canonical authored stages stay untouched. */
+export async function readStudyLightingLiningDocument(design:unknown){
+ const document=await readStudyLightingDocument(design),{compile}=acceptedCompile(design),request=await compile.readStudyLightingLiningCase()
+ return{...document,stages:{...document.stages,studyLightingLining:{choice:request.choice}}}
+}
+
 /** Explicit finite Plant comparison. The inlet source request and carrier share one saved document. */
 export async function readPlantCarrierDocument(design:unknown){
  const document=await readEngineeringDocument(design),{compile}=acceptedCompile(design),inlet=await compile.readInletSourceEnvelopeCase(),carrier=await compile.readPlantCarrierCase()
@@ -253,6 +261,7 @@ function admitStages(value: unknown): EngineeringStages {
     ...(Object.hasOwn(value, 'inletAssembly') ? { inletAssembly: settings(value.inletAssembly, assemblyFields, 'inlet assembly') } : {}),
     ...(Object.hasOwn(value, 'studyRoomKit') ? { studyRoomKit: settings(value.studyRoomKit, studyFields, 'Study room kit') } : {}),
     ...(Object.hasOwn(value, 'studyLighting') ? { studyLighting: settings(value.studyLighting, studyLightingStageFields, 'Study lighting') } : {}),
+    ...(Object.hasOwn(value,'studyLightingLining')?{studyLightingLining:{choice:admitFirstLightingLiningChoice(settings(value.studyLightingLining,['choice'],'Study lighting lining').choice)}}:{}),
   }
   return stages
 }
@@ -270,6 +279,7 @@ function prepareEngineeringDocument(input: unknown) {
   const stages = admitStages(input.stages)
   if (stages.studyLighting && !stages.studyRoomKit) throw new Error('Study lighting requires the sole explicit saved studyRoomKit stage')
   if (stages.studyLighting) admitStudyLightingCase({ schema: 'ias-study-lighting-case/1', units: 'mm', ...stages.studyLighting })
+  if(stages.studyLightingLining&&(!stages.studyLighting||!stages.studyRoomKit))throw Error('Study lighting lining requires the same explicit saved studyLighting and studyRoomKit stages')
   if(stages.plantCarrier&&!stages.inletSourceEnvelope)throw Error('Plant carrier requires the same saved inletSourceEnvelope stage')
   if(stages.groundPocketLoads&&(!stages.floorSection||!stages.inletSourceEnvelope||!stages.groundSection))throw Error('Ground pocket loads require sole saved floorSection, inletSourceEnvelope and groundSection stages')
   if (stages.floorSection && (!stages.upperRoofBearing || typeof stages.floorSection.thicknessMm !== 'number' || !Number.isFinite(stages.floorSection.thicknessMm) || stages.floorSection.thicknessMm < 200 || stages.floorSection.thicknessMm > 250)) throw new Error('Floor section requires sole saved upperRoofBearing controls and explicit finite thickness 200..250 mm')
@@ -320,6 +330,7 @@ export async function compileEngineeringDocument(input: unknown) {
     inletAssembly?: ReturnType<typeof compileInletAssembly>
     studyRoomKit?: Awaited<ReturnType<typeof compile.studyRoomKit>>
     studyLighting?: Awaited<ReturnType<typeof compile.studyLighting>>
+    studyLightingLining?: Awaited<ReturnType<typeof compile.studyLightingLining>>
   } = {}
   const manifest: { stage: string; settingsDigest: string; resultDigest: string; controls: readonly string[]; dependsOn: readonly string[];
     applicability?: { state: 'withheld-for-stage-change' | 'withheld-for-source-correspondence'; controllingStage: 'steelPrecast' | 'roofPitch' | 'groundSection' | 'joinedRcFloor' | 'verticalRcFloor' | 'masonryFrame' | 'upperRoofBearing' | 'floorSection' | 'inletCabinet' | 'inletSourceEnvelope' | 'stairCorrespondence';
@@ -640,9 +651,14 @@ export async function compileEngineeringDocument(input: unknown) {
     engineering.studyLighting = await compile.studyLighting({ schema: 'ias-study-lighting-case/1', units: 'mm', ...stages.studyLighting }, engineering.studyRoomKit!)
     recordResult('studyLighting', stages.studyLighting, engineering.studyLighting, ['bindings.authoredDefaults', 'studyRoomKit', 'occupiedServices'])
   }
+  if(stages.studyLightingLining){
+    engineering.studyLightingLining=await compile.studyLightingLining({schema:'ias-first-lighting-lining-case/1',units:'mm',choice:stages.studyLightingLining.choice},{schema:'ias-study-lighting-case/1',units:'mm',...stages.studyLighting},engineering.studyRoomKit!)
+    recordResult('studyLightingLining',stages.studyLightingLining,engineering.studyLightingLining,['bindings.authoredDefaults','studyLighting','studyRoomKit'])
+    coordinationDiagnostics.push({code:'STUDY_LIGHTING_LINING_UNADOPTED',state:'uncoordinated-comparisons',stages:['studyLightingLining','studyLighting'],message:'Explicit optional lining geometry; actual supplied shell/support, seal/fire/air/acoustic, material, own-cable, installed and owner acceptance remain unqualified.'})
+  }
   if (engineering.floorSection) {
     const reason = 'The authored section replaces plate/membrane stiffness, work maps, actual mass and upper body starts in one roof/floor/52-head solve. Nominal plans and fixed-origin pressures are explicit controls; finish, stairs, services, weather tributaries, joints and reinforcement have not been adopted.'
-    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'roofPitch', 'selectedWaterEvent', 'houseVerticalProfile', 'serviceFloor', 'studyRoomKit', 'studyLighting', 'occupiedServices']) {
+    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'roofPitch', 'selectedWaterEvent', 'houseVerticalProfile', 'serviceFloor', 'studyRoomKit', 'studyLighting', 'studyLightingLining', 'occupiedServices']) {
       const row = manifest.find(item => item.stage === stage)
       if (!row) continue
       const previous = row.applicability
