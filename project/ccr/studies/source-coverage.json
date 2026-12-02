@@ -1459,7 +1459,8 @@
       "decisions": [
         "project/owner-house-charter.md",
         "project/str/steel-precast-simplification.md",
-        "project/str/steel-precast-east-strip.md"
+        "project/str/steel-precast-east-strip.md",
+        "project/str/upper-envelope-core-stock.md"
       ],
       "authorRoots": [
         "compiler/reference-house/current-design/steel-precast-kernel.ts",
@@ -1498,7 +1499,9 @@
         "compiler/reference-house/current-design/occupied-upper-wall-edits.ts",
         "compiler/reference-house/current-design/occupied-plan.ts",
         "compiler/reference-house/current-design/rear-endplate-kernel.ts",
-        "compiler/reference-house/current-design/rear-endplate-view.ts"
+        "compiler/reference-house/current-design/rear-endplate-view.ts",
+        "compiler/reference-house/current-design/upper-envelope-core-kernel.ts",
+        "compiler/reference-house/current-design/upper-envelope-core-view.ts"
       ],
       "authoredInputs": [
         "project/str/studies/steel-precast-inputs.json",
@@ -1506,7 +1509,8 @@
         "compiler/reference-house/georgian/layout-revision.ts",
         "project/str/studies/steel-precast-ground-cut-inputs.json",
         "project/str/studies/rear-endplate-inputs.json",
-        "project/str/studies/upper-wall-termination-inputs.json"
+        "project/str/studies/upper-wall-termination-inputs.json",
+        "project/str/studies/upper-envelope-core-inputs.json"
       ],
       "inputReceipts": [
         "project/str/studies/open-loggia-support.json",
@@ -1518,10 +1522,13 @@
       "consumers": [
         "compiler/reference-house/current-design/compile.ts",
         "compiler/reference-house/current-design/engineering-document.ts",
-        "scripts/compile-current-design.ts"
+        "scripts/compile-current-design.ts",
+        "compiler/reference-house/current-design/engineering-edit.ts",
+        "project/ade/browser-editor/engineering-api.ts"
       ],
       "producerChecks": [
-        "node --import tsx project/str/studies/steel-precast-comparison.ts --check"
+        "node --import tsx project/str/studies/steel-precast-comparison.ts --check",
+        "node --import tsx --test compiler/reference-house/current-design-upper-envelope-core.test.ts"
       ]
     }
   ],
@@ -3387,8 +3394,8 @@
     "project/had/inlet-source-and-room-decision.md": "60c2f3c38881c4b00b5cc2e3cdf43c3e82bce6a8",
     "project/had/studies/inlet-source-envelope.results.json": "b5ea4f74cbbebf85db825b62d6ba95ce61b31ba0",
     "project/had/studies/inlet-source-envelope.svg": "3fdd623d686501381fc3fa4953e46fe2a9c5774a",
-    "compiler/reference-house/current-design/engineering-edit.ts": "5f57a4ae40eb720267937745873a960e12f2452f",
-    "project/ade/browser-editor/engineering-api.ts": "93c54760063437aff990c42714e9379610c35894",
+    "compiler/reference-house/current-design/engineering-edit.ts": "44d7c4dada59631641928eb4c74ea107fedc4eae",
+    "project/ade/browser-editor/engineering-api.ts": "dc9427ea580bd3e2e6f7ea1a9e957328f7cd5da3",
     "project/ade/browser-editor/engineering-editor.ts": "171d4d0648745d1b9669159dddbe9716229cefbe",
     "compiler/reference-house/current-design/structural-upper-bearing.ts": "6a00ab6cfc80888a76de7959ecbd0d2e52e15ddf",
     "project/str/studies/named_plate_load.py": "bb85eb7836d4ff1bccff91729a31112ac1f961cb",
@@ -3686,16 +3693,16 @@
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
     "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
-    "compiler/reference-house/current-design/steel-precast-kernel.ts": "f81f2374acc437c40e0e913873b13b6eda195e17",
-    "compiler/reference-house/current-design/structural-steel-precast.ts": "ff41a7479ba02de458f7973366ffeb06a84c6dec",
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "12c50145face1fd3e563ab5b641d634f04d74e8b",
+    "compiler/reference-house/current-design/structural-steel-precast.ts": "0708b3e84c6250513321469085a02e9fa6e87da5",
     "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
     "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
     "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
-    "project/str/studies/steel-precast-comparison.ts": "552501f508846e98394bc0775a8566e380afab9e",
+    "project/str/studies/steel-precast-comparison.ts": "2ca4b05c4c9e55150025b62601aa04a4cda1cd51",
     "project/str/steel-precast-simplification.md": "b0d0cdce0db91e100d7296af424c914992a3e049",
     "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
     "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
-    "compiler/reference-house/current-design/steel-stability-kernel.ts": "f3a6f818c2900ef2f3c2c25bdb0ae2e1f4cdd3bd",
+    "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
     "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
     "compiler/reference-house/current-design-study-room-perspective.test.ts": "294f1347bfee48ae4e864c18ae8d2b6be3cc21a5",
     "compiler/reference-house/current-design/assemblies/study-room-perspective.ts": "7c2727996c48a405d4830de31bcfa0c11101ed2e",
@@ -3752,7 +3759,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "c6edeb2e7288c9d7eb31df715aba4ee1e3168e2b",
+    "project/ccr/studies/working-house-comparison.json": "176295b15617cedddeb5e66370c6a2547f1a111f",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3770,7 +3777,7 @@
     "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "f15c735ed7779bda3cde480d8bc0ab6d65438bda",
     "compiler/reference-house/current-design-study-cable-installation.test.ts": "9cfcf9531fd893672e3f15c774f3b906fe1ee6b6",
     "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
-    "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "3507b955ad3eec04e5f1eb91e4bd163474766b4a",
+    "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
     "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
     "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
     "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
@@ -3806,6 +3813,10 @@
     "project/ias/studies/first-lighting-lining-inputs.json": "d5ca93427219ba4aa1d41a2118300befde29d2ed",
     "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "3f20e8afe0257f9450e0f69e0de57a51d9b2b027",
     "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "6e9b002459a3e0bba74609bf4d58082a93a7ca96",
-    "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "3eb0d4ebeed4e463570b336a1cc240b5940d680d"
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "3eb0d4ebeed4e463570b336a1cc240b5940d680d",
+    "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "c6925e5708fd092e7d3a37de3a810036ce4c43f4",
+    "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+    "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+    "project/str/upper-envelope-core-stock.md": "4824db921438c6d4615dc21f1a9c8c76f9471730"
   }
 }

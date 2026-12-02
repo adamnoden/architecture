@@ -1,4 +1,5 @@
 import { drawRearEndPlate } from './rear-endplate-view.js'
+import { drawUpperEnvelopeCore } from './upper-envelope-core-view.js'
 import type { EnvelopeArch } from './upper-envelope-core-kernel.js'
 import { projectOccupiedPlan, drawOccupiedPlan, type OccupiedPlanSource } from './occupied-plan.js'
 import { createHash } from 'node:crypto'
@@ -24,6 +25,7 @@ const inputPaths = ['project/str/studies/rear-endplate-inputs.json', 'project/st
   'compiler/reference-house/current-design/upper-wall-floor-kernel.ts',
   'compiler/reference-house/current-design/whole-floor-gravity-kernel.ts',
   'compiler/reference-house/current-design/upper-envelope-core-kernel.ts',
+  'compiler/reference-house/current-design/upper-envelope-core-view.ts',
   'compiler/reference-house/current-design/occupied-upper-wall-edits.ts',
   'compiler/reference-house/current-design/rear-endplate-kernel.ts',
   'compiler/reference-house/current-design/rear-endplate-view.ts',
@@ -204,11 +206,14 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
   if (trial.schema !== 'str-steel-precast-case/1' || trial.planDigest !== bound.binding.applicability.planDigest || trial.bindingDigest !== bound.sourceDigest) {
     throw new Error('Stale or unsupported steel/precast case binding')
   }
-  const result = calculateSteelPrecast(geometryFrom(bound, Boolean(trial.settings.upperEnvelopeCore)), trial.settings)
+  const settings = admitSteelPrecastSettings(trial.settings)
+  const result = calculateSteelPrecast(geometryFrom(bound, Boolean(settings.upperEnvelopeCore)), settings)
   const occupiedPlan = projectOccupiedPlan(bound.occupied.house.model as unknown as OccupiedPlanSource, result.geometry,
     result.upperWallEditAssessment.editedObjectIds, result.settings.firstFflMm, bound.occupied.binding.digest)
   const occupiedGround = drawOccupiedPlan(occupiedPlan, 'GROUND'), occupiedFirst = drawOccupiedPlan(occupiedPlan, 'FIRST')
+  const envelopeCore = drawUpperEnvelopeCore(result)
   return { ...result, occupiedPlan, occupiedPlanInteraction: occupiedFirst.interaction, groundCut: runSteelGroundCut(result), source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
     occupiedBindingDigest: bound.occupied.binding.digest, files: Object.fromEntries(inputPaths.map(p => [p, bound.observed[p].blob])) },
-    drawings: { ...drawSteelPrecastComparison(result), rearJoint: drawRearEndPlate(result), occupiedGround: occupiedGround.drawing, occupiedFirst: occupiedFirst.drawing } }
+    drawings: { ...drawSteelPrecastComparison(result), rearJoint: drawRearEndPlate(result), occupiedGround: occupiedGround.drawing, occupiedFirst: occupiedFirst.drawing,
+      ...(envelopeCore ? { envelopeCore } : {}) } }
 }

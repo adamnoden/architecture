@@ -540,7 +540,8 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const portalBearings = calculatePortalBearings(sourceGeometry, geometry, s, beams, precastFloor,
     directPortal ? portalSteelBottomMm - s.bearingBedMm : topBearingSteelTopMm)
   const portalFinishAndSettingMarginMm = s.firstFflMm - portalSteelTopMm - s.finishDepthMm - s.settingReserveMm
-  const stability = calculateSteelStability(beams, precastFloor, s, !rearEndPlate)
+  const stability = calculateSteelStability(beams, precastFloor, s, !rearEndPlate && !s.upperEnvelopeCore,
+    s.upperEnvelopeCore ? 'withheld-for-envelope-core-addition' : 'withheld-for-joint-edit')
   const transverseCapBoundary = transverseCap ? calculateTransverseCapBoundary(geometry, s, precastFloor, beams, stability, upperWallFloor) : null
   const serviceSpine = masonrySpine ? null : calculateServiceSpine(geometry, s, precastFloor, beams, stability)
   const masonryServiceSpine = masonrySpine ? calculateMasonrySpineBoundary(geometry, s, precastFloor, beams, upperWallFloor, bathRemap, bathUpperRemap) : null
@@ -692,12 +693,12 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   const knownRearForce = knownReceiverContactDemands.find(g => g.id === 'rear-common')
   const currentRearUltimateKn = rearEndPlate && knownRearForce
     ? s.permanentFactor * knownRearForce.permanentKn + s.variableFactor * knownRearForce.variableKn : combinedRearReactionKn
-  return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, knownReceiverContactDemands, beams: beams.map(b => ({ ...b, sourceBudgetScreenApplicable: s.upperWallEdits.walls.length === 0 && !rearEndPlate,
-      screen: rearEndPlate ? 'withheld-for-joint-edit' as const : s.upperWallEdits.walls.length ? 'withheld-for-wall-edit' as const : b.screen })),
+  return { schema: 'str-steel-precast-result/1' as const, caseId: s.caseId, settings: s, geometry, knownReceiverContactDemands, beams: beams.map(b => ({ ...b, sourceBudgetScreenApplicable: s.upperWallEdits.walls.length === 0 && !rearEndPlate && !s.upperEnvelopeCore,
+      screen: s.upperEnvelopeCore ? 'withheld-for-envelope-core-addition' as const : rearEndPlate ? 'withheld-for-joint-edit' as const : s.upperWallEdits.walls.length ? 'withheld-for-wall-edit' as const : b.screen })),
     upperWallEditAssessment: { editedObjectIds: s.upperWallEdits.walls.map(w => w.id),
-      sourceBudgetMemberScreensApplicable: s.upperWallEdits.walls.length === 0 && !rearEndPlate,
-      sourceBudgetStabilityProductAndBearingEvidenceApplicable: s.upperWallEdits.walls.length === 0 && !rearEndPlate,
-      invalidatedEvidence: [...(rearEndPlate ? ['old independent stair-to-wall and rear-wet component member/bearing/stability comparisons', 'old rear-common reaction and pad-placement proof', 'connection, floor-bearing and erection evidence at the replaced stair-tail support'] : []), ...(s.upperWallEdits.walls.length ? ['source-house room/opening/junction coordination', 'member comparisons using fixed gross-wall proxy challenges', 'product, restraint and connection evidence for former load placement'] : [])],
+      sourceBudgetMemberScreensApplicable: s.upperWallEdits.walls.length === 0 && !rearEndPlate && !s.upperEnvelopeCore,
+      sourceBudgetStabilityProductAndBearingEvidenceApplicable: s.upperWallEdits.walls.length === 0 && !rearEndPlate && !s.upperEnvelopeCore,
+      invalidatedEvidence: [...(s.upperEnvelopeCore ? ['prior inventory excluding FIRST envelope cores', 'source-budget member, stability, product, pad and lower-path comparisons before the added enclosure stock'] : []), ...(rearEndPlate ? ['old independent stair-to-wall and rear-wet component member/bearing/stability comparisons', 'old rear-common reaction and pad-placement proof', 'connection, floor-bearing and erection evidence at the replaced stair-tail support'] : []), ...(s.upperWallEdits.walls.length ? ['source-house room/opening/junction coordination', 'member comparisons using fixed gross-wall proxy challenges', 'product, restraint and connection evidence for former load placement'] : [])],
       occupiedHouseAdopted: false as const },
     rearEndPlate: rearEndPlate ? { ...rearEndPlate, demand: wholeFloorGravity.status === 'computed-boundary-ledger' ? (() => {
       const child = wholeFloorGravity.beamTransfers.find(b => b.id === rearEndPlate.childId)!
@@ -754,7 +755,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
       revisedWidthMm: revisedEntranceEdgesMm[1] - revisedEntranceEdgesMm[0],
       widthLossMm: geometry.entranceVoidXYWHMm[2] - (revisedEntranceEdgesMm[1] - revisedEntranceEdgesMm[0]) },
     rearCommonBearing: { memberIds: [rearWet.id, stair.id], combinedUltimateReactionKn: currentRearUltimateKn, forceOnlyJointComparison: !!rearEndPlate, interfaceCouplesIncluded: false,
-      componentProxyComparisonApplicable: !rearEndPlate,
+      componentProxyComparisonApplicable: !rearEndPlate && !s.upperEnvelopeCore,
       steelStockClash: rearSteelStockClash, steelOverlapXYXYMm: rearSteelStockClash ? rearSteelOverlapXYXYMm : null,
       topFlangeOverlapZMm: rearSteelStockClash ? rearTopFlangeOverlapZMm : null, assembledJointGeometryAccepted: false as const,
       reactionCentreXMm: rearBearingCentreXMm, padXMm: rearPadXMm, steelFootprintXMm: rearSteelFootprintXMm,
