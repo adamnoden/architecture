@@ -9,12 +9,12 @@
     "label": "zerg-20261202-root-envelope"
   },
   "claimedAt": "2026-12-02T17:43:38.441Z",
-  "heartbeatAt": "2026-12-02T17:43:38.441Z",
-  "expiresAt": "2026-12-02T18:28:38.441Z",
+  "heartbeatAt": "2026-12-02T18:12:32.653Z",
+  "expiresAt": "2026-12-02T20:12:32.653Z",
   "checkpoint": {
-    "evidence": "PR1648 merged 0ed27d9f; next source branch starts from verified current main and preserves all prior proof",
-    "next": "Add eight source-derived envelope core-stock domains with internal overlap ownership, exact first moments and finite receiving diagnostics",
-    "blocker": "No execution blocker; physical vertical receiver and wallhead remain explicit design obligations"
+    "evidence": "PR1648 merged 0ed27d9f; WIP branch checkpoint 6a73fddf07f012948206f42d200b5e1ebf01109b preserves exact source tree bdd4912e; tsc and independent stock arithmetic passed",
+    "next": "Verify finite receiving ledger and line-profile error bounds; integrate saved edit, source registration, receipts, drawing and cold review before any PR",
+    "blocker": "WIP source is deliberately unadmitted; no execution blocker"
   },
   "branch": "work/upper-envelope-inventory-20261202",
   "predecessor": {
