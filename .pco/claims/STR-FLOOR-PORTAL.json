@@ -1,43 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 76,
+  "generation": 77,
   "state": "claimed",
-  "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
+  "leaseId": "ae74edb2-7947-4290-9cc3-2c70241d9820",
   "holder": {
     "kind": "chatgpt",
-    "label": "issue-comment-7319132547"
+    "label": "zerg-20261202-root"
   },
-  "claimedAt": "2026-12-01T17:20:48.000Z",
-  "heartbeatAt": "2026-12-01T18:14:10.492Z",
-  "expiresAt": "2026-12-01T18:59:10.492Z",
-  "branch": "work/mvb-chat-7319132547",
+  "claimedAt": "2026-12-02T13:33:00.471Z",
+  "heartbeatAt": "2026-12-02T13:33:00.471Z",
+  "expiresAt": "2026-12-02T14:18:00.471Z",
+  "branch": "work/zerg-recovery-20261202",
   "predecessor": {
-    "leaseId": "eb23b12f-2e18-4f4e-aebe-05cc4004d2ec",
-    "generation": 75,
-    "branch": "work/remaining-gravity-interfaces-20261201",
-    "pr": 1643,
+    "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
+    "generation": 76,
+    "branch": "work/mvb-chat-7319132547",
+    "pr": 1645,
     "checkpoint": {
-      "evidence": "PR #1643 frozen at 8eb0db7/tree ba47d1a; main a354525 verified again. 41 focused tests, 96 wind cases, both browser workflows and four specialist jobs pass. Health run 46635219052 remains active.",
-      "next": "Wait for health and fresh hosted canonical preflight; reverify main/head/live claim and merge expected head. Reconcile #1103, canonical gateway release and remote branch cleanup.",
-      "blocker": "Local execution/rendering environment unavailable. SVG bytes already inspected and unchanged; fresh PDF images and local branch/mailbox/scratch cleanup unavailable."
+      "evidence": "PR #1645 combines all three workers at ddda60; strict producers and focused checks passed before cold review found parent-only opening verdict defect",
+      "next": "Publish targeted both-plate opening fix after regeneration; require final-head full CI and three own preflights before merge",
+      "blocker": "Corrected combined head and its CI pending; larger packets remain planned"
     }
   },
   "recoverySource": {
-    "leaseId": "eb23b12f-2e18-4f4e-aebe-05cc4004d2ec",
-    "generation": 75,
-    "branch": "work/remaining-gravity-interfaces-20261201",
-    "pr": 1643,
+    "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
+    "generation": 76,
+    "branch": "work/mvb-chat-7319132547",
+    "pr": 1645,
     "checkpoint": {
-      "evidence": "PR #1643 frozen at 8eb0db7/tree ba47d1a; main a354525 verified again. 41 focused tests, 96 wind cases, both browser workflows and four specialist jobs pass. Health run 46635219052 remains active.",
-      "next": "Wait for health and fresh hosted canonical preflight; reverify main/head/live claim and merge expected head. Reconcile #1103, canonical gateway release and remote branch cleanup.",
-      "blocker": "Local execution/rendering environment unavailable. SVG bytes already inspected and unchanged; fresh PDF images and local branch/mailbox/scratch cleanup unavailable."
+      "evidence": "PR #1645 combines all three workers at ddda60; strict producers and focused checks passed before cold review found parent-only opening verdict defect",
+      "next": "Publish targeted both-plate opening fix after regeneration; require final-head full CI and three own preflights before merge",
+      "blocker": "Corrected combined head and its CI pending; larger packets remain planned"
     }
-  },
-  "checkpoint": {
-    "evidence": "PR #1645 combines all three workers at ddda60; strict producers and focused checks passed before cold review found parent-only opening verdict defect",
-    "next": "Publish targeted both-plate opening fix after regeneration; require final-head full CI and three own preflights before merge",
-    "blocker": "Corrected combined head and its CI pending; larger packets remain planned"
-  },
-  "pr": 1645
+  }
 }
