@@ -9,8 +9,8 @@
     "label": "zerg-20261202-lighting"
   },
   "claimedAt": "2026-12-02T13:33:49.899Z",
-  "heartbeatAt": "2026-12-02T14:15:15.840Z",
-  "expiresAt": "2026-12-02T16:15:15.840Z",
+  "heartbeatAt": "2026-12-02T15:17:21.757Z",
+  "expiresAt": "2026-12-02T17:17:21.757Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "Shared exact head aa0c4cdb6b76f9418c21710a46a14a212dcfeceb/tree48441a942af8f11a5c01bae11978c8cb72b07ab3 remotely fetched; includes own3f8c70cd0 source and final saddle/receiver inventory. Own immutable review verified5 method hashes/savedDocumentDigest and4/4 independent whole-cut tests;81phases retain11 sleeve-only failures",
-    "next": "Observe root exact-head full CI then run own canonical IAS publication preflight from clean detached lighting-preflight; root expected-head merge followed by own release/cleanup",
-    "blocker": "Exact-head repository/publication CI remains required; no installed or packet completion acceptance"
+    "evidence": "First shared69ed19c7 verified; own frozen optional profile continuation806dac846cda619c58e969e87cfbb6ee63c7328c/tree25a43b6d3127cf242f89a7943fa82c4b5eb0a6df preserved locally for root native publication.9focused contract tests/TypeScript/sourceaudit0 and strict owning producers pass; code reviewed,1:1section inspected, actual design/stages unchanged",
+    "next": "Root native-publish/integrate optional continuation; keep first1647 frozen. On root request run own exact69ed canonical publication preflight then rebind lease to next shared branch if continuing",
+    "blocker": "First1647 finalfullhealth pending; continuation exact-head fullCI/preflight not yet earned; all installed/material/owner acceptance false"
   }
 }
