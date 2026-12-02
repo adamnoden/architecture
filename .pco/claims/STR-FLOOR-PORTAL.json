@@ -9,8 +9,8 @@
     "label": "zerg-20261202-root"
   },
   "claimedAt": "2026-12-02T13:33:00.471Z",
-  "heartbeatAt": "2026-12-02T13:33:00.471Z",
-  "expiresAt": "2026-12-02T14:18:00.471Z",
+  "heartbeatAt": "2026-12-02T13:41:03.386Z",
+  "expiresAt": "2026-12-02T14:26:03.386Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
@@ -33,5 +33,11 @@
       "next": "Publish targeted both-plate opening fix after regeneration; require final-head full CI and three own preflights before merge",
       "blocker": "Corrected combined head and its CI pending; larger packets remain planned"
     }
+  },
+  "pr": 1647,
+  "checkpoint": {
+    "evidence": "PR1647 pushed2e0613a2/tree67e247ee; all5 rear tests, typecheck, strict source audit and normal structural/lighting/witness producers pass",
+    "next": "Observe exact-head full CI; each worker final preflight, merge and reconcile preserved PRs; independent HAD/IAS continuations underway",
+    "blocker": "Local canonical check reaches existing tsx IPC EPERM boundary; exact-head hosted full checks running"
   }
 }
