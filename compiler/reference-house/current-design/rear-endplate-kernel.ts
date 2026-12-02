@@ -76,9 +76,10 @@ export function calculateRearEndPlateGeometry(g: SteelPrecastGeometry, s: SteelP
     const axis = i ? wet.a[0] : stairX, width = i ? s.sections.floor.widthMm : s.sections.edge.widthMm
     return plate.xyzxyzMm[0] <= axis - width / 2 && plate.xyzxyzMm[3] >= axis + width / 2
   })
-  const doorGapMm = Math.min(...wall.holes.flatMap(h => [h[0] >= stairX ? h[0] - plates[0].xyzxyzMm[3] : Infinity,
-    h[1] <= stairX ? plates[0].xyzxyzMm[0] - h[1] : Infinity]))
-  const plateClearsSourceOpenings = !wall.holes.some(h => plates[0].xyzxyzMm[0] < h[1] && plates[0].xyzxyzMm[3] > h[0])
+  const doorGapMm = Math.min(...plates.flatMap(plate => wall.holes.map(h =>
+    Math.max(h[0] - plate.xyzxyzMm[3], plate.xyzxyzMm[0] - h[1]))))
+  const plateClearsSourceOpenings = plates.every(plate =>
+    !wall.holes.some(h => plate.xyzxyzMm[0] < h[1] && plate.xyzxyzMm[3] > h[0]))
   const parentFullSeatScreen = parentStartY >= wall.core[0] && parentStartY + p.parentSeatLengthMm <= wall.core[1]
     && p.parentSeatLengthMm - s.bearingToleranceEachMm >= p.requiredRemainingSeatMm
     && wet.a[0] - s.sections.floor.widthMm / 2 >= wall.a[0] && wet.a[0] + s.sections.floor.widthMm / 2 <= wall.b[0]

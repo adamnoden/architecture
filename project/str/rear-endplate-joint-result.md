@@ -44,6 +44,8 @@ The browser now displays all top-level structural design diagnostics, including 
 
 ## Adversarial checks and residuals
 
+Recovery review on 2 December found that the opening screen and nearest-gap report inspected only the child plate. The wider parent could therefore overlap an opening while reporting a clear joint. Both finite plate envelopes now contribute to the opening verdict and signed nearest gap. An isolated source opening at X2700–2760 mm leaves the child and receiving flange clear but intersects the parent by 7.5 mm; it must fail. Exact boundary contact reports zero gap under the existing nominal overlap convention, without implying installed tolerance. The unchanged candidate retains its 27.5 mm nearest opening gap and no structural acceptance is added.
+
 Regression checks retain the original clash and unchanged floor/wall controls, account independently for stock and plate mass, reproduce the UB reaction, verify per-origin force/moments, round-trip the saved choice and restore the null control. Missing source walls, stale source identities, absent/duplicate joint members, narrow plate-top contact, inadequate seat, stair intrusion, overlapping holes, excessive hole/tool diameter and simultaneous wall/joint edits must reject or expose their actual diagnostics. Independent invalidation families accumulate.
 
 The geometry method checks hole radius as well as tool radius, pairwise clear hole spacing, both actual plate widths, full beam flange coverage and the source doorway. Its authored edge/spacing/tool requirements are comparison inputs; this is **not** a Eurocode detailing or bolt-capacity pass.

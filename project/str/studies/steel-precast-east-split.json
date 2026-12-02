@@ -37227,8 +37227,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "7b9f1dc70648873946de984d6a83e0c7805ec049b9295026600295427298cad3",
-    "caseDigest": "fd326f1b13aad697fc3eb1adcfe060e91e8e1fd55f271ff6f9a5a9b0b99ce1a5",
+    "bindingDigest": "04393620145bdabd1c466c0da362266aa1e60b2365a970bcf1692ff5289335d9",
+    "caseDigest": "771e5e186886ebf51cb9c5e9aeed8b470e194c764f9751d77a7f0ae5944173ad",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -37271,7 +37271,7 @@
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
       "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "3507b955ad3eec04e5f1eb91e4bd163474766b4a",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
-      "compiler/reference-house/current-design/rear-endplate-kernel.ts": "f3f312e7f384a9ceebd249124d0ee28c9aa3e570",
+      "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
       "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
       "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",

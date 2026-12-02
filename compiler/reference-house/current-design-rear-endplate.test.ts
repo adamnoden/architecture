@@ -8,6 +8,7 @@ import { calculateSteelPrecast, admitSteelPrecastSettings } from './current-desi
 import { calculateWholeFloorGravity } from './current-design/whole-floor-gravity-kernel.js'
 import { drawSteelPrecastComparison } from './current-design/steel-precast-view.js'
 import { drawRearEndPlate } from './current-design/rear-endplate-view.js'
+import { calculateRearEndPlateGeometry } from './current-design/rear-endplate-kernel.js'
 import { readSteelPrecastDocument, compileEngineeringDocument } from './current-design/engineering-document.js'
 import { readGeorgianDesignSnapshot } from './current-design/georgian-source.js'
 
@@ -16,6 +17,25 @@ const choice = () => JSON.parse(readFileSync('project/str/studies/rear-endplate-
 const close = (a: number, b: number) => assert.ok(Math.abs(a - b) < 1e-8, `${a} != ${b}`)
 const run = (edits: object = {}) => { const d = source(); return calculateSteelPrecast(d.geometry,
   { ...d.settings, schema: 'str-steel-precast-settings/9', rearEndPlate: { ...choice(), ...edits } }) }
+
+test('source openings screen both plates, including the wider parent alone', () => {
+  const d = source(), settings = { ...d.settings, schema: 'str-steel-precast-settings/9', rearEndPlate: choice() }
+  const baseline = calculateRearEndPlateGeometry(d.geometry, settings)!
+  close(baseline.nearestDoorPlanGapMm!, 27.5)
+  assert.ok(baseline.geometryScreen)
+  const wall = d.geometry.floorSupportWalls.find((w: { id: string }) => w.id === 'rear-west')!
+  wall.holes.push([2700, 2760])
+  const adverse = calculateRearEndPlateGeometry(d.geometry, settings)!
+  assert.ok(adverse.plates[0].xyzxyzMm[0] > 2760, 'Child plate clears the added opening')
+  assert.ok(adverse.parentFullSeatScreen, 'Receiving beam flange and seat remain clear')
+  assert.equal(adverse.plateClearsSourceOpenings, false)
+  assert.equal(adverse.geometryScreen, false)
+  close(adverse.nearestDoorPlanGapMm!, -7.5)
+  wall.holes[wall.holes.length - 1] = [2700, adverse.plates[1].xyzxyzMm[0]]
+  const touching = calculateRearEndPlateGeometry(d.geometry, settings)!
+  assert.ok(touching.plateClearsSourceOpenings)
+  close(touching.nearestDoorPlanGapMm!, 0)
+})
 
 test('real paired plates remove stock clash, retain floor and walls, and fit finite seat/holes', () => {
   const d = source(), control = calculateSteelPrecast(d.geometry, d.settings), r = run(), j = r.rearEndPlate!
