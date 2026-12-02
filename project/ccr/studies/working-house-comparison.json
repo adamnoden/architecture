@@ -1090,7 +1090,7 @@
   "bindings": {
     "disciplines": {
       "had-closed-service-floor": "8e41642383e99f0bf21a54fd72fee043fdd4d52d2c3b877ca62ce275beedc296",
-      "had-fixed-inlet-arrangement": "8210fa78da024d9797408ba9f28804a9c634c8537528a2f1463cb4136e4fc5c9",
+      "had-fixed-inlet-arrangement": "1b9d3785f3e8f1bb30732bda9353138d10036b4181e9ef57e853aaa6b3f00032",
       "had-house-vertical-profile": "6eeee59a1f2024e2bd6433faf1dd2b0e13d30518aed0a0f27318676547f733a0",
       "had-inlet-indoor-reference": "17c2db4157befd9b00eab6e7d18e3fe46a2d7e9145581fc387c62c2f1475e732",
       "had-inlet-south-development": "0519b492e2ef81c613841a8878a9435a2fe3986149e8ba16e251108029eeba58",
@@ -1227,8 +1227,10 @@
       "compiler/reference-house/current-design/inlet-indoor-routes.ts": "7d4327cf37643dabb3b456e30da7763f14f3891a",
       "compiler/reference-house/current-design/inlet-known-gravity.ts": "e35e1229c3de48f7911ea2252d2eb3a2186b9969",
       "compiler/reference-house/current-design/inlet-open-closed-outfall.ts": "2561bc047ea2b2a0428b26e732fefe8dd9c9ffaa",
-      "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts": "e500dfd9a9383547c76737a45ba8923f3fc28668",
-      "compiler/reference-house/current-design/inlet-plant-carrier.ts": "5b193a88601b848e59116edec1370a2d25f8f6b1",
+      "compiler/reference-house/current-design/inlet-plant-G-wall-joint-choice.ts": "8df5f209844a1f5d96788a251c2485abd1a4c1d2",
+      "compiler/reference-house/current-design/inlet-plant-G-wall-joint.ts": "8771519ac3c43e96e7660f465730a1bfebf69290",
+      "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts": "935050e082ff70c80996415164334b42554538b3",
+      "compiler/reference-house/current-design/inlet-plant-carrier.ts": "eed8c6b40a3750f47638617fe0398dcd60d9d766",
       "compiler/reference-house/current-design/inlet-removal.ts": "01244aa5799cc66cc13ee85244c691bffa3f1482",
       "compiler/reference-house/current-design/inlet-room-catchment.ts": "a2b5cd0b166996cb4dc0ede9ed4d6dbfd4e2fb58",
       "compiler/reference-house/current-design/inlet-room-pan.ts": "2741dc2a938ed0b21b8b0479b4afd29f519e072b",

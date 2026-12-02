@@ -1,0 +1,21 @@
+{
+  "schema": "had-G-wall-joint-choice/1",
+  "boltPatternEachXMm": 50,
+  "boltPatternEachZMm": 50,
+  "wallBoreMm": 20,
+  "tapBlockWidthMm": 26,
+  "tapBlockLengthMm": 18,
+  "washerWidthMm": 30,
+  "washerThicknessMm": 3,
+  "headWidthMm": 30,
+  "headLengthMm": 10,
+  "socketRadiusMm": 18,
+  "boltWithdrawalMm": 200,
+  "localManufacturingLossMm": 2,
+  "collarOuterRadiusMm": 22.5,
+  "collarRadialFitMm": 0.25,
+  "collarHalfWithdrawalMm": 50,
+  "localJacketOpeningLengthMm": 96,
+  "fieldAdjustmentEachMm": 20,
+  "normalFoundationNmm3": 1
+}
