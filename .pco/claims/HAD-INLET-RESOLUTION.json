@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T17:46:49.349Z",
-  "heartbeatAt": "2026-12-02T18:48:51.490Z",
-  "expiresAt": "2026-12-02T20:48:51.490Z",
+  "heartbeatAt": "2026-12-02T19:21:25.472Z",
+  "expiresAt": "2026-12-02T21:21:25.472Z",
   "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
     "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
@@ -35,8 +35,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Published HAD source 7af9bf0b14f3bbe65f9993ce64dd5e0e4f9d2fef and validated IAS/HAD pair 5f37a9d73340506618fb3c018e5eb29b019f2ce9 retained; current trio integration uses those frozen sources. Further coupled replay work is local, separate and unpublished.",
-    "next": "Verify final shared trio source/bindings, exact-head CI and own HAD76 publication preflight when the concrete PR/head is confirmed.",
-    "blocker": "Final trio integration/CI/preflight pending. Coupled replay investigation is outside this publication; physical acceptance remains withheld."
-  }
+    "evidence": "PR1652 preserved at cd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b; own HAD audit passed. Separate UNREGISTERED WIP work/plant-G-coupled-replay-20261202 a544471e84d5c4ff42868d9da69701d9f8432bf5/tree1be9b326ce17bba91cf54bdd459468e9f5df7f89 parent5f37; six exact files and seven native controls pass; no public admission.",
+    "next": "Handoff: restore exact-head CI for PR1652, verify all checks and own fresh canonical preflight before expected-head merge. Only after trio merge resume independent review and current-source/compiler/API integration of separate WIP.",
+    "blocker": "Coordination stop: PR1652 has zero CI jobs after one verified reopen; browser fallback requires sign-in. No merge, WIP source-family/saved adoption unfinished and all physical qualifications withheld."
+  },
+  "pr": 1652
 }
