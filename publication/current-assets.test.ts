@@ -11,8 +11,9 @@ import { applyDesignEdit, beginDesignEdit, editBase, loadDesignDraft, saveDesign
 import { createReferenceHouseSource } from '../compiler/reference-house/fixture.js'
 import { applyPublicationPlates, publicationPlatePlacements } from './plates-current.js'
 import { publicationPlatePlacements as historicalPlacements } from './plates.js'
+import { isTextFreePublicationSvg } from './scripts/typography.js'
 import { blackOnlyPublicationSvg, buildCurrentPublicationAssets, compilePublicationPlanAssets, compilePublicationArchitectureAssets,
-  currentPublicationAssetPaths, frameFurnishedStudy } from './current-assets.js'
+  currentPublicationAssetPaths, frameFurnishedStudy, frameEyeLevelStudy } from './current-assets.js'
 
 const root = resolve(import.meta.dirname, '..')
 
@@ -31,6 +32,36 @@ test('current book placements retire predecessor artwork and keep genuine propos
   const composed = applyPublicationPlates('part-iv', source)
   for (const path of historical) assert.ok(!composed.includes(path))
   for (const view of current) assert.ok(composed.includes(view.image))
+})
+
+test('full-page plates preserve complete programme/section explanations and do not split the unresolved obligations', () => {
+  const source = readFileSync(resolve(root, 'docs/manuscript/part-iv.md'), 'utf8')
+  const composed = applyPublicationPlates('part-iv', source)
+  const at = (text: string) => {
+    const index = composed.indexOf(text)
+    assert.ok(index >= 0, `Missing composed text: ${text}`)
+    return index
+  }
+  assert.ok(at('Storage and maintenance approach are treated as spatial demands rather than annotations added after the plan is composed.')
+    < at('data-plate-image="../../publication/current/ground-plan.svg"'))
+  assert.ok(at('data-plate-image="../../publication/current/first-plan.svg"') < at('## The site is allowed to change the house'))
+  assert.ok(at('Earlier unequal-storey studies explain a previous choice; they do not describe these current datums.')
+    < at('data-plate-image="../../publication/current/principal-section.svg"'))
+  assert.ok(at('data-plate-image="../../publication/current/principal-section.svg"') < at('## Arrival, compression and recentering'))
+  assert.ok(at('Task visibility, glare, arrival in darkness and replacement still require a matched physical trial.')
+    < at('data-plate-image="../../publication/current/study-tile.svg"'))
+  assert.ok(at('data-plate-image="../../publication/current/study-tile.svg"') < at('## Openings as life-separated assemblies'))
+  const unresolved = composed.slice(at('## What remains unresolved'), at('# 16. Maintenance geography'))
+  assert.ok(!unresolved.includes('hk-plate-page'))
+  assert.ok(unresolved.includes('Important open obligations include:'))
+  assert.ok(unresolved.includes('- ordinary workmanship tolerances.'))
+  const proseOnly = composed.replace(/<style>[\s\S]*?<\/style>/g, '').replace(/<section class="hk-plate-page\b[\s\S]*?<\/section>/g, '')
+  assert.equal(proseOnly.replace(/\s+/g, ' ').trim(), source.replace(/\s+/g, ' ').trim())
+  assert.deepEqual(publicationPlatePlacements().filter(placement => placement.pageClass === 'PLATE_PAIR')
+    .map(placement => placement.views.map(view => view.image)), [
+    ['../../publication/current/ground-plan.svg', '../../publication/current/first-plan.svg'],
+    ['../../publication/current/study-fixed.svg', '../../publication/current/study-timber.svg'],
+  ])
 })
 
 test('the publication consumer replays an authored opening edit and keeps the other storey unchanged', () => {
@@ -94,17 +125,42 @@ test('furnished publication framing preserves the existing Study paths and uses 
   assert.equal(blackOnlyPublicationSvg('<path d="M1,2L3,4" fill="#aabbcc"/>').match(/d="[^"]+"/)![0], 'd="M1,2L3,4"')
 })
 
+test('eye-level framing preserves exact camera geometry, clipping and provenance', () => {
+  const svg = readFileSync(resolve(root, 'project/ias/studies/crafted-study-eye-level-day.svg'), 'utf8')
+  for (const view of ['fixed', 'removable'] as const) {
+    const group = [...svg.matchAll(/<g\b[^>]*data-study-view="([^"]+)"[^>]*>[\s\S]*?<\/g>/g)].find(match => match[1] === view)![0]
+    const rendered = frameEyeLevelStudy(svg, view)
+    const geometry = (value:string) => [...value.matchAll(/\b(?:d|points)="([^"]+)"/g)].map(match=>match[0])
+    assert.deepEqual(geometry(rendered), geometry(group))
+    assert.ok(geometry(rendered).length > 100)
+    assert.ok(rendered.includes(svg.match(/<defs>[\s\S]*?<\/defs>/)![0]))
+    assert.ok(rendered.includes(svg.match(/<metadata>[\s\S]*?<\/metadata>/)![0]))
+    assert.match(rendered, /data-publication-source-sha256="[\da-f]{64}"/)
+    assert.match(rendered, /viewBox="0 0 1000 1000"/)
+    assert.ok(isTextFreePublicationSvg(rendered))
+    assert.throws(()=>isTextFreePublicationSvg(rendered.replace('</svg>', '<text>Unbound text</text></svg>')), /text-free/)
+    assert.throws(()=>isTextFreePublicationSvg(rendered.replace('</svg>', '<use href="#hidden-text"/></svg>')), /indirect content/)
+    assert.ok(!rendered.match(/<g[^>]*data-study-view[^>]*transform=/))
+    for (const [colour] of rendered.matchAll(/#[\da-f]{6}\b/gi)) {
+      assert.equal(colour.slice(1,3), colour.slice(3,5))
+      assert.equal(colour.slice(3,5), colour.slice(5,7))
+    }
+  }
+  assert.throws(()=>frameEyeLevelStudy(svg.replace('data-study-viewport', 'missing-viewport'), 'fixed'), /camera viewport/)
+  assert.throws(()=>frameEyeLevelStudy(svg.replace('data-study-view="removable"', 'data-study-view="fixed"'), 'fixed'), /composition/)
+})
+
 test('clean-source asset generation checks the native room producer and never substitutes missing artwork', () => {
   const generated = buildCurrentPublicationAssets(root)
   assert.deepEqual(generated.assets.map(asset => asset.path), [...currentPublicationAssetPaths])
   assert.ok(generated.assets.every(asset => /^[\da-f]{64}$/.test(asset.sha256)))
   assert.match(generated.architecturalDrawingMethod.sha256, /^[\da-f]{64}$/)
   assert.equal(generated.architecturalDrawingMethod.sourceId, layoutFamilySource.id)
-  assert.ok(generated.producerChecks[0].inputArtwork['project/ias/studies/crafted-study-comparison.svg'])
+  assert.ok(generated.producerChecks[0].inputArtwork['project/ias/studies/crafted-study-eye-level-day.svg'])
   const temporary = mkdtempSync(resolve(tmpdir(), 'current-book-missing-producer-'))
   try {
     symlinkSync(resolve(root, 'node_modules'), resolve(temporary, 'node_modules'))
-    const path = resolve(temporary, 'project/ias/studies/crafted-study-views.mjs')
+    const path = resolve(temporary, 'project/ias/studies/crafted-study-eye-level.mjs')
     mkdirSync(dirname(path), { recursive: true })
     writeFileSync(path, '')
     assert.throws(() => buildCurrentPublicationAssets(temporary), /ENOENT/)

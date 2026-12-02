@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -68,6 +69,17 @@ test('current RC, service-floor and keeper methods have canonical bindings witho
   }
   for (const [id, source] of [
     ['str-conditional-interface', 'project/str/studies/rc_portal_monolithic.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/masonry_frame_a.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/foundation_solid_weight.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/court_corner_closure.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/floor_reinforcement.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/plate_bending_recovery.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/lower_core_bodies.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/roof_floor_compatibility.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/roof_stock_gravity.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/roof_surface_pressure.py'],
+    ['str-masonry-frame-comparison', 'project/str/studies/straight_frame_cage.py'],
+    ['str-masonry-frame-comparison', 'compiler/reference-house/current-design/structural-house-coupling.ts'],
     ['str-conditional-interface', 'project/str/studies/rc_floor_house_loads.py'],
     ['had-fixed-inlet-arrangement', 'compiler/reference-house/current-design/inlet-fixed-temporary-keeper.ts'],
     ['had-fixed-inlet-arrangement', 'compiler/reference-house/current-design/inlet-fixed-support-view.ts'],
@@ -97,6 +109,48 @@ test('a changed active RWT receiving input contradicts the existing HAD producer
     { kind: 'source-contradiction', path: undefined, receipt: 'project/had/studies/closed-service-floor.json', source: rwtSource },
     { kind: 'source-contradiction', path: undefined, receipt: 'project/had/studies/closed-service-floor.results.json', source: rwtSource },
   ])
+})
+
+test('the earlier monolithic floor sweep watches its real primitive, producer and drawings without house acceptance', () => {
+  const receipt = 'project/str/studies/monolithic-rc-native96-proof.json'
+  const producer = 'project/str/studies/monolithic_rc_sweep.py'
+  const drawings = ['project/str/studies/monolithic-rc-native96-floor.svg', 'project/str/studies/monolithic-rc-native96-barrier.svg']
+  const baseline = auditSourceCoverage()
+  const family = baseline.families.find(row => row.id === 'str-conditional-interface')
+  assert.equal(family.state, 'candidate-interface')
+  assert.match(family.authority, /earlier floor-only numerical regression/)
+  assert.match(family.authority, /no vertical-plate, roof or whole-house acceptance/)
+  assert.ok(family.authorRoots.includes(producer))
+  for (const path of [receipt, ...drawings]) assert.ok(family.receipts.includes(path))
+  const primitive = 'project/str/studies/joined_successor_kernel.py'
+  for (const source of [primitive, producer, ...drawings]) {
+    assert.ok(!baseline.findings.some(row => row.kind === 'source-contradiction' && row.receipt === receipt && row.source === source))
+    const changed = auditSourceCoverage(path => path === source ? Buffer.concat([read(path), Buffer.from('\n')]) : read(path))
+    assert.ok(changed.findings.some(row => row.kind === 'changed-file' && row.path === source))
+    assert.ok(changed.findings.some(row => row.kind === 'source-contradiction' && row.receipt === receipt && row.source === source))
+    const digest = (audit, id) => audit.bindings.find(row => row.id === id).digest
+    assert.notEqual(digest(changed, family.id), digest(baseline, family.id))
+    assert.equal(digest(changed, 'had-inlet-indoor-reference'), digest(baseline, 'had-inlet-indoor-reference'))
+  }
+})
+
+test('actual governing replays become stale when their native primitive, producer or executed sweep changes', () => {
+  const baseline = auditSourceCoverage()
+  const sweep = 'project/str/studies/monolithic-rc-native96-proof.json'
+  const producer = 'project/str/studies/monolithic_rc_governing_replay.py'
+  const replays = ['governing', 'translation'].map(kind => `project/str/studies/monolithic-rc-${kind}-replay.json`)
+  const family = baseline.families.find(row => row.id === 'str-conditional-interface')
+  assert.ok(family.authorRoots.includes(producer))
+  for (const receipt of replays) assert.ok(family.receipts.includes(receipt))
+  for (const source of ['project/str/studies/joined_successor_kernel.py', producer, sweep]) {
+    const changed = auditSourceCoverage(path => path === source ? Buffer.concat([read(path), Buffer.from('\n')]) : read(path))
+    for (const receipt of replays) {
+      assert.ok(!baseline.findings.some(row => row.kind === 'source-contradiction' && row.receipt === receipt))
+      assert.ok(changed.findings.some(row => row.kind === 'source-contradiction' && row.receipt === receipt && row.source === source))
+    }
+    assert.equal(changed.bindings.find(row => row.id === 'had-inlet-indoor-reference').digest,
+      baseline.bindings.find(row => row.id === 'had-inlet-indoor-reference').digest)
+  }
 })
 
 test('the live MAT dock requirement remains unknown if the legacy helper could use its historical default', () => {
@@ -149,4 +203,43 @@ test('a changed north-transfer receipt invalidates the actual twin-tie and roof-
     'project/str/studies/floor-portal-north-roof-shoe.json',
     'project/str/studies/floor-portal-twin-garden-tie.json',
   ])
+})
+
+test('actual native stage inventories are completely bound in their consuming source families', () => {
+  const audit=auditSourceCoverage()
+  for(const [id,method] of [
+    ['str-conditional-interface','distributed_floor_compatibility.py'],
+    ['str-conditional-interface','rc_portal_monolithic.py'],
+    ['str-vertical-floor-comparison','vertical_rc_floor.py'],
+    ['str-masonry-frame-comparison','upper_roof_bearing.py'],
+    ['str-masonry-frame-comparison','floor_section_model.py'],
+  ]) {
+    const request=JSON.parse(execFileSync('python3',['-B','project/str/studies/'+method,'--read'],{cwd:root,encoding:'utf8'}))
+    const binding=audit.bindings.find(row=>row.id===id)
+    assert.ok(binding, 'Missing actual consuming source family '+id)
+    for(const [path,digest] of Object.entries(request.sourceSHA256)) {
+      const bytes=read(path)
+      assert.equal(createHash('sha256').update(bytes).digest('hex'),digest,'Native source drift at '+path)
+      assert.equal(binding.identities[path],createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex'),
+        id+' lost the actual native dependency '+path)
+    }
+  }
+})
+
+test('wet-bearing methods, numerical choices and native contact laws invalidate the retained observation replay', () => {
+  const receipt = 'project/str/studies/wet-bearing-refinement-proof.json'
+  const baseline = auditSourceCoverage()
+  assert.ok(!baseline.findings.some(row => row.kind === 'source-contradiction' && row.receipt === receipt))
+  const digest = (audit, id) => audit.bindings.find(row => row.id === id).digest
+  for (const source of ['project/str/studies/wet_bearing_refinement.py',
+    'project/str/studies/wet-bearing-refinement-inputs.json', 'project/str/studies/seated_wet_support.py']) {
+    const changed = auditSourceCoverage(path => path === source ? Buffer.concat([read(path), Buffer.from('\n')]) : read(path))
+    assert.ok(changed.findings.some(row => row.kind === 'source-contradiction' && row.receipt === receipt && row.source === source))
+    assert.notEqual(digest(changed, 'str-masonry-frame-comparison'), digest(baseline, 'str-masonry-frame-comparison'))
+    assert.equal(digest(changed, 'had-inlet-indoor-reference'), digest(baseline, 'had-inlet-indoor-reference'))
+  }
+  const adapter = 'compiler/reference-house/current-design/structural-wet-bearing.ts'
+  const changed = auditSourceCoverage(path => path === adapter ? Buffer.concat([read(path), Buffer.from('\n')]) : read(path))
+  assert.notEqual(digest(changed, 'str-masonry-frame-comparison'), digest(baseline, 'str-masonry-frame-comparison'))
+  assert.equal(digest(changed, 'had-inlet-indoor-reference'), digest(baseline, 'had-inlet-indoor-reference'))
 })

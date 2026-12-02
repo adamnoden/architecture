@@ -161,7 +161,52 @@ test('workable interior concept runs early and owner decisions gate details and 
   assert.deepEqual(finalApproval.dependencies, ['PLT-FINAL-PREP'])
   assert.equal(finalApproval.agentDispatch?.mode, 'manual')
   assert.deepEqual(node('PLT-FINAL-FREEZE').dependencies, [
-    'PLT-FINAL-PREP', 'PLT-PRINT-REVIEW', finalApproval.id
+    'PLT-FINAL-PREP', 'PLT-PRINT-REVIEW', finalApproval.id, 'EDA-RENEWED'
+  ])
+})
+
+test('room lighting develops independently and remains required for coordinated owner review', () => {
+  const lighting = node('IAS-ROOM-LIGHTING')
+  assert.equal(lighting.agentDispatch?.mode, 'self-service')
+  const pending = new Set([
+    lighting.id, 'TRIAD-GATE', 'HAD-OWNER-DESIGN-REVIEW', 'IAS-WORKABLE-DETAILS',
+    'HAD-INLET-RESOLUTION', 'STR-FLOOR-PORTAL', 'ROF-RWT-GATE',
+    'DPL-COMMISSION', 'EPR-RH11', 'PHY-04'
+  ])
+  const fixture: ControlNode[] = controlNodes.map(candidate => ({
+    ...candidate, lifecycle: pending.has(candidate.id) ? 'planned' : 'complete'
+  }))
+  const entry = (id: string) => fixture.find(candidate => candidate.id === id)!
+  const state = (id: string) => derivedState(entry(id), fixture)
+  assert.equal(state(lighting.id), 'ready')
+  assert.equal(state('TRIAD-GATE'), 'blocked')
+  for (const id of ['HAD-INLET-RESOLUTION', 'STR-FLOOR-PORTAL', 'ROF-RWT-GATE']) {
+    entry(id).lifecycle = 'complete'
+  }
+  assert.deepEqual(directBlockers(entry('TRIAD-GATE'), fixture), [lighting.id])
+  entry(lighting.id).lifecycle = 'complete'
+  assert.equal(state('TRIAD-GATE'), 'ready')
+  assert.equal(state('HAD-OWNER-DESIGN-REVIEW'), 'blocked')
+  entry('TRIAD-GATE').lifecycle = 'complete'
+  assert.equal(state('HAD-OWNER-DESIGN-REVIEW'), 'ready')
+  assert.equal(entry('HAD-OWNER-DESIGN-REVIEW').agentDispatch?.mode, 'manual')
+  assert.equal(state('IAS-WORKABLE-DETAILS'), 'blocked')
+})
+
+test('final digital editorial assurance precedes freeze without waiting for physical or owner verdicts', () => {
+  assert.deepEqual(node('EDA-RENEWED').dependencies, ['PLT-FINAL-PREP', 'EDA-ADAPTER'])
+  const fixture = controlNodes.map(candidate => candidate.id === 'PLT-FINAL-PREP'
+    ? { ...candidate, lifecycle: 'complete' as const } : candidate)
+  assert.equal(derivedState(fixture.find(candidate => candidate.id === 'EDA-RENEWED')!, fixture), 'ready')
+  assert.deepEqual(directBlockers(fixture.find(candidate => candidate.id === 'PLT-FINAL-FREEZE')!, fixture), [
+    'PLT-PRINT-REVIEW', 'PLT-OWNER-FINAL-DESIGN-ACCEPTANCE', 'EDA-RENEWED'
+  ])
+  assert.equal(node('PLT-PRINT-REVIEW').agentDispatch?.mode, 'manual')
+  assert.equal(node('PLT-OWNER-FINAL-DESIGN-ACCEPTANCE').agentDispatch?.mode, 'manual')
+  const editorialDone = fixture.map(candidate => candidate.id === 'EDA-RENEWED'
+    ? { ...candidate, lifecycle: 'complete' as const } : candidate)
+  assert.deepEqual(directBlockers(editorialDone.find(candidate => candidate.id === 'PUB-02-FINAL')!, editorialDone), [
+    'PLT-FINAL-FREEZE'
   ])
 })
 

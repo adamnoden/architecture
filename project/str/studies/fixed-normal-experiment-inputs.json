@@ -1,0 +1,2773 @@
+{
+  "schema": "str-fixed-normal-experiment-inputs/1",
+  "units": "mm-kN",
+  "baseNativeRequest": {
+    "schema": "str-coupled-floor-section-case/1",
+    "sourceSHA256": {
+      "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+      "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+      "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+      "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+      "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+      "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+      "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+      "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+      "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+      "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+      "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+      "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+      "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+      "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+      "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+      "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+      "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+      "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+      "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+      "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+      "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+      "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+      "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+      "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+      "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+      "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+      "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
+      "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+      "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
+      "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
+      "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
+      "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
+      "project/str/studies/masonry_frame_a.py": "0efb75ec59c9f007685055d788c534c919eefb4658e812ff11bcf52e8efd7c50",
+      "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7",
+      "project/str/studies/plate_bending_recovery.py": "543d99ff1580c49a0c03ef113748c5ca940d363aad4a6a8164f5005c96060f0d",
+      "project/str/studies/court_corner_closure.py": "a536c5de05b6058664d3e44268f0404a4b9028f33d18e173af8c0a6bd344573f",
+      "project/str/studies/floor_reinforcement.py": "e904f747686fdf3811f78ab7917ad9d3972c1d464be8960d66de61801d7c4bec",
+      "project/str/studies/continuous_rc_cage.py": "a55fb1a4b945c165504fafa224eef95bb3ac46aa79fb3e831fd5c25ea915077c",
+      "project/str/studies/lower_core_bodies.py": "f8e9eadbd7b9feec8bf491799b9ddec70c07ae183e2be053b6f85c6507e5637e",
+      "project/str/studies/straight_frame_cage.py": "6404893c699b7179b8380afc8dfcb8d25ae6725e20c2897987917de7e83c511e",
+      "project/str/studies/upper_roof_bearing.py": "bd6b5b4e139ea022eece8040cd031c1d52a7126683af26a39eac8bb16e02b3f2",
+      "project/str/studies/named_plate_load.py": "c0b24595548325d80843c39e217990a489d54a0e0c4d83bb7f9181ceb5d8e5d2",
+      "project/str/studies/upper_masonry_inventory.py": "308531fd0e5c2de62dabc09dc31882def9f91082c60b17205b2de14231b82501",
+      "project/str/studies/roof_bearing_trace.py": "af3c943d430cc850470b459602b823d90b6d324b971e4a38503565223d5fb24e",
+      "project/str/studies/floor_section_model.py": "db07a1ddaee3928ab986ace482ba9855f7b29b8e9a14a40499bfb8fd028c3b86",
+      "project/str/studies/floor_section_successor.py": "cbad07f04a4d0f1ba419b85a839ccaf77f12d268266241153e6d35961b8875a3",
+      "project/str/studies/seated_wet_support.py": "9a10ef4285f988345608798626f8a4fe34fd315342b6e849bbfb2c94a7b77eed",
+      "project/str/studies/finite_mapped_frame.py": "04a6a1b45d455c13d6b8728cda12eaa47c7f2252e05dae7ea1c3c6f8fe91731a",
+      "project/str/studies/grid_origin_recovery.py": "c75b239227dcc0be248f54015330e90bc8b193e4de31393652e355c06d95a5bc"
+    },
+    "bearingCase": {
+      "schema": "str-upper-masonry-roof-bearing-case/1",
+      "sourceSHA256": {
+        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+        "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+        "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+        "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+        "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+        "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+        "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+        "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+        "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+        "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+        "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+        "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+        "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+        "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+        "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+        "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+        "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+        "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+        "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+        "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+        "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+        "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+        "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+        "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+        "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+        "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+        "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+        "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+        "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
+        "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+        "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
+        "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+        "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+        "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
+        "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
+        "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
+        "project/str/studies/masonry_frame_a.py": "0efb75ec59c9f007685055d788c534c919eefb4658e812ff11bcf52e8efd7c50",
+        "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7",
+        "project/str/studies/plate_bending_recovery.py": "543d99ff1580c49a0c03ef113748c5ca940d363aad4a6a8164f5005c96060f0d",
+        "project/str/studies/court_corner_closure.py": "a536c5de05b6058664d3e44268f0404a4b9028f33d18e173af8c0a6bd344573f",
+        "project/str/studies/floor_reinforcement.py": "e904f747686fdf3811f78ab7917ad9d3972c1d464be8960d66de61801d7c4bec",
+        "project/str/studies/continuous_rc_cage.py": "a55fb1a4b945c165504fafa224eef95bb3ac46aa79fb3e831fd5c25ea915077c",
+        "project/str/studies/lower_core_bodies.py": "f8e9eadbd7b9feec8bf491799b9ddec70c07ae183e2be053b6f85c6507e5637e",
+        "project/str/studies/straight_frame_cage.py": "6404893c699b7179b8380afc8dfcb8d25ae6725e20c2897987917de7e83c511e",
+        "project/str/studies/upper_roof_bearing.py": "bd6b5b4e139ea022eece8040cd031c1d52a7126683af26a39eac8bb16e02b3f2",
+        "project/str/studies/named_plate_load.py": "c0b24595548325d80843c39e217990a489d54a0e0c4d83bb7f9181ceb5d8e5d2",
+        "project/str/studies/upper_masonry_inventory.py": "308531fd0e5c2de62dabc09dc31882def9f91082c60b17205b2de14231b82501",
+        "project/str/studies/roof_bearing_trace.py": "af3c943d430cc850470b459602b823d90b6d324b971e4a38503565223d5fb24e"
+      },
+      "masonryCase": {
+        "schema": "str-masonry-frame-a-case/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+          "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+          "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+          "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+          "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+          "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+          "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+          "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+          "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+          "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+          "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+          "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+          "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+          "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+          "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+          "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+          "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+          "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+          "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+          "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+          "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+          "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+          "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+          "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+          "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+          "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+          "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+          "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+          "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+          "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+          "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+          "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
+          "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+          "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
+          "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+          "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+          "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
+          "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
+          "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
+          "project/str/studies/masonry_frame_a.py": "0efb75ec59c9f007685055d788c534c919eefb4658e812ff11bcf52e8efd7c50",
+          "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7",
+          "project/str/studies/plate_bending_recovery.py": "543d99ff1580c49a0c03ef113748c5ca940d363aad4a6a8164f5005c96060f0d",
+          "project/str/studies/court_corner_closure.py": "a536c5de05b6058664d3e44268f0404a4b9028f33d18e173af8c0a6bd344573f",
+          "project/str/studies/floor_reinforcement.py": "e904f747686fdf3811f78ab7917ad9d3972c1d464be8960d66de61801d7c4bec",
+          "project/str/studies/continuous_rc_cage.py": "a55fb1a4b945c165504fafa224eef95bb3ac46aa79fb3e831fd5c25ea915077c",
+          "project/str/studies/lower_core_bodies.py": "f8e9eadbd7b9feec8bf491799b9ddec70c07ae183e2be053b6f85c6507e5637e",
+          "project/str/studies/straight_frame_cage.py": "6404893c699b7179b8380afc8dfcb8d25ae6725e20c2897987917de7e83c511e"
+        },
+        "verticalCase": {
+          "schema": "str-vertical-rc-floor-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+            "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+            "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+            "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+            "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+            "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+            "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+            "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+            "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+            "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+            "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+            "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+            "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+            "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+            "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+            "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+            "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+            "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+            "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+            "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+            "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+            "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+            "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+            "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+            "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+            "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+            "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+            "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+            "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+            "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+            "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+            "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
+            "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+            "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521"
+          },
+          "monolithicCase": {
+            "schema": "str-monolithic-rc-portal-case/1",
+            "sourceSHA256": {
+              "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+              "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+              "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+              "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+              "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+              "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+              "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+              "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+              "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+              "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+              "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+              "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+              "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+              "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+              "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+              "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+              "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+              "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+              "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+              "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+              "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+              "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+              "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+              "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+              "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+              "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+              "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+              "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+              "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+              "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+              "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137"
+            },
+            "houseCase": {
+              "schema": "str-rc-floor-house-load-case/1",
+              "sourceSHA256": {
+                "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+                "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+                "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+                "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+                "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+                "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+                "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+                "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+                "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+                "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+                "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+                "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+                "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+                "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+                "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+                "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+                "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+                "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+                "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+                "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+                "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+                "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+                "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+                "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+                "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6"
+              },
+              "joinedCase": {
+                "schema": "str-joined-rc-floor-case/1",
+                "sourceSHA256": {
+                  "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+                  "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                  "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+                  "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                  "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+                  "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+                  "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                  "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+                  "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+                  "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+                  "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                  "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+                  "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+                  "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+                  "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                  "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+                  "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+                  "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+                  "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+                  "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+                  "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+                  "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+                  "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+                  "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+                  "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+                  "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+                  "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+                  "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+                  "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4"
+                },
+                "portal": {
+                  "schema": "str-continuous-rc-portal-case/1",
+                  "sourceSHA256": {
+                    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+                    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                    "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+                    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                    "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+                    "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+                    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                    "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+                    "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+                    "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+                    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                    "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+                    "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+                    "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+                    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                    "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+                    "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+                    "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+                    "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+                    "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+                    "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+                    "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+                    "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+                    "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+                    "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+                    "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+                    "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7"
+                  },
+                  "scheme": "fullheight-piers-integral-curved-ring-no-tie-no-bore",
+                  "gridLaw": {
+                    "mode": "authored-linear-comparison",
+                    "elasticModulusMPa": 33000,
+                    "poissonRatio": 0.2,
+                    "flexuralFactor": 0.25,
+                    "torsionFactor": 0.25,
+                    "shearAreaFactor": 0.5
+                  },
+                  "frameLaw": {
+                    "mode": "authored-linear-comparison",
+                    "elasticModulusMPa": 33000,
+                    "poissonRatio": 0.2,
+                    "flexuralFactor": 0.25,
+                    "torsionFactor": 0.25,
+                    "shearAreaFactor": 0.5
+                  },
+                  "dpcLaw": {
+                    "mode": "authored-bilateral-elastic-comparison",
+                    "normalStiffnessKNPerMm3": 0.5,
+                    "shearStiffnessKNPerMm3": 0.05
+                  },
+                  "dpcIntervalZMm": [
+                    -50,
+                    -30
+                  ],
+                  "coverMm": 40,
+                  "archSegments": 24,
+                  "infillHeadGapMm": 30,
+                  "jointZone": "authored-monolithic-rigid-end-offset-comparison",
+                  "headBoundary": "source52-ideal-pinned-translations-free-rotations",
+                  "use": "unqualified-continuous-rc-challenger"
+                },
+                "floor": {
+                  "schema": "str-distributed-floor-case/1",
+                  "sourceSHA256": {
+                    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+                    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                    "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+                    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+                    "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+                    "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+                    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                    "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+                    "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+                    "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+                    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                    "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+                    "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+                    "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+                    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                    "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+                    "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+                    "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+                    "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+                    "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+                    "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+                    "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+                    "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+                    "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+                  },
+                  "cornerWidthsMm": {
+                    "NW": 200,
+                    "NE": 200,
+                    "SW": 140,
+                    "SE": 140
+                  },
+                  "memberLaw": {
+                    "mode": "authored-linear-comparison",
+                    "elasticModulusMPa": 33000,
+                    "poissonRatio": 0.2,
+                    "flexuralFactor": 0.25,
+                    "torsionFactor": 0.25,
+                    "shearAreaFactor": 0.5
+                  },
+                  "jointLaw": {
+                    "mode": "authored-spring-comparison",
+                    "compressionStiffnessKNPerMm3": 0.5,
+                    "tieStiffnessKNPerMm": 50,
+                    "shearKeyStiffnessKNPerMm": 100,
+                    "compressionGapMm": 0,
+                    "tieGapMm": 0
+                  },
+                  "membraneLaw": {
+                    "mode": "authored-linear-comparison",
+                    "elasticModulusMPa": 1200,
+                    "poissonRatio": 0.15,
+                    "shearModulusMPa": 440
+                  },
+                  "edgeBand": {
+                    "mode": "authored-conventional-slab-level-band",
+                    "widthMm": 140,
+                    "depthMm": 200,
+                    "elasticModulusMPa": 33000,
+                    "flexuralFactor": 0.25,
+                    "axialRigidityKN": 180955.73684677208
+                  },
+                  "maxPitchMm": 500,
+                  "componentCase": {
+                    "schema": "str-retained-components-case/1",
+                    "sourceSHA256": {
+                      "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                      "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+                      "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+                      "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+                      "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                      "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+                      "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+                      "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+                      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                      "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                      "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8"
+                    },
+                    "edits": {
+                      "floorApertures": [],
+                      "wallOpenings": []
+                    },
+                    "retentionPaths": []
+                  },
+                  "boundaryCase": {
+                    "kind": "native-floor-wind-band-only",
+                    "windIndex": 31
+                  },
+                  "receivingLaws": {
+                    "successorRoof": null,
+                    "verticalFloor": null,
+                    "dryGround": null,
+                    "intermediateSupports": {
+                      "FLOOR/RECEIVER/court-east/3917.5": null,
+                      "FLOOR/RECEIVER/court-east/6000.0": null,
+                      "FLOOR/RECEIVER/court-east/8082.5": null,
+                      "FLOOR/RECEIVER/court-north/3917.5": null,
+                      "FLOOR/RECEIVER/court-north/4377.5": null,
+                      "FLOOR/RECEIVER/court-north/7622.5": null,
+                      "FLOOR/RECEIVER/court-north/8082.5": null,
+                      "FLOOR/RECEIVER/court-south/3917.5": null,
+                      "FLOOR/RECEIVER/court-south/4785": null,
+                      "FLOOR/RECEIVER/court-south/7215": null,
+                      "FLOOR/RECEIVER/court-south/8082.5": null,
+                      "FLOOR/RECEIVER/court-west/3917.5": null,
+                      "FLOOR/RECEIVER/court-west/6000.0": null,
+                      "FLOOR/RECEIVER/court-west/8082.5": null,
+                      "FLOOR/RECEIVER/outer-east/3100.0": null,
+                      "FLOOR/RECEIVER/outer-east/5786.5": null,
+                      "FLOOR/RECEIVER/outer-east/8613.5": null,
+                      "FLOOR/RECEIVER/outer-north/2825.0": null,
+                      "FLOOR/RECEIVER/outer-north/4377.5": null,
+                      "FLOOR/RECEIVER/outer-north/7622.5": null,
+                      "FLOOR/RECEIVER/outer-north/9175.0": null,
+                      "FLOOR/RECEIVER/outer-south/2850.0": null,
+                      "FLOOR/RECEIVER/outer-south/4750.0": null,
+                      "FLOOR/RECEIVER/outer-south/7250.0": null,
+                      "FLOOR/RECEIVER/outer-south/9150.0": null,
+                      "FLOOR/RECEIVER/outer-west/3200.0": null,
+                      "FLOOR/RECEIVER/outer-west/6000.0": null,
+                      "FLOOR/RECEIVER/outer-west/8800.0": null
+                    }
+                  },
+                  "use": "bounded-diaphragm-comparison"
+                },
+                "geometry": {
+                  "outerUpstandDepthMm": 750,
+                  "courtUpstandDepthMm": 650
+                },
+                "portalDPCNormalMode": "compression",
+                "portalDPCNormalIntegration": "exact-active-patch",
+                "portalDPCQuadratureOrder": 8,
+                "portalDPCNormalSubdivisions": 4,
+                "portalDPCInsetMm": 0,
+                "floorBoundary": "passive-floor-receiving-local-portal-challenges",
+                "northUnion": "full-3D-upstand-owns-central-north-band-material",
+                "use": "unqualified-eight-path-joined-comparison"
+              },
+              "coreAxialWidthMm": 290,
+              "northUpstandWidthMm": 290,
+              "finishedAxialWidthMm": 775,
+              "mineralFaceLiningMm": 40,
+              "boundary": {
+                "kind": "native-floor-and-actual-open-north-portal-replacement",
+                "physicalGFactor": 1.35,
+                "includeExternalGMAXQ": false
+              },
+              "courtyardPressure": null,
+              "reinforcement": "separate-worked-cage-proof-required",
+              "use": "unqualified-source-loaded-RC-house-subsystem"
+            },
+            "jointMode": "finite-RC-20mm-former-DPC-continuity-diagnostic",
+            "waterControl": "coordinate-defined-metal-puddle-and-sealed-rod-concept-unqualified",
+            "barGeometry": {
+              "diameterMm": 12,
+              "nominalCoverMm": 45,
+              "minimumCoverMm": 40,
+              "roundedLinkBarFaceMm": 69
+            },
+            "use": "unqualified-continuous-RC-structural-replacement"
+          },
+          "plateLaw": {
+            "elasticModulusMPa": 33000,
+            "poissonRatio": 0.2,
+            "thicknessMm": 200,
+            "flexuralFactor": 0.25,
+            "shearFactor": 0.5,
+            "unitWeightKNPerM3": 27
+          },
+          "bearingLaw": {
+            "masonryModulusMPa": 1000,
+            "jointNormalComplianceMmPerMPa": 0.01
+          },
+          "maxPitchMm": 500,
+          "bearingQuadratureOrder": 4,
+          "freshUniformLiveKPa": 2,
+          "geometryPolicy": "actual-source-voids-and-service-envelopes-plus-slab-band-union-with-withheld-wet-domain",
+          "supportPolicy": "finite-clear-core-vertical-compression-only",
+          "use": "unqualified-vertical-floor-gravity-comparison"
+        },
+        "masonrySeatProjectionMm": 180,
+        "masonryUnitWeightKNM3": 20,
+        "abutmentSlices": 12,
+        "foundationWeight": {
+          "unitWeightKNPerM3": 25,
+          "gravityFactor": 1
+        },
+        "courtCornerClosure": {
+          "mode": "source-sw-formed-quarter-node-comparison"
+        },
+        "floorReinforcement": {
+          "schema": "str-floor-reinforcement-settings/1",
+          "barDiameterMm": 16,
+          "pitchMm": 80,
+          "mainBarNominalCoverMm": 50,
+          "minimumCoverMm": 40,
+          "cageSettingToleranceMm": 5,
+          "independentBarToleranceMm": 5,
+          "minimumIndependentClearMm": 21,
+          "steelYieldMPa": 434.7826086956522,
+          "strengthSteelFraction": 0.92,
+          "bondMPa": 2.0999999999999996,
+          "concreteCompressionMPa": 17,
+          "mandrelMm": 160,
+          "leverArmFactor": 0.9,
+          "comparisonDeeperSectionMm": 320,
+          "lapMultiplier": 1.5,
+          "use": "unqualified-conventional-section-and-anchorage-comparison"
+        },
+        "lowerCoreBodies": {
+          "masonryUnitWeightKNPerM3": 20
+        },
+        "lowerLWeight": {
+          "unitWeightKNPerM3": 25
+        },
+        "straightFrameCage": {
+          "schema": "str-straight-frame-six-bar-settings/1",
+          "postBarMm": 16,
+          "beamBarMm": 10,
+          "lowerWingBarMm": 16,
+          "postTopEndInsetMm": 59,
+          "lowerWingEndZMm": 2250,
+          "wingNormalOffsetMm": 70,
+          "wingInnerFaceInsetMm": 85,
+          "capPostEndLevelsZMm": [
+            -680,
+            -600
+          ],
+          "capWingEndZMm": -680,
+          "beamReturnLegWestXMm": {
+            "top": 4380,
+            "bottom": 4440
+          },
+          "capMatEWFrameOffsetsMm": [
+            -170,
+            0,
+            170
+          ],
+          "headProduct": "Leviat Ancon TTH16",
+          "headDiameterMm": 50,
+          "headLengthMm": 33,
+          "headTorqueNm": 110
+        },
+        "use": "unqualified-separate-masonry-and-straight-RC-frame",
+        "roofCoupling": null
+      },
+      "seats": [
+        {
+          "id": "ROOF/FLOOR/332.5,3800",
+          "xyMm": [
+            332.5,
+            3800
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/332.5,6000",
+          "xyMm": [
+            332.5,
+            6000
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/332.5,8200",
+          "xyMm": [
+            332.5,
+            8200
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/3917.5,3917.5",
+          "xyMm": [
+            4050,
+            3917.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/3917.5,6000",
+          "xyMm": [
+            3917.5,
+            6000
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/3917.5,8082.5",
+          "xyMm": [
+            4050,
+            8082.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/4700,332.5",
+          "xyMm": [
+            4700,
+            332.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/4700,11667.5",
+          "xyMm": [
+            4500,
+            11667.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/5925,8082.5",
+          "xyMm": [
+            5925,
+            8082.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/6000,3917.5",
+          "xyMm": [
+            6000,
+            3917.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/7300,332.5",
+          "xyMm": [
+            7300,
+            332.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/7300,11667.5",
+          "xyMm": [
+            7300,
+            11667.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/8082.5,3917.5",
+          "xyMm": [
+            7950,
+            3917.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/8082.5,6000",
+          "xyMm": [
+            8082.5,
+            6000
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/8082.5,8082.5",
+          "xyMm": [
+            7950,
+            8082.5
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/11667.5,3800",
+          "xyMm": [
+            11667.5,
+            3800
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/11667.5,6000",
+          "xyMm": [
+            11667.5,
+            6100
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        },
+        {
+          "id": "ROOF/FLOOR/11667.5,8200",
+          "xyMm": [
+            11667.5,
+            8200
+          ],
+          "padWidthMm": 100,
+          "settingToleranceMm": 10
+        }
+      ],
+      "roofControls": {
+        "schema": "str-roof-floor-coupling-settings/1",
+        "upperFrameLaw": {
+          "mode": "authored-linear-comparison",
+          "elasticModulusMPa": 33000,
+          "poissonRatio": 0.2,
+          "flexuralFactor": 0.25,
+          "torsionFactor": 0.25,
+          "shearAreaFactor": 0.5
+        },
+        "upperUnitWeightKNPerM3": 25,
+        "ringPlanEIRatio": 1,
+        "ridgeJointKRatio": 1,
+        "roofWindFactor": 1,
+        "roofSteelGravity": {
+          "unitWeightKNPerM3": 78.5
+        },
+        "roofSurfacePressure": null,
+        "use": "unqualified-source0-roof-P2-and-crown-coupling"
+      },
+      "masonryUnitWeightKNPerM3": 20,
+      "masonryModulusMPa": 3000,
+      "jointNormalComplianceMmPerMPa": 0.1,
+      "padThicknessMm": 10,
+      "padUnitWeightKNPerM3": 78.5,
+      "use": "unselected-upper-clear-masonry-and-axial-roof-seat-comparison"
+    },
+    "thicknessMm": 200,
+    "wetSupport": {
+      "beamWidthMm": 250,
+      "beamDepthMm": 350,
+      "beamAxisXMm": 2902.5,
+      "beamSouthEndYMm": 8782.5,
+      "beamNorthEndYMm": 11737.5,
+      "beamTopZMm": 3370,
+      "receiverRectanglesXYMm": [
+        [
+          2772.5,
+          8627.5,
+          3032.5,
+          9077.5
+        ],
+        [
+          2772.5,
+          11287.5,
+          3032.5,
+          11737.5
+        ]
+      ],
+      "padCentreOffsetsYMm": [
+        160,
+        0
+      ],
+      "padWidthMm": 220,
+      "padLengthMm": 100,
+      "padThicknessMm": 10,
+      "combinedRelativePlacementToleranceMm": 10,
+      "bearingQuadratureOrder": 8,
+      "jointNormalComplianceMmPerMPa": 0.1,
+      "padUnitWeightKNPerM3": 78.5,
+      "concreteUnitWeightKNPerM3": 25,
+      "maxBeamPitchMm": 500,
+      "scope": "unselected-finite-gravity-support-no-friction-or-moment-frame-credit"
+    },
+    "use": "unselected-source0-section-replacement-with-fixed-origin-load-controls"
+  },
+  "commonWetBeamStationsYMm": [
+    8782.5,
+    8852.5,
+    9012.5,
+    9052.5,
+    9252.5,
+    9397.5,
+    9507.5,
+    9652.5,
+    9869.5,
+    10014.166666666666,
+    10086.5,
+    10303.5,
+    10375.833333333334,
+    10520.5,
+    10737.5,
+    10917.5,
+    11097.5,
+    11257.5,
+    11390,
+    11512.5,
+    11522.5,
+    11537.5,
+    11597.5,
+    11667.5,
+    11737.5
+  ],
+  "ordinary500Control": {
+    "caseId": "wet-floor-mesh-500",
+    "fullResultSHA256": "621d8bb2f5636d4cc9b6279fb8c976048226ebd5d12aa73a2a285891ea288702",
+    "heads": [
+      {
+        "id": "P01",
+        "reactionKN_KNm": [
+          -105.54311417035527,
+          -78.17208666470393,
+          284.4293610125984,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P02",
+        "reactionKN_KNm": [
+          95.9425250331278,
+          2.6293747957783618,
+          -25.504881850187406,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P03",
+        "reactionKN_KNm": [
+          0.13043039073303397,
+          74.6740311186805,
+          -15.399840613496913,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P04",
+        "reactionKN_KNm": [
+          -470.84038676719547,
+          -305.98953758723536,
+          84.06959827339112,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P05",
+        "reactionKN_KNm": [
+          277.26475983681354,
+          2.431429939253185,
+          135.46456718419512,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P06",
+        "reactionKN_KNm": [
+          -0.5965143288635559,
+          213.71238312173537,
+          -75.62653318239947,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P07",
+        "reactionKN_KNm": [
+          -244.4779495392994,
+          -433.7408361709855,
+          93.39356996006998,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P08",
+        "reactionKN_KNm": [
+          183.11428927059399,
+          6.2838631952369415,
+          -64.54262819168866,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P09",
+        "reactionKN_KNm": [
+          5.689570600742263,
+          259.2687198859987,
+          161.32828190984722,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P10",
+        "reactionKN_KNm": [
+          -155.06141663196294,
+          -203.91783258629417,
+          -66.99388300654962,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P11",
+        "reactionKN_KNm": [
+          132.60972872426788,
+          2.3420227239986513,
+          64.34525629724507,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P12",
+        "reactionKN_KNm": [
+          -2.3181304758567713,
+          73.20657323917268,
+          153.52791022111512,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P13",
+        "reactionKN_KNm": [
+          40.95304735551063,
+          36.2604764556539,
+          104.330909527747,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P14",
+        "reactionKN_KNm": [
+          17.465262834945133,
+          64.13935900205944,
+          37.79777387419427,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P15",
+        "reactionKN_KNm": [
+          -0.615410693023102,
+          29.708950982116235,
+          74.49812588110048,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P16",
+        "reactionKN_KNm": [
+          53.196235653238894,
+          107.21505691603362,
+          152.47396322223852,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P17",
+        "reactionKN_KNm": [
+          -34.48353866158007,
+          84.10554089114257,
+          95.0673734109148,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P18",
+        "reactionKN_KNm": [
+          -62.552345082911486,
+          4.396725447686364,
+          124.31508344346929,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P19",
+        "reactionKN_KNm": [
+          -45.22148462958775,
+          188.5165667649917,
+          151.39797326360318,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P20",
+        "reactionKN_KNm": [
+          31.48802268411538,
+          -0.8558221882052373,
+          33.26465375026541,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P21",
+        "reactionKN_KNm": [
+          53.879005901063884,
+          4.120240955781841,
+          48.45550747525681,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P22",
+        "reactionKN_KNm": [
+          60.374057085451,
+          56.5333391280734,
+          108.07115615222459,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P23",
+        "reactionKN_KNm": [
+          120.82909996261846,
+          44.63789889289335,
+          141.38734450005518,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P24",
+        "reactionKN_KNm": [
+          104.13820032802306,
+          -30.100442265781457,
+          43.70848569494868,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P25",
+        "reactionKN_KNm": [
+          0.6760240383854885,
+          -53.00807735545077,
+          92.55538892166598,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P26",
+        "reactionKN_KNm": [
+          -37.74511868933021,
+          -53.42791303345122,
+          159.1241123759781,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P27",
+        "reactionKN_KNm": [
+          82.17493052738561,
+          -2.142337250771604,
+          56.83176473506495,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P28",
+        "reactionKN_KNm": [
+          -5.669735707440655,
+          0.6841071607388205,
+          121.0309640924101,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P29",
+        "reactionKN_KNm": [
+          -9.751627722396606,
+          56.39591404290106,
+          85.132040767936,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P30",
+        "reactionKN_KNm": [
+          -50.627794276060015,
+          9.201232992953297,
+          257.44115519728246,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P31",
+        "reactionKN_KNm": [
+          11.808320261235359,
+          52.49147551176207,
+          103.18344346531823,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P32",
+        "reactionKN_KNm": [
+          -1.5964844069793367,
+          -6.121210700256739,
+          54.19228709269864,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P33",
+        "reactionKN_KNm": [
+          -0.04012705184338905,
+          14.558410735496786,
+          33.46624394189524,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P34",
+        "reactionKN_KNm": [
+          24.46975500346195,
+          -5.553096801466662,
+          56.69369770025351,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P35",
+        "reactionKN_KNm": [
+          2.173076282167529,
+          23.38117846379505,
+          70.04963590227166,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P36",
+        "reactionKN_KNm": [
+          0.5689000679146142,
+          3.4152702140366316,
+          36.8771365231114,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P37",
+        "reactionKN_KNm": [
+          13.724325971831671,
+          -18.64361211525786,
+          -16.956032550666038,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P38",
+        "reactionKN_KNm": [
+          -14.91752045674119,
+          -1.0299856235651874,
+          52.42119546187886,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P39",
+        "reactionKN_KNm": [
+          4.994119621804927,
+          0.6506821327724572,
+          10.974233977708915,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P40",
+        "reactionKN_KNm": [
+          5.784946202050965,
+          0.10437977239097229,
+          37.860248937990235,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P41",
+        "reactionKN_KNm": [
+          18.40979410507525,
+          -63.00293442758465,
+          141.63296219725208,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P42",
+        "reactionKN_KNm": [
+          11.825524558386231,
+          14.035983471957872,
+          115.43601185003877,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P43",
+        "reactionKN_KNm": [
+          59.92740295035378,
+          -73.5080032286025,
+          138.02321780668314,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P44",
+        "reactionKN_KNm": [
+          80.53041876731197,
+          100.78646513846502,
+          175.57036606960804,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P45",
+        "reactionKN_KNm": [
+          -30.342321489866244,
+          17.956959664536555,
+          103.42406381349011,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P46",
+        "reactionKN_KNm": [
+          -0.01410940816107259,
+          -24.752307247960147,
+          71.67973756507774,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P47",
+        "reactionKN_KNm": [
+          -41.17626341182698,
+          46.326921672623016,
+          141.06074067381547,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P48",
+        "reactionKN_KNm": [
+          -13.184872297023984,
+          2.848435021674539,
+          66.26750176405521,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P49",
+        "reactionKN_KNm": [
+          -2.359747247004687,
+          -7.313221217458257,
+          42.630062043449264,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P50",
+        "reactionKN_KNm": [
+          20.74384325832061,
+          15.057530743632912,
+          48.8933289516429,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P51",
+        "reactionKN_KNm": [
+          -23.411988388526378,
+          -4.9368763930764334,
+          112.75992649443263,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "P52",
+        "reactionKN_KNm": [
+          24.408926683075038,
+          -59.75149389716973,
+          92.73864453883412,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "sectionCuts": {
+      "schema": "str-physical-floor-section-cuts/1",
+      "rawPointEnvelopeKNmPerM": 107.24168245933582,
+      "localStressConvergenceProven": false,
+      "stripResistanceAccepted": false,
+      "cuts": [
+        {
+          "id": "STR/SW/normal-y-450",
+          "normal": "y",
+          "positionMm": 450,
+          "intervalMm": [
+            262.5,
+            3262.5
+          ],
+          "grossWidthMm": 3000,
+          "materialWidthMm": 3000,
+          "gapsMm": [],
+          "signedNormalMomentKNm": 20.56823005701791,
+          "signedTwistingMomentKNm": 9.166830177582797,
+          "absoluteBendingPlusTwistingKNm": 32.70576080675062,
+          "intervals": [
+            {
+              "cellIndex": 3,
+              "intervalMm": [
+                262.5,
+                332.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0,
+                0
+              ],
+              "twistingMomentEndsKNmPerM": [
+                2.586241202503521e-16,
+                -3.1034894430042e-15
+              ],
+              "signedNormalMomentKNm": 0,
+              "signedTwistingMomentKNm": -9.95702862963847e-17,
+              "absoluteBendingPlusTwistingKNm": 1.0096287771311737e-16
+            },
+            {
+              "cellIndex": 61,
+              "intervalMm": [
+                332.5,
+                402.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0,
+                0
+              ],
+              "twistingMomentEndsKNmPerM": [
+                2.586241202503521e-16,
+                -3.1034894430042e-15
+              ],
+              "signedNormalMomentKNm": 0,
+              "signedTwistingMomentKNm": -9.95702862963847e-17,
+              "absoluteBendingPlusTwistingKNm": 1.0096287771311737e-16
+            },
+            {
+              "cellIndex": 119,
+              "intervalMm": [
+                402.5,
+                417.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -0.2521490525341094,
+                -0.6320582215568499
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.33011430515942886,
+                0.3021229362233294
+              ],
+              "signedNormalMomentKNm": -0.006631554555682194,
+              "signedTwistingMomentKNm": 0.004741779310370687,
+              "absoluteBendingPlusTwistingKNm": 0.011373333866052882
+            },
+            {
+              "cellIndex": 177,
+              "intervalMm": [
+                417.5,
+                462.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -0.48101957707813603,
+                -1.3154472942217856
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.19604426855849255,
+                0.26209231879851336
+              ],
+              "signedNormalMomentKNm": -0.04042050460424824,
+              "signedTwistingMomentKNm": 0.010308073215532633,
+              "absoluteBendingPlusTwistingKNm": 0.05072857781978087
+            },
+            {
+              "cellIndex": 215,
+              "intervalMm": [
+                462.5,
+                487.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -1.1624034543470845,
+                -1.4035069438646515
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.21014204994071384,
+                0.3332690472198016
+              ],
+              "signedNormalMomentKNm": -0.032073879977646706,
+              "signedTwistingMomentKNm": 0.006792638714506444,
+              "absoluteBendingPlusTwistingKNm": 0.03886651869215315
+            },
+            {
+              "cellIndex": 253,
+              "intervalMm": [
+                487.5,
+                647.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -1.1400942617328624,
+                1.2027363597995575
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.07634171832799239,
+                1.2853326151660796
+              ],
+              "signedNormalMomentKNm": 0.005011367845335606,
+              "signedTwistingMomentKNm": 0.10893394667952576,
+              "absoluteBendingPlusTwistingKNm": 0.20271416797520636
+            },
+            {
+              "cellIndex": 290,
+              "intervalMm": [
+                647.5,
+                955
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.8931904216264887,
+                12.548653513745624
+              ],
+              "twistingMomentEndsKNmPerM": [
+                1.8695198231989862,
+                5.12935038274064
+              ],
+              "signedNormalMomentKNm": 2.0666835050634624,
+              "signedTwistingMomentKNm": 1.0760762941632176,
+              "absoluteBendingPlusTwistingKNm": 3.1427597992266803
+            },
+            {
+              "cellIndex": 328,
+              "intervalMm": [
+                955,
+                1262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                13.719814639379424,
+                26.845178616330124
+              ],
+              "twistingMomentEndsKNmPerM": [
+                6.672709927397611,
+                10.035239491015947
+              ],
+              "signedNormalMomentKNm": 6.236867713065343,
+              "signedTwistingMomentKNm": 2.5688472230810846,
+              "absoluteBendingPlusTwistingKNm": 8.805714936146428
+            },
+            {
+              "cellIndex": 366,
+              "intervalMm": [
+                1262.5,
+                1537.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                32.11529485384071,
+                14.812151701784057
+              ],
+              "twistingMomentEndsKNmPerM": [
+                18.6459519460815,
+                13.873790497991584
+              ],
+              "signedNormalMomentKNm": 6.452523901398406,
+              "signedTwistingMomentKNm": 4.4714645860600495,
+              "absoluteBendingPlusTwistingKNm": 10.923988487458455
+            },
+            {
+              "cellIndex": 404,
+              "intervalMm": [
+                1537.5,
+                1812.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                11.590899012919595,
+                7.602424405888115
+              ],
+              "twistingMomentEndsKNmPerM": [
+                6.678445362754032,
+                5.098242549174733
+              ],
+              "signedNormalMomentKNm": 2.63908197008606,
+              "signedTwistingMomentKNm": 1.6192945878902052,
+              "absoluteBendingPlusTwistingKNm": 4.258376557976265
+            },
+            {
+              "cellIndex": 442,
+              "intervalMm": [
+                1812.5,
+                2067.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                6.306017214424765,
+                4.56453804630484
+              ],
+              "twistingMomentEndsKNmPerM": [
+                3.0520509236383697,
+                1.7226101621114314
+              ],
+              "signedNormalMomentKNm": 1.3859957957430247,
+              "signedTwistingMomentKNm": 0.6087692884330996,
+              "absoluteBendingPlusTwistingKNm": 1.9947650841761244
+            },
+            {
+              "cellIndex": 477,
+              "intervalMm": [
+                2067.5,
+                2177.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                3.6959577212930688,
+                3.387893500636467
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.6571624425470121,
+                0.3067790598830674
+              ],
+              "signedNormalMomentKNm": 0.3896118172061244,
+              "signedTwistingMomentKNm": 0.05301678263365437,
+              "absoluteBendingPlusTwistingKNm": 0.4426285998397788
+            },
+            {
+              "cellIndex": 512,
+              "intervalMm": [
+                2177.5,
+                2212.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                3.0894123679188477,
+                3.0142579691263243
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.046593503535697176,
+                -0.0428202841049032
+              ],
+              "signedNormalMomentKNm": 0.10681423089829051,
+              "signedTwistingMomentKNm": 0.00006603134003889463,
+              "absoluteBendingPlusTwistingKNm": 0.10759799478576174
+            },
+            {
+              "cellIndex": 547,
+              "intervalMm": [
+                2212.5,
+                2495
+              ],
+              "normalMomentEndsKNmPerM": [
+                2.554490621177167,
+                2.114742384473699
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -0.4108165820645908,
+                -0.9135506341637722
+              ],
+              "signedNormalMomentKNm": 0.6595291620481849,
+              "signedTwistingMomentKNm": -0.18706686929225627,
+              "absoluteBendingPlusTwistingKNm": 0.8465960313404411
+            },
+            {
+              "cellIndex": 585,
+              "intervalMm": [
+                2495,
+                2777.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.4759550634748198,
+                1.202662365018681
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.2953199035527623,
+                -1.487524718453773
+              ],
+              "signedNormalMomentKNm": 0.3783547117747069,
+              "signedTwistingMomentKNm": -0.39307680285842306,
+              "absoluteBendingPlusTwistingKNm": 0.77143151463313
+            },
+            {
+              "cellIndex": 623,
+              "intervalMm": [
+                2777.5,
+                2817.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.955327161734847,
+                0.9246817494901234
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.597069615366329,
+                -1.6089893461056728
+              ],
+              "signedNormalMomentKNm": 0.0376001782244994,
+              "signedTwistingMomentKNm": -0.06412117922944004,
+              "absoluteBendingPlusTwistingKNm": 0.10172135745393944
+            },
+            {
+              "cellIndex": 646,
+              "intervalMm": [
+                2817.5,
+                2902.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.8659094278718462,
+                0.8071421195782695
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.6331420215955725,
+                -1.6488274512335754
+              ],
+              "signedNormalMomentKNm": 0.07110469076662992,
+              "signedTwistingMomentKNm": -0.1394837025952388,
+              "absoluteBendingPlusTwistingKNm": 0.21058839336186871
+            },
+            {
+              "cellIndex": 689,
+              "intervalMm": [
+                2902.5,
+                2917.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.761894737017737,
+                0.7523261525273234
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.6587137761114923,
+                -1.6599693527571886
+              ],
+              "signedNormalMomentKNm": 0.011356656671587953,
+              "signedTwistingMomentKNm": -0.024890123466515108,
+              "absoluteBendingPlusTwistingKNm": 0.03624678013810306
+            },
+            {
+              "cellIndex": 732,
+              "intervalMm": [
+                2917.5,
+                3027.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.7058427584274266,
+                0.6436984394440944
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.6667393836818514,
+                -1.6585448713580395
+              ],
+              "signedNormalMomentKNm": 0.07422476588293365,
+              "signedTwistingMomentKNm": -0.182890634027194,
+              "absoluteBendingPlusTwistingKNm": 0.25711539991012766
+            },
+            {
+              "cellIndex": 775,
+              "intervalMm": [
+                3027.5,
+                3262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.6351464735691954,
+                0.49332611775759017
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.6013761024918731,
+                -1.547149365332989
+              ],
+              "signedNormalMomentKNm": 0.1325955294808973,
+              "signedTwistingMomentKNm": -0.3699517424694213,
+              "absoluteBendingPlusTwistingKNm": 0.5025472719503186
+            }
+          ]
+        },
+        {
+          "id": "STR/SW/normal-y-650",
+          "normal": "y",
+          "positionMm": 650,
+          "intervalMm": [
+            262.5,
+            3262.5
+          ],
+          "grossWidthMm": 3000,
+          "materialWidthMm": 3000,
+          "gapsMm": [],
+          "signedNormalMomentKNm": 20.4891854720719,
+          "signedTwistingMomentKNm": 9.26570336584503,
+          "absoluteBendingPlusTwistingKNm": 32.97759731965436,
+          "intervals": [
+            {
+              "cellIndex": 3,
+              "intervalMm": [
+                262.5,
+                332.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0,
+                0
+              ],
+              "twistingMomentEndsKNmPerM": [
+                1.850157167944813e-15,
+                -1.5119563953097396e-15
+              ],
+              "signedNormalMomentKNm": 0,
+              "signedTwistingMomentKNm": 1.1837027042227564e-17,
+              "absoluteBendingPlusTwistingKNm": 5.943234078807262e-17
+            },
+            {
+              "cellIndex": 61,
+              "intervalMm": [
+                332.5,
+                402.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0,
+                0
+              ],
+              "twistingMomentEndsKNmPerM": [
+                1.850157167944813e-15,
+                -1.5119563953097396e-15
+              ],
+              "signedNormalMomentKNm": 0,
+              "signedTwistingMomentKNm": 1.1837027042227564e-17,
+              "absoluteBendingPlusTwistingKNm": 5.943234078807262e-17
+            },
+            {
+              "cellIndex": 119,
+              "intervalMm": [
+                402.5,
+                417.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -0.4387581787747643,
+                -0.8186673477975047
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.696067929628545,
+                -1.724059298564644
+              ],
+              "signedNormalMomentKNm": -0.009430691449292017,
+              "signedTwistingMomentKNm": -0.025650954211448914,
+              "absoluteBendingPlusTwistingKNm": 0.03508164566074093
+            },
+            {
+              "cellIndex": 177,
+              "intervalMm": [
+                417.5,
+                462.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -0.33424613210034954,
+                -1.1686738492439994
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.287382784141315,
+                -1.2213347339013103
+              ],
+              "signedNormalMomentKNm": -0.033815699580247854,
+              "signedTwistingMomentKNm": -0.056446144155959076,
+              "absoluteBendingPlusTwistingKNm": 0.09026184373620694
+            },
+            {
+              "cellIndex": 215,
+              "intervalMm": [
+                462.5,
+                487.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -0.6698954652306555,
+                -0.9109989547482225
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -0.5613891165154937,
+                -0.4382621192363895
+              ],
+              "signedNormalMomentKNm": -0.019761180249735975,
+              "signedTwistingMomentKNm": -0.012495640446898541,
+              "absoluteBendingPlusTwistingKNm": 0.03225682069663452
+            },
+            {
+              "cellIndex": 253,
+              "intervalMm": [
+                487.5,
+                647.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                -0.3844749512090574,
+                1.9583556703233624
+              ],
+              "twistingMomentEndsKNmPerM": [
+                1.2477570290942004,
+                2.4567479259322864
+              ],
+              "signedNormalMomentKNm": 0.1259104575291444,
+              "signedTwistingMomentKNm": 0.296360396402119,
+              "absoluteBendingPlusTwistingKNm": 0.4323660600805167
+            },
+            {
+              "cellIndex": 290,
+              "intervalMm": [
+                647.5,
+                955
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.9532979206644283,
+                13.608761012783557
+              ],
+              "twistingMomentEndsKNmPerM": [
+                4.901835424400711,
+                8.161665983942367
+              ],
+              "signedNormalMomentKNm": 2.3926665610176276,
+              "signedTwistingMomentKNm": 2.0085133415327485,
+              "absoluteBendingPlusTwistingKNm": 4.401179902550377
+            },
+            {
+              "cellIndex": 328,
+              "intervalMm": [
+                955,
+                1262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                14.813320188523605,
+                27.938684165474307
+              ],
+              "twistingMomentEndsKNmPerM": [
+                10.087438766929493,
+                13.449968330547836
+              ],
+              "signedNormalMomentKNm": 6.573120669427179,
+              "signedTwistingMomentKNm": 3.618876341237139,
+              "absoluteBendingPlusTwistingKNm": 10.191997010664318
+            },
+            {
+              "cellIndex": 366,
+              "intervalMm": [
+                1262.5,
+                1537.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                30.37996341817166,
+                13.076820266114998
+              ],
+              "twistingMomentEndsKNmPerM": [
+                13.612310301846849,
+                8.840148853756926
+              ],
+              "signedNormalMomentKNm": 5.975307756589416,
+              "signedTwistingMomentKNm": 3.0872131338955193,
+              "absoluteBendingPlusTwistingKNm": 9.062520890484935
+            },
+            {
+              "cellIndex": 404,
+              "intervalMm": [
+                1537.5,
+                1812.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                11.016279807981666,
+                7.027805200950189
+              ],
+              "twistingMomentEndsKNmPerM": [
+                5.518161840708515,
+                3.937959027129215
+              ],
+              "signedNormalMomentKNm": 2.4810616887281305,
+              "signedTwistingMomentKNm": 1.300216619327688,
+              "absoluteBendingPlusTwistingKNm": 3.7812783080558185
+            },
+            {
+              "cellIndex": 442,
+              "intervalMm": [
+                1812.5,
+                2067.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                5.784667896178906,
+                4.043188728058981
+              ],
+              "twistingMomentEndsKNmPerM": [
+                2.5057045179536854,
+                1.1762637564267482
+              ],
+              "signedNormalMomentKNm": 1.2530517195903306,
+              "signedTwistingMomentKNm": 0.46945095498350525,
+              "absoluteBendingPlusTwistingKNm": 1.7225026745738359
+            },
+            {
+              "cellIndex": 477,
+              "intervalMm": [
+                2067.5,
+                2177.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                3.3774273734167526,
+                3.069363152760153
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.4331157366149392,
+                0.08273235395099474
+              ],
+              "signedNormalMomentKNm": 0.3545734789397298,
+              "signedTwistingMomentKNm": 0.028371644981126366,
+              "absoluteBendingPlusTwistingKNm": 0.38294512392085617
+            },
+            {
+              "cellIndex": 512,
+              "intervalMm": [
+                2177.5,
+                2212.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                2.8339444032314196,
+                2.7587900044388967
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -0.1251879794186393,
+                -0.2146017670592383
+              ],
+              "signedNormalMomentKNm": 0.09787285213423054,
+              "signedTwistingMomentKNm": -0.005946320563362859,
+              "absoluteBendingPlusTwistingKNm": 0.1038191726975934
+            },
+            {
+              "cellIndex": 547,
+              "intervalMm": [
+                2212.5,
+                2495
+              ],
+              "normalMomentEndsKNmPerM": [
+                2.376531664681883,
+                1.9367834279784146
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -0.5353470561753082,
+                -1.038081108274488
+              ],
+              "signedNormalMomentKNm": 0.6092557568382669,
+              "signedTwistingMomentKNm": -0.2222467282285337,
+              "absoluteBendingPlusTwistingKNm": 0.8315024850668007
+            },
+            {
+              "cellIndex": 585,
+              "intervalMm": [
+                2495,
+                2777.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.4079179608549937,
+                1.1346252623988544
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.372712526124413,
+                -1.5649173410254225
+              ],
+              "signedNormalMomentKNm": 0.359134230284606,
+              "signedTwistingMomentKNm": -0.41494021873491427,
+              "absoluteBendingPlusTwistingKNm": 0.7740744490195203
+            },
+            {
+              "cellIndex": 623,
+              "intervalMm": [
+                2777.5,
+                2817.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.9255278348864845,
+                0.8948824226417608
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.6583604398557776,
+                -1.6702801705951202
+              ],
+              "signedNormalMomentKNm": 0.03640820515056491,
+              "signedTwistingMomentKNm": -0.06657281220901796,
+              "absoluteBendingPlusTwistingKNm": 0.10298101735958287
+            },
+            {
+              "cellIndex": 646,
+              "intervalMm": [
+                2817.5,
+                2902.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.8474559812388996,
+                0.7886886729453231
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.688452429401292,
+                -1.7041378590392955
+              ],
+              "signedNormalMomentKNm": 0.06953614780282946,
+              "signedTwistingMomentKNm": -0.14418508725872498,
+              "absoluteBendingPlusTwistingKNm": 0.21372123506155444
+            },
+            {
+              "cellIndex": 689,
+              "intervalMm": [
+                2902.5,
+                2917.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.7535242260464085,
+                0.7439556415559951
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.7097462267270278,
+                -1.7110018033727303
+              ],
+              "signedNormalMomentKNm": 0.011231099007018026,
+              "signedTwistingMomentKNm": -0.025655610225748183,
+              "absoluteBendingPlusTwistingKNm": 0.03688670923276621
+            },
+            {
+              "cellIndex": 732,
+              "intervalMm": [
+                2917.5,
+                3027.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.7132923150854352,
+                0.6511479961021034
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.711935252033366,
+                -1.7037407397095548
+              ],
+              "signedNormalMomentKNm": 0.07504421711531462,
+              "signedTwistingMomentKNm": -0.18786217954586065,
+              "absoluteBendingPlusTwistingKNm": 0.26290639666117527
+            },
+            {
+              "cellIndex": 775,
+              "intervalMm": [
+                3027.5,
+                3262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.6582216808708482,
+                0.5164013250592431
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.6496553725553975,
+                -1.5954286353965141
+              ],
+              "signedNormalMomentKNm": 0.1380182031967857,
+              "signedTwistingMomentKNm": -0.38129737093434957,
+              "absoluteBendingPlusTwistingKNm": 0.5193155741311353
+            }
+          ]
+        },
+        {
+          "id": "STR/SW/normal-y-1300",
+          "normal": "y",
+          "positionMm": 1300,
+          "intervalMm": [
+            262.5,
+            3262.5
+          ],
+          "grossWidthMm": 3000,
+          "materialWidthMm": 3000,
+          "gapsMm": [],
+          "signedNormalMomentKNm": 28.851951932179514,
+          "signedTwistingMomentKNm": 7.704268491681254,
+          "absoluteBendingPlusTwistingKNm": 42.8372210474496,
+          "intervals": [
+            {
+              "cellIndex": 5,
+              "intervalMm": [
+                262.5,
+                332.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                31.122382265011975,
+                31.55341824447546
+              ],
+              "twistingMomentEndsKNmPerM": [
+                10.795894831231339,
+                10.556267605484987
+              ],
+              "signedNormalMomentKNm": 2.19365301783206,
+              "signedTwistingMomentKNm": 0.7473256852850715,
+              "absoluteBendingPlusTwistingKNm": 2.9409787031171315
+            },
+            {
+              "cellIndex": 63,
+              "intervalMm": [
+                332.5,
+                402.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                31.646964269870697,
+                34.582934914098175
+              ],
+              "twistingMomentEndsKNmPerM": [
+                11.093039319362983,
+                11.202650588425485
+              ],
+              "signedNormalMomentKNm": 2.3180464714389104,
+              "signedTwistingMomentKNm": 0.7803491467725965,
+              "absoluteBendingPlusTwistingKNm": 3.098395618211507
+            },
+            {
+              "cellIndex": 121,
+              "intervalMm": [
+                402.5,
+                417.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                46.229627662241796,
+                44.36644474486996
+              ],
+              "twistingMomentEndsKNmPerM": [
+                31.751671901323213,
+                30.7673503057539
+              ],
+              "signedNormalMomentKNm": 0.6794705430533382,
+              "signedTwistingMomentKNm": 0.4688926665530783,
+              "absoluteBendingPlusTwistingKNm": 1.1483632096064165
+            },
+            {
+              "cellIndex": 179,
+              "intervalMm": [
+                417.5,
+                462.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                42.382411701014874,
+                38.569763397352034
+              ],
+              "twistingMomentEndsKNmPerM": [
+                25.199822799244064,
+                22.911740502819
+              ],
+              "signedNormalMomentKNm": 1.8214239397132554,
+              "signedTwistingMomentKNm": 1.082510174296419,
+              "absoluteBendingPlusTwistingKNm": 2.903934114009674
+            },
+            {
+              "cellIndex": 217,
+              "intervalMm": [
+                462.5,
+                487.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                36.51064820318246,
+                35.05342894294894
+              ],
+              "twistingMomentEndsKNmPerM": [
+                19.116627422089604,
+                18.21525429196352
+              ],
+              "signedNormalMomentKNm": 0.8945509643266427,
+              "signedTwistingMomentKNm": 0.4666485214256641,
+              "absoluteBendingPlusTwistingKNm": 1.3611994857523069
+            },
+            {
+              "cellIndex": 255,
+              "intervalMm": [
+                487.5,
+                647.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                32.106707178684,
+                25.93988709580374
+              ],
+              "twistingMomentEndsKNmPerM": [
+                14.52074354109641,
+                11.74240381199727
+              ],
+              "signedNormalMomentKNm": 4.643727541959019,
+              "signedTwistingMomentKNm": 2.1010517882474944,
+              "absoluteBendingPlusTwistingKNm": 6.744779330206514
+            },
+            {
+              "cellIndex": 292,
+              "intervalMm": [
+                647.5,
+                955
+              ],
+              "normalMomentEndsKNmPerM": [
+                23.28106230581838,
+                14.548612208414614
+              ],
+              "twistingMomentEndsKNmPerM": [
+                9.08155782155386,
+                7.879332658030455
+              ],
+              "signedNormalMomentKNm": 5.816312456563322,
+              "signedTwistingMomentKNm": 2.6077369112360884,
+              "absoluteBendingPlusTwistingKNm": 8.42404936779941
+            },
+            {
+              "cellIndex": 330,
+              "intervalMm": [
+                955,
+                1262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                13.760811907213451,
+                10.53702878457958
+              ],
+              "twistingMomentEndsKNmPerM": [
+                5.02035884846627,
+                4.259461058153719
+              ],
+              "signedNormalMomentKNm": 3.7357930063631786,
+              "signedTwistingMomentKNm": 1.4267723106428232,
+              "absoluteBendingPlusTwistingKNm": 5.162565317006002
+            },
+            {
+              "cellIndex": 368,
+              "intervalMm": [
+                1262.5,
+                1537.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                10.5314416245151,
+                5.641556641852816
+              ],
+              "twistingMomentEndsKNmPerM": [
+                4.405083051263651,
+                3.3757614334709345
+              ],
+              "signedNormalMomentKNm": 2.2237872616255885,
+              "signedTwistingMomentKNm": 1.0698661166510057,
+              "absoluteBendingPlusTwistingKNm": 3.293653378276594
+            },
+            {
+              "cellIndex": 406,
+              "intervalMm": [
+                1537.5,
+                1812.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                5.464597551365874,
+                4.606365531279624
+              ],
+              "twistingMomentEndsKNmPerM": [
+                0.8711396055053374,
+                -0.24348990397240697
+              ],
+              "signedNormalMomentKNm": 1.384757423863756,
+              "signedTwistingMomentKNm": 0.08630183396077794,
+              "absoluteBendingPlusTwistingKNm": 1.4856865546338338
+            },
+            {
+              "cellIndex": 444,
+              "intervalMm": [
+                1812.5,
+                2067.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                4.044816431870448,
+                3.6739620760239395
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.1687081224615703,
+                -1.7576118036938762
+              ],
+              "signedNormalMomentKNm": 0.9841442597565344,
+              "signedTwistingMomentKNm": -0.3731057905848194,
+              "absoluteBendingPlusTwistingKNm": 1.3572500503413538
+            },
+            {
+              "cellIndex": 479,
+              "intervalMm": [
+                2067.5,
+                2177.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                3.2303856695748334,
+                3.0275922694879287
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.0445730080921867,
+                -2.153981557536708
+              ],
+              "signedNormalMomentKNm": 0.3441887866484519,
+              "signedTwistingMomentKNm": -0.2309205011095892,
+              "absoluteBendingPlusTwistingKNm": 0.5751092877580412
+            },
+            {
+              "cellIndex": 514,
+              "intervalMm": [
+                2177.5,
+                2212.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                2.8989829738407473,
+                2.8309989618522096
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.2158034611462463,
+                -2.242638599825191
+              ],
+              "signedNormalMomentKNm": 0.10027468387462675,
+              "signedTwistingMomentKNm": -0.07802273606700016,
+              "absoluteBendingPlusTwistingKNm": 0.1782974199416269
+            },
+            {
+              "cellIndex": 549,
+              "intervalMm": [
+                2212.5,
+                2495
+              ],
+              "normalMomentEndsKNmPerM": [
+                2.6340201450975163,
+                2.113135740633557
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.3418324459340623,
+                -2.468799010470751
+              ],
+              "signedNormalMomentKNm": 0.670535768859514,
+              "signedTwistingMomentKNm": -0.6795016932171798,
+              "absoluteBendingPlusTwistingKNm": 1.3500374620766937
+            },
+            {
+              "cellIndex": 587,
+              "intervalMm": [
+                2495,
+                2777.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.8541597280967708,
+                1.4515537946951733
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.5518039856672434,
+                -2.5235509482201537
+              ],
+              "signedNormalMomentKNm": 0.46693203509436204,
+              "signedTwistingMomentKNm": -0.7168938844115947,
+              "absoluteBendingPlusTwistingKNm": 1.1838259195059568
+            },
+            {
+              "cellIndex": 625,
+              "intervalMm": [
+                2777.5,
+                2817.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.3583563212170213,
+                1.3117170096709068
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.5143698043636133,
+                -2.498621701143529
+              ],
+              "signedNormalMomentKNm": 0.05340146661775856,
+              "signedTwistingMomentKNm": -0.10025983011014285,
+              "absoluteBendingPlusTwistingKNm": 0.1536612967279014
+            },
+            {
+              "cellIndex": 648,
+              "intervalMm": [
+                2817.5,
+                2902.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.2994415149245835,
+                1.2090318774426043
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.4826337114780714,
+                -2.439739051566203
+              ],
+              "signedNormalMomentKNm": 0.1066101191756055,
+              "signedTwistingMomentKNm": -0.20920084242938167,
+              "absoluteBendingPlusTwistingKNm": 0.3158109616049872
+            },
+            {
+              "cellIndex": 691,
+              "intervalMm": [
+                2902.5,
+                2917.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.2015859745510085,
+                1.1868084672483348
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.418541518000336,
+                -2.409607627121065
+              ],
+              "signedNormalMomentKNm": 0.017912958313495073,
+              "signedTwistingMomentKNm": -0.03621111858841051,
+              "absoluteBendingPlusTwistingKNm": 0.054124076901905585
+            },
+            {
+              "cellIndex": 734,
+              "intervalMm": [
+                2917.5,
+                3027.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.1880121054219475,
+                1.092060349318808
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.3701703714502127,
+                -2.290668292450317
+              ],
+              "signedNormalMomentKNm": 0.12540398501074154,
+              "signedTwistingMomentKNm": -0.2563461265145291,
+              "absoluteBendingPlusTwistingKNm": 0.3817501115252706
+            },
+            {
+              "cellIndex": 777,
+              "intervalMm": [
+                3027.5,
+                3262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                1.1891642793990997,
+                1.1174335256166885
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -2.065619155167405,
+                -1.7873522521272234
+              ],
+              "signedNormalMomentKNm": 0.2710252420893551,
+              "signedTwistingMomentKNm": -0.45272414035711883,
+              "absoluteBendingPlusTwistingKNm": 0.7237493824464739
+            }
+          ]
+        },
+        {
+          "id": "STR/SW/normal-x-1450",
+          "normal": "x",
+          "positionMm": 1450,
+          "intervalMm": [
+            262.5,
+            2262.5
+          ],
+          "grossWidthMm": 2000,
+          "materialWidthMm": 2000,
+          "gapsMm": [],
+          "signedNormalMomentKNm": 25.643120828058546,
+          "signedTwistingMomentKNm": 9.421205960669152,
+          "absoluteBendingPlusTwistingKNm": 36.29981169124917,
+          "intervals": [
+            {
+              "cellIndex": 363,
+              "intervalMm": [
+                262.5,
+                332.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                31.43430967270321,
+                32.128375415803006
+              ],
+              "twistingMomentEndsKNmPerM": [
+                13.901685856445539,
+                13.53632981537628
+              ],
+              "signedNormalMomentKNm": 2.2246939780977177,
+              "signedTwistingMomentKNm": 0.9603305485137638,
+              "absoluteBendingPlusTwistingKNm": 3.1850245266114814
+            },
+            {
+              "cellIndex": 364,
+              "intervalMm": [
+                332.5,
+                402.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                33.30562048784128,
+                39.52327293348287
+              ],
+              "twistingMomentEndsKNmPerM": [
+                19.454458425242493,
+                19.968112037961824
+              ],
+              "signedNormalMomentKNm": 2.5490112697463454,
+              "signedTwistingMomentKNm": 1.379789966212151,
+              "absoluteBendingPlusTwistingKNm": 3.9288012359584963
+            },
+            {
+              "cellIndex": 365,
+              "intervalMm": [
+                402.5,
+                417.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                42.49200269700027,
+                37.302003195216834
+              ],
+              "twistingMomentEndsKNmPerM": [
+                24.321940753050335,
+                22.486983207250187
+              ],
+              "signedNormalMomentKNm": 0.5984550441916282,
+              "signedTwistingMomentKNm": 0.3510669297022539,
+              "absoluteBendingPlusTwistingKNm": 0.949521973893882
+            },
+            {
+              "cellIndex": 366,
+              "intervalMm": [
+                417.5,
+                840
+              ],
+              "normalMomentEndsKNmPerM": [
+                36.41946842834183,
+                18.09003013908739
+              ],
+              "twistingMomentEndsKNmPerM": [
+                16.210172271390142,
+                5.57660429794443
+              ],
+              "signedNormalMomentKNm": 11.515131572369421,
+              "signedTwistingMomentKNm": 4.602456550271928,
+              "absoluteBendingPlusTwistingKNm": 16.11758812264135
+            },
+            {
+              "cellIndex": 367,
+              "intervalMm": [
+                840,
+                1262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                16.604508389805307,
+                7.809360569736683
+              ],
+              "twistingMomentEndsKNmPerM": [
+                2.8645520880673994,
+                5.0402657803927955
+              ],
+              "signedNormalMomentKNm": 5.157429817703245,
+              "signedTwistingMomentKNm": 1.669892774712216,
+              "absoluteBendingPlusTwistingKNm": 6.827322592415461
+            },
+            {
+              "cellIndex": 368,
+              "intervalMm": [
+                1262.5,
+                1725
+              ],
+              "normalMomentEndsKNmPerM": [
+                7.713450072845546,
+                3.385620543489818
+              ],
+              "twistingMomentEndsKNmPerM": [
+                3.9699938563683763,
+                0.6804348680319442
+              ],
+              "signedNormalMomentKNm": 2.566660080027553,
+              "signedTwistingMomentKNm": 1.0754116425175742,
+              "absoluteBendingPlusTwistingKNm": 3.6420717225451273
+            },
+            {
+              "cellIndex": 369,
+              "intervalMm": [
+                1725,
+                2187.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                2.8826911171867104,
+                1.4019909312755257
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -0.785830843746165,
+                -1.3087000394729609
+              ],
+              "signedNormalMomentKNm": 0.9908327237068921,
+              "signedTwistingMomentKNm": -0.48436026674442295,
+              "absoluteBendingPlusTwistingKNm": 1.475192990451315
+            },
+            {
+              "cellIndex": 370,
+              "intervalMm": [
+                2187.5,
+                2262.5
+              ],
+              "normalMomentEndsKNmPerM": [
+                0.6375811523473935,
+                0.45325464007240124
+              ],
+              "twistingMomentEndsKNmPerM": [
+                -1.7655991995703297,
+                -1.7912590541979543
+              ],
+              "signedNormalMomentKNm": 0.040906342215742304,
+              "signedTwistingMomentKNm": -0.13338218451631065,
+              "absoluteBendingPlusTwistingKNm": 0.17428852673205295
+            }
+          ]
+        }
+      ],
+      "scope": "Exact integrals of the declared element recovery along authored axis-aligned cuts. Tangent is positiveY for normalX and positiveX for normalY; twisting retains the source Mxy sign. Actual gaps remain absent material. No design width, redistribution, joint resistance, anchorage or mesh convergence is inferred."
+    }
+  },
+  "stabilityComparison": {
+    "maximumHeadComponentDifferenceKN_KNm": 0.1,
+    "maximumRelativeCutIntegralDifference": 0.05,
+    "absoluteCutIntegralFloorKNm": 0.1,
+    "scope": "Predeclared numerical stability screens for700to500 and500to250 global response and fixed physical cut integrals. Earlier failed comparisons remain visible. This does not qualify the rigid corner, element peak, local pad, design width or reinforcement."
+  },
+  "candidateAccepted": false
+}

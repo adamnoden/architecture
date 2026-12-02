@@ -5,6 +5,7 @@ import { resolveCurrentDesign, type CurrentDesignResolution } from './resolve.js
 import type { StoreyId } from './snapshot.js'
 import type { InletCoverSources } from './inlet-cover.js'
 import type { runGroundSectionCase } from './structural-ground.js'
+import type {runHouseVerticalProfileCase} from './house-vertical-profile.js'
 
 type Domain = 'plans' | 'occupied-services' | 'selected-water-event'
 type CompileDiagnostic = {
@@ -63,6 +64,14 @@ export function prepareCurrentDesignCompile(input: unknown) {
   }
   return {
     source,
+    readSteelPrecastCase: async () => {
+      const { readSteelPrecastCase } = await import('./structural-steel-precast.js')
+      return readSteelPrecastCase(resolved)
+    },
+    steelPrecastCase: async (input: unknown) => {
+      const { runSteelPrecastCase } = await import('./structural-steel-precast.js')
+      return runSteelPrecastCase(resolved, input)
+    },
     plans: () => compileResolvedPlans(resolved, source),
     structuralBridge: async (trialAxes?: readonly [number, number]) => {
       const { runStructuralBridge } = await import('./structural.js')
@@ -156,6 +165,30 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const { runVerticalRcFloorCase } = await import('./structural-vertical-floor.js')
       return runVerticalRcFloorCase(resolved, input)
     },
+    readMasonryFrameCase: async () => {
+      const { readMasonryFrameCase } = await import('./structural-masonry-frame.js')
+      return readMasonryFrameCase(resolved)
+    },
+    masonryFrameCase: async (input: unknown) => {
+      const { runMasonryFrameCase } = await import('./structural-masonry-frame.js')
+      return runMasonryFrameCase(resolved, input)
+    },
+    readFloorSectionCase: async () => {
+      const { readFloorSectionCase } = await import('./structural-floor-section.js')
+      return readFloorSectionCase(resolved)
+    },
+    floorSectionCase: async (input: unknown) => {
+      const { runFloorSectionCase } = await import('./structural-floor-section.js')
+      return runFloorSectionCase(resolved, input)
+    },
+    readUpperRoofBearingCase: async () => {
+      const { readUpperRoofBearingCase } = await import('./structural-upper-bearing.js')
+      return readUpperRoofBearingCase(resolved)
+    },
+    upperRoofBearingCase: async (input: unknown) => {
+      const { runUpperRoofBearingCase } = await import('./structural-upper-bearing.js')
+      return runUpperRoofBearingCase(resolved, input)
+    },
     joinedRcFloorCase: async (input: unknown) => {
       const { runJoinedRcFloorCase } = await import('./structural-rc-floor.js')
       return runJoinedRcFloorCase(resolved, input)
@@ -224,6 +257,30 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const { runInletRouteCase } = await import('./inlet-route.js')
       return runInletRouteCase(resolved, input)
     },
+    readPlantCarrierCase: async () => {
+      const {readCurrentPlantCarrierCase}=await import('./inlet-plant-carrier.js')
+      return readCurrentPlantCarrierCase(resolved)
+    },
+    plantCarrierCase: async (input:unknown,inletCase?:unknown,ground?:ReturnType<typeof runGroundSectionCase>,profile?:ReturnType<typeof runHouseVerticalProfileCase>) => {
+      const {runCurrentPlantCarrierCase}=await import('./inlet-plant-carrier.js')
+      return runCurrentPlantCarrierCase(resolved,input,inletCase,ground,profile)
+    },
+    readInletSourceEnvelopeCase: async () => {
+      const { readInletSourceEnvelopeCase } = await import('./inlet-source-envelope.js')
+      return readInletSourceEnvelopeCase(resolved)
+    },
+    inletSourceEnvelopeCase: async (input: unknown, ground?: ReturnType<typeof runGroundSectionCase>, profile?:ReturnType<typeof runHouseVerticalProfileCase>) => {
+      const { runInletSourceEnvelopeCase } = await import('./inlet-source-envelope.js')
+      return runInletSourceEnvelopeCase(resolved, input, ground, profile)
+    },
+    readInletCabinetCase: async () => {
+      const { readInletCabinetCase } = await import('./inlet-cabinet-copper.js')
+      return readInletCabinetCase(resolved)
+    },
+    inletCabinetCase: async (input: unknown) => {
+      const { runInletCabinetCase } = await import('./inlet-cabinet-copper.js')
+      return runInletCabinetCase(resolved, input)
+    },
     readInletSillInsertCase: async () => {
       const { readInletSillInsertCase } = await import('./inlet-sill-insert.js')
       return readInletSillInsertCase(resolved)
@@ -278,9 +335,20 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const linings = compileResolvedStudyLinings(resolved, options)
       return { source, linings, detail: drawStudyLiningComparison(linings), elevation: drawStudyPanellingElevation(linings) }
     },
-    studyRoomKit: async (input: unknown) => {
+    studyRoomKit: async (input: unknown, distributedFloorChoices?: unknown) => {
       const { compileStudyRoomKitProjection } = await import('./assemblies/study-room-kit-projection.js')
-      return { source, ...compileStudyRoomKitProjection(resolved, input) }
+      const { readStudyStructuralGeometry } = await import('./assemblies/study-structural-context.js')
+      return { source, ...compileStudyRoomKitProjection(resolved, input, readStudyStructuralGeometry(resolved, distributedFloorChoices)) }
+    },
+    readStudyLightingCase: async () => {
+      const { readStudyLightingReferenceCase } = await import('./assemblies/study-lighting.js')
+      return readStudyLightingReferenceCase()
+    },
+    studyLighting: async (input: unknown, kit: ReturnType<typeof import('./assemblies/study-room-kit-projection.js').compileStudyRoomKitProjection>) => {
+      const { compileStudyLighting } = await import('./assemblies/study-lighting.js')
+      const { drawStudyLightingComparison, drawStudyLightingServiceCorner, drawKitchenLightingCheck, drawStudyLightingRoutes, drawStudyLightingConstruction, drawCommonDepthCornerComparison } = await import('./assemblies/study-lighting-views.js')
+      const lighting = compileStudyLighting(resolved, input, kit)
+      return { lighting, comparisonSvg: drawStudyLightingComparison(lighting), serviceCornerSvg: drawStudyLightingServiceCorner(lighting), kitchenSvg: drawKitchenLightingCheck(lighting), routesSvg: drawStudyLightingRoutes(lighting), constructionSvg: drawStudyLightingConstruction(lighting), commonDepthCornerSvg: drawCommonDepthCornerComparison(lighting) }
     },
     studyDraftRoomKit: async (input: unknown) => {
       const { compileStudyDraftRoomKit } = await import('./assemblies/study-draft-room-kit.js')
@@ -316,11 +384,11 @@ export async function compileCurrentDesignBundle(input: unknown) {
   }
   if (plans.status === 'CANDIDATE_NOMINAL_PLAN_ONLY') {
     return { schema, source: compile.source, plans,
-      occupiedServices: excluded('occupied-services'), selectedWaterEvent: excluded('selected-water-event') }
+      occupiedServices: excluded('occupied-services'), selectedWaterEvent: excluded('selected-water-event'), stairCorrespondence: null }
   }
 
   const [occupiedServices, selectedWaterEvent] = await Promise.all([
     compile.occupiedServices(), compile.selectedWaterEvent(),
   ])
-  return { schema, source: compile.source, plans, occupiedServices, selectedWaterEvent }
+  return { schema, source: compile.source, plans, occupiedServices, selectedWaterEvent, stairCorrespondence: occupiedServices.stairCorrespondence }
 }

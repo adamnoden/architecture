@@ -1,0 +1,154 @@
+{
+  "schema": "str-steel-precast-sources/1",
+  "reviewed": "2026-11-29",
+  "sources": [
+    {
+      "id": "british-steel-uc",
+      "title": "British Steel universal columns, 10 July 2023 datasheet",
+      "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/02/british-steel-universal-columns-datasheet-100723.pdf",
+      "usedFor": "Published dimensions, both second moments, plastic modulus, warping/torsion constants and area for 203x203x60 and 254x254x73 UC (pages 1\u20132). Authored S275 strength remains a comparison; the dimensional table is not an installed material certificate."
+    },
+    {
+      "id": "british-steel-ub",
+      "title": "British Steel universal beams, 19 July 2024 datasheet",
+      "url": "https://www.britishsteel.co.uk/wp-content/uploads/2026/02/british-steel-universal-beams-datasheet-190724.pdf",
+      "usedFor": "Published dimensions, both second moments, plastic modulus, warping/torsion constants and area for 254x146x43, 152x89x16 and 203x102x23 UB (pages 1\u20132). The 305x165x46 UB row also independently corroborates the SCI P360 worked-example properties."
+    },
+    {
+      "id": "bison-hollowcore",
+      "title": "Forterra Bison precast hollowcore and solid floors",
+      "url": "https://www.forterra.co.uk/bison/precast-hollowcore-solid-floors/",
+      "usedFor": "200 mm hollowcore comparison; 75 mm nominal steel bearing, 100 mm nominal masonry bearing; grouted longitudinal joints. Shared narrow masonry bearings and shelf details need additional designed closure/ties. Product load-span examples exclude additional masonry, concentrated loads and holes: they are not the house design."
+    },
+    {
+      "id": "bison-camber",
+      "title": "Hollowcore camber details, 20 November 2017",
+      "url": "https://forterra.cdn.cloud-infra.co.uk/media/2020/12/24140939/hollowcore_camber_details.pdf",
+      "usedFor": "L/300 guide only. Prestress, age and unit length affect camber; it is not a maximum production or installation tolerance. The 20 mm budget is an authored allowance requiring actual supplier acceptance."
+    },
+    {
+      "id": "mpa-supporting-steelwork",
+      "title": "MPA Precast Supporting Steelwork, August 2024",
+      "url": "https://www.mpaprecast.org/MPAPrecast/media/root/Resources/MPA-Precast-Datasheet-Supporting-Steelwork-6pp-DIGITAL-(1).pdf",
+      "usedFor": "Installation can twist steel under one-sided units before joints cure. Erection restraint, support and prop positions must be designed; nominal floor bearing is not beam stability."
+    },
+    {
+      "id": "steel-precast-guidance",
+      "title": "Precast concrete floors in steel framed buildings, June 2018",
+      "url": "https://www.precastfloors.info/Precast/media/BPMediaLibrary/Publications/Precast-Concrete-Floors-In-Steel-Framed-Buildings.pdf?ext=.pdf",
+      "usedFor": "Separate slab, support, diaphragm/tie, erection and beam design duties. Noncomposite beam and grouted-joint assumptions require their own actual details."
+    },
+    {
+      "id": "ad-k-england",
+      "title": "Approved Document K, England, 2013 edition, section 1 and Table 1.1",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996860/Approved_Document_K.pdf",
+      "usedFor": "Private-stair comparison only: rise 150..220 mm, going 220..300 mm, pitch at most 42 degrees and normal 2R+G 550..700 mm. This does not check landings, headroom, guarding, fire strategy or the complete stair."
+    },
+    {
+      "id": "tata-celsius-section-geometry",
+      "title": "Tata Steel Celsius 420 NH technical guide, sectional properties",
+      "url": "https://www.tatasteeluk.com/sites/default/files/pimcore_doc/tata-steel-uk-celsius-420nh-technical-guide-en.pdf",
+      "usedFor": "150x150x6.3 hot-finished SHS geometry only: mass28.1 kg/m, area35.8 cm2, I1223 cm4. No yield, buckling curve, restraint, connection or fire resistance is adopted from this table."
+    },
+    {
+      "id": "bison-hollowcore-2019",
+      "title": "Bison Hollowcore Floors, May 2019, pages 8\u201315",
+      "url": "https://forterra.cdn.cloud-infra.co.uk/media/2020/12/24143031/Bison-Hollowcore-Brochure-2019.pdf",
+      "usedFor": "1200 mm section family; 200 mm guide weight 3.10 kN/m2; 100 mm nominal masonry and 75 mm steel bearings; longitudinal keys and side clearances. Manufacturer guidance gives 190 mm shared masonry or additional tied cores on narrower walls. Its guide tables do not qualify the selected units, rips, concentrated wall loads or lifting."
+    },
+    {
+      "id": "pff-hollowcore-2019",
+      "title": "Precast Flooring Federation Hollowcore Floor Systems, August 2019",
+      "url": "https://www.precastfloors.info/Precast/media/BPMediaLibrary/Publications/Hollowcore-Floor-Systems_1.pdf?ext=.pdf",
+      "usedFor": "Normally 1200 mm units with narrower cuts available; nominal bearings 100 mm masonry and 75 mm steel. Recommends 215 mm shared walls, with additional tie conditions below that width and an absolute 140 mm minimum in that detail. This generic guidance differs from the Bison 190 mm guidance; neither makes an untied 140 mm opposed seat acceptable. Topped and untopped diaphragms require their actual design."
+    },
+    {
+      "id": "bda-brick-dimensions",
+      "title": "Brick Development Association, Designing to Brickwork Dimensions, 2023",
+      "url": "https://www.brick.org.uk/uploads/downloads/04.-Designing-to-brickwork-dimensions-Techical-Guide-2023.f1678701338.pdf",
+      "usedFor": "UK brick work size 215 x 102.5 x 65 mm. The 327.5 mm candidate wall is the dimensional sum 215 + 10 joint + 102.5; this is not a masonry grade, bond, strength or capacity specification. Primary indexed text was available; direct PDF retrieval returned 403 during this investigation."
+    },
+    {
+      "id": "sci-simple-joints",
+      "title": "SCI P358, Joints in Steel Construction: Simple Joints to Eurocode 3",
+      "url": "https://steelconstruction.info/upload/Wiki-Files/a/a9/SCI_P358.pdf",
+      "usedFor": "Nominally pinned analysis requires compatible joint rotation and actual restraint/tying design. The prior crossed flange arrangement was not a standard qualified P358 fin-plate detail. Direct masonry bearing removes those four steel crossings but does not establish beam lateral restraint."
+    },
+    {
+      "id": "sci-p360-stability",
+      "title": "SCI P360, Stability of Steel Beams and Columns, 2011",
+      "url": "https://steelconstruction.info/upload/Wiki-Files/0/0e/Sci_p360.pdf",
+      "usedFor": "Equations 2.13 and 2.18\u20132.20; section 3.3 bottom-flange-only supports; Appendix A Example 1 benchmark. Uniform moment factor C1=1 in the house comparison; top-flange loading, free warping, no floor restraint. Bearing-only effective length 1.4L+2h, positive bottom connection control 1.2L+2h. These are first-generation UK conditional checks, not adopted end details or a second-generation compliance claim."
+    },
+    {
+      "id": "sci-p362-classification",
+      "title": "SCI P362, Steel Building Design: Concise Eurocodes, 2009; 2010 revisions",
+      "url": "https://steelconstruction.info/upload/Wiki-Files/6/6a/SCI_P362.pdf",
+      "usedFor": "Table 5.1 rounded pure-bending class limits for S275/S355, partial resistance factors and rolled-section shear area. The next higher strength column is used conservatively between 275 and 355 MPa. Class 4 and strengths above 355 MPa have no capacity output in this bounded method."
+    },
+    {
+      "id": "sci-member-design",
+      "title": "SCI Member design, first-generation UK Eurocode guidance",
+      "url": "https://steelconstruction.info/topics/design/member-design/",
+      "usedFor": "Rolled I/H shear area, shear interaction threshold and lateral buckling curves. Classification and pure bending do not cover combined torsion, notches, concentrated transverse loading or installed restraint."
+    },
+    {
+      "id": "bsi-ec3-transition",
+      "title": "BSI NA to BS EN 1993-1-1:2022, published 31 July 2026",
+      "url": "https://knowledge.bsigroup.com/products/uk-national-annex-to-eurocode-3-design-of-steel-structures-general-rules-and-rules-for-buildings-1",
+      "usedFor": "Version boundary only: second-generation UK annex is published; first-generation annexes remain in coexistence until withdrawal on 30 March 2028. This study explicitly retains its SCI first-generation comparison basis and does not mix generations."
+    },
+    {
+      "id": "bison-current-load-span-limit",
+      "title": "Bison Hollowcore Load-Span Tables V3-3, current linked technical datasheet",
+      "url": "https://forterra.cdn.cloud-infra.co.uk/media/2020/12/24140641/Hollowcore-Loadspan-Tables-V3-3.pdf",
+      "usedFor": "Note1 excludes service penetrations and additional concentrated masonry loads; the table also assumes non-brittle finishes. Note3 offers bespoke solid prestressed planks without generic load-span guidance. No published table qualifies these house units or apertures."
+    },
+    {
+      "id": "bison-f109-trimmer",
+      "title": "Bison F109 Trimmer Angles, 4 April 2017",
+      "url": "https://forterra.cdn.cloud-infra.co.uk/media/2020/12/24143033/BISON_F109-Trimmer-Angles-3.pdf",
+      "usedFor": "A steel fabrication provides a bearing edge around a floor opening and transfers load into its end supports. Factory openings/trimmers are available design mechanisms, not an accepted detail for the near-edge plant opening or near-bearing soil port."
+    }
+  ],
+  "authoredAssumptions": [
+    "Authored yield 275 MPa, E 210000 MPa, G 81000 MPa and resistance factors 1.0. Pure-bending class and unrestrained buckling are now calculated from explicit section properties. Actual grade, residual stresses, fabrication, end restraint and whole-member resistance remain unqualified.",
+    "G 1.35 and Q 1.5 are the explicit gravity challenge factors, not a complete project action combination schedule.",
+    "Floor G 3.1 + 2.1 kN/m2, Q 2 kN/m2; heavy masonry is added separately, never hidden in a generic partition allowance.",
+    "Gross masonry 22 kN/m3 and plaster 20 kN/m3; openings earn no relief. Default 27 mm each-side finish is a comparison, not the admitted installed finish for every wall.",
+    "Roof G 3 and Q 1.5 kN/m2 are retained source action budgets, not actual roof mass, wind, snow or inherited reactions.",
+    "L/360 is an authored beam deflection screen. It does not qualify brittle finishes, vibration or differential precast camber.",
+    "The 25 mm side fire envelope, 70 mm soffit reserve, 10 mm bed, 25 mm setting reserve and 80 mm finish depth are spatial allowances, not specified approved assemblies.",
+    "The 300 x 140 mm padstone area only reports demand. Padstone strength, spread, eccentricity, adjacent openings and combined bearing forces are unresolved.",
+    "Stair gravity is freshly derived from actual2925mm bearing span,1094mm flight widths, new pitch,170mm normal waist,25kN/m3 concrete,0.9kN/m2 flight finish and3kN/m2 imposed load. Upper-end thickening is300mm long and weighed separately. These are candidate precast dimensions, not an admitted flight product.",
+    "The200mm landing uses5.5kN/m2 permanent and3kN/m2 variable action across the conservative full beam-axis width. Its two reactions, both flight reactions, header, sill, split trimmer and post are explicitly joined. Guard loads, stair reinforcement, actual bearings and full house gravity/lateral response remain unresolved.",
+    "A150mm square post with25mm side fire allowance fits the old250mm post territory. Euler pinned-length and gross stress are screening quantities only; effective length, imperfections, eccentric connections, base and foundation are unqualified.",
+    "The located floor uses a 1200 mm setting-out pitch and an authored 10 mm rectangular joint envelope, giving 1190 mm full-pitch bodies. Actual manufactured body width, key profile and module must replace these allowances together. This is not a claim that a particular stock product is exactly 1190 mm wide.",
+    "600 mm minimum hollowcore body width and 1000 mm minimum length are authored selection thresholds, not manufacturer limits. Narrower or shorter bodies use candidate 200 mm solid precast at 25 kN/m3. Every rip, short unit, lifting case and service penetration remains subject to product design.",
+    "All units and full-depth joint/head-closure envelopes receive the stated finishes and imposed load exactly once. The 3.1 kN/m2 hollowcore action is applied to the rectangular body; installed unit and grout weights require the actual product profile. Continuing masonry, steel, separately calculated stair, upper walls and roof remain distinct gravity scopes.",
+    "Two ordinary 254x254x73 UC wall-head support lines remain at study north and the service spine. Study north is a 2.610 m simple span with its east reaction transferred to the stair trimmer. The service cap bridges the actual door over a 1.300 m span; the complete untrimmed cap stock, bridge/direct support partition and receiving-wall bath transfer are now joined in the service-spine boundary. Actual cuts, bridge couples, masonry resistance and restraint remain separate. The direct portal candidate replaces both loggia caps with two explicit 327.5 mm masonry cores. The prior steel-cap arrangement remains a recomputed control.",
+    "The two entrance beams use the same wide UC because both receive opposed precast at the bridge. The 254.6 mm flange provides 117.3 mm nominal seats about a 20 mm central joint; after the authored 25 mm position loss, 92.3 mm remains. The narrow 147.3 mm option fails this explicit seat budget and is retained as adverse evidence.",
+    "Steel member floor loads now come from clipped located floor-receiver reactions. The bath beam receives its direct solid head block; parallel EW planks deliver their loads to the spine and east wall. The west upper-window lintel receives the header transfer and no duplicate west-wall floor strip. Gross upper wall and roof budgets remain explicit independent challenges.",
+    "The bath and west upper-stair transfers still cross the actual east and west openings. Their ordinary lintels, shifted 5.9 mm roomward, keep provisional fire envelopes out of the cold-side layers. South trimmer pad eccentricity remains 25 mm; all pad, arch and pier resistances remain unqualified.",
+    "Receiver actions retain signed bearing-centre eccentric moments as well as G and Q. Beam screens use vertical reactions on member axes and do not accept torsion/restraint resistance. At crossed steel head closures, the first declared primary support owns the local weight once; the actual bolted junction remains to be detailed.",
+    "The 25 mm portal side gaps remain full-depth grouted strips. The 0.423559 m3 site-closure envelope excludes bearing beds, tied cores, tie zones and any structural topping. The separate bath head block is a candidate factory-made 0.120253 m3 solid piece. Four direct portal padstones add a separate 0.048 m3 factory concrete envelope. These are geometric allowances, not a concrete order.",
+    "Only loggia-west-weather and loggia-east-weather widen from source 140 mm to candidate 327.5 mm, symmetrically about retained axes. This projects 93.75 mm at each face. The two gross 4.250 m wall-strip envelopes add 1.59375 m2 before intersection deductions; that is not a measured net room-area loss or a whole-house adoption.",
+    "Portal physical cuts remain on the two wall axes, 3245 mm apart. Nominal bearing is 163.75 mm at each end, exceeding the authored 150 mm nominal threshold; 138.75 mm remains after the 25 mm end-position loss. The actual nominal reaction centres are 81.875 mm inward from each cut, giving 3081.25 mm between centres. Full physical beam, wall and roof challenge loads remain counted; short loaded overhangs are included in Macaulay integration.",
+    "Four candidate factory padstones are 200 mm across the wall, 300 mm along it and 200 mm deep, flush with the loggia-side face. They keep the opposing 100 mm plank bearing on adjacent masonry. The plank end to beam cut gap is 63.75 mm. The 215 mm wall control has only 107.5 mm beam bearing and a 7.5 mm gap, and fails the authored nominal geometry checks.",
+    "The portal underside matches the plank underside at 3475 mm. Padstone top is 3465 mm and bed allowance 10 mm. Portal top 3684.6 mm leaves 10.4 mm beyond the 80 mm finish and 25 mm setting allowance. Insulated soffit is 3195 mm, 130 mm above the retained arch crown; wall returns, condensation, fire and the actual material assembly remain unqualified.",
+    "Pad-base actions combine portal reaction, pad selfweight and only those floor-reaction strips actually over the pad. The whole receiving-wall boundary counts each full floor receiver once; it does not add those local pad floor subsets again. Concrete pad volumes replace masonry, with the displaced volume and centroid removed from wall selfweight.",
+    "Pad contact assumes a rigid pad on a linear compression-only bed: p=max(0,a+b*x+c*y). Exact clipped-polygon integrals solve vertical force and both first moments. Nominal, shortened-contact and plus/minus 25 mm transverse beam-action challenges are separate. Partial contact under the transverse challenge is retained, not hidden by negative linear pressure. These are conditional demands, not evidence for concrete strength, masonry resistance, pad bending, wall stability or complete installed fit.",
+    "Gross strip take-off above ground FFL adds width, replaces the old cap height with masonry, removes both cap masses and substitutes concrete for masonry at four pads. It deliberately excludes intersecting-wall deductions, changed finishes, foundations and upper side-wall loads. The changed floor-layer weight is separately recomputed. No whole-house load total is claimed.",
+    "No intermediate restraint from precast, cured grout, masonry or crossing members is credited in the LTB comparison. The full physical cut length is used; the portal short bearing overhangs are explicitly held outside the applicability of the simply supported LTB formula. Positive bottom-flange connections are a computed alternative, not an assumed installed fixing. Connection copes/notches require separate verification.",
+    "The erection ledger includes the own weight of every spanning floor unit and the separate factory bath head block. It excludes site grout, finishes, imposed action, flights, landing, wind and lifting/impact. Each plus/minus 25 mm spanwise body shift recomputes both finite contact centres and reactions while preserving its selfweight and first moment. These are contact/action challenges, not complete installation tolerance acceptance.",
+    "For each receiver, any subset of pieces may be placed first. Sum positive and negative torques separately; completed-floor cancellation cannot hide the worst one-sided stage. Placement envelopes choose one admissible shifted case per piece and report the actual selected subset. The beam ledgers clip floor loads to each real span and measure eccentricity from the actual beam axis, including shifted lintels. Incoming steel-joint torque, stair erection, restraint force distribution and prop/connection design remain separate.",
+    "The service-spine boundary counts complete untrimmed UC stock, located floor actions and the separate bath west transfer once; bridge reaction remapping retains its unresolved transverse first-moment couple. Outside the bridge span, independent transverse strips enumerate all local subsets of nominal/sampled prefab positions with local cap selfweight on a linear compression-only bed. This omits longitudinal torsional redistribution, substrate flexibility, bridge-end bearing, other erection stock/actions and actual resistance. A wider-bed control is a demand comparison only, not a changed floor layout or adopted wall.",
+    "The saved steel-cap default remains the retained numerical control. Version 7 carries explicit opt-in masonry-ns-east and masonry-ns-east-split comparisons; neither changes the occupied source house. Both preserve the source 140 mm service wall and its local door lintel while turning only the eastern strip NS. The split comparison adds a short UC over the actual Y 3700 wall and its X 9650..10925 arch; all other galleries retain EW spanning.",
+    "Both orientations carry one gross upper-wall axis-domain inventory from actual source cores and 27/30 mm finishes, clipped at the service-spine, outer-east, south and rear-east axes. Full bounded wall force and both first moments are invariant. Factory-body and joint transfer are separated from direct/local remainder; no opening/intersection deductions or whole-house net take-off are claimed. Collinear selected receivers take priority over a coincident grouted joint. Product demands include actual wall forces without inventing stiffness, prestress or joint redistribution.",
+    "The NS bath beam cuts at the service-wall west core face and has a full 140 mm nominal end seat,115 mm after 25 mm end loss. Gallery reactions and upper spine portions over its 254.6 mm flange move onto its actual 70 mm loaded west overhang once; the direct wall boundary loses the same inputs. A 400x 140x 200 mm factory pad envelope weighs 0.28 kN. Contact cases include beam reaction and pad own weight only: adjacent direct floor/upper/ground masonry tails and actual torsional end moments remain excluded. The 354.6 mm spatial pocket and 100 mm gallery seat checks are allowances, not installed fire/finish qualification.",
+    "The split transverse cap counts its complete 2361.6 mm stock; its finite 1875 mm local arch bridge has reaction centres 1575 mm apart and 300 mm nominal seat territories. Both gravity first moments retain the unallocated transverse bridge couple. The whole-cap erection necessary-equilibrium test includes cap selfweight but never borrows upper-wall weight: at least one sampled one-sided shifted placement cannot balance on 140 mm masonry without actual restraint or a changed receiver.",
+    "The 550x 700 riser rectangle is a gross service reservation, not a slab void. The separate MAT 465x 545 trimmed plant-opening proposal and 110/160 mm formed-port requirements are source-bound coordination objects. Their bounding-box intersections are derived against actual bodies with no floor mass deduction, drilling permission, core/strand assumption or product opening acceptance. The proposed plant aperture and near-bearing soil port require explicit factory/reinforced/trimmer design.",
+    "The long NS witness reserves 25 mm camber, while the retained cap and short split controls keep 20 mm. An edited reserve below the L/300 guide produces a visible review diagnostic; the guide is not a maximum permitted camber or an acceptance tolerance.",
+    "Optional groundCut uses an explicitly authored existing-grid law, not recovered selected material data. Live portal wall-boundary actions map only to actual finite grid-beam footprints; all52 ideal pinned heads preserve full support wrenches. It is an imposed loggia cut-demand comparison, not physical lower-wall transfer, complete house compatibility, diaphragm, grid resistance or site acceptance. The default is null; the canonical witness owns its separate numerical grid-law JSON. No generated steel force receipt is a production semantic input."
+  ]
+}

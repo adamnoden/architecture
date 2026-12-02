@@ -1,5 +1,6 @@
 :root { color: #253832; background: #f0ede5; font-family: "Instrument Sans", system-ui, sans-serif; }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body { margin: 0; }
 main { width: min(1280px, 100%); margin: auto; padding: 30px clamp(14px, 4vw, 52px); }
 h1 { font-family: "Instrument Serif", Georgia, serif; font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 500; letter-spacing: -.05em; margin: 0; }
@@ -28,5 +29,17 @@ img:not([src]) { visibility: hidden; }
 #diagnostic { color: #8b3528; }
 #analysis, #affected, #stale, #storage { font-size: .9rem; }
 #stale:empty, #diagnostic:empty { display: none; }
+table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: .9rem; }
+th, td { padding: .5rem; text-align: left; border-bottom: 1px solid #cac7b9; }
+#identity { overflow-wrap: anywhere; font-size: .8rem; }
 @media (max-width: 760px) { .workspace { grid-template-columns: 1fr; } }
 @media (max-width: 440px) { .plans { grid-template-columns: 1fr; } }
+
+#steel-wall-canvas { display: block; width: 100%; max-height: 720px; aspect-ratio: 1; background: white; touch-action: none; }
+#steel-wall-canvas [data-wall-id] { cursor: grab; stroke: transparent; pointer-events: stroke; }
+#steel-wall-canvas [data-wall-id]:hover { stroke: #05664d88; }
+#steel-wall-drag-ghost { stroke: #05664d; opacity: .7; pointer-events: none; }
+#steel-drag-status { min-height: 1.5em; }
+
+.table-scroll { overflow-x: auto; }
+#steel-member-rows tr[data-exceeds="true"], #steel-critical, #occupied-plan-diagnostics { color: #8b3528; background: #f8e9e3; }

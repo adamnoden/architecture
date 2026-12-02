@@ -121,9 +121,34 @@ gates. No current structural acceptance is inferred from the old complete marker
 receivers and their gravity/lateral connections form one coherent provisional
 house without the unlocated independent sliding interface?
 
-The first comparison should join the floor and jambs monolithically. Compare it
-with a genuinely separated jamb and a located collector bypass; do not cut a
-nominal receiver pocket through continuous concrete and retain the old model.
+**29 November direction:** the [ordinary steel/precast comparison](steel-precast-simplification.md)
+is now the preferred development route under the owner's prefab and simplicity
+priorities. Its 45-unit candidate floor layout now closes geometric coverage and
+floor-layer force/moment accounting. Fourteen affected ordinary member screens
+consume the located reactions; the wide entrance beams cost 134.6 mm of clear void.
+Two widened loggia masonry cores and four repeated precast padstones now remove
+both loggia steel caps and four crossed joints. Actual bearing centres, local
+compression-only demands and the two gross wall-boundary force/moment ledgers
+are derived; the gross-strip/floor change adds 118.355 kN permanent action.
+This remains a candidate architectural and foundation consequence, not adopted mass or resistance.
+The conditional unrestrained steel check now identifies the narrow stair-window
+sill control as governing at 0.994; a thicker-flight challenge fails before its elastic
+screen does. A 140×400×200 mm precast pad in a new masonry spandrel removes
+that sill and one crossed joint, retaining the 140 mm core. The south stair
+trimmer now governs at 0.760. Both old RC-sill guard fixings, the half-height
+post joint and actual pad/masonry/erection resistance remain open.
+A separate 46-body floor erection ledger retains one-sided placement torques;
+the service spine reaches 2.273 kNm under shifted static selfweight.
+Its complete cap stock and bridge/direct support cut now close force and both
+first moments, including 4.774 kN previously outside the door-bridge calculation.
+The separate bath transfer enters the wall boundary once. Local sampled placement
+on a 140 mm bed leaves only 3.833 mm compression width at 2.444 MPa conditional
+demand; bridge couples, actual restraint and masonry resistance remain unresolved.
+Complete actual receivers, product/penetration design, connections and ties
+before continuing bespoke joint refinements.
+Its member screens and section fit do not close the assembled-path question.
+Preserve the monolithic and genuinely separated comparisons as controls;
+do not cut a nominal receiver pocket through continuous concrete and retain the old model.
 Keep the owner’s paired openings, occupied rooms and direct support preference
 in view. A bypass must charge its full section, eccentricity, reinforcement,
 movement space and projection into the room. A monolithic join must charge its
@@ -134,7 +159,8 @@ Bind the correction to the current SAP-C1 sources and the adverse roof loading
 comparisons in [the ROF recovery](../rof/roof-water-recovery.md). Establish the
 native model’s real coupled degrees of freedom, stiffness/contact assumptions
 and complete force/moment ledger. Recalculate the affected roof/floor collectors,
-all eight portals and all 52 foundation reactions, with signed gravity, wind,
+all affected portals and the complete receiving foundation system (all 52 heads
+if that topology is retained), with signed gravity, wind,
 uplift and guard cases and the relevant cracked-stiffness and movement bounds.
 Include thermal and shrinkage strains and differential support movement among
 the imposed-deformation inputs; a monolithic join cannot be judged on applied

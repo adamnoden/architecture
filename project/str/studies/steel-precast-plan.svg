@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" role="img" aria-labelledby="title desc" data-view-id="STR-STEEL-PRECAST-PLAN" data-source-id="ordinary-steel-precast-direct-portal-700" data-scale-denominator="75">
+<title id="title">Ordinary steel and precast: critical members</title>
+<desc id="desc">Selected-source geometry, floor and half-landing members. Secondary fields are inherited RC span references, not a precast layout.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<rect x="0" y="0" width="210" height="297" class="fill-paper" data-entity="paper-background"/>
+<text x="16" y="12" class="text-label" text-anchor="start" data-entity="title">Steel + precast · critical-member comparison</text>
+<text x="16" y="19" class="text-note" text-anchor="start" data-entity="scope">Source-ground datum · north up · not a complete framing plan</text>
+<rect x="20.433" y="28.433" width="151.133" height="151.133" class="line-secondary fill-paper" data-entity="floor-envelope"/>
+<rect x="20.433" y="140.7" width="33.133" height="38.867" class="line-secondary" data-entity="field-SW-L"/>
+<rect x="53.567" y="148.667" width="26.433" height="30.9" class="line-secondary" data-entity="field-SW-main"/>
+<rect x="112" y="148.667" width="28" height="30.9" class="line-secondary" data-entity="field-SE-front"/>
+<rect x="140" y="73.467" width="31.567" height="106.1" class="line-secondary" data-entity="field-east-strip"/>
+<rect x="54.9" y="131.767" width="25.1" height="16.9" class="line-secondary" data-entity="field-south-W-gallery"/>
+<rect x="112" y="131.767" width="28" height="16.9" class="line-secondary" data-entity="field-south-E-gallery"/>
+<rect x="123.767" y="76.233" width="16.233" height="55.533" class="line-secondary" data-entity="field-east-gallery"/>
+<rect x="20.433" y="126.233" width="33.133" height="14.467" class="line-secondary" data-entity="field-west-south"/>
+<rect x="54.9" y="126.233" width="13.333" height="5.533" class="line-secondary" data-entity="field-SW-collector-bay"/>
+<rect x="54.9" y="76.233" width="13.333" height="48.667" class="line-secondary" data-entity="field-west-stair-gallery"/>
+<rect x="54.9" y="65.967" width="19.467" height="10.267" class="line-secondary" data-entity="field-west-stair-gallery-N"/>
+<rect x="117.633" y="73.467" width="22.367" height="2.767" class="line-secondary" data-entity="field-east-gallery-N"/>
+<rect x="20.433" y="28.433" width="34.267" height="37.533" class="line-secondary" data-entity="field-NW-W"/>
+<rect x="54.7" y="28.433" width="19.667" height="37.533" class="line-secondary" data-entity="field-NW-E"/>
+<rect x="74.367" y="28.433" width="43.267" height="47.8" class="line-secondary" data-entity="field-above-loggia"/>
+<rect x="117.633" y="28.433" width="53.933" height="45.033" class="line-secondary" data-entity="field-NE"/>
+<rect x="72.667" y="80.667" width="46.667" height="46.667" class="line-secondary fill-paper" data-entity="court"/>
+<rect x="21.567" y="67.1" width="32" height="57.8" class="line-secondary fill-paper" data-entity="stair-void"/>
+<rect x="81.133" y="147.533" width="29.733" height="30.9" class="line-secondary fill-paper" data-entity="entrance-void"/>
+<rect x="72.183" y="24" width="4.367" height="56.667" class="line-secondary fill-faint" data-entity="portal-wall-loggia-west-weather"/>
+<rect x="115.45" y="24" width="4.367" height="56.667" class="line-secondary fill-faint" data-entity="portal-wall-loggia-east-weather"/>
+<rect x="79.067" y="148.667" width="1.867" height="35.333" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-east"/>
+<line x1="80" y1="184" x2="80" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed2-east" data-objectId="FIRST/bed2-east" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="53.567" y="147.733" width="26.433" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-north-main"/>
+<line x1="53.567" y1="148.667" x2="80" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed2-north-main" data-objectId="FIRST/bed2-north-main" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="52.633" y="140.7" width="1.867" height="7.967" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-L-return"/>
+<line x1="53.567" y1="148.667" x2="53.567" y2="140.7" class="line-secondary" data-entity="upper-wall-FIRST/bed2-L-return" data-objectId="FIRST/bed2-L-return" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="16" y="139.767" width="37.567" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed2-L-north"/>
+<line x1="16" y1="140.7" x2="53.567" y2="140.7" class="line-secondary" data-entity="upper-wall-FIRST/bed2-L-north" data-objectId="FIRST/bed2-L-north" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="111.067" y="148.667" width="1.867" height="35.333" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed3-west"/>
+<line x1="112" y1="184" x2="112" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-west" data-objectId="FIRST/bed3-west" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="112" y="147.733" width="28" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed3-north-main"/>
+<line x1="112" y1="148.667" x2="140" y2="148.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-north-main" data-objectId="FIRST/bed3-north-main" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="139.067" y="97.333" width="1.867" height="51.333" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/wet-spine"/>
+<line x1="140" y1="148.667" x2="140" y2="97.333" class="line-secondary" data-entity="upper-wall-FIRST/wet-spine" data-objectId="FIRST/wet-spine" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="140" y="133.733" width="36" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bed3-L-north"/>
+<line x1="140" y1="134.667" x2="176" y2="134.667" class="line-secondary" data-entity="upper-wall-FIRST/bed3-L-north" data-objectId="FIRST/bed3-L-north" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="140" y="96.4" width="36" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/bath-north"/>
+<line x1="140" y1="97.333" x2="176" y2="97.333" class="line-secondary" data-entity="upper-wall-FIRST/bath-north" data-objectId="FIRST/bath-north" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="54.7" y="65.033" width="19.667" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-west"/>
+<line x1="54.7" y1="65.967" x2="74.367" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-west" data-objectId="FIRST/rear-west" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="73.433" y="65.967" width="1.867" height="11.2" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-west-return"/>
+<line x1="74.367" y1="77.167" x2="74.367" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-west-return" data-objectId="FIRST/rear-west-return" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="116.7" y="72.033" width="23.3" height="2.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-east"/>
+<line x1="116.7" y1="73.467" x2="140" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/rear-east" data-objectId="FIRST/rear-east" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="116.7" y="24" width="1.867" height="51.1" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-divider"/>
+<line x1="117.633" y1="75.1" x2="117.633" y2="24" class="line-secondary" data-entity="upper-wall-FIRST/rear-divider" data-objectId="FIRST/rear-divider" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="53.767" y="24" width="1.867" height="41.967" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-wet-east"/>
+<line x1="54.7" y1="65.967" x2="54.7" y2="24" class="line-secondary" data-entity="upper-wall-FIRST/rear-wet-east" data-objectId="FIRST/rear-wet-east" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="139.067" y="73.467" width="1.867" height="23.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/wet-spine-principal"/>
+<line x1="140" y1="97.333" x2="140" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/wet-spine-principal" data-objectId="FIRST/wet-spine-principal" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="140" y="72.033" width="36" height="2.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-east-principal"/>
+<line x1="140" y1="73.467" x2="176" y2="73.467" class="line-secondary" data-entity="upper-wall-FIRST/rear-east-principal" data-objectId="FIRST/rear-east-principal" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<rect x="16" y="65.033" width="38.7" height="1.867" class="line-secondary fill-faint" data-entity="upper-wall-core-FIRST/rear-wet-south"/>
+<line x1="16" y1="65.967" x2="54.7" y2="65.967" class="line-secondary" data-entity="upper-wall-FIRST/rear-wet-south" data-objectId="FIRST/rear-wet-south" data-scope="Authored upper-wall core; coordination and footprint load spread unqualified"/>
+<text x="84" y="104" class="text-note" text-anchor="start" data-entity="court-label">COURT</text>
+<text x="25.333" y="96" class="text-note" text-anchor="start" data-entity="stair-label">STAIR</text>
+<rect x="53.9" y="85.9" width="2.667" height="2.667" class="line-secondary" data-entity="straight-stair-post"/>
+<line x1="74.367" y1="76.233" x2="117.633" y2="76.233" class="line-cut" data-entity="portal-court" data-memberId="portal-court" data-section="203x203x60 UC" data-spanMm="3245"/>
+<rect x="74.258" y="75.033" width="2.4" height="2.4" class="fill-ink" data-entity="portal-court-support-0"/>
+<rect x="115.342" y="75.033" width="2.4" height="2.4" class="fill-ink" data-entity="portal-court-support-1"/>
+<text x="94" y="74.233" class="text-marker" text-anchor="start" data-entity="portal-court-label">B1</text>
+<line x1="74.367" y1="28.433" x2="117.633" y2="28.433" class="line-cut" data-entity="portal-garden" data-memberId="portal-garden" data-section="203x203x60 UC" data-spanMm="3245"/>
+<rect x="74.258" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="portal-garden-support-0"/>
+<rect x="115.342" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="portal-garden-support-1"/>
+<text x="94" y="26.433" class="text-marker" text-anchor="start" data-entity="portal-garden-label">B2</text>
+<line x1="54.7" y1="66.9" x2="54.7" y2="27.5" class="line-cut" data-entity="rear-wet" data-memberId="rear-wet" data-section="254x254x73 UC" data-spanMm="2955"/>
+<rect x="53.5" y="64.767" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-0"/>
+<rect x="53.5" y="27.233" width="2.4" height="2.4" class="fill-ink" data-entity="rear-wet-support-1"/>
+<text x="56.7" y="47.2" class="text-marker" text-anchor="start" data-entity="rear-wet-label">B3</text>
+<line x1="80" y1="180.5" x2="80" y2="130.833" class="line-cut" data-entity="entrance-west" data-memberId="entrance-west" data-section="254x254x73 UC" data-spanMm="3725"/>
+<rect x="78.8" y="178.367" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-0"/>
+<rect x="78.8" y="130.567" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-west-support-1"/>
+<text x="82" y="155.667" class="text-marker" text-anchor="start" data-entity="entrance-west-label">B4</text>
+<line x1="112" y1="180.5" x2="112" y2="130.833" class="line-cut" data-entity="entrance-east" data-memberId="entrance-east" data-section="254x254x73 UC" data-spanMm="3725"/>
+<rect x="110.8" y="178.367" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-east-support-0"/>
+<rect x="110.8" y="130.567" width="2.4" height="2.4" class="fill-ink" data-entity="entrance-east-support-1"/>
+<text x="114" y="155.667" class="text-marker" text-anchor="start" data-entity="entrance-east-label">B5</text>
+<line x1="140" y1="97.333" x2="171.488" y2="97.333" class="line-cut" data-entity="bath-north" data-memberId="bath-north" data-section="254x254x73 UC" data-spanMm="2361.6000000000004"/>
+<rect x="138.8" y="96.133" width="2.4" height="2.4" class="fill-ink" data-entity="bath-north-support-0"/>
+<rect x="170.288" y="96.133" width="2.4" height="2.4" class="fill-ink" data-entity="bath-north-support-1"/>
+<text x="153.744" y="95.333" class="text-marker" text-anchor="start" data-entity="bath-north-label">B6</text>
+<line x1="55.233" y1="149.6" x2="55.233" y2="87.233" class="line-cut" data-entity="stair-east-south" data-memberId="stair-east-south" data-section="254x146x43 UB" data-spanMm="4677.5"/>
+<rect x="54.033" y="147.467" width="2.4" height="2.4" class="fill-ink" data-entity="stair-east-south-support-0"/>
+<rect x="54.033" y="86.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-east-south-support-1"/>
+<text x="57.233" y="118.417" class="text-marker" text-anchor="start" data-entity="stair-east-south-label">B7</text>
+<line x1="55.233" y1="87.233" x2="55.233" y2="65.033" class="line-cut" data-entity="stair-east-north" data-memberId="stair-east-north" data-section="254x146x43 UB" data-spanMm="1665"/>
+<rect x="54.033" y="86.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-east-north-support-0"/>
+<rect x="54.033" y="64.767" width="2.4" height="2.4" class="fill-ink" data-entity="stair-east-north-support-1"/>
+<text x="57.233" y="79.133" class="text-marker" text-anchor="start" data-entity="stair-east-north-label">B8</text>
+<line x1="20.512" y1="126.233" x2="55.233" y2="126.233" class="line-cut" data-entity="stair-upper-header" data-memberId="stair-upper-header" data-section="254x254x73 UC" data-spanMm="2604.1"/>
+<rect x="19.312" y="125.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-upper-header-support-0"/>
+<rect x="54.033" y="125.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-upper-header-support-1"/>
+<text x="35.873" y="124.233" class="text-marker" text-anchor="start" data-entity="stair-upper-header-label">B9</text>
+<line x1="19.833" y1="87.233" x2="55.233" y2="87.233" class="line-cut" data-entity="stair-midlanding" data-memberId="stair-midlanding" data-section="254x254x73 UC" data-spanMm="2655"/>
+<rect x="19.4" y="86.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-midlanding-support-0"/>
+<rect x="54.033" y="86.033" width="2.4" height="2.4" class="fill-ink" data-entity="stair-midlanding-support-1"/>
+<text x="35.533" y="85.233" class="text-marker" text-anchor="start" data-entity="stair-midlanding-label">B10</text>
+<line x1="19.5" y1="140.7" x2="55.233" y2="140.7" class="line-cut" data-entity="study-north-cap" data-memberId="study-north-cap" data-section="254x254x73 UC" data-spanMm="2680"/>
+<rect x="19.233" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-0"/>
+<rect x="54.033" y="139.5" width="2.4" height="2.4" class="fill-ink" data-entity="study-north-cap-support-1"/>
+<text x="35.367" y="138.7" class="text-marker" text-anchor="start" data-entity="study-north-cap-label">B11</text>
+<line x1="171.488" y1="106" x2="171.488" y2="78" class="line-cut" data-entity="east-arch-lintel" data-memberId="east-arch-lintel" data-section="203x102x23 UB" data-spanMm="2100"/>
+<rect x="170.288" y="102.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-0"/>
+<rect x="170.288" y="78.8" width="2.4" height="2.4" class="fill-ink" data-entity="east-arch-lintel-support-1"/>
+<text x="173.488" y="92" class="text-marker" text-anchor="start" data-entity="east-arch-lintel-label">B12</text>
+<line x1="20.512" y1="134" x2="20.512" y2="111.333" class="line-cut" data-entity="stair-west-upper-lintel" data-memberId="stair-west-upper-lintel" data-section="203x102x23 UB" data-spanMm="1700"/>
+<rect x="19.312" y="130.8" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-0"/>
+<rect x="19.312" y="112.133" width="2.4" height="2.4" class="fill-ink" data-entity="stair-west-upper-lintel-support-1"/>
+<text x="22.512" y="122.667" class="text-marker" text-anchor="start" data-entity="stair-west-upper-lintel-label">B13</text>
+<line x1="140" y1="152" x2="140" y2="130.667" class="line-cut" data-entity="service-spine-bridge" data-memberId="service-spine-bridge" data-section="254x254x73 UC" data-spanMm="1600"/>
+<rect x="138.8" y="148.8" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-0"/>
+<rect x="138.8" y="131.467" width="2.4" height="2.4" class="fill-ink" data-entity="service-spine-bridge-support-1"/>
+<text x="142" y="141.333" class="text-marker" text-anchor="start" data-entity="service-spine-bridge-label">B14</text>
+<text x="16" y="196" class="text-note" text-anchor="start" data-entity="legend">Grey: upper-wall cores. Black: beam comparisons; seats unqualified.</text>
+<text x="16" y="204" class="text-note" text-anchor="start" data-entity="schedule-0">B1  portal-court · 3.081 m seats · 203x203x60 UC</text>
+<text x="16" y="208.2" class="text-note" text-anchor="start" data-entity="schedule-1">B2  portal-garden · 3.081 m seats · 203x203x60 UC</text>
+<text x="16" y="212.4" class="text-note" text-anchor="start" data-entity="schedule-2">B3  rear-wet · 2.815 m seats · 254x254x73 UC</text>
+<text x="16" y="216.6" class="text-note" text-anchor="start" data-entity="schedule-3">B4  entrance-west · 3.585 m seats · 254x254x73 UC</text>
+<text x="16" y="220.8" class="text-note" text-anchor="start" data-entity="schedule-4">B5  entrance-east · 3.585 m seats · 254x254x73 UC</text>
+<text x="16" y="225" class="text-note" text-anchor="start" data-entity="schedule-5">B6  bath-north · 2.362 m seats · 254x254x73 UC</text>
+<text x="16" y="229.2" class="text-note" text-anchor="start" data-entity="schedule-6">B7  stair-east-south · 4.607 m seats · 254x146x43 UB</text>
+<text x="16" y="233.4" class="text-note" text-anchor="start" data-entity="schedule-7">B8  stair-east-north · 1.595 m seats · 254x146x43 UB</text>
+<text x="16" y="237.6" class="text-note" text-anchor="start" data-entity="schedule-8">B9  stair-upper-header · 2.604 m seats · 254x254x73 UC</text>
+<text x="16" y="241.8" class="text-note" text-anchor="start" data-entity="schedule-9">B10  stair-midlanding · 2.598 m seats · 254x254x73 UC</text>
+<text x="16" y="246" class="text-note" text-anchor="start" data-entity="schedule-10">B11  study-north-cap · 2.610 m seats · 254x254x73 UC</text>
+<text x="16" y="250.2" class="text-note" text-anchor="start" data-entity="schedule-11">B12  east-arch-lintel · 1.800 m seats · 203x102x23 UB</text>
+<text x="16" y="254.4" class="text-note" text-anchor="start" data-entity="schedule-12">B13  stair-west-upper-lintel · 1.400 m seats · 203x102x23 UB</text>
+<text x="16" y="258.6" class="text-note" text-anchor="start" data-entity="schedule-13">B14  service-spine-bridge · 1.300 m seats · 254x254x73 UC</text>
+<text x="16" y="276" class="text-note" text-anchor="start" data-entity="half-level">B10: half-landing level. Stair post continues to ground support.</text>
+<text x="16" y="289" class="text-note" text-anchor="start" data-entity="coverage">See the located unit plan. Connections, ties and receiving resistance remain open.</text>
+</svg>

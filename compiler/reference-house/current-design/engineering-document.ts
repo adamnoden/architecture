@@ -1,14 +1,27 @@
+import {admitPlantCarrierChoice} from './inlet-plant-carrier-choice.js'
+import {admitStoreDrainChoice} from './inlet-store-drain-choice.js'
+import {readGroundPocketSettings} from './structural-ground-pocket-settings.js'
+import {runGroundPocketComparison} from './structural-ground-pockets.js'
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import { sha256SemanticFingerprint, stableJsonStringify } from '../../core/identity.js'
 import { compileCurrentDesignBundle, prepareCurrentDesignCompile } from './compile.js'
 import { readStudyRoomKitReferenceCase } from './assemblies/study-room-kit.js'
+import { admitStudyLightingCase, readStudyLightingReferenceCase, studyLightingStageFields, studyLightingDefaultsPath, studyLightingComponentsPath } from './assemblies/study-lighting.js'
 import { resolveCurrentDesign, type CurrentDesignResolution } from './resolve.js'
 import { readStructuralDpcOriginSettings } from './structural-dpc.js'
 import { compileInletAssembly, readInletAssemblySettings } from './inlet-assembly.js'
 import { readFixedInletSettings } from './inlet-fixed-entry.js'
+import { inletCabinetStageFields } from './inlet-cabinet-copper.js'
+import {admitSplitPlantRoomChoice} from './inlet-split-plant-room.js'
+import { inletSourceEnvelopeFields } from './inlet-source-envelope.js'
 import { joinedRcFloorStageFields, savedJoinedRcFloorCase } from './structural-rc-floor.js'
 import { verticalRcFloorStageFields, savedVerticalRcFloorCase } from './structural-vertical-floor.js'
+import { masonryFrameStageFields, savedMasonryFrameCase } from './structural-masonry-frame.js'
+import { floorSectionStageFields, savedFloorSectionCase } from './structural-floor-section.js'
+import { upperRoofBearingStageFields, savedUpperRoofBearingCase } from './structural-upper-bearing.js'
+import { steelPrecastDefaultsPath, readSteelPrecastSettings } from './structural-steel-precast.js'
+import { steelPrecastStageFields } from './steel-precast-kernel.js'
 
 const repository = new URL('../../../', import.meta.url)
 const implementationRoots = [
@@ -31,6 +44,7 @@ const additionalImplementationFiles = [
   'project/oas/studies/study-dry-seam.mjs',
   'project/ias/studies/study-furniture-motion.py',
   'project/ias/studies/study-floor-handling.py',
+  'project/ias/studies/study-structural-renewal.py',
   'project/bcr/studies/bay-interface-study.py',
   'project/ias/studies/workable-floor-tiles.mjs',
   'project/ias/studies/workable-lining-dimensions.mjs',
@@ -42,6 +56,14 @@ const additionalImplementationFiles = [
   'project/str/studies/vertical_rc_floor.py',
   'project/str/studies/vertical_floor_plate.py',
   'project/str/studies/vertical_floor_numerics.py',
+  'project/str/studies/service_room_ground.py',
+  'project/str/studies/current_finite_rc_joint.py',
+  'project/str/studies/finite_joint_geometry.py',
+  'project/str/studies/finite_joint_membrane_trace.py',
+  'project/str/studies/finite_joint_normal_observer.py',
+  'project/str/studies/finite_floor_contour.py',
+  'project/str/studies/finite_rc_joint_solid.py',
+  'project/str/studies/finite_joint_contact_trace.py',
   'project/str/studies/vertical_floor_views.py',
   'project/str/studies/vertical-floor-requirements.txt',
   'project/str/studies/distributed_floor_compatibility.py',
@@ -49,10 +71,10 @@ const additionalImplementationFiles = [
   'project/str/studies/distributed_floor_views.py',
   'project/mat/studies/ring-roof-pitch-case.py',
 ] as const
-const stageKeys = ['structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit'] as const
-const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor',
-  'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet',
-  'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit'] as const
+const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting'] as const
+const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
+  'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier',
+  'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting'] as const
 type Settings = Readonly<Record<string, unknown>>
 type EngineeringStages = Partial<Readonly<Record<Exclude<typeof stageKeys[number], 'inletCovers' | 'inletRemovals'>, Settings>>> & {
   readonly inletRemovals?: readonly Settings[]
@@ -76,7 +98,7 @@ const insertFields = ['eastEdgeMm', 'headZMm', 'plantPressureAxisXMm', 'plantVen
 const faultFields = ['branches'] as const
 const assemblyFields = ['plantSouthLegLevelMm', 'splitRoof', 'supportRails'] as const
 const removalFields = ['branch', 'drawMm', 'roofAccess', 'washer', 'utilityTaperRemoved', 'preparation'] as const
-const studyFields = ['pitchMm', 'wearingFace', 'finishDepthMm', 'groundDeckLevelLossMm', 'firstRestBoardSizeMm', 'ordinaryHandling', 'frameFootClearanceMm', 'floorBorderMinimumMm', 'installedServices', 'floorWorkerTopMm', 'floorPosture', 'wallPanelWidthMm', 'wallFace', 'wallReleaseMm', 'opening'] as const
+const studyFields = ['pitchMm', 'wearingFace', 'finishDepthMm', 'groundDeckLevelLossMm', 'firstRestBoardSizeMm', 'ordinaryHandling', 'frameFootClearanceMm', 'floorBorderMinimumMm', 'installedServices', 'floorWorkerTopMm', 'floorPosture', 'wallPanelWidthMm', 'wallFace', 'wallReleaseMm', 'opening', 'oakComposition'] as const
 
 function object(value: unknown): value is Record<string, unknown> {
   return value !== null && typeof value === 'object' && Object.getPrototypeOf(value) === Object.prototype
@@ -109,9 +131,10 @@ function sourceBindings(resolved: CurrentDesignResolution): SourceBindings {
   const paths = [...implementationRoots.flatMap(implementationFiles), ...additionalImplementationFiles].sort()
   return {
     disciplines: Object.fromEntries(resolved.disciplineBindings.map(binding => [binding.id, binding.digest]).sort(([a], [b]) => a.localeCompare(b))),
-    authoredDefaults: { 'project/ias/studies/crafted-study-handling-plan.json': createHash('sha1')
-      .update(`blob ${readFileSync(new URL('project/ias/studies/crafted-study-handling-plan.json', repository)).length}\0`)
-      .update(readFileSync(new URL('project/ias/studies/crafted-study-handling-plan.json', repository))).digest('hex') },
+    authoredDefaults: Object.fromEntries(['project/ias/studies/crafted-study-handling-plan.json', studyLightingDefaultsPath, studyLightingComponentsPath, steelPrecastDefaultsPath].map(path => {
+      const bytes = readFileSync(new URL(path, repository))
+      return [path, createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')]
+    })),
     implementations: Object.fromEntries(paths.map(path => {
       const bytes = readFileSync(new URL(path, repository))
       return [path, createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')]
@@ -165,6 +188,26 @@ export async function readEngineeringDocument(design: unknown) {
   return { ...retained, stages: { ...stages, roofPitch: { pitchDeg: roof.roof.pitchDeg }, fixedInlet: readFixedInletSettings() } }
 }
 
+/** Explicit opt-in review document; existing callers do not silently adopt a lighting stage. */
+export async function readStudyLightingDocument(design: unknown) {
+  const document = await readEngineeringDocument(design)
+  const { schema: _schema, units: _units, ...lighting } = readStudyLightingReferenceCase()
+  return { ...document, stages: { roofPitch: document.stages.roofPitch, studyRoomKit: document.stages.studyRoomKit, studyLighting: lighting } }
+}
+
+/** Explicit finite Plant comparison. The inlet source request and carrier share one saved document. */
+export async function readPlantCarrierDocument(design:unknown){
+ const document=await readEngineeringDocument(design),{compile}=acceptedCompile(design),inlet=await compile.readInletSourceEnvelopeCase(),carrier=await compile.readPlantCarrierCase()
+ return{...document,stages:{inletSourceEnvelope:{...inlet.sourceEnvelope.settings,splitPlantRoom:inlet.sourceEnvelope.splitPlantRoom,storeDrain:inlet.sourceEnvelope.storeDrain},plantCarrier:{choice:carrier.choice}}}
+}
+
+/** One conventional structural comparison, with no implicit execution or adoption of the RC alternatives. */
+export function readSteelPrecastDocument(design: unknown) {
+  const { resolved } = acceptedCompile(design)
+  return { schema: 'current-engineering-document/1' as const, design: resolved.design,
+    bindings: sourceBindings(resolved), stages: { steelPrecast: readSteelPrecastSettings() } }
+}
+
 function branchSettings(value: unknown, fields: readonly string[], name: string) {
   if (!Array.isArray(value) || !value.length) throw new TypeError(`Specify at least one ${name} branch`)
   const seen = new Set<unknown>()
@@ -183,10 +226,15 @@ function admitStages(value: unknown): EngineeringStages {
     throw new TypeError('Specify at least one supported engineering stage')
   }
   const stages: EngineeringStages = {
+    ...(Object.hasOwn(value, 'steelPrecast') ? { steelPrecast: settings(value.steelPrecast, steelPrecastStageFields, 'steel/precast') } : {}),
     ...(Object.hasOwn(value, 'structuralSuccessor') ? { structuralSuccessor: settings(value.structuralSuccessor, successorFields, 'structural successor') } : {}),
     ...(Object.hasOwn(value, 'distributedFloor') ? { distributedFloor: settings(value.distributedFloor, distributedFields, 'distributed floor') } : {}),
     ...(Object.hasOwn(value, 'joinedRcFloor') ? { joinedRcFloor: settings(value.joinedRcFloor, joinedRcFloorStageFields, 'joined RC floor') } : {}),
     ...(Object.hasOwn(value, 'verticalRcFloor') ? { verticalRcFloor: settings(value.verticalRcFloor, verticalRcFloorStageFields, 'vertical RC floor') } : {}),
+    ...(Object.hasOwn(value, 'masonryFrame') ? { masonryFrame: settings(value.masonryFrame, masonryFrameStageFields, 'masonry frame') } : {}),
+    ...(Object.hasOwn(value, 'groundPocketLoads') ? { groundPocketLoads: readGroundPocketSettings(value.groundPocketLoads) } : {}),
+    ...(Object.hasOwn(value, 'floorSection') ? { floorSection: settings(value.floorSection, floorSectionStageFields, 'floor section') } : {}),
+    ...(Object.hasOwn(value, 'upperRoofBearing') ? { upperRoofBearing: settings(value.upperRoofBearing, upperRoofBearingStageFields, 'upper roof bearing') } : {}),
     ...(Object.hasOwn(value, 'retainedComponents') ? { retainedComponents: settings(value.retainedComponents, retainedFields, 'retained components') } : {}),
     ...(Object.hasOwn(value, 'groundSection') ? { groundSection: settings(value.groundSection, ['caseId', 'settings'], 'ground section') } : {}),
     ...(Object.hasOwn(value, 'houseVerticalProfile') ? { houseVerticalProfile: settings(value.houseVerticalProfile, [], 'house vertical profile') } : {}),
@@ -197,15 +245,19 @@ function admitStages(value: unknown): EngineeringStages {
     ...(Object.hasOwn(value, 'inletSillInsert') ? { inletSillInsert: settings(value.inletSillInsert, insertFields, 'inlet sill insert') } : {}),
     ...(Object.hasOwn(value, 'inletFault') ? { inletFault: settings(value.inletFault, faultFields, 'inlet fault') } : {}),
     ...(Object.hasOwn(value, 'fixedInlet') ? { fixedInlet: settings(value.fixedInlet, Object.keys(readFixedInletSettings()), 'fixed inlet') } : {}),
+    ...(Object.hasOwn(value, 'inletSourceEnvelope') ? { inletSourceEnvelope: (()=>{const stage=settings(value.inletSourceEnvelope,[...inletSourceEnvelopeFields,'splitPlantRoom','storeDrain'],'inlet source envelope');return{...stage,...(Object.hasOwn(stage,'storeDrain')?{storeDrain:admitStoreDrainChoice(stage.storeDrain)}:{}),...(Object.hasOwn(stage,'splitPlantRoom')?{splitPlantRoom:admitSplitPlantRoomChoice(stage.splitPlantRoom)}:{})}})() } : {}),
+    ...(Object.hasOwn(value,'plantCarrier')?{plantCarrier:{choice:admitPlantCarrierChoice(settings(value.plantCarrier,['choice'],'Plant carrier').choice)}}:{}),
+    ...(Object.hasOwn(value, 'inletCabinet') ? { inletCabinet: settings(value.inletCabinet, inletCabinetStageFields, 'inlet cabinet') } : {}),
     ...(Object.hasOwn(value, 'inletRemovals') ? { inletRemovals: branchSettings(value.inletRemovals, removalFields, 'inlet removal') } : {}),
     ...(Object.hasOwn(value, 'inletCovers') ? { inletCovers: branchSettings(value.inletCovers, inletFields, 'inlet cover') } : {}),
     ...(Object.hasOwn(value, 'inletAssembly') ? { inletAssembly: settings(value.inletAssembly, assemblyFields, 'inlet assembly') } : {}),
     ...(Object.hasOwn(value, 'studyRoomKit') ? { studyRoomKit: settings(value.studyRoomKit, studyFields, 'Study room kit') } : {}),
+    ...(Object.hasOwn(value, 'studyLighting') ? { studyLighting: settings(value.studyLighting, studyLightingStageFields, 'Study lighting') } : {}),
   }
   return stages
 }
 
-export async function compileEngineeringDocument(input: unknown) {
+function prepareEngineeringDocument(input: unknown) {
   if (!exactKeys(input, ['schema', 'design', 'bindings', 'stages']) || input.schema !== 'current-engineering-document/1') {
     throw new TypeError('Expected a versioned current engineering document with design, source bindings and stages')
   }
@@ -216,6 +268,12 @@ export async function compileEngineeringDocument(input: unknown) {
     throw new Error('Stale engineering source or implementation binding; explicitly read and review a refreshed document')
   }
   const stages = admitStages(input.stages)
+  if (stages.studyLighting && !stages.studyRoomKit) throw new Error('Study lighting requires the sole explicit saved studyRoomKit stage')
+  if (stages.studyLighting) admitStudyLightingCase({ schema: 'ias-study-lighting-case/1', units: 'mm', ...stages.studyLighting })
+  if(stages.plantCarrier&&!stages.inletSourceEnvelope)throw Error('Plant carrier requires the same saved inletSourceEnvelope stage')
+  if(stages.groundPocketLoads&&(!stages.floorSection||!stages.inletSourceEnvelope||!stages.groundSection))throw Error('Ground pocket loads require sole saved floorSection, inletSourceEnvelope and groundSection stages')
+  if (stages.floorSection && (!stages.upperRoofBearing || typeof stages.floorSection.thicknessMm !== 'number' || !Number.isFinite(stages.floorSection.thicknessMm) || stages.floorSection.thicknessMm < 200 || stages.floorSection.thicknessMm > 250)) throw new Error('Floor section requires sole saved upperRoofBearing controls and explicit finite thickness 200..250 mm')
+  if (stages.upperRoofBearing && !stages.masonryFrame) throw new Error('Upper roof bearing requires the sole saved masonryFrame controls and distributed floor')
   if (stages.houseVerticalProfile && !stages.groundSection) throw new Error('The house vertical profile requires the sole saved groundSection stage')
   if (stages.serviceFloor && !stages.groundSection) throw new Error('The service floor requires an explicit saved groundSection stage; its floor levels cannot be supplied independently')
   const document = { schema: input.schema, design: resolved.design, bindings: observedBindings, stages }
@@ -224,11 +282,26 @@ export async function compileEngineeringDocument(input: unknown) {
     planDigest: compile.source.planDigest,
     sourceBindingsDigest: sha256SemanticFingerprint(observedBindings),
   }
+  return { resolved, compile, observedBindings, stages, documentIdentity }
+}
+
+/** Same admission and identity as the heavy compiler, without running analysis. */
+export function readEngineeringDocumentIdentity(input: unknown) {
+  return prepareEngineeringDocument(input).documentIdentity
+}
+
+export async function compileEngineeringDocument(input: unknown) {
+  const { resolved, compile, observedBindings, stages, documentIdentity } = prepareEngineeringDocument(input)
   const engineering: {
+    steelPrecast?: Awaited<ReturnType<typeof compile.steelPrecastCase>>
     structuralSuccessor?: Awaited<ReturnType<typeof compile.structuralSuccessorCase>>
     distributedFloor?: Awaited<ReturnType<typeof compile.distributedFloorCase>>
     joinedRcFloor?: Awaited<ReturnType<typeof compile.joinedRcFloorCase>>
     verticalRcFloor?: Awaited<ReturnType<typeof compile.verticalRcFloorCase>>
+    masonryFrame?: Awaited<ReturnType<typeof compile.masonryFrameCase>>
+    upperRoofBearing?: Awaited<ReturnType<typeof compile.upperRoofBearingCase>>
+    floorSection?: Awaited<ReturnType<typeof compile.floorSectionCase>>
+    groundPocketLoads?: ReturnType<typeof runGroundPocketComparison>
     retainedComponents?: Awaited<ReturnType<typeof compile.retainedComponentCase>>
     groundSection?: Awaited<ReturnType<typeof compile.groundSectionCase>>
     houseVerticalProfile?: Awaited<ReturnType<typeof compile.houseVerticalProfileCase>>
@@ -239,24 +312,38 @@ export async function compileEngineeringDocument(input: unknown) {
     inletSillInsert?: Awaited<ReturnType<typeof compile.inletSillInsert>>
     inletFault?: Awaited<ReturnType<typeof compile.inletFault>>
     fixedInlet?: Awaited<ReturnType<typeof compile.fixedInletCase>>
+    inletSourceEnvelope?: Awaited<ReturnType<typeof compile.inletSourceEnvelopeCase>>
+    plantCarrier?: Awaited<ReturnType<typeof compile.plantCarrierCase>>
+    inletCabinet?: Awaited<ReturnType<typeof compile.inletCabinetCase>>
     inletRemovals?: readonly Awaited<ReturnType<typeof compile.inletRemoval>>[]
     inletCovers?: readonly Awaited<ReturnType<typeof compile.inletCover>>[]
     inletAssembly?: ReturnType<typeof compileInletAssembly>
     studyRoomKit?: Awaited<ReturnType<typeof compile.studyRoomKit>>
+    studyLighting?: Awaited<ReturnType<typeof compile.studyLighting>>
   } = {}
   const manifest: { stage: string; settingsDigest: string; resultDigest: string; controls: readonly string[]; dependsOn: readonly string[];
-    applicability?: { state: 'withheld-for-stage-change'; controllingStage: 'roofPitch' | 'groundSection' | 'joinedRcFloor' | 'verticalRcFloor';
+    applicability?: { state: 'withheld-for-stage-change' | 'withheld-for-source-correspondence'; controllingStage: 'steelPrecast' | 'roofPitch' | 'groundSection' | 'joinedRcFloor' | 'verticalRcFloor' | 'masonryFrame' | 'upperRoofBearing' | 'floorSection' | 'inletCabinet' | 'inletSourceEnvelope' | 'stairCorrespondence';
       additionalControllingStages?: readonly string[]; reason: string } }[] = []
-  const coordinationDiagnostics: { code: string; state: 'uncoordinated-comparisons'; stages: readonly string[]; message: string }[] = []
+  const coordinationDiagnostics: { code: string; objectId?: string; state: 'uncoordinated-comparisons'; stages: readonly string[]; message: string }[] = []
   const recordResult = (stage: string, settings: unknown, result: unknown, upstream: readonly string[] = []) => {
     manifest.push({ stage, settingsDigest: sha256SemanticFingerprint(settings), resultDigest: sha256SemanticFingerprint(result),
       controls: object(settings) && Object.keys(settings).length ? Object.keys(settings).sort().map(key => `stages.${stage}.${key}`) : ['design'],
       dependsOn: ['design', 'bindings.disciplines', 'bindings.implementations', ...upstream] })
   }
+  let savedFloor:ReturnType<typeof savedFloorSectionCase>|undefined
+  let savedInlet:unknown
   const base = await compileCurrentDesignBundle(resolved.design)
   recordResult('plans', {}, base.plans)
   recordResult('occupiedServices', {}, base.occupiedServices)
   recordResult('selectedWaterEvent', {}, base.selectedWaterEvent)
+  if (base.stairCorrespondence) recordResult('stairCorrespondence', {}, base.stairCorrespondence, ['plans', 'occupiedServices'])
+  if (stages.steelPrecast) {
+    const request = await compile.readSteelPrecastCase()
+    engineering.steelPrecast = await compile.steelPrecastCase({ ...request.comparison, settings: stages.steelPrecast })
+    recordResult('steelPrecast', stages.steelPrecast, engineering.steelPrecast, ['occupiedServices', 'bindings.authoredDefaults'])
+    coordinationDiagnostics.push(...engineering.steelPrecast.diagnostics.map(d => ({ ...d,
+      state: 'uncoordinated-comparisons' as const, stages: ['steelPrecast'] })))
+  }
   if (stages.roofPitch) {
     if (!exactKeys(stages.roofPitch, ['pitchDeg'])) throw new TypeError('The saved roof stage requires its authored pitch')
     const request = await compile.readRoofPitchCase()
@@ -309,6 +396,64 @@ export async function compileEngineeringDocument(input: unknown) {
       joined.applicability = { state: 'withheld-for-stage-change', controllingStage: 'verticalRcFloor',
         reason: 'This earlier joined portal replay omits the actual vertical plate self-weight and finite clear-core normal bearings. It cannot be combined with or substitute for the verticalRcFloor head response.' }
     }
+  }
+  let sharedMasonryFrame: ReturnType<typeof savedMasonryFrameCase> | undefined
+  if (stages.masonryFrame) {
+    const request = await compile.readMasonryFrameCase()
+    sharedMasonryFrame = savedMasonryFrameCase(request.masonry, stages.masonryFrame, sharedDistributedFloor)
+  }
+  if (stages.masonryFrame && !stages.upperRoofBearing) {
+    engineering.masonryFrame = await compile.masonryFrameCase(sharedMasonryFrame!)
+    recordResult('masonryFrame', stages.masonryFrame, engineering.masonryFrame, ['distributedFloor'])
+    if (engineering.masonryFrame.roofCoupling) {
+      const reason = 'The coupled structural roof retains ring master Z6600 and heel Z6860 mm, with no qualified roof-weather datum. The nominal/MAT weather geometry is a different source comparison; neither its roofPitch field nor the retained water event is evidence for this coupled structure.'
+      for (const companion of ['roofPitch', 'selectedWaterEvent']) {
+        const row = manifest.find(item => item.stage === companion)
+        if (!row) continue
+        const previous = row.applicability
+        row.dependsOn = [...new Set([...row.dependsOn, 'masonryFrame'])]
+        row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'masonryFrame',
+          ...(previous ? { additionalControllingStages: [...new Set([previous.controllingStage,
+            ...(previous.additionalControllingStages ?? [])])].filter(value => value !== 'masonryFrame') } : {}),
+          reason: [previous?.reason, reason].filter(Boolean).join(' ') }
+      }
+      coordinationDiagnostics.push({ code: 'COUPLED_ROOF_WEATHER_NOT_COORDINATED', state: 'uncoordinated-comparisons',
+        stages: ['masonryFrame', ...(engineering.roofPitch ? ['roofPitch'] : []), 'selectedWaterEvent'], message: reason })
+    }
+    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor']) {
+      const preceding = manifest.find(row => row.stage === stage)
+      if (!preceding) continue
+      if (stage !== 'distributedFloor') preceding.dependsOn = [...new Set([...preceding.dependsOn, 'masonryFrame'])]
+      preceding.applicability = { state: 'withheld-for-stage-change', controllingStage: 'masonryFrame',
+        reason: 'The separate masonry arch and straight frame replace the former curved RC load path. Earlier membrane/curved-frame responses cannot substitute for or be added to this actual joined gravity response. All remain unqualified comparisons.' }
+    }
+  }
+  let sharedUpperRoofBearing: ReturnType<typeof savedUpperRoofBearingCase> | undefined
+  if (stages.upperRoofBearing) {
+    const request = await compile.readUpperRoofBearingCase()
+    sharedUpperRoofBearing = savedUpperRoofBearingCase(request.bearing, stages.upperRoofBearing, sharedMasonryFrame!)
+  }
+  if (stages.upperRoofBearing && !stages.floorSection) {
+    engineering.upperRoofBearing = await compile.upperRoofBearingCase(sharedUpperRoofBearing!)
+    recordResult('upperRoofBearing', stages.upperRoofBearing, engineering.upperRoofBearing, ['distributedFloor', 'stages.masonryFrame'])
+    const reason = 'Compression-only upper masonry seats replace the intermediate bilateral roof paths in one actual floor/roof/52-head comparison. Source-ground-0 axial point bearings and the inherited ring have no qualified weather datum, finite pad pressure/sliding, complete wall/roof load or installed acceptance.'
+    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'roofPitch', 'selectedWaterEvent']) {
+      const row = manifest.find(item => item.stage === stage)
+      if (!row) continue
+      const previous = row.applicability
+      if (stage !== 'distributedFloor') row.dependsOn = [...new Set([...row.dependsOn, 'upperRoofBearing'])]
+      row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'upperRoofBearing',
+        ...(previous ? { additionalControllingStages: [...new Set([previous.controllingStage, ...(previous.additionalControllingStages ?? [])])] } : {}),
+        reason: [previous?.reason, reason].filter(Boolean).join(' ') }
+    }
+    coordinationDiagnostics.push({ code: 'UPPER_MASONRY_ROOF_SEATS_UNQUALIFIED', state: 'uncoordinated-comparisons',
+      stages: ['upperRoofBearing', ...(engineering.roofPitch ? ['roofPitch'] : []), 'selectedWaterEvent'], message: reason })
+  }
+  if (stages.floorSection) {
+    const request = await compile.readFloorSectionCase()
+    savedFloor=savedFloorSectionCase(request.section, stages.floorSection, sharedUpperRoofBearing!)
+    engineering.floorSection = await compile.floorSectionCase(savedFloor)
+    recordResult('floorSection', stages.floorSection, engineering.floorSection, ['distributedFloor', 'stages.masonryFrame', 'stages.upperRoofBearing'])
   }
   if (stages.retainedComponents) {
     const request = await compile.readRetainedComponentCase()
@@ -429,9 +574,107 @@ export async function compileEngineeringDocument(input: unknown) {
     recordResult('inletAssembly', stages.inletAssembly, engineering.inletAssembly, ['inletSillInsert', 'inletFault',
       'inletRemovals/utility', 'inletRemovals/plant', 'inletCovers/utility', 'inletCovers/plant'])
   }
+  if (stages.inletCabinet) {
+    const request = await compile.readInletCabinetCase()
+    engineering.inletCabinet = await compile.inletCabinetCase({ ...request.cabinet,
+      settings: { ...request.cabinet.settings, ...stages.inletCabinet } })
+    recordResult('inletCabinet', stages.inletCabinet, engineering.inletCabinet)
+    const reason = 'The copper cabinet changes the incoming route, supports, operating space and renewal sequence. Retained occupied-service and former inlet outputs keep their source arrangement; they are not coordinated drawings or acceptance for this candidate.'
+    const previousInletStages = new Set(['occupiedServices', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletRemovals', 'inletCovers', 'inletAssembly'])
+    const affected = manifest.filter(row => previousInletStages.has(row.stage.split('/')[0]))
+    for (const row of affected) {
+      const previous = row.applicability
+      row.dependsOn = [...new Set([...row.dependsOn, 'inletCabinet'])]
+      row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'inletCabinet',
+        ...(previous ? { additionalControllingStages: [...new Set([previous.controllingStage,
+          ...(previous.additionalControllingStages ?? [])])].filter(value => value !== 'inletCabinet') } : {}),
+        reason: [previous?.reason, reason].filter(Boolean).join(' ') }
+    }
+    coordinationDiagnostics.push({ code: 'COPPER_CABINET_SERVICES_NOT_COORDINATED', state: 'uncoordinated-comparisons',
+      stages: ['inletCabinet', ...affected.map(row => row.stage)], message: reason })
+
+  }
+  if (stages.inletSourceEnvelope) {
+    const request = await compile.readInletSourceEnvelopeCase()
+    const {splitPlantRoom,storeDrain,...sourceSettings}=stages.inletSourceEnvelope,{splitPlantRoom:_boundCurrentPlantRoom,storeDrain:_boundCurrentStoreDrain,...baseCase}=request.sourceEnvelope
+    savedInlet={ ...baseCase,
+      ...(splitPlantRoom?{splitPlantRoom:admitSplitPlantRoomChoice(splitPlantRoom)}:{}),...(storeDrain?{storeDrain:admitStoreDrainChoice(storeDrain)}:{}),settings: { ...request.sourceEnvelope.settings, ...sourceSettings } }
+    engineering.inletSourceEnvelope = await compile.inletSourceEnvelopeCase(savedInlet, engineering.groundSection, engineering.houseVerticalProfile)
+    recordResult('inletSourceEnvelope', stages.inletSourceEnvelope, engineering.inletSourceEnvelope, [...(engineering.groundSection?['groundSection']:[]),...(engineering.houseVerticalProfile?['houseVerticalProfile']:[])])
+    const reason = 'The source-envelope comparison authors boundary restrictions and a whole internal service-hub replacement. Neither the retained occupied network nor earlier inlet/cabinet outputs include that source or room; their former fault and operating claims are withheld.'
+    const previousStages = new Set(['occupiedServices', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletRemovals', 'inletCovers', 'inletAssembly'])
+    const affected = manifest.filter(row => previousStages.has(row.stage.split('/')[0]))
+    for (const row of affected) {
+      const previous = row.applicability
+      row.dependsOn = [...new Set([...row.dependsOn, 'inletSourceEnvelope'])]
+      row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'inletSourceEnvelope',
+        ...(previous ? { additionalControllingStages: [...new Set([previous.controllingStage,
+          ...(previous.additionalControllingStages ?? [])])].filter(value => value !== 'inletSourceEnvelope') } : {}),
+        reason: [previous?.reason, reason].filter(Boolean).join(' ') }
+    }
+    coordinationDiagnostics.push({ code: 'INLET_SOURCE_AND_ROOM_REPLAN_NOT_COORDINATED', state: 'uncoordinated-comparisons',
+      stages: ['inletSourceEnvelope', ...affected.map(row => row.stage)], message: reason })
+  }
+  if(stages.plantCarrier){
+    const request=await compile.readPlantCarrierCase()
+    engineering.plantCarrier=await compile.plantCarrierCase({...request,choice:admitPlantCarrierChoice(stages.plantCarrier.choice)},savedInlet,engineering.groundSection,engineering.houseVerticalProfile)
+    recordResult('plantCarrier',stages.plantCarrier,engineering.plantCarrier,['inletSourceEnvelope',...(engineering.groundSection?['groundSection']:[]),...(engineering.houseVerticalProfile?['houseVerticalProfile']:[])])
+    coordinationDiagnostics.push({code:'PLANT_CARRIER_RECEIVER_NOT_ADOPTED',state:'uncoordinated-comparisons',stages:['plantCarrier','inletSourceEnvelope'],message:'Finite carrier uses the explicitly unadopted occupied RC receiver in local FFL coordinates. Actual floor/wall/anchor/collar, operating thermal clearance and cold release remain unqualified; steel/precast reception is not inferred.'})
+  }
+  if(stages.groundPocketLoads){
+    engineering.groundPocketLoads=runGroundPocketComparison(resolved,stages.groundPocketLoads,savedFloor!,engineering.floorSection!,savedInlet,engineering.groundSection!,engineering.houseVerticalProfile)
+    recordResult('groundPocketLoads',stages.groundPocketLoads,engineering.groundPocketLoads,['floorSection','inletSourceEnvelope','groundSection',...(engineering.houseVerticalProfile?['houseVerticalProfile']:[])])
+    coordinationDiagnostics.push(...engineering.groundPocketLoads.diagnostics.map(row=>({...row,state:'uncoordinated-comparisons' as const,stages:['groundPocketLoads','floorSection','inletSourceEnvelope']})))
+  }
   if (stages.studyRoomKit) {
-    engineering.studyRoomKit = await compile.studyRoomKit({ schema: 'ias-study-room-kit-case/1', units: 'mm', ...stages.studyRoomKit })
-    recordResult('studyRoomKit', stages.studyRoomKit, engineering.studyRoomKit)
+    engineering.studyRoomKit = await compile.studyRoomKit({ schema: 'ias-study-room-kit-case/1', units: 'mm', ...stages.studyRoomKit }, stages.distributedFloor)
+    recordResult('studyRoomKit', stages.studyRoomKit, engineering.studyRoomKit, stages.distributedFloor ? ['stages.distributedFloor'] : [])
+    const renewal = engineering.studyRoomKit.kit.floor.ordinaryHandling
+    if (renewal && 'diagnostics' in renewal && renewal.diagnostics.some(issue => issue.code === 'IAS_ORDINARY_RENEWAL_REQUIRES_CURRENT_PART_PLAN')) {
+      coordinationDiagnostics.push({ code: 'STUDY_RENEWAL_PLAN_INAPPLICABLE', state: 'uncoordinated-comparisons',
+        stages: ['distributedFloor', 'studyRoomKit'],
+        message: 'The saved handling plan does not name the current floor part family. All former renewal witnesses are withheld; author and replay a current plan before claiming renewal.' })
+    }
+  }
+  if (stages.studyLighting) {
+    engineering.studyLighting = await compile.studyLighting({ schema: 'ias-study-lighting-case/1', units: 'mm', ...stages.studyLighting }, engineering.studyRoomKit!)
+    recordResult('studyLighting', stages.studyLighting, engineering.studyLighting, ['bindings.authoredDefaults', 'studyRoomKit', 'occupiedServices'])
+  }
+  if (engineering.floorSection) {
+    const reason = 'The authored section replaces plate/membrane stiffness, work maps, actual mass and upper body starts in one roof/floor/52-head solve. Nominal plans and fixed-origin pressures are explicit controls; finish, stairs, services, weather tributaries, joints and reinforcement have not been adopted.'
+    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'roofPitch', 'selectedWaterEvent', 'houseVerticalProfile', 'serviceFloor', 'studyRoomKit', 'studyLighting', 'occupiedServices']) {
+      const row = manifest.find(item => item.stage === stage)
+      if (!row) continue
+      const previous = row.applicability
+      if (stage !== 'distributedFloor') row.dependsOn = [...new Set([...row.dependsOn, 'floorSection'])]
+      row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'floorSection',
+        ...(previous ? { additionalControllingStages: [...new Set([previous.controllingStage, ...(previous.additionalControllingStages ?? [])])] } : {}),
+        reason: [previous?.reason, reason].filter(Boolean).join(' ') }
+    }
+    coordinationDiagnostics.push({ code: 'FLOOR_SECTION_NOT_ARCHITECTURALLY_ADOPTED', state: 'uncoordinated-comparisons',
+      stages: ['floorSection', 'selectedWaterEvent', 'houseVerticalProfile', 'serviceFloor', 'studyRoomKit'], message: reason })
+    if (engineering.floorSection.seatedWetSupport) coordinationDiagnostics.push({ code: 'SEATED_WET_SUPPORT_NOT_ADOPTED', state: 'uncoordinated-comparisons',
+      stages: ['floorSection', 'occupiedServices', 'selectedWaterEvent', 'studyRoomKit'],
+      message: 'The seated wet beam, original RC piers and finite normal pads use this same floor/roof/foundation model. Empty pier-head recesses remain explicit; bearing material, reinforcement/development, local joints, stair/service access and independent finish/thermal/air/weather closure remain unqualified. Bearing tension, friction and beam-column moment fixity are not credited.' })
+    if (engineering.floorSection.wetBeamCutRecovery) coordinationDiagnostics.push({ code: 'WET_BEAM_COMPLETE_ENVELOPE_UNAVAILABLE', state: 'uncoordinated-comparisons',
+      stages: ['floorSection'], message: 'STR/wet-wall-support: '+engineering.floorSection.wetBeamCutRecovery.scope })
+    if (engineering.floorSection.wetGridCutRecovery) coordinationDiagnostics.push({ code: 'WET_GRID_COMPLETE_ENVELOPE_UNAVAILABLE', state: 'uncoordinated-comparisons',
+      stages: ['floorSection'], message: 'STR/wet-wall-support/grid: '+engineering.floorSection.wetGridCutRecovery.scope })
+    if (engineering.floorSection.finiteJointComparison) coordinationDiagnostics.push(...engineering.floorSection.finiteJointComparison.diagnostics.map(row=>({...row,state:'uncoordinated-comparisons' as const,stages:['floorSection']})))
+    if (engineering.floorSection.lowerMasonryComparison) coordinationDiagnostics.push(...engineering.floorSection.lowerMasonryComparison.diagnostics.map(row=>({...row,state:'uncoordinated-comparisons' as const,stages:['floorSection']})))
+    if (engineering.floorSection.cageComparison) coordinationDiagnostics.push(...engineering.floorSection.cageComparison.diagnostics.map(row => ({
+      ...row, stages: ['floorSection'],
+    })))
+    for (const conflict of engineering.floorSection.servicePenetrations.conflicts) {
+      coordinationDiagnostics.push({ code: 'UNQUALIFIED_SERVICE_PENETRATION', state: 'uncoordinated-comparisons',
+        stages: ['floorSection', 'occupiedServices'],
+        message: `${engineering.floorSection.servicePenetrations.sourcePath}#PV.DCRequiredRoutes/${conflict.routeIndex}/${conflict.segmentIndex} intersects actual slab material at ${JSON.stringify(conflict.intervalXYZMm)}. ${conflict.preExistingAt200Mm ? 'This conflict already exists at RC200.' : 'This intersection enters the added slab band.'} No new hole, qualified envelope or service fit is inferred.` })
+    }
+    for (const conflict of engineering.floorSection.servicePenetrations.additionalMaterialConflicts) {
+      coordinationDiagnostics.push({ code: 'UNQUALIFIED_SERVICE_PENETRATION', state: 'uncoordinated-comparisons',
+        stages: ['floorSection', 'occupiedServices'],
+        message: `${engineering.floorSection.servicePenetrations.sourcePath}#PV.DCRequiredRoutes/${conflict.routeIndex}/${conflict.segmentIndex} intersects actual ${conflict.solidId} at ${JSON.stringify(conflict.intervalXYZMm)}. This beam/post material replaces the omitted slab footprint; no new hole, qualified envelope or service fit is inferred.` })
+    }
   }
   if (engineering.groundSection) {
     const sourceReason = 'The retained source output does not adopt the saved ground-section levels, raised walls or service-floor arrangement; its drawing and prior evidence remain source comparisons.'
@@ -443,12 +686,35 @@ export async function compileEngineeringDocument(input: unknown) {
       row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'groundSection',
         ...(previous ? { additionalControllingStages: [...new Set([previous.controllingStage,
           ...(previous.additionalControllingStages ?? [])])].filter(value => value !== 'groundSection') } : {}),
-        reason: [previous?.reason, ['joinedRcFloor', 'verticalRcFloor'].includes(row.stage) ? rcReason : sourceReason].filter(Boolean).join(' ') }
+        reason: [previous?.reason, ['joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection'].includes(row.stage) ? rcReason : sourceReason].filter(Boolean).join(' ') }
     }
     coordinationDiagnostics.push({ code: 'GROUND_STAGE_OUTPUTS_NOT_COORDINATED', state: 'uncoordinated-comparisons',
       stages: ['groundSection', ...affected.map(row => row.stage)], message: sourceReason })
-    if (engineering.joinedRcFloor || engineering.verticalRcFloor) coordinationDiagnostics.push({ code: 'RC_GROUND_DATUM_NOT_COORDINATED',
-      state: 'uncoordinated-comparisons', stages: [...(engineering.joinedRcFloor ? ['joinedRcFloor'] : []), ...(engineering.verticalRcFloor ? ['verticalRcFloor'] : []), 'groundSection'], message: rcReason })
+    if (engineering.joinedRcFloor || engineering.verticalRcFloor || engineering.masonryFrame || engineering.upperRoofBearing || engineering.floorSection) coordinationDiagnostics.push({ code: 'RC_GROUND_DATUM_NOT_COORDINATED',
+      state: 'uncoordinated-comparisons', stages: [...(engineering.joinedRcFloor ? ['joinedRcFloor'] : []), ...(engineering.verticalRcFloor ? ['verticalRcFloor'] : []), ...(engineering.masonryFrame ? ['masonryFrame'] : []), ...(engineering.upperRoofBearing ? ['upperRoofBearing'] : []), ...(engineering.floorSection ? ['floorSection'] : []), 'groundSection'], message: rcReason })
+  }
+  if (base.stairCorrespondence?.diagnostics.length) {
+    coordinationDiagnostics.push(...base.stairCorrespondence.diagnostics)
+    const affected = ['occupiedServices', 'selectedWaterEvent', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor',
+      'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'retainedComponents', 'houseVerticalProfile']
+    for (const row of manifest.filter(item => affected.includes(item.stage))) {
+      const previous = row.applicability
+      row.applicability = { state: previous?.state ?? 'withheld-for-source-correspondence', controllingStage: previous?.controllingStage ?? 'stairCorrespondence',
+        ...(previous ? { additionalControllingStages: [...new Set([...(previous.additionalControllingStages ?? []), 'stairCorrespondence'])] } : {}),
+        reason: [previous?.reason, ...base.stairCorrespondence.diagnostics.map(issue => issue.message)].filter(Boolean).join(' ') }
+    }
+  }
+  if (engineering.steelPrecast) {
+    coordinationDiagnostics.push(...engineering.steelPrecast.occupiedPlan.diagnostics.map(d => ({ ...d, state: 'uncoordinated-comparisons' as const, stages: ['steelPrecast'] })))
+    const reason = 'Steel/precast is a separately computed structural and vertical comparison. Returned source plans, roof, stair, services, RC actions and foundation results have not been recomputed for this scheme.'
+    for (const row of manifest.filter(v => v.stage !== 'steelPrecast')) {
+      const previous = row.applicability
+      row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'steelPrecast',
+        ...(previous ? { additionalControllingStages: [...new Set([previous.controllingStage, ...(previous.additionalControllingStages ?? [])])] } : {}),
+        reason: [previous?.reason, reason].filter(Boolean).join(' ') }
+    }
+    coordinationDiagnostics.push({ code: 'STEEL_PRECAST_NOT_JOINED_TO_SOURCE_HOUSE', state: 'uncoordinated-comparisons',
+      stages: ['steelPrecast', ...manifest.filter(v => v.stage !== 'steelPrecast').map(v => v.stage)], message: reason })
   }
   const completedBindings = sourceBindings(resolveCurrentDesign(resolved.design))
   if (stableJsonStringify(completedBindings) !== stableJsonStringify(observedBindings)) {

@@ -1,0 +1,520 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title desc" data-view-id="STR-PRECAST-UNIT-PLAN" data-source-id="east-ns-uncapped-long-25-camber" data-scale-denominator="50">
+<title id="title">Located precast units and floor-layer support routes</title>
+<desc id="desc">41 candidate spanning units, located joints and closures, actual source openings and receiving lines. Numbers identify computed units, not approved manufacturing marks.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<rect x="0" y="0" width="420" height="297" class="fill-paper" data-entity="paper-background"/>
+<text x="14" y="12" class="text-label" text-anchor="start" data-entity="unit-title">Precast floor · located unit layout</text>
+<text x="14" y="19" class="text-note" text-anchor="start" data-entity="unit-subtitle">North up · 1:50 on A3 · candidate dimensions in mm · no site cutting authorised</text>
+<rect x="20.05" y="197.504" width="0.6" height="61.446" class="fill-context" data-entity="allocation-0"/>
+<rect x="20.05" y="175.804" width="0.718" height="21.7" class="fill-context" data-entity="allocation-1"/>
+<rect x="20.05" y="89.35" width="2" height="86.454" class="fill-context" data-entity="allocation-2"/>
+<rect x="20.05" y="87.95" width="51.327" height="1.4" class="fill-context" data-entity="allocation-3"/>
+<rect x="20.05" y="31.05" width="81.5" height="0.6" class="fill-context" data-entity="allocation-4"/>
+<rect x="70.35" y="202.596" width="1.027" height="8.804" class="fill-context" data-entity="allocation-5"/>
+<rect x="70.89" y="89.35" width="0.487" height="86.454" class="fill-context" data-entity="allocation-6"/>
+<rect x="74.323" y="210.6" width="33.131" height="0.8" class="fill-context" data-entity="allocation-7"/>
+<rect x="92.95" y="185.25" width="82.1" height="1.4" class="fill-context" data-entity="allocation-8"/>
+<rect x="92.95" y="105.5" width="0.8" height="79.75" class="fill-context" data-entity="allocation-9"/>
+<rect x="100.275" y="105.408" width="4.55" height="0.092" class="fill-context" data-entity="allocation-10"/>
+<rect x="100.275" y="100.792" width="1.275" height="4.616" class="fill-context" data-entity="allocation-11"/>
+<rect x="100.275" y="34.208" width="2.55" height="66.584" class="fill-context" data-entity="allocation-12"/>
+<rect x="100.275" y="31.65" width="1.275" height="2.558" class="fill-context" data-entity="allocation-13"/>
+<rect x="110" y="258.35" width="48" height="0.6" class="fill-context" data-entity="allocation-14"/>
+<rect x="112.546" y="256.95" width="42.908" height="1.4" class="fill-context" data-entity="allocation-15"/>
+<rect x="160.546" y="210.6" width="40.854" height="0.8" class="fill-context" data-entity="allocation-16"/>
+<rect x="163.175" y="105.408" width="4.55" height="0.092" class="fill-context" data-entity="allocation-17"/>
+<rect x="165.175" y="99.2" width="2.55" height="1.592" class="fill-context" data-entity="allocation-18"/>
+<rect x="165.175" y="99.05" width="82.175" height="0.15" class="fill-context" data-entity="allocation-19"/>
+<rect x="165.175" y="34.208" width="1.275" height="64.842" class="fill-context" data-entity="allocation-20"/>
+<rect x="166.45" y="100.792" width="1.275" height="4.616" class="fill-context" data-entity="allocation-21"/>
+<rect x="174.25" y="105.5" width="0.8" height="79.75" class="fill-context" data-entity="allocation-22"/>
+<rect x="200" y="211.4" width="1.4" height="47.55" class="fill-context" data-entity="allocation-23"/>
+<rect x="200.6" y="137.546" width="0.8" height="73.054" class="fill-context" data-entity="allocation-24"/>
+<rect x="200.6" y="99.35" width="0.8" height="33.104" class="fill-context" data-entity="allocation-25"/>
+<rect x="200.6" y="99.2" width="46.75" height="0.15" class="fill-context" data-entity="allocation-26"/>
+<rect x="247.232" y="99.35" width="0.118" height="159.6" class="fill-context" data-entity="allocation-27"/>
+<rect x="93.75" y="180" width="80.5" height="5.25" class="fill-faint" data-entity="allocation-28"/>
+<rect x="93.75" y="110" width="5.25" height="70" class="fill-faint" data-entity="allocation-29"/>
+<rect x="93.75" y="105.5" width="80.5" height="4.5" class="fill-faint" data-entity="allocation-30"/>
+<rect x="169" y="110" width="5.25" height="70" class="fill-faint" data-entity="allocation-31"/>
+<rect x="20.05" y="87.85" width="51.8" height="0.1" class="fill-faint" data-entity="allocation-32"/>
+<rect x="20.05" y="63.85" width="51.8" height="0.2" class="fill-faint" data-entity="allocation-33"/>
+<rect x="20.05" y="47.7" width="51.8" height="0.2" class="fill-faint" data-entity="allocation-34"/>
+<rect x="20.05" y="31.65" width="51.8" height="0.1" class="fill-faint" data-entity="allocation-35"/>
+<rect x="20.65" y="200.25" width="0.1" height="58.7" class="fill-faint" data-entity="allocation-36"/>
+<rect x="20.768" y="178.55" width="0.1" height="21.3" class="fill-faint" data-entity="allocation-37"/>
+<rect x="44.55" y="200.25" width="0.2" height="58.7" class="fill-faint" data-entity="allocation-38"/>
+<rect x="44.668" y="178.55" width="0.2" height="21.3" class="fill-faint" data-entity="allocation-39"/>
+<rect x="57.4" y="200.25" width="0.2" height="58.7" class="fill-faint" data-entity="allocation-40"/>
+<rect x="58.173" y="178.55" width="0.2" height="21.3" class="fill-faint" data-entity="allocation-41"/>
+<rect x="70.25" y="200.25" width="0.1" height="58.7" class="fill-faint" data-entity="allocation-42"/>
+<rect x="70.35" y="211.4" width="0.1" height="47.55" class="fill-faint" data-entity="allocation-43"/>
+<rect x="71.677" y="178.55" width="0.1" height="21.3" class="fill-faint" data-entity="allocation-44"/>
+<rect x="71.877" y="210.5" width="37.923" height="0.1" class="fill-faint" data-entity="allocation-45"/>
+<rect x="71.877" y="186.65" width="37.923" height="0.1" class="fill-faint" data-entity="allocation-46"/>
+<rect x="71.877" y="186.55" width="21.073" height="0.1" class="fill-faint" data-entity="allocation-47"/>
+<rect x="71.877" y="178.35" width="21.073" height="0.1" class="fill-faint" data-entity="allocation-48"/>
+<rect x="71.877" y="178.25" width="21.073" height="0.1" class="fill-faint" data-entity="allocation-49"/>
+<rect x="71.877" y="154.25" width="21.073" height="0.2" class="fill-faint" data-entity="allocation-50"/>
+<rect x="71.877" y="130.25" width="21.073" height="0.2" class="fill-faint" data-entity="allocation-51"/>
+<rect x="71.877" y="117.825" width="21.073" height="0.2" class="fill-faint" data-entity="allocation-52"/>
+<rect x="71.877" y="105.5" width="21.073" height="0.1" class="fill-faint" data-entity="allocation-53"/>
+<rect x="71.877" y="105.4" width="28.398" height="0.1" class="fill-faint" data-entity="allocation-54"/>
+<rect x="71.877" y="87.95" width="28.398" height="0.1" class="fill-faint" data-entity="allocation-55"/>
+<rect x="72.25" y="87.85" width="28.025" height="0.1" class="fill-faint" data-entity="allocation-56"/>
+<rect x="72.25" y="63.85" width="28.025" height="0.2" class="fill-faint" data-entity="allocation-57"/>
+<rect x="72.25" y="47.7" width="28.025" height="0.2" class="fill-faint" data-entity="allocation-58"/>
+<rect x="72.25" y="31.65" width="28.025" height="0.1" class="fill-faint" data-entity="allocation-59"/>
+<rect x="94.25" y="211.4" width="0.2" height="47.55" class="fill-faint" data-entity="allocation-60"/>
+<rect x="102.825" y="76.792" width="62.35" height="0.2" class="fill-faint" data-entity="allocation-61"/>
+<rect x="102.825" y="52.792" width="62.35" height="0.2" class="fill-faint" data-entity="allocation-62"/>
+<rect x="109.9" y="211.4" width="0.1" height="47.55" class="fill-faint" data-entity="allocation-63"/>
+<rect x="110.2" y="210.2" width="47.6" height="0.1" class="fill-faint" data-entity="allocation-64"/>
+<rect x="110.2" y="186.65" width="47.6" height="0.1" class="fill-faint" data-entity="allocation-65"/>
+<rect x="158" y="211.4" width="0.1" height="47.55" class="fill-faint" data-entity="allocation-66"/>
+<rect x="158.2" y="210.5" width="42.4" height="0.1" class="fill-faint" data-entity="allocation-67"/>
+<rect x="158.2" y="186.65" width="42.4" height="0.1" class="fill-faint" data-entity="allocation-68"/>
+<rect x="166.45" y="31.05" width="0.1" height="68" class="fill-faint" data-entity="allocation-69"/>
+<rect x="167.725" y="105.4" width="32.875" height="0.1" class="fill-faint" data-entity="allocation-70"/>
+<rect x="167.725" y="99.2" width="32.875" height="0.1" class="fill-faint" data-entity="allocation-71"/>
+<rect x="175.05" y="186.55" width="25.55" height="0.1" class="fill-faint" data-entity="allocation-72"/>
+<rect x="175.05" y="162.55" width="25.55" height="0.2" class="fill-faint" data-entity="allocation-73"/>
+<rect x="175.05" y="138.55" width="25.55" height="0.2" class="fill-faint" data-entity="allocation-74"/>
+<rect x="175.05" y="121.975" width="25.55" height="0.2" class="fill-faint" data-entity="allocation-75"/>
+<rect x="175.05" y="105.5" width="25.55" height="0.1" class="fill-faint" data-entity="allocation-76"/>
+<rect x="181.9" y="211.4" width="0.2" height="47.55" class="fill-faint" data-entity="allocation-77"/>
+<rect x="190.35" y="31.05" width="0.2" height="68" class="fill-faint" data-entity="allocation-78"/>
+<rect x="199.9" y="211.4" width="0.1" height="47.55" class="fill-faint" data-entity="allocation-79"/>
+<rect x="201.4" y="135.2" width="0.1" height="123.75" class="fill-faint" data-entity="allocation-80"/>
+<rect x="201.4" y="99.35" width="0.1" height="35.45" class="fill-faint" data-entity="allocation-81"/>
+<rect x="214.35" y="31.05" width="0.2" height="68" class="fill-faint" data-entity="allocation-82"/>
+<rect x="225.3" y="135.2" width="0.2" height="123.75" class="fill-faint" data-entity="allocation-83"/>
+<rect x="225.3" y="99.35" width="0.2" height="35.45" class="fill-faint" data-entity="allocation-84"/>
+<rect x="230.8" y="31.05" width="0.2" height="68" class="fill-faint" data-entity="allocation-85"/>
+<rect x="247.132" y="135.2" width="0.1" height="123.75" class="fill-faint" data-entity="allocation-86"/>
+<rect x="247.132" y="99.35" width="0.1" height="35.45" class="fill-faint" data-entity="allocation-87"/>
+<rect x="247.25" y="31.05" width="0.1" height="68" class="fill-faint" data-entity="allocation-88"/>
+<rect x="22.05" y="89.65" width="0.3" height="86.154" class="fill-faint" data-entity="allocation-89"/>
+<rect x="22.05" y="89.35" width="48.84" height="0.3" class="fill-faint" data-entity="allocation-90"/>
+<rect x="70.35" y="89.65" width="0.54" height="86.154" class="fill-faint" data-entity="allocation-91"/>
+<rect x="112.546" y="256.65" width="42.908" height="0.3" class="fill-faint" data-entity="allocation-92"/>
+<rect x="101.55" y="101.292" width="64.9" height="4.116" class="fill-context" data-entity="allocation-93"/>
+<rect x="101.55" y="31.05" width="64.9" height="2.658" class="fill-context" data-entity="allocation-94"/>
+<rect x="104.825" y="105.408" width="58.35" height="0.092" class="fill-faint" data-entity="allocation-95"/>
+<rect x="48.47" y="176.35" width="21.88" height="2" class="fill-faint" data-entity="allocation-96"/>
+<rect x="20.65" y="199.85" width="50.727" height="0.4" class="fill-faint" data-entity="allocation-97"/>
+<rect x="20.65" y="197.504" width="0.118" height="2.346" class="fill-faint" data-entity="allocation-98"/>
+<rect x="20.768" y="178.35" width="50.609" height="0.2" class="fill-faint" data-entity="allocation-99"/>
+<rect x="20.768" y="176.35" width="27.702" height="2" class="fill-faint" data-entity="allocation-100"/>
+<rect x="20.768" y="175.804" width="1.582" height="0.546" class="fill-faint" data-entity="allocation-101"/>
+<rect x="70.35" y="200.25" width="1.027" height="2.346" class="fill-faint" data-entity="allocation-102"/>
+<rect x="70.35" y="175.804" width="1.027" height="2.546" class="fill-faint" data-entity="allocation-103"/>
+<rect x="71.377" y="210.6" width="2.946" height="0.8" class="fill-faint" data-entity="allocation-104"/>
+<rect x="71.377" y="202.596" width="0.5" height="8.004" class="fill-faint" data-entity="allocation-105"/>
+<rect x="71.377" y="199.85" width="0.5" height="2.746" class="fill-faint" data-entity="allocation-106"/>
+<rect x="71.377" y="175.804" width="0.5" height="2.746" class="fill-faint" data-entity="allocation-107"/>
+<rect x="71.377" y="87.95" width="0.5" height="87.854" class="fill-faint" data-entity="allocation-108"/>
+<rect x="71.777" y="197.504" width="0.1" height="2.346" class="fill-faint" data-entity="allocation-109"/>
+<rect x="71.777" y="180.896" width="0.1" height="16.608" class="fill-faint" data-entity="allocation-110"/>
+<rect x="71.777" y="178.55" width="0.1" height="2.346" class="fill-faint" data-entity="allocation-111"/>
+<rect x="71.85" y="31.65" width="0.4" height="56.3" class="fill-faint" data-entity="allocation-112"/>
+<rect x="107.454" y="210.6" width="4.246" height="0.8" class="fill-faint" data-entity="allocation-113"/>
+<rect x="109.8" y="210.3" width="1.9" height="0.3" class="fill-faint" data-entity="allocation-114"/>
+<rect x="109.8" y="186.65" width="0.4" height="23.65" class="fill-faint" data-entity="allocation-115"/>
+<rect x="110" y="256.65" width="2.546" height="1.7" class="fill-faint" data-entity="allocation-116"/>
+<rect x="110" y="211.4" width="1.7" height="45.25" class="fill-faint" data-entity="allocation-117"/>
+<rect x="155.454" y="256.65" width="2.546" height="1.7" class="fill-faint" data-entity="allocation-118"/>
+<rect x="156.3" y="211.4" width="1.7" height="45.25" class="fill-faint" data-entity="allocation-119"/>
+<rect x="156.3" y="210.6" width="4.246" height="0.8" class="fill-faint" data-entity="allocation-120"/>
+<rect x="156.3" y="210.3" width="1.9" height="0.3" class="fill-faint" data-entity="allocation-121"/>
+<rect x="157.8" y="186.65" width="0.4" height="23.65" class="fill-faint" data-entity="allocation-122"/>
+<rect x="200.6" y="135.2" width="0.8" height="2.346" class="fill-faint" data-entity="allocation-123"/>
+<rect x="200.6" y="134.8" width="46.632" height="0.4" class="fill-faint" data-entity="allocation-124"/>
+<rect x="200.6" y="132.454" width="0.8" height="2.346" class="fill-faint" data-entity="allocation-125"/>
+<rect x="101.55" y="100.792" width="64.9" height="0.5" class="fill-faint" data-entity="allocation-126"/>
+<rect x="101.55" y="33.708" width="64.9" height="0.5" class="fill-faint" data-entity="allocation-127"/>
+<rect x="20.65" y="197.504" width="52.2" height="5.092" class="fill-context" data-entity="support-study-north-cap"/>
+<rect x="20.65" y="197.504" width="52.2" height="5.092" class="line-secondary" data-entity="support-study-north-cap-edge"/>
+<rect x="69.504" y="31.65" width="5.092" height="56.3" class="fill-context" data-entity="support-rear-wet"/>
+<rect x="69.504" y="31.65" width="5.092" height="56.3" class="line-secondary" data-entity="support-rear-wet-edge"/>
+<rect x="107.454" y="186.65" width="5.092" height="71.7" class="fill-context" data-entity="support-entrance-west"/>
+<rect x="107.454" y="186.65" width="5.092" height="71.7" class="line-secondary" data-entity="support-entrance-west-edge"/>
+<rect x="155.454" y="186.65" width="5.092" height="71.7" class="fill-context" data-entity="support-entrance-east"/>
+<rect x="155.454" y="186.65" width="5.092" height="71.7" class="line-secondary" data-entity="support-entrance-east-edge"/>
+<rect x="71.377" y="87.95" width="2.946" height="124.05" class="fill-context" data-entity="support-stair-edge"/>
+<rect x="71.377" y="87.95" width="2.946" height="124.05" class="line-secondary" data-entity="support-stair-edge-edge"/>
+<rect x="20.768" y="175.804" width="52.082" height="5.092" class="fill-context" data-entity="support-stair-header"/>
+<rect x="20.768" y="175.804" width="52.082" height="5.092" class="line-secondary" data-entity="support-stair-header-edge"/>
+<rect x="198.6" y="132.454" width="48.632" height="5.092" class="fill-context" data-entity="support-bath-north"/>
+<rect x="198.6" y="132.454" width="48.632" height="5.092" class="line-secondary" data-entity="support-bath-north-edge"/>
+<rect x="20.75" y="200.25" width="23.8" height="58.7" class="fill-paper" data-entity="south-west/P1"/>
+<rect x="20.75" y="200.25" width="23.8" height="58.7" class="line-secondary" data-entity="south-west/P1-edge"/>
+<text x="32.65" y="228.8" class="text-note" text-anchor="middle" data-entity="south-west/P1-mark">U01</text>
+<line x1="32.65" y1="231.6" x2="32.65" y2="238.6" class="line-secondary" data-entity="south-west/P1-span"/>
+<line x1="32.65" y1="238.6" x2="31.25" y2="237.2" class="line-secondary" data-entity="south-west/P1-arrow-1"/>
+<line x1="32.65" y1="238.6" x2="34.05" y2="237.2" class="line-secondary" data-entity="south-west/P1-arrow-2"/>
+<rect x="44.75" y="200.25" width="12.65" height="58.7" class="fill-paper" data-entity="south-west/P2"/>
+<rect x="44.75" y="200.25" width="12.65" height="58.7" class="line-secondary" data-entity="south-west/P2-edge"/>
+<text x="51.075" y="228.8" class="text-note" text-anchor="middle" data-entity="south-west/P2-mark">U02</text>
+<line x1="51.075" y1="231.6" x2="51.075" y2="238.6" class="line-secondary" data-entity="south-west/P2-span"/>
+<line x1="51.075" y1="238.6" x2="49.675" y2="237.2" class="line-secondary" data-entity="south-west/P2-arrow-1"/>
+<line x1="51.075" y1="238.6" x2="52.475" y2="237.2" class="line-secondary" data-entity="south-west/P2-arrow-2"/>
+<rect x="57.6" y="200.25" width="12.65" height="58.7" class="fill-paper" data-entity="south-west/P3"/>
+<rect x="57.6" y="200.25" width="12.65" height="58.7" class="line-secondary" data-entity="south-west/P3-edge"/>
+<text x="63.925" y="228.8" class="text-note" text-anchor="middle" data-entity="south-west/P3-mark">U03</text>
+<line x1="63.925" y1="231.6" x2="63.925" y2="238.6" class="line-secondary" data-entity="south-west/P3-span"/>
+<line x1="63.925" y1="238.6" x2="62.525" y2="237.2" class="line-secondary" data-entity="south-west/P3-arrow-1"/>
+<line x1="63.925" y1="238.6" x2="65.325" y2="237.2" class="line-secondary" data-entity="south-west/P3-arrow-2"/>
+<rect x="70.45" y="211.4" width="23.8" height="47.55" class="fill-paper" data-entity="south-west-front/P1"/>
+<rect x="70.45" y="211.4" width="23.8" height="47.55" class="line-secondary" data-entity="south-west-front/P1-edge"/>
+<text x="82.35" y="234.375" class="text-note" text-anchor="middle" data-entity="south-west-front/P1-mark">U04</text>
+<line x1="82.35" y1="237.175" x2="82.35" y2="244.175" class="line-secondary" data-entity="south-west-front/P1-span"/>
+<line x1="82.35" y1="244.175" x2="80.95" y2="242.775" class="line-secondary" data-entity="south-west-front/P1-arrow-1"/>
+<line x1="82.35" y1="244.175" x2="83.75" y2="242.775" class="line-secondary" data-entity="south-west-front/P1-arrow-2"/>
+<rect x="94.45" y="211.4" width="15.45" height="47.55" class="fill-paper" data-entity="south-west-front/P2"/>
+<rect x="94.45" y="211.4" width="15.45" height="47.55" class="line-secondary" data-entity="south-west-front/P2-edge"/>
+<text x="102.175" y="234.375" class="text-note" text-anchor="middle" data-entity="south-west-front/P2-mark">U05</text>
+<line x1="102.175" y1="237.175" x2="102.175" y2="244.175" class="line-secondary" data-entity="south-west-front/P2-span"/>
+<line x1="102.175" y1="244.175" x2="100.775" y2="242.775" class="line-secondary" data-entity="south-west-front/P2-arrow-1"/>
+<line x1="102.175" y1="244.175" x2="103.575" y2="242.775" class="line-secondary" data-entity="south-west-front/P2-arrow-2"/>
+<rect x="158.1" y="211.4" width="23.8" height="47.55" class="fill-paper" data-entity="south-east-front/P1"/>
+<rect x="158.1" y="211.4" width="23.8" height="47.55" class="line-secondary" data-entity="south-east-front/P1-edge"/>
+<text x="170" y="234.375" class="text-note" text-anchor="middle" data-entity="south-east-front/P1-mark">U06</text>
+<line x1="170" y1="237.175" x2="170" y2="244.175" class="line-secondary" data-entity="south-east-front/P1-span"/>
+<line x1="170" y1="244.175" x2="168.6" y2="242.775" class="line-secondary" data-entity="south-east-front/P1-arrow-1"/>
+<line x1="170" y1="244.175" x2="171.4" y2="242.775" class="line-secondary" data-entity="south-east-front/P1-arrow-2"/>
+<rect x="182.1" y="211.4" width="17.8" height="47.55" class="fill-paper" data-entity="south-east-front/P2"/>
+<rect x="182.1" y="211.4" width="17.8" height="47.55" class="line-secondary" data-entity="south-east-front/P2-edge"/>
+<text x="191" y="234.375" class="text-note" text-anchor="middle" data-entity="south-east-front/P2-mark">U07</text>
+<line x1="191" y1="237.175" x2="191" y2="244.175" class="line-secondary" data-entity="south-east-front/P2-span"/>
+<line x1="191" y1="244.175" x2="189.6" y2="242.775" class="line-secondary" data-entity="south-east-front/P2-arrow-1"/>
+<line x1="191" y1="244.175" x2="192.4" y2="242.775" class="line-secondary" data-entity="south-east-front/P2-arrow-2"/>
+<rect x="20.868" y="178.55" width="23.8" height="21.3" class="fill-paper" data-entity="west-arrival/P1"/>
+<rect x="20.868" y="178.55" width="23.8" height="21.3" class="line-secondary" data-entity="west-arrival/P1-edge"/>
+<text x="32.768" y="188.4" class="text-note" text-anchor="middle" data-entity="west-arrival/P1-mark">U08</text>
+<line x1="32.768" y1="191.2" x2="32.768" y2="198.2" class="line-secondary" data-entity="west-arrival/P1-span"/>
+<line x1="32.768" y1="198.2" x2="31.368" y2="196.8" class="line-secondary" data-entity="west-arrival/P1-arrow-1"/>
+<line x1="32.768" y1="198.2" x2="34.168" y2="196.8" class="line-secondary" data-entity="west-arrival/P1-arrow-2"/>
+<rect x="44.868" y="178.55" width="13.304" height="21.3" class="fill-paper" data-entity="west-arrival/P2"/>
+<rect x="44.868" y="178.55" width="13.304" height="21.3" class="line-secondary" data-entity="west-arrival/P2-edge"/>
+<text x="51.52" y="188.4" class="text-note" text-anchor="middle" data-entity="west-arrival/P2-mark">U09</text>
+<line x1="51.52" y1="191.2" x2="51.52" y2="198.2" class="line-secondary" data-entity="west-arrival/P2-span"/>
+<line x1="51.52" y1="198.2" x2="50.12" y2="196.8" class="line-secondary" data-entity="west-arrival/P2-arrow-1"/>
+<line x1="51.52" y1="198.2" x2="52.92" y2="196.8" class="line-secondary" data-entity="west-arrival/P2-arrow-2"/>
+<rect x="58.373" y="178.55" width="13.304" height="21.3" class="fill-paper" data-entity="west-arrival/P3"/>
+<rect x="58.373" y="178.55" width="13.304" height="21.3" class="line-secondary" data-entity="west-arrival/P3-edge"/>
+<text x="65.025" y="188.4" class="text-note" text-anchor="middle" data-entity="west-arrival/P3-mark">U10</text>
+<line x1="65.025" y1="191.2" x2="65.025" y2="198.2" class="line-secondary" data-entity="west-arrival/P3-span"/>
+<line x1="65.025" y1="198.2" x2="63.625" y2="196.8" class="line-secondary" data-entity="west-arrival/P3-arrow-1"/>
+<line x1="65.025" y1="198.2" x2="66.425" y2="196.8" class="line-secondary" data-entity="west-arrival/P3-arrow-2"/>
+<rect x="71.877" y="186.75" width="37.923" height="23.75" class="fill-paper" data-entity="south-west-gallery/P1"/>
+<rect x="71.877" y="186.75" width="37.923" height="23.75" class="line-secondary" data-entity="south-west-gallery/P1-edge"/>
+<text x="90.839" y="197.825" class="text-note" text-anchor="middle" data-entity="south-west-gallery/P1-mark">U11</text>
+<line x1="86.839" y1="200.325" x2="94.839" y2="200.325" class="line-secondary" data-entity="south-west-gallery/P1-span"/>
+<line x1="94.839" y1="200.325" x2="93.439" y2="198.925" class="line-secondary" data-entity="south-west-gallery/P1-arrow-1"/>
+<line x1="94.839" y1="200.325" x2="93.439" y2="201.725" class="line-secondary" data-entity="south-west-gallery/P1-arrow-2"/>
+<rect x="158.2" y="186.75" width="42.4" height="23.75" class="fill-paper" data-entity="south-east-gallery/P1"/>
+<rect x="158.2" y="186.75" width="42.4" height="23.75" class="line-secondary" data-entity="south-east-gallery/P1-edge"/>
+<text x="179.4" y="197.825" class="text-note" text-anchor="middle" data-entity="south-east-gallery/P1-mark">U12</text>
+<line x1="175.4" y1="200.325" x2="183.4" y2="200.325" class="line-secondary" data-entity="south-east-gallery/P1-span"/>
+<line x1="183.4" y1="200.325" x2="182" y2="198.925" class="line-secondary" data-entity="south-east-gallery/P1-arrow-1"/>
+<line x1="183.4" y1="200.325" x2="182" y2="201.725" class="line-secondary" data-entity="south-east-gallery/P1-arrow-2"/>
+<rect x="71.877" y="178.45" width="21.073" height="8.1" class="fill-context" data-entity="south-west-corner/P1"/>
+<rect x="71.877" y="178.45" width="21.073" height="8.1" class="line-secondary" data-entity="south-west-corner/P1-edge"/>
+<text x="82.414" y="181.7" class="text-note" text-anchor="middle" data-entity="south-west-corner/P1-mark">U13</text>
+<line x1="78.414" y1="184.2" x2="86.414" y2="184.2" class="line-secondary" data-entity="south-west-corner/P1-span"/>
+<line x1="86.414" y1="184.2" x2="85.014" y2="182.8" class="line-secondary" data-entity="south-west-corner/P1-arrow-1"/>
+<line x1="86.414" y1="184.2" x2="85.014" y2="185.6" class="line-secondary" data-entity="south-west-corner/P1-arrow-2"/>
+<rect x="71.877" y="154.45" width="21.073" height="23.8" class="fill-paper" data-entity="west-gallery/P1"/>
+<rect x="71.877" y="154.45" width="21.073" height="23.8" class="line-secondary" data-entity="west-gallery/P1-edge"/>
+<text x="82.414" y="165.55" class="text-note" text-anchor="middle" data-entity="west-gallery/P1-mark">U14</text>
+<line x1="78.414" y1="168.05" x2="86.414" y2="168.05" class="line-secondary" data-entity="west-gallery/P1-span"/>
+<line x1="86.414" y1="168.05" x2="85.014" y2="166.65" class="line-secondary" data-entity="west-gallery/P1-arrow-1"/>
+<line x1="86.414" y1="168.05" x2="85.014" y2="169.45" class="line-secondary" data-entity="west-gallery/P1-arrow-2"/>
+<rect x="71.877" y="130.45" width="21.073" height="23.8" class="fill-paper" data-entity="west-gallery/P2"/>
+<rect x="71.877" y="130.45" width="21.073" height="23.8" class="line-secondary" data-entity="west-gallery/P2-edge"/>
+<text x="82.414" y="141.55" class="text-note" text-anchor="middle" data-entity="west-gallery/P2-mark">U15</text>
+<line x1="78.414" y1="144.05" x2="86.414" y2="144.05" class="line-secondary" data-entity="west-gallery/P2-span"/>
+<line x1="86.414" y1="144.05" x2="85.014" y2="142.65" class="line-secondary" data-entity="west-gallery/P2-arrow-1"/>
+<line x1="86.414" y1="144.05" x2="85.014" y2="145.45" class="line-secondary" data-entity="west-gallery/P2-arrow-2"/>
+<rect x="71.877" y="118.025" width="21.073" height="12.225" class="fill-paper" data-entity="west-gallery/P3"/>
+<rect x="71.877" y="118.025" width="21.073" height="12.225" class="line-secondary" data-entity="west-gallery/P3-edge"/>
+<text x="82.414" y="123.337" class="text-note" text-anchor="middle" data-entity="west-gallery/P3-mark">U16</text>
+<line x1="78.414" y1="125.837" x2="86.414" y2="125.837" class="line-secondary" data-entity="west-gallery/P3-span"/>
+<line x1="86.414" y1="125.837" x2="85.014" y2="124.437" class="line-secondary" data-entity="west-gallery/P3-arrow-1"/>
+<line x1="86.414" y1="125.837" x2="85.014" y2="127.238" class="line-secondary" data-entity="west-gallery/P3-arrow-2"/>
+<rect x="71.877" y="105.6" width="21.073" height="12.225" class="fill-paper" data-entity="west-gallery/P4"/>
+<rect x="71.877" y="105.6" width="21.073" height="12.225" class="line-secondary" data-entity="west-gallery/P4-edge"/>
+<text x="82.414" y="110.913" class="text-note" text-anchor="middle" data-entity="west-gallery/P4-mark">U17</text>
+<line x1="78.414" y1="113.413" x2="86.414" y2="113.413" class="line-secondary" data-entity="west-gallery/P4-span"/>
+<line x1="86.414" y1="113.413" x2="85.014" y2="112.013" class="line-secondary" data-entity="west-gallery/P4-arrow-1"/>
+<line x1="86.414" y1="113.413" x2="85.014" y2="114.813" class="line-secondary" data-entity="west-gallery/P4-arrow-2"/>
+<rect x="71.877" y="88.05" width="28.398" height="17.35" class="fill-paper" data-entity="west-gallery-north/P1"/>
+<rect x="71.877" y="88.05" width="28.398" height="17.35" class="line-secondary" data-entity="west-gallery-north/P1-edge"/>
+<text x="86.076" y="95.925" class="text-note" text-anchor="middle" data-entity="west-gallery-north/P1-mark">U18</text>
+<line x1="82.076" y1="98.425" x2="90.076" y2="98.425" class="line-secondary" data-entity="west-gallery-north/P1-span"/>
+<line x1="90.076" y1="98.425" x2="88.676" y2="97.025" class="line-secondary" data-entity="west-gallery-north/P1-arrow-1"/>
+<line x1="90.076" y1="98.425" x2="88.676" y2="99.825" class="line-secondary" data-entity="west-gallery-north/P1-arrow-2"/>
+<rect x="175.05" y="162.75" width="25.55" height="23.8" class="fill-paper" data-entity="east-gallery/P1"/>
+<rect x="175.05" y="162.75" width="25.55" height="23.8" class="line-secondary" data-entity="east-gallery/P1-edge"/>
+<text x="187.825" y="173.85" class="text-note" text-anchor="middle" data-entity="east-gallery/P1-mark">U19</text>
+<line x1="183.825" y1="176.35" x2="191.825" y2="176.35" class="line-secondary" data-entity="east-gallery/P1-span"/>
+<line x1="191.825" y1="176.35" x2="190.425" y2="174.95" class="line-secondary" data-entity="east-gallery/P1-arrow-1"/>
+<line x1="191.825" y1="176.35" x2="190.425" y2="177.75" class="line-secondary" data-entity="east-gallery/P1-arrow-2"/>
+<rect x="175.05" y="138.75" width="25.55" height="23.8" class="fill-paper" data-entity="east-gallery/P2"/>
+<rect x="175.05" y="138.75" width="25.55" height="23.8" class="line-secondary" data-entity="east-gallery/P2-edge"/>
+<text x="187.825" y="149.85" class="text-note" text-anchor="middle" data-entity="east-gallery/P2-mark">U20</text>
+<line x1="183.825" y1="152.35" x2="191.825" y2="152.35" class="line-secondary" data-entity="east-gallery/P2-span"/>
+<line x1="191.825" y1="152.35" x2="190.425" y2="150.95" class="line-secondary" data-entity="east-gallery/P2-arrow-1"/>
+<line x1="191.825" y1="152.35" x2="190.425" y2="153.75" class="line-secondary" data-entity="east-gallery/P2-arrow-2"/>
+<rect x="175.05" y="122.175" width="25.55" height="16.375" class="fill-paper" data-entity="east-gallery/P3"/>
+<rect x="175.05" y="122.175" width="25.55" height="16.375" class="line-secondary" data-entity="east-gallery/P3-edge"/>
+<text x="187.825" y="129.563" class="text-note" text-anchor="middle" data-entity="east-gallery/P3-mark">U21</text>
+<line x1="183.825" y1="132.063" x2="191.825" y2="132.063" class="line-secondary" data-entity="east-gallery/P3-span"/>
+<line x1="191.825" y1="132.063" x2="190.425" y2="130.663" class="line-secondary" data-entity="east-gallery/P3-arrow-1"/>
+<line x1="191.825" y1="132.063" x2="190.425" y2="133.463" class="line-secondary" data-entity="east-gallery/P3-arrow-2"/>
+<rect x="175.05" y="105.6" width="25.55" height="16.375" class="fill-paper" data-entity="east-gallery/P4"/>
+<rect x="175.05" y="105.6" width="25.55" height="16.375" class="line-secondary" data-entity="east-gallery/P4-edge"/>
+<text x="187.825" y="112.988" class="text-note" text-anchor="middle" data-entity="east-gallery/P4-mark">U22</text>
+<line x1="183.825" y1="115.488" x2="191.825" y2="115.488" class="line-secondary" data-entity="east-gallery/P4-span"/>
+<line x1="191.825" y1="115.488" x2="190.425" y2="114.087" class="line-secondary" data-entity="east-gallery/P4-arrow-1"/>
+<line x1="191.825" y1="115.488" x2="190.425" y2="116.888" class="line-secondary" data-entity="east-gallery/P4-arrow-2"/>
+<rect x="167.725" y="99.3" width="32.875" height="6.1" class="fill-context" data-entity="east-gallery-north/P1"/>
+<rect x="167.725" y="99.3" width="32.875" height="6.1" class="line-secondary" data-entity="east-gallery-north/P1-edge"/>
+<text x="184.163" y="103.05" class="text-note" text-anchor="middle" data-entity="east-gallery-north/P1-mark">U23</text>
+<line x1="180.163" y1="104.05" x2="188.163" y2="104.05" class="line-secondary" data-entity="east-gallery-north/P1-span"/>
+<line x1="188.163" y1="104.05" x2="186.763" y2="102.65" class="line-secondary" data-entity="east-gallery-north/P1-arrow-1"/>
+<line x1="188.163" y1="104.05" x2="186.763" y2="105.45" class="line-secondary" data-entity="east-gallery-north/P1-arrow-2"/>
+<rect x="201.5" y="135.2" width="23.8" height="123.75" class="fill-paper" data-entity="east-south/P1"/>
+<rect x="201.5" y="135.2" width="23.8" height="123.75" class="line-secondary" data-entity="east-south/P1-edge"/>
+<text x="213.4" y="196.275" class="text-note" text-anchor="middle" data-entity="east-south/P1-mark">U24</text>
+<line x1="213.4" y1="199.075" x2="213.4" y2="206.075" class="line-secondary" data-entity="east-south/P1-span"/>
+<line x1="213.4" y1="206.075" x2="212" y2="204.675" class="line-secondary" data-entity="east-south/P1-arrow-1"/>
+<line x1="213.4" y1="206.075" x2="214.8" y2="204.675" class="line-secondary" data-entity="east-south/P1-arrow-2"/>
+<rect x="225.5" y="135.2" width="21.632" height="123.75" class="fill-paper" data-entity="east-south/P2"/>
+<rect x="225.5" y="135.2" width="21.632" height="123.75" class="line-secondary" data-entity="east-south/P2-edge"/>
+<text x="236.316" y="196.275" class="text-note" text-anchor="middle" data-entity="east-south/P2-mark">U25</text>
+<line x1="236.316" y1="199.075" x2="236.316" y2="206.075" class="line-secondary" data-entity="east-south/P2-span"/>
+<line x1="236.316" y1="206.075" x2="234.916" y2="204.675" class="line-secondary" data-entity="east-south/P2-arrow-1"/>
+<line x1="236.316" y1="206.075" x2="237.716" y2="204.675" class="line-secondary" data-entity="east-south/P2-arrow-2"/>
+<rect x="201.5" y="99.35" width="23.8" height="35.45" class="fill-paper" data-entity="east-bath-north/P1"/>
+<rect x="201.5" y="99.35" width="23.8" height="35.45" class="line-secondary" data-entity="east-bath-north/P1-edge"/>
+<text x="213.4" y="116.275" class="text-note" text-anchor="middle" data-entity="east-bath-north/P1-mark">U26</text>
+<line x1="213.4" y1="119.075" x2="213.4" y2="126.075" class="line-secondary" data-entity="east-bath-north/P1-span"/>
+<line x1="213.4" y1="126.075" x2="212" y2="124.675" class="line-secondary" data-entity="east-bath-north/P1-arrow-1"/>
+<line x1="213.4" y1="126.075" x2="214.8" y2="124.675" class="line-secondary" data-entity="east-bath-north/P1-arrow-2"/>
+<rect x="225.5" y="99.35" width="21.632" height="35.45" class="fill-paper" data-entity="east-bath-north/P2"/>
+<rect x="225.5" y="99.35" width="21.632" height="35.45" class="line-secondary" data-entity="east-bath-north/P2-edge"/>
+<text x="236.316" y="116.275" class="text-note" text-anchor="middle" data-entity="east-bath-north/P2-mark">U27</text>
+<line x1="236.316" y1="119.075" x2="236.316" y2="126.075" class="line-secondary" data-entity="east-bath-north/P2-span"/>
+<line x1="236.316" y1="126.075" x2="234.916" y2="124.675" class="line-secondary" data-entity="east-bath-north/P2-arrow-1"/>
+<line x1="236.316" y1="126.075" x2="237.716" y2="124.675" class="line-secondary" data-entity="east-bath-north/P2-arrow-2"/>
+<rect x="20.05" y="64.05" width="51.8" height="23.8" class="fill-paper" data-entity="north-west-outer/P1"/>
+<rect x="20.05" y="64.05" width="51.8" height="23.8" class="line-secondary" data-entity="north-west-outer/P1-edge"/>
+<text x="45.95" y="75.15" class="text-note" text-anchor="middle" data-entity="north-west-outer/P1-mark">U28</text>
+<line x1="41.95" y1="77.65" x2="49.95" y2="77.65" class="line-secondary" data-entity="north-west-outer/P1-span"/>
+<line x1="49.95" y1="77.65" x2="48.55" y2="76.25" class="line-secondary" data-entity="north-west-outer/P1-arrow-1"/>
+<line x1="49.95" y1="77.65" x2="48.55" y2="79.05" class="line-secondary" data-entity="north-west-outer/P1-arrow-2"/>
+<rect x="20.05" y="47.9" width="51.8" height="15.95" class="fill-paper" data-entity="north-west-outer/P2"/>
+<rect x="20.05" y="47.9" width="51.8" height="15.95" class="line-secondary" data-entity="north-west-outer/P2-edge"/>
+<text x="45.95" y="55.075" class="text-note" text-anchor="middle" data-entity="north-west-outer/P2-mark">U29</text>
+<line x1="41.95" y1="57.575" x2="49.95" y2="57.575" class="line-secondary" data-entity="north-west-outer/P2-span"/>
+<line x1="49.95" y1="57.575" x2="48.55" y2="56.175" class="line-secondary" data-entity="north-west-outer/P2-arrow-1"/>
+<line x1="49.95" y1="57.575" x2="48.55" y2="58.975" class="line-secondary" data-entity="north-west-outer/P2-arrow-2"/>
+<rect x="20.05" y="31.75" width="51.8" height="15.95" class="fill-paper" data-entity="north-west-outer/P3"/>
+<rect x="20.05" y="31.75" width="51.8" height="15.95" class="line-secondary" data-entity="north-west-outer/P3-edge"/>
+<text x="45.95" y="38.925" class="text-note" text-anchor="middle" data-entity="north-west-outer/P3-mark">U30</text>
+<line x1="41.95" y1="41.425" x2="49.95" y2="41.425" class="line-secondary" data-entity="north-west-outer/P3-span"/>
+<line x1="49.95" y1="41.425" x2="48.55" y2="40.025" class="line-secondary" data-entity="north-west-outer/P3-arrow-1"/>
+<line x1="49.95" y1="41.425" x2="48.55" y2="42.825" class="line-secondary" data-entity="north-west-outer/P3-arrow-2"/>
+<rect x="72.25" y="64.05" width="28.025" height="23.8" class="fill-paper" data-entity="north-west-inner/P1"/>
+<rect x="72.25" y="64.05" width="28.025" height="23.8" class="line-secondary" data-entity="north-west-inner/P1-edge"/>
+<text x="86.263" y="75.15" class="text-note" text-anchor="middle" data-entity="north-west-inner/P1-mark">U31</text>
+<line x1="82.263" y1="77.65" x2="90.263" y2="77.65" class="line-secondary" data-entity="north-west-inner/P1-span"/>
+<line x1="90.263" y1="77.65" x2="88.863" y2="76.25" class="line-secondary" data-entity="north-west-inner/P1-arrow-1"/>
+<line x1="90.263" y1="77.65" x2="88.863" y2="79.05" class="line-secondary" data-entity="north-west-inner/P1-arrow-2"/>
+<rect x="72.25" y="47.9" width="28.025" height="15.95" class="fill-paper" data-entity="north-west-inner/P2"/>
+<rect x="72.25" y="47.9" width="28.025" height="15.95" class="line-secondary" data-entity="north-west-inner/P2-edge"/>
+<text x="86.263" y="55.075" class="text-note" text-anchor="middle" data-entity="north-west-inner/P2-mark">U32</text>
+<line x1="82.263" y1="57.575" x2="90.263" y2="57.575" class="line-secondary" data-entity="north-west-inner/P2-span"/>
+<line x1="90.263" y1="57.575" x2="88.863" y2="56.175" class="line-secondary" data-entity="north-west-inner/P2-arrow-1"/>
+<line x1="90.263" y1="57.575" x2="88.863" y2="58.975" class="line-secondary" data-entity="north-west-inner/P2-arrow-2"/>
+<rect x="72.25" y="31.75" width="28.025" height="15.95" class="fill-paper" data-entity="north-west-inner/P3"/>
+<rect x="72.25" y="31.75" width="28.025" height="15.95" class="line-secondary" data-entity="north-west-inner/P3-edge"/>
+<text x="86.263" y="38.925" class="text-note" text-anchor="middle" data-entity="north-west-inner/P3-mark">U33</text>
+<line x1="82.263" y1="41.425" x2="90.263" y2="41.425" class="line-secondary" data-entity="north-west-inner/P3-span"/>
+<line x1="90.263" y1="41.425" x2="88.863" y2="40.025" class="line-secondary" data-entity="north-west-inner/P3-arrow-1"/>
+<line x1="90.263" y1="41.425" x2="88.863" y2="42.825" class="line-secondary" data-entity="north-west-inner/P3-arrow-2"/>
+<rect x="102.825" y="76.992" width="62.35" height="23.8" class="fill-paper" data-entity="over-loggia/P1"/>
+<rect x="102.825" y="76.992" width="62.35" height="23.8" class="line-secondary" data-entity="over-loggia/P1-edge"/>
+<text x="134" y="88.092" class="text-note" text-anchor="middle" data-entity="over-loggia/P1-mark">U34</text>
+<line x1="130" y1="90.592" x2="138" y2="90.592" class="line-secondary" data-entity="over-loggia/P1-span"/>
+<line x1="138" y1="90.592" x2="136.6" y2="89.192" class="line-secondary" data-entity="over-loggia/P1-arrow-1"/>
+<line x1="138" y1="90.592" x2="136.6" y2="91.992" class="line-secondary" data-entity="over-loggia/P1-arrow-2"/>
+<rect x="102.825" y="52.992" width="62.35" height="23.8" class="fill-paper" data-entity="over-loggia/P2"/>
+<rect x="102.825" y="52.992" width="62.35" height="23.8" class="line-secondary" data-entity="over-loggia/P2-edge"/>
+<text x="134" y="64.092" class="text-note" text-anchor="middle" data-entity="over-loggia/P2-mark">U35</text>
+<line x1="130" y1="66.592" x2="138" y2="66.592" class="line-secondary" data-entity="over-loggia/P2-span"/>
+<line x1="138" y1="66.592" x2="136.6" y2="65.192" class="line-secondary" data-entity="over-loggia/P2-arrow-1"/>
+<line x1="138" y1="66.592" x2="136.6" y2="67.992" class="line-secondary" data-entity="over-loggia/P2-arrow-2"/>
+<rect x="102.825" y="34.208" width="62.35" height="18.584" class="fill-paper" data-entity="over-loggia/P3"/>
+<rect x="102.825" y="34.208" width="62.35" height="18.584" class="line-secondary" data-entity="over-loggia/P3-edge"/>
+<text x="134" y="42.7" class="text-note" text-anchor="middle" data-entity="over-loggia/P3-mark">U36</text>
+<line x1="130" y1="45.2" x2="138" y2="45.2" class="line-secondary" data-entity="over-loggia/P3-span"/>
+<line x1="138" y1="45.2" x2="136.6" y2="43.8" class="line-secondary" data-entity="over-loggia/P3-arrow-1"/>
+<line x1="138" y1="45.2" x2="136.6" y2="46.6" class="line-secondary" data-entity="over-loggia/P3-arrow-2"/>
+<rect x="166.55" y="31.05" width="23.8" height="68" class="fill-paper" data-entity="north-east/P1"/>
+<rect x="166.55" y="31.05" width="23.8" height="68" class="line-secondary" data-entity="north-east/P1-edge"/>
+<text x="178.45" y="64.25" class="text-note" text-anchor="middle" data-entity="north-east/P1-mark">U37</text>
+<line x1="178.45" y1="67.05" x2="178.45" y2="74.05" class="line-secondary" data-entity="north-east/P1-span"/>
+<line x1="178.45" y1="74.05" x2="177.05" y2="72.65" class="line-secondary" data-entity="north-east/P1-arrow-1"/>
+<line x1="178.45" y1="74.05" x2="179.85" y2="72.65" class="line-secondary" data-entity="north-east/P1-arrow-2"/>
+<rect x="190.55" y="31.05" width="23.8" height="68" class="fill-paper" data-entity="north-east/P2"/>
+<rect x="190.55" y="31.05" width="23.8" height="68" class="line-secondary" data-entity="north-east/P2-edge"/>
+<text x="202.45" y="64.25" class="text-note" text-anchor="middle" data-entity="north-east/P2-mark">U38</text>
+<line x1="202.45" y1="67.05" x2="202.45" y2="74.05" class="line-secondary" data-entity="north-east/P2-span"/>
+<line x1="202.45" y1="74.05" x2="201.05" y2="72.65" class="line-secondary" data-entity="north-east/P2-arrow-1"/>
+<line x1="202.45" y1="74.05" x2="203.85" y2="72.65" class="line-secondary" data-entity="north-east/P2-arrow-2"/>
+<rect x="214.55" y="31.05" width="16.25" height="68" class="fill-paper" data-entity="north-east/P3"/>
+<rect x="214.55" y="31.05" width="16.25" height="68" class="line-secondary" data-entity="north-east/P3-edge"/>
+<text x="222.675" y="64.25" class="text-note" text-anchor="middle" data-entity="north-east/P3-mark">U39</text>
+<line x1="222.675" y1="67.05" x2="222.675" y2="74.05" class="line-secondary" data-entity="north-east/P3-span"/>
+<line x1="222.675" y1="74.05" x2="221.275" y2="72.65" class="line-secondary" data-entity="north-east/P3-arrow-1"/>
+<line x1="222.675" y1="74.05" x2="224.075" y2="72.65" class="line-secondary" data-entity="north-east/P3-arrow-2"/>
+<rect x="231" y="31.05" width="16.25" height="68" class="fill-paper" data-entity="north-east/P4"/>
+<rect x="231" y="31.05" width="16.25" height="68" class="line-secondary" data-entity="north-east/P4-edge"/>
+<text x="239.125" y="64.25" class="text-note" text-anchor="middle" data-entity="north-east/P4-mark">U40</text>
+<line x1="239.125" y1="67.05" x2="239.125" y2="74.05" class="line-secondary" data-entity="north-east/P4-span"/>
+<line x1="239.125" y1="74.05" x2="237.725" y2="72.65" class="line-secondary" data-entity="north-east/P4-arrow-1"/>
+<line x1="239.125" y1="74.05" x2="240.525" y2="72.65" class="line-secondary" data-entity="north-east/P4-arrow-2"/>
+<rect x="110.2" y="186.75" width="47.6" height="23.45" class="fill-paper" data-entity="entrance-bridge/P1"/>
+<rect x="110.2" y="186.75" width="47.6" height="23.45" class="line-secondary" data-entity="entrance-bridge/P1-edge"/>
+<text x="134" y="197.675" class="text-note" text-anchor="middle" data-entity="entrance-bridge/P1-mark">U41</text>
+<line x1="130" y1="200.175" x2="138" y2="200.175" class="line-secondary" data-entity="entrance-bridge/P1-span"/>
+<line x1="138" y1="200.175" x2="136.6" y2="198.775" class="line-secondary" data-entity="entrance-bridge/P1-arrow-1"/>
+<line x1="138" y1="200.175" x2="136.6" y2="201.575" class="line-secondary" data-entity="entrance-bridge/P1-arrow-2"/>
+<rect x="202.8" y="158.9" width="9.3" height="10.9" class="line-primary dash-provisional" data-entity="service-requirement-plant-riser-proposed-trimmed-aperture"/>
+<text x="202.8" y="157.5" class="text-marker" text-anchor="start" data-entity="service-requirement-label-0">A</text>
+<rect x="231.9" y="180.9" width="2.2" height="2.2" class="line-primary dash-provisional" data-entity="service-requirement-family-bath-formed-port-requirement"/>
+<text x="231.9" y="179.5" class="text-marker" text-anchor="start" data-entity="service-requirement-label-1">B</text>
+<rect x="241.05" y="138.2" width="3.2" height="3.2" class="line-primary dash-provisional" data-entity="service-requirement-family-wet-room-port-trial"/>
+<text x="241.05" y="136.8" class="text-marker" text-anchor="start" data-entity="service-requirement-label-2">C</text>
+<text x="14" y="270" class="text-note" text-anchor="start" data-entity="unit-service-requirements">Dashed A/B/C: source aperture requirements only; no cuts, strand layout, opening support or product acceptance.</text>
+<rect x="101.55" y="101.292" width="3.275" height="4.116" class="line-primary" data-entity="finite-seat-portal-court/west" data-memberId="portal-court" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="163.175" y="101.292" width="3.275" height="4.116" class="line-primary" data-entity="finite-seat-portal-court/east" data-memberId="portal-court" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="101.55" y="29.592" width="3.275" height="4.116" class="line-primary" data-entity="finite-seat-portal-garden/west" data-memberId="portal-garden" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="163.175" y="29.592" width="3.275" height="4.116" class="line-primary" data-entity="finite-seat-portal-garden/east" data-memberId="portal-garden" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="69.504" y="86.55" width="5.092" height="2.8" class="line-primary" data-entity="finite-seat-rear-common/rear-wet-seat" data-memberId="rear-wet" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="69.504" y="30.25" width="5.092" height="2.8" class="line-primary" data-entity="finite-seat-rear-wet/seat-1" data-memberId="rear-wet" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="107.454" y="256.95" width="5.092" height="2.8" class="line-primary" data-entity="finite-seat-entrance-west/seat-0" data-memberId="entrance-west" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="107.454" y="185.25" width="5.092" height="2.8" class="line-primary" data-entity="finite-seat-entrance-west/seat-1" data-memberId="entrance-west" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="155.454" y="256.95" width="5.092" height="2.8" class="line-primary" data-entity="finite-seat-entrance-east/seat-0" data-memberId="entrance-east" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="155.454" y="185.25" width="5.092" height="2.8" class="line-primary" data-entity="finite-seat-entrance-east/seat-1" data-memberId="entrance-east" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="198.6" y="132.454" width="2.8" height="5.092" class="line-primary" data-entity="finite-seat-bath-west" data-memberId="bath-north" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="19.25" y="197.504" width="2.8" height="5.092" class="line-primary" data-entity="finite-seat-study-north-cap/seat-0" data-memberId="study-north-cap" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="71.377" y="210.6" width="2.946" height="2.8" class="line-primary" data-entity="finite-seat-stair-south-seat" data-memberId="stair-east-south" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="71.377" y="86.55" width="2.946" height="2.8" class="line-primary" data-entity="finite-seat-rear-common/stair-seat" data-memberId="stair-east-north" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="19.75" y="117.304" width="2.3" height="5.092" class="line-primary" data-entity="finite-seat-stair-west" data-memberId="stair-midlanding" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="246.214" y="142" width="2.036" height="6" class="line-primary" data-entity="finite-seat-east-arch-lintel/seat-0" data-memberId="east-arch-lintel" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="246.214" y="106" width="2.036" height="6" class="line-primary" data-entity="finite-seat-east-arch-lintel/seat-1" data-memberId="east-arch-lintel" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="19.75" y="184" width="2.036" height="6" class="line-primary" data-entity="finite-seat-stair-west-upper-lintel/seat-0" data-memberId="stair-west-upper-lintel" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="19.75" y="156" width="2.036" height="6" class="line-primary" data-entity="finite-seat-stair-west-upper-lintel/seat-1" data-memberId="stair-west-upper-lintel" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="198.6" y="211" width="2.8" height="6" class="line-primary" data-entity="finite-seat-service-spine-bridge/seat-0" data-memberId="service-spine-bridge" data-planContactContained="true" data-resistanceAccepted="false"/>
+<rect x="198.6" y="185" width="2.8" height="6" class="line-primary" data-entity="finite-seat-service-spine-bridge/seat-1" data-memberId="service-spine-bridge" data-planContactContained="true" data-resistanceAccepted="false"/>
+<line x1="249.875" y1="133.5" x2="252.875" y2="136.5" class="line-cut" data-entity="unlocated-gravity-0-0" data-interfaceId="internal-wall/bath-north/unassigned-junction" data-objectId="internal-wall/bath-north" data-permanentKn="3.482849999999999" data-resistanceAccepted="false"/>
+<line x1="249.875" y1="136.5" x2="252.875" y2="133.5" class="line-cut" data-entity="unlocated-gravity-0-1" data-interfaceId="internal-wall/bath-north/unassigned-junction" data-objectId="internal-wall/bath-north" data-permanentKn="3.482849999999999" data-resistanceAccepted="false"/>
+<line x1="70.55" y1="26.125" x2="73.55" y2="29.125" class="line-cut" data-entity="unlocated-gravity-1-0" data-interfaceId="internal-wall/rear-wet-east/unassigned-junction" data-objectId="internal-wall/rear-wet-east" data-permanentKn="3.3851999999999998" data-resistanceAccepted="false"/>
+<line x1="70.55" y1="29.125" x2="73.55" y2="26.125" class="line-cut" data-entity="unlocated-gravity-1-1" data-interfaceId="internal-wall/rear-wet-east/unassigned-junction" data-objectId="internal-wall/rear-wet-east" data-permanentKn="3.3851999999999998" data-resistanceAccepted="false"/>
+<text x="274" y="269" class="text-note" text-anchor="start" data-entity="unit-gravity-boundary">21 finite plan seats; crosses: unsupported cuts.</text>
+<text x="274" y="276" class="text-note" text-anchor="start" data-entity="unit-rear-stock-clash">Rear joint: steel stock clashes; assembly unresolved.</text>
+<text x="112" y="141" class="text-label" text-anchor="start" data-entity="unit-court">OPEN COURT</text>
+<text x="28" y="135" class="text-label" text-anchor="start" data-entity="unit-stair">STAIR VOID</text>
+<text x="116" y="232" class="text-note" text-anchor="start" data-entity="unit-entry">ENTRY 2095</text>
+<text x="274" y="30" class="text-label" text-anchor="start" data-entity="unit-schedule-title">41 spanning units / 18 bays</text>
+<text x="274" y="37" class="text-note" text-anchor="start" data-entity="unit-schedule-marks">Marks</text>
+<text x="298" y="37" class="text-note" text-anchor="start" data-entity="unit-schedule-bay">Bay / body widths</text>
+<text x="408" y="37" class="text-note" text-anchor="end" data-entity="unit-schedule-length">Length</text>
+<text x="274" y="44" class="text-note" text-anchor="start" data-entity="bay-mark-0">U01–03</text>
+<text x="298" y="44" class="text-note" text-anchor="start" data-entity="bay-name-0">south-west</text>
+<text x="408" y="44" class="text-note" text-anchor="end" data-entity="bay-length-0">2935.0</text>
+<text x="298" y="47.5" class="text-note" text-anchor="start" data-entity="bay-width-0">1190.0 / 632.5 / 632.5 wide</text>
+<text x="274" y="52" class="text-note" text-anchor="start" data-entity="bay-mark-1">U04–05</text>
+<text x="298" y="52" class="text-note" text-anchor="start" data-entity="bay-name-1">south-west-front</text>
+<text x="408" y="52" class="text-note" text-anchor="end" data-entity="bay-length-1">2377.5</text>
+<text x="298" y="55.5" class="text-note" text-anchor="start" data-entity="bay-width-1">1190.0 / 772.5 wide</text>
+<text x="274" y="60" class="text-note" text-anchor="start" data-entity="bay-mark-2">U06–07</text>
+<text x="298" y="60" class="text-note" text-anchor="start" data-entity="bay-name-2">south-east-front</text>
+<text x="408" y="60" class="text-note" text-anchor="end" data-entity="bay-length-2">2377.5</text>
+<text x="298" y="63.5" class="text-note" text-anchor="start" data-entity="bay-width-2">1190.0 / 890.0 wide</text>
+<text x="274" y="68" class="text-note" text-anchor="start" data-entity="bay-mark-3">U08–10</text>
+<text x="298" y="68" class="text-note" text-anchor="start" data-entity="bay-name-3">west-arrival</text>
+<text x="408" y="68" class="text-note" text-anchor="end" data-entity="bay-length-3">1065.0</text>
+<text x="298" y="71.5" class="text-note" text-anchor="start" data-entity="bay-width-3">1190.0 / 665.2 / 665.2 wide</text>
+<text x="274" y="76" class="text-note" text-anchor="start" data-entity="bay-mark-4">U11</text>
+<text x="298" y="76" class="text-note" text-anchor="start" data-entity="bay-name-4">south-west-gallery</text>
+<text x="408" y="76" class="text-note" text-anchor="end" data-entity="bay-length-4">1896.2</text>
+<text x="298" y="79.5" class="text-note" text-anchor="start" data-entity="bay-width-4">1187.5 wide</text>
+<text x="274" y="84" class="text-note" text-anchor="start" data-entity="bay-mark-5">U12</text>
+<text x="298" y="84" class="text-note" text-anchor="start" data-entity="bay-name-5">south-east-gallery</text>
+<text x="408" y="84" class="text-note" text-anchor="end" data-entity="bay-length-5">2120.0</text>
+<text x="298" y="87.5" class="text-note" text-anchor="start" data-entity="bay-width-5">1187.5 wide</text>
+<text x="274" y="92" class="text-note" text-anchor="start" data-entity="bay-mark-6">U13</text>
+<text x="298" y="92" class="text-note" text-anchor="start" data-entity="bay-name-6">south-west-corner</text>
+<text x="408" y="92" class="text-note" text-anchor="end" data-entity="bay-length-6">1053.7</text>
+<text x="298" y="95.5" class="text-note" text-anchor="start" data-entity="bay-width-6">405.0 wide</text>
+<text x="274" y="100" class="text-note" text-anchor="start" data-entity="bay-mark-7">U14–17</text>
+<text x="298" y="100" class="text-note" text-anchor="start" data-entity="bay-name-7">west-gallery</text>
+<text x="408" y="100" class="text-note" text-anchor="end" data-entity="bay-length-7">1053.7</text>
+<text x="298" y="103.5" class="text-note" text-anchor="start" data-entity="bay-width-7">1190.0 / 1190.0 / 611.3 / 611.3 wide</text>
+<text x="274" y="108" class="text-note" text-anchor="start" data-entity="bay-mark-8">U18</text>
+<text x="298" y="108" class="text-note" text-anchor="start" data-entity="bay-name-8">west-gallery-north</text>
+<text x="408" y="108" class="text-note" text-anchor="end" data-entity="bay-length-8">1419.9</text>
+<text x="298" y="111.5" class="text-note" text-anchor="start" data-entity="bay-width-8">867.5 wide</text>
+<text x="274" y="116" class="text-note" text-anchor="start" data-entity="bay-mark-9">U19–22</text>
+<text x="298" y="116" class="text-note" text-anchor="start" data-entity="bay-name-9">east-gallery</text>
+<text x="408" y="116" class="text-note" text-anchor="end" data-entity="bay-length-9">1277.5</text>
+<text x="298" y="119.5" class="text-note" text-anchor="start" data-entity="bay-width-9">1190.0 / 1190.0 / 818.8 / 818.8 wide</text>
+<text x="274" y="124" class="text-note" text-anchor="start" data-entity="bay-mark-10">U23</text>
+<text x="298" y="124" class="text-note" text-anchor="start" data-entity="bay-name-10">east-gallery-north</text>
+<text x="408" y="124" class="text-note" text-anchor="end" data-entity="bay-length-10">1643.8</text>
+<text x="298" y="127.5" class="text-note" text-anchor="start" data-entity="bay-width-10">305.0 wide</text>
+<text x="274" y="132" class="text-note" text-anchor="start" data-entity="bay-mark-11">U24–25</text>
+<text x="298" y="132" class="text-note" text-anchor="start" data-entity="bay-name-11">east-south</text>
+<text x="408" y="132" class="text-note" text-anchor="end" data-entity="bay-length-11">6187.5</text>
+<text x="298" y="135.5" class="text-note" text-anchor="start" data-entity="bay-width-11">1190.0 / 1081.6 wide</text>
+<text x="274" y="140" class="text-note" text-anchor="start" data-entity="bay-mark-12">U26–27</text>
+<text x="298" y="140" class="text-note" text-anchor="start" data-entity="bay-name-12">east-bath-north</text>
+<text x="408" y="140" class="text-note" text-anchor="end" data-entity="bay-length-12">1772.5</text>
+<text x="298" y="143.5" class="text-note" text-anchor="start" data-entity="bay-width-12">1190.0 / 1081.6 wide</text>
+<text x="274" y="148" class="text-note" text-anchor="start" data-entity="bay-mark-13">U28–30</text>
+<text x="298" y="148" class="text-note" text-anchor="start" data-entity="bay-name-13">north-west-outer</text>
+<text x="408" y="148" class="text-note" text-anchor="end" data-entity="bay-length-13">2590.0</text>
+<text x="298" y="151.5" class="text-note" text-anchor="start" data-entity="bay-width-13">1190.0 / 797.5 / 797.5 wide</text>
+<text x="274" y="156" class="text-note" text-anchor="start" data-entity="bay-mark-14">U31–33</text>
+<text x="298" y="156" class="text-note" text-anchor="start" data-entity="bay-name-14">north-west-inner</text>
+<text x="408" y="156" class="text-note" text-anchor="end" data-entity="bay-length-14">1401.3</text>
+<text x="298" y="159.5" class="text-note" text-anchor="start" data-entity="bay-width-14">1190.0 / 797.5 / 797.5 wide</text>
+<text x="274" y="164" class="text-note" text-anchor="start" data-entity="bay-mark-15">U34–36</text>
+<text x="298" y="164" class="text-note" text-anchor="start" data-entity="bay-name-15">over-loggia</text>
+<text x="408" y="164" class="text-note" text-anchor="end" data-entity="bay-length-15">3117.5</text>
+<text x="298" y="167.5" class="text-note" text-anchor="start" data-entity="bay-width-15">1190.0 / 1190.0 / 929.2 wide</text>
+<text x="274" y="172" class="text-note" text-anchor="start" data-entity="bay-mark-16">U37–40</text>
+<text x="298" y="172" class="text-note" text-anchor="start" data-entity="bay-name-16">north-east</text>
+<text x="408" y="172" class="text-note" text-anchor="end" data-entity="bay-length-16">3400.0</text>
+<text x="298" y="175.5" class="text-note" text-anchor="start" data-entity="bay-width-16">1190.0 / 1190.0 / 812.5 / 812.5 wide</text>
+<text x="274" y="180" class="text-note" text-anchor="start" data-entity="bay-mark-17">U41</text>
+<text x="298" y="180" class="text-note" text-anchor="start" data-entity="bay-name-17">entrance-bridge</text>
+<text x="408" y="180" class="text-note" text-anchor="end" data-entity="bay-length-17">2380.0</text>
+<text x="298" y="183.5" class="text-note" text-anchor="start" data-entity="bay-width-17">1172.5 wide</text>
+<text x="274" y="194" class="text-note" text-anchor="start" data-entity="unit-key-1">White: hollowcore. Grey units: solid precast.</text>
+<text x="274" y="201" class="text-note" text-anchor="start" data-entity="unit-key-2">Arrows: span. Grey support zones: masonry / steel.</text>
+<text x="274" y="208" class="text-note" text-anchor="start" data-entity="unit-key-3">Pale gaps: grout / closures / no-deck wall lining.</text>
+<text x="274" y="221" class="text-note" text-anchor="start" data-entity="unit-seat-1">Opposed UC flange: 254.6 mm.</text>
+<text x="274" y="228" class="text-note" text-anchor="start" data-entity="unit-seat-2">Two 117.3 mm seats + 20 mm joint.</text>
+<text x="274" y="235" class="text-note" text-anchor="start" data-entity="unit-seat-3">After 25 mm position loss: 92.3 mm each.</text>
+<text x="274" y="242" class="text-note" text-anchor="start" data-entity="unit-seat-4">Masonry seat 100; loggia core 327.5 mm.</text>
+<text x="274" y="255" class="text-note" text-anchor="start" data-entity="unit-mass-1">Floor-layer G / Q: 490.66 / 186.57 kN.</text>
+<text x="274" y="262" class="text-note" text-anchor="start" data-entity="unit-mass-2">Includes joint/head-closure quantity envelopes.</text>
+<text x="14" y="278" class="text-note" text-anchor="start" data-entity="unit-note">The reference floor domain is fully allocated; wall cores, court weather layers and the stair arrival are separately identified.</text>
+<text x="14" y="285" class="text-note" text-anchor="start" data-entity="unit-open">Product reinforcement, lifting, holes, ties, erection restraint, connections and masonry/arch receivers remain to be designed.</text>
+</svg>

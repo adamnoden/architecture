@@ -68,9 +68,20 @@
         "project/ias/studies/crafted-study-wall-transition.mjs",
         "project/ias/studies/study-furniture-motion.py",
         "project/ias/studies/crafted-study-convergence.mjs",
-        "project/ias/studies/study-floor-handling.py"
+        "project/ias/studies/study-floor-handling.py",
+        "project/ias/studies/crafted-study-eye-level.mjs",
+        "project/ias/studies/study-structural-renewal.py"
       ],
       "boundary": "Compile the whole timber/tiled Study, local wall releases, shaped floor handling and furniture staging from the same current-design case and editable authored operation plan. Current views and schedules consume those results. The owner verdict, qualified floor course, loaded release and retained protective boundaries remain open."
+    },
+    {
+      "id": "ias-adaptable-room-lighting",
+      "state": "current-conditional-consumer",
+      "decision": "project/ias/adaptable-room-lighting-result.md",
+      "entries": [
+        "project/ias/studies/adaptable-study-lighting.mjs"
+      ],
+      "boundary": "Compile the unselected furnished Study/kitchen arrangements and local enclosure, carrier, entry branches and first rest through the shared saved current-design stage. Local geometric fit supplies neither connected common riser/feeder, material admission, measured lighting performance, installed resistance, physical trial nor owner acceptance."
     },
     {
       "id": "ias-comparison-and-proof-support",

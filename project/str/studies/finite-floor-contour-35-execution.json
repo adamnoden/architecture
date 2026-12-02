@@ -1,0 +1,1997 @@
+{
+  "schema": "ovids-house/str-finite-floor-contour-completed-execution/1",
+  "observedAt": "2026-11-26T16:15:22.191318+00:00",
+  "pitchMm": 35,
+  "captureSHA256": "61b20d8869bd93074004c3372f59eba009313130907c26583778a232d03d8c0e",
+  "methodSHA256": {
+    "finite_floor_contour_run.py": "74649831f7af3dc220c6c97e43eb011f7e54fc552933e7f0a1b75bd052509e17",
+    "finite_floor_contour.py": "aee74595e7c8cb857507dcfaf6286f26a63c0b86fbffc54930c3a60a42ad946f"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-fem": "12.0.2"
+  },
+  "inputs": {
+    "patchXYMm": [
+      262.5,
+      262.5,
+      2177.5,
+      2187.5
+    ],
+    "slabZMm": [
+      3170.0,
+      3370.0
+    ],
+    "boxesXYZMm": [
+      [
+        262.5,
+        262.5,
+        3170.0,
+        2177.5,
+        2187.5,
+        3370.0
+      ],
+      [
+        262.5,
+        262.5,
+        2170.0,
+        402.5,
+        1262.5,
+        3170.0
+      ],
+      [
+        402.5,
+        262.5,
+        2170.0,
+        1262.5,
+        402.5,
+        3170.0
+      ],
+      [
+        262.5,
+        262.5,
+        3370.0,
+        402.5,
+        1262.5,
+        4370.0
+      ],
+      [
+        402.5,
+        262.5,
+        3370.0,
+        1262.5,
+        402.5,
+        4370.0
+      ]
+    ],
+    "contoursMm": {
+      "east": [
+        262.5,
+        332.5,
+        402.5,
+        417.5,
+        840.0,
+        1262.5,
+        1725.0,
+        2187.5
+      ],
+      "north": [
+        262.5,
+        332.5,
+        402.5,
+        417.5,
+        462.5,
+        487.5,
+        647.5,
+        955.0,
+        1262.5,
+        1537.5,
+        1812.5,
+        2067.5,
+        2177.5
+      ]
+    },
+    "wallOriginsMm": [
+      [
+        563.6827956989247,
+        563.6827956989248,
+        2170.0
+      ],
+      [
+        563.6827956989247,
+        563.6827956989248,
+        4370.0
+      ]
+    ],
+    "slabUnitWeightKNPerM3": 27.0,
+    "wallUnitWeightKNPerM3": 25,
+    "meshControls": {
+      "contourBoundaryLayerDepthsMm": [
+        7.5,
+        15,
+        30,
+        60,
+        120
+      ],
+      "slabMaximumPitchMm": 15,
+      "factorizationOrdering": "MMD_AT_PLUS_A"
+    },
+    "authoredInput": {
+      "schema": "ovids-house/str-finite-floor-contour-input/1",
+      "id": "STR/SW/floor-contour-development",
+      "jointId": "SW",
+      "units": "mm-kN-kNm",
+      "datum": "source-ground-zero",
+      "patchXYMm": [
+        262.5,
+        262.5,
+        2177.5,
+        2187.5
+      ],
+      "wallEndZMm": [
+        2170,
+        4370
+      ],
+      "wallUnitWeightKNPerM3": 25,
+      "contourReferencePitchMm": 500,
+      "meshControls": {
+        "contourBoundaryLayerDepthsMm": [
+          7.5,
+          15,
+          30,
+          60,
+          120
+        ],
+        "slabMaximumPitchMm": 15,
+        "factorizationOrdering": "MMD_AT_PLUS_A"
+      }
+    },
+    "authoredInputSHA256": "a1da8aa213909ea510b8fbb07dc4994ef59a0074b92ff060d73ab49f276e194a",
+    "sourceAuditSHA256": "bba8d85cb514f5ada6c50c06c81239da232501ef5c38f8f52d05e0833f85f406",
+    "captureSHA256": {
+      "v500.full.json": "e9effb2eef951bcbde518ecf263c7e05443f92a4ad6bc5e5721aac067b06c7de",
+      "v250.full.json": "c469fb6f2be513bbb4760c862d773d6ceef30c66fba1ecff991239385dc2870e"
+    },
+    "archiveSHA256": "d28bf5f52142631cda14202ab09255ab5ed844b66d5f74b95ce2863d8c3ec30a",
+    "nativeSourceSHA256": {
+      "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+      "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+      "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+      "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+      "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+      "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+      "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+      "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+      "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+      "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+      "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+      "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+      "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+      "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+      "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+      "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+      "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+      "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+      "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+      "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+      "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+      "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+      "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+      "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+      "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+      "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+      "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
+      "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+      "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
+      "project/str/studies/current-house-welded-network.json": "57b1428c1da1675e5db0a164bfa9a1b38b43a9bab91e9282287a83855106ce0b",
+      "project/str/studies/current-house-welded-heel.json": "8fcf08da15083f1f28ed1f7696621efa87c8db4e2197bc5274834c6539b6676e",
+      "project/str/studies/roof_stock_gravity.py": "353e4c7924104cc37118e1cb754871e708f59904efdab1c44c5629146fb1d3d6",
+      "project/str/studies/roof_surface_pressure.py": "d8eed3bee99c09a3bb3fd82ea3e3ac14190a78669891fcbea14d406dec698d03",
+      "project/str/studies/roof_floor_compatibility.py": "1a80d693ae4913321e9ac0a421f9a02c916cf83c6be3a7a27f4329bbee08d0bc",
+      "project/str/studies/masonry_frame_a.py": "0efb75ec59c9f007685055d788c534c919eefb4658e812ff11bcf52e8efd7c50",
+      "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7",
+      "project/str/studies/plate_bending_recovery.py": "543d99ff1580c49a0c03ef113748c5ca940d363aad4a6a8164f5005c96060f0d",
+      "project/str/studies/court_corner_closure.py": "a536c5de05b6058664d3e44268f0404a4b9028f33d18e173af8c0a6bd344573f",
+      "project/str/studies/floor_reinforcement.py": "e904f747686fdf3811f78ab7917ad9d3972c1d464be8960d66de61801d7c4bec",
+      "project/str/studies/continuous_rc_cage.py": "a55fb1a4b945c165504fafa224eef95bb3ac46aa79fb3e831fd5c25ea915077c",
+      "project/str/studies/lower_core_bodies.py": "f8e9eadbd7b9feec8bf491799b9ddec70c07ae183e2be053b6f85c6507e5637e",
+      "project/str/studies/straight_frame_cage.py": "6404893c699b7179b8380afc8dfcb8d25ae6725e20c2897987917de7e83c511e",
+      "project/str/studies/upper_roof_bearing.py": "bd6b5b4e139ea022eece8040cd031c1d52a7126683af26a39eac8bb16e02b3f2",
+      "project/str/studies/named_plate_load.py": "c0b24595548325d80843c39e217990a489d54a0e0c4d83bb7f9181ceb5d8e5d2",
+      "project/str/studies/upper_masonry_inventory.py": "308531fd0e5c2de62dabc09dc31882def9f91082c60b17205b2de14231b82501",
+      "project/str/studies/roof_bearing_trace.py": "af3c943d430cc850470b459602b823d90b6d324b971e4a38503565223d5fb24e",
+      "project/str/studies/floor_section_model.py": "db07a1ddaee3928ab986ace482ba9855f7b29b8e9a14a40499bfb8fd028c3b86",
+      "project/str/studies/floor_section_successor.py": "cbad07f04a4d0f1ba419b85a839ccaf77f12d268266241153e6d35961b8875a3",
+      "project/str/studies/seated_wet_support.py": "9a10ef4285f988345608798626f8a4fe34fd315342b6e849bbfb2c94a7b77eed",
+      "project/str/studies/finite_mapped_frame.py": "04a6a1b45d455c13d6b8728cda12eaa47c7f2252e05dae7ea1c3c6f8fe91731a",
+      "project/str/studies/grid_origin_recovery.py": "c75b239227dcc0be248f54015330e90bc8b193e4de31393652e355c06d95a5bc"
+    }
+  },
+  "processObservations": [
+    {
+      "observedAt": "2026-11-26T16:11:25.663381+00:00",
+      "VmPeakKiB": 436,
+      "VmSizeKiB": 436,
+      "VmHWMKiB": 192,
+      "VmRSSKiB": 192
+    },
+    {
+      "observedAt": "2026-11-26T16:11:26.663700+00:00",
+      "VmPeakKiB": 359740,
+      "VmSizeKiB": 359740,
+      "VmHWMKiB": 219404,
+      "VmRSSKiB": 219404
+    },
+    {
+      "observedAt": "2026-11-26T16:11:27.664216+00:00",
+      "VmPeakKiB": 489444,
+      "VmSizeKiB": 448928,
+      "VmHWMKiB": 349208,
+      "VmRSSKiB": 228796
+    },
+    {
+      "observedAt": "2026-11-26T16:11:28.664988+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 816068,
+      "VmRSSKiB": 769152
+    },
+    {
+      "observedAt": "2026-11-26T16:11:29.665814+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2254384,
+      "VmHWMKiB": 852932,
+      "VmRSSKiB": 816212
+    },
+    {
+      "observedAt": "2026-11-26T16:11:30.666572+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 891844,
+      "VmRSSKiB": 854700
+    },
+    {
+      "observedAt": "2026-11-26T16:11:31.667394+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2254384,
+      "VmHWMKiB": 926872,
+      "VmRSSKiB": 926872
+    },
+    {
+      "observedAt": "2026-11-26T16:11:32.668304+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 965572,
+      "VmRSSKiB": 919148
+    },
+    {
+      "observedAt": "2026-11-26T16:11:33.669224+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1006532,
+      "VmRSSKiB": 969388
+    },
+    {
+      "observedAt": "2026-11-26T16:11:34.670424+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1041348,
+      "VmRSSKiB": 1004204
+    },
+    {
+      "observedAt": "2026-11-26T16:11:35.671542+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1080260,
+      "VmRSSKiB": 1043116
+    },
+    {
+      "observedAt": "2026-11-26T16:11:36.672673+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2254384,
+      "VmHWMKiB": 1121432,
+      "VmRSSKiB": 1121432
+    },
+    {
+      "observedAt": "2026-11-26T16:11:37.673461+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2179672,
+      "VmHWMKiB": 1156060,
+      "VmRSSKiB": 1059476
+    },
+    {
+      "observedAt": "2026-11-26T16:11:38.674212+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1194972,
+      "VmRSSKiB": 1120672
+    },
+    {
+      "observedAt": "2026-11-26T16:11:39.675040+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1229788,
+      "VmRSSKiB": 1198764
+    },
+    {
+      "observedAt": "2026-11-26T16:11:40.675890+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1270748,
+      "VmRSSKiB": 1233580
+    },
+    {
+      "observedAt": "2026-11-26T16:11:41.676765+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1309660,
+      "VmRSSKiB": 1269356
+    },
+    {
+      "observedAt": "2026-11-26T16:11:42.677568+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2217028,
+      "VmHWMKiB": 1344476,
+      "VmRSSKiB": 1307308
+    },
+    {
+      "observedAt": "2026-11-26T16:11:43.678425+00:00",
+      "VmPeakKiB": 2254384,
+      "VmSizeKiB": 2254384,
+      "VmHWMKiB": 1385624,
+      "VmRSSKiB": 1385624
+    },
+    {
+      "observedAt": "2026-11-26T16:11:44.679316+00:00",
+      "VmPeakKiB": 3188188,
+      "VmSizeKiB": 3188188,
+      "VmHWMKiB": 2326784,
+      "VmRSSKiB": 2326784
+    },
+    {
+      "observedAt": "2026-11-26T16:11:45.680061+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 675660
+    },
+    {
+      "observedAt": "2026-11-26T16:11:46.680825+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 1035820
+    },
+    {
+      "observedAt": "2026-11-26T16:11:47.681581+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 1286884
+    },
+    {
+      "observedAt": "2026-11-26T16:11:48.682350+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 1448764
+    },
+    {
+      "observedAt": "2026-11-26T16:11:49.754077+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 1599920
+    },
+    {
+      "observedAt": "2026-11-26T16:11:50.755247+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 1761928
+    },
+    {
+      "observedAt": "2026-11-26T16:11:51.756112+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 1891084
+    },
+    {
+      "observedAt": "2026-11-26T16:11:52.756906+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 1994424
+    },
+    {
+      "observedAt": "2026-11-26T16:11:53.758147+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2065020
+    },
+    {
+      "observedAt": "2026-11-26T16:11:54.759380+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2168992
+    },
+    {
+      "observedAt": "2026-11-26T16:11:55.771884+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2247096
+    },
+    {
+      "observedAt": "2026-11-26T16:11:56.783233+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2305708
+    },
+    {
+      "observedAt": "2026-11-26T16:11:57.784097+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2359368
+    },
+    {
+      "observedAt": "2026-11-26T16:11:58.784928+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2410960
+    },
+    {
+      "observedAt": "2026-11-26T16:11:59.785665+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2460184
+    },
+    {
+      "observedAt": "2026-11-26T16:12:00.786671+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2524428,
+      "VmRSSKiB": 2515644
+    },
+    {
+      "observedAt": "2026-11-26T16:12:01.787562+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2562544,
+      "VmRSSKiB": 2562544
+    },
+    {
+      "observedAt": "2026-11-26T16:12:02.788411+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2602328,
+      "VmRSSKiB": 2602328
+    },
+    {
+      "observedAt": "2026-11-26T16:12:03.789324+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2638604,
+      "VmRSSKiB": 2638604
+    },
+    {
+      "observedAt": "2026-11-26T16:12:04.790209+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2715164,
+      "VmRSSKiB": 2715164
+    },
+    {
+      "observedAt": "2026-11-26T16:12:05.790968+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2800236,
+      "VmRSSKiB": 2800236
+    },
+    {
+      "observedAt": "2026-11-26T16:12:06.791881+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2844644,
+      "VmRSSKiB": 2844644
+    },
+    {
+      "observedAt": "2026-11-26T16:12:07.792819+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2879956,
+      "VmRSSKiB": 2879956
+    },
+    {
+      "observedAt": "2026-11-26T16:12:08.793688+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2913088,
+      "VmRSSKiB": 2913088
+    },
+    {
+      "observedAt": "2026-11-26T16:12:09.794586+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2945656,
+      "VmRSSKiB": 2945656
+    },
+    {
+      "observedAt": "2026-11-26T16:12:10.795445+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 2992396,
+      "VmRSSKiB": 2992396
+    },
+    {
+      "observedAt": "2026-11-26T16:12:11.796315+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3032632,
+      "VmRSSKiB": 3032632
+    },
+    {
+      "observedAt": "2026-11-26T16:12:12.797258+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3078128,
+      "VmRSSKiB": 3078128
+    },
+    {
+      "observedAt": "2026-11-26T16:12:13.798159+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3117968,
+      "VmRSSKiB": 3117968
+    },
+    {
+      "observedAt": "2026-11-26T16:12:14.799109+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3154996,
+      "VmRSSKiB": 3154996
+    },
+    {
+      "observedAt": "2026-11-26T16:12:15.800089+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3191080,
+      "VmRSSKiB": 3191080
+    },
+    {
+      "observedAt": "2026-11-26T16:12:16.801012+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3251344,
+      "VmRSSKiB": 3251344
+    },
+    {
+      "observedAt": "2026-11-26T16:12:17.802101+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3299220,
+      "VmRSSKiB": 3299220
+    },
+    {
+      "observedAt": "2026-11-26T16:12:18.803439+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3335892,
+      "VmRSSKiB": 3335892
+    },
+    {
+      "observedAt": "2026-11-26T16:12:19.804889+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3369608,
+      "VmRSSKiB": 3369608
+    },
+    {
+      "observedAt": "2026-11-26T16:12:20.806403+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3400416,
+      "VmRSSKiB": 3400416
+    },
+    {
+      "observedAt": "2026-11-26T16:12:21.807914+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3432764,
+      "VmRSSKiB": 3432764
+    },
+    {
+      "observedAt": "2026-11-26T16:12:22.809376+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3462908,
+      "VmRSSKiB": 3462908
+    },
+    {
+      "observedAt": "2026-11-26T16:12:23.810861+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3499884,
+      "VmRSSKiB": 3499884
+    },
+    {
+      "observedAt": "2026-11-26T16:12:24.812385+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3535080,
+      "VmRSSKiB": 3535080
+    },
+    {
+      "observedAt": "2026-11-26T16:12:25.813826+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3568096,
+      "VmRSSKiB": 3568096
+    },
+    {
+      "observedAt": "2026-11-26T16:12:26.815373+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3601008,
+      "VmRSSKiB": 3601008
+    },
+    {
+      "observedAt": "2026-11-26T16:12:27.816842+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3630480,
+      "VmRSSKiB": 3630480
+    },
+    {
+      "observedAt": "2026-11-26T16:12:28.818352+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3661148,
+      "VmRSSKiB": 3661148
+    },
+    {
+      "observedAt": "2026-11-26T16:12:29.819821+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3689564,
+      "VmRSSKiB": 3689564
+    },
+    {
+      "observedAt": "2026-11-26T16:12:30.820849+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3723988,
+      "VmRSSKiB": 3723988
+    },
+    {
+      "observedAt": "2026-11-26T16:12:31.821844+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3757712,
+      "VmRSSKiB": 3757712
+    },
+    {
+      "observedAt": "2026-11-26T16:12:32.822875+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3789960,
+      "VmRSSKiB": 3789960
+    },
+    {
+      "observedAt": "2026-11-26T16:12:33.823918+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3818892,
+      "VmRSSKiB": 3818892
+    },
+    {
+      "observedAt": "2026-11-26T16:12:34.824916+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3847332,
+      "VmRSSKiB": 3847332
+    },
+    {
+      "observedAt": "2026-11-26T16:12:35.826390+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3875140,
+      "VmRSSKiB": 3875140
+    },
+    {
+      "observedAt": "2026-11-26T16:12:36.827361+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3899384,
+      "VmRSSKiB": 3899384
+    },
+    {
+      "observedAt": "2026-11-26T16:12:37.828362+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3923756,
+      "VmRSSKiB": 3923756
+    },
+    {
+      "observedAt": "2026-11-26T16:12:38.829372+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3946236,
+      "VmRSSKiB": 3946236
+    },
+    {
+      "observedAt": "2026-11-26T16:12:39.830374+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3971444,
+      "VmRSSKiB": 3971444
+    },
+    {
+      "observedAt": "2026-11-26T16:12:40.831471+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 3997232,
+      "VmRSSKiB": 3997232
+    },
+    {
+      "observedAt": "2026-11-26T16:12:41.832517+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4021304,
+      "VmRSSKiB": 4021304
+    },
+    {
+      "observedAt": "2026-11-26T16:12:42.833535+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4040408,
+      "VmRSSKiB": 4040408
+    },
+    {
+      "observedAt": "2026-11-26T16:12:43.834606+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4065672,
+      "VmRSSKiB": 4065672
+    },
+    {
+      "observedAt": "2026-11-26T16:12:44.835663+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4086540,
+      "VmRSSKiB": 4086540
+    },
+    {
+      "observedAt": "2026-11-26T16:12:45.837266+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4110532,
+      "VmRSSKiB": 4110532
+    },
+    {
+      "observedAt": "2026-11-26T16:12:46.838882+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4130264,
+      "VmRSSKiB": 4130264
+    },
+    {
+      "observedAt": "2026-11-26T16:12:47.840428+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4149116,
+      "VmRSSKiB": 4149116
+    },
+    {
+      "observedAt": "2026-11-26T16:12:48.842119+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4171304,
+      "VmRSSKiB": 4171304
+    },
+    {
+      "observedAt": "2026-11-26T16:12:49.843831+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4192516,
+      "VmRSSKiB": 4192516
+    },
+    {
+      "observedAt": "2026-11-26T16:12:50.845557+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4210472,
+      "VmRSSKiB": 4210472
+    },
+    {
+      "observedAt": "2026-11-26T16:12:51.847360+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4231932,
+      "VmRSSKiB": 4231932
+    },
+    {
+      "observedAt": "2026-11-26T16:12:52.849065+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4249148,
+      "VmRSSKiB": 4249148
+    },
+    {
+      "observedAt": "2026-11-26T16:12:53.850118+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4272536,
+      "VmRSSKiB": 4272536
+    },
+    {
+      "observedAt": "2026-11-26T16:12:54.851918+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4291168,
+      "VmRSSKiB": 4291168
+    },
+    {
+      "observedAt": "2026-11-26T16:12:55.853649+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4308388,
+      "VmRSSKiB": 4308388
+    },
+    {
+      "observedAt": "2026-11-26T16:12:56.855546+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4330140,
+      "VmRSSKiB": 4330140
+    },
+    {
+      "observedAt": "2026-11-26T16:12:57.857284+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4347816,
+      "VmRSSKiB": 4347816
+    },
+    {
+      "observedAt": "2026-11-26T16:12:58.858330+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4369400,
+      "VmRSSKiB": 4369400
+    },
+    {
+      "observedAt": "2026-11-26T16:12:59.859343+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4387252,
+      "VmRSSKiB": 4387252
+    },
+    {
+      "observedAt": "2026-11-26T16:13:00.860363+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4405736,
+      "VmRSSKiB": 4405736
+    },
+    {
+      "observedAt": "2026-11-26T16:13:01.861371+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4428544,
+      "VmRSSKiB": 4428544
+    },
+    {
+      "observedAt": "2026-11-26T16:13:02.863148+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4444076,
+      "VmRSSKiB": 4444076
+    },
+    {
+      "observedAt": "2026-11-26T16:13:03.865150+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4462392,
+      "VmRSSKiB": 4462392
+    },
+    {
+      "observedAt": "2026-11-26T16:13:04.867130+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4483656,
+      "VmRSSKiB": 4483656
+    },
+    {
+      "observedAt": "2026-11-26T16:13:05.868830+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4500308,
+      "VmRSSKiB": 4500308
+    },
+    {
+      "observedAt": "2026-11-26T16:13:06.870527+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4521036,
+      "VmRSSKiB": 4521036
+    },
+    {
+      "observedAt": "2026-11-26T16:13:07.872593+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4546408,
+      "VmRSSKiB": 4546408
+    },
+    {
+      "observedAt": "2026-11-26T16:13:08.874676+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4569900,
+      "VmRSSKiB": 4569900
+    },
+    {
+      "observedAt": "2026-11-26T16:13:09.876569+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4590432,
+      "VmRSSKiB": 4590432
+    },
+    {
+      "observedAt": "2026-11-26T16:13:10.878504+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4611244,
+      "VmRSSKiB": 4611244
+    },
+    {
+      "observedAt": "2026-11-26T16:13:11.880595+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4635116,
+      "VmRSSKiB": 4635116
+    },
+    {
+      "observedAt": "2026-11-26T16:13:12.881711+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4655184,
+      "VmRSSKiB": 4655184
+    },
+    {
+      "observedAt": "2026-11-26T16:13:13.882821+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4677592,
+      "VmRSSKiB": 4677592
+    },
+    {
+      "observedAt": "2026-11-26T16:13:14.884692+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4697744,
+      "VmRSSKiB": 4697744
+    },
+    {
+      "observedAt": "2026-11-26T16:13:15.886629+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4718232,
+      "VmRSSKiB": 4718232
+    },
+    {
+      "observedAt": "2026-11-26T16:13:16.888725+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4739100,
+      "VmRSSKiB": 4739100
+    },
+    {
+      "observedAt": "2026-11-26T16:13:17.890629+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4758856,
+      "VmRSSKiB": 4758856
+    },
+    {
+      "observedAt": "2026-11-26T16:13:18.892598+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4778900,
+      "VmRSSKiB": 4778900
+    },
+    {
+      "observedAt": "2026-11-26T16:13:19.894755+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4801028,
+      "VmRSSKiB": 4801028
+    },
+    {
+      "observedAt": "2026-11-26T16:13:20.896757+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4821676,
+      "VmRSSKiB": 4821676
+    },
+    {
+      "observedAt": "2026-11-26T16:13:21.897915+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4841672,
+      "VmRSSKiB": 4841672
+    },
+    {
+      "observedAt": "2026-11-26T16:13:22.899020+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4861280,
+      "VmRSSKiB": 4861280
+    },
+    {
+      "observedAt": "2026-11-26T16:13:23.900116+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4881132,
+      "VmRSSKiB": 4881132
+    },
+    {
+      "observedAt": "2026-11-26T16:13:24.901458+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4900908,
+      "VmRSSKiB": 4900908
+    },
+    {
+      "observedAt": "2026-11-26T16:13:25.902654+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4920580,
+      "VmRSSKiB": 4920580
+    },
+    {
+      "observedAt": "2026-11-26T16:13:26.903914+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4940356,
+      "VmRSSKiB": 4940356
+    },
+    {
+      "observedAt": "2026-11-26T16:13:27.905119+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 4959992,
+      "VmRSSKiB": 4959992
+    },
+    {
+      "observedAt": "2026-11-26T16:13:28.906277+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5008880,
+      "VmRSSKiB": 5008880
+    },
+    {
+      "observedAt": "2026-11-26T16:13:29.907407+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5050568,
+      "VmRSSKiB": 5050568
+    },
+    {
+      "observedAt": "2026-11-26T16:13:30.908604+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5087752,
+      "VmRSSKiB": 5087752
+    },
+    {
+      "observedAt": "2026-11-26T16:13:31.909820+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5121892,
+      "VmRSSKiB": 5121892
+    },
+    {
+      "observedAt": "2026-11-26T16:13:32.911983+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5139188,
+      "VmRSSKiB": 5139188
+    },
+    {
+      "observedAt": "2026-11-26T16:13:33.914251+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5157416,
+      "VmRSSKiB": 5157416
+    },
+    {
+      "observedAt": "2026-11-26T16:13:34.916515+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5175276,
+      "VmRSSKiB": 5175276
+    },
+    {
+      "observedAt": "2026-11-26T16:13:35.918350+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5195656,
+      "VmRSSKiB": 5195656
+    },
+    {
+      "observedAt": "2026-11-26T16:13:36.920660+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5214044,
+      "VmRSSKiB": 5214044
+    },
+    {
+      "observedAt": "2026-11-26T16:13:37.922704+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5228780,
+      "VmRSSKiB": 5228780
+    },
+    {
+      "observedAt": "2026-11-26T16:13:38.924869+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5248652,
+      "VmRSSKiB": 5248652
+    },
+    {
+      "observedAt": "2026-11-26T16:13:39.927086+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5267172,
+      "VmRSSKiB": 5267172
+    },
+    {
+      "observedAt": "2026-11-26T16:13:40.928236+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5282432,
+      "VmRSSKiB": 5282432
+    },
+    {
+      "observedAt": "2026-11-26T16:13:41.929388+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5299908,
+      "VmRSSKiB": 5299908
+    },
+    {
+      "observedAt": "2026-11-26T16:13:42.930589+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5317440,
+      "VmRSSKiB": 5317440
+    },
+    {
+      "observedAt": "2026-11-26T16:13:43.931793+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5332340,
+      "VmRSSKiB": 5332340
+    },
+    {
+      "observedAt": "2026-11-26T16:13:44.932983+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5351012,
+      "VmRSSKiB": 5351012
+    },
+    {
+      "observedAt": "2026-11-26T16:13:45.934181+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5367416,
+      "VmRSSKiB": 5367416
+    },
+    {
+      "observedAt": "2026-11-26T16:13:47.030840+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5385972,
+      "VmRSSKiB": 5385972
+    },
+    {
+      "observedAt": "2026-11-26T16:13:48.032001+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5402952,
+      "VmRSSKiB": 5402952
+    },
+    {
+      "observedAt": "2026-11-26T16:13:49.033228+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5415900,
+      "VmRSSKiB": 5415900
+    },
+    {
+      "observedAt": "2026-11-26T16:13:50.034521+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5433452,
+      "VmRSSKiB": 5433452
+    },
+    {
+      "observedAt": "2026-11-26T16:13:51.035757+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5448448,
+      "VmRSSKiB": 5448448
+    },
+    {
+      "observedAt": "2026-11-26T16:13:52.037353+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5467512,
+      "VmRSSKiB": 5467512
+    },
+    {
+      "observedAt": "2026-11-26T16:13:53.038568+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5482924,
+      "VmRSSKiB": 5482924
+    },
+    {
+      "observedAt": "2026-11-26T16:13:54.039960+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5494608,
+      "VmRSSKiB": 5494608
+    },
+    {
+      "observedAt": "2026-11-26T16:13:55.041238+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5514604,
+      "VmRSSKiB": 5514604
+    },
+    {
+      "observedAt": "2026-11-26T16:13:56.042422+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5531548,
+      "VmRSSKiB": 5531548
+    },
+    {
+      "observedAt": "2026-11-26T16:13:57.043641+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5551312,
+      "VmRSSKiB": 5551312
+    },
+    {
+      "observedAt": "2026-11-26T16:13:58.046081+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5571576,
+      "VmRSSKiB": 5571576
+    },
+    {
+      "observedAt": "2026-11-26T16:13:59.048377+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5587616,
+      "VmRSSKiB": 5587616
+    },
+    {
+      "observedAt": "2026-11-26T16:14:00.050491+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5599876,
+      "VmRSSKiB": 5599876
+    },
+    {
+      "observedAt": "2026-11-26T16:14:01.052933+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5618476,
+      "VmRSSKiB": 5618476
+    },
+    {
+      "observedAt": "2026-11-26T16:14:02.054236+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5636072,
+      "VmRSSKiB": 5636072
+    },
+    {
+      "observedAt": "2026-11-26T16:14:03.055504+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5649156,
+      "VmRSSKiB": 5649156
+    },
+    {
+      "observedAt": "2026-11-26T16:14:04.056759+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5664344,
+      "VmRSSKiB": 5664344
+    },
+    {
+      "observedAt": "2026-11-26T16:14:05.057965+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5682064,
+      "VmRSSKiB": 5682064
+    },
+    {
+      "observedAt": "2026-11-26T16:14:06.059119+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5697944,
+      "VmRSSKiB": 5697944
+    },
+    {
+      "observedAt": "2026-11-26T16:14:07.060362+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5714220,
+      "VmRSSKiB": 5714220
+    },
+    {
+      "observedAt": "2026-11-26T16:14:08.061580+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5729020,
+      "VmRSSKiB": 5729020
+    },
+    {
+      "observedAt": "2026-11-26T16:14:09.062863+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5747044,
+      "VmRSSKiB": 5747044
+    },
+    {
+      "observedAt": "2026-11-26T16:14:10.064105+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5760384,
+      "VmRSSKiB": 5760384
+    },
+    {
+      "observedAt": "2026-11-26T16:14:11.065305+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5776168,
+      "VmRSSKiB": 5776168
+    },
+    {
+      "observedAt": "2026-11-26T16:14:12.066616+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5792372,
+      "VmRSSKiB": 5792372
+    },
+    {
+      "observedAt": "2026-11-26T16:14:13.068346+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5808224,
+      "VmRSSKiB": 5808224
+    },
+    {
+      "observedAt": "2026-11-26T16:14:14.069610+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5820316,
+      "VmRSSKiB": 5820316
+    },
+    {
+      "observedAt": "2026-11-26T16:14:15.070903+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5836340,
+      "VmRSSKiB": 5836340
+    },
+    {
+      "observedAt": "2026-11-26T16:14:16.072152+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5852520,
+      "VmRSSKiB": 5852520
+    },
+    {
+      "observedAt": "2026-11-26T16:14:17.073403+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5869352,
+      "VmRSSKiB": 5869352
+    },
+    {
+      "observedAt": "2026-11-26T16:14:18.074891+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5884952,
+      "VmRSSKiB": 5884952
+    },
+    {
+      "observedAt": "2026-11-26T16:14:19.076166+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5900388,
+      "VmRSSKiB": 5900388
+    },
+    {
+      "observedAt": "2026-11-26T16:14:20.077458+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5915480,
+      "VmRSSKiB": 5915480
+    },
+    {
+      "observedAt": "2026-11-26T16:14:21.078745+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5932832,
+      "VmRSSKiB": 5932832
+    },
+    {
+      "observedAt": "2026-11-26T16:14:22.080024+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5948444,
+      "VmRSSKiB": 5948444
+    },
+    {
+      "observedAt": "2026-11-26T16:14:23.081379+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5966348,
+      "VmRSSKiB": 5966348
+    },
+    {
+      "observedAt": "2026-11-26T16:14:24.083921+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5982660,
+      "VmRSSKiB": 5982660
+    },
+    {
+      "observedAt": "2026-11-26T16:14:25.085214+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 5996580,
+      "VmRSSKiB": 5996580
+    },
+    {
+      "observedAt": "2026-11-26T16:14:26.086488+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6008508,
+      "VmRSSKiB": 6008508
+    },
+    {
+      "observedAt": "2026-11-26T16:14:27.089168+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6027976,
+      "VmRSSKiB": 6027976
+    },
+    {
+      "observedAt": "2026-11-26T16:14:28.091621+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6045628,
+      "VmRSSKiB": 6045628
+    },
+    {
+      "observedAt": "2026-11-26T16:14:29.094109+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6058812,
+      "VmRSSKiB": 6058812
+    },
+    {
+      "observedAt": "2026-11-26T16:14:30.095349+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6072716,
+      "VmRSSKiB": 6072716
+    },
+    {
+      "observedAt": "2026-11-26T16:14:31.096684+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6088772,
+      "VmRSSKiB": 6088772
+    },
+    {
+      "observedAt": "2026-11-26T16:14:32.097960+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6104020,
+      "VmRSSKiB": 6104020
+    },
+    {
+      "observedAt": "2026-11-26T16:14:33.099292+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6122320,
+      "VmRSSKiB": 6122320
+    },
+    {
+      "observedAt": "2026-11-26T16:14:34.100555+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6136360,
+      "VmRSSKiB": 6136360
+    },
+    {
+      "observedAt": "2026-11-26T16:14:35.101852+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6151192,
+      "VmRSSKiB": 6151192
+    },
+    {
+      "observedAt": "2026-11-26T16:14:36.103575+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6164696,
+      "VmRSSKiB": 6164696
+    },
+    {
+      "observedAt": "2026-11-26T16:14:37.104906+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6183208,
+      "VmRSSKiB": 6183208
+    },
+    {
+      "observedAt": "2026-11-26T16:14:38.106244+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6196336,
+      "VmRSSKiB": 6196336
+    },
+    {
+      "observedAt": "2026-11-26T16:14:39.107535+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6212892,
+      "VmRSSKiB": 6212892
+    },
+    {
+      "observedAt": "2026-11-26T16:14:40.108825+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6232416,
+      "VmRSSKiB": 6232416
+    },
+    {
+      "observedAt": "2026-11-26T16:14:41.110204+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6251028,
+      "VmRSSKiB": 6251028
+    },
+    {
+      "observedAt": "2026-11-26T16:14:42.112948+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6265972,
+      "VmRSSKiB": 6265972
+    },
+    {
+      "observedAt": "2026-11-26T16:14:43.115762+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6285772,
+      "VmRSSKiB": 6285772
+    },
+    {
+      "observedAt": "2026-11-26T16:14:44.118578+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6299496,
+      "VmRSSKiB": 6299496
+    },
+    {
+      "observedAt": "2026-11-26T16:14:45.121406+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6313520,
+      "VmRSSKiB": 6313520
+    },
+    {
+      "observedAt": "2026-11-26T16:14:46.124121+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6329504,
+      "VmRSSKiB": 6329504
+    },
+    {
+      "observedAt": "2026-11-26T16:14:47.125482+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6347340,
+      "VmRSSKiB": 6347340
+    },
+    {
+      "observedAt": "2026-11-26T16:14:48.126816+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6363768,
+      "VmRSSKiB": 6363768
+    },
+    {
+      "observedAt": "2026-11-26T16:14:49.128130+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6377648,
+      "VmRSSKiB": 6377648
+    },
+    {
+      "observedAt": "2026-11-26T16:14:50.129502+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6395744,
+      "VmRSSKiB": 6395744
+    },
+    {
+      "observedAt": "2026-11-26T16:14:51.130886+00:00",
+      "VmPeakKiB": 12289208,
+      "VmSizeKiB": 12289208,
+      "VmHWMKiB": 6411156,
+      "VmRSSKiB": 6411156
+    },
+    {
+      "observedAt": "2026-11-26T16:14:52.132279+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6440936,
+      "VmRSSKiB": 6440936
+    },
+    {
+      "observedAt": "2026-11-26T16:14:53.133611+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441256,
+      "VmRSSKiB": 6441256
+    },
+    {
+      "observedAt": "2026-11-26T16:14:54.134999+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441256,
+      "VmRSSKiB": 6441256
+    },
+    {
+      "observedAt": "2026-11-26T16:14:55.136969+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441256,
+      "VmRSSKiB": 6441256
+    },
+    {
+      "observedAt": "2026-11-26T16:14:56.138947+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441572,
+      "VmRSSKiB": 6441572
+    },
+    {
+      "observedAt": "2026-11-26T16:14:57.140976+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441572,
+      "VmRSSKiB": 6441572
+    },
+    {
+      "observedAt": "2026-11-26T16:14:58.142977+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441572,
+      "VmRSSKiB": 6441572
+    },
+    {
+      "observedAt": "2026-11-26T16:14:59.144931+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441572,
+      "VmRSSKiB": 6441572
+    },
+    {
+      "observedAt": "2026-11-26T16:15:00.147029+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441620,
+      "VmRSSKiB": 6441620
+    },
+    {
+      "observedAt": "2026-11-26T16:15:01.149115+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441620,
+      "VmRSSKiB": 6441620
+    },
+    {
+      "observedAt": "2026-11-26T16:15:02.151138+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441620,
+      "VmRSSKiB": 6441620
+    },
+    {
+      "observedAt": "2026-11-26T16:15:03.153208+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441620,
+      "VmRSSKiB": 6441620
+    },
+    {
+      "observedAt": "2026-11-26T16:15:04.154657+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441688,
+      "VmRSSKiB": 6441688
+    },
+    {
+      "observedAt": "2026-11-26T16:15:05.156773+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441688,
+      "VmRSSKiB": 6441688
+    },
+    {
+      "observedAt": "2026-11-26T16:15:06.158798+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441688,
+      "VmRSSKiB": 6441688
+    },
+    {
+      "observedAt": "2026-11-26T16:15:07.160845+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441688,
+      "VmRSSKiB": 6441688
+    },
+    {
+      "observedAt": "2026-11-26T16:15:08.162844+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441904,
+      "VmRSSKiB": 6441904
+    },
+    {
+      "observedAt": "2026-11-26T16:15:09.164909+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441904,
+      "VmRSSKiB": 6441904
+    },
+    {
+      "observedAt": "2026-11-26T16:15:10.166960+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441904,
+      "VmRSSKiB": 6441904
+    },
+    {
+      "observedAt": "2026-11-26T16:15:11.169023+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441904,
+      "VmRSSKiB": 6441904
+    },
+    {
+      "observedAt": "2026-11-26T16:15:12.170949+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6442156,
+      "VmRSSKiB": 6442156
+    },
+    {
+      "observedAt": "2026-11-26T16:15:13.173105+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6442156,
+      "VmRSSKiB": 6442156
+    },
+    {
+      "observedAt": "2026-11-26T16:15:14.174544+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6442156,
+      "VmRSSKiB": 6442156
+    },
+    {
+      "observedAt": "2026-11-26T16:15:15.175999+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441880,
+      "VmRSSKiB": 6439764
+    },
+    {
+      "observedAt": "2026-11-26T16:15:16.177422+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441880,
+      "VmRSSKiB": 6439764
+    },
+    {
+      "observedAt": "2026-11-26T16:15:17.178874+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441880,
+      "VmRSSKiB": 6439764
+    },
+    {
+      "observedAt": "2026-11-26T16:15:18.180334+00:00",
+      "VmPeakKiB": 12304296,
+      "VmSizeKiB": 12304296,
+      "VmHWMKiB": 6441880,
+      "VmRSSKiB": 6439764
+    },
+    {
+      "observedAt": "2026-11-26T16:15:19.181785+00:00",
+      "VmPeakKiB": 12311432,
+      "VmSizeKiB": 12311432,
+      "VmHWMKiB": 6443232,
+      "VmRSSKiB": 6423476
+    },
+    {
+      "observedAt": "2026-11-26T16:15:20.183288+00:00",
+      "VmPeakKiB": 12311432,
+      "VmSizeKiB": 10397940,
+      "VmHWMKiB": 6443232,
+      "VmRSSKiB": 5617576
+    },
+    {
+      "observedAt": "2026-11-26T16:15:21.184706+00:00",
+      "VmPeakKiB": 12311432,
+      "VmSizeKiB": 930664,
+      "VmHWMKiB": 6443232,
+      "VmRSSKiB": 730692
+    }
+  ],
+  "phaseObservations": [
+    {
+      "phase": "assembly:start",
+      "monotonicSeconds": 71.983425392,
+      "rssKiB": 113572,
+      "maximumRssKiB": 349208,
+      "pitchMm": 35.0
+    },
+    {
+      "phase": "assembly:complete",
+      "monotonicSeconds": 89.560357295,
+      "rssKiB": 881064,
+      "maximumRssKiB": 2524428,
+      "nodes": 75700,
+      "elements": 66404,
+      "unknowns": 227100
+    },
+    {
+      "phase": "load:complete",
+      "monotonicSeconds": 89.831384223,
+      "rssKiB": 885232,
+      "maximumRssKiB": 2524428,
+      "unknowns": 227100,
+      "ports": 112
+    },
+    {
+      "phase": "basis:released",
+      "monotonicSeconds": 89.845505745,
+      "rssKiB": 376436,
+      "maximumRssKiB": 2524428
+    },
+    {
+      "phase": "factor:start",
+      "monotonicSeconds": 89.863521511,
+      "rssKiB": 376436,
+      "maximumRssKiB": 2524428,
+      "fullDofs": 227100,
+      "interiorDofs": 219750,
+      "ports": 112,
+      "matrixNonzeros": 16878546
+    },
+    {
+      "phase": "factor:complete",
+      "monotonicSeconds": 276.724726652,
+      "rssKiB": 6165544,
+      "maximumRssKiB": 6431068,
+      "factorNonzeros": 592504098
+    },
+    {
+      "phase": "rhs:batch",
+      "monotonicSeconds": 280.582757716,
+      "rssKiB": 6361924,
+      "maximumRssKiB": 6441176,
+      "start": 0,
+      "stop": 16
+    },
+    {
+      "phase": "rhs:batch",
+      "monotonicSeconds": 284.424488825,
+      "rssKiB": 6361924,
+      "maximumRssKiB": 6441240,
+      "start": 16,
+      "stop": 32
+    },
+    {
+      "phase": "rhs:batch",
+      "monotonicSeconds": 288.258350472,
+      "rssKiB": 6361924,
+      "maximumRssKiB": 6441288,
+      "start": 32,
+      "stop": 48
+    },
+    {
+      "phase": "rhs:batch",
+      "monotonicSeconds": 292.112873935,
+      "rssKiB": 6361924,
+      "maximumRssKiB": 6441412,
+      "start": 48,
+      "stop": 64
+    },
+    {
+      "phase": "rhs:batch",
+      "monotonicSeconds": 295.92789904,
+      "rssKiB": 6361924,
+      "maximumRssKiB": 6441628,
+      "start": 64,
+      "stop": 80
+    },
+    {
+      "phase": "rhs:batch",
+      "monotonicSeconds": 299.769690865,
+      "rssKiB": 6361924,
+      "maximumRssKiB": 6441880,
+      "start": 80,
+      "stop": 96
+    },
+    {
+      "phase": "rhs:batch",
+      "monotonicSeconds": 303.576853943,
+      "rssKiB": 6365736,
+      "maximumRssKiB": 6443232,
+      "start": 96,
+      "stop": 112
+    },
+    {
+      "phase": "condensation:complete",
+      "monotonicSeconds": 304.755040422,
+      "rssKiB": 6423476,
+      "maximumRssKiB": 6443232,
+      "responseBytes": 203481600,
+      "rhsBatchSize": 16
+    }
+  ],
+  "exitCode": 0,
+  "completedResponseAvailable": true,
+  "maximumResidentKiB": 6443232,
+  "elapsedProducerSeconds": 234.54231287500002,
+  "priorInterruptionCauseEstablished": false,
+  "convergenceAcceptanceClaimed": false,
+  "nativeFloorAdmission": false,
+  "jointResistanceAvailable": false,
+  "globalReplacementAvailable": false,
+  "actualExecutionSourceCommit": "30ca6bc1e039fa960443cedfdf4de00de326f758",
+  "executionObserverWorkflow": ".github/workflows/current-positive-final-contours.yml"
+}

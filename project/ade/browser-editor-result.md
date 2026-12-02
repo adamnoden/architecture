@@ -1,5 +1,23 @@
 # ADE candidate plan editor
 
+## Joined engineering-document continuation — 21 November 2026
+
+The original schematic plan client below is a delivered increment, with its retained browser proof. It is not the browser authoring client of the saved `current-engineering-document/1` now used by the structural, services and roof compiler. The convergence audit following the joined structural/inlet integration reopens the existing ADE-BROWSER-EDITOR packet to close that actual consumer split; it adds no new packet or final design prerequisite.
+
+The continuation implements `stages.roofPitch` authoring through the same saved document and `compileEngineeringDocument` used by the public CLI. The local API calls that compiler for every supplied stage; it does not reproduce the roof method or silently discard imported stages. The initial document deliberately contains only the supported roof-pitch comparison. Imported documents retain their admitted design, source bindings and other stages, and the shared compiler must admit them before they replace the open document.
+
+`engineering-edit.ts` supplies a finite, stable-ID pitch operation, atomic revision checks, history, save/load and exact-document response correlation. `engineering-api.ts` is a thin local transport. The separate `engineering.html` client renders the native roof section and stock schedule, compares/pins revisions and displays the compiler's withheld roof/water evidence. The original plan editor remains an explicitly schematic increment; its candidate snapshots cannot enter the engineering document through a fallback.
+
+Run the same Vite command below and open `/engineering.html`. Production build and Vite preview retain the same local API. Export is plain `current-engineering-document/1` JSON accepted directly by `scripts/compile-current-design.ts --bundle`; browser session/history state is not another design format. A reload begins a fresh edit session. A stale imported binding fails atomically; unsupported finite geometry may remain a draft with an explicit compiler error and no displayed current result.
+
+The source-bound tests exercise 25→27° through the actual API and public CLI: field ridge Z8409.33→8501.16 mm and severe court slate rows 12→13; reversal restores the exact document identity and native roof result. Nominal plans and plan catchment remain controls. The changed roof withholds MAT covering/headlap, STR roof actions/stiffness and RWT applicability; it does not adopt new roof weather/support geometry. Extra stage and binding preservation, malformed/non-finite inputs, missing IDs, stale sources and late responses are checked. The source account registers the new actual browser/API consumers under the existing roof family.
+
+Local TypeScript, production build, semantic/API/CLI tests and actual HTTP transport passed. Local Chromium cannot start because the execution sandbox denies its profile UNIX socket; no local browser pass is claimed. The exact-head ADE workflow preserves all original plan scenarios and adds real Vite HTTP/native-compiler browser checks, including exported-CLI replay, a retained Study stage, undo/redo, save/import, a rejected pitch and delivery of an older real response after a newer revision. Its inspected screenshot and successful result are required before merge.
+
+Inputs changed: saved `stages.roofPitch.pitchDeg` only. Methods: existing native MAT pitch/stock compiler and shared engineering orchestration. Consumers: actual native section, stock schedule, saved/public CLI and browser review. Remaining fragmentation: other engineering settings still lack browser controls; the plan candidate editor remains a separately labelled schematic client, and final selected-house roof/structure/water reconciliation and the current-release audit remain open. No house-wide browser migration or technical acceptance is claimed.
+
+The selected-house release, physical/material evidence and owner aesthetic gates retain their existing boundaries. This scope repair does not reopen completed plan computations or fabricate an engineering or owner verdict.
+
 The browser editor opens a new candidate from the actual RH-LAYOUT-REVISION-02 plan or from the separate non-square free-standing partition specimen used by the headless edit regression. Edits use the same versioned transactions and stable object IDs. The browser worker runs the shared candidate plan compiler and V2 SVG renderer for Ground and First. The editor shows which plan drawings differ from the pinned revision and links diagnostics to their affected object.
 
 Open the editor with the installed Vite tool from the repository root.

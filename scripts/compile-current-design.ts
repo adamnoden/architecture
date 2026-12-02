@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { compileCurrentDesignBundle, prepareCurrentDesignCompile } from '../compiler/reference-house/current-design/compile.js'
 import { readGeorgianDesignSnapshot } from '../compiler/reference-house/current-design/georgian-source.js'
-import { compileEngineeringDocument, readEngineeringDocument, readRetainedInletComparisonDocument } from '../compiler/reference-house/current-design/engineering-document.js'
+import { compileEngineeringDocument, readEngineeringDocument, readRetainedInletComparisonDocument, readStudyLightingDocument, readSteelPrecastDocument, readPlantCarrierDocument } from '../compiler/reference-house/current-design/engineering-document.js'
 
 type Compile = ReturnType<typeof prepareCurrentDesignCompile>
 type TrialMode = {
@@ -11,6 +11,10 @@ type TrialMode = {
   readonly run: (compile: Compile, value: unknown) => Promise<unknown>
 }
 const trialModes: Readonly<Record<string, TrialMode>> = {
+  '--steel-precast': {
+    schema: 'str-steel-precast-request/1', key: 'comparison', name: 'ordinary steel and precast',
+    run: (compile, value) => compile.steelPrecastCase(value),
+  },
   '--study-room-kit': {
     schema: 'ias-study-room-kit-request/1', key: 'kit', name: 'Study room kit',
     run: (compile, value) => compile.studyRoomKit(value),
@@ -51,6 +55,18 @@ const trialModes: Readonly<Record<string, TrialMode>> = {
     schema: 'str-current-rc-floor-request/1', key: 'joined', name: 'joined RC floor',
     run: (compile, value) => compile.joinedRcFloorCase(value),
   },
+  '--masonry-frame': {
+    schema: 'str-current-masonry-frame-request/1', key: 'masonry', name: 'separate masonry frame',
+    run: (compile, value) => compile.masonryFrameCase(value),
+  },
+  '--floor-section': {
+    schema: 'str-current-floor-section-request/1', key: 'section', name: 'actual floor section',
+    run: (compile, value) => compile.floorSectionCase(value),
+  },
+  '--upper-roof-bearing': {
+    schema: 'str-current-upper-roof-bearing-request/1', key: 'bearing', name: 'upper masonry roof bearing',
+    run: (compile, value) => compile.upperRoofBearingCase(value),
+  },
   '--vertical-rc-floor': {
     schema: 'str-current-vertical-rc-floor-request/1', key: 'vertical', name: 'vertical RC floor',
     run: (compile, value) => compile.verticalRcFloorCase(value),
@@ -86,6 +102,14 @@ const trialModes: Readonly<Record<string, TrialMode>> = {
   '--inlet-fault': {
     schema: 'had-inlet-fault-request/1', key: 'fault', name: 'inlet fault envelope',
     run: (compile, value) => compile.inletFault(value),
+  },
+  '--inlet-source-envelope': {
+    schema: 'had-inlet-source-envelope-request/1', key: 'sourceEnvelope', name: 'inlet source envelope',
+    run: (compile, value) => compile.inletSourceEnvelopeCase(value),
+  },
+  '--inlet-cabinet': {
+    schema: 'had-copper-cabinet-request/1', key: 'cabinet', name: 'copper inlet cabinet',
+    run: (compile, value) => compile.inletCabinetCase(value),
   },
   '--fixed-inlet': {
     schema: 'had-fixed-inlet-request/1', key: 'fixed', name: 'fixed inlet',
@@ -135,12 +159,13 @@ async function runGroundedServiceFloor(input: unknown, readCase: boolean) {
 
 const args = process.argv.slice(2)
 const modes = [
+  '--read-steel-precast', '--read-steel-precast-document',
   '--occupied-services', '--occupied-service-drawings', '--selected-water-event', '--structural-bridge', '--structural-actions',
-  '--bundle', '--read-engineering', '--read-retained-inlet-comparison', '--study-assembly', '--study-linings', '--renewable-openings',
-  '--read-service-floor', '--service-floor', '--read-vertical-rc-floor', '--read-house-vertical-profile',
+  '--read-plant-carrier', '--bundle', '--read-engineering', '--read-study-lighting', '--read-retained-inlet-comparison', '--study-assembly', '--study-linings', '--renewable-openings',
+  '--read-service-floor', '--service-floor', '--read-vertical-rc-floor', '--read-masonry-frame', '--read-floor-section', '--read-upper-roof-bearing', '--read-house-vertical-profile',
   '--read-roof-pitch', '--read-court-intake', '--read-inlet-route', '--read-east-ground-receiving',
   '--read-occupied-condensate', '--read-structural-successor', '--read-retained-components', '--read-ground-section', '--read-distributed-floor', '--read-joined-rc-floor', '--read-structural-case', '--read-structural-interfaces',
-  '--read-north-collector', '--read-rear-foul-vent', '--read-inlet-sill-insert', '--read-inlet-fault', '--read-fixed-inlet', '--read-inlet-removal', '--read-inlet-cover', ...Object.keys(trialModes),
+  '--read-north-collector', '--read-rear-foul-vent', '--read-inlet-sill-insert', '--read-inlet-fault', '--read-inlet-source-envelope', '--read-fixed-inlet', '--read-inlet-cabinet', '--read-inlet-removal', '--read-inlet-cover', ...Object.keys(trialModes),
 ]
 const mode = modes.includes(args[0]) ? args.shift() : undefined
 const [argument, ...extra] = args
@@ -164,8 +189,14 @@ try {
       }
       const compile = prepareCurrentDesignCompile(input.design)
       process.stdout.write(JSON.stringify(await compile.renewableOpenings('study' in input ? input.study : undefined)) + '\n')
+    } else if (mode === '--read-steel-precast-document') {
+      process.stdout.write(JSON.stringify(readSteelPrecastDocument(input), null, 2) + '\n')
     } else if (mode === '--read-retained-inlet-comparison') {
       process.stdout.write(JSON.stringify(await readRetainedInletComparisonDocument(input), null, 2) + '\n')
+    } else if (mode === '--read-study-lighting') {
+      process.stdout.write(JSON.stringify(await readStudyLightingDocument(input), null, 2) + '\n')
+    } else if (mode === '--read-plant-carrier') {
+      process.stdout.write(JSON.stringify(await readPlantCarrierDocument(input), null, 2) + '\n')
     } else if (mode === '--read-engineering') {
       process.stdout.write(JSON.stringify(await readEngineeringDocument(input), null, 2) + '\n')
     } else if (mode === '--bundle') {
@@ -175,8 +206,12 @@ try {
       process.stdout.write(JSON.stringify(bundle) + '\n')
     } else {
       const compile = prepareCurrentDesignCompile(input)
-      if (mode === '--read-distributed-floor') process.stdout.write(JSON.stringify(await compile.readDistributedFloorCase(), null, 2) + '\n')
+      if (mode === '--read-steel-precast') process.stdout.write(JSON.stringify(await compile.readSteelPrecastCase(), null, 2) + '\n')
+      else if (mode === '--read-distributed-floor') process.stdout.write(JSON.stringify(await compile.readDistributedFloorCase(), null, 2) + '\n')
       else if (mode === '--read-joined-rc-floor') process.stdout.write(JSON.stringify(await compile.readJoinedRcFloorCase(), null, 2) + '\n')
+      else if (mode === '--read-masonry-frame') process.stdout.write(JSON.stringify(await compile.readMasonryFrameCase(), null, 2) + '\n')
+      else if (mode === '--read-floor-section') process.stdout.write(JSON.stringify(await compile.readFloorSectionCase(), null, 2) + '\n')
+      else if (mode === '--read-upper-roof-bearing') process.stdout.write(JSON.stringify(await compile.readUpperRoofBearingCase(), null, 2) + '\n')
       else if (mode === '--read-vertical-rc-floor') process.stdout.write(JSON.stringify(await compile.readVerticalRcFloorCase(), null, 2) + '\n')
       else if (mode === '--read-ground-section') process.stdout.write(JSON.stringify(await compile.readGroundSectionCase(), null, 2) + '\n')
       else if (mode === '--read-house-vertical-profile') process.stdout.write(JSON.stringify(await compile.readHouseVerticalProfileCase(), null, 2) + '\n')
@@ -193,6 +228,8 @@ try {
       else if (mode === '--read-rear-foul-vent') process.stdout.write(JSON.stringify(await compile.readRearFoulVentCase(), null, 2) + '\n')
       else if (mode === '--read-inlet-sill-insert') process.stdout.write(JSON.stringify(await compile.readInletSillInsertCase(), null, 2) + '\n')
       else if (mode === '--read-inlet-fault') process.stdout.write(JSON.stringify(await compile.readInletFaultCase(), null, 2) + '\n')
+      else if (mode === '--read-inlet-source-envelope') process.stdout.write(JSON.stringify(await compile.readInletSourceEnvelopeCase(), null, 2) + '\n')
+      else if (mode === '--read-inlet-cabinet') process.stdout.write(JSON.stringify(await compile.readInletCabinetCase(), null, 2) + '\n')
       else if (mode === '--read-fixed-inlet') process.stdout.write(JSON.stringify(await compile.readFixedInletCase(), null, 2) + '\n')
       else if (mode === '--read-inlet-removal') process.stdout.write(JSON.stringify(await compile.readInletRemovalCases(), null, 2) + '\n')
       else if (mode === '--read-inlet-cover') process.stdout.write(JSON.stringify(await compile.readInletCoverCases(), null, 2) + '\n')

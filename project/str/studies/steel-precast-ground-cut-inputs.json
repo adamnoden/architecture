@@ -1,0 +1,11 @@
+{
+  "schema": "str-steel-ground-cut-settings/1",
+  "gridLaw": {
+    "mode": "authored-linear-comparison",
+    "elasticModulusMPa": 30000,
+    "poissonRatio": 0.2,
+    "flexuralFactor": 0.5,
+    "torsionFactor": 0.5,
+    "shearAreaFactor": 0.8
+  }
+}

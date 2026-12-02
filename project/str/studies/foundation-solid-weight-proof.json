@@ -1,0 +1,6173 @@
+{
+  "schema": "str-foundation-solid-weight-proof/1",
+  "sourceSHA256": {
+    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+    "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+    "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+    "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+    "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+    "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+    "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+    "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+    "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+    "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+    "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+    "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+    "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+    "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+    "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+    "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+    "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+    "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+    "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+    "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+    "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+    "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+    "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+    "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+    "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+    "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+    "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+    "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+    "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+    "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
+    "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+    "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521",
+    "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+  },
+  "proofProducerSHA256": "83be77657bd2d9474e6d204d15da8dd8fa03e2fa6bc1715f14a9764fd51cbee6",
+  "authoredNativeCase": {
+    "schema": "str-vertical-rc-floor-case/1",
+    "sourceSHA256": {
+      "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+      "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+      "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+      "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+      "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+      "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+      "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+      "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+      "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+      "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+      "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+      "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+      "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+      "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+      "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+      "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+      "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+      "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+      "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+      "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+      "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+      "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+      "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+      "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+      "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+      "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+      "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+      "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+      "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+      "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+      "project/str/studies/finite_plate_receiver.py": "0a2623c592070543c86320026b4580979ef11ced3e0273c3af5efedd5e3d2d7c",
+      "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+      "project/str/studies/vertical_floor_views.py": "023760c6f53625f6acc3d82c7565efc2ec0ff195ce8dd636a68f859c7a4eb521"
+    },
+    "monolithicCase": {
+      "schema": "str-monolithic-rc-portal-case/1",
+      "sourceSHA256": {
+        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+        "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+        "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+        "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+        "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+        "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+        "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+        "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+        "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+        "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+        "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+        "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+        "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+        "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+        "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+        "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+        "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+        "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+        "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+        "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+        "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+        "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+        "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+        "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+        "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+        "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+        "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+        "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+        "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+        "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137"
+      },
+      "houseCase": {
+        "schema": "str-rc-floor-house-load-case/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+          "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+          "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+          "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+          "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+          "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+          "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+          "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+          "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+          "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+          "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+          "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+          "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+          "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+          "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+          "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+          "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+          "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+          "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+          "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+          "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+          "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+          "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+          "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+          "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+          "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+          "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+          "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6"
+        },
+        "joinedCase": {
+          "schema": "str-joined-rc-floor-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+            "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+            "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+            "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+            "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+            "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+            "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+            "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+            "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+            "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+            "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+            "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+            "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+            "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+            "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+            "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+            "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+            "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+            "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+            "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+            "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+            "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+            "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+            "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+            "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+            "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+            "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4"
+          },
+          "portal": {
+            "schema": "str-continuous-rc-portal-case/1",
+            "sourceSHA256": {
+              "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+              "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+              "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+              "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+              "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+              "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+              "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+              "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+              "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+              "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+              "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+              "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+              "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+              "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+              "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+              "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+              "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+              "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+              "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+              "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+              "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+              "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+              "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+              "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+              "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+              "project/str/studies/current-house-spatial-arches.py": "47a1e089aa1f2010ef859cd8af1caba33a2d91110994f97a656f17d86b76f723",
+              "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7"
+            },
+            "scheme": "fullheight-piers-integral-curved-ring-no-tie-no-bore",
+            "gridLaw": {
+              "mode": "authored-linear-comparison",
+              "elasticModulusMPa": 33000,
+              "poissonRatio": 0.2,
+              "flexuralFactor": 0.25,
+              "torsionFactor": 0.25,
+              "shearAreaFactor": 0.5
+            },
+            "frameLaw": {
+              "mode": "authored-linear-comparison",
+              "elasticModulusMPa": 33000,
+              "poissonRatio": 0.2,
+              "flexuralFactor": 0.25,
+              "torsionFactor": 0.25,
+              "shearAreaFactor": 0.5
+            },
+            "dpcLaw": {
+              "mode": "authored-bilateral-elastic-comparison",
+              "normalStiffnessKNPerMm3": 0.5,
+              "shearStiffnessKNPerMm3": 0.05
+            },
+            "dpcIntervalZMm": [
+              -50,
+              -30
+            ],
+            "coverMm": 40,
+            "archSegments": 24,
+            "infillHeadGapMm": 30,
+            "jointZone": "authored-monolithic-rigid-end-offset-comparison",
+            "headBoundary": "source52-ideal-pinned-translations-free-rotations",
+            "use": "unqualified-continuous-rc-challenger"
+          },
+          "floor": {
+            "schema": "str-distributed-floor-case/1",
+            "sourceSHA256": {
+              "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+              "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+              "project/str/studies/current-house-ground-ties.json": "9374b5566bd3c0a034b872618030ee6de71e718fb035771530ecf853a7590bb6",
+              "project/str/studies/floor-portal-monolithic-drag.json": "0730586e7ea3d9b50319e72d3cb67bc2145058f07c6e8ceb4709d71408e70695",
+              "project/str/studies/current-house-floor-stops.json": "c34062f32e3aea595a27366c509a821f5d328cbc9a8499c7857ff0184568a8ad",
+              "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+              "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+              "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+              "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+              "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+              "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+              "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+              "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+              "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+              "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+              "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+              "project/str/studies/current-house-roof-bracing.py": "df77f0ce0f45f0d47049b4eb2eeda80fa7dca9306cce94270290778c2d154db1",
+              "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+              "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+              "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+              "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+              "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+              "project/str/studies/distributed_floor_views.py": "4fcbe698fa51157d2e8db96fa647094064da9a71f6f287fbf39c9ec4d33b2b41",
+              "project/str/studies/vertical-floor-requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+            },
+            "cornerWidthsMm": {
+              "NW": 200,
+              "NE": 200,
+              "SW": 140,
+              "SE": 140
+            },
+            "memberLaw": {
+              "mode": "authored-linear-comparison",
+              "elasticModulusMPa": 33000,
+              "poissonRatio": 0.2,
+              "flexuralFactor": 0.25,
+              "torsionFactor": 0.25,
+              "shearAreaFactor": 0.5
+            },
+            "jointLaw": {
+              "mode": "authored-spring-comparison",
+              "compressionStiffnessKNPerMm3": 0.5,
+              "tieStiffnessKNPerMm": 50,
+              "shearKeyStiffnessKNPerMm": 100,
+              "compressionGapMm": 0,
+              "tieGapMm": 0
+            },
+            "membraneLaw": {
+              "mode": "authored-linear-comparison",
+              "elasticModulusMPa": 1200,
+              "poissonRatio": 0.15,
+              "shearModulusMPa": 440
+            },
+            "edgeBand": {
+              "mode": "authored-conventional-slab-level-band",
+              "widthMm": 140,
+              "depthMm": 200,
+              "elasticModulusMPa": 33000,
+              "flexuralFactor": 0.25,
+              "axialRigidityKN": 180955.73684677208
+            },
+            "maxPitchMm": 1400,
+            "componentCase": {
+              "schema": "str-retained-components-case/1",
+              "sourceSHA256": {
+                "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+                "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+                "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+                "project/str/studies/current-house-head-actions.py": "3fa852f74da3f7ecc937abbe2aeaea4618d16dd586d92e1fd18fb22960c4e26f",
+                "project/str/studies/current-house-head-actions.json": "43d040f17f42663cf0afdca2a026fa6fd9605fa7876b149dbcfb02c7b30384b6",
+                "project/str/studies/current-house-floor-closure.py": "a6cd700530c8f14bb35220492c5c1e286b012a33db68f28ee22f733ad4f7e12e",
+                "project/str/studies/current-house-floor-closure.json": "5f57557852c07f43bcf56253a3b50506a730631a8e3019359a9131677bb3bb09",
+                "project/str/studies/current-house-membrane.py": "1602b0dec2cd69fe0b142a64052ff76f57cf5f045ea6d8924efa51c27d3c1a5e",
+                "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+                "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+                "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8"
+              },
+              "edits": {
+                "floorApertures": [],
+                "wallOpenings": []
+              },
+              "retentionPaths": []
+            },
+            "boundaryCase": {
+              "kind": "native-floor-wind-band-only",
+              "windIndex": 31
+            },
+            "receivingLaws": {
+              "successorRoof": null,
+              "verticalFloor": null,
+              "dryGround": null,
+              "intermediateSupports": {
+                "FLOOR/RECEIVER/court-east/3917.5": null,
+                "FLOOR/RECEIVER/court-east/6000.0": null,
+                "FLOOR/RECEIVER/court-east/8082.5": null,
+                "FLOOR/RECEIVER/court-north/3917.5": null,
+                "FLOOR/RECEIVER/court-north/4377.5": null,
+                "FLOOR/RECEIVER/court-north/7622.5": null,
+                "FLOOR/RECEIVER/court-north/8082.5": null,
+                "FLOOR/RECEIVER/court-south/3917.5": null,
+                "FLOOR/RECEIVER/court-south/4785": null,
+                "FLOOR/RECEIVER/court-south/7215": null,
+                "FLOOR/RECEIVER/court-south/8082.5": null,
+                "FLOOR/RECEIVER/court-west/3917.5": null,
+                "FLOOR/RECEIVER/court-west/6000.0": null,
+                "FLOOR/RECEIVER/court-west/8082.5": null,
+                "FLOOR/RECEIVER/outer-east/3100.0": null,
+                "FLOOR/RECEIVER/outer-east/5786.5": null,
+                "FLOOR/RECEIVER/outer-east/8613.5": null,
+                "FLOOR/RECEIVER/outer-north/2825.0": null,
+                "FLOOR/RECEIVER/outer-north/4377.5": null,
+                "FLOOR/RECEIVER/outer-north/7622.5": null,
+                "FLOOR/RECEIVER/outer-north/9175.0": null,
+                "FLOOR/RECEIVER/outer-south/2850.0": null,
+                "FLOOR/RECEIVER/outer-south/4750.0": null,
+                "FLOOR/RECEIVER/outer-south/7250.0": null,
+                "FLOOR/RECEIVER/outer-south/9150.0": null,
+                "FLOOR/RECEIVER/outer-west/3200.0": null,
+                "FLOOR/RECEIVER/outer-west/6000.0": null,
+                "FLOOR/RECEIVER/outer-west/8800.0": null
+              }
+            },
+            "use": "bounded-diaphragm-comparison"
+          },
+          "geometry": {
+            "outerUpstandDepthMm": 750,
+            "courtUpstandDepthMm": 650
+          },
+          "portalDPCNormalMode": "compression",
+          "portalDPCNormalIntegration": "exact-active-patch",
+          "portalDPCQuadratureOrder": 8,
+          "portalDPCNormalSubdivisions": 4,
+          "portalDPCInsetMm": 0,
+          "floorBoundary": "passive-floor-receiving-local-portal-challenges",
+          "northUnion": "full-3D-upstand-owns-central-north-band-material",
+          "use": "unqualified-eight-path-joined-comparison"
+        },
+        "coreAxialWidthMm": 290,
+        "northUpstandWidthMm": 200,
+        "finishedAxialWidthMm": 775,
+        "mineralFaceLiningMm": 40,
+        "boundary": {
+          "kind": "native-floor-and-actual-open-north-portal-replacement",
+          "physicalGFactor": 0.9,
+          "includeExternalGMAXQ": false
+        },
+        "courtyardPressure": null,
+        "reinforcement": "separate-worked-cage-proof-required",
+        "use": "unqualified-source-loaded-RC-house-subsystem"
+      },
+      "jointMode": "finite-RC-20mm-former-DPC-continuity-diagnostic",
+      "waterControl": "coordinate-defined-metal-puddle-and-sealed-rod-concept-unqualified",
+      "barGeometry": {
+        "diameterMm": 12,
+        "nominalCoverMm": 45,
+        "minimumCoverMm": 40,
+        "roundedLinkBarFaceMm": 69
+      },
+      "use": "unqualified-continuous-RC-structural-replacement"
+    },
+    "plateLaw": {
+      "elasticModulusMPa": 33000,
+      "poissonRatio": 0.2,
+      "thicknessMm": 200,
+      "flexuralFactor": 0.25,
+      "shearFactor": 0.5,
+      "unitWeightKNPerM3": 25
+    },
+    "bearingLaw": {
+      "masonryModulusMPa": 1000,
+      "jointNormalComplianceMmPerMPa": 0.01
+    },
+    "maxPitchMm": 1000,
+    "bearingQuadratureOrder": 4,
+    "freshUniformLiveKPa": 0,
+    "geometryPolicy": "actual-source-voids-and-service-envelopes-plus-slab-band-union-with-withheld-wet-domain",
+    "supportPolicy": "finite-clear-core-vertical-compression-only",
+    "use": "unqualified-vertical-floor-gravity-comparison"
+  },
+  "inventory": {
+    "schema": "str-foundation-solid-inventory/1",
+    "sourceSHA256": {
+      "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+      "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+      "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+    },
+    "request": {
+      "schema": "str-foundation-solid-weight-case/1",
+      "sourceSHA256": {
+        "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+        "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+        "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+      },
+      "unitWeightKNPerM3": 25,
+      "gravityFactor": 1,
+      "ownershipPolicy": "caps-first-then-lexical-source-beams-disjoint-solid",
+      "use": "below-cut-source-gravity-only-not-cap-grid-resistance"
+    },
+    "solidCount": 87,
+    "fragmentCount": 178,
+    "RCVolumeM3": 35.3932059375,
+    "naiveOverlappingVolumeM3": 48.79323,
+    "removedOverlapVolumeM3": 13.400024062500002,
+    "centroidXYZMm": [
+      6305.5926785988295,
+      5680.773953988203,
+      -429.41330834866534
+    ],
+    "physicalGKN": 884.8301484374999,
+    "verticalExtentZMm": [
+      -750,
+      -180
+    ],
+    "firstVolumeMomentsM3Mm": [
+      223175.14023164063,
+      201060.8024378906,
+      -15198.3136546875
+    ],
+    "aboveSourceDPCCompressionCreditKN": 0,
+    "sourceDPCPlaneZMm": -40.0,
+    "completeSolidAboveCut": false,
+    "candidateAccepted": false,
+    "capGridResistanceAccepted": false,
+    "scope": "Physical RC cap/grid union only. All material is below source portalDPC; it cannot precompress that cut. Pile shafts, slab, superstructure and soil are excluded."
+  },
+  "executedCoupledCaseCount": 8,
+  "cases": [
+    {
+      "caseId": "FOUNDATION/source-W31-G09/weighted25",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -65.76326942437548,
+            -51.21043917029968,
+            90.67327373349794,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            53.40746529205191,
+            1.0856399252636955,
+            -13.903583884598447,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.5019056244498019,
+            42.142513974370885,
+            -8.2035497791585,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -165.44832474706902,
+            -136.60768138588315,
+            13.760649312706999,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            101.39449490086582,
+            2.0823381276778403,
+            53.70994271039221,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            1.2429145640020085,
+            98.1063655256996,
+            -32.19022060276747,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -127.49670187690282,
+            -151.53672504691386,
+            14.921296805316194,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            93.69468218727695,
+            4.275005964669839,
+            -31.344576039534296,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.490118407894972,
+            91.94625178370099,
+            63.10703230612677,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -69.07944482752492,
+            -55.23135457386226,
+            -53.35355997849037,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            47.72790742798799,
+            0.8095467067315569,
+            29.705447262464993,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -1.0376643585523282,
+            23.176204720307993,
+            57.88454857576581,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            11.498474018017323,
+            16.422887782199894,
+            28.222388874544926,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            9.167765172010489,
+            24.989736325854576,
+            15.890742189097873,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.5072758284959117,
+            18.302104086653923,
+            20.054434163232777,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            10.34726216786664,
+            40.920892733720436,
+            41.64829066464642,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -12.313805057591454,
+            38.206747600708525,
+            29.600295841962307,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -14.491453298999428,
+            10.375006892596751,
+            37.61844525536972,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -16.68201356431065,
+            53.4637569322375,
+            40.90704777151128,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            17.646228695703755,
+            -0.5218107461364144,
+            15.785944695459705,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            26.444194670312104,
+            0.24472689021153365,
+            14.306984224003166,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            21.747937394337203,
+            11.64113146903643,
+            30.120302809209036,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            45.11426623580305,
+            15.726495344250017,
+            52.9739854195981,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            50.172493472067266,
+            -13.803586409460173,
+            17.132583188047303,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            3.840231953492699,
+            -18.360238980253154,
+            26.173173344517544,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            14.152419055556246,
+            -20.575310299271585,
+            41.364184334270135,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            22.88170282090659,
+            -0.6507880382122249,
+            27.51954746354122,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -8.201190604811904,
+            2.150782591327141,
+            37.958750676910654,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -2.3834968176567073,
+            18.61365600287246,
+            27.504884933069448,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            1.7956847030555887,
+            6.374935800345643,
+            51.80720230904459,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            3.598441754968865,
+            17.46233566533379,
+            35.40748104757196,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            0.20173521549551965,
+            1.1162862902850383,
+            18.08711419330396,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            0.11078709072430792,
+            3.409027390892435,
+            15.95665608068925,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            9.066541103217714,
+            -3.5449207015841537,
+            20.299868886367207,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            0.9494970580582628,
+            8.262345906152909,
+            20.88551564537467,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.1940093261456033,
+            -3.238600463097976,
+            16.293773417277638,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -0.0256052515619406,
+            -1.4006864828047307,
+            9.965449825496963,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -2.7067757477669443,
+            -0.09129818890074844,
+            17.151325286791483,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            1.267156709742237,
+            0.05409067705726972,
+            8.153614196502481,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            0.6268142120128857,
+            0.09640590250222444,
+            13.013972540457786,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            7.329579580982502,
+            -20.34250072291421,
+            48.57216473301739,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            3.468537468962756,
+            3.647063001220123,
+            37.416914092541134,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            14.27839541204779,
+            -19.800832322246087,
+            37.76013621873926,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            16.584147663162707,
+            28.23736922667747,
+            49.427200713715564,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -13.19342640652549,
+            7.753718237140077,
+            40.59852510872759,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.04124221050595222,
+            -9.960402305712734,
+            23.318799820965932,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            -5.574265329132118,
+            19.909166238393375,
+            40.50892570010745,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -2.9591508221181457,
+            2.726441673871026,
+            15.416612051047842,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            -0.2086146038540394,
+            -2.6037133602172884,
+            14.027455310751266,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            6.082024004422024,
+            3.9433384131725076,
+            14.946722818540353,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -7.222376907218894,
+            -1.109300750169903,
+            32.54720023176241,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            8.80879790054127,
+            -13.13979484653313,
+            26.119839851137293,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -53.35355997849037,
+      "negativeHeadCount": 5,
+      "equilibriumResidualKN_KNm": [
+        1.1925749276997522e-10,
+        9.939071787812281e-11,
+        -1.566604623803869e-10,
+        -1.5981495380401611e-09,
+        1.8058344721794129e-09,
+        -1.1993597581749782e-09
+      ],
+      "maximumFrameTranslationMm": 3.441119797676307,
+      "maximumPlateDeflectionMm": 1.1403201264907545,
+      "physicalPlateWorkRelativeResidual": 3.451868443778524e-14,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false,
+      "maximumHeadComponentDeltaFromUnweightedKN_KNm": 32.20516071389817,
+      "foundationWeight": {
+        "schema": "str-foundation-solid-inventory/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+        },
+        "request": {
+          "schema": "str-foundation-solid-weight-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+          },
+          "unitWeightKNPerM3": 25,
+          "gravityFactor": 1,
+          "ownershipPolicy": "caps-first-then-lexical-source-beams-disjoint-solid",
+          "use": "below-cut-source-gravity-only-not-cap-grid-resistance"
+        },
+        "solidCount": 87,
+        "fragmentCount": 178,
+        "RCVolumeM3": 35.3932059375,
+        "naiveOverlappingVolumeM3": 48.79323,
+        "removedOverlapVolumeM3": 13.400024062500002,
+        "centroidXYZMm": [
+          6305.5926785988295,
+          5680.773953988203,
+          -429.41330834866534
+        ],
+        "physicalGKN": 884.8301484374999,
+        "verticalExtentZMm": [
+          -750,
+          -180
+        ],
+        "firstVolumeMomentsM3Mm": [
+          223175.14023164063,
+          201060.8024378906,
+          -15198.3136546875
+        ],
+        "aboveSourceDPCCompressionCreditKN": 0,
+        "sourceDPCPlaneZMm": -40.0,
+        "completeSolidAboveCut": false,
+        "candidateAccepted": false,
+        "capGridResistanceAccepted": false,
+        "scope": "Physical RC cap/grid union only. All material is below source portalDPC; it cannot precompress that cut. Pile shafts, slab, superstructure and soil are excluded.",
+        "loadsBySourceOwnerKN": {
+          "CAP/P01": 5.13,
+          "CAP/P02": 5.13,
+          "CAP/P03": 5.13,
+          "CAP/P04": 7.695,
+          "CAP/P05": 5.13,
+          "CAP/P06": 7.695,
+          "CAP/P07": 5.13,
+          "CAP/P08": 5.13,
+          "CAP/P09": 5.13,
+          "CAP/P10": 7.695,
+          "CAP/P11": 5.13,
+          "CAP/P12": 7.695,
+          "CAP/P13": 5.13,
+          "CAP/P14": 5.13,
+          "CAP/P15": 5.13,
+          "CAP/P16": 5.13,
+          "CAP/P17": 7.695,
+          "CAP/P18": 7.695,
+          "CAP/P19": 7.695,
+          "CAP/P20": 5.13,
+          "CAP/P21": 5.13,
+          "CAP/P22": 5.13,
+          "CAP/P23": 7.695,
+          "CAP/P24": 5.13,
+          "CAP/P25": 5.13,
+          "CAP/P26": 5.13,
+          "CAP/P27": 7.695,
+          "CAP/P28": 5.13,
+          "CAP/P29": 5.13,
+          "CAP/P30": 5.13,
+          "CAP/P31": 5.13,
+          "CAP/P32": 5.13,
+          "CAP/P33": 5.13,
+          "CAP/P34": 4.7025,
+          "CAP/P35": 5.13,
+          "CAP/P36": 5.5575,
+          "CAP/P37": 4.9696875,
+          "CAP/P38": 5.13,
+          "CAP/P39": 5.13,
+          "CAP/P40": 5.13,
+          "CAP/P41": 7.695,
+          "CAP/P42": 7.695,
+          "CAP/P43": 8.33625,
+          "CAP/P44": 8.33625,
+          "CAP/P45": 5.13,
+          "CAP/P46": 5.13,
+          "CAP/P47": 5.13,
+          "CAP/P48": 5.13,
+          "CAP/P49": 5.13,
+          "CAP/P50": 5.13,
+          "CAP/P51": 5.13,
+          "CAP/P52": 5.13,
+          "GRID/cloak-south": 5.4,
+          "GRID/cloak-west": 5.7375,
+          "GRID/court-E": 16.8328125,
+          "GRID/court-NE": 0.50625,
+          "GRID/court-S": 12.5296875,
+          "GRID/court-W": 17.2715625,
+          "GRID/loggia-E": 16.318125,
+          "GRID/loggia-W": 16.318125,
+          "GRID/low-tie-11667": 7.199999999999999,
+          "GRID/low-tie-8050": 7.199999999999999,
+          "GRID/outer-E": 78.316875,
+          "GRID/outer-NE": 17.2096875,
+          "GRID/outer-NW": 20.500312500000028,
+          "GRID/outer-S": 57.62249999999982,
+          "GRID/outer-W": 60.18187500000002,
+          "GRID/passage-N": 10.73109375,
+          "GRID/passage-S": 10.73109375,
+          "GRID/plant-intermediate": 11.930625,
+          "GRID/protected-E": 4.809374999999998,
+          "GRID/protected-W": 3.145078125,
+          "GRID/rear-E": 21.32592187500001,
+          "GRID/rear-W": 13.23,
+          "GRID/rear-W-end": 6.463125,
+          "GRID/spine": 46.2459375,
+          "GRID/stair-header": 13.6082109375,
+          "GRID/stair-post": 22.410000000000004,
+          "GRID/study-L-north": 14.41125,
+          "GRID/study-L-return": 6.969374999999999,
+          "GRID/study-east": 7.205625,
+          "GRID/study-north": 6.3534375,
+          "GRID/utility-north": 9.905625,
+          "GRID/wc-north": 9.112499999999999,
+          "GRID/wc-west": 11.255625,
+          "GRID/wet": 14.613749999999998
+        },
+        "addedPhysicalFamilyWrenchKN_KNm": [
+          0,
+          0,
+          -884.8301484374999,
+          -5026.520060947266,
+          5579.378505791015,
+          0
+        ],
+        "sourceSelfGAndFirstMomentResidualKN_KNm": [
+          0.0,
+          0.0,
+          -2.2737367544323206e-13,
+          0.0,
+          -1.8189894035458565e-12,
+          0.0
+        ],
+        "maximumUnitPointWrenchResidualKN_KNmm": 3.637978807091713e-12,
+        "loadAllocation": "Disjoint cap material acts at its same named head with preserved moments; remaining source-beam material uses its own finite Timoshenko member, including transverse eccentricity. No new support or fixed reaction is inserted.",
+        "local3DIntersectionTransferAccepted": false,
+        "pileCapacityAccepted": false,
+        "gravityCombinationFactor": 0.9
+      }
+    },
+    {
+      "caseId": "FOUNDATION/source-W31-G09/weighted20",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -65.58043675791934,
+            -50.974386954829654,
+            89.78721772754668,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            52.50860208400776,
+            1.0512748393940607,
+            -16.52264765708738,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.5393196287183193,
+            41.33126680103394,
+            -10.627419031694417,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -165.6105488396749,
+            -135.96510954570823,
+            12.746451783485057,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            101.5204053104589,
+            2.071266564100745,
+            51.83582455586976,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            1.5378099965504806,
+            96.89496418193932,
+            -35.96133400402046,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -127.37124223186143,
+            -151.7803620249757,
+            14.046172811779057,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            93.36996891716957,
+            4.277058587099432,
+            -33.50858277708683,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.4751263431810155,
+            92.45056820507811,
+            60.712168021697686,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -69.21137487249332,
+            -55.94205307928661,
+            -54.34362361992661,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            47.83842591950794,
+            0.8159167874189244,
+            27.82971894318216,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -0.9383337243143555,
+            26.060038282389336,
+            53.459807636515535,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            9.833583891501094,
+            17.617795135566258,
+            24.521134264366626,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            7.425041146546756,
+            24.015974942652193,
+            12.23193686139612,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.5273870109855756,
+            18.01650046343878,
+            16.624637508933414,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            8.928861143798226,
+            41.26208360717456,
+            37.275196977697846,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -11.052018734665047,
+            38.06271632749458,
+            23.51112054977466,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -13.096302051262075,
+            11.966897677738865,
+            32.3921415755808,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -14.675175611557691,
+            50.51027272527276,
+            34.46584228029076,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            18.792304908496675,
+            -0.5385348058212583,
+            13.045322489569767,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            25.35173089716815,
+            0.20175876063790288,
+            11.30017882688492,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            22.10120593571749,
+            10.326391302488979,
+            25.74382112670559,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            45.40988229328845,
+            14.063502314275555,
+            48.64132346753781,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            50.565092220289706,
+            -12.166651896830816,
+            13.378021374004653,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            3.552980622957372,
+            -17.673436536732513,
+            23.134242709113437,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            14.223562546976225,
+            -19.87814283073978,
+            38.17786844305516,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            22.889214926682335,
+            -0.6411841165901708,
+            24.80831607897185,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -8.830245437815302,
+            1.2003773548868033,
+            34.84959200359152,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -2.357316060640694,
+            18.697616848769627,
+            24.911985490313082,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            2.052244607168461,
+            5.265287486416833,
+            48.726997711794354,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            3.563658768577776,
+            17.64514798453336,
+            32.8718233655727,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            0.21021593915346126,
+            0.6966296390559575,
+            15.922080922140601,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            0.12702863996328467,
+            3.3917044055332433,
+            13.467059298598983,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            9.55176344337655,
+            -2.8894073020472497,
+            19.26460367928118,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            0.9022440817012216,
+            7.0748857556269495,
+            18.677827824286386,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.19612810838491035,
+            -2.443879214128035,
+            13.753102652963582,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -0.1811187852896613,
+            -0.7520963357080284,
+            8.58203918172246,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -2.7947213771396773,
+            -0.10348568290405916,
+            15.581451559912015,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            1.2463014866871174,
+            0.06882644491243183,
+            6.455426805860299,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            0.851036276873145,
+            0.0741450731104586,
+            11.624706107561538,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            6.994985115010163,
+            -18.268209870348095,
+            42.91085539752316,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            2.9001578259801875,
+            3.6701165160685187,
+            32.77118912098065,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            12.884459893268616,
+            -18.33529709679936,
+            33.30253262706019,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            14.62218525193994,
+            26.17326573798301,
+            43.468876036470185,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -10.779014994400406,
+            7.144763029242188,
+            35.213484732328155,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.04339221736122931,
+            -8.560219997987076,
+            20.29695406444822,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            -4.192879779886365,
+            17.84582013750248,
+            35.611040179317,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -2.5854526195984286,
+            2.388605161975794,
+            13.339712738730753,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            -0.30144686109719365,
+            -2.143483085499416,
+            12.341473733897331,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            5.672670643002175,
+            3.4183083817664546,
+            12.955053182276298,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -6.087710958368208,
+            -0.9792935683336749,
+            29.004708160042068,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            8.072135677685347,
+            -11.772182508646205,
+            23.352294131081727,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -54.34362361992661,
+      "negativeHeadCount": 5,
+      "equilibriumResidualKN_KNm": [
+        1.191295950775384e-10,
+        9.985967608372448e-11,
+        -1.539319782750681e-10,
+        -1.4295801520347594e-09,
+        1.9082799553871154e-09,
+        -1.197569872601889e-09
+      ],
+      "maximumFrameTranslationMm": 3.4408074269767104,
+      "maximumPlateDeflectionMm": 1.1387425388855783,
+      "physicalPlateWorkRelativeResidual": 5.61833229406847e-14,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false,
+      "maximumHeadComponentDeltaFromUnweightedKN_KNm": 25.763955222677644,
+      "foundationWeight": {
+        "schema": "str-foundation-solid-inventory/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+        },
+        "request": {
+          "schema": "str-foundation-solid-weight-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+          },
+          "unitWeightKNPerM3": 20,
+          "gravityFactor": 1,
+          "ownershipPolicy": "caps-first-then-lexical-source-beams-disjoint-solid",
+          "use": "below-cut-source-gravity-only-not-cap-grid-resistance"
+        },
+        "solidCount": 87,
+        "fragmentCount": 178,
+        "RCVolumeM3": 35.3932059375,
+        "naiveOverlappingVolumeM3": 48.79323,
+        "removedOverlapVolumeM3": 13.400024062500002,
+        "centroidXYZMm": [
+          6305.5926785988295,
+          5680.773953988203,
+          -429.41330834866534
+        ],
+        "physicalGKN": 707.86411875,
+        "verticalExtentZMm": [
+          -750,
+          -180
+        ],
+        "firstVolumeMomentsM3Mm": [
+          223175.14023164063,
+          201060.8024378906,
+          -15198.3136546875
+        ],
+        "aboveSourceDPCCompressionCreditKN": 0,
+        "sourceDPCPlaneZMm": -40.0,
+        "completeSolidAboveCut": false,
+        "candidateAccepted": false,
+        "capGridResistanceAccepted": false,
+        "scope": "Physical RC cap/grid union only. All material is below source portalDPC; it cannot precompress that cut. Pile shafts, slab, superstructure and soil are excluded.",
+        "loadsBySourceOwnerKN": {
+          "CAP/P01": 4.104,
+          "CAP/P02": 4.104,
+          "CAP/P03": 4.104,
+          "CAP/P04": 6.156000000000001,
+          "CAP/P05": 4.104,
+          "CAP/P06": 6.156000000000001,
+          "CAP/P07": 4.104,
+          "CAP/P08": 4.104,
+          "CAP/P09": 4.104,
+          "CAP/P10": 6.156000000000001,
+          "CAP/P11": 4.104,
+          "CAP/P12": 6.156000000000001,
+          "CAP/P13": 4.104,
+          "CAP/P14": 4.104,
+          "CAP/P15": 4.104,
+          "CAP/P16": 4.104,
+          "CAP/P17": 6.156000000000001,
+          "CAP/P18": 6.156000000000001,
+          "CAP/P19": 6.156000000000001,
+          "CAP/P20": 4.104,
+          "CAP/P21": 4.104,
+          "CAP/P22": 4.104,
+          "CAP/P23": 6.156000000000001,
+          "CAP/P24": 4.104,
+          "CAP/P25": 4.104,
+          "CAP/P26": 4.104,
+          "CAP/P27": 6.156000000000001,
+          "CAP/P28": 4.104,
+          "CAP/P29": 4.104,
+          "CAP/P30": 4.104,
+          "CAP/P31": 4.104,
+          "CAP/P32": 4.104,
+          "CAP/P33": 4.104,
+          "CAP/P34": 3.7619999999999996,
+          "CAP/P35": 4.104,
+          "CAP/P36": 4.446,
+          "CAP/P37": 3.97575,
+          "CAP/P38": 4.104,
+          "CAP/P39": 4.104,
+          "CAP/P40": 4.104,
+          "CAP/P41": 6.156000000000001,
+          "CAP/P42": 6.156000000000001,
+          "CAP/P43": 6.6690000000000005,
+          "CAP/P44": 6.6690000000000005,
+          "CAP/P45": 4.104,
+          "CAP/P46": 4.104,
+          "CAP/P47": 4.104,
+          "CAP/P48": 4.104,
+          "CAP/P49": 4.104,
+          "CAP/P50": 4.104,
+          "CAP/P51": 4.104,
+          "CAP/P52": 4.104,
+          "GRID/cloak-south": 4.32,
+          "GRID/cloak-west": 4.59,
+          "GRID/court-E": 13.466249999999999,
+          "GRID/court-NE": 0.405,
+          "GRID/court-S": 10.02375,
+          "GRID/court-W": 13.81725,
+          "GRID/loggia-E": 13.054500000000003,
+          "GRID/loggia-W": 13.0545,
+          "GRID/low-tie-11667": 5.76,
+          "GRID/low-tie-8050": 5.76,
+          "GRID/outer-E": 62.65349999999997,
+          "GRID/outer-NE": 13.76774999999999,
+          "GRID/outer-NW": 16.40025,
+          "GRID/outer-S": 46.09799999999973,
+          "GRID/outer-W": 48.14550000000003,
+          "GRID/passage-N": 8.584875,
+          "GRID/passage-S": 8.584875,
+          "GRID/plant-intermediate": 9.544499999999998,
+          "GRID/protected-E": 3.8475,
+          "GRID/protected-W": 2.5160625000000003,
+          "GRID/rear-E": 17.060737499999995,
+          "GRID/rear-W": 10.584,
+          "GRID/rear-W-end": 5.1705000000000005,
+          "GRID/spine": 36.99675,
+          "GRID/stair-header": 10.886568749999999,
+          "GRID/stair-post": 17.928,
+          "GRID/study-L-north": 11.529,
+          "GRID/study-L-return": 5.575500000000002,
+          "GRID/study-east": 5.7645,
+          "GRID/study-north": 5.082750000000001,
+          "GRID/utility-north": 7.9245,
+          "GRID/wc-north": 7.29,
+          "GRID/wc-west": 9.0045,
+          "GRID/wet": 11.691
+        },
+        "addedPhysicalFamilyWrenchKN_KNm": [
+          0,
+          0,
+          -707.86411875,
+          -4021.2160487578126,
+          4463.5028046328125,
+          0
+        ],
+        "sourceSelfGAndFirstMomentResidualKN_KNm": [
+          0.0,
+          0.0,
+          4.547473508864641e-13,
+          1.3642420526593924e-12,
+          -1.8189894035458565e-12,
+          0.0
+        ],
+        "maximumUnitPointWrenchResidualKN_KNmm": 3.637978807091713e-12,
+        "loadAllocation": "Disjoint cap material acts at its same named head with preserved moments; remaining source-beam material uses its own finite Timoshenko member, including transverse eccentricity. No new support or fixed reaction is inserted.",
+        "local3DIntersectionTransferAccepted": false,
+        "pileCapacityAccepted": false,
+        "gravityCombinationFactor": 0.9
+      }
+    },
+    {
+      "caseId": "FOUNDATION/source-W31-G09/zero-factor-control",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -64.84918115852025,
+            -50.03027174230883,
+            86.24302022683835,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            48.91320405234561,
+            0.9138095901429845,
+            -26.998933176105723,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.6889821312704751,
+            38.086343613251834,
+            -20.322928665043044,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -166.25958811840673,
+            -133.39506140711538,
+            8.689567040899092,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            102.02413633007059,
+            2.0269773266286784,
+            44.339390206241845,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            2.717403674098195,
+            92.04958251852747,
+            -51.0458987139244,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -126.86951864934332,
+            -152.7550896801619,
+            10.545645154843669,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            92.07118804804034,
+            4.285274098223117,
+            -42.164644051103075,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.415163074110132,
+            94.46794285750465,
+            51.132771111656325,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -69.73906625846865,
+            -58.78566339842561,
+            -58.3034158840306,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            48.28041035488698,
+            0.8414171407196998,
+            20.326769147928495,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -0.5409313290608915,
+            37.59679060995802,
+            35.76019238401207,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            3.1739131512129917,
+            22.397387124384625,
+            9.71624424433691,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            0.4541338842630874,
+            20.120978908344277,
+            -2.4033620794292037,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.6078330808479643,
+            16.87413766634407,
+            2.9054612077441693,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            3.255258121020028,
+            42.62689934711654,
+            19.782830211002025,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -6.0046926243275145,
+            37.48653288121475,
+            -0.8451435967909415,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -7.515425298483271,
+            18.334887330847003,
+            11.486230668850945,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -6.647202185499157,
+            38.695329458727926,
+            8.701887057613114,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            23.376635055873955,
+            -0.6054321518838423,
+            2.0828356695988313,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            20.98189728938985,
+            0.029884974889174742,
+            -0.7270464318178265,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            23.514303364942123,
+            5.067434420415196,
+            8.237901867386132,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            46.59238380715365,
+            7.411549766593729,
+            31.310712527826357,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            52.1355230935563,
+            -5.618921256093056,
+            -1.6402286855175428,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            2.4039834108467013,
+            -14.92624155763459,
+            10.978485959362278,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            14.50814309889533,
+            -17.089520225151745,
+            25.4326090008761,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            22.919205237171106,
+            -0.6027693981157438,
+            13.96343035301684,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -11.346481391092652,
+            -2.6012619076601435,
+            22.412937522582368,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -2.2525920382720517,
+            19.033491500394767,
+            14.540384003490654,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            3.0784597665013074,
+            0.8266816532152101,
+            36.4062725788793,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            3.424538222813786,
+            18.3764328267319,
+            22.729302938161034,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            0.24415491569805436,
+            -0.981992218617615,
+            7.261943980648319,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            0.1919958271608222,
+            3.3224197232086095,
+            3.5086737086030744,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            11.49265441029275,
+            -0.2673544438661253,
+            15.123545404095838,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            0.7132294307255528,
+            2.3250513165125435,
+            9.847093834074073,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.20460214237938534,
+            0.7350041365603355,
+            3.590423155453187,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -0.8031878435399723,
+            1.8423099324681385,
+            3.048461383445234,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -3.1465033519061847,
+            -0.15223616260477427,
+            9.301957362974681,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            1.1628809882174278,
+            0.1277688960390544,
+            -0.33732346618580833,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            1.747921861060402,
+            -0.014901542747935093,
+            6.067639440692962,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            5.656499631076157,
+            -9.970961787166097,
+            20.265567423363454,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            0.6265445269218528,
+            3.762550750161652,
+            14.188356876913783,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            7.3084797700937925,
+            -12.472920532226007,
+            15.472116538732141,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            6.773734834359204,
+            17.916270163997645,
+            19.635001699793918,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -1.1213291843465214,
+            4.708967270852758,
+            13.673330109572216,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.05198846245836036,
+            -2.9594833370150146,
+            8.20957654913456,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            1.3326606006169297,
+            9.592440330905287,
+            16.019498316562707,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -1.09065882718762,
+            1.037259007683979,
+            5.0321160094646,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            -0.6727712064258442,
+            -0.30256179014994977,
+            5.597546868637185,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            4.035259861620858,
+            1.3181801760002503,
+            4.98836867309744,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -1.5489997356097351,
+            -0.4592746728485986,
+            14.834730414724497,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            5.125489850353748,
+            -6.3017370981127,
+            12.282118673696703,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -58.3034158840306,
+      "negativeHeadCount": 10,
+      "equilibriumResidualKN_KNm": [
+        9.814016266318504e-11,
+        9.758593932929216e-11,
+        -1.7263346308027394e-10,
+        -1.4528632164001465e-09,
+        1.8524006009101869e-09,
+        -9.805571608012542e-10
+      ],
+      "maximumFrameTranslationMm": 3.4395638718425263,
+      "maximumPlateDeflectionMm": 1.132443321267964,
+      "physicalPlateWorkRelativeResidual": 2.547933469394872e-13,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false,
+      "maximumHeadComponentDeltaFromUnweightedKN_KNm": 0.0,
+      "foundationWeight": {
+        "schema": "str-foundation-solid-inventory/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+        },
+        "request": {
+          "schema": "str-foundation-solid-weight-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+          },
+          "unitWeightKNPerM3": 25,
+          "gravityFactor": 0,
+          "ownershipPolicy": "caps-first-then-lexical-source-beams-disjoint-solid",
+          "use": "below-cut-source-gravity-only-not-cap-grid-resistance"
+        },
+        "solidCount": 87,
+        "fragmentCount": 178,
+        "RCVolumeM3": 35.3932059375,
+        "naiveOverlappingVolumeM3": 48.79323,
+        "removedOverlapVolumeM3": 13.400024062500002,
+        "centroidXYZMm": [
+          6305.5926785988295,
+          5680.773953988203,
+          -429.41330834866534
+        ],
+        "physicalGKN": 0.0,
+        "verticalExtentZMm": [
+          -750,
+          -180
+        ],
+        "firstVolumeMomentsM3Mm": [
+          223175.14023164063,
+          201060.8024378906,
+          -15198.3136546875
+        ],
+        "aboveSourceDPCCompressionCreditKN": 0,
+        "sourceDPCPlaneZMm": -40.0,
+        "completeSolidAboveCut": false,
+        "candidateAccepted": false,
+        "capGridResistanceAccepted": false,
+        "scope": "Physical RC cap/grid union only. All material is below source portalDPC; it cannot precompress that cut. Pile shafts, slab, superstructure and soil are excluded.",
+        "loadsBySourceOwnerKN": {
+          "CAP/P01": 0.0,
+          "CAP/P02": 0.0,
+          "CAP/P03": 0.0,
+          "CAP/P04": 0.0,
+          "CAP/P05": 0.0,
+          "CAP/P06": 0.0,
+          "CAP/P07": 0.0,
+          "CAP/P08": 0.0,
+          "CAP/P09": 0.0,
+          "CAP/P10": 0.0,
+          "CAP/P11": 0.0,
+          "CAP/P12": 0.0,
+          "CAP/P13": 0.0,
+          "CAP/P14": 0.0,
+          "CAP/P15": 0.0,
+          "CAP/P16": 0.0,
+          "CAP/P17": 0.0,
+          "CAP/P18": 0.0,
+          "CAP/P19": 0.0,
+          "CAP/P20": 0.0,
+          "CAP/P21": 0.0,
+          "CAP/P22": 0.0,
+          "CAP/P23": 0.0,
+          "CAP/P24": 0.0,
+          "CAP/P25": 0.0,
+          "CAP/P26": 0.0,
+          "CAP/P27": 0.0,
+          "CAP/P28": 0.0,
+          "CAP/P29": 0.0,
+          "CAP/P30": 0.0,
+          "CAP/P31": 0.0,
+          "CAP/P32": 0.0,
+          "CAP/P33": 0.0,
+          "CAP/P34": 0.0,
+          "CAP/P35": 0.0,
+          "CAP/P36": 0.0,
+          "CAP/P37": 0.0,
+          "CAP/P38": 0.0,
+          "CAP/P39": 0.0,
+          "CAP/P40": 0.0,
+          "CAP/P41": 0.0,
+          "CAP/P42": 0.0,
+          "CAP/P43": 0.0,
+          "CAP/P44": 0.0,
+          "CAP/P45": 0.0,
+          "CAP/P46": 0.0,
+          "CAP/P47": 0.0,
+          "CAP/P48": 0.0,
+          "CAP/P49": 0.0,
+          "CAP/P50": 0.0,
+          "CAP/P51": 0.0,
+          "CAP/P52": 0.0,
+          "GRID/cloak-south": 0.0,
+          "GRID/cloak-west": 0.0,
+          "GRID/court-E": 0.0,
+          "GRID/court-NE": 0.0,
+          "GRID/court-S": 0.0,
+          "GRID/court-W": 0.0,
+          "GRID/loggia-E": 0.0,
+          "GRID/loggia-W": 0.0,
+          "GRID/low-tie-11667": 0.0,
+          "GRID/low-tie-8050": 0.0,
+          "GRID/outer-E": 0.0,
+          "GRID/outer-NE": 0.0,
+          "GRID/outer-NW": 0.0,
+          "GRID/outer-S": 0.0,
+          "GRID/outer-W": 0.0,
+          "GRID/passage-N": 0.0,
+          "GRID/passage-S": 0.0,
+          "GRID/plant-intermediate": 0.0,
+          "GRID/protected-E": 0.0,
+          "GRID/protected-W": 0.0,
+          "GRID/rear-E": 0.0,
+          "GRID/rear-W": 0.0,
+          "GRID/rear-W-end": 0.0,
+          "GRID/spine": 0.0,
+          "GRID/stair-header": 0.0,
+          "GRID/stair-post": 0.0,
+          "GRID/study-L-north": 0.0,
+          "GRID/study-L-return": 0.0,
+          "GRID/study-east": 0.0,
+          "GRID/study-north": 0.0,
+          "GRID/utility-north": 0.0,
+          "GRID/wc-north": 0.0,
+          "GRID/wc-west": 0.0,
+          "GRID/wet": 0.0
+        },
+        "addedPhysicalFamilyWrenchKN_KNm": [
+          0,
+          0,
+          -0.0,
+          -0.0,
+          0.0,
+          0
+        ],
+        "sourceSelfGAndFirstMomentResidualKN_KNm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximumUnitPointWrenchResidualKN_KNmm": 3.637978807091713e-12,
+        "loadAllocation": "Disjoint cap material acts at its same named head with preserved moments; remaining source-beam material uses its own finite Timoshenko member, including transverse eccentricity. No new support or fixed reaction is inserted.",
+        "local3DIntersectionTransferAccepted": false,
+        "pileCapacityAccepted": false,
+        "gravityCombinationFactor": 0.9
+      }
+    },
+    {
+      "caseId": "FOUNDATION/source-W31-G09/unweighted",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -64.84918115852025,
+            -50.03027174230883,
+            86.24302022683835,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            48.91320405234561,
+            0.9138095901429845,
+            -26.998933176105723,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.6889821312704751,
+            38.086343613251834,
+            -20.322928665043044,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -166.25958811840673,
+            -133.39506140711538,
+            8.689567040899092,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            102.02413633007059,
+            2.0269773266286784,
+            44.339390206241845,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            2.717403674098195,
+            92.04958251852747,
+            -51.0458987139244,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -126.86951864934332,
+            -152.7550896801619,
+            10.545645154843669,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            92.07118804804034,
+            4.285274098223117,
+            -42.164644051103075,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.415163074110132,
+            94.46794285750465,
+            51.132771111656325,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -69.73906625846865,
+            -58.78566339842561,
+            -58.3034158840306,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            48.28041035488698,
+            0.8414171407196998,
+            20.326769147928495,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -0.5409313290608915,
+            37.59679060995802,
+            35.76019238401207,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            3.1739131512129917,
+            22.397387124384625,
+            9.71624424433691,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            0.4541338842630874,
+            20.120978908344277,
+            -2.4033620794292037,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.6078330808479643,
+            16.87413766634407,
+            2.9054612077441693,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            3.255258121020028,
+            42.62689934711654,
+            19.782830211002025,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -6.0046926243275145,
+            37.48653288121475,
+            -0.8451435967909415,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -7.515425298483271,
+            18.334887330847003,
+            11.486230668850945,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -6.647202185499157,
+            38.695329458727926,
+            8.701887057613114,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            23.376635055873955,
+            -0.6054321518838423,
+            2.0828356695988313,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            20.98189728938985,
+            0.029884974889174742,
+            -0.7270464318178265,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            23.514303364942123,
+            5.067434420415196,
+            8.237901867386132,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            46.59238380715365,
+            7.411549766593729,
+            31.310712527826357,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            52.1355230935563,
+            -5.618921256093056,
+            -1.6402286855175428,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            2.4039834108467013,
+            -14.92624155763459,
+            10.978485959362278,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            14.50814309889533,
+            -17.089520225151745,
+            25.4326090008761,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            22.919205237171106,
+            -0.6027693981157438,
+            13.96343035301684,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -11.346481391092652,
+            -2.6012619076601435,
+            22.412937522582368,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -2.2525920382720517,
+            19.033491500394767,
+            14.540384003490654,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            3.0784597665013074,
+            0.8266816532152101,
+            36.4062725788793,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            3.424538222813786,
+            18.3764328267319,
+            22.729302938161034,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            0.24415491569805436,
+            -0.981992218617615,
+            7.261943980648319,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            0.1919958271608222,
+            3.3224197232086095,
+            3.5086737086030744,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            11.49265441029275,
+            -0.2673544438661253,
+            15.123545404095838,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            0.7132294307255528,
+            2.3250513165125435,
+            9.847093834074073,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.20460214237938534,
+            0.7350041365603355,
+            3.590423155453187,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -0.8031878435399723,
+            1.8423099324681385,
+            3.048461383445234,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -3.1465033519061847,
+            -0.15223616260477427,
+            9.301957362974681,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            1.1628809882174278,
+            0.1277688960390544,
+            -0.33732346618580833,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            1.747921861060402,
+            -0.014901542747935093,
+            6.067639440692962,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            5.656499631076157,
+            -9.970961787166097,
+            20.265567423363454,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            0.6265445269218528,
+            3.762550750161652,
+            14.188356876913783,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            7.3084797700937925,
+            -12.472920532226007,
+            15.472116538732141,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            6.773734834359204,
+            17.916270163997645,
+            19.635001699793918,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -1.1213291843465214,
+            4.708967270852758,
+            13.673330109572216,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.05198846245836036,
+            -2.9594833370150146,
+            8.20957654913456,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            1.3326606006169297,
+            9.592440330905287,
+            16.019498316562707,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -1.09065882718762,
+            1.037259007683979,
+            5.0321160094646,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            -0.6727712064258442,
+            -0.30256179014994977,
+            5.597546868637185,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            4.035259861620858,
+            1.3181801760002503,
+            4.98836867309744,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -1.5489997356097351,
+            -0.4592746728485986,
+            14.834730414724497,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            5.125489850353748,
+            -6.3017370981127,
+            12.282118673696703,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -58.3034158840306,
+      "negativeHeadCount": 10,
+      "equilibriumResidualKN_KNm": [
+        9.814016266318504e-11,
+        9.758593932929216e-11,
+        -1.7263346308027394e-10,
+        -1.4528632164001465e-09,
+        1.8524006009101869e-09,
+        -9.805571608012542e-10
+      ],
+      "maximumFrameTranslationMm": 3.4395638718425263,
+      "maximumPlateDeflectionMm": 1.132443321267964,
+      "physicalPlateWorkRelativeResidual": 2.547933469394872e-13,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false
+    },
+    {
+      "caseId": "FOUNDATION/fresh-GMAX-Q2/weighted25",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -60.282389863203505,
+            -50.90440159278769,
+            111.46309365705126,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            55.029293403549545,
+            1.4209564206967937,
+            -6.051096661849467,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.15741788520942412,
+            45.350014571899266,
+            -2.7255787005976764,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -168.94617610848033,
+            -133.55374991424412,
+            29.345799633542562,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            102.4521887037586,
+            2.166529103320145,
+            58.995066299994434,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            -0.3619833903250793,
+            98.77590224473423,
+            -20.75923459956435,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -122.14081636067007,
+            -161.99134776139397,
+            33.961236453163465,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            98.30128380220472,
+            4.4427573270939815,
+            -26.69722941179348,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.6389695589195306,
+            95.64173175559466,
+            72.14906727398272,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -76.31234566874993,
+            -64.3458361692122,
+            -30.54679122855419,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            43.00360855149136,
+            1.0902025753261535,
+            33.88263869780347,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -2.516379306995923,
+            14.371099036783036,
+            75.09611839675156,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            25.25642456479425,
+            14.965775224307622,
+            51.96301076844928,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            14.936511996553733,
+            28.558964501037753,
+            26.894117110347956,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.2528469829522318,
+            18.446447724452664,
+            30.788300434036014,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            19.76295078073188,
+            43.06134130566703,
+            60.48256673429018,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -20.20639544413909,
+            41.53942747550724,
+            58.215273978491055,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -25.91070458220897,
+            0.7529170832911873,
+            62.40656708178573,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -30.68062135202036,
+            73.37264821656376,
+            66.68168207313748,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            12.261439016717198,
+            -0.44372976638990325,
+            25.69444055170011,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            29.046890402220576,
+            0.6863113647709336,
+            24.11011195360951,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            21.810761718552595,
+            22.02690552134921,
+            48.55646654831908,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            44.13253492414189,
+            28.017760632826636,
+            75.19054915524161,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            55.83260077702162,
+            -22.01600428261661,
+            33.13210912112812,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            -10.891104748773486,
+            -25.392879210749168,
+            88.83647064810988,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            31.731836828314904,
+            -29.04899582836513,
+            107.10081533076738,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            15.367933440243991,
+            -1.2458677777763527,
+            38.705159750862464,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -19.81046806047145,
+            11.406048014617843,
+            98.43807526585468,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -5.389538356942757,
+            18.795536595127427,
+            53.000325350477276,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            14.928734074334495,
+            19.4429313015047,
+            117.33389902891348,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            7.00857562678139,
+            14.016473942112494,
+            66.17188680132581,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            -0.08501104245546776,
+            -1.0699764083891021,
+            31.778964029422724,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            -0.2875300304369527,
+            3.0731358471090306,
+            25.592843188972402,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            14.489268521319971,
+            -4.24159237802899,
+            31.417175339284324,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            1.2619058915579808,
+            11.625747183353232,
+            37.04836457896021,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.8770399952308305,
+            -10.356246604797155,
+            25.60409865734501,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -1.6676706716122238,
+            0.9890236719267183,
+            22.819178587106116,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -5.768804797731164,
+            -0.21193088320207462,
+            30.780139624120984,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            2.184496238387587,
+            0.1423711585219507,
+            12.16967619706638,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            1.5851113480323697,
+            -0.07052249886979373,
+            23.1745792118588,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            9.61644613632505,
+            -37.86142532973481,
+            87.21194951648883,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            6.70278590053807,
+            6.235333852667883,
+            66.1391660217865,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            26.462870833175394,
+            -37.16059056682861,
+            66.5004700507897,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            20.59259187320794,
+            48.80174632358828,
+            82.45496858146657,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -23.75304363185089,
+            10.894485809968389,
+            69.57315456544926,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.029258804315915654,
+            -19.826830534979116,
+            37.74272771024142,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            -10.488209239466208,
+            32.40346036456353,
+            70.95604654030178,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -6.1297269546448465,
+            3.4586498598027413,
+            26.463713756330577,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            0.620070792751711,
+            -4.404679619703232,
+            23.365658002140385,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            9.901287594223842,
+            9.661032293651235,
+            31.266287505311507,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -16.609250129927258,
+            -3.6373068144717537,
+            65.01898065132812,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            13.088926739617783,
+            -23.905423352518543,
+            46.04169391299643,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -30.54679122855419,
+      "negativeHeadCount": 5,
+      "equilibriumResidualKN_KNm": [
+        1.0663825378287584e-10,
+        1.1689849088725168e-10,
+        -1.3733369996771216e-10,
+        -1.4062970876693726e-09,
+        9.648501873016358e-10,
+        -9.65830622590147e-10
+      ],
+      "maximumFrameTranslationMm": 3.3193221651359353,
+      "maximumPlateDeflectionMm": 1.7102703292121724,
+      "physicalPlateWorkRelativeResidual": 2.321628919290229e-13,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false,
+      "maximumHeadComponentDeltaFromUnweightedKN_KNm": 48.34707064545667,
+      "foundationWeight": {
+        "schema": "str-foundation-solid-inventory/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+        },
+        "request": {
+          "schema": "str-foundation-solid-weight-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+          },
+          "unitWeightKNPerM3": 25,
+          "gravityFactor": 1,
+          "ownershipPolicy": "caps-first-then-lexical-source-beams-disjoint-solid",
+          "use": "below-cut-source-gravity-only-not-cap-grid-resistance"
+        },
+        "solidCount": 87,
+        "fragmentCount": 178,
+        "RCVolumeM3": 35.3932059375,
+        "naiveOverlappingVolumeM3": 48.79323,
+        "removedOverlapVolumeM3": 13.400024062500002,
+        "centroidXYZMm": [
+          6305.5926785988295,
+          5680.773953988203,
+          -429.41330834866534
+        ],
+        "physicalGKN": 884.8301484374999,
+        "verticalExtentZMm": [
+          -750,
+          -180
+        ],
+        "firstVolumeMomentsM3Mm": [
+          223175.14023164063,
+          201060.8024378906,
+          -15198.3136546875
+        ],
+        "aboveSourceDPCCompressionCreditKN": 0,
+        "sourceDPCPlaneZMm": -40.0,
+        "completeSolidAboveCut": false,
+        "candidateAccepted": false,
+        "capGridResistanceAccepted": false,
+        "scope": "Physical RC cap/grid union only. All material is below source portalDPC; it cannot precompress that cut. Pile shafts, slab, superstructure and soil are excluded.",
+        "loadsBySourceOwnerKN": {
+          "CAP/P01": 5.13,
+          "CAP/P02": 5.13,
+          "CAP/P03": 5.13,
+          "CAP/P04": 7.695,
+          "CAP/P05": 5.13,
+          "CAP/P06": 7.695,
+          "CAP/P07": 5.13,
+          "CAP/P08": 5.13,
+          "CAP/P09": 5.13,
+          "CAP/P10": 7.695,
+          "CAP/P11": 5.13,
+          "CAP/P12": 7.695,
+          "CAP/P13": 5.13,
+          "CAP/P14": 5.13,
+          "CAP/P15": 5.13,
+          "CAP/P16": 5.13,
+          "CAP/P17": 7.695,
+          "CAP/P18": 7.695,
+          "CAP/P19": 7.695,
+          "CAP/P20": 5.13,
+          "CAP/P21": 5.13,
+          "CAP/P22": 5.13,
+          "CAP/P23": 7.695,
+          "CAP/P24": 5.13,
+          "CAP/P25": 5.13,
+          "CAP/P26": 5.13,
+          "CAP/P27": 7.695,
+          "CAP/P28": 5.13,
+          "CAP/P29": 5.13,
+          "CAP/P30": 5.13,
+          "CAP/P31": 5.13,
+          "CAP/P32": 5.13,
+          "CAP/P33": 5.13,
+          "CAP/P34": 4.7025,
+          "CAP/P35": 5.13,
+          "CAP/P36": 5.5575,
+          "CAP/P37": 4.9696875,
+          "CAP/P38": 5.13,
+          "CAP/P39": 5.13,
+          "CAP/P40": 5.13,
+          "CAP/P41": 7.695,
+          "CAP/P42": 7.695,
+          "CAP/P43": 8.33625,
+          "CAP/P44": 8.33625,
+          "CAP/P45": 5.13,
+          "CAP/P46": 5.13,
+          "CAP/P47": 5.13,
+          "CAP/P48": 5.13,
+          "CAP/P49": 5.13,
+          "CAP/P50": 5.13,
+          "CAP/P51": 5.13,
+          "CAP/P52": 5.13,
+          "GRID/cloak-south": 5.4,
+          "GRID/cloak-west": 5.7375,
+          "GRID/court-E": 16.8328125,
+          "GRID/court-NE": 0.50625,
+          "GRID/court-S": 12.5296875,
+          "GRID/court-W": 17.2715625,
+          "GRID/loggia-E": 16.318125,
+          "GRID/loggia-W": 16.318125,
+          "GRID/low-tie-11667": 7.199999999999999,
+          "GRID/low-tie-8050": 7.199999999999999,
+          "GRID/outer-E": 78.316875,
+          "GRID/outer-NE": 17.2096875,
+          "GRID/outer-NW": 20.500312500000028,
+          "GRID/outer-S": 57.62249999999982,
+          "GRID/outer-W": 60.18187500000002,
+          "GRID/passage-N": 10.73109375,
+          "GRID/passage-S": 10.73109375,
+          "GRID/plant-intermediate": 11.930625,
+          "GRID/protected-E": 4.809374999999998,
+          "GRID/protected-W": 3.145078125,
+          "GRID/rear-E": 21.32592187500001,
+          "GRID/rear-W": 13.23,
+          "GRID/rear-W-end": 6.463125,
+          "GRID/spine": 46.2459375,
+          "GRID/stair-header": 13.6082109375,
+          "GRID/stair-post": 22.410000000000004,
+          "GRID/study-L-north": 14.41125,
+          "GRID/study-L-return": 6.969374999999999,
+          "GRID/study-east": 7.205625,
+          "GRID/study-north": 6.3534375,
+          "GRID/utility-north": 9.905625,
+          "GRID/wc-north": 9.112499999999999,
+          "GRID/wc-west": 11.255625,
+          "GRID/wet": 14.613749999999998
+        },
+        "addedPhysicalFamilyWrenchKN_KNm": [
+          0,
+          0,
+          -884.8301484374999,
+          -5026.520060947266,
+          5579.378505791015,
+          0
+        ],
+        "sourceSelfGAndFirstMomentResidualKN_KNm": [
+          0.0,
+          0.0,
+          -2.2737367544323206e-13,
+          0.0,
+          -1.8189894035458565e-12,
+          0.0
+        ],
+        "maximumUnitPointWrenchResidualKN_KNmm": 3.637978807091713e-12,
+        "loadAllocation": "Disjoint cap material acts at its same named head with preserved moments; remaining source-beam material uses its own finite Timoshenko member, including transverse eccentricity. No new support or fixed reaction is inserted.",
+        "local3DIntersectionTransferAccepted": false,
+        "pileCapacityAccepted": false,
+        "gravityCombinationFactor": 1.35
+      }
+    },
+    {
+      "caseId": "FOUNDATION/fresh-GMAX-Q2/weighted20",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -60.00843381776056,
+            -50.55068586461408,
+            110.13629201586247,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            53.681541094149665,
+            1.3696095671200073,
+            -9.979685135775549,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.2133409575532106,
+            44.13189157591857,
+            -6.361757522477449,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -169.19171970021293,
+            -132.5913378886825,
+            27.819177133449642,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            102.64300510030532,
+            2.1500543001569663,
+            56.18476546529807,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            0.07854551574918567,
+            96.96128413823081,
+            -26.41124360966503,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -121.95631453322997,
+            -162.3539005838582,
+            32.642384818080735,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            97.81351270088146,
+            4.445626213276702,
+            -29.943186988935008,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.616368981842111,
+            96.3967185247746,
+            68.55597649188138,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -76.51524189932073,
+            -65.40488982695176,
+            -32.03582199511516,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            43.17321744862299,
+            1.0995555401778887,
+            31.07066766855801,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -2.367805639998491,
+            18.682026973582524,
+            68.46153215646757,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            22.76192197099553,
+            16.763427953653853,
+            46.40755348068418,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            12.32272648993302,
+            27.095977050954776,
+            21.407495909977282,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.28292469036189677,
+            18.017898126908918,
+            25.643690237476196,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            17.635019476843333,
+            43.57197451448235,
+            53.92286899280184,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -18.31810232624391,
+            41.31789828363485,
+            49.07770425928824,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -23.821684932013053,
+            3.1338640405235516,
+            54.5757917716156,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -27.674216443073725,
+            68.96116201607327,
+            57.01153553139608,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            13.980129043607306,
+            -0.46883001592754736,
+            21.584348482391995,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            27.40854867419527,
+            0.6218380720528265,
+            19.599708458143333,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            22.341074704701054,
+            20.054874123370354,
+            41.99188715629315,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            44.57702803254476,
+            25.522898078571703,
+            68.6916449550248,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            56.42254485722587,
+            -19.57074986746618,
+            27.518055033127723,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            -11.320224088257328,
+            -24.361961162409887,
+            84.26760716972157,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            31.838966421274375,
+            -28.002920780346575,
+            102.32357965437882,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            15.381191480235827,
+            -1.2314416089805351,
+            34.63838617037346,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -20.754199194207832,
+            9.981293017657666,
+            93.77535842137654,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -5.350068091016588,
+            18.920717165432578,
+            49.10900683479511,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            15.313467419792214,
+            17.778555012275273,
+            112.71299923934828,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            6.956319148385567,
+            14.290382517136123,
+            62.367802627682714,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            -0.07269655222203175,
+            -1.699547625935926,
+            28.53151214212258,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            -0.26314644819865474,
+            3.0473131735632304,
+            21.858389477396223,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            15.217354586106373,
+            -3.2583276593123838,
+            29.864656968251815,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            1.191180008286026,
+            9.844506265088022,
+            33.736799669848494,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.8802620501775753,
+            -9.16411928546866,
+            21.7930465267096,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -1.900798702598379,
+            1.9615018294541096,
+            20.74340386768298,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -5.900850458355148,
+            -0.23019966299247457,
+            28.42540170214932,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            2.1532144803349906,
+            0.16448799232976286,
+            9.62241355685396,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            1.9215665990850463,
+            -0.10383816840225685,
+            21.09081704066218,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            9.118590250889955,
+            -34.75051082251524,
+            78.72038757992927,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            5.851444889565233,
+            6.267935221174539,
+            59.16880203099624,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            24.375073341841297,
+            -34.96415241893135,
+            59.8146402123172,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            17.65406032696581,
+            45.71023070842404,
+            73.52218067400221,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -20.13234499768394,
+            9.98134991628316,
+            61.495390863187126,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.03242293368829888,
+            -17.723873173353702,
+            33.21119048707507,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            -8.41594906483246,
+            29.313268019270772,
+            63.606388282448194,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -5.569007750729462,
+            2.9520188062440114,
+            23.348247279841104,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            0.48063654283279744,
+            -3.7143537841619185,
+            20.836844384710503,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            9.287071281319033,
+            8.873611536187553,
+            28.278181409185134,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -14.908366190591677,
+            -3.441681368838506,
+            59.70532370401187,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            11.98374871114634,
+            -21.854097696158362,
+            41.890470904382695,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -32.03582199511516,
+      "negativeHeadCount": 5,
+      "equilibriumResidualKN_KNm": [
+        1.0675194062059745e-10,
+        1.1479528438940179e-10,
+        -2.687556843739003e-10,
+        -2.2035092115402223e-09,
+        2.197921276092529e-09,
+        -9.556442819302901e-10
+      ],
+      "maximumFrameTranslationMm": 3.3188070764143216,
+      "maximumPlateDeflectionMm": 1.7078129353309222,
+      "physicalPlateWorkRelativeResidual": 1.8827044000601065e-13,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false,
+      "maximumHeadComponentDeltaFromUnweightedKN_KNm": 38.676924103715265,
+      "foundationWeight": {
+        "schema": "str-foundation-solid-inventory/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+        },
+        "request": {
+          "schema": "str-foundation-solid-weight-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+          },
+          "unitWeightKNPerM3": 20,
+          "gravityFactor": 1,
+          "ownershipPolicy": "caps-first-then-lexical-source-beams-disjoint-solid",
+          "use": "below-cut-source-gravity-only-not-cap-grid-resistance"
+        },
+        "solidCount": 87,
+        "fragmentCount": 178,
+        "RCVolumeM3": 35.3932059375,
+        "naiveOverlappingVolumeM3": 48.79323,
+        "removedOverlapVolumeM3": 13.400024062500002,
+        "centroidXYZMm": [
+          6305.5926785988295,
+          5680.773953988203,
+          -429.41330834866534
+        ],
+        "physicalGKN": 707.86411875,
+        "verticalExtentZMm": [
+          -750,
+          -180
+        ],
+        "firstVolumeMomentsM3Mm": [
+          223175.14023164063,
+          201060.8024378906,
+          -15198.3136546875
+        ],
+        "aboveSourceDPCCompressionCreditKN": 0,
+        "sourceDPCPlaneZMm": -40.0,
+        "completeSolidAboveCut": false,
+        "candidateAccepted": false,
+        "capGridResistanceAccepted": false,
+        "scope": "Physical RC cap/grid union only. All material is below source portalDPC; it cannot precompress that cut. Pile shafts, slab, superstructure and soil are excluded.",
+        "loadsBySourceOwnerKN": {
+          "CAP/P01": 4.104,
+          "CAP/P02": 4.104,
+          "CAP/P03": 4.104,
+          "CAP/P04": 6.156000000000001,
+          "CAP/P05": 4.104,
+          "CAP/P06": 6.156000000000001,
+          "CAP/P07": 4.104,
+          "CAP/P08": 4.104,
+          "CAP/P09": 4.104,
+          "CAP/P10": 6.156000000000001,
+          "CAP/P11": 4.104,
+          "CAP/P12": 6.156000000000001,
+          "CAP/P13": 4.104,
+          "CAP/P14": 4.104,
+          "CAP/P15": 4.104,
+          "CAP/P16": 4.104,
+          "CAP/P17": 6.156000000000001,
+          "CAP/P18": 6.156000000000001,
+          "CAP/P19": 6.156000000000001,
+          "CAP/P20": 4.104,
+          "CAP/P21": 4.104,
+          "CAP/P22": 4.104,
+          "CAP/P23": 6.156000000000001,
+          "CAP/P24": 4.104,
+          "CAP/P25": 4.104,
+          "CAP/P26": 4.104,
+          "CAP/P27": 6.156000000000001,
+          "CAP/P28": 4.104,
+          "CAP/P29": 4.104,
+          "CAP/P30": 4.104,
+          "CAP/P31": 4.104,
+          "CAP/P32": 4.104,
+          "CAP/P33": 4.104,
+          "CAP/P34": 3.7619999999999996,
+          "CAP/P35": 4.104,
+          "CAP/P36": 4.446,
+          "CAP/P37": 3.97575,
+          "CAP/P38": 4.104,
+          "CAP/P39": 4.104,
+          "CAP/P40": 4.104,
+          "CAP/P41": 6.156000000000001,
+          "CAP/P42": 6.156000000000001,
+          "CAP/P43": 6.6690000000000005,
+          "CAP/P44": 6.6690000000000005,
+          "CAP/P45": 4.104,
+          "CAP/P46": 4.104,
+          "CAP/P47": 4.104,
+          "CAP/P48": 4.104,
+          "CAP/P49": 4.104,
+          "CAP/P50": 4.104,
+          "CAP/P51": 4.104,
+          "CAP/P52": 4.104,
+          "GRID/cloak-south": 4.32,
+          "GRID/cloak-west": 4.59,
+          "GRID/court-E": 13.466249999999999,
+          "GRID/court-NE": 0.405,
+          "GRID/court-S": 10.02375,
+          "GRID/court-W": 13.81725,
+          "GRID/loggia-E": 13.054500000000003,
+          "GRID/loggia-W": 13.0545,
+          "GRID/low-tie-11667": 5.76,
+          "GRID/low-tie-8050": 5.76,
+          "GRID/outer-E": 62.65349999999997,
+          "GRID/outer-NE": 13.76774999999999,
+          "GRID/outer-NW": 16.40025,
+          "GRID/outer-S": 46.09799999999973,
+          "GRID/outer-W": 48.14550000000003,
+          "GRID/passage-N": 8.584875,
+          "GRID/passage-S": 8.584875,
+          "GRID/plant-intermediate": 9.544499999999998,
+          "GRID/protected-E": 3.8475,
+          "GRID/protected-W": 2.5160625000000003,
+          "GRID/rear-E": 17.060737499999995,
+          "GRID/rear-W": 10.584,
+          "GRID/rear-W-end": 5.1705000000000005,
+          "GRID/spine": 36.99675,
+          "GRID/stair-header": 10.886568749999999,
+          "GRID/stair-post": 17.928,
+          "GRID/study-L-north": 11.529,
+          "GRID/study-L-return": 5.575500000000002,
+          "GRID/study-east": 5.7645,
+          "GRID/study-north": 5.082750000000001,
+          "GRID/utility-north": 7.9245,
+          "GRID/wc-north": 7.29,
+          "GRID/wc-west": 9.0045,
+          "GRID/wet": 11.691
+        },
+        "addedPhysicalFamilyWrenchKN_KNm": [
+          0,
+          0,
+          -707.86411875,
+          -4021.2160487578126,
+          4463.5028046328125,
+          0
+        ],
+        "sourceSelfGAndFirstMomentResidualKN_KNm": [
+          0.0,
+          0.0,
+          4.547473508864641e-13,
+          1.3642420526593924e-12,
+          -1.8189894035458565e-12,
+          0.0
+        ],
+        "maximumUnitPointWrenchResidualKN_KNmm": 3.637978807091713e-12,
+        "loadAllocation": "Disjoint cap material acts at its same named head with preserved moments; remaining source-beam material uses its own finite Timoshenko member, including transverse eccentricity. No new support or fixed reaction is inserted.",
+        "local3DIntersectionTransferAccepted": false,
+        "pileCapacityAccepted": false,
+        "gravityCombinationFactor": 1.35
+      }
+    },
+    {
+      "caseId": "FOUNDATION/fresh-GMAX-Q2/zero-factor-control",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -58.91359967007038,
+            -49.13636765124227,
+            104.82996028762413,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            48.29118618602971,
+            1.1642273906467235,
+            -25.694438591845262,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.4370453860524275,
+            39.259805551653926,
+            -20.906677995854707,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -170.17464156967435,
+            -128.7451942650348,
+            21.709291093976447,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            103.40721825671187,
+            2.0842356393788375,
+            44.943982757328094,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            1.8392762502089344,
+            89.7104168887159,
+            -49.01716172379329,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -121.21870871812459,
+            -163.80516603515997,
+            27.366563792380767,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            95.86263094961114,
+            4.457132471911404,
+            -42.9271186721122,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.525993772030267,
+            99.41735186624747,
+            54.18398460915855,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -77.32459284021388,
+            -69.64538125464992,
+            -37.991885693083105,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            43.849971530734216,
+            1.1371026870631056,
+            19.8220792808067,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -1.7733571410003395,
+            35.93436667628448,
+            41.92354554248803,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            12.78381902397092,
+            23.954192862072382,
+            24.185705235339665,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            1.8675717081100065,
+            21.244221548873654,
+            -0.5390381874776473,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.4032407237418446,
+            16.303837665253845,
+            5.0652564391137975,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            9.123308124130327,
+            45.6148305201524,
+            27.684189170285606,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -10.766932885214286,
+            40.426316663301535,
+            12.529625510646138,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -15.463988868862945,
+            12.662701840606603,
+            23.24899649013893,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -15.64566426529205,
+            51.30607619112968,
+            18.334611427680816,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            20.85524581146948,
+            -0.5692376187065682,
+            5.143930502128066,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            20.8554097931365,
+            0.3639402186208477,
+            1.5580600321360794,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            24.46257675381816,
+            12.166846368347006,
+            15.733737020027025,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            46.35552940760718,
+            15.54307682889307,
+            42.69605915243043,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            58.78240550867606,
+            -9.789799336920314,
+            5.061858284158113,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            -13.036706954907842,
+            -20.238440775390377,
+            65.99195780086757,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            32.26729579730314,
+            -23.81903707685019,
+            83.21442538095475,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            15.433328091451262,
+            -1.1737436566334307,
+            18.371291661360594,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -24.529251068059267,
+            4.282125678277527,
+            75.1244654398121,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -5.192187201617654,
+            19.421728969749395,
+            33.54372415121557,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            16.85203229629252,
+            11.120869316257266,
+            94.22947006011181,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            6.7473293422306195,
+            15.386391174180268,
+            47.151879293049284,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            -0.023423651333445428,
+            -4.2178029651867295,
+            15.541704042572297,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            -0.16560487140640084,
+            2.944079509909507,
+            6.920585512417358,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            18.12971118311151,
+            0.6747164988927601,
+            23.654599928394006,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            0.9084004822929734,
+            2.719592092316769,
+            20.490701729260884,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.8931804978116878,
+            -4.395636650259693,
+            6.548900675074777,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -2.833460158482689,
+            5.851737475222106,
+            12.440756781357441,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -6.429017306573691,
+            -0.30327472195803773,
+            19.006463351331792,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            2.0281261312919385,
+            0.2529590079269965,
+            -0.5666352777142549,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            3.267468680552389,
+            -0.23707866574227188,
+            12.755846196568156,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            7.129380390243504,
+            -22.30620089059858,
+            44.75372184767419,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            2.4462462860468994,
+            6.3993702703007855,
+            31.287687176865866,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            16.02245407103475,
+            -26.177829943457166,
+            33.07101912619719,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            5.897477048421344,
+            33.34257693239415,
+            37.78917665465297,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -5.649502663775778,
+            6.328851901439546,
+            29.18434763685117,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.04507902640171791,
+            -9.312017443817593,
+            15.085057255727309,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            -0.12694126271716133,
+            16.952569624548232,
+            34.207779494624354,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -3.3261259768744393,
+            0.9255043774529752,
+            10.886383084679304,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            -0.07710857474299881,
+            -0.9530475398686161,
+            10.721597463594348,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            6.830229261813761,
+            5.723899997435138,
+            16.325717003945368,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -8.104770748658218,
+            -2.659168239843699,
+            38.45063045374964,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            7.562900072915065,
+            -13.648896965458258,
+            25.285683646018956,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -49.01716172379329,
+      "negativeHeadCount": 7,
+      "equilibriumResidualKN_KNm": [
+        1.0673772976588225e-10,
+        1.1523582088557305e-10,
+        -1.6279955161735415e-10,
+        -1.8384307622909546e-09,
+        1.3597309589385986e-09,
+        -9.655395842855797e-10
+      ],
+      "maximumFrameTranslationMm": 3.3168083632156806,
+      "maximumPlateDeflectionMm": 1.6980364433750694,
+      "physicalPlateWorkRelativeResidual": 1.793520126445773e-13,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false,
+      "maximumHeadComponentDeltaFromUnweightedKN_KNm": 0.0,
+      "foundationWeight": {
+        "schema": "str-foundation-solid-inventory/1",
+        "sourceSHA256": {
+          "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+          "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+          "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+        },
+        "request": {
+          "schema": "str-foundation-solid-weight-case/1",
+          "sourceSHA256": {
+            "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+            "project/str/studies/current-house-lateral.json": "7ba767e896aaf97952cd36af9c4ff7b330bbda1412d4eb51ae84da7d0e468574",
+            "project/str/studies/foundation_solid_weight.py": "32b56c32e47217d17806a2a6cc3f0c997e52c5dbf70feb7c9c155bdf7077e0f7"
+          },
+          "unitWeightKNPerM3": 25,
+          "gravityFactor": 0,
+          "ownershipPolicy": "caps-first-then-lexical-source-beams-disjoint-solid",
+          "use": "below-cut-source-gravity-only-not-cap-grid-resistance"
+        },
+        "solidCount": 87,
+        "fragmentCount": 178,
+        "RCVolumeM3": 35.3932059375,
+        "naiveOverlappingVolumeM3": 48.79323,
+        "removedOverlapVolumeM3": 13.400024062500002,
+        "centroidXYZMm": [
+          6305.5926785988295,
+          5680.773953988203,
+          -429.41330834866534
+        ],
+        "physicalGKN": 0.0,
+        "verticalExtentZMm": [
+          -750,
+          -180
+        ],
+        "firstVolumeMomentsM3Mm": [
+          223175.14023164063,
+          201060.8024378906,
+          -15198.3136546875
+        ],
+        "aboveSourceDPCCompressionCreditKN": 0,
+        "sourceDPCPlaneZMm": -40.0,
+        "completeSolidAboveCut": false,
+        "candidateAccepted": false,
+        "capGridResistanceAccepted": false,
+        "scope": "Physical RC cap/grid union only. All material is below source portalDPC; it cannot precompress that cut. Pile shafts, slab, superstructure and soil are excluded.",
+        "loadsBySourceOwnerKN": {
+          "CAP/P01": 0.0,
+          "CAP/P02": 0.0,
+          "CAP/P03": 0.0,
+          "CAP/P04": 0.0,
+          "CAP/P05": 0.0,
+          "CAP/P06": 0.0,
+          "CAP/P07": 0.0,
+          "CAP/P08": 0.0,
+          "CAP/P09": 0.0,
+          "CAP/P10": 0.0,
+          "CAP/P11": 0.0,
+          "CAP/P12": 0.0,
+          "CAP/P13": 0.0,
+          "CAP/P14": 0.0,
+          "CAP/P15": 0.0,
+          "CAP/P16": 0.0,
+          "CAP/P17": 0.0,
+          "CAP/P18": 0.0,
+          "CAP/P19": 0.0,
+          "CAP/P20": 0.0,
+          "CAP/P21": 0.0,
+          "CAP/P22": 0.0,
+          "CAP/P23": 0.0,
+          "CAP/P24": 0.0,
+          "CAP/P25": 0.0,
+          "CAP/P26": 0.0,
+          "CAP/P27": 0.0,
+          "CAP/P28": 0.0,
+          "CAP/P29": 0.0,
+          "CAP/P30": 0.0,
+          "CAP/P31": 0.0,
+          "CAP/P32": 0.0,
+          "CAP/P33": 0.0,
+          "CAP/P34": 0.0,
+          "CAP/P35": 0.0,
+          "CAP/P36": 0.0,
+          "CAP/P37": 0.0,
+          "CAP/P38": 0.0,
+          "CAP/P39": 0.0,
+          "CAP/P40": 0.0,
+          "CAP/P41": 0.0,
+          "CAP/P42": 0.0,
+          "CAP/P43": 0.0,
+          "CAP/P44": 0.0,
+          "CAP/P45": 0.0,
+          "CAP/P46": 0.0,
+          "CAP/P47": 0.0,
+          "CAP/P48": 0.0,
+          "CAP/P49": 0.0,
+          "CAP/P50": 0.0,
+          "CAP/P51": 0.0,
+          "CAP/P52": 0.0,
+          "GRID/cloak-south": 0.0,
+          "GRID/cloak-west": 0.0,
+          "GRID/court-E": 0.0,
+          "GRID/court-NE": 0.0,
+          "GRID/court-S": 0.0,
+          "GRID/court-W": 0.0,
+          "GRID/loggia-E": 0.0,
+          "GRID/loggia-W": 0.0,
+          "GRID/low-tie-11667": 0.0,
+          "GRID/low-tie-8050": 0.0,
+          "GRID/outer-E": 0.0,
+          "GRID/outer-NE": 0.0,
+          "GRID/outer-NW": 0.0,
+          "GRID/outer-S": 0.0,
+          "GRID/outer-W": 0.0,
+          "GRID/passage-N": 0.0,
+          "GRID/passage-S": 0.0,
+          "GRID/plant-intermediate": 0.0,
+          "GRID/protected-E": 0.0,
+          "GRID/protected-W": 0.0,
+          "GRID/rear-E": 0.0,
+          "GRID/rear-W": 0.0,
+          "GRID/rear-W-end": 0.0,
+          "GRID/spine": 0.0,
+          "GRID/stair-header": 0.0,
+          "GRID/stair-post": 0.0,
+          "GRID/study-L-north": 0.0,
+          "GRID/study-L-return": 0.0,
+          "GRID/study-east": 0.0,
+          "GRID/study-north": 0.0,
+          "GRID/utility-north": 0.0,
+          "GRID/wc-north": 0.0,
+          "GRID/wc-west": 0.0,
+          "GRID/wet": 0.0
+        },
+        "addedPhysicalFamilyWrenchKN_KNm": [
+          0,
+          0,
+          -0.0,
+          -0.0,
+          0.0,
+          0
+        ],
+        "sourceSelfGAndFirstMomentResidualKN_KNm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximumUnitPointWrenchResidualKN_KNmm": 3.637978807091713e-12,
+        "loadAllocation": "Disjoint cap material acts at its same named head with preserved moments; remaining source-beam material uses its own finite Timoshenko member, including transverse eccentricity. No new support or fixed reaction is inserted.",
+        "local3DIntersectionTransferAccepted": false,
+        "pileCapacityAccepted": false,
+        "gravityCombinationFactor": 1.35
+      }
+    },
+    {
+      "caseId": "FOUNDATION/fresh-GMAX-Q2/unweighted",
+      "heads": [
+        {
+          "id": "P01",
+          "reactionKN_KNm": [
+            -58.91359967007038,
+            -49.13636765124227,
+            104.82996028762413,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P02",
+          "reactionKN_KNm": [
+            48.29118618602971,
+            1.1642273906467235,
+            -25.694438591845262,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P03",
+          "reactionKN_KNm": [
+            0.4370453860524275,
+            39.259805551653926,
+            -20.906677995854707,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P04",
+          "reactionKN_KNm": [
+            -170.17464156967435,
+            -128.7451942650348,
+            21.709291093976447,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P05",
+          "reactionKN_KNm": [
+            103.40721825671187,
+            2.0842356393788375,
+            44.943982757328094,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P06",
+          "reactionKN_KNm": [
+            1.8392762502089344,
+            89.7104168887159,
+            -49.01716172379329,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P07",
+          "reactionKN_KNm": [
+            -121.21870871812459,
+            -163.80516603515997,
+            27.366563792380767,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P08",
+          "reactionKN_KNm": [
+            95.86263094961114,
+            4.457132471911404,
+            -42.9271186721122,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P09",
+          "reactionKN_KNm": [
+            4.525993772030267,
+            99.41735186624747,
+            54.18398460915855,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P10",
+          "reactionKN_KNm": [
+            -77.32459284021388,
+            -69.64538125464992,
+            -37.991885693083105,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P11",
+          "reactionKN_KNm": [
+            43.849971530734216,
+            1.1371026870631056,
+            19.8220792808067,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P12",
+          "reactionKN_KNm": [
+            -1.7733571410003395,
+            35.93436667628448,
+            41.92354554248803,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P13",
+          "reactionKN_KNm": [
+            12.78381902397092,
+            23.954192862072382,
+            24.185705235339665,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P14",
+          "reactionKN_KNm": [
+            1.8675717081100065,
+            21.244221548873654,
+            -0.5390381874776473,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P15",
+          "reactionKN_KNm": [
+            -0.4032407237418446,
+            16.303837665253845,
+            5.0652564391137975,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P16",
+          "reactionKN_KNm": [
+            9.123308124130327,
+            45.6148305201524,
+            27.684189170285606,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P17",
+          "reactionKN_KNm": [
+            -10.766932885214286,
+            40.426316663301535,
+            12.529625510646138,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P18",
+          "reactionKN_KNm": [
+            -15.463988868862945,
+            12.662701840606603,
+            23.24899649013893,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P19",
+          "reactionKN_KNm": [
+            -15.64566426529205,
+            51.30607619112968,
+            18.334611427680816,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P20",
+          "reactionKN_KNm": [
+            20.85524581146948,
+            -0.5692376187065682,
+            5.143930502128066,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P21",
+          "reactionKN_KNm": [
+            20.8554097931365,
+            0.3639402186208477,
+            1.5580600321360794,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P22",
+          "reactionKN_KNm": [
+            24.46257675381816,
+            12.166846368347006,
+            15.733737020027025,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P23",
+          "reactionKN_KNm": [
+            46.35552940760718,
+            15.54307682889307,
+            42.69605915243043,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P24",
+          "reactionKN_KNm": [
+            58.78240550867606,
+            -9.789799336920314,
+            5.061858284158113,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P25",
+          "reactionKN_KNm": [
+            -13.036706954907842,
+            -20.238440775390377,
+            65.99195780086757,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P26",
+          "reactionKN_KNm": [
+            32.26729579730314,
+            -23.81903707685019,
+            83.21442538095475,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P27",
+          "reactionKN_KNm": [
+            15.433328091451262,
+            -1.1737436566334307,
+            18.371291661360594,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P28",
+          "reactionKN_KNm": [
+            -24.529251068059267,
+            4.282125678277527,
+            75.1244654398121,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P29",
+          "reactionKN_KNm": [
+            -5.192187201617654,
+            19.421728969749395,
+            33.54372415121557,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P30",
+          "reactionKN_KNm": [
+            16.85203229629252,
+            11.120869316257266,
+            94.22947006011181,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P31",
+          "reactionKN_KNm": [
+            6.7473293422306195,
+            15.386391174180268,
+            47.151879293049284,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P32",
+          "reactionKN_KNm": [
+            -0.023423651333445428,
+            -4.2178029651867295,
+            15.541704042572297,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P33",
+          "reactionKN_KNm": [
+            -0.16560487140640084,
+            2.944079509909507,
+            6.920585512417358,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P34",
+          "reactionKN_KNm": [
+            18.12971118311151,
+            0.6747164988927601,
+            23.654599928394006,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P35",
+          "reactionKN_KNm": [
+            0.9084004822929734,
+            2.719592092316769,
+            20.490701729260884,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P36",
+          "reactionKN_KNm": [
+            0.8931804978116878,
+            -4.395636650259693,
+            6.548900675074777,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P37",
+          "reactionKN_KNm": [
+            -2.833460158482689,
+            5.851737475222106,
+            12.440756781357441,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P38",
+          "reactionKN_KNm": [
+            -6.429017306573691,
+            -0.30327472195803773,
+            19.006463351331792,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P39",
+          "reactionKN_KNm": [
+            2.0281261312919385,
+            0.2529590079269965,
+            -0.5666352777142549,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P40",
+          "reactionKN_KNm": [
+            3.267468680552389,
+            -0.23707866574227188,
+            12.755846196568156,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P41",
+          "reactionKN_KNm": [
+            7.129380390243504,
+            -22.30620089059858,
+            44.75372184767419,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P42",
+          "reactionKN_KNm": [
+            2.4462462860468994,
+            6.3993702703007855,
+            31.287687176865866,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P43",
+          "reactionKN_KNm": [
+            16.02245407103475,
+            -26.177829943457166,
+            33.07101912619719,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P44",
+          "reactionKN_KNm": [
+            5.897477048421344,
+            33.34257693239415,
+            37.78917665465297,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P45",
+          "reactionKN_KNm": [
+            -5.649502663775778,
+            6.328851901439546,
+            29.18434763685117,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P46",
+          "reactionKN_KNm": [
+            0.04507902640171791,
+            -9.312017443817593,
+            15.085057255727309,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P47",
+          "reactionKN_KNm": [
+            -0.12694126271716133,
+            16.952569624548232,
+            34.207779494624354,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P48",
+          "reactionKN_KNm": [
+            -3.3261259768744393,
+            0.9255043774529752,
+            10.886383084679304,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P49",
+          "reactionKN_KNm": [
+            -0.07710857474299881,
+            -0.9530475398686161,
+            10.721597463594348,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P50",
+          "reactionKN_KNm": [
+            6.830229261813761,
+            5.723899997435138,
+            16.325717003945368,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P51",
+          "reactionKN_KNm": [
+            -8.104770748658218,
+            -2.659168239843699,
+            38.45063045374964,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "P52",
+          "reactionKN_KNm": [
+            7.562900072915065,
+            -13.648896965458258,
+            25.285683646018956,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "minimumHeadVerticalReactionKN": -49.01716172379329,
+      "negativeHeadCount": 7,
+      "equilibriumResidualKN_KNm": [
+        1.0673772976588225e-10,
+        1.1523582088557305e-10,
+        -1.6279955161735415e-10,
+        -1.8384307622909546e-09,
+        1.3597309589385986e-09,
+        -9.655395842855797e-10
+      ],
+      "maximumFrameTranslationMm": 3.3168083632156806,
+      "maximumPlateDeflectionMm": 1.6980364433750694,
+      "physicalPlateWorkRelativeResidual": 1.793520126445773e-13,
+      "missingGroundContactAreaMm2": 10506.249999999998,
+      "candidateAccepted": false,
+      "capGridResistanceAccepted": false,
+      "completeHouseProof": false
+    }
+  ],
+  "candidateAccepted": false,
+  "capGridResistanceAccepted": false,
+  "pileCapacityAccepted": false,
+  "completeHouseProof": false,
+  "scope": "Paired native35 RC200 floor/curved-portal control with sourceW31 pressure, G0.9 or freshGMAX/Q2. This does not qualify the separate masonry arch, roof, full windprogramme or missing receiving/material paths."
+}

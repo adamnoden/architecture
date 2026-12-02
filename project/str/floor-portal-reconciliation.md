@@ -1,14 +1,96 @@
 # Floor and portal reconciliation
 
-## Current development disposition — 20 November 2026
+## Current preferred development — 29 November 2026
 
-**Reject further local repairs of the loaded portal DPC and the worked crossing arch/post cage. Develop a straight RC frame with a separate compression masonry arch on direct-bearing abutments as the recommended architectural replacement.** The [architectural comparison](portal-architectural-simplification.md) retains the finished2400 opening and775 envelope; its major cost is only60 mm local jamb glass. It has an own-ring equilibrium witness, not a complete structural or thermal proof. The inward-enlarged RC alternative was also tested and rejected at its joint links. The [current native load result](continuous-rc-house-load-result.md) replaces gross lower-wall pressure with the actual opening, uses consistent physical post/upstand loads and joins the floor to all 52 named heads. Four finite 20 mm RC members replace the four portal contact joints. This is the source-bound finite-frame reference behind the rejection and redesign comparison, not a fabricable accepted cage or moisture barrier.
+**Develop ordinary steel with precast floor units, allowing a 700 mm intermediate floor zone.** The [source-bound comparison](steel-precast-simplification.md) now locates 45 spanning units in 18 bays, their joints/head closures, ordinary support lines and fourteen affected member screens. The floor-layer G/Q ledger and both horizontal first moments balance. Wide entrance UCs provide opposed seats, reducing the clear void to 2095.4 mm (134.6 mm loss). The first floor remains 350 mm higher. The study cap joins the stair trimmer explicitly; ordinary lintels carry the bath/header reactions across actual openings. Parallel portal beams remain beside the precast units. Two explicit 327.5 mm loggia support walls and four 200×300×200 mm precast padstones now replace both loggia caps and their four steel crossings. The 163.75 mm nominal beam seats have actual reaction centres; floor, portal, pad and gross receiving-wall actions close force and both first moments. The gross-strip/floor comparison adds 118.355 kN permanent load before intersection deductions. Conditional compression-only pad demand reaches 2.507 MPa with eccentric placement challenges; resistance, restraint and thermal returns remain unqualified.
+
+**Stability and stair continuation:** explicit section properties now drive Class 1 pure-bending checks and a conditional unrestrained buckling comparison. The former narrow sill governs its control at 0.994 and fails the 180 mm waist challenge. One 140×400×200 mm factory pad in a new masonry spandrel now removes that sill and crossed landing joint, retaining the 140 mm core; fourteen members remain. The pad's nominal/challenged compression peaks are 1.085/1.765 MPa, with no masonry resistance credited. The south trimmer now governs the member comparison at 0.760. Both source RC-sill guard fixings require replacement. A separate 46-body floor erection ledger weighs 287.394 kN, closes force/first moments and retains worst one-sided sampled placement subsets; the service-spine applied torque reaches 2.273 kNm. Actual end/temporary restraint, combined torsion, stair erection and finite-bearing-overhang applicability remain open.
+
+This supersedes further optimisation of the monolithic floor/portal joint as the **first development route**. Candidate floor geometry and floor-layer accounting are now explicit. Product design, service holes, combined bearings, actual wall/pier and arch receivers, connections, diaphragm/ties, erection restraint and complete signed roof-to-ground response remain internal work. The changed elevations, stair headroom and services must join the occupied house before selection. STR-FLOOR-PORTAL stays open; existing RC and 52-head results retain their original scope.
+
+The dated instructions below explain earlier investigations. Where they call for the next local RC joint repair, the current ordinary steel/precast route above takes precedence.
+
+
+### Complete service-cap cut — 29 November 2026
+
+The [ordinary comparison](steel-precast-simplification.md#complete-service-cap-boundary) now includes the entire 7957.5 mm cap stock, closing the missing 4.774 kN outside its door bridge. Located floor actions and steel give G76.366/Q26.795 kN; the separate bath transfer gives receiving-wall G94.575/Q27.396 kN before wall/upper/roof weight. Bridge/direct support partition closes force and both first moments while retaining the unresolved transverse bridge couple. Outside the bridge span, every local subset and sampled placement is checked on independent compression-only strips. The controlling 140 mm bed narrows to 3.833 mm at 2.444 MPa conditional demand; no installed pressure, torsional redistribution or resistance is accepted. Resolve actual restraint/bearing or a coordinated masonry/lintel alternative next. No plan, datum, member selection or house acceptance changes in this checkpoint.
+
+## Assembled load-path continuation —26 November2026
+
+The [source-bound Utility/Plant ground comparison](service-room-ground-load-development.md) now transfers the actual known room-floor stock through the same52-head grid, with explicit characteristic/factored gravity, opening normal contacts and independent force/moment closure. CLI/API/editor consume its saved source inputs. It does not transform the source-ground-zero house, select a raised foundation or qualify complete installed loads/receiver resistance. Actual physical end/interior demand is now recovered in13 declared service/wet-post grid members with independent opposite-end checks; a contact-pitch change recomputes those cuts at unchanged stock. Complete signed load envelopes and resistance remain open.
+
+Existing clear masonry gravity bearings and upper roof seats are already represented. The tested interior rear `WET-ARCH/*` lower-masonry replacement remains rejected; adding nominal bearing studies does not resolve the remaining stability/joint path. A nominal floor rotation release retaining the rigid vertical L footprint is also rejected as a false simplification: it retains hidden moment transfer. A truly seated slab would need physical gaps and finite horizontal ties, with their own enclosure and architectural burden; it is not presumed simpler than the conventional monolithic joint.
+
+The [actual loaded SW joint](current-finite-joint-development.md) now replaces its rigid patch inside the same roof/floor/wall/52-head model, including real exterior CST/MITC4 traces, slab band/chord transmission, physical wall cuts, actual32 normal-contact top traces and independent load/work closure. Matched250/140 runs expose loaded-house sensitivity and provide actual joint demand; they do not establish convergence or resistance. The140 mm wall is not retained by default: the next conventional section is200 mm inward, with actual mass/geometry propagation and explicit60 mm room/Study-emitter consequences. Its existing140 mm slab band is an independent input. The isolated contour is retained history, not the governing inserted joint. STR-FLOOR-PORTAL remains open for actual contact participation, complete signed demand, reinforcement/node and foundation resistance, and coordinated enclosure/room/service consequences.
+
+### Occurrence boundaries
+
+| Occurrence | Actual source / current representation | Status |
+| --- | --- | --- |
+| Interior rear wet-wall support under `rear-wet-east` | `structuralChanges.newWetWallBeam`; current beam X2902.5/Y8782.5..11737.5/Z3020..3370 plus the two source260×450 mm posts | Current unselected seated RC system; finish actual signed demands, pads, cage and grid/foundation transfer |
+| Optional `WET-ARCH/*` replacement of that rear support | Lower core X2844.5..2984.5/Y8627.5..11737.5; ring crown3065 | Tested finite-bed branch rejected; absent from the ordinary seated RC case |
+| Northern `masonryFrameA` outer-north/court-north portals | Each one215 mm axial masonry ring with280 mm orthogonal wrap; RC frame plus separate applied ring/course gravity witness | Genuine-arch architectural comparison, unselected; full masonry mechanics/restraint and local interfaces remain unqualified |
+| Ordinary outer-shell window/weather arches | Distinct source outer weather-leaf occurrences | Not removed or qualified by either experiment above |
+
+The northern portals do not contain an existing paired inner/outer arch that could be separated by relabelling. A decorative case over a hidden beam would not by itself satisfy the genuine-arch preference. No such owner acceptance is claimed.
+
+## Pre-insertion result history — 26 November 2026
+
+Before the assembled insertion above, the [distributed SW slab-contour component](finite-floor-contour-development.md) exposes100 shell coordinates and12 wall-end coordinates on exact source-derived material. It preserves rigid motions, potential and characteristic gravity, and enters the existing saved floor stage through explicit optional controls and current source/request bindings. The current **graded140/70/50/35mm** comparisons retain all106 relative motions and show12.05566%,13.80010% and9.77752% energy sensitivity. The old uniform140/70/35 comparison is labelled history; the new graded35 run completed independently after the preserved interrupted attempt. Neither sequence supplies convergence or an inserted house joint. The native fixed-cut refinement still fails independently. No whole-slab increase is selected.
+
+The [uniform8250 slab-law comparison](uniform-slab-law-comparison.md) makes its changed membrane, bending and transverse shear consistent and carries the actual force consequence into the same wet-beam end. Its q32→q64 normal-bearing integration passes the unchanged local criteria; it does not resolve the remote corner, actual curved-bar forces, anchorage or resistance. Carry D100 into this explicit end-development comparison, retaining D80 as its old-law control. This does not change the selected slab or default house.
+
+The [finite normal-bed lower-arch comparison](lower-masonry-bed-development.md) replaces the interior rear wet-wall support beneath `rear-wet-east`, not either northern loggia arch. Its authored lower core is X2844.5..2984.5/Y8627.5..11737.5 mm. It still leaves eight ring cuts outside the section at4/8/16 cells and fails both contact-refinement screens. **Reject the tested lower-arch arrangement as the next development baseline.** Increasing rise or merely refining this bed is not the next repair. Continue the actual seated RC wet-beam connection, cage, bearing and foundation work, retaining its unqualified status. The same saved-document request now drives this separate lower comparison, including changed-load identity, explicit pending/unsupported states and reversible edits; ordinary floor evidence is not borrowed from it.
+
+The dated continuation below records two different occurrences: the interior rear wet-wall support and the northern straight-frame/separate-masonry portals. Rejection of the optional `WET-ARCH/*` replacement does not reject the northern portals. Their separate ring stiffness/contact, restraint, reinforcement and thermal qualification remain unresolved; neither occurrence is a selected complete structure. The actual current wetSupport already uses the seated RC beam and two posts, so no new doorcase or arch-removal model is required to resume its signed demand/contact/cage work.
+
+**23 November continuation:** [local bearing-width and post-head development](wet-post-head-fan-development.md)
+now consumes the same authored pad and independently generated cage through the
+shared compiler and browser. The 140 mm comparison reduces north eccentricity
+while increasing south pressure and beam movement. Nominal fan equilibrium is
+available for that exact input; the retained 220 mm reference lies outside this
+particular fan topology. No finite-node, anchorage, tolerance or complete signed
+resistance claim follows. The south post also crosses the rear corner of the
+existing stair midlanding; the native model has no joined landing compatibility.
+Retain the current reference until these consequences are resolved.
+
+**21 November continuation:** the [seated wet-wall beam/post model](seated-wet-support-result.md)
+now joins the actual source supports and floor/frame/roof/52-head response, with
+complete authored geometry, independent material/Q wrenches and unilateral pad
+controls. Fresh fixed physical cuts and paired700/500 meshes fail their declared
+stability screen; the raw corner peak rises sharply under refinement. The beam is
+not a remedy for that corner and no slab thickness is selected. Its almost
+unloaded north pad, adverse lift-off, actual cages/local joints and weather
+closure remain explicit. Nodal plate attachments now recover the executed discrete beam cuts; complete
+load envelopes and local ground-grid action recovery remain unqualified. The
+shared saved-document/CLI path exposes these
+edits, actual beam/post service intersections and dependent-evidence invalidation.
+The source-ground-zero model has not adopted HAD's raised service-floor or new
+screen loads. STR-FLOOR-PORTAL remains open.
+
+**Northern portal development direction, unselected:** further local repairs of the loaded portal DPC and crossing curved RC arch/post cage were rejected, and the straight RC frame/separate masonry arch was investigated. The separate interior rear `WET-ARCH/*` rejection does not dispose of this northern occurrence. The [architectural comparison](portal-architectural-simplification.md) retains the finished2400 opening and775 envelope; its major cost is only60 mm local jamb glass. The [joined replacement](masonry-frame-a-result.md) now removes the curved RC stiffness, mass and infill, introduces the separate masonry courses at their actual seats, and solves the same perforated RC200 floor and 52-head grid. This is an unselected source-ground-zero comparison, not complete structural or thermal proof. The inward-enlarged curved RC alternative remains rejected at its joint links.
+
+The saved `masonryFrame` stage uses the sole `distributedFloor` authoring stage.
+It includes the [actual disjoint foundation self-weight](foundation-solid-weight-result.md)
+and an explicitly authored SW formed-quarter node. That candidate closes the
+0.01050625 m² missing normal footprint without adding a support; it does not
+qualify the local joint. The worked source W31 case still has a −50.805972 kN
+head demand. Below-cut foundation weight supplies no above-DPC precompression.
+[Recovered plate moments and conventional anchorage](floor-reinforcement-result.md)
+separate the RC200 section question from the rejected return template: retain
+the slab for development, but do not invent a complete edge cage. Lower wall
+bodies, upper structure/roof, full signed programmes and the complete moisture
+boundary remain internal engineering obligations. STR-FLOOR-PORTAL stays open.
+
+The earlier [continuous curved-frame load result](continuous-rc-house-load-result.md)
+is retained as the mechanical control behind the rejection. Its four finite
+20 mm bridges, old cage axes and barrier duties are not replacement-A details.
 
 The earlier rocking/contact comparisons remain bounded rejection evidence. Their original source tuple is reachable in [archival b8f27f2d](https://github.com/adamnoden/architecture/tree/b8f27f2dd07fa5b61749e6524aaf0059c5f1da27); the subsequent exposure/load correction is explicit. Do not continue optimising those bearing patches or transfer the old collar, roof-shoe or fixed-base results into the replacement.
 
-The editable house supplies the **one** `distributedFloor` authoring stage to `joinedRcFloor`. A floor-opening edit changes the actual mesh, portal actions, 52-head response, drawing and freshly recomputed reinforcement/cap screens. The [worked cage](continuous-rc-portal-cage.md) remains a conditional section-action comparison. Its [complete joint detail is rejected](continuous-rc-closed-links.md): the near-bend lap cannot meet its mandrel, and the revised hook/rib trials do not supply a complete station layout. Strength ratios do not rescue the geometry. No native48 response is transferred to the separate masonry arch; it requires a fresh joined load path, reinforcement/cap transfer and thermal/water detail.
+The editable house supplies the **one** `distributedFloor` authoring stage to the joined structural consumers. A floor-opening edit changes the actual mesh, portal actions, 52-head response, drawing and freshly recomputed reinforcement/cap screens. The former [worked cage](continuous-rc-portal-cage.md) remains a conditional section-action comparison. Its [complete joint detail is rejected](continuous-rc-closed-links.md): the near-bend lap cannot meet its mandrel, and the revised hook/rib trials do not supply a complete station layout. Strength ratios do not rescue the geometry. No native48 response is transferred to the separate masonry arch; its new joined gravity comparison still needs reinforcement/cap transfer, complete wind/roof and thermal/water detail.
 
-The roof prerequisite remains genuine. All 28 receiving paths are still incomplete; full vertical slab/gravity and roof participation, physical L keys/ties, lower cap/foundation transfer, actual waterstop/bar seals and thermal interfaces remain internal engineering obligations. The separate raised ground/service-floor proposal has not transformed this source-ground-zero structural model. The first-floor finish at3450 and RC3170..3370 are compatible layers, not a reason to invent an additional dependency. STR-FLOOR-PORTAL stays open until its actual assembled-path criteria are met.
+The roof prerequisite remains genuine. Computational vertical slab/gravity, roof and seated wet-beam participation are joined in the current native floor-section comparison; those investigations should not restart as missing components. The28 receiving paths still lack complete physical qualification: finite L joints/keys/ties, bearing and cage resistance, lower cap/foundation transfer, complete signed loading, actual waterstop/bar seals and thermal interfaces remain internal engineering obligations. The separate raised ground/service-floor proposal has not transformed this source-ground-zero structural model. The first-floor finish at3450 and RC3170..3370 are compatible layers, not a reason to invent an additional dependency. STR-FLOOR-PORTAL stays open until its actual assembled-path criteria are met.
 
 The dated sequence below preserves why earlier directions were tried; it does not reinstate them as current design competitors.
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" role="img" aria-labelledby="title desc" data-view-id="STR-STEEL-PRECAST-STAIR-BEARING" data-source-id="ordinary-steel-precast-direct-portal-700" data-scale-denominator="10">
+<title id="title">Direct precast bearing below the stair window</title>
+<desc id="desc">Local plan and section of the candidate midlanding bearing. Window and guard locations are projected references above the beam; no guard fixings or installed connection are accepted.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}.path-stroke-cut{stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-profile{stroke:#000000;stroke-width:0.35;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-primary{stroke:#000000;stroke-width:0.25;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-secondary{stroke:#000000;stroke-width:0.18;stroke-linecap:butt;stroke-linejoin:miter}</style>
+<rect x="0" y="0" width="297" height="210" class="fill-paper" data-entity="paper-background"/>
+<text x="14" y="13" class="text-label" text-anchor="start" data-entity="stair-bearing-title">Stair landing · direct precast wall bearing</text>
+<text x="14" y="21" class="text-note" text-anchor="start" data-entity="stair-bearing-scope">Candidate detail · dimensions in mm · 1:10 at A4 · new masonry receiver, no inherited RC capacity</text>
+<text x="14" y="33" class="text-label" text-anchor="start" data-entity="stair-plan-title">A · plan at the beam bearing</text>
+<text x="150" y="33" class="text-label" text-anchor="start" data-entity="stair-section-title">B · west bearing section</text>
+<path d="M 28.25 46 L 42.25 46 L 42.25 166 L 28.25 166 Z" fill-rule="evenodd" class="line-secondary fill-faint path-stroke-secondary" data-entity="stair-plan-wall"/>
+<path d="M 28.25 100.25 L 42.25 100.25 L 42.25 140.25 L 28.25 140.25 Z" fill-rule="evenodd" class="line-secondary fill-context path-stroke-secondary" data-entity="stair-plan-pad"/>
+<path d="M 30.75 107.52 L 122 107.52 L 122 132.98 L 30.75 132.98 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="stair-plan-beam"/>
+<line x1="24" y1="120.25" x2="132" y2="120.25" class="line-secondary dash-datum" data-entity="stair-plan-axis"/>
+<text x="68" y="118" class="text-note" text-anchor="start" data-entity="stair-plan-beam-note">UC continues to post</text>
+<text x="48" y="94" class="text-note" text-anchor="start" data-entity="stair-plan-pad-note">Pad 140 × 400</text>
+<line x1="61" y1="96" x2="42.25" y2="100.25" class="line-secondary" data-entity="stair-plan-pad-leader"/>
+<text x="48" y="145" class="text-note" text-anchor="start" data-entity="stair-plan-seat-note">Seat 115; 90 after contact loss</text>
+<text x="14" y="171" class="text-note" text-anchor="start" data-entity="stair-plan-wall-note">140 mm wall core retained; no room or stair shift.</text>
+<line x1="25" y1="156" x2="47" y2="156" class="line-secondary dash-datum" data-entity="stair-window-jamb-0"/>
+<text x="50" y="158" class="text-note" text-anchor="start" data-entity="stair-jamb-label-0">Window jamb Y6900 above</text>
+<line x1="25" y1="56" x2="47" y2="56" class="line-secondary dash-datum" data-entity="stair-window-jamb-1"/>
+<text x="50" y="54" class="text-note" text-anchor="start" data-entity="stair-jamb-label-1">Window jamb Y7900 above</text>
+<line x1="33.75" y1="136" x2="37.75" y2="136" class="line-secondary" data-entity="stair-guard-cross-x-0"/>
+<line x1="35.75" y1="134" x2="35.75" y2="138" class="line-secondary" data-entity="stair-guard-cross-y-0"/>
+<text x="50" y="139" class="text-note" text-anchor="start" data-entity="stair-guard-note-0">Guard leg Y7100 above; fixing open</text>
+<line x1="33.75" y1="76" x2="37.75" y2="76" class="line-secondary" data-entity="stair-guard-cross-x-1"/>
+<line x1="35.75" y1="74" x2="35.75" y2="78" class="line-secondary" data-entity="stair-guard-cross-y-1"/>
+<text x="50" y="78" class="text-note" text-anchor="start" data-entity="stair-guard-note-1">Guard leg Y7700 above; fixing open</text>
+<path d="M 164.25 73.5 L 178.25 73.5 L 178.25 166 L 164.25 166 Z" fill-rule="evenodd" class="line-secondary fill-faint path-stroke-secondary" data-entity="stair-section-wall"/>
+<path d="M 164.25 97 L 178.25 97 L 178.25 125.91 L 164.25 125.91 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="stair-section-pocket"/>
+<path d="M 164.25 125.91 L 178.25 125.91 L 178.25 145.91 L 164.25 145.91 Z" fill-rule="evenodd" class="line-secondary fill-context path-stroke-secondary" data-entity="stair-section-pad"/>
+<path d="M 166.75 124.91 L 178.25 124.91 L 178.25 125.91 L 166.75 125.91 Z" fill-rule="evenodd" class="line-secondary fill-faint path-stroke-secondary" data-entity="stair-section-bed"/>
+<path d="M 166.75 99.5 L 258 99.5 L 258 124.91 L 166.75 124.91 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="stair-section-steel"/>
+<line x1="166.75" y1="100.92" x2="258" y2="100.92" class="line-secondary" data-entity="stair-section-top-flange"/>
+<line x1="166.75" y1="123.49" x2="258" y2="123.49" class="line-secondary" data-entity="stair-section-bottom-flange"/>
+<path d="M 178.25 78.5 L 258 78.5 L 258 98.5 L 178.25 98.5 Z" fill-rule="evenodd" class="line-secondary fill-faint path-stroke-secondary" data-entity="stair-section-landing"/>
+<line x1="178.25" y1="76" x2="258" y2="76" class="line-secondary dash-datum" data-entity="stair-section-ffl"/>
+<text x="263" y="79" class="text-note" text-anchor="start" data-entity="stair-section-ffl-note">1900 FFL</text>
+<text x="263" y="101.5" class="text-note" text-anchor="start" data-entity="stair-section-steel-note">1665 steel</text>
+<text x="222" y="133" class="text-note" text-anchor="start" data-entity="stair-section-pad-top-note">1400.9 pad top / 10 bed</text>
+<text x="222" y="148" class="text-note" text-anchor="start" data-entity="stair-section-pad-bottom-note">1200.9 pad bottom</text>
+<line x1="219" y1="131" x2="178.25" y2="125.91" class="line-secondary" data-entity="stair-section-pad-top-leader"/>
+<line x1="219" y1="146" x2="178.25" y2="145.91" class="line-secondary" data-entity="stair-section-pad-bottom-leader"/>
+<text x="150" y="66" class="text-note" text-anchor="start" data-entity="stair-section-window-note">Window sill 1925; head 2850 retained</text>
+<text x="150" y="52" class="text-note" text-anchor="start" data-entity="stair-section-guard-note">Guard base 1900: 499.1 above pad</text>
+<text x="150" y="171" class="text-note" text-anchor="start" data-entity="stair-section-wall-note">New masonry spandrel; pocket closure and capacity open.</text>
+<text x="14" y="177" class="text-note" text-anchor="start" data-entity="stair-result-1">One 140 × 400 × 200 factory pad removes the 2.1 m sill beam and one crossed steel joint.</text>
+<text x="14" y="185" class="text-note" text-anchor="start" data-entity="stair-result-2">Pad ULS 39.71 kN; nominal / worst challenged bed peaks 1.085 / 1.765 MPa.</text>
+<text x="14" y="193" class="text-note" text-anchor="start" data-entity="stair-result-3">Pocket includes steel, fire-side allowance and transverse position reserve. Bedding / lining / closure mass remains open.</text>
+<text x="14" y="201" class="text-note" text-anchor="start" data-entity="stair-result-4">Still open: both guard fixings, masonry/pad resistance, beam restraint, half-height post joint and thermal/fire assembly.</text>
+</svg>
