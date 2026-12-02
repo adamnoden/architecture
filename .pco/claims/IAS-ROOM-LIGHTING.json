@@ -11,7 +11,7 @@
   "claimedAt": "2026-12-02T13:33:49.899Z",
   "heartbeatAt": "2026-12-02T15:17:21.757Z",
   "expiresAt": "2026-12-02T17:17:21.757Z",
-  "branch": "work/zerg-recovery-20261202",
+  "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
     "generation": 16,
@@ -34,10 +34,10 @@
       "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
     }
   },
-  "pr": 1647,
+  "pr": 1648,
   "checkpoint": {
-    "evidence": "First shared69ed19c7 verified; own frozen optional profile continuation806dac846cda619c58e969e87cfbb6ee63c7328c/tree25a43b6d3127cf242f89a7943fa82c4b5eb0a6df preserved locally for root native publication.9focused contract tests/TypeScript/sourceaudit0 and strict owning producers pass; code reviewed,1:1section inspected, actual design/stages unchanged",
-    "next": "Root native-publish/integrate optional continuation; keep first1647 frozen. On root request run own exact69ed canonical publication preflight then rebind lease to next shared branch if continuing",
-    "blocker": "First1647 finalfullhealth pending; continuation exact-head fullCI/preflight not yet earned; all installed/material/owner acceptance false"
+    "evidence": "PR1647 merged ff0aa80461a35ab71745c79def1910d5f38195b2 after all 17 workflows and hosted canonical IAS preflight at 15:53:46Z. Successor PR1648 at 37bd3437201aecc3a29671c26d4b91c36dc774c5 preserves tested tree bfcf96f7928ea6610efde295d2ada45bb82b1563 and native IAS source 38eb9a96f7bc08eeee92e871a3092d5f190c8c38. IAS 9 focused tests, TypeScript, strict producers and source audit0 passed before executor loss; actual authored design/stages unchanged.",
+    "next": "Observe exact PR1648 head full CI, independently verify fresh hosted canonical IAS merge-check, then coordinate expected-head merge. Prior recovery branch work/zerg-recovery-20261202 and merged PR1647 retain provenance.",
+    "blocker": "Executor unavailable; exact successor full CI and fresh canonical publication preflight not yet earned. Profile remains an optional unadopted geometry comparison; installed, material, support, electrical and owner acceptance remain false."
   }
 }
