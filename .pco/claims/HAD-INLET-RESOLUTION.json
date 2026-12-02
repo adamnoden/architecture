@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T13:33:41.942Z",
-  "heartbeatAt": "2026-12-02T13:33:41.942Z",
-  "expiresAt": "2026-12-02T14:18:41.942Z",
+  "heartbeatAt": "2026-12-02T13:41:09.647Z",
+  "expiresAt": "2026-12-02T14:26:09.647Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
@@ -33,5 +33,11 @@
       "next": "Use own detached combined-head checkout for fresh canonical HAD74 publication preflight once root confirms exact combined-head CI; root coordinates expected-head shared merge and all-worker closeout",
       "blocker": "No final combined-head CI or publication preflight yet; no actual receiver/installed/material/owner acceptance"
     }
+  },
+  "pr": 1647,
+  "checkpoint": {
+    "evidence": "Recovery PR1647 head2e0613a2 preserves combined ddda60; own HAD 8 focused integration/native tests passed on ddda60 in164.75s. Local unpublished reference anchor thermal extension passes7 native controls; not included in recovery PR.",
+    "next": "Observe exact recovery-head CI, perform own canonical publication preflight when root requests; publish separate anchor continuation only after recovery merge and validation",
+    "blocker": "Recovery CI/preflight pending; actual receiver, installed, material and owner acceptance remain open"
   }
 }
