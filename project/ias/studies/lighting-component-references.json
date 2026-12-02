@@ -525,7 +525,7 @@
       "kneelingShoulderMm": 1050
     },
     "installation": {
-      "schema": "ias-study-cable-installation/1",
+      "schema": "ias-study-cable-installation/2",
       "roomwardMm": 80,
       "phaseStepMm": 1,
       "spatialStepMm": 1,
@@ -643,14 +643,24 @@
         "upperRiseMm": 80,
         "bowEndYMm": 2800,
         "turnRadiusMm": 245,
-        "northTurnYMm": 2880,
+        "northTurnYMm": 2920,
         "northTurnRadiusMm": 100,
         "returnFromPortXMm": 135,
-        "returnYMm": 2980,
+        "returnYMm": 3020,
         "slackLoopRadiusMm": 100,
         "laneScale": 1
       },
-      "rawCuWorkOffsetXMm": 75
+      "rawCuWorkOffsetXMm": 75,
+      "firstLighting": {
+        "lowOperatorXYMm": [
+          1350,
+          2690
+        ],
+        "lowBodyHeightMm": 1200,
+        "armRadiusMm": 30,
+        "lowerPalmSide": "above",
+        "lowerBendContactAngleDeg": -45
+      }
     },
     "spinePitchMm": 0
   }

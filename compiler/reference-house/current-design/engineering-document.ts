@@ -1,3 +1,4 @@
+import {admitPlantCarrierChoice} from './inlet-plant-carrier-choice.js'
 import {admitStoreDrainChoice} from './inlet-store-drain-choice.js'
 import {readGroundPocketSettings} from './structural-ground-pocket-settings.js'
 import {runGroundPocketComparison} from './structural-ground-pockets.js'
@@ -70,9 +71,9 @@ const additionalImplementationFiles = [
   'project/str/studies/distributed_floor_views.py',
   'project/mat/studies/ring-roof-pitch-case.py',
 ] as const
-const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting'] as const
+const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting'] as const
 const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
-  'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope',
+  'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier',
   'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting'] as const
 type Settings = Readonly<Record<string, unknown>>
 type EngineeringStages = Partial<Readonly<Record<Exclude<typeof stageKeys[number], 'inletCovers' | 'inletRemovals'>, Settings>>> & {
@@ -194,6 +195,12 @@ export async function readStudyLightingDocument(design: unknown) {
   return { ...document, stages: { roofPitch: document.stages.roofPitch, studyRoomKit: document.stages.studyRoomKit, studyLighting: lighting } }
 }
 
+/** Explicit finite Plant comparison. The inlet source request and carrier share one saved document. */
+export async function readPlantCarrierDocument(design:unknown){
+ const document=await readEngineeringDocument(design),{compile}=acceptedCompile(design),inlet=await compile.readInletSourceEnvelopeCase(),carrier=await compile.readPlantCarrierCase()
+ return{...document,stages:{inletSourceEnvelope:{...inlet.sourceEnvelope.settings,splitPlantRoom:inlet.sourceEnvelope.splitPlantRoom,storeDrain:inlet.sourceEnvelope.storeDrain},plantCarrier:{choice:carrier.choice}}}
+}
+
 /** One conventional structural comparison, with no implicit execution or adoption of the RC alternatives. */
 export function readSteelPrecastDocument(design: unknown) {
   const { resolved } = acceptedCompile(design)
@@ -239,6 +246,7 @@ function admitStages(value: unknown): EngineeringStages {
     ...(Object.hasOwn(value, 'inletFault') ? { inletFault: settings(value.inletFault, faultFields, 'inlet fault') } : {}),
     ...(Object.hasOwn(value, 'fixedInlet') ? { fixedInlet: settings(value.fixedInlet, Object.keys(readFixedInletSettings()), 'fixed inlet') } : {}),
     ...(Object.hasOwn(value, 'inletSourceEnvelope') ? { inletSourceEnvelope: (()=>{const stage=settings(value.inletSourceEnvelope,[...inletSourceEnvelopeFields,'splitPlantRoom','storeDrain'],'inlet source envelope');return{...stage,...(Object.hasOwn(stage,'storeDrain')?{storeDrain:admitStoreDrainChoice(stage.storeDrain)}:{}),...(Object.hasOwn(stage,'splitPlantRoom')?{splitPlantRoom:admitSplitPlantRoomChoice(stage.splitPlantRoom)}:{})}})() } : {}),
+    ...(Object.hasOwn(value,'plantCarrier')?{plantCarrier:{choice:admitPlantCarrierChoice(settings(value.plantCarrier,['choice'],'Plant carrier').choice)}}:{}),
     ...(Object.hasOwn(value, 'inletCabinet') ? { inletCabinet: settings(value.inletCabinet, inletCabinetStageFields, 'inlet cabinet') } : {}),
     ...(Object.hasOwn(value, 'inletRemovals') ? { inletRemovals: branchSettings(value.inletRemovals, removalFields, 'inlet removal') } : {}),
     ...(Object.hasOwn(value, 'inletCovers') ? { inletCovers: branchSettings(value.inletCovers, inletFields, 'inlet cover') } : {}),
@@ -262,6 +270,7 @@ function prepareEngineeringDocument(input: unknown) {
   const stages = admitStages(input.stages)
   if (stages.studyLighting && !stages.studyRoomKit) throw new Error('Study lighting requires the sole explicit saved studyRoomKit stage')
   if (stages.studyLighting) admitStudyLightingCase({ schema: 'ias-study-lighting-case/1', units: 'mm', ...stages.studyLighting })
+  if(stages.plantCarrier&&!stages.inletSourceEnvelope)throw Error('Plant carrier requires the same saved inletSourceEnvelope stage')
   if(stages.groundPocketLoads&&(!stages.floorSection||!stages.inletSourceEnvelope||!stages.groundSection))throw Error('Ground pocket loads require sole saved floorSection, inletSourceEnvelope and groundSection stages')
   if (stages.floorSection && (!stages.upperRoofBearing || typeof stages.floorSection.thicknessMm !== 'number' || !Number.isFinite(stages.floorSection.thicknessMm) || stages.floorSection.thicknessMm < 200 || stages.floorSection.thicknessMm > 250)) throw new Error('Floor section requires sole saved upperRoofBearing controls and explicit finite thickness 200..250 mm')
   if (stages.upperRoofBearing && !stages.masonryFrame) throw new Error('Upper roof bearing requires the sole saved masonryFrame controls and distributed floor')
@@ -304,6 +313,7 @@ export async function compileEngineeringDocument(input: unknown) {
     inletFault?: Awaited<ReturnType<typeof compile.inletFault>>
     fixedInlet?: Awaited<ReturnType<typeof compile.fixedInletCase>>
     inletSourceEnvelope?: Awaited<ReturnType<typeof compile.inletSourceEnvelopeCase>>
+    plantCarrier?: Awaited<ReturnType<typeof compile.plantCarrierCase>>
     inletCabinet?: Awaited<ReturnType<typeof compile.inletCabinetCase>>
     inletRemovals?: readonly Awaited<ReturnType<typeof compile.inletRemoval>>[]
     inletCovers?: readonly Awaited<ReturnType<typeof compile.inletCover>>[]
@@ -604,6 +614,12 @@ export async function compileEngineeringDocument(input: unknown) {
     }
     coordinationDiagnostics.push({ code: 'INLET_SOURCE_AND_ROOM_REPLAN_NOT_COORDINATED', state: 'uncoordinated-comparisons',
       stages: ['inletSourceEnvelope', ...affected.map(row => row.stage)], message: reason })
+  }
+  if(stages.plantCarrier){
+    const request=await compile.readPlantCarrierCase()
+    engineering.plantCarrier=await compile.plantCarrierCase({...request,choice:admitPlantCarrierChoice(stages.plantCarrier.choice)},savedInlet,engineering.groundSection,engineering.houseVerticalProfile)
+    recordResult('plantCarrier',stages.plantCarrier,engineering.plantCarrier,['inletSourceEnvelope',...(engineering.groundSection?['groundSection']:[]),...(engineering.houseVerticalProfile?['houseVerticalProfile']:[])])
+    coordinationDiagnostics.push({code:'PLANT_CARRIER_RECEIVER_NOT_ADOPTED',state:'uncoordinated-comparisons',stages:['plantCarrier','inletSourceEnvelope'],message:'Finite carrier uses the explicitly unadopted occupied RC receiver in local FFL coordinates. Actual floor/wall/anchor/collar, operating thermal clearance and cold release remain unqualified; steel/precast reception is not inferred.'})
   }
   if(stages.groundPocketLoads){
     engineering.groundPocketLoads=runGroundPocketComparison(resolved,stages.groundPocketLoads,savedFloor!,engineering.floorSection!,savedInlet,engineering.groundSection!,engineering.houseVerticalProfile)

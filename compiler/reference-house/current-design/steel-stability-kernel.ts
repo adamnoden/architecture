@@ -180,7 +180,7 @@ interface StabilitySettings {
 }
 
 /** Own weight of located prefab bodies only. Shift the body and recompute both contact centres and reactions. */
-export function calculateSteelStability(members: readonly StabilityMember[], floor: Floor, s: StabilitySettings) {
+export function calculateSteelStability(members: readonly StabilityMember[], floor: Floor, s: StabilitySettings, sourceBudgetComparisonApplicable = true) {
   const getSupport = (id: string) => { const support = floor.topology.supports.find(v => v.id === id); if (!support) throw new Error(`Missing erection support ${id}`); return support }
   const bodies = [
     ...floor.units.map(u => ({ id: u.id, kind: u.type, rect: u.rect, normalAxis: u.direction === 'EW' ? 0 : 1,
@@ -236,8 +236,10 @@ export function calculateSteelStability(members: readonly StabilityMember[], flo
       crossSectionResistanceFactor: s.stability.crossSectionResistanceFactor, uniformMomentFactor: 1,
       ultimateMomentKnm: b.ultimate.maximumMomentKnm, ultimateShearKn: b.ultimate.maximumShearKn, loading: 'top-flange' as const }
     return { id: b.id, sectionId: b.section.id,
-      bearingOnly: unrestrainedRolledBeam(b.section, { ...input, endConnection: 'bearing-only' }),
-      positiveBottomConnectionControl: unrestrainedRolledBeam(b.section, { ...input, endConnection: 'positive-bottom-flange' }),
+      bearingOnly: (() => { const r = unrestrainedRolledBeam(b.section, { ...input, endConnection: 'bearing-only' });
+        return { ...r, screen: sourceBudgetComparisonApplicable ? r.screen : 'withheld-for-joint-edit' as const } })(),
+      positiveBottomConnectionControl: (() => { const r = unrestrainedRolledBeam(b.section, { ...input, endConnection: 'positive-bottom-flange' });
+        return { ...r, screen: sourceBudgetComparisonApplicable ? r.screen : 'withheld-for-joint-edit' as const } })(),
       finiteBearingOverhangsPresent: b.supportSpanMm < b.spanMm,
       minimumSignedMomentKnm: b.ultimate.minimumSignedMomentKnm,
       floorEccentricActions: floorActions,
@@ -257,7 +259,7 @@ export function calculateSteelStability(members: readonly StabilityMember[], flo
         * (axis === n ? r.bearingCentreMm : (body.crossMm[0] + body.crossMm[1]) / 2) / 1000, 0)
     }
   }
-  return { schema: 'str-steel-stability-comparison/1' as const,
+  return { schema: 'str-steel-stability-comparison/1' as const, sourceBudgetComparisonApplicable,
     method: 'First-generation UK comparison: SCI P362 classification and shear; SCI P360 unrestrained rolled members' as const,
     restraintBasis: 'No floor, grout, masonry or intermediate member restraint credited. End conditions are hypothetical comparison cases, not installed connections.' as const,
     lengthBasis: 'Ordinary members use nominal support-axis spans, not qualified end cuts. Finite-bearing members use their longer full model extent as a proxy; bearing overhangs remain an applicability hold on the simply supported LTB formula. Only portal cuts and the midlanding west cut are located.' as const,

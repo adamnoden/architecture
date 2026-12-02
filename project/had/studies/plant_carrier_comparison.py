@@ -185,12 +185,31 @@ def solve_carrier_comparison(payload):
         def projected(self, result):
             return [result['displacements'][n][ax] for n, ax in self.contacts]
 
+        def core_wrenches(self, result):
+            """Receiver-on-carrier reactions, shifted to the named core reference.
+
+            FrameModel returns kN and kNmm. Force is converted to N; kNmm is
+            already Nm. Use an arm in metres for the additional r cross F.
+            These are reference-restraint actions, not qualified anchor groups.
+            """
+            rows = {}
+            for name, w in result['supportWrenches'].items():
+                point = self.m.nodes[name]
+                reference = [point[0], (core_s + core_n) / 2, point[2]] if name.startswith('wall') else point
+                force = [v * 1000 for v in w[:3]]
+                lever = cross([v / 1000 for v in sub(point, reference)], force)
+                rows[name] = {'referencePointMm': reference, 'wrenchN_Nm': force + add(w[3:], lever)}
+            return rows
+
         def compliance(self):
             columns = []
+            self.anchor_core_unit_columns = []
             for i in range(len(self.contacts)):
                 force = [0.0] * len(self.contacts)
                 force[i] = 1.0
-                columns.append(self.projected(self.solve(contact_force=force)))
+                unit = self.solve(contact_force=force)
+                columns.append(self.projected(unit))
+                self.anchor_core_unit_columns.append(self.core_wrenches(unit))
             C = list(map(list, zip(*columns)))
             if max((abs(C[i][j] - C[j][i]) for i in range(len(C)) for j in range(len(C)))) > 1e-08:
                 raise ValueError('Carrier flexibility reciprocity failed')
@@ -376,13 +395,7 @@ def solve_carrier_comparison(payload):
                 result = frame.solve(gravity=gravity, contact_force=forces)
                 compatible.extend(sub(frame.projected(result), u[frame.slice]))
                 anchor_demands[frame.name] = result['supportWrenches']
-                core_demands[frame.name] = {}
-                for name, w in result['supportWrenches'].items():
-                    point = frame.m.nodes[name]
-                    reference = [point[0], (core_s + core_n) / 2, point[2]] if name.startswith('wall') else point
-                    force = [v * 1000 for v in w[:3]]
-                    lever = cross([v / 1000 for v in sub(point, reference)], force)
-                    core_demands[frame.name][name] = {'referencePointMm': reference, 'wrenchN_Nm': force + add(w[3:], lever)}
+                core_demands[frame.name] = frame.core_wrenches(result)
                 anchor_wrench = add(anchor_wrench, global_wrench(frame.m, result['supportWrenches']))
                 frame.loads(gravity=gravity)
                 carrier_gravity = add(carrier_gravity, global_wrench(frame.m, frame.m.loads))
@@ -408,6 +421,61 @@ def solve_carrier_comparison(payload):
         terminal_bounds = {name: [q['temperatureExcursionK'] * math.fsum(abs(v['terminalSupportWrenchesKN_KNmm'][name][axis]) for v in influences)
                                   * (1000 if axis < 3 else 1) for axis in range(6)]
                            for name in combined['terminalSupportWrenchesKN_KNmm']}
+        # The same linear carrier responses used to condense its flexibility
+        # transfer each copper-chord force influence to every actual reference
+        # attachment. Unit columns contain receiver-on-carrier reactions to a
+        # positive 1 N pipe-on-carrier force; there is no gravity in a column.
+        anchor_influences = {}
+        anchor_bounds = {}
+        anchor_ranges = {}
+        maximum_anchor_uniform_residual = 0.0
+        for frame in frames:
+            anchor_influences[frame.name] = {}
+            anchor_bounds[frame.name] = {}
+            anchor_ranges[frame.name] = {}
+            for name, reference in families['gravity']['anchorCoreReferenceWrenchesN_Nm'][frame.name].items():
+                columns = [v[name]['wrenchN_Nm'] for v in frame.anchor_core_unit_columns]
+                components = [[math.fsum(column[axis] * force for column, force in
+                                          zip(columns, influence['pipeOnCarrierSelectedForcesN'][frame.slice]))
+                               for influence in influences] for axis in range(6)]
+                bounds_at_anchor = [q['temperatureExcursionK'] * math.fsum(abs(v) for v in values) for values in components]
+                baseline = [math.fsum(families[family]['anchorCoreReferenceWrenchesN_Nm'][frame.name][name]['wrenchN_Nm'][axis]
+                                     for family in ['gravity', 'pressure']) for axis in range(6)]
+                anchor_influences[frame.name][name] = components
+                maximum_anchor_uniform_residual = max(maximum_anchor_uniform_residual,
+                    *(abs(q['temperatureExcursionK'] * math.fsum(values) -
+                          families['uniformThermal']['anchorCoreReferenceWrenchesN_Nm'][frame.name][name]['wrenchN_Nm'][axis])
+                      for axis, values in enumerate(components)))
+                anchor_bounds[frame.name][name] = {'referencePointMm': reference['referencePointMm'],
+                                                  'componentBoundsN_Nm': bounds_at_anchor}
+                anchor_ranges[frame.name][name] = {'referencePointMm': reference['referencePointMm'],
+                                                   'gravityPressureWrenchN_Nm': baseline,
+                                                   'minimumN_Nm': [a - b for a, b in zip(baseline, bounds_at_anchor)],
+                                                   'maximumN_Nm': [a + b for a, b in zip(baseline, bounds_at_anchor)]}
+        if maximum_anchor_uniform_residual > 1e-7:
+            raise ValueError('Anchor-core thermal influence transfer fails uniform full-solve control')
+        # Forces and moments have different units: choose and replay a separate
+        # governing component in each family. Neither vector of maxima is an
+        # attainable simultaneous six-component wrench.
+        anchor_witnesses = []
+        for kind, axes, unit in [('force', range(3), 'N'), ('moment', range(3, 6), 'Nm')]:
+            candidates = [(row['componentBoundsN_Nm'][axis], frame, name, axis)
+                          for frame, anchors in anchor_bounds.items() for name, row in anchors.items() for axis in axes]
+            bound, frame, name, axis = max(candidates, key=lambda v: v[0])
+            temperatures = [math.copysign(q['temperatureExcursionK'], value)
+                            for value in anchor_influences[frame][name][axis]]
+            pattern = {(i, j): value for (i, j, _), value in zip(thermal_terms, temperatures)}
+            thermal_witness = run(temperature=pattern)
+            loaded_witness = run(gravity=1.0, pressure=1.0, temperature=pattern)
+            attained = thermal_witness['anchorCoreReferenceWrenchesN_Nm'][frame][name]['wrenchN_Nm'][axis]
+            expected_loaded = anchor_ranges[frame][name]['gravityPressureWrenchN_Nm'][axis] + bound
+            loaded = loaded_witness['anchorCoreReferenceWrenchesN_Nm'][frame][name]['wrenchN_Nm'][axis]
+            if abs(attained - bound) > 1e-7 or abs(loaded - expected_loaded) > 1e-7:
+                raise ValueError('Independent chord-temperature anchor-core attaining witness fails its component bound')
+            anchor_witnesses.append({'kind': kind, 'frameId': frame, 'anchorId': name, 'componentIndex': axis,
+                                     'unit': unit, 'bound': bound, 'attainingChordTemperaturesK': temperatures,
+                                     'attainingThermalWitness': thermal_witness,
+                                     'gravityPressurePlusAttainingWitness': loaded_witness})
         governing = max(range(len(bounds)), key=lambda i: bounds[i])
         # Each force bound has its own sign pattern. Replay one attaining pattern
         # through the complete solve/motion path, rather than only summing receipts.
@@ -423,13 +491,19 @@ def solve_carrier_comparison(payload):
                          'excursionK': q['temperatureExcursionK'], 'chordIds': [key for _, _, key in thermal_terms],
                          'pipeOnCarrierSelectedForceComponentBoundsN': bounds,
                          'terminalSupportWrenchComponentBoundsN_Nm': terminal_bounds,
+                         'anchorCoreReferenceWrenchComponentBoundsN_Nm': anchor_bounds,
+                         'anchorCoreGravityPressureComponentRangesN_Nm': anchor_ranges,
+                         'anchorCoreAttainingWitnesses': anchor_witnesses,
+                         'maximumAnchorCoreUniformInfluenceResidualNOrNm': maximum_anchor_uniform_residual,
+                         'anchorWrenchSense': 'receiver-on-carrier reaction; carrier-on-receiver demand is its negative at the same reference point',
                          'maximumInfluencePipeClosureNOrNm': max(abs(v) for r in influences for v in r['pipeClosureN_Nm']),
                          'maximumInfluenceFreeResidualNOrNmm': max(r['maximumFreeResidualNOrNmm'] for r in influences),
                          'governingSelectedDof': list(DOFs[governing]), 'governingBoundN': bounds[governing],
                          'attainingChordTemperaturesK': [signed[i, j] for i, j, _ in thermal_terms],
                          'attainingThermalWitness': witness, 'gravityPressurePlusAttainingWitness': combined_witness,
                          'thermalBoundsAreNotOneSimultaneousWrenchState': True,
-                         'anchorEnvelopeComputed': False, 'operatingEnvelopeAccepted': False}}
+                         'anchorEnvelopeComputed': True, 'anchorEnvelopeIsReferenceRestraintOnly': True,
+                         'operatingEnvelopeAccepted': False}}
         geometry = [{'id': f.name, 'contacts': f.contacts, 'anchors': [{'id': n, 'pointMm': f.m.nodes[n]} for n, ax in f.m.fixed if ax == 0], 'knownRhsAndPlateMassKg': f.kg(), 'members': f.edges, 'plates': f.plates} for f in frames]
     return {'schema': 'had-plant-carrier-result/1', 'source': payload['source'], 'choice': choice, 'scope': 'Prospective finite-carrier comparison only. RC200 reference/core face rigid attachment laws unqualified; no actual anchor/joint/port/hanger/installed or deformed-clearance acceptance. Authored RHS sections use sharp-corner I/thin-wall J. Known stock only; collars, bolts, welds, actual shop cuts and thermal interfaces unresolved. Steel temperature0; separately recovered gravity, pressure, uniform copper temperature and independent signed chord-temperature force influences.', 'steelLaw': payload['steelLaw'], 'carrierLaw': material, 'knownRhsAndPlateMassKg': sum((f.kg() for f in frames)), 'guideDOFs': DOFs, 'supports': q['supports'], 'supportReceiverPointIsWrenchReferenceOnly': True, 'anchorMovementLaw': 'Rigid reference plates; actual RC and masonry movement/resistance unqualified', 'geometry': geometry, 'carrierNumericalVerification': {f.name: {'maximumFreeResidualNOrNmm': f.maximumFreeResidualNOrNmm, 'maximumClosureNOrNm': f.maximumClosureNOrNm} for f in frames}, 'cases': rows, 'actualAnchorsJointsAndGripQualified': False, 'installedClearanceAccepted': False, 'actualApparatusPortLawQualified': False, 'nativeHouseActionsAdopted': False, 'independentSegmentThermalEnvelopeComputed': True, 'loadFamily': 'separate gravity, uniform-source-pressure, uniform and independent signed chord copper-temperature comparisons; steel temperature0; reference attachment movements0'}
 if __name__ == '__main__':

@@ -121,6 +121,16 @@ function draw() {
   wallDrag.render()
   const steel = current?.steelPrecast
   element('steel-views').hidden = !steel
+  // Render the shared compiler's design diagnostics independently of the
+  // known-load ledger: passing elastic screens cannot conceal a stock clash.
+  const designDiagnostics = steel?.designDiagnostics ?? []
+  element('steel-design-diagnostics').hidden = !designDiagnostics.length
+  element('steel-design-diagnostics').replaceChildren(...designDiagnostics.map(issue => {
+    const item = document.createElement('li')
+    item.dataset.code = issue.code
+    item.textContent = `${issue.code}: ${issue.message}`
+    return item
+  }))
   for (const level of ['ground', 'first'] as const) {
     const image = element<HTMLImageElement>(`current-occupied-${level}`), drawing = steel?.occupied[level === 'ground' ? 'groundSvg' : 'firstSvg']
     if (drawing) image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(drawing)

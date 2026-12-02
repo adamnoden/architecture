@@ -4,6 +4,8 @@
 
 ## Decision earned
 
+The [2 December whole-cut transfer development](first-lighting-whole-cut-result.md) now replays the complete first-lighting stock through the local seating family with the raw socket, retained fittings and alternative crews. Its full-wall sleeve clearance comparison fails near the final bend; a roomward inlet trial clears that sleeve but conflicts with a retained device. Resolve the actual sleeve/lining or coordinated inlet interface next. These findings preserve the earlier local contact result and do not establish complete installation access.
+
 Develop **a desk task lamp, portable floor fill and one ordinary switched door-side wall source** for the furnished Study. Retain the simple ceiling fitting plus lamps as an equally serious fallback until task, glare and surrounding-brightness trials discriminate them. Do not mandate a panelled ceiling. For the actual central kitchen table task, retain independently supported fixed task lighting; reject a portable flex crossing occupied circulation or wet/hot work as the fallback.
 
 This recommendation concerns the present furnished Study and kitchen comparison. It does not establish that lamps alone light any room adequately. No lux, luminance, glare score, reflectance, acoustic gain or lighting energy saving is inferred from a fixture symbol.
@@ -788,3 +790,59 @@ only for drawing to1mm tolerance; the producer computes lengths and all
 clearance/pair/wall checks on the complete unreduced paths. Intermediate
 local-phase polylines are reproducible through the pure method rather than
 duplicated as hundreds of thousands of JSON lines.
+
+
+## First lighting: actual bend contacts and retained raw socket —1 December2026
+
+The same saved lighting stage now computes the **first lighting cable's local
+hand, arm and crew comparison** before the socket is dressed. It uses the
+actual complete raw socket parking path, rather than substituting a finished
+sibling. This completes that bounded geometric question; full supported
+raw-to-dressed cable transfer remains unfinished and the installation flags
+remain false. No actual hand grip, force or physical operation is accepted.
+
+The lighting entry has a90mm run, unlike the socket's115mm. Its D80 lower
+radius leaves about36.5mm straight, so the socket's50mm straight-tail contact
+is not its actual centreline contact. The new lower grip follows the lighting
+cable's own quarter-circle at−45degrees throughout seating. The palm faces
+above that bend; placing it below conflicts with the retained raw socket.
+Upper grips and the east seating grip also follow their actual cable points.
+Full30mm arm capsules are checked against fixed cases, glands, core lands,
+the retained boundary and raw sibling, alongside the authored finger/palm boxes.
+
+Keeping the former raw parking return atY2980 obstructs the low worker. The
+coordinated candidate moves the north turn2880→2920mm and return2980→3020mm,
+retaining the same cut stock and independently recomputed slack loop. The
+49.25mm return bend remains within the unchanged normal6D domain. The first
+lighting low operator moves from the socket's[1350,2750] pose to[1350,2690]mm
+with the same600mm shoulder; the whole600mm-square/1200mm-high body is charged.
+The existing600mm platform and its full standing worker are another stage,
+removed before low work. Both stages retain furniture, separate rests and the
+whole raw socket. A simultaneous crew or continuous approach is not claimed.
+
+There are81 offsets and648 contact cases. A full1mm phase allowance covers the
+nearest intermediate pose: within the explicitly checked D/H≤0.2 domain,
+implicit bow-radius differentiation bounds radius speed below0.621mm/mm and
+Hermite-contact speed below1.187mm/mm, inside the retained2mm/mm envelope.
+The minimum hand/arm reserve is9mm after settings and phase coverage; maximum
+charged reach is568.065mm against600mm. Raw/crew separation also charges the
+actual unabridged curve's error and spatial lower bound. Broad-phase boxes
+skip only provably distant path blocks; drawing-reduced polylines never
+provide these checks. The plan shows both alternative crew territories.
+
+Authored installation schema2 requires the explicit first-lighting choices;
+old/missing choices reject. The saved compiler, batch/CLI results and browser
+API receive the same new computation and view. Old parking, a downward palm,
+the former low pose, an excessive body height and coarse phase allowance are
+adverse controls; unchanged feeder routes/cut quantities, home runs, furnished
+room and kitchen remain controls. The raw receiving and raw/seated pair checks
+now derive each contributing curve's actual error instead of a fixed0.05mm
+allowance; the old allowance was conservative for the current geometry.
+
+The remaining internal task is still the continuous, independently supported
+whole-cut transfer from raw receiving into these dressed local families,
+including upstream stock/slack and actual temporary supports. Actual supplied
+sleeve, cap, gland, end protection and termination; loaded platform/support
+capacity; physical hands/forces; material admission and owner appearance
+remain the existing named detail/trial/admission duties. This continuation
+does not complete IAS-ROOM-LIGHTING or adopt an installed electrical assembly.

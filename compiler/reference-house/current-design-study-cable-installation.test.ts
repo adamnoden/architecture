@@ -50,11 +50,25 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  const seat=ins.handChecks.find(h=>h.id==='east-seat-finger-sweep')!
  const independent=seat.boxMm[0]!-a.circuit.feeders[1]!.verticesMm.at(-2)![0]!-3.3-10-a.circuit.feeders[1]!.chordErrorMm
  assert.ok(Math.abs(independent-seat.retainedLightingReserveMm)<1e-7)
+ const first=ins.firstLightingOperation
+ assert.equal(first.necessaryLocalDressingGeometry,true)
+ assert.equal(first.rawSiblingState,'whole-cut-raw-socket-park')
+ assert.equal(first.phaseCount,81);assert.equal(first.contactCount,648)
+ assert.ok(first.hands.every(h=>h.minimumReserveMm>=5&&h.maximumReachMm<=600))
+ assert.ok(first.crew.every(h=>h.contained&&h.rawSiblingReserveMm>=5&&h.ceilingReserveMm>=5))
+ const prefixSagitta=c.circuitDesign.installation.rawPark.prefixRadiusMm*(1-Math.cos(.5*Math.PI/180/2))
+ assert.equal(first.rawSiblingErrorMm,ins.rawPoses[0]!.chordErrorMm)
+ assert.ok(first.rawSiblingErrorMm>=prefixSagitta&&first.rawSiblingErrorMm<.01,'The prefix uses0.5degree steps; charge its actual curve bound plus the local bound')
+ const grip=first.hands.find(h=>h.id==='lower-bend-fingers')!,feeder=a.circuit.feeders[1]!,entry=feeder.entryMm,top=feeder.verticesMm.at(-3)![2]!-50
+ const bow=cableEntryBow(top,entry[2]!,feeder.verticesMm.at(-2)![0]!-entry[0]!,50,grip.offsetMm),centre=[feeder.verticesMm.at(-2)![0]!-bow.radiusMm!,entry[1]!,entry[2]!+bow.radiusMm!]
+ assert.ok(Math.abs(Math.hypot(grip.contactMm[0]!-centre[0]!,grip.contactMm[2]!-centre[2]!)-bow.radiusMm!)<1e-8)
+ assert.ok(grip.contactMm[0]!>entry[0]!+50,'Lighting lower contact is on its own bend, not the socket straight-tail proxy')
+ assert.match(first.crewMode,/alternative stages/)
  assert.equal(ins.qualifications.wholeRawCutStagingQualified,false)
  assert.equal(ins.qualifications.physicalAcceptance,false)
  assert.equal(a.circuit.consumedCableRenewal.newCoilFeedAndFormAccessQualified,false)
  const edit=(v:Partial<typeof c.circuitDesign.installation>)=>{const q=structuredClone(c);q.circuitDesign={...q.circuitDesign,installation:{...q.circuitDesign.installation,...v}};return run(q)}
- for(const v of [{roomwardMm:100},{carrierReleased:false},{releasedFrontIndices:[]},{capOuterMm:15},{glandBareClearRequirementMm:6},{rawCuEndLiftMm:0},{rawCuWorkOffsetXMm:0},{rawPark:{...c.circuitDesign.installation.rawPark,slackLoopRadiusMm:150}},{carrierParkXYXYMm:[1000,1500,1280,1760]},{rawPark:{...c.circuitDesign.installation.rawPark,laneScale:0}}]){
+ for(const v of [{firstLighting:{...c.circuitDesign.installation.firstLighting,lowerPalmSide:'below' as const}},{firstLighting:{...c.circuitDesign.installation.firstLighting,lowOperatorXYMm:[1350,2750]}},{firstLighting:{...c.circuitDesign.installation.firstLighting,lowBodyHeightMm:3200}},{rawPark:{...c.circuitDesign.installation.rawPark,northTurnYMm:2880,returnYMm:2980}},{phaseStepMm:10},{roomwardMm:100},{carrierReleased:false},{releasedFrontIndices:[]},{capOuterMm:15},{glandBareClearRequirementMm:6},{rawCuEndLiftMm:0},{rawCuWorkOffsetXMm:0},{rawPark:{...c.circuitDesign.installation.rawPark,slackLoopRadiusMm:150}},{carrierParkXYXYMm:[1000,1500,1280,1760]},{rawPark:{...c.circuitDesign.installation.rawPark,laneScale:0}}]){
   const bad=edit(v)
   assert.ok(bad.circuit.installation.issues.length>0,JSON.stringify(v))
   assert.notEqual(bad.circuit.installation.designDigest,ins.designDigest)
@@ -94,6 +108,10 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  const formerBores=run(former).circuit.installation
  assert.ok(formerBores.sourceSupported&&formerBores.rawPoses.some(p=>p.furnitureChecks.some(v=>v.id==='service-utility-electricalStation'&&v.reserveMm<5)))
  assert.deepEqual(run(former).circuit.homeRuns,a.circuit.homeRuns)
+ const oldInstallation=structuredClone(c);oldInstallation.circuitDesign={...oldInstallation.circuitDesign,installation:{...oldInstallation.circuitDesign.installation,schema:'ias-study-cable-installation/1' as never}}
+ assert.throws(()=>run(oldInstallation),/IAS_CABLE_INSTALLATION_INPUT_REQUIRED/)
+ const missingFirst=structuredClone(c);delete (missingFirst.circuitDesign.installation as unknown as Record<string,unknown>).firstLighting
+ assert.throws(()=>run(missingFirst),/IAS_FIRST_LIGHTING_HAND_INPUT_REQUIRED/)
  const fourth=structuredClone(c);fourth.circuitDesign={...fourth.circuitDesign,spineYMm:2450,spinePitchMm:40}
  const unsupported=run(fourth).circuit.installation
  assert.equal(unsupported.sourceSupported,false,'The Utility north-wall fourth crossing must withhold this three-bore method')

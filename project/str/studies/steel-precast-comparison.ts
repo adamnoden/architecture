@@ -10,6 +10,14 @@ const baseline = await compile.steelPrecastCase(request.comparison)
 const variant = (changes: Partial<typeof request.comparison.settings>) => compile.steelPrecastCase({ ...request.comparison,
   settings: { ...request.comparison.settings, ...changes } })
 const eastNs = await variant({ caseId: 'east-ns-uncapped-long-25-camber', serviceSpineSupport: 'masonry-ns-east', camberReserveMm: 25 })
+const rearEndPlate = await variant({ caseId: 'rear-endplate-long-ns-candidate', schema: 'str-steel-precast-settings/9',
+  serviceSpineSupport: 'masonry-ns-east', camberReserveMm: 25, rearEndPlate: JSON.parse(readFileSync(new URL('rear-endplate-inputs.json', import.meta.url), 'utf8')) })
+assert.ok(rearEndPlate.rearEndPlate?.geometryScreen)
+assert.equal(rearEndPlate.rearCommonBearing.steelStockClash, false)
+assert.ok(rearEndPlate.rearCommonBearing.planFootprintScreen)
+assert.deepEqual(rearEndPlate.precastFloor, eastNs.precastFloor)
+assert.deepEqual(rearEndPlate.geometry, eastNs.geometry)
+assert.ok(rearEndPlate.wholeFloorGravity.status === 'computed-boundary-ledger' && rearEndPlate.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
 const eastSplit = await variant({ caseId: 'east-ns-transverse-arch-cap', serviceSpineSupport: 'masonry-ns-east-split' })
 assert.equal(eastNs.precastFloor.units.length, 41)
 assert.equal(eastSplit.precastFloor.units.length, 43)
@@ -105,6 +113,9 @@ const outcome = (r: typeof baseline) => ({ caseId: r.caseId, section: r.section,
 const { drawings, ...record } = baseline
 const withoutDrawings = (r: typeof baseline) => { const { drawings, ...record } = r; return record }
 const outputs = new Map([
+  ['steel-precast-rear-endplate.json', JSON.stringify(withoutDrawings(rearEndPlate), null, 2) + '\n'],
+  ['steel-precast-rear-endplate.svg', renderDrawingSceneV2Svg(rearEndPlate.drawings.rearJoint!)],
+  ['steel-precast-rear-endplate-units.svg', renderDrawingSceneV2Svg(rearEndPlate.drawings.units)],
   ['steel-precast-ground-cut.json', JSON.stringify({ schema: 'str-steel-ground-cut-witness/1', source: ground.source,
     caseId: ground.caseId, numericalPresentation: { derivedDisplayDecimalPlaces: 8, solverChecksUseUnroundedValues: true, unroundedEquilibriumCheckToleranceKnKnm: 1e-7 },
     result: ground.groundCut, controls: { floorAndBeamsUnchangedByGroundCut: true } },

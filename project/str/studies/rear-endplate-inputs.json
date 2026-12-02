@@ -1,0 +1,22 @@
+{
+  "schema": "str-rear-endplate-settings/1",
+  "plateThicknessMm": 10,
+  "plateWidthMm": 260,
+  "parentPlateWidthMm": 320,
+  "parentSeatLengthMm": 120,
+  "plateHeightMm": 259.6,
+  "steelDensityKgM3": 7850,
+  "holeDiameterMm": 22,
+  "boltColumnOffsetsMm": [
+    -90,
+    50
+  ],
+  "boltRowsBelowTopMm": [
+    80,
+    180
+  ],
+  "requiredHoleEdgeMm": 20,
+  "requiredToolRadiusMm": 20,
+  "requiredHoleClearSpacingMm": 25,
+  "requiredRemainingSeatMm": 75
+}

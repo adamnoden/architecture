@@ -28,6 +28,16 @@ export interface GravityPad {
     readonly rectXYXYMm: readonly number[]; readonly beamContactXYXYMm: readonly number[]; readonly sourcePlanGeometryScreen: boolean
     readonly coreWallId?: string }
 }
+/** An explicit physical joint supplies a load path, never connection capacity.
+ * Floor replacement is bounded to an increasing child-end-1 -> parent-start
+ * gap on the same longitudinal receiver. Other topologies fail closed. */
+export interface GravityJoint {
+  readonly childId: string; readonly end: 0 | 1; readonly parentId: string
+  readonly transferAtXYMm: XY; readonly floorReceiverId: string
+  readonly jointIntervalMm: readonly [number, number]
+  readonly plateTopContactXYXYMm: readonly number[]
+  readonly plates: readonly { readonly id: string; readonly permanentKn: number; readonly atXYMm: XY }[]
+}
 const EPS = 1e-7
 const total = (rows: readonly { permanentKn: number; variableKn: number; atXYMm: XY }[]) => ({
   permanentKn: rows.reduce((v, r) => v + r.permanentKn, 0), variableKn: rows.reduce((v, r) => v + r.variableKn, 0),
@@ -64,7 +74,7 @@ export function auditWholeFloorGravity(origins: readonly GravityOrigin[], cuts: 
  * Existing component wall/roof proxy loads and aggregate reactions are not
  * physical roots here. Each root retains its identity through named transfers. */
 export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: Floor,
-  beams: readonly GravityBeam[], pads: readonly GravityPad[] = []) {
+  beams: readonly GravityBeam[], pads: readonly GravityPad[] = [], joints: readonly GravityJoint[] = []) {
   if (s.serviceSpineSupport !== 'masonry-ns-east') return { status: 'unsupported' as const,
     diagnostic: 'Whole-floor boundary currently supports the long-NS masonry-spine arrangement only', completeHouseProof: false as const }
   const upper = calculateWholeInternalUpperWallLoads(g, s, floor)
@@ -83,6 +93,39 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   const inbox = new Map<string, Action[]>()
   const axis = (b: GravityBeam) => b.a[0] === b.b[0] ? 1 : 0
   const centre = (a: XY, b: XY): XY => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]
+  const jointKey = (j: GravityJoint) => `${j.childId}/end-${j.end}->${j.parentId}`
+  const finiteXY = (p: readonly number[]) => p.length === 2 && p.every(Number.isFinite)
+  const jointEnds = new Set<string>(), plateIds = new Set<string>()
+  for (const j of joints) {
+    const child = byBeam.get(j.childId), parent = byBeam.get(j.parentId)
+    const receiver = floor.topology.supports.find(p => p.id === j.floorReceiverId)
+    if (!child || !parent || child === parent || !receiver || j.end !== 1
+      || jointEnds.has(`${j.childId}/${j.end}`) || !finiteXY(j.transferAtXYMm)
+      || !finiteRect(j.plateTopContactXYXYMm) || j.jointIntervalMm.length !== 2
+      || !j.jointIntervalMm.every(Number.isFinite) || j.jointIntervalMm[0] >= j.jointIntervalMm[1]
+      || !Array.isArray(j.plates) || !j.plates.length) throw new TypeError('Invalid explicit gravity joint')
+    jointEnds.add(`${j.childId}/${j.end}`)
+    const n = axis(child), c = 1 - n
+    const contact = j.plateTopContactXYXYMm, target = j.transferAtXYMm
+    if (axis(parent) !== n || child.a[c] !== child.b[c] || parent.a[c] !== parent.b[c]
+      || (receiver.axis === 'x' ? 1 : 0) !== n || child.floorReceiverId !== j.floorReceiverId
+      || child.supportPositionsMm.length !== 2 || Math.abs(child.supportPositionsMm[1] - child.spanMm) > EPS
+      || Math.abs(child.b[n] - j.jointIntervalMm[0]) > EPS || Math.abs(parent.a[n] - j.jointIntervalMm[1]) > EPS
+      || Math.abs(target[n] - j.jointIntervalMm[1]) > EPS || Math.abs(target[c] - parent.a[c]) > parent.section.widthMm / 2 + EPS
+      || Math.abs(contact[n] - j.jointIntervalMm[0]) > EPS || Math.abs(contact[n + 2] - j.jointIntervalMm[1]) > EPS
+      || !containsPoint(contact, child.b) || !containsPoint(contact, target)
+      || joints.some(other => other !== j && other.floorReceiverId === j.floorReceiverId
+        && j.jointIntervalMm[0] < other.jointIntervalMm[1] && j.jointIntervalMm[1] > other.jointIntervalMm[0])) {
+      throw new TypeError(`Unsupported finite gravity-joint geometry ${jointKey(j)}`)
+    }
+    for (const plate of j.plates) {
+      if (typeof plate.id !== 'string' || !plate.id.trim() || plateIds.has(plate.id)
+        || !Number.isFinite(plate.permanentKn) || plate.permanentKn <= 0 || !finiteXY(plate.atXYMm)
+        || !containsPoint(contact, plate.atXYMm)) throw new TypeError(`Invalid physical joint plate ${jointKey(j)}`)
+      plateIds.add(plate.id)
+    }
+    diagnostics.add(`JOINT_LOCAL_RESISTANCE_UNPROVED/${jointKey(j)}`)
+  }
   const origin = (id: string, kind: string, permanentKn: number, variableKn: number, atXYMm: XY, basis: string) => {
     if (origins.some(v => v.id === id) || ![permanentKn, variableKn, ...atXYMm].every(Number.isFinite)) throw new Error(`Invalid/duplicate physical origin ${id}`)
     origins.push({ id, kind, permanentKn, variableKn, atXYMm, basis }); return id
@@ -109,12 +152,25 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     projectedA[c] = projectedB[c] = b.a[c]
     inbox.set(id, [...(inbox.get(id) ?? []), { ...a, a: projectedA, b: projectedB }])
   }
+  const jointTransfer = (j: GravityJoint, a: Action, use: string) => {
+    const from = centre(a.a, a.b), to = j.transferAtXYMm
+    const delta = [0, 1].map(k => (from[k] - to[k]) / 1000)
+    if (delta.some(v => Math.abs(v) > 1e-12)) couples.push({ originId: a.originId,
+      interfaceId: `${jointKey(j)}/${use}-offset`, permanentFirstMomentsKnm: delta.map(v => v * a.permanentKn),
+      variableFirstMomentsKnm: delta.map(v => v * a.variableKn) })
+    intoBeam(j.parentId, { ...a, a: to, b: to })
+  }
   const support = (id: string, a: Action) => {
     const p = floor.topology.supports.find(v => v.id === id)
     if (!p) { cut(a, `missing-floor-support/${id}`, false); return }
     const n = p.axis === 'x' ? 1 : 0, c = 1 - n
     const lo = Math.min(a.a[n], a.b[n]), hi = Math.max(a.a[n], a.b[n])
+    const receiverJoints = joints.filter(j => j.floorReceiverId === id)
     const receivers = beams.filter(b => b.floorReceiverId === id).map(b => ({ id: b.id, lo: b.a[n], hi: b.b[n] }))
+    for (const j of receiverJoints) {
+      const parent = byBeam.get(j.parentId)!
+      receivers.push({ id: parent.id, lo: j.jointIntervalMm[1], hi: Math.min(parent.b[n], p.extentMm[1]) })
+    }
     if (id === 'service-spine-wall') {
       const bath = byBeam.get('bath-north')
       if (bath) receivers.push({ id: bath.id, lo: bath.a[1] - bath.section.widthMm / 2, hi: bath.a[1] + bath.section.widthMm / 2 })
@@ -122,7 +178,16 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     const emit = (from: number, to: number, fraction: number) => {
       const aa: [number, number] = [...a.a], bb: [number, number] = [...a.b]; aa[n] = from; bb[n] = to
       const row = { ...a, a: aa, b: bb, permanentKn: a.permanentKn * fraction, variableKn: a.variableKn * fraction }
-      const mid = (from + to) / 2, matches = receivers.filter(v => mid >= v.lo - EPS && mid <= v.hi + EPS)
+      const mid = (from + to) / 2
+      const gap = receiverJoints.find(j => from >= j.jointIntervalMm[0] - EPS && to <= j.jointIntervalMm[1] + EPS
+        && mid > j.jointIntervalMm[0] && mid < j.jointIntervalMm[1])
+      if (gap) {
+        if (containsPoint(gap.plateTopContactXYXYMm, aa) && containsPoint(gap.plateTopContactXYXYMm, bb)) {
+          jointTransfer(gap, row, 'floor-top-contact'); return
+        }
+        cut(row, `outside-joint-top-contact/${jointKey(gap)}`, false); return
+      }
+      const matches = receivers.filter(v => mid >= v.lo - EPS && mid <= v.hi + EPS)
       if (matches.length > 1) { cut(row, `ambiguous-beam-contact/${id}`, false); return }
       if (matches.length === 1) { intoBeam(matches[0].id, row); return }
       const located = p.material === 'masonry' && from >= p.extentMm[0] - EPS && to <= p.extentMm[1] + EPS
@@ -131,7 +196,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     }
     if (hi - lo <= EPS) emit(lo, hi, 1)
     else {
-      const stops = [...new Set([lo, hi, ...receivers.flatMap(v => [v.lo, v.hi]), ...p.openingsMm.flatMap(v => [...v])]
+      const stops = [...new Set([lo, hi, ...receivers.flatMap(v => [v.lo, v.hi]), ...receiverJoints.flatMap(j => [...j.jointIntervalMm]), ...p.openingsMm.flatMap(v => [...v])]
         .filter(v => v >= lo && v <= hi))].sort((a, b) => a - b)
       for (let i = 0; i < stops.length - 1; i++) emit(stops[i], stops[i + 1], (stops[i + 1] - stops[i]) / (hi - lo))
     }
@@ -213,6 +278,11 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       centre(b.a, b.b), 'Physical member span and authored section mass once')
     intoBeam(b.id, { originId: id, a: b.a, b: b.b, permanentKn: origins.at(-1)!.permanentKn, variableKn: 0 })
   }
+  for (const j of joints) for (const plate of j.plates) {
+    const id = origin(`joint-plate/${plate.id}`, 'joint-plate-selfweight', plate.permanentKn, 0, plate.atXYMm,
+      'Actual authored plate mass at its own plan centroid; connection resistance remains unqualified')
+    jointTransfer(j, { originId: id, a: plate.atXYMm, b: plate.atXYMm, permanentKn: plate.permanentKn, variableKn: 0 }, 'plate-selfweight')
+  }
   const st = g.stair, sc = s.stairConstruction, stairAxis = st.footprintXYWHMm[0] + st.footprintXYWHMm[2] + s.stairBeamOffsetFromVoidMm
   const [headerY, midY] = st.bearingAxesYMm, westX = g.floorEnvelopeXYXYMm[0]
   const run = midY - headerY, rise = (s.firstFflMm - g.referenceGroundFflMm) / st.risers
@@ -250,6 +320,8 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   }
   // Stable scheme connections, not parsed descriptions or nearest-member rules.
   const parent = (id: string, end: number): string | null => {
+    const joint = joints.find(j => j.childId === id && j.end === end)
+    if (joint) return joint.parentId
     if (id === 'stair-upper-header') return end === 0 ? 'stair-west-upper-lintel' : 'stair-east-south'
     if (id === 'study-north-cap' && end === 1) return 'stair-east-south'
     if (id === 'bath-north' && end === 1) return byBeam.has('east-arch-lintel') ? 'east-arch-lintel' : null
@@ -265,7 +337,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     state.set(id, 2); ordered.push(id)
   }
   beams.forEach(b => visit(b.id))
-  const beamTransfers: Array<{ id: string; originIds: string[]; loads: Action[]; permanent: ReturnType<typeof signedSimpleBeamStatics>['summary']; variable: ReturnType<typeof signedSimpleBeamStatics>['summary']; ultimate: ReturnType<typeof signedSimpleBeamStatics>['summary']; elastic: { service: ReturnType<typeof signedElasticBeamResponse>; ultimate: ReturnType<typeof signedElasticBeamResponse>; elasticStressMpa: number; elasticYieldComparatorMpa: number; serviceDeflectionComparatorMm: number; exceedsEitherKnownLoadComparator: boolean; fullMemberAcceptance: false; supportSettlementIncluded: false; torsionAndConnectionResistanceAccepted: false; deflectionBasis: string } }> = []
+  const beamTransfers: Array<{ id: string; originIds: string[]; loads: Action[]; permanent: ReturnType<typeof signedSimpleBeamStatics>['summary']; variable: ReturnType<typeof signedSimpleBeamStatics>['summary']; ultimate: ReturnType<typeof signedSimpleBeamStatics>['summary']; elastic: { service: ReturnType<typeof signedElasticBeamResponse>; ultimate: ReturnType<typeof signedElasticBeamResponse>; elasticStressMpa: number; elasticYieldComparatorMpa: number; serviceDeflectionComparatorMm: number; exceedsEitherKnownLoadComparator: boolean; fullMemberAcceptance: false; supportSettlementIncluded: false; torsionAndConnectionResistanceAccepted: false; deflectionBasis: string; jointInterfaceCouplesIncluded: false; jointForceOnlyComparison: boolean } }> = []
   for (const id of ordered) {
     const b = byBeam.get(id)!, n = axis(b), rows = inbox.get(id) ?? []
     const analysed = (actions: Action[], field: 'permanentKn' | 'variableKn', factor = 1) => signedSimpleBeamStatics(b.spanMm,
@@ -286,14 +358,22 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       ultimate: analysed(rows.map(a => ({ ...a, permanentKn: s.permanentFactor * a.permanentKn + s.variableFactor * a.variableKn })), 'permanentKn'),
       elastic: { service, ultimate, elasticStressMpa, elasticYieldComparatorMpa: s.steelYieldMpa, serviceDeflectionComparatorMm,
         exceedsEitherKnownLoadComparator: elasticStressMpa > s.steelYieldMpa || service.maximumDeflectionMm > serviceDeflectionComparatorMm, fullMemberAcceptance: false, supportSettlementIncluded: false, torsionAndConnectionResistanceAccepted: false,
-        deflectionBasis: 'Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility' } })
+        jointInterfaceCouplesIncluded: false, jointForceOnlyComparison: joints.some(j => j.childId === id || j.parentId === id),
+        deflectionBasis: joints.some(j => j.childId === id || j.parentId === id)
+          ? 'Force-only relative bending on two fixed-height bilateral ideal seats. Exported joint offset couples, joint stiffness and support movement are excluded; no complete joint/member demand.'
+          : 'Relative bending on two fixed-height bilateral ideal seats; no support movement or connection flexibility' } })
     for (const originId of ids) {
       const own = rows.filter(r => r.originId === originId), gg = analysed(own, 'permanentKn'), qq = analysed(own, 'variableKn')
       for (const end of [0, 1]) {
         const at: [number, number] = [...b.a]; at[n] += b.supportPositionsMm[end]
         const action = { originId, a: at, b: at, permanentKn: gg.reactionsKn[end], variableKn: qq.reactionsKn[end] }
         const next = parent(id, end)
-        if (next) { intoBeam(next, action); continue }
+        if (next) {
+          const joint = joints.find(j => j.childId === id && j.end === end)
+          if (joint) jointTransfer(joint, action, 'child-end')
+          else intoBeam(next, action)
+          continue
+        }
         const padMatches = pads.filter(p => p.receiver?.memberId === id && p.receiver.end === end)
         if (padMatches.length === 1) {
           const pad = padMatches[0], r = pad.receiver!, c = r.beamContactXYXYMm
@@ -339,6 +419,8 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   const audit = auditWholeFloorGravity(origins, cuts, couples)
   const obligations = [
     ...upper.footprintDiagnostics,
+    ...joints.map(j => ({ code: 'STR_GRAVITY_JOINT_LOCAL_RESISTANCE_REQUIRED', objectId: `steel/${j.childId}`,
+      interfaceId: jointKey(j), message: `The physical top contact and force path at ${jointKey(j)} are represented. Plates, welds/bolts, local flange/web, eccentric transfer, moment/restraint and installation resistance remain unqualified.` })),
     ...beamTransfers.filter(b => b.elastic.exceedsEitherKnownLoadComparator).map(b => ({ code: 'STR_KNOWN_GRAVITY_ELASTIC_COMPARATOR_EXCEEDED',
       objectId: `steel/${b.id}`, interfaceId: b.id, message: `The known-load bending/deflection comparison is exceeded at ${b.id}; this member needs redesign before adding excluded actions.` })),
     ...beamTransfers.filter(b => [...b.elastic.service.reactionsKn, ...b.elastic.ultimate.reactionsKn].some(v => v < -EPS)).map(b => ({
@@ -355,6 +437,8 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   return { schema: 'str-whole-floor-known-gravity-boundary/1' as const, status: 'computed-boundary-ledger' as const,
     scope: 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
     origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit,
+    ...(joints.length ? { explicitJointInterfaces: joints.map(j => ({ ...j,
+      localResistanceAccepted: false as const, jointMomentCapacityAccepted: false as const })) } : {}),
     unresolvedReceiverIds: [...new Set(cuts.filter(r => r.status === 'unlocated-cut').map(r => r.receiverId))],
     excludedInventory: ['FIRST exterior/court enclosure and roof cut actions', 'unquantified bearing beds, ties, core fills, fire encasement and unspecified pads',
       'permanent service/fixture loads beyond the authored finish budget', 'lower masonry/arch and foundation selfweight'],

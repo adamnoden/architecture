@@ -257,6 +257,14 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const { runInletRouteCase } = await import('./inlet-route.js')
       return runInletRouteCase(resolved, input)
     },
+    readPlantCarrierCase: async () => {
+      const {readCurrentPlantCarrierCase}=await import('./inlet-plant-carrier.js')
+      return readCurrentPlantCarrierCase(resolved)
+    },
+    plantCarrierCase: async (input:unknown,inletCase?:unknown,ground?:ReturnType<typeof runGroundSectionCase>,profile?:ReturnType<typeof runHouseVerticalProfileCase>) => {
+      const {runCurrentPlantCarrierCase}=await import('./inlet-plant-carrier.js')
+      return runCurrentPlantCarrierCase(resolved,input,inletCase,ground,profile)
+    },
     readInletSourceEnvelopeCase: async () => {
       const { readInletSourceEnvelopeCase } = await import('./inlet-source-envelope.js')
       return readInletSourceEnvelopeCase(resolved)

@@ -1,3 +1,4 @@
+import {admitPlantCarrierChoice} from './inlet-plant-carrier-choice.js'
 import {readCurrentFiniteJointSettings} from './structural-current-finite-joint-settings.js'
 import {admitStoreDrainChoice} from './inlet-store-drain-choice.js'
 import {readLowerMasonrySettings} from './structural-lower-masonry-settings.js'
@@ -29,6 +30,7 @@ export interface EngineeringTicket {
   readonly requestId: string
   readonly documentJson: string
 }
+export const editablePlantCarrierId='HAD/plant-pipe-carriers'
 export const editableStoreDrainId='HAD/store-factory-lowpoint-drain'
 export const editableStoreDrainFields=['restrictionMaximumBoreMm','maximumCompleteDryCargoKg','cargoResidualBudgetKg','retainedBlankWidthMm','maximumPickupAboveLowPointMm'] as const
 export const editablePlantRoomId='HAD/plant-wet-floor-threshold-successor'
@@ -119,6 +121,12 @@ export function applyEngineeringEdit(state: EngineeringEditorState, transaction:
       if (!state.document.stages.roofPitch) throw new TypeError('The document has no roof-pitch stage')
       if (operation.pitchDeg === state.document.stages.roofPitch.pitchDeg) return { status: 'applied', state }
       stages = { ...state.document.stages, roofPitch: { pitchDeg: operation.pitchDeg } }
+    } else if(record(operation)&&operation.kind==='replace-plant-carrier-choice'){
+      const current=state.document.stages.plantCarrier
+      if(transaction.units!=='mm'||!exact(operation,['kind','assemblyId','choice'])||operation.assemblyId!==editablePlantCarrierId||!record(current)||!record(state.document.stages.inletSourceEnvelope))throw TypeError('Complete saved Plant carrier and inlet stages required')
+      const choice=admitPlantCarrierChoice(operation.choice)
+      if(finiteJson(current.choice)===finiteJson(choice))return{status:'applied',state}
+      stages={...state.document.stages,plantCarrier:{choice}}
     } else if(record(operation)&&operation.kind==='set-store-drain-field'){
       const current=state.document.stages.inletSourceEnvelope
       if(!exact(operation,['kind','assemblyId','inputId','value'])||operation.assemblyId!==editableStoreDrainId||!record(current)||!record(current.storeDrain)||(typeof operation.inputId!=='string')||!(editableStoreDrainFields as readonly string[]).includes(operation.inputId)||typeof operation.value!=='number'||!Number.isFinite(operation.value)||transaction.units!==(operation.inputId.endsWith('Kg')?'kg':'mm'))throw new TypeError('Unsupported complete saved factory drain edit')
