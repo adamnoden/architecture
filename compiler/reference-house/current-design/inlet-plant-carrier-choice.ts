@@ -1,4 +1,5 @@
 /** Complete authored finite-carrier choices; derived geometry and passes are never inputs. */
+import {admitGWallJointChoice,type GWallJointChoice} from './inlet-plant-G-wall-joint-choice.js'
 const fields = ['schema','sourceGuideXMm','upperStoreGuideXMm','lowerStoreGuideZMm','treeTipOffsetMm','lowerPostReleaseZMm','clearanceTargetMm','sectionsMm','dimensionsMm','hangerLaw'] as const
 const dimensions = ['collarAxialWidth','collarLoadOffset','wallPlate','hangerPlate','lowerHeadPlate','plateThickness','lowerJointPlate','lowerPostOffsetX','lowerPostOffsetY','lowerBraceOffsetX','lowerBraceOffsetY','hangerHalfSpread','hangerKneeRise','railKneeOffset','railBraceRise','backingToolSize','backingToolStandOff','lowerReleaseToolSize'] as const
 const keys=(v:unknown,k:readonly string[]):v is Record<string,unknown>=>!!v&&typeof v==='object'&&!Array.isArray(v)&&Object.keys(v).sort().join(',')===[...k].sort().join(',')
@@ -12,14 +13,16 @@ interface PlantCarrierGeometryChoice {
 }
 export type PlantCarrierChoice=PlantCarrierGeometryChoice&(
  {readonly schema:'had-plant-carrier-choice/1'}|
- {readonly schema:'had-plant-carrier-choice/2';readonly referenceGuideLaw:'G-Z-seized'})
+ {readonly schema:'had-plant-carrier-choice/2';readonly referenceGuideLaw:'G-Z-seized'}|
+ {readonly schema:'had-plant-carrier-choice/3';readonly referenceGuideLaw:'G-Z-seized';readonly wallJoint:GWallJointChoice})
 export function admitPlantCarrierChoice(value:unknown):PlantCarrierChoice {
- const version2=!!value&&typeof value==='object'&&!Array.isArray(value)&&(value as Record<string,unknown>).schema==='had-plant-carrier-choice/2'
- if(!keys(value,version2?[...fields,'referenceGuideLaw']:fields)||(version2?value.referenceGuideLaw!=='G-Z-seized':value.schema!=='had-plant-carrier-choice/1')||value.hangerLaw!=='braced-rhs'
+ const schema=!!value&&typeof value==='object'&&!Array.isArray(value)?(value as Record<string,unknown>).schema:null,version3=schema==='had-plant-carrier-choice/3',advanced=version3||schema==='had-plant-carrier-choice/2'
+ if(!keys(value,version3?[...fields,'referenceGuideLaw','wallJoint']:advanced?[...fields,'referenceGuideLaw']:fields)||(advanced?value.referenceGuideLaw!=='G-Z-seized':value.schema!=='had-plant-carrier-choice/1')||value.hangerLaw!=='braced-rhs'
   ||fields.filter(k=>!['schema','hangerLaw','sectionsMm','dimensionsMm'].includes(k)).some(k=>!positive(value[k]))
   ||!keys(value.sectionsMm,['post','brace'])||Object.values(value.sectionsMm).some(v=>!Array.isArray(v)||v.length!==2||!v.every(positive)||v[0]<=2*v[1])
   ||!keys(value.dimensionsMm,dimensions)||!Object.values(value.dimensionsMm).every(positive))throw TypeError('Complete positive finite Plant carrier choice required; unbraced rods and derived fields are unsupported')
  const c=value as unknown as PlantCarrierChoice
+ if(c.schema==='had-plant-carrier-choice/3')admitGWallJointChoice(c.wallJoint)
  if(c.clearanceTargetMm<5||c.dimensionsMm.collarAxialWidth<c.sectionsMm.post[0]||c.dimensionsMm.hangerKneeRise<=c.dimensionsMm.collarLoadOffset)throw RangeError('Finite Plant carrier choices exceed the declared collar/clearance domain')
  return structuredClone(c)
 }

@@ -20,6 +20,16 @@ export function plantCarrierGSeizureRequest(control:ReturnType<typeof readPlantC
  const {source,...base}=control,payload={...base,choice:admitPlantCarrierChoice({...base.choice,schema:'had-plant-carrier-choice/2',referenceGuideLaw:'G-Z-seized'})}
  return {...payload,source:{...source,mechanicsInputDigest:sha256SemanticFingerprint(payload)}}
 }
+/** The same seized source cut drives a local component; no global adoption. */
+export function plantCarrierGJointRequest(control:ReturnType<typeof readPlantCarrierRequest>){
+ const {source,...base}=plantCarrierGSeizureRequest(control),payload={...base,choice:admitPlantCarrierChoice({...base.choice,schema:'had-plant-carrier-choice/3',wallJoint:JSON.parse(readFileSync(new URL('inlet-plant-G-wall-joint-choice.json',import.meta.url),'utf8'))})}
+ return {...payload,source:{...source,mechanicsInputDigest:sha256SemanticFingerprint(payload)}}
+}
+export function producePlantCarrierGJointCase(check=false){
+ const result=runPlantCarrierCase(plantCarrierGJointRequest(readPlantCarrierRequest()))
+ for(const [name,output]of[['inlet-plant-G-wall-joint.results.json',JSON.stringify(result,null,2)+'\n'],['inlet-plant-G-wall-joint.svg',result.wallJointDevelopment.reviewSvg]]){const path=new URL(name,import.meta.url);if(check){if(readFileSync(path,'utf8')!==output)throw Error('Stale conditional Plant G wall-joint component '+name)}else writeFileSync(path,output)}
+ return result
+}
 export function producePlantCarrierGSeizureCase(check=false){
  const control=readPlantCarrierRequest(),request=plantCarrierGSeizureRequest(control),result=runPlantCarrierCase(request)
  const output=JSON.stringify(result,null,2)+'\n',path=new URL('inlet-plant-G-seizure.results.json',import.meta.url)
@@ -34,4 +44,5 @@ export function producePlantCarrierCase(check=false){
 if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]){
  producePlantCarrierCase(process.argv.includes('--check'))
  producePlantCarrierGSeizureCase(process.argv.includes('--check'))
+ producePlantCarrierGJointCase(process.argv.includes('--check'))
 }
