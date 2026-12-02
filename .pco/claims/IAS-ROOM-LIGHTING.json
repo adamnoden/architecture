@@ -9,8 +9,8 @@
     "label": "zerg-20261202-lighting"
   },
   "claimedAt": "2026-12-02T13:33:49.899Z",
-  "heartbeatAt": "2026-12-02T15:17:21.757Z",
-  "expiresAt": "2026-12-02T17:17:21.757Z",
+  "heartbeatAt": "2026-12-02T17:06:55.477Z",
+  "expiresAt": "2026-12-02T17:51:55.477Z",
   "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
@@ -36,8 +36,8 @@
   },
   "pr": 1648,
   "checkpoint": {
-    "evidence": "PR1647 merged ff0aa80461a35ab71745c79def1910d5f38195b2 after all 17 workflows and hosted canonical IAS preflight at 15:53:46Z. Successor PR1648 at 37bd3437201aecc3a29671c26d4b91c36dc774c5 preserves tested tree bfcf96f7928ea6610efde295d2ada45bb82b1563 and native IAS source 38eb9a96f7bc08eeee92e871a3092d5f190c8c38. IAS 9 focused tests, TypeScript, strict producers and source audit0 passed before executor loss; actual authored design/stages unchanged.",
-    "next": "Observe exact PR1648 head full CI, independently verify fresh hosted canonical IAS merge-check, then coordinate expected-head merge. Prior recovery branch work/zerg-recovery-20261202 and merged PR1647 retain provenance.",
-    "blocker": "Executor unavailable; exact successor full CI and fresh canonical publication preflight not yet earned. Profile remains an optional unadopted geometry comparison; installed, material, support, electrical and owner acceptance remain false."
+    "evidence": "PR1648 head37bd3437201aecc3a29671c26d4b91c36dc774c5 retains tested treebfcf96f7. IAS9 tests, strict producers, TypeScript and source audit0 passed; 16/17 hosted workflows green. Profile limits and actual publication pages reviewed; actual design/stages unchanged.",
+    "next": "Observe exact-head full health, audit fresh hosted canonical IAS merge-check and coordinate expected-head merge; then verified provenance cleanup and handoff.",
+    "blocker": "Executor unavailable; full health and fresh final preflight remain. Optional profile is unadopted; physical/material/support/electrical/owner acceptance remains false."
   }
 }
