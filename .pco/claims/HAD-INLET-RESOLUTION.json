@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T13:33:41.942Z",
-  "heartbeatAt": "2026-12-02T13:41:09.647Z",
-  "expiresAt": "2026-12-02T14:26:09.647Z",
+  "heartbeatAt": "2026-12-02T13:52:13.381Z",
+  "expiresAt": "2026-12-02T14:37:13.381Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "Recovery PR1647 head2e0613a2 preserves combined ddda60; own HAD 8 focused integration/native tests passed on ddda60 in164.75s. Local unpublished reference anchor thermal extension passes7 native controls; not included in recovery PR.",
-    "next": "Observe exact recovery-head CI, perform own canonical publication preflight when root requests; publish separate anchor continuation only after recovery merge and validation",
-    "blocker": "Recovery CI/preflight pending; actual receiver, installed, material and owner acceptance remain open"
+    "evidence": "PR1647/head2e0613a2 preserves reviewed recovery; own HAD8 tests passed. Local unpublished anchor continuation30fc6ab9 passed8 saved/native/API/CLI tests168.18s, native7 independent controls, typecheck, strict producer/source audit and cold unit/sign review; no new installed acceptance.",
+    "next": "On root request run fresh own canonical publication preflight on final validated recovery head; after its merge integrate/publish separate validated anchor continuation",
+    "blocker": "Recovery exact-head CI/preflight pending; anchor continuation intentionally unpublished until recovery merge"
   }
 }
