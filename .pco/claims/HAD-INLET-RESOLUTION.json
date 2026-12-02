@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T13:33:41.942Z",
-  "heartbeatAt": "2026-12-02T15:51:23.122Z",
-  "expiresAt": "2026-12-02T17:51:23.122Z",
+  "heartbeatAt": "2026-12-02T17:20:54.484Z",
+  "expiresAt": "2026-12-02T18:05:54.484Z",
   "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
