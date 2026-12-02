@@ -18,15 +18,6 @@ assert.ok(rearEndPlate.rearCommonBearing.planFootprintScreen)
 assert.deepEqual(rearEndPlate.precastFloor, eastNs.precastFloor)
 assert.deepEqual(rearEndPlate.geometry, eastNs.geometry)
 assert.ok(rearEndPlate.wholeFloorGravity.status === 'computed-boundary-ledger' && rearEndPlate.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
-const wallTermination = await variant({ ...rearEndPlate.settings, caseId: 'rear-endplate-terminated-upper-walls',
-  upperWallEdits: JSON.parse(readFileSync(new URL('upper-wall-termination-inputs.json', import.meta.url), 'utf8')) })
-assert.deepEqual(wallTermination.precastFloor, rearEndPlate.precastFloor)
-assert.ok(wallTermination.rearEndPlate?.geometryScreen)
-assert.ok(wallTermination.wholeFloorGravity.status === 'computed-boundary-ledger')
-assert.equal(wallTermination.wholeFloorGravity.unresolvedReceiverIds.length, 0)
-assert.equal(rearEndPlate.wholeFloorGravity.unresolvedReceiverIds.length, 2)
-assert.ok(wallTermination.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
-const originalFirstMoments = rearEndPlate.wholeFloorGravity.audit.source.permanentFirstMomentsKnm
 const eastSplit = await variant({ caseId: 'east-ns-transverse-arch-cap', serviceSpineSupport: 'masonry-ns-east-split' })
 assert.equal(eastNs.precastFloor.units.length, 41)
 assert.equal(eastSplit.precastFloor.units.length, 43)
@@ -122,23 +113,6 @@ const outcome = (r: typeof baseline) => ({ caseId: r.caseId, section: r.section,
 const { drawings, ...record } = baseline
 const withoutDrawings = (r: typeof baseline) => { const { drawings, ...record } = r; return record }
 const outputs = new Map([
-  ['steel-precast-wall-termination.json', JSON.stringify({ schema: 'str-upper-wall-termination-witness/1',
-    source: wallTermination.source, caseId: wallTermination.caseId, settings: wallTermination.settings,
-    scope: 'Explicit upper-wall termination candidate; original 12000 mm endpoints remain the adverse control. No enclosure, end bond, lower path or resistance acceptance.',
-    walls: wallTermination.geometry.upperWalls.filter(w => wallTermination.settings.upperWallEdits.walls.some(e => e.id === `FIRST/${w.id}`)),
-    upperWallEditAssessment: wallTermination.upperWallEditAssessment,
-    knownReceiverContactDemands: wallTermination.knownReceiverContactDemands,
-    audit: wallTermination.wholeFloorGravity.audit,
-    changeFromOriginal: {
-      permanentKn: wallTermination.wholeFloorGravity.audit.source.permanentKn - rearEndPlate.wholeFloorGravity.audit.source.permanentKn,
-      permanentFirstMomentsKnm: wallTermination.wholeFloorGravity.audit.source.permanentFirstMomentsKnm.map((n, i) => n - originalFirstMoments[i]),
-      originalUnlocatedCuts: rearEndPlate.wholeFloorGravity.terminalCuts.filter(c => c.status === 'unlocated-cut'),
-      candidateUnlocatedCuts: wallTermination.wholeFloorGravity.terminalCuts.filter(c => c.status === 'unlocated-cut'),
-      floorBodiesAndQuantitiesUnchanged: true },
-    obligations: wallTermination.wholeFloorGravity.obligations,
-    completeHouseInventory: false, completeHouseProof: false }, null, 2) + '\n'],
-  ['steel-precast-wall-termination-first.svg', renderDrawingSceneV2Svg(wallTermination.drawings.occupiedFirst)],
-  ['steel-precast-wall-termination-units.svg', renderDrawingSceneV2Svg(wallTermination.drawings.units)],
   ['steel-precast-rear-endplate.json', JSON.stringify(withoutDrawings(rearEndPlate), null, 2) + '\n'],
   ['steel-precast-rear-endplate.svg', renderDrawingSceneV2Svg(rearEndPlate.drawings.rearJoint!)],
   ['steel-precast-rear-endplate-units.svg', renderDrawingSceneV2Svg(rearEndPlate.drawings.units)],

@@ -61627,12 +61627,11 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "f3366aa31c5b04eec1510acfc65f07410745e66684a088f9b1761e8549a2d964",
-    "caseDigest": "fa3daae672b4b5b68bbcb17f56afc331fe59f53de6790be606aa2ab3b30cf174",
+    "bindingDigest": "04393620145bdabd1c466c0da362266aa1e60b2365a970bcf1692ff5289335d9",
+    "caseDigest": "49b1f4b42f28699a9a684a847a49caa2084ee58a91199bc179a6010c98915bf4",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
-      "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
       "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
       "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
       "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
@@ -61661,7 +61660,7 @@
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
       "compiler/reference-house/current-design/steel-precast-kernel.ts": "f81f2374acc437c40e0e913873b13b6eda195e17",
-      "compiler/reference-house/current-design/structural-steel-precast.ts": "ff41a7479ba02de458f7973366ffeb06a84c6dec",
+      "compiler/reference-house/current-design/structural-steel-precast.ts": "7f08ec82c33a469e825e3feddecee0957da0a222",
       "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
       "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",

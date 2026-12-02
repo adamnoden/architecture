@@ -1236,7 +1236,8 @@
       "decisions": [
         "project/ias/adaptable-room-lighting-brief.md",
         "project/ias/adaptable-room-lighting-result.md",
-        "project/ias/first-lighting-whole-cut-result.md"
+        "project/ias/first-lighting-whole-cut-result.md",
+        "project/ias/first-lighting-lining-result.md"
       ],
       "authorRoots": [
         "compiler/reference-house/current-design/assemblies/study-lighting-case.ts",
@@ -1257,11 +1258,18 @@
         "compiler/reference-house/current-design/assemblies/study-cable-installation.ts",
         "project/had/studies/incoming-water-geometry.mjs",
         "compiler/reference-house/current-design/assemblies/first-lighting-whole-cut.ts",
-        "project/ias/studies/first-lighting-whole-cut.ts"
+        "project/ias/studies/first-lighting-whole-cut.ts",
+        "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts",
+        "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts",
+        "project/ias/studies/first-lighting-lining.ts",
+        "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts",
+        "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts",
+        "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts"
       ],
       "authoredInputs": [
         "project/ias/studies/adaptable-study-lighting.json",
-        "project/ias/studies/lighting-component-references.json"
+        "project/ias/studies/lighting-component-references.json",
+        "project/ias/studies/first-lighting-lining-inputs.json"
       ],
       "inputReceipts": [
         "project/had/studies/current-house-services.json",
@@ -1290,7 +1298,10 @@
         "project/had/owner-design-pack-preparation.md",
         "compiler/reference-house/current-design-engineering-browser-boundary.test.ts",
         "compiler/reference-house/current-design-study-lighting-circuit.test.ts",
-        "compiler/reference-house/current-design-study-cable-installation.test.ts"
+        "compiler/reference-house/current-design-study-cable-installation.test.ts",
+        "compiler/reference-house/current-design-first-lighting-lining.test.ts",
+        "compiler/reference-house/current-design-first-lighting-lining-integration.test.ts",
+        "project/ade/browser-editor/engineering-api.ts"
       ],
       "producerChecks": [
         "node --import tsx project/ias/studies/adaptable-study-lighting.mjs --check",
@@ -1298,7 +1309,10 @@
         "node --import tsx --test compiler/reference-house/current-design-study-lighting-circuit.test.ts",
         "node --import tsx --test compiler/reference-house/current-design-study-cable-installation.test.ts",
         "node --import tsx project/ias/studies/first-lighting-whole-cut.ts --check",
-        "node --import tsx --test compiler/reference-house/current-design-first-lighting-whole-cut.test.ts"
+        "node --import tsx --test compiler/reference-house/current-design-first-lighting-whole-cut.test.ts",
+        "node --import tsx project/ias/studies/first-lighting-lining.ts --check",
+        "node --import tsx --test compiler/reference-house/current-design-first-lighting-lining.test.ts",
+        "node --import tsx --test compiler/reference-house/current-design-first-lighting-lining-integration.test.ts"
       ]
     },
     {
@@ -1489,8 +1503,7 @@
         "project/str/studies/steel-precast-sources.json",
         "compiler/reference-house/georgian/layout-revision.ts",
         "project/str/studies/steel-precast-ground-cut-inputs.json",
-        "project/str/studies/rear-endplate-inputs.json",
-        "project/str/studies/upper-wall-termination-inputs.json"
+        "project/str/studies/rear-endplate-inputs.json"
       ],
       "inputReceipts": [
         "project/str/studies/open-loggia-support.json",
@@ -3232,7 +3245,7 @@
     "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
     "compiler/reference-house/current-design/structural-successor.ts": "9ae813ed40695e6e94df43caa0b45e7db54d02c4",
     "compiler/reference-house/current-design/inlet-support.ts": "a2404befdbeda6464bc9f772d25bccd8d78d2479",
-    "compiler/reference-house/current-design/engineering-document.ts": "ddadf5b6f6cee634a2d27d53eb9c4fb607d4ca68",
+    "compiler/reference-house/current-design/engineering-document.ts": "f9474905700e165bb4c3078e364198252ac5470c",
     "project/had/inlet-assembly-convergence.md": "21719c69b3ec916043e53d7ae0891d5c6ce7aae5",
     "project/str/studies/floor-portal-fixed-wall-head.py": "807159aa9439837489d3e95f9bf359983635c342",
     "project/str/studies/floor-portal-north-transfer.py": "20f79473e3fd3e88351b3fa4d68ac1f1ef476d03",
@@ -3245,7 +3258,7 @@
     "compiler/reference-house/current-design/inlet-fixed-entry.ts": "9ad3f449b36d8770ac1a1bfe167210fbca7581bf",
     "compiler/reference-house/current-design/inlet-fixed-case.ts": "6a6670cf3dab365e41b4bf5e7c4a82ee2a0cd82f",
     "compiler/reference-house/current-design/inlet-fixed-operating.ts": "8d2a9e0132d300e697cff2661f01222a7b661b45",
-    "compiler/reference-house/current-design/compile.ts": "7a2522f1a3f6d0e3828ff63903767c39f67ac465",
+    "compiler/reference-house/current-design/compile.ts": "c66688d17466b9d06303362c97aa48b4753c2419",
     "project/mat/envelope-ground-boundary.md": "7aae65350ded7bff6e21c4425153af3cdaec41d2",
     "project/owner-house-charter.md": "f62e5df863f65468913b509e0c16eeecdb88f7ff",
     "project/mat/studies/conventional-ground-junction.json": "5d899197848d0f951d8ff4573983aff81d4fd32f",
@@ -3305,7 +3318,7 @@
     "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
     "compiler/reference-house/current-design/inlet-fixed-shared-service-frame.ts": "43a0ff67f3a38aa1f050859c893efbb8f5087f32",
     "project/had/fixed-inlet-shared-service-frame-development.md": "6b52562f403e1b2c2c8df405c0471408f0952feb",
-    "scripts/compile-current-design.ts": "98b337157de38d07643ada762cd0bbbf044856fb",
+    "scripts/compile-current-design.ts": "0a3d7c9691981e110e0676a167fc184a0f4454e0",
     "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
     "project/str/vertical-rc-floor-gravity-result.md": "0e1e13b47a082c77ebc9d652b54b5b10a36b814d",
     "project/str/studies/vertical-rc-floor-proof.json": "55d3f2ddae0c23fd04524b41988fa0a13f9d9869",
@@ -3362,8 +3375,8 @@
     "project/had/inlet-source-and-room-decision.md": "60c2f3c38881c4b00b5cc2e3cdf43c3e82bce6a8",
     "project/had/studies/inlet-source-envelope.results.json": "b5ea4f74cbbebf85db825b62d6ba95ce61b31ba0",
     "project/had/studies/inlet-source-envelope.svg": "3fdd623d686501381fc3fa4953e46fe2a9c5774a",
-    "compiler/reference-house/current-design/engineering-edit.ts": "c6bec2cd04d3a73ec76a609a238df310d9507e3f",
-    "project/ade/browser-editor/engineering-api.ts": "cd75e5ec5b7617d8a2c9963c9a2afc67dc5b8c6c",
+    "compiler/reference-house/current-design/engineering-edit.ts": "5f57a4ae40eb720267937745873a960e12f2452f",
+    "project/ade/browser-editor/engineering-api.ts": "93c54760063437aff990c42714e9379610c35894",
     "project/ade/browser-editor/engineering-editor.ts": "171d4d0648745d1b9669159dddbe9716229cefbe",
     "compiler/reference-house/current-design/structural-upper-bearing.ts": "6a00ab6cfc80888a76de7959ecbd0d2e52e15ddf",
     "project/str/studies/named_plate_load.py": "bb85eb7836d4ff1bccff91729a31112ac1f961cb",
@@ -3533,7 +3546,7 @@
     "project/had/studies/inlet-split-plant-station-candidate.json": "c2db4f10bd5c8db24523aec26c8ad6bc0d599521",
     "project/had/studies/inlet-split-plant-station.svg": "bee70b5c62401e14b44de2add9c069c262a3944f",
     "project/had/split-isolation-station-development.md": "9269b228d859a1e009979ccc1ec10b79461e3cc8",
-    "project/ccr/studies/roof-pitch-27deg-field-section.svg": "e145d4da8cbca35dddaff0999408ff5c29a3ac07",
+    "project/ccr/studies/roof-pitch-27deg-field-section.svg": "0354b126cef37b31705e81d129c0500ff17302c6",
     "project/str/finite-floor-contour-development.md": "07e5508aa7133b1422e596a95bc8fe0d4ccafe31",
     "project/str/studies/finite_floor_contour.py": "1b255aa800553cd53715265fcfe79b5df44e85cf",
     "project/str/studies/finite_floor_contour_run.py": "2b4675f8d5ee3fc0d0421d8ab90de945cdac1986",
@@ -3662,11 +3675,11 @@
     "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
     "compiler/reference-house/current-design/steel-precast-kernel.ts": "f81f2374acc437c40e0e913873b13b6eda195e17",
-    "compiler/reference-house/current-design/structural-steel-precast.ts": "ff41a7479ba02de458f7973366ffeb06a84c6dec",
+    "compiler/reference-house/current-design/structural-steel-precast.ts": "7f08ec82c33a469e825e3feddecee0957da0a222",
     "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
     "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
     "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
-    "project/str/studies/steel-precast-comparison.ts": "552501f508846e98394bc0775a8566e380afab9e",
+    "project/str/studies/steel-precast-comparison.ts": "f81d8d02215a3b836f8fcca210e9d0592635d60f",
     "project/str/steel-precast-simplification.md": "b0d0cdce0db91e100d7296af424c914992a3e049",
     "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
     "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
@@ -3727,7 +3740,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "7858b051d0e18b91c1498df013ebb595e7f7682a",
+    "project/ccr/studies/working-house-comparison.json": "37eb97c25a77ac14bdad6326b528d9ddb7535c5a",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3770,7 +3783,14 @@
     "compiler/reference-house/current-design-inlet-plant-carrier-integration.test.ts": "9957d49a66ea5a139d6e932537d663253ab06e78",
     "compiler/reference-house/current-design/assemblies/first-lighting-whole-cut.ts": "eba47949af80a0a57025d4b99fd2e62991fd9f71",
     "project/ias/studies/first-lighting-whole-cut.ts": "2319a5e62c77db8b646a4f2c102d630ffe9709a1",
-    "project/ias/first-lighting-whole-cut-result.md": "4a0d95431ae66ae45f99ceb1d8072ac5f7e80597",
-    "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e"
+    "project/ias/first-lighting-whole-cut-result.md": "f508cdfcc043c4e14933bf11233ea9014b5e8b8e",
+    "project/ias/first-lighting-lining-result.md": "848ca80042ada9d50db1c0e871f015f3a1822b0f",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "8ce76b1411bdbad8448c368d332be17a1667a0ca",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "cc34c1fdf63247172022390c883191431c64f5b8",
+    "project/ias/studies/first-lighting-lining.ts": "85fd64df59c5606a3dfcfe5668b74732c9750e21",
+    "project/ias/studies/first-lighting-lining-inputs.json": "d5ca93427219ba4aa1d41a2118300befde29d2ed",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "3f20e8afe0257f9450e0f69e0de57a51d9b2b027",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "6e9b002459a3e0bba74609bf4d58082a93a7ca96",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "3eb0d4ebeed4e463570b336a1cc240b5940d680d"
   }
 }
