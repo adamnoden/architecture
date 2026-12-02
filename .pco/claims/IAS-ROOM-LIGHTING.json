@@ -1,43 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 16,
+  "generation": 17,
   "state": "claimed",
-  "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
+  "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
   "holder": {
     "kind": "chatgpt",
-    "label": "water-20261201"
+    "label": "zerg-20261202-lighting"
   },
-  "claimedAt": "2026-12-01T17:23:22.703Z",
-  "heartbeatAt": "2026-12-01T18:03:53.078Z",
-  "expiresAt": "2026-12-01T18:48:53.078Z",
-  "branch": "work/mvb-chat-7319132547",
+  "claimedAt": "2026-12-02T13:33:49.899Z",
+  "heartbeatAt": "2026-12-02T13:33:49.899Z",
+  "expiresAt": "2026-12-02T14:18:49.899Z",
+  "branch": "work/zerg-recovery-20261202",
   "predecessor": {
-    "leaseId": "3f50f982-ff82-4b41-bca6-a8d9d12e9019",
-    "generation": 15,
-    "branch": "work/dynamic-floor-gravity-20261130",
-    "pr": 1640,
+    "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
+    "generation": 16,
+    "branch": "work/mvb-chat-7319132547",
+    "pr": 1645,
     "checkpoint": {
-      "evidence": "Coordinator verified PR1640 merged as077cb9ea44cab58dec2b59737eb37040b248057e after all4 exact9ac workflows and actual canonical all-three publication preflight passed. compare9ac-to-merge files0/behind0. Original IAS hand-dressing ancestry and mixed-stock coil rejection are integrated; exact-f18 IAS14tests+strictproducer and unchanged9ac IAS source/SVG applicability independently established.",
-      "next": "IAS-ROOM-LIGHTING remainsplanned. Continue only under a fresh canonical lease: complete supported continuous raw-receiving-to-dressed cable transfer and first-lighting handling, then actual supplied sleeve/cap/gland and physical/material/owner boundaries. Root STR continuation1641 remains separate.",
-      "blocker": "Executor unavailable: this is documented connector-only exact-CAS release with verified readback, not a CLI release or local cleanup. Temporary IAS worktrees/symlinks could not be cleaned after outage; no local cleanup claim."
+      "evidence": "Combined PR1645 pushed ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44ea32a29b4699cabe63db67f5191d9cf8d preserving original IAS PR1646/f73ca53e and HAD9cf/STR87e as parents. Own frozen IAS14/14 focused tests209.05s plus strict producer/type/sourceaudit0/render proof retained; coordinator reports combined sourceaudit0/savedidentity/strictproducers/rearCLIAPI4of4.",
+      "next": "Observe exact combined-head CI, then own canonical IAS publication preflight on detached ddda60 and coordinate expected-head merge with root. Keep original1646/f73 provenance.",
+      "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
     }
   },
   "recoverySource": {
-    "leaseId": "3f50f982-ff82-4b41-bca6-a8d9d12e9019",
-    "generation": 15,
-    "branch": "work/dynamic-floor-gravity-20261130",
-    "pr": 1640,
+    "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
+    "generation": 16,
+    "branch": "work/mvb-chat-7319132547",
+    "pr": 1645,
     "checkpoint": {
-      "evidence": "Coordinator verified PR1640 merged as077cb9ea44cab58dec2b59737eb37040b248057e after all4 exact9ac workflows and actual canonical all-three publication preflight passed. compare9ac-to-merge files0/behind0. Original IAS hand-dressing ancestry and mixed-stock coil rejection are integrated; exact-f18 IAS14tests+strictproducer and unchanged9ac IAS source/SVG applicability independently established.",
-      "next": "IAS-ROOM-LIGHTING remainsplanned. Continue only under a fresh canonical lease: complete supported continuous raw-receiving-to-dressed cable transfer and first-lighting handling, then actual supplied sleeve/cap/gland and physical/material/owner boundaries. Root STR continuation1641 remains separate.",
-      "blocker": "Executor unavailable: this is documented connector-only exact-CAS release with verified readback, not a CLI release or local cleanup. Temporary IAS worktrees/symlinks could not be cleaned after outage; no local cleanup claim."
+      "evidence": "Combined PR1645 pushed ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44ea32a29b4699cabe63db67f5191d9cf8d preserving original IAS PR1646/f73ca53e and HAD9cf/STR87e as parents. Own frozen IAS14/14 focused tests209.05s plus strict producer/type/sourceaudit0/render proof retained; coordinator reports combined sourceaudit0/savedidentity/strictproducers/rearCLIAPI4of4.",
+      "next": "Observe exact combined-head CI, then own canonical IAS publication preflight on detached ddda60 and coordinate expected-head merge with root. Keep original1646/f73 provenance.",
+      "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
     }
-  },
-  "pr": 1645,
-  "checkpoint": {
-    "evidence": "Combined PR1645 pushed ddda60bbe3e8fc0d72cd5272abe6722bdecb1544/tree24c2f44ea32a29b4699cabe63db67f5191d9cf8d preserving original IAS PR1646/f73ca53e and HAD9cf/STR87e as parents. Own frozen IAS14/14 focused tests209.05s plus strict producer/type/sourceaudit0/render proof retained; coordinator reports combined sourceaudit0/savedidentity/strictproducers/rearCLIAPI4of4.",
-    "next": "Observe exact combined-head CI, then own canonical IAS publication preflight on detached ddda60 and coordinate expected-head merge with root. Keep original1646/f73 provenance.",
-    "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
   }
 }
