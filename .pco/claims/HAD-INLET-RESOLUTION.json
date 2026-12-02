@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T13:33:41.942Z",
-  "heartbeatAt": "2026-12-02T14:22:41.085Z",
-  "expiresAt": "2026-12-02T16:22:41.085Z",
+  "heartbeatAt": "2026-12-02T14:31:18.241Z",
+  "expiresAt": "2026-12-02T16:31:18.241Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
@@ -36,8 +36,9 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "Final shared69ed19c745fee88d47db788e1e22764f093f3d4c is aa0c plus only source-consumer inventory classification; owning HAD/native inputs/results remain exact validated30fc content. G-Z adverse continuation is isolated/unpublished on frozenaa0c, strict producer/type/source audit passed; focused tests pending.",
-    "next": "Observe exact69ed full CI and run own canonical publication preflight on request; retain separate local G-Z development for subsequent integration",
-    "blocker": "Final69ed CI/preflight pending; G-Z continuation not part of1647 and no actual receiver/installed/material/owner acceptance"
-  }
+    "evidence": "Shared69ed19c7 preserves validated HAD anchor content and awaits final CI/preflight. Subsequent G-Z adverse comparison remotely preserved on work/plant-G-seizure-20261202 at e8d3cb931b566fbe6080c56718614a7a963251d3/tree0f388c29; fetched exact and compared0files vs reviewed local005601e5. Focused10pass plus corrected physical-only assertion re-proved; strict producer/source audit/typecheck pass; savedCLI/API/undo/stale controls pass.",
+    "next": "First own canonical preflight/expected-head merge of shared1647 when root confirms CI; then root integrates separately preserved G-Z branch on merged main with shared binding refresh and fresh full CI",
+    "blocker": "Shared1647 final CI/preflight pending; G-Z is subsequent unintegrated checkpoint, not installed/receiver/material/owner acceptance"
+  },
+  "note": "Separate subsequent G-Z checkpoint branch work/plant-G-seizure-20261202 at e8d3cb931b566fbe6080c56718614a7a963251d3; not included in PR1647"
 }
