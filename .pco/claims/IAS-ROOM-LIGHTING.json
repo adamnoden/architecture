@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 18,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "66786118-7750-445f-8acf-8a30f5f50e9d",
   "holder": {
     "kind": "chatgpt",
     "label": "zerg-20261202-ias-normal"
   },
   "claimedAt": "2026-12-02T17:53:11.470Z",
-  "heartbeatAt": "2026-12-02T19:17:12.175Z",
-  "expiresAt": "2026-12-02T21:17:12.175Z",
+  "heartbeatAt": "2026-12-02T19:17:42.106Z",
+  "expiresAt": "2026-12-02T19:17:42.106Z",
   "checkpoint": {
     "evidence": "PR1652 OPEN at nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b.30 focused tests123.6s,TypeScript,6strict checks,audit0,266bindings/43leafblobs,author invariance and rendered views passed. Nativeparents pair5f+STR821 verified; clean native checkout preserved.",
     "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
@@ -39,5 +39,7 @@
       "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
     }
   },
-  "pr": 1652
+  "pr": 1652,
+  "releasedAt": "2026-12-02T19:17:42.106Z",
+  "releaseReason": "handoff"
 }
