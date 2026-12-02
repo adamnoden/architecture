@@ -9,8 +9,8 @@
     "label": "zerg-20261202-lighting"
   },
   "claimedAt": "2026-12-02T13:33:49.899Z",
-  "heartbeatAt": "2026-12-02T13:33:49.899Z",
-  "expiresAt": "2026-12-02T14:18:49.899Z",
+  "heartbeatAt": "2026-12-02T13:44:45.151Z",
+  "expiresAt": "2026-12-02T14:29:45.151Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
@@ -33,5 +33,11 @@
       "next": "Observe exact combined-head CI, then own canonical IAS publication preflight on detached ddda60 and coordinate expected-head merge with root. Keep original1646/f73 provenance.",
       "blocker": "Exact combined-head CI pending. Continuous whole-cut transfer and physical/material/owner acceptance remain unqualified; IAS packet remains planned."
     }
+  },
+  "pr": 1647,
+  "checkpoint": {
+    "evidence": "Preserved IAS focused installation suite3/3 passed165.3s at ddda60; shared recovery PR1647 head2e0613a2; independent new full-wall sleeve counterexample passes2 focused regressions, continuation remains local/unpublished",
+    "next": "Wait for root final frozen-head request and own publication preflight; finish/review/publish separate first-lighting whole-cut negative development",
+    "blocker": "Recovery CI pending; whole-cut final sleeve geometry rejects; no full installation or owner acceptance"
   }
 }
