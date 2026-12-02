@@ -1,5 +1,6 @@
 import { signedSimpleBeamStatics, signedElasticBeamResponse } from './beam-statics-kernel.js'
 import { calculateWholeInternalUpperWallLoads } from './upper-wall-floor-kernel.js'
+import { calculateUpperEnvelopeCore } from './upper-envelope-core-kernel.js'
 import type { SteelPrecastGeometry, SteelPrecastSettings } from './steel-precast-kernel.js'
 import type { calculatePrecastFloor } from './precast-floor-kernel.js'
 
@@ -39,6 +40,17 @@ export interface GravityJoint {
   readonly plates: readonly { readonly id: string; readonly permanentKn: number; readonly atXYMm: XY }[]
 }
 const EPS = 1e-7
+/** Absolute error from replacing a finite vertical line profile by its exact
+ * resultant. M(x,u) is 1-Lipschitz in load position u. For deflection, differentiate
+ * the three Macaulay terms and the two fixed-height seat integration constants.
+ * This deliberately loose bound also covers signed pre-existing loads/overhangs. */
+export function envelopeProjectionResponseBounds(spanMm: number, seats: readonly number[], eMpa: number, ixxCm4: number, deviationKnMm: number) {
+  if (![spanMm, eMpa, ixxCm4, deviationKnMm, ...seats].every(Number.isFinite) || spanMm <= 0 || eMpa <= 0 || ixxCm4 <= 0
+    || deviationKnMm < 0 || seats.length !== 2 || seats[0] < 0 || seats[1] > spanMm || seats[1] <= seats[0]) throw new TypeError('Invalid finite line-projection error domain')
+  const length = seats[1] - seats[0], primitiveDerivativeBound = spanMm ** 3 / (3 * length) + spanMm ** 2 / 2
+  return { maximumMomentErrorKnm: deviationKnMm / 1000,
+    maximumDeflectionErrorMm: 2 * primitiveDerivativeBound * (1 + spanMm / length) * 1000 / (eMpa * ixxCm4 * 1e4) * deviationKnMm }
+}
 const total = (rows: readonly { permanentKn: number; variableKn: number; atXYMm: XY }[]) => ({
   permanentKn: rows.reduce((v, r) => v + r.permanentKn, 0), variableKn: rows.reduce((v, r) => v + r.variableKn, 0),
   permanentFirstMomentsKnm: [0, 1].map(k => rows.reduce((v, r) => v + r.permanentKn * r.atXYMm[k] / 1000, 0)),
@@ -89,7 +101,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   const locatedPadInterfaces: Array<{ padId: string; memberId: string; end: number; reactionXYMm: XY; rectXYXYMm: readonly number[];
     beamContactXYXYMm: readonly number[]; coreWallId?: string; fullFlangeWidthMm: number; contactWidthMm: number;
     planContactContained: boolean; completePadDemand: false; belowPadLoadPathAccepted: false; receiverResistanceAccepted: false }> = []
-  type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number }
+  type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number; profileDeviationKnMm?: number }
   const inbox = new Map<string, Action[]>()
   const axis = (b: GravityBeam) => b.a[0] === b.b[0] ? 1 : 0
   const centre = (a: XY, b: XY): XY => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]
@@ -201,13 +213,14 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       for (let i = 0; i < stops.length - 1; i++) emit(stops[i], stops[i + 1], (stops[i + 1] - stops[i]) / (hi - lo))
     }
   }
-  const floorAction = (originId: string, r: { supportId: string; bearingCentreMm: number; crossMm: readonly number[]; permanentKn: number; variableKn: number }) => {
+  const floorAction = (originId: string, r: { supportId: string; bearingCentreMm: number; crossMm: readonly number[]; permanentKn: number; variableKn: number; profileDeviationKnMm?: number }) => {
     const p = floor.topology.supports.find(v => v.id === r.supportId)
     if (!p) throw new Error(`Missing authored floor receiver ${r.supportId}`)
     const n = p.axis === 'x' ? 1 : 0, c = 1 - n
     const a: [number, number] = [0, 0], b: [number, number] = [0, 0]
     a[n] = r.crossMm[0]; b[n] = r.crossMm[1]; a[c] = b[c] = r.bearingCentreMm
-    support(r.supportId, { originId, a, b, permanentKn: r.permanentKn, variableKn: r.variableKn })
+    support(r.supportId, { originId, a, b, permanentKn: r.permanentKn, variableKn: r.variableKn,
+      ...(r.profileDeviationKnMm === undefined ? {} : { profileDeviationKnMm: r.profileDeviationKnMm }) })
   }
   // Only previously unassigned wall portions enter this geometric cut. Existing
   // floor/beam allocations retain priority; no mass or stiffness is invented.
@@ -254,6 +267,85 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       locatedWallJunctions.push({ originId: a.originId, receiverId, extentMm: [from, to], coreNormalMm: core,
         receivingWallIds: ids, permanentKn: row.permanentKn, atXYMm: centre(aa, bb), openingTransferRequired: opening,
         lowerPathAndResistanceAccepted: false, junctionLoadSharingAccepted: false })
+    }
+  }
+  const beamRect = (b: GravityBeam) => axis(b) === 0
+    ? [b.a[0], b.a[1] - b.section.widthMm / 2, b.b[0], b.a[1] + b.section.widthMm / 2]
+    : [b.a[0] - b.section.widthMm / 2, b.a[1], b.a[0] + b.section.widthMm / 2, b.b[1]]
+  const containedRect = (body: readonly number[], load: readonly number[]) => load[0] >= body[0] - EPS && load[1] >= body[1] - EPS
+    && load[2] <= body[2] + EPS && load[3] <= body[3] + EPS
+  const floorParts = [...floor.units.map(p => ({ ...p, kind: 'factory-unit' as const })),
+    ...floor.closures.flatMap(p => {
+      if (p.reactions.length !== 2) return []
+      const supports = p.reactions.map(r => floor.topology.supports.find(s => s.id === r.supportId))
+      if (supports.some(p => !p) || supports[0]!.axis !== supports[1]!.axis || p.reactions[0].bearingCentreMm === p.reactions[1].bearingCentreMm) return []
+      return [{ id: p.id, rect: p.rect, direction: supports[0]!.axis === 'x' ? 'EW' : 'NS',
+        bearings: p.reactions.map(r => ({ supportId: r.supportId, centreMm: r.bearingCentreMm })), kind: 'joint-closure' as const }]
+    })]
+  const splitBoxes = [...floorParts.map(p => p.rect), ...beams.map(beamRect), ...receivingWalls.map(w => w.rect),
+    ...joints.map(j => j.plateTopContactXYXYMm)]
+  const envelope = s.upperEnvelopeCore ? (() => {
+    if (!g.upperEnvelopeCoreSource) throw new TypeError('Missing source-derived FIRST envelope core inventory')
+    const edges = (k: number) => [...splitBoxes.flatMap(r => [r[k], r[k + 2]]),
+      ...receivingWalls.filter(w => w.along === k).flatMap(w => w.holes.flatMap(h => [...h])),
+      ...beams.filter(b => axis(b) === k).flatMap(b => b.supportPositionsMm.map(x => b.a[k] + x))]
+    return calculateUpperEnvelopeCore(g.upperEnvelopeCoreSource, g.upperWalls, s.upperWallHeightMm, s.masonryWeightKnM3,
+      s.upperEnvelopeCore, { x: edges(0), y: edges(1) })
+  })() : null
+  const envelopeFloorEntries: Array<{ pieceId: string; wallId: string; partId: string; permanentKn: number; atXYMm: XY; profileDeviationKnMm: number }> = []
+  const envelopeRoutes: Array<{ pieceId: string; wallId: string; receiverId: string; kind: string; permanentKn: number; atXYMm: XY;
+    fullOriginalCoreWidthContained: boolean; distributionAndVerticalContactAccepted: false }> = []
+  if (envelope) for (const w of envelope.walls) {
+    const id = origin(`envelope-core/${w.id}`, 'upper-envelope-core-stock-addition', w.permanentKn, 0, w.atXYMm,
+      'Source FIRST arched/circular clear profiles and disjoint core plan stock; internal gross roots own overlaps; unlocated shared height budget, no finishes')
+    for (const p of w.pieces) {
+      const action: Action = { originId: id, a: p.atXYMm, b: p.atXYMm, permanentKn: p.permanentKn, variableKn: 0 }
+      const normal = 1 - w.alongAxis
+      const fullCoreWidth = (box: readonly number[]) => w.rectXYXYMm[normal] >= box[normal] - EPS
+        && w.rectXYXYMm[normal + 2] <= box[normal + 2] + EPS
+      const emitRoute = (receiverId: string, kind: string, fullOriginalCoreWidthContained: boolean) => envelopeRoutes.push({
+        pieceId: p.id, wallId: w.id, receiverId, kind, permanentKn: p.permanentKn, atXYMm: p.atXYMm,
+        fullOriginalCoreWidthContained, distributionAndVerticalContactAccepted: false })
+      // Finite steel has priority over the generic perimeter support line.
+      const onSteel = beams.filter(b => axis(b) === w.alongAxis && containedRect(beamRect(b), p.rectXYXYMm))
+      if (onSteel.length > 1) { cut(action, `envelope/${w.id}/ambiguous-steel`, false); emitRoute('ambiguous-steel', 'unlocated', false); continue }
+      if (onSteel.length === 1) {
+        const b = onSteel[0], full = fullCoreWidth(beamRect(b))
+        if (!full) diagnostics.add(`ENVELOPE_FULL_CORE_LOAD_DISTRIBUTION_REQUIRED/${w.id}/${b.id}`)
+        intoBeam(b.id, { ...action, profileDeviationKnMm: p.profileDeviationKnMm })
+        emitRoute(b.id, 'finite-steel-plan-contact', full); continue
+      }
+      const onWalls = receivingWalls.filter(v => containedRect(v.rect, p.rectXYXYMm))
+      if (onWalls.length) {
+        const names = onWalls.map(w => w.id).sort(), receiver = `wall-junction/${names.join('+')}`
+        const opening = onWalls.some(v => v.holes.some(h => p.rectXYXYMm[v.along] < h[1] - EPS && p.rectXYXYMm[v.along + 2] > h[0] + EPS))
+        const full = onWalls.some(v => fullCoreWidth(v.rect))
+        if (!full) diagnostics.add(`ENVELOPE_FULL_CORE_LOAD_DISTRIBUTION_REQUIRED/${w.id}/${receiver}`)
+        cut(action, receiver, true, opening); emitRoute(receiver, 'nominal-core-cell-plan-contact', full); continue
+      }
+      const onFloor = floorParts.filter(v => containedRect(v.rect, p.rectXYXYMm))
+      if (onFloor.length === 1) {
+        const part = onFloor[0], n = part.direction === 'NS' ? 1 : 0, cross = 1 - n
+        const a = part.bearings[0].centreMm, b = part.bearings[1].centreMm
+        if (Math.abs(b - a) <= EPS) throw new TypeError('Coincident envelope floor receivers')
+        const fraction = (p.atXYMm[n] - a) / (b - a)
+        const spanDeviation = w.alongAxis === n ? p.profileDeviationKnMm
+          : p.permanentKn * (p.rectXYXYMm[n + 2] - p.rectXYXYMm[n]) / 4
+        envelopeFloorEntries.push({ pieceId: p.id, wallId: w.id, partId: part.id, permanentKn: p.permanentKn,
+          atXYMm: p.atXYMm, profileDeviationKnMm: spanDeviation })
+        for (let end = 0; end < 2; end++) {
+          const force = p.permanentKn * (end ? fraction : 1 - fraction)
+          const crossDeviation = w.alongAxis === cross ? Math.abs(force / p.permanentKn) * p.profileDeviationKnMm
+            : Math.abs(force) * (p.rectXYXYMm[cross + 2] - p.rectXYXYMm[cross]) / 4
+          floorAction(id, { supportId: part.bearings[end].supportId, bearingCentreMm: part.bearings[end].centreMm,
+            crossMm: [p.atXYMm[cross], p.atXYMm[cross]], permanentKn: force, variableKn: 0, profileDeviationKnMm: crossDeviation })
+        }
+        const full = fullCoreWidth(part.rect)
+        if (!full) diagnostics.add(`ENVELOPE_FULL_CORE_LOAD_DISTRIBUTION_REQUIRED/${w.id}/${part.id}`)
+        emitRoute(part.id, part.kind, full); continue
+      }
+      const receiver = `envelope/${w.id}/${onFloor.length ? 'ambiguous-floor' : 'no-finite-plan-receiver'}`
+      cut(action, receiver, false); emitRoute(receiver, 'unlocated', false)
     }
   }
   for (const p of [...floor.units, ...floor.closures]) {
@@ -337,7 +429,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     state.set(id, 2); ordered.push(id)
   }
   beams.forEach(b => visit(b.id))
-  const beamTransfers: Array<{ id: string; originIds: string[]; loads: Action[]; permanent: ReturnType<typeof signedSimpleBeamStatics>['summary']; variable: ReturnType<typeof signedSimpleBeamStatics>['summary']; ultimate: ReturnType<typeof signedSimpleBeamStatics>['summary']; elastic: { service: ReturnType<typeof signedElasticBeamResponse>; ultimate: ReturnType<typeof signedElasticBeamResponse>; elasticStressMpa: number; elasticYieldComparatorMpa: number; serviceDeflectionComparatorMm: number; exceedsEitherKnownLoadComparator: boolean; fullMemberAcceptance: false; supportSettlementIncluded: false; torsionAndConnectionResistanceAccepted: false; deflectionBasis: string; jointInterfaceCouplesIncluded: false; jointForceOnlyComparison: boolean } }> = []
+  const beamTransfers: Array<{ id: string; originIds: string[]; loads: Action[]; permanent: ReturnType<typeof signedSimpleBeamStatics>['summary']; variable: ReturnType<typeof signedSimpleBeamStatics>['summary']; ultimate: ReturnType<typeof signedSimpleBeamStatics>['summary']; elastic: { service: ReturnType<typeof signedElasticBeamResponse>; ultimate: ReturnType<typeof signedElasticBeamResponse>; elasticStressMpa: number; elasticYieldComparatorMpa: number; serviceDeflectionComparatorMm: number; exceedsEitherKnownLoadComparator: boolean; fullMemberAcceptance: false; supportSettlementIncluded: false; torsionAndConnectionResistanceAccepted: false; deflectionBasis: string; jointInterfaceCouplesIncluded: false; jointForceOnlyComparison: boolean; lineProjectionBound?: { service: ReturnType<typeof envelopeProjectionResponseBounds>; ultimate: ReturnType<typeof envelopeProjectionResponseBounds>; exactResultantFirstMoments: true; basis: string } } }> = []
   for (const id of ordered) {
     const b = byBeam.get(id)!, n = axis(b), rows = inbox.get(id) ?? []
     const analysed = (actions: Action[], field: 'permanentKn' | 'variableKn', factor = 1) => signedSimpleBeamStatics(b.spanMm,
@@ -352,12 +444,17 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       rows.filter(a => Math.abs(a.b[n] - a.a[n]) <= EPS).map(a => ({ atMm: a.a[n] - b.a[n], kn: gf * a.permanentKn + qf * a.variableKn })),
       b.supportPositionsMm as [number, number])
     const service = response(1, 1), ultimate = response(s.permanentFactor, s.variableFactor)
-    const elasticStressMpa = ultimate.maximumMomentKnm * 1e6 / (2 * b.section.ixxCm4 * 1e4 / b.section.depthMm)
+    const deviation = rows.reduce((v, a) => v + (a.profileDeviationKnMm ?? 0), 0)
+    const serviceBound = envelopeProjectionResponseBounds(b.spanMm, b.supportPositionsMm, s.steelEMpa, b.section.ixxCm4, deviation)
+    const ultimateBound = envelopeProjectionResponseBounds(b.spanMm, b.supportPositionsMm, s.steelEMpa, b.section.ixxCm4, deviation * s.permanentFactor)
+    const elasticStressMpa = (ultimate.maximumMomentKnm + ultimateBound.maximumMomentErrorKnm) * 1e6 / (2 * b.section.ixxCm4 * 1e4 / b.section.depthMm)
     const serviceDeflectionComparatorMm = (b.supportPositionsMm[1] - b.supportPositionsMm[0]) / s.deflectionRatio
     beamTransfers.push({ id, originIds: ids, loads: rows, permanent: analysed(rows, 'permanentKn'), variable: analysed(rows, 'variableKn'),
       ultimate: analysed(rows.map(a => ({ ...a, permanentKn: s.permanentFactor * a.permanentKn + s.variableFactor * a.variableKn })), 'permanentKn'),
       elastic: { service, ultimate, elasticStressMpa, elasticYieldComparatorMpa: s.steelYieldMpa, serviceDeflectionComparatorMm,
-        exceedsEitherKnownLoadComparator: elasticStressMpa > s.steelYieldMpa || service.maximumDeflectionMm > serviceDeflectionComparatorMm, fullMemberAcceptance: false, supportSettlementIncluded: false, torsionAndConnectionResistanceAccepted: false,
+        exceedsEitherKnownLoadComparator: elasticStressMpa > s.steelYieldMpa || service.maximumDeflectionMm + serviceBound.maximumDeflectionErrorMm > serviceDeflectionComparatorMm, fullMemberAcceptance: false, supportSettlementIncluded: false, torsionAndConnectionResistanceAccepted: false,
+        ...(deviation ? { lineProjectionBound: { service: serviceBound, ultimate: ultimateBound, exactResultantFirstMoments: true as const,
+          basis: 'Finite profile slices use exact force/centroid point resultants. Absolute moment and Macaulay deflection errors are bounded by integrated weighted positional deviations; comparators include those bounds.' } } : {}),
         jointInterfaceCouplesIncluded: false, jointForceOnlyComparison: joints.some(j => j.childId === id || j.parentId === id),
         deflectionBasis: joints.some(j => j.childId === id || j.parentId === id)
           ? 'Force-only relative bending on two fixed-height bilateral ideal seats. Exported joint offset couples, joint stiffness and support movement are excluded; no complete joint/member demand.'
@@ -417,7 +514,30 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     }
   }
   const audit = auditWholeFloorGravity(origins, cuts, couples)
+  const envelopeFloorProductDemands = envelope ? floor.units.map(u => {
+    const n = u.direction === 'NS' ? 1 : 0, start = u.rect[n]
+    const old = upper.actions.filter(a => a.partId === u.id), added = envelopeFloorEntries.filter(p => p.partId === u.id)
+    const seats: [number, number] = [u.bearings[0].centreMm - start, u.bearings[1].centreMm - start]
+    const analyse = (gf: number, qf: number) => signedSimpleBeamStatics(u.lengthMm, [
+      { fromMm: 0, toMm: u.lengthMm, knM: (gf * u.permanentKn + qf * u.variableKn) * 1000 / u.lengthMm },
+      ...old.filter(a => a.unitLoading === 'distributed').map(a => ({ fromMm: a.normalExtentMm[0] - start,
+        toMm: a.normalExtentMm[1] - start, knM: gf * a.lineKnM })),
+    ], [
+      ...old.filter(a => a.unitLoading === 'point').map(a => ({ atMm: a.atXYMm[n] - start, kn: gf * a.forceKn })),
+      ...added.map(a => ({ atMm: a.atXYMm[n] - start, kn: gf * a.permanentKn })),
+    ], seats).summary
+    const permanent = analyse(1, 0), variable = analyse(0, 1), ultimate = analyse(s.permanentFactor, s.variableFactor)
+    const projectionErrorKnm = added.reduce((v, a) => v + a.profileDeviationKnMm, 0) / 1000
+    return { id: u.id, envelopePieceIds: added.map(a => a.pieceId), permanent, variable, ultimate,
+      envelopeProjectionMomentErrorKnm: projectionErrorKnm,
+      ultimateMaximumMomentUpperKnm: ultimate.maximumMomentKnm + s.permanentFactor * projectionErrorKnm,
+      reactionBasis: 'Exact vertical force and first moments of source core slices plus existing gross internal-wall and floor budgets',
+      momentBasis: 'Exact-resultant point projection; add the explicit absolute line-profile moment-error bound',
+      fullWidthDistributionAccepted: false as const, productPrestressShearAndResistanceAccepted: false as const }
+  }) : undefined
   const obligations = [
+    ...(envelope ? [{ code: 'STR_UPPER_ENVELOPE_VERTICAL_CONTACT_UNQUALIFIED', objectId: 'FIRST/envelope-core', interfaceId: 'upper-envelope-core-stock',
+      message: 'This is a source-derived core-stock budget. Actual wall bases, receiver bedding/camber, wallhead/roof option, finishes and hardware remain unselected; plan location does not qualify the vertical or lower path.' }] : []),
     ...upper.footprintDiagnostics,
     ...joints.map(j => ({ code: 'STR_GRAVITY_JOINT_LOCAL_RESISTANCE_REQUIRED', objectId: `steel/${j.childId}`,
       interfaceId: jointKey(j), message: `The physical top contact and force path at ${jointKey(j)} are represented. Plates, welds/bolts, local flange/web, eccentric transfer, moment/restraint and installation resistance remain unqualified.` })),
@@ -435,12 +555,14 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       message: `The eccentric entry at ${c.interfaceId} needs an actual coupled restraint and resistance check.` })),
   ]
   return { schema: 'str-whole-floor-known-gravity-boundary/1' as const, status: 'computed-boundary-ledger' as const,
-    scope: 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
+    scope: envelope ? 'Nominal source floor and closure envelopes, all INTERNAL gross upper-wall budgets plus disjoint source FIRST enclosure-core additions, physical steel, stair bodies/post and explicit pads. Added profiles preserve force/first moments with bounded beam projection error. No roof/proxy reactions or physical wall-height acceptance.'
+      : 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
     origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit,
+    ...(envelope ? { upperEnvelopeCoreStock: envelope, envelopeReceiverPaths: envelopeRoutes, envelopeFloorEntries, envelopeFloorProductDemands } : {}),
     ...(joints.length ? { explicitJointInterfaces: joints.map(j => ({ ...j,
       localResistanceAccepted: false as const, jointMomentCapacityAccepted: false as const })) } : {}),
     unresolvedReceiverIds: [...new Set(cuts.filter(r => r.status === 'unlocated-cut').map(r => r.receiverId))],
-    excludedInventory: ['FIRST exterior/court enclosure and roof cut actions', 'unquantified bearing beds, ties, core fills, fire encasement and unspecified pads',
+    excludedInventory: [envelope ? 'FIRST enclosure non-core materials/finishes/hardware and all roof cut actions; actual physical wall-height quantities' : 'FIRST exterior/court enclosure and roof cut actions', 'unquantified bearing beds, ties, core fills, fire encasement and unspecified pads',
       'permanent service/fixture loads beyond the authored finish budget', 'lower masonry/arch and foundation selfweight'],
     obligations, diagnostics: [...diagnostics], actualReceiverAndCoupleResistanceAccepted: false as const,
     completeHouseInventory: false as const, completeSignedLoadEnvelope: false as const, completeHouseProof: false as const }

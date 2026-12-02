@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { readGeorgianDesignSnapshot } from '../../../compiler/reference-house/current-design/georgian-source.js'
 import { prepareCurrentDesignCompile } from '../../../compiler/reference-house/current-design/compile.js'
 import { renderDrawingSceneV2Svg } from '../../../compiler/publication-drawing-v2/svg.js'
+import { sha256SemanticFingerprint } from '../../../compiler/core/identity.js'
 
 const compile = prepareCurrentDesignCompile(readGeorgianDesignSnapshot())
 const request = await compile.readSteelPrecastCase()
@@ -27,6 +28,18 @@ assert.equal(wallTermination.wholeFloorGravity.unresolvedReceiverIds.length, 0)
 assert.equal(rearEndPlate.wholeFloorGravity.unresolvedReceiverIds.length, 2)
 assert.ok(wallTermination.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
 const originalFirstMoments = rearEndPlate.wholeFloorGravity.audit.source.permanentFirstMomentsKnm
+const envelopeCore = await variant({ ...wallTermination.settings, caseId: 'rear-endplate-upper-envelope-core-budget',
+  schema: 'str-steel-precast-settings/10',
+  upperEnvelopeCore: JSON.parse(readFileSync(new URL('upper-envelope-core-inputs.json', import.meta.url), 'utf8')) })
+assert.ok(envelopeCore.wholeFloorGravity.status === 'computed-boundary-ledger')
+assert.deepEqual(envelopeCore.precastFloor, wallTermination.precastFloor)
+assert.ok(envelopeCore.wholeFloorGravity.upperEnvelopeCoreStock)
+assert.ok(envelopeCore.drawings.envelopeCore)
+assert.ok(envelopeCore.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-8)
+// The bound occupied overlay includes later window sill/width choices; the raw
+// water-replan fixture is a separate control and has a different clear area.
+assert.ok(Math.abs(envelopeCore.wholeFloorGravity.upperEnvelopeCoreStock.inventory.addedPermanentKn - 427.33140048749914) < 1e-8)
+assert.equal(envelopeCore.stability.sourceBudgetComparisonApplicable, false)
 const eastSplit = await variant({ caseId: 'east-ns-transverse-arch-cap', serviceSpineSupport: 'masonry-ns-east-split' })
 assert.equal(eastNs.precastFloor.units.length, 41)
 assert.equal(eastSplit.precastFloor.units.length, 43)
@@ -121,7 +134,47 @@ const outcome = (r: typeof baseline) => ({ caseId: r.caseId, section: r.section,
   diagnostics: r.diagnostics, source: r.source })
 const { drawings, ...record } = baseline
 const withoutDrawings = (r: typeof baseline) => { const { drawings, ...record } = r; return record }
+const envelopeWitness = (() => {
+  const g = envelopeCore.wholeFloorGravity
+  if (g.status !== 'computed-boundary-ledger' || !g.upperEnvelopeCoreStock) throw Error('Missing envelope stock witness')
+  const stock = g.upperEnvelopeCoreStock, groups = new Map<string, { wallId: string; receiverId: string; kind: string;
+    fullOriginalCoreWidthContained: boolean; cellCount: number; permanentKn: number; permanentFirstMomentsKnm: number[] }>()
+  for (const r of g.envelopeReceiverPaths!) {
+    const key = JSON.stringify([r.wallId, r.receiverId, r.kind, r.fullOriginalCoreWidthContained])
+    let v = groups.get(key)
+    if (!v) { v = { wallId: r.wallId, receiverId: r.receiverId, kind: r.kind,
+      fullOriginalCoreWidthContained: r.fullOriginalCoreWidthContained, cellCount: 0, permanentKn: 0, permanentFirstMomentsKnm: [0, 0] }; groups.set(key, v) }
+    v.cellCount++; v.permanentKn += r.permanentKn
+    for (let k = 0; k < 2; k++) v.permanentFirstMomentsKnm[k] += r.permanentKn * r.atXYMm[k] / 1000
+  }
+  return { schema: 'str-upper-envelope-core-witness/1', source: envelopeCore.source,
+    caseId: envelopeCore.caseId, settings: envelopeCore.settings,
+    scope: 'Opt-in current occupied FIRST enclosure-core stock budget. Exact plan quantity and finite source-cell routing; no selected vertical wall, construction distribution, lower path, product or resistance acceptance.',
+    fullLedgerSemanticSha256: sha256SemanticFingerprint(g),
+    reproduction: 'Compile the saved steel settings with the current bound source; the complete ledger is returned by the shared compiler, editor API and CLI. This compact receipt omits individual integration cells, which the producer hashes and recomputes.',
+    stock: { ...stock, walls: stock.walls.map(({ pieces, ...w }) => ({ ...w, cellCount: pieces.length,
+      cellsSemanticSha256: sha256SemanticFingerprint(pieces) })) },
+    receivingPaths: [...groups.values()],
+    completeAudit: g.audit,
+    beamTransfers: g.beamTransfers.map(({ loads, originIds, ...b }) => ({ ...b, sourceLoadCount: loads.length,
+      sourceOriginCount: originIds.length, loadsSemanticSha256: sha256SemanticFingerprint(loads) })),
+    floorProducts: g.envelopeFloorProductDemands!.map(({ envelopePieceIds, ...p }) => ({ ...p,
+      envelopeCellCount: envelopePieceIds.length, envelopeCellIdsSemanticSha256: sha256SemanticFingerprint(envelopePieceIds) })),
+    unresolvedReceiverIds: g.unresolvedReceiverIds,
+    fullCoreDistributionRequiredCellCount: g.envelopeReceiverPaths!.filter(r => !r.fullOriginalCoreWidthContained).length,
+    openingTransferRequiredCutCount: g.terminalCuts.filter(c => c.openingTransferRequired).length,
+    knownReceiverContactDemands: envelopeCore.knownReceiverContactDemands,
+    upperWallEditAssessment: envelopeCore.upperWallEditAssessment,
+    sourceBudgetStabilityComparisonApplicable: envelopeCore.stability.sourceBudgetComparisonApplicable,
+    completeHouseInventory: false, completeHouseProof: false,
+    obligations: ['Locate actual wall base and head: plank ends and portal tops are not one datum.',
+      'Qualify full-core distribution, physical bedding, floor products, restraint and finite receiver resistance.',
+      'Continue loads through lower openings, jambs, arches and foundations.',
+      'Add excluded finishes, hardware, roof and other full-house inventory.'] }
+})()
 const outputs = new Map([
+  ['steel-precast-upper-envelope-core.json', JSON.stringify(envelopeWitness, null, 2) + '\n'],
+  ['steel-precast-upper-envelope-core.svg', renderDrawingSceneV2Svg(envelopeCore.drawings.envelopeCore!)],
   ['steel-precast-wall-termination.json', JSON.stringify({ schema: 'str-upper-wall-termination-witness/1',
     source: wallTermination.source, caseId: wallTermination.caseId, settings: wallTermination.settings,
     scope: 'Explicit upper-wall termination candidate; original 12000 mm endpoints remain the adverse control. No enclosure, end bond, lower path or resistance acceptance.',

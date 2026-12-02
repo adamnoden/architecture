@@ -12,6 +12,7 @@ import { readFloorSectionCuts } from './structural-floor-cuts.js'
 import {admitSplitPlantRoomChoice} from './inlet-split-plant-room-choice.js'
 import { admitStudyLightingCase } from './assemblies/study-lighting-case.js'
 import { admitSteelPrecastSettings } from './steel-precast-kernel.js'
+import { admitEnvelopeCoreChoice } from './upper-envelope-core-kernel.js'
 
 /** Transport envelope only. The engineering compiler owns stage/source admission. */
 export interface EngineeringDocument {
@@ -32,6 +33,7 @@ export interface EngineeringTicket {
   readonly documentJson: string
 }
 export const editablePlantCarrierId='HAD/plant-pipe-carriers'
+export const editableEnvelopeCoreId='STR/FIRST/envelope-core-stock'
 export const editableStudyLightingLiningId='IAS/STUDY/first-lighting-lining-entry'
 export const editableStoreDrainId='HAD/store-factory-lowpoint-drain'
 export const editableStoreDrainFields=['restrictionMaximumBoreMm','maximumCompleteDryCargoKg','cargoResidualBudgetKg','retainedBlankWidthMm','maximumPickupAboveLowPointMm'] as const
@@ -113,6 +115,15 @@ export function applyEngineeringEdit(state: EngineeringEditorState, transaction:
       const current = admitSteelPrecastSettings(state.document.stages.steelPrecast)
       const choice = admitSteelPrecastSettings({ ...current, upperWallEdits: { ...current.upperWallEdits,
         walls: [...current.upperWallEdits.walls.filter(w => w.id !== operation.wallId), { id: operation.wallId, fromMm: operation.fromMm, toMm: operation.toMm }] } })
+      if (finiteJson(choice) === finiteJson(current)) return { status: 'applied', state }
+      stages = { ...state.document.stages, steelPrecast: choice }
+    } else if (record(operation) && operation.kind === 'replace-steel-envelope-core-choice') {
+      if (transaction.units !== 'mm' || !exact(operation, ['kind', 'assemblyId', 'choice']) || operation.assemblyId !== editableEnvelopeCoreId) {
+        throw new TypeError('Expected a complete source envelope core-stock choice')
+      }
+      const current = admitSteelPrecastSettings(state.document.stages.steelPrecast)
+      const choice = admitSteelPrecastSettings({ ...current, schema: 'str-steel-precast-settings/10',
+        rearEndPlate: current.rearEndPlate ?? null, upperEnvelopeCore: admitEnvelopeCoreChoice(operation.choice) })
       if (finiteJson(choice) === finiteJson(current)) return { status: 'applied', state }
       stages = { ...state.document.stages, steelPrecast: choice }
     } else if (record(operation) && operation.kind === 'set-roof-pitch') {
