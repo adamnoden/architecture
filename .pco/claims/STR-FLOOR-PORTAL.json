@@ -9,8 +9,8 @@
     "label": "zerg-20261202-root"
   },
   "claimedAt": "2026-12-02T13:33:00.471Z",
-  "heartbeatAt": "2026-12-02T15:23:16.177Z",
-  "expiresAt": "2026-12-02T17:23:16.177Z",
+  "heartbeatAt": "2026-12-02T15:42:30.864Z",
+  "expiresAt": "2026-12-02T17:42:30.864Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "600da76c-c6fd-46d2-9bad-e93139b85d89",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "PR #1647 exact69ed remains16/17 green; all successor sources durably published: wall9c8d66, lining38eb9a, seized-guidee8d3; combined authored model frozen, shared receipts refreshing",
-    "next": "Observe full health and fresh three-owner preflights before merge; publish and verify combined successor after metadata refresh",
-    "blocker": "Full health CI pending; source output is preserved"
+    "evidence": "PR #1647 head69ed still16/17 green; combined successor remotely preserved cf0541410cd586a0d6ce9221ec654534dabe00be on work/assembly-cases-20261202, exact tested tree bfcf96f7; all focused suites and strict producers pass",
+    "next": "Observe first full health; fresh three-owner preflights and expected-head merge; then reconcile successor with main, bind its PR and require exact-head CI",
+    "blocker": "First full repository health remains running; all successor source and metadata recoverable remotely"
   }
 }
