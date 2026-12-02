@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T13:33:41.942Z",
-  "heartbeatAt": "2026-12-02T13:52:13.381Z",
-  "expiresAt": "2026-12-02T14:37:13.381Z",
+  "heartbeatAt": "2026-12-02T13:57:53.851Z",
+  "expiresAt": "2026-12-02T15:57:53.851Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "PR1647/head2e0613a2 preserves reviewed recovery; own HAD8 tests passed. Local unpublished anchor continuation30fc6ab9 passed8 saved/native/API/CLI tests168.18s, native7 independent controls, typecheck, strict producer/source audit and cold unit/sign review; no new installed acceptance.",
-    "next": "On root request run fresh own canonical publication preflight on final validated recovery head; after its merge integrate/publish separate validated anchor continuation",
-    "blocker": "Recovery exact-head CI/preflight pending; anchor continuation intentionally unpublished until recovery merge"
+    "evidence": "PR1647 recovery2e0613a2 plus root-reviewed local anchor30fc6ab9 and IAS3f8c70cd0 are being integrated into final shared head. Own anchor8 source-bound saved/API/CLI/native tests, native7 independent controls, typecheck, strict producer/audit0 and cold sign/unit review passed. IAS independent conservation cold review passed.",
+    "next": "Observe final root-published combined head and fresh full CI; run own exact-head canonical HAD75 publication preflight when root requests",
+    "blocker": "Final combined head/CI/preflight pending; reference receiver/installed/material/owner acceptance remain open"
   }
 }
