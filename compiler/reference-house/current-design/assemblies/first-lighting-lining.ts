@@ -11,7 +11,8 @@ type Piece={id:string;fromYMm:number;toYMm:number;clearRadiusMm:readonly[number,
 const dist=(a:P,b:P)=>Math.hypot(...a.map((v,k)=>v-b[k]!))
 export function deriveLiningProfile(f:F,wall:LightingBasis['electrical']['walls'][number],q:StudyCableInstallationDesign,c:FirstLightingLiningChoice){
  const positive=(v:number)=>Number.isFinite(v)&&v>0
- if(admitFirstLightingLiningChoice(c)===null||q.schema!=='ias-study-cable-installation/2'||![q.sleeveOuterMm,q.sleeveWallMm].every(positive)||q.sleeveOuterMm<=2*q.sleeveWallMm||c.liningRadialShellThicknessMm!==q.sleeveWallMm)throw TypeError('IAS_LINING_PROFILE_DOMAIN')
+ const normal=c.schema==='ias-study-lining-bellmouth/2',thickness=normal?c.liningNormalShellThicknessMm:c.liningRadialShellThicknessMm
+ if(admitFirstLightingLiningChoice(c)===null||q.schema!=='ias-study-cable-installation/2'||![q.sleeveOuterMm,q.sleeveWallMm].every(positive)||q.sleeveOuterMm<=2*q.sleeveWallMm||thickness!==q.sleeveWallMm)throw TypeError('IAS_LINING_PROFILE_DOMAIN')
  const crossing=f.wallCrossings.find(v=>v.wallId===c.wallId)
  if(f.way!==c.wayId||wall.id!==c.wallId||wall.a[1]!==wall.b[1]||!crossing||!Number.isFinite(wall.t)||wall.t<=0||crossing.coreNormalRangeMm.length!==2||!crossing.coreNormalRangeMm.every(Number.isFinite)||!Number.isFinite(crossing.boreDiameterMm)||crossing.boreDiameterMm<=0)throw TypeError('IAS_LINING_PROFILE_CURRENT_SOURCE_REQUIRED')
  const full:[number,number]=[wall.a[1]!-wall.t/2,wall.a[1]!+wall.t/2],core=crossing.coreNormalRangeMm
@@ -21,11 +22,26 @@ export function deriveLiningProfile(f:F,wall:LightingBasis['electrical']['walls'
  const pieces:Piece[]=[{id:'room-lining',fromYMm:full[0],toYMm:core[0]!,clearRadiusMm:[roomRadius,coreRadius]},{id:'structural-core',fromYMm:core[0]!,toYMm:core[1]!,clearRadiusMm:[coreRadius,coreRadius]},{id:'far-lining',fromYMm:core[1]!,toYMm:full[1],clearRadiusMm:[coreRadius,farRadius]}]
  const maximumRadiusSlope=Math.max(...pieces.map(v=>Math.abs(v.clearRadiusMm[1]-v.clearRadiusMm[0])/(v.toYMm-v.fromYMm)))
  const radiusAt=(y:number)=>{if(y<=full[0])return roomRadius;if(y>=full[1])return farRadius;const p=pieces.find(p=>y>=p.fromYMm&&y<=p.toYMm)!;return p.clearRadiusMm[0]+(p.clearRadiusMm[1]-p.clearRadiusMm[0])*(y-p.fromYMm)/(p.toYMm-p.fromYMm)}
+ // Parallel normal-offset faces, with conservative miter intersections. Clipping
+ // each face independently at the old core planes would lose normal thickness.
+ // This is a geometric enclosure, not a formed sheet, bend or axial-joint design.
+ const lines=pieces.map(p=>{const slope=(p.clearRadiusMm[1]-p.clearRadiusMm[0])/(p.toYMm-p.fromYMm);return{slope,intercept:p.clearRadiusMm[0]-slope*p.fromYMm+thickness*(normal?Math.hypot(1,slope):1)}})
+ const joins=pieces.slice(1).map((p,i)=>Math.abs(lines[i]!.slope-lines[i+1]!.slope)<1e-12?p.fromYMm:(lines[i+1]!.intercept-lines[i]!.intercept)/(lines[i]!.slope-lines[i+1]!.slope))
+ const outerYs=[full[0],...joins,full[1]]
+ if(outerYs.some((y,i)=>!Number.isFinite(y)||(i>0&&y<=outerYs[i-1]!)))throw TypeError('IAS_LINING_NORMAL_OFFSET_JUNCTION_DOMAIN')
+ const outerPieces=pieces.map((p,i)=>({id:p.id,fromYMm:outerYs[i]!,toYMm:outerYs[i+1]!,outerRadiusMm:[lines[i]!.slope*outerYs[i]!+lines[i]!.intercept,lines[i]!.slope*outerYs[i+1]!+lines[i]!.intercept] as const}))
+ const maximumOuterAtCore=Math.max(...outerPieces.flatMap((p,i)=>{const a=Math.max(p.fromYMm,core[0]!),z=Math.min(p.toYMm,core[1]!);return a<=z?[lines[i]!.slope*a+lines[i]!.intercept,lines[i]!.slope*z+lines[i]!.intercept]:[]}))
+ const coreReserve=(crossing.boreDiameterMm-2*maximumOuterAtCore)/2-c.liningOpeningRadialAllowanceMm
+ const extraReserve=normal?c.minimumAdditionalInstallationRadialReserveMm:0
+ const integrate=(a:number,z:number,h:number)=>h*(a*a+a*z+z*z)/3
+ const installationBudget={sourceCoreBoreDiameterMm:crossing.boreDiameterMm,maximumBodyDiameterWithinCoreMm:2*maximumOuterAtCore,authoredConstructionRadialAllowanceMm:c.liningOpeningRadialAllowanceMm,minimumAdditionalRadialReserveMm:extraReserve,remainingUnallocatedRadialReserveMm:coreReserve,reserveAfterRequirementMm:coreReserve-extraReserve,requiredCoreBoreDiameterMm:2*(maximumOuterAtCore+c.liningOpeningRadialAllowanceMm+extraReserve),suppliedDimensionalTolerances:null,junctionScope:'Conservative parallel-face miter enclosure; finite bend radius, joints, manufacture and supplied tolerance remain unqualified.'}
+ const shell:Partial<{normalShellThicknessMm:number;outerPieces:typeof outerPieces;installationBudget:typeof installationBudget;radialShellThicknessMm:number}>=normal?{normalShellThicknessMm:thickness,outerPieces,installationBudget}:{radialShellThicknessMm:thickness}
  return{wallId:wall.id,wayId:f.way,fullWallYMm:full,coreYMm:core,axisXZMm:[crossing.centreMm[0]!,crossing.centreMm[2]!] as const,pieces,maximumRadiusSlope,gradientBound:Math.hypot(1,maximumRadiusSlope),radiusAt,
-  coreBoreDiameterMm:crossing.boreDiameterMm,coreOuterDiameterMm:q.sleeveOuterMm,coreBodyToBoreReserveMm:(crossing.boreDiameterMm-q.sleeveOuterMm)/2-c.liningOpeningRadialAllowanceMm,
-  radialShellThicknessMm:c.liningRadialShellThicknessMm,conicalInteriorNormalThicknessMm:pieces.map(p=>({id:p.id,thicknessMm:c.liningRadialShellThicknessMm/Math.hypot(1,(p.clearRadiusMm[1]-p.clearRadiusMm[0])/(p.toYMm-p.fromYMm))})),
-  liningOpenings:pieces.filter(p=>p.id!=='structural-core').map(p=>({...p,requiredOpeningDiameterMm:p.clearRadiusMm.map(r=>2*(r+c.liningRadialShellThicknessMm+c.liningOpeningRadialAllowanceMm))})),
-  shellVolumeMm3:pieces.reduce((n,p)=>{const [a,z]=p.clearRadiusMm,t=c.liningRadialShellThicknessMm;return n+Math.PI*(p.toYMm-p.fromYMm)/3*((a+t)**2+(a+t)*(z+t)+(z+t)**2-a*a-a*z-z*z)},0)}
+  coreBoreDiameterMm:crossing.boreDiameterMm,coreOuterDiameterMm:q.sleeveOuterMm,coreBodyToBoreReserveMm:normal?coreReserve:(crossing.boreDiameterMm-q.sleeveOuterMm)/2-c.liningOpeningRadialAllowanceMm,
+  ...shell,
+  conicalInteriorNormalThicknessMm:pieces.map(p=>({id:p.id,thicknessMm:normal?thickness:thickness/Math.hypot(1,(p.clearRadiusMm[1]-p.clearRadiusMm[0])/(p.toYMm-p.fromYMm))})),
+  liningOpenings:pieces.filter(p=>p.id!=='structural-core').map(p=>({...p,requiredOpeningDiameterMm:p.clearRadiusMm.map(r=>2*(r+thickness*(normal?Math.hypot(1,(p.clearRadiusMm[1]-p.clearRadiusMm[0])/(p.toYMm-p.fromYMm)):1)+c.liningOpeningRadialAllowanceMm+extraReserve))})),
+  shellVolumeMm3:normal?Math.PI*(outerPieces.reduce((n,p)=>n+integrate(...p.outerRadiusMm,p.toYMm-p.fromYMm),0)-pieces.reduce((n,p)=>n+integrate(...p.clearRadiusMm,p.toYMm-p.fromYMm),0)):pieces.reduce((n,p)=>{const [a,z]=p.clearRadiusMm,t=thickness;return n+Math.PI*(p.toYMm-p.fromYMm)/3*((a+t)**2+(a+t)*(z+t)+(z+t)**2-a*a-a*z-z*z)},0)}
 }
 export function compareFirstLightingLining(b:LightingBasis,f:F,s:{bendRadiusMm:number;settingMm:number;clearanceMm:number},q:StudyCableInstallationDesign,c:FirstLightingLiningChoice,obstacles:readonly{id:string;box:P}[],rawSibling:{pathMm:readonly P[];curveErrorMm:number},existingHands:{necessaryHandAndArmGeometry:boolean;hands:readonly{id:string;boxMm:P}[]}){
  const point=(p:P,n:number)=>Array.isArray(p)&&p.length===n&&p.every(Number.isFinite)
@@ -47,8 +63,8 @@ export function compareFirstLightingLining(b:LightingBasis,f:F,s:{bendRadiusMm:n
   if(!checks.length)throw TypeError('IAS_LINING_WALL_CROSSING_MISSING')
   return{offsetMm:D,spatialCoverMm:spatial,phaseCoverMm:cover,curveErrorMm:pose.errorMm,profileGradientBound:profile.gradientBound,minimum:checks.reduce((a,z)=>a.reserveMm<z.reserveMm?a:z)}
  })
- const rawIndex=cablePathIndex(rawSibling.pathMm),hardware=profile.pieces.map(p=>{
-  const outer=Math.max(...p.clearRadiusMm)+c.liningRadialShellThicknessMm,a=[profile.axisXZMm[0],p.fromYMm,profile.axisXZMm[1]],z=[profile.axisXZMm[0],p.toYMm,profile.axisXZMm[1]],rows=obstacles.map(o=>({id:o.id,reserveMm:segmentBoxDistance(a,z,o.box)-outer-2*s.settingMm}))
+ const rawIndex=cablePathIndex(rawSibling.pathMm),radialThickness=c.schema==='ias-study-lining-bellmouth/1'?c.liningRadialShellThicknessMm:0,hardware=(profile.outerPieces??profile.pieces.map(p=>({...p,outerRadiusMm:p.clearRadiusMm.map(r=>r+radialThickness)}))).map(p=>{
+  const outer=Math.max(...p.outerRadiusMm),a=[profile.axisXZMm[0],p.fromYMm,profile.axisXZMm[1]],z=[profile.axisXZMm[0],p.toYMm,profile.axisXZMm[1]],rows=obstacles.map(o=>({id:o.id,reserveMm:segmentBoxDistance(a,z,o.box)-outer-2*s.settingMm}))
   return{id:p.id,axisMm:[a,z],maximumOuterRadiusMm:outer,outerEnvelopeScope:'Filled enclosing capsule; conservative for the tapered shell and its ends.',minimumRetained:rows.reduce((a,z)=>a.reserveMm<z.reserveMm?a:z),rawSocketReserveMm:rawIndex.segment(a,z)-outer-q.capOuterMm/2-rawSibling.curveErrorMm-2*s.settingMm}
  })
  const hand=q.hands,x=f.verticesMm.at(-2)![0]!,run=x-f.entryMm[0]!,angle=q.firstLighting.lowerBendContactAngleDeg*Math.PI/180,lowerMin=x-run*(1-Math.cos(angle)),upper=x-hand.upperContactBeforeRiserMm
@@ -59,7 +75,7 @@ export function compareFirstLightingLining(b:LightingBasis,f:F,s:{bendRadiusMm:n
  const handProjection={minimumHandXMm:handMinX,minimumArmXMm:armMinX,maximumHardwareXMm:hardwareMaxX,handReserveMm:handMinX-hardwareMaxX-2*s.settingMm,armReserveMm:armMinX-hardwareMaxX-2*s.settingMm,scope:'Uniform X-projection bound for every declared existing contact/arm pose. B<=entry run bounds the lower contact; upper/vertical/seat X and hand widths are fixed in the same family. Existing reach/retained/raw-sibling checks remain required.'}
  const min=Math.min(...phases.map(p=>p.minimum.reserveMm)),bodyOK=hardware.every(h=>h.minimumRetained.reserveMm>=s.clearanceMm&&h.rawSocketReserveMm>=s.clearanceMm),handOK=existingHands.necessaryHandAndArmGeometry&&Math.min(handProjection.handReserveMm,handProjection.armReserveMm)>=s.clearanceMm,axialCapEnvelopeReserveMm=Math.min(...profile.pieces.flatMap(p=>p.clearRadiusMm))-q.capOuterMm/2-q.guideEccentricityMm-q.guideRadialClearanceMm
  const {radiusAt,...serialProfile}=profile
- return{schema:'ias-first-lighting-lining-result/1',units:'mm',designDigest:sha256SemanticFingerprint({b,f,s,q,c,obstacles,rawSibling,existingHands}),profile:serialProfile,phases,minimumCableReserveMm:min,hardware,handProjection,axialCapEnvelopeReserveMm,coreBoreUnchanged:true,necessaryGeometry:min>=0&&profile.coreBodyToBoreReserveMm>=0&&axialCapEnvelopeReserveMm>=0&&bodyOK&&handOK,
+ return{schema:'ias-first-lighting-lining-result/1',units:'mm',designDigest:sha256SemanticFingerprint({b,f,s,q,c,obstacles,rawSibling,existingHands}),profile:serialProfile,phases,minimumCableReserveMm:min,hardware,handProjection,axialCapEnvelopeReserveMm,coreBoreUnchanged:true,necessaryGeometry:min>=0&&(profile.installationBudget?.reserveAfterRequirementMm??profile.coreBodyToBoreReserveMm)>=0&&axialCapEnvelopeReserveMm>=0&&bodyOK&&handOK,
   continuousBound:'g=r(y)-radialDistance has Lipschitz bound sqrt(1+maxRadiusSlope²). This multiplies cable radius plus spatial/curve/nearest-phase allowances. The same2mm/mm local family bound gives one full phase-step cover. Endpoint radii extend constantly only for tube points straddling the actual wall faces.',
   qualifications:{wholeCutTransferAccepted:false,ownCableSelfContactAccepted:false,suppliedHardwareAccepted:false,sealFireAirAcousticAccepted:false,materialAdmission:false,installedAcceptance:false,ownerAcceptance:false}}
 }

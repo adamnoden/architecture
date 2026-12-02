@@ -6,6 +6,7 @@ import {deriveLiningProfile,compareFirstLightingLining,type FirstLightingLiningC
 import {drawFirstLightingLining} from './current-design/assemblies/first-lighting-lining-view.js'
 const q=JSON.parse(readFileSync('project/ias/studies/lighting-component-references.json','utf8')).circuitDesign.installation as StudyCableInstallationDesign
 const c=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-inputs.json','utf8')) as FirstLightingLiningChoice
+const normal=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-normal-inputs.json','utf8')) as Extract<FirstLightingLiningChoice,{schema:'ias-study-lining-bellmouth/2'}>
 // A declared isolated fixture; whole-house applicability comes from the driver.
 const f={way:c.wayId,verticesMm:[[960,3515,2925],[960,3118.5,2925],[1205,3118.5,2925],[1205,3118.5,250],[1115,3118.5,250]],entryMm:[1115,3118.5,250],wallCrossings:[{wallId:c.wallId,centreMm:[960,3247.5,2925],coreNormalRangeMm:[3177.5,3317.5],boreDiameterMm:20}],cable:{diameterMm:6.6,kgKm:155},pathMm:[],lengthMm:0,sourceInterfaceMm:[960,3515,2925],chordErrorMm:0}
 const wall={id:c.wallId,a:[500,3247.5],b:[2000,3247.5],t:194,structuralCore:[3177.5,3317.5]} as never
@@ -66,4 +67,50 @@ test('a larger core body, new retained obstruction and malformed/missing source 
  assert.throws(()=>deriveLiningProfile({...f,wallCrossings:[]},wall,q,c),/CURRENT_SOURCE_REQUIRED/)
  assert.throws(()=>deriveLiningProfile(f,{...wall as object,structuralCore:[3177,3317.5]}as never,q,c),/CORE_SOURCE_CONTRADICTION/)
  assert.throws(()=>compare(c,{...q,phaseStepMm:NaN}),/COMPARISON_DOMAIN/)
+})
+test('normal offset includes miter junctions and rejects the unchanged bore without inventing supplied tolerances',()=>{
+ const a=compare(normal),p=a.profile,budget=p.installationBudget!
+ assert.ok(p.conicalInteriorNormalThicknessMm.every(v=>v.thicknessMm===1))
+ const radial=Math.hypot(1,5/27)
+ assert.ok(Math.abs(p.liningOpenings[0]!.requiredOpeningDiameterMm[0]!-(28+2*radial))<1e-10)
+ assert.ok(p.outerPieces![0]!.toYMm>p.coreYMm[0]!)
+ assert.ok(Math.abs(budget.maximumBodyDiameterWithinCoreMm-(16+2*radial))<1e-10)
+ assert.ok(Math.abs(p.coreBodyToBoreReserveMm-(1-radial))<1e-10)
+ assert.ok(Math.abs(budget.requiredCoreBoreDiameterMm-(18+2*radial))<1e-10)
+ assert.equal(p.coreBoreDiameterMm,20);assert.equal(a.coreBoreUnchanged,true);assert.equal(a.necessaryGeometry,false)
+ assert.equal(budget.suppliedDimensionalTolerances,null)
+ const base=compare();assert.deepEqual(a.phases,base.phases,'The clear aperture, cable and all phase allowances are unchanged')
+ const reserve=compare({...normal,minimumAdditionalInstallationRadialReserveMm:1})
+ assert.ok(Math.abs(reserve.profile.installationBudget!.requiredCoreBoreDiameterMm-budget.requiredCoreBoreDiameterMm-2)<1e-10)
+ assert.equal(reserve.necessaryGeometry,false);assert.deepEqual(reserve.phases,a.phases)
+ const straight=compare({...normal,roomMouthClearDiameterMm:16})
+ assert.ok(Math.abs(straight.profile.coreBodyToBoreReserveMm)<1e-10)
+ assert.ok(straight.minimumCableReserveMm<0);assert.equal(straight.necessaryGeometry,false)
+ for(const bad of [{...normal,minimumAdditionalInstallationRadialReserveMm:-1},{...normal,minimumAdditionalInstallationRadialReserveMm:NaN},{...normal,liningNormalShellThicknessMm:0},{...normal,suppliedToleranceMm:0},{...normal,liningRadialShellThicknessMm:1}])assert.throws(()=>compare(bad),/PROFILE_DOMAIN/)
+})
+test('independent segment distances challenge the normal miter shell, including both shifted junctions',()=>{
+ const p=deriveLiningProfile(f,wall,q,normal),distance=(v:number[],a:number[],b:number[])=>{const d=b.map((z,k)=>z-a[k]!),t=Math.max(0,Math.min(1,d.reduce((n,z,k)=>n+(v[k]!-a[k]!)*z,0)/d.reduce((n,z)=>n+z*z,0)));return Math.hypot(...v.map((z,k)=>z-a[k]!-t*d[k]!))}
+ const inner=p.pieces.map(v=>[[v.fromYMm,v.clearRadiusMm[0]],[v.toYMm,v.clearRadiusMm[1]]])
+ for(const face of p.outerPieces!){
+  for(let j=0;j<=100;j++){
+   const v=[face.fromYMm+(face.toYMm-face.fromYMm)*j/100,face.outerRadiusMm[0]+(face.outerRadiusMm[1]-face.outerRadiusMm[0])*j/100]
+   const nearest=Math.min(...inner.map(([a,b])=>distance(v,a!,b!)))
+   assert.ok(nearest>=1-1e-9,'The outer boundary may not cut below the declared minimum normal thickness')
+  }
+ }
+ // Independently challenge the whole 1mm neighbourhood, including each exact
+ // source vertex. Equal azimuth minimizes dy²+r1²+r2²−2r1r2*cos(delta), so the
+ // meridional enclosure also controls the revolved 3D normal tube.
+ const outer=(y:number)=>{const z=p.outerPieces!.find(z=>y>=z.fromYMm-1e-9&&y<=z.toYMm+1e-9)!;return z.outerRadiusMm[0]+(z.outerRadiusMm[1]-z.outerRadiusMm[0])*(y-z.fromYMm)/(z.toYMm-z.fromYMm)}
+ let minimum=Infinity,count=0
+ for(const z of p.pieces)for(let j=0;j<=120;j++){
+  const y=z.fromYMm+(z.toYMm-z.fromYMm)*j/120,r=z.clearRadiusMm[0]+(z.clearRadiusMm[1]-z.clearRadiusMm[0])*j/120
+  for(let a=0;a<360;a+=3){const yy=y+Math.cos(a*Math.PI/180),rr=r+Math.sin(a*Math.PI/180)
+   if(yy<p.fullWallYMm[0]||yy>p.fullWallYMm[1]||rr<p.radiusAt(yy))continue
+   minimum=Math.min(minimum,outer(yy)-rr);count++
+  }
+ }
+ assert.ok(count>20000);assert.ok(minimum>=-1e-8)
+ const svg=drawFirstLightingLining(compare(normal),f,50,normal)
+ assert.match(svg,/30.034 lining opening/);assert.match(svg,/bore budget REJECTED/)
 })
