@@ -63,11 +63,7 @@ def solve_carrier_comparison(payload):
         raise ValueError('Explicit versioned finite carrier request required')
     c = payload['choice']
     fields = {'schema', 'sourceGuideXMm', 'upperStoreGuideXMm', 'lowerStoreGuideZMm', 'treeTipOffsetMm', 'lowerPostReleaseZMm', 'clearanceTargetMm', 'sectionsMm', 'dimensionsMm', 'hangerLaw'}
-    seized = c.get('schema') == 'had-plant-carrier-choice/2'
-    if seized:
-        fields.add('referenceGuideLaw')
-    scalars = [v for k, v in c.items() if k not in ['schema', 'sectionsMm', 'dimensionsMm', 'hangerLaw', 'referenceGuideLaw']]
-    if set(c) != fields or (c.get('referenceGuideLaw') != 'G-Z-seized' if seized else c.get('schema') != 'had-plant-carrier-choice/1') or not finite(scalars) or min(scalars) <= 0:
+    if set(c) != fields or c['schema'] != 'had-plant-carrier-choice/1' or (not finite([v for k, v in c.items() if k not in ['schema', 'sectionsMm', 'dimensionsMm', 'hangerLaw']])) or (min((v for k, v in c.items() if k not in ['schema', 'sectionsMm', 'dimensionsMm', 'hangerLaw'])) <= 0):
         raise ValueError('Positive explicit carrier geometry choice required')
     if c['hangerLaw'] not in ['braced-rhs', 'unbraced-axial-rods']:
         raise ValueError('Unsupported carrier hanger law')
@@ -87,13 +83,6 @@ def solve_carrier_comparison(payload):
         raise ValueError('Collar/knee dimensions cannot contain the proposed RHS toe')
     source = payload['reference']
     q = copy.deepcopy(payload['pipeRequest'])
-    if seized:
-        guides = [s for s in q['supports'] if s['id'] == 'G']
-        if len(guides) != 1 or guides[0]['axes'] != [0, 1]:
-            raise ValueError('G-Z seizure comparison requires the source G guide to slide in Z with X/Y restrained')
-        # A seized collar couples the same pipe/carrier G node in Z as well.
-        # It does not fix G to space, change steel stock or add a rigid anchor.
-        guides[0]['axes'] = [0, 1, 2]
     choice = payload['choice']
     additional = additional_guides(q, source, choice)
     q['supports'] += additional
@@ -516,16 +505,7 @@ def solve_carrier_comparison(payload):
                          'anchorEnvelopeComputed': True, 'anchorEnvelopeIsReferenceRestraintOnly': True,
                          'operatingEnvelopeAccepted': False}}
         geometry = [{'id': f.name, 'contacts': f.contacts, 'anchors': [{'id': n, 'pointMm': f.m.nodes[n]} for n, ax in f.m.fixed if ax == 0], 'knownRhsAndPlateMassKg': f.kg(), 'members': f.edges, 'plates': f.plates} for f in frames]
-    answer = {'schema': 'had-plant-carrier-result/1', 'source': payload['source'], 'choice': choice, 'scope': 'Prospective finite-carrier comparison only. RC200 reference/core face rigid attachment laws unqualified; no actual anchor/joint/port/hanger/installed or deformed-clearance acceptance. Authored RHS sections use sharp-corner I/thin-wall J. Known stock only; collars, bolts, welds, actual shop cuts and thermal interfaces unresolved. Steel temperature0; separately recovered gravity, pressure, uniform copper temperature and independent signed chord-temperature force influences.', 'steelLaw': payload['steelLaw'], 'carrierLaw': material, 'knownRhsAndPlateMassKg': sum((f.kg() for f in frames)), 'guideDOFs': DOFs, 'supports': q['supports'], 'supportReceiverPointIsWrenchReferenceOnly': True, 'anchorMovementLaw': 'Rigid reference plates; actual RC and masonry movement/resistance unqualified', 'geometry': geometry, 'carrierNumericalVerification': {f.name: {'maximumFreeResidualNOrNmm': f.maximumFreeResidualNOrNmm, 'maximumClosureNOrNm': f.maximumClosureNOrNm} for f in frames}, 'cases': rows, 'actualAnchorsJointsAndGripQualified': False, 'installedClearanceAccepted': False, 'actualApparatusPortLawQualified': False, 'nativeHouseActionsAdopted': False, 'independentSegmentThermalEnvelopeComputed': True, 'loadFamily': 'separate gravity, uniform-source-pressure, uniform and independent signed chord copper-temperature comparisons; steel temperature0; reference attachment movements0'}
-    if seized:
-        answer['supportLawComparison'] = {
-            'state': 'adverse-reference-G-Z-seizure',
-            'guideId': 'G', 'additionalCoupledTranslationAxes': [2],
-            'guideFixedToSpace': False,
-            'scope': 'The existing G collar also couples Z to its finite carrier. The same physical stock, receiver and source loads remain. This is an adverse locked-translation comparison, not a friction, slip-force, actual seized-joint or anchor-capacity law.',
-            'actualHardwareLawQualified': False, 'operatingAcceptance': False}
-    return answer
-
+    return {'schema': 'had-plant-carrier-result/1', 'source': payload['source'], 'choice': choice, 'scope': 'Prospective finite-carrier comparison only. RC200 reference/core face rigid attachment laws unqualified; no actual anchor/joint/port/hanger/installed or deformed-clearance acceptance. Authored RHS sections use sharp-corner I/thin-wall J. Known stock only; collars, bolts, welds, actual shop cuts and thermal interfaces unresolved. Steel temperature0; separately recovered gravity, pressure, uniform copper temperature and independent signed chord-temperature force influences.', 'steelLaw': payload['steelLaw'], 'carrierLaw': material, 'knownRhsAndPlateMassKg': sum((f.kg() for f in frames)), 'guideDOFs': DOFs, 'supports': q['supports'], 'supportReceiverPointIsWrenchReferenceOnly': True, 'anchorMovementLaw': 'Rigid reference plates; actual RC and masonry movement/resistance unqualified', 'geometry': geometry, 'carrierNumericalVerification': {f.name: {'maximumFreeResidualNOrNmm': f.maximumFreeResidualNOrNmm, 'maximumClosureNOrNm': f.maximumClosureNOrNm} for f in frames}, 'cases': rows, 'actualAnchorsJointsAndGripQualified': False, 'installedClearanceAccepted': False, 'actualApparatusPortLawQualified': False, 'nativeHouseActionsAdopted': False, 'independentSegmentThermalEnvelopeComputed': True, 'loadFamily': 'separate gravity, uniform-source-pressure, uniform and independent signed chord copper-temperature comparisons; steel temperature0; reference attachment movements0'}
 if __name__ == '__main__':
     try:
         json.dump(solve_carrier_comparison(json.load(sys.stdin)), sys.stdout, allow_nan=False)
