@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 75,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
   "holder": {
     "kind": "chatgpt",
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T13:33:41.942Z",
-  "heartbeatAt": "2026-12-02T17:45:16.673Z",
-  "expiresAt": "2026-12-02T18:30:16.673Z",
+  "heartbeatAt": "2026-12-02T17:45:57.246Z",
+  "expiresAt": "2026-12-02T17:45:57.246Z",
   "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
@@ -40,5 +40,7 @@
     "next": "Continue bounded conditional G component on isolated work/plant-G-joint-resumed-20261202, restore strict source and saved/API/CLI proofs, then publish reviewed checkpoint.",
     "blocker": "Source registration, final propagation tests and exact-head review pending; no capacity or operating acceptance."
   },
-  "note": "Separate subsequent G-Z checkpoint branch work/plant-G-seizure-20261202 at e8d3cb931b566fbe6080c56718614a7a963251d3; not included in PR1647"
+  "note": "Separate subsequent G-Z checkpoint branch work/plant-G-seizure-20261202 at e8d3cb931b566fbe6080c56718614a7a963251d3; not included in PR1647",
+  "releasedAt": "2026-12-02T17:45:57.246Z",
+  "releaseReason": "handoff"
 }
