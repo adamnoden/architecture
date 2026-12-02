@@ -9,12 +9,12 @@
     "label": "zerg-20261202-root-envelope"
   },
   "claimedAt": "2026-12-02T17:43:38.441Z",
-  "heartbeatAt": "2026-12-02T18:48:26.211Z",
-  "expiresAt": "2026-12-02T20:48:26.211Z",
+  "heartbeatAt": "2026-12-02T19:12:07.383Z",
+  "expiresAt": "2026-12-02T21:12:07.383Z",
   "checkpoint": {
-    "evidence": "Frozen STR native82176049 tree2c81bee7 verified; preferred native IAS/HAD pair5f37a9d7; shared remote integration branch created at pair; final union validation in progress",
-    "next": "Publish exact union tree, bind actual PR, require all exact-head CI and three own canonical merge preflights",
-    "blocker": "No execution blocker; shared branch currently preserved pair until tested STR union is published"
+    "evidence": "PR1652 native cd52be39 preserves tested tree e11e128c; 30 focused tests, tsc, six strict producers, audit0 and independent source/render review passed",
+    "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
+    "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
   },
   "branch": "work/envelope-joint-lining-20261202",
   "predecessor": {
@@ -38,5 +38,6 @@
       "next": "Continue upper-envelope core stock inventory on current main, including finite receiver and vertical budget constraints",
       "blocker": "STR gate remains open; no execution blocker after clean environment restoration"
     }
-  }
+  },
+  "pr": 1652
 }
