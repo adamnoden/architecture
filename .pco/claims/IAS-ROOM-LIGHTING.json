@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 17,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
   "holder": {
     "kind": "chatgpt",
     "label": "zerg-20261202-lighting"
   },
   "claimedAt": "2026-12-02T13:33:49.899Z",
-  "heartbeatAt": "2026-12-02T17:51:49.316Z",
-  "expiresAt": "2026-12-02T18:36:49.316Z",
+  "heartbeatAt": "2026-12-02T17:52:25.956Z",
+  "expiresAt": "2026-12-02T17:52:25.956Z",
   "branch": "work/assembly-cases-20261202",
   "predecessor": {
     "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
@@ -39,5 +39,7 @@
     "evidence": "PR1648 merged0ed27d9f with exact reviewed treebfcf96f7 and all17CI green. Own final canonical IAS preflight passed17:36:12Z. Isolated v2 normal-shell proof:6 geometry tests+TypeScript+sourceaudit0 pass; originalv1 and actual design/stages unchanged; normal20mm bore allowance budget rejected.",
     "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
     "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
-  }
+  },
+  "releasedAt": "2026-12-02T17:52:25.956Z",
+  "releaseReason": "handoff"
 }
