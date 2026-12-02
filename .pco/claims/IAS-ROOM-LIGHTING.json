@@ -9,8 +9,8 @@
     "label": "zerg-20261202-lighting"
   },
   "claimedAt": "2026-12-02T13:33:49.899Z",
-  "heartbeatAt": "2026-12-02T13:44:45.151Z",
-  "expiresAt": "2026-12-02T14:29:45.151Z",
+  "heartbeatAt": "2026-12-02T13:56:53.413Z",
+  "expiresAt": "2026-12-02T15:56:53.413Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "f8f69892-052e-4291-a6ed-fab12bafaa18",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "Preserved IAS focused installation suite3/3 passed165.3s at ddda60; shared recovery PR1647 head2e0613a2; independent new full-wall sleeve counterexample passes2 focused regressions, continuation remains local/unpublished",
-    "next": "Wait for root final frozen-head request and own publication preflight; finish/review/publish separate first-lighting whole-cut negative development",
-    "blocker": "Recovery CI pending; whole-cut final sleeve geometry rejects; no full installation or owner acceptance"
+    "evidence": "Own local continuation3f8c70cd086c7d9e4f29ea2ac4af8ca6309ad5eb/tree33f636500f870458ada062a05b7bd90753d915c5 preserved for root integration;81-phase negative sleeve study,4/4 independent regressions and TypeScript pass; shared recovery PR1647 remains anchor",
+    "next": "Root integrate preserved source and regenerate exact combined bindings/results; require final-head CI and own canonical publication preflight then release after verified merge",
+    "blocker": "Combined exact-head validation pending; actual sleeve/lining interface and installed acceptance remain unresolved"
   }
 }
