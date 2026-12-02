@@ -9,8 +9,8 @@
     "label": "zerg-20261202-water"
   },
   "claimedAt": "2026-12-02T13:33:41.942Z",
-  "heartbeatAt": "2026-12-02T14:09:21.327Z",
-  "expiresAt": "2026-12-02T16:09:21.327Z",
+  "heartbeatAt": "2026-12-02T14:22:41.085Z",
+  "expiresAt": "2026-12-02T16:22:41.085Z",
   "branch": "work/zerg-recovery-20261202",
   "predecessor": {
     "leaseId": "b2b90b3c-b4fc-4724-8687-2049d54779fe",
@@ -36,8 +36,8 @@
   },
   "pr": 1647,
   "checkpoint": {
-    "evidence": "Final PR1647 aa0c4cdb6b76f9418c21710a46a14a212dcfeceb/tree48441a94 fetched and verified. All7 owning HAD source/test/result files exactly match native-validated30fc6ab9; final strict source audit0. Own8 direct/saved/API/CLI/native tests168.18s, native7 controls, strict producer/typecheck and cold sign/unit review apply unchanged.",
-    "next": "Observe exact aa0c4cdb full CI; run own fresh canonical HAD75 publication preflight on this final head when root requests; root coordinates expected-head merge and own release",
-    "blocker": "Final exact-head CI/preflight pending; actual receiver/anchor resistance, installed/material/owner acceptance remain open"
+    "evidence": "Final shared69ed19c745fee88d47db788e1e22764f093f3d4c is aa0c plus only source-consumer inventory classification; owning HAD/native inputs/results remain exact validated30fc content. G-Z adverse continuation is isolated/unpublished on frozenaa0c, strict producer/type/source audit passed; focused tests pending.",
+    "next": "Observe exact69ed full CI and run own canonical publication preflight on request; retain separate local G-Z development for subsequent integration",
+    "blocker": "Final69ed CI/preflight pending; G-Z continuation not part of1647 and no actual receiver/installed/material/owner acceptance"
   }
 }
