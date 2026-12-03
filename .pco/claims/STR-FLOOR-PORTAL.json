@@ -9,10 +9,10 @@
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T16:56:40.018Z",
-  "heartbeatAt": "2026-12-03T17:03:54.342Z",
-  "expiresAt": "2026-12-03T21:03:54.342Z",
+  "heartbeatAt": "2026-12-03T17:07:51.973Z",
+  "expiresAt": "2026-12-03T21:07:51.973Z",
   "checkpoint": {
-    "evidence": "PR #1655 exact bbaa707740e1cb82224943ce06171dce929e047a; 40 exact local focused tests, source audit, native producer and TypeScript passed; exact remote tree checked",
+    "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
     "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
   },
   "branch": "work/wick-rush-str-apertures-20261203",
