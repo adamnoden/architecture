@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 19,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ef806a97-bf48-436e-9212-c0592cffe60f",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-recover-1652"
   },
   "claimedAt": "2026-12-03T10:18:08.798Z",
-  "heartbeatAt": "2026-12-03T10:41:22.895Z",
-  "expiresAt": "2026-12-03T12:41:22.895Z",
+  "heartbeatAt": "2026-12-03T11:28:26.893Z",
+  "expiresAt": "2026-12-03T11:28:26.893Z",
   "checkpoint": {
     "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
     "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
@@ -38,5 +38,7 @@
       "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
     }
   },
-  "pr": 1653
+  "pr": 1653,
+  "releasedAt": "2026-12-03T11:28:26.893Z",
+  "releaseReason": "handoff"
 }
