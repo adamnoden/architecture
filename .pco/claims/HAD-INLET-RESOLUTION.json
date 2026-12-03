@@ -9,11 +9,11 @@
     "label": "Zerg HAD GPT-6.2 Astra"
   },
   "claimedAt": "2026-12-03T23:09:37.292Z",
-  "heartbeatAt": "2026-12-03T23:47:40.558Z",
-  "expiresAt": "2026-12-04T03:47:40.558Z",
+  "heartbeatAt": "2026-12-03T23:52:40.134Z",
+  "expiresAt": "2026-12-04T03:52:40.134Z",
   "checkpoint": {
-    "evidence": "Astra reviewed corrected release-path model62a88d5; repaired joined16a2c9bd exact source audit, TypeScript, structural/hydraulic strict checks and18 public tests passed; final IAS checks finishing",
-    "next": "Commander publishes one exact joined IAS/HAD PR with both leases, completes all local/public and exact CI gates then fresh canonical preflight before merge; parent dispatcher wakes before expiry"
+    "evidence": "Joint PR1659 exact fc4bf989; independently reviewed source graph and provenance; strict owners, source audit, TypeScript and18 combined public cases pass",
+    "next": "Commander monitors exact joint CI plus remaining local gates and both canonical preflights; follow up before expiry, release only verified handoff"
   },
   "branch": "work/zerg-ias-had-convergence-20261203",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
       "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
     }
-  }
+  },
+  "pr": 1659
 }
