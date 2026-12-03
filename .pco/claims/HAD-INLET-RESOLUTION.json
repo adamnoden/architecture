@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 76,
-  "state": "released",
-  "leaseId": "ad5e1ecc-01a3-4bea-8bec-6e7327050936",
+  "generation": 77,
+  "state": "claimed",
+  "leaseId": "2670400d-ce6d-47c6-a7a9-93bded4b2df2",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-20261202-water"
+    "label": "wick-recover-1652"
   },
-  "claimedAt": "2026-12-02T17:46:49.349Z",
-  "heartbeatAt": "2026-12-02T19:22:17.028Z",
-  "expiresAt": "2026-12-02T19:22:17.028Z",
-  "branch": "work/envelope-joint-lining-20261202",
+  "claimedAt": "2026-12-03T10:17:50.644Z",
+  "heartbeatAt": "2026-12-03T10:17:50.644Z",
+  "expiresAt": "2026-12-03T11:02:50.644Z",
+  "checkpoint": {
+    "evidence": "Prior PR #1652 and head cd52be39 preserved unchanged. No comparison adopted.",
+    "next": "Run exact-head recovery PR CI and fresh canonical merge preflight, retaining separate successor prototype."
+  },
+  "branch": "work/wick-resume-1652-20261203",
   "predecessor": {
-    "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
-    "generation": 75,
-    "branch": "work/assembly-cases-20261202",
-    "pr": 1648,
+    "leaseId": "ad5e1ecc-01a3-4bea-8bec-6e7327050936",
+    "generation": 76,
+    "branch": "work/envelope-joint-lining-20261202",
+    "pr": 1652,
     "checkpoint": {
-      "evidence": "PR1648 merged0ed27d9f; retained partial reconstruction8285a00b. Five resumed native controls passed locally; new engineering source remains uncommitted and unadmitted.",
-      "next": "Continue bounded conditional G component on isolated work/plant-G-joint-resumed-20261202, restore strict source and saved/API/CLI proofs, then publish reviewed checkpoint.",
-      "blocker": "Source registration, final propagation tests and exact-head review pending; no capacity or operating acceptance."
+      "evidence": "PR1652 preserved at cd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b; own HAD audit passed. Separate UNREGISTERED WIP work/plant-G-coupled-replay-20261202 a544471e84d5c4ff42868d9da69701d9f8432bf5/tree1be9b326ce17bba91cf54bdd459468e9f5df7f89 parent5f37; six exact files and seven native controls pass; no public admission.",
+      "next": "Handoff: restore exact-head CI for PR1652, verify all checks and own fresh canonical preflight before expected-head merge. Only after trio merge resume independent review and current-source/compiler/API integration of separate WIP.",
+      "blocker": "Coordination stop: PR1652 has zero CI jobs after one verified reopen; browser fallback requires sign-in. No merge, WIP source-family/saved adoption unfinished and all physical qualifications withheld."
     }
   },
   "recoverySource": {
-    "leaseId": "301b6756-2a75-4278-bf3f-9268c649261f",
-    "generation": 75,
-    "branch": "work/assembly-cases-20261202",
-    "pr": 1648,
+    "leaseId": "ad5e1ecc-01a3-4bea-8bec-6e7327050936",
+    "generation": 76,
+    "branch": "work/envelope-joint-lining-20261202",
+    "pr": 1652,
     "checkpoint": {
-      "evidence": "PR1648 merged0ed27d9f; retained partial reconstruction8285a00b. Five resumed native controls passed locally; new engineering source remains uncommitted and unadmitted.",
-      "next": "Continue bounded conditional G component on isolated work/plant-G-joint-resumed-20261202, restore strict source and saved/API/CLI proofs, then publish reviewed checkpoint.",
-      "blocker": "Source registration, final propagation tests and exact-head review pending; no capacity or operating acceptance."
+      "evidence": "PR1652 preserved at cd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b; own HAD audit passed. Separate UNREGISTERED WIP work/plant-G-coupled-replay-20261202 a544471e84d5c4ff42868d9da69701d9f8432bf5/tree1be9b326ce17bba91cf54bdd459468e9f5df7f89 parent5f37; six exact files and seven native controls pass; no public admission.",
+      "next": "Handoff: restore exact-head CI for PR1652, verify all checks and own fresh canonical preflight before expected-head merge. Only after trio merge resume independent review and current-source/compiler/API integration of separate WIP.",
+      "blocker": "Coordination stop: PR1652 has zero CI jobs after one verified reopen; browser fallback requires sign-in. No merge, WIP source-family/saved adoption unfinished and all physical qualifications withheld."
     }
-  },
-  "checkpoint": {
-    "evidence": "PR1652 preserved at cd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b; own HAD audit passed. Separate UNREGISTERED WIP work/plant-G-coupled-replay-20261202 a544471e84d5c4ff42868d9da69701d9f8432bf5/tree1be9b326ce17bba91cf54bdd459468e9f5df7f89 parent5f37; six exact files and seven native controls pass; no public admission.",
-    "next": "Handoff: restore exact-head CI for PR1652, verify all checks and own fresh canonical preflight before expected-head merge. Only after trio merge resume independent review and current-source/compiler/API integration of separate WIP.",
-    "blocker": "Coordination stop: PR1652 has zero CI jobs after one verified reopen; browser fallback requires sign-in. No merge, WIP source-family/saved adoption unfinished and all physical qualifications withheld."
-  },
-  "pr": 1652,
-  "releasedAt": "2026-12-02T19:22:17.028Z",
-  "releaseReason": "handoff"
+  }
 }
