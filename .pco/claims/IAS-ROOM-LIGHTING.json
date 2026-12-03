@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 18,
-  "state": "released",
-  "leaseId": "66786118-7750-445f-8acf-8a30f5f50e9d",
+  "generation": 19,
+  "state": "claimed",
+  "leaseId": "ef806a97-bf48-436e-9212-c0592cffe60f",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-20261202-ias-normal"
+    "label": "wick-recover-1652"
   },
-  "claimedAt": "2026-12-02T17:53:11.470Z",
-  "heartbeatAt": "2026-12-02T19:17:42.106Z",
-  "expiresAt": "2026-12-02T19:17:42.106Z",
+  "claimedAt": "2026-12-03T10:18:08.798Z",
+  "heartbeatAt": "2026-12-03T10:18:08.798Z",
+  "expiresAt": "2026-12-03T11:03:08.798Z",
   "checkpoint": {
-    "evidence": "PR1652 OPEN at nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b.30 focused tests123.6s,TypeScript,6strict checks,audit0,266bindings/43leafblobs,author invariance and rendered views passed. Nativeparents pair5f+STR821 verified; clean native checkout preserved.",
-    "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
-    "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
+    "evidence": "Prior PR #1652 and head cd52be39 preserved unchanged. No comparison adopted.",
+    "next": "Run exact-head recovery PR CI and fresh canonical merge preflight, retaining separate successor prototype."
   },
-  "branch": "work/envelope-joint-lining-20261202",
+  "branch": "work/wick-resume-1652-20261203",
   "predecessor": {
-    "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
-    "generation": 17,
-    "branch": "work/assembly-cases-20261202",
-    "pr": 1648,
+    "leaseId": "66786118-7750-445f-8acf-8a30f5f50e9d",
+    "generation": 18,
+    "branch": "work/envelope-joint-lining-20261202",
+    "pr": 1652,
     "checkpoint": {
-      "evidence": "PR1648 merged0ed27d9f with exact reviewed treebfcf96f7 and all17CI green. Own final canonical IAS preflight passed17:36:12Z. Isolated v2 normal-shell proof:6 geometry tests+TypeScript+sourceaudit0 pass; originalv1 and actual design/stages unchanged; normal20mm bore allowance budget rejected.",
-      "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
-      "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
+      "evidence": "PR1652 OPEN at nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b.30 focused tests123.6s,TypeScript,6strict checks,audit0,266bindings/43leafblobs,author invariance and rendered views passed. Nativeparents pair5f+STR821 verified; clean native checkout preserved.",
+      "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
+      "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "8ed78181-cc9e-42d6-957e-879d596b2b05",
-    "generation": 17,
-    "branch": "work/assembly-cases-20261202",
-    "pr": 1648,
+    "leaseId": "66786118-7750-445f-8acf-8a30f5f50e9d",
+    "generation": 18,
+    "branch": "work/envelope-joint-lining-20261202",
+    "pr": 1652,
     "checkpoint": {
-      "evidence": "PR1648 merged0ed27d9f with exact reviewed treebfcf96f7 and all17CI green. Own final canonical IAS preflight passed17:36:12Z. Isolated v2 normal-shell proof:6 geometry tests+TypeScript+sourceaudit0 pass; originalv1 and actual design/stages unchanged; normal20mm bore allowance budget rejected.",
-      "next": "Release this merged-publication lease for handoff, then acquire the canonical IAS continuation on work/ias-normal-shell-20261202; preserve the negative comparison and finish CLI/API proof.",
-      "blocker": "Normal-shell comparison remains unadopted; complete CLI/API regressions and cold geometry review pending. Supplied manufacture, tolerance, support, electrical/material and owner acceptance remain false."
+      "evidence": "PR1652 OPEN at nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b.30 focused tests123.6s,TypeScript,6strict checks,audit0,266bindings/43leafblobs,author invariance and rendered views passed. Nativeparents pair5f+STR821 verified; clean native checkout preserved.",
+      "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
+      "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
     }
-  },
-  "pr": 1652,
-  "releasedAt": "2026-12-02T19:17:42.106Z",
-  "releaseReason": "handoff"
+  }
 }
