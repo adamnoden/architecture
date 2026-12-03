@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 81,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "310dc1c6-b915-40ec-b653-64947c55ce73",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T16:56:40.018Z",
-  "heartbeatAt": "2026-12-03T17:07:51.973Z",
-  "expiresAt": "2026-12-03T21:07:51.973Z",
+  "heartbeatAt": "2026-12-03T19:03:52.820Z",
+  "expiresAt": "2026-12-03T19:03:52.820Z",
   "checkpoint": {
     "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
     "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
@@ -36,5 +36,7 @@
       "next": "Same-owner 14:25 London wake to verify exact CI and canonical preflight before expected-head merge, or safely hand off."
     }
   },
-  "pr": 1655
+  "pr": 1655,
+  "releasedAt": "2026-12-03T19:03:52.820Z",
+  "releaseReason": "handoff"
 }
