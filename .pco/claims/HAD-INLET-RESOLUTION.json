@@ -9,13 +9,13 @@
     "label": "Zerg HAD GPT-6.2 Astra"
   },
   "claimedAt": "2026-12-03T23:09:37.292Z",
-  "heartbeatAt": "2026-12-03T23:09:37.292Z",
-  "expiresAt": "2026-12-04T03:09:37.292Z",
+  "heartbeatAt": "2026-12-03T23:47:40.558Z",
+  "expiresAt": "2026-12-04T03:47:40.558Z",
   "checkpoint": {
-    "evidence": "Current Plant 31/138 threshold receipt: 37.546 L conditional geometric buffer; actual release and gate states unresolved.",
-    "next": "Bind actual branch incident cuts and source sides to isolation scenarios with conservative unknowns and executable tests."
+    "evidence": "Astra reviewed corrected release-path model62a88d5; repaired joined16a2c9bd exact source audit, TypeScript, structural/hydraulic strict checks and18 public tests passed; final IAS checks finishing",
+    "next": "Commander publishes one exact joined IAS/HAD PR with both leases, completes all local/public and exact CI gates then fresh canonical preflight before merge; parent dispatcher wakes before expiry"
   },
-  "branch": "work/zerg-had-release-paths-20261203",
+  "branch": "work/zerg-ias-had-convergence-20261203",
   "predecessor": {
     "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
     "generation": 78,
