@@ -60,6 +60,27 @@ test('eight disjoint core additions conserve the raw source fixture and asymmetr
   close((62 * 3.1 - (archArea + circles) / 1e6) * .14 * 22, q.inventory.afterClearProfilesKn, 1e-6)
 })
 
+test('ports within the jambs and arch cap subtract no stock twice', () => {
+  const f = fixture()
+  const source = { ...f.source, firstArches: [
+    { id: 'window', wall: 'outer-north', centre: 6000, width: 1000, sill: 900, spring: 2100, head: 2500 }
+  ], firstPorts: [] }
+  const run = (alongMm: number, localZMm: number) => calculateUpperEnvelopeCore({
+    ...source, firstPorts: [{ id: 'port', wall: 'outer-north', alongMm, localZMm, radiusMm: 20 }]
+  }, [], 3100, 22, f.choice)
+  const baseline = calculateUpperEnvelopeCore(source, [], 3100, 22, f.choice)
+  for (const [along, height] of [[6000, 1500], [6000, 2100], [6000, 2480], [6480, 2090]]) {
+    const result = run(along, height)
+    assert.deepEqual(result.inventory, baseline.inventory)
+    assert.deepEqual(result.walls.flatMap(w => w.portsAlreadyInsideWindowVoid), ['port'])
+  }
+  for (const [along, height] of [[6000, 910], [6480, 2100], [6000, 2481], [6490, 1500]]) {
+    assert.throws(() => run(along, height), /Unresolved port\/arch union/)
+  }
+  close(baseline.inventory.addedPermanentKn - run(6000, 700).inventory.addedPermanentKn,
+    Math.PI * 20 ** 2 * source.coreWidthMm * 22 / 1e9)
+})
+
 test('finite receivers get the added cores once, preserving prior roots and qualifying partial-width cells', () => {
   const f = fixture(), control = calculateSteelPrecast(f.old.geometry, f.settings)
   const r = calculateSteelPrecast(f.geometry, { ...f.settings, schema: 'str-steel-precast-settings/10', upperEnvelopeCore: f.choice })
