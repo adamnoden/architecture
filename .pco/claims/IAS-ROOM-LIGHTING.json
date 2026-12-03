@@ -1,44 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 19,
-  "state": "released",
-  "leaseId": "ef806a97-bf48-436e-9212-c0592cffe60f",
+  "generation": 20,
+  "state": "claimed",
+  "leaseId": "64689136-7a55-4417-b635-256387cdccff",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-recover-1652"
+    "label": "Wick Ovid sprint"
   },
-  "claimedAt": "2026-12-03T10:18:08.798Z",
-  "heartbeatAt": "2026-12-03T11:28:26.893Z",
-  "expiresAt": "2026-12-03T11:28:26.893Z",
+  "claimedAt": "2026-12-03T16:58:08.655Z",
+  "heartbeatAt": "2026-12-03T16:58:08.655Z",
+  "expiresAt": "2026-12-03T20:58:08.655Z",
   "checkpoint": {
-    "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
-    "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
+    "evidence": "Main 9707d071; bounded straight land in replaceable lining keeps fixed wall bore",
+    "next": "Parallel sprint root will test and publish or preserve exact patch and release for handoff"
   },
-  "branch": "work/wick-resume-1652-20261203",
+  "branch": "work/wick-rush-ias-lining-20261203",
   "predecessor": {
-    "leaseId": "66786118-7750-445f-8acf-8a30f5f50e9d",
-    "generation": 18,
-    "branch": "work/envelope-joint-lining-20261202",
-    "pr": 1652,
+    "leaseId": "ef806a97-bf48-436e-9212-c0592cffe60f",
+    "generation": 19,
+    "branch": "work/wick-resume-1652-20261203",
+    "pr": 1653,
     "checkpoint": {
-      "evidence": "PR1652 OPEN at nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b.30 focused tests123.6s,TypeScript,6strict checks,audit0,266bindings/43leafblobs,author invariance and rendered views passed. Nativeparents pair5f+STR821 verified; clean native checkout preserved.",
-      "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
-      "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
+      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
+      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
   },
   "recoverySource": {
-    "leaseId": "66786118-7750-445f-8acf-8a30f5f50e9d",
-    "generation": 18,
-    "branch": "work/envelope-joint-lining-20261202",
-    "pr": 1652,
+    "leaseId": "ef806a97-bf48-436e-9212-c0592cffe60f",
+    "generation": 19,
+    "branch": "work/wick-resume-1652-20261203",
+    "pr": 1653,
     "checkpoint": {
-      "evidence": "PR1652 OPEN at nativecd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b.30 focused tests123.6s,TypeScript,6strict checks,audit0,266bindings/43leafblobs,author invariance and rendered views passed. Nativeparents pair5f+STR821 verified; clean native checkout preserved.",
-      "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
-      "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
+      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
+      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
-  },
-  "pr": 1653,
-  "releasedAt": "2026-12-03T11:28:26.893Z",
-  "releaseReason": "handoff"
+  }
 }
