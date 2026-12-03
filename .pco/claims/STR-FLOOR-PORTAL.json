@@ -1,44 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 79,
-  "state": "released",
-  "leaseId": "925400ee-48d9-49e8-b7d4-b7f0cd46e333",
+  "generation": 80,
+  "state": "claimed",
+  "leaseId": "290f0ffe-1121-4c22-8df1-9f00c260d9cd",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-recover-1652"
+    "label": "wick-str-arch-port"
   },
-  "claimedAt": "2026-12-03T10:16:44.040Z",
-  "heartbeatAt": "2026-12-03T11:28:26.909Z",
-  "expiresAt": "2026-12-03T11:28:26.909Z",
+  "claimedAt": "2026-12-03T12:50:10.591Z",
+  "heartbeatAt": "2026-12-03T12:50:10.591Z",
+  "expiresAt": "2026-12-03T14:50:10.591Z",
   "checkpoint": {
-    "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
-    "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
+    "evidence": "Merged comparison #1653; its partial-width control already passes. Issue #1103 identifies a contained-port false rejection.",
+    "next": "Prove and narrowly fix the saved opening stock-union check, preserving authored outputs."
   },
-  "branch": "work/wick-resume-1652-20261203",
+  "branch": "work/wick-str-arch-port-20261203",
   "predecessor": {
-    "leaseId": "f650a990-bfcb-45ed-81c2-30d3c2b01db4",
-    "generation": 78,
-    "branch": "work/envelope-joint-lining-20261202",
-    "pr": 1652,
+    "leaseId": "925400ee-48d9-49e8-b7d4-b7f0cd46e333",
+    "generation": 79,
+    "branch": "work/wick-resume-1652-20261203",
+    "pr": 1653,
     "checkpoint": {
-      "evidence": "PR1652 native cd52be39 preserves tested tree e11e128c; 30 focused tests, tsc, six strict producers, audit0 and independent source/render review passed",
-      "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
-      "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
+      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
+      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
   },
   "recoverySource": {
-    "leaseId": "f650a990-bfcb-45ed-81c2-30d3c2b01db4",
-    "generation": 78,
-    "branch": "work/envelope-joint-lining-20261202",
-    "pr": 1652,
+    "leaseId": "925400ee-48d9-49e8-b7d4-b7f0cd46e333",
+    "generation": 79,
+    "branch": "work/wick-resume-1652-20261203",
+    "pr": 1653,
     "checkpoint": {
-      "evidence": "PR1652 native cd52be39 preserves tested tree e11e128c; 30 focused tests, tsc, six strict producers, audit0 and independent source/render review passed",
-      "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
-      "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
+      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
+      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
-  },
-  "pr": 1653,
-  "releasedAt": "2026-12-03T11:28:26.909Z",
-  "releaseReason": "handoff"
+  }
 }
