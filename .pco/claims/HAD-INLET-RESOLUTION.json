@@ -1,44 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 77,
-  "state": "released",
-  "leaseId": "2670400d-ce6d-47c6-a7a9-93bded4b2df2",
+  "generation": 78,
+  "state": "claimed",
+  "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-recover-1652"
+    "label": "Wick Ovid sprint"
   },
-  "claimedAt": "2026-12-03T10:17:50.644Z",
-  "heartbeatAt": "2026-12-03T11:28:26.876Z",
-  "expiresAt": "2026-12-03T11:28:26.876Z",
+  "claimedAt": "2026-12-03T16:57:34.800Z",
+  "heartbeatAt": "2026-12-03T16:57:34.800Z",
+  "expiresAt": "2026-12-03T20:57:34.800Z",
   "checkpoint": {
-    "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
-    "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
+    "evidence": "Main 9707d071; challenge current-source admission for finite Plant coupled replay",
+    "next": "Parallel sprint root will publish only source-bound verified evidence or preserve exact prototype and release"
   },
-  "branch": "work/wick-resume-1652-20261203",
+  "branch": "work/wick-rush-had-plant-20261203",
   "predecessor": {
-    "leaseId": "ad5e1ecc-01a3-4bea-8bec-6e7327050936",
-    "generation": 76,
-    "branch": "work/envelope-joint-lining-20261202",
-    "pr": 1652,
+    "leaseId": "2670400d-ce6d-47c6-a7a9-93bded4b2df2",
+    "generation": 77,
+    "branch": "work/wick-resume-1652-20261203",
+    "pr": 1653,
     "checkpoint": {
-      "evidence": "PR1652 preserved at cd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b; own HAD audit passed. Separate UNREGISTERED WIP work/plant-G-coupled-replay-20261202 a544471e84d5c4ff42868d9da69701d9f8432bf5/tree1be9b326ce17bba91cf54bdd459468e9f5df7f89 parent5f37; six exact files and seven native controls pass; no public admission.",
-      "next": "Handoff: restore exact-head CI for PR1652, verify all checks and own fresh canonical preflight before expected-head merge. Only after trio merge resume independent review and current-source/compiler/API integration of separate WIP.",
-      "blocker": "Coordination stop: PR1652 has zero CI jobs after one verified reopen; browser fallback requires sign-in. No merge, WIP source-family/saved adoption unfinished and all physical qualifications withheld."
+      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
+      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
   },
   "recoverySource": {
-    "leaseId": "ad5e1ecc-01a3-4bea-8bec-6e7327050936",
-    "generation": 76,
-    "branch": "work/envelope-joint-lining-20261202",
-    "pr": 1652,
+    "leaseId": "2670400d-ce6d-47c6-a7a9-93bded4b2df2",
+    "generation": 77,
+    "branch": "work/wick-resume-1652-20261203",
+    "pr": 1653,
     "checkpoint": {
-      "evidence": "PR1652 preserved at cd52be39c49f53c2a83f828da69c4b1bb5d6aaef/treee11e128c2c14a9f3272ab8af1c7843bcac0f247b; own HAD audit passed. Separate UNREGISTERED WIP work/plant-G-coupled-replay-20261202 a544471e84d5c4ff42868d9da69701d9f8432bf5/tree1be9b326ce17bba91cf54bdd459468e9f5df7f89 parent5f37; six exact files and seven native controls pass; no public admission.",
-      "next": "Handoff: restore exact-head CI for PR1652, verify all checks and own fresh canonical preflight before expected-head merge. Only after trio merge resume independent review and current-source/compiler/API integration of separate WIP.",
-      "blocker": "Coordination stop: PR1652 has zero CI jobs after one verified reopen; browser fallback requires sign-in. No merge, WIP source-family/saved adoption unfinished and all physical qualifications withheld."
+      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
+      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
-  },
-  "pr": 1653,
-  "releasedAt": "2026-12-03T11:28:26.876Z",
-  "releaseReason": "handoff"
+  }
 }
