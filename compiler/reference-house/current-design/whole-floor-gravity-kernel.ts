@@ -82,13 +82,92 @@ export function auditWholeFloorGravity(origins: readonly GravityOrigin[], cuts: 
     balanceIncludesExplicitUnlocatedCutsAndCoupleObligations: true as const }
 }
 
+export interface RearEastOpeningVerticalChoice {
+  readonly schema: 'str-rear-east-opening-vertical-choice/1'
+  readonly westBearingLengthMm: number
+  readonly eastBearingLengthMm: number
+}
+
+/** The author supplies just two trial plan-support lengths. The owning
+ * occupied source, not this choice, supplies the wall, aperture and axis. */
+export function admitRearEastOpeningVerticalChoice(input: unknown): RearEastOpeningVerticalChoice | null {
+  if (input === null) return null
+  if (!input || typeof input !== 'object' || Array.isArray(input)
+    || Object.keys(input).sort().join(',') !== 'eastBearingLengthMm,schema,westBearingLengthMm') {
+    throw new TypeError('Expected only the authored rear-east vertical choice and bearing lengths')
+  }
+  const c = input as Record<string, unknown>
+  const positive = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v) && v > 0
+  if (c.schema !== 'str-rear-east-opening-vertical-choice/1' || !positive(c.westBearingLengthMm) || !positive(c.eastBearingLengthMm)) {
+    throw new TypeError('Expected two explicit finite positive rear-east trial bearing lengths in mm')
+  }
+  return { schema: c.schema, westBearingLengthMm: c.westBearingLengthMm, eastBearingLengthMm: c.eastBearingLengthMm }
+}
+
+function rearEastOpeningVerticalTrial(g: SteelPrecastGeometry, choice: RearEastOpeningVerticalChoice,
+  apertureActions: readonly (ReturnType<typeof total> & { wallId: string; alongAxis: number; intervalMm: readonly number[]; cutCount: number })[]) {
+  const wall = g.floorSupportWalls.find(w => w.id === 'rear-east'), interval = g.rearEastOpenArchPreference
+  const finiteInterval = (v: readonly number[]) => v.length === 2 && v.every(Number.isFinite) && v[0] < v[1]
+  if (!wall || !interval || !finiteInterval(interval) || !finiteInterval(wall.core)
+    || ![...wall.a, ...wall.b].every(Number.isFinite) || wall.a[1] !== wall.b[1]
+    || wall.a[1] <= wall.core[0] || wall.a[1] >= wall.core[1] || wall.holes.some(h => !finiteInterval(h))) {
+    throw new TypeError('Rear-east vertical trial requires the bound occupied open-arch preference and actual wall core')
+  }
+  const [lo, hi] = interval, core = wall.core, axisY = wall.a[1]
+  const [wallLo, wallHi] = [Math.min(wall.a[0], wall.b[0]), Math.max(wall.a[0], wall.b[0])]
+  const sameInterval = (a: readonly number[]) => a[0] === lo && a[1] === hi
+  const holeIndex = wall.holes.findIndex(sameInterval)
+  const wanted = apertureActions.filter(a => a.wallId === wall.id && a.alongAxis === 0 && sameInterval(a.intervalMm))
+  const intersectsOtherOpening = wall.holes.some(h => !sameInterval(h) && lo < h[1] && hi > h[0])
+  if (wall.holes.filter(sameInterval).length !== 1 || intersectsOtherOpening || wanted.length !== 1 || !wanted[0].cutCount) {
+    throw new TypeError('Rear-east vertical trial requires one exact source opening and assigned aperture action')
+  }
+  const source = wanted[0], west = [lo - choice.westBearingLengthMm, lo], east = [hi, hi + choice.eastBearingLengthMm]
+  if ([west, east].some(x => !finiteInterval(x) || x[0] < wallLo || x[1] > wallHi
+    || wall.holes.some(h => x[0] < h[1] && x[1] > h[0]))) {
+    throw new TypeError('Rear-east trial bearing must fit wholly on solid source wall clear of every opening')
+  }
+  const [xW, xE] = [west, east].map(x => (x[0] + x[1]) / 2)
+  const phase = (forceKn: number, momentsKnm: readonly number[]) => {
+    const right = (momentsKnm[0] - forceKn * xW / 1000) / ((xE - xW) / 1000)
+    const left = forceKn - right, deliveredX = (left * xW + right * xE) / 1000
+    const deliveredY = (left + right) * axisY / 1000
+    const unresolvedTransverseFirstMomentKnm = momentsKnm[1] - deliveredY
+    const result = { westForceKn: left, eastForceKn: right, unresolvedTransverseFirstMomentKnm,
+      forceResidualKn: left + right - forceKn, longitudinalFirstMomentResidualKnm: deliveredX - momentsKnm[0],
+      transverseFirstMomentAccountingResidualKnm: deliveredY + unresolvedTransverseFirstMomentKnm - momentsKnm[1],
+      trialWouldRequireUpliftRestraint: left < -EPS || right < -EPS }
+    if ([right, left, unresolvedTransverseFirstMomentKnm].some(v => !Number.isFinite(v))
+      || [result.forceResidualKn, result.longitudinalFirstMomentResidualKnm, result.transverseFirstMomentAccountingResidualKnm]
+        .some(v => !Number.isFinite(v) || Math.abs(v) > EPS)) throw new Error('Rear-east vertical trial action balance failed')
+    return result
+  }
+  return { schema: 'str-rear-east-opening-vertical-trial/1' as const, choice,
+    sourceOpening: { id: `GROUND/${wall.id}/aperture-${holeIndex}`, wallId: wall.id, axisYMm: axisY, intervalMm: interval,
+      cutCount: source.cutCount, permanentKn: source.permanentKn, variableKn: source.variableKn,
+      permanentFirstMomentsKnm: source.permanentFirstMomentsKnm, variableFirstMomentsKnm: source.variableFirstMomentsKnm },
+    trialPlanBearings: { west: { rectXYXYMm: [west[0], core[0], west[1], core[1]], resultantXYMm: [xW, axisY] },
+      east: { rectXYXYMm: [east[0], core[0], east[1], core[1]], resultantXYMm: [xE, axisY] } },
+    permanent: phase(source.permanentKn, source.permanentFirstMomentsKnm),
+    variable: phase(source.variableKn, source.variableFirstMomentsKnm),
+    scope: 'Known vertical aperture actions only on two trial centrelines. Transverse first-moment debt is reported, not resisted. The existing terminal ledger, former pantry cut and couple obligations are unchanged.',
+    headStockSelfWeightIncluded: false as const, actualHeadOrArchGeometryAccepted: false as const,
+    horizontalArchThrustComputed: false as const, transverseResistanceAccepted: false as const,
+    actualContactAndMasonryResistanceAccepted: false as const, foundationTransferAccepted: false as const,
+    completeLoadEnvelopeAccepted: false as const, designAdopted: false as const,
+  }
+}
+
 /** Nominal vertical gravity only, for the preferred long-NS arrangement.
  * Existing component wall/roof proxy loads and aggregate reactions are not
  * physical roots here. Each root retains its identity through named transfers. */
 export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: Floor,
   beams: readonly GravityBeam[], pads: readonly GravityPad[] = [], joints: readonly GravityJoint[] = []) {
-  if (s.serviceSpineSupport !== 'masonry-ns-east') return { status: 'unsupported' as const,
-    diagnostic: 'Whole-floor boundary currently supports the long-NS masonry-spine arrangement only', completeHouseProof: false as const }
+  if (s.serviceSpineSupport !== 'masonry-ns-east') {
+    if (s.rearEastOpeningVerticalTrial) throw new TypeError('Rear-east vertical trial requires the supported long-NS gravity boundary')
+    return { status: 'unsupported' as const,
+      diagnostic: 'Whole-floor boundary currently supports the long-NS masonry-spine arrangement only', completeHouseProof: false as const }
+  }
   const upper = calculateWholeInternalUpperWallLoads(g, s, floor)
   const byBeam = new Map(beams.map(b => [b.id, b]))
   if (byBeam.size !== beams.length) throw new Error('Duplicate physical steel member')
@@ -630,6 +709,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     scope: envelope ? 'Nominal source floor and closure envelopes, all INTERNAL gross upper-wall budgets plus disjoint source FIRST enclosure-core additions, physical steel, stair bodies/post and explicit pads. Added profiles preserve force/first moments with bounded beam projection error. No roof/proxy reactions or physical wall-height acceptance.'
       : 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
     origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit, openingActionSchedule,
+    ...(s.rearEastOpeningVerticalTrial ? { rearEastOpeningVerticalTrial: rearEastOpeningVerticalTrial(g, s.rearEastOpeningVerticalTrial, openingActionSchedule.apertures) } : {}),
     ...(envelope ? { upperEnvelopeCoreStock: envelope, envelopeReceiverPaths: envelopeRoutes, envelopeFloorEntries, envelopeFloorProductDemands } : {}),
     ...(joints.length ? { explicitJointInterfaces: joints.map(j => ({ ...j,
       localResistanceAccepted: false as const, jointMomentCapacityAccepted: false as const })) } : {}),

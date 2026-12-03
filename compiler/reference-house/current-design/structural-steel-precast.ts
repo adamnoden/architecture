@@ -44,6 +44,7 @@ interface ComparisonOccupiedModel {
   upperWalls: Wall[]; groundWalls: Wall[]; stair: number[]; void: number[]; court: number[]; envelope: number; shell: number
   finishRewind: { dry: { total: number } }
   openings: { GROUND: { wall: string; centre: number; width: number }[] }
+  openingRewinds?: { level: string; wall: string; interval?: readonly number[]; operation: string }[]
   archOpeningRegister: { GROUND: { wall: string; centre: number; width: number; head: number; radialRingTrial: number }[]; FIRST: EnvelopeArch[] }
   exteriorPortGeometry: { id: string; level: number; wall: string; p: number[]; localZ: number; r: number }[]
   outerServiceArch: { rawY: number[]; ringTop: number; supports: { axisX: number; nodeAxesY: number[] } }
@@ -73,7 +74,7 @@ function bind(resolved: CurrentDesignResolution, reader = read) {
 }
 
 /** Source geometry only. RC section resistances, forces and previous pass/fail flags are deliberately not inputs. */
-function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = false): SteelPrecastGeometry {
+function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = false, includeRearEastTrial = false): SteelPrecastGeometry {
   const service = JSON.parse(bound.observed[serviceBaselinePath].bytes.toString()) as {
     plant: { formedOpeningProposal: number[]; openingStatus: string };
     interfaces: { familyBathDrop: { port: { centre: number[]; formedDiameter: number; scope: string } };
@@ -133,7 +134,13 @@ function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = fals
     if (!f) throw new TypeError(`Missing envelope core source field ${id}`)
     return f.rectangle
   }
-  return { ...(includeEnvelopeCore ? { upperEnvelopeCoreSource: {
+  const rearEastArchPreferences = includeRearEastTrial ? m.openingRewinds?.filter(o =>
+    o.level === 'GROUND' && o.wall === 'rear-east' && o.operation === 'OPEN ARCH preferred') ?? [] : []
+  if (includeRearEastTrial && rearEastArchPreferences.length !== 1) {
+    throw new TypeError('The rear-east vertical trial requires one bound occupied open-arch preference')
+  }
+  return { ...(includeRearEastTrial ? { rearEastOpenArchPreference: rearEastArchPreferences[0].interval } : {}),
+    ...(includeEnvelopeCore ? { upperEnvelopeCoreSource: {
       outerAxesXYXYMm: surface.inner_axis_rectangle_mm,
       courtAxesXYXYMm: [field('west-stair-gallery')[2], field('south-W-gallery')[3], field('east-gallery')[0], field('above-loggia')[1]],
       coreWidthMm: 2 * (m.envelope - m.finishRewind.dry.total - outerWest),
@@ -207,7 +214,7 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
     throw new Error('Stale or unsupported steel/precast case binding')
   }
   const settings = admitSteelPrecastSettings(trial.settings)
-  const result = calculateSteelPrecast(geometryFrom(bound, Boolean(settings.upperEnvelopeCore)), settings)
+  const result = calculateSteelPrecast(geometryFrom(bound, Boolean(settings.upperEnvelopeCore), Boolean(settings.rearEastOpeningVerticalTrial)), settings)
   const occupiedPlan = projectOccupiedPlan(bound.occupied.house.model as unknown as OccupiedPlanSource, result.geometry,
     result.upperWallEditAssessment.editedObjectIds, result.settings.firstFflMm, bound.occupied.binding.digest)
   const occupiedGround = drawOccupiedPlan(occupiedPlan, 'GROUND'), occupiedFirst = drawOccupiedPlan(occupiedPlan, 'FIRST')
