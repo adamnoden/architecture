@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 81,
-  "state": "released",
-  "leaseId": "310dc1c6-b915-40ec-b653-64947c55ce73",
+  "generation": 82,
+  "state": "claimed",
+  "leaseId": "7672574e-4932-4b8d-ae7f-a39268135131",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Ovid sprint"
   },
-  "claimedAt": "2026-12-03T16:56:40.018Z",
-  "heartbeatAt": "2026-12-03T19:03:52.820Z",
-  "expiresAt": "2026-12-03T19:03:52.820Z",
+  "claimedAt": "2026-12-03T19:28:52.847Z",
+  "heartbeatAt": "2026-12-03T19:28:52.847Z",
+  "expiresAt": "2026-12-03T23:28:52.847Z",
   "checkpoint": {
-    "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
-    "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
+    "evidence": "Main bfac9faa, lower-opening schedule landed; next bounded vertical action transfer for the adjacent preferred arch only",
+    "next": "Keep local candidate isolated while IAS and HAD progress in order; hourly root checks, preserve exact patch and handoff, no physical acceptance"
   },
-  "branch": "work/wick-rush-str-apertures-20261203",
+  "branch": "work/wick-rush-rear-east-arch-20261203",
   "predecessor": {
-    "leaseId": "290f0ffe-1121-4c22-8df1-9f00c260d9cd",
-    "generation": 80,
-    "branch": "work/wick-str-arch-port-20261203",
-    "pr": 1654,
+    "leaseId": "310dc1c6-b915-40ec-b653-64947c55ce73",
+    "generation": 81,
+    "branch": "work/wick-rush-str-apertures-20261203",
+    "pr": 1655,
     "checkpoint": {
-      "evidence": "PR #1654 b321b836; exact locally generated tree 6ba95571 uploaded. 11 focused tests including saved CLI/API parity and retirement controls passed; TypeScript, three native producer checks and source audit passed.",
-      "next": "Same-owner 14:25 London wake to verify exact CI and canonical preflight before expected-head merge, or safely hand off."
+      "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
+      "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
     }
   },
   "recoverySource": {
-    "leaseId": "290f0ffe-1121-4c22-8df1-9f00c260d9cd",
-    "generation": 80,
-    "branch": "work/wick-str-arch-port-20261203",
-    "pr": 1654,
+    "leaseId": "310dc1c6-b915-40ec-b653-64947c55ce73",
+    "generation": 81,
+    "branch": "work/wick-rush-str-apertures-20261203",
+    "pr": 1655,
     "checkpoint": {
-      "evidence": "PR #1654 b321b836; exact locally generated tree 6ba95571 uploaded. 11 focused tests including saved CLI/API parity and retirement controls passed; TypeScript, three native producer checks and source audit passed.",
-      "next": "Same-owner 14:25 London wake to verify exact CI and canonical preflight before expected-head merge, or safely hand off."
+      "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
+      "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
     }
-  },
-  "pr": 1655,
-  "releasedAt": "2026-12-03T19:03:52.820Z",
-  "releaseReason": "handoff"
+  }
 }
