@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 78,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T16:57:34.800Z",
-  "heartbeatAt": "2026-12-03T21:10:23.276Z",
-  "expiresAt": "2026-12-04T01:10:23.276Z",
+  "heartbeatAt": "2026-12-03T22:19:30.809Z",
+  "expiresAt": "2026-12-03T22:19:30.809Z",
   "checkpoint": {
     "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
     "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
@@ -36,5 +36,7 @@
       "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
   },
-  "pr": 1657
+  "pr": 1657,
+  "releasedAt": "2026-12-03T22:19:30.809Z",
+  "releaseReason": "handoff"
 }
