@@ -138,6 +138,40 @@ test('internal T retreat transfers ownership without inventing or losing core ma
   assert.deepEqual(off.wholeFloorGravity, absent.wholeFloorGravity)
 })
 
+test('lower opening intervals reattribute known cuts without inferring jamb reactions', () => {
+  const f = fixture()
+  const compile = (geometry = f.old.geometry) => {
+    const g = calculateSteelPrecast(geometry, f.settings).wholeFloorGravity
+    if (g.status !== 'computed-boundary-ledger') throw Error('Expected known gravity ledger')
+    return g
+  }
+  const baseline = compile()
+  const shifted = (ranges: number[][]) => compile({ ...f.old.geometry, floorSupportWalls: f.old.geometry.floorSupportWalls
+    .map((w: { id: string }) => w.id === 'rear-east' ? { ...w, holes: ranges } : w) })
+  const assertPartition = (ledger: typeof baseline) => {
+    const schedule = ledger.openingActionSchedule, flagged = ledger.terminalCuts.filter(c => c.openingTransferRequired)
+    const groups = [...schedule.apertures, ...schedule.held]
+    assert.equal(groups.reduce((n, g) => n + g.cutCount, 0), flagged.length)
+    for (const force of ['permanentKn', 'variableKn'] as const) {
+      close(groups.reduce((n, g) => n + g[force], 0), flagged.reduce((n, r) => n + r[force], 0))
+      const moment = force === 'permanentKn' ? 'permanentFirstMomentsKnm' : 'variableFirstMomentsKnm'
+      for (const axis of [0, 1]) close(groups.reduce((n, g) => n + g[moment][axis], 0),
+        flagged.reduce((n, r) => n + r[force] * r.atXYMm[axis] / 1000, 0))
+    }
+    assert.equal(schedule.transferAndResistanceAccepted, false)
+    assert.ok(schedule.apertures.every(a => !a.transferAndResistanceAccepted))
+  }
+  const edited = shifted([[8250, 9150], [10650, 11450]])
+  const overlap = shifted([[8250, 9150], [10450, 11350], [10700, 11200]])
+  for (const v of [baseline, edited, overlap]) assertPartition(v)
+  assert.equal(edited.audit.source.permanentKn, baseline.audit.source.permanentKn)
+  const rear = (v: typeof baseline) => v.openingActionSchedule.apertures.filter(a => a.wallId === 'rear-east')
+  assert.deepEqual(rear(edited).map(a => a.intervalMm).sort(), [[10650, 11450], [8250, 9150]])
+  assert.notDeepEqual(rear(edited).map(a => a.permanentFirstMomentsKnm), rear(baseline).map(a => a.permanentFirstMomentsKnm))
+  assert.ok(overlap.openingActionSchedule.held.some(h => h.receiverId === 'rear-east' && h.reason === 'multiple-openings'))
+  assert.ok(baseline.openingActionSchedule.held.some(h => h.reason === 'multiple-wall-contacts'))
+})
+
 test('line-resultant moment/deflection bounds cover signed UDL and finite overhang controls', () => {
   const section = { ixxCm4: 4570 }, E = 205000, span = 4000
   for (const seats of [[0, 4000], [500, 3500]] as const) for (const interval of [[0, 1500], [1000, 2500], [3000, 4000]]) for (const force of [8, -8]) {
@@ -172,6 +206,20 @@ test('one saved atomic stock choice and ordinary height edits share CLI/API, und
   close(live.upperEnvelopeCoreStock!.inventory.addedPermanentKn, 427.33140048749914)
   close(live.upperEnvelopeCoreStock!.inventory.permanentFirstMomentsKnm[0], 2553.9357480750514)
   close(live.upperEnvelopeCoreStock!.inventory.permanentFirstMomentsKnm[1], 2618.8107392386464)
+  const opened = live.openingActionSchedule
+  const apertures = opened.apertures
+  const rear = apertures.find(a => a.wallId === 'rear-east' && a.intervalMm[0] === 10450)!
+  assert.deepEqual(rear.intervalMm, [10450, 11350])
+  assert.equal(rear.alongAxis, 0)
+  close(rear.permanentKn, 28.508438464404847)
+  close(rear.variableKn, 4.646956636716051)
+  close(rear.permanentFirstMomentsKnm[0], 310.73467486306157)
+  const south = apertures.find(a => a.wallId === 'outer-south' && a.intervalMm[0] === 9400)!
+  assert.deepEqual(south.receiverChannels.map(c => c.receiverId).sort(), ['outer-south', 'wall-junction/outer-south'])
+  close(south.permanentKn, 25.28529365623975)
+  close(south.variableKn, 6.17869539468814)
+  assert.equal(opened.total.cutCount, live.terminalCuts.filter(c => c.openingTransferRequired).length)
+  assert.ok(opened.maximumAbsolutePartitionResidualKnOrKnm < 1e-8)
   const cli = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', 'scripts/compile-current-design.ts', '--bundle', '-'],
     { input: JSON.stringify(saved), encoding: 'utf8', maxBuffer: 48 * 1024 * 1024 })).engineering.steelPrecast
   assert.deepEqual(cli.wholeFloorGravity, wire(response.steelPrecast!.gravity))

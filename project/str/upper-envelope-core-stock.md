@@ -10,6 +10,12 @@ Source cells split at finite stock, bearing, floor-unit and contact boundaries. 
 
 The compact JSON witness hashes the complete reproducible ledger and records quantities, grouped receivers, equilibrium, beam and floor demands. The shared compiler still returns every cell. The A3 plan is a source inspection drawing.
 
+## Which lower opening to resolve first
+
+The compiled opening-action schedule divides the existing flagged terminal cuts by source wall and the actual along-wall aperture interval. It retains characteristic permanent and variable forces and both global plan first moments. Loads entering through the floor support and through directly stacked core stock are shown separately, even when they reach the same aperture. The schedule keeps shared wall junctions and incomplete or ambiguous spans in a separate unresolved group instead of guessing load sharing. The partition is checked against the original flagged cuts; its rows are numerical cuts, not a count of openings or failures. It does not detect new physical crossings where a projected load was not already flagged upstream.
+
+In the current envelope comparison, start with the [pantry doorway](../had/studies/open-north-loggia.mjs) in the rear-east inner wall at X10450–11350 mm on Y8290 mm: the accounted opening cuts carry **28.51 kN permanent and 4.65 kN variable**. This is not the separate rear-wet beam/post comparison. The strongest southern comparison is the outer-south aperture at X9400–10400 mm: **25.29 kN permanent and 6.18 kN variable**, combining two separately accounted routes. Carry the retained plan first moments into the finite receiver study rather than treating the load as centred. An actual arch/lintel and jamb/foundation path, vertical contact, arch or lintel self-weight and any eccentric couples are not supplied by this schedule.
+
 Open boundaries:
 
 - Locate actual wall bases and heads. Plank ends and portal tops differ; this height budget is not a common physical bearing datum.

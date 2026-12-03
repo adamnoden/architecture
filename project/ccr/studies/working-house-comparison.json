@@ -1106,7 +1106,7 @@
       "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
       "str-masonry-frame-comparison": "fee58c4ff821cc9f356d045ee5153e6b7f86087720e7c91b876322f703b187c3",
-      "str-steel-precast-comparison": "7d4b774b0246a4a41bb661ab40359e1720585669925236b3c01006892ec7d96a",
+      "str-steel-precast-comparison": "85cb89927d788c9cfefe1b970a89c72959a0c313fdf33a71894001316530f6cc",
       "str-vertical-floor-comparison": "949d8fb6d868ca00a15080eb7ac4c207cff6208faf53b57c4da2e7294306b2dd"
     },
     "authoredDefaults": {
@@ -1311,7 +1311,7 @@
       "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
       "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
       "compiler/reference-house/georgian/analysis-family.ts": "caae373f0f4c22ab00e09dd2e2887d3a5941cfe0",
       "compiler/reference-house/georgian/audit.ts": "060a14274bae35590ae2237bbbf713076c43be2d",
       "compiler/reference-house/georgian/book-composition.ts": "b5f8d85fd3e0f10aaf70e92b58a80a60cfc547d5",

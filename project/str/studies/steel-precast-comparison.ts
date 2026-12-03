@@ -133,7 +133,14 @@ const outcome = (r: typeof baseline) => ({ caseId: r.caseId, section: r.section,
     contactsRemainCompression: r.stability.allPlacementContactsRemainCompression, structuralAndErectionAcceptance: false },
   diagnostics: r.diagnostics, source: r.source })
 const { drawings, ...record } = baseline
-const withoutDrawings = (r: typeof baseline) => { const { drawings, ...record } = r; return record }
+const withoutDrawings = (r: typeof baseline) => {
+  const { drawings, ...record } = r
+  if (record.wholeFloorGravity.status !== 'computed-boundary-ledger') return record
+  // Aperture actions have one publication witness. Retain the previous
+  // gravity response fields in the floor/connection controls without duplication.
+  const { openingActionSchedule, ...wholeFloorGravity } = record.wholeFloorGravity
+  return { ...record, wholeFloorGravity }
+}
 const envelopeWitness = (() => {
   const g = envelopeCore.wholeFloorGravity
   if (g.status !== 'computed-boundary-ledger' || !g.upperEnvelopeCoreStock) throw Error('Missing envelope stock witness')
@@ -163,6 +170,7 @@ const envelopeWitness = (() => {
     unresolvedReceiverIds: g.unresolvedReceiverIds,
     fullCoreDistributionRequiredCellCount: g.envelopeReceiverPaths!.filter(r => !r.fullOriginalCoreWidthContained).length,
     openingTransferRequiredCutCount: g.terminalCuts.filter(c => c.openingTransferRequired).length,
+    openingActionSchedule: g.openingActionSchedule,
     knownReceiverContactDemands: envelopeCore.knownReceiverContactDemands,
     upperWallEditAssessment: envelopeCore.upperWallEditAssessment,
     sourceBudgetStabilityComparisonApplicable: envelopeCore.stability.sourceBudgetComparisonApplicable,

@@ -2,8 +2,8 @@
   "schema": "str-upper-envelope-core-witness/1",
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-    "caseDigest": "55bcab707728f62e6f867cf37ca5d1e8f80695d8b3105c02b6f08b43889d80b6",
+    "bindingDigest": "eebb4480c0183c286d0729afc55c5a78852c494be1ce041bfe3e4a73f5407d43",
+    "caseDigest": "12ffd3d859a0d19f2c24db624863135d6654fb3f66f3b0792992451580b16ae2",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -46,7 +46,7 @@
       "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
       "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
       "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
       "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -283,7 +283,7 @@
     }
   },
   "scope": "Opt-in current occupied FIRST enclosure-core stock budget. Exact plan quantity and finite source-cell routing; no selected vertical wall, construction distribution, lower path, product or resistance acceptance.",
-  "fullLedgerSemanticSha256": "afb0eddea28ecb8d811d3d05b3ec66fcefc00428d3384477b165038b010edbd1",
+  "fullLedgerSemanticSha256": "2a98ae9bcc1e4351d9f1de287ff8e31e0298c2334109890509313df9f7aa85ea",
   "reproduction": "Compile the saved steel settings with the current bound source; the complete ledger is returned by the shared compiler, editor API and CLI. This compact receipt omits individual integration cells, which the producer hashes and recomputes.",
   "stock": {
     "schema": "str-upper-envelope-core-stock/1",
@@ -7145,6 +7145,1112 @@
   "unresolvedReceiverIds": [],
   "fullCoreDistributionRequiredCellCount": 658,
   "openingTransferRequiredCutCount": 2729,
+  "openingActionSchedule": {
+    "scope": "Known characteristic vertical actions already flagged at lower opening cuts. Coordinates and first moments use the global plan datum. No jamb reactions, interface couples, opening selfweight or resistance.",
+    "total": {
+      "cutCount": 2729,
+      "permanentKn": 235.6340554316357,
+      "variableKn": 36.70476089319976,
+      "permanentFirstMomentsKnm": [
+        1757.5007254781658,
+        1253.5488653340308
+      ],
+      "variableFirstMomentsKnm": [
+        273.591240928823,
+        195.36279795746984
+      ]
+    },
+    "apertures": [
+      {
+        "wallId": "outer-south",
+        "alongAxis": 0,
+        "intervalMm": [
+          1600,
+          2600
+        ],
+        "cutCount": 72,
+        "permanentKn": 10.981135486301772,
+        "variableKn": 2.926017478373167,
+        "permanentFirstMomentsKnm": [
+          23.062469308687064,
+          3.8039364013916357
+        ],
+        "variableFirstMomentsKnm": [
+          6.144636704583649,
+          1.0314211611265411
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-south",
+            "cutCount": 69,
+            "permanentKn": 3.345692876486994,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              7.025955040622688,
+              1.1124428814319258
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "outer-south",
+            "cutCount": 3,
+            "permanentKn": 7.635442609814779,
+            "variableKn": 2.926017478373167,
+            "permanentFirstMomentsKnm": [
+              16.036514268064376,
+              2.69149351995971
+            ],
+            "variableFirstMomentsKnm": [
+              6.144636704583649,
+              1.0314211611265411
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-south",
+        "alongAxis": 0,
+        "intervalMm": [
+          3400,
+          4400
+        ],
+        "cutCount": 90,
+        "permanentKn": 9.857779126486996,
+        "variableKn": 2.3775,
+        "permanentFirstMomentsKnm": [
+          38.447992477674276,
+          3.4017932845569256
+        ],
+        "variableFirstMomentsKnm": [
+          9.27225,
+          0.83806875
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-south",
+            "cutCount": 87,
+            "permanentKn": 3.6536928764869954,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              14.249402218299275,
+              1.2148528814319257
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "outer-south",
+            "cutCount": 3,
+            "permanentKn": 6.2040862500000005,
+            "variableKn": 2.3775,
+            "permanentFirstMomentsKnm": [
+              24.198590259375003,
+              2.186940403125
+            ],
+            "variableFirstMomentsKnm": [
+              9.27225,
+              0.83806875
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-south",
+        "alongAxis": 0,
+        "intervalMm": [
+          5100,
+          6900
+        ],
+        "cutCount": 108,
+        "permanentKn": 10.98409287648699,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          65.90455725892197,
+          3.652210881431928
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-south",
+            "cutCount": 108,
+            "permanentKn": 10.98409287648699,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              65.90455725892197,
+              3.652210881431928
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-south",
+        "alongAxis": 0,
+        "intervalMm": [
+          7600,
+          8600
+        ],
+        "cutCount": 87,
+        "permanentKn": 9.857779126486996,
+        "variableKn": 2.3775,
+        "permanentFirstMomentsKnm": [
+          79.85478679954467,
+          3.4017932845569256
+        ],
+        "variableFirstMomentsKnm": [
+          19.257749999999998,
+          0.8380687499999998
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-south",
+            "cutCount": 84,
+            "permanentKn": 3.6536928764869954,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              29.594912299544667,
+              1.2148528814319257
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "outer-south",
+            "cutCount": 3,
+            "permanentKn": 6.2040862500000005,
+            "variableKn": 2.3775,
+            "permanentFirstMomentsKnm": [
+              50.2598745,
+              2.186940403125
+            ],
+            "variableFirstMomentsKnm": [
+              19.257749999999998,
+              0.8380687499999998
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-south",
+        "alongAxis": 0,
+        "intervalMm": [
+          9400,
+          10400
+        ],
+        "cutCount": 71,
+        "permanentKn": 25.28529365623975,
+        "variableKn": 6.17869539468814,
+        "permanentFirstMomentsKnm": [
+          250.32440719677348,
+          8.846152156294773
+        ],
+        "variableFirstMomentsKnm": [
+          61.16908440741258,
+          2.177990126627569
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-south",
+            "cutCount": 69,
+            "permanentKn": 3.345692876486995,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              33.12235947722123,
+              1.1124428814319263
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "outer-south",
+            "cutCount": 2,
+            "permanentKn": 21.939600779752755,
+            "variableKn": 6.17869539468814,
+            "permanentFirstMomentsKnm": [
+              217.20204771955224,
+              7.733709274862846
+            ],
+            "variableFirstMomentsKnm": [
+              61.16908440741258,
+              2.177990126627569
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-north",
+        "alongAxis": 0,
+        "intervalMm": [
+          1600,
+          2600
+        ],
+        "cutCount": 92,
+        "permanentKn": 3.653692876486994,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          7.67275504062269,
+          42.629461636412
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-north",
+            "cutCount": 92,
+            "permanentKn": 3.653692876486994,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              7.67275504062269,
+              42.629461636412
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-north",
+        "alongAxis": 0,
+        "intervalMm": [
+          3350,
+          4050
+        ],
+        "cutCount": 80,
+        "permanentKn": 2.7448548460535744,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          10.155962930398221,
+          32.02559391633009
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-north",
+            "cutCount": 80,
+            "permanentKn": 2.7448548460535744,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              10.155962930398221,
+              32.02559391633009
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-north",
+        "alongAxis": 0,
+        "intervalMm": [
+          7950,
+          8650
+        ],
+        "cutCount": 73,
+        "permanentKn": 8.501654846053574,
+        "variableKn": 2.3800000000000003,
+        "permanentFirstMomentsKnm": [
+          70.56373522224466,
+          99.0692979163301
+        ],
+        "variableFirstMomentsKnm": [
+          19.754000000000005,
+          27.72105
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-north",
+            "cutCount": 72,
+            "permanentKn": 2.313654846053574,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              19.203335222244664,
+              26.994567916330077
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "outer-north",
+            "cutCount": 1,
+            "permanentKn": 6.188000000000001,
+            "variableKn": 2.3800000000000003,
+            "permanentFirstMomentsKnm": [
+              51.3604,
+              72.07473000000002
+            ],
+            "variableFirstMomentsKnm": [
+              19.754000000000005,
+              27.72105
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-north",
+        "alongAxis": 0,
+        "intervalMm": [
+          9400,
+          10400
+        ],
+        "cutCount": 95,
+        "permanentKn": 12.525992876486995,
+        "variableKn": 3.4000000000000004,
+        "permanentFirstMomentsKnm": [
+          124.01128622722125,
+          145.96957588641203
+        ],
+        "variableFirstMomentsKnm": [
+          33.660000000000004,
+          39.60150000000001
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-north",
+            "cutCount": 92,
+            "permanentKn": 3.6536928764869954,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              36.171559477221244,
+              42.629461636412024
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "outer-north",
+            "cutCount": 3,
+            "permanentKn": 8.8723,
+            "variableKn": 3.4000000000000004,
+            "permanentFirstMomentsKnm": [
+              87.83972675000001,
+              103.34011425000001
+            ],
+            "variableFirstMomentsKnm": [
+              33.660000000000004,
+              39.60150000000001
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-west",
+        "alongAxis": 1,
+        "intervalMm": [
+          1600,
+          2600
+        ],
+        "cutCount": 198,
+        "permanentKn": 3.345692876486997,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          1.1124428814319247,
+          7.025955040622688
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-west",
+            "cutCount": 198,
+            "permanentKn": 3.345692876486997,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              1.1124428814319247,
+              7.025955040622688
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-west",
+        "alongAxis": 1,
+        "intervalMm": [
+          4100,
+          5100
+        ],
+        "cutCount": 52,
+        "permanentKn": 0.9128961991557379,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          0.28918448582302847,
+          4.199322516116395
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-west",
+            "cutCount": 52,
+            "permanentKn": 0.9128961991557379,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              0.28918448582302847,
+              4.199322516116395
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-west",
+        "alongAxis": 1,
+        "intervalMm": [
+          6900,
+          7900
+        ],
+        "cutCount": 252,
+        "permanentKn": 3.3456928764869955,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          1.1124428814319256,
+          24.758127286003756
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-west",
+            "cutCount": 252,
+            "permanentKn": 3.3456928764869955,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              1.1124428814319256,
+              24.758127286003756
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-west",
+        "alongAxis": 1,
+        "intervalMm": [
+          9400,
+          10400
+        ],
+        "cutCount": 210,
+        "permanentKn": 10.388737341596713,
+        "variableKn": 2.5809712454913654,
+        "permanentFirstMomentsKnm": [
+          3.5889560553831017,
+          102.85223886389937
+        ],
+        "variableFirstMomentsKnm": [
+          0.9097923640357065,
+          25.55161533036452
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-west",
+            "cutCount": 207,
+            "permanentKn": 3.653692876486993,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              1.214852881431926,
+              36.17155947722124
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "outer-west",
+            "cutCount": 3,
+            "permanentKn": 6.735044465109719,
+            "variableKn": 2.5809712454913654,
+            "permanentFirstMomentsKnm": [
+              2.3741031739511755,
+              66.68067938667812
+            ],
+            "variableFirstMomentsKnm": [
+              0.9097923640357065,
+              25.55161533036452
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-east",
+        "alongAxis": 1,
+        "intervalMm": [
+          1600,
+          2600
+        ],
+        "cutCount": 126,
+        "permanentKn": 2.897006073274177,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          33.80081835992645,
+          5.885731507265347
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-east",
+            "cutCount": 126,
+            "permanentKn": 2.897006073274177,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              33.80081835992645,
+              5.885731507265347
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-east",
+        "alongAxis": 1,
+        "intervalMm": [
+          3900,
+          5300
+        ],
+        "cutCount": 280,
+        "permanentKn": 7.472892876486994,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          87.18997763641205,
+          34.37530723184018
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-east",
+            "cutCount": 280,
+            "permanentKn": 7.472892876486994,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              87.18997763641205,
+              34.37530723184018
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-east",
+        "alongAxis": 1,
+        "intervalMm": [
+          6273,
+          7527
+        ],
+        "cutCount": 73,
+        "permanentKn": 2.839482176521363,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          33.19074550165436,
+          18.993160271828526
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-east",
+            "cutCount": 73,
+            "permanentKn": 2.839482176521363,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              33.19074550165436,
+              18.993160271828526
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "outer-east",
+        "alongAxis": 1,
+        "intervalMm": [
+          9400,
+          10400
+        ],
+        "cutCount": 161,
+        "permanentKn": 3.345692876486993,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          39.03587163641201,
+          33.122359477221245
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/outer-east",
+            "cutCount": 161,
+            "permanentKn": 3.345692876486993,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              39.03587163641201,
+              33.122359477221245
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "court-south",
+        "alongAxis": 0,
+        "intervalMm": [
+          5100,
+          6900
+        ],
+        "cutCount": 216,
+        "permanentKn": 10.337519612290304,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          62.02511767374185,
+          40.497233081147236
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/court-south",
+            "cutCount": 216,
+            "permanentKn": 10.337519612290304,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              62.02511767374185,
+              40.497233081147236
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "court-west",
+        "alongAxis": 1,
+        "intervalMm": [
+          4650,
+          5650
+        ],
+        "cutCount": 75,
+        "permanentKn": 6.062665313952513,
+        "variableKn": 1.0411850689655178,
+        "permanentFirstMomentsKnm": [
+          23.69615191865966,
+          31.226509773099796
+        ],
+        "variableFirstMomentsKnm": [
+          4.058018806293106,
+          5.362103105172419
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/court-west",
+            "cutCount": 72,
+            "permanentKn": 3.3456928764869938,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              13.1067518436378,
+              17.23031831390802
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "court-west",
+            "cutCount": 3,
+            "permanentKn": 2.7169724374655195,
+            "variableKn": 1.0411850689655178,
+            "permanentFirstMomentsKnm": [
+              10.58940007502186,
+              13.996191459191778
+            ],
+            "variableFirstMomentsKnm": [
+              4.058018806293106,
+              5.362103105172419
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "court-west",
+        "alongAxis": 1,
+        "intervalMm": [
+          6350,
+          7350
+        ],
+        "cutCount": 100,
+        "permanentKn": 6.063901721221909,
+        "variableKn": 1.0411850689655178,
+        "permanentFirstMomentsKnm": [
+          23.700970815992125,
+          41.537181998417005
+        ],
+        "variableFirstMomentsKnm": [
+          4.058018806293106,
+          7.132117722413796
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/court-west",
+            "cutCount": 96,
+            "permanentKn": 3.3456928764869946,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              13.106751843637795,
+              22.917996203935914
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "court-west",
+            "cutCount": 4,
+            "permanentKn": 2.7182088447349155,
+            "variableKn": 1.0411850689655178,
+            "permanentFirstMomentsKnm": [
+              10.594218972354332,
+              18.61918579448109
+            ],
+            "variableFirstMomentsKnm": [
+              4.058018806293106,
+              7.132117722413796
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "court-east",
+        "alongAxis": 1,
+        "intervalMm": [
+          4650,
+          5650
+        ],
+        "cutCount": 75,
+        "permanentKn": 6.679329126486995,
+        "variableKn": 1.2774999999999999,
+        "permanentFirstMomentsKnm": [
+          54.05235038983112,
+          34.39815057328302
+        ],
+        "variableFirstMomentsKnm": [
+          10.350943749999999,
+          6.579125
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/court-east",
+            "cutCount": 72,
+            "permanentKn": 3.345692876486994,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              27.04156267420612,
+              17.23031831390802
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "court-east",
+            "cutCount": 3,
+            "permanentKn": 3.33363625,
+            "variableKn": 1.2774999999999999,
+            "permanentFirstMomentsKnm": [
+              27.010787715625,
+              17.167832259375
+            ],
+            "variableFirstMomentsKnm": [
+              10.350943749999999,
+              6.579125
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "court-east",
+        "alongAxis": 1,
+        "intervalMm": [
+          6350,
+          7350
+        ],
+        "cutCount": 99,
+        "permanentKn": 6.679329126486996,
+        "variableKn": 1.2774999999999999,
+        "permanentFirstMomentsKnm": [
+          54.05235038983112,
+          45.75699988049842
+        ],
+        "variableFirstMomentsKnm": [
+          10.35094375,
+          8.750875
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wall-junction/court-east",
+            "cutCount": 96,
+            "permanentKn": 3.345692876486995,
+            "variableKn": 0,
+            "permanentFirstMomentsKnm": [
+              27.041562674206116,
+              22.917996203935914
+            ],
+            "variableFirstMomentsKnm": [
+              0,
+              0
+            ]
+          },
+          {
+            "receiverId": "court-east",
+            "cutCount": 3,
+            "permanentKn": 3.3336362500000005,
+            "variableKn": 1.2774999999999999,
+            "permanentFirstMomentsKnm": [
+              27.010787715625007,
+              22.839003676562506
+            ],
+            "variableFirstMomentsKnm": [
+              10.35094375,
+              8.750875
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "wc-north",
+        "alongAxis": 0,
+        "intervalMm": [
+          7650,
+          8550
+        ],
+        "cutCount": 4,
+        "permanentKn": 17.19233625,
+        "variableKn": 2.1397500000000003,
+        "permanentFirstMomentsKnm": [
+          139.2646995,
+          45.447972337500005
+        ],
+        "variableFirstMomentsKnm": [
+          17.331975,
+          5.627542500000001
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "wc-north",
+            "cutCount": 4,
+            "permanentKn": 17.19233625,
+            "variableKn": 2.1397500000000003,
+            "permanentFirstMomentsKnm": [
+              139.2646995,
+              45.447972337500005
+            ],
+            "variableFirstMomentsKnm": [
+              17.331975,
+              5.627542500000001
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "rear-east",
+        "alongAxis": 0,
+        "intervalMm": [
+          10450,
+          11350
+        ],
+        "cutCount": 7,
+        "permanentKn": 28.508438464404847,
+        "variableKn": 4.646956636716051,
+        "permanentFirstMomentsKnm": [
+          310.73467486306157,
+          236.5333025082129
+        ],
+        "variableFirstMomentsKnm": [
+          50.65182734020495,
+          38.60797051176488
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "rear-east",
+            "cutCount": 7,
+            "permanentKn": 28.508438464404847,
+            "variableKn": 4.646956636716051,
+            "permanentFirstMomentsKnm": [
+              310.73467486306157,
+              236.5333025082129
+            ],
+            "variableFirstMomentsKnm": [
+              50.65182734020495,
+              38.60797051176488
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      },
+      {
+        "wallId": "rear-east",
+        "alongAxis": 0,
+        "intervalMm": [
+          8250,
+          9150
+        ],
+        "cutCount": 4,
+        "permanentKn": 24.198199999999996,
+        "variableKn": 3.06,
+        "permanentFirstMomentsKnm": [
+          210.52829674999998,
+          201.06240524999996
+        ],
+        "variableFirstMomentsKnm": [
+          26.622000000000007,
+          25.54335
+        ],
+        "receiverChannels": [
+          {
+            "receiverId": "rear-east",
+            "cutCount": 4,
+            "permanentKn": 24.198199999999996,
+            "variableKn": 3.06,
+            "permanentFirstMomentsKnm": [
+              210.52829674999998,
+              201.06240524999996
+            ],
+            "variableFirstMomentsKnm": [
+              26.622000000000007,
+              25.54335
+            ]
+          }
+        ],
+        "transferAndResistanceAccepted": false
+      }
+    ],
+    "held": [
+      {
+        "reason": "multiple-wall-contacts",
+        "receiverId": "wall-junction/outer-east+utility-north",
+        "cutCount": 28,
+        "permanentKn": 0.4486868032128188,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          5.235053276485562,
+          1.1402235333573447
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ]
+      },
+      {
+        "reason": "multiple-wall-contacts",
+        "receiverId": "wall-junction/plant-intermediate-arch+service-spine",
+        "cutCount": 1,
+        "permanentKn": 0.52328,
+        "variableKn": 0,
+        "permanentFirstMomentsKnm": [
+          4.892668,
+          1.9368688399999998
+        ],
+        "variableFirstMomentsKnm": [
+          0,
+          0
+        ]
+      }
+    ],
+    "maximumAbsolutePartitionResidualKnOrKnm": 2.9558577807620168e-12,
+    "transferAndResistanceAccepted": false
+  },
   "knownReceiverContactDemands": [
     {
       "id": "rear-common",
