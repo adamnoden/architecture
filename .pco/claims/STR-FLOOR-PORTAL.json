@@ -9,11 +9,11 @@
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T19:28:52.847Z",
-  "heartbeatAt": "2026-12-03T19:28:52.847Z",
-  "expiresAt": "2026-12-03T23:28:52.847Z",
+  "heartbeatAt": "2026-12-03T22:19:55.841Z",
+  "expiresAt": "2026-12-04T02:19:55.841Z",
   "checkpoint": {
-    "evidence": "Main bfac9faa, lower-opening schedule landed; next bounded vertical action transfer for the adjacent preferred arch only",
-    "next": "Keep local candidate isolated while IAS and HAD progress in order; hourly root checks, preserve exact patch and handoff, no physical acceptance"
+    "evidence": "Published PR #1658 exact 93a01859 on merged Plant tree; combined native structure/Plant/lighting proofs, six public regressions, typecheck and source audit passed",
+    "next": "Existing hourly London wake verifies exact-head hosted checks, then fresh canonical current-main preflight before expected-head merge and handoff; not design qualification"
   },
   "branch": "work/wick-rush-rear-east-arch-20261203",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
       "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
     }
-  }
+  },
+  "pr": 1658
 }
