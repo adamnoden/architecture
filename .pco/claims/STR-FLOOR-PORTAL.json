@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 79,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "925400ee-48d9-49e8-b7d4-b7f0cd46e333",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-recover-1652"
   },
   "claimedAt": "2026-12-03T10:16:44.040Z",
-  "heartbeatAt": "2026-12-03T10:40:51.394Z",
-  "expiresAt": "2026-12-03T12:40:51.394Z",
+  "heartbeatAt": "2026-12-03T11:28:26.909Z",
+  "expiresAt": "2026-12-03T11:28:26.909Z",
   "checkpoint": {
     "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
     "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
@@ -38,5 +38,7 @@
       "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
     }
   },
-  "pr": 1653
+  "pr": 1653,
+  "releasedAt": "2026-12-03T11:28:26.909Z",
+  "releaseReason": "handoff"
 }
