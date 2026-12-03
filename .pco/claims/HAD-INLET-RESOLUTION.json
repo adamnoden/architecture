@@ -9,11 +9,11 @@
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T16:57:34.800Z",
-  "heartbeatAt": "2026-12-03T19:28:15.758Z",
-  "expiresAt": "2026-12-03T23:28:15.758Z",
+  "heartbeatAt": "2026-12-03T21:10:23.276Z",
+  "expiresAt": "2026-12-04T01:10:23.276Z",
   "checkpoint": {
-    "evidence": "Exact prospective a049cf66 and remote tree 1276f72d verified; saved edit, API/CLI, strict HAD/IAS native checks, typecheck and audit passed",
-    "next": "Existing hourly wake checks IAS #1656 before publishing HAD against only the identical merged IAS tree; release via handoff if no safe continuation"
+    "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
+    "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
   },
   "branch": "work/wick-rush-had-plant-20261203",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
       "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
-  }
+  },
+  "pr": 1657
 }
