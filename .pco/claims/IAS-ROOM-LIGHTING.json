@@ -9,11 +9,11 @@
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T16:58:08.655Z",
-  "heartbeatAt": "2026-12-03T16:58:08.655Z",
-  "expiresAt": "2026-12-03T20:58:08.655Z",
+  "heartbeatAt": "2026-12-03T19:05:05.952Z",
+  "expiresAt": "2026-12-03T23:05:05.952Z",
   "checkpoint": {
-    "evidence": "Main 9707d071; bounded straight land in replaceable lining keeps fixed wall bore",
-    "next": "Parallel sprint root will test and publish or preserve exact patch and release for handoff"
+    "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
+    "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
   },
   "branch": "work/wick-rush-ias-lining-20261203",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
       "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
-  }
+  },
+  "pr": 1656
 }
