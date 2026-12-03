@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 80,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "290f0ffe-1121-4c22-8df1-9f00c260d9cd",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-str-arch-port"
   },
   "claimedAt": "2026-12-03T12:50:10.591Z",
-  "heartbeatAt": "2026-12-03T12:56:31.245Z",
-  "expiresAt": "2026-12-03T14:56:31.245Z",
+  "heartbeatAt": "2026-12-03T14:26:55.510Z",
+  "expiresAt": "2026-12-03T14:26:55.510Z",
   "checkpoint": {
     "evidence": "PR #1654 b321b836; exact locally generated tree 6ba95571 uploaded. 11 focused tests including saved CLI/API parity and retirement controls passed; TypeScript, three native producer checks and source audit passed.",
     "next": "Same-owner 14:25 London wake to verify exact CI and canonical preflight before expected-head merge, or safely hand off."
@@ -36,5 +36,7 @@
       "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
   },
-  "pr": 1654
+  "pr": 1654,
+  "releasedAt": "2026-12-03T14:26:55.510Z",
+  "releaseReason": "handoff"
 }
