@@ -1280,7 +1280,8 @@
         "project/ias/studies/adaptable-study-lighting.json",
         "project/ias/studies/lighting-component-references.json",
         "project/ias/studies/first-lighting-lining-inputs.json",
-        "project/ias/studies/first-lighting-lining-normal-inputs.json"
+        "project/ias/studies/first-lighting-lining-normal-inputs.json",
+        "project/ias/studies/first-lighting-lining-land-inputs.json"
       ],
       "inputReceipts": [
         "project/had/studies/current-house-services.json",
@@ -3787,7 +3788,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "5ee368ec9789e2633b9b02dc2a228cc6537ff370",
+    "project/ccr/studies/working-house-comparison.json": "e3a6dc57c2c8c4cf5a3b00325c0e67e09800e278",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3834,12 +3835,12 @@
     "compiler/reference-house/current-design-inlet-plant-seizure.test.ts": "0dfcbca3e984be42852a367dc0859d0e09cb58dd",
     "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
     "project/ias/first-lighting-whole-cut-result.md": "f508cdfcc043c4e14933bf11233ea9014b5e8b8e",
-    "project/ias/first-lighting-lining-result.md": "5b6a29f5ea79c0ea5a9c59d75b8d5045aaab63d6",
-    "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "fe1d353b00ae1273815cf704c3386d58bb458d56",
-    "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "8cc4db9bfe7325afd1ad5fafcc3bad292cdc3c7e",
-    "project/ias/studies/first-lighting-lining.ts": "283eca91b7aa72c92e12106c3a51638e17b76f40",
+    "project/ias/first-lighting-lining-result.md": "aa1cd06f2eac9dfbbd374c9d483263f6f0b76c2d",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "8bb742ea82c021ba63fff1b184258ccbc65ad373",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "17c76c3bc8397644733981f9b583ebc6c233561b",
+    "project/ias/studies/first-lighting-lining.ts": "9f53463a033de212ac08683c0d77e2f39a78f291",
     "project/ias/studies/first-lighting-lining-inputs.json": "d5ca93427219ba4aa1d41a2118300befde29d2ed",
-    "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "7f9d741ad6bb9d5e70c25ccf008974efe1636e09",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "b0e3789776576557dff46530b9cfb1981b85e8e6",
     "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "6e9b002459a3e0bba74609bf4d58082a93a7ca96",
     "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "3eb0d4ebeed4e463570b336a1cc240b5940d680d",
     "project/ias/studies/first-lighting-lining-normal-inputs.json": "b29e96d77b3cc1740b9dee8adb30ea55f7c87c7a",
@@ -3854,6 +3855,7 @@
     "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
     "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
     "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
-    "project/str/upper-envelope-core-stock.md": "765a35c3ae39583b6e1f681a98a306e49b19bfcb"
+    "project/str/upper-envelope-core-stock.md": "765a35c3ae39583b6e1f681a98a306e49b19bfcb",
+    "project/ias/studies/first-lighting-lining-land-inputs.json": "55d56abfe1337c7ba4797e4632019052809d7da4"
   }
 }

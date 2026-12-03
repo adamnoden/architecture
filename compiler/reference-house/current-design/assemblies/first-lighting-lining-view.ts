@@ -6,8 +6,10 @@ export function drawFirstLightingLining(r:Result,f:Parameters<typeof cableStudyP
  const polygon=(a:readonly (readonly number[])[],fill:string)=>`<polygon points="${pts(a)}" fill="${fill}" stroke="#111" stroke-width="0.25"/>`
  const dim=(a:number,z:number,yy:number,label:string)=>`<path d="M${fmt(x(a))} ${yy-2}v4m0-2h${fmt(z-a)}m0-2v4" fill="none" stroke="#111" stroke-width="0.2"/><text x="${fmt((x(a)+x(z))/2)}" y="${yy-2}" text-anchor="middle">${label}</text>`
  const radial=c.schema==='ias-study-lining-bellmouth/1'?c.liningRadialShellThicknessMm:0
- const wall=p.pieces.map(piece=>{
-  const a=x(piece.fromYMm),z=x(piece.toYMm),[ra,rz]=piece.clearRadiusMm,oa=ra+radial,oz=rz+radial,opening=piece.id==='structural-core'?[p.coreBoreDiameterMm/2,p.coreBoreDiameterMm/2]:c.schema==='ias-study-lining-bellmouth/2'?p.liningOpenings.find(v=>v.id===piece.id)!.requiredOpeningDiameterMm.map(v=>v/2):[oa+c.liningOpeningRadialAllowanceMm,oz+c.liningOpeningRadialAllowanceMm],fill=piece.id==='structural-core'?'#d5d5d5':'#eeeeee'
+ const core=p.pieces.find(v=>v.id==='structural-core')!
+ const wallPieces=c.schema==='ias-study-lining-bellmouth/3'?[core,...p.liningOpenings]:p.pieces
+ const wall=wallPieces.map(piece=>{
+  const a=x(piece.fromYMm),z=x(piece.toYMm),[ra,rz]=piece.clearRadiusMm,oa=ra+radial,oz=rz+radial,opening=piece.id==='structural-core'?[p.coreBoreDiameterMm/2,p.coreBoreDiameterMm/2]:c.schema!=='ias-study-lining-bellmouth/1'?p.liningOpenings.find(v=>v.id===piece.id)!.requiredOpeningDiameterMm.map(v=>v/2):[oa+c.liningOpeningRadialAllowanceMm,oz+c.liningOpeningRadialAllowanceMm],fill=piece.id==='structural-core'?'#d5d5d5':'#eeeeee'
   return polygon([[a,85],[z,85],[z,y(opening[1]!)],[a,y(opening[0]!)]],fill)+polygon([[a,155],[z,155],[z,y(-opening[1]!)],[a,y(-opening[0]!)]],fill)+(p.outerPieces?'':polygon([[a,y(oa)],[z,y(oz)],[z,y(rz)],[a,y(ra)]],'#555')+polygon([[a,y(-oa)],[z,y(-oz)],[z,y(-rz)],[a,y(-ra)]],'#555'))
  }).join('\n')
  const shell=p.outerPieces?[-1,1].map(sign=>{const outer=p.outerPieces!.flatMap(v=>[[x(v.fromYMm),y(sign*v.outerRadiusMm[0])],[x(v.toYMm),y(sign*v.outerRadiusMm[1])]]),inner=p.pieces.flatMap(v=>[[x(v.fromYMm),y(sign*v.clearRadiusMm[0])],[x(v.toYMm),y(sign*v.clearRadiusMm[1])]]);return polygon([...outer,...inner.reverse()],'#555')}).join(''):''
@@ -24,10 +26,10 @@ ${dim(p.coreYMm[1]!,full[1],67,fmt(full[1]-p.coreYMm[1]!)+' mm lining')}
 ${wall}${shell}<path d="M18 120H270" stroke="#777" stroke-width="0.2" stroke-dasharray="3 2"/>
 <clipPath id="crop"><rect x="18" y="79" width="252" height="82"/></clipPath><g clip-path="url(#crop)"><polyline points="${pts(curve)}" fill="none" stroke="#a0a0a0" stroke-width="${f.cable.diameterMm}" stroke-linecap="round" stroke-linejoin="round"/><polyline points="${pts(curve)}" fill="none" stroke="#111" stroke-width="0.2" stroke-dasharray="2 1"/></g>
 <text x="18" y="77" class="note">Room mouth: ${c.roomMouthClearDiameterMm} clear / ${p.outerPieces?fmt(2*p.outerPieces[0]!.outerRadiusMm[0]):c.roomMouthClearDiameterMm+2*radial} body / ${p.outerPieces?fmt(p.liningOpenings[0]!.requiredOpeningDiameterMm[0]!):p.liningOpenings[0]!.requiredOpeningDiameterMm[0]} lining opening</text>
-<text x="147" y="96" text-anchor="middle" class="note">${2*p.pieces[1]!.clearRadiusMm[0]} clear / ${p.coreOuterDiameterMm} body / ${p.coreBoreDiameterMm} bore</text>
+<text x="147" y="96" text-anchor="middle" class="note">${2*core.clearRadiusMm[0]} clear / ${p.coreOuterDiameterMm} body / ${p.coreBoreDiameterMm} bore</text>
 <text x="254" y="96" class="note">${c.farMouthClearDiameterMm} clear</text>
 <text x="18" y="175" class="note">Grey curve: final nominal ${f.cable.diameterMm} mm cable; allowances are computed separately across all${r.phases.length} phases.</text>
 <text x="18" y="182" class="note">Minimum interval-covered cable reserve: ${r.minimumCableReserveMm.toFixed(3)} mm. Core-body reserve after authored allowance: ${p.coreBodyToBoreReserveMm.toFixed(3)} mm.</text>
-<text x="18" y="189" class="note">${p.outerPieces?'1 mm normal-face miter enclosure; bore budget '+(p.installationBudget!.reserveAfterRequirementMm<0?'REJECTED':'computed')+'. Manufacture, joints and supplied tolerances unknown.':'Radial shell envelope; cone normal thickness differs. Joints, support and boundary performance remain unqualified.'}</text>
+<text x="18" y="189" class="note">${p.outerPieces?'1 mm normal-face miter enclosure; bore budget '+(p.installationBudget!.reserveAfterRequirementMm<0?'REJECTED':'computed')+(c.schema==='ias-study-lining-bellmouth/3'?'; '+c.straightLiningLandMm+' mm land at each core face': '')+'. Manufacture, joints and supplied tolerances unknown.':'Radial shell envelope; cone normal thickness differs. Joints, support and boundary performance remain unqualified.'}</text>
 ${p.installationBudget?'<text x="18" y="195" class="note">Required core bore '+fmt(p.installationBudget.requiredCoreBoreDiameterMm)+' mm; source '+p.coreBoreDiameterMm+' mm retained. Larger opening is a requirement only, not adopted.</text>\n':''}<text x="18" y="201" class="note">1:1 at A4 landscape · normal coordinate along section · radial X cut at cable high level</text></svg>\n`
 }

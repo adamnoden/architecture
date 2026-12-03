@@ -91,3 +91,28 @@ test('normal thickness and explicit installation reserve use the same saved edit
  const invalid=applyEngineeringEdit(edited.state,{schema:'current-engineering-edit/1',units:'mm',base:engineeringBase(edited.state),operation:{...operation,choice:{...choice,minimumAdditionalInstallationRadialReserveMm:-1}}})
  assert.equal(invalid.status,'rejected');assert.deepEqual(invalid.state.document,edited.state.document)
 })
+
+test('straight lining lands replay through saved edit, public CLI and browser with the same complete current cut',async()=>{
+ const doc=await readStudyLightingLiningDocument(design),state=beginEngineeringEdit(doc,'straight-land')
+ const choice=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-land-inputs.json','utf8'))
+ const operation={kind:'replace-study-lighting-lining-choice',assemblyId:editableStudyLightingLiningId,choice}
+ const edit=applyEngineeringEdit(state,{schema:'current-engineering-edit/1',units:'mm',base:engineeringBase(state),operation})
+ assert.equal(edit.status,'applied');if(edit.status!=='applied')throw Error('Expected straight land edit')
+ const saved=readEngineeringEditDocument(JSON.parse(saveEngineeringEdit(edit.state)))
+ const actual=(await compileEngineeringDocument(saved)).engineering.studyLightingLining!
+ const original=(await compileEngineeringDocument(doc)).engineering.studyLightingLining!
+ assert.equal(actual.status,'computed-unadopted-comparison')
+ assert.equal(actual.comparison!.profile.installationBudget!.requiredCoreBoreDiameterMm,20)
+ assert.equal(actual.comparison!.profile.installationBudget!.reserveAfterRequirementMm,0)
+ assert.equal(actual.candidateAdopted,false)
+ assert.equal(actual.installedAcceptance,false)
+ assert.equal(actual.originalStraightControl.failedPhases,11)
+ assert.deepEqual(actual.unchanged,original.unchanged)
+ assert.deepEqual(actual.originalStraightControl,original.originalStraightControl)
+ const ticket=engineeringTicket(edit.state,'land'),reply=await runEditorEngineeringRequest({ticket})
+ assert.deepEqual(reply.studyLightingLining,actual)
+ const cli=JSON.parse(execFileSync(process.execPath,['--import','tsx','scripts/compile-current-design.ts','--bundle','-'],{input:JSON.stringify(saved),encoding:'utf8',maxBuffer:32e6}))
+ assert.deepEqual(cli.engineering.studyLightingLining,actual)
+ const undo=replayEngineeringEdit(edit.state,engineeringBase(edit.state),'undo')
+ assert.equal(undo.status,'applied');if(undo.status==='applied')assert.deepEqual(undo.state.document,doc)
+})

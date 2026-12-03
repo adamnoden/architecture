@@ -114,3 +114,33 @@ test('independent segment distances challenge the normal miter shell, including 
  const svg=drawFirstLightingLining(compare(normal),f,50,normal)
  assert.match(svg,/30.034 lining opening/);assert.match(svg,/bore budget REJECTED/)
 })
+
+test('a straight land keeps the normal miter out of the original bore without weakening cable or installation controls',()=>{
+ const choice=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-land-inputs.json','utf8')) as Extract<FirstLightingLiningChoice,{schema:'ias-study-lining-bellmouth/3'}>
+ const a=compare(choice),p=a.profile, budget=p.installationBudget!
+ assert.deepEqual(p.pieces.map(v=>v.toYMm-v.fromYMm),[25,2,140,2,25])
+ const roomMiter=p.outerPieces![0]!.toYMm
+ assert.ok(Math.abs(p.coreYMm[0]!-roomMiter-(2-Math.tan(Math.atan(5/25)/2)))<1e-10)
+ assert.ok(p.outerPieces![1]!.fromYMm<p.coreYMm[0]!&&p.outerPieces![1]!.toYMm>p.coreYMm[1]!)
+ assert.equal(budget.maximumBodyDiameterWithinCoreMm,18)
+ assert.equal(budget.requiredCoreBoreDiameterMm,20)
+ assert.equal(budget.reserveAfterRequirementMm,0)
+ assert.equal(budget.suppliedDimensionalTolerances,null)
+ assert.equal(a.phases.length,81)
+ assert.ok(a.minimumCableReserveMm>1.1)
+ assert.equal(a.necessaryGeometry,true)
+ assert.ok(Object.values(a.qualifications).every(v=>v===false))
+ assert.deepEqual(p.liningOpenings.map(v=>[v.fromYMm,v.toYMm]),[[3150.5,roomMiter],[roomMiter,3177.5],[3317.5,p.outerPieces![1]!.toYMm],[p.outerPieces![1]!.toYMm,3344.5]])
+ assert.ok(Math.abs(p.liningOpenings[0]!.requiredOpeningDiameterMm[0]!-(28+2*Math.sqrt(1+(.2**2))))<1e-10)
+ assert.ok(Math.abs(p.liningOpenings[0]!.requiredOpeningDiameterMm[1]!-20)<1e-10)
+ assert.deepEqual(p.liningOpenings[1]!.requiredOpeningDiameterMm,[20,20])
+ const short=compare({...choice,straightLiningLandMm:.05}),long=compare({...choice,straightLiningLandMm:25}),reserve=compare({...choice,minimumAdditionalInstallationRadialReserveMm:1})
+ assert.equal(short.necessaryGeometry,false);assert.ok(short.minimumCableReserveMm>1&&short.profile.installationBudget!.requiredCoreBoreDiameterMm>20)
+ assert.equal(long.necessaryGeometry,false);assert.ok(long.minimumCableReserveMm<0&&long.profile.installationBudget!.requiredCoreBoreDiameterMm===20)
+ assert.equal(reserve.necessaryGeometry,false);assert.equal(reserve.profile.installationBudget!.requiredCoreBoreDiameterMm,22)
+ assert.deepEqual(reserve.phases,a.phases)
+ assert.throws(()=>compare({...choice,straightLiningLandMm:27}),/EXCEEDS_ACTUAL_LINING/)
+ assert.throws(()=>compare({...choice,straightLiningLandMm:0}),/PROFILE_DOMAIN/)
+ assert.throws(()=>compare({...choice,schema:[choice.schema]} as unknown as FirstLightingLiningChoice),/PROFILE_DOMAIN/)
+ assert.match(drawFirstLightingLining(a,f,50,choice),/2 mm land at each core face/)
+})
