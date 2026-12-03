@@ -9,11 +9,11 @@
     "label": "wick-recover-1652"
   },
   "claimedAt": "2026-12-03T10:16:44.040Z",
-  "heartbeatAt": "2026-12-03T10:16:44.040Z",
-  "expiresAt": "2026-12-03T11:01:44.040Z",
+  "heartbeatAt": "2026-12-03T10:20:44.732Z",
+  "expiresAt": "2026-12-03T11:05:44.732Z",
   "checkpoint": {
-    "evidence": "Prior PR #1652 and head cd52be39 preserved unchanged. GitHub stopped full validation at released ownership.",
-    "next": "Carry the verified head to a distinct recovery branch, obtain exact-head CI and fresh canonical merge preflight."
+    "evidence": "Recovery PR #1653 carries exactly the tested source tree from #1652 under 2afb9a31. Hosted run 47084842062 cleared the packet declaration check.",
+    "next": "Check all exact-head workflow results, complete fresh canonical preflights, merge only with expected head, then release for successor studies."
   },
   "branch": "work/wick-resume-1652-20261203",
   "predecessor": {
@@ -37,5 +37,6 @@
       "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
       "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
     }
-  }
+  },
+  "pr": 1653
 }
