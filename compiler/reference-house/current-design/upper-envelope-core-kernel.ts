@@ -101,9 +101,15 @@ export function calculateUpperEnvelopeCore(source: EnvelopeCoreSource,
         || p.alongMm - p.radiusMm < lo || p.alongMm + p.radiusMm > hi) throw new TypeError(`Unsupported complete FIRST port ${p.id}`)
       const containing = arches.find(a => {
         const rise = a.head - a.spring, radius = ((a.width / 2) ** 2 + rise ** 2) / (2 * rise), zc = a.spring - (radius - rise)
-        return Math.abs(p.alongMm - a.centre) + p.radiusMm <= a.width / 2 + EPS
-          && p.localZMm - p.radiusMm >= a.sill - EPS && p.localZMm - p.radiusMm >= zc - EPS
-          && Math.hypot(p.alongMm - a.centre, p.localZMm - zc) + p.radiusMm <= radius + EPS
+        const dx = p.alongMm - a.centre, dz = p.localZMm - zc
+        if (Math.abs(dx) + p.radiusMm > a.width / 2 + EPS || p.localZMm - p.radiusMm < a.sill - EPS) return false
+        // The jamb rectangle needs no comparison to the arch circle below the spring.
+        if (p.localZMm + p.radiusMm <= a.spring) return true
+        const centreDistance = Math.hypot(dx, dz)
+        const furthestZ = centreDistance === 0 ? p.localZMm + p.radiusMm : p.localZMm + p.radiusMm * dz / centreDistance
+        // If the furthest point is below the spring, the clipped disc's maximum
+        // is on the spring chord, already contained by the jamb-width check.
+        return furthestZ < a.spring || centreDistance + p.radiusMm <= radius + EPS
       })
       if (containing) { containedPorts.push(p.id); continue }
       if (arches.some(a => p.alongMm + p.radiusMm > a.centre - a.width / 2 && p.alongMm - p.radiusMm < a.centre + a.width / 2

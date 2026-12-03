@@ -1106,7 +1106,7 @@
       "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
       "str-masonry-frame-comparison": "fee58c4ff821cc9f356d045ee5153e6b7f86087720e7c91b876322f703b187c3",
-      "str-steel-precast-comparison": "44f07c8e2e5b488727503a26e5f7fc8817765fb634dd55236ebee65fb4cdaf70",
+      "str-steel-precast-comparison": "7d4b774b0246a4a41bb661ab40359e1720585669925236b3c01006892ec7d96a",
       "str-vertical-floor-comparison": "949d8fb6d868ca00a15080eb7ac4c207cff6208faf53b57c4da2e7294306b2dd"
     },
     "authoredDefaults": {
@@ -1308,7 +1308,7 @@
       "compiler/reference-house/current-design/structural-wet-support-cage.ts": "9fcfd22574f3f245a6e92b1f200a832368a0e3d9",
       "compiler/reference-house/current-design/structural.ts": "3af4689ff6441f7d5d1661a952df80105e5641f1",
       "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b",
-      "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "c6925e5708fd092e7d3a37de3a810036ce4c43f4",
+      "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
       "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
       "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
