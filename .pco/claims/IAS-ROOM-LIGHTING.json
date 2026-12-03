@@ -9,11 +9,11 @@
     "label": "Zerg IAS GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-03T23:08:07.805Z",
-  "heartbeatAt": "2026-12-03T23:46:53.084Z",
-  "expiresAt": "2026-12-04T03:46:53.084Z",
+  "heartbeatAt": "2026-12-03T23:51:19.771Z",
+  "expiresAt": "2026-12-04T03:51:19.771Z",
   "checkpoint": {
-    "evidence": "Reviewed corrected IAS source; prospective bb96238c exact saved/API/CLI and native proofs passed; joined repaired tree16a2c9bd under final combined checks",
-    "next": "Commander serially integrates exact combined IAS/HAD snapshot with both live leases and expected-head CI; scheduled parent wakes before expiry; no physical qualification"
+    "evidence": "Joint PR1659 exact fc4bf989 tested tree16a2c9bd; all five strict owners and18 combined public cases pass; final two IAS integration cases pending at opening",
+    "next": "Commander monitors exact-head CI and final local public checks, runs both canonical current-main preflights before expected-head merge then handoff; parent dispatcher wakes before expiry"
   },
   "branch": "work/zerg-ias-had-convergence-20261203",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
       "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
     }
-  }
+  },
+  "pr": 1659
 }
