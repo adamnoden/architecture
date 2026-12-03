@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 20,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "64689136-7a55-4417-b635-256387cdccff",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T16:58:08.655Z",
-  "heartbeatAt": "2026-12-03T19:05:05.952Z",
-  "expiresAt": "2026-12-03T23:05:05.952Z",
+  "heartbeatAt": "2026-12-03T21:10:06.726Z",
+  "expiresAt": "2026-12-03T21:10:06.726Z",
   "checkpoint": {
     "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
     "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
@@ -36,5 +36,7 @@
       "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
     }
   },
-  "pr": 1656
+  "pr": 1656,
+  "releasedAt": "2026-12-03T21:10:06.726Z",
+  "releaseReason": "handoff"
 }
