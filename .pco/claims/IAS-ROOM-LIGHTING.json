@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 20,
-  "state": "released",
-  "leaseId": "64689136-7a55-4417-b635-256387cdccff",
+  "generation": 21,
+  "state": "claimed",
+  "leaseId": "8e07e220-ed06-4df3-8d89-e8ae65a25a1a",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Ovid sprint"
+    "label": "Zerg IAS GPT-6.2 Sol"
   },
-  "claimedAt": "2026-12-03T16:58:08.655Z",
-  "heartbeatAt": "2026-12-03T21:10:06.726Z",
-  "expiresAt": "2026-12-03T21:10:06.726Z",
+  "claimedAt": "2026-12-03T23:08:07.805Z",
+  "heartbeatAt": "2026-12-03T23:08:07.805Z",
+  "expiresAt": "2026-12-04T03:08:07.805Z",
   "checkpoint": {
-    "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
-    "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
+    "evidence": "Main v3 leaves zero extra reserve; source-bound sweep verified a 16 mm body retains positive nominal cable clearance when charged additional 1 mm nominated radial demand",
+    "next": "Execute explicit v4 saved/CLI/API comparison and unchanged/adverse checks in isolation; hand validated commit to commander"
   },
-  "branch": "work/wick-rush-ias-lining-20261203",
+  "branch": "work/zerg-ias-positive-reserve-20261203",
   "predecessor": {
-    "leaseId": "ef806a97-bf48-436e-9212-c0592cffe60f",
-    "generation": 19,
-    "branch": "work/wick-resume-1652-20261203",
-    "pr": 1653,
+    "leaseId": "64689136-7a55-4417-b635-256387cdccff",
+    "generation": 20,
+    "branch": "work/wick-rush-ias-lining-20261203",
+    "pr": 1656,
     "checkpoint": {
-      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
-      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
+      "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
+      "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
     }
   },
   "recoverySource": {
-    "leaseId": "ef806a97-bf48-436e-9212-c0592cffe60f",
-    "generation": 19,
-    "branch": "work/wick-resume-1652-20261203",
-    "pr": 1653,
+    "leaseId": "64689136-7a55-4417-b635-256387cdccff",
+    "generation": 20,
+    "branch": "work/wick-rush-ias-lining-20261203",
+    "pr": 1656,
     "checkpoint": {
-      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
-      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
+      "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
+      "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
     }
-  },
-  "pr": 1656,
-  "releasedAt": "2026-12-03T21:10:06.726Z",
-  "releaseReason": "handoff"
+  }
 }
