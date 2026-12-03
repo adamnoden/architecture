@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 82,
-  "state": "released",
-  "leaseId": "7672574e-4932-4b8d-ae7f-a39268135131",
+  "generation": 83,
+  "state": "claimed",
+  "leaseId": "5956ccf3-96ae-4985-8222-2c339c6d501e",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Ovid sprint"
+    "label": "Zerg STR GPT-6.2 Sol"
   },
-  "claimedAt": "2026-12-03T19:28:52.847Z",
-  "heartbeatAt": "2026-12-03T23:33:19.512Z",
-  "expiresAt": "2026-12-03T23:33:19.512Z",
+  "claimedAt": "2026-12-03T23:35:14.720Z",
+  "heartbeatAt": "2026-12-03T23:35:14.720Z",
+  "expiresAt": "2026-12-04T03:35:14.720Z",
   "checkpoint": {
-    "evidence": "Published PR #1658 exact 93a01859 on merged Plant tree; combined native structure/Plant/lighting proofs, six public regressions, typecheck and source audit passed",
-    "next": "Existing hourly London wake verifies exact-head hosted checks, then fresh canonical current-main preflight before expected-head merge and handoff; not design qualification"
+    "evidence": "PR #1658 accepted vertical comparison; current main 4f2dc8f2, Astra matched-input split ledger proof oracle",
+    "next": "Port actual split stock and cuts into common conserved gravity ledger; working case plus actual saved/API/CLI and adverse controls before integration"
   },
-  "branch": "work/wick-rush-rear-east-arch-20261203",
+  "branch": "work/zerg-str-split-ledger-20261203",
   "predecessor": {
-    "leaseId": "310dc1c6-b915-40ec-b653-64947c55ce73",
-    "generation": 81,
-    "branch": "work/wick-rush-str-apertures-20261203",
-    "pr": 1655,
+    "leaseId": "7672574e-4932-4b8d-ae7f-a39268135131",
+    "generation": 82,
+    "branch": "work/wick-rush-rear-east-arch-20261203",
+    "pr": 1658,
     "checkpoint": {
-      "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
-      "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
+      "evidence": "Published PR #1658 exact 93a01859 on merged Plant tree; combined native structure/Plant/lighting proofs, six public regressions, typecheck and source audit passed",
+      "next": "Existing hourly London wake verifies exact-head hosted checks, then fresh canonical current-main preflight before expected-head merge and handoff; not design qualification"
     }
   },
   "recoverySource": {
-    "leaseId": "310dc1c6-b915-40ec-b653-64947c55ce73",
-    "generation": 81,
-    "branch": "work/wick-rush-str-apertures-20261203",
-    "pr": 1655,
+    "leaseId": "7672574e-4932-4b8d-ae7f-a39268135131",
+    "generation": 82,
+    "branch": "work/wick-rush-rear-east-arch-20261203",
+    "pr": 1658,
     "checkpoint": {
-      "evidence": "PR #1655 exact 79bcefc9c7ca241329566e0bb573f6cb7247b217; corrected exact 3e035ad2 tree: three native --checks, audit zero and seven saved/adverse tests; same calculation had 40 focused tests",
-      "next": "At the next hourly :20 London follow-up, verify required exact-head CI and fresh current-main canonical preflight; preserve or release before expiry."
+      "evidence": "Published PR #1658 exact 93a01859 on merged Plant tree; combined native structure/Plant/lighting proofs, six public regressions, typecheck and source audit passed",
+      "next": "Existing hourly London wake verifies exact-head hosted checks, then fresh canonical current-main preflight before expected-head merge and handoff; not design qualification"
     }
-  },
-  "pr": 1658,
-  "releasedAt": "2026-12-03T23:33:19.512Z",
-  "releaseReason": "handoff"
+  }
 }
