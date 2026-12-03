@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title desc" data-view-id="STR-UPPER-ENVELOPE-CORE-STOCK" data-source-id="rear-endplate-upper-envelope-core-budget" data-scale-denominator="50">
+<title id="title">Upper enclosure core stock and finite receivers</title>
+<desc id="desc">Projected source core footprints, clear-profile markers and finite steel. Unlocated height budget; plan cells do not establish load spread, bedding, lower paths or resistance.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<rect x="0" y="0" width="420" height="297" class="fill-paper" data-entity="paper-background"/>
+<text x="16" y="12" class="text-label" text-anchor="start" data-entity="title">Upper enclosure cores · stock and finite receiving paths</text>
+<text x="16" y="21" class="text-note" text-anchor="start" data-entity="basis">3100 mm authored height budget; exact core ownership and clear profiles; north up · 1:50</text>
+<rect x="21.25" y="261.95" width="229.5" height="2.8" class="line-secondary fill-faint" data-entity="envelope-outer-south" data-objectId="FIRST/ENVELOPE/outer-south"/>
+<rect x="21.25" y="35.25" width="229.5" height="2.8" class="line-secondary fill-faint" data-entity="envelope-outer-north" data-objectId="FIRST/ENVELOPE/outer-north"/>
+<rect x="21.25" y="38.05" width="2.8" height="223.9" class="line-secondary fill-faint" data-entity="envelope-outer-west" data-objectId="FIRST/ENVELOPE/outer-west"/>
+<rect x="247.95" y="38.05" width="2.8" height="223.9" class="line-secondary fill-faint" data-entity="envelope-outer-east" data-objectId="FIRST/ENVELOPE/outer-east"/>
+<rect x="92.95" y="190.25" width="86.1" height="2.8" class="line-secondary fill-faint" data-entity="envelope-court-south" data-objectId="FIRST/ENVELOPE/court-south"/>
+<rect x="92.95" y="106.95" width="86.1" height="2.8" class="line-secondary fill-faint" data-entity="envelope-court-north" data-objectId="FIRST/ENVELOPE/court-north"/>
+<rect x="92.95" y="109.75" width="2.8" height="80.5" class="line-secondary fill-faint" data-entity="envelope-court-west" data-objectId="FIRST/ENVELOPE/court-west"/>
+<rect x="176.25" y="109.75" width="2.8" height="80.5" class="line-secondary fill-faint" data-entity="envelope-court-east" data-objectId="FIRST/ENVELOPE/court-east"/>
+<rect x="110.6" y="217" width="2.8" height="53" class="line-secondary" data-entity="internal-bed2-east"/>
+<rect x="72.35" y="215.6" width="39.65" height="2.8" class="line-secondary" data-entity="internal-bed2-north-main"/>
+<rect x="70.95" y="205.05" width="2.8" height="11.95" class="line-secondary" data-entity="internal-bed2-L-return"/>
+<rect x="16" y="203.65" width="56.35" height="2.8" class="line-secondary" data-entity="internal-bed2-L-north"/>
+<rect x="158.6" y="217" width="2.8" height="53" class="line-secondary" data-entity="internal-bed3-west"/>
+<rect x="160" y="215.6" width="42" height="2.8" class="line-secondary" data-entity="internal-bed3-north-main"/>
+<rect x="200.6" y="140" width="2.8" height="77" class="line-secondary" data-entity="internal-wet-spine"/>
+<rect x="202" y="194.6" width="54" height="2.8" class="line-secondary" data-entity="internal-bed3-L-north"/>
+<rect x="202" y="138.6" width="48.75" height="2.8" class="line-secondary" data-entity="internal-bath-north"/>
+<rect x="74.05" y="91.55" width="29.5" height="2.8" class="line-secondary" data-entity="internal-rear-west"/>
+<rect x="102.15" y="92.95" width="2.8" height="16.8" class="line-secondary" data-entity="internal-rear-west-return"/>
+<rect x="167.05" y="102.05" width="34.95" height="4.3" class="line-secondary" data-entity="internal-rear-east"/>
+<rect x="167.05" y="30" width="2.8" height="76.65" class="line-secondary" data-entity="internal-rear-divider"/>
+<rect x="72.65" y="35.25" width="2.8" height="57.7" class="line-secondary" data-entity="internal-rear-wet-east"/>
+<rect x="200.6" y="104.2" width="2.8" height="35.8" class="line-secondary" data-entity="internal-wet-spine-principal"/>
+<rect x="202" y="102.05" width="54" height="4.3" class="line-secondary" data-entity="internal-rear-east-principal"/>
+<rect x="16" y="91.55" width="58.05" height="2.8" class="line-secondary" data-entity="internal-rear-wet-south"/>
+<line x1="48" y1="263.35" x2="68" y2="263.35" class="line-secondary dash-datum" data-entity="clear-profile-south-window-0"/>
+<line x1="84" y1="263.35" x2="104" y2="263.35" class="line-secondary dash-datum" data-entity="clear-profile-south-window-1"/>
+<line x1="126" y1="263.35" x2="146" y2="263.35" class="line-secondary dash-datum" data-entity="clear-profile-south-window-2"/>
+<line x1="168" y1="263.35" x2="188" y2="263.35" class="line-secondary dash-datum" data-entity="clear-profile-south-window-3"/>
+<line x1="204" y1="263.35" x2="224" y2="263.35" class="line-secondary dash-datum" data-entity="clear-profile-south-window-4"/>
+<line x1="249.35" y1="238" x2="249.35" y2="218" class="line-secondary dash-datum" data-entity="clear-profile-east-window-0"/>
+<line x1="249.35" y1="188" x2="249.35" y2="168" class="line-secondary dash-datum" data-entity="clear-profile-east-window-1"/>
+<line x1="249.35" y1="132" x2="249.35" y2="112" class="line-secondary dash-datum" data-entity="clear-profile-east-window-2"/>
+<line x1="249.35" y1="82" x2="249.35" y2="62" class="line-secondary dash-datum" data-entity="clear-profile-east-window-3"/>
+<line x1="22.65" y1="238" x2="22.65" y2="218" class="line-secondary dash-datum" data-entity="clear-profile-west-window-0"/>
+<line x1="22.65" y1="188" x2="22.65" y2="168" class="line-secondary dash-datum" data-entity="clear-profile-west-window-1"/>
+<line x1="22.65" y1="132" x2="22.65" y2="112" class="line-secondary dash-datum" data-entity="clear-profile-west-window-2"/>
+<line x1="22.65" y1="82" x2="22.65" y2="62" class="line-secondary dash-datum" data-entity="clear-profile-west-window-3"/>
+<line x1="48" y1="36.65" x2="68" y2="36.65" class="line-secondary dash-datum" data-entity="clear-profile-north-window-0"/>
+<line x1="83" y1="36.65" x2="97" y2="36.65" class="line-secondary dash-datum" data-entity="clear-profile-north-window-1"/>
+<line x1="175" y1="36.65" x2="189" y2="36.65" class="line-secondary dash-datum" data-entity="clear-profile-north-window-3"/>
+<line x1="204" y1="36.65" x2="224" y2="36.65" class="line-secondary dash-datum" data-entity="clear-profile-north-window-4"/>
+<line x1="109" y1="191.65" x2="129" y2="191.65" class="line-secondary dash-datum" data-entity="clear-profile-court-south-0"/>
+<line x1="143" y1="191.65" x2="163" y2="191.65" class="line-secondary dash-datum" data-entity="clear-profile-court-south-1"/>
+<line x1="109" y1="108.35" x2="129" y2="108.35" class="line-secondary dash-datum" data-entity="clear-profile-court-north-0"/>
+<line x1="140" y1="108.35" x2="160" y2="108.35" class="line-secondary dash-datum" data-entity="clear-profile-court-north-1"/>
+<line x1="177.65" y1="177" x2="177.65" y2="157" class="line-secondary dash-datum" data-entity="clear-profile-court-east-0"/>
+<line x1="177.65" y1="143" x2="177.65" y2="123" class="line-secondary dash-datum" data-entity="clear-profile-court-east-1"/>
+<line x1="94.35" y1="177" x2="94.35" y2="157" class="line-secondary dash-datum" data-entity="clear-profile-court-west-0"/>
+<line x1="94.35" y1="143" x2="94.35" y2="123" class="line-secondary dash-datum" data-entity="clear-profile-court-west-1"/>
+<rect x="103.55" y="106.292" width="64.9" height="4.116" class="line-secondary" data-entity="finite-portal-court" data-finiteStockOnly="true" data-memberId="portal-court"/>
+<rect x="103.55" y="34.592" width="64.9" height="4.116" class="line-secondary" data-entity="finite-portal-garden" data-finiteStockOnly="true" data-memberId="portal-garden"/>
+<rect x="248.214" y="111" width="2.036" height="42" class="line-secondary" data-entity="finite-east-arch-lintel" data-finiteStockOnly="true" data-memberId="east-arch-lintel"/>
+<rect x="21.75" y="161" width="2.036" height="34" class="line-secondary" data-entity="finite-stair-west-upper-lintel" data-finiteStockOnly="true" data-memberId="stair-west-upper-lintel"/>
+<text x="278" y="37" class="text-label" text-anchor="start" data-entity="quantities">Added core budget · kN</text>
+<text x="278" y="49" class="text-note" text-anchor="start" data-entity="row-label-outer-south">outer-south</text>
+<text x="360" y="49" class="text-note" text-anchor="start" data-entity="row-value-outer-south">75.867</text>
+<text x="278" y="57" class="text-note" text-anchor="start" data-entity="row-label-outer-north">outer-north</text>
+<text x="360" y="57" class="text-note" text-anchor="start" data-entity="row-value-outer-north">86.479</text>
+<text x="278" y="65" class="text-note" text-anchor="start" data-entity="row-label-outer-west">outer-west</text>
+<text x="360" y="65" class="text-note" text-anchor="start" data-entity="row-value-outer-west">79.715</text>
+<text x="278" y="73" class="text-note" text-anchor="start" data-entity="row-label-outer-east">outer-east</text>
+<text x="360" y="73" class="text-note" text-anchor="start" data-entity="row-value-outer-east">77.155</text>
+<text x="278" y="81" class="text-note" text-anchor="start" data-entity="row-label-court-south">court-south</text>
+<text x="360" y="81" class="text-note" text-anchor="start" data-entity="row-value-court-south">28.700</text>
+<text x="278" y="89" class="text-note" text-anchor="start" data-entity="row-label-court-north">court-north</text>
+<text x="360" y="89" class="text-note" text-anchor="start" data-entity="row-value-court-north">27.363</text>
+<text x="278" y="97" class="text-note" text-anchor="start" data-entity="row-label-court-west">court-west</text>
+<text x="360" y="97" class="text-note" text-anchor="start" data-entity="row-value-court-west">26.026</text>
+<text x="278" y="105" class="text-note" text-anchor="start" data-entity="row-label-court-east">court-east</text>
+<text x="360" y="105" class="text-note" text-anchor="start" data-entity="row-value-court-east">26.026</text>
+<text x="278" y="123" class="text-note" text-anchor="start" data-entity="gross">Gross rings: 591.976</text>
+<text x="278" y="131" class="text-note" text-anchor="start" data-entity="clear">After clear profiles: 441.415</text>
+<text x="278" y="139" class="text-note" text-anchor="start" data-entity="overlap">Internal-core ownership: −14.083</text>
+<text x="278" y="150" class="text-label" text-anchor="start" data-entity="net">Added once: 427.331 kN</text>
+<text x="278" y="166" class="text-note" text-anchor="start" data-entity="steel">Finite steel plan cells: 64.287 kN</text>
+<text x="278" y="174" class="text-note" text-anchor="start" data-entity="floor">Floor/joint cells: 6.326 kN</text>
+<text x="278" y="186" class="text-note" text-anchor="start" data-entity="partial">Partial-width stock: 19.049 kN</text>
+<text x="278" y="194" class="text-note" text-anchor="start" data-entity="distribution">Cell location does not qualify full-core distribution.</text>
+<text x="278" y="212" class="text-note" text-anchor="start" data-entity="scope-1">Height is a stock budget, not a located wall.</text>
+<text x="278" y="220" class="text-note" text-anchor="start" data-entity="scope-2">Receiver beds, camber and roof wallhead remain open.</text>
+<text x="278" y="228" class="text-note" text-anchor="start" data-entity="scope-3">Ground openings still need arch/lintel transfer.</text>
+<text x="278" y="236" class="text-note" text-anchor="start" data-entity="scope-4">Finishes, hardware and roof actions are excluded.</text>
+<text x="278" y="244" class="text-note" text-anchor="start" data-entity="scope-5">No physical contact or resistance acceptance.</text>
+<text x="16" y="285" class="text-note" text-anchor="start" data-entity="legend">Grey: disjoint upper core footprints. Dashed: FIRST clear profiles projected. Outlines: finite receiving steel, not load-spread proof.</text>
+</svg>

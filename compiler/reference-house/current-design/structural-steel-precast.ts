@@ -1,4 +1,6 @@
 import { drawRearEndPlate } from './rear-endplate-view.js'
+import { drawUpperEnvelopeCore } from './upper-envelope-core-view.js'
+import type { EnvelopeArch } from './upper-envelope-core-kernel.js'
 import { projectOccupiedPlan, drawOccupiedPlan, type OccupiedPlanSource } from './occupied-plan.js'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
@@ -13,7 +15,7 @@ import { drawSteelPrecastComparison } from './steel-precast-view.js'
 export const steelPrecastDefaultsPath = 'project/str/studies/steel-precast-inputs.json'
 const root = new URL('../../../', import.meta.url)
 const serviceBaselinePath = 'project/mat/studies/whole-house-service-baseline.json'
-const inputPaths = ['project/str/studies/rear-endplate-inputs.json', 'project/str/studies/upper-wall-termination-inputs.json', ...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
+const inputPaths = ['project/str/studies/rear-endplate-inputs.json', 'project/str/studies/upper-wall-termination-inputs.json', 'project/str/studies/upper-envelope-core-inputs.json', ...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
   'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',
@@ -22,6 +24,8 @@ const inputPaths = ['project/str/studies/rear-endplate-inputs.json', 'project/st
   'compiler/reference-house/current-design/beam-statics-kernel.ts',
   'compiler/reference-house/current-design/upper-wall-floor-kernel.ts',
   'compiler/reference-house/current-design/whole-floor-gravity-kernel.ts',
+  'compiler/reference-house/current-design/upper-envelope-core-kernel.ts',
+  'compiler/reference-house/current-design/upper-envelope-core-view.ts',
   'compiler/reference-house/current-design/occupied-upper-wall-edits.ts',
   'compiler/reference-house/current-design/rear-endplate-kernel.ts',
   'compiler/reference-house/current-design/rear-endplate-view.ts',
@@ -40,7 +44,8 @@ interface ComparisonOccupiedModel {
   upperWalls: Wall[]; groundWalls: Wall[]; stair: number[]; void: number[]; court: number[]; envelope: number; shell: number
   finishRewind: { dry: { total: number } }
   openings: { GROUND: { wall: string; centre: number; width: number }[] }
-  archOpeningRegister: { GROUND: { wall: string; centre: number; width: number; head: number; radialRingTrial: number }[] }
+  archOpeningRegister: { GROUND: { wall: string; centre: number; width: number; head: number; radialRingTrial: number }[]; FIRST: EnvelopeArch[] }
+  exteriorPortGeometry: { id: string; level: number; wall: string; p: number[]; localZ: number; r: number }[]
   outerServiceArch: { rawY: number[]; ringTop: number; supports: { axisX: number; nodeAxesY: number[] } }
   sections: { groundFFL: number; firstFFL: number; atticDatum: number;
     groundFloorRC: { top: number };
@@ -68,7 +73,7 @@ function bind(resolved: CurrentDesignResolution, reader = read) {
 }
 
 /** Source geometry only. RC section resistances, forces and previous pass/fail flags are deliberately not inputs. */
-function geometryFrom(bound: ReturnType<typeof bind>): SteelPrecastGeometry {
+function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = false): SteelPrecastGeometry {
   const service = JSON.parse(bound.observed[serviceBaselinePath].bytes.toString()) as {
     plant: { formedOpeningProposal: number[]; openingStatus: string };
     interfaces: { familyBathDrop: { port: { centre: number[]; formedDiameter: number; scope: string } };
@@ -123,7 +128,19 @@ function geometryFrom(bound: ReturnType<typeof bind>): SteelPrecastGeometry {
   const stairUpperWindow = m.archOpeningRegister.GROUND.find(o => o.wall === 'outer-west' && o.centre - o.width / 2 < headerY && o.centre + o.width / 2 > headerY)
   if (!stairUpperWindow) throw new Error('Expected actual west stair-header window in the source arch register')
   const openingRanges = (id: string) => m.openings.GROUND.filter(o => o.wall === id).map(o => [o.centre - o.width / 2, o.centre + o.width / 2])
-  return { floorSupportWalls: m.groundWalls.map(w => ({ id: w.id, a: w.a, b: w.b, core: w.structuralCore, holes: w.holes ?? [] })),
+  const field = (id: string) => {
+    const f = floor.floor_fields.find(f => f.id === id)
+    if (!f) throw new TypeError(`Missing envelope core source field ${id}`)
+    return f.rectangle
+  }
+  return { ...(includeEnvelopeCore ? { upperEnvelopeCoreSource: {
+      outerAxesXYXYMm: surface.inner_axis_rectangle_mm,
+      courtAxesXYXYMm: [field('west-stair-gallery')[2], field('south-W-gallery')[3], field('east-gallery')[0], field('above-loggia')[1]],
+      coreWidthMm: 2 * (m.envelope - m.finishRewind.dry.total - outerWest),
+      firstArches: m.archOpeningRegister.FIRST,
+      firstPorts: m.exteriorPortGeometry.filter(p => p.level === 1).map(p => ({ id: p.id, wall: p.wall,
+        alongMm: p.p[p.wall.endsWith('west') || p.wall.endsWith('east') ? 1 : 0], localZMm: p.localZ, radiusMm: p.r })) } } : {}),
+    floorSupportWalls: m.groundWalls.map(w => ({ id: w.id, a: w.a, b: w.b, core: w.structuralCore, holes: w.holes ?? [] })),
     upperWalls: m.upperWalls.map(w => ({ id: w.id, a: w.a, b: w.b, core: w.structuralCore, faceFinish: w.faceFinish })),
     serviceRiserReservationXYWHMm: m.servicesInterface?.plant?.riser ?? null,
     easternFloorPenetrationRequirements: [
@@ -189,11 +206,14 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
   if (trial.schema !== 'str-steel-precast-case/1' || trial.planDigest !== bound.binding.applicability.planDigest || trial.bindingDigest !== bound.sourceDigest) {
     throw new Error('Stale or unsupported steel/precast case binding')
   }
-  const result = calculateSteelPrecast(geometryFrom(bound), trial.settings)
+  const settings = admitSteelPrecastSettings(trial.settings)
+  const result = calculateSteelPrecast(geometryFrom(bound, Boolean(settings.upperEnvelopeCore)), settings)
   const occupiedPlan = projectOccupiedPlan(bound.occupied.house.model as unknown as OccupiedPlanSource, result.geometry,
     result.upperWallEditAssessment.editedObjectIds, result.settings.firstFflMm, bound.occupied.binding.digest)
   const occupiedGround = drawOccupiedPlan(occupiedPlan, 'GROUND'), occupiedFirst = drawOccupiedPlan(occupiedPlan, 'FIRST')
+  const envelopeCore = drawUpperEnvelopeCore(result)
   return { ...result, occupiedPlan, occupiedPlanInteraction: occupiedFirst.interaction, groundCut: runSteelGroundCut(result), source: { planDigest: trial.planDigest, bindingDigest: bound.sourceDigest, caseDigest: sha256SemanticFingerprint(trial),
     occupiedBindingDigest: bound.occupied.binding.digest, files: Object.fromEntries(inputPaths.map(p => [p, bound.observed[p].blob])) },
-    drawings: { ...drawSteelPrecastComparison(result), rearJoint: drawRearEndPlate(result), occupiedGround: occupiedGround.drawing, occupiedFirst: occupiedFirst.drawing } }
+    drawings: { ...drawSteelPrecastComparison(result), rearJoint: drawRearEndPlate(result), occupiedGround: occupiedGround.drawing, occupiedFirst: occupiedFirst.drawing,
+      ...(envelopeCore ? { envelopeCore } : {}) } }
 }

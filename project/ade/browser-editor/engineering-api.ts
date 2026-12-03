@@ -89,7 +89,8 @@ export async function runEditorEngineeringRequest(input: unknown) {
       interaction: steelPlanInteraction(steel.geometry), floor: steel.precastFloor, gravity: steel.wholeFloorGravity, applicability: steel.upperWallEditAssessment,
       designDiagnostics: steel.diagnostics,
       diagnostics: [...steel.diagnostics, ...(steel.wholeFloorGravity.status === 'computed-boundary-ledger' ? steel.wholeFloorGravity.obligations : [])],
-      planSvg: renderDrawingSceneV2Svg(steel.drawings.plan), unitsSvg: renderDrawingSceneV2Svg(steel.drawings.units) } : null,
+      planSvg: renderDrawingSceneV2Svg(steel.drawings.plan), unitsSvg: renderDrawingSceneV2Svg(steel.drawings.units),
+      ...(steel.drawings.envelopeCore ? { envelopeCoreSvg: renderDrawingSceneV2Svg(steel.drawings.envelopeCore) } : {}) } : null,
     roof: roof ? { ...roof, svg: renderDrawingSceneV2Svg(roof.drawing) } : null,
     wetCage: cage ? { settings: cage.settings, geometry: cage.geometry, quantities: cage.quantities,
       nativeCaseId: cage.nativeCaseId, nativeSourceSHA256: cage.nativeSourceSHA256, method: cage.method, evidence: cage.evidence } : null }

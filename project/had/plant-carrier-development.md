@@ -165,6 +165,75 @@ still need resolution before a carrier/receiver is adopted. No capacity,
 material, installed or owner acceptance follows. HAD-INLET-RESOLUTION remains
 open; steel thermal movement and actual receiver/operating/release duties remain.
 
+## Conditional G through-plate component — 2 December 2026
+
+An explicit **`had-plant-carrier-choice/3`** retains the same version2 seized
+finite-carrier reference and drives a separate G wall-component comparison. Its
+[complete choice](studies/inlet-plant-G-wall-joint-choice.json),
+[drawing](studies/inlet-plant-G-wall-joint.svg) and
+[receipt](studies/inlet-plant-G-wall-joint.results.json) develop a construction
+candidate; they do not replace the source carrier's rigid receiver reference.
+Version1/default and version2 numerical cases remain controls. No saved house
+silently enables the new component.
+
+The candidate keeps the actual150×150×8mm opposed G plates and uses four
+rear-operated M16 reference bolts at100×100mm centres through20mm wall bores.
+Front26×26×18mm captive/tapped-block envelopes avoid a Plant-side socket path
+through the jacketed pipe corridor. Actual solid-pier reserves after the source
+setting loss are355/455mm; plate-hole edge ligaments after2mm local loss are13mm.
+The proposed200mm rear bolt withdrawal leaves13mm length reserve; its backing
+access aperture leaves5mm. The source mainboard and other known bodies are
+checked, but full opposite-room human/tool approach, head/thread/weld design,
+lining-panel removal and temporary capture are not qualified.
+
+A40mm-long split bare-pipe collar has22.5mm outer radius and28.6mm bore, derived
+from the retained28.1mm maximum pipe diameter plus0.25mm radial fit target.
+An explicit96mm removed jacket/insulation band leaves1mm beyond the stated
+setting/manufacturing/5mm end targets;90mm fails by2mm. Nominal field-adjusted
+half-collar withdrawal sweeps retain5.5mm conservative clearance at the existing
+G clamp toe. Collar screws/lugs, the toe-to-collar connection, actual alignment,
+insulation restoration, XY contact and free-Z sliding/grip remain unresolved.
+The whole rail's removal is not proved by these local withdrawal checks.
+
+The same existing frame/contact solver derives finite free-tip cantilever
+translation laws for the actual168mm reference bolt grip. Four shear springs,
+tension-only axial bolt springs and four compression-only wall-contact samples
+act between rigid front/rear references. The authored normal foundation
+`1 N/mm³` is **an unqualified numerical reference**, not masonry stiffness or
+capacity. No shaft bearing or preload friction is credited. Original rear-plate
+gravity is relocated to its own rear point once;1.905455kg additional wall
+hardware is applied in this component, with0.304500kg collar stock reported
+separately. No mass or joint stiffness is silently fed back to the carrier.
+
+For each terminal law, actual simultaneous loaded uniform, collar-force,
+anchor-force and anchor-moment witnesses supply12 G core wrenches. The component
+reverses the receiver-on-carrier sign and retains the actual reference arm; it
+never assembles a fictitious wrench from six independent component maxima.
+Whole-wrench closure is below`10⁻⁷ N/Nm`. The hybrid elastic stress reference
+uses the [M16 stress area157mm²](https://www.bossard.com/-/media/bossard-group/website/documents/technical-resources/en/f-004-en.pdf)
+and an independently authored13mm flexure diameter. Its peak is263.16MPa
+against an [A4-70 material proof reference450MPa](https://bssa.org.uk/bssa_articles/stainless-steel-fasteners-2/).
+This is neither a guaranteed actual-fastener stress bound nor a design
+resistance. [316L plate/collar density8030kg/m³](https://www.atimaterials.com/Products/Pages/ati-316l.aspx)
+is a manufacturer material reference, not an accepted supply/certificate.
+
+The component's front-reference translation reaches1.886mm. Consequently the
+old carrier's positive bore margins cannot be inherited as a pass for this
+hardware. Nonlinear contact-state changes also prevent silently inheriting the
+old linear independent-temperature bounds. Full coupled pipe/carrier/joint
+motion, steel temperature, actual plates/heads/threads/welds/backing/masonry,
+collar contact and operating/release acceptance remain explicit next gates.
+The result computes a conditional component only; every physical qualification
+and installed-acceptance flag remains false.
+
+The initial draft was lost with its executor. Seven complete source/input/test
+files were retained in partial recovery8285a00b; the missing pure validator and
+the saved integration tests here were authored anew after recovery. Independent
+native controls now check the finite cantilever and distributed-gravity formula,
+tension/compression signs, no-foundation mechanism refusal and all12 source
+states. Ordinary saved complete-choice/API/CLI/edit/undo/stale tests and adverse
+source geometry are required alongside the normal producer and source audit.
+
 ## Controls and remaining work
 
 Independent controls close gravity about its original tube/member/plate centroids, vary finite steel stiffness and density, reject absent floor receivers and unbraced-rod lateral credit, and retain the permanent-low-post cargo failure and a displaced carrier/cylinder clash. Stale mechanics/method fingerprints reject. The three-guide study's large free-tail and negative inlet margin remain executable.

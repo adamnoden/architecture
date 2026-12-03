@@ -180,7 +180,8 @@ interface StabilitySettings {
 }
 
 /** Own weight of located prefab bodies only. Shift the body and recompute both contact centres and reactions. */
-export function calculateSteelStability(members: readonly StabilityMember[], floor: Floor, s: StabilitySettings, sourceBudgetComparisonApplicable = true) {
+export function calculateSteelStability(members: readonly StabilityMember[], floor: Floor, s: StabilitySettings, sourceBudgetComparisonApplicable = true,
+  withheldReason: 'withheld-for-joint-edit' | 'withheld-for-envelope-core-addition' = 'withheld-for-joint-edit') {
   const getSupport = (id: string) => { const support = floor.topology.supports.find(v => v.id === id); if (!support) throw new Error(`Missing erection support ${id}`); return support }
   const bodies = [
     ...floor.units.map(u => ({ id: u.id, kind: u.type, rect: u.rect, normalAxis: u.direction === 'EW' ? 0 : 1,
@@ -237,9 +238,9 @@ export function calculateSteelStability(members: readonly StabilityMember[], flo
       ultimateMomentKnm: b.ultimate.maximumMomentKnm, ultimateShearKn: b.ultimate.maximumShearKn, loading: 'top-flange' as const }
     return { id: b.id, sectionId: b.section.id,
       bearingOnly: (() => { const r = unrestrainedRolledBeam(b.section, { ...input, endConnection: 'bearing-only' });
-        return { ...r, screen: sourceBudgetComparisonApplicable ? r.screen : 'withheld-for-joint-edit' as const } })(),
+        return { ...r, screen: sourceBudgetComparisonApplicable ? r.screen : withheldReason } })(),
       positiveBottomConnectionControl: (() => { const r = unrestrainedRolledBeam(b.section, { ...input, endConnection: 'positive-bottom-flange' });
-        return { ...r, screen: sourceBudgetComparisonApplicable ? r.screen : 'withheld-for-joint-edit' as const } })(),
+        return { ...r, screen: sourceBudgetComparisonApplicable ? r.screen : withheldReason } })(),
       finiteBearingOverhangsPresent: b.supportSpanMm < b.spanMm,
       minimumSignedMomentKnm: b.ultimate.minimumSignedMomentKnm,
       floorEccentricActions: floorActions,

@@ -141,7 +141,7 @@ function draw() {
   element('occupied-plan-diagnostics').textContent = steel?.occupied.diagnostics.map(d => d.message).join(' ') ?? ''
   const ledger = steel?.gravity
   element('steel-result').textContent = ledger?.status === 'computed-boundary-ledger'
-    ? `Known floor and internal-wall gravity: G ${ledger.audit.source.permanentKn.toFixed(3)} kN; Q ${ledger.audit.source.variableKn.toFixed(3)} kN. ${ledger.origins.length} physical origins. ${ledger.unresolvedReceiverIds.length} receiver boundaries need engineering. Ground supports and beams stay fixed; roof, exterior walls and whole-house acceptance remain separate.`
+    ? `${ledger.upperEnvelopeCoreStock ? 'Known floor, internal-wall and upper enclosure-core gravity' : 'Known floor and internal-wall gravity'}: G ${ledger.audit.source.permanentKn.toFixed(3)} kN; Q ${ledger.audit.source.variableKn.toFixed(3)} kN. ${ledger.origins.length} physical origins. ${ledger.unresolvedReceiverIds.length} receiver boundaries need engineering. Ground supports and beams stay fixed; ${ledger.upperEnvelopeCoreStock ? 'roof, enclosure finishes, physical wall bedding/distribution and whole-house acceptance remain separate.' : 'roof, exterior walls and whole-house acceptance remain separate.'}`
     : steel ? 'The selected structural arrangement is outside the whole-floor ledger domain.' : ''
   element('steel-member-rows').replaceChildren(...(ledger?.status === 'computed-boundary-ledger' ? ledger.beamTransfers : []).map(member => {
     const row = document.createElement('tr')
