@@ -40,6 +40,13 @@ assert.ok(envelopeCore.wholeFloorGravity.audit.maximumAbsoluteResidualKnOrKnm < 
 // water-replan fixture is a separate control and has a different clear area.
 assert.ok(Math.abs(envelopeCore.wholeFloorGravity.upperEnvelopeCoreStock.inventory.addedPermanentKn - 427.33140048749914) < 1e-8)
 assert.equal(envelopeCore.stability.sourceBudgetComparisonApplicable, false)
+const rearEastVertical = await variant({ ...envelopeCore.settings, caseId: 'rear-east-open-arch-known-vertical-only',
+  rearEastOpeningVerticalTrial: { schema: 'str-rear-east-opening-vertical-choice/1', westBearingLengthMm: 200, eastBearingLengthMm: 200 } })
+assert.ok(rearEastVertical.wholeFloorGravity.status === 'computed-boundary-ledger')
+const { rearEastOpeningVerticalTrial: rearEastVerticalTrial, ...unchangedOpeningLedger } = rearEastVertical.wholeFloorGravity
+assert.ok(rearEastVerticalTrial)
+assert.deepEqual(unchangedOpeningLedger, envelopeCore.wholeFloorGravity)
+assert.equal(rearEastVerticalTrial.sourceOpening.id, 'GROUND/rear-east/aperture-0')
 const eastSplit = await variant({ caseId: 'east-ns-transverse-arch-cap', serviceSpineSupport: 'masonry-ns-east-split' })
 assert.equal(eastNs.precastFloor.units.length, 41)
 assert.equal(eastSplit.precastFloor.units.length, 43)
@@ -171,6 +178,7 @@ const envelopeWitness = (() => {
     fullCoreDistributionRequiredCellCount: g.envelopeReceiverPaths!.filter(r => !r.fullOriginalCoreWidthContained).length,
     openingTransferRequiredCutCount: g.terminalCuts.filter(c => c.openingTransferRequired).length,
     openingActionSchedule: g.openingActionSchedule,
+    rearEastVerticalTrial: { caseId: rearEastVertical.caseId, source: rearEastVertical.source, result: rearEastVerticalTrial },
     knownReceiverContactDemands: envelopeCore.knownReceiverContactDemands,
     upperWallEditAssessment: envelopeCore.upperWallEditAssessment,
     sourceBudgetStabilityComparisonApplicable: envelopeCore.stability.sourceBudgetComparisonApplicable,
