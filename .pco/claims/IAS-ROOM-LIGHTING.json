@@ -9,11 +9,11 @@
     "label": "wick-recover-1652"
   },
   "claimedAt": "2026-12-03T10:18:08.798Z",
-  "heartbeatAt": "2026-12-03T10:18:08.798Z",
-  "expiresAt": "2026-12-03T11:03:08.798Z",
+  "heartbeatAt": "2026-12-03T10:21:20.832Z",
+  "expiresAt": "2026-12-03T11:06:20.832Z",
   "checkpoint": {
-    "evidence": "Prior PR #1652 and head cd52be39 preserved unchanged. No comparison adopted.",
-    "next": "Run exact-head recovery PR CI and fresh canonical merge preflight, retaining separate successor prototype."
+    "evidence": "Recovery PR #1653 carries exactly the tested source tree from #1652 under 2afb9a31. Hosted run 47084842062 cleared the packet declaration check.",
+    "next": "Check all exact-head workflow results, complete fresh canonical preflights, merge only with expected head, then release for successor studies."
   },
   "branch": "work/wick-resume-1652-20261203",
   "predecessor": {
@@ -37,5 +37,6 @@
       "next": "Restore authenticated Actions/event capability; obtain actual exact-head hosted CI/publication, reacquire canonical ownership, then fresh own IAS publication preflight and expected-head coordinated merge. Preserve the existing PR/source.",
       "blocker": "Zero cd52 hosted runs/checks after one verified close/reopen event retry. Browser fallback signed out and needs user sign-in. Do not merge or reuse historical greens. Coordination stop; no packet closure or physical/material/owner acceptance."
     }
-  }
+  },
+  "pr": 1653
 }
