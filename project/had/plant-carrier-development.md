@@ -314,3 +314,43 @@ friction/seizure, steel temperature, operating/deformed clearances and loaded
 cold-capture sequence. Actual products, material admission, physical trial and
 owner acceptance retain their existing separate routes. HAD-INLET-RESOLUTION
 remains open.
+
+## Finite G joint feedback across the loaded reference samples
+
+The separate `had-plant-carrier-choice/4` explicitly replaces the version 3
+component comparison with a coupled calculation. It accepts the same authored
+joint dimensions and unqualified normal-foundation law. Version 1 remains the
+default; version 2 remains the rigid seized reference; version 3 retains its
+standalone wall-joint component. No saved stage is changed by default.
+
+The current compiler rebuilds the version 2 carrier from the same saved inlet,
+solves its reference, then derives the actual G geometry and materials for the
+coupled comparison. A failed joint geometry test stops the comparison. Geometry,
+physical results and claimed approval are not accepted on the saved input. The
+native handoff checks the exact transfer bytes and the complete previously
+validated source-method manifest. The old frozen replay fixture is not an input.
+
+The coupled calculation retains 18 carrier guide translations and six G joint
+motions, including finite rod and unilateral normal-contact feedback. It applies
+known added hardware and collar gravity once, and relocates the existing rear
+plate gravity to its actual wall point once. The zero-added-mass rigid-G control
+must reproduce all twelve original loaded sample states before the finite replay
+is attempted. A failed finite state remains unsupported, never a pass. Body,
+force/moment and compatible motion checks are retained for computed samples.
+
+The pipe bore margin changes in the free-terminal uniform sample (approximately
+2.0444 mm rigid, 2.0128 mm coupled). These are results at twelve actual sampled
+temperature states, not extrema of the finite joint. In a version 4 result the
+top-level cases are the explicitly labelled **rigid reference**;
+`coupledGReplays` carries the finite samples separately and does not inherit
+the rigid model's linear independent-temperature envelope. None of these
+results qualifies actual fasteners, fabrication, receiver, pipe grip, full
+operating range, cold release or installation. HAD-INLET-RESOLUTION stays open.
+
+To replay the comparison through the saved-document CLI above, take the ordinary
+`stages.plantCarrier.choice`, set its schema to `had-plant-carrier-choice/4`,
+add `referenceGuideLaw: "G-Z-seized"` and set `wallJoint` to the explicit
+[authored joint choice](studies/inlet-plant-G-wall-joint-choice.json). Use that
+same complete choice for the atomic editor replacement operation. The regression
+suite verifies changed support law, saved/API/CLI parity and undo, plus refusal of
+stale or altered handoffs and missing method entries.

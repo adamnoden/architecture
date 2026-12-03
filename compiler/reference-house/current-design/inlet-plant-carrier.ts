@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs'
 import {execFileSync} from 'node:child_process'
 import {fileURLToPath} from 'node:url'
 import {createHash} from 'node:crypto'
-import {sha256SemanticFingerprint} from '../../core/identity.js'
+import {sha256SemanticFingerprint,stableJsonStringify} from '../../core/identity.js'
 import {fixedInletReceiverFacts} from './inlet-fixed-receiver.js'
 import {makePlantSupportRequest,type ReceiverWall} from '../../../project/had/studies/inlet-plant-support-input.js'
 import {checkPlantCarrierGeometry,drawPlantCarriers} from '../../../project/had/studies/plant-carrier-geometry.js'
@@ -13,14 +13,17 @@ import {readInletSourceEnvelopeCase,runInletSourceEnvelopeCase} from './inlet-so
 import type {runGroundSectionCase} from './structural-ground.js'
 import type {runHouseVerticalProfileCase} from './house-vertical-profile.js'
 import {admitPlantCarrierChoice} from './inlet-plant-carrier-choice.js'
-import {runGWallJointDevelopment} from './inlet-plant-G-wall-joint.js'
+import {deriveGWallJointGeometry,runGWallJointDevelopment} from './inlet-plant-G-wall-joint.js'
+import {admitGWallJointChoice} from './inlet-plant-G-wall-joint-choice.js'
 const root=new URL('../../../',import.meta.url)
+const coupledReplayPath='project/had/studies/plant_G_coupled_replay.py'
+const shaBytes=(bytes:string|Buffer)=>createHash('sha256').update(bytes).digest('hex')
 export const plantCarrierMethodPaths=['compiler/reference-house/current-design/inlet-plant-carrier.ts','compiler/reference-house/current-design/inlet-plant-carrier-choice.ts','project/had/studies/inlet-plant-carriers.ts','project/had/studies/plant_carrier_comparison.py','project/had/studies/plant-carrier-geometry.ts',
   'project/had/studies/inlet-plant-supports.ts','compiler/core/identity.ts','project/had/studies/inlet-plant-support-input.ts','project/had/studies/inlet_plant_supports.py','project/had/studies/tube_route_condensation.py','project/had/studies/tube_route_motion.py',
   'project/had/studies/service-interface-geometry.mjs','project/str/studies/joined_successor_kernel.py','project/str/studies/structural-linear.py',
   'compiler/reference-house/current-design/inlet-fixed-receiver.ts',
   'compiler/reference-house/current-design/inlet-plant-G-wall-joint-choice.ts','compiler/reference-house/current-design/inlet-plant-G-wall-joint.ts',
-  'project/had/studies/plant_G_wall_joint.py','compiler/reference-house/current-design/inlet-cabinet-copper.ts']
+  'project/had/studies/plant_G_wall_joint.py','compiler/reference-house/current-design/inlet-cabinet-copper.ts',coupledReplayPath]
 export function makeCurrentPlantCarrierRequest(branch:any,wall:ReceiverWall,model:any,floor:any,supportChoice:unknown,carrierChoice:unknown){
  const payload={schema:'had-plant-carrier-request/1',pipeRequest:makePlantSupportRequest(branch,wall,supportChoice),
   reference:{wall,sections:model.sections,roomPlanMm:branch.roomPlanMm,referenceValve:branch.referenceValve,
@@ -37,19 +40,39 @@ export function makeCurrentPlantCarrierRequest(branch:any,wall:ReceiverWall,mode
 export function runPlantCarrierCase(request:ReturnType<typeof makeCurrentPlantCarrierRequest>){
  const choice=admitPlantCarrierChoice(request.choice)
  const {source,...mechanics}=request
- if(Object.keys(source.methodFingerprints).sort().join(',')!==[...plantCarrierMethodPaths].sort().join(','))throw Error('Missing finite carrier method binding')
+ if(Object.keys(source.methodFingerprints).length!==plantCarrierMethodPaths.length||!plantCarrierMethodPaths.every(p=>Object.hasOwn(source.methodFingerprints,p)))throw Error('Missing finite carrier method binding')
  if(source.mechanicsInputDigest!==sha256SemanticFingerprint(mechanics))throw Error('Stale finite carrier mechanics request')
  for(const [path,digest] of Object.entries(source.methodFingerprints))if(createHash('sha256').update(readFileSync(new URL(path,root))).digest('hex')!==digest)throw Error('Stale finite carrier method: '+path)
- // Version3 is a conditional component comparison driven by the SAME explicit
- // seized finite-carrier reference. Its new hardware/stiffness is not silently
- // injected into, or represented as having been solved by, the native carrier.
- const nativeMechanics=choice.schema==='had-plant-carrier-choice/3'?{...mechanics,choice:admitPlantCarrierChoice(Object.fromEntries(Object.entries({...choice,schema:'had-plant-carrier-choice/2'}).filter(([key])=>key!=='wallJoint')))}:mechanics
- const nativeRequest=choice.schema==='had-plant-carrier-choice/3'?{...nativeMechanics,source:{...source,mechanicsInputDigest:sha256SemanticFingerprint(nativeMechanics)}}:request
+ // Both wall-joint choices use a freshly recomputed, explicit seized reference.
+ // Version 3 consumes its simultaneous loads in an isolated component; version
+ // 4 instead reruns those exact temperature samples with finite joint feedback.
+ const jointChoice='wallJoint' in choice?admitGWallJointChoice(choice.wallJoint):null
+ const nativeMechanics=jointChoice?{...mechanics,choice:admitPlantCarrierChoice(Object.fromEntries(Object.entries({...choice,schema:'had-plant-carrier-choice/2'}).filter(([key])=>key!=='wallJoint')))}:mechanics
+ const nativeRequest=jointChoice?{...nativeMechanics,source:{...source,mechanicsInputDigest:sha256SemanticFingerprint(nativeMechanics)}}:request
  const native=JSON.parse(execFileSync('python',['-B',fileURLToPath(new URL('project/had/studies/plant_carrier_comparison.py',root))],{input:JSON.stringify(nativeRequest),encoding:'utf8',maxBuffer:8*1024*1024}))
- const result=choice.schema==='had-plant-carrier-choice/3'?{...native,choice,source,nativeCarrierReference:{choice:native.choice,source:native.source},wallJointDevelopment:runGWallJointDevelopment(request,native)}:native
+ let result=native
+ if(choice.schema==='had-plant-carrier-choice/3'){
+  result={...native,choice,source,nativeCarrierReference:{choice:native.choice,source:native.source},wallJointDevelopment:runGWallJointDevelopment(request,native)}
+ }else if(choice.schema==='had-plant-carrier-choice/4'){
+  if(sha256SemanticFingerprint(native.choice)!==sha256SemanticFingerprint(nativeRequest.choice)||sha256SemanticFingerprint(native.source)!==sha256SemanticFingerprint(nativeRequest.source))
+   throw Error('Stale native seized carrier result for G coupled replay')
+  const {geometry,materials}=deriveGWallJointGeometry(request,native)
+  if(geometry.failures.length)throw Error('G coupled replay geometry rejected: '+geometry.failures.join(', '))
+  // All physical inputs are derived here, not admitted as public settings or a
+  // result receipt. The private native worker verifies these exact transfer
+  // bytes and the complete manifest drawn from its already checked reference.
+  const payload={schema:'had-G-coupled-replay-request/2',referenceRequest:nativeRequest,referenceResult:native,geometry,materials,wallJoint:jointChoice,
+   source:{referenceResultDigest:sha256SemanticFingerprint(native),referenceInputDigest:nativeRequest.source.mechanicsInputDigest,
+    couplingMethodSHA256:source.methodFingerprints[coupledReplayPath]}}
+  const wire=stableJsonStringify(payload),manifestDigest=sha256SemanticFingerprint(source.methodFingerprints)
+  const coupledGReplays=JSON.parse(execFileSync('python',['-B',fileURLToPath(new URL(coupledReplayPath,root)),shaBytes(wire),manifestDigest],
+   {input:wire,encoding:'utf8',maxBuffer:8*1024*1024}))
+  result={...native,choice,source,nativeCarrierReference:{choice:native.choice,source:native.source,scope:'Rigid seized G reference used to choose temperatures and verify the zero-added-mass control. Top-level cases and their thermal bounds describe this reference only.'},coupledGReplays}
+ }
  const geometryCheck=checkPlantCarrierGeometry(request,result)
  const comparison={...result,geometryCheck,integration:{state:'source-bound-finite-carrier-comparison',savedHouseStage:true,publicCompilerCase:true,
-  debt:'Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Independent signed copper-chord thermal collar/terminal force bounds are computed for this finite carrier; reference anchor-core wrench bounds are computed separately by component with attained force/moment witnesses; actual anchor resistance/movement, guide seizure, steel thermal movement and operating combinations remain unqualified.'}}
+  debt:choice.schema==='had-plant-carrier-choice/4'?'Finite G replays sample twelve loaded temperatures selected by the rigid seized reference. No independent-temperature bounds, operating envelope, carrier/receiver hardware, release or installation qualification follows.'
+   :'Actual carrier/collar/anchor/weld/bolt and release design remains unqualified. Independent signed copper-chord thermal collar/terminal force bounds are computed for this finite carrier; reference anchor-core wrench bounds are computed separately by component with attained force/moment witnesses; actual anchor resistance/movement, guide seizure, steel thermal movement and operating combinations remain unqualified.'}}
  return comparison
 }
 

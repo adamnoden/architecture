@@ -57,7 +57,17 @@ def additional_guides(q, reference, choice):
             r['receiverPointMm'] = [r['pointMm'][0] - choice['dimensionsMm']['lowerPostOffsetX'], r['pointMm'][1] - choice['dimensionsMm']['lowerPostOffsetY'], reference['sections']['firstFloorRC']['bottom']]
     return rows
 
-def solve_carrier_comparison(payload):
+def recover_carrier_pipe_motion(q, elements, displacements, equivalent, gravity, pressure, temperature):
+    motions = {}
+    for ei, e in enumerate(elements):
+        disp = displacements[e['a']] + displacements[e['b']]
+        motions[e['id']] = recover_tube_route_motion(e, disp, equivalent[e['id']], gravity, pressure, [0.0 if temperature is None else temperature.get((ei, j), 0.0) for j in range(len(e['chordIds']))], [{'id': q['entryWallCut']['id'], 'pointMm': q['entryWallCut']['pointMm']}])
+    cut = next((v['requestedCuts'][q['entryWallCut']['id']] for v in motions.values() if q['entryWallCut']['id'] in v['requestedCuts']))
+    radial = math.hypot(*cut['motionMmRad'][1:3])
+    return {'continuousTranslationUpperBoundMm': max((m['continuousTranslationUpperBoundMm'] for m in motions.values())), 'observedVertexMaximumMm': max((m['maximumVertexTranslationMm'] for m in motions.values())), 'retainedMotionsMmRad': displacements, 'entryCutMotion': cut, 'fixedBoreMarginMm': q['entryWallCut']['radialPositionReserveMm'] - radial}
+
+
+def build_carrier_reference(payload):
     required = {'schema', 'source', 'pipeRequest', 'reference', 'choice', 'steelLaw'}
     if set(payload) != required or payload['schema'] != 'had-plant-carrier-request/1':
         raise ValueError('Explicit versioned finite carrier request required')
@@ -130,6 +140,7 @@ def solve_carrier_comparison(payload):
             self.m = FrameModel()
             self.edges = []
             self.plates = []
+            self.point_gravity = []
             self.maximumFreeResidualNOrNmm = 0.0
             self.maximumClosureNOrNm = 0.0
 
@@ -175,6 +186,8 @@ def solve_carrier_comparison(payload):
                     at(e['a'], e['pa'], f, mom)
                     at(e['b'], e['pb'], f, [-v for v in mom])
                 for p in self.plates:
+                    at(p['node'], p['pointMm'], [0.0, 0.0, -p['kg'] * 9.81 * gravity], [0.0, 0.0, 0.0])
+                for p in self.point_gravity:
                     at(p['node'], p['pointMm'], [0.0, 0.0, -p['kg'] * 9.81 * gravity], [0.0, 0.0, 0.0])
             if contact_force is not None:
                 for (node, ax), force in zip(self.contacts, contact_force):
@@ -313,6 +326,20 @@ def solve_carrier_comparison(payload):
             if not any((f['rectangle'][0] < point[0] - half and point[0] + half < f['rectangle'][2] and (f['rectangle'][1] < point[1] - half) and (point[1] + half < f['rectangle'][3]) for f in source['floorFields'])):
                 raise ValueError('Carrier head plate is outside source reference floor body')
     DOFs = [item for frame in frames for item in frame.contacts]
+    return {'q': q, 'source': source, 'choice': choice, 'seized': seized, 'frames': frames, 'points': points, 'elements': elements, 'material': material, 'DOFs': DOFs}
+
+
+def solve_carrier_comparison(payload):
+    reference = build_carrier_reference(payload)
+    q = reference['q']
+    source = reference['source']
+    choice = reference['choice']
+    seized = reference['seized']
+    frames = reference['frames']
+    points = reference['points']
+    elements = reference['elements']
+    material = reference['material']
+    DOFs = reference['DOFs']
     C = [[0.0] * len(DOFs) for _ in DOFs]
     g = [0.0] * len(DOFs)
     start = 0
@@ -410,14 +437,9 @@ def solve_carrier_comparison(payload):
                 anchor_wrench = add(anchor_wrench, global_wrench(frame.m, result['supportWrenches']))
                 frame.loads(gravity=gravity)
                 carrier_gravity = add(carrier_gravity, global_wrench(frame.m, frame.m.loads))
-            motions = {}
-            for ei, e in enumerate(elements):
-                disp = raw['displacements'][e['a']] + raw['displacements'][e['b']]
-                motions[e['id']] = recover_tube_route_motion(e, disp, equivalent[e['id']], gravity, pressure, [0.0 if temperature is None else temperature.get((ei, j), 0.0) for j in range(len(e['chordIds']))], [{'id': q['entryWallCut']['id'], 'pointMm': q['entryWallCut']['pointMm']}])
-            cut = next((v['requestedCuts'][q['entryWallCut']['id']] for v in motions.values() if q['entryWallCut']['id'] in v['requestedCuts']))
-            radial = math.hypot(*cut['motionMmRad'][1:3])
+            motion = recover_carrier_pipe_motion(q, elements, raw['displacements'], equivalent, gravity, pressure, temperature)
             fullclosure = add(add(add(physical_external, global_wrench(model, raw['supportWrenches'])), anchor_wrench), carrier_gravity)
-            result = {'continuousTranslationUpperBoundMm': max((m['continuousTranslationUpperBoundMm'] for m in motions.values())), 'observedVertexMaximumMm': max((m['maximumVertexTranslationMm'] for m in motions.values())), 'retainedMotionsMmRad': raw['displacements'], 'entryCutMotion': cut, 'fixedBoreMarginMm': q['entryWallCut']['radialPositionReserveMm'] - radial, 'pipeClosureN_Nm': pipe_closure, 'fullPipeCarrierClosureN_Nm': fullclosure, 'maximumFreeResidualNOrNmm': raw['maximumFreeResidualKNOrKNmm'] * 1000, 'carrierCompatibilityMm': max(map(abs, compatible)), 'pipeOnCarrierSelectedForcesN': [-v for v in carrier_force], 'anchorWrenchesKN_KNmm': anchor_demands, 'anchorCoreReferenceWrenchesN_Nm': core_demands, 'terminalSupportWrenchesKN_KNmm': raw['supportWrenches']}
+            result = {**motion, 'pipeClosureN_Nm': pipe_closure, 'fullPipeCarrierClosureN_Nm': fullclosure, 'maximumFreeResidualNOrNmm': raw['maximumFreeResidualKNOrKNmm'] * 1000, 'carrierCompatibilityMm': max(map(abs, compatible)), 'pipeOnCarrierSelectedForcesN': [-v for v in carrier_force], 'anchorWrenchesKN_KNmm': anchor_demands, 'anchorCoreReferenceWrenchesN_Nm': core_demands, 'terminalSupportWrenchesKN_KNmm': raw['supportWrenches']}
             if max(max(map(abs, pipe_closure)), max(map(abs, fullclosure))) > 1e-07 or raw['maximumFreeResidualKNOrKNmm'] * 1000 > 1e-07 or max(map(abs, compatible)) > 1e-07:
                 raise ValueError('Finite carrier solve fails wrench/free-node/compatibility boundary')
             return result
