@@ -9,13 +9,13 @@
     "label": "Zerg IAS GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-03T23:08:07.805Z",
-  "heartbeatAt": "2026-12-03T23:08:07.805Z",
-  "expiresAt": "2026-12-04T03:08:07.805Z",
+  "heartbeatAt": "2026-12-03T23:46:53.084Z",
+  "expiresAt": "2026-12-04T03:46:53.084Z",
   "checkpoint": {
-    "evidence": "Main v3 leaves zero extra reserve; source-bound sweep verified a 16 mm body retains positive nominal cable clearance when charged additional 1 mm nominated radial demand",
-    "next": "Execute explicit v4 saved/CLI/API comparison and unchanged/adverse checks in isolation; hand validated commit to commander"
+    "evidence": "Reviewed corrected IAS source; prospective bb96238c exact saved/API/CLI and native proofs passed; joined repaired tree16a2c9bd under final combined checks",
+    "next": "Commander serially integrates exact combined IAS/HAD snapshot with both live leases and expected-head CI; scheduled parent wakes before expiry; no physical qualification"
   },
-  "branch": "work/zerg-ias-positive-reserve-20261203",
+  "branch": "work/zerg-ias-had-convergence-20261203",
   "predecessor": {
     "leaseId": "64689136-7a55-4417-b635-256387cdccff",
     "generation": 20,
