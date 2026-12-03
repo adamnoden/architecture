@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 78,
-  "state": "released",
-  "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
+  "generation": 79,
+  "state": "claimed",
+  "leaseId": "0430f5b4-b830-4bf6-9993-ec1093f437d1",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Ovid sprint"
+    "label": "Zerg HAD GPT-6.2 Astra"
   },
-  "claimedAt": "2026-12-03T16:57:34.800Z",
-  "heartbeatAt": "2026-12-03T22:19:30.809Z",
-  "expiresAt": "2026-12-03T22:19:30.809Z",
+  "claimedAt": "2026-12-03T23:09:37.292Z",
+  "heartbeatAt": "2026-12-03T23:09:37.292Z",
+  "expiresAt": "2026-12-04T03:09:37.292Z",
   "checkpoint": {
-    "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
-    "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
+    "evidence": "Current Plant 31/138 threshold receipt: 37.546 L conditional geometric buffer; actual release and gate states unresolved.",
+    "next": "Bind actual branch incident cuts and source sides to isolation scenarios with conservative unknowns and executable tests."
   },
-  "branch": "work/wick-rush-had-plant-20261203",
+  "branch": "work/zerg-had-release-paths-20261203",
   "predecessor": {
-    "leaseId": "2670400d-ce6d-47c6-a7a9-93bded4b2df2",
-    "generation": 77,
-    "branch": "work/wick-resume-1652-20261203",
-    "pr": 1653,
+    "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
+    "generation": 78,
+    "branch": "work/wick-rush-had-plant-20261203",
+    "pr": 1657,
     "checkpoint": {
-      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
-      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
+      "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
+      "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
     }
   },
   "recoverySource": {
-    "leaseId": "2670400d-ce6d-47c6-a7a9-93bded4b2df2",
-    "generation": 77,
-    "branch": "work/wick-resume-1652-20261203",
-    "pr": 1653,
+    "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
+    "generation": 78,
+    "branch": "work/wick-rush-had-plant-20261203",
+    "pr": 1657,
     "checkpoint": {
-      "evidence": "Recovery PR #1653, head 2afb9a31. Ownership, publication, native adapters and owner feedback passed; full GitHub checks still running.",
-      "next": "Same recovery owner to recheck at 11:30 London, then existing 12:20 check only if needed. Fresh exact-head validation and preflight before merge."
+      "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
+      "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
     }
-  },
-  "pr": 1657,
-  "releasedAt": "2026-12-03T22:19:30.809Z",
-  "releaseReason": "handoff"
+  }
 }
