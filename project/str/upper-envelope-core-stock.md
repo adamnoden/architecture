@@ -10,6 +10,12 @@ Source cells split at finite stock, bearing, floor-unit and contact boundaries. 
 
 The compact JSON witness hashes the complete reproducible ledger and records quantities, grouped receivers, equilibrium, beam and floor demands. The shared compiler still returns every cell. The A3 plan is a source inspection drawing.
 
+## Which lower opening to resolve first
+
+The compiled opening-action schedule divides the existing flagged terminal cuts by source wall and the actual along-wall aperture interval. It retains characteristic permanent and variable forces and both global plan first moments. Loads entering through the floor support and through directly stacked core stock are shown separately, even when they reach the same aperture. The schedule keeps shared wall junctions and incomplete or ambiguous spans in a separate unresolved group instead of guessing load sharing. The partition is checked against the original flagged cuts; its rows are numerical cuts, not a count of openings or failures. It does not detect new physical crossings where a projected load was not already flagged upstream.
+
+In the current envelope comparison, the largest assigned opening action is the rear-east inner wall aperture at X10450–11350 mm on Y8290 mm: **28.51 kN permanent and 4.65 kN variable**. This is the former pantry-door interval carried in the structural wall geometry; it is not an operating doorway in the bound occupied water comparison, which [removes the pantry and door](../had/studies/water-replan.mjs) but leaves this structural cut. Reconcile the [pantry and service-passage revisions](../ccr/convergence-owner-review.md#the-pantry-and-service-passage-conflict) before choosing an opening receiver or crediting solid infill. This is also distinct from the separate rear-wet beam/post comparison. The largest assigned southern opening is the outer-south aperture at X9400–10400 mm: **25.29 kN permanent and 6.18 kN variable** from two separately accounted routes. The finite receiver study must retain the plan first moments; the schedule does not supply an arch or lintel, jamb/foundation path, vertical contact, head self-weight or eccentric couples.
+
 Open boundaries:
 
 - Locate actual wall bases and heads. Plank ends and portal tops differ; this height budget is not a common physical bearing datum.

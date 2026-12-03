@@ -101,7 +101,8 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   const locatedPadInterfaces: Array<{ padId: string; memberId: string; end: number; reactionXYMm: XY; rectXYXYMm: readonly number[];
     beamContactXYXYMm: readonly number[]; coreWallId?: string; fullFlangeWidthMm: number; contactWidthMm: number;
     planContactContained: boolean; completePadDemand: false; belowPadLoadPathAccepted: false; receiverResistanceAccepted: false }> = []
-  type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number; profileDeviationKnMm?: number }
+  type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number; profileDeviationKnMm?: number;
+    projectedEnvelopeExtentMm?: readonly number[] }
   const inbox = new Map<string, Action[]>()
   const axis = (b: GravityBeam) => b.a[0] === b.b[0] ? 1 : 0
   const centre = (a: XY, b: XY): XY => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]
@@ -142,12 +143,39 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     if (origins.some(v => v.id === id) || ![permanentKn, variableKn, ...atXYMm].every(Number.isFinite)) throw new Error(`Invalid/duplicate physical origin ${id}`)
     origins.push({ id, kind, permanentKn, variableKn, atXYMm, basis }); return id
   }
-  const cut = (a: Action, receiverId: string, located: boolean, opening = false) => {
-    cuts.push({ originId: a.originId, receiverId, permanentKn: a.permanentKn, variableKn: a.variableKn,
-      atXYMm: centre(a.a, a.b), status: located ? 'located-cut' : 'unlocated-cut', openingTransferRequired: opening })
+  type Aperture = { wallId: string; alongAxis: number; intervalMm: readonly number[] }
+  type OpeningDomain = { aperture: Aperture; footprintMm: readonly number[] }
+  const apertureCuts = new Map<string, { aperture: Aperture; cuts: GravityCut[] }>()
+  type HoldReason = 'unlocated-cut' | 'multiple-wall-contacts' | 'multiple-openings' | 'not-wholly-within-opening'
+  const heldOpeningCuts = new Map<string, { reason: HoldReason; cuts: GravityCut[] }>()
+  const cut = (a: Action, receiverId: string, located: boolean, openingDomains: readonly OpeningDomain[] = [], wallContacts = 1) => {
+    const opening = openingDomains.length > 0
+    const row: GravityCut = { originId: a.originId, receiverId, permanentKn: a.permanentKn, variableKn: a.variableKn,
+      atXYMm: centre(a.a, a.b), status: located ? 'located-cut' : 'unlocated-cut', openingTransferRequired: opening }
+    cuts.push(row)
     if (!located) diagnostics.add(`UNLOCATED_RECEIVER/${receiverId}`)
-    if (opening) diagnostics.add(`OPENING_TRANSFER_UNPROVED/${receiverId}`)
+    if (!opening) return
+    diagnostics.add(`OPENING_TRANSFER_UNPROVED/${receiverId}`)
+    const { aperture, footprintMm } = openingDomains[0]
+    const reason = !located ? 'unlocated-cut' : wallContacts > 1 ? 'multiple-wall-contacts'
+      : openingDomains.length > 1 ? 'multiple-openings'
+      : footprintMm[0] < aperture.intervalMm[0] - EPS || footprintMm[1] > aperture.intervalMm[1] + EPS
+        ? 'not-wholly-within-opening' : null
+    if (reason) {
+      const key = JSON.stringify([reason, receiverId])
+      const held = heldOpeningCuts.get(key) ?? { reason, cuts: [] }
+      held.cuts.push(row); heldOpeningCuts.set(key, held)
+      return
+    }
+    const key = JSON.stringify([aperture.wallId, aperture.alongAxis, ...aperture.intervalMm])
+    const group = apertureCuts.get(key) ?? { aperture, cuts: [] }
+    group.cuts.push(row); apertureCuts.set(key, group)
   }
+  const overlapsOpening = (footprintMm: readonly number[], h: readonly number[]) => footprintMm[0] === footprintMm[1]
+    ? footprintMm[0] > h[0] && footprintMm[0] < h[1] : footprintMm[0] < h[1] && footprintMm[1] > h[0]
+  const openingDomains = (wallId: string, alongAxis: number, holes: readonly (readonly number[])[], footprintMm: readonly number[],
+    shouldFlag = (h: readonly number[]) => overlapsOpening(footprintMm, h)): OpeningDomain[] =>
+    holes.filter(shouldFlag).map(intervalMm => ({ aperture: { wallId, alongAxis, intervalMm }, footprintMm }))
   const intoBeam = (id: string, a: Action) => {
     const b = byBeam.get(id)
     if (!b) { cut(a, `missing-beam/${id}`, false); return }
@@ -162,7 +190,8 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       permanentFirstMomentsKnm: delta.map(v => v * a.permanentKn), variableFirstMomentsKnm: delta.map(v => v * a.variableKn) })
     const projectedA: [number, number] = [...a.a], projectedB: [number, number] = [...a.b]
     projectedA[c] = projectedB[c] = b.a[c]
-    inbox.set(id, [...(inbox.get(id) ?? []), { ...a, a: projectedA, b: projectedB }])
+    const { projectedEnvelopeExtentMm: _usedOnlyAtMasonryOpening, ...beamAction } = a
+    inbox.set(id, [...(inbox.get(id) ?? []), { ...beamAction, a: projectedA, b: projectedB }])
   }
   const jointTransfer = (j: GravityJoint, a: Action, use: string) => {
     const from = centre(a.a, a.b), to = j.transferAtXYMm
@@ -204,7 +233,12 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       if (matches.length === 1) { intoBeam(matches[0].id, row); return }
       const located = p.material === 'masonry' && from >= p.extentMm[0] - EPS && to <= p.extentMm[1] + EPS
         && Math.max(Math.abs(aa[c] - p.atMm), Math.abs(bb[c] - p.atMm)) <= p.widthMm / 2 + EPS
-      cut(row, id, located, p.openingsMm.some(h => from === to ? mid > h[0] && mid < h[1] : from < h[1] && to > h[0]))
+      const nominalExtent = [from, to]
+      // An actual envelope cell can be wider than its nominal point projection.
+      // Preserve the existing cut flag but never assign from its centroid alone.
+      const finiteExtent = row.projectedEnvelopeExtentMm ?? nominalExtent
+      const wallId = id === 'service-spine-wall' ? 'service-spine' : id
+      cut(row, id, located, openingDomains(wallId, n, p.openingsMm, finiteExtent, h => overlapsOpening(nominalExtent, h)))
     }
     if (hi - lo <= EPS) emit(lo, hi, 1)
     else {
@@ -213,14 +247,16 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       for (let i = 0; i < stops.length - 1; i++) emit(stops[i], stops[i + 1], (stops[i + 1] - stops[i]) / (hi - lo))
     }
   }
-  const floorAction = (originId: string, r: { supportId: string; bearingCentreMm: number; crossMm: readonly number[]; permanentKn: number; variableKn: number; profileDeviationKnMm?: number }) => {
+  const floorAction = (originId: string, r: { supportId: string; bearingCentreMm: number; crossMm: readonly number[]; permanentKn: number; variableKn: number; profileDeviationKnMm?: number;
+    projectedEnvelopeExtentMm?: readonly number[] }) => {
     const p = floor.topology.supports.find(v => v.id === r.supportId)
     if (!p) throw new Error(`Missing authored floor receiver ${r.supportId}`)
     const n = p.axis === 'x' ? 1 : 0, c = 1 - n
     const a: [number, number] = [0, 0], b: [number, number] = [0, 0]
     a[n] = r.crossMm[0]; b[n] = r.crossMm[1]; a[c] = b[c] = r.bearingCentreMm
     support(r.supportId, { originId, a, b, permanentKn: r.permanentKn, variableKn: r.variableKn,
-      ...(r.profileDeviationKnMm === undefined ? {} : { profileDeviationKnMm: r.profileDeviationKnMm }) })
+      ...(r.profileDeviationKnMm === undefined ? {} : { profileDeviationKnMm: r.profileDeviationKnMm }),
+      ...(r.projectedEnvelopeExtentMm === undefined ? {} : { projectedEnvelopeExtentMm: r.projectedEnvelopeExtentMm }) })
   }
   // Only previously unassigned wall portions enter this geometric cut. Existing
   // floor/beam allocations retain priority; no mass or stiffness is invented.
@@ -261,9 +297,10 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       const ids = matches.map(w => w.id).sort(), receiverId = `wall-junction/${ids.join('+')}`
       // A perpendicular wall's aperture must clear the full upper-wall core;
       // a parallel aperture is checked against this actual interval.
-      const opening = matches.some(w => w.holes.some(h => w.along === along
-        ? from < h[1] && to > h[0] : core[0] < h[1] && core[1] > h[0]))
-      cut(row, receiverId, true, opening)
+      const domains = matches.flatMap(w => openingDomains(w.id, w.along, w.holes,
+        w.along === along ? [from, to] : core))
+      const opening = domains.length > 0
+      cut(row, receiverId, true, domains, matches.length)
       locatedWallJunctions.push({ originId: a.originId, receiverId, extentMm: [from, to], coreNormalMm: core,
         receivingWallIds: ids, permanentKn: row.permanentKn, atXYMm: centre(aa, bb), openingTransferRequired: opening,
         lowerPathAndResistanceAccepted: false, junctionLoadSharingAccepted: false })
@@ -318,10 +355,13 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       const onWalls = receivingWalls.filter(v => containedRect(v.rect, p.rectXYXYMm))
       if (onWalls.length) {
         const names = onWalls.map(w => w.id).sort(), receiver = `wall-junction/${names.join('+')}`
-        const opening = onWalls.some(v => v.holes.some(h => p.rectXYXYMm[v.along] < h[1] - EPS && p.rectXYXYMm[v.along + 2] > h[0] + EPS))
+        const domains = onWalls.flatMap(v => {
+          const footprint = [p.rectXYXYMm[v.along], p.rectXYXYMm[v.along + 2]]
+          return openingDomains(v.id, v.along, v.holes, footprint, h => footprint[0] < h[1] - EPS && footprint[1] > h[0] + EPS)
+        })
         const full = onWalls.some(v => fullCoreWidth(v.rect))
         if (!full) diagnostics.add(`ENVELOPE_FULL_CORE_LOAD_DISTRIBUTION_REQUIRED/${w.id}/${receiver}`)
-        cut(action, receiver, true, opening); emitRoute(receiver, 'nominal-core-cell-plan-contact', full); continue
+        cut(action, receiver, true, domains, onWalls.length); emitRoute(receiver, 'nominal-core-cell-plan-contact', full); continue
       }
       const onFloor = floorParts.filter(v => containedRect(v.rect, p.rectXYXYMm))
       if (onFloor.length === 1) {
@@ -338,7 +378,8 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
           const crossDeviation = w.alongAxis === cross ? Math.abs(force / p.permanentKn) * p.profileDeviationKnMm
             : Math.abs(force) * (p.rectXYXYMm[cross + 2] - p.rectXYXYMm[cross]) / 4
           floorAction(id, { supportId: part.bearings[end].supportId, bearingCentreMm: part.bearings[end].centreMm,
-            crossMm: [p.atXYMm[cross], p.atXYMm[cross]], permanentKn: force, variableKn: 0, profileDeviationKnMm: crossDeviation })
+            crossMm: [p.atXYMm[cross], p.atXYMm[cross]], permanentKn: force, variableKn: 0, profileDeviationKnMm: crossDeviation,
+            projectedEnvelopeExtentMm: [p.rectXYXYMm[cross], p.rectXYXYMm[cross + 2]] })
         }
         const full = fullCoreWidth(part.rect)
         if (!full) diagnostics.add(`ENVELOPE_FULL_CORE_LOAD_DISTRIBUTION_REQUIRED/${w.id}/${part.id}`)
@@ -514,6 +555,37 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     }
   }
   const audit = auditWholeFloorGravity(origins, cuts, couples)
+  const assignedCuts = [...apertureCuts.values()].flatMap(group => group.cuts)
+  const heldCuts = [...heldOpeningCuts.values()].flatMap(group => group.cuts)
+  const flaggedCuts = cuts.filter(c => c.openingTransferRequired)
+  const source = total(flaggedCuts), conserved = total([...assignedCuts, ...heldCuts])
+  const components = (r: typeof source) => [r.permanentKn, r.variableKn, ...r.permanentFirstMomentsKnm, ...r.variableFirstMomentsKnm]
+  const accounted = new Set([...assignedCuts, ...heldCuts]), partitionComponents = components(conserved)
+  const residual = Math.max(...components(source).map((v, k) => Math.abs(v - partitionComponents[k])))
+  if (assignedCuts.length + heldCuts.length !== flaggedCuts.length || flaggedCuts.some(c => !accounted.has(c))
+    || !Number.isFinite(residual) || residual > EPS) {
+    throw new Error('Opening action schedule force/first-moment closure failed')
+  }
+  // Only a partition of the existing vertical terminal cuts. No load is sent
+  // on to jambs, no equilibrium couple is reassigned, and no resistance is admitted.
+  const openingActionSchedule = {
+    scope: 'Known characteristic vertical actions already flagged at lower opening cuts. Coordinates and first moments use the global plan datum. No jamb reactions, interface couples, opening selfweight or resistance.',
+    total: { cutCount: flaggedCuts.length, ...source },
+    apertures: [...apertureCuts.values()].map(({ aperture, cuts }) => {
+      const receiverChannels = new Map<string, GravityCut[]>()
+      for (const row of cuts) {
+        const channel = receiverChannels.get(row.receiverId) ?? []
+        channel.push(row); receiverChannels.set(row.receiverId, channel)
+      }
+      return { ...aperture, cutCount: cuts.length, ...total(cuts),
+        receiverChannels: [...receiverChannels].map(([receiverId, rows]) => ({ receiverId, cutCount: rows.length, ...total(rows) })),
+        transferAndResistanceAccepted: false as const }
+    }),
+    held: [...heldOpeningCuts.values()].map(({ reason, cuts }) => ({ reason, receiverId: cuts[0].receiverId,
+      cutCount: cuts.length, ...total(cuts) })),
+    maximumAbsolutePartitionResidualKnOrKnm: residual,
+    transferAndResistanceAccepted: false as const,
+  }
   const envelopeFloorProductDemands = envelope ? floor.units.map(u => {
     const n = u.direction === 'NS' ? 1 : 0, start = u.rect[n]
     const old = upper.actions.filter(a => a.partId === u.id), added = envelopeFloorEntries.filter(p => p.partId === u.id)
@@ -557,7 +629,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   return { schema: 'str-whole-floor-known-gravity-boundary/1' as const, status: 'computed-boundary-ledger' as const,
     scope: envelope ? 'Nominal source floor and closure envelopes, all INTERNAL gross upper-wall budgets plus disjoint source FIRST enclosure-core additions, physical steel, stair bodies/post and explicit pads. Added profiles preserve force/first moments with bounded beam projection error. No roof/proxy reactions or physical wall-height acceptance.'
       : 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
-    origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit,
+    origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit, openingActionSchedule,
     ...(envelope ? { upperEnvelopeCoreStock: envelope, envelopeReceiverPaths: envelopeRoutes, envelopeFloorEntries, envelopeFloorProductDemands } : {}),
     ...(joints.length ? { explicitJointInterfaces: joints.map(j => ({ ...j,
       localResistanceAccepted: false as const, jointMomentCapacityAccepted: false as const })) } : {}),

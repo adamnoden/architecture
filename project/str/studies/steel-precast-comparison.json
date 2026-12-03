@@ -38379,8 +38379,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-    "caseDigest": "297cc64149457d5d81ec890a674cc9eb449ab7749a33b8c6dc4b961524ea5950",
+    "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+    "caseDigest": "5e1a77d1c6aa57d47e67c9d576b7e5de61b25ba16e64eb0751f7f3d6f0f28591",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -38423,7 +38423,7 @@
       "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
       "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
       "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
       "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -41371,8 +41371,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "9e169e40a044a5bf5f48921f4ca3da8fed110c1646aa5512466d93053aa42375",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "e5a0137a8c9bb9b4a30b0d04bfbbb32f96cc16c360fb745609dcad1f50b462f5",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -41415,7 +41415,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -44355,8 +44355,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "fe6c24a2fd008d64d96f7134ef02463890b657b7a6507e84924375c7928d4753",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "40c0179528ed259ad9fef819c2a69eb1e74d8d13c677b31b9fe421e167feb2ac",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -44399,7 +44399,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -47355,8 +47355,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "14a347a71c113885889f452bf9415e6899cc2df1327c473667b69af97c09bd48",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "18f9b7c9f94119abc8ac5f1517b7eb5e8271e106ffee70e2fb842b07cdbed495",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -47399,7 +47399,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -50233,8 +50233,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "c7a32ef88addffa68148a0f381739e0880c075e7193ca6fb5d0d2c036a8869fa",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "56595769013fd8badf37b2ea66a5c05812921f08c94f0d72547af738d47c48d1",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -50277,7 +50277,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -53260,8 +53260,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "f2458b2b266bf9489c42b59937e658e954fc6ed4ce506ae955f74a9711464729",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "fe0a900dd7c59e2d9bb67d2e113a088567106e3cdffc8484a37f86bd6983735c",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -53304,7 +53304,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -56212,8 +56212,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "09cea606920a45404a3b50ec62e7885ebdc2574465f9302dffc67575fdbee9ba",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "152a521fd4b6cfeace91784a6fcd8088d9f49d53744028ff315ce10d37db9a24",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -56256,7 +56256,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -58742,8 +58742,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "6c101fe9b19665f64e5cfb5f93a1cbf2157ed69c91460366edadc65e0959e427",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "9cefd609c334554326593c2847ee3491976163e2d2949083ee62170979695d82",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -58786,7 +58786,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -61734,8 +61734,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "45da7e0ec064ddcddc9204a90b0efc2f4dc98b2bb99290ad62cc9b84df31de37",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "5382d3903b60ac58b26ddc6b767530d344d6ad0f2a4cd2ce33a8950e89cc94e6",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -61778,7 +61778,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -64718,8 +64718,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "6e98165b3df80de62255f5fc77ee70923658dffde77ad36f77f06e8f39c30d96",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "623a1df6386a4433a8d90f24a1e15c38b55087a167ac7574867d2ed15a3a36a2",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -64762,7 +64762,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -67702,8 +67702,8 @@
       ],
       "source": {
         "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-        "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-        "caseDigest": "dfa8f8d71fd5957952f1a8e7f9ff8dee82f68496393b456b698363780d0f406b",
+        "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+        "caseDigest": "5ab09f680986faaa301572ff62ee3ecf43b0671f8533c929637d9ee38083876d",
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "files": {
           "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -67746,7 +67746,7 @@
           "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
           "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
           "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
           "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
           "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
           "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -70683,8 +70683,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-      "caseDigest": "9cc3f483218912c8e60d82a94c18768321d5777bad486da674746eef5a89d858",
+      "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+      "caseDigest": "1c5ddbff375cd4d873fbc61eec53f0421b619874403b2eb70e0fdabf03a7853d",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -70727,7 +70727,7 @@
         "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
         "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
         "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
         "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
         "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
         "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -73291,8 +73291,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-      "caseDigest": "e7204a96399ed61cab242e190ea0946e7c1bac24486d675d54c44e93ce278208",
+      "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+      "caseDigest": "436e75764afc325cff7b4224d6a08162677239b939ccbffa56622ffc9470f515",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -73335,7 +73335,7 @@
         "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
         "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
         "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
         "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
         "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
         "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -76239,8 +76239,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-      "caseDigest": "efbbb932122f9b18e7324bc3b80424ea9cb5127d3a18596b7d1dccdf8605517d",
+      "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+      "caseDigest": "6c986fbbcd162037fa80f9b065de56dfd1b3cf728a6cd19f1bbf4f31b88faa1f",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -76283,7 +76283,7 @@
         "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
         "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
         "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
         "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
         "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
         "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -78765,8 +78765,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-      "caseDigest": "f0608e502be83b3e2db1cfbe23fc51e5f13820a82ba2bfce1d26d2e29ac2f406",
+      "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+      "caseDigest": "84338c7083edd945cc541e72218c157a7ad28461c40d1f1305bc25f3da166123",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -78809,7 +78809,7 @@
         "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
         "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
         "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
         "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
         "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
         "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -81745,8 +81745,8 @@
     ],
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "d423370570471662d027481d7a00078c85aacb3fd0b952ea65bccf173b993b7e",
-      "caseDigest": "a97c9ac2e1b9e9b0eceb826f08bb98531d65627be452d543b504d9f949c32c3f",
+      "bindingDigest": "a0bfd65f50d381d7aa8cfd7e0060086cc1f90da97a14e1756b2e514f629ac9a3",
+      "caseDigest": "d72a5fa66ed35ad0fa96a813e562637e4b4fbff12f2288c792e21d81834073ac",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -81789,7 +81789,7 @@
         "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
         "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
         "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "4a4e131b961fe0c0beb59f7134a5a4a2283a2bec",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ee037f0f7a5196a952ab8eca6fec06b5be2a80f2",
         "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
         "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
         "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
