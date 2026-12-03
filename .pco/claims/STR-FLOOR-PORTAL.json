@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 78,
-  "state": "released",
-  "leaseId": "f650a990-bfcb-45ed-81c2-30d3c2b01db4",
+  "generation": 79,
+  "state": "claimed",
+  "leaseId": "925400ee-48d9-49e8-b7d4-b7f0cd46e333",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-20261202-root-envelope"
+    "label": "wick-recover-1652"
   },
-  "claimedAt": "2026-12-02T17:43:38.441Z",
-  "heartbeatAt": "2026-12-02T19:17:04.350Z",
-  "expiresAt": "2026-12-02T19:17:04.350Z",
+  "claimedAt": "2026-12-03T10:16:44.040Z",
+  "heartbeatAt": "2026-12-03T10:16:44.040Z",
+  "expiresAt": "2026-12-03T11:01:44.040Z",
   "checkpoint": {
-    "evidence": "PR1652 native cd52be39 preserves tested tree e11e128c; 30 focused tests, tsc, six strict producers, audit0 and independent source/render review passed",
-    "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
-    "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
+    "evidence": "Prior PR #1652 and head cd52be39 preserved unchanged. GitHub stopped full validation at released ownership.",
+    "next": "Carry the verified head to a distinct recovery branch, obtain exact-head CI and fresh canonical merge preflight."
   },
-  "branch": "work/envelope-joint-lining-20261202",
+  "branch": "work/wick-resume-1652-20261203",
   "predecessor": {
-    "leaseId": "ae74edb2-7947-4290-9cc3-2c70241d9820",
-    "generation": 77,
-    "branch": "work/assembly-cases-20261202",
-    "pr": 1648,
+    "leaseId": "f650a990-bfcb-45ed-81c2-30d3c2b01db4",
+    "generation": 78,
+    "branch": "work/envelope-joint-lining-20261202",
+    "pr": 1652,
     "checkpoint": {
-      "evidence": "PR1648 merged 0ed27d9fad36fa0a598d99c6809c36e3a066c401 with all17 workflows green and three own local preflights; exact tested tree preserved",
-      "next": "Continue upper-envelope core stock inventory on current main, including finite receiver and vertical budget constraints",
-      "blocker": "STR gate remains open; no execution blocker after clean environment restoration"
+      "evidence": "PR1652 native cd52be39 preserves tested tree e11e128c; 30 focused tests, tsc, six strict producers, audit0 and independent source/render review passed",
+      "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
+      "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
     }
   },
   "recoverySource": {
-    "leaseId": "ae74edb2-7947-4290-9cc3-2c70241d9820",
-    "generation": 77,
-    "branch": "work/assembly-cases-20261202",
-    "pr": 1648,
+    "leaseId": "f650a990-bfcb-45ed-81c2-30d3c2b01db4",
+    "generation": 78,
+    "branch": "work/envelope-joint-lining-20261202",
+    "pr": 1652,
     "checkpoint": {
-      "evidence": "PR1648 merged 0ed27d9fad36fa0a598d99c6809c36e3a066c401 with all17 workflows green and three own local preflights; exact tested tree preserved",
-      "next": "Continue upper-envelope core stock inventory on current main, including finite receiver and vertical budget constraints",
-      "blocker": "STR gate remains open; no execution blocker after clean environment restoration"
+      "evidence": "PR1652 native cd52be39 preserves tested tree e11e128c; 30 focused tests, tsc, six strict producers, audit0 and independent source/render review passed",
+      "next": "Observe all exact-head CI and publication; run three fresh own canonical preflights before expected-head merge",
+      "blocker": "Full hosted CI pending; no architectural or physical acceptance inferred"
     }
-  },
-  "pr": 1652,
-  "releasedAt": "2026-12-02T19:17:04.350Z",
-  "releaseReason": "handoff"
+  }
 }
