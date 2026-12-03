@@ -10,6 +10,12 @@ The permanent-core bore remains 20 mm. Its 1 mm radial body-to-bore gap is entir
 
 ## Actual tube, profile and retained geometry
 
+### Straight lining land — 3 December 2026
+
+A new optional [version 3 input](studies/first-lighting-lining-land-inputs.json) keeps the 1 mm normal shell but sets both tapers back 2 mm from the core faces, entirely within the replaceable linings. The tapered portions are 25 mm long instead of 27 mm. On the room side the outer miter now ends 1.901 mm before the core face, so the entire 140 mm structural bore sees the 18 mm cylindrical body. That retains the actual 20 mm bore and the full 1 mm radial construction allowance, with **zero additional radial reserve**. The room-side lining mouth grows to 30.040 mm; the opening schedule follows the actual shifted miter rather than a line drawn between distant endpoints. See the [1:1 comparison](studies/first-lighting-lining-land.svg).
+
+The same complete cut, retained raw socket and crew remain controls. The 81-phase cable enclosure still clears by about 1.102 mm. A 0.05 mm straight land fails the bore budget, a 25 mm land fails the cable comparison, and an additional 1 mm radial reserve still requires a 22 mm bore and is rejected. Neither a larger bore nor the alternate lining become an authored house default. The 2 mm land carries the geometry comparison forward without claiming a manufactured part, product tolerances, a retaining joint, seal/fire/air/acoustic performance, material, installed or owner acceptance.
+
 ### Normal-thickness and installation-budget challenge
 
 The explicit version2 choice is a **rejected continuation**, while version1 remains the unchanged radial-envelope comparison and default. It keeps the same1mm authored wall requirement but applies that distance normal to each face. Parallel offset faces meet in a conservative miter enclosure; independently clipping their outer edges at the old core planes would lose minimum normal thickness near the junction. These ideal miter junctions do not specify a formed bend, edge radius, joint, fastener, support or manufacture.
