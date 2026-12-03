@@ -16,10 +16,10 @@
     },
     "mechanicsInputDigest": "2094c0fa603bda6b6d76ff0851c13c31d1a9e96d5f5001bc0133e25ee1692a66",
     "methodFingerprints": {
-      "compiler/reference-house/current-design/inlet-plant-carrier.ts": "a8f158183ec252e666a6087b739bb9da6f6f2cd8e6f4acf0824391d6a39e1bf6",
-      "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts": "d67924aaa30feac27c4d2184f5b6db95adb2135400b4ff6e1324df0a193b48d5",
+      "compiler/reference-house/current-design/inlet-plant-carrier.ts": "6ddeab7a76c7610013a90cf4c464d3cdea8b1048cdd56c60b59321238ec3800c",
+      "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts": "d8adde402d9edfa08da24768ca46b53d7dadaef9d1ef6e00a3f153bedd72a35e",
       "project/had/studies/inlet-plant-carriers.ts": "16bac987b8ecd542aa6ab84d664e3f08eea00f6caba1389e05159db43541fddb",
-      "project/had/studies/plant_carrier_comparison.py": "96676799c4a1bab3891f59b7d009b4ac1ddfbffab58fd88fd1f1d75c5b9f3099",
+      "project/had/studies/plant_carrier_comparison.py": "78fbec2a8688178b0a960c6cddcdd42b4116f0b27ec95500c396f86c4cc493e2",
       "project/had/studies/plant-carrier-geometry.ts": "7e8242bd87606bf13afc36095568defb50a522659d28d537d05196d484283f03",
       "project/had/studies/inlet-plant-supports.ts": "fba25bae4e8983ef27541f04a70fe92fc97a7ebe77e377f4bde1d691e676583a",
       "compiler/core/identity.ts": "369ad150f7403edbe5c81a204873ec16155ca55114a4cfd5166e77b5def1e6a8",
@@ -33,8 +33,9 @@
       "compiler/reference-house/current-design/inlet-fixed-receiver.ts": "88fd473ccac1cfb0135b486f60c727d105ccb0843969112012f040f910b25a90",
       "compiler/reference-house/current-design/inlet-plant-G-wall-joint-choice.ts": "1b37ec77eab847e35ce2fc4f0e63e77e35621aee08c24d27d0ceec150e07c1fb",
       "compiler/reference-house/current-design/inlet-plant-G-wall-joint.ts": "173ed816ab6cf020d5cef3c42850ae0946f1aecbb3195937c82c4c9a26fe96c6",
-      "project/had/studies/plant_G_wall_joint.py": "87f786247fa2137590a05bdcc7a9832d3affcf9f7a203188884041e068bbfcdb",
-      "compiler/reference-house/current-design/inlet-cabinet-copper.ts": "6c5a1734a943e5da121df28530fa4e5505612028fa0ca3fcb87e45fb3aca37ca"
+      "project/had/studies/plant_G_wall_joint.py": "b6911f6655c5c77cde925b39806bcee2aa43ea4f3fbbf1f3c5041ffae4587fef",
+      "compiler/reference-house/current-design/inlet-cabinet-copper.ts": "6c5a1734a943e5da121df28530fa4e5505612028fa0ca3fcb87e45fb3aca37ca",
+      "project/had/studies/plant_G_coupled_replay.py": "0406ccfe3a343b95f5cdeccd22ccd6e90f503a53e92f4292dd60b96573850adb"
     },
     "receiverReference": "Occupied RC floor top3370/soffit3170 reference, explicitly unadopted; no floor stiffness or rated anchor is supplied. Optional steel/precast remains a separate receiver case."
   },
