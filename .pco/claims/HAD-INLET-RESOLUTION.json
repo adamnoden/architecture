@@ -9,11 +9,11 @@
     "label": "Wick Ovid sprint"
   },
   "claimedAt": "2026-12-03T16:57:34.800Z",
-  "heartbeatAt": "2026-12-03T16:57:34.800Z",
-  "expiresAt": "2026-12-03T20:57:34.800Z",
+  "heartbeatAt": "2026-12-03T19:28:15.758Z",
+  "expiresAt": "2026-12-03T23:28:15.758Z",
   "checkpoint": {
-    "evidence": "Main 9707d071; challenge current-source admission for finite Plant coupled replay",
-    "next": "Parallel sprint root will publish only source-bound verified evidence or preserve exact prototype and release"
+    "evidence": "Exact prospective a049cf66 and remote tree 1276f72d verified; saved edit, API/CLI, strict HAD/IAS native checks, typecheck and audit passed",
+    "next": "Existing hourly wake checks IAS #1656 before publishing HAD against only the identical merged IAS tree; release via handoff if no safe continuation"
   },
   "branch": "work/wick-rush-had-plant-20261203",
   "predecessor": {
