@@ -3,9 +3,13 @@ import { calculateWholeInternalUpperWallLoads } from './upper-wall-floor-kernel.
 import { calculateUpperEnvelopeCore } from './upper-envelope-core-kernel.js'
 import type { SteelPrecastGeometry, SteelPrecastSettings } from './steel-precast-kernel.js'
 import type { calculatePrecastFloor } from './precast-floor-kernel.js'
+import { transverseCapErection, transverseCapLintelIntersection, type calculateTransverseCapBoundary } from './transverse-cap-kernel.js'
+import { calculateSteelStability } from './steel-stability-kernel.js'
+import { sha256SemanticFingerprint } from '../../core/identity.js'
 
 type XY = readonly [number, number]
 type Floor = ReturnType<typeof calculatePrecastFloor>
+type TransverseCap = Pick<ReturnType<typeof calculateTransverseCapBoundary>, 'geometry' | 'stock' | 'serviceLintelJunction' | 'erection'>
 export interface GravityBeam {
   readonly id: string; readonly a: XY; readonly b: XY; readonly spanMm: number
   readonly section: { readonly widthMm: number; readonly massKgM: number; readonly ixxCm4: number; readonly depthMm: number }
@@ -158,15 +162,17 @@ function rearEastOpeningVerticalTrial(g: SteelPrecastGeometry, choice: RearEastO
   }
 }
 
-/** Nominal vertical gravity only, for the preferred long-NS arrangement.
+/** Matched nominal vertical gravity for the long and split masonry-spine arrangements.
  * Existing component wall/roof proxy loads and aggregate reactions are not
  * physical roots here. Each root retains its identity through named transfers. */
 export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrecastSettings, floor: Floor,
-  beams: readonly GravityBeam[], pads: readonly GravityPad[] = [], joints: readonly GravityJoint[] = []) {
-  if (s.serviceSpineSupport !== 'masonry-ns-east') {
-    if (s.rearEastOpeningVerticalTrial) throw new TypeError('Rear-east vertical trial requires the supported long-NS gravity boundary')
+  beams: readonly GravityBeam[], pads: readonly GravityPad[] = [], joints: readonly GravityJoint[] = [], transverseCap: TransverseCap | null = null) {
+  if (s.serviceSpineSupport !== 'masonry-ns-east' && s.rearEastOpeningVerticalTrial) {
+    throw new TypeError('Rear-east vertical trial requires the supported long-NS gravity boundary')
+  }
+  if (s.serviceSpineSupport === 'steel-cap') {
     return { status: 'unsupported' as const,
-      diagnostic: 'Whole-floor boundary currently supports the long-NS masonry-spine arrangement only', completeHouseProof: false as const }
+      diagnostic: 'The steel-cap control is outside the common masonry-spine whole-floor boundary', completeHouseProof: false as const }
   }
   const upper = calculateWholeInternalUpperWallLoads(g, s, floor)
   const byBeam = new Map(beams.map(b => [b.id, b]))
@@ -181,11 +187,64 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     beamContactXYXYMm: readonly number[]; coreWallId?: string; fullFlangeWidthMm: number; contactWidthMm: number;
     planContactContained: boolean; completePadDemand: false; belowPadLoadPathAccepted: false; receiverResistanceAccepted: false }> = []
   type Action = { originId: string; a: XY; b: XY; permanentKn: number; variableKn: number; profileDeviationKnMm?: number;
-    projectedEnvelopeExtentMm?: readonly number[] }
+    projectedEnvelopeExtentMm?: readonly number[]; capDirectWallCoreYMm?: readonly number[] }
   const inbox = new Map<string, Action[]>()
   const axis = (b: GravityBeam) => b.a[0] === b.b[0] ? 1 : 0
   const centre = (a: XY, b: XY): XY => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]
   const jointKey = (j: GravityJoint) => `${j.childId}/end-${j.end}->${j.parentId}`
+  const split = s.serviceSpineSupport === 'masonry-ns-east-split'
+  const capBeam = byBeam.get('plant-intermediate-bridge')
+  const capWall = g.floorSupportWalls.find(w => w.id === 'plant-intermediate-arch')
+  const capSupport = floor.topology.supports.find(p => p.id === 'plant-intermediate-cap')
+  const cap = transverseCap?.geometry
+  const serviceSupport = floor.topology.supports.find(p => p.id === 'service-spine-wall')
+  const lintel = byBeam.get('service-spine-bridge')
+  const junction = split && capSupport && capBeam
+    ? transverseCapLintelIntersection(capSupport.extentMm, capSupport.atMm, capBeam.section.widthMm, lintel) : null
+  const clash = junction?.coplanarServiceLintelEnvelopeOverlap ? junction.envelopeIntersectionXYXYMm : null
+  const lintelId = junction?.otherMemberId
+  const receiptJunction = transverseCap?.serviceLintelJunction
+  if (split && (!serviceSupport || serviceSupport.openingsMm.length > 0 && (!lintel || lintel.floorReceiverId !== serviceSupport.id)
+    || !junction || !receiptJunction || receiptJunction.otherMemberId !== junction.otherMemberId
+    || receiptJunction.coplanarServiceLintelEnvelopeOverlap !== junction.coplanarServiceLintelEnvelopeOverlap
+    || receiptJunction.gravityBranchesAreUnjoinedAtThisCrossing !== junction.coplanarServiceLintelEnvelopeOverlap
+    || (junction.envelopeIntersectionXYXYMm === null) !== (receiptJunction.envelopeIntersectionXYXYMm === null)
+    || junction.envelopeIntersectionXYXYMm?.length !== receiptJunction.envelopeIntersectionXYXYMm?.length
+    || junction.envelopeIntersectionXYXYMm && !junction.envelopeIntersectionXYXYMm.every(
+      (v, i) => Math.abs(v - (receiptJunction.envelopeIntersectionXYXYMm?.[i] ?? Infinity)) <= EPS))) {
+    throw new TypeError('Split whole-floor ledger requires the finite cap/service-lintel overlap from its actual stock')
+  }
+  const equalBounds = (a: readonly number[], b: readonly number[]) => a.length === b.length && a.every((x, i) => Math.abs(x - b[i]) <= EPS)
+  if (split !== Boolean(transverseCap) || split && (!cap || !capBeam || !capWall || !capSupport
+    || !equalBounds(cap.capExtentXMm, capSupport.extentMm) || cap.axisYMm !== capSupport.atMm
+    || capSupport.axis !== 'y' || capBeam.floorReceiverId !== capSupport.id || capBeam.a[1] !== cap.axisYMm
+    || !Number.isFinite(capBeam.section.widthMm) || Math.abs(capSupport.widthMm - capBeam.section.widthMm) > EPS
+    || capBeam.b[1] !== cap.axisYMm || !equalBounds(cap.bridgePhysicalCutsXMm, [capBeam.a[0], capBeam.b[0]])
+    || !equalBounds(cap.bridgeReactionCentresXMm, capBeam.supportPositionsMm.map(x => x + capBeam.a[0]))
+    || !equalBounds(cap.sourceCoreYMm, capWall.core) || capWall.a[1] !== cap.axisYMm || capWall.b[1] !== cap.axisYMm
+    || Math.abs(capBeam.spanMm - (capBeam.b[0] - capBeam.a[0])) > EPS
+    || cap.finiteBearingTerritoriesXMm.length !== 2
+    || !equalBounds(cap.finiteBearingTerritoriesXMm[0], [capBeam.a[0], cap.archXMm[0]])
+    || !equalBounds(cap.finiteBearingTerritoriesXMm[1], [cap.archXMm[1], capBeam.b[0]])
+    || !equalBounds(cap.bridgeReactionCentresXMm, cap.finiteBearingTerritoriesXMm.map(r => (r[0] + r[1]) / 2))
+    || capWall.holes.length !== 1 || !equalBounds(capWall.holes[0], cap.archXMm)
+    || cap.capExtentXMm[0] > capBeam.a[0] || cap.capExtentXMm[1] < capBeam.b[0]
+    || ![transverseCap!.stock.lengthMm, transverseCap!.stock.massKg, transverseCap!.stock.permanentKn, capBeam.section.massKgM].every(Number.isFinite)
+    || capBeam.section.massKgM <= 0 || Math.abs(transverseCap!.stock.lengthMm - (cap.capExtentXMm[1] - cap.capExtentXMm[0])) > EPS
+    || Math.abs(transverseCap!.stock.massKg - transverseCap!.stock.lengthMm * capBeam.section.massKgM / 1000) > EPS
+    || Math.abs(transverseCap!.stock.permanentKn - transverseCap!.stock.massKg * 9.81 / 1000) > EPS
+    || transverseCap!.serviceLintelJunction.coplanarServiceLintelEnvelopeOverlap && (!clash || !finiteRect(clash) || !lintelId || !byBeam.has(lintelId)))) {
+    throw new TypeError('Split whole-floor ledger requires the current transverse cap stock, physical bridge, masonry core and junction evidence')
+  }
+  const splitStage = transverseCap && cap && capSupport ? (() => {
+    const samples = calculateSteelStability([], floor, s).supportLines.find(line => line.id === capSupport.id)
+    if (!samples) throw new TypeError('Missing source transverse cap erection samples')
+    const live = transverseCapErection(samples, cap.sourceCoreYMm[1] - cap.sourceCoreYMm[0], transverseCap.stock.permanentKn)
+    if (sha256SemanticFingerprint(live) !== sha256SemanticFingerprint(transverseCap.erection)) {
+      throw new TypeError('Split whole-floor ledger requires erection evidence for its current floor and sampled placement')
+    }
+    return live
+  })() : null
   const finiteXY = (p: readonly number[]) => p.length === 2 && p.every(Number.isFinite)
   const jointEnds = new Set<string>(), plateIds = new Set<string>()
   for (const j of joints) {
@@ -255,7 +314,25 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   const openingDomains = (wallId: string, alongAxis: number, holes: readonly (readonly number[])[], footprintMm: readonly number[],
     shouldFlag = (h: readonly number[]) => overlapsOpening(footprintMm, h)): OpeningDomain[] =>
     holes.filter(shouldFlag).map(intervalMm => ({ aperture: { wallId, alongAxis, intervalMm }, footprintMm }))
-  const intoBeam = (id: string, a: Action) => {
+  // Uniform floor/stock intervals can be partitioned exactly, while an envelope
+  // profile is already a point resultant of an independently bounded finite cell.
+  const splitLine = (a: Action, n: number, edges: readonly number[], emit: (part: Action) => void) => {
+    const lo = Math.min(a.a[n], a.b[n]), hi = Math.max(a.a[n], a.b[n])
+    if (hi - lo <= EPS) { emit(a); return }
+    const stops = [...new Set([lo, hi, ...edges.filter(x => x > lo && x < hi)])].sort((x, y) => x - y)
+    for (let i = 1; i < stops.length; i++) {
+      const aa: [number, number] = [...a.a], bb: [number, number] = [...a.b]
+      aa[n] = stops[i - 1]; bb[n] = stops[i]
+      const c = 1 - n
+      const normalAt = (x: number) => a.a[c] + (a.b[c] - a.a[c]) * (x - a.a[n]) / (a.b[n] - a.a[n])
+      aa[c] = normalAt(aa[n]); bb[c] = normalAt(bb[n])
+      const fraction = (bb[n] - aa[n]) / (hi - lo)
+      emit({ ...a, a: aa, b: bb, permanentKn: a.permanentKn * fraction, variableKn: a.variableKn * fraction })
+    }
+  }
+  const meetsClash = (a: Action, n: number, footprint?: readonly number[]) => clash !== null && overlapsOpening(
+    footprint ?? a.projectedEnvelopeExtentMm ?? [Math.min(a.a[n], a.b[n]), Math.max(a.a[n], a.b[n])], [clash[n], clash[n + 2]])
+  const intoBeam = (id: string, a: Action, checkedClash = false) => {
     const b = byBeam.get(id)
     if (!b) { cut(a, `missing-beam/${id}`, false); return }
     const n = axis(b), c = 1 - n
@@ -264,6 +341,13 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       || Math.max(Math.abs(a.a[c] - b.a[c]), Math.abs(a.b[c] - b.a[c])) > b.section.widthMm / 2 + EPS) {
       cut(a, `outside-finite-beam-contact/${id}`, false); return
     }
+    if (!checkedClash && clash && (b === capBeam || id === lintelId)) {
+      splitLine(a, n, [clash[n], clash[n + 2]], row => {
+        if (meetsClash(row, n)) cut(row, `unjoined-cap-lintel-overlap/${id}`, false)
+        else intoBeam(id, row, true)
+      })
+      return
+    }
     const at = centre(a.a, a.b), delta = [0, 0]; delta[c] = (at[c] - b.a[c]) / 1000
     if (Math.abs(delta[c]) > 1e-12) couples.push({ originId: a.originId, interfaceId: `${id}/transverse-load-entry`,
       permanentFirstMomentsKnm: delta.map(v => v * a.permanentKn), variableFirstMomentsKnm: delta.map(v => v * a.variableKn) })
@@ -271,6 +355,55 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     projectedA[c] = projectedB[c] = b.a[c]
     const { projectedEnvelopeExtentMm: _usedOnlyAtMasonryOpening, ...beamAction } = a
     inbox.set(id, [...(inbox.get(id) ?? []), { ...beamAction, a: projectedA, b: projectedB }])
+  }
+  const capOwnTailOrigins = new Set<string>()
+  const directTailEntryComparisons: Array<{
+    originId: string; extentXMm: readonly number[]; atXYMm: XY;
+    nominalFactoryBearingStripYMm: readonly [number, number] | null;
+    nominalFactoryStripWithinSourceCore: boolean | null;
+    directUpperWallCoreYMm: readonly number[] | null; directUpperWallCoreWithinReceiver: boolean | null;
+    disposition: 'held-at-clash' | 'held-outside-core' | 'held-unresolved-distribution' | 'nominal-plan-cut';
+    actualContactOrLoadSpreadAccepted: false;
+  }> = []
+  const intoCapTail = (a: Action) => {
+    if (!cap || !capWall || !capBeam) throw new Error('Missing split cap source')
+    const extent = a.projectedEnvelopeExtentMm ?? [Math.min(a.a[0], a.b[0]), Math.max(a.a[0], a.b[0])]
+    const at = centre(a.a, a.b)
+    const unitBearing = floor.units.find(u => `floor/${u.id}` === a.originId)?.bearings.find(b => b.supportId === capSupport!.id)
+    const nominalFactoryBearingStripYMm = unitBearing && unitBearing.nominalMm > 0
+      && Math.max(Math.abs(a.a[1] - unitBearing.centreMm), Math.abs(a.b[1] - unitBearing.centreMm)) <= EPS
+      ? [unitBearing.centreMm - unitBearing.nominalMm / 2, unitBearing.centreMm + unitBearing.nominalMm / 2] as const : null
+    const inCore = (lo: number, hi: number) => lo >= cap.sourceCoreYMm[0] - EPS && hi <= cap.sourceCoreYMm[1] + EPS
+    const stripWithinCore = nominalFactoryBearingStripYMm ? inCore(...nominalFactoryBearingStripYMm) : null
+    const directUpperWallCoreYMm = a.capDirectWallCoreYMm ?? null
+    const directUpperWallCoreWithinReceiver = directUpperWallCoreYMm ? inCore(directUpperWallCoreYMm[0], directUpperWallCoreYMm[1]) : null
+    const withinWallLength = extent[0] >= Math.min(capWall.a[0], capWall.b[0]) - EPS
+      && extent[1] <= Math.max(capWall.a[0], capWall.b[0]) + EPS
+    const domains = openingDomains(capWall.id, 0, capWall.holes, extent)
+    const disposition = meetsClash(a, 0) ? 'held-at-clash'
+      : !inCore(Math.min(a.a[1], a.b[1]), Math.max(a.a[1], a.b[1])) || !withinWallLength || domains.length > 0 || stripWithinCore === false || directUpperWallCoreWithinReceiver === false ? 'held-outside-core'
+      : !(stripWithinCore === true && unitBearing?.geometryScreen === true) && !capOwnTailOrigins.has(a.originId) ? 'held-unresolved-distribution' : 'nominal-plan-cut'
+    const receiverId = disposition === 'held-at-clash' ? 'unjoined-cap-lintel-overlap/plant-intermediate-cap-tail'
+      : disposition === 'nominal-plan-cut' ? 'plant-intermediate-arch/continuous-cap-core-plan-cut' : `plant-intermediate-cap-tail/${disposition}`
+    directTailEntryComparisons.push({ originId: a.originId, extentXMm: extent, atXYMm: at, nominalFactoryBearingStripYMm,
+      nominalFactoryStripWithinSourceCore: stripWithinCore, directUpperWallCoreYMm, directUpperWallCoreWithinReceiver,
+      disposition, actualContactOrLoadSpreadAccepted: false })
+    cut(a, receiverId, disposition === 'nominal-plan-cut', domains)
+  }
+  const capEntry = (a: Action) => {
+    if (!cap || !capBeam) throw new Error('Missing split cap source')
+    const [start, end] = cap.capExtentXMm, [lo, hi] = cap.bridgePhysicalCutsXMm
+    splitLine(a, 0, [start, lo, hi, end, ...(clash ? [clash[0], clash[2]] : [])], row => {
+      const extent = row.projectedEnvelopeExtentMm ?? [Math.min(row.a[0], row.b[0]), Math.max(row.a[0], row.b[0])]
+      const mid = (extent[0] + extent[1]) / 2
+      if (extent[0] < start - EPS || extent[1] > end + EPS) {
+        cut(row, 'outside-finite-cap-stock', false)
+      } else if (extent[0] >= lo - EPS && extent[1] <= hi + EPS && mid >= lo && mid <= hi) {
+        intoBeam(capBeam.id, row)
+      } else if (extent[1] <= lo + EPS || extent[0] >= hi - EPS) {
+        intoCapTail(row)
+      } else cut(row, 'ambiguous-cap-bridge-edge', false)
+    })
   }
   const jointTransfer = (j: GravityJoint, a: Action, use: string) => {
     const from = centre(a.a, a.b), to = j.transferAtXYMm
@@ -283,6 +416,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   const support = (id: string, a: Action) => {
     const p = floor.topology.supports.find(v => v.id === id)
     if (!p) { cut(a, `missing-floor-support/${id}`, false); return }
+    if (p === capSupport && cap) { capEntry(a); return }
     const n = p.axis === 'x' ? 1 : 0, c = 1 - n
     const lo = Math.min(a.a[n], a.b[n]), hi = Math.max(a.a[n], a.b[n])
     const receiverJoints = joints.filter(j => j.floorReceiverId === id)
@@ -399,7 +533,10 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
         bearings: p.reactions.map(r => ({ supportId: r.supportId, centreMm: r.bearingCentreMm })), kind: 'joint-closure' as const }]
     })]
   const splitBoxes = [...floorParts.map(p => p.rect), ...beams.map(beamRect), ...receivingWalls.map(w => w.rect),
-    ...joints.map(j => j.plateTopContactXYXYMm)]
+    ...joints.map(j => j.plateTopContactXYXYMm),
+    ...(clash ? [clash] : []),
+    ...(cap && capBeam ? [[cap.capExtentXMm[0], cap.axisYMm - capBeam.section.widthMm / 2,
+      cap.capExtentXMm[1], cap.axisYMm + capBeam.section.widthMm / 2]] : [])]
   const envelope = s.upperEnvelopeCore ? (() => {
     if (!g.upperEnvelopeCoreSource) throw new TypeError('Missing source-derived FIRST envelope core inventory')
     const edges = (k: number) => [...splitBoxes.flatMap(r => [r[k], r[k + 2]]),
@@ -428,8 +565,12 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       if (onSteel.length === 1) {
         const b = onSteel[0], full = fullCoreWidth(beamRect(b))
         if (!full) diagnostics.add(`ENVELOPE_FULL_CORE_LOAD_DISTRIBUTION_REQUIRED/${w.id}/${b.id}`)
-        intoBeam(b.id, { ...action, profileDeviationKnMm: p.profileDeviationKnMm })
-        emitRoute(b.id, 'finite-steel-plan-contact', full); continue
+        const collision = (b === capBeam || b.id === lintelId) && meetsClash(action, w.alongAxis,
+          [p.rectXYXYMm[w.alongAxis], p.rectXYXYMm[w.alongAxis + 2]])
+        const receiver = collision ? `unjoined-cap-lintel-overlap/${b.id}` : b.id
+        if (collision) cut(action, receiver, false)
+        else intoBeam(b.id, { ...action, profileDeviationKnMm: p.profileDeviationKnMm })
+        emitRoute(receiver, collision ? 'unlocated' : 'finite-steel-plan-contact', full); continue
       }
       const onWalls = receivingWalls.filter(v => containedRect(v.rect, p.rectXYXYMm))
       if (onWalls.length) {
@@ -481,14 +622,29 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       const a: [number, number] = [...r.atXYMm], b: [number, number] = [...r.atXYMm]
       a[w.alongAxis] = r.extentMm[0]; b[w.alongAxis] = r.extentMm[1]
       const action = { originId: id, a, b, permanentKn: r.permanentKn, variableKn: 0 }
-      if (r.collinearReceiverCandidates.length === 1) support(r.collinearReceiverCandidates[0], action)
-      else wallJunction(action, w.alongAxis, w.coreMm)
+      if (r.collinearReceiverCandidates.length === 1) {
+        const receiver = r.collinearReceiverCandidates[0]
+        support(receiver, receiver === capSupport?.id && w.alongAxis === 0 ? { ...action, capDirectWallCoreYMm: w.coreMm } : action)
+      } else wallJunction(action, w.alongAxis, w.coreMm)
     }
   }
   for (const b of beams) {
     const id = origin(`steel/${b.id}`, 'steel-selfweight', b.section.massKgM * b.spanMm * 9.81 / 1e6, 0,
       centre(b.a, b.b), 'Physical member span and authored section mass once')
     intoBeam(b.id, { originId: id, a: b.a, b: b.b, permanentKn: origins.at(-1)!.permanentKn, variableKn: 0 })
+  }
+  const capTails: Array<{ originId: string; extentXMm: readonly number[]; permanentKn: number }> = []
+  if (cap && capBeam) for (const [side, lo, hi] of [
+    ['west', cap.capExtentXMm[0], capBeam.a[0]], ['east', capBeam.b[0], cap.capExtentXMm[1]],
+  ] as const) {
+    if (hi - lo <= EPS) continue
+    const a: XY = [lo, cap.axisYMm], b: XY = [hi, cap.axisYMm]
+    const permanentKn = (hi - lo) * capBeam.section.massKgM * 9.81 / 1e6
+    const originId = origin(`steel/plant-intermediate-cap-${side}-tail`, 'steel-selfweight', permanentKn, 0,
+      centre(a, b), 'Untrimmed cap stock outside its separately counted local bridge; not a coordinated installed assembly')
+    capTails.push({ originId, extentXMm: [lo, hi], permanentKn })
+    capOwnTailOrigins.add(originId)
+    capEntry({ originId, a, b, permanentKn, variableKn: 0 })
   }
   for (const j of joints) for (const plate of j.plates) {
     const id = origin(`joint-plate/${plate.id}`, 'joint-plate-selfweight', plate.permanentKn, 0, plate.atXYMm,
@@ -591,6 +747,27 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
           else intoBeam(next, action)
           continue
         }
+        if (b === capBeam && cap && capWall) {
+          const territory = cap.finiteBearingTerritoriesXMm[end]
+          const footprint = [territory[0], cap.sourceCoreYMm[0], territory[1], cap.sourceCoreYMm[1]]
+          const clear = cap.finitePierGeometryScreen && finiteRect(footprint) && containsPoint(footprint, at)
+            && territory[1] - territory[0] >= s.padstoneLengthMm - EPS
+            && territory[0] >= Math.min(capWall.a[0], capWall.b[0]) - EPS
+            && territory[1] <= Math.max(capWall.a[0], capWall.b[0]) + EPS
+            && !overlapsOpening(territory, cap.archXMm) && (!clash || !overlapsOpening(territory, [clash[0], clash[2]]))
+          // Both end points are trial reactions from an ideal bilateral beam.
+          // The known clash at the west seat is a held obligation, not masonry.
+          cut(action, `plant-intermediate-bridge/ideal-${end ? 'east' : 'west'}-${clear ? 'pier-plan-cut' : 'seat-held'}`, clear)
+          continue
+        }
+        if (id === lintelId && clash) {
+          const seat = end === 0 ? [b.a[n], b.a[n] + 2 * b.supportPositionsMm[0]]
+            : [b.a[n] + 2 * b.supportPositionsMm[1] - b.spanMm, b.b[n]]
+          if (overlapsOpening(seat, [clash[n], clash[n + 2]])) {
+            cut(action, `${id}/ideal-end-${end}-seat-held-at-cap-clash`, false)
+            continue
+          }
+        }
         const padMatches = pads.filter(p => p.receiver?.memberId === id && p.receiver.end === end)
         if (padMatches.length === 1) {
           const pad = padMatches[0], r = pad.receiver!, c = r.beamContactXYXYMm
@@ -686,7 +863,28 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
       momentBasis: 'Exact-resultant point projection; add the explicit absolute line-profile moment-error bound',
       fullWidthDistributionAccepted: false as const, productPrestressShearAndResistanceAccepted: false as const }
   }) : undefined
+  const splitCapComparison = transverseCap && cap && capBeam && splitStage ? {
+    geometry: cap, stock: transverseCap.stock,
+    bridgeStockAlreadyCountedMm: capBeam.spanMm,
+    bridgeStockAlreadyCountedPermanentKn: origins.find(o => o.id === `steel/${capBeam.id}`)!.permanentKn,
+    additionalStockTails: capTails, directTailEntryComparisons,
+    junction: transverseCap.serviceLintelJunction,
+    erection: { basis: splitStage.basis, cases: splitStage.cases.map(c => ({ ...c,
+      signedCoreEdgeMarginMm: (cap.sourceCoreYMm[1] - cap.sourceCoreYMm[0]) / 2 - Math.abs(c.eccentricityMm) })),
+      allSampledGlobalCompressionEquilibriaAvailable: splitStage.allSampledGlobalCompressionEquilibriaAvailable,
+      temporaryRestraintAndLocalContactsAccepted: false as const },
+    basis: 'Separate as-drawn stock counted once. Overlap entries and insufficient tail-core footprint or load spread stay held; ideal bridge reaction locations are force-only comparison cuts, not a coordinated load path.',
+    joinedTransferAccepted: false as const, structuralAcceptance: false as const,
+  } : null
   const obligations = [
+    ...(splitCapComparison?.junction.coplanarServiceLintelEnvelopeOverlap ? [{
+      code: 'STR_SPLIT_CAP_LINTEL_CLASH_HELD', objectId: 'steel/plant-intermediate-bridge', interfaceId: 'plant-intermediate-cap/service-spine-bridge',
+      message: 'Untrimmed cap and lintel envelopes overlap. Keep the separate stock and held entry/seat actions; safe cuts, connection and substituted load path remain unresolved.',
+    }] : []),
+    ...(splitCapComparison && !splitCapComparison.erection.allSampledGlobalCompressionEquilibriaAvailable ? [{
+      code: 'STR_SPLIT_CAP_ERECTION_EQUILIBRIUM_UNAVAILABLE', objectId: 'steel/plant-intermediate-bridge', interfaceId: 'plant-intermediate-cap/erection',
+      message: 'At least one supplied one-sided erection sample needs restraint outside the masonry core; later masonry, grout and finishes do not stabilise that stage.',
+    }] : []),
     ...(envelope ? [{ code: 'STR_UPPER_ENVELOPE_VERTICAL_CONTACT_UNQUALIFIED', objectId: 'FIRST/envelope-core', interfaceId: 'upper-envelope-core-stock',
       message: 'This is a source-derived core-stock budget. Actual wall bases, receiver bedding/camber, wallhead/roof option, finishes and hardware remain unselected; plan location does not qualify the vertical or lower path.' }] : []),
     ...upper.footprintDiagnostics,
@@ -709,6 +907,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     scope: envelope ? 'Nominal source floor and closure envelopes, all INTERNAL gross upper-wall budgets plus disjoint source FIRST enclosure-core additions, physical steel, stair bodies/post and explicit pads. Added profiles preserve force/first moments with bounded beam projection error. No roof/proxy reactions or physical wall-height acceptance.'
       : 'Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.',
     origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit, openingActionSchedule,
+    ...(splitCapComparison ? { splitCapComparison } : {}),
     ...(s.rearEastOpeningVerticalTrial ? { rearEastOpeningVerticalTrial: rearEastOpeningVerticalTrial(g, s.rearEastOpeningVerticalTrial, openingActionSchedule.apertures) } : {}),
     ...(envelope ? { upperEnvelopeCoreStock: envelope, envelopeReceiverPaths: envelopeRoutes, envelopeFloorEntries, envelopeFloorProductDemands } : {}),
     ...(joints.length ? { explicitJointInterfaces: joints.map(j => ({ ...j,

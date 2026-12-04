@@ -16,6 +16,45 @@ const aggregate = (v: readonly Action[]) => ({ permanentKn: v.reduce((n, a) => n
   permanentFirstMomentsKnm: [0, 1].map(axis => v.reduce((n, a) => n + a.permanentKn * a.atXYMm[axis] / 1000, 0)),
   variableFirstMomentsKnm: [0, 1].map(axis => v.reduce((n, a) => n + a.variableKn * a.atXYMm[axis] / 1000, 0)) })
 
+/** Finite co-planar stock envelopes; no actual cap/lintel connection is implied. */
+export function transverseCapLintelIntersection(capExtentXMm: readonly number[], capAxisYMm: number, capWidthMm: number,
+  serviceLintel?: Pick<Beam, 'id' | 'a' | 'b' | 'section'>) {
+  if (capExtentXMm.length !== 2 || ![...capExtentXMm, capAxisYMm, capWidthMm].every(Number.isFinite)
+    || capExtentXMm[1] <= capExtentXMm[0] || capWidthMm <= 0 || serviceLintel && (
+      ![...serviceLintel.a, ...serviceLintel.b, serviceLintel.section.widthMm].every(Number.isFinite)
+      || serviceLintel.a[0] !== serviceLintel.b[0] || serviceLintel.b[1] <= serviceLintel.a[1] || serviceLintel.section.widthMm <= 0)) {
+    throw new TypeError('Invalid transverse cap and service-lintel stock envelope')
+  }
+  const [start, end] = capExtentXMm
+  const envelopeIntersectionXYXYMm = serviceLintel ? [
+    Math.max(start, serviceLintel.a[0] - serviceLintel.section.widthMm / 2),
+    Math.max(capAxisYMm - capWidthMm / 2, serviceLintel.a[1]),
+    Math.min(end, serviceLintel.a[0] + serviceLintel.section.widthMm / 2),
+    Math.min(capAxisYMm + capWidthMm / 2, serviceLintel.b[1]),
+  ] : null
+  const c = envelopeIntersectionXYXYMm
+  return { otherMemberId: serviceLintel?.id ?? null, envelopeIntersectionXYXYMm,
+    coplanarServiceLintelEnvelopeOverlap: c !== null && c[0] < c[2] && c[1] < c[3] }
+}
+
+/** Necessary signed erection equilibrium with the entire cap selfweight and no later stabilisers. */
+export function transverseCapErection(erection: ReturnType<typeof calculateSteelStability>['supportLines'][number],
+  coreWidthMm: number, capSelfKn: number) {
+  if (![coreWidthMm, capSelfKn].every(Number.isFinite) || coreWidthMm <= 0 || capSelfKn <= 0) {
+    throw new TypeError('Expected positive transverse cap erection dimensions and own weight')
+  }
+  const cases = [erection.placementChallenge.negativeFirst, erection.placementChallenge.positiveFirst].map(p => {
+    const forceKn = p.reactionKn + capSelfKn, eccentricityMm = forceKn ? p.torqueKnm * 1000 / forceKn : 0
+    return { pieces: p.pieces, floorReactionKn: p.reactionKn, completeCapSelfweightKn: capSelfKn,
+      forceKn, torqueKnm: p.torqueKnm, eccentricityMm,
+      compressionOnlyGlobalEquilibriumAvailable: forceKn === 0 || Math.abs(eccentricityMm) < coreWidthMm / 2 }
+  })
+  return { basis: 'Supplied signed body-position endpoints and one-sided subsets. Entire cap own weight is included, even across its local arch. Upper walls, finishes, site grout and imposed load provide no erection stabilisation. Global equilibrium is a necessary condition only; passing is not a local bed or installed restraint design.',
+    sourceEnvelope: erection, cases,
+    allSampledGlobalCompressionEquilibriaAvailable: cases.every(v => v.compressionOnlyGlobalEquilibriumAvailable),
+    temporaryRestraintAndLocalContactsAccepted: false as const }
+}
+
 /** Complete short cap stock with one finite bridge; vertical gravity and necessary erection equilibrium only. */
 export function calculateTransverseCapBoundary(g: SteelPrecastGeometry, s: SteelPrecastSettings,
   floor: ReturnType<typeof calculatePrecastFloor>, beams: readonly Beam[], stability: ReturnType<typeof calculateSteelStability>,
@@ -50,24 +89,12 @@ export function calculateTransverseCapBoundary(g: SteelPrecastGeometry, s: Steel
   const unresolvedBridgeTransverseCoupleKnm = { permanent: bridgeApplied.permanentFirstMomentsKnm[1] - bridgeDelivered.permanentFirstMomentsKnm[1],
     variable: bridgeApplied.variableFirstMomentsKnm[1] - bridgeDelivered.variableFirstMomentsKnm[1] }
   const capSelfKn = steelKnM * (end - start) / 1000
-  const erectionCases = [erection.placementChallenge.negativeFirst, erection.placementChallenge.positiveFirst].map(p => {
-    const forceKn = p.reactionKn + capSelfKn, eccentricityMm = forceKn ? p.torqueKnm * 1000 / forceKn : 0
-    return { pieces: p.pieces, floorReactionKn: p.reactionKn, completeCapSelfweightKn: capSelfKn,
-      forceKn, torqueKnm: p.torqueKnm, eccentricityMm,
-      compressionOnlyGlobalEquilibriumAvailable: forceKn === 0 || Math.abs(eccentricityMm) < widthMm / 2 }
-  })
   const padIntervals = [[cutA, opening[0]], [opening[1], cutB]]
   const finitePierGeometryScreen = start <= cutA && cutA < opening[0] && opening[0] < opening[1] && opening[1] < cutB && cutB <= end
     && padIntervals.every(p => p[1] - p[0] >= s.padstoneLengthMm && p[0] >= Math.min(wall.a[0], wall.b[0]) && p[1] <= Math.max(wall.a[0], wall.b[0]))
-  const serviceLintel = beams.find(b => b.id === 'service-spine-bridge')
-  const envelopeIntersection = serviceLintel ? [
-    Math.max(start, serviceLintel.a[0] - serviceLintel.section.widthMm / 2),
-    Math.max(cap.atMm - s.sections.floor.widthMm / 2, serviceLintel.a[1]),
-    Math.min(end, serviceLintel.a[0] + serviceLintel.section.widthMm / 2),
-    Math.min(cap.atMm + s.sections.floor.widthMm / 2, serviceLintel.b[1]),
-  ] : null
-  const coplanarServiceLintelEnvelopeOverlap = envelopeIntersection !== null
-    && envelopeIntersection[0] < envelopeIntersection[2] && envelopeIntersection[1] < envelopeIntersection[3]
+  const junction = transverseCapLintelIntersection(cap.extentMm, cap.atMm, s.sections.floor.widthMm,
+    beams.find(b => b.id === 'service-spine-bridge'))
+  const { coplanarServiceLintelEnvelopeOverlap } = junction
   return { schema: 'str-transverse-cap-boundary/1' as const,
     scope: 'Complete short UC stock, actual floor and gross upper wall on its axis extent. Local finite arch bridge plus direct remainder. Concrete pad mass, lower masonry/arch strength, lateral restraint, ties, room/fire/service junctions and whole house are unqualified.',
     geometry: { capExtentXMm: cap.extentMm, axisYMm: cap.atMm, sourceCoreYMm: wall.core, archXMm: opening,
@@ -75,8 +102,7 @@ export function calculateTransverseCapBoundary(g: SteelPrecastGeometry, s: Steel
       finiteBearingTerritoriesXMm: padIntervals, finitePierGeometryScreen,
       receivingWallAndArchCrownAccepted: false as const },
     stock: { lengthMm: end - start, massKg: (end - start) / 1000 * s.sections.floor.massKgM, permanentKn: capSelfKn },
-    serviceLintelJunction: { otherMemberId: serviceLintel?.id ?? null, envelopeIntersectionXYXYMm: envelopeIntersection,
-      coplanarServiceLintelEnvelopeOverlap,
+    serviceLintelJunction: { ...junction,
       basis: 'Untrimmed short cap and retained local service lintel use the same top-bearing datum. These are section envelopes; no cope, level offset, bolted joint, actual contact or transferred force has been selected.',
       gravityBranchesAreUnjoinedAtThisCrossing: coplanarServiceLintelEnvelopeOverlap,
       actualConnectionAndLoadRedistributionAccepted: false as const },
@@ -86,9 +112,6 @@ export function calculateTransverseCapBoundary(g: SteelPrecastGeometry, s: Steel
     unresolvedBridgeTransverseCoupleKnm,
     permanentFirstMomentResidualKnm: delivered.permanentFirstMomentsKnm.map((v, i) => v + (i === 1 ? unresolvedBridgeTransverseCoupleKnm.permanent : 0) - applied.permanentFirstMomentsKnm[i]),
     variableFirstMomentResidualKnm: delivered.variableFirstMomentsKnm.map((v, i) => v + (i === 1 ? unresolvedBridgeTransverseCoupleKnm.variable : 0) - applied.variableFirstMomentsKnm[i]),
-    erection: { basis: 'Supplied signed body-position endpoints and one-sided subsets. Entire cap own weight is included, even across its local arch. Upper walls, finishes, site grout and imposed load provide no erection stabilisation. Global equilibrium is a necessary condition only; passing is not a local bed or installed restraint design.',
-      sourceEnvelope: erection, cases: erectionCases,
-      allSampledGlobalCompressionEquilibriaAvailable: erectionCases.every(v => v.compressionOnlyGlobalEquilibriumAvailable),
-      temporaryRestraintAndLocalContactsAccepted: false as const },
+    erection: transverseCapErection(erection, widthMm, capSelfKn),
     structuralAcceptance: false as const }
 }

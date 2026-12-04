@@ -1511,7 +1511,97 @@
       }
     ]
   },
-  "knownReceiverContactDemands": [],
+  "knownReceiverContactDemands": [
+    {
+      "id": "rear-common",
+      "candidatePadXYXYMm": [
+        2756.5700556888255,
+        8782.5,
+        3056.5700556888255,
+        8922.5
+      ],
+      "placementBasis": "Retained component-reaction-derived candidate pad placement; not adopted from known-load demand",
+      "contacts": [
+        {
+          "memberId": "rear-wet",
+          "end": 0,
+          "atXYMm": [
+            2902.5,
+            8852.5
+          ],
+          "permanentKn": 60.223191227415604,
+          "variableKn": 5.69989058586441,
+          "planContactContained": true
+        },
+        {
+          "memberId": "stair-east-north",
+          "end": 1,
+          "atXYMm": [
+            2942.5,
+            8852.5
+          ],
+          "permanentKn": 3.336609573034364,
+          "variableKn": 1.1228460637034963,
+          "planContactContained": true
+        }
+      ],
+      "permanentKn": 63.55980080044997,
+      "variableKn": 6.822736649567906,
+      "permanentFirstMomentsKnm": [
+        184.61578620622743,
+        562.6631365859834
+      ],
+      "variableFirstMomentsKnm": [
+        19.84790696791899,
+        60.39827619029989
+      ],
+      "forceOnlyJointComparison": false,
+      "interfaceCouplesIncluded": false,
+      "knownIncludedLoadsOnly": true,
+      "completePadUnderfaceDemand": false,
+      "padSelfweightIncluded": false,
+      "receiverResistanceAccepted": false
+    },
+    {
+      "id": "stair-south",
+      "candidatePadXYXYMm": [
+        2817.5,
+        2580,
+        3117.5,
+        2720
+      ],
+      "placementBasis": "Existing shifted candidate pad at the actual source-wall end",
+      "contacts": [
+        {
+          "memberId": "stair-east-south",
+          "end": 0,
+          "atXYMm": [
+            2942.5,
+            2650
+          ],
+          "permanentKn": 44.945959809441774,
+          "variableKn": 10.745590506434993,
+          "planContactContained": true
+        }
+      ],
+      "permanentKn": 44.945959809441774,
+      "variableKn": 10.745590506434993,
+      "permanentFirstMomentsKnm": [
+        132.2534867392824,
+        119.1067934950207
+      ],
+      "variableFirstMomentsKnm": [
+        31.618900065184967,
+        28.47581484205273
+      ],
+      "forceOnlyJointComparison": false,
+      "interfaceCouplesIncluded": false,
+      "knownIncludedLoadsOnly": true,
+      "completePadUnderfaceDemand": false,
+      "padSelfweightIncluded": false,
+      "receiverResistanceAccepted": false
+    }
+  ],
   "beams": [
     {
       "floorTributaryMm": 0,
@@ -5047,8 +5137,391 @@
   },
   "rearEndPlate": null,
   "wholeFloorGravity": {
-    "status": "unsupported",
-    "diagnostic": "Whole-floor boundary currently supports the long-NS masonry-spine arrangement only",
+    "schema": "str-whole-floor-known-gravity-boundary/1",
+    "status": "computed-boundary-ledger",
+    "scope": "Nominal source floor and closure envelopes, all source INTERNAL gross upper-wall budgets, physical steel, stair bodies/post and explicitly supplied pads. Every root counted once. Generic wall/roof beam challenges and RC/native reactions are not imported.",
+    "source": {
+      "permanentKn": 1143.1660194750364,
+      "variableKn": 218.28098142000007,
+      "permanentFirstMomentsKnm": [
+        7159.840889430788,
+        6988.433475585235
+      ],
+      "variableFirstMomentsKnm": [
+        1267.97334300471,
+        1356.9751270333009
+      ]
+    },
+    "maximumAbsoluteResidualKnOrKnm": 1.1368683772161603e-13,
+    "fullLedgerSemanticSha256": "af86b6d6bf3492c7966fbdace0653eec27fb2180e2cc474ee8e0d22415eeac09",
+    "originCount": 182,
+    "terminalCutCount": 584,
+    "unresolvedReceiverIds": [
+      "unjoined-cap-lintel-overlap/service-spine-bridge",
+      "unjoined-cap-lintel-overlap/plant-intermediate-bridge",
+      "plant-intermediate-cap-tail/held-outside-core",
+      "plant-intermediate-cap-tail/held-unresolved-distribution",
+      "unjoined-cap-lintel-overlap/plant-intermediate-cap-tail",
+      "internal-wall/bath-north/unassigned-junction",
+      "internal-wall/rear-wet-east/unassigned-junction",
+      "service-spine-bridge/ideal-end-1-seat-held-at-cap-clash",
+      "plant-intermediate-bridge/ideal-west-seat-held"
+    ],
+    "splitCapComparison": {
+      "geometry": {
+        "capExtentXMm": [
+          9300,
+          11661.6
+        ],
+        "axisYMm": 3700,
+        "sourceCoreYMm": [
+          3630,
+          3770
+        ],
+        "archXMm": [
+          9650,
+          10925
+        ],
+        "bridgePhysicalCutsXMm": [
+          9350,
+          11225
+        ],
+        "bridgeReactionCentresXMm": [
+          9500,
+          11075
+        ],
+        "finiteBearingTerritoriesXMm": [
+          [
+            9350,
+            9650
+          ],
+          [
+            10925,
+            11225
+          ]
+        ],
+        "finitePierGeometryScreen": true,
+        "receivingWallAndArchCrownAccepted": false
+      },
+      "stock": {
+        "lengthMm": 2361.6000000000004,
+        "massKg": 172.63296,
+        "permanentKn": 1.6935293376000002
+      },
+      "bridgeStockAlreadyCountedMm": 1875,
+      "bridgeStockAlreadyCountedPermanentKn": 1.344583125,
+      "additionalStockTails": [
+        {
+          "originId": "steel/plant-intermediate-cap-west-tail",
+          "extentXMm": [
+            9300,
+            9350
+          ],
+          "permanentKn": 0.03585554999999999
+        },
+        {
+          "originId": "steel/plant-intermediate-cap-east-tail",
+          "extentXMm": [
+            11225,
+            11661.6
+          ],
+          "permanentKn": 0.3130906626000003
+        }
+      ],
+      "directTailEntryComparisons": [
+        {
+          "originId": "floor/east-south/P2",
+          "extentXMm": [
+            11225,
+            11656.6
+          ],
+          "atXYMm": [
+            11440.8,
+            3631.35
+          ],
+          "nominalFactoryBearingStripYMm": [
+            3572.7,
+            3690
+          ],
+          "nominalFactoryStripWithinSourceCore": false,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-outside-core",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "floor/east-plant-bath/P2",
+          "extentXMm": [
+            11225,
+            11656.6
+          ],
+          "atXYMm": [
+            11440.8,
+            3768.65
+          ],
+          "nominalFactoryBearingStripYMm": [
+            3710,
+            3827.3
+          ],
+          "nominalFactoryStripWithinSourceCore": false,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-outside-core",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "floor/closure-57",
+          "extentXMm": [
+            11656.6,
+            11661.6
+          ],
+          "atXYMm": [
+            11659.1,
+            3631.35
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-unresolved-distribution",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "floor/closure-58",
+          "extentXMm": [
+            11656.6,
+            11661.6
+          ],
+          "atXYMm": [
+            11659.1,
+            3768.65
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-unresolved-distribution",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "floor/closure-87",
+          "extentXMm": [
+            9330,
+            9350
+          ],
+          "atXYMm": [
+            9340,
+            3631.35
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-at-clash",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "floor/closure-88",
+          "extentXMm": [
+            9330,
+            9350
+          ],
+          "atXYMm": [
+            9340,
+            3700
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-at-clash",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "floor/closure-88",
+          "extentXMm": [
+            11225,
+            11661.6
+          ],
+          "atXYMm": [
+            11443.3,
+            3700
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-unresolved-distribution",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "floor/closure-89",
+          "extentXMm": [
+            9330,
+            9350
+          ],
+          "atXYMm": [
+            9340,
+            3768.65
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-at-clash",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "internal-wall/bed3-L-north",
+          "extentXMm": [
+            9300,
+            9350
+          ],
+          "atXYMm": [
+            9325,
+            3701.400473933649
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": [
+            3630,
+            3770
+          ],
+          "directUpperWallCoreWithinReceiver": true,
+          "disposition": "held-at-clash",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "internal-wall/bed3-L-north",
+          "extentXMm": [
+            11225,
+            11661.6
+          ],
+          "atXYMm": [
+            11443.3,
+            3701.400473933649
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": [
+            3630,
+            3770
+          ],
+          "directUpperWallCoreWithinReceiver": true,
+          "disposition": "held-unresolved-distribution",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "steel/plant-intermediate-cap-west-tail",
+          "extentXMm": [
+            9300,
+            9350
+          ],
+          "atXYMm": [
+            9325,
+            3700
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "held-at-clash",
+          "actualContactOrLoadSpreadAccepted": false
+        },
+        {
+          "originId": "steel/plant-intermediate-cap-east-tail",
+          "extentXMm": [
+            11225,
+            11661.6
+          ],
+          "atXYMm": [
+            11443.3,
+            3700
+          ],
+          "nominalFactoryBearingStripYMm": null,
+          "nominalFactoryStripWithinSourceCore": null,
+          "directUpperWallCoreYMm": null,
+          "directUpperWallCoreWithinReceiver": null,
+          "disposition": "nominal-plan-cut",
+          "actualContactOrLoadSpreadAccepted": false
+        }
+      ],
+      "junction": {
+        "otherMemberId": "service-spine-bridge",
+        "envelopeIntersectionXYXYMm": [
+          9300,
+          3572.7,
+          9427.3,
+          3827.3
+        ],
+        "coplanarServiceLintelEnvelopeOverlap": true,
+        "basis": "Untrimmed short cap and retained local service lintel use the same top-bearing datum. These are section envelopes; no cope, level offset, bolted joint, actual contact or transferred force has been selected.",
+        "gravityBranchesAreUnjoinedAtThisCrossing": true,
+        "actualConnectionAndLoadRedistributionAccepted": false
+      },
+      "erection": {
+        "basis": "Supplied signed body-position endpoints and one-sided subsets. Entire cap own weight is included, even across its local arch. Upper walls, finishes, site grout and imposed load provide no erection stabilisation. Global equilibrium is a necessary condition only; passing is not a local bed or installed restraint design.",
+        "cases": [
+          {
+            "pieces": [
+              {
+                "partId": "east-south/P1",
+                "shiftMm": -25,
+                "reactionKn": 6.217086854956769,
+                "eccentricityMm": -81.15000000000009,
+                "torqueKnm": -0.5045165982797423
+              },
+              {
+                "partId": "east-south/P2",
+                "shiftMm": -25,
+                "reactionKn": 5.650757262454826,
+                "eccentricityMm": -81.15000000000009,
+                "torqueKnm": -0.45855895184820966
+              }
+            ],
+            "floorReactionKn": 11.867844117411595,
+            "completeCapSelfweightKn": 1.6935293376000002,
+            "forceKn": 13.561373455011594,
+            "torqueKnm": -0.963075550127952,
+            "eccentricityMm": -71.0160776357094,
+            "compressionOnlyGlobalEquilibriumAvailable": false,
+            "signedCoreEdgeMarginMm": -1.0160776357093937
+          },
+          {
+            "pieces": [
+              {
+                "partId": "east-plant-bath/P1",
+                "shiftMm": 25,
+                "reactionKn": 5.0795661047057505,
+                "eccentricityMm": 81.15000000000009,
+                "torqueKnm": 0.4122067893968721
+              },
+              {
+                "partId": "east-plant-bath/P2",
+                "shiftMm": 25,
+                "reactionKn": 4.616856049453565,
+                "eccentricityMm": 81.15000000000009,
+                "torqueKnm": 0.37465786841315724
+              }
+            ],
+            "floorReactionKn": 9.696422154159315,
+            "completeCapSelfweightKn": 1.6935293376000002,
+            "forceKn": 11.389951491759316,
+            "torqueKnm": 0.7868646578100293,
+            "eccentricityMm": 69.08410965396382,
+            "compressionOnlyGlobalEquilibriumAvailable": true,
+            "signedCoreEdgeMarginMm": 0.9158903460361785
+          }
+        ],
+        "allSampledGlobalCompressionEquilibriaAvailable": false,
+        "temporaryRestraintAndLocalContactsAccepted": false
+      },
+      "basis": "Separate as-drawn stock counted once. Overlap entries and insufficient tail-core footprint or load spread stay held; ideal bridge reaction locations are force-only comparison cuts, not a coordinated load path.",
+      "joinedTransferAccepted": false,
+      "structuralAcceptance": false
+    },
+    "completeHouseInventory": false,
+    "completeSignedLoadEnvelope": false,
     "completeHouseProof": false
   },
   "precastFloor": {
@@ -37227,8 +37700,8 @@
   "groundCut": null,
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "63e719d77c12b59f942f0b46cdf5772d9f59f8c6a3e8fbd163dc83d131945fe9",
-    "caseDigest": "48c0f6beab266f3bce7e601402da97c35b5092922c952689faa8d43c07a43445",
+    "bindingDigest": "7033092a2b43646902a7c1deecd1b9fa55c8eebd96f6d354be284e659f9014e0",
+    "caseDigest": "adb9b29850aaf407f67094e58d331e5089c77235c28d73163ed704734b35b4d4",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -37261,7 +37734,7 @@
       "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
       "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
       "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
-      "compiler/reference-house/current-design/steel-precast-kernel.ts": "027b4aa1cbc180ad5c8723a92a0645604cea2d72",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "b52c3fcf1644add337c2f9bd32a9a48a7ec3f92a",
       "compiler/reference-house/current-design/structural-steel-precast.ts": "5c1a1c26e66ffdcd6e49a1780792b3cf489b8ec4",
       "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
       "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
@@ -37271,7 +37744,7 @@
       "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
       "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
       "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
-      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "f97a658306d9b5d699277b9a7591c6f569a476ef",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "0d9fca6c2ec7725bc2f0292f3db1e20102aa6d07",
       "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
       "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
       "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
@@ -37279,7 +37752,646 @@
       "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
       "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
-      "compiler/reference-house/current-design/transverse-cap-kernel.ts": "7c69d634080c6647419663bf10bb6f10c226cb6b"
+      "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+    }
+  },
+  "matchedKnownGravityComparison": {
+    "settings": {
+      "schema": "str-steel-precast-settings/10",
+      "caseId": "rear-endplate-upper-envelope-core-budget",
+      "portalBearing": {
+        "schema": "str-portal-bearing-settings/1",
+        "support": "masonry-padstones",
+        "wallCoreMm": 327.5,
+        "requiredNominalBeamBearingMm": 150,
+        "padstoneWidthMm": 200,
+        "padstoneLengthMm": 300,
+        "padstoneDepthMm": 200
+      },
+      "firstFflMm": 3800,
+      "groundCeilingMm": 3100,
+      "plankDepthMm": 200,
+      "plankSelfWeightKnM2": 3.1,
+      "finishDepthMm": 80,
+      "finishLoadKnM2": 2.1,
+      "camberReserveMm": 25,
+      "settingReserveMm": 25,
+      "bearingBedMm": 10,
+      "soffitReserveMm": 70,
+      "fireSideMm": 25,
+      "portalPlacement": "beside-planks",
+      "nominalSteelBearingMm": 75,
+      "opposedJointMm": 20,
+      "bearingToleranceEachMm": 25,
+      "steelYieldMpa": 275,
+      "steelEMpa": 210000,
+      "permanentFactor": 1.35,
+      "variableFactor": 1.5,
+      "imposedLoadKnM2": 2,
+      "deflectionRatio": 360,
+      "masonryWeightKnM3": 22,
+      "plasterWeightKnM3": 20,
+      "upperWallHeightMm": 3100,
+      "plasterEachMm": 27,
+      "roofPermanentChallengeKnM2": 3,
+      "roofVariableChallengeKnM2": 1.5,
+      "stairBeamOffsetFromVoidMm": 125,
+      "padstoneLengthMm": 300,
+      "padstoneWidthMm": 140,
+      "minimumArchClearanceMm": 25,
+      "sections": {
+        "floor": {
+          "id": "254x254x73 UC",
+          "depthMm": 254.1,
+          "widthMm": 254.6,
+          "massKgM": 73.1,
+          "ixxCm4": 11643,
+          "iyyCm4": 3910,
+          "webThicknessMm": 8.6,
+          "flangeThicknessMm": 14.2,
+          "rootRadiusMm": 20,
+          "plasticModulusCm3": 1014,
+          "warpingDm6": 0.563,
+          "torsionCm4": 66.1,
+          "areaCm2": 95.2
+        },
+        "edge": {
+          "id": "254x146x43 UB",
+          "depthMm": 259.6,
+          "widthMm": 147.3,
+          "massKgM": 43,
+          "ixxCm4": 6544,
+          "iyyCm4": 677,
+          "webThicknessMm": 7.2,
+          "flangeThicknessMm": 12.7,
+          "rootRadiusMm": 7.6,
+          "plasticModulusCm3": 566,
+          "warpingDm6": 0.103,
+          "torsionCm4": 23.9,
+          "areaCm2": 54.8
+        },
+        "portal": {
+          "id": "203x203x60 UC",
+          "depthMm": 209.6,
+          "widthMm": 205.8,
+          "massKgM": 60,
+          "ixxCm4": 6162,
+          "iyyCm4": 2065,
+          "webThicknessMm": 9.4,
+          "flangeThicknessMm": 14.2,
+          "rootRadiusMm": 12.7,
+          "plasticModulusCm3": 660,
+          "warpingDm6": 0.197,
+          "torsionCm4": 49.1,
+          "areaCm2": 76.9
+        },
+        "sill": {
+          "id": "152x89x16 UB",
+          "depthMm": 152.4,
+          "widthMm": 88.7,
+          "massKgM": 16,
+          "ixxCm4": 834,
+          "iyyCm4": 90,
+          "webThicknessMm": 4.5,
+          "flangeThicknessMm": 7.7,
+          "rootRadiusMm": 7.6,
+          "plasticModulusCm3": 123,
+          "warpingDm6": 0.0047,
+          "torsionCm4": 3.56,
+          "areaCm2": 20.3
+        },
+        "lintel": {
+          "id": "203x102x23 UB",
+          "depthMm": 203.2,
+          "widthMm": 101.8,
+          "massKgM": 23.1,
+          "ixxCm4": 2105,
+          "iyyCm4": 164,
+          "webThicknessMm": 5.4,
+          "flangeThicknessMm": 9.3,
+          "rootRadiusMm": 7.6,
+          "plasticModulusCm3": 234,
+          "warpingDm6": 0.0154,
+          "torsionCm4": 7.02,
+          "areaCm2": 29.4
+        }
+      },
+      "stairConstruction": {
+        "waistNormalMm": 170,
+        "landingDepthMm": 200,
+        "concreteWeightKnM3": 25,
+        "flightFinishKnM2": 0.9,
+        "landingFinishKnM2": 0.5,
+        "imposedKnM2": 3,
+        "finishDepthMm": 25,
+        "endBlockLengthMm": 300,
+        "postWidthMm": 150,
+        "postMassKgM": 28.1,
+        "postAreaCm2": 35.8,
+        "postIxxCm4": 1223
+      },
+      "bathReceiver": "pier-lintel",
+      "layout": {
+        "schema": "str-precast-layout-settings/1",
+        "moduleWidthMm": 1200,
+        "jointMm": 10,
+        "minimumHollowcoreWidthMm": 600,
+        "minimumHollowcoreLengthMm": 1000,
+        "nominalMasonryBearingMm": 100,
+        "solidConcreteWeightKnM3": 25,
+        "useWideEntranceBeams": true,
+        "steelSideClearanceMm": 25
+      },
+      "stability": {
+        "schema": "str-steel-stability-settings/1",
+        "shearModulusMpa": 81000,
+        "crossSectionResistanceFactor": 1,
+        "memberResistanceFactor": 1
+      },
+      "stairWestBearing": {
+        "schema": "str-stair-west-bearing-settings/1",
+        "support": "masonry-padstone",
+        "coldFaceEndAllowanceMm": 25,
+        "requiredNominalBeamBearingMm": 100,
+        "requiredRemainingBeamBearingMm": 75,
+        "padstoneLengthMm": 400,
+        "padstoneDepthMm": 200
+      },
+      "serviceSpineSupport": "masonry-ns-east-split",
+      "bathWestPad": {
+        "lengthMm": 400,
+        "depthMm": 200,
+        "requiredNominalBearingMm": 100,
+        "requiredRemainingBearingMm": 75
+      },
+      "groundCut": null,
+      "upperWallEdits": {
+        "schema": "str-occupied-upper-wall-edits/1",
+        "units": "mm",
+        "walls": [
+          {
+            "id": "FIRST/bath-north",
+            "fromMm": [
+              9300,
+              6500
+            ],
+            "toMm": [
+              11737.5,
+              6500
+            ]
+          },
+          {
+            "id": "FIRST/rear-wet-east",
+            "fromMm": [
+              2902.5,
+              8852.5
+            ],
+            "toMm": [
+              2902.5,
+              11737.5
+            ]
+          }
+        ]
+      },
+      "rearEndPlate": {
+        "schema": "str-rear-endplate-settings/1",
+        "plateThicknessMm": 10,
+        "plateWidthMm": 260,
+        "parentPlateWidthMm": 320,
+        "parentSeatLengthMm": 120,
+        "plateHeightMm": 259.6,
+        "steelDensityKgM3": 7850,
+        "holeDiameterMm": 22,
+        "boltColumnOffsetsMm": [
+          -90,
+          50
+        ],
+        "boltRowsBelowTopMm": [
+          80,
+          180
+        ],
+        "requiredHoleEdgeMm": 20,
+        "requiredToolRadiusMm": 20,
+        "requiredHoleClearSpacingMm": 25,
+        "requiredRemainingSeatMm": 75
+      },
+      "upperEnvelopeCore": {
+        "schema": "str-upper-envelope-core-choice/1",
+        "maximumSliceMm": 50
+      }
+    },
+    "onlyChangedAuthorChoice": "serviceSpineSupport: masonry-ns-east → masonry-ns-east-split",
+    "basis": "Actual bound common /10 settings with 25 mm camber, upper-wall edits, rear joint and envelope cores. Recompile each selection for all cuts, loads and held couples.",
+    "longLedgerSemanticSha256": "2a98ae9bcc1e4351d9f1de287ff8e31e0298c2334109890509313df9f7aa85ea",
+    "longSource": {
+      "permanentKn": 1561.859411858215,
+      "variableKn": 218.26061342000003,
+      "permanentFirstMomentsKnm": [
+        9643.49365437787,
+        9538.119162409776
+      ],
+      "variableFirstMomentsKnm": [
+        1267.7829022047094,
+        1356.899765433301
+      ]
+    },
+    "split": {
+      "schema": "str-whole-floor-known-gravity-boundary/1",
+      "status": "computed-boundary-ledger",
+      "scope": "Nominal source floor and closure envelopes, all INTERNAL gross upper-wall budgets plus disjoint source FIRST enclosure-core additions, physical steel, stair bodies/post and explicit pads. Added profiles preserve force/first moments with bounded beam projection error. No roof/proxy reactions or physical wall-height acceptance.",
+      "source": {
+        "permanentKn": 1563.7115683958148,
+        "variableKn": 218.28098142000007,
+        "permanentFirstMomentsKnm": [
+          9662.826973172027,
+          9544.972141598893
+        ],
+        "variableFirstMomentsKnm": [
+          1267.97334300471,
+          1356.9751270333009
+        ]
+      },
+      "maximumAbsoluteResidualKnOrKnm": 1.1368683772161603e-12,
+      "fullLedgerSemanticSha256": "13d76d55bd7ceb8bda30f7f52c8842e9b50722f9f6bcf40fa6c2f8a9e85ecf18",
+      "originCount": 192,
+      "terminalCutCount": 7861,
+      "unresolvedReceiverIds": [
+        "unjoined-cap-lintel-overlap/service-spine-bridge",
+        "unjoined-cap-lintel-overlap/plant-intermediate-bridge",
+        "plant-intermediate-cap-tail/held-outside-core",
+        "plant-intermediate-cap-tail/held-unresolved-distribution",
+        "unjoined-cap-lintel-overlap/plant-intermediate-cap-tail",
+        "service-spine-bridge/ideal-end-1-seat-held-at-cap-clash",
+        "plant-intermediate-bridge/ideal-west-seat-held"
+      ],
+      "splitCapComparison": {
+        "geometry": {
+          "capExtentXMm": [
+            9300,
+            11661.6
+          ],
+          "axisYMm": 3700,
+          "sourceCoreYMm": [
+            3630,
+            3770
+          ],
+          "archXMm": [
+            9650,
+            10925
+          ],
+          "bridgePhysicalCutsXMm": [
+            9350,
+            11225
+          ],
+          "bridgeReactionCentresXMm": [
+            9500,
+            11075
+          ],
+          "finiteBearingTerritoriesXMm": [
+            [
+              9350,
+              9650
+            ],
+            [
+              10925,
+              11225
+            ]
+          ],
+          "finitePierGeometryScreen": true,
+          "receivingWallAndArchCrownAccepted": false
+        },
+        "stock": {
+          "lengthMm": 2361.6000000000004,
+          "massKg": 172.63296,
+          "permanentKn": 1.6935293376000002
+        },
+        "bridgeStockAlreadyCountedMm": 1875,
+        "bridgeStockAlreadyCountedPermanentKn": 1.344583125,
+        "additionalStockTails": [
+          {
+            "originId": "steel/plant-intermediate-cap-west-tail",
+            "extentXMm": [
+              9300,
+              9350
+            ],
+            "permanentKn": 0.03585554999999999
+          },
+          {
+            "originId": "steel/plant-intermediate-cap-east-tail",
+            "extentXMm": [
+              11225,
+              11661.6
+            ],
+            "permanentKn": 0.3130906626000003
+          }
+        ],
+        "directTailEntryComparisons": [
+          {
+            "originId": "floor/east-south/P2",
+            "extentXMm": [
+              11225,
+              11656.6
+            ],
+            "atXYMm": [
+              11440.8,
+              3631.35
+            ],
+            "nominalFactoryBearingStripYMm": [
+              3572.7,
+              3690
+            ],
+            "nominalFactoryStripWithinSourceCore": false,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-outside-core",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "floor/east-plant-bath/P2",
+            "extentXMm": [
+              11225,
+              11656.6
+            ],
+            "atXYMm": [
+              11440.8,
+              3768.65
+            ],
+            "nominalFactoryBearingStripYMm": [
+              3710,
+              3827.3
+            ],
+            "nominalFactoryStripWithinSourceCore": false,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-outside-core",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "floor/closure-57",
+            "extentXMm": [
+              11656.6,
+              11661.6
+            ],
+            "atXYMm": [
+              11659.1,
+              3631.35
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-unresolved-distribution",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "floor/closure-58",
+            "extentXMm": [
+              11656.6,
+              11661.6
+            ],
+            "atXYMm": [
+              11659.1,
+              3768.65
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-unresolved-distribution",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "floor/closure-87",
+            "extentXMm": [
+              9330,
+              9350
+            ],
+            "atXYMm": [
+              9340,
+              3631.35
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-at-clash",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "floor/closure-88",
+            "extentXMm": [
+              9330,
+              9350
+            ],
+            "atXYMm": [
+              9340,
+              3700
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-at-clash",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "floor/closure-88",
+            "extentXMm": [
+              11225,
+              11661.6
+            ],
+            "atXYMm": [
+              11443.3,
+              3700
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-unresolved-distribution",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "floor/closure-89",
+            "extentXMm": [
+              9330,
+              9350
+            ],
+            "atXYMm": [
+              9340,
+              3768.65
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-at-clash",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "internal-wall/bed3-L-north",
+            "extentXMm": [
+              9300,
+              9350
+            ],
+            "atXYMm": [
+              9325,
+              3701.400473933649
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": [
+              3630,
+              3770
+            ],
+            "directUpperWallCoreWithinReceiver": true,
+            "disposition": "held-at-clash",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "internal-wall/bed3-L-north",
+            "extentXMm": [
+              11225,
+              11661.6
+            ],
+            "atXYMm": [
+              11443.3,
+              3701.400473933649
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": [
+              3630,
+              3770
+            ],
+            "directUpperWallCoreWithinReceiver": true,
+            "disposition": "held-unresolved-distribution",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "steel/plant-intermediate-cap-west-tail",
+            "extentXMm": [
+              9300,
+              9350
+            ],
+            "atXYMm": [
+              9325,
+              3700
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "held-at-clash",
+            "actualContactOrLoadSpreadAccepted": false
+          },
+          {
+            "originId": "steel/plant-intermediate-cap-east-tail",
+            "extentXMm": [
+              11225,
+              11661.6
+            ],
+            "atXYMm": [
+              11443.3,
+              3700
+            ],
+            "nominalFactoryBearingStripYMm": null,
+            "nominalFactoryStripWithinSourceCore": null,
+            "directUpperWallCoreYMm": null,
+            "directUpperWallCoreWithinReceiver": null,
+            "disposition": "nominal-plan-cut",
+            "actualContactOrLoadSpreadAccepted": false
+          }
+        ],
+        "junction": {
+          "otherMemberId": "service-spine-bridge",
+          "envelopeIntersectionXYXYMm": [
+            9300,
+            3572.7,
+            9427.3,
+            3827.3
+          ],
+          "coplanarServiceLintelEnvelopeOverlap": true,
+          "basis": "Untrimmed short cap and retained local service lintel use the same top-bearing datum. These are section envelopes; no cope, level offset, bolted joint, actual contact or transferred force has been selected.",
+          "gravityBranchesAreUnjoinedAtThisCrossing": true,
+          "actualConnectionAndLoadRedistributionAccepted": false
+        },
+        "erection": {
+          "basis": "Supplied signed body-position endpoints and one-sided subsets. Entire cap own weight is included, even across its local arch. Upper walls, finishes, site grout and imposed load provide no erection stabilisation. Global equilibrium is a necessary condition only; passing is not a local bed or installed restraint design.",
+          "cases": [
+            {
+              "pieces": [
+                {
+                  "partId": "east-south/P1",
+                  "shiftMm": -25,
+                  "reactionKn": 6.217086854956769,
+                  "eccentricityMm": -81.15000000000009,
+                  "torqueKnm": -0.5045165982797423
+                },
+                {
+                  "partId": "east-south/P2",
+                  "shiftMm": -25,
+                  "reactionKn": 5.650757262454826,
+                  "eccentricityMm": -81.15000000000009,
+                  "torqueKnm": -0.45855895184820966
+                }
+              ],
+              "floorReactionKn": 11.867844117411595,
+              "completeCapSelfweightKn": 1.6935293376000002,
+              "forceKn": 13.561373455011594,
+              "torqueKnm": -0.963075550127952,
+              "eccentricityMm": -71.0160776357094,
+              "compressionOnlyGlobalEquilibriumAvailable": false,
+              "signedCoreEdgeMarginMm": -1.0160776357093937
+            },
+            {
+              "pieces": [
+                {
+                  "partId": "east-plant-bath/P1",
+                  "shiftMm": 25,
+                  "reactionKn": 5.0795661047057505,
+                  "eccentricityMm": 81.15000000000009,
+                  "torqueKnm": 0.4122067893968721
+                },
+                {
+                  "partId": "east-plant-bath/P2",
+                  "shiftMm": 25,
+                  "reactionKn": 4.616856049453565,
+                  "eccentricityMm": 81.15000000000009,
+                  "torqueKnm": 0.37465786841315724
+                }
+              ],
+              "floorReactionKn": 9.696422154159315,
+              "completeCapSelfweightKn": 1.6935293376000002,
+              "forceKn": 11.389951491759316,
+              "torqueKnm": 0.7868646578100293,
+              "eccentricityMm": 69.08410965396382,
+              "compressionOnlyGlobalEquilibriumAvailable": true,
+              "signedCoreEdgeMarginMm": 0.9158903460361785
+            }
+          ],
+          "allSampledGlobalCompressionEquilibriaAvailable": false,
+          "temporaryRestraintAndLocalContactsAccepted": false
+        },
+        "basis": "Separate as-drawn stock counted once. Overlap entries and insufficient tail-core footprint or load spread stay held; ideal bridge reaction locations are force-only comparison cuts, not a coordinated load path.",
+        "joinedTransferAccepted": false,
+        "structuralAcceptance": false
+      },
+      "completeHouseInventory": false,
+      "completeSignedLoadEnvelope": false,
+      "completeHouseProof": false
+    },
+    "splitMinusLong": {
+      "permanentKn": 1.8521565375997397,
+      "variableKn": 0.02036800000004746,
+      "permanentFirstMomentsKnm": [
+        19.333318794157094,
+        6.852979189117832
+      ],
+      "variableFirstMomentsKnm": [
+        0.1904408000004878,
+        0.07536159999995107
+      ]
     }
   }
 }

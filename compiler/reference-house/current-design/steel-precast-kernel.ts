@@ -674,7 +674,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
   ], rearEndPlate ? [{ childId: rearEndPlate.childId, end: 1, parentId: rearEndPlate.parentId,
     transferAtXYMm: rearEndPlate.transferAtXYMm, floorReceiverId: 'stair-edge',
     jointIntervalMm: [rearEndPlate.childEndYMm, rearEndPlate.parentStartYMm],
-    plateTopContactXYXYMm: rearEndPlate.topEdgeContactXYXYMm, plates: rearEndPlate.plates }] : [])
+    plateTopContactXYXYMm: rearEndPlate.topEdgeContactXYXYMm, plates: rearEndPlate.plates }] : [], transverseCapBoundary)
   const knownReceiverContactDemands = wholeFloorGravity.status !== 'computed-boundary-ledger' ? [] : [
     { id: 'rear-common', members: (rearEndPlate ? [[rearWet, 0]] : [[rearWet, 0], [stairNorth, 1]]) as readonly (readonly [typeof rearWet, number])[], rect: [rearPadXMm[0], rearPadYMm[0], rearPadXMm[1], rearPadYMm[1]],
       placementBasis: 'Retained component-reaction-derived candidate pad placement; not adopted from known-load demand' },
