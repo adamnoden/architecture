@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {readCurrentDesignResolution} from './current-design/resolve.js'
 import {readInletSourceEnvelopeCase,readLocalUtilityPocketSettings} from './current-design/inlet-source-envelope.js'
 import {readGroundSectionCase} from './current-design/structural-ground.js'
-import {compareUtilityColdArm} from './current-design/inlet-utility-cold-arm.js'
+import {compareUtilityColdArm} from '../../project/had/studies/inlet-utility-cold-arm.js'
 
 const resolved=readCurrentDesignResolution(),ground=readGroundSectionCase(resolved).ground
 const base=readInletSourceEnvelopeCase(resolved).sourceEnvelope,request={...base,settings:readLocalUtilityPocketSettings()}

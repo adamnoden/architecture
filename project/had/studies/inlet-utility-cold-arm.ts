@@ -1,9 +1,9 @@
 import {createHash} from 'node:crypto'
 import {readFileSync} from 'node:fs'
-import {sha256SemanticFingerprint} from '../../core/identity.js'
-import {runInletSourceEnvelopeCase} from './inlet-source-envelope.js'
-import {runGroundSectionCase} from './structural-ground.js'
-import type {CurrentDesignResolution} from './resolve.js'
+import {sha256SemanticFingerprint} from '../../../compiler/core/identity.js'
+import {runInletSourceEnvelopeCase} from '../../../compiler/reference-house/current-design/inlet-source-envelope.js'
+import {runGroundSectionCase} from '../../../compiler/reference-house/current-design/structural-ground.js'
+import type {CurrentDesignResolution} from '../../../compiler/reference-house/current-design/resolve.js'
 
 const mat='project/mat/studies/whole-house-service-baseline.json',had='project/had/studies/current-house-services.json'
 const sinkId='service-utility-sink',washerId='service-utility-washer'
