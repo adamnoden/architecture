@@ -9,11 +9,11 @@
     "label": "Zerg STR GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-04T08:52:14.513Z",
-  "heartbeatAt": "2026-12-04T10:58:12.363Z",
-  "expiresAt": "2026-12-04T14:58:12.363Z",
+  "heartbeatAt": "2026-12-04T11:05:13.478Z",
+  "expiresAt": "2026-12-04T15:05:13.478Z",
   "checkpoint": {
-    "evidence": "Exact moved-base editor tree c3bfd344 on main 1b3029a8: real Vite 10/25/long and stale reply, build, type/syntax, discovery, all 13 projections, both IAS and source audit pass. Buffered 11-case combined process was lost, with no verified results.",
-    "next": "Finish missing STR seven and Utility four exact shards without duplicate runs, stage reviewed unchanged inputs, then open bound PR and require full applicable hosted CI including real Chromium."
+    "evidence": "Published exact PR 1662 14cb1f06/tree c3bfd344 on actual merged main1b3029a8, seven STR plus four independently sharded HAD cases pass, Vite current/stale panel, build, type/discovery, projection/IAS freshness and audit pass, no local Chromium claim.",
+    "next": "Verify every applicable exact hosted check including real Chromium, fresh official merge-check against actual main, then expected-head integrate and verify exact landed tree before native handoff release. No design adoption."
   },
   "branch": "work/zerg-str-erection-editor-20261204",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Repaired exact PR 1660 head 2e22301d / tree e5414729 restores Vite dev module boot without Node crypto; exact 35 public cases, five native producers, 13 witnesses, type/audit, Vite HTTP parity; wind and owner feedback hosted success.",
       "next": "Await remaining exact Validate and editor Chromium, then current-main canonical preflight, expected-head merge verification and same-lease handoff. No old-head check reuse."
     }
-  }
+  },
+  "pr": 1662
 }
