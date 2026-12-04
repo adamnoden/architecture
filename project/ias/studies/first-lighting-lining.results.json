@@ -2,7 +2,7 @@
   "schema": "ias-first-lighting-lining-development/1",
   "source": {
     "savedDocument": "project/ccr/studies/working-house-comparison.json",
-    "savedDocumentDigest": "afcfd144cc1a2dbb971917df1d440cabd30ea08788230b46b0d68d7938ed74dd",
+    "savedDocumentDigest": "b461bb67faaf1e0bd3f3b506a9c0e708d224b22f16cbf97c47e80bfd228b6e30",
     "currentLightingSource": {
       "room": {
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",

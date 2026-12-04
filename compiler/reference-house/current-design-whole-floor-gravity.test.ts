@@ -208,7 +208,20 @@ test('split and long spans share an equal known-gravity source boundary without 
   const staleStage = transverseCapErection(sample10, c.geometry.sourceCoreYMm[1] - c.geometry.sourceCoreYMm[0], c.stock.permanentKn)
   assert.equal(staleStage.allSampledGlobalCompressionEquilibriaAvailable, true)
   assert.ok(staleStage.cases.every(r => Math.abs(r.eccentricityMm) < 70))
-  for (const erection of [staleStage, { ...split.transverseCapBoundary!.erection, cases: [] }]) {
+  const canonicalStage = split.transverseCapBoundary!.erection
+  // JSON object order must not determine the exact signed evidence comparison.
+  const reorderedStage = JSON.parse(JSON.stringify(canonicalStage, (_key, value) =>
+    value && typeof value === 'object' && !Array.isArray(value) ? Object.fromEntries(Object.entries(value).reverse()) : value))
+  assert.notEqual(JSON.stringify(reorderedStage), JSON.stringify(canonicalStage))
+  const reordered = calculateWholeFloorGravity(split.geometry, settings, split.precastFloor, split.beams, [], [], {
+    ...split.transverseCapBoundary!, erection: reorderedStage,
+  })
+  assert.equal(reordered.status, 'computed-boundary-ledger')
+  if (reordered.status === 'computed-boundary-ledger') assert.deepEqual(reordered.splitCapComparison!.erection, c.erection)
+  for (const erection of [staleStage, { ...canonicalStage, cases: [] },
+    { ...canonicalStage, allSampledGlobalCompressionEquilibriaAvailable: true },
+    { ...canonicalStage, cases: [{ ...canonicalStage.cases[0], eccentricityMm: Number.NaN }, ...canonicalStage.cases.slice(1)] },
+    { ...canonicalStage, unadmittedFlag: true }]) {
     assert.throws(() => calculateWholeFloorGravity(split.geometry, settings, split.precastFloor, split.beams, [], [], {
       ...split.transverseCapBoundary!, erection,
     }), /current floor and sampled placement/)

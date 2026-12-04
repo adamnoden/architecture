@@ -5,7 +5,6 @@ import type { SteelPrecastGeometry, SteelPrecastSettings } from './steel-precast
 import type { calculatePrecastFloor } from './precast-floor-kernel.js'
 import { transverseCapErection, transverseCapLintelIntersection, type calculateTransverseCapBoundary } from './transverse-cap-kernel.js'
 import { calculateSteelStability } from './steel-stability-kernel.js'
-import { sha256SemanticFingerprint } from '../../core/identity.js'
 
 type XY = readonly [number, number]
 type Floor = ReturnType<typeof calculatePrecastFloor>
@@ -44,6 +43,27 @@ export interface GravityJoint {
   readonly plates: readonly { readonly id: string; readonly permanentKn: number; readonly atXYMm: XY }[]
 }
 const EPS = 1e-7
+
+/** Exact finite JSON evidence, with ordered arrays and order-independent object keys.
+ * The live erection witness is generated separately and is never replaced by the receipt.
+ * Do not make the editor's browser-side admission graph depend on a Node-only hash. */
+function sameFiniteErectionEvidence(live: unknown, receipt: unknown): boolean {
+  if (live === null || typeof live !== 'object') {
+    return (live === null || typeof live === 'string' || typeof live === 'boolean' || Number.isFinite(live)) && live === receipt
+  }
+  if (Array.isArray(live)) {
+    return Array.isArray(receipt) && live.length === receipt.length
+      && live.every((value, i) => sameFiniteErectionEvidence(value, receipt[i]))
+  }
+  if (receipt === null || typeof receipt !== 'object' || Array.isArray(receipt)) return false
+  const prototype = Object.getPrototypeOf(receipt)
+  if (prototype !== Object.prototype && prototype !== null) return false
+  const a = live as Record<string, unknown>, b = receipt as Record<string, unknown>
+  const definedKeys = (value: Record<string, unknown>) => Object.keys(value).filter(key => value[key] !== undefined)
+  const keys = definedKeys(a)
+  return keys.length === definedKeys(b).length
+    && keys.every(key => Object.hasOwn(b, key) && sameFiniteErectionEvidence(a[key], b[key]))
+}
 /** Absolute error from replacing a finite vertical line profile by its exact
  * resultant. M(x,u) is 1-Lipschitz in load position u. For deflection, differentiate
  * the three Macaulay terms and the two fixed-height seat integration constants.
@@ -240,7 +260,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     const samples = calculateSteelStability([], floor, s).supportLines.find(line => line.id === capSupport.id)
     if (!samples) throw new TypeError('Missing source transverse cap erection samples')
     const live = transverseCapErection(samples, cap.sourceCoreYMm[1] - cap.sourceCoreYMm[0], transverseCap.stock.permanentKn)
-    if (sha256SemanticFingerprint(live) !== sha256SemanticFingerprint(transverseCap.erection)) {
+    if (!sameFiniteErectionEvidence(live, transverseCap.erection)) {
       throw new TypeError('Split whole-floor ledger requires erection evidence for its current floor and sampled placement')
     }
     return live
