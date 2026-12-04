@@ -151,10 +151,18 @@ function draw() {
     }
     return row
   }))
+  const erectionFailure = 'STR_SPLIT_CAP_ERECTION_EQUILIBRIUM_UNAVAILABLE'
   const critical = ledger?.status === 'computed-boundary-ledger' ? ledger.obligations.filter(o =>
-    o.code === 'STR_KNOWN_GRAVITY_ELASTIC_COMPARATOR_EXCEEDED' || o.code === 'STR_KNOWN_GRAVITY_UPLIFT_RESTRAINT_REQUIRED') : []
+    o.code === 'STR_KNOWN_GRAVITY_ELASTIC_COMPARATOR_EXCEEDED' || o.code === 'STR_KNOWN_GRAVITY_UPLIFT_RESTRAINT_REQUIRED'
+    || o.code === erectionFailure) : []
+  const failedMargins = ledger?.status === 'computed-boundary-ledger'
+    ? (ledger.splitCapComparison?.erection.cases ?? [])
+      .filter(c => !c.compressionOnlyGlobalEquilibriumAvailable && Number.isFinite(c.signedCoreEdgeMarginMm))
+      .map(c => c.signedCoreEdgeMarginMm) : []
+  const margin = failedMargins.length ? ` Controlling signed core-edge margin: ${Math.min(...failedMargins).toFixed(3)} mm.` : ''
   element('steel-critical').hidden = !critical.length
-  element('steel-critical').textContent = critical.map(o => o.message).join(' ')
+  element('steel-critical').textContent = critical.map(o => o.code === erectionFailure
+    ? `Split-cap erection fails the compression-only check.${margin} ${o.message}` : o.message).join(' ')
   element('steel-diagnostics').textContent = ledger?.status === 'computed-boundary-ledger'
     ? `${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_OPENING_TRANSFER_REQUIRED').length} opening transfers and ${ledger.obligations.filter(o => o.code === 'STR_GRAVITY_COUPLE_RESISTANCE_REQUIRED').length} eccentric-entry obligations and ${ledger.obligations.filter(o => o.code.startsWith('STR_WALL_')).length} wall-footprint warnings remain. ${steel?.applicability.invalidatedEvidence.join('; ') ?? ''}` : ''
   for (const [name, result] of [['current', current], ['comparison', comparison]] as const) for (const [view, field] of [['plan', 'planSvg'], ['units', 'unitsSvg']] as const) {
