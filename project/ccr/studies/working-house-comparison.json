@@ -1090,7 +1090,7 @@
   "bindings": {
     "disciplines": {
       "had-closed-service-floor": "a5348db1b7d8c573739ba64dc259bd6557ac66dc37bb48b2b634c294ed617783",
-      "had-fixed-inlet-arrangement": "f96ca08bcb4ed3499986724c81cc45477f208b85c015a550f5a297b44eb4b5cb",
+      "had-fixed-inlet-arrangement": "9b0632b627db87d8c8a31d93885afbe5c15e93ab0f95e7bb0515702bc15732a0",
       "had-house-vertical-profile": "6eeee59a1f2024e2bd6433faf1dd2b0e13d30518aed0a0f27318676547f733a0",
       "had-inlet-indoor-reference": "17c2db4157befd9b00eab6e7d18e3fe46a2d7e9145581fc387c62c2f1475e732",
       "had-inlet-south-development": "0519b492e2ef81c613841a8878a9435a2fe3986149e8ba16e251108029eeba58",
@@ -1100,12 +1100,12 @@
       "had-occupied-services": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "had-selected-water": "3c8bac4e6cdbae0d451901a086250233e07a1f1138a80b1cd0824d22e92f4576",
       "ias-study-lighting": "0ea67465050526b95fea5949d1f0d7a235ba29a58cb1086cb5f924644934a24d",
-      "ias-study-room-perspective": "a4518398ffe1e7e4369a13c2c00a35ccb408f6af9e22c1e9f609d81e4d68aff0",
-      "mat-roof-pitch-reference": "dc8a8d532a07a54e22ca226474560d6588e059893ef4d6633b960f95c522e645",
+      "ias-study-room-perspective": "847c069d9517e981f51ae7fd498c54b263bae3a2e35b4b3919a471a5acdf7bf3",
+      "mat-roof-pitch-reference": "fc88ad275a21a0503cd5ca87e10e9d93e8f9bdb9a4b2cd6a7574505f6c542a07",
       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
       "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
-      "str-masonry-frame-comparison": "079b7f31ae1f4910474bf3b848e3cf5037849a2c6423307a4749c1702742c978",
+      "str-masonry-frame-comparison": "e66b067017b327c72c556f87f7eb532d98b1076e95e5890bd46cfb894fa416b5",
       "str-steel-precast-comparison": "415eafc06b761b181994963987cca1a4a6e4a161e09c65303ae4e86da31978c1",
       "str-vertical-floor-comparison": "609732f1acfeab9e70b8bf83fd833924016705dfe5184a7845f2e84dcc28cecb"
     },

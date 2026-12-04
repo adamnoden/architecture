@@ -44,6 +44,10 @@ function showDiagnostic(message: string, expanded = true, label = 'Engineering d
   element('diagnostic-summary').textContent = label
   element('diagnostic').textContent = message
 }
+function showCoordinationDiagnostics({ coordinationDiagnostics }: EngineeringReply) {
+  showDiagnostic(coordinationDiagnostics.map(issue => issue.message).join(' '), false,
+    `${coordinationDiagnostics.length} engineering notes`)
+}
 async function request(ticket: EngineeringTicket) {
   const response = await fetch('/api/engineering/compile', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ticket }) })
   const result = await response.json()
@@ -302,7 +306,7 @@ async function refresh() {
     controls()
     if (!comparison) comparison = accepted
     element('analysis').textContent = `Engineering ready for revision ${state.revision}.`
-    showDiagnostic(accepted.coordinationDiagnostics.map(issue => issue.message).join(' '), false, `${accepted.coordinationDiagnostics.length} engineering notes`)
+    showCoordinationDiagnostics(accepted)
     draw()
   } catch (error) {
     if (active === ticket) {
@@ -378,7 +382,7 @@ async function load(saved: string) {
   if (state !== starting) throw new Error('The document changed while loading. Import again to replace it.')
   if (!currentEngineeringReply(next, ticket, reply)) throw new Error('Imported compilation returned a different document')
   state = next; active = ticket; current = reply; comparison = reply; comparisonLabel = 'Loaded document'
-  showDiagnostic('')
+  showCoordinationDiagnostics(reply)
   element('stale').textContent = ''
   element('analysis').textContent = 'Engineering ready for revision 0.'
   element('storage').textContent = 'Loaded saved document; all stages and bindings retained.'
