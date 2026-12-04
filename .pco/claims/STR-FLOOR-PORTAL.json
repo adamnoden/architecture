@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 84,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3153e8fd-5e53-45f1-ab39-e6a26c883400",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg STR GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-04T08:52:14.513Z",
-  "heartbeatAt": "2026-12-04T11:05:13.478Z",
-  "expiresAt": "2026-12-04T15:05:13.478Z",
+  "heartbeatAt": "2026-12-04T13:03:31.184Z",
+  "expiresAt": "2026-12-04T13:03:31.184Z",
   "checkpoint": {
     "evidence": "Published exact PR 1662 14cb1f06/tree c3bfd344 on actual merged main1b3029a8, seven STR plus four independently sharded HAD cases pass, Vite current/stale panel, build, type/discovery, projection/IAS freshness and audit pass, no local Chromium claim.",
     "next": "Verify every applicable exact hosted check including real Chromium, fresh official merge-check against actual main, then expected-head integrate and verify exact landed tree before native handoff release. No design adoption."
@@ -36,5 +36,7 @@
       "next": "Await remaining exact Validate and editor Chromium, then current-main canonical preflight, expected-head merge verification and same-lease handoff. No old-head check reuse."
     }
   },
-  "pr": 1662
+  "pr": 1662,
+  "releasedAt": "2026-12-04T13:03:31.184Z",
+  "releaseReason": "handoff"
 }
