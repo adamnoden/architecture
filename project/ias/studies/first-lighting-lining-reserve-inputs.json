@@ -1,0 +1,13 @@
+{
+  "schema": "ias-study-lining-bellmouth/4",
+  "units": "mm",
+  "wallId": "study-L-north",
+  "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+  "roomMouthClearDiameterMm": 26,
+  "farMouthClearDiameterMm": 14,
+  "liningNormalShellThicknessMm": 1,
+  "liningOpeningRadialAllowanceMm": 1,
+  "minimumAdditionalInstallationRadialReserveMm": 1,
+  "straightLiningLandMm": 2,
+  "coreSleeveOuterDiameterMm": 16
+}

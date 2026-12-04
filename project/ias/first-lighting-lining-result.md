@@ -10,6 +10,12 @@ The permanent-core bore remains 20 mm. Its 1 mm radial body-to-bore gap is entir
 
 ## Actual tube, profile and retained geometry
 
+### Narrower body with nominated radial allowance — 3 December 2026
+
+The optional [version 4 comparison](studies/first-lighting-lining-reserve-inputs.json) keeps the existing 2 mm lands and 1 mm normal shell. A **16 mm through-core body / 14 mm clear throat** uses the unchanged 20 mm structural bore. It charges the original 1 mm radial construction allowance and the existing 1 mm additional radial stress demand, leaving **zero unallocated radial margin**. The 1 mm additional demand is a nominated geometry comparison, not a supplied tolerance or an installed safety finding. The current intact cable, unchanged raw-socket sibling and crew are recomputed; the minimum covered nominal cable clearance is 1.061 mm across all 81 phases, versus 1.102 mm for the original 18 mm straight-land body with no additional radial allowance.
+
+An 18 mm body under the same extra demand requires a 22 mm bore and rejects. An over-narrow 13 mm body satisfies the bore budget but rejects for cable clearance; shrinking indefinitely is not a solution. The shaped room-side [replaceable lining section](studies/first-lighting-lining-reserve.svg) asks for about 32.06 mm opening rather than about 30.04 mm in the earlier zero-extra-demand comparison. The permanent bore, cut lengths, inlet/ports and earlier saved choices are unchanged. The default is not changed and no supplied product, manufacturing/installation tolerance, whole-cut self-contact, protective seal, material or owner acceptance is granted.
+
 ### Straight lining land — 3 December 2026
 
 A new optional [version 3 input](studies/first-lighting-lining-land-inputs.json) keeps the 1 mm normal shell but sets both tapers back 2 mm from the core faces, entirely within the replaceable linings. The tapered portions are 25 mm long instead of 27 mm. On the room side the outer miter now ends 1.901 mm before the core face, so the entire 140 mm structural bore sees the 18 mm cylindrical body. That retains the actual 20 mm bore and the full 1 mm radial construction allowance, with **zero additional radial reserve**. The room-side lining mouth grows to 30.040 mm; the opening schedule follows the actual shifted miter rather than a line drawn between distant endpoints. See the [1:1 comparison](studies/first-lighting-lining-land.svg).

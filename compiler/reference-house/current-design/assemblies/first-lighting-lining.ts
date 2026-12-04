@@ -11,14 +11,16 @@ type Piece={id:string;fromYMm:number;toYMm:number;clearRadiusMm:readonly[number,
 const dist=(a:P,b:P)=>Math.hypot(...a.map((v,k)=>v-b[k]!))
 export function deriveLiningProfile(f:F,wall:LightingBasis['electrical']['walls'][number],q:StudyCableInstallationDesign,c:FirstLightingLiningChoice){
  const positive=(v:number)=>Number.isFinite(v)&&v>0
- const normal=c.schema!=='ias-study-lining-bellmouth/1',land=c.schema==='ias-study-lining-bellmouth/3'?c.straightLiningLandMm:0,thickness=normal?c.liningNormalShellThicknessMm:c.liningRadialShellThicknessMm
- if(admitFirstLightingLiningChoice(c)===null||q.schema!=='ias-study-cable-installation/2'||![q.sleeveOuterMm,q.sleeveWallMm].every(positive)||q.sleeveOuterMm<=2*q.sleeveWallMm||thickness!==q.sleeveWallMm)throw TypeError('IAS_LINING_PROFILE_DOMAIN')
+ const normal=c.schema!=='ias-study-lining-bellmouth/1',land='straightLiningLandMm' in c?c.straightLiningLandMm:0,thickness=normal?c.liningNormalShellThicknessMm:c.liningRadialShellThicknessMm
+ // Version 4 changes this guide body only. The shared setup still owns the baseline and sibling guide.
+ const coreOuterDiameterMm=c.schema==='ias-study-lining-bellmouth/4'?c.coreSleeveOuterDiameterMm:q.sleeveOuterMm
+ if(admitFirstLightingLiningChoice(c)===null||q.schema!=='ias-study-cable-installation/2'||![q.sleeveOuterMm,q.sleeveWallMm].every(positive)||q.sleeveOuterMm<=2*q.sleeveWallMm||!positive(coreOuterDiameterMm)||coreOuterDiameterMm<=2*q.sleeveWallMm||thickness!==q.sleeveWallMm)throw TypeError('IAS_LINING_PROFILE_DOMAIN')
  const crossing=f.wallCrossings.find(v=>v.wallId===c.wallId)
  if(f.way!==c.wayId||wall.id!==c.wallId||wall.a[1]!==wall.b[1]||!crossing||!Number.isFinite(wall.t)||wall.t<=0||crossing.coreNormalRangeMm.length!==2||!crossing.coreNormalRangeMm.every(Number.isFinite)||!Number.isFinite(crossing.boreDiameterMm)||crossing.boreDiameterMm<=0)throw TypeError('IAS_LINING_PROFILE_CURRENT_SOURCE_REQUIRED')
  const full:[number,number]=[wall.a[1]!-wall.t/2,wall.a[1]!+wall.t/2],core=crossing.coreNormalRangeMm
  if(!(full[0]<core[0]!&&core[0]!<core[1]!&&core[1]!<full[1]))throw TypeError('IAS_LINING_PROFILE_REQUIRES_ACTUAL_LINING')
  if(wall.structuralCore&&wall.structuralCore.some((v,i)=>v!==core[i]))throw TypeError('IAS_LINING_PROFILE_CORE_SOURCE_CONTRADICTION')
- const coreRadius=(q.sleeveOuterMm-2*q.sleeveWallMm)/2,roomRadius=c.roomMouthClearDiameterMm/2,farRadius=c.farMouthClearDiameterMm/2
+ const coreRadius=(coreOuterDiameterMm-2*q.sleeveWallMm)/2,roomRadius=c.roomMouthClearDiameterMm/2,farRadius=c.farMouthClearDiameterMm/2
  if(land>0&&!(full[0]<core[0]!-land&&core[1]!+land<full[1]))throw TypeError('IAS_LINING_LAND_EXCEEDS_ACTUAL_LINING')
  const pieces:Piece[]=[
   {id:'room-lining',fromYMm:full[0],toYMm:core[0]!-land,clearRadiusMm:[roomRadius,coreRadius]},
@@ -50,8 +52,12 @@ export function deriveLiningProfile(f:F,wall:LightingBasis['electrical']['walls'
  const coreReserve=(crossing.boreDiameterMm-2*maximumOuterAtCore)/2-c.liningOpeningRadialAllowanceMm
  const extraReserve=normal?c.minimumAdditionalInstallationRadialReserveMm:0
  const integrate=(a:number,z:number,h:number)=>h*(a*a+a*z+z*z)/3
- const installationBudget={sourceCoreBoreDiameterMm:crossing.boreDiameterMm,maximumBodyDiameterWithinCoreMm:2*maximumOuterAtCore,authoredConstructionRadialAllowanceMm:c.liningOpeningRadialAllowanceMm,minimumAdditionalRadialReserveMm:extraReserve,remainingUnallocatedRadialReserveMm:coreReserve,reserveAfterRequirementMm:coreReserve-extraReserve,requiredCoreBoreDiameterMm:2*(maximumOuterAtCore+c.liningOpeningRadialAllowanceMm+extraReserve),suppliedDimensionalTolerances:null,junctionScope:'Conservative parallel-face miter enclosure; finite bend radius, joints, manufacture and supplied tolerance remain unqualified.'}
- // Version 3 charges the actual miter envelope in both linings, split at
+ const reserveAfterRequirementMm=coreReserve-extraReserve,explicitBody=c.schema==='ias-study-lining-bellmouth/4'
+ // The first published normal-shell choices used the intermediate value in
+ // remainingUnallocatedRadialReserveMm. Preserve their receipts; v4 names
+ // that step explicitly and reserves "unallocated" for real spare capacity.
+ const installationBudget={sourceCoreBoreDiameterMm:crossing.boreDiameterMm,maximumBodyDiameterWithinCoreMm:2*maximumOuterAtCore,authoredConstructionRadialAllowanceMm:c.liningOpeningRadialAllowanceMm,minimumAdditionalRadialReserveMm:extraReserve,...(explicitBody?{reserveAfterConstructionBeforeAdditionalDemandMm:coreReserve}:{}),remainingUnallocatedRadialReserveMm:explicitBody?Math.max(0,reserveAfterRequirementMm):coreReserve,reserveAfterRequirementMm,requiredCoreBoreDiameterMm:2*(maximumOuterAtCore+c.liningOpeningRadialAllowanceMm+extraReserve),suppliedDimensionalTolerances:null,junctionScope:'Conservative parallel-face miter enclosure; finite bend radius, joints, manufacture and supplied tolerance remain unqualified.'}
+ // The straight-land versions charge the actual miter envelope in both linings, split at
  // its own breakpoints rather than interpolating through a kink.
  const miterOpenings=land>0?[[full[0],core[0]!],[core[1]!,full[1]]].flatMap(([lo,hi],side)=>outerPieces.flatMap((p,i)=>{
   const fromYMm=Math.max(lo!,p.fromYMm),toYMm=Math.min(hi!,p.toYMm)
@@ -60,7 +66,7 @@ export function deriveLiningProfile(f:F,wall:LightingBasis['electrical']['walls'
  })):undefined
  const shell:Partial<{normalShellThicknessMm:number;outerPieces:typeof outerPieces;installationBudget:typeof installationBudget;radialShellThicknessMm:number}>=normal?{normalShellThicknessMm:thickness,outerPieces,installationBudget}:{radialShellThicknessMm:thickness}
  return{wallId:wall.id,wayId:f.way,fullWallYMm:full,coreYMm:core,axisXZMm:[crossing.centreMm[0]!,crossing.centreMm[2]!] as const,pieces,maximumRadiusSlope,gradientBound:Math.hypot(1,maximumRadiusSlope),radiusAt,
-  coreBoreDiameterMm:crossing.boreDiameterMm,coreOuterDiameterMm:q.sleeveOuterMm,coreBodyToBoreReserveMm:normal?coreReserve:(crossing.boreDiameterMm-q.sleeveOuterMm)/2-c.liningOpeningRadialAllowanceMm,
+  coreBoreDiameterMm:crossing.boreDiameterMm,coreOuterDiameterMm,coreBodyToBoreReserveMm:normal?coreReserve:(crossing.boreDiameterMm-coreOuterDiameterMm)/2-c.liningOpeningRadialAllowanceMm,
   ...shell,
   conicalInteriorNormalThicknessMm:pieces.map(p=>({id:p.id,thicknessMm:normal?thickness:thickness/Math.hypot(1,(p.clearRadiusMm[1]-p.clearRadiusMm[0])/(p.toYMm-p.fromYMm))})),
   liningOpenings:miterOpenings??pieces.filter(p=>p.id!=='structural-core').map(p=>({...p,requiredOpeningDiameterMm:p.clearRadiusMm.map(r=>2*(r+thickness*(normal?Math.hypot(1,(p.clearRadiusMm[1]-p.clearRadiusMm[0])/(p.toYMm-p.fromYMm)):1)+c.liningOpeningRadialAllowanceMm+extraReserve))})),

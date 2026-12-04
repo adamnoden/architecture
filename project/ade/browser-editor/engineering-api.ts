@@ -79,6 +79,7 @@ export async function runEditorEngineeringRequest(input: unknown) {
     studyLighting: lighting ? { svg: lighting.commonDepthCornerSvg, comparison: lighting.lighting.commonDepthCornerComparison,
       homeRunSvg:lighting.constructionSvg,homeRuns:lighting.lighting.construction.localHomeRunComparison } : null,
     studyRoom: bundle.engineering.studyRoomKit?.eyeLevel ?? null,
+    plantColdIsolationReview:bundle.engineering.plantColdIsolationReview??null,
     plantRoom: inlet?.splitPlantRoom ?? null,
     plantCarrier: bundle.engineering.plantCarrier ?? null,
     studyLightingLining:bundle.engineering.studyLightingLining??null,

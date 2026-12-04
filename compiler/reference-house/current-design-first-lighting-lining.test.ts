@@ -144,3 +144,32 @@ test('a straight land keeps the normal miter out of the original bore without we
  assert.throws(()=>compare({...choice,schema:[choice.schema]} as unknown as FirstLightingLiningChoice),/PROFILE_DOMAIN/)
  assert.match(drawFirstLightingLining(a,f,50,choice),/2 mm land at each core face/)
 })
+
+test('a narrower through-core sleeve earns a nominated allowance without a bigger bore or an implied product tolerance',()=>{
+ const choice=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-reserve-inputs.json','utf8')) as Extract<FirstLightingLiningChoice,{schema:'ias-study-lining-bellmouth/4'}>
+ const a=compare(choice),p=a.profile,budget=p.installationBudget!,wide=compare({...choice,coreSleeveOuterDiameterMm:18}),narrow=compare({...choice,coreSleeveOuterDiameterMm:13})
+ assert.deepEqual(p.pieces.find(v=>v.id==='structural-core')!.clearRadiusMm,[7,7])
+ assert.equal(p.coreOuterDiameterMm,16);assert.equal(p.coreBoreDiameterMm,20)
+ assert.equal(budget.maximumBodyDiameterWithinCoreMm,16);assert.equal(budget.requiredCoreBoreDiameterMm,20)
+ assert.equal(budget.authoredConstructionRadialAllowanceMm,1);assert.equal(budget.minimumAdditionalRadialReserveMm,1)
+ assert.equal(budget.reserveAfterConstructionBeforeAdditionalDemandMm,1)
+ assert.equal(budget.remainingUnallocatedRadialReserveMm,0);assert.equal(budget.reserveAfterRequirementMm,0);assert.equal(budget.suppliedDimensionalTolerances,null)
+ assert.ok(p.conicalInteriorNormalThicknessMm.every(v=>v.thicknessMm===1))
+ assert.equal(a.phases.length,81);assert.ok(a.minimumCableReserveMm>1);assert.equal(a.necessaryGeometry,true)
+ assert.ok(Object.values(a.qualifications).every(v=>v===false))
+ assert.equal(wide.necessaryGeometry,false);assert.equal(wide.profile.installationBudget!.reserveAfterRequirementMm,-1)
+ assert.equal(wide.profile.installationBudget!.reserveAfterConstructionBeforeAdditionalDemandMm,0)
+ assert.equal(wide.profile.installationBudget!.remainingUnallocatedRadialReserveMm,0)
+ const lighterDemand=compare({...choice,minimumAdditionalInstallationRadialReserveMm:.75})
+ assert.equal(lighterDemand.profile.installationBudget!.reserveAfterConstructionBeforeAdditionalDemandMm,1)
+ assert.equal(lighterDemand.profile.installationBudget!.remainingUnallocatedRadialReserveMm,.25)
+ assert.equal(lighterDemand.profile.installationBudget!.reserveAfterRequirementMm,.25)
+ assert.deepEqual(lighterDemand.phases,a.phases)
+ assert.ok(wide.minimumCableReserveMm>1,'The unchanged 18 mm control fails the bore budget, not the cable')
+ assert.equal(narrow.necessaryGeometry,false);assert.ok(narrow.minimumCableReserveMm<0);assert.ok(narrow.profile.installationBudget!.reserveAfterRequirementMm>0)
+ const {coreSleeveOuterDiameterMm: _omitted,...incomplete}=choice
+ for(const bad of [incomplete,{...choice,coreSleeveOuterDiameterMm:0},{...choice,coreSleeveOuterDiameterMm:2},{...choice,coreSleeveOuterDiameterMm:NaN},{...choice,suppliedToleranceMm:1}]){
+  assert.throws(()=>compare(bad as FirstLightingLiningChoice),/PROFILE_DOMAIN/)
+ }
+ assert.match(drawFirstLightingLining(a,f,50,choice),/1 mm construction \+ 1 mm nominated; 0 mm left/)
+})

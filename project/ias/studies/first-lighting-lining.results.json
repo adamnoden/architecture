@@ -2,7 +2,7 @@
   "schema": "ias-first-lighting-lining-development/1",
   "source": {
     "savedDocument": "project/ccr/studies/working-house-comparison.json",
-    "savedDocumentDigest": "a44af0d460f60393bf4ceabb7484e2c50c2f631f5cebc53168dc3f6578f3e2df",
+    "savedDocumentDigest": "2d1e311cb742a8e74831bcea25fb6e038cd182f3c6ce9111ee2130f3e28b401f",
     "currentLightingSource": {
       "room": {
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
@@ -29,19 +29,20 @@
       }
     },
     "methodSHA256": {
-      "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "826c20568b3b8ecc5c011f5f362224e555a74e60b2c43910f4b5ef7eecf05a0b",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "21e2f4ebd98de13233d9ddbad825c95e15b61882c5d4bba180ffeb83a60bf64d",
       "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "53b3e0c10ac825bb48253b2701fc0c36f911773b3d17c752ea32be6021a8f710",
       "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "14ac14ea96d3f9336d24eb818a330f3ba222720e00e876f0b8a467bcd4101077",
-      "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "3943bdf5b0dbdfbe59e1910206a0516202b84dbd2e438b448338e1585834e173",
-      "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "a9b1c40fa9992fe36c99d3ea822bb7b36482bec82947139e18c1239ed876cb7f",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "a99b6566a0f7b23117f52ca19eda9ab45f72a282c656e6bd106fc97521cd14a8",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "375b8a7ed7e095cbd7408c6b025589e975e6c9521571b0c844dd27118bf7ca8e",
       "compiler/reference-house/current-design/assemblies/first-lighting-whole-cut.ts": "9dafc80066a40b352e28d4160995bbcf81d2f58984939b9152a786f1858048ea",
       "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
       "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
       "project/had/studies/service-interface-geometry.mjs": "dc287c2f14c329d8709b2090e67a74b4f589c2ae3083883e54df2593c7a9a210",
-      "project/ias/studies/first-lighting-lining.ts": "9ab85fe75d1eb320bf49c683963d52f113aa5796548d22ed13f60bb55491ca86",
+      "project/ias/studies/first-lighting-lining.ts": "6ede5f73d3e6834d7ba7b47f4133db7e108366d915fd53ccbf6f60371f0fe35e",
       "project/ias/studies/first-lighting-lining-inputs.json": "92bf73bb0e5344e0d1229cd204708b923d6fc49602756c80d298a6667b291038",
       "project/ias/studies/first-lighting-lining-normal-inputs.json": "1ca180bcb148d51099b7a51b6a07f81058eaf322c29ea155c596fb52e27bdd37",
-      "project/ias/studies/first-lighting-lining-land-inputs.json": "74a58765f6a4e1a92661cde73a35a9e38a10c003dfbd6570dc8e96d99fcb3411"
+      "project/ias/studies/first-lighting-lining-land-inputs.json": "74a58765f6a4e1a92661cde73a35a9e38a10c003dfbd6570dc8e96d99fcb3411",
+      "project/ias/studies/first-lighting-lining-reserve-inputs.json": "58fccb2b3d4375ab16a59748b8e0bb44cd4d2d2b39b24939b93a5501dce68542"
     }
   },
   "choice": {
@@ -10724,6 +10725,854 @@
       }
     },
     "necessaryCombinedGeometry": true
+  },
+  "nominatedInstallationReserveCase": {
+    "choice": {
+      "schema": "ias-study-lining-bellmouth/4",
+      "units": "mm",
+      "wallId": "study-L-north",
+      "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+      "roomMouthClearDiameterMm": 26,
+      "farMouthClearDiameterMm": 14,
+      "liningNormalShellThicknessMm": 1,
+      "liningOpeningRadialAllowanceMm": 1,
+      "minimumAdditionalInstallationRadialReserveMm": 1,
+      "straightLiningLandMm": 2,
+      "coreSleeveOuterDiameterMm": 16
+    },
+    "nominal": {
+      "designDigest": "bc2ebcb0699d18c278a1d47c34ec2331974331795a5a948577e3e9a372e7fa5a",
+      "necessaryGeometry": true,
+      "minimumCableReserveMm": 1.0611149861466043,
+      "profile": {
+        "wallId": "study-L-north",
+        "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+        "fullWallYMm": [
+          3150.5,
+          3344.5
+        ],
+        "coreYMm": [
+          3177.5,
+          3317.5
+        ],
+        "axisXZMm": [
+          960,
+          2925
+        ],
+        "pieces": [
+          {
+            "id": "room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.5,
+            "clearRadiusMm": [
+              13,
+              7
+            ]
+          },
+          {
+            "id": "room-lining-land",
+            "fromYMm": 3175.5,
+            "toYMm": 3177.5,
+            "clearRadiusMm": [
+              7,
+              7
+            ]
+          },
+          {
+            "id": "structural-core",
+            "fromYMm": 3177.5,
+            "toYMm": 3317.5,
+            "clearRadiusMm": [
+              7,
+              7
+            ]
+          },
+          {
+            "id": "far-lining-land",
+            "fromYMm": 3317.5,
+            "toYMm": 3319.5,
+            "clearRadiusMm": [
+              7,
+              7
+            ]
+          },
+          {
+            "id": "far-lining",
+            "fromYMm": 3319.5,
+            "toYMm": 3344.5,
+            "clearRadiusMm": [
+              7,
+              7
+            ]
+          }
+        ],
+        "maximumRadiusSlope": 0.24,
+        "gradientBound": 1.0283968105745953,
+        "coreBoreDiameterMm": 20,
+        "coreOuterDiameterMm": 16,
+        "coreBodyToBoreReserveMm": 1,
+        "normalShellThicknessMm": 1,
+        "outerPieces": [
+          {
+            "id": "room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.618320044061,
+            "outerRadiusMm": [
+              14.028396810574595,
+              7.999999999999964
+            ]
+          },
+          {
+            "id": "cylindrical-through-core",
+            "fromYMm": 3175.618320044061,
+            "toYMm": 3319.5,
+            "outerRadiusMm": [
+              8,
+              8
+            ]
+          },
+          {
+            "id": "far-lining",
+            "fromYMm": 3319.5,
+            "toYMm": 3344.5,
+            "outerRadiusMm": [
+              8,
+              8
+            ]
+          }
+        ],
+        "installationBudget": {
+          "sourceCoreBoreDiameterMm": 20,
+          "maximumBodyDiameterWithinCoreMm": 16,
+          "authoredConstructionRadialAllowanceMm": 1,
+          "minimumAdditionalRadialReserveMm": 1,
+          "reserveAfterConstructionBeforeAdditionalDemandMm": 1,
+          "remainingUnallocatedRadialReserveMm": 0,
+          "reserveAfterRequirementMm": 0,
+          "requiredCoreBoreDiameterMm": 20,
+          "suppliedDimensionalTolerances": null,
+          "junctionScope": "Conservative parallel-face miter enclosure; finite bend radius, joints, manufacture and supplied tolerance remain unqualified."
+        },
+        "conicalInteriorNormalThicknessMm": [
+          {
+            "id": "room-lining",
+            "thicknessMm": 1
+          },
+          {
+            "id": "room-lining-land",
+            "thicknessMm": 1
+          },
+          {
+            "id": "structural-core",
+            "thicknessMm": 1
+          },
+          {
+            "id": "far-lining-land",
+            "thicknessMm": 1
+          },
+          {
+            "id": "far-lining",
+            "thicknessMm": 1
+          }
+        ],
+        "liningOpenings": [
+          {
+            "id": "room-lining/room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.618320044061,
+            "clearRadiusMm": [
+              13,
+              7
+            ],
+            "requiredOpeningDiameterMm": [
+              32.05679362114919,
+              19.99999999999993
+            ]
+          },
+          {
+            "id": "room-lining/cylindrical-through-core",
+            "fromYMm": 3175.618320044061,
+            "toYMm": 3177.5,
+            "clearRadiusMm": [
+              7,
+              7
+            ],
+            "requiredOpeningDiameterMm": [
+              20,
+              20
+            ]
+          },
+          {
+            "id": "far-lining/cylindrical-through-core",
+            "fromYMm": 3317.5,
+            "toYMm": 3319.5,
+            "clearRadiusMm": [
+              7,
+              7
+            ],
+            "requiredOpeningDiameterMm": [
+              20,
+              20
+            ]
+          },
+          {
+            "id": "far-lining/far-lining",
+            "fromYMm": 3319.5,
+            "toYMm": 3344.5,
+            "clearRadiusMm": [
+              7,
+              7
+            ],
+            "requiredOpeningDiameterMm": [
+              20,
+              20
+            ]
+          }
+        ],
+        "shellVolumeMm3": 9662.48756285893
+      },
+      "hardware": [
+        {
+          "id": "room-lining",
+          "axisMm": [
+            [
+              960,
+              3150.5,
+              2925
+            ],
+            [
+              960,
+              3175.618320044061,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 14.028396810574595,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 19.81222362298543
+          },
+          "rawSocketReserveMm": 27.534359757762374
+        },
+        {
+          "id": "cylindrical-through-core",
+          "axisMm": [
+            [
+              960,
+              3175.618320044061,
+              2925
+            ],
+            [
+              960,
+              3319.5,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 8,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 25.840620433532024
+          },
+          "rawSocketReserveMm": 33.562756568336965
+        },
+        {
+          "id": "far-lining",
+          "axisMm": [
+            [
+              960,
+              3319.5,
+              2925
+            ],
+            [
+              960,
+              3344.5,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 8,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 25.840620433560055
+          },
+          "rawSocketReserveMm": 33.562756568336965
+        }
+      ],
+      "handProjection": {
+        "minimumHandXMm": 1055,
+        "minimumArmXMm": 1065,
+        "maximumHardwareXMm": 974.0283968105746,
+        "handReserveMm": 70.97160318942542,
+        "armReserveMm": 80.97160318942542,
+        "scope": "Uniform X-projection bound for every declared existing contact/arm pose. B<=entry run bounds the lower contact; upper/vertical/seat X and hand widths are fixed in the same family. Existing reach/retained/raw-sibling checks remain required."
+      },
+      "qualifications": {
+        "wholeCutTransferAccepted": false,
+        "ownCableSelfContactAccepted": false,
+        "suppliedHardwareAccepted": false,
+        "sealFireAirAcousticAccepted": false,
+        "materialAdmission": false,
+        "installedAcceptance": false,
+        "ownerAcceptance": false
+      }
+    },
+    "wideBodyControl": {
+      "designDigest": "dec1fd6c7f8eba6cb17e13653210b56d3d3be501f352a2d8180523432affc089",
+      "necessaryGeometry": false,
+      "minimumCableReserveMm": 1.1023825040922297,
+      "profile": {
+        "wallId": "study-L-north",
+        "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+        "fullWallYMm": [
+          3150.5,
+          3344.5
+        ],
+        "coreYMm": [
+          3177.5,
+          3317.5
+        ],
+        "axisXZMm": [
+          960,
+          2925
+        ],
+        "pieces": [
+          {
+            "id": "room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.5,
+            "clearRadiusMm": [
+              13,
+              8
+            ]
+          },
+          {
+            "id": "room-lining-land",
+            "fromYMm": 3175.5,
+            "toYMm": 3177.5,
+            "clearRadiusMm": [
+              8,
+              8
+            ]
+          },
+          {
+            "id": "structural-core",
+            "fromYMm": 3177.5,
+            "toYMm": 3317.5,
+            "clearRadiusMm": [
+              8,
+              8
+            ]
+          },
+          {
+            "id": "far-lining-land",
+            "fromYMm": 3317.5,
+            "toYMm": 3319.5,
+            "clearRadiusMm": [
+              8,
+              8
+            ]
+          },
+          {
+            "id": "far-lining",
+            "fromYMm": 3319.5,
+            "toYMm": 3344.5,
+            "clearRadiusMm": [
+              8,
+              7
+            ]
+          }
+        ],
+        "maximumRadiusSlope": 0.2,
+        "gradientBound": 1.019803902718557,
+        "coreBoreDiameterMm": 20,
+        "coreOuterDiameterMm": 18,
+        "coreBodyToBoreReserveMm": 0,
+        "normalShellThicknessMm": 1,
+        "outerPieces": [
+          {
+            "id": "room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.599019513593,
+            "outerRadiusMm": [
+              14.019803902718557,
+              8.999999999999998
+            ]
+          },
+          {
+            "id": "cylindrical-through-core",
+            "fromYMm": 3175.599019513593,
+            "toYMm": 3319.5199920063937,
+            "outerRadiusMm": [
+              9,
+              9
+            ]
+          },
+          {
+            "id": "far-lining",
+            "fromYMm": 3319.5199920063937,
+            "toYMm": 3344.5,
+            "outerRadiusMm": [
+              8.999999999999995,
+              8.000799680255744
+            ]
+          }
+        ],
+        "installationBudget": {
+          "sourceCoreBoreDiameterMm": 20,
+          "maximumBodyDiameterWithinCoreMm": 18,
+          "authoredConstructionRadialAllowanceMm": 1,
+          "minimumAdditionalRadialReserveMm": 1,
+          "reserveAfterConstructionBeforeAdditionalDemandMm": 0,
+          "remainingUnallocatedRadialReserveMm": 0,
+          "reserveAfterRequirementMm": -1,
+          "requiredCoreBoreDiameterMm": 22,
+          "suppliedDimensionalTolerances": null,
+          "junctionScope": "Conservative parallel-face miter enclosure; finite bend radius, joints, manufacture and supplied tolerance remain unqualified."
+        },
+        "conicalInteriorNormalThicknessMm": [
+          {
+            "id": "room-lining",
+            "thicknessMm": 1
+          },
+          {
+            "id": "room-lining-land",
+            "thicknessMm": 1
+          },
+          {
+            "id": "structural-core",
+            "thicknessMm": 1
+          },
+          {
+            "id": "far-lining-land",
+            "thicknessMm": 1
+          },
+          {
+            "id": "far-lining",
+            "thicknessMm": 1
+          }
+        ],
+        "liningOpenings": [
+          {
+            "id": "room-lining/room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.599019513593,
+            "clearRadiusMm": [
+              13,
+              8
+            ],
+            "requiredOpeningDiameterMm": [
+              32.039607805437115,
+              21.999999999999996
+            ]
+          },
+          {
+            "id": "room-lining/cylindrical-through-core",
+            "fromYMm": 3175.599019513593,
+            "toYMm": 3177.5,
+            "clearRadiusMm": [
+              8,
+              8
+            ],
+            "requiredOpeningDiameterMm": [
+              22,
+              22
+            ]
+          },
+          {
+            "id": "far-lining/cylindrical-through-core",
+            "fromYMm": 3317.5,
+            "toYMm": 3319.5199920063937,
+            "clearRadiusMm": [
+              8,
+              7.99920031974425
+            ],
+            "requiredOpeningDiameterMm": [
+              22,
+              22
+            ]
+          },
+          {
+            "id": "far-lining/far-lining",
+            "fromYMm": 3319.5199920063937,
+            "toYMm": 3344.5,
+            "clearRadiusMm": [
+              7.99920031974425,
+              7
+            ],
+            "requiredOpeningDiameterMm": [
+              21.99999999999999,
+              20.001599360511488
+            ]
+          }
+        ],
+        "shellVolumeMm3": 10712.059520719664
+      },
+      "hardware": [
+        {
+          "id": "room-lining",
+          "axisMm": [
+            [
+              960,
+              3150.5,
+              2925
+            ],
+            [
+              960,
+              3175.599019513593,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 14.019803902718557,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 19.820816530841476
+          },
+          "rawSocketReserveMm": 27.542952665618408
+        },
+        {
+          "id": "cylindrical-through-core",
+          "axisMm": [
+            [
+              960,
+              3175.599019513593,
+              2925
+            ],
+            [
+              960,
+              3319.5199920063937,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 9,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 24.840620433532017
+          },
+          "rawSocketReserveMm": 32.562756568336965
+        },
+        {
+          "id": "far-lining",
+          "axisMm": [
+            [
+              960,
+              3319.5199920063937,
+              2925
+            ],
+            [
+              960,
+              3344.5,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 8.999999999999995,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 24.84062043356007
+          },
+          "rawSocketReserveMm": 32.56275656833697
+        }
+      ],
+      "handProjection": {
+        "minimumHandXMm": 1055,
+        "minimumArmXMm": 1065,
+        "maximumHardwareXMm": 974.0198039027185,
+        "handReserveMm": 70.98019609728146,
+        "armReserveMm": 80.98019609728146,
+        "scope": "Uniform X-projection bound for every declared existing contact/arm pose. B<=entry run bounds the lower contact; upper/vertical/seat X and hand widths are fixed in the same family. Existing reach/retained/raw-sibling checks remain required."
+      },
+      "qualifications": {
+        "wholeCutTransferAccepted": false,
+        "ownCableSelfContactAccepted": false,
+        "suppliedHardwareAccepted": false,
+        "sealFireAirAcousticAccepted": false,
+        "materialAdmission": false,
+        "installedAcceptance": false,
+        "ownerAcceptance": false
+      }
+    },
+    "narrowBodyControl": {
+      "designDigest": "63ce01b85e0b599fcf25dbc23ab9ab57fa3689e9b6af936ce04871e68918fcd3",
+      "necessaryGeometry": false,
+      "minimumCableReserveMm": -0.5139666738254824,
+      "profile": {
+        "wallId": "study-L-north",
+        "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+        "fullWallYMm": [
+          3150.5,
+          3344.5
+        ],
+        "coreYMm": [
+          3177.5,
+          3317.5
+        ],
+        "axisXZMm": [
+          960,
+          2925
+        ],
+        "pieces": [
+          {
+            "id": "room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.5,
+            "clearRadiusMm": [
+              13,
+              5.5
+            ]
+          },
+          {
+            "id": "room-lining-land",
+            "fromYMm": 3175.5,
+            "toYMm": 3177.5,
+            "clearRadiusMm": [
+              5.5,
+              5.5
+            ]
+          },
+          {
+            "id": "structural-core",
+            "fromYMm": 3177.5,
+            "toYMm": 3317.5,
+            "clearRadiusMm": [
+              5.5,
+              5.5
+            ]
+          },
+          {
+            "id": "far-lining-land",
+            "fromYMm": 3317.5,
+            "toYMm": 3319.5,
+            "clearRadiusMm": [
+              5.5,
+              5.5
+            ]
+          },
+          {
+            "id": "far-lining",
+            "fromYMm": 3319.5,
+            "toYMm": 3344.5,
+            "clearRadiusMm": [
+              5.5,
+              7
+            ]
+          }
+        ],
+        "maximumRadiusSlope": 0.3,
+        "gradientBound": 1.044030650891055,
+        "coreBoreDiameterMm": 20,
+        "coreOuterDiameterMm": 13,
+        "coreBodyToBoreReserveMm": 2.5,
+        "normalShellThicknessMm": 1,
+        "outerPieces": [
+          {
+            "id": "room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.6467688363036,
+            "outerRadiusMm": [
+              14.044030650891056,
+              6.499999999999965
+            ]
+          },
+          {
+            "id": "cylindrical-through-core",
+            "fromYMm": 3175.6467688363036,
+            "toYMm": 3319.470026951509,
+            "outerRadiusMm": [
+              6.5,
+              6.5
+            ]
+          },
+          {
+            "id": "far-lining",
+            "fromYMm": 3319.470026951509,
+            "toYMm": 3344.5,
+            "outerRadiusMm": [
+              6.500000000000009,
+              8.001798382909456
+            ]
+          }
+        ],
+        "installationBudget": {
+          "sourceCoreBoreDiameterMm": 20,
+          "maximumBodyDiameterWithinCoreMm": 13,
+          "authoredConstructionRadialAllowanceMm": 1,
+          "minimumAdditionalRadialReserveMm": 1,
+          "reserveAfterConstructionBeforeAdditionalDemandMm": 2.5,
+          "remainingUnallocatedRadialReserveMm": 1.5,
+          "reserveAfterRequirementMm": 1.5,
+          "requiredCoreBoreDiameterMm": 17,
+          "suppliedDimensionalTolerances": null,
+          "junctionScope": "Conservative parallel-face miter enclosure; finite bend radius, joints, manufacture and supplied tolerance remain unqualified."
+        },
+        "conicalInteriorNormalThicknessMm": [
+          {
+            "id": "room-lining",
+            "thicknessMm": 1
+          },
+          {
+            "id": "room-lining-land",
+            "thicknessMm": 1
+          },
+          {
+            "id": "structural-core",
+            "thicknessMm": 1
+          },
+          {
+            "id": "far-lining-land",
+            "thicknessMm": 1
+          },
+          {
+            "id": "far-lining",
+            "thicknessMm": 1
+          }
+        ],
+        "liningOpenings": [
+          {
+            "id": "room-lining/room-lining",
+            "fromYMm": 3150.5,
+            "toYMm": 3175.6467688363036,
+            "clearRadiusMm": [
+              13,
+              5.5
+            ],
+            "requiredOpeningDiameterMm": [
+              32.08806130178211,
+              16.99999999999993
+            ]
+          },
+          {
+            "id": "room-lining/cylindrical-through-core",
+            "fromYMm": 3175.6467688363036,
+            "toYMm": 3177.5,
+            "clearRadiusMm": [
+              5.5,
+              5.5
+            ],
+            "requiredOpeningDiameterMm": [
+              17,
+              17
+            ]
+          },
+          {
+            "id": "far-lining/cylindrical-through-core",
+            "fromYMm": 3317.5,
+            "toYMm": 3319.470026951509,
+            "clearRadiusMm": [
+              5.5,
+              5.5
+            ],
+            "requiredOpeningDiameterMm": [
+              17,
+              17
+            ]
+          },
+          {
+            "id": "far-lining/far-lining",
+            "fromYMm": 3319.470026951509,
+            "toYMm": 3344.5,
+            "clearRadiusMm": [
+              5.5,
+              7
+            ],
+            "requiredOpeningDiameterMm": [
+              17.000000000000018,
+              20.003596765818912
+            ]
+          }
+        ],
+        "shellVolumeMm3": 8093.712237343398
+      },
+      "hardware": [
+        {
+          "id": "room-lining",
+          "axisMm": [
+            [
+              960,
+              3150.5,
+              2925
+            ],
+            [
+              960,
+              3175.6467688363036,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 14.044030650891056,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 19.796589782668963
+          },
+          "rawSocketReserveMm": 27.518725917445906
+        },
+        {
+          "id": "cylindrical-through-core",
+          "axisMm": [
+            [
+              960,
+              3175.6467688363036,
+              2925
+            ],
+            [
+              960,
+              3319.470026951509,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 6.5,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 27.340620433532038
+          },
+          "rawSocketReserveMm": 35.062756568336965
+        },
+        {
+          "id": "far-lining",
+          "axisMm": [
+            [
+              960,
+              3319.470026951509,
+              2925
+            ],
+            [
+              960,
+              3344.5,
+              2925
+            ]
+          ],
+          "maximumOuterRadiusMm": 8.001798382909456,
+          "outerEnvelopeScope": "Filled enclosing capsule; conservative for the tapered shell and its ends.",
+          "minimumRetained": {
+            "id": "other-guide/DB-UTILITY/L3/STUDY-SOCKETS",
+            "reserveMm": 25.83882205065059
+          },
+          "rawSocketReserveMm": 33.56095818542751
+        }
+      ],
+      "handProjection": {
+        "minimumHandXMm": 1055,
+        "minimumArmXMm": 1065,
+        "maximumHardwareXMm": 974.044030650891,
+        "handReserveMm": 70.95596934910895,
+        "armReserveMm": 80.95596934910895,
+        "scope": "Uniform X-projection bound for every declared existing contact/arm pose. B<=entry run bounds the lower contact; upper/vertical/seat X and hand widths are fixed in the same family. Existing reach/retained/raw-sibling checks remain required."
+      },
+      "qualifications": {
+        "wholeCutTransferAccepted": false,
+        "ownCableSelfContactAccepted": false,
+        "suppliedHardwareAccepted": false,
+        "sealFireAirAcousticAccepted": false,
+        "materialAdmission": false,
+        "installedAcceptance": false,
+        "ownerAcceptance": false
+      }
+    },
+    "necessaryCombinedGeometry": true,
+    "authority": "Nominated demand is the existing geometric stress case, not a product or installed tolerance. The zero residual after both explicit allowances is not concealed."
   },
   "necessaryCombinedGeometry": true,
   "acceptance": "Explicit unadopted geometry only; no supplied fabrication/support, seal/fire/air/acoustic, material, own-cable self-contact, installed or owner acceptance."
