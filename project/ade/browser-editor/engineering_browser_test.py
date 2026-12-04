@@ -413,6 +413,43 @@ def check_steel(page, args):
         ready(page, 0)
     assert page.locator('#current-occupied-first').get_attribute('src') == occupied_first
     assert page.locator('#current-occupied-ground').get_attribute('src') == occupied_ground
+
+    # Use the actual matched authored choice, attached to a bound exported document.
+    # The placement control and then the long layout must not retain the split failure.
+    matched = json.loads(Path('project/str/studies/steel-precast-east-split.json').read_text())['matchedKnownGravityComparison']
+    critical = page.locator('#steel-critical')
+    erection_code = 'STR_SPLIT_CAP_ERECTION_EQUILIBRIUM_UNAVAILABLE'
+    failure_text = 'Split-cap erection fails the compression-only check.'
+    for layout, tolerance, adverse in [('masonry-ns-east-split', 10, False),
+                                       ('masonry-ns-east-split', 25, True), ('masonry-ns-east', 25, False)]:
+        authored = json.loads(json.dumps(baseline))
+        authored['stages']['steelPrecast'] = {**matched['settings'], 'serviceSpineSupport': layout,
+                                              'bearingToleranceEachMm': tolerance}
+        with page.expect_response(lambda response: response.url.endswith('/api/engineering/compile')
+                                  and response.request.method == 'POST', timeout=120000) as completed:
+            with page.expect_file_chooser() as chooser:
+                page.get_by_role('button', name='Import JSON', exact=True).click()
+            chooser.value.set_files({'name':'matched-erection.json','mimeType':'application/json','buffer':json.dumps(authored).encode()})
+        response = completed.value
+        assert response.ok
+        reply = response.json()
+        assert json.loads(reply['ticket']['documentJson']) == authored
+        expect(page.locator('#identity')).to_have_text(f"Compiled document {reply['documentIdentity']['digest']}")
+        gravity = reply['steelPrecast']['gravity']
+        assert gravity['status'] == 'computed-boundary-ledger'
+        assert any(o['code'] == erection_code for o in gravity['obligations']) == adverse
+        cap = gravity.get('splitCapComparison')
+        if adverse:
+            failed = [case['signedCoreEdgeMarginMm'] for case in cap['erection']['cases']
+                      if not case['compressionOnlyGlobalEquilibriumAvailable']]
+            assert -1.017 < min(failed) < -1.015
+            expect(critical).to_be_visible()
+            expect(critical).to_contain_text(f'{failure_text} Controlling signed core-edge margin: {min(failed):.3f} mm.')
+        else:
+            assert (cap['erection']['allSampledGlobalCompressionEquilibriaAvailable'] if cap else layout == 'masonry-ns-east')
+            expect(critical).not_to_contain_text(failure_text)
+        ready(page, 0)
+
     page.set_viewport_size({'width': 1440, 'height': 1000}); page.evaluate("document.body.style.zoom = '1'")
     if args.screenshot:
         page.screenshot(path=args.screenshot, full_page=True)
