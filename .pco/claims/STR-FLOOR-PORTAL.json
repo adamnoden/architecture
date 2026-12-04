@@ -9,12 +9,11 @@
     "label": "Zerg STR GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-03T23:35:14.720Z",
-  "heartbeatAt": "2026-12-03T23:59:07.482Z",
-  "expiresAt": "2026-12-04T03:59:07.482Z",
+  "heartbeatAt": "2026-12-04T00:46:19.079Z",
+  "expiresAt": "2026-12-04T04:46:19.079Z",
   "checkpoint": {
-    "evidence": "Local candidate abf4867900e667671be5e78271a5d142dfd28c20 with independently reviewed authored source 00bd84be50bea47fc99bd76cc541e41db46b7c12; exact regeneration, source audit and TypeScript pass. Not published.",
-    "next": "Complete exact structural public regression and strict producer checks, then replay only authored changes on the exact integrated IAS/HAD source and pass native/public gates before a guarded PR.",
-    "blocker": "Exact target checks are running; prospective regeneration prepared and pending. No physical structure or erection accepted."
+    "evidence": "Reviewed whole-floor split ledger passed 56 public cases on fd96 tree; guarded graft onto repaired joint PR source is tree 355a0e5e, identical controlling inputs and 19 bindings, all 13 projection witnesses pass. Five strict owners pending; not published.",
+    "next": "Finish exact graft owner/audit/type gates, then publish only on verified actual PR 1659 merge and run full hosted checks and current-main preflight; preserve failed erection and contact holds."
   },
   "branch": "work/zerg-str-split-ledger-20261203",
   "predecessor": {
