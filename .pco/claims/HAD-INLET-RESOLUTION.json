@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 80,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg HAD GPT-6.2 Astra"
   },
   "claimedAt": "2026-12-04T02:56:18.438Z",
-  "heartbeatAt": "2026-12-04T08:50:46.085Z",
-  "expiresAt": "2026-12-04T12:50:46.085Z",
+  "heartbeatAt": "2026-12-04T10:04:42.765Z",
+  "expiresAt": "2026-12-04T10:04:42.765Z",
   "checkpoint": {
     "evidence": "Exact repaired #1661 0aa4723c/tree dc2f8e73 restores identical runtime bindings and leaves three standalone study/test/docs paths. Four focused, type/audit/discovery, both original stale-entry prerequisites, saved finite result and 96 input prepare pass locally. Hosted feedback and four substantive Validate jobs green.",
     "next": "Wait for full exact Validate and canonical publication preflight, check current main and hosted results, merge with expected head, verify exact landed tree and release gen80 handoff. No physical or owner acceptance."
@@ -36,5 +36,7 @@
       "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
     }
   },
-  "pr": 1661
+  "pr": 1661,
+  "releasedAt": "2026-12-04T10:04:42.765Z",
+  "releaseReason": "handoff"
 }
