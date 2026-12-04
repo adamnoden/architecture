@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 83,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5956ccf3-96ae-4985-8222-2c339c6d501e",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg STR GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-03T23:35:14.720Z",
-  "heartbeatAt": "2026-12-04T05:56:10.677Z",
-  "expiresAt": "2026-12-04T09:56:10.677Z",
+  "heartbeatAt": "2026-12-04T07:09:19.324Z",
+  "expiresAt": "2026-12-04T07:09:19.324Z",
   "checkpoint": {
     "evidence": "Repaired exact PR 1660 head 2e22301d / tree e5414729 restores Vite dev module boot without Node crypto; exact 35 public cases, five native producers, 13 witnesses, type/audit, Vite HTTP parity; wind and owner feedback hosted success.",
     "next": "Await remaining exact Validate and editor Chromium, then current-main canonical preflight, expected-head merge verification and same-lease handoff. No old-head check reuse."
@@ -36,5 +36,7 @@
       "next": "Existing hourly London wake verifies exact-head hosted checks, then fresh canonical current-main preflight before expected-head merge and handoff; not design qualification"
     }
   },
-  "pr": 1660
+  "pr": 1660,
+  "releasedAt": "2026-12-04T07:09:19.324Z",
+  "releaseReason": "handoff"
 }
