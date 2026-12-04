@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 21,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8e07e220-ed06-4df3-8d89-e8ae65a25a1a",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg IAS GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-03T23:08:07.805Z",
-  "heartbeatAt": "2026-12-04T00:46:09.106Z",
-  "expiresAt": "2026-12-04T04:46:09.106Z",
+  "heartbeatAt": "2026-12-04T02:36:17.713Z",
+  "expiresAt": "2026-12-04T02:36:17.713Z",
   "checkpoint": {
     "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657: all 13 owning projection checks, source audit zero, TypeScript and saved roof CLI tests pass; 19 input families unchanged; full new hosted CI pending.",
     "next": "Commander verifies four workflows on this exact head, both fresh canonical preflights and expected-head merge with tree verification; dispatcher wake before expiry; no parallel root merge."
@@ -36,5 +36,7 @@
       "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
     }
   },
-  "pr": 1659
+  "pr": 1659,
+  "releasedAt": "2026-12-04T02:36:17.713Z",
+  "releaseReason": "handoff"
 }
