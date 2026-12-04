@@ -9,11 +9,11 @@
     "label": "Zerg HAD GPT-6.2 Astra"
   },
   "claimedAt": "2026-12-04T02:56:18.438Z",
-  "heartbeatAt": "2026-12-04T05:56:13.267Z",
-  "expiresAt": "2026-12-04T09:56:13.267Z",
+  "heartbeatAt": "2026-12-04T07:10:32.519Z",
+  "expiresAt": "2026-12-04T11:10:32.519Z",
   "checkpoint": {
-    "evidence": "Accepted three-file Utility source-only comparison graft exact f9444400 / tree 49ee53d2 on repaired 1660 source. Four fresh focused tests, TypeScript, zero source audit, official test discovery and clean tree all passed. No adoption or physical approval.",
-    "next": "Commander verifies actual STR main merge tree, then independently opens exact HAD source study and requires fresh applicable hosted gates. No new author or private source reconstruction."
+    "evidence": "Published exact Utility source study PR 1661 f26a6523 / tree 49ee53d2 on verified STR merged main 1ae37f54. Four freshly replayed focused scenarios plus TypeScript, strict audit and test discovery on that exact tree. Independent review accepts bounded source evidence only.",
+    "next": "Verify fresh applicable hosted runs on exact head and actual current main, run canonical merge-check, merge expected head and verify exact landed tree, release gen80 as handoff. No physical or owner acceptance."
   },
   "branch": "work/zerg-had-utility-cold-arm-20261204",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657; source-cut graph and owning tests unchanged. Next local wet bay rejected against actual heat pump and cargo lift; full trial branch held, not adopted or published.",
       "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
     }
-  }
+  },
+  "pr": 1661
 }
