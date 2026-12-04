@@ -9,11 +9,11 @@
     "label": "Zerg HAD GPT-6.2 Astra"
   },
   "claimedAt": "2026-12-04T02:56:18.438Z",
-  "heartbeatAt": "2026-12-04T07:10:32.519Z",
-  "expiresAt": "2026-12-04T11:10:32.519Z",
+  "heartbeatAt": "2026-12-04T08:50:46.085Z",
+  "expiresAt": "2026-12-04T12:50:46.085Z",
   "checkpoint": {
-    "evidence": "Published exact Utility source study PR 1661 f26a6523 / tree 49ee53d2 on verified STR merged main 1ae37f54. Four freshly replayed focused scenarios plus TypeScript, strict audit and test discovery on that exact tree. Independent review accepts bounded source evidence only.",
-    "next": "Verify fresh applicable hosted runs on exact head and actual current main, run canonical merge-check, merge expected head and verify exact landed tree, release gen80 as handoff. No physical or owner acceptance."
+    "evidence": "Exact repaired #1661 0aa4723c/tree dc2f8e73 restores identical runtime bindings and leaves three standalone study/test/docs paths. Four focused, type/audit/discovery, both original stale-entry prerequisites, saved finite result and 96 input prepare pass locally. Hosted feedback and four substantive Validate jobs green.",
+    "next": "Wait for full exact Validate and canonical publication preflight, check current main and hosted results, merge with expected head, verify exact landed tree and release gen80 handoff. No physical or owner acceptance."
   },
   "branch": "work/zerg-had-utility-cold-arm-20261204",
   "predecessor": {
