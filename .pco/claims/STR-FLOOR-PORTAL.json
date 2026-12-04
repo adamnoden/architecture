@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 85,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7ac35328-c704-427b-8ffa-0fb7f1fbc252",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg STR Formed-WC GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-04T13:42:49.317Z",
-  "heartbeatAt": "2026-12-04T14:37:07.905Z",
-  "expiresAt": "2026-12-04T18:37:07.905Z",
+  "heartbeatAt": "2026-12-04T15:52:52.558Z",
+  "expiresAt": "2026-12-04T15:52:52.558Z",
   "checkpoint": {
     "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
     "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
@@ -36,5 +36,7 @@
       "next": "Verify every applicable exact hosted check including real Chromium, fresh official merge-check against actual main, then expected-head integrate and verify exact landed tree before native handoff release. No design adoption."
     }
   },
-  "pr": 1663
+  "pr": 1663,
+  "releasedAt": "2026-12-04T15:52:52.558Z",
+  "releaseReason": "handoff"
 }
