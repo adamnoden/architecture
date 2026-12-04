@@ -19,6 +19,32 @@ def lighting_svg(page):
     return page.locator('#current-lighting').evaluate("img => decodeURIComponent(img.src.split(',')[1])")
 
 
+def check_imported_coordination_notes(page, optional_lining, ordinary_lighting):
+    """An admitted saved reply owns its notes, even when both imports have revision zero."""
+    from playwright.sync_api import expect
+    for document, has_lining in [(optional_lining, True), (ordinary_lighting, False)]:
+        with page.expect_response(lambda reply: reply.url.endswith('/api/engineering/compile'), timeout=120000) as response:
+            with page.expect_file_chooser() as chooser:
+                page.get_by_role('button', name='Import JSON').click()
+            chooser.value.set_files({'name': 'study-lighting.json', 'mimeType': 'application/json',
+                                     'buffer': json.dumps(document).encode()})
+        actual = response.value
+        assert actual.ok
+        reply = actual.json()
+        assert json.loads(reply['ticket']['documentJson']) == document
+        notes = reply['coordinationDiagnostics']
+        assert ('STUDY_LIGHTING_LINING_UNADOPTED' in [note['code'] for note in notes]) is has_lining
+        expect(page.locator('#identity')).to_have_text('Compiled document ' + reply['documentIdentity']['digest'])
+        ready(page, 0)
+        expect(page.locator('#diagnostic-summary')).to_have_text(f'{len(notes)} engineering notes')
+        expect(page.locator('#diagnostic')).to_have_text(' '.join(note['message'] for note in notes))
+        details = page.locator('#diagnostic-details')
+        if notes:
+            expect(details).to_be_visible()
+        else:
+            expect(details).to_be_hidden()
+
+
 def check_ground_pockets(page, args):
     """Real saved choices and CLI; deferred controls never masquerade as a solve."""
     from playwright.sync_api import expect
@@ -621,10 +647,10 @@ def main():
         lighting_document = json.loads(subprocess.run(
             ['node', '--import', 'tsx', 'scripts/compile-current-design.ts', '--read-study-lighting', '-'],
             input=json.dumps(saved['design']), text=True, capture_output=True, check=True).stdout)
-        with page.expect_file_chooser() as chooser:
-            page.get_by_role('button', name='Import JSON').click()
-        chooser.value.set_files({'name': 'study-lighting.json', 'mimeType': 'application/json',
-                                'buffer': json.dumps(lighting_document).encode()})
+        lining_document = json.loads(subprocess.run(
+            ['node', '--import', 'tsx', 'scripts/compile-current-design.ts', '--read-study-lighting-lining', '-'],
+            input=json.dumps(saved['design']), text=True, capture_output=True, check=True).stdout)
+        check_imported_coordination_notes(page, lining_document, lighting_document)
         expect(page.locator('#lighting-controls')).to_be_visible(timeout=120000)
         ready(page, 0)
         depth = page.get_by_label('Study service depth (mm)')
