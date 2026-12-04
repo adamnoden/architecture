@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 79,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0430f5b4-b830-4bf6-9993-ec1093f437d1",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg HAD GPT-6.2 Astra"
   },
   "claimedAt": "2026-12-03T23:09:37.292Z",
-  "heartbeatAt": "2026-12-04T00:46:11.748Z",
-  "expiresAt": "2026-12-04T04:46:11.748Z",
+  "heartbeatAt": "2026-12-04T02:36:17.609Z",
+  "expiresAt": "2026-12-04T02:36:17.609Z",
   "checkpoint": {
     "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657; source-cut graph and owning tests unchanged. Next local wet bay rejected against actual heat pump and cargo lift; full trial branch held, not adopted or published.",
     "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
@@ -36,5 +36,7 @@
       "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
     }
   },
-  "pr": 1659
+  "pr": 1659,
+  "releasedAt": "2026-12-04T02:36:17.609Z",
+  "releaseReason": "handoff"
 }
