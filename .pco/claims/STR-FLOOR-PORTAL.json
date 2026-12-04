@@ -9,11 +9,12 @@
     "label": "Zerg STR GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-03T23:35:14.720Z",
-  "heartbeatAt": "2026-12-04T02:37:56.912Z",
-  "expiresAt": "2026-12-04T06:37:56.912Z",
+  "heartbeatAt": "2026-12-04T04:18:41.337Z",
+  "expiresAt": "2026-12-04T08:18:41.337Z",
   "checkpoint": {
-    "evidence": "Published PR 1660 exact head 00c19fe4, tree 355a0e5e on verified merged PR 1659 main 230c3d84. Five fresh native owners, all 13 projections, TypeScript and source audit pass. Prior 56 cases inherited by identical controlling-input proof, not rerun.",
-    "next": "Verify all newest exact-head hosted CI and fresh current-main canonical preflight, then expected-head merge and actual tree verification; hold physical and construction claims."
+    "evidence": "Exact PR 1660 head 00c19fe4/tree355a0e5e passed Validate/wind/feedback. Hosted editor live dev boot failed before revision 0 with no browser telemetry, despite built preview and dedicated jobs passing.",
+    "next": "Original STR Sol diagnoses exact head vs main with independent Astra read-only review; commander publishes only a causally tested repair and awaits fresh complete hosted checks before expected-head integration.",
+    "blocker": "Editor run 47253050009 job 144773558306 did not start live dev revision 0. No merge or unchanged-head rerun while cause is unresolved."
   },
   "branch": "work/zerg-str-split-ledger-20261203",
   "predecessor": {
