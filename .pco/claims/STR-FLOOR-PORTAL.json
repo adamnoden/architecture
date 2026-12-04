@@ -9,11 +9,11 @@
     "label": "Zerg STR Formed-WC GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-04T13:42:49.317Z",
-  "heartbeatAt": "2026-12-04T13:42:49.317Z",
-  "expiresAt": "2026-12-04T17:42:49.317Z",
+  "heartbeatAt": "2026-12-04T14:37:07.905Z",
+  "expiresAt": "2026-12-04T18:37:07.905Z",
   "checkpoint": {
-    "evidence": "Actual ae5b41f6: independent Astra source study distinguishes the family WC tail, former, fixture cabinet and retained flange; divergent 25 mm former placement leaves no positive seal annulus while flange remains clear.",
-    "next": "One opt-in STR-only negative witness with MAT authority preserved, independent exact source and acceptance review, no adopted geometry, runtime inventory changes, default house changes or physical approval; return after tested exact publication."
+    "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
+    "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
   },
   "branch": "work/zerg-str-formed-wc-witness-20261204",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Published exact PR 1662 14cb1f06/tree c3bfd344 on actual merged main1b3029a8, seven STR plus four independently sharded HAD cases pass, Vite current/stale panel, build, type/discovery, projection/IAS freshness and audit pass, no local Chromium claim.",
       "next": "Verify every applicable exact hosted check including real Chromium, fresh official merge-check against actual main, then expected-head integrate and verify exact landed tree before native handoff release. No design adoption."
     }
-  }
+  },
+  "pr": 1663
 }
