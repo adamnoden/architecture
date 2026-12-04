@@ -9,11 +9,11 @@
     "label": "Zerg STR GPT-6.2 Sol"
   },
   "claimedAt": "2026-12-03T23:35:14.720Z",
-  "heartbeatAt": "2026-12-04T00:46:19.079Z",
-  "expiresAt": "2026-12-04T04:46:19.079Z",
+  "heartbeatAt": "2026-12-04T02:37:56.912Z",
+  "expiresAt": "2026-12-04T06:37:56.912Z",
   "checkpoint": {
-    "evidence": "Reviewed whole-floor split ledger passed 56 public cases on fd96 tree; guarded graft onto repaired joint PR source is tree 355a0e5e, identical controlling inputs and 19 bindings, all 13 projection witnesses pass. Five strict owners pending; not published.",
-    "next": "Finish exact graft owner/audit/type gates, then publish only on verified actual PR 1659 merge and run full hosted checks and current-main preflight; preserve failed erection and contact holds."
+    "evidence": "Published PR 1660 exact head 00c19fe4, tree 355a0e5e on verified merged PR 1659 main 230c3d84. Five fresh native owners, all 13 projections, TypeScript and source audit pass. Prior 56 cases inherited by identical controlling-input proof, not rerun.",
+    "next": "Verify all newest exact-head hosted CI and fresh current-main canonical preflight, then expected-head merge and actual tree verification; hold physical and construction claims."
   },
   "branch": "work/zerg-str-split-ledger-20261203",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Published PR #1658 exact 93a01859 on merged Plant tree; combined native structure/Plant/lighting proofs, six public regressions, typecheck and source audit passed",
       "next": "Existing hourly London wake verifies exact-head hosted checks, then fresh canonical current-main preflight before expected-head merge and handoff; not design qualification"
     }
-  }
+  },
+  "pr": 1660
 }
