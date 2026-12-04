@@ -58,6 +58,25 @@ assert.ok(eastSplit.upperWallFloor.productDemands.every(p => p.ultimate.maximumM
 assert.ok(Math.abs(eastSplit.transverseCapBoundary!.permanentForceResidualKn) < 1e-9)
 assert.ok(eastSplit.transverseCapBoundary!.permanentFirstMomentResidualKnm.every(v => Math.abs(v) < 1e-9))
 assert.deepEqual(eastNs.upperWallFloor.inventory.inventoryFirstMomentsKnm, eastSplit.upperWallFloor.inventory.inventoryFirstMomentsKnm)
+// Match the shared /10 source budget rather than subtracting the older 20/25 mm controls.
+const matchedSplit = await variant({ ...envelopeCore.settings, serviceSpineSupport: 'masonry-ns-east-split' })
+const matchedGravity = matchedSplit.wholeFloorGravity
+assert.ok(matchedGravity.status === 'computed-boundary-ledger' && matchedGravity.splitCapComparison)
+const matchedLongSource = envelopeCore.wholeFloorGravity.audit.source, matchedSplitSource = matchedGravity.audit.source
+const matchedDelta = {
+  permanentKn: matchedSplitSource.permanentKn - matchedLongSource.permanentKn,
+  variableKn: matchedSplitSource.variableKn - matchedLongSource.variableKn,
+  permanentFirstMomentsKnm: matchedSplitSource.permanentFirstMomentsKnm.map((v, i) => v - matchedLongSource.permanentFirstMomentsKnm[i]),
+  variableFirstMomentsKnm: matchedSplitSource.variableFirstMomentsKnm.map((v, i) => v - matchedLongSource.variableFirstMomentsKnm[i]),
+}
+for (const [actual, independent] of [
+  [matchedDelta.permanentKn, 1.8521565376], [matchedDelta.variableKn, .020368],
+  ...matchedDelta.permanentFirstMomentsKnm.map((v, i) => [v, [19.33331879416, 6.85297918912][i]]),
+  ...matchedDelta.variableFirstMomentsKnm.map((v, i) => [v, [.1904408, .0753616][i]]),
+]) assert.ok(Math.abs(actual - independent) < 1e-8)
+assert.ok(matchedGravity.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
+assert.equal(matchedGravity.splitCapComparison.joinedTransferAccepted, false)
+assert.ok(matchedGravity.splitCapComparison.erection.cases[0].signedCoreEdgeMarginMm < 0)
 const ground = await variant({ caseId: 'steel-loggia-gravity-cut', groundCut: JSON.parse(readFileSync(new URL('steel-precast-ground-cut-inputs.json', import.meta.url), 'utf8')) })
 assert.equal(ground.groundCut?.headCount, 52)
 assert.deepEqual(ground.precastFloor, baseline.precastFloor)
@@ -148,6 +167,26 @@ const withoutDrawings = (r: typeof baseline) => {
   const { openingActionSchedule, ...wholeFloorGravity } = record.wholeFloorGravity
   return { ...record, wholeFloorGravity }
 }
+const splitGravityReceipt = (g: typeof matchedGravity) => ({
+  schema: g.schema, status: g.status, scope: g.scope,
+  source: g.audit.source,
+  maximumAbsoluteResidualKnOrKnm: g.audit.maximumAbsoluteResidualKnOrKnm,
+  fullLedgerSemanticSha256: sha256SemanticFingerprint(g),
+  originCount: g.origins.length, terminalCutCount: g.terminalCuts.length,
+  unresolvedReceiverIds: g.unresolvedReceiverIds,
+  splitCapComparison: g.splitCapComparison,
+  completeHouseInventory: false, completeSignedLoadEnvelope: false, completeHouseProof: false,
+})
+const eastSplitRecord = withoutDrawings(eastSplit)
+assert.ok(eastSplit.wholeFloorGravity.status === 'computed-boundary-ledger')
+const eastSplitWitness = { ...eastSplitRecord, wholeFloorGravity: splitGravityReceipt(eastSplit.wholeFloorGravity),
+  matchedKnownGravityComparison: {
+    settings: matchedSplit.settings,
+    onlyChangedAuthorChoice: 'serviceSpineSupport: masonry-ns-east → masonry-ns-east-split',
+    basis: 'Actual bound common /10 settings with 25 mm camber, upper-wall edits, rear joint and envelope cores. Recompile each selection for all cuts, loads and held couples.',
+    longLedgerSemanticSha256: sha256SemanticFingerprint(envelopeCore.wholeFloorGravity),
+    longSource: matchedLongSource, split: splitGravityReceipt(matchedGravity), splitMinusLong: matchedDelta,
+  } }
 const envelopeWitness = (() => {
   const g = envelopeCore.wholeFloorGravity
   if (g.status !== 'computed-boundary-ledger' || !g.upperEnvelopeCoreStock) throw Error('Missing envelope stock witness')
@@ -216,7 +255,7 @@ const outputs = new Map([
     result: ground.groundCut, controls: { floorAndBeamsUnchangedByGroundCut: true } },
     (key, value) => typeof value === 'number' && key !== 'classificationToleranceKn' ? Number(value.toFixed(8)) : value, 2) + '\n'],
   ['steel-precast-east-ns.json', JSON.stringify(withoutDrawings(eastNs), null, 2) + '\n'],
-  ['steel-precast-east-split.json', JSON.stringify(withoutDrawings(eastSplit), null, 2) + '\n'],
+  ['steel-precast-east-split.json', JSON.stringify(eastSplitWitness, null, 2) + '\n'],
   ['steel-precast-east-ns-units.svg', renderDrawingSceneV2Svg(eastNs.drawings.units)],
   ['steel-precast-east-split-units.svg', renderDrawingSceneV2Svg(eastSplit.drawings.units)],
   ['steel-precast-comparison.json', JSON.stringify({ ...record, adverseCases: [outcome(shallow), outcome(stackedPortal), outcome(overload), outcome(directBath), outcome(narrow), outcome(narrowWall), outcome(heavierFlight), outcome(shortStairPad), outcome(shortStairPocket), outcome(shortStairSeat)],
