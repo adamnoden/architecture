@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 79,
-  "state": "released",
-  "leaseId": "0430f5b4-b830-4bf6-9993-ec1093f437d1",
+  "generation": 80,
+  "state": "claimed",
+  "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg HAD GPT-6.2 Astra"
   },
-  "claimedAt": "2026-12-03T23:09:37.292Z",
-  "heartbeatAt": "2026-12-04T02:36:17.609Z",
-  "expiresAt": "2026-12-04T02:36:17.609Z",
+  "claimedAt": "2026-12-04T02:56:18.438Z",
+  "heartbeatAt": "2026-12-04T02:56:18.438Z",
+  "expiresAt": "2026-12-04T06:56:18.438Z",
   "checkpoint": {
-    "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657; source-cut graph and owning tests unchanged. Next local wet bay rejected against actual heat pump and cargo lift; full trial branch held, not adopted or published.",
-    "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
+    "evidence": "Fresh #1659 merge main230c3d8; retained Utility cold tie and unknown sink crossover preclude single-source receiver credit.",
+    "next": "Prove a single washer cold-arm source only under explicitly retired tie and separate free outlets; source-only authoring, no competing shared edits."
   },
-  "branch": "work/zerg-ias-had-convergence-20261203",
+  "branch": "work/zerg-had-utility-cold-arm-20261204",
   "predecessor": {
-    "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
-    "generation": 78,
-    "branch": "work/wick-rush-had-plant-20261203",
-    "pr": 1657,
+    "leaseId": "0430f5b4-b830-4bf6-9993-ec1093f437d1",
+    "generation": 79,
+    "branch": "work/zerg-ias-had-convergence-20261203",
+    "pr": 1659,
     "checkpoint": {
-      "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
-      "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
+      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657; source-cut graph and owning tests unchanged. Next local wet bay rejected against actual heat pump and cargo lift; full trial branch held, not adopted or published.",
+      "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
     }
   },
   "recoverySource": {
-    "leaseId": "88266fd8-a036-41cc-9cbf-0e262e573d3c",
-    "generation": 78,
-    "branch": "work/wick-rush-had-plant-20261203",
-    "pr": 1657,
+    "leaseId": "0430f5b4-b830-4bf6-9993-ec1093f437d1",
+    "generation": 79,
+    "branch": "work/zerg-ias-had-convergence-20261203",
+    "pr": 1659,
     "checkpoint": {
-      "evidence": "Published PR #1657 exact 430aa934; tested tree 1276f72d on merged lighting main, strict native checks, saved/API/CLI, TypeScript and source audit passed",
-      "next": "Existing hourly London wake monitors exact-head hosted checks; fresh canonical checks and current-main verification before merge; release after handoff"
+      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657; source-cut graph and owning tests unchanged. Next local wet bay rejected against actual heat pump and cargo lift; full trial branch held, not adopted or published.",
+      "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
     }
-  },
-  "pr": 1659,
-  "releasedAt": "2026-12-04T02:36:17.609Z",
-  "releaseReason": "handoff"
+  }
 }
