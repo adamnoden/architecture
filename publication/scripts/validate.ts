@@ -11,6 +11,7 @@ import {
   smokePublicationEntries,
   type PublicationEntry
 } from '../publication.js'
+import { preSiteProofEntries, preSiteProse } from '../pre-site/profile.js'
 import { readPublicationScope, renderPublicationScope } from '../scope-report.js'
 import { buildCurrentPublicationAssets, currentPublicationAssetPaths } from '../current-assets.js'
 
@@ -83,9 +84,10 @@ function validateEntries(label: string, entries: readonly PublicationEntry[]): v
       validateLocalImages(source, markdown)
     }
 
-    const sourceMarkdown = readFileSync(localPath(entry.source), 'utf8')
+    let sourceMarkdown = readFileSync(localPath(entry.source), 'utf8')
+    if (label === 'pre-site') sourceMarkdown = preSiteProse(entry.id, sourceMarkdown, path => readFileSync(localPath(path), 'utf8'))
     const adapted = applyAdapter(entry.adapter, sourceMarkdown, createAdapterContext(entry.adapter, { repoRoot, workSourceRoot: repoRoot }))
-    const composed = label === 'publication'
+    const composed = label === 'publication' || label === 'pre-site'
       ? applyPublicationFigures(entry.id, adapted)
       : adapted
     if (!composed.trim()) throw new Error(`${label} composition produced empty output for ${entry.source}`)
@@ -179,6 +181,7 @@ function validatePlateRegister(): void {
 validateEntries('smoke', smokePublicationEntries)
 validateEntries('primer', primerPublicationEntries)
 validateEntries('publication', publicationEntries)
+if (process.argv.includes('--pre-site')) validateEntries('pre-site', preSiteProofEntries)
 validateFigureRegister()
 validatePlateRegister()
 validateScopeReport()

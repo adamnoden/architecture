@@ -22,28 +22,34 @@ import {
 } from '../publication.js'
 import { applyProductionTypography } from './typography.js'
 import { buildCurrentPublicationAssets } from '../current-assets.js'
+import { freshPreSiteIdentity } from '../pre-site/proof-identity.js'
+import { preSiteLabel, preSiteProofDir, preSiteProofEntries, preSiteProse, preSiteProseInputs } from '../pre-site/profile.js'
 import { fetchPublicationFonts, type PublicationFontSlot } from '../fonts.js'
 import { assertPublicationSourceSnapshot, capturePublicationSourceSnapshot, publicationSourceUrl, renderPublicationMermaid } from '../preparation.js'
 
 const scriptDirectory = dirname(fileURLToPath(import.meta.url))
 const repoRoot = resolve(scriptDirectory, '../..')
 const publicationRoot = resolve(repoRoot, 'publication')
-const workRoot = resolve(publicationRoot, '.work')
+const preSiteMode = process.argv.includes('--pre-site')
+const workRoot = resolve(repoRoot, preSiteMode ? `${preSiteProofDir}/work` : 'publication/.work')
 const workSourceRoot = resolve(workRoot, 'source')
 const liveBaseUrl = 'https://adamnoden.github.io/architecture/'
 const markdownLinkPattern = /(?<!!)\[[^\]]+\]\(([^\s)]+)([^)]*)\)/g
 
 const smokeMode = process.argv.includes('--smoke')
-const fullMode = process.argv.includes('--full')
+const workingMode = process.argv.includes('--full')
+const fullMode = workingMode || preSiteMode
 const primerMode = process.argv.includes('--primer')
-const selectedModes = [smokeMode, fullMode, primerMode].filter(Boolean).length
-if (selectedModes !== 1) throw new Error('Choose exactly one publication mode: --smoke, --full or --primer.')
+if (preSiteMode && process.env.PUBLICATION_RAW_PREPARE === '1') throw new Error('Pre-site proof requires production typography.')
+const selectedModes = [smokeMode, workingMode, primerMode, preSiteMode].filter(Boolean).length
+if (selectedModes !== 1) throw new Error('Choose exactly one publication mode: --smoke, --full, --primer or --pre-site.')
 
+const freshIdentity = preSiteMode ? freshPreSiteIdentity(repoRoot) : undefined
 const entries: readonly PublicationEntry[] = smokeMode
   ? smokePublicationEntries
   : primerMode
     ? primerPublicationEntries
-    : publicationEntries
+    : preSiteMode ? preSiteProofEntries : publicationEntries
 const mode = smokeMode ? 'smoke' : primerMode ? 'primer' : 'full'
 
 function repoPath(path: string): string { return resolve(repoRoot, path) }
@@ -116,7 +122,7 @@ function normalizePreparedHeading(entry: PublicationEntry, markdown: string): st
   return markdown.replace(/^# .+$/m, `# ${entry.title}`)
 }
 
-function writeTitlePage(metadata: ReturnType<typeof editionMetadata>, editionLabel: 'Working Edition' | 'Primer'): string {
+function writeTitlePage(metadata: ReturnType<typeof editionMetadata>, editionLabel: 'Working Edition' | 'Primer' | typeof preSiteLabel): string {
   const path = 'publication-title.html'
   const compactContents = editionLabel === 'Primer'
     ? `<nav class="primer-contents" aria-label="Contents"><h2>Contents</h2><ol>${entries.map((entry) =>
@@ -134,6 +140,7 @@ function writeContentsTemplate(): string {
 // Pin the source before the first copy and before slow current-asset work.
 // Capturing afterwards could authenticate newer source against older copies.
 const canonicalSources = new Set(entries.flatMap((entry) => [entry.source, ...dependenciesForAdapter(entry.adapter)]))
+if (preSiteMode) for (const input of preSiteProseInputs) canonicalSources.add(input)
 const canonicalHashes = capturePublicationSourceSnapshot(canonicalSources, source => readFileSync(repoPath(source)))
 rmSync(workRoot, { recursive: true, force: true })
 mkdirSync(workSourceRoot, { recursive: true })
@@ -154,7 +161,9 @@ if (currentAssets) {
 }
 
 const metadata = editionMetadata()
-const titlePage = smokeMode ? null : writeTitlePage(metadata, primerMode ? 'Primer' : 'Working Edition')
+if (freshIdentity) metadata.revision = freshIdentity.sourceCommit
+const editionLabel = preSiteMode ? preSiteLabel : primerMode ? 'Primer' : 'Working Edition'
+const titlePage = smokeMode ? null : writeTitlePage(metadata, editionLabel)
 const contentsPage = fullMode ? writeContentsTemplate() : null
 // Explicit source dependencies may live outside docs/ (for example the owner-house charter).
 for (const source of canonicalSources) {
@@ -171,6 +180,7 @@ const included = new Set(entries.map((entry) => entry.source))
 for (const entry of entries) {
   const preparedPath = workPath(entry.source)
   let markdown = readFileSync(preparedPath, 'utf8')
+  if (preSiteMode) markdown = preSiteProse(entry.id, markdown, path => readFileSync(workPath(path), 'utf8'))
   markdown = applyAdapter(entry.adapter, markdown, createAdapterContext(entry.adapter, { repoRoot, workSourceRoot }))
   markdown = stripPreparedFrontmatter(entry.source, markdown)
   if (fullMode) markdown = applyPublicationFigures(entry.id, markdown)
@@ -187,11 +197,12 @@ for (const entry of entries) {
 
 assertPublicationSourceSnapshot(canonicalHashes, source => readFileSync(repoPath(source)))
 
-const buildTitle = smokeMode ? `${projectIdentity.name} — Publication Smoke` : primerMode ? `${projectIdentity.name} — Primer` : `${projectIdentity.name} — Working Edition`
-const output = smokeMode ? `${projectIdentity.slug}-smoke.pdf` : primerMode ? `${projectIdentity.slug}-primer.pdf` : `${projectIdentity.slug}.pdf`
+const buildTitle = smokeMode ? `${projectIdentity.name} — Publication Smoke` : `${projectIdentity.name} — ${editionLabel}`
+const output = smokeMode ? `${projectIdentity.slug}-smoke.pdf` : primerMode ? `${projectIdentity.slug}-primer.pdf` : preSiteMode ? `${projectIdentity.slug}-pre-site-proof.pdf` : `${projectIdentity.slug}.pdf`
 const buildPath = resolve(workRoot, 'build.json')
 writeFileSync(buildPath, JSON.stringify({
   mode,
+  ...(preSiteMode ? { profile: 'pre-site', editorialInputs: preSiteProseInputs, sourceSha256: Object.fromEntries(canonicalHashes), freshIdentity } : {}),
   title: buildTitle,
   language: 'en-GB',
   output,
@@ -219,4 +230,4 @@ if (primerMode) {
   writeFileSync(resolve(workRoot, 'primer-fonts.css'), faces.join('\n'))
 }
 
-console.log(`Prepared ${entries.length} ${mode} publication entries in publication/.work.`)
+console.log(`Prepared ${entries.length} ${preSiteMode ? 'pre-site proof' : mode} publication entries in ${preSiteMode ? `${preSiteProofDir}/work` : 'publication/.work'}.`)
