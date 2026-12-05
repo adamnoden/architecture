@@ -5,7 +5,7 @@ export const publicationNodes = defineNodes([
     id: 'PUB-PRESITE-PROOF', owners: ['PUB', 'EDA'],
     title: 'Write and render the bounded pre-site book and drawing proof',
     dependencies: ['PCO-PRESITE-EDITION', 'PUB-02-PREP', 'EDA-ADAPTER', 'EDA-NARRATIVE', 'PLT-CURRENT-REVIEW'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/pub/pre-site-proof-result.md']
   },
