@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "node": "ADE-PRESITE-EDITOR",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "13e375ef-1027-4a31-8299-f8d5391e4d95",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "Ovid pre-site native editor | GPT-6.2 Sol High"
+  },
+  "claimedAt": "2026-12-05T15:05:19.514Z",
+  "heartbeatAt": "2026-12-05T15:05:19.514Z",
+  "expiresAt": "2026-12-05T21:05:19.514Z",
+  "checkpoint": {
+    "evidence": "Exact prospective native race and accepted-saved checkpoint 9391f6b4 passed actual Chromium and verified 19-family source audit.",
+    "next": "Stage only the tested owning body and closeout from live main; independent review and exact hosted + native gate before merge. No broader release."
+  },
+  "branch": "work/zerg-ade-presite-safety-20261205"
+}
