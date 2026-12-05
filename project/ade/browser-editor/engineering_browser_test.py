@@ -4,6 +4,8 @@ import json
 import subprocess
 import tarfile
 from pathlib import Path
+from time import monotonic
+from urllib.parse import urljoin
 
 
 def ready(page, revision, timeout=120000):
@@ -17,6 +19,212 @@ def roof_svg(page):
 
 def lighting_svg(page):
     return page.locator('#current-lighting').evaluate("img => decodeURIComponent(img.src.split(',')[1])")
+
+
+def await_native_hold(page, predicate):
+    # Pump callbacks for an authentic intercepted response, not a timed guess.
+    deadline = monotonic() + 120
+    while not predicate() and monotonic() < deadline:
+        page.wait_for_timeout(100)
+    assert predicate(), 'The authenticated native response was never held'
+
+
+def check_document_replacement_intents(page, url):
+    """An older asynchronous replacement must not take over a later owner intent."""
+    from playwright.sync_api import expect
+
+    def pick(document):
+        with page.expect_file_chooser() as chooser:
+            page.get_by_role('button', name='Import JSON').click()
+        chooser.value.set_files({'name': 'owner-document.json', 'mimeType': 'application/json',
+                                 'buffer': json.dumps(document).encode()})
+
+    page.goto(url)
+    ready(page, 0)
+    expected_before = page.locator('#identity').inner_text()
+    response = page.request.get(urljoin(page.url, '/api/engineering/document'), timeout=120000)
+    assert response.ok
+    source = response.json()
+    held_steel = []
+    steel_compile = []
+
+    def hold_open(route):
+        response = route.fetch(timeout=120000)
+        assert response.ok
+        held_steel.append((route, response))
+
+    def observe_compile(request):
+        if request.url.endswith('/api/engineering/compile') and request.method == 'POST':
+            ticket = request.post_data_json['ticket']
+            if 'steelPrecast' in json.loads(ticket['documentJson'])['stages']:
+                steel_compile.append(ticket)
+
+    page.route('**/api/engineering/steel-document', hold_open)
+    page.on('request', observe_compile)
+    page.get_by_role('button', name='Open steel/precast comparison').click()
+    await_native_hold(page, lambda: held_steel)
+    with page.expect_response(lambda response: response.url.endswith('/api/engineering/compile'), timeout=120000) as compiled:
+        page.locator('#pitch').fill('27')
+        page.locator('#pitch').press('Enter')
+    assert compiled.value.ok
+    active = 'Compiled document ' + compiled.value.json()['documentIdentity']['digest']
+    assert active != expected_before
+    ready(page, 1)
+    expect(page.locator('#identity')).to_have_text(active)
+    expect(page.get_by_role('button', name='Undo', exact=True)).to_be_enabled()
+    with page.expect_response(lambda response: response.url.endswith('/api/engineering/steel-document')) as delivered:
+        held_steel[0][0].fulfill(response=held_steel[0][1])
+    assert delivered.value.body()
+    page.wait_for_load_state('networkidle', timeout=120000)
+    assert not steel_compile, 'Superseded steel source was sent to the compiler'
+    ready(page, 1)
+    expect(page.locator('#identity')).to_have_text(active)
+    expect(page.get_by_role('button', name='Undo', exact=True)).to_be_enabled()
+    page.unroute('**/api/engineering/steel-document', hold_open)
+    page.remove_listener('request', observe_compile)
+
+    earlier = json.loads(json.dumps(source))
+    later = json.loads(json.dumps(source))
+    earlier['stages']['roofPitch']['pitchDeg'] = 26
+    later['stages']['roofPitch']['pitchDeg'] = 28
+    held_import = {}
+
+    def hold_import(route):
+        ticket = route.request.post_data_json['ticket']
+        sent = json.loads(ticket['documentJson'])
+        pitch = sent.get('stages', {}).get('roofPitch', {}).get('pitchDeg')
+        if pitch not in (26, 28):
+            route.continue_()
+            return
+        response = route.fetch(timeout=120000)
+        assert response.ok
+        reply = response.json()
+        assert json.loads(reply['ticket']['documentJson']) == sent
+        held_import[pitch] = (route, response, reply)
+
+    page.route('**/api/engineering/compile', hold_import)
+    pick(earlier)
+    await_native_hold(page, lambda: 26 in held_import)
+    pick(later)
+    await_native_hold(page, lambda: 28 in held_import)
+    history = page.locator('#identity').evaluate_handle("""node => {
+        const values = [node.textContent]
+        const record = entries => {
+            for (const entry of entries) for (const child of entry.removedNodes) values.push(child.textContent)
+            values.push(node.textContent)
+        }
+        const observer = new MutationObserver(record)
+        observer.observe(node, {childList: true})
+        return {finish: () => { record(observer.takeRecords()); observer.disconnect(); return values }}
+    }""")
+    for pitch in (26, 28):
+        with page.expect_response(lambda response: response.url.endswith('/api/engineering/compile')) as delivered:
+            route, response, _ = held_import[pitch]
+            route.fulfill(response=response)
+        assert delivered.value.body()
+    wanted = held_import[28][2]['documentIdentity']['digest']
+    expect(page.locator('#identity')).to_have_text('Compiled document ' + wanted, timeout=120000)
+    discarded = held_import[26][2]['documentIdentity']['digest']
+    assert 'Compiled document ' + discarded not in history.evaluate('watcher => watcher.finish()')
+    ready(page, 0)
+    expect(page.locator('#pitch')).to_have_value('28')
+    expect(page.locator('#storage')).to_have_text('Loaded saved document; all stages and bindings retained.')
+    expect(page.get_by_role('button', name='Undo', exact=True)).to_be_disabled()
+    page.unroute('**/api/engineering/compile', hold_import)
+
+    invalid = json.loads(json.dumps(source))
+    invalid['stages']['roofPitch']['pitchDeg'] = 24
+    held_invalid = []
+
+    def hold_error(route):
+        sent = json.loads(route.request.post_data_json['ticket']['documentJson'])
+        if sent.get('stages', {}).get('roofPitch', {}).get('pitchDeg') != 24:
+            route.continue_()
+            return
+        response = route.fetch(timeout=120000)
+        assert response.status == 422 and 'at least 25' in response.json()['error']
+        held_invalid.append((route, response))
+
+    page.route('**/api/engineering/compile', hold_error)
+    pick(invalid)
+    await_native_hold(page, lambda: held_invalid)
+    with page.expect_response(lambda response: response.url.endswith('/api/engineering/compile'), timeout=120000) as admitted:
+        pick(earlier)
+    assert admitted.value.ok
+    current_identity = 'Compiled document ' + admitted.value.json()['documentIdentity']['digest']
+    expect(page.locator('#identity')).to_have_text(current_identity, timeout=120000)
+    expect(page.locator('#storage')).to_have_text('Loaded saved document; all stages and bindings retained.')
+    with page.expect_response(lambda response: response.url.endswith('/api/engineering/compile') and response.status == 422) as delivered:
+        route, response = held_invalid[0]
+        route.fulfill(response=response)
+    assert delivered.value.body()
+    page.wait_for_load_state('networkidle', timeout=120000)
+    expect(page.locator('#identity')).to_have_text(current_identity)
+    expect(page.locator('#storage')).to_have_text('Loaded saved document; all stages and bindings retained.')
+    page.unroute('**/api/engineering/compile', hold_error)
+
+    # The currently intended invalid import still has to report a real error
+    # while preserving the admitted draft, unlike the superseded 422 above.
+    with page.expect_response(lambda response: response.url.endswith('/api/engineering/compile') and response.status == 422,
+                              timeout=120000):
+        pick(invalid)
+    expect(page.locator('#storage')).to_contain_text('at least 25', timeout=120000)
+    expect(page.locator('#identity')).to_have_text(current_identity)
+
+
+def check_accepted_checkpoint(page, url):
+    """Unaccepted in-flight or rejected drafts must never overwrite a compiled checkpoint."""
+    from playwright.sync_api import expect
+
+    page.goto(url)
+    ready(page, 0)
+    pitch = page.get_by_label('Roof pitch (degrees)')
+    save = page.get_by_role('button', name='Save document')
+    storage = page.locator('#storage')
+    pitch.fill('27')
+    pitch.press('Enter')
+    ready(page, 1)
+    accepted = page.locator('#identity').inner_text()
+    save.click()
+    expect(storage).to_have_text('Saved document revision 1.')
+    held = []
+
+    def hold_rejection(route):
+        ticket = route.request.post_data_json['ticket']
+        draft = json.loads(ticket['documentJson'])
+        assert draft['stages']['roofPitch']['pitchDeg'] == 24
+        reply = route.fetch(timeout=120000)
+        assert reply.status == 422 and 'at least 25' in reply.json()['error']
+        held.append((route, reply))
+
+    page.route('**/api/engineering/compile', hold_rejection)
+    pitch.fill('24')
+    pitch.press('Enter')
+    await_native_hold(page, lambda: held)
+    expect(page.locator('#analysis')).to_have_text('Compiling revision 2…')
+    save.click()
+    expect(storage).to_contain_text('The browser checkpoint was not changed.')
+    with page.expect_response(lambda reply: reply.url.endswith('/api/engineering/compile') and reply.status == 422,
+                              timeout=120000) as denied:
+        route, reply = held[0]
+        route.fulfill(response=reply)
+    assert 'at least 25' in denied.value.json()['error']
+    expect(page.locator('#analysis')).to_have_text('Revision 2 could not compile.')
+    save.click()
+    expect(storage).to_contain_text('The browser checkpoint was not changed.')
+    with page.expect_download() as download:
+        page.get_by_role('button', name='Export JSON').click()
+    draft = download.value
+    assert draft.suggested_filename == 'ovid-engineering-unaccepted-draft.json'
+    assert json.loads(Path(draft.path()).read_text())['stages']['roofPitch']['pitchDeg'] == 24
+    page.unroute('**/api/engineering/compile', hold_rejection)
+    with page.expect_response(lambda reply: reply.url.endswith('/api/engineering/compile'), timeout=120000) as loaded:
+        page.get_by_role('button', name='Load saved document').click()
+    assert loaded.value.ok
+    assert loaded.value.json()['documentIdentity']['digest'] == accepted.removeprefix('Compiled document ')
+    ready(page, 0)
+    expect(page.locator('#identity')).to_have_text(accepted)
+    expect(pitch).to_have_value('27')
 
 
 def check_imported_coordination_notes(page, optional_lining, ordinary_lighting):
@@ -537,9 +745,11 @@ def main():
                 page.get_by_role('button',name='Export JSON').click()
             assert json.loads(Path(download.value.path()).read_text())==initial
             if args.screenshot:page.screenshot(path=args.screenshot,full_page=True)
+            check_document_replacement_intents(page, args.url)
+            check_accepted_checkpoint(page, args.url)
             assert not errors,errors
             browser.close()
-            print('PASS Vite development module loading, shared compiled edit, exact export/CLI and undo',flush=True)
+            print('PASS Vite development module loading, shared compiled edit, exact export/CLI, undo, replacement ordering and accepted checkpoints',flush=True)
             return
         if args.finite_joint_document:
             check_finite_joint(page,args)

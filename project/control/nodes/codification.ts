@@ -13,7 +13,7 @@ export const codificationNodes = defineNodes([
     id: 'ADE-PRESITE-EDITOR', owners: ['ADE'],
     title: 'Protect current pre-site editor intent and admitted draft history',
     dependencies: ['PCO-PRESITE-EDITION', 'ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/ade/pre-site-editor-result.md']
   },
