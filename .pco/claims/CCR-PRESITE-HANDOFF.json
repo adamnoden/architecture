@@ -2,18 +2,20 @@
   "schemaVersion": 1,
   "node": "CCR-PRESITE-HANDOFF",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "eb7cffb4-6a55-4249-b724-ffb500695f59",
   "holder": {
     "kind": "chatgpt",
     "label": "Ovid pre-site compiler | GPT-6.2 Sol High"
   },
   "claimedAt": "2026-12-05T15:05:19.467Z",
-  "heartbeatAt": "2026-12-05T15:05:19.467Z",
-  "expiresAt": "2026-12-05T21:05:19.467Z",
+  "heartbeatAt": "2026-12-05T16:44:49.845Z",
+  "expiresAt": "2026-12-05T16:44:49.845Z",
   "checkpoint": {
     "evidence": "Exact private source seals 40c35f72, 5 focused and 12 adjacent tests, true scope and cross-source limits verified.",
     "next": "Stage only the tested owning body and closeout from live main; independent review and exact hosted + native gate before merge. No broader release."
   },
-  "branch": "work/zerg-ccr-presite-handoff-20261205"
+  "branch": "work/zerg-ccr-presite-handoff-20261205",
+  "releasedAt": "2026-12-05T16:44:49.845Z",
+  "releaseReason": "completed"
 }
