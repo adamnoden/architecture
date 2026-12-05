@@ -371,38 +371,63 @@ button('increase').addEventListener('click', () => edit(pitch.valueAsNumber + 1)
 button('decrease').addEventListener('click', () => edit(pitch.valueAsNumber - 1))
 for (const direction of ['undo', 'redo'] as const) button(direction).addEventListener('click', () => changed(replayEngineeringEdit(state, engineeringBase(state), direction)))
 button('pin').addEventListener('click', () => { if (current) { comparison = current; comparisonLabel = `Comparison · revision ${state.revision}`; draw() } })
-button('save').addEventListener('click', () => { localStorage.setItem(storageKey, saveEngineeringEdit(state)); element('storage').textContent = `Saved document revision ${state.revision}.` })
-async function load(saved: string) {
-  wallDrag.cancel()
-  const next = beginEngineeringEdit(JSON.parse(saved), id())
-  // Keep the previous document until the exact shared compiler admits the imported one.
+const hasAcceptedDraft = () => current !== undefined && currentEngineeringReply(state, active, current) !== undefined
+button('save').addEventListener('click', () => {
+  if (!hasAcceptedDraft()) {
+    element('storage').textContent = 'Draft not saved: no accepted engineering result. The browser checkpoint was not changed. Export JSON to keep a draft copy.'
+    return
+  }
+  localStorage.setItem(storageKey, saveEngineeringEdit(state))
+  element('storage').textContent = `Saved document revision ${state.revision}.`
+})
+let latestReplacement: symbol | undefined
+async function replaceDocument(read: () => string | null | Promise<string>, reportError: (message: string) => void) {
+  // Claim intent before reading the file or starting HTTP. A later replacement
+  // wins even while the same draft is visible; a draft edit also supersedes it.
+  const intent = Symbol()
+  latestReplacement = intent
   const starting = state
-  const ticket = engineeringTicket(next, id())
-  const reply = await request(ticket)
-  if (state !== starting) throw new Error('The document changed while loading. Import again to replace it.')
-  if (!currentEngineeringReply(next, ticket, reply)) throw new Error('Imported compilation returned a different document')
-  state = next; active = ticket; current = reply; comparison = reply; comparisonLabel = 'Loaded document'
-  showCoordinationDiagnostics(reply)
-  element('stale').textContent = ''
-  element('analysis').textContent = 'Engineering ready for revision 0.'
-  element('storage').textContent = 'Loaded saved document; all stages and bindings retained.'
-  controls(); draw()
+  const stillIntended = () => latestReplacement === intent && state === starting
+  wallDrag.cancel()
+  try {
+    const saved = await read()
+    if (!stillIntended()) return
+    if (saved === null) { element('storage').textContent = 'No saved document in this browser.'; return }
+    const next = beginEngineeringEdit(JSON.parse(saved), id())
+    // Keep the previous draft until the exact shared compiler admits this one.
+    const ticket = engineeringTicket(next, id())
+    const reply = await request(ticket)
+    if (!stillIntended()) return
+    if (!currentEngineeringReply(next, ticket, reply)) throw new Error('Imported compilation returned a different document')
+    state = next; active = ticket; current = reply; comparison = reply; comparisonLabel = 'Loaded document'
+    showCoordinationDiagnostics(reply)
+    element('stale').textContent = ''
+    element('analysis').textContent = 'Engineering ready for revision 0.'
+    element('storage').textContent = 'Loaded saved document; all stages and bindings retained.'
+    controls(); draw()
+  } catch (error) {
+    if (stillIntended()) reportError(String(error))
+  }
 }
+const showStorageError = (message: string) => { element('storage').textContent = message }
 button('reload').addEventListener('click', () => {
-  const saved = localStorage.getItem(storageKey)
-  if (!saved) { element('storage').textContent = 'No saved document in this browser.'; return }
-  void load(saved).catch(error => { element('storage').textContent = String(error) })
+  void replaceDocument(() => localStorage.getItem(storageKey) || null, showStorageError)
 })
 button('export').addEventListener('click', () => {
+  const accepted = hasAcceptedDraft()
   const url = URL.createObjectURL(new Blob([saveEngineeringEdit(state)], { type: 'application/json' }))
-  const link = document.createElement('a'); link.href = url; link.download = 'ovid-engineering-document.json'; link.click()
+  const link = document.createElement('a'); link.href = url
+  link.download = accepted ? 'ovid-engineering-document.json' : 'ovid-engineering-unaccepted-draft.json'
+  link.click()
+  if (!accepted) element('storage').textContent = 'Unaccepted draft backup. The browser checkpoint was not changed.'
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 })
 button('open-steel').addEventListener('click', () => {
-  void fetch('/api/engineering/steel-document').then(async response => {
+  void replaceDocument(async () => {
+    const response = await fetch('/api/engineering/steel-document')
     if (!response.ok) throw new Error('Steel comparison document unavailable')
-    await load(JSON.stringify(await response.json()))
-  }).catch(error => { showDiagnostic(String(error)) })
+    return JSON.stringify(await response.json())
+  }, showDiagnostic)
 })
 element('steel-wall').addEventListener('change', steelWallFields)
 element('steel-wall-edit').addEventListener('submit', event => {
@@ -421,11 +446,7 @@ const file = element<HTMLInputElement>('document-file')
 button('import').addEventListener('click', () => file.click())
 file.addEventListener('change', () => {
   const selected = file.files?.[0]; file.value = ''
-  const starting = state
-  if (selected) void selected.text().then(saved => {
-    if (state !== starting) throw new Error('The document changed while reading the file. Import again to replace it.')
-    return load(saved)
-  }).catch(error => { element('storage').textContent = String(error) })
+  if (selected) void replaceDocument(() => selected.text(), showStorageError)
 })
 for (const control of document.querySelectorAll<HTMLButtonElement>('button')) control.disabled = true
 pitch.disabled = true
