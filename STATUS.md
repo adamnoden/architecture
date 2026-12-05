@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 10 · **Active:** 0 · **Blocked:** 32 · **Held:** 2 · **Done:** 148 · **Cancelled:** 0
+**Structurally ready:** 9 · **Active:** 0 · **Blocked:** 32 · **Held:** 2 · **Done:** 149 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -21,7 +21,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Owner | Completion would immediately unlock |
 |---|---|---|---|
-| `CCR-PRESITE-HANDOFF` | Compile an explicit deterministic pre-site Reference House handoff | CCR | — |
 | `ADE-PRESITE-EDITOR` | Protect current pre-site editor intent and admitted draft history | ADE | — |
 | `HAD-PRESITE-REFERENCE` | Reconcile the pre-site Reference House architectural basis and drawing folio | HAD | — |
 | `HAD-INLET-RESOLUTION` | Resolve the selected incoming-water route and isolation station | HAD / MAT / IAS | — |
@@ -60,7 +59,7 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 | `MRA-03` | Vapour, condensation and drying assault | TRIAD-GATE |
 | `MRA-04` | Whole-house moisture failure matrix and adversarial gate | MRA-01, MRA-02, MRA-03 |
 | `MRA-05` | Post-BCR moisture assurance closeout | BCR-CONVERGENCE |
-| `PUB-PRESITE-EDITION` | Assemble and internally review the pre-site edition for the owner | HAD-PRESITE-REFERENCE, CCR-PRESITE-HANDOFF, ADE-PRESITE-EDITOR, PUB-PRESITE-PROOF |
+| `PUB-PRESITE-EDITION` | Assemble and internally review the pre-site edition for the owner | HAD-PRESITE-REFERENCE, ADE-PRESITE-EDITOR, PUB-PRESITE-PROOF |
 | `PLT-FINAL-FREEZE` | Final resolved-house plate integration and freeze | PLT-FINAL-PREP, PLT-PRINT-REVIEW, PLT-OWNER-FINAL-DESIGN-ACCEPTANCE, EDA-RENEWED |
 | `EDA-RENEWED` | Renewed editorial-doctrine assurance over enlarged final source | PLT-FINAL-PREP |
 | `PUB-02-FINAL` | Final private-object content, drawing and manufacture gate | EDA-RENEWED, PLT-FINAL-FREEZE |

@@ -5,7 +5,7 @@ export const codificationNodes = defineNodes([
     id: 'CCR-PRESITE-HANDOFF', owners: ['CCR'],
     title: 'Compile an explicit deterministic pre-site Reference House handoff',
     dependencies: ['PCO-PRESITE-EDITION', 'CCR-CHANGE-PROOF', 'CCR-CURRENT-GALLERY'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/ccr/pre-site-handoff-result.md']
   },
