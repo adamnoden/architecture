@@ -24,7 +24,6 @@ flowchart LR
   end
   subgraph g_HAD["HAD"]
     direction TB
-    n_HAD_PRESITE_REFERENCE["HAD-PRESITE-REFERENCE<br/>Reconcile the pre-site Reference House architectural basis and drawing folio<br/><b>READY</b>"]
     n_HAD_OWNER_DESIGN_REVIEW["HAD-OWNER-DESIGN-REVIEW<br/>Receive the owner’s decision on the coordinated architectural design<br/><b>BLOCKED</b>"]
   end
   subgraph g_IAS["IAS"]
@@ -140,7 +139,6 @@ flowchart LR
   n_MRA_02 --> n_MRA_04
   n_MRA_03 --> n_MRA_04
   n_BCR_CONVERGENCE --> n_MRA_05
-  n_HAD_PRESITE_REFERENCE --> n_PUB_PRESITE_EDITION
   n_PUB_PRESITE_PROOF --> n_PUB_PRESITE_EDITION
   n_PLT_FINAL_PREP --> n_PLT_FINAL_FREEZE
   n_PLT_PRINT_REVIEW --> n_PLT_FINAL_FREEZE
@@ -201,7 +199,6 @@ flowchart LR
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
   class n_CCR_CURRENT_RELEASE blocked;
-  class n_HAD_PRESITE_REFERENCE ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -349,7 +346,7 @@ flowchart LR
   end
   subgraph g_HAD["HAD"]
     direction TB
-    n_HAD_PRESITE_REFERENCE["HAD-PRESITE-REFERENCE<br/>Reconcile the pre-site Reference House architectural basis and drawing folio<br/><b>READY</b>"]
+    n_HAD_PRESITE_REFERENCE["HAD-PRESITE-REFERENCE<br/>Reconcile the pre-site Reference House architectural basis and drawing folio<br/><b>DONE</b>"]
     n_HAD_00["HAD-00<br/>Architectural brief, hierarchy and invariants<br/><b>DONE</b>"]
     n_HAD_01E["HAD-01E<br/>Exterior and courtyard architectural design<br/><b>DONE</b>"]
     n_HAD_01P["HAD-01P<br/>Principal-interior architectural design<br/><b>DONE</b>"]
@@ -987,7 +984,7 @@ flowchart LR
   class n_PCO_DISPATCH done;
   class n_PCO_APPLICABILITY done;
   class n_PCO_SWARM done;
-  class n_HAD_PRESITE_REFERENCE ready;
+  class n_HAD_PRESITE_REFERENCE done;
   class n_BSR_ROOT done;
   class n_IAS_00 done;
   class n_OAS_00 done;

@@ -1,0 +1,91 @@
+{
+  "schema": "had-presite-folio-source/1",
+  "baseline": "59dfd7641e7137957b4ddee24d3af77d0400cb76",
+  "edition": "held-pre-site",
+  "sourceAnchors": {
+    "project/had/studies/current-house.mjs": "58bf1a6248af8268de70d838cce23f249ce30b91",
+    "project/had/studies/inhabited-service-compose.mjs": "632421d4b4b4dcdc028590694e877d290d768485",
+    "project/had/studies/current-house-service-outputs.mjs": "ed9b9796099e5b8736d11a1d90bb93a566bfe12d",
+    "project/ias/studies/crafted-study-eye-level-day.svg": "2cc38c606ed0f0683c6e24f496e016a2626098c5",
+    "project/ias/studies/working-study-floor.svg": "84dc155c97cdedd6a60fef3ff946aeffcd588886",
+    "project/ias/crafted-room-kit-result.md": "c1802c692898eddf469d151433769a30cd30c1d1",
+    "project/ccr/studies/working-house-comparison.json": "e8c056b4eebd4bee4ddd8a3f0b10d04333f0efda",
+    "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+    "project/ccr/convergence-owner-review.md": "908d9e86b73aaf7b4fd16fd8f10ae88a23dfa46d",
+    "project/had/service-structural-applicability.md": "91e87bafe1f19403e8ec4846b44ff6437190a713",
+    "project/ias/studies/crafted-study-eye-level.mjs": "e7d78b8d5a75b25ba388d1a3c7b98f83306f94d8",
+    "project/had/inhabited-services-selection.md": "4ff15ebce20dccee4205a9cea70b7b1ab533db30",
+    "project/had/water-replan-result.md": "fff4ce4ddef614e4f5912ffc1f7fe072319091ef",
+    "project/had/court-intake-selection.md": "511707903ec2b5684660a88f7c22f281b14a54a8",
+    "docs/reference-house/current-house-basis.md": "8944948909f27fc95729d4c14cff167f492c5100"
+  },
+  "occupiedReference": {
+    "sourceId": "HAD-SERVICES-02",
+    "scope": "occupied-development-comparison",
+    "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+    "modelSha256": "b02e62253fdf1ec56617f8e70bf88a7cb11276975998379578c666ee0ae155df",
+    "inputReceipts": {
+      "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+      "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "project/mat/studies/service-material-offer.json": "e5686440fa6a3f68387576883b1e0c768e0596bb",
+      "project/mat/studies/tempered-kitchen-air.json": "b18044acaec99caf00eab9a542fff78e510857c9",
+      "project/mat/studies/local-extract-heat-and-store.json": "550709d0e0ca0acff81cb42e502640771f4ac2d0",
+      "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+      "project/mat/studies/whole-house-leakage-duty.json": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
+      "project/mat/studies/loggia-soffit.json": "c9c914169547bd42b90cd69512ba1a28d97ca6fe",
+      "project/mat/studies/joined-cooker-system.json": "d04dd78ba3fd040c7abd1aecb94aa9a3ce95d5e0",
+      "project/ias/studies/shared-family-bathing.json": "8f49647baf8c07260438fd909c11af8eaaad4ba8",
+      "project/ias/studies/household-water.json": "30c96e79dd3a35c96bb30e355b668c9a710a4060",
+      "project/ias/studies/fitted-wc-schedule.json": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
+      "project/ias/studies/utility-first-release.json": "be84a64623c8042a002af108a784b8668acd7542",
+      "project/ias/studies/utility-host-revised-route.json": "6573da78a943647c900ae876d6b0701dbe2ca0cb",
+      "project/str/studies/reconciled-house-interface.json": "4b680b7012bda54d4aff83da8f8718b3b191ea69",
+      "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
+      "project/str/studies/house-corner-rewind.json": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640"
+    },
+    "nativeDrawingSha256": {
+      "current-house-services.svg": "a9dc05f51af8a09b9f7de741d95525dc77c30e0804b75d00fe1006fbbab09db9",
+      "store-exchange.svg": "e4762aa811bbe5c81ff9a270c6469416032477848c647b663b0e9b76ee1809a0",
+      "selected-service-interfaces.svg": "503e3d4ece07803816ad5b61b3b62b561c0d3cb0cf40bf5b7263dd15ba6ff467"
+    }
+  },
+  "nominalReference": {
+    "sourceId": "RH-LAYOUT-REVISION-02",
+    "scope": "accepted-nominal-comparator",
+    "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e"
+  },
+  "stairComparisons": {
+    "scope": "different-source-geometry",
+    "nominalXYWHMm": [
+      417.5,
+      3832.5,
+      2400,
+      4335
+    ],
+    "occupiedXYWHMm": [
+      417.5,
+      4432.5,
+      2400,
+      4335
+    ],
+    "floorDatumsMm": [
+      0,
+      3450
+    ]
+  },
+  "studyComparison": {
+    "scope": "local-sw200-comparison-unselected",
+    "request": "project/ccr/studies/working-house-comparison.json",
+    "producer": "project/ias/studies/crafted-study-eye-level.mjs",
+    "day": "project/ias/studies/crafted-study-eye-level-day.svg",
+    "floor": "project/ias/studies/working-study-floor.svg"
+  },
+  "pages": {
+    "1": "occupiedReference: south elevation and cross-court datum section",
+    "2": "occupiedReference: furnished ground plan",
+    "3": "occupiedReference: furnished first plan",
+    "4": "studyComparison: fixed and removable day views",
+    "5": "studyComparison: local corner and floor",
+    "6": "authority and review limits (not another geometry source)"
+  }
+}
