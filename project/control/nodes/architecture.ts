@@ -5,7 +5,7 @@ export const architectureNodes = defineNodes([
     id: 'HAD-PRESITE-REFERENCE', owners: ['HAD'],
     title: 'Reconcile the pre-site Reference House architectural basis and drawing folio',
     dependencies: ['PCO-PRESITE-EDITION', 'HRS-BASELINE', 'HAD-03', 'PLT-CURRENT-REVIEW'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/had/pre-site-reference-result.md']
   },

@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 8 · **Active:** 0 · **Blocked:** 32 · **Held:** 2 · **Done:** 150 · **Cancelled:** 0
+**Structurally ready:** 7 · **Active:** 0 · **Blocked:** 32 · **Held:** 2 · **Done:** 151 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -21,11 +21,10 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Owner | Completion would immediately unlock |
 |---|---|---|---|
-| `HAD-PRESITE-REFERENCE` | Reconcile the pre-site Reference House architectural basis and drawing folio | HAD | — |
 | `HAD-INLET-RESOLUTION` | Resolve the selected incoming-water route and isolation station | HAD / MAT / IAS | — |
 | `IAS-ROOM-LIGHTING` | Adaptable room lighting and services | IAS / HAD | — |
 | `STR-FLOOR-PORTAL` | Resolve the floor collector and portal load path before house selection | STR | ROF-RWT-GATE |
-| `PUB-PRESITE-PROOF` | Write and render the bounded pre-site book and drawing proof | PUB / EDA | — |
+| `PUB-PRESITE-PROOF` | Write and render the bounded pre-site book and drawing proof | PUB / EDA | PUB-PRESITE-EDITION |
 | `DPL-COMMISSION` | Receive owner-nominated real plot and authorised assessment scope | DPL | DPL-SITE-ASSESSMENT |
 | `PHY-04` | Wall/ceiling movement-junction build and test | PHY | — |
 | `EPR-RH11` | Obtain and process competent Reference House reviews | EPR | — |
@@ -58,7 +57,7 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 | `MRA-03` | Vapour, condensation and drying assault | TRIAD-GATE |
 | `MRA-04` | Whole-house moisture failure matrix and adversarial gate | MRA-01, MRA-02, MRA-03 |
 | `MRA-05` | Post-BCR moisture assurance closeout | BCR-CONVERGENCE |
-| `PUB-PRESITE-EDITION` | Assemble and internally review the pre-site edition for the owner | HAD-PRESITE-REFERENCE, PUB-PRESITE-PROOF |
+| `PUB-PRESITE-EDITION` | Assemble and internally review the pre-site edition for the owner | PUB-PRESITE-PROOF |
 | `PLT-FINAL-FREEZE` | Final resolved-house plate integration and freeze | PLT-FINAL-PREP, PLT-PRINT-REVIEW, PLT-OWNER-FINAL-DESIGN-ACCEPTANCE, EDA-RENEWED |
 | `EDA-RENEWED` | Renewed editorial-doctrine assurance over enlarged final source | PLT-FINAL-PREP |
 | `PUB-02-FINAL` | Final private-object content, drawing and manufacture gate | EDA-RENEWED, PLT-FINAL-FREEZE |
