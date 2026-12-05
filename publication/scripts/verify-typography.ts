@@ -5,13 +5,18 @@ import { resolve } from 'node:path'
 import { parsePdfPageSizes } from './pdf-page-geometry.js'
 import { publicationFigurePlacements } from '../figures.js'
 import { publicationPlatePlacements } from '../plates-current.js'
+import { dependenciesForAdapter } from '../adapters.js'
+import { assertFreshPreSiteIdentity, freshPreSiteIdentity, preSiteImprintMatches, preSiteReaderFiles } from '../pre-site/proof-identity.js'
+import { preSiteCoda, preSiteLabel, preSiteProofDir, preSiteProofEntries, preSiteProseInputs } from '../pre-site/profile.js'
 import { publicationEntries } from '../publication.js'
 import { posix } from 'node:path'
 import { compilePublicationPlanAssets, currentPublicationAssetPaths } from '../current-assets.js'
 import { readGeorgianDesignSnapshot } from '../../compiler/reference-house/current-design/georgian-source.js'
 
 const repoRoot = resolve(import.meta.dirname, '../..')
-const proofRoot = resolve(repoRoot, 'publication/.proof/typ09b')
+const preSite = process.argv.includes('--pre-site')
+const proofRoot = resolve(repoRoot, preSite ? preSiteProofDir : 'publication/.proof/typ09b')
+const entries = preSite ? preSiteProofEntries : publicationEntries
 const diagnosticsRoot = resolve(proofRoot, 'diagnostics')
 await mkdir(diagnosticsRoot, { recursive: true })
 
@@ -32,7 +37,7 @@ const divisions = [
   { id: 'part-iii', title: 'Part III — Patterns and Generative Sequences' },
   { id: 'part-iv', title: 'Part IV — The Reference House: Design Proposition' },
   { id: 'part-v', title: 'Part V — Making and Proving the Platform' },
-  { id: 'part-vi', title: 'Part VI — The House' }
+  { id: 'part-vi', title: preSite ? preSiteCoda.title : 'Part VI — The House' }
 ] as const
 
 const command = (name: string, args: string[]): string => execFileSync(name, args, { cwd: repoRoot, encoding: 'utf8' })
@@ -68,6 +73,25 @@ function hasStandaloneFolio(page: string): boolean {
 }
 
 const metadata = JSON.parse(await readFile(resolve(repoRoot, 'publication/metadata.json'), 'utf8')) as any
+const freshIdentity = preSite ? freshPreSiteIdentity(repoRoot) : undefined
+if (freshIdentity) {
+  const build = JSON.parse(await readFile(resolve(proofRoot, 'build.json'), 'utf8'))
+  assertFreshPreSiteIdentity(build.freshIdentity, freshIdentity)
+  if (build.revision !== freshIdentity.sourceCommit || build.editionDate !== freshIdentity.editionDate) {
+    throw new Error('Fresh pre-site prepared imprint does not match the current source identity.')
+  }
+  const inputs = new Set([...preSiteProseInputs, ...entries.flatMap(entry => [entry.source, ...dependenciesForAdapter(entry.adapter)])])
+  if (build.profile !== 'pre-site' || build.mode !== 'full' || build.output !== 'ovids-house-pre-site-proof.pdf'
+      || JSON.stringify(build.entries) !== JSON.stringify(entries) || build.editorialInputs?.join() !== preSiteProseInputs.join()
+      || Object.keys(build.sourceSha256 ?? {}).length !== inputs.size) {
+    throw new Error('Pre-site prepared manifest/inputs do not match the current proof profile.')
+  }
+  for (const path of inputs) {
+    if (build.sourceSha256[path] !== await sha256File(resolve(repoRoot, path))) {
+      throw new Error(`Pre-site proof input changed after composition: ${path}.`)
+    }
+  }
+}
 const integration = JSON.parse(await readFile(resolve(proofRoot, 'typography-integration.json'), 'utf8')) as any
 if (integration.canonicalMutation !== false || integration.productionThemeMigrated !== true) {
   throw new Error('Production typography integration evidence lost its no-canonical-mutation / production-migration boundary.')
@@ -77,7 +101,7 @@ if (transforms.semanticDivisionOpenings !== 6) throw new Error(`Expected six sem
 if ((transforms.semanticEntryOpenings ?? 0) < 50) throw new Error(`Suspicious production entry-opening count: ${transforms.semanticEntryOpenings}.`)
 if (transforms.partINoteCitationRows !== 31 || (transforms.partINoteUrlRows ?? 0) < 20) throw new Error('Part I Notes production role mapping drifted.')
 if ((transforms.scheduleRecords ?? 0) < 20 || transforms.arrowSequences !== 2 || (transforms.referenceUrlRows ?? 0) < 5) throw new Error('TYP-05 production mixed-content transforms are incomplete.')
-const sourceByEntry = new Map(publicationEntries.map(entry => [entry.id, entry.source]))
+const sourceByEntry = new Map(entries.map(entry => [entry.id, entry.source]))
 const expectedSvgPaths = new Set([
   ...publicationFigurePlacements().map(placement => ({ entryId: placement.entryId, image: placement.image })),
   ...publicationPlatePlacements().flatMap(placement => placement.views.map(view => ({ entryId: placement.entryId, image: view.image }))),
@@ -106,11 +130,12 @@ const pageCounts: Record<'a4' | 'b5', number> = { a4: 0, b5: 0 }
 const failures: string[] = []
 
 for (const format of ['a4', 'b5'] as const) {
-  const pdf = resolve(proofRoot, format, `publication-typography-production-${format}.pdf`)
+  const readerPath = preSite ? preSiteReaderFiles[format] : `${format}/publication-typography-production-${format}.pdf`
+  const pdf = resolve(proofRoot, readerPath)
   const info = command('pdfinfo', [pdf])
   const pages = parsePageCount(info)
   pageCounts[format] = pages
-  if (format === 'a4' && pages !== metadata.workingEdition.pages) {
+  if (!preSite && format === 'a4' && pages !== metadata.workingEdition.pages) {
     failures.push(`A4 page ledger drift: PDF has ${pages}, publication metadata records ${metadata.workingEdition.pages}.`)
   }
 
@@ -143,7 +168,10 @@ for (const format of ['a4', 'b5'] as const) {
 
   const rawPages = extraction.stdout.split('\f').filter((page, index, all) => index < all.length - 1 || page.trim())
   const textPages = rawPages.map(normalized)
-  const titleIndex = textPages.findIndex((page) => page.includes('WORKING EDITION') && page.includes('Ovid’s House'))
+  // The visibly tracked small caps can extract with spaces between their letters.
+  const titleIndex = textPages.findIndex(page => page.includes('Ovid’s House') && (preSite
+    ? page.replaceAll(' ', '').includes(preSiteLabel.toUpperCase().replaceAll(' ', ''))
+    : page.includes('WORKING EDITION')))
   if (titleIndex < 0) throw new Error(`${format.toUpperCase()} title page not found.`)
   if (/Revision\b|adamnoden\.github\.io\/architecture\/|\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}\b/.test(textPages[titleIndex])) {
     failures.push(`${format.toUpperCase()} principal title page contains provenance metadata.`)
@@ -152,6 +180,10 @@ for (const format of ['a4', 'b5'] as const) {
   if (imprintIndex < 0) throw new Error(`${format.toUpperCase()} imprint page not found.`)
   if (!textPages[imprintIndex].includes('Revision') || !textPages[imprintIndex].includes('adamnoden.github.io/architecture/')) {
     failures.push(`${format.toUpperCase()} imprint page does not carry moved provenance.`)
+  }
+
+  if (freshIdentity && (imprintIndex !== 1 || !preSiteImprintMatches(textPages[imprintIndex], freshIdentity))) {
+    failures.push(`${format.toUpperCase()} printed imprint is not the full expected fresh revision ${freshIdentity.sourceCommit}.`)
   }
 
   const divisionPages: Record<string, number> = {}
@@ -181,7 +213,7 @@ for (const format of ['a4', 'b5'] as const) {
   if (chapterNineIndex < 0) failures.push(`${format.toUpperCase()} chapter 9 opening not found.`)
   else if (!hasStandaloneFolio(rawPages[chapterNineIndex])) failures.push(`${format.toUpperCase()} chapter 9 opening lost its retained folio.`)
 
-  const normalization = JSON.parse(await readFile(resolve(proofRoot, format, `publication-typography-production-${format}.destination-normalization.json`), 'utf8')) as any
+  const normalization = JSON.parse(await readFile(pdf.replace(/\.pdf$/, '.destination-normalization.json'), 'utf8')) as any
   if (
     normalization.packet !== 'TYP-09C' ||
     normalization.schemaVersion !== 2 ||
@@ -194,12 +226,47 @@ for (const format of ['a4', 'b5'] as const) {
     failures.push(`${format.toUpperCase()} reproducible PDF-normalization evidence is invalid.`)
   }
 
+  const pdfSha256 = await sha256File(pdf)
+  let readerCodaPage: number | undefined
+  if (preSite) {
+    const context = format.toUpperCase()
+    const coda = openingIndex(textPages, preSiteCoda.title)
+    const guide = openingIndex(textPages, "Reader's Guide")
+    const interior = openingIndex(textPages, 'The Interior Architecture System')
+    const opening = openingIndex(textPages, 'Openings as Replaceable Assemblies')
+    const { outlines } = JSON.parse(command('qpdf', ['--json', '--json-key=outlines', pdf]))
+    const correctCodaBookmark = outlines.filter((item: { title: string; destpageposfrom1: number }) =>
+      item.title === preSiteCoda.title && item.destpageposfrom1 === coda + 1).length === 1
+    readerCodaPage = coda + 1
+    if (titleIndex !== 0 || coda < 0 || !textPages[coda]?.includes('how much can stay?')
+        || !textPages[coda]?.includes('Pre-site Design Folio')
+        || !textPages[coda + 1]?.startsWith('Pattern Reference')
+        || !correctCodaBookmark || !info.split('\n').some(line => line.startsWith('Title:') && line.includes(preSiteLabel))
+        || normalization.outputSha256 !== pdfSha256 || normalization.deterministicOneSha256 !== pdfSha256
+        || normalization.deterministicTwoSha256 !== pdfSha256) {
+      failures.push(`${context} pre-site coda, bookmark, finished proof identity or transition is incorrect.`)
+    }
+    const guideText = textPages.slice(guide, guide + 3).join(' ')
+    for (const required of ['the nominal layout', 'Pre-site Design Folio, pages 1–3', 'a low larder',
+      'an eastern service passage', 'a separate Study model', 'it does not claim that the two designs have become one']) {
+      if (guide < 0 || !guideText.toLowerCase().includes(required.toLowerCase())) {
+        failures.push(`${context} pre-site guide lacks ${required}.`)
+      }
+    }
+    if (interior < 0 || !textPages[interior].includes('The Crafted Room Kit')
+        || opening < 0 || !textPages[opening].includes('mechanically fixed')
+        || /The eventual resolved plans|This structural placeholder|This chapter interface is reserved|This part is intentionally spare/i.test(textPages.join(' '))) {
+      failures.push(`${context} pre-site chapter content or edition framing is stale.`)
+    }
+  }
+
   results[format] = {
     ...blockImplication(pages),
     pageWidthPt: target.widthPt,
     pageHeightPt: target.heightPt,
     finishedFonts: fonts,
-    pdfSha256: await sha256File(pdf),
+    pdfSha256,
+    ...(preSite ? { readerCodaPage, readerPath } : {}),
     titlePage: titleIndex + 1,
     imprintPage: imprintIndex + 1,
     divisionPages,
@@ -219,7 +286,8 @@ for (const format of ['a4', 'b5'] as const) {
 
 const verification = {
   schemaVersion: 2,
-  packet: 'TYP-09C',
+  packet: preSite ? 'PUB-PRESITE-PROOF' : 'TYP-09C',
+  ...(freshIdentity ? { kind: 'fresh private reader proof; not print, construction or joined-edition acceptance', freshIdentity } : {}),
   result: failures.length ? 'FAIL' : 'PASS',
   formats: results,
   comparison: {

@@ -4,8 +4,11 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig } from '@vivliostyle/cli'
 
 const publicationRoot = dirname(fileURLToPath(import.meta.url))
-const workRoot = resolve(publicationRoot, '.work')
+const profile = process.env.PUBLICATION_PROFILE
+if (profile !== undefined && profile !== 'pre-site') throw new Error(`Unknown publication profile: ${profile}`)
+const workRoot = resolve(publicationRoot, profile ? '.proof/presite/work' : '.work')
 const build = JSON.parse(readFileSync(resolve(workRoot, 'build.json'), 'utf8'))
+if (build.profile !== profile) throw new Error('Prepared publication profile does not match the render profile.')
 const fullPublication = build.mode === 'full'
 const format = fullPublication && process.env.PUBLICATION_FORMAT === 'b5' ? 'b5' : 'a4'
 
@@ -62,5 +65,5 @@ export default defineConfig({
     sectionDepth: 1
   },
   workspaceDir: resolve(workRoot, `vivliostyle-${format}`),
-  output: { path: resolve(publicationRoot, 'dist', outputName), format: 'pdf' }
+  output: { path: resolve(publicationRoot, profile ? '.proof/presite' : 'dist', outputName), format: 'pdf' }
 })

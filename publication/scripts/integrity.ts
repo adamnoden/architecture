@@ -3,6 +3,7 @@ import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { applyAdapter, createAdapterContext } from '../adapters.js'
 import { applyPublicationFigures } from '../figures.js'
+import { preSiteProofEntries, preSiteProse } from '../pre-site/profile.js'
 import { primerPublicationEntries, publicationEntries } from '../publication.js'
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
@@ -27,8 +28,11 @@ function stripMarkdownDestinations(markdown: string): string {
 
 const failures: string[] = []
 
-for (const entry of [...publicationEntries, ...primerPublicationEntries]) {
-  const raw = readFileSync(sourcePath(entry.source), 'utf8')
+const passes = [{ entries: [...publicationEntries, ...primerPublicationEntries], preSite: false }]
+if (process.argv.includes('--pre-site')) passes.push({ entries: [...preSiteProofEntries], preSite: true })
+for (const { entries, preSite } of passes) for (const entry of entries) {
+  const source = readFileSync(sourcePath(entry.source), 'utf8')
+  const raw = preSite ? preSiteProse(entry.id, source, path => readFileSync(sourcePath(path), 'utf8')) : source
   const adapted = applyAdapter(entry.adapter, raw, createAdapterContext(entry.adapter, { repoRoot, workSourceRoot: repoRoot }))
   const composed = entry.kind === 'primer' ? adapted : applyPublicationFigures(entry.id, adapted)
   const prose = stripMarkdownDestinations(composed)

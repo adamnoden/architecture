@@ -19,8 +19,7 @@ flowchart LR
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
-    n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>READY</b>"]
-    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>BLOCKED</b>"]
+    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -139,7 +138,6 @@ flowchart LR
   n_MRA_02 --> n_MRA_04
   n_MRA_03 --> n_MRA_04
   n_BCR_CONVERGENCE --> n_MRA_05
-  n_PUB_PRESITE_PROOF --> n_PUB_PRESITE_EDITION
   n_PLT_FINAL_PREP --> n_PLT_FINAL_FREEZE
   n_PLT_PRINT_REVIEW --> n_PLT_FINAL_FREEZE
   n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE --> n_PLT_FINAL_FREEZE
@@ -217,8 +215,7 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
-  class n_PUB_PRESITE_PROOF ready;
-  class n_PUB_PRESITE_EDITION blocked;
+  class n_PUB_PRESITE_EDITION ready;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;
   class n_PUB_02_FINAL blocked;
@@ -341,8 +338,8 @@ flowchart LR
     n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
-    n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>READY</b>"]
-    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>BLOCKED</b>"]
+    n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
+    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -1077,8 +1074,8 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
-  class n_PUB_PRESITE_PROOF ready;
-  class n_PUB_PRESITE_EDITION blocked;
+  class n_PUB_PRESITE_PROOF done;
+  class n_PUB_PRESITE_EDITION ready;
   class n_PLT_CURRENT_REVIEW done;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;

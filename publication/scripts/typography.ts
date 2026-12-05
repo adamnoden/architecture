@@ -5,6 +5,7 @@ import { extname, posix, resolve } from 'node:path'
 import { fetchPublicationFonts, type PublicationFontSlot } from '../fonts.js'
 import { publicationFigurePlacements } from '../figures.js'
 import { publicationPlatePlacements } from '../plates-current.js'
+import { preSiteProofEntries } from '../pre-site/profile.js'
 import { publicationEntries, type PublicationEntry } from '../publication.js'
 import type { CurrentPublicationAssets } from '../current-assets.js'
 
@@ -216,7 +217,12 @@ export async function applyProductionTypography(context: ProductionTypographyCon
   const buildPath = resolve(workRoot, 'build.json')
   const build = JSON.parse(await readFile(buildPath, 'utf8')) as Build
   if (build.mode !== 'full') throw new Error(`Production typography integration requires full mode, received ${build.mode}.`)
-  if (build.entries.length !== publicationEntries.length) throw new Error('Production typography entry count drifted from canonical publication order.')
+  const preSite = build.profile === 'pre-site'
+  const entries = preSite ? preSiteProofEntries : publicationEntries
+  if (build.entries.length !== entries.length
+      || (preSite && JSON.stringify(build.entries) !== JSON.stringify(entries))) {
+    throw new Error('Production typography entries drifted from the selected publication order.')
+  }
 
   const fontSlots = await fetchPublicationFonts(resolve(workRoot, 'publication-fonts'))
   const fontDefinitions = [
@@ -289,7 +295,7 @@ export async function applyProductionTypography(context: ProductionTypographyCon
   }
   await writeFile(partIVPath, partIVWithExplanations, 'utf8')
 
-  const entryById = new Map(publicationEntries.map((entry) => [entry.id, entry]))
+  const entryById = new Map(entries.map((entry) => [entry.id, entry]))
   const controlledAssets = new Set<string>()
   for (const placement of publicationFigurePlacements()) {
     const entry = entryById.get(placement.entryId)
@@ -340,7 +346,7 @@ export async function applyProductionTypography(context: ProductionTypographyCon
   let entryOpenings = 0
   let noteRows = 0
   let noteUrls = 0
-  for (const entry of publicationEntries) {
+  for (const entry of entries) {
     if (entry.kind === 'back-matter') currentDivision = 'Appendices'
     if (entry.kind === 'part') currentDivision = entry.title
     const preparedPath = resolve(workSourceRoot, entry.source)
