@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "PCO-PRESITE-EDITION",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4e740045-0e55-4d66-9bef-570c57c98886",
   "holder": {
     "kind": "chatgpt",
     "label": "Ovid pre-site registry coordinator"
   },
   "claimedAt": "2026-12-05T13:29:05.898Z",
-  "heartbeatAt": "2026-12-05T13:29:05.898Z",
-  "expiresAt": "2026-12-05T17:29:05.898Z",
+  "heartbeatAt": "2026-12-05T15:02:18.123Z",
+  "expiresAt": "2026-12-05T15:02:18.123Z",
   "checkpoint": {
     "evidence": "Owner-directed scope and exceptional create-if-absent registration recorded in issue #1665; exact registry-only tree aa10b092 passed independent and native validation.",
     "next": "Require full exact hosted Validate and fresh canonical merge-check; verify landed tree before ordinary specialist claims. Temporary automatic dispatch fail-closed until registered; no previous lease or gate takeover."
   },
   "branch": "work/zerg-pco-presite-edition-20261205",
-  "note": "Registry only, five bounded pre-site scopes; no final approval, existing gate changes, design or feature edits. Scope issue #1665."
+  "note": "Registry only, five bounded pre-site scopes; no final approval, existing gate changes, design or feature edits. Scope issue #1665.",
+  "releasedAt": "2026-12-05T15:02:18.123Z",
+  "releaseReason": "completed"
 }
