@@ -2,18 +2,20 @@
   "schemaVersion": 1,
   "node": "PUB-PRESITE-PROOF",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "2fc72e57-67f3-4940-9bac-57fdfef6cebd",
   "holder": {
     "kind": "chatgpt",
     "label": "Ovid pre-site book | GPT-6.2 Astra High"
   },
   "claimedAt": "2026-12-05T15:05:19.487Z",
-  "heartbeatAt": "2026-12-05T18:16:42.997Z",
-  "expiresAt": "2026-12-06T00:16:42.997Z",
+  "heartbeatAt": "2026-12-05T21:45:28.146Z",
+  "expiresAt": "2026-12-05T21:45:28.146Z",
   "checkpoint": {
     "evidence": "Exact opt-in profile ea809127 with reviewed private B5 and A4 and canonical defaults; final branch requires a fresh actual re-render.",
     "next": "Stage only the tested owning body and closeout from live main; independent review and exact hosted + native gate before merge. No broader release."
   },
-  "branch": "work/zerg-pub-presite-proof-20261205"
+  "branch": "work/zerg-pub-presite-proof-20261205",
+  "releasedAt": "2026-12-05T21:45:28.146Z",
+  "releaseReason": "completed"
 }
