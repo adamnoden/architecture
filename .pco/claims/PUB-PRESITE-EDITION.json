@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "node": "PUB-PRESITE-EDITION",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "16138568-6c44-4e0c-a4f4-a96d979c2f34",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "Ovid pre-site integration | GPT-6.1 Sol High"
+  },
+  "claimedAt": "2026-12-05T21:46:44.796Z",
+  "heartbeatAt": "2026-12-05T21:46:44.796Z",
+  "expiresAt": "2026-12-06T03:46:44.796Z",
+  "checkpoint": {
+    "evidence": "Four scoped closeouts landed; exact 51bc7a1a PCO validated. No joined object yet.",
+    "next": "Assemble one private source-linked recipient object; independently cold review technical, geometric, adversarial and editorial boundaries against its actual digest. No public or construction release."
+  },
+  "branch": "work/zerg-pub-presite-edition-20261205"
+}
