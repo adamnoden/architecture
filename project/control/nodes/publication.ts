@@ -2,6 +2,22 @@ import { defineNodes } from '../types.js'
 
 export const publicationNodes = defineNodes([
   {
+    id: 'PUB-PRESITE-PROOF', owners: ['PUB', 'EDA'],
+    title: 'Write and render the bounded pre-site book and drawing proof',
+    dependencies: ['PCO-PRESITE-EDITION', 'PUB-02-PREP', 'EDA-ADAPTER', 'EDA-NARRATIVE', 'PLT-CURRENT-REVIEW'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'self-service' },
+    closeoutEvidence: ['project/pub/pre-site-proof-result.md']
+  },
+  {
+    id: 'PUB-PRESITE-EDITION', owners: ['PUB', 'HAD', 'CCR', 'ADE'],
+    title: 'Assemble and internally review the pre-site edition for the owner',
+    dependencies: ['HAD-PRESITE-REFERENCE', 'CCR-PRESITE-HANDOFF', 'ADE-PRESITE-EDITOR', 'PUB-PRESITE-PROOF'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'self-service' },
+    closeoutEvidence: ['project/pub/pre-site-edition-result.md']
+  },
+  {
     id: 'PLT-CURRENT-REVIEW',
     owners: ['PLT'],
     title: 'Current-house digital plate capability and review handoff',

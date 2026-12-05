@@ -2,6 +2,22 @@ import { defineNodes } from '../types.js'
 
 export const codificationNodes = defineNodes([
   {
+    id: 'CCR-PRESITE-HANDOFF', owners: ['CCR'],
+    title: 'Compile an explicit deterministic pre-site Reference House handoff',
+    dependencies: ['PCO-PRESITE-EDITION', 'CCR-CHANGE-PROOF', 'CCR-CURRENT-GALLERY'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'self-service' },
+    closeoutEvidence: ['project/ccr/pre-site-handoff-result.md']
+  },
+  {
+    id: 'ADE-PRESITE-EDITOR', owners: ['ADE'],
+    title: 'Protect current pre-site editor intent and admitted draft history',
+    dependencies: ['PCO-PRESITE-EDITION', 'ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'self-service' },
+    closeoutEvidence: ['project/ade/pre-site-editor-result.md']
+  },
+  {
     id: 'PCO-EXECUTABLE-DESIGN', owners: ['PCO'],
     title: 'Require executable design, early current-house integration and an editor-ready model contract',
     dependencies: ['PCO-REVIEW-POLICY'], lifecycle: 'complete',
