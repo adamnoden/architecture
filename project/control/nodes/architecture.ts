@@ -2,6 +2,14 @@ import { defineNodes } from '../types.js'
 
 export const architectureNodes = defineNodes([
   {
+    id: 'HAD-PRESITE-REFERENCE', owners: ['HAD'],
+    title: 'Reconcile the pre-site Reference House architectural basis and drawing folio',
+    dependencies: ['PCO-PRESITE-EDITION', 'HRS-BASELINE', 'HAD-03', 'PLT-CURRENT-REVIEW'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'self-service' },
+    closeoutEvidence: ['project/had/pre-site-reference-result.md']
+  },
+  {
     id: 'BSR-ROOT',
     owners: ['BSR'],
     title: 'Book structure root and authority handoff',

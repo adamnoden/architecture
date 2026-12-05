@@ -12,6 +12,17 @@ Completed/cancelled history is omitted here so the current dependency frontier r
 %%{init: {"theme":"base","themeVariables":{"background":"#f7f6f2","primaryColor":"#f0eee9","primaryBorderColor":"#c9c6bd","primaryTextColor":"#20221f","clusterBkg":"#f8f7f4","clusterBorder":"#ccc9c1","lineColor":"#9eaaa1","fontFamily":"ui-sans-serif, system-ui, sans-serif","fontSize":"15px"},"flowchart":{"htmlLabels":true,"useMaxWidth":false,"nodeSpacing":42,"rankSpacing":68,"curve":"basis"}}}%%
 flowchart LR
   %% Generated from project/control. Do not hand-edit graph topology.
+  subgraph g_CCR["CCR"]
+    direction TB
+    n_CCR_PRESITE_HANDOFF["CCR-PRESITE-HANDOFF<br/>Compile an explicit deterministic pre-site Reference House handoff<br/><b>READY</b>"]
+  end
+  subgraph g_ADE["ADE"]
+    direction TB
+    n_ADE_PRESITE_EDITOR["ADE-PRESITE-EDITOR<br/>Protect current pre-site editor intent and admitted draft history<br/><b>READY</b>"]
+    n_ADE_DETAILS["ADE-DETAILS<br/>Produce source-bound technical bay drawings and details<br/><b>BLOCKED</b>"]
+    n_ADE_SCHEDULES["ADE-SCHEDULES<br/>Produce linked bay schedules specifications and quantities<br/><b>BLOCKED</b>"]
+    n_ADE_EVIDENCE["ADE-EVIDENCE<br/>Bind bay calculations and external evidence to controlling inputs<br/><b>BLOCKED</b>"]
+  end
   subgraph g_SHARED["Shared integration gates"]
     direction TB
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
@@ -19,9 +30,12 @@ flowchart LR
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
+    n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>READY</b>"]
+    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>BLOCKED</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
+    n_HAD_PRESITE_REFERENCE["HAD-PRESITE-REFERENCE<br/>Reconcile the pre-site Reference House architectural basis and drawing folio<br/><b>READY</b>"]
     n_HAD_OWNER_DESIGN_REVIEW["HAD-OWNER-DESIGN-REVIEW<br/>Receive the owner’s decision on the coordinated architectural design<br/><b>BLOCKED</b>"]
   end
   subgraph g_IAS["IAS"]
@@ -77,12 +91,6 @@ flowchart LR
     direction TB
     n_PUB_02_FINAL["PUB-02-FINAL<br/>Final private-object content, drawing and manufacture gate<br/><b>BLOCKED</b>"]
   end
-  subgraph g_ADE["ADE"]
-    direction TB
-    n_ADE_DETAILS["ADE-DETAILS<br/>Produce source-bound technical bay drawings and details<br/><b>BLOCKED</b>"]
-    n_ADE_SCHEDULES["ADE-SCHEDULES<br/>Produce linked bay schedules specifications and quantities<br/><b>BLOCKED</b>"]
-    n_ADE_EVIDENCE["ADE-EVIDENCE<br/>Bind bay calculations and external evidence to controlling inputs<br/><b>BLOCKED</b>"]
-  end
   subgraph g_DEL["DEL"]
     direction TB
     n_DEL_BAY_PACK["DEL-BAY-PACK<br/>Assemble one coherent construction-bay review issue<br/><b>BLOCKED</b>"]
@@ -137,6 +145,10 @@ flowchart LR
   n_MRA_02 --> n_MRA_04
   n_MRA_03 --> n_MRA_04
   n_BCR_CONVERGENCE --> n_MRA_05
+  n_HAD_PRESITE_REFERENCE --> n_PUB_PRESITE_EDITION
+  n_CCR_PRESITE_HANDOFF --> n_PUB_PRESITE_EDITION
+  n_ADE_PRESITE_EDITOR --> n_PUB_PRESITE_EDITION
+  n_PUB_PRESITE_PROOF --> n_PUB_PRESITE_EDITION
   n_PLT_FINAL_PREP --> n_PLT_FINAL_FREEZE
   n_PLT_PRINT_REVIEW --> n_PLT_FINAL_FREEZE
   n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE --> n_PLT_FINAL_FREEZE
@@ -166,6 +178,8 @@ flowchart LR
   n_BCR_CONVERGENCE --> n_DEL_CURRENT
 
   linkStyle default stroke:#aab1a9,stroke-width:1.5px;
+  style g_CCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
+  style g_ADE fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_IAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -179,7 +193,6 @@ flowchart LR
   style g_PLT fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_EDA fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_PUB fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
-  style g_ADE fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_DEL fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_EPR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_DPL fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -195,7 +208,10 @@ flowchart LR
   classDef claimGrace fill:#eee5d8,stroke:#957044,color:#634a2d,stroke-width:3px,stroke-dasharray:4 3;
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
+  class n_CCR_PRESITE_HANDOFF ready;
+  class n_ADE_PRESITE_EDITOR ready;
   class n_CCR_CURRENT_RELEASE blocked;
+  class n_HAD_PRESITE_REFERENCE ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -214,6 +230,8 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
+  class n_PUB_PRESITE_PROOF ready;
+  class n_PUB_PRESITE_EDITION blocked;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;
   class n_PUB_02_FINAL blocked;
@@ -259,12 +277,26 @@ flowchart LR
     n_CCR_STAIR["CCR-STAIR<br/>Repair stair datum arithmetic and discrete topology<br/><b>DONE</b>"]
     n_CCR_DRAINAGE["CCR-DRAINAGE<br/>Repair drainage declaration validity and source consistency<br/><b>DONE</b>"]
     n_CCR_IDENTITY["CCR-IDENTITY<br/>Adjudicate identity guarantees and integrate correctness repairs<br/><b>DONE</b>"]
+    n_CCR_PRESITE_HANDOFF["CCR-PRESITE-HANDOFF<br/>Compile an explicit deterministic pre-site Reference House handoff<br/><b>READY</b>"]
     n_CCR_CURRENT_COMPILE["CCR-CURRENT-COMPILE<br/>Implement the explicit current-house compile path without historical fallback<br/><b>DONE</b>"]
     n_CCR_CHANGE_PROOF["CCR-CHANGE-PROOF<br/>Prove end-to-end change propagation and selective evidence invalidation<br/><b>DONE</b>"]
+  end
+  subgraph g_ADE["ADE"]
+    direction TB
+    n_ADE_PRESITE_EDITOR["ADE-PRESITE-EDITOR<br/>Protect current pre-site editor intent and admitted draft history<br/><b>READY</b>"]
+    n_ADE_BROWSER_EDITOR["ADE-BROWSER-EDITOR<br/>Demonstrate browser authoring through the shared current engineering document<br/><b>DONE</b>"]
+    n_ADE_DELIVERY_AUDIT["ADE-DELIVERY-AUDIT<br/>Map construction-information needs to existing capabilities<br/><b>DONE</b>"]
+    n_ADE_SECTION_VIEW["ADE-SECTION-VIEW<br/>Prove source-owned orthographic cut, context and occlusion semantics<br/><b>DONE</b>"]
+    n_ADE_SECTION_PARITY["ADE-SECTION-PARITY<br/>Migrate principal and service sections to source-bound visible geometry and cross-view parity<br/><b>DONE</b>"]
+    n_ADE_MODEL["ADE-MODEL<br/>Connect current design identities to construction-information outputs<br/><b>DONE</b>"]
+    n_ADE_DETAILS["ADE-DETAILS<br/>Produce source-bound technical bay drawings and details<br/><b>BLOCKED</b>"]
+    n_ADE_SCHEDULES["ADE-SCHEDULES<br/>Produce linked bay schedules specifications and quantities<br/><b>BLOCKED</b>"]
+    n_ADE_EVIDENCE["ADE-EVIDENCE<br/>Bind bay calculations and external evidence to controlling inputs<br/><b>BLOCKED</b>"]
   end
   subgraph g_PCO["PCO"]
     direction TB
     n_PCO_EXECUTABLE_DESIGN["PCO-EXECUTABLE-DESIGN<br/>Require executable design, early current-house integration and an editor-ready model contract<br/><b>DONE</b>"]
+    n_PCO_PRESITE_EDITION["PCO-PRESITE-EDITION<br/>Register a bounded pre-site edition finish track<br/><b>DONE</b>"]
     n_PCO_CURRENT_GALLERY["PCO-CURRENT-GALLERY<br/>Register the current compiler cutover for the public drawing gallery<br/><b>DONE</b>"]
     n_PCO_LOCAL_OPENING["PCO-LOCAL-OPENING<br/>Register the source-bound local opening comparison for owner review<br/><b>DONE</b>"]
     n_PCO_WORKABLE_INTERIORS["PCO-WORKABLE-INTERIORS<br/>Register workable interior design and personal owner approval gates<br/><b>DONE</b>"]
@@ -322,17 +354,20 @@ flowchart LR
     n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
+    n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>READY</b>"]
+    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>BLOCKED</b>"]
   end
-  subgraph g_ADE["ADE"]
+  subgraph g_HAD["HAD"]
     direction TB
-    n_ADE_BROWSER_EDITOR["ADE-BROWSER-EDITOR<br/>Demonstrate browser authoring through the shared current engineering document<br/><b>DONE</b>"]
-    n_ADE_DELIVERY_AUDIT["ADE-DELIVERY-AUDIT<br/>Map construction-information needs to existing capabilities<br/><b>DONE</b>"]
-    n_ADE_SECTION_VIEW["ADE-SECTION-VIEW<br/>Prove source-owned orthographic cut, context and occlusion semantics<br/><b>DONE</b>"]
-    n_ADE_SECTION_PARITY["ADE-SECTION-PARITY<br/>Migrate principal and service sections to source-bound visible geometry and cross-view parity<br/><b>DONE</b>"]
-    n_ADE_MODEL["ADE-MODEL<br/>Connect current design identities to construction-information outputs<br/><b>DONE</b>"]
-    n_ADE_DETAILS["ADE-DETAILS<br/>Produce source-bound technical bay drawings and details<br/><b>BLOCKED</b>"]
-    n_ADE_SCHEDULES["ADE-SCHEDULES<br/>Produce linked bay schedules specifications and quantities<br/><b>BLOCKED</b>"]
-    n_ADE_EVIDENCE["ADE-EVIDENCE<br/>Bind bay calculations and external evidence to controlling inputs<br/><b>BLOCKED</b>"]
+    n_HAD_PRESITE_REFERENCE["HAD-PRESITE-REFERENCE<br/>Reconcile the pre-site Reference House architectural basis and drawing folio<br/><b>READY</b>"]
+    n_HAD_00["HAD-00<br/>Architectural brief, hierarchy and invariants<br/><b>DONE</b>"]
+    n_HAD_01E["HAD-01E<br/>Exterior and courtyard architectural design<br/><b>DONE</b>"]
+    n_HAD_01P["HAD-01P<br/>Principal-interior architectural design<br/><b>DONE</b>"]
+    n_HAD_01S["HAD-01S<br/>Private and service-interior architectural design<br/><b>DONE</b>"]
+    n_HAD_02M["HAD-02M<br/>Material and finish synthesis<br/><b>DONE</b>"]
+    n_HAD_BOUNDARY["HAD-BOUNDARY<br/>Compare the Boundary Service Lodge and accessible external service raceway<br/><b>DONE</b>"]
+    n_HAD_03["HAD-03<br/>Architectural design convergence and visual synthesis<br/><b>DONE</b>"]
+    n_HAD_OWNER_DESIGN_REVIEW["HAD-OWNER-DESIGN-REVIEW<br/>Receive the owner’s decision on the coordinated architectural design<br/><b>BLOCKED</b>"]
   end
   subgraph g_BSR["BSR"]
     direction TB
@@ -358,17 +393,6 @@ flowchart LR
     n_OAS_DETAIL["OAS-DETAIL<br/>Representative dimensioned opening interfaces<br/><b>DONE</b>"]
     n_OAS_NORTH_EXPORT["OAS-NORTH-EXPORT<br/>FIRST north-window-0 assembly, upper guard and supported removal<br/><b>DONE</b>"]
     n_OAS_STUDY_SUBFRAME["OAS-STUDY-SUBFRAME<br/>Compare conventional renewal and a retained carrier at the front Study<br/><b>DONE</b>"]
-  end
-  subgraph g_HAD["HAD"]
-    direction TB
-    n_HAD_00["HAD-00<br/>Architectural brief, hierarchy and invariants<br/><b>DONE</b>"]
-    n_HAD_01E["HAD-01E<br/>Exterior and courtyard architectural design<br/><b>DONE</b>"]
-    n_HAD_01P["HAD-01P<br/>Principal-interior architectural design<br/><b>DONE</b>"]
-    n_HAD_01S["HAD-01S<br/>Private and service-interior architectural design<br/><b>DONE</b>"]
-    n_HAD_02M["HAD-02M<br/>Material and finish synthesis<br/><b>DONE</b>"]
-    n_HAD_BOUNDARY["HAD-BOUNDARY<br/>Compare the Boundary Service Lodge and accessible external service raceway<br/><b>DONE</b>"]
-    n_HAD_03["HAD-03<br/>Architectural design convergence and visual synthesis<br/><b>DONE</b>"]
-    n_HAD_OWNER_DESIGN_REVIEW["HAD-OWNER-DESIGN-REVIEW<br/>Receive the owner’s decision on the coordinated architectural design<br/><b>BLOCKED</b>"]
   end
   subgraph g_BCR["BCR"]
     direction TB
@@ -510,6 +534,12 @@ flowchart LR
   n_CCR_PLAN --> n_CCR_IDENTITY
   n_CCR_STAIR --> n_CCR_IDENTITY
   n_CCR_DRAINAGE --> n_CCR_IDENTITY
+  n_PCO_PRESITE_EDITION --> n_CCR_PRESITE_HANDOFF
+  n_CCR_CHANGE_PROOF --> n_CCR_PRESITE_HANDOFF
+  n_CCR_CURRENT_GALLERY --> n_CCR_PRESITE_HANDOFF
+  n_PCO_PRESITE_EDITION --> n_ADE_PRESITE_EDITOR
+  n_ADE_BROWSER_EDITOR --> n_ADE_PRESITE_EDITOR
+  n_CCR_EDIT_CONTRACT --> n_ADE_PRESITE_EDITOR
   n_PCO_REVIEW_POLICY --> n_PCO_EXECUTABLE_DESIGN
   n_PCO_EXECUTABLE_DESIGN --> n_CCR_CURRENT_SOURCE
   n_HRS_BASELINE --> n_CCR_CURRENT_SOURCE
@@ -536,6 +566,8 @@ flowchart LR
   n_ADE_SCHEDULES --> n_CCR_CURRENT_RELEASE
   n_ADE_EVIDENCE --> n_CCR_CURRENT_RELEASE
   n_CCR_CHANGE_PROOF --> n_ADE_BROWSER_EDITOR
+  n_PCO_CURRENT_GALLERY --> n_PCO_PRESITE_EDITION
+  n_PCO_REVIEW_POLICY --> n_PCO_PRESITE_EDITION
   n_PCO_EXECUTABLE_DESIGN --> n_PCO_CURRENT_GALLERY
   n_PCO_WORKABLE_INTERIORS --> n_PCO_LOCAL_OPENING
   n_PCO_REVIEW_POLICY --> n_PCO_WORKABLE_INTERIORS
@@ -567,6 +599,10 @@ flowchart LR
   n_PCO_DISPATCH --> n_PCO_APPLICABILITY
   n_HRS_BASELINE --> n_PCO_APPLICABILITY
   n_PCO_DISPATCH --> n_PCO_SWARM
+  n_PCO_PRESITE_EDITION --> n_HAD_PRESITE_REFERENCE
+  n_HRS_BASELINE --> n_HAD_PRESITE_REFERENCE
+  n_HAD_03 --> n_HAD_PRESITE_REFERENCE
+  n_PLT_CURRENT_REVIEW --> n_HAD_PRESITE_REFERENCE
   n_BSR_ROOT --> n_IAS_00
   n_BSR_ROOT --> n_OAS_00
   n_BSR_ROOT --> n_HAD_00
@@ -791,6 +827,15 @@ flowchart LR
   n_MRA_02 --> n_MRA_04
   n_MRA_03 --> n_MRA_04
   n_BCR_CONVERGENCE --> n_MRA_05
+  n_PCO_PRESITE_EDITION --> n_PUB_PRESITE_PROOF
+  n_PUB_02_PREP --> n_PUB_PRESITE_PROOF
+  n_EDA_ADAPTER --> n_PUB_PRESITE_PROOF
+  n_EDA_NARRATIVE --> n_PUB_PRESITE_PROOF
+  n_PLT_CURRENT_REVIEW --> n_PUB_PRESITE_PROOF
+  n_HAD_PRESITE_REFERENCE --> n_PUB_PRESITE_EDITION
+  n_CCR_PRESITE_HANDOFF --> n_PUB_PRESITE_EDITION
+  n_ADE_PRESITE_EDITOR --> n_PUB_PRESITE_EDITION
+  n_PUB_PRESITE_PROOF --> n_PUB_PRESITE_EDITION
   n_BSR_ROOT --> n_PLT_CURRENT_REVIEW
   n_PLT_FINAL_PREP --> n_PLT_FINAL_FREEZE
   n_PLT_PRINT_REVIEW --> n_PLT_FINAL_FREEZE
@@ -866,13 +911,13 @@ flowchart LR
   linkStyle default stroke:#aab1a9,stroke-width:1.5px;
   style g_ACO fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_CCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
+  style g_ADE fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_PCO fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
-  style g_ADE fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
+  style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_BSR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_IAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_OAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
-  style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_BCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_HRS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_ROF fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -908,6 +953,8 @@ flowchart LR
   class n_CCR_STAIR done;
   class n_CCR_DRAINAGE done;
   class n_CCR_IDENTITY done;
+  class n_CCR_PRESITE_HANDOFF ready;
+  class n_ADE_PRESITE_EDITOR ready;
   class n_PCO_EXECUTABLE_DESIGN done;
   class n_CCR_CURRENT_SOURCE done;
   class n_CCR_CURRENT_COMPILE done;
@@ -919,6 +966,7 @@ flowchart LR
   class n_CCR_CURRENT_GALLERY done;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_ADE_BROWSER_EDITOR done;
+  class n_PCO_PRESITE_EDITION done;
   class n_PCO_CURRENT_GALLERY done;
   class n_PCO_LOCAL_OPENING done;
   class n_PCO_WORKABLE_INTERIORS done;
@@ -949,6 +997,7 @@ flowchart LR
   class n_PCO_DISPATCH done;
   class n_PCO_APPLICABILITY done;
   class n_PCO_SWARM done;
+  class n_HAD_PRESITE_REFERENCE ready;
   class n_BSR_ROOT done;
   class n_IAS_00 done;
   class n_OAS_00 done;
@@ -1041,6 +1090,8 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
+  class n_PUB_PRESITE_PROOF ready;
+  class n_PUB_PRESITE_EDITION blocked;
   class n_PLT_CURRENT_REVIEW done;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;

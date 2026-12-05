@@ -1,0 +1,13 @@
+# A separate pre-site edition
+
+The owner directed completion of the book, compiler, editor and Reference House design before requiring a real plot or independent professional review. The [owner-house charter](../owner-house-charter.md#book-stage-assurance-boundary--14-november-2026) already distinguishes a credible pre-site book from release for construction. [Registration #1665](https://github.com/adamnoden/architecture/issues/1665) records the exact bounded registry operation, following [the independent-study precedent](https://github.com/adamnoden/architecture/pull/1475). This registration closes only the coordination task.
+
+| Scope | Evidence required at closure |
+| --- | --- |
+| `HAD-PRESITE-REFERENCE` | A coherent inhabited architectural reading and inspected source-bound plan, section and elevation/plate set. State selections and measured comparisons separately; document conflicts between nominal and occupied sources instead of silently overlaying them. Keep the Crafted Room Kit central but do not claim a fit, performance or acceptance not demonstrated. |
+| `CCR-PRESITE-HANDOFF` | A versioned explicitly invoked native handoff with repeatable current outputs, exact source identity, separate qualified versus unjoined cases and fail-closed archived, mixed or unadmitted input controls. No default source or final release claim. |
+| `ADE-PRESITE-EDITOR` | Authentic browser proof that a superseded open/import cannot replace a later accepted edit/document, discard its history or report an old failure as current. The latest intended candidate must still pass the unchanged compiler admission and actual saved document identities. |
+| `PUB-PRESITE-PROOF` | A completed pre-site book coda consistent with the bounded reference sources; actual assembled Working Edition, Primer, relevant plates and inspected rendered proof. Retain the unearned final resolved-house boundary distinctly. |
+| `PUB-PRESITE-EDITION` | The four outputs form one accurately labelled release candidate for the owner's private review. Reconcile source identities and independent internal technical, geometric, adversarial and editorial reviews against the assembled object. State residual technical holds and their existing owners. |
+
+No old node, closeout, dependency, assurance test or acceptance boundary is changed. Existing `TRIAD-GATE`, `BCR-CONVERGENCE`, `HRS-SYNTHESIS`, `CCR-CURRENT-RELEASE`, `PLT-FINAL-FREEZE` and `PUB-02-FINAL` continue to own their broader obligations. The owner personally reviews design and actual-size physical prints where those events are required; no digital proof alone grants print, procurement, public release, professional or construction acceptance. This is a private digital review handoff; manufacture is not part of this track.

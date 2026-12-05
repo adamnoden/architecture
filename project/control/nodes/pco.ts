@@ -2,6 +2,13 @@ import { defineNodes } from '../types.js'
 
 export const pcoNodes = defineNodes([
   {
+    id: 'PCO-PRESITE-EDITION', owners: ['PCO'],
+    title: 'Register a bounded pre-site edition finish track',
+    dependencies: ['PCO-CURRENT-GALLERY', 'PCO-REVIEW-POLICY'], lifecycle: 'complete',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed registry-only bootstrap recorded in #1665.' },
+    closeoutEvidence: ['project/pco/pre-site-edition-registration.md']
+  },
+  {
     id: 'PCO-CURRENT-GALLERY', owners: ['PCO'],
     title: 'Register the current compiler cutover for the public drawing gallery',
     dependencies: ['PCO-EXECUTABLE-DESIGN'], lifecycle: 'complete',

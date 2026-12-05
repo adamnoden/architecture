@@ -71,6 +71,16 @@ Use one admitted current design in the public gallery for the two nominal floor 
 
 Issue [#1570](https://github.com/adamnoden/architecture/issues/1570) records the registry-only `PCO-CURRENT-GALLERY` bootstrap. The separate self-service packet owns implementation and `project/ccr/current-gallery-result.md`. The final release still requires selected-house and technical-bay evidence.
 
+### CCR-PRESITE-HANDOFF — bounded pre-site compiler deliverable
+
+Provide an explicitly invoked, versioned, deterministic native compiler handoff for the admitted current architectural reference. Return its exact source identities and geometry, and distinguish a separate occupied service comparison or other held engineering evidence rather than composing them over different datums. Refuse historical, edited-candidate or mixed sources as the edition reference. Prove native output parity, repetition and negative provenance controls. This packet does not change the default current compiler, the saved engineering-document contract or the final current-release admission below.
+
+### ADE-PRESITE-EDITOR — replacement intent and saved draft continuity
+
+Exercise the real native editor with independent saved/open actions and a later edit. A superseded action must not replace a newer admitted draft, erase history or report an obsolete error as current. Preserve the same authenticated compiler and document-identity requirements. Close with actual browser evidence, not a design approval or a broader client rewrite.
+
+Both feed the [bounded pre-site edition](../pco/pre-site-edition-registration.md), without replacing the existing architecture and acceptance gates.
+
 ### CCR-CURRENT-RELEASE — final elimination of the split
 
 After HRS-SYNTHESIS and the actual ADE detail/schedule/evidence outputs, repeat the consumer audit against the final selected source, not the earlier candidate. Verify every active CLI/publication/drawing/schedule/engineering consumer is routed to the same declared current snapshot and relevant supported checks. Migrate or retire stale active paths; retain deliberately labelled historic artifacts only as history. Prove source changes cannot silently reuse their claims.
