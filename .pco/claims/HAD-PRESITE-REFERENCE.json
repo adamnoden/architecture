@@ -2,18 +2,20 @@
   "schemaVersion": 1,
   "node": "HAD-PRESITE-REFERENCE",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "27ce9723-e7ac-469d-8f9c-aa74bb9d2ad3",
   "holder": {
     "kind": "chatgpt",
     "label": "Ovid pre-site reference | GPT-6.2 Astra XHigh"
   },
   "claimedAt": "2026-12-05T15:05:19.511Z",
-  "heartbeatAt": "2026-12-05T18:16:43.131Z",
-  "expiresAt": "2026-12-06T00:16:43.131Z",
+  "heartbeatAt": "2026-12-05T19:47:02.869Z",
+  "expiresAt": "2026-12-05T19:47:02.869Z",
   "checkpoint": {
     "evidence": "Exact five-file folio reproducible native b939fb45, seven targeted and 189 controls; nominal, occupied and Study stay separate.",
     "next": "Stage only the tested owning body and closeout from live main; independent review and exact hosted + native gate before merge. No broader release."
   },
-  "branch": "work/zerg-had-presite-reference-20261205"
+  "branch": "work/zerg-had-presite-reference-20261205",
+  "releasedAt": "2026-12-05T19:47:02.869Z",
+  "releaseReason": "completed"
 }
