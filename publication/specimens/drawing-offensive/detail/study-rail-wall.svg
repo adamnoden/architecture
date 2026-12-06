@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="594mm" viewBox="0 0 420 594" role="img"><title>Study wall · rail, return and independent release</title><desc>Occupied SW200 comparison · development plate · print A2 at actual size</desc><metadata>{&quot;source&quot;:&quot;occupied SW200 working-house-comparison&quot;,&quot;assembly&quot;:{&quot;roomId&quot;:&quot;GROUND/G-STUDY&quot;,&quot;bindingDigest&quot;:&quot;8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b&quot;,&quot;jointInterfaceDigest&quot;:&quot;5b6aca866ae1cedc75ad8e31dbd0b587c7596c4c4da3fc32e12a3c07d8b2fbaa&quot;,&quot;inputDigest&quot;:&quot;0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d&quot;,&quot;method&quot;:&quot;ias-whole-study-assembly/1&quot;},&quot;view&quot;:&quot;development envelope; hardware geometry unqualified&quot;}</metadata><style>text{font-family:"Source Sans 3", Arial, sans-serif;fill:black}.note{font-size:2.2930555555555556px}.label{font-size:2.6458333333333335px}.title{font-size:5px}.secondary,.primary,.profile,.cut{stroke:black;stroke-linecap:butt;stroke-linejoin:miter}.secondary{stroke-width:0.18}.primary{stroke-width:0.25}.profile{stroke-width:0.35}.cut{stroke-width:0.5}path{fill:none}</style><rect width="420" height="594" fill="white"/>
+<text x="20" y="20" class="title" >Study wall · rail, return and independent release</text>
+<text x="20" y="28" class="note" >Occupied SW200 comparison · development plate · print A2 at actual size</text>
+<text x="20" y="45" class="label" >A · Normal cut 1:1</text>
+<rect x="31" y="105" width="9" height="65" class="cut" fill="#ededed" />
+<rect x="40" y="105" width="0.5" height="65" class="secondary" fill="white" />
+<rect x="40.5" y="105" width="0.5" height="65" class="secondary" fill="white" />
+<rect x="41" y="105" width="6.5" height="65" class="secondary" fill="#ededed" />
+<rect x="47.5" y="105" width="0.5" height="65" class="secondary" fill="white" />
+<rect x="48" y="105" width="6.35" height="65" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<rect x="54.35" y="105" width="2" height="65" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<rect x="56.35" y="105" width="10.5" height="65" class="profile" fill="white" />
+<path d="M67 100L67 175" class="secondary" stroke-dasharray="1 1"/>
+<rect x="56.35" y="85" width="10.5" height="20" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<rect x="56.35" y="70" width="10.5" height="13.5" class="profile" fill="white" />
+<text x="72" y="79" class="note" >Upper face stays installed</text>
+<path d="M61.6 118L61.6 108" class="primary" />
+<path d="M61.6 108L62.334 109.0729" class="primary" />
+<path d="M61.6 108L60.866 109.0729" class="primary" />
+<text x="73" y="112" class="note" >10 lift</text>
+<path d="M40 174L40 182" class="secondary" />
+<path d="M67 174L67 182" class="secondary" />
+<path d="M40 180L67 180" class="secondary" />
+<path d="M39 181L41 179" class="secondary" />
+<path d="M66 181L68 179" class="secondary" />
+<text x="53.5" y="178" class="note" text-anchor="middle">27 datum</text>
+<text x="31" y="66" class="note" >Core</text>
+<text x="52" y="66" class="note" >Room</text>
+<text x="72" y="95" class="note" >20 local pocket</text>
+<text x="72" y="100" class="note" >5 setting + 5 reserve</text>
+<path d="M40.25 123L30 123" class="secondary" />
+<text x="26" y="123.7" class="note" >1</text>
+<path d="M44.25 131L30 131" class="secondary" />
+<text x="26" y="131.7" class="note" >2</text>
+<path d="M51.175 139L30 139" class="secondary" />
+<text x="26" y="139.7" class="note" >3</text>
+<path d="M55.35 147L30 147" class="secondary" />
+<text x="26" y="147.7" class="note" >4</text>
+<path d="M61.6 155L30 155" class="secondary" />
+<text x="26" y="155.7" class="note" >5</text>
+<path d="M52 145L37 145" class="primary" />
+<path d="M37 145L38.0729 144.266" class="primary" />
+<path d="M37 145L38.0729 145.734" class="primary" />
+<text x="72" y="147" class="note" >Hard-land load route (schematic)</text>
+<text x="72" y="152" class="note" >Anchor and collar profile unresolved</text>
+<text x="72" y="162" class="note" >Fixed air plane remains in place</text>
+<path d="M40.25 160L69 160" class="secondary" />
+<text x="175" y="70" class="note" >Depth allocations in millimetres</text>
+<text x="175" y="76" class="note" >0.5 fixed air plane + 0.5 correction</text>
+<text x="175" y="82" class="note" >6.5 fixed mineral backing</text>
+<text x="175" y="88" class="note" >6.35 rail allocation + 2 fitting</text>
+<text x="175" y="94" class="note" >10.5 complete moving oak face</text>
+<text x="175" y="100" class="note" >26.35 maximum before measured packing</text>
+<text x="175" y="106" class="note" >0.50 dry pack only at the hard lands</text>
+<text x="175" y="112" class="note" >26.70–27.00 face under ±0.15 trial uncertainty</text>
+<text x="175" y="118" class="note" >Rail, anchor, seal and retainer profiles are not selected.</text>
+<text x="20" y="224" class="label" >B · Independent window return, plan at rail level 1:2</text>
+<rect x="35" y="258" width="72.5" height="12" class="cut" fill="#ededed" />
+<rect x="45" y="244.5" width="25" height="13.5" class="profile" fill="#ededed" />
+<rect x="70" y="254.25" width="37.5" height="3.75" class="secondary" fill="white" />
+<path d="M55 257.75L107.5 257.75" class="primary" />
+<path d="M55 257.75L55 254" class="primary" stroke-dasharray="1 1"/>
+<path d="M70 244.5L107.5 244.5" class="secondary" stroke-dasharray="1 1"/>
+<path d="M45 236.5L70 236.5" class="secondary" />
+<path d="M44 237.5L46 235.5" class="secondary" />
+<path d="M69 237.5L71 235.5" class="secondary" />
+<text x="57.5" y="234.5" class="note" text-anchor="middle">50 fixed strip</text>
+<path d="M55 276L70 276" class="secondary" />
+<path d="M54 277L56 275" class="secondary" />
+<path d="M69 277L71 275" class="secondary" />
+<text x="62.5" y="274" class="note" text-anchor="middle">30 overlap</text>
+<text x="35" y="285" class="note" >Keep window, mineral return and permanent seal fixed.</text>
+<text x="35" y="290" class="note" >Overlap is not a verified movement-compatible air seal.</text>
+<text x="175" y="235" class="note" >50 mm mineral jamb strip remains fixed.</text>
+<text x="175" y="241" class="note" >30 mm fixed overlap needs a verified seal.</text>
+<text x="175" y="247" class="note" >The window renewal route is independent.</text>
+<text x="175" y="253" class="note" >No decorative cassette carries the window or services.</text>
+<text x="175" y="259" class="note" >Packing is measured at hard lands; a proud face rejects.</text>
+<text x="175" y="265" class="note" >Board and air plane do not carry the gravity rail load.</text>
+<text x="20" y="316" class="label" >C · One source-bound face, four local head fragments 1:2</text>
+<text x="20" y="326" class="note" >Same 207.5 × 728.5 × 10.5 mm oak cassette; 1.03 kg; stop and rest remain unqualified.</text>
+<text x="35" y="351" class="label" >1 · Remove local stop</text>
+<path d="M43 360L43 399" class="primary" />
+<rect x="51.175" y="357.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="51.175" y="365" width="5.25" height="10" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<text x="61" y="370" class="note" >Stop off first</text>
+<rect x="51.175" y="375" width="5.25" height="20" class="profile" fill="white" />
+<path d="M50.175 393L57.425 396" class="secondary" />
+<path d="M50.175 395L57.425 398" class="secondary" />
+<text x="35" y="415" class="note" >Upper face and backing stay fixed</text>
+<text x="129" y="351" class="label" >2 · Lift locally</text>
+<path d="M137 360L137 399" class="primary" />
+<rect x="145.175" y="357.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="145.175" y="370" width="5.25" height="20" class="profile" fill="white" />
+<path d="M144.175 388L151.425 391" class="secondary" />
+<path d="M144.175 390L151.425 393" class="secondary" />
+<path d="M155 383L155 378" class="primary" />
+<path d="M155 378L155.734 379.0729" class="primary" />
+<path d="M155 378L154.266 379.0729" class="primary" />
+<text x="158" y="380" class="note" >10 lift</text>
+<text x="129" y="415" class="note" >Local 20 pocket; 5 + 5 reserve</text>
+<text x="223" y="351" class="label" >3 · Draw roomward</text>
+<path d="M231 360L231 399" class="primary" />
+<rect x="239.175" y="357.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="259.175" y="370" width="5.25" height="20" class="profile" fill="white" />
+<path d="M258.175 388L265.425 391" class="secondary" />
+<path d="M258.175 390L265.425 393" class="secondary" />
+<path d="M239.175 385L259.175 385" class="primary" />
+<path d="M259.175 385L258.1021 385.734" class="primary" />
+<path d="M259.175 385L258.1021 384.266" class="primary" />
+<text x="235" y="405" class="note" >40 draw</text>
+<text x="223" y="415" class="note" >Fixed air plane stays in place</text>
+<text x="317" y="351" class="label" >4 · Protected first rest</text>
+<path d="M325 360L325 399" class="primary" />
+<rect x="333.175" y="357.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="353.175" y="370" width="5.25" height="20" class="profile" fill="white" />
+<path d="M352.175 388L359.425 391" class="secondary" />
+<path d="M352.175 390L359.425 393" class="secondary" />
+<text x="317" y="407" class="note" >First rest position / hands unspecified</text>
+<text x="317" y="415" class="note" >Inspect; refit; restore positive stop</text>
+<text x="52" y="450" class="label" >Gravity support relationship · schematic</text>
+<rect x="52" y="458" width="22" height="10" class="primary" fill="white" />
+<text x="55" y="464" class="note" >Face</text>
+<path d="M63 468L63 475" class="primary" />
+<path d="M63 475L62.266 473.9271" class="primary" />
+<path d="M63 475L63.734 473.9271" class="primary" />
+<rect x="52" y="475" width="22" height="10" class="primary" fill="white" />
+<text x="55" y="481" class="note" >Rail</text>
+<path d="M63 485L40 493" class="primary" />
+<path d="M40 493L40.7722 491.9542" class="primary" />
+<path d="M40 493L41.2545 493.3408" class="primary" />
+<path d="M63 485L86 493" class="primary" />
+<path d="M86 493L84.7455 493.3408" class="primary" />
+<path d="M86 493L85.2278 491.9542" class="primary" />
+<rect x="29" y="493" width="24" height="10" class="primary" fill="white" />
+<text x="32" y="499" class="note" >Hard land</text>
+<rect x="76" y="493" width="24" height="10" class="primary" fill="white" />
+<text x="79" y="499" class="note" >Hard land</text>
+<path d="M41 503L41 511" class="secondary" />
+<path d="M88 503L88 511" class="secondary" />
+<path d="M41 511L88 511" class="secondary" />
+<path d="M64 511L64 517" class="primary" />
+<path d="M64 517L63.266 515.9271" class="primary" />
+<path d="M64 517L64.734 515.9271" class="primary" />
+<text x="49" y="522" class="note" >Structural wall</text>
+<text x="117" y="470" class="note" >Both lands must bear. A lost land passes the full face action to the other.</text>
+<text x="117" y="477" class="note" >Selected face gravity action 10.12 N; capacity unqualified.</text>
+<text x="117" y="484" class="note" >No anchor, rail section, stop shape or reaction spacing is specified.</text>
+<text x="235" y="450" class="label" >Same occupied field · surface comparison schematic</text>
+<text x="235" y="458" class="note" >Fixed wainscot</text>
+<rect x="235" y="463" width="48" height="12" class="profile" fill="white" />
+<path d="M235 475L283 475" class="profile" />
+<text x="315" y="458" class="note" >Removable face</text>
+<rect x="315" y="463" width="48" height="12" class="profile" fill="white" />
+<path d="M339 463L339 475" class="secondary" />
+<path d="M315 475L363 475" class="profile" />
+<text x="235" y="482" class="note" >Continuous fixed face: local repair. Removable face: local joint and release.</text>
+<text x="235" y="487" class="note" >Same retained return and protective boundary. Fixed fixing method is unspecified.</text>
+<text x="20" y="545" class="note" >Fixed wainscot remains the simpler comparator: a continuous face with local repair, without the lifting sequence.</text>
+<text x="20" y="550" class="note" >Keep fixed protective planes separate in either case. No hardware capacity, loaded handling or owner appearance verdict is earned.</text>
+<path d="M20 574L402 574" class="secondary" />
+<text x="20" y="581" class="note" >Development drawing. Geometry is reserved; hardware and loaded access remain unqualified.</text>
+<text x="402" y="587" class="note" text-anchor="end">A2</text>
+</svg>
