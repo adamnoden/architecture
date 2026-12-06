@@ -1,0 +1,108 @@
+# Water failure: keep two destinations, reject the completed-route claim
+
+**6 December 2026. Bounded pre-site comparison, not a selected roof assembly or construction release.** Baseline main `fd28d0c56b6627352e990ebddee0397fd8c913f3`. Owner-directed scope and exceptional successor registration are recorded in [#1674](https://github.com/adamnoden/architecture/issues/1674). The court, roof candidates and nominal drawing family remain separate sources.
+
+**Decision: KEEP the permanent west receiver and separate N/E destinations as the preferred court arrangement. REJECT a single north surface as its failure-resilient replacement. REJECT the claim that the current repository establishes a continuous safe roof-to-disposal route.** The smallest useful change is to make the already-developed E receiving section an explicit saved comparison, with its actual two mouths and retaining levels, and withhold the wider result when they or their evidence are missing. Adding another pipe into the north basin does not resolve the failure.
+
+## Which house and which source
+
+| Source family | Owning input | Authority in this comparison |
+| --- | --- | --- |
+| Nominal accepted layout | `compiler/reference-house/georgian/layout-revision.ts`, `layout-family.ts`, `section-exemplar.ts`; `docs/reference-house/current-house-basis.md` | 12 m house, 3.5 m court; nominal eaves +6800. No selected rainwater network. |
+| Occupied development | `project/had/studies/current-house.mjs`; `project/had/studies/presite-reference/source-map.json` | Separate HAD-SERVICES-02; occupied eaves +7100. No transfer of nominal stair/roof detail. |
+| Current court intake | `project/had/studies/receiver-selection.mjs` / `.json`; `project/had/receiver-selection.md` | Permanent west receiver supersedes `court-intake-selection`, which superseded early `water-replan` wet pans/hood. Unaffected upstream house inputs remain pinned. |
+| Current court service | `project/rwt/studies/court-service-selection.mjs` / `.json`; `rwt-06-permanent-receiver-service.md` | Ordinary screen exchange, roof-diversion prohibition, guarded handling and qualified limits. |
+| Receiving requirements | `project/rwt/studies/selected-receiving-interface.json` | Conditional N/E water levels and located pre-site boundaries. Direction, qualified allowance, first harm and site acceptance explicitly unproved. |
+| Developed E ground section | `project/rwt/studies/east-ground-outfall.mjs`; `rwt-06-east-ground-outfall.md` | Later two-mouth candidate: 400 ordinary, 1100 high crest, divider, −1175 retaining rim. It changes the earlier full-width high-spill reservation. |
+| Roof candidates | `project/rof/roof-water-reconciliation.md`, `roof-water-recovery.md`, `roof-water-inner-next-geometry.md` and named Python/JSON studies | Explicitly unselected/adverse. A locally passing gutter computation cannot establish a joined wet boundary or structural acceptance. |
+
+The early 325 mm E intake is historical. The nominal +6800 roof, occupied +7100 roof, raised slate geometry, and later inner collector trials must not be assembled into an invented house. The compiler's existing historical `selectedWaterEvent` and `courtIntake` wrappers retain their separate meanings; this work does not relabel them as the current permanent receiver.
+
+## First proof: normal flow and one unavailable destination
+
+All levels are mm relative to ground finished floor 0. Values below reproduce the current receiver, not nominal drawing geometry. [Current dimensioned plan](../had/studies/receiver-selection.svg)
+
+| Element / state | Source-bound level or consequence |
+| --- | --- |
+| Court floor | −30 at Y5750 → −85 at Y6850 → −96 at Y7400, local west-receiver regrade. |
+| Normal collection | The ordinary N L-inlet and west receiver low N branch both lead to the N receiving territory. They are not two independent destinations. |
+| West receiver | X5700–6050 / Y6550–7360; floor −1100. Low N invert −1025, ending −1171.4. |
+| N available, fault tail −650 | At 3.60375 L/s, impact water −488.42; high E remains above the represented steady water. Ordinary N tail is −800. |
+| N stopped | Calm-cell water rises over the E crest −300. At 3.60375 L/s, quiet water −229.69 and impact water −165.88; calculated E delivery head remains 278.90. Crest alone is not operating water level. |
+| E stopped, N available | Original N surface inlet and low N branch remain available. E must remain dry under qualified splash/transient tests; a steady calculation cannot prove that. |
+| N surface mouth stopped | Its contained liner returns water through the grates onto the exterior court; the west receiver/E route is the disjoint comparison route. Full blanket of both court inlets is excluded. |
+| Common receiver screen obstruction | Water entering the impact box needs the impact-to-quiet transfer for both box outlets. Two seats permit maintenance; both obstructed is an explicit common failure. Original N surface route helps only while N remains available. |
+| First vulnerable fabric | `limits.firstSusceptible` and `qualifiedFirstHarm` remain null. +15 protection and −35 quiet reference are geometric development budgets, not measured first-entry levels. No deterministic first-entry time or safe storage is credited. |
+
+The current source already contains independent E and N exterior territories. It does not demonstrate that their receiving waters are hydrologically independent on an actual site.
+
+## Follow both routes to an explicit pre-site boundary
+
+| Route | Receiver / boundary | Required condition, not an invented outfall |
+| --- | --- | --- |
+| N | Original vertical exit Z−600; separately the west low branch terminates at (5300,14100,−1171.4) in a500×600 forebay, floor−1350/communicating edge−900, with top-operated check/isolation; basin X4250–5750/Y13450–15150; north crest−700; continuation Y15150–16650 | Ordinary/fault pool ≤−800/−650. Far-end water ≤−1000 at Y16650. Other basin rims must exceed fault water plus a qualified allowance. The submerged low branch cannot inherit the original free-lip discharge. N continuing terrain, containment, capacity and disposal are unproved. |
+| E | Chute lip X12750/Y6900/Z−1200; basin X12500–14500/Y6100–7700; bed−1650 | Ordinary/fault pool ≤−1400/−1250. Actual support posts and their unknown footings remain in the wet territory. |
+| E ordinary lane | X14500, native Y7275–7675, 400 clear, mouth bed−1650; falls to−1725 at X16000 | At the two source duties, half-width necessary upstream water is−1560.38/−1549.16. Far-end water must remain≤−1600 within the native subcritical comparison's domain. |
+| E ordinary mouth blocked | Separate high mouth Y6125–7225, 1100 clear at crest−1300; separate 1:20 apron to X16000 | Only550 clear is credited adversely. Calculated fault water−1262.29/−1257.41; 12.29/7.41 below−1250. No flow through the plugged ordinary mouth is credited. |
+| E retaining works | Native candidate rim−1175, divider and channel sides | Nominal75 above declared fault pool. The selected interface's qualified wave/splash/movement/construction allowance remains null. A saved numerical allowance is a comparison assumption, never physical qualification. |
+| Beyond E | Each X16000 mouth requires its own lined receiving strip through X17400 and an armoured corridor eastward | **Pre-site boundary is X16000 at both mouths**, with continuing space reserved. No sewer invert, infiltration, neighbouring land, pump or disposal consent is assumed. A real placement failing the boundary is rejected/redesigned. |
+
+**Counterexample:** making every N rim−700 or every E rim−1300 would put the declared fault water50 above the non-spill sides. It spills sideways before its nominated direction can be relied on. The later native E candidate already raises those rims; it must not be confused with the rejected all-rims-low arrangement. Checking three basin rims does not validate the divider, channel walls, joins, retained posts or entire route.
+
+## A genuinely different route
+
+The [full-width outdoor surface](rwt-06-full-width-surface.md) is a complete *separately pinned challenger*: older HAD-B `25faad2c4d40df2b7da7212f73808843a88d2f52`, its own MAT/threshold inputs, 2400 gross north loggia, court mouth−110 and outer floor−152.5. Its hypothetical1% surface continues toY13200 at−164.5. It deletes the covered court carrier and parallel water lane in that hypothetical arrangement, retaining an outdoor normally walkable route. It does not inherit the later permanent receiver or +15 protective assembly.
+
+At the consistent wall-line216 mm/h stress, the inward-roof/court dose3.60375 L/s gives an ideal8.83 mm uniform depth over its full width. A70 mm mouth dam leaves only0.81 mm ideal separation to that trial's **unqualified−30** join; a60 mm dam with600 remaining width gives−3.15 mm. Losses/splash/backwater are excluded. A full-mouth blanket or common north flood eliminates its only route. Reusing the old−800 receiver plane would require64.75 m of1% land beyond the outer wall (63.55 m beyond Y13200); that is rejected source mixing, not a plot requirement.
+
+**REJECT the single-surface family as the sole failed-outlet solution.** An outward-only pitched roof reduces the old wall-line court dose from3.60375 to0.735 L/s, but does not cure a stopped mouth or common tailwater. It also increases the exterior duty and changes the courtyard high edge. Neither smaller flow nor a handsome open surface supplies an independent exit. The minimum change needed for that family is a second passive escape bypassing the northern obstruction and destination; this returns it to the central requirement rather than outperforming the existing N/E topology.
+
+## Roof failure cannot be passed downstream as a successful connection
+
+The proposed southern normal leader goes directly to N; the separate relief reaches the west receiver/E. This is the retained roof candidate, not a selected assembly. The frozen inner candidate has concrete adverse findings: a secondary toe35 above the lower bed cannot pass over an intact125-high rear (90 deficit); a primary crossarm penetrates the continuous secondary sheet without an authored sealed penetration; the125-high lower rear lies below the183.371 mm blocked-water comparison. Raising the bodies10 does not repair that topology. The later high-back/next-geometry trials change the physical support, wet boundaries, load and flow assumptions and still reject first wet diversion after collisions with the retained pipe/carrier.
+
+**REJECT the frozen continuous-sheet join.** The smallest local redesign must provide a real over-rear handoff or another genuinely descending wet connection and a support/wet-barrier topology without unsealed penetrations. ROF owns that geometry; STR retains the receiving/load/movement design. This comparison does not cut the structure or award the next trial its predecessor's green result. The source cannot yet name a qualified first harmful roof entry level.
+
+## Performance and maintenance boundaries that can reverse the choice
+
+The216 mm/h value is an authored pre-site stress, not a selected London storm. The enlarged-goods roof candidate uses178.6496 m²/10.718976 L/s whole horizontal catchment; the older slate-only family153.76 m²/9.22560 must remain separate. Their total inward dose happens to remain3.60375; that coincidence does not unify exterior duties.
+
+Current broad-inlet arithmetic gives3.676300436 L/s at stage−42, only2.013% over3.60375. A+5% dose3.7839375 exceeds that necessary screen even while the E downstream comparison remains finite. This is a sensitivity boundary, not installed capacity. For a changed dose/shape, no old inlet or receiving result survives without its actual rerun.
+
+Routine access is top-side with separate screens/blinds, surface eyes and a guarded rig: at least900 actual reach,40 kg complete suspended load,2175 lift stroke and250 kg restrained ballast remain conditional engineering references. The northern moving screen shadows E. Ordinary3.60375 leaves17.5 mm air in the source adverse position; the4.43895 N-roof-diversion case closes it by2.2 mm. **REJECT screen exchange during roof diversion.** Stuck guides require a proved independent diversion and dry supported repair. No rapid resident response, small-box storage, blind reach or below-deck worker is credited.
+
+The E section requires captured above-deck clearings for both mouths and apron, a650 clear dry staff route, separate goods movement and dry ground landing. Their actual openings/supports/first rests remain unresolved. A zero-depth plan footprint cannot qualify them.
+
+Primary evidence was rechecked on6 December: [Approved Document H](https://www.gov.uk/government/publications/drainage-and-waste-disposal-approved-document-h), H3 printed39–42, limits simplified gutter sizing and requires an appropriate whole-route method; [Historic England rainwater alterations](https://historicengland.org.uk/advice/technical-advice/retrofit-and-energy-efficiency-in-historic-buildings/resilient-rainwater-systems/upgrades-or-alterations-to-rainwater-goods/) supports visible failure and checking downstream drainage; [EA climate allowances](https://www.gov.uk/guidance/flood-risk-assessments-climate-change-allowances) supplies catchment/epoch-dependent rainfall guidance. Conservation guidance is not new-house approval; site rainfall and a complete BS EN12056 route remain separate from these geometric comparisons. Existing RWT rainfall and robustness results are reused, not superseded by a new literature survey.
+
+## Reproducible saved-document handoff
+
+The implementation and exact replays accompany the scoped draft PR. The existing native `eastGroundReceiving()` is reused through the ordinary `current-engineering-document/1` compile. Plan, section, diagnostic and manifest consume one result. Existing/plausible/failing cases and their source/method bindings are recorded together under `studies/failure-replay/`; failed/out-of-domain cases must not return a retained green drawing. This is a bounded three-basin-rim and downstream sensitivity, not a second drainage engine or automatic roof/threshold qualification.
+
+The next internal verification is the independently challenged saved-document replay and its current-source applicability. The shortest later physical verification is the complete stopped-N inlet→screen→E→two-mouth boundary witness, with dirty parts, halted screen stroke, actual first wetting and air-break submergence. It cannot occur before the roof/receiving wet boundaries and safe access exist. DPL later tests an actual placement against both passive boundaries; no plot is needed to reject the already-failed north-only or low-rim routes.
+
+## The three ordinary-compiler replays
+
+[Inputs, outputs, plans, sections and exact replay commands](studies/failure-replay/README.md).
+
+| Saved case | Basin rims / declared allowance | Downstream boundary | Aggregate result |
+| --- | --- | --- | --- |
+| Existing source comparison |−1175 / null |−1600 at X16000 | Withheld:75 nominal separation, no qualified allowance |
+| Plausible local alternative |−1150 /50 comparison-only |−1620 at X16000 | Within declared three-rim comparison:50 residual; whole route withheld |
+| Deliberate failure |−1300 /50 comparison-only |−1600 at X16000 | Rejected:50 overtopping at fault and−100 after allowance |
+
+The plausible tail change lowers the full-width long-duty necessary head from−1571.669 to−1582.243 and increases downstream separation270.657→287.694. Its half-width ordinary head remains−1549.157 because the unchanged critical control governs. Roof/court demand, native400/1100 mouths, bed, source identities and nominal house plans remain unchanged; the authored rim comparison changes no physical evidence. Each stage's document, case and result identities change. Plan and section show the same rim settings and boundary water level as the diagnostic result.
+
+The legacy result's `status` is explicitly receiver-hydraulic sensitivity only; `hydraulicStatus` names that scope, `comparisonStatus` aggregates the new geometric result, and `wholeRouteAdmission` is always `withheld`. Thus the low-rim alternative cannot carry forward an aggregate green result merely because its native hydraulic arithmetic is unchanged.
+
+Earlier engineering-document bindings and pre-label diagnostic output identities are withdrawn for the changed implementation. One owning engineering-method pin in `source-coverage.json` is rebound; no other discipline's design receipt is silently renewed. Old stored documents reject until explicitly reread/reviewed. The saved rim alternatives grant no renewed physical trials, anchor/support ratings, external outfall or owner appearance acceptance. Unsupported wall/opening changes reject the bound source; changed roof/ground levels withhold receiving applicability rather than reusing it as proof.
+
+## Independent challenge and validation
+
+A separate internal reviewer read the two whole-route sources before seeing the code. The review corrected (1) old1600 high-spill metadata versus actual400/1100 native mouths, (2) original N free outlet versus submerged west low termination, and (3) three-basin-rim scope versus complete retaining continuity. Frozen implementation review found no material defect. Additional adverse probes included unequal rims, exactly zero reserve, unknown rim/allowance, low rim with unknown allowance, missing RWT source/method, unsupported port and injected authority. The final change added only source-derived dimension labels; the reviewer reconstructed the prior reviewed code by removing precisely those additions.
+
+Local verification on the final implementation:3 saved-document/CLI/stale/applicability tests passed; the prior8-case focused intake/E/new-water suite passed, with the3 tests repeated after labels;2 existing engineering-document regressions passed; TypeScript passed; repository-integrity validation passed;189 control tests passed. All3 committed saved documents were compiled through the ordinary CLI, their water results extracted, and both returned drawing scenes rendered with the existing SVG renderer and inspected. Native receiver-selection and court-service-selection `--check` replays passed without changed discipline sources.
+
+Canonical `npm run check` was attempted. It passed typecheck and189 control tests, then the `tsx` executable hit local IPC `EPERM`. Direct `node --import tsx scripts/validate-repository.ts` passed. An overlapping full engineering/native structural test attempt was killed by resource pressure; the added redundant heavy structural test was removed without weakening any pre-existing check, and the bounded water suite passed sequentially. Exact-head hosted full health remains required before merge. This handoff is a scoped draft, with the actual test/runtime boundary visible.
+
+The roof, stair, Study and delivered reading PDF are untouched. No structural design or real site is adopted. The directed comparison is complete as a draft decision/evidence package; roof/water assembly selection and construction admission remain unearned.

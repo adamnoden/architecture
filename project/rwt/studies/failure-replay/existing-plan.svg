@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="80mm" viewBox="0 0 94 80" role="img" aria-labelledby="title desc" data-view-id="RWT-E-GROUND-CONTAINMENT-PLAN" data-source-id="east-receiver-far-end" data-scale-denominator="50">
+<title id="title">East receiver · declared spill and non-spill edges</title>
+<desc id="desc">Source-bound basin and continuation; authored rim levels are geometric comparisons, not accepted retaining works.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<rect x="12" y="12" width="40" height="32" class="line-secondary" data-entity="receiver" data-depthMm="1600" data-widthMm="2000" data-xMm="12500" data-yMm="6100"/>
+<rect x="52" y="12" width="30" height="32" class="line-secondary" data-entity="continuation" data-depthMm="1600" data-widthMm="1500" data-xMm="14500" data-yMm="6100"/>
+<text x="12" y="7" class="text-note" text-anchor="start" data-entity="plan-dimensions">Basin 2000 x 1600; continuation 1500 mm</text>
+<rect x="52" y="12.5" width="30" height="8" class="line-secondary" data-entity="normal-low-channel" data-depthMm="400" data-widthMm="1500" data-xMm="14500" data-yMm="7275"/>
+<rect x="52" y="21.5" width="30" height="22" class="line-secondary" data-entity="fault-high-channel" data-depthMm="1100" data-widthMm="1500" data-xMm="14500" data-yMm="6125"/>
+<line x1="52" y1="20.5" x2="52" y2="12.5" class="line-primary" data-entity="normal-low-mouth" data-clearWidthMm="400" data-crestZMm="-1650"/>
+<line x1="52" y1="43.5" x2="52" y2="21.5" class="line-primary" data-entity="blocked-low-mouth-high-crest" data-clearWidthMm="1100" data-crestZMm="-1300"/>
+<line x1="12" y1="44" x2="12" y2="12" class="line-primary" data-entity="non-spill-west" data-boundaryId="west" data-crestZMm="-1175" data-status="withheld-unknown-level-or-allowance"/>
+<line x1="12" y1="44" x2="52" y2="44" class="line-primary" data-entity="non-spill-south" data-boundaryId="south" data-crestZMm="-1175" data-status="withheld-unknown-level-or-allowance"/>
+<line x1="12" y1="12" x2="52" y2="12" class="line-primary" data-entity="non-spill-north" data-boundaryId="north" data-crestZMm="-1175" data-status="withheld-unknown-level-or-allowance"/>
+<text x="12" y="52" class="text-note" text-anchor="start" data-entity="channel-key">Low 400 / high 1100 mm; divider 50 mm.</text>
+<text x="12" y="58" class="text-note" text-anchor="start" data-entity="plan-rim-key">west -1175 / south -1175 / north -1175</text>
+<text x="12" y="64" class="text-note" text-anchor="start" data-entity="plan-scope-key">Three basin rims only; complete direction unproved.</text>
+<text x="12" y="70" class="text-note" text-anchor="start" data-entity="boundary-coordinate-key">West X12500; mouths X14500; boundary X16000 mm</text>
+</svg>
