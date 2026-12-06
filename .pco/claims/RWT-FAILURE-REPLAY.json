@@ -9,14 +9,14 @@
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T15:23:31.344Z",
-  "heartbeatAt": "2026-12-06T15:23:31.344Z",
-  "expiresAt": "2026-12-06T18:23:31.344Z",
+  "heartbeatAt": "2026-12-06T15:34:48.525Z",
+  "expiresAt": "2026-12-06T18:34:48.525Z",
   "checkpoint": {
-    "evidence": "Owner ZERG continuation; predecessor released gen1; unfinished source-binding/CI integration",
-    "next": "Refresh normal compiler bindings only, prove authored design/stages unchanged, rerun both consumers and exact-head CI"
+    "evidence": "PR1691 head760df367902222e22b0b13f2e0e8f054aaf0cd1f; normal binding refresh; design stages exactb6a2974; both stale consumers exit0; eight water tests and TypeScript pass",
+    "next": "Require exact-head health and normal publication preflight; keep physical holds"
   },
   "branch": "work/recover-rwt-failure-20261206",
-  "pr": 1683,
+  "pr": 1691,
   "note": "Exceptional absent-main recovery of same owner-directed bootstrap ID; candidate complete marker not accepted on main. Explicit started recovery scope; normal acquireClaimFromStore CAS, no force or dispatcher changes.",
   "predecessor": {
     "leaseId": "0aac7b35-1b27-474a-9a08-ccc456f10a01",
