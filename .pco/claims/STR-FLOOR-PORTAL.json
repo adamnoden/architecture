@@ -9,11 +9,11 @@
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T17:41:02.423Z",
-  "heartbeatAt": "2026-12-06T17:41:02.423Z",
-  "expiresAt": "2026-12-06T21:41:02.423Z",
+  "heartbeatAt": "2026-12-06T18:52:39.378Z",
+  "expiresAt": "2026-12-06T22:52:39.378Z",
   "checkpoint": {
-    "evidence": "Owner-directed bounded digital WC consumer provenance repair only; exact8a failed stale STR east-ns fullbyte pin; independent old/current JSONdiff only2sourceidentityleaves; original5geometricnegativecases reproduce; no physicalevidence or structuraldesign change",
-    "next": "Rebind ONLY WC artifacts.str fullblob pin to reviewed standaloneSTRreceipt; compare normalstdout exceptsourceGitBlobs; preserve allguards; full existingSTRchecks and fresh1691CI/preflight"
+    "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual STR node planned and design/lifecycle unchanged; only reviewed digital WC fixture pin rebind, normal stdout differs solely sourceGitBlobs; all84 STR JS tests at unchanged source and scoped13 checks after registration merge pass; exact-byte negative guards retained",
+    "next": "Keep existing STR86 on independent1691 through fresh exact-head CI and both publication preflights; after verified RWT landing release or handoff normally before any joint STR reacquisition; no cross-PR metadata transfer; merge requires coordinator lock"
   },
   "branch": "work/recover-rwt-failure-20261206",
   "pr": 1691,
