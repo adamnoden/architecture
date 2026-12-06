@@ -1,0 +1,104 @@
+{
+  "schema": "ias-study-bay-rail-comparator/1",
+  "status": "REJECT_AS_SPECIFIED",
+  "sourceBaseline": {
+    "workingHouseDocument": "project/ccr/studies/working-house-comparison.json",
+    "workingHouseDocumentSha256": "ae01be06cfd02b7a7638ecf364388278d76d49819ac6ddae56b8fd5a1c034a9e",
+    "baselineAssemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+    "baselineCommit": "fd28d0c56b6627352e990ebddee0397fd8c913f3",
+    "faceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+    "roomId": "GROUND/G-STUDY",
+    "retainedWindowId": "GROUND/south-window-0",
+    "independentServiceCoverId": "GROUND/G-STUDY/G1/room-side-grille/trial-clearance/local-cover",
+    "occupiedIds": [
+      "study-desk",
+      "study-chair",
+      "service-emitter-study-W"
+    ],
+    "referenceNotes": [
+      "project/ias/crafted-room-kit-result.md",
+      "project/ias/crafted-study-wall-transition.md",
+      "docs/reference-house/material-policy.md"
+    ]
+  },
+  "hung": {
+    "id": "mf375-gravity-hung-oak",
+    "hardware": {
+      "description": "Monarch MF375 aluminium clip and wall rail, geometry only",
+      "manufacturerDrawing": "https://www.monarchmetal.com/technical-drawings/pdf/MF-375.pdf",
+      "manufacturerCatalog": "https://www.monarchmetal.com/wp-content/uploads/Monarch-Engineered-Panel-Mounting-Systems-Catalog.pdf#page=8",
+      "projectionMm": 6.35,
+      "disengagementLiftMm": 9.525,
+      "minimumClearanceAboveMm": 12.7,
+      "clipThicknessAtScrewMm": 3.175,
+      "clipWidthMm": 50.8,
+      "clipHeightMm": 34.925,
+      "screwDescription": "Manufacturer shows a #8 pan-head screw. Compare 3/8 and 1/2 in length, without inferring capacities.",
+      "comparedScrewUnderHeadLengthsMm": [
+        9.525,
+        12.7
+      ],
+      "assumedScrewTipAllowanceMm": 1.5,
+      "trialMinimumFullThreadBiteMm": 8,
+      "trialMinimumTimberFrontCoverMm": 2
+    },
+    "movingFace": {
+      "material": "Solid quarter-sawn oak comparator with two rear aluminium clips and their moving screws.",
+      "maximumTimberThicknessMm": 10.5,
+      "rearClipCount": 2,
+      "movingWoodScrewsPerClip": 2,
+      "requirement": "The recessed interlocking clip legs occupy the separate paired-cleat allocation. Any unmodelled screw head protrusion, clip seating variation, added timber carrier or brittle split invalidates the depth assumption."
+    },
+    "fitAllowanceMm": 2,
+    "measuredPackMm": 0.5,
+    "liftOptionsMm": [
+      10,
+      12
+    ],
+    "minimumTrialLiftReserveMm": 1,
+    "minimumPositiveDepthReserveMm": 0.25,
+    "drawMm": 40,
+    "grip": {
+      "minimumFingerThicknessMm": 25,
+      "hasRoomFacingPull": false,
+      "note": "Side joints and the open top pocket are checked before post-draw access. A concealed edge cannot initiate removal merely because the rear becomes reachable after drawing."
+    },
+    "land": {
+      "centreOffsetsXMm": [
+        -95,
+        95
+      ],
+      "centreInsetFromTopZMm": 85,
+      "description": "A fixed rail bears on two independent metal lands; rear lower locator faces resist rocking. The proposed coordinates describe the rail zone, not an approved bore pattern.",
+      "wallRailLengthMm": 270,
+      "lowerLocatorInsetZMm": 45
+    },
+    "antiLift": {
+      "stopDescription": "One 3 mm angle stop independently secured to a tapped metal pad above the face. A horizontal tongue bridges over the oak top; a vertical flange accepts a room-facing screw. The stop lifts with neither the panel nor the local cover.",
+      "centreOffsetXMm": 0,
+      "widthMm": 30,
+      "underTongueGapAboveFaceMm": 1,
+      "tongueThicknessMm": 3,
+      "tongueYMm": [
+        16.5,
+        25.5
+      ],
+      "flangeYMm": [
+        13.5,
+        16.5
+      ],
+      "flangeHeightMm": 19,
+      "screwAxisAboveFaceMm": 12,
+      "screw": "One M4\u00d78 button head with 1 mm washer through the flange, 4 mm nominal tapped-pad entry. Withdraw straight into the room with an ordinary hex driver after removing the cover.",
+      "cover": "One local screwed timber cover across this face only. Remove it without crossing the adjacent joints or touching upper panels. The cover is a trim, physically separate from positive retention.",
+      "coverScrewAxes": {
+        "centreOffsetsXMm": [
+          -95,
+          95
+        ],
+        "aboveFaceMm": 10
+      }
+    }
+  },
+  "note": "Historical comparison only. The optional saved request and ordinary compiler own the revised screw-retained face."
+}
