@@ -9,11 +9,11 @@
     "label": "stair-registration-recovery"
   },
   "claimedAt": "2026-12-06T15:22:26.325Z",
-  "heartbeatAt": "2026-12-06T15:37:33.113Z",
-  "expiresAt": "2026-12-06T17:37:33.113Z",
+  "heartbeatAt": "2026-12-06T15:48:59.848Z",
+  "expiresAt": "2026-12-06T17:48:59.848Z",
   "checkpoint": {
-    "evidence": "Recovery PR #1686 exact bad0bc34b76bc034c775a745e6611bed66554b6b;189 control tests pass;194-node graph validates;5 freshCI jobs running",
-    "next": "Observe five exact-headCI jobs, canonical preflight, expected-head merge registration only"
+    "evidence": "Recovery PR #1686 exact bad0bc34b76bc034c775a745e6611bed66554b6b;189 control tests pass;194-node graph validates;4 substantiveCI jobs green; full repository health still running",
+    "next": "Wait fullhealth; fresh canonical preflight; expected-headmerge registration; immediately release and verify main"
   },
   "branch": "work/stair-registration-recovery-20261206",
   "note": "Explicit owner-directed bootstrap recovery: node absent from main, submitted complete registration acquired with planned in-memory bootstrap definition. No feature/source authority change.",
