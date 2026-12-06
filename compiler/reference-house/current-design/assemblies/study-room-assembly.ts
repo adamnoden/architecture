@@ -49,6 +49,19 @@ function divisions(from: number, to: number, maximum: number): readonly number[]
 }
 
 export function compileStudyRoomAssembly(kit: Basis, transition: Transition) {
+  // The same compiler result owns the measured normal-depth allocation and
+  // every local release envelope. Publication consumers only project these.
+  const layersMm = {
+    fixedAirPlane: transition.fitUm.fixed.metalAirPlane / 1000,
+    fixedSetting: transition.fitUm.fixed.gaugedFixedPlaneCorrection / 1000,
+    fixedMineralMaximum: transition.fitUm.fixed.maximumMineralBoard / 1000,
+    rail: transition.fitUm.moving.matedCleat / 1000,
+    fitting: transition.fitUm.moving.fitting / 1000,
+    movingFace: (kit.request.wallFace ?? 'oak') === 'oak' ? { oakComplete: design.maximumMovingDepthMm }
+      : { porcelain: 6, steelTray: 3, mineralBedding: 1.5 },
+    maximumTotalBeforeMeasuredPack: transition.fitUm.stackUm / 1000,
+    retainedFinishDatum: kit.wall.referenceDepthMm,
+  } as const
   const widthMm = kit.request.wallPanelWidthMm ?? 420
   const face = kit.request.wallFace ?? 'oak'
   const releaseMm = kit.request.wallReleaseMm ?? design.releaseMm
@@ -159,12 +172,52 @@ export function compileStudyRoomAssembly(kit: Basis, transition: Transition) {
   })) ?? []
   const unmatchedTrimBindings = trimReleaseBindings.flatMap(row => row.releases.filter(release => !release.trimIds.length))
   if (unmatchedTrimBindings.length) diagnostics.push(diagnostic('IAS_ROOM_KIT_TRIM_DEPENDENCY_UNBOUND', unmatchedTrimBindings.map(release => release.obstacleId)))
+  const measuredHardPackMm = transition.fitUm.maximumStack.admitted ? transition.fitUm.maximumStack.packUm / 1000 : null
+  const movingFaceDepthMm = Object.values(layersMm.movingFace).reduce((sum, depth) => sum + depth, 0)
+  const normalLayers = measuredHardPackMm === null ? [] : [
+    ['fixed-air-plane', layersMm.fixedAirPlane], ['fixed-correction', layersMm.fixedSetting],
+    ['fixed-mineral-backing', layersMm.fixedMineralMaximum], ['local-hard-pack', measuredHardPackMm],
+    ['rail-allocation', layersMm.rail], ['fitting-allocation', layersMm.fitting],
+    ['complete-moving-face', movingFaceDepthMm],
+  ] as const
+  let normalMm = 0
+  const normalLayerBounds = normalLayers.map(([role, depthMm]) => {
+    const fromMm = normalMm
+    normalMm += depthMm
+    return { role, fromMm, toMm: normalMm }
+  })
+  const movingNormal = normalLayerBounds.at(-1)
+  const releaseDrawing = diagnostics.length || !movingNormal || measuredHardPackMm === null ? null : {
+    schema: 'ias-wall-release-envelope/1' as const, units: 'mm' as const,
+    normalDatum: 'structural-core-face' as const,
+    normalLayers: normalLayerBounds, retainedFinishDatumMm: layersMm.retainedFinishDatum,
+    measuredHardPackMm, installedFaceNormalMm: [movingNormal.fromMm, movingNormal.toMm] as const,
+    qualification: 'depth-allocation-and-motion-only' as const,
+    hardwareProfile: 'unqualified' as const, firstRestPosition: 'unspecified' as const,
+    faces: walls.flatMap(wall => wall.pieces.map(piece => {
+      const above = wall.pieces.filter(other => other.id !== piece.id && other.faceBox[1] > piece.faceBox[3]
+        && other.faceBox[0] < piece.faceBox[2] && other.faceBox[2] > piece.faceBox[0])
+        .sort((a, b) => a.faceBox[1] - b.faceBox[1])[0]
+      const envelope = (normalShiftMm: number, liftMm: number): Box => [
+        movingNormal.fromMm + normalShiftMm, piece.faceBox[1] + liftMm,
+        movingNormal.toMm + normalShiftMm, piece.faceBox[3] + liftMm,
+      ]
+      return { faceId: piece.id, localStopId: piece.localStopId, family: piece.family,
+        installedNormalZMm: envelope(0, 0), liftedNormalZMm: envelope(0, piece.releaseMm),
+        drawnNormalZMm: envelope(piece.roomwardDrawMm, piece.releaseMm),
+        releasePocketMm: piece.family === 'gravity-hung-cassette' ? design.releasePocketMm : 0,
+        settingMm: piece.family === 'gravity-hung-cassette' ? design.settingMm : 0,
+        releaseReserveMm: piece.family === 'gravity-hung-cassette' ? releaseReserveMm : 0,
+        upperFaceId: above?.id ?? null, upperFaceGapMm: above ? above.faceBox[1] - piece.faceBox[3] : null,
+        fixedProtectivePlaneDisturbed: false as const, hardwareQualified: false as const }
+    })),
+  }
   const source = { roomId: kit.source.roomId, bindingDigest: kit.source.bindingDigest, jointInterfaceDigest: sha256SemanticFingerprint(trimReleaseBindings),
     inputDigest: sha256SemanticFingerprint({ bands: kit.bands, emitter, windows, door: kit.door, grille: kit.grilleKeepOut,
       widthMm, face, releaseMm, design, depth: transition.fitUm }), method: 'ias-whole-study-assembly/1' }
   return {
     schema: 'ias-whole-study-assembly/1', units: 'mm', state: diagnostics.length ? 'geometry-rejected' : 'candidate-unqualified',
-    source, face, widthMm, releaseMm, design, rowsMm: rows, walls, trimReleaseBindings,
+    source, face, widthMm, releaseMm, design, releaseDrawing, rowsMm: rows, walls, trimReleaseBindings,
     serviceAccess: { id: kit.grilleKeepOut.id + '/local-cover', hostId: 'south', boxXZMm: kit.grilleKeepOut.box,
       retention: 'roomward-accessible-screws', ownIndependentSupport: true,
       containsRetainedG1Grille: true, carriesCartridgeOrCarrierLoad: false, installedConstituentsAndHandling: 'unqualified' },
@@ -179,9 +232,7 @@ export function compileStudyRoomAssembly(kit: Basis, transition: Transition) {
       fixedProtectiveReturns: windows.map(window => window.id).concat(kit.door.id,
         walls.flatMap(wall => wall.reserves.filter(reserve => reserve.role === 'retained-structural-pilaster-return').map(reserve => reserve.id))),
     },
-    layersMm: { fixedAirPlane: .5, fixedSetting: .5, fixedMineralMaximum: 6.5, rail: 6.35, fitting: 2,
-      movingFace: face === 'oak' ? { oakComplete: 10.5 } : { porcelain: 6, steelTray: 3, mineralBedding: 1.5 },
-      maximumTotalBeforeMeasuredPack: transition.fitUm.stackUm / 1000, retainedFinishDatum: kit.wall.referenceDepthMm },
+    layersMm,
     removal: [
       'Park furniture using the bound occupied-room sequence; isolate only affected service work.',
       'Undo the selected local moulding and anti-lift screws from the room; retain the moulding with the module identity.',
@@ -202,7 +253,7 @@ export function compileStudyRoomAssembly(kit: Basis, transition: Transition) {
 }
 
 export function drawStudyRoomAssembly(result: ReturnType<typeof compileStudyRoomAssembly>) {
-  if (result.state === 'geometry-rejected') return null
+  if (!result.releaseDrawing) return null
   const escape = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
   const colour = result.face === 'oak' ? '#ad8661' : '#c5c0b3'
   const extraHeight = Math.max(0, Math.ceil(result.walls.length / 4) - 2) * 420

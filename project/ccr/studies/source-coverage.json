@@ -3312,7 +3312,7 @@
     "compiler/reference-house/current-design/inlet-fixed-entry.ts": "9ad3f449b36d8770ac1a1bfe167210fbca7581bf",
     "compiler/reference-house/current-design/inlet-fixed-case.ts": "6a6670cf3dab365e41b4bf5e7c4a82ee2a0cd82f",
     "compiler/reference-house/current-design/inlet-fixed-operating.ts": "8d2a9e0132d300e697cff2661f01222a7b661b45",
-    "compiler/reference-house/current-design/compile.ts": "c66688d17466b9d06303362c97aa48b4753c2419",
+    "compiler/reference-house/current-design/compile.ts": "a57a57c8112634fb57fbfed7ff8adb549553e28c",
     "project/mat/envelope-ground-boundary.md": "7aae65350ded7bff6e21c4425153af3cdaec41d2",
     "project/owner-house-charter.md": "f62e5df863f65468913b509e0c16eeecdb88f7ff",
     "project/mat/studies/conventional-ground-junction.json": "5d899197848d0f951d8ff4573983aff81d4fd32f",
@@ -3748,7 +3748,7 @@
     "project/ias/studies/crafted-study-eye-level-evening.svg": "f159fceb7ef8a8f8f89880bc91a86fb32fcdeb07",
     "project/ias/studies/crafted-study-eye-level.mjs": "e7d78b8d5a75b25ba388d1a3c7b98f83306f94d8",
     "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "90863f05b741b54c20fbc6edd1e4c8cc2d2e629d",
-    "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "0effdc2011f17e1c2a2c9c245514f5d815faa7ff",
+    "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "01722916fe7917e6741d12ffeeb679727bec330f",
     "compiler/reference-house/current-design/assemblies/study-structural-context.ts": "fcadc653e3c92e5d9efe3f4a74e0591be4233c15",
     "compiler/reference-house/current-design/assemblies/study-structural-floor.ts": "0ebc2bba135e80a48afbcdf621876426f1f949cb",
     "project/str/studies/finite_joint_geometry.py": "23571dec1a7993f0c9f6a978c7517d2090ed10ef",
@@ -3794,7 +3794,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "e8c056b4eebd4bee4ddd8a3f0b10d04333f0efda",
+    "project/ccr/studies/working-house-comparison.json": "c004c721b013321d22e7a9d738c416b63197549a",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3867,6 +3867,7 @@
     "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts": "8866cba1bc69a6f23231ba5cc0df24e6cff105f0",
     "project/ias/studies/first-lighting-lining-reserve-inputs.json": "726da0f82127afd0718516626e76c553a785f3c6",
     "compiler/reference-house/current-design/inlet-plant-release-paths.ts": "56536fc95969cd0d87d3d618afb16f28bdbf687d",
-    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e"
+    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e",
+    "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4"
   }
 }

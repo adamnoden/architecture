@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176mm" height="250mm" viewBox="0 0 176 250" role="img"><title>Study wall · rail and release</title><desc>Occupied SW200 development · normal cut 1:1 · fixed return 1:2</desc><metadata>{&quot;source&quot;:&quot;occupied SW200 working-house-comparison&quot;,&quot;assembly&quot;:{&quot;roomId&quot;:&quot;GROUND/G-STUDY&quot;,&quot;bindingDigest&quot;:&quot;8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b&quot;,&quot;jointInterfaceDigest&quot;:&quot;5b6aca866ae1cedc75ad8e31dbd0b587c7596c4c4da3fc32e12a3c07d8b2fbaa&quot;,&quot;inputDigest&quot;:&quot;0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d&quot;,&quot;method&quot;:&quot;ias-whole-study-assembly/1&quot;},&quot;view&quot;:&quot;development envelope; hardware geometry unqualified&quot;}</metadata><style>text{font-family:"Source Sans 3", Arial, sans-serif;fill:black}.note{font-size:2.2930555555555556px}.label{font-size:2.6458333333333335px}.title{font-size:5px}.secondary,.primary,.profile,.cut{stroke:black;stroke-linecap:butt;stroke-linejoin:miter}.secondary{stroke-width:0.18}.primary{stroke-width:0.25}.profile{stroke-width:0.35}.cut{stroke-width:0.5}path{fill:none}</style><rect width="176" height="250" fill="white"/>
+<text x="20" y="20" class="title" >Study wall · rail and release</text>
+<text x="20" y="28" class="note" >Occupied SW200 development · normal cut 1:1 · fixed return 1:2</text>
+<text x="20" y="40" class="label" >Through a hard land · depth allocations</text>
+<rect x="27" y="83" width="9" height="65" class="cut" fill="#ededed" />
+<rect x="36" y="83" width="0.5" height="65" class="secondary" fill="white" />
+<rect x="36.5" y="83" width="0.5" height="65" class="secondary" fill="white" />
+<rect x="37" y="83" width="6.5" height="65" class="secondary" fill="#ededed" />
+<rect x="43.5" y="83" width="0.5" height="65" class="secondary" fill="white" />
+<rect x="44" y="83" width="6.35" height="65" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<rect x="50.35" y="83" width="2" height="65" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<rect x="52.35" y="83" width="10.5" height="65" class="profile" fill="white" />
+<path d="M63 78L63 153" class="secondary" stroke-dasharray="1 1"/>
+<rect x="52.35" y="63" width="10.5" height="20" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<rect x="52.35" y="48" width="10.5" height="13.5" class="profile" fill="white" />
+<text x="68" y="57" class="note" >Upper face stays installed</text>
+<path d="M57.6 96L57.6 86" class="primary" />
+<path d="M57.6 86L58.334 87.0729" class="primary" />
+<path d="M57.6 86L56.866 87.0729" class="primary" />
+<text x="69" y="90" class="note" >10 lift</text>
+<path d="M36 152L36 160" class="secondary" />
+<path d="M63 152L63 160" class="secondary" />
+<path d="M36 158L63 158" class="secondary" />
+<path d="M35 159L37 157" class="secondary" />
+<path d="M62 159L64 157" class="secondary" />
+<text x="49.5" y="156" class="note" text-anchor="middle">27 datum</text>
+<text x="27" y="44" class="note" >Core</text>
+<text x="48" y="44" class="note" >Room</text>
+<text x="68" y="73" class="note" >20 local pocket</text>
+<text x="68" y="78" class="note" >5 setting + 5 reserve</text>
+<path d="M36.25 101L26 101" class="secondary" />
+<text x="22" y="101.7" class="note" >1</text>
+<path d="M40.25 109L26 109" class="secondary" />
+<text x="22" y="109.7" class="note" >2</text>
+<path d="M47.175 117L26 117" class="secondary" />
+<text x="22" y="117.7" class="note" >3</text>
+<path d="M51.35 125L26 125" class="secondary" />
+<text x="22" y="125.7" class="note" >4</text>
+<path d="M57.6 133L26 133" class="secondary" />
+<text x="22" y="133.7" class="note" >5</text>
+<path d="M48 123L33 123" class="primary" />
+<path d="M33 123L34.0729 122.266" class="primary" />
+<path d="M33 123L34.0729 123.734" class="primary" />
+<text x="68" y="125" class="note" >Hard-land load route (schematic)</text>
+<text x="68" y="130" class="note" >Anchor and collar profile unresolved</text>
+<text x="68" y="140" class="note" >Fixed air plane remains in place</text>
+<path d="M36.25 138L65 138" class="secondary" />
+<text x="20" y="162" class="note" >1 air plane 0.5; 2 backing 6.5 + correction 0.5; 3 rail 6.35;</text>
+<text x="20" y="166" class="note" >4 fitting 2; 5 complete oak 10.5. Local dry pack 0.50 at hard land.</text>
+<text x="20" y="170" class="note" >26.85 installed trial; 27 datum. Unknown hardware profiles stay blank.</text>
+<text x="20" y="179" class="label" >Fixed window return · plan at rail level</text>
+<rect x="27" y="208" width="72.5" height="12" class="cut" fill="#ededed" />
+<rect x="37" y="194.5" width="25" height="13.5" class="profile" fill="#ededed" />
+<rect x="62" y="204.25" width="37.5" height="3.75" class="secondary" fill="white" />
+<path d="M47 207.75L99.5 207.75" class="primary" />
+<path d="M47 207.75L47 204" class="primary" stroke-dasharray="1 1"/>
+<path d="M62 194.5L99.5 194.5" class="secondary" stroke-dasharray="1 1"/>
+<path d="M37 186.5L62 186.5" class="secondary" />
+<path d="M36 187.5L38 185.5" class="secondary" />
+<path d="M61 187.5L63 185.5" class="secondary" />
+<text x="49.5" y="184.5" class="note" text-anchor="middle">50 fixed strip</text>
+<path d="M47 226L62 226" class="secondary" />
+<path d="M46 227L48 225" class="secondary" />
+<path d="M61 227L63 225" class="secondary" />
+<text x="54.5" y="224" class="note" text-anchor="middle">30 overlap</text>
+<text x="27" y="235" class="note" >Keep window, mineral return and permanent seal fixed.</text>
+<text x="27" y="240" class="note" >Overlap is not a verified movement-compatible air seal.</text>
+</svg>
