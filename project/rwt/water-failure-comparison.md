@@ -139,3 +139,138 @@ Normal canonical CAS recovery owns the same RWT-FAILURE-REPLAY key at
 generation2 on a new branch; predecessor branch and PR remain provenance.
 No force, dispatcher-policy change, accepted design or released PDF change is
 part of this recovery. Source records have one integrator across the queue.
+
+## Independent scoped landing
+
+The drainage recovery remains on its own canonical generation2 branch and PR
+#1691. Its normal STR producer has now also reconciled seven digital JSON
+witnesses against this exact standalone source. Exhaustive before/after
+comparison finds only46 `source.bindingDigest`/`source.caseDigest` leaves
+changed. All numerical payload, geometry, SVG bytes, statuses, assumptions and
+acceptance values are identical; complete framing acceptance remains false.
+The ordinary STR `--check` and source-account audit pass. This prepares an
+independent landing without transferring RWT ownership to a cross-lane branch.
+It does not copy the joined candidate's witness hashes or renew physical
+proof. Fresh exact-head full health and the ordinary own-lease publication
+preflight remain required before merge.
+
+## Normal projection witness reconciliation
+
+Exact candidate `6a375a6dde717fc9b6da8b40c618bdb1fca5b547` independently
+reproduced the hosted full-health failure in the existing producer
+`project/ccr/studies/current-projection-witnesses.ts --check`: the east receiving
+section still rendered the earlier far-end-only method. The failure is recorded
+in [the exact-head job](https://github.com/adamnoden/architecture/actions/runs/47676458972/job/146168530350).
+Running that producer normally with `--write` changes exactly one of its thirteen
+digital SVG witnesses, `project/ccr/studies/east-ground-receiving-20mm-lower.svg`.
+This is a presentation/data update, not merely a digest reconciliation.
+
+The complete changed-field account is:
+
+- Sheet width/height/viewBox change from 84×47 to 164×64 mm at unchanged 1:25.
+  The title and description now identify the low channel and three basin rims
+  and explicitly withhold complete directed containment.
+- The existing bed, source-water and trial-water line endpoints move +80 mm
+  horizontally and +5 mm vertically on paper. The projection origin moves
+  from X14500 to X12500; its top datum moves from −1300 to −1175 mm. Inverting
+  those ordinary transforms gives identical physical coordinates below.
+- Only the source/trial lines' case digest changes, from
+  `47537e59ee6f5af83b69b6eeafcf26075f9d5e1e9c9c3ca6fe34901a2db48471`
+  to `0445a9f456e5a73c9309aef863c96a29b2ee149135f58f8716e6ae557b0a4b25`:
+  the current request includes the already-authored default containment case.
+  Plan/binding identities, scale, view/source IDs, style and existing text
+  remain identical.
+- Eight entities are added by the existing method: declared fault-water line
+  and label at −1250; lowest-rim label at −1175; west/south/north rim lines at
+  −1175, each `withheld-unknown-level-or-allowance`; high-crest/low-mouth key
+  at −1300/−1650; and the three-rim/unknown-allowance key. The west edge is
+  intentionally an end-on point in this east projection. No entity is removed.
+
+| Existing line | First physical endpoint X/Z mm | Second physical endpoint X/Z mm |
+| --- | --- | --- |
+| Bed | 14500 / −1650 | 16000 / −1725 |
+| Source water | 15700 / −1600 | 16000 / −1600 |
+| Trial water | 15700 / −1620 | 16000 / −1620 |
+
+Before/after SVG SHA256:
+`fd22c39d50e7d929b464f874222dcca4ed1b2978e857003146c708b0803cf141`
+→ `870f92f7756c25c1758b4100fb91d81368d5096656ef8344af0667dac47d5daa`.
+The other twelve producer outputs are byte-identical. No method, physical
+source input, saved document, source-account watch or physical evidence is
+changed. This output is not a watched source in the source account.
+
+Fresh ordinary bundles for `existing`, `higher-rims` and `low-rims` reproduce
+all three result JSONs and all six plan/section SVGs byte-for-byte. Their
+statuses remain withheld / within-declared-comparison / rejected; duty flows
+remain 3.60375 and 4.43895 L/s, and whole-route admission remains withheld.
+Physical containment, direction, site, first-harm and allowance qualification
+remain false in every replay. No physical qualification is renewed.
+
+```sh
+node --import tsx project/ccr/studies/current-projection-witnesses.ts --write
+node --import tsx project/ccr/studies/current-projection-witnesses.ts --check
+node --import tsx --test --test-concurrency=1 \
+  project/ccr/studies/source-coverage.test.mjs \
+  compiler/reference-house/current-design-water-failure.test.ts \
+  compiler/reference-house/current-design-east-ground-receiving.test.ts \
+  compiler/reference-house/current-design-court-intake.test.ts
+```
+
+Use the existing saved-replay README commands for all three ordinary bundles
+and extraction; no replacement renderer or alternate compiler is required.
+The normal producer check and all twenty source-account/water/intake tests pass.
+Fresh exact-head hosted health and own-lease publication preflight remain the
+landing gates.
+
+## Downstream digital witness closure
+
+Exact `8aee7e36b9b7c093d920b4f461d19784c21162ca` health reached the
+formed-strip family WC negative witness and correctly refused its old full-byte
+STR fixture pin ([failure](https://github.com/adamnoden/architecture/actions/runs/47677715344/job/146171435450)).
+The seven normal STR JSON refreshes were traced to their downstream consumers.
+The sole exact-byte consumer pin found is in
+`project/str/studies/formed-strip-family-wc.mjs`; it authenticates a load-free,
+author-centred geometric comparison rather than physical evidence.
+
+Its canonical STR owner was acquired normally for a bounded repair before
+editing. The [owning explanation and exhaustive input/output comparison](../str/studies/formed-strip-family-wc.md#reviewed-digital-source-continuation--6-december-2026)
+record the old/current fixture identities. Only that one source pin changes.
+The normal stdout retains every value except the corresponding sourceGitBlobs
+entry; the five controls, seal unknowns and false acceptance remain exact.
+Complete-byte guards still reject a changed file even if it parses identically.
+No structural lifecycle, design, physical capture or professional evidence
+changes. Both RWT and STR leases remain on this independent PR through its
+fresh hosted gates and publication preflight; no ownership is moved to the
+held joint candidate.
+
+## Joined source-binding continuation after independent landing
+
+The preceding independent closeout account is preserved as accepted evidence;
+the current execution and ownership state follows here. PR #1691 merged at
+`8afa156911efc93678ac1a72f5f31148ee118721`. Its RWT generation2 and STR
+generation86 leases were normally released with reason handoff after exact
+postmerge verification. Actual main's generated-projection child is
+`349934e973856e0bd506604ad842e9b61a16f0b5`. Only after those releases and
+fresh main/occupancy checks were NEW RWT generation3 and STR generation87
+acquired normally for PR #1689's distinct remaining source-bound work.
+This is not a transfer of the former leases or completion of the broader
+water/structural programmes.
+
+The three joined saved inputs differ from accepted main in 22 binding leaves
+each, all reproduced by the existing normal engineering-document reader.
+Authored design, stages and defaults are exact. Fresh ordinary current,
+plausible and deliberately failing CLI bundles reproduce all three water
+result JSONs and six SVGs byte-for-byte. The source duties, whole-route
+withholding and all false physical-qualification flags remain exact.
+`studies/failure-replay/proof-receipt.json` records source/document/output
+identities, actual main baseline and actual new replay timestamp from these
+executions. Its validation account contains only checks actually rerun on the
+joined source; `physicalEventPerformed` remains false. The preceding 103 lines
+of independently accepted closeout evidence are retained in full.
+
+The separate WC consumer's local fixture pin is reconciled under its own new
+STR generation87 after exhaustive input/output comparison. Fresh 42 method/
+composition tests, 84 existing STR tests and TypeScript pass; fresh hosted
+checks and every declared lease's canonical preflight remain required before
+any joined landing. No physical evidence, design selection, real outfall or
+edition publication is renewed.

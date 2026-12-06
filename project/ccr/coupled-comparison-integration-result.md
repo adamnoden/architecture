@@ -8,21 +8,21 @@ warnings. The private stair feature is excluded.
 
 ## Frozen inputs and decisions
 
-The original integration baseline is merged harness main
-`de5ebfb28faa2b87a8e7e84066b6b86e68340012`. The next necessary source
-reconciliation incorporates accepted Door main
-`f0008146d485833536d2014945af2f0b7f4e24a5`; its production changes merge
-without a semantic conflict. Generated structural projections are regenerated
-from the combined actual typed graph.
-The subsequent necessary reconciliation incorporates accepted Stair registration
-main `861227cf9d14c2f503d3adfcd43b594372e9d7e5`. This adds only canonical
-registration/control evidence, not the private stair feature. No production
-method, shared saved input or computational receipt changes in that merge.
+The current integration base is actual main
+`349934e973856e0bd506604ad842e9b61a16f0b5`, the generated-control-projection
+child of independently merged RWT PR #1691 (`8afa156911efc93678ac1a72f5f31148ee118721`).
+That merge tree `36628a5c38a626eb3b003dbc62a77d4b91889028` is exactly its
+validated head tree. Harness #1680, Door #1687 and Stair registration #1686
+are already accepted. Registration supplies no private stair feature.
+The original integration proof baseline was merged harness main
+`de5ebfb28faa2b87a8e7e84066b6b86e68340012`; the frozen source heads below
+remain provenance. Generated structural projections use the actual combined
+typed graph.
 
 | Front | Frozen source head | Integration decision |
 | --- | --- | --- |
 | Compiler recovery | `5112af2e1103be833c6c64206887f9e777871577` (#1689) | Land together after joined proof; retain source-content result admission and nominal clearance diagnostics. |
-| Receiving comparison | `760df367902222e22b0b13f2e0e8f054aaf0cd1f` (original recovered proof) | Land independently through #1691 before this held join; whole-route admission remains withheld. |
+| Receiving comparison | `760df367902222e22b0b13f2e0e8f054aaf0cd1f` (original recovered proof) | Feature independently merged in #1691; this PR retains only its distinct joined binding/replay account. Whole-route admission remains withheld. |
 | Conventional window | `13155bb3ff522d83e41cdb3bd340153610573fb2` | Land together; matched product, weather, fixing and physical handling remain qualified separately. |
 | Plant exchange | `ccbac84d10f4a00f2510b171ca721dff0626829a` (#1688) | Land together; first-motion and exterior handoff HOLDs remain. |
 | Drawing exemplars | `8bcda484c89211f595c7ff9c9898bac1817493ff` | Land together as source-bound exemplars; no final book or aesthetic acceptance. |
@@ -151,16 +151,21 @@ unfinished. Its ID, dependencies, self-service policy and closeout evidence
 are unchanged. This is a truthful tracked execution-state correction, not a
 filtered graph or a change made solely to pass a renewal guard.
 
-RWT generation2 remains on its own branch and PR #1691; no cross-PR RWT
-ownership handoff occurred. Its accepted-Door-main candidate is
-`6c60c1d58ed0b8555b11119139faba0b91293529`, tree
-`36628a5c38a626eb3b003dbc62a77d4b91889028`, including actual accepted
-Stair registration main. This joined PR #1689 remains
-draft/HOLD until that independently owned candidate passes all hosted gates
-and lands. Then incorporate actual accepted RWT main, remove already-landed
-RWT Work/lease scope from this PR, and reprove the remaining composition.
-The six other declared claims bound to this joint branch do not confer RWT
-ownership or make the present join mergeable.
+RWT PR #1691 head `6c60c1d58ed0b8555b11119139faba0b91293529` passed all
+28 exact-head hosted checks and fresh canonical preflight for both its leases,
+then merged normally at the expected head. Scoped postmerge checks pass on
+actual main. RWT generation2 and STR generation86 were normally released with
+reason `handoff`, exact CAS/readback and final CLI verification; this does not
+mark the wider water/structural programmes complete.
+
+Fresh actual-main eligibility and occupancy checks then admitted NEW canonical
+RWT generation3 (`e3aa1a27-703d-4cc0-bf47-eeb8dd035c95`) and STR generation87
+(`33f4a8b5-f873-4824-8fec-67a8f8879570`) for this PR's distinct residual work.
+Both ordinary acquisitions completed CAS/readback and CLI verification before
+any owned joint edit. No old-generation metadata was transferred, and no
+bootstrap, graph filtering, override or alternate caller was used. These two
+new scopes join the six existing claims on PR #1689; all eight must remain
+valid through fresh exact-head hosted health and publication preflight.
 
 The next independent RWT health run exposed a real stale projection witness
 at `6a375a6dde717fc9b6da8b40c618bdb1fca5b547` ([exact failure](https://github.com/adamnoden/architecture/actions/runs/47676458972/job/146168530350)).
@@ -185,32 +190,39 @@ digital negative witness's old STR fixture blob is
 `steel-precast-east-ns.json` blob is
 `052b25415b7e77fd74884df8817adce8bb75b27d`. Their exhaustive parsed diff
 contains only `source.bindingDigest` and `source.caseDigest`; all remaining
-values are identical. The independent RWT source has a different current blob,
+values are identical. The accepted independent RWT source has a different blob,
 `af8c0a58f3e3501539d932f11c7eb3a7f9d3c756`, and its consumer pin is repaired
-under a normal `STR-FLOOR-PORTAL` generation86 lease bound to PR #1691.
-That repair is not copied here: this held joint's old pin is intentionally
-untouched while canonical ownership remains on the independent branch.
-`node --test project/str/studies/formed-strip-family-wc.test.mjs` therefore
-still refuses this joined fixture. After actual RWT landing, release/handoff
-STR normally, then reacquire the same canonical STR node for this branch if
-unoccupied, rebind only its reviewed local fixture pin, compare ordinary
-stdout/negative controls and reprove the full existing STR test group. No
-cross-PR metadata transfer or physical witness refresh is authorised.
+under its former normal `STR-FLOOR-PORTAL` generation86 lease on PR #1691.
+After that work merged and its lease was released, generation87 authorises
+the one reviewed pin change from the accepted standalone blob to this actual
+joined fixture. Normal stdout from accepted main versus the joined method
+differs only in `sourceGitBlobs` for that fixture: all five controls, numerical
+results, assumptions, null seal requirements and false installed acceptance
+are exact. Both MAT pins and every complete-byte/newline guard remain intact.
+All seven WC tests and all 84 existing STR JavaScript tests pass. The normal
+STR producer resolves the seven computed-provenance merge conflicts; all
+other JSON values and every STR SVG remain exact. No physical witness is
+refreshed.
+
+Three joined RWT saved inputs still differ from accepted main by 22 binding
+leaves each. Their bindings exactly match the existing normal reader;
+`design`, `stages` and `authoredDefaults` remain identical. The three ordinary
+CLI bundles are rerun on this actual joined source, and all three result JSONs
+plus six SVGs reproduce byte-for-byte. The proof receipt's source blobs,
+document/output hashes, baseline, timestamp and validation account are derived
+from these actual new executions, with `physicalEventPerformed:false` and
+whole-route admission withheld. The incoming owning RWT result's 103 closeout
+lines are preserved verbatim, rather than reverted to the older join text.
 
 ## Validation and reproduction
 
-Original joined local validation: **42/42** relevant tests and TypeScript pass.
-After accepted Door main incorporation, the nine mutation/composition tests,
-TypeScript, normal STR/Study checks and source-account audit pass again without
-any shared receipt regeneration. Repository integrity and the actual 199-node
-acyclic control graph validate.
-After accepted Stair registration main incorporation, the same nine focused
-mutation/composition tests, TypeScript, repository integrity and actual
-201-node control graph validate. Every shared saved input, method and computed
-receipt remains byte-identical to the preceding joined head; the branch-specific
-WC consumer pin gate above remains a deliberate unresolved HOLD.
-Normal STR, first-lighting and Study producer checks pass after regeneration. These
-checks use the existing methods and ordinary CLI, not a second compiler.
+After actual accepted-main incorporation, fresh **42/42** method/composition
+tests, **84/84** existing STR JavaScript tests and TypeScript pass. Normal
+STR/projection/Study producer checks and the three ordinary joined RWT CLI
+replays also pass. Source audit reports no findings; repository integrity and
+the actual 201-node control graph validate without errors. The first-lighting receipts and all eight
+authored saved-document payloads retain their previously verified exact values.
+These checks use the existing methods and ordinary CLI, not a second compiler.
 
 ```sh
 node --import tsx --test --test-concurrency=1 \
@@ -227,6 +239,7 @@ node --import tsx project/ias/studies/first-lighting-whole-cut.ts --check
 node --import tsx project/ias/studies/first-lighting-lining.ts --check
 node --import tsx project/ias/studies/removable-study-bay.mjs --check
 node --import tsx project/ccr/studies/current-projection-witnesses.ts --check
+node --test project/str/studies/*.test.mjs
 npm run typecheck
 ```
 

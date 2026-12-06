@@ -1,7 +1,7 @@
 {
   "schema": "water-failure-proof-receipt/1",
-  "baselineMain": "fd28d0c56b6627352e990ebddee0397fd8c913f3",
-  "recordedAt": "2026-12-06T15:47:54.763Z",
+  "baselineMain": "349934e973856e0bd506604ad842e9b61a16f0b5",
+  "recordedAt": "2026-12-06T19:54:13.484Z",
   "sourceBlobs": {
     "compiler/reference-house/current-design/east-ground-receiving.ts": "0ec8654d7e0e52a224400cabb35315a7a4c8d0f1",
     "compiler/reference-house/current-design/engineering-document.ts": "1ad7d0ef9a97b549bfafefdf8f0b0aa6e8837211",
@@ -47,9 +47,26 @@
   "wholeRouteAdmission": "withheld",
   "physicalEventPerformed": false,
   "validation": {
+    "ordinaryJoinedCliReplays": 3,
+    "identicalResultJsonAndSvgOutputs": 9,
+    "normalReaderBindingChecks": 3,
+    "authoredDesignStagesDefaults": "unchanged",
+    "exactHeadHostedHealth": "required; not yet claimed",
+    "physicalEventPerformed": false,
     "integrationFocusedTests": 42,
+    "existingSTRJavaScriptTests": 84,
+    "wcByteGuardTests": 7,
     "typecheck": "passed",
-    "canonicalCheck": "requires exact joined-head hosted health and publication preflight; prior standalone receipts are superseded for source identity"
+    "normalSTRProjectionStudyChecks": "passed",
+    "sourceAudit": "no findings",
+    "repositoryIntegrity": "passed",
+    "controlGraphNodes": 201,
+    "controlGraphErrors": 0,
+    "replayCommands": [
+      "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json",
+      "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json",
+      "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json"
+    ]
   },
-  "integrationBaseline": "de5ebfb28faa2b87a8e7e84066b6b86e68340012"
+  "integrationBaseline": "349934e973856e0bd506604ad842e9b61a16f0b5"
 }
