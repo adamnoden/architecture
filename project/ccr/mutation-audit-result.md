@@ -42,7 +42,7 @@ The new regression is in the existing `test:rh-c1` glob and canonical health sui
 
 Independent evidence: the original revision-identity assertions fail on baseline and pass with the proposed module. The floor reviewer runs the default CLI and `--bundle` on all four cases: baseline lacks the field/errors (8 failures), repaired source passes all 8. Both opening source variants and ordinary refusal controls are preserved in the chat evidence archive, alongside accepted input, baseline output, manifests, diagnostics and commands. The final attachment records exact candidate and review commit SHAs; this source record does not manufacture a self-referential commit identity.
 
-Focused regression plus existing edit checks: 12 passed. TypeScript passed before integration. Full health and exact-head CI must still be checked before merge. An earlier broad local run overlapped the second source edit and intentionally tripped stale bindings; it was stopped and is not claimed as validation. Local launcher/runtime failures are retained in the evidence, not counted as passing checks.
+Focused regression, existing edit and draft checks: 17 passed. TypeScript passed before integration. Full health and exact-head CI must still be checked before merge. The first PR run correctly refused a missed source-account watch on the refreshed saved comparison; the single dependent watch was reconciled, without changing authored inputs. An earlier broad local run overlapped the second source edit and intentionally tripped stale bindings; it was stopped and is not claimed as validation. Local launcher/runtime failures are retained in the evidence, not counted as passing checks.
 
 ## Authority and remaining gaps
 
