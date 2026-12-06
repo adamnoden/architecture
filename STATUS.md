@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 7 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 152 · **Cancelled:** 0
+**Structurally ready:** 6 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 153 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -24,7 +24,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 | `HAD-INLET-RESOLUTION` | Resolve the selected incoming-water route and isolation station | HAD / MAT / IAS | — |
 | `IAS-ROOM-LIGHTING` | Adaptable room lighting and services | IAS / HAD | — |
 | `STR-FLOOR-PORTAL` | Resolve the floor collector and portal load path before house selection | STR | ROF-RWT-GATE |
-| `PUB-PRESITE-EDITION` | Assemble and internally review the pre-site edition for the owner | PUB / HAD / CCR / ADE | — |
 | `DPL-COMMISSION` | Receive owner-nominated real plot and authorised assessment scope | DPL | DPL-SITE-ASSESSMENT |
 | `PHY-04` | Wall/ceiling movement-junction build and test | PHY | — |
 | `EPR-RH11` | Obtain and process competent Reference House reviews | EPR | — |
