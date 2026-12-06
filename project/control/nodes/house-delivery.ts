@@ -13,6 +13,14 @@ export const houseDeliveryNodes = defineNodes([
     closeoutEvidence: ['project/del/issue-profiles-result.md']
   },
   {
+    id: 'ADE-DOOR-WORKFLOW', owners: ['ADE'],
+    title: 'Stage one source-bound Family Bath door review and local recovery workflow',
+    dependencies: ['ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
+    lifecycle: 'started',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed bounded interaction staging; no public launch or broader editing support.' },
+    closeoutEvidence: ['project/ade/door-workflow-result.md']
+  },
+  {
     id: 'ADE-DELIVERY-AUDIT', owners: ['ADE'], title: 'Map construction-information needs to existing capabilities',
     dependencies: [], lifecycle: 'complete', agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/ade/delivery-audit-result.md']
