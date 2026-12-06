@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "CCR-PLATE-PROJECTION",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7b4f22be-dd2c-4fd9-8f37-fcad5e8dd2b7",
   "holder": {
     "kind": "chatgpt",
     "label": "successor_inventory"
   },
   "claimedAt": "2026-12-06T11:08:51.016Z",
-  "heartbeatAt": "2026-12-06T11:24:03.969Z",
-  "expiresAt": "2026-12-06T12:09:03.969Z",
+  "heartbeatAt": "2026-12-06T11:26:04.898Z",
+  "expiresAt": "2026-12-06T11:26:04.898Z",
   "checkpoint": {
     "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
     "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
   },
   "branch": "work/drawing-offensive-20261206",
-  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release."
+  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release.",
+  "releasedAt": "2026-12-06T11:26:04.898Z",
+  "releaseReason": "handoff"
 }
