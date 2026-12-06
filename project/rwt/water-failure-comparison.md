@@ -139,3 +139,17 @@ Normal canonical CAS recovery owns the same RWT-FAILURE-REPLAY key at
 generation2 on a new branch; predecessor branch and PR remain provenance.
 No force, dispatcher-policy change, accepted design or released PDF change is
 part of this recovery. Source records have one integrator across the queue.
+
+## Independent scoped landing
+
+The drainage recovery remains on its own canonical generation2 branch and PR
+#1691. Its normal STR producer has now also reconciled seven digital JSON
+witnesses against this exact standalone source. Exhaustive before/after
+comparison finds only46 `source.bindingDigest`/`source.caseDigest` leaves
+changed. All numerical payload, geometry, SVG bytes, statuses, assumptions and
+acceptance values are identical; complete framing acceptance remains false.
+The ordinary STR `--check` and source-account audit pass. This prepares an
+independent landing without transferring RWT ownership to a cross-lane branch.
+It does not copy the joined candidate's witness hashes or renew physical
+proof. Fresh exact-head full health and the ordinary own-lease publication
+preflight remain required before merge.
