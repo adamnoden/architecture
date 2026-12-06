@@ -9,12 +9,12 @@
     "label": "window-replacement-20261206"
   },
   "claimedAt": "2026-12-06T11:06:10.508Z",
-  "heartbeatAt": "2026-12-06T11:19:06.629Z",
-  "expiresAt": "2026-12-06T12:49:06.629Z",
+  "heartbeatAt": "2026-12-06T11:45:03.739Z",
+  "expiresAt": "2026-12-06T13:15:03.739Z",
   "checkpoint": {
-    "evidence": "PR #1678 initial source/sequence checkpoint; ordinary CLI three-case replays and seven focused tests passed, final code pending push",
-    "next": "Finish rendered inspection cleanup, push exact compiler scope and inspect exact-head CI",
-    "blocker": "Local full health killed at tsc with exit137; no full-health result"
+    "evidence": "PR #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9;20 focused/source tests+179 controls pass; five prior plates byte-identical; hosted saved-document preparer passes",
+    "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
+    "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
   },
   "branch": "work/oas-window-replacement-20261206",
   "note": "Exceptional owner-directed bootstrap #1676. Proposed node not yet on main; automatic dispatcher remains fail-closed until registration. Exclusive window-replacement scope only; existing Study/plant/stair/revision work preserved.",
