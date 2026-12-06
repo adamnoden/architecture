@@ -86,6 +86,16 @@
       "boundary": "Compile the unselected furnished Study/kitchen arrangements and local enclosure, carrier, entry branches and first rest through the shared saved current-design stage. The straight-sleeve whole-cut failure remains a current-input negative control; the shaped lining comparator is available only through its explicit optional saved stage. Local geometric fit supplies neither connected common riser/feeder, material admission, measured lighting performance, installed resistance, physical trial nor owner acceptance."
     },
     {
+      "id": "ias-removable-study-bay",
+      "state": "bounded-study-or-rendering",
+      "decision": "project/ias/removable-study-bay-result.md",
+      "entries": [
+        "project/ias/studies/removable-study-bay-sheet.py",
+        "project/ias/studies/removable-study-bay.mjs"
+      ],
+      "boundary": "The ordinary saved room-kit compiler supplies the named dry Study face's trial geometry and adverse replays; the sheet adapter only presents that receipt. Neither the proposed trial nor its drawing supplies fabrication permission, physical handling, installed retention, boundary performance or owner selection."
+    },
+    {
       "id": "ias-comparison-and-proof-support",
       "state": "bounded-study-or-rendering",
       "decision": "project/ias/interior-architecture-system-programme.md",
