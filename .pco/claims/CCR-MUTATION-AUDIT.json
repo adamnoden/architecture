@@ -9,11 +9,11 @@
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T15:23:04.070Z",
-  "heartbeatAt": "2026-12-06T15:27:06.414Z",
-  "expiresAt": "2026-12-06T18:27:06.414Z",
+  "heartbeatAt": "2026-12-06T17:04:12.225Z",
+  "expiresAt": "2026-12-06T20:04:12.225Z",
   "checkpoint": {
-    "evidence": "PR1689 head5112af2e1103be833c6c64206887f9e777871577; mutation+composition9/9, TypeScript pass",
-    "next": "Observe exact-head health, fresh publication preflight and merge; preserve source scope"
+    "evidence": "Accepted Door main f0008146 incorporated at actual19d65a9d/treeebb723f9; commander-reviewed tracked CCRcomplete-to-started reflects unfinished never-landed integration; ordinary9mutation/composition tests TypeScript STR Study sourceaudit and actual199nodegraph pass; shared receipts unchanged",
+    "next": "Retain same CCRbranch/PR ownership through fresh exact-head CI and post-RWT-main reproof; joint1689 remains draftHOLD while independently owned1691 lands"
   },
   "branch": "work/recover-ccr-mutation-20261206",
   "pr": 1689,
