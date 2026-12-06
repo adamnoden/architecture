@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "CCR-PLATE-PROJECTION",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "49a1476c-4b10-4002-a561-7238e310783e",
   "holder": {
     "kind": "chatgpt",
     "label": "eight-front-drawing-integrator"
   },
   "claimedAt": "2026-12-06T15:25:57.315Z",
-  "heartbeatAt": "2026-12-06T18:55:22.255Z",
-  "expiresAt": "2026-12-06T22:55:22.255Z",
+  "heartbeatAt": "2026-12-06T21:51:30.000Z",
+  "expiresAt": "2026-12-06T21:51:30.000Z",
   "checkpoint": {
     "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef incorporates actual Stair main861227cf;9 focused tests and normal producer/source checks pass; authored inputs and numerical/acceptance results unchanged",
     "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
@@ -36,5 +36,7 @@
       "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
     }
   },
-  "pr": 1689
+  "pr": 1689,
+  "releasedAt": "2026-12-06T21:51:30.000Z",
+  "releaseReason": "handoff"
 }
