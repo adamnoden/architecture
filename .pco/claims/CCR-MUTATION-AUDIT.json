@@ -9,12 +9,14 @@
     "label": "compiler-mutation-audit"
   },
   "claimedAt": "2026-12-06T11:02:14.063Z",
-  "heartbeatAt": "2026-12-06T11:02:14.063Z",
-  "expiresAt": "2026-12-06T13:02:14.063Z",
+  "heartbeatAt": "2026-12-06T11:27:45.556Z",
+  "expiresAt": "2026-12-06T13:27:45.556Z",
   "checkpoint": {
-    "evidence": "Issue #1672; baseline fd28d0c56b6627352e990ebddee0397fd8c913f3; independent stale-reply repro",
-    "next": "Bind revision tickets to source content and prove old-fail/new-pass"
+    "evidence": "PR #1679 head12e16b586c79ee79213086823335ab22e45fa074; independent old-fail/new-pass for both causes; local17+12+9 checks, fitted-width repro, TypeScript/browser pass; artifacts attached in Work chat",
+    "next": "Await exact-head CI, inspect failures if any, run fresh publication preflight and merge only when applicable checks pass",
+    "blocker": "Hosted full health and specialist proofs in progress"
   },
   "branch": "work/ccr-mutation-audit",
-  "note": "Exceptional owner-directed new-node bootstrap recorded in #1672; existing canonical CAS store, no dispatcher changes."
+  "note": "Same explicitly reserved owner-directed bootstrap node until its registration merges; no dispatcher-policy changes.",
+  "pr": 1679
 }
