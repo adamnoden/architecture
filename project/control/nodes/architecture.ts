@@ -2,6 +2,14 @@ import { defineNodes } from '../types.js'
 
 export const architectureNodes = defineNodes([
   {
+    id: 'HAD-STAIR-ROUTE', owners: ['HAD', 'CCR'],
+    title: 'Compare and compile a source-bound stair and landing route',
+    dependencies: ['PCO-STAIR-ROUTE', 'HAD-PRESITE-REFERENCE', 'CCR-PRESITE-HANDOFF'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed stair mission and compiler replay addendum, 6 December 2026; #1673.' },
+    closeoutEvidence: ['project/had/stair-route-result.md']
+  },
+  {
     id: 'HAD-PRESITE-REFERENCE', owners: ['HAD'],
     title: 'Reconcile the pre-site Reference House architectural basis and drawing folio',
     dependencies: ['PCO-PRESITE-EDITION', 'HRS-BASELINE', 'HAD-03', 'PLT-CURRENT-REVIEW'],
