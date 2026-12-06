@@ -732,7 +732,8 @@
         "compiler/reference-house/current-design-inlet-plant-seizure.test.ts",
         "compiler/reference-house/current-design-inlet-plant-G-wall-joint.test.ts",
         "project/had/studies/plant_G_wall_joint_test.py",
-        "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts"
+        "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts",
+        "compiler/reference-house/current-design/plant-exchange.ts"
       ],
       "producerChecks": [
         "node --import tsx --test compiler/reference-house/current-design-inlet-fixed-entry.test.ts compiler/reference-house/current-design-inlet-fixed-pipeline.test.ts",
@@ -3299,7 +3300,7 @@
     "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
     "compiler/reference-house/current-design/structural-successor.ts": "9ae813ed40695e6e94df43caa0b45e7db54d02c4",
     "compiler/reference-house/current-design/inlet-support.ts": "a2404befdbeda6464bc9f772d25bccd8d78d2479",
-    "compiler/reference-house/current-design/engineering-document.ts": "1e6c689d5579db612da4bd1ab350489d485d8fc3",
+    "compiler/reference-house/current-design/engineering-document.ts": "5adfcc6b1f1338c56ec0736b26e6cb14caa46107",
     "project/had/inlet-assembly-convergence.md": "21719c69b3ec916043e53d7ae0891d5c6ce7aae5",
     "project/str/studies/floor-portal-fixed-wall-head.py": "807159aa9439837489d3e95f9bf359983635c342",
     "project/str/studies/floor-portal-north-transfer.py": "20f79473e3fd3e88351b3fa4d68ac1f1ef476d03",
@@ -3794,7 +3795,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "e8c056b4eebd4bee4ddd8a3f0b10d04333f0efda",
+    "project/ccr/studies/working-house-comparison.json": "7da653974627af2e54cae4fbbbfabe5e7d0eecab",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3867,6 +3868,7 @@
     "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts": "8866cba1bc69a6f23231ba5cc0df24e6cff105f0",
     "project/ias/studies/first-lighting-lining-reserve-inputs.json": "726da0f82127afd0718516626e76c553a785f3c6",
     "compiler/reference-house/current-design/inlet-plant-release-paths.ts": "56536fc95969cd0d87d3d618afb16f28bdbf687d",
-    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e"
+    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e",
+    "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857"
   }
 }

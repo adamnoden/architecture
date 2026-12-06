@@ -17,6 +17,8 @@ import { readFixedInletSettings } from './inlet-fixed-entry.js'
 import { inletCabinetStageFields } from './inlet-cabinet-copper.js'
 import {admitSplitPlantRoomChoice} from './inlet-split-plant-room.js'
 import {plantIncidentReleasePaths} from './inlet-plant-release-paths.js'
+import {reviewPlantExchange} from './plant-exchange.js'
+import {readBoundOccupiedServices} from './occupied-services.js'
 import { inletSourceEnvelopeFields } from './inlet-source-envelope.js'
 import { joinedRcFloorStageFields, savedJoinedRcFloorCase } from './structural-rc-floor.js'
 import { verticalRcFloorStageFields, savedVerticalRcFloorCase } from './structural-vertical-floor.js'
@@ -325,6 +327,7 @@ export async function compileEngineeringDocument(input: unknown) {
     fixedInlet?: Awaited<ReturnType<typeof compile.fixedInletCase>>
     inletSourceEnvelope?: Awaited<ReturnType<typeof compile.inletSourceEnvelopeCase>>
     plantColdIsolationReview?: ReturnType<typeof plantIncidentReleasePaths> | null
+    plantExchangeReview?: ReturnType<typeof reviewPlantExchange> | null
     plantCarrier?: Awaited<ReturnType<typeof compile.plantCarrierCase>>
     inletCabinet?: Awaited<ReturnType<typeof compile.inletCabinetCase>>
     inletRemovals?: readonly Awaited<ReturnType<typeof compile.inletRemoval>>[]
@@ -617,9 +620,19 @@ export async function compileEngineeringDocument(input: unknown) {
     // hydraulic/ground/structural evidence to a downstream maintenance review.
     const branch=engineering.inletSourceEnvelope.joinedDirection.room.indoorRoutes.splitStationComparison.branchDevelopment.comparison
     engineering.plantColdIsolationReview=branch?plantIncidentReleasePaths(branch.incidentStations.stations):null
+    const occupiedModel=readBoundOccupiedServices(resolved).house.model as any,plant=occupiedModel.architecturalServices.plant,
+      emitter=occupiedModel.architecturalServices.emitters.find((e:any)=>e.id==='plant-N')
+    const station=plant.primaryBuffer.station,emitterPlan=emitter.completePlanWithValvesAndBrackets
+    engineering.plantExchangeReview=branch?reviewPlantExchange(branch,{buffer:{centreMm:[station[0]+station[2]/2,station[1]+station[3]/2],completeDiameterMm:plant.primaryBuffer.completeDiameter},
+      emitter:{boxMm:[emitterPlan[0],emitterPlan[1],emitter.bottomLocal,emitterPlan[2],emitterPlan[3],emitter.topLocal-emitter.bottomLocal]}}):null
     recordResult('inletSourceEnvelope', stages.inletSourceEnvelope, engineering.inletSourceEnvelope, [...(engineering.groundSection?['groundSection']:[]),...(engineering.houseVerticalProfile?['houseVerticalProfile']:[])])
     if(engineering.plantColdIsolationReview)manifest.push({stage:'plantColdIsolationReview',settingsDigest:sha256SemanticFingerprint(stages.inletSourceEnvelope),
       resultDigest:sha256SemanticFingerprint(engineering.plantColdIsolationReview),controls:['stages.inletSourceEnvelope'],dependsOn:['inletSourceEnvelope','bindings.implementations']})
+    if(engineering.plantExchangeReview){
+      recordResult('plantExchangeReview',stages.inletSourceEnvelope,engineering.plantExchangeReview,['inletSourceEnvelope'])
+      coordinationDiagnostics.push({code:'PLANT_EXCHANGE_OPERATION_NOT_DEMONSTRATED',state:'uncoordinated-comparisons',stages:['plantExchangeReview'],message:engineering.plantExchangeReview.firstOperationalStop})
+      for(const load of engineering.plantExchangeReview.loads)for(const failure of load.failures)coordinationDiagnostics.push({code:'PLANT_EXCHANGE_GEOMETRY_REJECTED',objectId:load.id,state:'uncoordinated-comparisons',stages:['plantExchangeReview'],message:failure})
+    }
     const reason = 'The source-envelope comparison authors boundary restrictions and a whole internal service-hub replacement. Neither the retained occupied network nor earlier inlet/cabinet outputs include that source or room; their former fault and operating claims are withheld.'
     const previousStages = new Set(['occupiedServices', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletRemovals', 'inletCovers', 'inletAssembly'])
     const affected = manifest.filter(row => previousStages.has(row.stage.split('/')[0]))
