@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 82,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "839c931c-2151-4ec0-bcf7-09de12cc1a18",
   "holder": {
     "kind": "chatgpt",
     "label": "plant-landing-recovery"
   },
   "claimedAt": "2026-12-06T15:24:49.757Z",
-  "heartbeatAt": "2026-12-06T18:57:40.522Z",
-  "expiresAt": "2026-12-06T22:57:40.522Z",
+  "heartbeatAt": "2026-12-06T21:51:34.000Z",
+  "expiresAt": "2026-12-06T21:51:34.000Z",
   "checkpoint": {
     "evidence": "Actual published joint44025872 tree3b3dc8f1 includes accepted Stair main861227cf;9focused/normalchecks pass and shared documents/results exact; full published graph normal renewal only",
     "next": "HOLD: RWT1691 first, then canonical STR release/reacquisition for branch-specific WC pin; retain HADgen82 through joint exactCI/final publication preflight; no physical or adopted design acceptance"
@@ -36,5 +36,7 @@
       "next": "Handoff draft without merge. Preserve 18-file result, exact replay inputs and annotated plan/section; inspect exact-head hosted CI before any integration. Close factory/capture/release/crew/threshold/receiver evidence before adoption."
     }
   },
-  "pr": 1689
+  "pr": 1689,
+  "releasedAt": "2026-12-06T21:51:34.000Z",
+  "releaseReason": "handoff"
 }
