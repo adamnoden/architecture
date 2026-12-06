@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0aac7b35-1b27-474a-9a08-ccc456f10a01",
   "holder": {
     "kind": "chatgpt",
     "label": "Water-failure comparison commander"
   },
   "claimedAt": "2026-12-06T11:05:22.420Z",
-  "heartbeatAt": "2026-12-06T11:24:18.185Z",
-  "expiresAt": "2026-12-06T12:09:18.185Z",
+  "heartbeatAt": "2026-12-06T11:25:13.433Z",
+  "expiresAt": "2026-12-06T11:25:13.433Z",
   "checkpoint": {
     "evidence": "Draft PR1683 head f6f8c286ed811e2124406bf516451a0ea3fbca51 tree74cccca6082ea79e881de2a8989a65d67d5e3893; three saved replays, independent review, final focused tests/typecheck/integrity pass; proof-receipt.json",
     "next": "Reconcile source consumers and main, require exact-head full CI, then acquire ownership and publication preflight before any merge; preserve physical/roof/outfall holds",
@@ -18,5 +18,7 @@
   },
   "branch": "work/rwt-failure-replay-20261206",
   "note": "Exceptional owner-directed new-node bootstrap #1674. Unknown node may fail automatic dispatch closed until registration; no dispatcher changes and no structural/drawing/stair/Study ownership.",
-  "pr": 1683
+  "pr": 1683,
+  "releasedAt": "2026-12-06T11:25:13.433Z",
+  "releaseReason": "handoff"
 }
