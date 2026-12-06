@@ -2,21 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-STAIR-ROUTE",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5a2896b4-2e79-485b-8424-46f1e0c44742",
   "holder": {
     "kind": "chatgpt",
     "label": "Stair route registration commander"
   },
   "claimedAt": "2026-12-06T11:02:29.042Z",
-  "heartbeatAt": "2026-12-06T11:35:30.073Z",
-  "expiresAt": "2026-12-06T12:20:30.073Z",
+  "heartbeatAt": "2026-12-06T11:40:44.574Z",
+  "expiresAt": "2026-12-06T11:40:44.574Z",
   "checkpoint": {
     "evidence": "PR #1675 exact head 5008b7d15fa67e904aea79bad1ae6509e9c09ff0; 177 control tests; 4/5 hosted checks green",
     "next": "Await full repository health; fresh publication preflight; integrate registration only and release bootstrap",
     "blocker": "Exact-head full health still running; no feature ownership yet"
   },
   "branch": "work/stair-route-registration-20261206",
-  "pr": 1675
+  "pr": 1675,
+  "releasedAt": "2026-12-06T11:40:44.574Z",
+  "releaseReason": "handoff"
 }
-
