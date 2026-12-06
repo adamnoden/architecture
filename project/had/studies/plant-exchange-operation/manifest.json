@@ -1,0 +1,22 @@
+{
+  "startingMain": "fd28d0c56b6627352e990ebddee0397fd8c913f3",
+  "scope": "Unadopted current fitted branch; not a coordinated nominal house or a demonstrated physical operation",
+  "commands": [
+    "node --import tsx --test compiler/reference-house/current-design-plant-exchange.test.ts",
+    "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
+  ],
+  "files": {
+    "existing.document.json": "1eb5c78edd8bcbaa987a308e795b927ab10ce0b6b70d7f7ab0990b62034b2336",
+    "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+    "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+    "failing.document.json": "3477cf28882d67050af96291432d9a9d0d3ec58287191408b5063325804096b7",
+    "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+    "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+    "wider.document.json": "70f0880bc9011d3a0bcdd6470493eb3fb95c1f801a1b37f189e758cf9d9ffebb",
+    "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+    "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
+  },
+  "physicalOperationDemonstrated": false,
+  "loadCapacityQualified": false,
+  "integrationBaseline": "de5ebfb28faa2b87a8e7e84066b6b86e68340012"
+}

@@ -732,7 +732,8 @@
         "compiler/reference-house/current-design-inlet-plant-seizure.test.ts",
         "compiler/reference-house/current-design-inlet-plant-G-wall-joint.test.ts",
         "project/had/studies/plant_G_wall_joint_test.py",
-        "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts"
+        "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts",
+        "compiler/reference-house/current-design/plant-exchange.ts"
       ],
       "producerChecks": [
         "node --import tsx --test compiler/reference-house/current-design-inlet-fixed-entry.test.ts compiler/reference-house/current-design-inlet-fixed-pipeline.test.ts",
@@ -1436,7 +1437,8 @@
         "compiler/reference-house/current-design/assemblies/study-ordinary-handling.ts",
         "project/ias/studies/study-floor-handling.py",
         "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts",
-        "project/ias/studies/study-furniture-motion.py"
+        "project/ias/studies/study-furniture-motion.py",
+        "compiler/reference-house/current-design/assemblies/study-bay-trial.ts"
       ],
       "authoredInputs": [],
       "inputReceipts": [
@@ -1545,6 +1547,30 @@
       "producerChecks": [
         "node --import tsx project/str/studies/steel-precast-comparison.ts --check",
         "node --import tsx --test compiler/reference-house/current-design-upper-envelope-core.test.ts"
+      ]
+    },
+    {
+      "id": "oas-window-replacement",
+      "state": "candidate-interface",
+      "authority": "Source-bound occupied opening and authored conventional-frame replacement geometry only. No installed product, material, fixing capacity, weather performance or safe handling acceptance.",
+      "decisions": [],
+      "authorRoots": [
+        "compiler/reference-house/current-design/assemblies/window-replacement-kernel.ts",
+        "compiler/reference-house/current-design/assemblies/renewable-openings.ts",
+        "compiler/reference-house/current-design/assemblies/renewable-opening-views.ts"
+      ],
+      "authoredInputs": [
+        "project/oas/studies/window-replacement-case.json"
+      ],
+      "inputReceipts": [],
+      "receipts": [],
+      "consumers": [
+        "compiler/reference-house/current-design/compile.ts",
+        "scripts/compile-current-design.ts",
+        "compiler/reference-house/current-design-window-replacement.test.ts"
+      ],
+      "producerChecks": [
+        "node --import tsx --test compiler/reference-house/current-design-window-replacement.test.ts"
       ]
     }
   ],
@@ -3299,7 +3325,7 @@
     "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
     "compiler/reference-house/current-design/structural-successor.ts": "9ae813ed40695e6e94df43caa0b45e7db54d02c4",
     "compiler/reference-house/current-design/inlet-support.ts": "a2404befdbeda6464bc9f772d25bccd8d78d2479",
-    "compiler/reference-house/current-design/engineering-document.ts": "1e6c689d5579db612da4bd1ab350489d485d8fc3",
+    "compiler/reference-house/current-design/engineering-document.ts": "1ad7d0ef9a97b549bfafefdf8f0b0aa6e8837211",
     "project/had/inlet-assembly-convergence.md": "21719c69b3ec916043e53d7ae0891d5c6ce7aae5",
     "project/str/studies/floor-portal-fixed-wall-head.py": "807159aa9439837489d3e95f9bf359983635c342",
     "project/str/studies/floor-portal-north-transfer.py": "20f79473e3fd3e88351b3fa4d68ac1f1ef476d03",
@@ -3312,7 +3338,7 @@
     "compiler/reference-house/current-design/inlet-fixed-entry.ts": "9ad3f449b36d8770ac1a1bfe167210fbca7581bf",
     "compiler/reference-house/current-design/inlet-fixed-case.ts": "6a6670cf3dab365e41b4bf5e7c4a82ee2a0cd82f",
     "compiler/reference-house/current-design/inlet-fixed-operating.ts": "8d2a9e0132d300e697cff2661f01222a7b661b45",
-    "compiler/reference-house/current-design/compile.ts": "c66688d17466b9d06303362c97aa48b4753c2419",
+    "compiler/reference-house/current-design/compile.ts": "24e1641d40a99cd2df6d132ca1276fad51b0e90b",
     "project/mat/envelope-ground-boundary.md": "7aae65350ded7bff6e21c4425153af3cdaec41d2",
     "project/owner-house-charter.md": "f62e5df863f65468913b509e0c16eeecdb88f7ff",
     "project/mat/studies/conventional-ground-junction.json": "5d899197848d0f951d8ff4573983aff81d4fd32f",
@@ -3372,7 +3398,7 @@
     "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
     "compiler/reference-house/current-design/inlet-fixed-shared-service-frame.ts": "43a0ff67f3a38aa1f050859c893efbb8f5087f32",
     "project/had/fixed-inlet-shared-service-frame-development.md": "6b52562f403e1b2c2c8df405c0471408f0952feb",
-    "scripts/compile-current-design.ts": "0a3d7c9691981e110e0676a167fc184a0f4454e0",
+    "scripts/compile-current-design.ts": "f8441a164ad1a5e260a5d71cd445d64ddccc168c",
     "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
     "project/str/vertical-rc-floor-gravity-result.md": "0e1e13b47a082c77ebc9d652b54b5b10a36b814d",
     "project/str/studies/vertical-rc-floor-proof.json": "55d3f2ddae0c23fd04524b41988fa0a13f9d9869",
@@ -3499,12 +3525,12 @@
     "project/ias/studies/adaptable-study-lighting.json": "63b335e82c72518bb1346c3d70e9ce3bfa02bd9d",
     "project/ias/studies/lighting-component-references.json": "e53ac5bf94308c1267e17e9ba3e5b6cdadae9830",
     "project/ias/studies/study-door-reveal.json": "58afaada3083a21bf103fe3a658db31807a75e26",
-    "project/ias/studies/adaptable-study-lighting.results.json": "d97dc78bb57cdcfaab7b95870c0220ce77343d43",
+    "project/ias/studies/adaptable-study-lighting.results.json": "868f81c92e70b596eacd8ea5dec8b48bfa87f9ce",
     "project/ias/studies/adaptable-study-lighting-comparison.svg": "0316f99c965b7b26b6b9c34a54ce9aa706cc8536",
     "project/ias/studies/adaptable-study-lighting-corner.svg": "d02a91918ce127e33b89e6e6eb391b7282b4157c",
     "project/ias/studies/adaptable-study-lighting-routes.svg": "5aa34fcbb921a4f5af780fb9c395479947002a5b",
     "project/ias/studies/adaptable-kitchen-lighting.svg": "1861c38180fc9bcfec15c2e68e9c1a5f16a884c7",
-    "compiler/reference-house/current-design/assemblies/study-room-kit-projection.ts": "53f370329e52a1fac329ff8c1be90f3e795661cf",
+    "compiler/reference-house/current-design/assemblies/study-room-kit-projection.ts": "eecac9cee69ce4ae8820d399d78c32e1b7da8f07",
     "compiler/reference-house/current-design-study-lighting.test.ts": "4d8a47d03240b9839b8c9c77ea72d6d5a59608c5",
     "project/had/owner-design-pack-preparation.md": "8bc611b30eb9271b099ec65d7ba577f9b17e80b1",
     "project/str/floor-interface-result.md": "69c4d381f6989a6f7ef6036c6f523bf25c4e1e8c",
@@ -3747,8 +3773,8 @@
     "project/ias/studies/crafted-study-eye-level-day.svg": "2cc38c606ed0f0683c6e24f496e016a2626098c5",
     "project/ias/studies/crafted-study-eye-level-evening.svg": "f159fceb7ef8a8f8f89880bc91a86fb32fcdeb07",
     "project/ias/studies/crafted-study-eye-level.mjs": "e7d78b8d5a75b25ba388d1a3c7b98f83306f94d8",
-    "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "90863f05b741b54c20fbc6edd1e4c8cc2d2e629d",
-    "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "0effdc2011f17e1c2a2c9c245514f5d815faa7ff",
+    "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "0f471bdde2d9872ce98bb2c340cfe6fb0734cb09",
+    "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "01722916fe7917e6741d12ffeeb679727bec330f",
     "compiler/reference-house/current-design/assemblies/study-structural-context.ts": "fcadc653e3c92e5d9efe3f4a74e0591be4233c15",
     "compiler/reference-house/current-design/assemblies/study-structural-floor.ts": "0ebc2bba135e80a48afbcdf621876426f1f949cb",
     "project/str/studies/finite_joint_geometry.py": "23571dec1a7993f0c9f6a978c7517d2090ed10ef",
@@ -3782,7 +3808,7 @@
     "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "709374565df1133e4dc8de54fccdbd1d4a3f2dfb",
     "compiler/reference-house/current-design-study-lighting-circuit.test.ts": "080ef4f9ffc69afd39eedfb13bc62ff6b25b86aa",
     "project/ias/studies/working-study-lighting-circuit.svg": "f15826be583eb04a0f47722ece75305f3045e59b",
-    "project/ias/studies/working-study-lighting.results.json": "e2454852970e283924ebc06000b7f23ba8c74d56",
+    "project/ias/studies/working-study-lighting.results.json": "0b9433224ea3460369251b1430031da71e49f97d",
     "project/ias/studies/study-floor-handling.py": "99f909611ae0f1d1df9dcec6b7516a775b6b1b4b",
     "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts": "93aa13c887624fae405ee78aada387ff46984a12",
     "project/ias/studies/study-furniture-motion.py": "76ec30124e3a955ae551cc6e4a2bdf2dddb7e409",
@@ -3794,7 +3820,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "e8c056b4eebd4bee4ddd8a3f0b10d04333f0efda",
+    "project/ccr/studies/working-house-comparison.json": "10936bbe293b1328909cb551f29e0246383a9a95",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3867,6 +3893,14 @@
     "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts": "8866cba1bc69a6f23231ba5cc0df24e6cff105f0",
     "project/ias/studies/first-lighting-lining-reserve-inputs.json": "726da0f82127afd0718516626e76c553a785f3c6",
     "compiler/reference-house/current-design/inlet-plant-release-paths.ts": "56536fc95969cd0d87d3d618afb16f28bdbf687d",
-    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e"
+    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e",
+    "compiler/reference-house/current-design-window-replacement.test.ts": "1c8ddfe718fc0c87c9b66a68774061ad12a45728",
+    "compiler/reference-house/current-design/assemblies/renewable-opening-views.ts": "ff0fcbbecbd5a60783602403ad177a4e00aef7c1",
+    "compiler/reference-house/current-design/assemblies/renewable-openings.ts": "59df47fe0935fa28f3cef1b8ce4931deb41b5981",
+    "compiler/reference-house/current-design/assemblies/window-replacement-kernel.ts": "487e0bb48498ab1f37a3a1d7cf6f53d29597ef7b",
+    "project/oas/studies/window-replacement-case.json": "077a2ee10fc40bd760595296832a8b41890a2b13",
+    "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857",
+    "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4",
+    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103"
   }
 }

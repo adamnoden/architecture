@@ -1,4 +1,5 @@
 import { admitDesignSnapshot, lookupDesignWall, type AssemblyId, type DesignSnapshot, type StoreyId, type StoreyObjectId } from './snapshot.js'
+import { inspectNominalGeometry } from './nominal-geometry.js'
 
 type Point = readonly [number, number]
 type EntityId = StoreyObjectId | AssemblyId
@@ -284,14 +285,6 @@ export function replayDesignEdit(state: EditorState, base: EditBase, direction: 
 
 /** Cheap nominal geometry check. The editor retains a well-formed candidate with a finding. */
 export function inspectDraftGeometry(state: EditorState) {
-  const { design } = state
-  const id = design.assemblyRefs['intermediate-floor']
-  const floor = design.assemblies.find(item => item.id === id)!
-  const nominalClearHeightMm = design.storeys.FIRST.elevationMm - floor.depthMm
-  const diagnostics = nominalClearHeightMm <= 0 ? [{
-    code: 'floor-reservation-consumes-storey', severity: 'error', base: editBase(state),
-    input: { objectId: id, field: 'depthMm' }, nominalClearHeightMm,
-    message: 'Intermediate floor reservation leaves zero or negative nominal ground-storey clear height',
-  }] : []
-  return { nominalClearHeightMm, diagnostics } as const
+  const geometry = inspectNominalGeometry(state.design)
+  return { ...geometry, diagnostics: geometry.diagnostics.map(finding => ({ ...finding, base: editBase(state) })) } as const
 }

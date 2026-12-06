@@ -1,0 +1,454 @@
+{
+  "schema": "drawing-offensive-sw200-release-replay/1",
+  "basis": "same saved SW200 design, bindings and exact distributedFloor/Study choices; two requested stages, five unrelated stages not requested",
+  "cases": [
+    {
+      "liftMm": 10,
+      "documentDigest": "d3b44a785f45b68e4e7dd247736763c79a2e2e999b58f0fa4d754c375d3792c8",
+      "sourceFileSha256": "0376a42479dccf496e3fd08661b25a4efb6dbbf52f4689e22f6389eccd25d4dc",
+      "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+      "state": "candidate-unqualified",
+      "releaseReserveMm": 5,
+      "selectedFace": {
+        "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+        "box": [
+          1339.5,
+          150,
+          1550,
+          900
+        ],
+        "faceBox": [
+          1341,
+          151.5,
+          1548.5,
+          880
+        ],
+        "sizeMm": [
+          207.5,
+          728.5
+        ],
+        "movingKg": 1.03169259375,
+        "family": "gravity-hung-cassette",
+        "releaseMm": 10,
+        "roomwardDrawMm": 40,
+        "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+        "independentOfAdjacentPanels": true,
+        "supports": {
+          "method": "two-independent-hard-lands",
+          "capacity": "unqualified",
+          "totalGravityN": 10.120904344687501,
+          "oneLandLossN": 10.120904344687501
+        },
+        "evidence": "candidate-unqualified"
+      },
+      "releaseDrawing": {
+        "normalLayers": [
+          {
+            "role": "fixed-air-plane",
+            "fromMm": 0,
+            "toMm": 0.5
+          },
+          {
+            "role": "fixed-correction",
+            "fromMm": 0.5,
+            "toMm": 1
+          },
+          {
+            "role": "fixed-mineral-backing",
+            "fromMm": 1,
+            "toMm": 7.5
+          },
+          {
+            "role": "local-hard-pack",
+            "fromMm": 7.5,
+            "toMm": 8
+          },
+          {
+            "role": "rail-allocation",
+            "fromMm": 8,
+            "toMm": 14.35
+          },
+          {
+            "role": "fitting-allocation",
+            "fromMm": 14.35,
+            "toMm": 16.35
+          },
+          {
+            "role": "complete-moving-face",
+            "fromMm": 16.35,
+            "toMm": 26.85
+          }
+        ],
+        "selectedFace": {
+          "faceId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+          "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+          "family": "gravity-hung-cassette",
+          "installedNormalZMm": [
+            16.35,
+            151.5,
+            26.85,
+            880
+          ],
+          "liftedNormalZMm": [
+            16.35,
+            161.5,
+            26.85,
+            890
+          ],
+          "drawnNormalZMm": [
+            56.35,
+            161.5,
+            66.85,
+            890
+          ],
+          "releasePocketMm": 20,
+          "settingMm": 5,
+          "releaseReserveMm": 5,
+          "upperFaceId": "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+          "upperFaceGapMm": 21.5,
+          "fixedProtectivePlaneDisturbed": false,
+          "hardwareQualified": false
+        }
+      },
+      "assemblySvgPresent": true,
+      "diagnostics": [],
+      "planDigest": "cb944e7d52801f823fd6c10bed96dccf6c7419abc1f57e78deab5b9868bc8644",
+      "stockDigest": "7ee9451955932e52c01c4dceda89b40089e35cbbac381f6469caebc666906313",
+      "manifest": [
+        {
+          "stage": "plans",
+          "resultDigest": "054b314bdc6ce2f5b1fb827606d856f4e2ba2c806c63a2db5f6f5a4739e9a03e"
+        },
+        {
+          "stage": "occupiedServices",
+          "resultDigest": "82e6ea6accefd4694a487725cf3f18a5915c1496c6917b3748d9b200afd40659"
+        },
+        {
+          "stage": "selectedWaterEvent",
+          "resultDigest": "2e71a2aa2c2f75c2d7015a0b4737910e41359b4ffafcabf34808f8fd1abd1ad5"
+        },
+        {
+          "stage": "stairCorrespondence",
+          "resultDigest": "48786f5bbdf2cacd9d1d2aa3be99d0c62a880b20913c118afc8df359b3947cdf"
+        },
+        {
+          "stage": "distributedFloor",
+          "resultDigest": "587a62bc177f1f77fcdb5842233fa0e46ff688ee5aa075680e2e95bee066a002"
+        },
+        {
+          "stage": "studyRoomKit",
+          "resultDigest": "3f8300fbb20a5e3c155d002806ef813eaaa9ea7ee4042652c1cdfdf37346391c"
+        }
+      ]
+    },
+    {
+      "liftMm": 12,
+      "documentDigest": "c36841be66bbd6ed05abe00a58bae204331517fa8f53a9b5ff56e390efdc4d07",
+      "sourceFileSha256": "0376a42479dccf496e3fd08661b25a4efb6dbbf52f4689e22f6389eccd25d4dc",
+      "assemblyInputDigest": "28199a00de5c269f4bdb534c54de0a01e4d536bce1351e913cb2a16bbc04993a",
+      "state": "candidate-unqualified",
+      "releaseReserveMm": 3,
+      "selectedFace": {
+        "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+        "box": [
+          1339.5,
+          150,
+          1550,
+          900
+        ],
+        "faceBox": [
+          1341,
+          151.5,
+          1548.5,
+          880
+        ],
+        "sizeMm": [
+          207.5,
+          728.5
+        ],
+        "movingKg": 1.03169259375,
+        "family": "gravity-hung-cassette",
+        "releaseMm": 12,
+        "roomwardDrawMm": 40,
+        "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+        "independentOfAdjacentPanels": true,
+        "supports": {
+          "method": "two-independent-hard-lands",
+          "capacity": "unqualified",
+          "totalGravityN": 10.120904344687501,
+          "oneLandLossN": 10.120904344687501
+        },
+        "evidence": "candidate-unqualified"
+      },
+      "releaseDrawing": {
+        "normalLayers": [
+          {
+            "role": "fixed-air-plane",
+            "fromMm": 0,
+            "toMm": 0.5
+          },
+          {
+            "role": "fixed-correction",
+            "fromMm": 0.5,
+            "toMm": 1
+          },
+          {
+            "role": "fixed-mineral-backing",
+            "fromMm": 1,
+            "toMm": 7.5
+          },
+          {
+            "role": "local-hard-pack",
+            "fromMm": 7.5,
+            "toMm": 8
+          },
+          {
+            "role": "rail-allocation",
+            "fromMm": 8,
+            "toMm": 14.35
+          },
+          {
+            "role": "fitting-allocation",
+            "fromMm": 14.35,
+            "toMm": 16.35
+          },
+          {
+            "role": "complete-moving-face",
+            "fromMm": 16.35,
+            "toMm": 26.85
+          }
+        ],
+        "selectedFace": {
+          "faceId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+          "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+          "family": "gravity-hung-cassette",
+          "installedNormalZMm": [
+            16.35,
+            151.5,
+            26.85,
+            880
+          ],
+          "liftedNormalZMm": [
+            16.35,
+            163.5,
+            26.85,
+            892
+          ],
+          "drawnNormalZMm": [
+            56.35,
+            163.5,
+            66.85,
+            892
+          ],
+          "releasePocketMm": 20,
+          "settingMm": 5,
+          "releaseReserveMm": 3,
+          "upperFaceId": "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+          "upperFaceGapMm": 21.5,
+          "fixedProtectivePlaneDisturbed": false,
+          "hardwareQualified": false
+        }
+      },
+      "assemblySvgPresent": true,
+      "diagnostics": [],
+      "planDigest": "cb944e7d52801f823fd6c10bed96dccf6c7419abc1f57e78deab5b9868bc8644",
+      "stockDigest": "7ee9451955932e52c01c4dceda89b40089e35cbbac381f6469caebc666906313",
+      "manifest": [
+        {
+          "stage": "plans",
+          "resultDigest": "054b314bdc6ce2f5b1fb827606d856f4e2ba2c806c63a2db5f6f5a4739e9a03e"
+        },
+        {
+          "stage": "occupiedServices",
+          "resultDigest": "82e6ea6accefd4694a487725cf3f18a5915c1496c6917b3748d9b200afd40659"
+        },
+        {
+          "stage": "selectedWaterEvent",
+          "resultDigest": "2e71a2aa2c2f75c2d7015a0b4737910e41359b4ffafcabf34808f8fd1abd1ad5"
+        },
+        {
+          "stage": "stairCorrespondence",
+          "resultDigest": "48786f5bbdf2cacd9d1d2aa3be99d0c62a880b20913c118afc8df359b3947cdf"
+        },
+        {
+          "stage": "distributedFloor",
+          "resultDigest": "587a62bc177f1f77fcdb5842233fa0e46ff688ee5aa075680e2e95bee066a002"
+        },
+        {
+          "stage": "studyRoomKit",
+          "resultDigest": "80cedf9664a36312a50cb0b00ca133b53b41f62f1f2fca42c1707219ee5a10d6"
+        }
+      ]
+    },
+    {
+      "liftMm": 16,
+      "documentDigest": "94d001b8be164ccc6fdb56376fa6e2b712626a140746f2e94f92aec53c3921d1",
+      "sourceFileSha256": "0376a42479dccf496e3fd08661b25a4efb6dbbf52f4689e22f6389eccd25d4dc",
+      "assemblyInputDigest": "1273fdabcd93a17a88949ccb80263302f81c51815c3336411c87f84d3115f40d",
+      "state": "geometry-rejected",
+      "releaseReserveMm": -1,
+      "selectedFace": {
+        "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+        "box": [
+          1339.5,
+          150,
+          1550,
+          900
+        ],
+        "faceBox": [
+          1341,
+          151.5,
+          1548.5,
+          880
+        ],
+        "sizeMm": [
+          207.5,
+          728.5
+        ],
+        "movingKg": 1.03169259375,
+        "family": "gravity-hung-cassette",
+        "releaseMm": 16,
+        "roomwardDrawMm": 40,
+        "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+        "independentOfAdjacentPanels": true,
+        "supports": {
+          "method": "two-independent-hard-lands",
+          "capacity": "unqualified",
+          "totalGravityN": 10.120904344687501,
+          "oneLandLossN": 10.120904344687501
+        },
+        "evidence": "candidate-unqualified"
+      },
+      "releaseDrawing": null,
+      "assemblySvgPresent": false,
+      "diagnostics": [
+        {
+          "code": "IAS_ROOM_KIT_INDEPENDENT_RELEASE_POCKET_EXCEEDED",
+          "objectIds": [
+            "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/south/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/south/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/2/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/3/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/4/1/0",
+            "GROUND/G-STUDY/room-kit/wall/south/4/1/1",
+            "GROUND/G-STUDY/room-kit/wall/south/4/1/2",
+            "GROUND/G-STUDY/room-kit/wall/south/4/2/0",
+            "GROUND/G-STUDY/room-kit/wall/south/5/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/5/1/0",
+            "GROUND/G-STUDY/room-kit/wall/south/5/1/1",
+            "GROUND/G-STUDY/room-kit/wall/south/5/1/2",
+            "GROUND/G-STUDY/room-kit/wall/south/5/2/0",
+            "GROUND/G-STUDY/room-kit/wall/south/6/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/7/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/8/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/9/0/0",
+            "GROUND/G-STUDY/room-kit/wall/south/9/1/0",
+            "GROUND/G-STUDY/room-kit/wall/south/9/2/0",
+            "GROUND/G-STUDY/room-kit/wall/east-neck/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/east-neck/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/east-neck/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/east-neck/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/east-neck/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/east-neck/1/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/1/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/2/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/2/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/2/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/3/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/3/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-south/3/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/1/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/2/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/2/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/2/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/3/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/3/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-west/3/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-north-return/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-north-return/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-north-return/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-north-return/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-north-return/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/cloak-north-return/1/2/0",
+            "GROUND/G-STUDY/room-kit/wall/door-east-return/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/door-east-return/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/door-east-return/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/door-east-return/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/door-east-return/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/door-east-return/1/2/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/1/2/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/5/0/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/5/1/0",
+            "GROUND/G-STUDY/room-kit/wall/north-door/5/2/0",
+            "GROUND/G-STUDY/room-kit/wall/west/4/0/0",
+            "GROUND/G-STUDY/room-kit/wall/west/5/0/0",
+            "GROUND/G-STUDY/room-kit/wall/west/5/1/0",
+            "GROUND/G-STUDY/room-kit/wall/west/5/2/0",
+            "GROUND/G-STUDY/room-kit/wall/west/6/0/0",
+            "GROUND/G-STUDY/room-kit/wall/west/6/1/0",
+            "GROUND/G-STUDY/room-kit/wall/west/6/2/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-west-pilaster/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-west-pilaster/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-west-pilaster/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-west-pilaster/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-west-pilaster/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-west-pilaster/1/2/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-south-pilaster/0/0/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-south-pilaster/0/1/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-south-pilaster/0/2/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-south-pilaster/1/0/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-south-pilaster/1/1/0",
+            "GROUND/G-STUDY/room-kit/wall/sw-south-pilaster/1/2/0"
+          ],
+          "severity": "error"
+        }
+      ],
+      "planDigest": "cb944e7d52801f823fd6c10bed96dccf6c7419abc1f57e78deab5b9868bc8644",
+      "stockDigest": "7ee9451955932e52c01c4dceda89b40089e35cbbac381f6469caebc666906313",
+      "manifest": [
+        {
+          "stage": "plans",
+          "resultDigest": "054b314bdc6ce2f5b1fb827606d856f4e2ba2c806c63a2db5f6f5a4739e9a03e"
+        },
+        {
+          "stage": "occupiedServices",
+          "resultDigest": "82e6ea6accefd4694a487725cf3f18a5915c1496c6917b3748d9b200afd40659"
+        },
+        {
+          "stage": "selectedWaterEvent",
+          "resultDigest": "2e71a2aa2c2f75c2d7015a0b4737910e41359b4ffafcabf34808f8fd1abd1ad5"
+        },
+        {
+          "stage": "stairCorrespondence",
+          "resultDigest": "48786f5bbdf2cacd9d1d2aa3be99d0c62a880b20913c118afc8df359b3947cdf"
+        },
+        {
+          "stage": "distributedFloor",
+          "resultDigest": "587a62bc177f1f77fcdb5842233fa0e46ff688ee5aa075680e2e95bee066a002"
+        },
+        {
+          "stage": "studyRoomKit",
+          "resultDigest": "c6953f13869c0dd977484445aba0032afe67d0eb08cbc784cce2581b99b94a42"
+        }
+      ]
+    }
+  ]
+}

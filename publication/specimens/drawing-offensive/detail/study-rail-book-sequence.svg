@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176mm" height="250mm" viewBox="0 0 176 250" role="img"><title>One face releases locally</title><desc>Occupied SW200 development · local head fragments 1:2</desc><metadata>{&quot;source&quot;:&quot;occupied SW200 working-house-comparison&quot;,&quot;assembly&quot;:{&quot;roomId&quot;:&quot;GROUND/G-STUDY&quot;,&quot;bindingDigest&quot;:&quot;8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b&quot;,&quot;jointInterfaceDigest&quot;:&quot;5b6aca866ae1cedc75ad8e31dbd0b587c7596c4c4da3fc32e12a3c07d8b2fbaa&quot;,&quot;inputDigest&quot;:&quot;0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d&quot;,&quot;method&quot;:&quot;ias-whole-study-assembly/1&quot;},&quot;view&quot;:&quot;development envelope; hardware geometry unqualified&quot;}</metadata><style>text{font-family:"Source Sans 3", Arial, sans-serif;fill:black}.note{font-size:2.2930555555555556px}.label{font-size:2.6458333333333335px}.title{font-size:5px}.secondary,.primary,.profile,.cut{stroke:black;stroke-linecap:butt;stroke-linejoin:miter}.secondary{stroke-width:0.18}.primary{stroke-width:0.25}.profile{stroke-width:0.35}.cut{stroke-width:0.5}path{fill:none}</style><rect width="176" height="250" fill="white"/>
+<text x="20" y="20" class="title" >One face releases locally</text>
+<text x="20" y="28" class="note" >Occupied SW200 development · local head fragments 1:2</text>
+<text x="20" y="40" class="label" >Same 207.5 × 728.5 × 10.5 mm oak face; 1.03 kg.</text>
+<text x="20" y="47" class="note" >Breaks shorten the view only. Upper face and backing stay fixed throughout.</text>
+<text x="22" y="54" class="label" >1 · Remove local stop</text>
+<path d="M30 63L30 102" class="primary" />
+<rect x="38.175" y="60.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="38.175" y="68" width="5.25" height="10" class="secondary" fill="white" stroke-dasharray="1 1"/>
+<text x="48" y="73" class="note" >Stop off first</text>
+<rect x="38.175" y="78" width="5.25" height="20" class="profile" fill="white" />
+<path d="M37.175 96L44.425 99" class="secondary" />
+<path d="M37.175 98L44.425 101" class="secondary" />
+<text x="22" y="118" class="note" >Upper face and backing stay fixed</text>
+<text x="94" y="54" class="label" >2 · Lift locally</text>
+<path d="M102 63L102 102" class="primary" />
+<rect x="110.175" y="60.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="110.175" y="73" width="5.25" height="20" class="profile" fill="white" />
+<path d="M109.175 91L116.425 94" class="secondary" />
+<path d="M109.175 93L116.425 96" class="secondary" />
+<path d="M120 86L120 81" class="primary" />
+<path d="M120 81L120.734 82.0729" class="primary" />
+<path d="M120 81L119.266 82.0729" class="primary" />
+<text x="123" y="83" class="note" >10 lift</text>
+<text x="94" y="118" class="note" >Local 20 pocket; 5 + 5 reserve</text>
+<text x="22" y="129" class="label" >3 · Draw roomward</text>
+<path d="M30 138L30 177" class="primary" />
+<rect x="38.175" y="135.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="58.175" y="148" width="5.25" height="20" class="profile" fill="white" />
+<path d="M57.175 166L64.425 169" class="secondary" />
+<path d="M57.175 168L64.425 171" class="secondary" />
+<path d="M38.175 163L58.175 163" class="primary" />
+<path d="M58.175 163L57.1021 163.734" class="primary" />
+<path d="M58.175 163L57.1021 162.266" class="primary" />
+<text x="34" y="183" class="note" >40 draw</text>
+<text x="22" y="193" class="note" >Fixed air plane stays in place</text>
+<text x="94" y="129" class="label" >4 · Protected first rest</text>
+<path d="M102 138L102 177" class="primary" />
+<rect x="110.175" y="135.5" width="5.25" height="6.75" class="primary" fill="white" />
+<rect x="130.175" y="148" width="5.25" height="20" class="profile" fill="white" />
+<path d="M129.175 166L136.425 169" class="secondary" />
+<path d="M129.175 168L136.425 171" class="secondary" />
+<text x="94" y="185" class="note" >First rest position / hands unspecified</text>
+<text x="94" y="193" class="note" >Inspect; refit; restore positive stop</text>
+<text x="20" y="201" class="label" >Same occupied field · surface comparison schematic</text>
+<text x="20" y="209" class="note" >Fixed wainscot</text>
+<rect x="20" y="214" width="48" height="12" class="profile" fill="white" />
+<path d="M20 226L68 226" class="profile" />
+<text x="92" y="209" class="note" >Removable face</text>
+<rect x="92" y="214" width="48" height="12" class="profile" fill="white" />
+<path d="M116 214L116 226" class="secondary" />
+<path d="M92 226L140 226" class="profile" />
+<text x="20" y="233" class="note" >Continuous fixed face: local repair. Removable face: local joint and release.</text>
+<text x="20" y="238" class="note" >Same retained return and protective boundary. Fixed fixing method is unspecified.</text>
+</svg>

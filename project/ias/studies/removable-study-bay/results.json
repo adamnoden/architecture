@@ -1,0 +1,1106 @@
+{
+  "schema": "ias-study-bay-replays/1",
+  "current": {
+    "schema": "ias-study-bay-trial/1",
+    "state": "trial-geometry-only",
+    "source": {
+      "roomId": "GROUND/G-STUDY",
+      "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+      "method": "ias-study-bay-trial/1",
+      "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+      "digest": "d23345c3c24cf5a823eeb1e618cbc89549ee6214206c1a3a6da85d3633e0f1e7"
+    },
+    "request": {
+      "schema": "ias-study-bay-trial-case/1",
+      "openingId": "GROUND/south-window-0",
+      "side": "east",
+      "row": "lower",
+      "parameters": {
+        "widthInsetMm": 2,
+        "faceBottomCutMm": 2,
+        "thicknessMm": 12,
+        "thicknessToleranceMm": 0.15,
+        "sleeveLengthMm": 12.8,
+        "sleeveLengthToleranceMm": 0.05,
+        "sleeveOutsideDiameterMm": 5,
+        "sleeveDiameterToleranceMm": 0.05,
+        "washerStackMm": 3,
+        "washerStackToleranceMm": 0.2,
+        "washerOutsideDiameterMm": 16,
+        "screwLengthMm": 20,
+        "screwLengthToleranceMm": 0.2,
+        "minimumThreadEntryMm": 3.5,
+        "minimumTipReserveMm": 0.35,
+        "padThicknessMm": 5.8,
+        "padThicknessToleranceMm": 0.1,
+        "padFrontFromCoreMm": 13.5,
+        "padSettingToleranceMm": 0.05,
+        "landThicknessMm": 3,
+        "landLevelToleranceMm": 0.15,
+        "minimumLandContactMm": 5,
+        "maximumBowMm": 0.3,
+        "setUncertaintyMm": 0.15,
+        "sideMachiningToleranceMm": 0.15,
+        "widthStrain": 0.012,
+        "thicknessStrain": 0.0188,
+        "longitudinalGrowthMm": 1,
+        "sideSlotWidthMm": 9.5,
+        "slotWidthToleranceMm": 0.1,
+        "sideSlotHeightMm": 7,
+        "fastenerEdgeXMm": 40,
+        "fastenerEdgeZMm": 60,
+        "landCentreOffsetMm": 95,
+        "landWidthMm": 40,
+        "landRearFromCoreMm": 9,
+        "landFrontFromCoreMm": 20,
+        "pullCentreOffsetMm": 95,
+        "pullCentreOffsetZMm": 24.25,
+        "pullProjectionMm": 35,
+        "pullHeadDepthMm": 8,
+        "fingerThicknessMm": 25,
+        "bodyRadiusMm": 300,
+        "bodySettingMm": 5,
+        "frontStandoffMm": 210,
+        "drawMm": 40,
+        "toolLengthMm": 190,
+        "toolRadiusMm": 18,
+        "maximumReachMm": 600
+      }
+    },
+    "selected": {
+      "pieceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+      "openingId": "GROUND/south-window-0",
+      "allocationXZMm": [
+        2650,
+        150,
+        3000,
+        900
+      ],
+      "sourceFaceXZMm": [
+        2651.5,
+        151.5,
+        2998.5,
+        880
+      ],
+      "trialFaceXZMm": [
+        2653.5,
+        153.5,
+        2996.5,
+        880
+      ],
+      "sizeMm": [
+        343,
+        726.5,
+        12
+      ],
+      "coreYMm": 402.5,
+      "finishYMm": 429.5,
+      "retainedFinishDepthMm": 27
+    },
+    "geometry": {
+      "retainers": [
+        {
+          "id": "left-lower",
+          "centreXZMm": [
+            2693.5,
+            213.5
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "left-upper",
+          "centreXZMm": [
+            2693.5,
+            820
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "right-lower",
+          "centreXZMm": [
+            2956.5,
+            213.5
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "right-upper",
+          "centreXZMm": [
+            2956.5,
+            820
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "centre-datum",
+          "centreXZMm": [
+            2825,
+            516.75
+          ],
+          "slotMm": [
+            5.2,
+            7
+          ]
+        }
+      ],
+      "lands": [
+        {
+          "id": "left-land",
+          "centreXMm": 2730,
+          "widthMm": 40,
+          "topZMm": 153.5,
+          "fromCoreYMm": [
+            9,
+            20
+          ]
+        },
+        {
+          "id": "right-land",
+          "centreXMm": 2920,
+          "widthMm": 40,
+          "topZMm": 153.5,
+          "fromCoreYMm": [
+            9,
+            20
+          ]
+        }
+      ],
+      "pulls": [
+        {
+          "centreXZMm": [
+            2730,
+            541
+          ],
+          "projectionMm": 35
+        },
+        {
+          "centreXZMm": [
+            2920,
+            541
+          ],
+          "projectionMm": 35
+        }
+      ],
+      "padFrontYMm": 416,
+      "bodyCentreXYMm": [
+        2825,
+        939.5
+      ],
+      "toolBoxes": [
+        {
+          "id": "left-lower",
+          "boxXYMm": [
+            2675.5,
+            429.5,
+            2711.5,
+            619.5
+          ]
+        },
+        {
+          "id": "left-upper",
+          "boxXYMm": [
+            2675.5,
+            429.5,
+            2711.5,
+            619.5
+          ]
+        },
+        {
+          "id": "right-lower",
+          "boxXYMm": [
+            2938.5,
+            429.5,
+            2974.5,
+            619.5
+          ]
+        },
+        {
+          "id": "right-upper",
+          "boxXYMm": [
+            2938.5,
+            429.5,
+            2974.5,
+            619.5
+          ]
+        },
+        {
+          "id": "centre-datum",
+          "boxXYMm": [
+            2807,
+            429.5,
+            2843,
+            619.5
+          ]
+        }
+      ]
+    },
+    "checks": {
+      "widthMm": 343,
+      "heightMm": 726.5,
+      "widthGrowthMm": 4.4159999999999995,
+      "widthReserveMm": 2.5840000000000005,
+      "thicknessMaximumMm": 12.37842,
+      "minimumAxialFloatMm": 0.3715799999999998,
+      "faceMaximumFromCoreMm": 26.85,
+      "faceDepthReserveMm": 0.14999999999999858,
+      "slotXTravelMm": 2.1750000000000003,
+      "slotXDemandMm": 1.8780000000000001,
+      "slotZTravelMm": 0.975,
+      "slotZDemandMm": 0.8,
+      "minimumThreadEntryMm": 3.749999999999999,
+      "maximumThreadEntryMm": 4.6499999999999995,
+      "padRearMinimumFromCoreMm": 7.55,
+      "backingEndFromCoreMm": 7.5,
+      "padBackingReserveMm": 0.04999999999999982,
+      "toeSkirtClearanceMm": 0.3499999999999943,
+      "toolToBodyReserveMm": 15,
+      "maximumToolApproachPlanReachMm": 526.6804059389337,
+      "reachScope": "Plan distance only; shoulder height, 3D posture, force and actual loaded handling remain unqualified",
+      "slotXReserveMm": 0.29700000000000015,
+      "fingerThroatMm": 27,
+      "minimumPullProjectionForFingersMm": 33,
+      "bodyBoxXYMm": [
+        2520,
+        634.5,
+        3130,
+        1244.5
+      ],
+      "furnitureClashes": [],
+      "toolClashes": [],
+      "occupiedEnvelopesInsideRoom": true,
+      "minimumAdverseLandContactMm": 5.4499999999999975,
+      "landOverlapMm": 6.5,
+      "physicalEvidenceInvalidated": false
+    },
+    "diagnostics": [],
+    "claims": {
+      "physicalEvidence": false,
+      "installedAcceptance": false,
+      "capacity": "unqualified"
+    },
+    "comparison": {
+      "fixedControl": "KEEP: fixed wainscot with independent existing G1 cover provides equivalent mapped service access.",
+      "screwedTrial": "KEEP for a physical finish-renewal trial only",
+      "mappedServiceAperturesBehindFace": []
+    },
+    "sequence": [
+      "Set a stable padded first rest before releasing fasteners.",
+      "Hold a pull before releasing the fifth screw; retain all sleeves and washers.",
+      "Draw 40 mm roomward without lifting; adjacent faces and fixed return stay installed.",
+      "Support the complete face before releasing the pulls. Reverse onto both hard lands; do not use screws to force a misfit.",
+      "Restore every sleeve, washer and screw; quarantine a missing retainer, damaged edge or unseated land."
+    ],
+    "remaining": [
+      "Centre datum is match-drilled and gauged against the actual sleeve; positional assembly fit remains a physical hold",
+      "Anchor, substrate, rail/pad and thread capacities",
+      "Pull attachment and loaded handling",
+      "Permanent protective-plane penetrations and seals",
+      "Physical moisture, bow, repeated operation and retention tests",
+      "AABB plan envelopes do not qualify 3D posture, force, first-rest transfer or actual hands/tools"
+    ]
+  },
+  "alternative": {
+    "schema": "ias-study-bay-trial/1",
+    "state": "trial-geometry-only",
+    "source": {
+      "roomId": "GROUND/G-STUDY",
+      "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "assemblyInputDigest": "165cac1438e6094fa86f885d5c59e05f5a35a712f50610f0f432757acb4ed1f5",
+      "method": "ias-study-bay-trial/1",
+      "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+      "digest": "8cd92459349c69a7324a2be045b0efe5b3d98d79e2b8c493227e4e9d85c29c79"
+    },
+    "request": {
+      "schema": "ias-study-bay-trial-case/1",
+      "openingId": "GROUND/south-window-0",
+      "side": "east",
+      "row": "lower",
+      "parameters": {
+        "widthInsetMm": 2,
+        "faceBottomCutMm": 2,
+        "thicknessMm": 12,
+        "thicknessToleranceMm": 0.15,
+        "sleeveLengthMm": 12.8,
+        "sleeveLengthToleranceMm": 0.05,
+        "sleeveOutsideDiameterMm": 5,
+        "sleeveDiameterToleranceMm": 0.05,
+        "washerStackMm": 3,
+        "washerStackToleranceMm": 0.2,
+        "washerOutsideDiameterMm": 16,
+        "screwLengthMm": 20,
+        "screwLengthToleranceMm": 0.2,
+        "minimumThreadEntryMm": 3.5,
+        "minimumTipReserveMm": 0.35,
+        "padThicknessMm": 5.8,
+        "padThicknessToleranceMm": 0.1,
+        "padFrontFromCoreMm": 13.5,
+        "padSettingToleranceMm": 0.05,
+        "landThicknessMm": 3,
+        "landLevelToleranceMm": 0.15,
+        "minimumLandContactMm": 5,
+        "maximumBowMm": 0.3,
+        "setUncertaintyMm": 0.15,
+        "sideMachiningToleranceMm": 0.15,
+        "widthStrain": 0.012,
+        "thicknessStrain": 0.0188,
+        "longitudinalGrowthMm": 1,
+        "sideSlotWidthMm": 9.5,
+        "slotWidthToleranceMm": 0.1,
+        "sideSlotHeightMm": 7,
+        "fastenerEdgeXMm": 40,
+        "fastenerEdgeZMm": 60,
+        "landCentreOffsetMm": 95,
+        "landWidthMm": 40,
+        "landRearFromCoreMm": 9,
+        "landFrontFromCoreMm": 20,
+        "pullCentreOffsetMm": 95,
+        "pullCentreOffsetZMm": 24.25,
+        "pullProjectionMm": 35,
+        "pullHeadDepthMm": 8,
+        "fingerThicknessMm": 25,
+        "bodyRadiusMm": 300,
+        "bodySettingMm": 5,
+        "frontStandoffMm": 210,
+        "drawMm": 40,
+        "toolLengthMm": 190,
+        "toolRadiusMm": 18,
+        "maximumReachMm": 600
+      },
+      "previousEvidenceDigest": "d23345c3c24cf5a823eeb1e618cbc89549ee6214206c1a3a6da85d3633e0f1e7"
+    },
+    "selected": {
+      "pieceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+      "openingId": "GROUND/south-window-0",
+      "allocationXZMm": [
+        2670,
+        150,
+        3010,
+        900
+      ],
+      "sourceFaceXZMm": [
+        2671.5,
+        151.5,
+        3008.5,
+        880
+      ],
+      "trialFaceXZMm": [
+        2673.5,
+        153.5,
+        3006.5,
+        880
+      ],
+      "sizeMm": [
+        333,
+        726.5,
+        12
+      ],
+      "coreYMm": 402.5,
+      "finishYMm": 429.5,
+      "retainedFinishDepthMm": 27
+    },
+    "geometry": {
+      "retainers": [
+        {
+          "id": "left-lower",
+          "centreXZMm": [
+            2713.5,
+            213.5
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "left-upper",
+          "centreXZMm": [
+            2713.5,
+            820
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "right-lower",
+          "centreXZMm": [
+            2966.5,
+            213.5
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "right-upper",
+          "centreXZMm": [
+            2966.5,
+            820
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "centre-datum",
+          "centreXZMm": [
+            2840,
+            516.75
+          ],
+          "slotMm": [
+            5.2,
+            7
+          ]
+        }
+      ],
+      "lands": [
+        {
+          "id": "left-land",
+          "centreXMm": 2745,
+          "widthMm": 40,
+          "topZMm": 153.5,
+          "fromCoreYMm": [
+            9,
+            20
+          ]
+        },
+        {
+          "id": "right-land",
+          "centreXMm": 2935,
+          "widthMm": 40,
+          "topZMm": 153.5,
+          "fromCoreYMm": [
+            9,
+            20
+          ]
+        }
+      ],
+      "pulls": [
+        {
+          "centreXZMm": [
+            2745,
+            541
+          ],
+          "projectionMm": 35
+        },
+        {
+          "centreXZMm": [
+            2935,
+            541
+          ],
+          "projectionMm": 35
+        }
+      ],
+      "padFrontYMm": 416,
+      "bodyCentreXYMm": [
+        2840,
+        939.5
+      ],
+      "toolBoxes": [
+        {
+          "id": "left-lower",
+          "boxXYMm": [
+            2695.5,
+            429.5,
+            2731.5,
+            619.5
+          ]
+        },
+        {
+          "id": "left-upper",
+          "boxXYMm": [
+            2695.5,
+            429.5,
+            2731.5,
+            619.5
+          ]
+        },
+        {
+          "id": "right-lower",
+          "boxXYMm": [
+            2948.5,
+            429.5,
+            2984.5,
+            619.5
+          ]
+        },
+        {
+          "id": "right-upper",
+          "boxXYMm": [
+            2948.5,
+            429.5,
+            2984.5,
+            619.5
+          ]
+        },
+        {
+          "id": "centre-datum",
+          "boxXYMm": [
+            2822,
+            429.5,
+            2858,
+            619.5
+          ]
+        }
+      ]
+    },
+    "checks": {
+      "widthMm": 333,
+      "heightMm": 726.5,
+      "widthGrowthMm": 4.296,
+      "widthReserveMm": 2.7039999999999997,
+      "thicknessMaximumMm": 12.37842,
+      "minimumAxialFloatMm": 0.3715799999999998,
+      "faceMaximumFromCoreMm": 26.85,
+      "faceDepthReserveMm": 0.14999999999999858,
+      "slotXTravelMm": 2.1750000000000003,
+      "slotXDemandMm": 1.818,
+      "slotZTravelMm": 0.975,
+      "slotZDemandMm": 0.8,
+      "minimumThreadEntryMm": 3.749999999999999,
+      "maximumThreadEntryMm": 4.6499999999999995,
+      "padRearMinimumFromCoreMm": 7.55,
+      "backingEndFromCoreMm": 7.5,
+      "padBackingReserveMm": 0.04999999999999982,
+      "toeSkirtClearanceMm": 0.3499999999999943,
+      "toolToBodyReserveMm": 15,
+      "maximumToolApproachPlanReachMm": 525.4543272254973,
+      "reachScope": "Plan distance only; shoulder height, 3D posture, force and actual loaded handling remain unqualified",
+      "slotXReserveMm": 0.3570000000000002,
+      "fingerThroatMm": 27,
+      "minimumPullProjectionForFingersMm": 33,
+      "bodyBoxXYMm": [
+        2535,
+        634.5,
+        3145,
+        1244.5
+      ],
+      "furnitureClashes": [],
+      "toolClashes": [],
+      "occupiedEnvelopesInsideRoom": true,
+      "minimumAdverseLandContactMm": 5.4499999999999975,
+      "landOverlapMm": 6.5,
+      "physicalEvidenceInvalidated": true
+    },
+    "diagnostics": [],
+    "claims": {
+      "physicalEvidence": false,
+      "installedAcceptance": false,
+      "capacity": "unqualified"
+    },
+    "comparison": {
+      "fixedControl": "KEEP: fixed wainscot with independent existing G1 cover provides equivalent mapped service access.",
+      "screwedTrial": "KEEP for a physical finish-renewal trial only",
+      "mappedServiceAperturesBehindFace": []
+    },
+    "sequence": [
+      "Set a stable padded first rest before releasing fasteners.",
+      "Hold a pull before releasing the fifth screw; retain all sleeves and washers.",
+      "Draw 40 mm roomward without lifting; adjacent faces and fixed return stay installed.",
+      "Support the complete face before releasing the pulls. Reverse onto both hard lands; do not use screws to force a misfit.",
+      "Restore every sleeve, washer and screw; quarantine a missing retainer, damaged edge or unseated land."
+    ],
+    "remaining": [
+      "Centre datum is match-drilled and gauged against the actual sleeve; positional assembly fit remains a physical hold",
+      "Anchor, substrate, rail/pad and thread capacities",
+      "Pull attachment and loaded handling",
+      "Permanent protective-plane penetrations and seals",
+      "Physical moisture, bow, repeated operation and retention tests",
+      "AABB plan envelopes do not qualify 3D posture, force, first-rest transfer or actual hands/tools"
+    ]
+  },
+  "failed": {
+    "schema": "ias-study-bay-trial/1",
+    "state": "geometry-rejected",
+    "source": {
+      "roomId": "GROUND/G-STUDY",
+      "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+      "method": "ias-study-bay-trial/1",
+      "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+      "digest": "b92c840d83f12d429a20affe3000eeb8b34d44cbfa9cfa7d7db78ea4d6ef1d01"
+    },
+    "request": {
+      "schema": "ias-study-bay-trial-case/1",
+      "openingId": "GROUND/south-window-0",
+      "side": "east",
+      "row": "lower",
+      "parameters": {
+        "widthInsetMm": 2,
+        "faceBottomCutMm": 2,
+        "thicknessMm": 12,
+        "thicknessToleranceMm": 0.15,
+        "sleeveLengthMm": 12.8,
+        "sleeveLengthToleranceMm": 0.05,
+        "sleeveOutsideDiameterMm": 5,
+        "sleeveDiameterToleranceMm": 0.05,
+        "washerStackMm": 3,
+        "washerStackToleranceMm": 0.2,
+        "washerOutsideDiameterMm": 16,
+        "screwLengthMm": 20,
+        "screwLengthToleranceMm": 0.2,
+        "minimumThreadEntryMm": 3.5,
+        "minimumTipReserveMm": 0.35,
+        "padThicknessMm": 5.8,
+        "padThicknessToleranceMm": 0.1,
+        "padFrontFromCoreMm": 13.5,
+        "padSettingToleranceMm": 0.05,
+        "landThicknessMm": 3,
+        "landLevelToleranceMm": 0.15,
+        "minimumLandContactMm": 5,
+        "maximumBowMm": 0.3,
+        "setUncertaintyMm": 0.15,
+        "sideMachiningToleranceMm": 0.15,
+        "widthStrain": 0.012,
+        "thicknessStrain": 0.0188,
+        "longitudinalGrowthMm": 1,
+        "sideSlotWidthMm": 9.5,
+        "slotWidthToleranceMm": 0.1,
+        "sideSlotHeightMm": 7,
+        "fastenerEdgeXMm": 40,
+        "fastenerEdgeZMm": 60,
+        "landCentreOffsetMm": 95,
+        "landWidthMm": 40,
+        "landRearFromCoreMm": 9,
+        "landFrontFromCoreMm": 20,
+        "pullCentreOffsetMm": 95,
+        "pullCentreOffsetZMm": 24.25,
+        "pullProjectionMm": 35,
+        "pullHeadDepthMm": 8,
+        "fingerThicknessMm": 40,
+        "bodyRadiusMm": 300,
+        "bodySettingMm": 5,
+        "frontStandoffMm": 210,
+        "drawMm": 40,
+        "toolLengthMm": 190,
+        "toolRadiusMm": 18,
+        "maximumReachMm": 600
+      },
+      "previousEvidenceDigest": "d23345c3c24cf5a823eeb1e618cbc89549ee6214206c1a3a6da85d3633e0f1e7"
+    },
+    "selected": {
+      "pieceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+      "openingId": "GROUND/south-window-0",
+      "allocationXZMm": [
+        2650,
+        150,
+        3000,
+        900
+      ],
+      "sourceFaceXZMm": [
+        2651.5,
+        151.5,
+        2998.5,
+        880
+      ],
+      "trialFaceXZMm": [
+        2653.5,
+        153.5,
+        2996.5,
+        880
+      ],
+      "sizeMm": [
+        343,
+        726.5,
+        12
+      ],
+      "coreYMm": 402.5,
+      "finishYMm": 429.5,
+      "retainedFinishDepthMm": 27
+    },
+    "geometry": {
+      "retainers": [
+        {
+          "id": "left-lower",
+          "centreXZMm": [
+            2693.5,
+            213.5
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "left-upper",
+          "centreXZMm": [
+            2693.5,
+            820
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "right-lower",
+          "centreXZMm": [
+            2956.5,
+            213.5
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "right-upper",
+          "centreXZMm": [
+            2956.5,
+            820
+          ],
+          "slotMm": [
+            9.5,
+            7
+          ]
+        },
+        {
+          "id": "centre-datum",
+          "centreXZMm": [
+            2825,
+            516.75
+          ],
+          "slotMm": [
+            5.2,
+            7
+          ]
+        }
+      ],
+      "lands": [
+        {
+          "id": "left-land",
+          "centreXMm": 2730,
+          "widthMm": 40,
+          "topZMm": 153.5,
+          "fromCoreYMm": [
+            9,
+            20
+          ]
+        },
+        {
+          "id": "right-land",
+          "centreXMm": 2920,
+          "widthMm": 40,
+          "topZMm": 153.5,
+          "fromCoreYMm": [
+            9,
+            20
+          ]
+        }
+      ],
+      "pulls": [
+        {
+          "centreXZMm": [
+            2730,
+            541
+          ],
+          "projectionMm": 35
+        },
+        {
+          "centreXZMm": [
+            2920,
+            541
+          ],
+          "projectionMm": 35
+        }
+      ],
+      "padFrontYMm": 416,
+      "bodyCentreXYMm": [
+        2825,
+        939.5
+      ],
+      "toolBoxes": [
+        {
+          "id": "left-lower",
+          "boxXYMm": [
+            2675.5,
+            429.5,
+            2711.5,
+            619.5
+          ]
+        },
+        {
+          "id": "left-upper",
+          "boxXYMm": [
+            2675.5,
+            429.5,
+            2711.5,
+            619.5
+          ]
+        },
+        {
+          "id": "right-lower",
+          "boxXYMm": [
+            2938.5,
+            429.5,
+            2974.5,
+            619.5
+          ]
+        },
+        {
+          "id": "right-upper",
+          "boxXYMm": [
+            2938.5,
+            429.5,
+            2974.5,
+            619.5
+          ]
+        },
+        {
+          "id": "centre-datum",
+          "boxXYMm": [
+            2807,
+            429.5,
+            2843,
+            619.5
+          ]
+        }
+      ]
+    },
+    "checks": {
+      "widthMm": 343,
+      "heightMm": 726.5,
+      "widthGrowthMm": 4.4159999999999995,
+      "widthReserveMm": 2.5840000000000005,
+      "thicknessMaximumMm": 12.37842,
+      "minimumAxialFloatMm": 0.3715799999999998,
+      "faceMaximumFromCoreMm": 26.85,
+      "faceDepthReserveMm": 0.14999999999999858,
+      "slotXTravelMm": 2.1750000000000003,
+      "slotXDemandMm": 1.8780000000000001,
+      "slotZTravelMm": 0.975,
+      "slotZDemandMm": 0.8,
+      "minimumThreadEntryMm": 3.749999999999999,
+      "maximumThreadEntryMm": 4.6499999999999995,
+      "padRearMinimumFromCoreMm": 7.55,
+      "backingEndFromCoreMm": 7.5,
+      "padBackingReserveMm": 0.04999999999999982,
+      "toeSkirtClearanceMm": 0.3499999999999943,
+      "toolToBodyReserveMm": 15,
+      "maximumToolApproachPlanReachMm": 526.6804059389337,
+      "reachScope": "Plan distance only; shoulder height, 3D posture, force and actual loaded handling remain unqualified",
+      "slotXReserveMm": 0.29700000000000015,
+      "fingerThroatMm": 27,
+      "minimumPullProjectionForFingersMm": 48,
+      "bodyBoxXYMm": [
+        2520,
+        634.5,
+        3130,
+        1244.5
+      ],
+      "furnitureClashes": [],
+      "toolClashes": [],
+      "occupiedEnvelopesInsideRoom": true,
+      "minimumAdverseLandContactMm": 5.4499999999999975,
+      "landOverlapMm": 6.5,
+      "physicalEvidenceInvalidated": true
+    },
+    "diagnostics": [
+      {
+        "code": "IAS_BAY_GRIP_INACCESSIBLE",
+        "detail": "Declared finger thickness exceeds the pull throat.",
+        "severity": "error"
+      }
+    ],
+    "claims": {
+      "physicalEvidence": false,
+      "installedAcceptance": false,
+      "capacity": "unqualified"
+    },
+    "comparison": {
+      "fixedControl": "KEEP: fixed wainscot with independent existing G1 cover provides equivalent mapped service access.",
+      "screwedTrial": "REJECT current geometric assumptions",
+      "mappedServiceAperturesBehindFace": []
+    },
+    "sequence": [
+      "Set a stable padded first rest before releasing fasteners.",
+      "Hold a pull before releasing the fifth screw; retain all sleeves and washers.",
+      "Draw 40 mm roomward without lifting; adjacent faces and fixed return stay installed.",
+      "Support the complete face before releasing the pulls. Reverse onto both hard lands; do not use screws to force a misfit.",
+      "Restore every sleeve, washer and screw; quarantine a missing retainer, damaged edge or unseated land."
+    ],
+    "remaining": [
+      "Centre datum is match-drilled and gauged against the actual sleeve; positional assembly fit remains a physical hold",
+      "Anchor, substrate, rail/pad and thread capacities",
+      "Pull attachment and loaded handling",
+      "Permanent protective-plane penetrations and seals",
+      "Physical moisture, bow, repeated operation and retention tests",
+      "AABB plan envelopes do not qualify 3D posture, force, first-rest transfer or actual hands/tools"
+    ]
+  },
+  "missing": {
+    "schema": "ias-study-bay-trial/1",
+    "state": "source-withheld",
+    "source": {
+      "roomId": "GROUND/G-STUDY",
+      "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+      "method": "ias-study-bay-trial/1",
+      "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+      "digest": "6812ba1eafa7388740b2544f259749f1f005168487bff3380d42c97eae16843e"
+    },
+    "request": {
+      "schema": "ias-study-bay-trial-case/1",
+      "openingId": "MISSING",
+      "side": "east",
+      "row": "lower",
+      "parameters": {
+        "widthInsetMm": 2,
+        "faceBottomCutMm": 2,
+        "thicknessMm": 12,
+        "thicknessToleranceMm": 0.15,
+        "sleeveLengthMm": 12.8,
+        "sleeveLengthToleranceMm": 0.05,
+        "sleeveOutsideDiameterMm": 5,
+        "sleeveDiameterToleranceMm": 0.05,
+        "washerStackMm": 3,
+        "washerStackToleranceMm": 0.2,
+        "washerOutsideDiameterMm": 16,
+        "screwLengthMm": 20,
+        "screwLengthToleranceMm": 0.2,
+        "minimumThreadEntryMm": 3.5,
+        "minimumTipReserveMm": 0.35,
+        "padThicknessMm": 5.8,
+        "padThicknessToleranceMm": 0.1,
+        "padFrontFromCoreMm": 13.5,
+        "padSettingToleranceMm": 0.05,
+        "landThicknessMm": 3,
+        "landLevelToleranceMm": 0.15,
+        "minimumLandContactMm": 5,
+        "maximumBowMm": 0.3,
+        "setUncertaintyMm": 0.15,
+        "sideMachiningToleranceMm": 0.15,
+        "widthStrain": 0.012,
+        "thicknessStrain": 0.0188,
+        "longitudinalGrowthMm": 1,
+        "sideSlotWidthMm": 9.5,
+        "slotWidthToleranceMm": 0.1,
+        "sideSlotHeightMm": 7,
+        "fastenerEdgeXMm": 40,
+        "fastenerEdgeZMm": 60,
+        "landCentreOffsetMm": 95,
+        "landWidthMm": 40,
+        "landRearFromCoreMm": 9,
+        "landFrontFromCoreMm": 20,
+        "pullCentreOffsetMm": 95,
+        "pullCentreOffsetZMm": 24.25,
+        "pullProjectionMm": 35,
+        "pullHeadDepthMm": 8,
+        "fingerThicknessMm": 25,
+        "bodyRadiusMm": 300,
+        "bodySettingMm": 5,
+        "frontStandoffMm": 210,
+        "drawMm": 40,
+        "toolLengthMm": 190,
+        "toolRadiusMm": 18,
+        "maximumReachMm": 600
+      }
+    },
+    "selected": null,
+    "geometry": null,
+    "checks": null,
+    "diagnostics": [
+      {
+        "code": "IAS_BAY_SOURCE_UNAVAILABLE",
+        "detail": "The named south opening must have an east-adjacent lower oak face in this exact assembly.",
+        "severity": "error"
+      }
+    ],
+    "claims": {
+      "physicalEvidence": false,
+      "installedAcceptance": false,
+      "capacity": "unqualified"
+    }
+  },
+  "planContext": {
+    "bandsXYMm": [
+      [
+        1289.5,
+        429.5,
+        4703,
+        489.5
+      ],
+      [
+        489.5,
+        489.5,
+        4703,
+        1103
+      ],
+      [
+        489.5,
+        1103,
+        3303,
+        1289.5
+      ],
+      [
+        429.5,
+        1289.5,
+        3303,
+        2553
+      ],
+      [
+        429.5,
+        2553,
+        2720.5,
+        3150.5
+      ]
+    ],
+    "occupied": [
+      [
+        "study-desk",
+        [
+          680,
+          600,
+          2280,
+          1300
+        ]
+      ],
+      [
+        "study-chair",
+        [
+          900,
+          1400,
+          1900,
+          2300
+        ]
+      ],
+      [
+        "service-emitter-study-W",
+        [
+          429.5,
+          1325,
+          629.5,
+          2475
+        ]
+      ]
+    ],
+    "selectedOpeningXZMm": [
+      1600,
+      750,
+      2600,
+      2850
+    ]
+  },
+  "controls": {
+    "trialDoesNotChangeSourceStock": true,
+    "trialDoesNotChangeFloor": true,
+    "openingMovePreservesFloorAndWestWall": true
+  },
+  "supportedDomain": "East-adjacent lower dry oak face of a named south opening. Plan stance/tool envelopes only; complete carry route, grip exchange and physical trial remain unsupported."
+}

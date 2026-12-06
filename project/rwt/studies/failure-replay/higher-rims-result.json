@@ -1,0 +1,667 @@
+{
+  "schema": "rwt-east-ground-receiving-result/1",
+  "status": "within-receiving-sensitivity",
+  "hydraulicStatus": "within-receiving-sensitivity",
+  "comparisonStatus": "within-declared-comparison",
+  "wholeRouteAdmission": "withheld",
+  "source": {
+    "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+    "bindingDigest": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+    "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
+    "inputs": {
+      "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
+      "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+    }
+  },
+  "method": {
+    "id": "RWT-06-EAST-GROUND-OUTFALL",
+    "sourcePath": "project/rwt/studies/east-ground-outfall.mjs",
+    "gitBlob": "85fc0521a066d24570806238407189edbbacb8df",
+    "entryPoints": [
+      "eastGroundReceiving",
+      "lane"
+    ]
+  },
+  "schedule": {
+    "basin": [
+      12500,
+      6100,
+      2000,
+      1600
+    ],
+    "start": 14500,
+    "end": 16000,
+    "bed": -1650,
+    "endBed": -1725,
+    "crest": -1300,
+    "tail": -1620,
+    "high": [
+      6125,
+      7225
+    ],
+    "low": [
+      7275,
+      7675
+    ],
+    "rim": -1175,
+    "staticResidual": 30,
+    "upstreamLip": [
+      12750,
+      6900,
+      -1200
+    ],
+    "flows": [
+      {
+        "flowLps": 3.60375,
+        "low": [
+          {
+            "b": 400,
+            "yc": 20.225849604433698,
+            "endDepth": 100,
+            "tailEnergy": -1619.5862954235952,
+            "control": -1614.6612255933494,
+            "reachLoss": 25.492473903533103,
+            "requiredHead": -1589.1687516898162
+          },
+          {
+            "b": 200,
+            "yc": 32.10653493902865,
+            "endDepth": 100,
+            "tailEnergy": -1618.3451816943807,
+            "control": -1596.8401975914571,
+            "reachLoss": 36.46488885480543,
+            "requiredHead": -1560.3753087366517
+          }
+        ],
+        "bypass": {
+          "b": 550,
+          "yc": 16.35704975822175,
+          "endDepth": 100,
+          "tailEnergy": -1619.7811810504966,
+          "control": -1619.7811810504966,
+          "reachLoss": 22.200414014969326,
+          "requiredHead": -1597.5807670355273
+        },
+        "faultWater": -1262.2859004835566,
+        "ordinaryReserve": 160.37530873665173,
+        "faultReserve": 12.285900483556588,
+        "downstreamSeparation": 292.5807670355273
+      },
+      {
+        "flowLps": 4.43895,
+        "low": [
+          {
+            "b": 400,
+            "yc": 23.24112637080331,
+            "endDepth": 100,
+            "tailEnergy": -1619.372315331852,
+            "control": -1610.138310443795,
+            "reachLoss": 27.895272576733884,
+            "requiredHead": -1582.243037867061
+          },
+          {
+            "b": 200,
+            "yc": 36.89298844993904,
+            "endDepth": 100,
+            "tailEnergy": -1617.4892613274083,
+            "control": -1589.6605173250914,
+            "reachLoss": 40.50345900463606,
+            "requiredHead": -1549.1570583204552
+          }
+        ],
+        "bypass": {
+          "b": 550,
+          "yc": 18.795564484026205,
+          "endDepth": 100,
+          "tailEnergy": -1619.6680014978392,
+          "control": -1616.8066532739606,
+          "reachLoss": 24.112431243156912,
+          "requiredHead": -1592.6942220308038
+        },
+        "faultWater": -1257.4088710319477,
+        "ordinaryReserve": 149.15705832045523,
+        "faultReserve": 7.408871031947683,
+        "downstreamSeparation": 287.69422203080376
+      }
+    ],
+    "northExit": [
+      4250,
+      15150,
+      1500,
+      1500
+    ]
+  },
+  "containment": {
+    "settings": {
+      "additionalAllowanceMm": 50,
+      "nonSpillCrestZMm": {
+        "west": -1150,
+        "south": -1150,
+        "north": -1150
+      }
+    },
+    "status": "within-declared-geometry-comparison",
+    "boundaries": [
+      {
+        "id": "west",
+        "fromXY": [
+          12500,
+          6100
+        ],
+        "toXY": [
+          12500,
+          7700
+        ],
+        "crestMustBeStrictlyAboveFaultedWaterZ": -1250,
+        "crestZMm": -1150,
+        "faultWaterZMm": -1250,
+        "declaredAllowanceMm": 50,
+        "reserveMm": 50,
+        "nominalSeparationAboveFaultMm": 100,
+        "overtoppingDepthAtDeclaredFaultMm": 0,
+        "status": "within-declared-geometry-comparison"
+      },
+      {
+        "id": "south",
+        "fromXY": [
+          12500,
+          6100
+        ],
+        "toXY": [
+          14500,
+          6100
+        ],
+        "crestMustBeStrictlyAboveFaultedWaterZ": -1250,
+        "crestZMm": -1150,
+        "faultWaterZMm": -1250,
+        "declaredAllowanceMm": 50,
+        "reserveMm": 50,
+        "nominalSeparationAboveFaultMm": 100,
+        "overtoppingDepthAtDeclaredFaultMm": 0,
+        "status": "within-declared-geometry-comparison"
+      },
+      {
+        "id": "north",
+        "fromXY": [
+          12500,
+          7700
+        ],
+        "toXY": [
+          14500,
+          7700
+        ],
+        "crestMustBeStrictlyAboveFaultedWaterZ": -1250,
+        "crestZMm": -1150,
+        "faultWaterZMm": -1250,
+        "declaredAllowanceMm": 50,
+        "reserveMm": 50,
+        "nominalSeparationAboveFaultMm": 100,
+        "overtoppingDepthAtDeclaredFaultMm": 0,
+        "status": "within-declared-geometry-comparison"
+      }
+    ],
+    "scope": "Three basin non-spill rims only; divider, channel sides, joins and complete route containment are not checked.",
+    "sourceComparisonRimZMm": -1175,
+    "firstEscape": {
+      "normalLowMouth": [
+        [
+          14500,
+          7275,
+          -1650
+        ],
+        [
+          14500,
+          7675,
+          -1650
+        ]
+      ],
+      "blockedLowMouthHighCrest": [
+        [
+          14500,
+          6125,
+          -1300
+        ],
+        [
+          14500,
+          7225,
+          -1300
+        ]
+      ],
+      "sourceNominatedFullWidthSpillEdge": [
+        [
+          14500,
+          6100,
+          -1300
+        ],
+        [
+          14500,
+          7700,
+          -1300
+        ]
+      ],
+      "highCrestZMm": -1300,
+      "declaredFaultWaterZMm": -1250,
+      "lowestAuthoredNonSpillCrestZMm": -1150,
+      "nominatedDirectionEstablished": false
+    },
+    "qualifiedFirstHarmMm": null,
+    "evidence": {
+      "physicalContainmentAccepted": false,
+      "directionProved": false,
+      "siteAccepted": false,
+      "firstHarmQualified": false,
+      "allowanceQualified": false
+    }
+  },
+  "drawing": {
+    "viewId": "RWT-E-GROUND-OUTFALL-SECTION",
+    "sourceId": "east-receiver-far-end",
+    "title": "East ground outfall · low channel and three basin rim comparisons",
+    "description": "Projected east section: native low channel bed and water levels; separate high crest noted. Three basin rims only; complete directed containment remains unproved.",
+    "widthMm": 164,
+    "heightMm": 65,
+    "scaleDenominator": 25,
+    "primitives": [
+      {
+        "kind": "text",
+        "id": "source-level-key",
+        "x": 12,
+        "y": 8,
+        "role": "note",
+        "value": "Source Z-1600 mm"
+      },
+      {
+        "kind": "text",
+        "id": "trial-level-key",
+        "x": 12,
+        "y": 13,
+        "role": "note",
+        "value": "Trial Z-1620 mm at X16000"
+      },
+      {
+        "kind": "line",
+        "id": "bed",
+        "a": {
+          "x": 92,
+          "y": 38
+        },
+        "b": {
+          "x": 152,
+          "y": 41
+        },
+        "role": "primary",
+        "metadata": {
+          "xStartMm": 14500,
+          "xEndMm": 16000,
+          "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+          "bindingDigest": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666"
+        }
+      },
+      {
+        "kind": "line",
+        "id": "source-level",
+        "role": "secondary",
+        "a": {
+          "x": 140,
+          "y": 36
+        },
+        "b": {
+          "x": 152,
+          "y": 36
+        },
+        "metadata": {
+          "portId": "east-receiver-far-end",
+          "xMm": 16000,
+          "zMm": -1600,
+          "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+          "bindingDigest": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+          "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630"
+        }
+      },
+      {
+        "kind": "line",
+        "id": "trial-level",
+        "role": "primary",
+        "a": {
+          "x": 140,
+          "y": 36.8
+        },
+        "b": {
+          "x": 152,
+          "y": 36.8
+        },
+        "metadata": {
+          "portId": "east-receiver-far-end",
+          "xMm": 16000,
+          "zMm": -1620,
+          "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+          "bindingDigest": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+          "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630"
+        }
+      },
+      {
+        "kind": "line",
+        "id": "declared-fault-water",
+        "role": "secondary",
+        "a": {
+          "x": 12,
+          "y": 22
+        },
+        "b": {
+          "x": 92,
+          "y": 22
+        },
+        "metadata": {
+          "zMm": -1250
+        }
+      },
+      {
+        "kind": "text",
+        "id": "fault-water-label",
+        "x": 12,
+        "y": 26,
+        "role": "note",
+        "value": "Declared fault water Z-1250 mm"
+      },
+      {
+        "kind": "text",
+        "id": "lowest-rim-label",
+        "x": 12,
+        "y": 16,
+        "role": "note",
+        "value": "Lowest authored basin rim Z-1150 mm"
+      },
+      {
+        "kind": "line",
+        "id": "non-spill-west",
+        "role": "primary",
+        "a": {
+          "x": 12,
+          "y": 18
+        },
+        "b": {
+          "x": 12,
+          "y": 18
+        },
+        "metadata": {
+          "boundaryId": "west",
+          "crestZMm": -1150,
+          "status": "within-declared-geometry-comparison"
+        }
+      },
+      {
+        "kind": "line",
+        "id": "non-spill-south",
+        "role": "primary",
+        "a": {
+          "x": 12,
+          "y": 18
+        },
+        "b": {
+          "x": 92,
+          "y": 18
+        },
+        "metadata": {
+          "boundaryId": "south",
+          "crestZMm": -1150,
+          "status": "within-declared-geometry-comparison"
+        }
+      },
+      {
+        "kind": "line",
+        "id": "non-spill-north",
+        "role": "primary",
+        "a": {
+          "x": 12,
+          "y": 18
+        },
+        "b": {
+          "x": 92,
+          "y": 18
+        },
+        "metadata": {
+          "boundaryId": "north",
+          "crestZMm": -1150,
+          "status": "within-declared-geometry-comparison"
+        }
+      },
+      {
+        "kind": "text",
+        "id": "high-crest-key",
+        "x": 12,
+        "y": 50,
+        "role": "note",
+        "value": "Separate high crest Z-1300; low mouth Z-1650 mm."
+      },
+      {
+        "kind": "text",
+        "id": "rim-level-key",
+        "x": 12,
+        "y": 56,
+        "role": "note",
+        "value": "west: -1150 / south: -1150 / north: -1150 mm; allowance unqualified."
+      }
+    ]
+  },
+  "planDrawing": {
+    "viewId": "RWT-E-GROUND-CONTAINMENT-PLAN",
+    "sourceId": "east-receiver-far-end",
+    "title": "East receiver · declared spill and non-spill edges",
+    "description": "Source-bound basin and continuation; authored rim levels are geometric comparisons, not accepted retaining works.",
+    "widthMm": 94,
+    "heightMm": 80,
+    "scaleDenominator": 50,
+    "primitives": [
+      {
+        "kind": "rect",
+        "id": "receiver",
+        "x": 12,
+        "y": 12,
+        "width": 40,
+        "height": 32,
+        "stroke": "secondary",
+        "metadata": {
+          "xMm": 12500,
+          "yMm": 6100,
+          "widthMm": 2000,
+          "depthMm": 1600
+        }
+      },
+      {
+        "kind": "rect",
+        "id": "continuation",
+        "x": 52,
+        "y": 12,
+        "width": 30,
+        "height": 32,
+        "stroke": "secondary",
+        "metadata": {
+          "xMm": 14500,
+          "yMm": 6100,
+          "widthMm": 1500,
+          "depthMm": 1600
+        }
+      },
+      {
+        "kind": "text",
+        "id": "plan-dimensions",
+        "x": 12,
+        "y": 7,
+        "role": "note",
+        "value": "Basin 2000 x 1600; continuation 1500 mm"
+      },
+      {
+        "kind": "rect",
+        "id": "normal-low-channel",
+        "x": 52,
+        "y": 12.5,
+        "width": 30,
+        "height": 8,
+        "stroke": "secondary",
+        "metadata": {
+          "xMm": 14500,
+          "yMm": 7275,
+          "widthMm": 1500,
+          "depthMm": 400
+        }
+      },
+      {
+        "kind": "rect",
+        "id": "fault-high-channel",
+        "x": 52,
+        "y": 21.5,
+        "width": 30,
+        "height": 22,
+        "stroke": "secondary",
+        "metadata": {
+          "xMm": 14500,
+          "yMm": 6125,
+          "widthMm": 1500,
+          "depthMm": 1100
+        }
+      },
+      {
+        "kind": "line",
+        "id": "normal-low-mouth",
+        "role": "primary",
+        "a": {
+          "x": 52,
+          "y": 20.5
+        },
+        "b": {
+          "x": 52,
+          "y": 12.5
+        },
+        "metadata": {
+          "crestZMm": -1650,
+          "clearWidthMm": 400
+        }
+      },
+      {
+        "kind": "line",
+        "id": "blocked-low-mouth-high-crest",
+        "role": "primary",
+        "a": {
+          "x": 52,
+          "y": 43.5
+        },
+        "b": {
+          "x": 52,
+          "y": 21.5
+        },
+        "metadata": {
+          "crestZMm": -1300,
+          "clearWidthMm": 1100
+        }
+      },
+      {
+        "kind": "line",
+        "id": "non-spill-west",
+        "role": "primary",
+        "a": {
+          "x": 12,
+          "y": 44
+        },
+        "b": {
+          "x": 12,
+          "y": 12
+        },
+        "metadata": {
+          "boundaryId": "west",
+          "crestZMm": -1150,
+          "status": "within-declared-geometry-comparison"
+        }
+      },
+      {
+        "kind": "line",
+        "id": "non-spill-south",
+        "role": "primary",
+        "a": {
+          "x": 12,
+          "y": 44
+        },
+        "b": {
+          "x": 52,
+          "y": 44
+        },
+        "metadata": {
+          "boundaryId": "south",
+          "crestZMm": -1150,
+          "status": "within-declared-geometry-comparison"
+        }
+      },
+      {
+        "kind": "line",
+        "id": "non-spill-north",
+        "role": "primary",
+        "a": {
+          "x": 12,
+          "y": 12
+        },
+        "b": {
+          "x": 52,
+          "y": 12
+        },
+        "metadata": {
+          "boundaryId": "north",
+          "crestZMm": -1150,
+          "status": "within-declared-geometry-comparison"
+        }
+      },
+      {
+        "kind": "text",
+        "id": "channel-key",
+        "x": 12,
+        "y": 52,
+        "role": "note",
+        "value": "Low 400 / high 1100 mm; divider 50 mm."
+      },
+      {
+        "kind": "text",
+        "id": "plan-rim-key",
+        "x": 12,
+        "y": 58,
+        "role": "note",
+        "value": "west -1150 / south -1150 / north -1150"
+      },
+      {
+        "kind": "text",
+        "id": "plan-scope-key",
+        "x": 12,
+        "y": 64,
+        "role": "note",
+        "value": "Three basin rims only; complete direction unproved."
+      },
+      {
+        "kind": "text",
+        "id": "boundary-coordinate-key",
+        "x": 12,
+        "y": 70,
+        "role": "note",
+        "value": "West X12500; mouths X14500; boundary X16000 mm"
+      }
+    ]
+  },
+  "diagnostics": [
+    {
+      "portId": "east-receiver-far-end",
+      "code": "SITE_AND_INSTALLED_ADMISSION_OUTSIDE_SCOPE",
+      "message": "Bounded subcritical level comparison. Survey, spill direction, actual losses and installed admission remain open."
+    },
+    {
+      "portId": "east-receiver-far-end",
+      "code": "DIRECTED_SPILL_ADMISSION_WITHHELD",
+      "message": "Authored rim levels and an unqualified allowance cannot establish continuous retaining works, joins, erosion resistance or a lawful downstream destination."
+    },
+    {
+      "portId": "east-receiver-far-end",
+      "code": "FIRST_HARMFUL_WETTING_LEVEL_UNQUALIFIED",
+      "message": "The nominated spill edge and fault-water demand do not establish the first harmful fabric or threshold level."
+    },
+    {
+      "portId": "east-receiver-far-end",
+      "code": "WHOLE_ROUTE_AND_NORTH_BOUNDARY_UNCOMPUTED",
+      "message": "This local east comparison does not compute the north boundary, roof-to-court connection, divider/channel retaining sides, or their continuous wet joins. Full-route admission is withheld."
+    }
+  ]
+}

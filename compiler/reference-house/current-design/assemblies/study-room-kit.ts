@@ -1,3 +1,4 @@
+import { admitStudyBayTrialCase, compileStudyBayTrial, type StudyBayTrialCase } from './study-bay-trial.js'
 import { admitStudyOakComposition, compileStudyOakComposition, type StudyOakComposition } from './study-oak-composition.js'
 import { compileStudyStructuralRenewal, studyPanelTransferProfile } from './study-structural-renewal.js'
 import { sha256SemanticFingerprint } from '../../../core/identity.js'
@@ -44,6 +45,7 @@ type Case = {
   readonly wallPanelWidthMm?: 420 | 450
   readonly wallFace?: 'oak' | 'porcelain-steel'
   readonly wallReleaseMm?: number
+  readonly wallBayTrial?: StudyBayTrialCase
   readonly opening?: OpeningCase
 }
 
@@ -60,7 +62,7 @@ function record(input: unknown): input is Record<string, unknown> {
 }
 
 function caseInput(input: unknown): Case {
-  if (!record(input) || Object.keys(input).some(key => !['schema', 'units', 'pitchMm', 'wearingFace', 'finishDepthMm', 'groundDeckLevelLossMm', 'firstRestBoardSizeMm', 'ordinaryHandling', 'frameFootClearanceMm', 'floorBorderMinimumMm', 'installedServices', 'floorWorkerTopMm', 'floorPosture', 'wallPanelWidthMm', 'wallFace', 'wallReleaseMm', 'opening', 'oakComposition'].includes(key))
+  if (!record(input) || Object.keys(input).some(key => !['schema', 'units', 'pitchMm', 'wearingFace', 'finishDepthMm', 'groundDeckLevelLossMm', 'firstRestBoardSizeMm', 'ordinaryHandling', 'frameFootClearanceMm', 'floorBorderMinimumMm', 'installedServices', 'floorWorkerTopMm', 'floorPosture', 'wallPanelWidthMm', 'wallFace', 'wallReleaseMm', 'opening', 'oakComposition', 'wallBayTrial'].includes(key))
     || input.schema !== 'ias-study-room-kit-case/1' || input.units !== 'mm'
     || typeof input.pitchMm !== 'number' || !Number.isFinite(input.pitchMm)
     || (input.finishDepthMm !== undefined && input.finishDepthMm !== 15 && input.finishDepthMm !== 20)
@@ -85,6 +87,7 @@ function caseInput(input: unknown): Case {
     ...(input.finishDepthMm === undefined ? {} : { finishDepthMm: input.finishDepthMm }),
     ...(input.groundDeckLevelLossMm === undefined ? {} : { groundDeckLevelLossMm: input.groundDeckLevelLossMm }),
     ...(size === undefined ? {} : { firstRestBoardSizeMm: [size[0], size[1]] as const }),
+    ...(input.wallBayTrial === undefined ? {} : { wallBayTrial: admitStudyBayTrialCase(input.wallBayTrial) }),
     ...(input.oakComposition === undefined ? {} : { oakComposition: admitStudyOakComposition(input.oakComposition) }),
     ...(input.ordinaryHandling === undefined ? {} : { ordinaryHandling: admitStudyOrdinaryHandlingPlan(input.ordinaryHandling) }),
     ...(input.frameFootClearanceMm === undefined ? {} : { frameFootClearanceMm: input.frameFootClearanceMm }),
@@ -793,7 +796,8 @@ export type StudyRoomKit = ReturnType<typeof deriveStudyRoomKit>['kit']
 export function compileStudyRoomKit(resolved: CurrentDesignResolution, input: unknown, structuralGeometry?: NativeSWGeometry) {
   const { kit, nativeWindow } = deriveStudyRoomKit(resolved, input, structuralGeometry)
   const wallTransition = compileStudyWallTransition(kit, nativeWindow)
-  return { kit, wallTransition, roomAssembly: compileStudyRoomAssembly(kit, wallTransition) }
+  const roomAssembly = compileStudyRoomAssembly(kit, wallTransition)
+  return { kit, wallTransition, roomAssembly, bayTrial: kit.request.wallBayTrial ? compileStudyBayTrial(kit, roomAssembly, kit.request.wallBayTrial, resolved.disciplineBindings.find(binding => binding.id === 'ias-study-room-perspective')?.identities['compiler/reference-house/current-design/assemblies/study-bay-trial.ts']) : undefined }
 }
 
 export function drawStudyRoomKitPlan(kit: StudyRoomKit, view: 'layout' | 'emitter-edge' | 'furniture-access' | 'furniture-motion' = 'layout'): DrawingSceneV2 {
