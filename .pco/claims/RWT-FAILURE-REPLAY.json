@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "e3aa1a27-703d-4cc0-bf47-eeb8dd035c95",
   "holder": {
     "kind": "chatgpt",
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T19:48:37.316Z",
-  "heartbeatAt": "2026-12-06T19:48:37.316Z",
-  "expiresAt": "2026-12-06T23:48:37.316Z",
+  "heartbeatAt": "2026-12-06T21:51:35.000Z",
+  "expiresAt": "2026-12-06T21:51:35.000Z",
   "checkpoint": {
     "evidence": "Actual main349934e9 contains merged RWT1691 and registered planned node; old RWTgen2 and STR86 releases verified remotely and CLI; residual joint has three reviewed RWT input binding updates and proof-receipt execution provenance; authored design/stages/defaults exact",
     "next": "Preserve incoming103line RWT closeout; reconcile only branch-specific bindings and record proof provenance from actual new joined ordinary replays; retain physicalEventPerformed false; fresh exact-head CI and canonical publication preflight before any joint merge"
@@ -37,5 +37,7 @@
       "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual RWT node planned; scoped composition/water/WC13 tests TypeScript normal STR/projection and source audit pass; shared authored inputs and receipts exact; fresh hosted validation running",
       "next": "Retain same independent RWT1691 branch/PR through all current-head CI and fresh RWT plus STR publication preflights; merge only after coordinator lock; no cross-PR ownership transfer"
     }
-  }
+  },
+  "releasedAt": "2026-12-06T21:51:35.000Z",
+  "releaseReason": "handoff"
 }
