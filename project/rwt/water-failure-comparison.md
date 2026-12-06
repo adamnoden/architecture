@@ -221,3 +221,24 @@ and extraction; no replacement renderer or alternate compiler is required.
 The normal producer check and all twenty source-account/water/intake tests pass.
 Fresh exact-head hosted health and own-lease publication preflight remain the
 landing gates.
+
+## Downstream digital witness closure
+
+Exact `8aee7e36b9b7c093d920b4f461d19784c21162ca` health reached the
+formed-strip family WC negative witness and correctly refused its old full-byte
+STR fixture pin ([failure](https://github.com/adamnoden/architecture/actions/runs/47677715344/job/146171435450)).
+The seven normal STR JSON refreshes were traced to their downstream consumers.
+The sole exact-byte consumer pin found is in
+`project/str/studies/formed-strip-family-wc.mjs`; it authenticates a load-free,
+author-centred geometric comparison rather than physical evidence.
+
+Its canonical STR owner was acquired normally for a bounded repair before
+editing. The [owning explanation and exhaustive input/output comparison](../str/studies/formed-strip-family-wc.md#reviewed-digital-source-continuation--6-december-2026)
+record the old/current fixture identities. Only that one source pin changes.
+The normal stdout retains every value except the corresponding sourceGitBlobs
+entry; the five controls, seal unknowns and false acceptance remain exact.
+Complete-byte guards still reject a changed file even if it parses identically.
+No structural lifecycle, design, physical capture or professional evidence
+changes. Both RWT and STR leases remain on this independent PR through its
+fresh hosted gates and publication preflight; no ownership is moved to the
+held joint candidate.

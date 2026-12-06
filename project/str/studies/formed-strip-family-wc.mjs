@@ -8,7 +8,7 @@ const root = new URL('../../../', import.meta.url)
 const artifacts = {
   mat: ['project/mat/studies/whole-house-service-baseline.json', '049161ebac29b24e0acc7d8085302fca906fe9d2'],
   matAuthor: ['project/mat/studies/whole-house-service-baseline.py', 'e1c4e1a645ee707622c9bcc7a064fcd430715a63'],
-  str: ['project/str/studies/steel-precast-east-ns.json', '1e1546911d3eeaa44c060a7660d800e4e66bfe1b'],
+  str: ['project/str/studies/steel-precast-east-ns.json', 'af8c0a58f3e3501539d932f11c7eb3a7f9d3c756'],
 }
 const portId = 'family-wet-room-port-trial'
 const parts = { portId, tailPart: 'plain-retained-wc-tail', terminalPart: 'above-floor-demountable-terminal-and-support' }
