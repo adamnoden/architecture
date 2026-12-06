@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-STAIR-ROUTE",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "5a2896b4-2e79-485b-8424-46f1e0c44742",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "Stair route registration commander"
+  },
+  "claimedAt": "2026-12-06T11:02:29.042Z",
+  "heartbeatAt": "2026-12-06T11:02:29.042Z",
+  "expiresAt": "2026-12-06T11:47:29.042Z",
+  "checkpoint": {
+    "evidence": "Issue #1673 exceptional registry-only bootstrap, baseline fd28d0c56b6627352e990ebddee0397fd8c913f3",
+    "next": "Register bounded HAD/CCR stair route then release registry lease; no feature writes"
+  },
+  "branch": "work/stair-route-registration-20261206"
+}
