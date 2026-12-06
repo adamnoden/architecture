@@ -9,12 +9,11 @@
     "label": "door-staging-landing-recovery"
   },
   "claimedAt": "2026-12-06T15:24:33.826Z",
-  "heartbeatAt": "2026-12-06T16:34:16.960Z",
-  "expiresAt": "2026-12-06T18:34:16.960Z",
+  "heartbeatAt": "2026-12-06T16:59:03.771Z",
+  "expiresAt": "2026-12-06T17:44:03.771Z",
   "checkpoint": {
-    "evidence": "Recovery PR #1687 exact32e038da61a31fe21486ceb9f45c99ec53371078, treebcad99ab06fda79fdfaf7eb04664825c899f0488; ordinary source replays2/2 and production build pass; fresh hosted Family Bath staged workflow, native evidence/adapters, finite joint/editor, ground/editor, publication, generic editor, steel editor, wet-beam editor and scope passed; normal canonical merge-check passed16:03 against same main/head, CI separate; full health at16:33 is step15 npm run check in progress after14 passed setup/ownership/projection/site steps; partial live logs unavailable404; control/nomenclature remain pending. Predecessor1682 closed superseded with branch preserved. Separate Pages routing excludes staged workflow; no public launch.",
-    "next": "Inspect fresh exact-head CI, retain ownership through canonical preflight and merge if gates clear.",
-    "blocker": "Fresh CI in progress"
+    "evidence": "PR1687 merged f0008146d485833536d2014945af2f0b7f4e24a5 after all12 exact-head checks green and fresh canonical preflight16:57:38. Actual merged treebcad99ab06fda79fdfaf7eb04664825c899f0488 equals validated candidate; postmerge door+composition5/5 pass. Accepted design, original editor implementations, publication sources and public deployment routing unchanged.",
+    "next": "Retain started comparison status for future private candidate review/upstream section and engineering support. No public launch or owner design acceptance. Source integration complete; release execution lease for handoff."
   },
   "branch": "work/ade-door-landing-20261206",
   "note": "Direct owner continuation 6 December2026. Reacquire existing released ADE-DOOR-WORKFLOW through canonical store against exact candidate node/current-main prerequisites; bootstrap absent on main until registration. Staging source only; no public launch or accepted design change.",
