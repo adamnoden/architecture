@@ -1,0 +1,45 @@
+# Saved receiving-boundary replays
+
+These are three `current-engineering-document/1` inputs for the ordinary compiler. They bind one accepted nominal design and the source-owned RWT receiving comparison. They do not reconcile the separate nominal/occupied roof families or adopt the proposed retaining works. No independent drainage engine or replacement house source lives here.
+
+| Input | Change | Expected aggregate result | Wider admission |
+| --- | --- | --- | --- |
+| `existing.json` | Native−1175 basin rims, far water−1600, source allowance null | `withheld`; nominal75 above declared fault water, allowance unknown | Withheld |
+| `higher-rims.json` | Three basin rims−1150; declared50 allowance; far water−1620 | `within-declared-comparison`,50 residual; recomputed native receiving head and section | Withheld |
+| `low-rims.json` | Three basin rims−1300; declared50 allowance; original far water−1600 | `rejected`;50 overtopping at declared fault,−100 reserve after allowance | Withheld |
+
+Ordinary400-wide low mouth at−1650 and exceptional1100-wide high crest at−1300 remain separate. The old1600-wide full-spill edge remains labelled source-interface metadata, not the later native low/high arrangement. This check covers three basin rims only. Divider/channel sides, joins, actual first wetting, N boundary and real outfall remain unqualified.
+
+Run from repository root, with the repository's locked runtime installed:
+
+```sh
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json > /tmp/water-existing-bundle.json
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json > /tmp/water-higher-rims-bundle.json
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json > /tmp/water-low-rims-bundle.json
+node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-water-failure.test.ts compiler/reference-house/current-design-east-ground-receiving.test.ts compiler/reference-house/current-design-court-intake.test.ts
+```
+
+Each `*-result.json` is the bundle's `engineering.eastGroundReceiving`, not another authored result. Render its `planDrawing` and `drawing` with the existing `renderDrawingSceneV2Svg` function in `compiler/publication-drawing-v2/svg.ts` to reproduce the supplied plan and section SVGs. Numeric diagnostics, labels and geometry share that one derived result.
+
+For example, the following is only extraction/presentation after the ordinary compile:
+
+```sh
+node --import tsx --input-type=module <<'JS'
+import {readFileSync, writeFileSync} from 'node:fs';
+import {renderDrawingSceneV2Svg} from './compiler/publication-drawing-v2/svg.ts';
+const directory = 'project/rwt/studies/failure-replay/';
+for (const name of ['existing', 'higher-rims', 'low-rims']) {
+  const bundle = JSON.parse(readFileSync(`/tmp/water-${name}-bundle.json`, 'utf8'));
+  const result = bundle.engineering.eastGroundReceiving;
+  writeFileSync(directory + name + '-result.json', JSON.stringify(result, null, 2) + '\n');
+  writeFileSync(directory + name + '-plan.svg', renderDrawingSceneV2Svg(result.planDrawing));
+  writeFileSync(directory + name + '-section.svg', renderDrawingSceneV2Svg(result.drawing));
+}
+JS
+```
+
+A changed implementation, source binding or unsupported plan must reject an old saved document. **Do not refresh its bindings automatically to make it compile.** Read and review a new engineering document only after reassessing applicability, then preserve the intended authored stage values. These three inputs were refreshed after the final diagnostic labels changed; numeric source geometry and native hydraulics were unchanged. The prior input identities are withdrawn for this final implementation.
+
+The local independent review also tried unequal crests, exactly zero reserve, a null crest, a null allowance, a low crest with unknown allowance, missing RWT source/method, unsupported port and stale/injected authority. None earned whole-route admission. Far water−1599 rejects the maximum boundary;−1700 is outside the native subcritical model. Roof/ground edits withhold receiving applicability; altered nominal wall/opening geometry is outside this bound source and rejects instead of silently borrowing the old result.
+
+[Owning decision, normal/blocked route and source map](../../water-failure-comparison.md)

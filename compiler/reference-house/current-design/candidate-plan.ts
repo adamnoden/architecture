@@ -6,11 +6,17 @@ import { createOrthogonalPlanModel } from '../georgian/plan.js'
 import type { Opening } from '../georgian/source.js'
 import type { DesignSnapshot, StoreyId, StoreyObjectId } from './snapshot.js'
 
-const scaleDenominator = 100
-export const candidatePlanMethod = { id: 'ORTHOGONAL-CANDIDATE-PLAN-1', scaleDenominator } as const
+export type PlanScaleDenominator = 100 | 50
+export const candidatePlanMethod = { id: 'ORTHOGONAL-CANDIDATE-PLAN-1', scaleDenominator: 100 } as const
+
+export function requirePlanScaleDenominator(value: unknown): PlanScaleDenominator {
+  if (value !== 100 && value !== 50) throw new TypeError('Plan scale must be 1:100 or 1:50')
+  return value
+}
 
 /** Independent schematic views of the supplied candidate's nominal plan geometry. */
-export function createCandidatePlanScene(design: DesignSnapshot, level: StoreyId) {
+export function createCandidatePlanScene(design: DesignSnapshot, level: StoreyId, scale: PlanScaleDenominator = 100) {
+  const scaleDenominator = requirePlanScaleDenominator(scale)
   const { widthMm, depthMm, court } = design.envelope
   const storey = design.storeys[level]
   const sourceId = design.source.id
@@ -57,7 +63,7 @@ export function createCandidatePlanScene(design: DesignSnapshot, level: StoreyId
     paperOrigin: { x: margin, y: margin },
   })
   return compileArchitecturalPlanScene(plan, {
-    profile: { ...candidatePlanMethod, output: 'PROOF' },
+    profile: { ...candidatePlanMethod, scaleDenominator, output: 'PROOF' },
     projection,
     widthMm: projection.length(widthMm) + 2 * margin,
     heightMm: projection.length(depthMm) + 2 * margin,

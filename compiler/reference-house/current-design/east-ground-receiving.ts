@@ -10,6 +10,90 @@ const receivingPath = 'project/rwt/studies/selected-receiving-interface.json'
 const sourcePath = 'project/rwt/studies/east-ground-outfall.mjs'
 const portId = 'east-receiver-far-end'
 
+type Pair = readonly [number, number]
+interface SpillBoundary {
+  readonly id: string
+  readonly fromXY: Pair
+  readonly toXY: Pair
+  readonly crestMustBeStrictlyAboveFaultedWaterZ: number
+}
+type ReceivingReference = EastGroundReceivingReference & {
+  readonly qualifiedFirstHarm: number | null
+  readonly east: { readonly directedSpillBoundary: {
+    readonly nonSpillBoundaries: readonly SpillBoundary[]
+    readonly additionalWaveSplashMovementToleranceMm: number | null
+  } }
+}
+type NativeSchedule = ReturnType<typeof eastGroundReceiving> & {
+  readonly rim: number
+  readonly low: Pair
+  readonly high: Pair
+}
+export interface EastGroundContainmentSettings {
+  readonly nonSpillCrestZMm: Readonly<Record<string, number | null>>
+  /** Authored comparison allowance only; no qualification is implied. */
+  readonly additionalAllowanceMm: number | null
+}
+
+function defaultContainment(receiving: ReceivingReference, nativeRimMm: number): EastGroundContainmentSettings {
+  return {
+    nonSpillCrestZMm: Object.fromEntries(receiving.east.directedSpillBoundary.nonSpillBoundaries.map(row => [row.id, nativeRimMm])),
+    additionalAllowanceMm: receiving.east.directedSpillBoundary.additionalWaveSplashMovementToleranceMm,
+  }
+}
+
+function admitContainment(input: unknown, receiving: ReceivingReference): EastGroundContainmentSettings {
+  if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).length !== 2 ||
+      !Object.hasOwn(input, 'nonSpillCrestZMm') || !Object.hasOwn(input, 'additionalAllowanceMm')) {
+    throw new Error('Expected only source-keyed non-spill crests and a declared comparison allowance')
+  }
+  const value = input as EastGroundContainmentSettings
+  const ids = receiving.east.directedSpillBoundary.nonSpillBoundaries.map(row => row.id).sort()
+  if (!value.nonSpillCrestZMm || typeof value.nonSpillCrestZMm !== 'object' || Array.isArray(value.nonSpillCrestZMm) ||
+      Object.keys(value.nonSpillCrestZMm).sort().join('\0') !== ids.join('\0') ||
+      Object.values(value.nonSpillCrestZMm).some(z => z !== null && (typeof z !== 'number' || !Number.isFinite(z)))) {
+    throw new Error('Non-spill crests require every exact source boundary ID with a finite level or explicit null')
+  }
+  if (value.additionalAllowanceMm !== null && (typeof value.additionalAllowanceMm !== 'number' ||
+      !Number.isFinite(value.additionalAllowanceMm) || value.additionalAllowanceMm < 0)) {
+    throw new Error('The declared comparison allowance must be non-negative and finite or explicit null')
+  }
+  return value
+}
+
+function containmentComparison(receiving: ReceivingReference, schedule: NativeSchedule, settings: EastGroundContainmentSettings) {
+  const allowance = settings.additionalAllowanceMm
+  const boundaries = receiving.east.directedSpillBoundary.nonSpillBoundaries.map(boundary => {
+    const crest = settings.nonSpillCrestZMm[boundary.id]
+    const faultWater = boundary.crestMustBeStrictlyAboveFaultedWaterZ
+    const reserve = crest === null || allowance === null ? null : crest - faultWater - allowance
+    // A crest at/below water already fails even when the extra allowance is unknown.
+    const status = crest !== null && (crest <= faultWater || (reserve !== null && reserve <= 0))
+      ? 'rejected-non-spill-boundary' as const : reserve === null
+        ? 'withheld-unknown-level-or-allowance' as const : 'within-declared-geometry-comparison' as const
+    return { ...boundary, crestZMm: crest, faultWaterZMm: faultWater, declaredAllowanceMm: allowance,
+      reserveMm: reserve, nominalSeparationAboveFaultMm: crest === null ? null : crest - faultWater, overtoppingDepthAtDeclaredFaultMm: crest === null ? null : Math.max(0, faultWater - crest), status }
+  })
+  const status = boundaries.some(row => row.status === 'rejected-non-spill-boundary') ? 'rejected-non-spill-boundary' as const
+    : boundaries.some(row => row.status === 'withheld-unknown-level-or-allowance') ? 'withheld-unknown-level-or-allowance' as const
+      : 'within-declared-geometry-comparison' as const
+  const spill = receiving.east.blockedOutletSpill
+  const edge = (interval: Pair, z: number) => interval.map(y => [schedule.start, y, z] as const)
+  return { settings, status, boundaries, scope: 'Three basin non-spill rims only; divider, channel sides, joins and complete route containment are not checked.',
+    sourceComparisonRimZMm: schedule.rim,
+    firstEscape: { normalLowMouth: edge(schedule.low, schedule.bed), blockedLowMouthHighCrest: edge(schedule.high, schedule.crest),
+      sourceNominatedFullWidthSpillEdge: spill.edge,
+      highCrestZMm: schedule.crest,
+      declaredFaultWaterZMm: spill.maximumFaultedReceiverWater,
+      lowestAuthoredNonSpillCrestZMm: boundaries.every(row => row.crestZMm !== null)
+        ? Math.min(...boundaries.map(row => row.crestZMm!)) : null,
+      nominatedDirectionEstablished: false as const },
+    qualifiedFirstHarmMm: receiving.qualifiedFirstHarm,
+    evidence: { physicalContainmentAccepted: false as const, directionProved: false as const,
+      siteAccepted: false as const, firstHarmQualified: false as const, allowanceQualified: false as const },
+  }
+}
+
 function readReference(resolved: CurrentDesignResolution) {
   const binding = resolved.disciplineBindings.find(value => value.id === 'rwt-conditional-receiving')
   if (!binding) throw new Error('East ground reception requires an applicable current RWT source')
@@ -21,13 +105,23 @@ function readReference(resolved: CurrentDesignResolution) {
   }
   const gitBlob = binding.identities[sourcePath]
   if (!gitBlob) throw new Error('Missing current east outfall method identity')
-  const receiving = JSON.parse(bytes.toString('utf8')) as EastGroundReceivingReference
+  const receiving = JSON.parse(bytes.toString('utf8')) as ReceivingReference
+  const boundaries = receiving.east.directedSpillBoundary?.nonSpillBoundaries
+  if (!Array.isArray(boundaries) || boundaries.length !== 3 || new Set(boundaries.map(row => row.id)).size !== boundaries.length ||
+      boundaries.some(row => !row.id || ![...row.fromXY, ...row.toXY, row.crestMustBeStrictlyAboveFaultedWaterZ].every(Number.isFinite))) {
+    throw new Error('East reception requires the three located source non-spill boundaries')
+  }
+  const assignedFlowsLps = [intake.model.incoming.duty, intake.model.incoming.longBackup]
+  const maximumLevelMm = receiving.east.blockedOutletSpill.farEndMaximumWater
+  // The later native receiving comparison authors one common rim for these
+  // three sides. Preserve it; the interface's missing allowance stays unknown.
+  const nativeRimMm = (eastGroundReceiving(receiving, assignedFlowsLps, maximumLevelMm) as NativeSchedule).rim
+  if (!Number.isFinite(nativeRimMm)) throw new Error('The native receiving comparison has no authored rim')
   return {
     planDigest: binding.applicability.planDigest, bindingDigest: binding.digest, receiving,
     inputs: { [receivingPath]: receivingBlob, [intake.path]: intake.blob },
     method: { id: 'RWT-06-EAST-GROUND-OUTFALL', sourcePath, gitBlob, entryPoints: ['eastGroundReceiving', 'lane'] },
-    assignedFlowsLps: [intake.model.incoming.duty, intake.model.incoming.longBackup],
-    maximumLevelMm: receiving.east.blockedOutletSpill.farEndMaximumWater,
+    assignedFlowsLps, maximumLevelMm, nativeRimMm,
   }
 }
 
@@ -40,6 +134,7 @@ export function readEastGroundReceivingCase(resolved: CurrentDesignResolution) {
       schema: 'rwt-east-ground-receiving-case/1' as const,
       planDigest: reference.planDigest, bindingDigest: reference.bindingDigest,
       portId, farEndWaterLevelMm: reference.maximumLevelMm,
+      containment: defaultContainment(reference.receiving, reference.nativeRimMm),
     },
   }
 }
@@ -48,7 +143,7 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
   const reference = readReference(resolved)
   const keys = ['schema', 'planDigest', 'bindingDigest', 'portId', 'farEndWaterLevelMm']
   if (!input || typeof input !== 'object' || Array.isArray(input) ||
-      Object.keys(input).length !== keys.length || keys.some(key => !Object.hasOwn(input, key))) {
+      Object.keys(input).some(key => ![...keys, 'containment'].includes(key)) || keys.some(key => !Object.hasOwn(input, key))) {
     throw new Error('Expected a versioned east ground receiving case with one explicit level')
   }
   const trial = input as ReturnType<typeof readEastGroundReceivingCase>['receiving']
@@ -62,12 +157,17 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
     throw new Error('East ground receiving requires a finite far-end water level')
   }
 
-  const schedule = eastGroundReceiving(reference.receiving, reference.assignedFlowsLps, trial.farEndWaterLevelMm)
+  const schedule = eastGroundReceiving(reference.receiving, reference.assignedFlowsLps, trial.farEndWaterLevelMm) as NativeSchedule
+  const containment = containmentComparison(reference.receiving, schedule, Object.hasOwn(input, 'containment')
+    ? admitContainment(trial.containment, reference.receiving) : defaultContainment(reference.receiving, reference.nativeRimMm))
   const source = { planDigest: reference.planDigest, bindingDigest: reference.bindingDigest,
     caseDigest: sha256SemanticFingerprint(trial), inputs: reference.inputs }
   const scaleDenominator = 25
-  const top = schedule.crest
-  const point = (xMm: number, zMm: number) => ({ x: 12 + (xMm - schedule.start) / scaleDenominator,
+  const top = Math.max(schedule.crest, containment.firstEscape.declaredFaultWaterZMm,
+    ...containment.boundaries.flatMap(row => row.crestZMm === null ? [] : [row.crestZMm]))
+  const [basinX, basinY, basinWidth, basinDepth] = reference.receiving.east.receiverBounds
+  const start = Math.min(schedule.start, basinX)
+  const point = (xMm: number, zMm: number) => ({ x: 12 + (xMm - start) / scaleDenominator,
     y: 18 + (top - zMm) / scaleDenominator })
   const primitives: DrawingSceneV2['primitives'] = [
     { kind: 'text', id: 'source-level-key', x: 12, y: 8, role: 'note',
@@ -83,20 +183,96 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
       a: point(schedule.end - 300, level), b: point(schedule.end, level),
       metadata: { portId, xMm: schedule.end, zMm: level, planDigest: source.planDigest,
         bindingDigest: source.bindingDigest, caseDigest: source.caseDigest } })),
+    { kind: 'line', id: 'declared-fault-water', role: 'secondary',
+      a: point(basinX, containment.firstEscape.declaredFaultWaterZMm),
+      b: point(basinX + basinWidth, containment.firstEscape.declaredFaultWaterZMm),
+      metadata: { zMm: containment.firstEscape.declaredFaultWaterZMm } },
+    { kind: 'text', id: 'fault-water-label', x: point(basinX, containment.firstEscape.declaredFaultWaterZMm).x,
+      y: point(basinX, containment.firstEscape.declaredFaultWaterZMm).y + 4, role: 'note',
+      value: `Declared fault water Z${containment.firstEscape.declaredFaultWaterZMm} mm` },
+    ...(containment.firstEscape.lowestAuthoredNonSpillCrestZMm === null ? [] : [{
+      kind: 'text' as const, id: 'lowest-rim-label', x: point(basinX, top).x,
+      y: point(basinX, containment.firstEscape.lowestAuthoredNonSpillCrestZMm).y - 2, role: 'note' as const,
+      value: `Lowest authored basin rim Z${containment.firstEscape.lowestAuthoredNonSpillCrestZMm} mm`,
+    }]),
+    ...containment.boundaries.flatMap(row => row.crestZMm === null ? [] : [{
+      kind: 'line' as const, id: `non-spill-${row.id}`, role: 'primary' as const,
+      a: point(row.fromXY[0], row.crestZMm), b: point(row.toXY[0], row.crestZMm),
+      metadata: { boundaryId: row.id, crestZMm: row.crestZMm, status: row.status },
+    }]),
   ]
   const drawing: DrawingSceneV2 = {
     viewId: 'RWT-E-GROUND-OUTFALL-SECTION', sourceId: portId,
-    title: 'East ground outfall · far-end water level',
-    description: 'Local section through the lined spill continuation showing the fixed bed and the source and trial water levels.',
-    widthMm: 24 + (schedule.end - schedule.start) / scaleDenominator,
-    heightMm: 30 + (top - schedule.endBed) / scaleDenominator,
-    scaleDenominator, primitives,
+    title: 'East ground outfall · low channel and three basin rim comparisons',
+    description: 'Projected east section: native low channel bed and water levels; separate high crest noted. Three basin rims only; complete directed containment remains unproved.',
+    widthMm: 24 + (schedule.end - start) / scaleDenominator,
+    heightMm: 42 + (top - schedule.endBed) / scaleDenominator,
+    scaleDenominator, primitives: [...primitives,
+      { kind: 'text', id: 'high-crest-key', x: 12, y: 27 + (top - schedule.endBed) / scaleDenominator, role: 'note',
+        value: `Separate high crest Z${schedule.crest}; low mouth Z${schedule.bed} mm.` },
+      { kind: 'text', id: 'rim-level-key', x: 12, y: 33 + (top - schedule.endBed) / scaleDenominator, role: 'note',
+        value: containment.boundaries.map(row => `${row.id}: ${row.crestZMm === null ? 'unknown' : row.crestZMm}`).join(' / ') + ' mm; allowance unqualified.' },
+    ],
   }
+  const planScale = 50
+  const planPoint = ([x, y]: Pair) => ({ x: 12 + (x - basinX) / planScale,
+    y: 12 + (basinY + basinDepth - y) / planScale })
+  const [cx, cy, cw, cd] = reference.receiving.east.blockedOutletSpill.requiredContinuation
+  const rectangle = (id: string, x: number, y: number, width: number, depth: number): DrawingSceneV2['primitives'] => [
+    { kind: 'rect', id, x: planPoint([x, y + depth]).x, y: planPoint([x, y + depth]).y,
+      width: width / planScale, height: depth / planScale, stroke: 'secondary',
+      metadata: { xMm: x, yMm: y, widthMm: width, depthMm: depth } },
+  ]
+  const planDrawing: DrawingSceneV2 = {
+    viewId: 'RWT-E-GROUND-CONTAINMENT-PLAN', sourceId: portId, title: 'East receiver · declared spill and non-spill edges',
+    description: 'Source-bound basin and continuation; authored rim levels are geometric comparisons, not accepted retaining works.',
+    widthMm: 24 + (Math.max(basinX + basinWidth, cx + cw) - basinX) / planScale,
+    heightMm: 48 + basinDepth / planScale, scaleDenominator: planScale,
+    primitives: [...rectangle('receiver', basinX, basinY, basinWidth, basinDepth), ...rectangle('continuation', cx, cy, cw, cd),
+      { kind: 'text', id: 'plan-dimensions', x: 12, y: 7, role: 'note',
+        value: `Basin ${basinWidth} x ${basinDepth}; continuation ${cw} mm` },
+      ...rectangle('normal-low-channel', schedule.start, schedule.low[0], schedule.end - schedule.start, schedule.low[1] - schedule.low[0]),
+      ...rectangle('fault-high-channel', schedule.start, schedule.high[0], schedule.end - schedule.start, schedule.high[1] - schedule.high[0]),
+      ...([
+        ['normal-low-mouth', containment.firstEscape.normalLowMouth],
+        ['blocked-low-mouth-high-crest', containment.firstEscape.blockedLowMouthHighCrest],
+      ] as const).map(([id, ends]) => ({ kind: 'line' as const, id, role: 'primary' as const,
+        a: planPoint([ends[0][0], ends[0][1]]), b: planPoint([ends[1][0], ends[1][1]]),
+        metadata: { crestZMm: ends[0][2], clearWidthMm: ends[1][1] - ends[0][1] } })),
+      ...containment.boundaries.map(row => ({ kind: 'line' as const, id: `non-spill-${row.id}`, role: 'primary' as const,
+        a: planPoint(row.fromXY), b: planPoint(row.toXY), metadata: { boundaryId: row.id,
+          crestZMm: row.crestZMm ?? undefined, status: row.status } })),
+      { kind: 'text', id: 'channel-key', x: 12, y: 20 + basinDepth / planScale, role: 'note',
+        value: `Low ${schedule.low[1] - schedule.low[0]} / high ${schedule.high[1] - schedule.high[0]} mm; divider ${schedule.low[0] - schedule.high[1]} mm.` },
+      { kind: 'text', id: 'plan-rim-key', x: 12, y: 26 + basinDepth / planScale, role: 'note',
+        value: containment.boundaries.map(row => `${row.id} ${row.crestZMm === null ? '?' : row.crestZMm}`).join(' / ') },
+      { kind: 'text', id: 'plan-scope-key', x: 12, y: 32 + basinDepth / planScale, role: 'note',
+        value: 'Three basin rims only; complete direction unproved.' },
+      { kind: 'text', id: 'boundary-coordinate-key', x: 12, y: 38 + basinDepth / planScale, role: 'note',
+        value: `West X${basinX}; mouths X${schedule.start}; boundary X${schedule.end} mm` },
+    ],
+  }
+  const hydraulicStatus = schedule.flows.every(row => row.ordinaryReserve > 0 && row.faultReserve > 0 && row.downstreamSeparation > 0)
+    ? 'within-receiving-sensitivity' as const : 'exceeds-receiving-sensitivity' as const
+  const comparisonStatus = hydraulicStatus === 'exceeds-receiving-sensitivity' || containment.status === 'rejected-non-spill-boundary'
+    ? 'rejected' as const : containment.status === 'withheld-unknown-level-or-allowance'
+      ? 'withheld' as const : 'within-declared-comparison' as const
   return { schema: 'rwt-east-ground-receiving-result/1' as const,
-    status: schedule.flows.every(row => row.ordinaryReserve > 0 && row.faultReserve > 0 && row.downstreamSeparation > 0)
-      ? 'within-receiving-sensitivity' : 'exceeds-receiving-sensitivity',
-    source, method: reference.method, schedule, drawing,
+    status: hydraulicStatus, hydraulicStatus, comparisonStatus, wholeRouteAdmission: 'withheld' as const,
+    source, method: reference.method, schedule, containment, drawing, planDrawing,
     diagnostics: [{ portId, code: 'SITE_AND_INSTALLED_ADMISSION_OUTSIDE_SCOPE',
-      message: 'Bounded subcritical level comparison. Survey, spill direction, actual losses and installed admission remain open.' }],
+      message: 'Bounded subcritical level comparison. Survey, spill direction, actual losses and installed admission remain open.' },
+      { portId, code: 'DIRECTED_SPILL_ADMISSION_WITHHELD',
+        message: 'Authored rim levels and an unqualified allowance cannot establish continuous retaining works, joins, erosion resistance or a lawful downstream destination.' },
+      { portId, code: 'FIRST_HARMFUL_WETTING_LEVEL_UNQUALIFIED',
+        message: 'The nominated spill edge and fault-water demand do not establish the first harmful fabric or threshold level.' },
+      { portId, code: 'WHOLE_ROUTE_AND_NORTH_BOUNDARY_UNCOMPUTED',
+        message: 'This local east comparison does not compute the north boundary, roof-to-court connection, divider/channel retaining sides, or their continuous wet joins. Full-route admission is withheld.' },
+      ...containment.boundaries.filter(row => row.status !== 'within-declared-geometry-comparison').map(row => ({
+        portId: row.id, code: row.status !== 'rejected-non-spill-boundary' ? 'NON_SPILL_BOUNDARY_INPUT_UNKNOWN'
+          : row.crestZMm! <= row.faultWaterZMm ? 'NON_SPILL_BOUNDARY_AT_OR_BELOW_FAULT_WATER' : 'DECLARED_NON_SPILL_ALLOWANCE_INSUFFICIENT',
+        message: `${row.id}: ${row.status}; use the source fault-water bound and a separately qualified allowance before admitting a direction.`,
+      })),
+    ],
   }
 }

@@ -1,6 +1,6 @@
 import { sha256SemanticFingerprint } from '../../core/identity.js'
 import { createLayoutFamilyScene, layoutFamilySource } from '../georgian/layout-family.js'
-import { candidatePlanMethod, createCandidatePlanScene } from './candidate-plan.js'
+import { candidatePlanMethod, createCandidatePlanScene, requirePlanScaleDenominator, type PlanScaleDenominator } from './candidate-plan.js'
 import { inspectNominalGeometry } from './nominal-geometry.js'
 import { resolveCurrentDesign, type CurrentDesignResolution } from './resolve.js'
 import type { StoreyId } from './snapshot.js'
@@ -21,7 +21,7 @@ function planDiagnostic(code: CompileDiagnostic['code'], message: string): Compi
 }
 
 
-function compileResolvedPlans(resolved: CurrentDesignResolution, source: { readonly id: string; readonly planDigest: string }) {
+function compileResolvedPlans(resolved: CurrentDesignResolution, source: { readonly id: string; readonly planDigest: string }, scaleDenominator: PlanScaleDenominator) {
   const schema = 'current-design-compile/1' as const
   const { diagnostics, ...nominalGeometry } = inspectNominalGeometry(resolved.design)
   const geometryDiagnostics = diagnostics.map(finding => ({ ...finding, domain: 'plans' as const,
@@ -31,13 +31,13 @@ function compileResolvedPlans(resolved: CurrentDesignResolution, source: { reado
       schema,
       status: 'CANDIDATE_NOMINAL_PLAN_ONLY' as const,
       source,
-      method: candidatePlanMethod,
+      method: { ...candidatePlanMethod, scaleDenominator },
       nominalDimensions: resolved.design.envelope,
       nominalGeometry,
       disciplineBindings: resolved.disciplineBindings,
       plans: {
-        GROUND: createCandidatePlanScene(resolved.design, 'GROUND'),
-        FIRST: createCandidatePlanScene(resolved.design, 'FIRST'),
+        GROUND: createCandidatePlanScene(resolved.design, 'GROUND', scaleDenominator),
+        FIRST: createCandidatePlanScene(resolved.design, 'FIRST', scaleDenominator),
       },
       diagnostics: [planDiagnostic('CANDIDATE_INTERPRETATION_LIMITS',
         'Schematic geometry only. Room labels, fittings, stairs, styled plates and technical discipline applicability are withheld.'), ...geometryDiagnostics],
@@ -48,13 +48,13 @@ function compileResolvedPlans(resolved: CurrentDesignResolution, source: { reado
     schema,
     status: 'NOMINAL_PLAN_ONLY' as const,
     source,
-    method: { id: layoutFamilySource.id, scaleDenominator: 100 },
+    method: { id: layoutFamilySource.id, scaleDenominator },
     nominalDimensions: resolved.design.envelope,
     nominalGeometry,
     disciplineBindings: resolved.disciplineBindings,
     plans: {
-      GROUND: createLayoutFamilyScene('GROUND', 100),
-      FIRST: createLayoutFamilyScene('FIRST', 100),
+      GROUND: createLayoutFamilyScene('GROUND', scaleDenominator),
+      FIRST: createLayoutFamilyScene('FIRST', scaleDenominator),
     },
     diagnostics: [planDiagnostic('TECHNICAL_OUTPUTS_OUTSIDE_SCOPE',
       'This plan method supplies nominal drawing geometry. Technical claims and publication acceptance require their own methods.'), ...geometryDiagnostics],
@@ -78,7 +78,8 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const { runSteelPrecastCase } = await import('./structural-steel-precast.js')
       return runSteelPrecastCase(resolved, input)
     },
-    plans: () => compileResolvedPlans(resolved, source),
+    plans: ({ scaleDenominator = 100 }: { readonly scaleDenominator?: PlanScaleDenominator } = {}) =>
+      compileResolvedPlans(resolved, source, requirePlanScaleDenominator(scaleDenominator)),
     structuralBridge: async (trialAxes?: readonly [number, number]) => {
       const { runStructuralBridge } = await import('./structural.js')
       return runStructuralBridge(resolved, trialAxes)
@@ -326,6 +327,16 @@ export function prepareCurrentDesignCompile(input: unknown) {
     inletCover: async (input: unknown, sources?: InletCoverSources) => {
       const { runInletCoverCase } = await import('./inlet-cover.js')
       return runInletCoverCase(resolved, input, sources)
+    },
+    readWindowReplacementCase: async () => {
+      const { readWindowReplacementCase } = await import('./assemblies/renewable-openings.js')
+      return readWindowReplacementCase(resolved)
+    },
+    windowReplacement: async (input: unknown) => {
+      const { compileWindowReplacement } = await import('./assemblies/renewable-openings.js')
+      const { drawWindowReplacement } = await import('./assemblies/renewable-opening-views.js')
+      const result = compileWindowReplacement(resolved, input)
+      return { ...result, drawings: drawWindowReplacement(result) }
     },
     renewableOpenings: async (widthCase?: unknown) => {
       const [{ compileRenewableOpenings }, { drawStudyJambScreen }] = await Promise.all([

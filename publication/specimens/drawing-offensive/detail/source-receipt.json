@@ -1,0 +1,153 @@
+{
+  "baseline": "fd28d0c56b6627352e990ebddee0397fd8c913f3",
+  "source": "occupied SW200; not nominal book plan",
+  "inputs": {
+    "project/ccr/studies/working-house-comparison.json": "0376a42479dccf496e3fd08661b25a4efb6dbbf52f4689e22f6389eccd25d4dc",
+    "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "efe5e099c8c179c218e6228e51578e68c77037850130dde9a13bab4e1f1ae588",
+    "compiler/reference-house/current-design/assemblies/study-wall-transition.ts": "7588bf25adb563f125e952b5cae273e75d3aab8f5db0af89fc3fc829d4a70b67",
+    "project/ias/crafted-room-kit-result.md": "a0f78ab8f06db20e51b7448900ffbacfa46d93de80c3f858d85c1b762e8c3b6d",
+    "project/ias/crafted-study-wall-transition.md": "66ad95917431f3bdfba3d5194a754c3572030d93c8dc7bd93947de36ed7c8d5a"
+  },
+  "selectedFace": {
+    "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+    "box": [
+      1339.5,
+      150,
+      1550,
+      900
+    ],
+    "faceBox": [
+      1341,
+      151.5,
+      1548.5,
+      880
+    ],
+    "sizeMm": [
+      207.5,
+      728.5
+    ],
+    "movingKg": 1.03169259375,
+    "family": "gravity-hung-cassette",
+    "releaseMm": 10,
+    "roomwardDrawMm": 40,
+    "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+    "independentOfAdjacentPanels": true,
+    "supports": {
+      "method": "two-independent-hard-lands",
+      "capacity": "unqualified",
+      "totalGravityN": 10.120904344687501,
+      "oneLandLossN": 10.120904344687501
+    },
+    "evidence": "candidate-unqualified"
+  },
+  "currentSchedule": {
+    "wallCount": 12,
+    "movingFaceCount": 99,
+    "hungFaces": 92,
+    "screwedEdgeFaces": 7,
+    "floorLevelTrimCount": 30,
+    "completeFaceMassKg": 163.5358196062499,
+    "maximumFaceMassKg": 5.026691840625,
+    "fixedProtectiveReturns": [
+      "GROUND/south-window-0",
+      "GROUND/south-window-1",
+      "GROUND/west-window-0",
+      "HAD/protectedRoute/STUDY",
+      "GROUND/G-STUDY/structural-return/sw-west-toe",
+      "GROUND/G-STUDY/structural-return/sw-south-toe"
+    ]
+  },
+  "currentRelease": {
+    "cornerStopMm": 50,
+    "jointMm": 3,
+    "bottomMm": 150,
+    "topMm": 2970,
+    "timberRowsMm": [
+      150,
+      900,
+      2730,
+      2970
+    ],
+    "tileRowMaximumMm": 450,
+    "releasePocketMm": 20,
+    "settingMm": 5,
+    "releaseMm": 10,
+    "roomwardDrawMm": 40,
+    "maximumMovingDepthMm": 10.5,
+    "maximumModuleKg": 10,
+    "trimMaximumLengthMm": 600,
+    "oakKgPerM3": 650,
+    "porcelainKgPerM3": 2400,
+    "steelKgPerM3": 7850,
+    "beddingKgPerM3": 2700
+  },
+  "currentTransition": {
+    "moduleXZMm": [
+      2675,
+      1280,
+      3125,
+      1730
+    ],
+    "rails": {
+      "zMm": 1700,
+      "hardLandXMm": [
+        2700,
+        3100
+      ]
+    },
+    "jambStopsXMm": [
+      [
+        2600,
+        2650
+      ],
+      [
+        3350,
+        3400
+      ]
+    ],
+    "fixedLapXMm": [
+      2620,
+      2650
+    ],
+    "grilleXZMm": [
+      2826.5,
+      1773.58,
+      3263.5,
+      2304.58
+    ],
+    "unchangedRoomFaceYMm": 429.5,
+    "coreFaceYMm": 402.5,
+    "verticalReleaseMm": 10,
+    "minimumVerticalReserveToG1Mm": 33.57999999999993,
+    "translatedUp200MmIntersectsG1": true,
+    "ceilingZMm": 3100,
+    "cornicePocketMm": 30,
+    "cornicePocketAfterSettingMm": 25,
+    "retainedHalfHeadInwardDrawMm": 250,
+    "retainedHalfHeadPocketReserveMm": 2,
+    "doorFinishYMm": 3150.5,
+    "doorHistoricBodyMarginMm": 1.9348531434153386,
+    "retainedSkirtingEndPiecesXMm": [
+      [
+        1225,
+        1345
+      ],
+      [
+        2255,
+        2375
+      ]
+    ],
+    "retainedSkirtingFirstDrawMm": 22
+  },
+  "claims": {
+    "development": true,
+    "ownerApproval": false,
+    "hardwareQualified": false,
+    "physicalPrint": false
+  },
+  "dispositions": {
+    "oldHeadPocket": "REJECT for local cassette operation; historical 30/25mm preserved only as baseline",
+    "literalHookProfile": "REJECT: allocated6.35mm rail does not specify cross-section",
+    "fixedWainscot": "KEEP as conventional comparator"
+  }
+}
