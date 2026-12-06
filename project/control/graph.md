@@ -15,6 +15,7 @@ flowchart LR
   subgraph g_SHARED["Shared integration gates"]
     direction TB
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
+    n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>READY</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
@@ -197,6 +198,7 @@ flowchart LR
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
   class n_CCR_CURRENT_RELEASE blocked;
+  class n_HAD_STAIR_ROUTE ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -281,6 +283,7 @@ flowchart LR
   subgraph g_PCO["PCO"]
     direction TB
     n_PCO_EXECUTABLE_DESIGN["PCO-EXECUTABLE-DESIGN<br/>Require executable design, early current-house integration and an editor-ready model contract<br/><b>DONE</b>"]
+    n_PCO_STAIR_ROUTE["PCO-STAIR-ROUTE<br/>Register the owner-directed source-bound stair route successor<br/><b>DONE</b>"]
     n_PCO_PRESITE_EDITION["PCO-PRESITE-EDITION<br/>Register a bounded pre-site edition finish track<br/><b>DONE</b>"]
     n_PCO_CURRENT_GALLERY["PCO-CURRENT-GALLERY<br/>Register the current compiler cutover for the public drawing gallery<br/><b>DONE</b>"]
     n_PCO_LOCAL_OPENING["PCO-LOCAL-OPENING<br/>Register the source-bound local opening comparison for owner review<br/><b>DONE</b>"]
@@ -324,6 +327,7 @@ flowchart LR
     n_CCR_EDIT_CONTRACT["CCR-EDIT-CONTRACT<br/>Prove serialisable semantic edits reversal and revision-bound compiler responses<br/><b>DONE</b>"]
     n_CCR_CURRENT_GALLERY["CCR-CURRENT-GALLERY<br/>Route public floor plans and occupied service drawings through the current compiler<br/><b>DONE</b>"]
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
+    n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>READY</b>"]
     n_TRIAD_IFACE_FREEZE["TRIAD-IFACE-FREEZE<br/>Shared IAS/OAS/HAD interface freeze<br/><b>DONE</b>"]
     n_IAS_OAS_JUNCTION["IAS-OAS-JUNCTION<br/>Interior-system to opening-assembly junction reconciliation<br/><b>DONE</b>"]
     n_IAS_HAD_JUNCTION["IAS-HAD-JUNCTION<br/>Interior-system to architectural-expression reconciliation<br/><b>DONE</b>"]
@@ -551,6 +555,7 @@ flowchart LR
   n_ADE_SCHEDULES --> n_CCR_CURRENT_RELEASE
   n_ADE_EVIDENCE --> n_CCR_CURRENT_RELEASE
   n_CCR_CHANGE_PROOF --> n_ADE_BROWSER_EDITOR
+  n_PCO_PRESITE_EDITION --> n_PCO_STAIR_ROUTE
   n_PCO_CURRENT_GALLERY --> n_PCO_PRESITE_EDITION
   n_PCO_REVIEW_POLICY --> n_PCO_PRESITE_EDITION
   n_PCO_EXECUTABLE_DESIGN --> n_PCO_CURRENT_GALLERY
@@ -584,6 +589,9 @@ flowchart LR
   n_PCO_DISPATCH --> n_PCO_APPLICABILITY
   n_HRS_BASELINE --> n_PCO_APPLICABILITY
   n_PCO_DISPATCH --> n_PCO_SWARM
+  n_PCO_STAIR_ROUTE --> n_HAD_STAIR_ROUTE
+  n_HAD_PRESITE_REFERENCE --> n_HAD_STAIR_ROUTE
+  n_CCR_PRESITE_HANDOFF --> n_HAD_STAIR_ROUTE
   n_PCO_PRESITE_EDITION --> n_HAD_PRESITE_REFERENCE
   n_HRS_BASELINE --> n_HAD_PRESITE_REFERENCE
   n_HAD_03 --> n_HAD_PRESITE_REFERENCE
@@ -953,6 +961,7 @@ flowchart LR
   class n_CCR_CURRENT_GALLERY done;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_ADE_BROWSER_EDITOR done;
+  class n_PCO_STAIR_ROUTE done;
   class n_PCO_PRESITE_EDITION done;
   class n_PCO_CURRENT_GALLERY done;
   class n_PCO_LOCAL_OPENING done;
@@ -984,6 +993,7 @@ flowchart LR
   class n_PCO_DISPATCH done;
   class n_PCO_APPLICABILITY done;
   class n_PCO_SWARM done;
+  class n_HAD_STAIR_ROUTE ready;
   class n_HAD_PRESITE_REFERENCE done;
   class n_BSR_ROOT done;
   class n_IAS_00 done;
