@@ -49,3 +49,16 @@ Focused regression, existing edit and draft checks: 17 passed. TypeScript passed
 The accepted native bundle remains nominal plan geometry plus **separately bound** occupied-service/water comparisons, with `STAIR_PLAN_SOURCE_SPLIT`; it is not a joined model. Forked candidates compile nominal plans and withdraw those technical bindings. Section sill/head, actual doorsets, aperture-room adjacency, room-use, clear-ceiling operations and technical consequences of arbitrary plan edits remain outside this admitted boundary. No physical trial, anchor, real outfall, statutory approval or aesthetic judgement is renewed.
 
 `CCR-MUTATION-AUDIT` was reserved through the canonical CAS store before source edits. Because existing edit/change packets were complete, its owner-directed bootstrap definition is committed here rather than reopening another worker's scope. Publication requires fresh lease/head/base preflight and exact-head health. Cleanup and final merged/candidate state are reported in the PR/chat; no edition PDF is rebuilt or released by this audit.
+
+## Directed integration recovery — 6 December 2026
+
+The original PR #1679 head `80bfead2600da31ffbb1eb8053d12304699dc265`
+passed its substantive hosted native/publication/editor checks, but later full
+health and preflight correctly refused released generation1 ownership. The
+owner's continuation reopens unfinished integration under the same canonical
+node, with normal `acquireClaimFromStore` and exact connector CAS/readback.
+Generation2 uses a new recovery branch; the predecessor branch is preserved.
+Current-main harness integration passes all nine mutation/composition tests.
+The imported saved document and computed lighting receipts are byte-identical
+to the predecessor. No authored design, stage or physical evidence was changed
+by recovery. Fresh exact-head CI and publication preflight remain required.
