@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4dcda0de-dee4-4c02-bb65-96e64de0d613",
   "holder": {
     "kind": "chatgpt",
     "label": "door-staging-landing-recovery"
   },
   "claimedAt": "2026-12-06T15:24:33.826Z",
-  "heartbeatAt": "2026-12-06T16:59:03.771Z",
-  "expiresAt": "2026-12-06T17:44:03.771Z",
+  "heartbeatAt": "2026-12-06T17:00:29.042Z",
+  "expiresAt": "2026-12-06T17:00:29.042Z",
   "checkpoint": {
     "evidence": "PR1687 merged f0008146d485833536d2014945af2f0b7f4e24a5 after all12 exact-head checks green and fresh canonical preflight16:57:38. Actual merged treebcad99ab06fda79fdfaf7eb04664825c899f0488 equals validated candidate; postmerge door+composition5/5 pass. Accepted design, original editor implementations, publication sources and public deployment routing unchanged.",
     "next": "Retain started comparison status for future private candidate review/upstream section and engineering support. No public launch or owner design acceptance. Source integration complete; release execution lease for handoff."
@@ -37,5 +37,7 @@
       "next": "Owner review private candidate. Exact-head repository-wide CI remains held before any future integration; no merge authorised by this handoff."
     }
   },
-  "pr": 1687
+  "pr": 1687,
+  "releasedAt": "2026-12-06T17:00:29.042Z",
+  "releaseReason": "handoff"
 }
