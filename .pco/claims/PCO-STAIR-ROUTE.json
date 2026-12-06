@@ -9,11 +9,14 @@
     "label": "Stair route registration commander"
   },
   "claimedAt": "2026-12-06T11:02:29.042Z",
-  "heartbeatAt": "2026-12-06T11:02:29.042Z",
-  "expiresAt": "2026-12-06T11:47:29.042Z",
+  "heartbeatAt": "2026-12-06T11:35:30.073Z",
+  "expiresAt": "2026-12-06T12:20:30.073Z",
   "checkpoint": {
-    "evidence": "Issue #1673 exceptional registry-only bootstrap, baseline fd28d0c56b6627352e990ebddee0397fd8c913f3",
-    "next": "Register bounded HAD/CCR stair route then release registry lease; no feature writes"
+    "evidence": "PR #1675 exact head 5008b7d15fa67e904aea79bad1ae6509e9c09ff0; 177 control tests; 4/5 hosted checks green",
+    "next": "Await full repository health; fresh publication preflight; integrate registration only and release bootstrap",
+    "blocker": "Exact-head full health still running; no feature ownership yet"
   },
-  "branch": "work/stair-route-registration-20261206"
+  "branch": "work/stair-route-registration-20261206",
+  "pr": 1675
 }
+
