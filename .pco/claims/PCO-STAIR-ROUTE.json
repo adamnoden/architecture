@@ -9,10 +9,10 @@
     "label": "stair-registration-recovery"
   },
   "claimedAt": "2026-12-06T15:22:26.325Z",
-  "heartbeatAt": "2026-12-06T16:28:54.393Z",
-  "expiresAt": "2026-12-06T18:28:54.393Z",
+  "heartbeatAt": "2026-12-06T16:59:59.780Z",
+  "expiresAt": "2026-12-06T18:59:59.780Z",
   "checkpoint": {
-    "evidence": "Recovery PR #1686 exact bad0bc34b76bc034c775a745e6611bed66554b6b;189 control tests pass;194-node graph validates;4 substantiveCI jobs green; full repository health still running",
+    "evidence": "Recovery PR #1686 exact 3d3c01f8ef42e230c7ef4eac4df43affd8aa34d4;189 control tests pass;195-node graph validates; repository integrity passes; Door main f0008146 merged; fresh exact-headCI required",
     "next": "Wait fullhealth; fresh canonical preflight; expected-headmerge registration; immediately release and verify main"
   },
   "branch": "work/stair-registration-recovery-20261206",
