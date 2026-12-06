@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PLT-PLAN-EXEMPLAR",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "59c31157-4a25-4a82-a21b-6eee687f599a",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "plan_writer"
+  },
+  "claimedAt": "2026-12-06T11:07:20.699Z",
+  "heartbeatAt": "2026-12-06T11:07:20.699Z",
+  "expiresAt": "2026-12-06T11:52:20.699Z",
+  "checkpoint": {
+    "evidence": "Issue #1677; exceptional owner-directed new-node bootstrap; main fd28d0c56b6627352e990ebddee0397fd8c913f3",
+    "next": "Finish isolated candidate tests; publish one unmerged draft then release handoff"
+  },
+  "branch": "work/drawing-offensive-plan-20261206",
+  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release."
+}
