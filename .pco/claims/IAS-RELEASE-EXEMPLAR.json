@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "IAS-RELEASE-EXEMPLAR",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "cf957d1a-8cbb-4598-9ac4-9cfdeb2fe7fe",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "detail_writer"
+  },
+  "claimedAt": "2026-12-06T11:09:45.797Z",
+  "heartbeatAt": "2026-12-06T11:09:45.797Z",
+  "expiresAt": "2026-12-06T11:54:45.797Z",
+  "checkpoint": {
+    "evidence": "Issue #1677; exceptional owner-directed new-node bootstrap; main fd28d0c56b6627352e990ebddee0397fd8c913f3",
+    "next": "Finish isolated candidate tests; publish one unmerged draft then release handoff"
+  },
+  "branch": "work/drawing-offensive-detail-20261206",
+  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release."
+}
