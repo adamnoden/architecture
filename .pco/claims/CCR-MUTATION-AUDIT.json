@@ -9,14 +9,14 @@
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T15:23:04.070Z",
-  "heartbeatAt": "2026-12-06T15:23:04.070Z",
-  "expiresAt": "2026-12-06T18:23:04.070Z",
+  "heartbeatAt": "2026-12-06T15:27:06.414Z",
+  "expiresAt": "2026-12-06T18:27:06.414Z",
   "checkpoint": {
-    "evidence": "Owner ZERG continuation; predecessor released gen1; unfinished source-binding/CI integration",
-    "next": "Refresh normal compiler bindings only, prove authored design/stages unchanged, rerun both consumers and exact-head CI"
+    "evidence": "PR1689 head5112af2e1103be833c6c64206887f9e777871577; mutation+composition9/9, TypeScript pass",
+    "next": "Observe exact-head health, fresh publication preflight and merge; preserve source scope"
   },
   "branch": "work/recover-ccr-mutation-20261206",
-  "pr": 1679,
+  "pr": 1689,
   "note": "Exceptional absent-main recovery of same owner-directed bootstrap ID; candidate complete marker not accepted on main. Explicit started recovery scope; normal acquireClaimFromStore CAS, no force or dispatcher changes.",
   "predecessor": {
     "leaseId": "c88f42c0-9d7a-4198-b1b9-ec3bfbd23efe",
