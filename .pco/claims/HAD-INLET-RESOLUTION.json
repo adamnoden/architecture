@@ -9,11 +9,11 @@
     "label": "plant-landing-recovery"
   },
   "claimedAt": "2026-12-06T15:24:49.757Z",
-  "heartbeatAt": "2026-12-06T15:24:49.757Z",
-  "expiresAt": "2026-12-06T16:09:49.757Z",
+  "heartbeatAt": "2026-12-06T15:26:59.369Z",
+  "expiresAt": "2026-12-06T17:26:59.369Z",
   "checkpoint": {
-    "evidence": "Recover #1681 exact7c0063f0 after main harness de5ebfb2; retain physical handling HOLD",
-    "next": "Rebase bounded comparison, coordinate shared-record refresh, fresh exact CI and publication preflight"
+    "evidence": "Recovery PR #1688 exactccbac84d tree86a25480e; original plant comparison preserved; focused composition/source inventory pass",
+    "next": "Keep ownership through exact CI; serial shared-record rebase after compiler/drainage; publication preflight then merge or specific blocker"
   },
   "branch": "work/plant-landing-recovery-20261206",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Draft PR 1681 exact 7c0063f0. Current/wider/failing ordinary CLI and body containment challenges pass; typecheck, integrity, discovery, 13 source/consumer tests pass. Two dependent native lighting receipts recomputed: only savedDocumentDigest differs, all results and SVGs unchanged. Full local health stops at denied tsx IPC; exact-head hosted validation pending. Physical operation held before installed-to-rolling support.",
       "next": "Handoff draft without merge. Preserve 18-file result, exact replay inputs and annotated plan/section; inspect exact-head hosted CI before any integration. Close factory/capture/release/crew/threshold/receiver evidence before adoption."
     }
-  }
+  },
+  "pr": 1688
 }
