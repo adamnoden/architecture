@@ -106,3 +106,36 @@ Local verification on the final implementation:3 saved-document/CLI/stale/applic
 Canonical `npm run check` was attempted. It passed typecheck and189 control tests, then the `tsx` executable hit local IPC `EPERM`. Direct `node --import tsx scripts/validate-repository.ts` passed. An overlapping full engineering/native structural test attempt was killed by resource pressure; the added redundant heavy structural test was removed without weakening any pre-existing check, and the bounded water suite passed sequentially. Exact-head hosted full health remains required before merge. This handoff is a scoped draft, with the actual test/runtime boundary visible.
 
 The roof, stair, Study and delivered reading PDF are untouched. No structural design or real site is adopted. The directed comparison is complete as a draft decision/evidence package; roof/water assembly selection and construction admission remain unearned.
+
+## Directed integration recovery — 6 December 2026
+
+The predecessor #1683 head `f6f8c286ed811e2124406bf516451a0ea3fbca51`
+left the shared working-house document's implementation bindings stale. The
+same file SHA256 `ae01be06cfd02b7a7638ecf364388278d76d49819ac6ddae56b8fd5a1c034a9e`
+independently failed both `crafted-study-eye-level.mjs --check` and the ordinary
+`compile-current-design.ts --bundle` consumer. Recovery uses
+`readEngineeringDocument(original.design)` through the existing compiler and
+copies **only its bindings** into the reviewed saved comparison. Authored
+`{design,stages}` canonical SHA256 remains
+`b6a2974da201194d5ddd791f1d1301473e7ced2e4299bca02ca8ab44c9dbf182`
+before and after; authored-default values remain unchanged.
+
+After the exact saved-document watch is reconciled, the same crafted consumer
+verifies and the same ordinary bundle command exits0 without stale-binding
+refusal. This executor lacks `skfem`; its finite structural subresult explicitly
+retains that runtime limitation, so this local run does not claim the hosted
+finite proof. The eight receiving/intake saved-document tests pass, including
+current/plausible/adverse and stale-source controls. Full exact-head hosted
+health and specialist proofs remain required before publication.
+
+Both dependent first-lighting producers were run with `--write` after reviewing
+applicability. Their complete JSON objects are identical to their predecessors
+except `source.savedDocumentDigest` (now
+`92d19801a1330efc94177e4e7c6024c9f7640c340c24d292243a78eaf11e1ba6`).
+No numeric result, geometry, status, physical evidence or acceptance statement
+changed. The canonical source account reports no findings.
+
+Normal canonical CAS recovery owns the same RWT-FAILURE-REPLAY key at
+generation2 on a new branch; predecessor branch and PR remain provenance.
+No force, dispatcher-policy change, accepted design or released PDF change is
+part of this recovery. Source records have one integrator across the queue.
