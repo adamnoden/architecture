@@ -9,10 +9,10 @@
     "label": "door-staging-landing-recovery"
   },
   "claimedAt": "2026-12-06T15:24:33.826Z",
-  "heartbeatAt": "2026-12-06T15:45:05.318Z",
-  "expiresAt": "2026-12-06T17:45:05.318Z",
+  "heartbeatAt": "2026-12-06T15:55:48.027Z",
+  "expiresAt": "2026-12-06T17:55:48.027Z",
   "checkpoint": {
-    "evidence": "Recovery PR #1687 exact32e038da61a31fe21486ceb9f45c99ec53371078, treebcad99ab06fda79fdfaf7eb04664825c899f0488; ordinary source replays2/2 and production build pass; fresh hosted Family Bath staged workflow, native evidence/adapters, finite joint/editor, publication and scope passed; full health passed packet ownership and homepage review and is executing canonical suite. Predecessor1682 closed superseded with branch preserved. Separate Pages routing excludes staged workflow; no public launch.",
+    "evidence": "Recovery PR #1687 exact32e038da61a31fe21486ceb9f45c99ec53371078, treebcad99ab06fda79fdfaf7eb04664825c899f0488; ordinary source replays2/2 and production build pass; fresh hosted Family Bath staged workflow, native evidence/adapters, finite joint/editor, ground/editor, publication, generic editor, steel editor and scope passed; full health passed packet ownership and homepage review and is executing canonical suite. Predecessor1682 closed superseded with branch preserved. Separate Pages routing excludes staged workflow; no public launch.",
     "next": "Inspect fresh exact-head CI, retain ownership through canonical preflight and merge if gates clear.",
     "blocker": "Fresh CI in progress"
   },
