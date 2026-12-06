@@ -9,8 +9,8 @@
     "label": "stair-registration-recovery"
   },
   "claimedAt": "2026-12-06T15:22:26.325Z",
-  "heartbeatAt": "2026-12-06T15:24:52.844Z",
-  "expiresAt": "2026-12-06T17:24:52.844Z",
+  "heartbeatAt": "2026-12-06T15:37:33.113Z",
+  "expiresAt": "2026-12-06T17:37:33.113Z",
   "checkpoint": {
     "evidence": "Recovery PR #1686 exact bad0bc34b76bc034c775a745e6611bed66554b6b;189 control tests pass;194-node graph validates;5 freshCI jobs running",
     "next": "Observe five exact-headCI jobs, canonical preflight, expected-head merge registration only"
