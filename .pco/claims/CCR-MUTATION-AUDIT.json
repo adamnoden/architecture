@@ -9,11 +9,11 @@
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T15:23:04.070Z",
-  "heartbeatAt": "2026-12-06T17:04:12.225Z",
-  "expiresAt": "2026-12-06T20:04:12.225Z",
+  "heartbeatAt": "2026-12-06T18:51:12.515Z",
+  "expiresAt": "2026-12-06T22:51:12.515Z",
   "checkpoint": {
-    "evidence": "Accepted Door main f0008146 incorporated at actual19d65a9d/treeebb723f9; commander-reviewed tracked CCRcomplete-to-started reflects unfinished never-landed integration; ordinary9mutation/composition tests TypeScript STR Study sourceaudit and actual199nodegraph pass; shared receipts unchanged",
-    "next": "Retain same CCRbranch/PR ownership through fresh exact-head CI and post-RWT-main reproof; joint1689 remains draftHOLD while independently owned1691 lands"
+    "evidence": "Actual published 44025872 tree3b3dc8f contains accepted main861227cf; actual CCR node started with unchanged ID/dependencies/policy; nine focused tests, TypeScript, normal STR/projection/source audit and 201-node validation pass; shared inputs/receipts exact; RWT and WC pin holds remain explicit",
+    "next": "Keep same CCR branch/PR ownership through current-head CI and accepted-RWT-main reproof; draft HOLD until independent RWT lands and canonical STR reacquisition permits branch-specific WC repair; merge only after coordinator lock"
   },
   "branch": "work/recover-ccr-mutation-20261206",
   "pr": 1689,
