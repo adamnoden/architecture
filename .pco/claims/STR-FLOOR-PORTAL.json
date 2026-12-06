@@ -1,42 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 85,
-  "state": "released",
-  "leaseId": "7ac35328-c704-427b-8ffa-0fb7f1fbc252",
+  "generation": 86,
+  "state": "claimed",
+  "leaseId": "405953ab-a546-45d5-b7f2-321a9e988eee",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg STR Formed-WC GPT-6.2 Sol"
+    "label": "shared-records-integration-20261206"
   },
-  "claimedAt": "2026-12-04T13:42:49.317Z",
-  "heartbeatAt": "2026-12-04T15:52:52.558Z",
-  "expiresAt": "2026-12-04T15:52:52.558Z",
+  "claimedAt": "2026-12-06T17:41:02.423Z",
+  "heartbeatAt": "2026-12-06T17:41:02.423Z",
+  "expiresAt": "2026-12-06T21:41:02.423Z",
   "checkpoint": {
-    "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
-    "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
+    "evidence": "Owner-directed bounded digital WC consumer provenance repair only; exact8a failed stale STR east-ns fullbyte pin; independent old/current JSONdiff only2sourceidentityleaves; original5geometricnegativecases reproduce; no physicalevidence or structuraldesign change",
+    "next": "Rebind ONLY WC artifacts.str fullblob pin to reviewed standaloneSTRreceipt; compare normalstdout exceptsourceGitBlobs; preserve allguards; full existingSTRchecks and fresh1691CI/preflight"
   },
-  "branch": "work/zerg-str-formed-wc-witness-20261204",
+  "branch": "work/recover-rwt-failure-20261206",
+  "pr": 1691,
   "predecessor": {
-    "leaseId": "3153e8fd-5e53-45f1-ab39-e6a26c883400",
-    "generation": 84,
-    "branch": "work/zerg-str-erection-editor-20261204",
-    "pr": 1662,
+    "leaseId": "7ac35328-c704-427b-8ffa-0fb7f1fbc252",
+    "generation": 85,
+    "branch": "work/zerg-str-formed-wc-witness-20261204",
+    "pr": 1663,
     "checkpoint": {
-      "evidence": "Published exact PR 1662 14cb1f06/tree c3bfd344 on actual merged main1b3029a8, seven STR plus four independently sharded HAD cases pass, Vite current/stale panel, build, type/discovery, projection/IAS freshness and audit pass, no local Chromium claim.",
-      "next": "Verify every applicable exact hosted check including real Chromium, fresh official merge-check against actual main, then expected-head integrate and verify exact landed tree before native handoff release. No design adoption."
+      "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
+      "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
     }
   },
   "recoverySource": {
-    "leaseId": "3153e8fd-5e53-45f1-ab39-e6a26c883400",
-    "generation": 84,
-    "branch": "work/zerg-str-erection-editor-20261204",
-    "pr": 1662,
+    "leaseId": "7ac35328-c704-427b-8ffa-0fb7f1fbc252",
+    "generation": 85,
+    "branch": "work/zerg-str-formed-wc-witness-20261204",
+    "pr": 1663,
     "checkpoint": {
-      "evidence": "Published exact PR 1662 14cb1f06/tree c3bfd344 on actual merged main1b3029a8, seven STR plus four independently sharded HAD cases pass, Vite current/stale panel, build, type/discovery, projection/IAS freshness and audit pass, no local Chromium claim.",
-      "next": "Verify every applicable exact hosted check including real Chromium, fresh official merge-check against actual main, then expected-head integrate and verify exact landed tree before native handoff release. No design adoption."
+      "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
+      "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
     }
-  },
-  "pr": 1663,
-  "releasedAt": "2026-12-04T15:52:52.558Z",
-  "releaseReason": "handoff"
+  }
 }
