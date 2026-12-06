@@ -1546,6 +1546,30 @@
         "node --import tsx project/str/studies/steel-precast-comparison.ts --check",
         "node --import tsx --test compiler/reference-house/current-design-upper-envelope-core.test.ts"
       ]
+    },
+    {
+      "id": "oas-window-replacement",
+      "state": "candidate-interface",
+      "authority": "Source-bound occupied opening and authored conventional-frame replacement geometry only. No installed product, material, fixing capacity, weather performance or safe handling acceptance.",
+      "decisions": [],
+      "authorRoots": [
+        "compiler/reference-house/current-design/assemblies/window-replacement-kernel.ts",
+        "compiler/reference-house/current-design/assemblies/renewable-openings.ts",
+        "compiler/reference-house/current-design/assemblies/renewable-opening-views.ts"
+      ],
+      "authoredInputs": [
+        "project/oas/studies/window-replacement-case.json"
+      ],
+      "inputReceipts": [],
+      "receipts": [],
+      "consumers": [
+        "compiler/reference-house/current-design/compile.ts",
+        "scripts/compile-current-design.ts",
+        "compiler/reference-house/current-design-window-replacement.test.ts"
+      ],
+      "producerChecks": [
+        "node --import tsx --test compiler/reference-house/current-design-window-replacement.test.ts"
+      ]
     }
   ],
   "receiptEdges": [
@@ -3312,7 +3336,7 @@
     "compiler/reference-house/current-design/inlet-fixed-entry.ts": "9ad3f449b36d8770ac1a1bfe167210fbca7581bf",
     "compiler/reference-house/current-design/inlet-fixed-case.ts": "6a6670cf3dab365e41b4bf5e7c4a82ee2a0cd82f",
     "compiler/reference-house/current-design/inlet-fixed-operating.ts": "8d2a9e0132d300e697cff2661f01222a7b661b45",
-    "compiler/reference-house/current-design/compile.ts": "c66688d17466b9d06303362c97aa48b4753c2419",
+    "compiler/reference-house/current-design/compile.ts": "af54f6c82e0694aa3304aea59123540b3beb4622",
     "project/mat/envelope-ground-boundary.md": "7aae65350ded7bff6e21c4425153af3cdaec41d2",
     "project/owner-house-charter.md": "f62e5df863f65468913b509e0c16eeecdb88f7ff",
     "project/mat/studies/conventional-ground-junction.json": "5d899197848d0f951d8ff4573983aff81d4fd32f",
@@ -3372,7 +3396,7 @@
     "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
     "compiler/reference-house/current-design/inlet-fixed-shared-service-frame.ts": "43a0ff67f3a38aa1f050859c893efbb8f5087f32",
     "project/had/fixed-inlet-shared-service-frame-development.md": "6b52562f403e1b2c2c8df405c0471408f0952feb",
-    "scripts/compile-current-design.ts": "0a3d7c9691981e110e0676a167fc184a0f4454e0",
+    "scripts/compile-current-design.ts": "f8441a164ad1a5e260a5d71cd445d64ddccc168c",
     "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
     "project/str/vertical-rc-floor-gravity-result.md": "0e1e13b47a082c77ebc9d652b54b5b10a36b814d",
     "project/str/studies/vertical-rc-floor-proof.json": "55d3f2ddae0c23fd04524b41988fa0a13f9d9869",
@@ -3867,6 +3891,11 @@
     "compiler/reference-house/current-design-inlet-plant-G-coupled-replay.test.ts": "8866cba1bc69a6f23231ba5cc0df24e6cff105f0",
     "project/ias/studies/first-lighting-lining-reserve-inputs.json": "726da0f82127afd0718516626e76c553a785f3c6",
     "compiler/reference-house/current-design/inlet-plant-release-paths.ts": "56536fc95969cd0d87d3d618afb16f28bdbf687d",
-    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e"
+    "compiler/reference-house/current-design-inlet-plant-release-paths.test.ts": "ba6b444056b8afda7282b1d5311e4fd7f607482e",
+    "compiler/reference-house/current-design-window-replacement.test.ts": "1c8ddfe718fc0c87c9b66a68774061ad12a45728",
+    "compiler/reference-house/current-design/assemblies/renewable-opening-views.ts": "ff0fcbbecbd5a60783602403ad177a4e00aef7c1",
+    "compiler/reference-house/current-design/assemblies/renewable-openings.ts": "59df47fe0935fa28f3cef1b8ce4931deb41b5981",
+    "compiler/reference-house/current-design/assemblies/window-replacement-kernel.ts": "487e0bb48498ab1f37a3a1d7cf6f53d29597ef7b",
+    "project/oas/studies/window-replacement-case.json": "077a2ee10fc40bd760595296832a8b41890a2b13"
   }
 }

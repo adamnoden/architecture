@@ -11,6 +11,10 @@ type TrialMode = {
   readonly run: (compile: Compile, value: unknown) => Promise<unknown>
 }
 const trialModes: Readonly<Record<string, TrialMode>> = {
+  '--window-replacement': {
+    schema: 'oas-window-replacement-request/1', key: 'replacement', name: 'window replacement',
+    run: (compile, value) => compile.windowReplacement(value),
+  },
   '--steel-precast': {
     schema: 'str-steel-precast-request/1', key: 'comparison', name: 'ordinary steel and precast',
     run: (compile, value) => compile.steelPrecastCase(value),
@@ -159,7 +163,7 @@ async function runGroundedServiceFloor(input: unknown, readCase: boolean) {
 
 const args = process.argv.slice(2)
 const modes = [
-  '--read-steel-precast', '--read-steel-precast-document',
+  '--read-window-replacement', '--read-steel-precast', '--read-steel-precast-document',
   '--occupied-services', '--occupied-service-drawings', '--selected-water-event', '--structural-bridge', '--structural-actions',
   '--read-plant-carrier', '--bundle', '--read-engineering', '--read-study-lighting', '--read-study-lighting-lining', '--read-retained-inlet-comparison', '--study-assembly', '--study-linings', '--renewable-openings',
   '--read-service-floor', '--service-floor', '--read-vertical-rc-floor', '--read-masonry-frame', '--read-floor-section', '--read-upper-roof-bearing', '--read-house-vertical-profile',
@@ -182,6 +186,9 @@ try {
       process.stdout.write(JSON.stringify(await runTrial(input, trialModes[mode])) + '\n')
     } else if (mode === '--read-service-floor' || mode === '--service-floor') {
       process.stdout.write(JSON.stringify(await runGroundedServiceFloor(input, mode === '--read-service-floor'), null, 2) + '\n')
+    } else if (mode === '--read-window-replacement') {
+      const compile = prepareCurrentDesignCompile(input)
+      process.stdout.write(JSON.stringify({ schema: 'oas-window-replacement-request/1', design: input, replacement: await compile.readWindowReplacementCase() }) + '\n')
     } else if (mode === '--renewable-openings') {
       if (!input || typeof input !== 'object' || !('schema' in input) || input.schema !== 'renewable-opening-request/1'
         || !('design' in input) || Object.keys(input).some(key => !['schema', 'design', 'study'].includes(key))) {

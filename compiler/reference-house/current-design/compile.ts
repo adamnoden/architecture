@@ -321,6 +321,16 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const { runInletCoverCase } = await import('./inlet-cover.js')
       return runInletCoverCase(resolved, input, sources)
     },
+    readWindowReplacementCase: async () => {
+      const { readWindowReplacementCase } = await import('./assemblies/renewable-openings.js')
+      return readWindowReplacementCase(resolved)
+    },
+    windowReplacement: async (input: unknown) => {
+      const { compileWindowReplacement } = await import('./assemblies/renewable-openings.js')
+      const { drawWindowReplacement } = await import('./assemblies/renewable-opening-views.js')
+      const result = compileWindowReplacement(resolved, input)
+      return { ...result, drawings: drawWindowReplacement(result) }
+    },
     renewableOpenings: async (widthCase?: unknown) => {
       const [{ compileRenewableOpenings }, { drawStudyJambScreen }] = await Promise.all([
         import('./assemblies/renewable-openings.js'), import('./assemblies/renewable-opening-views.js'),

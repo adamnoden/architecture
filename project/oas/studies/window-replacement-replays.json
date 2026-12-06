@@ -1,0 +1,262 @@
+{
+  "schema": "oas-window-replacement-replay-capture/1",
+  "status": "Recorded ordinary CLI replays; not an authoritative input or physical evidence",
+  "sourceBinding": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+  "cases": [
+    {
+      "revision": "north-reading-window-candidate-1",
+      "caseDigest": "00ce3ce14722e70c34e75bad026c5b898fe3d0cd7d1315ef00ab3fe8d0b4e9b8",
+      "opening": {
+        "centreMm": 2100,
+        "crownZMm": 2850,
+        "hostId": "GROUND/outer-north",
+        "id": "GROUND/north-window-0",
+        "sillZMm": 750,
+        "springZMm": 2550,
+        "widthMm": 1000
+      },
+      "frame": {
+        "bottomZMm": 789,
+        "crownZMm": 2811,
+        "depthMm": 140,
+        "exteriorFaceQMm": 220,
+        "springZMm": 2540.0649268529296,
+        "widthMm": 922
+      },
+      "geometry": "KEEP_CANDIDATE_GEOMETRY",
+      "acceptance": "HOLD_ON_NAMED_EVIDENCE",
+      "dimensions": {
+        "openingRadiusMm": 566.6666666666666,
+        "frameRadiusMm": 527.6666666666669,
+        "jambReserveMm": 12,
+        "archDomain": "supported-cap",
+        "headReserveMm": 12,
+        "headVerticalReserveMm": 12,
+        "innerArchRadiusMm": 539.6666666666666,
+        "sillReserveMm": 12,
+        "frameBackQMm": 360,
+        "fixingReachReserveMm": 70.5,
+        "fixingWidthReserveMm": 10,
+        "backingReserveMm": 4,
+        "weatherReachReserveMm": 30,
+        "requiredDrawMm": 460,
+        "drawReserveMm": 140,
+        "sweptQMm": [
+          -380,
+          360
+        ],
+        "handling": {
+          "widthMm": 1122,
+          "heightMm": 2222,
+          "depthMm": 340
+        },
+        "stageWidthReserveMm": 378,
+        "stageDepthReserveMm": 860,
+        "routeWidthReserveMm": 78,
+        "routeHeightReserveMm": 178,
+        "sillAboveAuthoredGradeMm": 2550,
+        "crownAboveAuthoredGradeMm": 4650
+      },
+      "diagnostics": [
+        {
+          "code": "WINDOW_REPLACEMENT_PRODUCT_EVIDENCE_UNQUALIFIED",
+          "severity": "hold",
+          "objectId": "GROUND/north-window-0",
+          "field": "frame",
+          "message": "Actual fixed frame profile, glazing-release/tool access, anchors, packers, loads and installed air/water/thermal performance require their own evidence"
+        },
+        {
+          "code": "WINDOW_REPLACEMENT_PHYSICAL_HANDLING_UNQUALIFIED",
+          "severity": "hold",
+          "objectId": "GROUND/north-window-0",
+          "field": "access",
+          "message": "Frame mass/centre of gravity, support attachments, people/equipment, platform/ground capacity and safe delivery route are unqualified"
+        }
+      ],
+      "evidence": {
+        "sourceOpening": "EXACT_BOUND_OCCURRENCE",
+        "fixingCapacity": "NOT_QUALIFIED",
+        "weatherPerformance": "NOT_QUALIFIED",
+        "safeHandling": "NOT_QUALIFIED",
+        "unchangedControl": "6c478a987d5b25749e56ccdc29a77bf4af28757c4c060440e66d719b6f5f4855",
+        "withdrawn": [],
+        "scope": "Geometric candidate only; changes recompute geometry and never renew physical/product evidence"
+      }
+    },
+    {
+      "revision": "north-reading-wider-alternative",
+      "caseDigest": "068c8a4df9f62607c03618fa865e371716ce677146117da9bc782d283c950f1c",
+      "opening": {
+        "centreMm": 2250,
+        "crownZMm": 2850,
+        "hostId": "GROUND/outer-north",
+        "id": "GROUND/north-window-0",
+        "sillZMm": 750,
+        "springZMm": 2550,
+        "widthMm": 1100
+      },
+      "frame": {
+        "bottomZMm": 789,
+        "crownZMm": 2811,
+        "depthMm": 140,
+        "exteriorFaceQMm": 220,
+        "springZMm": 2540.0649268529296,
+        "widthMm": 922
+      },
+      "geometry": "KEEP_CANDIDATE_GEOMETRY",
+      "acceptance": "HOLD_ON_NAMED_EVIDENCE",
+      "dimensions": {
+        "openingRadiusMm": 654.1666666666666,
+        "frameRadiusMm": 527.6666666666669,
+        "jambReserveMm": 62,
+        "archDomain": "supported-cap",
+        "headReserveMm": 12.000000000000114,
+        "headVerticalReserveMm": 12,
+        "innerArchRadiusMm": 627.1666666666666,
+        "sillReserveMm": 12,
+        "frameBackQMm": 360,
+        "fixingReachReserveMm": 70.5,
+        "fixingWidthReserveMm": 10,
+        "backingReserveMm": 4,
+        "weatherReachReserveMm": 30,
+        "requiredDrawMm": 460,
+        "drawReserveMm": 140,
+        "sweptQMm": [
+          -380,
+          360
+        ],
+        "handling": {
+          "widthMm": 1122,
+          "heightMm": 2222,
+          "depthMm": 340
+        },
+        "stageWidthReserveMm": 378,
+        "stageDepthReserveMm": 860,
+        "routeWidthReserveMm": 78,
+        "routeHeightReserveMm": 178,
+        "sillAboveAuthoredGradeMm": 2550,
+        "crownAboveAuthoredGradeMm": 4650
+      },
+      "diagnostics": [
+        {
+          "code": "WINDOW_REPLACEMENT_PRODUCT_EVIDENCE_UNQUALIFIED",
+          "severity": "hold",
+          "objectId": "GROUND/north-window-0",
+          "field": "frame",
+          "message": "Actual fixed frame profile, glazing-release/tool access, anchors, packers, loads and installed air/water/thermal performance require their own evidence"
+        },
+        {
+          "code": "WINDOW_REPLACEMENT_PHYSICAL_HANDLING_UNQUALIFIED",
+          "severity": "hold",
+          "objectId": "GROUND/north-window-0",
+          "field": "access",
+          "message": "Frame mass/centre of gravity, support attachments, people/equipment, platform/ground capacity and safe delivery route are unqualified"
+        }
+      ],
+      "evidence": {
+        "sourceOpening": "WITHDRAWN_FOR_OPENING_EDIT",
+        "fixingCapacity": "NOT_QUALIFIED",
+        "weatherPerformance": "NOT_QUALIFIED",
+        "safeHandling": "NOT_QUALIFIED",
+        "unchangedControl": "6c478a987d5b25749e56ccdc29a77bf4af28757c4c060440e66d719b6f5f4855",
+        "withdrawn": [
+          "native opening/arch correspondence",
+          "native furniture-to-opening access receipt",
+          "any native frame-sizing applicability"
+        ],
+        "scope": "Geometric candidate only; changes recompute geometry and never renew physical/product evidence"
+      }
+    },
+    {
+      "revision": "north-reading-too-narrow",
+      "caseDigest": "613f71b3f8b2b8be0956906f2c68e38028a681783318b1fd72df904bec55c3da",
+      "opening": {
+        "centreMm": 2100,
+        "crownZMm": 2850,
+        "hostId": "GROUND/outer-north",
+        "id": "GROUND/north-window-0",
+        "sillZMm": 750,
+        "springZMm": 2550,
+        "widthMm": 920
+      },
+      "frame": {
+        "bottomZMm": 789,
+        "crownZMm": 2811,
+        "depthMm": 140,
+        "exteriorFaceQMm": 220,
+        "springZMm": 2540.0649268529296,
+        "widthMm": 922
+      },
+      "geometry": "REVISE",
+      "acceptance": "HOLD_ON_NAMED_EVIDENCE",
+      "dimensions": {
+        "openingRadiusMm": 502.6666666666667,
+        "frameRadiusMm": 527.6666666666669,
+        "jambReserveMm": -28,
+        "archDomain": "supported-cap",
+        "headReserveMm": -23.999689155498743,
+        "headVerticalReserveMm": -75.52332684109842,
+        "innerArchRadiusMm": 475.6666666666667,
+        "sillReserveMm": 12,
+        "frameBackQMm": 360,
+        "fixingReachReserveMm": 70.5,
+        "fixingWidthReserveMm": 10,
+        "backingReserveMm": 4,
+        "weatherReachReserveMm": 30,
+        "requiredDrawMm": 460,
+        "drawReserveMm": 140,
+        "sweptQMm": [
+          -380,
+          360
+        ],
+        "handling": {
+          "widthMm": 1122,
+          "heightMm": 2222,
+          "depthMm": 340
+        },
+        "stageWidthReserveMm": 378,
+        "stageDepthReserveMm": 860,
+        "routeWidthReserveMm": 78,
+        "routeHeightReserveMm": 178,
+        "sillAboveAuthoredGradeMm": 2550,
+        "crownAboveAuthoredGradeMm": 4650
+      },
+      "diagnostics": [
+        {
+          "code": "WINDOW_REPLACEMENT_FRAME_FIT_CONFLICT",
+          "severity": "error",
+          "objectId": "GROUND/north-window-0",
+          "field": "opening",
+          "message": "Frame clearance jamb=-28, sill=12, arch=-23.999689155498743 mm after retained returns"
+        },
+        {
+          "code": "WINDOW_REPLACEMENT_PRODUCT_EVIDENCE_UNQUALIFIED",
+          "severity": "hold",
+          "objectId": "GROUND/north-window-0",
+          "field": "frame",
+          "message": "Actual fixed frame profile, glazing-release/tool access, anchors, packers, loads and installed air/water/thermal performance require their own evidence"
+        },
+        {
+          "code": "WINDOW_REPLACEMENT_PHYSICAL_HANDLING_UNQUALIFIED",
+          "severity": "hold",
+          "objectId": "GROUND/north-window-0",
+          "field": "access",
+          "message": "Frame mass/centre of gravity, support attachments, people/equipment, platform/ground capacity and safe delivery route are unqualified"
+        }
+      ],
+      "evidence": {
+        "sourceOpening": "WITHDRAWN_FOR_OPENING_EDIT",
+        "fixingCapacity": "NOT_QUALIFIED",
+        "weatherPerformance": "NOT_QUALIFIED",
+        "safeHandling": "NOT_QUALIFIED",
+        "unchangedControl": "6c478a987d5b25749e56ccdc29a77bf4af28757c4c060440e66d719b6f5f4855",
+        "withdrawn": [
+          "native opening/arch correspondence",
+          "native furniture-to-opening access receipt",
+          "any native frame-sizing applicability"
+        ],
+        "scope": "Geometric candidate only; changes recompute geometry and never renew physical/product evidence"
+      }
+    }
+  ]
+}
