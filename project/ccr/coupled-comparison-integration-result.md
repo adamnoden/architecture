@@ -14,6 +14,10 @@ reconciliation incorporates accepted Door main
 `f0008146d485833536d2014945af2f0b7f4e24a5`; its production changes merge
 without a semantic conflict. Generated structural projections are regenerated
 from the combined actual typed graph.
+The subsequent necessary reconciliation incorporates accepted Stair registration
+main `861227cf9d14c2f503d3adfcd43b594372e9d7e5`. This adds only canonical
+registration/control evidence, not the private stair feature. No production
+method, shared saved input or computational receipt changes in that merge.
 
 | Front | Frozen source head | Integration decision |
 | --- | --- | --- |
@@ -149,8 +153,9 @@ filtered graph or a change made solely to pass a renewal guard.
 
 RWT generation2 remains on its own branch and PR #1691; no cross-PR RWT
 ownership handoff occurred. Its accepted-Door-main candidate is
-`8aee7e36b9b7c093d920b4f461d19784c21162ca`, tree
-`fc530bd443fe8f8e20ded6c33da306e55d84c11d`. This joined PR #1689 remains
+`6c60c1d58ed0b8555b11119139faba0b91293529`, tree
+`36628a5c38a626eb3b003dbc62a77d4b91889028`, including actual accepted
+Stair registration main. This joined PR #1689 remains
 draft/HOLD until that independently owned candidate passes all hosted gates
 and lands. Then incorporate actual accepted RWT main, remove already-landed
 RWT Work/lease scope from this PR, and reprove the remaining composition.
@@ -173,6 +178,25 @@ source-account watches, methods and physical inputs remain unchanged. The
 fresh normal producer check passes on this joined tree. No physical evidence
 is refreshed, and this does not transfer RWT's independent lease.
 
+The later strict WC consumer refusal exposed one branch-specific downstream
+pin of the seven source-only STR JSON refreshes. The independently reviewed
+digital negative witness's old STR fixture blob is
+`1e1546911d3eeaa44c060a7660d800e4e66bfe1b`; this joined source's actual
+`steel-precast-east-ns.json` blob is
+`052b25415b7e77fd74884df8817adce8bb75b27d`. Their exhaustive parsed diff
+contains only `source.bindingDigest` and `source.caseDigest`; all remaining
+values are identical. The independent RWT source has a different current blob,
+`af8c0a58f3e3501539d932f11c7eb3a7f9d3c756`, and its consumer pin is repaired
+under a normal `STR-FLOOR-PORTAL` generation86 lease bound to PR #1691.
+That repair is not copied here: this held joint's old pin is intentionally
+untouched while canonical ownership remains on the independent branch.
+`node --test project/str/studies/formed-strip-family-wc.test.mjs` therefore
+still refuses this joined fixture. After actual RWT landing, release/handoff
+STR normally, then reacquire the same canonical STR node for this branch if
+unoccupied, rebind only its reviewed local fixture pin, compare ordinary
+stdout/negative controls and reprove the full existing STR test group. No
+cross-PR metadata transfer or physical witness refresh is authorised.
+
 ## Validation and reproduction
 
 Original joined local validation: **42/42** relevant tests and TypeScript pass.
@@ -180,6 +204,11 @@ After accepted Door main incorporation, the nine mutation/composition tests,
 TypeScript, normal STR/Study checks and source-account audit pass again without
 any shared receipt regeneration. Repository integrity and the actual 199-node
 acyclic control graph validate.
+After accepted Stair registration main incorporation, the same nine focused
+mutation/composition tests, TypeScript, repository integrity and actual
+201-node control graph validate. Every shared saved input, method and computed
+receipt remains byte-identical to the preceding joined head; the branch-specific
+WC consumer pin gate above remains a deliberate unresolved HOLD.
 Normal STR, first-lighting and Study producer checks pass after regeneration. These
 checks use the existing methods and ordinary CLI, not a second compiler.
 

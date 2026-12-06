@@ -2,6 +2,13 @@ import { defineNodes } from '../types.js'
 
 export const pcoNodes = defineNodes([
   {
+    id: 'PCO-STAIR-ROUTE', owners: ['PCO'],
+    title: 'Register the owner-directed source-bound stair route successor',
+    dependencies: ['PCO-PRESITE-EDITION'], lifecycle: 'complete',
+    agentDispatch: { mode: 'manual', reason: 'Exceptional registry-only bootstrap directed by the owner; recorded in #1673.' },
+    closeoutEvidence: ['project/pco/stair-route-registration.md']
+  },
+  {
     id: 'PCO-PRESITE-EDITION', owners: ['PCO'],
     title: 'Register a bounded pre-site edition finish track',
     dependencies: ['PCO-CURRENT-GALLERY', 'PCO-REVIEW-POLICY'], lifecycle: 'complete',
