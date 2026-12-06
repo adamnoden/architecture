@@ -9,13 +9,13 @@
     "label": "eight-front-drawing-integrator"
   },
   "claimedAt": "2026-12-06T15:25:19.331Z",
-  "heartbeatAt": "2026-12-06T15:36:41.486Z",
-  "expiresAt": "2026-12-06T17:36:41.486Z",
+  "heartbeatAt": "2026-12-06T15:59:22.507Z",
+  "expiresAt": "2026-12-06T17:59:22.507Z",
   "checkpoint": {
-    "evidence": "PR #1690 exact 8bcda484c89211f595c7ff9c9898bac1817493ff; projection/assembly/composition21 tests pass; fresh CI active",
-    "next": "Sole integrator compose shared records, preserve design/stages and run full exact-head CI/preflight"
+    "evidence": "Joined PR #1689 exact70ad88ca10210a3027a0b810f8052c3f1e03451c treebf7002a6e41058d07adca6e63f3ee94185eeaa28;42focused tests+TypeScript+normalproducerchecks pass",
+    "next": "Verify all joined ownershipreadbacks, full exact-head CI and fresh publicationpreflight, then expectedhead merge"
   },
-  "branch": "work/drawing-landing-recovery-20261206",
+  "branch": "work/recover-ccr-mutation-20261206",
   "note": "Explicit owner-directed continuation recovery of existing planned bootstrap node; no geometry or aesthetic acceptance. Original source branch preserved.",
   "predecessor": {
     "leaseId": "59c31157-4a25-4a82-a21b-6eee687f599a",
@@ -35,5 +35,5 @@
       "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
     }
   },
-  "pr": 1690
+  "pr": 1689
 }
