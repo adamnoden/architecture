@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "OAS-WINDOW-REPLACEMENT",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4534bd9d-cfb6-492c-a085-29cea79bb02e",
   "holder": {
     "kind": "chatgpt",
     "label": "window-landing-continuation"
   },
   "claimedAt": "2026-12-06T15:24:00.058Z",
-  "heartbeatAt": "2026-12-06T18:56:25.329Z",
-  "expiresAt": "2026-12-06T22:56:25.329Z",
+  "heartbeatAt": "2026-12-06T21:51:29.000Z",
+  "expiresAt": "2026-12-06T21:51:29.000Z",
   "checkpoint": {
     "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef includes actual Stair main861227cf; nine focused and normal checks pass; shared documents/results unchanged; actual full tracked OAS node active",
     "next": "Retain HOLD until RWT1691 lands first and branch-specific WC pin has STR release/reacquisition; then fresh exact-head CI and normal final publication preflight",
@@ -40,5 +40,7 @@
       "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
     }
   },
-  "pr": 1689
+  "pr": 1689,
+  "releasedAt": "2026-12-06T21:51:29.000Z",
+  "releaseReason": "handoff"
 }
