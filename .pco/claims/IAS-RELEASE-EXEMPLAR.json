@@ -1,22 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "cf957d1a-8cbb-4598-9ac4-9cfdeb2fe7fe",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "a534fa73-20db-4023-98cd-a89a4a52d753",
   "holder": {
     "kind": "chatgpt",
-    "label": "detail_writer"
+    "label": "eight-front-drawing-integrator"
   },
-  "claimedAt": "2026-12-06T11:09:45.797Z",
-  "heartbeatAt": "2026-12-06T11:26:19.326Z",
-  "expiresAt": "2026-12-06T11:26:19.326Z",
+  "claimedAt": "2026-12-06T15:26:19.564Z",
+  "heartbeatAt": "2026-12-06T15:26:19.564Z",
+  "expiresAt": "2026-12-06T17:26:19.564Z",
   "checkpoint": {
-    "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
-    "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
+    "evidence": "Recover #1684 exact b62a4cc6ecfb586ebb58787929d3460306ac428a on harness main de5ebfb28faa2b87a8e7e84066b6b86e68340012",
+    "next": "Compose candidate only, hand shared record changes to sole integrator, run relevant replays and exact-head CI/preflight"
   },
-  "branch": "work/drawing-offensive-20261206",
-  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release.",
-  "releasedAt": "2026-12-06T11:26:19.326Z",
-  "releaseReason": "handoff"
+  "branch": "work/drawing-landing-recovery-20261206",
+  "note": "Explicit owner-directed continuation recovery of existing planned bootstrap node; no geometry or aesthetic acceptance. Original source branch preserved.",
+  "predecessor": {
+    "leaseId": "cf957d1a-8cbb-4598-9ac4-9cfdeb2fe7fe",
+    "generation": 1,
+    "branch": "work/drawing-offensive-20261206",
+    "checkpoint": {
+      "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
+      "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "cf957d1a-8cbb-4598-9ac4-9cfdeb2fe7fe",
+    "generation": 1,
+    "branch": "work/drawing-offensive-20261206",
+    "checkpoint": {
+      "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
+      "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
+    }
+  }
 }
