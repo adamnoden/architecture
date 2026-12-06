@@ -9,11 +9,11 @@
     "label": "stair-registration-recovery"
   },
   "claimedAt": "2026-12-06T15:22:26.325Z",
-  "heartbeatAt": "2026-12-06T15:22:26.325Z",
-  "expiresAt": "2026-12-06T17:22:26.325Z",
+  "heartbeatAt": "2026-12-06T15:24:52.844Z",
+  "expiresAt": "2026-12-06T17:24:52.844Z",
   "checkpoint": {
-    "evidence": "Recover original registration #1675 head5008b7d15fa67e904aea79bad1ae6509e9c09ff0 onto main de5ebfb28faa2b87a8e7e84066b6b86e68340012",
-    "next": "Publish registration-only recovery PR, retain ownership through fresh exact-headCI/preflight"
+    "evidence": "Recovery PR #1686 exact bad0bc34b76bc034c775a745e6611bed66554b6b;189 control tests pass;194-node graph validates;5 freshCI jobs running",
+    "next": "Observe five exact-headCI jobs, canonical preflight, expected-head merge registration only"
   },
   "branch": "work/stair-registration-recovery-20261206",
   "note": "Explicit owner-directed bootstrap recovery: node absent from main, submitted complete registration acquired with planned in-memory bootstrap definition. No feature/source authority change.",
@@ -38,5 +38,6 @@
       "next": "Await full repository health; fresh publication preflight; integrate registration only and release bootstrap",
       "blocker": "Exact-head full health still running; no feature ownership yet"
     }
-  }
+  },
+  "pr": 1686
 }
