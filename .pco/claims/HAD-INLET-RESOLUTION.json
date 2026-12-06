@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 81,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "f8899229-0bdd-4ead-8da9-622d5c1cb4ea",
   "holder": {
     "kind": "chatgpt",
     "label": "plant-exchange-20261206"
   },
   "claimedAt": "2026-12-06T11:03:02.633Z",
-  "heartbeatAt": "2026-12-06T11:26:42.868Z",
-  "expiresAt": "2026-12-06T12:11:42.868Z",
+  "heartbeatAt": "2026-12-06T11:27:12.592Z",
+  "expiresAt": "2026-12-06T11:27:12.592Z",
   "branch": "work/plant-exchange-20261206",
   "predecessor": {
     "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "Draft PR 1681 exact 7c0063f0. Current/wider/failing ordinary CLI and body containment challenges pass; typecheck, integrity, discovery, 13 source/consumer tests pass. Two dependent native lighting receipts recomputed: only savedDocumentDigest differs, all results and SVGs unchanged. Full local health stops at denied tsx IPC; exact-head hosted validation pending. Physical operation held before installed-to-rolling support.",
     "next": "Handoff draft without merge. Preserve 18-file result, exact replay inputs and annotated plan/section; inspect exact-head hosted CI before any integration. Close factory/capture/release/crew/threshold/receiver evidence before adoption."
-  }
+  },
+  "releasedAt": "2026-12-06T11:27:12.592Z",
+  "releaseReason": "handoff"
 }
