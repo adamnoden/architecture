@@ -2,6 +2,13 @@ import { defineNodes } from '../types.js'
 
 export const codificationNodes = defineNodes([
   {
+    id: 'CCR-MUTATION-AUDIT', owners: ['CCR'],
+    title: 'Prove mutation propagation and document-bound analysis replies',
+    dependencies: ['CCR-CHANGE-PROOF'], lifecycle: 'complete',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed compiler mutation audit #1672; bounded node bootstrap before implementation.' },
+    closeoutEvidence: ['project/ccr/mutation-audit-result.md']
+  },
+  {
     id: 'CCR-PRESITE-HANDOFF', owners: ['CCR'],
     title: 'Compile an explicit deterministic pre-site Reference House handoff',
     dependencies: ['PCO-PRESITE-EDITION', 'CCR-CHANGE-PROOF', 'CCR-CURRENT-GALLERY'],

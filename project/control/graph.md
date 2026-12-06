@@ -259,6 +259,7 @@ flowchart LR
     n_CCR_STAIR["CCR-STAIR<br/>Repair stair datum arithmetic and discrete topology<br/><b>DONE</b>"]
     n_CCR_DRAINAGE["CCR-DRAINAGE<br/>Repair drainage declaration validity and source consistency<br/><b>DONE</b>"]
     n_CCR_IDENTITY["CCR-IDENTITY<br/>Adjudicate identity guarantees and integrate correctness repairs<br/><b>DONE</b>"]
+    n_CCR_MUTATION_AUDIT["CCR-MUTATION-AUDIT<br/>Prove mutation propagation and document-bound analysis replies<br/><b>DONE</b>"]
     n_CCR_PRESITE_HANDOFF["CCR-PRESITE-HANDOFF<br/>Compile an explicit deterministic pre-site Reference House handoff<br/><b>DONE</b>"]
     n_CCR_CURRENT_COMPILE["CCR-CURRENT-COMPILE<br/>Implement the explicit current-house compile path without historical fallback<br/><b>DONE</b>"]
     n_CCR_CHANGE_PROOF["CCR-CHANGE-PROOF<br/>Prove end-to-end change propagation and selective evidence invalidation<br/><b>DONE</b>"]
@@ -516,6 +517,7 @@ flowchart LR
   n_CCR_PLAN --> n_CCR_IDENTITY
   n_CCR_STAIR --> n_CCR_IDENTITY
   n_CCR_DRAINAGE --> n_CCR_IDENTITY
+  n_CCR_CHANGE_PROOF --> n_CCR_MUTATION_AUDIT
   n_PCO_PRESITE_EDITION --> n_CCR_PRESITE_HANDOFF
   n_CCR_CHANGE_PROOF --> n_CCR_PRESITE_HANDOFF
   n_CCR_CURRENT_GALLERY --> n_CCR_PRESITE_HANDOFF
@@ -935,6 +937,7 @@ flowchart LR
   class n_CCR_STAIR done;
   class n_CCR_DRAINAGE done;
   class n_CCR_IDENTITY done;
+  class n_CCR_MUTATION_AUDIT done;
   class n_CCR_PRESITE_HANDOFF done;
   class n_ADE_PRESITE_EDITOR done;
   class n_PCO_EXECUTABLE_DESIGN done;

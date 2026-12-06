@@ -1,6 +1,7 @@
 import { sha256SemanticFingerprint } from '../../core/identity.js'
 import { createLayoutFamilyScene, layoutFamilySource } from '../georgian/layout-family.js'
 import { candidatePlanMethod, createCandidatePlanScene } from './candidate-plan.js'
+import { inspectNominalGeometry } from './nominal-geometry.js'
 import { resolveCurrentDesign, type CurrentDesignResolution } from './resolve.js'
 import type { StoreyId } from './snapshot.js'
 import type { InletCoverSources } from './inlet-cover.js'
@@ -22,6 +23,9 @@ function planDiagnostic(code: CompileDiagnostic['code'], message: string): Compi
 
 function compileResolvedPlans(resolved: CurrentDesignResolution, source: { readonly id: string; readonly planDigest: string }) {
   const schema = 'current-design-compile/1' as const
+  const { diagnostics, ...nominalGeometry } = inspectNominalGeometry(resolved.design)
+  const geometryDiagnostics = diagnostics.map(finding => ({ ...finding, domain: 'plans' as const,
+    objects: [{ kind: 'storey' as const, id: 'GROUND' as const }] }))
   if (resolved.design.source.kind === 'contrast-specimen') {
     return {
       schema,
@@ -29,13 +33,14 @@ function compileResolvedPlans(resolved: CurrentDesignResolution, source: { reado
       source,
       method: candidatePlanMethod,
       nominalDimensions: resolved.design.envelope,
+      nominalGeometry,
       disciplineBindings: resolved.disciplineBindings,
       plans: {
         GROUND: createCandidatePlanScene(resolved.design, 'GROUND'),
         FIRST: createCandidatePlanScene(resolved.design, 'FIRST'),
       },
       diagnostics: [planDiagnostic('CANDIDATE_INTERPRETATION_LIMITS',
-        'Schematic geometry only. Room labels, fittings, stairs, styled plates and technical discipline applicability are withheld.')],
+        'Schematic geometry only. Room labels, fittings, stairs, styled plates and technical discipline applicability are withheld.'), ...geometryDiagnostics],
     }
   }
 
@@ -45,13 +50,14 @@ function compileResolvedPlans(resolved: CurrentDesignResolution, source: { reado
     source,
     method: { id: layoutFamilySource.id, scaleDenominator: 100 },
     nominalDimensions: resolved.design.envelope,
+    nominalGeometry,
     disciplineBindings: resolved.disciplineBindings,
     plans: {
       GROUND: createLayoutFamilyScene('GROUND', 100),
       FIRST: createLayoutFamilyScene('FIRST', 100),
     },
     diagnostics: [planDiagnostic('TECHNICAL_OUTPUTS_OUTSIDE_SCOPE',
-      'This plan method supplies nominal drawing geometry. Technical claims and publication acceptance require their own methods.')],
+      'This plan method supplies nominal drawing geometry. Technical claims and publication acceptance require their own methods.'), ...geometryDiagnostics],
   }
 }
 
