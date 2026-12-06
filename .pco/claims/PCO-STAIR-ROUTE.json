@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-STAIR-ROUTE",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3c99af04-b4fa-4cfa-8e54-458550455541",
   "holder": {
     "kind": "chatgpt",
     "label": "stair-registration-recovery"
   },
   "claimedAt": "2026-12-06T15:22:26.325Z",
-  "heartbeatAt": "2026-12-06T16:59:59.780Z",
-  "expiresAt": "2026-12-06T18:59:59.780Z",
+  "heartbeatAt": "2026-12-06T18:44:46.000Z",
+  "expiresAt": "2026-12-06T18:44:46.000Z",
   "checkpoint": {
     "evidence": "Recovery PR #1686 exact 3d3c01f8ef42e230c7ef4eac4df43affd8aa34d4;189 control tests pass;195-node graph validates; repository integrity passes; Door main f0008146 merged; fresh exact-headCI required",
     "next": "Wait fullhealth; fresh canonical preflight; expected-headmerge registration; immediately release and verify main"
@@ -39,5 +39,7 @@
       "blocker": "Exact-head full health still running; no feature ownership yet"
     }
   },
-  "pr": 1686
+  "pr": 1686,
+  "releasedAt": "2026-12-06T18:44:46.000Z",
+  "releaseReason": "completed"
 }
