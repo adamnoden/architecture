@@ -5,7 +5,7 @@ export const codificationNodes = defineNodes([
     id: 'CCR-MUTATION-AUDIT', owners: ['CCR'],
     title: 'Prove mutation propagation and document-bound analysis replies',
     dependencies: ['CCR-CHANGE-PROOF'], lifecycle: 'complete',
-    agentDispatch: { mode: 'manual', reason: 'Owner-directed compiler mutation audit #1672; bounded node bootstrap before implementation.' },
+    agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/ccr/mutation-audit-result.md']
   },
   {

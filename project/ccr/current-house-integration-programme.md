@@ -146,3 +146,10 @@ The inlet source/room stage now also consumes the actual saved ground-section re
 ## What completion does and does not mean
 
 The implemented result will be a coherent, editable and change-aware model for the supported Reference House and its declared variant families. It does not promise an arbitrary-building generator, automatic architectural judgement, complete physical validation, a shipped browser UI, real-time execution of every analysis or construction permission. Those limits do not excuse leaving current model data fragmented.
+
+
+### CCR-MUTATION-AUDIT — document-bound edits after implementation
+
+The owner-directed audit in [#1672](https://github.com/adamnoden/architecture/issues/1672) checks the admitted document/compiler boundary after edits, using public fixtures outside live design fronts. Establish expected output impacts before replay, preserve stable IDs and unaffected geometry, and test existing, plausible and rejected/out-of-domain alternatives through the ordinary compile path. Save/reload/inverse operations must reproduce the corresponding input and output, and source A's saved result must never become current for source B when caller labels recur.
+
+Fix the owning shared rule when falsified. Preserve unsupported room/section/engineering capabilities as explicit refusals or withheld results; never renew physical evidence or owner judgement through a geometric replay. The [mutation-audit result](mutation-audit-result.md) records the implemented source-bound ticket and shared nominal-clearance checks. This is ordinary internally executable regression work, not a manual owner approval or a new release prerequisite.
