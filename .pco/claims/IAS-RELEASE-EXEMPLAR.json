@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "cf957d1a-8cbb-4598-9ac4-9cfdeb2fe7fe",
   "holder": {
     "kind": "chatgpt",
     "label": "detail_writer"
   },
   "claimedAt": "2026-12-06T11:09:45.797Z",
-  "heartbeatAt": "2026-12-06T11:24:17.467Z",
-  "expiresAt": "2026-12-06T12:09:17.467Z",
+  "heartbeatAt": "2026-12-06T11:26:19.326Z",
+  "expiresAt": "2026-12-06T11:26:19.326Z",
   "checkpoint": {
     "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
     "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
   },
   "branch": "work/drawing-offensive-20261206",
-  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release."
+  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release.",
+  "releasedAt": "2026-12-06T11:26:19.326Z",
+  "releaseReason": "handoff"
 }
