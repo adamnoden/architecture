@@ -80,6 +80,7 @@ flowchart LR
   end
   subgraph g_ADE["ADE"]
     direction TB
+    n_ADE_DOOR_WORKFLOW["ADE-DOOR-WORKFLOW<br/>Stage one source-bound Family Bath door review and local recovery workflow<br/><b>ACTIVE</b>"]
     n_ADE_DETAILS["ADE-DETAILS<br/>Produce source-bound technical bay drawings and details<br/><b>BLOCKED</b>"]
     n_ADE_SCHEDULES["ADE-SCHEDULES<br/>Produce linked bay schedules specifications and quantities<br/><b>BLOCKED</b>"]
     n_ADE_EVIDENCE["ADE-EVIDENCE<br/>Bind bay calculations and external evidence to controlling inputs<br/><b>BLOCKED</b>"]
@@ -222,6 +223,7 @@ flowchart LR
   class n_PLT_FINAL_PREP blocked;
   class n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE blocked;
   class n_PLT_PRINT_REVIEW blocked;
+  class n_ADE_DOOR_WORKFLOW active;
   class n_BCR_BAY_DESIGN blocked;
   class n_ADE_DETAILS blocked;
   class n_ADE_SCHEDULES blocked;
@@ -269,6 +271,7 @@ flowchart LR
     direction TB
     n_ADE_PRESITE_EDITOR["ADE-PRESITE-EDITOR<br/>Protect current pre-site editor intent and admitted draft history<br/><b>DONE</b>"]
     n_ADE_BROWSER_EDITOR["ADE-BROWSER-EDITOR<br/>Demonstrate browser authoring through the shared current engineering document<br/><b>DONE</b>"]
+    n_ADE_DOOR_WORKFLOW["ADE-DOOR-WORKFLOW<br/>Stage one source-bound Family Bath door review and local recovery workflow<br/><b>ACTIVE</b>"]
     n_ADE_DELIVERY_AUDIT["ADE-DELIVERY-AUDIT<br/>Map construction-information needs to existing capabilities<br/><b>DONE</b>"]
     n_ADE_SECTION_VIEW["ADE-SECTION-VIEW<br/>Prove source-owned orthographic cut, context and occlusion semantics<br/><b>DONE</b>"]
     n_ADE_SECTION_PARITY["ADE-SECTION-PARITY<br/>Migrate principal and service sections to source-bound visible geometry and cross-view parity<br/><b>DONE</b>"]
@@ -844,6 +847,8 @@ flowchart LR
   n_PLT_FINAL_PREP --> n_PLT_PRINT_REVIEW
   n_EDA_ARGUMENT --> n_EDA_NARRATIVE
   n_EDA_ADAPTER --> n_EDA_NARRATIVE
+  n_ADE_BROWSER_EDITOR --> n_ADE_DOOR_WORKFLOW
+  n_CCR_EDIT_CONTRACT --> n_ADE_DOOR_WORKFLOW
   n_DEL_BRIEF --> n_BCR_BAY_BRIEF
   n_HRS_BASELINE --> n_BCR_BAY_BRIEF
   n_BCR_PREFLIGHT --> n_BCR_BAY_BRIEF
@@ -1097,6 +1102,7 @@ flowchart LR
   class n_EDA_NARRATIVE done;
   class n_DEL_BRIEF done;
   class n_DEL_ISSUE_PROFILES done;
+  class n_ADE_DOOR_WORKFLOW active;
   class n_ADE_DELIVERY_AUDIT done;
   class n_BCR_BAY_BRIEF done;
   class n_BCR_BAY_INTERFACES done;
