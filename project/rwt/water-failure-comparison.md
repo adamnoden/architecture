@@ -153,3 +153,71 @@ independent landing without transferring RWT ownership to a cross-lane branch.
 It does not copy the joined candidate's witness hashes or renew physical
 proof. Fresh exact-head full health and the ordinary own-lease publication
 preflight remain required before merge.
+
+## Normal projection witness reconciliation
+
+Exact candidate `6a375a6dde717fc9b6da8b40c618bdb1fca5b547` independently
+reproduced the hosted full-health failure in the existing producer
+`project/ccr/studies/current-projection-witnesses.ts --check`: the east receiving
+section still rendered the earlier far-end-only method. The failure is recorded
+in [the exact-head job](https://github.com/adamnoden/architecture/actions/runs/47676458972/job/146168530350).
+Running that producer normally with `--write` changes exactly one of its thirteen
+digital SVG witnesses, `project/ccr/studies/east-ground-receiving-20mm-lower.svg`.
+This is a presentation/data update, not merely a digest reconciliation.
+
+The complete changed-field account is:
+
+- Sheet width/height/viewBox change from 84×47 to 164×64 mm at unchanged 1:25.
+  The title and description now identify the low channel and three basin rims
+  and explicitly withhold complete directed containment.
+- The existing bed, source-water and trial-water line endpoints move +80 mm
+  horizontally and +5 mm vertically on paper. The projection origin moves
+  from X14500 to X12500; its top datum moves from −1300 to −1175 mm. Inverting
+  those ordinary transforms gives identical physical coordinates below.
+- Only the source/trial lines' case digest changes, from
+  `47537e59ee6f5af83b69b6eeafcf26075f9d5e1e9c9c3ca6fe34901a2db48471`
+  to `0445a9f456e5a73c9309aef863c96a29b2ee149135f58f8716e6ae557b0a4b25`:
+  the current request includes the already-authored default containment case.
+  Plan/binding identities, scale, view/source IDs, style and existing text
+  remain identical.
+- Eight entities are added by the existing method: declared fault-water line
+  and label at −1250; lowest-rim label at −1175; west/south/north rim lines at
+  −1175, each `withheld-unknown-level-or-allowance`; high-crest/low-mouth key
+  at −1300/−1650; and the three-rim/unknown-allowance key. The west edge is
+  intentionally an end-on point in this east projection. No entity is removed.
+
+| Existing line | First physical endpoint X/Z mm | Second physical endpoint X/Z mm |
+| --- | --- | --- |
+| Bed | 14500 / −1650 | 16000 / −1725 |
+| Source water | 15700 / −1600 | 16000 / −1600 |
+| Trial water | 15700 / −1620 | 16000 / −1620 |
+
+Before/after SVG SHA256:
+`fd22c39d50e7d929b464f874222dcca4ed1b2978e857003146c708b0803cf141`
+→ `870f92f7756c25c1758b4100fb91d81368d5096656ef8344af0667dac47d5daa`.
+The other twelve producer outputs are byte-identical. No method, physical
+source input, saved document, source-account watch or physical evidence is
+changed. This output is not a watched source in the source account.
+
+Fresh ordinary bundles for `existing`, `higher-rims` and `low-rims` reproduce
+all three result JSONs and all six plan/section SVGs byte-for-byte. Their
+statuses remain withheld / within-declared-comparison / rejected; duty flows
+remain 3.60375 and 4.43895 L/s, and whole-route admission remains withheld.
+Physical containment, direction, site, first-harm and allowance qualification
+remain false in every replay. No physical qualification is renewed.
+
+```sh
+node --import tsx project/ccr/studies/current-projection-witnesses.ts --write
+node --import tsx project/ccr/studies/current-projection-witnesses.ts --check
+node --import tsx --test --test-concurrency=1 \
+  project/ccr/studies/source-coverage.test.mjs \
+  compiler/reference-house/current-design-water-failure.test.ts \
+  compiler/reference-house/current-design-east-ground-receiving.test.ts \
+  compiler/reference-house/current-design-court-intake.test.ts
+```
+
+Use the existing saved-replay README commands for all three ordinary bundles
+and extraction; no replacement renderer or alternate compiler is required.
+The normal producer check and all twenty source-account/water/intake tests pass.
+Fresh exact-head hosted health and own-lease publication preflight remain the
+landing gates.
