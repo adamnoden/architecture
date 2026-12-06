@@ -9,8 +9,8 @@
     "label": "plant-exchange-20261206"
   },
   "claimedAt": "2026-12-06T11:03:02.633Z",
-  "heartbeatAt": "2026-12-06T11:03:02.633Z",
-  "expiresAt": "2026-12-06T11:48:02.633Z",
+  "heartbeatAt": "2026-12-06T11:24:16.764Z",
+  "expiresAt": "2026-12-06T12:09:16.764Z",
   "branch": "work/plant-exchange-20261206",
   "predecessor": {
     "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
@@ -31,5 +31,10 @@
       "evidence": "Exact repaired #1661 0aa4723c/tree dc2f8e73 restores identical runtime bindings and leaves three standalone study/test/docs paths. Four focused, type/audit/discovery, both original stale-entry prerequisites, saved finite result and 96 input prepare pass locally. Hosted feedback and four substantive Validate jobs green.",
       "next": "Wait for full exact Validate and canonical publication preflight, check current main and hosted results, merge with expected head, verify exact landed tree and release gen80 handoff. No physical or owner acceptance."
     }
+  },
+  "pr": 1681,
+  "checkpoint": {
+    "evidence": "Draft PR 1681 e5936339: ordinary three-layout CLI regression and containment challenges pass; typecheck, integrity, discovery and 13 source-consumer checks pass. Full local health stops at denied tsx IPC; hosted exact-head jobs queued. Binding refresh exposed two stale lighting provenance receipts, native recomputation underway.",
+    "next": "Finish receipt identity reconciliation, verify unchanged geometry, publish scoped follow-up and release for handoff. No complete physical operation or house adoption."
   }
 }
