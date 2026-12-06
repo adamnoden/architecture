@@ -1,24 +1,43 @@
 {
   "schemaVersion": 1,
   "node": "CCR-MUTATION-AUDIT",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "c88f42c0-9d7a-4198-b1b9-ec3bfbd23efe",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "f57493b5-678f-4170-ac27-1bc10998bded",
   "holder": {
     "kind": "chatgpt",
-    "label": "compiler-mutation-audit"
+    "label": "shared-records-integration-20261206"
   },
-  "claimedAt": "2026-12-06T11:02:14.063Z",
-  "heartbeatAt": "2026-12-06T11:41:12.690Z",
-  "expiresAt": "2026-12-06T11:41:12.690Z",
+  "claimedAt": "2026-12-06T15:23:04.070Z",
+  "heartbeatAt": "2026-12-06T15:23:04.070Z",
+  "expiresAt": "2026-12-06T18:23:04.070Z",
   "checkpoint": {
-    "evidence": "PR #1679 head80bfead2600da31ffbb1eb8053d12304699dc265; independent old-fail/new-pass for both causes; local17+12+9 checks, composition3/3, repository group, fitted-width repro, TypeScript/browser pass; two lighting receipts regenerated with only savedDocumentDigest changed; artifacts attached in Work chat",
-    "next": "Reacquire canonical ownership and update PR lease declaration; inspect exact80bfead2 CI (current run47644440571), revalidate composed sources with #1678/#1680 as needed, run fresh publication preflight and merge only after applicable checks pass",
-    "blocker": "Hosted full health and specialist proofs in progress"
+    "evidence": "Owner ZERG continuation; predecessor released gen1; unfinished source-binding/CI integration",
+    "next": "Refresh normal compiler bindings only, prove authored design/stages unchanged, rerun both consumers and exact-head CI"
   },
-  "branch": "work/ccr-mutation-audit",
-  "note": "Same explicitly reserved owner-directed bootstrap node until its registration merges; no dispatcher-policy changes.",
+  "branch": "work/recover-ccr-mutation-20261206",
   "pr": 1679,
-  "releasedAt": "2026-12-06T11:41:12.690Z",
-  "releaseReason": "handoff"
+  "note": "Exceptional absent-main recovery of same owner-directed bootstrap ID; candidate complete marker not accepted on main. Explicit started recovery scope; normal acquireClaimFromStore CAS, no force or dispatcher changes.",
+  "predecessor": {
+    "leaseId": "c88f42c0-9d7a-4198-b1b9-ec3bfbd23efe",
+    "generation": 1,
+    "branch": "work/ccr-mutation-audit",
+    "pr": 1679,
+    "checkpoint": {
+      "evidence": "PR #1679 head80bfead2600da31ffbb1eb8053d12304699dc265; independent old-fail/new-pass for both causes; local17+12+9 checks, composition3/3, repository group, fitted-width repro, TypeScript/browser pass; two lighting receipts regenerated with only savedDocumentDigest changed; artifacts attached in Work chat",
+      "next": "Reacquire canonical ownership and update PR lease declaration; inspect exact80bfead2 CI (current run47644440571), revalidate composed sources with #1678/#1680 as needed, run fresh publication preflight and merge only after applicable checks pass",
+      "blocker": "Hosted full health and specialist proofs in progress"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "c88f42c0-9d7a-4198-b1b9-ec3bfbd23efe",
+    "generation": 1,
+    "branch": "work/ccr-mutation-audit",
+    "pr": 1679,
+    "checkpoint": {
+      "evidence": "PR #1679 head80bfead2600da31ffbb1eb8053d12304699dc265; independent old-fail/new-pass for both causes; local17+12+9 checks, composition3/3, repository group, fitted-width repro, TypeScript/browser pass; two lighting receipts regenerated with only savedDocumentDigest changed; artifacts attached in Work chat",
+      "next": "Reacquire canonical ownership and update PR lease declaration; inspect exact80bfead2 CI (current run47644440571), revalidate composed sources with #1678/#1680 as needed, run fresh publication preflight and merge only after applicable checks pass",
+      "blocker": "Hosted full health and specialist proofs in progress"
+    }
+  }
 }
