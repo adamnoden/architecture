@@ -1,6 +1,15 @@
 import { defineNodes } from '../types.js'
 
 export const roofWaterNodes = defineNodes([
+  {
+    id: 'RWT-FAILURE-REPLAY',
+    owners: ['RWT', 'CCR'],
+    title: 'Compare failed outlets and replay pre-site receiving boundaries',
+    dependencies: ['RWT-07', 'CCR-CURRENT-COMPILE'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed water-failure comparison and saved-document addendum; bounded bootstrap recorded in #1674.' },
+    closeoutEvidence: ['project/rwt/water-failure-comparison.md']
+  },
   // ROF — roof systems architecture.
   {
     id: 'ROF-00',
