@@ -149,13 +149,29 @@ filtered graph or a change made solely to pass a renewal guard.
 
 RWT generation2 remains on its own branch and PR #1691; no cross-PR RWT
 ownership handoff occurred. Its accepted-Door-main candidate is
-`6a375a6dde717fc9b6da8b40c618bdb1fca5b547`, tree
-`935427debc6cbed370076ae5c7c7804dcdd43483`. This joined PR #1689 remains
+`8aee7e36b9b7c093d920b4f461d19784c21162ca`, tree
+`fc530bd443fe8f8e20ded6c33da306e55d84c11d`. This joined PR #1689 remains
 draft/HOLD until that independently owned candidate passes all hosted gates
 and lands. Then incorporate actual accepted RWT main, remove already-landed
 RWT Work/lease scope from this PR, and reprove the remaining composition.
 The six other declared claims bound to this joint branch do not confer RWT
 ownership or make the present join mergeable.
+
+The next independent RWT health run exposed a real stale projection witness
+at `6a375a6dde717fc9b6da8b40c618bdb1fca5b547` ([exact failure](https://github.com/adamnoden/architecture/actions/runs/47676458972/job/146168530350)).
+After the standalone repair, the normal existing projection producer ran
+sequentially on this joined source too. Exactly one of its thirteen SVGs
+changes: `east-ground-receiving-20mm-lower.svg`, byte-identical to the
+independent repaired witness (SHA256
+`870f92f7756c25c1758b4100fb91d81368d5096656ef8344af0667dac47d5daa`).
+The expanded sheet and eight source-owned rim/fault annotations make the
+already-developed method visible; its retained bed/water physical coordinates
+remain exact, scale stays 1:25, and unknown allowance/whole containment remain
+explicitly withheld. The [owning RWT result at its repaired head](https://github.com/adamnoden/architecture/blob/8aee7e36b9b7c093d920b4f461d19784c21162ca/project/rwt/water-failure-comparison.md#normal-projection-witness-reconciliation)
+records every changed attribute and physical endpoint. All other producer SVGs and all authored documents,
+source-account watches, methods and physical inputs remain unchanged. The
+fresh normal producer check passes on this joined tree. No physical evidence
+is refreshed, and this does not transfer RWT's independent lease.
 
 ## Validation and reproduction
 
@@ -181,6 +197,7 @@ node --import tsx project/str/studies/steel-precast-comparison.ts --check
 node --import tsx project/ias/studies/first-lighting-whole-cut.ts --check
 node --import tsx project/ias/studies/first-lighting-lining.ts --check
 node --import tsx project/ias/studies/removable-study-bay.mjs --check
+node --import tsx project/ccr/studies/current-projection-witnesses.ts --check
 npm run typecheck
 ```
 
