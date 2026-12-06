@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "RWT-FAILURE-REPLAY",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "0aac7b35-1b27-474a-9a08-ccc456f10a01",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "Water-failure comparison commander"
+  },
+  "claimedAt": "2026-12-06T11:05:22.420Z",
+  "heartbeatAt": "2026-12-06T11:05:22.420Z",
+  "expiresAt": "2026-12-06T13:05:22.420Z",
+  "checkpoint": {
+    "evidence": "Issue #1674; exact main fd28d0c56b6627352e990ebddee0397fd8c913f3; current N/E source replay",
+    "next": "Integrate bounded receiving replay into saved engineering document; independent adverse review"
+  },
+  "branch": "work/rwt-failure-replay-20261206",
+  "note": "Exceptional owner-directed new-node bootstrap #1674. Unknown node may fail automatic dispatch closed until registration; no dispatcher changes and no structural/drawing/stair/Study ownership."
+}
