@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "PLT-PLAN-EXEMPLAR",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "59c31157-4a25-4a82-a21b-6eee687f599a",
   "holder": {
     "kind": "chatgpt",
     "label": "plan_writer"
   },
   "claimedAt": "2026-12-06T11:07:20.699Z",
-  "heartbeatAt": "2026-12-06T11:23:27.926Z",
-  "expiresAt": "2026-12-06T12:08:27.926Z",
+  "heartbeatAt": "2026-12-06T11:25:02.245Z",
+  "expiresAt": "2026-12-06T11:25:02.245Z",
   "checkpoint": {
     "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
     "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
   },
   "branch": "work/drawing-offensive-20261206",
-  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release."
+  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release.",
+  "releasedAt": "2026-12-06T11:25:02.245Z",
+  "releaseReason": "handoff"
 }
