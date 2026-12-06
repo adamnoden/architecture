@@ -9,12 +9,12 @@
     "label": "detail_writer"
   },
   "claimedAt": "2026-12-06T11:09:45.797Z",
-  "heartbeatAt": "2026-12-06T11:09:45.797Z",
-  "expiresAt": "2026-12-06T11:54:45.797Z",
+  "heartbeatAt": "2026-12-06T11:24:17.467Z",
+  "expiresAt": "2026-12-06T12:09:17.467Z",
   "checkpoint": {
-    "evidence": "Issue #1677; exceptional owner-directed new-node bootstrap; main fd28d0c56b6627352e990ebddee0397fd8c913f3",
-    "next": "Finish isolated candidate tests; publish one unmerged draft then release handoff"
+    "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
+    "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
   },
-  "branch": "work/drawing-offensive-detail-20261206",
+  "branch": "work/drawing-offensive-20261206",
   "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release."
 }
