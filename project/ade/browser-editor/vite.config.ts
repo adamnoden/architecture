@@ -9,7 +9,7 @@ export default defineConfig({
   root,
   base: './',
   publicDir: false,
-  build: { rollupOptions: { input: { plans: fileURLToPath(new URL('./index.html', import.meta.url)),
+  build: { rollupOptions: { input: { door: fileURLToPath(new URL('./door.html', import.meta.url)), plans: fileURLToPath(new URL('./index.html', import.meta.url)),
     engineering: fileURLToPath(new URL('./engineering.html', import.meta.url)) } } },
   server: { host: '127.0.0.1', fs: { allow: [fileURLToPath(new URL('../../../', import.meta.url))] } },
   plugins: [{
