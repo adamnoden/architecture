@@ -9,11 +9,11 @@
     "label": "compiler-mutation-audit"
   },
   "claimedAt": "2026-12-06T11:02:14.063Z",
-  "heartbeatAt": "2026-12-06T11:27:45.556Z",
-  "expiresAt": "2026-12-06T13:27:45.556Z",
+  "heartbeatAt": "2026-12-06T11:40:52.652Z",
+  "expiresAt": "2026-12-06T13:40:52.652Z",
   "checkpoint": {
-    "evidence": "PR #1679 head12e16b586c79ee79213086823335ab22e45fa074; independent old-fail/new-pass for both causes; local17+12+9 checks, fitted-width repro, TypeScript/browser pass; artifacts attached in Work chat",
-    "next": "Await exact-head CI, inspect failures if any, run fresh publication preflight and merge only when applicable checks pass",
+    "evidence": "PR #1679 head80bfead2600da31ffbb1eb8053d12304699dc265; independent old-fail/new-pass for both causes; local17+12+9 checks, composition3/3, repository group, fitted-width repro, TypeScript/browser pass; two lighting receipts regenerated with only savedDocumentDigest changed; artifacts attached in Work chat",
+    "next": "Reacquire canonical ownership and update PR lease declaration; inspect exact80bfead2 CI (current run47644440571), revalidate composed sources with #1678/#1680 as needed, run fresh publication preflight and merge only after applicable checks pass",
     "blocker": "Hosted full health and specialist proofs in progress"
   },
   "branch": "work/ccr-mutation-audit",
