@@ -2,19 +2,22 @@
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0b55b715-bd9c-4f11-a17b-46fba4f2ef06",
   "holder": {
     "kind": "chatgpt",
     "label": "Make One Edit Worth Using /root/interaction_writer"
   },
   "claimedAt": "2026-12-06T11:08:29.616Z",
-  "heartbeatAt": "2026-12-06T11:19:05.499Z",
-  "expiresAt": "2026-12-06T12:04:05.499Z",
+  "heartbeatAt": "2026-12-06T11:23:55.081Z",
+  "expiresAt": "2026-12-06T11:23:55.081Z",
   "branch": "work/ade-door-workflow-20261206",
   "checkpoint": {
-    "evidence": "First static browser candidate independently passed Chromium consequence/recovery/touch-keyboard cold reviews; discovered offscreen explicit focus and tab/file race edge cases repaired in freeze2; targeted strict TypeScript and production build passed.",
-    "next": "Freeze2 cold rechecks and exact scoped draft PR; no public launch."
+    "evidence": "Draft PR #1682 at exact remote ba44a02116dec42779fe5df5d2a34ad32842e722; static freeze2 Chromium consequence, desktop/touch-keyboard and all12 recovery cold checks passed; strict targeted TypeScript/build passed; no public launch. Main remains fd28d0c56b6627352e990ebddee0397fd8c913f3.",
+    "next": "Owner review private candidate. Exact-head repository-wide CI remains held before any future integration; no merge authorised by this handoff."
   },
-  "note": "Exceptional bootstrap recorded under AGENTS section 9: new owner-directed bounded ADE-DOOR-WORKFLOW absent on main, temporarily undispatchable until scoped PR adds canonical node. Existing completed ADE packets preserved; no compiler authority claimed."
+  "note": "Exceptional bootstrap recorded under AGENTS section 9: new owner-directed bounded ADE-DOOR-WORKFLOW absent on main, temporarily undispatchable until scoped PR adds canonical node. Existing completed ADE packets preserved; no compiler authority claimed.",
+  "releasedAt": "2026-12-06T11:23:55.081Z",
+  "releaseReason": "handoff",
+  "pr": 1682
 }
