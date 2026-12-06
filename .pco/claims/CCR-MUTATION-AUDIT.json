@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "CCR-MUTATION-AUDIT",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "c88f42c0-9d7a-4198-b1b9-ec3bfbd23efe",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "compiler-mutation-audit"
+  },
+  "claimedAt": "2026-12-06T11:02:14.063Z",
+  "heartbeatAt": "2026-12-06T11:02:14.063Z",
+  "expiresAt": "2026-12-06T13:02:14.063Z",
+  "checkpoint": {
+    "evidence": "Issue #1672; baseline fd28d0c56b6627352e990ebddee0397fd8c913f3; independent stale-reply repro",
+    "next": "Bind revision tickets to source content and prove old-fail/new-pass"
+  },
+  "branch": "work/ccr-mutation-audit",
+  "note": "Exceptional owner-directed new-node bootstrap recorded in #1672; existing canonical CAS store, no dispatcher changes."
+}
