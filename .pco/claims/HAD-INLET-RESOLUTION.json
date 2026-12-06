@@ -9,8 +9,8 @@
     "label": "plant-exchange-20261206"
   },
   "claimedAt": "2026-12-06T11:03:02.633Z",
-  "heartbeatAt": "2026-12-06T11:24:16.764Z",
-  "expiresAt": "2026-12-06T12:09:16.764Z",
+  "heartbeatAt": "2026-12-06T11:26:42.868Z",
+  "expiresAt": "2026-12-06T12:11:42.868Z",
   "branch": "work/plant-exchange-20261206",
   "predecessor": {
     "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
@@ -34,7 +34,7 @@
   },
   "pr": 1681,
   "checkpoint": {
-    "evidence": "Draft PR 1681 e5936339: ordinary three-layout CLI regression and containment challenges pass; typecheck, integrity, discovery and 13 source-consumer checks pass. Full local health stops at denied tsx IPC; hosted exact-head jobs queued. Binding refresh exposed two stale lighting provenance receipts, native recomputation underway.",
-    "next": "Finish receipt identity reconciliation, verify unchanged geometry, publish scoped follow-up and release for handoff. No complete physical operation or house adoption."
+    "evidence": "Draft PR 1681 exact 7c0063f0. Current/wider/failing ordinary CLI and body containment challenges pass; typecheck, integrity, discovery, 13 source/consumer tests pass. Two dependent native lighting receipts recomputed: only savedDocumentDigest differs, all results and SVGs unchanged. Full local health stops at denied tsx IPC; exact-head hosted validation pending. Physical operation held before installed-to-rolling support.",
+    "next": "Handoff draft without merge. Preserve 18-file result, exact replay inputs and annotated plan/section; inspect exact-head hosted CI before any integration. Close factory/capture/release/crew/threshold/receiver evidence before adoption."
   }
 }
