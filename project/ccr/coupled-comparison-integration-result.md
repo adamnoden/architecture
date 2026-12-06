@@ -8,13 +8,17 @@ warnings. The private stair feature is excluded.
 
 ## Frozen inputs and decisions
 
-The integration baseline is merged harness main
-`de5ebfb28faa2b87a8e7e84066b6b86e68340012`.
+The original integration baseline is merged harness main
+`de5ebfb28faa2b87a8e7e84066b6b86e68340012`. The next necessary source
+reconciliation incorporates accepted Door main
+`f0008146d485833536d2014945af2f0b7f4e24a5`; its production changes merge
+without a semantic conflict. Generated structural projections are regenerated
+from the combined actual typed graph.
 
 | Front | Frozen source head | Integration decision |
 | --- | --- | --- |
 | Compiler recovery | `5112af2e1103be833c6c64206887f9e777871577` (#1689) | Land together after joined proof; retain source-content result admission and nominal clearance diagnostics. |
-| Receiving comparison | `760df367902222e22b0b13f2e0e8f054aaf0cd1f` (#1691) | Land together; whole-route admission remains withheld. |
+| Receiving comparison | `760df367902222e22b0b13f2e0e8f054aaf0cd1f` (original recovered proof) | Land independently through #1691 before this held join; whole-route admission remains withheld. |
 | Conventional window | `13155bb3ff522d83e41cdb3bd340153610573fb2` | Land together; matched product, weather, fixing and physical handling remain qualified separately. |
 | Plant exchange | `ccbac84d10f4a00f2510b171ca721dff0626829a` (#1688) | Land together; first-motion and exterior handoff HOLDs remain. |
 | Drawing exemplars | `8bcda484c89211f595c7ff9c9898bac1817493ff` | Land together as source-bound exemplars; no final book or aesthetic acceptance. |
@@ -134,10 +138,32 @@ handoff must use the unmodified canonical operation against that actual graph,
 with exact CAS/readback and the current holder's readback. A failed operation
 is a hold, not permission to use another transport or bypass eligibility.
 
+At the necessary accepted-main reconciliation, `CCR-MUTATION-AUDIT` also
+changes from `complete` to `started` in the actual typed source. The commander
+independently reviewed the node and its recovery evidence: the bounded audit
+is retained, but its explicitly reopened integration has never landed on main;
+normal dependent-witness repair and fresh joined health/preflight remain
+unfinished. Its ID, dependencies, self-service policy and closeout evidence
+are unchanged. This is a truthful tracked execution-state correction, not a
+filtered graph or a change made solely to pass a renewal guard.
+
+RWT generation2 remains on its own branch and PR #1691; no cross-PR RWT
+ownership handoff occurred. Its accepted-Door-main candidate is
+`6a375a6dde717fc9b6da8b40c618bdb1fca5b547`, tree
+`935427debc6cbed370076ae5c7c7804dcdd43483`. This joined PR #1689 remains
+draft/HOLD until that independently owned candidate passes all hosted gates
+and lands. Then incorporate actual accepted RWT main, remove already-landed
+RWT Work/lease scope from this PR, and reprove the remaining composition.
+The six other declared claims bound to this joint branch do not confer RWT
+ownership or make the present join mergeable.
+
 ## Validation and reproduction
 
-Joined local validation: **42/42** relevant tests and TypeScript pass.
-Repository integrity and the 198-node acyclic control graph validate.
+Original joined local validation: **42/42** relevant tests and TypeScript pass.
+After accepted Door main incorporation, the nine mutation/composition tests,
+TypeScript, normal STR/Study checks and source-account audit pass again without
+any shared receipt regeneration. Repository integrity and the actual 199-node
+acyclic control graph validate.
 Normal STR, first-lighting and Study producer checks pass after regeneration. These
 checks use the existing methods and ordinary CLI, not a second compiler.
 

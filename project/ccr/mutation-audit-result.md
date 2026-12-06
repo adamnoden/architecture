@@ -62,3 +62,12 @@ Current-main harness integration passes all nine mutation/composition tests.
 The imported saved document and computed lighting receipts are byte-identical
 to the predecessor. No authored design, stage or physical evidence was changed
 by recovery. Fresh exact-head CI and publication preflight remain required.
+
+At the next necessary accepted-main reconciliation, the commander reviewed
+this actual recovery evidence and the typed node. The prospective lifecycle
+is corrected from `complete` to `started`: this explicitly reopened integration
+has not landed, and dependent digital-witness reconciliation plus joined
+health/publication gates remain unfinished. The bounded audit evidence, node
+identity, dependencies and dispatch policy are retained. Any renewal uses the
+unmodified canonical operation against this actual tracked graph; no caller
+removes or substitutes a complete node.
