@@ -19,6 +19,7 @@ flowchart LR
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
+    n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
   end
   subgraph g_HAD["HAD"]
@@ -207,6 +208,7 @@ flowchart LR
   class n_BCR_CONVERGENCE blocked;
   class n_HRS_SYNTHESIS blocked;
   class n_HRS_TECHNICAL blocked;
+  class n_RWT_FAILURE_REPLAY ready;
   class n_ROF_RWT_GATE blocked;
   class n_ROF_09 blocked;
   class n_RWT_08 blocked;
@@ -340,6 +342,7 @@ flowchart LR
     n_IAS_CRAFT_ROOM_KIT["IAS-CRAFT-ROOM-KIT<br/>Design a beautiful gravity-led prefabricated room kit with serviceable timber and tile surfaces<br/><b>DONE</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
+    n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
@@ -728,6 +731,8 @@ flowchart LR
   n_BCR_OCCUPATION --> n_BCR_PREFLIGHT
   n_TRIAD_GATE --> n_HRS_TECHNICAL
   n_CCR_IDENTITY --> n_HRS_TECHNICAL
+  n_RWT_07 --> n_RWT_FAILURE_REPLAY
+  n_CCR_CURRENT_COMPILE --> n_RWT_FAILURE_REPLAY
   n_BSR_ROOT --> n_ROF_00
   n_ROF_00 --> n_ROF_01
   n_ROF_01 --> n_ROF_02
@@ -1045,6 +1050,7 @@ flowchart LR
   class n_BCR_PROPORTIONALITY done;
   class n_BCR_PREFLIGHT done;
   class n_HRS_TECHNICAL blocked;
+  class n_RWT_FAILURE_REPLAY ready;
   class n_ROF_00 done;
   class n_ROF_01 done;
   class n_ROF_02 done;
