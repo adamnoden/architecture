@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "OAS-WINDOW-REPLACEMENT",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ced046bb-c473-4664-87b8-045723f59159",
   "holder": {
     "kind": "chatgpt",
     "label": "window-replacement-20261206"
   },
   "claimedAt": "2026-12-06T11:06:10.508Z",
-  "heartbeatAt": "2026-12-06T11:45:03.739Z",
-  "expiresAt": "2026-12-06T13:15:03.739Z",
+  "heartbeatAt": "2026-12-06T12:04:13.009Z",
+  "expiresAt": "2026-12-06T12:04:13.009Z",
   "checkpoint": {
     "evidence": "PR #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9;20 focused/source tests+179 controls pass; five prior plates byte-identical; hosted saved-document preparer passes",
     "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
@@ -18,5 +18,7 @@
   },
   "branch": "work/oas-window-replacement-20261206",
   "note": "Exceptional owner-directed bootstrap #1676. Proposed node not yet on main; automatic dispatcher remains fail-closed until registration. Exclusive window-replacement scope only; existing Study/plant/stair/revision work preserved.",
-  "pr": 1678
+  "pr": 1678,
+  "releasedAt": "2026-12-06T12:04:13.009Z",
+  "releaseReason": "handoff"
 }
