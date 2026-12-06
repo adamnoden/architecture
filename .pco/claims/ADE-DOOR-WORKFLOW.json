@@ -9,11 +9,12 @@
     "label": "door-staging-landing-recovery"
   },
   "claimedAt": "2026-12-06T15:24:33.826Z",
-  "heartbeatAt": "2026-12-06T15:24:33.826Z",
-  "expiresAt": "2026-12-06T17:24:33.826Z",
+  "heartbeatAt": "2026-12-06T15:26:13.857Z",
+  "expiresAt": "2026-12-06T17:26:13.857Z",
   "checkpoint": {
-    "evidence": "Existing draft #1682 exact ba44a02116dec42779fe5df5d2a34ad32842e722; substantive staged workflow/browser/native checks green; released ownership blocks health/preflight. Main harness merge de5ebfb28faa2b87a8e7e84066b6b86e68340012.",
-    "next": "Merge current main into scoped staging candidate, publish recovery head and retain ownership through exact-head CI and canonical preflight."
+    "evidence": "Recovery PR #1687 exact32e038da61a31fe21486ceb9f45c99ec53371078, treebcad99ab06fda79fdfaf7eb04664825c899f0488; ordinary source replays2/2 and production build pass; source differs predecessor only by merged harness. Separate Pages routing excludes staged workflow; no public launch.",
+    "next": "Inspect fresh exact-head CI, retain ownership through canonical preflight and merge if gates clear.",
+    "blocker": "Fresh CI in progress"
   },
   "branch": "work/ade-door-landing-20261206",
   "note": "Direct owner continuation 6 December2026. Reacquire existing released ADE-DOOR-WORKFLOW through canonical store against exact candidate node/current-main prerequisites; bootstrap absent on main until registration. Staging source only; no public launch or accepted design change.",
@@ -36,5 +37,6 @@
       "evidence": "Draft PR #1682 at exact remote ba44a02116dec42779fe5df5d2a34ad32842e722; static freeze2 Chromium consequence, desktop/touch-keyboard and all12 recovery cold checks passed; strict targeted TypeScript/build passed; no public launch. Main remains fd28d0c56b6627352e990ebddee0397fd8c913f3.",
       "next": "Owner review private candidate. Exact-head repository-wide CI remains held before any future integration; no merge authorised by this handoff."
     }
-  }
+  },
+  "pr": 1687
 }
