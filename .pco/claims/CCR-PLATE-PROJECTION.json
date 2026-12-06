@@ -9,11 +9,12 @@
     "label": "eight-front-drawing-integrator"
   },
   "claimedAt": "2026-12-06T15:25:57.315Z",
-  "heartbeatAt": "2026-12-06T17:07:23.339Z",
-  "expiresAt": "2026-12-06T21:07:23.339Z",
+  "heartbeatAt": "2026-12-06T18:55:22.255Z",
+  "expiresAt": "2026-12-06T22:55:22.255Z",
   "checkpoint": {
-    "evidence": "Joined head19d65a9dd6d872592e310508bcce3d8cb221587e treeebb723f959f70f5d4cddbf90951541c565895147 incorporates Door mainf0008146; focused and normal producer checks pass; drawing geometry and authored inputs unchanged",
-    "next": "Maintain ownership through independent RWT1691 landing, then incorporate actual main and reprove joined head before canonical publication preflight; no geometry adoption"
+    "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef incorporates actual Stair main861227cf;9 focused tests and normal producer/source checks pass; authored inputs and numerical/acceptance results unchanged",
+    "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
+    "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
   },
   "branch": "work/recover-ccr-mutation-20261206",
   "note": "Explicit owner-directed continuation recovery of existing planned bootstrap node; no geometry or aesthetic acceptance. Original source branch preserved.",
