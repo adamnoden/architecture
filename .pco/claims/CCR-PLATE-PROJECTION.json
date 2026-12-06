@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "CCR-PLATE-PROJECTION",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "7b4f22be-dd2c-4fd9-8f37-fcad5e8dd2b7",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "successor_inventory"
+  },
+  "claimedAt": "2026-12-06T11:08:51.016Z",
+  "heartbeatAt": "2026-12-06T11:08:51.016Z",
+  "expiresAt": "2026-12-06T11:53:51.016Z",
+  "checkpoint": {
+    "evidence": "Issue #1677; exceptional owner-directed new-node bootstrap; main fd28d0c56b6627352e990ebddee0397fd8c913f3",
+    "next": "Finish isolated candidate tests; publish one unmerged draft then release handoff"
+  },
+  "branch": "work/drawing-offensive-compiler-20261206",
+  "note": "Explicit scope recorded in #1677. New node lives in draft only; generic dispatch fails closed until registration or release."
+}
