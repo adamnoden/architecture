@@ -74,8 +74,8 @@ const additionalImplementationFiles = [
   'project/str/studies/distributed_floor_views.py',
   'project/mat/studies/ring-roof-pitch-case.py',
 ] as const
-const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
-const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
+const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'eastGroundReceiving', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
+const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'eastGroundReceiving', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
   'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier',
   'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
 type Settings = Readonly<Record<string, unknown>>
@@ -249,6 +249,7 @@ function admitStages(value: unknown): EngineeringStages {
     ...(Object.hasOwn(value, 'houseVerticalProfile') ? { houseVerticalProfile: settings(value.houseVerticalProfile, [], 'house vertical profile') } : {}),
     ...(Object.hasOwn(value, 'serviceFloor') ? { serviceFloor: settings(value.serviceFloor, ['caseId', 'settings'], 'service floor') } : {}),
     ...(Object.hasOwn(value, 'roofPitch') ? { roofPitch: settings(value.roofPitch, ['pitchDeg'], 'roof pitch') } : {}),
+    ...(Object.hasOwn(value, 'eastGroundReceiving') ? { eastGroundReceiving: settings(value.eastGroundReceiving, ['farEndWaterLevelMm', 'containment'], 'east ground receiving') } : {}),
     ...(Object.hasOwn(value, 'northCollector') ? { northCollector: settings(value.northCollector, northFields, 'north collector') } : {}),
     ...(Object.hasOwn(value, 'rearFoulVent') ? { rearFoulVent: settings(value.rearFoulVent, foulFields, 'rear foul vent') } : {}),
     ...(Object.hasOwn(value, 'inletSillInsert') ? { inletSillInsert: settings(value.inletSillInsert, insertFields, 'inlet sill insert') } : {}),
@@ -318,6 +319,7 @@ export async function compileEngineeringDocument(input: unknown) {
     houseVerticalProfile?: Awaited<ReturnType<typeof compile.houseVerticalProfileCase>>
     serviceFloor?: Awaited<ReturnType<typeof compile.serviceFloorCase>>
     roofPitch?: Awaited<ReturnType<typeof compile.roofPitch>>
+    eastGroundReceiving?: Awaited<ReturnType<typeof compile.eastGroundReceiving>>
     northCollector?: Awaited<ReturnType<typeof compile.northCollectorCase>>
     rearFoulVent?: Awaited<ReturnType<typeof compile.rearFoulVent>>
     inletSillInsert?: Awaited<ReturnType<typeof compile.inletSillInsert>>
@@ -350,6 +352,16 @@ export async function compileEngineeringDocument(input: unknown) {
   recordResult('occupiedServices', {}, base.occupiedServices)
   recordResult('selectedWaterEvent', {}, base.selectedWaterEvent)
   if (base.stairCorrespondence) recordResult('stairCorrespondence', {}, base.stairCorrespondence, ['plans', 'occupiedServices'])
+  if (stages.eastGroundReceiving) {
+    if (!exactKeys(stages.eastGroundReceiving, ['farEndWaterLevelMm', 'containment'])) {
+      throw new TypeError('The saved east receiving stage requires its level and complete source-keyed containment comparison')
+    }
+    const request = await compile.readEastGroundReceivingCase()
+    engineering.eastGroundReceiving = await compile.eastGroundReceiving({ ...request.receiving, ...stages.eastGroundReceiving })
+    recordResult('eastGroundReceiving', stages.eastGroundReceiving, engineering.eastGroundReceiving)
+    coordinationDiagnostics.push(...engineering.eastGroundReceiving.diagnostics.map(row => ({ ...row,
+      state: 'uncoordinated-comparisons' as const, stages: ['eastGroundReceiving'] })))
+  }
   if (stages.steelPrecast) {
     const request = await compile.readSteelPrecastCase()
     engineering.steelPrecast = await compile.steelPrecastCase({ ...request.comparison, settings: stages.steelPrecast })
@@ -367,6 +379,12 @@ export async function compileEngineeringDocument(input: unknown) {
     if (engineering.roofPitch.evidence.state === 'withheld-for-pitch-change') {
       water.applicability = { state: 'withheld-for-stage-change', controllingStage: 'roofPitch',
         reason: 'The returned water event retains its bound reference roof. It is not a recomputed event or applicable proof for the edited roof pitch.' }
+      const receiving = manifest.find(row => row.stage === 'eastGroundReceiving')
+      if (receiving) {
+        receiving.dependsOn = [...receiving.dependsOn, 'roofPitch']
+        receiving.applicability = { state: 'withheld-for-stage-change', controllingStage: 'roofPitch',
+          reason: 'The east receiving calculation retains its source catchment and duty; changing roof pitch does not recompute or admit that upstream water route.' }
+      }
     }
   }
   if (stages.structuralSuccessor) {
@@ -420,7 +438,7 @@ export async function compileEngineeringDocument(input: unknown) {
     recordResult('masonryFrame', stages.masonryFrame, engineering.masonryFrame, ['distributedFloor'])
     if (engineering.masonryFrame.roofCoupling) {
       const reason = 'The coupled structural roof retains ring master Z6600 and heel Z6860 mm, with no qualified roof-weather datum. The nominal/MAT weather geometry is a different source comparison; neither its roofPitch field nor the retained water event is evidence for this coupled structure.'
-      for (const companion of ['roofPitch', 'selectedWaterEvent']) {
+      for (const companion of ['roofPitch', 'selectedWaterEvent', 'eastGroundReceiving']) {
         const row = manifest.find(item => item.stage === companion)
         if (!row) continue
         const previous = row.applicability
@@ -450,7 +468,7 @@ export async function compileEngineeringDocument(input: unknown) {
     engineering.upperRoofBearing = await compile.upperRoofBearingCase(sharedUpperRoofBearing!)
     recordResult('upperRoofBearing', stages.upperRoofBearing, engineering.upperRoofBearing, ['distributedFloor', 'stages.masonryFrame'])
     const reason = 'Compression-only upper masonry seats replace the intermediate bilateral roof paths in one actual floor/roof/52-head comparison. Source-ground-0 axial point bearings and the inherited ring have no qualified weather datum, finite pad pressure/sliding, complete wall/roof load or installed acceptance.'
-    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'roofPitch', 'selectedWaterEvent']) {
+    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'roofPitch', 'selectedWaterEvent', 'eastGroundReceiving']) {
       const row = manifest.find(item => item.stage === stage)
       if (!row) continue
       const previous = row.applicability
@@ -666,7 +684,7 @@ export async function compileEngineeringDocument(input: unknown) {
   }
   if (engineering.floorSection) {
     const reason = 'The authored section replaces plate/membrane stiffness, work maps, actual mass and upper body starts in one roof/floor/52-head solve. Nominal plans and fixed-origin pressures are explicit controls; finish, stairs, services, weather tributaries, joints and reinforcement have not been adopted.'
-    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'roofPitch', 'selectedWaterEvent', 'houseVerticalProfile', 'serviceFloor', 'studyRoomKit', 'studyLighting', 'studyLightingLining', 'occupiedServices']) {
+    for (const stage of ['distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'roofPitch', 'selectedWaterEvent', 'eastGroundReceiving', 'houseVerticalProfile', 'serviceFloor', 'studyRoomKit', 'studyLighting', 'studyLightingLining', 'occupiedServices']) {
       const row = manifest.find(item => item.stage === stage)
       if (!row) continue
       const previous = row.applicability

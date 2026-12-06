@@ -2,8 +2,8 @@
   "schema": "str-upper-envelope-core-witness/1",
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "a61b58e394263e000dd0f93842a385d29d3cbf0550f9b9ee23c450746a57c19c",
-    "caseDigest": "626991cadfe869add7107e5c8bdfc32c3473a8458229935c25fb0ed7bac7cba9",
+    "bindingDigest": "72956190d6e7bdb2fe3f16cab2df591c2d7ee1e93b058eed865278fd7c1772cb",
+    "caseDigest": "b042a2f5d96a23a910d524aa5a7d096b0cffc1e2ad45c3cd723c594c3601b858",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
@@ -8255,8 +8255,8 @@
     "caseId": "rear-east-open-arch-known-vertical-only",
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "a61b58e394263e000dd0f93842a385d29d3cbf0550f9b9ee23c450746a57c19c",
-      "caseDigest": "6864b72edb227edd7bc23a3c56e8407981284fe3e3e94471dcd51ac1b4eae714",
+      "bindingDigest": "72956190d6e7bdb2fe3f16cab2df591c2d7ee1e93b058eed865278fd7c1772cb",
+      "caseDigest": "843d3c56a835d294c508e2a2bd678f6233b0bc57bb8f1732771505256ac2cc04",
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "files": {
         "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",

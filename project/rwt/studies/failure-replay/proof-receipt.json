@@ -1,0 +1,58 @@
+{
+  "schema": "water-failure-proof-receipt/1",
+  "baselineMain": "fd28d0c56b6627352e990ebddee0397fd8c913f3",
+  "recordedAt": "2026-12-06T11:21:18.224712+00:00",
+  "sourceBlobs": {
+    "compiler/reference-house/current-design/east-ground-receiving.ts": "0ec8654d7e0e52a224400cabb35315a7a4c8d0f1",
+    "compiler/reference-house/current-design/engineering-document.ts": "2fa3438805836ec85ba962730e8c7e298bb1f8a5",
+    "compiler/reference-house/current-design-water-failure.test.ts": "defcb58fffacba1c6e2f11dc071246047193ccc1",
+    "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+    "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
+    "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
+    "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
+    "project/ccr/studies/source-coverage.json": "0fe2e04d584d703e503ee5035f91fccc93bde87d"
+  },
+  "cases": {
+    "existing": {
+      "documentSha256": "5c9ef3907fde6198f44a3c769401a0ef5eb5fb133a47f659cd798315aca3c626",
+      "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
+      "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
+      "comparisonStatus": "withheld",
+      "artifacts": {
+        "plan": "5df49bdbbc45b4f974a80935892b74b6f8a80bc30d69a5f3a8430f48d57fd292",
+        "section": "71b0908e6423540fe8aceb31a081a6491dd665b14145dc4f2188990b970ebbf2"
+      }
+    },
+    "higher-rims": {
+      "documentSha256": "997543abf4fcd344e3ca520d2d5005aa01502eac877243ae5ee4877f9114e8b8",
+      "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
+      "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
+      "comparisonStatus": "within-declared-comparison",
+      "artifacts": {
+        "plan": "b731c6bf60a33ef84a9ff42917c6a389b41b0cbc2fb3251f6bb53d6b0184710f",
+        "section": "486a7ee439cd80012a8c7062fc315df2b7cb27d948d0be7235ff1d4beea7938b"
+      }
+    },
+    "low-rims": {
+      "documentSha256": "4b136a47d6d69289adec6601ee204668c1cde316b6c88312594238d1f984a35a",
+      "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
+      "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
+      "comparisonStatus": "rejected",
+      "artifacts": {
+        "plan": "61aa652d420d788ea795e39ea8e2bc4df9ad71fb6c7c96d9797534fdaac55888",
+        "section": "c9acf7d53892ad3d505ea3ff83cf7d274cb0f3a1abdcc5d8fe1c43bae40fcad2"
+      }
+    }
+  },
+  "wholeRouteAdmission": "withheld",
+  "physicalEventPerformed": false,
+  "validation": {
+    "finalWaterTests": 3,
+    "earlierFocusedTests": 8,
+    "existingDocumentRegressions": 2,
+    "controlTests": 189,
+    "typecheck": "passed",
+    "repositoryIntegrity": "passed",
+    "canonicalCheck": "local tsx IPC EPERM after type/control; exact-head hosted full health required"
+  }
+}

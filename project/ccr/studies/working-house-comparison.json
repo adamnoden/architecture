@@ -1089,8 +1089,8 @@
   },
   "bindings": {
     "disciplines": {
-      "had-closed-service-floor": "a5348db1b7d8c573739ba64dc259bd6557ac66dc37bb48b2b634c294ed617783",
-      "had-fixed-inlet-arrangement": "39982f10d2cb855fd42a04c14e1d88bfc2c7e20b178db7833c81a660b60897c3",
+      "had-closed-service-floor": "6f3733ec9a9ce8f0a35e6cb80c2fa118efeea50e521fe3277e095786ff9b8a93",
+      "had-fixed-inlet-arrangement": "0d090b7c21f338e980faa61c0be133050de207285cd19df5c5514a8127b088dd",
       "had-house-vertical-profile": "6eeee59a1f2024e2bd6433faf1dd2b0e13d30518aed0a0f27318676547f733a0",
       "had-inlet-indoor-reference": "17c2db4157befd9b00eab6e7d18e3fe46a2d7e9145581fc387c62c2f1475e732",
       "had-inlet-south-development": "0519b492e2ef81c613841a8878a9435a2fe3986149e8ba16e251108029eeba58",
@@ -1099,15 +1099,15 @@
       "had-inlet-south-sill-insert": "d1778ea01f5bf146c3eb2981f1f21c9bcc8606c43addf27c1ec5ae732d99e85e",
       "had-occupied-services": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "had-selected-water": "3c8bac4e6cdbae0d451901a086250233e07a1f1138a80b1cd0824d22e92f4576",
-      "ias-study-lighting": "0ea67465050526b95fea5949d1f0d7a235ba29a58cb1086cb5f924644934a24d",
+      "ias-study-lighting": "06dcf517ca0d9c95542ccda9ae020e96f347f4af996be28363561a28d3c74eb3",
       "ias-study-room-perspective": "a360f3e4bcc17cfddd9e6f17d56397315eadc7cc5efb6c5626b96a9046fb06db",
       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
       "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
-      "str-masonry-frame-comparison": "e683975b0a0a8c4aa049ca38a853b64534d51925e5c2d5d94cfdd64c86c7fb4d",
-      "str-steel-precast-comparison": "415eafc06b761b181994963987cca1a4a6e4a161e09c65303ae4e86da31978c1",
-      "str-vertical-floor-comparison": "609732f1acfeab9e70b8bf83fd833924016705dfe5184a7845f2e84dcc28cecb"
+      "str-masonry-frame-comparison": "49197d49bde36948c3e965b417ab8d74a38ef4e0667bbbaaa4c14c18006d0739",
+      "str-steel-precast-comparison": "20b97d0ab860bc802f0f0d4826f2d7af1027f31e5dcb18c04919d64e0df8cdaa",
+      "str-vertical-floor-comparison": "22fc793d6c6184a260742f44fb106aa0e50893f290417ea5e7ed22a8c1063bc2"
     },
     "authoredDefaults": {
       "project/ias/studies/crafted-study-handling-plan.json": "0f6a79b10a36e95004e341c65650437b4f34d294",
@@ -1198,10 +1198,10 @@
       "compiler/reference-house/current-design/compile.ts": "c66688d17466b9d06303362c97aa48b4753c2419",
       "compiler/reference-house/current-design/court-intake.ts": "00adf63ff58cfed8227cd7e93b848416d4a769ae",
       "compiler/reference-house/current-design/dpc-origin-ledger.ts": "4545dc0105e4f544dd1959482a27822ddbcb526e",
-      "compiler/reference-house/current-design/east-ground-receiving.ts": "b34501a22db72a1757af8b26ba6aaf8c969b3692",
+      "compiler/reference-house/current-design/east-ground-receiving.ts": "0ec8654d7e0e52a224400cabb35315a7a4c8d0f1",
       "compiler/reference-house/current-design/edit.ts": "c8ba3e791229301388dd082191aca0c7a8c76062",
       "compiler/reference-house/current-design/editor-specimen.ts": "38751766fd73c37af1f4ff6366fe0f1268dc9e95",
-      "compiler/reference-house/current-design/engineering-document.ts": "1e6c689d5579db612da4bd1ab350489d485d8fc3",
+      "compiler/reference-house/current-design/engineering-document.ts": "2fa3438805836ec85ba962730e8c7e298bb1f8a5",
       "compiler/reference-house/current-design/engineering-edit.ts": "44d7c4dada59631641928eb4c74ea107fedc4eae",
       "compiler/reference-house/current-design/georgian-source.ts": "a2c9029ac264ec6d1985b01746afb4c4f482948f",
       "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
