@@ -1,23 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "PCO-STAIR-ROUTE",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "5a2896b4-2e79-485b-8424-46f1e0c44742",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "3c99af04-b4fa-4cfa-8e54-458550455541",
   "holder": {
     "kind": "chatgpt",
-    "label": "Stair route registration commander"
+    "label": "stair-registration-recovery"
   },
-  "claimedAt": "2026-12-06T11:02:29.042Z",
-  "heartbeatAt": "2026-12-06T11:40:44.574Z",
-  "expiresAt": "2026-12-06T11:40:44.574Z",
+  "claimedAt": "2026-12-06T15:22:26.325Z",
+  "heartbeatAt": "2026-12-06T15:22:26.325Z",
+  "expiresAt": "2026-12-06T17:22:26.325Z",
   "checkpoint": {
-    "evidence": "PR #1675 exact head 5008b7d15fa67e904aea79bad1ae6509e9c09ff0; 177 control tests; 4/5 hosted checks green",
-    "next": "Await full repository health; fresh publication preflight; integrate registration only and release bootstrap",
-    "blocker": "Exact-head full health still running; no feature ownership yet"
+    "evidence": "Recover original registration #1675 head5008b7d15fa67e904aea79bad1ae6509e9c09ff0 onto main de5ebfb28faa2b87a8e7e84066b6b86e68340012",
+    "next": "Publish registration-only recovery PR, retain ownership through fresh exact-headCI/preflight"
   },
-  "branch": "work/stair-route-registration-20261206",
-  "pr": 1675,
-  "releasedAt": "2026-12-06T11:40:44.574Z",
-  "releaseReason": "handoff"
+  "branch": "work/stair-registration-recovery-20261206",
+  "note": "Explicit owner-directed bootstrap recovery: node absent from main, submitted complete registration acquired with planned in-memory bootstrap definition. No feature/source authority change.",
+  "predecessor": {
+    "leaseId": "5a2896b4-2e79-485b-8424-46f1e0c44742",
+    "generation": 1,
+    "branch": "work/stair-route-registration-20261206",
+    "pr": 1675,
+    "checkpoint": {
+      "evidence": "PR #1675 exact head 5008b7d15fa67e904aea79bad1ae6509e9c09ff0; 177 control tests; 4/5 hosted checks green",
+      "next": "Await full repository health; fresh publication preflight; integrate registration only and release bootstrap",
+      "blocker": "Exact-head full health still running; no feature ownership yet"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "5a2896b4-2e79-485b-8424-46f1e0c44742",
+    "generation": 1,
+    "branch": "work/stair-route-registration-20261206",
+    "pr": 1675,
+    "checkpoint": {
+      "evidence": "PR #1675 exact head 5008b7d15fa67e904aea79bad1ae6509e9c09ff0; 177 control tests; 4/5 hosted checks green",
+      "next": "Await full repository health; fresh publication preflight; integrate registration only and release bootstrap",
+      "blocker": "Exact-head full health still running; no feature ownership yet"
+    }
+  }
 }
