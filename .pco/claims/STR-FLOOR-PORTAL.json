@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 87,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "33f4a8b5-f873-4824-8fec-67a8f8879570",
   "holder": {
     "kind": "chatgpt",
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T19:49:18.647Z",
-  "heartbeatAt": "2026-12-06T19:49:18.647Z",
-  "expiresAt": "2026-12-06T23:49:18.647Z",
+  "heartbeatAt": "2026-12-06T21:51:36.000Z",
+  "expiresAt": "2026-12-06T21:51:36.000Z",
   "checkpoint": {
     "evidence": "Actual main349934e9 contains accepted standalone WC pin and released STR86; joined STRfixture052b2541 differs from standaloneaf8c0a58 only source identities; current joint consumer still refuses; owning source review and original/new stdout comparison required",
     "next": "Incorporate accepted main preserving closeout text, rebind only reviewed actual joined STR fixture pin, compare all normal stdout exceptsourceGitBlobs and all negative guards, run full existing STR JS suite and fresh jointCI/preflight; no structural design change"
@@ -37,5 +37,7 @@
       "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual STR node planned and design/lifecycle unchanged; only reviewed digital WC fixture pin rebind, normal stdout differs solely sourceGitBlobs; all84 STR JS tests at unchanged source and scoped13 checks after registration merge pass; exact-byte negative guards retained",
       "next": "Keep existing STR86 on independent1691 through fresh exact-head CI and both publication preflights; after verified RWT landing release or handoff normally before any joint STR reacquisition; no cross-PR metadata transfer; merge requires coordinator lock"
     }
-  }
+  },
+  "releasedAt": "2026-12-06T21:51:36.000Z",
+  "releaseReason": "handoff"
 }
