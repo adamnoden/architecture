@@ -9,11 +9,11 @@
     "label": "plant-landing-recovery"
   },
   "claimedAt": "2026-12-06T15:24:49.757Z",
-  "heartbeatAt": "2026-12-06T17:09:35.514Z",
-  "expiresAt": "2026-12-06T21:09:35.514Z",
+  "heartbeatAt": "2026-12-06T18:57:40.522Z",
+  "expiresAt": "2026-12-06T22:57:40.522Z",
   "checkpoint": {
-    "evidence": "Joint PR1689 actual published19d65a9d treeebb723f9; plant authored inputs/kernel/reviews/SVGs retained; fullgraph ordinary renewal while sole shared integrator owns separate computed projection witness",
-    "next": "Retain HADgen82 through fresh exact-head CI and final canonical publication preflight; physical HOLD and no adopted design unchanged"
+    "evidence": "Actual published joint44025872 tree3b3dc8f1 includes accepted Stair main861227cf;9focused/normalchecks pass and shared documents/results exact; full published graph normal renewal only",
+    "next": "HOLD: RWT1691 first, then canonical STR release/reacquisition for branch-specific WC pin; retain HADgen82 through joint exactCI/final publication preflight; no physical or adopted design acceptance"
   },
   "branch": "work/recover-ccr-mutation-20261206",
   "predecessor": {
