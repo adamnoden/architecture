@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ovid’s House · Try a door position</title></head>
+<body>
+<main>
+  <header><p class="eyebrow">OVID’S HOUSE / DESIGN STUDY</p><h1>What if this door moved?</h1><p class="intro">Try another position for the Family Bath door. Review the plan, then decide whether to keep it in your browser draft.</p><p class="source"><strong>Nominal Reference House</strong> · RH-LAYOUT-REVISION-02<br>This is a schematic source, separate from the occupied house. The house itself stays untouched.</p></header>
+  <div class="workspace">
+    <section class="drawing-column" aria-label="First floor plan and linked section">
+      <div class="drawing-top"><h2>First floor</h2><button id="find-door" type="button">Find Family Bath door</button></div>
+      <p id="plan-caption" class="caption">Saved browser draft</p>
+      <div id="plan" class="plan" aria-label="First floor plan"></div>
+      <p class="legend"><span></span> Family Bath door · tap the outlined door or use Find</p>
+      <details id="saved-comparison"><summary>Compare with saved plan</summary><div id="saved-plan" class="plan comparison" aria-label="Saved plan comparison"></div></details>
+      <section class="section-context" aria-labelledby="section-title"><p class="eyebrow">LINKED SECTION</p><h2 id="section-title">Family Bath door</h2><p class="held">Candidate section unavailable</p><p>The nominal plan has no door head or sill heights. A section cannot show this proposal from the same source. No substitute geometry is drawn.</p><p id="section-selection" class="mono">FIRST/family-bath-door · FIRST/wet-spine</p></section>
+    </section>
+    <aside aria-label="Door inspector">
+      <div class="card"><p class="eyebrow">SELECTED DOOR</p><h2 id="door-heading" tabindex="-1">Family Bath</h2><p id="saved-position"></p><dl id="door-facts"></dl><button id="edit-position" type="button" class="primary">Try a different position</button>
+      <form id="position-form" hidden><label for="door-centre">Door centre from south datum (mm)</label><p class="help" id="datum-help">Along the existing wall, measured from the south edge of the house. Width, host wall and swing stay the same.</p><div class="number-row"><input id="door-centre" type="number" step="any" required aria-describedby="datum-help"><button id="review" type="submit" class="primary">Review position</button></div><div class="examples"><button id="try-plausible" type="button">Try 5700 mm</button><button id="try-failure" type="button">Try host-end failure</button></div><button id="cancel" type="button">Cancel proposal</button></form>
+      <p id="notice" role="status" aria-live="polite"></p><p id="error" role="alert"></p></div>
+      <section id="review-panel" class="card" aria-labelledby="review-heading" hidden><p class="eyebrow">PROPOSAL / NOT SAVED</p><h2 id="review-heading" tabindex="-1">Review the change</h2><p id="proposed-position"></p><p id="host-context"></p><table><caption>What this review can answer</caption><thead><tr><th>Result</th><th>Evidence</th></tr></thead><tbody id="witnesses"></tbody></table><details><summary>Compiler receipt</summary><pre id="receipt"></pre></details><button id="commit" type="button" class="primary">Keep in browser draft</button><p class="help">Keeps this nominal draft only. Held checks stay held.</p></section>
+      <section class="card" aria-label="Draft recovery"><h2>Your browser draft</h2><p id="draft-status" role="status" tabindex="-1"></p><div class="draft-actions"><button id="undo" type="button">Undo</button><button id="redo" type="button">Redo</button><button id="export" type="button">Export draft</button><button id="import" type="button">Import draft</button></div><input id="draft-file" type="file" accept=".json,application/json" hidden><p class="help">Kept changes and Undo history return when you reload this page on the same browser. Export carries the design, without history.</p></section>
+    </aside>
+  </div>
+  <footer>Staging candidate · one hosted door position only · local storage can be cleared by the browser</footer>
+</main><script type="module" src="./door-editor.ts"></script>
+</body></html>
