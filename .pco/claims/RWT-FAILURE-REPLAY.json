@@ -1,24 +1,43 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "0aac7b35-1b27-474a-9a08-ccc456f10a01",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "22c5c871-6d9b-47b1-a249-4f5a7486fb3a",
   "holder": {
     "kind": "chatgpt",
-    "label": "Water-failure comparison commander"
+    "label": "shared-records-integration-20261206"
   },
-  "claimedAt": "2026-12-06T11:05:22.420Z",
-  "heartbeatAt": "2026-12-06T11:25:13.433Z",
-  "expiresAt": "2026-12-06T11:25:13.433Z",
+  "claimedAt": "2026-12-06T15:23:31.344Z",
+  "heartbeatAt": "2026-12-06T15:23:31.344Z",
+  "expiresAt": "2026-12-06T18:23:31.344Z",
   "checkpoint": {
-    "evidence": "Draft PR1683 head f6f8c286ed811e2124406bf516451a0ea3fbca51 tree74cccca6082ea79e881de2a8989a65d67d5e3893; three saved replays, independent review, final focused tests/typecheck/integrity pass; proof-receipt.json",
-    "next": "Reconcile source consumers and main, require exact-head full CI, then acquire ownership and publication preflight before any merge; preserve physical/roof/outfall holds",
-    "blocker": "Draft handoff; hosted full health pending, whole-route admission withheld"
+    "evidence": "Owner ZERG continuation; predecessor released gen1; unfinished source-binding/CI integration",
+    "next": "Refresh normal compiler bindings only, prove authored design/stages unchanged, rerun both consumers and exact-head CI"
   },
-  "branch": "work/rwt-failure-replay-20261206",
-  "note": "Exceptional owner-directed new-node bootstrap #1674. Unknown node may fail automatic dispatch closed until registration; no dispatcher changes and no structural/drawing/stair/Study ownership.",
+  "branch": "work/recover-rwt-failure-20261206",
   "pr": 1683,
-  "releasedAt": "2026-12-06T11:25:13.433Z",
-  "releaseReason": "handoff"
+  "note": "Exceptional absent-main recovery of same owner-directed bootstrap ID; candidate complete marker not accepted on main. Explicit started recovery scope; normal acquireClaimFromStore CAS, no force or dispatcher changes.",
+  "predecessor": {
+    "leaseId": "0aac7b35-1b27-474a-9a08-ccc456f10a01",
+    "generation": 1,
+    "branch": "work/rwt-failure-replay-20261206",
+    "pr": 1683,
+    "checkpoint": {
+      "evidence": "Draft PR1683 head f6f8c286ed811e2124406bf516451a0ea3fbca51 tree74cccca6082ea79e881de2a8989a65d67d5e3893; three saved replays, independent review, final focused tests/typecheck/integrity pass; proof-receipt.json",
+      "next": "Reconcile source consumers and main, require exact-head full CI, then acquire ownership and publication preflight before any merge; preserve physical/roof/outfall holds",
+      "blocker": "Draft handoff; hosted full health pending, whole-route admission withheld"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "0aac7b35-1b27-474a-9a08-ccc456f10a01",
+    "generation": 1,
+    "branch": "work/rwt-failure-replay-20261206",
+    "pr": 1683,
+    "checkpoint": {
+      "evidence": "Draft PR1683 head f6f8c286ed811e2124406bf516451a0ea3fbca51 tree74cccca6082ea79e881de2a8989a65d67d5e3893; three saved replays, independent review, final focused tests/typecheck/integrity pass; proof-receipt.json",
+      "next": "Reconcile source consumers and main, require exact-head full CI, then acquire ownership and publication preflight before any merge; preserve physical/roof/outfall holds",
+      "blocker": "Draft handoff; hosted full health pending, whole-route admission withheld"
+    }
+  }
 }
