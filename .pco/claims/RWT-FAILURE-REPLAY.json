@@ -9,11 +9,11 @@
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T15:23:31.344Z",
-  "heartbeatAt": "2026-12-06T15:34:48.525Z",
-  "expiresAt": "2026-12-06T18:34:48.525Z",
+  "heartbeatAt": "2026-12-06T16:10:42.423Z",
+  "expiresAt": "2026-12-06T19:10:42.423Z",
   "checkpoint": {
-    "evidence": "PR1691 head760df367902222e22b0b13f2e0e8f054aaf0cd1f; normal binding refresh; design stages exactb6a2974; both stale consumers exit0; eight water tests and TypeScript pass",
-    "next": "Require exact-head health and normal publication preflight; keep physical holds"
+    "evidence": "Independent OWN RWT PR1691 heade09500b3 tree71c5b0ef; normal standalone STR7JSON46provenance-only leaves, all other payload/SVG exact; normal check/sourceaudit pass; branch and PR ownership unchanged",
+    "next": "Keep existing own-branch RWT ownership through fresh exact-head health and publication preflight; no cross-lane metadata transfer"
   },
   "branch": "work/recover-rwt-failure-20261206",
   "pr": 1691,
