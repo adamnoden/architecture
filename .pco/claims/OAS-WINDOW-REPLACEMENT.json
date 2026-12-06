@@ -1,24 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "OAS-WINDOW-REPLACEMENT",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "ced046bb-c473-4664-87b8-045723f59159",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "4534bd9d-cfb6-492c-a085-29cea79bb02e",
   "holder": {
     "kind": "chatgpt",
-    "label": "window-replacement-20261206"
+    "label": "window-landing-continuation"
   },
-  "claimedAt": "2026-12-06T11:06:10.508Z",
-  "heartbeatAt": "2026-12-06T12:04:13.009Z",
-  "expiresAt": "2026-12-06T12:04:13.009Z",
+  "claimedAt": "2026-12-06T15:24:00.058Z",
+  "heartbeatAt": "2026-12-06T15:24:00.058Z",
+  "expiresAt": "2026-12-06T17:24:00.058Z",
   "checkpoint": {
-    "evidence": "PR #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9;20 focused/source tests+179 controls pass; five prior plates byte-identical; hosted saved-document preparer passes",
-    "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
-    "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
+    "evidence": "Existing draft #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9; exact released predecessor and substantive checks observed; owner-directed continuation",
+    "next": "Rebase bounded window comparison on current main; coordinate sole shared records owner; publish fresh exact-head validation"
   },
-  "branch": "work/oas-window-replacement-20261206",
-  "note": "Exceptional owner-directed bootstrap #1676. Proposed node not yet on main; automatic dispatcher remains fail-closed until registration. Exclusive window-replacement scope only; existing Study/plant/stair/revision work preserved.",
-  "pr": 1678,
-  "releasedAt": "2026-12-06T12:04:13.009Z",
-  "releaseReason": "handoff"
+  "branch": "work/recover-oas-window-20261206",
+  "note": "Owner-directed recovery of existing absent-main bootstrap #1676. Same canonical acquire/CAS, explicit started scope because integration is unfinished; no force or policy change.",
+  "predecessor": {
+    "leaseId": "ced046bb-c473-4664-87b8-045723f59159",
+    "generation": 1,
+    "branch": "work/oas-window-replacement-20261206",
+    "pr": 1678,
+    "checkpoint": {
+      "evidence": "PR #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9;20 focused/source tests+179 controls pass; five prior plates byte-identical; hosted saved-document preparer passes",
+      "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
+      "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "ced046bb-c473-4664-87b8-045723f59159",
+    "generation": 1,
+    "branch": "work/oas-window-replacement-20261206",
+    "pr": 1678,
+    "checkpoint": {
+      "evidence": "PR #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9;20 focused/source tests+179 controls pass; five prior plates byte-identical; hosted saved-document preparer passes",
+      "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
+      "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
+    }
+  }
 }
