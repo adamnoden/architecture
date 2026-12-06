@@ -1,42 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 86,
-  "state": "released",
-  "leaseId": "405953ab-a546-45d5-b7f2-321a9e988eee",
+  "generation": 87,
+  "state": "claimed",
+  "leaseId": "33f4a8b5-f873-4824-8fec-67a8f8879570",
   "holder": {
     "kind": "chatgpt",
     "label": "shared-records-integration-20261206"
   },
-  "claimedAt": "2026-12-06T17:41:02.423Z",
-  "heartbeatAt": "2026-12-06T19:47:04.764Z",
-  "expiresAt": "2026-12-06T19:47:04.764Z",
+  "claimedAt": "2026-12-06T19:49:18.647Z",
+  "heartbeatAt": "2026-12-06T19:49:18.647Z",
+  "expiresAt": "2026-12-06T23:49:18.647Z",
   "checkpoint": {
-    "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual STR node planned and design/lifecycle unchanged; only reviewed digital WC fixture pin rebind, normal stdout differs solely sourceGitBlobs; all84 STR JS tests at unchanged source and scoped13 checks after registration merge pass; exact-byte negative guards retained",
-    "next": "Keep existing STR86 on independent1691 through fresh exact-head CI and both publication preflights; after verified RWT landing release or handoff normally before any joint STR reacquisition; no cross-PR metadata transfer; merge requires coordinator lock"
+    "evidence": "Actual main349934e9 contains accepted standalone WC pin and released STR86; joined STRfixture052b2541 differs from standaloneaf8c0a58 only source identities; current joint consumer still refuses; owning source review and original/new stdout comparison required",
+    "next": "Incorporate accepted main preserving closeout text, rebind only reviewed actual joined STR fixture pin, compare all normal stdout exceptsourceGitBlobs and all negative guards, run full existing STR JS suite and fresh jointCI/preflight; no structural design change"
   },
-  "branch": "work/recover-rwt-failure-20261206",
-  "pr": 1691,
+  "branch": "work/recover-ccr-mutation-20261206",
+  "pr": 1689,
+  "note": "New canonical generation for distinct joined digital WC negative-witness source pin after predecessor1691 merged8afa and STRgeneration86 releasedhandoff; all physical/design/lifecycle limits retained; no cross-PR lease transfer",
   "predecessor": {
-    "leaseId": "7ac35328-c704-427b-8ffa-0fb7f1fbc252",
-    "generation": 85,
-    "branch": "work/zerg-str-formed-wc-witness-20261204",
-    "pr": 1663,
+    "leaseId": "405953ab-a546-45d5-b7f2-321a9e988eee",
+    "generation": 86,
+    "branch": "work/recover-rwt-failure-20261206",
+    "pr": 1691,
     "checkpoint": {
-      "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
-      "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
+      "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual STR node planned and design/lifecycle unchanged; only reviewed digital WC fixture pin rebind, normal stdout differs solely sourceGitBlobs; all84 STR JS tests at unchanged source and scoped13 checks after registration merge pass; exact-byte negative guards retained",
+      "next": "Keep existing STR86 on independent1691 through fresh exact-head CI and both publication preflights; after verified RWT landing release or handoff normally before any joint STR reacquisition; no cross-PR metadata transfer; merge requires coordinator lock"
     }
   },
   "recoverySource": {
-    "leaseId": "7ac35328-c704-427b-8ffa-0fb7f1fbc252",
-    "generation": 85,
-    "branch": "work/zerg-str-formed-wc-witness-20261204",
-    "pr": 1663,
+    "leaseId": "405953ab-a546-45d5-b7f2-321a9e988eee",
+    "generation": 86,
+    "branch": "work/recover-rwt-failure-20261206",
+    "pr": 1691,
     "checkpoint": {
-      "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
-      "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
+      "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual STR node planned and design/lifecycle unchanged; only reviewed digital WC fixture pin rebind, normal stdout differs solely sourceGitBlobs; all84 STR JS tests at unchanged source and scoped13 checks after registration merge pass; exact-byte negative guards retained",
+      "next": "Keep existing STR86 on independent1691 through fresh exact-head CI and both publication preflights; after verified RWT landing release or handoff normally before any joint STR reacquisition; no cross-PR metadata transfer; merge requires coordinator lock"
     }
-  },
-  "releasedAt": "2026-12-06T19:47:04.764Z",
-  "releaseReason": "handoff"
+  }
 }
