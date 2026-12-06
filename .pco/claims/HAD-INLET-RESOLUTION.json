@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 80,
-  "state": "released",
-  "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
+  "generation": 81,
+  "state": "claimed",
+  "leaseId": "f8899229-0bdd-4ead-8da9-622d5c1cb4ea",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg HAD GPT-6.2 Astra"
+    "label": "plant-exchange-20261206"
   },
-  "claimedAt": "2026-12-04T02:56:18.438Z",
-  "heartbeatAt": "2026-12-04T10:04:42.765Z",
-  "expiresAt": "2026-12-04T10:04:42.765Z",
-  "checkpoint": {
-    "evidence": "Exact repaired #1661 0aa4723c/tree dc2f8e73 restores identical runtime bindings and leaves three standalone study/test/docs paths. Four focused, type/audit/discovery, both original stale-entry prerequisites, saved finite result and 96 input prepare pass locally. Hosted feedback and four substantive Validate jobs green.",
-    "next": "Wait for full exact Validate and canonical publication preflight, check current main and hosted results, merge with expected head, verify exact landed tree and release gen80 handoff. No physical or owner acceptance."
-  },
-  "branch": "work/zerg-had-utility-cold-arm-20261204",
+  "claimedAt": "2026-12-06T11:03:02.633Z",
+  "heartbeatAt": "2026-12-06T11:03:02.633Z",
+  "expiresAt": "2026-12-06T11:48:02.633Z",
+  "branch": "work/plant-exchange-20261206",
   "predecessor": {
-    "leaseId": "0430f5b4-b830-4bf6-9993-ec1093f437d1",
-    "generation": 79,
-    "branch": "work/zerg-ias-had-convergence-20261203",
-    "pr": 1659,
+    "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
+    "generation": 80,
+    "branch": "work/zerg-had-utility-cold-arm-20261204",
+    "pr": 1661,
     "checkpoint": {
-      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657; source-cut graph and owning tests unchanged. Next local wet bay rejected against actual heat pump and cargo lift; full trial branch held, not adopted or published.",
-      "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
+      "evidence": "Exact repaired #1661 0aa4723c/tree dc2f8e73 restores identical runtime bindings and leaves three standalone study/test/docs paths. Four focused, type/audit/discovery, both original stale-entry prerequisites, saved finite result and 96 input prepare pass locally. Hosted feedback and four substantive Validate jobs green.",
+      "next": "Wait for full exact Validate and canonical publication preflight, check current main and hosted results, merge with expected head, verify exact landed tree and release gen80 handoff. No physical or owner acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "0430f5b4-b830-4bf6-9993-ec1093f437d1",
-    "generation": 79,
-    "branch": "work/zerg-ias-had-convergence-20261203",
-    "pr": 1659,
+    "leaseId": "456bc8a6-eefb-46b3-add4-9e52144214b2",
+    "generation": 80,
+    "branch": "work/zerg-had-utility-cold-arm-20261204",
+    "pr": 1661,
     "checkpoint": {
-      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657; source-cut graph and owning tests unchanged. Next local wet bay rejected against actual heat pump and cargo lift; full trial branch held, not adopted or published.",
-      "next": "Commander waits for four new exact-head CI workflows, then both current-main preflights, guarded merge and handoff; hourly dispatcher wake maintains this same execution."
+      "evidence": "Exact repaired #1661 0aa4723c/tree dc2f8e73 restores identical runtime bindings and leaves three standalone study/test/docs paths. Four focused, type/audit/discovery, both original stale-entry prerequisites, saved finite result and 96 input prepare pass locally. Hosted feedback and four substantive Validate jobs green.",
+      "next": "Wait for full exact Validate and canonical publication preflight, check current main and hosted results, merge with expected head, verify exact landed tree and release gen80 handoff. No physical or owner acceptance."
     }
-  },
-  "pr": 1661,
-  "releasedAt": "2026-12-04T10:04:42.765Z",
-  "releaseReason": "handoff"
+  }
 }
