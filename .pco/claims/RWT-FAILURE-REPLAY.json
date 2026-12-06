@@ -9,12 +9,14 @@
     "label": "Water-failure comparison commander"
   },
   "claimedAt": "2026-12-06T11:05:22.420Z",
-  "heartbeatAt": "2026-12-06T11:05:22.420Z",
-  "expiresAt": "2026-12-06T13:05:22.420Z",
+  "heartbeatAt": "2026-12-06T11:24:18.185Z",
+  "expiresAt": "2026-12-06T12:09:18.185Z",
   "checkpoint": {
-    "evidence": "Issue #1674; exact main fd28d0c56b6627352e990ebddee0397fd8c913f3; current N/E source replay",
-    "next": "Integrate bounded receiving replay into saved engineering document; independent adverse review"
+    "evidence": "Draft PR1683 head f6f8c286ed811e2124406bf516451a0ea3fbca51 tree74cccca6082ea79e881de2a8989a65d67d5e3893; three saved replays, independent review, final focused tests/typecheck/integrity pass; proof-receipt.json",
+    "next": "Reconcile source consumers and main, require exact-head full CI, then acquire ownership and publication preflight before any merge; preserve physical/roof/outfall holds",
+    "blocker": "Draft handoff; hosted full health pending, whole-route admission withheld"
   },
   "branch": "work/rwt-failure-replay-20261206",
-  "note": "Exceptional owner-directed new-node bootstrap #1674. Unknown node may fail automatic dispatch closed until registration; no dispatcher changes and no structural/drawing/stair/Study ownership."
+  "note": "Exceptional owner-directed new-node bootstrap #1674. Unknown node may fail automatic dispatch closed until registration; no dispatcher changes and no structural/drawing/stair/Study ownership.",
+  "pr": 1683
 }
