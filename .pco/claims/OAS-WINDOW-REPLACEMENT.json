@@ -9,13 +9,14 @@
     "label": "window-landing-continuation"
   },
   "claimedAt": "2026-12-06T15:24:00.058Z",
-  "heartbeatAt": "2026-12-06T15:24:00.058Z",
-  "expiresAt": "2026-12-06T17:24:00.058Z",
+  "heartbeatAt": "2026-12-06T15:59:12.325Z",
+  "expiresAt": "2026-12-06T17:59:12.325Z",
   "checkpoint": {
-    "evidence": "Existing draft #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9; exact released predecessor and substantive checks observed; owner-directed continuation",
-    "next": "Rebase bounded window comparison on current main; coordinate sole shared records owner; publish fresh exact-head validation"
+    "evidence": "Actual remote joined head70ad88ca10210a3027a0b810f8052c3f1e03451c treebf7002a6e41058d07adca6e63f3ee94185eeaa28; actual tracked OAS lifecycle started with durable integration reason;42 joined tests plus tsc and source audits pass",
+    "next": "Maintain exact head ownership through fresh full joined CI and normal publication preflight; retain all physical and design acceptance holds",
+    "blocker": "Fresh full exact-head CI pending; no automatic joined-house adequacy claim"
   },
-  "branch": "work/recover-oas-window-20261206",
+  "branch": "work/recover-ccr-mutation-20261206",
   "note": "Owner-directed recovery of existing absent-main bootstrap #1676. Same canonical acquire/CAS, explicit started scope because integration is unfinished; no force or policy change.",
   "predecessor": {
     "leaseId": "ced046bb-c473-4664-87b8-045723f59159",
@@ -38,5 +39,6 @@
       "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
       "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
     }
-  }
+  },
+  "pr": 1689
 }
