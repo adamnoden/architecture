@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 86,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "405953ab-a546-45d5-b7f2-321a9e988eee",
   "holder": {
     "kind": "chatgpt",
     "label": "shared-records-integration-20261206"
   },
   "claimedAt": "2026-12-06T17:41:02.423Z",
-  "heartbeatAt": "2026-12-06T18:52:39.378Z",
-  "expiresAt": "2026-12-06T22:52:39.378Z",
+  "heartbeatAt": "2026-12-06T19:47:04.764Z",
+  "expiresAt": "2026-12-06T19:47:04.764Z",
   "checkpoint": {
     "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual STR node planned and design/lifecycle unchanged; only reviewed digital WC fixture pin rebind, normal stdout differs solely sourceGitBlobs; all84 STR JS tests at unchanged source and scoped13 checks after registration merge pass; exact-byte negative guards retained",
     "next": "Keep existing STR86 on independent1691 through fresh exact-head CI and both publication preflights; after verified RWT landing release or handoff normally before any joint STR reacquisition; no cross-PR metadata transfer; merge requires coordinator lock"
@@ -36,5 +36,7 @@
       "evidence": "Exact #1663 e463c54d/tree c63f05ff on ae5b41f6 verified by named Git fetch; three standalone STR files; exact seven focused, native MAT and STR producer checks, source audit and independent arithmetic repair review PASS.",
       "next": "Check all applicable exact hosted Validate, real Chromium and signed wind, then fresh native publication preflight, exact expected-head merge and landed tree verification before handoff. No physical or design selection."
     }
-  }
+  },
+  "releasedAt": "2026-12-06T19:47:04.764Z",
+  "releaseReason": "handoff"
 }
