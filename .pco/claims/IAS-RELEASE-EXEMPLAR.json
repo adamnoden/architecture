@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "f4b17481-4396-473a-8875-257b7c69e6d8",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-stair-study-receipts"
   },
   "claimedAt": "2026-12-07T10:33:47.719Z",
-  "heartbeatAt": "2026-12-07T10:38:00.908Z",
-  "expiresAt": "2026-12-07T14:08:00.908Z",
+  "heartbeatAt": "2026-12-07T11:54:20.123Z",
+  "expiresAt": "2026-12-07T11:54:20.123Z",
   "checkpoint": {
     "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
     "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
@@ -38,5 +38,7 @@
       "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
     }
   },
-  "pr": 1695
+  "pr": 1695,
+  "releasedAt": "2026-12-07T11:54:20.123Z",
+  "releaseReason": "handoff"
 }
