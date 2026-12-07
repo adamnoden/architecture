@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5ed2d116-a230-4556-b12e-5347d27e82cb",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:15:34.580Z",
-  "heartbeatAt": "2026-12-07T08:27:46.203Z",
-  "expiresAt": "2026-12-07T12:27:46.203Z",
+  "heartbeatAt": "2026-12-07T10:23:48.689Z",
+  "expiresAt": "2026-12-07T10:23:48.689Z",
   "checkpoint": {
     "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
     "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
@@ -37,5 +37,7 @@
       "evidence": "Actual main349934e9 contains merged RWT1691 and registered planned node; old RWTgen2 and STR86 releases verified remotely and CLI; residual joint has three reviewed RWT input binding updates and proof-receipt execution provenance; authored design/stages/defaults exact",
       "next": "Preserve incoming103line RWT closeout; reconcile only branch-specific bindings and record proof provenance from actual new joined ordinary replays; retain physicalEventPerformed false; fresh exact-head CI and canonical publication preflight before any joint merge"
     }
-  }
+  },
+  "releasedAt": "2026-12-07T10:23:48.689Z",
+  "releaseReason": "handoff"
 }
