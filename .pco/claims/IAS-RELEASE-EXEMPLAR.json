@@ -9,11 +9,11 @@
     "label": "wick-had-stair-study-receipts"
   },
   "claimedAt": "2026-12-07T10:33:47.719Z",
-  "heartbeatAt": "2026-12-07T10:33:47.719Z",
-  "expiresAt": "2026-12-07T13:38:47.719Z",
+  "heartbeatAt": "2026-12-07T10:38:00.908Z",
+  "expiresAt": "2026-12-07T14:08:00.908Z",
   "checkpoint": {
-    "evidence": "Current owner explicitly handed off. Normal local release producer and ordinary SW200 replays preserve every geometry/projection result; only input/implementation and manifest provenance changed.",
-    "next": "Include exact Study source/request and replay receipts only. No IAS lifecycle, geometry, hardware, handling or aesthetic acceptance change."
+    "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+    "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
   },
   "branch": "work/wick-had-stair-route-20261207",
   "predecessor": {
@@ -37,5 +37,6 @@
       "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
       "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
     }
-  }
+  },
+  "pr": 1695
 }
