@@ -9,12 +9,12 @@
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:14:16.270Z",
-  "heartbeatAt": "2026-12-07T10:41:22.700Z",
-  "expiresAt": "2026-12-07T14:41:22.700Z",
+  "heartbeatAt": "2026-12-07T11:58:54.939Z",
+  "expiresAt": "2026-12-07T15:58:54.939Z",
   "checkpoint": {
-    "evidence": "Accepted1694 actualmain303e; 4bounded exits locally documented, controls189/189, graph201 valid, TypeScript/audit pass; scope-only tree0506a459. Issue1696 converts directly to same-number sourcePR; Stair owns first projection publication",
-    "next": "Convert1696 to sourcePR on exact staged tree; require freshCI and actual-main regeneration/rebase before four fresh publication preflights and guarded merge",
-    "blocker": "Four digital scope closeouts only; no physical/owner/final design acceptance, no shared receipt writer"
+    "evidence": "Accepted Stair1695 and reconciliation main0c8179a9 composed into closeout1696 exact bbf529cf / tree5b7641c2; 189/189 controls, TypeScript and zero source findings pass. Only four bounded digital lifecycle exits, Stair remains started.",
+    "next": "Observe fresh exact Validate47814717799; all four native publication preflights and guarded exact-head merge; verify main and canonical reconciliation, then normal terminal release.",
+    "blocker": "Fresh exact-head CI running; no physical, owner aesthetic, construction or wider engineering acceptance."
   },
   "branch": "work/bounded-closeout-20261207",
   "pr": 1696,
