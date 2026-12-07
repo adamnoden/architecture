@@ -9,13 +9,14 @@
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:14:16.270Z",
-  "heartbeatAt": "2026-12-07T08:25:54.961Z",
-  "expiresAt": "2026-12-07T12:25:54.961Z",
+  "heartbeatAt": "2026-12-07T10:30:02.624Z",
+  "expiresAt": "2026-12-07T14:30:02.624Z",
   "checkpoint": {
-    "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
-    "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
+    "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
+    "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
+    "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
   },
-  "branch": "work/1689-recovery-20261207",
+  "branch": "work/bounded-closeout-20261207",
   "pr": 1694,
   "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
