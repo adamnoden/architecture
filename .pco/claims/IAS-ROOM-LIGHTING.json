@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 22,
-  "state": "released",
-  "leaseId": "ba0a6290-3f38-4e49-b33b-412a9141fd4a",
+  "generation": 23,
+  "state": "claimed",
+  "leaseId": "33d96233-2836-4ad1-b6cb-5aeb76a8b2ac",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-had-stair-lighting-receipts"
+    "label": "wick-str-rear-east-provenance"
   },
-  "claimedAt": "2026-12-07T10:32:46.683Z",
-  "heartbeatAt": "2026-12-07T11:53:55.690Z",
-  "expiresAt": "2026-12-07T11:53:55.690Z",
+  "claimedAt": "2026-12-07T12:04:18.749Z",
+  "heartbeatAt": "2026-12-07T12:04:18.749Z",
+  "expiresAt": "2026-12-07T15:34:18.749Z",
   "checkpoint": {
-    "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
-    "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+    "evidence": "Disposable ordinary producer and replay census proves a narrowly scoped provenance delta for IAS-ROOM-LIGHTING; no design, method or lifecycle change to this packet.",
+    "next": "Review exact generated receipt changes alongside STR and bind the guarded draft when coordination permits."
   },
-  "branch": "work/wick-had-stair-route-20261207",
+  "branch": "work/wick-str-rear-east-20261207",
   "predecessor": {
-    "leaseId": "8e07e220-ed06-4df3-8d89-e8ae65a25a1a",
-    "generation": 21,
-    "branch": "work/zerg-ias-had-convergence-20261203",
-    "pr": 1659,
+    "leaseId": "ba0a6290-3f38-4e49-b33b-412a9141fd4a",
+    "generation": 22,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
     "checkpoint": {
-      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657: all 13 owning projection checks, source audit zero, TypeScript and saved roof CLI tests pass; 19 input families unchanged; full new hosted CI pending.",
-      "next": "Commander verifies four workflows on this exact head, both fresh canonical preflights and expected-head merge with tree verification; dispatcher wake before expiry; no parallel root merge."
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
   "recoverySource": {
-    "leaseId": "8e07e220-ed06-4df3-8d89-e8ae65a25a1a",
-    "generation": 21,
-    "branch": "work/zerg-ias-had-convergence-20261203",
-    "pr": 1659,
+    "leaseId": "ba0a6290-3f38-4e49-b33b-412a9141fd4a",
+    "generation": 22,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
     "checkpoint": {
-      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657: all 13 owning projection checks, source audit zero, TypeScript and saved roof CLI tests pass; 19 input families unchanged; full new hosted CI pending.",
-      "next": "Commander verifies four workflows on this exact head, both fresh canonical preflights and expected-head merge with tree verification; dispatcher wake before expiry; no parallel root merge."
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
-  },
-  "pr": 1695,
-  "releasedAt": "2026-12-07T11:53:55.690Z",
-  "releaseReason": "handoff"
+  }
 }
