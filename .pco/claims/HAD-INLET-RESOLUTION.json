@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 85,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d1b60c85-72c3-4fab-8157-1b15e60e8715",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-str-rear-east-provenance"
   },
   "claimedAt": "2026-12-07T12:02:27.103Z",
-  "heartbeatAt": "2026-12-07T13:30:02.437Z",
-  "expiresAt": "2026-12-07T17:00:02.437Z",
+  "heartbeatAt": "2026-12-07T15:24:09.581Z",
+  "expiresAt": "2026-12-07T15:24:09.581Z",
   "checkpoint": {
     "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
     "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
@@ -36,5 +36,7 @@
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
-  "pr": 1697
+  "pr": 1697,
+  "releasedAt": "2026-12-07T15:24:09.581Z",
+  "releaseReason": "handoff"
 }
