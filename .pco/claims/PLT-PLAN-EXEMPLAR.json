@@ -1,42 +1,43 @@
 {
   "schemaVersion": 1,
   "node": "PLT-PLAN-EXEMPLAR",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "0b151e1f-2bde-4973-b045-e4b46b33501e",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "4ff928f8-2d24-487d-b393-0588a7f44c15",
   "holder": {
     "kind": "chatgpt",
-    "label": "eight-front-drawing-integrator"
+    "label": "Wick delegated Sol High integration recovery 20261207"
   },
-  "claimedAt": "2026-12-06T15:25:19.331Z",
-  "heartbeatAt": "2026-12-06T21:51:31.000Z",
-  "expiresAt": "2026-12-06T21:51:31.000Z",
+  "claimedAt": "2026-12-07T08:14:16.270Z",
+  "heartbeatAt": "2026-12-07T08:14:16.270Z",
+  "expiresAt": "2026-12-07T12:14:16.270Z",
   "checkpoint": {
-    "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef incorporates actual Stair main861227cf;9 focused tests and normal producer/source checks pass; authored inputs and numerical/acceptance results unchanged",
-    "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
-    "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
+    "evidence": "Main349934e9; candidatecc1f78b4; 3 root failures recovered; isolated clone; all 8 old records released and PR declarations checked",
+    "next": "Fix focused failures and regenerate source records; exact-head CI, all-scope preflight and guarded merge"
   },
-  "branch": "work/recover-ccr-mutation-20261206",
-  "note": "Explicit owner-directed continuation recovery of existing planned bootstrap node; no geometry or aesthetic acceptance. Original source branch preserved.",
+  "branch": "work/1689-recovery-20261207",
+  "pr": 1689,
+  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
-    "leaseId": "59c31157-4a25-4a82-a21b-6eee687f599a",
-    "generation": 1,
-    "branch": "work/drawing-offensive-20261206",
+    "leaseId": "0b151e1f-2bde-4973-b045-e4b46b33501e",
+    "generation": 2,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
-      "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
+      "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef incorporates actual Stair main861227cf;9 focused tests and normal producer/source checks pass; authored inputs and numerical/acceptance results unchanged",
+      "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
+      "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
     }
   },
   "recoverySource": {
-    "leaseId": "59c31157-4a25-4a82-a21b-6eee687f599a",
-    "generation": 1,
-    "branch": "work/drawing-offensive-20261206",
+    "leaseId": "0b151e1f-2bde-4973-b045-e4b46b33501e",
+    "generation": 2,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "Issue #1677; remote candidate b62a4cc6ecfb586ebb58787929d3460306ac428a; exact tree05f15d2e02ed8bc6a8609e0d0bc5cba74e017eaa",
-      "next": "Review exact-head draft and deliver PDF/SVG evidence; release handoff, no merge"
+      "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef incorporates actual Stair main861227cf;9 focused tests and normal producer/source checks pass; authored inputs and numerical/acceptance results unchanged",
+      "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
+      "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
     }
-  },
-  "pr": 1689,
-  "releasedAt": "2026-12-06T21:51:31.000Z",
-  "releaseReason": "handoff"
+  }
 }
