@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 86,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "287202b4-9ccd-473b-802b-a5605a920a4b",
   "holder": {
     "kind": "chatgpt",
     "label": "ZERG2 implementation writer"
   },
   "claimedAt": "2026-12-07T18:36:50.844Z",
-  "heartbeatAt": "2026-12-07T18:47:55.098Z",
-  "expiresAt": "2026-12-07T20:47:55.098Z",
+  "heartbeatAt": "2026-12-07T18:59:32.235Z",
+  "expiresAt": "2026-12-07T18:59:32.235Z",
   "checkpoint": {
     "evidence": "Draft PR1699 exact head16e404c; same-host375.379614032s→192.068116730s, 4/4pass both; original native/auth replay unchanged. Full independent receipts running; CI triggered.",
     "next": "Finish receipt equality, reversed trial order, changed upstream native calls; update PR body with reproducible evidence; retain draft and handoff, no merge"
@@ -36,5 +36,7 @@
       "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
     }
   },
-  "pr": 1699
+  "pr": 1699,
+  "releasedAt": "2026-12-07T18:59:32.235Z",
+  "releaseReason": "handoff"
 }
