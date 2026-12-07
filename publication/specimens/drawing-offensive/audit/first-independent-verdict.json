@@ -1,0 +1,45 @@
+{
+  "writerCommit": "179d7587aa640b03e4536df20f4e507e8a89cb9c",
+  "fidelity": "PASS at nominal geometric scope",
+  "formats": {
+    "BOOK": {
+      "groundShellXYBoundsMm": [
+        24,
+        144,
+        48,
+        168
+      ],
+      "firstShellXYBoundsMm": [
+        32,
+        152,
+        48,
+        168
+      ],
+      "scale": 100,
+      "firstSceneSha256": "08455ed8b265509915bcf7b970ede1d1220b3f91be72b1ee8a0d2352c9aa3e0e",
+      "firstSvgSha256": "b2fd38bf9183e5a97ae1854a02ac7ef123c47c46a7e28134c7b88a2c4e051dc9",
+      "requiredFirstArchitecturePresent": true,
+      "groundInnerClearanceMm": 32,
+      "firstInnerClearanceMm": 32
+    },
+    "WALL": {
+      "groundShellXYBoundsMm": [
+        90,
+        330,
+        130,
+        370
+      ],
+      "firstShellXYBoundsMm": [
+        90,
+        330,
+        130,
+        370
+      ],
+      "scale": 50,
+      "firstSceneSha256": "1fe60ec911071839d255b0e9f5c58395b6c65e78b29a05ebac612756dccc7cba",
+      "firstSvgSha256": "dd0a294ad5fb3c188f8e684f5ddb890b476451f893cdce9e8a2173894fc88056",
+      "requiredFirstArchitecturePresent": true
+    }
+  },
+  "interpretation": "No visual or physical approval. Annotations and paper furniture are dispositioned separately."
+}

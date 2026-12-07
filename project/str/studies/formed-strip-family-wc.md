@@ -63,3 +63,26 @@ candidate has a different computed STR blob and must earn its own applicability
 review and canonical ownership after independent RWT landing. This lease does
 not authorise a cross-PR pin edit. No physical evidence or seal qualification
 is renewed.
+
+## Joined source continuation after independent landing
+
+PR #1691 merged as `8afa156911efc93678ac1a72f5f31148ee118721`; its former
+STR generation86 was normally released with reason handoff. After fresh
+eligibility/occupancy checks on actual main `349934e973856e0bd506604ad842e9b61a16f0b5`,
+NEW canonical generation87 owns this separate joined-source consumer repair
+on PR #1689. No old lease is transferred and the structural lifecycle stays
+unchanged. The preceding independent-source account is retained as evidence
+of that earlier scope; current ownership and source identity follow here.
+
+The joined normal STR producer emits fixture blob
+`052b25415b7e77fd74884df8817adce8bb75b27d`. Against accepted main's
+`af8c0a58f3e3501539d932f11c7eb3a7f9d3c756`, exhaustive comparison again
+finds only `source.bindingDigest` and `source.caseDigest` changed. Only the
+one STR pin is rebound to that actual local fixture; no standalone pin is
+copied over a different input. Accepted-main normal stdout versus joined
+normal stdout differs solely in the corresponding `sourceGitBlobs` entry.
+All five cases, geometry, numbers, assumptions, null seals and false acceptance
+remain exact. Both MAT pins and all full-byte/newline guards are retained.
+All seven WC tests and all 84 existing STR JavaScript tests pass on the joined
+source. Fresh exact-head hosted health and publication preflight remain gates;
+no physical, installed or structural qualification is renewed.

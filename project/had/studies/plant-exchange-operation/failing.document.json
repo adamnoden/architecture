@@ -1,0 +1,1524 @@
+{
+  "schema": "current-engineering-document/1",
+  "design": {
+    "schema": "current-design/1",
+    "units": "mm",
+    "datum": "south-west-at-ground-floor",
+    "source": {
+      "kind": "georgian-layout-revision",
+      "id": "RH-LAYOUT-REVISION-02",
+      "state": "accepted-basis"
+    },
+    "envelope": {
+      "widthMm": 12000,
+      "depthMm": 12000,
+      "court": {
+        "x": 4250,
+        "y": 4250,
+        "width": 3500,
+        "depth": 3500
+      }
+    },
+    "assemblyRefs": {
+      "envelope": "assembly/RH-ADE-ENVELOPE",
+      "partition": "assembly/RH-PART-DRY-01",
+      "intermediate-floor": "assembly/RH-SECTION-FIRST-FLOOR-RESERVATION"
+    },
+    "assemblies": [
+      {
+        "id": "assembly/RH-ADE-ENVELOPE",
+        "role": "envelope",
+        "state": "nominal-reservation",
+        "depthMm": 417.5
+      },
+      {
+        "id": "assembly/RH-PART-DRY-01",
+        "role": "partition",
+        "state": "nominal-reservation",
+        "depthMm": 125
+      },
+      {
+        "id": "assembly/RH-SECTION-FIRST-FLOOR-RESERVATION",
+        "role": "intermediate-floor",
+        "state": "nominal-reservation",
+        "depthMm": 350
+      }
+    ],
+    "storeys": {
+      "GROUND": {
+        "elevationMm": 0,
+        "rooms": [
+          {
+            "id": "GROUND/G-STUDY",
+            "label": "Study",
+            "boxes": [
+              {
+                "x": 0,
+                "y": 0,
+                "width": 4800,
+                "depth": 1200
+              },
+              {
+                "x": 0,
+                "y": 1200,
+                "width": 3400,
+                "depth": 1450
+              }
+            ]
+          },
+          {
+            "id": "GROUND/G-CLOAK",
+            "label": "Cloak",
+            "boxes": [
+              {
+                "x": 3400,
+                "y": 1200,
+                "width": 1400,
+                "depth": 1450
+              }
+            ]
+          },
+          {
+            "id": "GROUND/G-WC",
+            "label": "Guest WC",
+            "boxes": [
+              {
+                "x": 7200,
+                "y": 0,
+                "width": 2300,
+                "depth": 2650
+              }
+            ]
+          },
+          {
+            "id": "GROUND/G-UTILITY",
+            "label": "Utility",
+            "boxes": [
+              {
+                "x": 9500,
+                "y": 0,
+                "width": 2500,
+                "depth": 2550
+              }
+            ]
+          },
+          {
+            "id": "GROUND/G-PLANT",
+            "label": "Plant room",
+            "boxes": [
+              {
+                "x": 9500,
+                "y": 2550,
+                "width": 2500,
+                "depth": 4100
+              }
+            ]
+          },
+          {
+            "id": "GROUND/G-PANTRY",
+            "label": "Pantry",
+            "boxes": [
+              {
+                "x": 9500,
+                "y": 6650,
+                "width": 2500,
+                "depth": 1455
+              }
+            ]
+          },
+          {
+            "id": "GROUND/G-KITCHEN",
+            "label": "Kitchen",
+            "boxes": [
+              {
+                "x": 8167.5,
+                "y": 8167.5,
+                "width": 3832.5,
+                "depth": 3832.5
+              }
+            ]
+          },
+          {
+            "id": "GROUND/G-FAMILY",
+            "label": "Family / dining",
+            "boxes": [
+              {
+                "x": 0,
+                "y": 8167.5,
+                "width": 8167.5,
+                "depth": 3832.5
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "id": "GROUND/study-east",
+            "from": [
+              4800,
+              0
+            ],
+            "to": [
+              4800,
+              1200
+            ]
+          },
+          {
+            "id": "GROUND/study-north",
+            "from": [
+              0,
+              2650
+            ],
+            "to": [
+              3400,
+              2650
+            ]
+          },
+          {
+            "id": "GROUND/cloak-west",
+            "from": [
+              3400,
+              1200
+            ],
+            "to": [
+              3400,
+              2650
+            ]
+          },
+          {
+            "id": "GROUND/cloak-south",
+            "from": [
+              3400,
+              1200
+            ],
+            "to": [
+              4800,
+              1200
+            ]
+          },
+          {
+            "id": "GROUND/cloak-east",
+            "from": [
+              4800,
+              1200
+            ],
+            "to": [
+              4800,
+              2650
+            ]
+          },
+          {
+            "id": "GROUND/cloak-north",
+            "from": [
+              3400,
+              2650
+            ],
+            "to": [
+              4800,
+              2650
+            ]
+          },
+          {
+            "id": "GROUND/wc-west",
+            "from": [
+              7200,
+              0
+            ],
+            "to": [
+              7200,
+              2650
+            ]
+          },
+          {
+            "id": "GROUND/wc-north",
+            "from": [
+              7200,
+              2650
+            ],
+            "to": [
+              9500,
+              2650
+            ]
+          },
+          {
+            "id": "GROUND/service-spine",
+            "from": [
+              9500,
+              0
+            ],
+            "to": [
+              9500,
+              8105
+            ]
+          },
+          {
+            "id": "GROUND/utility-north",
+            "from": [
+              9500,
+              2550
+            ],
+            "to": [
+              12000,
+              2550
+            ]
+          },
+          {
+            "id": "GROUND/plant-north",
+            "from": [
+              9500,
+              6650
+            ],
+            "to": [
+              12000,
+              6650
+            ]
+          },
+          {
+            "id": "GROUND/pantry-north",
+            "from": [
+              9500,
+              8105
+            ],
+            "to": [
+              12000,
+              8105
+            ]
+          }
+        ],
+        "openings": [
+          {
+            "id": "GROUND/south-window-0",
+            "hostWallId": "GROUND/outer-south",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/south-window-1",
+            "hostWallId": "GROUND/outer-south",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/front-door",
+            "hostWallId": "GROUND/outer-south",
+            "centreMm": 6000,
+            "widthMm": 1800,
+            "kind": "door",
+            "operation": {
+              "leaves": 2,
+              "swing": "left",
+              "hinge": null
+            }
+          },
+          {
+            "id": "GROUND/south-window-3",
+            "hostWallId": "GROUND/outer-south",
+            "centreMm": 8100,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/south-window-4",
+            "hostWallId": "GROUND/outer-south",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/east-window-0",
+            "hostWallId": "GROUND/outer-east",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/plant-replacement",
+            "hostWallId": "GROUND/outer-east",
+            "centreMm": 4600,
+            "widthMm": 1400,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "GROUND/east-window-2",
+            "hostWallId": "GROUND/outer-east",
+            "centreMm": 7400,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/east-window-3",
+            "hostWallId": "GROUND/outer-east",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-0",
+            "hostWallId": "GROUND/outer-west",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-1",
+            "hostWallId": "GROUND/outer-west",
+            "centreMm": 4600,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-2",
+            "hostWallId": "GROUND/outer-west",
+            "centreMm": 7400,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/west-window-3",
+            "hostWallId": "GROUND/outer-west",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/north-window-0",
+            "hostWallId": "GROUND/outer-north",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/north-window-1",
+            "hostWallId": "GROUND/outer-north",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/garden-entry",
+            "hostWallId": "GROUND/outer-north",
+            "centreMm": 6000,
+            "widthMm": 2400,
+            "kind": "door",
+            "operation": {
+              "leaves": 2,
+              "swing": "right",
+              "hinge": null
+            }
+          },
+          {
+            "id": "GROUND/north-window-3",
+            "hostWallId": "GROUND/outer-north",
+            "centreMm": 8100,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/north-window-4",
+            "hostWallId": "GROUND/outer-north",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/grand-court-entry-south",
+            "hostWallId": "GROUND/court-south",
+            "centreMm": 6000,
+            "widthMm": 2400,
+            "kind": "door",
+            "operation": {
+              "leaves": 2,
+              "swing": "left",
+              "hinge": null
+            }
+          },
+          {
+            "id": "GROUND/grand-court-entry-north",
+            "hostWallId": "GROUND/court-north",
+            "centreMm": 6000,
+            "widthMm": 2400,
+            "kind": "door",
+            "operation": {
+              "leaves": 2,
+              "swing": "right",
+              "hinge": null
+            }
+          },
+          {
+            "id": "GROUND/court-east-0",
+            "hostWallId": "GROUND/court-east",
+            "centreMm": 5150,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/court-east-1",
+            "hostWallId": "GROUND/court-east",
+            "centreMm": 6850,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/court-west-0",
+            "hostWallId": "GROUND/court-west",
+            "centreMm": 5150,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/court-west-1",
+            "hostWallId": "GROUND/court-west",
+            "centreMm": 6850,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "GROUND/study-door",
+            "hostWallId": "GROUND/study-north",
+            "centreMm": 2850,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "GROUND/cloak-door",
+            "hostWallId": "GROUND/cloak-east",
+            "centreMm": 2100,
+            "widthMm": 800,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "high"
+            }
+          },
+          {
+            "id": "GROUND/wc-door",
+            "hostWallId": "GROUND/wc-north",
+            "centreMm": 8100,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "GROUND/utility-door",
+            "hostWallId": "GROUND/service-spine",
+            "centreMm": 1500,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "GROUND/plant-door",
+            "hostWallId": "GROUND/service-spine",
+            "centreMm": 3200,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "GROUND/pantry-door",
+            "hostWallId": "GROUND/pantry-north",
+            "centreMm": 10900,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "high"
+            }
+          }
+        ]
+      },
+      "FIRST": {
+        "elevationMm": 3450,
+        "rooms": [
+          {
+            "id": "FIRST/U-BED2",
+            "label": "Bedroom 2",
+            "boxes": [
+              {
+                "x": 0,
+                "y": 0,
+                "width": 4800,
+                "depth": 2650
+              }
+            ]
+          },
+          {
+            "id": "FIRST/U-BED3",
+            "label": "Bedroom 3",
+            "boxes": [
+              {
+                "x": 7200,
+                "y": 0,
+                "width": 4800,
+                "depth": 2650
+              }
+            ]
+          },
+          {
+            "id": "FIRST/U-ENS3",
+            "label": "En suite",
+            "boxes": [
+              {
+                "x": 9500,
+                "y": 2650,
+                "width": 2500,
+                "depth": 1200
+              }
+            ]
+          },
+          {
+            "id": "FIRST/U-BATH",
+            "label": "Bathroom",
+            "boxes": [
+              {
+                "x": 9500,
+                "y": 3850,
+                "width": 2500,
+                "depth": 2650
+              }
+            ]
+          },
+          {
+            "id": "FIRST/U-ENSP",
+            "label": "En suite",
+            "boxes": [
+              {
+                "x": 9500,
+                "y": 6500,
+                "width": 2500,
+                "depth": 1730
+              }
+            ]
+          },
+          {
+            "id": "FIRST/U-BED4",
+            "label": "Bedroom 4",
+            "boxes": [
+              {
+                "x": 0,
+                "y": 8230,
+                "width": 6000,
+                "depth": 3770
+              }
+            ]
+          },
+          {
+            "id": "FIRST/U-WIC",
+            "label": "Walk-in",
+            "boxes": [
+              {
+                "x": 6000,
+                "y": 8230,
+                "width": 2000,
+                "depth": 2000
+              }
+            ]
+          },
+          {
+            "id": "FIRST/U-PRINCIPAL",
+            "label": "Principal",
+            "boxes": [
+              {
+                "x": 8000,
+                "y": 8230,
+                "width": 4000,
+                "depth": 2000
+              },
+              {
+                "x": 6000,
+                "y": 10230,
+                "width": 6000,
+                "depth": 1770
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "id": "FIRST/bed2-east",
+            "from": [
+              4800,
+              0
+            ],
+            "to": [
+              4800,
+              2650
+            ]
+          },
+          {
+            "id": "FIRST/bed2-north",
+            "from": [
+              0,
+              2650
+            ],
+            "to": [
+              4800,
+              2650
+            ]
+          },
+          {
+            "id": "FIRST/bed3-west",
+            "from": [
+              7200,
+              0
+            ],
+            "to": [
+              7200,
+              2650
+            ]
+          },
+          {
+            "id": "FIRST/bed3-north",
+            "from": [
+              7200,
+              2650
+            ],
+            "to": [
+              12000,
+              2650
+            ]
+          },
+          {
+            "id": "FIRST/wet-spine",
+            "from": [
+              9500,
+              2650
+            ],
+            "to": [
+              9500,
+              8230
+            ]
+          },
+          {
+            "id": "FIRST/small-ensuite-north",
+            "from": [
+              9500,
+              3850
+            ],
+            "to": [
+              12000,
+              3850
+            ]
+          },
+          {
+            "id": "FIRST/bath-north",
+            "from": [
+              9500,
+              6500
+            ],
+            "to": [
+              12000,
+              6500
+            ]
+          },
+          {
+            "id": "FIRST/rear-split-west",
+            "from": [
+              0,
+              8230
+            ],
+            "to": [
+              4250,
+              8230
+            ]
+          },
+          {
+            "id": "FIRST/rear-split-east",
+            "from": [
+              7750,
+              8230
+            ],
+            "to": [
+              12000,
+              8230
+            ]
+          },
+          {
+            "id": "FIRST/bed4-east",
+            "from": [
+              6000,
+              8230
+            ],
+            "to": [
+              6000,
+              12000
+            ]
+          },
+          {
+            "id": "FIRST/wardrobe-east",
+            "from": [
+              8000,
+              8230
+            ],
+            "to": [
+              8000,
+              10230
+            ]
+          },
+          {
+            "id": "FIRST/wardrobe-north",
+            "from": [
+              6000,
+              10230
+            ],
+            "to": [
+              8000,
+              10230
+            ]
+          }
+        ],
+        "openings": [
+          {
+            "id": "FIRST/south-window-0",
+            "hostWallId": "FIRST/outer-south",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-1",
+            "hostWallId": "FIRST/outer-south",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-2",
+            "hostWallId": "FIRST/outer-south",
+            "centreMm": 6000,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-3",
+            "hostWallId": "FIRST/outer-south",
+            "centreMm": 8100,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/south-window-4",
+            "hostWallId": "FIRST/outer-south",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-0",
+            "hostWallId": "FIRST/outer-east",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-1",
+            "hostWallId": "FIRST/outer-east",
+            "centreMm": 4600,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-2",
+            "hostWallId": "FIRST/outer-east",
+            "centreMm": 7400,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/east-window-3",
+            "hostWallId": "FIRST/outer-east",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-0",
+            "hostWallId": "FIRST/outer-west",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-1",
+            "hostWallId": "FIRST/outer-west",
+            "centreMm": 4600,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-2",
+            "hostWallId": "FIRST/outer-west",
+            "centreMm": 7400,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/west-window-3",
+            "hostWallId": "FIRST/outer-west",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-0",
+            "hostWallId": "FIRST/outer-north",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-1",
+            "hostWallId": "FIRST/outer-north",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-3",
+            "hostWallId": "FIRST/outer-north",
+            "centreMm": 8100,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/north-window-4",
+            "hostWallId": "FIRST/outer-north",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-south-0",
+            "hostWallId": "FIRST/court-south",
+            "centreMm": 5150,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-south-1",
+            "hostWallId": "FIRST/court-south",
+            "centreMm": 6850,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-north-0",
+            "hostWallId": "FIRST/court-north",
+            "centreMm": 5150,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-north-1",
+            "hostWallId": "FIRST/court-north",
+            "centreMm": 6850,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-east-0",
+            "hostWallId": "FIRST/court-east",
+            "centreMm": 5150,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-east-1",
+            "hostWallId": "FIRST/court-east",
+            "centreMm": 6850,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-west-0",
+            "hostWallId": "FIRST/court-west",
+            "centreMm": 5150,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/court-west-1",
+            "hostWallId": "FIRST/court-west",
+            "centreMm": 6850,
+            "widthMm": 1000,
+            "kind": "window"
+          },
+          {
+            "id": "FIRST/bed2-door",
+            "hostWallId": "FIRST/bed2-north",
+            "centreMm": 3900,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "FIRST/bed3-door",
+            "hostWallId": "FIRST/bed3-north",
+            "centreMm": 8700,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "FIRST/ensuite3-door",
+            "hostWallId": "FIRST/bed3-north",
+            "centreMm": 10900,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "FIRST/family-bath-door",
+            "hostWallId": "FIRST/wet-spine",
+            "centreMm": 5900,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "FIRST/principal-ensuite-door",
+            "hostWallId": "FIRST/rear-split-east",
+            "centreMm": 10900,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "FIRST/principal-door",
+            "hostWallId": "FIRST/rear-split-east",
+            "centreMm": 8800,
+            "widthMm": 1000,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "FIRST/bed4-door",
+            "hostWallId": "FIRST/rear-split-west",
+            "centreMm": 3300,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "FIRST/wardrobe-door",
+            "hostWallId": "FIRST/wardrobe-east",
+            "centreMm": 9000,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "low"
+            }
+          }
+        ]
+      }
+    },
+    "coverage": {
+      "roof": {
+        "state": "outside-snapshot",
+        "reason": "Roof form, attic, roof-water duty and support remain with the ROF/RWT sources."
+      },
+      "structure": {
+        "state": "outside-snapshot",
+        "reason": "STR spans, support grids, openings and construction checks require their owning inputs."
+      },
+      "services": {
+        "state": "outside-snapshot",
+        "reason": "HAD and MAT own the occupied service layout, fittings, faults and open adoption decisions."
+      },
+      "installed-assemblies": {
+        "state": "outside-snapshot",
+        "reason": "IAS/OAS control selected interfaces, buildup, products and renewal. These depths are reservations."
+      }
+    }
+  },
+  "bindings": {
+    "disciplines": {
+      "had-closed-service-floor": "fcf53899871dfcb30c208ef43f4697528c2618bef4040deec9232c9ee6cdbfc4",
+      "had-fixed-inlet-arrangement": "22ee6e546341a98c7251cd026aa81bfd4cfda1bc9c6c9cc7778efee07453db0a",
+      "had-house-vertical-profile": "6eeee59a1f2024e2bd6433faf1dd2b0e13d30518aed0a0f27318676547f733a0",
+      "had-inlet-indoor-reference": "17c2db4157befd9b00eab6e7d18e3fe46a2d7e9145581fc387c62c2f1475e732",
+      "had-inlet-south-development": "0519b492e2ef81c613841a8878a9435a2fe3986149e8ba16e251108029eeba58",
+      "had-inlet-south-fault-envelope": "ff9a8bf45d531a8944b668ef1fb3ba88643166b60d0fde4959987424d0dc176c",
+      "had-inlet-south-removal": "4e6e8933b2f9b331fe313684b8e27fc527a11811d4e8d833d1f4fdf3db7273b3",
+      "had-inlet-south-sill-insert": "d1778ea01f5bf146c3eb2981f1f21c9bcc8606c43addf27c1ec5ae732d99e85e",
+      "had-occupied-services": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "had-selected-water": "3c8bac4e6cdbae0d451901a086250233e07a1f1138a80b1cd0824d22e92f4576",
+      "ias-study-lighting": "3c95eebd7d6aed403ee3d1a8cbd9fa57e9ef5d723fd5aa57d9f42f0ed7c79e9e",
+      "ias-study-room-perspective": "d6f80ac468dbe15facd90966b40257f40e3c4103495a9e5aa5b6fa9693d140eb",
+      "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+      "oas-window-replacement": "11363dd3f7d300e7d88a10a8b1dfab776c7c9183377bd9514151bb65a88f9c93",
+      "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+      "str-conditional-interface": "79c2bfc8d7209f40568d0b5dcca3c349a44e8338ba793902b1ccb92292412774",
+      "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+      "str-masonry-frame-comparison": "1cf8d41d0ffa1f9572ec3581cbca6fa21ca2ed9df8980bd73931be5a9d6fe992",
+      "str-steel-precast-comparison": "203a56a9f5ab4505347f607699b87307e0d87ef7f0bbca9d625a16c776852b29",
+      "str-vertical-floor-comparison": "be1a8611f3c53743e3fb66d89acd607f303ab61b8231cd3a4c7828187fc8c881"
+    },
+    "authoredDefaults": {
+      "project/ias/studies/crafted-study-handling-plan.json": "0f6a79b10a36e95004e341c65650437b4f34d294",
+      "project/ias/studies/adaptable-study-lighting.json": "63b335e82c72518bb1346c3d70e9ce3bfa02bd9d",
+      "project/ias/studies/lighting-component-references.json": "e53ac5bf94308c1267e17e9ba3e5b6cdadae9830",
+      "project/ias/studies/first-lighting-lining-inputs.json": "d5ca93427219ba4aa1d41a2118300befde29d2ed",
+      "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a"
+    },
+    "implementations": {
+      "compiler/architectural-drawing/aperture-drawing.ts": "319e87b38a259f97dca1338eace2b8e823be81aa",
+      "compiler/architectural-drawing/assembly-drawing.ts": "ce576e13553d9ce8e5be71bd99a94c73aab209c4",
+      "compiler/architectural-drawing/assembly-topology.ts": "574614a9c2ad465555ba0d9b7ca07c9dfc8f0cec",
+      "compiler/architectural-drawing/authority.ts": "8d30db3ceb27a900799deb11383f60d4514b504d",
+      "compiler/architectural-drawing/boundary-mesh-edges.ts": "c4485853c342657b321d6a2cf70eaa0f04907462",
+      "compiler/architectural-drawing/compile-plan.ts": "7082672ed026dd685a83146c8d76c38f40fa7fa1",
+      "compiler/architectural-drawing/contrast-fixture.ts": "65fd93b835ea050fb5953a40744e383ff6b1a4be",
+      "compiler/architectural-drawing/dimension-drawing.ts": "2888477fc54cb49b70d19254927d502272b214df",
+      "compiler/architectural-drawing/fitting-drawing.ts": "440fa6fd11a6acb5b060b692be574154031f5241",
+      "compiler/architectural-drawing/model.ts": "0cb4122a35e4449029e3efaa0d0943f55aad2912",
+      "compiler/architectural-drawing/opening-symbol.ts": "30b564929dae9358a9976b7fd56aae8ce9393829",
+      "compiler/architectural-drawing/opening-topology.ts": "9d40a12b1e396f970f0adbe9e202d3271126dd46",
+      "compiler/architectural-drawing/opening-uncertainty.ts": "81f605f97c60959f82735c94609e013bf9ad47a8",
+      "compiler/architectural-drawing/partition-adjacency.ts": "58ab1e5a18c88a2b41f629455a4b1699806b8e2e",
+      "compiler/architectural-drawing/profile.ts": "e490bb8c503fff3f6db795f151815337246f6ae9",
+      "compiler/architectural-drawing/rectilinear-region.ts": "37e0bd09beed39f1151b722acd2a01674ae2e530",
+      "compiler/architectural-drawing/section-assemblies.ts": "bede1e5e0141a0d971f1a1719ce6f6183fbe18d4",
+      "compiler/architectural-drawing/section-contrast-fixture.ts": "b139c55b3f29d972e27a8364151b31037d204fcd",
+      "compiler/architectural-drawing/section-view-contrast-fixture.ts": "32843e4fdcde53178310f3d274080737236f8e7b",
+      "compiler/architectural-drawing/section-view.ts": "8bea2a5d74e4366aba198a76e6fdde758e51fdb6",
+      "compiler/architectural-drawing/spatial-line-drawing.ts": "2baa69d92b0fb2db14a669d90541c70bb1184c57",
+      "compiler/architectural-drawing/spatial-visibility.ts": "2a2be06b50fe43b1cc1b51f2dfaa1296ca8ff2ff",
+      "compiler/architectural-drawing/stair-drawing.ts": "622718a1d8ca575cc3d336a55a28f68f17f7acf8",
+      "compiler/architectural-drawing/topology.ts": "7617e3b6d614cc289379b209a0982d57fd2f5b65",
+      "compiler/architectural-drawing/validate.ts": "c110e7c946f007c768922f2ea360b06f4e2c87fd",
+      "compiler/architectural-drawing/wall-drawing.ts": "fe5776505de7970f1641cb44833935fa701d138d",
+      "compiler/core/geometry.ts": "3293cb9b3afd66700f0cc5322644a1232405e669",
+      "compiler/core/identity.ts": "543e3e90b97cba03ae57543410b25a282693e96d",
+      "compiler/core/numeric.ts": "462a5d69bd1a98bef59a69d4f11961af0265ab73",
+      "compiler/publication-drawing-v2/composition.ts": "cb57f6d2d9595035df540cc108e4771faf89adad",
+      "compiler/publication-drawing-v2/model.ts": "1baf1556d2e99a61b2d86116df0dbc1341755a06",
+      "compiler/publication-drawing-v2/plt-candidate-tokens.ts": "f3a30084cd216e959c6c777e5b5770665a4ec347",
+      "compiler/publication-drawing-v2/svg.ts": "55f7d764aed56638cc97400f69ef69a5c2c20a5b",
+      "compiler/publication-drawing/model.ts": "bb5cd4b8f822a34a9d652acda4223097b4b639ec",
+      "compiler/publication-drawing/projection-3d.ts": "f5fcbcbd9d83114a0a9cf7483f04000d0ddb9ef6",
+      "compiler/publication-drawing/projection.ts": "3a1073cbab7ef2250910c3c13645e60e90e33fae",
+      "compiler/publication-drawing/svg.ts": "9472b0331056ba9c4c81c501289b51ca8be3c571",
+      "compiler/publication-drawing/tokens.ts": "e6c9bb122a33f393d87945426d841e6f3a57f1eb",
+      "compiler/publication-drawing/visibility-3d.ts": "d4b3da51a6483681f4224cafe3560ab838fcd695",
+      "compiler/reference-house/ade-plan.ts": "5ff0307ac2249ff5f7bab4f0cbf22962bba30a00",
+      "compiler/reference-house/construction-bay/opening-inspection.ts": "df837fcd7b853ca28606c71850239837b1fca4a9",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "3eb0d4ebeed4e463570b336a1cc240b5940d680d",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "855c80fcc5b520b1e54c36f5adcba42f791e9700",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "6e9b002459a3e0bba74609bf4d58082a93a7ca96",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "5a5756a89d8cf4ae5348b91c1663dcf59333754c",
+      "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "b8fe156bf465cb282bfb8fd480800ee59449c958",
+      "compiler/reference-house/current-design/assemblies/first-lighting-whole-cut.ts": "eba47949af80a0a57025d4b99fd2e62991fd9f71",
+      "compiler/reference-house/current-design/assemblies/renewable-opening-views.ts": "ff0fcbbecbd5a60783602403ad177a4e00aef7c1",
+      "compiler/reference-house/current-design/assemblies/renewable-openings.ts": "59df47fe0935fa28f3cef1b8ce4931deb41b5981",
+      "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+      "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "f15c735ed7779bda3cde480d8bc0ab6d65438bda",
+      "compiler/reference-house/current-design/assemblies/study-draft-room-kit.ts": "50d327f9492ef399a8d1cc141ed8d3467f897eb9",
+      "compiler/reference-house/current-design/assemblies/study-floor-views.ts": "b2a5c699ca065d41849e0627c4ab4f09b0a5485c",
+      "compiler/reference-house/current-design/assemblies/study-floor.ts": "a5468913fc6ff346669376184383495acae5c19a",
+      "compiler/reference-house/current-design/assemblies/study-front-elevation.ts": "32e1cfc9506d5c31d3e2f9098d9f140f10e14010",
+      "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts": "93aa13c887624fae405ee78aada387ff46984a12",
+      "compiler/reference-house/current-design/assemblies/study-ground-support.ts": "2f09beddc104e3aec4ae8fa24540c1c03506d482",
+      "compiler/reference-house/current-design/assemblies/study-installed-inlet.ts": "1840c74f7af5b2c63b49019fa6b5f9eb45cb6d52",
+      "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "ab75ad0f9728bf7b54717c53cdfe316340987437",
+      "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "709374565df1133e4dc8de54fccdbd1d4a3f2dfb",
+      "compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts": "20ce3c781fd5eb947c92bc9de09c259b7774a940",
+      "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "d5fe826ee07521dc727cae34466746bec6b548da",
+      "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "8bab5c5addd2c81833b1b985ecbad55b5d2e5a23",
+      "compiler/reference-house/current-design/assemblies/study-lighting.ts": "b52c49c624ebec090313e4d29a1279226de23946",
+      "compiler/reference-house/current-design/assemblies/study-linings-views.ts": "e5597cbc4b114f88ad94a1ceecbe573d59e6e4be",
+      "compiler/reference-house/current-design/assemblies/study-linings.ts": "1a83ae87f3ecc101f046f1a7c6b7a9bd1a1d0a87",
+      "compiler/reference-house/current-design/assemblies/study-oak-composition.ts": "5c56424ca435b892e2f032c62d579c24dcc4fde0",
+      "compiler/reference-house/current-design/assemblies/study-ordinary-handling.ts": "9f429c29f558d0870ad93dd8d34f99429399a05c",
+      "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "01722916fe7917e6741d12ffeeb679727bec330f",
+      "compiler/reference-house/current-design/assemblies/study-room-kit-projection.ts": "9db26fe1d644380380287346bde263e0e6a426c4",
+      "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "0f471bdde2d9872ce98bb2c340cfe6fb0734cb09",
+      "compiler/reference-house/current-design/assemblies/study-room-perspective.ts": "7c2727996c48a405d4830de31bcfa0c11101ed2e",
+      "compiler/reference-house/current-design/assemblies/study-structural-context.ts": "fcadc653e3c92e5d9efe3f4a74e0591be4233c15",
+      "compiler/reference-house/current-design/assemblies/study-structural-floor.ts": "0ebc2bba135e80a48afbcdf621876426f1f949cb",
+      "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "9685f289dde9d6a122d746659ffe3bfec4302320",
+      "compiler/reference-house/current-design/assemblies/study-wall-transition-views.ts": "7d28e0f50a96960775eab893127e824d96193b60",
+      "compiler/reference-house/current-design/assemblies/study-wall-transition.ts": "57f76ee4a997139d54104aee4b21d7a575ea9384",
+      "compiler/reference-house/current-design/assemblies/window-replacement-kernel.ts": "487e0bb48498ab1f37a3a1d7cf6f53d29597ef7b",
+      "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+      "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4",
+      "compiler/reference-house/current-design/compile.ts": "24e1641d40a99cd2df6d132ca1276fad51b0e90b",
+      "compiler/reference-house/current-design/court-intake.ts": "00adf63ff58cfed8227cd7e93b848416d4a769ae",
+      "compiler/reference-house/current-design/dpc-origin-ledger.ts": "4545dc0105e4f544dd1959482a27822ddbcb526e",
+      "compiler/reference-house/current-design/east-ground-receiving.ts": "0ec8654d7e0e52a224400cabb35315a7a4c8d0f1",
+      "compiler/reference-house/current-design/edit.ts": "b50b99fb43a38861957c2479b1ae5e5b387432ee",
+      "compiler/reference-house/current-design/editor-specimen.ts": "38751766fd73c37af1f4ff6366fe0f1268dc9e95",
+      "compiler/reference-house/current-design/engineering-document.ts": "1ad7d0ef9a97b549bfafefdf8f0b0aa6e8837211",
+      "compiler/reference-house/current-design/engineering-edit.ts": "44d7c4dada59631641928eb4c74ea107fedc4eae",
+      "compiler/reference-house/current-design/georgian-source.ts": "a2c9029ac264ec6d1985b01746afb4c4f482948f",
+      "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
+      "compiler/reference-house/current-design/inlet-assembly.ts": "d9c3d4ffb7ac2ac3dee3af82b5295a791abcd46c",
+      "compiler/reference-house/current-design/inlet-bank-carrier.ts": "c249e5b5070bec51e223c749e48ee5b4c1fc0ed0",
+      "compiler/reference-house/current-design/inlet-bank-receiver.ts": "27ae1b2964495559cee1bd13b3c270ab2c660744",
+      "compiler/reference-house/current-design/inlet-cabinet-copper.ts": "34d774e3ccd4ff0bac3dcaef63dfa5cdedff6ca4",
+      "compiler/reference-house/current-design/inlet-cover.ts": "c24b643034c96b483ea58aa59b3b1423d633d781",
+      "compiler/reference-house/current-design/inlet-electrical-screen.ts": "38f7d1a752f835ec464e2bdd10432d4dbd32ff74",
+      "compiler/reference-house/current-design/inlet-fault.ts": "d4628b45f6b89d320553fd96f114d899b7dec58e",
+      "compiler/reference-house/current-design/inlet-fixed-case.ts": "6a6670cf3dab365e41b4bf5e7c4a82ee2a0cd82f",
+      "compiler/reference-house/current-design/inlet-fixed-compact-receiver.ts": "9837b84d84a51035da455bf90142b05c33993510",
+      "compiler/reference-house/current-design/inlet-fixed-entry.ts": "9ad3f449b36d8770ac1a1bfe167210fbca7581bf",
+      "compiler/reference-house/current-design/inlet-fixed-operating.ts": "8d2a9e0132d300e697cff2661f01222a7b661b45",
+      "compiler/reference-house/current-design/inlet-fixed-receiver.ts": "c8cd4c81c3419fdb3b97f79b3c641d5e307256e3",
+      "compiler/reference-house/current-design/inlet-fixed-shared-service-frame.ts": "43a0ff67f3a38aa1f050859c893efbb8f5087f32",
+      "compiler/reference-house/current-design/inlet-fixed-support-integration.ts": "40c8429e2506cc9cdffee83983eacf42352fb587",
+      "compiler/reference-house/current-design/inlet-fixed-support-view.ts": "40c326dc13dbd11bdc6830754e97f539c1865124",
+      "compiler/reference-house/current-design/inlet-fixed-temporary-keeper.ts": "4e1bbcbacef3e720275ded9a4c96833f2b278d9e",
+      "compiler/reference-house/current-design/inlet-fixed-thermal.ts": "07632911487d9a2a30ef5aa53cbac2609a3e40d8",
+      "compiler/reference-house/current-design/inlet-fixed-wet-support.ts": "5c318dff47e8dc8bd14ca710a84b38e934e1f82e",
+      "compiler/reference-house/current-design/inlet-indoor-cuts.ts": "c1e2c31ade8b4d731c8fff6b5cc90645a7948268",
+      "compiler/reference-house/current-design/inlet-indoor-routes.ts": "7d4327cf37643dabb3b456e30da7763f14f3891a",
+      "compiler/reference-house/current-design/inlet-known-gravity.ts": "e35e1229c3de48f7911ea2252d2eb3a2186b9969",
+      "compiler/reference-house/current-design/inlet-open-closed-outfall.ts": "2561bc047ea2b2a0428b26e732fefe8dd9c9ffaa",
+      "compiler/reference-house/current-design/inlet-plant-G-wall-joint-choice.ts": "8df5f209844a1f5d96788a251c2485abd1a4c1d2",
+      "compiler/reference-house/current-design/inlet-plant-G-wall-joint.ts": "8771519ac3c43e96e7660f465730a1bfebf69290",
+      "compiler/reference-house/current-design/inlet-plant-carrier-choice.ts": "1b8039aa980772810a65e35cd19de598434dd9b8",
+      "compiler/reference-house/current-design/inlet-plant-carrier.ts": "f160c1fdf1d00d7f80432d101f4b08832ee1113f",
+      "compiler/reference-house/current-design/inlet-plant-release-paths.ts": "56536fc95969cd0d87d3d618afb16f28bdbf687d",
+      "compiler/reference-house/current-design/inlet-removal.ts": "01244aa5799cc66cc13ee85244c691bffa3f1482",
+      "compiler/reference-house/current-design/inlet-room-catchment.ts": "a2b5cd0b166996cb4dc0ede9ed4d6dbfd4e2fb58",
+      "compiler/reference-house/current-design/inlet-room-pan.ts": "2741dc2a938ed0b21b8b0479b4afd29f519e072b",
+      "compiler/reference-house/current-design/inlet-room-pocket.ts": "4bbbbe977a2d8cc527fff8489a7af2054993f622",
+      "compiler/reference-house/current-design/inlet-route.ts": "17c849f6ecdf6fbedb6f0c00cbe36fe8ff6d0044",
+      "compiler/reference-house/current-design/inlet-screen-frame.ts": "fff2a33daf6c6d3fe05d2e571ffd8db4f5806c51",
+      "compiler/reference-house/current-design/inlet-sill-insert.ts": "223d2987c504c001cab3b1cd24b7e63ab6b02575",
+      "compiler/reference-house/current-design/inlet-sill-wind.ts": "45fd3e5f0c80f8bf6b06af8aed1687f5220aee7b",
+      "compiler/reference-house/current-design/inlet-source-envelope.ts": "41df4d2592e68396427e5beb134b19b60f908553",
+      "compiler/reference-house/current-design/inlet-split-plant-branch.ts": "8799174df12549774719c090970e954ae5b2b2ae",
+      "compiler/reference-house/current-design/inlet-split-plant-room-choice.ts": "a9e7a5a4bf0d1f97d2f0ff635f013af7f1cd5990",
+      "compiler/reference-house/current-design/inlet-split-plant-room.ts": "d5d388a990dadd4f62d278df8fc3a221276243c1",
+      "compiler/reference-house/current-design/inlet-split-roof.ts": "545622e71fe44aa630e5b10255205099f87ce542",
+      "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec",
+      "compiler/reference-house/current-design/inlet-store-drain.ts": "23e863185acc740248e05929482059d46d386532",
+      "compiler/reference-house/current-design/inlet-store-impulse.ts": "f378afdf23c3e4d673b33c63f3d952e6dac679fe",
+      "compiler/reference-house/current-design/inlet-support.ts": "a2404befdbeda6464bc9f772d25bccd8d78d2479",
+      "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+      "compiler/reference-house/current-design/nominal-geometry.ts": "def3e953233a8d328abec9868af2fd5e1270f23f",
+      "compiler/reference-house/current-design/north-collector.ts": "776f63aefea21c25bd1b45bc95d201fd2b7ec35e",
+      "compiler/reference-house/current-design/occupied-condensate.ts": "c81c9b88e801c8c82e7e0cb193381e3c48e55643",
+      "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+      "compiler/reference-house/current-design/occupied-services.ts": "80f31158e629120a3719a8d3b26774b7f2f07da2",
+      "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+      "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857",
+      "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+      "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+      "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+      "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+      "compiler/reference-house/current-design/rear-foul-vent.ts": "377b943b04d649dd74fb3ffe3ea5bbebebae02d0",
+      "compiler/reference-house/current-design/resolve.ts": "967d44a82f08a92b5ffe79fccbc8914ee9a0358e",
+      "compiler/reference-house/current-design/revision-analysis.ts": "4b7a97a561ec02d80769b9546ef420408fb83670",
+      "compiler/reference-house/current-design/roof-pitch.ts": "9fd14188e1fc1911203c399d9f3cf6ee83b8d29e",
+      "compiler/reference-house/current-design/selected-water-event.ts": "3517c50ace00852603af983f4ae71c8fd98d5ba5",
+      "compiler/reference-house/current-design/service-floor.ts": "1822c538d67fdaa2ebd9c8bb382f0caf863d6a79",
+      "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+      "compiler/reference-house/current-design/snapshot.ts": "e01f89164cb1fd1b43e6fc48271cc4db2c9f3447",
+      "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+      "compiler/reference-house/current-design/stair-correspondence.ts": "16b0b9082501de09f3ca0f6f437dce52a629b423",
+      "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "b52c3fcf1644add337c2f9bd32a9a48a7ec3f92a",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+      "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+      "compiler/reference-house/current-design/structural-current-finite-joint-settings.ts": "72a952f60e866534d126324c59b0b1defa2902b3",
+      "compiler/reference-house/current-design/structural-current-finite-joint.ts": "4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e",
+      "compiler/reference-house/current-design/structural-distributed-floor.ts": "66ff2870fa9c521bc30cd0c22cad438e0a8f042d",
+      "compiler/reference-house/current-design/structural-dpc.ts": "fac9c65a114f35500df25a7973dea97efd41ab0d",
+      "compiler/reference-house/current-design/structural-finite-floor-contour-settings.ts": "3e6461fa8d4f00c4b6b21c0eded4fb933e5b9603",
+      "compiler/reference-house/current-design/structural-finite-floor-contour.ts": "b0a265421071302c354751d8ddcf0ae78c28ff4f",
+      "compiler/reference-house/current-design/structural-floor-cuts.ts": "1485f67dd29c197b36a56f0577f71106723d435e",
+      "compiler/reference-house/current-design/structural-floor-interface-adapter.ts": "1dcedb315d084683ce9f423029cc1e260e7ff34f",
+      "compiler/reference-house/current-design/structural-floor-interfaces.ts": "c88bcd852b2994ab25dbf06669be6858d422a910",
+      "compiler/reference-house/current-design/structural-floor-section.ts": "bc74cf0217b80be3e8a2a45f38211814362732ef",
+      "compiler/reference-house/current-design/structural-floor-transverse.ts": "675581c823ece0f212927f2abce8cea4bcda118a",
+      "compiler/reference-house/current-design/structural-four-l-joint-adapter.ts": "f8c660a08494fe40e2f29a5203195d8399b76df2",
+      "compiler/reference-house/current-design/structural-ground-pocket-settings.ts": "1a2ee5b2065bc30c68a053c0c5f4ca2fcea1810c",
+      "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+      "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+      "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
+      "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+      "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+      "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+      "compiler/reference-house/current-design/structural-rc-floor.ts": "b3a7a9e8af85ccfc07adfc3879ef2ff5bc72bdd7",
+      "compiler/reference-house/current-design/structural-retained-views.ts": "9f9a80e16b78b0d66a6ade9ad9f60f743819f6ec",
+      "compiler/reference-house/current-design/structural-retained.ts": "6b661cb24a5f57bc1e8845f2762edfd1f2563cdf",
+      "compiler/reference-house/current-design/structural-slab-constitutive.ts": "3719c065d8ebf6c7f187ad2d843706c09d54986a",
+      "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+      "compiler/reference-house/current-design/structural-steel-precast.ts": "5c1a1c26e66ffdcd6e49a1780792b3cf489b8ec4",
+      "compiler/reference-house/current-design/structural-successor.ts": "9ae813ed40695e6e94df43caa0b45e7db54d02c4",
+      "compiler/reference-house/current-design/structural-upper-bearing.ts": "6a00ab6cfc80888a76de7959ecbd0d2e52e15ddf",
+      "compiler/reference-house/current-design/structural-vertical-floor.ts": "ea73d31c283052b1cc123a78f2aee0666204c14f",
+      "compiler/reference-house/current-design/structural-wet-beam-end-settings.ts": "bda148e3ae2f64764491ed95631fe11611366c7a",
+      "compiler/reference-house/current-design/structural-wet-beam-end.ts": "685c2a6021daa96d85da647a752fae67ad87ff19",
+      "compiler/reference-house/current-design/structural-wet-bearing.ts": "30257137cca16bc0e5de755e53fc69f75cda1cb4",
+      "compiler/reference-house/current-design/structural-wet-post-head-fan.ts": "9e023ff329a76cc512ff3a3f7467489483b688c6",
+      "compiler/reference-house/current-design/structural-wet-support-cage.ts": "9fcfd22574f3f245a6e92b1f200a832368a0e3d9",
+      "compiler/reference-house/current-design/structural.ts": "3af4689ff6441f7d5d1661a952df80105e5641f1",
+      "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85",
+      "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+      "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "ad336764dbcb2ac559b0335e929e91cefc0aaf7c",
+      "compiler/reference-house/georgian/analysis-family.ts": "caae373f0f4c22ab00e09dd2e2887d3a5941cfe0",
+      "compiler/reference-house/georgian/audit.ts": "060a14274bae35590ae2237bbbf713076c43be2d",
+      "compiler/reference-house/georgian/book-composition.ts": "b5f8d85fd3e0f10aaf70e92b58a80a60cfc547d5",
+      "compiler/reference-house/georgian/elevations-01.ts": "24fb98ed7e45ae9e7e21e30e6a448876ad4b1a14",
+      "compiler/reference-house/georgian/elevations.ts": "93485a7b9d82c9e48fc1d1e39b0c73ba9c0ae402",
+      "compiler/reference-house/georgian/exterior-isometrics.ts": "37d6ea15188b8aabf58bfd7d0148bee58e7957dd",
+      "compiler/reference-house/georgian/facade-source.ts": "d8e2799fa4e3e168d1ecb43919eb2bb6dd2a0590",
+      "compiler/reference-house/georgian/ias-baseline-audit.ts": "0f2661f5b4709fad96f5e0f70fa5acc9f52a724d",
+      "compiler/reference-house/georgian/layout-analysis.ts": "69ab57b6345a8ca06a87c05087f9488716f3723d",
+      "compiler/reference-house/georgian/layout-family.ts": "9863c874f19620d7aca02e37815a1cd6d9205d1d",
+      "compiler/reference-house/georgian/layout-revision-audit.ts": "02e499de5245dc38ce81b63ff98a1ed8432c5a63",
+      "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+      "compiler/reference-house/georgian/orthographic-family.ts": "680bdd7fff1dd405a9da84ac2d33d5a7f0bfec32",
+      "compiler/reference-house/georgian/plan.ts": "fd9c9d684d6bf9ca2ccf83f6ab3ea6ad97c862fa",
+      "compiler/reference-house/georgian/roof-surfaces.ts": "1296453bfa827a5742ccc2285256651d4b1ccae0",
+      "compiler/reference-house/georgian/scenes.ts": "f12c0e58021791390c80e577f6b9fc358ee8fa0d",
+      "compiler/reference-house/georgian/section-context.ts": "1092c7612a5e696d3e5b6416be42f61a626efd8b",
+      "compiler/reference-house/georgian/section-exemplar-01.ts": "343a0389ec548bbf8dd8bfe571ade84a1eba3507",
+      "compiler/reference-house/georgian/section-exemplar-02.ts": "16ad4202743fe09d2ed9de369a8bd2da25c444c9",
+      "compiler/reference-house/georgian/section-exemplar-05.ts": "5bce362ab4f9b746764b7c54303d38f4e7ac43da",
+      "compiler/reference-house/georgian/section-exemplar.ts": "75bf5c749da5095c07eed46105817a79095ca418",
+      "compiler/reference-house/georgian/section-source.ts": "1617867dc3441206c116ddf877dcfd5ba89fb5a4",
+      "compiler/reference-house/georgian/sectional-synthesis.ts": "346bd30a0b1e9b4e6ef4cb24ef4993f60711f628",
+      "compiler/reference-house/georgian/sections-roof-01.ts": "7a2127e5ae98c21ab58cf916a8a9dcba1ae2b028",
+      "compiler/reference-house/georgian/sections-roof.ts": "7a2127e5ae98c21ab58cf916a8a9dcba1ae2b028",
+      "compiler/reference-house/georgian/setting-family.ts": "7da698d6a3c1068b71fe2b26835e83a19687c1d6",
+      "compiler/reference-house/georgian/source.ts": "1edcfe12392e7b56bf957ffa10a57e21878f3fa0",
+      "compiler/reference-house/internal-partitions.ts": "89899bc35f4ba2a5b0330e0948514362bdcd604a",
+      "compiler/reference-house/units.ts": "2849ccbfe82e4645d72ab2438f27b3c133152c5c",
+      "compiler/units.ts": "cf46703cbf9d2d292c8c164963650bb053adb2c3",
+      "project/bcr/studies/bay-interface-study.py": "d5978c52496dc3c1582c9cf5d78af4771d35436a",
+      "project/ccr/studies/source-coverage.ts": "a733595b7b256ab0507dd0ae9cef4d71a04f29b0",
+      "project/design-constraints.ts": "0c76e5372a2537bbc6f3c6c29f07ab0efa297129",
+      "project/had/studies/closed_service_floor.py": "ae948d7fa4b5eecfeb5da0570536da00e31f2343",
+      "project/had/studies/inlet-maintenance.mjs": "dee26cb502cfc34f2d3882551e2cfd60488d1bbb",
+      "project/had/studies/purge-window-interfaces.mjs": "548aa239fe73249a5f6b469f457ceebe7f119ad6",
+      "project/had/studies/radiator-maintenance.mjs": "b8e5a8336c402dd9b61d0c1b6874c15ae8c8cd01",
+      "project/had/studies/store-discharge-release.mjs": "1db7cffdcf348287bc794c679aa04ef145259d47",
+      "project/had/studies/store-exchange.mjs": "36214ac181800fcbaa3b4e064124efb72b28e2ae",
+      "project/ias/studies/study-floor-handling.py": "99f909611ae0f1d1df9dcec6b7516a775b6b1b4b",
+      "project/ias/studies/study-furniture-motion.py": "76ec30124e3a955ae551cc6e4a2bdf2dddb7e409",
+      "project/ias/studies/study-structural-renewal.py": "b55eca4df7e7a929dd5e7c4d716ba6c120e60e73",
+      "project/ias/studies/workable-floor-tiles.mjs": "af462e054441fdf8bb40fccbd6021bbe0f0726d0",
+      "project/ias/studies/workable-lining-dimensions.mjs": "c028959c486242d72f95eeac9dc9e8854191cb6d",
+      "project/mat/studies/ring-roof-pitch-case.py": "6062712677b7e483a7744c0af534cecfc7248d29",
+      "project/oas/studies/study-dry-seam.mjs": "d23e7bef18ae13329e44598a98fbe011412e610c",
+      "project/str/studies/current_finite_rc_joint.py": "1ff1623d05927d7552c90c184afa3fea629bb604",
+      "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+      "project/str/studies/distributed_floor_views.py": "0434940a5bffcbd52c39e8add55d07788205348d",
+      "project/str/studies/dry_side_ground_section.py": "ab7455c6b2a7f3406bed27babed2b6cbd17276e7",
+      "project/str/studies/finite_floor_contour.py": "1b255aa800553cd53715265fcfe79b5df44e85cf",
+      "project/str/studies/finite_joint_contact_trace.py": "a8c32364eb6b67a5eb80e1bea8ab644d99468d58",
+      "project/str/studies/finite_joint_geometry.py": "23571dec1a7993f0c9f6a978c7517d2090ed10ef",
+      "project/str/studies/finite_joint_membrane_trace.py": "f7765c95ef9a11a65600eb605bdc09dc8bf5bda7",
+      "project/str/studies/finite_joint_normal_observer.py": "029e46deb9a7d86f9f1aad1efd57c0271aec60bb",
+      "project/str/studies/finite_rc_joint_solid.py": "798c9a143b53fdf9372e3d19873258b4cd80e10f",
+      "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+      "project/str/studies/retained-contact.py": "d39e69bf084a58b320e41b05db74835882d6dc6a",
+      "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+      "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+      "project/str/studies/service_room_ground.py": "3156ac847cecc94f697e50d35cff7b2046d633e6",
+      "project/str/studies/vertical-floor-requirements.txt": "871c966c09f89af68c058514f0f7ecce9f1578d3",
+      "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+      "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+      "project/str/studies/vertical_floor_views.py": "d7a071e9026343b27618668b658dd5d4c894e79b",
+      "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a"
+    }
+  },
+  "stages": {
+    "roofPitch": {
+      "pitchDeg": 25
+    },
+    "inletSourceEnvelope": {
+      "utilityApertureNominalMm": 6.5,
+      "plantApertureNominalMm": 10.2,
+      "apertureToleranceMm": 0.1,
+      "sourceMaximumTotalBar": 9,
+      "sourceMinimumDynamicBar": 3.5,
+      "requiredUtilityLmin": 20,
+      "requiredPlantLmin": 45,
+      "requiredResidualBar": 1,
+      "utilityNetworkLossBar": 0.5,
+      "plantNetworkLossBar": 1,
+      "dischargeCoefficientComparison": 0.55,
+      "pressureRecoveryFractionComparison": 0,
+      "atmosphericMinimumBar": 0.9,
+      "atmosphericMaximumBar": 1.1,
+      "mainboardNorthOffsetMm": 250,
+      "mainboardBaseZMm": 900,
+      "utilityPortalShiftXMm": -100,
+      "shieldStandOffMm": 100,
+      "shieldVerticalInsetMm": 50,
+      "frameLowerConnectionZMm": 1100,
+      "frameAnchorOffsetMm": 89.5,
+      "plantTransferZMm": 2400,
+      "plantWithdrawalLoweringZMm": 2235,
+      "catchmentClearWidthMm": 400,
+      "catchmentClearHeightMm": 150,
+      "indoorBankXMm": 11360,
+      "indoorBankYMm": 2350,
+      "indoorUtilityAxisZMm": 1270,
+      "indoorPlantAxisZMm": 1890,
+      "indoorOperatorXMm": 10670,
+      "indoorOperatorYMm": 2430,
+      "indoorOperatorZMm": 1450,
+      "indoorMaintenanceShiftXMm": -100,
+      "indoorMaintenanceShiftYMm": -20,
+      "indoorWheelInboardMm": 40,
+      "indoorDoorHingeNorthOfWallMm": 50,
+      "pipeFrictionFactorComparison": 0.03,
+      "pipeCornerKComparison": 0.9,
+      "pipeTemperatureChangeK": 40,
+      "indoorTailOffsetMm": 250,
+      "indoorUtilityReturnXMm": 11150,
+      "indoorWesternReturnXMm": 10040,
+      "indoorClampWidthMm": 210,
+      "indoorClampHeightMm": 25,
+      "indoorClampRadialThicknessMm": 5,
+      "indoorToolAxialMm": 30,
+      "indoorToolSouthStrokeMm": 100,
+      "pipeJacketDensityComparisonKgM3": 8000,
+      "pipeInsulationDensityComparisonKgM3": 200,
+      "catchmentPocketDepthMm": 0,
+      "catchmentPanSlopeRatio": 100,
+      "catchmentIsolationGapMm": 50,
+      "catchmentInvertAboveDistributionMm": 60,
+      "catchmentReceiverWidthMm": 400,
+      "catchmentReceiverCrestAboveGradeMm": 0,
+      "splitPlantRoom": {
+        "schema": "had-split-plant-room/2",
+        "id": "HAD/plant-wet-floor-threshold-successor",
+        "localPocketDepthMm": 245,
+        "isolationGapMm": 50,
+        "outletAxesYMm": [
+          4345,
+          4855
+        ],
+        "clearWidthMm": 400,
+        "clearHeightMm": 138,
+        "insideRunMm": 260,
+        "outsideRunMm": 900,
+        "invertAboveDistributionMm": 48,
+        "panSlopeRatio": 100,
+        "outfallSlopeRatio": 50,
+        "metalMm": 2,
+        "insulationMm": 20,
+        "settingMm": 10,
+        "receiverWidthMm": 400,
+        "receiverCrestAboveGradeMm": 0,
+        "receiverHighAdverseMm": 600,
+        "bridgeThicknessMm": 31,
+        "centralRailWidthMm": 25,
+        "bridgePlateCargoInsetsYMm": [
+          -22.5,
+          -22.5
+        ],
+        "referenceWheelActionIncludingDynamicN": 3442.9291947287993,
+        "referenceWheelBandMm": 25,
+        "referenceElasticModulusMPa": 200000,
+        "referenceSteelDensityKgM3": 8000,
+        "referenceProofComparisonMPa": 133.33333333333334,
+        "bridgePieceCount": 11,
+        "bridgeJointGapMm": 1,
+        "bridgeHardwareBudgetEachKg": 0.5,
+        "bridgeCompletePieceMassLimitKg": 15,
+        "bridgeLiftMm": 800,
+        "bridgeFirstRestBoxMm": [
+          10450,
+          4400,
+          650,
+          1100,
+          100,
+          50
+        ],
+        "storedAdverseMinimumDensityKgM3": 958,
+        "fittedFrame": {
+          "schema": "had-plant-fitted-frame/1",
+          "id": "HAD/plant-east-fitted-frame",
+          "clearWidthMm": 1100,
+          "clearHeightMm": 2300,
+          "headerDepthMm": 100,
+          "sourceOpeningDiameterMm": 125,
+          "leafThicknessMm": 44,
+          "leafMassBudgetKg": 100,
+          "handleOffsetFromFreeEndMm": 50,
+          "handleProjectionMm": 130,
+          "handleHeightMm": 1100,
+          "operatorEndOffsetMm": 320,
+          "operatorBulgeMm": 40,
+          "operatorNormalStartMm": 400,
+          "operatorNormalEndMm": -100,
+          "operatorShoulderHeightMm": 1450,
+          "externalWorkDeckPlanMm": [
+            12130,
+            3350,
+            500,
+            2100
+          ],
+          "deckGuardIntrusionMm": 50
+        }
+      }
+    }
+  }
+}

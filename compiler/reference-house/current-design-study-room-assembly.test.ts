@@ -196,3 +196,37 @@ test('saved engineering documents replay these wall, service and floor settings 
 test('the joined proposal drawings and schedule regenerate from the actual compiler', () => {
   execFileSync(process.execPath, ['--import', 'tsx', 'project/ias/studies/crafted-study-convergence.mjs', '--check'], { cwd: new URL('../../', import.meta.url), stdio: 'pipe' })
 })
+
+test('saved wall-release edits share compiler depth/envelopes, invalidate an excessive lift and retain independent stock', async () => {
+  const saved = await readEngineeringDocument(source)
+  const run = (wallReleaseMm: number) => compileEngineeringDocument(JSON.parse(JSON.stringify({ ...saved,
+    stages: { studyRoomKit: { pitchMm: 300, wearingFace: 'oak', wallReleaseMm } } })))
+  const [existing, plausible, failing] = await Promise.all([run(10), run(12), run(16)])
+  const [base, edit, adverse] = [existing, plausible, failing].map(result => result.engineering.studyRoomKit!)
+  assert.equal(base.roomAssembly.releaseReserveMm, 5)
+  assert.equal(edit.roomAssembly.releaseReserveMm, 3)
+  assert.equal(adverse.roomAssembly.releaseReserveMm, -1)
+  const baseDrawing = base.roomAssembly.releaseDrawing!
+  const editDrawing = edit.roomAssembly.releaseDrawing!
+  assert.deepEqual(baseDrawing.installedFaceNormalMm, [16.35, 26.85])
+  assert.equal(baseDrawing.retainedFinishDatumMm, 27)
+  assert.equal(baseDrawing.measuredHardPackMm, .5)
+  const first = baseDrawing.faces.find(face => face.family === 'gravity-hung-cassette')!
+  const changed = editDrawing.faces.find(face => face.faceId === first.faceId)!
+  assert.deepEqual(changed.installedNormalZMm, first.installedNormalZMm)
+  assert.equal(changed.liftedNormalZMm[1] - first.liftedNormalZMm[1], 2)
+  assert.equal(changed.drawnNormalZMm[1] - first.drawnNormalZMm[1], 2)
+  assert.equal(first.drawnNormalZMm[0] - first.installedNormalZMm[0], 40)
+  assert.equal(first.hardwareQualified, false)
+  assert.equal(first.fixedProtectivePlaneDisturbed, false)
+  const stock = (result: typeof base) => result.roomAssembly.walls.map(wall => ({ id: wall.id,
+    faces: wall.pieces.map(piece => ({ id: piece.id, faceBox: piece.faceBox, movingKg: piece.movingKg })),
+    trims: wall.trims, reserves: wall.reserves }))
+  assert.deepEqual(stock(edit), stock(base))
+  assert.deepEqual(stock(adverse), stock(base))
+  assert.deepEqual(edit.plan, base.plan)
+  assert.deepEqual(adverse.plan, base.plan)
+  assert.equal(adverse.roomAssembly.releaseDrawing, null)
+  assert.equal(adverse.roomAssemblySvg, null)
+  assert.ok(adverse.roomAssembly.diagnostics.some(diagnostic => diagnostic.code === 'IAS_ROOM_KIT_INDEPENDENT_RELEASE_POCKET_EXCEEDED'))
+})

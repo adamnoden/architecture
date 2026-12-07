@@ -242,3 +242,35 @@ No structural lifecycle, design, physical capture or professional evidence
 changes. Both RWT and STR leases remain on this independent PR through its
 fresh hosted gates and publication preflight; no ownership is moved to the
 held joint candidate.
+
+## Joined source-binding continuation after independent landing
+
+The preceding independent closeout account is preserved as accepted evidence;
+the current execution and ownership state follows here. PR #1691 merged at
+`8afa156911efc93678ac1a72f5f31148ee118721`. Its RWT generation2 and STR
+generation86 leases were normally released with reason handoff after exact
+postmerge verification. Actual main's generated-projection child is
+`349934e973856e0bd506604ad842e9b61a16f0b5`. Only after those releases and
+fresh main/occupancy checks were NEW RWT generation3 and STR generation87
+acquired normally for PR #1689's distinct remaining source-bound work.
+This is not a transfer of the former leases or completion of the broader
+water/structural programmes.
+
+The three joined saved inputs differ from accepted main in 22 binding leaves
+each, all reproduced by the existing normal engineering-document reader.
+Authored design, stages and defaults are exact. Fresh ordinary current,
+plausible and deliberately failing CLI bundles reproduce all three water
+result JSONs and six SVGs byte-for-byte. The source duties, whole-route
+withholding and all false physical-qualification flags remain exact.
+`studies/failure-replay/proof-receipt.json` records source/document/output
+identities, actual main baseline and actual new replay timestamp from these
+executions. Its validation account contains only checks actually rerun on the
+joined source; `physicalEventPerformed` remains false. The preceding 103 lines
+of independently accepted closeout evidence are retained in full.
+
+The separate WC consumer's local fixture pin is reconciled under its own new
+STR generation87 after exhaustive input/output comparison. Fresh 42 method/
+composition tests, 84 existing STR tests and TypeScript pass; fresh hosted
+checks and every declared lease's canonical preflight remain required before
+any joined landing. No physical evidence, design selection, real outfall or
+edition publication is renewed.

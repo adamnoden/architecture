@@ -1,0 +1,847 @@
+{
+  "schema": "had-plant-exchange-review/1",
+  "sourceDigest": "74909aed7aabdb351da8fc2ac3f082f7d7f84f7dc41fd9b0548ab5930b08afad",
+  "units": "mm",
+  "datum": "occupied-ground-FFL",
+  "geometry": {
+    "roomPlanMm": [
+      9397,
+      3797,
+      2173.5,
+      1983.5
+    ],
+    "wallOuterXMm": 12090,
+    "openingYMm": [
+      4050,
+      5150
+    ],
+    "openingHeightMm": 2300,
+    "deckPlanMm": [
+      12130,
+      3350,
+      2300,
+      2100
+    ],
+    "guardMm": 50,
+    "installedBuffer": {
+      "centreMm": [
+        10450,
+        5325
+      ],
+      "completeDiameterMm": 600
+    },
+    "objects": [
+      {
+        "id": "actual-plant-south-west-pier",
+        "boxMm": [
+          9397,
+          3603,
+          0,
+          280,
+          194,
+          3100
+        ]
+      },
+      {
+        "id": "actual-plant-south-east-pier",
+        "boxMm": [
+          10898,
+          3603,
+          0,
+          672.5,
+          194,
+          3100
+        ]
+      },
+      {
+        "id": "actual-protected-door-open-leaf",
+        "boxMm": [
+          9397,
+          3534,
+          0,
+          762,
+          44,
+          2300
+        ]
+      },
+      {
+        "id": "actual-service-spine-south",
+        "boxMm": [
+          9203,
+          0,
+          0,
+          194,
+          2791.5,
+          3100
+        ]
+      },
+      {
+        "id": "actual-service-spine-north",
+        "boxMm": [
+          9203,
+          3534,
+          0,
+          194,
+          8466,
+          3100
+        ]
+      },
+      {
+        "id": "actual-vessel-home-conservative-box",
+        "boxMm": [
+          9450,
+          3870,
+          0,
+          760,
+          760,
+          1650
+        ]
+      },
+      {
+        "id": "actual-controls-full-height-comparator",
+        "boxMm": [
+          10895.5,
+          5480.5,
+          0,
+          650,
+          300,
+          3100
+        ]
+      },
+      {
+        "id": "actual-riser-full-height-comparator",
+        "boxMm": [
+          9400,
+          4700,
+          0,
+          550,
+          700,
+          3100
+        ]
+      },
+      {
+        "id": "actual-dry-mainboard",
+        "boxMm": [
+          11190.5,
+          2897,
+          900,
+          380,
+          610,
+          605
+        ]
+      },
+      {
+        "id": "HAD/plant-intermediate-arch/shield-connection-1",
+        "boxMm": [
+          11098,
+          3797,
+          1018,
+          164,
+          40,
+          164
+        ]
+      },
+      {
+        "id": "HAD/plant-intermediate-arch/shield-connection-2",
+        "boxMm": [
+          11098,
+          3797,
+          2618,
+          164,
+          40,
+          164
+        ]
+      },
+      {
+        "id": "actual-installed-emitter",
+        "boxMm": [
+          10980,
+          3797,
+          100,
+          550,
+          200,
+          600
+        ]
+      },
+      {
+        "id": "finished-west-wall",
+        "boxMm": [
+          7223.5,
+          3797,
+          0,
+          2173.5,
+          1983.5,
+          3100
+        ]
+      },
+      {
+        "id": "finished-south-wall",
+        "boxMm": [
+          9397,
+          1813.5,
+          0,
+          2173.5,
+          1983.5,
+          3100
+        ]
+      },
+      {
+        "id": "finished-north-wall",
+        "boxMm": [
+          9397,
+          5780.5,
+          0,
+          2173.5,
+          1983.5,
+          3100
+        ]
+      },
+      {
+        "id": "fitted-south-jamb",
+        "boxMm": [
+          11570.5,
+          3797,
+          0,
+          519.5,
+          253,
+          3100
+        ]
+      },
+      {
+        "id": "fitted-north-jamb",
+        "boxMm": [
+          11570.5,
+          5150,
+          0,
+          519.5,
+          630.5,
+          3100
+        ]
+      }
+    ]
+  },
+  "settingEachMm": 10,
+  "requiredClearanceMm": 25,
+  "loads": [
+    {
+      "id": "actual-cylinder-full-profile",
+      "profile": {
+        "radiusMm": 415,
+        "heightMm": 1830,
+        "pathMm": [
+          [
+            9848,
+            4248
+          ],
+          [
+            10515,
+            4248
+          ],
+          [
+            10515,
+            4560
+          ],
+          [
+            11050,
+            4560
+          ],
+          [
+            11400,
+            4575
+          ],
+          [
+            12590,
+            4575
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 57.3297627141086,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 166.68403730353737,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 244.99999999984266,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 1099.7272706945068,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 480.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 26.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 577.6870149751041,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 288.3091896224073,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 103.41839483484455,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 780.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 99.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 149.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-retained-buffer-complete-circle",
+          "clearanceAfterSettingMm": 42.75647180600163,
+          "requiredMm": 25
+        }
+      ],
+      "fixedPipeChecks": [
+        {
+          "path": "plant/upstream",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 109.94999999981843
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 109.94999999991273
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 101.4833395016044
+        },
+        {
+          "path": "plant/outlet-stem",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 109.94999999982787
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 369.9499999997412
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 369.94999999997475
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 361.4833395016044
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 402.3351208677141
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 1054.9499999997583
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 2,
+          "reserveMm": 1054.9948421473769
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 1007.5620244903405
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 1,
+          "reserveMm": 1046.4833395016044
+        }
+      ],
+      "opening": {
+        "heightAfterSettingMm": 460,
+        "roomCeilingAfterSettingMm": 1260,
+        "requiredMm": 25
+      },
+      "staging": {
+        "southAfterSettingMm": 750,
+        "northAfterSettingMm": 400,
+        "eastAfterSettingMm": 1365,
+        "wholeLoadBeyondWallAfterSettingMm": 75,
+        "singleSouthOperatorWidthMm": 750,
+        "operatorWidthComparisonMm": 600
+      },
+      "reverseChecks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 57.3297627141086,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 166.68403730353737,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 244.99999999984266,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 1099.7272706945068,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 480.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 26.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 577.6870149751041,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 288.3091896224073,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 103.41839483484455,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 780.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 99.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 149.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-retained-buffer-complete-circle",
+          "clearanceAfterSettingMm": 42.75647180600163,
+          "requiredMm": 25
+        }
+      ],
+      "reverseComparisonToleranceMm": 0.000001,
+      "reverseGeometryIdentical": true,
+      "failures": [],
+      "geometryState": "NECESSARY_SCREENS_ONLY"
+    },
+    {
+      "id": "actual-buffer-full-profile",
+      "profile": {
+        "radiusMm": 375,
+        "heightMm": 2265,
+        "pathMm": [
+          [
+            10450,
+            5325
+          ],
+          [
+            11100,
+            4575
+          ],
+          [
+            12590,
+            4575
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 1199.881523698757,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 985.9449296011262,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 2080.984843829797,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-vessel-home-conservative-box",
+          "clearanceAfterSettingMm": 251.5421040697221,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 53.50118510660383,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 114.99999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 682.9999999996487,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 352.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 192.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 70.49999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 139.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 189.9999999996486,
+          "requiredMm": 25
+        }
+      ],
+      "fixedPipeChecks": [
+        {
+          "path": "plant/upstream",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999981843
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 164.94999999991273
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 156.4833395016044
+        },
+        {
+          "path": "plant/outlet-stem",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999982787
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999974112
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 164.94999999997475
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 156.4833395016044
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999983844
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 619.9499999997583
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 2,
+          "reserveMm": 619.9499999997619
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 584.6291228128757
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 1,
+          "reserveMm": 611.4833395016044
+        }
+      ],
+      "opening": {
+        "heightAfterSettingMm": 25,
+        "roomCeilingAfterSettingMm": 825,
+        "requiredMm": 25
+      },
+      "staging": {
+        "southAfterSettingMm": 790,
+        "northAfterSettingMm": 440,
+        "eastAfterSettingMm": 1405,
+        "wholeLoadBeyondWallAfterSettingMm": 115,
+        "singleSouthOperatorWidthMm": 790,
+        "operatorWidthComparisonMm": 600
+      },
+      "reverseChecks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 1199.8815236987568,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 985.9449296011262,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 2080.984843829797,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-vessel-home-conservative-box",
+          "clearanceAfterSettingMm": 251.54210406972186,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 53.501185106604,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 114.99999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 682.9999999996487,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 352.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 192.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 70.49999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 139.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 189.9999999996486,
+          "requiredMm": 25
+        }
+      ],
+      "reverseComparisonToleranceMm": 0.000001,
+      "reverseGeometryIdentical": true,
+      "failures": [],
+      "geometryState": "NECESSARY_SCREENS_ONLY"
+    }
+  ],
+  "cylinderContainment": {
+    "jacketRadiusMm": 380,
+    "captureOffsetMm": 18.110770276274835,
+    "remainingRadialGaugeMm": 16.889229723725165,
+    "actualCaptureQualified": false
+  },
+  "throat": {
+    "widthMm": 903,
+    "maximumCompleteWidthMm": 833,
+    "remainingWidthBesideCylinderMm": 73,
+    "operatorWidthComparisonMm": 600,
+    "simultaneousLateralOperatorFits": false
+  },
+  "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+  "firstOperationalStop": "Installed vessel to captured rolling support: native support, release, mass, CG and approved transfer are absent.",
+  "evidenceWithdrawn": [
+    "Old P0 release coordinates/vectors do not qualify this fitted branch.",
+    "Old 120mm-span plate calculation does not rate the successor threshold.",
+    "A clear centreline does not establish full goods, worker or bearing clearance."
+  ],
+  "unchecked": [
+    "Exact bespoke pressure-rated body, ports, drained mass and centre of gravity.",
+    "Cylinder release, D1/expansion removal, lower L support release and complete safety-system geometry.",
+    "Continuous worker/control/remote-restraint route; a 600mm first-rest station is only a comparison.",
+    "Threshold gap, relative levels, wheel contact and load capacity; no bearing or level continuity inferred.",
+    "Intermediate exterior support, external receiver, guard/gate transfer and onward route beyond this deck.",
+    "Nonpipe near-overhead clearance outside represented boxes.",
+    "Arbitrary topology/automatic rerouting: goods stations remain explicit versioned route reservations, not generated routes."
+  ],
+  "installedAcceptance": false,
+  "loadCapacityQualified": false,
+  "completeOperationDemonstrated": false
+}

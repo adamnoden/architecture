@@ -167,3 +167,43 @@ export function compileRenewableOpenings(resolved: CurrentDesignResolution, rece
     },
   } as const
 }
+
+
+// Complete-frame renewal remains owned here beside the bounded Study comparison.
+import { readBoundOccupiedServices } from '../occupied-services.js'
+import { stableJsonStringify } from '../../../core/identity.js'
+import { admitWindowReplacementCase, deriveWindowReplacement, type WindowReplacementBasis } from './window-replacement-kernel.js'
+export { deriveWindowReplacement, admitWindowReplacementCase } from './window-replacement-kernel.js'
+export const windowReplacementDefaultsPath = 'project/oas/studies/window-replacement-case.json'
+
+function windowReplacementBasis(resolved: CurrentDesignResolution) {
+  const { house, binding } = readBoundOccupiedServices(resolved)
+  const model = house.model as unknown as {
+    shell: number; envelope: number; sections: { groundFFL: number }; approaches: { authoredExteriorGrade: number };
+    openings: { GROUND: { id: string; wall: string; kind: string; centre: number; width: number; sill: number; spring: number; head: number }[] };
+    groundFurniture: Record<string, readonly [number, number, number, number]>;
+  }
+  const defaults = JSON.parse(reader(windowReplacementDefaultsPath).toString('utf8'))
+  if (defaults.schema !== 'oas-window-replacement-defaults/1') throw new TypeError('WINDOW_REPLACEMENT_INVALID_DEFAULTS')
+  const id = String(defaults.openingId)
+  const occurrence = model.openings.GROUND.find(o => `GROUND/${o.id}` === id)
+  if (!occurrence || occurrence.kind !== 'window' || occurrence.wall !== 'outer-north') throw new TypeError('WINDOW_REPLACEMENT_MISSING_OPENING_REFERENCE')
+  const opening = { id, hostId: `GROUND/${occurrence.wall}`, centreMm: occurrence.centre, widthMm: occurrence.width,
+    sillZMm: occurrence.sill, springZMm: occurrence.spring, crownZMm: occurrence.head }
+  const source = { bindingDigest: binding.digest, opening, wallDepthMm: model.envelope, hostLengthMm: model.shell, exteriorGradeZMm: model.approaches.authoredExteriorGrade,
+    wallExteriorYMm: model.shell, datum: 'HAD occupied-house shell south-west; ground FFL=0; q positive roomward from north exterior' }
+  const basis: WindowReplacementBasis = { furniture: Object.entries(model.groundFurniture).map(([id, xywhMm]) => ({ id, xywhMm })), neighboringOpenings: model.openings.GROUND.filter(o => o.wall === occurrence.wall && o.id !== occurrence.id).map(o => ({ id: `GROUND/${o.id}`, centreMm: o.centre, widthMm: o.width })) }
+  return { source, basis, defaults, provenance: { openingSource: 'project/had/studies/water-replan.json + project/str/studies/reconciled-house-interface.json via current-house.mjs', bindingDigest: binding.digest,
+    authoredDefaults: { path: windowReplacementDefaultsPath, sha256: sha(reader(windowReplacementDefaultsPath)) }, supportedHost: 'GROUND/outer-north; fixed segmental arch; axis-normal straight removal' } }
+}
+export function readWindowReplacementCase(resolved: CurrentDesignResolution) {
+  const { source, defaults } = windowReplacementBasis(resolved)
+  return admitWindowReplacementCase({ schema: 'oas-window-replacement-case/1', revision: 'north-reading-window-candidate-1', units: 'mm', source, opening: source.opening,
+    frame: defaults.frame, interface: defaults.interface, operation: defaults.operation, access: defaults.access })
+}
+export function compileWindowReplacement(resolved: CurrentDesignResolution, input: unknown) {
+  const { source, basis, provenance } = windowReplacementBasis(resolved)
+  const c = admitWindowReplacementCase(input)
+  if (stableJsonStringify(c.source) !== stableJsonStringify(source)) throw new TypeError('WINDOW_REPLACEMENT_STALE_SOURCE_BINDING')
+  return { ...deriveWindowReplacement(c, basis), provenance }
+}

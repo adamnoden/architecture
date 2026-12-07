@@ -1,0 +1,47 @@
+{
+  "schema": "oas-window-replacement-defaults/1",
+  "status": "New authored candidate controls; no selected product, physical handling, installed weather or material qualification",
+  "openingId": "GROUND/north-window-0",
+  "frame": {
+    "widthMm": 922,
+    "bottomZMm": 789,
+    "springZMm": 2540.0649268529296,
+    "crownZMm": 2811,
+    "exteriorFaceQMm": 220,
+    "depthMm": 140
+  },
+  "interface": {
+    "returnInsetMm": 27,
+    "trimDrawMm": 40,
+    "trimAvailableDrawMm": 60,
+    "frameRebateToolWidthMm": 30,
+    "driverDiameterMm": 20,
+    "driverReachMm": 200,
+    "fixingQMm": 300,
+    "sealCutDepthMm": 8,
+    "sacrificialBackingMm": 12,
+    "weatherJointQMm": 220,
+    "weatherToolReachMm": 250,
+    "sillUpstandQMm": 380,
+    "sillUpstandTopZMm": 820
+  },
+  "operation": {
+    "direction": "outward",
+    "sashOrGlazingReleased": true,
+    "trimRemoved": true,
+    "boardRemoved": true,
+    "supportBeforeFixings": true,
+    "sealsSeparated": true,
+    "drawMm": 600,
+    "handlingMarginMm": 100
+  },
+  "access": {
+    "roomWorkDepthMm": 600,
+    "exteriorAvailableDrawMm": 600,
+    "platformWidthMm": 1500,
+    "platformDepthMm": 1200,
+    "routeWidthMm": 1200,
+    "routeHeightMm": 2400,
+    "weatherAccess": "candidate-platform"
+  }
+}

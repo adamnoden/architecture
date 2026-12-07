@@ -162,6 +162,7 @@ test('the exact named house receives separately scoped source bindings', () => {
     ['str-finite-joint-development', 'candidate-interface'],
     ['ias-study-room-perspective', 'candidate-interface'],
     ['str-steel-precast-comparison', 'candidate-interface'],
+    ['oas-window-replacement', 'candidate-interface'],
   ])
   for (const binding of current.disciplineBindings) {
     assert.equal(binding.applicability.sourceId, current.design.source.id)

@@ -2,6 +2,27 @@ import { defineNodes } from '../types.js'
 
 export const publicationNodes = defineNodes([
   {
+    id: 'PLT-PLAN-EXEMPLAR', owners: ['PLT'],
+    title: 'Review source-bound plan compositions and one facing successor',
+    dependencies: ['PLT-CURRENT-REVIEW'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed candidate drawing offensive; not final plate adoption.' },
+    closeoutEvidence: ['publication/specimens/drawing-offensive/README.md']
+  },
+  {
+    id: 'CCR-PLATE-PROJECTION', owners: ['CCR', 'PLT'],
+    title: 'Expose exact-scale candidate plan projection through the ordinary compiler',
+    dependencies: ['CCR-CURRENT-COMPILE'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed drawing and three-case replay candidate; no new design acceptance.' },
+    closeoutEvidence: ['publication/specimens/drawing-offensive/README.md']
+  },
+  {
+    id: 'IAS-RELEASE-EXEMPLAR', owners: ['IAS', 'PLT'],
+    title: 'Derive and review local cassette release geometry without invented hardware',
+    dependencies: ['CCR-ASSEMBLY-INTEGRATION'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed development cut and release replay; hardware and appearance remain unaccepted.' },
+    closeoutEvidence: ['publication/specimens/drawing-offensive/README.md']
+  },
+  {
     id: 'PUB-PRESITE-PROOF', owners: ['PUB', 'EDA'],
     title: 'Write and render the bounded pre-site book and drawing proof',
     dependencies: ['PCO-PRESITE-EDITION', 'PUB-02-PREP', 'EDA-ADAPTER', 'EDA-NARRATIVE', 'PLT-CURRENT-REVIEW'],
