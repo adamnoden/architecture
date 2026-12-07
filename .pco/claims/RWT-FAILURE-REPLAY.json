@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 5,
-  "state": "released",
-  "leaseId": "37df32e2-a770-42bc-b7b8-30d1612523bf",
+  "generation": 6,
+  "state": "claimed",
+  "leaseId": "0b2b1ad1-0fe5-41e3-8fff-330b509e4b2c",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-had-stair-source-reconciliation"
+    "label": "wick-str-rear-east-provenance"
   },
-  "claimedAt": "2026-12-07T10:29:14.360Z",
-  "heartbeatAt": "2026-12-07T11:52:49.724Z",
-  "expiresAt": "2026-12-07T11:52:49.724Z",
+  "claimedAt": "2026-12-07T12:03:23.822Z",
+  "heartbeatAt": "2026-12-07T12:03:23.822Z",
+  "expiresAt": "2026-12-07T15:33:23.822Z",
   "checkpoint": {
-    "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
-    "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+    "evidence": "Disposable ordinary producer and replay census proves a narrowly scoped provenance delta for RWT-FAILURE-REPLAY; no design, method or lifecycle change to this packet.",
+    "next": "Review exact generated receipt changes alongside STR and bind the guarded draft when coordination permits."
   },
-  "branch": "work/wick-had-stair-route-20261207",
+  "branch": "work/wick-str-rear-east-20261207",
   "predecessor": {
-    "leaseId": "5ed2d116-a230-4556-b12e-5347d27e82cb",
-    "generation": 4,
-    "branch": "work/1689-recovery-20261207",
-    "pr": 1694,
+    "leaseId": "37df32e2-a770-42bc-b7b8-30d1612523bf",
+    "generation": 5,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
     "checkpoint": {
-      "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
-      "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
   "recoverySource": {
-    "leaseId": "5ed2d116-a230-4556-b12e-5347d27e82cb",
-    "generation": 4,
-    "branch": "work/1689-recovery-20261207",
-    "pr": 1694,
+    "leaseId": "37df32e2-a770-42bc-b7b8-30d1612523bf",
+    "generation": 5,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
     "checkpoint": {
-      "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
-      "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
-  },
-  "pr": 1695,
-  "releasedAt": "2026-12-07T11:52:49.724Z",
-  "releaseReason": "handoff"
+  }
 }
