@@ -37,7 +37,15 @@ function admit(v:unknown):Trial|null{
  * optional ground input here; copied derived results cannot qualify an outlet.
  */
 export function compareUtilityColdArm(resolved:CurrentDesignResolution,inletRequest:unknown,groundRequest?:Parameters<typeof runGroundSectionCase>[1],counterfactual?:unknown){
- const trial=admit(counterfactual),ground=groundRequest===undefined?undefined:runGroundSectionCase(resolved,groundRequest)
+ return compareUtilityColdArmTrials(resolved,inletRequest,groundRequest,[counterfactual])[0]
+}
+/** Explicit synchronous trials of one upstream case. Native ground and inlet
+ * authentication/solves still run on every call; only downstream boundary
+ * declarations vary within this batch. No upstream result survives the call or
+ * can be supplied by a caller. Each receipt owns its copy of the shared data.
+ */
+export function compareUtilityColdArmTrials(resolved:CurrentDesignResolution,inletRequest:unknown,groundRequest:Parameters<typeof runGroundSectionCase>[1]|undefined,counterfactuals:readonly unknown[]){
+ const trials=counterfactuals.map(admit),ground=groundRequest===undefined?undefined:runGroundSectionCase(resolved,groundRequest)
  const inlet=runInletSourceEnvelopeCase(resolved,inletRequest,ground)
  const occupiedBinding=resolved.disciplineBindings.find(f=>f.id==='had-occupied-services')
  const base=readBound(mat,inlet.source.inputs[mat]),occupied=readBound(had,inlet.source.inputs[had])
@@ -60,6 +68,7 @@ export function compareUtilityColdArm(resolved:CurrentDesignResolution,inletRequ
     !same(sinkDemand?.waterBranchPlan?.[0],tail.slice(0,2))||!same(washerDemand?.waterBranchPlan?.[0],tail.slice(0,2))||
     !topology.utilityHotRemainsPlantFed||!topology.requiredSink.mixingOnlyInOpenBowl||topology.requiredSink.kind!=='two-independent-pillar-taps')
   throw Error('Unsupported current Utility cold takeoff/fixture correspondence')
+ return trials.map(trial=>{
  const coldIsolated=trial?.coldTie==='assume-retired-at-bound-cold-takeoff'
  const s=trial?.sink
  const gap=s?.kind==='assume-independent-pillar-bodies'?{
@@ -71,7 +80,7 @@ export function compareUtilityColdArm(resolved:CurrentDesignResolution,inletRequ
  const rows=inlet.outfallProfiles.utility?.sourceOnly??[]
  const eligible=utilityOnly&&rows.length===2&&new Set(rows.map(r=>r.id)).size===2&&rows.every(r=>r.state==='actual-route-free-surface-comparison'&&
    r.necessaryActualFreeSurfaceScreen===true&&r.maximumLmin===utility.maximumLimitedEachLmin)
- return{schema:'had-utility-washer-cold-arm/1',trial,ordinaryService:{bothIndoorCutsOpen:true,hotPathCharged:true,noResponseOrCheckValveCredit:true},
+ return structuredClone({schema:'had-utility-washer-cold-arm/1',trial,ordinaryService:{bothIndoorCutsOpen:true,hotPathCharged:true,noResponseOrCheckValveCredit:true},
   scope:'Single fed upstream arm of a washer-side cold break. Counterfactual topology and same-rate existing receiver only; actual source-to-floor capture, hot faults, other arm and installed independence remain unqualified.',
   source:{inletBindingDigest:inlet.source.bindingDigest,planDigest:inlet.source.planDigest,inletRequestDigest:sha256SemanticFingerprint(inletRequest),
     groundCaseDigest:ground?.source.caseDigest??null,occupiedServiceBindingDigest:occupiedBinding?.digest,geometryIdentities:{[mat]:base.identity,[had]:occupied.identity}},
@@ -89,5 +98,6 @@ export function compareUtilityColdArm(resolved:CurrentDesignResolution,inletRequ
   actualDischargeCaptureSiteAndMaterialsQualified:false,wholeRoomOrPlantQualified:false,
   diagnostics:[...(!coldIsolated?['UTILITY_COLD_ARM/COLD_TIE_MAY_FEED']:[]),...(!freePillars?['UTILITY_COLD_ARM/SINK_HOT_CROSSFEED_NOT_EXCLUDED']:[]),
     ...(utilityOnly&&!eligible?['UTILITY_COLD_ARM/NO_APPLICABLE_UTILITY_OUTFALL_COMPARISON']:[]),'UTILITY_COLD_ARM/NO_INSTALLED_EVIDENCE']
- }
+ })
+ })
 }
