@@ -1,46 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "6612edd8-c349-4ba2-8ea2-26d69bddfbb5",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "f4b17481-4396-473a-8875-257b7c69e6d8",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick delegated Sol High integration recovery 20261207"
+    "label": "wick-had-stair-study-receipts"
   },
-  "claimedAt": "2026-12-07T08:15:06.847Z",
-  "heartbeatAt": "2026-12-07T10:32:21.575Z",
-  "expiresAt": "2026-12-07T10:32:21.575Z",
+  "claimedAt": "2026-12-07T10:33:47.719Z",
+  "heartbeatAt": "2026-12-07T10:33:47.719Z",
+  "expiresAt": "2026-12-07T13:38:47.719Z",
   "checkpoint": {
-    "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
-    "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
-    "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
+    "evidence": "Current owner explicitly handed off. Normal local release producer and ordinary SW200 replays preserve every geometry/projection result; only input/implementation and manifest provenance changed.",
+    "next": "Include exact Study source/request and replay receipts only. No IAS lifecycle, geometry, hardware, handling or aesthetic acceptance change."
   },
-  "branch": "work/bounded-closeout-20261207",
-  "pr": 1694,
-  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
+  "branch": "work/wick-had-stair-route-20261207",
   "predecessor": {
-    "leaseId": "a534fa73-20db-4023-98cd-a89a4a52d753",
-    "generation": 2,
-    "branch": "work/recover-ccr-mutation-20261206",
-    "pr": 1689,
+    "leaseId": "6612edd8-c349-4ba2-8ea2-26d69bddfbb5",
+    "generation": 3,
+    "branch": "work/bounded-closeout-20261207",
+    "pr": 1694,
     "checkpoint": {
-      "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef incorporates actual Stair main861227cf;9 focused tests and normal producer/source checks pass; authored inputs and numerical/acceptance results unchanged",
-      "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
-      "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
+      "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
+      "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
+      "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
     }
   },
   "recoverySource": {
-    "leaseId": "a534fa73-20db-4023-98cd-a89a4a52d753",
-    "generation": 2,
-    "branch": "work/recover-ccr-mutation-20261206",
-    "pr": 1689,
+    "leaseId": "6612edd8-c349-4ba2-8ea2-26d69bddfbb5",
+    "generation": 3,
+    "branch": "work/bounded-closeout-20261207",
+    "pr": 1694,
     "checkpoint": {
-      "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef incorporates actual Stair main861227cf;9 focused tests and normal producer/source checks pass; authored inputs and numerical/acceptance results unchanged",
-      "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
-      "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
+      "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
+      "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
+      "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
     }
-  },
-  "releasedAt": "2026-12-07T10:32:21.575Z",
-  "releaseReason": "handoff"
+  }
 }
