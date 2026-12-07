@@ -1,46 +1,43 @@
 {
   "schemaVersion": 1,
   "node": "OAS-WINDOW-REPLACEMENT",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "4534bd9d-cfb6-492c-a085-29cea79bb02e",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "8ca4aa81-ac00-425d-b99b-9c9c8c769033",
   "holder": {
     "kind": "chatgpt",
-    "label": "window-landing-continuation"
+    "label": "Wick delegated Sol High integration recovery 20261207"
   },
-  "claimedAt": "2026-12-06T15:24:00.058Z",
-  "heartbeatAt": "2026-12-06T21:51:29.000Z",
-  "expiresAt": "2026-12-06T21:51:29.000Z",
+  "claimedAt": "2026-12-07T08:12:56.087Z",
+  "heartbeatAt": "2026-12-07T08:12:56.087Z",
+  "expiresAt": "2026-12-07T12:12:56.087Z",
   "checkpoint": {
-    "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef includes actual Stair main861227cf; nine focused and normal checks pass; shared documents/results unchanged; actual full tracked OAS node active",
-    "next": "Retain HOLD until RWT1691 lands first and branch-specific WC pin has STR release/reacquisition; then fresh exact-head CI and normal final publication preflight",
-    "blocker": "HOLD: RWT1691 first; branch-specific WC pin requires STR release/reacquisition. This renewal is not publication approval."
+    "evidence": "Main349934e9; candidatecc1f78b4; 3 root failures recovered; isolated clone; all 8 old records released and PR declarations checked",
+    "next": "Fix focused failures and regenerate source records; exact-head CI, all-scope preflight and guarded merge"
   },
-  "branch": "work/recover-ccr-mutation-20261206",
-  "note": "Owner-directed recovery of existing absent-main bootstrap #1676. Same canonical acquire/CAS, explicit started scope because integration is unfinished; no force or policy change.",
+  "branch": "work/1689-recovery-20261207",
+  "pr": 1689,
+  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
-    "leaseId": "ced046bb-c473-4664-87b8-045723f59159",
-    "generation": 1,
-    "branch": "work/oas-window-replacement-20261206",
-    "pr": 1678,
+    "leaseId": "4534bd9d-cfb6-492c-a085-29cea79bb02e",
+    "generation": 2,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "PR #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9;20 focused/source tests+179 controls pass; five prior plates byte-identical; hosted saved-document preparer passes",
-      "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
-      "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
+      "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef includes actual Stair main861227cf; nine focused and normal checks pass; shared documents/results unchanged; actual full tracked OAS node active",
+      "next": "Retain HOLD until RWT1691 lands first and branch-specific WC pin has STR release/reacquisition; then fresh exact-head CI and normal final publication preflight",
+      "blocker": "HOLD: RWT1691 first; branch-specific WC pin requires STR release/reacquisition. This renewal is not publication approval."
     }
   },
   "recoverySource": {
-    "leaseId": "ced046bb-c473-4664-87b8-045723f59159",
-    "generation": 1,
-    "branch": "work/oas-window-replacement-20261206",
-    "pr": 1678,
+    "leaseId": "4534bd9d-cfb6-492c-a085-29cea79bb02e",
+    "generation": 2,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "PR #1678 head79885f20be41315a0b6dab8acc59487edaaa35a9;20 focused/source tests+179 controls pass; five prior plates byte-identical; hosted saved-document preparer passes",
-      "next": "Inspect final hosted health/native/editor checks, run fresh publication preflight before any merge",
-      "blocker": "Hosted jobs mostly queued; full health unverified. Owner-directed node bootstrap remains absent on main until this PR integrates."
+      "evidence": "Published joint44025872afad17f7544484c89bc6ae644f4221b6 tree3b3dc8f18311c50442db378bb430fa7e076037ef includes actual Stair main861227cf; nine focused and normal checks pass; shared documents/results unchanged; actual full tracked OAS node active",
+      "next": "Retain HOLD until RWT1691 lands first and branch-specific WC pin has STR release/reacquisition; then fresh exact-head CI and normal final publication preflight",
+      "blocker": "HOLD: RWT1691 first; branch-specific WC pin requires STR release/reacquisition. This renewal is not publication approval."
     }
-  },
-  "pr": 1689,
-  "releasedAt": "2026-12-06T21:51:29.000Z",
-  "releaseReason": "handoff"
+  }
 }
