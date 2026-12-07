@@ -9,11 +9,11 @@
     "label": "ZERG2 implementation writer"
   },
   "claimedAt": "2026-12-07T18:36:50.844Z",
-  "heartbeatAt": "2026-12-07T18:41:16.367Z",
-  "expiresAt": "2026-12-07T19:26:16.367Z",
+  "heartbeatAt": "2026-12-07T18:47:55.098Z",
+  "expiresAt": "2026-12-07T20:47:55.098Z",
   "checkpoint": {
-    "evidence": "Remote code head16e404c480e369dfdc9349fe9e5da7b394c8cf11; tree e5b3d9d7698803577386b83ea6e36d78d8707d9c. Two-file batch only; original assertions retained; pristine same-host baseline running.",
-    "next": "Complete paired timing and independent native receipt/order/upstream perturbation checks; publish draft only; no merge"
+    "evidence": "Draft PR1699 exact head16e404c; same-host375.379614032s→192.068116730s, 4/4pass both; original native/auth replay unchanged. Full independent receipts running; CI triggered.",
+    "next": "Finish receipt equality, reversed trial order, changed upstream native calls; update PR body with reproducible evidence; retain draft and handoff, no merge"
   },
   "branch": "work/zerg2-cold-arm-batch-20261207",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
       "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
     }
-  }
+  },
+  "pr": 1699
 }
