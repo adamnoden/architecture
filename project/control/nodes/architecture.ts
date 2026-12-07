@@ -309,9 +309,9 @@ export const architectureNodes = defineNodes([
     owners: ['OAS', 'CCR'],
     title: 'Source-bound complete window replacement and reusable clearance check',
     dependencies: ['OAS-03', 'CCR-ASSEMBLY-INTEGRATION'],
-    lifecycle: 'started',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed window replacement operation, 6 December 2026; #1676 records bounded scope and exceptional registration bootstrap.' },
-    closeoutEvidence: ['project/oas/window-replacement-result.md', 'project/oas/studies/window-replacement-head-jamb-sill.svg', 'project/oas/studies/window-replacement-access.svg', 'project/oas/studies/window-replacement-replays.json'],
+    closeoutEvidence: ['project/ccr/coupled-comparison-integration-result.md', 'project/oas/window-replacement-result.md', 'project/oas/studies/window-replacement-head-jamb-sill.svg', 'project/oas/studies/window-replacement-access.svg', 'project/oas/studies/window-replacement-replays.json'],
   },
 
   // IAS export exposed an actual occurrence absent from bounded OAS family/nominal studies.

@@ -4,16 +4,16 @@ export const publicationNodes = defineNodes([
   {
     id: 'PLT-PLAN-EXEMPLAR', owners: ['PLT'],
     title: 'Review source-bound plan compositions and one facing successor',
-    dependencies: ['PLT-CURRENT-REVIEW'], lifecycle: 'planned',
+    dependencies: ['PLT-CURRENT-REVIEW'], lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed candidate drawing offensive; not final plate adoption.' },
-    closeoutEvidence: ['publication/specimens/drawing-offensive/README.md']
+    closeoutEvidence: ['project/ccr/coupled-comparison-integration-result.md', 'publication/specimens/drawing-offensive/README.md']
   },
   {
     id: 'CCR-PLATE-PROJECTION', owners: ['CCR', 'PLT'],
     title: 'Expose exact-scale candidate plan projection through the ordinary compiler',
-    dependencies: ['CCR-CURRENT-COMPILE'], lifecycle: 'planned',
+    dependencies: ['CCR-CURRENT-COMPILE'], lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed drawing and three-case replay candidate; no new design acceptance.' },
-    closeoutEvidence: ['publication/specimens/drawing-offensive/README.md']
+    closeoutEvidence: ['project/ccr/coupled-comparison-integration-result.md', 'publication/specimens/drawing-offensive/README.md']
   },
   {
     id: 'IAS-RELEASE-EXEMPLAR', owners: ['IAS', 'PLT'],

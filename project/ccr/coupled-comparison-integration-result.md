@@ -297,3 +297,38 @@ Fresh exact-head validation and all eight publication preflights remain
 mandatory before merge. The source writer owns shared reconciliation; no
 physical evidence, house selection, public editor route or reading PDF is
 changed by this recovery.
+
+
+## Earned bounded lifecycle closeout, 7 December 2026
+
+PR #1694 merged as `303e3adfb3400705c686c6148dfc7ad4789fbe8d` at
+10:21 UTC. Its tree `19713a1013f4e96d10490c7ddc72c42849bb711f` equals
+all six green exact-head workflows' submitted source. The eight fresh native
+publication preflights preceded the expected-head merge. Three repaired
+regressions passed again on accepted main, and the source audit has no
+findings. The separate method/source checks passed 55/55, the three original
+suites 26/26, and the WC guards 7/7. The change is accepted computational and
+comparison work, not adopted construction or final drawing acceptance.
+
+The lifecycle correction below closes only questions actually answered by
+that accepted work. It does not use an increased packet percentage as evidence.
+
+| Canonical bounded question | Earned exit evidence | What this does not accept |
+| --- | --- | --- |
+| CCR-MUTATION-AUDIT | Wrong-document replies refuse; native clearance and editor share the method; ordinary edits, atomic failure, inverse and cold reload are covered by the merged audit/mutation/composition regressions. | Arbitrary room-use, ceiling or section edits, full architectural or technical applicability. |
+| OAS-WINDOW-REPLACEMENT | The source-bound conventional whole-job comparison, head/jamb/sill/access sheets, normal-offset containment, ordinary three replays and adverse cases are integrated and tested. Conventional E0 is retained over the cassette comparator. | A supplied product, actual sash/glass capture, fixing capacity, seal/weather/material qualification or installed handling. Their specific OS/DEL/MAT owners remain in the window result. |
+| PLT-PLAN-EXEMPLAR | The source-faithful ground/first plan pair and one facing successor have independent internal source/visual reviews, exact-scale proof utilities and successful hosted drawing checks. | Adam's aesthetic acceptance, actual-size physical print approval, final plate adoption or manuscript freeze. |
+| CCR-PLATE-PROJECTION | Ordinary compiler plans expose 1:100/1:50 through the existing scale contract; unchanged defaults and independent/current/adverse input replays pass, including explicit rejection of unsupported scales. | A richer admitted house edit domain, candidate sections or automatic engineering requalification. |
+
+No dependency, ID, dispatch policy or other lifecycle changes. Wider HAD and
+STR engineering remains open, as do the owner, site and physical boundaries.
+The next exact proof for each excluded acceptance remains with its owning
+result rather than a generic external-review blocker.
+
+IAS-RELEASE-EXEMPLAR is deliberately not closed in this pass: the separate
+Stair owner is replaying its necessary saved-document and local release
+provenance on the new method, under a new normal lease. RWT-FAILURE-REPLAY is
+also excluded to prioritise that owner’s ordinary water replay reconciliation.
+The Stair feature and all shared compiler/source/receipt edits are outside
+this lifecycle-only branch. Control-node ownership is disjoint: this branch
+changes only the OAS node in architecture.ts, not HAD-STAIR-ROUTE.
