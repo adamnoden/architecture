@@ -9,11 +9,11 @@
     "label": "wick-str-rear-east-path"
   },
   "claimedAt": "2026-12-07T11:53:07.602Z",
-  "heartbeatAt": "2026-12-07T12:07:23.698Z",
-  "expiresAt": "2026-12-07T15:37:23.698Z",
+  "heartbeatAt": "2026-12-07T13:29:35.075Z",
+  "expiresAt": "2026-12-07T16:59:35.075Z",
   "checkpoint": {
-    "evidence": "Draft #1697 exact head 153a2bb0 tree 49a2f9da; all 27 published blobs match isolated candidate, targeted full compiler/CLI/API proofs and existing receipt checks pass locally.",
-    "next": "Require exact hosted checks and fresh canonical publication preflight after #1696 coordination; keep the trial and all actual contacts unadopted."
+    "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
+    "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
   },
   "branch": "work/wick-str-rear-east-20261207",
   "predecessor": {
