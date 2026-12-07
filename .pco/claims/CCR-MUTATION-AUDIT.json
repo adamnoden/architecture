@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "CCR-MUTATION-AUDIT",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "178cdb79-391f-433b-af84-a26703c8edaf",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:05:56.761Z",
-  "heartbeatAt": "2026-12-07T11:56:58.691Z",
-  "expiresAt": "2026-12-07T15:56:58.691Z",
+  "heartbeatAt": "2026-12-07T13:28:01.000Z",
+  "expiresAt": "2026-12-07T13:28:01.000Z",
   "checkpoint": {
     "evidence": "Accepted Stair1695 and reconciliation main0c8179a9 composed into closeout1696 exact bbf529cf / tree5b7641c2; 189/189 controls, TypeScript and zero source findings pass. Only four bounded digital lifecycle exits, Stair remains started.",
     "next": "Observe fresh exact Validate47814717799; all four native publication preflights and guarded exact-head merge; verify main and canonical reconciliation, then normal terminal release.",
@@ -38,5 +38,7 @@
       "evidence": "Actual published 44025872 tree3b3dc8f contains accepted main861227cf; actual CCR node started with unchanged ID/dependencies/policy; nine focused tests, TypeScript, normal STR/projection/source audit and 201-node validation pass; shared inputs/receipts exact; RWT and WC pin holds remain explicit",
       "next": "Keep same CCR branch/PR ownership through current-head CI and accepted-RWT-main reproof; draft HOLD until independent RWT lands and canonical STR reacquisition permits branch-specific WC repair; merge only after coordinator lock"
     }
-  }
+  },
+  "releasedAt": "2026-12-07T13:28:01.000Z",
+  "releaseReason": "completed"
 }
