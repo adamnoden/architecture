@@ -9,14 +9,14 @@
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:14:16.270Z",
-  "heartbeatAt": "2026-12-07T08:14:16.270Z",
-  "expiresAt": "2026-12-07T12:14:16.270Z",
+  "heartbeatAt": "2026-12-07T08:25:54.961Z",
+  "expiresAt": "2026-12-07T12:25:54.961Z",
   "checkpoint": {
-    "evidence": "Main349934e9; candidatecc1f78b4; 3 root failures recovered; isolated clone; all 8 old records released and PR declarations checked",
-    "next": "Fix focused failures and regenerate source records; exact-head CI, all-scope preflight and guarded merge"
+    "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
+    "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
   },
   "branch": "work/1689-recovery-20261207",
-  "pr": 1689,
+  "pr": 1694,
   "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
     "leaseId": "0b151e1f-2bde-4973-b045-e4b46b33501e",
