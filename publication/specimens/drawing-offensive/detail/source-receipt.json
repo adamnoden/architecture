@@ -2,7 +2,7 @@
   "baseline": "fd28d0c56b6627352e990ebddee0397fd8c913f3",
   "source": "occupied SW200; not nominal book plan",
   "inputs": {
-    "project/ccr/studies/working-house-comparison.json": "15367f93e88aa6c222e19df82cc52df8bcce617e402977fa156860e0df7c9460",
+    "project/ccr/studies/working-house-comparison.json": "950239a565c844a88fd8b16a0ed80823c033257f03add9c652ef2481ffbaea86",
     "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "efe5e099c8c179c218e6228e51578e68c77037850130dde9a13bab4e1f1ae588",
     "compiler/reference-house/current-design/assemblies/study-wall-transition.ts": "7588bf25adb563f125e952b5cae273e75d3aab8f5db0af89fc3fc829d4a70b67",
     "project/ias/crafted-room-kit-result.md": "a0f78ab8f06db20e51b7448900ffbacfa46d93de80c3f858d85c1b762e8c3b6d",

@@ -1,6 +1,6 @@
 import { admitRearEndPlateSettings, calculateRearEndPlateGeometry, type RearEndPlateSettings } from './rear-endplate-kernel.js'
 import { admitOccupiedUpperWallEdits, applyOccupiedUpperWallEdits, type OccupiedUpperWallEdits } from './occupied-upper-wall-edits.js'
-import { admitRearEastOpeningVerticalChoice, calculateWholeFloorGravity, type RearEastOpeningVerticalChoice } from './whole-floor-gravity-kernel.js'
+import { admitRearEastOpeningVerticalChoice, admitRearEastPantryContinuityChoice, calculateWholeFloorGravity, type RearEastOpeningVerticalChoice, type RearEastPantryContinuityChoice, type RearEastPantryContinuitySource } from './whole-floor-gravity-kernel.js'
 import { admitEnvelopeCoreChoice, type EnvelopeCoreChoice, type EnvelopeCoreSource } from './upper-envelope-core-kernel.js'
 import { admitSteelGroundCutSettings, type SteelGroundCutSettings } from './steel-precast-ground-settings.js'
 import { elasticBeamResponse } from './beam-statics-kernel.js'
@@ -34,6 +34,7 @@ export interface SteelPrecastSettings {
   readonly schema: 'str-steel-precast-settings/8' | 'str-steel-precast-settings/9' | 'str-steel-precast-settings/10'
   readonly upperEnvelopeCore?: EnvelopeCoreChoice | null
   readonly rearEastOpeningVerticalTrial?: RearEastOpeningVerticalChoice | null
+  readonly rearEastPantryContinuityTrial?: RearEastPantryContinuityChoice | null
   readonly rearEndPlate?: RearEndPlateSettings | null
   readonly upperWallEdits: OccupiedUpperWallEdits
   readonly groundCut: SteelGroundCutSettings | null
@@ -79,7 +80,7 @@ export interface SteelPrecastSettings {
   readonly minimumArchClearanceMm: number
   readonly sections: Readonly<Record<'floor' | 'edge' | 'portal' | 'sill' | 'lintel', SteelSection>>
 }
-export const steelPrecastStageFields = ['schema', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
+export const steelPrecastStageFields = ['schema', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'rearEastPantryContinuityTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
   'plankSelfWeightKnM2', 'finishDepthMm', 'finishLoadKnM2', 'camberReserveMm', 'settingReserveMm',
   'bearingBedMm', 'soffitReserveMm', 'fireSideMm', 'portalPlacement', 'bathReceiver', 'nominalSteelBearingMm',
   'opposedJointMm', 'bearingToleranceEachMm', 'steelYieldMpa', 'steelEMpa', 'permanentFactor',
@@ -94,7 +95,8 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
   if (typeof value.schema !== 'string' || !['str-steel-precast-settings/8', 'str-steel-precast-settings/9', 'str-steel-precast-settings/10'].includes(value.schema)) throw new TypeError('Unsupported steel/precast case schema')
   const fields = steelPrecastStageFields.filter(k => (k !== 'rearEndPlate' || value.schema !== 'str-steel-precast-settings/8')
     && (k !== 'upperEnvelopeCore' || value.schema === 'str-steel-precast-settings/10')
-    && (k !== 'rearEastOpeningVerticalTrial' || value.schema === 'str-steel-precast-settings/10' && Object.hasOwn(value, k)))
+    && (k !== 'rearEastOpeningVerticalTrial' && k !== 'rearEastPantryContinuityTrial'
+      || value.schema === 'str-steel-precast-settings/10' && Object.hasOwn(value, k)))
   if (Object.keys(value).length !== fields.length || fields.some(key => !Object.hasOwn(value, key))) {
     throw new TypeError('Steel/precast settings require exactly the authored fields; derived identities are not editable')
   }
@@ -102,7 +104,7 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
     || !['beside-planks', 'below-planks'].includes(String(value.portalPlacement))
     || !['pier-lintel', 'direct-wall'].includes(String(value.bathReceiver))) throw new TypeError('Unsupported steel/precast case')
   for (const key of steelPrecastStageFields) {
-    if (['schema', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
+    if (['schema', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'rearEastPantryContinuityTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
     if (typeof value[key] !== 'number' || !Number.isFinite(value[key]) || value[key] < 0) throw new TypeError(`Invalid finite nonnegative ${key}`)
   }
   const s = value as unknown as SteelPrecastSettings
@@ -112,6 +114,7 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
   if (s.schema !== 'str-steel-precast-settings/8') admitRearEndPlateSettings(s.rearEndPlate)
   if (s.schema === 'str-steel-precast-settings/10') admitEnvelopeCoreChoice(s.upperEnvelopeCore)
   if (Object.hasOwn(s, 'rearEastOpeningVerticalTrial')) admitRearEastOpeningVerticalChoice(s.rearEastOpeningVerticalTrial)
+  if (Object.hasOwn(s, 'rearEastPantryContinuityTrial')) admitRearEastPantryContinuityChoice(s.rearEastPantryContinuityTrial)
   admitOccupiedUpperWallEdits(s.upperWallEdits)
   admitSteelGroundCutSettings(s.groundCut)
   admitPrecastLayoutSettings(s.layout)
@@ -163,6 +166,7 @@ export function analyseSimpleBeam(spanMm: number, section: Pick<SteelSection, 'i
 export interface SteelPrecastGeometry {
   readonly upperEnvelopeCoreSource?: EnvelopeCoreSource
   readonly rearEastOpenArchPreference?: readonly number[]
+  readonly rearEastPantryContinuitySource?: RearEastPantryContinuitySource
   readonly floorSupportWalls: readonly { readonly id: string; readonly a: readonly [number, number]; readonly b: readonly [number, number]; readonly core: readonly number[]; readonly holes: readonly (readonly number[])[] }[]
   readonly upperWalls: readonly { readonly id: string; readonly a: readonly [number, number]; readonly b: readonly [number, number]; readonly core: readonly number[]; readonly faceFinish: readonly number[] }[]
   readonly serviceRiserReservationXYWHMm: readonly number[] | null

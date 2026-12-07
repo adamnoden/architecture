@@ -45,6 +45,8 @@ interface ComparisonOccupiedModel {
   finishRewind: { dry: { total: number } }
   openings: { GROUND: { wall: string; centre: number; width: number }[] }
   openingRewinds?: { level: string; wall: string; interval?: readonly number[]; operation: string }[]
+  pantrystandardDoor?: { inheritedDoor?: { rough?: readonly number[] } }
+  pantryReplacement?: { oldShelfComparisonDeleted?: boolean }
   archOpeningRegister: { GROUND: { wall: string; centre: number; width: number; head: number; radialRingTrial: number }[]; FIRST: EnvelopeArch[] }
   exteriorPortGeometry: { id: string; level: number; wall: string; p: number[]; localZ: number; r: number }[]
   outerServiceArch: { rawY: number[]; ringTop: number; supports: { axisX: number; nodeAxesY: number[] } }
@@ -74,7 +76,8 @@ function bind(resolved: CurrentDesignResolution, reader = read) {
 }
 
 /** Source geometry only. RC section resistances, forces and previous pass/fail flags are deliberately not inputs. */
-function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = false, includeRearEastTrial = false): SteelPrecastGeometry {
+function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = false, includeRearEastTrial = false,
+  includePantryContinuityTrial = false): SteelPrecastGeometry {
   const service = JSON.parse(bound.observed[serviceBaselinePath].bytes.toString()) as {
     plant: { formedOpeningProposal: number[]; openingStatus: string };
     interfaces: { familyBathDrop: { port: { centre: number[]; formedDiameter: number; scope: string } };
@@ -139,7 +142,20 @@ function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = fals
   if (includeRearEastTrial && rearEastArchPreferences.length !== 1) {
     throw new TypeError('The rear-east vertical trial requires one bound occupied open-arch preference')
   }
+  const rearEastPantryContinuitySource = includePantryContinuityTrial ? (() => {
+    const grid = JSON.parse(bound.observed['project/str/studies/current-house-grid.json'].bytes.toString()) as {
+      crossBeams?: Record<string, { a: [number, number]; b: [number, number]; width: number; z: [number, number] }>
+    }
+    const lower = grid.crossBeams?.['rear-E']
+    const former = m.pantryReplacement?.oldShelfComparisonDeleted === true
+      ? m.pantrystandardDoor?.inheritedDoor?.rough : undefined
+    const stillOperating = former && m.openings.GROUND.some(o => o.wall === 'rear-east'
+      && o.centre - o.width / 2 < former[1] && o.centre + o.width / 2 > former[0])
+    return { formerPantryIntervalMm: !stillOperating && former ? former : null,
+      lowerReceiver: lower ? { id: 'rear-E', ...lower } : null }
+  })() : undefined
   return { ...(includeRearEastTrial ? { rearEastOpenArchPreference: rearEastArchPreferences[0].interval } : {}),
+    ...(rearEastPantryContinuitySource ? { rearEastPantryContinuitySource } : {}),
     ...(includeEnvelopeCore ? { upperEnvelopeCoreSource: {
       outerAxesXYXYMm: surface.inner_axis_rectangle_mm,
       courtAxesXYXYMm: [field('west-stair-gallery')[2], field('south-W-gallery')[3], field('east-gallery')[0], field('above-loggia')[1]],
@@ -214,7 +230,8 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
     throw new Error('Stale or unsupported steel/precast case binding')
   }
   const settings = admitSteelPrecastSettings(trial.settings)
-  const result = calculateSteelPrecast(geometryFrom(bound, Boolean(settings.upperEnvelopeCore), Boolean(settings.rearEastOpeningVerticalTrial)), settings)
+  const result = calculateSteelPrecast(geometryFrom(bound, Boolean(settings.upperEnvelopeCore), Boolean(settings.rearEastOpeningVerticalTrial),
+    Boolean(settings.rearEastPantryContinuityTrial)), settings)
   const occupiedPlan = projectOccupiedPlan(bound.occupied.house.model as unknown as OccupiedPlanSource, result.geometry,
     result.upperWallEditAssessment.editedObjectIds, result.settings.firstFflMm, bound.occupied.binding.digest)
   const occupiedGround = drawOccupiedPlan(occupiedPlan, 'GROUND'), occupiedFirst = drawOccupiedPlan(occupiedPlan, 'FIRST')
