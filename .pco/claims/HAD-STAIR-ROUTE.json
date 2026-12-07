@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "node": "HAD-STAIR-ROUTE",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "5de0067d-5efb-4788-8274-7cf6c59f99e5",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "wick-had-stair-recovery"
+  },
+  "claimedAt": "2026-12-07T10:24:50.880Z",
+  "heartbeatAt": "2026-12-07T10:24:50.880Z",
+  "expiresAt": "2026-12-07T13:04:50.880Z",
+  "checkpoint": {
+    "evidence": "Verified authentic seven-path Work patch and isolated 20-case replay; latest main includes joined compiler #1694.",
+    "next": "Rebase and replay bounded Stair comparison; coordinate required publisher-owned saved binding refresh."
+  },
+  "branch": "work/wick-had-stair-route-20261207"
+}
