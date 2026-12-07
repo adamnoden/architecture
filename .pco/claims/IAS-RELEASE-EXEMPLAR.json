@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-str-rear-east-provenance"
   },
   "claimedAt": "2026-12-07T12:05:05.011Z",
-  "heartbeatAt": "2026-12-07T13:31:24.015Z",
-  "expiresAt": "2026-12-07T17:01:24.015Z",
+  "heartbeatAt": "2026-12-07T15:25:30.100Z",
+  "expiresAt": "2026-12-07T15:25:30.100Z",
   "checkpoint": {
     "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
     "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
@@ -36,5 +36,7 @@
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
-  "pr": 1697
+  "pr": 1697,
+  "releasedAt": "2026-12-07T15:25:30.100Z",
+  "releaseReason": "handoff"
 }
