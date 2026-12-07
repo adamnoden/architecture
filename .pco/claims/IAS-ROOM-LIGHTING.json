@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 21,
-  "state": "released",
-  "leaseId": "8e07e220-ed06-4df3-8d89-e8ae65a25a1a",
+  "generation": 22,
+  "state": "claimed",
+  "leaseId": "ba0a6290-3f38-4e49-b33b-412a9141fd4a",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg IAS GPT-6.2 Sol"
+    "label": "wick-had-stair-lighting-receipts"
   },
-  "claimedAt": "2026-12-03T23:08:07.805Z",
-  "heartbeatAt": "2026-12-04T02:36:17.713Z",
-  "expiresAt": "2026-12-04T02:36:17.713Z",
+  "claimedAt": "2026-12-07T10:32:46.683Z",
+  "heartbeatAt": "2026-12-07T10:32:46.683Z",
+  "expiresAt": "2026-12-07T13:37:46.683Z",
   "checkpoint": {
-    "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657: all 13 owning projection checks, source audit zero, TypeScript and saved roof CLI tests pass; 19 input families unchanged; full new hosted CI pending.",
-    "next": "Commander verifies four workflows on this exact head, both fresh canonical preflights and expected-head merge with tree verification; dispatcher wake before expiry; no parallel root merge."
+    "evidence": "The actual first-lighting cut and lining producers changed only source.savedDocumentDigest after Stair shared-document rebind. Drawings, calculated values, selection and evidence all unchanged.",
+    "next": "Keep the two identity-only lighting results on the Stair synchronized review candidate; release after actual exact-head acceptance or handoff."
   },
-  "branch": "work/zerg-ias-had-convergence-20261203",
+  "branch": "work/wick-had-stair-route-20261207",
   "predecessor": {
-    "leaseId": "64689136-7a55-4417-b635-256387cdccff",
-    "generation": 20,
-    "branch": "work/wick-rush-ias-lining-20261203",
-    "pr": 1656,
+    "leaseId": "8e07e220-ed06-4df3-8d89-e8ae65a25a1a",
+    "generation": 21,
+    "branch": "work/zerg-ias-had-convergence-20261203",
+    "pr": 1659,
     "checkpoint": {
-      "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
-      "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
+      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657: all 13 owning projection checks, source audit zero, TypeScript and saved roof CLI tests pass; 19 input families unchanged; full new hosted CI pending.",
+      "next": "Commander verifies four workflows on this exact head, both fresh canonical preflights and expected-head merge with tree verification; dispatcher wake before expiry; no parallel root merge."
     }
   },
   "recoverySource": {
-    "leaseId": "64689136-7a55-4417-b635-256387cdccff",
-    "generation": 20,
-    "branch": "work/wick-rush-ias-lining-20261203",
-    "pr": 1656,
+    "leaseId": "8e07e220-ed06-4df3-8d89-e8ae65a25a1a",
+    "generation": 21,
+    "branch": "work/zerg-ias-had-convergence-20261203",
+    "pr": 1659,
     "checkpoint": {
-      "evidence": "PR #1656 head b26d2bb3, exact validated tree ce1cd6f1 on structural main; focused saved/CLI/API tests, native checks, TypeScript and audit green",
-      "next": "Next hourly London wake to verify all exact-head CI and canonical current-main merge preflight; release exact lease after merge or handoff"
+      "evidence": "PR 1659 repaired exact 8647e37e, tree ba868657: all 13 owning projection checks, source audit zero, TypeScript and saved roof CLI tests pass; 19 input families unchanged; full new hosted CI pending.",
+      "next": "Commander verifies four workflows on this exact head, both fresh canonical preflights and expected-head merge with tree verification; dispatcher wake before expiry; no parallel root merge."
     }
-  },
-  "pr": 1659,
-  "releasedAt": "2026-12-04T02:36:17.713Z",
-  "releaseReason": "handoff"
+  }
 }
