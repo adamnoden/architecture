@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 90,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d5546521-80fa-4427-b2c2-7f8834b36ff4",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-str-rear-east-path"
   },
   "claimedAt": "2026-12-07T11:53:07.602Z",
-  "heartbeatAt": "2026-12-07T15:23:09.521Z",
-  "expiresAt": "2026-12-07T16:23:09.521Z",
+  "heartbeatAt": "2026-12-07T15:23:43.811Z",
+  "expiresAt": "2026-12-07T15:23:43.811Z",
   "checkpoint": {
     "evidence": "Accepted #1697 on main 9cffc5ed exact tree e1f15dca; four fresh hosted workflows and five fresh native preflights passed. Former pantry cut and adjacent arch retained; only bounded hypothetical plan-fit accounting verified.",
     "next": "Keep STR planned. To advance the physical path, obtain explicit HAD/STR solid-contact authority, finite bedding/top/bottom elevations and real lower load transfer for the former pantry span. Keep the adjacent open arch and its moment debt separate."
@@ -36,5 +36,7 @@
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
-  "pr": 1697
+  "pr": 1697,
+  "releasedAt": "2026-12-07T15:23:43.811Z",
+  "releaseReason": "handoff"
 }
