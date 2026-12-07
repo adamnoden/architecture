@@ -9,11 +9,11 @@
     "label": "wick-str-rear-east-provenance"
   },
   "claimedAt": "2026-12-07T12:03:23.822Z",
-  "heartbeatAt": "2026-12-07T12:03:23.822Z",
-  "expiresAt": "2026-12-07T15:33:23.822Z",
+  "heartbeatAt": "2026-12-07T12:08:38.485Z",
+  "expiresAt": "2026-12-07T15:38:38.485Z",
   "checkpoint": {
-    "evidence": "Disposable ordinary producer and replay census proves a narrowly scoped provenance delta for RWT-FAILURE-REPLAY; no design, method or lifecycle change to this packet.",
-    "next": "Review exact generated receipt changes alongside STR and bind the guarded draft when coordination permits."
+    "evidence": "Draft #1697 exact head 153a2bb0 tree 49a2f9da; all 27 published blobs match isolated candidate, targeted full compiler/CLI/API proofs and existing receipt checks pass locally.",
+    "next": "Require exact hosted checks and fresh canonical publication preflight after #1696 coordination; keep the trial and all actual contacts unadopted."
   },
   "branch": "work/wick-str-rear-east-20261207",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
-  }
+  },
+  "pr": 1697
 }
