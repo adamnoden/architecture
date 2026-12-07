@@ -70,6 +70,14 @@ export function prepareCurrentDesignCompile(input: unknown) {
   }
   return {
     source,
+    readStairRouteCase: async () => {
+      const { readStairRouteCase } = await import('./stair-route.js')
+      return readStairRouteCase(resolved)
+    },
+    stairRouteCase: async (input: unknown) => {
+      const { compileStairRoute } = await import('./stair-route.js')
+      return compileStairRoute(input)
+    },
     readSteelPrecastCase: async () => {
       const { readSteelPrecastCase } = await import('./structural-steel-precast.js')
       return readSteelPrecastCase(resolved)

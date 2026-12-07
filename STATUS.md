@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 9 · **Active:** 1 · **Blocked:** 31 · **Held:** 2 · **Done:** 158 · **Cancelled:** 0
+**Structurally ready:** 8 · **Active:** 2 · **Blocked:** 31 · **Held:** 2 · **Done:** 158 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -21,7 +21,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Owner | Completion would immediately unlock |
 |---|---|---|---|
-| `HAD-STAIR-ROUTE` | Compare and compile a source-bound stair and landing route | HAD / CCR | — |
 | `HAD-INLET-RESOLUTION` | Resolve the selected incoming-water route and isolation station | HAD / MAT / IAS | — |
 | `IAS-ROOM-LIGHTING` | Adaptable room lighting and services | IAS / HAD | — |
 | `RWT-FAILURE-REPLAY` | Compare failed outlets and replay pre-site receiving boundaries | RWT / CCR | — |
@@ -37,6 +36,7 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Owner |
 |---|---|---|
+| `HAD-STAIR-ROUTE` | Compare and compile a source-bound stair and landing route | HAD / CCR |
 | `ADE-DOOR-WORKFLOW` | Stage one source-bound Family Bath door review and local recovery workflow | ADE |
 
 ### Blocked
