@@ -1,0 +1,131 @@
+import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
+import test from 'node:test'
+import { readGeorgianDesignSnapshot } from './current-design/georgian-source.js'
+import { compileEngineeringDocument, readStairRouteDocument } from './current-design/engineering-document.js'
+import { admitStairRouteCase, compileStairRoute, type StairRouteGeometry } from './current-design/stair-route.js'
+import { createNominalStairOccupationDefaults } from './current-design/assemblies/stair-route-occupation.js'
+
+async function fixture() {
+  const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
+  return { document, original: document.stages.stairRoute.case }
+}
+function preferred(original: StairRouteGeometry): StairRouteGeometry {
+  const v = structuredClone(original) as any
+  v.id = 'HAD-STAIR-NOMINAL-NORTH-200-01'
+  v.stair.originXYMm[1] += 200
+  v.stair.landingDepthMm -= 200
+  const s=v.stair,run=(s.risers/2-1)*s.goingMm
+  v.aperture.rectanglesXYWHMm=[[...s.originXYMm,2*s.flightWidthMm+s.wellGapMm,run+s.landingDepthMm]]
+  const door=v.openings.find((o:any)=>o.id==='GROUND/grand-court-entry-south')
+  door.swing='right'
+  v.occupation=createNominalStairOccupationDefaults(v,v.occupation.furniture)
+  v.occupation.doorStates.find((o:any)=>o.openingId===door.id).state='open'
+  return v
+}
+function loft(v:StairRouteGeometry,rise:number):StairRouteGeometry {
+  const c=structuredClone(v) as any,s=c.stair,p=c.occupation.stairRailProjectionMm
+  c.loftOption={stair:{...s,id:'LOFT/stacked-return-stair'},aperture:{...c.aperture,id:'LOFT/stair-aperture'},eavesRiseMm:rise,routeBodyWidthMm:600,upperArrivalDepthMm:1100,
+    routePointsXYMm:[[s.originXYMm[0]+s.flightWidthMm+s.wellGapMm+(s.flightWidthMm-p)/2,s.originXYMm[1]-550],[3300,s.originXYMm[1]-550],[3300,9000]]}
+  return c
+}
+
+test('native, preferred and reversed stair replay the entire finite-width aperture and arrival checks',async()=>{
+  const {original}=await fixture(),a=compileStairRoute(original),v=preferred(original),b=compileStairRoute(v)
+  assert.equal(a.headroom.walkingScreen,false)
+  assert.equal(a.section.noses[6].headroomMm,1892.5)
+  assert.equal(a.section.noses[17].xyzMm[2],3105)
+  assert.equal(a.section.noses[18].xyzMm[2],3277.5)
+  assert.equal(b.headroom.minimumMm,2927.5);assert.equal(b.headroom.walkingScreen,true)
+  assert.equal(a.arrivalReview.availableDepthMm,1120);assert.equal(b.arrivalReview.availableDepthMm,1320);assert.equal(b.arrivalReview.reserveMm,220)
+  const wall300=structuredClone(v) as any;const wall=wall300.walls.find((w:any)=>w.id==='FIRST/bed2-north');wall.a[1]+=300;wall.b[1]+=300;const tight=compileStairRoute(wall300);assert.equal(tight.arrivalReview.availableDepthMm,1020);assert.equal(tight.arrivalReview.pass,false)
+  assert.equal(b.stair.lengthMm,4135);assert.equal(b.stair.landingDepthMm,1435)
+  const back=structuredClone(v) as any;back.stair.originXYMm[1]-=200
+  const c=compileStairRoute(back)
+  assert.equal(c.headroom.walkingScreen,false)
+  assert.deepEqual(c.plan.aperture,b.plan.aperture)
+  assert.notDeepEqual(c.plan.stairPrimitives,b.plan.stairPrimitives)
+  const sideways=structuredClone(v) as any;sideways.stair.originXYMm[0]+=400
+  assert.equal(compileStairRoute(sideways).headroom.walkingScreen,false)
+  assert.deepEqual(compileStairRoute(structuredClone(v)),b)
+})
+
+test('source door closed, outward-open preferred, original-open and moved doorway replay actual room approaches',async()=>{
+  const {original}=await fixture(),a=compileStairRoute(original),v=preferred(original),b=compileStairRoute(v)
+  assert.ok(a.occupation.routes.every(r=>r.body.pass&&r.payloadPlan.pass))
+  assert.ok(b.occupation.routes.every(r=>r.body.pass&&r.payloadPlan.pass))
+  const adverse=structuredClone(v) as any;adverse.openings.find((o:any)=>o.id==='GROUND/grand-court-entry-south').swing='left'
+  const c=compileStairRoute(adverse),first=c.occupation.routes[0].body.firstObstruction
+  assert.equal(c.occupation.routes[0].body.pass,false)
+  assert.match(first!.objectId,/grand-court-entry-south\/open\/leaf-1/)
+  const moved=structuredClone(v) as any;moved.openings.find((o:any)=>o.id==='FIRST/bed4-door').centreMm+=400
+  const d=compileStairRoute(moved)
+  assert.equal(d.occupation.routes.find(r=>r.id==='top-to-bed4-door')!.body.pass,false)
+  assert.deepEqual(d.occupation.routes.filter(r=>r.id!=='top-to-bed4-door'),b.occupation.routes.filter(r=>r.id!=='top-to-bed4-door'))
+})
+
+test('payload and body envelopes recompute the U-turn and height rather than returning stale plan evidence',async()=>{
+  const {original}=await fixture(),v=preferred(original),a=compileStairRoute(v)
+  assert.equal(a.occupation.payloadTurn.pass,true);assert.equal(a.occupation.bodyTurn.pass,true)
+  const larger=structuredClone(v) as any;larger.occupation.payloadXYZMm=[750,600,2000]
+  const b=compileStairRoute(larger)
+  assert.equal(b.occupation.payloadTurn.pass,true);assert.ok(b.occupation.routes.every(r=>r.payloadPlan.pass))
+  const tooWide=structuredClone(v) as any;tooWide.occupation.payloadXYZMm=[1100,550,2000]
+  assert.equal(compileStairRoute(tooWide).occupation.payloadTurn.pass,false)
+  const tall=structuredClone(v) as any;tall.occupation.payloadXYZMm=[700,550,3000]
+  const c=compileStairRoute(tall)
+  assert.deepEqual(c.occupation.payloadTurn,a.occupation.payloadTurn)
+  assert.equal(c.headroom.carryingHeightOnlyScreen,false);assert.equal(c.headroom.requiredCarryHeightMm,3300)
+})
+
+test('loft complete-route roof replay checks current, plausible raised and deliberate gallery failure at branch extrema',async()=>{
+  const {original}=await fixture(),v=preferred(original),a=compileStairRoute(loft(v,0)),b=compileStairRoute(loft(v,2000)),c=compileStairRoute(loft(v,1600))
+  assert.equal(a.loftOption!.screen,false);assert.equal(b.loftOption!.screen,true);assert.equal(c.loftOption!.screen,false)
+  assert.ok(c.loftOption!.minimumStairHeadroomMm>=2000)
+  assert.ok(c.loftOption!.minimumGalleryHeadroomMm<2000)
+  assert.ok(Math.abs(b.loftOption!.minimumGalleryHeadroomMm-2091.09997780075)<1e-8)
+  assert.ok(Math.abs(b.loftOption!.minimumEavesRiseForDeclaredRouteMm-1908.90002219925)<1e-8)
+  assert.equal(b.loftOption!.roofEnvelope.addedGrossElevationAreaMm2,124000000)
+  assert.equal(b.loftOption!.roofEnvelope.eavesAfterMm,8800)
+  assert.equal(b.loft.fullRoute,'unsupported-no-authored-loft-stair')
+  assert.equal(b.evidence.architecturalAdoption,false)
+  const noHole=loft(v,2000) as any;noHole.loftOption.aperture.rectanglesXYWHMm=[]
+  assert.equal(compileStairRoute(noHole).loftOption!.screen,false)
+})
+
+test('empty, clear and failing declared service/structure bodies include midlanding and both arrivals',async()=>{
+  const {original}=await fixture(),v=preferred(original),a=compileStairRoute(v)
+  const clear=structuredClone(v) as any;clear.obstructions=[{id:'service/clear',xywhMm:[11000,10000,100,100],bottomMm:4000,topMm:4500,role:'service'}]
+  assert.equal(compileStairRoute(clear).headroom.walkingScreen,true)
+  const blocked=structuredClone(v) as any;blocked.obstructions=[{id:'structure/midlanding-beam',xywhMm:[500,7000,2000,100],bottomMm:2000,topMm:2400,role:'structure'}]
+  const b=compileStairRoute(blocked)
+  assert.equal(a.headroom.walkingScreen,true);assert.equal(b.headroom.walkingScreen,false)
+  assert.ok(b.diagnostics.some(d=>d.objectId==='structure/midlanding-beam'))
+  const top=structuredClone(v) as any;top.obstructions=[{id:'service/top-arrival',xywhMm:[2000,3500,100,100],bottomMm:4000,topMm:4500,role:'service'}]
+  assert.equal(compileStairRoute(top).headroom.walkingScreen,false)
+})
+
+test('missing references, nonfinite or missing fields, dangling hosts and unsupported roof geometry reject before plausible output',async()=>{
+  const {original}=await fixture()
+  for(const path of ['storageDeckMm','firstMm']){const v=structuredClone(original) as any;delete v.levels[path];assert.throws(()=>admitStairRouteCase(v),/datums/)}
+  const roof=structuredClone(original) as any;delete roof.roof.buildDepth;assert.throws(()=>admitStairRouteCase(roof),/roof/)
+  const source=structuredClone(original) as any;source.source.references={};assert.throws(()=>admitStairRouteCase(source),/source/)
+  const host=structuredClone(original) as any;host.walls=host.walls.filter((w:any)=>w.id!=='FIRST/bed4-door');host.openings[0].hostId='missing';assert.throws(()=>admitStairRouteCase(host),/host/)
+  const screen=structuredClone(original) as any;delete screen.screen.loftHeightMm;assert.throws(()=>admitStairRouteCase(screen),/screens/)
+  const outside=preferred(original) as any;outside.stair.originXYMm=[15000,4500];assert.equal(compileStairRoute(outside).headroom.walkingScreen,false)
+})
+
+test('ordinary engineering-document compile and CLI replay source-bound candidate views with explicit baseline invalidation',async()=>{
+  const {document,original}=await fixture(),v=preferred(original)
+  const d={...document,stages:{stairRoute:{case:v}}},result=await compileEngineeringDocument(JSON.parse(JSON.stringify(d)))
+  assert.equal(result.engineering.stairRoute!.headroom.walkingScreen,true)
+  assert.ok('basisRole' in result.plans);assert.equal(result.plans.basisRole,'nominal-baseline-comparison-only')
+  assert.equal(result.candidateViews!.revisionDigest,result.engineering.stairRoute!.revisionDigest)
+  assert.ok(result.manifest.find(r=>r.stage==='plans')!.applicability?.controllingStage==='stairRoute')
+  const cli=spawnSync(process.execPath,['--import','tsx','scripts/compile-current-design.ts','--bundle','-'],{input:JSON.stringify(d),encoding:'utf8',maxBuffer:32*1024*1024})
+  assert.equal(cli.status,0,cli.stderr)
+  const replay=JSON.parse(cli.stdout);assert.deepEqual(replay.engineering.stairRoute,JSON.parse(JSON.stringify(result.engineering.stairRoute)))
+  const wrongBasis=structuredClone(d) as any;wrongBasis.stages.stairRoute.case.source.basis='occupied';await assert.rejects(compileEngineeringDocument(wrongBasis),/source basis/)
+  const stale=structuredClone(d) as any;stale.stages.stairRoute.case.source.references[Object.keys(v.source.references)[0]]='0'.repeat(40)
+  await assert.rejects(compileEngineeringDocument(stale),/source reference/)
+})

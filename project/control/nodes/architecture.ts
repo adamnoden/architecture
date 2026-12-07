@@ -5,7 +5,7 @@ export const architectureNodes = defineNodes([
     id: 'HAD-STAIR-ROUTE', owners: ['HAD', 'CCR'],
     title: 'Compare and compile a source-bound stair and landing route',
     dependencies: ['PCO-STAIR-ROUTE', 'HAD-PRESITE-REFERENCE', 'CCR-PRESITE-HANDOFF'],
-    lifecycle: 'planned',
+    lifecycle: 'started',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed stair mission and compiler replay addendum, 6 December 2026; #1673.' },
     closeoutEvidence: ['project/had/stair-route-result.md']
   },

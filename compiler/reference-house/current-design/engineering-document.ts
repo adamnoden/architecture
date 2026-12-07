@@ -1,3 +1,4 @@
+import { admitStairRouteCase } from './stair-route.js'
 import {admitPlantCarrierChoice} from './inlet-plant-carrier-choice.js'
 import {admitFirstLightingLiningChoice}from './assemblies/first-lighting-lining-choice.js'
 import {firstLightingLiningDefaultsPath}from './assemblies/first-lighting-lining-case.js'
@@ -76,7 +77,7 @@ const additionalImplementationFiles = [
   'project/str/studies/distributed_floor_views.py',
   'project/mat/studies/ring-roof-pitch-case.py',
 ] as const
-const stageKeys = ['steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'eastGroundReceiving', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
+const stageKeys = ['stairRoute', 'steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'eastGroundReceiving', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
 const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'eastGroundReceiving', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
   'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier',
   'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
@@ -212,6 +213,13 @@ export async function readPlantCarrierDocument(design:unknown){
  return{...document,stages:{inletSourceEnvelope:{...inlet.sourceEnvelope.settings,splitPlantRoom:inlet.sourceEnvelope.splitPlantRoom,storeDrain:inlet.sourceEnvelope.storeDrain},plantCarrier:{choice:carrier.choice}}}
 }
 
+/** Explicit stair-route document; source geometry is sampled once, then all replays use its saved case. */
+export async function readStairRouteDocument(design: unknown) {
+  const { resolved, compile } = acceptedCompile(design)
+  return { schema: 'current-engineering-document/1' as const, design: resolved.design, bindings: sourceBindings(resolved),
+    stages: { stairRoute: { case: await compile.readStairRouteCase() } } }
+}
+
 /** One conventional structural comparison, with no implicit execution or adoption of the RC alternatives. */
 export function readSteelPrecastDocument(design: unknown) {
   const { resolved } = acceptedCompile(design)
@@ -237,6 +245,7 @@ function admitStages(value: unknown): EngineeringStages {
     throw new TypeError('Specify at least one supported engineering stage')
   }
   const stages: EngineeringStages = {
+    ...(Object.hasOwn(value, 'stairRoute') ? { stairRoute: { case: admitStairRouteCase(settings(value.stairRoute, ['case'], 'stair route').case) as unknown as Settings } } : {}),
     ...(Object.hasOwn(value, 'steelPrecast') ? { steelPrecast: settings(value.steelPrecast, steelPrecastStageFields, 'steel/precast') } : {}),
     ...(Object.hasOwn(value, 'structuralSuccessor') ? { structuralSuccessor: settings(value.structuralSuccessor, successorFields, 'structural successor') } : {}),
     ...(Object.hasOwn(value, 'distributedFloor') ? { distributedFloor: settings(value.distributedFloor, distributedFields, 'distributed floor') } : {}),
@@ -281,6 +290,12 @@ function prepareEngineeringDocument(input: unknown) {
     throw new Error('Stale engineering source or implementation binding; explicitly read and review a refreshed document')
   }
   const stages = admitStages(input.stages)
+  if (stages.stairRoute) {
+    const source = admitStairRouteCase(stages.stairRoute.case).source
+    if (source.basis !== 'nominal' || source.id !== resolved.design.source.id) throw new Error('Unsupported stair-route source basis: this adapter admits explicit nominal-origin candidates only')
+    const known = Object.assign({}, ...resolved.disciplineBindings.map(binding => binding.identities), observedBindings.implementations) as Record<string, string>
+    if (!source.references['compiler/reference-house/georgian/layout-revision.ts'] || Object.entries(source.references).some(([path, blob]) => known[path] !== blob)) throw new Error('Stale or missing stair-route source reference')
+  }
   if (stages.studyLighting && !stages.studyRoomKit) throw new Error('Study lighting requires the sole explicit saved studyRoomKit stage')
   if (stages.studyLighting) admitStudyLightingCase({ schema: 'ias-study-lighting-case/1', units: 'mm', ...stages.studyLighting })
   if(stages.studyLightingLining&&(!stages.studyLighting||!stages.studyRoomKit))throw Error('Study lighting lining requires the same explicit saved studyLighting and studyRoomKit stages')
@@ -307,6 +322,7 @@ export function readEngineeringDocumentIdentity(input: unknown) {
 export async function compileEngineeringDocument(input: unknown) {
   const { resolved, compile, observedBindings, stages, documentIdentity } = prepareEngineeringDocument(input)
   const engineering: {
+    stairRoute?: Awaited<ReturnType<typeof compile.stairRouteCase>>
     steelPrecast?: Awaited<ReturnType<typeof compile.steelPrecastCase>>
     structuralSuccessor?: Awaited<ReturnType<typeof compile.structuralSuccessorCase>>
     distributedFloor?: Awaited<ReturnType<typeof compile.distributedFloorCase>>
@@ -340,7 +356,7 @@ export async function compileEngineeringDocument(input: unknown) {
     studyLightingLining?: Awaited<ReturnType<typeof compile.studyLightingLining>>
   } = {}
   const manifest: { stage: string; settingsDigest: string; resultDigest: string; controls: readonly string[]; dependsOn: readonly string[];
-    applicability?: { state: 'withheld-for-stage-change' | 'withheld-for-source-correspondence'; controllingStage: 'steelPrecast' | 'roofPitch' | 'groundSection' | 'joinedRcFloor' | 'verticalRcFloor' | 'masonryFrame' | 'upperRoofBearing' | 'floorSection' | 'inletCabinet' | 'inletSourceEnvelope' | 'stairCorrespondence';
+    applicability?: { state: 'withheld-for-stage-change' | 'withheld-for-source-correspondence'; controllingStage: 'stairRoute' | 'steelPrecast' | 'roofPitch' | 'groundSection' | 'joinedRcFloor' | 'verticalRcFloor' | 'masonryFrame' | 'upperRoofBearing' | 'floorSection' | 'inletCabinet' | 'inletSourceEnvelope' | 'stairCorrespondence';
       additionalControllingStages?: readonly string[]; reason: string } }[] = []
   const coordinationDiagnostics: { code: string; objectId?: string; state: 'uncoordinated-comparisons'; stages: readonly string[]; message: string }[] = []
   const recordResult = (stage: string, settings: unknown, result: unknown, upstream: readonly string[] = []) => {
@@ -355,6 +371,13 @@ export async function compileEngineeringDocument(input: unknown) {
   recordResult('occupiedServices', {}, base.occupiedServices)
   recordResult('selectedWaterEvent', {}, base.selectedWaterEvent)
   if (base.stairCorrespondence) recordResult('stairCorrespondence', {}, base.stairCorrespondence, ['plans', 'occupiedServices'])
+  if (stages.stairRoute) {
+    engineering.stairRoute = await compile.stairRouteCase(stages.stairRoute.case)
+    recordResult('stairRoute', stages.stairRoute, engineering.stairRoute)
+    coordinationDiagnostics.push(...engineering.stairRoute.diagnostics.map(d => ({ ...d, state: 'uncoordinated-comparisons' as const, stages: ['stairRoute'] })))
+    const reason = 'The saved stair-route case is an explicit source-bound candidate. Its stair, aperture, wall, door, level, roof and obstruction edits do not adopt or regenerate nominal plans, structural members, services or prior handling evidence.'
+    for (const row of manifest.filter(item => item.stage !== 'stairRoute')) row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'stairRoute', reason }
+  }
   if (stages.eastGroundReceiving) {
     if (!exactKeys(stages.eastGroundReceiving, ['farEndWaterLevelMm', 'containment'])) {
       throw new TypeError('The saved east receiving stage requires its level and complete source-keyed containment comparison')
@@ -776,7 +799,7 @@ export async function compileEngineeringDocument(input: unknown) {
     throw new Error('Engineering sources or implementations changed during compilation; review the changes and rerun the document')
   }
   return {
-    ...base, schema: 'current-engineering-bundle/1' as const, documentIdentity, engineering, manifest, coordinationDiagnostics,
+    ...base, ...(engineering.stairRoute ? { plans: { ...base.plans, basisRole: 'nominal-baseline-comparison-only' as const, stairRouteCandidateDigest: engineering.stairRoute.revisionDigest }, candidateViews: { revisionDigest: engineering.stairRoute.revisionDigest, plan: engineering.stairRoute.plan, section: engineering.stairRoute.section } } : {}), schema: 'current-engineering-bundle/1' as const, documentIdentity, engineering, manifest, coordinationDiagnostics,
     evidence: {
       state: 'conditional-stage-comparisons' as const,
       installedAcceptance: false as const,
