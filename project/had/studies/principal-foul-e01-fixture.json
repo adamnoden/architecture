@@ -1,0 +1,46 @@
+{
+  "schema": "had-principal-foul-e01-witness/1",
+  "sourceMain": "6633220f88095bfebe4cd70b3718b2a0951491cb",
+  "sources": {
+    "occupied": {
+      "path": "project/had/studies/water-replan.json",
+      "blob": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+    },
+    "foul": {
+      "path": "project/mat/studies/services-b-joined-inventory.json",
+      "blob": "4680446018e2e530caf09e29bd8c90cbe26d3e5c"
+    },
+    "upperStrainerContrast": {
+      "path": "project/ias/studies/b-plan-riser-closure.json",
+      "blob": "28d23b99bdec5f7edfc25cb193f1f1cd32b2c0b0"
+    }
+  },
+  "operatingComparison": {
+    "id": "e01-local-hand-access-with-retained-store-and-buffer",
+    "maximumPlanReachFromBodyReferenceMm": 600,
+    "minimumBodyRadiusSource": "occupied.model.architecturalServices.eastWaterJoin.operatorEntry.retainedBodyRadius",
+    "comparisonOnly": "The 600 mm reach is a generous horizontal bound within this geometric comparison, not an ergonomic design limit. It disregards vertical reach, safe posture, tools and all unspecified obstructions. It does not reject a genuinely authored remote-controlled operation or a different reached service face."
+  },
+  "controls": {
+    "ordinaryReachMm": 600,
+    "sensitivityStationReachMm": 850,
+    "sensitivityCircularReachMm": 825,
+    "improperBufferOmissionWitnessXY": [
+      10350,
+      5200
+    ],
+    "adverseReservedLowerFaceHalfExtentsMm": [
+      80,
+      80
+    ],
+    "certifierMinimumBoxSizeMm": 0.125,
+    "nextDryStationBodySeedXY": [
+      10550,
+      4650
+    ],
+    "nextSeparateFaceTargetXY": [
+      10550,
+      4830
+    ]
+  }
+}
