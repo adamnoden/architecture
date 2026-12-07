@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0b2b1ad1-0fe5-41e3-8fff-330b509e4b2c",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-str-rear-east-provenance"
   },
   "claimedAt": "2026-12-07T12:03:23.822Z",
-  "heartbeatAt": "2026-12-07T13:30:30.481Z",
-  "expiresAt": "2026-12-07T17:00:30.481Z",
+  "heartbeatAt": "2026-12-07T15:24:28.475Z",
+  "expiresAt": "2026-12-07T15:24:28.475Z",
   "checkpoint": {
     "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
     "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
@@ -36,5 +36,7 @@
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
-  "pr": 1697
+  "pr": 1697,
+  "releasedAt": "2026-12-07T15:24:28.475Z",
+  "releaseReason": "handoff"
 }
