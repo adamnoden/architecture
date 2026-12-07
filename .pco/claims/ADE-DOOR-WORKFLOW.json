@@ -9,12 +9,12 @@
     "label": "Wick delegated Sol High static Family Bath preview 20261207"
   },
   "claimedAt": "2026-12-07T13:34:40.742Z",
-  "heartbeatAt": "2026-12-07T13:44:39.485Z",
-  "expiresAt": "2026-12-07T17:44:39.485Z",
+  "heartbeatAt": "2026-12-07T15:06:28.535Z",
+  "expiresAt": "2026-12-07T15:51:28.535Z",
   "checkpoint": {
-    "evidence": "Exact staged tree 468557dd on actual 6d4be78f. Chromium desktop and phone plus 17 recovery cases each in Chromium and Linux WebKit pass; both recovery engines observed 76 allowlisted static GETs and zero external/backend calls. Source audit, typecheck and proof guards pass.",
-    "next": "Bind stable #1698 as draft, run exact hosted proof, verify artifact and hand off. No authoring/engineering or Pages release lane changes.",
-    "blocker": "No merge or deployment without genuine macOS Safari, iPhone Safari, VoiceOver and UX evidence."
+    "evidence": "Draft #1698 exact aa1695390d8abb10fda6fe1a3453118c333d2b53 / tree 468557dd65152a87ee18e6eda1883050df09acd8. Exact ADE run 47834003869 all five jobs and Validate 47834003879 all seven jobs passed. CI review artifact 16066214005 SHA-256 28e33cc03d5475f2478c24c6bab34ca6f6b99760e7412e5a6b526b07e80bb4e4 independently downloaded and all four files matched local proof. No merge/deploy or accepted design change.",
+    "next": "Retain exact draft and proof for real macOS/iPhone Safari, VoiceOver, touch/keyboard, local save and detached proposal download/import review. Use the candidate docs checklist. Reacquire normally and revalidate actual main only when real-device evidence or a new coordinated assignment exists.",
+    "blocker": "No authorised real Apple device/VoiceOver environment connected. Chromium and Linux WebKit passed but do not satisfy real-device UX or release acceptance."
   },
   "branch": "work/ade-static-pages-preview-20261207",
   "predecessor": {
