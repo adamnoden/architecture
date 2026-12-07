@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5de0067d-5efb-4788-8274-7cf6c59f99e5",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-stair-recovery"
   },
   "claimedAt": "2026-12-07T10:24:50.880Z",
-  "heartbeatAt": "2026-12-07T10:38:01.027Z",
-  "expiresAt": "2026-12-07T14:08:01.027Z",
+  "heartbeatAt": "2026-12-07T11:52:05.148Z",
+  "expiresAt": "2026-12-07T11:52:05.148Z",
   "checkpoint": {
     "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
     "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
   },
   "branch": "work/wick-had-stair-route-20261207",
-  "pr": 1695
+  "pr": 1695,
+  "releasedAt": "2026-12-07T11:52:05.148Z",
+  "releaseReason": "handoff"
 }
