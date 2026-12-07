@@ -1,0 +1,30 @@
+name: One-off native Safari artifact smoke
+
+on:
+  push:
+    branches: [work/ade-native-safari-smoke-20261207]
+    paths: ['.github/workflows/ade-native-safari-smoke.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  native-safari:
+    # Require explicit public visibility and the sole authorised base transition.
+    if: github.repository == 'adamnoden/architecture' && toJSON(github.event.repository.private) == 'false' && github.event.before == '6d4be78f53e88254b929eefa7777c950f564d2c9'
+    runs-on: macos-15
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Try native session once, then exercise the frozen artifact on loopback
+        run: python3 project/ade/safari-smoke/native-safari-smoke.py "$RUNNER_TEMP/native-safari-report.json"
+      - name: Retain native observation, including a refused session
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: family-bath-native-safari-report
+          path: ${{ runner.temp }}/native-safari-report.json
+          if-no-files-found: error
+          retention-days: 30
