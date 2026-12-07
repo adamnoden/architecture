@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "04b033cf-5082-44ff-a0fb-a71afbd17425",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick HAD with MAT/IAS comparison"
   },
   "claimedAt": "2026-12-07T22:30:37.769Z",
-  "heartbeatAt": "2026-12-07T22:36:02.003Z",
-  "expiresAt": "2026-12-07T23:21:02.003Z",
+  "heartbeatAt": "2026-12-07T22:37:43.941Z",
+  "expiresAt": "2026-12-07T22:37:43.941Z",
   "checkpoint": {
     "evidence": "Draft #1702 head16908f1d exact tree3a370493 on main6633220f. Pinned occupied RC witness rejects retained direct E01 stance even at 850 station/825 round; stale and omitted-buffer adverse tests pass. Control and source consumer audits clean.",
     "next": "HAD/MAT/IAS geometry-domain review: author real lower face, dry independently supported release and full captured withdrawal without moving buffer; use plan-only (10550,4650) seed or reject. Do not merge the draft under this assignment.",
@@ -18,5 +18,7 @@
   },
   "branch": "work/wick-principal-foul-e01-20261207",
   "note": "Directly assigned by Wick under owner sequencing. Compare one E-01 dry renewal with retained buffer; non-adoptive, no source defaults or lifecycle changes.",
-  "pr": 1702
+  "pr": 1702,
+  "releasedAt": "2026-12-07T22:37:43.941Z",
+  "releaseReason": "handoff"
 }
