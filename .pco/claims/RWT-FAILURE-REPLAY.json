@@ -1,43 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "e3aa1a27-703d-4cc0-bf47-eeb8dd035c95",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "5ed2d116-a230-4556-b12e-5347d27e82cb",
   "holder": {
     "kind": "chatgpt",
-    "label": "shared-records-integration-20261206"
+    "label": "Wick delegated Sol High integration recovery 20261207"
   },
-  "claimedAt": "2026-12-06T19:48:37.316Z",
-  "heartbeatAt": "2026-12-06T21:51:35.000Z",
-  "expiresAt": "2026-12-06T21:51:35.000Z",
+  "claimedAt": "2026-12-07T08:15:34.580Z",
+  "heartbeatAt": "2026-12-07T08:15:34.580Z",
+  "expiresAt": "2026-12-07T12:15:34.580Z",
   "checkpoint": {
-    "evidence": "Actual main349934e9 contains merged RWT1691 and registered planned node; old RWTgen2 and STR86 releases verified remotely and CLI; residual joint has three reviewed RWT input binding updates and proof-receipt execution provenance; authored design/stages/defaults exact",
-    "next": "Preserve incoming103line RWT closeout; reconcile only branch-specific bindings and record proof provenance from actual new joined ordinary replays; retain physicalEventPerformed false; fresh exact-head CI and canonical publication preflight before any joint merge"
+    "evidence": "Main349934e9; candidatecc1f78b4; 3 root failures recovered; isolated clone; all 8 old records released and PR declarations checked",
+    "next": "Fix focused failures and regenerate source records; exact-head CI, all-scope preflight and guarded merge"
   },
-  "branch": "work/recover-ccr-mutation-20261206",
+  "branch": "work/1689-recovery-20261207",
   "pr": 1689,
-  "note": "New canonical generation for distinct residual joint source-binding and ordinary replay work after predecessor1691 merged8afa and generation2 releasedhandoff; no old lease transfer, bootstrap, filter, override or physical evidence renewal",
+  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
-    "leaseId": "22c5c871-6d9b-47b1-a249-4f5a7486fb3a",
-    "generation": 2,
-    "branch": "work/recover-rwt-failure-20261206",
-    "pr": 1691,
+    "leaseId": "e3aa1a27-703d-4cc0-bf47-eeb8dd035c95",
+    "generation": 3,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual RWT node planned; scoped composition/water/WC13 tests TypeScript normal STR/projection and source audit pass; shared authored inputs and receipts exact; fresh hosted validation running",
-      "next": "Retain same independent RWT1691 branch/PR through all current-head CI and fresh RWT plus STR publication preflights; merge only after coordinator lock; no cross-PR ownership transfer"
+      "evidence": "Actual main349934e9 contains merged RWT1691 and registered planned node; old RWTgen2 and STR86 releases verified remotely and CLI; residual joint has three reviewed RWT input binding updates and proof-receipt execution provenance; authored design/stages/defaults exact",
+      "next": "Preserve incoming103line RWT closeout; reconcile only branch-specific bindings and record proof provenance from actual new joined ordinary replays; retain physicalEventPerformed false; fresh exact-head CI and canonical publication preflight before any joint merge"
     }
   },
   "recoverySource": {
-    "leaseId": "22c5c871-6d9b-47b1-a249-4f5a7486fb3a",
-    "generation": 2,
-    "branch": "work/recover-rwt-failure-20261206",
-    "pr": 1691,
+    "leaseId": "e3aa1a27-703d-4cc0-bf47-eeb8dd035c95",
+    "generation": 3,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "Actual published 6c60c1d5 tree36628a5c contains accepted main861227cf; actual RWT node planned; scoped composition/water/WC13 tests TypeScript normal STR/projection and source audit pass; shared authored inputs and receipts exact; fresh hosted validation running",
-      "next": "Retain same independent RWT1691 branch/PR through all current-head CI and fresh RWT plus STR publication preflights; merge only after coordinator lock; no cross-PR ownership transfer"
+      "evidence": "Actual main349934e9 contains merged RWT1691 and registered planned node; old RWTgen2 and STR86 releases verified remotely and CLI; residual joint has three reviewed RWT input binding updates and proof-receipt execution provenance; authored design/stages/defaults exact",
+      "next": "Preserve incoming103line RWT closeout; reconcile only branch-specific bindings and record proof provenance from actual new joined ordinary replays; retain physicalEventPerformed false; fresh exact-head CI and canonical publication preflight before any joint merge"
     }
-  },
-  "releasedAt": "2026-12-06T21:51:35.000Z",
-  "releaseReason": "handoff"
+  }
 }
