@@ -182,6 +182,108 @@ function rearEastOpeningVerticalTrial(g: SteelPrecastGeometry, choice: RearEastO
   }
 }
 
+type PantryRect = readonly [number, number, number, number]
+export interface RearEastPantryContinuityChoice {
+  readonly schema: 'str-rear-east-pantry-continuity-choice/1'
+  readonly mode: 'retained-cut' | 'continuous-core-hypothesis'
+  readonly hypotheticalCoreFootprintXYXYMm: PantryRect | null
+}
+export interface RearEastPantryContinuitySource {
+  /** Exact rough interval of the removed leaf, not proof of infill. */
+  readonly formerPantryIntervalMm: readonly number[] | null
+  readonly lowerReceiver: { readonly id: string; readonly a: XY; readonly b: XY; readonly width: number;
+    readonly z: readonly [number, number] } | null
+}
+const pantryRect = (v: unknown): v is PantryRect => Array.isArray(v) && v.length === 4
+  && v.every(Number.isFinite) && v[0] < v[2] && v[1] < v[3]
+const pantryInterval = (v: readonly number[] | null | undefined): v is readonly [number, number] =>
+  !!v && v.length === 2 && v.every(Number.isFinite) && v[0] < v[1]
+
+export function admitRearEastPantryContinuityChoice(input: unknown): RearEastPantryContinuityChoice | null {
+  if (input === null) return null
+  if (!input || typeof input !== 'object' || Array.isArray(input)
+    || Object.keys(input).sort().join(',') !== 'hypotheticalCoreFootprintXYXYMm,mode,schema') {
+    throw new TypeError('Expected only the explicit rear-east former pantry continuity hypothesis')
+  }
+  const c = input as Record<string, unknown>
+  const r = c.hypotheticalCoreFootprintXYXYMm
+  if (c.schema !== 'str-rear-east-pantry-continuity-choice/1'
+    || c.mode !== 'retained-cut' && c.mode !== 'continuous-core-hypothesis'
+    || r !== null && (!pantryRect(r) || c.mode === 'retained-cut')) {
+    throw new TypeError('Invalid rear-east former pantry continuity hypothesis')
+  }
+  return { schema: c.schema, mode: c.mode, hypotheticalCoreFootprintXYXYMm: r === null ? null : [...r] }
+}
+
+function rearEastPantryContinuityTrial(g: SteelPrecastGeometry, choice: RearEastPantryContinuityChoice,
+  assignedApertures: readonly { aperture: { wallId: string; alongAxis: number; intervalMm: readonly number[] }; cuts: GravityCut[] }[]) {
+  const input = g.rearEastPantryContinuitySource
+  const wall = g.floorSupportWalls.find(w => w.id === 'rear-east'), opening = input?.formerPantryIntervalMm
+  const core = wall?.core, axisY = wall?.a[1]
+  const sourceBase = wall && pantryInterval(opening) && pantryInterval(core) && axisY !== undefined
+    && [...wall.a, ...wall.b].every(Number.isFinite) && axisY === wall.b[1] && core[0] < axisY && axisY < core[1]
+    && opening[0] >= Math.min(wall.a[0], wall.b[0]) && opening[1] <= Math.max(wall.a[0], wall.b[0])
+    && wall.holes.every(pantryInterval) ? { wall, opening, core, axisY } : null
+  const matchOpening = (v: readonly number[]) => sourceBase !== null && v[0] === sourceBase.opening[0] && v[1] === sourceBase.opening[1]
+  const source = sourceBase && sourceBase.wall.holes.filter(matchOpening).length === 1
+    && !sourceBase.wall.holes.some(h => !matchOpening(h) && h[0] < sourceBase.opening[1] && h[1] > sourceBase.opening[0])
+    ? sourceBase : null
+  const matching = assignedApertures.filter(a => a.aperture.wallId === source?.wall.id
+    && a.aperture.alongAxis === 0 && matchOpening(a.aperture.intervalMm))
+  const cuts = matching.length === 1 ? matching[0].cuts : null
+  const lower = input?.lowerReceiver
+  const lowerFootprint: PantryRect | null = lower && [...lower.a, ...lower.b, lower.width].every(Number.isFinite)
+    && lower.a[1] === lower.b[1] && lower.b[0] > lower.a[0] && lower.width > 0 && pantryInterval(lower.z)
+    ? [lower.a[0], lower.a[1] - lower.width / 2, lower.b[0], lower.b[1] + lower.width / 2] : null
+  const required: PantryRect | null = source ? [source.opening[0], source.core[0], source.opening[1], source.core[1]] : null
+  const assumed = choice.hypotheticalCoreFootprintXYXYMm
+  const contains = (outer: PantryRect, inner: PantryRect) => inner[0] >= outer[0] - EPS && inner[1] >= outer[1] - EPS
+    && inner[2] <= outer[2] + EPS && inner[3] <= outer[3] + EPS
+  const sourceWallExtent: PantryRect | null = source ? [Math.min(source.wall.a[0], source.wall.b[0]), source.core[0],
+    Math.max(source.wall.a[0], source.wall.b[0]), source.core[1]] : null
+  const planGate = !source || !required || !cuts?.length ? 'source-cut-missing-or-unassigned'
+    : choice.mode === 'retained-cut' ? 'retained-cut'
+    : !assumed ? 'hypothetical-footprint-missing'
+    : !sourceWallExtent || !contains(sourceWallExtent, assumed) || !contains(assumed, required)
+      || source.wall.holes.some(h => !matchOpening(h) && h[0] < assumed[2] - EPS && h[1] > assumed[0] + EPS)
+      ? 'hypothetical-core-does-not-cover-source-cut'
+    : !lower || !lowerFootprint || !contains(lowerFootprint, assumed) ? 'no-finite-lower-plan-receiver'
+    : 'hypothetical-plan-fit-contact-held'
+  const baseline = cuts ? total(cuts) : null
+  const projection = planGate === 'hypothetical-plan-fit-contact-held' && cuts && lower && baseline ? (() => {
+    const actions = cuts.map(c => {
+      const atXYMm: XY = [c.atXYMm[0], lower.a[1]]
+      const offsetM = (c.atXYMm[1] - atXYMm[1]) / 1000
+      return { originId: c.originId, sourceAtXYMm: c.atXYMm, atXYMm, permanentKn: c.permanentKn, variableKn: c.variableKn,
+        unresolvedPermanentTransverseFirstMomentKnm: c.permanentKn * offsetM,
+        unresolvedVariableTransverseFirstMomentKnm: c.variableKn * offsetM }
+    })
+    const projected = total(actions)
+    const permanentDebtKnm = actions.reduce((n, a) => n + a.unresolvedPermanentTransverseFirstMomentKnm, 0)
+    const variableDebtKnm = actions.reduce((n, a) => n + a.unresolvedVariableTransverseFirstMomentKnm, 0)
+    const residuals = [projected.permanentKn - baseline.permanentKn, projected.variableKn - baseline.variableKn,
+      projected.permanentFirstMomentsKnm[0] - baseline.permanentFirstMomentsKnm[0],
+      projected.permanentFirstMomentsKnm[1] + permanentDebtKnm - baseline.permanentFirstMomentsKnm[1],
+      projected.variableFirstMomentsKnm[0] - baseline.variableFirstMomentsKnm[0],
+      projected.variableFirstMomentsKnm[1] + variableDebtKnm - baseline.variableFirstMomentsKnm[1]]
+    if (residuals.some(v => !Number.isFinite(v) || Math.abs(v) > EPS)) throw new Error('Former pantry comparison lost source action equilibrium')
+    return { actions, projected, permanentDebtKnm, variableDebtKnm,
+      maximumAbsoluteResidualKnOrKnm: Math.max(...residuals.map(Math.abs)) }
+  })() : null
+  return { schema: 'str-rear-east-pantry-continuity-trial/1' as const, planGate,
+    sourceOpening: source ? { wallId: source.wall.id, intervalMm: source.opening, axisYMm: source.axisY,
+      cutCount: cuts?.length ?? 0, assignedCharacteristicActions: baseline } : null,
+    requiredCoreFootprintXYXYMm: required, hypotheticalCoreFootprintXYXYMm: assumed,
+    namedLowerGridReceiver: lower && lowerFootprint
+      ? { id: lower.id, footprintXYXYMm: lowerFootprint, candidateTopMm: lower.z[1] } : null,
+    hypotheticalCentrelineProjection: projection,
+    missingForActualTransfer: ['HAD/STR solid-wall or infill authority with exact clear service penetrations',
+      'source-bound bearing top and bottom, bedding and transfer resistance',
+      'additional stock weight and verified receiver/foundation continuation'],
+    currentTerminalLedgerChanged: false as const, actualContactAndMasonryResistanceAccepted: false as const,
+    additionalStockSelfWeightIncluded: false as const, foundationTransferAccepted: false as const, designAdopted: false as const }
+}
+
 /** Matched nominal vertical gravity for the long and split masonry-spine arrangements.
  * Existing component wall/roof proxy loads and aggregate reactions are not
  * physical roots here. Each root retains its identity through named transfers. */
@@ -189,6 +291,9 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
   beams: readonly GravityBeam[], pads: readonly GravityPad[] = [], joints: readonly GravityJoint[] = [], transverseCap: TransverseCap | null = null) {
   if (s.serviceSpineSupport !== 'masonry-ns-east' && s.rearEastOpeningVerticalTrial) {
     throw new TypeError('Rear-east vertical trial requires the supported long-NS gravity boundary')
+  }
+  if (s.serviceSpineSupport !== 'masonry-ns-east' && s.rearEastPantryContinuityTrial) {
+    throw new TypeError('Former pantry continuity comparison requires the supported long-NS gravity boundary')
   }
   if (s.serviceSpineSupport === 'steel-cap') {
     return { status: 'unsupported' as const,
@@ -929,6 +1034,7 @@ export function calculateWholeFloorGravity(g: SteelPrecastGeometry, s: SteelPrec
     origins, terminalCuts: cuts, unresolvedCoupleObligations: couples, beamTransfers, locatedPadInterfaces, locatedWallJunctions, internalUpperWallInventory: upper, audit, openingActionSchedule,
     ...(splitCapComparison ? { splitCapComparison } : {}),
     ...(s.rearEastOpeningVerticalTrial ? { rearEastOpeningVerticalTrial: rearEastOpeningVerticalTrial(g, s.rearEastOpeningVerticalTrial, openingActionSchedule.apertures) } : {}),
+    ...(s.rearEastPantryContinuityTrial ? { rearEastPantryContinuityTrial: rearEastPantryContinuityTrial(g, s.rearEastPantryContinuityTrial, [...apertureCuts.values()]) } : {}),
     ...(envelope ? { upperEnvelopeCoreStock: envelope, envelopeReceiverPaths: envelopeRoutes, envelopeFloorEntries, envelopeFloorProductDemands } : {}),
     ...(joints.length ? { explicitJointInterfaces: joints.map(j => ({ ...j,
       localResistanceAccepted: false as const, jointMomentCapacityAccepted: false as const })) } : {}),
