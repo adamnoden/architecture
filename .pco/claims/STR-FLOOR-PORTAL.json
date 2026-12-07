@@ -1,43 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 88,
-  "state": "released",
-  "leaseId": "25240fcc-97d4-43ef-a30b-7b4c65c509e9",
+  "generation": 89,
+  "state": "claimed",
+  "leaseId": "634c5daf-8810-4606-b27f-cd5ce1f9dc5b",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick delegated Sol High integration recovery 20261207"
+    "label": "wick-had-stair-source-reconciliation"
   },
-  "claimedAt": "2026-12-07T08:16:02.280Z",
-  "heartbeatAt": "2026-12-07T10:25:18.428Z",
-  "expiresAt": "2026-12-07T10:25:18.428Z",
+  "claimedAt": "2026-12-07T10:30:37.520Z",
+  "heartbeatAt": "2026-12-07T10:30:37.520Z",
+  "expiresAt": "2026-12-07T13:35:37.520Z",
   "checkpoint": {
-    "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
-    "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
+    "evidence": "Ordinary Stair implementation changes conservative saved-document bindings. Water and plant compiled three saved cases each; steel producer fails a generated identity guard on changed implementation. No authored geometry or physical claim is being renewed.",
+    "next": "Review exact normal replay and source leaves, verify preservation, then publish scoped receipt-only continuation with Stair through CI and same-head preflight."
   },
-  "branch": "work/1689-recovery-20261207",
-  "pr": 1694,
-  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
+  "branch": "work/wick-had-stair-route-20261207",
   "predecessor": {
-    "leaseId": "33f4a8b5-f873-4824-8fec-67a8f8879570",
-    "generation": 87,
-    "branch": "work/recover-ccr-mutation-20261206",
-    "pr": 1689,
+    "leaseId": "25240fcc-97d4-43ef-a30b-7b4c65c509e9",
+    "generation": 88,
+    "branch": "work/1689-recovery-20261207",
+    "pr": 1694,
     "checkpoint": {
-      "evidence": "Actual main349934e9 contains accepted standalone WC pin and released STR86; joined STRfixture052b2541 differs from standaloneaf8c0a58 only source identities; current joint consumer still refuses; owning source review and original/new stdout comparison required",
-      "next": "Incorporate accepted main preserving closeout text, rebind only reviewed actual joined STR fixture pin, compare all normal stdout exceptsourceGitBlobs and all negative guards, run full existing STR JS suite and fresh jointCI/preflight; no structural design change"
+      "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
+      "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
     }
   },
   "recoverySource": {
-    "leaseId": "33f4a8b5-f873-4824-8fec-67a8f8879570",
-    "generation": 87,
-    "branch": "work/recover-ccr-mutation-20261206",
-    "pr": 1689,
+    "leaseId": "25240fcc-97d4-43ef-a30b-7b4c65c509e9",
+    "generation": 88,
+    "branch": "work/1689-recovery-20261207",
+    "pr": 1694,
     "checkpoint": {
-      "evidence": "Actual main349934e9 contains accepted standalone WC pin and released STR86; joined STRfixture052b2541 differs from standaloneaf8c0a58 only source identities; current joint consumer still refuses; owning source review and original/new stdout comparison required",
-      "next": "Incorporate accepted main preserving closeout text, rebind only reviewed actual joined STR fixture pin, compare all normal stdout exceptsourceGitBlobs and all negative guards, run full existing STR JS suite and fresh jointCI/preflight; no structural design change"
+      "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
+      "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
     }
-  },
-  "releasedAt": "2026-12-07T10:25:18.428Z",
-  "releaseReason": "handoff"
+  }
 }
