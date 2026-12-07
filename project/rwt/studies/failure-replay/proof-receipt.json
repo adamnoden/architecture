@@ -1,20 +1,20 @@
 {
   "schema": "water-failure-proof-receipt/1",
-  "baselineMain": "349934e973856e0bd506604ad842e9b61a16f0b5",
-  "recordedAt": "2026-12-07T08:20:39.692Z",
+  "baselineMain": "303e3adfb3400705c686c6148dfc7ad4789fbe8d",
+  "recordedAt": "2026-12-07T10:28:05.523Z",
   "sourceBlobs": {
     "compiler/reference-house/current-design/east-ground-receiving.ts": "0ec8654d7e0e52a224400cabb35315a7a4c8d0f1",
-    "compiler/reference-house/current-design/engineering-document.ts": "1ad7d0ef9a97b549bfafefdf8f0b0aa6e8837211",
+    "compiler/reference-house/current-design/engineering-document.ts": "135e7f96c56b22d08d9719b2b5810d4f721062a6",
     "compiler/reference-house/current-design-water-failure.test.ts": "defcb58fffacba1c6e2f11dc071246047193ccc1",
     "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "8b71b5a738b35977c772bfa00ac21519a7b14aa4"
+    "project/ccr/studies/source-coverage.json": "3291c0afaebe0ed07d66157ac23c355f3732dc43"
   },
   "cases": {
     "existing": {
-      "documentSha256": "9eb1d16ce36d0c75f42ff03da5d0135d2936b147e1a8c2835b888915998aaf4a",
+      "documentSha256": "3d61d1c7270ef1544152c0397d9f70ff6636d769c1497e78924f8d0bee4c351f",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -24,7 +24,7 @@
       }
     },
     "higher-rims": {
-      "documentSha256": "d0ed90ccb8c1998825678ab1f6a95fab4f01a7a47902562873a45f8e261929fb",
+      "documentSha256": "9fc16af71182bc050750aaa91972816558ecaf4bfa98a7bfe4b2d45b172cf67b",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -34,7 +34,7 @@
       }
     },
     "low-rims": {
-      "documentSha256": "2bd28fdc90f7ec3e0b17232fc8cbfaf1349d75f379598a24d26e60d9b66c9774",
+      "documentSha256": "dff55dc5b94fde29b9ddf09d6ade3d1eb02f2e634164da51c14ba9327f5389b2",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",
@@ -53,21 +53,11 @@
     "authoredDesignStagesDefaults": "unchanged",
     "exactHeadHostedHealth": "required; not yet claimed",
     "physicalEventPerformed": false,
-    "integrationFocusedTests": 42,
-    "existingSTRJavaScriptTests": 84,
-    "wcByteGuardTests": 7,
-    "typecheck": "passed",
-    "normalSTRProjectionStudyChecks": "passed",
-    "sourceAudit": "no findings",
-    "repositoryIntegrity": "passed",
-    "controlGraphNodes": 201,
-    "controlGraphErrors": 0,
     "replayCommands": [
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json"
-    ],
-    "recoveryThreeRootCases": "passed 3/3, unchanged exact assertions"
+    ]
   },
-  "integrationBaseline": "349934e973856e0bd506604ad842e9b61a16f0b5"
+  "integrationBaseline": "303e3adfb3400705c686c6148dfc7ad4789fbe8d"
 }
