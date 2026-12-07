@@ -1,43 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "10847651-9aa3-4995-9d94-d3a1254ca5c8",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "fff18d59-2fdc-4cf5-854b-2878efd9a777",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick delegated Sol High static Family Bath preview 20261207"
+    "label": "Wick delegated standard macOS Safari artifact smoke 20261207"
   },
-  "claimedAt": "2026-12-07T13:34:40.742Z",
-  "heartbeatAt": "2026-12-07T15:07:01.530Z",
-  "expiresAt": "2026-12-07T15:07:01.530Z",
+  "claimedAt": "2026-12-07T15:10:33.828Z",
+  "heartbeatAt": "2026-12-07T15:10:33.828Z",
+  "expiresAt": "2026-12-07T16:40:33.828Z",
   "checkpoint": {
-    "evidence": "Draft #1698 exact aa1695390d8abb10fda6fe1a3453118c333d2b53 / tree 468557dd65152a87ee18e6eda1883050df09acd8. Exact ADE run 47834003869 all five jobs and Validate 47834003879 all seven jobs passed. CI review artifact 16066214005 SHA-256 28e33cc03d5475f2478c24c6bab34ca6f6b99760e7412e5a6b526b07e80bb4e4 independently downloaded and all four files matched local proof. No merge/deploy or accepted design change.",
-    "next": "Retain exact draft and proof for real macOS/iPhone Safari, VoiceOver, touch/keyboard, local save and detached proposal download/import review. Use the candidate docs checklist. Reacquire normally and revalidate actual main only when real-device evidence or a new coordinated assignment exists.",
-    "blocker": "No authorised real Apple device/VoiceOver environment connected. Chromium and Linux WebKit passed but do not satisfy real-device UX or release acceptance."
+    "evidence": "Explicit bounded follow-up on released #1698. Draft aa169539 frozen, review artifact 16066214005 exact ZIP sha256 28e33cc0. PUBLIC repo and standard free macos-15 verified by coordinator.",
+    "next": "Stage one isolated push-only read-only native SafariDriver smoke. Start authentic New Session before handling artifact. Fail closed if automation unavailable, no retry, settings, elevated rights, main changes or deploy.",
+    "blocker": "Not real iPhone or VoiceOver acceptance. No merge or launch; exact review artifact unchanged."
   },
-  "branch": "work/ade-static-pages-preview-20261207",
+  "branch": "work/ade-native-safari-smoke-20261207",
   "predecessor": {
-    "leaseId": "4dcda0de-dee4-4c02-bb65-96e64de0d613",
-    "generation": 2,
-    "branch": "work/ade-door-landing-20261206",
-    "pr": 1687,
+    "leaseId": "10847651-9aa3-4995-9d94-d3a1254ca5c8",
+    "generation": 3,
+    "branch": "work/ade-static-pages-preview-20261207",
+    "pr": 1698,
     "checkpoint": {
-      "evidence": "PR1687 merged f0008146d485833536d2014945af2f0b7f4e24a5 after all12 exact-head checks green and fresh canonical preflight16:57:38. Actual merged treebcad99ab06fda79fdfaf7eb04664825c899f0488 equals validated candidate; postmerge door+composition5/5 pass. Accepted design, original editor implementations, publication sources and public deployment routing unchanged.",
-      "next": "Retain started comparison status for future private candidate review/upstream section and engineering support. No public launch or owner design acceptance. Source integration complete; release execution lease for handoff."
+      "evidence": "Draft #1698 exact aa1695390d8abb10fda6fe1a3453118c333d2b53 / tree 468557dd65152a87ee18e6eda1883050df09acd8. Exact ADE run 47834003869 all five jobs and Validate 47834003879 all seven jobs passed. CI review artifact 16066214005 SHA-256 28e33cc03d5475f2478c24c6bab34ca6f6b99760e7412e5a6b526b07e80bb4e4 independently downloaded and all four files matched local proof. No merge/deploy or accepted design change.",
+      "next": "Retain exact draft and proof for real macOS/iPhone Safari, VoiceOver, touch/keyboard, local save and detached proposal download/import review. Use the candidate docs checklist. Reacquire normally and revalidate actual main only when real-device evidence or a new coordinated assignment exists.",
+      "blocker": "No authorised real Apple device/VoiceOver environment connected. Chromium and Linux WebKit passed but do not satisfy real-device UX or release acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "4dcda0de-dee4-4c02-bb65-96e64de0d613",
-    "generation": 2,
-    "branch": "work/ade-door-landing-20261206",
-    "pr": 1687,
+    "leaseId": "10847651-9aa3-4995-9d94-d3a1254ca5c8",
+    "generation": 3,
+    "branch": "work/ade-static-pages-preview-20261207",
+    "pr": 1698,
     "checkpoint": {
-      "evidence": "PR1687 merged f0008146d485833536d2014945af2f0b7f4e24a5 after all12 exact-head checks green and fresh canonical preflight16:57:38. Actual merged treebcad99ab06fda79fdfaf7eb04664825c899f0488 equals validated candidate; postmerge door+composition5/5 pass. Accepted design, original editor implementations, publication sources and public deployment routing unchanged.",
-      "next": "Retain started comparison status for future private candidate review/upstream section and engineering support. No public launch or owner design acceptance. Source integration complete; release execution lease for handoff."
+      "evidence": "Draft #1698 exact aa1695390d8abb10fda6fe1a3453118c333d2b53 / tree 468557dd65152a87ee18e6eda1883050df09acd8. Exact ADE run 47834003869 all five jobs and Validate 47834003879 all seven jobs passed. CI review artifact 16066214005 SHA-256 28e33cc03d5475f2478c24c6bab34ca6f6b99760e7412e5a6b526b07e80bb4e4 independently downloaded and all four files matched local proof. No merge/deploy or accepted design change.",
+      "next": "Retain exact draft and proof for real macOS/iPhone Safari, VoiceOver, touch/keyboard, local save and detached proposal download/import review. Use the candidate docs checklist. Reacquire normally and revalidate actual main only when real-device evidence or a new coordinated assignment exists.",
+      "blocker": "No authorised real Apple device/VoiceOver environment connected. Chromium and Linux WebKit passed but do not satisfy real-device UX or release acceptance."
     }
-  },
-  "pr": 1698,
-  "releasedAt": "2026-12-07T15:07:01.530Z",
-  "releaseReason": "handoff"
+  }
 }
