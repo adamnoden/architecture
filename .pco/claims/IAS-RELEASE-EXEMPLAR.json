@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "6612edd8-c349-4ba2-8ea2-26d69bddfbb5",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:15:06.847Z",
-  "heartbeatAt": "2026-12-07T10:31:31.451Z",
-  "expiresAt": "2026-12-07T14:31:31.451Z",
+  "heartbeatAt": "2026-12-07T10:32:21.575Z",
+  "expiresAt": "2026-12-07T10:32:21.575Z",
   "checkpoint": {
     "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
     "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
@@ -40,5 +40,7 @@
       "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
       "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
     }
-  }
+  },
+  "releasedAt": "2026-12-07T10:32:21.575Z",
+  "releaseReason": "handoff"
 }
