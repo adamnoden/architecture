@@ -12,6 +12,7 @@ from contextlib import contextmanager
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import unquote, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -22,10 +23,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dist", type=Path, required=True)
     parser.add_argument("--chromium", help="Optional installed Chromium executable")
+    parser.add_argument("--engine", choices=("chromium", "webkit"), default="chromium",
+                        help="Playwright engine; Linux WebKit is not Safari")
     parser.add_argument("--evidence", type=Path, help="JSON, exports and screenshots")
+    parser.add_argument("--pages-preview", action="store_true",
+                        help="Verify the door-only /architecture/ artifact allowlist")
     args = parser.parse_args()
     root = args.dist.resolve()
     assert (root / "door.html").is_file(), "Build must contain door.html"
+    files = {str(file.relative_to(root)) for file in root.rglob("*") if file.is_file()}
+    if args.pages_preview:
+        assets = {file for file in files if file.startswith("assets/ade-door/")}
+        assert files == assets | {"door.html"} and len(assets) == 3, files
+        assert sum(file.endswith(".js") for file in assets) == 2, assets
+        assert sum(file.endswith(".css") for file in assets) == 1, assets
+        assert any("plan-worker-" in file for file in assets), assets
+        for file in files:
+            contents = (root / file).read_text()
+            assert "/api/engineering" not in contents and "sourceMappingURL" not in contents, file
     temporary = TemporaryDirectory(prefix="ade-door-recovery-")
     out = args.evidence.resolve() if args.evidence else Path(temporary.name)
     out.mkdir(parents=True, exist_ok=True)
@@ -63,9 +78,15 @@ def main():
         page.locator("#review").click()
         expect(page.locator("#review-panel")).to_be_visible()
 
-    def export(page, name):
+    def export(page, name, control="#export"):
         with page.expect_download() as download:
-            page.locator("#export").click()
+            if control == "#export-proposal":
+                page.locator(control).focus()
+                page.locator(control).press("Enter")
+            else:
+                page.locator(control).click()
+        if control == "#export-proposal":
+            assert download.value.suggested_filename == "ovid-family-bath-door-proposal.json"
         file = out / name
         download.value.save_as(file)
         return json.loads(file.read_text())
@@ -87,10 +108,11 @@ def main():
         @contextmanager
         def fresh():
             nonlocal browser_version
-            browser = playwright.chromium.launch(
-                executable_path=args.chromium,
-                args=["--no-sandbox", "--disable-dev-shm-usage",
-                      "--no-zygote", "--single-process"])
+            browser = (playwright.webkit.launch() if args.engine == "webkit" else
+                       playwright.chromium.launch(
+                           executable_path=args.chromium,
+                           args=["--no-sandbox", "--disable-dev-shm-usage",
+                                 "--no-zygote", "--single-process"]))
             browser_version = browser.version
             context = browser.new_context(accept_downloads=True)
 
@@ -99,7 +121,10 @@ def main():
                 record = {"url": request.url, "method": request.method,
                           "type": request.resource_type}
                 network.append(record)
-                if request.method != "GET" or not request.url.startswith(origin):
+                parsed = urlsplit(request.url)
+                path = unquote(parsed.path).removeprefix("/architecture/")
+                if (request.method != "GET" or not request.url.startswith(origin)
+                        or path not in files or parsed.query or parsed.fragment):
                     forbidden.append(record)
                     route.abort()
                 else:
@@ -291,6 +316,29 @@ def main():
                 ready(first, 5700)
                 note("old_tab_cannot_overwrite_new_checkpoint", passed=True,
                      message=second.locator("#error").text_content())
+                second.reload()
+                ready(second, 5700)
+                review(second, 5800)
+                second.evaluate("""() => {
+                  const frame=document.createElement('iframe');
+                  frame.hidden=true;
+                  document.body.append(frame);
+                  window.addEventListener('storage',event=>{
+                    if(event.storageArea===sessionStorage && event.key===null)
+                      window.sawSessionClear=true;
+                  });
+                  frame.contentWindow.sessionStorage.setItem('separate-session','1');
+                  frame.contentWindow.sessionStorage.clear();
+                }""")
+                second.wait_for_function("window.sawSessionClear === true")
+                expect(second.locator("#export-proposal")).to_be_enabled()
+                second.locator("#export-proposal").focus()
+                first.evaluate("localStorage.clear()")
+                expect(second.locator("#review-panel")).to_be_hidden()
+                expect(second.locator("#review")).to_be_focused()
+                expect(second.locator("#export-proposal")).to_be_disabled()
+                assert saved(second) is None
+                note("only_local_storage_clear_withdraws_foreign_review", passed=True)
 
             with fresh() as context:
                 page = context.new_page()
@@ -300,11 +348,80 @@ def main():
                 ready(page, 5900)
                 original = export(page, "no-lock-before.json")
                 review(page, 5700)
-                page.locator("#commit").click()
-                expect(page.locator("#error")).to_contain_text("lock support")
+                expect(page.locator("#commit")).to_be_disabled()
+                expect(page.locator("#save-availability")).to_contain_text("lock support")
                 assert saved(page) is None
                 assert export(page, "no-lock-after.json") == original
-                note("missing_cross_tab_lock_holds_save_and_keeps_export", passed=True)
+                expect(page.get_by_role("heading", name="Section unavailable")).to_be_visible()
+                expect(page.get_by_role("button", name="Download reviewed proposal (5700 mm)")).to_be_enabled()
+                candidate = export(page, "no-lock-proposal.json", "#export-proposal")
+                assert candidate["schema"] == "current-design-draft/1" and centre(candidate) == 5700
+                assert saved(page) is None and page.locator("#undo").is_disabled()
+                expect(page.locator("#notice")).to_contain_text("Download requested")
+                expect(page.locator("#saved-position")).to_contain_text("5900")
+                expect(page.locator("#export-proposal")).to_be_focused()
+                page.screenshot(path=out / "desktop-no-lock-proposal.png", full_page=True)
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.locator("#export-proposal").scroll_into_view_if_needed()
+                assert not page.evaluate("document.documentElement.scrollWidth>innerWidth")
+                page.screenshot(path=out / "phone-no-lock-proposal.png")
+                page.reload()
+                ready(page, 5900)
+                assert saved(page) is None
+                note("missing_lock_proposal_download_is_detached_and_kept_export_unchanged", passed=True)
+
+            with fresh() as context:
+                page = context.new_page()
+                page.goto(url)
+                ready(page, 5900)
+                page.locator("#draft-file").set_input_files(out / "no-lock-proposal.json")
+                ready(page, 5700)
+                assert json.loads(saved(page))["cursor"] == 0 and page.locator("#undo").is_disabled()
+                note("reviewed_proposal_imports_as_canonical_design_in_clean_context", passed=True)
+
+            with fresh() as context:
+                page = context.new_page()
+                page.add_init_script("""Object.defineProperty(window,'localStorage',{get(){
+                    throw new DOMException('recovery harness storage unavailable','SecurityError')
+                }})""")
+                page.goto(url)
+                ready(page, 5900)
+                expect(page.locator("#error")).to_contain_text("not been overwritten")
+                review(page, 5700)
+                expect(page.locator("#commit")).to_be_disabled()
+                expect(page.locator("#save-availability")).to_contain_text("cannot be verified")
+                assert centre(export(page, "no-storage-proposal.json", "#export-proposal")) == 5700
+                expect(page.locator("#saved-position")).to_contain_text("5900")
+                assert page.locator("#undo").is_disabled()
+                note("unreadable_storage_holds_save_not_detached_download", passed=True)
+
+            with fresh() as context:
+                page = context.new_page()
+                page.add_init_script("""(() => {
+                  const text=File.prototype.text;
+                  File.prototype.text=function() {
+                    const original=text.call(this);
+                    return new Promise(resolve => window.releaseImport=async()=>resolve(await original));
+                  }
+                })()""")
+                page.goto(url)
+                ready(page, 5900)
+                review(page, 5700)
+                page.locator("#export-proposal").focus()
+                page.locator("#draft-file").set_input_files(out / "before.json")
+                page.wait_for_function("typeof window.releaseImport==='function'")
+                expect(page.locator("#review-panel")).to_be_hidden()
+                expect(page.locator("#receipt")).to_have_text("")
+                expect(page.locator("#review")).to_be_focused()
+                expect(page.locator("#export-proposal")).to_be_disabled()
+                downloads = []
+                page.on("download", lambda download: downloads.append(download))
+                page.locator("#export-proposal").dispatch_event("click")
+                page.evaluate("window.releaseImport()")
+                expect(page.locator("#notice")).to_contain_text("Imported")
+                ready(page, 5900)
+                assert not downloads
+                note("file_selection_withdraws_download_before_async_read", passed=True)
 
             with fresh() as context:
                 page = context.new_page()
@@ -319,17 +436,24 @@ def main():
                 page.wait_for_function("typeof window.releaseSaveLock==='function'")
                 page.locator("#commit").click()
                 expect(page.locator("#commit")).to_be_disabled()
+                expect(page.locator("#export-proposal")).to_be_disabled()
+                downloads = []
+                page.on("download", lambda download: downloads.append(download))
+                page.locator("#export-proposal").dispatch_event("click")
                 page.locator("#door-centre").fill("5800")
                 page.evaluate("window.releaseSaveLock()")
                 expect(page.locator("#error")).to_contain_text("changed while waiting")
                 assert saved(page) is None
+                assert not downloads
+                expect(page.locator("#receipt")).to_have_text("")
                 assert export(page, "held-lock-after.json") == original
                 note("numeric_intent_changed_while_save_lock_waits", passed=True)
 
             assert not errors, errors
             assert not forbidden, forbidden
             assert any("plan-worker" in request["url"] for request in network)
-            result = {"browser": browser_version, "subpath": "/architecture/",
+            result = {"engine": args.engine, "browser": browser_version,
+                      "subpath": "/architecture/",
                       "checks": events, "requests": network, "pageErrors": errors,
                       "forbiddenRequests": forbidden,
                       "artifactSha256": {str(file.relative_to(root)):
@@ -337,7 +461,7 @@ def main():
                           for file in sorted(root.rglob("*")) if file.is_file()}}
             (out / "recovery-results.json").write_text(json.dumps(result, indent=2))
             print(f"PASS {len(events)} recovery checks; {len(network)} static GETs; "
-                  f"Chromium {browser_version}; no backend or external requests")
+                  f"{args.engine} {browser_version}; no backend or external requests")
         finally:
             server.shutdown()
             temporary.cleanup()

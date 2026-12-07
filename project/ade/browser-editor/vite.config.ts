@@ -3,6 +3,7 @@ import { defineConfig } from 'vite'
 import { createFreeStandingPartitionSpecimen } from '../../../compiler/reference-house/current-design/editor-specimen.js'
 import { readGeorgianDesignSnapshot } from '../../../compiler/reference-house/current-design/georgian-source.js'
 import { engineeringApi } from './engineering-api.js'
+import { doorDocument } from './door-document.js'
 
 const root = fileURLToPath(new URL('./', import.meta.url))
 export default defineConfig({
@@ -12,7 +13,7 @@ export default defineConfig({
   build: { rollupOptions: { input: { door: fileURLToPath(new URL('./door.html', import.meta.url)), plans: fileURLToPath(new URL('./index.html', import.meta.url)),
     engineering: fileURLToPath(new URL('./engineering.html', import.meta.url)) } } },
   server: { host: '127.0.0.1', fs: { allow: [fileURLToPath(new URL('../../../', import.meta.url))] } },
-  plugins: [{
+  plugins: [doorDocument(), {
     name: 'ade-engineering-transport',
     configureServer(server) { server.middlewares.use(engineeringApi) },
     configurePreviewServer(server) { server.middlewares.use(engineeringApi) },

@@ -151,17 +151,30 @@ jobs:
           npm ci --no-audit --no-fund
           python -m pip install playwright==1.62.0
           python -m playwright install --with-deps --only-shell chromium
-      - name: Replay the admitted command and build static staging
+          python -m playwright install --with-deps webkit
+      - name: Replay the admitted command and build the Pages-layout review artifact
         run: |
           node --import tsx --test project/ade/door-workflow-replays.test.ts
-          node node_modules/vite/bin/vite.js build --config project/ade/browser-editor/vite.config.ts --outDir "$RUNNER_TEMP/door-dist"
-      - name: Falsify interaction and recovery on the built worker
+          node node_modules/vite/bin/vite.js build --config project/ade/browser-editor/vite.door-pages.config.ts --outDir "$RUNNER_TEMP/door-pages-review/architecture"
+      - name: Falsify interaction and recovery on the exact artifact
         run: |
-          python project/ade/door-workflow-accessibility-test.py --dist "$RUNNER_TEMP/door-dist" --evidence "$RUNNER_TEMP/door-review/accessibility"
-          python project/ade/door-workflow-recovery-test.py --dist "$RUNNER_TEMP/door-dist" --evidence "$RUNNER_TEMP/door-review/recovery"
-      - name: Retain staging evidence
+          python project/ade/door-workflow-accessibility-test.py --dist "$RUNNER_TEMP/door-pages-review/architecture" --evidence "$RUNNER_TEMP/door-review/accessibility"
+          python project/ade/door-workflow-recovery-test.py --pages-preview --dist "$RUNNER_TEMP/door-pages-review/architecture" --evidence "$RUNNER_TEMP/door-review/recovery"
+          python project/ade/door-workflow-recovery-test.py --engine webkit --pages-preview --dist "$RUNNER_TEMP/door-pages-review/architecture" --evidence "$RUNNER_TEMP/door-review/webkit"
+      - name: Retain the door-only Pages-layout review artifact (not a deployment)
+        uses: actions/upload-artifact@v6
+        with:
+          name: family-bath-pages-review
+          path: ${{ runner.temp }}/door-pages-review
+          if-no-files-found: error
+      - name: Retain interaction evidence
         if: always()
         uses: actions/upload-artifact@v6
         with:
           name: family-bath-door-workflow
-          path: ${{ runner.temp }}/door-review
+          path: |
+            ${{ runner.temp }}/door-review/accessibility
+            ${{ runner.temp }}/door-review/recovery/*.png
+            ${{ runner.temp }}/door-review/recovery/recovery-results.json
+            ${{ runner.temp }}/door-review/webkit/*.png
+            ${{ runner.temp }}/door-review/webkit/recovery-results.json
