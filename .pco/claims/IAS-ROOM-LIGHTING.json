@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 22,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ba0a6290-3f38-4e49-b33b-412a9141fd4a",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-stair-lighting-receipts"
   },
   "claimedAt": "2026-12-07T10:32:46.683Z",
-  "heartbeatAt": "2026-12-07T10:38:00.992Z",
-  "expiresAt": "2026-12-07T14:08:00.992Z",
+  "heartbeatAt": "2026-12-07T11:53:55.690Z",
+  "expiresAt": "2026-12-07T11:53:55.690Z",
   "checkpoint": {
     "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
     "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
@@ -36,5 +36,7 @@
       "next": "Commander verifies four workflows on this exact head, both fresh canonical preflights and expected-head merge with tree verification; dispatcher wake before expiry; no parallel root merge."
     }
   },
-  "pr": 1695
+  "pr": 1695,
+  "releasedAt": "2026-12-07T11:53:55.690Z",
+  "releaseReason": "handoff"
 }
