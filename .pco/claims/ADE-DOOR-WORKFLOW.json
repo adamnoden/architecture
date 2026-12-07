@@ -1,43 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "4dcda0de-dee4-4c02-bb65-96e64de0d613",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "10847651-9aa3-4995-9d94-d3a1254ca5c8",
   "holder": {
     "kind": "chatgpt",
-    "label": "door-staging-landing-recovery"
+    "label": "Wick delegated Sol High static Family Bath preview 20261207"
   },
-  "claimedAt": "2026-12-06T15:24:33.826Z",
-  "heartbeatAt": "2026-12-06T17:00:29.042Z",
-  "expiresAt": "2026-12-06T17:00:29.042Z",
+  "claimedAt": "2026-12-07T13:34:40.742Z",
+  "heartbeatAt": "2026-12-07T13:34:40.742Z",
+  "expiresAt": "2026-12-07T17:34:40.742Z",
   "checkpoint": {
-    "evidence": "PR1687 merged f0008146d485833536d2014945af2f0b7f4e24a5 after all12 exact-head checks green and fresh canonical preflight16:57:38. Actual merged treebcad99ab06fda79fdfaf7eb04664825c899f0488 equals validated candidate; postmerge door+composition5/5 pass. Accepted design, original editor implementations, publication sources and public deployment routing unchanged.",
-    "next": "Retain started comparison status for future private candidate review/upstream section and engineering support. No public launch or owner design acceptance. Source integration complete; release execution lease for handoff."
+    "evidence": "Explicitly assigned bounded static preview continuation; predecessor #1687 staged the source without deploying it. Keep section and real Safari/VoiceOver gates explicit.",
+    "next": "Implement and test the exact static-only /architecture/ artifact and reviewed-proposal export before handing off draft PR.",
+    "blocker": "No merge or deployment until genuine real-device Safari/VoiceOver and UX evidence."
   },
-  "branch": "work/ade-door-landing-20261206",
-  "note": "Direct owner continuation 6 December2026. Reacquire existing released ADE-DOOR-WORKFLOW through canonical store against exact candidate node/current-main prerequisites; bootstrap absent on main until registration. Staging source only; no public launch or accepted design change.",
+  "branch": "work/ade-static-pages-preview-20261207",
   "predecessor": {
-    "leaseId": "0b55b715-bd9c-4f11-a17b-46fba4f2ef06",
-    "generation": 1,
-    "branch": "work/ade-door-workflow-20261206",
-    "pr": 1682,
+    "leaseId": "4dcda0de-dee4-4c02-bb65-96e64de0d613",
+    "generation": 2,
+    "branch": "work/ade-door-landing-20261206",
+    "pr": 1687,
     "checkpoint": {
-      "evidence": "Draft PR #1682 at exact remote ba44a02116dec42779fe5df5d2a34ad32842e722; static freeze2 Chromium consequence, desktop/touch-keyboard and all12 recovery cold checks passed; strict targeted TypeScript/build passed; no public launch. Main remains fd28d0c56b6627352e990ebddee0397fd8c913f3.",
-      "next": "Owner review private candidate. Exact-head repository-wide CI remains held before any future integration; no merge authorised by this handoff."
+      "evidence": "PR1687 merged f0008146d485833536d2014945af2f0b7f4e24a5 after all12 exact-head checks green and fresh canonical preflight16:57:38. Actual merged treebcad99ab06fda79fdfaf7eb04664825c899f0488 equals validated candidate; postmerge door+composition5/5 pass. Accepted design, original editor implementations, publication sources and public deployment routing unchanged.",
+      "next": "Retain started comparison status for future private candidate review/upstream section and engineering support. No public launch or owner design acceptance. Source integration complete; release execution lease for handoff."
     }
   },
   "recoverySource": {
-    "leaseId": "0b55b715-bd9c-4f11-a17b-46fba4f2ef06",
-    "generation": 1,
-    "branch": "work/ade-door-workflow-20261206",
-    "pr": 1682,
+    "leaseId": "4dcda0de-dee4-4c02-bb65-96e64de0d613",
+    "generation": 2,
+    "branch": "work/ade-door-landing-20261206",
+    "pr": 1687,
     "checkpoint": {
-      "evidence": "Draft PR #1682 at exact remote ba44a02116dec42779fe5df5d2a34ad32842e722; static freeze2 Chromium consequence, desktop/touch-keyboard and all12 recovery cold checks passed; strict targeted TypeScript/build passed; no public launch. Main remains fd28d0c56b6627352e990ebddee0397fd8c913f3.",
-      "next": "Owner review private candidate. Exact-head repository-wide CI remains held before any future integration; no merge authorised by this handoff."
+      "evidence": "PR1687 merged f0008146d485833536d2014945af2f0b7f4e24a5 after all12 exact-head checks green and fresh canonical preflight16:57:38. Actual merged treebcad99ab06fda79fdfaf7eb04664825c899f0488 equals validated candidate; postmerge door+composition5/5 pass. Accepted design, original editor implementations, publication sources and public deployment routing unchanged.",
+      "next": "Retain started comparison status for future private candidate review/upstream section and engineering support. No public launch or owner design acceptance. Source integration complete; release execution lease for handoff."
     }
-  },
-  "pr": 1687,
-  "releasedAt": "2026-12-06T17:00:29.042Z",
-  "releaseReason": "handoff"
+  }
 }
