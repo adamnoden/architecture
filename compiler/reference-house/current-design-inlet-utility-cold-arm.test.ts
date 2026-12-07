@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {readCurrentDesignResolution} from './current-design/resolve.js'
 import {readInletSourceEnvelopeCase,readLocalUtilityPocketSettings} from './current-design/inlet-source-envelope.js'
 import {readGroundSectionCase} from './current-design/structural-ground.js'
-import {compareUtilityColdArm} from '../../project/had/studies/inlet-utility-cold-arm.js'
+import {compareUtilityColdArm,compareUtilityColdArmTrials} from '../../project/had/studies/inlet-utility-cold-arm.js'
 
 const resolved=readCurrentDesignResolution(),ground=readGroundSectionCase(resolved).ground
 const base=readInletSourceEnvelopeCase(resolved).sourceEnvelope,request={...base,settings:readLocalUtilityPocketSettings()}
@@ -26,14 +26,19 @@ test('authenticated Utility fixture and tie identities do not make the default a
  assert.equal(r.receiverComparison,null);assert.equal(r.actualSingleSourceQualified,false)
 })
 test('restoring either crossfeed, submerging either outlet or reducing air clearance withdraws credit',()=>{
- const oldTie=compare({...trial,coldTie:'retained-or-unverified'})
+ const mouths=[['coldMouthLowerLocalMm',849],['hotMouthLowerLocalMm',849],['coldMouthLowerLocalMm',874],['hotMouthLowerLocalMm',874]] as const
+ const [oldTie,shared,...adverseMouths]=compareUtilityColdArmTrials(resolved,request,ground,[
+  {...trial,coldTie:'retained-or-unverified'},
+  {...trial,sink:{kind:'shared-or-unverified'}},
+  ...mouths.map(([mouth,mm])=>({...trial,sink:{...trial.sink,[mouth]:mm}}))
+ ])
+ assert.equal(adverseMouths.length,mouths.length)
+ assert.notStrictEqual(oldTie.incident.fixtureReservationMm,shared.incident.fixtureReservationMm)
  assert.deepEqual(oldTie.possibleNominalFeeds,['utility-lodge-cold','plant-cold-header'])
  assert.equal(oldTie.receiverComparison,null)
- const shared=compare({...trial,sink:{kind:'shared-or-unverified'}})
  assert.deepEqual(shared.possibleNominalFeeds,['utility-lodge-cold','plant-hot-at-utility-sink'])
  assert.equal(shared.receiverComparison,null)
- for(const [mouth,mm] of [['coldMouthLowerLocalMm',849],['hotMouthLowerLocalMm',849],['coldMouthLowerLocalMm',874],['hotMouthLowerLocalMm',874]] as const){
-  const r=compare({...trial,sink:{...trial.sink,[mouth]:mm}})
+ for(const r of adverseMouths){
   assert.deepEqual(r.possibleNominalFeeds,shared.possibleNominalFeeds);assert.equal(r.receiverComparison,null)
  }
 })
