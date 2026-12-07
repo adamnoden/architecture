@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 84,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "9e836703-4178-46a9-ba00-6f40dd77c5b8",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-stair-source-reconciliation"
   },
   "claimedAt": "2026-12-07T10:30:03.958Z",
-  "heartbeatAt": "2026-12-07T10:38:01.004Z",
-  "expiresAt": "2026-12-07T14:08:01.004Z",
+  "heartbeatAt": "2026-12-07T11:53:26.203Z",
+  "expiresAt": "2026-12-07T11:53:26.203Z",
   "checkpoint": {
     "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
     "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
@@ -36,5 +36,7 @@
       "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
     }
   },
-  "pr": 1695
+  "pr": 1695,
+  "releasedAt": "2026-12-07T11:53:26.203Z",
+  "releaseReason": "handoff"
 }
