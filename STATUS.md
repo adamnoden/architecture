@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 11 · **Active:** 3 · **Blocked:** 31 · **Held:** 2 · **Done:** 154 · **Cancelled:** 0
+**Structurally ready:** 9 · **Active:** 1 · **Blocked:** 31 · **Held:** 2 · **Done:** 158 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -26,8 +26,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 | `IAS-ROOM-LIGHTING` | Adaptable room lighting and services | IAS / HAD | — |
 | `RWT-FAILURE-REPLAY` | Compare failed outlets and replay pre-site receiving boundaries | RWT / CCR | — |
 | `STR-FLOOR-PORTAL` | Resolve the floor collector and portal load path before house selection | STR | ROF-RWT-GATE |
-| `PLT-PLAN-EXEMPLAR` | Review source-bound plan compositions and one facing successor | PLT | — |
-| `CCR-PLATE-PROJECTION` | Expose exact-scale candidate plan projection through the ordinary compiler | CCR / PLT | — |
 | `IAS-RELEASE-EXEMPLAR` | Derive and review local cassette release geometry without invented hardware | IAS / PLT | — |
 | `DPL-COMMISSION` | Receive owner-nominated real plot and authorised assessment scope | DPL | DPL-SITE-ASSESSMENT |
 | `PHY-04` | Wall/ceiling movement-junction build and test | PHY | — |
@@ -39,8 +37,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Owner |
 |---|---|---|
-| `CCR-MUTATION-AUDIT` | Prove mutation propagation and document-bound analysis replies | CCR |
-| `OAS-WINDOW-REPLACEMENT` | Source-bound complete window replacement and reusable clearance check | OAS / CCR |
 | `ADE-DOOR-WORKFLOW` | Stage one source-bound Family Bath door review and local recovery workflow | ADE |
 
 ### Blocked

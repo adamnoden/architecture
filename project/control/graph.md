@@ -12,21 +12,15 @@ Completed/cancelled history is omitted here so the current dependency frontier r
 %%{init: {"theme":"base","themeVariables":{"background":"#f7f6f2","primaryColor":"#f0eee9","primaryBorderColor":"#c9c6bd","primaryTextColor":"#20221f","clusterBkg":"#f8f7f4","clusterBorder":"#ccc9c1","lineColor":"#9eaaa1","fontFamily":"ui-sans-serif, system-ui, sans-serif","fontSize":"15px"},"flowchart":{"htmlLabels":true,"useMaxWidth":false,"nodeSpacing":42,"rankSpacing":68,"curve":"basis"}}}%%
 flowchart LR
   %% Generated from project/control. Do not hand-edit graph topology.
-  subgraph g_CCR["CCR"]
-    direction TB
-    n_CCR_MUTATION_AUDIT["CCR-MUTATION-AUDIT<br/>Prove mutation propagation and document-bound analysis replies<br/><b>ACTIVE</b>"]
-  end
   subgraph g_SHARED["Shared integration gates"]
     direction TB
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
     n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>READY</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
-    n_OAS_WINDOW_REPLACEMENT["OAS-WINDOW-REPLACEMENT<br/>Source-bound complete window replacement and reusable clearance check<br/><b>ACTIVE</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
     n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
-    n_CCR_PLATE_PROJECTION["CCR-PLATE-PROJECTION<br/>Expose exact-scale candidate plan projection through the ordinary compiler<br/><b>READY</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
@@ -73,7 +67,6 @@ flowchart LR
   end
   subgraph g_PLT["PLT"]
     direction TB
-    n_PLT_PLAN_EXEMPLAR["PLT-PLAN-EXEMPLAR<br/>Review source-bound plan compositions and one facing successor<br/><b>READY</b>"]
     n_PLT_FINAL_FREEZE["PLT-FINAL-FREEZE<br/>Final resolved-house plate integration and freeze<br/><b>BLOCKED</b>"]
     n_PLT_FINAL_PREP["PLT-FINAL-PREP<br/>Prepare coherent final current-house digital and print proof set<br/><b>BLOCKED</b>"]
     n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE["PLT-OWNER-FINAL-DESIGN-ACCEPTANCE<br/>Receive the owner’s acceptance of the assembled book and final design drawings<br/><b>BLOCKED</b>"]
@@ -177,7 +170,6 @@ flowchart LR
   n_BCR_CONVERGENCE --> n_DEL_CURRENT
 
   linkStyle default stroke:#aab1a9,stroke-width:1.5px;
-  style g_CCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_IAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -207,11 +199,9 @@ flowchart LR
   classDef claimGrace fill:#eee5d8,stroke:#957044,color:#634a2d,stroke-width:3px,stroke-dasharray:4 3;
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
-  class n_CCR_MUTATION_AUDIT active;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_HAD_STAIR_ROUTE ready;
   class n_HAD_INLET_RESOLUTION ready;
-  class n_OAS_WINDOW_REPLACEMENT active;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
   class n_IAS_WORKABLE_DETAILS blocked;
@@ -230,8 +220,6 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
-  class n_PLT_PLAN_EXEMPLAR ready;
-  class n_CCR_PLATE_PROJECTION ready;
   class n_IAS_RELEASE_EXEMPLAR ready;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;
@@ -279,7 +267,7 @@ flowchart LR
     n_CCR_STAIR["CCR-STAIR<br/>Repair stair datum arithmetic and discrete topology<br/><b>DONE</b>"]
     n_CCR_DRAINAGE["CCR-DRAINAGE<br/>Repair drainage declaration validity and source consistency<br/><b>DONE</b>"]
     n_CCR_IDENTITY["CCR-IDENTITY<br/>Adjudicate identity guarantees and integrate correctness repairs<br/><b>DONE</b>"]
-    n_CCR_MUTATION_AUDIT["CCR-MUTATION-AUDIT<br/>Prove mutation propagation and document-bound analysis replies<br/><b>ACTIVE</b>"]
+    n_CCR_MUTATION_AUDIT["CCR-MUTATION-AUDIT<br/>Prove mutation propagation and document-bound analysis replies<br/><b>DONE</b>"]
     n_CCR_PRESITE_HANDOFF["CCR-PRESITE-HANDOFF<br/>Compile an explicit deterministic pre-site Reference House handoff<br/><b>DONE</b>"]
     n_CCR_CURRENT_COMPILE["CCR-CURRENT-COMPILE<br/>Implement the explicit current-house compile path without historical fallback<br/><b>DONE</b>"]
     n_CCR_CHANGE_PROOF["CCR-CHANGE-PROOF<br/>Prove end-to-end change propagation and selective evidence invalidation<br/><b>DONE</b>"]
@@ -354,7 +342,7 @@ flowchart LR
     n_HAD_WATER_REPLAN["HAD-WATER-REPLAN<br/>Recompose the selected court and roof with independent passive water exits<br/><b>DONE</b>"]
     n_HAD_COURT_INTAKE["HAD-COURT-INTAKE<br/>Join the east court intake, guarded access and live roof-corner renewal<br/><b>DONE</b>"]
     n_HAD_COURT_BYPASS["HAD-COURT-BYPASS<br/>Select the permanent courtyard receiver and its blocked-basket return<br/><b>DONE</b>"]
-    n_OAS_WINDOW_REPLACEMENT["OAS-WINDOW-REPLACEMENT<br/>Source-bound complete window replacement and reusable clearance check<br/><b>ACTIVE</b>"]
+    n_OAS_WINDOW_REPLACEMENT["OAS-WINDOW-REPLACEMENT<br/>Source-bound complete window replacement and reusable clearance check<br/><b>DONE</b>"]
     n_IAS_CRAFT_ROOM_KIT["IAS-CRAFT-ROOM-KIT<br/>Design a beautiful gravity-led prefabricated room kit with serviceable timber and tile surfaces<br/><b>DONE</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
@@ -362,7 +350,7 @@ flowchart LR
     n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
-    n_CCR_PLATE_PROJECTION["CCR-PLATE-PROJECTION<br/>Expose exact-scale candidate plan projection through the ordinary compiler<br/><b>READY</b>"]
+    n_CCR_PLATE_PROJECTION["CCR-PLATE-PROJECTION<br/>Expose exact-scale candidate plan projection through the ordinary compiler<br/><b>DONE</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
     n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
     n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
@@ -481,7 +469,7 @@ flowchart LR
   end
   subgraph g_PLT["PLT"]
     direction TB
-    n_PLT_PLAN_EXEMPLAR["PLT-PLAN-EXEMPLAR<br/>Review source-bound plan compositions and one facing successor<br/><b>READY</b>"]
+    n_PLT_PLAN_EXEMPLAR["PLT-PLAN-EXEMPLAR<br/>Review source-bound plan compositions and one facing successor<br/><b>DONE</b>"]
     n_PLT_CURRENT_REVIEW["PLT-CURRENT-REVIEW<br/>Current-house digital plate capability and review handoff<br/><b>DONE</b>"]
     n_PLT_FINAL_FREEZE["PLT-FINAL-FREEZE<br/>Final resolved-house plate integration and freeze<br/><b>BLOCKED</b>"]
     n_PLT_FINAL_PREP["PLT-FINAL-PREP<br/>Prepare coherent final current-house digital and print proof set<br/><b>BLOCKED</b>"]
@@ -978,7 +966,7 @@ flowchart LR
   class n_CCR_STAIR done;
   class n_CCR_DRAINAGE done;
   class n_CCR_IDENTITY done;
-  class n_CCR_MUTATION_AUDIT active;
+  class n_CCR_MUTATION_AUDIT done;
   class n_CCR_PRESITE_HANDOFF done;
   class n_ADE_PRESITE_EDITOR done;
   class n_PCO_EXECUTABLE_DESIGN done;
@@ -1054,7 +1042,7 @@ flowchart LR
   class n_HAD_COURT_INTAKE done;
   class n_HAD_COURT_BYPASS done;
   class n_OAS_DETAIL done;
-  class n_OAS_WINDOW_REPLACEMENT active;
+  class n_OAS_WINDOW_REPLACEMENT done;
   class n_OAS_NORTH_EXPORT done;
   class n_PCO_CRAFT_ROOM_KIT done;
   class n_IAS_CRAFT_ROOM_KIT done;
@@ -1120,8 +1108,8 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
-  class n_PLT_PLAN_EXEMPLAR ready;
-  class n_CCR_PLATE_PROJECTION ready;
+  class n_PLT_PLAN_EXEMPLAR done;
+  class n_CCR_PLATE_PROJECTION done;
   class n_IAS_RELEASE_EXEMPLAR ready;
   class n_PUB_PRESITE_PROOF done;
   class n_PUB_PRESITE_EDITION done;
