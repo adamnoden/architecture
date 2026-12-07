@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "OAS-WINDOW-REPLACEMENT",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8ca4aa81-ac00-425d-b99b-9c9c8c769033",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:12:56.087Z",
-  "heartbeatAt": "2026-12-07T11:58:16.881Z",
-  "expiresAt": "2026-12-07T15:58:16.881Z",
+  "heartbeatAt": "2026-12-07T13:28:06.000Z",
+  "expiresAt": "2026-12-07T13:28:06.000Z",
   "checkpoint": {
     "evidence": "Accepted Stair1695 and reconciliation main0c8179a9 composed into closeout1696 exact bbf529cf / tree5b7641c2; 189/189 controls, TypeScript and zero source findings pass. Only four bounded digital lifecycle exits, Stair remains started.",
     "next": "Observe fresh exact Validate47814717799; all four native publication preflights and guarded exact-head merge; verify main and canonical reconciliation, then normal terminal release.",
@@ -40,5 +40,7 @@
       "next": "Retain HOLD until RWT1691 lands first and branch-specific WC pin has STR release/reacquisition; then fresh exact-head CI and normal final publication preflight",
       "blocker": "HOLD: RWT1691 first; branch-specific WC pin requires STR release/reacquisition. This renewal is not publication approval."
     }
-  }
+  },
+  "releasedAt": "2026-12-07T13:28:06.000Z",
+  "releaseReason": "completed"
 }
