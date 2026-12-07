@@ -244,6 +244,16 @@ export const architectureNodes = defineNodes([
     closeoutEvidence: ['project/had/inhabited-services-selection.md', 'project/had/studies/current-house-services.json', 'project/had/studies/selected-service-interfaces.svg']
   },
 
+  {
+    id: 'HAD-PRINCIPAL-FOUL-HOST',
+    owners: ['HAD', 'MAT', 'IAS'],
+    title: 'Compare dry maintainable waste routes for the principal shower',
+    dependencies: ['HAD-WATER-REPLAN', 'HAD-SERVICES-ADOPTION', 'MAT-INTERIORS'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed bounded comparison; HAD leads with MAT and IAS. Assign explicitly before feature work.' },
+    closeoutEvidence: ['project/had/principal-foul-host-result.md']
+  },
+
   // MRA's current-source study found the retained inlet crosses plant-N and
   // lacks an adopted upstream isolation/drain arrangement. Resolve this local
   // house interface independently of the roof, before whole-house acceptance.
