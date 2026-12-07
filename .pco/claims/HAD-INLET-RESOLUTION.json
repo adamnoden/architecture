@@ -1,42 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 82,
-  "state": "released",
-  "leaseId": "839c931c-2151-4ec0-bcf7-09de12cc1a18",
+  "generation": 83,
+  "state": "claimed",
+  "leaseId": "18b629ad-e5ff-4751-98e5-a1e6823ec9e6",
   "holder": {
     "kind": "chatgpt",
-    "label": "plant-landing-recovery"
+    "label": "Wick delegated Sol High integration recovery 20261207"
   },
-  "claimedAt": "2026-12-06T15:24:49.757Z",
-  "heartbeatAt": "2026-12-06T21:51:34.000Z",
-  "expiresAt": "2026-12-06T21:51:34.000Z",
+  "claimedAt": "2026-12-07T08:13:27.626Z",
+  "heartbeatAt": "2026-12-07T08:13:27.626Z",
+  "expiresAt": "2026-12-07T12:13:27.626Z",
   "checkpoint": {
-    "evidence": "Actual published joint44025872 tree3b3dc8f1 includes accepted Stair main861227cf;9focused/normalchecks pass and shared documents/results exact; full published graph normal renewal only",
-    "next": "HOLD: RWT1691 first, then canonical STR release/reacquisition for branch-specific WC pin; retain HADgen82 through joint exactCI/final publication preflight; no physical or adopted design acceptance"
+    "evidence": "Main349934e9; candidatecc1f78b4; 3 root failures recovered; isolated clone; all 8 old records released and PR declarations checked",
+    "next": "Fix focused failures and regenerate source records; exact-head CI, all-scope preflight and guarded merge"
   },
-  "branch": "work/recover-ccr-mutation-20261206",
+  "branch": "work/1689-recovery-20261207",
+  "pr": 1689,
+  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
-    "leaseId": "f8899229-0bdd-4ead-8da9-622d5c1cb4ea",
-    "generation": 81,
-    "branch": "work/plant-exchange-20261206",
-    "pr": 1681,
+    "leaseId": "839c931c-2151-4ec0-bcf7-09de12cc1a18",
+    "generation": 82,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "Draft PR 1681 exact 7c0063f0. Current/wider/failing ordinary CLI and body containment challenges pass; typecheck, integrity, discovery, 13 source/consumer tests pass. Two dependent native lighting receipts recomputed: only savedDocumentDigest differs, all results and SVGs unchanged. Full local health stops at denied tsx IPC; exact-head hosted validation pending. Physical operation held before installed-to-rolling support.",
-      "next": "Handoff draft without merge. Preserve 18-file result, exact replay inputs and annotated plan/section; inspect exact-head hosted CI before any integration. Close factory/capture/release/crew/threshold/receiver evidence before adoption."
+      "evidence": "Actual published joint44025872 tree3b3dc8f1 includes accepted Stair main861227cf;9focused/normalchecks pass and shared documents/results exact; full published graph normal renewal only",
+      "next": "HOLD: RWT1691 first, then canonical STR release/reacquisition for branch-specific WC pin; retain HADgen82 through joint exactCI/final publication preflight; no physical or adopted design acceptance"
     }
   },
   "recoverySource": {
-    "leaseId": "f8899229-0bdd-4ead-8da9-622d5c1cb4ea",
-    "generation": 81,
-    "branch": "work/plant-exchange-20261206",
-    "pr": 1681,
+    "leaseId": "839c931c-2151-4ec0-bcf7-09de12cc1a18",
+    "generation": 82,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "Draft PR 1681 exact 7c0063f0. Current/wider/failing ordinary CLI and body containment challenges pass; typecheck, integrity, discovery, 13 source/consumer tests pass. Two dependent native lighting receipts recomputed: only savedDocumentDigest differs, all results and SVGs unchanged. Full local health stops at denied tsx IPC; exact-head hosted validation pending. Physical operation held before installed-to-rolling support.",
-      "next": "Handoff draft without merge. Preserve 18-file result, exact replay inputs and annotated plan/section; inspect exact-head hosted CI before any integration. Close factory/capture/release/crew/threshold/receiver evidence before adoption."
+      "evidence": "Actual published joint44025872 tree3b3dc8f1 includes accepted Stair main861227cf;9focused/normalchecks pass and shared documents/results exact; full published graph normal renewal only",
+      "next": "HOLD: RWT1691 first, then canonical STR release/reacquisition for branch-specific WC pin; retain HADgen82 through joint exactCI/final publication preflight; no physical or adopted design acceptance"
     }
-  },
-  "pr": 1689,
-  "releasedAt": "2026-12-06T21:51:34.000Z",
-  "releaseReason": "handoff"
+  }
 }
