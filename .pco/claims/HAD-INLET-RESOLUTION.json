@@ -1,43 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 83,
-  "state": "released",
-  "leaseId": "18b629ad-e5ff-4751-98e5-a1e6823ec9e6",
+  "generation": 84,
+  "state": "claimed",
+  "leaseId": "9e836703-4178-46a9-ba00-6f40dd77c5b8",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick delegated Sol High integration recovery 20261207"
+    "label": "wick-had-stair-source-reconciliation"
   },
-  "claimedAt": "2026-12-07T08:13:27.626Z",
-  "heartbeatAt": "2026-12-07T10:24:27.685Z",
-  "expiresAt": "2026-12-07T10:24:27.685Z",
+  "claimedAt": "2026-12-07T10:30:03.958Z",
+  "heartbeatAt": "2026-12-07T10:30:03.958Z",
+  "expiresAt": "2026-12-07T13:35:03.958Z",
   "checkpoint": {
-    "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
-    "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
+    "evidence": "Ordinary Stair implementation changes conservative saved-document bindings. Water and plant compiled three saved cases each; steel producer fails a generated identity guard on changed implementation. No authored geometry or physical claim is being renewed.",
+    "next": "Review exact normal replay and source leaves, verify preservation, then publish scoped receipt-only continuation with Stair through CI and same-head preflight."
   },
-  "branch": "work/1689-recovery-20261207",
-  "pr": 1694,
-  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
+  "branch": "work/wick-had-stair-route-20261207",
   "predecessor": {
-    "leaseId": "839c931c-2151-4ec0-bcf7-09de12cc1a18",
-    "generation": 82,
-    "branch": "work/recover-ccr-mutation-20261206",
-    "pr": 1689,
+    "leaseId": "18b629ad-e5ff-4751-98e5-a1e6823ec9e6",
+    "generation": 83,
+    "branch": "work/1689-recovery-20261207",
+    "pr": 1694,
     "checkpoint": {
-      "evidence": "Actual published joint44025872 tree3b3dc8f1 includes accepted Stair main861227cf;9focused/normalchecks pass and shared documents/results exact; full published graph normal renewal only",
-      "next": "HOLD: RWT1691 first, then canonical STR release/reacquisition for branch-specific WC pin; retain HADgen82 through joint exactCI/final publication preflight; no physical or adopted design acceptance"
+      "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
+      "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
     }
   },
   "recoverySource": {
-    "leaseId": "839c931c-2151-4ec0-bcf7-09de12cc1a18",
-    "generation": 82,
-    "branch": "work/recover-ccr-mutation-20261206",
-    "pr": 1689,
+    "leaseId": "18b629ad-e5ff-4751-98e5-a1e6823ec9e6",
+    "generation": 83,
+    "branch": "work/1689-recovery-20261207",
+    "pr": 1694,
     "checkpoint": {
-      "evidence": "Actual published joint44025872 tree3b3dc8f1 includes accepted Stair main861227cf;9focused/normalchecks pass and shared documents/results exact; full published graph normal renewal only",
-      "next": "HOLD: RWT1691 first, then canonical STR release/reacquisition for branch-specific WC pin; retain HADgen82 through joint exactCI/final publication preflight; no physical or adopted design acceptance"
+      "evidence": "PR1694 preserves cc1f78b4; isolated exact3 root cases old-fail/new-pass3/3; 8authored document payloads exact; water/plant6 ordinaryCLI results identical; TypeScript and sourceaudit pass",
+      "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
     }
-  },
-  "releasedAt": "2026-12-07T10:24:27.685Z",
-  "releaseReason": "handoff"
+  }
 }
