@@ -9,12 +9,14 @@
     "label": "Wick HAD with MAT/IAS comparison"
   },
   "claimedAt": "2026-12-07T22:30:37.769Z",
-  "heartbeatAt": "2026-12-07T22:30:37.769Z",
-  "expiresAt": "2026-12-07T23:30:37.769Z",
+  "heartbeatAt": "2026-12-07T22:36:02.003Z",
+  "expiresAt": "2026-12-07T23:21:02.003Z",
   "checkpoint": {
-    "evidence": "Merged registration #1701; main 6633220f; occupied HAD RC and exact E-01 witness pinned.",
-    "next": "Test a full dry approach and support/capture/withdrawal with buffer retained, adverse closure and blocked stance. Keep upper section and enclosed transfer separate."
+    "evidence": "Draft #1702 head16908f1d exact tree3a370493 on main6633220f. Pinned occupied RC witness rejects retained direct E01 stance even at 850 station/825 round; stale and omitted-buffer adverse tests pass. Control and source consumer audits clean.",
+    "next": "HAD/MAT/IAS geometry-domain review: author real lower face, dry independently supported release and full captured withdrawal without moving buffer; use plan-only (10550,4650) seed or reject. Do not merge the draft under this assignment.",
+    "blocker": "Current direct operation rejected; actual E01 support, connector, access and release unproved. Upper outlet section and enclosed source-drop alternative independently held."
   },
   "branch": "work/wick-principal-foul-e01-20261207",
-  "note": "Directly assigned by Wick under owner sequencing. Compare one E-01 dry renewal with retained buffer; non-adoptive, no source defaults or lifecycle changes."
+  "note": "Directly assigned by Wick under owner sequencing. Compare one E-01 dry renewal with retained buffer; non-adoptive, no source defaults or lifecycle changes.",
+  "pr": 1702
 }
