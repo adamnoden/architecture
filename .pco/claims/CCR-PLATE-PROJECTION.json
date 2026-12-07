@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "CCR-PLATE-PROJECTION",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "197e78a3-5274-424c-9a97-f5976f8ad813",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:14:36.747Z",
-  "heartbeatAt": "2026-12-07T11:59:39.701Z",
-  "expiresAt": "2026-12-07T15:59:39.701Z",
+  "heartbeatAt": "2026-12-07T13:28:04.000Z",
+  "expiresAt": "2026-12-07T13:28:04.000Z",
   "checkpoint": {
     "evidence": "Accepted Stair1695 and reconciliation main0c8179a9 composed into closeout1696 exact bbf529cf / tree5b7641c2; 189/189 controls, TypeScript and zero source findings pass. Only four bounded digital lifecycle exits, Stair remains started.",
     "next": "Observe fresh exact Validate47814717799; all four native publication preflights and guarded exact-head merge; verify main and canonical reconciliation, then normal terminal release.",
@@ -40,5 +40,7 @@
       "next": "Await independently owned RWT1691 landing; then incorporate actual main, reacquire existing STR scope and reconcile branch-specific WC pin; fresh CI and all declared lease preflights before publication",
       "blocker": "Draft HOLD: RWT remains on1691; joined WC full-byte pin requires separate earned STR repair after canonical release/reacquisition"
     }
-  }
+  },
+  "releasedAt": "2026-12-07T13:28:04.000Z",
+  "releaseReason": "completed"
 }
