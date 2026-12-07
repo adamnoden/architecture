@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 23,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "33d96233-2836-4ad1-b6cb-5aeb76a8b2ac",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-str-rear-east-provenance"
   },
   "claimedAt": "2026-12-07T12:04:18.749Z",
-  "heartbeatAt": "2026-12-07T13:31:05.404Z",
-  "expiresAt": "2026-12-07T17:01:05.404Z",
+  "heartbeatAt": "2026-12-07T15:24:59.669Z",
+  "expiresAt": "2026-12-07T15:24:59.669Z",
   "checkpoint": {
     "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
     "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
@@ -36,5 +36,7 @@
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
-  "pr": 1697
+  "pr": 1697,
+  "releasedAt": "2026-12-07T15:24:59.669Z",
+  "releaseReason": "handoff"
 }
