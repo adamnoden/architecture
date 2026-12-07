@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "CCR-MUTATION-AUDIT",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "f57493b5-678f-4170-ac27-1bc10998bded",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "178cdb79-391f-433b-af84-a26703c8edaf",
   "holder": {
     "kind": "chatgpt",
-    "label": "shared-records-integration-20261206"
+    "label": "Wick delegated Sol High integration recovery 20261207"
   },
-  "claimedAt": "2026-12-06T15:23:04.070Z",
-  "heartbeatAt": "2026-12-06T21:50:22.000Z",
-  "expiresAt": "2026-12-06T21:50:22.000Z",
+  "claimedAt": "2026-12-07T08:05:56.761Z",
+  "heartbeatAt": "2026-12-07T08:05:56.761Z",
+  "expiresAt": "2026-12-07T12:05:56.761Z",
   "checkpoint": {
-    "evidence": "Actual published 44025872 tree3b3dc8f contains accepted main861227cf; actual CCR node started with unchanged ID/dependencies/policy; nine focused tests, TypeScript, normal STR/projection/source audit and 201-node validation pass; shared inputs/receipts exact; RWT and WC pin holds remain explicit",
-    "next": "Keep same CCR branch/PR ownership through current-head CI and accepted-RWT-main reproof; draft HOLD until independent RWT lands and canonical STR reacquisition permits branch-specific WC repair; merge only after coordinator lock"
+    "evidence": "Main349934e9; candidatecc1f78b4; 3 root failures recovered; isolated clone; all 8 old records released and PR declarations checked",
+    "next": "Fix focused failures and regenerate source records; exact-head CI, all-scope preflight and guarded merge"
   },
-  "branch": "work/recover-ccr-mutation-20261206",
+  "branch": "work/1689-recovery-20261207",
   "pr": 1689,
-  "note": "Exceptional absent-main recovery of same owner-directed bootstrap ID; candidate complete marker not accepted on main. Explicit started recovery scope; normal acquireClaimFromStore CAS, no force or dispatcher changes.",
+  "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
-    "leaseId": "c88f42c0-9d7a-4198-b1b9-ec3bfbd23efe",
-    "generation": 1,
-    "branch": "work/ccr-mutation-audit",
-    "pr": 1679,
+    "leaseId": "f57493b5-678f-4170-ac27-1bc10998bded",
+    "generation": 2,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "PR #1679 head80bfead2600da31ffbb1eb8053d12304699dc265; independent old-fail/new-pass for both causes; local17+12+9 checks, composition3/3, repository group, fitted-width repro, TypeScript/browser pass; two lighting receipts regenerated with only savedDocumentDigest changed; artifacts attached in Work chat",
-      "next": "Reacquire canonical ownership and update PR lease declaration; inspect exact80bfead2 CI (current run47644440571), revalidate composed sources with #1678/#1680 as needed, run fresh publication preflight and merge only after applicable checks pass",
-      "blocker": "Hosted full health and specialist proofs in progress"
+      "evidence": "Actual published 44025872 tree3b3dc8f contains accepted main861227cf; actual CCR node started with unchanged ID/dependencies/policy; nine focused tests, TypeScript, normal STR/projection/source audit and 201-node validation pass; shared inputs/receipts exact; RWT and WC pin holds remain explicit",
+      "next": "Keep same CCR branch/PR ownership through current-head CI and accepted-RWT-main reproof; draft HOLD until independent RWT lands and canonical STR reacquisition permits branch-specific WC repair; merge only after coordinator lock"
     }
   },
   "recoverySource": {
-    "leaseId": "c88f42c0-9d7a-4198-b1b9-ec3bfbd23efe",
-    "generation": 1,
-    "branch": "work/ccr-mutation-audit",
-    "pr": 1679,
+    "leaseId": "f57493b5-678f-4170-ac27-1bc10998bded",
+    "generation": 2,
+    "branch": "work/recover-ccr-mutation-20261206",
+    "pr": 1689,
     "checkpoint": {
-      "evidence": "PR #1679 head80bfead2600da31ffbb1eb8053d12304699dc265; independent old-fail/new-pass for both causes; local17+12+9 checks, composition3/3, repository group, fitted-width repro, TypeScript/browser pass; two lighting receipts regenerated with only savedDocumentDigest changed; artifacts attached in Work chat",
-      "next": "Reacquire canonical ownership and update PR lease declaration; inspect exact80bfead2 CI (current run47644440571), revalidate composed sources with #1678/#1680 as needed, run fresh publication preflight and merge only after applicable checks pass",
-      "blocker": "Hosted full health and specialist proofs in progress"
+      "evidence": "Actual published 44025872 tree3b3dc8f contains accepted main861227cf; actual CCR node started with unchanged ID/dependencies/policy; nine focused tests, TypeScript, normal STR/projection/source audit and 201-node validation pass; shared inputs/receipts exact; RWT and WC pin holds remain explicit",
+      "next": "Keep same CCR branch/PR ownership through current-head CI and accepted-RWT-main reproof; draft HOLD until independent RWT lands and canonical STR reacquisition permits branch-specific WC repair; merge only after coordinator lock"
     }
-  },
-  "releasedAt": "2026-12-06T21:50:22.000Z",
-  "releaseReason": "handoff"
+  }
 }
