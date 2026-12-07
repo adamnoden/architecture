@@ -1,7 +1,7 @@
 {
   "schema": "water-failure-proof-receipt/1",
   "baselineMain": "349934e973856e0bd506604ad842e9b61a16f0b5",
-  "recordedAt": "2026-12-06T19:54:13.484Z",
+  "recordedAt": "2026-12-07T08:20:39.692Z",
   "sourceBlobs": {
     "compiler/reference-house/current-design/east-ground-receiving.ts": "0ec8654d7e0e52a224400cabb35315a7a4c8d0f1",
     "compiler/reference-house/current-design/engineering-document.ts": "1ad7d0ef9a97b549bfafefdf8f0b0aa6e8837211",
@@ -10,11 +10,11 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "a6c44aefd00ae570e426d9883de903e6a2c6cc35"
+    "project/ccr/studies/source-coverage.json": "8b71b5a738b35977c772bfa00ac21519a7b14aa4"
   },
   "cases": {
     "existing": {
-      "documentSha256": "f1602be7a6ee906efd138dc4fb52fcde8a757a48ca4465188d8f8f84fc278a04",
+      "documentSha256": "9eb1d16ce36d0c75f42ff03da5d0135d2936b147e1a8c2835b888915998aaf4a",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -24,7 +24,7 @@
       }
     },
     "higher-rims": {
-      "documentSha256": "1295b0f11cbdbc52ada4fe0e1857f28e4c0b133490a6f7362984a76b5fcdcfe5",
+      "documentSha256": "d0ed90ccb8c1998825678ab1f6a95fab4f01a7a47902562873a45f8e261929fb",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -34,7 +34,7 @@
       }
     },
     "low-rims": {
-      "documentSha256": "31046a594d49eddbc2030833afad0cf5f9cab3891bc0641b8499d88265dd575f",
+      "documentSha256": "2bd28fdc90f7ec3e0b17232fc8cbfaf1349d75f379598a24d26e60d9b66c9774",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",
@@ -66,7 +66,8 @@
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json"
-    ]
+    ],
+    "recoveryThreeRootCases": "passed 3/3, unchanged exact assertions"
   },
   "integrationBaseline": "349934e973856e0bd506604ad842e9b61a16f0b5"
 }
