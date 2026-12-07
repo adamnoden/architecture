@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 89,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "634c5daf-8810-4606-b27f-cd5ce1f9dc5b",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-stair-source-reconciliation"
   },
   "claimedAt": "2026-12-07T10:30:37.520Z",
-  "heartbeatAt": "2026-12-07T10:38:00.872Z",
-  "expiresAt": "2026-12-07T14:08:00.872Z",
+  "heartbeatAt": "2026-12-07T11:51:12.621Z",
+  "expiresAt": "2026-12-07T11:51:12.621Z",
   "checkpoint": {
     "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
     "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
@@ -36,5 +36,7 @@
       "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
     }
   },
-  "pr": 1695
+  "pr": 1695,
+  "releasedAt": "2026-12-07T11:51:12.621Z",
+  "releaseReason": "handoff"
 }
