@@ -9,12 +9,12 @@
     "label": "Wick delegated standard macOS Safari artifact smoke 20261207"
   },
   "claimedAt": "2026-12-07T15:10:33.828Z",
-  "heartbeatAt": "2026-12-07T15:10:33.828Z",
-  "expiresAt": "2026-12-07T16:40:33.828Z",
+  "heartbeatAt": "2026-12-07T15:31:03.203Z",
+  "expiresAt": "2026-12-07T16:16:03.203Z",
   "checkpoint": {
-    "evidence": "Explicit bounded follow-up on released #1698. Draft aa169539 frozen, review artifact 16066214005 exact ZIP sha256 28e33cc0. PUBLIC repo and standard free macos-15 verified by coordinator.",
-    "next": "Stage one isolated push-only read-only native SafariDriver smoke. Start authentic New Session before handling artifact. Fail closed if automation unavailable, no retry, settings, elevated rights, main changes or deploy.",
-    "blocker": "Not real iPhone or VoiceOver acceptance. No merge or launch; exact review artifact unchanged."
+    "evidence": "Single public standard macos-15 smoke run 47851276731 / job 146740322073. Provider cancelled before any runner allocation (runner ID 0, no steps/artifacts) at 15:27:57 UTC. Exact check-run annotation: The job was not acquired by Runner of type hosted even after multiple attempts. No SafariDriver or product test result. No rerun or alternate label. Temporary smoke workflow removed by exact-base-tree teardown 0480cb9d48038cd6a0993b5f8604541505beb284. Original review draft #1698 exact aa169539 remains unchanged.",
+    "next": "Retain #1698 and verified browser-only evidence. Find an explicitly authorised native Apple review surface or ask for scoped device-review decision later. No work or release acceptance inferred from the hosted queue.",
+    "blocker": "Hosted standard macOS ARM64 capacity; no native Safari, iPhone, VoiceOver or real-device launch evidence. No authorised deletion mechanism for the neutralized archival branch."
   },
   "branch": "work/ade-native-safari-smoke-20261207",
   "predecessor": {
