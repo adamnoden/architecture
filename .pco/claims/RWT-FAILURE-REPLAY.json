@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "37df32e2-a770-42bc-b7b8-30d1612523bf",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-stair-source-reconciliation"
   },
   "claimedAt": "2026-12-07T10:29:14.360Z",
-  "heartbeatAt": "2026-12-07T10:38:00.879Z",
-  "expiresAt": "2026-12-07T14:08:00.879Z",
+  "heartbeatAt": "2026-12-07T11:52:49.724Z",
+  "expiresAt": "2026-12-07T11:52:49.724Z",
   "checkpoint": {
     "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
     "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
@@ -36,5 +36,7 @@
       "next": "Publish repaired source tree and normal receipts; fresh current-head CI with 4hour ownership runway, then all-scope preflight/guarded merge"
     }
   },
-  "pr": 1695
+  "pr": 1695,
+  "releasedAt": "2026-12-07T11:52:49.724Z",
+  "releaseReason": "handoff"
 }
