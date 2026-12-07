@@ -9,11 +9,11 @@
     "label": "wick-str-rear-east-path"
   },
   "claimedAt": "2026-12-07T11:53:07.602Z",
-  "heartbeatAt": "2026-12-07T11:53:07.602Z",
-  "expiresAt": "2026-12-07T15:23:07.602Z",
+  "heartbeatAt": "2026-12-07T12:07:23.698Z",
+  "expiresAt": "2026-12-07T15:37:23.698Z",
   "checkpoint": {
-    "evidence": "Accepted main and current occupied receipt pin both rear-east openings and their independent force and moment obligations.",
-    "next": "Compile retained cut, hypothetical continuous receiver, and missing-contact adverse cases with unchanged adjacent arch."
+    "evidence": "Draft #1697 exact head 153a2bb0 tree 49a2f9da; all 27 published blobs match isolated candidate, targeted full compiler/CLI/API proofs and existing receipt checks pass locally.",
+    "next": "Require exact hosted checks and fresh canonical publication preflight after #1696 coordination; keep the trial and all actual contacts unadopted."
   },
   "branch": "work/wick-str-rear-east-20261207",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
-  }
+  },
+  "pr": 1697
 }
