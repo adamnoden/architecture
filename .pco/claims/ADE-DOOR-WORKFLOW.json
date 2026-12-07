@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "fff18d59-2fdc-4cf5-854b-2878efd9a777",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick delegated standard macOS Safari artifact smoke 20261207"
   },
   "claimedAt": "2026-12-07T15:10:33.828Z",
-  "heartbeatAt": "2026-12-07T15:31:03.203Z",
-  "expiresAt": "2026-12-07T16:16:03.203Z",
+  "heartbeatAt": "2026-12-07T15:31:35.245Z",
+  "expiresAt": "2026-12-07T15:31:35.245Z",
   "checkpoint": {
     "evidence": "Single public standard macos-15 smoke run 47851276731 / job 146740322073. Provider cancelled before any runner allocation (runner ID 0, no steps/artifacts) at 15:27:57 UTC. Exact check-run annotation: The job was not acquired by Runner of type hosted even after multiple attempts. No SafariDriver or product test result. No rerun or alternate label. Temporary smoke workflow removed by exact-base-tree teardown 0480cb9d48038cd6a0993b5f8604541505beb284. Original review draft #1698 exact aa169539 remains unchanged.",
     "next": "Retain #1698 and verified browser-only evidence. Find an explicitly authorised native Apple review surface or ask for scoped device-review decision later. No work or release acceptance inferred from the hosted queue.",
@@ -38,5 +38,7 @@
       "next": "Retain exact draft and proof for real macOS/iPhone Safari, VoiceOver, touch/keyboard, local save and detached proposal download/import review. Use the candidate docs checklist. Reacquire normally and revalidate actual main only when real-device evidence or a new coordinated assignment exists.",
       "blocker": "No authorised real Apple device/VoiceOver environment connected. Chromium and Linux WebKit passed but do not satisfy real-device UX or release acceptance."
     }
-  }
+  },
+  "releasedAt": "2026-12-07T15:31:35.245Z",
+  "releaseReason": "handoff"
 }
