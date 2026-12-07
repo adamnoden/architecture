@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-PRINCIPAL-FOUL-HOST",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c81ec012-3d51-4ba1-b5fb-efc268ae77f0",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick principal foul registration"
   },
   "claimedAt": "2026-12-07T20:56:16.554Z",
-  "heartbeatAt": "2026-12-07T20:56:16.554Z",
-  "expiresAt": "2026-12-07T22:54:16.554Z",
+  "heartbeatAt": "2026-12-07T22:28:01.762Z",
+  "expiresAt": "2026-12-07T22:28:01.762Z",
   "checkpoint": {
     "evidence": "Three-file registration exact head 52580688d25f691189f7714bea850b727bc34f4d and tree 47762a85394b7e23dd65d5c4f1ca45cd6f4e33e4 from exact main 989fe34c. 189/189 local control checks; compare only.",
     "next": "Wait for unchanged hosted CI and fresh native exact-head preflight; guard merge or release on failure. Confirm dispatch restored.",
     "blocker": "No implementation or selection; orphan bootstrap only; +118 live expiry plus 2-minute grace hard stop."
   },
   "branch": "work/wick-principal-foul-registration-20261207",
-  "note": "Explicitly authorised registration-only bootstrap; no route adoption; no renewal under this window; release on failure or before hard stop."
+  "note": "Explicitly authorised registration-only bootstrap; no route adoption; no renewal under this window; release on failure or before hard stop.",
+  "releasedAt": "2026-12-07T22:28:01.762Z",
+  "releaseReason": "completed"
 }
