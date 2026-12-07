@@ -9,11 +9,11 @@
     "label": "ZERG2 implementation writer"
   },
   "claimedAt": "2026-12-07T18:36:50.844Z",
-  "heartbeatAt": "2026-12-07T18:36:50.844Z",
-  "expiresAt": "2026-12-07T20:36:50.844Z",
+  "heartbeatAt": "2026-12-07T18:41:16.367Z",
+  "expiresAt": "2026-12-07T19:26:16.367Z",
   "checkpoint": {
-    "evidence": "Owner ZERG2 brief; baseline 9cffc5ed; source trace confirms identical six-trial upstream solves",
-    "next": "Narrow immutable native reuse and paired verification; no design edits or independent merge"
+    "evidence": "Remote code head16e404c480e369dfdc9349fe9e5da7b394c8cf11; tree e5b3d9d7698803577386b83ea6e36d78d8707d9c. Two-file batch only; original assertions retained; pristine same-host baseline running.",
+    "next": "Complete paired timing and independent native receipt/order/upstream perturbation checks; publish draft only; no merge"
   },
   "branch": "work/zerg2-cold-arm-batch-20261207",
   "predecessor": {
