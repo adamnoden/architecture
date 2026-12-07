@@ -9,15 +9,15 @@
     "label": "Wick delegated Sol High integration recovery 20261207"
   },
   "claimedAt": "2026-12-07T08:05:56.761Z",
-  "heartbeatAt": "2026-12-07T10:28:36.699Z",
-  "expiresAt": "2026-12-07T14:28:36.699Z",
+  "heartbeatAt": "2026-12-07T10:39:47.725Z",
+  "expiresAt": "2026-12-07T14:39:47.725Z",
   "checkpoint": {
-    "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
-    "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
-    "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
+    "evidence": "Accepted1694 actualmain303e; 4bounded exits locally documented, controls189/189, graph201 valid, TypeScript/audit pass; scope-only tree0506a459. Issue1696 converts directly to same-number sourcePR; Stair owns first projection publication",
+    "next": "Convert1696 to sourcePR on exact staged tree; require freshCI and actual-main regeneration/rebase before four fresh publication preflights and guarded merge",
+    "blocker": "Four digital scope closeouts only; no physical/owner/final design acceptance, no shared receipt writer"
   },
   "branch": "work/bounded-closeout-20261207",
-  "pr": 1694,
+  "pr": 1696,
   "note": "Explicit owner continuation of exact parked #1689 eight-scope declaration. STR-FLOOR-PORTAL owns the WC source pin, distinct from separate HAD-STAIR-ROUTE. Existing absent-main bootstrap identities preserved with actual candidate dependencies/policies; no force or filtered graph.",
   "predecessor": {
     "leaseId": "f57493b5-678f-4170-ac27-1bc10998bded",
