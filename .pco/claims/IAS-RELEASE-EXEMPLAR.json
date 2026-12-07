@@ -1,44 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "f4b17481-4396-473a-8875-257b7c69e6d8",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-had-stair-study-receipts"
+    "label": "wick-str-rear-east-provenance"
   },
-  "claimedAt": "2026-12-07T10:33:47.719Z",
-  "heartbeatAt": "2026-12-07T11:54:20.123Z",
-  "expiresAt": "2026-12-07T11:54:20.123Z",
+  "claimedAt": "2026-12-07T12:05:05.011Z",
+  "heartbeatAt": "2026-12-07T12:05:05.011Z",
+  "expiresAt": "2026-12-07T15:35:05.011Z",
   "checkpoint": {
-    "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
-    "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+    "evidence": "Disposable ordinary producer and replay census proves a narrowly scoped provenance delta for IAS-RELEASE-EXEMPLAR; no design, method or lifecycle change to this packet.",
+    "next": "Review exact generated receipt changes alongside STR and bind the guarded draft when coordination permits."
   },
-  "branch": "work/wick-had-stair-route-20261207",
+  "branch": "work/wick-str-rear-east-20261207",
   "predecessor": {
-    "leaseId": "6612edd8-c349-4ba2-8ea2-26d69bddfbb5",
-    "generation": 3,
-    "branch": "work/bounded-closeout-20261207",
-    "pr": 1694,
+    "leaseId": "f4b17481-4396-473a-8875-257b7c69e6d8",
+    "generation": 4,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
     "checkpoint": {
-      "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
-      "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
-      "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
   },
   "recoverySource": {
-    "leaseId": "6612edd8-c349-4ba2-8ea2-26d69bddfbb5",
-    "generation": 3,
-    "branch": "work/bounded-closeout-20261207",
-    "pr": 1694,
+    "leaseId": "f4b17481-4396-473a-8875-257b7c69e6d8",
+    "generation": 4,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
     "checkpoint": {
-      "evidence": "PR1694 merged303e3adf exact testedtree19713 after all6CI and all8preflights; postmerge3/3 and zeroaudit; parent assigns five earned lifecycle/docs closeouts only; production Stair writer separate",
-      "next": "Write exact exit-criteria table and five disjoint lifecycle transitions; normal projections and controls; publish closeout PR then bind actual PR metadata before CI/preflight",
-      "blocker": "New closeout PR not yet created; retained pr1694 is completed predecessor provenance, not intended publication target"
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
-  },
-  "pr": 1695,
-  "releasedAt": "2026-12-07T11:54:20.123Z",
-  "releaseReason": "handoff"
+  }
 }
