@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 5,
-  "state": "released",
-  "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
+  "generation": 6,
+  "state": "claimed",
+  "leaseId": "a20c6b10-72d0-4904-a32b-a97b15ebce03",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-str-rear-east-provenance"
+    "label": "Wick IAS SW200 detail_writer 2026-12-08"
   },
-  "claimedAt": "2026-12-07T12:05:05.011Z",
-  "heartbeatAt": "2026-12-07T15:25:30.100Z",
-  "expiresAt": "2026-12-07T15:25:30.100Z",
-  "checkpoint": {
-    "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
-    "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
-  },
-  "branch": "work/wick-str-rear-east-20261207",
+  "claimedAt": "2026-12-08T09:14:30.340Z",
+  "heartbeatAt": "2026-12-08T09:14:30.340Z",
+  "expiresAt": "2026-12-08T10:14:30.340Z",
+  "branch": "work/wick-ias-sw200-seat-stop-20261208",
   "predecessor": {
-    "leaseId": "f4b17481-4396-473a-8875-257b7c69e6d8",
-    "generation": 4,
-    "branch": "work/wick-had-stair-route-20261207",
-    "pr": 1695,
+    "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
+    "generation": 5,
+    "branch": "work/wick-str-rear-east-20261207",
+    "pr": 1697,
     "checkpoint": {
-      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
-      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+      "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
+      "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
     }
   },
   "recoverySource": {
-    "leaseId": "f4b17481-4396-473a-8875-257b7c69e6d8",
-    "generation": 4,
-    "branch": "work/wick-had-stair-route-20261207",
-    "pr": 1695,
+    "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
+    "generation": 5,
+    "branch": "work/wick-str-rear-east-20261207",
+    "pr": 1697,
     "checkpoint": {
-      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
-      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+      "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
+      "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
     }
-  },
-  "pr": 1697,
-  "releasedAt": "2026-12-07T15:25:30.100Z",
-  "releaseReason": "handoff"
+  }
 }
