@@ -9,8 +9,8 @@
     "label": "Release Study evidence 20261208"
   },
   "claimedAt": "2026-12-08T16:20:18.127Z",
-  "heartbeatAt": "2026-12-08T16:23:10.581Z",
-  "expiresAt": "2026-12-08T17:08:10.581Z",
+  "heartbeatAt": "2026-12-08T16:34:05.425Z",
+  "expiresAt": "2026-12-08T17:19:05.425Z",
   "branch": "work/ias-release-evidence-20261208",
   "predecessor": {
     "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
@@ -32,7 +32,7 @@
   },
   "pr": 1713,
   "checkpoint": {
-    "evidence": "PR #1713 remote ab3aa162/tree af337b01; independent source/replay/render pass; identical to locally reviewed 339121a5 tree",
-    "next": "Inspect exact-head CI and hold integration for coordinator sequencing after #1712"
+    "evidence": "PR #1713 ab3aa162/tree af337b01; source/replay/render independent PASS; Validate publication success run48105215429",
+    "next": "Wait for exact-head fullhealth/native/editor CI; hold integration for coordinator #1712 sequence"
   }
 }
