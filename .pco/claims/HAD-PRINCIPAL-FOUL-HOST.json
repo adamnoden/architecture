@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "d2f4dc12-1fa4-4bcb-8680-3322a24d9e15",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "a584204c-6799-457c-b2ff-133a499af816",
   "holder": {
     "kind": "chatgpt",
-    "label": "HAD Family frontage and shower route 20261208"
+    "label": "Wick HAD negative evidence integration 20261208"
   },
-  "claimedAt": "2026-12-08T16:17:33.537Z",
-  "heartbeatAt": "2026-12-08T17:08:57.338Z",
-  "expiresAt": "2026-12-08T17:08:57.338Z",
-  "branch": "work/had-shower-family-frontage-20261208",
+  "claimedAt": "2026-12-08T18:33:31.665Z",
+  "heartbeatAt": "2026-12-08T18:33:31.665Z",
+  "expiresAt": "2026-12-08T21:33:31.665Z",
+  "checkpoint": {
+    "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
+    "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
+  },
+  "branch": "work/wick-had-family-frontage-proof-20261208",
   "predecessor": {
-    "leaseId": "60565417-f97b-4729-9a0b-816b5d7fd5f4",
-    "generation": 2,
-    "branch": "work/wick-had-dry-plant-layout-20261208",
-    "pr": 1705,
+    "leaseId": "d2f4dc12-1fa4-4bcb-8680-3322a24d9e15",
+    "generation": 3,
+    "branch": "work/had-shower-family-frontage-20261208",
+    "pr": 1714,
     "checkpoint": {
-      "evidence": "Draft #1705 exact head 936fc0ea/tree db2dbda2 on main 6633220f; pinned occupied-RC plan and section, A over existing dry Plant versus rejected same-width passage shift, Family ventilation and STR independent adverse. Local replay and source control pass; hosted pending.",
-      "next": "Review one joined Family service frontage/accessible extract before one occupied same-datum door/receiver/drop section; reject this A if service and room access cannot survive. Independent external branch joint and real supported withdrawal remain holds; do not merge this draft.",
-      "blocker": "Retained full-size Family platform impossible in shared room; proposed separate duct unproved, retained soil crosses nominal bath transfer, and real outside joint and captured exchange unproved."
+      "evidence": "PR #1714 reviewed head19051a03963cc210b54aac5d68ac161c1e9b3931 tree da1d4ebb5c1354ec56683d4c5feb39a079687ab3; rejects 426.5/476.5/593.5 mm vs 600. #1705 preserved at 936fc0ea94d50330b5f3946d119d44397c3140c2/blob44c953cc3efdcdf5d66656436032a170154f2f74; #1702 distinct. Run 48105216429 four green, full health running at 17:08UTC; all local repo replay passed.",
+      "next": "Next assigned HAD coordinator reacquires lease, checks main after #1712 handoff/registration, updates lease declaration and reruns necessary exact-head CI/preflight, then integrates evidence only and retains node READY.",
+      "blocker": "Main sequencing held for #1712 handoff and registration; whole-repository and publication preflight gates outstanding at handoff."
     }
   },
   "recoverySource": {
-    "leaseId": "60565417-f97b-4729-9a0b-816b5d7fd5f4",
-    "generation": 2,
-    "branch": "work/wick-had-dry-plant-layout-20261208",
-    "pr": 1705,
+    "leaseId": "d2f4dc12-1fa4-4bcb-8680-3322a24d9e15",
+    "generation": 3,
+    "branch": "work/had-shower-family-frontage-20261208",
+    "pr": 1714,
     "checkpoint": {
-      "evidence": "Draft #1705 exact head 936fc0ea/tree db2dbda2 on main 6633220f; pinned occupied-RC plan and section, A over existing dry Plant versus rejected same-width passage shift, Family ventilation and STR independent adverse. Local replay and source control pass; hosted pending.",
-      "next": "Review one joined Family service frontage/accessible extract before one occupied same-datum door/receiver/drop section; reject this A if service and room access cannot survive. Independent external branch joint and real supported withdrawal remain holds; do not merge this draft.",
-      "blocker": "Retained full-size Family platform impossible in shared room; proposed separate duct unproved, retained soil crosses nominal bath transfer, and real outside joint and captured exchange unproved."
+      "evidence": "PR #1714 reviewed head19051a03963cc210b54aac5d68ac161c1e9b3931 tree da1d4ebb5c1354ec56683d4c5feb39a079687ab3; rejects 426.5/476.5/593.5 mm vs 600. #1705 preserved at 936fc0ea94d50330b5f3946d119d44397c3140c2/blob44c953cc3efdcdf5d66656436032a170154f2f74; #1702 distinct. Run 48105216429 four green, full health running at 17:08UTC; all local repo replay passed.",
+      "next": "Next assigned HAD coordinator reacquires lease, checks main after #1712 handoff/registration, updates lease declaration and reruns necessary exact-head CI/preflight, then integrates evidence only and retains node READY.",
+      "blocker": "Main sequencing held for #1712 handoff and registration; whole-repository and publication preflight gates outstanding at handoff."
     }
-  },
-  "pr": 1714,
-  "checkpoint": {
-    "evidence": "PR #1714 reviewed head19051a03963cc210b54aac5d68ac161c1e9b3931 tree da1d4ebb5c1354ec56683d4c5feb39a079687ab3; rejects 426.5/476.5/593.5 mm vs 600. #1705 preserved at 936fc0ea94d50330b5f3946d119d44397c3140c2/blob44c953cc3efdcdf5d66656436032a170154f2f74; #1702 distinct. Run 48105216429 four green, full health running at 17:08UTC; all local repo replay passed.",
-    "next": "Next assigned HAD coordinator reacquires lease, checks main after #1712 handoff/registration, updates lease declaration and reruns necessary exact-head CI/preflight, then integrates evidence only and retains node READY.",
-    "blocker": "Main sequencing held for #1712 handoff and registration; whole-repository and publication preflight gates outstanding at handoff."
-  },
-  "releasedAt": "2026-12-08T17:08:57.338Z",
-  "releaseReason": "handoff"
+  }
 }
