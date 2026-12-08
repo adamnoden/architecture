@@ -9,8 +9,8 @@
     "label": "Release Study evidence 20261208"
   },
   "claimedAt": "2026-12-08T16:20:18.127Z",
-  "heartbeatAt": "2026-12-08T16:58:15.207Z",
-  "expiresAt": "2026-12-08T17:43:15.207Z",
+  "heartbeatAt": "2026-12-08T17:08:33.073Z",
+  "expiresAt": "2026-12-08T17:53:33.073Z",
   "branch": "work/ias-release-evidence-20261208",
   "predecessor": {
     "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
@@ -32,7 +32,8 @@
   },
   "pr": 1713,
   "checkpoint": {
-    "evidence": "PR #1713 cba77788/tree04d99780; corrected scope independently reviewed; same savedPDFversion1 readback exact; all5newheadCIjobs running",
-    "next": "Inspect exacthead run48110209405; keep candidate frozen; coordinate main ancestry before fresh publication preflight"
+    "evidence": "PR #1713 cba77788/tree04d99780 session handoff records run48110209405, correctedPDF11068dcd with independent savedversion1 readback, owning checks and read-only7pathEDAproposal; predecessor1707closed/refretained",
+    "next": "Reacquire normal ownership after registration decision and exclusive Wick1712 handoff; inspect fresh main/exactheadCI, reconcile source, then fresh expected-head publication preflight",
+    "blocker": "Registration decision absent; Wick1712 exclusive integration handoff pending; finalhead4CIjobs stillrunning at lastread"
   }
 }
