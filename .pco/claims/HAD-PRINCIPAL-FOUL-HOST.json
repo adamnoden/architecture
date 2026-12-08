@@ -9,8 +9,8 @@
     "label": "HAD Family frontage and shower route 20261208"
   },
   "claimedAt": "2026-12-08T16:17:33.537Z",
-  "heartbeatAt": "2026-12-08T16:53:10.434Z",
-  "expiresAt": "2026-12-08T17:38:10.434Z",
+  "heartbeatAt": "2026-12-08T17:08:24.088Z",
+  "expiresAt": "2026-12-08T17:53:24.088Z",
   "branch": "work/had-shower-family-frontage-20261208",
   "predecessor": {
     "leaseId": "60565417-f97b-4729-9a0b-816b5d7fd5f4",
@@ -36,7 +36,8 @@
   },
   "pr": 1714,
   "checkpoint": {
-    "evidence": "Ready PR #1714 19051a03/tree da1d4ebb; independent review of geometry and original archived blob passed. Entire local test:repo, live source-consumer inventory, control nodes and nav integrity passed. Hosted run 48105216429: publication, native and ground green.",
-    "next": "Wait for full repository, finite editor and canonical preflight on exact head; follow integration ordering, refresh changed base if required, then merge and release."
+    "evidence": "PR #1714 reviewed head19051a03963cc210b54aac5d68ac161c1e9b3931 tree da1d4ebb5c1354ec56683d4c5feb39a079687ab3; rejects 426.5/476.5/593.5 mm vs 600. #1705 preserved at 936fc0ea94d50330b5f3946d119d44397c3140c2/blob44c953cc3efdcdf5d66656436032a170154f2f74; #1702 distinct. Run 48105216429 four green, full health running at 17:08UTC; all local repo replay passed.",
+    "next": "Next assigned HAD coordinator reacquires lease, checks main after #1712 handoff/registration, updates lease declaration and reruns necessary exact-head CI/preflight, then integrates evidence only and retains node READY.",
+    "blocker": "Main sequencing held for #1712 handoff and registration; whole-repository and publication preflight gates outstanding at handoff."
   }
 }
