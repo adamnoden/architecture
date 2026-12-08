@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "60565417-f97b-4729-9a0b-816b5d7fd5f4",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick HAD whole-layout comparison 20261208"
   },
   "claimedAt": "2026-12-08T08:13:33.286Z",
-  "heartbeatAt": "2026-12-08T08:18:06.073Z",
-  "expiresAt": "2026-12-08T09:18:06.073Z",
+  "heartbeatAt": "2026-12-08T08:19:17.376Z",
+  "expiresAt": "2026-12-08T08:19:17.376Z",
   "checkpoint": {
     "evidence": "Draft #1705 exact head 936fc0ea/tree db2dbda2 on main 6633220f; pinned occupied-RC plan and section, A over existing dry Plant versus rejected same-width passage shift, Family ventilation and STR independent adverse. Local replay and source control pass; hosted pending.",
     "next": "Review one joined Family service frontage/accessible extract before one occupied same-datum door/receiver/drop section; reject this A if service and room access cannot survive. Independent external branch joint and real supported withdrawal remain holds; do not merge this draft.",
@@ -40,5 +40,7 @@
       "blocker": "Current direct operation rejected; actual E01 support, connector, access and release unproved. Upper outlet section and enclosed source-drop alternative independently held."
     }
   },
-  "pr": 1705
+  "pr": 1705,
+  "releasedAt": "2026-12-08T08:19:17.376Z",
+  "releaseReason": "handoff"
 }
