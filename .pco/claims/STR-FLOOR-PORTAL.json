@@ -9,8 +9,8 @@
     "label": "presite-pantry-review"
   },
   "claimedAt": "2026-12-08T16:17:13.578Z",
-  "heartbeatAt": "2026-12-08T16:37:42.566Z",
-  "expiresAt": "2026-12-08T17:22:42.566Z",
+  "heartbeatAt": "2026-12-08T17:01:20.574Z",
+  "expiresAt": "2026-12-08T17:46:20.574Z",
   "branch": "work/str-pantry-bearing-20261208",
   "predecessor": {
     "leaseId": "d5546521-80fa-4427-b2c2-7f8834b36ff4",
@@ -34,7 +34,7 @@
   },
   "pr": 1715,
   "checkpoint": {
-    "evidence": "PR1715 exact fce9d091003ead88c7508d6627b9fe604e9f5233 tree ed9e9d23c15a454d41254bc9a17d781c100b92ac. Native signed cut recovery, traced missing upper head, two-ended steel comparison, source and integrity checks pass.",
-    "next": "Observe included exact-head CI; reconcile current main and perform publication preflight before safe merge. Next authored design: upper head and bedding at actual slider plus lower slab-to-steel collector and two replacement jamb beds to recover end wrenches."
+    "evidence": "Reviewed PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa. Chosen pre-site two-plate arrangement; independent action/contact/drawing checks pass; 150 tube rejected, anchor resistance remains unresolved.",
+    "next": "Observe included exact-head CI. Follow root merge sequence after Wick 1712; reconcile main, run canonical preflight then safe merger. Next design: couple both finite plates/jambs/slab, verify or detail the signed 150mm roll-restraint force pairs for physical bed/material."
   }
 }
