@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "05b366ff-1029-4e12-968b-9e8c647855bf",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-loft-stair"
   },
   "claimedAt": "2026-12-08T08:00:44.443Z",
-  "heartbeatAt": "2026-12-08T08:11:43.568Z",
-  "expiresAt": "2026-12-08T10:41:43.568Z",
+  "heartbeatAt": "2026-12-08T08:17:42.788Z",
+  "expiresAt": "2026-12-08T08:17:42.788Z",
   "branch": "work/wick-had-loft-route-20261208",
   "predecessor": {
     "leaseId": "5de0067d-5efb-4788-8274-7cf6c59f99e5",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "Review draft #1703 at exact 0654bfbf on 6633220f; local ordinary lower CLI and seven finite candidate cases passed their expectations, with A +1950 eaves conditional only.",
     "next": "Observe hosted checks, then hand off the retained review draft without merging. Coordinate roof massing and fire/structure only if this unadopted option is progressed."
-  }
+  },
+  "releasedAt": "2026-12-08T08:17:42.788Z",
+  "releaseReason": "handoff"
 }
