@@ -1,24 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "04b033cf-5082-44ff-a0fb-a71afbd17425",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "60565417-f97b-4729-9a0b-816b5d7fd5f4",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick HAD with MAT/IAS comparison"
+    "label": "Wick HAD whole-layout comparison 20261208"
   },
-  "claimedAt": "2026-12-07T22:30:37.769Z",
-  "heartbeatAt": "2026-12-07T22:37:43.941Z",
-  "expiresAt": "2026-12-07T22:37:43.941Z",
+  "claimedAt": "2026-12-08T08:13:33.286Z",
+  "heartbeatAt": "2026-12-08T08:13:33.286Z",
+  "expiresAt": "2026-12-08T10:13:33.286Z",
   "checkpoint": {
-    "evidence": "Draft #1702 head16908f1d exact tree3a370493 on main6633220f. Pinned occupied RC witness rejects retained direct E01 stance even at 850 station/825 round; stale and omitted-buffer adverse tests pass. Control and source consumer audits clean.",
-    "next": "HAD/MAT/IAS geometry-domain review: author real lower face, dry independently supported release and full captured withdrawal without moving buffer; use plan-only (10550,4650) seed or reject. Do not merge the draft under this assignment.",
-    "blocker": "Current direct operation rejected; actual E01 support, connector, access and release unproved. Upper outlet section and enclosed source-drop alternative independently held."
+    "evidence": "Actual main6633220f, new private-shower annex over dry Plant versus full-width water-route shift; pinned initial plan, section, gravity and continuous access witnesses runnable.",
+    "next": "Package separate scope for review; prove or reject Family air/extract maintenance host without moving accepted sources. No unearned generality."
   },
-  "branch": "work/wick-principal-foul-e01-20261207",
-  "note": "Directly assigned by Wick under owner sequencing. Compare one E-01 dry renewal with retained buffer; non-adoptive, no source defaults or lifecycle changes.",
-  "pr": 1702,
-  "releasedAt": "2026-12-07T22:37:43.941Z",
-  "releaseReason": "handoff"
+  "branch": "work/wick-had-dry-plant-layout-20261208",
+  "note": "Root direct assignment: separate non-adoptive whole-layout A/B on fresh branch. Preserve #1702 and Stair. No selected geometry, lifecycle change or dispatcher pause.",
+  "predecessor": {
+    "leaseId": "04b033cf-5082-44ff-a0fb-a71afbd17425",
+    "generation": 1,
+    "branch": "work/wick-principal-foul-e01-20261207",
+    "pr": 1702,
+    "checkpoint": {
+      "evidence": "Draft #1702 head16908f1d exact tree3a370493 on main6633220f. Pinned occupied RC witness rejects retained direct E01 stance even at 850 station/825 round; stale and omitted-buffer adverse tests pass. Control and source consumer audits clean.",
+      "next": "HAD/MAT/IAS geometry-domain review: author real lower face, dry independently supported release and full captured withdrawal without moving buffer; use plan-only (10550,4650) seed or reject. Do not merge the draft under this assignment.",
+      "blocker": "Current direct operation rejected; actual E01 support, connector, access and release unproved. Upper outlet section and enclosed source-drop alternative independently held."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "04b033cf-5082-44ff-a0fb-a71afbd17425",
+    "generation": 1,
+    "branch": "work/wick-principal-foul-e01-20261207",
+    "pr": 1702,
+    "checkpoint": {
+      "evidence": "Draft #1702 head16908f1d exact tree3a370493 on main6633220f. Pinned occupied RC witness rejects retained direct E01 stance even at 850 station/825 round; stale and omitted-buffer adverse tests pass. Control and source consumer audits clean.",
+      "next": "HAD/MAT/IAS geometry-domain review: author real lower face, dry independently supported release and full captured withdrawal without moving buffer; use plan-only (10550,4650) seed or reject. Do not merge the draft under this assignment.",
+      "blocker": "Current direct operation rejected; actual E01 support, connector, access and release unproved. Upper outlet section and enclosed source-drop alternative independently held."
+    }
+  }
 }
