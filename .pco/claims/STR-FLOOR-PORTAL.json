@@ -9,8 +9,8 @@
     "label": "presite-pantry-review"
   },
   "claimedAt": "2026-12-08T16:17:13.578Z",
-  "heartbeatAt": "2026-12-08T17:01:20.574Z",
-  "expiresAt": "2026-12-08T17:46:20.574Z",
+  "heartbeatAt": "2026-12-08T17:08:49.706Z",
+  "expiresAt": "2026-12-08T17:53:49.706Z",
   "branch": "work/str-pantry-bearing-20261208",
   "predecessor": {
     "leaseId": "d5546521-80fa-4427-b2c2-7f8834b36ff4",
@@ -34,7 +34,7 @@
   },
   "pr": 1715,
   "checkpoint": {
-    "evidence": "Reviewed PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa. Chosen pre-site two-plate arrangement; independent action/contact/drawing checks pass; 150 tube rejected, anchor resistance remains unresolved.",
-    "next": "Observe included exact-head CI. Follow root merge sequence after Wick 1712; reconcile main, run canonical preflight then safe merger. Next design: couple both finite plates/jambs/slab, verify or detail the signed 150mm roll-restraint force pairs for physical bed/material."
+    "evidence": "PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa; paired 215x30/215x60 plates preferred, finite bed and 17.07/14.92kN restraint pair unqualified. --heads/--check-heads/--check-section and A4 render verified. 17:08Z Validate48112972285 ADE48112972238 running, wind48112972267 queued.",
+    "next": "Release handoff; keep unmerged. After #1712 Wick exclusive handoff and registration decision, reacquire STR, reconcile current main, observe exact-head CI and fresh preflight. Next engineering join is actual qualified bed/masonry and signed roll restraint; preserve service cut."
   }
 }
