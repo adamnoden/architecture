@@ -8,7 +8,7 @@ no application backend or development middleware runs.
 """
 import argparse,json,tempfile
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote,urlparse
 from playwright.sync_api import sync_playwright,expect
 
 EVENT_PROBE = """(() => {
@@ -45,8 +45,9 @@ def main():
    c=b.new_context(viewport=viewport,is_mobile=mode.startswith('phone'),has_touch=mode.startswith('phone'),device_scale_factor=1)
    requests=[];missing=[]
    def serve(route):
-    path=urlparse(route.request.url).path.removeprefix('/architecture/') or 'door.html';file=(args.dist/path).resolve();requests.append(route.request.url)
-    if file.is_relative_to(args.dist.resolve()) and file.is_file():route.fulfill(path=file)
+    url=route.request.url;parsed=urlparse(url);requests.append(url)
+    path=unquote(parsed.path).removeprefix('/architecture/');file=(args.dist/path).resolve()
+    if route.request.method=='GET' and url.startswith('http://localhost/architecture/') and not parsed.query and file.is_relative_to(args.dist.resolve()) and file.is_file():route.fulfill(path=file)
     else:missing.append(route.request.url);route.abort()
    c.route('**/*',serve);page=c.new_page();page.add_init_script(EVENT_PROBE);page.add_init_script(DELAY_WORKER);errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
    page.goto('http://localhost/architecture/door.html');expect(page.locator('#plan svg')).to_be_visible();expect(page.locator('#plan-caption')).to_contain_text('Kept browser draft')
@@ -63,6 +64,8 @@ def main():
    target.press('Enter')
    focus_select=page.evaluate('({id:document.activeElement.id,rect:document.activeElement.getBoundingClientRect().toJSON(),scrollY})')
    assert focus_select['id']=='door-heading'
+   expect(page.get_by_role('status').filter(has_text='Family Bath door selected in plan. Section unavailable.')).to_be_visible()
+   expect(page.get_by_role('heading',name='Section unavailable')).to_be_visible()
    assert 0 <= focus_select['rect']['top'] < viewport['height'] and focus_select['rect']['bottom'] <= viewport['height'], 'Plan selection left keyboard focus outside viewport'
    page.locator('#edit-position').click();expect(page.locator('#door-centre')).to_be_focused();page.locator('#door-centre').fill('5700');page.locator('#door-centre').press('Enter');expect(page.locator('#review-panel')).to_be_visible();expect(page.locator('#commit')).to_be_enabled();assert saved()==before
    assert page.locator('#door-facts').inner_text()==facts
@@ -77,7 +80,7 @@ def main():
    page.screenshot(path=str(args.out/f'{mode}-proposed5700.png'),full_page=True)
    page.screenshot(path=str(args.out/f'{mode}-review-viewport.png'))
    # Numeric change withdraws the earlier review immediately.
-   page.locator('#door-centre').fill('5600');expect(page.locator('#review-panel')).to_be_hidden();expect(page.locator('#commit')).to_be_disabled();assert saved()==before
+   page.locator('#door-centre').fill('5600');expect(page.locator('#review-panel')).to_be_hidden();expect(page.locator('#commit')).to_be_disabled();expect(page.locator('#export-proposal')).to_be_disabled();expect(page.locator('#receipt')).to_have_text('');assert saved()==before
    # Late response to an older intent must not revive it.
    page.evaluate('window.holdNextCompilerReply=true');page.locator('#review').click();page.wait_for_function('typeof window.releaseHeldCompilerReply==="function"');page.locator('#door-centre').fill('5700');page.locator('#review').click();expect(page.locator('#review-panel')).to_be_visible();latest=page.locator('#receipt').text_content();page.evaluate('window.releaseHeldCompilerReply()');assert page.locator('#receipt').text_content()==latest;assert saved()==before
    # Cancel and an accidental retap at the old Review coordinate must not commit.

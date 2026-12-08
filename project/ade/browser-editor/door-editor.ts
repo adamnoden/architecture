@@ -1,4 +1,4 @@
-import documents from 'virtual:ade-editor-documents'
+import nominal from 'virtual:ade-door-document'
 import { beginDesignEdit, editBase, loadDesignDraft, replayDesignEdit, saveDesignDraft, type EditorState } from '../../../compiler/reference-house/current-design/edit.js'
 import { analysisTicket, currentAnalysisOutput, runRevisionAnalysis, type AnalysisTicket } from '../../../compiler/reference-house/current-design/revision-analysis.js'
 import { candidatePlanMethod } from '../../../compiler/reference-house/current-design/candidate-plan.js'
@@ -22,13 +22,14 @@ worker.addEventListener('message', (event: MessageEvent<PlanResponse>) => {
 })
 worker.addEventListener('error', event => { for (const task of pending.values()) task.reject(new Error(event.message || 'Plan worker failed')); pending.clear() })
 function requestPlans(design: DesignSnapshot, requestId: string) { return new Promise<Plans>((resolve, reject) => { pending.set(requestId, { resolve, reject }); worker.postMessage({ design, requestId } satisfies PlanRequest) }) }
-let state = beginDesignEdit(documents.current, uid(), `SPECIMEN-DOOR-${uid()}`)
+let state = beginDesignEdit(nominal, uid(), `SPECIMEN-DOOR-${uid()}`)
 let timeline: DoorTimeline = initialTimeline(state)
 let savedPlans: Plans | undefined
 let displayEpoch = 0
 let intent = 0
 let editing = false
 let importIntent = 0
+let importPending: number | undefined
 let storedRaw: string | null = null
 let storageReadable = true
 let saving = false
@@ -37,7 +38,23 @@ let active: AnalysisTicket | null = null
 let reviewed: { state: EditorState; plans: Plans; ticket: AnalysisTicket; intent: number; base: EditorState; centre: number } | undefined
 function message(text: string) { el('notice').textContent = text }
 function error(text: string) { el('error').textContent = text }
-function selectDoor() { el('door-heading').focus(); message('Family Bath door selected in plan and linked section.'); }
+function saveHold() {
+  if (!storageReadable) return 'The kept checkpoint cannot be verified.'
+  if (!navigator.locks) return 'This browser has no cross-tab lock support.'
+  return ''
+}
+function renderReviewActions() {
+  const busy = !reviewed || saving || importPending !== undefined
+  const held = saveHold()
+  btn('commit').disabled = busy || Boolean(held)
+  btn('commit').classList.toggle('primary', !held)
+  btn('export-proposal').disabled = busy
+  btn('export-proposal').classList.toggle('primary', Boolean(held))
+  const note = el('save-availability')
+  note.hidden = !held
+  note.textContent = held ? `Saving is unavailable. ${held} You can download this proposal as a separate file.` : ''
+}
+function selectDoor() { el('door-heading').focus(); message('Family Bath door selected in plan. Section unavailable.'); }
 function drawPlan(target: string, svg: string | undefined, selectable = false) {
   const container = el(target)
   if (!svg) { container.replaceChildren(); return }
@@ -84,16 +101,18 @@ async function refreshSaved() {
 }
 function invalidate() {
   intent++; abort?.abort(); active = null; reviewed = undefined
-  el('review-panel').hidden = true; btn('commit').disabled = true
+  el('review-panel').hidden = true; btn('commit').disabled = true; btn('export-proposal').disabled = true
+  el('receipt').textContent = ''
+  btn('export-proposal').textContent = 'Download reviewed proposal'
   if (savedPlans) drawPlan('plan', savedPlans.FIRST, true)
   el('plan-caption').textContent = `Kept browser draft · revision ${state.revision}`
   error('')
 }
 function closeProposal(focusTarget = 'edit-position') { invalidate(); editing = false; el('position-form').hidden = true; btn('edit-position').hidden = false; el(focusTarget).focus() }
 btn('find-door').addEventListener('click', selectDoor)
-btn('edit-position').addEventListener('click', () => { editing = true; invalidate(); el('position-form').hidden = false; btn('edit-position').hidden = true; field.value = String(doorCentre(state)); field.focus({ preventScroll: true }); field.select(); message('Type a centre position, then Review. Nothing is saved yet.') })
+btn('edit-position').addEventListener('click', () => { editing = true; invalidate(); el('position-form').hidden = false; btn('edit-position').hidden = true; field.value = String(doorCentre(state)); field.focus(); field.select(); message('Type a centre position, then Review. Nothing is saved yet.') })
 field.addEventListener('input', () => { invalidate(); message('Position changed. Review again before keeping it.') })
-for (const [id, centre] of [['try-plausible', 5700], ['try-failure', 3000]] as const) btn(id).addEventListener('click', () => { field.value = String(centre); invalidate(); field.focus({ preventScroll: true }); message('Example entered. Review to see the compiler result.') })
+for (const [id, centre] of [['try-plausible', 5700], ['try-failure', 3000]] as const) btn(id).addEventListener('click', () => { field.value = String(centre); invalidate(); field.focus(); message('Example entered. Review to see the compiler result.') })
 btn('cancel').addEventListener('click', () => { closeProposal(); message('Proposal cancelled. Kept draft and history unchanged.') })
 el('position-form').addEventListener('submit', async event => {
   event.preventDefault(); invalidate()
@@ -124,19 +143,23 @@ el('position-form').addEventListener('submit', async event => {
     ['Not run', 'Bath fit, swing collisions, stairs, structure, services and installed assemblies.'],
   ]
   el('witnesses').replaceChildren(...rows.map(([status, detail]) => { const tr = document.createElement('tr'); const a = document.createElement('td'); const strong = document.createElement('strong'); strong.textContent = status; a.append(strong); const b = document.createElement('td'); b.textContent = detail; tr.append(a, b); return tr }))
-  el('receipt').textContent = JSON.stringify({ sourceBasis: documents.current.source.id, candidateSource: proposedState.design.source.id, transaction: { schema: 'current-design-edit/1', units: 'mm', base: editBase(base), operations: [{ kind: 'move-opening', level: 'FIRST', openingId: doorId, hostWallId: hostId, centreMm: centre }] }, analysisTarget: ticket, checks: { admission: 'completed', candidatePlan: 'completed', candidateSection: 'held', technicalChecks: 'not-run' } }, null, 2)
-  el('review-panel').hidden = false; btn('commit').disabled = false
-  message('Proposal ready. Compare the plan and review the held checks before keeping it.')
+  el('receipt').textContent = JSON.stringify({ sourceBasis: nominal.source.id, candidateSource: proposedState.design.source.id, transaction: { schema: 'current-design-edit/1', units: 'mm', base: editBase(base), operations: [{ kind: 'move-opening', level: 'FIRST', openingId: doorId, hostWallId: hostId, centreMm: centre }] }, analysisTarget: ticket, checks: { admission: 'completed', candidatePlan: 'completed', candidateSection: 'held', technicalChecks: 'not-run' } }, null, 2)
+  el('review-panel').hidden = false
+  btn('export-proposal').textContent = `Download reviewed proposal (${centre} mm)`
+  renderReviewActions()
+  message(saveHold()
+    ? 'Proposal ready. Saving is unavailable; download the reviewed proposal to keep a separate copy.'
+    : 'Proposal ready. Compare the plan and review the held checks before keeping it.')
   el('review-heading').focus()
 })
 async function persist(next: EditorState, nextTimeline: DoorTimeline, stillCurrent: () => boolean = () => true) {
   if (saving) throw new Error('A draft save is already pending')
-  if (!storageReadable) throw new Error('The saved checkpoint cannot be verified. Export is available; reload in a clean staging context before saving.')
-  if (!navigator.locks) throw new Error('Saving is held because this browser has no cross-tab lock support. Export the kept draft to preserve it.')
+  const held = saveHold(); const locks = navigator.locks
+  if (held || !locks) throw new Error(`${held || 'Browser saving is unavailable.'} Nothing was saved. You can download a file instead.`)
   const base = state; const captured = intent
-  saving = true; btn('commit').disabled = true; btn('undo').disabled = true; btn('redo').disabled = true; btn('import').disabled = true
+  saving = true; renderReviewActions(); btn('undo').disabled = true; btn('redo').disabled = true; btn('import').disabled = true
   try {
-    await navigator.locks.request(doorStorageKey, () => {
+    await locks.request(doorStorageKey, () => {
       if (base !== state || captured !== intent || !stillCurrent()) throw new Error('The draft, proposed position or imported file changed while waiting to save. Review again.')
       if (localStorage.getItem(doorStorageKey) !== storedRaw) throw new Error('Another tab changed this draft. Reload to use its latest checkpoint; this proposal has not been saved.')
       const raw = packTimeline(nextTimeline)
@@ -144,18 +167,34 @@ async function persist(next: EditorState, nextTimeline: DoorTimeline, stillCurre
       storedRaw = raw; state = next; timeline = nextTimeline; renderFacts(); void refreshSaved()
     })
   } finally {
-    saving = false; btn('import').disabled = false; renderFacts(); btn('commit').disabled = !reviewed
+    saving = false; btn('import').disabled = false; renderFacts(); renderReviewActions()
   }
 }
 window.addEventListener('storage', event => {
-  if (event.key === doorStorageKey && event.newValue !== storedRaw) { invalidate(); message('Another tab changed your saved draft. Reload before keeping further changes.') }
+  try { if (event.storageArea !== localStorage) return } catch { return }
+  if ((event.key === doorStorageKey || event.key === null) && event.newValue !== storedRaw) {
+    withdrawReview('Another tab changed your saved draft. Reload and review again.')
+  }
 })
-btn('commit').addEventListener('click', async () => {
+function withdrawReview(reason: string) {
+  const restoreFocus = el('review-panel').contains(document.activeElement)
+  invalidate()
+  if (restoreFocus) (editing ? btn('review') : btn('edit-position')).focus()
+  message(reason)
+}
+function currentReview() {
   const review = reviewed
-  if (!review || review.base !== state || review.intent !== intent || review.centre !== field.valueAsNumber) return
+  if (saving || importPending !== undefined || !editing || !review || active !== review.ticket || review.base !== state || review.intent !== intent || review.centre !== field.valueAsNumber) return
   const result = moveDoor(state, review.centre)
-  if (result.status === 'rejected' || JSON.stringify(result.state.design) !== JSON.stringify(review.state.design)) { invalidate(); error('Proposal no longer matches the current draft. Review again.'); return }
-  try { await persist(result.state, appendTimeline(timeline, review.centre)); closeProposal('draft-status'); message('Kept in this browser draft. The actual house is unchanged.') }
+  if (result.status === 'rejected' || JSON.stringify(result.state.design) !== JSON.stringify(review.state.design)) {
+    invalidate(); error('Proposal no longer matches the current draft. Review again.'); return
+  }
+  return { review, state: result.state }
+}
+btn('commit').addEventListener('click', async () => {
+  const current = currentReview()
+  if (!current) return
+  try { await persist(current.state, appendTimeline(timeline, current.review.centre)); closeProposal('draft-status'); message('Kept in this browser draft. The actual house is unchanged.') }
   catch (reason) { error(`Could not save. Proposal remains uncommitted: ${String(reason)}`) }
 })
 for (const direction of ['undo', 'redo'] as const) btn(direction).addEventListener('click', async () => {
@@ -164,23 +203,44 @@ for (const direction of ['undo', 'redo'] as const) btn(direction).addEventListen
   try { await persist(result.state, { ...timeline, cursor: timeline.cursor + (direction === 'undo' ? -1 : 1) }); closeProposal('draft-status'); message(`${direction === 'undo' ? 'Undo' : 'Redo'} kept exactly and saved in this browser.`) }
   catch (reason) { error(`Could not save ${direction}: ${String(reason)}`) }
 })
-btn('export').addEventListener('click', () => { const url = URL.createObjectURL(new Blob([saveDesignDraft(state)], { type: 'application/json' })); const link = document.createElement('a'); link.href = url; link.download = 'ovid-family-bath-door-draft.json'; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000) })
+function exportDraft(draft: EditorState, filename: string) {
+  const url = URL.createObjectURL(new Blob([saveDesignDraft(draft)], { type: 'application/json' }))
+  const link = document.createElement('a'); link.href = url; link.download = filename
+  link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
+btn('export').addEventListener('click', () => exportDraft(state, 'ovid-family-bath-door-draft.json'))
+btn('export-proposal').addEventListener('click', () => {
+  const current = currentReview()
+  if (!current) return
+  // This file is the still-displayed review, not the latest checkpoint. No
+  // storage read, lock or write is needed for a detached proposal download.
+  exportDraft(current.review.state, 'ovid-family-bath-door-proposal.json')
+  message(`Download requested. This tab’s kept draft is unchanged (${doorCentre(state)} mm).`)
+})
 const fileInput = el<HTMLInputElement>('draft-file')
 btn('import').addEventListener('click', () => fileInput.click())
 fileInput.addEventListener('change', async () => {
   const selectedImport = ++importIntent
   const file = fileInput.files?.[0]; fileInput.value = ''; if (!file) return
+  importPending = selectedImport
+  withdrawReview('Reading the selected draft. Nothing has changed yet.')
   const base = state; const captured = intent
   try {
     const text = await file.text()
     if (state !== base || intent !== captured || selectedImport !== importIntent) { message('The draft, proposal or selected file changed while reading. Import again.'); return }
-    const imported = requireDoorDesign(loadDesignDraft(text, uid()), documents.current)
+    const imported = requireDoorDesign(loadDesignDraft(text, uid()), nominal)
     await persist(imported, initialTimeline(imported), () => selectedImport === importIntent); closeProposal('draft-status'); message('Imported into this browser draft. Imported design starts with empty history.')
   } catch (reason) { error(`Import rejected; kept draft unchanged. ${String(reason)}`) }
+  finally {
+    if (importPending === selectedImport) {
+      importPending = undefined
+      renderReviewActions()
+    }
+  }
 })
 try {
   const raw = localStorage.getItem(doorStorageKey)
   storedRaw = raw
-  if (raw) { const restored = restoreTimeline(raw, documents.current, uid()); state = restored.state; timeline = restored.timeline; message('Restored your kept browser draft and Undo history.') }
+  if (raw) { const restored = restoreTimeline(raw, nominal, uid()); state = restored.state; timeline = restored.timeline; message('Restored your kept browser draft and Undo history.') }
 } catch (reason) { storageReadable = false; error(`Saved draft could not be restored. It has not been overwritten. ${String(reason)}`) }
 renderFacts(); void refreshSaved()
