@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b38a67d0-81d4-4991-b622-11a8a610e646",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick bounded Intel Safari artifact smoke 20261208"
   },
   "claimedAt": "2026-12-08T08:10:29.410Z",
-  "heartbeatAt": "2026-12-08T08:14:03.115Z",
-  "expiresAt": "2026-12-08T08:59:03.115Z",
+  "heartbeatAt": "2026-12-08T08:15:45.753Z",
+  "expiresAt": "2026-12-08T08:15:45.753Z",
   "checkpoint": {
     "evidence": "Run 48017277679, job 147309298513, artifact 16146704621: native macOS 15.7.9 x86_64 Safari 26.6 session, exact 4 CI bytes verified, baseline 5900 plan and section hold observed; native WebDriver element /clear reported HTTP 400 not interactable before 3000 or 5700 operation. Not product acceptance. Teardown 5b50cff8f57cb3746699dcf348c5d521144ad178 matches exact base tree and triggered no workflow; no rerun.",
     "next": "Release handoff now. Real-device review of visible Try buttons and keyboard on owner-only preview, iPhone, VoiceOver and Files; public Pages launch needs separate canonical public scope and review.",
@@ -36,5 +36,7 @@
       "next": "Retain #1698 and verified browser-only evidence. Find an explicitly authorised native Apple review surface or ask for scoped device-review decision later. No work or release acceptance inferred from the hosted queue.",
       "blocker": "Hosted standard macOS ARM64 capacity; no native Safari, iPhone, VoiceOver or real-device launch evidence. No authorised deletion mechanism for the neutralized archival branch."
     }
-  }
+  },
+  "releasedAt": "2026-12-08T08:15:45.753Z",
+  "releaseReason": "handoff"
 }
