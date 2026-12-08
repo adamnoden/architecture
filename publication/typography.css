@@ -205,6 +205,7 @@ nav[role="doc-toc"] > ol > li > a[href*="docs/manuscript/part-v.html"] + ol > li
 nav[role="doc-toc"] > ol > li > ol a,
 nav[role="doc-toc"] > ol > li > a[href*="docs/patterns/"]:not([href*="README.html"]),
 nav[role="doc-toc"] > ol > li > a[href*="docs/reference-house/"]:not([href*="README.html"]) {
+  display: grid;
   margin-top: 1.2mm;
   padding-left: 6mm;
   font-size: 9pt;
