@@ -9,8 +9,8 @@
     "label": "Release Study evidence 20261208"
   },
   "claimedAt": "2026-12-08T16:20:18.127Z",
-  "heartbeatAt": "2026-12-08T16:20:18.127Z",
-  "expiresAt": "2026-12-08T17:05:18.127Z",
+  "heartbeatAt": "2026-12-08T16:23:10.581Z",
+  "expiresAt": "2026-12-08T17:08:10.581Z",
   "branch": "work/ias-release-evidence-20261208",
   "predecessor": {
     "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
@@ -29,5 +29,10 @@
       "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
       "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
+  },
+  "pr": 1713,
+  "checkpoint": {
+    "evidence": "PR #1713 remote ab3aa162/tree af337b01; independent source/replay/render pass; identical to locally reviewed 339121a5 tree",
+    "next": "Inspect exact-head CI and hold integration for coordinator sequencing after #1712"
   }
 }
