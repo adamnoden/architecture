@@ -1,0 +1,32 @@
+name: One-off Intel native Safari artifact smoke
+
+on:
+  push:
+    branches: [work/ade-native-safari-intel-20261208]
+    paths: ['.github/workflows/ade-native-safari-smoke.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  native-safari:
+    # Require explicit public visibility and the sole authorised base transition.
+    if: github.repository == 'adamnoden/architecture' && toJSON(github.event.repository.private) == 'false' && github.event.before == '6633220f88095bfebe4cd70b3718b2a0951491cb'
+    runs-on: macos-15-intel
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Stop if this one-shot candidate was already retired
+        run: test "$(git ls-remote --heads origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA"
+      - name: Try native session once, then exercise the frozen artifact on loopback
+        run: python3 project/ade/safari-smoke/native-safari-smoke.py "$RUNNER_TEMP/native-safari-report.json"
+      - name: Retain native observation, including a refused session
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: family-bath-native-intel-safari-report
+          path: ${{ runner.temp }}/native-safari-report.json
+          if-no-files-found: error
+          retention-days: 30
