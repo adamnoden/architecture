@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="955" viewBox="0 0 1340 955" role="img" aria-labelledby="title desc"><title id="title">Put the shower over Plant</title><desc id="desc">New shower annex over the dry Plant versus rejected shift of the outdoor corridor. The preferred plan fits geometrically but isolation, structure, extraction, support and receiver acceptance remain held.</desc>
+<style>text{fill:#1d3031;font-family:Arial,sans-serif}.hero{font:42px Georgia,serif}.k{font-size:11px;letter-spacing:2.1px}.head{font-size:18px;font-weight:bold}.txt{font-size:13px}.sm{font-size:11px}.xs{font-size:10px}.faint{fill:#f7f6ee}.line{stroke:#abb3a8;fill:none}.edge{stroke:#314744;stroke-width:1.2;fill:#edf1e7}.zone{stroke:#a7a289;fill:#f1ead8}.new{stroke:#277b76;stroke-width:1.4;fill:#d6e9e0}.form{stroke:#50645b;stroke-width:1.1;fill:#a7b8aa}.old{stroke:#b16a4c;stroke-width:1.4;stroke-dasharray:5 3;fill:#f7e6d9;fill-opacity:.45}.wall{fill:#566a63;stroke:none}.wet{stroke:#6f9f9d;fill:#d7e8e5}.oldrun{stroke:#986755;stroke-width:2;fill:none;stroke-dasharray:4 4}.walk{stroke:#aa8055;stroke-width:1.6;fill:none;stroke-dasharray:3 2}.pipe{stroke:#247974;stroke-width:2.1;fill:none}.ref{stroke:#87958d;stroke-dasharray:4 4;fill:none}.dot{fill:#19756c;stroke:#f7f6ee;stroke-width:1}.oldDot{fill:#b16a4c;stroke:#f7f6ee;stroke-width:1}.bold{font-size:14px;font-weight:bold}.bad{fill:#8d4d38}</style>
+<rect x="0" y="0" width="1340" height="955" class="faint"/>
+<text x="44" y="48" class="k">OVID’S HOUSE  /  OCCUPIED REFERENCE HOUSE — RC  /  DECEMBER 2026</text>
+<text x="44" y="105" class="hero">Put the shower over Plant</text>
+<text x="46" y="136" class="txt">Tested layout comparison: keep the water passage, move the shower drain. None of the new openings is selected.</text>
+<line x1="46" y1="155" x2="1294" y2="155" class="line"/>
+<text x="46" y="191" class="head">01  UPPER  /  NEW PRIVATE ANNEX</text>
+<text x="464" y="191" class="head">02  GROUND  /  DRY SERVICE HOST</text>
+<text x="884" y="191" class="head">03  SECTION  /  UNFOLDED ROUTE</text>
+<rect x="127.965" y="429.375" width="206.19750000000002" height="247.0" class="edge"/>
+<rect x="128.25" y="262.8875" width="205.91250000000002" height="147.4875" class="zone"/>
+<rect x="118.75" y="410.375" width="122.3125" height="19.0" class="wall"/>
+<rect x="329.4125" y="410.375" width="4.75" height="19.0" class="wall"/>
+<rect x="243.9125" y="429.375" width="90.25000000000003" height="118.75" class="new"/>
+<rect x="225.48250000000002" y="429.375" width="18.42999999999998" height="118.75" class="wall"/>
+<rect x="225.48250000000002" y="548.125" width="108.68" height="18.430000000000064" class="wall"/>
+<rect x="128.25" y="324.875" width="85.5" height="85.5" class="old"/>
+<rect x="243.9125" y="462.625" width="85.50000000000003" height="85.5" class="new"/>
+<rect x="133.95" y="609.875" width="161.5" height="66.5" class="form"/>
+<rect x="172.2825" y="429.375" width="53.20000000000002" height="33.72500000000002" class="form"/>
+<rect x="127.965" y="526.75" width="33.25" height="71.25" class="form"/>
+<rect x="308.51250000000005" y="429.375" width="25.649999999999977" height="25.17500000000001" class="old"/>
+<polyline points="218.5,233.675 218.5,372.375 277.4,372.375 277.4,433.175" class="walk"/>
+<circle cx="319.9125" cy="528.175" r="4" class="dot"/>
+<text x="149.15" y="288.775" class="sm">Private suite / retained bath</text>
+<text x="133.95" y="358.125" class="sm">old shower</text>
+<text x="251.75" y="490.175" class="xs">new 900 tray</text>
+<text x="129.2" y="626.975" class="xs">retained 1,700 tub</text>
+<text x="128.25" y="496.825" class="sm">Family Bath</text>
+<text x="47" y="704" class="sm">A new private door would open into the annex.</text>
+<text x="47" y="722" class="sm">Family keeps its west door and tub; basin / WC /</text>
+<text x="47" y="740" class="sm">heater and service/extract routes need re-planning.</text>
+<text x="47" y="758" class="xs">Upper body margins: family +6.6 mm, private +10 mm.</text>
+<rect x="547.965" y="488.2275" width="206.48249999999996" height="188.43250000000006" class="edge"/>
+<rect x="578.8875" y="324.875" width="216.36249999999995" height="114.0" class="wet"/>
+<rect x="477.0" y="353.375" width="318.25" height="57.0" class="wet"/>
+<rect x="547.965" y="438.875" width="247.28499999999997" height="49.35250000000002" class="wall"/>
+<rect x="547.965" y="275.5225" width="247.28499999999997" height="49.35250000000002" class="wall"/>
+<rect x="548.25" y="524.375" width="52.25" height="66.5" class="form"/>
+<rect x="558.7" y="600.375" width="66.5" height="66.5" class="form"/>
+<rect x="617.125" y="500.625" width="61.75" height="61.75" class="form"/>
+<rect x="690.3225" y="488.2275" width="61.75" height="28.499999999999943" class="form"/>
+<rect x="729.4625" y="519.625" width="20.899999999999977" height="17.100000000000023" class="new"/>
+<polyline points="657.025,633.625 657.025,624.125 713.55,624.125 713.55,561.425" class="walk"/>
+<polyline points="739.9125,528.175 739.9125,514.4 795.25,514.4" class="pipe"/>
+<circle cx="624.25" cy="390.425" r="4" class="oldDot"/>
+<circle cx="739.9125" cy="528.175" r="4" class="dot"/>
+<text x="589.1" y="373.325" class="sm">outdoor water passage</text>
+<text x="586.25" y="405.625" class="xs">old drop stays wet</text>
+<text x="619.5" y="533.875" class="xs">buffer</text>
+<text x="692.65" y="499.675" class="xs">controls</text>
+<text x="621.4" y="641.225" class="sm">warm Plant</text>
+<text x="464" y="704" class="sm">The new drop lands in the existing dry Plant.</text>
+<text x="464" y="722" class="sm">Buffer, equipment path and wet passage stay fixed.</text>
+<text x="464" y="740" class="sm">New branch bypasses E-01 and the former pantry.</text>
+<text x="464" y="758" class="xs">The shell needs a separate, unapproved service port.</text>
+<line x1="889" y1="226.5" x2="1260" y2="226.5" class="ref"/>
+<text x="1265" y="229.5" class="xs">+3450 FFL</text>
+<line x1="889" y1="262.9" x2="1260" y2="262.9" class="ref"/>
+<text x="1265" y="265.9" class="xs">+3170 soffit</text>
+<line x1="889" y1="473.5" x2="1260" y2="473.5" class="ref"/>
+<text x="1265" y="476.5" class="xs">+1550 rest</text>
+<line x1="889" y1="675.0" x2="1260" y2="675.0" class="ref"/>
+<text x="1265" y="678.0" class="xs">0 Plant FFL</text>
+<rect x="897" y="236.89999999999998" width="344" height="26.0" class="form"/>
+<rect x="945" y="226.5" width="126" height="8" class="new"/>
+<line x1="1005" y1="226.5" x2="1005" y2="282.635625" class="pipe"/>
+<line x1="1005" y1="282.635625" x2="1241" y2="285.0" class="pipe"/>
+<circle cx="1241" cy="285.0" r="4" class="dot"/>
+<line x1="1241" y1="272.0" x2="1241" y2="675.0" class="line"/>
+<polyline points="1005,282.635625 1005,473.5" class="ref"/>
+<rect x="993" y="463.5" width="24" height="20" class="new"/>
+<rect x="1090" y="376.0" width="89" height="299.0" class="form"/>
+<text x="1097" y="435.79999999999995" class="xs">retained</text>
+<text x="1097" y="452.7" class="xs">controls</text>
+<text x="900" y="312.3" class="xs">separate capture</text>
+<text x="900" y="329.2" class="xs">envelope (trial)</text>
+<text x="1118" y="309" class="xs">new high shell port</text>
+<text x="884" y="704" class="sm">No direct reach to the high assembly: 698 mm.</text>
+<text x="884" y="722" class="sm">A front release and captured drop fit the geometry</text>
+<text x="884" y="740" class="sm">on paper; the actual joint, support and outside</text>
+<text x="884" y="758" class="xs">connection still require evidence.</text>
+<line x1="46" y1="780" x2="1294" y2="780" class="line"/>
+<text x="46" y="814" class="head bad">B  /  KEEP UPSTAIRS AS DRAWN AND MOVE THE WATER PASSAGE   —   REJECT</text>
+<text x="46" y="841" class="txt">To free the old drop, the nearest full-width south shift takes 471 mm of dry Plant and 340 mm of the buffer station.</text>
+<text x="46" y="863" class="txt">The north shift crosses the 520 mm weather separator and takes 155 mm of rear-east wall. Neither is a small change.</text>
+<rect x="1051.6" y="804" width="111.60000000000014" height="10" class="wet"/>
+<text x="1260" y="814" class="xs">existing</text>
+<rect x="959.53" y="825" width="111.60000000000014" height="10" class="old"/>
+<text x="1260" y="835" class="xs">shift south</text>
+<rect x="1126.93" y="846" width="111.59999999999991" height="10" class="old"/>
+<text x="1260" y="856" class="xs">shift north</text>
+<line x1="1099.03" y1="800" x2="1099.03" y2="864" class="ref"/>
+<text x="1114" y="877" class="xs">old drop (Y6810)</text>
+<line x1="46" y1="883" x2="1294" y2="883" class="line"/>
+<text x="46" y="908" class="k">Base 6633220f   /   Draft development comparison   /   8 December 2026   /   Not released for construction</text>
+</svg>
