@@ -81,5 +81,6 @@ The owner-only preview is [available here](https://ovids-house-door-staging-2026
 - No public launch is authorised by this sprint.
 - The candidate section cannot reflect the proposed opening without upstream vertical source integration.
 - Bath fit, swing collision, stairs, structural, service and installed-assembly checks are not supplied by the admitted nominal-plan edit.
-- Real Safari, VoiceOver and real-device touch require their own observed evidence; emulation cannot discharge them.
+- Owner scope update (8 December 2026): the acceptance target for this staged Family Bath workflow is Chrome. Verify the exact static artefact in Chrome: visible keyboard focus, an admitted plan edit, a rejected edit that preserves the kept draft, and recovery and file round-trip. Phone-size emulation is responsive evidence only; no Safari, VoiceOver or physical-device support is claimed.
+- Keeping or importing a draft still requires a browser Web Lock and an unchanged saved checkpoint. If safe saving is unavailable, Keep is disabled and Import cannot overwrite the kept draft; a valid reviewed proposal can still be downloaded without altering that draft or its Undo history.
 - One staged door workflow does not support arbitrary layout edits or establish a browser runtime port.
