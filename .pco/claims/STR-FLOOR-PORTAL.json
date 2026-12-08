@@ -9,8 +9,8 @@
     "label": "presite-pantry-review"
   },
   "claimedAt": "2026-12-08T16:17:13.578Z",
-  "heartbeatAt": "2026-12-08T16:31:08.518Z",
-  "expiresAt": "2026-12-08T17:16:08.518Z",
+  "heartbeatAt": "2026-12-08T16:32:23.699Z",
+  "expiresAt": "2026-12-08T17:17:23.699Z",
   "branch": "work/str-pantry-bearing-20261208",
   "predecessor": {
     "leaseId": "d5546521-80fa-4427-b2c2-7f8834b36ff4",
@@ -34,7 +34,7 @@
   },
   "pr": 1715,
   "checkpoint": {
-    "evidence": "PR1715 exact 7b69c3af56e31ad636e5dce44f03ab34933166fe/tree 2cbc4d2cf9a930030b7dda149a26dd10ad8cc0df; RC/SHS two-end tests and independent source review; comparison only.",
-    "next": "Observe exact-head CI, reconcile any main movement, then canonical publication preflight and safe merge. Obtain upper spring forces, slab transverse forces and actual finite jamb beds before structural selection."
+    "evidence": "PR1715 head 4b94f6df08185e180439bd30009bbc708d858e8f tree 3e03658057f80ce8e0a65f1b9efad6df97681809; independent source checks and scoped repository health pass. Steel preferred for next two-end detail, physical contacts unqualified.",
+    "next": "Monitor exact-head CI without paid resources. After concurrent work merge sequencing, reconcile main, rerun canonical preflight and safe merge. Two actual jamb bedding details, upper spring wrenches and transverse floor reaction remain unqualified."
   }
 }
