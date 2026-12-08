@@ -113,7 +113,7 @@ def closed_section(span_m, seat_mm, cut_mm, soffit_mm, cable_z_mm, moment_knm, r
         "positiveMomentBoundKnm": positive_moment_bound,
         "elasticBendingStressMPa": positive_moment_bound * 1e6 / wel,
         "grossSeatAverageMPa": end_reaction * 1000 / (seat_mm * side),
-        "seatLimitForCompressionOnlyEccentricityMm": side / 2,
+        "nominalTubeHalfWidthMm": side / 2,
     }
 
 
