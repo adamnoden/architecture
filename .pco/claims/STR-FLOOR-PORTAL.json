@@ -9,8 +9,8 @@
     "label": "presite-pantry-review"
   },
   "claimedAt": "2026-12-08T16:17:13.578Z",
-  "heartbeatAt": "2026-12-08T16:17:13.578Z",
-  "expiresAt": "2026-12-08T17:02:13.578Z",
+  "heartbeatAt": "2026-12-08T16:31:08.518Z",
+  "expiresAt": "2026-12-08T17:16:08.518Z",
   "branch": "work/str-pantry-bearing-20261208",
   "predecessor": {
     "leaseId": "d5546521-80fa-4427-b2c2-7f8834b36ff4",
@@ -31,5 +31,10 @@
       "evidence": "Accepted #1697 on main 9cffc5ed exact tree e1f15dca; four fresh hosted workflows and five fresh native preflights passed. Former pantry cut and adjacent arch retained; only bounded hypothetical plan-fit accounting verified.",
       "next": "Keep STR planned. To advance the physical path, obtain explicit HAD/STR solid-contact authority, finite bedding/top/bottom elevations and real lower load transfer for the former pantry span. Keep the adjacent open arch and its moment debt separate."
     }
+  },
+  "pr": 1715,
+  "checkpoint": {
+    "evidence": "PR1715 exact 7b69c3af56e31ad636e5dce44f03ab34933166fe/tree 2cbc4d2cf9a930030b7dda149a26dd10ad8cc0df; RC/SHS two-end tests and independent source review; comparison only.",
+    "next": "Observe exact-head CI, reconcile any main movement, then canonical publication preflight and safe merge. Obtain upper spring forces, slab transverse forces and actual finite jamb beds before structural selection."
   }
 }
