@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-RELEASE-SURFACES",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "da1effda-2fb8-454c-a544-9d09403a006a",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "Wick release surfaces registry integrator 20261208"
+  },
+  "claimedAt": "2026-12-08T22:32:20.034Z",
+  "heartbeatAt": "2026-12-08T22:32:20.034Z",
+  "expiresAt": "2026-12-09T00:30:20.034Z",
+  "checkpoint": {
+    "evidence": "Registry only; actual main a64c2baf43ef048989ebc50765c62c08264f1d84; exact four-file tree 844afb658f92294799f1e785e9900107faadbd95; previous focused 189/189; two manual planned scopes.",
+    "next": "Publish one branch-bound draft and require ordinary exact hosted CI and native preflight. Handoff immediately on red, stale or interruption; no renewal.",
+    "blocker": "Exceptional absent or terminal-live record may temporarily stop new automatic dispatch; do not displace existing claims. Stop pursuing merge after 110 minutes; verify release before expiry."
+  },
+  "branch": "work/wick-release-surfaces-registration-20261208",
+  "note": "Owner-directed exceptional registration only. One scoped bootstrap, no Pages activation, feature adoption or technical approval. Live TTL 118 minutes, native grace 2 minutes; no renewal."
+}
