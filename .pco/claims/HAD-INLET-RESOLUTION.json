@@ -1,43 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 87,
-  "state": "released",
-  "leaseId": "1283cd7a-435b-497c-a618-d2a7545e87dd",
+  "generation": 88,
+  "state": "claimed",
+  "leaseId": "d84fdc95-c94c-4d36-85f3-5014aa5dbcc9",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick independent CI integration"
+    "label": "wick-had-single-tee-socket"
   },
-  "claimedAt": "2026-12-07T19:06:15.749Z",
-  "heartbeatAt": "2026-12-07T20:31:27.594Z",
-  "expiresAt": "2026-12-07T20:31:27.594Z",
-  "checkpoint": {
-    "evidence": "Exact #1699 recovery into draft #1700 received from generation 86 handoff: code head 16e404c480e369dfdc9349fe9e5da7b394c8cf11; accepted main 9cffc5ed1c9d172758cdc3f006960263bc8bad89. Scope is test-local batch performance, not lifecycle closure.",
-    "next": "Verify independence and adverse replays. Refresh live lease declaration and exact hosted preflight event, then guarded merge only after all gates."
-  },
-  "branch": "work/wick-cold-arm-batch-integration-20261207",
-  "pr": 1700,
-  "note": "Normal assigned handoff. No force or scope expansion.",
+  "claimedAt": "2026-12-08T09:13:45.661Z",
+  "heartbeatAt": "2026-12-08T09:13:45.661Z",
+  "expiresAt": "2026-12-08T09:58:45.661Z",
+  "branch": "work/wick-had-single-tee-socket-20261208",
   "predecessor": {
-    "leaseId": "287202b4-9ccd-473b-802b-a5605a920a4b",
-    "generation": 86,
-    "branch": "work/zerg2-cold-arm-batch-20261207",
-    "pr": 1699,
+    "leaseId": "1283cd7a-435b-497c-a618-d2a7545e87dd",
+    "generation": 87,
+    "branch": "work/wick-cold-arm-batch-integration-20261207",
+    "pr": 1700,
     "checkpoint": {
-      "evidence": "Draft PR1699 exact head16e404c; same-host375.379614032s→192.068116730s, 4/4pass both; original native/auth replay unchanged. Full independent receipts running; CI triggered.",
-      "next": "Finish receipt equality, reversed trial order, changed upstream native calls; update PR body with reproducible evidence; retain draft and handoff, no merge"
+      "evidence": "Exact #1699 recovery into draft #1700 received from generation 86 handoff: code head 16e404c480e369dfdc9349fe9e5da7b394c8cf11; accepted main 9cffc5ed1c9d172758cdc3f006960263bc8bad89. Scope is test-local batch performance, not lifecycle closure.",
+      "next": "Verify independence and adverse replays. Refresh live lease declaration and exact hosted preflight event, then guarded merge only after all gates."
     }
   },
   "recoverySource": {
-    "leaseId": "287202b4-9ccd-473b-802b-a5605a920a4b",
-    "generation": 86,
-    "branch": "work/zerg2-cold-arm-batch-20261207",
-    "pr": 1699,
+    "leaseId": "1283cd7a-435b-497c-a618-d2a7545e87dd",
+    "generation": 87,
+    "branch": "work/wick-cold-arm-batch-integration-20261207",
+    "pr": 1700,
     "checkpoint": {
-      "evidence": "Draft PR1699 exact head16e404c; same-host375.379614032s→192.068116730s, 4/4pass both; original native/auth replay unchanged. Full independent receipts running; CI triggered.",
-      "next": "Finish receipt equality, reversed trial order, changed upstream native calls; update PR body with reproducible evidence; retain draft and handoff, no merge"
+      "evidence": "Exact #1699 recovery into draft #1700 received from generation 86 handoff: code head 16e404c480e369dfdc9349fe9e5da7b394c8cf11; accepted main 9cffc5ed1c9d172758cdc3f006960263bc8bad89. Scope is test-local batch performance, not lifecycle closure.",
+      "next": "Verify independence and adverse replays. Refresh live lease declaration and exact hosted preflight event, then guarded merge only after all gates."
     }
-  },
-  "releasedAt": "2026-12-07T20:31:27.594Z",
-  "releaseReason": "handoff"
+  }
 }
