@@ -51,3 +51,45 @@ The smallest mechanical next task is one occupied, loaded release witness for th
 - One SW200 regeneration attempt timed out in the existing Python structural-renewal subprocess under concurrent runtime load. A subsequent ordinary rerun and deterministic check passed; no guard or timeout was changed.
 
 The new check belongs to the existing assembly test file. No separate analysis engine, hardware qualification rule, token freeze, packet completion or production release is introduced.
+
+## Seat and stop: bounded digital handoff
+
+[Open the B5 comparison plate](sw200-seat-stop-b5.svg). It shows the same low south
+cassette and the retained G1 grille on the occupied SW200 source. The normal
+head cut is 1:1 and the elevation crop 1:40 at 100% size. This is not the
+five-screw window-adjacent Study trial and replaces neither its detail nor a
+published plate.
+
+The normal cut reserves the 6.35 mm rail and 2 mm fitting without drawing a
+seat or positive-stop profile. Two independent hard lands are the intended
+support; the compiler does not locate their contact geometry or qualify the
+substrate and anchors. The 207.5 × 728.5 mm oak face is approximately 1.03 kg
+in the model and reaches 26.85 mm against the 27 mm retained finish datum.
+The local stop must release first, followed by the lift and the 40 mm roomward
+draw. The drawing gives no unknown hardware a fixed location.
+
+The face's east edge and the retained G1 grille's near edge are 1,278 mm apart
+in X. This is the exact same-source projection screen, not an access envelope
+for either operation. No hand or tool path, loaded transfer or protected
+first rest exists for this scheduled face. The 33.58 mm clearance in the earlier
+G1 transition belongs to a different cassette and is not transferred. Keep
+fixed wainscot as the simpler comparator until the actual operation earns
+the removable detail.
+
+The ordinary two-stage SW200 saved-document replay leaves 5 mm at 10 mm lift
+and 3 mm at 12 mm. At 16 mm the reserve is −1 mm, the diagnostic is
+`IAS_ROOM_KIT_INDEPENDENT_RELEASE_POCKET_EXCEEDED`, and both the compiler
+projection and the assembly SVG are withheld. The plan, stock and independent
+requested stage remain unchanged. No separate physical model is added.
+
+```sh
+node --import tsx publication/specimens/drawing-offensive/detail/replay.mjs --check
+python3 publication/specimens/drawing-offensive/detail/sw200-seat-stop-plate.py . /tmp/sw200-seat-stop-b5.svg
+cmp /tmp/sw200-seat-stop-b5.svg publication/specimens/drawing-offensive/detail/sw200-seat-stop-b5.svg
+```
+
+The plate binds the checked ordinary receipts at `6633220f` and projects their
+recorded geometry. It is not a second release checker. Do not advance the
+packet to complete on the strength of this sheet: next inspect one real
+seating, retention and unloaded-to-loaded transfer arrangement against the
+fixed conventional alternative, including the retained serviced-access field.

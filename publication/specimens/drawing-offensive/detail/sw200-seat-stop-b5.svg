@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176mm" height="250mm" viewBox="0 0 176 250" role="img" aria-labelledby="title desc">
+<title id="title">Study cassette: movement shown, hardware unresolved</title>
+<desc id="desc">At actual B5, a normal section and an occupied south wall elevation keep the modelled cassette, service grille and missing hand and hardware evidence distinct.</desc>
+<defs><pattern id="reserve" width="1.7" height="1.7" patternUnits="userSpaceOnUse"><path d="M-0.2 1.9L1.9 -0.2" stroke="#525252" stroke-width=".18"/></pattern></defs>
+<style>
+text{font-family:'Source Sans 3';fill:#191919}.note{font-size:2.8px}.heading{font-size:3.65px;font-weight:bold}.title{font-size:5px;font-weight:bold}
+line,rect{stroke-linecap:butt;stroke-linejoin:miter}.secondary{stroke:#595959;stroke-width:.18}.primary{stroke:#252525;stroke-width:.25}
+.profile{stroke:#252525;stroke-width:.35}.cut{stroke:#252525;stroke-width:.5}.motion{stroke:#252525;stroke-width:.25;stroke-dasharray:1.25 .8}
+</style><rect width="176" height="250" fill="white"/>
+<metadata>{&quot;base&quot;: &quot;6633220f88095bfebe4cd70b3718b2a0951491cb&quot;, &quot;class&quot;: &quot;B5 digital development specimen, normal section at 1:1 and south elevation at 1:40&quot;, &quot;exclusions&quot;: [&quot;no located seat or anchor&quot;, &quot;no stop profile&quot;, &quot;no loaded motion or first rest&quot;, &quot;no physical or owner approval&quot;], &quot;ordinaryReplaySha256&quot;: &quot;a39507396411e27af61a61c04464c5666f2fee37e5ebc92b76c9350269ea70a5&quot;, &quot;selectedFace&quot;: &quot;GROUND/G-STUDY/room-kit/wall/south/0/0/0&quot;, &quot;source&quot;: &quot;project/ccr/studies/working-house-comparison.json&quot;, &quot;supportReceiptSha256&quot;: &quot;13eda2735378c6c4aa2dd6a6476082538e86db4a9d4d9f5fef20f9480004e6fd&quot;}</metadata>
+<text x="24" y="19" class="title" text-anchor="start">The Study cassette</text>
+<text x="24" y="26" class="note" text-anchor="start">Occupied SW200 · digital development exemplar · B5 at 100%</text>
+<line x1="24" y1="33" x2="153" y2="33" class="secondary"/>
+<text x="24" y="41" class="heading" text-anchor="start">A  Head of the low cassette</text>
+<text x="153" y="41" class="note" text-anchor="end">Normal section 1:1</text>
+<rect x="26.000000" y="47.000000" width="0.500000" height="53.000000" class="secondary" fill="#333333"/>
+<rect x="26.500000" y="47.000000" width="0.500000" height="53.000000" class="secondary" fill="white"/>
+<rect x="27.000000" y="47.000000" width="6.500000" height="53.000000" class="secondary" fill="#d9d6d1"/>
+<rect x="33.500000" y="47.000000" width="0.500000" height="53.000000" class="secondary" fill="#9b9996"/>
+<rect x="34.000000" y="47.000000" width="6.350000" height="53.000000" class="secondary" fill="url(#reserve)"/>
+<rect x="40.350000" y="47.000000" width="2.000000" height="53.000000" class="secondary" fill="url(#reserve)"/>
+<rect x="42.350000" y="86.000000" width="10.500000" height="14.000000" class="cut" fill="#d8d2c6"/>
+<rect x="42.350000" y="76.000000" width="10.500000" height="24.000000" class="motion" fill="none"/>
+<rect x="82.350000" y="76.000000" width="10.500000" height="24.000000" class="motion" fill="none"/>
+<rect x="42.350000" y="47.000000" width="10.500000" height="17.500000" class="profile" fill="#efede8"/>
+<line x1="26" y1="104.8" x2="53" y2="104.8" class="secondary"/>
+<line x1="25.35" y1="105.45" x2="26.65" y2="104.14999999999999" class="secondary"/>
+<line x1="52.35" y1="105.45" x2="53.65" y2="104.14999999999999" class="secondary"/>
+<text x="39.5" y="103.45" class="note" text-anchor="middle">27 mm finish datum</text>
+<line x1="52.85" y1="104.8" x2="92.85" y2="104.8" class="secondary"/>
+<line x1="52.2" y1="105.45" x2="53.5" y2="104.14999999999999" class="secondary"/>
+<line x1="92.19999999999999" y1="105.45" x2="93.5" y2="104.14999999999999" class="secondary"/>
+<text x="72.85" y="103.45" class="note" text-anchor="middle">40 mm roomward draw</text>
+<line x1="37" y1="59" x2="100" y2="59" class="secondary"/>
+<text x="102" y="59.8" class="note" text-anchor="start">Hatched: reserved rail and fitting</text>
+<text x="102" y="63.8" class="note" text-anchor="start">space; no seat profile or anchor.</text>
+<text x="102" y="71.8" class="note" text-anchor="start">Remove local stop before lifting.</text>
+<text x="102" y="75.8" class="note" text-anchor="start">Its shape and tool access are unknown.</text>
+<text x="102" y="85.8" class="note" text-anchor="start">Solid: installed; dashed: 10 mm lift</text>
+<text x="102" y="89.8" class="note" text-anchor="start">and lift plus 40 mm roomward draw.</text>
+<text x="24" y="112" class="note" text-anchor="start">Two independent hard lands are intended. Their geometry, capacity and one-land failure remain unqualified.</text>
+<line x1="24" y1="118" x2="153" y2="118" class="secondary"/>
+<text x="24" y="124" class="heading" text-anchor="start">B  South wall and service grille</text>
+<text x="153" y="124" class="note" text-anchor="end">South elevation crop 1:40</text>
+<rect x="24.000000" y="129.000000" width="55.000000" height="57.000000" class="secondary" fill="white"/>
+<rect x="27.525000" y="166.500000" width="5.187500" height="18.212500" class="profile" fill="#d8d2c6"/>
+<rect x="64.662500" y="130.885500" width="10.925000" height="13.275000" class="profile" fill="url(#reserve)"/>
+<line x1="32.7125" y1="165.875" x2="32.7125" y2="190" class="secondary"/>
+<line x1="64.6625" y1="144.1605" x2="64.6625" y2="190" class="secondary"/>
+<line x1="32.7125" y1="190" x2="64.6625" y2="190" class="secondary"/>
+<line x1="32.0625" y1="190.65" x2="33.3625" y2="189.35" class="secondary"/>
+<line x1="64.01249999999999" y1="190.65" x2="65.3125" y2="189.35" class="secondary"/>
+<text x="48.6875" y="188.65" class="note" text-anchor="middle">1,278 mm in X only</text>
+<text x="85" y="139" class="note" text-anchor="start">G1 grille retained in its existing position.</text>
+<text x="85" y="143" class="note" text-anchor="start">Its local cover is independently supported.</text>
+<text x="85" y="147" class="note" text-anchor="start"></text>
+<text x="85" y="151" class="note" text-anchor="start">The cassette does not cross the grille’s X span.</text>
+<text x="85" y="155" class="note" text-anchor="start">That is not a pass for hand or tool reach,</text>
+<text x="85" y="159" class="note" text-anchor="start">grille servicing, loaded release or first rest.</text>
+<text x="85" y="163" class="note" text-anchor="start"></text>
+<text x="85" y="167" class="note" text-anchor="start">The face shown is 207.5 × 728.5 mm, approx. 1.03 kg.</text>
+<line x1="24" y1="194" x2="153" y2="194" class="secondary"/>
+<text x="24" y="202" class="heading" text-anchor="start">C  Same source, three pocket checks</text>
+<text x="24" y="209" class="note" text-anchor="start">Lift</text>
+<text x="48" y="209" class="note" text-anchor="start">Reserve after setting</text>
+<text x="91" y="209" class="note" text-anchor="start">Ordinary compiler result</text>
+<text x="24" y="215.0" class="note" text-anchor="start">10 mm</text>
+<text x="48" y="215.0" class="note" text-anchor="start">5 mm</text>
+<text x="91" y="215.0" class="note" text-anchor="start">Candidate envelope retained</text>
+<text x="24" y="219.5" class="note" text-anchor="start">12 mm</text>
+<text x="48" y="219.5" class="note" text-anchor="start">3 mm</text>
+<text x="91" y="219.5" class="note" text-anchor="start">Candidate envelope retained</text>
+<text x="24" y="224.0" class="note" text-anchor="start">16 mm</text>
+<text x="48" y="224.0" class="note" text-anchor="start">-1 mm</text>
+<text x="91" y="224.0" class="note" text-anchor="start">Drawing withheld</text>
+<line x1="24" y1="230" x2="153" y2="230" class="secondary"/>
+<text x="24" y="237" class="note" text-anchor="start">Fixed wainscot remains the simpler comparator. No product, fabrication or handling approval.</text>
+<text x="24" y="242" class="note" text-anchor="start">SW200 · low south cassette · source 6633220f · not the five-screw window-adjacent trial</text>
+</svg>
