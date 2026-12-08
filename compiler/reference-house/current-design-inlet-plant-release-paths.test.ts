@@ -25,6 +25,28 @@ test('each severed tee arm sees its own physical feed, not the union on an intac
   assert.deepEqual(feeds('ordinary-service','store-high-split','common-outlet-tee'),['incoming-branch','upper-cold-tree'])
   assert.deepEqual(feeds('ordinary-service','store-high-split','store-low-split'),['store-side'])
 })
+test('one parted tee socket connects the two retained arms but never backfeeds the detached end',()=>{
+  assert.equal(review.singlePartedTeeSocketTopology.stationId,review.stations.find(s=>s.role==='common-outlet-tee')!.id)
+  assert.equal(review.singlePartedTeeSocketTopology.physicalSocketLocationsQualified,false)
+  const parts=(mode:string)=>review.cases.find(c=>c.id===mode)!.singlePartedTeeSockets
+  const ends=(mode:string,arm:string)=>{
+    const p=parts(mode).find(p=>p.detachedArm===arm)!
+    assert.ok(p&&p.retainedTeeArms.length===2&&!p.retainedTeeArms.includes(p.detachedArm))
+    return [p.detachedEndPossibleFeeds,p.retainedTeeEndPossibleFeeds]
+  }
+  assert.deepEqual(ends('ordinary-service','valve-upper-face'),[['incoming-branch'],['store-side','upper-cold-tree']])
+  assert.deepEqual(ends('ordinary-service','store-high-split'),[['store-side'],['incoming-branch','upper-cold-tree']])
+  assert.deepEqual(ends('ordinary-service','cold-tree-interface'),[['upper-cold-tree'],['incoming-branch','store-side']])
+  assert.deepEqual(ends('both-cuts-charged-downstream','valve-upper-face'),[[],['store-side','upper-cold-tree']])
+  assert.deepEqual(ends('both-cuts-charged-downstream','store-high-split'),[['store-side'],['upper-cold-tree']])
+  assert.deepEqual(ends('both-cuts-store-drained-tree-unproved','store-high-split'),[[],['upper-cold-tree']])
+  assert.deepEqual(parts('both-unknown'),parts('ordinary-service'))
+  for(const c of review.cases) for(const part of c.singlePartedTeeSockets)
+    assert.ok(part.detachedEndPossibleFeeds.every(feed=>!part.retainedTeeEndPossibleFeeds.includes(feed)))
+  assert.ok(parts('cold-maintenance-verified-boundaries').every(p=>!p.detachedEndPossibleFeeds.length&&!p.retainedTeeEndPossibleFeeds.length))
+  assert.equal(review.actualReleaseRateLmin,null);assert.equal(review.actualDrainableLitres,null)
+  assert.equal(review.workAuthorised,false);assert.equal(review.installedQualification,false)
+})
 test('shut seat, actual lower/upper flange and verified energy removal are separate',()=>{
   assert.deepEqual(feeds('indoor-only','valve-lower-face','source-inner-cut'),['incoming-branch'])
   assert.deepEqual(feeds('indoor-only','valve-lower-face','valve-upper-face'),[])
