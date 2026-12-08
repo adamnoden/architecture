@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
   "generation": 7,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick parted-tee joined integrator 20261208"
   },
   "claimedAt": "2026-12-08T10:09:13.033Z",
-  "heartbeatAt": "2026-12-08T10:09:13.033Z",
-  "expiresAt": "2026-12-08T12:39:13.033Z",
+  "heartbeatAt": "2026-12-08T12:12:32.426Z",
+  "expiresAt": "2026-12-08T12:12:32.426Z",
   "checkpoint": {
     "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
     "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
@@ -38,5 +38,7 @@
       "next": "Keep this bounded plate draft pending exact hosted and IAS/PLT evidence review; no lifecycle closure. Actual seat, stop, anchors and loaded hand-tool/service/first-rest geometry remain separate.",
       "blocker": "Digital hardware and loaded servicing/first-rest evidence still absent, no adopted detail."
     }
-  }
+  },
+  "releasedAt": "2026-12-08T12:12:32.426Z",
+  "releaseReason": "handoff"
 }
