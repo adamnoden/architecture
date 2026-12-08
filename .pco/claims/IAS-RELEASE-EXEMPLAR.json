@@ -1,43 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 6,
-  "state": "released",
-  "leaseId": "a20c6b10-72d0-4904-a32b-a97b15ebce03",
+  "generation": 7,
+  "state": "claimed",
+  "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick IAS SW200 detail_writer 2026-12-08"
+    "label": "Wick parted-tee joined integrator 20261208"
   },
-  "claimedAt": "2026-12-08T09:14:30.340Z",
-  "heartbeatAt": "2026-12-08T09:18:47.395Z",
-  "expiresAt": "2026-12-08T09:18:47.395Z",
-  "branch": "work/wick-ias-sw200-seat-stop-20261208",
+  "claimedAt": "2026-12-08T10:09:13.033Z",
+  "heartbeatAt": "2026-12-08T10:09:13.033Z",
+  "expiresAt": "2026-12-08T12:39:13.033Z",
+  "checkpoint": {
+    "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+    "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
+  },
+  "branch": "work/wick-had-single-tee-joined-20261208",
+  "note": "Owner-directed #1677 and joined #1697 continuation: existing Study saved request and two unchanged-output drawing provenance receipts only.",
   "predecessor": {
-    "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
-    "generation": 5,
-    "branch": "work/wick-str-rear-east-20261207",
-    "pr": 1697,
+    "leaseId": "a20c6b10-72d0-4904-a32b-a97b15ebce03",
+    "generation": 6,
+    "branch": "work/wick-ias-sw200-seat-stop-20261208",
+    "pr": 1707,
     "checkpoint": {
-      "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
-      "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
+      "evidence": "Draft #1707 exact a7052bbc/tree f3483b7f on 6633220f; three detail-only paths; exact ordinary 10/12/16 SW200 replay, deterministic B5 and local repository integrity passed.",
+      "next": "Keep this bounded plate draft pending exact hosted and IAS/PLT evidence review; no lifecycle closure. Actual seat, stop, anchors and loaded hand-tool/service/first-rest geometry remain separate.",
+      "blocker": "Digital hardware and loaded servicing/first-rest evidence still absent, no adopted detail."
     }
   },
   "recoverySource": {
-    "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
-    "generation": 5,
-    "branch": "work/wick-str-rear-east-20261207",
-    "pr": 1697,
+    "leaseId": "a20c6b10-72d0-4904-a32b-a97b15ebce03",
+    "generation": 6,
+    "branch": "work/wick-ias-sw200-seat-stop-20261208",
+    "pr": 1707,
     "checkpoint": {
-      "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
-      "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
+      "evidence": "Draft #1707 exact a7052bbc/tree f3483b7f on 6633220f; three detail-only paths; exact ordinary 10/12/16 SW200 replay, deterministic B5 and local repository integrity passed.",
+      "next": "Keep this bounded plate draft pending exact hosted and IAS/PLT evidence review; no lifecycle closure. Actual seat, stop, anchors and loaded hand-tool/service/first-rest geometry remain separate.",
+      "blocker": "Digital hardware and loaded servicing/first-rest evidence still absent, no adopted detail."
     }
-  },
-  "pr": 1707,
-  "checkpoint": {
-    "evidence": "Draft #1707 exact a7052bbc/tree f3483b7f on 6633220f; three detail-only paths; exact ordinary 10/12/16 SW200 replay, deterministic B5 and local repository integrity passed.",
-    "next": "Keep this bounded plate draft pending exact hosted and IAS/PLT evidence review; no lifecycle closure. Actual seat, stop, anchors and loaded hand-tool/service/first-rest geometry remain separate.",
-    "blocker": "Digital hardware and loaded servicing/first-rest evidence still absent, no adopted detail."
-  },
-  "releasedAt": "2026-12-08T09:18:47.395Z",
-  "releaseReason": "handoff"
+  }
 }
