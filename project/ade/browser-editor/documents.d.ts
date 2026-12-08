@@ -5,3 +5,8 @@ declare module 'virtual:ade-editor-documents' {
   }
   export default documents
 }
+
+declare module 'virtual:ade-door-document' {
+  const document: import('../../../compiler/reference-house/current-design/snapshot.js').DesignSnapshot
+  export default document
+}
