@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 89,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "9a518d1b-3510-4db2-bd98-9210c3304719",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick parted-tee joined integrator 20261208"
   },
   "claimedAt": "2026-12-08T10:07:35.555Z",
-  "heartbeatAt": "2026-12-08T10:07:35.555Z",
-  "expiresAt": "2026-12-08T12:37:35.555Z",
+  "heartbeatAt": "2026-12-08T12:11:16.344Z",
+  "expiresAt": "2026-12-08T12:11:16.344Z",
   "checkpoint": {
     "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
     "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
@@ -31,5 +31,7 @@
       "evidence": "Exact #1699 recovery into draft #1700 received from generation 86 handoff: code head 16e404c480e369dfdc9349fe9e5da7b394c8cf11; accepted main 9cffc5ed1c9d172758cdc3f006960263bc8bad89. Scope is test-local batch performance, not lifecycle closure.",
       "next": "Verify independence and adverse replays. Refresh live lease declaration and exact hosted preflight event, then guarded merge only after all gates."
     }
-  }
+  },
+  "releasedAt": "2026-12-08T12:11:16.344Z",
+  "releaseReason": "handoff"
 }
