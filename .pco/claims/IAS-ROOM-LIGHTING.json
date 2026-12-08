@@ -9,8 +9,8 @@
     "label": "Wick first-lighting service-face 20261208"
   },
   "claimedAt": "2026-12-08T09:12:04.151Z",
-  "heartbeatAt": "2026-12-08T09:12:04.151Z",
-  "expiresAt": "2026-12-08T09:57:04.151Z",
+  "heartbeatAt": "2026-12-08T09:23:21.804Z",
+  "expiresAt": "2026-12-08T10:08:21.804Z",
   "branch": "work/wick-ias-lighting-service-face-20261208",
   "predecessor": {
     "leaseId": "33d96233-2836-4ad1-b6cb-5aeb76a8b2ac",
@@ -31,5 +31,11 @@
       "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
       "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
     }
+  },
+  "pr": 1708,
+  "checkpoint": {
+    "evidence": "Draft #1708 exact head 2c1f24b2, tree 1b8e3f70; four saved-stage local cases and exact CLI input parity; retained platform fails first contact by at least 31.51 mm.",
+    "next": "Verify ordinary CLI result parity and review four IAS-owned evidence/docs. Keep unadopted; no service, supported first rest or installation release.",
+    "blocker": "No reachable mouth/service station, fitted joint or independently supported first rest."
   }
 }
