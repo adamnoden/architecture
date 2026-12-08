@@ -9,8 +9,8 @@
     "label": "HAD Family frontage and shower route 20261208"
   },
   "claimedAt": "2026-12-08T16:17:33.537Z",
-  "heartbeatAt": "2026-12-08T16:17:33.537Z",
-  "expiresAt": "2026-12-08T17:02:33.537Z",
+  "heartbeatAt": "2026-12-08T16:23:14.582Z",
+  "expiresAt": "2026-12-08T17:08:14.582Z",
   "branch": "work/had-shower-family-frontage-20261208",
   "predecessor": {
     "leaseId": "60565417-f97b-4729-9a0b-816b5d7fd5f4",
@@ -33,5 +33,10 @@
       "next": "Review one joined Family service frontage/accessible extract before one occupied same-datum door/receiver/drop section; reject this A if service and room access cannot survive. Independent external branch joint and real supported withdrawal remain holds; do not merge this draft.",
       "blocker": "Retained full-size Family platform impossible in shared room; proposed separate duct unproved, retained soil crosses nominal bath transfer, and real outside joint and captured exchange unproved."
     }
+  },
+  "pr": 1714,
+  "checkpoint": {
+    "evidence": "PR #1714 exact 19051a03/tree da1d4ebb. Two source-bound files reject #1705 Annex A; 426.5/476.5 for retained cabinet and 593.5 best around lone riser. Original shaft exchange and new screen replayed.",
+    "next": "Independently review exact frontage witness, observe hosted checks, run fresh publication preflight, integrate bounded evidence under the open HAD comparison."
   }
 }
