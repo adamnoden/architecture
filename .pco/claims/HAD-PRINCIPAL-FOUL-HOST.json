@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "a584204c-6799-457c-b2ff-133a499af816",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick HAD negative evidence integration 20261208"
   },
   "claimedAt": "2026-12-08T18:33:31.665Z",
-  "heartbeatAt": "2026-12-08T18:33:31.665Z",
-  "expiresAt": "2026-12-08T21:33:31.665Z",
+  "heartbeatAt": "2026-12-08T20:42:53.608Z",
+  "expiresAt": "2026-12-08T20:42:53.608Z",
   "checkpoint": {
     "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
     "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
@@ -37,5 +37,7 @@
       "next": "Next assigned HAD coordinator reacquires lease, checks main after #1712 handoff/registration, updates lease declaration and reruns necessary exact-head CI/preflight, then integrates evidence only and retains node READY.",
       "blocker": "Main sequencing held for #1712 handoff and registration; whole-repository and publication preflight gates outstanding at handoff."
     }
-  }
+  },
+  "releasedAt": "2026-12-08T20:42:53.608Z",
+  "releaseReason": "handoff"
 }
