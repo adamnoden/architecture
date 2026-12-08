@@ -9,8 +9,8 @@
     "label": "Release Study evidence 20261208"
   },
   "claimedAt": "2026-12-08T16:20:18.127Z",
-  "heartbeatAt": "2026-12-08T16:47:32.258Z",
-  "expiresAt": "2026-12-08T17:32:32.258Z",
+  "heartbeatAt": "2026-12-08T16:58:15.207Z",
+  "expiresAt": "2026-12-08T17:43:15.207Z",
   "branch": "work/ias-release-evidence-20261208",
   "predecessor": {
     "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
@@ -32,7 +32,7 @@
   },
   "pr": 1713,
   "checkpoint": {
-    "evidence": "PR #1713 cba77788/tree04d99780; label correction only, exact non-text geometry unchanged; corrected B5 PDF11068dcd inspected",
-    "next": "Inspect new exact-head CI; hold integration for coordinator sequence; verifier updates same savedPDF"
+    "evidence": "PR #1713 cba77788/tree04d99780; corrected scope independently reviewed; same savedPDFversion1 readback exact; all5newheadCIjobs running",
+    "next": "Inspect exacthead run48110209405; keep candidate frozen; coordinate main ancestry before fresh publication preflight"
   }
 }
