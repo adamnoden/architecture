@@ -1,44 +1,33 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 7,
-  "state": "released",
-  "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
+  "generation": 8,
+  "state": "claimed",
+  "leaseId": "75eb2c9c-7076-4a81-8928-8635a2ddd198",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick parted-tee joined integrator 20261208"
+    "label": "Release Study evidence 20261208"
   },
-  "claimedAt": "2026-12-08T10:09:13.033Z",
-  "heartbeatAt": "2026-12-08T12:12:32.426Z",
-  "expiresAt": "2026-12-08T12:12:32.426Z",
-  "checkpoint": {
-    "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-    "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
-  },
-  "branch": "work/wick-had-single-tee-joined-20261208",
-  "note": "Owner-directed #1677 and joined #1697 continuation: existing Study saved request and two unchanged-output drawing provenance receipts only.",
+  "claimedAt": "2026-12-08T16:20:18.127Z",
+  "heartbeatAt": "2026-12-08T16:20:18.127Z",
+  "expiresAt": "2026-12-08T17:05:18.127Z",
+  "branch": "work/ias-release-evidence-20261208",
   "predecessor": {
-    "leaseId": "a20c6b10-72d0-4904-a32b-a97b15ebce03",
-    "generation": 6,
-    "branch": "work/wick-ias-sw200-seat-stop-20261208",
-    "pr": 1707,
+    "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
+    "generation": 7,
+    "branch": "work/wick-had-single-tee-joined-20261208",
     "checkpoint": {
-      "evidence": "Draft #1707 exact a7052bbc/tree f3483b7f on 6633220f; three detail-only paths; exact ordinary 10/12/16 SW200 replay, deterministic B5 and local repository integrity passed.",
-      "next": "Keep this bounded plate draft pending exact hosted and IAS/PLT evidence review; no lifecycle closure. Actual seat, stop, anchors and loaded hand-tool/service/first-rest geometry remain separate.",
-      "blocker": "Digital hardware and loaded servicing/first-rest evidence still absent, no adopted detail."
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
   },
   "recoverySource": {
-    "leaseId": "a20c6b10-72d0-4904-a32b-a97b15ebce03",
-    "generation": 6,
-    "branch": "work/wick-ias-sw200-seat-stop-20261208",
-    "pr": 1707,
+    "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
+    "generation": 7,
+    "branch": "work/wick-had-single-tee-joined-20261208",
     "checkpoint": {
-      "evidence": "Draft #1707 exact a7052bbc/tree f3483b7f on 6633220f; three detail-only paths; exact ordinary 10/12/16 SW200 replay, deterministic B5 and local repository integrity passed.",
-      "next": "Keep this bounded plate draft pending exact hosted and IAS/PLT evidence review; no lifecycle closure. Actual seat, stop, anchors and loaded hand-tool/service/first-rest geometry remain separate.",
-      "blocker": "Digital hardware and loaded servicing/first-rest evidence still absent, no adopted detail."
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
-  },
-  "releasedAt": "2026-12-08T12:12:32.426Z",
-  "releaseReason": "handoff"
+  }
 }
