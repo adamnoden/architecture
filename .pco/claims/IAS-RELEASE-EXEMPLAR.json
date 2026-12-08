@@ -9,8 +9,8 @@
     "label": "Wick IAS SW200 detail_writer 2026-12-08"
   },
   "claimedAt": "2026-12-08T09:14:30.340Z",
-  "heartbeatAt": "2026-12-08T09:14:30.340Z",
-  "expiresAt": "2026-12-08T10:14:30.340Z",
+  "heartbeatAt": "2026-12-08T09:17:05.604Z",
+  "expiresAt": "2026-12-08T10:17:05.604Z",
   "branch": "work/wick-ias-sw200-seat-stop-20261208",
   "predecessor": {
     "leaseId": "eb6abae3-d047-47bf-984b-6242f52b5e1e",
@@ -31,5 +31,11 @@
       "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
       "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
     }
+  },
+  "pr": 1707,
+  "checkpoint": {
+    "evidence": "Draft #1707 exact a7052bbc/tree f3483b7f on 6633220f; three detail-only paths; exact ordinary 10/12/16 SW200 replay, deterministic B5 and local repository integrity passed.",
+    "next": "Keep this bounded plate draft pending exact hosted and IAS/PLT evidence review; no lifecycle closure. Actual seat, stop, anchors and loaded hand-tool/service/first-rest geometry remain separate.",
+    "blocker": "Digital hardware and loaded servicing/first-rest evidence still absent, no adopted detail."
   }
 }
