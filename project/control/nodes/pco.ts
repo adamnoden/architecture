@@ -2,6 +2,13 @@ import { defineNodes } from '../types.js'
 
 export const pcoNodes = defineNodes([
   {
+    id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
+    title: 'Register the two bounded ordinary release-surface packets',
+    dependencies: [], lifecycle: 'complete',
+    agentDispatch: { mode: 'manual', reason: 'Exceptional registry-only bootstrap; no feature authorisation, deployment or design acceptance.' },
+    closeoutEvidence: ['project/pco/release-surfaces-registration.md']
+  },
+  {
     id: 'PCO-PRINCIPAL-FOUL-HOST', owners: ['PCO'],
     title: 'Register the owner-directed principal shower waste-host comparison',
     dependencies: ['PCO-PRESITE-EDITION'], lifecycle: 'complete',
