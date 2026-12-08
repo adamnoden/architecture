@@ -10,11 +10,16 @@ const root = resolve('.vitepress/dist')
 const output = resolve('node_modules/.cache/ovids-house/homepage-proof')
 assert.ok(existsSync(resolve(root, 'index.html')), 'Build the website before browser review')
 mkdirSync(output, { recursive: true })
+const workingEditionPath = '/architecture/ovids-house.pdf'
+const readPdfLink = '.home-actions ::-p-aria([name="Read the PDF"][role="link"])'
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.ico': 'image/x-icon' }
 const server = createServer((request, response) => {
   try {
     const pathname = decodeURIComponent(new URL(request.url ?? '/', 'http://localhost').pathname)
     if (!pathname.startsWith('/architecture/')) { response.writeHead(404).end(); return }
+    // The homepage smoke runs before CI builds the PDFs. Verify the browser’s
+    // request to this exact path without generating or serving a PDF here.
+    if (pathname === workingEditionPath) { response.writeHead(204).end(); return }
     let path = resolve(root, pathname.slice('/architecture/'.length))
     if (path !== root && !path.startsWith(root + sep)) { response.writeHead(404).end(); return }
     // Clean page URLs can coexist with an asset directory of the same name.
@@ -76,7 +81,8 @@ try {
     assert.equal(result.wordLines, 1, `Heading word wraps at ${width}px`)
     assert.ok(result.scrollWidth <= result.clientWidth, `Horizontal overflow at ${width}px`)
     assert.ok(result.imageLoaded)
-    assert.deepEqual(result.actions.map((a) => a.href), ['/architecture/reference-house/', '/architecture/manuscript/preface'])
+    assert.deepEqual(result.actions.map((a) => a.href), ['/architecture/reference-house/', workingEditionPath])
+    assert.equal(await page.$eval(readPdfLink, (a) => a.getAttribute('href')), workingEditionPath)
     assert.ok(result.actions.every((a) => a.height >= 44 && a.bottom <= height), `Primary links must remain usable above the fold at ${width}px`)
     assert.match(result.copy, /unbuilt design study/)
     assert.doesNotMatch(result.copy, /Project map|Build and verification|What is authoritative|current project brief excludes flat roofs/)
@@ -92,7 +98,18 @@ try {
   await clickText('.home-actions a', 'Explore the house')
   await expectPath('reference-house/')
   await page.goto(base, { waitUntil: 'networkidle0' })
-  await clickText('.home-actions a', 'Read the book')
+  await page.keyboard.press('Tab')
+  const pdfLink = await page.waitForSelector(readPdfLink, { visible: true })
+  await pdfLink.focus()
+  assert.ok(await pdfLink.evaluate((a) => a === document.activeElement && getComputedStyle(a).outlineStyle !== 'none'))
+  const pdfNavigation = page.waitForResponse((response) =>
+    response.url() === new URL(workingEditionPath, base).href &&
+    response.request().method() === 'GET' && response.request().isNavigationRequest())
+  await page.keyboard.press('Enter')
+  assert.equal((await pdfNavigation).status(), 204)
+  await pdfLink.dispose()
+  await page.goto(base, { waitUntil: 'networkidle0' })
+  await clickText('.VPNavBarMenu a', 'Read')
   await expectPath('manuscript/preface')
   await page.goto(base, { waitUntil: 'networkidle0' })
   await clickText('.home-utility a', 'Repository guide')
@@ -129,7 +146,7 @@ try {
   assert.match(await page.$eval('.vp-doc', (e) => e.innerText), /Ovid’s House explores/)
   assert.deepEqual(report.errors, [], 'Browser JavaScript errors')
   report.result = 'PASS'
-  report.navigation = 'Both primary links, repository round-trip/reload, reading-guide return, desktop and mobile menus, keyboard focus and no-JavaScript entry verified.'
+  report.navigation = 'Primary links (including the keyboard PDF request), header Read to HTML Preface, repository round-trip/reload, reading-guide return, desktop and mobile menus, keyboard focus and no-JavaScript entry verified.'
   console.log('Homepage browser review passed: six viewport/theme cases and reader navigation.')
 } catch (error) {
   report.result = 'FAIL'

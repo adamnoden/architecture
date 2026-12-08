@@ -23,7 +23,7 @@ Ovid’s House explores how a home can endure while the things inside it change.
 
 <div class="home-actions">
 
-[Explore the house](docs/reference-house/) [Read the book](docs/manuscript/preface.md)
+[Explore the house](docs/reference-house/) [Read the PDF](/ovids-house.pdf)
 
 </div>
 </div>
