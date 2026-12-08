@@ -9,11 +9,12 @@
     "label": "Wick HAD whole-layout comparison 20261208"
   },
   "claimedAt": "2026-12-08T08:13:33.286Z",
-  "heartbeatAt": "2026-12-08T08:13:33.286Z",
-  "expiresAt": "2026-12-08T10:13:33.286Z",
+  "heartbeatAt": "2026-12-08T08:18:06.073Z",
+  "expiresAt": "2026-12-08T09:18:06.073Z",
   "checkpoint": {
-    "evidence": "Actual main6633220f, new private-shower annex over dry Plant versus full-width water-route shift; pinned initial plan, section, gravity and continuous access witnesses runnable.",
-    "next": "Package separate scope for review; prove or reject Family air/extract maintenance host without moving accepted sources. No unearned generality."
+    "evidence": "Draft #1705 exact head 936fc0ea/tree db2dbda2 on main 6633220f; pinned occupied-RC plan and section, A over existing dry Plant versus rejected same-width passage shift, Family ventilation and STR independent adverse. Local replay and source control pass; hosted pending.",
+    "next": "Review one joined Family service frontage/accessible extract before one occupied same-datum door/receiver/drop section; reject this A if service and room access cannot survive. Independent external branch joint and real supported withdrawal remain holds; do not merge this draft.",
+    "blocker": "Retained full-size Family platform impossible in shared room; proposed separate duct unproved, retained soil crosses nominal bath transfer, and real outside joint and captured exchange unproved."
   },
   "branch": "work/wick-had-dry-plant-layout-20261208",
   "note": "Root direct assignment: separate non-adoptive whole-layout A/B on fresh branch. Preserve #1702 and Stair. No selected geometry, lifecycle change or dispatcher pause.",
@@ -38,5 +39,6 @@
       "next": "HAD/MAT/IAS geometry-domain review: author real lower face, dry independently supported release and full captured withdrawal without moving buffer; use plan-only (10550,4650) seed or reject. Do not merge the draft under this assignment.",
       "blocker": "Current direct operation rejected; actual E01 support, connector, access and release unproved. Upper outlet section and enclosed source-drop alternative independently held."
     }
-  }
+  },
+  "pr": 1705
 }
