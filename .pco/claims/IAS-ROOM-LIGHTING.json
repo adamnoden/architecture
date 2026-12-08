@@ -9,8 +9,8 @@
     "label": "Wick first-lighting service-face 20261208"
   },
   "claimedAt": "2026-12-08T09:12:04.151Z",
-  "heartbeatAt": "2026-12-08T09:23:21.804Z",
-  "expiresAt": "2026-12-08T10:08:21.804Z",
+  "heartbeatAt": "2026-12-08T09:33:11.327Z",
+  "expiresAt": "2026-12-08T10:18:11.327Z",
   "branch": "work/wick-ias-lighting-service-face-20261208",
   "predecessor": {
     "leaseId": "33d96233-2836-4ad1-b6cb-5aeb76a8b2ac",
@@ -34,8 +34,8 @@
   },
   "pr": 1708,
   "checkpoint": {
-    "evidence": "Draft #1708 exact head 2c1f24b2, tree 1b8e3f70; four saved-stage local cases and exact CLI input parity; retained platform fails first contact by at least 31.51 mm.",
-    "next": "Verify ordinary CLI result parity and review four IAS-owned evidence/docs. Keep unadopted; no service, supported first rest or installation release.",
-    "blocker": "No reachable mouth/service station, fitted joint or independently supported first rest."
+    "evidence": "Draft #1708 exact corrected head 47e28509/tree 6025b58f; four ordinary focused cases match complete direct receipts, no lost binding; retained mouth is at least 31.51 mm beyond the fixed platform reach.",
+    "next": "Evidence review only. Keep draft and no adoption; any later operation requires fitted joint, actual cap/gland, reachable access and independently supported dry first rest.",
+    "blocker": "No admitted maintainable operation or physical/owner qualification."
   }
 }
