@@ -23,7 +23,7 @@ Reuse the historical four H12 bars per face, 161 mm effective depth and C30/S500
 
 ## A fabricated head below the slab
 
-**Prefer the separate steel head for the next detailed comparison.** It avoids adding bars through the congested east slab edge, leaves the known RC plate intact and can be installed before casting the floor. Test a real hot-finished SHS 150 × 150 × 8 as a reference size. SCI P363 gives 35.1 kg/m and an elastic section modulus of 199 cm³. No stock reservation or grade acceptance follows from the catalogue. [SCI P363, hot-finished SHS dimensions and properties, PDF p. 86](https://www.steelconstruction.info/images/b/b7/SCI_P363.pdf#page=86)
+**Take a separate steel head into the two-level comparison below.** It avoids adding bars through the congested east slab edge, leaves the known RC plate intact and can be installed before casting the floor. Test a real hot-finished SHS 150 × 150 × 8 as a reference size. SCI P363 gives 35.1 kg/m and an elastic section modulus of 199 cm³. No stock reservation or grade acceptance follows from the catalogue. [SCI P363, hot-finished SHS dimensions and properties, PDF p. 86](https://www.steelconstruction.info/images/b/b7/SCI_P363.pdf#page=86)
 
 Place the 1,500 mm tube at Y8215–8365, across the same clear cut and 300 mm seats. **Both proposed masonry heads finish at Z3000.** Each has a trial 10 mm bearing bed, followed by the tube at Z3010–3160 and a trial 10 mm slab-contact bed to the RC soffit at Z3170. Lower the two actual jamb heads locally by 170 mm for this alternative. Existing modeled contact at Z3170 cannot also be credited in those pockets. The steel underside is 85 mm above the inherited cable centre; the complete tray and assembly are unknown on that line. The indoor cable alternative below avoids the lintel entirely.
 
@@ -44,7 +44,51 @@ The existing RC plate does contain recoverable signed shear and moment fields. R
 
 The south/north cut coordinates are Y8181.5/8398.5. Both use positive Y as the section normal. The reproducer also reports the short west/east cuts. Physical plate-energy closure is within 8 × 10⁻¹³ in both recovered controls. These are cuts in an intact plate model with **neither proposed head present**. No summation of the cuts supplies an end reaction for a member absent from that model.
 
-The minimum next model change is local. Author the section and two bearing/contact patches of the upper head above the actual slider/packet, its supported masonry inventory and any roof action actually terminating there. Map its end forces and moments through the two upper jambs onto the RC plate; the east edge of the upper opening at X10800 lies inside the lower cut. Add the lower steel head and finite slab-to-steel contact along the cut; replace the old wall-head contacts over both 300 mm pockets with the proposed bed–tube–bed path. Then recover both end wrenches and reopen contact, eccentricity and anchorage under the same loads. This is pre-site structural design work.
+## Two straight plates over the staggered openings
+
+**Carry the 215 × 30 mm upper plate and a 215 × 60 mm lower plate into the pre-site section. Reject the bare 150 mm tube as an unrestrained lower bearing for the one-sided floor case.** Two flat plates span in the wall thickness, without a ring, tie, closed tube or welded spreader. The lower plate is heavier but provides a flat, full-core bearing face and raises its soffit by 90 mm. This is the preferred arrangement for development; its contact and restraint are still design work. Run `node --import tsx project/str/studies/pantry-floor-cuts.mjs --heads` for the disjoint stock, two-level forces and comparison cases.
+
+![Same-datum section through the upper slider head, occupied RC floor, lower opening and both finite jambs](studies/pantry-head-section.svg)
+
+| Detail | Upper head | Lower head |
+|---|---|---|
+| Steel and opening X (mm) | 9600–11100 over 9900–10800 | 10150–11575 over 10450–11350 |
+| West / east seat length (mm) | 300 / 300 | 300 / 225 |
+| Trial reaction axes X (mm) | 9750 / 10950 | 10300 / 11462.5 |
+| Two jamb tops, steel underside / top (Z mm) | 6170, 6180 / 6210 | 3090, 3100 / 3160 |
+| Supported stock | 10 mm top bed to Z6220, 320 mm masonry to Z6540 | 10 mm top bed to RC soffit Z3170 |
+
+The upper underside leaves 50 mm over the required Z6130 intrados for the finished head and setting tolerance. Both plates have 10 mm bedding below their ends. Use 78.5 kN/m³ for steel, the source's 20 kN/m³ for masonry, and an explicit 22 kN/m³ trial for the bed stock. The upper plate, new masonry and beds weigh 2.923 kN. Pocketing removes 0.955 kN of counted upper core, for a **net 1.968 kN** above the previous clear-core inventory. The lower solid plate alone weighs 1.443 kN versus 0.491 kN for the same-length tube. Its net addition with beds and removed jamb stock is 1.355 kN at the same trial densities. Keep the 900 mm lower opening clear to the exposed head zone; no unsecured masonry panel hangs above the retired doorway. These totals exclude finishes, track brackets and protection.
+
+The boundary-ring roof has no native seat on the upper plate. The separate [ceiling load budget](studies/current-house-head-actions.py) is different. Here the shorter ground-plan spans of the upper ceiling are north–south, 1790 mm to the south wall and 3377.5 mm to the north wall. Under the source's 1.5 kPa allowance, half of each span gives **3.876 kN/m** at Y8290. This is an upper ceiling comparison, separate from first-floor soffit finishes and from the much heavier RC floor on the lower head. The historical ceiling allocator ignores the aperture and routes through the lower grid. Applying its allowance to the new upper head is a separate authored comparison.
+
+| Vertical reaction on the trial bed | West G / Q (kN) | East G / Q (kN) | West / east at 1.35 G + 1.5 Q (kN) |
+|---|---:|---:|---:|
+| Upper plate including its ceiling | 4.354 / 0 | 4.354 / 0 | 5.878 / 5.878 |
+| Lower plate including the upper east reaction, local upper stock and one-way floor | 14.507 / 2.484 | 21.348 / 2.329 | 23.311 / 32.312 |
+
+The upper west reaction projects onto the uncut west jamb. The upper east reaction and its 0.014 kN end-bed weight project at X10950 inside the lower opening; the lower ledger also carries 3.612 kN of retained upper core below that pocket. Beyond X11100 the unmodified source core is counted once. Each plate's reaction pair balances its vertical force and longitudinal first moment. Both are centric in Y for the basic vertical case. The sensitivity below tests where that assumption matters.
+
+The [slider comparison](../had/had-03-relocation-trial.md) identifies a kit with a 100 kg maximum leaf. Charging that entire mass where it enters at either extremity of the upper plate gives either end up to 7.368 kN ULS, including the loaded overhang. It gives lower ends up to 23.968 / 33.145 kN ULS. The upper plate has a positive-moment bound of 1.808 kNm, 56.1 MPa elastic bending stress and a 1.89 mm simple-span deflection comparison at an assumed steel modulus of 210 GPa. The 100 kg is an adverse mass sensitivity, not a selected leaf. At the outer face of the modeled closed leaf, 184 mm north of the wall axis, this test creates 0.244 kNm of factored torque. Applying it to the least-loaded upper end gives a nominal 0.196 MPa peak. The north-face track and brackets need their actual support coordinates and eccentric loads. Loads from track fixings outside the plate belong to their own supports.
+
+The nearest native roof-seat **axis** is X11667.5/Y8200. Its 100 mm upper column footprint starts at X11617.5, above the floor. It projects over 2,194 mm² of the original 300 mm east seat in plan, without physically intersecting the lower head. The 225 mm east seat ends 42.5 mm short of the projected column. Shortening the seat raises centric pressure and **does not remove roof action through the connected slab**. As a separate sensitivity, send the complete matched-control roof contact plus its column and pad weight to the east lower seat. The 10.721 kN downward force at the source location requires +0.965 kNm about X and +2.198 kNm about Y when moved to the shorter east seat centre. The free-top masonry stock excludes this roof column. This is a whole-action transfer test, not a prediction based on overlap or an envelope over all roof programmes. Even with the maximum slider case, concentrating the other lower gravity loads at midspan and charging that longitudinal couple gives a positive-moment bound of 18.80 kNm and 145.7 MPa elastic stress in the lower plate.
+
+**The bearing decision depends on roll.** Move the entire one-way floor action to the north edge of the 215 mm core. The total applied torque is 3.395 kNm. In the stated trial where each longitudinal floor reaction keeps its own transverse eccentricity, the bare 150 mm tube misses compression-only equilibrium at the west end with either east seat length. The full-width plate gives west/east end eccentricities of 75.2 / 50.8 mm and nominal rigid-bed peak pressures of **1.60 / 1.69 MPa**. Forcing all floor torque to the west end gives no compression-only equilibrium; forcing it all east gives about 39.6 MPa at the toe. Neither extreme is the claimed physical split. The pressure calculation uses the [existing compression-only contact method](../../compiler/reference-house/current-design/portal-bearing-kernel.ts). The native rear-east clear-core records explicitly leave the core material unqualified.
+
+For a checkable restraint demand, retain the all-floor-torque case at one end at a time. On the support, the vertical force is downward and the north-side floor load gives −3.395 kNm about X. A trial opposing force pair 150 mm apart in Y provides the following demand. No hole, bolt or tensile action in the masonry is assumed.
+
+| Demand using the full-width lower head | West-only torque | East-only torque |
+|---|---:|---:|
+| Vertical load at that bed | 23.311 kN | 32.312 kN |
+| Restraint moment beyond the mathematical compression footprint | >0.889 kNm | 0 kNm; high toe pressure |
+| Corresponding vertical force pair at 150 mm | >5.93 kN each | 0 kN |
+| Restraint to keep the bed within the full-width linear kernel | 2.560 kNm | 2.238 kNm |
+| Force pair at that criterion | 17.07 kN each | 14.92 kN each |
+| Remaining nominal peak pressure | 0.723 MPa | 1.336 MPa |
+
+The west geometric limit would put the compression resultant exactly at the footprint edge; a finite bearing needs more restraint. For the combined **east** sensitivity, transfer the complete roof-column action to the east seat and place all floor torque there. The simultaneous support action is Fz −43.033 kN, Mx −2.430 kNm and My +2.198 kNm. The nominal rectangular bed then gives a 5.15 MPa peak. This separate case retains both components of the original force transport; the separate bed-pressure peaks cannot be added.
+
+**Next local decision.** Insert the two heads with these revised jamb levels into the occupied RC plate model and delete the old Z3170 contact over the lower pockets. Give the upper track its real brackets, the slab-to-lower-plate bed its finite footprint, and each end its measured or specified contact law. Recover both end forces and moments with plausible variation of the two supports; then select a compressive bed or detail a positive anti-roll restraint and its masonry anchors. The upper slider/head must preserve the 320 mm service packet. The vertical calculation does not grant anchorage, lateral restraint or fire performance to either plate.
 
 ## The dry cooking-power route
 

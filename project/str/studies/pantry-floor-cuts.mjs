@@ -1,11 +1,14 @@
 /** Recover existing plate cuts from two authenticated, unchanged RC200 controls. */
 import { createHash } from 'node:crypto'
-import { readFileSync } from 'node:fs'
+import assert from 'node:assert/strict'
+import { readFileSync, writeFileSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { recoverFloorSectionCuts } from '../../../compiler/reference-house/current-design/structural-floor-cuts.ts'
 import { recoverFloorTransverseCuts, recoverFloorTransverseShear } from '../../../compiler/reference-house/current-design/structural-floor-transverse.ts'
 
+import { renderPantryHeadSection } from './pantry-head-section.mjs'
+import { evaluatePantryHeadTrial, pantryHeadTrial } from './pantry-head-transfer.mjs'
 const capture = new URL('./captures/current-positive-floor-full-captures-20261126', import.meta.url)
 const manifest = JSON.parse(readFileSync(fileURLToPath(capture) + '.manifest.json', 'utf8'))
 const occupied = readFileSync(new URL('../../had/studies/water-replan.json', import.meta.url))
@@ -36,6 +39,41 @@ for (const name of ['current200', 'matched200-G135-Q2-rho27']) {
     { maxBuffer: file.bytes + 1 })
   if (sha256(bytes) !== file.sha256) throw new Error('Changed captured solution: ' + name)
   const result = JSON.parse(bytes)
+  if (['--heads','--check-heads','--write-section','--check-section'].includes(process.argv[2])) {
+    if (name === 'matched200-G135-Q2-rho27') {
+      const service = JSON.parse(readFileSync(new URL('../../mat/studies/whole-house-service-baseline.json', import.meta.url)))
+      const { door } = JSON.parse(readFileSync(new URL('../../mat/studies/interiors-b-wetroom-assembly.json', import.meta.url)))
+      const fields = JSON.parse(readFileSync(new URL('./open-loggia-support.json', import.meta.url))).floor_fields
+      if (['--write-section','--check-section'].includes(process.argv[2])) {
+        const data = evaluatePantryHeadTrial(house, service, fields, result, pantryHeadTrial, door)
+        const graphic = renderPantryHeadSection(data)
+        const target = new URL('./pantry-head-section.svg', import.meta.url)
+        if (process.argv[2] === '--write-section') writeFileSync(target,graphic)
+        else assert.equal(graphic,readFileSync(target,'utf8'))
+        continue
+      }
+      if (process.argv.includes('--check-heads')) {
+        const run = settings => evaluatePantryHeadTrial(house, service, fields, result, settings, door)
+        const lead = run(pantryHeadTrial)
+        const thicker = run({ ...pantryHeadTrial, upperPlateThicknessMm: pantryHeadTrial.upperPlateThicknessMm + 5 })
+        assert(thicker.upperReactions[1].g > lead.upperReactions[1].g)
+        assert(thicker.lowerEnd[1].g > lead.lowerEnd[1].g)
+        assert.deepEqual(thicker.roofAtEast, lead.roofAtEast)
+        assert.throws(() => run({ ...pantryHeadTrial, headClearanceMm: 500 }), /finite wall height/)
+        assert.throws(() => evaluatePantryHeadTrial(house, { ...service, pipeCrossovers: [] }, fields, result, pantryHeadTrial, door), /Missing or ambiguous source/)
+        assert.equal(run({ ...pantryHeadTrial, lowerHead: 'tube' }).nominalSeatPressureTrials[0].floorAtCoreFace.converged, false)
+        assert.equal(lead.nominalSeatPressureTrials[0].floorAtCoreFace.converged, true)
+        assert.equal(lead.nominalSeatPressureTrials[0].allFloorTorqueOneEnd.converged, false)
+        console.log('Pantry head thickness propagates to both levels; roof control is unchanged; missing/unsupported inputs and adverse bearing cases reproduce.')
+        continue
+      }
+      for (const [lowerHead,eastSeat] of [['tube',300], ['tube',pantryHeadTrial.lowerEastSeatMm], ['plate',pantryHeadTrial.lowerEastSeatMm]]) {
+        const settings = { ...pantryHeadTrial, lowerHead, lowerEastSeatMm: eastSeat }
+        console.log(JSON.stringify({ eastSeatMm: eastSeat, ...evaluatePantryHeadTrial(house, service, fields, result, settings, door) }))
+      }
+    }
+    continue
+  }
   const field = recoverFloorTransverseShear(result.nativeVertical)
   const shear = recoverFloorTransverseCuts(field, cuts).cuts
   const bending = recoverFloorSectionCuts(result.plateBending, cuts).cuts
