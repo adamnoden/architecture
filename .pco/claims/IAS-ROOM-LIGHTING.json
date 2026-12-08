@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 25,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "db14c37d-5352-4c88-8372-fc650c338572",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick parted-tee joined integrator 20261208"
   },
   "claimedAt": "2026-12-08T10:10:09.428Z",
-  "heartbeatAt": "2026-12-08T10:10:09.428Z",
-  "expiresAt": "2026-12-08T12:40:09.428Z",
+  "heartbeatAt": "2026-12-08T12:13:09.098Z",
+  "expiresAt": "2026-12-08T12:13:09.098Z",
   "checkpoint": {
     "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
     "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
@@ -38,5 +38,7 @@
       "next": "Evidence review only. Keep draft and no adoption; any later operation requires fitted joint, actual cap/gland, reachable access and independently supported dry first rest.",
       "blocker": "No admitted maintainable operation or physical/owner qualification."
     }
-  }
+  },
+  "releasedAt": "2026-12-08T12:13:09.098Z",
+  "releaseReason": "handoff"
 }
