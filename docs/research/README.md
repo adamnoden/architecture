@@ -1,19 +1,10 @@
 # Research
 
-Research supports, qualifies or rejects propositions used elsewhere in Ovid’s House. It does not create doctrine merely by being detailed.
-
-The useful distinction throughout is between:
-
-- established professional or empirical knowledge;
-- evidence that supports a bounded architectural inference;
-- project judgement;
-- unresolved hypothesis.
+These studies examine questions raised by the design: where a roof can shed water safely, for instance, or how someone would reach a service behind a wall. Each distinguishes what is known from precedent or measurement, what the designer infers, and what remains to be tested.
 
 ## Transformation, persistence and precedent
 
 [Transformation, Persistence and Precedent](preface-precedents.md) develops the intellectual background to the project’s temporal argument: architectural pace layers and Open Building, repair and maintenance, Ovidian metamorphosis, Heraclitean continuity through change, persistence conditions, Ise Jingu, Nakagin Capsule Tower and several precedents for redrawing inherited relationships and interfaces.
-
-These sources clarify the argument; they do not create architectural requirements by themselves.
 
 ## Human factors and repose
 
@@ -56,8 +47,6 @@ They remain evidence and comparison material, not automatic Reference House sele
 ## Maintenance and external access
 
 [External Maintenance Access](external-maintenance-access.md) examines the spatial consequences of maintaining façades, roofs, rainwater goods and external plant with credible ordinary access methods. It treats approach, working position, temporary support, handling and replacement routes as architecture rather than assuming that a hatch or nominal reachability is proof of maintainability.
-
-Across all of these subjects, the controlling question is the same: **what does the evidence justify, and what does it not justify?**
 
 ## Roof systems
 

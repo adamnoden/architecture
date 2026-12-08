@@ -17,13 +17,13 @@ import { withBase } from 'vitepress'
 <div class="home-opening">
 <div class="home-intro">
 <p class="home-kicker">Ovid’s House</p>
-<h1>Permanence<br>without stasis.</h1>
+<h1 id="a-house-worth-keeping" tabindex="-1">Permanence<br>without stasis.</h1>
 
-Ovid’s House explores how a home can endure while the things inside it change. The aim is to make maintenance, repair and renewal part of the architecture, so that replacing a pipe or a window need not mean damaging the building around it.
+<p id="finding-a-leak" tabindex="-1">Ovid’s House explores how a home can endure while the things inside it change. The aim is to make maintenance, repair and renewal part of the architecture, so that replacing a pipe or a window need not mean damaging the building around it.</p>
 
 <div class="home-actions">
 
-[Explore the house](docs/reference-house/) [Read the book](docs/manuscript/preface.md)
+[Explore the house](docs/reference-house/) [Read the PDF](/ovids-house.pdf)
 
 </div>
 </div>
@@ -38,18 +38,8 @@ Ovid’s House explores how a home can endure while the things inside it change.
 </figure>
 </div>
 
-<section class="home-note" id="a-house-worth-keeping" aria-labelledby="finding-a-leak">
+<nav class="home-utility" aria-label="Reading guide">
 
-<h2 id="finding-a-leak" tabindex="-1" aria-label="Finding a leak">Finding a leak <a class="header-anchor" href="#finding-a-leak" aria-label="Permalink to &quot;Finding a leak&quot;">&#8203;</a></h2>
-
-Before boxing in a pipe joint, ask where a leak would show and how someone could shut off the water. If the joint can sit in an accessible cupboard, there may be no reason to make the wall removable.
-
-[The governing principles](docs/manuscript/governing-principles.md) · [Research and evidence](docs/research/)
-
-</section>
-
-<nav class="home-utility" aria-label="Reading and repository guides">
-
-[Reading guide](docs/reading-guide.md) · [Repository guide](README.md)
+[Reading guide](docs/reading-guide.md)
 
 </nav>

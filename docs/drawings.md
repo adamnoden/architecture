@@ -9,9 +9,7 @@ pageClass: drawing-gallery-page
 
 # Drawings
 
-The coordinated drawings show the accepted courtyard layout. Later studies show occupied services and an east water route beneath the gallery. [Compare the two designs](reference-house/current-house-basis.md#which-house-do-the-drawings-show)
-
-For project sequencing, see the [interactive dependency graph](project/dependency-graph.md).
+Start with the plans, sections and elevations of the courtyard house. Later studies examine the space the services need and trace a route beneath the gallery for water if the north outlet is blocked. [Which design does each drawing show?](reference-house/current-house-basis.md#which-house-do-the-drawings-show)
 
 <script setup>
 import DrawingGallery from '../.vitepress/theme/DrawingGallery.vue'
