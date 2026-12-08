@@ -59,6 +59,10 @@ export function plantIncidentReleasePaths(stations:readonly Station[],comparison
   chain(['incoming-branch',...entry]);chain(['common-outlet-tee',...drop,'store-side'])
   chain(['common-outlet-tee','cold-tree-interface','upper-cold-tree'])
   const neighbour=(e:Edge,n:string)=>e.a===n?e.b:e.b===n?e.a:null
+  const teeRole='common-outlet-tee'
+  const teeStation=byRole.get(teeRole)!
+  const teeSockets=edges.filter(e=>neighbour(e,teeRole)!==null)
+  if(teeSockets.length!==3)throw Error('Unsupported Plant outlet tee socket topology')
   const cases=Object.entries(comparisonStates).map(([id,state])=>{
     checkState(state)
     // A separated point cannot transmit a feed from one open end to another.
@@ -66,17 +70,32 @@ export function plantIncidentReleasePaths(stations:readonly Station[],comparison
     // even when its adjacent separating flange is opened; a damaged valve body
     // is a different, unsupported fault.
     const admitting=(e:Edge)=>!e.gate||state[e.gate]!==closed
-    const arms=expected.map(role=>edges.filter(e=>neighbour(e,role)!==null).map(incident=>{
-      const side=neighbour(incident,role)!,visited=new Set([role]),work=admitting(incident)?[side]:[]
+    function possibleFeeds(start:string[],blockedStation?:string,removedSocket?:Edge){
+      const visited=new Set(blockedStation?[blockedStation]:[]),work=[...start]
       while(work.length){
         const node=work.pop()!
         if(visited.has(node))continue
         visited.add(node)
-        for(const edge of edges){const next=neighbour(edge,node);if(next!==null&&!visited.has(next)&&admitting(edge))work.push(next)}
+        for(const edge of edges){
+          const next=neighbour(edge,node)
+          if(edge!==removedSocket&&next!==null&&!visited.has(next)&&admitting(edge))work.push(next)
+        }
       }
       return sources.filter(s=>visited.has(s)&&sourceEnabled(s,state))
-    }))
-    return {id,assumedBoundaryState:{...state},possibleFeedsByStationArm:arms}
+    }
+    const arms=expected.map(role=>edges.filter(e=>neighbour(e,role)!==null).map(incident=>
+      possibleFeeds(admitting(incident)?[neighbour(incident,role)!]:[],role)))
+    // Unlike complete disassembly, a single fully parted socket leaves the
+    // tee body connecting the other two arms. Evaluate the two exposed ends
+    // of only the removed connection; do not add a link between them.
+    const singlePartedTeeSockets=teeSockets.map(socket=>{
+      const detachedArm=neighbour(socket,teeRole)!
+      const detachedEndPossibleFeeds=possibleFeeds([detachedArm],undefined,socket)
+      const retainedTeeEndPossibleFeeds=possibleFeeds([teeRole],undefined,socket)
+      return {detachedArm,retainedTeeArms:teeSockets.filter(e=>e!==socket).map(e=>neighbour(e,teeRole)!),
+        detachedEndPossibleFeeds,retainedTeeEndPossibleFeeds}
+    })
+    return {id,assumedBoundaryState:{...state},possibleFeedsByStationArm:arms,singlePartedTeeSockets}
   })
   const stationInventory=expected.map(role=>{
     const s=byRole.get(role)!,p=coordinateBasis(role)
@@ -85,7 +104,9 @@ export function plantIncidentReleasePaths(stations:readonly Station[],comparison
       incidentArms:edges.flatMap(e=>{const n=neighbour(e,role);return n===null?[]:[n]})}
   })
   return {schema:'had-plant-cold-branch-cut-paths/1',stationInventoryDigest:sha256SemanticFingerprint(stationInventory),stations:stationInventory,cases,
-  scope:'Each comparison separates the indicated arms, one station at a time. A tee result means all three arms separated; a socket leak or a single parted socket with a retained tee can combine feeds and is not modelled. Terminal bend points are virtual design tangent intersections, not points on the formed arc or new joints. The factory port is an unqualified design trial. Case feed arrays use station and arm order above. An empty arm list means no modelled named feed, not zero discharge.',
+  singlePartedTeeSocketTopology:{stationId:teeStation.id,stationRole:teeRole,coordinateBasis:'authored-tee-junction-not-individual-socket-faces',
+    failureMode:'exactly-one-fully-parted-socket-two-arms-retained',physicalSocketLocationsQualified:false},
+  scope:'The station-arm arrays model full separation at one station at a time; their tee row separates all three arms. The separate single-parted-socket cases retain the other two arms in the intact tee body and never join the two exposed ends. Partial/socket leaks, cracked fitting bodies, socket geometry and discharge are not modelled. Terminal bend points are virtual design tangent intersections. The factory port is an unqualified trial. An empty feed list means no modelled named feed, not zero discharge.',
   partialSocketOrRetainedTeeLeakModelled:false,formedBendCutCoordinatesQualified:false,
   unchangedObligations:['trapped-water-in-each-opened-leg','verify-zero-pressure-cooling-and-independent-electrical-isolation','verify-no-hot-return-crossfeed-expansion-or-primary-bypass','retain-relief-and-safety-paths','confirm-actual-valve-seat-and-rupture-boundary','verify-capture-drainage-receiving-and-positive-support'],
   noNonreturnOrAutomaticClosureCredited:true,unattendedFaultUsesPostEventManualClosure:false,
