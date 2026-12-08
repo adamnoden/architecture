@@ -56,7 +56,9 @@ The new check belongs to the existing assembly test file. No separate analysis e
 
 [Open the B5 comparison plate](sw200-seat-stop-b5.svg). It shows the same low south
 cassette and the retained G1 grille on the occupied SW200 source. The normal
-head cut is 1:1 and the elevation crop 1:40 at 100% size. This is not the
+head cut is 1:1 and the selected position comparison 1:40 at 100% size. That
+comparison shows only the panel and grille positions; other wall features,
+including the window, are omitted. It is not a complete wall elevation. This is not the
 five-screw window-adjacent Study trial and replaces neither its detail nor a
 published plate.
 

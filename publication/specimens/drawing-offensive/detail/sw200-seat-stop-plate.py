@@ -42,7 +42,7 @@ def dim(x,x2,y,s):
  tx((x+x2)/2,y-1.35,s,anchor='middle')
 add('''<svg xmlns="http://www.w3.org/2000/svg" width="176mm" height="250mm" viewBox="0 0 176 250" role="img" aria-labelledby="title desc">
 <title id="title">Study cassette: movement shown, hardware unresolved</title>
-<desc id="desc">At actual B5, a normal section and an occupied south wall elevation keep the modelled cassette, service grille and missing hand and hardware evidence distinct.</desc>
+<desc id="desc">At actual B5, a normal section and a selected panel-and-grille position comparison keep the modelled cassette, service grille and missing hand and hardware evidence distinct. Other wall features, including the window, are omitted from the position comparison.</desc>
 <defs><pattern id="reserve" width="1.7" height="1.7" patternUnits="userSpaceOnUse"><path d="M-0.2 1.9L1.9 -0.2" stroke="#525252" stroke-width=".18"/></pattern></defs>
 <style>
 text{font-family:'Source Sans 3';fill:#191919}.note{font-size:2.8px}.heading{font-size:3.65px;font-weight:bold}.title{font-size:5px;font-weight:bold}
@@ -79,8 +79,8 @@ label(102,Y(895)+0.8,'Remove local stop before lifting.','Its shape and tool acc
 label(102,Y(881)+0.8,'Solid: installed; dashed: 10 mm lift','and lift plus 40 mm roomward draw.')
 label(24,112,'Two independent hard lands are intended. Their geometry, capacity and one-land failure remain unqualified.')
 ln(24,118,153,118)
-tx(24,124,'B  South wall and service grille','heading')
-tx(153,124,'South elevation crop 1:40',anchor='end')
+tx(24,124,'B  Panel and grille positions','heading')
+tx(153,124,'Position comparison 1:40',anchor='end')
 SX=lambda x: 24+(x-1200)/40
 SZ=lambda z: 186-(z-100)/40
 rect(SX(1200),SZ(2380),SX(3400)-SX(1200),SZ(100)-SZ(2380),'secondary','white')
