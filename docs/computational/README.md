@@ -1,12 +1,8 @@
 # Computational track
 
-The computational track asks a narrow question within Ovid’s House:
+Some design questions can be checked on a drawing: whether an opening fits its wall, for instance, or a service crosses a boundary. For others, the most useful result is a precise statement of what the drawing cannot establish.
 
-> **Which architectural relationships can be represented strongly enough that invalid arrangements, unresolved obligations or missing evidence are exposed deterministically?**
-
-**House Kernel** is the formal architectural/computational system used where facts, relationships, invariants, obligations and proof boundaries can legitimately be explicit. **Metamorph Compiler** is the implementation under `compiler/` that compiles and checks those representations.
-
-The computational system is deliberately narrower than the architecture. Architectural judgement is not converted into machine rules merely to make the model look complete.
+**House Kernel** describes the relationships to be checked and the evidence each check needs. **Metamorph Compiler**, the implementation under `compiler/`, runs those checks on a design. A passing result says only what the named check establishes.
 
 ## What this area owns
 

@@ -186,8 +186,8 @@ const referenceHouseSidebar: DefaultTheme.SidebarItem[] = [
     page('Vertical bay options', '/docs/reference-house/vertical-bay-options'),
     page('Vertical bay coordination', '/docs/reference-house/vertical-bay-coordination'),
     page('External access & maintenance', '/docs/reference-house/external-access-maintenance-plan'),
-    group('Generated compiler inspection', [
-      page('Generated inspection overview', '/docs/reference-house/generated/'),
+    group('Earlier house model', [
+      page('Earlier plans and compiler checks', '/docs/reference-house/generated/'),
       page('Service topology register', '/docs/reference-house/generated/service-register'),
       page('Envelope / boundary topology register', '/docs/reference-house/generated/boundary-register')
     ])
@@ -506,7 +506,7 @@ export const nav: DefaultTheme.NavItem[] = [
       {
         text: 'Architecture',
         items: [
-          { text: 'Architectural argument', link: '/docs/manuscript/' },
+          { text: 'Book contents', link: '/docs/manuscript/' },
           { text: 'Pattern language', link: '/docs/patterns/' },
           { text: 'Architectural grammar', link: '/docs/grammar/' }
         ]
@@ -521,9 +521,12 @@ export const nav: DefaultTheme.NavItem[] = [
         ]
       },
       {
-        text: 'Reference',
+        text: 'Reading',
+        items: [{ text: 'Reading guide', link: '/docs/reading-guide' }]
+      },
+      {
+        text: 'For contributors',
         items: [
-          { text: 'Reading guide', link: '/docs/reading-guide' },
           { text: 'Repository guide', link: '/README' },
           { text: 'Dependency graph', link: '/docs/project/dependency-graph' },
           { text: 'Source repository', link: 'https://github.com/adamnoden/architecture' }

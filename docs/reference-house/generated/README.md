@@ -1,28 +1,28 @@
-# Generated compiler inspection
+# Historical compiler model: earlier drawings {#generated-compiler-inspection}
 
-This is the **historical technical-fixture semantic inspection surface**, retained for regression and inspection of its own source. It does not depict or verify the accepted 12 × 12 m revision-02 house; see [Current House Basis](../current-house-basis.md). It is generated downstream from the canonical single-pass Metamorph Compiler result and is intended for human checking: what the model knows, what remains unresolved, and whether the coordinated views agree.
+These drawings show an **earlier compiler model**, not the current 12 m square courtyard house. For the current house, use the [drawings gallery](../../drawings.md) and its [design basis](../current-house-basis.md).
 
-It is **not architectural source authority** and it is not a construction drawing set. A generated `PASS` means only that the represented relationships are coherent at the compiler's bounded proof scope; it does not establish engineering, building-physics, regulatory or product adequacy.
+The plans, section and registers below come from one run of the earlier model. They are kept so that changes to the compiler can be tested against the same house. A `PASS` records agreement within the checks that ran. It does not establish structural performance, building physics, compliance or product suitability.
 
 ## Architectural plan and section
 
 The plan and section set is north-up, cross-registered by section `A–A`, and uses one uncertainty language. Human room names lead; semantic IDs remain available for forensic checking. Known relationships whose exact geometry is absent are shown as unresolved obligations rather than plausible invented openings.
 
-### Ground floor
+### Earlier ground-floor plan {#ground-floor}
 
-![Generated Reference House ground-floor semantic inspection plan](./ground-floor-plan.svg)
+![Earlier house model: ground-floor semantic inspection plan](./ground-floor-plan.svg)
 
 [Open the raw ground-floor SVG](./ground-floor-plan.svg)
 
-### First floor
+### Earlier first-floor plan {#first-floor}
 
-![Generated Reference House first-floor semantic inspection plan](./first-floor-plan.svg)
+![Earlier house model: first-floor semantic inspection plan](./first-floor-plan.svg)
 
 [Open the raw first-floor SVG](./first-floor-plan.svg)
 
-### Principal section A–A
+### Earlier section A–A {#principal-section-a–a}
 
-![Generated Reference House principal semantic inspection section](./principal-section.svg)
+![Earlier house model: principal semantic inspection section](./principal-section.svg)
 
 [Open the raw principal-section SVG](./principal-section.svg)
 
@@ -30,7 +30,7 @@ The plan and section set is north-up, cross-registered by section `A–A`, and u
 
 The structural view uses the same north-up projection as the plans. Span symbols are deliberately undirected because the compiler owns a span **axis**, not a one-way load vector. Stair and service interruptions are shown at their owned precision; exact trimming geometry is not manufactured.
 
-![Generated Reference House first-floor structural topology inspection](./first-floor-structure.svg)
+![Earlier house model: first-floor structural topology inspection](./first-floor-structure.svg)
 
 [Open the raw structural SVG](./first-floor-structure.svg)
 

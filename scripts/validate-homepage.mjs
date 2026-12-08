@@ -33,7 +33,7 @@ const server = createServer((request, response) => {
 server.listen(0, '127.0.0.1')
 await once(server, 'listening')
 const base = `http://127.0.0.1:${server.address().port}/architecture/`
-const report = { buildCommit: process.env.GITHUB_SHA ?? 'local', viewports: [], errors: [] }
+const report = { buildCommit: process.env.GITHUB_SHA ?? 'local', viewports: [], bookmarks: [], errors: [] }
 let browser
 let page
 async function clickText(selector, text) {
@@ -85,9 +85,35 @@ try {
     assert.equal(await page.$eval(readPdfLink, (a) => a.getAttribute('href')), workingEditionPath)
     assert.ok(result.actions.every((a) => a.height >= 44 && a.bottom <= height), `Primary links must remain usable above the fold at ${width}px`)
     assert.match(result.copy, /unbuilt design study/)
+    assert.equal(await page.$('.home-note'), null, 'The standalone homepage note must stay removed')
+    assert.deepEqual(await page.$$eval('.home-utility a', (links) =>
+      links.map((a) => [a.textContent.trim(), a.getAttribute('href')])), [['Reading guide', '/architecture/reading-guide']])
     assert.doesNotMatch(result.copy, /Project map|Build and verification|What is authoritative|current project brief excludes flat roofs/)
     await page.screenshot({ path: resolve(output, `home-${width}-${scheme}.png`), fullPage: true })
     report.viewports.push({ width, height, scheme, ...result })
+    if (scheme === 'light' && (width === 1440 || width === 320)) {
+      const bookmarks = [
+        ['a-house-worth-keeping', 'H1', /^Permanence/],
+        ['finding-a-leak', 'P', /maintenance, repair and renewal/]
+      ]
+      for (const [id, tag, text] of bookmarks) {
+        await page.goto(base + 'reading-guide', { waitUntil: 'domcontentloaded' })
+        await page.goto(base + '#' + id, { waitUntil: 'networkidle0' })
+        const arrival = await page.$eval(':target', (e) => {
+          const { left, top, right, bottom } = e.getBoundingClientRect()
+          const hit = document.elementFromPoint(Math.min(left + 8, right - 1), Math.min(top + 8, bottom - 1))
+          return {
+            id: e.id, tag: e.tagName, text: e.innerText, focus: document.activeElement === e,
+            visible: top >= 0 && bottom <= innerHeight && e.contains(hit)
+          }
+        })
+        assert.equal(arrival.id, id)
+        assert.equal(arrival.tag, tag)
+        assert.match(arrival.text, text)
+        assert.ok(arrival.visible && arrival.focus, `Bookmark ${id} must reach visible, focused introduction at ${width}px`)
+        report.bookmarks.push({ width, ...arrival })
+      }
+    }
   }
   await page.setViewport({ width: 1440, height: 1000 })
   await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }])
@@ -112,7 +138,9 @@ try {
   await clickText('.VPNavBarMenu a', 'Read')
   await expectPath('manuscript/preface')
   await page.goto(base, { waitUntil: 'networkidle0' })
-  await clickText('.home-utility a', 'Repository guide')
+  await clickText('.VPNavBarMenu button', 'Explore')
+  await page.waitForSelector('.VPNavBarMenu a[href="/architecture/project/repository"]', { visible: true })
+  await clickText('.VPNavBarMenu a', 'Repository guide')
   await expectPath('project/repository')
   await page.reload({ waitUntil: 'networkidle0' })
   assert.match(await page.title(), /^Repository guide/)
@@ -138,15 +166,23 @@ try {
   await page.screenshot({ path: resolve(output, 'mobile-navigation.png'), fullPage: false })
   await clickText('.VPNavScreen a', 'Repository guide')
   await expectPath('project/repository')
-  await page.goto(base + 'reading-guide', { waitUntil: 'networkidle0' })
-  assert.equal(await page.$$eval('.vp-doc a', (links) => links.find((a) => a.textContent === 'Project overview')?.getAttribute('href')), '/architecture/')
+  await page.goto(base, { waitUntil: 'networkidle0' })
+  await clickText('.home-utility a', 'Reading guide')
+  await expectPath('reading-guide')
+  const firstParagraph = '.vp-doc > div > p:first-of-type'
+  await page.waitForSelector(firstParagraph + ' a[href="' + workingEditionPath + '"]', { visible: true })
+  assert.deepEqual(await page.$$eval(firstParagraph + ' a', (links) => links.map((a) => a.getAttribute('href'))),
+    [workingEditionPath, '/architecture/manuscript/preface'])
+  await clickText('.VPNavBarTitle a', 'Ovid’s House')
+  await expectPath('')
+  await page.waitForSelector('.home-opening')
   await page.setJavaScriptEnabled(false)
   await page.goto(base, { waitUntil: 'networkidle0' })
   assert.equal((await page.$$('.home-actions a')).length, 2)
   assert.match(await page.$eval('.vp-doc', (e) => e.innerText), /Ovid’s House explores/)
   assert.deepEqual(report.errors, [], 'Browser JavaScript errors')
   report.result = 'PASS'
-  report.navigation = 'Primary links (including the keyboard PDF request), header Read to HTML Preface, repository round-trip/reload, reading-guide return, desktop and mobile menus, keyboard focus and no-JavaScript entry verified.'
+  report.navigation = 'Primary links (including the keyboard PDF request), header Read to HTML Preface, legacy introduction bookmarks, repository round-trip/reload through Explore, reading-guide return, desktop and mobile menus, keyboard focus and no-JavaScript entry verified.'
   console.log('Homepage browser review passed: six viewport/theme cases and reader navigation.')
 } catch (error) {
   report.result = 'FAIL'

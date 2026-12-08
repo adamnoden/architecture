@@ -1,16 +1,14 @@
 # Architectural Grammar
 
-Architectural grammar is the project layer that makes a **selected architectural language** explicit without promoting that language into Ovid’s House doctrine.
+In a Georgian house, the entrance can be distinguished from the other openings without occupying the centre of the front. The Reference House draws on relationships like this: how openings are ranked, rooms arranged and the roof meets the walls. Its chosen grammar, G-01, sets out six such relationships. They describe one architectural language; a house in another style need not adopt them.
 
-The grammar layer may describe topology, hierarchy, ordering, dimensions and proportions, plan/section/elevation relationships, element families and tectonic rules. It remains independent from the computational supported domain: a computational model may represent or check selected grammar relationships, but it does not own the architectural language being represented.
-
-The first developed grammar, **G-01**, is a bounded Georgian-derived domestic grammar. Its rules do not become Ovid’s House doctrine merely because the Reference House uses them.
+The grammar concerns both plan and section, dimensions and proportion. Only some of these relationships can be checked by the computational model.
 
 ## Framework
 
 [Architectural Grammar and Proportion](architectural-grammar-and-proportion.md) defines the style-neutral framework within which a project may select a concrete grammar.
 
-The framework remains less strongly demonstrated than G-01 itself because one grammar cannot establish neutrality. A materially different second grammar would be the strongest test of whether concepts such as scoped order, hierarchy and plan/section/elevation coupling genuinely generalise.
+The framework has so far been developed with one grammar. Applying it to a markedly different architecture would test whether its account of order, hierarchy, plan and section travels beyond the Georgian example.
 
 ## G-01
 

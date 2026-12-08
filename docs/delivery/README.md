@@ -1,44 +1,27 @@
 # Delivery
 
-`docs/delivery/` translates sufficiently mature Ovid’s House propositions into **requirements, responsibilities and stage decisions for a real commission**.
+A design team needs to know what it must deliver, who will verify the work and what evidence will be handed over with the house. These documents set out those responsibilities for a future commission. They are not a specification for construction on a particular site.
 
-Delivery material is downstream of architectural and evidential work. It does not make an unresolved research proposition true merely by turning it into a requirement.
+## Briefs and requirements {#what-this-area-owns}
 
-The live internal programme owner is `project/del/delivery-programme.md`. The current upstream book/Reference-House resolution sequence is recorded internally in `project/book-resolution-programme.md`: IAS/OAS/HAD author selected architecture, BCR classifies construction-resolution gaps and routes genuine delivery obligations here, and HRS absorbs material consequences back into the final house.
-
-## What this area owns
-
-Delivery records may define what an appointed design team must resolve, demonstrate, coordinate or hand over, including stage-appropriate verification obligations.
-
-Examples include:
+The available documents include:
 
 - the [purpose-specific information issue profiles](information-issue-profiles.md);
 - the [RIBA Implementation Brief Template](riba-implementation-brief-template.md);
 - [External Maintenance Access Requirements](external-maintenance-access-requirements.md);
 - [Human-Factors Verification Requirements](human-factors-verification-requirements.md).
 
-For selected IAS/OAS/HAD assemblies, delivery may also own concrete obligations such as fabrication responsibility, tolerance ownership, shop-drawing requirements, substitution/equivalence criteria, first-article acceptance, commissioning and reinstatement evidence—but only when BCR/owning design records have established the assembly and the obligation is actually earned.
+Once an assembly has been selected, a requirement can say who will make its parts, who will check the tolerances, what substitutions are acceptable and how the completed installation will be tested. Where the architecture is unresolved, the design team must settle the question before passing a requirement to a contractor.
 
-These documents should state the required outcome and proof obligation without pretending that one implementation is universal where the upstream architecture has not established that.
+## Where the decisions are made {#what-this-area-does-not-own}
 
-## What this area does not own
+The [book](../manuscript/README.md) sets out the argument. The [Reference House](../reference-house/README.md) records the design choices for this house; [research](../research/README.md) and [prototype studies](../prototypes/README.md) show what supports them. A future site, its regulations and the appointed professionals may change those choices. If they do, revise the design or evidence before changing the brief.
 
-Delivery does not own:
+<details id="rule">
+<summary>Contributor note: who maintains the requirements</summary>
 
-- the general architectural proposition — see [`../manuscript/`](../manuscript/);
-- evidential validity — see [`../research/`](../research/) and [`../prototypes/`](../prototypes/);
-- Reference House project choices — see [`../reference-house/`](../reference-house/);
-- IAS/OAS/HAD architectural authorship or HRS final synthesis;
-- BCR construction-resolution classification;
-- target, jurisdiction or real-site facts merely because they affect a commission;
-- present project-wide status — that lives in `STATUS.md`.
+The delivery programme (`project/del/delivery-programme.md`) takes requirements from the book and Reference House programme (`project/book-resolution-programme.md`). IAS, OAS and HAD develop the interior, openings and house design; BCR identifies construction questions and HRS brings the findings into the final house. Delivery records their consequences for a commission without taking over those decisions. The conditional site studies do not establish that a site has been selected.
 
-The completed conditional deployment work under `project/dpl/` records the target/site/deployment boundary but does not establish a real commission. Delivery and any future site-specific deployment exercise may exchange constraints; they remain distinct authority layers.
+See `STATUS.md` for project status and the [repository guide](../../README.md) for the technical record.
 
-## Rule
-
-**Delivery material states what a real project must resolve; it does not convert an unresolved proposition into proof.**
-
-Where later engineering, physical evidence, site evidence, regulation or professional judgement changes an upstream proposition, update the owning source first and reconcile the delivery requirement downstream. DEL must not solve an architectural conflict by quietly turning it into a contractor requirement.
-
-The wider documentation ownership contract is `docs/README.md`; the repository-wide public map is the root [`README.md`](../../README.md).
+</details>

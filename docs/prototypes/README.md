@@ -1,10 +1,6 @@
 # Physical prototypes
 
-Physical prototypes are used where architectural or technical uncertainty cannot be settled honestly by prose alone.
-
-The purpose is not to prove that an assembly can be made once under ideal conditions. A useful prototype exposes whether a proposition survives realistic tolerance, ordinary competent workmanship, use, removal, reinstatement and direct comparison with excellent conventional construction.
-
-No current prototype has earned a house-wide technical conclusion merely by being designed. The questions below remain **pre-test** unless a measured result is stated explicitly.
+An assembly may fit on the first attempt and still be difficult to repair. These trials ask whether ordinary installers can fit it within realistic tolerances, remove it and put it back, and whether a conventional detail would serve as well. Unless a measured result is given, the test is still a proposal. A successful trial applies to its specimen, not to every occurrence in the house.
 
 The [current-house applicability review](https://github.com/adamnoden/architecture/blob/main/project/phy/current-house-prototype-applicability.md) distinguishes retained methods from historical geometry and identifies the release conditions for a meaningful current specimen. The old prepared packs are not current build releases.
 
