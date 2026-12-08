@@ -9,8 +9,8 @@
     "label": "wick-had-loft-stair"
   },
   "claimedAt": "2026-12-08T08:00:44.443Z",
-  "heartbeatAt": "2026-12-08T08:00:44.443Z",
-  "expiresAt": "2026-12-08T09:30:44.443Z",
+  "heartbeatAt": "2026-12-08T08:11:43.568Z",
+  "expiresAt": "2026-12-08T10:41:43.568Z",
   "branch": "work/wick-had-loft-route-20261208",
   "predecessor": {
     "leaseId": "5de0067d-5efb-4788-8274-7cf6c59f99e5",
@@ -31,5 +31,10 @@
       "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
       "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
     }
+  },
+  "pr": 1703,
+  "checkpoint": {
+    "evidence": "Review draft #1703 at exact 0654bfbf on 6633220f; local ordinary lower CLI and seven finite candidate cases passed their expectations, with A +1950 eaves conditional only.",
+    "next": "Observe hosted checks, then hand off the retained review draft without merging. Coordinate roof massing and fire/structure only if this unadopted option is progressed."
   }
 }
