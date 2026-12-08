@@ -9,11 +9,12 @@
     "label": "Wick bounded Intel Safari artifact smoke 20261208"
   },
   "claimedAt": "2026-12-08T08:10:29.410Z",
-  "heartbeatAt": "2026-12-08T08:10:29.410Z",
-  "expiresAt": "2026-12-08T09:10:29.410Z",
+  "heartbeatAt": "2026-12-08T08:14:03.115Z",
+  "expiresAt": "2026-12-08T08:59:03.115Z",
   "checkpoint": {
-    "evidence": "Exact #1698 reviewed door-only CI artifact 16066214005; prior ARM64 provider queue never allocated.",
-    "next": "One separate public-repository standard macos-15-intel contents-read smoke of exact artifact, no settings or deploy; neutralise and release on terminal result."
+    "evidence": "Run 48017277679, job 147309298513, artifact 16146704621: native macOS 15.7.9 x86_64 Safari 26.6 session, exact 4 CI bytes verified, baseline 5900 plan and section hold observed; native WebDriver element /clear reported HTTP 400 not interactable before 3000 or 5700 operation. Not product acceptance. Teardown 5b50cff8f57cb3746699dcf348c5d521144ad178 matches exact base tree and triggered no workflow; no rerun.",
+    "next": "Release handoff now. Real-device review of visible Try buttons and keyboard on owner-only preview, iPhone, VoiceOver and Files; public Pages launch needs separate canonical public scope and review.",
+    "blocker": "Native numeric test path ambiguous; no complete macOS functional, iPhone, VoiceOver or Files acceptance."
   },
   "branch": "work/ade-native-safari-intel-20261208",
   "predecessor": {
