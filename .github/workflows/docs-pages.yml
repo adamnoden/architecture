@@ -66,6 +66,16 @@ jobs:
           test -s publication/dist/ovids-house.pdf
           test -s publication/dist/ovids-house-primer.pdf
 
+      - name: Install public PDF verification tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y qpdf poppler-utils
+
+      - name: Normalize public PDF destinations
+        run: |
+          node --import tsx publication/scripts/normalize-pdf-destinations.ts publication/dist/ovids-house.pdf
+          node --import tsx publication/scripts/normalize-pdf-destinations.ts publication/dist/ovids-house-primer.pdf
+
       - name: Check publication PDF metadata
         run: npm run publication:metadata:check
 
@@ -80,6 +90,14 @@ jobs:
           test -s .vitepress/dist/ovids-house-primer.pdf
           test -s .vitepress/dist/dataplate.json
           test -s .vitepress/dist/index.html
+          for pdf in .vitepress/dist/ovids-house.pdf .vitepress/dist/ovids-house-primer.pdf; do
+            pdftotext -layout "$pdf" - > /dev/null 2> "$RUNNER_TEMP/public-pdf-stderr"
+            pdfinfo -dests "$pdf" > /dev/null 2>> "$RUNNER_TEMP/public-pdf-stderr"
+            if test -s "$RUNNER_TEMP/public-pdf-stderr"; then
+              cat "$RUNNER_TEMP/public-pdf-stderr" >&2
+              exit 1
+            fi
+          done
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
