@@ -10,10 +10,6 @@ The permanent-core bore remains 20 mm. Its 1 mm radial body-to-bore gap is entir
 
 ## Actual tube, profile and retained geometry
 
-### Stock tube does not solve first removal — 8 December 2026
-
-The [source-bound stock-service comparison](studies/first-lighting-stock-service-result.md) checks hard 15 × 1.2 mm copper against the original straight failure and the retained Ø16/14 shaped option. It has 0.480 mm spare outer radial budget but only 0.143 mm covered cable reserve under its hypothetical full-length gauge. The actual Study mouth cannot be touched from the retained platform: even its optimistic bound exceeds the 600 mm reach allowance by 31.51 mm. No supported first rest or independent removal is demonstrated. Retain the existing unadopted shaped comparison; do not select this stock or change current geometry.
-
 ### Narrower body with nominated radial allowance — 3 December 2026
 
 The optional [version 4 comparison](studies/first-lighting-lining-reserve-inputs.json) keeps the existing 2 mm lands and 1 mm normal shell. A **16 mm through-core body / 14 mm clear throat** uses the unchanged 20 mm structural bore. It charges the original 1 mm radial construction allowance and the existing 1 mm additional radial stress demand, leaving **zero unallocated radial margin**. The 1 mm additional demand is a nominated geometry comparison, not a supplied tolerance or an installed safety finding. The current intact cable, unchanged raw-socket sibling and crew are recomputed; the minimum covered nominal cable clearance is 1.061 mm across all 81 phases, versus 1.102 mm for the original 18 mm straight-land body with no additional radial allowance.
