@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d246eef4-2db0-4f9c-a9c9-56b18591fa9e",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick ADE Chrome staging integrator 20261208"
   },
   "claimedAt": "2026-12-08T15:41:29.239Z",
-  "heartbeatAt": "2026-12-08T15:41:29.239Z",
-  "expiresAt": "2026-12-08T18:41:29.239Z",
+  "heartbeatAt": "2026-12-08T17:23:11.617Z",
+  "expiresAt": "2026-12-08T17:23:11.617Z",
   "checkpoint": {
     "evidence": "Exact reviewed four-file Chrome staging artifact rebuilt on current main; no deployment",
     "next": "Verify exact scoped source and publish one staging-only draft after native preflight"
@@ -35,5 +35,7 @@
       "next": "Release handoff now. Real-device review of visible Try buttons and keyboard on owner-only preview, iPhone, VoiceOver and Files; public Pages launch needs separate canonical public scope and review.",
       "blocker": "Native numeric test path ambiguous; no complete macOS functional, iPhone, VoiceOver or Files acceptance."
     }
-  }
+  },
+  "releasedAt": "2026-12-08T17:23:11.617Z",
+  "releaseReason": "handoff"
 }
