@@ -9,8 +9,8 @@
     "label": "HAD Family frontage and shower route 20261208"
   },
   "claimedAt": "2026-12-08T16:17:33.537Z",
-  "heartbeatAt": "2026-12-08T16:23:14.582Z",
-  "expiresAt": "2026-12-08T17:08:14.582Z",
+  "heartbeatAt": "2026-12-08T16:53:10.434Z",
+  "expiresAt": "2026-12-08T17:38:10.434Z",
   "branch": "work/had-shower-family-frontage-20261208",
   "predecessor": {
     "leaseId": "60565417-f97b-4729-9a0b-816b5d7fd5f4",
@@ -36,7 +36,7 @@
   },
   "pr": 1714,
   "checkpoint": {
-    "evidence": "PR #1714 exact 19051a03/tree da1d4ebb. Two source-bound files reject #1705 Annex A; 426.5/476.5 for retained cabinet and 593.5 best around lone riser. Original shaft exchange and new screen replayed.",
-    "next": "Independently review exact frontage witness, observe hosted checks, run fresh publication preflight, integrate bounded evidence under the open HAD comparison."
+    "evidence": "Ready PR #1714 19051a03/tree da1d4ebb; independent review of geometry and original archived blob passed. Entire local test:repo, live source-consumer inventory, control nodes and nav integrity passed. Hosted run 48105216429: publication, native and ground green.",
+    "next": "Wait for full repository, finite editor and canonical preflight on exact head; follow integration ordering, refresh changed base if required, then merge and release."
   }
 }
