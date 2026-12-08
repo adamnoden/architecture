@@ -38,11 +38,11 @@ Ovid’s House explores how a home can endure while the things inside it change.
 </figure>
 </div>
 
-<section class="home-note" aria-labelledby="a-house-worth-keeping">
+<section class="home-note" id="a-house-worth-keeping" aria-labelledby="finding-a-leak">
 
-## A house worth keeping
+<h2 id="finding-a-leak" tabindex="-1" aria-label="Finding a leak">Finding a leak <a class="header-anchor" href="#finding-a-leak" aria-label="Permalink to &quot;Finding a leak&quot;">&#8203;</a></h2>
 
-Durability is only part of the question. The rooms must also be comfortable, well proportioned and useful to successive generations. Adaptability belongs where it helps; ordinary construction should win where it works better.
+Before boxing in a pipe joint, ask where a leak would show and how someone could shut off the water. If the joint can sit in an accessible cupboard, there may be no reason to make the wall removable.
 
 [The governing principles](docs/manuscript/governing-principles.md) · [Research and evidence](docs/research/)
 
