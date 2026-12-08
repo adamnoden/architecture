@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 7,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "474107cc-09e4-46b3-af94-7f013ad0d603",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick parted-tee joined integrator 20261208"
   },
   "claimedAt": "2026-12-08T10:08:29.915Z",
-  "heartbeatAt": "2026-12-08T10:08:29.915Z",
-  "expiresAt": "2026-12-08T12:38:29.915Z",
+  "heartbeatAt": "2026-12-08T12:11:47.125Z",
+  "expiresAt": "2026-12-08T12:11:47.125Z",
   "checkpoint": {
     "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
     "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
@@ -36,5 +36,7 @@
       "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
       "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
     }
-  }
+  },
+  "releasedAt": "2026-12-08T12:11:47.125Z",
+  "releaseReason": "handoff"
 }
