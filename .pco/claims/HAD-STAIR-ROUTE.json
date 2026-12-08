@@ -1,22 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "5de0067d-5efb-4788-8274-7cf6c59f99e5",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "05b366ff-1029-4e12-968b-9e8c647855bf",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-had-stair-recovery"
+    "label": "wick-had-loft-stair"
   },
-  "claimedAt": "2026-12-07T10:24:50.880Z",
-  "heartbeatAt": "2026-12-07T11:52:05.148Z",
-  "expiresAt": "2026-12-07T11:52:05.148Z",
-  "checkpoint": {
-    "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
-    "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+  "claimedAt": "2026-12-08T08:00:44.443Z",
+  "heartbeatAt": "2026-12-08T08:00:44.443Z",
+  "expiresAt": "2026-12-08T09:30:44.443Z",
+  "branch": "work/wick-had-loft-route-20261208",
+  "predecessor": {
+    "leaseId": "5de0067d-5efb-4788-8274-7cf6c59f99e5",
+    "generation": 1,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
+    "checkpoint": {
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+    }
   },
-  "branch": "work/wick-had-stair-route-20261207",
-  "pr": 1695,
-  "releasedAt": "2026-12-07T11:52:05.148Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "5de0067d-5efb-4788-8274-7cf6c59f99e5",
+    "generation": 1,
+    "branch": "work/wick-had-stair-route-20261207",
+    "pr": 1695,
+    "checkpoint": {
+      "evidence": "Draft PR #1695 exact head d55da8d tree 09903690, all scoped receipts verified digitally; no design/physical acceptance.",
+      "next": "Compare exact current head, wait for all Validate and specialist checks, then rerun fresh canonical preflight before any merge."
+    }
+  }
 }
