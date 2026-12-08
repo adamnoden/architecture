@@ -1,44 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "fff18d59-2fdc-4cf5-854b-2878efd9a777",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "b38a67d0-81d4-4991-b622-11a8a610e646",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick delegated standard macOS Safari artifact smoke 20261207"
+    "label": "Wick bounded Intel Safari artifact smoke 20261208"
   },
-  "claimedAt": "2026-12-07T15:10:33.828Z",
-  "heartbeatAt": "2026-12-07T15:31:35.245Z",
-  "expiresAt": "2026-12-07T15:31:35.245Z",
+  "claimedAt": "2026-12-08T08:10:29.410Z",
+  "heartbeatAt": "2026-12-08T08:10:29.410Z",
+  "expiresAt": "2026-12-08T09:10:29.410Z",
   "checkpoint": {
-    "evidence": "Single public standard macos-15 smoke run 47851276731 / job 146740322073. Provider cancelled before any runner allocation (runner ID 0, no steps/artifacts) at 15:27:57 UTC. Exact check-run annotation: The job was not acquired by Runner of type hosted even after multiple attempts. No SafariDriver or product test result. No rerun or alternate label. Temporary smoke workflow removed by exact-base-tree teardown 0480cb9d48038cd6a0993b5f8604541505beb284. Original review draft #1698 exact aa169539 remains unchanged.",
-    "next": "Retain #1698 and verified browser-only evidence. Find an explicitly authorised native Apple review surface or ask for scoped device-review decision later. No work or release acceptance inferred from the hosted queue.",
-    "blocker": "Hosted standard macOS ARM64 capacity; no native Safari, iPhone, VoiceOver or real-device launch evidence. No authorised deletion mechanism for the neutralized archival branch."
+    "evidence": "Exact #1698 reviewed door-only CI artifact 16066214005; prior ARM64 provider queue never allocated.",
+    "next": "One separate public-repository standard macos-15-intel contents-read smoke of exact artifact, no settings or deploy; neutralise and release on terminal result."
   },
-  "branch": "work/ade-native-safari-smoke-20261207",
+  "branch": "work/ade-native-safari-intel-20261208",
   "predecessor": {
-    "leaseId": "10847651-9aa3-4995-9d94-d3a1254ca5c8",
-    "generation": 3,
-    "branch": "work/ade-static-pages-preview-20261207",
-    "pr": 1698,
+    "leaseId": "fff18d59-2fdc-4cf5-854b-2878efd9a777",
+    "generation": 4,
+    "branch": "work/ade-native-safari-smoke-20261207",
     "checkpoint": {
-      "evidence": "Draft #1698 exact aa1695390d8abb10fda6fe1a3453118c333d2b53 / tree 468557dd65152a87ee18e6eda1883050df09acd8. Exact ADE run 47834003869 all five jobs and Validate 47834003879 all seven jobs passed. CI review artifact 16066214005 SHA-256 28e33cc03d5475f2478c24c6bab34ca6f6b99760e7412e5a6b526b07e80bb4e4 independently downloaded and all four files matched local proof. No merge/deploy or accepted design change.",
-      "next": "Retain exact draft and proof for real macOS/iPhone Safari, VoiceOver, touch/keyboard, local save and detached proposal download/import review. Use the candidate docs checklist. Reacquire normally and revalidate actual main only when real-device evidence or a new coordinated assignment exists.",
-      "blocker": "No authorised real Apple device/VoiceOver environment connected. Chromium and Linux WebKit passed but do not satisfy real-device UX or release acceptance."
+      "evidence": "Single public standard macos-15 smoke run 47851276731 / job 146740322073. Provider cancelled before any runner allocation (runner ID 0, no steps/artifacts) at 15:27:57 UTC. Exact check-run annotation: The job was not acquired by Runner of type hosted even after multiple attempts. No SafariDriver or product test result. No rerun or alternate label. Temporary smoke workflow removed by exact-base-tree teardown 0480cb9d48038cd6a0993b5f8604541505beb284. Original review draft #1698 exact aa169539 remains unchanged.",
+      "next": "Retain #1698 and verified browser-only evidence. Find an explicitly authorised native Apple review surface or ask for scoped device-review decision later. No work or release acceptance inferred from the hosted queue.",
+      "blocker": "Hosted standard macOS ARM64 capacity; no native Safari, iPhone, VoiceOver or real-device launch evidence. No authorised deletion mechanism for the neutralized archival branch."
     }
   },
   "recoverySource": {
-    "leaseId": "10847651-9aa3-4995-9d94-d3a1254ca5c8",
-    "generation": 3,
-    "branch": "work/ade-static-pages-preview-20261207",
-    "pr": 1698,
+    "leaseId": "fff18d59-2fdc-4cf5-854b-2878efd9a777",
+    "generation": 4,
+    "branch": "work/ade-native-safari-smoke-20261207",
     "checkpoint": {
-      "evidence": "Draft #1698 exact aa1695390d8abb10fda6fe1a3453118c333d2b53 / tree 468557dd65152a87ee18e6eda1883050df09acd8. Exact ADE run 47834003869 all five jobs and Validate 47834003879 all seven jobs passed. CI review artifact 16066214005 SHA-256 28e33cc03d5475f2478c24c6bab34ca6f6b99760e7412e5a6b526b07e80bb4e4 independently downloaded and all four files matched local proof. No merge/deploy or accepted design change.",
-      "next": "Retain exact draft and proof for real macOS/iPhone Safari, VoiceOver, touch/keyboard, local save and detached proposal download/import review. Use the candidate docs checklist. Reacquire normally and revalidate actual main only when real-device evidence or a new coordinated assignment exists.",
-      "blocker": "No authorised real Apple device/VoiceOver environment connected. Chromium and Linux WebKit passed but do not satisfy real-device UX or release acceptance."
+      "evidence": "Single public standard macos-15 smoke run 47851276731 / job 146740322073. Provider cancelled before any runner allocation (runner ID 0, no steps/artifacts) at 15:27:57 UTC. Exact check-run annotation: The job was not acquired by Runner of type hosted even after multiple attempts. No SafariDriver or product test result. No rerun or alternate label. Temporary smoke workflow removed by exact-base-tree teardown 0480cb9d48038cd6a0993b5f8604541505beb284. Original review draft #1698 exact aa169539 remains unchanged.",
+      "next": "Retain #1698 and verified browser-only evidence. Find an explicitly authorised native Apple review surface or ask for scoped device-review decision later. No work or release acceptance inferred from the hosted queue.",
+      "blocker": "Hosted standard macOS ARM64 capacity; no native Safari, iPhone, VoiceOver or real-device launch evidence. No authorised deletion mechanism for the neutralized archival branch."
     }
-  },
-  "releasedAt": "2026-12-07T15:31:35.245Z",
-  "releaseReason": "handoff"
+  }
 }
