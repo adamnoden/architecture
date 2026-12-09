@@ -6,13 +6,13 @@
     "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
   ],
   "files": {
-    "existing.document.json": "20241ed1b25c2dd0441d47ac7ba0d8e38ad3ff6a3f60a39ee49200ec3d60701f",
+    "existing.document.json": "6edd419ceb184b33af895edd625caf20643efef430507eb09d40a13668a6aa5d",
     "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
     "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
-    "failing.document.json": "914231ccc8f845f17aa08d4ede4016e376d335e85378cff5d95e52f25c6c2e62",
+    "failing.document.json": "7fbbfe8e057bf1d10557920a2efb8c28c96b775786387d01a59461f60126ec4f",
     "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
     "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
-    "wider.document.json": "7e2778abe2dba5e6055fe3c3d6858cfbbaae84805e7106c1453592d994492a2c",
+    "wider.document.json": "7c08be5687ed8d224d36dd31a06724c74e883b4abcae1b1b5bdca1370900ad78",
     "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
     "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
   },

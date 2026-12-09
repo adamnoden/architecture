@@ -50,6 +50,22 @@ test('native, preferred and reversed stair replay the entire finite-width apertu
   assert.deepEqual(compileStairRoute(structuredClone(v)),b)
 })
 
+test('global headroom witness can be an approach, flight or midlanding, without replacing the flight-only cell',async()=>{
+  const {original}=await fixture(), v=preferred(original), b=compileStairRoute(v)
+  assert.equal(b.headroom.controllingCell.minimumHeadroomMm,3100)
+  assert.deepEqual(b.headroom.governingZones,[{zone:'bottom-first-nose-body',xywhMm:[417.5,3732.5,1100,600],minimumHeadroomMm:2927.5,controllingObjectId:'first-floor-package'}])
+  const back=structuredClone(v) as any;back.stair.originXYMm[1]-=200
+  const c=compileStairRoute(back);assert.equal(c.headroom.minimumMm,-350);assert.equal(c.headroom.walkingScreen,false)
+  assert.deepEqual(c.headroom.governingZones,[{...c.headroom.controllingCell,zone:'flight-cell'}])
+  const clipped=structuredClone(v) as any;clipped.aperture.rectanglesXYWHMm[0][3]-=1
+  const d=compileStairRoute(clipped);assert.equal(d.headroom.minimumMm,1375);assert.equal(d.headroom.walkingScreen,false)
+  assert.deepEqual(d.headroom.controllingCell,b.headroom.controllingCell)
+  assert.deepEqual(d.headroom.governingZones,[{zone:'midlanding',xywhMm:[417.5,6732.5,2400,1435],minimumHeadroomMm:1375,controllingObjectId:'first-floor-package'}])
+  const tied=structuredClone(v) as any;tied.levels.upperCeilingMm=tied.levels.firstMm+b.headroom.minimumMm
+  const e=compileStairRoute(tied);assert.equal(e.headroom.minimumMm,2927.5)
+  assert.deepEqual(e.headroom.governingZones,[{...e.headroom.controllingCell,zone:'flight-cell'},...b.headroom.governingZones])
+})
+
 test('source door closed, outward-open preferred, original-open and moved doorway replay actual room approaches',async()=>{
   const {original}=await fixture(),a=compileStairRoute(original),v=preferred(original),b=compileStairRoute(v)
   assert.ok(a.occupation.routes.every(r=>r.body.pass&&r.payloadPlan.pass))
