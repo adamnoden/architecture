@@ -8,6 +8,8 @@ on:
       - 'project/ade/browser-editor-result.md'
       - 'project/ade/door-workflow*'
       - 'project/ade/door-pages-*'
+      - 'docs/reference-house/README.md'
+      - '.vitepress/config.ts'
       - 'scripts/assemble-family-bath-pages.py'
       - '.github/workflows/docs-pages.yml'
       - 'compiler/reference-house/current-design/**'
@@ -166,7 +168,8 @@ jobs:
           python project/ade/door-workflow-recovery-test.py --pages-preview --dist "$RUNNER_TEMP/door-pages-review/architecture" --evidence "$RUNNER_TEMP/door-review/recovery"
       - name: Prove admitted ordinary Pages assembly without uploading it
         run: |
-          npm run docs:build -- --outDir "$RUNNER_TEMP/door-ordinary-site"
+          admission="$(python3 scripts/assemble-family-bath-pages.py --print-admission)"
+          OVID_FAMILY_BATH_PAGES_ADMITTED="$admission" npm run docs:build -- --outDir "$RUNNER_TEMP/door-ordinary-site"
           PYTHONDONTWRITEBYTECODE=1 python project/ade/door-pages-release-test.py \
             "$RUNNER_TEMP/door-ordinary-site" "$RUNNER_TEMP/door-pages-review/architecture" \
             "$RUNNER_TEMP/door-review/public-assembly.json"

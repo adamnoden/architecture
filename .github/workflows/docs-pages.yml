@@ -52,6 +52,16 @@ jobs:
           key: ${{ runner.os }}-publication-fonts-v1-${{ hashFiles('publication/fonts.ts') }}
           restore-keys: ${{ runner.os }}-publication-fonts-v1-
 
+      - name: Resolve Family Bath preview admission
+        shell: bash
+        run: |
+          set -euo pipefail
+          admission="$(python3 scripts/assemble-family-bath-pages.py --print-admission)"
+          case "$admission" in
+            true|false) printf 'OVID_FAMILY_BATH_PAGES_ADMITTED=%s\n' "$admission" >> "$GITHUB_ENV" ;;
+            *) printf '%s\n' 'Invalid Family Bath preview admission' >&2; exit 1 ;;
+          esac
+
       - name: Check repository health
         run: npm run check
 
