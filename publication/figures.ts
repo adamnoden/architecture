@@ -1,5 +1,5 @@
 import { applyPublicationIntegrityEdits } from './integrity-edits.js'
-import { applyPublicationPlates } from './plates-current.js'
+import { applyPublicationPlates, publicationPlatePlacements } from './plates-current.js'
 
 interface FigurePlacement {
   readonly entryId: string
@@ -64,6 +64,28 @@ function figureBlock(placement: FigurePlacement): string {
   return `![${placement.alt}](${placement.image})\n\n*${placement.caption}*`
 }
 
+// Links are reader composition, not part of the frozen plate renderer.
+function linkPlateCaptions(entryId: string, markdown: string): string {
+  const views = publicationPlatePlacements()
+    .filter(placement => placement.entryId === entryId)
+    .flatMap(placement => placement.views)
+
+  for (const { title, caption, captionLinks } of views) {
+    if (!captionLinks?.length) continue
+    const plain = `<p class="hk-plate-caption">${caption}</p>`
+    if (markdown.split(plain).length !== 2) throw new Error(`Expected one composed caption for ${title}`)
+
+    let linked = caption
+    for (const { label, href } of captionLinks) {
+      if (linked.split(label).length !== 2) throw new Error(`Caption link must identify one phrase in ${title}: ${label}`)
+      linked = linked.replace(label, () => `<a href="${href}">${label}</a>`)
+    }
+    markdown = markdown.replace(plain, () => `<p class="hk-plate-caption">${linked}</p>`)
+  }
+
+  return markdown
+}
+
 export function applyPublicationFigures(entryId: string, markdown: string): string {
   markdown = applyPublicationIntegrityEdits(entryId, markdown)
   const entryPlacements = placements.filter((placement) => placement.entryId === entryId)
@@ -85,7 +107,7 @@ export function applyPublicationFigures(entryId: string, markdown: string): stri
     markdown = `${markdown.slice(0, end)}\n\n${figureBlock(placement)}${markdown.slice(end)}`
   }
 
-  return applyPublicationPlates(entryId, markdown)
+  return linkPlateCaptions(entryId, applyPublicationPlates(entryId, markdown))
 }
 
 export function publicationFigurePlacements(): readonly FigurePlacement[] {
