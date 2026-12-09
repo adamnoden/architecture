@@ -9,8 +9,8 @@
     "label": "Wick Family Bath navigation 20261209"
   },
   "claimedAt": "2026-12-09T14:37:04.050Z",
-  "heartbeatAt": "2026-12-09T14:37:04.050Z",
-  "expiresAt": "2026-12-09T17:07:04.050Z",
+  "heartbeatAt": "2026-12-09T14:40:31.923Z",
+  "expiresAt": "2026-12-09T17:06:31.923Z",
   "branch": "work/wick-ade-public-door-discovery-20261209",
   "note": "Directed ADE/SWE Reference House discovery for the existing four pinned Chrome previews. Six paths only; draft and exact validation, no merge until coordinator go.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Read exact hosted Prove ADE 48195434605 and Validate 48195434628; await coordinator before ready or merge, then ordinary Pages and live Chrome readback.",
       "blocker": "Exact hosted tests pending; release remains a draft."
     }
+  },
+  "pr": 1726,
+  "checkpoint": {
+    "evidence": "Draft PR #1726 exact 8a045e1a/tree 9b691e9c on b3d397a6; current true/off/missing assembly and all four exact Chrome pins passed locally.",
+    "next": "Read ordinary exact hosted Validate and Prove ADE staged result; await coordinator and verified #1725 Pages before any readiness or merge.",
+    "blocker": "Current candidate is draft; exact hosted validation and previous Pages public verification pending."
   }
 }
