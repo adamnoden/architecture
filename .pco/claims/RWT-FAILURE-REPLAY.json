@@ -1,42 +1,33 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 7,
-  "state": "released",
-  "leaseId": "474107cc-09e4-46b3-af94-7f013ad0d603",
+  "generation": 8,
+  "state": "claimed",
+  "leaseId": "18557e55-8705-4116-9a3e-f3883637c72e",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick parted-tee joined integrator 20261208"
+    "label": "wick-had-stair-governor-20261209"
   },
-  "claimedAt": "2026-12-08T10:08:29.915Z",
-  "heartbeatAt": "2026-12-08T12:11:47.125Z",
-  "expiresAt": "2026-12-08T12:11:47.125Z",
-  "checkpoint": {
-    "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-    "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
-  },
-  "branch": "work/wick-had-single-tee-joined-20261208",
-  "note": "Owner-directed #1674 and joined #1697 continuation: three existing requests and proof-identity refresh only.",
+  "claimedAt": "2026-12-09T19:10:46.693Z",
+  "heartbeatAt": "2026-12-09T19:10:46.693Z",
+  "expiresAt": "2026-12-09T23:10:46.693Z",
+  "branch": "work/wick-had-stair-governing-zones-20261209",
   "predecessor": {
-    "leaseId": "0b2b1ad1-0fe5-41e3-8fff-330b509e4b2c",
-    "generation": 6,
-    "branch": "work/wick-str-rear-east-20261207",
-    "pr": 1697,
+    "leaseId": "474107cc-09e4-46b3-af94-7f013ad0d603",
+    "generation": 7,
+    "branch": "work/wick-had-single-tee-joined-20261208",
     "checkpoint": {
-      "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
-      "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
   },
   "recoverySource": {
-    "leaseId": "0b2b1ad1-0fe5-41e3-8fff-330b509e4b2c",
-    "generation": 6,
-    "branch": "work/wick-str-rear-east-20261207",
-    "pr": 1697,
+    "leaseId": "474107cc-09e4-46b3-af94-7f013ad0d603",
+    "generation": 7,
+    "branch": "work/wick-had-single-tee-joined-20261208",
     "checkpoint": {
-      "evidence": "PR #1697 post-1696 head be2033f9, tree e1f15dca; all 27 published blobs retained on main 6d4be78f, all four closed digital packets unchanged.",
-      "next": "For this exact new head, require fresh hosted validation and all five canonical native publication preflights before guarded merge. Former pantry cut remains accepted; actual transfer unproved."
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
-  },
-  "releasedAt": "2026-12-08T12:11:47.125Z",
-  "releaseReason": "handoff"
+  }
 }
