@@ -1,44 +1,33 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 25,
-  "state": "released",
-  "leaseId": "db14c37d-5352-4c88-8372-fc650c338572",
+  "generation": 26,
+  "state": "claimed",
+  "leaseId": "0cb16afc-1a07-431c-89ba-c3f86c5ae8eb",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick parted-tee joined integrator 20261208"
+    "label": "wick-had-stair-governor-20261209"
   },
-  "claimedAt": "2026-12-08T10:10:09.428Z",
-  "heartbeatAt": "2026-12-08T12:13:09.098Z",
-  "expiresAt": "2026-12-08T12:13:09.098Z",
-  "checkpoint": {
-    "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-    "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
-  },
-  "branch": "work/wick-had-single-tee-joined-20261208",
-  "note": "Joined #1697 precedent: exact identity-only refresh of two existing producer receipts; no lighting design, inventory or draft adoption.",
+  "claimedAt": "2026-12-09T19:12:22.736Z",
+  "heartbeatAt": "2026-12-09T19:12:22.736Z",
+  "expiresAt": "2026-12-09T23:12:22.736Z",
+  "branch": "work/wick-had-stair-governing-zones-20261209",
   "predecessor": {
-    "leaseId": "e36f0fe0-ea73-4cd3-8c41-0eb70377352e",
-    "generation": 24,
-    "branch": "work/wick-ias-lighting-service-face-20261208",
-    "pr": 1708,
+    "leaseId": "db14c37d-5352-4c88-8372-fc650c338572",
+    "generation": 25,
+    "branch": "work/wick-had-single-tee-joined-20261208",
     "checkpoint": {
-      "evidence": "Draft #1708 exact corrected head 47e28509/tree 6025b58f; four ordinary focused cases match complete direct receipts, no lost binding; retained mouth is at least 31.51 mm beyond the fixed platform reach.",
-      "next": "Evidence review only. Keep draft and no adoption; any later operation requires fitted joint, actual cap/gland, reachable access and independently supported dry first rest.",
-      "blocker": "No admitted maintainable operation or physical/owner qualification."
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
   },
   "recoverySource": {
-    "leaseId": "e36f0fe0-ea73-4cd3-8c41-0eb70377352e",
-    "generation": 24,
-    "branch": "work/wick-ias-lighting-service-face-20261208",
-    "pr": 1708,
+    "leaseId": "db14c37d-5352-4c88-8372-fc650c338572",
+    "generation": 25,
+    "branch": "work/wick-had-single-tee-joined-20261208",
     "checkpoint": {
-      "evidence": "Draft #1708 exact corrected head 47e28509/tree 6025b58f; four ordinary focused cases match complete direct receipts, no lost binding; retained mouth is at least 31.51 mm beyond the fixed platform reach.",
-      "next": "Evidence review only. Keep draft and no adoption; any later operation requires fitted joint, actual cap/gland, reachable access and independently supported dry first rest.",
-      "blocker": "No admitted maintainable operation or physical/owner qualification."
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
-  },
-  "releasedAt": "2026-12-08T12:13:09.098Z",
-  "releaseReason": "handoff"
+  }
 }
