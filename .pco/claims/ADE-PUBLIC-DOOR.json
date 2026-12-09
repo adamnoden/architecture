@@ -9,11 +9,13 @@
     "label": "Wick Family Bath public Pages 20261209"
   },
   "claimedAt": "2026-12-09T00:19:57.978Z",
-  "heartbeatAt": "2026-12-09T00:19:57.978Z",
-  "expiresAt": "2026-12-09T02:49:57.978Z",
+  "heartbeatAt": "2026-12-09T00:23:13.160Z",
+  "expiresAt": "2026-12-09T02:53:13.160Z",
   "checkpoint": {
-    "evidence": "Merged #1712 exact artifact 16183214180 and registered #1718; direct four-file admission only.",
-    "next": "Publish one exact draft and verify admitted assembly and Chrome proof; held for coordinated merge."
+    "evidence": "Draft PR #1719 c56718e4/tree14bfe02a; Chrome 17/17 and ordinary exact four-file scratch assembly pass.",
+    "next": "Read exact hosted Prove ADE 48195434605 and Validate 48195434628; await coordinator before ready or merge, then ordinary Pages and live Chrome readback.",
+    "blocker": "Exact hosted tests pending; release remains a draft."
   },
-  "branch": "work/wick-ade-public-family-bath-20261209"
+  "branch": "work/wick-ade-public-family-bath-20261209",
+  "pr": 1719
 }
