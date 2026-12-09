@@ -1,23 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-PUBLIC-DOOR",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "23da4566-dacc-4455-9816-94cf389427b6",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "9213e4cf-aa27-43fd-ba16-b93d0463e5f4",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Family Bath public Pages 20261209"
+    "label": "Wick Family Bath navigation 20261209"
   },
-  "claimedAt": "2026-12-09T00:19:57.978Z",
-  "heartbeatAt": "2026-12-09T02:32:11.093Z",
-  "expiresAt": "2026-12-09T02:32:11.093Z",
-  "checkpoint": {
-    "evidence": "Draft PR #1719 c56718e4/tree14bfe02a; Chrome 17/17 and ordinary exact four-file scratch assembly pass.",
-    "next": "Read exact hosted Prove ADE 48195434605 and Validate 48195434628; await coordinator before ready or merge, then ordinary Pages and live Chrome readback.",
-    "blocker": "Exact hosted tests pending; release remains a draft."
+  "claimedAt": "2026-12-09T14:37:04.050Z",
+  "heartbeatAt": "2026-12-09T14:37:04.050Z",
+  "expiresAt": "2026-12-09T17:07:04.050Z",
+  "branch": "work/wick-ade-public-door-discovery-20261209",
+  "note": "Directed ADE/SWE Reference House discovery for the existing four pinned Chrome previews. Six paths only; draft and exact validation, no merge until coordinator go.",
+  "predecessor": {
+    "leaseId": "23da4566-dacc-4455-9816-94cf389427b6",
+    "generation": 1,
+    "branch": "work/wick-ade-public-family-bath-20261209",
+    "pr": 1719,
+    "checkpoint": {
+      "evidence": "Draft PR #1719 c56718e4/tree14bfe02a; Chrome 17/17 and ordinary exact four-file scratch assembly pass.",
+      "next": "Read exact hosted Prove ADE 48195434605 and Validate 48195434628; await coordinator before ready or merge, then ordinary Pages and live Chrome readback.",
+      "blocker": "Exact hosted tests pending; release remains a draft."
+    }
   },
-  "branch": "work/wick-ade-public-family-bath-20261209",
-  "pr": 1719,
-  "releasedAt": "2026-12-09T02:32:11.093Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "23da4566-dacc-4455-9816-94cf389427b6",
+    "generation": 1,
+    "branch": "work/wick-ade-public-family-bath-20261209",
+    "pr": 1719,
+    "checkpoint": {
+      "evidence": "Draft PR #1719 c56718e4/tree14bfe02a; Chrome 17/17 and ordinary exact four-file scratch assembly pass.",
+      "next": "Read exact hosted Prove ADE 48195434605 and Validate 48195434628; await coordinator before ready or merge, then ordinary Pages and live Chrome readback.",
+      "blocker": "Exact hosted tests pending; release remains a draft."
+    }
+  }
 }
