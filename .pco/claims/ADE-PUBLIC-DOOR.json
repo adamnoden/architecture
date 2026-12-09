@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-PUBLIC-DOOR",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "9213e4cf-aa27-43fd-ba16-b93d0463e5f4",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "d4d8a4a5-9798-4399-92c0-c7efc0c47f6e",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Family Bath navigation 20261209"
+    "label": "Wick Family Bath site-only navigation 20261209"
   },
-  "claimedAt": "2026-12-09T14:37:04.050Z",
-  "heartbeatAt": "2026-12-09T15:25:55.001Z",
-  "expiresAt": "2026-12-09T15:25:55.001Z",
-  "branch": "work/wick-ade-public-door-discovery-20261209",
-  "note": "Directed ADE/SWE Reference House discovery for the existing four pinned Chrome previews. Six paths only; draft and exact validation, no merge until coordinator go.",
+  "claimedAt": "2026-12-09T15:34:03.656Z",
+  "heartbeatAt": "2026-12-09T15:34:03.656Z",
+  "expiresAt": "2026-12-09T18:04:03.656Z",
+  "branch": "work/wick-ade-family-bath-site-only-20261209",
+  "note": "Directed ADE/SWE site-only Reference House discovery. Exact failed #1726 preserved; verified five-path repair, untouched print inputs, separate draft only under fresh native controls.",
   "predecessor": {
-    "leaseId": "23da4566-dacc-4455-9816-94cf389427b6",
-    "generation": 1,
-    "branch": "work/wick-ade-public-family-bath-20261209",
-    "pr": 1719,
+    "leaseId": "9213e4cf-aa27-43fd-ba16-b93d0463e5f4",
+    "generation": 2,
+    "branch": "work/wick-ade-public-door-discovery-20261209",
+    "pr": 1726,
     "checkpoint": {
-      "evidence": "Draft PR #1719 c56718e4/tree14bfe02a; Chrome 17/17 and ordinary exact four-file scratch assembly pass.",
-      "next": "Read exact hosted Prove ADE 48195434605 and Validate 48195434628; await coordinator before ready or merge, then ordinary Pages and live Chrome readback.",
-      "blocker": "Exact hosted tests pending; release remains a draft."
+      "evidence": "Draft PR #1726 exact 8a045e1a/tree 9b691e9c on b3d397a6; current true/off/missing assembly and all four exact Chrome pins passed locally.",
+      "next": "Read ordinary exact hosted Validate and Prove ADE staged result; await coordinator and verified #1725 Pages before any readiness or merge.",
+      "blocker": "Current candidate is draft; exact hosted validation and previous Pages public verification pending."
     }
   },
   "recoverySource": {
-    "leaseId": "23da4566-dacc-4455-9816-94cf389427b6",
-    "generation": 1,
-    "branch": "work/wick-ade-public-family-bath-20261209",
-    "pr": 1719,
+    "leaseId": "9213e4cf-aa27-43fd-ba16-b93d0463e5f4",
+    "generation": 2,
+    "branch": "work/wick-ade-public-door-discovery-20261209",
+    "pr": 1726,
     "checkpoint": {
-      "evidence": "Draft PR #1719 c56718e4/tree14bfe02a; Chrome 17/17 and ordinary exact four-file scratch assembly pass.",
-      "next": "Read exact hosted Prove ADE 48195434605 and Validate 48195434628; await coordinator before ready or merge, then ordinary Pages and live Chrome readback.",
-      "blocker": "Exact hosted tests pending; release remains a draft."
+      "evidence": "Draft PR #1726 exact 8a045e1a/tree 9b691e9c on b3d397a6; current true/off/missing assembly and all four exact Chrome pins passed locally.",
+      "next": "Read ordinary exact hosted Validate and Prove ADE staged result; await coordinator and verified #1725 Pages before any readiness or merge.",
+      "blocker": "Current candidate is draft; exact hosted validation and previous Pages public verification pending."
     }
-  },
-  "pr": 1726,
-  "checkpoint": {
-    "evidence": "Draft PR #1726 exact 8a045e1a/tree 9b691e9c on b3d397a6; current true/off/missing assembly and all four exact Chrome pins passed locally.",
-    "next": "Read ordinary exact hosted Validate and Prove ADE staged result; await coordinator and verified #1725 Pages before any readiness or merge.",
-    "blocker": "Current candidate is draft; exact hosted validation and previous Pages public verification pending."
-  },
-  "releasedAt": "2026-12-09T15:25:55.001Z",
-  "releaseReason": "handoff"
+  }
 }
