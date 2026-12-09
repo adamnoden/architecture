@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 9,
-  "state": "released",
-  "leaseId": "0df37585-72fd-431c-a1db-01a58a02175a",
+  "generation": 10,
+  "state": "claimed",
+  "leaseId": "025ec9ce-9779-4d4d-9785-93ee198b70a9",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study SW200 recovery 20261209"
+    "label": "wick-had-stair-governor-20261209"
   },
-  "claimedAt": "2026-12-09T10:37:29.012Z",
-  "heartbeatAt": "2026-12-09T12:28:38.675Z",
-  "expiresAt": "2026-12-09T12:28:38.675Z",
-  "checkpoint": {
-    "evidence": "Draft #1724 02aa5d8b/tree953fa288; exact donor 3 files; fresh 10/12/16 ordinary replay and B5 SVG equal.",
-    "next": "Observe normal exact-head Validate and await coordinator before ready or merge.",
-    "blocker": "Ordinary hosted CI pending and the work remains unadopted evidence only."
-  },
-  "branch": "work/wick-ias-sw200-evidence-20261209",
+  "claimedAt": "2026-12-09T19:13:25.988Z",
+  "heartbeatAt": "2026-12-09T19:13:25.988Z",
+  "expiresAt": "2026-12-09T23:13:25.988Z",
+  "branch": "work/wick-had-stair-governing-zones-20261209",
   "predecessor": {
-    "leaseId": "75eb2c9c-7076-4a81-8928-8635a2ddd198",
-    "generation": 8,
-    "branch": "work/ias-release-evidence-20261208",
-    "pr": 1713,
+    "leaseId": "0df37585-72fd-431c-a1db-01a58a02175a",
+    "generation": 9,
+    "branch": "work/wick-ias-sw200-evidence-20261209",
+    "pr": 1724,
     "checkpoint": {
-      "evidence": "PR #1713 cba77788/tree04d99780 session handoff records run48110209405, correctedPDF11068dcd with independent savedversion1 readback, owning checks and read-only7pathEDAproposal; predecessor1707closed/refretained",
-      "next": "Reacquire normal ownership after registration decision and exclusive Wick1712 handoff; inspect fresh main/exactheadCI, reconcile source, then fresh expected-head publication preflight",
-      "blocker": "Registration decision absent; Wick1712 exclusive integration handoff pending; finalhead4CIjobs stillrunning at lastread"
+      "evidence": "Draft #1724 02aa5d8b/tree953fa288; exact donor 3 files; fresh 10/12/16 ordinary replay and B5 SVG equal.",
+      "next": "Observe normal exact-head Validate and await coordinator before ready or merge.",
+      "blocker": "Ordinary hosted CI pending and the work remains unadopted evidence only."
     }
   },
   "recoverySource": {
-    "leaseId": "75eb2c9c-7076-4a81-8928-8635a2ddd198",
-    "generation": 8,
-    "branch": "work/ias-release-evidence-20261208",
-    "pr": 1713,
+    "leaseId": "0df37585-72fd-431c-a1db-01a58a02175a",
+    "generation": 9,
+    "branch": "work/wick-ias-sw200-evidence-20261209",
+    "pr": 1724,
     "checkpoint": {
-      "evidence": "PR #1713 cba77788/tree04d99780 session handoff records run48110209405, correctedPDF11068dcd with independent savedversion1 readback, owning checks and read-only7pathEDAproposal; predecessor1707closed/refretained",
-      "next": "Reacquire normal ownership after registration decision and exclusive Wick1712 handoff; inspect fresh main/exactheadCI, reconcile source, then fresh expected-head publication preflight",
-      "blocker": "Registration decision absent; Wick1712 exclusive integration handoff pending; finalhead4CIjobs stillrunning at lastread"
+      "evidence": "Draft #1724 02aa5d8b/tree953fa288; exact donor 3 files; fresh 10/12/16 ordinary replay and B5 SVG equal.",
+      "next": "Observe normal exact-head Validate and await coordinator before ready or merge.",
+      "blocker": "Ordinary hosted CI pending and the work remains unadopted evidence only."
     }
-  },
-  "pr": 1724,
-  "releasedAt": "2026-12-09T12:28:38.675Z",
-  "releaseReason": "handoff"
+  }
 }
