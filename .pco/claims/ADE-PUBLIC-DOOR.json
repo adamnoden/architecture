@@ -9,8 +9,8 @@
     "label": "Wick Family Bath release record 20261209"
   },
   "claimedAt": "2026-12-09T21:42:17.526Z",
-  "heartbeatAt": "2026-12-09T21:42:17.526Z",
-  "expiresAt": "2026-12-10T01:42:17.526Z",
+  "heartbeatAt": "2026-12-09T21:44:40.484Z",
+  "expiresAt": "2026-12-10T01:44:40.484Z",
   "branch": "work/wick-ade-public-door-record-20261209",
   "note": "Directed ADE/SWE record-only closeout for the independently live Chrome Family Bath workflow. Exact two-path proof/lifecycle patch. Draft and ordinary CI only pending separate review and coordinator go.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Require exact ordinary Validate seven jobs and Prove ADE, current native protections and separate coordinator GO; only then consider ready/merge.",
       "blocker": "Draft only; current exact natural hosted validation pending."
     }
+  },
+  "pr": 1730,
+  "checkpoint": {
+    "evidence": "Draft #1730 exact d11d68df5be9e7e7ce6a575d0915b7dc44cb3c83 / tree b5b4030b92355e6bd8c2d37a79116bb4dab30543 on 2bf40520. Two record-only paths, independent live Chrome 3000 rejection and exact evidence, native control and repo validation.",
+    "next": "Check ordinary exact Validate, prior #1729 public Pages and separate coordinator go before any readiness or merge.",
+    "blocker": "Draft only, exact normal CI and separate merge authorisation pending."
   }
 }
