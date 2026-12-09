@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "EDA-WORKING-ACCURACY",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b449fe74-88b3-4bef-8657-55c1feef2bd1",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-eda-working-accuracy-20261209"
   },
   "claimedAt": "2026-12-09T02:35:08.921Z",
-  "heartbeatAt": "2026-12-09T02:36:43.093Z",
-  "expiresAt": "2026-12-09T05:06:43.093Z",
+  "heartbeatAt": "2026-12-09T04:21:52.254Z",
+  "expiresAt": "2026-12-09T04:21:52.254Z",
   "branch": "work/wick-eda-working-accuracy-20261209",
   "note": "Directed ordinary Working Edition accuracy and paired publication checks only; open draft and wait for exact gated approval.",
   "pr": 1720,
@@ -18,5 +18,7 @@
     "evidence": "Draft #1720; exact d7a1377c / 1925eb82 on 030f6553; ten-path reader correction and native pagination, matched A4/B5/Primer evidence",
     "next": "Read exact hosted gates and installed editor Pages; hand over to coordinator for gated publication decision",
     "blocker": "Draft only; wait for exact CI and coordinator go"
-  }
+  },
+  "releasedAt": "2026-12-09T04:21:52.254Z",
+  "releaseReason": "handoff"
 }
