@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 880" role="img" aria-labelledby="title desc">
+<title id="title">Two straight heads at the former pantry opening</title>
+<desc id="desc">An aligned X–Z section through the upper slider, upper plate, lower opening, lower plate and their finite jamb pockets. Both level bands share one scale; the intervening vertical distance is omitted.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#182b35}.heading{font-size:31px;font-weight:700}.deck{font-size:17px}.label{font-size:18px;font-weight:700}.note{font-size:15px}.tick{font:14px monospace}.minor{font-size:13px}.rule,.dim,.break,.trace,.pocket,.sight{fill:none}.rule,.dim{stroke:#52656b;stroke-width:1}.break{stroke:#889695;stroke-dasharray:8 6}.masonry{fill:#ece5da;stroke:#ac9c8a}.rc{fill:#d7e1e4;stroke:#708b94}.steel{fill:#24516a;stroke:#16374a}.bed{fill:#daa94f;stroke:#a77b31;stroke-width:.7}.service{fill:#bde4dd;stroke:#327b73}.pocket{stroke:#a34231;stroke-width:1.7;stroke-dasharray:6 3}.trace{stroke:#70569a;stroke-width:1.8;stroke-dasharray:7 4}.sight{stroke:#7a8e96;stroke-width:1;stroke-dasharray:2 5}</style>
+<rect width="1400" height="880" fill="#fffdf9"/>
+<text x="44" y="52" class="heading" text-anchor="start">Two straight heads at the former pantry opening</text>
+<text x="44" y="83" class="deck" text-anchor="start">Aligned X–Z section at Y8290. Dimensions in mm. Z is measured from ground FFL0.</text>
+<path d="M44 99 L1352 99" class="rule"/>
+<rect x="115" y="264.3" width="202.8" height="159.9" class="masonry"/>
+<rect x="668.8000000000001" y="264.3" width="365.625" height="159.9" class="masonry"/>
+<rect x="115" y="120" width="85.8" height="144.3" class="masonry"/>
+<rect x="785.8000000000001" y="120" width="248.625" height="144.3" class="masonry"/>
+<rect x="200.8" y="120" width="585" height="124.80000000000001" class="masonry"/>
+<rect x="200.8" y="260.4" width="117" height="3.9000000000000004" class="bed"/>
+<rect x="200.8" y="244.8" width="117" height="19.5" class="pocket"/>
+<rect x="668.8000000000001" y="260.4" width="117" height="3.9000000000000004" class="bed"/>
+<rect x="668.8000000000001" y="244.8" width="117" height="19.5" class="pocket"/>
+<rect x="200.8" y="248.70000000000002" width="585" height="11.700000000000001" class="steel"/>
+<rect x="200.8" y="244.8" width="585" height="3.9000000000000004" class="bed"/>
+<rect x="430.90000000000003" y="299.4" width="124.80000000000001" height="101.4" class="service"/>
+<text x="493.3" y="355.1" class="tick" text-anchor="middle">320 × 260</text>
+<path d="M317.8 279.9 L668.8000000000001 279.9" class="sight"/>
+<path d="M106 120 L115 120" class="rule"/>
+<text x="101" y="125" class="tick" text-anchor="end">6540</text>
+<path d="M106 260.4 L115 260.4" class="rule"/>
+<text x="101" y="265.4" class="tick" text-anchor="end">6180</text>
+<path d="M106 299.4 L115 299.4" class="rule"/>
+<text x="101" y="304.4" class="tick" text-anchor="end">6080</text>
+<path d="M106 400.8 L115 400.8" class="rule"/>
+<text x="101" y="405.8" class="tick" text-anchor="end">5820</text>
+<path d="M317.8 420.2 L668.8000000000001 420.2" class="dim"/>
+<path d="M317.8 416.2 L317.8 424.2" class="dim"/>
+<path d="M668.8000000000001 416.2 L668.8000000000001 424.2" class="dim"/>
+<text x="493.30000000000007" y="413.2" class="tick" text-anchor="middle">upper opening 900</text>
+<text x="317.8" y="443.2" class="tick" text-anchor="middle">X9900</text>
+<text x="668.8000000000001" y="443.2" class="tick" text-anchor="middle">X10800</text>
+<text x="1068" y="132" class="label" text-anchor="start">Upper slider head</text>
+<text x="1068" y="157" class="note" text-anchor="start">Steel  1500 × 215 × 30</text>
+<text x="1068" y="177" class="note" text-anchor="start">Both jamb tops  Z6170</text>
+<text x="1068" y="197" class="note" text-anchor="start">Steel underside / top  6180 / 6210</text>
+<text x="1068" y="217" class="note" text-anchor="start">Top bed ends at  Z6220</text>
+<text x="1068" y="237" class="note" text-anchor="start">Masonry above bed  320</text>
+<text x="1068" y="257" class="note" text-anchor="start">West seat  X9600–9900</text>
+<text x="1068" y="277" class="note" text-anchor="start">East seat  X10800–11100</text>
+<text x="1068" y="335" class="label" text-anchor="start">Service crossover</text>
+<text x="1068" y="360" class="note" text-anchor="start">Packet  Z5820–6080</text>
+<text x="1068" y="380" class="note" text-anchor="start">Minimum finished intrados  Z6130</text>
+<text x="1068" y="400" class="note" text-anchor="start">Bare steel reserve  50</text>
+<path d="M115 467 L1034.4250000000002 467" class="break"/>
+<text x="44" y="492" class="minor" text-anchor="start">Vertical break  ·  Z3590–5760 omitted. Horizontal positions and scale continue across the break.</text>
+<rect x="115" y="512" width="202.8" height="85.8" class="masonry"/>
+<rect x="668.8000000000001" y="512" width="365.625" height="85.8" class="masonry"/>
+<rect x="115" y="597.8" width="919.4250000000001" height="78" class="rc"/>
+<text x="127" y="641.8" class="label" text-anchor="start">RC200</text>
+<rect x="115" y="707" width="417.3" height="85.8" class="masonry"/>
+<rect x="883.3000000000001" y="707" width="151.125" height="85.8" class="masonry"/>
+<rect x="115" y="675.8" width="300.3" height="31.200000000000003" class="masonry"/>
+<rect x="971.0500000000001" y="675.8" width="63.375" height="31.200000000000003" class="masonry"/>
+<rect x="415.3" y="703.1" width="117" height="3.9000000000000004" class="bed"/>
+<rect x="415.3" y="675.8" width="117" height="31.200000000000003" class="pocket"/>
+<rect x="883.3000000000001" y="703.1" width="87.75" height="3.9000000000000004" class="bed"/>
+<rect x="883.3000000000001" y="675.8" width="87.75" height="31.200000000000003" class="pocket"/>
+<rect x="415.3" y="679.7" width="555.75" height="23.400000000000002" class="steel"/>
+<rect x="415.3" y="675.8" width="555.75" height="3.9000000000000004" class="bed"/>
+<path d="M727.3000000000001 272.3 L727.3000000000001 421.2" class="trace"/>
+<path d="M727.3000000000001 513 L727.3000000000001 595.8" class="trace"/>
+<text x="735.3000000000001" y="538" class="minor" text-anchor="start">Upper east axis</text>
+<text x="735.3000000000001" y="557" class="tick" text-anchor="start">X10950</text>
+<path d="M106 597.8 L115 597.8" class="rule"/>
+<text x="101" y="602.8" class="tick" text-anchor="end">3370</text>
+<path d="M106 675.8 L115 675.8" class="rule"/>
+<text x="101" y="680.8" class="tick" text-anchor="end">3170</text>
+<path d="M106 703.1 L115 703.1" class="rule"/>
+<text x="101" y="708.1" class="tick" text-anchor="end">3100</text>
+<path d="M532.3 790.8 L883.3000000000001 790.8" class="dim"/>
+<path d="M532.3 786.8 L532.3 794.8" class="dim"/>
+<path d="M883.3000000000001 786.8 L883.3000000000001 794.8" class="dim"/>
+<text x="707.8" y="783.8" class="tick" text-anchor="middle">retained lower opening 900</text>
+<text x="532.3" y="815.8" class="tick" text-anchor="middle">X10450</text>
+<text x="883.3000000000001" y="815.8" class="tick" text-anchor="middle">X11350</text>
+<text x="1068" y="526" class="label" text-anchor="start">Lower opening head</text>
+<text x="1068" y="551" class="note" text-anchor="start">Steel  1425 × 215 × 60</text>
+<text x="1068" y="571" class="note" text-anchor="start">Both jamb tops  Z3090</text>
+<text x="1068" y="591" class="note" text-anchor="start">Steel underside / top  3100 / 3160</text>
+<text x="1068" y="611" class="note" text-anchor="start">Top bed ends at  Z3170</text>
+<text x="1068" y="631" class="note" text-anchor="start">West seat  X10150–10450</text>
+<text x="1068" y="651" class="note" text-anchor="start">East seat  X11350–11575</text>
+<text x="1068" y="671" class="note" text-anchor="start">Floor edge  X11737.5</text>
+<path d="M44 827 L1352 827" class="rule"/>
+<text x="44" y="852" class="note" text-anchor="start">Blue = steel   ·   Ochre = 10 mm trial bed   ·   Dashed red = locally replaced jamb stock   ·   Purple = projected reaction axis</text>
+<text x="1068" y="790" class="label" text-anchor="start">Pre-site comparison</text>
+<text x="1068" y="812" class="minor" text-anchor="start">Bed, masonry and roll restraint unqualified.</text>
+</svg>
