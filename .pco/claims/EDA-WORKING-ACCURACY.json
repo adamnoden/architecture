@@ -9,8 +9,14 @@
     "label": "wick-eda-working-accuracy-20261209"
   },
   "claimedAt": "2026-12-09T02:35:08.921Z",
-  "heartbeatAt": "2026-12-09T02:35:08.921Z",
-  "expiresAt": "2026-12-09T05:05:08.921Z",
+  "heartbeatAt": "2026-12-09T02:36:43.093Z",
+  "expiresAt": "2026-12-09T05:06:43.093Z",
   "branch": "work/wick-eda-working-accuracy-20261209",
-  "note": "Directed ordinary Working Edition accuracy and paired publication checks only; open draft and wait for exact gated approval."
+  "note": "Directed ordinary Working Edition accuracy and paired publication checks only; open draft and wait for exact gated approval.",
+  "pr": 1720,
+  "checkpoint": {
+    "evidence": "Draft #1720; exact d7a1377c / 1925eb82 on 030f6553; ten-path reader correction and native pagination, matched A4/B5/Primer evidence",
+    "next": "Read exact hosted gates and installed editor Pages; hand over to coordinator for gated publication decision",
+    "blocker": "Draft only; wait for exact CI and coordinator go"
+  }
 }
