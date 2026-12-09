@@ -9,8 +9,8 @@
     "label": "wick-eda-frozen-caption-20261209"
   },
   "claimedAt": "2026-12-09T04:24:34.837Z",
-  "heartbeatAt": "2026-12-09T04:24:34.837Z",
-  "expiresAt": "2026-12-09T07:24:34.837Z",
+  "heartbeatAt": "2026-12-09T04:26:11.759Z",
+  "expiresAt": "2026-12-09T07:26:11.759Z",
   "branch": "work/wick-eda-working-accuracy-freeze-20261209",
   "note": "Directed ordinary successor to red draft #1720 after verified g1 handoff; same reader output, frozen renderer restored. Draft only pending exact hosted gates.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Read exact hosted gates and installed editor Pages; hand over to coordinator for gated publication decision",
       "blocker": "Draft only; wait for exact CI and coordinator go"
     }
+  },
+  "pr": 1721,
+  "checkpoint": {
+    "evidence": "Draft #1721 c80e2503 / d8011779 on 030f6553; production Part IV byte-identical, frozen DRW test 4/4",
+    "next": "Read exact new full hosted validation and all typography gates, then coordinator go and fresh preflight",
+    "blocker": "Draft only; fresh exact CI pending, #1720 failed and released"
   }
 }
