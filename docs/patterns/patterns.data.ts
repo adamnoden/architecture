@@ -1,6 +1,10 @@
+import { posix } from 'node:path'
 import { createContentLoader } from 'vitepress'
-import { readerPatternRank } from '../../project/patterns.js'
+import { patternPublicationOrder, readerPatternRank } from '../../project/patterns.js'
+import { publicRoute, routeForSource } from '../../project/site-routes.js'
 
+const patternSourceDir = 'docs/patterns'
+const patternIndexRoute = routeForSource(`${patternSourceDir}/README.md`)
 const PATTERN_ID = /^PAT-\d{3}$/
 const relationshipFields = ['requires', 'completes', 'alternative_to', 'tension_with'] as const
 
@@ -43,7 +47,8 @@ function readerOrder(a: PatternIndexRecord, b: PatternIndexRecord): number {
   return a.title.localeCompare(b.title)
 }
 
-export default createContentLoader(['*.md', 'retired/*.md'], {
+// VitePress loader globs are relative to the site source root, not this file.
+export default createContentLoader([`${patternSourceDir}/*.md`, `${patternSourceDir}/retired/*.md`], {
   transform(pages): PatternIndexRecord[] {
     const patternPages = pages.filter(({ frontmatter }) => frontmatter.kind === 'pattern' && frontmatter.id)
     const errors: string[] = []
@@ -82,11 +87,21 @@ export default createContentLoader(['*.md', 'retired/*.md'], {
         evidence: String(frontmatter.evidence ?? 'unspecified'),
         scales: stringArray(frontmatter.scales),
         domains: stringArray(frontmatter.domains),
-        url,
+        // Dynamic links are relative to the published index, so the Pages base
+        // path is preserved without importing it from a second constant.
+        url: `./${posix.relative(patternIndexRoute, publicRoute(url))}`,
         relationships,
         referencedBy: []
       }
     })
+
+    const activeIds = new Set(records.filter((record) => record.state === 'active').map((record) => record.id))
+    for (const id of patternPublicationOrder) {
+      if (!activeIds.has(id)) errors.push(`missing canonical active pattern ${id}`)
+    }
+    for (const id of activeIds) {
+      if (readerPatternRank(id) === null) errors.push(`active pattern absent from the canonical reader order: ${id}`)
+    }
 
     const byId = new Map(records.map((record) => [record.id, record]))
 
