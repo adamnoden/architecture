@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "node": "ADE-PUBLIC-DOOR",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "23da4566-dacc-4455-9816-94cf389427b6",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "Wick Family Bath public Pages 20261209"
+  },
+  "claimedAt": "2026-12-09T00:19:57.978Z",
+  "heartbeatAt": "2026-12-09T00:19:57.978Z",
+  "expiresAt": "2026-12-09T02:49:57.978Z",
+  "checkpoint": {
+    "evidence": "Merged #1712 exact artifact 16183214180 and registered #1718; direct four-file admission only.",
+    "next": "Publish one exact draft and verify admitted assembly and Chrome proof; held for coordinated merge."
+  },
+  "branch": "work/wick-ade-public-family-bath-20261209"
+}
