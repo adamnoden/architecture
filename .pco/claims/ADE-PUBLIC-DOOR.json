@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-PUBLIC-DOOR",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "d4d8a4a5-9798-4399-92c0-c7efc0c47f6e",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "8e07cd17-6380-4185-af26-c60f051db2f2",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Family Bath site-only navigation 20261209"
+    "label": "Wick Family Bath native-health navigation 20261209"
   },
-  "claimedAt": "2026-12-09T15:34:03.656Z",
-  "heartbeatAt": "2026-12-09T17:30:00.773Z",
-  "expiresAt": "2026-12-09T17:30:00.773Z",
-  "branch": "work/wick-ade-family-bath-site-only-20261209",
-  "note": "Directed ADE/SWE site-only Reference House discovery. Exact failed #1726 preserved; verified five-path repair, untouched print inputs, separate draft only under fresh native controls.",
+  "claimedAt": "2026-12-09T17:36:20.856Z",
+  "heartbeatAt": "2026-12-09T17:36:20.856Z",
+  "expiresAt": "2026-12-09T20:06:20.856Z",
+  "branch": "work/wick-ade-family-bath-native-health-20261209",
+  "note": "Directed ADE/SWE discovery successor with original literal Pages health command. Exact g2/g3 red drafts preserved. Signed five-path local receipt, no deployment, draft only pending fresh exact gates.",
   "predecessor": {
-    "leaseId": "9213e4cf-aa27-43fd-ba16-b93d0463e5f4",
-    "generation": 2,
-    "branch": "work/wick-ade-public-door-discovery-20261209",
-    "pr": 1726,
+    "leaseId": "d4d8a4a5-9798-4399-92c0-c7efc0c47f6e",
+    "generation": 3,
+    "branch": "work/wick-ade-family-bath-site-only-20261209",
+    "pr": 1727,
     "checkpoint": {
-      "evidence": "Draft PR #1726 exact 8a045e1a/tree 9b691e9c on b3d397a6; current true/off/missing assembly and all four exact Chrome pins passed locally.",
-      "next": "Read ordinary exact hosted Validate and Prove ADE staged result; await coordinator and verified #1725 Pages before any readiness or merge.",
-      "blocker": "Current candidate is draft; exact hosted validation and previous Pages public verification pending."
+      "evidence": "Fresh draft #1727 exact 406a517c/c040489d on b3d397a6; site-only guard passed full source NOM-09, all 5 Primer bodies equal, exact four-pin assembly, and actual Chrome user entry.",
+      "next": "Verify natural exact Validate and ADE/Chrome/typography, #1725 public Pages and coordinator go before readiness or merge.",
+      "blocker": "Draft stage; hosted exact validation and prior public Pages gate pending."
     }
   },
   "recoverySource": {
-    "leaseId": "9213e4cf-aa27-43fd-ba16-b93d0463e5f4",
-    "generation": 2,
-    "branch": "work/wick-ade-public-door-discovery-20261209",
-    "pr": 1726,
+    "leaseId": "d4d8a4a5-9798-4399-92c0-c7efc0c47f6e",
+    "generation": 3,
+    "branch": "work/wick-ade-family-bath-site-only-20261209",
+    "pr": 1727,
     "checkpoint": {
-      "evidence": "Draft PR #1726 exact 8a045e1a/tree 9b691e9c on b3d397a6; current true/off/missing assembly and all four exact Chrome pins passed locally.",
-      "next": "Read ordinary exact hosted Validate and Prove ADE staged result; await coordinator and verified #1725 Pages before any readiness or merge.",
-      "blocker": "Current candidate is draft; exact hosted validation and previous Pages public verification pending."
+      "evidence": "Fresh draft #1727 exact 406a517c/c040489d on b3d397a6; site-only guard passed full source NOM-09, all 5 Primer bodies equal, exact four-pin assembly, and actual Chrome user entry.",
+      "next": "Verify natural exact Validate and ADE/Chrome/typography, #1725 public Pages and coordinator go before readiness or merge.",
+      "blocker": "Draft stage; hosted exact validation and prior public Pages gate pending."
     }
-  },
-  "pr": 1727,
-  "checkpoint": {
-    "evidence": "Fresh draft #1727 exact 406a517c/c040489d on b3d397a6; site-only guard passed full source NOM-09, all 5 Primer bodies equal, exact four-pin assembly, and actual Chrome user entry.",
-    "next": "Verify natural exact Validate and ADE/Chrome/typography, #1725 public Pages and coordinator go before readiness or merge.",
-    "blocker": "Draft stage; hosted exact validation and prior public Pages gate pending."
-  },
-  "releasedAt": "2026-12-09T17:30:00.773Z",
-  "releaseReason": "handoff"
+  }
 }
