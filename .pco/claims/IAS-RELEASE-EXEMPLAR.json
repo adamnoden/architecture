@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 8,
-  "state": "released",
-  "leaseId": "75eb2c9c-7076-4a81-8928-8635a2ddd198",
+  "generation": 9,
+  "state": "claimed",
+  "leaseId": "0df37585-72fd-431c-a1db-01a58a02175a",
   "holder": {
     "kind": "chatgpt",
-    "label": "Release Study evidence 20261208"
+    "label": "Wick Study SW200 recovery 20261209"
   },
-  "claimedAt": "2026-12-08T16:20:18.127Z",
-  "heartbeatAt": "2026-12-08T17:09:08.287Z",
-  "expiresAt": "2026-12-08T17:09:08.287Z",
-  "branch": "work/ias-release-evidence-20261208",
+  "claimedAt": "2026-12-09T10:37:29.012Z",
+  "heartbeatAt": "2026-12-09T10:37:29.012Z",
+  "expiresAt": "2026-12-09T13:07:29.012Z",
+  "checkpoint": {
+    "evidence": "Settled main ab9347ef; prior #1713 exact 3-file patch 6b5f4a27. Ordinary 10/12/16 lift replay and unchanged B5 SVG pass.",
+    "next": "Publish one exact three-file draft and observe natural exact-head CI; no ready/merge unless coordinator directs."
+  },
+  "branch": "work/wick-ias-sw200-evidence-20261209",
   "predecessor": {
-    "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
-    "generation": 7,
-    "branch": "work/wick-had-single-tee-joined-20261208",
+    "leaseId": "75eb2c9c-7076-4a81-8928-8635a2ddd198",
+    "generation": 8,
+    "branch": "work/ias-release-evidence-20261208",
+    "pr": 1713,
     "checkpoint": {
-      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
+      "evidence": "PR #1713 cba77788/tree04d99780 session handoff records run48110209405, correctedPDF11068dcd with independent savedversion1 readback, owning checks and read-only7pathEDAproposal; predecessor1707closed/refretained",
+      "next": "Reacquire normal ownership after registration decision and exclusive Wick1712 handoff; inspect fresh main/exactheadCI, reconcile source, then fresh expected-head publication preflight",
+      "blocker": "Registration decision absent; Wick1712 exclusive integration handoff pending; finalhead4CIjobs stillrunning at lastread"
     }
   },
   "recoverySource": {
-    "leaseId": "dd013bee-8a89-4187-af7c-464bda13d29d",
-    "generation": 7,
-    "branch": "work/wick-had-single-tee-joined-20261208",
+    "leaseId": "75eb2c9c-7076-4a81-8928-8635a2ddd198",
+    "generation": 8,
+    "branch": "work/ias-release-evidence-20261208",
+    "pr": 1713,
     "checkpoint": {
-      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
+      "evidence": "PR #1713 cba77788/tree04d99780 session handoff records run48110209405, correctedPDF11068dcd with independent savedversion1 readback, owning checks and read-only7pathEDAproposal; predecessor1707closed/refretained",
+      "next": "Reacquire normal ownership after registration decision and exclusive Wick1712 handoff; inspect fresh main/exactheadCI, reconcile source, then fresh expected-head publication preflight",
+      "blocker": "Registration decision absent; Wick1712 exclusive integration handoff pending; finalhead4CIjobs stillrunning at lastread"
     }
-  },
-  "pr": 1713,
-  "checkpoint": {
-    "evidence": "PR #1713 cba77788/tree04d99780 session handoff records run48110209405, correctedPDF11068dcd with independent savedversion1 readback, owning checks and read-only7pathEDAproposal; predecessor1707closed/refretained",
-    "next": "Reacquire normal ownership after registration decision and exclusive Wick1712 handoff; inspect fresh main/exactheadCI, reconcile source, then fresh expected-head publication preflight",
-    "blocker": "Registration decision absent; Wick1712 exclusive integration handoff pending; finalhead4CIjobs stillrunning at lastread"
-  },
-  "releasedAt": "2026-12-08T17:09:08.287Z",
-  "releaseReason": "handoff"
+  }
 }
