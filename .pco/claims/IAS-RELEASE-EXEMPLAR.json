@@ -9,11 +9,12 @@
     "label": "Wick Study SW200 recovery 20261209"
   },
   "claimedAt": "2026-12-09T10:37:29.012Z",
-  "heartbeatAt": "2026-12-09T10:37:29.012Z",
-  "expiresAt": "2026-12-09T13:07:29.012Z",
+  "heartbeatAt": "2026-12-09T10:39:34.947Z",
+  "expiresAt": "2026-12-09T13:09:34.947Z",
   "checkpoint": {
-    "evidence": "Settled main ab9347ef; prior #1713 exact 3-file patch 6b5f4a27. Ordinary 10/12/16 lift replay and unchanged B5 SVG pass.",
-    "next": "Publish one exact three-file draft and observe natural exact-head CI; no ready/merge unless coordinator directs."
+    "evidence": "Draft #1724 02aa5d8b/tree953fa288; exact donor 3 files; fresh 10/12/16 ordinary replay and B5 SVG equal.",
+    "next": "Observe normal exact-head Validate and await coordinator before ready or merge.",
+    "blocker": "Ordinary hosted CI pending and the work remains unadopted evidence only."
   },
   "branch": "work/wick-ias-sw200-evidence-20261209",
   "predecessor": {
@@ -37,5 +38,6 @@
       "next": "Reacquire normal ownership after registration decision and exclusive Wick1712 handoff; inspect fresh main/exactheadCI, reconcile source, then fresh expected-head publication preflight",
       "blocker": "Registration decision absent; Wick1712 exclusive integration handoff pending; finalhead4CIjobs stillrunning at lastread"
     }
-  }
+  },
+  "pr": 1724
 }
