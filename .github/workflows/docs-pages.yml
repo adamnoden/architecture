@@ -53,7 +53,9 @@ jobs:
           restore-keys: ${{ runner.os }}-publication-fonts-v1-
 
       - name: Check repository health
-        run: npm run check
+        run: |
+          admission="$(python3 scripts/assemble-family-bath-pages.py --print-admission)"
+          OVID_FAMILY_BATH_PAGES_ADMITTED="$admission" npm run check
 
       - name: Build Working Edition PDF
         run: npm run publication:build
