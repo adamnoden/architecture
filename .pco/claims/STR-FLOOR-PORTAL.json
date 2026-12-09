@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 91,
-  "state": "released",
-  "leaseId": "0313e605-914f-4f58-9429-6484fa5eb5d8",
+  "generation": 92,
+  "state": "claimed",
+  "leaseId": "8fecbe6d-66d6-4ae7-aa56-4441a032cd26",
   "holder": {
     "kind": "chatgpt",
-    "label": "presite-pantry-review"
+    "label": "wick-str-pantry-g92-20261209"
   },
-  "claimedAt": "2026-12-08T16:17:13.578Z",
-  "heartbeatAt": "2026-12-08T17:09:09.126Z",
-  "expiresAt": "2026-12-08T17:09:09.126Z",
-  "branch": "work/str-pantry-bearing-20261208",
+  "claimedAt": "2026-12-09T08:31:02.181Z",
+  "heartbeatAt": "2026-12-09T08:31:02.181Z",
+  "expiresAt": "2026-12-09T12:01:02.181Z",
+  "branch": "work/wick-str-pantry-head-comparison-20261209",
   "predecessor": {
-    "leaseId": "d5546521-80fa-4427-b2c2-7f8834b36ff4",
-    "generation": 90,
-    "branch": "work/wick-str-rear-east-20261207",
-    "pr": 1697,
+    "leaseId": "0313e605-914f-4f58-9429-6484fa5eb5d8",
+    "generation": 91,
+    "branch": "work/str-pantry-bearing-20261208",
+    "pr": 1715,
     "checkpoint": {
-      "evidence": "Accepted #1697 on main 9cffc5ed exact tree e1f15dca; four fresh hosted workflows and five fresh native preflights passed. Former pantry cut and adjacent arch retained; only bounded hypothetical plan-fit accounting verified.",
-      "next": "Keep STR planned. To advance the physical path, obtain explicit HAD/STR solid-contact authority, finite bedding/top/bottom elevations and real lower load transfer for the former pantry span. Keep the adjacent open arch and its moment debt separate."
+      "evidence": "PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa; paired 215x30/215x60 plates preferred, finite bed and 17.07/14.92kN restraint pair unqualified. --heads/--check-heads/--check-section and A4 render verified. 17:08Z Validate48112972285 ADE48112972238 running, wind48112972267 queued.",
+      "next": "Release handoff; keep unmerged. After #1712 Wick exclusive handoff and registration decision, reacquire STR, reconcile current main, observe exact-head CI and fresh preflight. Next engineering join is actual qualified bed/masonry and signed roll restraint; preserve service cut."
     }
   },
   "recoverySource": {
-    "leaseId": "d5546521-80fa-4427-b2c2-7f8834b36ff4",
-    "generation": 90,
-    "branch": "work/wick-str-rear-east-20261207",
-    "pr": 1697,
+    "leaseId": "0313e605-914f-4f58-9429-6484fa5eb5d8",
+    "generation": 91,
+    "branch": "work/str-pantry-bearing-20261208",
+    "pr": 1715,
     "checkpoint": {
-      "evidence": "Accepted #1697 on main 9cffc5ed exact tree e1f15dca; four fresh hosted workflows and five fresh native preflights passed. Former pantry cut and adjacent arch retained; only bounded hypothetical plan-fit accounting verified.",
-      "next": "Keep STR planned. To advance the physical path, obtain explicit HAD/STR solid-contact authority, finite bedding/top/bottom elevations and real lower load transfer for the former pantry span. Keep the adjacent open arch and its moment debt separate."
+      "evidence": "PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa; paired 215x30/215x60 plates preferred, finite bed and 17.07/14.92kN restraint pair unqualified. --heads/--check-heads/--check-section and A4 render verified. 17:08Z Validate48112972285 ADE48112972238 running, wind48112972267 queued.",
+      "next": "Release handoff; keep unmerged. After #1712 Wick exclusive handoff and registration decision, reacquire STR, reconcile current main, observe exact-head CI and fresh preflight. Next engineering join is actual qualified bed/masonry and signed roll restraint; preserve service cut."
     }
-  },
-  "pr": 1715,
-  "checkpoint": {
-    "evidence": "PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa; paired 215x30/215x60 plates preferred, finite bed and 17.07/14.92kN restraint pair unqualified. --heads/--check-heads/--check-section and A4 render verified. 17:08Z Validate48112972285 ADE48112972238 running, wind48112972267 queued.",
-    "next": "Release handoff; keep unmerged. After #1712 Wick exclusive handoff and registration decision, reacquire STR, reconcile current main, observe exact-head CI and fresh preflight. Next engineering join is actual qualified bed/masonry and signed roll restraint; preserve service cut."
-  },
-  "releasedAt": "2026-12-08T17:09:09.126Z",
-  "releaseReason": "handoff"
+  }
 }
