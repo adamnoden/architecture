@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 26,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0cb16afc-1a07-431c-89ba-c3f86c5ae8eb",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-had-stair-governor-20261209"
   },
   "claimedAt": "2026-12-09T19:12:22.736Z",
-  "heartbeatAt": "2026-12-09T19:17:43.509Z",
-  "expiresAt": "2026-12-09T23:17:43.509Z",
+  "heartbeatAt": "2026-12-09T21:14:43.382Z",
+  "expiresAt": "2026-12-09T21:14:43.382Z",
   "branch": "work/wick-had-stair-governing-zones-20261209",
   "predecessor": {
     "leaseId": "db14c37d-5352-4c88-8372-fc650c338572",
@@ -35,5 +35,7 @@
     "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
     "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
     "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
-  }
+  },
+  "releasedAt": "2026-12-09T21:14:43.382Z",
+  "releaseReason": "handoff"
 }
