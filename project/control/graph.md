@@ -22,7 +22,9 @@ flowchart LR
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
     n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
+    n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>READY</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
+    n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -222,6 +224,7 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
+  class n_EDA_WORKING_ACCURACY ready;
   class n_IAS_RELEASE_EXEMPLAR ready;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;
@@ -229,6 +232,7 @@ flowchart LR
   class n_PLT_FINAL_PREP blocked;
   class n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE blocked;
   class n_PLT_PRINT_REVIEW blocked;
+  class n_ADE_PUBLIC_DOOR ready;
   class n_ADE_DOOR_WORKFLOW active;
   class n_BCR_BAY_DESIGN blocked;
   class n_ADE_DETAILS blocked;
@@ -290,6 +294,7 @@ flowchart LR
   subgraph g_PCO["PCO"]
     direction TB
     n_PCO_EXECUTABLE_DESIGN["PCO-EXECUTABLE-DESIGN<br/>Require executable design, early current-house integration and an editor-ready model contract<br/><b>DONE</b>"]
+    n_PCO_RELEASE_SURFACES["PCO-RELEASE-SURFACES<br/>Register the two bounded ordinary release-surface packets<br/><b>DONE</b>"]
     n_PCO_PRINCIPAL_FOUL_HOST["PCO-PRINCIPAL-FOUL-HOST<br/>Register the owner-directed principal shower waste-host comparison<br/><b>DONE</b>"]
     n_PCO_STAIR_ROUTE["PCO-STAIR-ROUTE<br/>Register the owner-directed source-bound stair route successor<br/><b>DONE</b>"]
     n_PCO_PRESITE_EDITION["PCO-PRESITE-EDITION<br/>Register a bounded pre-site edition finish track<br/><b>DONE</b>"]
@@ -354,10 +359,12 @@ flowchart LR
     n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
+    n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>READY</b>"]
     n_CCR_PLATE_PROJECTION["CCR-PLATE-PROJECTION<br/>Expose exact-scale candidate plan projection through the ordinary compiler<br/><b>DONE</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
     n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
     n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
+    n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -843,6 +850,7 @@ flowchart LR
   n_MRA_02 --> n_MRA_04
   n_MRA_03 --> n_MRA_04
   n_BCR_CONVERGENCE --> n_MRA_05
+  n_EDA_NARRATIVE --> n_EDA_WORKING_ACCURACY
   n_PLT_CURRENT_REVIEW --> n_PLT_PLAN_EXEMPLAR
   n_CCR_CURRENT_COMPILE --> n_CCR_PLATE_PROJECTION
   n_CCR_ASSEMBLY_INTEGRATION --> n_IAS_RELEASE_EXEMPLAR
@@ -873,6 +881,7 @@ flowchart LR
   n_PLT_FINAL_PREP --> n_PLT_PRINT_REVIEW
   n_EDA_ARGUMENT --> n_EDA_NARRATIVE
   n_EDA_ADAPTER --> n_EDA_NARRATIVE
+  n_ADE_BROWSER_EDITOR --> n_ADE_PUBLIC_DOOR
   n_ADE_BROWSER_EDITOR --> n_ADE_DOOR_WORKFLOW
   n_CCR_EDIT_CONTRACT --> n_ADE_DOOR_WORKFLOW
   n_DEL_BRIEF --> n_BCR_BAY_BRIEF
@@ -988,6 +997,7 @@ flowchart LR
   class n_CCR_CURRENT_GALLERY done;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_ADE_BROWSER_EDITOR done;
+  class n_PCO_RELEASE_SURFACES done;
   class n_PCO_PRINCIPAL_FOUL_HOST done;
   class n_PCO_STAIR_ROUTE done;
   class n_PCO_PRESITE_EDITION done;
@@ -1118,6 +1128,7 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
+  class n_EDA_WORKING_ACCURACY ready;
   class n_PLT_PLAN_EXEMPLAR done;
   class n_CCR_PLATE_PROJECTION done;
   class n_IAS_RELEASE_EXEMPLAR ready;
@@ -1134,6 +1145,7 @@ flowchart LR
   class n_PLT_PRINT_REVIEW blocked;
   class n_EDA_ARGUMENT done;
   class n_EDA_NARRATIVE done;
+  class n_ADE_PUBLIC_DOOR ready;
   class n_DEL_BRIEF done;
   class n_DEL_ISSUE_PROFILES done;
   class n_ADE_DOOR_WORKFLOW active;
