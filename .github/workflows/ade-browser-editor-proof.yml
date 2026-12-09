@@ -7,6 +7,9 @@ on:
       - 'project/ade/browser-editor/**'
       - 'project/ade/browser-editor-result.md'
       - 'project/ade/door-workflow*'
+      - 'project/ade/door-pages-*'
+      - 'scripts/assemble-family-bath-pages.py'
+      - '.github/workflows/docs-pages.yml'
       - 'compiler/reference-house/current-design/**'
       - 'project/str/studies/**'
       - 'compiler/publication-drawing-v2/**'
@@ -139,6 +142,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v6
         with:
           node-version-file: .nvmrc
@@ -159,6 +164,12 @@ jobs:
         run: |
           python project/ade/door-workflow-accessibility-test.py --dist "$RUNNER_TEMP/door-pages-review/architecture" --evidence "$RUNNER_TEMP/door-review/accessibility"
           python project/ade/door-workflow-recovery-test.py --pages-preview --dist "$RUNNER_TEMP/door-pages-review/architecture" --evidence "$RUNNER_TEMP/door-review/recovery"
+      - name: Prove admitted ordinary Pages assembly without uploading it
+        run: |
+          npm run docs:build -- --outDir "$RUNNER_TEMP/door-ordinary-site"
+          PYTHONDONTWRITEBYTECODE=1 python project/ade/door-pages-release-test.py \
+            "$RUNNER_TEMP/door-ordinary-site" "$RUNNER_TEMP/door-pages-review/architecture" \
+            "$RUNNER_TEMP/door-review/public-assembly.json"
       - name: Retain the door-only Pages-layout review artifact (not a deployment)
         uses: actions/upload-artifact@v6
         with:
@@ -174,3 +185,4 @@ jobs:
             ${{ runner.temp }}/door-review/accessibility
             ${{ runner.temp }}/door-review/recovery/*.png
             ${{ runner.temp }}/door-review/recovery/recovery-results.json
+            ${{ runner.temp }}/door-review/public-assembly.json
