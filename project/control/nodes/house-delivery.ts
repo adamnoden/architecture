@@ -3,6 +3,13 @@ import { defineNodes } from '../types.js'
 /** Owner-house delivery route. Publication completion is not a prerequisite. */
 export const houseDeliveryNodes = defineNodes([
   {
+    id: 'ADE-PUBLIC-DOOR', owners: ['ADE', 'SWE'],
+    title: 'Release the bounded Chrome Family Bath workflow on ordinary Pages',
+    dependencies: ['ADE-BROWSER-EDITOR'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Directed static public release; require exact accepted #1712 stage evidence and current Chrome and Pages verification.' },
+    closeoutEvidence: ['project/ade/public-door-result.md']
+  },
+  {
     id: 'DEL-BRIEF', owners: ['DEL'], title: 'Reconcile owner requirements and open project decisions',
     dependencies: [], lifecycle: 'complete', agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/del/owner-brief-result.md']
