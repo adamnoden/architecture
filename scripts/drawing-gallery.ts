@@ -239,13 +239,24 @@ export async function buildDrawingGallery(
     const viewTitles: Record<string, string> = {
       GROUND: 'Ground-floor plan', FIRST: 'First-floor plan', LOCATOR: 'Section locations', PRINCIPAL: 'Principal section',
       'SERVICE-SECTION': 'Service section', FRONT: 'Front elevation', REAR: 'Garden elevation', SERVICE: 'Service-side elevation',
-      'COURT-ENTRY': 'Courtyard entrance elevation', 'COURT-WINDOWS': 'Courtyard window elevation', ROOF: 'Roof plan', 'ROOF-WATER': 'Roof drainage plan',
+      'COURT-ENTRY': 'Courtyard entrance elevation', 'COURT-WINDOWS': 'Courtyard window elevation',
       'GROUND-SERVICES': 'Ground-floor service overlay', 'FIRST-SERVICES': 'First-floor service overlay', STRUCTURE: 'Structural overlay',
-      'ROOF-FAILURE': 'Roof water and failure overlay', 'EXTERNAL-ACCESS': 'External maintenance overlay', ADAPTATION: 'Future adaptation overlay'
+      'EXTERNAL-ACCESS': 'External maintenance overlay', ADAPTATION: 'Future adaptation overlay'
+    }
+    const roofStudies = {
+      ROOF: ['Roof plan (provisional form)', 'The twin pitches shown over the accepted layout are provisional. No roof assembly is selected.'],
+      'ROOF-WATER': ['Roof drainage plan (reservations only)', 'Dashed lines show space reserved for eaves collection, not a gutter design. Access, outlets and overflow remain unresolved.'],
+      'ROOF-FAILURE': ['Roof water and failure study', 'Marks the outer eaves, courtyard eaves and court. Outlet capacities, overflow and discharge routes remain unresolved.'],
+    } as const
+    const roofStudy = (view: keyof typeof roofStudies, scene: DrawingSceneV2, source: string) => {
+      const [title, description] = roofStudies[view]
+      current(scene, source, title, 'Provisional roof studies', description, 'study')
     }
     for (const view of layoutFamilyViews) {
       const scene = view === 'GROUND' || view === 'FIRST' ? currentPlans.plans[view] : createLayoutFamilyScene(view, 100)
-      current(scene, 'compiler/reference-house/georgian/layout-family.ts', viewTitles[view] ?? humanise(view.toLowerCase()), 'Coordinated drawings', '')
+      const source = 'compiler/reference-house/georgian/layout-family.ts'
+      if (view === 'ROOF' || view === 'ROOF-WATER') roofStudy(view, scene, source)
+      else current(scene, source, viewTitles[view] ?? humanise(view.toLowerCase()), 'Coordinated drawings', '')
     }
     for (const view of layoutAnalysisViews) {
       const scene = createLayoutAnalysisScene(view, 100)
@@ -253,7 +264,8 @@ export async function buildDrawingGallery(
       const source = 'compiler/reference-house/georgian/layout-analysis.ts'
       if (view === 'GROUND-SERVICES' || view === 'FIRST-SERVICES') {
         current(scene, source, title, 'Nominal service reservations', 'Spatial reservations from the Georgian layout.', 'study')
-      } else current(scene, source, title, 'Analysis overlays')
+      } else if (view === 'ROOF-FAILURE') roofStudy(view, scene, source)
+      else current(scene, source, title, 'Analysis overlays')
     }
     current(createCurrentSynthesisScene('BOOK', 'b5'), 'compiler/reference-house/georgian/sectional-synthesis.ts', 'Sectional isometric', 'Coordinated drawings', synthesisSource.scope)
     for (const view of exteriorViews) current(createExteriorIsometricScene(view, 'svg'), 'compiler/reference-house/georgian/exterior-isometrics.ts', `${humanise(view)} exterior isometric`, 'Coordinated drawings')
