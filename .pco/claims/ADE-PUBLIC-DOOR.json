@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-PUBLIC-DOOR",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8e07cd17-6380-4185-af26-c60f051db2f2",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Family Bath native-health navigation 20261209"
   },
   "claimedAt": "2026-12-09T17:36:20.856Z",
-  "heartbeatAt": "2026-12-09T17:38:38.403Z",
-  "expiresAt": "2026-12-09T20:05:38.403Z",
+  "heartbeatAt": "2026-12-09T19:06:02.201Z",
+  "expiresAt": "2026-12-09T19:06:02.201Z",
   "branch": "work/wick-ade-family-bath-native-health-20261209",
   "note": "Directed ADE/SWE discovery successor with original literal Pages health command. Exact g2/g3 red drafts preserved. Signed five-path local receipt, no deployment, draft only pending fresh exact gates.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Draft #1728 exact 90d202f5/a1815495 on b3d397a6; repaired CH-07 4/4, actual workflow env 7 cases, original NOM-09/print, Chrome and four exact artifact pins.",
     "next": "Require exact ordinary Validate seven jobs and Prove ADE, current native protections and separate coordinator GO; only then consider ready/merge.",
     "blocker": "Draft only; current exact natural hosted validation pending."
-  }
+  },
+  "releasedAt": "2026-12-09T19:06:02.201Z",
+  "releaseReason": "handoff"
 }
