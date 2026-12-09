@@ -6,6 +6,8 @@ This unbuilt courtyard house is 12 metres square, with a five-bay front and two 
 
 Start with the [plans, elevations and sections](../drawings.md), or see the house from [four corners](exterior-isometrics.md). These drawings show the accepted working layout. The roof and rainwater design remain provisional.
 
+<p v-if="familyBathPagesAdmitted"><a data-family-bath-preview="true" :href="withBase('/door.html')" target="_self">Try moving the Family Bath door</a> in Chrome. It changes the first-floor plan preview, not the house.</p>
+
 ## Current design basis
 
 The [Current House Basis](current-house-basis.md) records the accepted layout, where its dimensions come from and which older studies still apply. This is a pre-site study. A future home will need a surveyed London plot and a design checked against its conditions. The drawings and technical studies do not establish construction readiness.
@@ -129,3 +131,8 @@ Those checks establish only their encoded invariants. Structural capacity, fire 
 The Reference House remains a controlled architectural proposition independently of any one real site. The conditional DPL design-study programme is complete at its recorded bounded scope, and RSI is closed by owner scope decision; neither establishes real-site compatibility.
 
 A selected real plot, commission or explicit evidence-backed request would trigger a separate site-specific verification/deployment exercise using the recorded DPL evidence requirements. Until then, the theoretical plot remains sufficient for the current Reference House and book-resolution programme. No current record implies planning approval, utility/ground adequacy, whole-site suitability or a generally deployable site compiler.
+
+<script setup>
+import { withBase } from 'vitepress'
+import { data as familyBathPagesAdmitted } from './family-bath-pages-link.data'
+</script>

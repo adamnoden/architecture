@@ -6,16 +6,21 @@ from scratch to withdraw the route. This does not delete existing browser drafts
 The four byte pins below apply only to #1712's Chrome-tested static artifact.
 """
 import hashlib
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import stat
 import subprocess
 import sys
 import tempfile
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 GATE = ROOT / "project/ade/door-pages-admission.json"
 ASSETS = Path("assets/ade-door")
+REFERENCE_HOUSE = Path("reference-house/index.html")
+PREVIEW_HREF = "/architecture/door.html"
+PREVIEW_MARKER = "data-family-bath-preview"
 # #1712 fc5ffa267331aa8821be2fcb744393e9ec2fcc66; Actions 48097175016 artifact 16183214180.
 PINS = {
     Path("door.html"): "4aa19eb394827ed36c70ae599a425910161d5f84d7d7ed938616f686a2b91edf",
@@ -58,6 +63,39 @@ def require_available(site):
         require_absent(site / route)
 
 
+class PreviewLinks(HTMLParser):
+    """Find both marked and accidental links to the reserved preview route."""
+
+    def __init__(self):
+        super().__init__()
+        self.matches = []
+
+    def handle_starttag(self, tag, attrs):
+        markers = [value for name, value in attrs if name == PREVIEW_MARKER]
+        hrefs = [value for name, value in attrs if name == "href"]
+        targets = [value for name, value in attrs if name == "target"]
+        door_link = tag == "a" and any(
+            href and unquote(urlsplit(href).path).rstrip("/").rsplit("/", 1)[-1] in ("door", "door.html")
+            for href in hrefs
+        )
+        if markers or door_link:
+            self.matches.append((tag, markers, hrefs, targets))
+
+
+def require_reference_house_link(site, enabled):
+    page = site / REFERENCE_HOUSE
+    require_directory(page.parent)
+    if not stat.S_ISREG(page.lstat().st_mode):
+        raise ValueError(f"Expected a rendered Reference House page: {page}")
+    parser = PreviewLinks()
+    parser.feed(page.read_text(encoding="utf-8"))
+    parser.close()
+    # An explicit same-tab target lets the browser, not the VitePress SPA router, open this file.
+    expected = [("a", ["true"], [PREVIEW_HREF], ["_self"])] if enabled else []
+    if parser.matches != expected:
+        raise ValueError("Rendered Reference House preview link does not match Family Bath Pages admission")
+
+
 def pinned_bytes(path, expected):
     if not stat.S_ISREG(path.lstat().st_mode):
         raise ValueError(f"Expected a regular reviewed Family Bath file: {path}")
@@ -94,9 +132,11 @@ def stage(source, site):
         raise
 
 
-def assemble(site):
+def assemble(site, gate=GATE):
+    enabled = admitted(gate)
     require_available(site)
-    if not admitted(GATE):
+    require_reference_house_link(site, enabled)
+    if not enabled:
         print("Family Bath preview not admitted; Pages output unchanged.")
         return
     with tempfile.TemporaryDirectory(prefix="family-bath-pages-") as directory:
@@ -112,5 +152,8 @@ def assemble(site):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        sys.exit("Use: assemble-family-bath-pages.py SITE")
-    assemble(Path(sys.argv[1]).absolute())
+        sys.exit("Use: assemble-family-bath-pages.py SITE | --print-admission")
+    if sys.argv[1] == "--print-admission":
+        print("true" if admitted(GATE) else "false")
+    else:
+        assemble(Path(sys.argv[1]).absolute())
