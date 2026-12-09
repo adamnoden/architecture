@@ -18,7 +18,7 @@ The book's proposition is to trace approach, isolation, removal, damage and rein
 
 ## A short route for an architect
 
-Read this opening, then the house in **Part IV**, the intervention account in **chapter 26 of Part V**, and the comparison against conventional construction in **chapter 19**. **Evidence and Precedent Notes** distinguishes demonstrated results from proposed work. That route gives the claim, object, adverse tests and limits before the detailed vocabulary.
+In Part IV, start with the [two floor plans](part-iv.md#programme-before-symmetry), then the [section](part-iv.md#section-as-architecture). The [Study views](part-iv.md#quiet-walls-and-selective-infrastructure) compare fixed wainscot, timber panels and tile. They show how the finishes look in the room, not how to build them. For the intervention account, turn to **chapter 26 of Part V**; for the comparison with conventional construction, **chapter 19**. **Evidence and Precedent Notes** distinguishes demonstrated results from proposed work.
 
 For the continuous argument, continue through the preface and Parts I–II. Part I establishes the lifespan relationships and governing provisions; Part II develops their spatial and construction consequences. Part III introduces pattern selection and one demonstrated service-topology sequence, then leads directly into the house. The complete **Pattern Reference** follows Part VI, where it can be consulted without interrupting the worked argument. Pattern names and contents retain their identities; their position in the book is not a design sequence or maturity ranking.
 

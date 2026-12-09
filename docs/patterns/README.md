@@ -12,9 +12,9 @@ The current system contains **21 active patterns**, three strategies and four he
 
 Christopher Alexander's pattern-language work and his later return to generative sequences are major antecedents to both the pattern form and the proposition that design order matters. Ovid's House does not claim those concepts. Its project-specific machinery is the typed separation of evidence maturity, language maturity, pattern identity, implementation, project occurrence, semantic representation and compiler authority: one layer is not allowed to silently promote another.
 
-Alexander's work was also used explicitly in a later red-team of this corpus, which helped narrow the project's pattern-language claim. The surviving record does not establish Alexander as the origin of the project's initial pattern system, so that later documented use should not be rewritten as an origin story.
+Alexander's work informed a later review that narrowed the claim that these patterns form a language. The surviving record does not show that his work prompted the original pattern set.
 
-That asymmetry is deliberate evidence about maturity, not a graph-completion task. New edges or sequences should appear only when repeated design work demonstrates that they carry real generative knowledge.
+New connections belong in the set only when repeated design work shows how one decision informs another.
 
 Pattern identity is independent from evidence maturity. A pattern can have a stable place in the set while still requiring calculation, prototype work or professional review.
 

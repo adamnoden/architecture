@@ -207,11 +207,11 @@ The representative window relationship is:
 
 **permanent masonry opening → durable mounting/tolerance zone → replaceable frame → removable internal trim**.
 
-The architectural opening survives several frame generations. The frame can be changed without redefining the wall. Internal trim may expose fixing and tolerance zones, but the trim is not the primary environmental boundary.
+The masonry opening is intended to outlast the frame. The trim comes away first; it does not seal the wall.
 
 The same logic applies to doorsets in genuinely permanent openings.
 
-A slim thermally broken aluminium window remains a project comparator rather than a proprietary selection or general rule. The final product must still prove air, water, thermal, fixing, replacement and emergency-egress performance.
+At one north window in the furnished house study, the bare frame clears the opening outwards in the model, with sash, glazing and projecting fittings removed. Replacement would still require new perimeter seals. No product has been selected; the check does not prove fixing strength, safe handling, or the fitted window’s air, water, thermal or escape performance.
 
 ## What remains unresolved
 

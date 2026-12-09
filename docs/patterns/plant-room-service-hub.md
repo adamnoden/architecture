@@ -108,7 +108,7 @@ Commercial facilities guidance does not justify commercial-scale plant rooms in 
 
 ## Reference House application
 
-The Reference House places a compact service hub beside the principal vertical service zone, with a direct replacement path to an external door and without using ordinary kitchen cabinetry as plant accommodation.
+The Reference House puts the plant room beside the main service riser, apart from the kitchen. Its external door offers a possible route for equipment. The plans do not yet show that a component can be isolated, disconnected and carried out with enough room to work.
 
 ## Formalisation boundary
 

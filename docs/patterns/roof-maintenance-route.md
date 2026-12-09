@@ -98,7 +98,7 @@ HSG33 does not imply that every house needs a permanent roof hatch, walkway or a
 
 ## Reference House application
 
-Rear/secondary roof access is used only where it materially improves real maintenance tasks. Otherwise the Reference House preserves credible scaffold/MEWP interfaces and external maintenance geography.
+The Reference House has no selected roof hatch or fixed access route. Scaffolding or a mobile platform may be suitable, but their working positions are unresolved. The route for people, tools and replacement parts still needs to be shown.
 
 ## Formalisation boundary
 
