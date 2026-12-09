@@ -10,11 +10,11 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "1a5326c6f1a22a587b8fdbf94887d312ff24816d"
+    "project/ccr/studies/source-coverage.json": "ffe5d94d9ed983b45d7c2da7ffb3d4ef2e7ee8a9"
   },
   "cases": {
     "existing": {
-      "documentSha256": "7d0c41a6ec24408379927b4250e6a83c2dc5a1de0c7533855ba5367966fd2920",
+      "documentSha256": "ead4c75d3dfd674baa7b5f9367c375250e3301b21855525b36e29ef44b5426ba",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -24,7 +24,7 @@
       }
     },
     "higher-rims": {
-      "documentSha256": "7d189399674cc69c1e804c89fa8ad7e980d406b96ce54709f560bc9fea6fb446",
+      "documentSha256": "cc31f4ed981d40757801f4a5e5da029e2f6c5760b9c8daa00dd0d7eed4c7974c",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -34,7 +34,7 @@
       }
     },
     "low-rims": {
-      "documentSha256": "0c537ecfcebe342ac9f6e2190ab23e234fa9a3d775a942b27f926952bd4884e9",
+      "documentSha256": "5c1e2ea4b490eb463902c72ab819797a9052cdc04dd5ba6f8c9c1c7e134c94b6",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",
