@@ -1,24 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "EDA-WORKING-ACCURACY",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "b449fe74-88b3-4bef-8657-55c1feef2bd1",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "c96439d3-cade-41b2-9c2f-c9c7499556d0",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-eda-working-accuracy-20261209"
+    "label": "wick-eda-frozen-caption-20261209"
   },
-  "claimedAt": "2026-12-09T02:35:08.921Z",
-  "heartbeatAt": "2026-12-09T04:21:52.254Z",
-  "expiresAt": "2026-12-09T04:21:52.254Z",
-  "branch": "work/wick-eda-working-accuracy-20261209",
-  "note": "Directed ordinary Working Edition accuracy and paired publication checks only; open draft and wait for exact gated approval.",
-  "pr": 1720,
-  "checkpoint": {
-    "evidence": "Draft #1720; exact d7a1377c / 1925eb82 on 030f6553; ten-path reader correction and native pagination, matched A4/B5/Primer evidence",
-    "next": "Read exact hosted gates and installed editor Pages; hand over to coordinator for gated publication decision",
-    "blocker": "Draft only; wait for exact CI and coordinator go"
+  "claimedAt": "2026-12-09T04:24:34.837Z",
+  "heartbeatAt": "2026-12-09T04:24:34.837Z",
+  "expiresAt": "2026-12-09T07:24:34.837Z",
+  "branch": "work/wick-eda-working-accuracy-freeze-20261209",
+  "note": "Directed ordinary successor to red draft #1720 after verified g1 handoff; same reader output, frozen renderer restored. Draft only pending exact hosted gates.",
+  "predecessor": {
+    "leaseId": "b449fe74-88b3-4bef-8657-55c1feef2bd1",
+    "generation": 1,
+    "branch": "work/wick-eda-working-accuracy-20261209",
+    "pr": 1720,
+    "checkpoint": {
+      "evidence": "Draft #1720; exact d7a1377c / 1925eb82 on 030f6553; ten-path reader correction and native pagination, matched A4/B5/Primer evidence",
+      "next": "Read exact hosted gates and installed editor Pages; hand over to coordinator for gated publication decision",
+      "blocker": "Draft only; wait for exact CI and coordinator go"
+    }
   },
-  "releasedAt": "2026-12-09T04:21:52.254Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "b449fe74-88b3-4bef-8657-55c1feef2bd1",
+    "generation": 1,
+    "branch": "work/wick-eda-working-accuracy-20261209",
+    "pr": 1720,
+    "checkpoint": {
+      "evidence": "Draft #1720; exact d7a1377c / 1925eb82 on 030f6553; ten-path reader correction and native pagination, matched A4/B5/Primer evidence",
+      "next": "Read exact hosted gates and installed editor Pages; hand over to coordinator for gated publication decision",
+      "blocker": "Draft only; wait for exact CI and coordinator go"
+    }
+  }
 }
