@@ -24,7 +24,6 @@ flowchart LR
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>READY</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
-    n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -232,7 +231,6 @@ flowchart LR
   class n_PLT_FINAL_PREP blocked;
   class n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE blocked;
   class n_PLT_PRINT_REVIEW blocked;
-  class n_ADE_PUBLIC_DOOR ready;
   class n_ADE_DOOR_WORKFLOW active;
   class n_BCR_BAY_DESIGN blocked;
   class n_ADE_DETAILS blocked;
@@ -364,7 +362,7 @@ flowchart LR
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
     n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
     n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
-    n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>READY</b>"]
+    n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>DONE</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -1145,7 +1143,7 @@ flowchart LR
   class n_PLT_PRINT_REVIEW blocked;
   class n_EDA_ARGUMENT done;
   class n_EDA_NARRATIVE done;
-  class n_ADE_PUBLIC_DOOR ready;
+  class n_ADE_PUBLIC_DOOR done;
   class n_DEL_BRIEF done;
   class n_DEL_ISSUE_PROFILES done;
   class n_ADE_DOOR_WORKFLOW active;
