@@ -5,7 +5,7 @@ export const houseDeliveryNodes = defineNodes([
   {
     id: 'ADE-PUBLIC-DOOR', owners: ['ADE', 'SWE'],
     title: 'Release the bounded Chrome Family Bath workflow on ordinary Pages',
-    dependencies: ['ADE-BROWSER-EDITOR'], lifecycle: 'planned',
+    dependencies: ['ADE-BROWSER-EDITOR'], lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Directed static public release; require exact accepted #1712 stage evidence and current Chrome and Pages verification.' },
     closeoutEvidence: ['project/ade/public-door-result.md']
   },
