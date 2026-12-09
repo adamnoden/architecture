@@ -1,37 +1,33 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 89,
-  "state": "released",
-  "leaseId": "9a518d1b-3510-4db2-bd98-9210c3304719",
+  "generation": 90,
+  "state": "claimed",
+  "leaseId": "4a7bca93-d3a1-4244-b5a9-7b91f17c2ba1",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick parted-tee joined integrator 20261208"
+    "label": "wick-had-stair-governor-20261209"
   },
-  "claimedAt": "2026-12-08T10:07:35.555Z",
-  "heartbeatAt": "2026-12-08T12:11:16.344Z",
-  "expiresAt": "2026-12-08T12:11:16.344Z",
-  "checkpoint": {
-    "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-    "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
-  },
-  "branch": "work/wick-had-single-tee-joined-20261208",
-  "note": "Recover verified parted-tee authored delta and exact HAD/CCR identity-only provenance.",
+  "claimedAt": "2026-12-09T19:11:29.712Z",
+  "heartbeatAt": "2026-12-09T19:11:29.712Z",
+  "expiresAt": "2026-12-09T23:11:29.712Z",
+  "branch": "work/wick-had-stair-governing-zones-20261209",
   "predecessor": {
-    "leaseId": "d84fdc95-c94c-4d36-85f3-5014aa5dbcc9",
-    "generation": 88,
-    "branch": "work/wick-had-single-tee-socket-20261208"
-  },
-  "recoverySource": {
-    "leaseId": "1283cd7a-435b-497c-a618-d2a7545e87dd",
-    "generation": 87,
-    "branch": "work/wick-cold-arm-batch-integration-20261207",
-    "pr": 1700,
+    "leaseId": "9a518d1b-3510-4db2-bd98-9210c3304719",
+    "generation": 89,
+    "branch": "work/wick-had-single-tee-joined-20261208",
     "checkpoint": {
-      "evidence": "Exact #1699 recovery into draft #1700 received from generation 86 handoff: code head 16e404c480e369dfdc9349fe9e5da7b394c8cf11; accepted main 9cffc5ed1c9d172758cdc3f006960263bc8bad89. Scope is test-local batch performance, not lifecycle closure.",
-      "next": "Verify independence and adverse replays. Refresh live lease declaration and exact hosted preflight event, then guarded merge only after all gates."
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
     }
   },
-  "releasedAt": "2026-12-08T12:11:16.344Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "9a518d1b-3510-4db2-bd98-9210c3304719",
+    "generation": 89,
+    "branch": "work/wick-had-single-tee-joined-20261208",
+    "checkpoint": {
+      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
+      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
+    }
+  }
 }
