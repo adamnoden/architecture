@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "d277e2c8-685f-4cf0-8843-7c5f5b12d395",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "4a42aa57-5b15-4729-9284-3ae8c3da7202",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick HAD stair landing yaw 20261210"
+    "label": "Wick HAD stair research successor 20261210"
   },
-  "claimedAt": "2026-12-10T20:53:13.738Z",
-  "heartbeatAt": "2026-12-10T20:58:39.759Z",
-  "expiresAt": "2026-12-10T20:58:39.759Z",
-  "branch": "work/wick-stair-landing-yaw-20261210",
-  "note": "Directed evidence-only nominal upper-landing single-turn comparison; no design selection, carrying qualification, UI or lifecycle change.",
+  "claimedAt": "2026-12-10T21:10:30.853Z",
+  "heartbeatAt": "2026-12-10T21:10:30.853Z",
+  "expiresAt": "2026-12-11T01:10:30.853Z",
+  "branch": "work/wick-stair-landing-yaw-research-20261210",
+  "note": "Fresh directed successor to preserved draft #1736. Standalone HAD upper-landing comparison only; production bindings, installed acceptance and lifecycle unchanged.",
   "predecessor": {
-    "leaseId": "fce64106-ad36-4cc8-9271-cb688abc3b48",
-    "generation": 3,
-    "branch": "work/wick-had-stair-governing-zones-20261209",
-    "pr": 1729,
+    "leaseId": "d277e2c8-685f-4cf0-8843-7c5f5b12d395",
+    "generation": 4,
+    "branch": "work/wick-stair-landing-yaw-20261210",
+    "pr": 1736,
     "checkpoint": {
-      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
-      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
-      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
+      "evidence": "Draft #1736 exact head 8c92a2ef, base 4685311b, four additive paths, tree 5059edcc. Baseline, larger synthetic and deliberate failing 2D comparison previously independently verified.",
+      "next": "Wait for exact natural Validate/ADE/PLT and the preceding reader Pages live handoff; preserve draft pending separate exact authorization.",
+      "blocker": "Nominal object-only plan comparison; actual carried height, full 3D route, handlers, loft, installed and engineering acceptance remain withheld."
     }
   },
   "recoverySource": {
-    "leaseId": "fce64106-ad36-4cc8-9271-cb688abc3b48",
-    "generation": 3,
-    "branch": "work/wick-had-stair-governing-zones-20261209",
-    "pr": 1729,
+    "leaseId": "d277e2c8-685f-4cf0-8843-7c5f5b12d395",
+    "generation": 4,
+    "branch": "work/wick-stair-landing-yaw-20261210",
+    "pr": 1736,
     "checkpoint": {
-      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
-      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
-      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
+      "evidence": "Draft #1736 exact head 8c92a2ef, base 4685311b, four additive paths, tree 5059edcc. Baseline, larger synthetic and deliberate failing 2D comparison previously independently verified.",
+      "next": "Wait for exact natural Validate/ADE/PLT and the preceding reader Pages live handoff; preserve draft pending separate exact authorization.",
+      "blocker": "Nominal object-only plan comparison; actual carried height, full 3D route, handlers, loft, installed and engineering acceptance remain withheld."
     }
-  },
-  "pr": 1736,
-  "checkpoint": {
-    "evidence": "Draft #1736 exact head 8c92a2ef, base 4685311b, four additive paths, tree 5059edcc. Baseline, larger synthetic and deliberate failing 2D comparison previously independently verified.",
-    "next": "Wait for exact natural Validate/ADE/PLT and the preceding reader Pages live handoff; preserve draft pending separate exact authorization.",
-    "blocker": "Nominal object-only plan comparison; actual carried height, full 3D route, handlers, loft, installed and engineering acceptance remain withheld."
-  },
-  "releasedAt": "2026-12-10T20:58:39.759Z",
-  "releaseReason": "handoff"
+  }
 }
