@@ -5,6 +5,8 @@ const plateLinks = [
   { label: 'Study views', prose: 'quiet-walls-and-selective-infrastructure', asset: 'study-fixed', plate: 'fixed-study-plate' }
 ] as const
 
+const tiledView = { asset: 'study-tile', plate: 'tiled-study-plate' } as const
+
 function replaceOnce(markdown: string, marker: string, replacement: string, description: string): string {
   if (markdown.split(marker).length !== 2) throw new Error(`Expected one Working Edition ${description}`)
   return markdown.replace(marker, () => replacement)
@@ -19,12 +21,20 @@ export function linkWorkingEditionPlates(entryId: string, markdown: string): str
   }
 
   if (entryId === 'part-iv') {
-    for (const { asset, plate } of plateLinks) {
+    for (const { asset, plate } of [...plateLinks, tiledView]) {
       const marker = `data-plate-image="../../publication/current/${asset}.svg">\n<header class="hk-plate-header"><p class="hk-plate-title"`
       const id = `id="${plate}"`
       if (markdown.includes(id)) throw new Error(`Duplicate Working Edition plate anchor ${plate}`)
       markdown = replaceOnce(markdown, marker, `${marker} ${id}`, `plate for ${asset}`)
     }
+
+    const timberCaptionEnd = 'Owner aesthetic approval remains open.'
+    markdown = replaceOnce(
+      markdown,
+      `${timberCaptionEnd}</p>`,
+      `${timberCaptionEnd} Compare the <a href="#${tiledView.plate}">tiled view</a>.</p>`,
+      'Study timber caption'
+    )
   }
 
   return markdown
