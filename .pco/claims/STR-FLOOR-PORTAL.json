@@ -9,8 +9,8 @@
     "label": "Wick STR north receiving plan 20261210"
   },
   "claimedAt": "2026-12-10T16:19:27.377Z",
-  "heartbeatAt": "2026-12-10T16:19:27.377Z",
-  "expiresAt": "2026-12-10T20:19:27.377Z",
+  "heartbeatAt": "2026-12-10T16:22:16.138Z",
+  "expiresAt": "2026-12-10T20:22:16.138Z",
   "branch": "work/wick-str-north-receiver-plan-20261210",
   "note": "Directed evidence-only comparison of the existing structural receiving plan: paired finite plan allocation and rejected wider/too-high controls; no accepted bearing, signed route or graph closure.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Observe the fresh ordinary ADE, signed wind and Validate runs. Keep draft; separate future authorization and native exact preflight required before any readiness/merge. Keep engineering holds explicit.",
       "blocker": "Exact-head hosted validation pending; actual restraint, finite bedding/masonry, protected dry route and STR/RWT remain held."
     }
+  },
+  "pr": 1734,
+  "checkpoint": {
+    "evidence": "Draft #1734 head 78141d8b, base 5075938d, tree 024ff70b. One exact Markdown evidence result; native disjoint cell replay and both adverse controls independently reproduced.",
+    "next": "Observe the exact ordinary Validate run; separate coordinator GO and fresh native preflights before any readiness and merge.",
+    "blocker": "No physical bedding, below-pad or signed load route; 60 x 100 is plan-only, 100 x 100 width case and tested head-height fail admission."
   }
 }
