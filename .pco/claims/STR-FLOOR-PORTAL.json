@@ -1,43 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 92,
-  "state": "released",
-  "leaseId": "8fecbe6d-66d6-4ae7-aa56-4441a032cd26",
+  "generation": 93,
+  "state": "claimed",
+  "leaseId": "546e8572-c5a5-4d04-a734-85b009954e49",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-str-pantry-g92-20261209"
+    "label": "Wick STR north receiving plan 20261210"
   },
-  "claimedAt": "2026-12-09T08:31:02.181Z",
-  "heartbeatAt": "2026-12-09T10:34:44.529Z",
-  "expiresAt": "2026-12-09T10:34:44.529Z",
-  "branch": "work/wick-str-pantry-head-comparison-20261209",
+  "claimedAt": "2026-12-10T16:19:27.377Z",
+  "heartbeatAt": "2026-12-10T16:19:27.377Z",
+  "expiresAt": "2026-12-10T20:19:27.377Z",
+  "branch": "work/wick-str-north-receiver-plan-20261210",
+  "note": "Directed evidence-only comparison of the existing structural receiving plan: paired finite plan allocation and rejected wider/too-high controls; no accepted bearing, signed route or graph closure.",
   "predecessor": {
-    "leaseId": "0313e605-914f-4f58-9429-6484fa5eb5d8",
-    "generation": 91,
-    "branch": "work/str-pantry-bearing-20261208",
-    "pr": 1715,
+    "leaseId": "8fecbe6d-66d6-4ae7-aa56-4441a032cd26",
+    "generation": 92,
+    "branch": "work/wick-str-pantry-head-comparison-20261209",
+    "pr": 1723,
     "checkpoint": {
-      "evidence": "PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa; paired 215x30/215x60 plates preferred, finite bed and 17.07/14.92kN restraint pair unqualified. --heads/--check-heads/--check-section and A4 render verified. 17:08Z Validate48112972285 ADE48112972238 running, wind48112972267 queued.",
-      "next": "Release handoff; keep unmerged. After #1712 Wick exclusive handoff and registration decision, reacquire STR, reconcile current main, observe exact-head CI and fresh preflight. Next engineering join is actual qualified bed/masonry and signed roll restraint; preserve service cut."
+      "evidence": "Draft #1723 head bea083c6fbe99a7796273debc8e57013d0ca0c97, base 8a69b5c6649e494b4d08e1498b2f90e04625e20e, tree c8cf0aa3db1f9200c7b2f119364416ba7c770f18; exact seven-path #1715 delta. Fresh captures, three head cases, check-heads, check-section and unchanged transfers pass.",
+      "next": "Observe the fresh ordinary ADE, signed wind and Validate runs. Keep draft; separate future authorization and native exact preflight required before any readiness/merge. Keep engineering holds explicit.",
+      "blocker": "Exact-head hosted validation pending; actual restraint, finite bedding/masonry, protected dry route and STR/RWT remain held."
     }
   },
   "recoverySource": {
-    "leaseId": "0313e605-914f-4f58-9429-6484fa5eb5d8",
-    "generation": 91,
-    "branch": "work/str-pantry-bearing-20261208",
-    "pr": 1715,
+    "leaseId": "8fecbe6d-66d6-4ae7-aa56-4441a032cd26",
+    "generation": 92,
+    "branch": "work/wick-str-pantry-head-comparison-20261209",
+    "pr": 1723,
     "checkpoint": {
-      "evidence": "PR1715 9b3b80176cd2b239772402d4372998e1aebca8e9 tree 9c724b6636bd062427519af20fb87660b82584fa; paired 215x30/215x60 plates preferred, finite bed and 17.07/14.92kN restraint pair unqualified. --heads/--check-heads/--check-section and A4 render verified. 17:08Z Validate48112972285 ADE48112972238 running, wind48112972267 queued.",
-      "next": "Release handoff; keep unmerged. After #1712 Wick exclusive handoff and registration decision, reacquire STR, reconcile current main, observe exact-head CI and fresh preflight. Next engineering join is actual qualified bed/masonry and signed roll restraint; preserve service cut."
+      "evidence": "Draft #1723 head bea083c6fbe99a7796273debc8e57013d0ca0c97, base 8a69b5c6649e494b4d08e1498b2f90e04625e20e, tree c8cf0aa3db1f9200c7b2f119364416ba7c770f18; exact seven-path #1715 delta. Fresh captures, three head cases, check-heads, check-section and unchanged transfers pass.",
+      "next": "Observe the fresh ordinary ADE, signed wind and Validate runs. Keep draft; separate future authorization and native exact preflight required before any readiness/merge. Keep engineering holds explicit.",
+      "blocker": "Exact-head hosted validation pending; actual restraint, finite bedding/masonry, protected dry route and STR/RWT remain held."
     }
-  },
-  "pr": 1723,
-  "checkpoint": {
-    "evidence": "Draft #1723 head bea083c6fbe99a7796273debc8e57013d0ca0c97, base 8a69b5c6649e494b4d08e1498b2f90e04625e20e, tree c8cf0aa3db1f9200c7b2f119364416ba7c770f18; exact seven-path #1715 delta. Fresh captures, three head cases, check-heads, check-section and unchanged transfers pass.",
-    "next": "Observe the fresh ordinary ADE, signed wind and Validate runs. Keep draft; separate future authorization and native exact preflight required before any readiness/merge. Keep engineering holds explicit.",
-    "blocker": "Exact-head hosted validation pending; actual restraint, finite bedding/masonry, protected dry route and STR/RWT remain held."
-  },
-  "releasedAt": "2026-12-09T10:34:44.529Z",
-  "releaseReason": "handoff"
+  }
 }
