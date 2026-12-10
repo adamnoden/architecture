@@ -9,8 +9,8 @@
     "label": "Wick HAD stair research successor 20261210"
   },
   "claimedAt": "2026-12-10T21:10:30.853Z",
-  "heartbeatAt": "2026-12-10T21:10:30.853Z",
-  "expiresAt": "2026-12-11T01:10:30.853Z",
+  "heartbeatAt": "2026-12-10T21:30:11.476Z",
+  "expiresAt": "2026-12-11T01:30:11.476Z",
   "branch": "work/wick-stair-landing-yaw-research-20261210",
   "note": "Fresh directed successor to preserved draft #1736. Standalone HAD upper-landing comparison only; production bindings, installed acceptance and lifecycle unchanged.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Wait for exact natural Validate/ADE/PLT and the preceding reader Pages live handoff; preserve draft pending separate exact authorization.",
       "blocker": "Nominal object-only plan comparison; actual carried height, full 3D route, handlers, loft, installed and engineering acceptance remain withheld."
     }
+  },
+  "pr": 1737,
+  "checkpoint": {
+    "evidence": "Draft #1737, exact head 61d9f8d3, base 4685311b, tree 5a6c7481. Three stair cases unchanged, pinned original Working House and ordinary Study proof locally passed.",
+    "next": "Keep draft pending exact natural Validate and PLT, preceding reader Pages live and separate exact publication authorization.",
+    "blocker": "Nominal standalone object-only plan comparison; no physical operation, carried height, loft or design acceptance."
   }
 }
