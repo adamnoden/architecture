@@ -1,43 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "a584204c-6799-457c-b2ff-133a499af816",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "f56cebe6-4983-49d9-b210-c9e283ddff5b",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick HAD negative evidence integration 20261208"
+    "label": "Wick HAD principal foul A/B evidence 20261210"
   },
-  "claimedAt": "2026-12-08T18:33:31.665Z",
-  "heartbeatAt": "2026-12-08T20:42:53.608Z",
-  "expiresAt": "2026-12-08T20:42:53.608Z",
-  "checkpoint": {
-    "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
-    "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
-  },
-  "branch": "work/wick-had-family-frontage-proof-20261208",
+  "claimedAt": "2026-12-10T07:36:15.924Z",
+  "heartbeatAt": "2026-12-10T07:36:15.924Z",
+  "expiresAt": "2026-12-10T11:36:15.924Z",
+  "branch": "work/wick-had-principal-foul-ab-evidence-20261210",
+  "note": "Directed HAD-led MAT/IAS evidence-only comparison. Both pre-site hypotheses reject; no model, installed route, lifecycle or public Pages change. Exact five-file draft and natural checks only.",
   "predecessor": {
-    "leaseId": "d2f4dc12-1fa4-4bcb-8680-3322a24d9e15",
-    "generation": 3,
-    "branch": "work/had-shower-family-frontage-20261208",
-    "pr": 1714,
+    "leaseId": "a584204c-6799-457c-b2ff-133a499af816",
+    "generation": 4,
+    "branch": "work/wick-had-family-frontage-proof-20261208",
     "checkpoint": {
-      "evidence": "PR #1714 reviewed head19051a03963cc210b54aac5d68ac161c1e9b3931 tree da1d4ebb5c1354ec56683d4c5feb39a079687ab3; rejects 426.5/476.5/593.5 mm vs 600. #1705 preserved at 936fc0ea94d50330b5f3946d119d44397c3140c2/blob44c953cc3efdcdf5d66656436032a170154f2f74; #1702 distinct. Run 48105216429 four green, full health running at 17:08UTC; all local repo replay passed.",
-      "next": "Next assigned HAD coordinator reacquires lease, checks main after #1712 handoff/registration, updates lease declaration and reruns necessary exact-head CI/preflight, then integrates evidence only and retains node READY.",
-      "blocker": "Main sequencing held for #1712 handoff and registration; whole-repository and publication preflight gates outstanding at handoff."
+      "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
+      "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
     }
   },
   "recoverySource": {
-    "leaseId": "d2f4dc12-1fa4-4bcb-8680-3322a24d9e15",
-    "generation": 3,
-    "branch": "work/had-shower-family-frontage-20261208",
-    "pr": 1714,
+    "leaseId": "a584204c-6799-457c-b2ff-133a499af816",
+    "generation": 4,
+    "branch": "work/wick-had-family-frontage-proof-20261208",
     "checkpoint": {
-      "evidence": "PR #1714 reviewed head19051a03963cc210b54aac5d68ac161c1e9b3931 tree da1d4ebb5c1354ec56683d4c5feb39a079687ab3; rejects 426.5/476.5/593.5 mm vs 600. #1705 preserved at 936fc0ea94d50330b5f3946d119d44397c3140c2/blob44c953cc3efdcdf5d66656436032a170154f2f74; #1702 distinct. Run 48105216429 four green, full health running at 17:08UTC; all local repo replay passed.",
-      "next": "Next assigned HAD coordinator reacquires lease, checks main after #1712 handoff/registration, updates lease declaration and reruns necessary exact-head CI/preflight, then integrates evidence only and retains node READY.",
-      "blocker": "Main sequencing held for #1712 handoff and registration; whole-repository and publication preflight gates outstanding at handoff."
+      "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
+      "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
     }
-  },
-  "releasedAt": "2026-12-08T20:42:53.608Z",
-  "releaseReason": "handoff"
+  }
 }
