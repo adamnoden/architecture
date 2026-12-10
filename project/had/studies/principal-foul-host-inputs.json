@@ -1,0 +1,103 @@
+{
+  "schema": "had-principal-foul-rejected-comparison/1",
+  "basis": {
+    "referenceGeometryCommit": "9cffc5ed1c9d172758cdc3f006960263bc8bad89",
+    "validatedGeometryCommit": "46325ef85562b7a0f5178f8b39edcebc4b920611",
+    "house": "HAD-SERVICES-02",
+    "scope": "Authored trial overlay only. This file is not accepted house geometry, a fitted interface, or evidence of safe maintenance."
+  },
+  "fallComparisonDenominator": 40,
+  "westGallery": {
+    "disposition": "rejected",
+    "upper": [
+      [
+        10200,
+        6810,
+        3475
+      ],
+      [
+        8950,
+        6810,
+        3443.75
+      ]
+    ],
+    "lower": [
+      [
+        8950,
+        6810,
+        3000
+      ],
+      [
+        8950,
+        6810,
+        2744
+      ],
+      [
+        8950,
+        5200,
+        2703.75
+      ],
+      [
+        9800,
+        5200,
+        2682.5
+      ]
+    ],
+    "adversePortEastMm": 100,
+    "proposedOperatorStances": [
+      [
+        10300,
+        5200
+      ],
+      [
+        9800,
+        5750
+      ]
+    ],
+    "operatorBodyRadiusMm": 300,
+    "trialReleaseNorthMm": 50,
+    "trialInitialDownMm": 50,
+    "trialFurtherDownMm": 500,
+    "trialClosureUndersideZMm": 2540
+  },
+  "retainedSourceDrop": {
+    "disposition": "rejected",
+    "lower": [
+      [
+        10200,
+        6810,
+        3000
+      ],
+      [
+        10200,
+        6810,
+        2797.25
+      ],
+      [
+        10200,
+        6710,
+        2794.75
+      ],
+      [
+        10200,
+        5600,
+        2767
+      ],
+      [
+        9800,
+        5600,
+        2757
+      ],
+      [
+        9800,
+        5200,
+        2747
+      ],
+      [
+        9800,
+        5200,
+        2682.5
+      ]
+    ]
+  }
+}

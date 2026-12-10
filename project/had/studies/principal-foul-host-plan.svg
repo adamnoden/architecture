@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242mm" height="159mm" viewBox="0 0 242 159" role="img" aria-labelledby="title desc" data-view-id="had-principal-foul-rejected-plan" data-source-id="46325ef85562b7a0f5178f8b39edcebc4b920611 / underlying occupied geometry at 9cffc5ed1c9d172758cdc3f006960263bc8bad89" data-scale-denominator="50">
+<title id="title">Principal shower waste: two rejected routes</title>
+<desc id="desc">Paired matching plan crops from the occupied RC house. A relocates west and is rejected by dry access and the service spine; B retains the outside drop and is rejected by withdrawal and outdoor maintenance. Section S–S is the archived Y6810 cut. Both preserve the existing exit, openings and water route. This is not a scheme or installation drawing.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}.path-stroke-cut{stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-profile{stroke:#000000;stroke-width:0.35;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-primary{stroke:#000000;stroke-width:0.25;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-secondary{stroke:#000000;stroke-width:0.18;stroke-linecap:butt;stroke-linejoin:miter}</style>
+<rect x="0" y="0" width="242" height="159" class="fill-paper" data-entity="paper-1"/>
+<text x="10" y="8" class="text-marker" text-anchor="start" data-entity="title-2">PRINCIPAL SHOWER / TWO REJECTED WASTE ROUTES</text>
+<text x="10" y="13" class="text-note" text-anchor="start" data-entity="substrate-3">Occupied RC ground plan with overhead service projections · first FFL +3450 · slab +3370 / +3170</text>
+<text x="10" y="17" class="text-note" text-anchor="start" data-entity="disposition-4">Comparison only. Rear-east arch and cut retained; no route, formed penetration, first-release support or outfall selected.</text>
+<line x1="10" y1="20" x2="232" y2="20" class="line-secondary" data-entity="baseline-5"/>
+<text x="10" y="25" class="text-marker" text-anchor="start" data-entity="panel-a-6">A   REJECTED / RELOCATE WEST</text>
+<text x="128" y="25" class="text-marker" text-anchor="start" data-entity="panel-b-7">B   REJECTED / RETAIN OUTDOOR DROP</text>
+<rect x="49.45" y="47.5" width="45.55" height="24" class="line-secondary dash-overhead" data-entity="outdoor-passage-8" data-model-xywh-mm="9722.5,6300,2277.5,1200"/>
+<line x1="11.9" y1="65.5" x2="18.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-9"/>
+<line x1="18.4" y1="65.5" x2="24.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-10"/>
+<line x1="24.9" y1="65.5" x2="31.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-11"/>
+<line x1="31.4" y1="65.5" x2="37.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-12"/>
+<line x1="37.9" y1="65.5" x2="44.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-13"/>
+<line x1="44.4" y1="65.5" x2="50.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-14"/>
+<line x1="50.9" y1="65.5" x2="57.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-15"/>
+<line x1="57.4" y1="65.5" x2="63.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-16"/>
+<line x1="63.9" y1="65.5" x2="70.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-17"/>
+<line x1="70.4" y1="65.5" x2="76.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-18"/>
+<line x1="76.9" y1="65.5" x2="83.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-19"/>
+<line x1="83.4" y1="65.5" x2="89.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-20"/>
+<line x1="89.9" y1="65.5" x2="95" y2="55.938" class="line-secondary" data-entity="water-strip-hatch-21"/>
+<rect x="10" y="53.5" width="85" height="12" class="line-primary" data-entity="water-clear-strip-22" data-model-xywh-mm="7750,6600,4250,600"/>
+<rect x="39.06" y="71.5" width="3.88" height="53" class="fill-context" data-entity="retained-wall-service-spine-23" data-model-xywh-mm="9203,3650,194,2650" data-source="HAD-SERVICES-02" data-source-wall="service-spine"/>
+<rect x="39.06" y="31.7" width="3.88" height="15.8" class="fill-context" data-entity="retained-wall-service-spine-24" data-model-xywh-mm="9203,7500,194,790" data-source="HAD-SERVICES-02" data-source-wall="service-spine"/>
+<rect x="41" y="121.56" width="7" height="3.88" class="fill-context" data-entity="retained-wall-plant-intermediate-arch-25" data-model-xywh-mm="9300,3603,350,194" data-source="HAD-SERVICES-02" data-source-wall="plant-intermediate-arch"/>
+<rect x="73.5" y="121.56" width="21.5" height="3.88" class="fill-context" data-entity="retained-wall-plant-intermediate-arch-26" data-model-xywh-mm="10925,3603,1075,194" data-source="HAD-SERVICES-02" data-source-wall="plant-intermediate-arch"/>
+<rect x="41" y="71.5" width="54" height="10.39" class="fill-context" data-entity="retained-wall-plant-north-27" data-model-xywh-mm="9300,5780.5,2700,519.5" data-source="HAD-SERVICES-02" data-source-wall="plant-north"/>
+<rect x="10" y="29.01" width="10" height="5.38" class="fill-context" data-entity="retained-wall-rear-east-28" data-model-xywh-mm="7552.5,8155.5,697.5,269" data-source="HAD-SERVICES-02" data-source-wall="rear-east"/>
+<rect x="38" y="29.01" width="26" height="5.38" class="fill-context" data-entity="retained-wall-rear-east-29" data-model-xywh-mm="9150,8155.5,1300,269" data-source="HAD-SERVICES-02" data-source-wall="rear-east"/>
+<rect x="82" y="29.01" width="13" height="5.38" class="fill-context" data-entity="retained-wall-rear-east-30" data-model-xywh-mm="11350,8155.5,650,269" data-source="HAD-SERVICES-02" data-source-wall="rear-east"/>
+<rect x="15.25" y="110.96" width="4.575" height="3.08" class="fill-context" data-entity="retained-wall-protected-east-cross-31" data-model-xywh-mm="8012.5,4173,228.75,154" data-source="HAD-SERVICES-02" data-source-wall="protected-east-cross"/>
+<rect x="37.825" y="110.96" width="4.575" height="3.08" class="fill-context" data-entity="retained-wall-protected-east-cross-32" data-model-xywh-mm="9141.25,4173,228.75,154" data-source="HAD-SERVICES-02" data-source-wall="protected-east-cross"/>
+<rect x="42.94" y="37.11" width="52.06" height="10.39" class="fill-context" data-entity="retained-wall-east-passage-north-weather-33" data-model-xywh-mm="9397,7500,2603,519.5" data-source="HAD-SERVICES-02" data-source-wall="east-passage-north-weather"/>
+<rect x="39.06" y="47.5" width="10.39" height="24" class="fill-context" data-entity="retained-wall-gallery-east-water-weather-34" data-model-xywh-mm="9203,6300,519.5,1200" data-source="HAD-SERVICES-02" data-source-wall="gallery-east-water-weather"/>
+<rect x="44" y="104.9" width="15.2" height="15.2" class="line-secondary" data-entity="ground-water-stock-35" data-model-xywh-mm="9450,3870,760,760"/>
+<rect x="43" y="89.5" width="11" height="14" class="line-profile" data-entity="occupied-riser-36" data-model-xywh-mm="9400,4700,550,700"/>
+<rect x="57.5" y="84.5" width="13" height="13" class="line-secondary dash-overhead" data-entity="occupied-buffer-station-37" data-model-xywh-mm="10125,5000,650,650"/>
+<path d="M 70 91 L 69.971 90.412 L 69.885 89.829 L 69.742 89.258 L 69.543 88.704 L 69.292 88.172 L 68.989 87.667 L 68.638 87.194 L 68.243 86.757 L 67.806 86.362 L 67.333 86.011 L 66.828 85.708 L 66.296 85.457 L 65.742 85.258 L 65.171 85.115 L 64.588 85.029 L 64 85 L 63.412 85.029 L 62.829 85.115 L 62.258 85.258 L 61.704 85.457 L 61.172 85.708 L 60.667 86.011 L 60.194 86.362 L 59.757 86.757 L 59.362 87.194 L 59.011 87.667 L 58.708 88.172 L 58.457 88.704 L 58.258 89.258 L 58.115 89.829 L 58.029 90.412 L 58 91 L 58.029 91.588 L 58.115 92.171 L 58.258 92.742 L 58.457 93.296 L 58.708 93.828 L 59.011 94.333 L 59.362 94.806 L 59.757 95.243 L 60.194 95.638 L 60.667 95.989 L 61.172 96.292 L 61.704 96.543 L 62.258 96.742 L 62.829 96.885 L 63.412 96.971 L 64 97 L 64.588 96.971 L 65.171 96.885 L 65.742 96.742 L 66.296 96.543 L 66.828 96.292 L 67.333 95.989 L 67.806 95.638 L 68.243 95.243 L 68.638 94.806 L 68.989 94.333 L 69.292 93.828 L 69.543 93.296 L 69.742 92.742 L 69.885 92.171 L 69.971 91.588 Z" fill-rule="evenodd" class="line-primary" data-entity="occupied-buffer-38" data-complete-diameter-mm="600"/>
+<rect x="72.91" y="81.89" width="13" height="6" class="line-secondary" data-entity="plant-controls-context-39" data-model-xywh-mm="10895.5,5480.5,650,300"/>
+<line x1="51" y1="93.5" x2="71" y2="93.5" class="line-primary" data-entity="retained-east-foul-exit-40" data-status="historical-comparator" data-xyz-a="9800,5200,2682.5" data-xyz-b="10800,5200,2657.5"/>
+<line x1="71" y1="93.5" x2="71" y2="85" class="line-primary" data-entity="retained-east-foul-exit-41" data-status="historical-comparator" data-xyz-a="10800,5200,2657.5" data-xyz-b="10800,5625,2646.875"/>
+<line x1="71" y1="85" x2="95" y2="85" class="line-primary" data-entity="retained-east-foul-exit-42" data-status="historical-comparator" data-xyz-a="10800,5625,2646.875" data-xyz-b="12000,5625,2616.875"/>
+<line x1="10.5" y1="61.3" x2="96.3" y2="61.3" class="line-secondary dash-datum" data-entity="section-at-Y6810-43" data-cut-y-mm="6810"/>
+<text x="11.2" y="58.1" class="text-marker" text-anchor="start" data-entity="cut-end-west-44">S</text>
+<text x="97.2" y="58.1" class="text-marker" text-anchor="end" data-entity="cut-end-east-45">S</text>
+<text x="28.2" y="51.5" class="text-label" text-anchor="middle" data-entity="gallery-46">Dry gallery</text>
+<text x="83" y="51.5" class="text-label" text-anchor="middle" data-entity="passage-47">Outdoor passage</text>
+<text x="77" y="103.1" class="text-label" text-anchor="middle" data-entity="plant-48">Plant</text>
+<text x="44.4" y="102.5" class="text-note" text-anchor="start" data-entity="riser-49">Riser</text>
+<text x="67" y="99.5" class="text-note" text-anchor="start" data-entity="buffer-50">Buffer</text>
+<line x1="59" y1="61.3" x2="34" y2="61.3" class="line-profile dash-overhead" data-entity="A-upper-projected-51" data-status="rejected-not-adopted" data-xyz-a="10200,6810,3475" data-xyz-b="8950,6810,3443.75"/>
+<line x1="34" y1="61.3" x2="34" y2="93.5" class="line-profile dash-provisional" data-entity="A-lower-rejected-52" data-status="rejected-not-adopted" data-xyz-a="8950,6810,2744" data-xyz-b="8950,5200,2703.75"/>
+<line x1="34" y1="93.5" x2="51" y2="93.5" class="line-profile dash-provisional" data-entity="A-lower-rejected-53" data-status="rejected-not-adopted" data-xyz-a="8950,5200,2703.75" data-xyz-b="9800,5200,2682.5"/>
+<rect x="29.6" y="56.3" width="8.8" height="8.8" class="line-profile dash-provisional" data-entity="A-proposed-frame-54" data-model-xywh-mm="8730,6620,440,440"/>
+<rect x="31.6" y="56.3" width="8.8" height="8.8" class="line-secondary dash-overhead" data-entity="A-east-100-mm-negative-control-55" data-model-xywh-mm="8830,6620,440,440"/>
+<path d="M 32.85 60.15 L 35.15 60.15 L 35.15 62.45 L 32.85 62.45 Z" fill-rule="evenodd" class="line-primary fill-paper path-stroke-primary" data-entity="A-proposed-drop-56" data-model-xy-mm="8950,6810"/>
+<path d="M 57.85 60.15 L 60.15 60.15 L 60.15 62.45 L 57.85 62.45 Z" fill-rule="evenodd" class="line-primary fill-paper path-stroke-primary" data-entity="A-raised-upper-start-57" data-model-xy-mm="10200,6810"/>
+<path d="M 67 93.5 L 66.971 92.912 L 66.885 92.329 L 66.742 91.758 L 66.543 91.204 L 66.292 90.672 L 65.989 90.167 L 65.638 89.694 L 65.243 89.257 L 64.806 88.862 L 64.333 88.511 L 63.828 88.208 L 63.296 87.957 L 62.742 87.758 L 62.171 87.615 L 61.588 87.529 L 61 87.5 L 60.412 87.529 L 59.829 87.615 L 59.258 87.758 L 58.704 87.957 L 58.172 88.208 L 57.667 88.511 L 57.194 88.862 L 56.757 89.257 L 56.362 89.694 L 56.011 90.167 L 55.708 90.672 L 55.457 91.204 L 55.258 91.758 L 55.115 92.329 L 55.029 92.912 L 55 93.5 L 55.029 94.088 L 55.115 94.671 L 55.258 95.242 L 55.457 95.796 L 55.708 96.328 L 56.011 96.833 L 56.362 97.306 L 56.757 97.743 L 57.194 98.138 L 57.667 98.489 L 58.172 98.792 L 58.704 99.043 L 59.258 99.242 L 59.829 99.385 L 60.412 99.471 L 61 99.5 L 61.588 99.471 L 62.171 99.385 L 62.742 99.242 L 63.296 99.043 L 63.828 98.792 L 64.333 98.489 L 64.806 98.138 L 65.243 97.743 L 65.638 97.306 L 65.989 96.833 L 66.292 96.328 L 66.543 95.796 L 66.742 95.242 L 66.885 94.671 L 66.971 94.088 Z" fill-rule="evenodd" class="line-secondary dash-overhead" data-entity="A-east-R300-58" data-status="rejected-exact-stance"/>
+<line x1="60" y1="92.5" x2="62" y2="94.5" class="line-primary" data-entity="reject-east-59"/>
+<line x1="60" y1="94.5" x2="62" y2="92.5" class="line-primary" data-entity="reject-east-60"/>
+<path d="M 57 82.5 L 56.971 81.912 L 56.885 81.329 L 56.742 80.758 L 56.543 80.204 L 56.292 79.672 L 55.989 79.167 L 55.638 78.694 L 55.243 78.257 L 54.806 77.862 L 54.333 77.511 L 53.828 77.208 L 53.296 76.957 L 52.742 76.758 L 52.171 76.615 L 51.588 76.529 L 51 76.5 L 50.412 76.529 L 49.829 76.615 L 49.258 76.758 L 48.704 76.957 L 48.172 77.208 L 47.667 77.511 L 47.194 77.862 L 46.757 78.257 L 46.362 78.694 L 46.011 79.167 L 45.708 79.672 L 45.457 80.204 L 45.258 80.758 L 45.115 81.329 L 45.029 81.912 L 45 82.5 L 45.029 83.088 L 45.115 83.671 L 45.258 84.242 L 45.457 84.796 L 45.708 85.328 L 46.011 85.833 L 46.362 86.306 L 46.757 86.743 L 47.194 87.138 L 47.667 87.489 L 48.172 87.792 L 48.704 88.043 L 49.258 88.242 L 49.829 88.385 L 50.412 88.471 L 51 88.5 L 51.588 88.471 L 52.171 88.385 L 52.742 88.242 L 53.296 88.043 L 53.828 87.792 L 54.333 87.489 L 54.806 87.138 L 55.243 86.743 L 55.638 86.306 L 55.989 85.833 L 56.292 85.328 L 56.543 84.796 L 56.742 84.242 L 56.885 83.671 L 56.971 83.088 Z" fill-rule="evenodd" class="line-secondary dash-overhead" data-entity="A-north-R300-61" data-status="rejected-exact-stance"/>
+<line x1="50" y1="81.5" x2="52" y2="83.5" class="line-primary" data-entity="reject-north-62"/>
+<line x1="50" y1="83.5" x2="52" y2="81.5" class="line-primary" data-entity="reject-north-63"/>
+<path d="M 25.65 63.45 L 28.95 63.45 L 28.95 66.75 L 25.65 66.75 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="key-1-64"/>
+<text x="27.3" y="65.9" class="text-marker" text-anchor="middle" data-entity="key-number-1-65">1</text>
+<path d="M 37.35 86.65 L 40.65 86.65 L 40.65 89.95 L 37.35 89.95 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="key-2-66"/>
+<text x="39" y="89.1" class="text-marker" text-anchor="middle" data-entity="key-number-2-67">2</text>
+<path d="M 54.95 82.45 L 58.25 82.45 L 58.25 85.75 L 54.95 85.75 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="key-3-68"/>
+<text x="56.6" y="84.9" class="text-marker" text-anchor="middle" data-entity="key-number-3-69">3</text>
+<path d="M 49.85 92.35 L 52.15 92.35 L 52.15 94.65 L 49.85 94.65 Z" fill-rule="evenodd" class="line-primary fill-ink path-stroke-primary" data-entity="E-01-endpoint-only-70" data-model-xy-mm="9800,5200"/>
+<text x="44.4" y="97.1" class="text-marker" text-anchor="start" data-entity="E-01-label-71">E-01</text>
+<line x1="100.8" y1="37.7" x2="100.8" y2="32.7" class="line-primary" data-entity="north-arrow-72"/>
+<line x1="99.8" y1="34" x2="100.8" y2="32.7" class="line-primary" data-entity="north-arrow-head-left-73"/>
+<line x1="101.8" y1="34" x2="100.8" y2="32.7" class="line-primary" data-entity="north-arrow-head-right-74"/>
+<text x="100.8" y="32" class="text-marker" text-anchor="middle" data-entity="north-letter-75">N</text>
+<rect x="167.45" y="47.5" width="45.55" height="24" class="line-secondary dash-overhead" data-entity="outdoor-passage-76" data-model-xywh-mm="9722.5,6300,2277.5,1200"/>
+<line x1="129.9" y1="65.5" x2="136.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-77"/>
+<line x1="136.4" y1="65.5" x2="142.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-78"/>
+<line x1="142.9" y1="65.5" x2="149.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-79"/>
+<line x1="149.4" y1="65.5" x2="155.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-80"/>
+<line x1="155.9" y1="65.5" x2="162.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-81"/>
+<line x1="162.4" y1="65.5" x2="168.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-82"/>
+<line x1="168.9" y1="65.5" x2="175.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-83"/>
+<line x1="175.4" y1="65.5" x2="181.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-84"/>
+<line x1="181.9" y1="65.5" x2="188.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-85"/>
+<line x1="188.4" y1="65.5" x2="194.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-86"/>
+<line x1="194.9" y1="65.5" x2="201.3" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-87"/>
+<line x1="201.4" y1="65.5" x2="207.8" y2="53.5" class="line-secondary" data-entity="water-strip-hatch-88"/>
+<line x1="207.9" y1="65.5" x2="213" y2="55.938" class="line-secondary" data-entity="water-strip-hatch-89"/>
+<rect x="128" y="53.5" width="85" height="12" class="line-primary" data-entity="water-clear-strip-90" data-model-xywh-mm="7750,6600,4250,600"/>
+<rect x="157.06" y="71.5" width="3.88" height="53" class="fill-context" data-entity="retained-wall-service-spine-91" data-model-xywh-mm="9203,3650,194,2650" data-source="HAD-SERVICES-02" data-source-wall="service-spine"/>
+<rect x="157.06" y="31.7" width="3.88" height="15.8" class="fill-context" data-entity="retained-wall-service-spine-92" data-model-xywh-mm="9203,7500,194,790" data-source="HAD-SERVICES-02" data-source-wall="service-spine"/>
+<rect x="159" y="121.56" width="7" height="3.88" class="fill-context" data-entity="retained-wall-plant-intermediate-arch-93" data-model-xywh-mm="9300,3603,350,194" data-source="HAD-SERVICES-02" data-source-wall="plant-intermediate-arch"/>
+<rect x="191.5" y="121.56" width="21.5" height="3.88" class="fill-context" data-entity="retained-wall-plant-intermediate-arch-94" data-model-xywh-mm="10925,3603,1075,194" data-source="HAD-SERVICES-02" data-source-wall="plant-intermediate-arch"/>
+<rect x="159" y="71.5" width="54" height="10.39" class="fill-context" data-entity="retained-wall-plant-north-95" data-model-xywh-mm="9300,5780.5,2700,519.5" data-source="HAD-SERVICES-02" data-source-wall="plant-north"/>
+<rect x="128" y="29.01" width="10" height="5.38" class="fill-context" data-entity="retained-wall-rear-east-96" data-model-xywh-mm="7552.5,8155.5,697.5,269" data-source="HAD-SERVICES-02" data-source-wall="rear-east"/>
+<rect x="156" y="29.01" width="26" height="5.38" class="fill-context" data-entity="retained-wall-rear-east-97" data-model-xywh-mm="9150,8155.5,1300,269" data-source="HAD-SERVICES-02" data-source-wall="rear-east"/>
+<rect x="200" y="29.01" width="13" height="5.38" class="fill-context" data-entity="retained-wall-rear-east-98" data-model-xywh-mm="11350,8155.5,650,269" data-source="HAD-SERVICES-02" data-source-wall="rear-east"/>
+<rect x="133.25" y="110.96" width="4.575" height="3.08" class="fill-context" data-entity="retained-wall-protected-east-cross-99" data-model-xywh-mm="8012.5,4173,228.75,154" data-source="HAD-SERVICES-02" data-source-wall="protected-east-cross"/>
+<rect x="155.825" y="110.96" width="4.575" height="3.08" class="fill-context" data-entity="retained-wall-protected-east-cross-100" data-model-xywh-mm="9141.25,4173,228.75,154" data-source="HAD-SERVICES-02" data-source-wall="protected-east-cross"/>
+<rect x="160.94" y="37.11" width="52.06" height="10.39" class="fill-context" data-entity="retained-wall-east-passage-north-weather-101" data-model-xywh-mm="9397,7500,2603,519.5" data-source="HAD-SERVICES-02" data-source-wall="east-passage-north-weather"/>
+<rect x="157.06" y="47.5" width="10.39" height="24" class="fill-context" data-entity="retained-wall-gallery-east-water-weather-102" data-model-xywh-mm="9203,6300,519.5,1200" data-source="HAD-SERVICES-02" data-source-wall="gallery-east-water-weather"/>
+<rect x="162" y="104.9" width="15.2" height="15.2" class="line-secondary" data-entity="ground-water-stock-103" data-model-xywh-mm="9450,3870,760,760"/>
+<rect x="161" y="89.5" width="11" height="14" class="line-profile" data-entity="occupied-riser-104" data-model-xywh-mm="9400,4700,550,700"/>
+<rect x="175.5" y="84.5" width="13" height="13" class="line-secondary dash-overhead" data-entity="occupied-buffer-station-105" data-model-xywh-mm="10125,5000,650,650"/>
+<path d="M 188 91 L 187.971 90.412 L 187.885 89.829 L 187.742 89.258 L 187.543 88.704 L 187.292 88.172 L 186.989 87.667 L 186.638 87.194 L 186.243 86.757 L 185.806 86.362 L 185.333 86.011 L 184.828 85.708 L 184.296 85.457 L 183.742 85.258 L 183.171 85.115 L 182.588 85.029 L 182 85 L 181.412 85.029 L 180.829 85.115 L 180.258 85.258 L 179.704 85.457 L 179.172 85.708 L 178.667 86.011 L 178.194 86.362 L 177.757 86.757 L 177.362 87.194 L 177.011 87.667 L 176.708 88.172 L 176.457 88.704 L 176.258 89.258 L 176.115 89.829 L 176.029 90.412 L 176 91 L 176.029 91.588 L 176.115 92.171 L 176.258 92.742 L 176.457 93.296 L 176.708 93.828 L 177.011 94.333 L 177.362 94.806 L 177.757 95.243 L 178.194 95.638 L 178.667 95.989 L 179.172 96.292 L 179.704 96.543 L 180.258 96.742 L 180.829 96.885 L 181.412 96.971 L 182 97 L 182.588 96.971 L 183.171 96.885 L 183.742 96.742 L 184.296 96.543 L 184.828 96.292 L 185.333 95.989 L 185.806 95.638 L 186.243 95.243 L 186.638 94.806 L 186.989 94.333 L 187.292 93.828 L 187.543 93.296 L 187.742 92.742 L 187.885 92.171 L 187.971 91.588 Z" fill-rule="evenodd" class="line-primary" data-entity="occupied-buffer-106" data-complete-diameter-mm="600"/>
+<rect x="190.91" y="81.89" width="13" height="6" class="line-secondary" data-entity="plant-controls-context-107" data-model-xywh-mm="10895.5,5480.5,650,300"/>
+<line x1="169" y1="93.5" x2="189" y2="93.5" class="line-primary" data-entity="retained-east-foul-exit-108" data-status="historical-comparator" data-xyz-a="9800,5200,2682.5" data-xyz-b="10800,5200,2657.5"/>
+<line x1="189" y1="93.5" x2="189" y2="85" class="line-primary" data-entity="retained-east-foul-exit-109" data-status="historical-comparator" data-xyz-a="10800,5200,2657.5" data-xyz-b="10800,5625,2646.875"/>
+<line x1="189" y1="85" x2="213" y2="85" class="line-primary" data-entity="retained-east-foul-exit-110" data-status="historical-comparator" data-xyz-a="10800,5625,2646.875" data-xyz-b="12000,5625,2616.875"/>
+<line x1="128.5" y1="61.3" x2="214.3" y2="61.3" class="line-secondary dash-datum" data-entity="section-at-Y6810-111" data-cut-y-mm="6810"/>
+<text x="129.2" y="58.1" class="text-marker" text-anchor="start" data-entity="cut-end-west-112">S</text>
+<text x="215.2" y="58.1" class="text-marker" text-anchor="end" data-entity="cut-end-east-113">S</text>
+<text x="146.2" y="51.5" class="text-label" text-anchor="middle" data-entity="gallery-114">Dry gallery</text>
+<text x="203.8" y="51.5" class="text-label" text-anchor="middle" data-entity="passage-115">Outdoor passage</text>
+<text x="195" y="103.1" class="text-label" text-anchor="middle" data-entity="plant-116">Plant</text>
+<text x="162.4" y="102.5" class="text-note" text-anchor="start" data-entity="riser-117">Riser</text>
+<text x="185" y="99.5" class="text-note" text-anchor="start" data-entity="buffer-118">Buffer</text>
+<line x1="201.65" y1="36.7" x2="189" y2="36.7" class="line-secondary dash-overhead" data-entity="retained-rejected-inherited-collector-119" data-status="historical-comparator" data-xyz-a="11432.5,8040,2794.3125" data-xyz-b="10800,8040,2778.5"/>
+<line x1="189" y1="36.7" x2="189" y2="93.5" class="line-secondary dash-overhead" data-entity="retained-rejected-inherited-collector-120" data-status="historical-comparator" data-xyz-a="10800,8040,2778.5" data-xyz-b="10800,5200,2707.5"/>
+<line x1="189" y1="93.5" x2="169" y2="93.5" class="line-secondary dash-overhead" data-entity="retained-rejected-inherited-collector-121" data-status="historical-comparator" data-xyz-a="10800,5200,2707.5" data-xyz-b="9800,5200,2682.5"/>
+<rect x="185.4" y="49.5" width="7.2" height="16" class="line-profile dash-overhead" data-entity="legacy-collector-hatch-122" data-model-xywh-mm="10620,6600,360,800"/>
+<line x1="177" y1="61.3" x2="177" y2="63.3" class="line-profile dash-provisional" data-entity="B-lower-rejected-123" data-status="rejected-not-adopted" data-xyz-a="10200,6810,2797.25" data-xyz-b="10200,6710,2794.75"/>
+<line x1="177" y1="63.3" x2="177" y2="85.5" class="line-profile dash-provisional" data-entity="B-lower-rejected-124" data-status="rejected-not-adopted" data-xyz-a="10200,6710,2794.75" data-xyz-b="10200,5600,2767"/>
+<line x1="177" y1="85.5" x2="169" y2="85.5" class="line-profile dash-provisional" data-entity="B-lower-rejected-125" data-status="rejected-not-adopted" data-xyz-a="10200,5600,2767" data-xyz-b="9800,5600,2757"/>
+<line x1="169" y1="85.5" x2="169" y2="93.5" class="line-profile dash-provisional" data-entity="B-lower-rejected-126" data-status="rejected-not-adopted" data-xyz-a="9800,5600,2757" data-xyz-b="9800,5200,2747"/>
+<path d="M 175.85 60.15 L 178.15 60.15 L 178.15 62.45 L 175.85 62.45 Z" fill-rule="evenodd" class="line-primary fill-paper path-stroke-primary" data-entity="B-retained-outdoor-drop-127" data-model-xy-mm="10200,6810"/>
+<line x1="196" y1="81.89" x2="196" y2="61.3" class="line-secondary" data-entity="B-pod-distance-128"/>
+<line x1="194" y1="83.89" x2="198" y2="79.89" class="line-secondary" data-entity="B-pod-dimension-tick-129"/>
+<line x1="194" y1="63.3" x2="198" y2="59.3" class="line-secondary" data-entity="B-pod-dimension-tick-130"/>
+<rect x="198.5" y="69.345" width="23" height="3.3" class="fill-paper" data-entity="dimension-white-131"/>
+<text x="199.3" y="71.595" class="text-note" text-anchor="start" data-entity="pod-extent-132">1029.5 mm</text>
+<path d="M 171.95 56.95 L 175.25 56.95 L 175.25 60.25 L 171.95 60.25 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="key-4-133"/>
+<text x="173.6" y="59.4" class="text-marker" text-anchor="middle" data-entity="key-number-4-134">4</text>
+<path d="M 175.15 68.85 L 178.45 68.85 L 178.45 72.15 L 175.15 72.15 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="key-5-135"/>
+<text x="176.8" y="71.3" class="text-marker" text-anchor="middle" data-entity="key-number-5-136">5</text>
+<path d="M 191.95 60.65 L 195.25 60.65 L 195.25 63.95 L 191.95 63.95 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="key-6-137"/>
+<text x="193.6" y="63.1" class="text-marker" text-anchor="middle" data-entity="key-number-6-138">6</text>
+<path d="M 167.85 92.35 L 170.15 92.35 L 170.15 94.65 L 167.85 94.65 Z" fill-rule="evenodd" class="line-primary fill-ink path-stroke-primary" data-entity="E-01-endpoint-only-139" data-model-xy-mm="9800,5200"/>
+<text x="162.4" y="97.1" class="text-marker" text-anchor="start" data-entity="E-01-label-140">E-01</text>
+<line x1="218.8" y1="37.7" x2="218.8" y2="32.7" class="line-primary" data-entity="north-arrow-141"/>
+<line x1="217.8" y1="34" x2="218.8" y2="32.7" class="line-primary" data-entity="north-arrow-head-left-142"/>
+<line x1="219.8" y1="34" x2="218.8" y2="32.7" class="line-primary" data-entity="north-arrow-head-right-143"/>
+<text x="218.8" y="32" class="text-marker" text-anchor="middle" data-entity="north-letter-144">N</text>
+<line x1="10" y1="129" x2="105" y2="129" class="line-secondary" data-entity="column-a-rule-145"/>
+<line x1="128" y1="129" x2="232" y2="129" class="line-secondary" data-entity="column-b-rule-146"/>
+<text x="10" y="132" class="text-note" text-anchor="start" data-entity="A-legend-147">1  Frame +33 mm; 100 east fails by 67 mm.</text>
+<text x="10" y="136" class="text-note" text-anchor="start" data-entity="A-legend-148">2  Unformed spine crossing at Y5200.</text>
+<text x="10" y="140" class="text-note" text-anchor="start" data-entity="A-legend-149">3  E-01: both R300 working stances fail.</text>
+<text x="128" y="132" class="text-note" text-anchor="start" data-entity="B-legend-150">4  Retained drop starts outside the warm room.</text>
+<text x="128" y="136" class="text-note" text-anchor="start" data-entity="B-legend-151">5  Fixed pod underside blocks withdrawal.</text>
+<text x="128" y="140" class="text-note" text-anchor="start" data-entity="B-legend-152">6  Old hatch overlaps the hatched water strip 360 × 600.</text>
+<line x1="10" y1="146" x2="18" y2="146" class="line-profile dash-provisional" data-entity="line-key-153"/>
+<text x="19.4" y="146.8" class="text-note" text-anchor="start" data-entity="line-text-154">Rejected branch</text>
+<line x1="56" y1="146" x2="64" y2="146" class="line-secondary dash-overhead" data-entity="line-key-155"/>
+<text x="65.4" y="146.8" class="text-note" text-anchor="start" data-entity="line-text-156">Overhead / legacy</text>
+<line x1="108" y1="146" x2="116" y2="146" class="line-secondary dash-datum" data-entity="line-key-157"/>
+<text x="117.4" y="146.8" class="text-note" text-anchor="start" data-entity="line-text-158">Cut S–S</text>
+<line x1="141" y1="146" x2="149" y2="146" class="line-primary" data-entity="line-key-159"/>
+<text x="150.4" y="146.8" class="text-note" text-anchor="start" data-entity="line-text-160">Retained exit</text>
+<line x1="197" y1="146" x2="217" y2="146" class="line-profile" data-entity="scale-main-161"/>
+<line x1="197" y1="144.8" x2="197" y2="147.2" class="line-primary" data-entity="scale-tick-162"/>
+<line x1="207" y1="144.8" x2="207" y2="147.2" class="line-primary" data-entity="scale-tick-163"/>
+<line x1="217" y1="144.8" x2="217" y2="147.2" class="line-primary" data-entity="scale-tick-164"/>
+<text x="197" y="150" class="text-note" text-anchor="middle" data-entity="scale-text-165">0</text>
+<text x="217" y="150" class="text-note" text-anchor="middle" data-entity="scale-text-166">1 m</text>
+<text x="197" y="154" class="text-note" text-anchor="start" data-entity="scale-caption-167">1:50 at original size</text>
+<text x="10" y="154" class="text-note" text-anchor="start" data-entity="source-footer-168">Occupied geometry 46325ef8 · registered comparison · section S–S at Y6810</text>
+</svg>
