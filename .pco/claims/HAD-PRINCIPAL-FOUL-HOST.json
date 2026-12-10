@@ -9,8 +9,8 @@
     "label": "Wick HAD principal foul A/B evidence 20261210"
   },
   "claimedAt": "2026-12-10T07:36:15.924Z",
-  "heartbeatAt": "2026-12-10T07:36:15.924Z",
-  "expiresAt": "2026-12-10T11:36:15.924Z",
+  "heartbeatAt": "2026-12-10T07:46:04.167Z",
+  "expiresAt": "2026-12-10T11:46:04.167Z",
   "branch": "work/wick-had-principal-foul-ab-evidence-20261210",
   "note": "Directed HAD-led MAT/IAS evidence-only comparison. Both pre-site hypotheses reject; no model, installed route, lifecycle or public Pages change. Exact five-file draft and natural checks only.",
   "predecessor": {
@@ -30,5 +30,11 @@
       "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
       "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
     }
+  },
+  "pr": 1732,
+  "checkpoint": {
+    "evidence": "Draft #1732 exact a8aab549dee6306f2540f2ae8916c4b4f5d1b6f8 / tree c6d21631f7af1b99f85c52fa368a850c669d191a on 46325ef8. Five evidence-only paths; two rejected occupied-RC hypotheses, exact standalone read-only replay and regenerated drawings.",
+    "next": "Observe exact natural Validate and coordinator go before readiness or merge; preserve prior E-01 historical draft and all active source and acceptance holds.",
+    "blocker": "Draft stage. No installed route/model/lifecycle adoption; natural exact CI pending."
   }
 }
