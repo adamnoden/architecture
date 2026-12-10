@@ -22,7 +22,6 @@ flowchart LR
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
     n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
-    n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>READY</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
@@ -223,7 +222,6 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
-  class n_EDA_WORKING_ACCURACY ready;
   class n_IAS_RELEASE_EXEMPLAR ready;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;
@@ -357,7 +355,7 @@ flowchart LR
     n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
-    n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>READY</b>"]
+    n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>DONE</b>"]
     n_CCR_PLATE_PROJECTION["CCR-PLATE-PROJECTION<br/>Expose exact-scale candidate plan projection through the ordinary compiler<br/><b>DONE</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
     n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
@@ -1126,7 +1124,7 @@ flowchart LR
   class n_MRA_03 blocked;
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
-  class n_EDA_WORKING_ACCURACY ready;
+  class n_EDA_WORKING_ACCURACY done;
   class n_PLT_PLAN_EXEMPLAR done;
   class n_CCR_PLATE_PROJECTION done;
   class n_IAS_RELEASE_EXEMPLAR ready;
