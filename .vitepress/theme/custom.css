@@ -285,15 +285,11 @@
   display: block;
   width: 100%;
   height: auto;
-  background: #fff;
 }
 
-.ovids-homepage .home-drawing figcaption {
-  margin-top: 0.85rem;
-  font-family: var(--vp-font-family-base);
-  font-size: 0.75rem;
-  line-height: 1.6;
-  color: var(--vp-c-text-2);
+/* The transparent black linework needs light ink on the dark homepage paper. */
+.dark .ovids-homepage .home-drawing img {
+  filter: invert(0.82);
 }
 
 .ovids-homepage .home-note {
