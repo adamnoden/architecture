@@ -9,8 +9,8 @@
     "label": "Wick Working Edition accuracy record 20261210"
   },
   "claimedAt": "2026-12-10T01:28:29.893Z",
-  "heartbeatAt": "2026-12-10T01:28:29.893Z",
-  "expiresAt": "2026-12-10T05:28:29.893Z",
+  "heartbeatAt": "2026-12-10T01:30:34.698Z",
+  "expiresAt": "2026-12-10T05:30:34.698Z",
   "branch": "work/wick-eda-working-accuracy-record-20261210",
   "note": "Directed EDA/PUB record-only correction closeout with independent previously deployed ordinary reader evidence. Exact two-path draft and natural checks only; no authoring or public code change.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Read exact new full hosted validation and all typography gates, then coordinator go and fresh preflight",
       "blocker": "Draft only; fresh exact CI pending, #1720 failed and released"
     }
+  },
+  "pr": 1731,
+  "checkpoint": {
+    "evidence": "Draft #1731 exact 098f0bd819b850a86e33897efbf772b840b5813b / tree 5b638c760934e5369bb3d337bb5c5c392e18722c on cb5e24ee. Evidence and one terminal record only, rechecked against actual deployed ordinary Working Edition.",
+    "next": "Observe exact natural Validate, current canonical source and coordinator go before any readiness or merge.",
+    "blocker": "Draft; exact normal CI and separate merge authorisation pending."
   }
 }
