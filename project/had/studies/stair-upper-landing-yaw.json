@@ -1,0 +1,70 @@
+{
+  "schema": "had-upper-landing-one-yaw-study/1",
+  "source": {
+    "id": "RH-LAYOUT-REVISION-02",
+    "geometryDigest": "4f308e1c374606d61e3ab216a67157855db5b164dd7892734d7657714b872294"
+  },
+  "preferred": {
+    "caseId": "HAD-STAIR-NOMINAL-NORTH-200-01",
+    "startShiftNorthMm": 200,
+    "courtDoorId": "GROUND/grand-court-entry-south",
+    "courtDoorSwing": "right",
+    "semanticDigest": "67bd06af045c9f26c2c566063d61bf8efb61e181531b3447f1924e125b4092f4"
+  },
+  "cases": [
+    {
+      "id": "malm-10404821-package-1-comparison",
+      "case": {
+        "schema": "had-upper-landing-one-yaw-case/1",
+        "mode": "landing-quarter-turn",
+        "routeId": "top-to-bed2-door",
+        "openingId": "FIRST/bed2-door",
+        "payloadXYZMm": [
+          770,
+          100,
+          2050
+        ],
+        "pivotXYMm": [
+          2222.5,
+          3372.5
+        ]
+      }
+    },
+    {
+      "id": "synthetic-larger-800-by-120-comparison",
+      "case": {
+        "schema": "had-upper-landing-one-yaw-case/1",
+        "mode": "landing-quarter-turn",
+        "routeId": "top-to-bed2-door",
+        "openingId": "FIRST/bed2-door",
+        "payloadXYZMm": [
+          800,
+          120,
+          2050
+        ],
+        "pivotXYMm": [
+          2222.5,
+          3372.5
+        ]
+      }
+    },
+    {
+      "id": "adverse-broad-malm-pivot-30-toward-open-leaf",
+      "case": {
+        "schema": "had-upper-landing-one-yaw-case/1",
+        "mode": "broad-doorway-probe",
+        "routeId": "top-to-bed2-door",
+        "openingId": "FIRST/bed2-door",
+        "payloadXYZMm": [
+          770,
+          100,
+          2050
+        ],
+        "pivotXYMm": [
+          3870,
+          2650
+        ]
+      }
+    }
+  ]
+}
