@@ -1,43 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "fce64106-ad36-4cc8-9271-cb688abc3b48",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "d277e2c8-685f-4cf0-8843-7c5f5b12d395",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-had-stair-governor-20261209"
+    "label": "Wick HAD stair landing yaw 20261210"
   },
-  "claimedAt": "2026-12-09T19:09:46.078Z",
-  "heartbeatAt": "2026-12-09T21:16:51.786Z",
-  "expiresAt": "2026-12-09T21:16:51.786Z",
-  "branch": "work/wick-had-stair-governing-zones-20261209",
+  "claimedAt": "2026-12-10T20:53:13.738Z",
+  "heartbeatAt": "2026-12-10T20:53:13.738Z",
+  "expiresAt": "2026-12-11T00:53:13.738Z",
+  "branch": "work/wick-stair-landing-yaw-20261210",
+  "note": "Directed evidence-only nominal upper-landing single-turn comparison; no design selection, carrying qualification, UI or lifecycle change.",
   "predecessor": {
-    "leaseId": "05b366ff-1029-4e12-968b-9e8c647855bf",
-    "generation": 2,
-    "branch": "work/wick-had-loft-route-20261208",
-    "pr": 1703,
+    "leaseId": "fce64106-ad36-4cc8-9271-cb688abc3b48",
+    "generation": 3,
+    "branch": "work/wick-had-stair-governing-zones-20261209",
+    "pr": 1729,
     "checkpoint": {
-      "evidence": "Review draft #1703 at exact 0654bfbf on 6633220f; local ordinary lower CLI and seven finite candidate cases passed their expectations, with A +1950 eaves conditional only.",
-      "next": "Observe hosted checks, then hand off the retained review draft without merging. Coordinate roof massing and fire/structure only if this unadopted option is progressed."
+      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
+      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
+      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
     }
   },
   "recoverySource": {
-    "leaseId": "05b366ff-1029-4e12-968b-9e8c647855bf",
-    "generation": 2,
-    "branch": "work/wick-had-loft-route-20261208",
-    "pr": 1703,
+    "leaseId": "fce64106-ad36-4cc8-9271-cb688abc3b48",
+    "generation": 3,
+    "branch": "work/wick-had-stair-governing-zones-20261209",
+    "pr": 1729,
     "checkpoint": {
-      "evidence": "Review draft #1703 at exact 0654bfbf on 6633220f; local ordinary lower CLI and seven finite candidate cases passed their expectations, with A +1950 eaves conditional only.",
-      "next": "Observe hosted checks, then hand off the retained review draft without merging. Coordinate roof massing and fire/structure only if this unadopted option is progressed."
+      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
+      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
+      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
     }
-  },
-  "pr": 1729,
-  "checkpoint": {
-    "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
-    "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
-    "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
-  },
-  "releasedAt": "2026-12-09T21:16:51.786Z",
-  "releaseReason": "handoff"
+  }
 }
