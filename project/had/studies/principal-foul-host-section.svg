@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="113mm" viewBox="0 0 210 113" role="img" aria-labelledby="title desc" data-view-id="had-principal-foul-rejected-section" data-source-id="46325ef85562b7a0f5178f8b39edcebc4b920611 / underlying occupied geometry at 9cffc5ed1c9d172758cdc3f006960263bc8bad89" data-scale-denominator="25">
+<title id="title">Section S–S at Y6810: two rejected waste branches</title>
+<desc id="desc">Reference datums rather than unproved slab construction. Sections of two rejected trial branches show proposed upper and lower lines, intervening retained faces, and turns leaving the section. No component or installation is approved.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}.path-stroke-cut{stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-profile{stroke:#000000;stroke-width:0.35;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-primary{stroke:#000000;stroke-width:0.25;stroke-linecap:butt;stroke-linejoin:miter}.path-stroke-secondary{stroke:#000000;stroke-width:0.18;stroke-linecap:butt;stroke-linejoin:miter}</style>
+<rect x="0" y="0" width="210" height="113" class="fill-paper" data-entity="section-paper-169"/>
+<text x="9" y="8" class="text-marker" text-anchor="start" data-entity="section-title-170">PRINCIPAL SHOWER / SECTION S–S AT Y6810</text>
+<text x="9" y="13" class="text-note" text-anchor="start" data-entity="section-subtitle-171">Occupied RC level references and two rejected branch projections only</text>
+<text x="9" y="17" class="text-note" text-anchor="start" data-entity="section-caution-172">No horizontal slab edge, hole, pod body or connection detail is inferred.</text>
+<line x1="9" y1="20" x2="201" y2="20" class="line-secondary" data-entity="section-top-rule-173"/>
+<line x1="9" y1="33.4" x2="117" y2="33.4" class="line-secondary dash-datum" data-entity="level-First FFL-174" data-datumZMm="3450"/>
+<text x="9.2" y="32.96" class="text-note" text-anchor="start" data-entity="datum-label-175">First FFL +3450</text>
+<line x1="9" y1="36.6" x2="117" y2="36.6" class="line-secondary dash-datum" data-entity="level-RC top-176" data-datumZMm="3370"/>
+<text x="9.2" y="36.16" class="text-note" text-anchor="start" data-entity="datum-label-177">RC top +3370</text>
+<line x1="9" y1="44.6" x2="117" y2="44.6" class="line-secondary dash-datum" data-entity="level-RC soffit-178" data-datumZMm="3170"/>
+<text x="9.2" y="44.16" class="text-note" text-anchor="start" data-entity="datum-label-179">RC soffit +3170</text>
+<line x1="9" y1="55.8" x2="117" y2="55.8" class="line-secondary dash-datum" data-entity="level-Ext. soffit-180" data-datumZMm="2890"/>
+<text x="9.2" y="55.36" class="text-note" text-anchor="start" data-entity="datum-label-181">Ext. soffit +2890</text>
+<line x1="47.12" y1="29" x2="55" y2="29" class="line-primary" data-entity="upper-west-spine-face-separation-182"/>
+<line x1="46.32" y1="29.8" x2="47.92" y2="28.2" class="line-primary" data-entity="face-dimension-tick-183"/>
+<line x1="54.2" y1="29.8" x2="55.8" y2="28.2" class="line-primary" data-entity="face-dimension-tick-184"/>
+<path d="M 49.41 24.27 L 52.71 24.27 L 52.71 27.57 L 49.41 27.57 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="section-key-1-185"/>
+<text x="51.06" y="26.72" class="text-marker" text-anchor="middle" data-entity="section-number-186">1</text>
+<line x1="47.12" y1="47.4" x2="67.9" y2="47.4" class="line-primary" data-entity="ground-gallery-weather-face-separation-187"/>
+<line x1="46.32" y1="48.2" x2="47.92" y2="46.6" class="line-primary" data-entity="face-dimension-tick-188"/>
+<line x1="67.1" y1="48.2" x2="68.7" y2="46.6" class="line-primary" data-entity="face-dimension-tick-189"/>
+<path d="M 55.86 42.67 L 59.16 42.67 L 59.16 45.97 L 55.86 45.97 Z" fill-rule="evenodd" class="line-secondary fill-paper path-stroke-secondary" data-entity="section-key-2-190"/>
+<text x="57.51" y="45.12" class="text-marker" text-anchor="middle" data-entity="section-number-191">2</text>
+<line x1="87" y1="32.4" x2="37" y2="33.65" class="line-profile dash-provisional" data-entity="upper-A-on-cut-192" data-status="rejected-not-adopted" data-xyz-a="10200,6810,3475" data-xyz-b="8950,6810,3443.75"/>
+<line x1="37" y1="51.4" x2="37" y2="61.64" class="line-profile dash-provisional" data-entity="lower-A-on-cut-193" data-status="rejected-not-adopted" data-xyz-a="8950,6810,3000" data-xyz-b="8950,6810,2744"/>
+<line x1="87" y1="51.4" x2="87" y2="59.51" class="line-profile dash-provisional" data-entity="lower-B-on-cut-194" data-status="rejected-not-adopted" data-xyz-a="10200,6810,3000" data-xyz-b="10200,6810,2797.25"/>
+<path d="M 37 60.64 L 38 61.64 L 37 62.64 L 36 61.64 Z" fill-rule="evenodd" class="line-primary fill-paper path-stroke-primary" data-entity="horizontal-turn-out-of-section-195"/>
+<line x1="37" y1="61.64" x2="32" y2="64.64" class="line-secondary" data-entity="turn-leader-196"/>
+<text x="32" y="65.32" class="text-note" text-anchor="end" data-entity="turn-label-197">A turn +2744</text>
+<path d="M 87 58.51 L 88 59.51 L 87 60.51 L 86 59.51 Z" fill-rule="evenodd" class="line-primary fill-paper path-stroke-primary" data-entity="horizontal-turn-out-of-section-198"/>
+<line x1="87" y1="59.51" x2="96.6" y2="61.91" class="line-secondary" data-entity="turn-leader-199"/>
+<text x="96.6" y="62.59" class="text-note" text-anchor="start" data-entity="turn-label-200">B turn +2797.25</text>
+<text x="90.2" y="31.2" class="text-note" text-anchor="start" data-entity="A-upper-start-201">+3475</text>
+<text x="37" y="31.6" class="text-note" text-anchor="middle" data-entity="A-upper-end-202">+3443.75</text>
+<text x="36.2" y="49.44" class="text-marker" text-anchor="end" data-entity="union-A-missing-joined-assembly-203">A +3000</text>
+<text x="88.4" y="49.44" class="text-marker" text-anchor="start" data-entity="union-B-missing-joined-assembly-204">B +3000</text>
+<text x="25.4" y="41.2" class="text-label" text-anchor="middle" data-entity="dry-side-label-205">Dry gallery</text>
+<text x="91" y="43.04" class="text-label" text-anchor="middle" data-entity="exterior-side-label-206">Exterior passage below</text>
+<line x1="126" y1="26" x2="126" y2="93" class="line-secondary" data-entity="section-column-division-207"/>
+<text x="132" y="30" class="text-marker" text-anchor="start" data-entity="section-side-head-208">WHAT THE CUT SHOWS</text>
+<text x="132" y="37" class="text-note" text-anchor="start" data-entity="section-note-primary-209">1  Upper spine: X9203–9400.</text>
+<text x="132" y="41" class="text-note" text-anchor="start" data-entity="section-note-secondary-210">No formed sleeve is credited.</text>
+<text x="132" y="48" class="text-note" text-anchor="start" data-entity="section-note-primary-211">2  Ground weather separator: X9203–9722.5.</text>
+<text x="132" y="52" class="text-note" text-anchor="start" data-entity="section-note-secondary-212">The plan shows the lower turn and E-01.</text>
+<text x="132" y="59" class="text-note" text-anchor="start" data-entity="section-note-primary-213">A  The upper trial straddles finished level.</text>
+<text x="132" y="63" class="text-note" text-anchor="start" data-entity="section-note-secondary-214">Outlet, fitting and lawful support are held.</text>
+<text x="132" y="70" class="text-note" text-anchor="start" data-entity="section-note-primary-215">B  Full withdrawal reaches +2294.75 to +2600.</text>
+<text x="132" y="74" class="text-note" text-anchor="start" data-entity="section-note-secondary-216">The fixed underside at +2645 blocks it.</text>
+<line x1="9" y1="89" x2="17" y2="89" class="line-profile dash-provisional" data-entity="section-key-217"/>
+<text x="19" y="89.8" class="text-note" text-anchor="start" data-entity="section-legend-218">Rejected in-plane projection</text>
+<line x1="70" y1="89" x2="78" y2="89" class="line-secondary dash-datum" data-entity="datum-key-219"/>
+<text x="80" y="89.8" class="text-note" text-anchor="start" data-entity="datum-legend-220">Level reference only</text>
+<line x1="9" y1="95" x2="201" y2="95" class="line-secondary" data-entity="section-rule-221"/>
+<text x="9" y="100" class="text-marker" text-anchor="start" data-entity="section-footer-222">READ WITH PAIRED 1:50 PLAN / THIS SECTION 1:25 AT ORIGINAL SIZE</text>
+<text x="9" y="104" class="text-note" text-anchor="start" data-entity="section-disposition-223">Both alternatives rejected. No opening, maintenance operation or physical approval is represented.</text>
+<text x="9" y="108" class="text-note" text-anchor="start" data-entity="section-source-224">Occupied geometry 46325ef8 · trial coordinates pinned to source basis 9cffc5ed</text>
+</svg>
