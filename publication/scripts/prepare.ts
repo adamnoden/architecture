@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url'
 import { projectIdentity } from '../../project/identity.js'
 import { applyAdapter, createAdapterContext, dependenciesForAdapter } from '../adapters.js'
 import { applyPublicationFigures } from '../figures.js'
+import { linkWorkingEditionPlates } from '../reader-plate-links.js'
 import {
   primerPublicationEntries,
   publicationEntries,
@@ -184,6 +185,7 @@ for (const entry of entries) {
   markdown = applyAdapter(entry.adapter, markdown, createAdapterContext(entry.adapter, { repoRoot, workSourceRoot }))
   markdown = stripPreparedFrontmatter(entry.source, markdown)
   if (fullMode) markdown = applyPublicationFigures(entry.id, markdown)
+  if (workingMode) markdown = linkWorkingEditionPlates(entry.id, markdown)
   markdown = normalizePreparedHeading(entry, markdown)
   markdown = renderPublicationMermaid(markdown, preparedPath, (inputPath, outputPath) => {
     const mermaidArgs = ['-i', inputPath, '-o', outputPath, '-t', 'neutral', '-b', 'transparent']
