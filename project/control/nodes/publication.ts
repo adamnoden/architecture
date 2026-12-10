@@ -4,7 +4,7 @@ export const publicationNodes = defineNodes([
   {
     id: 'EDA-WORKING-ACCURACY', owners: ['EDA', 'PUB'],
     title: 'Correct source accuracy in the ordinary Working Edition',
-    dependencies: ['EDA-NARRATIVE'], lifecycle: 'planned',
+    dependencies: ['EDA-NARRATIVE'], lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Directed editorial corrections and reader-output verification only; no private, design or print release.' },
     closeoutEvidence: ['project/eda/working-accuracy-result.md']
   },
