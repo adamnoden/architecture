@@ -1,41 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 26,
-  "state": "released",
-  "leaseId": "0cb16afc-1a07-431c-89ba-c3f86c5ae8eb",
+  "generation": 27,
+  "state": "claimed",
+  "leaseId": "7d89c7f1-8209-411d-b712-e18a3d2c4683",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-had-stair-governor-20261209"
+    "label": "Wick IAS Study arrival evidence 20261211"
   },
-  "claimedAt": "2026-12-09T19:12:22.736Z",
-  "heartbeatAt": "2026-12-09T21:14:43.382Z",
-  "expiresAt": "2026-12-09T21:14:43.382Z",
-  "branch": "work/wick-had-stair-governing-zones-20261209",
+  "claimedAt": "2026-12-11T12:33:54.397Z",
+  "heartbeatAt": "2026-12-11T12:33:54.397Z",
+  "expiresAt": "2026-12-11T16:33:54.397Z",
+  "branch": "work/wick-ias-study-arrival-20261211",
+  "note": "Supplemental source-bound occupied Study arrival geometry with unchanged lighting decision and saved receipts; adds only the evidence note and one programme discovery link. No lighting design, installation, source account or lifecycle change.",
   "predecessor": {
-    "leaseId": "db14c37d-5352-4c88-8372-fc650c338572",
-    "generation": 25,
-    "branch": "work/wick-had-single-tee-joined-20261208",
+    "leaseId": "0cb16afc-1a07-431c-89ba-c3f86c5ae8eb",
+    "generation": 26,
+    "branch": "work/wick-had-stair-governing-zones-20261209",
+    "pr": 1729,
     "checkpoint": {
-      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
+      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
+      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
+      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
     }
   },
   "recoverySource": {
-    "leaseId": "db14c37d-5352-4c88-8372-fc650c338572",
-    "generation": 25,
-    "branch": "work/wick-had-single-tee-joined-20261208",
+    "leaseId": "0cb16afc-1a07-431c-89ba-c3f86c5ae8eb",
+    "generation": 26,
+    "branch": "work/wick-had-stair-governing-zones-20261209",
+    "pr": 1729,
     "checkpoint": {
-      "evidence": "Scratch tree 4cd73e54ee4fac9789ba46439fc4159825903742; exact 18-file replay and provenance parity",
-      "next": "Publish one draft after all four live scopes; exact hosted and native control validation only, no merge."
+      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
+      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
+      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
     }
-  },
-  "pr": 1729,
-  "checkpoint": {
-    "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
-    "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
-    "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
-  },
-  "releasedAt": "2026-12-09T21:14:43.382Z",
-  "releaseReason": "handoff"
+  }
 }
