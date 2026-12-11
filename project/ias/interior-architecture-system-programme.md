@@ -22,6 +22,8 @@ The [completed concept](workable-interior-concept-result.md) provides detailed v
 
 The owner has authorised the [adaptable room lighting and services package](adaptable-room-lighting-brief.md), tracked in [#1614](https://github.com/adamnoden/architecture/issues/1614). `IAS-ROOM-LIGHTING` is one shared IAS/HAD design packet: compare four furnished Study lighting arrangements, challenge the result in the kitchen, and resolve one component-grounded wall/skirting/service corner ready for physical trial. Lamps are the working default; ceiling lighting remains an available comparator. No universal cavity, complete panelled ceiling or acoustic improvement is selected by the brief.
 
+For the occupied Study, see the [arrival control location comparison](study-arrival-control-location.md) for the tested fixed fallback and latch-side control trial. This does not change the current lighting decision.
+
 The completed Crafted Room Kit and IAS-02S results are inputs, not reopened work. The new result feeds `TRIAD-GATE` and the existing owner review. `IAS-WORKABLE-DETAILS` retains subsequent detail development of the owner's selected family. Physical evidence, material admission and construction acceptance remain separate. This extends the existing programme without adding a lighting workstream or an extra owner gate.
 
 ## Question and scope
