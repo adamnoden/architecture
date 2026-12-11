@@ -9,8 +9,8 @@
     "label": "rwt-visible-ground-warning-20261211"
   },
   "claimedAt": "2026-12-11T22:33:01.034Z",
-  "heartbeatAt": "2026-12-11T22:42:30.659Z",
-  "expiresAt": "2026-12-11T23:27:30.659Z",
+  "heartbeatAt": "2026-12-11T23:20:48.734Z",
+  "expiresAt": "2026-12-12T00:05:48.734Z",
   "branch": "work/rwt-visible-ground-warning-20261211",
   "predecessor": {
     "leaseId": "18557e55-8705-4116-9a3e-f3883637c72e",
@@ -36,8 +36,8 @@
   },
   "pr": 1747,
   "checkpoint": {
-    "evidence": "Draft PR1747 checkpoint bc859bc9; source-bound X16800 section; raised witness comparison developing",
-    "next": "Finish continuous-view and ordinary compiler adverse replays",
-    "blocker": "Actual first harmful threshold and local flow transition unknown"
+    "evidence": "Draft PR1747 head d79b25435f457e1f43a445f19710333b0cd17841 tree00319c02b02827a030f417e76b9930ac43955700; final source-bound geometry and four ordinary replays; independent review and witness audit in PR",
+    "next": "Observe exact-head hosted checks and resolve any in-scope failures",
+    "blocker": "Actual first harm, distinct catch receiver connection and changed hydraulic profile remain explicitly unproved"
   }
 }
