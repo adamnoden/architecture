@@ -249,7 +249,7 @@ export const architectureNodes = defineNodes([
     owners: ['HAD', 'MAT', 'IAS'],
     title: 'Compare dry maintainable waste routes for the principal shower',
     dependencies: ['HAD-WATER-REPLAN', 'HAD-SERVICES-ADOPTION', 'MAT-INTERIORS'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed bounded comparison; HAD leads with MAT and IAS. Assign explicitly before feature work.' },
     closeoutEvidence: ['project/had/principal-foul-host-result.md']
   },
