@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 91,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "229f681c-d215-496d-9171-0d1736c1b40f",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick HAD high inlet evidence 20261211"
   },
   "claimedAt": "2026-12-11T02:29:14.634Z",
-  "heartbeatAt": "2026-12-11T02:31:47.451Z",
-  "expiresAt": "2026-12-11T06:31:47.451Z",
+  "heartbeatAt": "2026-12-11T04:30:16.718Z",
+  "expiresAt": "2026-12-11T04:30:16.718Z",
   "branch": "work/wick-had-high-inlet-evidence-20261211",
   "note": "One authored rejection of the modeled straight high continuation; no selected route, installation, lifecycle or default change. Ordinary supervised draft.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Draft #1739 exact head 000188a7, actual base 9a5379a4, tree fb7014aa; one path, source-bound retained Plant door comparison and exact adverse replay.",
     "next": "Wait for exact natural Validate and separate owner-directed publication decision; no ready or merge.",
     "blocker": "Excluded high straight route only; no alternative trajectory, selected system, installation or lifecycle acceptance."
-  }
+  },
+  "releasedAt": "2026-12-11T04:30:16.718Z",
+  "releaseReason": "handoff"
 }
