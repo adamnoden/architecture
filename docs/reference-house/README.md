@@ -4,7 +4,7 @@ This unbuilt courtyard house is 12 metres square, with a five-bay front and two 
 
 ## Drawings
 
-Start with the [plans, elevations and sections](../drawings.md), or see the house from [four corners](exterior-isometrics.md). These drawings show the accepted working layout. The roof and rainwater design remain provisional.
+In the [drawing gallery](../drawings.md), choose **Accepted layout** under **Design basis** for the current plans, elevations and sections. See the house from [four corners](exterior-isometrics.md). The roof and rainwater design remain provisional.
 
 ## Current design basis
 
