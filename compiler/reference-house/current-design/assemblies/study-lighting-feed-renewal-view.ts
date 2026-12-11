@@ -9,6 +9,7 @@ export function drawStudyFeedRenewal(r:Result,room:StudyLightingResult['commonRo
  const rect=(x:number,y:number,w:number,h:number,fill:string,stroke='#526266')=>`<rect x="${fmt(x)}" y="${fmt(y)}" width="${fmt(w)}" height="${fmt(h)}" fill="${fill}" stroke="${stroke}" stroke-width=".3"/>`
  const line=(x:number,y:number,xx:number,yy:number,colour='#526266',dash='')=>`<path d="M${fmt(x)} ${fmt(y)}L${fmt(xx)} ${fmt(yy)}" fill="none" stroke="${colour}" stroke-width=".35"${dash?` stroke-dasharray="${dash}"`:''}/>`
  const dim=(x:number,xx:number,y:number,label:string)=>line(x,y,xx,y)+line(x,y-1.5,x,y+1.5)+line(xx,y-1.5,xx,y+1.5)+text((x+xx)/2-label.length*.7,y-2,label,3)
+ if(!r.sourceSupported)return `<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297"><title>Study feed geometry withheld</title><text x="15" y="25">${esc(r.issues.join('; '))}</text></svg>\n`
  const cross=r.sourceBinding.crossings.find(c=>c.wallId==='study-L-north')!,full=cross.fullWallNormalRangeMm,core=cross.coreNormalRangeMm
  const sx=(v:number)=>23+v-full[0]!,cy=95,bore=r.travel.minimumBoreMm
  let out=text(15,18,'The Study lighting feed: keep access, remake the ends',7)

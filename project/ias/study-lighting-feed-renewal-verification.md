@@ -56,3 +56,19 @@ The targeted existing circuit adversarial test subsequently passed:
 **1 passed, 0 failed**, 82.886 s wall duration reported by Node. It exercises the existing tighter-bend, shallow-host, arch crossing, old low origin, overloaded source and missing-cable rejection controls. This result does not establish protected-tip bending or real pulling force.
 
 After standalone saved-document binding refresh, a concurrent three-file batch ran the new feed-renewal test plus existing cable-installation and lining-integration tests. **All four new feed-renewal tests passed**: ordinary compiler result; current/plausible/larger-tip replay; lost bore/missing evidence; installed washer/lost-access controls. The other two file workers failed with only file-level `test failed` messages, without an assertion stack or signal in the returned reporter output. Batch wall duration: 140.664 s. This is a failed batch; no pass is claimed for those two integration files and no definitive resource-failure diagnosis is inferred. They require sequential reruns after the final source changes and owning receipt refresh.
+
+## Final serialized ordinary-path verification
+
+After final production-source freeze, sequential regeneration of whole-cut and lining receipts, and a zero-finding source audit, the new feed-renewal tests passed on the actual ordinary compile path:
+
+`NODE_OPTIONS=--max-old-space-size=1024 node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-study-feed-renewal.test.ts`
+
+**4 passed, 0 failed**, 75.595 s reported duration. These cover the ordinary current compiler result and diagonal-entry guard, current/plausible 11 mm/failing 15 mm protected-tip envelopes, lost throat and missing evidence, and oversized washer/lost-access adverse controls. The production helper includes the final explicit X-side-entry/non-diagonal-wall supported domain and labels the conservative tool reservation. During execution the diagonal test fixture was rewritten from mutation to an equivalent immutable map solely to satisfy readonly typing; production behavior and assertion were unchanged. Final type checking applies to the immutable fixture.
+
+This supersedes the earlier source-binding-blocked new-test checkpoints. The earlier concurrent legacy file failures remain failures until their independent serialized reruns complete.
+
+The serialized legacy cable-installation rerun exposed a real integration regression:
+
+`NODE_OPTIONS=--max-old-space-size=1024 node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-study-cable-installation.test.ts`
+
+**2 passed, 1 failed**, 165.055 s. The existing 310 mm narrow-bay adverse case at line 120 should return its existing `GEOMETRY_REJECTED`/`sourceSupported: false` diagnostics. The new renewal helper instead throws `IAS_FEED_RENEWAL_X_SIDE_ENTRY_REQUIRED`, aborting the compile. This is an actual behavioral regression, not an inferred memory failure. The independent recommendation is to withhold the bounded renewal screen for unsupported entry geometry while retaining the owning compiler's rejected-design diagnostic contract. The lining-integration rerun was paused pending this correction; no success is claimed for it.

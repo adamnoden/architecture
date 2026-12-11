@@ -1,8 +1,8 @@
 {
   "schema": "ias-study-lighting-review/1",
   "methodSHA256": {
-    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "e9804ba7b0e96ebedcb16305fad19e6b52d0dc730c561dcae4eb1a3496a89006",
-    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts": "d0faa074f6c0f5062646768c07b772261e9291846c2f2bbf2a96885c6c259680",
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "7d781b081ba40eb0b5bd2bec32b880915c0a112ecb25a6d6b71472fadfb3c9d0",
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts": "5a4aa80c64fc022e2fa3ff29e96899e8d1c32fd2b6df16fd9e4244b7e9c59e73",
     "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
     "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
     "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "abb1ed93eeaef7afb34c4fb881a4bec91868c0c0963d286f59ce99a4fad6b676",
@@ -88,6 +88,7 @@
       },
       "feedRenewal": {
         "schema": "ias-study-feed-renewal-result/1",
+        "sourceSupported": true,
         "designDigest": "c37e4bd881fcb9eea953ac70f44b70874b054c919289ea42aeb7908df96d0512",
         "status": "REUSABLE_PRETERMINATED_MI_REJECTED",
         "sourceBinding": {
