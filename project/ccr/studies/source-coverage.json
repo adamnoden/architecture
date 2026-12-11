@@ -323,7 +323,9 @@
         "project/rwt/studies/raised-service-routes.mjs",
         "project/rwt/studies/court-service-feed.mjs",
         "project/rwt/studies/court-service-plate.mjs",
-        "project/rwt/studies/court-bypass-plate.mjs"
+        "project/rwt/studies/court-bypass-plate.mjs",
+        "compiler/reference-house/current-design/east-ground-observation.ts",
+        "project/rwt/studies/receiving-observation-drawings.mjs"
       ],
       "inputReceipts": [
         "project/had/studies/water-replan.json",
@@ -338,10 +340,12 @@
         "project/rwt/studies/court-bypass-choice.json",
         "project/rwt/studies/selected-receiving-interface.json",
         "project/str/studies/current-house-grid.json",
-        "project/rwt/studies/temporary-two-path-control.json"
+        "project/rwt/studies/temporary-two-path-control.json",
+        "project/rwt/studies/east-ground-observation.json"
       ],
       "authoredInputs": [
-        "project/rwt/studies/selected-receiving-interface.json"
+        "project/rwt/studies/selected-receiving-interface.json",
+        "project/rwt/studies/east-ground-observation.json"
       ],
       "receipts": [
         "project/rwt/studies/selected-water-event.json",
@@ -3325,7 +3329,7 @@
     "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
     "compiler/reference-house/current-design/structural-successor.ts": "9ae813ed40695e6e94df43caa0b45e7db54d02c4",
     "compiler/reference-house/current-design/inlet-support.ts": "a2404befdbeda6464bc9f772d25bccd8d78d2479",
-    "compiler/reference-house/current-design/engineering-document.ts": "135e7f96c56b22d08d9719b2b5810d4f721062a6",
+    "compiler/reference-house/current-design/engineering-document.ts": "651302cb5df9bdad6cd366a337ed0ef55f28869e",
     "project/had/inlet-assembly-convergence.md": "21719c69b3ec916043e53d7ae0891d5c6ce7aae5",
     "project/str/studies/floor-portal-fixed-wall-head.py": "807159aa9439837489d3e95f9bf359983635c342",
     "project/str/studies/floor-portal-north-transfer.py": "20f79473e3fd3e88351b3fa4d68ac1f1ef476d03",
@@ -3820,7 +3824,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "63a02a904246d660ecdc3af95d819d7bc9b7f4c8",
+    "project/ccr/studies/working-house-comparison.json": "44dfac90f6b4a18855ca6bc72378bf814ca7d40d",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3901,6 +3905,9 @@
     "project/oas/studies/window-replacement-case.json": "077a2ee10fc40bd760595296832a8b41890a2b13",
     "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857",
     "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4",
-    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103"
+    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+    "project/rwt/studies/east-ground-observation.json": "ea9ce68ca56487e286517e01c9dc6e90f4e77d1f",
+    "compiler/reference-house/current-design/east-ground-observation.ts": "cc938073af8ae4ad35c99e7761eaebcbd99a0969",
+    "project/rwt/studies/receiving-observation-drawings.mjs": "a270b0178aed039d6af284e19fee28a63b81437f"
   }
 }
