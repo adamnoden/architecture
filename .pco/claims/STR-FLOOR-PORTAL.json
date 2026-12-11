@@ -9,8 +9,8 @@
     "label": "north-loggia-roof-seat-team"
   },
   "claimedAt": "2026-12-11T22:31:22.763Z",
-  "heartbeatAt": "2026-12-11T22:31:22.763Z",
-  "expiresAt": "2026-12-11T23:16:22.763Z",
+  "heartbeatAt": "2026-12-11T22:40:59.756Z",
+  "expiresAt": "2026-12-11T23:25:59.756Z",
   "branch": "work/north-loggia-seat-20261211",
   "note": "Owner directed five-lane north-loggia section, low seat and simpler replacement comparison; no historical RC actions, no lifecycle closure.",
   "predecessor": {
@@ -34,5 +34,10 @@
       "next": "Observe the exact ordinary Validate run; separate coordinator GO and fresh native preflights before any readiness and merge.",
       "blocker": "No physical bedding, below-pad or signed load route; 60 x 100 is plan-only, 100 x 100 width case and tested head-height fail admission."
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote branch work/north-loggia-seat-20261211 at abf4b339a15d3c3fcbce644426e413bbb949a2cd preserves three source/load-path review reports; five lanes and independent senior challenge active.",
+    "next": "Finish ordinary saved-stage replay driver and source-bound drawings; integrate generated records and independently verify adverse cases; publish scoped draft.",
+    "blocker": "Current signed roof programme and lower portal positive tension path remain unavailable; draft fit comparison does not claim adequacy."
   }
 }
