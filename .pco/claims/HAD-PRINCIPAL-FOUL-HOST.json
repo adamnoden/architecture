@@ -1,42 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
-  "generation": 5,
-  "state": "released",
-  "leaseId": "f56cebe6-4983-49d9-b210-c9e283ddff5b",
+  "generation": 6,
+  "state": "claimed",
+  "leaseId": "5d85b12c-c6bc-49ef-8b4d-a16613bd6042",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick HAD principal foul A/B evidence 20261210"
+    "label": "Wick HAD foul comparison closeout 20261211"
   },
-  "claimedAt": "2026-12-10T07:36:15.924Z",
-  "heartbeatAt": "2026-12-10T09:24:49.623Z",
-  "expiresAt": "2026-12-10T09:24:49.623Z",
-  "branch": "work/wick-had-principal-foul-ab-evidence-20261210",
-  "note": "Directed HAD-led MAT/IAS evidence-only comparison. Both pre-site hypotheses reject; no model, installed route, lifecycle or public Pages change. Exact five-file draft and natural checks only.",
+  "claimedAt": "2026-12-11T09:31:43.640Z",
+  "heartbeatAt": "2026-12-11T09:31:43.640Z",
+  "expiresAt": "2026-12-11T13:31:43.640Z",
+  "branch": "work/wick-principal-foul-closeout-20261211",
+  "note": "Lifecycle-only closeout of registered pre-site comparison following both #1732 route rejections; no adoption, design, held engineering or dependency change.",
   "predecessor": {
-    "leaseId": "a584204c-6799-457c-b2ff-133a499af816",
-    "generation": 4,
-    "branch": "work/wick-had-family-frontage-proof-20261208",
+    "leaseId": "f56cebe6-4983-49d9-b210-c9e283ddff5b",
+    "generation": 5,
+    "branch": "work/wick-had-principal-foul-ab-evidence-20261210",
+    "pr": 1732,
     "checkpoint": {
-      "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
-      "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
+      "evidence": "Draft #1732 exact a8aab549dee6306f2540f2ae8916c4b4f5d1b6f8 / tree c6d21631f7af1b99f85c52fa368a850c669d191a on 46325ef8. Five evidence-only paths; two rejected occupied-RC hypotheses, exact standalone read-only replay and regenerated drawings.",
+      "next": "Observe exact natural Validate and coordinator go before readiness or merge; preserve prior E-01 historical draft and all active source and acceptance holds.",
+      "blocker": "Draft stage. No installed route/model/lifecycle adoption; natural exact CI pending."
     }
   },
   "recoverySource": {
-    "leaseId": "a584204c-6799-457c-b2ff-133a499af816",
-    "generation": 4,
-    "branch": "work/wick-had-family-frontage-proof-20261208",
+    "leaseId": "f56cebe6-4983-49d9-b210-c9e283ddff5b",
+    "generation": 5,
+    "branch": "work/wick-had-principal-foul-ab-evidence-20261210",
+    "pr": 1732,
     "checkpoint": {
-      "evidence": "Accepted main 5416a938; exact two-file #1714 negative comparison reapplied and native width witness reproduced unchanged.",
-      "next": "Publish one current-base evidence-only draft and await ordinary exact CI; scope remains open."
+      "evidence": "Draft #1732 exact a8aab549dee6306f2540f2ae8916c4b4f5d1b6f8 / tree c6d21631f7af1b99f85c52fa368a850c669d191a on 46325ef8. Five evidence-only paths; two rejected occupied-RC hypotheses, exact standalone read-only replay and regenerated drawings.",
+      "next": "Observe exact natural Validate and coordinator go before readiness or merge; preserve prior E-01 historical draft and all active source and acceptance holds.",
+      "blocker": "Draft stage. No installed route/model/lifecycle adoption; natural exact CI pending."
     }
-  },
-  "pr": 1732,
-  "checkpoint": {
-    "evidence": "Draft #1732 exact a8aab549dee6306f2540f2ae8916c4b4f5d1b6f8 / tree c6d21631f7af1b99f85c52fa368a850c669d191a on 46325ef8. Five evidence-only paths; two rejected occupied-RC hypotheses, exact standalone read-only replay and regenerated drawings.",
-    "next": "Observe exact natural Validate and coordinator go before readiness or merge; preserve prior E-01 historical draft and all active source and acceptance holds.",
-    "blocker": "Draft stage. No installed route/model/lifecycle adoption; natural exact CI pending."
-  },
-  "releasedAt": "2026-12-10T09:24:49.623Z",
-  "releaseReason": "handoff"
+  }
 }
