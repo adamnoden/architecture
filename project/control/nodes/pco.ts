@@ -4,7 +4,7 @@ export const pcoNodes = defineNodes([
   {
     id: 'PCO-ROOM-USE', owners: ['PCO'],
     title: 'Register the five owner-directed room-use editing lanes',
-    dependencies: [], lifecycle: 'complete',
+    dependencies: [], lifecycle: 'started',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed exceptional registry-only bootstrap recorded in PR #1746; no feature, deployment or design acceptance.' },
     closeoutEvidence: ['project/pco/room-use-registration.md']
   },

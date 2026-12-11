@@ -22,3 +22,5 @@ writers wait for the registered main and acquire their own normal leases.
 The first non-packet declaration was correctly rejected by CI because canonical
 node sources cannot use `Work: none`. The packet declaration and canonical
 bootstrap lease replace it; no validation or policy is weakened.
+
+Current main moved to `7f4584953e5f66230e229b050cd1b1e4b67acc52` while validation ran. Its sole change is Chapter 27 wording outside all room-use design, native and browser inputs. The registration is kept started while its source integration remains unaccepted; the earlier complete marker was premature. Both drafts carry current main before renewed exact-head validation. No room-use source revision or technical evidence is changed by that manuscript correction.
