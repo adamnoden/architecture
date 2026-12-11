@@ -9,8 +9,8 @@
     "label": "plant-complete-exchange-commander"
   },
   "claimedAt": "2026-12-11T22:33:59.240Z",
-  "heartbeatAt": "2026-12-11T23:25:29.616Z",
-  "expiresAt": "2026-12-12T00:10:29.616Z",
+  "heartbeatAt": "2026-12-11T23:32:44.028Z",
+  "expiresAt": "2026-12-12T00:17:44.028Z",
   "branch": "work/plant-complete-exchange-20261211",
   "note": "Owner-directed plant-only comparison from isolation interfaces; five subordinate evidence/implementation reviewers, one scoped draft PR; incoming route unchanged",
   "predecessor": {
@@ -36,9 +36,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1752 comment 7638526934 records hosted stale-structural-receipt failure and native 22-output regeneration; seven JSON provenance-only changes and exact WC witness equivalence independently verified; 84 structural Node tests passed",
-    "next": "Finish ordinary structural Python gate, push scoped provenance repair, observe new-head hosted validation, retain draft",
-    "blocker": "Old-head health failed stale provenance; remaining operation needs exact factory and physical evidence"
+    "evidence": "Draft #1752 head 1917a0fc04ed9875734c12fd4ec50f91b5c4be8e tree b90cd1c34480f4b3aea86e3de4a0154c466f1624; structural native22-output provenance refresh and strict WC pin verified; full ordinary test:str passed including84Node and completePythonchain",
+    "next": "Observe new-head Validate 48898570626 and specialised proofs; correct scoped failures if any; retain reviewed draft and release with named physical blockers",
+    "blocker": "New-head hosted checks pending; exact factory/interfaces/drainage/support and controlled handling remain unproved"
   },
   "pr": 1752
 }
