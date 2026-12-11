@@ -1,3 +1,4 @@
+import {drawStudyFeedRenewal} from '../../../compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.js';
 import {readEngineeringDocument} from '../../../compiler/reference-house/current-design/engineering-document.js';
 import {readEngineeringEditDocument} from '../../../compiler/reference-house/current-design/engineering-edit.js';
 import {stableJsonStringify} from '../../../compiler/core/identity.js';
@@ -27,7 +28,7 @@ const figures = {
   'adaptable-study-lighting-common-depth.svg': 'commonDepthCornerSvg',
 };
 const currentNames=['working-study-lighting-circuit.svg','working-study-lighting.results.json'];
-const ownedOutputs = new Set([...Object.keys(figures), resultName,...currentNames].map(name => 'project/ias/studies/' + name));
+const ownedOutputs = new Set([...Object.keys(figures), resultName,'study-lighting-feed-renewal.svg',...currentNames].map(name => 'project/ias/studies/' + name));
 function requireProducerSourceAudit() {
   const audit = auditSourceCoverage();
   const family = audit.families.find(family => family.id === 'ias-study-lighting');
@@ -62,7 +63,7 @@ function prepareWriteCompiler(designInput=readGeorgianDesignSnapshot()) {
     },
   };
 }
-const methods = ['compiler/reference-house/current-design/assemblies/study-cable-installation.ts','project/had/studies/incoming-water-geometry.mjs','compiler/reference-house/current-design/assemblies/study-structural-renewal.ts','compiler/reference-house/current-design/assemblies/study-room-kit.ts','project/ias/studies/study-structural-renewal.py','project/ias/studies/study-floor-handling.py','compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts','project/had/studies/service-interface-geometry.mjs', 'compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts', 'compiler/reference-house/current-design/assemblies/study-lighting-case.ts', 'compiler/reference-house/current-design/assemblies/study-lighting-corner.ts', 'compiler/reference-house/current-design/assemblies/study-lighting.ts', 'compiler/reference-house/current-design/assemblies/study-lighting-views.ts',
+const methods = ['compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts','compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts','compiler/reference-house/current-design/assemblies/study-cable-installation.ts','project/had/studies/incoming-water-geometry.mjs','compiler/reference-house/current-design/assemblies/study-structural-renewal.ts','compiler/reference-house/current-design/assemblies/study-room-kit.ts','project/ias/studies/study-structural-renewal.py','project/ias/studies/study-floor-handling.py','compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts','project/had/studies/service-interface-geometry.mjs', 'compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts', 'compiler/reference-house/current-design/assemblies/study-lighting-case.ts', 'compiler/reference-house/current-design/assemblies/study-lighting-corner.ts', 'compiler/reference-house/current-design/assemblies/study-lighting.ts', 'compiler/reference-house/current-design/assemblies/study-lighting-views.ts',
   'project/ias/studies/adaptable-study-lighting.mjs'];
 const methodSHA256 = Object.fromEntries(methods.map(path => [path, createHash('sha256').update(readFileSync(new URL(path, root))).digest('hex')]));
 const compile = check ? prepareCurrentDesignCompile(readGeorgianDesignSnapshot()) : prepareWriteCompiler();
@@ -104,6 +105,7 @@ const current=await workingCompile.studyLighting({schema:'ias-study-lighting-cas
 // family digest or a document SHA containing that digest: it creates a cycle.
 const controlling={design:working.design,stages:working.stages};
 const outputs = [
+ ['study-lighting-feed-renewal.svg',drawStudyFeedRenewal(current.lighting.circuit.feedRenewal,current.lighting.commonRoom)],
  [currentNames[0],drawStudyLightingCircuit(current.lighting)],
  [currentNames[1],JSON.stringify({schema:'ias-working-study-lighting/1',documentPath:'project/ccr/studies/working-house-comparison.json',controllingInputsSHA256:createHash('sha256').update(stableJsonStringify(controlling)).digest('hex'),controlling,methodSHA256,lighting:current.lighting,acceptance:'Actual saved Study/corner development; no installed, material, physical or owner acceptance.'},null,2)+'\n'],
   ...Object.entries(figures).map(([name, field]) => [name, baseline[field]]),

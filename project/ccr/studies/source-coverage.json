@@ -1280,7 +1280,9 @@
         "project/ias/studies/first-lighting-lining.ts",
         "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts",
         "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts",
-        "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts"
+        "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts",
+        "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts",
+        "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts"
       ],
       "authoredInputs": [
         "project/ias/studies/adaptable-study-lighting.json",
@@ -1305,7 +1307,8 @@
         "project/ias/studies/adaptable-study-lighting-construction.svg",
         "project/ias/studies/adaptable-study-lighting-common-depth.svg",
         "project/ias/studies/working-study-lighting-circuit.svg",
-        "project/ias/studies/working-study-lighting.results.json"
+        "project/ias/studies/working-study-lighting.results.json",
+        "project/ias/studies/study-lighting-feed-renewal.svg"
       ],
       "consumers": [
         "compiler/reference-house/current-design/compile.ts",
@@ -3518,17 +3521,17 @@
     "project/str/studies/global-mmd-mesh-cut-controls.json": "ca43d2e938f0d604abbd1bbc73e1d67cd82b6f48",
     "project/str/studies/wet-post-head-duties-proof.json": "47ed42d1b6ba8d2d703e65367b8b74b9ab8e8b50",
     "project/ias/adaptable-room-lighting-brief.md": "70f7030deee8a50c4c6491dfc20092db7b8fe8bd",
-    "project/ias/adaptable-room-lighting-result.md": "782e4e034b7f241a1e1b8114387614b462c0e7ed",
+    "project/ias/adaptable-room-lighting-result.md": "8df0f182093fd5a922a18e6cdd2c3e4304cf2c9d",
     "compiler/reference-house/current-design/assemblies/study-lighting.ts": "b52c49c624ebec090313e4d29a1279226de23946",
     "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "8bab5c5addd2c81833b1b985ecbad55b5d2e5a23",
-    "project/ias/studies/adaptable-study-lighting.mjs": "e212db7152a7e36b4b1b77f3fa6d6122c1b604e7",
+    "project/ias/studies/adaptable-study-lighting.mjs": "920ced9d4a9780b856268bfde7f649dc66dac4f4",
     "project/ias/studies/adaptable-study-lighting.json": "63b335e82c72518bb1346c3d70e9ce3bfa02bd9d",
-    "project/ias/studies/lighting-component-references.json": "e53ac5bf94308c1267e17e9ba3e5b6cdadae9830",
+    "project/ias/studies/lighting-component-references.json": "6504f0b315cc4b46a20810ffe0fce0503434a11b",
     "project/ias/studies/study-door-reveal.json": "58afaada3083a21bf103fe3a658db31807a75e26",
-    "project/ias/studies/adaptable-study-lighting.results.json": "868f81c92e70b596eacd8ea5dec8b48bfa87f9ce",
-    "project/ias/studies/adaptable-study-lighting-comparison.svg": "0316f99c965b7b26b6b9c34a54ce9aa706cc8536",
+    "project/ias/studies/adaptable-study-lighting.results.json": "9a70d5da229ecbd966389b12af1e55bc7321979a",
+    "project/ias/studies/adaptable-study-lighting-comparison.svg": "248164983ad3a803c8734e0cd49e3c7830333683",
     "project/ias/studies/adaptable-study-lighting-corner.svg": "d02a91918ce127e33b89e6e6eb391b7282b4157c",
-    "project/ias/studies/adaptable-study-lighting-routes.svg": "5aa34fcbb921a4f5af780fb9c395479947002a5b",
+    "project/ias/studies/adaptable-study-lighting-routes.svg": "cbd006b02dde2cacadab80909d00c613d6298794",
     "project/ias/studies/adaptable-kitchen-lighting.svg": "1861c38180fc9bcfec15c2e68e9c1a5f16a884c7",
     "compiler/reference-house/current-design/assemblies/study-room-kit-projection.ts": "9db26fe1d644380380287346bde263e0e6a426c4",
     "compiler/reference-house/current-design-study-lighting.test.ts": "4d8a47d03240b9839b8c9c77ea72d6d5a59608c5",
@@ -3805,10 +3808,10 @@
     "project/str/studies/current_finite_joint_signed_proof_test.py": "c8b2921ba44c5a30361962ea29143bcb04a5755e",
     "compiler/reference-house/current-design/assemblies/study-ordinary-handling.ts": "9f429c29f558d0870ad93dd8d34f99429399a05c",
     "compiler/reference-house/current-design-study-plan-applicability.test.ts": "dbb8baa4bc9242b7fb0e4383bea65c545b7b0ffc",
-    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "709374565df1133e4dc8de54fccdbd1d4a3f2dfb",
+    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "f8f60866a455b10dcac7a14ccf86bf3b10f83f09",
     "compiler/reference-house/current-design-study-lighting-circuit.test.ts": "080ef4f9ffc69afd39eedfb13bc62ff6b25b86aa",
     "project/ias/studies/working-study-lighting-circuit.svg": "f15826be583eb04a0f47722ece75305f3045e59b",
-    "project/ias/studies/working-study-lighting.results.json": "0b9433224ea3460369251b1430031da71e49f97d",
+    "project/ias/studies/working-study-lighting.results.json": "49faf72f6feb7d556070fc51d7d0361be7c051c8",
     "project/ias/studies/study-floor-handling.py": "99f909611ae0f1d1df9dcec6b7516a775b6b1b4b",
     "compiler/reference-house/current-design/assemblies/study-furniture-motion.ts": "93aa13c887624fae405ee78aada387ff46984a12",
     "project/ias/studies/study-furniture-motion.py": "76ec30124e3a955ae551cc6e4a2bdf2dddb7e409",
@@ -3820,7 +3823,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "63a02a904246d660ecdc3af95d819d7bc9b7f4c8",
+    "project/ccr/studies/working-house-comparison.json": "5c21d7ec33839a7dc8fa3c13acc3af1fa17dfac3",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3901,6 +3904,9 @@
     "project/oas/studies/window-replacement-case.json": "077a2ee10fc40bd760595296832a8b41890a2b13",
     "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857",
     "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4",
-    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103"
+    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "8d7d78711a3b938116185ad035401196c078139d",
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts": "267d8f0eec9accb41322e71f90287f17e7188f7f",
+    "project/ias/studies/study-lighting-feed-renewal.svg": "40feb2c277f097cdeabd90f091a8664653487670"
   }
 }

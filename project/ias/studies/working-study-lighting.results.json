@@ -10290,20 +10290,22 @@
     }
   },
   "methodSHA256": {
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "7d781b081ba40eb0b5bd2bec32b880915c0a112ecb25a6d6b71472fadfb3c9d0",
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts": "5a4aa80c64fc022e2fa3ff29e96899e8d1c32fd2b6df16fd9e4244b7e9c59e73",
     "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
     "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
     "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "abb1ed93eeaef7afb34c4fb881a4bec91868c0c0963d286f59ce99a4fad6b676",
     "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "019579278a991716de1faf8100facae6027adcbef4a65c1656af45ede10eb502",
     "project/ias/studies/study-structural-renewal.py": "8d1ba4401464dad6e5f8f8e53399620cf089a99d603c265093982f720ee40980",
     "project/ias/studies/study-floor-handling.py": "4672ae114b1eff5a2317a7f805ed3eb3b3811ccedbee4b547226bcfb6cad7b18",
-    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "18c342a7f48b10dfb5beb4e82d386fd3f47d2c6786ecda35088439804b1884ed",
+    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "f428c85e6ef376b99d7a2f7e12950c55b68383e2bc79fca51c90ea8eae4632a9",
     "project/had/studies/service-interface-geometry.mjs": "dc287c2f14c329d8709b2090e67a74b4f589c2ae3083883e54df2593c7a9a210",
     "compiler/reference-house/current-design/assemblies/study-lighting-common-depth.ts": "31d3aabf1d34296ba2247f0ced2b221e475793d5968f7c61808fed30140c089c",
     "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "105716ebc3bf7677357459197c727650c74ffaa698fbdd6bcfb1612c68fab2b8",
     "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "5a98200b9a377eab51d1e0c098efebd4762d4461f8f9f81eec745643da5ea659",
     "compiler/reference-house/current-design/assemblies/study-lighting.ts": "322634effb83407d9459d73f5d3ff82b13c7aba1a08afaf4ceee5c721a52b960",
     "compiler/reference-house/current-design/assemblies/study-lighting-views.ts": "3265aba1044aae2f7db171e672a3e0e7a06e0271909d10c25f155eab8e970763",
-    "project/ias/studies/adaptable-study-lighting.mjs": "8a228d3697cbac4ef4e828c14ac169ad04338555c7027d95ec3efc3c2ee4ea08"
+    "project/ias/studies/adaptable-study-lighting.mjs": "2e51b39e898401bbac53aa6cca9369d1e2ed51df839588128d7299ae2473169d"
   },
   "lighting": {
     "schema": "ias-study-lighting/1",
@@ -10342,14 +10344,14 @@
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "inputsSHA256": {
         "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-        "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
+        "project/ias/studies/lighting-component-references.json": "dba1a963043481b9aa2b089a61d0ac46e80f2a43ab36239b5f2df1746cece355"
       }
     },
-    "caseDigest": "2d17d47aa283a295c34420b304b3a2f04815171a2db382121689fdb24030a85e",
+    "caseDigest": "c82216fe6d8d27550c6fe7c84833b771a5085aa009d2679eae0a19e437157856",
     "circuit": {
       "schema": "ias-study-circuit/1",
       "status": "SPECIFIED_DEVELOPMENT",
-      "designDigest": "96b77666e3b727d3d9c56dda4bd69a34d71fab5ba1c0a375de49151fee8b47f3",
+      "designDigest": "5891c669326c9338182f617ea39acd479430fcff41df0c81c1915828c9975df1",
       "source": {
         "room": {
           "currentPlanBasis": "RH-LAYOUT-REVISION-02",
@@ -10372,13 +10374,219 @@
         "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
         "inputsSHA256": {
           "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-          "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
+          "project/ias/studies/lighting-component-references.json": "dba1a963043481b9aa2b089a61d0ac46e80f2a43ab36239b5f2df1746cece355"
         }
+      },
+      "feedRenewal": {
+        "schema": "ias-study-feed-renewal-result/1",
+        "sourceSupported": true,
+        "designDigest": "c37e4bd881fcb9eea953ac70f44b70874b054c919289ea42aeb7908df96d0512",
+        "status": "REUSABLE_PRETERMINATED_MI_REJECTED",
+        "sourceBinding": {
+          "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+          "entryMm": [
+            1115,
+            3118.5,
+            250
+          ],
+          "sourceBoxMm": [
+            890,
+            3094.5,
+            175,
+            225,
+            75,
+            100
+          ],
+          "crossings": [
+            {
+              "wallId": "study-L-north",
+              "centreMm": [
+                960,
+                3247.5,
+                2925
+              ],
+              "boreDiameterMm": 20,
+              "coreNormalRangeMm": [
+                3177.5,
+                3317.5
+              ],
+              "archReserveMm": 155,
+              "straightThroughCore": true,
+              "duty": "New bounded sleeved/sealed side-spandrel crossing; no longitudinal chase or retrospective drilling authorisation.",
+              "masonryQualified": false,
+              "fireAirAcousticSealQualified": false,
+              "wallNormalAxis": 1,
+              "fullWallNormalRangeMm": [
+                3150.5,
+                3344.5
+              ],
+              "fullWallLengthMm": 194
+            },
+            {
+              "wallId": "wc-north",
+              "centreMm": [
+                9060,
+                2650,
+                2925
+              ],
+              "boreDiameterMm": 20,
+              "coreNormalRangeMm": [
+                2580,
+                2720
+              ],
+              "archReserveMm": 275,
+              "straightThroughCore": true,
+              "duty": "New bounded sleeved/sealed side-spandrel crossing; no longitudinal chase or retrospective drilling authorisation.",
+              "masonryQualified": false,
+              "fireAirAcousticSealQualified": false,
+              "wallNormalAxis": 1,
+              "fullWallNormalRangeMm": [
+                2551.5,
+                2748.5
+              ],
+              "fullWallLengthMm": 197
+            },
+            {
+              "wallId": "service-spine",
+              "centreMm": [
+                9300,
+                2425,
+                2925
+              ],
+              "boreDiameterMm": 20,
+              "coreNormalRangeMm": [
+                9230,
+                9370
+              ],
+              "archReserveMm": 90,
+              "straightThroughCore": true,
+              "duty": "New bounded sleeved/sealed side-spandrel crossing; no longitudinal chase or retrospective drilling authorisation.",
+              "masonryQualified": false,
+              "fireAirAcousticSealQualified": false,
+              "wallNormalAxis": 0,
+              "fullWallNormalRangeMm": [
+                9203,
+                9397
+              ],
+              "fullWallLengthMm": 194
+            }
+          ]
+        },
+        "travel": {
+          "sleeveClearMm": 16,
+          "sleeveOuterMm": 18,
+          "mouthClearMm": 14,
+          "minimumBoreMm": 14,
+          "capLengthMm": 20,
+          "travelChecks": [
+            {
+              "id": "bare-cable",
+              "diameterMm": 6.6,
+              "minimumBoreMm": 14,
+              "radialAllowanceMm": 1,
+              "reserveMm": 2.7,
+              "passesNecessaryGeometry": true
+            },
+            {
+              "id": "authored-protected-tip",
+              "diameterMm": 10,
+              "minimumBoreMm": 14,
+              "radialAllowanceMm": 1,
+              "reserveMm": 1,
+              "passesNecessaryGeometry": true
+            },
+            {
+              "id": "sealed-pot",
+              "diameterMm": 14.8,
+              "minimumBoreMm": 14,
+              "radialAllowanceMm": 1,
+              "reserveMm": -1.4000000000000004,
+              "passesNecessaryGeometry": false
+            },
+            {
+              "id": "gland-hex",
+              "diameterMm": 25.40341184434353,
+              "minimumBoreMm": 14,
+              "radialAllowanceMm": 1,
+              "reserveMm": -6.701705922171765,
+              "passesNecessaryGeometry": false
+            },
+            {
+              "id": "installed-locknut",
+              "diameterMm": 27.7,
+              "minimumBoreMm": 14,
+              "radialAllowanceMm": 1,
+              "reserveMm": -7.85,
+              "passesNecessaryGeometry": false
+            }
+          ],
+          "axialAlignmentOnly": true,
+          "physicalPullQualified": false
+        },
+        "stationary": {
+          "toolInterpretation": "Bounding circular head reservation only; actual spanner orientation, handle and counterhold remain unqualified.",
+          "axialInterpretation": "Sampled overall assembly extent is a conservative reservation, not a proven extraction stroke. Installed datum unknown withholds installation judgement.",
+          "sideNormal": [
+            1,
+            0,
+            0
+          ],
+          "entryRunMm": 90,
+          "straightBeforeBendMm": 40,
+          "sampledAxialExtentMm": 48.7,
+          "requiredStraightMm": 58.7,
+          "straightReserveMm": -18.700000000000003,
+          "toolRadialReserveMm": -5.5,
+          "installedDatumKnown": false,
+          "remainingPassageMm": null,
+          "remainingPassageScope": "Empty-box axial remainder only; terminals, conductor bends and tools must still be located.",
+          "threadEngagementQualified": false,
+          "preLocknutThreadRemainderMm": null,
+          "completeInstalledAssemblyQualified": false
+        },
+        "choice": {
+          "schema": "ias-study-feed-renewal/1",
+          "glandAcrossFlatsMm": 22,
+          "threadLengthMm": 11,
+          "installedHostSkinMm": null,
+          "installedPotProjectionMm": null,
+          "washerOuterMm": null,
+          "washerThicknessMm": null,
+          "pullHeadDocumented": false,
+          "scope": "Historical sampled matched MI end; dimensions are not current supplied assembly qualification. Null installed dimensions remain unsupported."
+        },
+        "issues": [
+          "IAS_FEED_SEPARATE_TAIL_NOT_DEFINED",
+          "IAS_FEED_REAL_PULL_OPERATION_UNQUALIFIED",
+          "IAS_FEED_PULL_HEAD_UNDOCUMENTED",
+          "IAS_FEED_INSTALLED_DATUM_UNSUPPORTED",
+          "IAS_FEED_INTACT_TERMINATION_TRAVEL_REJECTED",
+          "IAS_FEED_CONSERVATIVE_AXIAL_RESERVATION_NOT_MET",
+          "IAS_FEED_CONSERVATIVE_TOOL_RESERVATION_NOT_MET"
+        ],
+        "qualifications": {
+          "geometryScreenOnly": true,
+          "documentedPullHead": false,
+          "documentedSeparateCableTail": false,
+          "physicalReplacement": false,
+          "electricallyQualified": false,
+          "readyToInstall": false
+        },
+        "sequence": [
+          "isolate-lock-and-prove-dead-at-all-sources",
+          "remove-existing-accessible-lining-fronts-and-support-retained-cables",
+          "disconnect-labelled-ends-and-release-glands-with-counterhold",
+          "cut-retired-MI-into-supported-scrap-lengths-no-intact-recovery-claim",
+          "feed-new-protected-raw-stock-through-each-accessible-sleeve-and-form-bends-progressively",
+          "make-new-matched-sealed-ends-without-installed-intermediate-splice",
+          "restore-earth-bonds-closures-and-test-before-energising"
+        ],
+        "ordinaryReplacementStatus": "GEOMETRY_CANDIDATE_ONLY"
       },
       "installation": {
         "schema": "ias-study-cable-installation-result/1",
         "sourceSupported": true,
-        "designDigest": "86b0acc580ecd928ceb5763922d3822fb1e62b23808e4e53ece3836af1fe6018",
+        "designDigest": "1046698ee0e4d91ccad4ba3f830437420433041195b675b3ac9babd88ad28cdc",
         "status": "NECESSARY_LOCAL_GEOMETRY_COMPARISON",
         "issues": [],
         "offsetFamily": [
