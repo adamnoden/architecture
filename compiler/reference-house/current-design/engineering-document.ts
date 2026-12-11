@@ -18,7 +18,7 @@ import { readFixedInletSettings } from './inlet-fixed-entry.js'
 import { inletCabinetStageFields } from './inlet-cabinet-copper.js'
 import {admitSplitPlantRoomChoice} from './inlet-split-plant-room.js'
 import {plantIncidentReleasePaths} from './inlet-plant-release-paths.js'
-import {reviewPlantExchange} from './plant-exchange.js'
+import {reviewPlantExchange,admitPlantDisconnectChoice} from './plant-exchange.js'
 import {readBoundOccupiedServices} from './occupied-services.js'
 import { inletSourceEnvelopeFields } from './inlet-source-envelope.js'
 import { joinedRcFloorStageFields, savedJoinedRcFloorCase } from './structural-rc-floor.js'
@@ -77,9 +77,9 @@ const additionalImplementationFiles = [
   'project/str/studies/distributed_floor_views.py',
   'project/mat/studies/ring-roof-pitch-case.py',
 ] as const
-const stageKeys = ['stairRoute', 'steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'eastGroundReceiving', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
+const stageKeys = ['stairRoute', 'steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'eastGroundReceiving', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantExchange', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
 const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'eastGroundReceiving', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
-  'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier',
+  'retainedComponents', 'roofPitch', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantExchange', 'plantCarrier',
   'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
 type Settings = Readonly<Record<string, unknown>>
 type EngineeringStages = Partial<Readonly<Record<Exclude<typeof stageKeys[number], 'inletCovers' | 'inletRemovals'>, Settings>>> & {
@@ -266,6 +266,7 @@ function admitStages(value: unknown): EngineeringStages {
     ...(Object.hasOwn(value, 'inletSillInsert') ? { inletSillInsert: settings(value.inletSillInsert, insertFields, 'inlet sill insert') } : {}),
     ...(Object.hasOwn(value, 'inletFault') ? { inletFault: settings(value.inletFault, faultFields, 'inlet fault') } : {}),
     ...(Object.hasOwn(value, 'fixedInlet') ? { fixedInlet: settings(value.fixedInlet, Object.keys(readFixedInletSettings()), 'fixed inlet') } : {}),
+    ...(Object.hasOwn(value, 'plantExchange') ? {plantExchange:(()=>{const stage=settings(value.plantExchange,['choice'],'plant disconnect');return{choice:admitPlantDisconnectChoice(stage.choice)}})()} : {}),
     ...(Object.hasOwn(value, 'inletSourceEnvelope') ? { inletSourceEnvelope: (()=>{const stage=settings(value.inletSourceEnvelope,[...inletSourceEnvelopeFields,'splitPlantRoom','storeDrain'],'inlet source envelope');return{...stage,...(Object.hasOwn(stage,'storeDrain')?{storeDrain:admitStoreDrainChoice(stage.storeDrain)}:{}),...(Object.hasOwn(stage,'splitPlantRoom')?{splitPlantRoom:admitSplitPlantRoomChoice(stage.splitPlantRoom)}:{})}})() } : {}),
     ...(Object.hasOwn(value,'plantCarrier')?{plantCarrier:{choice:admitPlantCarrierChoice(settings(value.plantCarrier,['choice'],'Plant carrier').choice)}}:{}),
     ...(Object.hasOwn(value, 'inletCabinet') ? { inletCabinet: settings(value.inletCabinet, inletCabinetStageFields, 'inlet cabinet') } : {}),
@@ -299,6 +300,7 @@ function prepareEngineeringDocument(input: unknown) {
   if (stages.studyLighting && !stages.studyRoomKit) throw new Error('Study lighting requires the sole explicit saved studyRoomKit stage')
   if (stages.studyLighting) admitStudyLightingCase({ schema: 'ias-study-lighting-case/1', units: 'mm', ...stages.studyLighting })
   if(stages.studyLightingLining&&(!stages.studyLighting||!stages.studyRoomKit))throw Error('Study lighting lining requires the same explicit saved studyLighting and studyRoomKit stages')
+  if(stages.plantExchange&&!stages.inletSourceEnvelope)throw Error('Plant disconnect trial requires the same saved inletSourceEnvelope stage')
   if(stages.plantCarrier&&!stages.inletSourceEnvelope)throw Error('Plant carrier requires the same saved inletSourceEnvelope stage')
   if(stages.groundPocketLoads&&(!stages.floorSection||!stages.inletSourceEnvelope||!stages.groundSection))throw Error('Ground pocket loads require sole saved floorSection, inletSourceEnvelope and groundSection stages')
   if (stages.floorSection && (!stages.upperRoofBearing || typeof stages.floorSection.thicknessMm !== 'number' || !Number.isFinite(stages.floorSection.thicknessMm) || stages.floorSection.thicknessMm < 200 || stages.floorSection.thicknessMm > 250)) throw new Error('Floor section requires sole saved upperRoofBearing controls and explicit finite thickness 200..250 mm')
@@ -660,17 +662,23 @@ export async function compileEngineeringDocument(input: unknown) {
     // Project the already-compiled, fitted branch once. Do not rebind upstream
     // hydraulic/ground/structural evidence to a downstream maintenance review.
     const branch=engineering.inletSourceEnvelope.joinedDirection.room.indoorRoutes.splitStationComparison.branchDevelopment.comparison
+    if(stages.plantExchange&&!branch)throw Error('Plant disconnect trial requires the represented fitted branch')
     engineering.plantColdIsolationReview=branch?plantIncidentReleasePaths(branch.incidentStations.stations):null
     const occupiedModel=readBoundOccupiedServices(resolved).house.model as any,plant=occupiedModel.architecturalServices.plant,
       emitter=occupiedModel.architecturalServices.emitters.find((e:any)=>e.id==='plant-N')
     const station=plant.primaryBuffer.station,emitterPlan=emitter.completePlanWithValvesAndBrackets
-    engineering.plantExchangeReview=branch?reviewPlantExchange(branch,{buffer:{centreMm:[station[0]+station[2]/2,station[1]+station[3]/2],completeDiameterMm:plant.primaryBuffer.completeDiameter},
-      emitter:{boxMm:[emitterPlan[0],emitterPlan[1],emitter.bottomLocal,emitterPlan[2],emitterPlan[3],emitter.topLocal-emitter.bottomLocal]}}):null
+    engineering.plantExchangeReview=branch?reviewPlantExchange(branch,{buffer:{centreMm:[station[0]+station[2]/2,station[1]+station[3]/2],completeDiameterMm:plant.primaryBuffer.completeDiameter,article:plant.primaryBuffer.article,bodyDiameterMm:plant.primaryBuffer.body[2],bodyHeightMm:plant.primaryBuffer.height,maxRetainedHeightMm:plant.primaryBuffer.maxRetainedHeight,dryMassKg:plant.primaryBuffer.dryFullKg[0]},
+      emitter:{boxMm:[emitterPlan[0],emitterPlan[1],emitter.bottomLocal,emitterPlan[2],emitterPlan[3],emitter.topLocal-emitter.bottomLocal]}},stages.plantExchange?admitPlantDisconnectChoice(stages.plantExchange.choice):undefined):null
     recordResult('inletSourceEnvelope', stages.inletSourceEnvelope, engineering.inletSourceEnvelope, [...(engineering.groundSection?['groundSection']:[]),...(engineering.houseVerticalProfile?['houseVerticalProfile']:[])])
     if(engineering.plantColdIsolationReview)manifest.push({stage:'plantColdIsolationReview',settingsDigest:sha256SemanticFingerprint(stages.inletSourceEnvelope),
       resultDigest:sha256SemanticFingerprint(engineering.plantColdIsolationReview),controls:['stages.inletSourceEnvelope'],dependsOn:['inletSourceEnvelope','bindings.implementations']})
     if(engineering.plantExchangeReview){
-      recordResult('plantExchangeReview',stages.inletSourceEnvelope,engineering.plantExchangeReview,['inletSourceEnvelope'])
+      if(stages.plantExchange)recordResult('plantExchange',stages.plantExchange,engineering.plantExchangeReview.disconnectReview,['inletSourceEnvelope'])
+      recordResult('plantExchangeReview',{inletSourceEnvelope:stages.inletSourceEnvelope,disconnectTrial:stages.plantExchange??null},engineering.plantExchangeReview,['inletSourceEnvelope',...(stages.plantExchange?['plantExchange']:[])])
+      for(const row of engineering.plantExchangeReview.disconnectReview.interfaces){
+       if(row.state==='UNASSESSED')coordinationDiagnostics.push({code:'PLANT_DISCONNECT_UNASSESSED',objectId:row.id,state:'uncoordinated-comparisons',stages:['plantExchangeReview'],message:row.unknown.join(', ')})
+       for(const failure of row.failures)coordinationDiagnostics.push({code:'PLANT_DISCONNECT_GEOMETRY_REJECTED',objectId:row.id,state:'uncoordinated-comparisons',stages:['plantExchangeReview'],message:failure})
+      }
       coordinationDiagnostics.push({code:'PLANT_EXCHANGE_OPERATION_NOT_DEMONSTRATED',state:'uncoordinated-comparisons',stages:['plantExchangeReview'],message:engineering.plantExchangeReview.firstOperationalStop})
       for(const load of engineering.plantExchangeReview.loads)for(const failure of load.failures)coordinationDiagnostics.push({code:'PLANT_EXCHANGE_GEOMETRY_REJECTED',objectId:load.id,state:'uncoordinated-comparisons',stages:['plantExchangeReview'],message:failure})
     }
