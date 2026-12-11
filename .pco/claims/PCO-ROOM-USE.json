@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-ROOM-USE",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "e6cec7f4-51c3-450c-bbfb-b87c5b023d75",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "room-use-commander-registration"
+  },
+  "claimedAt": "2026-12-11T22:37:07.641Z",
+  "heartbeatAt": "2026-12-11T22:37:07.641Z",
+  "expiresAt": "2026-12-12T00:37:07.641Z",
+  "branch": "work/ade-room-use-register-20261211",
+  "pr": 1746,
+  "note": "Explicit exceptional registry-only bootstrap in PR #1746. Main lacks PCO-ROOM-USE until registry lands; automatic dispatch temporarily fails closed. Existing claims untouched. Five feature writers await registered main."
+}
