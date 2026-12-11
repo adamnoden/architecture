@@ -9,8 +9,8 @@
     "label": "HAD loft route continuity compiler 20261211"
   },
   "claimedAt": "2026-12-11T22:32:57.866Z",
-  "heartbeatAt": "2026-12-11T22:47:28.275Z",
-  "expiresAt": "2026-12-11T23:32:28.275Z",
+  "heartbeatAt": "2026-12-11T22:49:34.074Z",
+  "expiresAt": "2026-12-11T23:34:34.074Z",
   "branch": "work/loft-route-continuity-20261211",
   "note": "Compiler, section and plan continuous route locally proved on 50 degree candidate; completing adversarial replay, fixture and plate.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1748,
   "checkpoint": {
-    "evidence": "Draft #1748 exact head 6dbacad41b72423e5cf7eb7d5e6c7deafaffeb8f, ordinary candidate, alternate and failure replays, A1 vector/PDF and owning result.",
-    "next": "Rebind dependent working-house, plant, rainwater and Study receipts with owning leases, then rerun exact-head CI and canonical publication preflight.",
-    "blocker": "Prior head proof rejects obsolete engineering implementation binding and working-house publication receipt. Active owners must coordinate refresh."
+    "evidence": "Draft #1748 exact head dab4570a4fcb3f0ee61264817ca733afbabf6642. Scoped TypeScript, ordinary candidate/alternate/adverse CLI, independent replay and deterministic A1 vector/PDF passed; firm pre-site recommendation recorded.",
+    "next": "Coordinate owning-lease refresh of dependent working-house, plant, rainwater and Study receipts. Re-run exact-head CI and canonical publication preflight before merge.",
+    "blocker": "Prior exact hosted proof rejects stale engineering implementation binding and working-house publication receipt. See PR receipt-refresh handoff and latest exact-head checks."
   }
 }
