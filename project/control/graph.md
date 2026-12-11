@@ -16,7 +16,6 @@ flowchart LR
     direction TB
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
     n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>ACTIVE</b>"]
-    n_HAD_PRINCIPAL_FOUL_HOST["HAD-PRINCIPAL-FOUL-HOST<br/>Compare dry maintainable waste routes for the principal shower<br/><b>READY</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
@@ -202,7 +201,6 @@ flowchart LR
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_HAD_STAIR_ROUTE active;
-  class n_HAD_PRINCIPAL_FOUL_HOST ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -342,7 +340,7 @@ flowchart LR
     n_IAS_HAD_JUNCTION["IAS-HAD-JUNCTION<br/>Interior-system to architectural-expression reconciliation<br/><b>DONE</b>"]
     n_OAS_HAD_JUNCTION["OAS-HAD-JUNCTION<br/>Opening-assembly to facade/interior-expression reconciliation<br/><b>DONE</b>"]
     n_HAD_SERVICES_ADOPTION["HAD-SERVICES-ADOPTION<br/>Select and export one service system for the occupied house<br/><b>DONE</b>"]
-    n_HAD_PRINCIPAL_FOUL_HOST["HAD-PRINCIPAL-FOUL-HOST<br/>Compare dry maintainable waste routes for the principal shower<br/><b>READY</b>"]
+    n_HAD_PRINCIPAL_FOUL_HOST["HAD-PRINCIPAL-FOUL-HOST<br/>Compare dry maintainable waste routes for the principal shower<br/><b>DONE</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_HAD_WATER_REPLAN["HAD-WATER-REPLAN<br/>Recompose the selected court and roof with independent passive water exits<br/><b>DONE</b>"]
     n_HAD_COURT_INTAKE["HAD-COURT-INTAKE<br/>Join the east court intake, guarded access and live roof-corner renewal<br/><b>DONE</b>"]
@@ -1052,7 +1050,7 @@ flowchart LR
   class n_HAD_BOUNDARY done;
   class n_HAD_03 done;
   class n_HAD_SERVICES_ADOPTION done;
-  class n_HAD_PRINCIPAL_FOUL_HOST ready;
+  class n_HAD_PRINCIPAL_FOUL_HOST done;
   class n_HAD_INLET_RESOLUTION ready;
   class n_HAD_WATER_REPLAN done;
   class n_HAD_COURT_INTAKE done;
