@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 93,
-  "state": "released",
-  "leaseId": "546e8572-c5a5-4d04-a734-85b009954e49",
+  "generation": 94,
+  "state": "claimed",
+  "leaseId": "ff6288a2-4f56-4a22-94ef-89577bbb1d2b",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick STR north receiving plan 20261210"
+    "label": "north-loggia-roof-seat-team"
   },
-  "claimedAt": "2026-12-10T16:19:27.377Z",
-  "heartbeatAt": "2026-12-10T18:26:35.737Z",
-  "expiresAt": "2026-12-10T18:26:35.737Z",
-  "branch": "work/wick-str-north-receiver-plan-20261210",
-  "note": "Directed evidence-only comparison of the existing structural receiving plan: paired finite plan allocation and rejected wider/too-high controls; no accepted bearing, signed route or graph closure.",
+  "claimedAt": "2026-12-11T22:31:22.763Z",
+  "heartbeatAt": "2026-12-11T22:31:22.763Z",
+  "expiresAt": "2026-12-11T23:16:22.763Z",
+  "branch": "work/north-loggia-seat-20261211",
+  "note": "Owner directed five-lane north-loggia section, low seat and simpler replacement comparison; no historical RC actions, no lifecycle closure.",
   "predecessor": {
-    "leaseId": "8fecbe6d-66d6-4ae7-aa56-4441a032cd26",
-    "generation": 92,
-    "branch": "work/wick-str-pantry-head-comparison-20261209",
-    "pr": 1723,
+    "leaseId": "546e8572-c5a5-4d04-a734-85b009954e49",
+    "generation": 93,
+    "branch": "work/wick-str-north-receiver-plan-20261210",
+    "pr": 1734,
     "checkpoint": {
-      "evidence": "Draft #1723 head bea083c6fbe99a7796273debc8e57013d0ca0c97, base 8a69b5c6649e494b4d08e1498b2f90e04625e20e, tree c8cf0aa3db1f9200c7b2f119364416ba7c770f18; exact seven-path #1715 delta. Fresh captures, three head cases, check-heads, check-section and unchanged transfers pass.",
-      "next": "Observe the fresh ordinary ADE, signed wind and Validate runs. Keep draft; separate future authorization and native exact preflight required before any readiness/merge. Keep engineering holds explicit.",
-      "blocker": "Exact-head hosted validation pending; actual restraint, finite bedding/masonry, protected dry route and STR/RWT remain held."
+      "evidence": "Draft #1734 head 78141d8b, base 5075938d, tree 024ff70b. One exact Markdown evidence result; native disjoint cell replay and both adverse controls independently reproduced.",
+      "next": "Observe the exact ordinary Validate run; separate coordinator GO and fresh native preflights before any readiness and merge.",
+      "blocker": "No physical bedding, below-pad or signed load route; 60 x 100 is plan-only, 100 x 100 width case and tested head-height fail admission."
     }
   },
   "recoverySource": {
-    "leaseId": "8fecbe6d-66d6-4ae7-aa56-4441a032cd26",
-    "generation": 92,
-    "branch": "work/wick-str-pantry-head-comparison-20261209",
-    "pr": 1723,
+    "leaseId": "546e8572-c5a5-4d04-a734-85b009954e49",
+    "generation": 93,
+    "branch": "work/wick-str-north-receiver-plan-20261210",
+    "pr": 1734,
     "checkpoint": {
-      "evidence": "Draft #1723 head bea083c6fbe99a7796273debc8e57013d0ca0c97, base 8a69b5c6649e494b4d08e1498b2f90e04625e20e, tree c8cf0aa3db1f9200c7b2f119364416ba7c770f18; exact seven-path #1715 delta. Fresh captures, three head cases, check-heads, check-section and unchanged transfers pass.",
-      "next": "Observe the fresh ordinary ADE, signed wind and Validate runs. Keep draft; separate future authorization and native exact preflight required before any readiness/merge. Keep engineering holds explicit.",
-      "blocker": "Exact-head hosted validation pending; actual restraint, finite bedding/masonry, protected dry route and STR/RWT remain held."
+      "evidence": "Draft #1734 head 78141d8b, base 5075938d, tree 024ff70b. One exact Markdown evidence result; native disjoint cell replay and both adverse controls independently reproduced.",
+      "next": "Observe the exact ordinary Validate run; separate coordinator GO and fresh native preflights before any readiness and merge.",
+      "blocker": "No physical bedding, below-pad or signed load route; 60 x 100 is plan-only, 100 x 100 width case and tested head-height fail admission."
     }
-  },
-  "pr": 1734,
-  "checkpoint": {
-    "evidence": "Draft #1734 head 78141d8b, base 5075938d, tree 024ff70b. One exact Markdown evidence result; native disjoint cell replay and both adverse controls independently reproduced.",
-    "next": "Observe the exact ordinary Validate run; separate coordinator GO and fresh native preflights before any readiness and merge.",
-    "blocker": "No physical bedding, below-pad or signed load route; 60 x 100 is plan-only, 100 x 100 width case and tested head-height fail admission."
-  },
-  "releasedAt": "2026-12-10T18:26:35.737Z",
-  "releaseReason": "handoff"
+  }
 }
