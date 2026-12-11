@@ -648,7 +648,7 @@ Transfer remains a separate question. The detached perimeter, courtyard and serv
 
 Technical closure is not the moment a convincing drawing becomes detailed enough to look buildable. It is the point at which the selected architecture has been reconciled with the obligations that can materially change it, and the remaining delivery work is known rather than hidden.
 
-This chapter is structurally established before that closure has been earned.
+The Reference House has an [accepted pre-site layout](../reference-house/current-house-basis.md), but it is not ready to build.
 
 ## What closure must answer
 
