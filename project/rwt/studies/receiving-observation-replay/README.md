@@ -41,7 +41,7 @@ See the [decision and exact unresolved receiving interfaces](../../receiving-obs
 
 ## Integration evidence
 
-The final kernel/schema passed typecheck and seven focused tests. The native RWT family passed 227 tests; compiler discovery passed four. After the presentation-only refinement, the independent verifier reran all four ordinary CLI inputs, checked all twelve scene IDs, regenerated the three proposed SVGs and confirmed unchanged geometry, diagnostics and qualification. Repository integrity passed. Exact-head hosted full health remains a separate gate.
+The final kernel/schema passed typecheck and nine focused tests, including the known-interface extension below. The native RWT family passed 227 tests; compiler discovery passed four and source-account/consumer contracts passed thirteen. After the presentation-only refinement, the independent verifier reran all four ordinary CLI inputs, checked all twelve original scene IDs, regenerated the three proposed SVGs and confirmed unchanged geometry, diagnostics and qualification. Repository integrity passed. Exact-head hosted full health remains a separate gate.
 
 Eight existing saved engineering documents were explicitly reviewed and refreshed: eleven binding leaves changed in each, while `design` and `stages` stayed equal. Their dependent outputs were regenerated through the existing producers:
 
@@ -53,3 +53,24 @@ node --import tsx project/ccr/studies/current-projection-witnesses.ts --write
 ```
 
 An independent field audit found only two IAS `source.savedDocumentDigest` leaves and 46 STR `source.bindingDigest`/`source.caseDigest` leaves changed. All four IAS and fifteen STR SVGs are byte-identical. Of thirteen CCR SVG witnesses, eleven are byte-identical: the east receiving witness changes five binding/case attributes, and the court-intake witness changes four binding attributes. All their geometry, text, numbers, statuses and acceptance values remain unchanged. Earlier bound identities are withdrawn; no engineering or physical approval is renewed by this refresh.
+
+## Known outlet interfaces and the uncut/direct conflict
+
+The same receiving stage now reads the bound HAD catch-drain endpoints, dimensions and receiving limit, plus the RWT chute bed, main basin and replayed rims. Inspect `knownGroundInterfaces`, its separately scoped `receivingAssemblyComparisonStatus`, and `knownGroundInterfaceDrawing` in `engineering.eastGroundReceiving`. The resulting [`../receiving-known-ground-interfaces.svg`](../receiving-known-ground-interfaces.svg) has a Y6900 context at 1:25 and an explicitly enlarged 1:2 clash detail.
+
+The MAT source model's straight invert convention places the pipe through the uncut chute sheet. Its two actual pipe-wall intersection intervals are X12582.720–12587.140 and X12696.167–12700.587. The bore between them is hollow; the broad OD envelope is not all solid material. Reject this simultaneous uncut/direct arrangement. A separate receiving pool alone does not fix the crossing.
+
+The known inverts, edges and level constraints are not a first-harm inventory. Their actual construction tolerances and hydraulic connections remain unknown. If the catch shares the main basin, declared fault water −1250 exceeds its distinct receiver's −1300 limit by 50 mm while remaining 75 mm below its outlet invert. The helper does not turn that conditional constraint breach into reverse ingress or damage.
+
+Replay the existing three rim documents through the ordinary path:
+
+```sh
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json > /tmp/rwt-known-existing.bundle.json
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json > /tmp/rwt-known-higher-rims.bundle.json
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json > /tmp/rwt-known-low-rims.bundle.json
+node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-known-ground-interfaces.test.ts
+```
+
+Current rims nominally tie the catch invert at −1175; raised rims move above it and introduce a potential pipe/support crossing at the west return; low rims escape before the chute lip and cannot retain the stated fault demand. The uncut/direct chute conflict remains an unchanged negative control across all three. Missing rim/support data stays unknown; stale or mismatched source identities fail closed. Local support stations, a collar/penetration, a receiver partition and an installed pipe route are not supplied by these checks.
+
+The next physical design must separate or reterminate the catch pipe, or author a real crossing joint, then locate the distinct catch receiver and its continuation. The existing input geometry does not earn any of those changes automatically. Actual first harm and warning before damage remain withheld.

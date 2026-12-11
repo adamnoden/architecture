@@ -38,3 +38,25 @@ export function receivingFailureLongitudinalDrawing(observation: ObservationDraw
   readonly high: readonly number[]
   readonly flows: readonly { readonly flowLps: number; readonly faultWater: number; readonly low: readonly { readonly requiredHead: number }[] }[]
 }, continuationProfile: {readonly xZMouth: readonly number[]; readonly xZEnd: readonly number[]; readonly xZPoints?: readonly (readonly number[])[]}|null): DrawingSceneV2
+
+export interface KnownGroundInterfaceDrawingInput {
+  readonly sources?:Readonly<Record<string,{readonly path:string;readonly gitBlob:string}>>
+  readonly sectionYMm: number
+  readonly interfaces: readonly {readonly id:string;readonly kind:string;readonly pointXYZMm?:XYZ|null}[]
+  readonly catchDrain: {readonly inletId:string;readonly outletId:string;readonly pipeODMm:number;readonly pipeWallMm:number}
+  readonly chuteProfile: {readonly centreYMm:number;readonly bedXZMm:readonly (readonly [number,number])[];readonly waterClearMm:number}
+  readonly basin: {
+    readonly boundsXYWHMm:readonly [number,number,number,number]
+    readonly bedZMm:number
+    readonly declaredFaultWaterZMm:number
+    readonly highCrest:{readonly planeX:number;readonly clearYMm:readonly [number,number];readonly crestZMm:number}
+    readonly nonSpillBoundaries:readonly {readonly id:string;readonly fromXY:readonly [number,number];readonly toXY:readonly [number,number];readonly crestZMm:number|null}[]
+  }
+  readonly catchReceivingRequirement:{readonly maximumWaterZMm:number}
+  readonly ifSharedPool:{readonly comparisons:readonly {readonly id:string;readonly flowLps?:number|null;readonly waterZMm:number;readonly nominalMarginMm:number}[]}
+  readonly escalation:{readonly orderedGroups:readonly {readonly zMm:number;readonly interfaceIds:readonly string[]}[]}
+  readonly catchEnvelope?:{readonly invertLineXYZMm:readonly XYZ[];readonly outerBottomLineXYZMm:readonly XYZ[];readonly outerCrownLineXYZMm:readonly XYZ[];readonly innerBottomLineXYZMm:readonly XYZ[];readonly innerCrownLineXYZMm:readonly XYZ[]}|null
+  readonly pipeChuteConflict?:{readonly status:string;readonly contacts:readonly {readonly kind:string;readonly pointXYZMm:XYZ}[];readonly wallIntervals:readonly {readonly wall:string;readonly fromXYZMm:XYZ;readonly toXYZMm:XYZ}[]}|null
+  readonly rimCrossings?:readonly {readonly boundaryId:string;readonly pointXYZMm:XYZ;readonly nominalBarrelBottomReserveMm:number|null;readonly nominalSupportReserveMm:number|null}[]
+}
+export function receivingKnownGroundInterfaceDrawing(known:KnownGroundInterfaceDrawingInput):DrawingSceneV2

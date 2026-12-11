@@ -158,3 +158,105 @@ export function receivingFailureLongitudinalDrawing(observation, schedule, conti
   for(const [id,x,label]of [['basin',basinX,`X${basinX}`],['crest',schedule.start,`X${schedule.start}`],['mouth',schedule.end,`X${schedule.end}`],['target',target[0],`X${target[0]}`],['end',profile.xZEnd[0],`X${profile.xZEnd[0]}`]])t(id+'-x',p(x,bottom).x,y,label);
   return {widthMm:Math.max(240,36+(xEnd-xStart)/scale),heightMm:stripNoteY+10,viewId:'rwt-observation-failure-longitudinal',title:'East ground blocked-outlet failure section',description:'Source basin heads, actual high-crest control, existing mouth boundary and explicitly new exposed continuation. Local target water and first harmful opening remain unknown.',scaleDenominator:scale,sourceId:'RWT-EAST-GROUND-OBSERVATION',primitives};
 }
+
+/** Known endpoint/interface context only: the catch receiver has no authored location. */
+export function receivingKnownGroundInterfaceDrawing(known) {
+  const scale=25, basin=known.basin, [bx,by,bw,bh]=basin.boundsXYWHMm;
+  const inlet=known.interfaces.find(row=>row.id===known.catchDrain.inletId);
+  const outlet=known.interfaces.find(row=>row.id===known.catchDrain.outletId);
+  const lip=known.interfaces.find(row=>row.kind==='lip');
+  const profile=known.chuteProfile;
+  const xmin=Math.min(inlet.pointXYZMm[0],...profile.bedXZMm.map(p=>p[0]))-100;
+  const xmax=bx+bw+100;
+  const top=Math.max(...profile.bedXZMm.map(p=>p[1]),inlet.pointXYZMm[2],outlet.pointXYZMm[2])+150;
+  const bottom=basin.bedZMm-100;
+  const p=(x,z)=>({x:18+(x-xmin)/scale,y:36+(top-z)/scale});
+  const primitives=[];
+  const t=(id,x,y,value,role='note')=>primitives.push({kind:'text',id,x,y,value,role});
+  const line=(id,a,b,dash='none',role='primary')=>primitives.push({kind:'line',id,a,b,dash,role});
+  const physical=(id,a,b,dash='none',role='primary')=>line(id,p(...a),p(...b),dash,role);
+  const marker=(id,point)=>{const a=p(point[0],point[2]);line(id+'-cross-a',{x:a.x-1,y:a.y-1},{x:a.x+1,y:a.y+1});line(id+'-cross-b',{x:a.x-1,y:a.y+1},{x:a.x+1,y:a.y-1});};
+  const leader=(id,anchor,x,y,value)=>{line(id+'-leader',anchor,{x:x-3,y:y-1},'none','secondary');t(id+'-label',x,y,value);};
+  t('title',10,9,`Known ground interfaces: section Y${known.sectionYMm}`,'label');
+  t('scope',10,16,'1:25 · mm · occupied ground finished floor Z0 · endpoint context, not a complete receiving detail');
+  t('unknown-connectivity',10,23,'Catch outlet overlaps main basin in plan; hydraulic connection and its distinct receiver remain UNKNOWN.');
+  physical('main-basin-bed',[bx,basin.bedZMm],[bx+bw,basin.bedZMm]);
+  physical('native-high-crest-tick',[known.basin.highCrest.planeX-40,known.basin.highCrest.crestZMm],[known.basin.highCrest.planeX+40,known.basin.highCrest.crestZMm]);
+  for(let i=1;i<profile.bedXZMm.length;i++)physical('main-chute-bed-'+i,profile.bedXZMm[i-1],profile.bedXZMm[i]);
+  physical('catch-endpoint-connector',[inlet.pointXYZMm[0],inlet.pointXYZMm[2]],[outlet.pointXYZMm[0],outlet.pointXYZMm[2]],'provisional','secondary');
+  const envelope=known.catchEnvelope;
+  if(envelope)for(const [name,points]of [['outer-bottom',envelope.outerBottomLineXYZMm],['outer-crown',envelope.outerCrownLineXYZMm],['inner-bottom',envelope.innerBottomLineXYZMm],['inner-crown',envelope.innerCrownLineXYZMm]])for(let i=1;i<points.length;i++)physical('catch-envelope-'+name+'-'+i,[points[i-1][0],points[i-1][2]],[points[i][0],points[i][2]],'none','secondary');
+  for(const [i,row]of (known.pipeChuteConflict?.wallIntervals??[]).entries())physical('uncut-wall-contact-'+i,[row.fromXYZMm[0],row.fromXYZMm[2]],[row.toXYZMm[0],row.toXYZMm[2]],'none','cut');
+  marker('catch-inlet',inlet.pointXYZMm);marker('catch-outlet',outlet.pointXYZMm);marker('main-chute-lip',lip.pointXYZMm);
+  const labelX=p(xmax,0).x+12;
+  leader('inlet',p(inlet.pointXYZMm[0],inlet.pointXYZMm[2]),18,31,'C1 catch inlet');
+  leader('lip',p(lip.pointXYZMm[0],lip.pointXYZMm[2]),labelX,42,'L main chute lip');
+  leader('outlet',p(outlet.pointXYZMm[0],outlet.pointXYZMm[2]),labelX,52,'C2 catch outlet invert');
+  leader('crest',p(known.basin.highCrest.planeX,known.basin.highCrest.crestZMm),labelX,62,'H native high crest');
+  leader('bed',p(bx+bw/2,basin.bedZMm),labelX,76,'B main basin bed');
+  const rims=basin.nonSpillBoundaries;
+  for(const [i,rim]of rims.entries())if(rim.crestZMm!==null){const x0=rim.fromXY[0],x1=rim.toXY[0];physical('rim-level-'+i,[x0===x1?x0-30:x0,rim.crestZMm],[x0===x1?x1+30:x1,rim.crestZMm],'provisional','secondary');}
+  for(const [i,row]of known.ifSharedPool.comparisons.entries())physical('main-basin-water-'+i,[bx,row.waterZMm],[bx+bw,row.waterZMm],'none','secondary');
+  const sectionBottom=36+(top-bottom)/scale;
+  t('connector-key',10,sectionBottom+8,envelope?'C1–C2 uses the authored MAT/HAD straight-run vertical envelope; hollow bore remains open; no penetration/joint is authored.':'C1–C2 dotted connector = source endpoints ONLY; intervening pipe/receiver arrangement is schematic.');
+  t('rim-projection-key',10,sectionBottom+15,'Rim levels are stage settings: north/south rims PROJECTED into Y6900; west crest is a cut-level mark.');
+  t('water-key',10,sectionBottom+22,'Lines are native/declared demand levels, not proved retained pools; a low rim can spill earlier. See exact levels below.');
+  const insetY=sectionBottom+35,insetX=18,insetMinX=Math.min(bx,profile.bedXZMm[0][0])-100;
+  const q=(x,y)=>({x:insetX+(x-insetMinX)/scale,y:insetY+(by+bh-y)/scale});
+  const a=q(bx,by+bh);
+  primitives.push({kind:'rect',id:'main-basin-plan',x:a.x,y:a.y,width:bw/scale,height:bh/scale,fill:'none',stroke:'primary'});
+  line('section-cut-inset',q(insetMinX,known.sectionYMm),q(bx+bw,known.sectionYMm),'datum','secondary');
+  for(const [i,rim]of rims.entries())line('rim-plan-'+i,q(...rim.fromXY),q(...rim.toXY),'provisional','secondary');
+  line('native-high-crest-plan',q(basin.highCrest.planeX,basin.highCrest.clearYMm[0]),q(basin.highCrest.planeX,basin.highCrest.clearYMm[1]),'none','cut');
+  for(let i=1;i<profile.bedXZMm.length;i++)line('chute-axis-plan-'+i,q(profile.bedXZMm[i-1][0],profile.centreYMm),q(profile.bedXZMm[i][0],profile.centreYMm));
+  for(const [id,row,label]of [['lip',lip,'L'],['outlet',outlet,'C2']]){const v=q(row.pointXYZMm[0],row.pointXYZMm[1]);line(id+'-plan-cross-a',{x:v.x-1,y:v.y-1},{x:v.x+1,y:v.y+1});line(id+'-plan-cross-b',{x:v.x-1,y:v.y+1},{x:v.x+1,y:v.y-1});leader(id+'-plan',v,insetX+bw/scale+45,insetY+(id==='lip'?20:32),label);}
+  t('inset-title',10,insetY-5,'Basin plan inset: actual point positions; NO catch-receiver footprint or partition is drawn.','label');
+  const insetBottom=insetY+bh/scale;
+  t('inset-coordinate-key',10,insetBottom+7,`Main basin X${bx}–${bx+bw}; Y${by}–${by+bh}; H clear Y${basin.highCrest.clearYMm.join('–')}`);
+  const panelX=insetX+bw/scale+70;
+  t('catch-requirement-title',panelX,insetY+3,'DISTINCT CATCH RECEIVER: UNLOCATED','label');
+  t('catch-requirement-level',panelX,insetY+11,`Required maximum water Z${known.catchReceivingRequirement.maximumWaterZMm}`);
+  t('catch-requirement-shape',panelX,insetY+18,'No footprint, partition, connection or construction tolerance is authored.');
+  t('catch-pipe-size',panelX,insetY+25,`Catch pipe OD${known.catchDrain.pipeODMm}, wall ${known.catchDrain.pipeWallMm}; no new pipe route is adopted.`);
+  const declared=known.ifSharedPool.comparisons.find(row=>row.waterZMm===basin.declaredFaultWaterZMm);
+  if(declared)t('conditional-conflict',panelX,insetY+35,`IF SHARED at declared fault Z${declared.waterZMm}: ${declared.nominalMarginMm<0?'catch maximum exceeded by '+Math.abs(declared.nominalMarginMm):'catch requirement margin '+declared.nominalMarginMm} mm.`);
+  t('connection-hold',panelX,insetY+43,'This is a conditional conflict; plan overlap does not prove a shared pool.');
+  t('harm-hold',panelX,insetY+51,'Actual first harmful fabric / threshold and all interface tolerances remain UNKNOWN.');
+  let detailEndY=insetBottom+11;
+  const conflict=known.pipeChuteConflict;
+  if(envelope&&conflict?.contacts?.length){
+    const detailScale=2,detailX=18,detailY=insetBottom+22;
+    const cx0=Math.min(...conflict.contacts.map(row=>row.pointXYZMm[0]))-40,cx1=Math.max(...conflict.contacts.map(row=>row.pointXYZMm[0]))+40;
+    const cz0=Math.min(...conflict.contacts.map(row=>row.pointXYZMm[2]))-40,cz1=Math.max(...conflict.contacts.map(row=>row.pointXYZMm[2]))+40;
+    const dp=(x,z)=>({x:detailX+(x-cx0)/detailScale,y:detailY+(cz1-z)/detailScale});
+    // Viewport clipping only; architectural intersections are supplied by the compiler.
+    const clipped=points=>points.slice(1).flatMap((b,i)=>{const a=points[i],lo=Math.max(cx0,Math.min(a[0],b[0])),hi=Math.min(cx1,Math.max(a[0],b[0]));if(lo>hi||a[0]===b[0])return[];const z=x=>a[2]+(x-a[0])*(b[2]-a[2])/(b[0]-a[0]);return[[[lo,z(lo)],[hi,z(hi)]]];});
+    t('detail-title',10,detailY-6,'UNCUT / DIRECT-RUN clash detail · 1:2 · same source coordinates','label');
+    for(const [name,points]of [['outer-bottom',envelope.outerBottomLineXYZMm],['outer-crown',envelope.outerCrownLineXYZMm],['inner-bottom',envelope.innerBottomLineXYZMm],['inner-crown',envelope.innerCrownLineXYZMm]])for(const [i,seg]of clipped(points).entries())line('detail-pipe-'+name+'-'+i,dp(...seg[0]),dp(...seg[1]),'none','secondary');
+    for(const [i,seg]of clipped(profile.bedXZMm.map(a=>[a[0],profile.centreYMm,a[1]])).entries())line('detail-chute-'+i,dp(...seg[0]),dp(...seg[1]));
+    for(const [i,row]of conflict.wallIntervals.entries()){line('detail-wall-intersection-'+i,dp(row.fromXYZMm[0],row.fromXYZMm[2]),dp(row.toXYZMm[0],row.toXYZMm[2]),'none','cut');leader('detail-wall-'+i,dp(row.fromXYZMm[0],row.fromXYZMm[2]),145,detailY+12+i*10,`J${i+1} ${row.wall} wall / chute bed`);}
+    const detailHeight=(cz1-cz0)/detailScale;
+    detailEndY=detailY+detailHeight+8;
+    t('detail-hollow-bore',145,detailY+35,'Bore is hollow; the broad OD overlap is NOT solid wall.');
+    t('detail-rejection',145,detailY+43,`Conditional result: ${conflict.status}`,'label');
+    t('detail-joint-hold',145,detailY+51,'Reject simultaneous uncut chute and direct straight pipe; no joint or reroute is designed.');
+    for(const [i,row]of conflict.wallIntervals.entries())t('detail-interval-key-'+i,10,detailEndY+i*6,`J${i+1} ${row.wall} wall: (${row.fromXYZMm.map(v=>v.toFixed(3)).join(', ')}) to (${row.toXYZMm.map(v=>v.toFixed(3)).join(', ')})`);
+    detailEndY+=conflict.wallIntervals.length*6+6;
+    for(const [i,row]of (known.rimCrossings??[]).entries()){t('rim-run-key-'+i,10,detailEndY,`Direct-run ${row.boundaryId} crossing: invert (${row.pointXYZMm.map(v=>v.toFixed(3)).join(', ')}); barrel reserve ${row.nominalBarrelBottomReserveMm?.toFixed(3)??'UNKNOWN'}; support reserve ${row.nominalSupportReserveMm?.toFixed(3)??'UNKNOWN'} mm.`);detailEndY+=6;}
+    t('rim-continuity-hold',10,detailEndY,'No retaining join, local support presence, construction tolerance or installed continuity is established.');detailEndY+=8;
+  }
+  let y=detailEndY+7;
+  for(const [code,row]of [['C1',inlet],['C2',outlet],['L',lip]]){t('interface-key-'+code,10,y,`${code}: ${row.id} = (${row.pointXYZMm.join(', ')}); tolerance unknown`);y+=6;}
+  t('basin-level-key',10,y,`B bed Z${basin.bedZMm}; H native high crest X${basin.highCrest.planeX}, Z${basin.highCrest.crestZMm}, clear Y${basin.highCrest.clearYMm.join('–')}`);y+=6;
+  t('chute-profile-key',10,y,`Chute bed axis X/Z: ${profile.bedXZMm.map(a=>'('+a.map(v=>v.toFixed(3)).join(', ')+')').join(' > ')} at Y${profile.centreYMm}`);y+=6;
+  for(const [i,rim]of rims.entries()){t('rim-key-'+i,10,y,`R${i+1}: ${rim.id}, Z${rim.crestZMm??'UNKNOWN'}${rim.fromXY[1]===rim.toXY[1]?' (PROJECTED)':' (section crest level)'}`);y+=6;}
+  t('event-table-heading',10,y+2,'MAIN-BASIN EVENT / LEVEL / IF SHARED MARGIN TO DISTINCT CATCH REQUIREMENT','label');y+=10;
+  for(const [i,row]of known.ifSharedPool.comparisons.entries()){t('event-row-'+i,10,y,`${row.id}${row.flowLps!=null?' / '+row.flowLps+' L/s':''}: Z${row.waterZMm.toFixed(3)}; margin ${row.nominalMarginMm.toFixed(3)} mm (conditional only)`);y+=6;}
+  t('order-title',10,y+3,'NOMINAL ESCALATION ONLY — NOT QUALIFIED HARMFUL ORDER','label');y+=11;
+  for(const [i,row]of known.escalation.orderedGroups.entries()){t('order-row-'+i,10,y,`Z${row.zMm}: ${row.interfaceIds.join(', ')}`);y+=6;}
+  t('order-hold',10,y+2,'This table orders nominal intentional wet interfaces and stage crests; it does not establish harmful-wetting order.');
+  t('next-evidence',10,y+9,conflict?.status==='rejected-uncut-direct-run'?'Next decision: author pipe/chute separation or a designed crossing joint; then locate the distinct catch receiver and retaining join.':'Next decision: dimension the actual distinct catch receiver/partition and continuity, or author a revised shared receiving requirement.');
+  y+=19;
+  for(const [key,source]of Object.entries(known.sources??{})){t('source-key-'+key,10,y,`${key}: ${source.path} @ ${source.gitBlob}`);y+=6;}
+  return {widthMm:Math.max(340,p(xmax,0).x+92),heightMm:y+19,viewId:'rwt-known-ground-interfaces-y6900',title:'Known ground receiving interfaces at Y6900',description:'Source-bound 1:25 interface context and basin plan, with an explicitly enlarged 1:2 uncut/direct-run clash detail; separate catch receiver unlocated and harmful order unqualified.',scaleDenominator:scale,sourceId:'RWT-EAST-GROUND-KNOWN-INTERFACES',primitives};
+}

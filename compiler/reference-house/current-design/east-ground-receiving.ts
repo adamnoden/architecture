@@ -5,8 +5,8 @@ import { readCurrentCourtIntake } from '../../../project/rwt/studies/selected-wa
 import { sha256SemanticFingerprint } from '../../core/identity.js'
 import type { DrawingSceneV2 } from '../../publication-drawing-v2/model.js'
 import type { CurrentDesignResolution } from './resolve.js'
-import { admitObservationChoice, evaluateEastGroundObservation, observationGeometry, type ObservationSource } from './east-ground-observation.js'
-import { receivingObservationDrawings, receivingFailureLongitudinalDrawing } from '../../../project/rwt/studies/receiving-observation-drawings.mjs'
+import { admitObservationChoice, evaluateEastGroundObservation, observationGeometry, knownGroundInterfaces, type ObservationSource, type KnownGroundInterfaceInput } from './east-ground-observation.js'
+import { receivingObservationDrawings, receivingFailureLongitudinalDrawing, receivingKnownGroundInterfaceDrawing } from '../../../project/rwt/studies/receiving-observation-drawings.mjs'
 
 const receivingPath = 'project/rwt/studies/selected-receiving-interface.json'
 const sourcePath = 'project/rwt/studies/east-ground-outfall.mjs'
@@ -14,6 +14,7 @@ const portId = 'east-receiver-far-end'
 const observationPath = 'project/rwt/studies/east-ground-observation.json'
 const observationMethodPath = 'compiler/reference-house/current-design/east-ground-observation.ts'
 const observationRendererPath = 'project/rwt/studies/receiving-observation-drawings.mjs'
+const hadPath = 'project/had/studies/water-replan.json'
 
 type Pair = readonly [number, number]
 interface SpillBoundary {
@@ -27,7 +28,11 @@ type ReceivingReference = EastGroundReceivingReference & {
   readonly east: { readonly directedSpillBoundary: {
     readonly nonSpillBoundaries: readonly SpillBoundary[]
     readonly additionalWaveSplashMovementToleranceMm: number | null
-  } }
+  }; readonly terminal: { readonly bed: readonly Pair[]; readonly waterClear: number } }
+}
+interface BoundGroundCatchSource {
+  readonly renewal?: { readonly maintenanceCatchDrain?: KnownGroundInterfaceInput['catchDrain'] }
+  readonly passage?: { readonly maintenanceTrackReceivingWaterMaximumTrial?: number }
 }
 type NativeSchedule = ReturnType<typeof eastGroundReceiving> & {
   readonly basin: readonly [number, number, number, number]
@@ -112,6 +117,13 @@ function readReference(resolved: CurrentDesignResolution) {
   const gitBlob = binding.identities[sourcePath]
   if (!gitBlob) throw new Error('Missing current east outfall method identity')
   const receiving = JSON.parse(bytes.toString('utf8')) as ReceivingReference
+  const hadBytes = readFileSync(new URL('../../../' + hadPath, import.meta.url))
+  const hadBlob = createHash('sha1').update(`blob ${hadBytes.length}\0`).update(hadBytes).digest('hex')
+  if (binding.identities[hadPath] !== hadBlob) throw new Error('Known ground catch input differs from the resolved current RWT source binding')
+  const had = JSON.parse(hadBytes.toString('utf8')) as BoundGroundCatchSource
+  if (!had.renewal?.maintenanceCatchDrain || !Number.isFinite(had.passage?.maintenanceTrackReceivingWaterMaximumTrial)) {
+    throw new Error('Known ground interfaces require the actual bound HAD maintenance catch and its distinct receiving requirement')
+  }
   const observationBytes = readFileSync(new URL('../../../' + observationPath, import.meta.url))
   const observationBlob = createHash('sha1').update(`blob ${observationBytes.length}\0`).update(observationBytes).digest('hex')
   if (binding.identities[observationPath] !== observationBlob) throw new Error('East observation source differs from the current RWT binding')
@@ -135,9 +147,10 @@ function readReference(resolved: CurrentDesignResolution) {
   if (!Number.isFinite(nativeRimMm)) throw new Error('The native receiving comparison has no authored rim')
   return {
     planDigest: binding.applicability.planDigest, bindingDigest: binding.digest, receiving,
-    inputs: { [receivingPath]: receivingBlob, [intake.path]: intake.blob, [observationPath]: observationBlob },
+    inputs: { [receivingPath]: receivingBlob, [intake.path]: intake.blob, [observationPath]: observationBlob, [hadPath]: hadBlob },
     method: { id: 'RWT-06-EAST-GROUND-OUTFALL', sourcePath, gitBlob, entryPoints: ['eastGroundReceiving', 'lane'] },
     assignedFlowsLps, maximumLevelMm, nativeRimMm, observationSource, observationBlob,
+    catchDrain: had.renewal.maintenanceCatchDrain, catchReceivingMaximumWaterZMm: had.passage!.maintenanceTrackReceivingWaterMaximumTrial!, hadBlob,
     observationMethod: { id: 'RWT-EAST-GROUND-OBSERVATION-GEOMETRY', sourcePath: observationMethodPath,
       gitBlob: observationMethodBlob, rendererPath: observationRendererPath, rendererGitBlob: observationRendererBlob },
   }
@@ -179,6 +192,23 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
   const schedule = eastGroundReceiving(reference.receiving, reference.assignedFlowsLps, trial.farEndWaterLevelMm) as NativeSchedule
   const containment = containmentComparison(reference.receiving, schedule, Object.hasOwn(input, 'containment')
     ? admitContainment(trial.containment, reference.receiving) : defaultContainment(reference.receiving, reference.nativeRimMm))
+  const groundInterfaces = knownGroundInterfaces({
+    sources: { had: { path: hadPath, gitBlob: reference.hadBlob },
+      receiving: { path: receivingPath, gitBlob: reference.inputs[receivingPath] },
+      nativeMethod: { path: sourcePath, gitBlob: reference.method.gitBlob } },
+    catchDrain: { ...reference.catchDrain, supportBelow: reference.catchDrain.supportBelow ?? null },
+    catchReceivingMaximumWaterZMm: reference.catchReceivingMaximumWaterZMm,
+    chute: reference.receiving.east.terminal,
+    basin: { boundsXYWHMm: reference.receiving.east.receiverBounds, bedZMm: schedule.bed,
+      normalMaximumWaterZMm: reference.receiving.east.maximumWater, declaredFaultWaterZMm: containment.firstEscape.declaredFaultWaterZMm,
+      highCrest: { planeX: schedule.start, clearYMm: schedule.high, crestZMm: schedule.crest },
+      nonSpillBoundaries: containment.boundaries.map(b => ({ id: b.id, fromXY: b.fromXY, toXY: b.toXY, crestZMm: b.crestZMm })) },
+    nativeEvents: schedule.flows.map((f, i) => ({ id: i === 0 ? 'RWT-INWARD-ROOF-AND-COURT' : 'RWT-N-RENEWAL-CONTINGENCY',
+      flowLps: f.flowLps, normalWaterZMm: f.low[0].requiredHead, halfOrdinaryClearWaterZMm: f.low[1].requiredHead, blockedLowOutletWaterZMm: f.faultWater })),
+  })
+  const knownGroundInterfaceResult = { ...groundInterfaces, datum: reference.observationSource.datum,
+    method: { ...reference.observationMethod, id: 'RWT-KNOWN-GROUND-INTERFACES', entryPoints: ['knownGroundInterfaces'] } }
+  const knownGroundInterfaceDrawing = receivingKnownGroundInterfaceDrawing(knownGroundInterfaceResult)
   const choice = admitObservationChoice(Object.hasOwn(input, 'observation') ? trial.observation : { caseId: reference.observationSource.current.id })
   const evaluatedObservation = evaluateEastGroundObservation(observationGeometry(reference.observationSource, choice, schedule.crest, schedule.tail, reference.assignedFlowsLps), choice)
   const observation = { ...evaluatedObservation, source: { id: reference.observationSource.identity,
@@ -287,7 +317,8 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
     status: hydraulicStatus, hydraulicStatus, comparisonStatus, wholeRouteAdmission: 'withheld' as const,
     comparisonScope: 'Existing native receiving hydraulics and three basin rims only; observation is separately classified and warning before harm remains withheld.',
     observationComparisonStatus: observation.status,
-    source, method: reference.method, schedule, containment, drawing, planDrawing, observation,
+    source, method: reference.method, schedule, containment, drawing, planDrawing, observation, knownGroundInterfaces: knownGroundInterfaceResult,
+    receivingAssemblyComparisonStatus: knownGroundInterfaceResult.arrangementStatus, knownGroundInterfaceDrawing,
     observationDrawing: observationDrawings.section, observationPlanDrawing: observationDrawings.plan, failureLongitudinalDrawing,
     diagnostics: [{ portId, code: 'SITE_AND_INSTALLED_ADMISSION_OUTSIDE_SCOPE',
       message: 'Bounded subcritical level comparison. Survey, spill direction, actual losses and installed admission remain open.' },
@@ -296,6 +327,9 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
       { portId, code: 'FIRST_HARMFUL_WETTING_LEVEL_UNQUALIFIED',
         message: 'The nominated spill edge and fault-water demand do not establish the first harmful fabric or threshold level.' },
       { portId, code: 'OBSERVATION_BEFORE_HARM_WITHHELD', message: 'A source-bound optical and occupied-volume comparison cannot establish local apron water depth, detection time or actual first harmful entry.' },
+      { portId, code: 'CATCH_RECEIVER_CONNECTION_UNLOCATED', message: 'The catch outlet lies in the main basin plan, but its declared distinct receiver footprint and partition are absent. Shared-pool comparisons are conditional; actual connection and first harm remain unknown.' },
+      ...(knownGroundInterfaceResult.pipeChuteConflict.status === 'rejected-uncut-direct-run' ? [{ portId, code: 'DIRECT_CATCH_RUN_INTERSECTS_UNCUT_CHUTE',
+        message: 'The source straight catch pipe wall and uncut chute bed intersect in their shared centre-Y section. Reject that simultaneous arrangement; no penetration, connection, reroute or actual installed harm is assumed.' }] : []),
       ...(observation.status === 'rejected-observation-comparison' ? [{ portId, code: 'OBSERVATION_GEOMETRY_REJECTED',
         message: 'The observation comparison fails a sightline, occupied approach, spatial reservation or declared normal-water discrimination check; a native hydraulic comparison cannot override this rejection.' }] : []),
       { portId, code: 'WHOLE_ROUTE_AND_NORTH_BOUNDARY_UNCOMPUTED',

@@ -287,3 +287,185 @@ export function evaluateEastGroundObservation(input: ObservationGeometry, choice
     endpointEnergy, wholeRouteAdmission: 'withheld' as const,
   }
 }
+
+export interface KnownGroundInterfaceInput {
+  readonly sources: {
+    readonly had: { readonly path: string; readonly gitBlob: string }
+    readonly receiving: { readonly path: string; readonly gitBlob: string }
+    readonly nativeMethod: { readonly path: string; readonly gitBlob: string }
+  }
+  readonly catchDrain: { readonly inlet: ObservationPoint; readonly outlet: ObservationPoint; readonly pipeOD: number; readonly pipeWall: number; readonly supportBelow: number | null }
+  readonly catchReceivingMaximumWaterZMm: number
+  readonly chute: { readonly farLip: ObservationPoint; readonly bed: readonly (readonly [number, number])[]; readonly waterClear: number }
+  readonly basin: {
+    readonly boundsXYWHMm: readonly [number, number, number, number]
+    readonly bedZMm: number
+    readonly normalMaximumWaterZMm: number
+    readonly declaredFaultWaterZMm: number
+    readonly highCrest: { readonly planeX: number; readonly clearYMm: readonly [number, number]; readonly crestZMm: number }
+    readonly nonSpillBoundaries: readonly { readonly id: string; readonly fromXY: readonly [number, number]; readonly toXY: readonly [number, number]; readonly crestZMm: number | null }[]
+  }
+  readonly nativeEvents: readonly {
+    readonly id: string
+    readonly flowLps: number
+    readonly normalWaterZMm: number
+    readonly halfOrdinaryClearWaterZMm: number
+    readonly blockedLowOutletWaterZMm: number
+  }[]
+}
+
+/** Known hydraulic interfaces are not vulnerable fabric or a first-harm schedule.
+ * Conditional comparisons never establish the missing receiver connection. */
+export function knownGroundInterfaces(input: KnownGroundInterfaceInput) {
+  const finitePoint = (p: unknown): p is ObservationPoint => Array.isArray(p) && p.length === 3 && p.every(Number.isFinite)
+  const catchDrain = input.catchDrain, basin = input.basin, chute = input.chute
+  if (!catchDrain || !finitePoint(catchDrain.inlet) || !finitePoint(catchDrain.outlet) ||
+      !Number.isFinite(catchDrain.pipeOD) || !Number.isFinite(catchDrain.pipeWall) ||
+      catchDrain.pipeOD <= 0 || catchDrain.pipeWall <= 0 || catchDrain.pipeOD <= 2 * catchDrain.pipeWall ||
+      (catchDrain.supportBelow !== null && (!Number.isFinite(catchDrain.supportBelow) || catchDrain.supportBelow < 0)) ||
+      !Number.isFinite(input.catchReceivingMaximumWaterZMm)) {
+    throw new TypeError('Known ground interfaces require the complete bound catch-drain geometry and its explicit receiving-water requirement')
+  }
+  if (!basin || !Array.isArray(basin.boundsXYWHMm) || basin.boundsXYWHMm.length !== 4 || !basin.boundsXYWHMm.every(Number.isFinite) ||
+      basin.boundsXYWHMm[2] <= 0 || basin.boundsXYWHMm[3] <= 0 || !chute || !finitePoint(chute.farLip) ||
+      !Array.isArray(chute.bed) || chute.bed.length < 2 || chute.bed.some(p => p.length !== 2 || !p.every(Number.isFinite)) ||
+      ![chute.waterClear, basin.bedZMm, basin.normalMaximumWaterZMm, basin.declaredFaultWaterZMm,
+        basin.highCrest?.planeX, basin.highCrest?.crestZMm, ...(basin.highCrest?.clearYMm ?? [])].every(Number.isFinite) ||
+      chute.waterClear <= 0 || basin.highCrest.clearYMm.length !== 2 || basin.highCrest.clearYMm[1] <= basin.highCrest.clearYMm[0] ||
+      !Array.isArray(basin.nonSpillBoundaries) || !basin.nonSpillBoundaries.length ||
+      basin.nonSpillBoundaries.some(b => !b.id || b.fromXY.length !== 2 || b.toXY.length !== 2 || ![...b.fromXY, ...b.toXY].every(Number.isFinite) || (b.crestZMm !== null && !Number.isFinite(b.crestZMm)))) {
+    throw new TypeError('Known ground interfaces require the source chute, basin, native high crest and complete located rim comparison')
+  }
+  if (!input.nativeEvents.length || input.nativeEvents.some(e => !e.id || ![e.flowLps, e.normalWaterZMm, e.halfOrdinaryClearWaterZMm, e.blockedLowOutletWaterZMm].every(Number.isFinite) || e.flowLps <= 0)) {
+    throw new TypeError('Known ground interfaces require the unchanged native event results')
+  }
+  for (const source of Object.values(input.sources)) if (!source.path || !/^[a-f0-9]{40}$/.test(source.gitBlob)) throw new TypeError('Known ground interfaces require exact bound source identities')
+  if (catchDrain.inlet[1] !== catchDrain.outlet[1] || catchDrain.outlet[1] !== chute.farLip[1]) {
+    throw new RangeError('Known ground interface section supports only coincident catch inlet, outlet and chute centre Y; no unlabelled projection or 3D clearance is permitted')
+  }
+  if (catchDrain.inlet[0] >= catchDrain.outlet[0] || chute.bed.some((p, i) => i > 0 && p[0] <= chute.bed[i - 1]![0])) {
+    throw new RangeError('Known ground interface crossing supports an east-going straight invert and strictly X-ordered piecewise chute bed')
+  }
+  const hadPath = input.sources.had.path, receivingPath = input.sources.receiving.path
+  const point = (id: string, path: string, pointer: string, kind: 'invert' | 'lip', xyz: ObservationPoint) => ({
+    id, source: { path, pointer }, role: 'hydraulic-interface' as const, kind, pointXYZMm: xyz,
+    levelZMm: xyz[2], edgeXYMm: null, toleranceMm: null,
+  })
+  const interfaces = [
+    point('HAD-MAINTENANCE-CATCH-INLET', hadPath, '/renewal/maintenanceCatchDrain/inlet', 'invert', catchDrain.inlet),
+    point('HAD-MAINTENANCE-CATCH-OUTLET', hadPath, '/renewal/maintenanceCatchDrain/outlet', 'invert', catchDrain.outlet),
+    point('RWT-EAST-CHUTE-LIP', receivingPath, '/east/terminal/farLip', 'lip', chute.farLip),
+    ...basin.nonSpillBoundaries.map((b, i) => ({ id: 'RWT-EAST-NON-SPILL-' + b.id,
+      source: { path: receivingPath, pointer: '/east/directedSpillBoundary/nonSpillBoundaries/' + i,
+        casePointer: '/receiving/containment/nonSpillCrestZMm/' + b.id },
+      role: 'hydraulic-interface' as const, kind: 'retaining-crest' as const, pointXYZMm: null,
+      levelZMm: b.crestZMm, edgeXYMm: [b.fromXY, b.toXY] as const, toleranceMm: null })),
+  ]
+  const [bx, by, bw, bd] = basin.boundsXYWHMm, outlet = catchDrain.outlet
+  const insideMainBasinPlan = outlet[0] >= bx && outlet[0] <= bx + bw && outlet[1] >= by && outlet[1] <= by + bd
+  const comparisons = [
+    { id: 'RWT-EAST-NORMAL-RECEIVING-BOUND', eventId: null, flowLps: null, waterZMm: basin.normalMaximumWaterZMm,
+      source: { path: receivingPath, pointer: '/east/maximumWater' } },
+    ...input.nativeEvents.flatMap(e => [
+      { id: e.id + '-NORMAL', eventId: e.id, flowLps: e.flowLps, waterZMm: e.normalWaterZMm, source: { path: input.sources.nativeMethod.path, pointer: 'eastGroundReceiving.flows.low[0].requiredHead' } },
+      { id: e.id + '-HALF-ORDINARY', eventId: e.id, flowLps: e.flowLps, waterZMm: e.halfOrdinaryClearWaterZMm, source: { path: input.sources.nativeMethod.path, pointer: 'eastGroundReceiving.flows.low[1].requiredHead' } },
+      { id: e.id + '-BLOCKED-LOW-OUTLET', eventId: e.id, flowLps: e.flowLps, waterZMm: e.blockedLowOutletWaterZMm, source: { path: input.sources.nativeMethod.path, pointer: 'eastGroundReceiving.flows.faultWater' } },
+    ]),
+    { id: 'RWT-EAST-DECLARED-FAULT-BOUND', eventId: null, flowLps: null, waterZMm: basin.declaredFaultWaterZMm,
+      source: { path: receivingPath, pointer: '/east/blockedOutletSpill/maximumFaultedReceiverWater' } },
+  ].map(row => ({ ...row, maximumCatchReceivingWaterZMm: input.catchReceivingMaximumWaterZMm,
+    nominalMarginMm: input.catchReceivingMaximumWaterZMm - row.waterZMm,
+    status: row.waterZMm > input.catchReceivingMaximumWaterZMm ? 'rejected-if-shared-pool' as const
+      : row.waterZMm === input.catchReceivingMaximumWaterZMm ? 'at-bound-if-shared-pool' as const : 'within-bound-if-shared-pool' as const,
+    lowerRimEscapeIds: basin.nonSpillBoundaries.filter(b => b.crestZMm !== null && row.waterZMm >= b.crestZMm).map(b => b.id),
+    retentionStatus: basin.nonSpillBoundaries.some(b => b.crestZMm !== null && row.waterZMm >= b.crestZMm)
+      ? 'at-or-above-compared-rim-no-retained-pool-inferred' as const : basin.nonSpillBoundaries.some(b => b.crestZMm === null)
+        ? 'withheld-unknown-rim' as const : 'nominally-below-rims-only' as const,
+    retainedPoolEstablished: false as const,
+    toleranceMm: null }))
+  const orderedLevels = [...new Set(interfaces.flatMap(i => i.levelZMm === null ? [] : [i.levelZMm]))].sort((a, b) => a - b)
+  const pipeAtX = (x: number, offset = 0): ObservationPoint => {
+    const t = (x - catchDrain.inlet[0]) / (catchDrain.outlet[0] - catchDrain.inlet[0])
+    return [x, catchDrain.inlet[1], catchDrain.inlet[2] + t * (catchDrain.outlet[2] - catchDrain.inlet[2]) + offset]
+  }
+  const offsetLine = (offset: number) => [pipeAtX(catchDrain.inlet[0], offset), pipeAtX(catchDrain.outlet[0], offset)] as const
+  const crown = catchDrain.pipeOD - catchDrain.pipeWall, innerCrown = catchDrain.pipeOD - 2 * catchDrain.pipeWall
+  const contacts: { readonly kind: string; readonly pointXYZMm: ObservationPoint; readonly segment: number }[] = []
+  const outerEnvelopeIntervals: { readonly fromXYZMm: ObservationPoint; readonly toXYZMm: ObservationPoint; readonly segment: number }[] = []
+  const wallIntervals: { readonly wall: 'upper' | 'lower'; readonly fromXYZMm: ObservationPoint; readonly toXYZMm: ObservationPoint; readonly segment: number }[] = []
+  const pipeCentreInsideChute = Math.abs(catchDrain.outlet[1] - chute.farLip[1]) < chute.waterClear / 2
+  for (let i = 1; i < chute.bed.length; i++) {
+    const a = chute.bed[i - 1]!, b = chute.bed[i]!
+    const start = Math.max(a[0], catchDrain.inlet[0]), end = Math.min(b[0], catchDrain.outlet[0])
+    if (start > end) continue
+    const bed = (x: number) => a[1] + (x - a[0]) * (b[1] - a[1]) / (b[0] - a[0])
+    const d0 = bed(start) - pipeAtX(start)[2], d1 = bed(end) - pipeAtX(end)[2]
+    const at = (t: number): ObservationPoint => [start + t * (end - start), catchDrain.outlet[1], bed(start + t * (end - start))]
+    const band = (lo: number, hi: number) => {
+      if (d0 === d1) return d0 >= lo && d0 <= hi ? [0, 1] as const : null
+      const u = (lo - d0) / (d1 - d0), v = (hi - d0) / (d1 - d0)
+      const from = Math.max(0, Math.min(u, v)), to = Math.min(1, Math.max(u, v))
+      return from <= to ? [from, to] as const : null
+    }
+    if (!pipeCentreInsideChute) continue
+    const envelope = band(-catchDrain.pipeWall, crown)
+    if (envelope) outerEnvelopeIntervals.push({ fromXYZMm: at(envelope[0]), toXYZMm: at(envelope[1]), segment: i - 1 })
+    for (const [wall, lo, hi] of [['upper', innerCrown, crown], ['lower', -catchDrain.pipeWall, 0]] as const) {
+      const interval = band(lo, hi)
+      if (interval) wallIntervals.push({ wall, fromXYZMm: at(interval[0]), toXYZMm: at(interval[1]), segment: i - 1 })
+    }
+    for (const [kind, offset] of [['outer-crown', crown], ['inner-crown', innerCrown], ['inner-bottom', 0], ['outer-bottom', -catchDrain.pipeWall]] as const) {
+      if (d0 === d1) continue // A coincident interval is retained in the wall-band result; no invented isolated root.
+      const t = (offset - d0) / (d1 - d0)
+      if (t >= 0 && t <= 1) contacts.push({ kind, pointXYZMm: at(t), segment: i - 1 })
+    }
+  }
+  const cross = (a: readonly number[], b: readonly number[]) => a[0]! * b[1]! - a[1]! * b[0]!
+  const direction = [catchDrain.outlet[0] - catchDrain.inlet[0], catchDrain.outlet[1] - catchDrain.inlet[1]]
+  const rimCrossings = basin.nonSpillBoundaries.flatMap(b => {
+    const edge = [b.toXY[0] - b.fromXY[0], b.toXY[1] - b.fromXY[1]]
+    const delta = [b.fromXY[0] - catchDrain.inlet[0], b.fromXY[1] - catchDrain.inlet[1]]
+    const denominator = cross(direction, edge)
+    if (denominator === 0) return [] // Collinear/parallel interfaces do not earn a unique crossing station.
+    const t = cross(delta, edge) / denominator, u = cross(delta, direction) / denominator
+    if (t < 0 || t > 1 || u < 0 || u > 1) return []
+    const xyz = pipeAtX(catchDrain.inlet[0] + t * direction[0]!), outerBottom = xyz[2] - catchDrain.pipeWall
+    const supportBottom = catchDrain.supportBelow === null ? null : outerBottom - catchDrain.supportBelow
+    const pipeReserve = b.crestZMm === null ? null : outerBottom - b.crestZMm
+    const supportReserve = b.crestZMm === null || supportBottom === null ? null : supportBottom - b.crestZMm
+    return [{ id: 'HAD-CATCH-CROSSING-RWT-' + b.id, boundaryId: b.id, pointXYZMm: xyz,
+      outerBottomZMm: outerBottom, outerCrownZMm: xyz[2] + crown, supportReservedBottomZMm: supportBottom,
+      rimCrestZMm: b.crestZMm, nominalBarrelBottomReserveMm: pipeReserve, nominalSupportReserveMm: supportReserve,
+      status: pipeReserve === null ? 'withheld-rim-level-unknown' as const : pipeReserve <= 0
+        ? 'potential-rim-pipe-reservation-conflict' as const : supportReserve !== null && supportReserve <= 0
+          ? 'potential-rim-support-reservation-conflict' as const : 'nominal-plane-separation-only' as const,
+      supportPresenceAtCrossing: 'unknown' as const, wallThicknessMm: null, collarOpening: 'unknown' as const,
+      toleranceMm: null, continuousRetentionEstablished: false as const }]
+  })
+  return { schema: 'rwt-known-ground-interfaces-result/1' as const, sources: input.sources,
+    sectionYMm: catchDrain.outlet[1], interfaces,
+    catchDrain: { inletId: 'HAD-MAINTENANCE-CATCH-INLET', outletId: 'HAD-MAINTENANCE-CATCH-OUTLET',
+      inletXYZMm: catchDrain.inlet, outletXYZMm: catchDrain.outlet, pipeODMm: catchDrain.pipeOD, pipeWallMm: catchDrain.pipeWall,
+      supportBelowMm: catchDrain.supportBelow, toleranceMm: null },
+    chuteProfile: { centreYMm: chute.farLip[1], bedXZMm: chute.bed, waterClearMm: chute.waterClear, toleranceMm: null },
+    basin: { ...basin, nonSpillBoundaries: basin.nonSpillBoundaries.map(b => ({ ...b, toleranceMm: null })) },
+    catchReceivingRequirement: { id: 'HAD-MAINTENANCE-CATCH-RECEIVING-REQUIREMENT', source: { path: hadPath, pointer: '/passage/maintenanceTrackReceivingWaterMaximumTrial' },
+      maximumWaterZMm: input.catchReceivingMaximumWaterZMm, receiverFootprintXYWHMm: null, partition: null, toleranceMm: null },
+    outletPlanOverlap: { insideMainBasinPlan, actualConnection: 'unknown' as const,
+      scope: 'Endpoint overlaps the main basin in plan only. The declared distinct catch receiver has no located footprint or partition; hydraulic connection is unproved.' },
+    catchEnvelope: { invertLineXYZMm: offsetLine(0), outerBottomLineXYZMm: offsetLine(-catchDrain.pipeWall), outerCrownLineXYZMm: offsetLine(crown),
+      innerBottomLineXYZMm: offsetLine(0), innerCrownLineXYZMm: offsetLine(innerCrown),
+      coordinateModel: 'MAT/HAD vertical outer and inner envelopes about the authored straight invert; no cylinder-inclination or installed tolerance correction.' },
+    pipeChuteConflict: { status: wallIntervals.length ? 'rejected-uncut-direct-run' as const : 'no-wall-intersection-in-supported-section' as const,
+      outerEnvelopeIntervals, wallIntervals, contacts, nominalOnly: true as const, installedEvidence: false as const,
+      scope: 'Reject only simultaneous uncut chute bed and authored direct catch run in their common centre-Y section. A hollow bore is not solid pipe. No penetration, sealed joint, reroute or actual installed physical evidence is invented.' },
+    arrangementStatus: wallIntervals.length ? 'rejected-simultaneous-uncut-chute-and-direct-catch-run' as const : 'withheld-connection-and-retention-unknown' as const,
+    rimCrossings,
+    ifSharedPool: { status: 'conditional-only-actual-connection-unknown' as const, comparisons,
+      scope: 'Compare the main-basin native/declared levels only IF the catch outlet receives that same pool. These are receiving-bound conflicts, not first-harm levels or a backflow solver.' },
+    escalation: { orderedGroups: orderedLevels.map(zMm => ({ zMm, interfaceIds: interfaces.filter(i => i.levelZMm === zMm).map(i => i.id) })),
+      unknownInterfaceIds: interfaces.filter(i => i.levelZMm === null).map(i => i.id), orderQualified: false as const,
+      scope: 'Nominal geometric order of intentional wet interfaces and retaining crests only. Missing tolerances, partitions and connections prevent a qualified physical escalation or first-harm order.' },
+    actualFirstHarm: null, localWaterLevelZMm: null, wholeRouteAdmission: 'withheld' as const,
+  }
+}

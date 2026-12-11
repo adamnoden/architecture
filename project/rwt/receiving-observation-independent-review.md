@@ -232,3 +232,153 @@ rejected with `Stale engineering source`.
 The proposed arrangement can be compared and rejected or advanced before a
 plot is selected. None of these digital findings is drainage approval,
 physical-event evidence or construction admission.
+
+## Ground interface continuation: independent source audit
+
+Starting published candidate `d79b25435f457e1f43a445f19710333b0cd17841`.
+The earlier optical review remains valid; this continuation tests the actual
+catch/chute interfaces and nominal rim alternatives without authoring a new
+receiver connection or first-harm threshold.
+The earlier final CLI/drawing identities describe that published checkpoint;
+the following continuation records the new method and additional result.
+
+The source chain was independently read and checked: MAT
+`upper-access-renewal.json` blob `213e122e6c9244d82178feee836cf04ed27fef0d`
+owns `preferredJoint.capture`; it is imported exactly into HAD
+`water-replan.json` blob `089f0dac2f2e89272dc2ea85a10c2208f2fd797d`, whose
+`renewal.maintenanceCatchDrain` and passage limit are consumed by the existing
+RWT event. The main receiving interface remains blob
+`847eecc74b95fc189dab3f45e02f54cdb41c6d29`. MAT and HAD capture objects are
+deep-equal; the world-coordinate drain inlet/outlet reproduce their authored
+values. The earlier generator-local−1250 maintenance default is superseded
+by the MAT import's actual−1300 receiving limit.
+
+There is a second, source-derived interface at the west basin boundary.
+The catch pipe runs from `(10250,6900,-1125)` to `(13500,6900,-1175)`.
+At the existing west boundary X12500, linear interpolation gives
+invert−1159.615385. The source's 3 mm pipe wall puts the outer bottom at
+−1162.615385; its additional 10 mm support reservation reaches−1172.615385.
+No wall thickness, collar or installed tolerance is specified.
+
+| Trial lowest rim | Nominal ascending level order | Catch support reservation above west rim |
+| --- | --- | ---: |
+| Existing−1175 | Chute lip−1200, then catch outlet/rim nominal tie−1175 | 2.384615 mm |
+| Higher−1150 | Chute lip−1200, catch outlet−1175, rim−1150 | **−22.615385 mm** |
+| Low−1300 | Rim−1300, chute lip−1200, catch outlet−1175 | 127.384615 mm |
+
+Thus raising a rim can introduce a potential pipe/support interface conflict
+even while improving the three-rim level comparison. This is a boundary-plane
+reservation comparison; it does not invent a wall solid, a leak path or first
+harm. The low rim cannot be credited with retaining the declared−1250 fault
+pool. Unequal or unknown rim levels must be treated separately rather than
+retaining this illustrative common-rim ordering.
+
+The catch outlet lies inside the main basin rectangle **in plan**. That does
+not locate its purported distinct receiver or establish hydraulic connection.
+Only under an explicit shared-pool hypothesis does the main declared fault
+level−1250 exceed the catch receiver's−1300 requirement by 50 mm. The actual
+shared/distinct state, installed tolerances and first harmful fabric remain
+unknown. Neither the observation's 5 mm tolerance nor a saved rim comparison
+allowance can substitute for those missing interface tolerances.
+
+The actual source geometry also contains a stronger, independent collision.
+MAT's `upper-access-renewal.py` uses linear pipe-invert interpolation and a
+pipe crown at `invert + OD − wall`. At Y6900, the catch outer envelope is
+therefore bounded by `invert−3` and `invert+77`. The main chute's authored
+continuous bed falls from `(12250,-852.941176)` to `(12750,-1200)`.
+Solving those lines independently gives:
+
+| Intersection with the uncut chute bed | X | Z |
+| --- | ---: | ---: |
+| Catch pipe outer top | 12582.720000 | −1083.888000 |
+| Catch pipe outer bottom | 12700.586667 | −1165.701333 |
+
+The 117.866667 mm interval lies wholly inside the chute's authored length.
+The pipe's Y6860–6940 envelope lies inside its 600 mm clear width. Even the
+zero-thickness wet-bed line crosses the pipe envelope; the source's 1.5 mm
+sheet budget cannot remove that conflict. This rejects the represented
+unchanged joint arrangement. It does not assume an undocumented sheet hole,
+pipe bend, shared receiver or first harmful entry. Any subsequent reroute or
+opening must be authored in its owning source before a new fit claim.
+
+Independent direct probes of the new helper reproduced the current, higher
+and low-rim rows above. Its four contacts match the independent algebra. The
+actual pipe-wall bands are X12582.720–12587.140 (upper wall) and
+X12696.166667–12700.586667 (lower wall); the intervening bore is hollow and
+is not incorrectly counted as solid pipe. A parallel bed through the upper
+wall returns a coincident interval rather than inventing isolated roots. A
+parallel bed through the bore reports no wall intersection **in the supported
+centre section**, while retaining withheld admission. Moving the whole bed
+200 mm upward removes the collision in the synthetic control; no actual
+design change or capacity claim is made by that probe.
+
+Additional direct perturbations confirmed:
+
+- Unequal west rim−1225 sorts before the chute lip in the nominal ledger;
+  qualified physical order remains false.
+- A null west rim and null support depth propagate null crossing reserves
+  and an explicit unknown interface; neither is converted to zero.
+- The low-rim fault comparison lists all overtopped rims and explicitly
+  declines to infer a retained pool.
+- Missing or malformed source identities, missing chute bed, reversed X route
+  or a non-coincident Y section reject; no historical geometry is substituted.
+- Source connection, receiver footprint, partition, interface tolerances and
+  actual first harm remain unknown throughout.
+
+### Ordinary reproduction of the new interface result
+
+Frozen helper `b3647bc9bcd3d3d5982aecd41112fe87922cb106` and renderer
+`41af15d1b67e638fb7710fea4d0fa5c890d1cbcf` were independently exercised through
+the ordinary CLI, sequentially with a 512 MiB heap:
+
+```sh
+node --max-old-space-size=512 --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json
+node --max-old-space-size=512 --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json
+node --max-old-space-size=512 --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json
+node --max-old-space-size=512 --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/receiving-observation-replay/proposed.json
+```
+
+All four exited 0, in 4.764 / 3.747 / 4.364 / 3.939 seconds respectively.
+Every result rejects the simultaneous uncut chute/direct catch assembly;
+the same four wall-contact roots survive all rim alternatives. Raising the
+rim additionally produces the potential pipe/reservation conflict. Lowering
+it changes the nominal escalation order and lists the overtopped rims,
+without inventing a retained pool.
+
+Each of the eight conditional comparison rows was checked against that
+case's actual native hydraulic schedule and event ID. The higher-rim case's
+different far-end level recomputes its normal heads; no baseline stage is
+copied into it. All interface tolerances stay null; actual connection,
+separate receiver footprint/partition and first harm remain unknown. All 24
+returned native/observation/interface scenes have unique primitive IDs.
+
+The proposed observation result is byte-for-byte equal as a parsed object
+to its preceding reviewed result except for its two implementation bindings.
+Its narrow full-lip optical/approach comparison still passes, while warning
+before harm and whole-route admission remain withheld. That local visibility
+result does not cure the separately rejected receiving assembly.
+
+Independent adapter probes removed or falsified the bound HAD and RWT source
+identities; all four reject rather than reading an unbound fallback. Replacing
+either saved implementation identity with its actual pre-continuation value
+also rejects with `Stale engineering source`.
+
+The new `receiving-known-ground-interfaces.svg` was independently regenerated
+in memory from the proposed ordinary bundle and byte-compared with the
+source writer's saved output. Its SHA256 is
+`25b5862719942e5a247e264dbbe612712de8e386b91559a6ad39a5488604cdce`.
+It has 112 unique primitives. Raster inspection confirms the Y6900/Z0
+section, actual plan-point positions, unlocated distinct-receiver warning,
+eight conditional event rows, nominal-only order and unknown tolerances.
+The clash detail is explicitly 1:2 within a 1:25 context, keeps the pipe bore
+hollow and labels the two real pipe-wall intervals; it invents neither a
+sheet opening nor a replacement route. Its source keys match the same
+HAD/RWT/native identities used by the diagnostic. The prior three observation
+SVGs also remain byte-identical when rendered from this new ordinary bundle.
+
+**Continuation verdict:** accept the new source-bound rejection and diagnostic
+as an internally verified pre-site result. Reject any use of the known
+interfaces as a qualified first-harm ledger or of the narrow optical pass as
+acceptance of the current receiving assembly. The next actual design change
+must separate the pipe and chute or author a genuine crossing, then locate
+the catch receiver and its retaining join; the source does not yet do so.

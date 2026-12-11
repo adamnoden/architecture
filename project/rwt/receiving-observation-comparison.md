@@ -4,6 +4,8 @@
 
 **Advance the raised, exposed high route, viewed from a deliberately located dry standing place. Reject the depressed apron as a reliable blockage indicator and avoid a new inspection hole through the existing deck.** The raised target is geometrically above the declared normal-water boundary; the depressed target can be wet from permitted normal tailwater. The raised channel preserves the deck and occupied strip, but its final drop and local flow remain unqualified. Neither the word “daylight” at X16000 nor empty space in plan establishes visibility. Warning before damage remains withheld because the first connected harmful entry is not authored.
 
+**Reject the retained source model's simultaneous straight catch pipe and uncut main chute.** Their nominal geometries intersect both walls of the hollow pipe. This computable clash is separate from the unproved installed routing and unknown first harmful fabric; missing installed evidence does not erase the source-model rejection.
+
 ## Sources and their limits
 
 All coordinates and levels are millimetres in the occupied HAD house datum, ground finished floor Z0. The nominal Georgian house is a separate source; it supplies no missing sill or receiving level here.
@@ -16,6 +18,7 @@ All coordinates and levels are millimetres in the occupied HAD house datum, grou
 | `../had/studies/water-replan.json` | `089f0dac2f2e89272dc2ea85a10c2208f2fd797d` | Retained occupied geometry, service portal, deck and release route. Historical wet pans are superseded by the current receiver selection. |
 | `../mat/studies/plant-threshold.json` | `58c0c78aa8985d4299c8d8b8750e55c98a129de2` | Separate plant dock opening and local drain event. This is not an E-basin first-harm level. |
 | `../mat/studies/upper-access-renewal.json` | `213e122e6c9244d82178feee836cf04ed27fef0d` | `preferredJoint.capture` owns the local flange tray, 80 OD / 3 wall pipe and separate receiving-water condition −1300. Its first-harm margin is unqualified. |
+| `../mat/studies/upper-access-renewal.py` | `19308b0eefbef3c026c5e4188e951a5561b9757b` | Its rail/support-clearance calculation explicitly interpolates the straight falling invert; crown is `invert + OD − wall`. This authored model convention controls the direct-run clash screen, not an invented installed pipe route. |
 | `../had/studies/water-replan.mjs` | `5525676d6cc2bb167eccd35249afaa6928142011` | Imports that MAT joint once, then locates `renewal.maintenanceCatchDrain` from its exact capture values. The main RWT E receiver is imported separately. |
 | `studies/selected-water-event.mjs` | `de40b284d0891a17180401c51581107a3e6b54db` | Existing current-intake reader and separate qualified-first-harm / physical-admission boundaries. |
 
@@ -106,9 +109,53 @@ No source identifies a lowest vulnerable opening on this E-ground event with a c
 
 The local catch pipe has a recoverable source chain: `preferredJoint.capture` in MAT's authored input → HAD's exact assembly import → `renewal.maintenanceCatchDrain` → the separate `receivers.maintenance` record in `selected-water-event.mjs`. MAT's method checks fall, rail clearance and a receiving-water condition below its outlet; it does not prove separation from the main E basin or reverse-flow harm. Its located outlet (13500,6900) lies inside X12500–14500/Y6100–7700. If it communicates with that basin, the declared fault water −1250 exceeds its separate −1300 receiver requirement by 50 mm, although the pipe invert is still 75 mm higher. If the distinct receiver is physically separated, that comparison does not apply. The missing partition/join decides which interpretation is real.
 
+### Direct-model pipe/chute rejection
+
+The straight falling invert is an authored source-model convention, not merely a line invented to connect the two endpoints for display. MAT's producer uses that interpolation for intermediate clearance. Retain it explicitly for this bounded screen: C1–C2 denotes the **authored direct-run model**, while actual installed routing, joint design and tolerances remain unqualified. If a later design changes that run, it must change its owning input/method and withdraw the old intermediate-clearance evidence; it cannot retain the old pass while relabelling only this clash as unknown.
+
+At common Y6900 the pipe's vertical outer envelope is invert−3 to invert+77, with a hollow bore from invert to invert+74. The chute bed falls from (12250,−852.941176) to (12750,−1200). Independently solving those source lines gives:
+
+| Chute contact with authored pipe envelope | X | Z |
+| --- | ---: | ---: |
+| Outer crown | 12582.720000 | −1083.888000 |
+| Inner crown | 12587.140000 | −1086.956000 |
+| Inner bottom | 12696.166667 | −1162.633333 |
+| Outer bottom | 12700.586667 | −1165.701333 |
+
+The uncut chute bed therefore crosses the upper pipe wall over X12582.720–12587.140 and lower wall over X12696.167–12700.587. The approximately 109.027 mm interval between the inner contacts is hollow bore, **not solid pipe**. Both wall contacts lie inside the chute's authored length, with the pipe centred inside its 600 mm water width. This rejects the simultaneous uncut chute and direct-run source model. It neither invents a penetration/seal nor proves an actual built collision. No reroute or joint is admitted here.
+
+The same direct model crosses the west basin boundary at X12500/Y6900, invert −1159.615. Its barrel bottom −1162.615 is nominally 12.385 mm above the native rim −1175. The separate 10 mm support reservation would leave only 2.385 mm **if** a support occupies that crossing. Support presence, wall thickness, collar/opening and tolerances are unknown, so that is a boundary-plane reservation comparison, not continuous retention or installed clearance. Raising the rim to −1150 changes those nominal reserves to −12.615 / −22.615; a stronger rim level alone can introduce a pipe/support conflict.
+
+### Reusable known-interface check and section
+
+These relationships now belong to the existing RWT receiving stage. The bound `knownGroundInterfaces` helper in `compiler/reference-house/current-design/east-ground-observation.ts` reads the current HAD catch input, RWT chute/receiver and unchanged native event results through `east-ground-receiving.ts`. It returns `engineering.eastGroundReceiving.knownGroundInterfaces`, method `RWT-KNOWN-GROUND-INTERFACES`, schema `rwt-known-ground-interfaces-result/1`. No second water solver is introduced.
+
+The same derived object supplies `knownGroundInterfaceDrawing`, view `rwt-known-ground-interfaces-y6900`: a 1:25 Y6900 section and basin plan, plus an explicitly enlarged 1:2 hollow-pipe/chute contact detail. Its output is `studies/receiving-known-ground-interfaces.svg`. The diagram distinguishes the two solid wall contacts from the hollow bore, labels native levels as demands, clips them to the main basin, and places the distinct but unlocated catch receiver in a requirement panel rather than inventing its position. The supported direct section rejects noncoincident catch/chute Y coordinates instead of silently projecting a different route into this cut.
+
+The `ifSharedPool` comparison retains the actual connection as unknown. Its checkable results are:
+
+| Main basin state | Pool demand / bound | Margin to catch receiver requirement −1300, **if shared** |
+| --- | ---: | ---: |
+| Declared normal receiving bound | −1400 | +100 |
+| Native blocked low outlet, 3.60375 L/s | −1262.286 | −37.714: conditional conflict |
+| Native blocked low outlet, 4.43895 L/s | −1257.409 | −42.591: conditional conflict |
+| Declared fault receiving bound | −1250 | −50: conditional conflict |
+
+This compares declared/native levels, not a proven shared water body or retained flood. The method reports retention scope separately; for a low rim at −1300, a demanded −1250 stage is already above the compared rim and must not become an inferred retained pool. In every replay, actual receiver connection and installed tolerance remain unknown, `actualFirstHarm` remains null, and whole-route admission is withheld. The simultaneous uncut/direct geometry sets `receivingAssemblyComparisonStatus` to `rejected-simultaneous-uncut-chute-and-direct-catch-run` even when another local comparison passes.
+
+The existing saved cases exercise the same ordinary compile path:
+
+| Saved stage | Change and recomputation | Evidence that remains unchanged or withheld |
+| --- | --- | --- |
+| `failure-replay/existing.json` | Native rims −1175: catch outlet and rims share a nominal level; west crossing gives 12.385 mm barrel / conditional 2.385 mm support reserve. | Direct pipe/chute clash remains; no qualified order, receiver connection or first harm. |
+| `failure-replay/higher-rims.json` | Rims −1150: recomputed rim ordering and west crossing reservations become −12.615 / −22.615 mm. The local rim improvement exposes a potential pipe/support reservation conflict. | Catch and chute geometry stay unchanged; no invented wall/collar or physical clearance. |
+| `failure-replay/low-rims.json` | Rims −1300 precede the chute lip and catch outlet; declared fault demand is above those rims. Reject retaining-direction credit and do not infer a retained pool. | Direct clash remains unchanged; conditional shared-pool arithmetic never proves actual connection. |
+
+Changed rim inputs therefore recompute the section, nominal interface groups and crossing reservations while leaving the source pipe/chute geometry as a control. A missing or stale HAD catch binding rejects. The point geometry, source identities and native demands remain traceable through the ordinary engineering-document result; a new guessed harmful threshold is never supplied.
+
 Known nominal static-level escalation can therefore be stated without inventing first harm. From declared E fault water −1250, a further 50 mm rise reaches the main chute lip at −1200. The larger native blocked-event stage −1257.409 has 57.409 mm to that lip. A further 25 mm above lip submergence reaches the local catch invert −1175, nominally the same level as the native basin's retaining rims. Rim overtopping and catch-pipe entry cannot be ordered without tolerances; neither establishes harmful fabric. A static reverse water level would need to reach the higher inlet −1125 before emerging through that pipe toward the local catch tray, but the existing basin has already reached its nominal non-spill rims. No continued retained stage, surge or reverse-flow rate is credited.
 
-**One resolving drawing:** begin with a joined **Y6900 longitudinal section from X10250 to X14500**, with a plan inset identifying the main basin and the purported distinct local receiver. Show the 80 OD pipe from (10250,6900,−1125) to (13500,6900,−1175), main chute lip (12750,6900,−1200), retaining rims, and the actual separating wall/partition/air gap or hydraulic join. Continue that flood-path plan/section through both mouths and the proposed observation lip. Give every potentially lower connected harmful entry—portal/door sill, liner or retained-post collar, service penetration and exposed susceptible joint—a stable ID, XYZ and adverse installed tolerance. Include divider/channel joins and the first uncontrolled escape. Rank only connected harmful entries; distinguish designed drains and harmless wet surfaces. This coordinated drawing can establish which opening is reached first, or explicitly show no defined harmful entry before an uncontrolled external escape. Physical wetting qualification remains distinct from its geometric level.
+**One resolving detail:** the source-bound **Y6900 longitudinal section from X10250 to X14500** now carries the hollow direct-run pipe, both source-model wall-contact intervals, main chute lip and basin-rim crossing, with a plan inset. A successor must author separation or a designed crossing joint in the owning source, then locate the purported distinct catch receiver and its separating wall/partition/air gap or hydraulic join. Continue that flood-path plan/section through both mouths and the proposed observation lip. Give every potentially lower connected harmful entry—portal/door sill, liner or retained-post collar, service penetration and exposed susceptible joint—a stable ID, XYZ and adverse installed tolerance. Include divider/channel joins and the first uncontrolled escape. Rank only connected harmful entries; distinguish designed drains and harmless wet surfaces. That coordinated detail can establish which opening is reached first, or explicitly show no defined harmful entry before an uncontrolled external escape. Physical wetting qualification remains distinct from its geometric level.
 
 ## Commands observed and hold conditions
 
@@ -155,7 +202,16 @@ JS
 
 The last trial reports `Boundary assumption requires the maximum tailwater above critical depth`. That refusal is retained evidence, not a failed command to bypass.
 
-These commands establish only the recorded native arithmetic. The ordinary saved-document replays and compiler visibility/dry-access checks belong to the integrated candidate's execution evidence; a command listed as a reproduction instruction is not a claimed observed pass.
+These observed commands establish only the recorded native arithmetic. The new known-interface check has its own focused regression, including the bound source case, changed rims, unchanged catch/chute control, missing/stale source and out-of-plane refusal. Reproduce the complete ordinary saved-stage/CLI test after reviewing the current bindings:
+
+```sh
+node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-known-ground-interfaces.test.ts
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json > /tmp/rwt-known-existing.bundle.json
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json > /tmp/rwt-known-higher-rims.bundle.json
+node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json > /tmp/rwt-known-low-rims.bundle.json
+```
+
+Read `engineering.eastGroundReceiving.knownGroundInterfaces`, `knownGroundInterfaceDrawing` and `receivingAssemblyComparisonStatus` from each bundle. Render that scene with the existing `renderDrawingSceneV2Svg` renderer. The [observation replay commands and qualification boundaries](studies/receiving-observation-replay/README.md) remain applicable; known-interface method changes invalidate old source bindings rather than making a new source receipt optional. A command listed as a reproduction instruction is not a claimed observed pass; exact execution results belong to the current PR/replay evidence.
 
 Retain these explicit holds:
 
