@@ -17,11 +17,17 @@ The full courtyard eave nose at X7505.625 fails the finite hip-clearance compari
 ## Reproduce
 
 ```sh
-node --import tsx project/str/studies/north-roof-seat-replay.ts --check
-node --import tsx --test compiler/reference-house/current-design-north-roof-seat.test.ts
+NODE_OPTIONS='--max-old-space-size=768' node --import tsx project/str/studies/north-roof-seat-replay.ts --check
+NODE_OPTIONS='--max-old-space-size=768' node --import tsx --test compiler/reference-house/current-design-north-roof-seat.test.ts
 ```
 
 The replay uses the ordinary owning steel/precast compiler stage and current versioned inputs. It changes profile, roof rise, seat placement, restraint, installation and access independently. The focused tests exercise the existing CLI. The renderer consumes the same derived result; it does not establish engineering acceptance.
+
+Final local verification: 15 replay cases, two independent focused tests passed in 66.951 s, three normal CLI equivalence cases, exact receipt reproduction, source audit without findings and successful TypeScript checking. The actual C floor comparison retains 57.9 mm plan separation, 47.9 mm after setting. Its 19.6 mm nominal vertical separation alone does not defeat the 25 mm camber reservation.
+
+The existing roof row method can reproduce six conditional challenges, but C cannot inherit the old support wrench: primary centroid translation is 302.923764 mm while the receiving-face translation is 340 mm. The old 200 mm lever becomes 162.923764 mm. The congruent tie axis would be Z7072.923764; C has no authored tie/crown/collector or support-release law. The pressure and mass budgets remain labelled challenges, not admitted C actions.
+
+Full repository health remains unproven. The refreshed saved-house document digest is `322c29e9b7ac35196650dfe09dea1601859d064dddd61558bb822c64e6175f55`, while both first-lighting whole-cut and lining receipts retain `ffb5d3226fea5a9dcfe55481c1cdd59458334037271285575c362450bab6ccd7`. Their live IAS owner was given the exact regeneration handoff in [PR #1750](https://github.com/adamnoden/architecture/pull/1750#issuecomment-7638178375); no competing IAS output edits were made. The canonical local repository command also encounters this environment's `tsx` IPC `EPERM`; direct repository integrity validation passes. Normal exact-head CI remains required before integration.
 
 ## Ordered continuation
 

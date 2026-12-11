@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" role="img">
+<title>North loggia roof seat: source section and proposed receivers</title>
+<rect width="1680" height="1188" fill="#faf9f5"/>
+<style>text{font-family:Arial,sans-serif;fill:#223139} .cut{fill:#d6dedb;stroke:#344b50;stroke-width:2} .steel{fill:#648080;stroke:#204950;stroke-width:2} .bed{fill:#bd9b71;stroke:#735a39} .roof{fill:none;stroke:#213e46;stroke-width:3} .budget{fill:none;stroke:#a56b51;stroke-dasharray:8 6;stroke-width:2} .prop{fill:none;stroke:#588276;stroke-width:2} .dim{stroke:#697f83;stroke-width:1;fill:none}</style>
+<text x="55" y="55" font-size="30">NORTH LOGGIA · A REAL SEAT NEEDS A NEW WALLHEAD</text>
+<text x="55" y="87" font-size="17">Cut X7300 · millimetres · ground FFL datum · source bed78169f6e5</text>
+<text x="55" y="113" font-size="16">Geometric proposals, not an adopted roof, signed structural design or physical assembly proof.</text>
+<text x="1320" y="84" font-size="16">JUNCTION FIT ONLY</text>
+<polyline points="55,442.17123627110016 95,423.51892994490026 161.5,392.5094706775928 520,225.33817522902575 878.5,392.5094706775928 945,423.51892994490026 985,442.17123627110016" class="roof"/>
+<polyline points="55,579.1445711311038 95,560.4922648049039 161.5,529.4828055375965 520,362.3115100890294 878.5,529.4828055375965 945,560.4922648049039 985,579.1445711311038" class="roof"/>
+<text x="95" y="175" font-size="21">Preferred inboard primary · actual companion cut</text>
+<text x="95" y="202" font-size="14">Actual bearing 205.63 west of requested X7505.625; no bearing is projected into that cut.</text>
+<text x="95" y="225" font-size="14">Primary 200 normal; additional roof rise 132.41. Full frame and eave projection remain unqualified.</text>
+<polygon points="147.5,572 175.5,572 175.5,542 147.5,542" class="cut"/>
+<polygon points="151.5,540 171.5,540 171.5,537.6 151.5,537.6" class="steel"/>
+<polygon points="151.5,537.6 171.5,537.6 171.5,524.8197289560464 151.5,534.1458821191466" class="steel"/>
+<polygon points="147.5,542 175.5,542 175.5,540 147.5,540" class="bed"/>
+<polygon points="147.5,574 175.5,574 175.5,572 147.5,572" class="bed"/>
+<path d="M161.5,608 L161.5,392.5094706775928" class="dim"/>
+<text x="96.5" y="622" font-size="17">COURT</text>
+<text x="96.5" y="647" font-size="14">Y8082.50</text>
+<text x="96.5" y="670" font-size="14">Head 6990.00</text>
+<rect x="185.5" y="564" width="28" height="16" fill="none" stroke="#a56b51" stroke-dasharray="3 2"/>
+<polygon points="864.5,572 892.5,572 892.5,542 864.5,542" class="cut"/>
+<polygon points="868.5,540 888.5,540 888.5,537.6 868.5,537.6" class="steel"/>
+<polygon points="868.5,537.6 888.5,537.6 888.5,534.1458821191466 868.5,524.8197289560464" class="steel"/>
+<polygon points="864.5,542 892.5,542 892.5,540 864.5,540" class="bed"/>
+<polygon points="864.5,574 892.5,574 892.5,572 864.5,572" class="bed"/>
+<path d="M878.5,608 L878.5,392.5094706775928" class="dim"/>
+<text x="813.5" y="622" font-size="17">GARDEN</text>
+<text x="813.5" y="647" font-size="14">Y11667.50</text>
+<text x="813.5" y="670" font-size="14">Head 6990.00</text>
+<rect x="826.5" y="564" width="28" height="16" fill="none" stroke="#a56b51" stroke-dasharray="3 2"/>
+<path d="M75,560 L975,560" class="budget"/>
+<text x="100" y="548" font-size="15">Z6900.00 stock budget · NOT a wallhead or bearing surface</text>
+<text x="100" y="710" font-size="17">150 receiver + 10 lower bed on an authored head; 10 upper bed + 12 sole.</text>
+<text x="100" y="737" font-size="16">Tapered web envelope closes to the sloping primary; plate thickness/welds remain open.</text>
+<text x="100" y="764" font-size="17">Minimum web 17.27; after setting 12.61.</text>
+<text x="100" y="791" font-size="16">Survey/cut taper after setting. Contact after movement and joints remain unqualified.</text>
+<text x="100" y="817" font-size="15">First purlin: finite clearance after setting 83.06; an envelope comparison.</text>
+<text x="1080" y="175" font-size="21">The offset is a real force interface</text>
+<text x="1080" y="203" font-size="16">Transverse receiver at garden seat · enlarged</text>
+<text x="1080" y="229" font-size="15">Foot X7300.00 / lower pad X7540.63</text>
+<polygon points="1107.9500891265598,690 1303.6007130124776,690 1303.6007130124776,582 1107.9500891265598,582" class="cut"/>
+<polygon points="1107.9500891265598,582 1303.6007130124776,582 1303.6007130124776,570 1107.9500891265598,570" class="bed"/>
+<polygon points="1107.9500891265598,570 1303.6007130124776,570 1303.6007130124776,390 1107.9500891265598,390" class="cut"/>
+<polygon points="1107.9500891265598,390 1303.6007130124776,390 1303.6007130124776,378 1107.9500891265598,378" class="bed"/>
+<polygon points="1163.850267379679,378 1247.7005347593583,378 1247.7005347593583,363.6 1163.850267379679,363.6" class="steel"/>
+<path d="M1205.7754010695187,265 L1205.7754010695187,700" class="dim"/>
+<path d="M1542.0499108734402,510 L1542.0499108734402,700" class="budget"/>
+<path d="M1247.7005347593583,363.6 L1610,363.6 L1610,665 L1542.0499108734402,665" fill="none" stroke="#a56b51" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="1430" y="280" font-size="14">Proposed</text>
+<text x="1430" y="301" font-size="14">positive tie</text>
+<text x="1430" y="322" font-size="14">to portal</text>
+<text x="1430" y="343" font-size="14">(schematic)</text>
+<text x="1080" y="711" font-size="15">Source leaf X7230.00–7370.00</text>
+<text x="1080" y="735" font-size="15">Receiver 140.00 × 140.00; bedding shown brown.</text>
+<text x="1080" y="760" font-size="15">Positive side restraints: proposed steel path</text>
+<text x="1080" y="784" font-size="14">to portal-garden/east; no masonry uplift.</text>
+<text x="1080" y="809" font-size="14">Tool box 60.00 × 140.00 × 80.00 (X/Y/Z)</text>
+<text x="1080" y="833" font-size="15">tool reservation; not a verified operation.</text>
+<path d="M55,875 L1625,875" class="dim"/>
+<text x="55" y="915" font-size="19">SOURCE / DECISION BOUNDARIES</text>
+<text x="55" y="942" font-size="16">First FFL 3800; roof translation 350. Z6900 remains only the stock budget.</text>
+<text x="55" y="974" font-size="16">The MAT covering/purlin family has a separate raised profile. Its dimensions and historical RC reactions are not transferred here.</text>
+<text x="55" y="1006" font-size="16">The inboard primary clears the tested hip/first-row envelopes. Eave projection, connections and whole-frame actions remain unqualified.</text>
+<text x="55" y="1038" font-size="16">The seat is 240.63 mm from its named lower pad; real receiver distribution and restraint stiffness remain unqualified.</text>
+<text x="55" y="1070" font-size="16">Erect before covering AND ceiling closure: lower the heel onto its sole; engage side restraints before releasing temporary support.</text>
+<text x="55" y="1102" font-size="16">A passing envelope check establishes geometry only. Uplift, reversal, receiver resistance, rain closures and physical access stay separate.</text>
+<text x="55" y="1154" font-size="14">Sources and exact inputs: project/str/studies/north-roof-seat-replay.json · A3 landscape · main section 1:20; inset enlarged</text>
+</svg>

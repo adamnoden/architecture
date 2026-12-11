@@ -1,5 +1,7 @@
 # North-loggia seat: independent verification
 
+**Final scoped verdict:** prefer the C7300 geometric development direction. The15-case receipt reproduces, and the independent focused suite passes2/2 tests in66.951s. This establishes source-bound envelope/contact/route-allocation checks and explicit failures. Structural adequacy, installed buildability, signed roof actions and the lower positive tension route remain unaccepted. Full repository health also has the separate IAS source-receipt hold described below.
+
 ## Baseline and authority
 
 Independent review began at `bed78169f6e509ba472f02a313d95fafaf35047e`. The verifier did not author the candidate, drawing or compiler implementation. This is internal digital challenge, not physical evidence or structural acceptance.
@@ -139,3 +141,63 @@ The canonical MAT secondary rows are7750,8300,8850,9400,9875,10400,10950,11500 a
 A further access challenge found the actual canonical weather room finish is27mm. A30mm tool stand-off from the cross-wall core leaves3mm nominal and **−7mm** after10mm setting. The earlier low-side tool screen, which checked internal finishes alone, cannot establish clearance from that cross-wall finish. C must increase the stand-off or fail the source-derived finish check. Its eventual tool screen remains distinct from an actual removable enclosure, selected tool and physical operation.
 
 The C design now proposes50mm stand-off:27mm source finish plus10mm setting leaves13mm; the low tool remains10mm below the authored private-ceiling finish after setting. C avoids A's new hip-clearance repair/trimmer/post. It does **not** eliminate the inherited532.5mm primary end projection. That structural projection remains unqualified and is not an adopted exception to the owner's compression/cantilever constraint. An outboard bearing or a justified, qualified tail arrangement is a separate required decision before whole-house acceptance.
+
+## Final C verification
+
+At frozen code checkpoint `60a3db278d11b717d186a796bba59f6bcac91eec`, this independent command passed **2 tests,0 failures,66.951s** (62.690s and3.767s):
+
+```sh
+NODE_OPTIONS='--max-old-space-size=768' node --import tsx --test compiler/reference-house/current-design-north-roof-seat.test.ts
+```
+
+It recomputes and deep-compares the complete published15-case receipt, verifies ordinary CLI equivalence for no seat/C/unraised C, restores the null baseline, and rejects injected actions/missing geometry. The receipt SHA256 is `0fff6b8dccbab4ba5b5f161b5f827283d8d95d6f06494caeca9bd28ea5c374ec`. No baseline12-case result substitutes for this changed-input run.
+
+The15 cases retain current unsupported state; A; plausible14mm sole; unraised200mm primary; deeper sole; displaced heel; lost uplift restraint; high/wide tool; closed-roof installation; full court-eave nose;317.5mm receiver-core change; inherited80mm control; preferred C; C's failing30mm stand-off; and unraised C. C is a serialisable versioned input in `north-roof-seat-inboard-inputs.json`, not a second calculation engine.
+
+### Actual floor interface
+
+The verifier then compiled C separately through the ordinary API, checked its roof-seat result exactly against the published C row, and checked its complete precast-floor semantic fingerprint against the unchanged control. Actual C case is `122aace851a510e1a66ff6172742d1b8ea8c41e5c721665868f82033ae146dbb`; floor fingerprint is `163de9288f9c48977671942e31179d177f0705a7825fbdab7073405b8c5661ff`.
+
+| C140mm head | Head plan XYXY, mm | Nearest precast unit | Plan separation | After10mm setting |
+| --- | --- | --- | ---: | ---: |
+| Court | 7230,8012.5,7370,8152.5 | over-loggia/P1, northward fromY8210.4 | 57.9mm | 47.9mm |
+| Garden | 7230,11597.5,7370,11737.5 | over-loggia/P3, endingY11539.6 | 57.9mm | 47.9mm |
+
+There is no represented XY intersection between either head/body footprint and any precast unit. The nominal plank-end top3670 and proposed masonry base3689.6 give19.6mm Z separation. That alone would not defeat the25mm camber reserve; the demonstrated separation relies on the actual XY gap, not an optimistic vertical budget. It remains a bounded model fit, not an installed-floor survey or bearing/resistance proof.
+
+Repeat that actual-C query after the focused suite, as a separate sole heavy process:
+
+```sh
+NODE_OPTIONS='--max-old-space-size=768' node --import tsx --input-type=module <<'JS'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {northRoofSeatDocument} from './project/str/studies/north-roof-seat-replay.ts'
+import {prepareCurrentDesignCompile} from './compiler/reference-house/current-design/compile.ts'
+import {sha256SemanticFingerprint} from './compiler/core/identity.ts'
+const read = p => JSON.parse(readFileSync(p))
+const d = northRoofSeatDocument(), compile = prepareCurrentDesignCompile(d.design)
+const request = await compile.readSteelPrecastCase()
+const r = await compile.steelPrecastCase({...request.comparison, settings:{...d.stages.steelPrecast,
+  northRoofSeat:read('project/str/studies/north-roof-seat-inboard-inputs.json')}})
+const receipt = read('project/str/studies/north-roof-seat-replay.json')
+const saved = receipt.cases.find(s => s.id === 'C-inboard-7300')
+assert.equal(r.source.caseDigest, saved.caseDigest)
+assert.deepEqual(r.northRoofSeat, saved.result)
+assert.equal(sha256SemanticFingerprint(r.precastFloor), receipt.controlFingerprints.floorUnits)
+for (const s of r.northRoofSeat.seats) {
+  const b = s.receiverBoxXYZXYZMm, rect = [b[0],b[1],b[3],b[4]]
+  const gaps = r.precastFloor.units.map(u => ({id:u.id,
+    gap:Math.max(rect[0]-u.rect[2],u.rect[0]-rect[2],rect[1]-u.rect[3],u.rect[1]-rect[3])}))
+    .sort((a,b) => a.gap-b.gap)
+  assert.ok(gaps.every(u => u.gap >= 0))
+  assert.ok(Math.abs(gaps[0].gap-57.9) < 1e-7)
+  console.log(s.id, gaps[0], 'after setting', gaps[0].gap-10)
+}
+JS
+```
+
+## Separate integration hold
+
+Whole-repository health is not established by roof geometry tests. The verifier independently read and normalised `project/ccr/studies/working-house-comparison.json` with `readEngineeringEditDocument`: its semantic digest is `322c29e9b7ac35196650dfe09dea1601859d064dddd61558bb822c64e6175f55`. Both `project/ias/studies/first-lighting-whole-cut.results.json` and `project/ias/studies/first-lighting-lining.results.json` still record `ffb5d3226fea5a9dcfe55481c1cdd59458334037271285575c362450bab6ccd7`.
+
+This is a concrete downstream source-identity hold, separate from the roof's physical limitations. `IAS-ROOM-LIGHTING` has a live generation28 owner on PR1750. The commander handed over narrowly scoped regeneration in comment7638178375; this verifier made no IAS edits. Retain that ownership boundary and do not claim full health green until its actual receipt propagation and validation complete.
