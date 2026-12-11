@@ -1,0 +1,168 @@
+import { readGeorgianDesignSnapshot } from '../../../../compiler/reference-house/current-design/georgian-source.js'
+import { readStairRouteDocument } from '../../../../compiler/reference-house/current-design/engineering-document.js'
+import { createNominalStairOccupationDefaults } from '../../../../compiler/reference-house/current-design/assemblies/stair-route-occupation.js'
+import type { StairRouteGeometry } from '../../../../compiler/reference-house/current-design/stair-route.js'
+
+type Stair = StairRouteGeometry['stair']
+type Aperture = StairRouteGeometry['aperture']
+type Loft = NonNullable<StairRouteGeometry['loftOption']>
+type Rect = Aperture['rectanglesXYWHMm'][number]
+
+/** Nominal trial choices in millimetres on the accepted southwest, ground-floor-zero datum. */
+export const loftRouteInputs = {
+  northShiftMm: 200,
+  firstArrivalRouteId: 'top-to-bed4-door',
+  standingBayXYWHMm: [1450, 1450, 3200, 1300],
+  bayRouteEndYMm: 2150,
+  stackedUndersideReserveMm: 250,
+  guardHeightMm: 1100,
+  alternateFlightWideningMm: 50,
+  roofPitchDeg: 50,
+  eavesRiseMm: 900,
+  retainedPitchEavesRiseMm: 1950,
+  carrying: {
+    cartonId: 'HAD/loft-carry-carton-770-100-2050',
+    xyzMm: [770, 100, 2050],
+    liftMm: 300,
+    laydownCenterXYMm: [3540, 2150],
+    returnAisleXMm: 2110,
+    returnTurnYMm: 3300,
+  },
+} as const
+
+function authorLowerRepair(original: StairRouteGeometry): StairRouteGeometry {
+  const { northShiftMm } = loftRouteInputs
+  const [x, y] = original.stair.originXYMm
+  const stair: Stair = {
+    ...original.stair,
+    originXYMm: [x, y + northShiftMm],
+    landingDepthMm: original.stair.landingDepthMm - northShiftMm,
+  }
+  const runMm = (stair.risers / 2 - 1) * stair.goingMm
+  const widthMm = 2 * stair.flightWidthMm + stair.wellGapMm
+  const courtDoorId = 'GROUND/grand-court-entry-south'
+  const geometry: Omit<StairRouteGeometry, 'occupation'> = {
+    ...original,
+    id: 'HAD-STAIR-NOMINAL-NORTH-200-01',
+    stair,
+    aperture: {
+      ...original.aperture,
+      rectanglesXYWHMm: [[...stair.originXYMm, widthMm, runMm + stair.landingDepthMm]],
+    },
+    openings: original.openings.map(opening => opening.id === courtDoorId ? { ...opening, swing: 'right' } : opening),
+  }
+  const occupation = createNominalStairOccupationDefaults(geometry, original.occupation.furniture)
+  return { ...geometry, occupation: {
+    ...occupation,
+    doorStates: occupation.doorStates.map(door => door.openingId === courtDoorId ? { ...door, state: 'open' } : door),
+  } }
+}
+
+function authorSouthLoft(lower: StairRouteGeometry, flightWideningMm = 0) {
+  const authored = loftRouteInputs
+  const stair: Stair = {
+    ...lower.stair, id: 'LOFT/stacked-return-stair',
+    flightWidthMm: lower.stair.flightWidthMm + flightWideningMm,
+    wellGapMm: lower.stair.wellGapMm - 2 * flightWideningMm,
+  }
+  const [x, y] = stair.originXYMm
+  const { flightWidthMm, wellGapMm } = stair
+  const tongueX = x + flightWidthMm + wellGapMm
+  const tongueEast = tongueX + flightWidthMm
+  const bay = authored.standingBayXYWHMm
+  const [bayX, bayY, bayWidth, bayDepth] = bay
+  const bayEast = bayX + bayWidth
+  const bayNorth = bayY + bayDepth
+  const tongueDepth = y - bayNorth
+  const rail = lower.occupation.stairRailProjectionMm
+  const tongue: Rect = [tongueX, bayNorth, flightWidthMm, tongueDepth]
+  const guardRects: Record<string, Rect> = {
+    'west-bay': [bayX - rail, bayY - rail, rail, bayDepth + 2 * rail],
+    'east-bay': [bayEast, bayY - rail, rail, bayDepth + 2 * rail],
+    south: [bayX, bayY - rail, bayWidth, rail],
+    'north-west': [bayX, bayNorth, tongueX - bayX, rail],
+    'north-east': [tongueEast, bayNorth, bayEast - tongueEast, rail],
+    'tongue-west': [tongueX - rail, bayNorth, rail, tongueDepth],
+    'tongue-east': [tongueEast, bayNorth + rail, rail, tongueDepth - rail],
+  }
+  const guards = Object.entries(guardRects).map(([name, xywhMm]) => ({
+    id: `LOFT/guard-${name}`, role: 'guard' as const, xywhMm,
+    bottomMm: lower.levels.storageDeckMm,
+    topMm: lower.levels.storageDeckMm + authored.guardHeightMm,
+  }))
+  const arrival = lower.occupation.routes.find(route => route.id === authored.firstArrivalRouteId)
+  if (arrival?.stairConnection !== 'top-start') throw new Error('Missing source-bound first arrival route')
+  const bodyWidth = lower.occupation.personDiameterMm
+  const bodyOnDeckX = tongueX + (flightWidthMm - rail) / 2
+  const bodyOnDeckY = y - bodyWidth / 2
+  const { cartonId, xyzMm, liftMm, laydownCenterXYMm, returnAisleXMm, returnTurnYMm } = authored.carrying
+  const loft: Loft = {
+    stair,
+    aperture: { ...lower.aperture, id: 'LOFT/stair-aperture' },
+    eavesRiseMm: authored.eavesRiseMm,
+    routeBodyWidthMm: bodyWidth,
+    upperArrivalDepthMm: flightWidthMm,
+    routePointsXYMm: [[bodyOnDeckX, bodyOnDeckY], [bodyOnDeckX, authored.bayRouteEndYMm]],
+    continuity: {
+      firstArrivalRouteId: authored.firstArrivalRouteId,
+      deck: { id: 'LOFT/south-deck', rectanglesXYWHMm: [tongue, bay] },
+      standing: { id: 'LOFT/south-standing-bay', xywhMm: bay },
+      undersideReserveMm: authored.stackedUndersideReserveMm,
+      railProjectionMm: rail,
+      guardHeightMm: authored.guardHeightMm,
+      guardIds: guards.map(guard => guard.id),
+      roofPitchDeg: authored.roofPitchDeg,
+      carrying: { cartonId, xyzMm, liftMm, deposit: {
+        centerXYMm: laydownCenterXYMm,
+        returnPointsXYMm: [
+          [returnAisleXMm, authored.bayRouteEndYMm], [returnAisleXMm, returnTurnYMm],
+          [bodyOnDeckX, returnTurnYMm], [bodyOnDeckX, bodyOnDeckY],
+        ],
+      } },
+    },
+  }
+  return { loft, guards }
+}
+
+export async function readLoftRouteComparisons() {
+  const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
+  const native = document.stages.stairRoute.case
+  const lower = authorLowerRepair(native)
+  const { loft, guards } = authorSouthLoft(lower)
+  const wider = authorSouthLoft(lower, loftRouteInputs.alternateFlightWideningMm)
+  const { continuity } = loft
+  if (!continuity) throw new Error('Missing authored loft continuity')
+  const save = (caseInput: StairRouteGeometry) => ({ ...document, stages: { stairRoute: { case: caseInput } } })
+  const candidate = (id: string, option: Loft, perimeter = guards) => save({
+    ...lower, id: `HAD-LOFT-STACKED-RETURN-${id}`,
+    obstructions: [...lower.obstructions, ...perimeter], loftOption: option,
+  })
+  const [openingX, openingY, openingWidth, openingLength] = loft.aperture.rectanglesXYWHMm[0]
+  const flight = lower.stair.flightWidthMm
+  const eastCeilingLipMm = 100
+  const [tongue, bay] = continuity.deck.rectanglesXYWHMm
+  const deckGapMm = 100
+  const retainedPitch = lower.roof.pitchDeg
+  const withRoof = (eavesRiseMm: number, roofPitchDeg: number = loftRouteInputs.roofPitchDeg): Loft => ({
+    ...loft, eavesRiseMm, continuity: { ...continuity, roofPitchDeg },
+  })
+  return {
+    native: save(native),
+    north200: save(lower),
+    south50Degree: candidate('SOUTH-50-900', loft),
+    southWider: candidate('SOUTH-1150-WIDE', wider.loft, wider.guards),
+    southRetainedPitch: candidate('SOUTH-25-1950', withRoof(loftRouteInputs.retainedPitchEavesRiseMm, retainedPitch)),
+    retainedRoofAdverse: candidate('RETAINED-ROOF', withRoof(0, retainedPitch)),
+    lowRoofAdverse: candidate('LOW-ROOF', withRoof(600)),
+    carryingRoofAdverse: candidate('CARRYING-ROOF', withRoof(700)),
+    deckGapAdverse: candidate('DECK-GAP', { ...loft, continuity: { ...continuity,
+      deck: { ...continuity.deck, rectanglesXYWHMm: [tongue, [bay[0], bay[1], bay[2], bay[3] - deckGapMm]] },
+    } }),
+    eastCeilingLipAdverse: candidate('CLIPPED-OPENING', { ...loft,
+      aperture: { ...loft.aperture, rectanglesXYWHMm: [
+        [openingX, openingY, openingWidth - flight, openingLength],
+        [openingX + openingWidth - flight, openingY + eastCeilingLipMm, flight, openingLength - eastCeilingLipMm],
+      ] },
+    }),
+  }
+}
