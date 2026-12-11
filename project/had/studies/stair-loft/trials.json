@@ -1,0 +1,183 @@
+{
+  "schema": "had-straight-loft-trials/1",
+  "authority": "proposed nominal comparison only",
+  "datum": "shell-south-west/source-ground-floor; millimetres",
+  "pinnedMain": "6633220f88095bfebe4cd70b3718b2a0951491cb",
+  "basis": "RH-LAYOUT-REVISION-02 plus independent #1695 NORTH-200 ground-first candidate",
+  "walkingEnvelopeMm": 2000,
+  "personWidthMm": 600,
+  "undersideReserveMm": 250,
+  "trials": [
+    {
+      "id": "A-retained-roof-adverse",
+      "x": 800,
+      "y": 3800,
+      "width": 850,
+      "rises": 18,
+      "going": 250,
+      "landingDepth": 850,
+      "openingStartsY": 5000,
+      "raiseEaves": 0,
+      "branchY": 8475,
+      "standingBox": [
+        1725,
+        8050,
+        1100,
+        1100
+      ],
+      "connectorDeck": [
+        900,
+        8150,
+        1700,
+        650
+      ]
+    },
+    {
+      "id": "A-west-stacked-rise-1950",
+      "x": 800,
+      "y": 3800,
+      "width": 850,
+      "rises": 18,
+      "going": 250,
+      "landingDepth": 850,
+      "openingStartsY": 5000,
+      "raiseEaves": 1950,
+      "branchY": 8475,
+      "standingBox": [
+        1725,
+        8050,
+        1100,
+        1100
+      ],
+      "connectorDeck": [
+        900,
+        8150,
+        1700,
+        650
+      ]
+    },
+    {
+      "id": "A-roof-too-low-adverse",
+      "x": 800,
+      "y": 3800,
+      "width": 850,
+      "rises": 18,
+      "going": 250,
+      "landingDepth": 850,
+      "openingStartsY": 5000,
+      "raiseEaves": 1750,
+      "branchY": 8475,
+      "standingBox": [
+        1725,
+        8050,
+        1100,
+        1100
+      ],
+      "connectorDeck": [
+        900,
+        8150,
+        1700,
+        650
+      ]
+    },
+    {
+      "id": "B-gallery-rise-2100",
+      "x": 2950,
+      "y": 3800,
+      "width": 850,
+      "rises": 18,
+      "going": 250,
+      "landingDepth": 850,
+      "openingStartsY": 5000,
+      "raiseEaves": 2100,
+      "branchY": 8475,
+      "standingBox": [
+        1725,
+        8050,
+        1100,
+        1100
+      ],
+      "connectorDeck": [
+        1650,
+        8150,
+        2075,
+        650
+      ]
+    },
+    {
+      "id": "A-ceiling-lip-80-late-adverse",
+      "x": 800,
+      "y": 3800,
+      "width": 850,
+      "rises": 18,
+      "going": 250,
+      "landingDepth": 850,
+      "openingStartsY": 5080,
+      "raiseEaves": 1950,
+      "branchY": 8475,
+      "standingBox": [
+        1725,
+        8050,
+        1100,
+        1100
+      ],
+      "connectorDeck": [
+        900,
+        8150,
+        1700,
+        650
+      ]
+    },
+    {
+      "id": "A-connector-deck-short-adverse",
+      "x": 800,
+      "y": 3800,
+      "width": 850,
+      "rises": 18,
+      "going": 250,
+      "landingDepth": 850,
+      "openingStartsY": 5000,
+      "raiseEaves": 1950,
+      "branchY": 8475,
+      "standingBox": [
+        1725,
+        8050,
+        1100,
+        1100
+      ],
+      "connectorDeck": [
+        900,
+        8150,
+        650,
+        650
+      ]
+    },
+    {
+      "id": "A-fixed-eaves-pitch-71",
+      "x": 800,
+      "y": 3800,
+      "width": 850,
+      "rises": 18,
+      "going": 250,
+      "landingDepth": 850,
+      "openingStartsY": 5000,
+      "raiseEaves": 0,
+      "branchY": 8475,
+      "standingBox": [
+        1725,
+        8050,
+        1100,
+        1100
+      ],
+      "connectorDeck": [
+        900,
+        8150,
+        1700,
+        650
+      ],
+      "pitchDeg": 71
+    }
+  ],
+  "nominalSourceId": "RH-LAYOUT-REVISION-02",
+  "nominalGeometrySha256": "4f308e1c374606d61e3ab216a67157855db5b164dd7892734d7657714b872294"
+}
