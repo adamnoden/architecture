@@ -37,7 +37,7 @@ The decisive present design rejection precedes any heavy dummy test: there is no
 
 ## Reproduction boundary
 
-Initial command: `PLANT_EXCHANGE_EVIDENCE_DIR=/tmp/plant-exchange-verifier-base node --import tsx --test compiler/reference-house/current-design-plant-exchange.test.ts compiler/reference-house/current-design-inlet-plant-release-paths.test.ts`. The ordinary three-layout saved-compiler route replay passed (74.30s), as did the four kernel/topology cold-isolation tests. The final cold saved-CLI/editor test rejected changed source bindings when `engineering-document.ts` and `plant-exchange.ts` changed during execution. This is an interrupted-baseline provenance rejection, not an architectural failure or a final-source pass. The affected final test and new release-stage attacks must be repeated after the implementation settles. Scratch outputs are not current-house authority.
+Initial command: `PLANT_EXCHANGE_EVIDENCE_DIR=/tmp/plant-exchange-verifier-base node --import tsx --test compiler/reference-house/current-design-plant-exchange.test.ts compiler/reference-house/current-design-inlet-plant-release-paths.test.ts`. The ordinary three-layout saved-compiler route replay passed (74.30s), as did the four kernel/topology cold-isolation tests. The final cold saved-CLI/editor test rejected changed source bindings when `engineering-document.ts` and `plant-exchange.ts` changed during execution. This is an interrupted-baseline provenance rejection, not an architectural failure or a final-source pass. The affected final test and new release-stage attacks were repeated after the implementation settled, as recorded below. Scratch outputs are not current-house authority.
 
 ## Smallest next physical evidence
 
@@ -61,6 +61,43 @@ At first rest, cylinder and buffer western cargo edges are35/75 mm beyond deckX1
 
 The corrected pure kernel passed all seven independent probes: adequate travel, inadequate travel, blocked tool, retained-buffer collision, insertion-only unknown, below-floor and above-ceiling. The stale digest, nonexistent role and1 mm source edit also rejected. These probes reuse the emitted ordinary bundle's branch and installed geometry; they do not define a second calculation engine. The persistent regression `current-design-plant-exchange.test.ts` owns the corresponding reproducible checks and ordinary CLI replay. Actual hardware/drainage/human-handling and full-operation flags remain false in every probe.
 
-The final-data route and profile/sequence plates were cold-read as rendered images. The marked governing dogleg, first exterior rest, inward replacement arrow, buffer545×1975 body, complete transport ceilings,73 mm remaining throat and missing support/port/tool qualifications are clear. The profile comparison expressly disclaims a continuous bearing. The first-rest western entry requires the explicit open-entry transition described above; a drawn rectangle is not a guarded transfer. Final compiler-result identity must be regenerated after source corrections before those plates are admitted.
+The final-data route and profile/sequence plates were cold-read as rendered images. The marked governing dogleg, first exterior rest, inward replacement arrow, buffer545×1975 body, complete transport ceilings,73 mm remaining throat and missing support/port/tool qualifications are clear. The profile comparison expressly disclaims a continuous bearing. The first-rest western entry requires the explicit open-entry transition described above; a drawn rectangle is not a guarded transfer. Final plate bindings are regenerated from the shared saved bundle after source corrections.
 
-A separate cold-isolation CLI/editor replay attempted during the first final candidate ended with a file-level `test failed` after108.58s and no individual diagnostics. It supplies no final pass. The implementation owner separately observed a SIGKILL in a concurrent multi-CLI run. Final end-to-end tests therefore run serially with a bounded Node heap after source-account refresh; the final outcome must be recorded rather than inferred from the pure-kernel result.
+A separate cold-isolation CLI/editor replay attempted during the first final candidate ended with a file-level `test failed` after108.58s and no individual diagnostics. It supplies no final pass. The implementation owner separately observed a SIGKILL in a concurrent multi-CLI run. Final end-to-end tests were run serially with a bounded Node heap after source-account refresh; their successful outcomes are recorded below rather than inferred from the pure-kernel result.
+
+The new topology audit was independently checked against the same branch: high split is `INCOMPATIBLE` at147.4025461611° change, while a synthetic opposed-axis pair yields only `NECESSARY_COAXIAL_CONDITION_ONLY`. A further exact diagonal control exposed `acos` roundoff: the first method falsely classified a straight45° diagonal as a0.0000012074° turn. The owning method now uses `atan2(cross-norm,dot)`; independent rerun produces exactly180° included/0° change for that control and preserves the real high-split rejection. No tolerance was widened to hide a real kink.
+
+## Final executed checks
+
+The final six-layout/release ordinary saved-CLI regression passed under the implementation owner at final module blob `3880a68fe14b62504e1dc363631f55f3dd773e70` (118.8s). The independent seven-case local-envelope attack and stale/missing-reference checks then passed against `/tmp/plant-exchange-complete-final/existing.bundle.json` and that final method. These fast probes deliberately used the owning method and the emitted source branch, not a replacement solver.
+
+The final independent cold-isolation saved compile/browser API/CLI control passed when run alone with a1536 MB heap cap:
+
+```sh
+NODE_OPTIONS=--max-old-space-size=1536 node --import tsx --test \
+  --test-name-pattern='fitted frame edit' \
+  compiler/reference-house/current-design-inlet-plant-release-paths.test.ts
+```
+
+Result: one selected test passed, zero failed; test60.459s, total71.790s. The four unchanged kernel/topology cold-isolation cases passed in the initial run and were not repeated. The earlier concurrent failures are superseded for this boundary by the isolated final pass; no physical evidence is renewed.
+
+The persistent ordinary replay is:
+
+```sh
+NODE_OPTIONS=--max-old-space-size=1536 \
+  PLANT_EXCHANGE_EVIDENCE_DIR=/tmp/plant-exchange-proof \
+  node --import tsx --test \
+  compiler/reference-house/current-design-plant-exchange.test.ts
+```
+
+It writes exact saved inputs, review ledgers, a current full bundle and SVGs for the current route, wider deck, rejected short deck, adequate synthetic release, insufficient release and insertion-only unknown. The narrower900 mm opening is rejected at source admission because it is below the authored1000 mm minimum; that is an explicit unsupported edit, not a claimed simulated door collision. Neither a clear synthetic release nor unchanged inverse route changes the complete-operation rejection.
+
+Commander-reported exact-source typechecking also passed after concurrent memory pressure cleared: `NODE_OPTIONS=--max-old-space-size=2048 npm run typecheck`, log `/tmp/plant-exact-typecheck.log`. The earlier resource kills are execution history, not an unresolved TypeScript failure. This remains a scoped pre-site design comparison with explicit physical unknowns, not full repository-health or installed-operation approval.
+
+## Final common plate source
+
+All three plates were then regenerated from one saved engineering document with the existing factory-drain choice and saved occupied ground FFL530 mm, not three independent sketches. Its bound input digest is `3a6d935e7edf8ecfb30305e7096c06b6f80c086bac37f1e4682ca2108ca6bccb`; its local disconnect-geometry digest is `570e76508fa773f9f26ed33eab168957adaf8d516d813c94b2d92b1294fdcbe5`.
+
+Independent comparison of the common ordinary bundle with the final six-replay baseline found exact equality of local room, opening, deck, cylinder and buffer geometry, complete load reviews and topology audit. The absolute ground/drain stages differ explicitly; they do not silently move or mix the local plant. The seven synthetic envelope/withdrawal attacks and stale/missing-reference challenges passed again on this common bound branch. All hardware, actual-drainage, human-handling and complete-operation flags remain false.
+
+The final third rendered plate was independently cold-read: Z380 is labelled an ordinary port axis, the220 mm hatch is expressly not a measured trapped-water depth, Z160→Z150 is an unprocured falling factory-drain requirement, and the100 mm module draw is an authored demand rather than a manufacturer release dimension. The as-drawn32.6° included/147.4° turn remains the concrete direct-union rejection. There is no remaining independent-review objection to admitting this **decisive rejection and development comparison** into the scoped draft; a demonstrated complete replacement remains rejected.
