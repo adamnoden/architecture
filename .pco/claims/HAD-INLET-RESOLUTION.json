@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 91,
-  "state": "released",
-  "leaseId": "229f681c-d215-496d-9171-0d1736c1b40f",
+  "generation": 92,
+  "state": "claimed",
+  "leaseId": "84b5ad01-ff21-43b5-bac6-6fdf236ef8b5",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick HAD high inlet evidence 20261211"
+    "label": "plant-complete-exchange-commander"
   },
-  "claimedAt": "2026-12-11T02:29:14.634Z",
-  "heartbeatAt": "2026-12-11T04:30:16.718Z",
-  "expiresAt": "2026-12-11T04:30:16.718Z",
-  "branch": "work/wick-had-high-inlet-evidence-20261211",
-  "note": "One authored rejection of the modeled straight high continuation; no selected route, installation, lifecycle or default change. Ordinary supervised draft.",
+  "claimedAt": "2026-12-11T22:33:59.240Z",
+  "heartbeatAt": "2026-12-11T22:33:59.240Z",
+  "expiresAt": "2026-12-11T23:18:59.240Z",
+  "branch": "work/plant-complete-exchange-20261211",
+  "note": "Owner-directed plant-only comparison from isolation interfaces; five subordinate evidence/implementation reviewers, one scoped draft PR; incoming route unchanged",
   "predecessor": {
-    "leaseId": "4a7bca93-d3a1-4244-b5a9-7b91f17c2ba1",
-    "generation": 90,
-    "branch": "work/wick-had-stair-governing-zones-20261209",
-    "pr": 1729,
+    "leaseId": "229f681c-d215-496d-9171-0d1736c1b40f",
+    "generation": 91,
+    "branch": "work/wick-had-high-inlet-evidence-20261211",
+    "pr": 1739,
     "checkpoint": {
-      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
-      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
-      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
+      "evidence": "Draft #1739 exact head 000188a7, actual base 9a5379a4, tree fb7014aa; one path, source-bound retained Plant door comparison and exact adverse replay.",
+      "next": "Wait for exact natural Validate and separate owner-directed publication decision; no ready or merge.",
+      "blocker": "Excluded high straight route only; no alternative trajectory, selected system, installation or lifecycle acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "4a7bca93-d3a1-4244-b5a9-7b91f17c2ba1",
-    "generation": 90,
-    "branch": "work/wick-had-stair-governing-zones-20261209",
-    "pr": 1729,
+    "leaseId": "229f681c-d215-496d-9171-0d1736c1b40f",
+    "generation": 91,
+    "branch": "work/wick-had-high-inlet-evidence-20261211",
+    "pr": 1739,
     "checkpoint": {
-      "evidence": "Draft #1729 head 15152ea78137ecf864a017e50383c251fccf5234, base 4d4da6dcf49669681963657abb34368300d06f10, tree 0230bf754c594e55c4e60c66bdbe39ca60c9af4a; exact 17 paths. Native targeted Stair and occupation 12/12; old/new ordinary saved consumers byte-equivalent apart from provenance.",
-      "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
-      "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
+      "evidence": "Draft #1739 exact head 000188a7, actual base 9a5379a4, tree fb7014aa; one path, source-bound retained Plant door comparison and exact adverse replay.",
+      "next": "Wait for exact natural Validate and separate owner-directed publication decision; no ready or merge.",
+      "blocker": "Excluded high straight route only; no alternative trajectory, selected system, installation or lifecycle acceptance."
     }
-  },
-  "pr": 1739,
-  "checkpoint": {
-    "evidence": "Draft #1739 exact head 000188a7, actual base 9a5379a4, tree fb7014aa; one path, source-bound retained Plant door comparison and exact adverse replay.",
-    "next": "Wait for exact natural Validate and separate owner-directed publication decision; no ready or merge.",
-    "blocker": "Excluded high straight route only; no alternative trajectory, selected system, installation or lifecycle acceptance."
-  },
-  "releasedAt": "2026-12-11T04:30:16.718Z",
-  "releaseReason": "handoff"
+  }
 }
