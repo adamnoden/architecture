@@ -1,5 +1,11 @@
 # Recompose the incoming-water and plant interface
 
+## Direct high Plant continuation — rejected
+
+The [occupied 530 mm comparison](studies/inlet-local-pocket.results.json) places the Plant outer cut at **[12130, 3975, +1530] mm** in the house datum. A straight continuation east at the same height as far as the work deck edge crosses the ordinary door operator's working space. The [existing fitted-door comparison](../../compiler/reference-house/current-design/inlet-split-plant-room.ts) retains **92.14 mm** body-to-pipe reserve for the branch as recorded. Adding only that straight test leg, using the same 80.10 mm wrapped diameter and both 10 mm settings, changes the reserve to **−361.14 mm** at **27.3°** of opening.
+
+Reject the direct high continuation across the deck, not the retained interior cut or door. No lower route, external support, accessible Lodge connection or installation is established by this test. The current isolation and working-space requirements remain unchanged.
+
 **26November2026 factory-drain development:** the [dedicated lowest-point drain](store-drain-development.md) replaces an unlocated “drain first” instruction with a concrete closed-cock/cap/temporary-continuation method, leaving the SE cold terminal and safety ports intact. Its saved design also carries250kg complete dry cargo plus2kg residual through the actual3708.18N one-wheel comparison and coordinated31mm bridge/138mm outfalls. These are unprocured design ceilings and necessary comparisons, not apparatus ratings, physical acceptance, a charged-store fault solution or HAD completion.
 
 
