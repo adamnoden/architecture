@@ -9,8 +9,13 @@
     "label": "room-use-design-contract"
   },
   "claimedAt": "2026-12-11T22:45:51.715Z",
-  "heartbeatAt": "2026-12-11T22:45:51.715Z",
-  "expiresAt": "2026-12-12T00:15:51.715Z",
+  "heartbeatAt": "2026-12-11T22:56:20.908Z",
+  "expiresAt": "2026-12-12T00:26:20.908Z",
   "branch": "work/ade-room-use-20261211",
-  "note": "Explicit owner-assigned worker, exceptional additive bootstrap against exact registry PR #1746 graph. PCO-ROOM-USE already holds dispatcher fail-closed until registration lands. Scoped feature draft only, no merge/deployment. Each worker owns separate files and lease. Source main bed78169f6e509ba472f02a313d95fafaf35047e."
+  "note": "Explicit owner-assigned worker, exceptional additive bootstrap against exact registry PR #1746 graph. PCO-ROOM-USE already holds dispatcher fail-closed until registration lands. Scoped feature draft only, no merge/deployment. Each worker owns separate files and lease. Source main bed78169f6e509ba472f02a313d95fafaf35047e.",
+  "pr": 1751,
+  "checkpoint": {
+    "evidence": "Draft PR #1751 exact 895b26345200c000a490b561a1b1c1a1d777213f; local typed/native/Chrome proof recorded",
+    "next": "Inspect exact-head CI and private static preview; retain draft and no public deployment"
+  }
 }
