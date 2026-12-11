@@ -1282,7 +1282,9 @@
         "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts",
         "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts",
         "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts",
-        "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts"
+        "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts",
+        "compiler/reference-house/current-design/assemblies/first-lighting-renewal-operation.ts",
+        "compiler/reference-house/current-design/assemblies/study-lighting-feed-candidate-view.ts"
       ],
       "authoredInputs": [
         "project/ias/studies/adaptable-study-lighting.json",
@@ -1290,7 +1292,8 @@
         "project/ias/studies/first-lighting-lining-inputs.json",
         "project/ias/studies/first-lighting-lining-normal-inputs.json",
         "project/ias/studies/first-lighting-lining-land-inputs.json",
-        "project/ias/studies/first-lighting-lining-reserve-inputs.json"
+        "project/ias/studies/first-lighting-lining-reserve-inputs.json",
+        "project/ias/studies/first-lighting-renewal-proposal-inputs.json"
       ],
       "inputReceipts": [
         "project/had/studies/current-house-services.json",
@@ -3875,9 +3878,9 @@
     "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "5a5756a89d8cf4ae5348b91c1663dcf59333754c",
     "project/ias/studies/first-lighting-lining.ts": "d299d303b3e38df378c15eef935a9e1aee2a9ac5",
     "project/ias/studies/first-lighting-lining-inputs.json": "d5ca93427219ba4aa1d41a2118300befde29d2ed",
-    "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "855c80fcc5b520b1e54c36f5adcba42f791e9700",
-    "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "6e9b002459a3e0bba74609bf4d58082a93a7ca96",
-    "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "3eb0d4ebeed4e463570b336a1cc240b5940d680d",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-choice.ts": "e81916abbe5642286c4614f22a0e0870513927d8",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-context.ts": "a23f85d1da3ad814a7dba656731d0571bf7c13d0",
+    "compiler/reference-house/current-design/assemblies/first-lighting-lining-case.ts": "10051a8ece9a5aefcf0c415a0c602926a565b3de",
     "project/ias/studies/first-lighting-lining-normal-inputs.json": "b29e96d77b3cc1740b9dee8adb30ea55f7c87c7a",
     "compiler/reference-house/current-design/inlet-plant-G-wall-joint-choice.ts": "8df5f209844a1f5d96788a251c2485abd1a4c1d2",
     "compiler/reference-house/current-design/inlet-plant-G-wall-joint.ts": "8771519ac3c43e96e7660f465730a1bfebf69290",
@@ -3907,6 +3910,9 @@
     "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103",
     "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "8d7d78711a3b938116185ad035401196c078139d",
     "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts": "267d8f0eec9accb41322e71f90287f17e7188f7f",
-    "project/ias/studies/study-lighting-feed-renewal.svg": "40feb2c277f097cdeabd90f091a8664653487670"
+    "project/ias/studies/study-lighting-feed-renewal.svg": "40feb2c277f097cdeabd90f091a8664653487670",
+    "compiler/reference-house/current-design/assemblies/first-lighting-renewal-operation.ts": "86f3249b1cd8f13052c6a56fd92dae0bbbd2c595",
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-candidate-view.ts": "372b869878fa1eef3c4ed83aae71ce73ce0af6d7",
+    "project/ias/studies/first-lighting-renewal-proposal-inputs.json": "a05fa7b458c180c217e5f67961c8c9983b1c04df"
   }
 }

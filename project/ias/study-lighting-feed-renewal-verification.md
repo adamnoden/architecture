@@ -1,6 +1,8 @@
 # Study lighting feed renewal — independent verification
 
-11 December 2026. Source baseline: `bed78169f6e509ba472f02a313d95fafaf35047e`.
+11 December 2026. Source baseline: `bed78169f6e509ba472f02a313d95fafaf35047e`. Final verified implementation: `539d30a47e0ce8b75e9032ab7dfd75a4e5e8e4e4`.
+
+**Independent outcome:** current intact-termination withdrawal is rejected; the ordinary cut/feed/remake sequence remains a development candidate. Final ordinary-path, existing rejected-design compatibility and saved lining CLI/browser integration checks pass. Electrical and physical qualification remain unearned.
 
 ## Reconstructed operation and governing failure
 
@@ -39,36 +41,44 @@ The historical `21 + 11 + 16.7 = 48.7 mm` whole-end reservation must not be pres
 
 The smallest useful next qualification is a dead assembly using the exact selected sleeve, cable protection, enclosure entry and complete gland/pot/washer stack, measured from the installed face. Demonstrate protection retention, complete travel and tool access without permanent-wall contact before claiming a physical replacement operation.
 
-## Current integrated-check checkpoint
+## Final ordinary-path and compatibility checks
 
-`node --import tsx --test compiler/reference-house/current-design-study-feed-renewal.test.ts` initially stopped before test execution because the normal current-discipline source audit correctly detected changed component/circuit sources and stale `adaptable-study-lighting.results.json` method hashes. This is not a geometric replay failure or pass. The owning source/receipt integration must be regenerated before the ordinary compile path can be verified. No source guard was bypassed.
+All three final runs below used the unchanged implementation at `539d30a47e0ce8b75e9032ab7dfd75a4e5e8e4e4`, sequentially with `NODE_OPTIONS=--max-old-space-size=1024` and `--test-concurrency=1`. No source guard was bypassed.
+
+| Check | Result | Reported duration |
+|---|---|---:|
+| Previously failing legacy saved-source compound, unchanged old test | 1 passed, 0 failed | 164.875 s |
+| New feed-renewal tests | 4 passed, 0 failed | 76.830 s |
+| Existing saved lining / CLI / browser API integration | 6 passed, 0 failed | 744.019 s |
+
+Exact commands:
+
+```sh
+NODE_OPTIONS=--max-old-space-size=1024 node --import tsx --test --test-concurrency=1 --test-name-pattern='actual saved source computes both full-cut receiving poses' compiler/reference-house/current-design-study-cable-installation.test.ts
+NODE_OPTIONS=--max-old-space-size=1024 node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-study-feed-renewal.test.ts
+NODE_OPTIONS=--max-old-space-size=1024 node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-first-lighting-lining-integration.test.ts
+```
+
+The new tests exercise current compilation, unsupported diagonal-entry withholding, current 10 mm/plausible 11 mm/failing 15 mm protected-tip envelopes, lost throat, missing versioned evidence, oversized washer and lost access. The unchanged legacy compound checks existing receiving poses, raw cuts, local hand/crew bounds and adverse geometry, including the narrow-bay rejected-design result. The six lining integration tests verify saved/direct/public-CLI/browser-API parity, edit/save/reverse/stale handling, null/adverse controls, normal thickness/reserve, straight lining lands and the 16 mm sleeve comparison with undo.
+
+The existing targeted circuit adverse check also passed before the final unsupported-geometry correction: **1 passed, 0 failed**, 82.886 s. Its tighter-bend, shallow-host, arch crossing, old low origin, overloaded source and missing-cable controls were not changed by that correction:
+
+```sh
+node --import tsx --test --test-name-pattern='short bend, shallow box' compiler/reference-house/current-design-study-lighting-circuit.test.ts
+```
+
+### Regression found and corrected
+
+The first bounded-heap legacy cable run exposed a real regression: the 310 mm narrow-bay adverse case threw `IAS_FEED_RENEWAL_X_SIDE_ENTRY_REQUIRED` instead of returning its existing rejected-design diagnostics. The fix makes the bounded renewal result `sourceSupported: false`, with null travel/stationary screens and a diagnostic, for unsupported entry/wall geometry. The existing legacy test was left unchanged and passed in the final run above. Missing versioned specification remains an input error; geometrically rejected house alternatives no longer abort unrelated diagnostics.
+
+Earlier source-binding failures were resolved through owning receipt/source refresh. An earlier concurrent legacy batch returned file-level failures without assertion or signal detail; no definitive cause is inferred. The final sequential runs above supply actual passing results. An interrupted intermediate legacy run had no retrievable completion and is not counted.
 
 ## Drawing review
 
-The source-derived A3 plate was visually inspected after the bore/sleeve correction. It distinguishes 20 mm permanent bore, 18 mm sleeve body, 16 mm sleeve clear passage and 14 mm mouths; names the sourcebox side-entry drawing schematic; and explicitly says the 48.7 mm sampled extent is not an extraction stroke. The preview has readable labels and no observed clipping. It is accepted here as a bounded rejection/comparison plate, not as a qualified fabrication or electrical installation detail.
+The source-derived A3 plate was visually inspected after the bore/sleeve correction and again after producer regeneration. It distinguishes 20 mm permanent bore, 18 mm sleeve body, 16 mm sleeve clear passage and 14 mm mouths; names the sourcebox side-entry drawing schematic; and explicitly says the 48.7 mm sampled extent is not an extraction stroke. Labels were readable and no clipping was observed. It is accepted here as a bounded rejection/comparison plate, not as a qualified fabrication or electrical installation detail.
 
-Final generated SVG visually rechecked after producer regeneration: SHA-256 `79d730edecaa9081232292cd2c2225591e232a65fd9750048f1a4aee69757935`, path `project/ias/studies/study-lighting-feed-renewal.svg`, A3 landscape 420 × 297 mm. Review disposition unchanged.
+Final SVG: `project/ias/studies/study-lighting-feed-renewal.svg`, 420 × 297 mm. SHA-256: `79d730edecaa9081232292cd2c2225591e232a65fd9750048f1a4aee69757935`, rechecked after final tests.
 
-The targeted existing circuit adversarial test subsequently passed:
+## Separate integration-lane checks
 
-`node --import tsx --test --test-name-pattern='short bend, shallow box' compiler/reference-house/current-design-study-lighting-circuit.test.ts`
-
-**1 passed, 0 failed**, 82.886 s wall duration reported by Node. It exercises the existing tighter-bend, shallow-host, arch crossing, old low origin, overloaded source and missing-cable rejection controls. This result does not establish protected-tip bending or real pulling force.
-
-After standalone saved-document binding refresh, a concurrent three-file batch ran the new feed-renewal test plus existing cable-installation and lining-integration tests. **All four new feed-renewal tests passed**: ordinary compiler result; current/plausible/larger-tip replay; lost bore/missing evidence; installed washer/lost-access controls. The other two file workers failed with only file-level `test failed` messages, without an assertion stack or signal in the returned reporter output. Batch wall duration: 140.664 s. This is a failed batch; no pass is claimed for those two integration files and no definitive resource-failure diagnosis is inferred. They require sequential reruns after the final source changes and owning receipt refresh.
-
-## Final serialized ordinary-path verification
-
-After final production-source freeze, sequential regeneration of whole-cut and lining receipts, and a zero-finding source audit, the new feed-renewal tests passed on the actual ordinary compile path:
-
-`NODE_OPTIONS=--max-old-space-size=1024 node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-study-feed-renewal.test.ts`
-
-**4 passed, 0 failed**, 75.595 s reported duration. These cover the ordinary current compiler result and diagonal-entry guard, current/plausible 11 mm/failing 15 mm protected-tip envelopes, lost throat and missing evidence, and oversized washer/lost-access adverse controls. The production helper includes the final explicit X-side-entry/non-diagonal-wall supported domain and labels the conservative tool reservation. During execution the diagonal test fixture was rewritten from mutation to an equivalent immutable map solely to satisfy readonly typing; production behavior and assertion were unchanged. Final type checking applies to the immutable fixture.
-
-This supersedes the earlier source-binding-blocked new-test checkpoints. The earlier concurrent legacy file failures remain failures until their independent serialized reruns complete.
-
-The serialized legacy cable-installation rerun exposed a real integration regression:
-
-`NODE_OPTIONS=--max-old-space-size=1024 node --import tsx --test --test-concurrency=1 compiler/reference-house/current-design-study-cable-installation.test.ts`
-
-**2 passed, 1 failed**, 165.055 s. The existing 310 mm narrow-bay adverse case at line 120 should return its existing `GEOMETRY_REJECTED`/`sourceSupported: false` diagnostics. The new renewal helper instead throws `IAS_FEED_RENEWAL_X_SIDE_ENTRY_REQUIRED`, aborting the compile. This is an actual behavioral regression, not an inferred memory failure. The independent recommendation is to withhold the bounded renewal screen for unsupported entry geometry while retaining the owning compiler's rejected-design diagnostic contract. The lining-integration rerun was paused pending this correction; no success is claimed for it.
+The integration lane reported the following green against the same final implementation; these are distinct from this verifier's directly executed tests above: ordinary producer `--check`; publication validator; figure bounds (5 FLOW and 7 Part IV plates, existing Chrome 151 headless-shell fallback); source-consumer inventory (1 passed); and final typecheck. The compiler owner separately regenerated whole-cut and lining receipts and reported a zero-finding current source audit. None qualifies supplied hardware, physical handling, electrical work or installation readiness.

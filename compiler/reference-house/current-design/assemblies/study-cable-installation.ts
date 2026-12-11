@@ -37,21 +37,22 @@ export function cableBowLength(height:number,offset:number){
  for(let i=0;i<=n;i++){const t=i/n;s+=(i===0||i===n?1:i%2?4:2)*Math.hypot(height,6*offset*t*(1-t))}
  return s/(3*n)
 }
-export function cableEntryBow(topZ:number,entryZ:number,runMm:number,finalRadiusMm:number,offsetMm:number){
- const factor=2-Math.PI/2,excess=(r:number)=>{const H=topZ-entryZ-r;return cableBowLength(H,offsetMm)-H-factor*(r-finalRadiusMm)}
+export function cableEntryBow(topZ:number,entryZ:number,runMm:number,finalRadiusMm:number,offsetMm:number,bowBottomZMm?:number){
+ const factor=2-Math.PI/2,excess=(r:number)=>{const H=bowBottomZMm===undefined?topZ-entryZ-r:topZ-Math.max(entryZ+r,bowBottomZMm);return cableBowLength(H,offsetMm)-H-factor*(r-finalRadiusMm)}
  if(![topZ,entryZ,runMm,finalRadiusMm,offsetMm].every(Number.isFinite)||offsetMm<0||finalRadiusMm<=0||runMm<finalRadiusMm||topZ-entryZ<=runMm)throw TypeError('IAS_CABLE_BOW_DOMAIN')
+ if(bowBottomZMm!==undefined&&(!Number.isFinite(bowBottomZMm)||bowBottomZMm<entryZ+runMm||bowBottomZMm>=topZ))throw TypeError('IAS_CABLE_UPPER_BOW_DOMAIN')
  if(excess(runMm)>1e-8)return{status:'entry-run-too-short' as const,radiusMm:null,heightMm:null,extraMm:null,closureMm:null,straightMm:null}
  let lo=finalRadiusMm,hi=runMm
  for(let n=0;n<60;n++){const r=(lo+hi)/2;if(excess(r)>0)lo=r;else hi=r}
- const radiusMm=(lo+hi)/2,heightMm=topZ-entryZ-radiusMm,extraMm=cableBowLength(heightMm,offsetMm)-heightMm
+ const radiusMm=(lo+hi)/2,heightMm=bowBottomZMm===undefined?topZ-entryZ-radiusMm:topZ-Math.max(entryZ+radiusMm,bowBottomZMm),extraMm=cableBowLength(heightMm,offsetMm)-heightMm
  return{status:'closed' as const,radiusMm,heightMm,extraMm,closureMm:extraMm-factor*(radiusMm-finalRadiusMm),straightMm:runMm-radiusMm}
 }
 function line(out:number[][],a:P,b:P,step:number){const n=Math.max(1,Math.ceil(dist(a,b)/step));for(let i=0;i<=n;i++)out.push(a.map((v,j)=>v+(b[j]!-v)*i/n))}
 function arc(out:number[][],centre:P,u:P,v:P,r:number,a:number,z:number,step:number){const n=Math.max(1,Math.ceil(Math.abs(z-a)*r/step));for(let i=0;i<=n;i++){const q=a+(z-a)*i/n;out.push(centre.map((x,j)=>x+r*(u[j]!*Math.cos(q)+v[j]!*Math.sin(q))))}}
 /** Fixed X-entry; only the upper straight moves along the Y-normal wall sleeve. */
-export function cableStudyPose(f:Feeder,offsetMm:number,finalRadiusMm:number,stepMm:number){
+export function cableStudyPose(f:Feeder,offsetMm:number,finalRadiusMm:number,stepMm:number,bowBottomZMm?:number){
  const p=f.verticesMm,x=p.at(-2)![0]!,xin=p.at(-4)![0]!,y=f.entryMm[1]!,high=p.at(-3)![2]!,entry=f.entryMm[2]!,top=high-finalRadiusMm
- const bow=cableEntryBow(top,entry,x-f.entryMm[0]!,finalRadiusMm,offsetMm)
+ const bow=cableEntryBow(top,entry,x-f.entryMm[0]!,finalRadiusMm,offsetMm,bowBottomZMm)
  if(bow.status!=='closed')return{bow,pathMm:[] as number[][],errorMm:0}
  const R=finalRadiusMm,B=bow.radiusMm!,H=bow.heightMm!,yc=y-offsetMm,path:number[][]=[]
  const face=f.wallCrossings.find(w=>w.wallId==='study-L-north')!.coreNormalRangeMm[1]!
@@ -60,7 +61,8 @@ export function cableStudyPose(f:Feeder,offsetMm:number,finalRadiusMm:number,ste
  line(path,[xin+R,yc,high],[x-R,yc,high],stepMm)
  arc(path,[x-R,yc,top],[1,0,0],[0,0,1],R,Math.PI/2,0,stepMm)
  const n=Math.ceil(H/stepMm)
- for(let j=n;j>=0;j--){const t=j/n;path.push([x,y-offsetMm*h3(t),entry+B+H*t])}
+ for(let j=n;j>=0;j--){const t=j/n;path.push([x,y-offsetMm*h3(t),(bowBottomZMm===undefined?entry+B:bowBottomZMm)+H*t])}
+ if(bowBottomZMm!==undefined)line(path,[x,y,bowBottomZMm],[x,y,entry+B],stepMm)
  arc(path,[x-B,y,entry+B],[1,0,0],[0,0,1],B,0,-Math.PI/2,stepMm)
  line(path,[x-B,y,entry],f.entryMm,stepMm)
  // Circular sagitta <= ds²/(8R); Hermite second derivative <=6D/H².
