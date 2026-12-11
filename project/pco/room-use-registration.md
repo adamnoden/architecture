@@ -32,3 +32,5 @@ automatic dispatch fail-closed; it remains held until every absent live node is
 registered on main or its lease is released. The feature draft carries the
 five started scopes and this adjustment. It does not authorise deployment or
 weaken source, lease or merge validation.
+
+Current main moved to `7f4584953e5f66230e229b050cd1b1e4b67acc52` while validation ran. Its sole change is Chapter 27 wording outside all room-use design, native and browser inputs. The registration is kept started while its source integration remains unaccepted; the earlier complete marker was premature. Both drafts carry current main before renewed exact-head validation. No room-use source revision or technical evidence is changed by that manuscript correction.
