@@ -20,6 +20,7 @@ export const loftRouteInputs = {
   roofPitchDeg: 50,
   eavesRiseMm: 900,
   retainedPitchEavesRiseMm: 1950,
+  steepComparison: { pitchDeg: 58, eavesRiseMm: 300 },
   carrying: {
     cartonId: 'HAD/loft-carry-carton-770-100-2050',
     xyzMm: [770, 100, 2050],
@@ -61,7 +62,7 @@ function authorLowerRepair(original: StairRouteGeometry): StairRouteGeometry {
 function authorSouthLoft(lower: StairRouteGeometry, flightWideningMm = 0) {
   const authored = loftRouteInputs
   const stair: Stair = {
-    ...lower.stair, id: 'LOFT/stacked-return-stair',
+    ...structuredClone(lower.stair), id: 'LOFT/stacked-return-stair',
     flightWidthMm: lower.stair.flightWidthMm + flightWideningMm,
     wellGapMm: lower.stair.wellGapMm - 2 * flightWideningMm,
   }
@@ -82,7 +83,7 @@ function authorSouthLoft(lower: StairRouteGeometry, flightWideningMm = 0) {
     south: [bayX, bayY - rail, bayWidth, rail],
     'north-west': [bayX, bayNorth, tongueX - bayX, rail],
     'north-east': [tongueEast, bayNorth, bayEast - tongueEast, rail],
-    'tongue-west': [tongueX - rail, bayNorth, rail, tongueDepth],
+    'tongue-west': [tongueX - rail, bayNorth + rail, rail, tongueDepth - rail],
     'tongue-east': [tongueEast, bayNorth + rail, rail, tongueDepth - rail],
   }
   const guards = Object.entries(guardRects).map(([name, xywhMm]) => ({
@@ -98,7 +99,7 @@ function authorSouthLoft(lower: StairRouteGeometry, flightWideningMm = 0) {
   const { cartonId, xyzMm, liftMm, laydownCenterXYMm, returnAisleXMm, returnTurnYMm } = authored.carrying
   const loft: Loft = {
     stair,
-    aperture: { ...lower.aperture, id: 'LOFT/stair-aperture' },
+    aperture: { ...structuredClone(lower.aperture), id: 'LOFT/stair-aperture' },
     eavesRiseMm: authored.eavesRiseMm,
     routeBodyWidthMm: bodyWidth,
     upperArrivalDepthMm: flightWidthMm,
@@ -151,6 +152,7 @@ export async function readLoftRouteComparisons() {
     north200: save(lower),
     south50Degree: candidate('SOUTH-50-900', loft),
     southWider: candidate('SOUTH-1150-WIDE', wider.loft, wider.guards),
+    southSteep: candidate('SOUTH-58-300', withRoof(loftRouteInputs.steepComparison.eavesRiseMm, loftRouteInputs.steepComparison.pitchDeg)),
     southRetainedPitch: candidate('SOUTH-25-1950', withRoof(loftRouteInputs.retainedPitchEavesRiseMm, retainedPitch)),
     retainedRoofAdverse: candidate('RETAINED-ROOF', withRoof(0, retainedPitch)),
     lowRoofAdverse: candidate('LOW-ROOF', withRoof(600)),

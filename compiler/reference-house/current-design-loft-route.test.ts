@@ -80,6 +80,6 @@ test('ordinary bundle CLI replays native, changed plan and real aperture conflic
     assert.equal(replay.candidateViews.revisionDigest, expected.revisionDigest)
     assert.deepEqual(replay.candidateViews.plan.loft, expected.plan.loft)
     assert.deepEqual(replay.candidateViews.section.loft, JSON.parse(JSON.stringify(expected.section)).loft)
-    assert.ok(replay.manifest.some(r => r.applicability?.controllingStage === 'stairRoute'))
+    assert.ok(replay.manifest.some((r: { applicability?: { controllingStage: string } }) => r.applicability?.controllingStage === 'stairRoute'))
   }
 })
