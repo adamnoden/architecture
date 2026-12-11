@@ -79,11 +79,20 @@ const plateStyle = `<style>
 .hk-plate-furniture .hk-plate-caption { position: static; max-width: 132mm; color: #000; }
 </style>`
 
+function captionHtml(view: PlateView): string {
+  let caption = view.caption
+  for (const { label, href } of view.captionLinks ?? []) {
+    if (caption.split(label).length !== 2) throw new Error(`Caption link must identify one phrase in ${view.title}: ${label}`)
+    caption = caption.replace(label, `<a href="${href}">${label}</a>`)
+  }
+  return caption
+}
+
 function viewPage(view: PlateView, extraClass = ''): string {
   return `<section class="hk-plate-page ${extraClass}" data-plate-image="${view.image}">
 <header class="hk-plate-header"><p class="hk-plate-title">${view.title}</p><p class="hk-plate-scale">${view.scale}</p></header>
 <img class="hk-plate-drawing" src="${view.image}" alt="${view.alt}">
-<p class="hk-plate-caption">${view.caption}</p>
+<p class="hk-plate-caption">${captionHtml(view)}</p>
 </section>`
 }
 
