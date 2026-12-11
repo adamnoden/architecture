@@ -9,8 +9,8 @@
     "label": "Study lighting feed replacement commander"
   },
   "claimedAt": "2026-12-11T22:35:57.880Z",
-  "heartbeatAt": "2026-12-11T22:56:03.117Z",
-  "expiresAt": "2026-12-11T23:41:03.117Z",
+  "heartbeatAt": "2026-12-11T23:16:20.946Z",
+  "expiresAt": "2026-12-12T00:01:20.946Z",
   "branch": "work/study-lighting-feed-renewal-20261211",
   "predecessor": {
     "leaseId": "7d89c7f1-8209-411d-b712-e18a3d2c4683",
@@ -36,8 +36,8 @@
   },
   "pr": 1750,
   "checkpoint": {
-    "evidence": "Draft #1750 head 79274c0fafc026aa43fce11cefb187cd2fc0d15d; all owning outputs regenerated, source audit zero, final4renewal tests passed",
-    "next": "Complete sequential legacy tests, producer verify, figures and final typecheck; publish verification note in same draft",
-    "blocker": "Exact supplied tip/installed stack and physical rig remain unqualified; full CI pending"
+    "evidence": "Draft #1750 head539d30a47e0ce8b75e9032ab7dfd75a4e5e8e4e4; sourceaudit0, finaltypecheck0, independentproducercheck0 andpublication-source0",
+    "next": "Complete recovered legacy/new/lining replays, publish exact verification note, observe normal CI; retain draft",
+    "blocker": "Physical component/tip qualification missing; localfigurelauncher IPC blocked, alternate existing launcher being tried"
   }
 }
