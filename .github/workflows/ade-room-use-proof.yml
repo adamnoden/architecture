@@ -9,6 +9,8 @@ on:
       - 'project/**'
       - 'docs/reference-house/**'
       - 'scripts/compile-current-design.ts'
+      - 'scripts/proof-scope.mjs'
+      - '.github/workflows/proof-scope.yml'
       - '.nvmrc'
       - 'package.json'
       - 'package-lock.json'
@@ -24,8 +26,12 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  scope:
+    uses: ./.github/workflows/proof-scope.yml
   room-use:
     name: Study room-use Chrome proof
+    needs: scope
+    if: needs.scope.outputs.run != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
