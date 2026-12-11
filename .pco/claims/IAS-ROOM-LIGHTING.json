@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 27,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7d89c7f1-8209-411d-b712-e18a3d2c4683",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick IAS Study arrival evidence 20261211"
   },
   "claimedAt": "2026-12-11T12:33:54.397Z",
-  "heartbeatAt": "2026-12-11T12:36:27.546Z",
-  "expiresAt": "2026-12-11T16:36:27.546Z",
+  "heartbeatAt": "2026-12-11T14:25:11.019Z",
+  "expiresAt": "2026-12-11T14:25:11.019Z",
   "branch": "work/wick-ias-study-arrival-20261211",
   "note": "Supplemental source-bound occupied Study arrival geometry with unchanged lighting decision and saved receipts; adds only the evidence note and one programme discovery link. No lighting design, installation, source account or lifecycle change.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Draft #1742 exact 4422a30d on f883b5c3 tree ed84e03e; two IAS Markdown files only; native Study arrival witness and byte-identical coverage/consumer inventory and public nomenclature passed.",
     "next": "Await one natural seven-job Validate on exact submitted tree and predecessor #1741 public continuity. Separate root GO then normal actual pre-ready/non-draft and expected-head merge only if all gates hold.",
     "blocker": "No changed lighting selection, code, fixtures, authority, lifecycle, accessibility or installation claims."
-  }
+  },
+  "releasedAt": "2026-12-11T14:25:11.019Z",
+  "releaseReason": "handoff"
 }
