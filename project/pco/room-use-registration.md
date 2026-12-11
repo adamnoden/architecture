@@ -22,3 +22,13 @@ writers wait for the registered main and acquire their own normal leases.
 The first non-packet declaration was correctly rejected by CI because canonical
 node sources cannot use `Work: none`. The packet declaration and canonical
 bootstrap lease replace it; no validation or policy is weakened.
+
+The subsequent feature draft adjusts the initial wait-for-main plan recorded
+above. To overlap the two ordinary CI runs, the five explicitly assigned
+workers also acquire their own additive-node bootstrap leases through the same
+canonical acquisition/CAS engine before shared feature writes. Each owns a
+separate file family. The initial absent-main registration claim already holds
+automatic dispatch fail-closed; it remains held until every absent live node is
+registered on main or its lease is released. The feature draft carries the
+five started scopes and this adjustment. It does not authorise deployment or
+weaken source, lease or merge validation.
