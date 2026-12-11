@@ -378,28 +378,18 @@ The current design exposes these questions so that adverse findings can change t
 
 # The Interior Architecture System
 
-This chapter interface is deliberately established before the selected interior system is fully authored.
+The Study plates compare fixed wainscot, timber panels and tile. A separate trial beside the Study window asks whether one decorative face can be renewed while the window return and skirting stay in place. The drawing shows no service opening behind that face. The trial is about renewing a finish, not reaching a service.
 
-Part IV fixes several constraints that the proposed crafted interior must respect: permanent walls and protective layers retain their own continuity; individually removable floor fields should feel settled and coherent; access belongs at credible architectural datums; and visible joinery must belong to the room while its hidden interfaces permit local renewal. The owner has not yet accepted the timber or tiled family.
+Fixed mineral walls, continuous floors and local removable covers provide the conventional comparison. A removable finish must justify its extra joints and fixings by the work it avoids. The permanent wall and its protective layers must not depend on a removable finish for continuity.
 
-The resolved chapter will define the selected family of wall finishes and linings, floor/ceiling relationships, skirtings, architraves, grilles, access pieces, fixing grounds and other repeated interior interfaces. It must distinguish what is permanent, what is replaceable, what is merely conventional finish, and what has genuinely earned a special interface.
-
-It must not assume that removable construction is better construction. Conventional plaster, timber, stone, tile and other ordinary finishes remain valid wherever the lifecycle case for a more elaborate system is weak.
-
-This structural placeholder is therefore an invitation to resolve one interior architecture, not a licence to invent a universal kit of parts.
+Neither the timber nor the tiled scheme has been accepted. The floors, ceilings, skirtings, architraves, grilles and access pieces still have to work together: each needs a place to bear, a way to be reached and a way to be put back without damaging what stays.
 
 ---
 
 # Openings as Replaceable Assemblies
 
-This chapter interface is reserved for the selected opening family: windows, external doors, internal doors where relevant, thresholds, reveals, architraves, fixing/tolerance zones and the junction between permanent masonry and faster-lived assemblies.
+The Reference House starts from a conventional family of replaceable frames and doorsets. The wall is supported independently of the frame. The frame or doorset has its own supports and fixings, and local trim can come off first to expose them. A full exchange breaks the perimeter seals; they must be renewed. A continuous retained cassette has not earned its extra joints and layers.
 
-The governing relationship is already clear:
+This is a choice about how the parts fit together, not a finished window or door detail. A complete frame still needs to be supported while it is removed and carried out. The head, jambs, sill and threshold must do their work without relying on the trim to keep out rain or air, resist fire or carry a load.
 
-**permanent opening → designed adjustment/fixing zone → replaceable assembly → architectural overlap**.
-
-The unresolved work is to turn that relationship into one coherent architectural and technical family for this house without making trim carry weather, air, fire or structural duties it cannot honestly own.
-
-The resolved chapter must address the repeated architectural logic of heads, jambs, sills, thresholds, internal reveals and replacement access while keeping product selection, engineering adequacy and competent envelope/fire/security validation within their proper evidence owners.
-
-A successful system should make the opening feel like permanent architecture even though the frame or doorset can change. Replaceability is a property of the interface, not the visual subject of the room or façade.
+The actual frame and doorset sizes, fixings, handling and performance remain open. The opening should still read as part of the masonry or wall around it, even though the frame or doorset can change.
