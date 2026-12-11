@@ -1,7 +1,7 @@
 {
   "schema": "ias-study-lighting-review/1",
   "methodSHA256": {
-    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "66d6be80ac48740589e433a75d40e66dfebb043fec9d60696a8c0a222b9fee78",
+    "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "e9804ba7b0e96ebedcb16305fad19e6b52d0dc730c561dcae4eb1a3496a89006",
     "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts": "d0faa074f6c0f5062646768c07b772261e9291846c2f2bbf2a96885c6c259680",
     "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
     "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
@@ -232,6 +232,7 @@
           "physicalPullQualified": false
         },
         "stationary": {
+          "toolInterpretation": "Bounding circular head reservation only; actual spanner orientation, handle and counterhold remain unqualified.",
           "axialInterpretation": "Sampled overall assembly extent is a conservative reservation, not a proven extraction stroke. Installed datum unknown withholds installation judgement.",
           "sideNormal": [
             1,
@@ -269,7 +270,7 @@
           "IAS_FEED_INSTALLED_DATUM_UNSUPPORTED",
           "IAS_FEED_INTACT_TERMINATION_TRAVEL_REJECTED",
           "IAS_FEED_CONSERVATIVE_AXIAL_RESERVATION_NOT_MET",
-          "IAS_FEED_SIDE_TOOL_COMPARISON_REJECTED"
+          "IAS_FEED_CONSERVATIVE_TOOL_RESERVATION_NOT_MET"
         ],
         "qualifications": {
           "geometryScreenOnly": true,

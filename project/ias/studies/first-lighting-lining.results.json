@@ -2,7 +2,7 @@
   "schema": "ias-first-lighting-lining-development/1",
   "source": {
     "savedDocument": "project/ccr/studies/working-house-comparison.json",
-    "savedDocumentDigest": "ffb5d3226fea5a9dcfe55481c1cdd59458334037271285575c362450bab6ccd7",
+    "savedDocumentDigest": "e3acfc18cb202c1492a0bbca43575f0ffd060bdda11f4b8ba518c2576325adc5",
     "currentLightingSource": {
       "room": {
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
@@ -25,7 +25,7 @@
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "inputsSHA256": {
         "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-        "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
+        "project/ias/studies/lighting-component-references.json": "dba1a963043481b9aa2b089a61d0ac46e80f2a43ab36239b5f2df1746cece355"
       }
     },
     "methodSHA256": {
@@ -56,7 +56,7 @@
     "liningOpeningRadialAllowanceMm": 1
   },
   "originalStraightControl": {
-    "designDigest": "08a461dc5b5428fcd4311b7829d7aeb583bd3da22596c72db9a40fb6ee1877a0",
+    "designDigest": "05a88536bc1790d81759e7529527180c23c433ca6bf5017a7d70a73d3b96d208",
     "phaseCount": 81,
     "failedPhases": 11,
     "failures": [
@@ -81,7 +81,7 @@
   "nominal": {
     "schema": "ias-first-lighting-lining-result/1",
     "units": "mm",
-    "designDigest": "ff00d6e56773458114c3d32e160af19dfebc7abd05ef498ac7b5f23d6cde8983",
+    "designDigest": "acd46b58486e3c92f9609e816d8654ed7c562712007f11a3a80e0eb4c9773f66",
     "profile": {
       "wallId": "study-L-north",
       "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -1649,7 +1649,7 @@
   "narrowMouthControl": {
     "schema": "ias-first-lighting-lining-result/1",
     "units": "mm",
-    "designDigest": "58fb7e0a46056afd8890f6002cc1a96e420457c48ef396234f1d291487edc9c4",
+    "designDigest": "634e23aa3d12c8c5a7b97fe8c5bed583636fc5a353d5ea0c0e77c89ddb5e302a",
     "profile": {
       "wallId": "study-L-north",
       "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -3217,7 +3217,7 @@
   "oversizeCoreBodyControl": {
     "schema": "ias-first-lighting-lining-result/1",
     "units": "mm",
-    "designDigest": "80d90d34652ff7b363889e1e501e85a1b990a063f8def4940e54e2c2a458651c",
+    "designDigest": "3f3d75fb873181f626ab3cb5cd8ddba355c0c36bcf2db6610edb989dd85fdf21",
     "profile": {
       "wallId": "study-L-north",
       "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -4797,7 +4797,7 @@
     "nominal": {
       "schema": "ias-first-lighting-lining-result/1",
       "units": "mm",
-      "designDigest": "0a9c3a27df10dd3f2101ae0773bcdbb91cca7d29adb40fd3c63e4fc21f24acbb",
+      "designDigest": "9e90a628333e1161907832c0b121cb8d25fd181abcca14c27d941e3175221efc",
       "profile": {
         "wallId": "study-L-north",
         "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -6405,7 +6405,7 @@
     "additionalReserveTrial": {
       "schema": "ias-first-lighting-lining-result/1",
       "units": "mm",
-      "designDigest": "3d47a8db4f522cea55c455e814f56ac0b623b920e07eb3110b49228d909b4ed9",
+      "designDigest": "d79e98135ba279f4e63d672a9c62d6b074f3f59a02fa66c8ff7e3973d6d9aef2",
       "profile": {
         "wallId": "study-L-north",
         "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -8013,7 +8013,7 @@
     "unflaredControl": {
       "schema": "ias-first-lighting-lining-result/1",
       "units": "mm",
-      "designDigest": "deb0c2813107576e4bcdc52c659961ee26d976af5eda0148f01bd152ccb9cbf8",
+      "designDigest": "36c909c8224a661e87f6f25fefc51e43ceb10bca6fbea89f7bd6fe527a613201",
       "profile": {
         "wallId": "study-L-north",
         "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
@@ -9634,7 +9634,7 @@
       "straightLiningLandMm": 2
     },
     "nominal": {
-      "designDigest": "3027c93bf188b7a53e640f48f3c389491e480b81c62921c2fcc5f394e614bf7c",
+      "designDigest": "32f858724b5e507e3f0d4d3d357ef3030342a192918b29ae91b8388c94301fda",
       "necessaryGeometry": true,
       "minimumCableReserveMm": 1.1023825040922297,
       "profile": {
@@ -9910,7 +9910,7 @@
       }
     },
     "shortLandControl": {
-      "designDigest": "0656cb6a35feaa80e326692c5dd4923c53214e09dbc439e4950e6fe92d179ca3",
+      "designDigest": "d8451348b7ffb3bd20532bd2eee5c6af7d2102f4848f611cc029cf4a368ac8c0",
       "necessaryGeometry": false,
       "minimumCableReserveMm": 1.1155368047113141,
       "profile": {
@@ -10173,7 +10173,7 @@
       }
     },
     "longLandControl": {
-      "designDigest": "d6382421712a5ee6f12b2df131163bfaf0970b0f2e17b758abae93ecd39fb826",
+      "designDigest": "21578de076002d14fa2109c667ff99daef85fb398fcb57ae6cd9d090bba6739a",
       "necessaryGeometry": false,
       "minimumCableReserveMm": -8.440120406742555,
       "profile": {
@@ -10449,7 +10449,7 @@
       }
     },
     "additionalReserveControl": {
-      "designDigest": "5260bcd8ef1be118720e65b6f6cb4c2466a40c31dddd50764a1f520840bb6314",
+      "designDigest": "f4a46eedc65f25caa8aa04c48191b69fd24c575f81a5d506c31bbffb1fc7f161",
       "necessaryGeometry": false,
       "minimumCableReserveMm": 1.1023825040922297,
       "profile": {
@@ -10741,7 +10741,7 @@
       "coreSleeveOuterDiameterMm": 16
     },
     "nominal": {
-      "designDigest": "bc2ebcb0699d18c278a1d47c34ec2331974331795a5a948577e3e9a372e7fa5a",
+      "designDigest": "3d09465123d9b7affb680ff677f2cec00b5fd33ed318e8d84b7422c5d1fcf208",
       "necessaryGeometry": true,
       "minimumCableReserveMm": 1.0611149861466043,
       "profile": {
@@ -11018,7 +11018,7 @@
       }
     },
     "wideBodyControl": {
-      "designDigest": "dec1fd6c7f8eba6cb17e13653210b56d3d3be501f352a2d8180523432affc089",
+      "designDigest": "d3d01fc67652ee4dec70d53b7720e0b2528732108b17f212ba055c97c0445b41",
       "necessaryGeometry": false,
       "minimumCableReserveMm": 1.1023825040922297,
       "profile": {
@@ -11295,7 +11295,7 @@
       }
     },
     "narrowBodyControl": {
-      "designDigest": "63ce01b85e0b599fcf25dbc23ab9ab57fa3689e9b6af936ce04871e68918fcd3",
+      "designDigest": "26a8004aeb0bde8f9cf5283232e86fce34b378e1fd2a63cc8b3c0b70a8e180e1",
       "necessaryGeometry": false,
       "minimumCableReserveMm": -0.5139666738254824,
       "profile": {

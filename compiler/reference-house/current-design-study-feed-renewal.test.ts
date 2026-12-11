@@ -1,3 +1,4 @@
+import {deriveStudyFeedRenewal} from './current-design/assemblies/study-lighting-feed-renewal.js'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import test from 'node:test'
@@ -20,6 +21,8 @@ test('ordinary current compile separates travelling MI rejection from unsupporte
  assert.equal(f.stationary.installedDatumKnown,false)
  assert.equal(f.qualifications.documentedSeparateCableTail,false)
  assert.equal(f.qualifications.readyToInstall,false)
+ const circuit=r.lighting.circuit,feed=circuit.feeders[1]!,diagonal={...feed,verticesMm:feed.verticesMm.map((p,i)=>i===feed.verticesMm.length-2?p.map((v,j)=>j===1?v+1:v):p)}
+ assert.throws(()=>deriveStudyFeedRenewal(diagonal,circuit.sourceBox.boxMm,circuit.sourceBinding.wallPlan,components.circuitDesign),/IAS_FEED_RENEWAL_X_SIDE_ENTRY_REQUIRED/)
 })
 test('current, plausible protected-tip and failing larger-tip replay recompute through current lighting compile',()=>{
  const a=run(),plausible=structuredClone(components),bad=structuredClone(components)

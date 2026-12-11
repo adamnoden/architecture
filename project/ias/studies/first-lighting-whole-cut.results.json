@@ -1,6 +1,6 @@
 {
   "schema": "ias-first-lighting-whole-cut/1",
-  "designDigest": "08a461dc5b5428fcd4311b7829d7aeb583bd3da22596c72db9a40fb6ee1877a0",
+  "designDigest": "05a88536bc1790d81759e7529527180c23c433ca6bf5017a7d70a73d3b96d208",
   "status": "NECESSARY_WHOLE_CUT_GEOMETRY_REJECTED",
   "physicalCutLengthsMm": [
     15031.74675938898,
@@ -17843,7 +17843,7 @@
   },
   "source": {
     "savedDocument": "project/ccr/studies/working-house-comparison.json",
-    "savedDocumentDigest": "ffb5d3226fea5a9dcfe55481c1cdd59458334037271285575c362450bab6ccd7",
+    "savedDocumentDigest": "e3acfc18cb202c1492a0bbca43575f0ffd060bdda11f4b8ba518c2576325adc5",
     "currentLightingSource": {
       "room": {
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
@@ -17866,7 +17866,7 @@
       "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
       "inputsSHA256": {
         "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
-        "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
+        "project/ias/studies/lighting-component-references.json": "dba1a963043481b9aa2b089a61d0ac46e80f2a43ab36239b5f2df1746cece355"
       }
     },
     "methodSHA256": {
@@ -17881,7 +17881,7 @@
     "scope": "Unadopted40mm roomward lighting-inlet recipe only; boxes, ports and other house choices are unchanged and not approved by this trial.",
     "result": {
       "schema": "ias-first-lighting-whole-cut/1",
-      "designDigest": "96921685e673868c7f8466ccf2f8ab42183c8520b2657cd152035e0cbcf18de6",
+      "designDigest": "ba0bc72f23cffca9d76261cede220f5296e4f4c01bc6d3b822d3d1db55aefffc",
       "status": "NECESSARY_WHOLE_CUT_GEOMETRY_REJECTED",
       "physicalCutLengthsMm": [
         15031.74675938898,
