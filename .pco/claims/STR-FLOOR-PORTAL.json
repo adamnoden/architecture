@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 94,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ff6288a2-4f56-4a22-94ef-89577bbb1d2b",
   "holder": {
     "kind": "chatgpt",
     "label": "north-loggia-roof-seat-team"
   },
   "claimedAt": "2026-12-11T22:31:22.763Z",
-  "heartbeatAt": "2026-12-11T23:21:36.662Z",
-  "expiresAt": "2026-12-12T00:06:36.662Z",
+  "heartbeatAt": "2026-12-11T23:23:01.717Z",
+  "expiresAt": "2026-12-11T23:23:01.717Z",
   "branch": "work/north-loggia-seat-20261211",
   "note": "Owner directed five-lane north-loggia section, low seat and simpler replacement comparison; no historical RC actions, no lifecycle closure.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "next": "Coordinate IAS generation28/#1750 regeneration of two stale lighting receipts, reconcile source bindings/main, observe exact-head normal CI and reverify before any ready/merge. Engineering follow-up: author C tie/crown/collector/support law and positive lower tension route.",
     "blocker": "No IAS handback yet; current C has no admitted signed support programme or positive lower pad tension route. Keep draft; no design or lifecycle acceptance."
   },
-  "pr": 1753
+  "pr": 1753,
+  "releasedAt": "2026-12-11T23:23:01.717Z",
+  "releaseReason": "handoff"
 }
