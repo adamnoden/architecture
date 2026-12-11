@@ -9,8 +9,8 @@
     "label": "north-loggia-roof-seat-team"
   },
   "claimedAt": "2026-12-11T22:31:22.763Z",
-  "heartbeatAt": "2026-12-11T22:59:30.073Z",
-  "expiresAt": "2026-12-11T23:44:30.073Z",
+  "heartbeatAt": "2026-12-11T23:21:36.662Z",
+  "expiresAt": "2026-12-12T00:06:36.662Z",
   "branch": "work/north-loggia-seat-20261211",
   "note": "Owner directed five-lane north-loggia section, low seat and simpler replacement comparison; no historical RC actions, no lifecycle closure.",
   "predecessor": {
@@ -36,8 +36,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Remote checkpoint abf4b339a15d3c3fcbce644426e413bbb949a2cd; independent 12-case owning-stage/CLI suite passed 2 tests in 71.452s. Current follow-up C7300 verified source geometry; integration underway.",
-    "next": "Write and independently verify C7300 preferred replay, regenerate shared source bindings and three source-bound plates, publish scoped draft PR and exact restart queue.",
-    "blocker": "No same-topology signed roof programme or lower portal positive tension receiver; geometric candidate does not adopt these interfaces."
-  }
+    "evidence": "Draft #1753 head a28e9032ead55d7cf793d756cc7a88f796176ab0 tree47de745ca71dee770026127d2c554e6e787feaf9 basebed78169. Fifteen owning-stage replays and3CLI cases independently passed2tests66.951s; finaltsc/sourceaudit/repo integrity pass. Three source-bound SVGs and15case receipt preserved.",
+    "next": "Coordinate IAS generation28/#1750 regeneration of two stale lighting receipts, reconcile source bindings/main, observe exact-head normal CI and reverify before any ready/merge. Engineering follow-up: author C tie/crown/collector/support law and positive lower tension route.",
+    "blocker": "No IAS handback yet; current C has no admitted signed support programme or positive lower pad tension route. Keep draft; no design or lifecycle acceptance."
+  },
+  "pr": 1753
 }
