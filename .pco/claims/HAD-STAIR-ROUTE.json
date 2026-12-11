@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "cea042cd-dab9-46e4-9a05-32cc419f7557",
   "holder": {
     "kind": "chatgpt",
     "label": "HAD loft route continuity compiler 20261211"
   },
   "claimedAt": "2026-12-11T22:32:57.866Z",
-  "heartbeatAt": "2026-12-11T22:49:34.074Z",
-  "expiresAt": "2026-12-11T23:34:34.074Z",
+  "heartbeatAt": "2026-12-11T22:50:17.831Z",
+  "expiresAt": "2026-12-11T22:50:17.831Z",
   "branch": "work/loft-route-continuity-20261211",
   "note": "Compiler, section and plan continuous route locally proved on 50 degree candidate; completing adversarial replay, fixture and plate.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Draft #1748 exact head dab4570a4fcb3f0ee61264817ca733afbabf6642. Scoped TypeScript, ordinary candidate/alternate/adverse CLI, independent replay and deterministic A1 vector/PDF passed; firm pre-site recommendation recorded.",
     "next": "Coordinate owning-lease refresh of dependent working-house, plant, rainwater and Study receipts. Re-run exact-head CI and canonical publication preflight before merge.",
     "blocker": "Prior exact hosted proof rejects stale engineering implementation binding and working-house publication receipt. See PR receipt-refresh handoff and latest exact-head checks."
-  }
+  },
+  "releasedAt": "2026-12-11T22:50:17.831Z",
+  "releaseReason": "handoff"
 }
