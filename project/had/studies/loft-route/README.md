@@ -1,6 +1,6 @@
 # West stair and south loft bay
 
-The 50° roof and stacked return warrant further comparison if the small storage bay justifies changing the silhouette. This is an unselected nominal Rev 02 comparison. It uses the separate NORTH-200 ground-to-first trial, including its outward-open south court doors. The retained source has no authored first-floor-to-loft route. Keep the occupied layout, roof, loft use and owner decision open.
+For permanent access to the storage loft, recommend the 50° roof raised 900 mm at the eaves, with the stacked west return and south storage bay. This is the pre-site candidate on nominal Rev 02. It uses the separate NORTH-200 ground-to-first trial, including its outward-open south court doors. The retained source has no authored first-floor-to-loft route. Keep the occupied layout, roof, loft use and owner decision open.
 
 Inspect the matched plans and sections at A1, 1:50 in the [printable plate](loft-route.pdf) or [vector drawing](loft-route.svg). The plate shows the lower route, the first-floor handoff, the loft deck and a separate deposited-carton inset.
 
@@ -21,7 +21,7 @@ At the retained eaves and pitch, the ridge gives 778.9 mm above the storage datu
 | **50° trial** | **7700 mm** | **10232.5 mm** | **2272.2 mm** | **+172.5 mm** | **55.8 m²** |
 | Steeper 58° | 7100 mm | 10500.7 mm | 2167.4 mm | +153.5 mm | 18.6 m² |
 
-The 25° lift keeps the lowest revised ridge at the cost of almost another storey of wall. The 58° case retains a lower cornice but has the highest ridge and deepest vertical roof band. The 50° case saves 65.1 m² of raised wall against the 25° lift and stays 268.2 mm below the steeper ridge. Its ridge still rises 2441.6 mm above the retained roof. Keep the original silhouette and leave permanent loft access open unless the owner chooses to investigate that scale of change.
+Reject the retained roof for permanent loft access. The 25° lift keeps the lowest revised ridge at the cost of almost another storey of wall. The 58° case keeps a lower cornice and has the highest ridge and deepest vertical roof band. The recommended 50° case saves 65.1 m² of raised wall against the 25° lift and stays 268.2 mm below the steeper ridge. Its ridge still rises 2441.6 mm above the retained roof. The comparison leaves final facade, roof and storage adoption with the owner and preserves the construction and physical evidence holds below.
 
 ## A bare carton to the bay
 
