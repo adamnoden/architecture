@@ -1,0 +1,109 @@
+# North-loggia seat: independent verification
+
+## Baseline and authority
+
+Independent review began at `bed78169f6e509ba472f02a313d95fafaf35047e`. The verifier did not author the candidate, drawing or compiler implementation. This is internal digital challenge, not physical evidence or structural acceptance.
+
+The ordinary compiler reproduced saved steel/precast `/10` case `57054e85b68ffb83e99426dbe73fd52dd24050ab9579665cee45f40ce71af596`, plan `073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e`, binding `419ba149a987df8d113b6c3053e162c546be97cd823225b725adccc861fa5bde` from `project/str/studies/steel-precast-upper-envelope-core.json` using `prepareCurrentDesignCompile`, `readGeorgianDesignSnapshot`, `readSteelPrecastCase` and `steelPrecastCase` with the saved settings. Exact source-object equality passed.
+
+`upper-envelope-core-kernel.ts` explicitly describes an **unlocated stock-height budget**, not a receiving elevation. Its `actualVerticalGeometryAccepted` remains false. The compiled `completeSignedLoadEnvelope` remains false. The historical pin shoe at X4700/7300 and RC/band elevations is a different connection, not authority for these X7505.625 seats.
+
+## Datum challenge
+
+The raw HAD water-replan roof has eaves7100, pitch25°, total normal depth500.7 and vertical depth552.4613240245196. The steel/precast `/10` case raises FIRST from3450 to3800. `steel-precast-kernel.ts` explicitly carries the resulting350 shift to roof eaves7450 and ridge8440.903773579372. Neither raw HAD nor MAT's different covering family may silently replace that comparison datum.
+
+X7505.625 originates in the predecessor **plan heel comparison**. It is not evidence that an existing HAD primary frame occupies that plane. Both candidates author a primary/support plane within the explicitly declared roof envelope. A is preferred for fewer added components, not because an existing frame at that axis has been established. Earlier member, secondary and bracing layouts are withdrawn at this changed support.
+
+Using the source-owned `ringRoofHeight` law and the inherited HAD full-depth recipe gives these independently calculated **comparison** lower-field levels, before any additional purlin, connection, covering-family reconciliation or enclosure qualification:
+
+| Footprint at X7505.625, Y8082.5 or11667.5 | Raw HAD minimum Z | `/10` translated minimum Z |
+| --- | ---: | ---: |
+| Centre only | 6702.585972312 | 7052.585972312 |
+| 60×100 foot | 6679.270589404 | 7029.270589404 |
+| 80×120 setting envelope | 6674.607512823 | 7024.607512823 |
+
+A centre-only fit overstates the available lower-field level by23.315383mm over the100mm NS foot. This discrepancy was challenged and corrected during review; the350mm datum translation must remain explicit in the result.
+
+## Independent receiving-plan challenge
+
+The verifier intersected each trial rectangle with the actual disjoint native envelope-core cells from the ordinary compile, without importing the candidate's intersection method. Units are mm²; setting is added to each side of the60×100 foot.
+
+| Setting | Complete rectangle | Court allocated area | Garden allocated area | Result |
+| --- | ---: | ---: | ---: | --- |
+| 0 | 6000 | 6000 | 6000 | Complete plan allocation |
+| ±10mm | 9600 | 9600 | 9600 | Complete plan allocation |
+| ±20mm | 14000 | 14000 | 13562.5 | Garden loses437.5mm² |
+
+Complete plan allocation establishes neither contact at a selected Z nor resistance. The ±20mm case disproves an unlimited setting allowance at the garden T. The nominal lower east pad remains X7540.625: moving its roof load to X7505.625 introduces a35mm eccentricity, not an automatic aligned lower route.
+
+## Existing regression boundary
+
+On Node24.24.0, this command passed two relevant baseline tests in1.707s:
+
+```sh
+node --import tsx --test --test-name-pattern='eight disjoint|internal T retreat' compiler/reference-house/current-design-upper-envelope-core.test.ts
+```
+
+These cover conservation/disjointness, retained unqualified flags, plan ownership changes and unsupported clear-profile rejection. They do not test the proposed seat.
+
+## Candidate verification
+
+The verifier independently ran six cases through the ordinary `prepareCurrentDesignCompile` / `steelPrecastCase` API after its source bindings were refreshed. Each uses the saved `/10` settings plus the versioned `north-roof-seat-inputs.json` choice, rather than replacing the default `/8` settings silently.
+
+| Replay | Changed input | Independent result |
+| --- | --- | --- |
+| A | Versioned candidate | Geometry true; minimum web after setting12.607512823mm against10mm reservation |
+| Shifted comparator | Offset−35→0mm | Geometry false; garden same-portal setting allocation lacks3375mm²; complete head lacks4900mm² of same-portal allocation |
+| Deeper profile | Receiver150→160mm | Geometry false; remaining web2.607512823mm |
+| Lost restraint | Uplift restraint false | Geometric fit unchanged; restraint false and explicit missing-restraint diagnostic |
+| Closed installation | Open roof→under closed roof; lift25mm | Geometric fit unchanged; installation false, clearance−25mm |
+| Excess setting | Each-side allowance10→20mm | Geometry false; garden lacks437.5mm² same-portal allocation, web7.944436241mm and foot exceeds head |
+
+The lower receiver allocation is distinct from the union of all available core stock. Stock belonging to the adjacent internal wall cannot silently establish transfer into the named portal. This was challenged during implementation and the final kernel checks both quantities.
+
+For every case, `structuralAdequacy` and `buildabilityAccepted` remained false. The nominal rigid-bed **unit-action comparator**, excluding block weight and real bedding/plate stiffness, reproduces contact13096.613163588/13125mm² and peak0.157623605660MPa per1kN. `resistanceAccepted` remains false. A declared restraint boolean establishes neither restraint dimensions nor a positive lower tension path.
+
+Repeat the independent replays without writing source or saved receipts:
+
+```sh
+TSX_DISABLE_CACHE=1 node --import tsx --input-type=module <<'JS'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {prepareCurrentDesignCompile} from './compiler/reference-house/current-design/compile.ts'
+import {readGeorgianDesignSnapshot} from './compiler/reference-house/current-design/georgian-source.ts'
+const read = p => JSON.parse(readFileSync(p, 'utf8'))
+const compiler = prepareCurrentDesignCompile(readGeorgianDesignSnapshot())
+const base = (await compiler.readSteelPrecastCase()).comparison
+const saved = read('project/str/studies/steel-precast-upper-envelope-core.json')
+const a = read('project/str/studies/north-roof-seat-inputs.json')
+const cases = [
+  ['A', a, true, true, true],
+  ['shift', {...a, offsetFromEastPadXMm:0}, false, true, true],
+  ['deep', {...a, receiverDepthMm:a.receiverDepthMm+10}, false, true, true],
+  ['restraint', {...a, upliftRestraint:false}, true, true, false],
+  ['closed', {...a, installation:'under-closed-roof'}, true, false, true],
+  ['setting', {...a, settingEachMm:20}, false, true, true],
+]
+for (const [name, northRoofSeat, geometry, installation, restraint] of cases) {
+  const r = await compiler.steelPrecastCase({...base, settings:{...saved.settings, northRoofSeat}})
+  const q = r.northRoofSeat
+  assert.equal(q.geometryScreen, geometry)
+  assert.equal(q.installationScreen, installation)
+  assert.equal(q.restraintPresent, restraint)
+  assert.equal(q.structuralAdequacy, false)
+  assert.equal(q.buildabilityAccepted, false)
+  console.log(name, q.seats.map(s => ({web:s.minWebDepthAfterSettingMm,
+    missing:s.unallocatedAreaMm2, headMissing:s.receiverUnallocatedAreaMm2})), q.diagnostics)
+}
+JS
+```
+
+The piecewise roof-extrema method also survived an independent deterministic dense-grid challenge: seed4321, Numerical Recipes32-bit LCG,150 rectangles with centres100–11900mm and dimensions10–6010mm, sampled31×31 each. Its computed minimum was never above any of144150 independent `ringRoofHeight` sample levels, including hip/ridge crossings. This is a numerical adversary, not an analytical proof or physical validation.
+
+## Drawing and assembly review
+
+The A3 section was visually inspected at `/tmp/north-loggia-seat-section.png` during development. It visibly distinguishes the stock-budget line, actual candidate head, tapered transfer envelope and schematic positive tie; the source-bound result must regenerate its final labels and receipt path. Plate/weld dimensions and the lower tension interface remain unqualified.
+
+A provisional claim that the tool reservation clashes with the176mm protected ceiling was challenged: a Z overlap alone is insufficient, because the protected closure's actual plan domains exclude the seat cut. The actual private-zone closure and complete roomside operation must be located before claiming access or a collision. Open-roof assembly can pass its stated geometric sequence while installed dry-side service access remains unknown.
+
+A fixed tapered heel shifted in Y does not automatically keep full contact with the sloping primary. The ±10mm shift changes the fitted height by4.663076582mm. Survey and fabricate to the installed position, or qualify a real adjustment/bedding method; the result explicitly withholds fixed-taper contact after setting. Digital web-stock fit, structural resistance and buildability remain three separate conclusions.
