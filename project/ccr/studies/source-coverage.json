@@ -1519,7 +1519,10 @@
         "compiler/reference-house/current-design/rear-endplate-kernel.ts",
         "compiler/reference-house/current-design/rear-endplate-view.ts",
         "compiler/reference-house/current-design/upper-envelope-core-kernel.ts",
-        "compiler/reference-house/current-design/upper-envelope-core-view.ts"
+        "compiler/reference-house/current-design/upper-envelope-core-view.ts",
+        "compiler/reference-house/current-design/north-roof-seat-kernel.ts",
+        "compiler/reference-house/georgian/roof-surfaces.ts",
+        "project/str/studies/north-roof-seat-replay.ts"
       ],
       "authoredInputs": [
         "project/str/studies/steel-precast-inputs.json",
@@ -1528,7 +1531,10 @@
         "project/str/studies/steel-precast-ground-cut-inputs.json",
         "project/str/studies/rear-endplate-inputs.json",
         "project/str/studies/upper-wall-termination-inputs.json",
-        "project/str/studies/upper-envelope-core-inputs.json"
+        "project/str/studies/upper-envelope-core-inputs.json",
+        "project/str/studies/north-roof-seat-inputs.json",
+        "project/str/studies/north-roof-seat-inboard-inputs.json",
+        "project/str/studies/current-house-welded-network.json"
       ],
       "inputReceipts": [
         "project/str/studies/open-loggia-support.json",
@@ -1542,11 +1548,13 @@
         "compiler/reference-house/current-design/engineering-document.ts",
         "scripts/compile-current-design.ts",
         "compiler/reference-house/current-design/engineering-edit.ts",
-        "project/ade/browser-editor/engineering-api.ts"
+        "project/ade/browser-editor/engineering-api.ts",
+        "project/str/studies/north-loggia-seat-section.mjs"
       ],
       "producerChecks": [
         "node --import tsx project/str/studies/steel-precast-comparison.ts --check",
-        "node --import tsx --test compiler/reference-house/current-design-upper-envelope-core.test.ts"
+        "node --import tsx --test compiler/reference-house/current-design-upper-envelope-core.test.ts",
+        "node --import tsx --test compiler/reference-house/current-design-north-roof-seat.test.ts"
       ]
     },
     {
@@ -3754,8 +3762,8 @@
     "project/str/studies/service_room_ground_receiver_replay.py": "1c04a3c550dd665a4a1a89999252cda7396b5567",
     "project/str/studies/service-room-ground-receiver-proof.json": "50f96028354dc6f1fbf05ca0407d79e270fbb5ee",
     "project/str/studies/service-room-ground-receiver-captures-20261126.tar.xz": "d47169c187bcc6eb5c0baf31b59b289617df1a05",
-    "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
-    "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "9ca3db77cac899e9a0d0ed43bf89197e64622a94",
+    "compiler/reference-house/current-design/structural-steel-precast.ts": "d4d0f7cf20a203e63f083520fc3e6bdc0b381c08",
     "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
     "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
     "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
@@ -3820,7 +3828,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "63a02a904246d660ecdc3af95d819d7bc9b7f4c8",
+    "project/ccr/studies/working-house-comparison.json": "5a7f1fd2c96a6786da6bbc4b81706ee5c9d4e4f0",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3884,7 +3892,7 @@
     "project/had/studies/inlet-plant-G-wall-joint.svg": "4739c3eb507407de4f26a452122132a252e39c26",
     "compiler/reference-house/current-design-inlet-plant-G-wall-joint.test.ts": "96035e3b74cb488f220be89c7207d298d2df87dd",
     "project/had/studies/plant_G_wall_joint_test.py": "670e7ce5443a336bf2aa01c2110344af7c637b19",
-    "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+    "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "820584f209a57a14b44d2dcb470d9b00271bd72b",
     "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
     "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
     "project/str/upper-envelope-core-stock.md": "8f45d1e301e9654516fbf13041834792ee8e1e2a",
@@ -3901,6 +3909,12 @@
     "project/oas/studies/window-replacement-case.json": "077a2ee10fc40bd760595296832a8b41890a2b13",
     "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857",
     "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4",
-    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103"
+    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+    "compiler/reference-house/current-design/north-roof-seat-kernel.ts": "0833cc089b7cd2c46af381f20a9a2b95f9a39b96",
+    "compiler/reference-house/georgian/roof-surfaces.ts": "1296453bfa827a5742ccc2285256651d4b1ccae0",
+    "project/str/studies/north-roof-seat-inputs.json": "ff10bbe4c17afa77a8cb5c585b88e67f1c5f4983",
+    "project/str/studies/north-roof-seat-replay.ts": "479ee0ad11a12486895066453c21fa19fff9ca26",
+    "project/str/studies/north-loggia-seat-section.mjs": "9a56b9eb7f648fa76800f3b21c4d0d130896bf72",
+    "project/str/studies/north-roof-seat-inboard-inputs.json": "0fce6c95afe5bd57dbf856a93c98aab3e694bcea"
   }
 }
