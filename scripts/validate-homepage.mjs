@@ -66,8 +66,17 @@ try {
       const heading = document.querySelector('h1')
       const range = document.createRange()
       range.selectNodeContents(heading.firstChild)
-      const image = document.querySelector('.home-drawing img')
+      const drawing = document.querySelector('.home-drawing')
+      const image = drawing.querySelector('img')
+      const imageStyle = getComputedStyle(image)
       return {
+        drawing: {
+          children: [...drawing.children].map((e) => e.tagName),
+          src: image.getAttribute('src'),
+          alt: image.alt,
+          background: imageStyle.backgroundColor,
+          filter: imageStyle.filter
+        },
         headings: document.querySelectorAll('h1').length,
         wordLines: range.getClientRects().length,
         clientWidth: document.documentElement.clientWidth,
@@ -84,7 +93,13 @@ try {
     assert.deepEqual(result.actions.map((a) => a.href), ['/architecture/reference-house/', workingEditionPath])
     assert.equal(await page.$eval(readPdfLink, (a) => a.getAttribute('href')), workingEditionPath)
     assert.ok(result.actions.every((a) => a.height >= 44 && a.bottom <= height), `Primary links must remain usable above the fold at ${width}px`)
-    assert.match(result.copy, /unbuilt design study/)
+    assert.deepEqual(result.drawing, {
+      children: ['IMG'],
+      src: '/architecture/drawings/exterior-isometrics/south-east.svg',
+      alt: 'South-east exterior isometric drawing of the Reference House.',
+      background: 'rgba(0, 0, 0, 0)',
+      filter: scheme === 'dark' ? 'invert(0.82)' : 'none'
+    }, `Homepage drawing must sit on the page paper without a caption at ${width}px (${scheme})`)
     assert.equal(await page.$('.home-note'), null, 'The standalone homepage note must stay removed')
     assert.deepEqual(await page.$$eval('.home-utility a', (links) =>
       links.map((a) => [a.textContent.trim(), a.getAttribute('href')])), [['Reading guide', '/architecture/reading-guide']])
@@ -123,6 +138,11 @@ try {
   assert.notEqual(await page.$eval('.home-actions a', (e) => getComputedStyle(e).outlineStyle), 'none')
   await clickText('.home-actions a', 'Explore the house')
   await expectPath('reference-house/')
+  await page.goto(base + 'reference-house/exterior-isometrics', { waitUntil: 'networkidle0' })
+  await expectPath('reference-house/exterior-isometrics')
+  const drawingContext = await page.$eval('.vp-doc', (e) => e.innerText.replace(/\s+/g, ' '))
+  assert.match(drawingContext, /The roof and rainwater design remain provisional\./)
+  assert.match(drawingContext, /frame setbacks and construction details are not selected by these drawings\./)
   await page.goto(base, { waitUntil: 'networkidle0' })
   await page.keyboard.press('Tab')
   const pdfLink = await page.waitForSelector(readPdfLink, { visible: true })

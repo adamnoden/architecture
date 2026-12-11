@@ -30,11 +30,6 @@ import { withBase } from 'vitepress'
 
 <figure class="home-drawing">
   <img :src="withBase('/drawings/exterior-isometrics/south-east.svg')" alt="South-east exterior isometric drawing of the Reference House." width="420" height="390" fetchpriority="high" decoding="async" />
-  <figcaption>
-    The Reference House — an unbuilt design study.<br>
-    Roof and rainwater design remain provisional.
-    <a :href="withBase('/reference-house/exterior-isometrics')">About the drawing</a>
-  </figcaption>
 </figure>
 </div>
 
