@@ -9,8 +9,8 @@
     "label": "plant-complete-exchange-commander"
   },
   "claimedAt": "2026-12-11T22:33:59.240Z",
-  "heartbeatAt": "2026-12-11T23:05:30.988Z",
-  "expiresAt": "2026-12-11T23:50:30.988Z",
+  "heartbeatAt": "2026-12-11T23:25:29.616Z",
+  "expiresAt": "2026-12-12T00:10:29.616Z",
   "branch": "work/plant-complete-exchange-20261211",
   "note": "Owner-directed plant-only comparison from isolation interfaces; five subordinate evidence/implementation reviewers, one scoped draft PR; incoming route unchanged",
   "predecessor": {
@@ -36,9 +36,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Draft #1752 exact head 4e130a1e255a83f50a8101ba97c5c3193fce828a tree 3e5d33c91da19989b210245b1e7763166c1b9b59; reviewed three A3 plates, six CLI and independent controls passed",
-    "next": "Observe exact-head hosted validation; retain draft with named factory and physical blockers; release after verified handoff",
-    "blocker": "Hosted checks queued; complete replacement unproved on exact factory interfaces, drainage and support/control evidence"
+    "evidence": "PR #1752 comment 7638526934 records hosted stale-structural-receipt failure and native 22-output regeneration; seven JSON provenance-only changes and exact WC witness equivalence independently verified; 84 structural Node tests passed",
+    "next": "Finish ordinary structural Python gate, push scoped provenance repair, observe new-head hosted validation, retain draft",
+    "blocker": "Old-head health failed stale provenance; remaining operation needs exact factory and physical evidence"
   },
   "pr": 1752
 }
