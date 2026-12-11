@@ -662,6 +662,17 @@
         "lowerBendContactAngleDeg": -45
       }
     },
-    "spinePitchMm": 0
+    "spinePitchMm": 0,
+    "feedRenewal": {
+      "schema": "ias-study-feed-renewal/1",
+      "glandAcrossFlatsMm": 22,
+      "threadLengthMm": 11,
+      "installedHostSkinMm": null,
+      "installedPotProjectionMm": null,
+      "washerOuterMm": null,
+      "washerThicknessMm": null,
+      "pullHeadDocumented": false,
+      "scope": "Historical sampled matched MI end; dimensions are not current supplied assembly qualification. Null installed dimensions remain unsupported."
+    }
   }
 }

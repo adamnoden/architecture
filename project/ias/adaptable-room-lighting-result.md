@@ -2,6 +2,8 @@
 
 22 November 2026 · IAS-ROOM-LIGHTING remains open. The furnished comparison and saved computational stage are issued; the local carrier and first-release geometry now form an explicit dead-mock-up comparison; actual installed electrical connection, complete product interface and acceptance remain unqualified. No product, installation, material exception, aesthetic verdict or measured lighting result is accepted.
 
+The [11 December exact-feed renewal comparison](study-lighting-feed-renewal-result.md) rejects pulling the complete Study MICC termination through the current sleeve and sets out the simpler cut/feed/remake candidate, with the installed side-entry and protected-tip evidence still unresolved.
+
 ## Decision earned
 
 The [2 December whole-cut transfer development](first-lighting-whole-cut-result.md) now replays the complete first-lighting stock through the local seating family with the raw socket, retained fittings and alternative crews. Its full-wall sleeve clearance comparison fails near the final bend; a roomward inlet trial clears that sleeve but conflicts with a retained device. Resolve the actual sleeve/lining or coordinated inlet interface next. These findings preserve the earlier local contact result and do not establish complete installation access.
