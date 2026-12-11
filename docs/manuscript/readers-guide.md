@@ -12,6 +12,8 @@ Three comparisons give the argument a scale a reader can judge.
 
 **Replace a window.** A conventional mechanically fixed frame with removable trim can preserve the permanent opening without a continuous retained cassette. Full replacement still interrupts seals and requires support, working access and making-good. The useful question is which layers actually survive the operation.
 
+For a drawn example, see the [north-window renewal study](../drawings.md#drawing-title-project/oas/studies/window-replacement-head-jamb-sill.svg); it is not a construction detail.
+
 **Follow a leak or blockage.** The pitched roof collects inward as well as outward. An accessible outlet or visible overflow line does not establish a safe route past the first vulnerable court threshold or wall layer. Likewise, putting a wet room in a service cluster does not prevent damage to concealed construction below it. These unresolved cases can still force the plan or section to change.
 
 The book's proposition is to trace approach, isolation, removal, damage and reinstatement before buying permanent provisions for change. Excellent conventional construction is the comparison throughout. This house does not establish a universal construction system, a measured whole-life saving or a transferable compact-house plan.
