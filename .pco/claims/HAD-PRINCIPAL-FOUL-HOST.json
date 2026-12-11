@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-PRINCIPAL-FOUL-HOST",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5d85b12c-c6bc-49ef-8b4d-a16613bd6042",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick HAD foul comparison closeout 20261211"
   },
   "claimedAt": "2026-12-11T09:31:43.640Z",
-  "heartbeatAt": "2026-12-11T09:34:53.310Z",
-  "expiresAt": "2026-12-11T13:34:53.310Z",
+  "heartbeatAt": "2026-12-11T11:26:47.341Z",
+  "expiresAt": "2026-12-11T11:26:47.341Z",
   "branch": "work/wick-principal-foul-closeout-20261211",
   "note": "Lifecycle-only closeout of registered pre-site comparison following both #1732 route rejections; no adoption, design, held engineering or dependency change.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Draft #1741 exact head 0dea99c4 on 9756d648, tree 7254a4fa, sole lifecycle field only. Current 20 pins, paired drawings and A/B/adverse replay byte-exact.",
     "next": "Await ordinary exact seven-job Validate; independent predecessor live and separate root merge direction, then pre/post native gates.",
     "blocker": "No adopted route, physical or site qualification, dependency, or TRIAD effect; current draft not landable before hosted exact gates."
-  }
+  },
+  "releasedAt": "2026-12-11T11:26:47.341Z",
+  "releaseReason": "completed"
 }
