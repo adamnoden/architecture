@@ -9,8 +9,8 @@
     "label": "Wick HAD high inlet evidence 20261211"
   },
   "claimedAt": "2026-12-11T02:29:14.634Z",
-  "heartbeatAt": "2026-12-11T02:29:14.634Z",
-  "expiresAt": "2026-12-11T06:29:14.634Z",
+  "heartbeatAt": "2026-12-11T02:31:47.451Z",
+  "expiresAt": "2026-12-11T06:31:47.451Z",
   "branch": "work/wick-had-high-inlet-evidence-20261211",
   "note": "One authored rejection of the modeled straight high continuation; no selected route, installation, lifecycle or default change. Ordinary supervised draft.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
       "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
     }
+  },
+  "pr": 1739,
+  "checkpoint": {
+    "evidence": "Draft #1739 exact head 000188a7, actual base 9a5379a4, tree fb7014aa; one path, source-bound retained Plant door comparison and exact adverse replay.",
+    "next": "Wait for exact natural Validate and separate owner-directed publication decision; no ready or merge.",
+    "blocker": "Excluded high straight route only; no alternative trajectory, selected system, installation or lifecycle acceptance."
   }
 }
