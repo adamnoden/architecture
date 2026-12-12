@@ -38,6 +38,7 @@ let proposal: Review | undefined
 let savedRaw: string | null = null
 let storageIssue: StorageIssue | undefined
 let saving = false
+let pendingDraftFocus = false
 let version = 0
 let importingVersion: number | undefined
 
@@ -272,7 +273,8 @@ function canUseReviewBasis() {
   if (raw === expectedRaw) return true
 
   const active = document.activeElement
-  const restoreFocus = active?.closest('#room-controls, #review-panel, #export, #import, #draft-undo, #draft-redo, #draft-reset')
+  const restoreFocus = (pendingDraftFocus && active === document.body) ||
+    active?.closest('#room-controls, #review-panel, #kept-evidence, #export, #import, #draft-undo, #draft-redo, #draft-reset')
   const message = raw === undefined
     ? 'The kept draft could not be checked. Restore it to continue.'
     : 'Another tab changed this checkpoint. Restore the kept draft to continue.'
@@ -336,6 +338,17 @@ async function changeDraft(action: RoomUseDraftAction) {
   const expectedVersion = version
   const observedRaw = storageIssue?.kind === 'unreadable' ? storageIssue.observedRaw : undefined
   const expectedRaw = action.kind === 'reset' && typeof observedRaw === 'string' ? observedRaw : savedRaw
+  const control = button(action.kind === 'keep' ? 'commit' : `draft-${action.kind}`)
+  pendingDraftFocus = document.activeElement === control
+  const focusWatch = pendingDraftFocus ? new AbortController() : undefined
+  if (focusWatch) {
+    // Disabling the active control can move focus to the body. A deliberate
+    // pointer or focus move takes precedence over restoring that lost focus.
+    document.addEventListener('focusin', event => {
+      if (event.target !== document.body) pendingDraftFocus = false
+    }, { signal: focusWatch.signal })
+    document.addEventListener('pointerdown', () => { pendingDraftFocus = false }, { signal: focusWatch.signal })
+  }
   saving = true
   renderControls()
   try {
@@ -351,8 +364,12 @@ async function changeDraft(action: RoomUseDraftAction) {
   } catch (reason) {
     if (version === expectedVersion && canUseReviewBasis()) error.textContent = `Draft could not be updated. ${errorText(reason)}`
   } finally {
+    const restoreControl = pendingDraftFocus && document.activeElement === document.body
+    focusWatch?.abort()
+    pendingDraftFocus = false
     saving = false
     renderControls()
+    if (restoreControl && !control.disabled) control.focus()
   }
 }
 

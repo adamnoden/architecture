@@ -20,6 +20,7 @@ ENTRY = Path("room-use.html")
 PREVIEW_HREF = "/architecture/room-use.html"
 PREVIEW_MARKER = "data-study-room-use-preview"
 ASSET_PREFIX = "room-use-"
+URL_EDGE_WHITESPACE = "".join(map(chr, range(0x21)))
 # Populate only from independently verified current-source Chrome stage bytes.
 PINS: dict[Path, str] = {}
 
@@ -53,6 +54,14 @@ def require_available(site):
             raise ValueError(f"Refusing to overwrite or expose a reserved Study room-use asset: {path}")
 
 
+def refers_to_study(href):
+    # HTTPS browsers discard surrounding ASCII C0/space and treat backslashes
+    # as separators. Check their destination while still requiring literal attrs.
+    normalized = href.strip(URL_EDGE_WHITESPACE).replace("\\", "/")
+    path = unquote(urlsplit(normalized).path).replace("\\", "/").rstrip("/")
+    return path.rsplit("/", 1)[-1] in ("room-use", ENTRY.name)
+
+
 class PreviewLinks(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -62,10 +71,7 @@ class PreviewLinks(HTMLParser):
         markers = [value for name, value in attrs if name == PREVIEW_MARKER]
         hrefs = [value for name, value in attrs if name == "href"]
         targets = [value for name, value in attrs if name == "target"]
-        entry_link = tag == "a" and any(
-            href and unquote(urlsplit(href).path).rstrip("/").rsplit("/", 1)[-1] in ("room-use", ENTRY.name)
-            for href in hrefs
-        )
+        entry_link = tag == "a" and any(href and refers_to_study(href) for href in hrefs)
         if markers or entry_link:
             self.matches.append((tag, markers, hrefs, targets))
 
