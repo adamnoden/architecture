@@ -2,19 +2,19 @@ import { defineNodes } from '../types.js'
 
 /** Owner-house delivery route. Publication completion is not a prerequisite. */
 export const houseDeliveryNodes = defineNodes([
-  // Owner-directed registry-only bootstrap, 11 December 2026. Register before
-  // acquiring these independent leases; none releases the public door editor.
+  // Registry recovery and explicit public Study scope, 12 December 2026.
+  // Register before normal feature leases; existing Door release is independent.
   ...([
-    ['ADE-ROOM-USE-CONTRACT', 'Bind the Study room-use operation to its native design sources', ['ADE', 'CCR']],
-    ['CCR-ROOM-USE', 'Recompute or withdraw native room-use dependent evidence', ['CCR', 'ADE']],
-    ['ADE-ROOM-USE-UI', 'Stage the Study room-use inspector workflow in a separate browser entry', ['ADE']],
-    ['ADE-ROOM-USE-DRAFT', 'Prove source-bound room-use draft recovery and portability', ['ADE']],
-    ['ADE-ROOM-USE-VERIFY', 'Independently verify the room-use workflow in Chrome', ['ADE']],
-  ] as const).map(([id, title, owners]) => ({
+    ['ADE-ROOM-USE-CONTRACT', 'Bind the Study room-use operation to its native design sources', ['ADE', 'CCR'], 'Owner-directed single Study operation: exact typed source-bound study or dry-reading-room intent; no adopted house change.'],
+    ['CCR-ROOM-USE', 'Recompute or withdraw native room-use dependent evidence', ['CCR', 'ADE'], 'Owner-directed native comparisons and browser receipt parity; withdraw Study-specific evidence for reading use, including stale and wrong-geometry controls.'],
+    ['ADE-ROOM-USE-UI', 'Admit the separate Study room-use inspector on ordinary Pages', ['ADE'], 'Owner-directed static Chrome release of this one operation only; exact reviewed assets, strict independent admission and assembly, same-tab reader link; no backend or public draft art.'],
+    ['ADE-ROOM-USE-DRAFT', 'Prove source-bound room-use draft recovery and portability', ['ADE'], 'Owner-directed isolated on-device drafts; strict portable imports, duplicate-key rejection, exact checkpoint conflict detection, restore, undo, redo and reset.'],
+    ['ADE-ROOM-USE-VERIFY', 'Independently verify room-use Chrome and deployed Pages', ['ADE'], 'Owner-directed independent exact-head Chrome and guarded assembly proof; keep this packet open until actual public source, bytes and workflow readback.'],
+  ] as const).map(([id, title, owners, reason]) => ({
     id, title, owners: [...owners],
     dependencies: ['ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
     lifecycle: 'planned' as const,
-    agentDispatch: { mode: 'manual' as const, reason: 'Owner-directed room-use candidate only; separate source, compiler, UI, recovery and independent verification writers. No public deployment.' },
+    agentDispatch: { mode: 'manual' as const, reason },
     closeoutEvidence: ['project/ade/room-use-workflow-result.md'],
   })),
   {

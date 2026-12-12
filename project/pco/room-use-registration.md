@@ -46,3 +46,30 @@ integration, reconcile those dependants first.
 Architectural parameter propagation is not applicable: this registry-only
 change introduces no geometry, computation or downstream design consumer.
 Normal automation reconciles generated control projections.
+
+## Explicit public Study scope — 12 December 2026
+
+The current owner release order now directs this single typed Study-to-dry-
+reading-room operation onto the ordinary static GitHub Pages editor, Chrome
+only. This supersedes the five lanes' historical candidate-only scope. It is
+an explicit new work contract, not acceptance of the private preview or reuse
+of its old leases. IDs, owners, prerequisites, manual dispatch, planned state
+and the shared owning result path stay unchanged. This registry still ships
+no feature, admission switch, browser asset or public link.
+
+The contract lane admits only the exact source-bound room-use intent. The
+compiler lane must recompute or withdraw each affected native result and
+compare browser receipts, including stale and wrong-geometry controls. UI
+owns a separate static entry, strict default-off admission and exact asset
+assembly with a same-tab reader link. Draft recovery must reject duplicate
+keys, malformed/stale portable data and stale-tab actions; preserve isolated
+on-device state, restore, undo/redo and reset. Independent VERIFY remains
+open through actual deployed Pages source, byte and Chrome readback. A local
+stage, green build or HTTP 200 does not close it.
+
+The existing public Family Bath entry and its owning release stay independent.
+No draft gallery art, backend, telemetry, engineering-source edit or adopted
+house change belongs to this operation. Fresh ordinary feature leases after
+registered main, normal exact-head CI, independent review, all five fresh
+publication preflights and ordinary Pages deployment remain required. The
+new scope authorises that normal release path; it does not publish by itself.
