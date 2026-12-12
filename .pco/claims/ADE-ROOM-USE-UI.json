@@ -9,11 +9,11 @@
     "label": "Wick directed Study UI recovery 20261212"
   },
   "claimedAt": "2026-12-12T21:37:27.925Z",
-  "heartbeatAt": "2026-12-12T21:37:27.925Z",
-  "expiresAt": "2026-12-13T00:37:27.925Z",
+  "heartbeatAt": "2026-12-12T21:44:10.283Z",
+  "expiresAt": "2026-12-13T00:44:10.283Z",
   "checkpoint": {
-    "evidence": "Independent Study closed 477848c plus 66adec35 tree8a8f7b9b; 13 native 35 Chrome and scratch assembly, all production pins empty",
-    "next": "Reconcile current main and source owners; prepare closed-only integration; no publication or VERIFY ownership"
+    "evidence": "Closed exact #1774 c2e5bdc tree8217188a; sole UI writer, false gate and empty pins, preserve Family Bath",
+    "next": "Observe natural exact-head CI with four-node declarations; independent VERIFY separate; no readiness or admission"
   },
   "branch": "work/wick-study-ui-closed-recovery-20261212",
   "predecessor": {
@@ -35,5 +35,6 @@
       "next": "Reconcile onto adopted native source and prove and pin exact Chrome stage",
       "blocker": "Current-source CI adoption and independent release verification pending"
     }
-  }
+  },
+  "pr": 1774
 }
