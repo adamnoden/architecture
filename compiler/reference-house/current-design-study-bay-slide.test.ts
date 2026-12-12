@@ -21,9 +21,9 @@ const [palmX,palmY,palmZ]=crew.hands.lowerPalmSizeMm
 // Häfele Architectural Hardware p143, satin single D pull 903.09.260.
 // The drawing fixes diameter and centres. Projection is a comparison input.
 const bar=16, centres=225, trialProjection=60, throat=trialProjection-bar
-function compare(clear=throat) {
+function compare(clear=throat,landFrontFromCoreMm=source.parameters.landFrontFromCoreMm) {
   return compileStudyBayTrial(room.kit,room.roomAssembly,{...failed,parameters:{...failed.parameters,
-    pullProjectionMm:clear+bar,pullHeadDepthMm:bar}},original.source.methodGitBlob!)
+    landFrontFromCoreMm,pullProjectionMm:clear+bar,pullHeadDepthMm:bar}},original.source.methodGitBlob!)
 }
 const trial=compare()
 const p=trial.request.parameters, face=trial.selected!, g=trial.geometry!, checks=trial.checks!
@@ -78,9 +78,9 @@ const fixtures:Box[]=[
   [face.allocationXZMm[0],shelfRear,bottom-p.landThicknessMm,next.box[2]+50,shelfFront,bottom],
   [face.allocationXZMm[0],mouth+Math.max(...south.trims.map(t=>t.projectionMm))+p.bodySettingMm,0,next.box[2]+50,shelfFront,bottom-p.landThicknessMm]
 ]
-function free(b:Box){
+function free(b:Box,obstacles=fixtures){
   occupied(b)
-  for(const obstacle of fixtures)assert.ok(separate(b,obstacle),'fixture clash')
+  for(const obstacle of obstacles)assert.ok(separate(b,obstacle),'fixture clash')
 }
 test('current compiler retains the fixed service control and the 27 mm grip rejection',()=>{
   assert.equal(face.pieceId,'GROUND/G-STUDY/room-kit/wall/south/4/0/0')
@@ -156,9 +156,9 @@ const lastHeld={...seated,other:24}
 const drawn={...seated,dy:p.drawMm}
 const ready={...drawn,s:[centre,transitY,shoulderZ] as Point}
 const parked={...ready,dx:moveEast,s:[centre+lateralStep,transitY,shoulderZ] as Point}
-function handStroke(a:Pose,b:Pose){
+function handStroke(a:Pose,b:Pose,obstacles=fixtures){
   const worker=hull(person(a.s),person(b.s))
-  free(worker)
+  free(worker,obstacles)
   const grips=sides.map((_,i)=>[grip(a,i),grip(b,i)])
   for(const [u,v] of grips){
     const hardware=[u.post,...u.returns]
@@ -169,11 +169,11 @@ function handStroke(a:Pose,b:Pose){
         assert.ok(path[1]>=front&&path[0]>=left&&path[3]<=right&&path[2]>=bottom&&path[5]<=top)
         path[1]=mouth
       }
-      free(path)
+      free(path,obstacles)
     })
     for(const [i,h] of u.hand.entries()){
       const path=hull(h,v.hand[i])
-      free(path)
+      free(path,obstacles)
       // Both hands stay south of the torso. This gap is affine even during retreat.
       if(i!==2)assert.ok(h[4]<person(a.s)[1]&&v.hand[i][4]<person(b.s)[1],'hand/body')
     }
@@ -220,20 +220,20 @@ test('pulls remain held through the 40 normal draw, level traverse and reverse',
   assert.throws(()=>handStroke(ready,{...parked,s:[centre+moveEast,transitY,shoulderZ]}),/leaves room/)
 })
 
-function transfer(distance=moveEast,shift=p.drawMm){
+function transfer(distance=moveEast,shift=p.drawMm,obstacles=fixtures){
   const xmin=centre-halfWidth-p.setUncertaintyMm,xmax=centre+halfWidth+p.setUncertaintyMm
   assert.ok(xmin>face.allocationXZMm[0]&&xmax<bayEnd)
   const upper=top+p.longitudinalGrowthMm
   assert.ok(upper<face.allocationXZMm[3])
   const y=back-p.padSettingToleranceMm+shift
   assert.ok(y>mouth,'still recessed')
-  free([xmin,mouth,bottom,xmax,drawnFront,upper])
-  free([xmin,y,bottom,xmax+distance,face.coreYMm+checks.faceMaximumFromCoreMm+shift,upper])
+  free([xmin,mouth,bottom,xmax,drawnFront+shift-p.drawMm,upper],obstacles)
+  free([xmin,y,bottom,xmax+distance,face.coreYMm+checks.faceMaximumFromCoreMm+shift,upper],obstacles)
   const west=xmin+distance,east=xmax+distance
-  assert.ok(west>bayEnd&&east<fixtures[3][0],'rest limits')
+  assert.ok(west>bayEnd&&east<obstacles[3][0],'rest limits')
   // Pin envelope remains clear of the access rectangle, even when closed.
   assert.ok(gateX-bar/2>bayEnd&&gateX+bar/2<west,'west keeper')
-  for(const keeper of [fixtures[1],fixtures[2]]){
+  for(const keeper of [obstacles[1],obstacles[2]]){
     assert.ok(keeper[2]<top&&keeper[5]>bottom&&keeper[0]<=west&&keeper[3]>=east)
   }
   return {west,east}
@@ -249,28 +249,29 @@ test('clear the original bay, enter the retaining cheeks and leave a stop corrid
 
 // The proposed west keeper needs a separate positive fixing. This tests
 // a normal insertion corridor, not retention or one-handed operation.
-function lockStroke(){
-  const start=grip({...parked,release:24},0)
-  const held=grip(parked,1)
-  const at:Point=[gateX,shelfRear+guide+4*bar+palmY/2,gateZ]
+function lockStroke(hold=parked,obstacles=fixtures){
+  const rear=obstacles[0][4],extra=hold.dy-p.drawMm
+  const start=grip({...hold,release:24},0)
+  const held=grip(hold,1)
+  const at:Point=[gateX,rear+4*bar+palmY/2,gateZ]
   const out:Point=[at[0],at[1]+p.drawMm,at[2]]
-  const stop:Box=[gateX-bar/2,shelfRear+guide,gateZ-bar/2,gateX+bar/2,out[1]-palmY/2,gateZ+bar/2]
-  assert.ok(stop[1]<drawnBack&&stop[1]+p.drawMm>drawnFront)
+  const stop:Box=[gateX-bar/2,rear,gateZ-bar/2,gateX+bar/2,out[1]-palmY/2,gateZ+bar/2]
+  assert.ok(stop[1]<drawnBack+extra&&stop[1]+p.drawMm>drawnFront+extra)
   const paths=[stop,hull(palm(at),palm(out)),hull(palm(out),palm(start.t)),
-    hull(forearm(parked.s,at,-1),forearm(parked.s,out,-1)),hull(forearm(parked.s,out,-1),start.hand[2])]
+    hull(forearm(hold.s,at,-1),forearm(hold.s,out,-1)),hull(forearm(hold.s,out,-1),start.hand[2])]
   for(const [i,path] of paths.entries()){
-    free(path)
-    if(i<3)assert.ok(separate(path,person(parked.s)))
+    free(path,obstacles)
+    if(i<3)assert.ok(separate(path,person(hold.s)))
     for(const o of [...held.hand,held.post,start.post,...start.returns,...held.returns])assert.ok(separate(path,o),'stop approach')
-    assert.ok(path[0]>bayEnd||path[1]>drawnFront)
+    assert.ok(path[0]>bayEnd||path[1]>drawnFront+extra)
   }
-  assert.ok(reach(parked.s,at)<p.maximumReachMm)
+  assert.ok(reach(hold.s,at)<p.maximumReachMm)
 }
-test('a west stop has an approach while the opposite pull stays held',lockStroke)
+test('a west stop has an approach while the opposite pull stays held',()=>lockStroke())
 
 // A single axial stroke reserves the driver AND the measured loose stack.
 // It gives no credit for hex-bit retention or catching a free sleeve.
-function toolPass(standoff:number,stroke:number,restore=false){
+function toolPass(standoff:number,stroke:number,restore=false,obstacles=fixtures){
   const operator:Point=[centre,standoff,shoulderZ]
   const toolRear=mouth+p.washerStackMm+p.washerStackToleranceMm+8+p.toolLengthMm
   const twoHands=grip(seated,0)
@@ -279,7 +280,7 @@ function toolPass(standoff:number,stroke:number,restore=false){
     return [h.post,...h.returns]
   })
   assert.ok(stroke>p.screwLengthMm+p.screwLengthToleranceMm+p.washerStackMm+p.washerStackToleranceMm)
-  free(person(operator))
+  free(person(operator),obstacles)
   const removal:string[]=[]
   for(const retainer of restore?[...g.retainers].reverse():g.retainers){
     const [x,z]=retainer.centreXZMm
@@ -289,7 +290,7 @@ function toolPass(standoff:number,stroke:number,restore=false){
     const last=retainer.id==='centre-datum',side=x<centre?-1:1
     const paths=[tool,hull(palm(hand),palm(out)),hull(forearm(operator,hand,side),forearm(operator,out,side))]
     for(const [i,path] of paths.entries()){
-      free(path)
+      free(path,obstacles)
       if(i<2)assert.ok(separate(person(operator),path),'driver to body')
       for(const other of [...handles,...(last?twoHands.hand:[])])assert.ok(separate(path,other),'driver interference')
     }
@@ -303,4 +304,118 @@ test('normal approach at each of five retainers keeps a hand free to hold the la
   const release=toolPass(stanceY,30)
   assert.equal(release.at(-1),'centre-datum')
   assert.deepEqual(toolPass(stanceY,30,true),[...release].reverse())
+})
+
+// A permanent shelf cannot occupy either neighbour's lift and normal draw.
+// Check the complete 27 datum even when the actual face sits slightly behind.
+const lamella=room.roomAssembly.design.maximumMovingDepthMm
+const adjacent=south.pieces.filter(piece=>piece.box[0]>=bayEnd&&piece.box[0]<fixtures[3][3]
+  &&piece.box[1]===face.allocationXZMm[1])
+function neighbourSweep(piece:typeof next){
+  const [x,z,u,v]=piece.faceBox
+  assert.ok(piece.family==='gravity-hung-cassette'&&piece.independentOfAdjacentPanels)
+  const closed:Box=[x,mouth-lamella,z,u,mouth,v]
+  const lifted:Box=[x,mouth-lamella,z+piece.releaseMm,u,mouth,v+piece.releaseMm]
+  return [hull(closed,lifted),[...lifted.slice(0,4),mouth+piece.roomwardDrawMm,lifted[5]] as Box]
+}
+const skirtDepth=Math.max(...south.trims.map(t=>t.projectionMm))
+const largestBack=p.padFrontFromCoreMm+p.padSettingToleranceMm+p.sleeveLengthMm+p.sleeveLengthToleranceMm
+    -p.thicknessMm+p.thicknessToleranceMm
+function contactAtEnd(depth:number){
+  const testBay=compare(throat,depth)
+  assert.equal(testBay.state,'trial-geometry-only')
+  return Math.max(0,Math.min(p.thicknessMm-p.thicknessToleranceMm,
+    ...testBay.geometry!.lands.map(l=>l.fromCoreYMm[1]-largestBack-p.drawMm)))
+}
+test('a retained toe flush to the existing skirt cannot keep the first 40 supported',()=>{
+  assert.equal(adjacent.length,2)
+  assert.ok(Math.abs(largestBack-14.55)<1e-8)
+  assert.equal(contactAtEnd(face.retainedFinishDepthMm+skirtDepth),0)
+  assert.ok(contactAtEnd(59.54)<p.minimumLandContactMm)
+  assert.ok(Math.abs(contactAtEnd(59.55)-p.minimumLandContactMm)<1e-8)
+  const flat:Box=[left,face.coreYMm+p.landRearFromCoreMm,bottom-p.landThicknessMm,
+    fixtures[3][3],mouth+p.drawMm,bottom]
+  for(const piece of adjacent){
+    const [lift,draw]=neighbourSweep(piece)
+    assert.ok(!separate(flat,lift),'straight shelf cuts retained neighbour')
+    assert.ok(separate(fixtures[4],lift)&&separate(fixtures[4],draw))
+    assert.ok(!separate(fixtures[0],draw),'fixed rear keeper bars adjacent draw')
+  }
+})
+
+function deepSeat(lipHeight:number,solid=false,bypass=false) {
+  const stroke=p.drawMm*2, run=mouth+p.drawMm+p.bodySettingMm
+  const nose=face.coreYMm+checks.faceMaximumFromCoreMm+stroke
+  const endX=fixtures[3][3]
+  const wing=bypass?p.drawMm:0
+  const bed:Box=[face.allocationXZMm[0]-wing,shelfRear,bottom-p.landThicknessMm,endX,nose+guide+wing,bottom]
+  const deep:Box=[face.allocationXZMm[0],face.coreYMm+p.landRearFromCoreMm,bed[2],bayEnd,shelfRear,bottom]
+  const rail:Box=[bypass?bayEnd-p.landWidthMm/2:bed[0],nose,bottom,endX,nose+guide,bottom+lipHeight]
+  const obstacles:Box[]=[
+    [gateX,run,bottom,endX,run+guide,solid?top+10:gateZ+bar],rail,
+    [gateX,nose,top-60,endX,nose+guide,top+10],
+    [fixtures[3][0],run,bottom,endX,nose+guide,top+10],bed,[gateX,run,top-60,endX,run+guide,top+10],deep]
+  // The rear land lies inside the selected recess. Everything in front of
+  // the lining, including the 3 mm bed, must stay inside the occupied room.
+  obstacles.slice(0,-1).forEach(occupied)
+  assert.ok(deep[1]>face.coreYMm+checks.backingEndFromCoreMm&&deep[2]>Math.max(...south.trims.map(t=>t.heightMm)))
+  assert.ok(deep[4]===bed[1]&&deep[5]===bed[5])
+  const neighbours=south.pieces.filter(part=>part.box[0]<endX&&part.box[2]>bed[0]
+    &&part.id!==face.pieceId&&part.box[1]===face.allocationXZMm[1])
+  assert.equal(neighbours.length,bypass?3:2)
+  for(const shelf of obstacles)for(const piece of neighbours)
+    assert.ok(neighbourSweep(piece).every(sweep=>separate(shelf,sweep)),'neighbour clash')
+  // Both deep lands are now portions of a single continuous stepped plate.
+  // The worst rear edge moves monotonically and remains over it to the rest.
+  assert.ok(contactAtEnd(nose-face.coreYMm)>=p.minimumLandContactMm)
+  assert.ok(largestBack+stroke+p.minimumLandContactMm<=nose-face.coreYMm)
+  assert.ok(back-p.padSettingToleranceMm+stroke>=bed[1])
+  assert.ok(largestBack+stroke+face.coreYMm+p.minimumLandContactMm<=bed[4])
+  transfer(moveEast,stroke,obstacles)
+  toolPass(stanceY,30,false,obstacles)
+  const extended={...drawn,dy:stroke},east={...parked,dy:stroke,s:[parked.s[0],stanceY,shoulderZ] as Point}
+  const after={...east,release:24}
+  const path=[{...loose,retreat:60},loose,lastHeld,seated,drawn,extended,east,{...after,other:0},after,
+    {...after,retreat:60,s:[east.s[0],stanceY+p.drawMm,shoulderZ] as Point}]
+  for(const order of [path,[...path].reverse()]){
+    for(const [i,a] of order.slice(0,-1).entries())handStroke(a,order[i+1],obstacles)
+  }
+  lockStroke(east,obstacles)
+  toolPass(stanceY,30,true,obstacles)
+  return {rail,bed,nose,obstacles,extended}
+}
+test('an 80 draw puts the rear keeper beyond both adjacent draws but blocks straight exchange',()=>{
+  assert.throws(()=>deepSeat(p.landWidthMm,true),/fixture clash/)
+  const {rail,bed,nose}=deepSeat(p.landWidthMm)
+  assert.ok(Math.abs(bed[4]-mouth-89.85)<1e-8)
+  assert.ok(rail[0]<=left&&rail[3]>=right&&rail[2]===bottom&&rail[5]>bottom)
+  const extended:Box=[left,back+p.drawMm*2,bottom,right,nose+p.drawMm,top]
+  assert.ok(!separate(rail,extended),'full lip must arrest direct exchange')
+  const bottomTool=g.retainers[0].centreXZMm[1]-p.toolRadiusMm
+  assert.equal(bottomTool-rail[5],2)
+  assert.ok(nose>mouth+p.drawMm)
+  assert.throws(()=>deepSeat(43),/fixture clash/)
+})
+
+test('a short lip can be bypassed to the west only with extra supported travel',()=>{
+  const {rail,bed,nose,obstacles,extended}=deepSeat(p.landWidthMm,false,true)
+  function bypass(west:number,frontLimit:number){
+    const exit:Pose={...extended,dx:-west}
+    const clear:Pose={...exit,dy:exit.dy+p.drawMm,s:[centre,stanceY+p.drawMm,shoulderZ]}
+    const a=centre-west-halfWidth-p.setUncertaintyMm,c=centre-west+halfWidth+p.setUncertaintyMm
+    const y=back-p.padSettingToleranceMm+exit.dy
+    const z=top+p.longitudinalGrowthMm
+    free([a,y,bottom,c+west,nose,z],obstacles)
+    free([a,y,bottom,c,nose+p.drawMm,z],obstacles)
+    assert.ok(rail[0]<right&&rail[0]>c)
+    assert.ok(a>=bed[0]&&c+west<=bed[3]&&y>=bed[1])
+    assert.ok(face.coreYMm+largestBack+clear.dy+p.minimumLandContactMm<=frontLimit,'loss of contact')
+    assert.ok(frontLimit>=nose+p.drawMm)
+    assert.ok(y+p.drawMm>rail[4])
+    for(const [u,v] of [[extended,exit],[exit,clear],[clear,exit],[exit,extended]])handStroke(u,v,obstacles)
+  }
+  assert.throws(()=>bypass(18,bed[4]),/fixture clash/)
+  assert.throws(()=>bypass(p.drawMm,rail[4]),/loss of contact/)
+  bypass(p.drawMm,bed[4])
+  assert.ok(Math.abs(bed[4]-mouth-129.85)<1e-8)
 })
