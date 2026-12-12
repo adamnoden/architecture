@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-WAIT",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "021af0b1-409e-46ac-8007-bfa2c0f78b2b",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick PCO-CI-WAIT directed recovery"
   },
   "claimedAt": "2026-12-12T21:28:13.960Z",
-  "heartbeatAt": "2026-12-12T21:31:03.371Z",
-  "expiresAt": "2026-12-13T00:31:03.371Z",
+  "heartbeatAt": "2026-12-12T23:58:19.449Z",
+  "expiresAt": "2026-12-12T23:58:19.449Z",
   "checkpoint": {
     "evidence": "PR 1773 head 383d4a3d, exact tree d7f255c4, base 510f812e; all 16 blobs verified; g2 branch preserved",
     "next": "Await ordinary exact-head CI and independent verification; reconcile moved main; do not merge ahead of 1772"
@@ -34,5 +34,7 @@
       "next": "Apply exact serial patch, preserve receipts/failures, selectively replay bindings, independent STR review and one ordinary exact-head canary"
     }
   },
-  "pr": 1773
+  "pr": 1773,
+  "releasedAt": "2026-12-12T23:58:19.449Z",
+  "releaseReason": "completed"
 }
