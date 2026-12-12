@@ -1,41 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-DOOR-WORKFLOW",
-  "generation": 6,
-  "state": "released",
-  "leaseId": "d246eef4-2db0-4f9c-a9c9-56b18591fa9e",
+  "generation": 7,
+  "state": "claimed",
+  "leaseId": "9f688f40-c83d-472b-9ef5-9e3ea868ba6e",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick ADE Chrome staging integrator 20261208"
+    "label": "Wick ADE Door staging closeout 20261212"
   },
-  "claimedAt": "2026-12-08T15:41:29.239Z",
-  "heartbeatAt": "2026-12-08T17:23:11.617Z",
-  "expiresAt": "2026-12-08T17:23:11.617Z",
+  "claimedAt": "2026-12-12T20:09:21.579Z",
+  "heartbeatAt": "2026-12-12T20:09:21.579Z",
+  "expiresAt": "2026-12-13T00:09:21.579Z",
   "checkpoint": {
-    "evidence": "Exact reviewed four-file Chrome staging artifact rebuilt on current main; no deployment",
-    "next": "Verify exact scoped source and publish one staging-only draft after native preflight"
+    "evidence": "Exact two-path PATCH 1a67ff2c and tree 5ec4c6d9 on 510f812e; 38 focused controls, independent scope review, #1764 Chrome and four live pins.",
+    "next": "Bind one record-only draft; natural Validate and ADE then fresh exact normal preflight before any adoption."
   },
-  "branch": "work/wick-ade-chrome-stage-20261208",
+  "branch": "work/wick-ade-family-bath-staging-closeout-20261212",
+  "note": "Owner-directed stage-only lifecycle closeout. ADE-PUBLIC-DOOR, Study, source, editor assets and Pages admission unchanged.",
   "predecessor": {
-    "leaseId": "b38a67d0-81d4-4991-b622-11a8a610e646",
-    "generation": 5,
-    "branch": "work/ade-native-safari-intel-20261208",
+    "leaseId": "d246eef4-2db0-4f9c-a9c9-56b18591fa9e",
+    "generation": 6,
+    "branch": "work/wick-ade-chrome-stage-20261208",
     "checkpoint": {
-      "evidence": "Run 48017277679, job 147309298513, artifact 16146704621: native macOS 15.7.9 x86_64 Safari 26.6 session, exact 4 CI bytes verified, baseline 5900 plan and section hold observed; native WebDriver element /clear reported HTTP 400 not interactable before 3000 or 5700 operation. Not product acceptance. Teardown 5b50cff8f57cb3746699dcf348c5d521144ad178 matches exact base tree and triggered no workflow; no rerun.",
-      "next": "Release handoff now. Real-device review of visible Try buttons and keyboard on owner-only preview, iPhone, VoiceOver and Files; public Pages launch needs separate canonical public scope and review.",
-      "blocker": "Native numeric test path ambiguous; no complete macOS functional, iPhone, VoiceOver or Files acceptance."
+      "evidence": "Exact reviewed four-file Chrome staging artifact rebuilt on current main; no deployment",
+      "next": "Verify exact scoped source and publish one staging-only draft after native preflight"
     }
   },
   "recoverySource": {
-    "leaseId": "b38a67d0-81d4-4991-b622-11a8a610e646",
-    "generation": 5,
-    "branch": "work/ade-native-safari-intel-20261208",
+    "leaseId": "d246eef4-2db0-4f9c-a9c9-56b18591fa9e",
+    "generation": 6,
+    "branch": "work/wick-ade-chrome-stage-20261208",
     "checkpoint": {
-      "evidence": "Run 48017277679, job 147309298513, artifact 16146704621: native macOS 15.7.9 x86_64 Safari 26.6 session, exact 4 CI bytes verified, baseline 5900 plan and section hold observed; native WebDriver element /clear reported HTTP 400 not interactable before 3000 or 5700 operation. Not product acceptance. Teardown 5b50cff8f57cb3746699dcf348c5d521144ad178 matches exact base tree and triggered no workflow; no rerun.",
-      "next": "Release handoff now. Real-device review of visible Try buttons and keyboard on owner-only preview, iPhone, VoiceOver and Files; public Pages launch needs separate canonical public scope and review.",
-      "blocker": "Native numeric test path ambiguous; no complete macOS functional, iPhone, VoiceOver or Files acceptance."
+      "evidence": "Exact reviewed four-file Chrome staging artifact rebuilt on current main; no deployment",
+      "next": "Verify exact scoped source and publish one staging-only draft after native preflight"
     }
-  },
-  "releasedAt": "2026-12-08T17:23:11.617Z",
-  "releaseReason": "handoff"
+  }
 }
