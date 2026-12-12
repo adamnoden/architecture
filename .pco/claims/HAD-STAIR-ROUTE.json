@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 8,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "055b5d72-45de-438f-af98-3ab2de69e8da",
   "holder": {
     "kind": "chatgpt",
     "label": "OVID Zerg E stair west opening"
   },
   "claimedAt": "2026-12-12T13:40:38.435Z",
-  "heartbeatAt": "2026-12-12T15:21:54.422Z",
-  "expiresAt": "2026-12-12T16:06:54.422Z",
+  "heartbeatAt": "2026-12-12T15:23:41.422Z",
+  "expiresAt": "2026-12-12T15:23:41.422Z",
   "branch": "work/zerg-stair-west-20261212",
   "note": "Owner-directed comparison of inward lower sash cleaning clearance at the nominal west stair. Preserve #1748 archive, no global rebind, adoption or lifecycle change.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "PR #1759 head 6d574e500b885ba2d05922e1dde553857ab63d2e both hosted runs 48981359380 and 48981359348 succeeded. Independent review and focused tests green.",
     "next": "Command coordinates normal fresh publication preflight against moving main and validated candidate. Retain exact head while ordering.",
     "blocker": "Awaiting command integration only. No window or stair acceptance."
-  }
+  },
+  "releasedAt": "2026-12-12T15:23:41.422Z",
+  "releaseReason": "completed"
 }
