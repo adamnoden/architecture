@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 98,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5015cd3f-c001-49d5-98d6-b12bb4d55626",
   "holder": {
     "kind": "chatgpt",
     "label": "OVID Zerg E linked floor"
   },
   "claimedAt": "2026-12-12T17:28:52.094Z",
-  "heartbeatAt": "2026-12-12T17:51:28.660Z",
-  "expiresAt": "2026-12-12T18:36:28.660Z",
+  "heartbeatAt": "2026-12-12T17:54:41.222Z",
+  "expiresAt": "2026-12-12T17:54:41.222Z",
   "checkpoint": {
     "evidence": "Linked /10 floor 96e0620d7331438125459c4d0a1be4c4db861280 tree 5a21fd98ebaa105da1cdc522d317308b5d9ca056 on 08c7a899. #1757 comment 7656858083. 16 tests, strict TS, validator. /8 comparison only. Bridge 10 reserve after correction. #1763 held draft.",
     "next": "Link one section to source revision 43959a07 only after review. Re-evaluate actual edge and joint occupation. No shared generation.",
@@ -37,5 +37,7 @@
       "next": "Prove actual seating of four transverse shims or alternate T joint through first placement. Inspect full-frame equilibrium separately. No adoption.",
       "blocker": "Loss of one rail seat needs >=0.6124 kNm for east-south/P2 centroidal contact, >=0.09077 even with free resultants. No assembly, joint stiffness or resistance credit."
     }
-  }
+  },
+  "releasedAt": "2026-12-12T17:54:41.222Z",
+  "releaseReason": "handoff"
 }
