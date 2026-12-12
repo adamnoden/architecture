@@ -38,7 +38,7 @@ export const houseDeliveryNodes = defineNodes([
     id: 'ADE-DOOR-WORKFLOW', owners: ['ADE'],
     title: 'Stage one source-bound Family Bath door review and local recovery workflow',
     dependencies: ['ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
-    lifecycle: 'started',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed bounded interaction staging; no public launch or broader editing support.' },
     closeoutEvidence: ['project/ade/door-workflow-result.md']
   },
