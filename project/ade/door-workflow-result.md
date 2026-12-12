@@ -1,5 +1,17 @@
 # One Family Bath door edit — staging candidate
 
+## Verified Chrome staging closeout
+
+The original stage is complete for one source-bound Family Bath door review and local recovery workflow. This records the scoped interaction proof, not a new Pages release. The completed `ADE-PUBLIC-DOOR` record owns public admission and remains unchanged.
+
+The exact [staged Chrome proof](https://github.com/adamnoden/architecture/actions/runs/48983773366/job/150663311873) used [source `6baa9aa7`](https://github.com/adamnoden/architecture/pull/1764#issuecomment-7653186753), Chrome 151.0.7922.34, desktop and phone-size emulation. Its 17 recovery checks and 76 static GETs observed no backend or external request. On the nominal `RH-LAYOUT-REVISION-02` plan, the existing `move-opening` command moved the 900 mm `FIRST/family-bath-door` on `FIRST/wet-spine` from Y5900 to Y5700 mm and recomputed the first-floor plan. A 3000 mm proposal was rejected without changing the kept draft. Section remains withheld. Keep and reload, Undo and Redo, independent clean import, separate kept and reviewed-proposal downloads, stale-tab protection and refusal to save without safe storage were exercised. Downloading a proposal does not keep it.
+
+The [ordinary Pages readback](https://github.com/adamnoden/architecture/issues/1757#issuecomment-7656716461) matched all four served assets to reviewed pins and the uploaded artifact of [run 48993874510](https://github.com/adamnoden/architecture/actions/runs/48993874510) on source `08c7a899aab864fca8f0ab91c821a1ffb9476b4c`. [Independent live Chrome](https://github.com/adamnoden/architecture/pull/1764#issuecomment-7656781110) found the target by Tab, retained visible focus across 375 → 1280 → 344 CSS px at a minimum 44 × 44 CSS pixels, and opened the inspector with Enter without writing a draft. Current admission, pins, build and editor inputs still match that tested source.
+
+Neither the plan receipt nor responsive emulation demonstrates bath or swing fit, structural/service design, a candidate section, physical-phone or other-browser behavior, or arbitrary layout editing. This closeout changes no accepted house source, release admission or Family Bath editor asset.
+
+The original staging record below is retained as history. Its asset names, 13 checks, 84 GETs, private preview, started handoff and launch holds describe the earlier stage, not current public status.
+
 ## Question and source authority
 
 Can an owner discover the Family Bath door, propose a new position, inspect what the browser can actually recompute, and choose whether to keep a local draft?
