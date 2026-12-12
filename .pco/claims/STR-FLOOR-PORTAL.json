@@ -9,12 +9,12 @@
     "label": "OVID Zerg E twin receiver"
   },
   "claimedAt": "2026-12-12T16:34:41.536Z",
-  "heartbeatAt": "2026-12-12T16:34:41.536Z",
-  "expiresAt": "2026-12-12T17:19:41.536Z",
+  "heartbeatAt": "2026-12-12T16:54:00.563Z",
+  "expiresAt": "2026-12-12T17:39:00.563Z",
   "checkpoint": {
-    "evidence": "Fresh 08c7a899. Existing separate #1763 10765470 and successor 4080980b establish cut geometry and held WC line.",
-    "next": "First falsifier two real compression lines with full aperture and adverse placement volumes. Reject impossible intervals before nominal claims.",
-    "blocker": "No approved capacity or integrated cut. No shared generation."
+    "evidence": "08c7a899 isolated twin-line head afc7d01699cddc986ad3a133fd40f4635ac5d3c0 tree 4e205e1668b871f0b6bb4ce678f8d92f1ac94e94 fetched. #1757 comment 7655951874, 6 tests, strict TS, validator. Retain draft #1763 old head 10765470 and gen96 handoff.",
+    "next": "Independently check missing shoe, transfer and ledger before any branch admission. Require real four-shim contact proof or alternate joint through first placement.",
+    "blocker": "Loss of one rail seat needs at least 0.6124 kNm for east-south P2. No assembly, support stiffness or resistance credit."
   },
   "branch": "work/zerg-str-twin-receiver-20261212",
   "note": "Owner directed isolated independent compression lines through the actual occupied split T contacts. Previous generation 96 preserved; no publication.",
