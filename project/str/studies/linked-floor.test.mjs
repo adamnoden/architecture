@@ -164,3 +164,15 @@ test('exclude intersecting steel at the joint axes from full-width bearing credi
   near(width(east,'P3'),15)
   assert.equal(f.zones.jointAccepted,false)
 })
+
+test('section carries the spanning bridge and seated shim separately. Roof controls stay labelled',()=>{
+  const {section:s,vertical:v,headerTorque:h}=f
+  for(const key of ['deepestSteelBottomMm','requiredOrdinaryFloorZoneMm','ordinaryMarginMm'])
+    assert.ok(!Object.hasOwn(s,key))
+  assert.deepEqual([s.bridgeBottomMm,s.bridgeZoneMm,s.bridgeMarginMm,s.doorSeatUndersideMm],[3180,690,10,3170])
+  assert.ok(!Object.hasOwn(v,'eavesMm') && !Object.hasOwn(v,'ridgeMm'))
+  near(v.controlEavesMm,7450)
+  near(v.controlRidgeMm,8440.903773579372)
+  near(h.permanentKnm+h.variableKnm,-.619334453)
+  assert.equal(h.resistanceAccepted,false)
+})

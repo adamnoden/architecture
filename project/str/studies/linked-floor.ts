@@ -256,8 +256,24 @@ export function linkedFloor(base:Parent,q:Request=linkedInput) {
   const {closures,...edge}=e
   const {geometry,...cut}=c
   const zones=headerZones(n,c,header)
-  return {source:{...base.source,revision},input:{...q},cut,geometry:n.geometry,section:n.section,zones,
-    vertical:n.vertical,arrival,allowance,edge,layout,header,twin,placement,
+  const couples=twin.couples.filter(a=>a.interfaceId===header.id+'/transverse-load-entry')
+  const headerTorque={permanentKnm:sum(couples,a=>a.permanentFirstMomentsKnm[1]),
+    variableKnm:sum(couples,a=>a.variableFirstMomentsKnm[1]),resistanceAccepted:false}
+  // Drop the ordinary-UC extrema. The new bridge spans below the remaining
+  // steel. Its shims sit over the pads, outside the clear soffit span.
+  const {deepestSteelBottomMm,requiredOrdinaryFloorZoneMm,ordinaryMarginMm,...retained}=n.section
+  const bridgeBottomMm=twin.fit.bottom,bridgeZoneMm=c.first-bridgeBottomMm+s.soffitReserveMm
+  const bridgeMarginMm=retained.availableOrdinaryFloorZoneMm-bridgeZoneMm
+  const doorBeds=twin.fit.solids.filter(a=>a.id.startsWith('bridge-bed'))
+  assert.ok(bridgeBottomMm<deepestSteelBottomMm && bridgeZoneMm>requiredOrdinaryFloorZoneMm
+    && bridgeMarginMm<ordinaryMarginMm && doorBeds.length===4)
+  near(bridgeMarginMm,twin.fit.soffit)
+  const section={...retained,bridgeBottomMm,bridgeZoneMm,bridgeMarginMm,
+    doorSeatUndersideMm:Math.min(...doorBeds.map(a=>a.low))}
+  const {eavesMm,ridgeMm,...levels}=n.vertical
+  const vertical={...levels,controlEavesMm:eavesMm,controlRidgeMm:ridgeMm}
+  return {source:{...base.source,revision},input:{...q},cut,geometry:n.geometry,section,zones,
+    vertical,arrival,allowance,edge,layout,header,headerTorque,twin,placement,
     existingEnvelope:gravity.upperEnvelopeCoreStock,preReplacementRoutes:gravity.envelopeReceiverPaths,
     unresolved:{latePlank:allowance.some(a=>a.intrusionIfLate>0),jointStrength:true,stairOperation:true,
       aboveStockHeightMm:c.first+s.upperWallHeightMm},accepted:false}
