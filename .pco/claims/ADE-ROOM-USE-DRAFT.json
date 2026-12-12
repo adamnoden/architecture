@@ -9,8 +9,8 @@
     "label": "zerg-study-ci-critic"
   },
   "claimedAt": "2026-12-12T18:24:03.759Z",
-  "heartbeatAt": "2026-12-12T18:24:03.759Z",
-  "expiresAt": "2026-12-12T21:24:03.759Z",
+  "heartbeatAt": "2026-12-12T18:29:24.887Z",
+  "expiresAt": "2026-12-12T21:29:24.887Z",
   "branch": "work/zerg-study-public-20261212",
   "predecessor": {
     "leaseId": "2d287661-d599-494d-9177-b2ad14fedfc6",
@@ -31,5 +31,9 @@
       "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
       "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
     }
+  },
+  "checkpoint": {
+    "evidence": "Draft engine on work/zerg-study-draft-20261212 at a0d9e6d66b0ef1913d2025c599a29c0889a37e0b over ef638504. 7/7 native and targeted strict TypeScript passed. Independent 340-transition model matched.",
+    "next": "Integrate isolated Study controls with the UI and verify actual browser Web Lock behaviour. Associate the ordinary public integration PR after creation."
   }
 }
