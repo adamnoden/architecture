@@ -164,3 +164,185 @@ test('a fixed exposed upper run improves access but cannot bridge the two declar
   assert.ok(bottomHigh>h.finishTopZMm&&topLow<h.finishTopZMm)
   assert.ok(q.upperShoulderMm-q.lowShoulderMm>2*q.reachMm)
 })
+
+// A separate fixed vertical trial. The question here starts with captured
+// stock. No transfer from firstTurn or rated vertical holding is assumed.
+test('two temporary keepers reject direct hand access despite conditional platform retreat',t=>{
+  const w=q.platformFootprintMm, half=w/2, space=settings+s.clearanceMm
+  const prep=s.appliancePreparation, ground=prep.standingShoulderMm
+  assert.equal(q.upperShoulderMm,ground+q.platformDeckMm)
+  const [sx,sy]=q.upperOperatorXYMm, dropX=light.verticesMm.at(-2)![0], dropY=light.entryMm[1]-q.roomwardMm
+  const floorLamp=unique(unique(lighting.arrangements.filter(a=>a.id==='portable')).sources.filter(a=>a.id==='floor-fill'))
+  const [lx,ly]=floorLamp.positionMm, lampR=components.floorLamp.baseDiameterMm/2
+  const rest=unique(ins.rests.filter(r=>r.id==='carrier')).box
+  const scene=[...bodies.map(o=>o.box),[lx-lampR,ly-lampR,0,2*lampR,2*lampR,b.room.ceilingZMm]]
+  const [gw,gd,gh]=s.applianceLead.guideBodyEnvelopeMm
+  // Borrow only the guide's spatial envelope. Each temporary keeper must
+  // prevent axial slip independently, which a mere lead guide cannot prove.
+  const sites=[{id:'upper',height:q.upperShoulderMm},{id:'lower',height:q.lowShoulderMm}].map(c=>({
+    ...c,point:[dropX,dropY,c.height],box:[dropX-gw/2,dropY-gd/2,c.height-gh/2,gw,gd,gh]
+  }))
+  const r=light.cable.diameterMm/2
+  const stock=[dropX-r,dropY-r,sites[1].height,2*r,2*r,sites[0].height-sites[1].height]
+  const clear=(box:P)=>Math.min(...scene.map(o=>gap(box,o)),fixedSocket.box(box)-socketRadius,
+    b.room.ceilingZMm-box[2]-box[5])-settings
+  for(const box of [stock,...sites.map(c=>c.box)]) assert.ok(clear(box)>=s.clearanceMm)
+  // One direct lateral landing must clear the lamp base. Keep the existing
+  // carrier rest and park the empty deck immediately west of its clearance.
+  const west=lx+lampR+space+half, raised=west+w+space, park=rest[0]-space-half
+  const floorX=dropX, floorZ=q.standingBodyHeightMm
+  const sweep=(a:number,c:number,height:number)=>[Math.min(a,c)-half,sy-half,0,Math.abs(c-a)+w,w,height]
+  const landing=sweep(west,west,floorZ), deck=sweep(raised,park,q.platformDeckMm)
+  const late=sweep(west,floorX,floorZ), parked=sweep(park,park,q.platformDeckMm)
+  assert.ok(raised<park&&gap(deck,landing)>=space&&gap(parked,late)>=space)
+  const motions=[sweep(raised,west,q.platformDeckMm+floorZ),deck,late]
+  for(const box of motions){
+    assert.ok(clear(box)>=s.clearanceMm)
+    assert.ok([stock,...sites.map(c=>c.box)].every(o=>gap(box,o)>=space))
+    const area=b.room.bands.reduce((n,[x0,y0,x1,y1])=>n+
+      Math.max(0,Math.min(x1,box[0]+box[3])-Math.max(x0,box[0]))*
+      Math.max(0,Math.min(y1,box[1]+box[4])-Math.max(y0,box[1])),0)
+    assert.ok(Math.abs(area-box[3]*box[4])<1e-6)
+  }
+  const high=[raised,sy,q.upperShoulderMm], mid=[floorX,sy,ground], low=[floorX,sy,q.lowShoulderMm]
+  const reachAt=(p:P)=>Math.hypot(p[0]-dropX,p[1]-dropY)
+  const reachZ=(p:P)=>Math.sqrt(q.reachMm**2-reachAt(p)**2)
+  const upperMin=high[2]-reachZ(high),lowerMax=low[2]+reachZ(low)
+  assert.ok(distance(high,sites[0].point)<=q.reachMm&&distance(low,sites[1].point)<=q.reachMm)
+  assert.ok(sites.every(c=>distance(mid,c.point)>q.reachMm))
+  assert.ok(upperMin>ground+reachZ(mid)&&lowerMax<ground-reachZ(mid))
+  assert.ok(upperMin-lowerMax>2*q.reachMm)
+  // Separate the surrounding room from the intended keeper. Only the
+  // finger front may touch that keeper. Keep the cable present, including
+  // against the endpoint sphere of the inherited shoulder-contact model.
+  const approach=(body:P,site:typeof sites[number])=>{
+    const isUpper=site.id==='upper', point=site.point
+    const [fx,fy,fz]=isUpper?q.hands.upperFingerSizeMm:q.hands.lowerFingerSizeMm
+    const [px,py,pz]=isUpper?q.hands.upperPalmSizeMm:q.hands.lowerPalmSizeMm
+    const y=point[1]-gd/2-fy/2, line=[point[0],y,point[2]]
+    const fingers=[dropX-fx/2,y-fy/2-py,point[2]-fz/2,fx,fy+py,fz]
+    const palm=[dropX-px/2,y-fy/2-2*py,point[2]-pz/2,px,2*py,pz]
+    const forearm=[Math.min(body[0],dropX),sy,point[2],Math.abs(body[0]-dropX),y-sy,0]
+    assert.ok(y-py>sy&&distance(body,line)<=q.reachMm)
+    // End sphere and finger face are centred on the cable in X and Z.
+    // The stock passes through the keeper; it does not end at its centre.
+    return {room:Math.min(clear(fingers),clear(palm),clear(forearm)-arm),
+      fingersToCable:gap(fingers,stock)-settings,palmToCable:gap(palm,stock)-settings,
+      armToCable:dropY-y-r-arm-settings,armToKeeper:fy/2-arm-settings}
+  }
+  const contacts=[approach(high,sites[0]),approach(low,sites[1])]
+  for(const c of contacts){
+    assert.ok(c.room>=s.clearanceMm)
+    assert.ok(c.fingersToCable<s.clearanceMm&&c.armToCable<s.clearanceMm)
+    assert.ok(c.armToKeeper<s.clearanceMm&&c.palmToCable>=s.clearanceMm)
+  }
+  assert.ok(contacts[0].armToCable+settings<0)
+  // A worker crosses the deck edge, then the empty deck moves while the
+  // worker remains at the landing, then the worker crosses to the floor
+  // station. Adjacent states must share both footprints. Each individual
+  // swept box above is an enclosure, not evidence the worker can descend.
+  type State={worker:number,platform:number,held:readonly string[]}
+  const both=sites.map(c=>c.id)
+  const route:State[]=[{worker:raised,platform:raised,held:both},{worker:west,platform:raised,held:both},
+    {worker:west,platform:park,held:both},{worker:floorX,platform:park,held:both}]
+  const check=(states:State[])=>{
+    for(let j=1;j<states.length;j++){
+      const a=states[j-1],c=states[j]
+      if(!both.every(id=>a.held.includes(id)&&c.held.includes(id))) return 'support'
+      const moves=a.platform!==c.platform,walks=a.worker!==c.worker
+      if(moves===walks) return 'disconnected'
+      const onDeck=!moves&&(a.worker===a.platform||c.worker===c.platform)
+      const body=sweep(a.worker,c.worker,floorZ+(onDeck?q.platformDeckMm:0))
+      const platform=sweep(a.platform,c.platform,q.platformDeckMm)
+      if(!onDeck&&gap(platform,body)<space) return 'collision'
+      if(Math.min(clear(body),clear(platform))<s.clearanceMm) return 'obstruction'
+    }
+    return 'conditional'
+  }
+  assert.equal(check(route),'conditional')
+  assert.equal(check(route.slice().reverse()),'conditional')
+  for(const id of both)assert.equal(check(route.map((v,k)=>k===1?{...v,held:[id]}:v)),'support')
+  assert.equal(check([route[0],...route.slice(2)]),'disconnected')
+  assert.equal(check([...route.slice(0,3),{...route[3],worker:q.firstLighting.lowOperatorXYMm[0]}]),'collision')
+  const oldLanding=sweep(sx-w-space,sx-w-space,floorZ)
+  assert.ok(clear(oldLanding)<s.clearanceMm)
+  const [x0,z0,x1,z1]=h.carrierXZMm
+  const projecting=components.wallLamp.reservedCompleteProjectionMm
+  const fitting=[x0,h.frontYMm-projecting,z0,x1-x0,projecting,z1-z0]
+  assert.equal(gap(fitting,stock),0)
+  assert.equal(gap(fitting,late),0)
+  assert.ok(distance(high,[runX,dropY,z])>q.reachMm)
+  t.diagnostic(JSON.stringify({contacts,raised,west,park,upperMin,lowerMax,midMin:ground-reachZ(mid),midMax:ground+reachZ(mid),
+    highReach:reachAt(high),minSweep:Math.min(...motions.map(clear)),originalParkingDeficit:space+q.firstLighting.lowOperatorXYMm[0]+w-park}))
+})
+
+test('selecting lamps alone does not delete the saved high feed and loses arrival on removal of floor fill',()=>{
+  const compare=(arrangement:string,failedSourceId:string|null)=>deriveStudyLighting({
+    ...lighting.request,arrangement,failedSourceId
+  },b,components)
+  const portable=compare('portable',null), failed=compare('portable','floor-fill')
+  const retained=compare('lamps-with-wall','floor-fill')
+  const scheme=unique(portable.arrangements.filter(a=>a.id===portable.selectedArrangement))
+  assert.equal(scheme.fixedLightPoints,0)
+  assert.ok(scheme.roles.every(role=>role.liveSourceIds.length&&role.photometricAdequacy==='UNMEASURED'))
+  assert.ok(Object.values(scheme.photometry).every(n=>n===null))
+  assert.equal(portable.controls.ordinaryArrivalWorking,true)
+  assert.equal(failed.controls.ordinaryArrivalWorking,false)
+  assert.ok(failed.diagnostics.some(d=>d.code==='IAS_LIGHTING_ARRIVAL_UNAVAILABLE'))
+  assert.equal(retained.controls.ordinaryArrivalWorking,true)
+  for(const trial of [portable,failed,retained]){
+    assert.deepEqual(trial.circuit.feeders.map(f=>[f.way,f.pathMm]),lighting.circuit.feeders.map(f=>[f.way,f.pathMm]))
+    assert.deepEqual(trial.kitchen,lighting.kitchen)
+  }
+})
+
+test('an open channel does not unblock either whole-stock sequence',t=>{
+  // Rotate the IAS-02S S-D trial section upright as a comparison only.
+  // These dimensions are allowances, not an admitted electrical enclosure.
+  const dry={width:150,face:18,projection:45,maxLength:1200}
+  const {railWidthMm:rail,steelThicknessMm:back}=components.cornerConstruction
+  const space=settings+s.clearanceMm,r=light.cable.diameterMm/2
+  const X=light.verticesMm.at(-2)![0],Y=light.entryMm[1]-q.roomwardMm
+  const Z=s.appliancePreparation.standingShoulderMm
+  const depth=(projection:number)=>{
+    const front=h.frontYMm-projection
+    return {front,inside:Math.min(Y-r-front-dry.face,h.frontYMm-back-Y-r,dry.width/2-rail-r)}
+  }
+  const thin=depth(dry.projection),middle=depth(lighting.request.serviceTotalDepthMm),deep=depth(h.totalDepthMm)
+  assert.ok(thin.inside<0&&middle.inside<space&&deep.inside>=space)
+  // The deep face and its entire normal withdrawal occupy this union. Test
+  // without the projecting fitting as a more favourable first access case.
+  const draw=h.normalDrawMm
+  const cover=[X-dry.width/2,deep.front-draw,Z-dry.maxLength/2,dry.width,dry.face+draw,dry.maxLength]
+  const stance=[X-q.platformFootprintMm/2,q.upperOperatorXYMm[1]-q.platformFootprintMm/2,
+    0,q.platformFootprintMm,q.platformFootprintMm,q.standingBodyHeightMm]
+  const travel=deep.front-stance[1]-stance[4]-space
+  assert.ok(travel>0&&travel<draw&&gap(cover,stance)===0)
+  // A bare section gripped while entering the open channel: allow the
+  // finger pads to touch the wire. Keep the palm and arm budgets separate.
+  const [px]=q.hands.upperPalmSizeMm, fingerDepth=q.hands.upperFingerSizeMm[1]
+  const sideGap=(dry.width-px)/2-rail,palmGap=fingerDepth/2-r
+  assert.ok(sideGap>=space&&palmGap<space)
+  // Even if the arm proxy is removed the adverse palm result survives.
+  // The lay-in control starts the preformed vertical clear of both lips.
+  // Its normal displacement is transverse to the service-spine penetration.
+  const spine=unique(b.electrical.walls.filter(w=>w.id==='service-spine'))
+  const guideAt=unique(light.wallCrossings.filter(w=>w.wallId===spine.id))
+  assert.equal(spine.a[0],spine.b[0])
+  assert.ok(guideAt.straightThroughCore)
+  const [gx,gy,gz]=guideAt.centreMm
+  assert.ok(light.pathMm.some((p,i)=>i>0&&Math.min(p[0],light.pathMm[i-1][0])<=gx&&
+    Math.max(p[0],light.pathMm[i-1][0])>=gx&&[p,light.pathMm[i-1]].every(v=>v[1]===gy&&v[2]===gz)))
+  const move=Y-(deep.front+dry.face)+r+space
+  const transverse=opening-guide-r
+  assert.ok(move>transverse)
+  // The opposite control pays out the whole tail straight through the
+  // unmodified sleeve before making any local turn. Even drop alone must
+  // be available. Do not count a diagonal or a later feed as this sequence.
+  const limit=unique(b.room.walls.filter(w=>w.id==='sw-south-pilaster'))
+  assert.ok(limit.axis==='x'&&limit.fromMm<x&&x<limit.toMm)
+  const room=face-limit.fixedMm,drop=z-light.entryMm[2]
+  assert.ok(drop>room)
+  assert.ok(drop+s.tailOrderAllowanceMm>room)
+  t.diagnostic(JSON.stringify({thin,middle,deep,travel,draw,sideGap,palmGap,move,transverse,room,drop}))
+})
