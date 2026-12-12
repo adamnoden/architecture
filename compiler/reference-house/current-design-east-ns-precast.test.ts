@@ -170,20 +170,32 @@ test('independent split seats preserve the openings and reroute both held tails 
   close(trial.trimOnlyRemainingMm, 197.7)
   assert.ok(trial.trimOnlyRemainingMm < settings.padstoneLengthMm)
   close(trial.gap, 14.1)
-  close(trial.seatGapMm, 10)
-  assert.ok(trial.seatFit)
+  close(trial.clearanceReserveMm, -10.9)
+  close(trial.seatGapMm, 30)
+  assert.deepEqual(trial.westBed, {
+    nominalProjectionMm2: 400, boundsXYXYMm: [9370, 3630, 9650, 3770],
+    lengthMm: 280, stockShortfallMm: 20, overhangMm: 20, openingTransferRequired: false,
+  })
+  assert.ok(trial.flangeAndBedSpacingOnly)
   close(trial.soffitMarginMm, 20.9)
   close(trial.galleryBearingAfterLossMm, 75)
   assert.deepEqual(trial.seam.map(l => l.originId).sort(),
     ['floor/closure-87', 'floor/closure-88', 'floor/closure-89', 'internal-wall/bed3-L-north'])
   const endpoints = [...trial.door.ends, ...trial.transverse.ends]
-  assert.deepEqual(endpoints.map(e => e.atXYMm), [[9285, 2550], [9285, 3850], [9500, 3700], [11075, 3700]])
+  assert.deepEqual(endpoints.map(e => e.atXYMm), [[9285, 2550], [9285, 3850], [9510, 3700], [11075, 3700]])
   const oldKg = (1.6 + 2.3616) * 73.1
   const newKg = 1.6 * 23.1 + 2.3116 * 73.1 + (.14 * 1.6 + 2.2916 * .2546) * .02 * 7850
   close(trial.audit.source.permanentKn - g.audit.source.permanentKn, (newKg - oldKg) * .00981)
   close(trial.audit.source.variableKn, g.audit.source.variableKn)
   assert.ok(trial.audit.maximumAbsoluteResidualKnOrKnm < 1e-9)
-  const expected = [[10.09635689, 1.02458601], [15.25224565, 1.61218417], [25.46580381, 5.07608426], [44.94113544, 9.18627558]]
+  const nominal = compareSplitHeads(split, { ...splitHeadTrial, excludeDoorProjection: false })
+  assert.deepEqual(nominal.westBed.boundsXYXYMm, [9350, 3630, 9650, 3770])
+  assert.equal(nominal.westBed.openingTransferRequired, true)
+  assert.equal(nominal.westBed.stockShortfallMm, 0)
+  close(nominal.seatGapMm, 10)
+  close(nominal.transverse.ends[0].permanentKn, 25.46580381)
+  close(nominal.transverse.ends[0].variableKn, 5.07608426)
+  const expected = [[10.09635689, 1.02458601], [15.25224565, 1.61218417], [25.62852460, 5.10851930], [44.77841465, 9.15384053]]
   endpoints.forEach((e, i) => {
     close(e.permanentKn, expected[i][0])
     close(e.variableKn, expected[i][1])
@@ -196,10 +208,10 @@ test('independent split seats preserve the openings and reroute both held tails 
   const thicker = change({ plateMm: 30 })
   close(thicker.platedEdgeReserveMm, 1.24853096)
   close(thicker.soffitMarginMm, 10.9)
-  close(thicker.transverse.ends[1].permanentKn, 45.23091219)
+  close(thicker.transverse.ends[1].permanentKn, 45.06717208)
   assert.ok(change({ plateMm: 45 }).soffitMarginMm < 0)
-  assert.equal(change({ settingEachMm: 5 }).seatFit, false)
-  assert.equal(change({ seatWidthMm: 120 }).seatFit, false)
+  assert.equal(change({ settingEachMm: 5 }).flangeAndBedSpacingOnly, false)
+  assert.equal(change({ seatWidthMm: 120 }).flangeAndBedSpacingOnly, false)
   assert.throws(() => change({ plateMm: NaN }), /Positive/)
   assert.throws(() => compareSplitHeads({ ...split, beams: split.beams.filter(b => b.id !== 'service-spine-bridge') }, splitHeadTrial), /Missing door/)
   const altered = await c.steelPrecastCase({ ...q.comparison, settings: { ...settings, imposedLoadKnM2: settings.imposedLoadKnM2 + 1 } })

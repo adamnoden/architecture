@@ -4,7 +4,7 @@ import { transverseCapErection } from '../../../compiler/reference-house/current
 import { auditWholeFloorGravity, type GravityOrigin, type GravityCut, type GravityCouple } from '../../../compiler/reference-house/current-design/whole-floor-gravity-kernel.js'
 
 // Single unselected detail, dimensions in mm. See split-cap-receivers.md.
-export const splitHeadTrial = { plateMm: 20, steelKgM3: 7850, seatWidthMm: 110, settingEachMm: 4 }
+export const splitHeadTrial = { plateMm: 20, steelKgM3: 7850, seatWidthMm: 110, settingEachMm: 4, excludeDoorProjection: true }
 type XY = readonly [number, number]
 type Load = Pick<GravityCut, 'originId' | 'atXYMm' | 'permanentKn' | 'variableKn'>
 const lintel = 'service-spine-bridge', cap = 'plant-intermediate-bridge'
@@ -30,10 +30,24 @@ export function compareSplitHeads(r: ReturnType<typeof calculateSteelPrecast>, v
   const [archW, archE] = t.geometry.archXMm, y = t.geometry.axisYMm
   const axis = west + v.seatWidthMm / 2, gap = cut - axis - ub.widthMm / 2
   const seat = s.padstoneLengthMm, a = south + seat / 2, b = north - seat / 2
-  const [c, d] = t.geometry.bridgeReactionCentresXMm
+  const [nominalC, d] = t.geometry.bridgeReactionCentresXMm
+  const [coreS, coreN] = t.geometry.sourceCoreYMm
+  // Ground-wall holes are plan exclusions. Do not infer spandrel action or
+  // a physical void at the seat elevation from their XY intersection.
+  const projectedDepth = Math.max(0, Math.min(coreN, doorN) - Math.max(coreS, doorS))
+  const nominalWest = nominalC - seat / 2, nominalEast = nominalC + seat / 2
+  const projectedWidth = Math.max(0, Math.min(nominalEast, east) - Math.max(nominalWest, west))
+  const projectionMm2 = projectedDepth * projectedWidth
+  const bearingStart = v.excludeDoorProjection && projectionMm2 > 0 ? east : nominalWest
+  const c = (bearingStart + nominalEast) / 2
+  const westBed = {
+    nominalProjectionMm2: projectionMm2, boundsXYXYMm: [bearingStart, coreS, nominalEast, coreN],
+    lengthMm: nominalEast - bearingStart, stockShortfallMm: bearingStart - nominalWest,
+    overhangMm: bearingStart - cut, openingTransferRequired: bearingStart < east && projectionMm2 > 0,
+  }
   const plateS = y - uc.widthMm / 2, plateN = y + uc.widthMm / 2
   if (!t.geometry.finitePierGeometryScreen || a + seat / 2 > doorS || b - seat / 2 < doorN
-    || c + seat / 2 > archW || d - seat / 2 < archE || plateS < south || plateN > north
+    || nominalWest !== cut || bearingStart >= nominalEast || nominalEast > archW || d - seat / 2 < archE || plateS < south || plateN > north
     || axis >= start || start >= cut || cut >= east || east >= archW) throw Error('Unsupported pier or opening geometry')
   const cuts = g.terminalCuts.filter(o => !oldSeats.has(o.receiverId) && !oldSteel.has(o.originId)
     && !o.receiverId.startsWith(overlap) && !o.receiverId.startsWith('plant-intermediate-cap-tail/'))
@@ -100,7 +114,7 @@ export function compareSplitHeads(r: ReturnType<typeof calculateSteelPrecast>, v
         e.permanentKn += gg[i]
         e.variableKn += qq[i]
         cuts.push({ originId: l.originId, receiverId: 'trial/' + id + '/' + i, atXYMm: e.atXYMm,
-          permanentKn: gg[i], variableKn: qq[i], status: 'unlocated-cut', openingTransferRequired: false })
+          permanentKn: gg[i], variableKn: qq[i], status: 'unlocated-cut', openingTransferRequired: id === cap && i === 0 && westBed.openingTransferRequired })
       })
     }
     return { ends, free }
@@ -123,8 +137,10 @@ export function compareSplitHeads(r: ReturnType<typeof calculateSteelPrecast>, v
     const right = Math.min(east, gallery.rect[2] + position.shiftMm)
     return Math.max(0, right - left)
   })
-  return { axis, gap, seatGapMm: cut - west - v.seatWidthMm,
-    seatFit: ub.widthMm + 2 * v.settingEachMm <= v.seatWidthMm && cut - west - v.seatWidthMm > 2 * v.settingEachMm,
+  return { axis, gap, westBed, clearanceReserveMm: gap - s.layout.steelSideClearanceMm,
+    seatGapMm: bearingStart - west - v.seatWidthMm,
+    flangeAndBedSpacingOnly: ub.widthMm + 2 * v.settingEachMm <= v.seatWidthMm
+      && Math.min(cut, bearingStart) - west - v.seatWidthMm > 2 * v.settingEachMm && gap > 2 * v.settingEachMm,
     galleryBearingAfterLossMm: Math.min(...lengths),
     trimOnlyRemainingMm: archW - (service.a[0] + service.section.widthMm / 2 + s.layout.steelSideClearanceMm),
     soffitMarginMm: r.section.topBearingSteelTopMm - v.plateMm - Math.max(ub.depthMm, uc.depthMm) - s.soffitReserveMm - s.groundCeilingMm,
