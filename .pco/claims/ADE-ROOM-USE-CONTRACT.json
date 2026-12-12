@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-CONTRACT",
-  "generation": 2,
+  "generation": 3,
   "state": "claimed",
-  "leaseId": "e8d13c95-3a24-40a2-99d2-72e0a1051eb3",
+  "leaseId": "19bd38bf-fa4d-41ef-91ca-71646807396a",
   "holder": {
     "kind": "chatgpt",
-    "label": "Operation Zerg Rush Captain F"
+    "label": "Wick directed Study contract recovery 20261212"
   },
-  "claimedAt": "2026-12-12T18:23:30.804Z",
-  "heartbeatAt": "2026-12-12T18:23:30.804Z",
-  "expiresAt": "2026-12-12T21:23:30.804Z",
+  "claimedAt": "2026-12-12T21:40:51.080Z",
+  "heartbeatAt": "2026-12-12T21:40:51.080Z",
+  "expiresAt": "2026-12-13T00:35:51.080Z",
   "checkpoint": {
-    "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed intent and typed admission test",
-    "next": "Recover and verify exact source on registered base 510f812e"
+    "evidence": "Exact typed intent and tests from frozen 477848c, blobs 26298361/276c4c6e, match historical Work source. Native manual-ready on 7dcda6d.",
+    "next": "Independently check the accepted nominal plan and typed JSON boundaries; send exact evidence to sole combined Study writer; no direct feature branch writes."
   },
-  "branch": "work/zerg-study-public-20261212",
+  "branch": "work/wick-study-ui-closed-recovery-20261212",
+  "note": "Owner-directed CONTRACT only for the single closed Study-to-dry-reading-room operation. Design, CCR, UI, draft, VERIFY and public deployment separately owned.",
   "predecessor": {
-    "leaseId": "806a9885-3960-4f5f-a826-419d1613624a",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "e8d13c95-3a24-40a2-99d2-72e0a1051eb3",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed intent and typed admission test",
+      "next": "Recover and verify exact source on registered base 510f812e"
     }
   },
   "recoverySource": {
-    "leaseId": "806a9885-3960-4f5f-a826-419d1613624a",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "e8d13c95-3a24-40a2-99d2-72e0a1051eb3",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed intent and typed admission test",
+      "next": "Recover and verify exact source on registered base 510f812e"
     }
   }
 }
