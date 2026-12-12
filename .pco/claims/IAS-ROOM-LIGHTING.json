@@ -9,8 +9,8 @@
     "label": "Zerg Rush G Study high transfer"
   },
   "claimedAt": "2026-12-12T13:40:16.272Z",
-  "heartbeatAt": "2026-12-12T16:12:27.061Z",
-  "expiresAt": "2026-12-12T16:57:27.061Z",
+  "heartbeatAt": "2026-12-12T16:22:53.366Z",
+  "expiresAt": "2026-12-12T17:07:53.366Z",
   "branch": "work/zerg-study-high-transfer-20261212",
   "predecessor": {
     "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
@@ -36,8 +36,8 @@
   },
   "pr": 1760,
   "checkpoint": {
-    "evidence": "PR 1760 head 5487c1dde068155a8056c88ec7b977e54380d193 base 63e46ce5. Stop-first correction; live SW200 upper transfer through first contact, retained socket rejects. Tests 13/13, typecheck, integrity, audit zero. Independent review comment 7653048073 plus Validate48982738804 including preflight and PLT proof passed.",
-    "next": "Commander decision and fresh preflight after main advances. Preserve #1750 unadmitted. Unadmitted G2-G5 remote branches in comments7653243083,7654801198,7655252182. Latest taller box child 4252523ba25d73d434baef6473b6f83fc224a575 rejects crossed socket and fixed depth. 12/12, tsc, integrity clean.",
-    "blocker": "No complete replacement, handling or installation acceptance."
+    "evidence": "Draft #1760 5487c1dde068155a8056c88ec7b977e54380d193 treed3ce0e511b1012d4cf6aa6a2a3d854cc5aa3dc68. 13/13, book7653048073. Unadmitted G2/G3 4585832b830eb4d504e62065152eb259fe82c7e4 G4 422e2408dc194a4baef1f5ec7646e2c8f1688912 G5 4252523ba25d73d434baef6473b6f83fc224a575 comments7653243083,7654801198,7655252182.",
+    "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
+    "blocker": "Green Validate48982738804 now stale. No complete accessible replacement."
   }
 }
