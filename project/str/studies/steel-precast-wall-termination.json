@@ -2,8 +2,8 @@
   "schema": "str-upper-wall-termination-witness/1",
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "419ba149a987df8d113b6c3053e162c546be97cd823225b725adccc861fa5bde",
-    "caseDigest": "d12ac2d92a6db579bbbcf53fe01ea718df4f9949f74b0482cdc8648b7c0b2730",
+    "bindingDigest": "a176d1fa716138c12f46a62be835aad0a925e5543d464fe8fe9a10fac4a52df8",
+    "caseDigest": "07b678e53e151be95f628e5f1868a81b977892bc73204c03c868adb38da3d951",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
