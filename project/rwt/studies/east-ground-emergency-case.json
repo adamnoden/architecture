@@ -1,0 +1,26 @@
+{
+  "schema": "rwt-east-ground-emergency-study/1",
+  "observationSource": {
+    "commit": "5963635c67b03eb09a7df5dab0ee0041b12d8f40",
+    "inputBlob": "ea9ce68ca56487e286517e01c9dc6e90f4e77d1f",
+    "methodBlob": "b3647bc9bcd3d3d5982aecd41112fe87922cb106"
+  },
+  "highChannel": {
+    "planMm": [17400, 6125, 1500, 600],
+    "fallDenominator": 50,
+    "maximumFarWaterZMm": -1640
+  },
+  "highOpenBasin": {
+    "planMm": [18900, 6000, 1200, 850],
+    "rimZMm": -1590,
+    "outletCrestZMm": -1720,
+    "outletClearWidthMm": 600,
+    "maximumDownstreamWaterZMm": -1800
+  },
+  "ordinaryLaneReservationMm": [17400, 7275, 2700, 400],
+  "drySideBenchReservationMm": [17500, 5450, 1350, 650],
+  "combinedPlanAllowanceMm": 10,
+  "normalTerminalId": "TRIAL-NORMAL-EAST-GROUND",
+  "emergencyTerminalId": "TRIAL-EMERGENCY-SOUTH-OPEN-GROUND",
+  "actualFirstHarmEvidence": null
+}
