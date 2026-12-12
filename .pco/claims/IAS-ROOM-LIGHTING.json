@@ -9,12 +9,12 @@
     "label": "Zerg Rush G 120 mm Study bay"
   },
   "claimedAt": "2026-12-12T16:28:50.196Z",
-  "heartbeatAt": "2026-12-12T16:28:50.196Z",
-  "expiresAt": "2026-12-12T17:13:50.196Z",
+  "heartbeatAt": "2026-12-12T16:39:04.516Z",
+  "expiresAt": "2026-12-12T17:24:04.516Z",
   "checkpoint": {
-    "evidence": "Main08c7a899aab864fca8f0ab91c821a1ffb9476b4c. Separate new IAS 120 mm local-bay experiment. Independent earlier draft #1760 and child4252523ba25d73d434baef6473b6f83fc224a575 remain preserved.",
-    "next": "Test one 225x150x75 enclosure against deeper bay, full supply, maintenance and support bounds. Return controlling minimum on failure.",
-    "blocker": "No physical equipment, handling or installation accepted."
+    "evidence": "One 120 mm Study bay. Remote head 0c5af399d0b55f2a553e2d1c06ba73d55aaac1e9 tree 837c5e9cc851d7399f11577bd93901703ea2269a base08c7a899. Targeted 5/5, no-emit, integrity and diff pass. Owning result project/ias/study-lighting-deep-bay-result.md. Prior #1760 untouched.",
+    "next": "Independent review then commander decision. No variants. Retain fixed finish and independent lights as control.",
+    "blocker": "Rejected. Retained interface minimum shell 97.35 vs75. Protected straight 91 vs73, separate rests 23 short. No hardware or handling acceptance."
   },
   "branch": "work/zerg-study-120-bay-20261212",
   "predecessor": {
