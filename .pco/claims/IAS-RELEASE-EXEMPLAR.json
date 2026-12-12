@@ -9,12 +9,12 @@
     "label": "Zerg Rush G Study window operation"
   },
   "claimedAt": "2026-12-12T14:45:47.406Z",
-  "heartbeatAt": "2026-12-12T14:45:47.406Z",
-  "expiresAt": "2026-12-12T15:30:47.406Z",
+  "heartbeatAt": "2026-12-12T14:56:27.770Z",
+  "expiresAt": "2026-12-12T15:41:27.770Z",
   "checkpoint": {
-    "evidence": "Reviewed manual local cassette geometry node, no hardware adoption or shared generation. Base 63e46ce5.",
-    "next": "Compare fixed finish with supported five-screw removal and reverse at south/4/0/0.",
-    "blocker": "Current pull throat only 27 of 40 mm. Physical handling and product support unverified."
+    "evidence": "Base 63e46ce5. SW200 south/4/0/0 fixed G1 comparator and guarded dry slide. 27 to 51 clear through fixing comparator; no installed hardware. Six tests pass on first geometry.",
+    "next": "Verify hand sequence, independent hard support and all five driver strokes before review. Preserve untouched historical trial and release plates.",
+    "blocker": "No measured flush tongue handoff, loose retainer capture, verified rear fixing, positive keeper or loaded handling."
   },
   "branch": "work/zerg-study-window-operation-20261212",
   "predecessor": {
