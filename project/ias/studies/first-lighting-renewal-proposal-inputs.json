@@ -1,16 +1,10 @@
 {
-  "schema": "ias-study-lining-bellmouth/5",
+  "schema": "ias-study-lighting-feed/1",
   "units": "mm",
   "wallId": "study-L-north",
   "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
-  "roomMouthClearDiameterMm": 26,
-  "farMouthClearDiameterMm": 14,
-  "liningNormalShellThicknessMm": 1,
-  "liningOpeningRadialAllowanceMm": 1,
-  "minimumAdditionalInstallationRadialReserveMm": 0,
-  "straightLiningLandMm": 2,
+  "installedOffsetMm": 20,
   "protectedTipDiameterMm": 10,
   "protectedTipLengthMm": 20,
-  "liningFaceId": "GROUND/G-STUDY/room-kit/wall/north-door/1/2/0",
-  "frontFixingInsetMm": 25
+  "upperBowAdditionalOffsetMm": 0
 }

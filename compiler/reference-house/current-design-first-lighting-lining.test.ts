@@ -5,13 +5,13 @@ import {cableStudyPose,type StudyCableInstallationDesign} from './current-design
 import {deriveLiningProfile,compareFirstLightingLining,type FirstLightingLiningChoice} from './current-design/assemblies/first-lighting-lining.js'
 import {drawFirstLightingLining} from './current-design/assemblies/first-lighting-lining-view.js'
 const q=JSON.parse(readFileSync('project/ias/studies/lighting-component-references.json','utf8')).circuitDesign.installation as StudyCableInstallationDesign
-const c=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-inputs.json','utf8')) as FirstLightingLiningChoice
+const c=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-inputs.json','utf8')) as Exclude<FirstLightingLiningChoice,{schema:'ias-study-lighting-feed/1'}>
 const normal=JSON.parse(readFileSync('project/ias/studies/first-lighting-lining-normal-inputs.json','utf8')) as Extract<FirstLightingLiningChoice,{schema:'ias-study-lining-bellmouth/2'}>
 // A declared isolated fixture; whole-house applicability comes from the driver.
 const f={way:c.wayId,verticesMm:[[960,3515,2925],[960,3118.5,2925],[1205,3118.5,2925],[1205,3118.5,250],[1115,3118.5,250]],entryMm:[1115,3118.5,250],wallCrossings:[{wallId:c.wallId,centreMm:[960,3247.5,2925],coreNormalRangeMm:[3177.5,3317.5],boreDiameterMm:20}],cable:{diameterMm:6.6,kgKm:155},pathMm:[],lengthMm:0,sourceInterfaceMm:[960,3515,2925],chordErrorMm:0}
 const wall={id:c.wallId,a:[500,3247.5],b:[2000,3247.5],t:194,structuralCore:[3177.5,3317.5]} as never
 const b={electrical:{walls:[wall]}} as never,s={bendRadiusMm:50,settingMm:5,clearanceMm:5},obstacles=[{id:'remote',box:[10000,10000,0,20,20,20]}],raw={pathMm:[[920,3500,2965],[920,3100,2965]],curveErrorMm:.01},hands={necessaryHandAndArmGeometry:true,hands:[{id:'east-seat-fingers',boxMm:[1202,0,0,23,66,20]},{id:'east-seat-palm',boxMm:[1225,0,0,80,80,80]}]}
-const compare=(choice=c,settings=q,fixed=obstacles)=>compareFirstLightingLining(b,f,s,settings,choice,fixed,raw,hands)
+const compare=(choice:FirstLightingLiningChoice=c,settings=q,fixed=obstacles)=>compareFirstLightingLining(b,f,s,settings,choice,fixed,raw,hands)
 test('profile uses the actual full wall and core, with explicit outer body and lining openings',()=>{
  const p=deriveLiningProfile(f,wall,q,c)
  assert.deepEqual(p.fullWallYMm,[3150.5,3344.5]);assert.deepEqual(p.coreYMm,[3177.5,3317.5])

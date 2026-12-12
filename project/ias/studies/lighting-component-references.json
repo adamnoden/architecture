@@ -660,6 +660,12 @@
         "armRadiusMm": 30,
         "lowerPalmSide": "above",
         "lowerBendContactAngleDeg": -45
+      },
+      "installedFeed": {
+        "schema": "ias-study-installed-feed/1",
+        "wayId": "DB-UTILITY/L3/STUDY-LIGHTING",
+        "offsetMm": 20,
+        "upperBowAdditionalOffsetMm": 0
       }
     },
     "spinePitchMm": 0,

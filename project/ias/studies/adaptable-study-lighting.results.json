@@ -3,7 +3,7 @@
   "methodSHA256": {
     "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal.ts": "7d781b081ba40eb0b5bd2bec32b880915c0a112ecb25a6d6b71472fadfb3c9d0",
     "compiler/reference-house/current-design/assemblies/study-lighting-feed-renewal-view.ts": "5a4aa80c64fc022e2fa3ff29e96899e8d1c32fd2b6df16fd9e4244b7e9c59e73",
-    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
+    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "472404dd65404779c7b1bcd38eae50ea096c0e4825678f884cf299be3a5afd74",
     "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
     "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "abb1ed93eeaef7afb34c4fb881a4bec91868c0c0963d286f59ce99a4fad6b676",
     "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "019579278a991716de1faf8100facae6027adcbef4a65c1656af45ede10eb502",

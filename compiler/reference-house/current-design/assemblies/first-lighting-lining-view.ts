@@ -2,6 +2,8 @@ import {cableStudyPose} from './study-cable-installation.js'
 import type {compareFirstLightingLining,FirstLightingLiningChoice} from './first-lighting-lining.js'
 type Result=ReturnType<typeof compareFirstLightingLining>
 export function drawFirstLightingLining(r:Result,f:Parameters<typeof cableStudyPose>[0],R:number,c:FirstLightingLiningChoice){
+ if(c.schema==='ias-study-lighting-feed/1')throw TypeError('IAS_LINING_PROFILE_DOMAIN')
+
  const p=r.profile,full=p.fullWallYMm,axis=p.axisXZMm[0],x=(normal:number)=>52+normal-full[0],y=(radial:number)=>120-radial,fmt=(n:number)=>Number(n.toFixed(3)),pts=(a:readonly (readonly number[])[])=>a.map(p=>p.map(fmt).join(',')).join(' ')
  const polygon=(a:readonly (readonly number[])[],fill:string)=>`<polygon points="${pts(a)}" fill="${fill}" stroke="#111" stroke-width="0.25"/>`
  const dim=(a:number,z:number,yy:number,label:string)=>`<path d="M${fmt(x(a))} ${yy-2}v4m0-2h${fmt(z-a)}m0-2v4" fill="none" stroke="#111" stroke-width="0.2"/><text x="${fmt((x(a)+x(z))/2)}" y="${yy-2}" text-anchor="middle">${label}</text>`
@@ -16,9 +18,9 @@ export function drawFirstLightingLining(r:Result,f:Parameters<typeof cableStudyP
  const budgetNote=c.schema==='ias-study-lining-bellmouth/4'?'<text x="18" y="195" class="note">Radial budget: '+fmt(c.liningOpeningRadialAllowanceMm)+' mm construction + '+fmt(c.minimumAdditionalInstallationRadialReserveMm)+' mm nominated; '+fmt(p.installationBudget!.reserveAfterRequirementMm)+' mm left in unchanged bore.</text>\n':null
  const pose=cableStudyPose(f,0,R,.5),north=[axis,full[1]+12,p.axisXZMm[1]],curve=[north,...pose.pathMm].filter(p=>p[1]!>=full[0]-32&&p[1]!<=full[1]+12&&Math.abs(p[0]!-axis)<=45).map(p=>[x(p[1]!),y(p[0]!-axis)])
  return`<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" data-view-id="IAS-FIRST-LIGHTING-LINING" data-source-digest="${r.designDigest}" role="img" aria-labelledby="title desc">
-<title id="title">Actual first-lighting sleeve and lining comparison</title><desc id="desc">Source-bound1:1 longitudinal section, actual complete wall/core/lining, explicit clear/body/opening profiles and final nominal cable. Geometry comparison only.</desc>
+<title id="title">${f.nominalControl?'Legacy D0 control: ':''}Actual first-lighting sleeve and lining comparison</title><desc id="desc">Source-bound1:1 longitudinal section, actual complete wall/core/lining, explicit clear/body/opening profiles and final nominal cable. Geometry comparison only.</desc>
 <style>text{font-family:Arial,sans-serif;font-size:3.1px;fill:#111}.note{font-size:2.7px}</style>
-<rect width="297" height="210" fill="white"/><text x="18" y="15" style="font-size:4px">First lighting · core sleeve and shaped lining transition</text>
+<rect width="297" height="210" fill="white"/><text x="18" y="15" style="font-size:4px">${f.nominalControl?'Legacy D0 control · not the current installed route':'First lighting · core sleeve and shaped lining transition'}</text>
 <text x="18" y="23" class="note">Unadopted geometry · full wall retained · seal / fire / material / installed acceptance absent</text>
 ${dim(full[0],full[1],43,fmt(full[1]-full[0])+' mm complete wall')}
 ${dim(p.coreYMm[0]!,p.coreYMm[1]!,55,fmt(p.coreYMm[1]!-p.coreYMm[0]!)+' mm actual core')}

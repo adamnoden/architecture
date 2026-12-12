@@ -1,69 +1,56 @@
-import type {compareFirstLightingLining} from './first-lighting-lining.js'
-import type {deriveFirstLightingRenewalOperation} from './first-lighting-renewal-operation.js'
-type Input={profile:ReturnType<typeof compareFirstLightingLining>['profile'];renewalOperation:ReturnType<typeof deriveFirstLightingRenewalOperation>;designDigest:string}
+import type {deriveFirstLightingFeedProposal} from './first-lighting-renewal-operation.js'
+type Result=ReturnType<typeof deriveFirstLightingFeedProposal>
 const esc=(v:unknown)=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;')
 const f=(v:number)=>Number(v.toFixed(3))
-/** All physical geometry comes from the owning lining and renewal results. */
-export function drawStudyFeedCandidate(r:Input){
- const p=r.profile,o=r.renewalOperation,t=o.finiteTipTransit,g=o.faceRelease
- const tx=(x:number,y:number,v:unknown,size=3.1,col='#283638')=>`<text x="${f(x)}" y="${f(y)}" font-size="${size}" fill="${col}">${esc(v)}</text>`
- const line=(x:number,y:number,xx:number,yy:number,col='#53676c',dash='')=>`<path d="M${f(x)} ${f(y)}L${f(xx)} ${f(yy)}" fill="none" stroke="${col}" stroke-width=".3"${dash?` stroke-dasharray="${dash}"`:''}/>`
- const rect=(x:number,y:number,w:number,h:number,fill:string,stroke='#53676c',dash='')=>`<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" fill="${fill}" stroke="${stroke}" stroke-width=".3"${dash?` stroke-dasharray="${dash}"`:''}/>`
- const circle=(x:number,y:number,rad:number,fill:string,stroke='#53676c')=>`<circle cx="${f(x)}" cy="${f(y)}" r="${f(rad)}" fill="${fill}" stroke="${stroke}" stroke-width=".3"/>`
- const poly=(pts:readonly(readonly number[])[],fill:string)=>`<polygon points="${pts.map(v=>v.map(f).join(',')).join(' ')}" fill="${fill}" stroke="#53676c" stroke-width=".25"/>`
- const dim=(a:number,z:number,y:number,label:string)=>line(a,y,z,y)+line(a,y-1.5,a,y+1.5)+line(z,y-1.5,z,y+1.5)+tx((a+z)/2-label.length*.7,y-2,label,2.8)
- const X=(y:number)=>48+y-p.fullWallYMm[0]!,Y=(rad:number)=>102-rad
- let out=tx(15,17,'A replaceable feed needs a lining that can actually come off',6.2)
- out+=tx(15,26,'CANDIDATE · existing top face, normal-only release · protected raw stock first; bare MI seated afterwards',3.3,'#8a5132')
- out+=tx(15,35,`${g.faceId} · Study north feed X ${p.axisXZMm[0]} / Z ${p.axisXZMm[1]} mm`,2.8)
- out+=tx(15,47,'01  Same masonry; shaped lining guide',4.1)
- out+=dim(X(p.fullWallYMm[0]!),X(p.fullWallYMm[1]!),59,`${f(p.fullWallYMm[1]!-p.fullWallYMm[0]!)} mm complete wall`)
- out+=dim(X(p.coreYMm[0]!),X(p.coreYMm[1]!),69,`${f(p.coreYMm[1]!-p.coreYMm[0]!)} mm core / ${p.coreBoreDiameterMm} mm retained bore`)
- for(const side of [-1,1]){
-  for(const piece of p.liningOpenings){const y0=side<0?78:126;out+=poly([[X(piece.fromYMm),y0],[X(piece.toYMm),y0],[X(piece.toYMm),Y(side*piece.requiredOpeningDiameterMm[1]!/2)],[X(piece.fromYMm),Y(side*piece.requiredOpeningDiameterMm[0]!/2)]],'#d6bd9c')}
-  out+=poly([[X(p.coreYMm[0]!),side<0?78:126],[X(p.coreYMm[1]!),side<0?78:126],[X(p.coreYMm[1]!),Y(side*p.coreBoreDiameterMm/2)],[X(p.coreYMm[0]!),Y(side*p.coreBoreDiameterMm/2)]],'#c5ceca')
-  const outer=p.outerPieces!.flatMap(v=>[[X(v.fromYMm),Y(side*v.outerRadiusMm[0])],[X(v.toYMm),Y(side*v.outerRadiusMm[1])]]),inner=p.pieces.flatMap(v=>[[X(v.fromYMm),Y(side*v.clearRadiusMm[0])],[X(v.toYMm),Y(side*v.clearRadiusMm[1])]])
-  out+=poly([...outer,...inner.reverse()],'#687f7e')
- }
- out+=line(16,102,277,102,'#a9865e','2 1')
- const centres=[t.endCentreMm[1]!, (t.startCentreMm[1]!+t.endCentreMm[1]!)/2,t.startCentreMm[1]!]
- for(const [i,c]of centres.entries())out+=rect(X(c-t.lengthMm/2),102-t.diameterMm/2,t.lengthMm,t.diameterMm,i===1?'#d6e4dc':'none','#245f58',i===1?'':'1.5 1')
- out+=line(X(t.startCentreMm[1]!),136,X(t.endCentreMm[1]!),136,'#245f58')+line(X(t.endCentreMm[1]!),136,X(t.endCentreMm[1]!)+3,134,'#245f58')+line(X(t.endCentreMm[1]!),136,X(t.endCentreMm[1]!)+3,138,'#245f58')
- out+=tx(18,145,`${t.diameterMm} × ${t.lengthMm} mm finite tip: Y ${f(t.startCentreMm[1]!)} → ${f(t.endCentreMm[1]!)}; straight translation at roomward work pose.`,2.9)
- out+=tx(18,152,`Approach reserve ${f(t.approachReserveMm)} mm / exit ${f(t.exitReserveMm)} mm / profile radial reserve ${f(t.profileReserveMm)} mm.`,2.9)
- out+=tx(18,159,'Section 1:1 at A3. Envelope is authored; a documented pulling head and fabricated guide remain absent.',2.8)
- out+=tx(298,48,'02  Sequence and limits',4.1)
- const notes=['Isolate, lock and prove dead.','Open the existing local face.','Support retained cables and services.','Disconnect and cut spent MI for scrap.','Feed protected new raw stock straight.','Remove tip at accessible dry work end.','Then seat the bare cable through bends.','Remake matched ends; restore and test.']
- notes.forEach((n,i)=>out+=tx(298,59+i*8,`${i+1}. ${n}`,2.9))
- out+=tx(298,131,'Tip stage → bare seating: transfer NOT PROVED.',2.8,'#973f31')
- out+=tx(298,139,'No proof of progressive forming between stages.',2.8)
- out+=tx(298,147,'Tip force / moisture protection: unqualified.',2.8)
- out+=tx(298,155,'Guide joints / boundary seals: unqualified.',2.8)
- out+=line(15,166,405,166)
- out+=tx(15,177,'03  Existing lift traps the face',4.1)+tx(218,177,'04  Same face; local normal-release proposal',4.1)
- const box=g.faceBoxXZMm,scale=.23,fx=(x:number)=>23+(x-box[0]!)*scale,fz=(z:number)=>239-(z-box[1]!)*scale,faceW=(box[2]!-box[0]!)*scale,faceH=(box[3]!-box[1]!)*scale
- out+=rect(fx(box[0]!),fz(box[3]!),faceW,faceH,'#d6bd9c')+rect(fx(box[0]!),fz(box[3]!+g.baseline.liftMm),faceW,faceH,'none','#a44b3a','1.5 1')
- for(const h of g.holes){out+=circle(fx(h.centreXZMm[0]!),fz(h.centreXZMm[1]!),h.bodyRadiusMm*scale,'#687f7e')+circle(fx(h.centreXZMm[0]!),fz(h.centreXZMm[1]!+g.baseline.liftMm),h.apertureDiameterMm/2*scale,'none','#a44b3a')}
- out+=circle(fx(g.socketGuide.centreMm[0]!),fz(g.socketGuide.centreMm[2]!),g.socketGuide.outerDiameterMm/2*scale,'#687f7e')
- out+=tx(132,190,`Lift ${g.baseline.liftMm} mm; then draw ${g.baseline.drawMm} mm.`,3)
- g.baseline.checks.forEach((c,i)=>out+=tx(132,199+i*8,`${c.id}: ${f(c.reserveMm)} mm nominal`,2.8,'#973f31'))
- out+=tx(23,250,`Existing face ${f(box[2]!-box[0]!)} × ${f(box[3]!-box[1]!)} × ${g.movingFaceThicknessMm} mm.`,2.9)
- out+=tx(23,258,'Red: proposed movement of the existing hung face; clashes retained.',2.8)
- const draw=g.proposal.drawMm,n0=g.skinYMm[0]!,n1=g.skinYMm[1]!,NX=(v:number)=>280+(v-n0),nz=209,light=g.holes.find(h=>h.id==='lighting')!
- for(const shift of [0,-draw]){out+=rect(NX(n0+shift),nz-22,n1-n0,22-light.apertureDiameterMm/2,shift===0?'#d6bd9c':'none','#53676c',shift===0?'':'1 1')+rect(NX(n0+shift),nz+light.apertureDiameterMm/2,n1-n0,22-light.apertureDiameterMm/2,shift===0?'#d6bd9c':'none','#53676c',shift===0?'':'1 1')}
- out+=rect(NX(p.fullWallYMm[0]!),nz-light.bodyRadiusMm,p.coreYMm[0]!-p.fullWallYMm[0]!,light.bodyRadiusMm*2,'none','#245f58','1 1')+line(NX(n0),237,NX(n0-draw),237,'#245f58')
- out+=dim(NX(n0-draw),NX(n0),246,`${draw} mm normal draw / zero lift`)
- out+=tx(313,190,`${f(light.apertureDiameterMm)} mm cylindrical opening`,2.9)
- out+=tx(313,198,`through full ${g.movingFaceThicknessMm} mm moving face.`,2.9)
- out+=tx(313,210,'Existing stopped joints remain visible.',2.8)
- out+=tx(313,218,'Accessible ordinary screw heads replace',2.8)+tx(313,225,'the local lift retention; no new hatch.',2.8)
- const miniature=.12,mx=(x:number)=>345+(x-box[0]!)*miniature,mz=(z:number)=>256-(z-box[1]!)*miniature
- out+=rect(mx(box[0]!),mz(box[3]!),faceW/scale*miniature,faceH/scale*miniature,'#d6bd9c')
- for(const h of g.holes)out+=circle(mx(h.centreXZMm[0]!),mz(h.centreXZMm[1]!),h.apertureDiameterMm/2*miniature,'#fffdf7')
- for(const q of g.proposal.fixingPointsXZMm)out+=circle(mx(q[0]!),mz(q[1]!),.55,'#687f7e')
- out+=tx(313,264,'Visible heads; fixed finish would hide this access.',2.6)
- out+=tx(218,258,'Local aperture checks only; full scene sweep / fixing / handling unqualified.',2.8)
- out+=line(15,267,405,267)+tx(15,278,`Geometry candidate: ${o.necessaryGeometry?'necessary checks pass':'REJECTED'} · no electrical / supplied hardware / owner aesthetic acceptance`,3.1,'#8a5132')
- out+=tx(15,288,`Source ${r.designDigest} · preserve the intact-termination rejection as a separate control`,2.6)
- return `<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" data-source-digest="${r.designDigest}" role="img" aria-labelledby="title desc"><title id="title">Study lighting feed raw-stock renewal candidate</title><desc id="desc">Same-source shaped sleeve, complete finite tip translation and existing-face release comparison; geometric candidate only.</desc><style>text{font-family:Arial,sans-serif}</style><rect width="420" height="297" fill="#fffdf7"/>${out}</svg>\n`
+/** Presentation only: all physical dimensions and paths come from the owning check. */
+export function drawStudyFeedCandidate(r:Result){
+ const p=r.ordinaryProfile,t=r.finiteTipTransit,s=r.selectedInstalled
+ const tx=(x:number,y:number,v:unknown,size=3.1,col='#263a3b')=>`<text x="${f(x)}" y="${f(y)}" font-size="${size}" fill="${col}">${esc(v)}</text>`
+ const line=(x:number,y:number,xx:number,yy:number,col='#52696b',dash='')=>`<path d="M${f(x)} ${f(y)}L${f(xx)} ${f(yy)}" fill="none" stroke="${col}" stroke-width=".3"${dash?` stroke-dasharray="${dash}"`:''}/>`
+ const rect=(x:number,y:number,w:number,h:number,fill:string,col='#52696b',dash='')=>`<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" fill="${fill}" stroke="${col}" stroke-width=".3"${dash?` stroke-dasharray="${dash}"`:''}/>`
+ const dim=(a:number,z:number,y:number,label:string)=>line(a,y,z,y)+line(a,y-1.5,a,y+1.5)+line(z,y-1.5,z,y+1.5)+tx((a+z)/2-label.length*.65,y-2,label,2.8)
+ const X=(y:number)=>48+y-p.fullWallYMm[0]!,cy=99
+ let out=tx(15,18,'Replace the feed; leave the room lining in place',6.4)
+ out+=tx(15,27,'PRE-SITE CHOICE · ordinary straight sleeve · upper cable bow above the closed service station',3.5)
+ out+=tx(15,36,'Two necessary geometric stages are checked. Transfer, pulling hardware and electrical qualification remain unproved.',3,'#9a4933')
+ out+=tx(15,49,'01  Feed protected raw stock through the accessible mouth',4.1)
+ out+=dim(X(p.fullWallYMm[0]!),X(p.fullWallYMm[1]!),61,`${f(p.fullWallYMm[1]!-p.fullWallYMm[0]!)} mm complete wall`)
+ out+=dim(X(p.coreYMm[0]!),X(p.coreYMm[1]!),71,`${f(p.coreYMm[1]!-p.coreYMm[0]!)} mm masonry core / ${p.boreDiameterMm} mm bore`)
+ for(const [a,z,fill,opening]of [[p.fullWallYMm[0]!,p.coreYMm[0]!,'#d8be9c',p.mouthMm],[p.coreYMm[0]!,p.coreYMm[1]!,'#c5cfcb',p.boreDiameterMm],[p.coreYMm[1]!,p.fullWallYMm[1]!,'#d8be9c',p.mouthMm]]as const){out+=rect(X(a),80,z-a,cy-opening/2-80,fill)+rect(X(a),cy+opening/2,z-a,121-cy-opening/2,fill)}
+ for(const sign of [-1,1])out+=rect(X(p.coreYMm[0]!),cy+(sign<0?-p.sleeveODMm/2:p.clearIDMm/2),p.coreYMm[1]!-p.coreYMm[0]!,(p.sleeveODMm-p.clearIDMm)/2,'#65817e')
+ out+=line(16,cy,278,cy,'#738c86','2 1')
+ const ys=[t.endCentreMm[1]!, (t.startCentreMm[1]!+t.endCentreMm[1]!)/2,t.startCentreMm[1]!]
+ for(const [i,y]of ys.entries())out+=rect(X(y-t.lengthMm/2),cy-t.diameterMm/2,t.lengthMm,t.diameterMm,i===1?'#d6e5df':'none','#2d6e60',i===1?'':'1.5 1')
+ out+=line(X(t.startCentreMm[1]!),132,X(t.endCentreMm[1]!),132,'#2d6e60')+line(X(t.endCentreMm[1]!),132,X(t.endCentreMm[1]!)+3,130,'#2d6e60')+line(X(t.endCentreMm[1]!),132,X(t.endCentreMm[1]!)+3,134,'#2d6e60')
+ out+=tx(18,143,`${t.diameterMm} × ${t.lengthMm} mm finite protected-tip envelope: Y ${f(t.startCentreMm[1]!)} → ${f(t.endCentreMm[1]!)}.`,2.9)
+ out+=tx(18,151,`${p.sleeveODMm} sleeve body / ${p.clearIDMm} clear bore / ${p.mouthMm} clear mouth (mm); radial tip reserve ${f(t.profileReserveMm)} mm.`,2.9)
+ out+=tx(18,159,'Nominal section 1:1 at A3. Both lining faces stay installed; no new flare, hatch or screw heads.',2.8)
+ out+=tx(18,169,'Feed-stage → receiving-stage transfer is NOT PROVED.',3.4,'#9a4933')
+ out+=tx(18,177,'Remove the temporary tip at an accessible dry work end before forming the final bends.',2.9)
+ out+=tx(18,185,'No claim that the protected tip follows a finished bend or passes a sealed MI pot.',2.9)
+ out+=line(15,194,279,194)
+ out+=tx(18,204,'Rejected controls remain evidence',3.8)
+ out+=tx(18,213,'Intact pot / gland / locknut cannot pass the controlling mouth.',2.9)
+ out+=tx(18,221,'Whole-height cable offsets conflict with the closed station.',2.9)
+ out+=tx(18,229,'Removing the top face meets retained sleeves and formed wires.',2.9)
+ out+=tx(18,237,`New installed route/order +${f(r.quantities.installedLengthDeltaMm)} mm; both end allowances retained.`,2.8)
+ out+=tx(294,49,'02  Installed receiving geometry',4.1)
+ const high=Math.max(...s.localPathMm.map(v=>v[2]!)),entryY=s.entryMm[1]!,NY=(y:number)=>329+y-entryY,NZ=(z:number)=>57+(high-z)*.047
+ const visible=s.localPathMm.filter(v=>v[1]!<=entryY+62)
+ out+=line(NY(entryY),NZ(high),NY(entryY),NZ(s.entryMm[2]!),'#99a7a2','1.5 1')
+ out+=line(286,NZ(s.stationTopZMm),400,NZ(s.stationTopZMm),'#99a7a2','1.5 1')
+ out+=`<polyline points="${visible.map(v=>[NY(v[1]!),NZ(v[2]!)].map(f).join(',')).join(' ')}" fill="none" stroke="#2d6e60" stroke-width=".9"/>`
+ out+=tx(286,NZ(s.stationTopZMm)+6,`Closed station top +${f(s.stationTopZMm)} mm`,2.6)
+ out+=tx(286,NZ(s.upperBowBottomZMm)-4,`Bow ends +${f(s.upperBowBottomZMm)} mm`,2.6)
+ out+=tx(294,198,`Upper offset ${s.offsetMm} mm; fixed entry [${s.entryMm.map(f).join(', ')}].`,2.65)
+ out+=tx(294,206,`Upper bow +${f(s.upperBowBottomZMm)}..${f(s.upperBowTopZMm)} mm.`,2.8)
+ out+=tx(294,214,`Closed-station reserve ${f(s.minimumClosedReserveMm)} mm.`,2.8)
+ out+=tx(294,222,`Finished-socket reserve ${f(s.minimumSocketReserveMm)} mm.`,2.8)
+ out+=tx(294,230,`Straight-wall reserve ${f(s.wallReserveMm)} mm.`,2.8)
+ out+=tx(294,238,'Normal-depth diagram: horizontal 1:1 / vertical 1:21.28.',2.6)
+ out+=line(15,245,405,245)+tx(15,255,'Renewal sequence · proposed, with the unproved transition kept visible',4)
+ const steps=[['1  Isolate','Lock/prove dead; disconnect labelled ends and counterhold glands.'],['2  Retire','Cut supported spent MI for scrap; leave the top lining face installed.'],['3  Feed','Pass protected raw stock through the ordinary accessible sleeve.'],['4  Form and restore','Remove the tip; form the upper bow; remake seals, restore bonds and test.']]
+ steps.forEach((v,i)=>out+=tx(15+(i>1?205:0),265+(i%2)*8,v[0],2.9)+tx(53+(i>1?205:0),265+(i%2)*8,v[1],2.55))
+ out+=tx(15,288,`Geometry comparison only · no supplied-tip, physical, electrical or owner appearance acceptance · ${r.designDigest.slice(0,20)}`,2.7)
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" data-source-digest="${r.designDigest}" role="img" aria-labelledby="title desc"><title id="title">Study lighting feed with retained lining and ordinary sleeve</title><desc id="desc">Dimensioned straight sleeve, finite raw-tip stage and upper-only installed cable bow; stage transfer unproved.</desc><style>text{font-family:Arial,sans-serif}</style><rect width="420" height="297" fill="#fffdf7"/>${out}</svg>\n`
 }

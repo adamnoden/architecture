@@ -6,8 +6,9 @@ import type {LightingBasis} from './study-lighting.js'
 import type {deriveLightingCornerDetail} from './study-lighting-corner.js'
 type P=readonly number[]
 type H=ReturnType<typeof deriveLightingCornerDetail>['localHomeRunComparison']
-type Feeder={way:string;verticesMm:readonly P[];pathMm:readonly P[];lengthMm:number;entryMm:P;sourceInterfaceMm:P;chordErrorMm:number;cable:{diameterMm:number;kgKm:number};wallCrossings:readonly{wallId:string;centreMm:P;boreDiameterMm:number;coreNormalRangeMm:P}[]}
+type Feeder={nominalControl?:{pathMm:readonly P[];lengthMm:number;chordErrorMm:number};way:string;verticesMm:readonly P[];pathMm:readonly P[];lengthMm:number;entryMm:P;sourceInterfaceMm:P;chordErrorMm:number;cable:{diameterMm:number;kgKm:number};wallCrossings:readonly{wallId:string;centreMm:P;boreDiameterMm:number;coreNormalRangeMm:P}[]}
 export interface StudyCableInstallationDesign{
+ readonly installedFeed?:StudyInstalledFeedDesign
  readonly schema:'ias-study-cable-installation/2';readonly roomwardMm:number;readonly phaseStepMm:number;readonly spatialStepMm:number;readonly rawCuEndLiftMm:number;readonly rawCuWorkOffsetXMm:number
  readonly coilRadiusMm:number;readonly coilPitchMm:number;readonly coilTurns:number;readonly coilFootprintMm:number;readonly coilStackMm:number
  readonly sleeveOuterMm:number;readonly sleeveWallMm:number;readonly mouthClearMm:number;readonly capOuterMm:number;readonly capLengthMm:number;readonly guideEccentricityMm:number;readonly guideRadialClearanceMm:number
@@ -67,6 +68,21 @@ export function cableStudyPose(f:Feeder,offsetMm:number,finalRadiusMm:number,ste
  line(path,[x-B,y,entry],f.entryMm,stepMm)
  // Circular sagitta <= ds²/(8R); Hermite second derivative <=6D/H².
  return{bow,pathMm:path,errorMm:stepMm**2/(8*R)+6*offsetMm/H**2*stepMm**2/8}
+}
+export interface StudyInstalledFeedDesign{readonly schema:'ias-study-installed-feed/1';readonly wayId:string;readonly offsetMm:number;readonly upperBowAdditionalOffsetMm:number}
+/** One joined path and analytic takeoff for both the current circuit and saved proposal. */
+export function deriveStudyInstalledFeed(f:Feeder,choice:StudyInstalledFeedDesign,stationTopZMm:number,R:number,step:number,settingMm:number,clearanceMm:number){
+ if(!choice||choice.schema!=='ias-study-installed-feed/1'||Object.keys(choice).sort().join('|')!=='offsetMm|schema|upperBowAdditionalOffsetMm|wayId'||choice.wayId!==f.way||!Number.isFinite(choice.offsetMm)||choice.offsetMm<0||!Number.isFinite(choice.upperBowAdditionalOffsetMm))throw TypeError('IAS_INSTALLED_FEED_CONFIG_DOMAIN')
+ const nominal=f.nominalControl??{pathMm:f.pathMm,lengthMm:f.lengthMm,chordErrorMm:f.chordErrorMm},control={...f,...nominal},floor=stationTopZMm+settingMm+clearanceMm+choice.upperBowAdditionalOffsetMm
+ const unsupported=(code:string)=>({sourceSupported:false as const,diagnostics:[code]})
+ const run=f.verticesMm.at(-2)![0]!-f.entryMm[0]!,top=f.verticesMm.at(-3)![2]!-R
+ if(run<R||floor<f.entryMm[2]!+run||floor>=top)return unsupported('IAS_INSTALLED_FEED_GEOMETRY_DOMAIN')
+ const pose=cableStudyPose(control,choice.offsetMm,R,step,floor)
+ if(pose.bow.status!=='closed'||choice.offsetMm/pose.bow.heightMm!>.2)return unsupported('IAS_INSTALLED_FEED_UPPER_BOW_DOMAIN')
+ const join=pose.pathMm[0]!,matches=nominal.pathMm.slice(1).flatMap((z,i)=>{const a=nominal.pathMm[i]!;if(a[1]===z[1]||(a[1]!-join[1]!)*(z[1]!-join[1]!)>0)return[];const t=(join[1]!-a[1]!)/(z[1]!-a[1]!),p=a.map((v,k)=>v+(z[k]!-v)*t);return dist(p,join)<1e-5?[i]:[]})
+ if(matches.length!==1)return unsupported('IAS_INSTALLED_FEED_UPSTREAM_JOIN_UNSUPPORTED')
+ const upstreamPrefixMm=nominal.pathMm.slice(0,matches[0]!+1),pathMm=[...upstreamPrefixMm,...pose.pathMm],lengthDeltaMm=choice.offsetMm
+ return{sourceSupported:true as const,pathMm,upstreamPrefixMm,pose,upperBowBottomZMm:floor,nominalControl:nominal,lengthMm:nominal.lengthMm+lengthDeltaMm,lengthDeltaMm,chordErrorMm:nominal.chordErrorMm+pose.errorMm,verticesRole:'Nominal construction anchors; actual installed trajectory is pathMm.',installedLocalGeometry:{schema:choice.schema,sourceSupported:true as const,choice,upperBowBottomZMm:floor,offsetMm:choice.offsetMm,pathAuthority:'pathMm' as const}}
 }
 export function staticBodies(h:H,coreY:number,released:readonly number[],carrierReleased:boolean){
  const bodies=h.hardLands.map(v=>({...v}))
@@ -299,7 +315,7 @@ function computeStudyCableInstallation(b:LightingBasis,h:H,feeders:readonly Feed
   crewMode:'Upper platform/worker and low worker are alternative stages; remove the platform before low work. Full bodies retain the raw socket cable, furniture and separate rests. No concurrent-crew or continuous approach pass is claimed.'}
  if(!firstLightingOperation.necessaryLocalDressingGeometry)issues.push('first-lighting-hand-arm-or-crew')
  const offsetFamily=rows.map(r=>({...r,phases:r.phases.map(p=>{const{pathMm,...summary}=p;return summary})}))
- return{schema:'ias-study-cable-installation-result/1',sourceSupported:true as const,designDigest:sha256SemanticFingerprint({q,feeders,basis:b.source,room:b.room,electrical:b.electrical,corner:h,sourceBox,settings:s}),status:issues.length?'NECESSARY_GEOMETRY_REJECTED':'NECESSARY_LOCAL_GEOMETRY_COMPARISON',issues,offsetFamily,rests,floorChecks,restPairs,upperFoot,lowFoot,
+ return{schema:'ias-study-cable-installation-result/1',sourceSupported:true as const,...(q.installedFeed?{currentInstalledFeedSource:q.installedFeed,offsetFamilyAuthority:'Legacy nominal distributed-bow construction control; current installed path and quantity are the source-owned feeder.pathMm/lengthMm and installedLocalGeometry.'}:{}),designDigest:sha256SemanticFingerprint({q,feeders,basis:b.source,room:b.room,electrical:b.electrical,corner:h,sourceBox,settings:s}),status:issues.length?'NECESSARY_GEOMETRY_REJECTED':'NECESSARY_LOCAL_GEOMETRY_COMPARISON',issues,offsetFamily,rests,floorChecks,restPairs,upperFoot,lowFoot,
   firstLightingOperation,rawPoses,rawPairReserveMm,parkedSocketToSeatedLightingReserveMm,doorBoundaryScope:'Adjacent openings are held closed. Raw wall checks retain every gross wall plane including openings; no open doorway exemption or moving-door/handle operation is qualified.',rawPhaseAuthority:'Whole cut length is conserved at the declared all-bores-threaded receiving poses. CU ends are deliberately still raw/raised; slack is not borrowed from a completed CU riser. The supported transfer from these poses into the local D80 family remains a separate unqualified operation; no installed multi-corner pull is credited.',
   handChecks,crew,handAuthority:'Authored palm and finger envelopes; only declared local own-cable contacts are intended. Contact reach is not grip strength or measured human fit. Upper grips are released before the final east-side seating contact.',
   guides,bareGland:{clearRequirementMm:q.glandBareClearRequirementMm,cableDiameterMm:maximumCableDiameterMm,radialReserveMm:bareGlandRadialReserveMm,actualSuppliedClearMm:null,capPassageRequired:false,scope:'Geometric bare-cable fit requirement only. Actual matched gland clearance, alignment and controlled dry preload/protection remain unqualified.'},rawStock,coil:{capacityMm:coilCapacityMm,envelopeOK:coilEnvelopeOK,radiusMm:q.coilRadiusMm,pitchMm:q.coilPitchMm,turns:q.coilTurns},

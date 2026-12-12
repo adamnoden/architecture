@@ -31,7 +31,8 @@ test('whole-choice edits recompute profile, retain raw cut/crew, save/reverse an
  const transaction={schema:'current-engineering-edit/1',units:'mm',base:engineeringBase(state),operation:{kind:'replace-study-lighting-lining-choice',assemblyId:editableStudyLightingLiningId,choice}},edit=applyEngineeringEdit(state,transaction)
  assert.equal(edit.status,'applied');if(edit.status!=='applied')throw Error('Expected applied lining choice')
  const after=await compileEngineeringDocument(edit.state.document),a=before.engineering.studyLightingLining!,z=after.engineering.studyLightingLining!
- assert.equal(z.choice!.roomMouthClearDiameterMm,24)
+ assert.ok(z.choice&&z.choice.schema!=='ias-study-lighting-feed/1')
+ assert.equal(z.choice.roomMouthClearDiameterMm,24)
  assert.equal(z.comparison!.profile.liningOpenings[0]!.requiredOpeningDiameterMm[0],28)
  assert.notEqual(a.comparison!.designDigest,z.comparison!.designDigest)
  assert.notEqual(before.documentIdentity.digest,after.documentIdentity.digest)

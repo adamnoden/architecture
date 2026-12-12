@@ -1,5 +1,6 @@
+import {wholeCutWallSleeveChecks}from './first-lighting-whole-cut.js'
 import {deriveStudyFeedRenewal,type StudyFeedRenewalChoice} from './study-lighting-feed-renewal.js'
-import {deriveStudyCableInstallation,type StudyCableInstallationDesign} from './study-cable-installation.js'
+import {deriveStudyCableInstallation,deriveStudyInstalledFeed,staticBodies,cablePathIndex,type StudyCableInstallationDesign} from './study-cable-installation.js'
 import {sha256SemanticFingerprint} from '../../../core/identity.js'
 import type {LightingBasis} from './study-lighting.js'
 import type {deriveLightingCornerDetail} from './study-lighting-corner.js'
@@ -138,7 +139,7 @@ export function deriveStudyLightingCircuit(b:LightingBasis,h:H,s:StudyCircuitDes
  if(!cu||cu.length!==4||!cu.every(finite)||!e.incoming?.path.length||!e.dryDistribution?.path.length||!e.phaseLoadA||e.phaseLoadA.length!==3||!e.phaseLoadA.every(finite))throw Error('IAS_CIRCUIT_CURRENT_SOURCE_UNAVAILABLE')
  const issues:string[]=[],coreY=h.routes[0]!.sourcePointMm[1]!+h.boxes[0]!.entryAxisCoreDepthRequirementMm
  const box=[h.bayPlanMm[0]!,coreY-s.boxRearMm-s.boxSizeMm[2]!,s.boxBottomMm,s.boxSizeMm[0]!,s.boxSizeMm[2]!,s.boxSizeMm[1]!],right=box[0]!+box[3]!,top=box[2]!+box[5]!,ID=h.conduitInsideDiameterMm
- const feeders=[s.socket,s.lighting].map((way,i)=>{
+ const nominalFeeders=[s.socket,s.lighting].map((way,i)=>{
   const cable=s.cables[way.cable];if(!cable||!Object.values(cable).every(n=>finite(n)&&n>0))throw Error('IAS_CIRCUIT_CABLE_REFERENCE_MISSING')
   const offset=i*s.pitchMm,z=s.highLevelMm+(1-i)*s.pitchMm,y=coreY-59,x=s.riserXMm+(1-i)*s.localRiserPitchMm
   const origin=[cu[0]!+cu[2]!-offset,e.incoming!.path.at(-1)![1]!+offset,1500+offset],entry=[right,y,box[2]!+25+offset*1.25]
@@ -161,6 +162,17 @@ export function deriveStudyLightingCircuit(b:LightingBasis,h:H,s:StudyCircuitDes
   })
   return{...way,phase:s.phase,cable:{reference:way.cable,...cable},...route,insideRadiusMm,requiredInsideRadiusMm,ceilingReserveMm,wallCrossings,sourceInterfaceMm:origin,sourceTerminalCADQualified:false,entryMm:entry,correctedRatingA:cable.exposedRatingA*s.combinedRatingFactor}
  })
+ const configured=s.installation.installedFeed
+ if(configured&&!nominalFeeders.some(f=>f.way===configured.wayId))throw TypeError('IAS_INSTALLED_FEED_REFERENCE_MISSING')
+ const selectedNominal=configured?nominalFeeders.find(f=>f.way===configured.wayId)!:null
+ const installedDerivation=configured&&selectedNominal?(h.issues.length?{sourceSupported:false as const,diagnostics:['IAS_INSTALLED_FEED_UPSTREAM_GEOMETRY_WITHHELD']}:deriveStudyInstalledFeed(selectedNominal,configured,h.finishTopZMm,s.bendRadiusMm,s.installation.spatialStepMm,s.settingMm,s.clearanceMm)):null
+ if(installedDerivation&&!installedDerivation.sourceSupported)issues.push(...installedDerivation.diagnostics)
+ const feeders=nominalFeeders.map(f=>{
+  if(!configured||f.way!==configured.wayId||!installedDerivation)return f
+  if(!installedDerivation.sourceSupported)return{...f,nominalControl:{pathMm:f.pathMm,lengthMm:f.lengthMm,chordErrorMm:f.chordErrorMm},installedLocalGeometry:{schema:configured.schema,sourceSupported:false as const,choice:configured,diagnostics:installedDerivation.diagnostics,pathAuthority:'withheld; pathMm is a rejected nominal diagnostic control' as const}}
+  return{...f,pathMm:installedDerivation.pathMm,lengthMm:installedDerivation.lengthMm,chordErrorMm:installedDerivation.chordErrorMm,nominalControl:installedDerivation.nominalControl,installedLocalGeometry:installedDerivation.installedLocalGeometry}
+ })
+ const installedAssessment=installedDerivation?.sourceSupported&&selectedNominal?(()=>{const p=installedDerivation.pose,idx=cablePathIndex(p.pathMm),bodies=[...staticBodies(h,coreY,[],false),...retainedFixedSolids,...b.electrical.furnitureSolids.map(v=>({id:v.id,box:v.box}))],closedChecks=bodies.map(o=>({id:o.id,reserveMm:idx.box(o.box)-selectedNominal.cable.diameterMm/2-2*s.settingMm-p.errorMm})),wallChecks=wholeCutWallSleeveChecks(installedDerivation.pathMm,selectedNominal,e.walls,s.installation,installedDerivation.chordErrorMm,s.installation.phaseStepMm),minimumClosedReserveMm=Math.min(...closedChecks.map(c=>c.reserveMm)),minimumWallReserveMm=Math.min(...wallChecks.flatMap(c=>c.reserveMm===null?[]:[c.reserveMm]));if(minimumClosedReserveMm<s.clearanceMm)issues.push('installed-feed-closed-body-rejected');if(minimumWallReserveMm<0)issues.push('installed-feed-straight-wall-rejected');return{minimumClosedReserveMm,minimumWallReserveMm,closedChecks,wallChecks,necessaryGeometry:minimumClosedReserveMm>=s.clearanceMm&&minimumWallReserveMm>=0}})():null
  const portPitchMm=Math.max(Math.abs(h.routes[0]!.sourcePointMm[0]!-h.routes[1]!.sourcePointMm[0]!),Math.ceil(s.toolDiameterMm/2+s.gland.locknutCornersMm/2+2*s.settingMm+s.clearanceMm))
  const runs=h.routes.map((r,i)=>{
   const cable=s.cables[i===0?s.socket.cable:s.lighting.cable]!,depth=i===0?59:i===2?43:coreY-r.sourcePointMm[1]!,sourceY=coreY-depth,portX=h.routes[2]!.sourcePointMm[0]!+(2-i)*portPitchMm,dx=r.sourcePointMm[0]!-portX,dy=r.sourcePointMm[1]!-sourceY,delta=Math.hypot(dx,dy),ux=delta?dx/delta:0,uy=delta?dy/delta:0,R=s.bendRadiusMm
@@ -280,6 +292,7 @@ export function deriveStudyLightingCircuit(b:LightingBasis,h:H,s:StudyCircuitDes
   scope:'Conditional complete plug/flex/guide installation envelope. Standard manufacturer-supported workshop cable/plug preparation, not stock-cord shortening. Actual grommet/connector/strain relief, supplied plug/flex and loaded cassette handling remain unqualified.'}
  const phaseAfterA=e.phaseLoadA.map((n,i)=>n+(i===2?s.socket.ratedA+s.lighting.ratedA:0));if(phaseAfterA.some(n=>n>e.nominalAperPhase))issues.push('phase-budget-rejected')
  return{schema:'ias-study-circuit/1',status:issues.length?'DESIGN_REJECTED':'SPECIFIED_DEVELOPMENT',designDigest:sha256SemanticFingerprint({source:b.source,room:b.room,electrical:e,specification:s,fitting,homeRuns:{routes:h.routes,boxes:h.boxes,caseRenewal:h.caseRenewal,carrierDepthMm:h.carrierDepthMm,carrierStripsXZMm:h.carrierStripsXZMm,hardLands:h.hardLands,moduleSweepPlanMm:h.moduleSweepPlanMm,parkedModulePlanMm:h.parkedModulePlanMm}}),source:b.source,
+  installedFeed:{choice:configured??null,derivation:installedDerivation,assessment:installedAssessment,installedQualification:false},
   feedRenewal:deriveStudyFeedRenewal(feeders[1]!,box,e.walls,s),
   installation:deriveStudyCableInstallation(b,h,feeders,box,{...s,retainedFixedSolids},s.installation),
   sourceBinding:{wallPlan:e.walls,consumerStationXYWHMm:cu,incoming:e.incoming,dryDistribution:e.dryDistribution,phaseBeforeA:e.phaseLoadA,phaseAfterA,nominalAperPhase:e.nominalAperPhase,CUCatastrophicWaterExposureQualified:false},

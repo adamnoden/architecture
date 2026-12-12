@@ -10,6 +10,7 @@ type F=Parameters<typeof cableStudyPose>[0]
 type Piece={id:string;fromYMm:number;toYMm:number;clearRadiusMm:readonly[number,number]}
 const dist=(a:P,b:P)=>Math.hypot(...a.map((v,k)=>v-b[k]!))
 export function deriveLiningProfile(f:F,wall:LightingBasis['electrical']['walls'][number],q:StudyCableInstallationDesign,c:FirstLightingLiningChoice){
+ if(c.schema==='ias-study-lighting-feed/1')throw TypeError('IAS_LINING_PROFILE_DOMAIN: ordinary feed uses its owning proposal checker')
  const positive=(v:number)=>Number.isFinite(v)&&v>0
  const normal=c.schema!=='ias-study-lining-bellmouth/1',land='straightLiningLandMm' in c?c.straightLiningLandMm:0,thickness=normal?c.liningNormalShellThicknessMm:c.liningRadialShellThicknessMm
  // Version 4 changes this guide body only. The shared setup still owns the baseline and sibling guide.
@@ -73,6 +74,7 @@ export function deriveLiningProfile(f:F,wall:LightingBasis['electrical']['walls'
   shellVolumeMm3:normal?Math.PI*(outerPieces.reduce((n,p)=>n+integrate(...p.outerRadiusMm,p.toYMm-p.fromYMm),0)-pieces.reduce((n,p)=>n+integrate(...p.clearRadiusMm,p.toYMm-p.fromYMm),0)):pieces.reduce((n,p)=>{const [a,z]=p.clearRadiusMm,t=thickness;return n+Math.PI*(p.toYMm-p.fromYMm)/3*((a+t)**2+(a+t)*(z+t)+(z+t)**2-a*a-a*z-z*z)},0)}
 }
 export function compareFirstLightingLining(b:LightingBasis,f:F,s:{bendRadiusMm:number;settingMm:number;clearanceMm:number},q:StudyCableInstallationDesign,c:FirstLightingLiningChoice,obstacles:readonly{id:string;box:P}[],rawSibling:{pathMm:readonly P[];curveErrorMm:number},existingHands:{necessaryHandAndArmGeometry:boolean;hands:readonly{id:string;boxMm:P}[]}){
+ if(c.schema==='ias-study-lighting-feed/1')throw TypeError('IAS_LINING_PROFILE_DOMAIN: ordinary feed uses its owning proposal checker')
  const point=(p:P,n:number)=>Array.isArray(p)&&p.length===n&&p.every(Number.isFinite)
  if(!Array.isArray(f.verticesMm)||f.verticesMm.length<5||!f.verticesMm.every(p=>point(p,3))||!point(f.entryMm,3)||obstacles.some(o=>!point(o.box,6)||o.box.slice(3).some(v=>v<=0))||!q.hands||![q.hands.lowerFingerSizeMm,q.hands.lowerPalmSizeMm,q.hands.upperFingerSizeMm,q.hands.upperPalmSizeMm].every(p=>point(p,3)&&p.every(v=>v>0))||![q.hands.upperContactBeforeRiserMm,q.firstLighting?.lowerBendContactAngleDeg,q.firstLighting?.armRadiusMm].every(Number.isFinite)||q.firstLighting.armRadiusMm<=0||q.firstLighting.lowerBendContactAngleDeg<=-90||q.firstLighting.lowerBendContactAngleDeg>=0||!point(q.firstLighting.lowOperatorXYMm,2)||!point(q.upperOperatorXYMm,2))throw TypeError('IAS_LINING_ACTUAL_FAMILY_REQUIRED')
  if(![s.bendRadiusMm,s.settingMm,s.clearanceMm,q.roomwardMm,q.phaseStepMm,q.spatialStepMm,q.guideEccentricityMm,q.guideRadialClearanceMm,q.capOuterMm,f.cable.diameterMm,rawSibling.curveErrorMm].every(Number.isFinite)||s.bendRadiusMm<=0||s.settingMm<5||s.clearanceMm<5||q.roomwardMm<0||q.phaseStepMm<.25||q.phaseStepMm>10||q.spatialStepMm<.1||q.spatialStepMm>5||q.guideEccentricityMm<0||q.guideRadialClearanceMm<0||q.capOuterMm<=0||f.cable.diameterMm<=0||rawSibling.curveErrorMm<0||!obstacles.length)throw TypeError('IAS_LINING_COMPARISON_DOMAIN')
