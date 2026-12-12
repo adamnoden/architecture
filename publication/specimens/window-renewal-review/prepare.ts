@@ -69,9 +69,9 @@ function companion(W:number,H:number){header(W,'02','North window / access and r
 
  rect(cx-f.widthMm/2/s,wallY+(f.exteriorFaceQMm-c.operation.drawMm)/s,f.widthMm/s,f.depthMm/s,'projected')
  arrow(cx,wallY+f.exteriorFaceQMm/s-1,cx,wallY+(f.exteriorFaceQMm-c.operation.drawMm)/s+1)
- text(cx+8,wallY-3,`${c.operation.drawMm} outward`,7.5,true);text(cx+8,wallY+2,'No lift / tilt',6.5);text(cx-f.widthMm/2/s,wallY+(f.exteriorFaceQMm-c.operation.drawMm)/s-3,'Projected bare-frame position',6.5);text(cx-f.widthMm/2/s,wallY+f.exteriorFaceQMm/s+12,'Bare-frame envelope',6.5)
+ text(cx+8,wallY-8,`${c.operation.drawMm} outward`,7.5,true);text(cx+8,wallY-3,'No lift / tilt',6.5);text(cx-f.widthMm/2/s,wallY+(f.exteriorFaceQMm-c.operation.drawMm)/s-3,'Projected bare-frame position',6.5);text(cx-f.widthMm/2/s,roomY+5,'Bare-frame envelope',6.5)
  rect(cx-r.plan.toolFieldXYWHMm[2]/2/s,roomY,r.plan.toolFieldXYWHMm[2]/s,a.roomWorkDepthMm/s,'reservation')
- text(cx-32,top+6,`${a.platformWidthMm} × ${a.platformDepthMm} authored reservation`,6.5);text(cx-29,roomY+21,`${r.plan.toolFieldXYWHMm[2]} × ${a.roomWorkDepthMm} room work field`,6.5)
+ text(cx-32,top+6,`${a.platformWidthMm} × ${a.platformDepthMm} authored reservation`,6.5);text(cx-r.plan.toolFieldXYWHMm[2]/2/s+5,roomY+21,`${r.plan.toolFieldXYWHMm[2]} × ${a.roomWorkDepthMm} room work field`,6.5)
  text(16,wallY-3,'Retained wall',6.5)
  const ey=roomY+37;lines(16,ey,['Dashed exterior frame: projected end position only.',`Bare-frame handling envelope ${d.handling.widthMm} × ${d.handling.heightMm} × ${d.handling.depthMm}.`,`Corridor ${a.routeWidthMm} wide × ${a.routeHeightMm} high; no route geometry proved.`],6.5,3.6)
  bar(16,top+17,20,500)
