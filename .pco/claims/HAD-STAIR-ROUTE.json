@@ -9,8 +9,8 @@
     "label": "OVID Zerg E stair west opening"
   },
   "claimedAt": "2026-12-12T13:40:38.435Z",
-  "heartbeatAt": "2026-12-12T13:44:40.157Z",
-  "expiresAt": "2026-12-12T14:29:40.157Z",
+  "heartbeatAt": "2026-12-12T14:15:53.828Z",
+  "expiresAt": "2026-12-12T15:00:53.828Z",
   "branch": "work/zerg-stair-west-20261212",
   "note": "Owner-directed comparison of inward lower sash cleaning clearance at the nominal west stair. Preserve #1748 archive, no global rebind, adoption or lifecycle change.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1759,
   "checkpoint": {
-    "evidence": "PR #1759 exact 6d574e500b885ba2d05922e1dde553857ab63d2e tree 764c66edc3596431278b48c667a1d61cce9229a0. West tilt enters at 4.081 deg. Scoped strict TypeScript, 25 tests and whitespace passed.",
-    "next": "Command to inspect independent review and normal hosted checks, run current preflight and integrate by expected head.",
-    "blocker": "Awaiting hosted validation and review. No sash, roof, guard or structural acceptance."
+    "evidence": "PR #1759 west opening regression 6d574e500b885ba2d05922e1dde553857ab63d2e. 25 tests and focused TS pass. Native, finite joint, ground and publication exact-head checks green.",
+    "next": "Command waits for Full repository health, canonical preflight then integration. No revised roof or aperture selected.",
+    "blocker": "Full repository health pending. No sash substitution or support qualification."
   }
 }
