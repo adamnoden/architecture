@@ -11,6 +11,7 @@ const { cases: [retained, limited, raised, taller], deck, xBack, carton, yStart,
 const n = v => Number(v.toFixed(4)), f = (v,k=1) => v.toFixed(k).replace('-', '−')
 const xml = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const output = (file, data) => {
+  if (/\b(?:undefined|NaN|Infinity)\b/.test(data)) throw Error('Invalid section value in ' + file)
   const url = new URL(file,import.meta.url)
   if (process.argv.includes('--check')) {
     if (readFileSync(url, 'utf8') !== data) throw Error('Stale occupied roof cut ' + file)
@@ -96,7 +97,7 @@ for (const [format,w,h] of [['b5',176,250],['a4',210,297]]) {
       line(X(east),Z(nose),X(east)+4,Z(nose),'fine')
       lead(X(ex),Z(top-45),X(ex)+30,Z(top)-14,['Carton shortfall',f(-raised.cartonReserve)+' mm'])
       lead(X(ridgeInset-550),Z(roof(taller,ridgeInset-550)),X(ridgeInset)-27,44,['Further 350 lift','Ridge +'+f(taller.ridge)],-1)
-      txt(X(ridgeInset)+7,Z(raised.ridge)-1,'+'+f(raised.ridge),'bold')
+      lead(X(ridgeInset),Z(raised.ridge),X(ridgeInset)+18,Z(raised.ridge)-1,['Solid ridge +'+f(raised.ridge)])
       lead(X(850),Z(roof(raised,850,study.normal)),X(850)+5,Z(deck)-13,['Underside','50°  /  +900'])
       txt(X(west),Z(deck)+5,'West   X '+west)
       txt(X(east),Z(deck)+5,'Upper nose   X '+east,'bold','end')
@@ -209,7 +210,7 @@ for (const [format,w,h] of [['b5',176,250],['a4',210,297]]) {
         note(0,'01    Normal N','Roof '+f(water.inward,4)+' + court '+f(water.courtFlow,5)+' = '+f(water.duty,5)+' L/s at 216 mm/h.')
         note(1,'02    Exchange','The old edge misses by '+(near-end)+'. New drips fall '+(primaryQ-near)+' and '+(far-secondaryQ)+' inside the wet end.')
         note(2,'03    Blocked N','The narrow E chamber feed carries '+f(water.service.ground.concentrated.uniformHigh,3)+' L/s on the high lip.')
-        note(3,'04    Long works','At '+f(water.longBackup,5)+' L/s a half-blocked basket outlet loses '+f(-water.long.halfObstructedReserve,2)+' of freeboard.')
+        note(3,'04    Long works','At '+f(water.longBackup,5)+' L/s a half-blocked outlet misses the 20 allowance by '+f(-water.long.halfObstructedReserve,2)+'.')
       }
     }
     push('</svg>')
@@ -220,7 +221,7 @@ for (const [format,w,h] of [['b5',176,250],['a4',210,297]]) {
 const report = [
   '# Occupied roof comparison',
   '',
-  'Permanent access to the loft remains required. All four sections fail as complete options. The limited 25° lift is a non-loft control only.',
+  'A permanent stair to the loft remains required. All four sections fail as complete options. The limited 25° lift is a non-loft control only.',
   '',
   'Lengths in mm. Headroom is measured at the upper nose. The carton and web columns show signed reserve. The web uses the original sole at +' + sole + ' after the adverse setting shift.',
   '',
@@ -232,7 +233,7 @@ const report = [
   '',
   '| Cut | A4 | B5 | What to look for |',
   '|---|---|---|---|',
-  '| West at Y'+yStart+' | [1:30](west-a4.svg) | [1:40](west-b5.svg) | Solid upper field at 50° and +900. The black wedge cuts into the carton. The dashed weather line adds a further 350. The inset shows the landing against the window. |',
+  '| West at Y'+yStart+' | [1:30](west-a4.svg) | [1:40](west-b5.svg) | Solid upper field at 50° and +900. Even the separate '+study.railProjection+' mm rail inset gives '+f(raised.railEdgeClear)+' mm, short of 2000. The black wedge cuts into the carton. The dashed weather line adds a further 350. The inset shows the landing against the window. |',
   '| North at X'+northCourt.x+' | [1:8](north-a4.svg) | [1:10](north-b5.svg) | Limited 25° control. The two thin beds and the sole consume the wallhead allowance. Watch the first corner where a deeper nose runs into the hip. |',
   '| South at X'+f(seam)+' | [1:8](court-a4.svg) | [1:10](court-b5.svg) | Same 25° control at the tray seam. Drips are vertical projections. Dry travel is offset on paper for clarity. The duty arrows show separate conditions. |',
   '',
@@ -241,7 +242,7 @@ const report = [
   '## Consequences',
   '',
   ...alternateHeads.map(h=>'The +'+h.head+' wallhead puts the sole at +'+h.newSole+' with '+f(h.webAfterSetting,3)+' of web, adds '+f(h.additionalKn,2)+' kN of masonry and needs '+f(h.eachRestraintKnPerMPerKpa,4)+' kN/m per signed kPa at **each** restraint. Neither line is qualified.\n'),
-  'The ordinary north route carries a trial duty of '+f(water.duty,5)+' L/s. The full east approach after a lost north route has '+f(water.pairedShort-water.duty,5)+' L/s of reserve under the paired errors, while the concentrated high-lip feed only gives '+f(water.service.ground.concentrated.uniformHigh,5)+' L/s. The separate long renewal duty is '+f(water.longBackup,5)+' L/s. A half-obstructed basket outlet there loses '+f(-water.long.halfObstructedReserve,2)+' of freeboard. Full blockage first spills at '+f(water.service.ground.failedBasket.firstSideOvertopping,2)+'. No discharge route has been proved.',
+  'The ordinary north route carries a trial duty of '+f(water.duty,5)+' L/s. The full east approach after a lost north route has '+f(water.pairedShort-water.duty,5)+' L/s of reserve under the paired errors, while the concentrated high-lip feed only gives '+f(water.service.ground.concentrated.uniformHigh,5)+' L/s. The separate long renewal duty is '+f(water.longBackup,5)+' L/s. A half-obstructed basket outlet misses the 20 mm allowance by '+f(-water.long.halfObstructedReserve,2)+'. Full blockage first spills at '+f(water.service.ground.failedBasket.firstSideOvertopping,2)+'. No discharge route has been proved.',
   '',
   'Read the [structural interpretation](../../../project/str/north-roof-fit.md), [shared derivation](../../../project/str/studies/north-roof-fit.ts) and [digital proof](proof.md). These specimens are outside the book and gallery.',
   '',

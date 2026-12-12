@@ -1,6 +1,6 @@
 # One occupied roof section at the stair, loggia and court
 
-**Permanent loft access remains required. No complete basis is selected.** Keep the limited 25° lift only as a non-loft control. Reject the 50° +900 mm transfer. At the actual first floor and attic datums its peak looks generous, but the upper flight fails both walking and upright package checks. Raising the field further also requires a taller supporting wall or a new frame. All four trials fail as complete house sections. The frame, dry enclosure and working roof drain remain unresolved.
+**A permanent stair to the loft remains required. No complete basis is selected.** Keep the limited 25° lift only as a non-loft control. Reject the 50° +900 mm transfer. At the actual first floor and attic datums its peak looks generous, but the upper flight fails both walking and upright package checks. Raising the field further also requires a taller supporting wall or a new frame. All four trials fail as complete house sections. The frame, dry enclosure and working roof drain remain unresolved.
 
 Read the [calculated result and six A4/B5 section cuts](../../publication/specimens/occupied-roof/README.md). These are development specimens. The [digital proof](../../publication/specimens/occupied-roof/proof.md) records their print-size limits.
 
@@ -21,7 +21,7 @@ Lengths in mm. Added wall is gross rise around both perimeters. The heel figure 
 
 ### West return at Y4432.5 and Y7132.5
 
-Stack the stair above the actual finished X429.5–2817.5, Y4432.5–8755.5 opening, with 20 equal rises, nine 300 mm goings per flight and the landing at 5525. The west roof face controls across the whole stair. Its minimum at the turn is X429.5. The upper nose at X2817.5 sits on the inward slope. The package reaches X2655.5 on the returning axis X2270.5. At 50° the nose alone needs +1058.5 mm of eaves rise and the package needs +1215.4 mm.
+Stack the stair above the actual finished X429.5–2817.5, Y4432.5–8755.5 opening, with 20 equal rises, nine 300 mm goings per flight and the landing at 5525. The west roof face controls across the whole stair. Its minimum at the turn is X429.5. The upper nose at the full finished edge X2817.5 sits on the inward slope. Even transferring the lower stair’s 90 mm handrail projection as a separate sensitivity gives 1948.8 mm at X2727.5 on the +900 trial, 51.2 mm short. No lower-flight rail or guard clearance is accepted for this stair. The package reaches X2655.5 on the returning axis X2270.5. At 50° the nose alone needs +1058.5 mm of eaves rise and the package needs +1215.4 mm.
 
 Even the last row leaves just 1088 mm from the first-floor nose to the finished Bedroom 2 return at Y3344.5. The midlanding crosses the Y6900–7900 and Z4550–6650 window opening in elevation. A separate stair, window, deck and escape arrangement is required. No full route, sash operation, guard, carried turn or storage floor is established.
 

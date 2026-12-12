@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" role="img"><title>The drip must reach the tray</title><desc>South court    /    X 5764.3    /    looking west. Permanent loft access remains required. No complete option passes.</desc>
-<metadata>{"source":{"house":"089f0dac2f2e89272dc2ea85a10c2208f2fd797d","water":"d4e6c37dbac7777abeb83e85ee3232f608523bdc","floorCase":"a5cd8dcf81c67aca8242f3ea8acf85df8beb8f021f033a5ebca9616daa061084"},"station":"South court    /    X 5764.3    /    looking west","scale":8,"developmentOnly":true}</metadata>
+<metadata>{"source":{"house":"089f0dac2f2e89272dc2ea85a10c2208f2fd797d","water":"d4e6c37dbac7777abeb83e85ee3232f608523bdc","gutter":"cf3caf0d9ec0dffb06b712ef099e68dec804d47c","event":"b5f8b7c6460c8d5838ccd5bc3107c2656081cf35","floorCase":"a5cd8dcf81c67aca8242f3ea8acf85df8beb8f021f033a5ebca9616daa061084"},"station":"South court    /    X 5764.3    /    looking west","scale":8,"developmentOnly":true}</metadata>
 <defs><pattern id="hatch" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 2L2 0M1 3L3 1" class="fine"/></pattern></defs>
 <style>text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;font-family:"Source Sans 3", Arial, sans-serif;fill:#101010}.title{font-weight:700;font-size:6.1px}.label{font-size:3.15px}.note,.bold{font-size:2.85px}.bold,.tag{font-weight:700}.tag{font-size:2.65px;letter-spacing:.26px}.profile,.cut,.main,.fine,.dash,.datum{stroke:#101010;stroke-linejoin:round}.profile{stroke-width:0.35}.cut{stroke-width:0.5}.main{stroke-width:0.25}.fine,.dash,.datum{stroke-width:0.18}.dash{stroke-dasharray:1.5 1}.datum{stroke:#555;stroke-dasharray:5 1.5 1 1.5}</style>
 <rect width="210" height="297" fill="white"/>
@@ -94,5 +94,5 @@
 <text x="48" y="265.45" class="note" text-anchor="start">The narrow E chamber feed carries 1.009 L/s on the high lip.</text>
 <path d="M14 268.6L196 268.6" class="fine" fill="none"/>
 <text x="14" y="273.65" class="bold" text-anchor="start">04    Long works</text>
-<text x="48" y="273.65" class="note" text-anchor="start">At 4.43895 L/s a half-blocked basket outlet loses 12.46 of freeboard.</text>
+<text x="48" y="273.65" class="note" text-anchor="start">At 4.43895 L/s a half-blocked outlet misses the 20 allowance by 12.46.</text>
 </svg>

@@ -12,6 +12,22 @@ def require(condition, what):
         raise ValueError(what)
 
 
+def crosses(a, b, box):
+    """Clip a PDF line to the label's extent. Check the whole dashed path."""
+    near, far = 0., 1.
+    for i in (0, 1):
+        delta = b[i] - a[i]
+        if abs(delta) < 1e-7:
+            if not box[i] <= a[i] <= box[i + 2]:
+                return False
+            continue
+        t0, t1 = sorted((box[j] - a[i]) / delta for j in (i, i + 2))
+        near, far = max(near, t0), min(far, t1)
+        if near > far:
+            return False
+    return True
+
+
 def inspect(root, stem, size, spans_mm):
     here = Path(__file__).resolve().parent
     directory = root / stem
@@ -37,6 +53,19 @@ def inspect(root, stem, size, spans_mm):
         for a, b in itertools.combinations(text, 2):
             hit = fitz.Rect(a['bbox']) & fitz.Rect(b['bbox'])
             require(hit.width <= .1 or hit.height <= .1, 'Text overlap ' + a['text'] + ' / ' + b['text'])
+        collisions = set()
+        for drawing in page.get_drawings():
+            if drawing.get('color') is None:
+                continue
+            radius = drawing['width'] / 2
+            for mark in drawing['items']:
+                if mark[0] != 'l':
+                    continue
+                for label in text:
+                    box = fitz.Rect(label['bbox']) + (-radius, -radius, radius, radius)
+                    if crosses(mark[1], mark[2], box):
+                        collisions.add(label['text'])
+        require(not collisions, 'Line over type in ' + stem + ' ' + str(sorted(collisions)))
         # Physical PDF coordinates, independent of the SVG renderer and its metadata.
         objects = [d['rect'] for d in page.get_drawings() if d.get('color') is not None]
         for width, height in spans_mm:

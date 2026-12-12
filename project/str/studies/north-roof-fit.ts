@@ -1,11 +1,30 @@
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { readGeorgianDesignSnapshot } from '../../../compiler/reference-house/current-design/georgian-source.js'
 import { prepareCurrentDesignCompile } from '../../../compiler/reference-house/current-design/compile.js'
 import { ringRoofHeight } from '../../../compiler/reference-house/georgian/roof-surfaces.js'
 import { readCurrentCourtIntake, readSelected } from '../../rwt/studies/selected-water-event.mjs'
 
-const input = (path: string) => JSON.parse(readFileSync(path, 'utf8'))
+function verifiedJson(raw: Buffer, expected?: string) {
+  if (expected) {
+    const blob = createHash('sha1').update('blob ' + raw.length + '\0').update(raw).digest('hex')
+    assert.equal(blob, expected, 'Changed roof interface. Reconcile the source before projection.')
+  }
+  return JSON.parse(raw.toString('utf8'))
+}
+const input = (path: string, expected?: string) => verifiedJson(readFileSync(path), expected)
+const receiverBlob = 'cf3caf0d9ec0dffb06b712ef099e68dec804d47c'
+export function readRoofGutter(raw: Buffer) {
+  const profile = verifiedJson(raw, receiverBlob).profiles.A
+  assert.ok([profile.front, profile.back, profile.bottom, ...profile.q].every(Number.isFinite))
+  return profile
+}
+export function toolCrown(rise: number, radius: number, offset: number) {
+  assert.ok([rise, radius, offset].every(Number.isFinite) && radius > 0 && Math.abs(offset) <= radius,
+    'Tool outside circular return domain')
+  return rise + Math.sqrt(radius**2-offset**2)
+}
 const close = (a: number, b: number) => assert.ok(Math.abs(a-b) < 1e-6, `${a} != ${b}`)
 
 // Reauthor the independent seat dimensions from the X7300 inboard trial.
@@ -15,6 +34,7 @@ const seat = { dx: -240.625, primaryWidth: 140, primaryDepth: 200, hipWidth: 140
   head: 6830, lowerBed: 10, receiver: 150, upperBed: 10, sole: 12 }
 
 export async function deriveNorthRoofFit() {
+  const gutter = readRoofGutter(readFileSync('project/rwt/studies/live-receiver-renewal.json'))
   const c = prepareCurrentDesignCompile(readGeorgianDesignSnapshot()), q = await c.readSteelPrecastCase()
   const r = await c.steelPrecastCase({ ...q.comparison, settings: { ...q.comparison.settings,
     schema: 'str-steel-precast-settings/10', caseId: 'north-roof-fit-screen',
@@ -26,11 +46,10 @@ export async function deriveNorthRoofFit() {
   assert.ok(g.status === 'computed-boundary-ledger' && g.upperEnvelopeCoreStock && g.envelopeReceiverPaths)
   const stock = g.upperEnvelopeCoreStock, paths = g.envelopeReceiverPaths
   const source = readSelected(), current = readCurrentCourtIntake()
-  const had = input(source.path).model, intake = input(current.path)
+  const had = input(source.path,source.blob).model, intake = input(current.path,current.blob)
   const serviceMethod = new URL('../../rwt/studies/joined-service-routes.mjs', import.meta.url)
   const { serviceRoutes } = await import(serviceMethod.href)
   const { record: service } = serviceRoutes()
-  const gutter = input('project/rwt/studies/live-receiver-renewal.json').profiles.A
   assert.equal(intake.sourceBlobs[source.path], source.blob)
   assert.deepEqual(service.source, { path: current.path, blob: current.blob })
   const layers: [string,number][] = had.roofDevelopment.normalLayers
@@ -55,6 +74,7 @@ export async function deriveNorthRoofFit() {
   const handoff = yStart - bedroom.core[1] - bedroom.faceFinish[1]
   const window = r.geometry.upperEnvelopeCoreSource!.firstArches.find(a => a.id === 'west-window-2')!
   assert.deepEqual([window.wall, window.centre, window.width, window.sill, window.head], ['outer-west',7400,1000,750,2850])
+  const railProjection: number = had.stairGuard.handrail.wallsideProjection
   const landing = (first + deck)/2
   assert.ok(window.centre + window.width/2 > yTurn && window.centre - window.width/2 < yStart + run
     && first + window.sill < landing && landing < first + window.head)
@@ -102,7 +122,7 @@ export async function deriveNorthRoofFit() {
     const secondary = ringRoofHeight(roof,seam,secondaryQ) - lowerDripNormal/Math.cos(rad)
     // Capture the same end section used by the RWT straight exchange, away
     // from the corner primary. Keep the tool and tray fixed in ground Z.
-    const tool = reach.shoeRange[1] + reach.returnLeg + Math.sqrt(175**2 - (reach.inletAxis[0]+150-secondaryQ-10)**2)
+    const tool = toolCrown(reach.shoeRange[1] + reach.returnLeg, 175, reach.inletAxis[0]+150-secondaryQ-10)
     return { roof, pitchDeg, eaves, ridge: ringRoofHeight(roof,shell/2,ridgeInset), vertical: roof.buildDepth,
       addedWallM2: lift*4*(shell+width)/1e6, peakClear: under(shell/2,ridgeInset)-deck,
       seat: [heelfoot(northCourt,-1),heelfoot(northGarden,1)],
@@ -110,6 +130,7 @@ export async function deriveNorthRoofFit() {
       noseBottom: under(northCourt.x,shell-court-overhang),
       turnClear: under(west,yTurn)-landing,
       walkClear: under(east,yStart)-deck,
+      railEdgeClear: under(east-railProjection,yStart)-deck,
       cartonReserve: under(xBack+carton.width/2,yStart)-deck-carton.height-carton.lift,
       primary, secondary, toolGap: secondary-10-tool, secondaryOverCrest: secondary-straight.crest }
   }
@@ -154,7 +175,9 @@ export async function deriveNorthRoofFit() {
   const offsets = [court+overhang,primaryQ,secondaryQ]
   // Only the horizontal runoff areas transfer. The height, discharge
   // momentum, wind and wetting performance of the previous edge do not.
-  const rain = input('project/rwt/studies/selected-water-event.json').duty.syntheticRainfallMmPerHour
+  const eventPath = 'project/rwt/studies/selected-water-event.json'
+  assert.ok(intake.sourceBlobs[eventPath])
+  const rain = input(eventPath,intake.sourceBlobs[eventPath]).duty.syntheticRainfallMmPerHour
   const sky = ((shell-2*primaryQ)/1000)**2, total = ((shell-2*ridgeInset)/1000)**2
   // One outer and one inward face under separate signed 1 kPa unit
   // normal pressures. Retain each force component without cancellation.
@@ -171,12 +194,12 @@ export async function deriveNorthRoofFit() {
   const extraHead = wallHead(taller,7880)
   const pairedShort = intake.inlet.cases.find((v: {length:number}) => v.length === 200).pairedEdgeHighAndShort
   return {
-    source: { house: source.blob, water: current.blob, floorCase: r.source.caseDigest },
+    source: { house: source.blob, water: current.blob, gutter: receiverBlob, event: intake.sourceBlobs[eventPath], floorCase: r.source.caseDigest },
     cases, seat, sole, normal, rise, low, high, stockZ, minX, maxX, alternateHeads, extraHead,
     originalRidge: r.vertical.ridgeMm, noseMargins: offsets.map(nose),
     shell, court, ridgeInset, overhang, primaryQ, secondaryQ, near, far, seam, offsets,
     first, deck, west, east, yStart, yTurn, xBack, carton, landing, handoff, northCourt, northGarden,
-    window, yNorth: yStart+run, going: r.stair.goingMm, steps: r.stair.risers/2,
+    window, railProjection, yNorth: yStart+run, going: r.stair.goingMm, steps: r.stair.risers/2,
     layers: layers.map(([id,t]) => ({ id, thickness: id === 'primary' ? seat.primaryDepth : t })),
     gutter: { bottom: gutter.bottom, back: gutter.back, front: gutter.front, limits: reach.gutter },
     straight: { endDry: straight.endDry, crest: straight.crest, stroke: straight.stroke },

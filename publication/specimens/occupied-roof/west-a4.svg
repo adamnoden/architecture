@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" role="img"><title>The stair runs out of headroom</title><desc>West stair    /    Y 4432.5    /    looking north. Permanent loft access remains required. No complete option passes.</desc>
-<metadata>{"source":{"house":"089f0dac2f2e89272dc2ea85a10c2208f2fd797d","water":"d4e6c37dbac7777abeb83e85ee3232f608523bdc","floorCase":"a5cd8dcf81c67aca8242f3ea8acf85df8beb8f021f033a5ebca9616daa061084"},"station":"West stair    /    Y 4432.5    /    looking north","scale":30,"developmentOnly":true}</metadata>
+<metadata>{"source":{"house":"089f0dac2f2e89272dc2ea85a10c2208f2fd797d","water":"d4e6c37dbac7777abeb83e85ee3232f608523bdc","gutter":"cf3caf0d9ec0dffb06b712ef099e68dec804d47c","event":"b5f8b7c6460c8d5838ccd5bc3107c2656081cf35","floorCase":"a5cd8dcf81c67aca8242f3ea8acf85df8beb8f021f033a5ebca9616daa061084"},"station":"West stair    /    Y 4432.5    /    looking north","scale":30,"developmentOnly":true}</metadata>
 <defs><pattern id="hatch" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 2L2 0M1 3L3 1" class="fine"/></pattern></defs>
 <style>text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;font-family:"Source Sans 3", Arial, sans-serif;fill:#101010}.title{font-weight:700;font-size:6.1px}.label{font-size:3.15px}.note,.bold{font-size:2.85px}.bold,.tag{font-weight:700}.tag{font-size:2.65px;letter-spacing:.26px}.profile,.cut,.main,.fine,.dash,.datum{stroke:#101010;stroke-linejoin:round}.profile{stroke-width:0.35}.cut{stroke-width:0.5}.main{stroke-width:0.25}.fine,.dash,.datum{stroke-width:0.18}.dash{stroke-dasharray:1.5 1}.datum{stroke:#555;stroke-dasharray:5 1.5 1 1.5}</style>
 <rect width="210" height="297" fill="white"/>
@@ -41,7 +41,9 @@
 <path d="M86.6667 62.8488L82 43L78 43" class="fine" fill="none"/>
 <text x="76.6" y="44" class="note" text-anchor="end">Further 350 lift</text>
 <text x="76.6" y="48" class="note" text-anchor="end">Ridge +11232.5</text>
-<text x="112" y="51.6667" class="bold" text-anchor="start">+10882.5</text>
+<circle cx="105" cy="52.6667" r=".55"/>
+<path d="M105 52.6667L119 50.6667L123 50.6667" class="fine" fill="none"/>
+<text x="124.4" y="51.6667" class="note" text-anchor="start">Solid ridge +10882.5</text>
 <circle cx="62.5" cy="135.5041" r=".55"/>
 <path d="M62.5 135.5041L63.5 159.7492L67.5 159.7492" class="fine" fill="none"/>
 <text x="68.9" y="160.7492" class="note" text-anchor="start">Underside</text>

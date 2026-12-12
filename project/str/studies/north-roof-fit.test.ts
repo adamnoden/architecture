@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { deriveNorthRoofFit } from './north-roof-fit.js'
+import { readFileSync } from 'node:fs'
+import { deriveNorthRoofFit, readRoofGutter, toolCrown } from './north-roof-fit.js'
 
 const close = (a: number, b: number) => assert.ok(Math.abs(a-b) < 1e-6, `${a} != ${b}`)
 
@@ -37,6 +38,9 @@ test('one occupied upper storey tests both north heels, the west return and the 
   close(limited.peakClear,638.442450)
   close(limited.gutterBackGap,110.907910)
   close(raised.walkClear,1841.549242)
+  close(study.railProjection,90)
+  close(raised.railEdgeClear,1948.807065)
+  assert.ok(raised.railEdgeClear < 2000)
   close(raised.cartonReserve,-315.386676)
   close(taller.cartonReserve,34.613324)
   close(taller.addedWallM2,77.5)
@@ -82,4 +86,13 @@ test('one occupied upper storey tests both north heels, the west return and the 
   assert.ok(ordinary.halfObstructedReserve > 0 && long.halfObstructedReserve < 0)
   assert.ok(service.ground.failedBasket.firstSideOvertopping < service.ground.sourceStage)
   assert.equal(service.disposition.complete,false)
+})
+
+test('missing receiver and invalid tool geometry fail before producing sections', () => {
+  const raw = readFileSync('project/rwt/studies/live-receiver-renewal.json')
+  const altered = JSON.parse(raw.toString('utf8'))
+  delete altered.profiles.A.front
+  assert.throws(() => readRoofGutter(Buffer.from(JSON.stringify(altered))), /Changed roof interface/)
+  assert.throws(() => toolCrown(6945,175,176), /circular return/)
+  assert.throws(() => toolCrown(NaN,175,75), /circular return/)
 })
