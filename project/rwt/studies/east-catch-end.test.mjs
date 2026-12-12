@@ -32,7 +32,13 @@ test('a separate chamber loses its local case when both routes reach the blocked
   assert.equal(result.status, 'rejected-declared-comparison')
   assert.deepEqual(result.adverse, ['shared-east-main-basin-destination'])
   assert.equal(result.proposal.ifSharedPoolExceedsProposedLimitMm, 85)
-  trial.chamber.destination = 'unverified-different-site-outfall'
+  trial.chamber.destination = control.existing.mainReceiverId + ' '
+  assert.throws(() => compareCatchEnd(trial, sources), /destination ID or null/)
+  trial.chamber.destination = control.existing.mainReceiverId + '\n'
+  assert.throws(() => compareCatchEnd(trial, sources), /destination ID or null/)
+  trial.chamber.destination = control.existing.mainReceiverId.toLowerCase()
+  assert.throws(() => compareCatchEnd(trial, sources), /destination ID or null/)
+  trial.chamber.destination = 'UNVERIFIED-DIFFERENT-SITE-OUTFALL'
   assert.equal(compareCatchEnd(trial, sources).proposal.clearIndependentContinuationProved, false)
   assert.equal(compareCatchEnd(trial, sources).proposal.physicalOperationProved, false)
 })

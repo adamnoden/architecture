@@ -45,7 +45,9 @@ export function compareCatchEnd(study, { had, mat, rwt }) {
       !Number.isFinite(transition.socketX) || !box(chamber?.outerXYWH, 2) ||
       ![chamber.wallThicknessMm, chamber.rimZMm, chamber.maximumLocalWaterZMm, allowance].every(Number.isFinite) ||
       chamber.wallThicknessMm <= 0 || allowance < 0 ||
-      (chamber.destination !== null && (typeof chamber.destination !== 'string' || !chamber.destination.trim()))) {
+      (chamber.destination !== null && (typeof chamber.destination !== 'string' ||
+        chamber.destination !== chamber.destination.trim() ||
+        !/^[A-Z0-9]+(?:-[A-Z0-9]+)*$/.test(chamber.destination)))) {
     throw new TypeError('Expected finite end and chamber geometry, a declared allowance and a destination ID or null')
   }
 
