@@ -61,6 +61,25 @@ def main():
    page.keyboard.press('Tab');expect(page.locator('#find-door')).to_be_focused()
    page.keyboard.press('Tab');expect(target).to_be_focused()
    target_size=target.bounding_box();assert target_size['width']>=43.99 and target_size['height']>=43.99, 'Named door target is below 44 CSS px'
+   resize_targets={}
+   if mode=='desktop':
+    target_rect=lambda:target.evaluate('target => target.getBoundingClientRect().toJSON()')
+    resize_targets['wide']=target_rect()
+    page.set_viewport_size({'width':390,'height':viewport['height']})
+    page.wait_for_function('''() => {
+      const target = document.querySelector('.door-target').getBoundingClientRect();
+      return target.width >= 43.99 && target.height >= 43.99;
+    }''',timeout=2000)
+    expect(target).to_be_focused()
+    resize_targets['narrow']=target_rect()
+    page.set_viewport_size(viewport)
+    page.wait_for_function('''initial => {
+      const target = document.querySelector('.door-target').getBoundingClientRect();
+      return Math.abs(target.width - initial.width) < 0.1 && Math.abs(target.height - initial.height) < 0.1;
+    }''',arg=resize_targets['wide'],timeout=2000)
+    expect(target).to_be_focused()
+    resize_targets['restored']=target_rect()
+    assert saved()==before, 'Resizing wrote a draft'
    target.press('Enter')
    focus_select=page.evaluate('({id:document.activeElement.id,rect:document.activeElement.getBoundingClientRect().toJSON(),scrollY})')
    assert focus_select['id']=='door-heading'
@@ -118,7 +137,7 @@ def main():
    if mode.startswith('phone'):
     assert any(event['type']=='pointercancel' for event in events), 'Touch cancellation was not observed'
     assert scroll_after!=scroll_before, 'Touch scroll did not move the page'
-   result={'mode':mode,'browser':b.version,'focusAfterPlanSelection':focus_select,'focusAfterReview':focus_review,'keyboardReviewToKeep':steps,'scrollBefore':scroll_before,'scrollAfter':scroll_after,'requests':requests,'errors':errors,'receipt':receipt,'events':events,'assertions':'PASS: named target and review leave visible focus; pending unchanged; changed input withdraws review; late reply ignored; cancel/retap/rejection/touchcancel/scroll do not save; keyboard review+commit once'}
+   result={'mode':mode,'browser':b.version,'focusAfterPlanSelection':focus_select,'focusAfterReview':focus_review,'keyboardReviewToKeep':steps,'targetBoundsAcrossResize':resize_targets,'scrollBefore':scroll_before,'scrollAfter':scroll_after,'requests':requests,'errors':errors,'receipt':receipt,'events':events,'assertions':'PASS: named target and review leave visible focus; desktop target retains size and focus through resize; pending unchanged; changed input withdraws review; late reply ignored; cancel/retap/rejection/touchcancel/scroll do not save; keyboard review+commit once'}
    (args.out/f'{mode}-events.json').write_text(json.dumps(result,indent=2));assert not errors,errors
    b.close();print('PASS',mode)
 if __name__=='__main__':main()

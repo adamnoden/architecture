@@ -35,6 +35,7 @@ let storageReadable = true
 let saving = false
 let abort: AbortController | undefined
 let active: AnalysisTicket | null = null
+let planTargetResize: ResizeObserver | undefined
 let reviewed: { state: EditorState; plans: Plans; ticket: AnalysisTicket; intent: number; base: EditorState; centre: number } | undefined
 function message(text: string) { el('notice').textContent = text }
 function error(text: string) { el('error').textContent = text }
@@ -57,6 +58,10 @@ function renderReviewActions() {
 function selectDoor() { el('door-heading').focus(); message('Family Bath door selected in plan. Section unavailable.'); }
 function drawPlan(target: string, svg: string | undefined, selectable = false) {
   const container = el(target)
+  if (target === 'plan') {
+    planTargetResize?.disconnect()
+    planTargetResize = undefined
+  }
   if (!svg) { container.replaceChildren(); return }
   container.innerHTML = svg.replaceAll('id="title"', `id="${target}-title"`).replaceAll('id="desc"', `id="${target}-desc"`).replace('aria-labelledby="title desc"', `aria-labelledby="${target}-title ${target}-desc"`)
   const root = container.querySelector('svg')!
@@ -69,15 +74,25 @@ function drawPlan(target: string, svg: string | undefined, selectable = false) {
   const x = Math.min(...boxes.map(box => box.x)); const y = Math.min(...boxes.map(box => box.y))
   const maxX = Math.max(...boxes.map(box => box.x + box.width)); const maxY = Math.max(...boxes.map(box => box.y + box.height))
   const targetRect = document.createElementNS('http://www.w3.org/2000/svg', 'rect')
-  const transform = root.getScreenCTM()
-  const unitsPerPixel = transform ? 1 / Math.hypot(transform.a, transform.b) : root.viewBox.baseVal.width / Math.max(1, root.getBoundingClientRect().width)
-  const hitWidth = Math.max(maxX - x + 4, 44 * unitsPerPixel)
-  const hitHeight = Math.max(maxY - y + 4, 44 * unitsPerPixel)
-  for (const [name, value] of Object.entries({ x: (x + maxX - hitWidth) / 2, y: (y + maxY - hitHeight) / 2, width: hitWidth, height: hitHeight, rx: 1 })) targetRect.setAttribute(name, String(value))
+  function sizeTarget() {
+    const transform = root.getScreenCTM()
+    const scale = transform && Math.hypot(transform.a, transform.b)
+    const unitsPerPixel = scale ? 1 / scale : root.viewBox.baseVal.width / Math.max(1, root.getBoundingClientRect().width)
+    const hitWidth = Math.max(maxX - x + 4, 44 * unitsPerPixel)
+    const hitHeight = Math.max(maxY - y + 4, 44 * unitsPerPixel)
+    targetRect.setAttribute('x', String((x + maxX - hitWidth) / 2))
+    targetRect.setAttribute('y', String((y + maxY - hitHeight) / 2))
+    targetRect.setAttribute('width', String(hitWidth))
+    targetRect.setAttribute('height', String(hitHeight))
+  }
+  targetRect.setAttribute('rx', '1')
   targetRect.setAttribute('class', 'door-target'); targetRect.setAttribute('tabindex', '0'); targetRect.setAttribute('role', 'button'); targetRect.setAttribute('aria-label', 'Select Family Bath door in plan')
   targetRect.addEventListener('click', selectDoor)
   targetRect.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectDoor() } })
   root.append(targetRect)
+  sizeTarget()
+  planTargetResize = new ResizeObserver(sizeTarget)
+  planTargetResize.observe(container)
 }
 function renderFacts() {
   const door = state.design.storeys.FIRST.openings.find(value => value.id === doorId)!
