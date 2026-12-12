@@ -9,8 +9,8 @@
     "label": "plant-complete-exchange-commander"
   },
   "claimedAt": "2026-12-11T22:33:59.240Z",
-  "heartbeatAt": "2026-12-12T00:07:04.090Z",
-  "expiresAt": "2026-12-12T00:52:04.090Z",
+  "heartbeatAt": "2026-12-12T00:21:56.305Z",
+  "expiresAt": "2026-12-12T01:06:56.305Z",
   "branch": "work/plant-complete-exchange-20261211",
   "note": "Owner-directed plant-only comparison from isolation interfaces; five subordinate evidence/implementation reviewers, one scoped draft PR; incoming route unchanged",
   "predecessor": {
@@ -36,9 +36,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Draft PR1752 head1917a0fc; publication, Family Bath and steel editor passed; full health and remaining exact-head jobs running. Plant comparison and PDF reviewed; no physical approval.",
-    "next": "Observe exact-head CI, repair only scoped failures, record handoff and release lease.",
-    "blocker": "Exact factory package GA and physical interface/support/drain tests remain required; no direct Wick channel or Work thread URL exposed."
+    "evidence": "PR1752 head1917a0fc treeb90cd1c; publication, finite joint, Family Bath, steel editor, wet-beam and seven wind programmes passed; full health and main browser proof running. Main advanced only manuscript via1745, no source overlap.",
+    "next": "Complete exact-head hosted CI observation, durable validation closeout, release/handoff lease and retain scoped draft.",
+    "blocker": "Exact factory GA, documented joint parting/tool dimensions, matched drainage test and inert handling/gate trial remain physical holds. Direct Wick channel/thread URL unavailable."
   },
   "pr": 1752
 }
