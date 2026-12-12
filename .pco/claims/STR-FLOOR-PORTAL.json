@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 97,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c16e6e23-dcea-4c23-83ba-8d1273b1da6f",
   "holder": {
     "kind": "chatgpt",
     "label": "OVID Zerg E twin receiver"
   },
   "claimedAt": "2026-12-12T16:34:41.536Z",
-  "heartbeatAt": "2026-12-12T16:58:56.396Z",
-  "expiresAt": "2026-12-12T17:43:56.396Z",
+  "heartbeatAt": "2026-12-12T17:02:44.177Z",
+  "expiresAt": "2026-12-12T17:02:44.177Z",
   "checkpoint": {
     "evidence": "08c7a899 twin-line head 938af42c41db478e7b1d701bd7c0854cddae92e3 tree 5e6090f6e14d70f544418527dd923ba857d52d0e fetched. Supersedes afc7d016 initial #1757 comment 7655951874. 8 tests, strict TS, validator, manual replay. #1763 draft and gen96 handoff retained.",
     "next": "Prove actual seating of four transverse shims or alternate T joint through first placement. Inspect full-frame equilibrium separately. No adoption.",
@@ -39,5 +39,7 @@
       "next": "Acquire a fresh ordinary STR lease. Reconcile draft #1763 with current main and run ordinary exact-head health, independent review and fresh preflight before publication. Treat the four separately preserved comparison branches independently.",
       "blocker": "Handoff only. Original head has an old base. No capacity, final house adoption or physical handling approval. Gate on outstanding load transfer, maintenance release, wet edge, COM and full joined route."
     }
-  }
+  },
+  "releasedAt": "2026-12-12T17:02:44.177Z",
+  "releaseReason": "handoff"
 }
