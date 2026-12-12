@@ -9,11 +9,11 @@
     "label": "OVID Zerg E linked floor"
   },
   "claimedAt": "2026-12-12T17:28:52.094Z",
-  "heartbeatAt": "2026-12-12T17:43:57.238Z",
-  "expiresAt": "2026-12-12T18:28:57.238Z",
+  "heartbeatAt": "2026-12-12T17:51:28.660Z",
+  "expiresAt": "2026-12-12T18:36:28.660Z",
   "checkpoint": {
-    "evidence": "Linked /10 floor b81079de7ae68fd91722620b183f459ae30390c9 tree 7abcf20686be4ec3423d080d19c4a1e900528d08 on 08c7a899. #1757 comment 7656743589. 15 tests, strict TS, validator. /8 comparison only. Previous #1763 held draft.",
-    "next": "Independently replay Y4627.5 bearing and 49+8 envelope entries. Link section producers only on accepted revision.",
+    "evidence": "Linked /10 floor 96e0620d7331438125459c4d0a1be4c4db861280 tree 5a21fd98ebaa105da1cdc522d317308b5d9ca056 on 08c7a899. #1757 comment 7656858083. 16 tests, strict TS, validator. /8 comparison only. Bridge 10 reserve after correction. #1763 held draft.",
+    "next": "Link one section to source revision 43959a07 only after review. Re-evaluate actual edge and joint occupation. No shared generation.",
     "blocker": "Late plank 15 intrusion. Header joints, partial contact, rail seat loss, higher loads and resistance unresolved."
   },
   "branch": "work/zerg-str-linked-floor-20261212",
