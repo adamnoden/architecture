@@ -19,8 +19,8 @@ const crew=readLightingComponents().circuitDesign.installation
 const {armRadiusMm:arm,lowBodyHeightMm:height}=crew.firstLighting
 const [palmX,palmY,palmZ]=crew.hands.lowerPalmSizeMm
 // Häfele Architectural Hardware p143, satin single D pull 903.09.260.
-// The straight central grip is conditional. Bend runout and fixing are holds.
-const bar=16, throat=51, centres=225
+// The drawing fixes diameter and centres. Projection is a comparison input.
+const bar=16, centres=225, trialProjection=60, throat=trialProjection-bar
 function compare(clear=throat) {
   return compileStudyBayTrial(room.kit,room.roomAssembly,{...failed,parameters:{...failed.parameters,
     pullProjectionMm:clear+bar,pullHeadDepthMm:bar}},original.source.methodGitBlob!)
@@ -90,7 +90,7 @@ test('current compiler retains the fixed service control and the 27 mm grip reje
   assert.equal(compare(39.9).state,'geometry-rejected')
   assert.equal(trial.state,'trial-geometry-only')
   assert.notEqual(original.source.digest,trial.source.digest)
-  assert.equal(checks.fingerThroatMm,51)
+  assert.equal(checks.fingerThroatMm,44)
   const rear=back-p.padSettingToleranceMm-face.coreYMm-checks.backingEndFromCoreMm
   assert.ok(Math.abs(rear-5.95)<1e-8&&rear<6) // reject an assumed 6 mm proud rear fixing
   assert.equal(trial.claims.installedAcceptance,false)
@@ -141,11 +141,12 @@ function grip(a:Pose,i:number) {
   const side=sides[i], [x,z]=g.pulls[i].centreXZMm
   const cx=x+a.dx, y=front+a.dy, release=i===1?a.other??a.release:a.release
   const handY=y+(a.retreat??0)
-  const t:Point=[cx+side*(60+release),handY+85,z]
+  const t:Point=[cx+side*(60+release),handY+throat+34,z]
   const wrist=palm(t)
   const finger=box([cx+side*(6+release),handY+throat-p.fingerThicknessMm/2,z],28,p.fingerThicknessMm,40)
   const post:Box=[cx-bar/2,y+throat,z-centres/2-bar/2,cx+bar/2,y+throat+bar,z+centres/2+bar/2]
   const returns=sides.map(side=>box([cx,y+(throat+bar)/2,z+side*centres/2],bar,throat+bar,bar))
+  assert.ok(finger[4]>wrist[1]&&(side<0?finger[0]===wrist[3]:finger[3]===wrist[0]),'detached fingers')
   const hand=[wrist,finger,forearm(a.s,t,side)]
   return {post,returns,hand,t,cx}
 }
