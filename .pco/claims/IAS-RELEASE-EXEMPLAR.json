@@ -9,12 +9,12 @@
     "label": "Zerg Rush G Study window operation"
   },
   "claimedAt": "2026-12-12T14:45:47.406Z",
-  "heartbeatAt": "2026-12-12T16:16:32.645Z",
-  "expiresAt": "2026-12-12T17:01:32.645Z",
+  "heartbeatAt": "2026-12-12T16:23:45.647Z",
+  "expiresAt": "2026-12-12T17:08:45.647Z",
   "checkpoint": {
-    "evidence": "Draft #1769 7d410b50a48a369d954fd471a2d249307293b1d6 tree 95db56d6dfc34cacc1029544604e76b70a90d483 base 63e46ce5. Fixed G1 control, trial 44 clear grip. Targeted 17/17, no-emit, integrity and source audit0. Book independent review comment 7653852032 and PLT proof passed.",
-    "next": "Validate48989076356 all substantive jobs green, final preflight150701007861 missing ancestor08c7a899. Refresh in commander order. Unadmitted child fbc88d92fc63e72e84dbc06c774409ab74fc067a on work/zerg-study-retained-seat-20261212, #1769 comment 7654394685, targeted 9/9. Keep fixed control.",
-    "blocker": "No measured flush tongue handoff, loose retainer capture, verified rear fixing, positive keeper or loaded handling."
+    "evidence": "Draft #1769 7d410b50a48a369d954fd471a2d249307293b1d6 tree95db56d6dfc34cacc1029544604e76b70a90d483. 17/17, book7653852032. Unadmitted deep seat child fbc88d92fc63e72e84dbc06c774409ab74fc067a comment7654394685.",
+    "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
+    "blocker": "Validate48989076356 final preflight150701007861 missing ancestor08c7a899. No physical release or positive keeper proof."
   },
   "branch": "work/zerg-study-window-operation-20261212",
   "predecessor": {
