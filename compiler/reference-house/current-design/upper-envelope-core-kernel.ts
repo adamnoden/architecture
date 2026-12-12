@@ -29,6 +29,13 @@ export function admitEnvelopeCoreChoice(input: unknown): EnvelopeCoreChoice | nu
   return structuredClone(v) as unknown as EnvelopeCoreChoice
 }
 type Shape = { id: string; centre: number; half: number; radius: number; constant: number; multiplier: number }
+/** Shared segmental-arch circle; local levels remain on the source storey datum. */
+export function upperEnvelopeArchCircle(a: Pick<EnvelopeArch, 'width' | 'spring' | 'head'>) {
+  const rise=a.head-a.spring,half=a.width/2
+  if (![a.width,a.spring,a.head].every(Number.isFinite)||half<=0||rise<=0||rise>half) throw new TypeError('Unsupported source segmental arch circle')
+  const radius=(half**2+rise**2)/(2*rise)
+  return {radius,centreZ:a.spring-(radius-rise)}
+}
 /** Exact zeroth/first along-axis moments of an admitted circular clear profile. */
 function clearMoments(shape: Shape, from: number, to: number) {
   const lo = Math.max(from - shape.centre, -shape.half), hi = Math.min(to - shape.centre, shape.half)
@@ -88,7 +95,7 @@ export function calculateUpperEnvelopeCore(source: EnvelopeCoreSource,
         || a.sill < 0 || a.sill >= a.spring || a.head > heightBudgetMm || a.centre - half < lo || a.centre + half > hi) {
         throw new TypeError(`Unsupported complete minor-segment FIRST aperture ${a.id}`)
       }
-      const radius = (half ** 2 + rise ** 2) / (2 * rise)
+      const {radius} = upperEnvelopeArchCircle(a)
       return { id: a.id, centre: a.centre, half, radius, constant: a.spring - a.sill - (radius - rise), multiplier: 1 }
     })
     for (const a of arches) for (const b of arches) if (a.id < b.id && Math.abs(a.centre - b.centre) < (a.width + b.width) / 2 - EPS) {
@@ -100,7 +107,7 @@ export function calculateUpperEnvelopeCore(source: EnvelopeCoreSource,
         || p.localZMm - p.radiusMm < 0 || p.localZMm + p.radiusMm > heightBudgetMm
         || p.alongMm - p.radiusMm < lo || p.alongMm + p.radiusMm > hi) throw new TypeError(`Unsupported complete FIRST port ${p.id}`)
       const containing = arches.find(a => {
-        const rise = a.head - a.spring, radius = ((a.width / 2) ** 2 + rise ** 2) / (2 * rise), zc = a.spring - (radius - rise)
+        const {radius,centreZ:zc}=upperEnvelopeArchCircle(a)
         const dx = p.alongMm - a.centre, dz = p.localZMm - zc
         if (Math.abs(dx) + p.radiusMm > a.width / 2 + EPS || p.localZMm - p.radiusMm < a.sill - EPS) return false
         // The jamb rectangle needs no comparison to the arch circle below the spring.

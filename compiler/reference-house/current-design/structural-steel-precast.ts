@@ -15,7 +15,7 @@ import { drawSteelPrecastComparison } from './steel-precast-view.js'
 export const steelPrecastDefaultsPath = 'project/str/studies/steel-precast-inputs.json'
 const root = new URL('../../../', import.meta.url)
 const serviceBaselinePath = 'project/mat/studies/whole-house-service-baseline.json'
-const inputPaths = ['project/str/studies/rear-endplate-inputs.json', 'project/str/studies/upper-wall-termination-inputs.json', 'project/str/studies/upper-envelope-core-inputs.json', ...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
+const inputPaths = ['project/str/studies/current-house-welded-network.json', 'project/str/studies/north-roof-seat-inboard-inputs.json', 'project/str/studies/north-roof-seat-inputs.json', 'project/str/studies/rear-endplate-inputs.json', 'project/str/studies/upper-wall-termination-inputs.json', 'project/str/studies/upper-envelope-core-inputs.json', ...steelGroundCutPaths, 'project/str/studies/steel-precast-ground-cut-inputs.json', steelPrecastDefaultsPath, serviceBaselinePath, 'project/str/studies/steel-precast-sources.json', 'project/str/studies/open-loggia-support.json', 'project/str/studies/physical-slab-join.json',
   'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/current-design/steel-precast-kernel.ts',
   'compiler/reference-house/current-design/structural-steel-precast.ts', 'compiler/reference-house/current-design/steel-precast-view.ts',
   'compiler/reference-house/current-design/precast-floor-kernel.ts', 'compiler/reference-house/current-design/portal-bearing-kernel.ts',
@@ -25,6 +25,8 @@ const inputPaths = ['project/str/studies/rear-endplate-inputs.json', 'project/st
   'compiler/reference-house/current-design/upper-wall-floor-kernel.ts',
   'compiler/reference-house/current-design/whole-floor-gravity-kernel.ts',
   'compiler/reference-house/current-design/upper-envelope-core-kernel.ts',
+  'compiler/reference-house/current-design/north-roof-seat-kernel.ts',
+  'compiler/reference-house/georgian/roof-surfaces.ts',
   'compiler/reference-house/current-design/upper-envelope-core-view.ts',
   'compiler/reference-house/current-design/occupied-upper-wall-edits.ts',
   'compiler/reference-house/current-design/rear-endplate-kernel.ts',
@@ -47,14 +49,14 @@ interface ComparisonOccupiedModel {
   openingRewinds?: { level: string; wall: string; interval?: readonly number[]; operation: string }[]
   pantrystandardDoor?: { inheritedDoor?: { rough?: readonly number[] } }
   pantryReplacement?: { oldShelfComparisonDeleted?: boolean }
-  archOpeningRegister: { GROUND: { wall: string; centre: number; width: number; head: number; radialRingTrial: number }[]; FIRST: EnvelopeArch[] }
+  archOpeningRegister: { GROUND: { wall: string; centre: number; width: number; head: number; radialRingTrial: number }[]; FIRST: (EnvelopeArch & {radialRingTrial:number})[] }
   exteriorPortGeometry: { id: string; level: number; wall: string; p: number[]; localZ: number; r: number }[]
   outerServiceArch: { rawY: number[]; ringTop: number; supports: { axisX: number; nodeAxesY: number[] } }
   sections: { groundFFL: number; firstFFL: number; atticDatum: number;
     groundFloorRC: { top: number };
     loggiaSoffit: { insulation: number; railLathTerritory: number; mineralProtection: number } }
   insulatedPortal: { coreAxial: number; rawCrown: number; ring: number }
-  roofDevelopment: { eavesDatum: number }
+  roofDevelopment: { eavesDatum: number; pitch: number; ridgeInset: number; overhang: number; totalNormal: number; normalLayers: [string, number][]; protectedCeiling: {top:number} }
   roofSelectionComparison: { retained: { ridge: number } }
   stairFinishRewind: { provisionalEqualFlightWidth: number }
   stairGuard: { finishedAperture: number[]; lowerFlightX: number[]; upperFlightX: number[];
@@ -77,7 +79,7 @@ function bind(resolved: CurrentDesignResolution, reader = read) {
 
 /** Source geometry only. RC section resistances, forces and previous pass/fail flags are deliberately not inputs. */
 function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = false, includeRearEastTrial = false,
-  includePantryContinuityTrial = false): SteelPrecastGeometry {
+  includePantryContinuityTrial = false, includeNorthRoofSeat = false): SteelPrecastGeometry {
   const service = JSON.parse(bound.observed[serviceBaselinePath].bytes.toString()) as {
     plant: { formedOpeningProposal: number[]; openingStatus: string };
     interfaces: { familyBathDrop: { port: { centre: number[]; formedDiameter: number; scope: string } };
@@ -93,6 +95,9 @@ function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = fals
     || [m.stair, m.void, m.court].some(r => !Array.isArray(r) || r.length !== 4 || !r.every(Number.isFinite))) {
     throw new Error('Current occupied source lacks the declared steel/precast geometry')
   }
+  const roofGeometry=JSON.parse(bound.observed['project/str/studies/current-house-welded-network.json'].bytes.toString()) as {frames:{id:string;rows:{x:number}[]}[];sections:{secondary:{B:number;H:number}}}
+  const ordinaryRows=roofGeometry.frames.find(f=>f.id==='ordinary')?.rows
+  if(includeNorthRoofSeat&&(!ordinaryRows?.length||ordinaryRows.some(r=>!Number.isFinite(r.x))))throw new TypeError('Missing source ordinary purlin geometry')
   const floor = JSON.parse(bound.observed['project/str/studies/open-loggia-support.json'].bytes.toString()) as FloorSource
   const surface = JSON.parse(bound.observed['project/str/studies/physical-slab-join.json'].bytes.toString()) as SurfaceSource
   const wall = (id: string, upper = true) => {
@@ -154,7 +159,14 @@ function geometryFrom(bound: ReturnType<typeof bind>, includeEnvelopeCore = fals
     return { formerPantryIntervalMm: !stillOperating && former ? former : null,
       lowerReceiver: lower ? { id: 'rear-E', ...lower } : null }
   })() : undefined
-  return { ...(includeRearEastTrial ? { rearEastOpenArchPreference: rearEastArchPreferences[0].interval } : {}),
+  return { ...(includeNorthRoofSeat ? { northRoofSeatSource: { roof: { shell: m.shell, courtInset: m.court[0],
+      ridgeInset: m.roofDevelopment.ridgeInset, overhang: m.roofDevelopment.overhang, eaves: m.roofDevelopment.eavesDatum,
+      pitchDeg: m.roofDevelopment.pitch, buildDepth: m.roofDevelopment.totalNormal / Math.cos(m.roofDevelopment.pitch * Math.PI / 180) },
+      normalLayersMm: m.roofDevelopment.normalLayers, sourceFirstFflMm: m.sections.firstFFL,
+      privateCeilingTopControlZMm:m.roofDevelopment.protectedCeiling.top,
+      firstArches:m.archOpeningRegister.FIRST.map(a=>({...a,radialRingMm:a.radialRingTrial})),
+      firstPurlin:{courtSeatOffsetYMm:1000*Math.min(...ordinaryRows!.map(r=>r.x)),widthTangentMm:roofGeometry.sections.secondary.B,depthNormalMm:roofGeometry.sections.secondary.H} } } : {}),
+    ...(includeRearEastTrial ? { rearEastOpenArchPreference: rearEastArchPreferences[0].interval } : {}),
     ...(rearEastPantryContinuitySource ? { rearEastPantryContinuitySource } : {}),
     ...(includeEnvelopeCore ? { upperEnvelopeCoreSource: {
       outerAxesXYXYMm: surface.inner_axis_rectangle_mm,
@@ -231,7 +243,7 @@ export function runSteelPrecastCase(resolved: CurrentDesignResolution, input: un
   }
   const settings = admitSteelPrecastSettings(trial.settings)
   const result = calculateSteelPrecast(geometryFrom(bound, Boolean(settings.upperEnvelopeCore), Boolean(settings.rearEastOpeningVerticalTrial),
-    Boolean(settings.rearEastPantryContinuityTrial)), settings)
+    Boolean(settings.rearEastPantryContinuityTrial), Object.hasOwn(settings, 'northRoofSeat')), settings)
   const occupiedPlan = projectOccupiedPlan(bound.occupied.house.model as unknown as OccupiedPlanSource, result.geometry,
     result.upperWallEditAssessment.editedObjectIds, result.settings.firstFflMm, bound.occupied.binding.digest)
   const occupiedGround = drawOccupiedPlan(occupiedPlan, 'GROUND'), occupiedFirst = drawOccupiedPlan(occupiedPlan, 'FIRST')

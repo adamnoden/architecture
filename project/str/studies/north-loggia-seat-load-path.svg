@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" role="img">
+<title>North loggia: proposed roof seat to current portal datum</title><rect width="1680" height="1188" fill="#faf9f5"/>
+<style>text{font-family:Arial,sans-serif;fill:#223139}.line{fill:none;stroke:#2b4f55;stroke-width:2}.masonry{fill:#e1e5df;stroke:#405b60;stroke-width:1.5}.steel{fill:#668181;stroke:#284c53;stroke-width:1.5}.bed{fill:#be9b70;stroke:#745e40}.dash{fill:none;stroke:#a56b51;stroke-width:2;stroke-dasharray:7 5}</style>
+<text x="55" y="55" font-size="29">NORTH LOGGIA · ROOF TO PORTAL / THE DATUM CHAIN</text>
+<text x="55" y="88" font-size="17">Candidate primary at X7300 · main section 1:50 · ground FFL datum · bed78169f6e5</text>
+<text x="55" y="116" font-size="17">The masonry and roof receiver are explicit proposals. Portal geometry is the current /10 compiler result.</text>
+<polyline points="88,400.86849450844 104,393.40757197796006 130.6,381.00378827103714 274,314.1352700916103 417.40000000000003,381.00378827103714 444,393.40757197796006 460,400.86849450844" class="line"/>
+<polyline points="88,455.65782845244155 104,448.1969059219616 130.6,435.7931222150386 274,368.92460403561176 417.40000000000003,435.7931222150386 444,448.1969059219616 460,455.65782845244155" class="line"/>
+<rect x="125" y="453.6" width="11.200000000000001" height="251.232" class="masonry"/>
+<rect x="125" y="452.79999999999995" width="11.200000000000001" height="0.8" class="bed"/>
+<rect x="125" y="440.79999999999995" width="11.200000000000001" height="12" class="masonry"/>
+<rect x="125" y="440" width="11.200000000000001" height="0.8" class="bed"/>
+<rect x="126.6" y="439.03999999999996" width="8" height="0.96" class="steel"/>
+<rect x="122.36800000000002" y="705.6320000000001" width="16.463999999999942" height="16.767999999999994" class="steel"/>
+<rect x="125" y="704.832" width="11.200000000000001" height="0.8" class="bed"/>
+<polyline points="130.6,439.03999999999996 130.6,437.65835284765865" class="line"/>
+<polyline points="148.2,439.03999999999996 148.2,705.6320000000001 130.6,705.6320000000001" class="dash"/>
+<text x="100.6" y="1037" font-size="16">COURT</text>
+<text x="100.6" y="1062" font-size="14">Y8082.5</text>
+<rect x="411.8" y="453.6" width="11.200000000000001" height="251.232" class="masonry"/>
+<rect x="411.8" y="452.79999999999995" width="11.200000000000001" height="0.8" class="bed"/>
+<rect x="411.8" y="440.79999999999995" width="11.200000000000001" height="12" class="masonry"/>
+<rect x="411.8" y="440" width="11.200000000000001" height="0.8" class="bed"/>
+<rect x="413.40000000000003" y="439.03999999999996" width="8" height="0.96" class="steel"/>
+<rect x="409.16800000000006" y="705.6320000000001" width="16.463999999999942" height="16.767999999999994" class="steel"/>
+<rect x="411.8" y="704.832" width="11.200000000000001" height="0.8" class="bed"/>
+<polyline points="417.40000000000003,439.03999999999996 417.40000000000003,437.65835284765865" class="line"/>
+<polyline points="435,439.03999999999996 435,705.6320000000001 417.40000000000003,705.6320000000001" class="dash"/>
+<text x="387.40000000000003" y="1037" font-size="16">GARDEN</text>
+<text x="387.40000000000003" y="1062" font-size="14">Y11667.5</text>
+<path d="M417.40000000000003,696 L505,696 L520,610" class="dash"/>
+<text x="525" y="615" font-size="15">First FFL +3800.00</text>
+<path d="M417.40000000000003,705.6320000000001 L505,705.6320000000001 L520,675" class="dash"/>
+<text x="525" y="680" font-size="15">Portal steel top +3679.60</text>
+<path d="M417.40000000000003,704.832 L505,704.832 L520,643" class="dash"/>
+<text x="525" y="648" font-size="15">Proposed masonry base +3689.60</text>
+<path d="M417.40000000000003,453.6 L505,453.6 L520,475" class="dash"/>
+<text x="525" y="480" font-size="15">Proposed masonry head +6830.00</text>
+<path d="M417.40000000000003,440.79999999999995 L505,440.79999999999995 L520,435" class="dash"/>
+<text x="525" y="440" font-size="15">Receiver top +6990.00</text>
+<text x="900" y="225" font-size="22">GRAVITY</text>
+<text x="900" y="262" font-size="16">Roof primary → tapered heel → sole → upper bedding.</text>
+<text x="900" y="296" font-size="16">Receiver 140 × 140 × 150; lower bed 10.</text>
+<text x="900" y="330" font-size="16">New masonry → current named portal receiver.</text>
+<text x="900" y="364" font-size="16">Full pressure distribution and material resistance remain unqualified.</text>
+<text x="900" y="398" font-size="16"></text>
+<text x="900" y="432" font-size="20">UPLIFT / REVERSAL</text>
+<text x="900" y="466" font-size="16">Dashed route requires a positive steel tie into the portal.</text>
+<text x="900" y="500" font-size="16">Masonry tension, friction and old RC reactions receive no credit.</text>
+<text x="900" y="534" font-size="16">Its local connectors, floor-pad tension and lower path remain open.</text>
+<text x="900" y="568" font-size="16"></text>
+<text x="900" y="602" font-size="20">WHAT CHANGES</text>
+<text x="900" y="636" font-size="16">Locate actual masonry base/head; replace the old stock budget.</text>
+<text x="900" y="670" font-size="16">Regenerate primary/secondary layout and inventory at this new plane.</text>
+<text x="900" y="704" font-size="16">Recompute actions, receiver stiffness and dependent roof closures.</text>
+<text x="900" y="738" font-size="16"></text>
+<text x="900" y="772" font-size="20">WHAT THIS DRAWING DOES NOT ADD</text>
+<text x="900" y="806" font-size="16">No invisible ground anchor, lower wallhead or foundation is drawn.</text>
+<text x="900" y="840" font-size="16">A source-bound digital section is not structural or physical approval.</text>
+<text x="55" y="1130" font-size="15">Sources, choices and replays: project/str/studies/north-roof-seat-replay.json</text>
+<text x="55" y="1160" font-size="14">A3 landscape · 1:50 section · dashed paths are required mechanical interfaces, not fabricated solids.</text>
+</svg>

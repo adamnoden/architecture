@@ -1,3 +1,4 @@
+import { admitNorthRoofSeatChoice, calculateNorthRoofSeat, type NorthRoofSeatChoice, type NorthRoofSeatSource } from './north-roof-seat-kernel.js'
 import { admitRearEndPlateSettings, calculateRearEndPlateGeometry, type RearEndPlateSettings } from './rear-endplate-kernel.js'
 import { admitOccupiedUpperWallEdits, applyOccupiedUpperWallEdits, type OccupiedUpperWallEdits } from './occupied-upper-wall-edits.js'
 import { admitRearEastOpeningVerticalChoice, admitRearEastPantryContinuityChoice, calculateWholeFloorGravity, type RearEastOpeningVerticalChoice, type RearEastPantryContinuityChoice, type RearEastPantryContinuitySource } from './whole-floor-gravity-kernel.js'
@@ -32,6 +33,7 @@ const stairConstructionFields = ['waistNormalMm', 'landingDepthMm', 'concreteWei
   'landingFinishKnM2', 'imposedKnM2', 'finishDepthMm', 'endBlockLengthMm', 'postWidthMm', 'postMassKgM', 'postAreaCm2', 'postIxxCm4'] as const
 export interface SteelPrecastSettings {
   readonly schema: 'str-steel-precast-settings/8' | 'str-steel-precast-settings/9' | 'str-steel-precast-settings/10'
+  readonly northRoofSeat?: NorthRoofSeatChoice | null
   readonly upperEnvelopeCore?: EnvelopeCoreChoice | null
   readonly rearEastOpeningVerticalTrial?: RearEastOpeningVerticalChoice | null
   readonly rearEastPantryContinuityTrial?: RearEastPantryContinuityChoice | null
@@ -80,7 +82,7 @@ export interface SteelPrecastSettings {
   readonly minimumArchClearanceMm: number
   readonly sections: Readonly<Record<'floor' | 'edge' | 'portal' | 'sill' | 'lintel', SteelSection>>
 }
-export const steelPrecastStageFields = ['schema', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'rearEastPantryContinuityTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
+export const steelPrecastStageFields = ['schema', 'northRoofSeat', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'rearEastPantryContinuityTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'firstFflMm', 'groundCeilingMm', 'plankDepthMm',
   'plankSelfWeightKnM2', 'finishDepthMm', 'finishLoadKnM2', 'camberReserveMm', 'settingReserveMm',
   'bearingBedMm', 'soffitReserveMm', 'fireSideMm', 'portalPlacement', 'bathReceiver', 'nominalSteelBearingMm',
   'opposedJointMm', 'bearingToleranceEachMm', 'steelYieldMpa', 'steelEMpa', 'permanentFactor',
@@ -93,7 +95,8 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
   if (!input || typeof input !== 'object' || Array.isArray(input)) throw new TypeError('Expected steel/precast settings')
   const value = input as Record<string, unknown>
   if (typeof value.schema !== 'string' || !['str-steel-precast-settings/8', 'str-steel-precast-settings/9', 'str-steel-precast-settings/10'].includes(value.schema)) throw new TypeError('Unsupported steel/precast case schema')
-  const fields = steelPrecastStageFields.filter(k => (k !== 'rearEndPlate' || value.schema !== 'str-steel-precast-settings/8')
+  const fields = steelPrecastStageFields.filter(k => (k !== 'northRoofSeat' || Object.hasOwn(value, k))
+    && (k !== 'rearEndPlate' || value.schema !== 'str-steel-precast-settings/8')
     && (k !== 'upperEnvelopeCore' || value.schema === 'str-steel-precast-settings/10')
     && (k !== 'rearEastOpeningVerticalTrial' && k !== 'rearEastPantryContinuityTrial'
       || value.schema === 'str-steel-precast-settings/10' && Object.hasOwn(value, k)))
@@ -104,13 +107,14 @@ export function admitSteelPrecastSettings(input: unknown): SteelPrecastSettings 
     || !['beside-planks', 'below-planks'].includes(String(value.portalPlacement))
     || !['pier-lintel', 'direct-wall'].includes(String(value.bathReceiver))) throw new TypeError('Unsupported steel/precast case')
   for (const key of steelPrecastStageFields) {
-    if (['schema', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'rearEastPantryContinuityTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
+    if (['schema', 'northRoofSeat', 'rearEndPlate', 'upperEnvelopeCore', 'rearEastOpeningVerticalTrial', 'rearEastPantryContinuityTrial', 'upperWallEdits', 'groundCut', 'bathWestPad', 'serviceSpineSupport', 'layout', 'portalBearing', 'stability', 'stairWestBearing', 'caseId', 'portalPlacement', 'bathReceiver', 'sections', 'stairConstruction'].includes(key)) continue
     if (typeof value[key] !== 'number' || !Number.isFinite(value[key]) || value[key] < 0) throw new TypeError(`Invalid finite nonnegative ${key}`)
   }
   const s = value as unknown as SteelPrecastSettings
   if (!s.bathWestPad || Object.keys(s.bathWestPad).sort().join(',') !== 'depthMm,lengthMm,requiredNominalBearingMm,requiredRemainingBearingMm'
     || Object.values(s.bathWestPad).some(v => !Number.isFinite(v) || v <= 0)
     || s.bathWestPad.requiredRemainingBearingMm > s.bathWestPad.requiredNominalBearingMm) throw new TypeError('Unsupported bath west pad settings')
+  if (Object.hasOwn(s, 'northRoofSeat')) admitNorthRoofSeatChoice(s.northRoofSeat)
   if (s.schema !== 'str-steel-precast-settings/8') admitRearEndPlateSettings(s.rearEndPlate)
   if (s.schema === 'str-steel-precast-settings/10') admitEnvelopeCoreChoice(s.upperEnvelopeCore)
   if (Object.hasOwn(s, 'rearEastOpeningVerticalTrial')) admitRearEastOpeningVerticalChoice(s.rearEastOpeningVerticalTrial)
@@ -164,6 +168,7 @@ export function analyseSimpleBeam(spanMm: number, section: Pick<SteelSection, 'i
 }
 
 export interface SteelPrecastGeometry {
+  readonly northRoofSeatSource?: Omit<NorthRoofSeatSource, 'coreCells' | 'pads' | 'currentFirstFflMm' | 'stockHeightBudgetMm' | 'proposedMasonryBaseZMm' | 'portalSection' | 'internalWallFinishBoxesXYXYMm'>
   readonly upperEnvelopeCoreSource?: EnvelopeCoreSource
   readonly rearEastOpenArchPreference?: readonly number[]
   readonly rearEastPantryContinuitySource?: RearEastPantryContinuitySource
@@ -679,6 +684,32 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
     transferAtXYMm: rearEndPlate.transferAtXYMm, floorReceiverId: 'stair-edge',
     jointIntervalMm: [rearEndPlate.childEndYMm, rearEndPlate.parentStartYMm],
     plateTopContactXYXYMm: rearEndPlate.topEdgeContactXYXYMm, plates: rearEndPlate.plates }] : [], transverseCapBoundary)
+  const northRoofSeat = Object.hasOwn(s, 'northRoofSeat') ? (() => {
+    if (!geometry.northRoofSeatSource || wholeFloorGravity.status !== 'computed-boundary-ledger'
+      || !wholeFloorGravity.upperEnvelopeCoreStock) throw new TypeError('North roof seat requires explicit current /10 upper core source geometry')
+    const native = wholeFloorGravity, stock = native.upperEnvelopeCoreStock!
+    const cells = stock.walls.flatMap(w => w.pieces.map(p => {
+      const route = native.envelopeReceiverPaths!.find(r => r.pieceId === p.id && r.wallId === w.id)
+      if (!route) throw new TypeError(`Missing north roof source core route ${p.id}`)
+      return { id: p.id, rectXYXYMm: p.rectXYXYMm, receiverId: route.receiverId, routeKind: route.kind }
+    }))
+    // Internal gross cores own their T-junction stock; envelope cells already exclude it.
+    const internal = geometry.upperWalls.map(w => {
+      const a = w.a[0] === w.b[0] ? 1 : 0, lo = Math.min(w.a[a], w.b[a]), hi = Math.max(w.a[a], w.b[a])
+      return { id: `internal/${w.id}`, rectXYXYMm: a === 0 ? [lo, w.core[0], hi, w.core[1]] : [w.core[0], lo, w.core[1], hi],
+        receiverId: `internal-wall/${w.id}`, routeKind: 'internal-gross-core-projection-only' }
+    })
+    const envelopeFinishes=stock.walls.map(w=>{const r=[...w.rectXYXYMm],normal=1-w.alongAxis;
+      r[normal]-=geometry.floorLiningDepthMm;r[normal+2]+=geometry.floorLiningDepthMm;return{id:`envelope-finish/${w.id}`,rect:r}})
+    return calculateNorthRoofSeat({ ...geometry.northRoofSeatSource,
+      internalWallFinishBoxesXYXYMm:[...envelopeFinishes,...geometry.upperWalls.map(w=>{const a=w.a[0]===w.b[0]?1:0,lo=Math.min(w.a[a],w.b[a]),hi=Math.max(w.a[a],w.b[a]);
+        return{id:w.id,rect:a===0?[lo,w.core[0]-w.faceFinish[0],hi,w.core[1]+w.faceFinish[1]]
+          :[w.core[0]-w.faceFinish[0],lo,w.core[1]+w.faceFinish[1],hi]}})], currentFirstFflMm: s.firstFflMm,
+      stockHeightBudgetMm: stock.heightBudgetMm, portalSection: {steelTopMm:portalSteelTopMm,steelBottomMm:portalSteelBottomMm,
+        beamWidthMm:s.sections.portal.widthMm,padstoneDepthMm:s.portalBearing.padstoneDepthMm,padstoneBedMm:s.bearingBedMm}, proposedMasonryBaseZMm: portalSteelTopMm+s.bearingBedMm, coreCells: [...cells, ...internal],
+      pads: native.locatedPadInterfaces.map(p => ({ id: p.padId, reactionXYMm: p.reactionXYMm,
+        wallId: portalBearings.pads.find(v => v.id === p.padId)?.wallId ?? 'unqualified-lower-receiver' })) }, s.northRoofSeat ?? null)
+  })() : null
   const knownReceiverContactDemands = wholeFloorGravity.status !== 'computed-boundary-ledger' ? [] : [
     { id: 'rear-common', members: (rearEndPlate ? [[rearWet, 0]] : [[rearWet, 0], [stairNorth, 1]]) as readonly (readonly [typeof rearWet, number])[], rect: [rearPadXMm[0], rearPadYMm[0], rearPadXMm[1], rearPadYMm[1]],
       placementBasis: 'Retained component-reaction-derived candidate pad placement; not adopted from known-load demand' },
@@ -719,7 +750,7 @@ export function calculateSteelPrecast(sourceGeometry: SteelPrecastGeometry, inpu
         boltGroupCentreXMm: boltCentreX, boltGroupUltimateEccentricShearMomentKnm: u * (stairAxis - boltCentreX) / 1000,
         parentForceOnlyResponse: wholeFloorGravity.beamTransfers.find(b => b.id === rearEndPlate.parentId)!,
         interfaceCouplesIncludedInParentBending: false, completeJointEnvelopeAccepted: false }
-    })() : null } : null, wholeFloorGravity, precastFloor, portalBearings, stability, stairWestBearing, serviceSpine, masonryServiceSpine, upperWallFloor: { ...upperWallFloor, receiverActionsJoinedToSteelComparison: masonrySpine }, servicePenetrations, transverseCapBoundary,
+    })() : null } : null, ...(northRoofSeat ? { northRoofSeat } : {}), wholeFloorGravity, precastFloor, portalBearings, stability, stairWestBearing, serviceSpine, masonryServiceSpine, upperWallFloor: { ...upperWallFloor, receiverActionsJoinedToSteelComparison: masonrySpine }, servicePenetrations, transverseCapBoundary,
     section: { availableOrdinaryFloorZoneMm: s.firstFflMm - s.groundCeilingMm, requiredOrdinaryFloorZoneMm,
       ordinaryMarginMm: s.firstFflMm - s.groundCeilingMm - requiredOrdinaryFloorZoneMm,
       plankEndTopMm, plankEndBottomMm, topBearingSteelTopMm, deepestSteelBottomMm: topBearingSteelTopMm - deepestTopBearingBeamMm,
