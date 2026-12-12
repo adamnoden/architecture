@@ -1,26 +1,25 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-VERIFY",
-  "generation": 2,
+  "generation": 3,
   "state": "claimed",
-  "leaseId": "98d82244-f98e-4a74-966d-5dbc00d48ea1",
+  "leaseId": "6a47a778-33a1-4eb3-a116-907802752f33",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-room-use-verify-book"
+    "label": "Wick ADE Study VERIFY recovery 20261212"
   },
-  "claimedAt": "2026-12-12T18:24:45.299Z",
-  "heartbeatAt": "2026-12-12T18:24:45.299Z",
-  "expiresAt": "2026-12-12T21:24:45.299Z",
-  "branch": "work/zerg-study-public-20261212",
+  "claimedAt": "2026-12-12T21:29:26.696Z",
+  "heartbeatAt": "2026-12-12T21:29:26.696Z",
+  "expiresAt": "2026-12-13T00:29:26.696Z",
+  "checkpoint": {
+    "evidence": "Preserved Work g2 predecessor; verifier 477848cb and independent closed, Chrome and rollback proof sealed",
+    "next": "Review exact closed composition independently; no public promotion before protected editor and Pages verification"
+  },
+  "branch": "work/wick-study-verify-recovery-20261212",
   "predecessor": {
-    "leaseId": "d098e86a-6bfb-4fd9-8a95-16fffb6bccc0",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
-    "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
-    }
+    "leaseId": "98d82244-f98e-4a74-966d-5dbc00d48ea1",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212"
   },
   "recoverySource": {
     "leaseId": "d098e86a-6bfb-4fd9-8a95-16fffb6bccc0",
