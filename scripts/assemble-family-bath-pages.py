@@ -3,7 +3,7 @@
 Only an explicitly reviewed `{"admitted": true}` in the tracked gate enables
 the build. Revert to false (or remove the gate) and let ordinary Pages rebuild
 from scratch to withdraw the route. This does not delete existing browser drafts.
-The four byte pins below apply only to #1712's Chrome-tested static artifact.
+The four byte pins below apply only to the Chrome-tested static artifact.
 """
 import hashlib
 from html.parser import HTMLParser
@@ -21,10 +21,10 @@ ASSETS = Path("assets/ade-door")
 REFERENCE_HOUSE = Path("reference-house/index.html")
 PREVIEW_HREF = "/architecture/door.html"
 PREVIEW_MARKER = "data-family-bath-preview"
-# #1712 fc5ffa267331aa8821be2fcb744393e9ec2fcc66; Actions 48097175016 artifact 16183214180.
+# Stage provenance and resize proof: project/ade/public-door-result.md.
 PINS = {
-    Path("door.html"): "4aa19eb394827ed36c70ae599a425910161d5f84d7d7ed938616f686a2b91edf",
-    ASSETS / "door-BhRtH7Ka.js": "22b8fc19178a0891b7bb8685aa7bb76a3d79ddd417ea986028ee1e22dffcbc2c",
+    Path("door.html"): "65f32e3bd67cfbace6aed2f95169246c3b5d4f4aa9ec0510a89ce4a6fda33d9f",
+    ASSETS / "door-ChBIGV3K.js": "9a74f45915034ab4dad0a6fd31cb2a4b4e6cc96c38d5ee72cb5f617bb9a97e0f",
     ASSETS / "door-Dhik-WQg.css": "58690d9b5fb89ce0d7ad92486002f2d0ec9757a0957a7c2734329addac4f3534",
     ASSETS / "plan-worker-CDJayAmM.js": "6029576d78f3d916cddac8f274c4feb5780649ebae27204d6145a184cf92704c",
 }
