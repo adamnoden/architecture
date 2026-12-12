@@ -9,11 +9,11 @@
     "label": "Zerg Rush G Study window operation"
   },
   "claimedAt": "2026-12-12T14:45:47.406Z",
-  "heartbeatAt": "2026-12-12T15:24:21.010Z",
-  "expiresAt": "2026-12-12T16:09:21.010Z",
+  "heartbeatAt": "2026-12-12T15:34:13.827Z",
+  "expiresAt": "2026-12-12T16:19:13.827Z",
   "checkpoint": {
     "evidence": "Draft #1769 7d410b50a48a369d954fd471a2d249307293b1d6 tree 95db56d6dfc34cacc1029544604e76b70a90d483 base 63e46ce5. Fixed G1 control, trial 44 clear grip. Targeted 17/17, no-emit, integrity and source audit0. Book independent review comment 7653852032 and PLT proof passed.",
-    "next": "Exact CI, commander handoff and fresh preflight.",
+    "next": "Check CI and commander preflight. Unadmitted child fbc88d92fc63e72e84dbc06c774409ab74fc067a on work/zerg-study-retained-seat-20261212, #1769 comment 7654394685, targeted 9/9. Keep fixed control.",
     "blocker": "No measured flush tongue handoff, loose retainer capture, verified rear fixing, positive keeper or loaded handling."
   },
   "branch": "work/zerg-study-window-operation-20261212",
