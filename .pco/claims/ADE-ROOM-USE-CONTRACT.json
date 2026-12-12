@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-CONTRACT",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "806a9885-3960-4f5f-a826-419d1613624a",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "e8d13c95-3a24-40a2-99d2-72e0a1051eb3",
   "holder": {
     "kind": "chatgpt",
-    "label": "room-use-design-contract"
+    "label": "Operation Zerg Rush Captain F"
   },
-  "claimedAt": "2026-12-11T22:45:51.715Z",
-  "heartbeatAt": "2026-12-12T00:43:41.357Z",
-  "expiresAt": "2026-12-12T00:43:41.357Z",
-  "branch": "work/ade-room-use-20261211",
-  "note": "Explicit owner-assigned worker, exceptional additive bootstrap against exact registry PR #1746 graph. PCO-ROOM-USE already holds dispatcher fail-closed until registration lands. Scoped feature draft only, no merge/deployment. Each worker owns separate files and lease. Source main bed78169f6e509ba472f02a313d95fafaf35047e.",
-  "pr": 1751,
+  "claimedAt": "2026-12-12T18:23:30.804Z",
+  "heartbeatAt": "2026-12-12T18:23:30.804Z",
+  "expiresAt": "2026-12-12T21:23:30.804Z",
   "checkpoint": {
-    "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-    "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+    "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed intent and typed admission test",
+    "next": "Recover and verify exact source on registered base 510f812e"
   },
-  "releasedAt": "2026-12-12T00:43:41.357Z",
-  "releaseReason": "handoff"
+  "branch": "work/zerg-study-public-20261212",
+  "predecessor": {
+    "leaseId": "806a9885-3960-4f5f-a826-419d1613624a",
+    "generation": 1,
+    "branch": "work/ade-room-use-20261211",
+    "pr": 1751,
+    "checkpoint": {
+      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
+      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "806a9885-3960-4f5f-a826-419d1613624a",
+    "generation": 1,
+    "branch": "work/ade-room-use-20261211",
+    "pr": 1751,
+    "checkpoint": {
+      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
+      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+    }
+  }
 }
