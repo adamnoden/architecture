@@ -9,11 +9,11 @@
     "label": "Wick directed Study contract recovery 20261212"
   },
   "claimedAt": "2026-12-12T21:40:51.080Z",
-  "heartbeatAt": "2026-12-12T21:40:51.080Z",
-  "expiresAt": "2026-12-13T00:35:51.080Z",
+  "heartbeatAt": "2026-12-12T21:45:48.554Z",
+  "expiresAt": "2026-12-13T00:34:48.554Z",
   "checkpoint": {
-    "evidence": "Exact typed intent and tests from frozen 477848c, blobs 26298361/276c4c6e, match historical Work source. Native manual-ready on 7dcda6d.",
-    "next": "Independently check the accepted nominal plan and typed JSON boundaries; send exact evidence to sole combined Study writer; no direct feature branch writes."
+    "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; independent paid-free nominal contract 3+74, receipt 9ca24d34, exact immutable intent+test.",
+    "next": "Same owned contract record only. Sole integrated writer oversees exact hosted closed review; no public admission, no readiness or lease transfer."
   },
   "branch": "work/wick-study-ui-closed-recovery-20261212",
   "note": "Owner-directed CONTRACT only for the single closed Study-to-dry-reading-room operation. Design, CCR, UI, draft, VERIFY and public deployment separately owned.",
@@ -34,5 +34,6 @@
       "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed intent and typed admission test",
       "next": "Recover and verify exact source on registered base 510f812e"
     }
-  }
+  },
+  "pr": 1774
 }
