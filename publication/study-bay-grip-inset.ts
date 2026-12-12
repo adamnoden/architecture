@@ -3,7 +3,6 @@ import type { compileStudyBayTrial } from '../compiler/reference-house/current-d
 export const studyBayGripInsetSource = 'project/ias/studies/removable-study-bay/results.json'
 
 const timberImagePattern = /<img class="hk-plate-drawing" src="\.\.\/\.\.\/publication\/current\/study-timber\.svg"[^>]*>/g
-const approvalSentence = ' Owner aesthetic approval remains open.'
 
 const style = `<style>
 .study-bay-grip { position: absolute; left: 22mm; right: 22mm; top: calc(176mm + (var(--publication-page-height) - 250mm) * .18); border-top: .18mm solid #aaa; font: 8.3pt/1.38 var(--publication-sans); color: #222; }
@@ -28,8 +27,8 @@ export function insertStudyBayGripInset(markdown: string, source: string): strin
     throw new Error('Study bay inset requires the rejected grip replay and its geometry.')
   }
   const [timberImage, duplicate] = markdown.match(timberImagePattern) ?? []
-  if (!timberImage || duplicate || markdown.includes('study-bay-grip-columns') || markdown.split(approvalSentence).length !== 2) {
-    throw new Error('Study bay inset requires one unmodified timber illustration and caption.')
+  if (!timberImage || duplicate || markdown.includes('study-bay-grip-columns')) {
+    throw new Error('Study bay inset requires one timber illustration without an inset.')
   }
 
   const { selected, geometry, checks, request: { parameters } } = failed
@@ -72,5 +71,5 @@ export function insertStudyBayGripInset(markdown: string, source: string): strin
 </div>
 <p class="study-bay-grip-conclusion">The ${finger} mm grip fails and the face stays seated. Withdrawal would require a straight ${draw} mm draw.</p>
 </div>`
-  return markdown.replace(timberImage, () => `${timberImage}\n${inset}`).replace(approvalSentence, '')
+  return markdown.replace(timberImage, () => `${timberImage}\n${inset}`)
 }
