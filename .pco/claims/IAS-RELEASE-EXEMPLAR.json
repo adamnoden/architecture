@@ -9,11 +9,11 @@
     "label": "Zerg Rush G Study window operation"
   },
   "claimedAt": "2026-12-12T14:45:47.406Z",
-  "heartbeatAt": "2026-12-12T14:56:27.770Z",
-  "expiresAt": "2026-12-12T15:41:27.770Z",
+  "heartbeatAt": "2026-12-12T15:03:52.811Z",
+  "expiresAt": "2026-12-12T15:48:52.811Z",
   "checkpoint": {
-    "evidence": "Base 63e46ce5. SW200 south/4/0/0 fixed G1 comparator and guarded dry slide. 27 to 51 clear through fixing comparator; no installed hardware. Six tests pass on first geometry.",
-    "next": "Verify hand sequence, independent hard support and all five driver strokes before review. Preserve untouched historical trial and release plates.",
+    "evidence": "Draft #1769 7d410b50a48a369d954fd471a2d249307293b1d6 tree 95db56d6dfc34cacc1029544604e76b70a90d483 base 63e46ce5. Fixed G1 control, trial 44 clear grip. Targeted 17/17, no-emit, integrity and source audit0.",
+    "next": "Book independent review, exact CI, commander handoff and fresh preflight.",
     "blocker": "No measured flush tongue handoff, loose retainer capture, verified rear fixing, positive keeper or loaded handling."
   },
   "branch": "work/zerg-study-window-operation-20261212",
@@ -38,5 +38,6 @@
       "next": "Observe natural exact Validate, ADE, signed wind and PLT; separate root Pages readback and GO required before any readiness.",
       "blocker": "No changed basis or geometry; no accepted thicker floor or physical approval."
     }
-  }
+  },
+  "pr": 1769
 }
