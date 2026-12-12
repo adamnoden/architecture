@@ -1,39 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-WAIT",
-  "generation": 2,
+  "generation": 3,
   "state": "claimed",
-  "leaseId": "2d3400a3-0f52-44e1-95ac-ea2b91ee8116",
+  "leaseId": "021af0b1-409e-46ac-8007-bfa2c0f78b2b",
   "holder": {
-    "kind": "codex",
-    "label": "OVID-ZERG commander serial CI"
+    "kind": "chatgpt",
+    "label": "Wick PCO-CI-WAIT directed recovery"
   },
-  "claimedAt": "2026-12-12T18:24:25.274Z",
-  "heartbeatAt": "2026-12-12T18:24:25.274Z",
-  "expiresAt": "2026-12-12T21:24:25.274Z",
+  "claimedAt": "2026-12-12T21:28:13.960Z",
+  "heartbeatAt": "2026-12-12T21:28:13.960Z",
+  "expiresAt": "2026-12-13T00:28:13.960Z",
   "checkpoint": {
-    "evidence": "Registered main510f812e after1758 and reviewed reader batch; original patcha39aa75c and independent7653734218; no optimisation active yet",
-    "next": "Apply exact serial patch, preserve receipts/failures, selectively replay bindings, independent STR review and one ordinary exact-head canary"
+    "evidence": "Verified a2e198c6 and 16-path d7f255c4 private handoff; predecessor preserved",
+    "next": "Assemble exact owned draft on current main; ordinary exact-head CI and independent review; no merge ahead of 1772"
   },
-  "branch": "work/zerg-ci-serial-20261212",
+  "branch": "work/wick-ci-wait-recovery-g3-20261212",
   "predecessor": {
-    "leaseId": "2ab1d06b-8796-4e0d-a530-b7ba57283352",
-    "generation": 1,
-    "branch": "work/zerg-room-use-registration-20261212",
-    "pr": 1758,
+    "leaseId": "2d3400a3-0f52-44e1-95ac-ea2b91ee8116",
+    "generation": 2,
+    "branch": "work/zerg-ci-serial-20261212",
     "checkpoint": {
-      "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
-      "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
+      "evidence": "Registered main510f812e after1758 and reviewed reader batch; original patcha39aa75c and independent7653734218; no optimisation active yet",
+      "next": "Apply exact serial patch, preserve receipts/failures, selectively replay bindings, independent STR review and one ordinary exact-head canary"
     }
   },
   "recoverySource": {
-    "leaseId": "2ab1d06b-8796-4e0d-a530-b7ba57283352",
-    "generation": 1,
-    "branch": "work/zerg-room-use-registration-20261212",
-    "pr": 1758,
+    "leaseId": "2d3400a3-0f52-44e1-95ac-ea2b91ee8116",
+    "generation": 2,
+    "branch": "work/zerg-ci-serial-20261212",
     "checkpoint": {
-      "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
-      "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
+      "evidence": "Registered main510f812e after1758 and reviewed reader batch; original patcha39aa75c and independent7653734218; no optimisation active yet",
+      "next": "Apply exact serial patch, preserve receipts/failures, selectively replay bindings, independent STR review and one ordinary exact-head canary"
     }
   }
 }
