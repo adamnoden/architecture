@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 92,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "84b5ad01-ff21-43b5-bac6-6fdf236ef8b5",
   "holder": {
     "kind": "chatgpt",
     "label": "plant-complete-exchange-commander"
   },
   "claimedAt": "2026-12-11T22:33:59.240Z",
-  "heartbeatAt": "2026-12-12T00:36:33.460Z",
-  "expiresAt": "2026-12-12T01:21:33.460Z",
+  "heartbeatAt": "2026-12-12T00:48:01.296Z",
+  "expiresAt": "2026-12-12T00:48:01.296Z",
   "branch": "work/plant-complete-exchange-20261211",
   "note": "Owner-directed plant-only comparison from isolation interfaces; five subordinate evidence/implementation reviewers, one scoped draft PR; incoming route unchanged",
   "predecessor": {
@@ -36,9 +36,11 @@
     }
   },
   "checkpoint": {
-    "evidence": "Observed00:36UTC: exact1917a0fc unchanged, publication and finite/editor passed; full health, ground, native and main browser proof running; seven wind programmes green. Reviewed three-sheet PDF and replay sources durable in draft1752.",
-    "next": "Observe remaining exact-head CI to terminal result, fix only scoped failures, post final evidence and release lease with retained draft.",
-    "blocker": "Hardware GA/parting/tool dimensions and physical drainage/support/controlled-handling tests remain unassessed; no direct Wick channel or current Work URL."
+    "evidence": "Draft1752 exact1917a0fc/treeb90cd1c; reviewed rejection, PDF and replays retained. All specialist Validate jobs, ADE and PLT passed; full health and wind9 pending. Offline checkpoint comment7640417187.",
+    "next": "Finish read-only CI observation. Resume from this exact draft if a scoped failure requires work, reacquiring before edits. Obtain exact factory GA before physical interface/drain/support/handling trials.",
+    "blocker": "Execution environment offline502; no local execution or scratch cleanup. Actual hardware, drainage and handling unassessed. Gateway1089 release comment failed and reconciled absent; connector-only CAS release under explicit bounded-owner authority."
   },
-  "pr": 1752
+  "pr": 1752,
+  "releasedAt": "2026-12-12T00:48:01.296Z",
+  "releaseReason": "handoff"
 }
