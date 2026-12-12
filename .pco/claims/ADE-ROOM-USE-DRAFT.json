@@ -1,39 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 2,
+  "generation": 3,
   "state": "claimed",
-  "leaseId": "b0104594-0fbd-40c8-b820-c587c6d4c86b",
+  "leaseId": "8929f585-3379-488c-92ac-36669943310a",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-study-ci-critic"
+    "label": "Wick ADE Study DRAFT recovery 20261212"
   },
-  "claimedAt": "2026-12-12T18:24:03.759Z",
-  "heartbeatAt": "2026-12-12T18:29:24.887Z",
-  "expiresAt": "2026-12-12T21:29:24.887Z",
-  "branch": "work/zerg-study-public-20261212",
+  "claimedAt": "2026-12-12T21:41:42.011Z",
+  "heartbeatAt": "2026-12-12T21:41:42.011Z",
+  "expiresAt": "2026-12-13T00:41:42.011Z",
+  "checkpoint": {
+    "evidence": "Work draft engine a0d9e6d6, closed Work 477848cb; proposed sole UI assembly 8217188a; no public admission",
+    "next": "Independently check exact current draft persistence and typed evidence source; hand receipt to sole Study UI integration owner; keep Pages closed"
+  },
+  "branch": "work/wick-study-ui-closed-recovery-20261212",
   "predecessor": {
-    "leaseId": "2d287661-d599-494d-9177-b2ad14fedfc6",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "b0104594-0fbd-40c8-b820-c587c6d4c86b",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "Draft engine on work/zerg-study-draft-20261212 at a0d9e6d66b0ef1913d2025c599a29c0889a37e0b over ef638504. 7/7 native and targeted strict TypeScript passed. Independent 340-transition model matched.",
+      "next": "Integrate isolated Study controls with the UI and verify actual browser Web Lock behaviour. Associate the ordinary public integration PR after creation."
     }
   },
   "recoverySource": {
-    "leaseId": "2d287661-d599-494d-9177-b2ad14fedfc6",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "b0104594-0fbd-40c8-b820-c587c6d4c86b",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "Draft engine on work/zerg-study-draft-20261212 at a0d9e6d66b0ef1913d2025c599a29c0889a37e0b over ef638504. 7/7 native and targeted strict TypeScript passed. Independent 340-transition model matched.",
+      "next": "Integrate isolated Study controls with the UI and verify actual browser Web Lock behaviour. Associate the ordinary public integration PR after creation."
     }
-  },
-  "checkpoint": {
-    "evidence": "Draft engine on work/zerg-study-draft-20261212 at a0d9e6d66b0ef1913d2025c599a29c0889a37e0b over ef638504. 7/7 native and targeted strict TypeScript passed. Independent 340-transition model matched.",
-    "next": "Integrate isolated Study controls with the UI and verify actual browser Web Lock behaviour. Associate the ordinary public integration PR after creation."
   }
 }
