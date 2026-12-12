@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 10,
-  "state": "released",
-  "leaseId": "bfae85a1-7a85-4604-96e8-63d284ca0fe9",
+  "generation": 11,
+  "state": "claimed",
+  "leaseId": "02dd9e04-dc5d-43e3-80a8-88b462ea9afd",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick bounded RWT study 20261212"
+    "label": "Zerg Water drainage 20261212"
   },
-  "claimedAt": "2026-12-12T02:36:03.341Z",
-  "heartbeatAt": "2026-12-12T05:27:08.912Z",
-  "expiresAt": "2026-12-12T05:27:08.912Z",
-  "branch": "work/wick-rwt-ground-join-evidence-20261212",
-  "note": "Owner-directed evidence-only RWT rejection and exact archived Y6900 figure. No STR, geometry, deployment, or lifecycle change; retain #1747 as historical.",
+  "claimedAt": "2026-12-12T13:52:55.927Z",
+  "heartbeatAt": "2026-12-12T13:52:55.927Z",
+  "expiresAt": "2026-12-12T15:22:55.927Z",
+  "branch": "work/zerg-rwt-catch-end-20261212",
+  "note": "Directed pre-site native shortened catch-pipe and independent drop study. No change to shared compilation or selected geometry.",
   "predecessor": {
-    "leaseId": "b6d5ab5a-2c26-4793-9841-907625fe3633",
-    "generation": 9,
-    "branch": "work/rwt-visible-ground-warning-20261211",
-    "pr": 1747,
+    "leaseId": "bfae85a1-7a85-4604-96e8-63d284ca0fe9",
+    "generation": 10,
+    "branch": "work/wick-rwt-ground-join-evidence-20261212",
+    "pr": 1754,
     "checkpoint": {
-      "evidence": "Observation/known-interface checks and independent source audit passed. Broad verification found binding-only WC stale pin; fresh STR generation95 owns minimal consumer repair and seven WC tests pass.",
-      "next": "Complete STR and RHC1 runs, reconcile manuscript-only current main, publish reviewed pin repair, observe exact-head hosted health.",
-      "blocker": "Actual first harmful entry and distinct catch receiver remain absent; publication figures need pinned Chrome; canonical local tsx CLI has Unix-pipe EPERM."
+      "evidence": "Draft #1754 exact afd1bf03f007256fdf75727b6551144470e488bf/tree bcb2b585157274236acb1d696fa4d40d0d94ae88 on base 7f4584953e5f66230e229b050cd1b1e4b67acc52; only RWT existing source note and exact archived Y6900 SVG; four native input algebra intersections verified.",
+      "next": "Observe natural exact-head Validate; hold draft and reaffirm normal preflight until separate direction.",
+      "blocker": "No receiving-detail selection, installed geometry, actual first harm, warning performance, lifecycle or public plate admission."
     }
   },
   "recoverySource": {
-    "leaseId": "b6d5ab5a-2c26-4793-9841-907625fe3633",
-    "generation": 9,
-    "branch": "work/rwt-visible-ground-warning-20261211",
-    "pr": 1747,
+    "leaseId": "bfae85a1-7a85-4604-96e8-63d284ca0fe9",
+    "generation": 10,
+    "branch": "work/wick-rwt-ground-join-evidence-20261212",
+    "pr": 1754,
     "checkpoint": {
-      "evidence": "Observation/known-interface checks and independent source audit passed. Broad verification found binding-only WC stale pin; fresh STR generation95 owns minimal consumer repair and seven WC tests pass.",
-      "next": "Complete STR and RHC1 runs, reconcile manuscript-only current main, publish reviewed pin repair, observe exact-head hosted health.",
-      "blocker": "Actual first harmful entry and distinct catch receiver remain absent; publication figures need pinned Chrome; canonical local tsx CLI has Unix-pipe EPERM."
+      "evidence": "Draft #1754 exact afd1bf03f007256fdf75727b6551144470e488bf/tree bcb2b585157274236acb1d696fa4d40d0d94ae88 on base 7f4584953e5f66230e229b050cd1b1e4b67acc52; only RWT existing source note and exact archived Y6900 SVG; four native input algebra intersections verified.",
+      "next": "Observe natural exact-head Validate; hold draft and reaffirm normal preflight until separate direction.",
+      "blocker": "No receiving-detail selection, installed geometry, actual first harm, warning performance, lifecycle or public plate admission."
     }
-  },
-  "pr": 1754,
-  "checkpoint": {
-    "evidence": "Draft #1754 exact afd1bf03f007256fdf75727b6551144470e488bf/tree bcb2b585157274236acb1d696fa4d40d0d94ae88 on base 7f4584953e5f66230e229b050cd1b1e4b67acc52; only RWT existing source note and exact archived Y6900 SVG; four native input algebra intersections verified.",
-    "next": "Observe natural exact-head Validate; hold draft and reaffirm normal preflight until separate direction.",
-    "blocker": "No receiving-detail selection, installed geometry, actual first harm, warning performance, lifecycle or public plate admission."
-  },
-  "releasedAt": "2026-12-12T05:27:08.912Z",
-  "releaseReason": "handoff"
+  }
 }
