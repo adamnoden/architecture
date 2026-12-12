@@ -9,8 +9,8 @@
     "label": "Zerg Rush G Study high transfer"
   },
   "claimedAt": "2026-12-12T13:40:16.272Z",
-  "heartbeatAt": "2026-12-12T14:10:11.703Z",
-  "expiresAt": "2026-12-12T14:55:11.703Z",
+  "heartbeatAt": "2026-12-12T14:20:48.907Z",
+  "expiresAt": "2026-12-12T15:05:48.907Z",
   "branch": "work/zerg-study-high-transfer-20261212",
   "predecessor": {
     "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
@@ -36,8 +36,8 @@
   },
   "pr": 1760,
   "checkpoint": {
-    "evidence": "PR 1760 head 5487c1dde068155a8056c88ec7b977e54380d193 base 63e46ce5. Stop-first correction; live SW200 upper transfer through first contact, retained socket rejects. Tests 13/13, typecheck, integrity, audit zero. PLT proof and publication passed.",
-    "next": "Independent review and exact-head Validate then commander decision and fresh preflight. Preserve #1750 unadmitted. Future two-keeper and portable-lamp trial is separate from #1760.",
+    "evidence": "PR 1760 head 5487c1dde068155a8056c88ec7b977e54380d193 base 63e46ce5. Stop-first correction; live SW200 upper transfer through first contact, retained socket rejects. Tests 13/13, typecheck, integrity, audit zero. Independent review comment 7653048073 and PLT proof passed.",
+    "next": "Full exact-head Validate then commander decision and fresh preflight. Preserve #1750 unadmitted. Future two-keeper and portable-lamp trial is separate from #1760.",
     "blocker": "No complete replacement, handling or installation acceptance."
   }
 }
