@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 92,
-  "state": "released",
-  "leaseId": "84b5ad01-ff21-43b5-bac6-6fdf236ef8b5",
+  "generation": 93,
+  "state": "claimed",
+  "leaseId": "aae421b4-3db6-4f8f-b3df-a67f91bd6075",
   "holder": {
     "kind": "chatgpt",
-    "label": "plant-complete-exchange-commander"
+    "label": "Wick bounded Plant exchange study 20261212"
   },
-  "claimedAt": "2026-12-11T22:33:59.240Z",
-  "heartbeatAt": "2026-12-12T00:48:01.296Z",
-  "expiresAt": "2026-12-12T00:48:01.296Z",
-  "branch": "work/plant-complete-exchange-20261211",
-  "note": "Owner-directed plant-only comparison from isolation interfaces; five subordinate evidence/implementation reviewers, one scoped draft PR; incoming route unchanged",
+  "claimedAt": "2026-12-12T05:30:32.297Z",
+  "heartbeatAt": "2026-12-12T05:30:32.297Z",
+  "expiresAt": "2026-12-12T09:30:32.297Z",
+  "branch": "work/wick-had-plant-exchange-rejection-20261212",
+  "note": "Owner-directed one-note Plant exchange rejection with immutable archived provenance only. No route, installation, source-model, SVG, design, lifecycle or STR change.",
   "predecessor": {
-    "leaseId": "229f681c-d215-496d-9171-0d1736c1b40f",
-    "generation": 91,
-    "branch": "work/wick-had-high-inlet-evidence-20261211",
-    "pr": 1739,
+    "leaseId": "84b5ad01-ff21-43b5-bac6-6fdf236ef8b5",
+    "generation": 92,
+    "branch": "work/plant-complete-exchange-20261211",
+    "pr": 1752,
     "checkpoint": {
-      "evidence": "Draft #1739 exact head 000188a7, actual base 9a5379a4, tree fb7014aa; one path, source-bound retained Plant door comparison and exact adverse replay.",
-      "next": "Wait for exact natural Validate and separate owner-directed publication decision; no ready or merge.",
-      "blocker": "Excluded high straight route only; no alternative trajectory, selected system, installation or lifecycle acceptance."
+      "evidence": "Draft1752 exact1917a0fc/treeb90cd1c; reviewed rejection, PDF and replays retained. All specialist Validate jobs, ADE and PLT passed; full health and wind9 pending. Offline checkpoint comment7640417187.",
+      "next": "Finish read-only CI observation. Resume from this exact draft if a scoped failure requires work, reacquiring before edits. Obtain exact factory GA before physical interface/drain/support/handling trials.",
+      "blocker": "Execution environment offline502; no local execution or scratch cleanup. Actual hardware, drainage and handling unassessed. Gateway1089 release comment failed and reconciled absent; connector-only CAS release under explicit bounded-owner authority."
     }
   },
   "recoverySource": {
-    "leaseId": "229f681c-d215-496d-9171-0d1736c1b40f",
-    "generation": 91,
-    "branch": "work/wick-had-high-inlet-evidence-20261211",
-    "pr": 1739,
+    "leaseId": "84b5ad01-ff21-43b5-bac6-6fdf236ef8b5",
+    "generation": 92,
+    "branch": "work/plant-complete-exchange-20261211",
+    "pr": 1752,
     "checkpoint": {
-      "evidence": "Draft #1739 exact head 000188a7, actual base 9a5379a4, tree fb7014aa; one path, source-bound retained Plant door comparison and exact adverse replay.",
-      "next": "Wait for exact natural Validate and separate owner-directed publication decision; no ready or merge.",
-      "blocker": "Excluded high straight route only; no alternative trajectory, selected system, installation or lifecycle acceptance."
+      "evidence": "Draft1752 exact1917a0fc/treeb90cd1c; reviewed rejection, PDF and replays retained. All specialist Validate jobs, ADE and PLT passed; full health and wind9 pending. Offline checkpoint comment7640417187.",
+      "next": "Finish read-only CI observation. Resume from this exact draft if a scoped failure requires work, reacquiring before edits. Obtain exact factory GA before physical interface/drain/support/handling trials.",
+      "blocker": "Execution environment offline502; no local execution or scratch cleanup. Actual hardware, drainage and handling unassessed. Gateway1089 release comment failed and reconciled absent; connector-only CAS release under explicit bounded-owner authority."
     }
-  },
-  "checkpoint": {
-    "evidence": "Draft1752 exact1917a0fc/treeb90cd1c; reviewed rejection, PDF and replays retained. All specialist Validate jobs, ADE and PLT passed; full health and wind9 pending. Offline checkpoint comment7640417187.",
-    "next": "Finish read-only CI observation. Resume from this exact draft if a scoped failure requires work, reacquiring before edits. Obtain exact factory GA before physical interface/drain/support/handling trials.",
-    "blocker": "Execution environment offline502; no local execution or scratch cleanup. Actual hardware, drainage and handling unassessed. Gateway1089 release comment failed and reconciled absent; connector-only CAS release under explicit bounded-owner authority."
-  },
-  "pr": 1752,
-  "releasedAt": "2026-12-12T00:48:01.296Z",
-  "releaseReason": "handoff"
+  }
 }
