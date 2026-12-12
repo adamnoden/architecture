@@ -9,8 +9,8 @@
     "label": "Zerg Water drainage 20261212"
   },
   "claimedAt": "2026-12-12T13:52:55.927Z",
-  "heartbeatAt": "2026-12-12T13:59:15.652Z",
-  "expiresAt": "2026-12-12T15:29:15.652Z",
+  "heartbeatAt": "2026-12-12T14:15:44.879Z",
+  "expiresAt": "2026-12-12T15:45:44.879Z",
   "branch": "work/zerg-rwt-catch-end-20261212",
   "note": "Directed pre-site native shortened catch-pipe and independent drop study. No change to shared compilation or selected geometry.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1762,
   "checkpoint": {
-    "evidence": "Draft 1762 head 1f569b880b36869ef2d0dda68b80c77bf4346187 tree 8249963b71ec9a5e6af30b58de91596406bafcfb. Native RWT 231/231; existing direct, shortened local keepout and adverse cases verified.",
-    "next": "Obtain independent geometric review and exact-head hosted validation, then command publication preflight.",
-    "blocker": "Actual distinct downward continuation, local leak duty, fitting support and dry-side clearing remain unspecified; no operational acceptance."
+    "evidence": "Draft 1762 diagnostic fix exact af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Independent exact alias recheck, focused 4/4, native RWT 231/231.",
+    "next": "Watch exact-head Validate run 48983063196 and perform fresh command publication preflight before any merge.",
+    "blocker": "Distinct downward continuation, local leak duty, fitting support and dry-side clearing remain unspecified; no operational acceptance."
   }
 }
