@@ -9,8 +9,8 @@
     "label": "Study lighting feed replacement commander"
   },
   "claimedAt": "2026-12-11T22:35:57.880Z",
-  "heartbeatAt": "2026-12-11T23:51:30.045Z",
-  "expiresAt": "2026-12-12T00:36:30.045Z",
+  "heartbeatAt": "2026-12-12T00:22:53.630Z",
+  "expiresAt": "2026-12-12T01:07:53.630Z",
   "branch": "work/study-lighting-feed-renewal-20261211",
   "predecessor": {
     "leaseId": "7d89c7f1-8209-411d-b712-e18a3d2c4683",
@@ -36,8 +36,8 @@
   },
   "pr": 1750,
   "checkpoint": {
-    "evidence": "PR1750 head7faf26c5 baseline539 verified11tests plusproducerpublicationvisualtype; v5worktree finite-tip/release controls underdevelopment",
-    "next": "Test simpler feedoperation leavingtopface installed and ordinaryfixedentryD offset; retain actualreleasefailures ascontrols",
-    "blocker": "Fullrawfeedtransfer and suppliedPyroprotection remain unsupported; no hardwarequalification"
+    "evidence": "Primary7faf baseline11green; WIP2d81594 candidatebranch preserved. SelectedordinaryD20 formal61phases0fail,closed8.401/socket8.380/fullwall1.141; finalorder+20",
+    "next": "Promote sharedD20path+analyticlength into currentfeed, finish tests/regeneration and selectedSVG, publish samePR",
+    "blocker": "Rawprotectedtip-to-formingtransfer and suppliedhardware qualification still explicitly unsupported"
   }
 }
