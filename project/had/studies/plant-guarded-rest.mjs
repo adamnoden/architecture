@@ -4,15 +4,34 @@ import { segmentBoxDistance, segmentDistance } from './service-interface-geometr
 
 const vector = (value, size) => Array.isArray(value) && value.length === size && value.every(Number.isFinite)
 const atGround = p => [...p, 0]
+const requiredCargo = ['actual-cylinder-full-profile', 'actual-buffer-full-profile']
 
 export function readGuardedRestStudy() {
   return JSON.parse(readFileSync(new URL('./plant-guarded-rest-case.json', import.meta.url), 'utf8'))
 }
 
 export function compareGuardedRest(review, study) {
-  if (review?.schema !== 'had-plant-exchange-review/1' || review.datum !== 'occupied-ground-FFL' ||
-      review.completeOperationDemonstrated !== false || typeof review.sourceDigest !== 'string') {
+  if (review?.schema !== 'had-plant-exchange-review/1' || review.units !== 'mm' ||
+      review.datum !== 'occupied-ground-FFL' || review.completeOperationDemonstrated !== false ||
+      typeof review.sourceDigest !== 'string' || review.sourceDigest.length !== 64 ||
+      !/^[0-9a-f]{64}$/.test(review.sourceDigest)) {
     throw new TypeError('The fitted east-deck study needs the ordinary occupied-FFL Plant exchange review')
+  }
+  const { geometry, loads: cargo, settingEachMm: setting, requiredClearanceMm: required } = review
+  if (!vector(geometry?.deckPlanMm, 4) || geometry.deckPlanMm.slice(2).some(n => n <= 0) ||
+      !vector(geometry.openingYMm, 2) || geometry.openingYMm[0] >= geometry.openingYMm[1] ||
+      ![geometry.guardMm, setting, required, review.throat?.operatorWidthComparisonMm].every(n => Number.isFinite(n) && n > 0) ||
+      !Array.isArray(geometry.objects) || !geometry.objects.length ||
+      geometry.objects.some(object => !vector(object?.boxMm, 6) || object.boxMm.slice(3).some(n => n <= 0))) {
+    throw new TypeError('Expected the fitted opening, guarded deck, occupied obstacles and setting allowances in mm')
+  }
+  if (!Array.isArray(cargo) || cargo.length !== requiredCargo.length ||
+      !requiredCargo.every(id => cargo.some(load => load?.id === id)) || cargo.some(load => {
+        const { pathMm, radiusMm, heightMm } = load.profile ?? {}
+        return ![radiusMm, heightMm].every(n => Number.isFinite(n) && n > 0) ||
+          !Array.isArray(pathMm) || pathMm.length < 2 || !pathMm.every(p => vector(p, 2)) || !Array.isArray(load.failures)
+      })) {
+    throw new TypeError('Expected both complete finite source cargo profiles and their upstream failures')
   }
   const { eastRestExtensionMm: extension, clearGateYMm, southLeafWidthMm,
     westGuardAndGateBandsMm, outsideRetreatPathMm } = study
@@ -20,20 +39,21 @@ export function compareGuardedRest(review, study) {
       !Number.isFinite(extension) || extension < 0 || !vector(clearGateYMm, 2) ||
       !Number.isFinite(southLeafWidthMm) || !vector(westGuardAndGateBandsMm, 3) ||
       westGuardAndGateBandsMm.some(n => n <= 0) || !Array.isArray(outsideRetreatPathMm) ||
-      outsideRetreatPathMm.length !== 2 || !outsideRetreatPathMm.every(p => vector(p, 2))) {
+      outsideRetreatPathMm.length !== 2 || !outsideRetreatPathMm.every(p => vector(p, 2)) ||
+      outsideRetreatPathMm[0].every((n, k) => n === outsideRetreatPathMm[1][k])) {
     throw new TypeError('Expected a non-negative rest extension, gate bands and interval, split and two retreat points')
   }
 
-  const { deckPlanMm: [west, south, width, depth], guardMm, openingYMm } = review.geometry
+  const { deckPlanMm: [west, south, width, depth], guardMm, openingYMm } = geometry
   const [fixedGuardDepth, separation, gateDepth] = westGuardAndGateBandsMm
   const gateX = west + fixedGuardDepth + separation
   const [gateLow, gateHigh] = clearGateYMm
   const northLeafWidthMm = gateHigh - gateLow - southLeafWidthMm
   const east = west + width
   const north = south + depth
-  const { settingEachMm: setting, requiredClearanceMm: required } = review
   const operatorRadiusMm = review.throat.operatorWidthComparisonMm / 2
-  if (southLeafWidthMm <= 0 || northLeafWidthMm <= 0 || gateLow < openingYMm[0] || gateHigh > openingYMm[1]) {
+  if (southLeafWidthMm <= 0 || northLeafWidthMm <= 0 ||
+      gateLow < openingYMm[0] || gateHigh > openingYMm[1] || gateLow <= south + guardMm || gateHigh >= north - guardMm) {
     throw new RangeError('Expected two nonzero gate leaves within the fitted opening projection')
   }
 
@@ -60,7 +80,7 @@ export function compareGuardedRest(review, study) {
     movingLeaves: segmentBoxDistance(atGround(retreatStart), atGround(retreatEnd), gateMotion) - setting,
   }
   const retreatMinimumMm = Math.min(...Object.values(retreatBounds)) - operatorRadiusMm - setting
-  const loads = review.loads.map(load => {
+  const loads = cargo.map(load => {
     const { pathMm, radiusMm } = load.profile
     const [restX, restY] = pathMm.at(-1)
     const lastApproach = pathMm.at(-2)
@@ -78,15 +98,15 @@ export function compareGuardedRest(review, study) {
       radiusMm - operatorRadiusMm - 2 * setting
     const afterSettingMm = {
       openGatePass: Math.min(...[...leafPark, ...fixedGuards]
-        .map(leaf => segmentBoxDistance(...approachToRest, leaf))) - radiusMm - setting,
-      gateMovesAtInteriorHold: segmentBoxDistance(atGround(lastApproach), atGround(lastApproach), gateMotion) - radiusMm - setting,
-      gateMovesAtNewRest: segmentBoxDistance(atGround(rest), atGround(rest), gateMotion) - radiusMm - setting,
+        .map(leaf => segmentBoxDistance(...approachToRest, leaf))) - radiusMm - 2 * setting,
+      gateMovesAtInteriorHold: segmentBoxDistance(atGround(lastApproach), atGround(lastApproach), gateMotion) - radiusMm - 2 * setting,
+      gateMovesAtNewRest: segmentBoxDistance(atGround(rest), atGround(rest), gateMotion) - radiusMm - 2 * setting,
       restEastEdge: east - guardMm - rest[0] - radiusMm - setting,
       restSouthEdge: rest[1] - south - guardMm - radiusMm - setting,
       restNorthEdge: north - guardMm - rest[1] - radiusMm - setting,
       cargoClearOfRetreat: humanCargoMinimumMm,
     }
-    const extensionToKnownObjectsMm = Math.min(...review.geometry.objects.map(({ boxMm }) =>
+    const extensionToKnownObjectsMm = Math.min(...geometry.objects.map(({ boxMm }) =>
       segmentBoxDistance(atGround([restX, restY]), atGround(rest),
         [boxMm[0], boxMm[1], -1, boxMm[3], boxMm[4], 2]))) - radiusMm - setting
     const failures = Object.entries({ ...afterSettingMm, extensionToKnownObjectsMm })
@@ -95,7 +115,7 @@ export function compareGuardedRest(review, study) {
       oldWestGuardClearanceMm: restX - west - guardMm - radiusMm - setting,
       hingedGateCrossesRestCentre, failures, inheritedCargoFailures: load.failures }
   })
-  const geometryClears = Math.min(southPocketReserveMm, northPocketReserveMm) > setting &&
+  const geometryClears = Math.min(southPocketReserveMm, northPocketReserveMm) > 2 * setting &&
     leafToFixedGuardAfterSettingMm > 0 && retreatMinimumMm >= required &&
     loads.every(load => !load.failures.length && !load.inheritedCargoFailures.length)
   return { sourceDigest: review.sourceDigest,

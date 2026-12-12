@@ -1,6 +1,6 @@
 {
   "schema": "had-plant-guarded-rest-case/1",
-  "eastRestExtensionMm": 90,
+  "eastRestExtensionMm": 100,
   "clearGateYMm": [4100, 5050],
   "southLeafWidthMm": 625,
   "westGuardAndGateBandsMm": [25, 25, 40],
