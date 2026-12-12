@@ -9,6 +9,11 @@ const datum = 'occupied-HAD-ground-FFL-Z0'
 const read = path => readFileSync(new URL(path, import.meta.url))
 const json = path => JSON.parse(read(path))
 const blob = bytes => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')
+const rectangle = value => Array.isArray(value) && value.length === 4 &&
+  value.every(Number.isFinite) && value[2] > 0 && value[3] > 0
+const continuation = (ids, start) => Array.isArray(ids) && ids.length > 1 && ids[0] === start &&
+  new Set(ids).size === ids.length && ids.every(id => typeof id === 'string' &&
+    id === id.trim() && /^[A-Z0-9]+(?:-[A-Z0-9]+)*$/.test(id))
 
 export function firstHarmAssessment(evidence) {
   const unresolved = reason => ({ status: 'unassessed', actualFirstHarmZMm: null, reason })
@@ -33,14 +38,22 @@ export function readEmergencyStudy() {
       observation.sources.some(source => blob(read('../../../' + source.path)) !== source.blob)) {
     throw new Error('Missing or stale archived observation and occupied source bindings')
   }
+  const receiving = json('./selected-receiving-interface.json')
+  if (receiving.qualifiedFirstHarm !== null) throw new Error('Actual harm requires a newly reviewed source and connection')
   return { study, observation, ground: eastGround(),
-    had: json('../../had/studies/water-replan.json'), receiving: json('./selected-receiving-interface.json') }
+    had: json('../../had/studies/water-replan.json') }
 }
 
-export function compareEmergencyGround({ study, observation, ground, had, receiving }, options = {}) {
+export function compareEmergencyGround({ study, observation, ground, had }, options = {}) {
   const { wet, crew } = ground
   const g = study.highChannel
   const basin = study.highOpenBasin
+  if (![g?.planMm, basin?.planMm, study.ordinaryLaneReservationMm, study.drySideBenchReservationMm].every(rectangle) ||
+      ![g.fallDenominator, g.maximumFarWaterZMm, basin.rimZMm, basin.outletCrestZMm, basin.outletClearWidthMm,
+        basin.maximumDownstreamWaterZMm, study.combinedPlanAllowanceMm].every(Number.isFinite) ||
+      g.fallDenominator <= 0 || basin.outletClearWidthMm <= 0 || study.combinedPlanAllowanceMm < 0) {
+    throw new TypeError('The open receiving study requires complete finite geometry, outlet and tailwater')
+  }
   const [gx, gy, gl, gw] = g.planMm
   const [bx, by, bl, bw] = basin.planMm
   const [lx, ly, ll, lw] = study.ordinaryLaneReservationMm
@@ -53,7 +66,11 @@ export function compareEmergencyGround({ study, observation, ground, had, receiv
       gx + gl !== bx || lx !== gx || lx + ll !== bx + bl || ly !== wet.low[0] || ly + lw !== wet.low[1]) {
     throw new RangeError('The proposed receivers must join the bound high endpoint and distinct ordinary lane')
   }
-  const terminal = options.emergencyTerminalId ?? study.emergencyTerminalId
+  const normal = options.normalContinuationIds ?? study.normalContinuationIds
+  const emergency = options.emergencyContinuationIds ?? study.emergencyContinuationIds
+  if (!continuation(normal, 'RWT-ORDINARY-LOW-LANE') || !continuation(emergency, 'RWT-ARCHIVED-HIGH-ENDPOINT')) {
+    throw new TypeError('Expected both declared continuation chains, with canonical IDs and their source lanes')
+  }
   const water = options.farWaterZMm ?? g.maximumFarWaterZMm
   const width = options.clearWidthMm ?? gw / 2
   if (!Number.isFinite(water) || !Number.isFinite(width) || width <= 0 || width > gw) {
@@ -61,6 +78,7 @@ export function compareEmergencyGround({ study, observation, ground, had, receiv
   }
   const flows = wet.flows.map(row => row.flowLps)
   const choice = { caseId: observation.candidate.id, ...options.observation }
+  if (choice.caseId !== observation.candidate.id) throw new RangeError('The study is bound to the archived raised observation case')
   const geometry = observationGeometry(observation, choice, wet.crest, wet.tail, flows)
   const seen = evaluateEastGroundObservation(geometry, choice)
   const support = observation.candidate.supportReservations
@@ -86,12 +104,12 @@ export function compareEmergencyGround({ study, observation, ground, had, receiv
       unSubmergedOutletRequiredHeadMm, outletReserveMm: water - unSubmergedOutletRequiredHeadMm }
   })
   const failures = [
-    ...(terminal === study.normalTerminalId ? ['shared-blocked-destination'] : []),
+    ...(emergency.some(id => normal.includes(id)) ? ['shared-downstream-continuation'] : []),
     ...Object.entries(margins).filter(([, mm]) => mm <= 0).map(([name]) => name),
     ...(rows.some(row => row.archivedBoundaryHeadReserveMm <= 0) ? ['higher-tailwater-consumes-high-channel-head'] : []),
     ...(rows.some(row => row.outletReserveMm <= 0) || basin.maximumDownstreamWaterZMm >= basin.outletCrestZMm - 5
       ? ['declared-outlet-cannot-hold-stage-with-free-control'] : []),
-    ...(seen.status.startsWith('rejected') ? ['unsafe-or-occluded-observation'] : []),
+    ...(seen.status !== 'within-declared-geometry-only-warning-withheld' ? ['unsafe-or-occluded-observation'] : []),
     ...(seen.warning.hypotheticalThreshold?.status.startsWith('rejected') ? ['hypothetical-connected-opening-first'] : []),
   ]
   return { status: failures.length ? 'rejected-declared-comparison' : 'unassessed',
@@ -105,7 +123,7 @@ export function compareEmergencyGround({ study, observation, ground, had, receiv
       finishedYMm: had.model.outerServiceArch.finishedY, walkingDeckZMm: had.renewal.operatorDeckZ,
       sillZMm: null, firstHarmThresholdToleranceMm: null, connectedFloodPath: null },
     actualSiteDestinationIndependence: 'unassessed', actualNormalState: 'unassessed', actualBlockedState: 'unassessed',
-    warningBeforeHarm: 'unassessed', qualifiedFirstHarm: receiving.qualifiedFirstHarm,
+    warningBeforeHarm: 'unassessed', qualifiedFirstHarm: null,
     wholeRouteAdmission: 'withheld' }
 }
 

@@ -20,7 +20,7 @@
   "ordinaryLaneReservationMm": [17400, 7275, 2700, 400],
   "drySideBenchReservationMm": [17500, 5450, 1350, 650],
   "combinedPlanAllowanceMm": 10,
-  "normalTerminalId": "TRIAL-NORMAL-EAST-GROUND",
-  "emergencyTerminalId": "TRIAL-EMERGENCY-SOUTH-OPEN-GROUND",
+  "normalContinuationIds": ["RWT-ORDINARY-LOW-LANE", "TRIAL-NORMAL-EAST-GROUND"],
+  "emergencyContinuationIds": ["RWT-ARCHIVED-HIGH-ENDPOINT", "TRIAL-EMERGENCY-SOUTH-OPEN-GROUND"],
   "actualFirstHarmEvidence": null
 }
