@@ -2,6 +2,21 @@ import { defineNodes } from '../types.js'
 
 /** Owner-house delivery route. Publication completion is not a prerequisite. */
 export const houseDeliveryNodes = defineNodes([
+  // Owner-directed registry-only bootstrap, 11 December 2026. Register before
+  // acquiring these independent leases; none releases the public door editor.
+  ...([
+    ['ADE-ROOM-USE-CONTRACT', 'Bind the Study room-use operation to its native design sources', ['ADE', 'CCR']],
+    ['CCR-ROOM-USE', 'Recompute or withdraw native room-use dependent evidence', ['CCR', 'ADE']],
+    ['ADE-ROOM-USE-UI', 'Stage the Study room-use inspector workflow in a separate browser entry', ['ADE']],
+    ['ADE-ROOM-USE-DRAFT', 'Prove source-bound room-use draft recovery and portability', ['ADE']],
+    ['ADE-ROOM-USE-VERIFY', 'Independently verify the room-use workflow in Chrome', ['ADE']],
+  ] as const).map(([id, title, owners]) => ({
+    id, title, owners: [...owners],
+    dependencies: ['ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
+    lifecycle: 'planned' as const,
+    agentDispatch: { mode: 'manual' as const, reason: 'Owner-directed room-use candidate only; separate source, compiler, UI, recovery and independent verification writers. No public deployment.' },
+    closeoutEvidence: ['project/ade/room-use-workflow-result.md'],
+  })),
   {
     id: 'ADE-PUBLIC-DOOR', owners: ['ADE', 'SWE'],
     title: 'Release the bounded Chrome Family Bath workflow on ordinary Pages',
