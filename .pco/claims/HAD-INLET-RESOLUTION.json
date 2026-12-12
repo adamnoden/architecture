@@ -9,8 +9,8 @@
     "label": "plant-complete-exchange-commander"
   },
   "claimedAt": "2026-12-11T22:33:59.240Z",
-  "heartbeatAt": "2026-12-11T23:47:11.943Z",
-  "expiresAt": "2026-12-12T00:32:11.943Z",
+  "heartbeatAt": "2026-12-12T00:07:04.090Z",
+  "expiresAt": "2026-12-12T00:52:04.090Z",
   "branch": "work/plant-complete-exchange-20261211",
   "note": "Owner-directed plant-only comparison from isolation interfaces; five subordinate evidence/implementation reviewers, one scoped draft PR; incoming route unchanged",
   "predecessor": {
@@ -36,9 +36,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Draft #1752 head 1917a0fc tree b90cd1c3 is clean and fully source-bound; local six CLI, independent checks, exact typecheck, source checks and full test:str pass; Validate 48898570626 now has all five jobs allocated after serialization wait",
-    "next": "Observe allocated new-head health and specialised proofs; fix scoped failures if any; retain draft and hand off named factory and physical blockers",
-    "blocker": "Hosted exact-head validation not yet complete; actual hardware, drainage and controlled exchange remain unqualified"
+    "evidence": "Draft PR1752 head1917a0fc; publication, Family Bath and steel editor passed; full health and remaining exact-head jobs running. Plant comparison and PDF reviewed; no physical approval.",
+    "next": "Observe exact-head CI, repair only scoped failures, record handoff and release lease.",
+    "blocker": "Exact factory package GA and physical interface/support/drain tests remain required; no direct Wick channel or Work thread URL exposed."
   },
   "pr": 1752
 }
