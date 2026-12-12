@@ -9,8 +9,8 @@
     "label": "Zerg Water drainage 20261212"
   },
   "claimedAt": "2026-12-12T13:52:55.927Z",
-  "heartbeatAt": "2026-12-12T15:22:56.730Z",
-  "expiresAt": "2026-12-12T16:52:56.730Z",
+  "heartbeatAt": "2026-12-12T16:22:58.938Z",
+  "expiresAt": "2026-12-12T17:52:58.938Z",
   "branch": "work/zerg-rwt-catch-end-20261212",
   "note": "Directed pre-site native shortened catch-pipe and independent drop study. No change to shared compilation or selected geometry.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1762,
   "checkpoint": {
-    "evidence": "Draft 1762 exact af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Exact native RWT 231/231 and independent review; hosted Validate run 48983063196 all seven passed including canonical publication preflight.",
-    "next": "Command resolves integration order; check current main and fresh exact-head preflight immediately before merging.",
-    "blocker": "Distinct downstream continuation, local leak duty, fitting support and dry-side clearing remain unspecified; operation withheld."
+    "evidence": "Draft #1762 head af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Native 231/231 and all seven exact hosted jobs passed on old base, run 48983063196. Separate unadmitted emergency child 588cec0890e4d8f3651320a9518bf99d009ac47e, native RWT 232/232, issue #1674 comment 7654696578.",
+    "next": "Keep both branches. Successor reconciles advanced main, obtains fresh ownership and requires exact-head checks/preflight before integration.",
+    "blocker": "Distinct site continuation, actual earliest wet harm, fitting support and physical clearing remain open. No lifecycle completion."
   }
 }
