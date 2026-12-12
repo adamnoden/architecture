@@ -9,8 +9,8 @@
     "label": "Zerg Water Plant 20261212"
   },
   "claimedAt": "2026-12-12T14:01:16.483Z",
-  "heartbeatAt": "2026-12-12T14:01:16.483Z",
-  "expiresAt": "2026-12-12T15:31:16.483Z",
+  "heartbeatAt": "2026-12-12T14:14:49.349Z",
+  "expiresAt": "2026-12-12T15:44:49.349Z",
   "branch": "work/zerg-plant-guarded-rest-20261212",
   "note": "Directed fitted east-deck exchange handoff comparison, with physical supports, equipment and drainage withheld. No shared changes.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Observe all seven natural exact Validate jobs, retain draft for separate root direction, repeat fresh protected preflight before any landing, or hand off before expiry if unsafe.",
       "blocker": "Installed equipment, load, operation, support, guard/egress, route and lifecycle remain unproved. No design or plate adoption."
     }
+  },
+  "pr": 1765,
+  "checkpoint": {
+    "evidence": "Draft 1765 head a797d5ec2d13c266071278b09e8ad4ba3af0b0fe tree d7d8ea03f696857a1646951283ca721fb774d06e. Ordinary engineering replay and native HAD 123/123 plus deterministic retained water-replan pass.",
+    "next": "Obtain independent finite-motion review and exact-head hosted validation, then command publication preflight.",
+    "blocker": "Only geometric rest and gate-motion comparison. Factory drain/support, live thresholds, actual guards, onward route and operation are unproved."
   }
 }
