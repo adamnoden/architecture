@@ -23,7 +23,17 @@ A common 20 mm T plate occupies Z3445–3465. Its door strip is X9230–9370 ove
 
 Use 8 mm plates for the four sides of the box and four internal 40 × 184 × 8 diaphragms at ends and seat centres. At 7850 kg/m³ this weighs 50.079 kg before welds or connections. Include both T legs and the full replacement UC at 73.1 kg/m. Retire both old heads and both cap tails. Known floor G rises from 1143.166 to 1143.728 kN at unchanged 218.281 kN Q. The difference excludes changes below the beds.
 
-Carry the three closure entries and one wall entry formerly held at the clash individually between the box axis X9273 and X9370 on the UC. Assign the door leg selfweight to the box. The arch leg and the eastern tail travel to the arch beds. This trial distribution leaves the nominal demands below. The mean divides G + Q by the steel contact area, 56 × 300 at the door and 300 × 110 at the arch. It ignores stress variation.
+Carry the three closure entries and one wall entry formerly held at the clash individually between the box axis X9273 and X9370 on the UC. Assign the door leg selfweight to the box. The arch leg and the eastern tail travel to the arch beds. Intersect the T with every floor unit, closure and gross upper wall core. The 7 planks, 13 closures and 3 cores include a third crossing at WC north omitted by a two-gallery-only comparison. This also limits the earlier rolled-section trial. The plate may take part of the WC line. In the table below, remove these three disputed fractions from WC and hold them separately. Do not credit a physical load split.
+
+| Disputed line | X extent at Y, mm | G, kN | Q, kN |
+|---|---|---:|---:|
+| South-east front P2 | 9230–9295 at 2630 | 0.40180 | 0.15454 |
+| Closure 48 | 9295–9300 at 2630 | 0.04220 | 0.01189 |
+| Bedroom 3 north gross core | 9230–9300 at 2650 | 0.90272 | 0 |
+
+Divide each uniform final interval at the contact edge. Retain the WC remainder at its new centroid and the three disputed fractions at their own centroids. A second trial sends the disputed cuts through the door head **instead of** holding them. This changes the door reactions to 11.375/1.177 kN G/Q south and 15.405/1.625 north, with unresolved transverse first moments +0.517/+0.017 kNm. The floor totals stay fixed. These alternatives bracket only the named redistribution.
+
+With the three fractions held separately the nominal demands are below. The mean divides G + Q by the steel contact area, 56 × 300 at the door and 300 × 110 at the arch. It ignores stress variation.
 
 | Centre X / Y, mm | G, kN | Q, kN | Mean, MPa |
 |---|---:|---:|---:|
@@ -36,11 +46,11 @@ Per-origin forces and both plan first moments balance within 10⁻⁹ kN or kNm 
 
 ## Why restraint remains necessary
 
-[Replay](studies/closed-box-heads.test.mjs) the [study](studies/closed-box-heads.ts) with `node --test project/str/studies/closed-box-heads.test.mjs`. Independently enumerate 256 combinations of four precast pieces, each absent or at −25, 0 or +25 mm. Maximise overturning about each adverse contact edge separately. Move the UC toward that edge and the bed away by 4 mm each. Keep the plate on the original axes.
+[Replay](studies/closed-box-heads.test.mjs) the [study](studies/closed-box-heads.ts) with `node --test project/str/studies/closed-box-heads.test.mjs`. Independently enumerate 256 combinations of four precast pieces, each absent or at −25, 0 or +25 mm. Reject the 87 states where opposing units intersect. At +25 against −25 the south and bathroom units overlap by 30 mm. Both extrema survive among the 169 states disjoint within this set. Maximise overturning about each adverse contact edge separately. Move the UC toward that edge and the bed away by 4 mm each. Keep the plate on the original axes.
 
 | UC contact edge | Adverse pieces | Counter-moment with arch plate weight, kNm | With that weight omitted, kNm |
 |---|---|---:|---:|
 | Y3659 | Both east-south pieces at −25 | 0.378 | 0.415 |
 | Y3761 | Both east-plant-bath pieces at +25 | 0.046 | 0.100 |
 
-Both edges need a positive counter-moment even crediting the full arch plate weight. Omitting that weight is a sensitivity at the same reactions. It gives no permission to land planks on a bare UC. The corresponding box check uses the two intersecting gallery pieces, apportioned by length on the door strip, and finds no edge exceedance. The plate can transfer further actions between heads. Actual restraint points, longitudinal stability, end reactions during landing, temporary supports, impact, welding and erection sequence are unassessed. Neither the geometry nor this lower bound qualifies a buildable assembly.
+Both edges need a positive counter-moment even crediting the full arch plate weight. Omitting that weight is a sensitivity at the same reactions. It gives no permission to land planks on a bare UC. The corresponding box check uses the two intersecting gallery pieces plus the WC plank, apportioned by length on the door strip. Its 65 mm strip acts at X9262.5. None of the 64 states overturns at the two box edges. These subsets do not qualify a simultaneous floor placement or prove room for grouted closures. The plate can transfer further actions between heads. Actual restraint points, longitudinal stability, end reactions during landing, temporary supports, impact, welding and erection sequence are unassessed. Neither the geometry nor this lower bound qualifies a buildable assembly.

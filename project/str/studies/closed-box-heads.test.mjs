@@ -97,3 +97,49 @@ test('enumerate all 256 absent or signed positions independently at each UC cont
   }
   assert.deepEqual(erection.platedBox.map(c=>c.minimumCounterMomentKnm),[0,0])
 })
+
+test('find all panel, closure and wall contacts before the force cut, including foreign objects', () => {
+  const s=closedBoxHeads(split), entries=s.contacts.entries, floor=split.precastFloor
+  assert.equal(entries.length,23)
+  const ids=entries.map(e=>e.originId)
+  const hit=([a,b,c,d])=>(a<9370 && c>9230 && b<4000 && d>2400)
+    || (a<11661.6 && c>9370 && b<3827.3 && d>3572.7)
+  for (const p of [...floor.units,...floor.closures]) assert.equal(ids.includes('floor/'+p.id),hit(p.rect),p.id)
+  assert.deepEqual(ids.filter(i=>i.startsWith('internal-wall/')).sort(),
+    ['internal-wall/bed3-L-north','internal-wall/bed3-north-main','internal-wall/wet-spine'])
+  const edited=closedBoxHeads(split,{...boxTrial,doorInset:11})
+  assert.deepEqual(edited.contacts,s.contacts)
+  assert.notDeepEqual(edited.service.ends,s.service.ends)
+  for (const family of ['units','closures']) {
+    const foreign={...floor[family][0],id:'foreign',rect:[9231,2600,9240,2620]}
+    assert.throws(()=>closedBoxHeads({...split,precastFloor:{...floor,[family]:[...floor[family],foreign]}}),/foreign/i)
+  }
+  const copy=split.geometry.upperWalls.find(w=>w.id==='bed3-north-main')
+  assert.throws(()=>closedBoxHeads({...split,geometry:{...split.geometry,upperWalls:[...split.geometry.upperWalls,{...copy,id:'foreign'}]}}),/foreign/i)
+})
+
+test('either hold the WC fractions or transfer them once, preserving per-origin first moments', () => {
+  const h=closedBoxHeads(split), t=closedBoxHeads(split,boxTrial,true)
+  assert.deepEqual(h.contacts.wc.map(l=>[l.left,l.right]),[[9230,9295],[9295,9300],[9230,9300]])
+  const expect=[[.4017975,.1545375],[.042200625,.0118875],[.90272,0]]
+  h.disputed.forEach((l,i)=>{
+    near(l.permanentKn,expect[i][0])
+    near(l.variableKn,expect[i][1])
+    assert.equal(l.status,'unlocated-cut')
+  })
+  for (const k of ['permanentKn','variableKn']) {
+    const sum=rows=>rows.reduce((s,q)=>s+q[k],0)
+    near(sum(t.service.ends)-sum(h.service.ends),sum(h.disputed))
+    near(t.audit.source[k],h.audit.source[k])
+  }
+  near(t.service.ends[0].permanentKn,11.37457944)
+  near(t.service.ends[1].permanentKn,15.40502256)
+  near(t.service.freeG,.51707408)
+  near(t.service.freeQ,.01710083)
+  assert.ok(t.audit.maximumAbsoluteResidualKnOrKnm<1e-9)
+  const shifts=[null,-25,0,25]
+  const count=shifts.flatMap(a=>shifts.filter(b=>a===null || b===null || 3690+a<=3710+b)).length
+  assert.equal(count,13)
+  for (const side of h.erection.platedCap) assert.equal(side.disjointStates,count**2)
+  for (const side of h.erection.platedBox) assert.equal(side.disjointStates,64)
+})

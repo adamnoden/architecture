@@ -83,11 +83,61 @@ export function checkBoxTerritory(r: Split, v: Trial) {
     archLip: swept[2][0]-edges(flange,-t)[0], contactAreas: [v.width*length,v.archBed*length] }
 }
 
+/** Intersect both plate legs with every floor rectangle and gross core.
+ * A projected solid is a conflict until it has a known entry line. */
+function plateEntries(r:Split, fit:ReturnType<typeof checkBoxTerritory>) {
+  const {x0,x1,lo,hi,flange,end}=fit
+  const legs:Rect[]=[[x0,lo,x1,hi],[x1,flange[1],end,flange[3]]]
+  const floor=r.precastFloor
+  const supports=floor.topology.supports
+  const solids=[
+    ...[...floor.units,...floor.closures].map(p=>({id:'floor/'+p.id,rect:p.rect,
+      lines:p.reactions.map(q=>({id:q.supportId,span:q.crossMm,centre:q.bearingCentreMm}))})),
+    ...r.geometry.upperWalls.map(w=>{
+      const vertical=w.a[0]===w.b[0]
+      const axis=vertical ? 0 : 1
+      const extent=[w.a[1-axis],w.b[1-axis]]
+      const span=[Math.min(...extent),Math.max(...extent)]
+      const rect:Rect=vertical ? [w.core[0],span[0],w.core[1],span[1]] : [span[0],w.core[0],span[1],w.core[1]]
+      const lines=supports.filter(s=>s.axis===(vertical?'x':'y') && s.atMm===w.a[axis])
+        .map(s=>({id:s.id,span,centre:s.atMm}))
+      return {id:'internal-wall/'+w.id,rect,lines}
+    })]
+  const entries=solids.flatMap(p=>{
+    if (!p.rect.every(Number.isFinite) || p.rect[0]>=p.rect[2] || p.rect[1]>=p.rect[3]) throw Error('Invalid floor contact solid')
+    const touched=legs.filter(t=>meet(t,p.rect))
+    if (!touched.length) return []
+    const lines=p.lines.flatMap(q=>{
+      const s=supports.find(s=>s.id===q.id)
+      if (!s) throw Error('Missing entry support')
+      const n=s.axis==='x'?0:1, i=1-n
+      return touched.flatMap(t=>{
+        const left=Math.max(q.span[0],s.extentMm[0],t[i],p.rect[i])
+        const right=Math.min(q.span[1],s.extentMm[1],t[i+2],p.rect[i+2])
+        return q.centre>=t[n] && q.centre<=t[n+2] && q.centre>=p.rect[n] && q.centre<=p.rect[n+2] && left<right
+          ? [{support:s.id,left,right,centre:q.centre}] : []
+      })
+    })
+    if (!lines.length || lines.some(l=>!['wc-north','plant-intermediate-cap','service-spine-wall'].includes(l.support)))
+      throw Error('Unresolved foreign plate contact '+p.id)
+    return [{originId:p.id,rect:p.rect,lines}]
+  })
+  if (new Set(entries.map(e=>e.originId)).size!==entries.length) throw Error('Duplicate plate contact')
+  const wc=entries.flatMap(p=>p.lines.filter(v=>v.support==='wc-north').map(v=>({...v,originId:p.originId})))
+  for (const a of wc) {
+    const solid=entries.find(e=>e.originId===a.originId)!
+    if (a.right!==solid.rect[2] || a.left!==Math.max(x0,solid.rect[0]))
+      throw Error('Unsupported interior WC line')
+  }
+  return {entries,wc,legs}
+}
+
 /** Substitute only the local plant heads, preserving every affected origin.
  * Compare terminal reactions and outstanding couples without a stiffness law. */
-export function closedBoxHeads(r: Split, v = boxTrial) {
+export function closedBoxHeads(r: Split, v = boxTrial, southTransfer = false) {
   const fit = checkBoxTerritory(r,v)
   const { x0,x1,y,lo,hi,start,end,uc,beds,flange } = fit
+  const contacts=plateEntries(r,fit)
   const g = r.wholeFloorGravity, axis = v.boxAxis
   if (g.status !== 'computed-boundary-ledger' || !g.splitCapComparison?.junction.coplanarServiceLintelEnvelopeOverlap)
     throw Error('Missing original stock conflict')
@@ -107,10 +157,27 @@ export function closedBoxHeads(r: Split, v = boxTrial) {
       target.push({...l,atXYMm:[(l.a[0]+l.b[0])/2,(l.a[1]+l.b[1])/2]})
     }
   }
+  const disputed:GravityCut[]=[]
+  const wc=g.terminalCuts.filter(l=>l.receiverId==='wc-north')
+  if (contacts.entries.some(e=>!origins.some(o=>o.id===e.originId))) throw Error('Foreign contact absent from ledger')
   for (const l of g.terminalCuts) {
     const to = l.receiverId
     if (old.has(l.originId) || retired.has(to)) continue
-    if (to === overlap+door) boxRows.push(l)
+    // Cut only the eastern fragment from the existing WC load. Its final
+    // interval is uniform, ending at the actual clipped line's east end.
+    const contact=contacts.wc.find(a=>a.originId===l.originId)
+    if (contact && to==='wc-north' && !wc.some(k=>k.originId===l.originId && k.atXYMm[0]>l.atXYMm[0])) {
+      const [x,y]=l.atXYMm,{left:split,right}=contact,left=2*x-right
+      if (!(left<=split && split<right && Math.abs(y-contact.centre)<1e-6) || l.openingTransferRequired)
+        throw Error('Unsupported WC split')
+      const segment=(a:number,b:number):GravityCut=>({...l,atXYMm:[(a+b)/2,y],
+        permanentKn:l.permanentKn*(b-a)/(right-left),variableKn:l.variableKn*(b-a)/(right-left)})
+      if (left<split) cuts.push(segment(left,split))
+      const held:GravityCut={...segment(split,right),status:'unlocated-cut',receiverId:'box-trial/held-at-wc'}
+      disputed.push(held)
+      if (southTransfer) boxRows.push(held)
+      else cuts.push(held)
+    } else if (to === overlap+door) boxRows.push(l)
     else if (to === overlap+arch || to.startsWith(tail+'/')) capRows.push(l)
     else if (to === overlap+tail) {
       const [x,station] = l.atXYMm
@@ -122,6 +189,7 @@ export function closedBoxHeads(r: Split, v = boxTrial) {
       capRows.push({...l,atXYMm:[x1,station],permanentKn:l.permanentKn*capFraction,variableKn:l.variableKn*capFraction})
     } else cuts.push(l)
   }
+  if (disputed.length!==contacts.wc.length) throw Error('Missing WC entries')
   if (seam.length !== 4) throw Error('Expected three closure strips and the wall at the seam')
   function steel(rows: Load[], name: string, kg: number, atXYMm: XY) {
     const id = 'box-trial/'+name, permanentKn = kg*.00981
@@ -176,28 +244,51 @@ export function closedBoxHeads(r: Split, v = boxTrial) {
     const pieces = r.stability.bodies.flatMap(p=>{
       const [l,h] = p.crossMm
       const overlapMm = Math.min(b,h)-Math.max(a,l)
-      if (overlapMm<=0 || !p.supportIds.includes(support)) return []
+      const transverseEntry=cap ? undefined : contacts.wc.find(q=>q.originId==='floor/'+p.id)
+      if (!transverseEntry && (overlapMm<=0 || !p.supportIds.includes(support))) return []
       if (!(h>l) || p.cases.length!==3) throw Error('Invalid placement cases')
       const cases = p.cases.map(s=>{
-        const reaction = s.reactions.find(c=>c.supportId===support)
+        const reaction = s.reactions.find(c=>c.supportId===(transverseEntry?.support ?? support))
         if (!s.compressionContacts || !reaction || ![s.shiftMm,reaction.bearingCentreMm,reaction.reactionKn].every(Number.isFinite)) throw Error('Unknown placement contacts')
-        return {shiftMm:s.shiftMm,reactionKn:reaction.reactionKn*overlapMm/(h-l),
-          eccentricityMm:reaction.bearingCentreMm-edge}
+        return {shiftMm:s.shiftMm,reactionKn:reaction.reactionKn*(transverseEntry ? transverseEntry.right-transverseEntry.left : overlapMm)/(h-l),
+          eccentricityMm:(transverseEntry ? (transverseEntry.left+transverseEntry.right)/2 : reaction.bearingCentreMm)-edge}
       })
-      return [{partId:p.id,cases}]
+      return [{partId:p.id,cases,rect:p.rect,normal:p.normalAxis}]
     })
-    if (pieces.length !== (cap ? 4 : 2)) throw Error('Unsupported placement set')
+    const expected=contacts.entries.filter(e=>r.precastFloor.units.some(u=>'floor/'+u.id===e.originId)
+      && e.lines.some(l=>cap ? l.support===support : l.support===support || l.support==='wc-north'))
+    if (expected.length!==pieces.length || expected.some(e=>!pieces.some(p=>'floor/'+p.partId===e.originId
+      && p.rect.every((v,i)=>v===e.rect[i])))) throw Error('Missing placement contact')
+    if (pieces.length !== (cap ? 4 : 3)) throw Error('Unsupported placement set')
     const envelope = erectionTorqueEnvelope(pieces).placementChallenge
     const witness = side===1 ? envelope.positiveFirst : envelope.negativeFirst
+    // Retain the algebraic bound only where a disjoint state attains it.
+    let count=0, extreme=-Infinity
+    function place(i:number,occupied:Rect[],torque:number) {
+      if (i===pieces.length) {
+        ++count
+        extreme=Math.max(extreme,side*torque)
+        return
+      }
+      place(i+1,occupied,torque)
+      const p=pieces[i],r=p.rect
+      for (const c of p.cases) {
+        const d=c.shiftMm
+        const now:Rect=p.normal===0 ? [r[0]+d,r[1],r[2]+d,r[3]] : [r[0],r[1]+d,r[2],r[3]+d]
+        if (!occupied.some(k=>meet(k,now))) place(i+1,[...occupied,now],torque+c.reactionKn*c.eccentricityMm/1000)
+      }
+    }
+    place(0,[],0)
+    if (Math.abs(extreme-side*witness.torqueKnm)>1e-9) throw Error('Erection extreme requires overlapping bodies')
     // UC stock can move toward the adverse edge. Narrow door contact moves
     // with its box. Keep the floor and T plate on the source axes.
     const memberMoment = cap ? ucG*(y + side*v.setting-edge) : boxG*(-side*v.width/2)
     const plateMoment = cap ? plateG*(y-edge) : coverG*((x0+x1)/2-edge)
     const netKnm = side*(witness.torqueKnm + (memberMoment+(includePlate?plateMoment:0))/1000)
-    return {edge,parts:witness.pieces,netKnm,minimumCounterMomentKnm:Math.max(0,netKnm)}
+    return {edge,disjointStates:count,parts:witness.pieces,netKnm,minimumCounterMomentKnm:Math.max(0,netKnm)}
   }
   const stage = (cap: boolean, plate: boolean) => [roll(cap,-1,plate),roll(cap,1,plate)]
-  return {fit,service,transverse,audit,stock,boxKg,seam,
+  return {fit,service,transverse,audit,stock,boxKg,seam,contacts,disputed,southTransfer,
     erection:{bareCap:stage(true,false),platedCap:stage(true,true),platedBox:stage(false,true)},
     restraintProved:false,assemblyProved:false,capacityAccepted:false}
 }
