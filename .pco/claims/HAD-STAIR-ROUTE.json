@@ -9,8 +9,8 @@
     "label": "OVID Zerg E stair west opening"
   },
   "claimedAt": "2026-12-12T13:40:38.435Z",
-  "heartbeatAt": "2026-12-12T14:50:00.620Z",
-  "expiresAt": "2026-12-12T15:35:00.620Z",
+  "heartbeatAt": "2026-12-12T15:21:54.422Z",
+  "expiresAt": "2026-12-12T16:06:54.422Z",
   "branch": "work/zerg-stair-west-20261212",
   "note": "Owner-directed comparison of inward lower sash cleaning clearance at the nominal west stair. Preserve #1748 archive, no global rebind, adoption or lifecycle change.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1759,
   "checkpoint": {
-    "evidence": "PR #1759 exact head 6d574e500b885ba2d05922e1dde553857ab63d2e, 25/25 local, hosted ground, finite joints, native, publication and PLT green. Distinct occupied roof successor in #1757 keeps permanent stair required.",
-    "next": "Command observes 48981359380 full repository run, then normal fresh preflight and integration.",
-    "blocker": "Full repository health pending, stair remains an unselected nominal trial."
+    "evidence": "PR #1759 head 6d574e500b885ba2d05922e1dde553857ab63d2e both hosted runs 48981359380 and 48981359348 succeeded. Independent review and focused tests green.",
+    "next": "Command coordinates normal fresh publication preflight against moving main and validated candidate. Retain exact head while ordering.",
+    "blocker": "Awaiting command integration only. No window or stair acceptance."
   }
 }
