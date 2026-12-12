@@ -1,6 +1,6 @@
 # Two transverse rails over the service bridge
 
-**Retain for a seated-joint comparison only.** A complete pair of bearing lines removes the nominal steel clash and admits a compression equilibrium in the 700 mm floor. Lose just the east-south seat and the first south P2 plank needs at least **0.6124 kNm** from another path. Before crediting this option, demonstrate all four rail seats in contact through the lift and first placements, or supply a detailed joint or temporary support carrying that counter-moment. Closure grout and a future diaphragm cannot help the first plank.
+**Retain for a seated-joint comparison only.** A complete pair of bearing lines removes the nominal steel clash and admits a compression equilibrium in the 700 mm floor. Lose just the east-south seat and the first south P2 plank needs at least **0.6124 kNm** from another path at the source bearing centroids. Even freeing both plank end resultants leaves a **0.09077 kNm** deficit. Before crediting this option, demonstrate all four rail seats in contact through the lift and first placements, or supply a detailed joint or temporary support carrying that counter-moment. Closure grout and a future diaphragm cannot help the first plank.
 
 Run `node --test project/str/studies/twin-line-head.test.mjs`. The source in [twin-line-head.ts](studies/twin-line-head.ts) uses the ordinary /8 steel and precast case at 08c7a899 with the split masonry service spine. It leaves the adopted house and all compiler outputs unchanged. Dimensions below are mm. G and Q are in kN.
 
@@ -45,15 +45,17 @@ With the same 250 combined box depth, 135 transverse / 115 bridge gives 7.388 an
 
 ## Erection falsifier
 
-Start with all steel seated. Each touching plank can be absent or on its source 0, −25 or +25 setting, under self-weight only. Of 16,384 combinations, 10,816 have no mutual intersection, and 3,888 also clear the other 36 nominal planks. The wider 10,816 set bounds the seven-piece problem even when other planks are absent. Every signed lever is bounded over the independent ±4 settings, relaxing common positions across loads. The lowest resulting bound at any of the eight strips is +0.27166 kN. This checks possible compression allocation with all contacts active. It does not establish installation order, actual engagement or roll stability.
+Start with all steel seated. Each touching plank can be absent or on its source 0, −25 or +25 setting, under self-weight only. Reconstruct the mass, both contact rectangles, the shifted centroid and reactions from the source unit and support geometry. Reject stale or incomplete placement cases. Of 16,384 combinations, 10,816 have no mutual intersection, and 3,888 also clear the other 36 nominal planks. The wider 10,816 set bounds the seven-piece problem even when other planks are absent. Every signed lever is bounded over the independent ±4 settings, relaxing common positions across loads. The lowest resulting bound at any of the eight strips is +0.27166 kN. This checks possible compression allocation with all contacts active. It does not establish installation order, actual engagement or roll stability.
 
-Now unload one rail shim. On the transverse free body, allow the three remaining **whole rectangles**, with settings chosen favourably. Project the suspended stock and a single compatible first plank across the outer support diagonal. Omit the shim weights below the cut. Even moving the steel favourably leaves these overturning demands.
+Now unload one rail shim. On the transverse free body, allow the three remaining **whole rectangles**, with settings chosen favourably. Project the suspended stock and a single compatible first plank across the outer support diagonal. Omit the shim weights below the cut. The centre column uses the source bearing centres with the steel moved favourably. The relaxed bound frees both plank end resultants across their complete contacts and drops transverse equilibrium. A negative lower bound is inconclusive.
 
-| Unseated | First plank | Shift | Minimum counter-moment, kNm |
-| --- | --- | ---: | ---: |
-| West south | east-south/P1 | −25 | 0.6111 |
-| West north | east-plant-bath/P1 | 0 | 0.4322 |
-| East south | east-south/P2 | −25 | 0.6124 |
-| East north | east-plant-bath/P2 | 0 | 0.4399 |
+| Unseated | First plank | Shift | Centre model, kNm | Relaxed lower bound, kNm |
+| --- | --- | ---: | ---: | ---: |
+| West south | east-south/P1 | −25 | 0.6111 | 0.01184 |
+| West north | east-plant-bath/P1 | 0 | 0.4322 | −0.12778 |
+| East south | east-south/P2 | −25 | 0.6124 | 0.09077 |
+| East north | east-plant-bath/P2 | 0 | 0.4399 | −0.04478 |
 
-These cases defeat independent simple rail support. A verified moment path through the plate, risers or temporary works could alter that result. No such path, unseated-shim detection strategy, lifting case or assembly capacity is credited here.
+For east-south/P2 at −25 the 11.358152 kN plank centre is Y1971.25. Even placing its ends at Y402.5 and Y3665 requires a north reaction of at least 11.358152 × (1971.25 − 402.5) / (3665 − 402.5) kN. Its most favourable corner X10575 Y3665 remains beyond the diagonal from (9354, 3586) to (11721.5, 3786). The favourable steel contribution is −0.040634 kNm.
+
+Both south cases defeat independent simple rail support even after relaxation. The two north cases defeat it at the source bearing centres only. A verified moment path through the plate, risers or temporary works could alter that result. No such path, unseated-shim detection strategy, lifting case or assembly capacity is credited here.

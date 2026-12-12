@@ -418,23 +418,61 @@ export function twinPlacement(r:Split,q=twinInput) {
     assert.equal(e.lines.length,1)
     assert.deepEqual(p.cases.map(c=>c.shiftMm).sort((a,b)=>a-b),
       [-r.settings.bearingToleranceEachMm,0,r.settings.bearingToleranceEachMm])
-    const n=p.normalAxis
+    // Rebuild both contacts independently from the shifted footprint. A
+    // cached compression flag or zero residual cannot stand in for a seat.
+    const u=units.find(u=>u.id===p.id)!
+    const n=u.direction==='EW'?0:1,ids=u.reactions.map(x=>x.supportId)
+    const area=(u.rect[2]-u.rect[0])*(u.rect[3]-u.rect[1])/1e6
+    const density=u.type==='hollowcore'?r.settings.plankSelfWeightKnM2:
+      r.settings.plankDepthMm*r.settings.layout.solidConcreteWeightKnM3/1000
+    const weight=area*density
+    const close=(x:number,y:number)=>Math.abs(x-y)<1e-9
     assert.equal(n,a.support===doorId?0:1)
+    assert.equal(p.normalAxis,n)
+    assert.deepEqual(p.crossMm,[u.rect[1-n],u.rect[3-n]])
+    assert.deepEqual(p.supportIds,ids)
+    assert.ok(ids.length===2 && new Set(ids).size===2 && ids.includes(a.support),'Missing independent support')
+    assert.ok(weight>0 && close(p.selfWeightKn,weight) && close(u.areaM2,area)
+      && close(u.selfWeightKnM2,density),'Stale unit weight')
     const cases=p.cases.map(c=>{
-      const h=c.contacts.find(x=>x.supportId===a.support),f=c.reactions.find(x=>x.supportId===a.support)
-      assert.ok(h && f && c.compressionContacts && f.reactionKn>0 && h.centreMm===f.bearingCentreMm
-        && h.bearingLengthMm>=r.settings.nominalSteelBearingMm && c.forceResidualKn!==null && Math.abs(c.forceResidualKn)<1e-9
-        && c.normalFirstMomentResidualKnm!==null && Math.abs(c.normalFirstMomentResidualKnm)<1e-9,'Unverified plank contact')
-      assert.deepEqual(f.crossMm,p.crossMm)
       const d=c.shiftMm,[x,y,j,k]=p.rect
       const rect:Rect=n===0?[x+d,y,j+d,k]:[x,y+d,j,k+d]
+      const centroid=(rect[n]+rect[n+2])/2
+      const beds=ids.map(supportId=>{
+        const supports=r.precastFloor.topology.supports.filter(t=>t.id===supportId)
+        assert.equal(supports.length,1)
+        const [s]=supports
+        assert.equal(s.axis,n===0?'x':'y')
+        const fromMm=max(rect[n],s.atMm-s.widthMm/2),toMm=min(rect[n+2],s.atMm+s.widthMm/2)
+        const bearingLengthMm=toMm-fromMm
+        assert.ok(bearingLengthMm>0,'Lost end bearing')
+        return {supportId,fromMm,toMm,bearingLengthMm,centreMm:(fromMm+toMm)/2}
+      })
+      assert.deepEqual(c.contacts,beds,'Stale bearing pair')
+      const [left,right]=beds
+      assert.ok(left.toMm<centroid && centroid<right.fromMm && c.centroidMm===centroid
+        && c.compressionContacts && c.reactions.length===2 && c.forceResidualKn!==null && close(c.forceResidualKn,0)
+        && c.normalFirstMomentResidualKnm!==null && close(c.normalFirstMomentResidualKnm,0),'Unverified plank contact')
+      const forces=beds.map((h,i)=>{
+        const f=c.reactions[i],force=weight*share(centroid,left.centreMm,right.centreMm,i)
+        assert.ok(f.supportId===h.supportId && f.bearingCentreMm===h.centreMm && close(f.reactionKn,force),
+          'Stale end reaction')
+        assert.deepEqual(f.crossMm,p.crossMm)
+        return force
+      })
+      const which=ids.indexOf(a.support),h=beds[which]
+      assert.ok(h.bearingLengthMm>=r.settings.nominalSteelBearingMm)
+      const limits=[left.fromMm,left.toMm].flatMap(l=>[right.fromMm,right.toMm]
+        .map(h=>weight*share(centroid,l,h,which)))
+      const endForce:Range=[min(...limits),max(...limits)]
+      if(a.support===capId) assert.deepEqual([a.left,a.right],p.crossMm)
       const band:Rect=n===0?[h.fromMm,a.left,h.toMm,a.right]:[a.left,h.fromMm,a.right,h.toMm]
       assert.ok(surround(rect,band) && contacts.legs.some(l=>surround(l,band)),'Plank off plate')
-      const u=(a.left+a.right)/2
+      const mid=(a.left+a.right)/2
       const input:Input={path:a.support===capId?'cap':'spine',originId:e.originId,
-        atXYMm:n===0?[h.centreMm,u]:[u,h.centreMm],variableKn:0,
-        permanentKn:f.reactionKn*(a.right-a.left)/(p.crossMm[1]-p.crossMm[0])}
-      return {d,rect,band,input,loads:boundLoads(v,q.setting,[input])}
+        atXYMm:n===0?[h.centreMm,mid]:[mid,h.centreMm],variableKn:0,
+        permanentKn:forces[which]*(a.right-a.left)/(p.crossMm[1]-p.crossMm[0])}
+      return {d,rect,band,input,endForce,loads:boundLoads(v,q.setting,[input])}
     })
     return {id:p.id,cases}
   })
@@ -477,7 +515,16 @@ export function twinPlacement(r:Split,q=twinInput) {
     }
     const dead=suspended.reduce((s,l)=>s+moment(l,!l.originId.endsWith(' plate')),0)
     const trials=pieces.flatMap(p=>p.cases.filter(c=>c.input.path==='cap' && !fixed.some(x=>meet(x.rect,c.rect)))
-      .map(c=>({id:p.id,shiftMm:c.d,counterMomentKnm:dead+moment(c.input,false)})))
+      .map(c=>{
+        // Relax plank transverse equilibrium and allow the two longitudinal
+        // resultants anywhere in their complete bearing bands. Both end
+        // forces and distance to the support diagonal are bounded at corners.
+        const [x,y,j,h]=c.band
+        const arms=[x,j].flatMap(u=>[y,h].map(w=>moment({...c.input,atXYMm:[u,w],permanentKn:1},false)))
+        const [lower]=times(c.endForce,[min(...arms),max(...arms)])
+        return {id:p.id,shiftMm:c.d,counterMomentKnm:dead+moment(c.input,false),
+          relaxedLowerBoundKnm:dead+lower}
+      }))
     return {seat,adverse:trials.sort((a,b)=>b.counterMomentKnm-a.counterMomentKnm)[0]}
   })
   return {pieces,missing,choices:4**pieces.length,disjoint,withFixed,minima,maxima,minState,maxState,

@@ -153,3 +153,27 @@ test('unseated rail corners defeat simple compression even with favourable setti
     },distance(...p.input.atXYMm)*p.input.permanentKn)
   near(net/1000,e.missing[2].adverse.counterMomentKnm)
 })
+
+test('rebuild both contacts from the shifted plank even when old compression and residual flags survive',()=>{
+  for (const mutate of [
+    (p,c)=>c.contacts.shift(), (p,c)=>c.reactions.shift(), (p,c)=>c.contacts[0].fromMm++,
+    (p,c)=>c.contacts[0]=c.contacts[1], (p,c)=>c.reactions[0].supportId=c.reactions[1].supportId,
+    (p,c)=>p.selfWeightKn=0, (p,c)=>c.centroidMm=0, (p,c)=>c.reactions[1].reactionKn=.1,
+    (p,c)=>{c.reactions[0].reactionKn+=.1;c.reactions[1].reactionKn-=.1}
+  ]) {
+    const bodies=structuredClone(split.stability.bodies)
+    const p=bodies.find(x=>x.id==='east-south/P2')
+    mutate(p,p.cases.find(x=>x.shiftMm===-25))
+    assert.throws(()=>twinPlacement({...split,stability:{...split.stability,bodies}}),/Stale|Unverified/)
+  }
+})
+
+test('east-south seat loss still needs a counter-moment with freely placed plank end resultants',()=>{
+  const e=twinPlacement(split)
+  const W=(11656.6-10575)*(3690-302.5)*3.1e-6
+  const minReaction=W*(1971.25-402.5)/(3665-402.5)
+  const diagonal=((10575-9354)*200-(3665-3586)*2367.5)/Math.hypot(200,2367.5)/1000
+  near(e.missing[2].adverse.relaxedLowerBoundKnm,minReaction*diagonal-.04063369446310121)
+  for (const [i,m] of e.missing.entries())
+    near(m.adverse.relaxedLowerBoundKnm,[.011844858929,-.127771495491,.090775562104,-.044770670096][i])
+})
