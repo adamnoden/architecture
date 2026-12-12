@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 30,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
   "holder": {
     "kind": "chatgpt",
     "label": "Zerg Rush G 120 mm Study bay"
   },
   "claimedAt": "2026-12-12T16:28:50.196Z",
-  "heartbeatAt": "2026-12-12T16:44:18.722Z",
-  "expiresAt": "2026-12-12T17:29:18.722Z",
+  "heartbeatAt": "2026-12-12T16:44:40.878Z",
+  "expiresAt": "2026-12-12T16:44:40.878Z",
   "checkpoint": {
     "evidence": "Remote 0c5af399d0b55f2a553e2d1c06ba73d55aaac1e9 tree837c5e9cc851d7399f11577bd93901703ea2269a base08c7a899. 5/5 independent replay, reversed order -6.63427 vs +33.36573 mm. Typecheck and integrity pass. project/ias/study-lighting-deep-bay-result.md",
     "next": "Root or next canonical claimant after registry. Acquire fresh lease and reconcile once with main. No depth variants. Preserve #1760. Explicitly state D7.5–9.5 rail within D0–27 lining has no embed detail.",
@@ -38,5 +38,7 @@
       "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
       "blocker": "Green Validate48982738804 now stale. No complete accessible replacement."
     }
-  }
+  },
+  "releasedAt": "2026-12-12T16:44:40.878Z",
+  "releaseReason": "handoff"
 }
