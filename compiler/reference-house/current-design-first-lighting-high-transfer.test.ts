@@ -164,3 +164,152 @@ test('a fixed exposed upper run improves access but cannot bridge the two declar
   assert.ok(bottomHigh>h.finishTopZMm&&topLow<h.finishTopZMm)
   assert.ok(q.upperShoulderMm-q.lowShoulderMm>2*q.reachMm)
 })
+
+// Independent low-entry alternative: two new wall crossings beside the sourcebox.
+// Never count the existing high mouths or a blind corridor descent as accessible.
+const sourceBox=lighting.circuit.sourceBox
+const [boxLeft,zBottom,boxRight,zTop]=sourceBox.openingXZMm
+const access=components.projectRequirements, required=settings+s.clearanceMm
+const depth=core-light.entryMm[1]
+const lowWorker=unique(ins.firstLightingOperation.crew.filter(c=>c.id==='first-lighting-low-worker'))
+const chair=unique(b.electrical.furnitureSolids.filter(c=>c.id==='study-chair'))
+const edge=components.commonDepthCornerCandidate.fixingEdgeMm
+const rail=unique(lighting.construction.fixedRails.filter(r=>r.xMm[0]>boxRight))
+const sourceRear=core-sourceBox.boxMm[1]-sourceBox.boxMm[4]
+const bore=crossing(light).boreDiameterMm
+
+test('rear entry through the closed patch consumes the gland space and downstream ports',()=>{
+  assert.deepEqual([boxLeft,zBottom,boxRight,zTop],[890,175,1115,275])
+  assert.equal(sourceRear,8)
+  // Even granting the whole local backing patch, the external 21 cannot fit.
+  assert.ok(sourceRear<s.gland.projectionMm)
+  const rearWithGland=core-face+s.gland.projectionMm+required
+  assert.ok(rearWithGland+sourceBox.boxMm[4]>h.totalDepthMm)
+  const ports=lighting.circuit.homeRuns.map(r=>core-r.transition.sourcePortMm[1])
+  assert.deepEqual(ports,[59,52,43])
+  assert.ok(ports.every(d=>d<rearWithGland))
+  const terminal=sourceBox.terminalReservationMm
+  // The current socket X and its Z200 entry cross the occupied terminal block.
+  const ray=[crossing(socket).centreMm[0],sourceBox.boxMm[1],socket.entryMm[2],0,sourceBox.boxMm[4],0]
+  assert.equal(gap(ray,terminal),0)
+})
+
+function openElbow(f:typeof light,newX:number) {
+  const end=f.entryMm
+  assert.ok(end[0]===boxRight&&end[1]===core-depth&&newX-R>boxRight)
+  const straight=newX-R-boxRight, tip=depth-R
+  const edgeMargin=Math.min(newX-boxRight,h.bayPlanMm[2]-newX,
+    end[2]-h.finishBottomZMm,h.finishTopZMm-end[2])-bore/2-required
+  const railMargin=rail.xMm[0]-newX-bore/2-required
+  const coverMargin=h.totalDepthMm-access.removableFaceDepthMm-depth-f.cable.diameterMm/2-required
+  return {straight,tip,edgeMargin,railMargin,coverMargin,
+    installed:straight-s.gland.projectionMm-required,
+    withdrawal:straight-sourceBox.endReleaseRequiredMm-required}
+}
+test('the local throat moves only with a changed service lining and end release still fails',()=>{
+  const a=openElbow(light,light.verticesMm.at(-2)![0]),b=openElbow(socket,socket.verticesMm.at(-2)![0])
+  assert.equal(bore,crossing(socket).boreDiameterMm)
+  assert.equal(bore,20)
+  assert.equal(a.tip,9)
+  assert.equal(core-face-a.tip,18)
+  assert.equal(a.tip-access.fixedBoundaryDepthMm,1.5)
+  assert.ok(a.tip-access.fixedBoundaryDepthMm<s.settingMm)
+  assert.deepEqual([a.straight,b.straight],[40,65])
+  assert.deepEqual([a.installed,b.installed],[4,29])
+  assert.ok(a.coverMargin>0&&b.coverMargin>0&&a.edgeMargin>0&&b.edgeMargin>0)
+  assert.equal(b.railMargin,0)
+  assert.ok(a.straight<sourceBox.endReleaseRequiredMm)
+  assert.ok(b.withdrawal>0)
+  // Even sliding the centre east until the rail budget is used gives
+  // only this much X, without the required upstream corridor operation.
+  const minX=boxRight+R+sourceBox.endReleaseRequiredMm+required
+  const maxX=rail.xMm[0]-bore/2-required
+  assert.ok(Math.abs(maxX-minX-1.3)<1e-7)
+  assert.ok(openElbow(light,maxX+1).railMargin<0)
+  const pair=distance(light.entryMm,socket.entryMm)-s.toolDiameterMm/2-s.gland.locknutCornersMm/2-required
+  assert.ok(Math.abs(pair+3.35)<1e-8)
+})
+
+// Normal access to a separate short service cover between the box and door stop.
+// A full-length driver is tested before any cable forming is given credit.
+test('retained chair and stance block the lower cover driver before release',()=>{
+  const tool=h.handToolReference, crewBox=lowWorker.boxMm
+  const west=boxRight+required,east=h.bayPlanMm[2]-required
+  const low=h.finishBottomZMm+required,high=low+components.localHomeRunCandidate.fixedIslandHeightMm
+  assert.deepEqual([west,east,low,high],[1130,1285,165,285])
+  assert.ok(high>zTop&&low<zBottom)
+  assert.ok(west>boxRight&&west<boxRight+s.gland.projectionMm) // root stays masked
+  const strip=[west,h.frontYMm-access.panelRoomwardDrawMm,low,east-west,
+    access.removableFaceDepthMm+access.panelRoomwardDrawMm,high-low]
+  assert.ok(gap(strip,crewBox)>=required)
+  const [x0,y0,,w,d]=crewBox
+  const south=h.frontYMm-tool.lengthMm
+  const r=tool.maximumDiameterMm/2
+  for(const tx of [west+edge,east-edge])for(const tz of [low+edge,high-edge]){
+    const cylinderBox=[tx-r,south,tz-r,2*r,tool.lengthMm,2*r]
+    assert.equal(gap(crewBox,cylinderBox),0)
+    assert.ok(x0<=tx&&tx<=x0+w&&y0<=south&&south<=y0+d&&tz<=crewBox[5])
+  }
+  const yMax=south-d/2-required
+  const yMin=chair.box[1]+chair.box[4]+d/2+required
+  assert.equal(yMin-yMax,52.5)
+  // If the body clears the driver row laterally, even a favourable Y
+  // cannot bridge the opposite low screw's X/Z distance from a low shoulder.
+  const lateral=(east-west-2*edge)+w/2+r+required
+  assert.ok(Math.hypot(lateral,q.lowShoulderMm-(low+edge))>q.reachMm)
+  assert.equal(sourceBox.renewal.physicalQualified,false)
+})
+
+test('a reversible chair translation creates tool space but cannot fix the shared side-entry failure',()=>{
+  const desk=unique(b.electrical.furnitureSolids.filter(c=>c.id==='study-desk'))
+  const tool=h.handToolReference
+  const [x,y,z,w,d,height]=chair.box
+  const travel=sourceBox.boxMm[4] // compare a single sourcebox depth
+  const newChair=[x,y-travel,z,w,d,height],sweep=[x,y-travel,z,w,d+travel,height]
+  const [,,floor,bodyWidth,bodyDepth,bodyHeight]=lowWorker.boxMm
+  const tx=(boxRight+h.bayPlanMm[2])/2
+  const shoulderY=h.frontYMm-tool.lengthMm-bodyDepth/2-required-s.settingMm
+  const worker=[tx-bodyWidth/2,shoulderY-bodyDepth/2,floor,bodyWidth,bodyDepth,bodyHeight]
+  assert.equal(gap(sweep,desk.box),25)
+  assert.ok(gap(newChair,worker)>=required)
+  assert.ok(gap(chair.box,worker)<required)
+  for(const o of bodies.filter(o=>o.id!==chair.id)){
+    assert.ok(gap(sweep,o.box)>=required&&gap(worker,o.box)>=required,o.id)
+  }
+  for(const box of [sweep,worker]){
+    const bands=b.room.bands.filter(row=>row[1]<box[1]+box[4]&&row[3]>box[1])
+    assert.ok(bands.length&&bands[0][1]<=box[1]&&bands.at(-1)![3]>=box[1]+box[4])
+    assert.ok(bands.every(row=>row[0]<=box[0]&&row[2]>=box[0]+box[3]))
+  }
+  const bladeY=h.frontYMm-tool.lengthMm, radius=tool.maximumDiameterMm/2
+  const handY=bladeY+(tool.lengthMm-tool.bladeLengthMm)/2
+  for(const x of [boxRight+required+edge,h.bayPlanMm[2]-required-edge])
+    for(const z of [h.finishBottomZMm+required+edge,h.finishBottomZMm+required+components.localHomeRunCandidate.fixedIslandHeightMm-edge]){
+      const driver=[x-radius,bladeY,z-radius,2*radius,tool.lengthMm,2*radius]
+      const [a,b,c]=q.hands.lowerPalmSizeMm
+      const palm=[x-a/2,handY-b/2,z-c/2,a,b,c]
+      assert.ok(distance([tx,shoulderY,q.lowShoulderMm],[x,handY,z])<=q.reachMm)
+      assert.ok(gap(palm,worker)>=required&&gap(driver,worker)>=required)
+      for(const o of bodies.filter(o=>o.id!==chair.id)){
+        assert.ok(gap(palm,o.box)>=required&&gap(driver,o.box)>=required,o.id)
+      }
+    }
+  assert.ok(openElbow(light,light.verticesMm.at(-2)![0]).withdrawal<0)
+})
+
+test('even staggered depths cannot separate both independently serviced side entries',()=>{
+  // Give the locknut, not the larger driver, the two edge clearances used
+  // by the circuit. Ignore further wall, radius and tool-entry penalties.
+  const lock=s.gland.locknutCornersMm/2
+  const maxZ=zTop-zBottom-2*(lock+s.settingMm+s.clearanceMm)
+  const shallow=R+access.fixedBoundaryDepthMm
+  const deep=h.totalDepthMm-access.removableFaceDepthMm-required-
+    Math.min(light.cable.diameterMm,socket.cable.diameterMm)/2
+  const pitch=s.toolDiameterMm/2+lock+required
+  assert.ok(deep>shallow&&maxZ>0)
+  assert.ok(Math.abs(maxZ-52.3)<1e-8&&Math.abs(deep-shallow-8.7)<1e-8)
+  assert.ok(Math.hypot(maxZ,deep-shallow)<pitch)
+  // A taller box would undo this necessary bound only. It does not prove
+  // real ports, release, supply continuity, a back-box seal or the route.
+  assert.ok(Math.hypot(maxZ+1,deep-shallow)>pitch)
+})
