@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 96,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b5d11d9d-6c72-40e0-99fd-6ca2b625a4c4",
   "holder": {
     "kind": "chatgpt",
     "label": "OVID Zerg E independent split cap"
   },
   "claimedAt": "2026-12-12T13:50:09.406Z",
-  "heartbeatAt": "2026-12-12T16:23:19.342Z",
-  "expiresAt": "2026-12-12T17:08:19.342Z",
+  "heartbeatAt": "2026-12-12T16:23:43.432Z",
+  "expiresAt": "2026-12-12T16:23:43.432Z",
   "branch": "work/zerg-str-cap-20261212",
   "note": "Owner-directed split east NS junction comparison. Preserve paired occupied openings. Replace the solid lintel/cap intersection with independently located receivers and reconcile direct actions, stock and bearing losses. No adoption.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Handoff at #1757. Draft #1763 work/zerg-str-cap-20261212 10765470bf717b2803d146f4002c07320d692695 tree 793a0dde5f7abe23dba1dfb34e6944398b13aa7c, old-base CI green. Isolated comparisons, no additional PRs: work/zerg-str-closed-box-20261212 4080980bf3578252cd5d17575fbd3fb084100aea (6 focused, WC cut correction rechecked), work/zerg-str-roof-fit-20261212 a9a9c245c62062306cde67efdd1fc4e21b7606ee (six print specimens only), work/zerg-str-raised-loft-20261212 0056f1e6f2d9f728ac8eb2dc6ab8cb9352646230, work/zerg-str-loft-cradle-20261212 b665a2c097d1823bf3bcda1dab2329f82cdba404 (12 focused, 81-solid sweep, recheck #1757comment7655430144).",
     "next": "Acquire a fresh ordinary STR lease. Reconcile draft #1763 with current main and run ordinary exact-head health, independent review and fresh preflight before publication. Treat the four separately preserved comparison branches independently.",
     "blocker": "Handoff only. Original head has an old base. No capacity, final house adoption or physical handling approval. Gate on outstanding load transfer, maintenance release, wet edge, COM and full joined route."
-  }
+  },
+  "releasedAt": "2026-12-12T16:23:43.432Z",
+  "releaseReason": "handoff"
 }
