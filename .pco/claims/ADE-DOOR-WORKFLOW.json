@@ -9,11 +9,12 @@
     "label": "Wick ADE Door staging closeout 20261212"
   },
   "claimedAt": "2026-12-12T20:09:21.579Z",
-  "heartbeatAt": "2026-12-12T20:09:21.579Z",
-  "expiresAt": "2026-12-13T00:09:21.579Z",
+  "heartbeatAt": "2026-12-12T20:11:34.573Z",
+  "expiresAt": "2026-12-13T00:11:34.573Z",
   "checkpoint": {
-    "evidence": "Exact two-path PATCH 1a67ff2c and tree 5ec4c6d9 on 510f812e; 38 focused controls, independent scope review, #1764 Chrome and four live pins.",
-    "next": "Bind one record-only draft; natural Validate and ADE then fresh exact normal preflight before any adoption."
+    "evidence": "Draft #1772 e8caae6f/tree5ec4c6d9 on 510f812e; approved local two-path scope, 38 tests, independent closeout review and current pins.",
+    "next": "Wait for natural exact Validate and ADE; fresh protected ordinary pre-ready and distinct post-ready before expected-head merge.",
+    "blocker": "Exact natural jobs are not yet green; no readiness or merge, same-holder handoff if runway or base becomes unsafe."
   },
   "branch": "work/wick-ade-family-bath-staging-closeout-20261212",
   "note": "Owner-directed stage-only lifecycle closeout. ADE-PUBLIC-DOOR, Study, source, editor assets and Pages admission unchanged.",
@@ -34,5 +35,6 @@
       "evidence": "Exact reviewed four-file Chrome staging artifact rebuilt on current main; no deployment",
       "next": "Verify exact scoped source and publish one staging-only draft after native preflight"
     }
-  }
+  },
+  "pr": 1772
 }
