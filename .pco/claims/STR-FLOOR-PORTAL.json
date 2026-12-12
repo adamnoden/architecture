@@ -9,8 +9,8 @@
     "label": "OVID Zerg E independent split cap"
   },
   "claimedAt": "2026-12-12T13:50:09.406Z",
-  "heartbeatAt": "2026-12-12T15:22:15.072Z",
-  "expiresAt": "2026-12-12T16:07:15.072Z",
+  "heartbeatAt": "2026-12-12T15:44:23.288Z",
+  "expiresAt": "2026-12-12T16:29:23.288Z",
   "branch": "work/zerg-str-cap-20261212",
   "note": "Owner-directed split east NS junction comparison. Preserve paired occupied openings. Replace the solid lintel/cap intersection with independently located receivers and reconcile direct actions, stock and bearing losses. No adoption.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1763,
   "checkpoint": {
-    "evidence": "PR #1763 exact head 10765470bf717b2803d146f4002c07320d692695 all hosted runs passed, including full 48983719799 and wind 48983719817. Independent review verified revised shorter seat.",
-    "next": "Command controls fresh canonical preflight and integration. Separate unintegrated roof successor a9a9c245c62062306cde67efdd1fc4e21b7606ee independent recheck #1757 issuecomment-7653604826.",
-    "blocker": "Bearing shortfall and installed restraint unresolved. No approved seat, roof or loft arrangement."
+    "evidence": "Reviewed split-cap #1763 10765470 retained and isolated successor 4080980b evaluates 23 T-plate contacts, 6/6 focused tests.",
+    "next": "Complete permanent stair route with handler grips, recheck ordered source integration at command signal.",
+    "blocker": "No adopted support capacity, roof disposition or final connection. Release pending ordered integration."
   }
 }
