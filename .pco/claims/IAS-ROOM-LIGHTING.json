@@ -9,8 +9,8 @@
     "label": "Zerg Rush G Study high transfer"
   },
   "claimedAt": "2026-12-12T13:40:16.272Z",
-  "heartbeatAt": "2026-12-12T13:40:16.272Z",
-  "expiresAt": "2026-12-12T14:25:16.272Z",
+  "heartbeatAt": "2026-12-12T13:49:42.628Z",
+  "expiresAt": "2026-12-12T14:34:42.628Z",
   "branch": "work/zerg-study-high-transfer-20261212",
   "predecessor": {
     "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
@@ -33,5 +33,11 @@
       "next": "Reacquire canonical lease on current main; recover e09 plus surviving local bytes; apply pending nominal-control strip, regenerate, independently replay D20/D30/D0, render final drawing, update same draft.",
       "blocker": "Executor offline and process recovery timed out. Latest local edits unadmitted; no final source audit, promoted-source CLI proof, or printable export. Whole raw-stock transfer and supplied hardware unqualified."
     }
+  },
+  "pr": 1760,
+  "checkpoint": {
+    "evidence": "PR 1760 head 7148b162371bd084131ae40b3c279f34d80e0885 base 63e46ce5. Live SW200 upper transfer through first contact, retained socket rejects. Tests 13/13, typecheck, integrity, audit zero.",
+    "next": "Independent review and exact-head Validate then commander decision and fresh preflight. Preserve #1750 unadmitted.",
+    "blocker": "No complete replacement, handling or installation acceptance."
   }
 }
