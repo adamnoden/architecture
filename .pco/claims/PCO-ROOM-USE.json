@@ -1,23 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "PCO-ROOM-USE",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "e6cec7f4-51c3-450c-bbfb-b87c5b023d75",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "7281ffb6-7507-4388-bd86-8ecc1e8f8fc2",
   "holder": {
-    "kind": "chatgpt",
-    "label": "room-use-commander-registration"
+    "kind": "codex",
+    "label": "OVID-ZERG command registration"
   },
-  "claimedAt": "2026-12-11T22:37:07.641Z",
-  "heartbeatAt": "2026-12-12T00:43:39.867Z",
-  "expiresAt": "2026-12-12T00:43:39.867Z",
-  "branch": "work/ade-room-use-register-20261211",
-  "pr": 1746,
-  "note": "Explicit exceptional registry-only bootstrap in PR #1746. Main lacks PCO-ROOM-USE until registry lands; automatic dispatch temporarily fails closed. Existing claims untouched. Five feature writers await registered main.",
+  "claimedAt": "2026-12-12T13:40:51.189Z",
+  "heartbeatAt": "2026-12-12T13:40:51.189Z",
+  "expiresAt": "2026-12-12T14:25:51.189Z",
   "checkpoint": {
-    "evidence": "Registry #1746 exact a630f8b77306e2dfb602cac16e97d419ac137e34 reconciles main7f458495; 25 control tests passed; active integration marker is started",
-    "next": "Observe exact-head validation; retain staged registry and source candidate; no public product release"
+    "evidence": "Issue #1757; recovered #1746 exact a630f8b77306e2dfb602cac16e97d419ac137e34 on main 63e46ce55289e60efe39a571d85df7b5b63a8855",
+    "next": "Land additive registration after independent review and exact-head CI; otherwise hand off and release"
   },
-  "releasedAt": "2026-12-12T00:43:39.867Z",
-  "releaseReason": "handoff"
+  "branch": "work/zerg-room-use-registration-20261212",
+  "note": "Owner-directed exceptional registry-only recovery. Absent-main claim temporarily fails automatic dispatch closed. No feature or publication acceptance.",
+  "predecessor": {
+    "leaseId": "e6cec7f4-51c3-450c-bbfb-b87c5b023d75",
+    "generation": 1,
+    "branch": "work/ade-room-use-register-20261211",
+    "pr": 1746,
+    "checkpoint": {
+      "evidence": "Registry #1746 exact a630f8b77306e2dfb602cac16e97d419ac137e34 reconciles main7f458495; 25 control tests passed; active integration marker is started",
+      "next": "Observe exact-head validation; retain staged registry and source candidate; no public product release"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "e6cec7f4-51c3-450c-bbfb-b87c5b023d75",
+    "generation": 1,
+    "branch": "work/ade-room-use-register-20261211",
+    "pr": 1746,
+    "checkpoint": {
+      "evidence": "Registry #1746 exact a630f8b77306e2dfb602cac16e97d419ac137e34 reconciles main7f458495; 25 control tests passed; active integration marker is started",
+      "next": "Observe exact-head validation; retain staged registry and source candidate; no public product release"
+    }
+  }
 }
