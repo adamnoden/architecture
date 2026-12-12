@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-WAIT",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "2ab1d06b-8796-4e0d-a530-b7ba57283352",
   "holder": {
     "kind": "codex",
     "label": "OVID-ZERG CI registry only"
   },
   "claimedAt": "2026-12-12T15:03:06.958Z",
-  "heartbeatAt": "2026-12-12T17:17:39.027Z",
-  "expiresAt": "2026-12-12T20:17:39.027Z",
+  "heartbeatAt": "2026-12-12T17:58:35.472Z",
+  "expiresAt": "2026-12-12T17:58:35.472Z",
   "checkpoint": {
     "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
     "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
   },
   "branch": "work/zerg-room-use-registration-20261212",
   "note": "Recorded registry-only exceptional bootstrap reconciliation; no optimisation or public Study activation. Fresh ordinary feature leases follow registered main. Both root-owned registrations share one bounded integration PR, preserving precursor1770.",
-  "pr": 1758
+  "pr": 1758,
+  "releasedAt": "2026-12-12T17:58:35.472Z",
+  "releaseReason": "handoff"
 }
