@@ -1,40 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
-  "generation": 2,
+  "generation": 3,
   "state": "claimed",
-  "leaseId": "3401d8ab-a4a8-4526-a704-a095f987f6e4",
+  "leaseId": "17691577-a05c-49d5-9f37-1d1249d39697",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg Editor UI"
+    "label": "Wick directed Study UI recovery 20261212"
   },
-  "claimedAt": "2026-12-12T18:23:56.094Z",
-  "heartbeatAt": "2026-12-12T18:35:05.504Z",
-  "expiresAt": "2026-12-12T21:35:05.504Z",
-  "branch": "work/zerg-study-public-20261212",
+  "claimedAt": "2026-12-12T21:37:27.925Z",
+  "heartbeatAt": "2026-12-12T21:37:27.925Z",
+  "expiresAt": "2026-12-13T00:37:27.925Z",
+  "checkpoint": {
+    "evidence": "Independent Study closed 477848c plus 66adec35 tree8a8f7b9b; 13 native 35 Chrome and scratch assembly, all production pins empty",
+    "next": "Reconcile current main and source owners; prepare closed-only integration; no publication or VERIFY ownership"
+  },
+  "branch": "work/wick-study-ui-closed-recovery-20261212",
   "predecessor": {
-    "leaseId": "2fadcb33-baef-4d1c-9eaf-aaede5b30933",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "3401d8ab-a4a8-4526-a704-a095f987f6e4",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "UI source 5e6e6df2be371844d5298547f8ef10c968eec8cd, false admission, empty pins, Chrome history and reset pass",
+      "next": "Reconcile onto adopted native source and prove and pin exact Chrome stage",
+      "blocker": "Current-source CI adoption and independent release verification pending"
     }
   },
   "recoverySource": {
-    "leaseId": "2fadcb33-baef-4d1c-9eaf-aaede5b30933",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "3401d8ab-a4a8-4526-a704-a095f987f6e4",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "UI source 5e6e6df2be371844d5298547f8ef10c968eec8cd, false admission, empty pins, Chrome history and reset pass",
+      "next": "Reconcile onto adopted native source and prove and pin exact Chrome stage",
+      "blocker": "Current-source CI adoption and independent release verification pending"
     }
-  },
-  "checkpoint": {
-    "evidence": "UI source 5e6e6df2be371844d5298547f8ef10c968eec8cd, false admission, empty pins, Chrome history and reset pass",
-    "next": "Reconcile onto adopted native source and prove and pin exact Chrome stage",
-    "blocker": "Current-source CI adoption and independent release verification pending"
   }
 }
