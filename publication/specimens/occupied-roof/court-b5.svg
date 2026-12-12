@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176mm" height="250mm" viewBox="0 0 176 250" role="img"><title>The drip must reach the tray</title><desc>South court    /    X 5764.3    /    looking west. Permanent loft access remains required. No complete option passes.</desc>
+<metadata>{"source":{"house":"089f0dac2f2e89272dc2ea85a10c2208f2fd797d","water":"d4e6c37dbac7777abeb83e85ee3232f608523bdc","floorCase":"a5cd8dcf81c67aca8242f3ea8acf85df8beb8f021f033a5ebca9616daa061084"},"station":"South court    /    X 5764.3    /    looking west","scale":10,"developmentOnly":true}</metadata>
+<defs><pattern id="hatch" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 2L2 0M1 3L3 1" class="fine"/></pattern></defs>
+<style>text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;font-family:"Source Sans 3", Arial, sans-serif;fill:#101010}.title{font-weight:700;font-size:6.1px}.label{font-size:3.15px}.note,.bold{font-size:2.85px}.bold,.tag{font-weight:700}.tag{font-size:2.65px;letter-spacing:.26px}.profile,.cut,.main,.fine,.dash,.datum{stroke:#101010;stroke-linejoin:round}.profile{stroke-width:0.35}.cut{stroke-width:0.5}.main{stroke-width:0.25}.fine,.dash,.datum{stroke-width:0.18}.dash{stroke-dasharray:1.5 1}.datum{stroke:#555;stroke-dasharray:5 1.5 1 1.5}</style>
+<rect width="176" height="250" fill="white"/>
+<text x="14" y="13" class="tag" text-anchor="start">OCCUPIED HOUSE     /     ROOF SECTIONS</text>
+<text x="162" y="13" class="tag" text-anchor="end">03    /    03</text>
+<path d="M14 16L162 16" class="profile" fill="none"/>
+<text x="14" y="24.6" class="title" text-anchor="start">The drip must reach the tray</text>
+<text x="14" y="31" class="label" text-anchor="start">South court    /    X 5764.3    /    looking west</text>
+<text x="162" y="31" class="bold" text-anchor="end">B5    /    1 : 10</text>
+<path d="M14 233L162 233" class="profile" fill="none"/>
+<text x="14" y="240" class="note" text-anchor="start">Development only    /    Permanent loft access required    /    No complete option passes</text>
+<text x="162" y="240" class="note" text-anchor="end">mm    /    Z0 ground</text>
+<path d="M16 45.5169L103 86.0856L103 94.3279L16 53.7591Z" class="fine" fill="#d7d7d7"/>
+<path d="M16 53.7591L103 94.3279L103 129.7463L16 89.1775Z" class="fine" fill="#f3f3f3"/>
+<path d="M16 89.1775L103 129.7463L103 132.5047L16 91.936Z" class="fine" fill="#c6c6c6"/>
+<path d="M16 91.936L103 132.5047L103 154.5723L16 114.0035Z" class="fine" fill="url(#hatch)"/>
+<path d="M16 45.5169L103 86.0856" class="cut" fill="none"/>
+<path d="M16 114.0035L103 154.5723" class="profile" fill="none"/>
+<path d="M83 76.7595L83 187" class="datum" fill="none"/>
+<path d="M103 86.0856L110.5 89.5829" class="profile" fill="none"/>
+<path d="M103 94.3279L112.5 98.7578" class="main" fill="none"/>
+<path d="M93 161L93 176L128 176L128 167.5" class="profile" fill="none"/>
+<path d="M105.5 136.5L116.5 136.5" class="cut" fill="none"/>
+<path d="M105.5 134.8L105.5 138.2" class="main" fill="none"/>
+<path d="M116.5 134.8L116.5 138.2" class="main" fill="none"/>
+<path d="M114.5 143.5L125.5 143.5" class="dash" fill="none"/>
+<path d="M114.5 141.5L105.5 141.5" class="main" fill="none"/>
+<path d="M105.5 141.5L107.0157 140.7301" class="main" fill="none"/>
+<path d="M105.5 141.5L107.0157 142.2699" class="main" fill="none"/>
+<circle cx="110.5" cy="89.5829" r=".55"/>
+<path d="M110.5 91.5829L110.5 135.5" class="dash" fill="none"/>
+<path d="M110.5 135.5L109.7301 133.9843" class="dash" fill="none"/>
+<path d="M110.5 135.5L111.2699 133.9843" class="dash" fill="none"/>
+<circle cx="112.5" cy="98.7578" r=".55"/>
+<path d="M112.5 100.7578L112.5 135.5" class="dash" fill="none"/>
+<path d="M112.5 135.5L111.7301 133.9843" class="dash" fill="none"/>
+<path d="M112.5 135.5L113.2699 133.9843" class="dash" fill="none"/>
+<circle cx="110.5" cy="89.5829" r=".55"/>
+<path d="M110.5 89.5829L118.5 77.5829L122.5 77.5829" class="fine" fill="none"/>
+<text x="123.9" y="78.5829" class="note" text-anchor="start">Zinc +7454.2</text>
+<text x="123.9" y="82.5829" class="note" text-anchor="start">Q 4525</text>
+<circle cx="112.5" cy="98.7578" r=".55"/>
+<path d="M112.5 98.7578L119.5 96.7578L123.5 96.7578" class="fine" fill="none"/>
+<text x="124.9" y="97.7578" class="note" text-anchor="start">Breather +7362.4</text>
+<text x="124.9" y="101.7578" class="note" text-anchor="start">Q 4545</text>
+<circle cx="54" cy="86.9261" r=".55"/>
+<path d="M54 86.9261L64 44L68 44" class="fine" fill="none"/>
+<text x="69.4" y="45" class="note" text-anchor="start">25° control</text>
+<text x="69.4" y="49" class="note" text-anchor="start">620.7 normal</text>
+<circle cx="60" cy="134.5211" r=".55"/>
+<path d="M60 134.5211L55 147L51 147" class="fine" fill="none"/>
+<text x="49.6" y="148" class="note" text-anchor="end">Underside</text>
+<text x="49.6" y="152" class="note" text-anchor="end">Primary ends</text>
+<text x="49.6" y="156" class="note" text-anchor="end">at Q 4450</text>
+<circle cx="116.5" cy="136.5" r=".55"/>
+<path d="M116.5 136.5L120.5 132.5L124.5 132.5" class="fine" fill="none"/>
+<text x="125.9" y="133.5" class="note" text-anchor="start">Wet end</text>
+<text x="125.9" y="137.5" class="note" text-anchor="start">Q 4475–4585</text>
+<text x="127.5" y="146.5" class="note" text-anchor="start">Dry park</text>
+<text x="127.5" y="150.5" class="note" text-anchor="start">90 stroke</text>
+<circle cx="128" cy="176" r=".55"/>
+<path d="M128 176L127 180L123 180" class="fine" fill="none"/>
+<text x="121.6" y="181" class="note" text-anchor="end">Gutter +6590</text>
+<path d="M151 89.5829L151 176" class="fine" fill="none"/>
+<path d="M149.85 90.7329L152.15 88.4329" class="main" fill="none"/>
+<path d="M149.85 177.15L152.15 174.85" class="main" fill="none"/>
+<text x="153.4" y="133.5915" class="bold" text-anchor="start">864.2</text>
+<path d="M149 89.5829L153 89.5829" class="fine" fill="none"/>
+<path d="M149 176L153 176" class="fine" fill="none"/>
+<text x="80" y="186" class="note" text-anchor="end">Court wall line</text>
+<text x="97" y="188" class="bold" text-anchor="start">Vertical projection only</text>
+<text x="14" y="165" class="tag" text-anchor="start">DUTY PATHS    /    SCHEMATIC</text>
+<text x="14" y="171" class="note" text-anchor="start">Court</text>
+<path d="M24 170L31 170" class="main" fill="none"/>
+<path d="M31 170L29.4843 170.7699" class="main" fill="none"/>
+<path d="M31 170L29.4843 169.2301" class="main" fill="none"/>
+<text x="33" y="171" class="note" text-anchor="start">N   normal</text>
+<path d="M27 170L27 176" class="dash" fill="none"/>
+<path d="M27 176L31 176" class="main" fill="none"/>
+<path d="M31 176L29.4843 176.7699" class="main" fill="none"/>
+<path d="M31 176L29.4843 175.2301" class="main" fill="none"/>
+<text x="33" y="177" class="note" text-anchor="start">E   N blocked</text>
+<text x="14" y="183" class="note" text-anchor="start">Basket spill at −180.18</text>
+<path d="M14 197L162 197" class="fine" fill="none"/>
+<text x="14" y="202.05" class="bold" text-anchor="start">01    Normal N</text>
+<text x="48" y="202.05" class="note" text-anchor="start">Roof 3.0816 + court 0.52215 = 3.60375 L/s at 216 mm/h.</text>
+<path d="M14 205.2L162 205.2" class="fine" fill="none"/>
+<text x="14" y="210.25" class="bold" text-anchor="start">02    Exchange</text>
+<text x="48" y="210.25" class="note" text-anchor="start">The old edge misses by 25. New drips fall 50 and 40 inside the wet end.</text>
+<path d="M14 213.4L162 213.4" class="fine" fill="none"/>
+<text x="14" y="218.45" class="bold" text-anchor="start">03    Blocked N</text>
+<text x="48" y="218.45" class="note" text-anchor="start">The narrow E chamber feed carries 1.009 L/s on the high lip.</text>
+<path d="M14 221.6L162 221.6" class="fine" fill="none"/>
+<text x="14" y="226.65" class="bold" text-anchor="start">04    Long works</text>
+<text x="48" y="226.65" class="note" text-anchor="start">At 4.43895 L/s a half-blocked basket outlet loses 12.46 of freeboard.</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176mm" height="250mm" viewBox="0 0 176 250" role="img"><title>The stair runs out of headroom</title><desc>West stair    /    Y 4432.5    /    looking north. Permanent loft access remains required. No complete option passes.</desc>
+<metadata>{"source":{"house":"089f0dac2f2e89272dc2ea85a10c2208f2fd797d","water":"d4e6c37dbac7777abeb83e85ee3232f608523bdc","floorCase":"a5cd8dcf81c67aca8242f3ea8acf85df8beb8f021f033a5ebca9616daa061084"},"station":"West stair    /    Y 4432.5    /    looking north","scale":40,"developmentOnly":true}</metadata>
+<defs><pattern id="hatch" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 2L2 0M1 3L3 1" class="fine"/></pattern></defs>
+<style>text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;font-family:"Source Sans 3", Arial, sans-serif;fill:#101010}.title{font-weight:700;font-size:6.1px}.label{font-size:3.15px}.note,.bold{font-size:2.85px}.bold,.tag{font-weight:700}.tag{font-size:2.65px;letter-spacing:.26px}.profile,.cut,.main,.fine,.dash,.datum{stroke:#101010;stroke-linejoin:round}.profile{stroke-width:0.35}.cut{stroke-width:0.5}.main{stroke-width:0.25}.fine,.dash,.datum{stroke-width:0.18}.dash{stroke-dasharray:1.5 1}.datum{stroke:#555;stroke-dasharray:5 1.5 1 1.5}</style>
+<rect width="176" height="250" fill="white"/>
+<text x="14" y="13" class="tag" text-anchor="start">OCCUPIED HOUSE     /     ROOF SECTIONS</text>
+<text x="162" y="13" class="tag" text-anchor="end">01    /    03</text>
+<path d="M14 16L162 16" class="profile" fill="none"/>
+<text x="14" y="24.6" class="title" text-anchor="start">The stair runs out of headroom</text>
+<text x="14" y="31" class="label" text-anchor="start">West stair    /    Y 4432.5    /    looking north</text>
+<text x="162" y="31" class="bold" text-anchor="end">B5    /    1 : 40</text>
+<path d="M14 233L162 233" class="profile" fill="none"/>
+<text x="14" y="240" class="note" text-anchor="start">Development only    /    Permanent loft access required    /    No complete option passes</text>
+<text x="162" y="240" class="note" text-anchor="end">mm    /    Z0 ground</text>
+<path d="M29.875 119.0207L88 49.75L145.6875 118.4993L145.6875 121.4046L88 52.6553L29.875 121.926Z" class="fine" fill="#d7d7d7"/>
+<path d="M29.875 121.926L88 52.6553L145.6875 121.4046L145.6875 133.8893L88 65.14L29.875 134.4107Z" class="fine" fill="#f3f3f3"/>
+<path d="M29.875 134.4107L88 65.14L145.6875 133.8893L145.6875 134.8616L88 66.1123L29.875 135.383Z" class="fine" fill="#c6c6c6"/>
+<path d="M29.875 135.383L88 66.1123L145.6875 134.8616L145.6875 142.6402L88 73.8909L29.875 143.1616Z" class="fine" fill="url(#hatch)"/>
+<path d="M29.875 119.0207L88 49.75L145.6875 118.4993" class="cut" fill="none"/>
+<path d="M29.875 143.1616L88 73.8909L145.6875 142.6402" class="profile" fill="none"/>
+<path d="M29.875 110.2707L88 41L145.6875 109.7493" class="dash" fill="none"/>
+<path d="M82.0125 81.8119L101.2625 81.8119L101.2625 133.0619L82.0125 133.0619Z" class="profile" fill="none"/>
+<path d="M94.6465 81.8119L101.2625 81.8119L101.2625 89.6966Z" class="main" fill="#111"/>
+<text x="91.6375" y="103.3119" class="bold" text-anchor="middle">Upright</text>
+<text x="91.6375" y="107.3119" class="bold" text-anchor="middle">carton</text>
+<text x="91.6375" y="111.3119" class="bold" text-anchor="middle">770 × 2050</text>
+<path d="M45.6125 140.5619L105.3125 140.5619" class="cut" fill="none"/>
+<path d="M105.3125 140.5619L162 140.5619" class="datum" fill="none"/>
+<text x="162" y="147.5619" class="bold" text-anchor="end">Attic datum  +7250</text>
+<path d="M105.3125 94.5232L105.3125 140.5619" class="dash" fill="none"/>
+<path d="M108.3125 94.5232L108.3125 140.5619" class="fine" fill="none"/>
+<path d="M107.1625 95.6732L109.4625 93.3732" class="main" fill="none"/>
+<path d="M107.1625 141.7119L109.4625 139.4119" class="main" fill="none"/>
+<text x="110.7125" y="118.3425" class="bold" text-anchor="start">1841.5</text>
+<path d="M105.3125 94.5232L109.3125 94.5232" class="fine" fill="none"/>
+<circle cx="101.2625" cy="82.9369" r=".55"/>
+<path d="M101.2625 82.9369L127.2625 66.8119L131.2625 66.8119" class="fine" fill="none"/>
+<text x="132.6625" y="67.8119" class="note" text-anchor="start">Carton shortfall</text>
+<text x="132.6625" y="71.8119" class="note" text-anchor="start">315.4 mm</text>
+<circle cx="74.25" cy="57.3866" r=".55"/>
+<path d="M74.25 57.3866L65 43L61 43" class="fine" fill="none"/>
+<text x="59.6" y="44" class="note" text-anchor="end">Further 350 lift</text>
+<text x="59.6" y="48" class="note" text-anchor="end">Ridge +11232.5</text>
+<text x="95" y="48.75" class="bold" text-anchor="start">+10882.5</text>
+<circle cx="56.125" cy="111.8781" r=".55"/>
+<path d="M56.125 111.8781L57.125 126.5619L61.125 126.5619" class="fine" fill="none"/>
+<text x="62.525" y="127.5619" class="note" text-anchor="start">Underside</text>
+<text x="62.525" y="131.5619" class="note" text-anchor="start">50°  /  +900</text>
+<text x="45.6125" y="145.5619" class="note" text-anchor="start">West   X 429.5</text>
+<text x="105.3125" y="145.5619" class="bold" text-anchor="end">Upper nose   X 2817.5</text>
+<path d="M14 151.5619L162 151.5619" class="fine" fill="none"/>
+<text x="14" y="157.5619" class="tag" text-anchor="start">WEST WINDOW     /     RETURN LANDING SEEN AGAINST THE OPENING</text>
+<text x="162" y="157.5619" class="bold" text-anchor="end">1 : 100</text>
+<path d="M40.675 186.5L40.675 168.5L40.925 168.0766L41.175 167.7227L41.425 167.4185L41.675 167.1528L41.925 166.9183L42.175 166.7101L42.425 166.5246L42.675 166.3593L42.925 166.212L43.175 166.0813L43.425 165.9658L43.675 165.8647L43.925 165.777L44.175 165.7021L44.425 165.6396L44.675 165.5889L44.925 165.5499L45.175 165.5221L45.425 165.5055L45.675 165.5L45.925 165.5055L46.175 165.5221L46.425 165.5499L46.675 165.5889L46.925 165.6396L47.175 165.7021L47.425 165.777L47.675 165.8647L47.925 165.9658L48.175 166.0813L48.425 166.212L48.675 166.3593L48.925 166.5246L49.175 166.7101L49.425 166.9183L49.675 167.1528L49.925 167.4185L50.175 167.7227L50.425 168.0766L50.675 168.5L50.675 186.5Z" class="fine" fill="#eee"/>
+<path d="M16 194L16 194L16 192.275L19 192.275L19 190.55L22 190.55L22 188.825L25 188.825L25 187.1L28 187.1L28 185.375L31 185.375L31 183.65L34 183.65L34 181.925L37 181.925L37 180.2L40 180.2L40 178.475L43 178.475L43 176.75L59.23 176.75" class="cut" fill="none"/>
+<text x="14" y="181" class="note" text-anchor="start">First  +3800</text>
+<circle cx="46" cy="176.75" r=".55"/>
+<path d="M46 176.75L61.23 171.75L65.23 171.75" class="fine" fill="none"/>
+<text x="66.63" y="172.75" class="note" text-anchor="start">Landing +5525</text>
+<text x="66.63" y="176.75" class="note" text-anchor="start">Y 7132.5 to 8755.5</text>
+<text x="162" y="172.75" class="note" text-anchor="end">West opening at Y 7400</text>
+<text x="162" y="176.75" class="note" text-anchor="end">+4550 to +6650</text>
+<path d="M14 197L162 197" class="fine" fill="none"/>
+<text x="14" y="202.05" class="bold" text-anchor="start">01    Walk</text>
+<text x="48" y="202.05" class="note" text-anchor="start">Nose clearance falls 158.5 below 2000. Peak clearance is 2666.8.</text>
+<path d="M14 205.2L162 205.2" class="fine" fill="none"/>
+<text x="14" y="210.25" class="bold" text-anchor="start">02    Handoff</text>
+<text x="48" y="210.25" class="note" text-anchor="start">The first-floor landing leaves 1088 against an 1100 target.</text>
+<path d="M14 213.4L162 213.4" class="fine" fill="none"/>
+<text x="14" y="218.45" class="bold" text-anchor="start">03    Raise again</text>
+<text x="48" y="218.45" class="note" text-anchor="start">At +1250 the carton clears by 34.6. The window still crosses the landing.</text>
+<path d="M14 221.6L162 221.6" class="fine" fill="none"/>
+<text x="14" y="226.65" class="bold" text-anchor="start">04    Support</text>
+<text x="48" y="226.65" class="note" text-anchor="start">The higher head adds 182.4 kN of masonry. Restraint remains open.</text>
+</svg>

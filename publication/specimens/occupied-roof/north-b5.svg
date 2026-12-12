@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176mm" height="250mm" viewBox="0 0 176 250" role="img"><title>A narrow seat over the loggia</title><desc>North court    /    X 7300    /    looking west. Permanent loft access remains required. No complete option passes.</desc>
+<metadata>{"source":{"house":"089f0dac2f2e89272dc2ea85a10c2208f2fd797d","water":"d4e6c37dbac7777abeb83e85ee3232f608523bdc","floorCase":"a5cd8dcf81c67aca8242f3ea8acf85df8beb8f021f033a5ebca9616daa061084"},"station":"North court    /    X 7300    /    looking west","scale":10,"developmentOnly":true}</metadata>
+<defs><pattern id="hatch" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 2L2 0M1 3L3 1" class="fine"/></pattern></defs>
+<style>text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;font-family:"Source Sans 3", Arial, sans-serif;fill:#101010}.title{font-weight:700;font-size:6.1px}.label{font-size:3.15px}.note,.bold{font-size:2.85px}.bold,.tag{font-weight:700}.tag{font-size:2.65px;letter-spacing:.26px}.profile,.cut,.main,.fine,.dash,.datum{stroke:#101010;stroke-linejoin:round}.profile{stroke-width:0.35}.cut{stroke-width:0.5}.main{stroke-width:0.25}.fine,.dash,.datum{stroke-width:0.18}.dash{stroke-dasharray:1.5 1}.datum{stroke:#555;stroke-dasharray:5 1.5 1 1.5}</style>
+<rect width="176" height="250" fill="white"/>
+<text x="14" y="13" class="tag" text-anchor="start">OCCUPIED HOUSE     /     ROOF SECTIONS</text>
+<text x="162" y="13" class="tag" text-anchor="end">02    /    03</text>
+<path d="M14 16L162 16" class="profile" fill="none"/>
+<text x="14" y="24.6" class="title" text-anchor="start">A narrow seat over the loggia</text>
+<text x="14" y="31" class="label" text-anchor="start">North court    /    X 7300    /    looking west</text>
+<text x="162" y="31" class="bold" text-anchor="end">B5    /    1 : 10</text>
+<path d="M14 233L162 233" class="profile" fill="none"/>
+<text x="14" y="240" class="note" text-anchor="start">Development only    /    Permanent loft access required    /    No complete option passes</text>
+<text x="162" y="240" class="note" text-anchor="end">mm    /    Z0 ground</text>
+<path d="M140 45.5169L53 86.0856L53 94.3279L140 53.7591Z" class="fine" fill="#d7d7d7"/>
+<path d="M140 53.7591L53 94.3279L53 129.7463L140 89.1775Z" class="fine" fill="#f3f3f3"/>
+<path d="M140 89.1775L53 129.7463L53 132.5047L140 91.936Z" class="fine" fill="#c6c6c6"/>
+<path d="M140 91.936L53 132.5047L53 154.5723L140 114.0035Z" class="fine" fill="url(#hatch)"/>
+<path d="M140 45.5169L53 86.0856" class="cut" fill="none"/>
+<path d="M140 114.0035L53 154.5723" class="profile" fill="none"/>
+<path d="M73 76.7595L73 187" class="datum" fill="none"/>
+<path d="M53 86.0856L45.5 89.5829" class="profile" fill="none"/>
+<path d="M53 94.3279L43.5 98.7578" class="main" fill="none"/>
+<path d="M63 161L63 176L28 176L28 167.5" class="profile" fill="none"/>
+<path d="M99.25 152L113.25 152L113.25 189L99.25 189Z" class="main" fill="url(#hatch)"/>
+<path d="M99.25 151L113.25 151L113.25 152L99.25 152Z" class="main" fill="#222"/>
+<path d="M99.25 136L113.25 136L113.25 151L99.25 151Z" class="main" fill="#ddd"/>
+<path d="M99.25 135L113.25 135L113.25 136L99.25 136Z" class="main" fill="#222"/>
+<path d="M99.25 133.8L113.25 133.8L113.25 135L99.25 135Z" class="main" fill="#aaa"/>
+<path d="M101.25 132.0729L111.25 127.4099L111.25 133.8L101.25 133.8Z" class="main" fill="#444"/>
+<path d="M106.25 93L106.25 192" class="datum" fill="none"/>
+<circle cx="106.25" cy="132.1" r=".55"/>
+<path d="M106.25 132.1L117.25 129.8L121.25 129.8" class="fine" fill="none"/>
+<text x="122.65" y="130.8" class="note" text-anchor="start">Heel 100 long</text>
+<text x="122.65" y="134.8" class="note" text-anchor="start">Sole 12 at +7012</text>
+<circle cx="106.25" cy="143.5" r=".55"/>
+<path d="M106.25 143.5L117.25 142.5L121.25 142.5" class="fine" fill="none"/>
+<text x="122.65" y="143.5" class="note" text-anchor="start">140 × 140 block</text>
+<text x="122.65" y="147.5" class="note" text-anchor="start">150 deep</text>
+<circle cx="113.25" cy="152" r=".55"/>
+<path d="M113.25 152L117.25 157L121.25 157" class="fine" fill="none"/>
+<text x="122.65" y="158" class="note" text-anchor="start">Masonry +6830</text>
+<text x="122.65" y="162" class="note" text-anchor="start">Beds 10 and 10</text>
+<circle cx="94" cy="91.2082" r=".55"/>
+<path d="M94 91.2082L83 46L79 46" class="fine" fill="none"/>
+<text x="77.6" y="47" class="note" text-anchor="end">Insulation 320</text>
+<text x="77.6" y="51" class="note" text-anchor="end">Zinc roof 25°</text>
+<circle cx="53" cy="154.5723" r=".55"/>
+<path d="M53 154.5723L48 146.5723L44 146.5723" class="fine" fill="none"/>
+<text x="42.6" y="147.5723" class="note" text-anchor="end">Primary 200</text>
+<text x="42.6" y="151.5723" class="note" text-anchor="end">End +6804.3</text>
+<circle cx="63" cy="161" r=".55"/>
+<path d="M63 161L73 158L77 158" class="fine" fill="none"/>
+<text x="78.4" y="159" class="note" text-anchor="start">Back +6740</text>
+<text x="78.4" y="163" class="note" text-anchor="start">Gap 110.9</text>
+<text x="106.25" y="195" class="bold" text-anchor="middle">Y 8082.5</text>
+<text x="73" y="195" class="note" text-anchor="end">Court</text>
+<circle cx="45.5" cy="89.5829" r=".55"/>
+<path d="M45.5 89.5829L39.5 75.5829L35.5 75.5829" class="fine" fill="none"/>
+<text x="34.1" y="76.5829" class="note" text-anchor="end">Trial edge</text>
+<text x="34.1" y="80.5829" class="note" text-anchor="end">Support open</text>
+<path d="M14 197L162 197" class="fine" fill="none"/>
+<text x="14" y="202.05" class="bold" text-anchor="start">01    Bearing</text>
+<text x="48" y="202.05" class="note" text-anchor="start">At Y 8082.5 and 11667.5 the adverse web leaves 2.6 beyond the 10 minimum.</text>
+<path d="M14 205.2L162 205.2" class="fine" fill="none"/>
+<text x="14" y="210.25" class="bold" text-anchor="start">02    Roof lift</text>
+<text x="48" y="210.25" class="note" text-anchor="start">The unraised 25° field misses by 129.8. The 132.4 lift is a non-loft control.</text>
+<path d="M14 213.4L162 213.4" class="fine" fill="none"/>
+<text x="14" y="218.45" class="bold" text-anchor="start">03    Hip</text>
+<text x="48" y="218.45" class="note" text-anchor="start">Extending the full primary to the second drip loses 24.0 at the hip.</text>
+<path d="M14 221.6L162 221.6" class="fine" fill="none"/>
+<text x="14" y="226.65" class="bold" text-anchor="start">04    Jamb</text>
+<text x="48" y="226.65" class="note" text-anchor="start">A west shift still misses the window limit by 3.995. No seat is selected.</text>
+</svg>
