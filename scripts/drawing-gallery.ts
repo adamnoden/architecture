@@ -248,6 +248,11 @@ export async function buildDrawingGallery(
       'ROOF-WATER': ['Roof drainage plan (reservations only)', 'Dashed lines show space reserved for eaves collection, not a gutter design. Access, outlets and overflow remain unresolved.'],
       'ROOF-FAILURE': ['Roof water and failure study', 'Marks the outer eaves, courtyard eaves and court. Outlet capacities, overflow and discharge routes remain unresolved.'],
     } as const
+    const analysisStudies = {
+      STRUCTURE: 'Shows wall and partition positions. Bearing roles, clear spans, stair framing and foundations remain unverified.',
+      'EXTERNAL-ACCESS': 'Locates eaves on the provisional roof form. Ladders, platforms, fall protection and site access remain unselected.',
+      ADAPTATION: 'Locates the Study and guest WC as possible starting points. Bedroom and shower conversion, access and structural changes remain unapproved.',
+    } as const
     const roofStudy = (view: keyof typeof roofStudies, scene: DrawingSceneV2, source: string) => {
       const [title, description] = roofStudies[view]
       current(scene, source, title, 'Provisional roof studies', description, 'study')
@@ -265,7 +270,7 @@ export async function buildDrawingGallery(
       if (view === 'GROUND-SERVICES' || view === 'FIRST-SERVICES') {
         current(scene, source, title, 'Nominal service reservations', 'Spatial reservations from the Georgian layout.', 'study')
       } else if (view === 'ROOF-FAILURE') roofStudy(view, scene, source)
-      else current(scene, source, title, 'Analysis overlays')
+      else current(scene, source, title, 'Analysis overlays', analysisStudies[view], 'study')
     }
     current(createCurrentSynthesisScene('BOOK', 'b5'), 'compiler/reference-house/georgian/sectional-synthesis.ts', 'Sectional isometric', 'Coordinated drawings', synthesisSource.scope)
     for (const view of exteriorViews) current(createExteriorIsometricScene(view, 'svg'), 'compiler/reference-house/georgian/exterior-isometrics.ts', `${humanise(view)} exterior isometric`, 'Coordinated drawings')

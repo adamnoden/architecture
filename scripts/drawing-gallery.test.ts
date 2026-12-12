@@ -110,12 +110,15 @@ test('the real catalogue includes every exported current view, all discoverable 
   const current = result.catalogue.entries.filter((entry) => entry.basis === 'current')
   assert.equal(current[0].title, 'Ground-floor plan')
   assert.equal(current[1].title, 'First-floor plan')
-  const roofStudies = [
-    [createLayoutFamilyScene('ROOF', 100), 'Roof plan (provisional form)', /No roof assembly is selected/],
-    [createLayoutFamilyScene('ROOF-WATER', 100), 'Roof drainage plan (reservations only)', /not a gutter design/],
-    [createLayoutAnalysisScene('ROOF-FAILURE', 100), 'Roof water and failure study', /discharge routes remain unresolved/],
+  const supportingStudies = [
+    [createLayoutFamilyScene('ROOF', 100), 'Roof plan (provisional form)', 'Provisional roof studies', /No roof assembly is selected/],
+    [createLayoutFamilyScene('ROOF-WATER', 100), 'Roof drainage plan (reservations only)', 'Provisional roof studies', /not a gutter design/],
+    [createLayoutAnalysisScene('ROOF-FAILURE', 100), 'Roof water and failure study', 'Provisional roof studies', /discharge routes remain unresolved/],
+    [createLayoutAnalysisScene('STRUCTURE', 100), 'Structural overlay', 'Analysis overlays', /Bearing roles.*remain unverified/],
+    [createLayoutAnalysisScene('EXTERNAL-ACCESS', 100), 'External maintenance overlay', 'Analysis overlays', /provisional roof form.*site access remain unselected/],
+    [createLayoutAnalysisScene('ADAPTATION', 100), 'Future adaptation overlay', 'Analysis overlays', /Bedroom and shower conversion.*remain unapproved/],
   ] as const
-  assert.equal(current.length + roofStudies.length, layoutFamilyViews.length + layoutAnalysisViews.length + exteriorViews.length - 1)
+  assert.equal(current.length + supportingStudies.length, layoutFamilyViews.length + layoutAnalysisViews.length + exteriorViews.length - 1)
   assert.equal(current.filter((entry) => entry.sourcePath.endsWith('exterior-isometrics.ts')).length, exteriorViews.length)
   assert.ok(!result.catalogue.entries.some((entry) => entry.sourcePath.startsWith('public/drawings/exterior-isometrics/')))
   assert.ok(result.catalogue.entries.some((entry) => entry.sourcePath === 'docs/reference-house/publication-ground-floor-plan.svg' && entry.basis === 'historical'))
@@ -125,11 +128,11 @@ test('the real catalogue includes every exported current view, all discoverable 
   assert.equal(assets.size, result.assets.length)
   const compiler = prepareCurrentDesignCompile(design)
   const assetPath = (svg: string) => `/drawing-gallery/${createHash('sha256').update(svg).digest('hex')}.svg`
-  for (const [scene, title, limitation] of roofStudies) {
+  for (const [scene, title, collection, limitation] of supportingStudies) {
     const cards = result.catalogue.entries.filter(entry => entry.id === scene.viewId)
     assert.equal(cards.length, 1)
     assert.equal(cards[0].basis, 'study')
-    assert.equal(cards[0].collection, 'Provisional roof studies')
+    assert.equal(cards[0].collection, collection)
     assert.equal(cards[0].title, title)
     assert.match(cards[0].description, limitation)
     assert.equal(cards[0].context.href, '/reference-house/current-house-basis')
