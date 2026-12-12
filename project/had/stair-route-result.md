@@ -6,6 +6,14 @@ The existing bounded case preserves the failing walking screen. The preferred tr
 
 The full ground-to-loft route remains held. A stacked considered stair under the retained roof fails; an added 2,000 mm eaves rise passes only the declared finite geometric comparison, while 1,600 mm still fails at a gallery extremum. These are not roof or loft recommendations. Aperture edge supports, guards, structure, vertical services clearance, physical carrying and professional review remain unearned. No physical, regulatory or owner acceptance follows.
 
+## Separate first-to-loft comparison
+
+**12 December 2026. Retained pre-site evidence, not a selected stair or roof.** This separate trial uses nominal Rev 02 and the NORTH-200 ground-to-first comparison, not the occupied layout. It stacks a west return to a south storage bay. The retained roof fails the represented permanent-access test. The preferred tested alternative uses a 50° roof with eaves 900 mm higher and a ridge 2.44 m above the retained ridge. That is a massing trade-off, not approval to change the roof.
+
+The trial models a bare carton's continuous path and an independent walking return; it does not show a person carrying the carton. Trimmers, bearings, guarding, opening windows, service clearance, loft use and escape, and roof drainage are still unresolved. No occupied layout, installed detail, or carrying operation is accepted.
+
+Read the archived [A1 plan and section PDF](https://github.com/adamnoden/architecture/blob/dab4570a4fcb3f0ee61264817ca733afbabf6642/project/had/studies/loft-route/loft-route.pdf), [SVG](https://github.com/adamnoden/architecture/blob/dab4570a4fcb3f0ee61264817ca733afbabf6642/project/had/studies/loft-route/loft-route.svg) and [comparison record](https://github.com/adamnoden/architecture/blob/dab4570a4fcb3f0ee61264817ca733afbabf6642/project/had/studies/loft-route/README.md). These files and the experimental replay belong to that trial; the ordinary replay below still describes the ground-to-first comparison on main.
+
 ## Ordinary replay
 
 The recovered patch was identified by Work handoff SHA-256 `d5c322b42e8c3c636d54c370dbaec1e7165f6ee71a92ff33aa76bb9026ea31e9`. Its 35 recorded payloads and 20 saved case documents were reverified. It was first reproduced on `fd28d0c56b6627352e990ebddee0397fd8c913f3` and then replayed on the compiler tree landed by `303e3adfb3400705c686c6148dfc7ad4789fbe8d`. The saved case uses the same source geometry and nominal plan identity. Rebinding with the ordinary reader changes implementation/applicability identities only.
