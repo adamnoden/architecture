@@ -22,6 +22,12 @@ flowchart LR
     n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
+    n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>READY</b>"]
+    n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>READY</b>"]
+  end
+  subgraph g_PCO["PCO"]
+    direction TB
+    n_PCO_CI_WAIT["PCO-CI-WAIT<br/>Reduce measured CI execution time without reducing proof<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -82,6 +88,9 @@ flowchart LR
   end
   subgraph g_ADE["ADE"]
     direction TB
+    n_ADE_ROOM_USE_UI["ADE-ROOM-USE-UI<br/>Admit the separate Study room-use inspector on ordinary Pages<br/><b>READY</b>"]
+    n_ADE_ROOM_USE_DRAFT["ADE-ROOM-USE-DRAFT<br/>Prove source-bound room-use draft recovery and portability<br/><b>READY</b>"]
+    n_ADE_ROOM_USE_VERIFY["ADE-ROOM-USE-VERIFY<br/>Independently verify room-use Chrome and deployed Pages<br/><b>READY</b>"]
     n_ADE_DOOR_WORKFLOW["ADE-DOOR-WORKFLOW<br/>Stage one source-bound Family Bath door review and local recovery workflow<br/><b>ACTIVE</b>"]
     n_ADE_DETAILS["ADE-DETAILS<br/>Produce source-bound technical bay drawings and details<br/><b>BLOCKED</b>"]
     n_ADE_SCHEDULES["ADE-SCHEDULES<br/>Produce linked bay schedules specifications and quantities<br/><b>BLOCKED</b>"]
@@ -171,6 +180,7 @@ flowchart LR
 
   linkStyle default stroke:#aab1a9,stroke-width:1.5px;
   style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
+  style g_PCO fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_IAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_BCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -200,6 +210,7 @@ flowchart LR
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
   class n_CCR_CURRENT_RELEASE blocked;
+  class n_PCO_CI_WAIT ready;
   class n_HAD_STAIR_ROUTE active;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
@@ -227,6 +238,11 @@ flowchart LR
   class n_PLT_FINAL_PREP blocked;
   class n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE blocked;
   class n_PLT_PRINT_REVIEW blocked;
+  class n_ADE_ROOM_USE_CONTRACT ready;
+  class n_CCR_ROOM_USE ready;
+  class n_ADE_ROOM_USE_UI ready;
+  class n_ADE_ROOM_USE_DRAFT ready;
+  class n_ADE_ROOM_USE_VERIFY ready;
   class n_ADE_DOOR_WORKFLOW active;
   class n_BCR_BAY_DESIGN blocked;
   class n_ADE_DETAILS blocked;
@@ -276,6 +292,9 @@ flowchart LR
     direction TB
     n_ADE_PRESITE_EDITOR["ADE-PRESITE-EDITOR<br/>Protect current pre-site editor intent and admitted draft history<br/><b>DONE</b>"]
     n_ADE_BROWSER_EDITOR["ADE-BROWSER-EDITOR<br/>Demonstrate browser authoring through the shared current engineering document<br/><b>DONE</b>"]
+    n_ADE_ROOM_USE_UI["ADE-ROOM-USE-UI<br/>Admit the separate Study room-use inspector on ordinary Pages<br/><b>READY</b>"]
+    n_ADE_ROOM_USE_DRAFT["ADE-ROOM-USE-DRAFT<br/>Prove source-bound room-use draft recovery and portability<br/><b>READY</b>"]
+    n_ADE_ROOM_USE_VERIFY["ADE-ROOM-USE-VERIFY<br/>Independently verify room-use Chrome and deployed Pages<br/><b>READY</b>"]
     n_ADE_DOOR_WORKFLOW["ADE-DOOR-WORKFLOW<br/>Stage one source-bound Family Bath door review and local recovery workflow<br/><b>ACTIVE</b>"]
     n_ADE_DELIVERY_AUDIT["ADE-DELIVERY-AUDIT<br/>Map construction-information needs to existing capabilities<br/><b>DONE</b>"]
     n_ADE_SECTION_VIEW["ADE-SECTION-VIEW<br/>Prove source-owned orthographic cut, context and occlusion semantics<br/><b>DONE</b>"]
@@ -288,6 +307,8 @@ flowchart LR
   subgraph g_PCO["PCO"]
     direction TB
     n_PCO_EXECUTABLE_DESIGN["PCO-EXECUTABLE-DESIGN<br/>Require executable design, early current-house integration and an editor-ready model contract<br/><b>DONE</b>"]
+    n_PCO_ROOM_USE["PCO-ROOM-USE<br/>Register the five owner-directed room-use editing lanes<br/><b>DONE</b>"]
+    n_PCO_CI_WAIT["PCO-CI-WAIT<br/>Reduce measured CI execution time without reducing proof<br/><b>READY</b>"]
     n_PCO_RELEASE_SURFACES["PCO-RELEASE-SURFACES<br/>Register the two bounded ordinary release-surface packets<br/><b>DONE</b>"]
     n_PCO_PRINCIPAL_FOUL_HOST["PCO-PRINCIPAL-FOUL-HOST<br/>Register the owner-directed principal shower waste-host comparison<br/><b>DONE</b>"]
     n_PCO_STAIR_ROUTE["PCO-STAIR-ROUTE<br/>Register the owner-directed source-bound stair route successor<br/><b>DONE</b>"]
@@ -358,6 +379,8 @@ flowchart LR
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
     n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
     n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
+    n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>READY</b>"]
+    n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>READY</b>"]
     n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>DONE</b>"]
   end
   subgraph g_HAD["HAD"]
@@ -571,6 +594,7 @@ flowchart LR
   n_ADE_SCHEDULES --> n_CCR_CURRENT_RELEASE
   n_ADE_EVIDENCE --> n_CCR_CURRENT_RELEASE
   n_CCR_CHANGE_PROOF --> n_ADE_BROWSER_EDITOR
+  n_PCO_OPERATIONS --> n_PCO_CI_WAIT
   n_PCO_PRESITE_EDITION --> n_PCO_PRINCIPAL_FOUL_HOST
   n_PCO_PRESITE_EDITION --> n_PCO_STAIR_ROUTE
   n_PCO_CURRENT_GALLERY --> n_PCO_PRESITE_EDITION
@@ -875,6 +899,16 @@ flowchart LR
   n_PLT_FINAL_PREP --> n_PLT_PRINT_REVIEW
   n_EDA_ARGUMENT --> n_EDA_NARRATIVE
   n_EDA_ADAPTER --> n_EDA_NARRATIVE
+  n_ADE_BROWSER_EDITOR --> n_ADE_ROOM_USE_CONTRACT
+  n_CCR_EDIT_CONTRACT --> n_ADE_ROOM_USE_CONTRACT
+  n_ADE_BROWSER_EDITOR --> n_CCR_ROOM_USE
+  n_CCR_EDIT_CONTRACT --> n_CCR_ROOM_USE
+  n_ADE_BROWSER_EDITOR --> n_ADE_ROOM_USE_UI
+  n_CCR_EDIT_CONTRACT --> n_ADE_ROOM_USE_UI
+  n_ADE_BROWSER_EDITOR --> n_ADE_ROOM_USE_DRAFT
+  n_CCR_EDIT_CONTRACT --> n_ADE_ROOM_USE_DRAFT
+  n_ADE_BROWSER_EDITOR --> n_ADE_ROOM_USE_VERIFY
+  n_CCR_EDIT_CONTRACT --> n_ADE_ROOM_USE_VERIFY
   n_ADE_BROWSER_EDITOR --> n_ADE_PUBLIC_DOOR
   n_ADE_BROWSER_EDITOR --> n_ADE_DOOR_WORKFLOW
   n_CCR_EDIT_CONTRACT --> n_ADE_DOOR_WORKFLOW
@@ -991,6 +1025,8 @@ flowchart LR
   class n_CCR_CURRENT_GALLERY done;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_ADE_BROWSER_EDITOR done;
+  class n_PCO_ROOM_USE done;
+  class n_PCO_CI_WAIT ready;
   class n_PCO_RELEASE_SURFACES done;
   class n_PCO_PRINCIPAL_FOUL_HOST done;
   class n_PCO_STAIR_ROUTE done;
@@ -1139,6 +1175,11 @@ flowchart LR
   class n_PLT_PRINT_REVIEW blocked;
   class n_EDA_ARGUMENT done;
   class n_EDA_NARRATIVE done;
+  class n_ADE_ROOM_USE_CONTRACT ready;
+  class n_CCR_ROOM_USE ready;
+  class n_ADE_ROOM_USE_UI ready;
+  class n_ADE_ROOM_USE_DRAFT ready;
+  class n_ADE_ROOM_USE_VERIFY ready;
   class n_ADE_PUBLIC_DOOR done;
   class n_DEL_BRIEF done;
   class n_DEL_ISSUE_PROFILES done;
