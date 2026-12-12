@@ -23,6 +23,16 @@ function cut(b:Fit,q:Trial) {
   assert.equal(southHeader.a[1],axes[0])
   assert.deepEqual(guard.finishedAperture,[west,b.yStart,east-west,b.yNorth-b.yStart])
   const y=yTurn-(steps-1)*q.going, shift=y-b.yStart
+  // Transform both stair guards. The three entrance-void guards stay put.
+  const original=[
+    ['stair-east-edge',[2817.5,4432.5,50,4323]],['entry-void-west',[4835,429.5,50,2305.5]],
+    ['entry-void-east',[7115,429.5,50,2305.5]],['entry-void-north',[4885,2735,2230,50]],
+    ['stair-top-return',[2747.5,4112.5,120,40]],
+  ] as const
+  assert.deepEqual(guard.firstFloorGuards,original,'Changed first-floor guards')
+  const firstGuards=original.map(([id,[x,a,w,d]])=>({id,rect:[x,id.startsWith('stair-') ? a+shift : a,
+    x+w,id==='stair-top-return' ? a+d+shift : a+d]}))
+  assert.ok(firstGuards.every(g=>g.rect[3]>g.rect[1] && g.rect[0]>east-b.railProjection+q.edgeError))
   const [header,mid]=[y-q.headerOffset,axes[1]]
   const rises=[first/(2*steps),(deck-first)/(2*steps)]
   const flights=rises.map(rise=>{
@@ -65,7 +75,13 @@ function cut(b:Fit,q:Trial) {
   const bridgeBelow=q.bridgeBottom-first/2-b.carton.height-b.carton.lift-q.verticalError
   const shoeGap=minimum(far.s-beam[0]-200,beam[1]-far.n-200)-q.edgeError
   assert.ok(bridgeAbove>0 && bridgeBelow>0 && shoeGap>0,'Jamb bridge outside stacked gap')
-  return {y,shift,header,headerGap,mid,flights,nib,thickEdge,openings,revealGap,guardGap,tiltPenetration,
+  // Seated clearance cannot license the source removal motion.
+  const release=grille.supportEnquiry
+  assert.deepEqual(release.frontReleaseHeadZ,[1825,1875])
+  const releaseIntrusion=q.revealEnd+release.firstPanelTranslationEast-west
+  const belowLanding=first/2-grille.guard.bottom
+  assert.ok(releaseIntrusion>0 && belowLanding>0 && release.legsY[1]>=yTurn && release.legsY[1]<b.yNorth)
+  return {y,shift,firstGuards,releaseIntrusion,belowLanding,header,headerGap,mid,flights,nib,thickEdge,openings,revealGap,guardGap,tiltPenetration,
     firstContactDeg:Math.atan((west-frame)/(landing-pivot))*180/Math.PI,
     beam,bridgeAbove,bridgeBelow,shoeGap,bridgeTop}
 }
@@ -148,7 +164,7 @@ function itinerary(b:Fit,q:Trial,c:ReturnType<typeof cut>,lanes:number[]) {
 export function raisedRoute(b:Fit,lift:number,q=loftTrial) {
   assert.ok(Object.keys(loftTrial).every(k=>{
     const v=q[k as keyof Trial]
-    return typeof v===typeof loftTrial[k as keyof Trial] && (typeof v!=='number' || (Number.isFinite(v) && v>=0))
+    return typeof v===typeof loftTrial[k as keyof Trial] && (typeof v!=='number' || (Number.isFinite(v) && (v>0 || (v===0 && (k==='extraLip'||k==='tongueGap'||k==='guard')))))
   }),'Invalid route settings')
   const c=cut(b,q)
   const {guard,groundCeiling}=b.stairSource

@@ -1,5 +1,7 @@
 # A permanent stair to the south loft bay
 
+The [fixed cradle successor](loft-cradle.md) replaces the last turn and assumed deployable holder in this control. It also identifies a blocked grille removal and checks both withdrawals to ground.
+
 **Keep the 50° +1250 mm field for a directed carry trial.** The occupied layout can give two carriers a connected path with 56 mm of roof reserve if both stairs, two floor edges, the western windows and the storage bay change together. A lift to +1302 adds 9.93 kN of wall and still fails free lateral placement of the package. Neither height delivers an accepted house section. New supports, lost opening and cleaning functions, the set-down and relief drainage remain material decisions.
 
 The [study](studies/raised-loft-route.ts) starts from the [occupied /10 comparison](north-roof-fit.md). Its former stair, drawings and failed 1088 mm transfer remain controls. The [earlier nominal loft](https://github.com/adamnoden/architecture/tree/dab4570a4fcb3f0ee61264817ca733afbabf6642/project/had/studies/loft-route) supplies the 1100 mm landing target, 770 × 100 × 2050 mm carton at 27.70 kg, 300 mm lift and 1100 mm deck guard height. All stations below use the occupied southwest origin. Lengths are in mm.
