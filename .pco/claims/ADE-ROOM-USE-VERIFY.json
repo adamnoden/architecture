@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-VERIFY",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d098e86a-6bfb-4fd9-8a95-16fffb6bccc0",
   "holder": {
     "kind": "chatgpt",
     "label": "room-use-independent-chrome-verifier"
   },
   "claimedAt": "2026-12-11T22:49:26.899Z",
-  "heartbeatAt": "2026-12-11T23:58:41.942Z",
-  "expiresAt": "2026-12-12T01:58:41.942Z",
+  "heartbeatAt": "2026-12-12T00:43:47.182Z",
+  "expiresAt": "2026-12-12T00:43:47.182Z",
   "branch": "work/ade-room-use-20261211",
   "note": "Explicit owner-assigned worker, exceptional additive bootstrap against exact registry PR #1746 graph. PCO-ROOM-USE already holds dispatcher fail-closed until registration lands. Scoped feature draft only, no merge/deployment. Each worker owns separate files and lease. Source main bed78169f6e509ba472f02a313d95fafaf35047e.",
   "pr": 1751,
   "checkpoint": {
     "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
     "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
-  }
+  },
+  "releasedAt": "2026-12-12T00:43:47.182Z",
+  "releaseReason": "handoff"
 }
