@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 28,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
   "holder": {
     "kind": "chatgpt",
     "label": "Study lighting feed replacement commander"
   },
   "claimedAt": "2026-12-11T22:35:57.880Z",
-  "heartbeatAt": "2026-12-12T00:22:53.630Z",
-  "expiresAt": "2026-12-12T01:07:53.630Z",
+  "heartbeatAt": "2026-12-12T00:47:35.952Z",
+  "expiresAt": "2026-12-12T00:47:35.952Z",
   "branch": "work/study-lighting-feed-renewal-20261211",
   "predecessor": {
     "leaseId": "7d89c7f1-8209-411d-b712-e18a3d2c4683",
@@ -36,8 +36,10 @@
   },
   "pr": 1750,
   "checkpoint": {
-    "evidence": "Primary7faf baseline11green; WIP2d81594 candidatebranch preserved. SelectedordinaryD20 formal61phases0fail,closed8.401/socket8.380/fullwall1.141; finalorder+20",
-    "next": "Promote sharedD20path+analyticlength into currentfeed, finish tests/regeneration and selectedSVG, publish samePR",
-    "blocker": "Rawprotectedtip-to-formingtransfer and suppliedhardware qualification still explicitly unsupported"
-  }
+    "evidence": "PR1750 verified baseline7faf/539; candidate codee09; exact offline handoff63a948b8fa110054e93d3105aa01d01f3a66820a. Baseline11tests green; promoted-source admission unfinished.",
+    "next": "Reacquire canonical lease on current main; recover e09 plus surviving local bytes; apply pending nominal-control strip, regenerate, independently replay D20/D30/D0, render final drawing, update same draft.",
+    "blocker": "Executor offline and process recovery timed out. Latest local edits unadmitted; no final source audit, promoted-source CLI proof, or printable export. Whole raw-stock transfer and supplied hardware unqualified."
+  },
+  "releasedAt": "2026-12-12T00:47:35.952Z",
+  "releaseReason": "handoff"
 }
