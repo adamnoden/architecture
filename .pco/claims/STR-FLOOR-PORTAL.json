@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 97,
-  "state": "released",
-  "leaseId": "c16e6e23-dcea-4c23-83ba-8d1273b1da6f",
+  "generation": 98,
+  "state": "claimed",
+  "leaseId": "5015cd3f-c001-49d5-98d6-b12bb4d55626",
   "holder": {
     "kind": "chatgpt",
-    "label": "OVID Zerg E twin receiver"
+    "label": "OVID Zerg E linked floor"
   },
-  "claimedAt": "2026-12-12T16:34:41.536Z",
-  "heartbeatAt": "2026-12-12T17:02:44.177Z",
-  "expiresAt": "2026-12-12T17:02:44.177Z",
+  "claimedAt": "2026-12-12T17:28:52.094Z",
+  "heartbeatAt": "2026-12-12T17:28:52.094Z",
+  "expiresAt": "2026-12-12T18:13:52.094Z",
   "checkpoint": {
-    "evidence": "08c7a899 twin-line head 938af42c41db478e7b1d701bd7c0854cddae92e3 tree 5e6090f6e14d70f544418527dd923ba857d52d0e fetched. Supersedes afc7d016 initial #1757 comment 7655951874. 8 tests, strict TS, validator, manual replay. #1763 draft and gen96 handoff retained.",
-    "next": "Prove actual seating of four transverse shims or alternate T joint through first placement. Inspect full-frame equilibrium separately. No adoption.",
-    "blocker": "Loss of one rail seat needs >=0.6124 kNm for east-south/P2 centroidal contact, >=0.09077 even with free resultants. No assembly, joint stiffness or resistance credit."
+    "evidence": "08c7a899 fresh. #1757 comment 7656175022, 938af42c trial and b665a2c0 loft retained.",
+    "next": "Version /10 split working candidate, first reject 187.7 missing west bearing. Rebuild panel and upper-core footprints and both moments before drawing.",
+    "blocker": "No capacity credit or shared generation. Preserve #1763 draft and predecessor."
   },
-  "branch": "work/zerg-str-twin-receiver-20261212",
-  "note": "Owner directed isolated independent compression lines through the actual occupied split T contacts. Previous generation 96 preserved; no publication.",
+  "branch": "work/zerg-str-linked-floor-20261212",
+  "note": "Owner-directed E common floor transition",
   "predecessor": {
-    "leaseId": "b5d11d9d-6c72-40e0-99fd-6ca2b625a4c4",
-    "generation": 96,
-    "branch": "work/zerg-str-cap-20261212",
-    "pr": 1763,
+    "leaseId": "c16e6e23-dcea-4c23-83ba-8d1273b1da6f",
+    "generation": 97,
+    "branch": "work/zerg-str-twin-receiver-20261212",
     "checkpoint": {
-      "evidence": "Handoff at #1757. Draft #1763 work/zerg-str-cap-20261212 10765470bf717b2803d146f4002c07320d692695 tree 793a0dde5f7abe23dba1dfb34e6944398b13aa7c, old-base CI green. Isolated comparisons, no additional PRs: work/zerg-str-closed-box-20261212 4080980bf3578252cd5d17575fbd3fb084100aea (6 focused, WC cut correction rechecked), work/zerg-str-roof-fit-20261212 a9a9c245c62062306cde67efdd1fc4e21b7606ee (six print specimens only), work/zerg-str-raised-loft-20261212 0056f1e6f2d9f728ac8eb2dc6ab8cb9352646230, work/zerg-str-loft-cradle-20261212 b665a2c097d1823bf3bcda1dab2329f82cdba404 (12 focused, 81-solid sweep, recheck #1757comment7655430144).",
-      "next": "Acquire a fresh ordinary STR lease. Reconcile draft #1763 with current main and run ordinary exact-head health, independent review and fresh preflight before publication. Treat the four separately preserved comparison branches independently.",
-      "blocker": "Handoff only. Original head has an old base. No capacity, final house adoption or physical handling approval. Gate on outstanding load transfer, maintenance release, wet edge, COM and full joined route."
+      "evidence": "08c7a899 twin-line head 938af42c41db478e7b1d701bd7c0854cddae92e3 tree 5e6090f6e14d70f544418527dd923ba857d52d0e fetched. Supersedes afc7d016 initial #1757 comment 7655951874. 8 tests, strict TS, validator, manual replay. #1763 draft and gen96 handoff retained.",
+      "next": "Prove actual seating of four transverse shims or alternate T joint through first placement. Inspect full-frame equilibrium separately. No adoption.",
+      "blocker": "Loss of one rail seat needs >=0.6124 kNm for east-south/P2 centroidal contact, >=0.09077 even with free resultants. No assembly, joint stiffness or resistance credit."
     }
   },
   "recoverySource": {
-    "leaseId": "b5d11d9d-6c72-40e0-99fd-6ca2b625a4c4",
-    "generation": 96,
-    "branch": "work/zerg-str-cap-20261212",
-    "pr": 1763,
+    "leaseId": "c16e6e23-dcea-4c23-83ba-8d1273b1da6f",
+    "generation": 97,
+    "branch": "work/zerg-str-twin-receiver-20261212",
     "checkpoint": {
-      "evidence": "Handoff at #1757. Draft #1763 work/zerg-str-cap-20261212 10765470bf717b2803d146f4002c07320d692695 tree 793a0dde5f7abe23dba1dfb34e6944398b13aa7c, old-base CI green. Isolated comparisons, no additional PRs: work/zerg-str-closed-box-20261212 4080980bf3578252cd5d17575fbd3fb084100aea (6 focused, WC cut correction rechecked), work/zerg-str-roof-fit-20261212 a9a9c245c62062306cde67efdd1fc4e21b7606ee (six print specimens only), work/zerg-str-raised-loft-20261212 0056f1e6f2d9f728ac8eb2dc6ab8cb9352646230, work/zerg-str-loft-cradle-20261212 b665a2c097d1823bf3bcda1dab2329f82cdba404 (12 focused, 81-solid sweep, recheck #1757comment7655430144).",
-      "next": "Acquire a fresh ordinary STR lease. Reconcile draft #1763 with current main and run ordinary exact-head health, independent review and fresh preflight before publication. Treat the four separately preserved comparison branches independently.",
-      "blocker": "Handoff only. Original head has an old base. No capacity, final house adoption or physical handling approval. Gate on outstanding load transfer, maintenance release, wet edge, COM and full joined route."
+      "evidence": "08c7a899 twin-line head 938af42c41db478e7b1d701bd7c0854cddae92e3 tree 5e6090f6e14d70f544418527dd923ba857d52d0e fetched. Supersedes afc7d016 initial #1757 comment 7655951874. 8 tests, strict TS, validator, manual replay. #1763 draft and gen96 handoff retained.",
+      "next": "Prove actual seating of four transverse shims or alternate T joint through first placement. Inspect full-frame equilibrium separately. No adoption.",
+      "blocker": "Loss of one rail seat needs >=0.6124 kNm for east-south/P2 centroidal contact, >=0.09077 even with free resultants. No assembly, joint stiffness or resistance credit."
     }
-  },
-  "releasedAt": "2026-12-12T17:02:44.177Z",
-  "releaseReason": "handoff"
+  }
 }
