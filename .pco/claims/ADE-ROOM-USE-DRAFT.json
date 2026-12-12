@@ -9,11 +9,11 @@
     "label": "Wick ADE Study DRAFT recovery 20261212"
   },
   "claimedAt": "2026-12-12T21:41:42.011Z",
-  "heartbeatAt": "2026-12-12T21:41:42.011Z",
-  "expiresAt": "2026-12-13T00:41:42.011Z",
+  "heartbeatAt": "2026-12-12T21:43:46.965Z",
+  "expiresAt": "2026-12-13T00:43:46.965Z",
   "checkpoint": {
-    "evidence": "Work draft engine a0d9e6d6, closed Work 477848cb; proposed sole UI assembly 8217188a; no public admission",
-    "next": "Independently check exact current draft persistence and typed evidence source; hand receipt to sole Study UI integration owner; keep Pages closed"
+    "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; preserved DRAFT and test blobs 11f2aeef and 6d2c983a from exact Work; Pages admission false",
+    "next": "Complete scoped source-bound persistence proof and hand receipt to sole UI integrator; no feature mutation, admission or release"
   },
   "branch": "work/wick-study-ui-closed-recovery-20261212",
   "predecessor": {
@@ -33,5 +33,6 @@
       "evidence": "Draft engine on work/zerg-study-draft-20261212 at a0d9e6d66b0ef1913d2025c599a29c0889a37e0b over ef638504. 7/7 native and targeted strict TypeScript passed. Independent 340-transition model matched.",
       "next": "Integrate isolated Study controls with the UI and verify actual browser Web Lock behaviour. Associate the ordinary public integration PR after creation."
     }
-  }
+  },
+  "pr": 1774
 }
