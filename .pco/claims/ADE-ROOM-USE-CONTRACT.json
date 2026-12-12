@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-CONTRACT",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "806a9885-3960-4f5f-a826-419d1613624a",
   "holder": {
     "kind": "chatgpt",
     "label": "room-use-design-contract"
   },
   "claimedAt": "2026-12-11T22:45:51.715Z",
-  "heartbeatAt": "2026-12-11T23:56:23.359Z",
-  "expiresAt": "2026-12-12T01:56:23.359Z",
+  "heartbeatAt": "2026-12-12T00:43:41.357Z",
+  "expiresAt": "2026-12-12T00:43:41.357Z",
   "branch": "work/ade-room-use-20261211",
   "note": "Explicit owner-assigned worker, exceptional additive bootstrap against exact registry PR #1746 graph. PCO-ROOM-USE already holds dispatcher fail-closed until registration lands. Scoped feature draft only, no merge/deployment. Each worker owns separate files and lease. Source main bed78169f6e509ba472f02a313d95fafaf35047e.",
   "pr": 1751,
   "checkpoint": {
     "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
     "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
-  }
+  },
+  "releasedAt": "2026-12-12T00:43:41.357Z",
+  "releaseReason": "handoff"
 }
