@@ -1,0 +1,2694 @@
+{
+  "schema": "had-plant-exchange-review/1",
+  "sourceDigest": "3a6d935e7edf8ecfb30305e7096c06b6f80c086bac37f1e4682ca2108ca6bccb",
+  "units": "mm",
+  "datum": "occupied-ground-FFL",
+  "disconnectReview": {
+    "schema": "had-plant-disconnect-review/1",
+    "sourceGeometryDigest": "570e76508fa773f9f26ed33eab168957adaf8d516d813c94b2d92b1294fdcbe5",
+    "qualification": "unqualified-design-trial",
+    "interfaces": [
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/source-outer-cut",
+        "stationRole": "source-outer-cut",
+        "topologyPointLocalMm": [
+          12130,
+          3975,
+          1000
+        ],
+        "stationKind": "joint-free-wall-spool-boundary",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/source-inner-cut",
+        "stationRole": "source-inner-cut",
+        "topologyPointLocalMm": [
+          11570.5,
+          3975,
+          1000
+        ],
+        "stationKind": "joint-free-wall-spool-boundary",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/valve-lower-face",
+        "stationRole": "valve-lower-face",
+        "topologyPointLocalMm": [
+          11360,
+          3975,
+          1370
+        ],
+        "stationKind": "separating-interface",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/valve-upper-face",
+        "stationRole": "valve-upper-face",
+        "topologyPointLocalMm": [
+          11360,
+          3975,
+          1530
+        ],
+        "stationKind": "separating-interface",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/common-outlet-tee",
+        "stationRole": "common-outlet-tee",
+        "topologyPointLocalMm": [
+          11360,
+          3975,
+          2260
+        ],
+        "stationKind": "three-branch-connection",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-high-split",
+        "stationRole": "store-high-split",
+        "topologyPointLocalMm": [
+          10262.5,
+          3867.9,
+          2260
+        ],
+        "stationKind": "separating-interface",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-low-split",
+        "stationRole": "store-low-split",
+        "topologyPointLocalMm": [
+          10210,
+          3950,
+          520
+        ],
+        "stationKind": "separating-interface",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-terminal/vertex-1",
+        "stationRole": "store-terminal/vertex-1",
+        "topologyPointLocalMm": [
+          10210,
+          3950,
+          475
+        ],
+        "stationKind": "formed-tube-wall-cut-not-invented-joint",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-terminal/vertex-2",
+        "stationRole": "store-terminal/vertex-2",
+        "topologyPointLocalMm": [
+          10183.072848061485,
+          3979.1468688950554,
+          380
+        ],
+        "stationKind": "formed-tube-wall-cut-not-invented-joint",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-factory-port",
+        "stationRole": "store-factory-port",
+        "topologyPointLocalMm": [
+          10131.5,
+          4018.71,
+          380
+        ],
+        "stationKind": "actual-factory-port-trial",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/cold-tree-interface",
+        "stationRole": "cold-tree-interface",
+        "topologyPointLocalMm": [
+          10350,
+          5000,
+          2945
+        ],
+        "stationKind": "connected-current-cold-tree-boundary",
+        "documentRef": null,
+        "socketFaceLocalMm": null,
+        "withdrawalAxis": null,
+        "requiredWithdrawalMm": null,
+        "insertionDepthMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "releaseTranslationMm": null,
+        "projectedWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "lateralInitialWithdrawalMm": null,
+        "endChecks": null,
+        "toolChecks": null,
+        "unknown": [
+          "dimension-source",
+          "socket-face-location",
+          "withdrawal-axis",
+          "independent-withdrawal-dimension",
+          "release-translation",
+          "released-end-envelope",
+          "tool-sphere-envelope"
+        ],
+        "failures": [],
+        "state": "UNASSESSED",
+        "physicalInterfaceQualified": false
+      }
+    ],
+    "topologyAudit": [
+      {
+        "stationRole": "source-outer-cut",
+        "topologyPointLocalMm": [
+          12130,
+          3975,
+          1000
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/upstream",
+            "endpoint": "start",
+            "awayUnitVector": [
+              -1,
+              0,
+              0
+            ]
+          }
+        ],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "source-inner-cut",
+        "topologyPointLocalMm": [
+          11570.5,
+          3975,
+          1000
+        ],
+        "incidentEndpointTangents": [],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "valve-lower-face",
+        "topologyPointLocalMm": [
+          11360,
+          3975,
+          1370
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/upstream",
+            "endpoint": "end",
+            "awayUnitVector": [
+              0,
+              0,
+              -1
+            ]
+          }
+        ],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "valve-upper-face",
+        "topologyPointLocalMm": [
+          11360,
+          3975,
+          1530
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/outlet-stem",
+            "endpoint": "start",
+            "awayUnitVector": [
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "common-outlet-tee",
+        "topologyPointLocalMm": [
+          11360,
+          3975,
+          2260
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/outlet-stem",
+            "endpoint": "end",
+            "awayUnitVector": [
+              0,
+              0,
+              -1
+            ]
+          },
+          {
+            "pathId": "plant/store-fixed",
+            "endpoint": "start",
+            "awayUnitVector": [
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "pathId": "plant/tree-fixed",
+            "endpoint": "start",
+            "awayUnitVector": [
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "store-high-split",
+        "topologyPointLocalMm": [
+          10262.5,
+          3867.9,
+          2260
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/store-fixed",
+            "endpoint": "end",
+            "awayUnitVector": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "pathId": "plant/store-removable-drop",
+            "endpoint": "start",
+            "awayUnitVector": [
+              -0.5387333468216163,
+              0.842476338553422,
+              0
+            ]
+          }
+        ],
+        "includedAngleDeg": 32.597453838893436,
+        "changeInDirectionDeg": 147.40254616110656,
+        "directStraightUnionGeometry": "INCOMPATIBLE",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "store-low-split",
+        "topologyPointLocalMm": [
+          10210,
+          3950,
+          520
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/store-removable-drop",
+            "endpoint": "end",
+            "awayUnitVector": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "pathId": "plant/store-terminal",
+            "endpoint": "start",
+            "awayUnitVector": [
+              0,
+              0,
+              -1
+            ]
+          }
+        ],
+        "includedAngleDeg": 180,
+        "changeInDirectionDeg": 0,
+        "directStraightUnionGeometry": "NECESSARY_COAXIAL_CONDITION_ONLY",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "store-terminal/vertex-1",
+        "topologyPointLocalMm": [
+          10210,
+          3950,
+          475
+        ],
+        "incidentEndpointTangents": [],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "store-terminal/vertex-2",
+        "topologyPointLocalMm": [
+          10183.072848061485,
+          3979.1468688950554,
+          380
+        ],
+        "incidentEndpointTangents": [],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "store-factory-port",
+        "topologyPointLocalMm": [
+          10131.5,
+          4018.71,
+          380
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/store-terminal",
+            "endpoint": "end",
+            "awayUnitVector": [
+              0.7934284317151501,
+              -0.608663555460681,
+              0
+            ]
+          }
+        ],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      },
+      {
+        "stationRole": "cold-tree-interface",
+        "topologyPointLocalMm": [
+          10350,
+          5000,
+          2945
+        ],
+        "incidentEndpointTangents": [
+          {
+            "pathId": "plant/tree-fixed",
+            "endpoint": "end",
+            "awayUnitVector": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "includedAngleDeg": null,
+        "changeInDirectionDeg": null,
+        "directStraightUnionGeometry": "UNASSESSED",
+        "basis": "Authored terminal-segment directions; not manufacturer socket faces or fitting bore axes.",
+        "actualInterfaceQualified": false
+      }
+    ],
+    "geometryRejected": false,
+    "actualHardwareQualified": false,
+    "actualDrainageAssessed": false,
+    "humanHandlingAssessed": false,
+    "retainedBufferScreen": "Source-bound complete circular XY envelope with swept vertical-overlap filter; conservative when the release changes height.",
+    "scope": "Local released-end capsule and conservative tool sphere against retained represented room objects, floor and ceiling only. Does not represent complete detached part, mating fitting/counterhold tools, grip, operator or continuous support. No pipe flex or insertion-depth retreat credit."
+  },
+  "geometry": {
+    "cylinderBody": {
+      "centreMm": [
+        9830,
+        4250
+      ],
+      "radiusMm": 380,
+      "heightMm": 1650
+    },
+    "fixedPipePaths": [
+      {
+        "id": "plant/upstream",
+        "points": [
+          [
+            12130,
+            3975,
+            1000
+          ],
+          [
+            11360,
+            3975,
+            1000
+          ],
+          [
+            11360,
+            3975,
+            1370
+          ]
+        ],
+        "radiusMm": 40.05,
+        "removable": false
+      },
+      {
+        "id": "plant/outlet-stem",
+        "points": [
+          [
+            11360,
+            3975,
+            1530
+          ],
+          [
+            11360,
+            3975,
+            2260
+          ]
+        ],
+        "radiusMm": 40.05,
+        "removable": false
+      },
+      {
+        "id": "plant/store-fixed",
+        "points": [
+          [
+            11360,
+            3975,
+            2260
+          ],
+          [
+            10262.5,
+            3975,
+            2260
+          ],
+          [
+            10262.5,
+            3867.9,
+            2260
+          ]
+        ],
+        "radiusMm": 40.05,
+        "removable": false
+      },
+      {
+        "id": "plant/tree-fixed",
+        "points": [
+          [
+            11360,
+            3975,
+            2260
+          ],
+          [
+            11360,
+            3975,
+            2945
+          ],
+          [
+            11360,
+            5000,
+            2945
+          ],
+          [
+            10350,
+            5000,
+            2945
+          ]
+        ],
+        "radiusMm": 40.05,
+        "removable": false
+      },
+      {
+        "id": "plant/store-removable-drop",
+        "points": [
+          [
+            10262.5,
+            3867.9,
+            2260
+          ],
+          [
+            10250.40500101162,
+            3886.814274608493,
+            2260
+          ],
+          [
+            10249.699836511867,
+            3887.91701756906,
+            2259.9885771367294
+          ],
+          [
+            10248.994886812052,
+            3889.019424623439,
+            2259.954312026432
+          ],
+          [
+            10248.290366646681,
+            3890.1211599677617,
+            2259.897215106593
+          ],
+          [
+            10247.586490619422,
+            3891.2218880027694,
+            2259.817303769487
+          ],
+          [
+            10246.883473137734,
+            3892.3212734360395,
+            2259.7146023568807
+          ],
+          [
+            10246.181528347548,
+            3893.4189813841194,
+            2259.5891421526203
+          ],
+          [
+            10245.48087006805,
+            3894.514677474534,
+            2259.440961373099
+          ],
+          [
+            10244.781711726539,
+            3895.6080279476405,
+            2259.270105155618
+          ],
+          [
+            10244.084266293417,
+            3896.6986997582926,
+            2259.076625544635
+          ],
+          [
+            10243.388746217322,
+            3897.7863606772917,
+            2258.8605814759158
+          ],
+          [
+            10242.695363360404,
+            3898.870679392585,
+            2258.622038758575
+          ],
+          [
+            10242.004328933801,
+            3899.951325610188,
+            2258.3610700550353
+          ],
+          [
+            10241.315853433292,
+            3901.0279701547947,
+            2258.0777548588926
+          ],
+          [
+            10240.630146575182,
+            3902.1002850700465,
+            2257.7721794707
+          ],
+          [
+            10239.947417232426,
+            3903.167943718433,
+            2257.4444369716803
+          ],
+          [
+            10239.267873370994,
+            3904.2306208807872,
+            2257.094627195374
+          ],
+          [
+            10238.59172198653,
+            3905.2879928553507,
+            2256.7228566972276
+          ],
+          [
+            10237.919169041294,
+            3906.3397375563773,
+            2256.3292387221363
+          ],
+          [
+            10237.250419401427,
+            3907.3855346122427,
+            2255.9138931699486
+          ],
+          [
+            10236.585676774552,
+            3908.4250654630328,
+            2255.476946558943
+          ],
+          [
+            10235.92514364771,
+            3909.45801345758,
+            2255.0185319872903
+          ],
+          [
+            10235.269021225691,
+            3910.484063949919,
+            2254.538789092509
+          ],
+          [
+            10234.61750936974,
+            3911.50290439513,
+            2254.037864008933
+          ],
+          [
+            10233.97080653668,
+            3912.514224444544,
+            2253.515909323195
+          ],
+          [
+            10233.32910971846,
+            3913.517716040277,
+            2252.973084027749
+          ],
+          [
+            10232.692614382142,
+            3914.513073509068,
+            2252.4095534724374
+          ],
+          [
+            10232.061514410378,
+            3915.499993655389,
+            2251.8254893141275
+          ],
+          [
+            10231.43600204233,
+            3916.4781758538043,
+            2251.2210694644195
+          ],
+          [
+            10230.816267815124,
+            3917.447322140539,
+            2250.5964780354548
+          ],
+          [
+            10230.20250050581,
+            3918.4071373042466,
+            2249.9519052838327
+          ],
+          [
+            10229.594887073858,
+            3919.35732897593,
+            2249.2875475526585
+          ],
+          [
+            10228.993612604201,
+            3920.297607718002,
+            2248.6036072117317
+          ],
+          [
+            10228.39886025087,
+            3921.227687112448,
+            2247.9002925959066
+          ],
+          [
+            10227.810811181194,
+            3922.1472838480754,
+            2247.1778179416283
+          ],
+          [
+            10227.229644520616,
+            3923.0561178068097,
+            2246.4364033216743
+          ],
+          [
+            10226.655537298127,
+            3923.953912149023,
+            2245.676274578121
+          ],
+          [
+            10226.088664392353,
+            3924.840393397862,
+            2244.897663253547
+          ],
+          [
+            10225.52919847827,
+            3925.71529152255,
+            2244.100806520504
+          ],
+          [
+            10224.977309974618,
+            3926.5783400206437,
+            2243.285947109273
+          ],
+          [
+            10224.43316699198,
+            3927.42927599921,
+            2242.4533332339233
+          ],
+          [
+            10223.896935281577,
+            3928.267840254906,
+            2241.603218516708
+          ],
+          [
+            10223.368778184784,
+            3929.0937773529367,
+            2240.7358619108045
+          ],
+          [
+            10222.848856583372,
+            3929.9068357048604,
+            2239.851527621438
+          ],
+          [
+            10222.337328850494,
+            3930.706767645227,
+            2238.950485025399
+          ],
+          [
+            10221.834350802454,
+            3931.4933295070186,
+            2238.033008588991
+          ],
+          [
+            10221.340075651238,
+            3932.2662816958727,
+            2237.0993777844246
+          ],
+          [
+            10220.854653957846,
+            3933.0253887630643,
+            2236.1498770046874
+          ],
+          [
+            10220.378233586425,
+            3933.7704194772273,
+            2235.1847954769146
+          ],
+          [
+            10219.910959659239,
+            3934.5011468947887,
+            2234.204427174288
+          ],
+          [
+            10219.452974512453,
+            3935.217348429099,
+            2233.2090707264906
+          ],
+          [
+            10219.004417652775,
+            3935.918805918232,
+            2232.1990293287377
+          ],
+          [
+            10218.565425714973,
+            3936.605305691442,
+            2231.1746106494243
+          ],
+          [
+            10218.136132420244,
+            3937.2766386342473,
+            2230.1361267364036
+          ],
+          [
+            10217.716668535482,
+            3937.932600252131,
+            2229.0838939219357
+          ],
+          [
+            10217.307161833452,
+            3938.572990732829,
+            2228.0182327263283
+          ],
+          [
+            10216.907737053863,
+            3939.1976150071973,
+            2226.939467760306
+          ],
+          [
+            10216.51851586537,
+            3939.8062828086317,
+            2225.847927626127
+          ],
+          [
+            10216.139616828517,
+            3940.3988087310236,
+            2224.7439448174905
+          ],
+          [
+            10215.771155359624,
+            3940.975012285236,
+            2223.627855618254
+          ],
+          [
+            10215.41324369562,
+            3941.5347179540854,
+            2222.5
+          ],
+          [
+            10215.06599085987,
+            3942.0777552458035,
+            2221.360721518475
+          ],
+          [
+            10214.729502628948,
+            3942.6039587459695,
+            2220.210367208942
+          ],
+          [
+            10214.40388150043,
+            3943.1131681679003,
+            2219.049287480466
+          ],
+          [
+            10214.089226661665,
+            3943.6052284014736,
+            2217.877836009181
+          ],
+          [
+            10213.785633959566,
+            3944.0799895603755,
+            2216.6963696305525
+          ],
+          [
+            10213.49319587141,
+            3944.537307027757,
+            2215.505248230685
+          ],
+          [
+            10213.212001476673,
+            3944.9770415002886,
+            2214.3048346366954
+          ],
+          [
+            10212.94213642989,
+            3945.399059030589,
+            2213.0954945061935
+          ],
+          [
+            10212.683682934572,
+            3945.8032310680314,
+            2211.8775962158975
+          ],
+          [
+            10212.436719718153,
+            3946.189434497897,
+            2210.651510749425
+          ],
+          [
+            10212.201322008024,
+            3946.5575516788804,
+            2209.4176115842865
+          ],
+          [
+            10211.977561508607,
+            3946.907470478922,
+            2208.176274578121
+          ],
+          [
+            10211.765506379517,
+            3947.239084309366,
+            2206.9278778542052
+          ],
+          [
+            10211.5652212148,
+            3947.552292157426,
+            2205.672801686275
+          ],
+          [
+            10211.376767023261,
+            3947.846998616959,
+            2204.411428382689
+          ],
+          [
+            10211.200201209867,
+            3948.123113917521,
+            2203.144142169975
+          ],
+          [
+            10211.035577558281,
+            3948.380553951718,
+            2201.87132907579
+          ],
+          [
+            10210.882946214457,
+            3948.619240300821,
+            2200.593376811332
+          ],
+          [
+            10210.742353671383,
+            3948.839100258656,
+            2199.3106746532408
+          ],
+          [
+            10210.61384275491,
+            3949.0400668537495,
+            2198.0236133250196
+          ],
+          [
+            10210.497452610709,
+            3949.222078869731,
+            2196.7325848780174
+          ],
+          [
+            10210.393218692341,
+            3949.385080863976,
+            2195.437982572005
+          ],
+          [
+            10210.301172750473,
+            3949.529023184499,
+            2194.140200755386
+          ],
+          [
+            10210.221342823186,
+            3949.653861985074,
+            2192.839634745074
+          ],
+          [
+            10210.153753227452,
+            3949.7595592385933,
+            2191.5366807060745
+          ],
+          [
+            10210.098424551716,
+            3949.8460827486497,
+            2190.2317355308096
+          ],
+          [
+            10210.055373649628,
+            3949.913406159344,
+            2188.925196718221
+          ],
+          [
+            10210.024613634909,
+            3949.9615089633126,
+            2187.617462252688
+          ],
+          [
+            10210.00615387736,
+            3949.990376507976,
+            2186.3089304827963
+          ],
+          [
+            10210,
+            3950,
+            2185
+          ],
+          [
+            10210,
+            3950,
+            520
+          ]
+        ],
+        "radiusMm": 40.05,
+        "removable": true
+      },
+      {
+        "id": "plant/store-terminal",
+        "points": [
+          [
+            10210,
+            3950,
+            520
+          ],
+          [
+            10210,
+            3950,
+            480.0114283297838
+          ],
+          [
+            10209.99748976773,
+            3950.0027171611405,
+            479.58137329842214
+          ],
+          [
+            10209.98995981379,
+            3950.010867840452,
+            479.1514455365241
+          ],
+          [
+            10209.977412366581,
+            3950.024449625842,
+            478.7217722758895
+          ],
+          [
+            10209.959851139363,
+            3950.043458497949,
+            478.2924806730017
+          ],
+          [
+            10209.937281329161,
+            3950.0678888313323,
+            477.86369777139714
+          ],
+          [
+            10209.909709615235,
+            3950.0977333961378,
+            477.43555046406834
+          ],
+          [
+            10209.877144157088,
+            3950.1329833602354,
+            477.00816545591164
+          ],
+          [
+            10209.839594592067,
+            3950.1736282918346,
+            476.5816692262304
+          ],
+          [
+            10209.797072032503,
+            3950.219656162571,
+            476.156187991305
+          ],
+          [
+            10209.749589062418,
+            3950.2710533510663,
+            475.7318476670405
+          ],
+          [
+            10209.69715973381,
+            3950.327804646958,
+            475.3087738317038
+          ],
+          [
+            10209.63979956249,
+            3950.3898932554034,
+            474.88709168875994
+          ],
+          [
+            10209.577525523491,
+            3950.457300802047,
+            474.4669260298199
+          ],
+          [
+            10209.510356046045,
+            3950.530007338459,
+            474.0484011977099
+          ],
+          [
+            10209.438311008125,
+            3950.6079913480407,
+            473.63164104967393
+          ],
+          [
+            10209.36141173057,
+            3950.691229752389,
+            473.2167689207194
+          ],
+          [
+            10209.279680970769,
+            3950.779697918129,
+            472.80390758711786
+          ],
+          [
+            10209.19314291593,
+            3950.873369664202,
+            472.39317923007104
+          ],
+          [
+            10209.101823175917,
+            3950.972217269614,
+            471.98470539955235
+          ],
+          [
+            10209.005748775679,
+            3951.0762114816393,
+            471.5786069783363
+          ],
+          [
+            10208.904948147243,
+            3951.1853215244782,
+            471.1750041462243
+          ],
+          [
+            10208.79945112131,
+            3951.299515108364,
+            470.77401634447887
+          ],
+          [
+            10208.689288918416,
+            3951.4187584391198,
+            470.3757622404769
+          ],
+          [
+            10187.456407606658,
+            3974.401954332663,
+            395.46536216463886
+          ],
+          [
+            10187.340005773485,
+            3974.52693169317,
+            395.06610482076724
+          ],
+          [
+            10187.217979410065,
+            3974.655957626724,
+            394.6698258418376
+          ],
+          [
+            10187.090365334223,
+            3974.7889932035896,
+            394.2766447932412
+          ],
+          [
+            10186.957202049707,
+            3974.925998284239,
+            393.88668030566083
+          ],
+          [
+            10186.818529734577,
+            3975.066931531466,
+            393.5000500392779
+          ],
+          [
+            10186.674390229078,
+            3975.2117504228554,
+            393.1168706482716
+          ],
+          [
+            10186.524827023019,
+            3975.3604112636167,
+            392.7372577456222
+          ],
+          [
+            10186.369885242646,
+            3975.5128691997643,
+            392.3613258682283
+          ],
+          [
+            10186.20961163703,
+            3975.669078231652,
+            391.98918844234856
+          ],
+          [
+            10186.044054563963,
+            3975.8289912278515,
+            391.62095774937893
+          ],
+          [
+            10185.873263975369,
+            3975.992559939375,
+            391.25674489197473
+          ],
+          [
+            10185.697291402223,
+            3976.1597350142306,
+            390.89665976052913
+          ],
+          [
+            10185.516189939015,
+            3976.330466012313,
+            390.5408110000168
+          ],
+          [
+            10185.330014227722,
+            3976.504701420624,
+            390.1893059772133
+          ],
+          [
+            10185.138820441327,
+            3976.682388668812,
+            389.84225074830084
+          ],
+          [
+            10184.942666266865,
+            3976.8634741450383,
+            389.49975002686864
+          ],
+          [
+            10184.74161088802,
+            3977.0479032121475,
+            389.16190715231875
+          ],
+          [
+            10184.535714967276,
+            3977.235620224156,
+            388.8288240586866
+          ],
+          [
+            10184.325040627597,
+            3977.426568543041,
+            388.5006012438852
+          ],
+          [
+            10184.109651433695,
+            3977.6206905558283,
+            388.17733773938323
+          ],
+          [
+            10183.889612372855,
+            3977.8179276919764,
+            387.85913108032486
+          ],
+          [
+            10183.664989835313,
+            3978.0182204410485,
+            387.54607727610176
+          ],
+          [
+            10183.43585159424,
+            3978.2215083706665,
+            387.2382707813848
+          ],
+          [
+            10183.20226678528,
+            3978.427730144746,
+            386.93580446762553
+          ],
+          [
+            10182.9643058857,
+            3978.6368235420027,
+            386.6387695950346
+          ],
+          [
+            10182.722040693121,
+            3978.8487254747256,
+            386.3472557850471
+          ],
+          [
+            10182.475544303856,
+            3979.0633720078113,
+            386.06135099328145
+          ],
+          [
+            10182.224891090857,
+            3979.2806983780542,
+            385.781141483002
+          ],
+          [
+            10181.970156681275,
+            3979.500639013689,
+            385.50671179909125
+          ],
+          [
+            10181.711417933635,
+            3979.7231275541726,
+            385.23814474254107
+          ],
+          [
+            10181.448752914657,
+            3979.948096870208,
+            384.97552134546993
+          ],
+          [
+            10181.182240875698,
+            3980.1754790839973,
+            384.71892084667394
+          ],
+          [
+            10180.911962228833,
+            3980.405205589723,
+            384.4684206677188
+          ],
+          [
+            10180.637998522603,
+            3980.6372070742477,
+            384.22409638958027
+          ],
+          [
+            10180.360432417407,
+            3980.871413538026,
+            383.9860217298398
+          ],
+          [
+            10180.079347660554,
+            3981.1077543162255,
+            383.75426852044234
+          ],
+          [
+            10179.79482906101,
+            3981.3461581000493,
+            383.52890668602345
+          ],
+          [
+            10179.506962463794,
+            3981.586552958248,
+            383.31000422281124
+          ],
+          [
+            10179.215834724091,
+            3981.828866358826,
+            383.0976271781109
+          ],
+          [
+            10178.92153368103,
+            3982.0730251909245,
+            382.8918396303767
+          ],
+          [
+            10178.624148131197,
+            3982.3189557868805,
+            382.6927036698783
+          ],
+          [
+            10178.323767801832,
+            3982.566583944454,
+            382.50027937996674
+          ],
+          [
+            10178.020483323762,
+            3982.8158349492164,
+            382.31462481894624
+          ],
+          [
+            10177.714386204056,
+            3983.066633597093,
+            382.1357960025566
+          ],
+          [
+            10177.405568798411,
+            3983.318904217054,
+            381.9638468870726
+          ],
+          [
+            10177.09412428329,
+            3983.572570693945,
+            381.79882935302345
+          ],
+          [
+            10176.780146627812,
+            3983.8275564914557,
+            381.64079318954043
+          ],
+          [
+            10176.463730565389,
+            3984.0837846752065,
+            381.4897860793336
+          ],
+          [
+            10176.144971565154,
+            3984.341177935968,
+            381.3458535843056
+          ],
+          [
+            10175.823965803154,
+            3984.5996586129822,
+            381.20903913180416
+          ],
+          [
+            10175.500810133324,
+            3984.8591487173944,
+            381.07938400151966
+          ],
+          [
+            10175.175602058272,
+            3985.1195699557875,
+            380.95692731303
+          ],
+          [
+            10174.848439699861,
+            3985.3808437538005,
+            380.8417060139974
+          ],
+          [
+            10174.519421769595,
+            3985.6428912798388,
+            380.7337548690206
+          ],
+          [
+            10174.188647538847,
+            3985.905633468859,
+            380.6331064491456
+          ],
+          [
+            10173.856216808901,
+            3986.168991046222,
+            380.53979112203854
+          ],
+          [
+            10173.522229880837,
+            3986.432884551615,
+            380.4538370428229
+          ],
+          [
+            10173.186787525272,
+            3986.697234363025,
+            380.37527014558464
+          ],
+          [
+            10172.849990951958,
+            3986.961960720761,
+            380.30411413554737
+          ],
+          [
+            10172.51194177924,
+            3987.226983751522,
+            380.2403904819199
+          ],
+          [
+            10172.172742003397,
+            3987.4922234924925,
+            380.1841184114188
+          ],
+          [
+            10171.83249396787,
+            3987.757599915474,
+            380.135314902467
+          ],
+          [
+            10171.491300332378,
+            3988.023032951026,
+            380.09399468007126
+          ],
+          [
+            10171.149264041953,
+            3988.288442512627,
+            380.0601702113793
+          ],
+          [
+            10170.806488295864,
+            3988.55374852084,
+            380.033851701918
+          ],
+          [
+            10170.463076516497,
+            3988.81887092747,
+            380.0150470925148
+          ],
+          [
+            10170.119132318136,
+            3989.0837297397193,
+            380.0037620569008
+          ],
+          [
+            10169.774759475711,
+            3989.3482450443216,
+            379.99999999999994
+          ],
+          [
+            10131.5,
+            4018.71,
+            380
+          ]
+        ],
+        "radiusMm": 25,
+        "removable": true
+      }
+    ],
+    "interfaceStations": [
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/source-outer-cut",
+        "role": "source-outer-cut",
+        "kind": "joint-free-wall-spool-boundary",
+        "localPointMm": [
+          12130,
+          3975,
+          1000
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/source-inner-cut",
+        "role": "source-inner-cut",
+        "kind": "joint-free-wall-spool-boundary",
+        "localPointMm": [
+          11570.5,
+          3975,
+          1000
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/valve-lower-face",
+        "role": "valve-lower-face",
+        "kind": "separating-interface",
+        "localPointMm": [
+          11360,
+          3975,
+          1370
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/valve-upper-face",
+        "role": "valve-upper-face",
+        "kind": "separating-interface",
+        "localPointMm": [
+          11360,
+          3975,
+          1530
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/common-outlet-tee",
+        "role": "common-outlet-tee",
+        "kind": "three-branch-connection",
+        "localPointMm": [
+          11360,
+          3975,
+          2260
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-high-split",
+        "role": "store-high-split",
+        "kind": "separating-interface",
+        "localPointMm": [
+          10262.5,
+          3867.9,
+          2260
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-low-split",
+        "role": "store-low-split",
+        "kind": "separating-interface",
+        "localPointMm": [
+          10210,
+          3950,
+          520
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-terminal/vertex-1",
+        "role": "store-terminal/vertex-1",
+        "kind": "formed-tube-wall-cut-not-invented-joint",
+        "localPointMm": [
+          10210,
+          3950,
+          475
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-terminal/vertex-2",
+        "role": "store-terminal/vertex-2",
+        "kind": "formed-tube-wall-cut-not-invented-joint",
+        "localPointMm": [
+          10183.072848061485,
+          3979.1468688950554,
+          380
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/store-factory-port",
+        "role": "store-factory-port",
+        "kind": "actual-factory-port-trial",
+        "localPointMm": [
+          10131.5,
+          4018.71,
+          380
+        ],
+        "actualSocketFace": false
+      },
+      {
+        "id": "HAD/plant-independent-east-entry-development/incident/cold-tree-interface",
+        "role": "cold-tree-interface",
+        "kind": "connected-current-cold-tree-boundary",
+        "localPointMm": [
+          10350,
+          5000,
+          2945
+        ],
+        "actualSocketFace": false
+      }
+    ],
+    "roomPlanMm": [
+      9397,
+      3797,
+      2173.5,
+      1983.5
+    ],
+    "wallOuterXMm": 12090,
+    "openingYMm": [
+      4050,
+      5150
+    ],
+    "openingHeightMm": 2300,
+    "deckPlanMm": [
+      12130,
+      3350,
+      2100,
+      2100
+    ],
+    "guardMm": 50,
+    "installedBuffer": {
+      "centreMm": [
+        10450,
+        5325
+      ],
+      "completeDiameterMm": 600,
+      "article": "UK Cylinders FCBVS0300",
+      "bodyDiameterMm": 545,
+      "bodyHeightMm": 1975,
+      "maxRetainedHeightMm": 2175,
+      "dryMassKg": 45
+    },
+    "objects": [
+      {
+        "id": "actual-plant-south-west-pier",
+        "boxMm": [
+          9397,
+          3603,
+          0,
+          280,
+          194,
+          3100
+        ]
+      },
+      {
+        "id": "actual-plant-south-east-pier",
+        "boxMm": [
+          10898,
+          3603,
+          0,
+          672.5,
+          194,
+          3100
+        ]
+      },
+      {
+        "id": "actual-protected-door-open-leaf",
+        "boxMm": [
+          9397,
+          3534,
+          0,
+          762,
+          44,
+          2300
+        ]
+      },
+      {
+        "id": "actual-service-spine-south",
+        "boxMm": [
+          9203,
+          0,
+          0,
+          194,
+          2791.5,
+          3100
+        ]
+      },
+      {
+        "id": "actual-service-spine-north",
+        "boxMm": [
+          9203,
+          3534,
+          0,
+          194,
+          8466,
+          3100
+        ]
+      },
+      {
+        "id": "actual-vessel-home-conservative-box",
+        "boxMm": [
+          9450,
+          3870,
+          0,
+          760,
+          760,
+          1650
+        ]
+      },
+      {
+        "id": "actual-controls-full-height-comparator",
+        "boxMm": [
+          10895.5,
+          5480.5,
+          0,
+          650,
+          300,
+          3100
+        ]
+      },
+      {
+        "id": "actual-riser-full-height-comparator",
+        "boxMm": [
+          9400,
+          4700,
+          0,
+          550,
+          700,
+          3100
+        ]
+      },
+      {
+        "id": "actual-dry-mainboard",
+        "boxMm": [
+          11190.5,
+          2897,
+          900,
+          380,
+          610,
+          605
+        ]
+      },
+      {
+        "id": "HAD/plant-intermediate-arch/shield-connection-1",
+        "boxMm": [
+          11098,
+          3797,
+          1018,
+          164,
+          40,
+          164
+        ]
+      },
+      {
+        "id": "HAD/plant-intermediate-arch/shield-connection-2",
+        "boxMm": [
+          11098,
+          3797,
+          2618,
+          164,
+          40,
+          164
+        ]
+      },
+      {
+        "id": "actual-installed-emitter",
+        "boxMm": [
+          10980,
+          3797,
+          100,
+          550,
+          200,
+          600
+        ]
+      },
+      {
+        "id": "finished-west-wall",
+        "boxMm": [
+          7223.5,
+          3797,
+          0,
+          2173.5,
+          1983.5,
+          3100
+        ]
+      },
+      {
+        "id": "finished-south-wall",
+        "boxMm": [
+          9397,
+          1813.5,
+          0,
+          2173.5,
+          1983.5,
+          3100
+        ]
+      },
+      {
+        "id": "finished-north-wall",
+        "boxMm": [
+          9397,
+          5780.5,
+          0,
+          2173.5,
+          1983.5,
+          3100
+        ]
+      },
+      {
+        "id": "fitted-south-jamb",
+        "boxMm": [
+          11570.5,
+          3797,
+          0,
+          519.5,
+          253,
+          3100
+        ]
+      },
+      {
+        "id": "fitted-north-jamb",
+        "boxMm": [
+          11570.5,
+          5150,
+          0,
+          519.5,
+          630.5,
+          3100
+        ]
+      }
+    ]
+  },
+  "settingEachMm": 10,
+  "requiredClearanceMm": 25,
+  "loads": [
+    {
+      "id": "actual-cylinder-full-profile",
+      "profile": {
+        "radiusMm": 415,
+        "heightMm": 1830,
+        "pathMm": [
+          [
+            9848,
+            4248
+          ],
+          [
+            10515,
+            4248
+          ],
+          [
+            10515,
+            4560
+          ],
+          [
+            11050,
+            4560
+          ],
+          [
+            11400,
+            4575
+          ],
+          [
+            12590,
+            4575
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 57.3297627141086,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 166.68403730353737,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 244.99999999984266,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 1099.7272706945068,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 480.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 26.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 577.6870149751041,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 288.3091896224073,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 103.41839483484455,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 780.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 99.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 149.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-retained-buffer-complete-circle",
+          "clearanceAfterSettingMm": 42.75647180600163,
+          "requiredMm": 25
+        }
+      ],
+      "fixedPipeChecks": [
+        {
+          "path": "plant/upstream",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 109.94999999981843
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 109.94999999991273
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 101.4833395016044
+        },
+        {
+          "path": "plant/outlet-stem",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 109.94999999982787
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 369.9499999997412
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 369.94999999997475
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 361.4833395016044
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 402.3351208677141
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 1054.9499999997583
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "pipe",
+          "segment": 2,
+          "reserveMm": 1054.9948421473769
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 1007.5620244903405
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-cylinder-full-profile",
+          "part": "fitting-box",
+          "corner": 1,
+          "reserveMm": 1046.4833395016044
+        }
+      ],
+      "opening": {
+        "heightAfterSettingMm": 460,
+        "roomCeilingAfterSettingMm": 1260,
+        "requiredMm": 25
+      },
+      "staging": {
+        "westAfterSettingMm": 35,
+        "westIfGuardContinuousAfterSettingMm": -15,
+        "westEntryTransition": "UNASSESSED",
+        "requiresOpenWestEntryComparison": true,
+        "southAfterSettingMm": 750,
+        "northAfterSettingMm": 400,
+        "eastAfterSettingMm": 1165,
+        "wholeLoadBeyondWallAfterSettingMm": 75,
+        "singleSouthOperatorWidthMm": 750,
+        "operatorWidthComparisonMm": 600
+      },
+      "reverseChecks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 57.3297627141086,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 166.68403730353737,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 244.99999999984266,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 1099.7272706945068,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 480.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 26.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 577.6870149751041,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 288.3091896224073,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 103.41839483484455,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 25.999999999842714,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 780.4999999997194,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 99.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 149.99999999971942,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-retained-buffer-complete-circle",
+          "clearanceAfterSettingMm": 42.75647180600163,
+          "requiredMm": 25
+        }
+      ],
+      "reverseComparisonToleranceMm": 1e-06,
+      "reverseGeometryIdentical": true,
+      "failures": [],
+      "geometryState": "NECESSARY_SCREENS_ONLY"
+    },
+    {
+      "id": "actual-buffer-full-profile",
+      "profile": {
+        "radiusMm": 375,
+        "heightMm": 2265,
+        "pathMm": [
+          [
+            10450,
+            5325
+          ],
+          [
+            11100,
+            4575
+          ],
+          [
+            12590,
+            4575
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 1199.881523698757,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 985.9449296011262,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 2080.984843829797,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-vessel-home-conservative-box",
+          "clearanceAfterSettingMm": 251.5421040697221,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 53.50118510660383,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 114.99999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 682.9999999996487,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 352.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 192.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 70.49999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 139.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 189.9999999996486,
+          "requiredMm": 25
+        }
+      ],
+      "fixedPipeChecks": [
+        {
+          "path": "plant/upstream",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999981843
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 164.94999999991273
+        },
+        {
+          "path": "plant/upstream",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 156.4833395016044
+        },
+        {
+          "path": "plant/outlet-stem",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999982787
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999974112
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 164.94999999997475
+        },
+        {
+          "path": "plant/store-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 156.4833395016044
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 0,
+          "reserveMm": 164.94999999983844
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 1,
+          "reserveMm": 619.9499999997583
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "pipe",
+          "segment": 2,
+          "reserveMm": 619.9499999997619
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 0,
+          "reserveMm": 584.6291228128757
+        },
+        {
+          "path": "plant/tree-fixed",
+          "goods": "actual-buffer-full-profile",
+          "part": "fitting-box",
+          "corner": 1,
+          "reserveMm": 611.4833395016044
+        }
+      ],
+      "opening": {
+        "heightAfterSettingMm": 25,
+        "roomCeilingAfterSettingMm": 825,
+        "requiredMm": 25
+      },
+      "staging": {
+        "westAfterSettingMm": 75,
+        "westIfGuardContinuousAfterSettingMm": 25,
+        "westEntryTransition": "UNASSESSED",
+        "requiresOpenWestEntryComparison": true,
+        "southAfterSettingMm": 790,
+        "northAfterSettingMm": 440,
+        "eastAfterSettingMm": 1205,
+        "wholeLoadBeyondWallAfterSettingMm": 115,
+        "singleSouthOperatorWidthMm": 790,
+        "operatorWidthComparisonMm": 600
+      },
+      "reverseChecks": [
+        {
+          "objectId": "actual-plant-south-west-pier",
+          "clearanceAfterSettingMm": 1199.8815236987568,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-plant-south-east-pier",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-protected-door-open-leaf",
+          "clearanceAfterSettingMm": 985.9449296011262,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-south",
+          "clearanceAfterSettingMm": 2080.984843829797,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-service-spine-north",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-vessel-home-conservative-box",
+          "clearanceAfterSettingMm": 251.54210406972186,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-controls-full-height-comparator",
+          "clearanceAfterSettingMm": 53.501185106604,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-riser-full-height-comparator",
+          "clearanceAfterSettingMm": 114.99999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-dry-mainboard",
+          "clearanceAfterSettingMm": 682.9999999996487,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "HAD/plant-intermediate-arch/shield-connection-1",
+          "clearanceAfterSettingMm": 352.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "actual-installed-emitter",
+          "clearanceAfterSettingMm": 192.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-west-wall",
+          "clearanceAfterSettingMm": 667.999999999766,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-south-wall",
+          "clearanceAfterSettingMm": 392.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "finished-north-wall",
+          "clearanceAfterSettingMm": 70.49999999976598,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-south-jamb",
+          "clearanceAfterSettingMm": 139.9999999996486,
+          "requiredMm": 25
+        },
+        {
+          "objectId": "fitted-north-jamb",
+          "clearanceAfterSettingMm": 189.9999999996486,
+          "requiredMm": 25
+        }
+      ],
+      "reverseComparisonToleranceMm": 1e-06,
+      "reverseGeometryIdentical": true,
+      "failures": [],
+      "geometryState": "NECESSARY_SCREENS_ONLY"
+    }
+  ],
+  "cylinderContainment": {
+    "jacketRadiusMm": 380,
+    "captureOffsetMm": 18.110770276274835,
+    "remainingRadialGaugeMm": 16.889229723725165,
+    "actualCaptureQualified": false
+  },
+  "throat": {
+    "widthMm": 903,
+    "maximumCompleteWidthMm": 833,
+    "remainingWidthBesideCylinderMm": 73,
+    "operatorWidthComparisonMm": 600,
+    "simultaneousLateralOperatorFits": false
+  },
+  "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+  "firstOperationalStop": "Installed vessel to captured rolling support: native support, release, mass, CG and approved transfer are absent.",
+  "evidenceWithdrawn": [
+    "Old P0 release coordinates/vectors do not qualify this fitted branch.",
+    "Old 120mm-span plate calculation does not rate the successor threshold.",
+    "A clear centreline does not establish full goods, worker or bearing clearance."
+  ],
+  "unchecked": [
+    "Exact bespoke pressure-rated body, ports, drained mass and centre of gravity.",
+    "Cylinder release, D1/expansion removal, lower L support release and complete safety-system geometry.",
+    "Continuous worker/control/remote-restraint route; a 600mm first-rest station is only a comparison.",
+    "Threshold gap, relative levels, wheel contact and load capacity; no bearing or level continuity inferred.",
+    "Intermediate exterior support, external receiver, guard/gate transfer and onward route beyond this deck.",
+    "Nonpipe near-overhead clearance outside represented boxes.",
+    "Arbitrary topology/automatic rerouting: goods stations remain explicit versioned route reservations, not generated routes."
+  ],
+  "installedAcceptance": false,
+  "loadCapacityQualified": false,
+  "completeOperationDemonstrated": false
+}

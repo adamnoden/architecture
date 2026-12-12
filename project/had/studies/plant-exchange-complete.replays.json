@@ -1,0 +1,188 @@
+{
+  "schema": "had-plant-exchange-replay-ledger/1",
+  "baseMain": "bed78169f6e509ba472f02a313d95fafaf35047e",
+  "implementationGitBlobs": {
+    "compiler/reference-house/current-design/plant-exchange.ts": "3880a68fe14b62504e1dc363631f55f3dd773e70",
+    "compiler/reference-house/current-design/engineering-document.ts": "19ae189237df124ea87b9874fdc83e357dbcb848",
+    "compiler/reference-house/current-design-plant-exchange.test.ts": "bd1581651818027a466b483da62b63fb0256bd5b"
+  },
+  "command": "NODE_OPTIONS=--max-old-space-size=1536 PLANT_EXCHANGE_EVIDENCE_DIR=/tmp/plant-exchange-complete-final node --import tsx --test compiler/reference-house/current-design-plant-exchange.test.ts",
+  "reportedWallSeconds": 118.8,
+  "ordinarySavedCliReplays": [
+    {
+      "name": "existing",
+      "inputSha256": "38c60fa88a2391e6ba79d371d161af12c9c5e83273c127cb7f1992f970729d0f",
+      "reviewSha256": "1c4f542300557cc0c115515ca99cfd4993e520d78eda7f1d9e0134e7fef56c15",
+      "svgSha256": "38b6b2b90535bc76a6965e67d118a06a03ab011d1a2523e54a9096f369c4af02",
+      "boundInputDigest": "a4e561b63ae9d2729ab463ec7c95167eaa21121c73bcc44b9e5f78bc78715d30",
+      "loads": [
+        {
+          "id": "actual-cylinder-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        },
+        {
+          "id": "actual-buffer-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        }
+      ],
+      "completeOperationDemonstrated": false
+    },
+    {
+      "name": "wider",
+      "inputSha256": "af16f6948cb5f00e4dfa1494f5405596703616247ef8173971d31573b7fb6ba6",
+      "reviewSha256": "ebf09b1cde19d4458ecd6460b64db6d77e938cffb266a7933d6279b945a250f2",
+      "svgSha256": "6432fd8602d021303bff2c280d5ae88ca79052e911ae52b10893f69e2b8b9cff",
+      "boundInputDigest": "433dd68127333a3aeb06943e2f9f276617f0c3ef8ea5a09fe7398fe043a9441a",
+      "loads": [
+        {
+          "id": "actual-cylinder-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        },
+        {
+          "id": "actual-buffer-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        }
+      ],
+      "completeOperationDemonstrated": false
+    },
+    {
+      "name": "failing",
+      "inputSha256": "91b008b05374f2fdf493d842e534ebd1153375315b73376a094bca5529352e3b",
+      "reviewSha256": "91a7783d0fe024f7e8160edead573beeb0e6fbb2f2fa0fc8a7cc00d2feb04a98",
+      "svgSha256": "8875e49678da032f322ee271918a3d6694cd6799ee3716dad2f556e534684a35",
+      "boundInputDigest": "8cca1ff4b196ab504365df5c48517514cb4a69a199ac52f13d7a06b23493e58a",
+      "loads": [
+        {
+          "id": "actual-cylinder-full-profile",
+          "geometryState": "REJECT",
+          "failures": [
+            "first-rest/eastAfterSettingMm"
+          ]
+        },
+        {
+          "id": "actual-buffer-full-profile",
+          "geometryState": "REJECT",
+          "failures": [
+            "first-rest/eastAfterSettingMm"
+          ]
+        }
+      ],
+      "completeOperationDemonstrated": false
+    },
+    {
+      "name": "release-trial",
+      "inputSha256": "fb408bab4b9ee7d787c193b31c2a9677557f196215367f757ec1e4fd62b6685b",
+      "reviewSha256": "2941c02db7f4e9e8120fba3c1867c6c11664d54077932efb9644b06d10b13343",
+      "svgSha256": "7ebd33026841bd134954a169e7ad1687478ddd0c0a76148c3b63be38714426a3",
+      "boundInputDigest": "1a9c44bd860df4d11bf51c6daafef67fd62f4ba299ecbe1de8ba90bb5127c469",
+      "loads": [
+        {
+          "id": "actual-cylinder-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        },
+        {
+          "id": "actual-buffer-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        }
+      ],
+      "completeOperationDemonstrated": false,
+      "syntheticLocalInterface": {
+        "state": "NECESSARY_LOCAL_SCREENS_ONLY",
+        "projectedWithdrawalMm": 50,
+        "requiredWithdrawalMm": 40,
+        "withdrawalTravelReserveMm": 10,
+        "insertionDepthUsedAsWithdrawal": false,
+        "physicalInterfaceQualified": false,
+        "failures": [],
+        "unknown": []
+      }
+    },
+    {
+      "name": "release-short",
+      "inputSha256": "2c8ec1736ad9b9f0565e0277c68e856279ccedffd0306e1f839ea28f1913e641",
+      "reviewSha256": "e85b514eff17ae637895b3e5fe61366ecfc1e0a7a8414fa72fa43dcc4cd72d46",
+      "svgSha256": "6494c84d4b45f356927ec6bb73ee1ce82d4fba1620af977903ef53096bcdde77",
+      "boundInputDigest": "ed54ea1d874f60a00c1dfa525c1f73923fb6b482ed0af00733634c0dd891a88b",
+      "loads": [
+        {
+          "id": "actual-cylinder-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        },
+        {
+          "id": "actual-buffer-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        }
+      ],
+      "completeOperationDemonstrated": false,
+      "syntheticLocalInterface": {
+        "state": "REJECT",
+        "projectedWithdrawalMm": 20,
+        "requiredWithdrawalMm": 40,
+        "withdrawalTravelReserveMm": -20,
+        "insertionDepthUsedAsWithdrawal": false,
+        "physicalInterfaceQualified": false,
+        "failures": [
+          "insufficient-withdrawal-travel"
+        ],
+        "unknown": []
+      }
+    },
+    {
+      "name": "insertion-only",
+      "inputSha256": "792de5ef858ed882b1a278ddaa89d644a136624d08e1caf8e8ecac9cefbcc2b8",
+      "reviewSha256": "d3ffb6dfd5c6d02dcaf0632e3ffdd4fdc03c87e12bac13cfce01bcfa8083ad69",
+      "svgSha256": "4833cccde5c73f5112f910ea27885ae36187c8980a01c41b73222513a8111b43",
+      "boundInputDigest": "74a9ff9ec6cbfb492ec8d37266729575f3154a1a0746ed93ec75e36ac3feef51",
+      "loads": [
+        {
+          "id": "actual-cylinder-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        },
+        {
+          "id": "actual-buffer-full-profile",
+          "geometryState": "NECESSARY_SCREENS_ONLY",
+          "failures": []
+        }
+      ],
+      "completeOperationDemonstrated": false,
+      "syntheticLocalInterface": {
+        "state": "UNASSESSED",
+        "projectedWithdrawalMm": 50,
+        "requiredWithdrawalMm": null,
+        "withdrawalTravelReserveMm": null,
+        "insertionDepthUsedAsWithdrawal": false,
+        "physicalInterfaceQualified": false,
+        "failures": [],
+        "unknown": [
+          "independent-withdrawal-dimension"
+        ]
+      }
+    }
+  ],
+  "narrowedExit": {
+    "clearWidthMm": 900,
+    "result": "rejected-before-body-sweep",
+    "reason": "outside authored minimum1000mm; not an asserted package collision"
+  },
+  "commonPlateInput": {
+    "path": "project/had/studies/plant-exchange-complete.document.json",
+    "sha256": "f1f0bbb639e4a543cba797bc89e94d3668360e25599110c8debeec17da3a4419",
+    "boundInputDigest": "3a6d935e7edf8ecfb30305e7096c06b6f80c086bac37f1e4682ca2108ca6bccb",
+    "groundFflMm": 530,
+    "factoryDrainStage": "unadopted-design-comparison",
+    "appliedReferenceWheelN": 3708.1800000000003,
+    "localPackageRoutesOpeningAndTopologyEqualRegressionControl": true
+  },
+  "physicalOperationDemonstrated": false,
+  "hardwareQualified": false,
+  "humanHandlingAssessed": false
+}

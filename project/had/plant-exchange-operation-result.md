@@ -1,5 +1,7 @@
 # Plant exchange: hold at the installed support
 
+The [11 December complete-sequence review](plant-exchange-complete-result.md) continues this investigation with manufacturer interface evidence, a source-derived straight-union rejection, explicit open-entry/guard and release-envelope checks, and new dimensioned plates. This earlier record and its saved receipts retain their original source/implementation scope.
+
 **Verdict: HOLD ON NAMED EVIDENCE before first movement. REVISE the vessel support assembly; retain the east route reservation for testing.** The current geometry can carry the represented complete circular loads through the screened room and opening to a full-load exterior rest. It does not demonstrate a replacement operation. The installed cylinder has no defined, qualified transfer from native supports onto the proposed eccentric rolling capture. A route that starts with an already captured load skips the first operation.
 
 Starting authority: `fd28d0c56b6627352e990ebddee0397fd8c913f3`, 6 December 2026. This investigation uses the occupied HAD plant and the compiler's current **unadopted east-infill/fitted-frame comparison**. It does not adopt that candidate into the nominal pre-site house. Nominal and occupied plans retain their existing correspondence diagnostics. No stair, panel, roof-water or incoming-water design choices were changed.
