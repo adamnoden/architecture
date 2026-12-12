@@ -9,11 +9,11 @@
     "label": "OVID-ZERG command registration"
   },
   "claimedAt": "2026-12-12T13:40:51.189Z",
-  "heartbeatAt": "2026-12-12T15:26:24.110Z",
-  "expiresAt": "2026-12-12T18:26:24.110Z",
+  "heartbeatAt": "2026-12-12T17:16:46.558Z",
+  "expiresAt": "2026-12-12T20:16:46.558Z",
   "checkpoint": {
-    "evidence": "Main7b1ba273 after1759/1764; bounded four-file combined registry retains both original1758 and1770 source stanzas",
-    "next": "Independent combined-source review, one new exact-head normal run, both fresh preflights, merge and release bootstraps"
+    "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
+    "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
   },
   "branch": "work/zerg-room-use-registration-20261212",
   "note": "Recorded registry-only exceptional bootstrap reconciliation; no optimisation or public Study activation. Fresh ordinary feature leases follow registered main. Both root-owned registrations share one bounded integration PR, preserving precursor1770.",
