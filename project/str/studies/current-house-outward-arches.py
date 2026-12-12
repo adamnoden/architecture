@@ -156,6 +156,22 @@ for width in ((180,) if bearing_trial else (160,180)):
                     reaction_changes[loaded,x,a]=member.response(ends(a,displacement),local_load)[1]
         cells={(i,adverse):cage(width,e['kind'],(e['left'][1]+e['right'][1])/2,adverse)
                for i,e in enumerate(member.elements) for adverse in (False,True)}
+        # These geometric terms do not depend on the signed load state or end.
+        # Keep the original operation grouping when preparing each cell.
+        steel_area=4*math.pi*16**2/4
+        longitudinal_strength=steel_area*(500/1.15)
+        cell_checks={}
+        for (element,adverse),c in cells.items():
+            if member.elements[element]['kind']=='knee':
+                continue
+            prefix='adverse' if adverse else 'nominal'
+            b,h,xs,ys=(c[k] for k in ('b','h','xs','ys'))
+            area,perimeter=c['cellArea'],c['cellPerimeter']
+            zs=.85*min(h-xs[0],xs[1]);zw=.85*min(b-ys[0],ys[1])
+            nu=.6*(1-30/250);fcd=17;teff=b*h/(2*(b+h))
+            cell_checks[element,adverse]=(prefix,area,perimeter,2*area,2*zs,2*zw,
+                nu*fcd*area*teff,.5*nu*fcd*b*zs,.5*nu*fcd*h*zw,
+                prefix+'LongitudinalRatio',prefix+'Ratio',prefix+'Link',prefix+'Strut')
         @lru_cache(None)
         def resistance(element,axial_lower,adverse,fraction):
             c=cells[element,adverse];b,h,xs,ys=(c[k] for k in ('b','h','xs','ys'))
@@ -221,24 +237,23 @@ for width in ((180,) if bearing_trial else (160,180)):
                             kind=int(e['kind']=='jamb')
                             vw=max(abs(vw1),abs(vw2));vs=max(abs(vs1),abs(vs2))
                             for adverse in (False,True):
-                                prefix='adverse' if adverse else 'nominal'
-                                c=cells[element,adverse];b,h,xs,ys=(c[k] for k in ('b','h','xs','ys'))
-                                area,perimeter=c['cellArea'],c['cellPerimeter']
-                                torsion_flow=abs(tor)*1e6/(2*area)
+                                (prefix,area,perimeter,twice_area,twice_zs,twice_zw,
+                                 torsion_strut_denominator,strong_strut_denominator,weak_strut_denominator,
+                                 longitudinal_key,ratio_key,link_key,strut_key)=cell_checks[element,adverse]
+                                torsion_flow=abs(tor)*1e6/twice_area
                                 # At theta45 the total longitudinal tie is q*uk.
                                 # Share it equally among four corner bars before
                                 # evaluating flexure/axial with those SAME bars.
-                                steel_area=4*math.pi*16**2/4
-                                reserved=torsion_flow*perimeter/(steel_area*(500/1.15))
-                                maxima[prefix+'LongitudinalRatio'][kind]=max(maxima[prefix+'LongitudinalRatio'][kind],reserved)
+                                reserved=torsion_flow*perimeter/longitudinal_strength
+                                maxima[longitudinal_key][kind]=max(maxima[longitudinal_key][kind],reserved)
                                 # Retain 5% authored steel-strength uncertainty,
                                 # then round remaining strength DOWN to 1% bins.
                                 fraction=max(.01,math.floor((.95-reserved)*100)/100)
                                 for end,(n,ms,mw) in enumerate(((-n1,abs(ms1),abs(mw1)),(-n2,abs(ms2),abs(mw2)))):
                                     rs,rw=resistance(element,2*math.floor(n/2),adverse,fraction)
                                     ratio=ms/rs+mw/rw if reserved<.95 else 1e6
-                                    if ratio>maxima[prefix+'Ratio'][kind]:
-                                        maxima[prefix+'Ratio'][kind]=ratio
+                                    if ratio>maxima[ratio_key][kind]:
+                                        maxima[ratio_key][kind]=ratio
                                         witnesses[prefix+'Ratio/'+str(kind)]=[wind_index,loaded,a,x,point_sign,pressure_sign,element,n,ms,mw,rs,rw,tor,reserved,fraction,end]
                                     if width==180 and not kind and not bearing_trial:
                                         axial_lower=2*math.floor(n/2)
@@ -261,16 +276,14 @@ for width in ((180,) if bearing_trial else (160,180)):
                                                 'cornerTorsionFraction':reserved,'cornerYieldFraction':fraction,
                                                 'strongDemandKNm':ms,'weakDemandKNm':mw,
                                                 'strongResistanceKNm':central_strong,'weakResistanceKNm':central_weak}
-                                zs=.85*min(h-xs[0],xs[1]);zw=.85*min(b-ys[0],ys[1])
-                                flow=torsion_flow+max(vs*1000/(2*zs),vw*1000/(2*zw))
-                                if flow>maxima[prefix+'Link'][kind]:
-                                    maxima[prefix+'Link'][kind]=flow
+                                flow=torsion_flow+max(vs*1000/twice_zs,vw*1000/twice_zw)
+                                if flow>maxima[link_key][kind]:
+                                    maxima[link_key][kind]=flow
                                     witnesses[prefix+'Link/'+str(kind)]=[wind_index,loaded,a,x,point_sign,pressure_sign,element,tor,vs,vw,area,perimeter]
                                 # Dated theta45 thin-wall/variable-angle-truss
                                 # comparison, conservative sum of both shear axes.
-                                nu=.6*(1-30/250);fcd=17;teff=b*h/(2*(b+h))
-                                strut=abs(tor)*1e6/(nu*fcd*area*teff)+vs*1000/(.5*nu*fcd*b*zs)+vw*1000/(.5*nu*fcd*h*zw)
-                                maxima[prefix+'Strut'][kind]=max(maxima[prefix+'Strut'][kind],strut)
+                                strut=abs(tor)*1e6/torsion_strut_denominator+vs*1000/strong_strut_denominator+vw*1000/weak_strut_denominator
+                                maxima[strut_key][kind]=max(maxima[strut_key][kind],strut)
 
                         observations+=1
         row={'crackedEI':cracked,'LAndUpstandTorsionFactor':torsion,'allLowerBearings':all_bearings,'floorRoofYawJoin':yaw_join,
