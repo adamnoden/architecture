@@ -8,11 +8,11 @@ This is an internal comparison on SW200 at `63e46ce55289e60efe39a571d85df7b5b63a
 
 | Occurrence under GROUND/G-STUDY/room-kit/wall | Operation |
 | --- | --- |
-| [south/0/0/0](../../publication/specimens/drawing-offensive/detail/source-receipt.json) | The 207.5 × 728.5 hung face lifts 10 after local rail removal, then draws 40. |
+| [south/0/0/0](../../publication/specimens/drawing-offensive/detail/source-receipt.json) | The 207.5 × 728.5 hung face lifts 10 after release of the local stop, then draws 40. |
 | [south/4/0/0](removable-study-bay-result.md) | The optional 343 × 726.5 window-bay blank has five visible retainers, no lift and a 40 draw. |
 | north-door/1/2/0 | Keep this top face in place. The Study lighting sleeve crosses it at X960, Z2925. Opening the lower fronts up to Z2100 would leave an 825 rise, beyond the declared 600 reach even without horizontal separation. |
 
-The first two details give no access to the third. The local comparison keeps the furniture, high worker and platform, closed lower station, room lining and installed socket. D denotes offset towards the room from Y3118.5 on the high straight. The [earlier whole-cut comparison](first-lighting-whole-cut-result.md) uses a parked raw socket.
+The first two details give no access to the third. The local comparison keeps the furniture, high worker and platform, closed lower boxes and carrier strips, room lining and installed socket. It reserves a separate carrier rest and excludes the projecting light fitting and its removal. D denotes offset towards the room from Y3118.5 on the high straight. The [earlier whole-cut comparison](first-lighting-whole-cut-result.md) uses a parked raw socket.
 
 ## First turn with a protected raw end
 
