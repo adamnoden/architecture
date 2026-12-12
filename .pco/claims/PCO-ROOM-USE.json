@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-ROOM-USE",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7281ffb6-7507-4388-bd86-8ecc1e8f8fc2",
   "holder": {
     "kind": "codex",
     "label": "OVID-ZERG command registration"
   },
   "claimedAt": "2026-12-12T13:40:51.189Z",
-  "heartbeatAt": "2026-12-12T17:16:46.558Z",
-  "expiresAt": "2026-12-12T20:16:46.558Z",
+  "heartbeatAt": "2026-12-12T17:55:21.000Z",
+  "expiresAt": "2026-12-12T17:55:21.000Z",
   "checkpoint": {
     "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
     "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
@@ -37,5 +37,7 @@
       "next": "Observe exact-head validation; retain staged registry and source candidate; no public product release"
     }
   },
-  "pr": 1758
+  "pr": 1758,
+  "releasedAt": "2026-12-12T17:55:21.000Z",
+  "releaseReason": "completed"
 }
