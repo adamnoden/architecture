@@ -1,0 +1,21 @@
+{
+  "schema": "rwt-east-catch-end-case/1",
+  "sourceBlobs": {
+    "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+    "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+    "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29"
+  },
+  "transition": {
+    "socketX": 12095,
+    "outletXYZ": [12140, 6900, -1200],
+    "envelopeXYZUVW": [12080, 6840, -1200, 120, 120, 155]
+  },
+  "chamber": {
+    "outerXYWH": [12040, 6780, 170, 240],
+    "wallThicknessMm": 10,
+    "rimZMm": -1230,
+    "maximumLocalWaterZMm": -1335,
+    "destination": null
+  },
+  "comparisonAllowanceMm": 10
+}
