@@ -9,8 +9,8 @@
     "label": "Wick loft comparison evidence 20261212"
   },
   "claimedAt": "2026-12-12T07:40:16.900Z",
-  "heartbeatAt": "2026-12-12T07:40:16.900Z",
-  "expiresAt": "2026-12-12T11:40:16.900Z",
+  "heartbeatAt": "2026-12-12T07:42:24.432Z",
+  "expiresAt": "2026-12-12T11:42:24.432Z",
   "branch": "work/wick-had-loft-comparison-evidence-20261212",
   "note": "Owner-directed existing stair-result note only: archive nominal first-to-loft comparison with immutable existing links; no compiler, geometry, assets, adoption or lifecycle change.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Coordinate owning-lease refresh of dependent working-house, plant, rainwater and Study receipts. Re-run exact-head CI and canonical publication preflight before merge.",
       "blocker": "Prior exact hosted proof rejects stale engineering implementation binding and working-house publication receipt. See PR receipt-refresh handoff and latest exact-head checks."
     }
+  },
+  "pr": 1756,
+  "checkpoint": {
+    "evidence": "Draft #1756 exact c26b706fb5ff7e16841422f7badf3a65b8e77e7f/tree 88ff0a86d22586369fee39edd6f8f24c1e5fbb96 on base 2fff5f49692bb2bf0831d60c1582ceb9fd2abd13; sole existing stair result note. Actual archived PDF/SVG/README exact; patch applied and inverted.",
+    "next": "Observe natural exact Validate and wait for separate root readiness direction after previous public continuity; otherwise same-owner normal handoff before expiry.",
+    "blocker": "No selected or installed stair, roof or loft, structural/guard/window/service/escape/carrying acceptance. Earlier #1748 compiler and shared rebind are separate."
   }
 }
