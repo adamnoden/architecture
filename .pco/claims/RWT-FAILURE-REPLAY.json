@@ -9,8 +9,8 @@
     "label": "Wick bounded RWT study 20261212"
   },
   "claimedAt": "2026-12-12T02:36:03.341Z",
-  "heartbeatAt": "2026-12-12T02:36:03.341Z",
-  "expiresAt": "2026-12-12T06:36:03.341Z",
+  "heartbeatAt": "2026-12-12T02:38:19.735Z",
+  "expiresAt": "2026-12-12T06:38:19.735Z",
   "branch": "work/wick-rwt-ground-join-evidence-20261212",
   "note": "Owner-directed evidence-only RWT rejection and exact archived Y6900 figure. No STR, geometry, deployment, or lifecycle change; retain #1747 as historical.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Complete STR and RHC1 runs, reconcile manuscript-only current main, publish reviewed pin repair, observe exact-head hosted health.",
       "blocker": "Actual first harmful entry and distinct catch receiver remain absent; publication figures need pinned Chrome; canonical local tsx CLI has Unix-pipe EPERM."
     }
+  },
+  "pr": 1754,
+  "checkpoint": {
+    "evidence": "Draft #1754 exact afd1bf03f007256fdf75727b6551144470e488bf/tree bcb2b585157274236acb1d696fa4d40d0d94ae88 on base 7f4584953e5f66230e229b050cd1b1e4b67acc52; only RWT existing source note and exact archived Y6900 SVG; four native input algebra intersections verified.",
+    "next": "Observe natural exact-head Validate; hold draft and reaffirm normal preflight until separate direction.",
+    "blocker": "No receiving-detail selection, installed geometry, actual first harm, warning performance, lifecycle or public plate admission."
   }
 }
