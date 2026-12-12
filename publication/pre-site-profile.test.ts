@@ -26,7 +26,7 @@ test('pre-site changes just the coda entry, not the Working Edition, Primer or s
 test('pre-site patches are source-bound, do not change unrelated chapters, and fail closed on drift', () => {
   const guide = publicationEntries.find(entry => entry.id === 'readers-guide')!
   const part = publicationEntries.find(entry => entry.id === 'part-iv')!
-  match(read(guide.source), /The eventual resolved plans/)
+  match(read(guide.source), /The house is an unbuilt design proposition/)
   match(preSiteProse(guide.id, read(guide.source), read), /Pre-site Design Folio, pages 1–3/)
   const current = read(part.source)
   const adapted = preSiteProse(part.id, current, read)
@@ -34,7 +34,7 @@ test('pre-site patches are source-bound, do not change unrelated chapters, and f
   match(adapted, /mechanically fixed window frame/)
   notEqual(adapted, current)
   equal(preSiteProse('part-v', current, () => { throw new Error('unexpected input') }), current)
-  throws(() => preSiteProse(guide.id, read(guide.source).replace('The eventual resolved plans', 'Future drawings'), read), /source changed/)
+  throws(() => preSiteProse(guide.id, read(guide.source).replace('The house is an unbuilt design proposition', 'Future drawings'), read), /source changed/)
   const [{ from }] = JSON.parse(read(preSiteProseInputs[0]))
   throws(() => preSiteProse(guide.id, read(guide.source) + from, read), /ambiguous/)
 })

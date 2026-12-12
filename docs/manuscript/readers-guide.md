@@ -4,7 +4,7 @@
 
 The worked house is a four-bedroom courtyard home within a twelve-metre square. Rooms look towards the garden, street and small open court; masonry openings, stairs and the arrangement of rooms are intended to endure while services and fittings change. These choices create the enquiry's practical stakes. The court brings light into the plan, but also collects water and restricts maintenance access. Concentrating wet rooms can shorten distribution without proving that a shower, drain or replacement operation fits.
 
-This is a design proposition, not a completed building. Part IV presents its current arrangement and identifies the historical illustrations that cannot stand as drawings of the changed house. The eventual resolved plans, sections and views belong in Part VI. Their absence cannot be repaired by a confident description.
+The house is an unbuilt design proposition. Part IV shows the current plans, section and elevation and explains where earlier studies use different geometry.
 
 Three comparisons give the argument a scale a reader can judge.
 
@@ -24,7 +24,7 @@ In Part IV, start with the [two floor plans](part-iv.md#programme-before-symmetr
 
 For the continuous argument, continue through the preface and Parts I–II. Part I establishes the lifespan relationships and governing provisions; Part II develops their spatial and construction consequences. Part III introduces pattern selection and one demonstrated service-topology sequence, then leads directly into the house. The complete **Pattern Reference** follows Part VI, where it can be consulted without interrupting the worked argument. Pattern names and contents retain their identities; their position in the book is not a design sequence or maturity ranking.
 
-Part V asks what the propositions cost and what happens during construction, occupation and renewal. Its future tests are duties still to be earned, not reported outcomes. Part VI has a different job from Part IV: the concise architectural object after reconciliation, without a second explanatory case study. It remains spare while that object is unresolved.
+Part V asks what the propositions cost and what happens during construction, occupation and renewal. It sets out the tests still needed. Part VI takes stock of the house as a whole and points to the present drawings and the questions that remain open.
 
 ## Reading claims and terms
 
