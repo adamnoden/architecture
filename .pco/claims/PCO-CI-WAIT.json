@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-WAIT",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "2ab1d06b-8796-4e0d-a530-b7ba57283352",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "2d3400a3-0f52-44e1-95ac-ea2b91ee8116",
   "holder": {
     "kind": "codex",
-    "label": "OVID-ZERG CI registry only"
+    "label": "OVID-ZERG commander serial CI"
   },
-  "claimedAt": "2026-12-12T15:03:06.958Z",
-  "heartbeatAt": "2026-12-12T17:58:35.472Z",
-  "expiresAt": "2026-12-12T17:58:35.472Z",
+  "claimedAt": "2026-12-12T18:24:25.274Z",
+  "heartbeatAt": "2026-12-12T18:24:25.274Z",
+  "expiresAt": "2026-12-12T21:24:25.274Z",
   "checkpoint": {
-    "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
-    "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
+    "evidence": "Registered main510f812e after1758 and reviewed reader batch; original patcha39aa75c and independent7653734218; no optimisation active yet",
+    "next": "Apply exact serial patch, preserve receipts/failures, selectively replay bindings, independent STR review and one ordinary exact-head canary"
   },
-  "branch": "work/zerg-room-use-registration-20261212",
-  "note": "Recorded registry-only exceptional bootstrap reconciliation; no optimisation or public Study activation. Fresh ordinary feature leases follow registered main. Both root-owned registrations share one bounded integration PR, preserving precursor1770.",
-  "pr": 1758,
-  "releasedAt": "2026-12-12T17:58:35.472Z",
-  "releaseReason": "handoff"
+  "branch": "work/zerg-ci-serial-20261212",
+  "predecessor": {
+    "leaseId": "2ab1d06b-8796-4e0d-a530-b7ba57283352",
+    "generation": 1,
+    "branch": "work/zerg-room-use-registration-20261212",
+    "pr": 1758,
+    "checkpoint": {
+      "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
+      "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "2ab1d06b-8796-4e0d-a530-b7ba57283352",
+    "generation": 1,
+    "branch": "work/zerg-room-use-registration-20261212",
+    "pr": 1758,
+    "checkpoint": {
+      "evidence": "PR1758 exact4703aea7c8c5b88c82ea3a16f5aae9d275147a6f tree97d9c894; main08c7a899; review6313963196; normal48995455948 four proof jobs green, full health running; checkpoint7655803113",
+      "next": "Exact normal gate, BOTH fresh preflights, expected-head merge/readback, release BOTH bootstraps, then ordinary feature claims"
+    }
+  }
 }
