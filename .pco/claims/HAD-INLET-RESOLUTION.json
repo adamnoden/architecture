@@ -9,8 +9,8 @@
     "label": "Wick bounded Plant exchange study 20261212"
   },
   "claimedAt": "2026-12-12T05:30:32.297Z",
-  "heartbeatAt": "2026-12-12T05:30:32.297Z",
-  "expiresAt": "2026-12-12T09:30:32.297Z",
+  "heartbeatAt": "2026-12-12T05:32:28.379Z",
+  "expiresAt": "2026-12-12T09:32:28.379Z",
   "branch": "work/wick-had-plant-exchange-rejection-20261212",
   "note": "Owner-directed one-note Plant exchange rejection with immutable archived provenance only. No route, installation, source-model, SVG, design, lifecycle or STR change.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Finish read-only CI observation. Resume from this exact draft if a scoped failure requires work, reacquiring before edits. Obtain exact factory GA before physical interface/drain/support/handling trials.",
       "blocker": "Execution environment offline502; no local execution or scratch cleanup. Actual hardware, drainage and handling unassessed. Gateway1089 release comment failed and reconciled absent; connector-only CAS release under explicit bounded-owner authority."
     }
+  },
+  "pr": 1755,
+  "checkpoint": {
+    "evidence": "Draft #1755 exact head 4d3375a0a6179b3e1a72de96d0f49659ddee4279/tree bcbfa6d0d3cb358b66c2ec620c451c60085cc8c0 on base c3f2ab58e57e109c6595332df744d6e338b585a6; sole existing Plant result note, exact applied/reversed, three scoped numeric observations independently recovered.",
+    "next": "Observe all seven natural exact Validate jobs, retain draft for separate root direction, repeat fresh protected preflight before any landing, or hand off before expiry if unsafe.",
+    "blocker": "Installed equipment, load, operation, support, guard/egress, route and lifecycle remain unproved. No design or plate adoption."
   }
 }
