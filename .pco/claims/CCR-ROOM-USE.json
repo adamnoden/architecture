@@ -9,11 +9,11 @@
     "label": "Wick CCR Study compiler / ovid_stair_replay"
   },
   "claimedAt": "2026-12-12T21:40:32.793Z",
-  "heartbeatAt": "2026-12-12T21:40:32.793Z",
-  "expiresAt": "2026-12-13T00:40:32.793Z",
+  "heartbeatAt": "2026-12-12T21:44:17.654Z",
+  "expiresAt": "2026-12-13T00:44:17.654Z",
   "checkpoint": {
-    "evidence": "Native Study comparison in #1751 exact 6436fed687a6857e9013994ca826f040d71ccbb7, independent five-file readback ef638504f6c9778d48bcd4b0db94d07ab5772d32; bounded Study/Reading and stale/geometry evidence guards. Recovery only; no browser or geometry acceptance.",
-    "next": "Bind archive native Study comparison and focused scope proof to the sole writer actual closed composition once published; exact main/bindings, no shared source or gate edits."
+    "evidence": "Published closed #1774 c2e5bdc78675520d00165eb66a4148cbe3e83d02 tree 8217188a2870d292b9e298265180e572aa6ec9dc on main 7dcda6d4. Exact native Study and tests match Work; working-house source/stages unchanged. Own CCR only; no adoption or UI claim.",
+    "next": "Use focused exact-head native Study/Reading and stale-source checks, hand receipts to sole integration writer, retain closure/approval boundary."
   },
   "branch": "work/wick-study-ui-closed-recovery-20261212",
   "predecessor": {
@@ -33,5 +33,6 @@
       "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed native comparison, evidence and test",
       "next": "Recover and verify the exact comparison source with the typed contract on 510f812e"
     }
-  }
+  },
+  "pr": 1774
 }
