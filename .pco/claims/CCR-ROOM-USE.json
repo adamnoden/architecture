@@ -1,39 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "CCR-ROOM-USE",
-  "generation": 2,
+  "generation": 3,
   "state": "claimed",
-  "leaseId": "b1ed0bce-dfe7-42eb-9749-e52a88a2e60c",
+  "leaseId": "08258953-768e-4e88-86cb-4baa2434dabe",
   "holder": {
     "kind": "chatgpt",
-    "label": "Operation Zerg Rush Captain F"
+    "label": "Wick CCR Study compiler / ovid_stair_replay"
   },
-  "claimedAt": "2026-12-12T18:24:08.444Z",
-  "heartbeatAt": "2026-12-12T18:24:08.444Z",
-  "expiresAt": "2026-12-12T21:24:08.444Z",
+  "claimedAt": "2026-12-12T21:40:32.793Z",
+  "heartbeatAt": "2026-12-12T21:40:32.793Z",
+  "expiresAt": "2026-12-13T00:40:32.793Z",
   "checkpoint": {
-    "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed native comparison, evidence and test",
-    "next": "Recover and verify the exact comparison source with the typed contract on 510f812e"
+    "evidence": "Native Study comparison in #1751 exact 6436fed687a6857e9013994ca826f040d71ccbb7, independent five-file readback ef638504f6c9778d48bcd4b0db94d07ab5772d32; bounded Study/Reading and stale/geometry evidence guards. Recovery only; no browser or geometry acceptance.",
+    "next": "Bind archive native Study comparison and focused scope proof to the sole writer actual closed composition once published; exact main/bindings, no shared source or gate edits."
   },
-  "branch": "work/zerg-study-public-20261212",
+  "branch": "work/wick-study-ui-closed-recovery-20261212",
   "predecessor": {
-    "leaseId": "bebf35d7-84e3-4cef-bbca-452a6bac4743",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "b1ed0bce-dfe7-42eb-9749-e52a88a2e60c",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed native comparison, evidence and test",
+      "next": "Recover and verify the exact comparison source with the typed contract on 510f812e"
     }
   },
   "recoverySource": {
-    "leaseId": "bebf35d7-84e3-4cef-bbca-452a6bac4743",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "b1ed0bce-dfe7-42eb-9749-e52a88a2e60c",
+    "generation": 2,
+    "branch": "work/zerg-study-public-20261212",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed native comparison, evidence and test",
+      "next": "Recover and verify the exact comparison source with the typed contract on 510f812e"
     }
   }
 }
