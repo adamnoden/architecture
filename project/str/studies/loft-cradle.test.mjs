@@ -136,3 +136,16 @@ test('interval enclosures reject an intermediate yaw strike, a release trap and 
   fail([3330,2225,8070,3350,2235,8090])
   fail([2220,2960,9200,2230,2970,9250])
 })
+
+test('unknown low obstructions block regardless of name and missing solids cannot pass by omission',async()=>{
+  const {sweepRoute}=await import('./loft-sweeps.ts')
+  for (const id of ['foreign','guard','bay','stand sole']){
+    for (const box of [[2200,3250,7250,2250,3300,7390],[2045,4125,0,2075,4150,100]]) {
+      assert.throws(()=>sweepRoute(b,r,[{id,box}]),/leg barrier/)
+    }
+  }
+  assert.throws(()=>sweepRoute(b,r,[{id:'nan',box:[0,0,0,1,1,NaN]}]),/Invalid foreign/)
+  assert.throws(()=>sweepRoute(b,{...r,parts:r.parts.filter(p=>p.id!=='high 1')}),/inventory/)
+  assert.throws(()=>sweepRoute(b,{...r,route:{...r.route,guards:r.route.guards.slice(1)}}),/inventory/)
+  assert.throws(()=>sweepRoute(b,{...r,parts:[...r.parts.slice(0,-1),r.parts[0]]}),/inventory/)
+})

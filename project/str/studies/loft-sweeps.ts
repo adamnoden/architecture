@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { ringRoofHeightAtDistance } from '../../../compiler/reference-house/georgian/roof-surfaces.js'
-import type { fixedCradle } from './loft-cradle.js'
+import { fixedCradle } from './loft-cradle.js'
 import { loftTrial } from './raised-loft-route.js'
 
 type Basis=Parameters<typeof fixedCradle>[0]
@@ -18,9 +18,14 @@ export function routeSolids(b:Basis,r:Result) {
   const {deck,first,landing,west,east,yTurn,yNorth,stairSource:{guard,southHeader,groundCeiling}}=b
   const {y}=c,[l,h]=guard.wellX, rail=b.railProjection
   const solids:Solid[]=[]
+  const walking=new Set<Solid>()
   function add(id:string,box:Box) {
     assert.ok(box.every(Number.isFinite) && [0,1,2].every(i=>box[i]<box[i+3]),'Invalid solid '+id)
     solids.push({id,box})
+  }
+  function walked(id:string,box:Box) {
+    add(id,box)
+    walking.add(solids[solids.length-1])
   }
   for (const w of c.openings) {
     const name=w.level+'-'+w.k
@@ -41,23 +46,23 @@ export function routeSolids(b:Basis,r:Result) {
   const hx=southHeader.section.widthMm/2
   for(const [i,z] of [first,deck].entries()) {
     const bottom=i ? deck-a.loftFloor : groundCeiling
-    add('header '+i,[southHeader.a[0],c.header-hx,bottom,southHeader.b[0],c.header+hx,z])
-    add('nosings '+i,[west,y-a.setback,z-a.apron,east,y,z])
+    walked('header '+i,[southHeader.a[0],c.header-hx,bottom,southHeader.b[0],c.header+hx,z])
+    walked('nosings '+i,[west,y-a.setback,z-a.apron,east,y,z])
     const f=c.flights[i],mid=i?landing:first/2,start=i?first:0
     for(let n=0;n<b.steps-1;n++) {
       const heading=y+n*a.going, returning=yTurn-(n+1)*a.going
       const z1=start+(n+1)*f.rise,z2=mid+(n+1)*f.rise
-      add('out '+i+'/'+n,[west,heading,z1-f.waist,l,heading+a.going,z1])
-      add('back '+i+'/'+n,[h,returning,z2-f.waist,east,returning+a.going,z2])
+      walked('out '+i+'/'+n,[west,heading,z1-f.waist,l,heading+a.going,z1])
+      walked('back '+i+'/'+n,[h,returning,z2-f.waist,east,returning+a.going,z2])
     }
-    add('mid '+i,[west,yTurn,mid-f.waist,east,yNorth,mid])
+    walked('mid '+i,[west,yTurn,mid-f.waist,east,yNorth,mid])
   }
-  add('first approach',[west,3344.5,groundCeiling,east,y-a.setback,first])
+  walked('first approach',[west,3344.5,groundCeiling,east,y-a.setback,first])
   const [x,k,j,t]=s.bay,[tongueX,,,nose]=s.tongue
-  add('bay',[x,k,deck-a.loftFloor,j,t,deck])
-  add('tongue',[tongueX,t,deck-a.loftFloor,east,nose-a.setback,deck])
+  walked('bay',[x,k,deck-a.loftFloor,j,t,deck])
+  walked('tongue',[tongueX,t,deck-a.loftFloor,east,nose-a.setback,deck])
   for(const {id,box:[x,y,z,j,k,h]} of r.parts) add('stand '+id,[x,y,deck+z,j,k,deck+h])
-  return solids
+  return {solids,walking}
 }
 
 /** Axis-aligned extrema over whole intervals, not point occupancy. Motions
@@ -65,9 +70,19 @@ export function routeSolids(b:Basis,r:Result) {
  * Pitch clips and all hand, arm and centre coordinates are monotone on each
  * such leg. Split into strips to tighten the enclosure at changing levels.
  * A complete rotation disk covers each yaw, including intermediate poses. */
-export function sweepRoute(b:Basis,r:Result,extra:Solid[]=[]) {
+export function sweepRoute(b:Basis,candidate:Result,extra:Solid[]=[]) {
+  // Rebuild the named inventory from the live source and authored settings.
+  // Never trust a supplied motion closure or a part count as a substitute.
+  const r=fixedCradle(b,candidate.settings)
+  const inventory=routeSolids(b,r)
+  assert.deepEqual(routeSolids(b,candidate),inventory,'Incomplete or altered solid inventory')
+  assert.deepEqual(candidate.route.path,r.route.path,'Altered route')
+  assert.deepEqual(candidate.path,r.path,'Altered cradle path')
+  for(const {box} of extra) assert.ok(box.length===6 && box.every(Number.isFinite) &&
+    [0,1,2].every(i=>box[i]<box[i+3]),'Invalid foreign solid')
   const s=r.route,a=loftTrial,{carton:p,deck}=b
-  const solids=[...routeSolids(b,r),...extra]
+  const sole=inventory.solids.find(k=>k.id==='stand sole')!
+  const solids=[...inventory.solids,...extra]
   const roof=s.profile.roof,L=roof.shell
   const occupied=[...solids,{id:'parked carton',box:[r.route.fixture.x-p.width/2,2150-r.topBound,
     deck+fixedSupport(),r.route.fixture.x+p.width/2,2150+r.topBound,deck+fixedSupport()+p.height] as Box}]
@@ -87,7 +102,7 @@ export function sweepRoute(b:Basis,r:Result,extra:Solid[]=[]) {
     for(const o of parked ? occupied:solids) {
       const [u,v,w,m,n,d]=o.box
       const gap=max(max(u-j,x-m,v-k,y-n)-a.edgeError,max(z-d,w-h)-a.verticalError)
-      if (seating && o.id==='stand sole') {
+      if (seating && o===sole) {
         assert.ok(x>=u && j<=m && y>=v && k<=n && z>=d,'Invalid seat descent')
       } else assert.ok(gap>0,name+' intersects '+o.id+' by '+(-gap))
     }
@@ -98,7 +113,7 @@ export function sweepRoute(b:Basis,r:Result,extra:Solid[]=[]) {
   function body(name:string,x:number,y:number,j:number,k:number,z:number,h:number,parked=false) {
     test(name,[x,y,z+500,j,k,h+a.bodyHeight],parked)
     for(const o of solids) {
-      if (!/rail|guard|well|grille|frame|stop|stair-|entry-|stand/.test(o.id)) continue
+      if (inventory.walking.has(o)) continue
       const [u,v,w,m,n,d]=o.box
       assert.ok(max(max(u-j,x-m,v-k,y-n)-a.edgeError,max(z-d,w-h-a.bodyHeight)-a.verticalError)>0,
         name+' leg barrier '+o.id)
