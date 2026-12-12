@@ -6,7 +6,7 @@ The [test](../../compiler/reference-house/current-design-study-bay-slide.test.ts
 
 ## Grip and fixing
 
-The original 35 projection less 8 head gives only 27 for the 40 finger challenge. Compare two vertical single [Häfele 903.09.260 pulls, catalogue page 143](https://files.hafele.co.uk/catalogfiles/www/16a1-143.pdf) at X2730 and X2920, Z541. The drawing gives 225 centres, Ø16 section, 51 clear and M6 through fixing. The 67 total projection costs 32 more. The nominal throat allowance is 11. A 39.9 throat fails.
+The original 35 projection less 8 head gives only 27 for the 40 finger challenge. Compare two vertical single [Häfele 903.09.260 pulls, catalogue page 143](https://files.hafele.co.uk/catalogfiles/www/16a1-143.pdf) at X2730 and X2920, Z541. The drawing gives 225 centres, Ø16 section and M6 through fixing. Take 60 total projection as a trial requirement. This costs 25 more than the original pull and gives 44 clear, leaving only 4 nominal. Verify projection and the actual clear grip by measurement. A 39.9 throat fails.
 
 A 28 × 40 × 40 finger block enters sideways by 24 to contact the bar, with an 80 × 80 × 60 palm to the side. The comparison assumes a clear straight central grip and reserves the bar and both returns. Bend runout, finger closure, friction and pull capacity need evidence. The available rear space against the fixed backing can fall to 13.5 − 0.05 − 7.5 = **5.95**. A fixing needing 6 proud would fail. The drawing does not establish that the bolt or its head fits this particular 12 mm oak blank. No backing pocket is allowed.
 
