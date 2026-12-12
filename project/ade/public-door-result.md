@@ -20,4 +20,12 @@ Independent anonymous Chrome 151.0.7922.34 readback at 1440 and 390 CSS pixels o
 
 The separate live adverse check began with no draft at 5900 mm, kept 5700 mm and rejected 3000 mm because the opening would cross its host end. After rejection and reload, the 5700 mm position, kept draft, history and plan remained identical. The 14,613-byte draft has SHA-256 `a2363a0869bc144e6eb1e97c292df6fb49dbcb38f3c4fb35c47556e1d7597390`; the 85,957-byte plan SVG has SHA-256 `b60685929296dfd49b0e9dae6243c0e5ff7353836fe542547c2977aa9081d4a3`. The independent live receipt SHA-256 is `4a18afaddace34c44dc0dcf46ebd2b2e88569d016af0814d29d707ff59c5ca5c`. No cookies, external editor requests or backend were observed, and the synthetic browser context was discarded.
 
+### Door target after resize — 12 December 2026
+
+An anonymous Chromium 141.0.7390.0 check measured a 25.89 CSS px door target after resizing the open public editor from 1440 to 390 CSS px. The fresh 390 px page retained its 44 px target. The editor now observes the displayed plan size and updates the existing rectangle in place. Sizing uses the same transformed plan units and preserves keyboard focus. This affects the interaction overlay only.
+
+The new desktop resize regression failed against the previously pinned bundle. Against the new stage, Chromium measured the SVG rectangle at 50.19, 44.00 and 50.19 CSS px over 1440 → 390 → 1440. Focus stayed on the same target, Enter selected the door and the resize created no local draft. Independent Chromium replay kept the same target through 1440 → 390 → 320 → 820 → 1440 → 390 and also reviewed, resized, kept and reloaded the 5700 mm edit. The existing desktop and touch accessibility runs and 17 recovery checks passed. The recovery run recorded 76 static GETs.
+
+The [assembler](../../scripts/assemble-family-bath-pages.py) pins the new `door.html` and `door-ChBIGV3K.js` built using the existing Pages-layout stage. The CSS and candidate-plan worker retain their original digests. Require the exact-head **Family Bath staged workflow** and ordinary Pages verification before treating the fix as publicly deployed.
+
 To withdraw, review a switch change to `false` and let ordinary Pages build a fresh artifact. Read back absence of the editor and its assets and continued reader/PDF availability after deployment. This does not clear a browser draft, delete exported files, erase browser caches, or require a second route owner.

@@ -5,6 +5,7 @@ import { readGeorgianDesignSnapshot } from './current-design/georgian-source.js'
 import { compileEngineeringDocument, readStairRouteDocument } from './current-design/engineering-document.js'
 import { admitStairRouteCase, compileStairRoute, type StairRouteGeometry } from './current-design/stair-route.js'
 import { createNominalStairOccupationDefaults } from './current-design/assemblies/stair-route-occupation.js'
+import { currentSynthesisFaces } from './georgian/sectional-synthesis.js'
 
 async function fixture() {
   const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
@@ -107,6 +108,54 @@ test('loft complete-route roof replay checks current, plausible raised and delib
   assert.equal(b.evidence.architecturalAdoption,false)
   const noHole=loft(v,2000) as any;noHole.loftOption.aperture.rectanglesXYWHMm=[]
   assert.equal(compileStairRoute(noHole).loftOption!.screen,false)
+})
+
+test('the west midlanding cuts through the nominal lower sash during an inward cleaning tilt', async () => {
+  const { original } = await fixture()
+  const lower = preferred(original)
+  const trial = loft(lower, 2000) // Existing stacked stair control, no roof change here.
+  const result = compileStairRoute(trial)
+  assert.equal(result.loftOption!.screen, true)
+  assert.deepEqual(result.headroom, compileStairRoute(lower).headroom)
+  const upper = result.loftOption!.stairSection as Pick<typeof result.section, 'landing'>
+  const { xywhMm: [edgeX, southY, width, depth], zMm: landingZ } = upper.landing
+  const opening = trial.openings.find(o => o.id === 'FIRST/west-window-2')
+  assert.ok(opening?.kind === 'window' && opening.hostId === 'FIRST/outer-west')
+
+  // OAS-NOMINAL-01 (docs/reference-house/opening-interface-studies.md).
+  // Compare its fixed frame at this aperture only. Check both section faces
+  // against the stair source before applying the storey-local dimensions.
+  const frame = { backX: 360, gap: 15, face: 60 }
+  const sill = trial.levels.firstMm + 750, head = trial.levels.firstMm + 2850
+  assert.equal(opening.widthMm, 1000)
+  const faces = currentSynthesisFaces()
+  for (const [name, z] of [['sill', sill], ['head', head]] as const) {
+    const face = faces.find(f => f.id === `outer-west-FIRST-west-window-2-${name}`)
+    assert.ok(face && face.vertices.every(p => p.z === z))
+    assert.deepEqual([...new Set(face.vertices.map(p => p.y))].sort((a,b) => a-b),
+      [opening.centreMm - opening.widthMm / 2, opening.centreMm + opening.widthMm / 2])
+    assert.equal(Math.max(...face.vertices.map(p => p.x)), edgeX)
+  }
+  assert.ok(southY < opening.centreMm && opening.centreMm < southY + depth)
+
+  // Trial: tip the lower half from its seated position. At centre Y an
+  // actual line on the leaf must cross the landing, even at zero thickness.
+  const pivotZ = sill + frame.gap + frame.face
+  const leafHeight = (head + sill) / 2 - pivotZ
+  const dz = landingZ - pivotZ, reveal = edgeX - frame.backX
+  assert.deepEqual([landingZ, dz, leafHeight, reveal], [5081, 806, 975, 57.5])
+  const entryDeg = Math.atan2(reveal, dz) * 180 / Math.PI
+  assert.equal(entryDeg.toFixed(3), '4.081')
+  function penetration(degrees: number) {
+    const angle = degrees * Math.PI / 180
+    assert.ok(dz > 0 && dz < leafHeight * Math.cos(angle), 'Landing must cut the finite leaf')
+    return dz * Math.tan(angle) - reveal
+  }
+  assert.equal(penetration(0), -reveal)
+  assert.ok(penetration(4) < 0 && penetration(5) > 0)
+  assert.equal(penetration(30).toFixed(1), '407.8')
+  assert.ok(penetration(30) < width)
+  assert.throws(() => penetration(45), /finite leaf/)
 })
 
 test('empty, clear and failing declared service/structure bodies include midlanding and both arrivals',async()=>{

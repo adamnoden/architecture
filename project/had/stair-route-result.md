@@ -14,6 +14,16 @@ The trial models a bare carton's continuous path and an independent walking retu
 
 Read the archived [A1 plan and section PDF](https://github.com/adamnoden/architecture/blob/dab4570a4fcb3f0ee61264817ca733afbabf6642/project/had/studies/loft-route/loft-route.pdf), [SVG](https://github.com/adamnoden/architecture/blob/dab4570a4fcb3f0ee61264817ca733afbabf6642/project/had/studies/loft-route/loft-route.svg) and [comparison record](https://github.com/adamnoden/architecture/blob/dab4570a4fcb3f0ee61264817ca733afbabf6642/project/had/studies/loft-route/README.md). These files and the experimental replay belong to that trial; the ordinary replay below still describes the ground-to-first comparison on main.
 
+### West window at the stacked midlanding
+
+Reject an inward cleaning tilt from the seated lower sash at `FIRST/west-window-2` with this landing and frame. The window spans Y6900–7900, entirely beside the landing at Y6732.5–8167.5. Its nominal sill is at Z4200 and its head at Z6300. The landing at Z5081 cuts across the opening **881 mm above the sill**. A clear walking route under a raised roof does not resolve this junction.
+
+The [nominal opening study](../../docs/reference-house/opening-interface-studies.md) puts the back of the frame at X360, leaving 57.5 mm to the landing edge at X417.5. For this trial the lower sash pivots about the frame's inner bottom corner at Z4275, allowing 15 mm installation gap and 60 mm frame face. It reaches 975 mm to the mid-height meeting rail. At the window centre, the sash meets the landing edge at arctan(57.5 / 806) = **4.081°** from vertical. At 30° the sash still reaches 38.4 mm above the landing and crosses its surface **407.8 mm** in from the edge. Even a leaf of negligible thickness cannot make that movement. Closing the stair for cleaning would leave the physical collision.
+
+Keep the movement within the reveal for the next trial. A vertical slide avoids this particular sweep but still needs a cleaning and replacement route, independent guarding across the low opening and safe access to the fittings. No west sash mechanism is selected. The other west window at Y4600 faces the flight and needs its own check.
+
+The [stair regression](../../compiler/reference-house/current-design-stair-route.test.ts) checks the nominal opening against both section faces and takes the upper landing from the existing 25°/+2000 mm walking comparison. Only the stacked stair geometry is common to the archived 50° trial. The section test uses neither its roof clearance nor the separate occupied north-loggia bearing design.
+
 ## Ordinary replay
 
 The recovered patch was identified by Work handoff SHA-256 `d5c322b42e8c3c636d54c370dbaec1e7165f6ee71a92ff33aa76bb9026ea31e9`. Its 35 recorded payloads and 20 saved case documents were reverified. It was first reproduced on `fd28d0c56b6627352e990ebddee0397fd8c913f3` and then replayed on the compiler tree landed by `303e3adfb3400705c686c6148dfc7ad4789fbe8d`. The saved case uses the same source geometry and nominal plan identity. Rebinding with the ordinary reader changes implementation/applicability identities only.
