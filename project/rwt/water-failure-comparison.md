@@ -274,3 +274,11 @@ composition tests, 84 existing STR tests and TypeScript pass; fresh hosted
 checks and every declared lease's canonical preflight remain required before
 any joined landing. No physical evidence, design selection, real outfall or
 edition publication is renewed.
+
+## East ground: reject the direct catch-pipe and uncut chute together
+
+**12 December 2026. Retained pre-site source-model comparison, not a receiving-detail selection.** The [archived Y6900 comparison figure](https://github.com/adamnoden/architecture/blob/5963635c67b03eb09a7df5dab0ee0041b12d8f40/project/rwt/studies/receiving-known-ground-interfaces.svg) records the source model from the 11 December comparison. It is not part of the drawing gallery or a live compiler output. This entry neither adopts the proposed raised lip nor changes the existing N/E routes.
+
+At Y6900 the uncut chute bed intersects both walls of the MAT catch pipe in the direct-run model imported by HAD: X12582.720–12587.140 for the upper wall and X12696.167–12700.587 for the lower wall. The intervening interval is hollow bore, not solid pipe. This rejects the two unmodified geometries together. It does not establish the route of an installed pipe or admit a new joint. The exact Git blobs for those three source records, in that order, are `847eecc74b95fc189dab3f45e02f54cdb41c6d29`, `213e122e6c9244d82178feee836cf04ed27fef0d`, and `089f0dac2f2e89272dc2ea85a10c2208f2fd797d`.
+
+The catch outlet overlaps the main basin in plan, but its distinct receiver and separating join are unlocated. If it shares the basin at the declared fault level, the catch receiver's limit is exceeded by 50 mm; plan overlap alone does not establish a shared pool. Actual first harmful entry, local water, reliable warning, support, hydraulic performance and installed clearance remain unproved. The joined receiving detail remains unresolved.
