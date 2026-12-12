@@ -9,14 +9,14 @@
     "label": "OVID-ZERG command registration"
   },
   "claimedAt": "2026-12-12T13:40:51.189Z",
-  "heartbeatAt": "2026-12-12T13:40:51.189Z",
-  "expiresAt": "2026-12-12T14:25:51.189Z",
+  "heartbeatAt": "2026-12-12T14:07:35.668Z",
+  "expiresAt": "2026-12-12T16:07:35.668Z",
   "checkpoint": {
-    "evidence": "Issue #1757; recovered #1746 exact a630f8b77306e2dfb602cac16e97d419ac137e34 on main 63e46ce55289e60efe39a571d85df7b5b63a8855",
-    "next": "Land additive registration after independent review and exact-head CI; otherwise hand off and release"
+    "evidence": "PR #1758 exact f22a4fa34474165126bfa29291409def5212599a; independent review6313192779; normal run48981231085 publication/native passed, health/ground/finite pending",
+    "next": "Observe remaining exact-head gates, repeat fresh preflight, merge and release; otherwise explicit handoff"
   },
   "branch": "work/zerg-room-use-registration-20261212",
-  "note": "Owner-directed exceptional registry-only recovery. Absent-main claim temporarily fails automatic dispatch closed. No feature or publication acceptance.",
+  "note": "Exceptional registry-only recovery renewal against original pre-acceptance bootstrap graph #1746; main still lacks node. Temporary fail-closed dispatcher effect retained. No feature or publication admission.",
   "predecessor": {
     "leaseId": "e6cec7f4-51c3-450c-bbfb-b87c5b023d75",
     "generation": 1,
@@ -36,5 +36,6 @@
       "evidence": "Registry #1746 exact a630f8b77306e2dfb602cac16e97d419ac137e34 reconciles main7f458495; 25 control tests passed; active integration marker is started",
       "next": "Observe exact-head validation; retain staged registry and source candidate; no public product release"
     }
-  }
+  },
+  "pr": 1758
 }
