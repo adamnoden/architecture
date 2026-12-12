@@ -9,8 +9,8 @@
     "label": "rwt-visible-ground-warning-20261211"
   },
   "claimedAt": "2026-12-11T22:33:01.034Z",
-  "heartbeatAt": "2026-12-11T23:59:30.346Z",
-  "expiresAt": "2026-12-12T00:44:30.346Z",
+  "heartbeatAt": "2026-12-12T00:25:09.681Z",
+  "expiresAt": "2026-12-12T01:10:09.681Z",
   "branch": "work/rwt-visible-ground-warning-20261211",
   "predecessor": {
     "leaseId": "18557e55-8705-4116-9a3e-f3883637c72e",
@@ -36,8 +36,8 @@
   },
   "pr": 1747,
   "checkpoint": {
-    "evidence": "PR1747 exact head36c69039747ba55cbf6ee6375336d8c09d85c9ce tree79c2d9dea0fc51c6cea34c7e9bd8ca8c2fe4315f; 9focused/13source/227native/4discovery green; known-ground source clash and section independently verified",
-    "next": "Complete bounded local canonical health attempt and observe exact-head hosted checks",
-    "blocker": "Hosted jobs queued; uncut/direct catch route rejected; actual receiving join and first harmful threshold absent"
+    "evidence": "Observation/known-interface checks and independent source audit passed. Broad verification found binding-only WC stale pin; fresh STR generation95 owns minimal consumer repair and seven WC tests pass.",
+    "next": "Complete STR and RHC1 runs, reconcile manuscript-only current main, publish reviewed pin repair, observe exact-head hosted health.",
+    "blocker": "Actual first harmful entry and distinct catch receiver remain absent; publication figures need pinned Chrome; canonical local tsx CLI has Unix-pipe EPERM."
   }
 }
