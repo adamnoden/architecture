@@ -29,3 +29,21 @@ The test bounds the thin bottom edge over both tongues throughout normal withdra
 The [geometry test](../../compiler/reference-house/current-design-study-bay-slide.test.ts) uses common endpoints and affine bounds throughout each straight move. The arm check encloses 32 contiguous portions of each moving segment in panel coordinates. The nominal hand study concerns the working grip, driver and keeper strokes. It assumes the bench already set and the worker at the operation. Ingress, receiver deployment, grip changes between operations, actual posture, occupied escape, force, seals and repeated cycling remain open. Retain the original two-handler requirement for any physical investigation. A second handler and any intervention still need a location and clash check. This slide comparison gives no one-person handling permission.
 
 Replay with `node --import tsx --test compiler/reference-house/current-design-study-bay-slide.test.ts`.
+
+## Alternative · leave a deep seat in the room
+
+**Keep the temporary bench as the less intrusive finish-renewal comparison.** A single continuous seat could remove the two flush tongue joints. It would occupy the room permanently, interfere with other faces if simply extended, and still need positive restraint. No load, profile or release hardware is selected. The first support and approach above remain a separate comparison.
+
+Measure depth from the core at Y402.5. The trial face can start with its back at depth 14.55. At full 40 draw the seat must therefore reach at least 14.55 + 40 + 5 = **59.55**, or 32.55 past the finish. A toe ending flush with the 18 proud skirting has already lost contact. The ordinary compiler accepts its seated dimensions. The new check rejects it during the draw.
+
+A 3 thick plate at Z153.5 continued straight into the next two bays cuts across their seated hung faces, which begin at Z151.5. Retain the full depth behind the finish only directly under the trial face. Elsewhere start the plate 5 in front of the finish. The fixed back of the earlier rest would then intercept both neighbours on their own 10 lift and 40 draw. Place the new back 5 beyond those draws. That leaves the working blank on the wrong side of the rest at the first 40. Keep drawing another 40 without lifting.
+
+| Version | First limit |
+| --- | --- |
+| Solid back on the new rest | The right palm crosses it on initial approach. Leave a gap at hand height, retaining upper and lower cheeks. |
+| Continuous integral lip | A 40 high lip gives 2 below the lower driver envelope. At 43 it clashes. At 40 the lip still blocks direct exchange. The bed projects 89.85 permanently. |
+| Short lip starting at X2980 | The face can slide 370 east to the bounded rest with the same keeper requirement. To clear the lip towards the room instead, move 40 west after the 80 draw, then draw another 40. Only 18 west clashes at adverse width. A bed ending at the lip loses the required bearing. |
+
+The last version keeps the complete bottom edge supported to the outer station by extending the bed west and roomward. Its footprint is X2610–3400 to Y559.35, **129.85 permanent projection**. The west wing adds a third neighbouring hung release to protect. The worker stays at Y979.5 during the east transfer, moving 40 farther back on local retreat or on the final west exchange stroke. Both routes use the same pull, driver, body and arm envelopes, and reverse on the same seat. The short lip remains across the low east edge of the original bay. An intentional bypass is possible. It cannot be credited as a latch or protection against twisting.
+
+The geometry ends on the supported bed. No subsequent handoff of the old blank or introduction of a replacement has been proved. The proposed plate assumes uninterrupted bearing, a level finish, a clear overhang above the skirt and support independent of all neighbours. Its section, anchorage, access to existing stops, deflection, edge protection, permanent obstruction and anti-tip performance remain unresolved. The rear fixing and loose retainer problems persist. For service access alone the fixed control still wins.
