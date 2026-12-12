@@ -53,11 +53,11 @@ node node_modules/vite/bin/vite.js build --config project/ade/browser-editor/vit
 python project/ade/room-use-workflow-test.py --dist "$out/dist" --evidence "$out/evidence"
 ```
 
-The adverse native case shortens a Study rectangle by 10 mm while retaining its source ID. The adapter must reject it. The browser proof compares the before and proposed receipts with a fresh native run and checks drawing primitives, the unchanged Cloak, recovery, import rejection and an interrupted Keep. The scope is a separate static Chrome candidate. There is no public deployment or change to the Family Bath workflow.
+The adverse native case shortens a Study rectangle by 10 mm while retaining its source ID. The adapter must reject it. The browser proof compares the before and proposed receipts with a fresh native run and checks drawing primitives, the unchanged Cloak, recovery, import rejection and an interrupted Keep. The scope is a separate static Chrome candidate. There is no public deployment. The Family Bath app and its pre-existing proof jobs are unchanged.
 
 ## Local verification
 
-The tested source revision was `54a825e82aff05d07201fef31802d2382f0b66a8af0bab78e22e0d641b07cd56`. All three native comparisons, eight intent and draft tests, four compiler discovery checks, one inventory check and 25 focused project control checks passed. A separate review found that the [Chrome proof workflow](../../.github/workflows/ade-room-use-proof.yml) path filters cover all 912 identified source binding and input paths.
+The tested source revision was `54a825e82aff05d07201fef31802d2382f0b66a8af0bab78e22e0d641b07cd56`. All three native comparisons, eight intent and draft tests, four compiler discovery checks, one inventory check and 25 focused project control checks passed. The existing [browser editor proof workflow](../../.github/workflows/ade-browser-editor-proof.yml) adds the Study room-use Chrome job unchanged from the standalone proof and retains all previous jobs. A separate review found that the expanded workflow triggers cover all 912 identified source binding and input paths.
 
 An independent internal run in Google Chrome for Testing 151.0.7922.34 passed 18 checks. A supplemental check on the same assets brought the total to 19 by showing that a malformed import superseding a queued Keep prevented that write. Rejected Restore also preserved the exact corrupt checkpoint bytes. The four rebuilt Family Bath assets matched the existing release byte for byte. The narrow viewport run measures responsive layout in Chrome only.
 
