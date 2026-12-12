@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 6,
-  "state": "released",
-  "leaseId": "cea042cd-dab9-46e4-9a05-32cc419f7557",
+  "generation": 7,
+  "state": "claimed",
+  "leaseId": "3839b3f4-ca20-4afb-b8d4-a2fe028f8920",
   "holder": {
     "kind": "chatgpt",
-    "label": "HAD loft route continuity compiler 20261211"
+    "label": "Wick loft comparison evidence 20261212"
   },
-  "claimedAt": "2026-12-11T22:32:57.866Z",
-  "heartbeatAt": "2026-12-11T22:50:17.831Z",
-  "expiresAt": "2026-12-11T22:50:17.831Z",
-  "branch": "work/loft-route-continuity-20261211",
-  "note": "Compiler, section and plan continuous route locally proved on 50 degree candidate; completing adversarial replay, fixture and plate.",
+  "claimedAt": "2026-12-12T07:40:16.900Z",
+  "heartbeatAt": "2026-12-12T07:40:16.900Z",
+  "expiresAt": "2026-12-12T11:40:16.900Z",
+  "branch": "work/wick-had-loft-comparison-evidence-20261212",
+  "note": "Owner-directed existing stair-result note only: archive nominal first-to-loft comparison with immutable existing links; no compiler, geometry, assets, adoption or lifecycle change.",
   "predecessor": {
-    "leaseId": "4a42aa57-5b15-4729-9284-3ae8c3da7202",
-    "generation": 5,
-    "branch": "work/wick-stair-landing-yaw-research-20261210",
-    "pr": 1737,
+    "leaseId": "cea042cd-dab9-46e4-9a05-32cc419f7557",
+    "generation": 6,
+    "branch": "work/loft-route-continuity-20261211",
+    "pr": 1748,
     "checkpoint": {
-      "evidence": "Draft #1737, exact head 61d9f8d3, base 4685311b, tree 5a6c7481. Three stair cases unchanged, pinned original Working House and ordinary Study proof locally passed.",
-      "next": "Keep draft pending exact natural Validate and PLT, preceding reader Pages live and separate exact publication authorization.",
-      "blocker": "Nominal standalone object-only plan comparison; no physical operation, carried height, loft or design acceptance."
+      "evidence": "Draft #1748 exact head dab4570a4fcb3f0ee61264817ca733afbabf6642. Scoped TypeScript, ordinary candidate/alternate/adverse CLI, independent replay and deterministic A1 vector/PDF passed; firm pre-site recommendation recorded.",
+      "next": "Coordinate owning-lease refresh of dependent working-house, plant, rainwater and Study receipts. Re-run exact-head CI and canonical publication preflight before merge.",
+      "blocker": "Prior exact hosted proof rejects stale engineering implementation binding and working-house publication receipt. See PR receipt-refresh handoff and latest exact-head checks."
     }
   },
   "recoverySource": {
-    "leaseId": "4a42aa57-5b15-4729-9284-3ae8c3da7202",
-    "generation": 5,
-    "branch": "work/wick-stair-landing-yaw-research-20261210",
-    "pr": 1737,
+    "leaseId": "cea042cd-dab9-46e4-9a05-32cc419f7557",
+    "generation": 6,
+    "branch": "work/loft-route-continuity-20261211",
+    "pr": 1748,
     "checkpoint": {
-      "evidence": "Draft #1737, exact head 61d9f8d3, base 4685311b, tree 5a6c7481. Three stair cases unchanged, pinned original Working House and ordinary Study proof locally passed.",
-      "next": "Keep draft pending exact natural Validate and PLT, preceding reader Pages live and separate exact publication authorization.",
-      "blocker": "Nominal standalone object-only plan comparison; no physical operation, carried height, loft or design acceptance."
+      "evidence": "Draft #1748 exact head dab4570a4fcb3f0ee61264817ca733afbabf6642. Scoped TypeScript, ordinary candidate/alternate/adverse CLI, independent replay and deterministic A1 vector/PDF passed; firm pre-site recommendation recorded.",
+      "next": "Coordinate owning-lease refresh of dependent working-house, plant, rainwater and Study receipts. Re-run exact-head CI and canonical publication preflight before merge.",
+      "blocker": "Prior exact hosted proof rejects stale engineering implementation binding and working-house publication receipt. See PR receipt-refresh handoff and latest exact-head checks."
     }
-  },
-  "pr": 1748,
-  "checkpoint": {
-    "evidence": "Draft #1748 exact head dab4570a4fcb3f0ee61264817ca733afbabf6642. Scoped TypeScript, ordinary candidate/alternate/adverse CLI, independent replay and deterministic A1 vector/PDF passed; firm pre-site recommendation recorded.",
-    "next": "Coordinate owning-lease refresh of dependent working-house, plant, rainwater and Study receipts. Re-run exact-head CI and canonical publication preflight before merge.",
-    "blocker": "Prior exact hosted proof rejects stale engineering implementation binding and working-house publication receipt. See PR receipt-refresh handoff and latest exact-head checks."
-  },
-  "releasedAt": "2026-12-11T22:50:17.831Z",
-  "releaseReason": "handoff"
+  }
 }
