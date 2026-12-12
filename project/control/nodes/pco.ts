@@ -2,6 +2,20 @@ import { defineNodes } from '../types.js'
 
 export const pcoNodes = defineNodes([
   {
+    id: 'PCO-ROOM-USE', owners: ['PCO'],
+    title: 'Register the five owner-directed room-use editing lanes',
+    dependencies: [], lifecycle: 'complete',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed exceptional registry-only bootstrap recorded in PR #1746; no feature, deployment or design acceptance.' },
+    closeoutEvidence: ['project/pco/room-use-registration.md']
+  },
+  {
+    id: 'PCO-CI-WAIT', owners: ['PCO'],
+    title: 'Reduce measured CI execution time without reducing proof',
+    dependencies: ['PCO-OPERATIONS'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed bounded maintenance; requires normal admission and a fresh canonical lease before activation.' },
+    closeoutEvidence: ['project/pco/ci-wait-result.md']
+  },
+  {
     id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
     title: 'Register the two bounded ordinary release-surface packets',
     dependencies: [], lifecycle: 'complete',
