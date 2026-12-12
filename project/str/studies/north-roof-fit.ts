@@ -193,7 +193,16 @@ export async function deriveNorthRoofFit() {
   const [ordinary,long] = intake.basket.cases
   const extraHead = wallHead(taller,7880)
   const pairedShort = intake.inlet.cases.find((v: {length:number}) => v.length === 200).pairedEdgeHighAndShort
+  const raisedSuccessor = (lift:number) => {
+    assert.ok(Number.isFinite(lift) && lift>=1250)
+    const profile=trial(50,lift)
+    return {profile,head:wallHead(profile,7855+lift-1250)}
+  }
   return {
+    raisedSuccessor,
+    stairSource: { windows:had.openings, grille:had.lowCillWindowGuard, guard:had.stairGuard,
+      void:had.void, facts:r.settings.stairConstruction, groundCeiling:r.settings.groundCeilingMm,
+      axes:r.geometry.stair.bearingAxesYMm, southHeader:r.beams.find(b=>b.id==='stair-upper-header')! },
     source: { house: source.blob, water: current.blob, gutter: receiverBlob, event: intake.sourceBlobs[eventPath], floorCase: r.source.caseDigest },
     cases, seat, sole, normal, rise, low, high, stockZ, minX, maxX, alternateHeads, extraHead,
     originalRidge: r.vertical.ridgeMm, noseMargins: offsets.map(nose),
