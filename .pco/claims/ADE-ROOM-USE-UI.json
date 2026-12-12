@@ -1,23 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "2fadcb33-baef-4d1c-9eaf-aaede5b30933",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "3401d8ab-a4a8-4526-a704-a095f987f6e4",
   "holder": {
     "kind": "chatgpt",
-    "label": "room-use-browser-ux"
+    "label": "Zerg Editor UI"
   },
-  "claimedAt": "2026-12-11T22:47:21.064Z",
-  "heartbeatAt": "2026-12-12T00:43:44.321Z",
-  "expiresAt": "2026-12-12T00:43:44.321Z",
-  "branch": "work/ade-room-use-20261211",
-  "note": "Explicit owner-assigned worker, exceptional additive bootstrap against exact registry PR #1746 graph. PCO-ROOM-USE already holds dispatcher fail-closed until registration lands. Scoped feature draft only, no merge/deployment. Each worker owns separate files and lease. Source main bed78169f6e509ba472f02a313d95fafaf35047e.",
-  "pr": 1751,
-  "checkpoint": {
-    "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-    "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+  "claimedAt": "2026-12-12T18:23:56.094Z",
+  "heartbeatAt": "2026-12-12T18:23:56.094Z",
+  "expiresAt": "2026-12-12T21:23:56.094Z",
+  "branch": "work/zerg-study-public-20261212",
+  "predecessor": {
+    "leaseId": "2fadcb33-baef-4d1c-9eaf-aaede5b30933",
+    "generation": 1,
+    "branch": "work/ade-room-use-20261211",
+    "pr": 1751,
+    "checkpoint": {
+      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
+      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+    }
   },
-  "releasedAt": "2026-12-12T00:43:44.321Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "2fadcb33-baef-4d1c-9eaf-aaede5b30933",
+    "generation": 1,
+    "branch": "work/ade-room-use-20261211",
+    "pr": 1751,
+    "checkpoint": {
+      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
+      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+    }
+  }
 }
