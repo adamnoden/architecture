@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 7,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3839b3f4-ca20-4afb-b8d4-a2fe028f8920",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick loft comparison evidence 20261212"
   },
   "claimedAt": "2026-12-12T07:40:16.900Z",
-  "heartbeatAt": "2026-12-12T07:42:24.432Z",
-  "expiresAt": "2026-12-12T11:42:24.432Z",
+  "heartbeatAt": "2026-12-12T09:07:37.087Z",
+  "expiresAt": "2026-12-12T09:07:37.087Z",
   "branch": "work/wick-had-loft-comparison-evidence-20261212",
   "note": "Owner-directed existing stair-result note only: archive nominal first-to-loft comparison with immutable existing links; no compiler, geometry, assets, adoption or lifecycle change.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Draft #1756 exact c26b706fb5ff7e16841422f7badf3a65b8e77e7f/tree 88ff0a86d22586369fee39edd6f8f24c1e5fbb96 on base 2fff5f49692bb2bf0831d60c1582ceb9fd2abd13; sole existing stair result note. Actual archived PDF/SVG/README exact; patch applied and inverted.",
     "next": "Observe natural exact Validate and wait for separate root readiness direction after previous public continuity; otherwise same-owner normal handoff before expiry.",
     "blocker": "No selected or installed stair, roof or loft, structural/guard/window/service/escape/carrying acceptance. Earlier #1748 compiler and shared rebind are separate."
-  }
+  },
+  "releasedAt": "2026-12-12T09:07:37.087Z",
+  "releaseReason": "handoff"
 }
