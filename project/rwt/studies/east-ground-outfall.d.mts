@@ -24,6 +24,8 @@ interface EastGroundLane {
   readonly requiredHead: number
 }
 
+export function lane(flow: number, b: number, bed: number, endBed: number, tail: number, length: number): EastGroundLane
+
 export function eastGroundReceiving(reference: EastGroundReceivingReference, assignedFlowsLps: readonly number[], tail: number): {
   readonly start: number
   readonly end: number

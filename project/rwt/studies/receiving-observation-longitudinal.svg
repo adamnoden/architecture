@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="212mm" viewBox="0 0 240 212" role="img" aria-labelledby="title desc" data-view-id="rwt-observation-failure-longitudinal" data-source-id="RWT-EAST-GROUND-OBSERVATION" data-scale-denominator="25">
+<title id="title">East ground blocked-outlet failure section</title>
+<desc id="desc">Source basin heads, actual high-crest control, existing mouth boundary and explicitly new exposed continuation. Local target water and first harmful opening remain unknown.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="10" y="9" class="text-label" text-anchor="start" data-entity="title">Failure longitudinal section: high lane Y6425</text>
+<text x="10" y="16" class="text-note" text-anchor="start" data-entity="scope">1:25 · mm · Z0 occupied floor · basin head and downstream boundary are separate</text>
+<line x1="22" y1="54" x2="102" y2="54" class="line-primary" data-entity="basin-bed"/>
+<line x1="102" y1="54" x2="102" y2="40" class="line-primary" data-entity="high-crest-face"/>
+<line x1="99.6" y1="40" x2="104.4" y2="40" class="line-primary" data-entity="crest-control"/>
+<line x1="102" y1="54" x2="162" y2="57" class="line-secondary dash-provisional" data-entity="existing-developed-apron"/>
+<line x1="102" y1="44" x2="194" y2="48.6" class="line-primary" data-entity="new-high-channel-1"/>
+<line x1="194" y1="48.6" x2="194" y2="54.6" class="line-primary" data-entity="new-high-channel-2"/>
+<line x1="194" y1="54.6" x2="218" y2="57" class="line-primary" data-entity="new-high-channel-3"/>
+<line x1="102" y1="40" x2="102" y2="44" class="line-primary" data-entity="new-high-channel-drop"/>
+<line x1="162" y1="61" x2="162" y2="28" class="line-primary dash-datum" data-entity="mouth-boundary"/>
+<line x1="158.8" y1="52" x2="165.2" y2="52" class="line-primary dash-datum" data-entity="mouth-water-only"/>
+<line x1="218" y1="61" x2="218" y2="28" class="line-secondary dash-datum" data-entity="new-settled-boundary"/>
+<line x1="214.8" y1="52" x2="221.2" y2="52" class="line-primary dash-datum" data-entity="new-settled-water-only"/>
+<line x1="28" y1="38.491" x2="102" y2="38.491" class="line-primary" data-entity="blocked-0"/>
+<line x1="28" y1="50.969" x2="62" y2="50.969" class="line-secondary" data-entity="ordinary-full-0"/>
+<line x1="64" y1="50.415" x2="102" y2="50.415" class="line-secondary" data-entity="ordinary-half-0"/>
+<text x="20" y="77" class="text-note" text-anchor="start" data-entity="blocked-0-label">3.60375 L/s: SOURCE low blocked, half high crest; basin Z-1262.29 only</text>
+<text x="20" y="96" class="text-note" text-anchor="start" data-entity="normal-0-label">3.60375 L/s: ordinary low full/half basin Z-1574.22 / -1560.38</text>
+<line x1="28" y1="38.296" x2="102" y2="38.296" class="line-primary dash-provisional" data-entity="blocked-1"/>
+<line x1="28" y1="50.867" x2="62" y2="50.867" class="line-secondary dash-provisional" data-entity="ordinary-full-1"/>
+<line x1="64" y1="49.966" x2="102" y2="49.966" class="line-secondary dash-provisional" data-entity="ordinary-half-1"/>
+<text x="20" y="84" class="text-note" text-anchor="start" data-entity="blocked-1-label">4.43895 L/s: SOURCE low blocked, half high crest; basin Z-1257.41 only</text>
+<text x="20" y="103" class="text-note" text-anchor="start" data-entity="normal-1-label">4.43895 L/s: ordinary low full/half basin Z-1571.67 / -1549.16</text>
+<line x1="191.2" y1="48.6" x2="196.8" y2="48.6" class="line-cut" data-entity="wet-witness"/>
+<text x="10" y="116" class="text-note" text-anchor="start" data-entity="crest-label">Basin bed -1650; high crest -1300; only 1100 wide (550 adverse)</text>
+<text x="10" y="123" class="text-note" text-anchor="start" data-entity="mouth-label">X16000: bed -1725; boundary water &lt;= -1600. No mouth water copied to X16800.</text>
+<text x="10" y="130" class="text-note" text-anchor="start" data-entity="profile-label">NEW profile (14500, -1400) &gt; (16800, -1515) &gt; (16800, -1665) &gt; (17400, -1725); target Z-1515</text>
+<text x="10" y="137" class="text-note" text-anchor="start" data-entity="target-stage-unknown">Local blocked water stage and first visible wet depth at target: UNKNOWN.</text>
+<text x="10" y="202" class="text-note" text-anchor="start" data-entity="target-strip-label">Whole target lip (16800, 6125, -1515) to (16800, 6725, -1515); wet flow position and visual detection remain unqualified.</text>
+<text x="10" y="144" class="text-note" text-anchor="start" data-entity="harm-unknown">Lowest vulnerable opening on this ground event: UNKNOWN ID / XYZ / tolerance.</text>
+<text x="10" y="151" class="text-note" text-anchor="start" data-entity="physical-hold">Source heads do not qualify NEW high channel; nappe, jump, splash, loss and local water remain held.</text>
+<text x="10" y="158" class="text-note" text-anchor="start" data-entity="new-boundary-label">NEW separate settled boundary X17400: bed -1725, water &lt;= -1600.</text>
+<text x="10" y="166" class="text-note" text-anchor="start" data-entity="new-endpoint-screen-0">ARITHMETIC SCREEN 3.60375 L/s, 600 clear: head -1341.21, margin 36.21; profile NOT qualified.</text>
+<text x="10" y="173" class="text-note" text-anchor="start" data-entity="new-endpoint-screen-1">ARITHMETIC SCREEN 4.43895 L/s, 600 clear: head -1335.90, margin 30.90; profile NOT qualified.</text>
+<text x="10" y="180" class="text-note" text-anchor="start" data-entity="new-endpoint-screen-2">ARITHMETIC SCREEN 3.60375 L/s, 300 clear: head -1318.79, margin 13.79; profile NOT qualified.</text>
+<text x="10" y="187" class="text-note" text-anchor="start" data-entity="new-endpoint-screen-3">ARITHMETIC SCREEN 4.43895 L/s, 300 clear: head -1310.13, margin 5.13; profile NOT qualified.</text>
+<text x="10" y="69" class="text-note" text-anchor="start" data-entity="profile-key">Dashed lower bed: SOURCE apron. Solid upper bed: NEW raised high channel; local water uncomputed.</text>
+<text x="22" y="61" class="text-note" text-anchor="start" data-entity="basin-x">X12500</text>
+<text x="102" y="61" class="text-note" text-anchor="start" data-entity="crest-x">X14500</text>
+<text x="162" y="61" class="text-note" text-anchor="start" data-entity="mouth-x">X16000</text>
+<text x="194" y="61" class="text-note" text-anchor="start" data-entity="target-x">X16800</text>
+<text x="218" y="61" class="text-note" text-anchor="start" data-entity="end-x">X17400</text>
+</svg>

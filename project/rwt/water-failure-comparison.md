@@ -1,5 +1,7 @@
 # Water failure: keep two destinations, reject the completed-route claim
 
+The [11 December east-ground observation comparison](receiving-observation-comparison.md) develops the receiving detail from the ground outlet: an explicitly authored raised lip, upper approach, dimensioned failure section and ordinary compiler replays. It preserves the unknown actual first harmful entry and does not promote the earlier completed-route claim.
+
 **6 December 2026. Bounded pre-site comparison, not a selected roof assembly or construction release.** Baseline main `fd28d0c56b6627352e990ebddee0397fd8c913f3`. Owner-directed scope and exceptional successor registration are recorded in [#1674](https://github.com/adamnoden/architecture/issues/1674). The court, roof candidates and nominal drawing family remain separate sources.
 
 **Decision: KEEP the permanent west receiver and separate N/E destinations as the preferred court arrangement. REJECT a single north surface as its failure-resilient replacement. REJECT the claim that the current repository establishes a continuous safe roof-to-disposal route.** The smallest useful change is to make the already-developed E receiving section an explicit saved comparison, with its actual two mouths and retaining levels, and withhold the wider result when they or their evidence are missing. Adding another pipe into the north basin does not resolve the failure.

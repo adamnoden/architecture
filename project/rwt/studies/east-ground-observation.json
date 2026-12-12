@@ -1,0 +1,1025 @@
+{
+  "identity": "RWT-EAST-GROUND-OBSERVATION-COMPARISON-2026-12-11",
+  "revision": 3,
+  "authority": "Authored pre-site receiving comparison. Does not adopt the occupied HAD detail or qualify hydraulics, guards, supports, first harm or site disposal.",
+  "units": "mm",
+  "datum": "Occupied HAD house ground finished floor Z0; X east, Y north, Z up",
+  "sources": [
+    {
+      "path": "project/had/studies/water-replan.json",
+      "blob": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+      "owns": "Occupied deck, closed-cover approach, operator radius and service movements"
+    },
+    {
+      "path": "project/rwt/studies/east-ground-outfall.mjs",
+      "blob": "85fc0521a066d24570806238407189edbbacb8df",
+      "owns": "Developed two-mouth receiver, return landing, staff stair and separate goods movement"
+    },
+    {
+      "path": "project/rwt/studies/selected-receiving-interface.json",
+      "blob": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
+      "owns": "Receiver boundary, source event limits, unknown qualified first harm"
+    }
+  ],
+  "section": {
+    "id": "RWT-EAST-OBS-X16800",
+    "axis": "X",
+    "coordinate": 16800
+  },
+  "current": {
+    "id": "current",
+    "continuationProfile": null,
+    "guardSolids": null,
+    "observer": null,
+    "firstHarm": null,
+    "result": "Withhold observation: X16000 mouths are beneath deck; the X16800 apron grade, guard, dry observation position and first harmful threshold are not authored in the retained source."
+  },
+  "candidate": {
+    "id": "raised-observed-overfall",
+    "choice": "Prefer the visible clear interior/lip face of a 600 mm southern high throat and forward overfall. Guaranteed all-flow signal remains unproved.",
+    "continuationProfile": {
+      "id": "E-HIGH-RAISED-WITNESS-CHANNEL",
+      "xZMouth": [
+        16000,
+        -1475
+      ],
+      "xZEnd": [
+        17400,
+        -1725
+      ],
+      "clearY": [
+        6125,
+        6725
+      ],
+      "authored": true,
+      "role": "Raised high route: bed14500/-1400, 1:20 to lip16800/-1515, then150 mm free drop and protected1:10 apron to17400/-1725. X16000 is-1475; low lane unchanged. Actual profile hydraulics remain unqualified.",
+      "xZPoints": [
+        [
+          14500,
+          -1400
+        ],
+        [
+          16800,
+          -1515
+        ],
+        [
+          16800,
+          -1665
+        ],
+        [
+          17400,
+          -1725
+        ]
+      ],
+      "normalTargetWaterMaximum": -1600,
+      "normalTargetWaterAllowanceMm": 5,
+      "bedLevelToleranceMm": 5
+    },
+    "target": {
+      "id": "E-HIGH-OVERFALL-CLEAR-INTERIOR",
+      "xy": [
+        16800,
+        6425
+      ],
+      "bedFrom": "E-HIGH-RAISED-WITNESS-CHANNEL",
+      "minimumVisibleWetDepth": null,
+      "normalRole": "Lip is85 mm above required local normalwater-1600,75 mm after two5 mm allowances. Signal is flowing high discharge, not binarywet/dry. Rain/splash/dirtysurface discrimination remains unqualified.",
+      "blockedRole": "1100 approach narrows to southern600 throat. Full clear lip/interior is optical target. Side release over50 mm projection, arrivaltime, depth and minimumvisibleflow remain unproved; no guaranteed all-flowwarning.",
+      "crossSectionClearY": [
+        6125,
+        6725
+      ],
+      "profileSide": "upstream"
+    },
+    "observer": {
+      "id": "E-OBS-UPPER-LANDING",
+      "feet": [
+        16935,
+        7725,
+        0
+      ],
+      "bodyRadius": 300,
+      "bodyHeight": 1800,
+      "bodyTolerance": 5,
+      "eyeHeight": 1500,
+      "eyeHeightTolerance": 50,
+      "eyeXYTolerance": 25,
+      "scope": "Standing comparison envelope only; no universal eye height, seated access, low-ground dryness or safe active-maintenance observation is claimed."
+    },
+    "approach": {
+      "id": "E-OBS-CLOSED-UPPER-APPROACH",
+      "points": [
+        [
+          13100,
+          7800,
+          0
+        ],
+        [
+          13100,
+          7775,
+          0
+        ],
+        [
+          15775,
+          7775,
+          0
+        ],
+        [
+          16500,
+          7775,
+          0
+        ],
+        [
+          16935,
+          7725,
+          0
+        ]
+      ],
+      "radiusFrom": "E-OBS-UPPER-LANDING",
+      "floorPatches": [
+        {
+          "id": "HAD-OUTBOARD-DECK",
+          "min": [
+            12000,
+            6000,
+            -180
+          ],
+          "max": [
+            16200,
+            10800,
+            0
+          ],
+          "origin": "water-replan.renewal.servicePlatformRegions[1] and upperDeck"
+        },
+        {
+          "id": "RWT-RETURN-LANDING",
+          "min": [
+            16200,
+            7325,
+            -180
+          ],
+          "max": [
+            17400,
+            9400,
+            0
+          ],
+          "origin": "Developed eastGround crew deckEnd/topLanding/upperLandingY, thickness carried as an explicit comparison input"
+        }
+      ],
+      "state": "All rated walking covers closed, E assembled, temporary rack and cartridge staging absent, no suspended or moving service load. The upstream source approach remains separate; this bounded check begins at the source release station.",
+      "maintenanceObservationPermitted": false,
+      "groundApproachCredited": false
+    },
+    "guard": {
+      "id": "E-OBS-SOUTH-GUARD",
+      "planeY": 7325,
+      "extentX": [
+        16200,
+        17400
+      ],
+      "thickness": 20,
+      "toeZ": [
+        0,
+        100
+      ],
+      "topRailZ": [
+        1075,
+        1125
+      ],
+      "verticalBarSection": 16,
+      "verticalBarCentresX": [
+        16215,
+        16305,
+        16395,
+        16485,
+        16575,
+        16665,
+        16755,
+        16840,
+        16946,
+        17025,
+        17115,
+        17205,
+        17295,
+        17385
+      ],
+      "verticalBarZ": [
+        100,
+        1075
+      ],
+      "solidTolerance": 5,
+      "intermediateHorizontalRails": [],
+      "reason": "Bars move toX16840/16946:90 nominalclear X16848..16938,80clear after opposing5 mm uncertainty X16853..16933. Full eye/lipfan retains about9 mm lateralclearance. No transparentguard or physicalqualification assumed."
+    },
+    "supportReservations": {
+      "id": "E-OBS-PORTAL-RESERVATIONS",
+      "authored": true,
+      "beamCentresX": [
+        16200,
+        17400
+      ],
+      "beamWidthX": 100,
+      "beamY": [
+        5850,
+        9400
+      ],
+      "beamZ": [
+        -180,
+        -80
+      ],
+      "pierCentresXY": [
+        [
+          16200,
+          5900
+        ],
+        [
+          16200,
+          9350
+        ],
+        [
+          17400,
+          5900
+        ],
+        [
+          17400,
+          9350
+        ]
+      ],
+      "pierPlanSize": [
+        100,
+        100
+      ],
+      "pierZ": [
+        -2100,
+        -180
+      ],
+      "foundationBounds": null,
+      "role": "Two simply supported north-south beam reservations with piers outside the wet continuation. Landing spans between beam lines. This is an explicit spatial/load-path comparison, not a member selection or foundation rating.",
+      "hold": "STR must supply actual beam/pier/base/footing and guard reactions, complete foundation volumes and bearing/movement. North pier face Y9400 is 50 mm south of goods territory Y9450; a larger footing or fixing may invalidate service clearance. No 100-square post is treated as its footing."
+    },
+    "serviceExclusions": [
+      {
+        "id": "E-GOODS-LIFT-SWEPT",
+        "min": [
+          16200,
+          9450,
+          -1800
+        ],
+        "max": [
+          19200,
+          10950,
+          3000
+        ],
+        "origin": "Developed crew.cargoLift, groundZ; height3000 is an authored conservative reserved sweep, not rated lift data"
+      },
+      {
+        "id": "E-CARTRIDGE-STAGE",
+        "min": [
+          15300,
+          8200,
+          0
+        ],
+        "max": [
+          16100,
+          9000,
+          3000
+        ],
+        "origin": "Selected receiving interface maintenance.stage; height3000 is an authored reserved envelope"
+      },
+      {
+        "id": "E-HOIST-SWEPT",
+        "min": [
+          12250,
+          6400,
+          0
+        ],
+        "max": [
+          14950,
+          7400,
+          3000
+        ],
+        "origin": "water-replan.renewal.hoistWorkingBox"
+      }
+    ],
+    "firstHarm": null,
+    "holds": [
+      "Fullclear lip/interior opticaltest does notprove everypossible highdischarge isvisible. Verifyminimumdetectableflow and ordinary rain/splashdiscrimination in exactbuilt/wetgeometry.",
+      "600-to-300adverse throat changesendpointmargin; withdrawprevious550-width result. Contraction,siderelease,freedrop and profilecapacity needrequalification.",
+      "Local normal target water must remain at or below -1600 in the represented ordinary event. This is a new pre-site boundary requirement; actual local water and normal visual discrimination are unknown.",
+      "The final steep reach, transition, jump, splash and complete raised-channel capacity need the same event/profile hydraulic demonstration; conditional endpoint arithmetic alone is insufficient.",
+      "No sourced lowest vulnerable opening/invert with stable ID, XYZ and tolerance; qualified first-harm comparison is unknown.",
+      "No local blocked-event water stage, route wetting time or measured visibility threshold at X16800. A clear geometric ray alone does not prove a warning before harm.",
+      "No complete installed guard/support/foundation acceptance or physical flow/splash/erosion qualification.",
+      "No real-site continuing terrain, tailwater, independent N/E disposal or safe low-ground approach is admitted."
+    ],
+    "endpointEnergyComparison": {
+      "method": "Conditional endpoint arithmetic screen using existing lane(): 600 clear throat and adverse 300 remaining width, bed -1400, end bed -1725, tail -1600, length 2900.",
+      "role": "Conditional endpoint arithmetic screen only. Actual profile contraction, projected lip, free drop, side release, jump, air and splash lie outside the screen loss budget; its head is not a necessary head or capacity result for this profile. The approximately 198-204 mm dissipation shortfall against the settled boundary remains an explicit hydraulic hold.",
+      "adverseCrestZ": -1305,
+      "inputs": {
+        "flowLps": [
+          3.60375,
+          4.43895
+        ],
+        "clearWidth": 300,
+        "bedZ": -1400,
+        "endBedZ": -1725,
+        "tailZ": -1600,
+        "length": 2900,
+        "comparisonWidths": [
+          600,
+          300
+        ]
+      }
+    },
+    "settledBoundary": {
+      "id": "E-HIGH-SETTLED-BOUNDARY",
+      "planeX": 17400,
+      "clearY": [
+        6125,
+        6725
+      ],
+      "bedZ": -1725,
+      "maximumWaterZ": -1600,
+      "role": "New conditional high-channel endpoint. Separate from the unchanged ordinary low-port boundary X16000. The native endpoint comparison is only applicable with this new settled end condition; it does not model the profile transition or earn actual installed hydraulics."
+    },
+    "wetCorridorReservation": {
+      "id": "east-wet-corridor-reservation",
+      "min": [
+        16000,
+        6100,
+        -2100
+      ],
+      "max": [
+        17400,
+        7700,
+        -1250
+      ],
+      "role": "Conservative reserved spatial envelope under the stated basin fault demand; not an actual local water stage."
+    },
+    "additionalSolids": [
+      {
+        "id": "E-HIGH-SOUTH-RETAINING-WALL",
+        "min": [
+          14500,
+          6100,
+          -1800
+        ],
+        "max": [
+          16750,
+          6125,
+          -1175
+        ]
+      },
+      {
+        "id": "E-HIGH-NORTH-OUTER-WALL",
+        "min": [
+          14500,
+          7225,
+          -1800
+        ],
+        "max": [
+          16650,
+          7250,
+          -1175
+        ]
+      },
+      {
+        "id": "E-HIGH-THROAT-NORTH-RETURN",
+        "min": [
+          16625,
+          6725,
+          -1800
+        ],
+        "max": [
+          16650,
+          7250,
+          -1175
+        ]
+      },
+      {
+        "id": "E-HIGH-THROAT-NORTH-WALL",
+        "min": [
+          16625,
+          6725,
+          -1800
+        ],
+        "max": [
+          16750,
+          6750,
+          -1175
+        ]
+      }
+    ],
+    "throatAndLip": {
+      "id": "E-HIGH-600-THROAT-AND-PROJECTED-LIP",
+      "clearY": [
+        6125,
+        6725
+      ],
+      "throatX": [
+        16650,
+        16750
+      ],
+      "wallTipX": 16750,
+      "lipX": 16800,
+      "nominalLipProjection": 50,
+      "solidTolerance": 5,
+      "lipProjectionX": [
+        16750,
+        16800
+      ],
+      "dropZAtLip": [
+        -1515,
+        -1665
+      ],
+      "role": "Northern transverse return directs approach into southern throat. Both sidewalls stop 50 mm before projected lip. Lip floor is the visible target surface. Untopped projection has no confinement guarantee; side release, flow concentration and all-flow signal require full-profile wet demonstration."
+    }
+  },
+  "rejectedComparisons": [
+    {
+      "id": "exposed-guarded-apron",
+      "choice": "Rejected as a blockage indicator. The depressed exposed apron has a clear geometric view but its target bed is below allowed receiving water; normal tailwater can wet it without blockage.",
+      "continuationProfile": {
+        "id": "E-HIGH-APRON-EXPOSED",
+        "xZMouth": [
+          16000,
+          -1725
+        ],
+        "xZEnd": [
+          17400,
+          -1795
+        ],
+        "clearY": [
+          6125,
+          7225
+        ],
+        "authored": true,
+        "role": "New 1:20 lined continuation of the developed apron, not an existing surveyed grade or a copied mouth water level.",
+        "xZPoints": [
+          [
+            16000,
+            -1725
+          ],
+          [
+            17400,
+            -1795
+          ]
+        ]
+      },
+      "target": {
+        "id": "E-HIGH-APRON-WET-WITNESS",
+        "xy": [
+          16800,
+          6675
+        ],
+        "bedFrom": "E-HIGH-APRON-EXPOSED",
+        "minimumVisibleWetDepth": null,
+        "normalRole": "Normal dryness is unproved and cannot be credited: target bed -1765 is 165 below the allowed mouth tailwater -1600; communicated water can hide the state change.",
+        "blockedRole": "Water crossing the high crest reaches this distinct exposed route. No steady depth, travel time or detectability threshold is supplied by the X16000 boundary model.",
+        "normalTargetWaterMaximum": null
+      },
+      "observer": {
+        "id": "E-OBS-UPPER-LANDING",
+        "feet": [
+          16800,
+          7725,
+          0
+        ],
+        "bodyRadius": 300,
+        "bodyHeight": 1800,
+        "bodyTolerance": 5,
+        "eyeHeight": 1500,
+        "eyeHeightTolerance": 50,
+        "eyeXYTolerance": 25,
+        "scope": "Standing comparison envelope only; no universal eye height, seated access, low-ground dryness or safe active-maintenance observation is claimed."
+      },
+      "approach": {
+        "id": "E-OBS-CLOSED-UPPER-APPROACH",
+        "points": [
+          [
+            13100,
+            7800,
+            0
+          ],
+          [
+            13100,
+            7775,
+            0
+          ],
+          [
+            15775,
+            7775,
+            0
+          ],
+          [
+            16500,
+            7775,
+            0
+          ],
+          [
+            16800,
+            7725,
+            0
+          ]
+        ],
+        "radiusFrom": "E-OBS-UPPER-LANDING",
+        "floorPatches": [
+          {
+            "id": "HAD-OUTBOARD-DECK",
+            "min": [
+              12000,
+              6000,
+              -180
+            ],
+            "max": [
+              16200,
+              10800,
+              0
+            ],
+            "origin": "water-replan.renewal.servicePlatformRegions[1] and upperDeck"
+          },
+          {
+            "id": "RWT-RETURN-LANDING",
+            "min": [
+              16200,
+              7325,
+              -180
+            ],
+            "max": [
+              17400,
+              9400,
+              0
+            ],
+            "origin": "Developed eastGround crew deckEnd/topLanding/upperLandingY, thickness carried as an explicit comparison input"
+          }
+        ],
+        "state": "All rated walking covers closed, E assembled, temporary rack and cartridge staging absent, no suspended or moving service load. The upstream source approach remains separate; this bounded check begins at the source release station.",
+        "maintenanceObservationPermitted": false,
+        "groundApproachCredited": false
+      },
+      "guard": {
+        "id": "E-OBS-SOUTH-GUARD",
+        "planeY": 7325,
+        "extentX": [
+          16200,
+          17400
+        ],
+        "thickness": 20,
+        "toeZ": [
+          0,
+          100
+        ],
+        "topRailZ": [
+          1075,
+          1125
+        ],
+        "verticalBarSection": 16,
+        "verticalBarCentresX": [
+          16215,
+          16305,
+          16395,
+          16485,
+          16575,
+          16665,
+          16755,
+          16845,
+          16935,
+          17025,
+          17115,
+          17205,
+          17295,
+          17385
+        ],
+        "verticalBarZ": [
+          100,
+          1075
+        ],
+        "solidTolerance": 5,
+        "intermediateHorizontalRails": [],
+        "reason": "The central 74 mm clear infill gap is deliberately aligned to X16800. Open infill preserves a finite sight corridor; opaque infill, a middle rail or a relocated bar invalidates it. Guard strength, climbability and installed performance are separate qualification duties."
+      },
+      "supportReservations": {
+        "id": "E-OBS-PORTAL-RESERVATIONS",
+        "authored": true,
+        "beamCentresX": [
+          16200,
+          17400
+        ],
+        "beamWidthX": 100,
+        "beamY": [
+          5850,
+          9400
+        ],
+        "beamZ": [
+          -180,
+          -80
+        ],
+        "pierCentresXY": [
+          [
+            16200,
+            5900
+          ],
+          [
+            16200,
+            9350
+          ],
+          [
+            17400,
+            5900
+          ],
+          [
+            17400,
+            9350
+          ]
+        ],
+        "pierPlanSize": [
+          100,
+          100
+        ],
+        "pierZ": [
+          -2100,
+          -180
+        ],
+        "foundationBounds": null,
+        "role": "Two simply supported north-south beam reservations with piers outside the wet continuation. Landing spans between beam lines. This is an explicit spatial/load-path comparison, not a member selection or foundation rating.",
+        "hold": "STR must supply actual beam/pier/base/footing and guard reactions, complete foundation volumes and bearing/movement. North pier face Y9400 is 50 mm south of goods territory Y9450; a larger footing or fixing may invalidate service clearance. No 100-square post is treated as its footing."
+      },
+      "serviceExclusions": [
+        {
+          "id": "E-GOODS-LIFT-SWEPT",
+          "min": [
+            16200,
+            9450,
+            -1800
+          ],
+          "max": [
+            19200,
+            10950,
+            3000
+          ],
+          "origin": "Developed crew.cargoLift, groundZ; height3000 is an authored conservative reserved sweep, not rated lift data"
+        },
+        {
+          "id": "E-CARTRIDGE-STAGE",
+          "min": [
+            15300,
+            8200,
+            0
+          ],
+          "max": [
+            16100,
+            9000,
+            3000
+          ],
+          "origin": "Selected receiving interface maintenance.stage; height3000 is an authored reserved envelope"
+        },
+        {
+          "id": "E-HOIST-SWEPT",
+          "min": [
+            12250,
+            6400,
+            0
+          ],
+          "max": [
+            14950,
+            7400,
+            3000
+          ],
+          "origin": "water-replan.renewal.hoistWorkingBox"
+        }
+      ],
+      "firstHarm": null,
+      "holds": [
+        "Rejected as a blockage indicator: normal receiving water can wet the depressed target before the low outlet blocks.",
+        "No sourced lowest vulnerable opening/invert with stable ID, XYZ and tolerance; qualified first-harm comparison is unknown.",
+        "No local blocked-event water stage, route wetting time or measured visibility threshold at X16800. A clear geometric ray alone does not prove a warning before harm.",
+        "No complete installed guard/support/foundation acceptance or physical flow/splash/erosion qualification.",
+        "No real-site continuing terrain, tailwater, independent N/E disposal or safe low-ground approach is admitted."
+      ],
+      "wetCorridorReservation": {
+        "id": "east-wet-corridor-reservation",
+        "min": [
+          16000,
+          6100,
+          -2100
+        ],
+        "max": [
+          17400,
+          7700,
+          -1250
+        ],
+        "role": "Conservative reserved spatial envelope under the stated basin fault demand; not an actual local water stage."
+      }
+    },
+    {
+      "id": "raised-exposed-guarded-apron",
+      "choice": "Superseded point witness: remaining high flow may bypass a single point laterally; no guaranteed all-flow signal.",
+      "continuationProfile": {
+        "id": "E-HIGH-RAISED-WITNESS-CHANNEL",
+        "xZMouth": [
+          16000,
+          -1475
+        ],
+        "xZEnd": [
+          17400,
+          -1725
+        ],
+        "clearY": [
+          6125,
+          7225
+        ],
+        "authored": true,
+        "role": "New separate high channel: ventilated 100 mm drop below the -1300 high crest to bed -1400 at X14500; 1:20 to the exposed target X16800/-1515, then 210 mm fall over 600 mm to X17400/-1725. The X16000 section is -1475, not the old -1725 mouth. Low ordinary lane is unchanged. The normal target-water maximum -1600 is an additional pre-site requirement, not inferred from the old X16000 mouth limit or measured local water.",
+        "xZPoints": [
+          [
+            14500,
+            -1400
+          ],
+          [
+            16800,
+            -1515
+          ],
+          [
+            17400,
+            -1725
+          ]
+        ],
+        "normalTargetWaterMaximum": -1600,
+        "normalTargetWaterAllowanceMm": 5,
+        "bedLevelToleranceMm": 5
+      },
+      "target": {
+        "id": "E-HIGH-APRON-WET-WITNESS",
+        "xy": [
+          16800,
+          6675
+        ],
+        "bedFrom": "E-HIGH-RAISED-WITNESS-CHANNEL",
+        "minimumVisibleWetDepth": null,
+        "normalRole": "The raised target bed is 85 mm above the declared local normal-water maximum -1600, or 75 mm after the two saved 5 mm comparison allowances. Actual normal target water, rainfall/splash contamination and reliable visual discrimination remain unqualified.",
+        "blockedRole": "High-crest discharge is routed through the raised exposed witness channel before its final drop. No target operating water stage, arrival time or measured detection threshold is supplied by the endpoint comparison."
+      },
+      "observer": {
+        "id": "E-OBS-UPPER-LANDING",
+        "feet": [
+          16800,
+          7725,
+          0
+        ],
+        "bodyRadius": 300,
+        "bodyHeight": 1800,
+        "bodyTolerance": 5,
+        "eyeHeight": 1500,
+        "eyeHeightTolerance": 50,
+        "eyeXYTolerance": 25,
+        "scope": "Standing comparison envelope only; no universal eye height, seated access, low-ground dryness or safe active-maintenance observation is claimed."
+      },
+      "approach": {
+        "id": "E-OBS-CLOSED-UPPER-APPROACH",
+        "points": [
+          [
+            13100,
+            7800,
+            0
+          ],
+          [
+            13100,
+            7775,
+            0
+          ],
+          [
+            15775,
+            7775,
+            0
+          ],
+          [
+            16500,
+            7775,
+            0
+          ],
+          [
+            16800,
+            7725,
+            0
+          ]
+        ],
+        "radiusFrom": "E-OBS-UPPER-LANDING",
+        "floorPatches": [
+          {
+            "id": "HAD-OUTBOARD-DECK",
+            "min": [
+              12000,
+              6000,
+              -180
+            ],
+            "max": [
+              16200,
+              10800,
+              0
+            ],
+            "origin": "water-replan.renewal.servicePlatformRegions[1] and upperDeck"
+          },
+          {
+            "id": "RWT-RETURN-LANDING",
+            "min": [
+              16200,
+              7325,
+              -180
+            ],
+            "max": [
+              17400,
+              9400,
+              0
+            ],
+            "origin": "Developed eastGround crew deckEnd/topLanding/upperLandingY, thickness carried as an explicit comparison input"
+          }
+        ],
+        "state": "All rated walking covers closed, E assembled, temporary rack and cartridge staging absent, no suspended or moving service load. The upstream source approach remains separate; this bounded check begins at the source release station.",
+        "maintenanceObservationPermitted": false,
+        "groundApproachCredited": false
+      },
+      "guard": {
+        "id": "E-OBS-SOUTH-GUARD",
+        "planeY": 7325,
+        "extentX": [
+          16200,
+          17400
+        ],
+        "thickness": 20,
+        "toeZ": [
+          0,
+          100
+        ],
+        "topRailZ": [
+          1075,
+          1125
+        ],
+        "verticalBarSection": 16,
+        "verticalBarCentresX": [
+          16215,
+          16305,
+          16395,
+          16485,
+          16575,
+          16665,
+          16755,
+          16845,
+          16935,
+          17025,
+          17115,
+          17205,
+          17295,
+          17385
+        ],
+        "verticalBarZ": [
+          100,
+          1075
+        ],
+        "solidTolerance": 5,
+        "intermediateHorizontalRails": [],
+        "reason": "The central 74 mm clear infill gap is deliberately aligned to X16800. Open infill preserves a finite sight corridor; opaque infill, a middle rail or a relocated bar invalidates it. Guard strength, climbability and installed performance are separate qualification duties."
+      },
+      "supportReservations": {
+        "id": "E-OBS-PORTAL-RESERVATIONS",
+        "authored": true,
+        "beamCentresX": [
+          16200,
+          17400
+        ],
+        "beamWidthX": 100,
+        "beamY": [
+          5850,
+          9400
+        ],
+        "beamZ": [
+          -180,
+          -80
+        ],
+        "pierCentresXY": [
+          [
+            16200,
+            5900
+          ],
+          [
+            16200,
+            9350
+          ],
+          [
+            17400,
+            5900
+          ],
+          [
+            17400,
+            9350
+          ]
+        ],
+        "pierPlanSize": [
+          100,
+          100
+        ],
+        "pierZ": [
+          -2100,
+          -180
+        ],
+        "foundationBounds": null,
+        "role": "Two simply supported north-south beam reservations with piers outside the wet continuation. Landing spans between beam lines. This is an explicit spatial/load-path comparison, not a member selection or foundation rating.",
+        "hold": "STR must supply actual beam/pier/base/footing and guard reactions, complete foundation volumes and bearing/movement. North pier face Y9400 is 50 mm south of goods territory Y9450; a larger footing or fixing may invalidate service clearance. No 100-square post is treated as its footing."
+      },
+      "serviceExclusions": [
+        {
+          "id": "E-GOODS-LIFT-SWEPT",
+          "min": [
+            16200,
+            9450,
+            -1800
+          ],
+          "max": [
+            19200,
+            10950,
+            3000
+          ],
+          "origin": "Developed crew.cargoLift, groundZ; height3000 is an authored conservative reserved sweep, not rated lift data"
+        },
+        {
+          "id": "E-CARTRIDGE-STAGE",
+          "min": [
+            15300,
+            8200,
+            0
+          ],
+          "max": [
+            16100,
+            9000,
+            3000
+          ],
+          "origin": "Selected receiving interface maintenance.stage; height3000 is an authored reserved envelope"
+        },
+        {
+          "id": "E-HOIST-SWEPT",
+          "min": [
+            12250,
+            6400,
+            0
+          ],
+          "max": [
+            14950,
+            7400,
+            3000
+          ],
+          "origin": "water-replan.renewal.hoistWorkingBox"
+        }
+      ],
+      "firstHarm": null,
+      "holds": [
+        "Local normal target water must remain at or below -1600 in the represented ordinary event. This is a new pre-site boundary requirement; actual local water and normal visual discrimination are unknown.",
+        "The final steep reach, transition, jump, splash and complete raised-channel capacity need the same event/profile hydraulic demonstration; conditional endpoint arithmetic alone is insufficient.",
+        "No sourced lowest vulnerable opening/invert with stable ID, XYZ and tolerance; qualified first-harm comparison is unknown.",
+        "No local blocked-event water stage, route wetting time or measured visibility threshold at X16800. A clear geometric ray alone does not prove a warning before harm.",
+        "No complete installed guard/support/foundation acceptance or physical flow/splash/erosion qualification.",
+        "No real-site continuing terrain, tailwater, independent N/E disposal or safe low-ground approach is admitted."
+      ],
+      "endpointEnergyComparison": {
+        "method": "Existing east-ground-outfall.mjs lane(), 550 clear adverse high width, full 2900 mm length, bed -1400, end bed -1725, tail -1600",
+        "role": "Conditional endpoint arithmetic screen only. The actual piecewise profile, transition, jump and dissipation lie outside its loss-budget assumptions; no actual-profile head or capacity bound is earned.",
+        "adverseCrestZ": -1305,
+        "inputs": {
+          "flowLps": [
+            3.60375,
+            4.43895
+          ],
+          "clearWidth": 550,
+          "bedZ": -1400,
+          "endBedZ": -1725,
+          "tailZ": -1600,
+          "length": 2900
+        }
+      },
+      "settledBoundary": {
+        "id": "E-HIGH-SETTLED-BOUNDARY",
+        "planeX": 17400,
+        "clearY": [
+          6125,
+          7225
+        ],
+        "bedZ": -1725,
+        "maximumWaterZ": -1600,
+        "role": "New conditional high-channel endpoint. Separate from the unchanged ordinary low-port boundary X16000. The native endpoint comparison is only applicable with this new settled end condition; it does not model the profile transition or earn actual installed hydraulics."
+      },
+      "wetCorridorReservation": {
+        "id": "east-wet-corridor-reservation",
+        "min": [
+          16000,
+          6100,
+          -2100
+        ],
+        "max": [
+          17400,
+          7700,
+          -1250
+        ],
+        "role": "Conservative reserved spatial envelope under the stated basin fault demand; not an actual local water stage."
+      }
+    }
+  ]
+}

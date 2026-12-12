@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410mm" height="352mm" viewBox="0 0 410 352" role="img" aria-labelledby="title desc" data-view-id="rwt-observation-plan" data-source-id="RWT-EAST-GROUND-OBSERVATION" data-scale-denominator="25">
+<title id="title">Ground outlet observation plan</title>
+<desc id="desc">Dry approach, wet territories and service conflicts in one datum.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="10" y="9" class="text-label" text-anchor="start" data-entity="title">Dry approach and wet target</text>
+<text x="10" y="16" class="text-note" text-anchor="start" data-entity="scope">1:25 · mm · house X/Y · north upwards</text>
+<rect x="176" y="173" width="56" height="64" class="line-secondary fill-faint" data-entity="territory-east-wet-corridor-reservation"/>
+<rect x="184" y="43" width="120" height="60" class="line-secondary fill-faint" data-entity="territory-E-GOODS-LIFT-SWEPT"/>
+<rect x="148" y="121" width="32" height="32" class="line-secondary fill-faint" data-entity="territory-E-CARTRIDGE-STAGE"/>
+<rect x="26" y="185" width="108" height="40" class="line-secondary fill-faint" data-entity="territory-E-HOIST-SWEPT"/>
+<rect x="16" y="49" width="168" height="192" class="line-secondary dash-provisional" data-entity="HAD-OUTBOARD-DECK-solid"/>
+<rect x="184" y="105" width="48" height="83" class="line-secondary dash-provisional" data-entity="RWT-RETURN-LANDING-solid"/>
+<rect x="184" y="187.6" width="48" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-toe"/>
+<rect x="184" y="187.6" width="48" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-top"/>
+<rect x="184.28" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-0"/>
+<rect x="187.88" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-1"/>
+<rect x="191.48" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-2"/>
+<rect x="195.08" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-3"/>
+<rect x="198.68" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-4"/>
+<rect x="202.28" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-5"/>
+<rect x="205.88" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-6"/>
+<rect x="209.28" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-7"/>
+<rect x="213.52" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-8"/>
+<rect x="216.68" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-9"/>
+<rect x="220.28" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-10"/>
+<rect x="223.88" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-11"/>
+<rect x="227.48" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-12"/>
+<rect x="231.08" y="187.6" width="0.64" height="0.8" class="line-secondary" data-entity="E-OBS-SOUTH-GUARD-bar-13"/>
+<rect x="182" y="105" width="4" height="142" class="line-secondary dash-provisional" data-entity="proposed-beam-0"/>
+<rect x="230" y="105" width="4" height="142" class="line-secondary dash-provisional" data-entity="proposed-beam-1"/>
+<rect x="182" y="243" width="4" height="4" class="line-secondary dash-provisional" data-entity="proposed-pier-0"/>
+<rect x="182" y="105" width="4" height="4" class="line-secondary dash-provisional" data-entity="proposed-pier-1"/>
+<rect x="230" y="243" width="4" height="4" class="line-secondary dash-provisional" data-entity="proposed-pier-2"/>
+<rect x="230" y="105" width="4" height="4" class="line-secondary dash-provisional" data-entity="proposed-pier-3"/>
+<rect x="116" y="236" width="90" height="1" class="line-secondary dash-provisional" data-entity="E-HIGH-SOUTH-RETAINING-WALL"/>
+<rect x="116" y="191" width="86" height="1" class="line-secondary dash-provisional" data-entity="E-HIGH-NORTH-OUTER-WALL"/>
+<rect x="201" y="191" width="1" height="21" class="line-secondary dash-provisional" data-entity="E-HIGH-THROAT-NORTH-RETURN"/>
+<rect x="201" y="211" width="5" height="1" class="line-secondary dash-provisional" data-entity="E-HIGH-THROAT-NORTH-WALL"/>
+<line x1="60" y1="169" x2="60" y2="170" class="line-primary" data-entity="route-1"/>
+<line x1="60" y1="170" x2="167" y2="170" class="line-primary" data-entity="route-2"/>
+<line x1="167" y1="170" x2="196" y2="170" class="line-primary" data-entity="route-3"/>
+<line x1="196" y1="170" x2="213.4" y2="172" class="line-primary" data-entity="route-4"/>
+<line x1="213.4" y1="172" x2="208" y2="224" class="line-primary dash-provisional" data-entity="sightline-plan"/>
+<line x1="208" y1="236" x2="208" y2="212" class="line-cut" data-entity="entire-observation-lip-plan"/>
+<line x1="212.4" y1="173" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-0"/>
+<line x1="212.4" y1="173" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-1"/>
+<line x1="212.4" y1="171" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-2"/>
+<line x1="212.4" y1="171" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-3"/>
+<line x1="214.4" y1="173" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-4"/>
+<line x1="214.4" y1="173" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-5"/>
+<line x1="214.4" y1="171" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-6"/>
+<line x1="214.4" y1="171" x2="208" y2="236" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-0-7"/>
+<line x1="212.4" y1="173" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-0"/>
+<line x1="212.4" y1="173" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-1"/>
+<line x1="212.4" y1="171" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-2"/>
+<line x1="212.4" y1="171" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-3"/>
+<line x1="214.4" y1="173" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-4"/>
+<line x1="214.4" y1="173" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-5"/>
+<line x1="214.4" y1="171" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-6"/>
+<line x1="214.4" y1="171" x2="208" y2="212" class="line-secondary dash-provisional" data-entity="sight-envelope-plan-1-7"/>
+<rect x="201.2" y="159.8" width="24.4" height="24.4" class="line-secondary" data-entity="standing-clearance"/>
+<line x1="304" y1="73" x2="327" y2="72" class="line-secondary" data-entity="callout-P2-leader"/>
+<text x="330" y="73" class="text-note" text-anchor="start" data-entity="callout-P2-label">P2  Goods lift exclusion</text>
+<line x1="186" y1="105" x2="327" y2="104" class="line-secondary" data-entity="callout-B-leader"/>
+<text x="330" y="105" class="text-note" text-anchor="start" data-entity="callout-B-label">B  Supports below deck</text>
+<line x1="180" y1="137" x2="327" y2="136" class="line-secondary" data-entity="callout-P3-leader"/>
+<text x="330" y="137" class="text-note" text-anchor="start" data-entity="callout-P3-label">P3  Cartridge exclusion</text>
+<line x1="213.4" y1="172" x2="327" y2="171" class="line-secondary" data-entity="callout-O-leader"/>
+<text x="330" y="172" class="text-note" text-anchor="start" data-entity="callout-O-label">O  Observer / dry standing box</text>
+<line x1="232" y1="205" x2="327" y2="204" class="line-secondary" data-entity="callout-P1-leader"/>
+<text x="330" y="205" class="text-note" text-anchor="start" data-entity="callout-P1-label">P1  Wet corridor</text>
+<line x1="134" y1="205" x2="327" y2="214" class="line-secondary" data-entity="callout-P4-leader"/>
+<text x="330" y="215" class="text-note" text-anchor="start" data-entity="callout-P4-label">P4  Hoist exclusion</text>
+<line x1="208" y1="224" x2="327" y2="224" class="line-secondary" data-entity="callout-T-leader"/>
+<text x="330" y="225" class="text-note" text-anchor="start" data-entity="callout-T-label">T  Observation lip</text>
+<text x="10" y="265" class="text-note" text-anchor="start" data-entity="plan-legend-title">Key: dashed outlines = below-deck supports/floors; pale zones = wet or service reservations; dotted rays = sight envelope.</text>
+<text x="10" y="272" class="text-note" text-anchor="start" data-entity="plan-id-key-0">P1: east-wet-corridor-reservation</text>
+<text x="10" y="278" class="text-note" text-anchor="start" data-entity="plan-id-key-1">P2: E-GOODS-LIFT-SWEPT</text>
+<text x="10" y="284" class="text-note" text-anchor="start" data-entity="plan-id-key-2">P3: E-CARTRIDGE-STAGE</text>
+<text x="10" y="290" class="text-note" text-anchor="start" data-entity="plan-id-key-3">P4: E-HOIST-SWEPT</text>
+<text x="10" y="296" class="text-note" text-anchor="start" data-entity="plan-id-key-4">B: proposed-beam-0, proposed-beam-1, proposed-pier-0, proposed-pier-1, proposed-pier-2, proposed-pier-3</text>
+<text x="10" y="302" class="text-note" text-anchor="start" data-entity="plan-id-key-5">O: feet (16935, 7725, 0)</text>
+<text x="10" y="308" class="text-note" text-anchor="start" data-entity="plan-id-key-6">T: lip (16800, 6125, -1515) to (16800, 6725, -1515)</text>
+<text x="10" y="321" class="text-note" text-anchor="start" data-entity="route-coordinate-key">R approach XYZ: (13100, 7800, 0) &gt; (13100, 7775, 0) &gt; (15775, 7775, 0) &gt; (16500, 7775, 0) &gt; (16935, 7725, 0)</text>
+<text x="10" y="328" class="text-note" text-anchor="start" data-entity="landing-coordinate-key">Landing: X16200–17400; Y7325–9400; Z-180–0</text>
+<text x="10" y="335" class="text-note" text-anchor="start" data-entity="approach-label">Body width 610 incl. tolerance; height 1800; upper deck and wet territory overlap in projection only.</text>
+<text x="10" y="342" class="text-note" text-anchor="start" data-entity="route-hold">Observe only with service movement stopped and route/landing dry and clear.</text>
+</svg>

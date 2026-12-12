@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225mm" height="155mm" viewBox="0 0 225 155" role="img" aria-labelledby="title desc" data-view-id="rwt-existing-x16800-reservation" data-source-id="RWT-06-EAST-GROUND-OUTFALL" data-scale-denominator="25">
+<title id="title">Existing receiving reservation</title>
+<desc id="desc">Lane positions and landing section only; downstream grade and water level unknown.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="10" y="9" class="text-label" text-anchor="start" data-entity="title">Existing receiving reservation: transverse cut X16800</text>
+<text x="10" y="15" class="text-note" text-anchor="start" data-entity="scope">1:25 · mm · Z0 = occupied ground finished floor</text>
+<text x="10" y="21" class="text-note" text-anchor="start" data-entity="source">Source: current occupied HAD / native RWT east-ground-outfall</text>
+<rect x="71" y="73" width="83" height="7.2" class="line-primary fill-context" data-entity="upper-landing"/>
+<line x1="18" y1="73" x2="154" y2="73" class="line-primary dash-datum" data-entity="datum"/>
+<line x1="23" y1="101" x2="67" y2="101" class="line-primary dash-provisional" data-entity="high-lane-projection"/>
+<line x1="69" y1="111" x2="85" y2="111" class="line-primary dash-provisional" data-entity="low-lane-projection"/>
+<text x="20" y="83" class="text-note" text-anchor="start" data-entity="high-lane-dimension">1100 high lane: Y6125–7225 (exposed in plan)</text>
+<text x="20" y="96" class="text-note" text-anchor="start" data-entity="low-lane-dimension">400 low lane: Y7275–7675</text>
+<text x="20" y="109" class="text-note" text-anchor="start" data-entity="landing-dimension">Landing Y7325–9400, top 0, underside -180</text>
+<text x="10" y="124" class="text-note" text-anchor="start" data-entity="unknown-level">Dashed lines locate lanes in plan ONLY; no bed or water level at this cut is authored.</text>
+<text x="10" y="131" class="text-note" text-anchor="start" data-entity="mouth-level">X16000 mouth bed -1725 and water bound -1600 are NOT copied here.</text>
+<text x="10" y="138" class="text-note" text-anchor="start" data-entity="overlap">Landing overlaps 350/400 of low lane; high lane remains outside it.</text>
+<text x="10" y="145" class="text-note" text-anchor="start" data-entity="unknown-guard">Guard, support, dry observation point, sightline and first harmful opening remain unresolved.</text>
+</svg>

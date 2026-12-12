@@ -76,6 +76,7 @@ const additionalImplementationFiles = [
   'project/str/studies/perforated_floor_condensation.py',
   'project/str/studies/distributed_floor_views.py',
   'project/mat/studies/ring-roof-pitch-case.py',
+  'project/rwt/studies/receiving-observation-drawings.mjs',
 ] as const
 const stageKeys = ['stairRoute', 'steelPrecast', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads', 'retainedComponents', 'groundSection', 'houseVerticalProfile', 'serviceFloor', 'roofPitch', 'eastGroundReceiving', 'northCollector', 'rearFoulVent', 'inletSillInsert', 'inletFault', 'fixedInlet', 'inletCabinet', 'inletSourceEnvelope', 'plantCarrier', 'inletRemovals', 'inletCovers', 'inletAssembly', 'studyRoomKit', 'studyLighting', 'studyLightingLining'] as const
 const sourceDatumStages = ['occupiedServices', 'selectedWaterEvent', 'eastGroundReceiving', 'structuralSuccessor', 'distributedFloor', 'joinedRcFloor', 'verticalRcFloor', 'masonryFrame', 'upperRoofBearing', 'floorSection', 'groundPocketLoads',
@@ -260,7 +261,7 @@ function admitStages(value: unknown): EngineeringStages {
     ...(Object.hasOwn(value, 'houseVerticalProfile') ? { houseVerticalProfile: settings(value.houseVerticalProfile, [], 'house vertical profile') } : {}),
     ...(Object.hasOwn(value, 'serviceFloor') ? { serviceFloor: settings(value.serviceFloor, ['caseId', 'settings'], 'service floor') } : {}),
     ...(Object.hasOwn(value, 'roofPitch') ? { roofPitch: settings(value.roofPitch, ['pitchDeg'], 'roof pitch') } : {}),
-    ...(Object.hasOwn(value, 'eastGroundReceiving') ? { eastGroundReceiving: settings(value.eastGroundReceiving, ['farEndWaterLevelMm', 'containment'], 'east ground receiving') } : {}),
+    ...(Object.hasOwn(value, 'eastGroundReceiving') ? { eastGroundReceiving: settings(value.eastGroundReceiving, ['farEndWaterLevelMm', 'containment', 'observation'], 'east ground receiving') } : {}),
     ...(Object.hasOwn(value, 'northCollector') ? { northCollector: settings(value.northCollector, northFields, 'north collector') } : {}),
     ...(Object.hasOwn(value, 'rearFoulVent') ? { rearFoulVent: settings(value.rearFoulVent, foulFields, 'rear foul vent') } : {}),
     ...(Object.hasOwn(value, 'inletSillInsert') ? { inletSillInsert: settings(value.inletSillInsert, insertFields, 'inlet sill insert') } : {}),
@@ -379,7 +380,7 @@ export async function compileEngineeringDocument(input: unknown) {
     for (const row of manifest.filter(item => item.stage !== 'stairRoute')) row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'stairRoute', reason }
   }
   if (stages.eastGroundReceiving) {
-    if (!exactKeys(stages.eastGroundReceiving, ['farEndWaterLevelMm', 'containment'])) {
+    if (!exactKeys(stages.eastGroundReceiving, ['farEndWaterLevelMm', 'containment']) && !exactKeys(stages.eastGroundReceiving, ['farEndWaterLevelMm', 'containment', 'observation'])) {
       throw new TypeError('The saved east receiving stage requires its level and complete source-keyed containment comparison')
     }
     const request = await compile.readEastGroundReceivingCase()

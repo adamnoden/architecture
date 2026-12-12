@@ -86,3 +86,35 @@ remain exact. Both MAT pins and all full-byte/newline guards are retained.
 All seven WC tests and all 84 existing STR JavaScript tests pass on the joined
 source. Fresh exact-head hosted health and publication preflight remain gates;
 no physical, installed or structural qualification is renewed.
+
+## Receiving observation source continuation — 12 December 2026
+
+The bounded consumer continuation on draft PR #1747 holds fresh canonical
+`STR-FLOOR-PORTAL` generation95, lease
+`4bd33386-1081-41d8-8ded-8f7d8b232d76`, acquired against current main
+`7f4584953` after generation94's normal handoff. It covers this exact source
+pin and applicability account only; it does not take over the roof-seat
+design or change structural lifecycle or qualification.
+
+The RWT observation stage changed the bound engineering-document identities.
+The normal STR producer consequently emits long-NS fixture blob
+`11aee533749870e31d7395adf76a37334147a1e4`, compared with source-main
+`bed78169f` fixture `7be980679de13020368fc7e8f1cf4210f6598248`.
+An independent exhaustive parsed comparison finds only
+`source.bindingDigest` and `source.caseDigest` changed. Every geometry,
+service-penetration, beam, section and setting value is unchanged, including
+all fixed-column, bore, terminal and `bath-north` flange data consumed here.
+Both MAT sources still match their existing exact pins.
+
+Only `artifacts.str[1]` is rebound. An independent replay through the existing
+bytes-reader interface compares the authentic old fixture with the reviewed
+new fixture: normal witness outputs differ solely in that STR
+`sourceGitBlobs` entry. All five cases, numerical results, limits and unknowns
+remain exact. Installed/structural acceptance stays false and the four
+actual-seal fields stay null. Complete-byte and newline guards are retained;
+this review does not permit automatic future rebinding.
+
+The actual seven WC tests pass on the repaired module, including same-data,
+different-bytes rejection for all three inputs. The independent normal-CLI
+comparison confirms the single changed output leaf. Full structural closure
+and exact-head hosted health remain separate PR gates.
