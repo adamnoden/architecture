@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ovid’s House · Study room use</title>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Study room use</h1>
+      <p>Try the Study as a dry reading room and review which technical evidence still applies.</p>
+    </header>
+    <div class="workspace">
+      <section class="card drawing" aria-labelledby="plan-heading">
+        <div class="drawing-heading">
+          <h2 id="plan-heading">Ground floor</h2>
+          <button type="button" id="find-study">Find Study</button>
+        </div>
+        <p class="context" id="plan-basis"></p>
+        <div id="plan"></div>
+        <p class="context" id="plan-status"></p>
+      </section>
+      <aside aria-label="Room inspector and draft">
+        <section class="card" aria-labelledby="room-heading">
+          <h2 id="room-heading" tabindex="-1">Room inspector</h2>
+          <p id="selection-help">Select Study on the plan to edit its use.</p>
+          <div id="room-controls" hidden>
+            <p class="context" id="room-reference"></p>
+            <form id="room-form">
+              <label for="room-use">Room use</label>
+              <select id="room-use" name="use">
+                <option value="study">Study</option>
+                <option value="dry-reading-room">Dry reading room</option>
+              </select>
+              <div class="actions">
+                <button type="submit" id="review" class="primary">Review room use</button>
+                <button type="button" id="undo" disabled>Undo change</button>
+              </div>
+            </form>
+          </div>
+          <p id="notice" role="status"></p>
+          <p id="error" role="alert"></p>
+        </section>
+        <section class="card review" id="review-panel" aria-labelledby="review-heading" hidden>
+          <h2 id="review-heading" tabindex="-1">Review room use</h2>
+          <p class="context" id="proposal-status"></p>
+          <table>
+            <caption>Room schedule</caption>
+            <thead><tr><th scope="col">Room</th><th scope="col">Before</th><th scope="col">Proposed</th><th scope="col">Nominal area</th></tr></thead>
+            <tbody id="schedule-rows"></tbody>
+          </table>
+          <p id="geometry-status"></p>
+          <p class="context">The technical studies use a separate occupied model.</p>
+          <table class="evidence-table">
+            <caption>Occupied technical evidence</caption>
+            <thead><tr><th scope="col">Evidence</th><th scope="col">Before</th><th scope="col">Proposed</th></tr></thead>
+            <tbody id="evidence-rows"></tbody>
+          </table>
+          <details>
+            <summary>Compiler receipt</summary>
+            <pre id="receipt"></pre>
+          </details>
+          <p class="context" id="save-availability" hidden></p>
+          <div class="actions">
+            <button type="button" id="commit" class="primary" disabled>Keep in browser draft</button>
+            <button type="button" id="download-proposal">Download proposal</button>
+          </div>
+        </section>
+        <section class="card" aria-labelledby="draft-heading">
+          <h2 id="draft-heading">Browser draft</h2>
+          <p id="draft-status" role="status" tabindex="-1"></p>
+          <details id="kept-evidence" hidden>
+            <summary>Kept draft evidence</summary>
+            <ul id="kept-evidence-rows"></ul>
+          </details>
+          <p class="context">Keep stores this room-use choice in this browser. Export to carry the choice to another browser.</p>
+          <div class="actions">
+            <button type="button" id="restore">Restore kept draft</button>
+            <button type="button" id="export" disabled>Export kept draft</button>
+            <button type="button" id="import">Import draft</button>
+          </div>
+          <input type="file" id="draft-file" accept=".json,application/json" aria-label="Import room-use draft file" hidden>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <script type="module" src="./room-use-editor.ts"></script>
+</body>
+</html>
