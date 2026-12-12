@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 28,
-  "state": "released",
-  "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
+  "generation": 29,
+  "state": "claimed",
+  "leaseId": "6a3f62f2-ead8-472d-a25f-bd5e0abd2d07",
   "holder": {
     "kind": "chatgpt",
-    "label": "Study lighting feed replacement commander"
+    "label": "Zerg Rush G Study high transfer"
   },
-  "claimedAt": "2026-12-11T22:35:57.880Z",
-  "heartbeatAt": "2026-12-12T00:47:35.952Z",
-  "expiresAt": "2026-12-12T00:47:35.952Z",
-  "branch": "work/study-lighting-feed-renewal-20261211",
+  "claimedAt": "2026-12-12T13:40:16.272Z",
+  "heartbeatAt": "2026-12-12T13:40:16.272Z",
+  "expiresAt": "2026-12-12T14:25:16.272Z",
+  "branch": "work/zerg-study-high-transfer-20261212",
   "predecessor": {
-    "leaseId": "7d89c7f1-8209-411d-b712-e18a3d2c4683",
-    "generation": 27,
-    "branch": "work/wick-ias-study-arrival-20261211",
-    "pr": 1742,
+    "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
+    "generation": 28,
+    "branch": "work/study-lighting-feed-renewal-20261211",
+    "pr": 1750,
     "checkpoint": {
-      "evidence": "Draft #1742 exact 4422a30d on f883b5c3 tree ed84e03e; two IAS Markdown files only; native Study arrival witness and byte-identical coverage/consumer inventory and public nomenclature passed.",
-      "next": "Await one natural seven-job Validate on exact submitted tree and predecessor #1741 public continuity. Separate root GO then normal actual pre-ready/non-draft and expected-head merge only if all gates hold.",
-      "blocker": "No changed lighting selection, code, fixtures, authority, lifecycle, accessibility or installation claims."
+      "evidence": "PR1750 verified baseline7faf/539; candidate codee09; exact offline handoff63a948b8fa110054e93d3105aa01d01f3a66820a. Baseline11tests green; promoted-source admission unfinished.",
+      "next": "Reacquire canonical lease on current main; recover e09 plus surviving local bytes; apply pending nominal-control strip, regenerate, independently replay D20/D30/D0, render final drawing, update same draft.",
+      "blocker": "Executor offline and process recovery timed out. Latest local edits unadmitted; no final source audit, promoted-source CLI proof, or printable export. Whole raw-stock transfer and supplied hardware unqualified."
     }
   },
   "recoverySource": {
-    "leaseId": "7d89c7f1-8209-411d-b712-e18a3d2c4683",
-    "generation": 27,
-    "branch": "work/wick-ias-study-arrival-20261211",
-    "pr": 1742,
+    "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
+    "generation": 28,
+    "branch": "work/study-lighting-feed-renewal-20261211",
+    "pr": 1750,
     "checkpoint": {
-      "evidence": "Draft #1742 exact 4422a30d on f883b5c3 tree ed84e03e; two IAS Markdown files only; native Study arrival witness and byte-identical coverage/consumer inventory and public nomenclature passed.",
-      "next": "Await one natural seven-job Validate on exact submitted tree and predecessor #1741 public continuity. Separate root GO then normal actual pre-ready/non-draft and expected-head merge only if all gates hold.",
-      "blocker": "No changed lighting selection, code, fixtures, authority, lifecycle, accessibility or installation claims."
+      "evidence": "PR1750 verified baseline7faf/539; candidate codee09; exact offline handoff63a948b8fa110054e93d3105aa01d01f3a66820a. Baseline11tests green; promoted-source admission unfinished.",
+      "next": "Reacquire canonical lease on current main; recover e09 plus surviving local bytes; apply pending nominal-control strip, regenerate, independently replay D20/D30/D0, render final drawing, update same draft.",
+      "blocker": "Executor offline and process recovery timed out. Latest local edits unadmitted; no final source audit, promoted-source CLI proof, or printable export. Whole raw-stock transfer and supplied hardware unqualified."
     }
-  },
-  "pr": 1750,
-  "checkpoint": {
-    "evidence": "PR1750 verified baseline7faf/539; candidate codee09; exact offline handoff63a948b8fa110054e93d3105aa01d01f3a66820a. Baseline11tests green; promoted-source admission unfinished.",
-    "next": "Reacquire canonical lease on current main; recover e09 plus surviving local bytes; apply pending nominal-control strip, regenerate, independently replay D20/D30/D0, render final drawing, update same draft.",
-    "blocker": "Executor offline and process recovery timed out. Latest local edits unadmitted; no final source audit, promoted-source CLI proof, or printable export. Whole raw-stock transfer and supplied hardware unqualified."
-  },
-  "releasedAt": "2026-12-12T00:47:35.952Z",
-  "releaseReason": "handoff"
+  }
 }
