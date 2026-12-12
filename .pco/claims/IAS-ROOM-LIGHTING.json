@@ -1,45 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 29,
-  "state": "released",
-  "leaseId": "6a3f62f2-ead8-472d-a25f-bd5e0abd2d07",
+  "generation": 30,
+  "state": "claimed",
+  "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg Rush G Study high transfer"
+    "label": "Zerg Rush G 120 mm Study bay"
   },
-  "claimedAt": "2026-12-12T13:40:16.272Z",
-  "heartbeatAt": "2026-12-12T16:23:22.364Z",
-  "expiresAt": "2026-12-12T16:23:22.364Z",
-  "branch": "work/zerg-study-high-transfer-20261212",
+  "claimedAt": "2026-12-12T16:28:50.196Z",
+  "heartbeatAt": "2026-12-12T16:28:50.196Z",
+  "expiresAt": "2026-12-12T17:13:50.196Z",
+  "checkpoint": {
+    "evidence": "Main08c7a899aab864fca8f0ab91c821a1ffb9476b4c. Separate new IAS 120 mm local-bay experiment. Independent earlier draft #1760 and child4252523ba25d73d434baef6473b6f83fc224a575 remain preserved.",
+    "next": "Test one 225x150x75 enclosure against deeper bay, full supply, maintenance and support bounds. Return controlling minimum on failure.",
+    "blocker": "No physical equipment, handling or installation accepted."
+  },
+  "branch": "work/zerg-study-120-bay-20261212",
   "predecessor": {
-    "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
-    "generation": 28,
-    "branch": "work/study-lighting-feed-renewal-20261211",
-    "pr": 1750,
+    "leaseId": "6a3f62f2-ead8-472d-a25f-bd5e0abd2d07",
+    "generation": 29,
+    "branch": "work/zerg-study-high-transfer-20261212",
+    "pr": 1760,
     "checkpoint": {
-      "evidence": "PR1750 verified baseline7faf/539; candidate codee09; exact offline handoff63a948b8fa110054e93d3105aa01d01f3a66820a. Baseline11tests green; promoted-source admission unfinished.",
-      "next": "Reacquire canonical lease on current main; recover e09 plus surviving local bytes; apply pending nominal-control strip, regenerate, independently replay D20/D30/D0, render final drawing, update same draft.",
-      "blocker": "Executor offline and process recovery timed out. Latest local edits unadmitted; no final source audit, promoted-source CLI proof, or printable export. Whole raw-stock transfer and supplied hardware unqualified."
+      "evidence": "Draft #1760 5487c1dde068155a8056c88ec7b977e54380d193 treed3ce0e511b1012d4cf6aa6a2a3d854cc5aa3dc68. 13/13, book7653048073. Unadmitted G2/G3 4585832b830eb4d504e62065152eb259fe82c7e4 G4 422e2408dc194a4baef1f5ec7646e2c8f1688912 G5 4252523ba25d73d434baef6473b6f83fc224a575 comments7653243083,7654801198,7655252182.",
+      "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
+      "blocker": "Green Validate48982738804 now stale. No complete accessible replacement."
     }
   },
   "recoverySource": {
-    "leaseId": "2e12584a-601f-46d4-8638-619abd516412",
-    "generation": 28,
-    "branch": "work/study-lighting-feed-renewal-20261211",
-    "pr": 1750,
+    "leaseId": "6a3f62f2-ead8-472d-a25f-bd5e0abd2d07",
+    "generation": 29,
+    "branch": "work/zerg-study-high-transfer-20261212",
+    "pr": 1760,
     "checkpoint": {
-      "evidence": "PR1750 verified baseline7faf/539; candidate codee09; exact offline handoff63a948b8fa110054e93d3105aa01d01f3a66820a. Baseline11tests green; promoted-source admission unfinished.",
-      "next": "Reacquire canonical lease on current main; recover e09 plus surviving local bytes; apply pending nominal-control strip, regenerate, independently replay D20/D30/D0, render final drawing, update same draft.",
-      "blocker": "Executor offline and process recovery timed out. Latest local edits unadmitted; no final source audit, promoted-source CLI proof, or printable export. Whole raw-stock transfer and supplied hardware unqualified."
+      "evidence": "Draft #1760 5487c1dde068155a8056c88ec7b977e54380d193 treed3ce0e511b1012d4cf6aa6a2a3d854cc5aa3dc68. 13/13, book7653048073. Unadmitted G2/G3 4585832b830eb4d504e62065152eb259fe82c7e4 G4 422e2408dc194a4baef1f5ec7646e2c8f1688912 G5 4252523ba25d73d434baef6473b6f83fc224a575 comments7653243083,7654801198,7655252182.",
+      "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
+      "blocker": "Green Validate48982738804 now stale. No complete accessible replacement."
     }
-  },
-  "pr": 1760,
-  "checkpoint": {
-    "evidence": "Draft #1760 5487c1dde068155a8056c88ec7b977e54380d193 treed3ce0e511b1012d4cf6aa6a2a3d854cc5aa3dc68. 13/13, book7653048073. Unadmitted G2/G3 4585832b830eb4d504e62065152eb259fe82c7e4 G4 422e2408dc194a4baef1f5ec7646e2c8f1688912 G5 4252523ba25d73d434baef6473b6f83fc224a575 comments7653243083,7654801198,7655252182.",
-    "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
-    "blocker": "Green Validate48982738804 now stale. No complete accessible replacement."
-  },
-  "releasedAt": "2026-12-12T16:23:22.364Z",
-  "releaseReason": "handoff"
+  }
 }
