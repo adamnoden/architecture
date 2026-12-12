@@ -9,8 +9,8 @@
     "label": "OVID Zerg E independent split cap"
   },
   "claimedAt": "2026-12-12T13:50:09.406Z",
-  "heartbeatAt": "2026-12-12T13:50:09.406Z",
-  "expiresAt": "2026-12-12T14:35:09.406Z",
+  "heartbeatAt": "2026-12-12T14:03:48.595Z",
+  "expiresAt": "2026-12-12T14:48:48.595Z",
   "branch": "work/zerg-str-cap-20261212",
   "note": "Owner-directed split east NS junction comparison. Preserve paired occupied openings. Replace the solid lintel/cap intersection with independently located receivers and reconcile direct actions, stock and bearing losses. No adoption.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Rebind only reviewed STR fixture in WC consumer and document exact stdout invariance; rerun seven byte guards and ordinary STR group.",
       "blocker": "No structural admission. Scope excludes roof seat; prior generation94 handoff retained."
     }
+  },
+  "pr": 1763,
+  "checkpoint": {
+    "evidence": "PR #1763 head 08c23d3a1893fc548e578bb47d8989fe0b1670c8 tree ca98069f05c22729dd65135ffddf8ab062fa09a7. 13/13 tests, TypeScript and repository integrity. Four bearing reactions and per-origin force and moment closure with erection failure retained.",
+    "next": "Command to observe independent check, hosted validation, fresh normal preflight and merge expected head.",
+    "blocker": "No approval of restraint, connection or capacity. Awaiting validation and review."
   }
 }
