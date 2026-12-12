@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 93,
-  "state": "released",
-  "leaseId": "aae421b4-3db6-4f8f-b3df-a67f91bd6075",
+  "generation": 94,
+  "state": "claimed",
+  "leaseId": "10b226fe-2dea-4f54-b6c2-db1500e47104",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick bounded Plant exchange study 20261212"
+    "label": "Zerg Water Plant 20261212"
   },
-  "claimedAt": "2026-12-12T05:30:32.297Z",
-  "heartbeatAt": "2026-12-12T07:12:42.563Z",
-  "expiresAt": "2026-12-12T07:12:42.563Z",
-  "branch": "work/wick-had-plant-exchange-rejection-20261212",
-  "note": "Owner-directed one-note Plant exchange rejection with immutable archived provenance only. No route, installation, source-model, SVG, design, lifecycle or STR change.",
+  "claimedAt": "2026-12-12T14:01:16.483Z",
+  "heartbeatAt": "2026-12-12T14:01:16.483Z",
+  "expiresAt": "2026-12-12T15:31:16.483Z",
+  "branch": "work/zerg-plant-guarded-rest-20261212",
+  "note": "Directed fitted east-deck exchange handoff comparison, with physical supports, equipment and drainage withheld. No shared changes.",
   "predecessor": {
-    "leaseId": "84b5ad01-ff21-43b5-bac6-6fdf236ef8b5",
-    "generation": 92,
-    "branch": "work/plant-complete-exchange-20261211",
-    "pr": 1752,
+    "leaseId": "aae421b4-3db6-4f8f-b3df-a67f91bd6075",
+    "generation": 93,
+    "branch": "work/wick-had-plant-exchange-rejection-20261212",
+    "pr": 1755,
     "checkpoint": {
-      "evidence": "Draft1752 exact1917a0fc/treeb90cd1c; reviewed rejection, PDF and replays retained. All specialist Validate jobs, ADE and PLT passed; full health and wind9 pending. Offline checkpoint comment7640417187.",
-      "next": "Finish read-only CI observation. Resume from this exact draft if a scoped failure requires work, reacquiring before edits. Obtain exact factory GA before physical interface/drain/support/handling trials.",
-      "blocker": "Execution environment offline502; no local execution or scratch cleanup. Actual hardware, drainage and handling unassessed. Gateway1089 release comment failed and reconciled absent; connector-only CAS release under explicit bounded-owner authority."
+      "evidence": "Draft #1755 exact head 4d3375a0a6179b3e1a72de96d0f49659ddee4279/tree bcbfa6d0d3cb358b66c2ec620c451c60085cc8c0 on base c3f2ab58e57e109c6595332df744d6e338b585a6; sole existing Plant result note, exact applied/reversed, three scoped numeric observations independently recovered.",
+      "next": "Observe all seven natural exact Validate jobs, retain draft for separate root direction, repeat fresh protected preflight before any landing, or hand off before expiry if unsafe.",
+      "blocker": "Installed equipment, load, operation, support, guard/egress, route and lifecycle remain unproved. No design or plate adoption."
     }
   },
   "recoverySource": {
-    "leaseId": "84b5ad01-ff21-43b5-bac6-6fdf236ef8b5",
-    "generation": 92,
-    "branch": "work/plant-complete-exchange-20261211",
-    "pr": 1752,
+    "leaseId": "aae421b4-3db6-4f8f-b3df-a67f91bd6075",
+    "generation": 93,
+    "branch": "work/wick-had-plant-exchange-rejection-20261212",
+    "pr": 1755,
     "checkpoint": {
-      "evidence": "Draft1752 exact1917a0fc/treeb90cd1c; reviewed rejection, PDF and replays retained. All specialist Validate jobs, ADE and PLT passed; full health and wind9 pending. Offline checkpoint comment7640417187.",
-      "next": "Finish read-only CI observation. Resume from this exact draft if a scoped failure requires work, reacquiring before edits. Obtain exact factory GA before physical interface/drain/support/handling trials.",
-      "blocker": "Execution environment offline502; no local execution or scratch cleanup. Actual hardware, drainage and handling unassessed. Gateway1089 release comment failed and reconciled absent; connector-only CAS release under explicit bounded-owner authority."
+      "evidence": "Draft #1755 exact head 4d3375a0a6179b3e1a72de96d0f49659ddee4279/tree bcbfa6d0d3cb358b66c2ec620c451c60085cc8c0 on base c3f2ab58e57e109c6595332df744d6e338b585a6; sole existing Plant result note, exact applied/reversed, three scoped numeric observations independently recovered.",
+      "next": "Observe all seven natural exact Validate jobs, retain draft for separate root direction, repeat fresh protected preflight before any landing, or hand off before expiry if unsafe.",
+      "blocker": "Installed equipment, load, operation, support, guard/egress, route and lifecycle remain unproved. No design or plate adoption."
     }
-  },
-  "pr": 1755,
-  "checkpoint": {
-    "evidence": "Draft #1755 exact head 4d3375a0a6179b3e1a72de96d0f49659ddee4279/tree bcbfa6d0d3cb358b66c2ec620c451c60085cc8c0 on base c3f2ab58e57e109c6595332df744d6e338b585a6; sole existing Plant result note, exact applied/reversed, three scoped numeric observations independently recovered.",
-    "next": "Observe all seven natural exact Validate jobs, retain draft for separate root direction, repeat fresh protected preflight before any landing, or hand off before expiry if unsafe.",
-    "blocker": "Installed equipment, load, operation, support, guard/egress, route and lifecycle remain unproved. No design or plate adoption."
-  },
-  "releasedAt": "2026-12-12T07:12:42.563Z",
-  "releaseReason": "handoff"
+  }
 }
