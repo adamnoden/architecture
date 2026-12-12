@@ -1,0 +1,8 @@
+{
+  "schema": "had-plant-guarded-rest-case/1",
+  "eastRestExtensionMm": 90,
+  "clearGateYMm": [4100, 5050],
+  "southLeafWidthMm": 625,
+  "westGuardAndGateBandsMm": [25, 25, 40],
+  "outsideRetreatPathMm": [[12575, 3750], [13700, 3750]]
+}
