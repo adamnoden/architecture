@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { extractText, getDocumentProxy } from 'unpdf'
 import { publicationPlatePlacements } from '../plates-current.js'
 import { normalizePublicationPdfText as normalized } from '../pdf-text.js'
+import { workingEditionPlateCaption } from '../reader-plate-links.js'
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 const workingEditionPath = resolve(repoRoot, 'publication/dist/ovids-house.pdf')
@@ -59,11 +60,12 @@ const summaries: string[] = []
 for (const placement of publicationPlatePlacements()) {
   const located = placement.views.map((view) => {
     const titlePages = pagesContaining(workingPages, view.title)
-    const captionPages = pagesContaining(workingPages, view.caption)
+    const workingCaption = workingEditionPlateCaption(view.caption)
+    const captionPages = pagesContaining(workingPages, workingCaption)
     expectPages(`${view.title} caption`, captionPages, titlePages,
-      `Expected caption: ${normalized(view.caption)}\nTitle-page text:\n${titlePages.map(page => '[' + page + '] ' + workingPages[page - 1]).join('\n')}`)
+      `Expected caption: ${normalized(workingCaption)}\nTitle-page text:\n${titlePages.map(page => '[' + page + '] ' + workingPages[page - 1]).join('\n')}`)
 
-    if (pagesContaining(primerPages, view.title).length > 0 || pagesContaining(primerPages, view.caption).length > 0) {
+    if ([view.title, view.caption, workingCaption].some(text => pagesContaining(primerPages, text).length > 0)) {
       throw new Error(`${view.title}: controlled Part IV plate leaked into the Primer.`)
     }
 

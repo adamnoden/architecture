@@ -15,6 +15,7 @@ import { projectIdentity } from '../../project/identity.js'
 import { applyAdapter, createAdapterContext, dependenciesForAdapter } from '../adapters.js'
 import { applyPublicationFigures } from '../figures.js'
 import { linkWorkingEditionPlates } from '../reader-plate-links.js'
+import { insertStudyBayGripInset, studyBayGripInsetSource } from '../study-bay-grip-inset.js'
 import {
   primerPublicationEntries,
   publicationEntries,
@@ -142,6 +143,7 @@ function writeContentsTemplate(): string {
 // Capturing afterwards could authenticate newer source against older copies.
 const canonicalSources = new Set(entries.flatMap((entry) => [entry.source, ...dependenciesForAdapter(entry.adapter)]))
 if (preSiteMode) for (const input of preSiteProseInputs) canonicalSources.add(input)
+if (workingMode) canonicalSources.add(studyBayGripInsetSource)
 const canonicalHashes = capturePublicationSourceSnapshot(canonicalSources, source => readFileSync(repoPath(source)))
 rmSync(workRoot, { recursive: true, force: true })
 mkdirSync(workSourceRoot, { recursive: true })
@@ -186,6 +188,9 @@ for (const entry of entries) {
   markdown = stripPreparedFrontmatter(entry.source, markdown)
   if (fullMode) markdown = applyPublicationFigures(entry.id, markdown)
   if (workingMode) markdown = linkWorkingEditionPlates(entry.id, markdown)
+  if (workingMode && entry.id === 'part-iv') {
+    markdown = insertStudyBayGripInset(markdown, readFileSync(workPath(studyBayGripInsetSource), 'utf8'))
+  }
   markdown = normalizePreparedHeading(entry, markdown)
   markdown = renderPublicationMermaid(markdown, preparedPath, (inputPath, outputPath) => {
     const mermaidArgs = ['-i', inputPath, '-o', outputPath, '-t', 'neutral', '-b', 'transparent']
