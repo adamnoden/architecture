@@ -4,8 +4,8 @@
   "cases": [
     {
       "liftMm": 10,
-      "documentDigest": "da3f5ce3e3096477322dc9ef65f5f6bc8f08d3656f60327707f5f6e74456a091",
-      "sourceFileSha256": "971aaf7da00c5b1e9894fe11c041ba950b0733895662a63a466f68d8035336e0",
+      "documentDigest": "ef88871d37731f9ca6b7e18f1a4361ba9fd322da079601c06ca06215d61e68cd",
+      "sourceFileSha256": "75be4850a65b14f4113ed0a9bdb2e0c888855903f7db171a045c1bf36ad3929b",
       "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
       "state": "candidate-unqualified",
       "releaseReserveMm": 5,
@@ -117,7 +117,7 @@
       "manifest": [
         {
           "stage": "plans",
-          "resultDigest": "971ea5fbfab0846736f1c627b48d72d4fe889866d550d2ee6e1dfc4bbccd8a74"
+          "resultDigest": "aaf51c7b45f1c0c145a774f4b14f3e464d204e4215c08467f4186aa43f6ff986"
         },
         {
           "stage": "occupiedServices",
@@ -133,7 +133,7 @@
         },
         {
           "stage": "distributedFloor",
-          "resultDigest": "0aaaae62351eea92a500a45e010df26ba6d884432e124769ae74247dcd2e40ac"
+          "resultDigest": "b613931eab335c2f5294df2f22a6e8182614bb6c68765a807ea160e70a6b7d40"
         },
         {
           "stage": "studyRoomKit",
@@ -143,8 +143,8 @@
     },
     {
       "liftMm": 12,
-      "documentDigest": "1efabbef5fe584bc6ee5bf2c893ea3351ec537d2e9989f0c37fa6dcd65734326",
-      "sourceFileSha256": "971aaf7da00c5b1e9894fe11c041ba950b0733895662a63a466f68d8035336e0",
+      "documentDigest": "e8ae978b74e3f750a0580fba4cf2fe46b81cd87184eb4e701c15586dec62b65d",
+      "sourceFileSha256": "75be4850a65b14f4113ed0a9bdb2e0c888855903f7db171a045c1bf36ad3929b",
       "assemblyInputDigest": "28199a00de5c269f4bdb534c54de0a01e4d536bce1351e913cb2a16bbc04993a",
       "state": "candidate-unqualified",
       "releaseReserveMm": 3,
@@ -256,7 +256,7 @@
       "manifest": [
         {
           "stage": "plans",
-          "resultDigest": "971ea5fbfab0846736f1c627b48d72d4fe889866d550d2ee6e1dfc4bbccd8a74"
+          "resultDigest": "aaf51c7b45f1c0c145a774f4b14f3e464d204e4215c08467f4186aa43f6ff986"
         },
         {
           "stage": "occupiedServices",
@@ -272,7 +272,7 @@
         },
         {
           "stage": "distributedFloor",
-          "resultDigest": "0aaaae62351eea92a500a45e010df26ba6d884432e124769ae74247dcd2e40ac"
+          "resultDigest": "b613931eab335c2f5294df2f22a6e8182614bb6c68765a807ea160e70a6b7d40"
         },
         {
           "stage": "studyRoomKit",
@@ -282,8 +282,8 @@
     },
     {
       "liftMm": 16,
-      "documentDigest": "2e105f4906e44a9cb73fa38a59cfc3f7942055d48035837ab609dbe3414513a8",
-      "sourceFileSha256": "971aaf7da00c5b1e9894fe11c041ba950b0733895662a63a466f68d8035336e0",
+      "documentDigest": "ab3873a9ed8b3efabf238b6de0a53a48a7a73a960fc59663c16112bf83569c64",
+      "sourceFileSha256": "75be4850a65b14f4113ed0a9bdb2e0c888855903f7db171a045c1bf36ad3929b",
       "assemblyInputDigest": "1273fdabcd93a17a88949ccb80263302f81c51815c3336411c87f84d3115f40d",
       "state": "geometry-rejected",
       "releaseReserveMm": -1,
@@ -426,7 +426,7 @@
       "manifest": [
         {
           "stage": "plans",
-          "resultDigest": "971ea5fbfab0846736f1c627b48d72d4fe889866d550d2ee6e1dfc4bbccd8a74"
+          "resultDigest": "aaf51c7b45f1c0c145a774f4b14f3e464d204e4215c08467f4186aa43f6ff986"
         },
         {
           "stage": "occupiedServices",
@@ -442,7 +442,7 @@
         },
         {
           "stage": "distributedFloor",
-          "resultDigest": "0aaaae62351eea92a500a45e010df26ba6d884432e124769ae74247dcd2e40ac"
+          "resultDigest": "b613931eab335c2f5294df2f22a6e8182614bb6c68765a807ea160e70a6b7d40"
         },
         {
           "stage": "studyRoomKit",
