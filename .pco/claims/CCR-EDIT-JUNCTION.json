@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "CCR-EDIT-JUNCTION",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "8fb760bb-a9f5-490a-897e-e4e12641a30f",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "GZR-06 Edit Propagation Command"
+  },
+  "claimedAt": "2026-12-13T10:37:38.786Z",
+  "heartbeatAt": "2026-12-13T10:37:38.786Z",
+  "expiresAt": "2026-12-13T13:37:38.786Z",
+  "checkpoint": {
+    "evidence": "Issue #1672 comment 7670515656 and accepted source fa75345a",
+    "next": "Compile-prove both edit domains and validate plan before accepting a portable draft."
+  },
+  "branch": "work/gzr06-edit-junction",
+  "note": "Explicit bounded bootstrap; temporarily undispatchable from accepted main until registration."
+}
