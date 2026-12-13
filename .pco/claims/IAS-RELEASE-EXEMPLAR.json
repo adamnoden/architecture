@@ -9,8 +9,8 @@
     "label": "Codex Work Study lining 08"
   },
   "claimedAt": "2026-12-13T10:27:59.411Z",
-  "heartbeatAt": "2026-12-13T14:00:30.438Z",
-  "expiresAt": "2026-12-13T15:30:30.438Z",
+  "heartbeatAt": "2026-12-13T15:24:43.000Z",
+  "expiresAt": "2026-12-13T16:09:43.000Z",
   "branch": "work/giga08-study-lining-20261213",
   "predecessor": {
     "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
@@ -33,8 +33,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1792 exact head fd76c820f084177ca6e4b8151e9acce26caa73b4. Reviewed delivery blobs unchanged. Prior full health passed. Bounded connector CAS after offline executor and stale gateway request 7673473650.",
-    "next": "Observe exact refreshed standard validation and canonical preflight, then verify the delivered PDF and release this claim."
+    "evidence": "PR #1792 head fcbf1bc73d8484d5f56a6374156fbab392ec255c. Rebound receipt and exact native plate regeneration check. Independent byte comparison kept all four cases and reviewed PDF unchanged.",
+    "next": "Watch current health and canonical preflight, then verify merge and release the exact claim.",
+    "blocker": "Executor offline. Hosted run 49125347868 is active."
   },
   "pr": 1792
 }
