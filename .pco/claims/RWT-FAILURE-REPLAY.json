@@ -9,8 +9,8 @@
     "label": "zerg-rwt-warning-20261213"
   },
   "claimedAt": "2026-12-13T10:22:46.031Z",
-  "heartbeatAt": "2026-12-13T10:22:46.031Z",
-  "expiresAt": "2026-12-13T11:07:46.031Z",
+  "heartbeatAt": "2026-12-13T10:45:30.876Z",
+  "expiresAt": "2026-12-13T11:30:30.876Z",
   "branch": "work/zerg-rwt-warning-20261213",
   "note": "Owner-directed 07; successors to #1762 and 588cec08; bounded warning replay on current main",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Keep both branches. Successor reconciles advanced main, obtains fresh ownership and requires exact-head checks/preflight before integration.",
       "blocker": "Distinct site continuation, actual earliest wet harm, fitting support and physical clearing remain open. No lifecycle completion."
     }
+  },
+  "pr": 1795,
+  "checkpoint": {
+    "evidence": "Draft #1795, exact 644edd77c2b333214cb2a3c03ad9f662eb9e3456. Six ordinary bundles and twelve scenes independently verified; nine legacy outputs byte-identical; Study and SW200 source receipts checked.",
+    "next": "Verify exact-head hosted health and canonical merge preflight. Retain occupied wetting and site boundary hold.",
+    "blocker": "Hosted run 49099892504 pending."
   }
 }
