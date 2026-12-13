@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 8,
-  "state": "released",
-  "leaseId": "055b5d72-45de-438f-af98-3ab2de69e8da",
+  "generation": 9,
+  "state": "claimed",
+  "leaseId": "81e87ce5-ae39-45be-9178-06325fde59ec",
   "holder": {
     "kind": "chatgpt",
-    "label": "OVID Zerg E stair west opening"
+    "label": "GZR-12 commander"
   },
-  "claimedAt": "2026-12-12T13:40:38.435Z",
-  "heartbeatAt": "2026-12-12T15:23:41.422Z",
-  "expiresAt": "2026-12-12T15:23:41.422Z",
-  "branch": "work/zerg-stair-west-20261212",
-  "note": "Owner-directed comparison of inward lower sash cleaning clearance at the nominal west stair. Preserve #1748 archive, no global rebind, adoption or lifecycle change.",
+  "claimedAt": "2026-12-13T10:36:42.242Z",
+  "heartbeatAt": "2026-12-13T10:36:42.242Z",
+  "expiresAt": "2026-12-13T12:06:42.242Z",
+  "branch": "work/giga-12-loft-stair-20261213",
+  "note": "Owner-directed nominal first-floor-to-loft route, finite soffit and bearing; excludes other missions and shared receipts.",
   "predecessor": {
-    "leaseId": "3839b3f4-ca20-4afb-b8d4-a2fe028f8920",
-    "generation": 7,
-    "branch": "work/wick-had-loft-comparison-evidence-20261212",
-    "pr": 1756,
+    "leaseId": "055b5d72-45de-438f-af98-3ab2de69e8da",
+    "generation": 8,
+    "branch": "work/zerg-stair-west-20261212",
+    "pr": 1759,
     "checkpoint": {
-      "evidence": "Draft #1756 exact c26b706fb5ff7e16841422f7badf3a65b8e77e7f/tree 88ff0a86d22586369fee39edd6f8f24c1e5fbb96 on base 2fff5f49692bb2bf0831d60c1582ceb9fd2abd13; sole existing stair result note. Actual archived PDF/SVG/README exact; patch applied and inverted.",
-      "next": "Observe natural exact Validate and wait for separate root readiness direction after previous public continuity; otherwise same-owner normal handoff before expiry.",
-      "blocker": "No selected or installed stair, roof or loft, structural/guard/window/service/escape/carrying acceptance. Earlier #1748 compiler and shared rebind are separate."
+      "evidence": "PR #1759 head 6d574e500b885ba2d05922e1dde553857ab63d2e both hosted runs 48981359380 and 48981359348 succeeded. Independent review and focused tests green.",
+      "next": "Command coordinates normal fresh publication preflight against moving main and validated candidate. Retain exact head while ordering.",
+      "blocker": "Awaiting command integration only. No window or stair acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "3839b3f4-ca20-4afb-b8d4-a2fe028f8920",
-    "generation": 7,
-    "branch": "work/wick-had-loft-comparison-evidence-20261212",
-    "pr": 1756,
+    "leaseId": "055b5d72-45de-438f-af98-3ab2de69e8da",
+    "generation": 8,
+    "branch": "work/zerg-stair-west-20261212",
+    "pr": 1759,
     "checkpoint": {
-      "evidence": "Draft #1756 exact c26b706fb5ff7e16841422f7badf3a65b8e77e7f/tree 88ff0a86d22586369fee39edd6f8f24c1e5fbb96 on base 2fff5f49692bb2bf0831d60c1582ceb9fd2abd13; sole existing stair result note. Actual archived PDF/SVG/README exact; patch applied and inverted.",
-      "next": "Observe natural exact Validate and wait for separate root readiness direction after previous public continuity; otherwise same-owner normal handoff before expiry.",
-      "blocker": "No selected or installed stair, roof or loft, structural/guard/window/service/escape/carrying acceptance. Earlier #1748 compiler and shared rebind are separate."
+      "evidence": "PR #1759 head 6d574e500b885ba2d05922e1dde553857ab63d2e both hosted runs 48981359380 and 48981359348 succeeded. Independent review and focused tests green.",
+      "next": "Command coordinates normal fresh publication preflight against moving main and validated candidate. Retain exact head while ordering.",
+      "blocker": "Awaiting command integration only. No window or stair acceptance."
     }
-  },
-  "pr": 1759,
-  "checkpoint": {
-    "evidence": "PR #1759 head 6d574e500b885ba2d05922e1dde553857ab63d2e both hosted runs 48981359380 and 48981359348 succeeded. Independent review and focused tests green.",
-    "next": "Command coordinates normal fresh publication preflight against moving main and validated candidate. Retain exact head while ordering.",
-    "blocker": "Awaiting command integration only. No window or stair acceptance."
-  },
-  "releasedAt": "2026-12-12T15:23:41.422Z",
-  "releaseReason": "completed"
+  }
 }
