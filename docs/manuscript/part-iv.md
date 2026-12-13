@@ -93,7 +93,7 @@ The house is therefore composed through several related orders, not one universa
 
 The hierarchy is also sectional.
 
-The occupied floors are at 0 and +3.45 metres, each with 3.10 metres clear height. The fully allocated intermediate floor zone is 350 millimetres. Eaves are at +6.80 metres; the provisional pitched ring rises above them.
+The occupied floors are at 0 and +3.45 metres, each with 3.10 metres clear height. The nominal section reserves 350 millimetres for the intermediate floor. Eaves are at +6.80 metres; the provisional pitched ring rises above them.
 
 The entrance void gives the hall a different sectional relationship from the rooms around it. Its bridge, guard, support and smoke/escape implications still need resolution. Earlier unequal-storey studies explain a previous choice; they do not describe these current datums.
 
