@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" role="img" aria-labelledby="title description">
+<title id="title">North loggia roof seat and portal bearings</title>
+<desc id="description">Dimensioned cut at X7300 of the raised roof comparison, with distinct west and east bearing views for both actual portals. The tension transfer stops at unrestrained bearings.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#305b64"/></marker><pattern id="masonry" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="11" height="11" fill="#e4e8e4"/><line x2="0" y2="11" stroke="#c0ccc7" stroke-width="2"/></pattern></defs>
+<style>text{font-family:Arial,sans-serif;fill:#202c28}.title{font-size:42px;font-weight:bold}.subtitle{font-size:19px;fill:#406058}.section{font-size:22px;font-weight:bold}.label{font-size:15px}.small{font-size:13px}.key{font-weight:bold}.line,.leader,.dim,.nominal,.gravity,.uplift,.stop{fill:none}.line{stroke:#52706a;stroke-width:1.35}.leader{stroke:#664f3d;stroke-width:1;stroke-dasharray:3 3}.dim{stroke:#52706a;stroke-width:1;marker-start:none}.nominal{stroke:#657773;stroke-width:2;stroke-dasharray:10 6}.roof,.proposed{fill:#f5e5ca;stroke:#94602e;stroke-width:1.6}.proposed{stroke-dasharray:4 3}.bed{fill:#bfa784;stroke:#80674d;stroke-width:1}.steel{fill:#6d9393;stroke:#214a52;stroke-width:1.35}.pad{fill:url(#masonry);stroke:#526d65;stroke-width:1.3}.gravity{stroke:#305b64;stroke-width:2.4;marker-end:url(#arrow)}.uplift{stroke:#a1372c;stroke-width:2.05;stroke-dasharray:7 5}.stop{stroke:#a1372c;stroke-width:2.1}.critical{fill:#92372d}.muted{fill:#527069}.rule{stroke:#c0cdc4;stroke-width:1.2}.strip{fill:#eef0e8}</style>
+<rect width="1680" height="1188" fill="#faf9f4"/>
+<text x="56" y="70" class="title">North loggia roof seat</text>
+<text x="57" y="104" class="subtitle">Section X7300 · millimetres from ground FFL · pre-site comparison</text>
+<text x="57" y="133" class="label key">The raised heel fits its proposed head. Uplift needs a positive connection to the portal and below both pads.</text>
+<text x="1035" y="104" class="small muted">Rejected control X7505.625 · 205.625 east of this cut</text>
+<polyline class="rule" points="56,153 1624,153"/>
+<text x="56" y="187" class="section">A · Court to garden through both heels</text>
+<polygon class="roof" points="76,346.114 102.667,333.679 137.667,317.359 147,313.006 156.333,308.654 386,201.559 615.667,308.654 625,313.006 634.333,317.359 669.333,333.679 696,346.114 696,437.43 669.333,424.995 634.333,408.674 625,404.322 615.667,399.97 386,292.874 156.333,399.97 147,404.322 137.667,408.674 102.667,424.995 76,437.43"/>
+<polyline class="nominal" points="76,363.768 102.667,351.333 137.667,335.013 147,330.66 156.333,326.308 386,219.213 615.667,326.308 625,330.66 634.333,335.013 669.333,351.333 696,363.768"/>
+<polyline class="nominal" points="72,838 721,838"/>
+<text x="280" y="830" class="small muted">First FFL Z3800</text>
+<text x="76" y="232" class="small">Raised eave Z7582.405</text>
+<text x="76" y="252" class="small muted">Nominal eave Z7450</text>
+<polygon class="proposed" points="137.667,852.72 156.333,852.72 156.333,434 137.667,434"/>
+<polygon class="bed" points="137.667,434 156.333,434 156.333,432.667 137.667,432.667"/>
+<polygon class="proposed" points="137.667,432.667 156.333,432.667 156.333,412.667 137.667,412.667"/>
+<polygon class="bed" points="137.667,412.667 156.333,412.667 156.333,411.333 137.667,411.333"/>
+<polygon class="proposed" points="140.333,411.333 153.667,411.333 153.667,409.733 140.333,409.733"/>
+<polygon class="proposed" points="140.333,409.733 153.667,409.733 153.667,401.213 140.333,407.431"/>
+<polygon class="bed" points="137.667,854.053 156.333,854.053 156.333,852.72 137.667,852.72"/>
+<polygon class="steel" points="133.28,882 160.72,882 160.72,854.053 133.28,854.053"/>
+<polyline class="uplift" points="152.333,409.733 162.067,409.733 162.067,854.053"/>
+<polyline class="stop" points="157.067,849.053 167.067,859.053"/>
+<polyline class="stop" points="157.067,859.053 167.067,849.053"/>
+<polyline class="gravity" points="147,471.333 147,842.72"/>
+<polyline class="line" points="97.667,333.679 107.667,333.679"/>
+<polyline class="leader" points="102.667,333.679 102.667,264"/>
+<text x="117" y="919" class="label key">portal-court</text>
+<text x="117" y="939" class="small">Y8082.5</text>
+<text x="177" y="480" class="small">Proposed head Z6830</text>
+<text x="177" y="498" class="small">Core Y8012.5–8152.5</text>
+<text x="177" y="901.053" class="small">Steel Z3470–3679.6</text>
+<polygon class="proposed" points="615.667,852.72 634.333,852.72 634.333,434 615.667,434"/>
+<polygon class="bed" points="615.667,434 634.333,434 634.333,432.667 615.667,432.667"/>
+<polygon class="proposed" points="615.667,432.667 634.333,432.667 634.333,412.667 615.667,412.667"/>
+<polygon class="bed" points="615.667,412.667 634.333,412.667 634.333,411.333 615.667,411.333"/>
+<polygon class="proposed" points="618.333,411.333 631.667,411.333 631.667,409.733 618.333,409.733"/>
+<polygon class="proposed" points="618.333,409.733 631.667,409.733 631.667,407.431 618.333,401.213"/>
+<polygon class="bed" points="615.667,854.053 634.333,854.053 634.333,852.72 615.667,852.72"/>
+<polygon class="steel" points="611.28,882 638.72,882 638.72,854.053 611.28,854.053"/>
+<polyline class="uplift" points="619.667,409.733 609.933,409.733 609.933,854.053"/>
+<polyline class="stop" points="604.933,849.053 614.933,859.053"/>
+<polyline class="stop" points="604.933,859.053 614.933,849.053"/>
+<polyline class="gravity" points="625,471.333 625,842.72"/>
+<polyline class="line" points="664.333,333.679 674.333,333.679"/>
+<text x="595" y="919" class="label key">portal-garden</text>
+<text x="595" y="939" class="small">Y11667.5</text>
+<text x="435" y="480" class="small">Proposed head Z6830</text>
+<text x="435" y="498" class="small">Core Y11597.5–11737.5</text>
+<text x="435" y="901.053" class="small">Steel Z3470–3679.6</text>
+<polyline class="dim" points="147,957 147,967"/>
+<polyline class="dim" points="625,957 625,967"/>
+<polyline class="dim" points="147,962 625,962"/>
+<text x="329.3" y="955" class="small">3585 between heels</text>
+<text x="76" y="988" class="small muted">A3 at 100% · section 1:30</text>
+<polyline class="rule" points="758,170 758,1004"/>
+<text x="785" y="187" class="section">B · Both portal cuts, looking north</text>
+<text x="785" y="212" class="small muted">West and east steel contacts are finite. The pad axes and reaction axes differ.</text>
+<text x="785" y="254" class="label key">portal-court · Y8082.5</text>
+<polyline class="dim" points="840.625,282 840.625,292"/>
+<polyline class="dim" points="1456.875,282 1456.875,292"/>
+<polyline class="dim" points="840.625,287 1456.875,287"/>
+<text x="1057.4" y="280" class="small">3081.25 between reaction axes</text>
+<polygon class="steel" points="824.25,361 1473.25,361 1473.25,319.08 824.25,319.08"/>
+<text x="1089" y="345.08" class="small">Portal steel</text>
+<polyline class="gravity" points="1408.75,300 1408.75,319.08"/>
+<text x="1384.75" y="277" class="small key">X7300</text>
+<polygon class="pad" points="791.5,416 857,416 857,403 791.5,403"/>
+<polygon class="pad" points="817,403 857,403 857,363 817,363"/>
+<polygon class="bed" points="824.25,363 857,363 857,361 824.25,361"/>
+<polyline class="gravity" points="840.625,329.08 840.625,398"/>
+<polyline class="uplift" points="852.625,335 852.625,385"/>
+<polyline class="stop" points="847.625,359 857.625,369"/>
+<polyline class="stop" points="847.625,369 857.625,359"/>
+<text x="786" y="429" class="label key">portal-court/west · reaction X4459.375</text>
+<text x="786" y="449" class="small">Contact X4377.5–4541.25 · 163.75 × 205.8</text>
+<text x="786" y="468" class="small">Pad 200 × 300 × 200 · Z3260–3460</text>
+<text x="786" y="487" class="small">Lower masonry · loggia-west-weather · core X4213.75–4541.25</text>
+<text x="786" y="506" class="small critical">Positive lower restraint absent in source</text>
+<polygon class="pad" points="1440.5,416 1506,416 1506,403 1440.5,403"/>
+<polygon class="pad" points="1440.5,403 1480.5,403 1480.5,363 1440.5,363"/>
+<polygon class="bed" points="1440.5,363 1473.25,363 1473.25,361 1440.5,361"/>
+<polyline class="gravity" points="1456.875,329.08 1456.875,398"/>
+<polyline class="uplift" points="1444.875,335 1444.875,385"/>
+<polyline class="stop" points="1439.875,359 1449.875,369"/>
+<polyline class="stop" points="1439.875,369 1449.875,359"/>
+<text x="1283" y="429" class="label key">portal-court/east · reaction X7540.625</text>
+<text x="1283" y="449" class="small">Contact X7458.75–7622.5 · 163.75 × 205.8</text>
+<text x="1283" y="468" class="small">Pad 200 × 300 × 200 · Z3260–3460</text>
+<text x="1283" y="487" class="small">Lower masonry · loggia-east-weather · core X7458.75–7786.25</text>
+<text x="1283" y="506" class="small critical">Positive lower restraint absent in source</text>
+<text x="785" y="577" class="label key">portal-garden · Y11667.5</text>
+<polyline class="dim" points="840.625,605 840.625,615"/>
+<polyline class="dim" points="1456.875,605 1456.875,615"/>
+<polyline class="dim" points="840.625,610 1456.875,610"/>
+<text x="1057.4" y="603" class="small">3081.25 between reaction axes</text>
+<polygon class="steel" points="824.25,684 1473.25,684 1473.25,642.08 824.25,642.08"/>
+<text x="1089" y="668.08" class="small">Portal steel</text>
+<polyline class="gravity" points="1408.75,623 1408.75,642.08"/>
+<text x="1384.75" y="600" class="small key">X7300</text>
+<polygon class="pad" points="791.5,739 857,739 857,726 791.5,726"/>
+<polygon class="pad" points="817,726 857,726 857,686 817,686"/>
+<polygon class="bed" points="824.25,686 857,686 857,684 824.25,684"/>
+<polyline class="gravity" points="840.625,652.08 840.625,721"/>
+<polyline class="uplift" points="852.625,658 852.625,708"/>
+<polyline class="stop" points="847.625,682 857.625,692"/>
+<polyline class="stop" points="847.625,692 857.625,682"/>
+<text x="786" y="752" class="label key">portal-garden/west · reaction X4459.375</text>
+<text x="786" y="772" class="small">Contact X4377.5–4541.25 · 163.75 × 205.8</text>
+<text x="786" y="791" class="small">Pad 200 × 300 × 200 · Z3260–3460</text>
+<text x="786" y="810" class="small">Lower masonry · loggia-west-weather · core X4213.75–4541.25</text>
+<text x="786" y="829" class="small critical">Positive lower restraint absent in source</text>
+<polygon class="pad" points="1440.5,739 1506,739 1506,726 1440.5,726"/>
+<polygon class="pad" points="1440.5,726 1480.5,726 1480.5,686 1440.5,686"/>
+<polygon class="bed" points="1440.5,686 1473.25,686 1473.25,684 1440.5,684"/>
+<polyline class="gravity" points="1456.875,652.08 1456.875,721"/>
+<polyline class="uplift" points="1444.875,658 1444.875,708"/>
+<polyline class="stop" points="1439.875,682 1449.875,692"/>
+<polyline class="stop" points="1439.875,692 1449.875,682"/>
+<text x="1283" y="752" class="label key">portal-garden/east · reaction X7540.625</text>
+<text x="1283" y="772" class="small">Contact X7458.75–7622.5 · 163.75 × 205.8</text>
+<text x="1283" y="791" class="small">Pad 200 × 300 × 200 · Z3260–3460</text>
+<text x="1283" y="810" class="small">Lower masonry · loggia-east-weather · core X7458.75–7786.25</text>
+<text x="1283" y="829" class="small critical">Positive lower restraint absent in source</text>
+<text x="785" y="874" class="section">C · Raised heel stack at both seats</text>
+<polygon class="bed" points="788,988 844,988 844,984 788,984"/>
+<polygon class="proposed" points="788,984 844,984 844,924 788,924"/>
+<polygon class="bed" points="788,924 844,924 844,920 788,920"/>
+<polygon class="proposed" points="796,920 836,920 836,915.2 796,915.2"/>
+<polygon class="proposed" points="796,915.2 836,915.2 836,889.639 796,908.292"/>
+<text x="871" y="899" class="label">Receiver 140 × 140 × 150 · X7230–7370 · Z6840–6990</text>
+<text x="871" y="922" class="label">Sole 60 × 100 × 12 · Z7000–7012 · bedding 10 below / 10 above</text>
+<text x="871" y="945" class="small critical">Minimum taper after setting 12.608 mm. Capture and welds remain undefined.</text>
+<text x="871" y="966" class="small">Court arch after setting · 163.055 to trial extrados · 20 to jamb</text>
+<text x="871" y="988" class="small muted">Court heel · 1:10 at A3</text>
+<text x="1090" y="988" class="small muted">Portal cuts · 1:20 at A3 · lower masonry shown to the pad seat</text>
+<polyline class="rule" points="56,1004 1624,1004"/>
+<text x="57" y="1035" class="label key">Conventional successor</text>
+<text x="57" y="1058" class="label">Centred flat bearing, separate dry-side keeper and end cleats to positive lower anchors.</text>
+<text x="57" y="1080" class="small critical">40 mm trial passages at X4155 / X7845 hit floor units at 4 of 4 ends.</text>
+<text x="57" y="1098" class="small">First missing STR input is the joined floor edge and outboard anchorage.</text>
+<text x="786" y="1035" class="label key">Uplift replay · 1 kN diagnostic</text>
+<text x="786" y="1058" class="label">Single removed restraint fails at portal-court/east/steel-to-lower-restraint.</text>
+<text x="786" y="1080" class="small critical">Red crosses show unresolved positive restraint at the current pads.</text>
+<polyline class="rule" points="56,1104 1624,1104"/>
+<text x="57" y="1133" class="small muted">STR /10 case 57054e85b68ffb83 · comparison a28e9032 · matched elevation +132.405 mm</text>
+<text x="57" y="1157" class="small muted">Brown dashed fill marks proposed geometry. The gray dashed roof line is the nominal weather datum.</text>
+<text x="786" y="1157" class="small muted">Below-pad footing connections are unauthored for this STR /10 comparison.</text>
+</svg>

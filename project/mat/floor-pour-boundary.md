@@ -82,6 +82,8 @@ The outlet centres are X4450, 4850, 7150 and 7550. Each nominal 7 × 20 mm clear
 
 Preserve the bonded mineral band. STR locates its lower edge at +120 at the jamb. Extending the earlier two-course **+120 to +270** outer-band comparison along the wings would put a +150 spout through that band. The new spout underside clears its compared top by **8.5 mm at the face**, before bedding, masonry set-out, movement or tolerance. Check the arch pier’s bond and lateral restraint at the actual open perpends. Keep the low jamb apron accessible before closing the masonry. The lower bed, cavity base, RC shoulder and inner DPC still need a connected test for wetting and capillary bypass. [Jamb pocket and arch lever arm](../str/studies/current-house-arch-detail.json) · [Door-end assembly](court-air-path.md)
 
+The [X4450 slate damp-break comparison](court-wall-damp-break.md) tests a lower outer band beneath this same spout and records the remaining wet paths.
+
 ### Keep the jamb discharges at their own levels
 
 At the west jamb the existing air bridge has its nominal discharge at X5088/Y4102/+217, 67 mm above the +150 apron. The closest apron edge is 12 mm away in plan, leaving 8 mm under the 4 mm relative challenge. The high wing ends at X5050 with its trough at +298.25. Water from the bridge would have to climb **81.25 mm** to reach the wing. The bridge falls only 2 mm on each axis. Its actual finished levels and a water test must establish discharge to the apron. Capture upper jamb water separately on a fixed, folded metal tongue pitched over the wing's closed end. Mirror the detail at the east jamb. Both wings retain their two visible spouts.
