@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 12,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ad2ff9b2-d018-4285-a6ba-29cc42cf6ae5",
   "holder": {
     "kind": "chatgpt",
     "label": "zerg-rwt-warning-20261213"
   },
   "claimedAt": "2026-12-13T10:22:46.031Z",
-  "heartbeatAt": "2026-12-13T14:35:41.659Z",
-  "expiresAt": "2026-12-13T15:20:41.659Z",
+  "heartbeatAt": "2026-12-13T15:02:34.674Z",
+  "expiresAt": "2026-12-13T15:02:34.674Z",
   "branch": "work/zerg-rwt-warning-20261213",
   "note": "Owner-directed 07; successors to #1762 and 588cec08; bounded warning replay on current main",
   "predecessor": {
@@ -39,5 +39,7 @@
   "checkpoint": {
     "evidence": "Exact #1795 31447dd2e89bcfe75280cf6f70c9db1c9dcbb055. Four main validation jobs and complete wind, ADE and PLT workflows passed. Full repository health remains in progress on host run 49116779507.",
     "next": "Verify full health and canonical publication preflight on the exact current ancestry before merge and lease release."
-  }
+  },
+  "releasedAt": "2026-12-13T15:02:34.674Z",
+  "releaseReason": "handoff"
 }
