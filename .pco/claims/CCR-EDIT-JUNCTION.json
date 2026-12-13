@@ -9,12 +9,13 @@
     "label": "GZR-06 Edit Propagation Command"
   },
   "claimedAt": "2026-12-13T10:37:38.786Z",
-  "heartbeatAt": "2026-12-13T10:37:38.786Z",
-  "expiresAt": "2026-12-13T13:37:38.786Z",
+  "heartbeatAt": "2026-12-13T12:36:45.588Z",
+  "expiresAt": "2026-12-13T15:36:45.588Z",
   "checkpoint": {
-    "evidence": "Issue #1672 comment 7670515656 and accepted source fa75345a",
-    "next": "Compile-prove both edit domains and validate plan before accepting a portable draft."
+    "evidence": "Issue #1672 comment 7672300176. Exact 54adc91b ADE, PLT, native, finite, ground and publication results passed; main 26c382ca adds independent Plant evidence.",
+    "next": "Fast-forward reconcile current main, verify exact hosted health and canonical preflight, then ordinary merge and Pages."
   },
   "branch": "work/gzr06-edit-junction",
-  "note": "Explicit bounded bootstrap; temporarily undispatchable from accepted main until registration."
+  "note": "Explicit bounded bootstrap; temporarily undispatchable from accepted main until registration.",
+  "pr": 1793
 }
