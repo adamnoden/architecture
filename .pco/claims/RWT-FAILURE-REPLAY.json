@@ -9,8 +9,8 @@
     "label": "zerg-rwt-warning-20261213"
   },
   "claimedAt": "2026-12-13T10:22:46.031Z",
-  "heartbeatAt": "2026-12-13T11:42:50.301Z",
-  "expiresAt": "2026-12-13T12:27:50.301Z",
+  "heartbeatAt": "2026-12-13T12:04:13.133Z",
+  "expiresAt": "2026-12-13T12:49:13.133Z",
   "branch": "work/zerg-rwt-warning-20261213",
   "note": "Owner-directed 07; successors to #1762 and 588cec08; bounded warning replay on current main",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1795,
   "checkpoint": {
-    "evidence": "PR #1795 exact d90d56227eac6aba4c7b74e32d0bd017a96bcfd4. Independent CLI, source tests and scoped TS passed. PLT completed successfully; full validate-pr and hosted preflight remain queued.",
-    "next": "Verify exact hosted checks, live main and this generation, then publish only after canonical preflight."
+    "evidence": "Exact #1795 d90d56227eac6aba4c7b74e32d0bd017a96bcfd4. PLT and ADE hosted proofs passed. Validation run 49101431414 has publication, finite joint and ground editor jobs in progress.",
+    "next": "Wait for required exact-head checks and verify the fresh hosted canonical preflight before merge and release."
   }
 }
