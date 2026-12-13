@@ -9,6 +9,8 @@ from itertools import pairwise
 from pathlib import Path
 
 from ground_core_paths import paths_figure, shaft_core_paths
+from court_wall_damp_break import compare_damp_break
+from court_wall_damp_break_plate import damp_break_plate
 from court_wall_tray import compare_court_tray, tray_figure
 from subfloor_vent_path import compare_path
 
@@ -22,6 +24,17 @@ def read_source(source):
     blob = subprocess.check_output(['git', 'hash-object', '--stdin'], input=raw, cwd=ROOT).decode().strip()
     assert blob == source['blob'], source['path']
     return json.loads(raw)
+
+
+def court_damp_break(control, tray, source_refs, sources, perimeter, concrete_paths):
+    keys = ('HAD', 'ordinaryOuter', 'ordinaryWall', 'STRgrid', 'court')
+    try:
+        current = {key: json.loads((ROOT / source_refs[key]['path']).read_text()) for key in keys}
+    except FileNotFoundError as missing:
+        path = Path(missing.filename).relative_to(ROOT)
+        return {'status': 'withdrawn', 'reason': f'Missing current source {path}.'}
+    section = next(row for row in perimeter['straightSections'] if row['wall'] == 'court-south')
+    return compare_damp_break(control, tray, sources, current, section, concrete_paths)
 
 
 def batch_comparison(control, floor, area, thickness):
@@ -462,6 +475,9 @@ def produce():
     floor_budget = families['floorWallField']['aggregate_m3_per_h_at50Pa']
     opening_budget = families['completeOpeningsIncludingThreeDoorThresholds']['aggregate_m3_per_h_at50Pa']
     assert sources['court']['joinedCandidate']['finiteAirLedger']['sharedAllOpeningsBudget_m3_per_h'] == opening_budget
+    concrete_paths = shaft_core_paths(grid['heads'], crossings, slab, stack['innerDpc'], stair['midlanding_slab']['bottom'])
+    tray = compare_court_tray(control['courtWallTray'], sources)
+    perimeter = straight_perimeter(sources, slab)
     return {
         'status': control['status'], 'sources': control['sources'], 'admission': control['admission'],
         'actualFloor': {'stack': stack, 'physicalArea_m2': area, 'areaParts_m2': floor['physicalAreaM2'],
@@ -477,14 +493,14 @@ def produce():
         'ventMouthComparison': vent_mouths(control['ventMouth'], vent, had, grid),
         'solumFallTrial': solum_fall(control['ventCrossing'], had, void),
         'ventCrossingPath': compare_path(control['ventCrossing'], had, grid, sources['RWTlowerTrack'], vent, void),
-        'directShaftCorePaths': shaft_core_paths(grid['heads'], crossings, slab, stack['innerDpc'],
-                                                stair['midlanding_slab']['bottom']),
-        'courtWallTray': compare_court_tray(control['courtWallTray'], sources),
+        'directShaftCorePaths': concrete_paths,
+        'courtWallTray': tray,
+        'courtDampBreak': court_damp_break(control['courtDampBreak'], tray, control['sources'], sources, perimeter, concrete_paths),
         'proposedMonolithicCastUnion': cast_union(had, grid, floor, slab),
         'batchComparison': batch, 'binderEvidence': control['binderEvidence'], 'curingAndJoint': control['curingAndJoint'],
         'airAndCapillaryRegister': {
             'ordinaryDpcControl': ordinary['bondedMineralBase'], 'ordinaryAirRoute': ordinary['airRouteControl'],
-            'proposedStraightPerimeter': straight_perimeter(sources, slab),
+            'proposedStraightPerimeter': perimeter,
             'wallBases': bases, 'threeSourceProposedRCCrossings': crossings, 'groundToe': toe,
             'proposedFoundationShaftCount': grid['headCount'], 'openingCuts': doors,
             'capillaryPaths': [
@@ -706,6 +722,7 @@ if __name__ == '__main__':
                HERE / 'subfloor-vent-mouth.svg': mouth_figure(result),
                HERE / 'subfloor-vent-crossing.svg': path_figure(result),
                HERE / 'court-wall-tray.svg': tray_figure(result['courtWallTray']),
+               HERE / 'court-wall-damp-break.svg': damp_break_plate(result['courtDampBreak']),
                HERE / 'ground-core-paths.svg': paths_figure(result['directShaftCorePaths'])}
     for path, contents in outputs.items():
         if args.check:
