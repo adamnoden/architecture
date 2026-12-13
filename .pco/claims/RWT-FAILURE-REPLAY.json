@@ -9,8 +9,8 @@
     "label": "zerg-rwt-warning-20261213"
   },
   "claimedAt": "2026-12-13T10:22:46.031Z",
-  "heartbeatAt": "2026-12-13T12:33:55.151Z",
-  "expiresAt": "2026-12-13T13:18:55.151Z",
+  "heartbeatAt": "2026-12-13T12:58:25.141Z",
+  "expiresAt": "2026-12-13T13:43:25.141Z",
   "branch": "work/zerg-rwt-warning-20261213",
   "note": "Owner-directed 07; successors to #1762 and 588cec08; bounded warning replay on current main",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1795,
   "checkpoint": {
-    "evidence": "PR #1795 at d90d56227eac6aba4c7b74e32d0bd017a96bcfd4. Four exact validate-pr jobs pass and full health is running. Six of twelve signed wind shards pass; ADE and PLT pass.",
-    "next": "Verify exact full health, signed proof and canonical publication preflight. Check current main and this generation, then publish through the normal gate."
+    "evidence": "PR #1795 44495a4d89be3378f39795766cdfaed71d284fbe. Current-main reconciliation inherits seven disjoint Plant study files. Exact fresh hosted run 49110856729 has all five validation jobs queued.",
+    "next": "Verify exact hosted checks and canonical publication preflight before publishing or handing off."
   }
 }
