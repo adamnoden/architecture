@@ -1,44 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 30,
-  "state": "released",
-  "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
+  "generation": 31,
+  "state": "claimed",
+  "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg Rush G 120 mm Study bay"
+    "label": "Giga 03 Study lighting segment"
   },
-  "claimedAt": "2026-12-12T16:28:50.196Z",
-  "heartbeatAt": "2026-12-12T16:44:40.878Z",
-  "expiresAt": "2026-12-12T16:44:40.878Z",
-  "checkpoint": {
-    "evidence": "Remote 0c5af399d0b55f2a553e2d1c06ba73d55aaac1e9 tree837c5e9cc851d7399f11577bd93901703ea2269a base08c7a899. 5/5 independent replay, reversed order -6.63427 vs +33.36573 mm. Typecheck and integrity pass. project/ias/study-lighting-deep-bay-result.md",
-    "next": "Root or next canonical claimant after registry. Acquire fresh lease and reconcile once with main. No depth variants. Preserve #1760. Explicitly state D7.5–9.5 rail within D0–27 lining has no embed detail.",
-    "blocker": "Rejected. Shell minimum97.35 vs75 retaining D43. Grip straight91 vs73, bare17 vs20. Side band186 vs185. Rests need23 more separation. No installation or handling credit."
-  },
-  "branch": "work/zerg-study-120-bay-20261212",
+  "claimedAt": "2026-12-13T10:18:42.180Z",
+  "heartbeatAt": "2026-12-13T10:18:42.180Z",
+  "expiresAt": "2026-12-13T11:48:42.180Z",
+  "branch": "work/giga-03-study-lighting-segment-20261213",
   "predecessor": {
-    "leaseId": "6a3f62f2-ead8-472d-a25f-bd5e0abd2d07",
-    "generation": 29,
-    "branch": "work/zerg-study-high-transfer-20261212",
-    "pr": 1760,
+    "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
+    "generation": 30,
+    "branch": "work/zerg-study-120-bay-20261212",
     "checkpoint": {
-      "evidence": "Draft #1760 5487c1dde068155a8056c88ec7b977e54380d193 treed3ce0e511b1012d4cf6aa6a2a3d854cc5aa3dc68. 13/13, book7653048073. Unadmitted G2/G3 4585832b830eb4d504e62065152eb259fe82c7e4 G4 422e2408dc194a4baef1f5ec7646e2c8f1688912 G5 4252523ba25d73d434baef6473b6f83fc224a575 comments7653243083,7654801198,7655252182.",
-      "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
-      "blocker": "Green Validate48982738804 now stale. No complete accessible replacement."
+      "evidence": "Remote 0c5af399d0b55f2a553e2d1c06ba73d55aaac1e9 tree837c5e9cc851d7399f11577bd93901703ea2269a base08c7a899. 5/5 independent replay, reversed order -6.63427 vs +33.36573 mm. Typecheck and integrity pass. project/ias/study-lighting-deep-bay-result.md",
+      "next": "Root or next canonical claimant after registry. Acquire fresh lease and reconcile once with main. No depth variants. Preserve #1760. Explicitly state D7.5–9.5 rail within D0–27 lining has no embed detail.",
+      "blocker": "Rejected. Shell minimum97.35 vs75 retaining D43. Grip straight91 vs73, bare17 vs20. Side band186 vs185. Rests need23 more separation. No installation or handling credit."
     }
   },
   "recoverySource": {
-    "leaseId": "6a3f62f2-ead8-472d-a25f-bd5e0abd2d07",
-    "generation": 29,
-    "branch": "work/zerg-study-high-transfer-20261212",
-    "pr": 1760,
+    "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
+    "generation": 30,
+    "branch": "work/zerg-study-120-bay-20261212",
     "checkpoint": {
-      "evidence": "Draft #1760 5487c1dde068155a8056c88ec7b977e54380d193 treed3ce0e511b1012d4cf6aa6a2a3d854cc5aa3dc68. 13/13, book7653048073. Unadmitted G2/G3 4585832b830eb4d504e62065152eb259fe82c7e4 G4 422e2408dc194a4baef1f5ec7646e2c8f1688912 G5 4252523ba25d73d434baef6473b6f83fc224a575 comments7653243083,7654801198,7655252182.",
-      "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
-      "blocker": "Green Validate48982738804 now stale. No complete accessible replacement."
+      "evidence": "Remote 0c5af399d0b55f2a553e2d1c06ba73d55aaac1e9 tree837c5e9cc851d7399f11577bd93901703ea2269a base08c7a899. 5/5 independent replay, reversed order -6.63427 vs +33.36573 mm. Typecheck and integrity pass. project/ias/study-lighting-deep-bay-result.md",
+      "next": "Root or next canonical claimant after registry. Acquire fresh lease and reconcile once with main. No depth variants. Preserve #1760. Explicitly state D7.5–9.5 rail within D0–27 lining has no embed detail.",
+      "blocker": "Rejected. Shell minimum97.35 vs75 retaining D43. Grip straight91 vs73, bare17 vs20. Side band186 vs185. Rests need23 more separation. No installation or handling credit."
     }
-  },
-  "releasedAt": "2026-12-12T16:44:40.878Z",
-  "releaseReason": "handoff"
+  }
 }
