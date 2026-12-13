@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1040" role="img" aria-labelledby="title description">
+<title id="title">Plant vessel · first change of support</title>
+<desc id="description">The occupied Plant comparison stops at the proposed overlap between native and mobile supports. The swept geometry to the shifted exterior rest remains conditional.</desc>
+<metadata id="plant-source-bindings">{"reviewSourceDigest":"114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7","guardCaseDigest":"ff129082767b8390c18dc3156b350853d00573e058f210bd979c15c62046a096","supportCaseState":"held","topTpCentreZMm":1730,"restMm":[12690,4575],"movingGuardClearanceMm":35,"openGuardClearanceMm":40.0,"requiredGuardClearanceMm":25}</metadata>
+<defs>
+      <pattern id="fixed" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="7" height="7" fill="#e7e9e6"/><path d="M0 0v7" stroke="#b3bbb7" stroke-width="2"/>
+      </pattern>
+      <style>
+        text{font-family:Arial,sans-serif;fill:#233636}
+        .title{font-size:35px;font-weight:bold}
+        .sub{font-size:17px}
+        .label{font-size:16px;font-weight:bold}
+        .small{font-size:14px}
+        .tiny{font-size:12px}
+        .num{font-size:12px;font-weight:bold;letter-spacing:1px}
+        .alert{fill:#9d3f28}
+        .muted{fill:#526765}
+        .bearing{fill:#f6ece3;stroke:#9d3f28;stroke-dasharray:4 5}
+        .reserve{fill:#eff5f3;stroke:#297067;stroke-width:1.7;stroke-dasharray:5 5}
+        .datum{stroke:#74807c;stroke-width:1;stroke-dasharray:5 4}
+        .dim{stroke:#526765;stroke-width:1;fill:none}
+      </style>
+    </defs>
+<rect x="0" y="0" width="1320" height="1040" fill="#fcfbf6"/>
+<text x="37" y="56" class="title" >Plant vessel · first change of support</text>
+<text x="38" y="88" class="sub muted" >Occupied Plant with the fitted east-frame comparison · all dimensions in mm</text>
+<text x="38" y="116" class="sub alert" >HOLD before first movement. The load path from vessel into a second support is unproved.</text>
+<text x="39" y="151" class="label" >Transfer sequence · local sections</text>
+<text x="39" y="173" class="small muted" >Proposed architecture · a factory-approved captive base stays with the vessel. Its fixed dock and separate east receiver need an authored changeover.</text>
+<rect x="38" y="187" width="238" height="373" fill="#ffffff" stroke="#c9d2cd"/>
+<text x="52" y="211" class="num muted" >REPRESENTED BODY</text>
+<text x="52" y="240" class="label" >Installed</text>
+<line x1="53" y1="424" x2="261" y2="424" class="datum"/>
+<rect x="124.69999999999999" y="283.75" width="64.60000000000001" height="140.25" fill="#cad7d0" stroke="#415b53" stroke-width="1.5"/>
+<line x1="104" y1="283.75" x2="104" y2="424" class="dim"/>
+<line x1="100" y1="283.75" x2="108" y2="283.75" class="dim"/>
+<line x1="100" y1="424" x2="108" y2="424" class="dim"/>
+<text x="98" y="353.875" class="tiny muted" transform="rotate(-90 98 353.875)" text-anchor="middle">1650</text>
+<line x1="124.69999999999999" y1="271.75" x2="189.3" y2="271.75" class="dim"/>
+<line x1="124.69999999999999" y1="267.75" x2="124.69999999999999" y2="275.75" class="dim"/>
+<line x1="189.3" y1="267.75" x2="189.3" y2="275.75" class="dim"/>
+<text x="157.0" y="265.75" class="tiny muted" text-anchor="middle">Ø760</text>
+<text x="157" y="446" class="tiny alert" text-anchor="middle">Native contact unknown</text>
+<text x="54" y="467" class="small" >A captive base would stay</text>
+<text x="54" y="485" class="small" >with the factory vessel.</text>
+<text x="54" y="503" class="small" >Actual native contact is unknown.</text>
+<rect x="52" y="519" width="12" height="11" fill="url(#fixed)" stroke="#74807c"/>
+<text x="71" y="529" class="tiny muted" >Dock intended to carry</text>
+<rect x="52" y="538" width="12" height="11" class="reserve"/>
+<text x="71" y="548" class="tiny muted" >Receiver parked</text>
+<rect x="289" y="187" width="238" height="373" fill="#ffffff" stroke="#9d3f28"/>
+<text x="303" y="211" class="num alert" >FIRST HOLD</text>
+<text x="303" y="240" class="label" >First overlap</text>
+<line x1="304" y1="424" x2="512" y2="424" class="datum"/>
+<rect x="375.7" y="283.75" width="64.60000000000001" height="140.25" fill="#cad7d0" stroke="#415b53" stroke-width="1.5"/>
+<line x1="355" y1="283.75" x2="355" y2="424" class="dim"/>
+<line x1="351" y1="283.75" x2="359" y2="283.75" class="dim"/>
+<line x1="351" y1="424" x2="359" y2="424" class="dim"/>
+<text x="349" y="353.875" class="tiny muted" transform="rotate(-90 349 353.875)" text-anchor="middle">1650</text>
+<line x1="375.7" y1="271.75" x2="440.3" y2="271.75" class="dim"/>
+<line x1="375.7" y1="267.75" x2="375.7" y2="275.75" class="dim"/>
+<line x1="440.3" y1="267.75" x2="440.3" y2="275.75" class="dim"/>
+<text x="408.0" y="265.75" class="tiny muted" text-anchor="middle">Ø760</text>
+<text x="408" y="446" class="tiny alert" text-anchor="middle">First overlap unauthored</text>
+<text x="305" y="467" class="small" >Engage a separate receiver</text>
+<text x="305" y="485" class="small" >from the east. Prove both</text>
+<text x="305" y="503" class="small" >contact sets and floor bearing.</text>
+<rect x="303" y="519" width="12" height="11" fill="url(#fixed)" stroke="#74807c"/>
+<text x="322" y="529" class="tiny muted" >Dock stays engaged</text>
+<rect x="303" y="538" width="12" height="11" class="reserve"/>
+<text x="322" y="548" class="tiny muted" >Receiver engages</text>
+<rect x="540" y="187" width="238" height="373" fill="#ffffff" stroke="#c9d2cd"/>
+<text x="554" y="211" class="num muted" >WITHHELD</text>
+<text x="554" y="240" class="label" >Moving</text>
+<line x1="555" y1="424" x2="763" y2="424" class="datum"/>
+<rect x="623.725" y="268.45" width="70.55000000000001" height="155.55" class="reserve"/>
+<line x1="604" y1="268.45" x2="604" y2="424" class="dim"/>
+<line x1="600" y1="268.45" x2="608" y2="268.45" class="dim"/>
+<line x1="600" y1="424" x2="608" y2="424" class="dim"/>
+<text x="598" y="346.225" class="tiny muted" transform="rotate(-90 598 346.225)" text-anchor="middle">1830</text>
+<line x1="623.725" y1="256.45" x2="694.275" y2="256.45" class="dim"/>
+<line x1="623.725" y1="252.45" x2="623.725" y2="260.45" class="dim"/>
+<line x1="694.275" y1="252.45" x2="694.275" y2="260.45" class="dim"/>
+<text x="659.0" y="250.45" class="tiny muted" text-anchor="middle">Ø830</text>
+<text x="659" y="446" class="tiny alert" text-anchor="middle">Receiver takes load unproved</text>
+<text x="556" y="467" class="small" >Release fixed bearing only</text>
+<text x="556" y="485" class="small" >after receiver acceptance.</text>
+<text x="556" y="503" class="small" >Retain positive capture.</text>
+<rect x="554" y="519" width="12" height="11" fill="url(#fixed)" stroke="#74807c"/>
+<text x="573" y="529" class="tiny muted" >Dock releases</text>
+<rect x="554" y="538" width="12" height="11" class="reserve"/>
+<text x="573" y="548" class="tiny muted" >Receiver carries</text>
+<rect x="791" y="187" width="238" height="373" fill="#ffffff" stroke="#c9d2cd"/>
+<text x="805" y="211" class="num muted" >WITHHELD</text>
+<text x="805" y="240" class="label" >Clear of fixed bed</text>
+<line x1="806" y1="424" x2="1014" y2="424" class="datum"/>
+<rect x="874.725" y="268.45" width="70.55000000000001" height="155.55" class="reserve"/>
+<line x1="855" y1="268.45" x2="855" y2="424" class="dim"/>
+<line x1="851" y1="268.45" x2="859" y2="268.45" class="dim"/>
+<line x1="851" y1="424" x2="859" y2="424" class="dim"/>
+<text x="849" y="346.225" class="tiny muted" transform="rotate(-90 849 346.225)" text-anchor="middle">1830</text>
+<line x1="874.725" y1="256.45" x2="945.275" y2="256.45" class="dim"/>
+<line x1="874.725" y1="252.45" x2="874.725" y2="260.45" class="dim"/>
+<line x1="945.275" y1="252.45" x2="945.275" y2="260.45" class="dim"/>
+<text x="910.0" y="250.45" class="tiny muted" text-anchor="middle">Ø830</text>
+<text x="910" y="446" class="tiny alert" text-anchor="middle">Fixed bed separation unproved</text>
+<text x="807" y="467" class="small" >Prove separation from the dock</text>
+<text x="807" y="485" class="small" >with the full moving hardware</text>
+<text x="807" y="503" class="small" >inside the declared gauge.</text>
+<rect x="805" y="519" width="12" height="11" fill="url(#fixed)" stroke="#74807c"/>
+<text x="824" y="529" class="tiny muted" >Dock stays fixed</text>
+<rect x="805" y="538" width="12" height="11" class="reserve"/>
+<text x="824" y="548" class="tiny muted" >Receiver departs</text>
+<rect x="1042" y="187" width="238" height="373" fill="#ffffff" stroke="#c9d2cd"/>
+<text x="1056" y="211" class="num muted" >WITHHELD</text>
+<text x="1056" y="240" class="label" >On transport receiver</text>
+<line x1="1057" y1="424" x2="1265" y2="424" class="datum"/>
+<rect x="1125.725" y="268.45" width="70.55000000000001" height="155.55" class="reserve"/>
+<line x1="1106" y1="268.45" x2="1106" y2="424" class="dim"/>
+<line x1="1102" y1="268.45" x2="1110" y2="268.45" class="dim"/>
+<line x1="1102" y1="424" x2="1110" y2="424" class="dim"/>
+<text x="1100" y="346.225" class="tiny muted" transform="rotate(-90 1100 346.225)" text-anchor="middle">1830</text>
+<line x1="1125.725" y1="256.45" x2="1196.275" y2="256.45" class="dim"/>
+<line x1="1125.725" y1="252.45" x2="1125.725" y2="260.45" class="dim"/>
+<line x1="1196.275" y1="252.45" x2="1196.275" y2="260.45" class="dim"/>
+<text x="1161.0" y="250.45" class="tiny muted" text-anchor="middle">Ø830</text>
+<text x="1161" y="446" class="tiny alert" text-anchor="middle">Receiver bearing only unproved</text>
+<text x="1058" y="467" class="small" >Prove receiver-only bearing</text>
+<text x="1058" y="485" class="small" >and restraint. Reverse the</text>
+<text x="1058" y="503" class="small" >changeover before reinstating.</text>
+<rect x="1056" y="519" width="12" height="11" fill="url(#fixed)" stroke="#74807c"/>
+<text x="1075" y="529" class="tiny muted" >Dock remains clear</text>
+<rect x="1056" y="538" width="12" height="11" class="reserve"/>
+<text x="1075" y="548" class="tiny muted" >Receiver restrained</text>
+<text x="38" y="599" class="label" >Conditional route to the shifted exterior rest · plan</text>
+<text x="38" y="623" class="small muted" >Conditional beyond the local changeover. Threshold bearing and exterior receiver remain unqualified.</text>
+<rect x="57.0" y="639.1605" width="302.11650000000003" height="275.7065" fill="#f2eee3" stroke="#74807c"/>
+<rect x="436.88700000000006" y="685.0999999999999" width="291.90000000000003" height="291.90000000000003" fill="#e5efeb" stroke="#74807c"/>
+<rect x="265.29150000000004" y="639.1605" width="90.35000000000001" height="41.7" fill="url(#fixed)" stroke="#74807c"/>
+<rect x="57.417" y="692.05" width="76.45" height="97.30000000000001" fill="url(#fixed)" stroke="#74807c"/>
+<rect x="277.03700000000003" y="887.067" width="76.45" height="27.800000000000004" fill="url(#fixed)" stroke="#74807c"/>
+<rect x="359.11650000000003" y="879.7" width="72.21050000000001" height="35.167" fill="url(#fixed)" stroke="#74807c"/>
+<rect x="359.11650000000003" y="639.1605" width="72.21050000000001" height="87.63950000000001" fill="url(#fixed)" stroke="#74807c"/>
+<circle cx="203.36700000000002" cy="702.4749999999999" r="41.7" fill="url(#fixed)" stroke="#74807c"/>
+<polyline points="119.68900000000001,852.178 212.40200000000002,852.178 212.40200000000002,808.81 286.76700000000005,808.81 335.41700000000003,806.725 514.7270000000001,806.725" fill="none" stroke="#297067" stroke-opacity=".13" stroke-width="115.37" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="119.68900000000001,852.178 212.40200000000002,852.178 212.40200000000002,808.81 286.76700000000005,808.81 335.41700000000003,806.725 514.7270000000001,806.725" fill="none" stroke="#297067" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="119.68900000000001" cy="852.178" r="57.685" fill="none" stroke="#297067" stroke-dasharray="5 5"/>
+<circle cx="117.18700000000001" cy="851.9" r="52.82000000000001" fill="#cad7d0" stroke="#415b53" stroke-width="1.5"/>
+<circle cx="117.18700000000001" cy="851.9" r="4" fill="#9d3f28"/>
+<circle cx="514.7270000000001" cy="806.725" r="57.685" class="reserve"/>
+<circle cx="514.7270000000001" cy="806.725" r="3" fill="#297067"/>
+<text x="64.0" y="660.1605" class="label" >Plant</text>
+<text x="445.88700000000006" y="706.0999999999999" class="label" >Exterior deck</text>
+<text x="117.18700000000001" y="871.9" class="num alert" text-anchor="middle">HOLD</text>
+<text x="514.7270000000001" y="827.725" class="num muted" text-anchor="middle">REST</text>
+<text x="43" y="1000" class="tiny muted" >Fitted clear opening 1100 × 2300 · exterior deck 2100 × 2100</text>
+<rect x="780" y="642" width="501" height="334" fill="#ffffff" stroke="#c9d2cd"/>
+<text x="800" y="669" class="label" >The dimensions that govern the first change</text>
+<text x="800" y="695" class="small" >Installed body at X9830 / Y4250.</text>
+<text x="800" y="714" class="small" >Jacket to west / south finish 53 / 73.</text>
+<text x="800" y="733" class="small" >First gauge centre at X9848 / Y4248.</text>
+<text x="800" y="752" class="small" >Adverse jacket-to-gauge spare 16.89.</text>
+<text x="800" y="771" class="small" >Height difference 180 above jacket, 100 above T&amp;P centre (Z1730).</text>
+<text x="800" y="790" class="small" >These height differences precede support, fittings and stroke.</text>
+<text x="800" y="809" class="small" >Throat 903 · space beside gauge 73.</text>
+<text x="800" y="828" class="small" >Exterior rest at X12690 / Y4575.</text>
+<text x="800" y="847" class="small" >Guard moving / open 35 / 40 against 25.</text>
+<line x1="800" y1="861" x2="1261" y2="861" stroke="#c9d2cd"/>
+<rect x="800" y="878" width="25" height="15" fill="url(#fixed)" stroke="#74807c"/>
+<text x="834" y="890" class="tiny muted" >Retained plan object or fitted fabric</text>
+<rect x="800" y="902" width="25" height="15" fill="#cad7d0" stroke="#415b53"/>
+<text x="834" y="914" class="tiny muted" >Represented vessel body</text>
+<rect x="800" y="926" width="25" height="15" class="reserve"/>
+<text x="834" y="938" class="tiny muted" >Conditional moving envelope</text>
+<line x1="800" y1="957" x2="825" y2="957" class="datum"/>
+<text x="834" y="961" class="tiny muted" >Occupied FFL datum in indoor sections</text>
+<text x="780" y="1000" class="tiny muted" >Main fa75345a5be8 · occupied review 114766f04c763510 · guard #1779</text>
+</svg>
