@@ -1,38 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 3,
+  "generation": 4,
   "state": "claimed",
-  "leaseId": "8929f585-3379-488c-92ac-36669943310a",
+  "leaseId": "8ba62794-53b0-492e-8cb0-aa6c9c506431",
   "holder": {
-    "kind": "chatgpt",
-    "label": "Wick ADE Study DRAFT recovery 20261212"
+    "kind": "codex",
+    "label": "GZR-09 Study editor integrator"
   },
-  "claimedAt": "2026-12-12T21:41:42.011Z",
-  "heartbeatAt": "2026-12-12T21:43:46.965Z",
-  "expiresAt": "2026-12-13T00:43:46.965Z",
+  "claimedAt": "2026-12-13T10:36:24.734Z",
+  "heartbeatAt": "2026-12-13T10:36:24.734Z",
+  "expiresAt": "2026-12-13T11:21:24.734Z",
   "checkpoint": {
-    "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; preserved DRAFT and test blobs 11f2aeef and 6d2c983a from exact Work; Pages admission false",
-    "next": "Complete scoped source-bound persistence proof and hand receipt to sole UI integrator; no feature mutation, admission or release"
+    "evidence": "Draft #1774, locally composed current-main closed tree fe557707. Current native build awaits hosted replay.",
+    "next": "Verify exact closed candidate against current source with admission disabled."
   },
-  "branch": "work/wick-study-ui-closed-recovery-20261212",
+  "branch": "work/gzr-09-study-editor-20261213",
+  "note": "Owner-directed integration of recovered closed Study candidate. Connector CAS used after executor delays.",
   "predecessor": {
-    "leaseId": "b0104594-0fbd-40c8-b820-c587c6d4c86b",
-    "generation": 2,
-    "branch": "work/zerg-study-public-20261212",
+    "leaseId": "8929f585-3379-488c-92ac-36669943310a",
+    "generation": 3,
+    "branch": "work/wick-study-ui-closed-recovery-20261212",
+    "pr": 1774,
     "checkpoint": {
-      "evidence": "Draft engine on work/zerg-study-draft-20261212 at a0d9e6d66b0ef1913d2025c599a29c0889a37e0b over ef638504. 7/7 native and targeted strict TypeScript passed. Independent 340-transition model matched.",
-      "next": "Integrate isolated Study controls with the UI and verify actual browser Web Lock behaviour. Associate the ordinary public integration PR after creation."
+      "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; preserved DRAFT and test blobs 11f2aeef and 6d2c983a from exact Work; Pages admission false",
+      "next": "Complete scoped source-bound persistence proof and hand receipt to sole UI integrator; no feature mutation, admission or release"
     }
   },
   "recoverySource": {
-    "leaseId": "b0104594-0fbd-40c8-b820-c587c6d4c86b",
-    "generation": 2,
-    "branch": "work/zerg-study-public-20261212",
+    "leaseId": "8929f585-3379-488c-92ac-36669943310a",
+    "generation": 3,
+    "branch": "work/wick-study-ui-closed-recovery-20261212",
+    "pr": 1774,
     "checkpoint": {
-      "evidence": "Draft engine on work/zerg-study-draft-20261212 at a0d9e6d66b0ef1913d2025c599a29c0889a37e0b over ef638504. 7/7 native and targeted strict TypeScript passed. Independent 340-transition model matched.",
-      "next": "Integrate isolated Study controls with the UI and verify actual browser Web Lock behaviour. Associate the ordinary public integration PR after creation."
+      "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; preserved DRAFT and test blobs 11f2aeef and 6d2c983a from exact Work; Pages admission false",
+      "next": "Complete scoped source-bound persistence proof and hand receipt to sole UI integrator; no feature mutation, admission or release"
     }
-  },
-  "pr": 1774
+  }
 }
