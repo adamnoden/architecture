@@ -1,0 +1,34 @@
+{
+  "schema": "str-north-loggia-seat-closure-inputs/1",
+  "sectionXMm": 7300,
+  "rejectedControlXMm": 7505.625,
+  "comparisonHead": "a28e9032ead55d7cf793d756cc7a88f796176ab0",
+  "raisedSeat": {
+    "roofRiseMm": 132.40535027549902,
+    "primaryDepthNormalMm": 200,
+    "masonryHeadZMm": 6830,
+    "receiverSizeMm": [140, 140],
+    "receiverDepthMm": 150,
+    "lowerBedMm": 10,
+    "bearingSizeMm": [60, 100],
+    "upperBedMm": 10,
+    "soleDepthMm": 12,
+    "settingEachMm": 10,
+    "minimumHeelStockMm": 10,
+    "heelCapture": "proposed",
+    "transferToPortal": "unlocated",
+    "footingCapture": {
+      "portal-court/west": "unlocated",
+      "portal-court/east": "unlocated",
+      "portal-garden/west": "unlocated",
+      "portal-garden/east": "unlocated"
+    }
+  },
+  "successorPassages": {
+    "westXMm": 4155,
+    "eastXMm": 7845,
+    "grossWidthMm": 40,
+    "finishDepthMm": 27,
+    "settingEachMm": 10
+  }
+}
