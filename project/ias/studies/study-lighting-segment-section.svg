@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title description">
+<title id="title">Study north lighting — one sleeve and two unresolved ends</title>
+<desc id="description">A finished elevation of the original Study bay, dimensioned section of the lighting sleeve and both adjacent bends, and the five stages a short replacement would have to pass. Neither the north handoff nor a shorter segment reaches reinstatement on the current owned geometry.</desc>
+<metadata>Source main fa75345a5be86c81d6322dc514ba5f60d2b7e358. Current drawings refer to project/ias/studies/working-study-lighting.results.json: lighting.commonRoom.walls[north-door], lighting.circuit.feeders[DB-UTILITY/L3/STUDY-LIGHTING], lighting.circuit.sourceBox, lighting.construction.localHomeRunComparison. Sleeve dimensions refer to lighting-component-references.json: circuitDesign.installation. Earlier rejected or unadopted comparisons refer to #1750, #1760 and first-lighting-lining.results.json. Lamp silhouette references https://www.anglepoise.com/product/type-80-wall-light-matte-black/ and uses the published 145 by 160 shade and 90 wall plate. Finish unspecified. All engineering dimensions are millimetres.</metadata>
+<defs>
+  <pattern id="core-hatch" width="3" height="3" patternUnits="userSpaceOnUse">
+    <rect width="3" height="3" fill="#dedfda"/>
+    <path d="M-1 1L1-1M0 3L3 0M2 4L4 2" stroke="#afb5b0" stroke-width=".27"/>
+  </pattern>
+  <pattern id="cut-hatch" width="2" height="2" patternUnits="userSpaceOnUse">
+    <path d="M-1 1L1-1M0 2L2 0M1 3L3 1" stroke="#96583f" stroke-width=".22"/>
+  </pattern>
+</defs>
+<style>
+  text { fill:#24312e; font-family:"Liberation Sans",Arial,sans-serif; }
+  .paper { fill:#fbf8f0; }
+  .title,.heading,.large { font-family:"Liberation Serif",Georgia,serif; }
+  .title { font-size:10.6px; letter-spacing:-.11px; }
+  .heading { font-size:5.1px; }
+  .large { font-size:5.6px; }
+  .kicker { font-size:2.8px; font-weight:700; letter-spacing:.44px; }
+  .body { font-size:3px; }
+  .small,.dim { font-size:2.7px; }
+  .tiny { font-size:2.35px; }
+  .strong { font-weight:700; }
+  .muted { fill:#53625c; }
+  .alert { fill:#913b2b; }
+  .rule { stroke:#66776e; stroke-width:.29; }
+  .faint { stroke:#a8aba0; stroke-width:.22; }
+  .guide { stroke:#6d7d73; stroke-width:.27; stroke-dasharray:1.3 1; fill:none; }
+  .leader { stroke:#536b60; stroke-width:.28; fill:none; }
+  .leader-alert { stroke:#913b2b; stroke-width:.38; fill:none; }
+  .dim { stroke:#435754; stroke-width:.28; }
+  .measure { stroke:none; }
+  .dim-alert { stroke:#913b2b; stroke-width:.28; fill:#913b2b; font-size:2.7px; }
+  .dim-alert.measure { stroke:none; }
+  .oak-back { fill:#e1d6bd; }
+  .oak { fill:#d6b88c; stroke:#79694f; stroke-width:.23; }
+  .oak-adjacent { fill:#dcc39d; stroke:#79694f; stroke-width:.23; }
+  .oak-inset { fill:#d2ae7d; stroke:#79694f; stroke-width:.28; }
+  .skirt { fill:#b58d5f; stroke:#79694f; stroke-width:.25; }
+  .core { fill:url(#core-hatch); stroke:#717b75; stroke-width:.28; }
+  .lining { fill:#ddccb0; stroke:#867962; stroke-width:.28; }
+  .sleeve { fill:#5c716b; stroke:#425b55; stroke-width:.24; }
+  .bore { fill:#fbf8f0; }
+  .cable { fill:none; stroke:#9f4330; stroke-width:3.3; stroke-linecap:round; }
+  .axis { fill:none; stroke:#f0bf9c; stroke-width:.24; stroke-dasharray:1.2 .65; }
+  .hidden { stroke:#913b2b; stroke-width:.37; stroke-dasharray:1.3 1; fill:#fbf8f0; }
+  .retained { fill:#fbf8f0; stroke:#415f5b; stroke-width:.38; }
+  .lamp { fill:#53635a; stroke:#27352f; stroke-width:.17; }
+  .halo { stroke:#f2ce91; stroke-width:.31; }
+  .pot { fill:url(#cut-hatch); stroke:#913b2b; stroke-width:.39; }
+  .fixed { fill:#eee6d6; stroke:#79694f; stroke-width:.28; }
+  .call { fill:#fbf8f0; stroke:#7a887e; stroke-width:.32; }
+  .call-alert { fill:#fbf8f0; stroke:#913b2b; stroke-width:.38; }
+  .wash { fill:#eeeee6; }
+</style>
+<rect x="0" y="0" width="420" height="297" class="paper"/>
+<text x="13" y="13" class="kicker muted" text-anchor="start">OVID’S HOUSE  /  REFERENCE HOUSE  /  IAS–HAD</text>
+<text x="13" y="25" class="title" text-anchor="start">Study north lighting</text>
+<text x="13" y="34" class="body" text-anchor="start">DB-UTILITY/L3/STUDY-LIGHTING   ·   north sleeve at X960 / Z2925</text>
+<text x="406" y="17" class="kicker alert" text-anchor="end">DEVELOPMENT REVIEW</text>
+<text x="406" y="25" class="body" text-anchor="end">A3 · mm · no selected segment</text>
+<line x1="13" y1="39" x2="406" y2="39" class="rule"/>
+<text x="13" y="48" class="heading" text-anchor="start">Study side, lining closed</text>
+<text x="13" y="54" class="small muted" text-anchor="start">North-wall crop west of the door rough · 1:20 at A3</text>
+<rect x="25.0" y="62.0" width="46.025" height="155.0" class="oak-back"/>
+<rect x="25.0" y="209.5" width="46.025" height="7.5" class="skirt"/>
+<rect x="27.575" y="173.0" width="20.363" height="36.425" class="oak-adjacent"/>
+<rect x="27.575" y="81.5" width="20.363" height="90.425" class="oak-adjacent"/>
+<rect x="27.575" y="69.5" width="20.363" height="10.925" class="oak-adjacent"/>
+<rect x="48.088" y="81.5" width="20.363" height="30.5" class="oak"/>
+<rect x="48.088" y="69.5" width="20.363" height="10.925" class="oak"/>
+<rect x="48.025" y="112.0" width="20.5" height="97.5" class="oak-inset"/>
+<rect x="48.025" y="203.25" width="11.25" height="5.0" class="fixed"/>
+<rect x="58.575" y="159.85" width="4.3" height="4.3" class="fixed"/>
+<rect x="58.575" y="184.85" width="4.3" height="4.3" class="fixed"/>
+<rect x="64.775" y="209.5" width="6.0" height="7.5" class="skirt"/>
+<circle cx="60.725" cy="127.0" r="2.25" class="lamp"/>
+<path d="M59.145 125.5 H62.305 V129.05 L64.35 133.5 H57.1 L59.145 129.05 Z" class="lamp"/>
+<line x1="59.145" y1="129.05" x2="62.305" y2="129.05" class="halo"/>
+<circle cx="60.725" cy="162.0" r="0.48" class="call"/>
+<circle cx="60.725" cy="187.0" r="0.48" class="call"/>
+<line x1="25.0" y1="62.0" x2="71.025" y2="62.0" class="rule"/>
+<line x1="25.0" y1="217.0" x2="71.025" y2="217.0" class="rule"/>
+<line x1="71.025" y1="62.0" x2="71.025" y2="217.0" class="guide"/>
+<line x1="71.72500000000001" y1="62.0" x2="71.72500000000001" y2="217.0" class="faint"/>
+<rect x="52.775" y="68.0" width="1.5" height="1.5" class="retained"/>
+<path d="M54.525 68.75 H77 V62.7 H85" class="leader"/>
+<text x="86" y="63.5" class="small muted" text-anchor="start">Retained socket axis X1000 / Z2965</text>
+<circle cx="51.525" cy="70.75" r="1.23" class="hidden"/>
+<path d="M53.125 70.75 H80 V69.8 H85" class="leader-alert"/>
+<text x="86" y="69.5" class="body strong alert" text-anchor="start">Sleeve axis behind finish</text>
+<text x="86" y="74.2" class="small" text-anchor="start">X960 / Z2925</text>
+<path d="M68.45 78.0 H78 V85.5 H85" class="leader"/>
+<text x="86" y="85.2" class="body strong" text-anchor="start">Retained upper face</text>
+<text x="86" y="89.7" class="small" text-anchor="start">X891.25–1298.5 / Z2731.5–2950</text>
+<text x="86" y="93.8" class="small muted" text-anchor="start">North panel 1/2/0</text>
+<path d="M68.525 112.0 H85" class="leader"/>
+<text x="86" y="111.55" class="body strong" text-anchor="start">Top of lower service front</text>
+<text x="86" y="116.1" class="small" text-anchor="start">Z2100 · 825 below sleeve</text>
+<text x="86" y="120.3" class="small muted" text-anchor="start">Lower finish Y3082.5</text>
+<path d="M64.925 127.0 H85" class="leader"/>
+<text x="86" y="126.55" class="body strong" text-anchor="start">Type 80 W1 arrival light</text>
+<text x="86" y="131.1" class="small muted" text-anchor="start">Shade Ø145 × 160 · mount Z1800</text>
+<path d="M62.875 162.0 H85" class="leader"/>
+<text x="86" y="162.9" class="small" text-anchor="start">Switch</text>
+<path d="M62.875 187.0 H85" class="leader"/>
+<text x="86" y="187.9" class="small" text-anchor="start">Socket</text>
+<path d="M59.275 205.75 H85" class="leader"/>
+<text x="86" y="205.3" class="body strong" text-anchor="start">Fixed sourcebox lid</text>
+<text x="86" y="209.85" class="small" text-anchor="start">225 × 100 face · Z175–275</text>
+<text x="13" y="222" class="small muted" text-anchor="start">Room-kit joints retained. No new opening shown.</text>
+<text x="86" y="221.4" class="small" text-anchor="start">Door rough starts at X1350</text>
+<line x1="154" y1="44" x2="154" y2="224" class="faint"/>
+<text x="164" y="48" class="heading" text-anchor="start">Section through sleeve axis at Z2925</text>
+<text x="164" y="54" class="small muted" text-anchor="start">Plan section · Study at left, hall at right · 1:2 at A3</text>
+<line x1="219.0" y1="72" x2="219.0" y2="91" class="faint"/>
+<line x1="232.5" y1="72" x2="232.5" y2="91" class="faint"/>
+<line x1="302.5" y1="72" x2="302.5" y2="91" class="faint"/>
+<line x1="316.0" y1="72" x2="316.0" y2="91" class="faint"/>
+<line x1="219.0" y1="66" x2="316.0" y2="66" class="dim"/>
+<line x1="219.0" y1="64.5" x2="219.0" y2="67.5" class="dim"/>
+<line x1="316.0" y1="64.5" x2="316.0" y2="67.5" class="dim"/>
+<text x="267.5" y="64" class="dim measure" text-anchor="middle">194 full wall</text>
+<line x1="232.5" y1="74" x2="302.5" y2="74" class="dim"/>
+<line x1="232.5" y1="72.5" x2="232.5" y2="75.5" class="dim"/>
+<line x1="302.5" y1="72.5" x2="302.5" y2="75.5" class="dim"/>
+<text x="267.5" y="72" class="dim measure" text-anchor="middle">140 permanent core</text>
+<line x1="219.0" y1="82" x2="232.5" y2="82" class="dim"/>
+<line x1="219.0" y1="80.5" x2="219.0" y2="83.5" class="dim"/>
+<line x1="232.5" y1="80.5" x2="232.5" y2="83.5" class="dim"/>
+<text x="225.75" y="80" class="dim measure" text-anchor="middle">27</text>
+<line x1="302.5" y1="82" x2="316.0" y2="82" class="dim"/>
+<line x1="302.5" y1="80.5" x2="302.5" y2="83.5" class="dim"/>
+<line x1="316.0" y1="80.5" x2="316.0" y2="83.5" class="dim"/>
+<text x="309.25" y="80" class="dim measure" text-anchor="middle">27</text>
+<line x1="316.0" y1="82" x2="376.25" y2="82" class="dim"/>
+<line x1="316.0" y1="80.5" x2="316.0" y2="83.5" class="dim"/>
+<line x1="376.25" y1="80.5" x2="376.25" y2="83.5" class="dim"/>
+<text x="346.125" y="80" class="dim measure" text-anchor="middle">120.5 straight axis only</text>
+<rect x="219.0" y="92" width="13.5" height="34" class="lining"/>
+<rect x="232.5" y="92" width="70.0" height="34" class="core"/>
+<rect x="302.5" y="92" width="13.5" height="34" class="lining"/>
+<rect x="219.0" y="104" width="97.0" height="10" class="bore"/>
+<rect x="219.0" y="104.5" width="97.0" height="9" class="sleeve"/>
+<rect x="219.0" y="105" width="97.0" height="8" class="bore"/>
+<line x1="219.0" y1="105.5" x2="219.0" y2="104.5" class="rule"/>
+<line x1="219.0" y1="112.5" x2="219.0" y2="113.5" class="rule"/>
+<line x1="316.0" y1="105.5" x2="316.0" y2="104.5" class="rule"/>
+<line x1="316.0" y1="112.5" x2="316.0" y2="113.5" class="rule"/>
+<path d="M203.0 134 A25 25 0 0 1 228.0 109 H376.25 A25 25 0 0 1 401.25 134" class="cable"/>
+<path d="M203.0 134 A25 25 0 0 1 228.0 109 H376.25 A25 25 0 0 1 401.25 134" class="axis"/>
+<line x1="228.0" y1="102" x2="228.0" y2="116" class="guide"/>
+<line x1="376.25" y1="102" x2="376.25" y2="116" class="guide"/>
+<text x="194" y="141" class="small alert" text-anchor="start">R50</text>
+<text x="381" y="141" class="small alert" text-anchor="start">R50</text>
+<line x1="219.0" y1="137" x2="228.0" y2="137" class="dim-alert"/>
+<line x1="219.0" y1="135.5" x2="219.0" y2="138.5" class="dim-alert"/>
+<line x1="228.0" y1="135.5" x2="228.0" y2="138.5" class="dim-alert"/>
+<text x="223.5" y="135" class="dim-alert measure" text-anchor="middle">18</text>
+<text x="232" y="137.7" class="small alert" text-anchor="start">Bend starts inside Study finish</text>
+<text x="267.5" y="98" class="small" text-anchor="middle">Ø20 bore  /  Ø18 sleeve body  /  Ø16 clear</text>
+<path d="M316.0 112.5 L318.0 117 H319.0" class="leader"/>
+<text x="320.0" y="118" class="small strong" text-anchor="start">Ø14 far mouth</text>
+<text x="320.0" y="122.2" class="tiny muted" text-anchor="start">Mouth land not dimensioned</text>
+<text x="217.0" y="98" class="small muted" text-anchor="end">Study</text>
+<text x="378.25" y="98" class="small muted" text-anchor="start">Hall</text>
+<text x="164" y="152" class="small muted" text-anchor="start">Y faces: 3150.5 finish  ·  3177.5 core  ·  3317.5 core  ·  3344.5 finish  /  hall tangent Y3465</text>
+<line x1="164" y1="158" x2="406" y2="158" class="rule"/>
+<text x="164" y="167" class="heading" text-anchor="start">Passage controls</text>
+<circle cx="175" cy="183" r="7" class="call"/>
+<circle cx="175" cy="183" r="3.3" class="fixed"/>
+<circle cx="207" cy="183" r="7" class="call"/>
+<circle cx="207" cy="183" r="5.0" class="fixed"/>
+<circle cx="239" cy="183" r="7" class="call"/>
+<circle cx="239" cy="183" r="7.4" class="pot"/>
+<text x="175" y="195" class="small strong" text-anchor="middle">Bare MI</text>
+<text x="175" y="199.5" class="small" text-anchor="middle">Ø6.6</text>
+<text x="207" y="195" class="small strong" text-anchor="middle">Tip trial</text>
+<text x="207" y="199.5" class="small" text-anchor="middle">Ø10</text>
+<text x="239" y="195" class="small strong" text-anchor="middle">Sealpot</text>
+<text x="239" y="199.5" class="small" text-anchor="middle">Ø14.8</text>
+<text x="164" y="209" class="small" text-anchor="start">All three gauges use the Ø14 far mouth at 1:1.</text>
+<text x="164" y="214" class="small muted" text-anchor="start">Tip comparison covers axial geometry only.</text>
+<line x1="258" y1="162" x2="258" y2="224" class="faint"/>
+<text x="264" y="167" class="heading" text-anchor="start">Where both choices stop</text>
+<text x="264" y="175" class="body strong" text-anchor="start">North-side handoff</text>
+<text x="264" y="180" class="small" text-anchor="start">120.5 straight vs 214 for the capped comparison, before working space.</text>
+<text x="264" y="184.3" class="small" text-anchor="start">The modelled axis gives no owned access opening, receiver or hand space.</text>
+<text x="264" y="191.5" class="body strong" text-anchor="start">Independent short segment</text>
+<text x="264" y="196.5" class="small" text-anchor="start">No two high end-working stations or supported Study receiving rest.</text>
+<text x="264" y="200.8" class="small" text-anchor="start">Existing sourcebox entry X1115 / Y3118.5 / Z250 has 40 straight.</text>
+<text x="264" y="205.1" class="small" text-anchor="start">Its 48.7 sampled assembly extent does not establish release travel.</text>
+<text x="264" y="213.2" class="body strong alert" text-anchor="start">Required IAS/HAD detail</text>
+<text x="264" y="218.2" class="small" text-anchor="start">Bind hall access and retained socket, both working ends and a supported rest.</text>
+<line x1="13" y1="226" x2="406" y2="226" class="rule"/>
+<text x="13" y="235" class="heading" text-anchor="start">Replacement sequence at this bay</text>
+<text x="406" y="235" class="small muted" text-anchor="end">Sequence gates · retained core, lining and socket stay in place</text>
+<rect x="13" y="241" width="75" height="26" class="wash"/>
+<text x="16" y="248" class="large" text-anchor="start">Disconnect</text>
+<text x="16" y="255" class="small strong" text-anchor="start">Two accessible ends</text>
+<text x="16" y="262" class="small muted" text-anchor="start">Both local ends unbound.</text>
+<rect x="92" y="241" width="75" height="26" class="wash"/>
+<text x="95" y="248" class="large" text-anchor="start">Release</text>
+<text x="95" y="255" class="small strong" text-anchor="start">Independent support</text>
+<text x="95" y="262" class="small muted" text-anchor="start">Side-entry tool travel unbound.</text>
+<rect x="171" y="241" width="75" height="26" class="wash"/>
+<text x="174" y="248" class="large" text-anchor="start">Withdraw</text>
+<text x="174" y="255" class="small strong" text-anchor="start">Movement through sleeve</text>
+<text x="174" y="262" class="small muted" text-anchor="start">Ø14.8 pot stops at Ø14.</text>
+<rect x="250" y="241" width="75" height="26" class="wash"/>
+<text x="253" y="248" class="large" text-anchor="start">Receive</text>
+<text x="253" y="255" class="small strong" text-anchor="start">Park under support</text>
+<text x="253" y="262" class="small muted" text-anchor="start">No owned short-segment rest.</text>
+<rect x="329" y="241" width="75" height="26" class="wash"/>
+<text x="332" y="248" class="large" text-anchor="start">Reinstate</text>
+<text x="332" y="255" class="small strong" text-anchor="start">Restore retained assembly</text>
+<text x="332" y="262" class="small muted" text-anchor="start">Sequence ends before this gate.</text>
+<line x1="13" y1="273" x2="406" y2="273" class="rule"/>
+<text x="13" y="280" class="tiny muted" text-anchor="start">Evidence: main fa75345a5be86c81d6322dc514ba5f60d2b7e358 · working Study lighting receipt and component source · comparisons #1750 / #1760</text>
+<text x="13" y="286" class="tiny muted" text-anchor="start">Development geometry only. Feed handling, supplied fittings, penetration performance and electrical qualification are open.</text>
+<text x="406" y="286" class="kicker muted" text-anchor="end">STUDY / NORTH / 01</text>
+</svg>
