@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title desc">
+<title id="title">South courtyard wall damp break</title>
+<desc id="desc">An A3 section and two full-size details comparing the south-court tray and outer damp break at a formed weep.</desc>
+<defs>
+<pattern id="concrete" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#e3e6e3"/><path d="M0 5 5 0" stroke="#b6c0b9" stroke-width=".18"/></pattern>
+<marker id="water" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#006678"/></marker>
+</defs>
+<rect width="420" height="297" fill="#fff"/>
+<g font-family="Liberation Sans, Arial, sans-serif" fill="#243633">
+<text x="14" y="19" font-size="3.3" text-anchor="start" font-weight="bold" fill="#243633">OVID’S HOUSE</text>
+<text x="406" y="19" font-size="3.1" text-anchor="end" font-weight="normal" fill="#243633">REFERENCE HOUSE / MATERIAL STUDY</text>
+<text x="14" y="34" font-size="8.5" text-anchor="start" font-weight="bold" fill="#243633">South courtyard wall damp break</text>
+<text x="14" y="43" font-size="3.4" text-anchor="start" font-weight="normal" fill="#243633">Cut at X4450 through the west tray wing. Elevations in mm relative to FFL 0.</text>
+<polyline points="14,51 406,51" stroke="#bfc6ba" stroke-width="0.28" fill="none" stroke-linejoin="round"/>
+<text x="14" y="60" font-size="3.9" text-anchor="start" font-weight="bold" fill="#243633">A  TRANSVERSE SECTION</text>
+<text x="198" y="60" font-size="3.9" text-anchor="start" font-weight="bold" fill="#243633">B  LOWERED BAND</text>
+<text x="306" y="60" font-size="3.9" text-anchor="start" font-weight="bold" fill="#243633">C  OVERLAP CONTROL</text>
+<text x="14" y="67" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">1:5 at A3</text>
+<text x="198" y="67" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">1:1 at A3</text>
+<text x="306" y="67" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">1:1 at A3</text>
+<rect x="26" y="211" width="120" height="6.4" fill="url(#concrete)" stroke="#243633" stroke-width="0.22"/>
+<rect x="65.5" y="78" width="28" height="133" fill="#eaddcb" stroke="#243633" stroke-width="0.22"/>
+<rect x="93.5" y="78" width="22" height="133" fill="#eee9da" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="78" width="20.5" height="133" fill="#eaddcb" stroke="#243633" stroke-width="0.22"/>
+<rect x="58" y="181" width="43" height="30" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="125" width="20.5" height="26" fill="#eaddcb" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="149" width="20.5" height="2" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="136" width="20.5" height="13" fill="#eaddcb" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="134" width="20.5" height="2" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="133" width="20.5" height="1" fill="#40515b" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="131" width="20.5" height="2" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="130" width="20.5" height="1" fill="#40515b" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="128" width="20.5" height="2" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="127" width="20.5" height="1" fill="#40515b" stroke="#243633" stroke-width="0.22"/>
+<rect x="125.5" y="125" width="20.5" height="2" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<polyline points="125.5,112.95 146,115 146,125 125.5,125 125.5,112.95" stroke="none" stroke-width="0.28" fill="#fff" stroke-linejoin="round"/>
+<polyline points="125.5,112.95 146,115" stroke="#45544e" stroke-width="0.2" fill="none" stroke-linejoin="round" stroke-dasharray="1.3 .75"/>
+<polyline points="60.1,78 60.1,175" stroke="#243633" stroke-width="0.55" fill="none" stroke-linejoin="round"/>
+<polyline points="22.4,175 60.1,175" stroke="#243633" stroke-width="0.28" fill="none" stroke-linejoin="round"/>
+<polyline points="146,175 174.8,175.576" stroke="#243633" stroke-width="0.55" fill="none" stroke-linejoin="round"/>
+<polyline points="93.5,84 93.5,114.95" stroke="#006678" stroke-width="0.44" fill="none" stroke-linejoin="round"/>
+<polyline points="93.5,114.95 125.5,116.95 146,119 147,119.1 147,119.4 146,119.3 125.5,117.25 93.5,115.25 93.5,114.95" stroke="#006678" stroke-width="0.18" fill="#006678" stroke-linejoin="round"/>
+<polyline points="120.3,90.2 120.3,113.75" stroke="#006678" stroke-width="0.45" fill="none" stroke-linejoin="round" stroke-dasharray="1.4 1.0" marker-end="url(#water)"/>
+<polyline points="147.4,120.7 157.8,171.4" stroke="#006678" stroke-width="0.45" fill="none" stroke-linejoin="round" stroke-dasharray="1.4 1.0" marker-end="url(#water)"/>
+<text x="20" y="128" font-size="3.1" text-anchor="start" font-weight="bold" fill="#243633">ROOM</text>
+<text x="150" y="128" font-size="3.1" text-anchor="start" font-weight="bold" fill="#243633">COURT</text>
+<text x="143" y="173" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">Landing 0 · 1:50</text>
+<text x="143" y="185" font-size="3" text-anchor="start" font-weight="normal" fill="#a03e29">Y4250 / Z0</text>
+<text x="143" y="190" font-size="3" text-anchor="start" font-weight="normal" fill="#a03e29">Wall meets landing</text>
+<polyline points="141,184 146,175" stroke="#a03e29" stroke-width="0.24" fill="none" stroke-linejoin="round" stroke-dasharray="1.2 .8"/>
+<polyline points="122.5,213 96.5,213" stroke="#a03e29" stroke-width="0.32" fill="none" stroke-linejoin="round" stroke-dasharray="1.2 .8"/>
+<text x="149" y="204" font-size="2.9" text-anchor="start" font-weight="normal" fill="#a03e29">Potential wet path</text>
+<text x="149" y="209" font-size="2.9" text-anchor="start" font-weight="normal" fill="#a03e29">at RC and lower wall</text>
+<polyline points="146,207 122.5,213" stroke="#a03e29" stroke-width="0.24" fill="none" stroke-linejoin="round" stroke-dasharray="1.2 .8"/>
+<text x="22" y="173" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">FFL 0</text>
+<polyline points="54,76 91.5,76 93.5,84" stroke="#45544e" stroke-width="0.2" fill="none" stroke-linejoin="round"/>
+<text x="15" y="77" font-size="3.1" text-anchor="start" font-weight="normal" fill="#243633">+455 tray back turn</text>
+<text x="16" y="201" font-size="3.1" text-anchor="start" font-weight="bold" fill="#243633">Bonded-brick comparator</text>
+<text x="16" y="206" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">-180 to -30</text>
+<polyline points="59,200 58,196" stroke="#45544e" stroke-width="0.2" fill="none" stroke-linejoin="round"/>
+<text x="22" y="221" font-size="3.1" text-anchor="start" font-weight="normal" fill="#243633">Shared RC below the wall</text>
+<polyline points="63,220 75,220 75,215" stroke="#45544e" stroke-width="0.2" fill="none" stroke-linejoin="round"/>
+<text x="155" y="146" font-size="3" text-anchor="start" font-weight="normal" fill="#006678">Open discharge</text>
+<text x="155" y="151" font-size="3" text-anchor="start" font-weight="normal" fill="#006678">7 × 20 mm clear</text>
+<text x="155" y="156" font-size="2.85" text-anchor="start" font-weight="normal" fill="#006678">10 mm outer width</text>
+<text x="151" y="115" font-size="3.6" text-anchor="start" font-weight="bold" fill="#243633">B</text>
+<polyline points="149,116 148,125" stroke="#45544e" stroke-width="0.24" fill="none" stroke-linejoin="round"/>
+<text x="112" y="74" font-size="3" text-anchor="middle" font-weight="normal" fill="#243633">50 mm drained cavity</text>
+<polyline points="116.3,76 124.7,76" stroke="#45544e" stroke-width="0.22" fill="none" stroke-linejoin="round"/>
+<polyline points="115.5,88 125.5,88" stroke="#a03e29" stroke-width="0.65" fill="none" stroke-linejoin="round" stroke-dasharray="1.2 .65"/>
+<polyline points="126.5,88 150,88" stroke="#a03e29" stroke-width="0.22" fill="none" stroke-linejoin="round" stroke-dasharray="1.2 .65"/>
+<text x="152" y="88" font-size="2.85" text-anchor="start" font-weight="normal" fill="#a03e29">50 mm mortar bridge</text>
+<text x="152" y="93" font-size="2.7" text-anchor="start" font-weight="normal" fill="#a03e29">Failure replay · level indicative</text>
+<rect x="162" y="66" width="10" height="1.1" fill="#243633" stroke="#243633" stroke-width="0.22"/>
+<rect x="172" y="66" width="10" height="1.1" fill="#fff" stroke="#243633" stroke-width="0.22"/>
+<text x="162" y="71.4" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#243633">0</text>
+<text x="172" y="71.4" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#243633">50</text>
+<text x="182" y="71.4" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#243633">100</text>
+<text x="186" y="71.4" font-size="2.7" text-anchor="start" font-weight="normal" fill="#243633">mm</text>
+<rect x="198" y="116" width="35" height="49" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="198" y="161" width="35" height="4" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="198" y="156" width="35" height="5" fill="#40515b" stroke="#243633" stroke-width="0.22"/>
+<rect x="198" y="146" width="35" height="10" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="198" y="141" width="35" height="5" fill="#40515b" stroke="#243633" stroke-width="0.22"/>
+<rect x="198" y="131" width="35" height="10" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<rect x="198" y="126" width="35" height="5" fill="#40515b" stroke="#243633" stroke-width="0.22"/>
+<rect x="198" y="116" width="35" height="10" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<polyline points="198,82.5 233,86 238,86.5 238,88 233,87.5 198,84 198,82.5" stroke="#006678" stroke-width="0.18" fill="#006678" stroke-linejoin="round"/>
+<polyline points="233,116 246,116" stroke="#006678" stroke-width="0.24" fill="none" stroke-linejoin="round"/>
+<polyline points="221,84 240,85.5 243,92.5" stroke="#006678" stroke-width="0.45" fill="none" stroke-linejoin="round" marker-end="url(#water)"/>
+<polyline points="238,87.5 247.1,87.5" stroke="#006678" stroke-width="0.19" fill="none" stroke-linejoin="round"/>
+<polyline points="238,116 247.1,116" stroke="#006678" stroke-width="0.19" fill="none" stroke-linejoin="round"/>
+<polyline points="246,87.5 246,116" stroke="#006678" stroke-width="0.19" fill="none" stroke-linejoin="round"/>
+<polyline points="245.2,88.3 246.8,86.7" stroke="#006678" stroke-width="0.24" fill="none" stroke-linejoin="round"/>
+<polyline points="245.2,116.8 246.8,115.2" stroke="#006678" stroke-width="0.24" fill="none" stroke-linejoin="round"/>
+<text x="250" y="84" font-size="3.2" text-anchor="start" font-weight="bold" fill="#006678">+280 invert</text>
+<text x="250" y="91" font-size="3.1" text-anchor="start" font-weight="normal" fill="#243633">1.5 mm metal</text>
+<text x="250" y="98" font-size="3.1" text-anchor="start" font-weight="normal" fill="#243633">+250 band top</text>
+<text x="250" y="108" font-size="3.5" text-anchor="start" font-weight="bold" fill="#006678">28.5 mm clear</text>
+<text x="250" y="115" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">at wall face</text>
+<polyline points="249,107 246,101.75" stroke="#006678" stroke-width="0.22" fill="none" stroke-linejoin="round"/>
+<rect x="306" y="91" width="35" height="74" fill="#d2c1ab" stroke="#243633" stroke-width="0.22"/>
+<polyline points="306,86.5 341,90 346,90.5 346,92 341,91.5 306,88 306,86.5" stroke="#006678" stroke-width="0.18" fill="#006678" stroke-linejoin="round"/>
+<polyline points="341,91 354,91" stroke="#a03e29" stroke-width="0.24" fill="none" stroke-linejoin="round"/>
+<polyline points="336,91 341,91.5 341,91 336,91" stroke="#a03e29" stroke-width="0.2" fill="#a03e29" stroke-linejoin="round"/>
+<polyline points="327,88 340,89" stroke="#a03e29" stroke-width="0.45" fill="none" stroke-linejoin="round" stroke-dasharray="1.2 1"/>
+<text x="358" y="84" font-size="3.2" text-anchor="start" font-weight="bold" fill="#a03e29">+276 invert</text>
+<text x="358" y="91" font-size="3.1" text-anchor="start" font-weight="normal" fill="#243633">1.5 mm metal</text>
+<text x="358" y="98" font-size="3.1" text-anchor="start" font-weight="normal" fill="#243633">+275 band top</text>
+<text x="358" y="108" font-size="3.5" text-anchor="start" font-weight="bold" fill="#a03e29">0.5 mm overlap</text>
+<text x="358" y="115" font-size="3" text-anchor="start" font-weight="normal" fill="#45544e">at wall face</text>
+<polyline points="357,107 354,91.25" stroke="#a03e29" stroke-width="0.22" fill="none" stroke-linejoin="round"/>
+<text x="250" y="133" font-size="3.1" text-anchor="start" font-weight="bold" fill="#243633">Slate trial</text>
+<text x="250" y="140" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">+235 to +240</text>
+<polyline points="248,139 236,128.5 233,128.5" stroke="#45544e" stroke-width="0.19" fill="none" stroke-linejoin="round"/>
+<text x="250" y="146" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">+220 to +225</text>
+<polyline points="248,145 236,143.5 233,143.5" stroke="#45544e" stroke-width="0.19" fill="none" stroke-linejoin="round"/>
+<text x="250" y="152" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">+205 to +210</text>
+<polyline points="248,151 236,158.5 233,158.5" stroke="#45544e" stroke-width="0.19" fill="none" stroke-linejoin="round"/>
+<rect x="198" y="169" width="50" height="1.1" fill="#243633" stroke="#243633" stroke-width="0.22"/>
+<rect x="248" y="169" width="50" height="1.1" fill="#fff" stroke="#243633" stroke-width="0.22"/>
+<text x="198" y="174.4" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#243633">0</text>
+<text x="248" y="174.4" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#243633">50</text>
+<text x="298" y="174.4" font-size="2.7" text-anchor="middle" font-weight="normal" fill="#243633">100</text>
+<text x="302" y="174.4" font-size="2.7" text-anchor="start" font-weight="normal" fill="#243633">mm</text>
+<text x="406" y="174.4" font-size="2.9" text-anchor="end" font-weight="normal" fill="#45544e">Print at actual size.</text>
+<polyline points="198,180 406,180" stroke="#bfc6ba" stroke-width="0.28" fill="none" stroke-linejoin="round"/>
+<text x="198" y="187" font-size="3.3" text-anchor="start" font-weight="bold" fill="#243633">OUTLET CLEARANCES</text>
+<text x="335" y="187" font-size="3.1" text-anchor="end" font-weight="normal" fill="#243633">Face invert</text>
+<text x="361" y="187" font-size="3.1" text-anchor="end" font-weight="normal" fill="#243633">Band top</text>
+<text x="383" y="187" font-size="3.1" text-anchor="end" font-weight="normal" fill="#243633">Face gap</text>
+<text x="406" y="187" font-size="3.1" text-anchor="end" font-weight="normal" fill="#243633">Min. gap</text>
+<text x="198" y="193" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">Baseline comparison</text>
+<text x="335" y="193" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+280</text>
+<text x="361" y="193" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+270</text>
+<text x="383" y="193" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">8.5 mm</text>
+<text x="406" y="193" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">8.5 mm</text>
+<text x="198" y="198.4" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">Lowered-band comparison</text>
+<text x="335" y="198.4" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+280</text>
+<text x="361" y="198.4" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+250</text>
+<text x="383" y="198.4" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">28.5 mm</text>
+<text x="406" y="198.4" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">28.5 mm</text>
+<text x="198" y="203.8" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">Lowered band under adverse set-out</text>
+<text x="335" y="203.8" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+276</text>
+<text x="361" y="203.8" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+255</text>
+<text x="383" y="203.8" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">19.5 mm</text>
+<text x="406" y="203.8" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">19 mm</text>
+<text x="198" y="209.2" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">Lowered band with thicker layers and metal</text>
+<text x="335" y="209.2" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+276</text>
+<text x="361" y="209.2" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+262.5</text>
+<text x="383" y="209.2" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">11.5 mm</text>
+<text x="406" y="209.2" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">11 mm</text>
+<text x="198" y="214.6" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">Face contact control</text>
+<text x="335" y="214.6" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+276</text>
+<text x="361" y="214.6" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+274.5</text>
+<text x="383" y="214.6" font-size="3" text-anchor="end" font-weight="normal" fill="#a03e29">0 mm</text>
+<text x="406" y="214.6" font-size="3" text-anchor="end" font-weight="normal" fill="#a03e29">0 mm</text>
+<text x="198" y="220" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">Tip contact control</text>
+<text x="335" y="220" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+276</text>
+<text x="361" y="220" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+274</text>
+<text x="383" y="220" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">0.5 mm</text>
+<text x="406" y="220" font-size="3" text-anchor="end" font-weight="normal" fill="#a03e29">0 mm</text>
+<text x="198" y="225.4" font-size="3" text-anchor="start" font-weight="normal" fill="#243633">Overlap control (C)</text>
+<text x="335" y="225.4" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+276</text>
+<text x="361" y="225.4" font-size="3" text-anchor="end" font-weight="normal" fill="#243633">+275</text>
+<text x="383" y="225.4" font-size="3" text-anchor="end" font-weight="normal" fill="#a03e29">-0.5 mm</text>
+<text x="406" y="225.4" font-size="3" text-anchor="end" font-weight="normal" fill="#a03e29">-0.5 mm</text>
+<polyline points="14,232 406,232" stroke="#bfc6ba" stroke-width="0.28" fill="none" stroke-linejoin="round"/>
+<text x="14" y="241" font-size="3.3" text-anchor="start" font-weight="bold" fill="#243633">DRAINAGE</text>
+<text x="151" y="241" font-size="3.3" text-anchor="start" font-weight="bold" fill="#243633">REPAIR FROM THE COURT</text>
+<text x="287" y="241" font-size="3.3" text-anchor="start" font-weight="bold" fill="#243633">DAMP BREAK QUALIFICATION</text>
+<text x="14" y="248" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">Cavity water falls through the formed spout</text>
+<text x="14" y="253" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">and lands on the exposed court. Keep the</text>
+<text x="14" y="258" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">outlet and its free drip clear of mortar.</text>
+<text x="151" y="248" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">Clean the mouth from the court. An optional</text>
+<text x="151" y="253" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">lift-out finish would need a dry seat and</text>
+<text x="151" y="258" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">clear lift path over the retained falling base.</text>
+<text x="287" y="248" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">Verify slate laps, bedding and load transfer.</text>
+<text x="287" y="253" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">The wall/landing contact has no proven failure level.</text>
+<text x="287" y="258" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">Embedded tray and bedding renewal need wall access.</text>
+<polyline points="14,267 406,267" stroke="#bfc6ba" stroke-width="0.28" fill="none" stroke-linejoin="round"/>
+<text x="14" y="276" font-size="3.15" text-anchor="start" font-weight="normal" fill="#45544e">Pre-site comparison · court wall tray / floor-pour replay</text>
+<text x="406" y="276" font-size="3.15" text-anchor="end" font-weight="normal" fill="#45544e">A3    420 × 297 mm</text>
+</g>
+</svg>
