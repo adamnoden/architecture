@@ -1,38 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "CCR-ROOM-USE",
-  "generation": 3,
+  "generation": 4,
   "state": "claimed",
-  "leaseId": "08258953-768e-4e88-86cb-4baa2434dabe",
+  "leaseId": "d3eb8aea-72ae-4e0a-8985-c13cbe9c348d",
   "holder": {
-    "kind": "chatgpt",
-    "label": "Wick CCR Study compiler / ovid_stair_replay"
+    "kind": "codex",
+    "label": "GZR-09 Study editor integrator"
   },
-  "claimedAt": "2026-12-12T21:40:32.793Z",
-  "heartbeatAt": "2026-12-12T21:44:17.654Z",
-  "expiresAt": "2026-12-13T00:44:17.654Z",
+  "claimedAt": "2026-12-13T10:36:24.734Z",
+  "heartbeatAt": "2026-12-13T10:36:24.734Z",
+  "expiresAt": "2026-12-13T11:21:24.734Z",
   "checkpoint": {
-    "evidence": "Published closed #1774 c2e5bdc78675520d00165eb66a4148cbe3e83d02 tree 8217188a2870d292b9e298265180e572aa6ec9dc on main 7dcda6d4. Exact native Study and tests match Work; working-house source/stages unchanged. Own CCR only; no adoption or UI claim.",
-    "next": "Use focused exact-head native Study/Reading and stale-source checks, hand receipts to sole integration writer, retain closure/approval boundary."
+    "evidence": "Draft #1774, locally composed current-main closed tree fe557707. Current native build awaits hosted replay.",
+    "next": "Verify exact closed candidate against current source with admission disabled."
   },
-  "branch": "work/wick-study-ui-closed-recovery-20261212",
+  "branch": "work/gzr-09-study-editor-20261213",
+  "note": "Owner-directed integration of recovered closed Study candidate. Connector CAS used after executor delays.",
   "predecessor": {
-    "leaseId": "b1ed0bce-dfe7-42eb-9749-e52a88a2e60c",
-    "generation": 2,
-    "branch": "work/zerg-study-public-20261212",
+    "leaseId": "08258953-768e-4e88-86cb-4baa2434dabe",
+    "generation": 3,
+    "branch": "work/wick-study-ui-closed-recovery-20261212",
+    "pr": 1774,
     "checkpoint": {
-      "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed native comparison, evidence and test",
-      "next": "Recover and verify the exact comparison source with the typed contract on 510f812e"
+      "evidence": "Published closed #1774 c2e5bdc78675520d00165eb66a4148cbe3e83d02 tree 8217188a2870d292b9e298265180e572aa6ec9dc on main 7dcda6d4. Exact native Study and tests match Work; working-house source/stages unchanged. Own CCR only; no adoption or UI claim.",
+      "next": "Use focused exact-head native Study/Reading and stale-source checks, hand receipts to sole integration writer, retain closure/approval boundary."
     }
   },
   "recoverySource": {
-    "leaseId": "b1ed0bce-dfe7-42eb-9749-e52a88a2e60c",
-    "generation": 2,
-    "branch": "work/zerg-study-public-20261212",
+    "leaseId": "08258953-768e-4e88-86cb-4baa2434dabe",
+    "generation": 3,
+    "branch": "work/wick-study-ui-closed-recovery-20261212",
+    "pr": 1774,
     "checkpoint": {
-      "evidence": "Exact #1751 head 6436fed687a6857e9013994ca826f040d71ccbb7 supplies reviewed native comparison, evidence and test",
-      "next": "Recover and verify the exact comparison source with the typed contract on 510f812e"
+      "evidence": "Published closed #1774 c2e5bdc78675520d00165eb66a4148cbe3e83d02 tree 8217188a2870d292b9e298265180e572aa6ec9dc on main 7dcda6d4. Exact native Study and tests match Work; working-house source/stages unchanged. Own CCR only; no adoption or UI claim.",
+      "next": "Use focused exact-head native Study/Reading and stale-source checks, hand receipts to sole integration writer, retain closure/approval boundary."
     }
-  },
-  "pr": 1774
+  }
 }
