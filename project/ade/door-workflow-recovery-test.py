@@ -184,6 +184,22 @@ def main():
                 page.locator("#cancel").click()
                 note("rejection_preserves_checkpoint_and_history", passed=True)
 
+                drawing = page.locator("#plan svg [data-entity]")
+                kept_plan = drawing.evaluate_all("nodes => nodes.map(node => node.outerHTML)")
+                kept_history = page.locator("#draft-status").text_content()
+                invalid_import = json.loads((out / "committed.json").read_text())
+                door = next(opening for opening in invalid_import["design"]["storeys"]["FIRST"]["openings"]
+                            if opening["id"] == "FIRST/family-bath-door")
+                door["centreMm"] = 6100
+                page.locator("#draft-file").set_input_files({"name": "crossed-junction.json",
+                    "mimeType": "application/json", "buffer": json.dumps(invalid_import).encode()})
+                expect(page.locator("#error")).to_contain_text(
+                    "aperture family-bath-door crosses a host end/junction")
+                ready(page, 5700)
+                assert saved(page) == checkpoint and page.locator("#draft-status").text_content() == kept_history
+                assert kept_plan and drawing.evaluate_all("nodes => nodes.map(node => node.outerHTML)") == kept_plan
+                note("junction_import_preserves_checkpoint_plan_and_history", passed=True)
+
                 # Hold delivery of one genuine worker reply, then change intent.
                 page.add_init_script("""(() => {
                   const add = Worker.prototype.addEventListener;

@@ -43,6 +43,14 @@ export const houseDeliveryNodes = defineNodes([
     closeoutEvidence: ['project/ade/door-workflow-result.md']
   },
   {
+    id: 'CCR-EDIT-JUNCTION', owners: ['CCR', 'ADE'],
+    title: 'Verify hosted-opening edits through compilation and retained drafts',
+    dependencies: ['CCR-MUTATION-AUDIT', 'ADE-DOOR-WORKFLOW', 'ADE-PUBLIC-DOOR'],
+    lifecycle: 'complete',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed edit propagation and fail-closed Family Bath draft import.' },
+    closeoutEvidence: ['project/ccr/edit-propagation-integration-result.md'],
+  },
+  {
     id: 'ADE-DELIVERY-AUDIT', owners: ['ADE'], title: 'Map construction-information needs to existing capabilities',
     dependencies: [], lifecycle: 'complete', agentDispatch: { mode: 'self-service' },
     closeoutEvidence: ['project/ade/delivery-audit-result.md']
