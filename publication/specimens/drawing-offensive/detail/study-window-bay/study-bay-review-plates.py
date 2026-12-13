@@ -396,7 +396,7 @@ def receiving_concept(c, result):
     label(c, (header_x,32), "To reverse, secure a right grip, release the keeper and regain both grips.", 7.5)
 
 
-def details(c, result):
+def details(c, result, original_grip):
     header(c, "Study lining  /  Mechanical comparison", "Where the draw stops",
            "The oak bears on two metal toes. The centre sleeve locates the face. Five accessible screws restrain it.")
     approach = result["removal"]["approach"]
@@ -431,7 +431,7 @@ def details(c, result):
     label(c,(308,129),"Grip and setting",12,"Helvetica-Bold")
     projection = params["pullProjectionMm"]
     for index, text in enumerate((
-        f"Original grip throat 27 mm against 40 mm.",
+        f"Original grip {original_grip['gripThroatMm']:g} mm against {original_grip['requiredGripMm']:g} mm.",
         f"Shown grip {checks['fingerThroatMm']:g} mm with {projection:g} mm projection.",
         f"Finish-plane reserve {checks['faceDepthReserveMm']:.2f} mm adverse.",
         "No service aperture is mapped behind the face.",
@@ -451,7 +451,8 @@ def main():
     parser.add_argument("--case", choices=("current","comparison","alternate","failure"), default="comparison")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    record = json.loads(args.receipt.read_text())[args.case]
+    records = json.loads(args.receipt.read_text())
+    record = records[args.case]
     if record["trial"]["selected"] is None or record["removal"]["withdrawal"] is None:
         raise SystemExit(f"Study plate withheld for {args.case}: owning source unavailable")
     rendered = io.BytesIO()
@@ -460,7 +461,7 @@ def main():
     c.setAuthor("Ovid’s House")
     c.setSubject(f"Study lining / {args.case} / {record['removal']['source']['digest']}")
     elevations(c, record)
-    details(c, record)
+    details(c, record, records["current"]["removal"]["approach"])
     c.save()
     if args.check:
         if args.output.read_bytes() != rendered.getvalue():

@@ -1565,14 +1565,7 @@
     },
     "fixedWindowDetails": "native-comparison-only",
     "receivingConcept": {
-      "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
-      "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
-      "allocation": [
-        2650,
-        150,
-        3000,
-        900
-      ],
+      "trialDigest": "8843d71e8fc2af5cbe1210823519a95d0705c6c28b40499bc3a52bd56471fa46",
       "bedXYMm": [
         2650,
         434.5,

@@ -7,7 +7,6 @@ import { compileStudyRoomKit } from '../../../../../compiler/reference-house/cur
 import { readStudyStructuralGeometry } from '../../../../../compiler/reference-house/current-design/assemblies/study-structural-context.js'
 import { readEngineeringEditDocument } from '../../../../../compiler/reference-house/current-design/engineering-edit.js'
 import { readEngineeringDocumentIdentity } from '../../../../../compiler/reference-house/current-design/engineering-document.js'
-import { stableJsonStringify } from '../../../../../compiler/core/identity.js'
 import { compileStudyBayTrial } from '../../../../../compiler/reference-house/current-design/assemblies/study-bay-trial.js'
 import { compileStudyBayRemoval, studyBayDPullComparison } from '../../../../../compiler/reference-house/study-bay-removal.js'
 
@@ -46,9 +45,7 @@ assert.equal('GROUND/' + arch.id, id)
 assert.equal(arch.width, reference.kit.opening.box[2] - reference.kit.opening.box[0])
 // #1778's unverified receiving rig only belongs to its original bay.
 const supportedSlideStudy = {
-  assemblyInputDigest: '0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d',
-  kitBindingDigest: '8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b',
-  allocation: [2650, 150, 3000, 900],
+  trialDigest: '8843d71e8fc2af5cbe1210823519a95d0705c6c28b40499bc3a52bd56471fa46',
   bedXYMm: [2650, 434.5, 3400, 559.5],
   westKeeperXMm: 3010,
   lateralTravelMm: 370,
@@ -75,10 +72,7 @@ function project(room, centres) {
     frame: native ? { widthMm: frame.frameWidth, shoulderZMm: frame.shoulderZ,
       normalInsetMm: frame.normalInset } : null,
     fixedWindowDetails: room.kit.opening.evidence.state,
-    receivingConcept: centres !== null && native &&
-        trial.source.assemblyInputDigest === supportedSlideStudy.assemblyInputDigest &&
-        trial.source.kitBindingDigest === supportedSlideStudy.kitBindingDigest &&
-        stableJsonStringify(trial.selected?.allocationXZMm) === stableJsonStringify(supportedSlideStudy.allocation)
+    receivingConcept: centres !== null && native && trial.source.digest === supportedSlideStudy.trialDigest
       ? supportedSlideStudy : null,
     windows: room.kit.wall.boundRoomOpenings.filter(window => window.wall === 'outer-south')
       .map(window => ({ selected: 'GROUND/' + window.id === id, box: 'GROUND/' + window.id === id
