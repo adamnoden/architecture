@@ -9,11 +9,11 @@
     "label": "Codex GZR-04 Plant support"
   },
   "claimedAt": "2026-12-13T10:20:58.252Z",
-  "heartbeatAt": "2026-12-13T10:20:58.252Z",
-  "expiresAt": "2026-12-13T13:20:58.252Z",
+  "heartbeatAt": "2026-12-13T10:28:58.311Z",
+  "expiresAt": "2026-12-13T13:28:58.311Z",
   "checkpoint": {
-    "evidence": "Mission issue #1782, predecessor #1779 on fa75345a; scope first vessel-to-receiver transfer only",
-    "next": "Test exact product and support evidence and verify a bounded rejection or transfer"
+    "evidence": "PR #1785 exact head e47d92d1; independent 20/20 focused tests and release run 49098393192",
+    "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
   },
   "branch": "work/codex-plant-support-transfer-20261213",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
       "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
     }
-  }
+  },
+  "pr": 1785
 }
