@@ -9,8 +9,8 @@
     "label": "GZR-12 commander"
   },
   "claimedAt": "2026-12-13T10:36:42.242Z",
-  "heartbeatAt": "2026-12-13T12:51:00.679Z",
-  "expiresAt": "2026-12-13T14:51:00.679Z",
+  "heartbeatAt": "2026-12-13T14:29:54.748Z",
+  "expiresAt": "2026-12-13T16:29:54.748Z",
   "branch": "work/giga-12-loft-stair-20261213",
   "note": "Owner-directed nominal first-floor-to-loft route, finite soffit and bearing; excludes other missions and shared receipts.",
   "predecessor": {
@@ -37,7 +37,8 @@
   },
   "pr": 1791,
   "checkpoint": {
-    "evidence": "PR #1791 head a2916074831bbe1ef0c7d27482f08c3819a01b91 tree 4f9e31cbcdc2df1778a36f475c93746f4079f844 on main 26c382cae5ebb150391e77ac0582eedaaf26e8e9; exact Validate run 49110618847. Prior f5570fda exact substantive jobs and validate aggregate passed before main advanced.",
-    "next": "Observe exact hosted validation and canonical publication preflight; recheck main, lease and head, then use normal expected-head merge."
+    "evidence": "PR #1791 head a2916074831bbe1ef0c7d27482f08c3819a01b91 tree 4f9e31cbcdc2df1778a36f475c93746f4079f844; all five substantive jobs and aggregate validate in run 49110618847 passed. Canonical job 151100716498 refused current main 742086534b443ad46b04ed1d351b01aafe81c478 ancestry only. Wick #1796 comment 7673345695 orders #1787, #1792, then #1791.",
+    "next": "Monitor STR and IAS successors on the desk order. After the slot is available, join actual main, run normal exact-head validation and fresh canonical publication preflight, then verify an expected-head merge.",
+    "blocker": "The evidence note is validated on its earlier base; adopted route remains withheld at the inboard midlanding load path. The local executor is offline."
   }
 }
