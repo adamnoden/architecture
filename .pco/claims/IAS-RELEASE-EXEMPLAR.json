@@ -1,44 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
-  "generation": 12,
-  "state": "released",
-  "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
+  "generation": 13,
+  "state": "claimed",
+  "leaseId": "94a06754-d664-408f-a0a9-855dbbc2ac1b",
   "holder": {
-    "kind": "chatgpt",
-    "label": "Wick IAS window-bay comparison 20261213"
+    "kind": "codex",
+    "label": "Codex Work Study lining 08"
   },
-  "claimedAt": "2026-12-13T04:42:02.846Z",
-  "heartbeatAt": "2026-12-13T06:12:58.279Z",
-  "expiresAt": "2026-12-13T06:12:58.279Z",
-  "checkpoint": {
-    "evidence": "Draft 1778 e008215f on f97c41e; exact two historical comparison files and prior 17/17 unchanged focused inputs",
-    "next": "Await ordinary exact CI, review the bounded rejection, then native protected handoff; do not adopt a physical choice or complete registry node"
-  },
-  "branch": "work/wick-ias-study-bay-comparison-20261213",
+  "claimedAt": "2026-12-13T10:27:59.411Z",
+  "heartbeatAt": "2026-12-13T10:27:59.411Z",
+  "expiresAt": "2026-12-13T11:12:59.411Z",
+  "branch": "work/giga08-study-lining-20261213",
   "predecessor": {
-    "leaseId": "498f4ef0-a160-41b5-a108-c32c51796b32",
-    "generation": 11,
-    "branch": "work/zerg-study-window-operation-20261212",
-    "pr": 1769,
+    "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
+    "generation": 12,
+    "branch": "work/wick-ias-study-bay-comparison-20261213",
+    "pr": 1778,
     "checkpoint": {
-      "evidence": "Draft #1769 7d410b50a48a369d954fd471a2d249307293b1d6 tree95db56d6dfc34cacc1029544604e76b70a90d483. 17/17, book7653852032. Unadmitted deep seat child fbc88d92fc63e72e84dbc06c774409ab74fc067a comment7654394685.",
-      "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
-      "blocker": "Validate48989076356 final preflight150701007861 missing ancestor08c7a899. No physical release or positive keeper proof."
+      "evidence": "Draft 1778 e008215f on f97c41e; exact two historical comparison files and prior 17/17 unchanged focused inputs",
+      "next": "Await ordinary exact CI, review the bounded rejection, then native protected handoff; do not adopt a physical choice or complete registry node"
     }
   },
   "recoverySource": {
-    "leaseId": "498f4ef0-a160-41b5-a108-c32c51796b32",
-    "generation": 11,
-    "branch": "work/zerg-study-window-operation-20261212",
-    "pr": 1769,
+    "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
+    "generation": 12,
+    "branch": "work/wick-ias-study-bay-comparison-20261213",
+    "pr": 1778,
     "checkpoint": {
-      "evidence": "Draft #1769 7d410b50a48a369d954fd471a2d249307293b1d6 tree95db56d6dfc34cacc1029544604e76b70a90d483. 17/17, book7653852032. Unadmitted deep seat child fbc88d92fc63e72e84dbc06c774409ab74fc067a comment7654394685.",
-      "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
-      "blocker": "Validate48989076356 final preflight150701007861 missing ancestor08c7a899. No physical release or positive keeper proof."
+      "evidence": "Draft 1778 e008215f on f97c41e; exact two historical comparison files and prior 17/17 unchanged focused inputs",
+      "next": "Await ordinary exact CI, review the bounded rejection, then native protected handoff; do not adopt a physical choice or complete registry node"
     }
-  },
-  "pr": 1778,
-  "releasedAt": "2026-12-13T06:12:58.279Z",
-  "releaseReason": "handoff"
+  }
 }
