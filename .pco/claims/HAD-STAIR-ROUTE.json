@@ -9,8 +9,8 @@
     "label": "GZR-12 commander"
   },
   "claimedAt": "2026-12-13T10:36:42.242Z",
-  "heartbeatAt": "2026-12-13T10:40:04.493Z",
-  "expiresAt": "2026-12-13T12:10:04.493Z",
+  "heartbeatAt": "2026-12-13T11:46:17.194Z",
+  "expiresAt": "2026-12-13T13:16:17.194Z",
   "branch": "work/giga-12-loft-stair-20261213",
   "note": "Owner-directed nominal first-floor-to-loft route, finite soffit and bearing; excludes other missions and shared receipts.",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1791,
   "checkpoint": {
-    "evidence": "PR #1791 head d016f87e05c4be21d42b0cd3c11900dfd1ea5898 tree 49e781d980f83e7996979127249c4b3cd4dd364a: source-owned west loft stair design decision.",
-    "next": "Verify exact-head hosted Validate, publication, and canonical preflight; then run fresh local preflight before expected-head publication."
+    "evidence": "PR #1791 head f5570fdaf77204ce235498a8fe07a8eab547a4e8 tree 107a7230cbad4b371c626b8df2193b11a3cb8b91; exact Validate run 49101115789.",
+    "next": "Observe exact hosted validation and canonical publication preflight; recheck main, lease and head, then use normal expected-head merge."
   }
 }
