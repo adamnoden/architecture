@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-WAIT",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4049670c-1e82-42dd-af9b-878ae115689d",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick PCO-CI-WAIT measured serial closeout 20261213"
   },
   "claimedAt": "2026-12-13T01:41:11.725Z",
-  "heartbeatAt": "2026-12-13T01:41:50.622Z",
-  "expiresAt": "2026-12-13T04:41:50.622Z",
+  "heartbeatAt": "2026-12-13T03:28:10.797Z",
+  "expiresAt": "2026-12-13T03:28:10.797Z",
   "checkpoint": {
     "evidence": "Draft 1776 exact 9ad28dba/4940efd; two files and 34 focused tests; actual live Pages 49043027380 exact card/asset verified",
     "next": "Wait natural exact draft Validate, then fresh preflight/expected-head merge; keep 1775 ordinary Pages deployment intact and verify generated status after reconcile"
@@ -36,5 +36,7 @@
       "next": "Await ordinary exact-head CI and independent verification; reconcile moved main; do not merge ahead of 1772"
     }
   },
-  "pr": 1776
+  "pr": 1776,
+  "releasedAt": "2026-12-13T03:28:10.797Z",
+  "releaseReason": "completed"
 }
