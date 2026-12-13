@@ -9,8 +9,8 @@
     "label": "Codex Work Study lining 08"
   },
   "claimedAt": "2026-12-13T10:27:59.411Z",
-  "heartbeatAt": "2026-12-13T10:39:52.211Z",
-  "expiresAt": "2026-12-13T12:09:52.211Z",
+  "heartbeatAt": "2026-12-13T10:59:33.819Z",
+  "expiresAt": "2026-12-13T12:29:33.819Z",
   "branch": "work/giga08-study-lining-20261213",
   "predecessor": {
     "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
@@ -33,7 +33,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "4dec86d0; focused native replay passed and A3 plates rendered; final provenance tightening in progress",
-    "next": "Open scoped PR with exact PDF and receipt, then await standard CI and perform fresh merge preflight"
-  }
+    "evidence": "PR 1792 exact head 79a94020; local native replay, print receipt, byte reproduction and repo integrity passed; hosted publication passed in 49099606210",
+    "next": "Observe hosted job aggregate and canonical preflight, merge only exact validated head, verify PDF bytes and release lease"
+  },
+  "pr": 1792
 }
