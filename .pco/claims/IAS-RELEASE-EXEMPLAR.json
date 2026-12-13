@@ -9,11 +9,11 @@
     "label": "Wick IAS window-bay comparison 20261213"
   },
   "claimedAt": "2026-12-13T04:42:02.846Z",
-  "heartbeatAt": "2026-12-13T04:42:02.846Z",
-  "expiresAt": "2026-12-13T07:42:02.846Z",
+  "heartbeatAt": "2026-12-13T04:43:20.838Z",
+  "expiresAt": "2026-12-13T07:43:20.838Z",
   "checkpoint": {
-    "evidence": "Exact two-path #1769 study-bay comparison; 17/17 native checks on 4940efd and unchanged between that baseline and the gallery-only f97c41e",
-    "next": "Bind protected draft with measured comparison only; no lifecycle completion, drawing, or physical adoption; await ordinary exact-head CI"
+    "evidence": "Draft 1778 e008215f on f97c41e; exact two historical comparison files and prior 17/17 unchanged focused inputs",
+    "next": "Await ordinary exact CI, review the bounded rejection, then native protected handoff; do not adopt a physical choice or complete registry node"
   },
   "branch": "work/wick-ias-study-bay-comparison-20261213",
   "predecessor": {
@@ -37,5 +37,6 @@
       "next": "Handoff to root or next canonical claimant for fresh main integration. Acquire new lease and branch, verify exact patch, independent review, CI and preflight. Keep children unadmitted.",
       "blocker": "Validate48989076356 final preflight150701007861 missing ancestor08c7a899. No physical release or positive keeper proof."
     }
-  }
+  },
+  "pr": 1778
 }
