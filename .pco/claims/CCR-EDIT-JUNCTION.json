@@ -9,11 +9,11 @@
     "label": "GZR-06 Edit Propagation Command"
   },
   "claimedAt": "2026-12-13T10:37:38.786Z",
-  "heartbeatAt": "2026-12-13T16:46:06.247Z",
-  "expiresAt": "2026-12-13T19:46:06.247Z",
+  "heartbeatAt": "2026-12-13T19:03:48.155Z",
+  "expiresAt": "2026-12-13T22:03:48.155Z",
   "checkpoint": {
-    "evidence": "Exact 74a046d8 full repository health, current ordinary roof-pitch replay, floor and Family Bath junction cases passed in Validate 49125176855. Main advanced to 0e04516c.",
-    "next": "Preserve the tested editor and ordinary replay. Reconcile the disjoint Study lighting tests and rerun exact hosted preflight, then merge and follow Pages."
+    "evidence": "Predecessor #1787 merged at d0759cc8; exact e68c1de9 health passed. The freshest independent real Pages Chrome and roof CLI evidence is on #1672.",
+    "next": "Compose d0759cc8 and verify exact hosted gate in the coordinated next slot, then merge and follow Pages."
   },
   "branch": "work/gzr06-edit-junction",
   "note": "Explicit bounded bootstrap; temporarily undispatchable from accepted main until registration.",
