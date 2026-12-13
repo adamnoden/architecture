@@ -20,11 +20,11 @@ The book's proposition is to trace approach, isolation, removal, damage and rein
 
 ## A short route for an architect
 
-In Part IV, start with the [two floor plans](part-iv.md#programme-before-symmetry), then the [section](part-iv.md#section-as-architecture). The [Study views](part-iv.md#quiet-walls-and-selective-infrastructure) compare fixed wainscot, timber panels and tile. They show how the finishes look in the room, not how to build them. For the intervention account, turn to **chapter 26 of Part V**; for the comparison with conventional construction, **chapter 19**. **Evidence and Precedent Notes** distinguishes demonstrated results from proposed work.
+In Part IV, start with the [two floor plans](part-iv.md#programme-before-symmetry), then the [section](part-iv.md#section-as-architecture). The [Study views](part-iv.md#quiet-walls-and-selective-infrastructure) compare fixed wainscot, timber panels and tile. They show how the finishes look in the room, not how to build them. For the intervention account, turn to [chapter 26 of Part V](part-v.md#_26-reference-house-ordeal-future-interventions). For the comparison with conventional construction, see [chapter 19](part-v.md#_19-whole-life-value-and-proportionality). [Evidence and Precedent Notes](evidence-and-precedent-notes.md) distinguishes demonstrated results from proposed work.
 
 For the continuous argument, continue through the preface and Parts I–II. Part I establishes the lifespan relationships and governing provisions; Part II develops their spatial and construction consequences. Part III introduces pattern selection and one demonstrated service-topology sequence, then leads directly into the house. The complete **Pattern Reference** follows Part VI, where it can be consulted without interrupting the worked argument. Pattern names and contents retain their identities; their position in the book is not a design sequence or maturity ranking.
 
-Part V asks what the propositions cost and what happens during construction, occupation and renewal. It sets out the tests still needed. Part VI takes stock of the house as a whole and points to the present drawings and the questions that remain open.
+Part V asks what the propositions cost and what happens during construction, occupation and renewal. It sets out the tests still needed. Part VI is reserved for the house as a whole. The current design is in Part IV.
 
 ## Reading claims and terms
 
