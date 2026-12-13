@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 99,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c4efa2e9-922e-4e62-a839-581e87c1654c",
   "holder": {
     "kind": "chatgpt",
     "label": "Ovid Mission 01 north loggia"
   },
   "claimedAt": "2026-12-13T10:19:35.941Z",
-  "heartbeatAt": "2026-12-13T17:51:15.415Z",
-  "expiresAt": "2026-12-13T19:31:15.415Z",
+  "heartbeatAt": "2026-12-13T19:02:38.129Z",
+  "expiresAt": "2026-12-13T19:02:38.129Z",
   "branch": "work/giga-north-loggia-seat-20261213",
   "note": "Directed X7300 bounded roof seat decision",
   "predecessor": {
@@ -38,5 +38,7 @@
     "evidence": "PR #1787 at dd7e1fa0ae37bf3d05d82d27cc62bf1c73591e68; seven reviewed files byte-identical; previous full and parallel checks passed",
     "next": "Verify current exact-head full CI and canonical preflight, then merge and release",
     "blocker": "Current hosted validation active after clean base reconciliation"
-  }
+  },
+  "releasedAt": "2026-12-13T19:02:38.129Z",
+  "releaseReason": "handoff"
 }
