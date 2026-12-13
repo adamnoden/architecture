@@ -2,18 +2,19 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7f440fd4-acbd-43ab-a7a4-0dd8f424e526",
   "holder": {
     "kind": "codex",
     "label": "GZR-09 Study editor integrator"
   },
   "claimedAt": "2026-12-13T10:27:58.951Z",
-  "heartbeatAt": "2026-12-13T10:27:58.951Z",
-  "expiresAt": "2026-12-13T11:12:58.951Z",
+  "heartbeatAt": "2026-12-13T11:07:54.056Z",
+  "expiresAt": "2026-12-13T11:07:54.056Z",
   "checkpoint": {
-    "evidence": "Draft #1774 exact green c2e5bdc7; admission held",
-    "next": "Compose current source and verify isolated Chrome and inverse"
+    "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+    "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+    "blocker": "Local executor offline. Study production admission remains disabled."
   },
   "branch": "work/gzr-09-study-editor-20261213",
   "note": "Owner-directed current-main Study candidate and release-boundary verification",
@@ -36,5 +37,8 @@
       "evidence": "Closed exact #1774 c2e5bdc tree8217188a; sole UI writer, false gate and empty pins, preserve Family Bath",
       "next": "Observe natural exact-head CI with four-node declarations; independent VERIFY separate; no readiness or admission"
     }
-  }
+  },
+  "pr": 1789,
+  "releasedAt": "2026-12-13T11:07:54.056Z",
+  "releaseReason": "handoff"
 }
