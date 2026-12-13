@@ -9,8 +9,8 @@
     "label": "Ovid Mission 01 north loggia"
   },
   "claimedAt": "2026-12-13T10:19:35.941Z",
-  "heartbeatAt": "2026-12-13T10:19:35.941Z",
-  "expiresAt": "2026-12-13T11:34:35.941Z",
+  "heartbeatAt": "2026-12-13T10:37:56.890Z",
+  "expiresAt": "2026-12-13T12:17:56.890Z",
   "branch": "work/giga-north-loggia-seat-20261213",
   "note": "Directed X7300 bounded roof seat decision",
   "predecessor": {
@@ -32,5 +32,11 @@
       "next": "Link one section to source revision 43959a07 only after review. Re-evaluate actual edge and joint occupation. No shared generation.",
       "blocker": "Late plank 15 intrusion. Header joints, partial contact, rail seat loss, higher loads and resistance unresolved."
     }
+  },
+  "pr": 1787,
+  "checkpoint": {
+    "evidence": "PR #1787 exact head 6386539c tree 762ef139; native case 57054e85, independently challenged lower restraint and byte-identical drawing",
+    "next": "Inspect full protected CI on 6386539c and recheck actual main; protected merge and post-merge source verification",
+    "blocker": "Hosted CI pending; in-house successor needs court-east factory floor-edge and anchored receiver"
   }
 }
