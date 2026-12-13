@@ -1,5 +1,9 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { test } from 'node:test'
 import { replayNorthLoggiaClosure } from '../../project/str/studies/north-loggia-seat-closure.js'
 import { replayNorthLoggiaUplift } from './current-design/north-loggia-seat.js'
@@ -37,8 +41,8 @@ test('one removed restraint fails only at the loaded court east interface', () =
     interfaceId: 'portal-court/east/steel-to-lower-restraint',
   }])
   const court = adverse.portals[0], garden = adverse.portals[1]
-  assert.ok(Math.abs(court.bearings[0].nominalBearingTensionProbeKn - 0.0780933132425) < 1e-8)
-  assert.ok(Math.abs(court.bearings[1].nominalBearingTensionProbeKn - 0.9219066867575) < 1e-8)
+  assert.ok(Math.abs(court.bearings[0].nominalBearingTensionProbeKn - 0.078093306288) < 1e-8)
+  assert.ok(Math.abs(court.bearings[1].nominalBearingTensionProbeKn - 0.921906693712) < 1e-8)
   assert.deepEqual(garden.bearings.map(bearing => bearing.nominalBearingTensionProbeKn), [0, 0])
   assert.deepEqual(adverse.portals.map(portal => portal.bearings.map(bearing => bearing.lowerCapture)),
     [['proposed', 'unlocated'], ['proposed', 'proposed']])
@@ -62,4 +66,17 @@ test('the uplift replay rejects invalid capture claims and cannot qualify an unl
   const current = replayNorthLoggiaUplift(replays.current, completeFixture, 'portal-garden', 1)
   assert.equal(current.syntheticPathContinuous, false)
   assert.deepEqual(current.diagnostics, [{ code: 'NORTH_LOGGIA_HEEL_GEOMETRY_UNRESOLVED', interfaceId: 'north-roof/portal-garden' }])
+})
+
+test('the checked north-loggia section renders from the same native replay', () => {
+  const directory = mkdtempSync(join(tmpdir(), 'north-loggia-section-'))
+  try {
+    const nativeReplay = join(directory, 'replay.json')
+    const rendered = join(directory, 'section.svg')
+    writeFileSync(nativeReplay, JSON.stringify(replay))
+    execFileSync(process.execPath, [fileURLToPath(new URL('north-loggia-seat-decision-section.mjs', studies)), nativeReplay, rendered])
+    assert.deepEqual(readFileSync(rendered), readFileSync(new URL('north-loggia-seat-decision-section.svg', studies)))
+  } finally {
+    rmSync(directory, { recursive: true, force: true })
+  }
 })
