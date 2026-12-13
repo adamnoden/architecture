@@ -25,12 +25,15 @@ interface EastGroundLane {
 }
 
 export function eastGroundReceiving(reference: EastGroundReceivingReference, assignedFlowsLps: readonly number[], tail: number): {
+  readonly basin: readonly [number, number, number, number]
   readonly start: number
   readonly end: number
   readonly bed: number
   readonly endBed: number
   readonly crest: number
   readonly tail: number
+  readonly low: readonly [number, number]
+  readonly high: readonly [number, number]
   readonly staticResidual: number
   readonly flows: readonly {
     readonly flowLps: number
