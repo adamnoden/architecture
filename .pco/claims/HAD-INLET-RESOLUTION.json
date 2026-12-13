@@ -9,11 +9,11 @@
     "label": "Wick Plant guarded-rest comparison 20261213"
   },
   "claimedAt": "2026-12-13T06:15:23.471Z",
-  "heartbeatAt": "2026-12-13T06:15:23.471Z",
-  "expiresAt": "2026-12-13T09:15:23.471Z",
+  "heartbeatAt": "2026-12-13T06:16:34.850Z",
+  "expiresAt": "2026-12-13T09:16:34.850Z",
   "checkpoint": {
-    "evidence": "Recovered #1765 exact four-path comparison; current main 2bc6d03a real-source replay and five focused tests pass; no operational permission.",
-    "next": "Open only bounded geometric comparison on fresh main; preserve #1755 rejection, run protected validation and hand back lease without lifecycle change."
+    "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
+    "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
   },
   "branch": "work/wick-had-plant-guarded-rest-20261213",
   "predecessor": {
@@ -37,5 +37,6 @@
       "next": "Keep exact draft/source branch. Successor reconciles latest main, obtains fresh ownership and requires new exact-head checks and preflight.",
       "blocker": "Factory support and drainage, guard hardware, threshold bearing and actual onward route are unproved. No lifecycle completion or Lodge integration."
     }
-  }
+  },
+  "pr": 1779
 }
