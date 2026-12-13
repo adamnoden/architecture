@@ -207,7 +207,9 @@ export async function buildDrawingGallery(
     const serviceDrawing = serviceDrawings.get(path)
     const content = serviceDrawing ?? readFileSync(resolve(root, path), 'utf8')
     const metadata = publications.get(path)
-    const rawTitle = metadata?.title || svgText(content, 'title') || humanise(posix.basename(path))
+    const rawTitle = path === 'docs/reference-house/rhc0-ground-floor-comparator.svg'
+      ? 'Reference House ground-floor comparator (earlier layout)'
+      : metadata?.title || svgText(content, 'title') || humanise(posix.basename(path))
     const historical = metadata?.historical || historicalPaths.has(path)
       || (path.startsWith('docs/reference-house/') && (/\/(?:rhc[0-4]-)|-rh(?:0\d|1[01])\.svg$/.test(path) || /\bRH-(?:C[0-4]|0\d|1[01])\b/.test(svgText(content, 'title'))))
     const identity = classification(path, historical)
