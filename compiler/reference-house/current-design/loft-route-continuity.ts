@@ -2,6 +2,7 @@ import { ringRoofHeightAtDistance, type RingRoofSource } from '../georgian/roof-
 import type { compileStairOccupation } from './assemblies/stair-route-occupation.js'
 import type { StairRouteGeometry } from './stair-route.js'
 import { axialSweep, inside, rectangleCoverage, rectangleIntersection, roofMinusWalkingMinimum, splitRectangle, type Rect, type XY } from './stair-route-geometry.js'
+import { compileLoftFinishedSection, expandLoftWalkRegion, validateLoftFinishedSection, type LoftFinishedSection } from './loft-finished-section.js'
 
 export interface LoftContinuityInput {
   readonly firstArrivalRouteId: string
@@ -12,6 +13,7 @@ export interface LoftContinuityInput {
   readonly roofPitchDeg?: number
   readonly guardHeightMm: number
   readonly guardIds: readonly string[]
+  readonly finishedSection?: LoftFinishedSection
   readonly carrying: { readonly cartonId: string; readonly xyzMm: readonly [number, number, number]; readonly liftMm: number; readonly deposit?: { readonly centerXYMm: XY; readonly returnPointsXYMm: readonly XY[] } }
 }
 type LoftOption = NonNullable<StairRouteGeometry['loftOption']>
@@ -62,6 +64,7 @@ export function admitLoftContinuity(v: StairRouteGeometry) {
     || !deposit.returnPointsXYMm.every(validPoint) || deposit.returnPointsXYMm.slice(1).some((b, i) => !axial(deposit.returnPointsXYMm[i], b)))) {
     throw new TypeError('Loft deposit requires explicit, axial return geometry')
   }
+  if (Object.hasOwn(c, 'finishedSection')) validateLoftFinishedSection(c.finishedSection!)
   return c
 }
 
@@ -220,6 +223,7 @@ export function compileLoftContinuity(v: StairRouteGeometry, lower: LowerRoute) 
   ]
   const arrivalCheck = roofClearance('loft-arrival', arrival, roof, () => loft)
   const galleryCheck = roofClearance('loft-standing', c.standing.xywhMm, roof, () => loft)
+  const finishedTrace: { zone: string; region: Rect; z: (x: number, y: number) => number; lowerZ: (x: number, y: number) => number }[] = []
 
   const motions = (box: readonly [number, number, number], lift: number, carton: boolean) => {
     const halfX = box[0] / 2, halfY = box[1] / 2, topHeight = lift + box[2], yawRadius = Math.hypot(halfX, halfY)
@@ -246,6 +250,18 @@ export function compileLoftContinuity(v: StairRouteGeometry, lower: LowerRoute) 
       const limits = [lo, hi, y - s.goingMm, north, north + s.goingMm, y]
       const cuts = limits.flatMap(yy => [yy - hy, yy + hy])
       const roofParts = splitRectangle(sweptXYWHMm, cuts.map(yy => [sweptXYWHMm[0], yy, sweptXYWHMm[2], 0] as Rect))
+      if (!carton && c.finishedSection) {
+        const setting = c.finishedSection.setting.planMm
+        const advanced = hy + setting
+        const expanded = expandLoftWalkRegion(sweptXYWHMm, setting)
+        const boundaries = limits.flatMap(yy => [yy - advanced, yy + advanced])
+        const parts = splitRectangle(expanded, boundaries.map(yy => [expanded[0], yy, expanded[2], 0] as Rect))
+        const heights = (yy: number) => [p.z(clamp(yy - advanced, lo, hi)), p.z(clamp(yy + advanced, lo, hi))]
+        finishedTrace.push(...parts.map(region => ({ zone: p.zone, region,
+          z: (_: number, yy: number) => Math.max(...heights(yy)),
+          lowerZ: (_: number, yy: number) => Math.min(...heights(yy)),
+        })))
+      }
       const checks = roofParts.flatMap(r => headChecks(p.zone, r, top, p.kind === 'gallery' ? null : p.kind === 'east'
         ? rectangleIntersection(r, [east, y, w, run + s.landingDepthMm]) : r))
       const free = p.kind === 'west' ? [clearLaunch, clearFlights[0], clearLanding]
@@ -292,6 +308,27 @@ export function compileLoftContinuity(v: StairRouteGeometry, lower: LowerRoute) 
   }
   check(body.standingPass, 'LOFT_DESTINATION_CONFLICT', c.standing.id, 'The walking trace does not end fully within the declared standing area.')
   const walkingPass = shapeChecks.every(Boolean) && body.pass && !diagnostics.length
+  const planSetting = c.finishedSection?.setting.planMm ?? 0
+  const flightDomains = flights.flatMap((region, f) => {
+    const expanded = expandLoftWalkRegion(region, planSetting)
+    const direction = f === 0 ? 1 : -1
+    const noses = Array.from({ length: halfRisers }, (_, i) => y + i * s.goingMm)
+    const cuts = [...noses.map(yy => yy + direction * planSetting), y - direction * planSetting, north - direction * planSetting]
+    return splitRectangle(expanded, cuts.map(yy => [expanded[0], yy, expanded[2], 0] as Rect)).map(cell => {
+      const adverseTreadY = cell[1] + cell[3] / 2 - direction * planSetting
+      const treadZ = first + Math.floor((pitchZ(f, adverseTreadY) - first) / rise + 1e-9) * rise
+      return { zone: `flight-${f + 1}`, region: cell,
+        z: (_: number, yy: number) => pitchZ(f, clamp(yy + direction * planSetting, y, north)), lowerZ: () => treadZ }
+    })
+  })
+  const landingDomain = { zone: 'midlanding', region: expandLoftWalkRegion(landing, planSetting), z: () => midZ }
+  const loftDomains = [
+    { zone: 'loft-arrival', region: expandLoftWalkRegion(arrival, planSetting), z: () => loft },
+    { zone: 'loft-standing', region: expandLoftWalkRegion(c.standing.xywhMm, planSetting), z: () => loft },
+  ]
+  const finishedDomains = [...flightDomains, landingDomain, ...loftDomains, ...finishedTrace]
+  const finishedWalking = compileLoftFinishedSection(c.finishedSection, roof, v.screen.loftHeightMm,
+    finishedDomains, walkingPass)
   for (const m of carton.motions) {
     if (!m.pass) check(false, 'LOFT_CARTON_MOTION_CONFLICT', m.obstructionIds[0] ?? (m.planPass ? m.clearance.objectId : m.zone === 'loft-gallery' ? c.deck.id : s.id), `The declared upright carton motion fails at ${m.zone}.`)
   }
@@ -303,9 +340,10 @@ export function compileLoftContinuity(v: StairRouteGeometry, lower: LowerRoute) 
       'The declared bare-carton set-down or independent walking return intersects a represented boundary.')
   }
   const carryingPass = walkingPass && carton.pass && (deposit?.pass ?? true)
-  const carrying = { ...carton, state: carryingPass ? 'represented-bare-carton-pass' as const : 'represented-bare-carton-conflict' as const,
-    pass: carryingPass, carton: c.carrying, ...(deposit ? { deposit } : {}),
-    scope: 'Upright bare carton with axial translations, two quarter turns and lifted tread crossing. An authored set-down adds a loft yaw, roll, lowering and independent walking trace. No handlers, grip, operation, or physical carrying claim.' }
+  const carrying = { ...carton, state: c.finishedSection ? 'finished-section-carrying-unverified' as const
+    : carryingPass ? 'represented-bare-carton-pass' as const : 'represented-bare-carton-conflict' as const,
+    pass: !c.finishedSection && carryingPass, carton: c.carrying, ...(deposit ? { deposit } : {}),
+    scope: 'Upright bare carton under the roof-envelope comparison, with axial translations, two quarter turns and lifted tread crossing. An authored set-down adds a loft yaw, roll, lowering and independent walking trace. Finished-section carrying, handlers, grip and operation remain unverified.' }
 
   function reviewDeposit(input: NonNullable<LoftContinuityInput['carrying']['deposit']>) {
     const [width, thickness, height] = c.carrying.xyzMm, lift = c.carrying.liftMm
@@ -354,7 +392,7 @@ export function compileLoftContinuity(v: StairRouteGeometry, lower: LowerRoute) 
     return { riser: i + 1, xyzMm: [f === 0 ? westX : eastX, yy, first + (i + 1) * rise] as const }
   })
   const section = { noses, roof, floorDatumsMm: [first, loft] as const, ceilingMm: ceiling, riseMm: rise, goingMm: s.goingMm,
-    midlandingZMm: midZ, minimumWalking, stackedChecks, flightChecks: walkFlightChecks }
+    midlandingZMm: midZ, minimumWalking, finishedWalking, stackedChecks, flightChecks: walkFlightChecks }
   const screenSummary = { minimumStairHeadroomMm: least(walkStairChecks).clearanceMm,
     minimumArrivalHeadroomMm: arrivalCheck.clearanceMm, minimumGalleryHeadroomMm: galleryCheck.clearanceMm,
     minimumWholeRouteHeadroomMm: minimumWalking.clearanceMm,
@@ -364,7 +402,7 @@ export function compileLoftContinuity(v: StairRouteGeometry, lower: LowerRoute) 
       ridgeBeforeMm: ringRoofHeightAtDistance(v.roof, v.roof.ridgeInset), ridgeAfterMm: ringRoofHeightAtDistance(roof, roof.ridgeInset),
       addedGrossElevationAreaMm2: (4 * v.shell.sizeMm + 2 * (v.shell.courtXYWHMm[2] + v.shell.courtXYWHMm[3])) * q.eavesRiseMm },
     screen: walkingPass, stairSection: section, gallerySegments: body.motions.filter(m => m.zone === 'loft-gallery'),
-    scope: 'Finite supported parallel return stair and source-bound approach, deck and storage destination. Finished construction, guarding, services, fire, use and adoption remain unresolved.' }
-  return { plan, section, walking: { ...body, pass: walkingPass }, carrying, diagnostics, screenSummary,
+    scope: 'Roof-envelope comparison for the parallel return stair, approach, deck and destination. The finished walking trial has a separate result. Installation, guarding, services, fire, use and adoption remain unresolved.' }
+  return { plan, section, walking: { ...body, pass: walkingPass }, finishedWalking, carrying, diagnostics, screenSummary,
     unresolved: ['Finished rail and guard geometry', 'Aperture framing, connections and deck structure', 'Roof and eaves assembly', 'Vertical services', 'Fire strategy and loft use', 'Physical carrying by handlers', 'Design adoption'] }
 }

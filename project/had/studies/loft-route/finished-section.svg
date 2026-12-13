@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<title>West stair to the loft — finished section trial</title>
+<defs><marker id="route" markerWidth="4" markerHeight="4" refX="3.2" refY="2" orient="auto"><path fill="#126485" d="M0 0L4 2L0 4Z"/></marker></defs>
+<rect width="420" height="297" fill="#fdfdfb"/><g font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="16" y="18" fill="#14313b" font-size="9" font-weight="700" text-anchor="start">West stair to the loft</text>
+<text x="16" y="27" fill="#4e646b" font-size="3.7" font-weight="400" text-anchor="start">Nominal Reference House · Rev 02 · NORTH-200 stacked return</text>
+<text x="404" y="17" fill="#14313b" font-size="4.7" font-weight="700" text-anchor="end">Finished section trial</text>
+<text x="404" y="26" fill="#4e646b" font-size="3.1" font-weight="400" text-anchor="end">A3 landscape · millimetres · 1 : 50 at 100%</text>
+<polyline points="16.000,34.000 404.000,34.000" fill="none" stroke="#14313b" stroke-width="0.45"/>
+<text x="16" y="46" fill="#14313b" font-size="5.3" font-weight="700" text-anchor="start">Plan</text>
+<text x="16" y="53" fill="#4e646b" font-size="3" font-weight="400" text-anchor="start">First-floor handoff and loft deck superimposed</text>
+<polyline points="115.000,144.000 142.000,144.000 142.000,74.000 115.000,74.000 115.000,144.000" fill="#f2f2ee" stroke="#9aa9a8" stroke-width="0.25"/>
+<text x="117.4" y="109" fill="#4e646b" font-size="3.3" font-weight="400" text-anchor="start">Court</text>
+<polyline points="30.000,201.000 38.350,201.000 38.350,61.000 30.000,61.000 30.000,201.000" fill="#dae5e5" stroke="#4e646b" stroke-width="0.25"/>
+<polyline points="30.000,203.000 38.350,203.000 38.350,183.000 30.000,183.000 30.000,203.000" fill="#fdfdfb" stroke="#4e646b" stroke-width="0.25"/>
+<polyline points="35.200,203.000 35.200,183.000" fill="none" stroke="#24676d" stroke-width="0.27"/>
+<polyline points="30.000,147.000 38.350,147.000 38.350,127.000 30.000,127.000 30.000,147.000" fill="#fdfdfb" stroke="#4e646b" stroke-width="0.25"/>
+<polyline points="35.200,147.000 35.200,127.000" fill="none" stroke="#24676d" stroke-width="0.27"/>
+<polyline points="30.000,91.000 38.350,91.000 38.350,71.000 30.000,71.000 30.000,91.000" fill="#fdfdfb" stroke="#4e646b" stroke-width="0.25"/>
+<polyline points="35.200,91.000 35.200,71.000" fill="none" stroke="#24676d" stroke-width="0.27"/>
+<polyline points="64.350,174.000 86.350,174.000 86.350,148.350 64.350,148.350 64.350,174.000" fill="#e3efe6" stroke="#24676d" stroke-width="0.35"/>
+<polyline points="59.000,200.000 123.000,200.000 123.000,174.000 59.000,174.000 59.000,200.000" fill="#e3efe6" stroke="#24676d" stroke-width="0.35"/>
+<polyline points="38.350,170.350 60.350,170.350 60.350,148.350 38.350,148.350 38.350,170.350" fill="#e6eff4" stroke="#126485" stroke-width="0.2" stroke-dasharray="2 1"/>
+<polyline points="38.350,148.350 60.350,148.350 60.350,94.350 38.350,94.350 38.350,148.350" fill="white" stroke="#14313b" stroke-width="0.25"/>
+<polyline points="64.350,148.350 86.350,148.350 86.350,94.350 64.350,94.350 64.350,148.350" fill="white" stroke="#14313b" stroke-width="0.25"/>
+<polyline points="38.350,94.350 86.350,94.350 86.350,65.650 38.350,65.650 38.350,94.350" fill="white" stroke="#14313b" stroke-width="0.25"/>
+<polyline points="38.350,148.350 60.350,148.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,142.350 60.350,142.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,136.350 60.350,136.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,130.350 60.350,130.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,124.350 60.350,124.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,118.350 60.350,118.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,112.350 60.350,112.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,106.350 60.350,106.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,100.350 60.350,100.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,94.350 60.350,94.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,94.350 86.350,94.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,100.350 86.350,100.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,106.350 86.350,106.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,112.350 86.350,112.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,118.350 86.350,118.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,124.350 86.350,124.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,130.350 86.350,130.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,136.350 86.350,136.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,142.350 86.350,142.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="64.350,148.350 86.350,148.350" fill="none" stroke="#4e646b" stroke-width="0.16"/>
+<polyline points="38.350,148.350 86.350,148.350 86.350,65.650 38.350,65.650 38.350,148.350" fill="none" stroke="#8d571d" stroke-width="0.45" stroke-dasharray="1.6 1"/>
+<polyline points="86.650,148.350 89.650,148.350 89.650,65.650 86.650,65.650 86.650,148.350" fill="#eed9bc" stroke="#8d571d" stroke-width="0.3"/>
+<polyline points="35.650,151.668 109.650,151.668 109.650,149.632 35.650,149.632 35.650,151.668" fill="#eed9bc" stroke="#8d571d" stroke-width="0.3"/>
+<polyline points="35.650,151.668 37.850,151.668 37.850,149.632 35.650,149.632 35.650,151.668" fill="#8d571d" stroke="#8d571d" stroke-width="0.4"/>
+<polyline points="107.450,151.668 109.650,151.668 109.650,149.632 107.450,149.632 107.450,151.668" fill="#8d571d" stroke="#8d571d" stroke-width="0.4"/>
+<polyline points="86.350,194.000 86.350,57.800" fill="none" stroke="#8d571d" stroke-width="0.25" stroke-dasharray="3 1 .5 1"/>
+<polyline points="74.450,154.350 74.450,163.550" fill="none" stroke="#126485" stroke-width="0.76" marker-end="url(#route)"/>
+<polyline points="74.450,163.550 50.250,163.550" fill="none" stroke="#126485" stroke-width="0.76" marker-end="url(#route)"/>
+<polyline points="50.250,163.550 50.250,154.350" fill="none" stroke="#126485" stroke-width="0.76" marker-end="url(#route)"/>
+<polyline points="50.250,154.350 50.250,80.900" fill="none" stroke="#126485" stroke-width="0.76" marker-end="url(#route)"/>
+<polyline points="50.250,80.900 74.450,80.900" fill="none" stroke="#126485" stroke-width="0.76" marker-end="url(#route)"/>
+<polyline points="74.450,80.900 74.450,154.350" fill="none" stroke="#126485" stroke-width="0.76" marker-end="url(#route)"/>
+<polyline points="74.450,154.350 74.450,186.000" fill="none" stroke="#126485" stroke-width="0.76" marker-end="url(#route)"/>
+<circle cx="86.55" cy="148.55" r="1.15" fill="#a0412e" stroke="#fdfdfb" stroke-width=".2"/>
+<polyline points="87.950,117.000 100.000,117.000 105.000,112.000" fill="none" stroke="#8d571d" stroke-width="0.27"/>
+<text x="107" y="112" fill="#8d571d" font-size="2.8" font-weight="400" text-anchor="start">East trimmer</text>
+<text x="107" y="116.4" fill="#4e646b" font-size="2.6" font-weight="400" text-anchor="start">envelope only</text>
+<polyline points="109.650,150.650 118.000,150.650 120.000,158.650" fill="none" stroke="#8d571d" stroke-width="0.25"/>
+<text x="120" y="162.65" fill="#8d571d" font-size="2.8" font-weight="500" text-anchor="middle">Header trial</text>
+<text x="108" y="191" fill="#24676d" font-size="3" font-weight="700" text-anchor="end">Loft bay</text>
+<text x="19" y="67" fill="#14313b" font-size="3.1" font-weight="700" text-anchor="middle">N</text>
+<polyline points="19.000,76.000 19.000,69.000" fill="none" stroke="#126485" stroke-width="0.48" marker-end="url(#route)"/>
+<polyline points="38.350,61.650 86.350,61.650" fill="none" stroke="#4e646b" stroke-width="0.2"/>
+<polyline points="37.550,62.450 39.150,60.850" fill="none" stroke="#4e646b" stroke-width="0.27"/>
+<polyline points="85.550,62.450 87.150,60.850" fill="none" stroke="#4e646b" stroke-width="0.27"/>
+<text x="62.349999999999994" y="60.25000000000001" fill="#4e646b" font-size="2.9" font-weight="400" text-anchor="middle">2400 clear</text>
+<polyline points="26.000,148.350 26.000,65.650" fill="none" stroke="#4e646b" stroke-width="0.2"/>
+<polyline points="25.200,149.150 26.800,147.550" fill="none" stroke="#4e646b" stroke-width="0.27"/>
+<polyline points="25.200,66.450 26.800,64.850" fill="none" stroke="#4e646b" stroke-width="0.27"/>
+<text transform="translate(24.25 107) rotate(-90)" fill="#4e646b" font-size="2.9" text-anchor="middle">4135 clear</text>
+<text x="16" y="207" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">Clear cut X417.5–2817.5  ·  Y4032.5–8167.5</text>
+<text x="16" y="213" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">Two 1100 flights  ·  200 well  ·  1435 midlanding</text>
+<text x="143" y="46" fill="#14313b" font-size="5.3" font-weight="700" text-anchor="start">Long section through east flight</text>
+<text x="143" y="53" fill="#4e646b" font-size="3" font-weight="400" text-anchor="start">Looking east at X2817.5 · west flight shown in projection</text>
+<polyline points="147.000,71.439 160.500,55.350 174.350,71.856 285.750,71.856 285.750,91.636 174.350,91.636 160.500,75.130 147.000,91.219 147.000,71.439" fill="#dae5e5" stroke="#24676d" stroke-width="0.39"/>
+<polyline points="147.000,91.857 160.500,75.768 174.350,92.274 285.750,92.274" fill="none" stroke="#24676d" stroke-width="0.39" stroke-dasharray="2 1"/>
+<polyline points="147.000,198.000 285.750,198.000" fill="none" stroke="#4e646b" stroke-width="0.25" stroke-dasharray="2 1"/>
+<polyline points="147.000,132.760 198.650,132.760" fill="none" stroke="#24676d" stroke-width="0.65"/>
+<polyline points="147.000,136.000 198.650,136.000" fill="none" stroke="#4e646b" stroke-width="0.26" stroke-dasharray="1.4 1"/>
+<polyline points="195.332,140.364 197.368,140.364 197.368,136.000 195.332,136.000 195.332,140.364" fill="#eed9bc" stroke="#8d571d" stroke-width="0.32"/>
+<polyline points="196.350,140.364 190.350,150.364 187.350,150.364" fill="none" stroke="#8d571d" stroke-width="0.23"/>
+<text x="161.35" y="155.364" fill="#8d571d" font-size="2.65" font-weight="400" text-anchor="start">Header soffit +6311.8</text>
+<text x="161.35" y="160.364" fill="#8d571d" font-size="2.65" font-weight="400" text-anchor="start">2565 least over approach</text>
+<polyline points="198.650,198.000 198.650,198.000 198.650,194.738 204.650,194.738 204.650,191.476 210.650,191.476 210.650,188.214 216.650,188.214 216.650,184.952 222.650,184.952 222.650,181.690 228.650,181.690 228.650,178.428 234.650,178.428 234.650,175.166 240.650,175.166 240.650,171.904 246.650,171.904 246.650,168.642 252.650,168.642 252.650,165.380" fill="none" stroke="#4e646b" stroke-width="0.28" stroke-dasharray="2 1"/>
+<polyline points="252.650,165.380 252.650,165.380 252.650,162.118 246.650,162.118 246.650,158.856 240.650,158.856 240.650,155.594 234.650,155.594 234.650,152.332 228.650,152.332 228.650,149.070 222.650,149.070 222.650,145.808 216.650,145.808 216.650,142.546 210.650,142.546 210.650,139.284 204.650,139.284 204.650,136.022 198.650,136.022 198.650,132.760" fill="none" stroke="#14313b" stroke-width="0.46"/>
+<polyline points="252.650,162.118 246.650,158.856 240.650,155.594 234.650,152.332 228.650,149.070 222.650,145.808 216.650,142.546 210.650,139.284 204.650,136.022 198.650,132.760" fill="none" stroke="#126485" stroke-width="0.38" stroke-dasharray="2 1"/>
+<polyline points="252.650,165.380 281.350,165.380" fill="none" stroke="#14313b" stroke-width="0.46"/>
+<polyline points="147.000,92.760 198.650,92.760" fill="none" stroke="#a0412e" stroke-width="0.23" stroke-dasharray="1 1"/>
+<polyline points="198.450,132.760 198.450,92.274" fill="none" stroke="#a0412e" stroke-width="0.35"/>
+<circle cx="198.45" cy="132.76" r="1.15" fill="#a0412e" stroke="#fdfdfb" stroke-width=".2"/>
+<circle cx="198.45" cy="92.274083025398" r="1.15" fill="#a0412e" stroke="#fdfdfb" stroke-width=".2"/>
+<text x="201.45" y="112.517041512699" fill="#a0412e" font-size="3.25" font-weight="700" text-anchor="start">2024.3 clear</text>
+<text x="288" y="196.55" fill="#4e646b" font-size="2.9" font-weight="400" text-anchor="end">+3450  First floor</text>
+<text x="288" y="163.93" fill="#4e646b" font-size="2.9" font-weight="400" text-anchor="end">+5081  Midlanding</text>
+<text x="288" y="131.31" fill="#4e646b" font-size="2.9" font-weight="400" text-anchor="end">+6712  Loft deck</text>
+<text x="208" y="79.5" fill="#24676d" font-size="3.1" font-weight="700" text-anchor="start">Finished roof trial at 50°</text>
+<text x="221" y="96" fill="#4e646b" font-size="2.75" font-weight="400" text-anchor="start">Dashed line includes setting loss</text>
+<text x="143" y="207" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">20 rises at 163.1  ·  300 going  ·  beam cannot cross the arrival throat</text>
+<text x="143" y="213" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">Adverse roof point X2827.5 / Y4022.5 · walk Z6712</text>
+<text x="301" y="46" fill="#14313b" font-size="5.3" font-weight="700" text-anchor="start">Cross-section at top nose</text>
+<text x="301" y="53" fill="#4e646b" font-size="3" font-weight="400" text-anchor="start">Y4032.5 · west wall to court</text>
+<polyline points="310.000,150.000 352.500,99.350 390.650,144.816 395.000,144.816 395.000,164.595 390.650,164.595 352.500,119.130 310.000,169.779 310.000,150.000" fill="#dae5e5" stroke="#24676d" stroke-width="0.41"/>
+<polyline points="310.000,170.418 352.500,119.768 390.650,165.234 395.000,165.234" fill="none" stroke="#24676d" stroke-width="0.39" stroke-dasharray="2 1"/>
+<polyline points="344.350,176.760 366.350,176.760" fill="none" stroke="#126485" stroke-width="0.6"/>
+<polyline points="344.350,136.760 366.350,136.760" fill="none" stroke="#a0412e" stroke-width="0.25" stroke-dasharray="1 1"/>
+<polyline points="366.650,180.000 369.650,180.000 369.650,177.200 366.650,177.200 366.650,180.000" fill="#eed9bc" stroke="#8d571d" stroke-width="0.34"/>
+<circle cx="366.35" cy="176.76" r="1.15" fill="#a0412e" stroke="#fdfdfb" stroke-width=".2"/>
+<text x="310" y="76" fill="#24676d" font-size="3.1" font-weight="700" text-anchor="start">Weather ridge +10582.5</text>
+<text x="310" y="83" fill="#4e646b" font-size="3" font-weight="400" text-anchor="start">Eaves +8050  ·  50°</text>
+<text x="310" y="90" fill="#4e646b" font-size="3" font-weight="400" text-anchor="start">620.7 + 15 normal</text>
+<text x="310" y="192" fill="#8d571d" font-size="3" font-weight="400" text-anchor="start">Z6550 side soffit</text>
+<text x="310" y="199" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="start">Setting 10 horizontal / 20 vertical</text>
+<text x="310" y="207" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">Standing screen 2000</text>
+<text x="310" y="213" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">Receiver and restraint still open</text>
+<polyline points="16.000,220.000 404.000,220.000" fill="none" stroke="#14313b" stroke-width="0.45"/>
+<text x="16" y="230" fill="#14313b" font-size="4.3" font-weight="700" text-anchor="start">East edge at the loft cut</text>
+<text x="16" y="236" fill="#4e646b" font-size="2.9" font-weight="400" text-anchor="start">Transverse trim envelope · 1 : 10</text>
+<polyline points="51.500,269.000 66.500,269.000 66.500,255.000 51.500,255.000 51.500,269.000" fill="#eed9bc" stroke="#8d571d" stroke-width="0.4"/>
+<polyline points="50.000,272.500 50.000,250.500" fill="none" stroke="#126485" stroke-width="0.32" stroke-dasharray="1 1"/>
+<polyline points="53.000,270.500 53.000,252.000" fill="none" stroke="#8d571d" stroke-width="0.32" stroke-dasharray="1 1"/>
+<polyline points="50.500,269.000 50.500,255.000" fill="none" stroke="#a0412e" stroke-width="0.32" stroke-dasharray="1 1"/>
+<polyline points="50.000,275.800 53.000,275.800" fill="none" stroke="#4e646b" stroke-width="0.2"/>
+<polyline points="49.200,276.600 50.800,275.000" fill="none" stroke="#4e646b" stroke-width="0.27"/>
+<polyline points="52.200,276.600 53.800,275.000" fill="none" stroke="#4e646b" stroke-width="0.27"/>
+<text x="51.5" y="274.40000000000003" fill="#4e646b" font-size="2.9" font-weight="400" text-anchor="middle">30</text>
+<text x="16" y="252" fill="#126485" font-size="2.9" font-weight="400" text-anchor="start">Clear extent</text>
+<text x="16" y="261" fill="#126485" font-size="2.9" font-weight="700" text-anchor="start">X2817.5</text>
+<text x="69" y="251" fill="#8d571d" font-size="2.95" font-weight="700" text-anchor="start">Rough edge X2847.5</text>
+<text x="69" y="258" fill="#4e646b" font-size="2.85" font-weight="400" text-anchor="start">15 inward finish or member projection</text>
+<text x="69" y="265" fill="#4e646b" font-size="2.85" font-weight="400" text-anchor="start">5 gap after 10 inward setting</text>
+<text x="69" y="272" fill="#4e646b" font-size="2.85" font-weight="400" text-anchor="start">No member across the clear throat</text>
+<text x="143" y="230" fill="#14313b" font-size="4.3" font-weight="700" text-anchor="start">What the section establishes</text>
+<text x="143" y="239" fill="#14313b" font-size="3.15" font-weight="700" text-anchor="start">+1250 eaves and cleared edge</text>
+<text x="143" y="245" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">Finished geometric trial 2024.3 mm at the controlling point.</text>
+<text x="143" y="253" fill="#14313b" font-size="3.15" font-weight="700" text-anchor="start">+900 eaves at full depth</text>
+<text x="143" y="259" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">1674.3 mm. Reject this finished roof section.</text>
+<text x="143" y="267" fill="#14313b" font-size="3.15" font-weight="700" text-anchor="start">Original east rough edge</text>
+<text x="143" y="273" fill="#4e646b" font-size="2.95" font-weight="400" text-anchor="start">-182 mm at the aperture. Reject the intrusion.</text>
+<text x="301" y="230" fill="#14313b" font-size="4.3" font-weight="700" text-anchor="start">Before choosing the stair</text>
+<text x="301" y="239" fill="#14313b" font-size="3.15" font-weight="700" text-anchor="start">Header trial at Y3917.5</text>
+<text x="301" y="245" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="start">West core seat X282.5–392.5</text>
+<text x="301" y="251" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="start">South court core seat X3872.5–3982.5</text>
+<text x="301" y="257" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="start">115 nose-to-axis. Resolve the integral stair tail.</text>
+<text x="301" y="263" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="start">Midlanding to court cross-bearer trial fails.</text>
+<text x="301" y="269" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="start">1631 over Bedroom 4 route before any beam depth.</text>
+<polyline points="16.000,282.000 404.000,282.000" fill="none" stroke="#9aa9a8" stroke-width="0.28"/>
+<text x="16" y="290" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="start">Southwest plan origin · ground floor Z0 · dimensions and traces from the nominal compiler trial</text>
+<text x="404" y="290" fill="#4e646b" font-size="2.8" font-weight="400" text-anchor="end">Trial flight-2 / finished-roof-field-trial</text>
+</g></svg>

@@ -1,7 +1,7 @@
-import { readGeorgianDesignSnapshot } from '../../../../compiler/reference-house/current-design/georgian-source.js'
-import { readStairRouteDocument } from '../../../../compiler/reference-house/current-design/engineering-document.js'
+import type { readStairRouteDocument } from '../../../../compiler/reference-house/current-design/engineering-document.js'
 import { createNominalStairOccupationDefaults } from '../../../../compiler/reference-house/current-design/assemblies/stair-route-occupation.js'
 import type { StairRouteGeometry } from '../../../../compiler/reference-house/current-design/stair-route.js'
+import { sectionAssemblyChoices } from '../../../../compiler/reference-house/georgian/section-source.js'
 
 type Stair = StairRouteGeometry['stair']
 type Aperture = StairRouteGeometry['aperture']
@@ -21,6 +21,28 @@ export const loftRouteInputs = {
   eavesRiseMm: 900,
   retainedPitchEavesRiseMm: 1950,
   steepComparison: { pitchDeg: 58, eavesRiseMm: 300 },
+  finishedTrial: {
+    eavesRiseMm: 1250,
+    // The 620.7 mm build-up is a depth sensitivity from the separate occupied study.
+    // No occupied geometry, member or bearing is assigned to this nominal opening.
+    structureNormalMm: 620.7,
+    finishNormalMm: 15,
+    planSettingMm: 10,
+    verticalSettingMm: 20,
+    roughEdgeMoveMm: 30,
+    inwardProjectionMm: 15,
+    edgeReservationWidthMm: 150,
+    arrivalHeader: {
+      // Conditional receiver projections in nominal Rev 02. These are plan
+      // territories for the next structural check, not a load transfer claim.
+      axisYMm: 3917.5,
+      widthMm: 101.8,
+      memberDepthMm: 203.2,
+      liningMm: 15,
+      westSeat: { hostId: 'FIRST/outer-west', xMm: [282.5, 392.5] },
+      eastSeat: { hostId: 'FIRST/court-south', xMm: [3872.5, 3982.5] },
+    },
+  },
   carrying: {
     cartonId: 'HAD/loft-carry-carton-770-100-2050',
     xyzMm: [770, 100, 2050],
@@ -125,8 +147,7 @@ function authorSouthLoft(lower: StairRouteGeometry, flightWideningMm = 0) {
   return { loft, guards }
 }
 
-export async function readLoftRouteComparisons() {
-  const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
+export function authorLoftRouteComparisons<Document extends Pick<Awaited<ReturnType<typeof readStairRouteDocument>>, 'stages'>>(document: Document) {
   const native = document.stages.stairRoute.case
   const lower = authorLowerRepair(native)
   const { loft, guards } = authorSouthLoft(lower)
@@ -147,11 +168,68 @@ export async function readLoftRouteComparisons() {
   const withRoof = (eavesRiseMm: number, roofPitchDeg: number = loftRouteInputs.roofPitchDeg): Loft => ({
     ...loft, eavesRiseMm, continuity: { ...continuity, roofPitchDeg },
   })
+  const trial = loftRouteInputs.finishedTrial
+  const section = (roughEdgeMoveMm: number) => {
+    const requiredSolidIds = [
+      'LOFT/east-edge-bearing-envelope-trial',
+      'LOFT/east-ceiling-finish-trial',
+      'LOFT/top-arrival-header-envelope-trial',
+    ] as const
+    const [courtInset] = lower.shell.courtXYWHMm
+    const shell = lower.shell.sizeMm
+    const finishedEast = openingX + openingWidth + roughEdgeMoveMm - trial.inwardProjectionMm
+    const sideCeilingStart = finishedEast + trial.edgeReservationWidthMm
+    const { storageDeckMm, upperCeilingMm } = lower.levels
+    const header = trial.arrivalHeader
+    const [headerStart] = header.westSeat.xMm
+    const [, headerEnd] = header.eastSeat.xMm
+    const solids = [
+      {
+        id: requiredSolidIds[0], role: 'bearing' as const,
+        xywhMm: [finishedEast, openingY, trial.edgeReservationWidthMm, openingLength] satisfies Rect,
+        bottomMm: upperCeilingMm, topMm: storageDeckMm - sectionAssemblyChoices.roofCeiling.deck,
+      },
+      {
+        id: requiredSolidIds[1], role: 'ceiling' as const,
+        xywhMm: [sideCeilingStart, openingY, courtInset - sideCeilingStart, openingLength] satisfies Rect,
+        bottomMm: upperCeilingMm, topMm: storageDeckMm,
+      },
+      {
+        id: requiredSolidIds[2], role: 'bearing' as const,
+        xywhMm: [headerStart, header.axisYMm - header.widthMm / 2, headerEnd - headerStart, header.widthMm] satisfies Rect,
+        bottomMm: upperCeilingMm - header.memberDepthMm - header.liningMm, topMm: upperCeilingMm,
+      },
+    ]
+    return {
+      id: 'LOFT/finished-west-section-trial',
+      roof: {
+        id: 'LOFT/finished-roof-field-trial',
+        coverageXYWHMm: [
+          [0, 0, shell, courtInset],
+          [0, courtInset, courtInset, shell - 2 * courtInset],
+          [shell - courtInset, courtInset, courtInset, shell - 2 * courtInset],
+          [0, shell - courtInset, shell, courtInset],
+        ] satisfies readonly Rect[],
+        structureNormalMm: trial.structureNormalMm,
+        finishNormalMm: trial.finishNormalMm,
+      },
+      setting: { planMm: trial.planSettingMm, verticalMm: trial.verticalSettingMm },
+      requiredSolidIds,
+      solids,
+    }
+  }
+  const withFinishedSection = (riseMm: number, roughEdgeMoveMm: number): Loft => ({
+    ...withRoof(riseMm), continuity: { ...continuity, finishedSection: section(roughEdgeMoveMm) },
+  })
   return {
     native: save(native),
     north200: save(lower),
     south50Degree: candidate('SOUTH-50-900', loft),
     southWider: candidate('SOUTH-1150-WIDE', wider.loft, wider.guards),
+    finishedEastTrim: candidate('FINISHED-EAST-TRIM-TRIAL', withFinishedSection(trial.eavesRiseMm, trial.roughEdgeMoveMm)),
+    finishedDeepRoofAdverse: candidate('FINISHED-DEEP-ROOF-ADVERSE', withFinishedSection(loft.eavesRiseMm, trial.roughEdgeMoveMm)),
+    finishedEastTrimAdverse: candidate('FINISHED-EAST-TRIM-ADVERSE', withFinishedSection(trial.eavesRiseMm, 0)),
+    finishedSectionMissing: candidate('FINISHED-SECTION-MISSING', withRoof(trial.eavesRiseMm)),
     southSteep: candidate('SOUTH-58-300', withRoof(loftRouteInputs.steepComparison.eavesRiseMm, loftRouteInputs.steepComparison.pitchDeg)),
     southRetainedPitch: candidate('SOUTH-25-1950', withRoof(loftRouteInputs.retainedPitchEavesRiseMm, retainedPitch)),
     retainedRoofAdverse: candidate('RETAINED-ROOF', withRoof(0, retainedPitch)),
@@ -167,4 +245,12 @@ export async function readLoftRouteComparisons() {
       ] },
     }),
   }
+}
+
+export async function readLoftRouteComparisons() {
+  const [{ readStairRouteDocument }, { readGeorgianDesignSnapshot }] = await Promise.all([
+    import('../../../../compiler/reference-house/current-design/engineering-document.js'),
+    import('../../../../compiler/reference-house/current-design/georgian-source.js'),
+  ])
+  return authorLoftRouteComparisons(await readStairRouteDocument(readGeorgianDesignSnapshot()))
 }
