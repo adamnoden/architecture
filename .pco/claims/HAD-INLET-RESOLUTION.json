@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 95,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "215a3904-c309-4f43-bd6d-a9aad83aa5f2",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Plant guarded-rest comparison 20261213"
   },
   "claimedAt": "2026-12-13T06:15:23.471Z",
-  "heartbeatAt": "2026-12-13T06:16:34.850Z",
-  "expiresAt": "2026-12-13T09:16:34.850Z",
+  "heartbeatAt": "2026-12-13T07:28:37.425Z",
+  "expiresAt": "2026-12-13T07:28:37.425Z",
   "checkpoint": {
     "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
     "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
@@ -38,5 +38,7 @@
       "blocker": "Factory support and drainage, guard hardware, threshold bearing and actual onward route are unproved. No lifecycle completion or Lodge integration."
     }
   },
-  "pr": 1779
+  "pr": 1779,
+  "releasedAt": "2026-12-13T07:28:37.425Z",
+  "releaseReason": "handoff"
 }
