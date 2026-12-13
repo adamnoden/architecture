@@ -104,8 +104,8 @@ export function checkStudyLightingSegment(circuit:Circuit, components:Components
  }
  const existingFeed = {
   bare, currentPot, permanentPot, nominalPotFitsRoomMouth, tubeBendDepthMm, tubeEdgeAtStudyFaceMm, straightMouthBendReserveMm,
-  intactPassageRejected:currentPot.nominalReserveMm < 0,
-  shapedIntactPassageRejected:permanentPot.nominalReserveMm < 0,
+  intactPassageRejected:currentPot.reserveWithAllowancesMm < 0,
+  shapedIntactPassageRejected:permanentPot.reserveWithAllowancesMm < 0,
   reverseWithdrawalProved:false,
  }
  const northHandoff = {

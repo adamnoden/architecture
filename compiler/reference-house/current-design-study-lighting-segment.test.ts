@@ -83,6 +83,13 @@ test('adverse mouth tolerance and a moved north turn recompute without borrowing
  assert.ok(Math.abs(straight.existingFeed.bare.reserveWithAllowancesMm-1.45)<1e-9)
  assert.deepEqual(straight.independentSegment.shapedCappedAxialPassage,r.independentSegment.shapedCappedAxialPassage)
 
+ const widerMouth = {...components.circuitDesign, installation:{...components.circuitDesign.installation, mouthClearMm:16}}
+ const wider = checkStudyLightingSegment(circuit, widerMouth, {...bellmouth, farMouthClearDiameterMm:16})
+ assert.ok(wider.existingFeed.currentPot.nominalReserveMm > 0)
+ assert.ok(Math.abs(wider.existingFeed.currentPot.reserveWithAllowancesMm + 0.4) < 1e-9)
+ assert.equal(wider.existingFeed.intactPassageRejected, true)
+ assert.equal(wider.existingFeed.shapedIntactPassageRejected, true)
+
  const movedTurn={...circuit,feeders:circuit.feeders.map(feed=>feed.way!==components.circuitDesign.lighting.way?feed:{
   ...feed,verticesMm:feed.verticesMm.map((point,index)=>
    index===4||index===5?[point[0]!,point[1]!+5,point[2]!]:point),
