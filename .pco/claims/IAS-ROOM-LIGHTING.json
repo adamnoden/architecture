@@ -9,8 +9,8 @@
     "label": "Giga 03 Study lighting segment"
   },
   "claimedAt": "2026-12-13T10:18:42.180Z",
-  "heartbeatAt": "2026-12-13T13:32:05.521Z",
-  "expiresAt": "2026-12-13T15:32:05.521Z",
+  "heartbeatAt": "2026-12-13T15:14:29.273Z",
+  "expiresAt": "2026-12-13T17:14:29.273Z",
   "branch": "work/giga-03-study-lighting-segment-20261213",
   "predecessor": {
     "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
@@ -34,8 +34,8 @@
   },
   "pr": 1786,
   "checkpoint": {
-    "evidence": "PR #1786 exact 0f7b7aff5c63dff950449f29f019a2a913b62f11; past exact predecessor passed five hosted jobs. Study blobs exact after Plant main reconciliation. All jobs in progress in Validate 49112063336.",
-    "next": "Observe exact-hosted health, publication and canonical preflight, recheck actual main and head, then use ordinary protected merge.",
-    "blocker": "Updated exact-head standard validation is in progress. Local executor offline."
+    "evidence": "PR #1786 exact a6dcbfd0007f0f4ecbe15462aa0c10f1d608eed7. All jobs and canonical preflight passed at d98a4e30 before #1795 advanced main. Four Study file blobs remain exact. Validate 49125203072 in progress on the current base.",
+    "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
+    "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
   }
 }
