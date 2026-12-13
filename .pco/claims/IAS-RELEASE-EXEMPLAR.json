@@ -9,8 +9,8 @@
     "label": "Codex Work Study lining 08"
   },
   "claimedAt": "2026-12-13T10:27:59.411Z",
-  "heartbeatAt": "2026-12-13T16:50:48.000Z",
-  "expiresAt": "2026-12-13T17:35:48.000Z",
+  "heartbeatAt": "2026-12-13T16:57:25.822Z",
+  "expiresAt": "2026-12-13T18:27:25.822Z",
   "branch": "work/giga08-study-lining-20261213",
   "predecessor": {
     "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
@@ -33,9 +33,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1792 head 256a87f41b9ed91ee300dd8641e3d09f583f5ba2. Plate proof and four supporting validation jobs passed. Full repository health is running in 49133396745.",
-    "next": "Verify full health and fresh canonical preflight on this exact head, then merge, read back the A3 PDF and release.",
-    "blocker": "Executor offline; the exact hosted suite is still running."
+    "evidence": "PR #1792 head 256a87f41b9ed91ee300dd8641e3d09f583f5ba2. Recovered exact checkout passed both native tests including byte-for-byte plate receipt reproduction. Supporting hosted checks passed and full health is still running.",
+    "next": "Observe exact hosted health and preflight, run fresh local publication preflight, merge exact head, verify delivered PDF and release."
   },
   "pr": 1792
 }
