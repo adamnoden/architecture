@@ -10,7 +10,7 @@ const water = '#24676d', route = '#126485', deck = '#e3efe6', failure = '#a0412e
 
 const [outputPath, savedNativePath] = process.argv.slice(2)
 const documents = savedNativePath
-  ? authorLoftRouteComparisons(JSON.parse(readFileSync(savedNativePath, 'utf8')))
+  ? authorLoftRouteComparisons(JSON.parse(readFileSync(savedNativePath, 'utf8')) as Parameters<typeof authorLoftRouteComparisons>[0])
   : await readLoftRouteComparisons()
 const selected = documents.finishedEastTrim
 const firstDraft = selected.stages.stairRoute.case
