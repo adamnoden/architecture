@@ -45,6 +45,18 @@ Conservative invalidation is acceptable while dependencies are being mapped, if 
 
 Avoid circular computation masquerading as a DAG. A genuine coupled analysis needs an explicit bounded iteration/solver contract, convergence criteria and failure diagnostics. A deterministic execution order is not proof that an engineering feedback loop has been resolved.
 
+### Handoff for a reusable check
+
+Give the compiler owner one record for each check using the following fields. Use the existing `current-design/1` or `current-engineering-document/1` input and its result. A technical check may keep its existing discipline case schema and native method.
+
+| Field | Required handoff |
+| --- | --- |
+| Source and controls | Exact fixture/source revision, units and datum, stable object IDs and controlling fields. For occupied work, name the occupied source and bind the correspondence to any nominal object the result cites. Name authored case settings and external evidence separately. A coordinate may select a section once its owning object has been resolved. |
+| Dependencies | Use existing object/field references for editor effects and saved-stage `controls` and `dependsOn` for engineering execution. A derived review names the upstream authored path. Include method identity, upstream result identities and external evidence applicability. Existing whole-design stage dependencies support conservative invalidation. A claim that an individual result carries forward needs field or stage evidence from replay. |
+| Result and consumers | Name the ordinary compile or native adapter, measured output and applicable domain, then identify every drawing, schedule or receipt that consumes that result. Use the existing manifest's `settingsDigest`, `resultDigest` and `applicability` where available. Record each result as recomputed, retained on matching premises, or withdrawn or held with its reason. A retained result keeps its original source and method provenance. |
+| Replay | Show the existing case, a plausible changed case and a deliberately failing or unsupported case through the same entry point. Identify the changed numerical result and drawing or schedule, the unaffected result, and a stale or substituted input that withdraws evidence. A geometry-only comparison can keep its physical hold in all three cases. |
+| Unsupported input | Give a stable diagnostic for the failed premise, affected object or stage, remaining claim scope and owner of the missing input. List supplied material, operating or professional evidence as separate requirements where applicable. |
+
 ## Editor-facing interface
 
 Provide validated semantic transactions such as moving/resizing an opening, editing a wall within the supported topology, selecting an assembly or changing a floor-module parameter. Commands refer to stable object IDs and a base revision, carry explicit units, and either apply atomically or leave the previous document unchanged with diagnostics. Do not let a drawing renderer mutate the document.
