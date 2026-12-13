@@ -1,0 +1,3268 @@
+{
+  "schema": "ias-study-bay-plate-views/1",
+  "document": {
+    "digest": "87a06a8894600c0a5ab5a10d3b68797e6032adf81b99e76ff535a94da06707b1",
+    "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+    "sourceBindingsDigest": "fe02e55dd733e0b5d5d208ceac2f3144a293044c1782b5925844688b4e5b60d8"
+  },
+  "current": {
+    "trial": {
+      "selected": {
+        "pieceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+        "openingId": "GROUND/south-window-0",
+        "allocationXZMm": [
+          2650,
+          150,
+          3000,
+          900
+        ],
+        "sourceFaceXZMm": [
+          2651.5,
+          151.5,
+          2998.5,
+          880
+        ],
+        "trialFaceXZMm": [
+          2653.5,
+          153.5,
+          2996.5,
+          880
+        ],
+        "sizeMm": [
+          343,
+          726.5,
+          12
+        ],
+        "coreYMm": 402.5,
+        "finishYMm": 429.5,
+        "retainedFinishDepthMm": 27
+      },
+      "geometry": {
+        "lands": [
+          {
+            "id": "left-land",
+            "centreXMm": 2730,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          },
+          {
+            "id": "right-land",
+            "centreXMm": 2920,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          }
+        ],
+        "pulls": [
+          {
+            "centreXZMm": [
+              2730,
+              541
+            ],
+            "projectionMm": 35
+          },
+          {
+            "centreXZMm": [
+              2920,
+              541
+            ],
+            "projectionMm": 35
+          }
+        ],
+        "retainers": [
+          {
+            "id": "left-lower",
+            "centreXZMm": [
+              2693.5,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "left-upper",
+            "centreXZMm": [
+              2693.5,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-lower",
+            "centreXZMm": [
+              2956.5,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-upper",
+            "centreXZMm": [
+              2956.5,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "centre-datum",
+            "centreXZMm": [
+              2825,
+              516.75
+            ],
+            "slotMm": [
+              5.2,
+              7
+            ]
+          }
+        ],
+        "padFrontYMm": 416
+      },
+      "source": {
+        "roomId": "GROUND/G-STUDY",
+        "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+        "method": "ias-study-bay-trial/1",
+        "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+        "digest": "475661fc4eaf2603c5c5cc745c04bae5c2e0081ec9eddf4710827adba0726b0a"
+      },
+      "checks": {
+        "widthMm": 343,
+        "heightMm": 726.5,
+        "widthGrowthMm": 4.4159999999999995,
+        "widthReserveMm": 2.5840000000000005,
+        "thicknessMaximumMm": 12.37842,
+        "minimumAxialFloatMm": 0.3715799999999998,
+        "faceMaximumFromCoreMm": 26.85,
+        "faceDepthReserveMm": 0.14999999999999858,
+        "slotXTravelMm": 2.1750000000000003,
+        "slotXDemandMm": 1.8780000000000001,
+        "slotZTravelMm": 0.975,
+        "slotZDemandMm": 0.8,
+        "minimumThreadEntryMm": 3.749999999999999,
+        "maximumThreadEntryMm": 4.6499999999999995,
+        "padRearMinimumFromCoreMm": 7.55,
+        "backingEndFromCoreMm": 7.5,
+        "padBackingReserveMm": 0.04999999999999982,
+        "toeSkirtClearanceMm": 0.3499999999999943,
+        "toolToBodyReserveMm": 15,
+        "maximumToolApproachPlanReachMm": 526.6804059389337,
+        "reachScope": "Plan distance only; shoulder height, 3D posture, force and actual loaded handling remain unqualified",
+        "slotXReserveMm": 0.29700000000000015,
+        "fingerThroatMm": 27,
+        "minimumPullProjectionForFingersMm": 48,
+        "bodyBoxXYMm": [
+          2520,
+          634.5,
+          3130,
+          1244.5
+        ],
+        "furnitureClashes": [],
+        "toolClashes": [],
+        "occupiedEnvelopesInsideRoom": true,
+        "minimumAdverseLandContactMm": 5.4499999999999975,
+        "landOverlapMm": 6.5,
+        "physicalEvidenceInvalidated": false
+      },
+      "request": {
+        "schema": "ias-study-bay-trial-case/1",
+        "openingId": "GROUND/south-window-0",
+        "side": "east",
+        "row": "lower",
+        "parameters": {
+          "widthInsetMm": 2,
+          "faceBottomCutMm": 2,
+          "thicknessMm": 12,
+          "thicknessToleranceMm": 0.15,
+          "sleeveLengthMm": 12.8,
+          "sleeveLengthToleranceMm": 0.05,
+          "sleeveOutsideDiameterMm": 5,
+          "sleeveDiameterToleranceMm": 0.05,
+          "washerStackMm": 3,
+          "washerStackToleranceMm": 0.2,
+          "washerOutsideDiameterMm": 16,
+          "screwLengthMm": 20,
+          "screwLengthToleranceMm": 0.2,
+          "minimumThreadEntryMm": 3.5,
+          "minimumTipReserveMm": 0.35,
+          "padThicknessMm": 5.8,
+          "padThicknessToleranceMm": 0.1,
+          "padFrontFromCoreMm": 13.5,
+          "padSettingToleranceMm": 0.05,
+          "landThicknessMm": 3,
+          "landLevelToleranceMm": 0.15,
+          "minimumLandContactMm": 5,
+          "maximumBowMm": 0.3,
+          "setUncertaintyMm": 0.15,
+          "sideMachiningToleranceMm": 0.15,
+          "widthStrain": 0.012,
+          "thicknessStrain": 0.0188,
+          "longitudinalGrowthMm": 1,
+          "sideSlotWidthMm": 9.5,
+          "slotWidthToleranceMm": 0.1,
+          "sideSlotHeightMm": 7,
+          "fastenerEdgeXMm": 40,
+          "fastenerEdgeZMm": 60,
+          "landCentreOffsetMm": 95,
+          "landWidthMm": 40,
+          "landRearFromCoreMm": 9,
+          "landFrontFromCoreMm": 20,
+          "pullCentreOffsetMm": 95,
+          "pullCentreOffsetZMm": 24.25,
+          "pullProjectionMm": 35,
+          "pullHeadDepthMm": 8,
+          "fingerThicknessMm": 40,
+          "bodyRadiusMm": 300,
+          "bodySettingMm": 5,
+          "frontStandoffMm": 210,
+          "drawMm": 40,
+          "toolLengthMm": 190,
+          "toolRadiusMm": 18,
+          "maximumReachMm": 600
+        }
+      }
+    },
+    "removal": {
+      "schema": "ias-study-bay-removal/1",
+      "state": "geometry-rejected",
+      "decision": "retain-fixed-with-independent-g1",
+      "claims": {
+        "loadedHandling": false,
+        "physicalEvidence": false,
+        "installedAcceptance": false
+      },
+      "source": {
+        "bayTrialDigest": "475661fc4eaf2603c5c5cc745c04bae5c2e0081ec9eddf4710827adba0726b0a",
+        "methodGitBlob": "af832eda4399b9bd3d43d635edc79ff45e8b86d8",
+        "digest": "43cf9e4b7b657f66f54cb988577d8573519853b94b708a18064a552ec7af33ff"
+      },
+      "diagnostics": [
+        {
+          "code": "IAS_BAY_GRIP_INACCESSIBLE",
+          "detail": "Declared finger thickness exceeds the pull throat.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0"
+        },
+        {
+          "code": "IAS_BAY_REMOVAL_TOE_BEARING_LOST",
+          "detail": "The installed toes fall below the minimum contact required during normal withdrawal. No independent transfer support is credited.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0"
+        },
+        {
+          "code": "IAS_BAY_REMOVAL_RECEIVER_UNVERIFIED",
+          "detail": "No verified receiving fixture, retained support capacity or loaded reset evidence.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0"
+        }
+      ],
+      "mappedServiceAperturesBehindFace": [],
+      "priorTrialEvidenceInvalidated": false,
+      "approach": {
+        "state": "geometry-rejected",
+        "requiredGripMm": 40,
+        "gripThroatMm": 27,
+        "pullEnvelopeKnown": false,
+        "handClearanceVerified": false,
+        "bodyBoxXYMm": [
+          2520,
+          674.5,
+          3130,
+          1284.5
+        ],
+        "bodyInsideRoom": true,
+        "toolWithdrawalMm": 30,
+        "toolStrokeReserveMm": 6.600000000000001,
+        "toolSweepsXyzMm": [
+          {
+            "retainerId": "left-lower",
+            "box": [
+              2675.5,
+              429.5,
+              195.5,
+              2711.5,
+              660.7,
+              231.5
+            ],
+            "reachMm": 562.0517680783505,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "left-upper",
+            "box": [
+              2675.5,
+              429.5,
+              802,
+              2711.5,
+              660.7,
+              838
+            ],
+            "reachMm": 463.59458581825555,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-lower",
+            "box": [
+              2938.5,
+              429.5,
+              195.5,
+              2974.5,
+              660.7,
+              231.5
+            ],
+            "reachMm": 562.0517680783505,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-upper",
+            "box": [
+              2938.5,
+              429.5,
+              802,
+              2974.5,
+              660.7,
+              838
+            ],
+            "reachMm": 463.59458581825555,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "centre-datum",
+            "box": [
+              2807,
+              429.5,
+              498.75,
+              2843,
+              660.7,
+              534.75
+            ],
+            "reachMm": 395.1686380521612,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          }
+        ],
+        "occupiedClashes": []
+      },
+      "withdrawal": {
+        "collisionState": "pull-envelope-withheld",
+        "drawMm": 40,
+        "requiredToeContactMm": 5,
+        "installedToeContactMm": 5.449999999999989,
+        "forwardBearingReserveMm": 0.44999999999998863,
+        "earlyDrawMm": 0.5,
+        "adverseToeContactAtHalfMillimetreMm": 4.949999999999989,
+        "adverseToeContactAtFullDrawMm": 0,
+        "sweptPanelXyzMm": [
+          2651.142,
+          415.95,
+          153.5,
+          2998.858,
+          469.35,
+          881
+        ],
+        "sweptPanelAndPullsXyzMm": null,
+        "drawnPanelXyzMm": [
+          2651.142,
+          455.95,
+          153.5,
+          2998.858,
+          469.35,
+          881
+        ],
+        "occupiedClashes": [],
+        "retainedOpeningClashes": [],
+        "skirtClashes": []
+      }
+    },
+    "wall": {
+      "pieces": [
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+          "faceBox": [
+            1341,
+            151.5,
+            1548.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+          "faceBox": [
+            1341,
+            901.5,
+            1548.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/2/0",
+          "faceBox": [
+            1341,
+            2731.5,
+            1548.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/0/0",
+          "faceBox": [
+            1551.5,
+            151.5,
+            1915.1666666666667,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/2/0",
+          "faceBox": [
+            1551.5,
+            2901.5,
+            1915.1666666666667,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/0/0",
+          "faceBox": [
+            1918.1666666666667,
+            151.5,
+            2281.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/2/0",
+          "faceBox": [
+            1918.1666666666667,
+            2901.5,
+            2281.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/0/0",
+          "faceBox": [
+            2284.8333333333335,
+            151.5,
+            2648.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/2/0",
+          "faceBox": [
+            2284.8333333333335,
+            2901.5,
+            2648.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+          "faceBox": [
+            2651.5,
+            151.5,
+            2998.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/0",
+          "faceBox": [
+            2651.5,
+            901.5,
+            2825,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/1",
+          "faceBox": [
+            2828,
+            901.5,
+            2998.5,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/2",
+          "faceBox": [
+            2828,
+            2306.08,
+            2998.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/2/0",
+          "faceBox": [
+            2651.5,
+            2731.5,
+            2998.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/0/0",
+          "faceBox": [
+            3001.5,
+            151.5,
+            3348.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/0",
+          "faceBox": [
+            3265,
+            901.5,
+            3348.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/1",
+          "faceBox": [
+            3001.5,
+            901.5,
+            3262,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/2",
+          "faceBox": [
+            3001.5,
+            2306.08,
+            3262,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/2/0",
+          "faceBox": [
+            3001.5,
+            2731.5,
+            3348.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/0/0",
+          "faceBox": [
+            3351.5,
+            151.5,
+            3715.1666666666665,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/2/0",
+          "faceBox": [
+            3351.5,
+            2901.5,
+            3715.1666666666665,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/0/0",
+          "faceBox": [
+            3718.1666666666665,
+            151.5,
+            4081.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/2/0",
+          "faceBox": [
+            3718.1666666666665,
+            2901.5,
+            4081.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/0/0",
+          "faceBox": [
+            4084.8333333333335,
+            151.5,
+            4448.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/2/0",
+          "faceBox": [
+            4084.8333333333335,
+            2901.5,
+            4448.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/0/0",
+          "faceBox": [
+            4451.5,
+            151.5,
+            4651.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/1/0",
+          "faceBox": [
+            4451.5,
+            901.5,
+            4651.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/2/0",
+          "faceBox": [
+            4451.5,
+            2731.5,
+            4651.5,
+            2950
+          ]
+        }
+      ],
+      "reserves": [
+        {
+          "id": "GROUND/south-window-0",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            1550,
+            700,
+            2650,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/south-window-1",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            3350,
+            700,
+            4450,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/G1/room-side-grille/trial-clearance",
+          "role": "independent-service-opening",
+          "box": [
+            2826.5,
+            1773.58,
+            3263.5,
+            2304.58
+          ]
+        }
+      ],
+      "trims": [
+        {
+          "intervalMm": [
+            1289.5,
+            1858.4166666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            1858.4166666666665,
+            2427.333333333333
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2427.333333333333,
+            2996.25
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2996.25,
+            3565.1666666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            3565.1666666666665,
+            4134.083333333334
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            4134.083333333334,
+            4703
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        }
+      ]
+    },
+    "windowXZMm": [
+      1600,
+      750,
+      2600,
+      2850
+    ],
+    "windowProfile": {
+      "springZMm": 2550,
+      "radiusMm": 566.6666666666666,
+      "centreZMm": 2283.3333333333335
+    },
+    "frame": {
+      "widthMm": 922,
+      "shoulderZMm": 2540.0649268529296,
+      "normalInsetMm": 39
+    },
+    "fixedWindowDetails": "native-comparison-only",
+    "receivingConcept": null,
+    "windows": [
+      {
+        "selected": true,
+        "box": [
+          1600,
+          750,
+          2600,
+          2850
+        ]
+      },
+      {
+        "selected": false,
+        "box": [
+          3400,
+          750,
+          4400,
+          2850
+        ]
+      }
+    ],
+    "occupied": [
+      [
+        "study-desk",
+        [
+          680,
+          600,
+          2280,
+          1300
+        ]
+      ],
+      [
+        "study-chair",
+        [
+          900,
+          1400,
+          1900,
+          2300
+        ]
+      ],
+      [
+        "service-emitter-study-W",
+        [
+          429.5,
+          1325,
+          629.5,
+          2475
+        ]
+      ]
+    ],
+    "pullCentresMm": null
+  },
+  "comparison": {
+    "trial": {
+      "selected": {
+        "pieceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+        "openingId": "GROUND/south-window-0",
+        "allocationXZMm": [
+          2650,
+          150,
+          3000,
+          900
+        ],
+        "sourceFaceXZMm": [
+          2651.5,
+          151.5,
+          2998.5,
+          880
+        ],
+        "trialFaceXZMm": [
+          2653.5,
+          153.5,
+          2996.5,
+          880
+        ],
+        "sizeMm": [
+          343,
+          726.5,
+          12
+        ],
+        "coreYMm": 402.5,
+        "finishYMm": 429.5,
+        "retainedFinishDepthMm": 27
+      },
+      "geometry": {
+        "lands": [
+          {
+            "id": "left-land",
+            "centreXMm": 2730,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          },
+          {
+            "id": "right-land",
+            "centreXMm": 2920,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          }
+        ],
+        "pulls": [
+          {
+            "centreXZMm": [
+              2730,
+              541
+            ],
+            "projectionMm": 60
+          },
+          {
+            "centreXZMm": [
+              2920,
+              541
+            ],
+            "projectionMm": 60
+          }
+        ],
+        "retainers": [
+          {
+            "id": "left-lower",
+            "centreXZMm": [
+              2693.5,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "left-upper",
+            "centreXZMm": [
+              2693.5,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-lower",
+            "centreXZMm": [
+              2956.5,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-upper",
+            "centreXZMm": [
+              2956.5,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "centre-datum",
+            "centreXZMm": [
+              2825,
+              516.75
+            ],
+            "slotMm": [
+              5.2,
+              7
+            ]
+          }
+        ],
+        "padFrontYMm": 416
+      },
+      "source": {
+        "roomId": "GROUND/G-STUDY",
+        "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+        "method": "ias-study-bay-trial/1",
+        "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+        "digest": "8843d71e8fc2af5cbe1210823519a95d0705c6c28b40499bc3a52bd56471fa46"
+      },
+      "checks": {
+        "widthMm": 343,
+        "heightMm": 726.5,
+        "widthGrowthMm": 4.4159999999999995,
+        "widthReserveMm": 2.5840000000000005,
+        "thicknessMaximumMm": 12.37842,
+        "minimumAxialFloatMm": 0.3715799999999998,
+        "faceMaximumFromCoreMm": 26.85,
+        "faceDepthReserveMm": 0.14999999999999858,
+        "slotXTravelMm": 2.1750000000000003,
+        "slotXDemandMm": 1.8780000000000001,
+        "slotZTravelMm": 0.975,
+        "slotZDemandMm": 0.8,
+        "minimumThreadEntryMm": 3.749999999999999,
+        "maximumThreadEntryMm": 4.6499999999999995,
+        "padRearMinimumFromCoreMm": 7.55,
+        "backingEndFromCoreMm": 7.5,
+        "padBackingReserveMm": 0.04999999999999982,
+        "toeSkirtClearanceMm": 0.3499999999999943,
+        "toolToBodyReserveMm": 15,
+        "maximumToolApproachPlanReachMm": 526.6804059389337,
+        "reachScope": "Plan distance only; shoulder height, 3D posture, force and actual loaded handling remain unqualified",
+        "slotXReserveMm": 0.29700000000000015,
+        "fingerThroatMm": 44,
+        "minimumPullProjectionForFingersMm": 56,
+        "bodyBoxXYMm": [
+          2520,
+          634.5,
+          3130,
+          1244.5
+        ],
+        "furnitureClashes": [],
+        "toolClashes": [],
+        "occupiedEnvelopesInsideRoom": true,
+        "minimumAdverseLandContactMm": 5.4499999999999975,
+        "landOverlapMm": 6.5,
+        "physicalEvidenceInvalidated": true
+      },
+      "request": {
+        "schema": "ias-study-bay-trial-case/1",
+        "openingId": "GROUND/south-window-0",
+        "side": "east",
+        "row": "lower",
+        "parameters": {
+          "widthInsetMm": 2,
+          "faceBottomCutMm": 2,
+          "thicknessMm": 12,
+          "thicknessToleranceMm": 0.15,
+          "sleeveLengthMm": 12.8,
+          "sleeveLengthToleranceMm": 0.05,
+          "sleeveOutsideDiameterMm": 5,
+          "sleeveDiameterToleranceMm": 0.05,
+          "washerStackMm": 3,
+          "washerStackToleranceMm": 0.2,
+          "washerOutsideDiameterMm": 16,
+          "screwLengthMm": 20,
+          "screwLengthToleranceMm": 0.2,
+          "minimumThreadEntryMm": 3.5,
+          "minimumTipReserveMm": 0.35,
+          "padThicknessMm": 5.8,
+          "padThicknessToleranceMm": 0.1,
+          "padFrontFromCoreMm": 13.5,
+          "padSettingToleranceMm": 0.05,
+          "landThicknessMm": 3,
+          "landLevelToleranceMm": 0.15,
+          "minimumLandContactMm": 5,
+          "maximumBowMm": 0.3,
+          "setUncertaintyMm": 0.15,
+          "sideMachiningToleranceMm": 0.15,
+          "widthStrain": 0.012,
+          "thicknessStrain": 0.0188,
+          "longitudinalGrowthMm": 1,
+          "sideSlotWidthMm": 9.5,
+          "slotWidthToleranceMm": 0.1,
+          "sideSlotHeightMm": 7,
+          "fastenerEdgeXMm": 40,
+          "fastenerEdgeZMm": 60,
+          "landCentreOffsetMm": 95,
+          "landWidthMm": 40,
+          "landRearFromCoreMm": 9,
+          "landFrontFromCoreMm": 20,
+          "pullCentreOffsetMm": 95,
+          "pullCentreOffsetZMm": 24.25,
+          "pullProjectionMm": 60,
+          "pullHeadDepthMm": 16,
+          "fingerThicknessMm": 40,
+          "bodyRadiusMm": 300,
+          "bodySettingMm": 5,
+          "frontStandoffMm": 210,
+          "drawMm": 40,
+          "toolLengthMm": 190,
+          "toolRadiusMm": 18,
+          "maximumReachMm": 600
+        },
+        "previousEvidenceDigest": "475661fc4eaf2603c5c5cc745c04bae5c2e0081ec9eddf4710827adba0726b0a"
+      }
+    },
+    "removal": {
+      "schema": "ias-study-bay-removal/1",
+      "state": "geometry-rejected",
+      "decision": "retain-fixed-with-independent-g1",
+      "claims": {
+        "loadedHandling": false,
+        "physicalEvidence": false,
+        "installedAcceptance": false
+      },
+      "source": {
+        "bayTrialDigest": "8843d71e8fc2af5cbe1210823519a95d0705c6c28b40499bc3a52bd56471fa46",
+        "methodGitBlob": "af832eda4399b9bd3d43d635edc79ff45e8b86d8",
+        "digest": "dc39eefbeba24d36ccab44c314b8a578503fc3d06dac99ba86c7a0641340c9a6"
+      },
+      "diagnostics": [
+        {
+          "code": "IAS_BAY_REMOVAL_TOE_BEARING_LOST",
+          "detail": "The installed toes fall below the minimum contact required during normal withdrawal. No independent transfer support is credited.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0"
+        },
+        {
+          "code": "IAS_BAY_REMOVAL_RECEIVER_UNVERIFIED",
+          "detail": "No verified receiving fixture, retained support capacity or loaded reset evidence.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0"
+        }
+      ],
+      "mappedServiceAperturesBehindFace": [],
+      "priorTrialEvidenceInvalidated": true,
+      "approach": {
+        "state": "geometry-screen-only",
+        "requiredGripMm": 40,
+        "gripThroatMm": 44,
+        "pullEnvelopeKnown": true,
+        "handClearanceVerified": false,
+        "bodyBoxXYMm": [
+          2520,
+          674.5,
+          3130,
+          1284.5
+        ],
+        "bodyInsideRoom": true,
+        "toolWithdrawalMm": 30,
+        "toolStrokeReserveMm": 6.600000000000001,
+        "toolSweepsXyzMm": [
+          {
+            "retainerId": "left-lower",
+            "box": [
+              2675.5,
+              429.5,
+              195.5,
+              2711.5,
+              660.7,
+              231.5
+            ],
+            "reachMm": 562.0517680783505,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "left-upper",
+            "box": [
+              2675.5,
+              429.5,
+              802,
+              2711.5,
+              660.7,
+              838
+            ],
+            "reachMm": 463.59458581825555,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-lower",
+            "box": [
+              2938.5,
+              429.5,
+              195.5,
+              2974.5,
+              660.7,
+              231.5
+            ],
+            "reachMm": 562.0517680783505,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-upper",
+            "box": [
+              2938.5,
+              429.5,
+              802,
+              2974.5,
+              660.7,
+              838
+            ],
+            "reachMm": 463.59458581825555,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "centre-datum",
+            "box": [
+              2807,
+              429.5,
+              498.75,
+              2843,
+              660.7,
+              534.75
+            ],
+            "reachMm": 395.1686380521612,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          }
+        ],
+        "occupiedClashes": []
+      },
+      "withdrawal": {
+        "collisionState": "geometry-screen-only",
+        "drawMm": 40,
+        "requiredToeContactMm": 5,
+        "installedToeContactMm": 5.449999999999989,
+        "forwardBearingReserveMm": 0.44999999999998863,
+        "earlyDrawMm": 0.5,
+        "adverseToeContactAtHalfMillimetreMm": 4.949999999999989,
+        "adverseToeContactAtFullDrawMm": 0,
+        "sweptPanelXyzMm": [
+          2651.142,
+          415.95,
+          153.5,
+          2998.858,
+          469.35,
+          881
+        ],
+        "sweptPanelAndPullsXyzMm": [
+          2651.142,
+          415.95,
+          153.5,
+          2998.858,
+          529.35,
+          881
+        ],
+        "drawnPanelXyzMm": [
+          2651.142,
+          455.95,
+          153.5,
+          2998.858,
+          469.35,
+          881
+        ],
+        "occupiedClashes": [],
+        "retainedOpeningClashes": [],
+        "skirtClashes": []
+      }
+    },
+    "wall": {
+      "pieces": [
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+          "faceBox": [
+            1341,
+            151.5,
+            1548.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+          "faceBox": [
+            1341,
+            901.5,
+            1548.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/2/0",
+          "faceBox": [
+            1341,
+            2731.5,
+            1548.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/0/0",
+          "faceBox": [
+            1551.5,
+            151.5,
+            1915.1666666666667,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/2/0",
+          "faceBox": [
+            1551.5,
+            2901.5,
+            1915.1666666666667,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/0/0",
+          "faceBox": [
+            1918.1666666666667,
+            151.5,
+            2281.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/2/0",
+          "faceBox": [
+            1918.1666666666667,
+            2901.5,
+            2281.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/0/0",
+          "faceBox": [
+            2284.8333333333335,
+            151.5,
+            2648.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/2/0",
+          "faceBox": [
+            2284.8333333333335,
+            2901.5,
+            2648.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+          "faceBox": [
+            2651.5,
+            151.5,
+            2998.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/0",
+          "faceBox": [
+            2651.5,
+            901.5,
+            2825,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/1",
+          "faceBox": [
+            2828,
+            901.5,
+            2998.5,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/2",
+          "faceBox": [
+            2828,
+            2306.08,
+            2998.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/2/0",
+          "faceBox": [
+            2651.5,
+            2731.5,
+            2998.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/0/0",
+          "faceBox": [
+            3001.5,
+            151.5,
+            3348.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/0",
+          "faceBox": [
+            3265,
+            901.5,
+            3348.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/1",
+          "faceBox": [
+            3001.5,
+            901.5,
+            3262,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/2",
+          "faceBox": [
+            3001.5,
+            2306.08,
+            3262,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/2/0",
+          "faceBox": [
+            3001.5,
+            2731.5,
+            3348.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/0/0",
+          "faceBox": [
+            3351.5,
+            151.5,
+            3715.1666666666665,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/2/0",
+          "faceBox": [
+            3351.5,
+            2901.5,
+            3715.1666666666665,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/0/0",
+          "faceBox": [
+            3718.1666666666665,
+            151.5,
+            4081.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/2/0",
+          "faceBox": [
+            3718.1666666666665,
+            2901.5,
+            4081.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/0/0",
+          "faceBox": [
+            4084.8333333333335,
+            151.5,
+            4448.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/2/0",
+          "faceBox": [
+            4084.8333333333335,
+            2901.5,
+            4448.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/0/0",
+          "faceBox": [
+            4451.5,
+            151.5,
+            4651.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/1/0",
+          "faceBox": [
+            4451.5,
+            901.5,
+            4651.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/2/0",
+          "faceBox": [
+            4451.5,
+            2731.5,
+            4651.5,
+            2950
+          ]
+        }
+      ],
+      "reserves": [
+        {
+          "id": "GROUND/south-window-0",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            1550,
+            700,
+            2650,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/south-window-1",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            3350,
+            700,
+            4450,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/G1/room-side-grille/trial-clearance",
+          "role": "independent-service-opening",
+          "box": [
+            2826.5,
+            1773.58,
+            3263.5,
+            2304.58
+          ]
+        }
+      ],
+      "trims": [
+        {
+          "intervalMm": [
+            1289.5,
+            1858.4166666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            1858.4166666666665,
+            2427.333333333333
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2427.333333333333,
+            2996.25
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2996.25,
+            3565.1666666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            3565.1666666666665,
+            4134.083333333334
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            4134.083333333334,
+            4703
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        }
+      ]
+    },
+    "windowXZMm": [
+      1600,
+      750,
+      2600,
+      2850
+    ],
+    "windowProfile": {
+      "springZMm": 2550,
+      "radiusMm": 566.6666666666666,
+      "centreZMm": 2283.3333333333335
+    },
+    "frame": {
+      "widthMm": 922,
+      "shoulderZMm": 2540.0649268529296,
+      "normalInsetMm": 39
+    },
+    "fixedWindowDetails": "native-comparison-only",
+    "receivingConcept": {
+      "trialDigest": "8843d71e8fc2af5cbe1210823519a95d0705c6c28b40499bc3a52bd56471fa46",
+      "bedXYMm": [
+        2650,
+        434.5,
+        3400,
+        559.5
+      ],
+      "westKeeperXMm": 3010,
+      "lateralTravelMm": 370
+    },
+    "windows": [
+      {
+        "selected": true,
+        "box": [
+          1600,
+          750,
+          2600,
+          2850
+        ]
+      },
+      {
+        "selected": false,
+        "box": [
+          3400,
+          750,
+          4400,
+          2850
+        ]
+      }
+    ],
+    "occupied": [
+      [
+        "study-desk",
+        [
+          680,
+          600,
+          2280,
+          1300
+        ]
+      ],
+      [
+        "study-chair",
+        [
+          900,
+          1400,
+          1900,
+          2300
+        ]
+      ],
+      [
+        "service-emitter-study-W",
+        [
+          429.5,
+          1325,
+          629.5,
+          2475
+        ]
+      ]
+    ],
+    "pullCentresMm": 225
+  },
+  "alternate": {
+    "trial": {
+      "selected": {
+        "pieceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+        "openingId": "GROUND/south-window-0",
+        "allocationXZMm": [
+          2670,
+          150,
+          3010,
+          900
+        ],
+        "sourceFaceXZMm": [
+          2671.5,
+          151.5,
+          3008.5,
+          880
+        ],
+        "trialFaceXZMm": [
+          2673.5,
+          153.5,
+          3006.5,
+          880
+        ],
+        "sizeMm": [
+          333,
+          726.5,
+          12
+        ],
+        "coreYMm": 402.5,
+        "finishYMm": 429.5,
+        "retainedFinishDepthMm": 27
+      },
+      "geometry": {
+        "lands": [
+          {
+            "id": "left-land",
+            "centreXMm": 2745,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          },
+          {
+            "id": "right-land",
+            "centreXMm": 2935,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          }
+        ],
+        "pulls": [
+          {
+            "centreXZMm": [
+              2745,
+              541
+            ],
+            "projectionMm": 60
+          },
+          {
+            "centreXZMm": [
+              2935,
+              541
+            ],
+            "projectionMm": 60
+          }
+        ],
+        "retainers": [
+          {
+            "id": "left-lower",
+            "centreXZMm": [
+              2713.5,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "left-upper",
+            "centreXZMm": [
+              2713.5,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-lower",
+            "centreXZMm": [
+              2966.5,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-upper",
+            "centreXZMm": [
+              2966.5,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "centre-datum",
+            "centreXZMm": [
+              2840,
+              516.75
+            ],
+            "slotMm": [
+              5.2,
+              7
+            ]
+          }
+        ],
+        "padFrontYMm": 416
+      },
+      "source": {
+        "roomId": "GROUND/G-STUDY",
+        "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "assemblyInputDigest": "165cac1438e6094fa86f885d5c59e05f5a35a712f50610f0f432757acb4ed1f5",
+        "method": "ias-study-bay-trial/1",
+        "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+        "digest": "fef89d4be57e5f8c52d16c73057126dd45eeddeabafe323b3d62f96d60b2c547"
+      },
+      "checks": {
+        "widthMm": 333,
+        "heightMm": 726.5,
+        "widthGrowthMm": 4.296,
+        "widthReserveMm": 2.7039999999999997,
+        "thicknessMaximumMm": 12.37842,
+        "minimumAxialFloatMm": 0.3715799999999998,
+        "faceMaximumFromCoreMm": 26.85,
+        "faceDepthReserveMm": 0.14999999999999858,
+        "slotXTravelMm": 2.1750000000000003,
+        "slotXDemandMm": 1.818,
+        "slotZTravelMm": 0.975,
+        "slotZDemandMm": 0.8,
+        "minimumThreadEntryMm": 3.749999999999999,
+        "maximumThreadEntryMm": 4.6499999999999995,
+        "padRearMinimumFromCoreMm": 7.55,
+        "backingEndFromCoreMm": 7.5,
+        "padBackingReserveMm": 0.04999999999999982,
+        "toeSkirtClearanceMm": 0.3499999999999943,
+        "toolToBodyReserveMm": 15,
+        "maximumToolApproachPlanReachMm": 525.4543272254973,
+        "reachScope": "Plan distance only; shoulder height, 3D posture, force and actual loaded handling remain unqualified",
+        "slotXReserveMm": 0.3570000000000002,
+        "fingerThroatMm": 44,
+        "minimumPullProjectionForFingersMm": 56,
+        "bodyBoxXYMm": [
+          2535,
+          634.5,
+          3145,
+          1244.5
+        ],
+        "furnitureClashes": [],
+        "toolClashes": [],
+        "occupiedEnvelopesInsideRoom": true,
+        "minimumAdverseLandContactMm": 5.4499999999999975,
+        "landOverlapMm": 6.5,
+        "physicalEvidenceInvalidated": true
+      },
+      "request": {
+        "schema": "ias-study-bay-trial-case/1",
+        "openingId": "GROUND/south-window-0",
+        "side": "east",
+        "row": "lower",
+        "parameters": {
+          "widthInsetMm": 2,
+          "faceBottomCutMm": 2,
+          "thicknessMm": 12,
+          "thicknessToleranceMm": 0.15,
+          "sleeveLengthMm": 12.8,
+          "sleeveLengthToleranceMm": 0.05,
+          "sleeveOutsideDiameterMm": 5,
+          "sleeveDiameterToleranceMm": 0.05,
+          "washerStackMm": 3,
+          "washerStackToleranceMm": 0.2,
+          "washerOutsideDiameterMm": 16,
+          "screwLengthMm": 20,
+          "screwLengthToleranceMm": 0.2,
+          "minimumThreadEntryMm": 3.5,
+          "minimumTipReserveMm": 0.35,
+          "padThicknessMm": 5.8,
+          "padThicknessToleranceMm": 0.1,
+          "padFrontFromCoreMm": 13.5,
+          "padSettingToleranceMm": 0.05,
+          "landThicknessMm": 3,
+          "landLevelToleranceMm": 0.15,
+          "minimumLandContactMm": 5,
+          "maximumBowMm": 0.3,
+          "setUncertaintyMm": 0.15,
+          "sideMachiningToleranceMm": 0.15,
+          "widthStrain": 0.012,
+          "thicknessStrain": 0.0188,
+          "longitudinalGrowthMm": 1,
+          "sideSlotWidthMm": 9.5,
+          "slotWidthToleranceMm": 0.1,
+          "sideSlotHeightMm": 7,
+          "fastenerEdgeXMm": 40,
+          "fastenerEdgeZMm": 60,
+          "landCentreOffsetMm": 95,
+          "landWidthMm": 40,
+          "landRearFromCoreMm": 9,
+          "landFrontFromCoreMm": 20,
+          "pullCentreOffsetMm": 95,
+          "pullCentreOffsetZMm": 24.25,
+          "pullProjectionMm": 60,
+          "pullHeadDepthMm": 16,
+          "fingerThicknessMm": 40,
+          "bodyRadiusMm": 300,
+          "bodySettingMm": 5,
+          "frontStandoffMm": 210,
+          "drawMm": 40,
+          "toolLengthMm": 190,
+          "toolRadiusMm": 18,
+          "maximumReachMm": 600
+        },
+        "previousEvidenceDigest": "475661fc4eaf2603c5c5cc745c04bae5c2e0081ec9eddf4710827adba0726b0a"
+      }
+    },
+    "removal": {
+      "schema": "ias-study-bay-removal/1",
+      "state": "geometry-rejected",
+      "decision": "retain-fixed-with-independent-g1",
+      "claims": {
+        "loadedHandling": false,
+        "physicalEvidence": false,
+        "installedAcceptance": false
+      },
+      "source": {
+        "bayTrialDigest": "fef89d4be57e5f8c52d16c73057126dd45eeddeabafe323b3d62f96d60b2c547",
+        "methodGitBlob": "af832eda4399b9bd3d43d635edc79ff45e8b86d8",
+        "digest": "171d5576742a5fb33051d1e1149a1eae1823d2b32d2d7d9940dfd079e97d22b9"
+      },
+      "diagnostics": [
+        {
+          "code": "IAS_BAY_REMOVAL_TOE_BEARING_LOST",
+          "detail": "The installed toes fall below the minimum contact required during normal withdrawal. No independent transfer support is credited.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0"
+        },
+        {
+          "code": "IAS_BAY_REMOVAL_RECEIVER_UNVERIFIED",
+          "detail": "No verified receiving fixture, retained support capacity or loaded reset evidence.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/4/0/0"
+        }
+      ],
+      "mappedServiceAperturesBehindFace": [],
+      "priorTrialEvidenceInvalidated": true,
+      "approach": {
+        "state": "geometry-screen-only",
+        "requiredGripMm": 40,
+        "gripThroatMm": 44,
+        "pullEnvelopeKnown": true,
+        "handClearanceVerified": false,
+        "bodyBoxXYMm": [
+          2535,
+          674.5,
+          3145,
+          1284.5
+        ],
+        "bodyInsideRoom": true,
+        "toolWithdrawalMm": 30,
+        "toolStrokeReserveMm": 6.600000000000001,
+        "toolSweepsXyzMm": [
+          {
+            "retainerId": "left-lower",
+            "box": [
+              2695.5,
+              429.5,
+              195.5,
+              2731.5,
+              660.7,
+              231.5
+            ],
+            "reachMm": 560.903013006705,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "left-upper",
+            "box": [
+              2695.5,
+              429.5,
+              802,
+              2731.5,
+              660.7,
+              838
+            ],
+            "reachMm": 462.2011899595239,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-lower",
+            "box": [
+              2948.5,
+              429.5,
+              195.5,
+              2984.5,
+              660.7,
+              231.5
+            ],
+            "reachMm": 560.903013006705,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-upper",
+            "box": [
+              2948.5,
+              429.5,
+              802,
+              2984.5,
+              660.7,
+              838
+            ],
+            "reachMm": 462.2011899595239,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "centre-datum",
+            "box": [
+              2822,
+              429.5,
+              498.75,
+              2858,
+              660.7,
+              534.75
+            ],
+            "reachMm": 395.1686380521612,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          }
+        ],
+        "occupiedClashes": []
+      },
+      "withdrawal": {
+        "collisionState": "geometry-screen-only",
+        "drawMm": 40,
+        "requiredToeContactMm": 5,
+        "installedToeContactMm": 5.449999999999989,
+        "forwardBearingReserveMm": 0.44999999999998863,
+        "earlyDrawMm": 0.5,
+        "adverseToeContactAtHalfMillimetreMm": 4.949999999999989,
+        "adverseToeContactAtFullDrawMm": 0,
+        "sweptPanelXyzMm": [
+          2671.202,
+          415.95,
+          153.5,
+          3008.798,
+          469.35,
+          881
+        ],
+        "sweptPanelAndPullsXyzMm": [
+          2671.202,
+          415.95,
+          153.5,
+          3008.798,
+          529.35,
+          881
+        ],
+        "drawnPanelXyzMm": [
+          2671.202,
+          455.95,
+          153.5,
+          3008.798,
+          469.35,
+          881
+        ],
+        "occupiedClashes": [],
+        "retainedOpeningClashes": [],
+        "skirtClashes": []
+      }
+    },
+    "wall": {
+      "pieces": [
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+          "faceBox": [
+            1341,
+            151.5,
+            1568.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+          "faceBox": [
+            1341,
+            901.5,
+            1568.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/2/0",
+          "faceBox": [
+            1341,
+            2731.5,
+            1568.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/0/0",
+          "faceBox": [
+            1571.5,
+            151.5,
+            1935.1666666666667,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/2/0",
+          "faceBox": [
+            1571.5,
+            2901.5,
+            1935.1666666666667,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/0/0",
+          "faceBox": [
+            1938.1666666666667,
+            151.5,
+            2301.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/2/0",
+          "faceBox": [
+            1938.1666666666667,
+            2901.5,
+            2301.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/0/0",
+          "faceBox": [
+            2304.8333333333335,
+            151.5,
+            2668.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/2/0",
+          "faceBox": [
+            2304.8333333333335,
+            2901.5,
+            2668.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+          "faceBox": [
+            2671.5,
+            151.5,
+            3008.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/0",
+          "faceBox": [
+            2671.5,
+            901.5,
+            2825,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/1",
+          "faceBox": [
+            2828,
+            901.5,
+            3008.5,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/1/2",
+          "faceBox": [
+            2828,
+            2306.08,
+            3008.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/2/0",
+          "faceBox": [
+            2671.5,
+            2731.5,
+            3008.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/0/0",
+          "faceBox": [
+            3011.5,
+            151.5,
+            3348.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/0",
+          "faceBox": [
+            3265,
+            901.5,
+            3348.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/1",
+          "faceBox": [
+            3011.5,
+            901.5,
+            3262,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/2",
+          "faceBox": [
+            3011.5,
+            2306.08,
+            3262,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/2/0",
+          "faceBox": [
+            3011.5,
+            2731.5,
+            3348.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/0/0",
+          "faceBox": [
+            3351.5,
+            151.5,
+            3715.1666666666665,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/2/0",
+          "faceBox": [
+            3351.5,
+            2901.5,
+            3715.1666666666665,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/0/0",
+          "faceBox": [
+            3718.1666666666665,
+            151.5,
+            4081.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/2/0",
+          "faceBox": [
+            3718.1666666666665,
+            2901.5,
+            4081.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/0/0",
+          "faceBox": [
+            4084.8333333333335,
+            151.5,
+            4448.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/2/0",
+          "faceBox": [
+            4084.8333333333335,
+            2901.5,
+            4448.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/0/0",
+          "faceBox": [
+            4451.5,
+            151.5,
+            4651.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/1/0",
+          "faceBox": [
+            4451.5,
+            901.5,
+            4651.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/2/0",
+          "faceBox": [
+            4451.5,
+            2731.5,
+            4651.5,
+            2950
+          ]
+        }
+      ],
+      "reserves": [
+        {
+          "id": "GROUND/south-window-0",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            1570,
+            700,
+            2670,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/south-window-1",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            3350,
+            700,
+            4450,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/G1/room-side-grille/trial-clearance",
+          "role": "independent-service-opening",
+          "box": [
+            2826.5,
+            1773.58,
+            3263.5,
+            2304.58
+          ]
+        }
+      ],
+      "trims": [
+        {
+          "intervalMm": [
+            1289.5,
+            1858.4166666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            1858.4166666666665,
+            2427.333333333333
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2427.333333333333,
+            2996.25
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2996.25,
+            3565.1666666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            3565.1666666666665,
+            4134.083333333334
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            4134.083333333334,
+            4703
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        }
+      ]
+    },
+    "windowXZMm": [
+      1620,
+      750,
+      2620,
+      2850
+    ],
+    "windowProfile": {
+      "springZMm": 2550,
+      "radiusMm": 566.6666666666666,
+      "centreZMm": 2283.3333333333335
+    },
+    "frame": null,
+    "fixedWindowDetails": "stale",
+    "receivingConcept": null,
+    "windows": [
+      {
+        "selected": true,
+        "box": [
+          1620,
+          750,
+          2620,
+          2850
+        ]
+      },
+      {
+        "selected": false,
+        "box": [
+          3400,
+          750,
+          4400,
+          2850
+        ]
+      }
+    ],
+    "occupied": [
+      [
+        "study-desk",
+        [
+          680,
+          600,
+          2280,
+          1300
+        ]
+      ],
+      [
+        "study-chair",
+        [
+          900,
+          1400,
+          1900,
+          2300
+        ]
+      ],
+      [
+        "service-emitter-study-W",
+        [
+          429.5,
+          1325,
+          629.5,
+          2475
+        ]
+      ]
+    ],
+    "pullCentresMm": 225
+  },
+  "failure": {
+    "trial": {
+      "selected": {
+        "pieceId": "GROUND/G-STUDY/room-kit/wall/south/5/0/0",
+        "openingId": "GROUND/south-window-0",
+        "allocationXZMm": [
+          2885,
+          150,
+          3117.5,
+          900
+        ],
+        "sourceFaceXZMm": [
+          2886.5,
+          151.5,
+          3116,
+          880
+        ],
+        "trialFaceXZMm": [
+          2888.5,
+          153.5,
+          3114,
+          880
+        ],
+        "sizeMm": [
+          225.5,
+          726.5,
+          12
+        ],
+        "coreYMm": 402.5,
+        "finishYMm": 429.5,
+        "retainedFinishDepthMm": 27
+      },
+      "geometry": {
+        "lands": [
+          {
+            "id": "left-land",
+            "centreXMm": 2906.25,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          },
+          {
+            "id": "right-land",
+            "centreXMm": 3096.25,
+            "widthMm": 40,
+            "topZMm": 153.5,
+            "fromCoreYMm": [
+              9,
+              20
+            ]
+          }
+        ],
+        "pulls": [
+          {
+            "centreXZMm": [
+              2906.25,
+              541
+            ],
+            "projectionMm": 60
+          },
+          {
+            "centreXZMm": [
+              3096.25,
+              541
+            ],
+            "projectionMm": 60
+          }
+        ],
+        "retainers": [
+          {
+            "id": "left-lower",
+            "centreXZMm": [
+              2928.5,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "left-upper",
+            "centreXZMm": [
+              2928.5,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-lower",
+            "centreXZMm": [
+              3074,
+              213.5
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "right-upper",
+            "centreXZMm": [
+              3074,
+              820
+            ],
+            "slotMm": [
+              9.5,
+              7
+            ]
+          },
+          {
+            "id": "centre-datum",
+            "centreXZMm": [
+              3001.25,
+              516.75
+            ],
+            "slotMm": [
+              5.2,
+              7
+            ]
+          }
+        ],
+        "padFrontYMm": 416
+      },
+      "source": {
+        "roomId": "GROUND/G-STUDY",
+        "kitBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "assemblyInputDigest": "099aeafedcae5d0754f29202ae8e2a3aca19c69742285186a56e09e882a82595",
+        "method": "ias-study-bay-trial/1",
+        "methodGitBlob": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+        "digest": "fe267f9303865a470a8186358183e72c55e4d8e9687acde3d105ef4bb6acb988"
+      },
+      "checks": {
+        "widthMm": 225.5,
+        "heightMm": 726.5,
+        "widthGrowthMm": 3.006,
+        "widthReserveMm": 3.994,
+        "thicknessMaximumMm": 12.37842,
+        "minimumAxialFloatMm": 0.3715799999999998,
+        "faceMaximumFromCoreMm": 26.85,
+        "faceDepthReserveMm": 0.14999999999999858,
+        "slotXTravelMm": 2.1750000000000003,
+        "slotXDemandMm": 1.173,
+        "slotZTravelMm": 0.975,
+        "slotZDemandMm": 0.8,
+        "minimumThreadEntryMm": 3.749999999999999,
+        "maximumThreadEntryMm": 4.6499999999999995,
+        "padRearMinimumFromCoreMm": 7.55,
+        "backingEndFromCoreMm": 7.5,
+        "padBackingReserveMm": 0.04999999999999982,
+        "toeSkirtClearanceMm": 0.3499999999999943,
+        "toolToBodyReserveMm": 15,
+        "maximumToolApproachPlanReachMm": 515.1626563523408,
+        "reachScope": "Plan distance only; shoulder height, 3D posture, force and actual loaded handling remain unqualified",
+        "slotXReserveMm": 1.0020000000000002,
+        "fingerThroatMm": 44,
+        "minimumPullProjectionForFingersMm": 56,
+        "bodyBoxXYMm": [
+          2696.25,
+          634.5,
+          3306.25,
+          1244.5
+        ],
+        "furnitureClashes": [],
+        "toolClashes": [],
+        "occupiedEnvelopesInsideRoom": false,
+        "minimumAdverseLandContactMm": 5.4499999999999975,
+        "landOverlapMm": 6.5,
+        "physicalEvidenceInvalidated": true
+      },
+      "request": {
+        "schema": "ias-study-bay-trial-case/1",
+        "openingId": "GROUND/south-window-0",
+        "side": "east",
+        "row": "lower",
+        "parameters": {
+          "widthInsetMm": 2,
+          "faceBottomCutMm": 2,
+          "thicknessMm": 12,
+          "thicknessToleranceMm": 0.15,
+          "sleeveLengthMm": 12.8,
+          "sleeveLengthToleranceMm": 0.05,
+          "sleeveOutsideDiameterMm": 5,
+          "sleeveDiameterToleranceMm": 0.05,
+          "washerStackMm": 3,
+          "washerStackToleranceMm": 0.2,
+          "washerOutsideDiameterMm": 16,
+          "screwLengthMm": 20,
+          "screwLengthToleranceMm": 0.2,
+          "minimumThreadEntryMm": 3.5,
+          "minimumTipReserveMm": 0.35,
+          "padThicknessMm": 5.8,
+          "padThicknessToleranceMm": 0.1,
+          "padFrontFromCoreMm": 13.5,
+          "padSettingToleranceMm": 0.05,
+          "landThicknessMm": 3,
+          "landLevelToleranceMm": 0.15,
+          "minimumLandContactMm": 5,
+          "maximumBowMm": 0.3,
+          "setUncertaintyMm": 0.15,
+          "sideMachiningToleranceMm": 0.15,
+          "widthStrain": 0.012,
+          "thicknessStrain": 0.0188,
+          "longitudinalGrowthMm": 1,
+          "sideSlotWidthMm": 9.5,
+          "slotWidthToleranceMm": 0.1,
+          "sideSlotHeightMm": 7,
+          "fastenerEdgeXMm": 40,
+          "fastenerEdgeZMm": 60,
+          "landCentreOffsetMm": 95,
+          "landWidthMm": 40,
+          "landRearFromCoreMm": 9,
+          "landFrontFromCoreMm": 20,
+          "pullCentreOffsetMm": 95,
+          "pullCentreOffsetZMm": 24.25,
+          "pullProjectionMm": 60,
+          "pullHeadDepthMm": 16,
+          "fingerThicknessMm": 40,
+          "bodyRadiusMm": 300,
+          "bodySettingMm": 5,
+          "frontStandoffMm": 210,
+          "drawMm": 40,
+          "toolLengthMm": 190,
+          "toolRadiusMm": 18,
+          "maximumReachMm": 600
+        },
+        "previousEvidenceDigest": "475661fc4eaf2603c5c5cc745c04bae5c2e0081ec9eddf4710827adba0726b0a"
+      }
+    },
+    "removal": {
+      "schema": "ias-study-bay-removal/1",
+      "state": "geometry-rejected",
+      "decision": "retain-fixed-with-independent-g1",
+      "claims": {
+        "loadedHandling": false,
+        "physicalEvidence": false,
+        "installedAcceptance": false
+      },
+      "source": {
+        "bayTrialDigest": "fe267f9303865a470a8186358183e72c55e4d8e9687acde3d105ef4bb6acb988",
+        "methodGitBlob": "af832eda4399b9bd3d43d635edc79ff45e8b86d8",
+        "digest": "e1bac504c5d4d87ec7a249a8fcf084211c72fb821ef2c6072f9cc28b5b29d2f6"
+      },
+      "diagnostics": [
+        {
+          "code": "IAS_BAY_DIMENSIONS_OUTSIDE_DOMAIN",
+          "detail": "Thickness, sleeve, pad, screw, washer, slots and hard lands require positive dimensions and bounded bearing geometry.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/5/0/0"
+        },
+        {
+          "code": "IAS_BAY_OCCUPIED_APPROACH_CLASH",
+          "detail": "Declared body or tool plan intersects actual occupied furniture or leaves the source room.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/5/0/0"
+        },
+        {
+          "code": "IAS_BAY_REMOVAL_STANCE_BLOCKED",
+          "detail": "The driver stroke stance leaves the finished room or overlaps occupied contents.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/5/0/0"
+        },
+        {
+          "code": "IAS_BAY_REMOVAL_TOE_BEARING_LOST",
+          "detail": "The installed toes fall below the minimum contact required during normal withdrawal. No independent transfer support is credited.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/5/0/0"
+        },
+        {
+          "code": "IAS_BAY_REMOVAL_RECEIVER_UNVERIFIED",
+          "detail": "No verified receiving fixture, retained support capacity or loaded reset evidence.",
+          "sourceId": "GROUND/G-STUDY/room-kit/wall/south/5/0/0"
+        }
+      ],
+      "mappedServiceAperturesBehindFace": [],
+      "priorTrialEvidenceInvalidated": true,
+      "approach": {
+        "state": "geometry-rejected",
+        "requiredGripMm": 40,
+        "gripThroatMm": 44,
+        "pullEnvelopeKnown": true,
+        "handClearanceVerified": false,
+        "bodyBoxXYMm": [
+          2696.25,
+          674.5,
+          3306.25,
+          1284.5
+        ],
+        "bodyInsideRoom": false,
+        "toolWithdrawalMm": 30,
+        "toolStrokeReserveMm": 6.600000000000001,
+        "toolSweepsXyzMm": [
+          {
+            "retainerId": "left-lower",
+            "box": [
+              2910.5,
+              429.5,
+              195.5,
+              2946.5,
+              660.7,
+              231.5
+            ],
+            "reachMm": 551.2735278425765,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "left-upper",
+            "box": [
+              2910.5,
+              429.5,
+              802,
+              2946.5,
+              660.7,
+              838
+            ],
+            "reachMm": 450.4667052069442,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-lower",
+            "box": [
+              3056,
+              429.5,
+              195.5,
+              3092,
+              660.7,
+              231.5
+            ],
+            "reachMm": 551.2735278425765,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "right-upper",
+            "box": [
+              3056,
+              429.5,
+              802,
+              3092,
+              660.7,
+              838
+            ],
+            "reachMm": 450.4667052069442,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          },
+          {
+            "retainerId": "centre-datum",
+            "box": [
+              2983.25,
+              429.5,
+              498.75,
+              3019.25,
+              660.7,
+              534.75
+            ],
+            "reachMm": 395.1686380521612,
+            "obstacleIds": [],
+            "pullClash": false,
+            "insideRoom": true,
+            "bodyClash": false
+          }
+        ],
+        "occupiedClashes": []
+      },
+      "withdrawal": {
+        "collisionState": "geometry-screen-only",
+        "drawMm": 40,
+        "requiredToeContactMm": 5,
+        "installedToeContactMm": 5.449999999999989,
+        "forwardBearingReserveMm": 0.44999999999998863,
+        "earlyDrawMm": 0.5,
+        "adverseToeContactAtHalfMillimetreMm": 4.949999999999989,
+        "adverseToeContactAtFullDrawMm": 0,
+        "sweptPanelXyzMm": [
+          2886.847,
+          415.95,
+          153.5,
+          3115.653,
+          469.35,
+          881
+        ],
+        "sweptPanelAndPullsXyzMm": [
+          2886.847,
+          415.95,
+          153.5,
+          3115.653,
+          529.35,
+          881
+        ],
+        "drawnPanelXyzMm": [
+          2886.847,
+          455.95,
+          153.5,
+          3115.653,
+          469.35,
+          881
+        ],
+        "occupiedClashes": [],
+        "retainedOpeningClashes": [],
+        "skirtClashes": []
+      }
+    },
+    "wall": {
+      "pieces": [
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+          "faceBox": [
+            1341,
+            151.5,
+            1560.75,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+          "faceBox": [
+            1341,
+            901.5,
+            1560.75,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/0/2/0",
+          "faceBox": [
+            1341,
+            2731.5,
+            1560.75,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/0/0",
+          "faceBox": [
+            1563.75,
+            151.5,
+            1783.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/1/0",
+          "faceBox": [
+            1563.75,
+            901.5,
+            1783.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/1/2/0",
+          "faceBox": [
+            1563.75,
+            2731.5,
+            1783.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/0/0",
+          "faceBox": [
+            1786.5,
+            151.5,
+            2150.1666666666665,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/2/2/0",
+          "faceBox": [
+            1786.5,
+            2901.5,
+            2150.1666666666665,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/0/0",
+          "faceBox": [
+            2153.1666666666665,
+            151.5,
+            2516.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/3/2/0",
+          "faceBox": [
+            2153.1666666666665,
+            2901.5,
+            2516.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/0/0",
+          "faceBox": [
+            2519.8333333333335,
+            151.5,
+            2883.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/4/2/0",
+          "faceBox": [
+            2519.8333333333335,
+            2901.5,
+            2883.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/0/0",
+          "faceBox": [
+            2886.5,
+            151.5,
+            3116,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/0",
+          "faceBox": [
+            2886.5,
+            901.5,
+            3116,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/1/1",
+          "faceBox": [
+            2886.5,
+            2306.08,
+            3116,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/5/2/0",
+          "faceBox": [
+            2886.5,
+            2731.5,
+            3116,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/0/0",
+          "faceBox": [
+            3119,
+            151.5,
+            3348.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/1/0",
+          "faceBox": [
+            3265,
+            901.5,
+            3348.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/1/1",
+          "faceBox": [
+            3119,
+            901.5,
+            3262,
+            1753.58
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/1/2",
+          "faceBox": [
+            3119,
+            2306.08,
+            3262,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/6/2/0",
+          "faceBox": [
+            3119,
+            2731.5,
+            3348.5,
+            2950
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/0/0",
+          "faceBox": [
+            3351.5,
+            151.5,
+            3715.1666666666665,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/7/2/0",
+          "faceBox": [
+            3351.5,
+            2901.5,
+            3715.1666666666665,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/0/0",
+          "faceBox": [
+            3718.1666666666665,
+            151.5,
+            4081.8333333333335,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/8/2/0",
+          "faceBox": [
+            3718.1666666666665,
+            2901.5,
+            4081.8333333333335,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/0/0",
+          "faceBox": [
+            4084.8333333333335,
+            151.5,
+            4448.5,
+            680
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/9/2/0",
+          "faceBox": [
+            4084.8333333333335,
+            2901.5,
+            4448.5,
+            2968.5
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/10/0/0",
+          "faceBox": [
+            4451.5,
+            151.5,
+            4651.5,
+            880
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/10/1/0",
+          "faceBox": [
+            4451.5,
+            901.5,
+            4651.5,
+            2710
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/room-kit/wall/south/10/2/0",
+          "faceBox": [
+            4451.5,
+            2731.5,
+            4651.5,
+            2950
+          ]
+        }
+      ],
+      "reserves": [
+        {
+          "id": "GROUND/south-window-0",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            1785,
+            700,
+            2885,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/south-window-1",
+          "role": "retained-mineral-window-surround",
+          "box": [
+            3350,
+            700,
+            4450,
+            2900
+          ]
+        },
+        {
+          "id": "GROUND/G-STUDY/G1/room-side-grille/trial-clearance",
+          "role": "independent-service-opening",
+          "box": [
+            2826.5,
+            1773.58,
+            3263.5,
+            2304.58
+          ]
+        }
+      ],
+      "trims": [
+        {
+          "intervalMm": [
+            1289.5,
+            1858.4166666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            1858.4166666666665,
+            2427.333333333333
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2427.333333333333,
+            2996.25
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            2996.25,
+            3565.1666666666665
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            3565.1666666666665,
+            4134.083333333334
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        },
+        {
+          "intervalMm": [
+            4134.083333333334,
+            4703
+          ],
+          "heightMm": 150,
+          "projectionMm": 18
+        }
+      ]
+    },
+    "windowXZMm": [
+      1835,
+      750,
+      2835,
+      2850
+    ],
+    "windowProfile": {
+      "springZMm": 2550,
+      "radiusMm": 566.6666666666666,
+      "centreZMm": 2283.3333333333335
+    },
+    "frame": null,
+    "fixedWindowDetails": "stale",
+    "receivingConcept": null,
+    "windows": [
+      {
+        "selected": true,
+        "box": [
+          1835,
+          750,
+          2835,
+          2850
+        ]
+      },
+      {
+        "selected": false,
+        "box": [
+          3400,
+          750,
+          4400,
+          2850
+        ]
+      }
+    ],
+    "occupied": [
+      [
+        "study-desk",
+        [
+          680,
+          600,
+          2280,
+          1300
+        ]
+      ],
+      [
+        "study-chair",
+        [
+          900,
+          1400,
+          1900,
+          2300
+        ]
+      ],
+      [
+        "service-emitter-study-W",
+        [
+          429.5,
+          1325,
+          629.5,
+          2475
+        ]
+      ]
+    ],
+    "pullCentresMm": 225
+  }
+}
