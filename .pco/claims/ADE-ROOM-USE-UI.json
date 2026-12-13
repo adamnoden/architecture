@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
-  "generation": 3,
+  "generation": 4,
   "state": "claimed",
-  "leaseId": "17691577-a05c-49d5-9f37-1d1249d39697",
+  "leaseId": "7f440fd4-acbd-43ab-a7a4-0dd8f424e526",
   "holder": {
-    "kind": "chatgpt",
-    "label": "Wick directed Study UI recovery 20261212"
+    "kind": "codex",
+    "label": "GZR-09 Study editor integrator"
   },
-  "claimedAt": "2026-12-12T21:37:27.925Z",
-  "heartbeatAt": "2026-12-12T21:44:10.283Z",
-  "expiresAt": "2026-12-13T00:44:10.283Z",
+  "claimedAt": "2026-12-13T10:27:58.951Z",
+  "heartbeatAt": "2026-12-13T10:27:58.951Z",
+  "expiresAt": "2026-12-13T11:12:58.951Z",
   "checkpoint": {
-    "evidence": "Closed exact #1774 c2e5bdc tree8217188a; sole UI writer, false gate and empty pins, preserve Family Bath",
-    "next": "Observe natural exact-head CI with four-node declarations; independent VERIFY separate; no readiness or admission"
+    "evidence": "Draft #1774 exact green c2e5bdc7; admission held",
+    "next": "Compose current source and verify isolated Chrome and inverse"
   },
-  "branch": "work/wick-study-ui-closed-recovery-20261212",
+  "branch": "work/gzr-09-study-editor-20261213",
+  "note": "Owner-directed current-main Study candidate and release-boundary verification",
   "predecessor": {
-    "leaseId": "3401d8ab-a4a8-4526-a704-a095f987f6e4",
-    "generation": 2,
-    "branch": "work/zerg-study-public-20261212",
+    "leaseId": "17691577-a05c-49d5-9f37-1d1249d39697",
+    "generation": 3,
+    "branch": "work/wick-study-ui-closed-recovery-20261212",
+    "pr": 1774,
     "checkpoint": {
-      "evidence": "UI source 5e6e6df2be371844d5298547f8ef10c968eec8cd, false admission, empty pins, Chrome history and reset pass",
-      "next": "Reconcile onto adopted native source and prove and pin exact Chrome stage",
-      "blocker": "Current-source CI adoption and independent release verification pending"
+      "evidence": "Closed exact #1774 c2e5bdc tree8217188a; sole UI writer, false gate and empty pins, preserve Family Bath",
+      "next": "Observe natural exact-head CI with four-node declarations; independent VERIFY separate; no readiness or admission"
     }
   },
   "recoverySource": {
-    "leaseId": "3401d8ab-a4a8-4526-a704-a095f987f6e4",
-    "generation": 2,
-    "branch": "work/zerg-study-public-20261212",
+    "leaseId": "17691577-a05c-49d5-9f37-1d1249d39697",
+    "generation": 3,
+    "branch": "work/wick-study-ui-closed-recovery-20261212",
+    "pr": 1774,
     "checkpoint": {
-      "evidence": "UI source 5e6e6df2be371844d5298547f8ef10c968eec8cd, false admission, empty pins, Chrome history and reset pass",
-      "next": "Reconcile onto adopted native source and prove and pin exact Chrome stage",
-      "blocker": "Current-source CI adoption and independent release verification pending"
+      "evidence": "Closed exact #1774 c2e5bdc tree8217188a; sole UI writer, false gate and empty pins, preserve Family Bath",
+      "next": "Observe natural exact-head CI with four-node declarations; independent VERIFY separate; no readiness or admission"
     }
-  },
-  "pr": 1774
+  }
 }
