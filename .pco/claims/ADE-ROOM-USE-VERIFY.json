@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-VERIFY",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "72ceae1c-6674-43d7-bb02-28f20e0c3d19",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Study editor verification takeover 20261213"
   },
   "claimedAt": "2026-12-13T15:07:30.518Z",
-  "heartbeatAt": "2026-12-13T15:07:30.518Z",
-  "expiresAt": "2026-12-13T16:22:30.518Z",
+  "heartbeatAt": "2026-12-13T16:12:07.990Z",
+  "expiresAt": "2026-12-13T16:12:07.990Z",
   "branch": "work/wick-study-verify-takeover-20261213-g4",
   "note": "Owner-directed recovery of expired independent VERIFY lease; private inverse only, admission stays closed",
   "predecessor": {
@@ -36,5 +36,7 @@
     "evidence": "Prior VERIFY generation 3 expired; integration draft #1789 fda670ed closed assembly/Chrome evidence remains separate",
     "next": "Independently recover exact closed artifact and rehearse its private inverse without public Pages dispatch",
     "blocker": "No verified standby; recheck present environment and actual-main evidence before admission"
-  }
+  },
+  "releasedAt": "2026-12-13T16:12:07.990Z",
+  "releaseReason": "handoff"
 }
