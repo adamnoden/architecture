@@ -3,8 +3,9 @@ import {readFileSync} from 'node:fs'
 import test from 'node:test'
 import {lightingBasis,readLightingComponents,deriveStudyLighting} from './current-design/assemblies/study-lighting.js'
 import {admitFirstLightingLiningChoice} from './current-design/assemblies/first-lighting-lining-choice.js'
-import {checkStudyLightingSegment} from './current-design/assemblies/study-lighting-segment.js'
-import {prepareCurrentDesignCompile} from './current-design/compile.js'
+import {checkStudyLightingSegment} from './test-support/study-lighting-segment.js'
+import {compileStudyRoomKit} from './current-design/assemblies/study-room-kit.js'
+import {readStudyStructuralGeometry} from './current-design/assemblies/study-structural-context.js'
 import {readEngineeringEditDocument} from './current-design/engineering-edit.js'
 import {resolveCurrentDesign} from './current-design/resolve.js'
 
@@ -12,8 +13,14 @@ const read=(path:string)=>JSON.parse(readFileSync(new URL(path,import.meta.url),
 const document=readEngineeringEditDocument(read('../../project/ccr/studies/working-house-comparison.json'))
 const {studyRoomKit,distributedFloor,studyLighting}=document.stages
 assert.ok(studyRoomKit&&distributedFloor&&studyLighting)
-const kit=await prepareCurrentDesignCompile(document.design).studyRoomKit({schema:'ias-study-room-kit-case/1',units:'mm',...studyRoomKit},distributedFloor)
-const basis=lightingBasis(resolveCurrentDesign(document.design),kit)
+const resolved = resolveCurrentDesign(document.design)
+const room = compileStudyRoomKit(
+  resolved,
+  {schema:'ias-study-room-kit-case/1',units:'mm',...studyRoomKit},
+  readStudyStructuralGeometry(resolved, distributedFloor),
+)
+// Lighting consumes the semantic room kit, not the projection's rendered views.
+const basis = lightingBasis(resolved, room as Parameters<typeof lightingBasis>[1])
 const components=readLightingComponents()
 const input={schema:'ias-study-lighting-case/1',units:'mm',...studyLighting} as const
 const circuit=deriveStudyLighting(input,basis,components).circuit

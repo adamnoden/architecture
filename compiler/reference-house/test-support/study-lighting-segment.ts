@@ -1,6 +1,6 @@
-import {sha256SemanticFingerprint} from '../../../core/identity.js'
-import {deriveLiningProfile,type FirstLightingLiningChoice} from './first-lighting-lining.js'
-import type {deriveStudyLightingCircuit,StudyCircuitDesign} from './study-lighting-circuit.js'
+import {sha256SemanticFingerprint} from '../../core/identity.js'
+import {deriveLiningProfile,type FirstLightingLiningChoice} from '../current-design/assemblies/first-lighting-lining.js'
+import type {deriveStudyLightingCircuit,StudyCircuitDesign} from '../current-design/assemblies/study-lighting-circuit.js'
 
 type Circuit=Pick<ReturnType<typeof deriveStudyLightingCircuit>,'feeders'|'sourceBinding'|'sourceBox'>
 type Components=Pick<StudyCircuitDesign,'bendRadiusMm'|'gland'|'installation'|'lighting'|'socket'>
