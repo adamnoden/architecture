@@ -1,44 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 95,
-  "state": "released",
-  "leaseId": "215a3904-c309-4f43-bd6d-a9aad83aa5f2",
+  "generation": 96,
+  "state": "claimed",
+  "leaseId": "de1300bb-feb4-4068-87a0-3ca391f34954",
   "holder": {
-    "kind": "chatgpt",
-    "label": "Wick Plant guarded-rest comparison 20261213"
+    "kind": "codex",
+    "label": "Codex GZR-04 Plant support"
   },
-  "claimedAt": "2026-12-13T06:15:23.471Z",
-  "heartbeatAt": "2026-12-13T07:28:37.425Z",
-  "expiresAt": "2026-12-13T07:28:37.425Z",
+  "claimedAt": "2026-12-13T10:20:58.252Z",
+  "heartbeatAt": "2026-12-13T10:20:58.252Z",
+  "expiresAt": "2026-12-13T13:20:58.252Z",
   "checkpoint": {
-    "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
-    "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
+    "evidence": "Mission issue #1782, predecessor #1779 on fa75345a; scope first vessel-to-receiver transfer only",
+    "next": "Test exact product and support evidence and verify a bounded rejection or transfer"
   },
-  "branch": "work/wick-had-plant-guarded-rest-20261213",
+  "branch": "work/codex-plant-support-transfer-20261213",
   "predecessor": {
-    "leaseId": "10b226fe-2dea-4f54-b6c2-db1500e47104",
-    "generation": 94,
-    "branch": "work/zerg-plant-guarded-rest-20261212",
-    "pr": 1765,
+    "leaseId": "215a3904-c309-4f43-bd6d-a9aad83aa5f2",
+    "generation": 95,
+    "branch": "work/wick-had-plant-guarded-rest-20261213",
+    "pr": 1779,
     "checkpoint": {
-      "evidence": "Draft #1765 head 4f82158e20bee08c90f6c7e2829a45f391b71edd tree cc3444a8068edb30ceed32d79bc6202a232524e3. Independent #1765 review 7653272919 and native HAD 124/124. Hosted 48985248693 health, specialist and aggregate passed; preflight 150695919340 rejected advanced main ancestry. Separate Lodge archive hashes and support/lift rejection recovered in #1477 comment 7654189696.",
-      "next": "Keep exact draft/source branch. Successor reconciles latest main, obtains fresh ownership and requires new exact-head checks and preflight.",
-      "blocker": "Factory support and drainage, guard hardware, threshold bearing and actual onward route are unproved. No lifecycle completion or Lodge integration."
+      "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
+      "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
     }
   },
   "recoverySource": {
-    "leaseId": "10b226fe-2dea-4f54-b6c2-db1500e47104",
-    "generation": 94,
-    "branch": "work/zerg-plant-guarded-rest-20261212",
-    "pr": 1765,
+    "leaseId": "215a3904-c309-4f43-bd6d-a9aad83aa5f2",
+    "generation": 95,
+    "branch": "work/wick-had-plant-guarded-rest-20261213",
+    "pr": 1779,
     "checkpoint": {
-      "evidence": "Draft #1765 head 4f82158e20bee08c90f6c7e2829a45f391b71edd tree cc3444a8068edb30ceed32d79bc6202a232524e3. Independent #1765 review 7653272919 and native HAD 124/124. Hosted 48985248693 health, specialist and aggregate passed; preflight 150695919340 rejected advanced main ancestry. Separate Lodge archive hashes and support/lift rejection recovered in #1477 comment 7654189696.",
-      "next": "Keep exact draft/source branch. Successor reconciles latest main, obtains fresh ownership and requires new exact-head checks and preflight.",
-      "blocker": "Factory support and drainage, guard hardware, threshold bearing and actual onward route are unproved. No lifecycle completion or Lodge integration."
+      "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
+      "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
     }
-  },
-  "pr": 1779,
-  "releasedAt": "2026-12-13T07:28:37.425Z",
-  "releaseReason": "handoff"
+  }
 }
