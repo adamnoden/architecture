@@ -9,7 +9,7 @@
   <main>
     <header>
       <h1>Study room use</h1>
-      <p>Try the Study as a dry reading room and review which technical evidence still applies.</p>
+      <p>Try the Study as a dry reading room and see which checks still apply.</p>
     </header>
     <div class="workspace">
       <section class="card drawing" aria-labelledby="plan-heading">
@@ -43,14 +43,20 @@
           <p id="error" role="alert"></p>
         </section>
         <section class="card review" id="review-panel" aria-labelledby="review-heading" hidden>
-          <h2 id="review-heading" tabindex="-1">Review room use</h2>
+          <h2 id="review-heading" tabindex="-1" aria-describedby="proposal-status geometry-status">Review room use</h2>
           <p class="context" id="proposal-status"></p>
+          <p id="geometry-status"></p>
+          <p id="review-warning">The reading room needs its own checks for furniture fit, lighting, cable access and services.</p>
+          <p class="context" id="save-availability" hidden></p>
+          <div class="actions">
+            <button type="button" id="commit" class="primary" disabled>Keep in browser draft</button>
+            <button type="button" id="download-proposal">Download proposal</button>
+          </div>
           <table>
             <caption>Room schedule</caption>
             <thead><tr><th scope="col">Room</th><th scope="col">Before</th><th scope="col">Proposed</th><th scope="col">Nominal area</th></tr></thead>
             <tbody id="schedule-rows"></tbody>
           </table>
-          <p id="geometry-status"></p>
           <p class="context">The technical studies use a separate occupied model.</p>
           <table class="evidence-table">
             <caption>Occupied technical evidence</caption>
@@ -61,11 +67,6 @@
             <summary>Compiler receipt</summary>
             <pre id="receipt"></pre>
           </details>
-          <p class="context" id="save-availability" hidden></p>
-          <div class="actions">
-            <button type="button" id="commit" class="primary" disabled>Keep in browser draft</button>
-            <button type="button" id="download-proposal">Download proposal</button>
-          </div>
         </section>
         <section class="card" aria-labelledby="draft-heading">
           <h2 id="draft-heading">Browser draft</h2>

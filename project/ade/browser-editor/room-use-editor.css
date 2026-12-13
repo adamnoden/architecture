@@ -47,7 +47,9 @@ th:first-child, td:first-child { padding-left: 0; }
 .evidence-table thead th:first-child { width: 50%; }
 .evidence-table small { display: block; margin-top: .2rem; color: #4e5e55; font-weight: 400; font-size: .78rem; }
 td[data-state="withdrawn"] { color: #832e24; font-weight: 700; }
-#geometry-status, #kept-evidence-rows { font-size: .86rem; }
+#geometry-status, #review-warning, #kept-evidence-rows { font-size: .86rem; }
+#review-warning { display: none; color: #832e24; }
+.review:has(td[data-state="withdrawn"]) #review-warning { display: block; }
 ul { padding-left: 1.25rem; margin-block: .5rem 1rem; }
 li + li { margin-top: .4rem; }
 details { margin-block: .55rem; }

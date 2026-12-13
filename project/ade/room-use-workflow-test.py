@@ -369,6 +369,93 @@ def prove_pending_focus(old, other, selector, deliberate_move=False):
     controls_disabled(old, *HISTORY, '#commit', '#export')
 
 
+HOLD_WORKER_REPLIES = """(() => {
+    const NativeWorker = window.Worker;
+    window.reviewWorkers = [];
+    window.reviewReplies = [];
+    window.Worker = class extends NativeWorker {
+        constructor(...args) {
+            super(...args);
+            window.reviewWorkers.push(this);
+        }
+        addEventListener(type, listener, options) {
+            if (type !== 'message') return super.addEventListener(type, listener, options);
+            return super.addEventListener(type, event => {
+                window.reviewReplies.push(change => listener(change
+                    ? new MessageEvent('message', {data: change(structuredClone(event.data))})
+                    : event));
+            }, options);
+        }
+    };
+})();"""
+
+
+def prove_review_worker_lifecycle(page, portable):
+    """Delay genuine Worker replies and inject a fatal failure after a draft is kept."""
+    def start(use):
+        page.locator('#room-use').select_option(use)
+        page.locator('#review').click()
+
+    def wait_reply(index):
+        page.wait_for_function('index => window.reviewReplies.length > index', arg=index)
+
+    def deliver(index):
+        page.evaluate('async index => { window.reviewReplies[index](); await Promise.resolve(); }', index)
+
+    panel = page.locator('#review-panel')
+    page.locator('#find-study').click()
+    start(READING)
+    wait_reply(0)
+    page.locator('#undo').click()
+    deliver(0)
+    expect(panel).to_be_hidden()
+    expect(page.locator('#receipt')).to_be_empty()
+    show_use(page, 'accepted', 'study')
+    assert stored(page) is None
+
+    start(READING)
+    wait_reply(1)
+    upload(page, portable)
+    wait_reply(2)
+    deliver(1)
+    expect(panel).to_be_hidden()
+    page.locator('#find-study').focus()
+    deliver(2)
+    expect(panel).to_be_visible()
+    expect(page.locator('#find-study')).to_be_focused()
+    show_use(page, 'proposed', READING)
+    assert stored(page) is None
+    page.locator('#commit').click()
+    show_use(page, 'kept', READING)
+    kept = stored(page)
+    assert kept is not None
+
+    start('study')
+    wait_reply(3)
+    page.evaluate("""() => window.reviewWorkers[0].dispatchEvent(
+        new ErrorEvent('error', {message: 'Test review worker failure'}))""")
+    expect(page.locator('#error')).to_contain_text('Test review worker failure')
+    expect(panel).to_be_hidden()
+    show_use(page, 'kept', READING)
+    assert stored(page) == kept
+    page.locator('#review').click()
+    wait_reply(4)
+    assert page.evaluate('window.reviewWorkers.length') == 2
+    page.evaluate("""() => window.reviewReplies[4](reply => {
+        reply.review.schedule.study.nominalAreaM2 += 1;
+        return reply;
+    })""")
+    expect(page.locator('#error')).to_contain_text('does not match the selected room use and source revision')
+    expect(panel).to_be_hidden()
+    assert stored(page) == kept
+    page.locator('#review').click()
+    wait_reply(5)
+    deliver(5)
+    expect(panel).to_be_visible()
+    show_use(page, 'proposed', 'study')
+    assert stored(page) == kept
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dist', type=Path, required=True)
@@ -617,6 +704,8 @@ def main():
                 context.route('**/*', serve)
                 prove_pending_focus(fresh(context=context), fresh(context=context), selector, deliberate)
             checks.append(f'focus-during-pending-{selector[1:]}' + ('-moved-by-user' if deliberate else ''))
+        prove_review_worker_lifecycle(fresh(init=HOLD_WORKER_REPLIES), portable)
+        checks.append('review-worker-stale-reply-focus-and-restart')
         prove_legacy_recovery(fresh(), after['intent'], native['stale'])
         checks.append('old-source-portable-versus-held-local-recovery')
         prove_withdrawn_kept_receipt(fresh())

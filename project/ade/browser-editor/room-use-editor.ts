@@ -1,8 +1,10 @@
 import source from 'virtual:ade-room-use-document'
 import { createPlanPaperProjection } from '../../../compiler/publication-drawing/projection.js'
-import { compileRoomUseEvidence, isCurrentRoomUseEvidence } from '../../../compiler/reference-house/room-use/evidence.js'
+import { isCurrentRoomUseEvidence } from '../../../compiler/reference-house/room-use/evidence.js'
 import { compileRoomUseSchedule, roomUseIntent, type RoomUse, type RoomUseIntent } from '../../../compiler/reference-house/room-use/intent.js'
 import { persistRoomUseCheckpoint, readRoomUseCheckpoint, readRoomUseDraft, roomUseStorageKey, writeRoomUseDraft, type RoomUseDraftAction, type RoomUseDraftView } from './room-use-draft.js'
+import { reviewRoomUse, type RoomUseRequest, type RoomUseResponse } from './room-use-review.js'
+import RoomUseWorker from './room-use-worker.ts?worker&inline'
 import './room-use-editor.css'
 
 const element = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T
@@ -18,20 +20,54 @@ const area = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 3 })
 const useNames: Record<RoomUse, string> = { study: 'Study', 'dry-reading-room': 'Dry reading room' }
 const evidenceNames = { 'comparison-only': 'Comparison only', withdrawn: 'Withdrawn' } as const
 
-function compile(intent: RoomUseIntent) {
-  return {
-    intent,
-    schedule: compileRoomUseSchedule(basis, intent),
-    evidence: compileRoomUseEvidence(basis, intent),
+type Review = ReturnType<typeof reviewRoomUse>
+type ReviewTask = { resolve: (review: Review) => void; reject: (error: Error) => void }
+const pending = new Map<string, ReviewTask>()
+let reviewWorker: Worker | undefined
+
+function getReviewWorker() {
+  if (reviewWorker) return reviewWorker
+  const worker = new RoomUseWorker()
+  reviewWorker = worker
+  worker.addEventListener('message', (event: MessageEvent<RoomUseResponse>) => {
+    const response = event.data
+    const task = pending.get(response.requestId)
+    if (!task) return
+    pending.delete(response.requestId)
+    if ('review' in response) task.resolve(response.review)
+    else task.reject(new Error(response.error))
+  })
+  function failed(message: string) {
+    if (reviewWorker !== worker) return
+    worker.terminate()
+    reviewWorker = undefined
+    for (const task of pending.values()) task.reject(new Error(message))
+    pending.clear()
   }
+  worker.addEventListener('error', event => failed(event.message || 'Room-use review unavailable'))
+  worker.addEventListener('messageerror', () => failed('Room-use review could not be read'))
+  return worker
 }
 
-type Review = ReturnType<typeof compile>
+function requestRoomUse(intent: RoomUseIntent) {
+  const requestId = crypto.randomUUID()
+  return new Promise<Review>((resolve, reject) => {
+    try {
+      const worker = getReviewWorker()
+      pending.set(requestId, { resolve, reject })
+      worker.postMessage({ requestId, roomUse: { basis, intent } } satisfies RoomUseRequest)
+    } catch (reason) {
+      pending.delete(requestId)
+      reject(reason)
+    }
+  })
+}
+
 type Room = Review['schedule']['study'] | Review['schedule']['cloak']
 type StorageIssue =
   | { kind: 'changed'; message: string }
   | { kind: 'unreadable'; message: string; observedRaw: string | null | undefined }
-const original = compile(roomUseIntent(sourceRevision, 'study'))
+const original = reviewRoomUse(basis, roomUseIntent(sourceRevision, 'study'))
 let kept = original
 let checkpoint = readRoomUseCheckpoint(null, sourceRevision)
 let proposal: Review | undefined
@@ -41,6 +77,7 @@ let saving = false
 let pendingDraftFocus = false
 let version = 0
 let importingVersion: number | undefined
+let reviewingVersion: number | undefined
 
 function svgElement<Tag extends keyof SVGElementTagNameMap>(tag: Tag, attributes: Record<string, string | number>) {
   const node = document.createElementNS('http://www.w3.org/2000/svg', tag)
@@ -106,7 +143,7 @@ function reviewBase() {
 }
 
 function canChangeDraft(kind: RoomUseDraftAction['kind']) {
-  if (saving || importingVersion === version || !navigator.locks) return false
+  if (saving || importingVersion === version || reviewingVersion === version || !navigator.locks) return false
   if (kind === 'reset' && storageIssue?.kind === 'unreadable') return typeof storageIssue.observedRaw === 'string'
   if (storageIssue) return false
   switch (kind) {
@@ -121,11 +158,11 @@ function renderControls() {
   const hold = saveHold()
   const restoreRequired = storageIssue?.kind === 'changed'
   field.disabled = restoreRequired
-  button('review').disabled = restoreRequired
+  button('review').disabled = restoreRequired || reviewingVersion === version
   button('import').disabled = Boolean(storageIssue)
   button('commit').disabled = !canChangeDraft('keep')
   button('download-proposal').disabled = !proposal || Boolean(storageIssue)
-  button('undo').disabled = restoreRequired || (!proposal && field.value === reviewBase().intent.use)
+  button('undo').disabled = restoreRequired || (!proposal && reviewingVersion !== version && field.value === reviewBase().intent.use)
   button('export').disabled = Boolean(storageIssue) || checkpoint.intent === null
   button('draft-undo').disabled = !canChangeDraft('undo')
   button('draft-redo').disabled = !canChangeDraft('redo')
@@ -194,7 +231,7 @@ function scheduleRow(before: Room, after: Room) {
   return row
 }
 
-function renderProposal(next: Review) {
+function renderProposal(next: Review, focusReview: boolean) {
   proposal = next
   const before = reviewBase()
   element('proposal-status').textContent = before.intent.use === next.intent.use
@@ -223,18 +260,49 @@ function renderProposal(next: Review) {
   renderPlan()
   renderControls()
   notice.textContent = 'Review the schedule and evidence before keeping this draft.'
-  element('review-heading').focus()
+  const heading = element('review-heading')
+  const warningDescription = next.evidence.rows.some(row => row.state === 'withdrawn') ? ' review-warning' : ''
+  heading.setAttribute('aria-describedby', `proposal-status geometry-status${warningDescription}`)
+  if (focusReview) heading.focus()
 }
 
-function propose(intent: RoomUseIntent, imported = false) {
+async function propose(intent: RoomUseIntent, imported = false) {
   const alreadyCurrent = intent.use === reviewBase().intent.use
-  const next = alreadyCurrent && (!imported || checkpoint.intent !== null) ? undefined : compile(intent)
   clearProposal()
   field.value = intent.use
-  if (next) {
-    renderProposal(next)
-  } else {
+  if (alreadyCurrent && (!imported || checkpoint.intent !== null)) {
     notice.textContent = 'This is already the current room use.'
+    renderControls()
+    return
+  }
+
+  const expectedVersion = version
+  reviewingVersion = expectedVersion
+  let focusReview = true
+  const focusWatch = new AbortController()
+  document.addEventListener('focusin', event => {
+    if (event.target !== document.body) focusReview = false
+  }, { signal: focusWatch.signal })
+  document.addEventListener('pointerdown', () => { focusReview = false }, { signal: focusWatch.signal })
+  notice.textContent = 'Reviewing room use…'
+  renderControls()
+  try {
+    const next = await requestRoomUse(intent)
+    if (version !== expectedVersion || field.value !== intent.use || !canUseReviewBasis()) return
+    if (next.intent.sourceRevision !== sourceRevision || next.intent.roomId !== intent.roomId || next.intent.use !== intent.use
+      || JSON.stringify(next.schedule) !== JSON.stringify(compileRoomUseSchedule(basis, intent))
+      || !isCurrentRoomUseEvidence(basis, intent, next.evidence)) {
+      throw new Error('The review does not match the selected room use and source revision.')
+    }
+    renderProposal(next, focusReview)
+  } catch (reason) {
+    if (version === expectedVersion && canUseReviewBasis()) {
+      notice.textContent = ''
+      error.textContent = `Room use could not be reviewed. ${errorText(reason)}`
+    }
+  } finally {
+    focusWatch.abort()
+    if (reviewingVersion === expectedVersion) reviewingVersion = undefined
     renderControls()
   }
 }
@@ -243,7 +311,7 @@ element('room-form').addEventListener('submit', event => {
   event.preventDefault()
   if (!canUseReviewBasis()) return
   try {
-    propose(roomUseIntent(sourceRevision, field.value as RoomUse))
+    void propose(roomUseIntent(sourceRevision, field.value as RoomUse))
   } catch (reason) {
     error.textContent = `Room use could not be reviewed. ${errorText(reason)}`
   }
@@ -288,7 +356,7 @@ function canUseReviewBasis() {
 }
 
 function showCheckpoint(raw: string | null, view: RoomUseDraftView) {
-  kept = view.intent ? compile(view.intent) : original
+  kept = view.intent ? reviewRoomUse(basis, view.intent) : original
   checkpoint = view
   savedRaw = raw
   storageIssue = undefined
@@ -414,7 +482,7 @@ fileInput.addEventListener('change', async () => {
     if (version !== expectedVersion || !canUseReviewBasis()) return
     const intent = readRoomUseDraft(raw, sourceRevision)
     selectStudy()
-    propose(intent, true)
+    await propose(intent, true)
   } catch (reason) {
     if (version === expectedVersion) error.textContent = `Import rejected. ${errorText(reason)}`
   } finally {
