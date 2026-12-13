@@ -2,18 +2,19 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-CONTRACT",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d4371815-bd46-4a92-a600-a5bbd91721ca",
   "holder": {
     "kind": "codex",
     "label": "GZR-09 Study editor integrator"
   },
   "claimedAt": "2026-12-13T10:30:41.623Z",
-  "heartbeatAt": "2026-12-13T10:30:41.623Z",
-  "expiresAt": "2026-12-13T11:15:41.623Z",
+  "heartbeatAt": "2026-12-13T11:07:49.225Z",
+  "expiresAt": "2026-12-13T11:07:49.225Z",
   "checkpoint": {
-    "evidence": "Draft #1774 and current-main recovered tree fe557707; admission held",
-    "next": "Verify exact current native and Chrome candidate, preserve gate false"
+    "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+    "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+    "blocker": "Local executor offline. Study production admission remains disabled."
   },
   "branch": "work/gzr-09-study-editor-20261213",
   "note": "Owner-directed integration of recovered closed Study candidate",
@@ -36,5 +37,8 @@
       "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; independent paid-free nominal contract 3+74, receipt 9ca24d34, exact immutable intent+test.",
       "next": "Same owned contract record only. Sole integrated writer oversees exact hosted closed review; no public admission, no readiness or lease transfer."
     }
-  }
+  },
+  "pr": 1789,
+  "releasedAt": "2026-12-13T11:07:49.225Z",
+  "releaseReason": "handoff"
 }
