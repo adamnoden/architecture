@@ -1,0 +1,22 @@
+{
+  "schema": "rwt-east-ground-warning-comparison/1",
+  "datum": "Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm",
+  "archive": "588cec0890e4d8f3651320a9518bf99d009ac47e",
+  "highProfileXZMm": [[14500, -1400], [16800, -1515], [16800, -1665], [17400, -1725]],
+  "highLaneYRangeMm": [6125, 6725],
+  "witnessLipProfileIndex": 1,
+  "extendedReach": {
+    "lengthMm": 1500,
+    "fallDenominator": 50,
+    "adverseClearWidthMm": 300,
+    "maximumInletHeadZMm": -1600
+  },
+  "chamber": {
+    "planMm": [18900, 6000, 1200, 850],
+    "rimZMm": -1590
+  },
+  "ordinaryLanePlanMm": [17400, 7275, 2700, 400],
+  "outletClearWidthMm": 600,
+  "adverseOutletClearWidthMm": 300,
+  "archivedOutletCrestZMm": -1720
+}
