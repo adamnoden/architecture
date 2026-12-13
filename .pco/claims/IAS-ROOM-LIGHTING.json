@@ -9,8 +9,8 @@
     "label": "Giga 03 Study lighting segment"
   },
   "claimedAt": "2026-12-13T10:18:42.180Z",
-  "heartbeatAt": "2026-12-13T10:18:42.180Z",
-  "expiresAt": "2026-12-13T11:48:42.180Z",
+  "heartbeatAt": "2026-12-13T10:36:42.879Z",
+  "expiresAt": "2026-12-13T12:06:42.879Z",
   "branch": "work/giga-03-study-lighting-segment-20261213",
   "predecessor": {
     "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
@@ -31,5 +31,11 @@
       "next": "Root or next canonical claimant after registry. Acquire fresh lease and reconcile once with main. No depth variants. Preserve #1760. Explicitly state D7.5–9.5 rail within D0–27 lining has no embed detail.",
       "blocker": "Rejected. Shell minimum97.35 vs75 retaining D43. Grip straight91 vs73, bare17 vs20. Side band186 vs185. Rests need23 more separation. No installation or handling credit."
     }
+  },
+  "pr": 1786,
+  "checkpoint": {
+    "evidence": "Draft #1786 b93e59f266aaaba5c8270ba5643ba2f2dac853e1 tree 2b4a92d1. A3 inspected, prior comparisons replayed, exact CI 49099082060 pending.",
+    "next": "Verify focused live result, protected CI and normal publication preflight, then merge if permitted.",
+    "blocker": "Fresh full-source local replay terminated before assertions. Hosted validation in progress."
   }
 }
