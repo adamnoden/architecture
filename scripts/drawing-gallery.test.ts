@@ -78,6 +78,29 @@ test('historical geometry and unadopted studies retain their basis, and card lab
   assert.ok(entries.every((entry) => !/RH-C1|HAD/.test(entry.title)))
 }))
 
+test('only the earlier ground-floor comparator receives the revised gallery title', () => fixture(async (root, write) => {
+  const target = 'docs/reference-house/rhc0-ground-floor-comparator.svg'
+  const sibling = 'docs/reference-house/rhc0-ground-floor-sibling.svg'
+  const title = 'Reference House current ground-floor visual comparator'
+  const bytes = svg(title)
+  const filename = createHash('sha256').update(bytes).digest('hex') + '.svg'
+  write(target, bytes)
+  write(sibling, bytes)
+  const { catalogue: { entries }, assets } = await buildDrawingGallery(root, { includeCurrent: false })
+  assert.equal(entries.length, 2)
+  const corrected = entries.find((entry) => entry.id === target)!
+  const unchanged = entries.find((entry) => entry.id === sibling)!
+  assert.equal(corrected.title, 'Reference House ground-floor comparator (earlier layout)')
+  assert.equal(unchanged.title, title)
+  assert.equal(corrected.sourcePath, target)
+  assert.equal(corrected.basis, 'historical')
+  assert.equal(corrected.collection, 'Earlier house drawings')
+  assert.equal(corrected.context.href, 'https://github.com/adamnoden/architecture/blob/main/' + target)
+  assert.equal(corrected.href, '/drawing-gallery/' + filename)
+  assert.equal(unchanged.href, corrected.href)
+  assert.deepEqual(assets, [{ filename, content: bytes }])
+}))
+
 test('gallery framing retains complete doors and top dimensions without changing the source architecture or scale', () => {
   const rounded = (value: unknown) => JSON.parse(JSON.stringify(value, (_key, item) => typeof item === 'number' ? Math.round(item * 1e6) / 1e6 : item))
   const scenes = [
