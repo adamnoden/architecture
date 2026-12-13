@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title description" font-family="Arial, sans-serif">
+<title id="title">Utility washer exit through the occupied arch</title>
+<desc id="description">An occupied plan and longitudinal height comparison show the blocked south W9 trial, the rejected north W9 trial, and a bare washer move to an east vestibule rest after the south trial is excluded. The washer transport envelope and support remain unresolved.</desc>
+<defs>
+  <pattern id="rejectHatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="3" height="3" fill="#fae9e1" fill-opacity=".75"/><path d="M0 0V3" stroke="#a44526" stroke-width=".42"/></pattern>
+  <pattern id="checkHatch" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V2.2" stroke="#9a6b46" stroke-width=".35"/></pattern>
+  <marker id="end" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#166969"/></marker>
+</defs>
+<rect x="0" y="0" width="420" height="297" fill="#fff" stroke="none" stroke-width=".35" />
+<text x="16" y="16" fill="#20323a" font-size="3.3" font-weight="700" text-anchor="start">OVID’S HOUSE   /   REFERENCE HOUSE</text>
+<text x="16" y="29" fill="#20323a" font-size="9.3" font-weight="700" text-anchor="start">Utility washer exit</text>
+<text x="16" y="37" fill="#536268" font-size="4.05" font-weight="400" text-anchor="start">Occupied plan and longitudinal height comparison</text>
+<text x="403" y="28" fill="#536268" font-size="3.3" font-weight="700" text-anchor="end">IAS  /  HAD  /  SERVICES</text>
+<text x="403" y="35" fill="#536268" font-size="3.15" font-weight="400" text-anchor="end">Ground FFL = 0   ·   dimensions in mm</text>
+<line x1="16" y1="43.5" x2="403" y2="43.5" stroke="#20323a" stroke-width="0.5" />
+<text x="16" y="53" fill="#20323a" font-size="4.35" font-weight="700" text-anchor="start">A  Occupied plan</text>
+<text x="16" y="59" fill="#536268" font-size="3.05" font-weight="400" text-anchor="start">North up</text>
+<line x1="44.688" y1="83.868" x2="44.688" y2="67.48" stroke="#166969" stroke-width="0.55" marker-end="url(#end)"/>
+<text x="44.688" y="64.48" fill="#166969" font-size="3.4" font-weight="700" text-anchor="middle">N</text>
+<rect x="62.697" y="60.39" width="74.986" height="184.61" fill="#f7f9f8" stroke="#a4aeab" stroke-width=".35" />
+<rect x="56.004" y="163.511" width="6.693" height="81.489" fill="#b8c1bf" stroke="#536268" stroke-width=".35" />
+<rect x="56.004" y="60.39" width="6.693" height="76.659" fill="#b8c1bf" stroke="#536268" stroke-width=".35" />
+<rect x="62.697" y="168.496" width="30.36" height="6.693" fill="#b8c1bf" stroke="#536268" stroke-width=".35" />
+<rect x="122.244" y="168.496" width="15.439" height="6.693" fill="#b8c1bf" stroke="#536268" stroke-width=".35" />
+<rect x="62.697" y="128.821" width="9.66" height="6.693" fill="#b8c1bf" stroke="#536268" stroke-width=".35" />
+<rect x="114.481" y="128.821" width="23.201" height="6.693" fill="#b8c1bf" stroke="#536268" stroke-width=".35" />
+<rect x="62.697" y="57.147" width="74.986" height="3.243" fill="#b8c1bf" stroke="#536268" stroke-width=".35" />
+<line x1="137.682" y1="245" x2="137.682" y2="60.39" stroke="#536268" stroke-width="0.65" />
+<rect x="62.8" y="73.518" width="18.975" height="24.15" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="130.782" y="176.052" width="6.9" height="22.425" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="117.31" y="121.921" width="18.975" height="6.9" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="114.395" y="60.39" width="22.425" height="10.35" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="116.275" y="211.518" width="20.7" height="24.15" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="85.225" y="235.668" width="51.75" height="8.625" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="107.65" y="211.518" width="8.625" height="24.15" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="62.697" y="177.018" width="10.35" height="22.425" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="62.8" y="236.375" width="17.25" height="8.625" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="64.525" y="100.083" width="26.22" height="26.22" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="89.624" y="66.704" width="18.803" height="18.803" fill="#e2e8e5" stroke="#7e8c89" stroke-width=".35" />
+<rect x="73.047" y="177.018" width="34.5" height="22.425" fill="none" stroke="#8a9a91" stroke-width=".35" stroke-dasharray="1.4 1"/>
+<rect x="62.8" y="201.875" width="20.7" height="34.5" fill="none" stroke="#8a9a91" stroke-width=".35" stroke-dasharray="1.4 1"/>
+<rect x="91.953" y="96.805" width="31.05" height="24.15" fill="none" stroke="#8a9a91" stroke-width=".35" stroke-dasharray="1.4 1"/>
+<rect x="87.813" y="64.893" width="22.425" height="22.425" fill="none" stroke="#8a9a91" stroke-width=".35" stroke-dasharray="1.4 1"/>
+<path d="M62.697 137.136V163.436A26.3 26.3 0 0 0 88.996 137.136Z" fill="#eee2ce" stroke="#9d6b32" stroke-width=".32" stroke-dasharray="1.2 .8"/>
+<rect x="62.697" y="136.377" width="26.289" height="1.518" fill="#916a45" stroke="#6f4c30" stroke-width=".35" />
+<rect x="62.697" y="135.514" width="30.36" height="32.982" fill="none" stroke="#a0ae9d" stroke-width=".35" stroke-dasharray="1.2 1"/>
+<rect x="122.244" y="135.514" width="15.439" height="32.982" fill="none" stroke="#a0ae9d" stroke-width=".35" stroke-dasharray="1.2 1"/>
+<rect x="72.357" y="147.037" width="34.707" height="20.597" fill="url(#rejectHatch)" stroke="#a44526" stroke-width=".35" />
+<rect x="97.3" y="61.65" width="34.707" height="20.597" fill="url(#rejectHatch)" stroke="#a44526" stroke-width=".35" />
+<rect x="97.3" y="82.246" width="34.707" height="20.7" fill="url(#checkHatch)" stroke="#a44526" stroke-width=".35" stroke-dasharray="1.5 .9"/>
+<circle cx="102.786" cy="72.207" r="3.45" fill="white" stroke="#a44526" stroke-width=".25"/>
+<text x="102.786" y="73.157" fill="#a44526" font-size="2.7" font-weight="700" text-anchor="middle">S</text>
+<circle cx="110.376" cy="76.657" r="3.45" fill="white" stroke="#a44526" stroke-width=".25"/>
+<text x="110.376" y="77.607" fill="#a44526" font-size="2.7" font-weight="700" text-anchor="middle">E</text>
+<circle cx="118.725" cy="76.657" r="3.45" fill="white" stroke="#a44526" stroke-width=".25"/>
+<text x="118.725" y="77.607" fill="#a44526" font-size="2.7" font-weight="700" text-anchor="middle">I</text>
+<circle cx="126.315" cy="72.207" r="3.45" fill="white" stroke="#a44526" stroke-width=".25"/>
+<text x="126.315" y="73.157" fill="#a44526" font-size="2.7" font-weight="700" text-anchor="middle">X</text>
+<polyline points="50.725,149.418 102.303,149.418 102.303,113.193" fill="none" stroke="#795e46" stroke-width="0.55" stroke-dasharray="1.55 1.05"/>
+<rect x="86.122" y="187.368" width="31.844" height="20.7" fill="#dbedeb" stroke="#166969" stroke-width=".35" fill-opacity=".45" stroke-dasharray="1 .7"/>
+<rect x="97.335" y="141.655" width="20.631" height="66.413" fill="#dbedeb" stroke="#166969" stroke-width=".35" fill-opacity=".58" stroke-dasharray="1 .7"/>
+<rect x="97.335" y="141.655" width="38.58" height="20.7" fill="#dbedeb" stroke="#166969" stroke-width=".35" fill-opacity=".58" stroke-dasharray="1 .7"/>
+<rect x="86.122" y="187.368" width="20.631" height="20.7" fill="#c5e2df" stroke="#166969" stroke-width=".35" />
+<rect x="115.283" y="141.655" width="20.631" height="20.7" fill="#c5e2df" stroke="#166969" stroke-width=".35" />
+<polyline points="96.438,197.718 107.65,197.718 107.65,152.005 125.599,152.005" fill="none" stroke="#166969" stroke-width="0.63" marker-end="url(#end)" stroke-linejoin="round"/>
+<line x1="107.65" y1="208.068" x2="107.65" y2="132.168" stroke="#334b57" stroke-width="0.23" stroke-dasharray=".6 1.3"/>
+<text x="26" y="162" fill="#536268" font-size="3.3" font-weight="700" text-anchor="start">UTILITY</text>
+<text x="26" y="126" fill="#536268" font-size="3.3" font-weight="700" text-anchor="start">VESTIBULE</text>
+<text x="26" y="85" fill="#536268" font-size="3.3" font-weight="700" text-anchor="start">PLANT</text>
+<text x="96.438" y="204.718" fill="#166969" font-size="3.5" font-weight="700" text-anchor="middle">1</text>
+<text x="125.599" y="159.005" fill="#166969" font-size="3.5" font-weight="700" text-anchor="middle">2</text>
+<line x1="149" y1="161" x2="122.244" y2="171.843" stroke="#166969" stroke-width="0.26" />
+<circle cx="149" cy="161" r="3.2" fill="white" stroke="#166969" stroke-width=".45"/>
+<text x="149" y="162.05" fill="#166969" font-size="3" font-weight="700" text-anchor="middle">a</text>
+<line x1="24" y1="108" x2="74.875" y2="144.933" stroke="#9d6b32" stroke-width="0.26" />
+<circle cx="24" cy="108" r="3.2" fill="white" stroke="#9d6b32" stroke-width=".45"/>
+<text x="24" y="109.05" fill="#9d6b32" font-size="3" font-weight="700" text-anchor="middle">b</text>
+<line x1="25" y1="138" x2="84.363" y2="158.905" stroke="#a44526" stroke-width="0.26" />
+<circle cx="25" cy="138" r="3.2" fill="white" stroke="#a44526" stroke-width=".45"/>
+<text x="25" y="139.05" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">c</text>
+<line x1="149" y1="74" x2="129.385" y2="72.828" stroke="#a44526" stroke-width="0.26" />
+<circle cx="149" cy="74" r="3.2" fill="white" stroke="#a44526" stroke-width=".45"/>
+<text x="149" y="75.05" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">d</text>
+<line x1="149" y1="92" x2="114.205" y2="99.393" stroke="#a44526" stroke-width="0.26" />
+<circle cx="149" cy="92" r="3.2" fill="white" stroke="#a44526" stroke-width=".45"/>
+<text x="149" y="93.05" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">e</text>
+<line x1="62.697" y1="252" x2="79.947" y2="252" stroke="#536268" stroke-width="0.4" />
+<line x1="62.697" y1="251" x2="62.697" y2="253" stroke="#536268" stroke-width="0.4" />
+<line x1="79.947" y1="251" x2="79.947" y2="253" stroke="#536268" stroke-width="0.4" />
+<text x="81.947" y="253" fill="#536268" font-size="2.75" font-weight="400" text-anchor="start">500 mm</text>
+<line x1="16" y1="262" x2="403" y2="262" stroke="#20323a" stroke-width="0.48" />
+<text x="170" y="53" fill="#20323a" font-size="4.35" font-weight="700" text-anchor="start">B  Longitudinal height comparison</text>
+<text x="170" y="59" fill="#536268" font-size="3.22" font-weight="400" text-anchor="start">At X10700; trial units and both rests projected. Vertical scale compressed.</text>
+<line x1="178" y1="111" x2="388.795" y2="111" stroke="#536268" stroke-width="0.55" />
+<line x1="229.841" y1="111" x2="229.841" y2="84" stroke="#84908c" stroke-width="0.35" stroke-dasharray="1.1 1.1"/>
+<line x1="238.959" y1="111" x2="238.959" y2="84" stroke="#84908c" stroke-width="0.35" stroke-dasharray="1.1 1.1"/>
+<text x="227.341" y="83" fill="#536268" font-size="2.85" font-weight="400" text-anchor="end">Head profile unbound</text>
+<rect x="250.85" y="65.798" width="28.2" height="3.822" fill="#e2e8e5" stroke="#536268" stroke-width=".35" stroke-dasharray="1 .65"/>
+<text x="266.95" y="77" fill="#536268" font-size="2.78" font-weight="400" text-anchor="start">Retained elbow projected  ·  Z2815–3075</text>
+<rect x="240.134" y="88.73" width="28.059" height="22.271" fill="url(#rejectHatch)" stroke="#a44526" stroke-width=".35" />
+<rect x="356.459" y="88.73" width="28.059" height="22.271" fill="url(#rejectHatch)" stroke="#a44526" stroke-width=".35" />
+<rect x="328.259" y="88.73" width="28.2" height="22.271" fill="none" stroke="#a44526" stroke-width=".35" stroke-dasharray="1.5 .9"/>
+<rect x="185.05" y="98.534" width="28.2" height="12.466" fill="#c5e2df" stroke="#166969" stroke-width=".35" />
+<rect x="220.3" y="98.534" width="28.2" height="12.466" fill="none" stroke="#166969" stroke-width=".35" stroke-dasharray="1.5 .9"/>
+<rect x="247.325" y="98.534" width="28.2" height="12.466" fill="#c5e2df" stroke="#166969" stroke-width=".35" />
+<text x="199.15" y="104.826" fill="#166969" font-size="3.9" font-weight="700" text-anchor="middle">1</text>
+<text x="261.425" y="104.826" fill="#166969" font-size="3.9" font-weight="700" text-anchor="middle">2</text>
+<text x="248.735" y="86.53" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">South W9</text>
+<text x="369.76" y="86.53" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">North W9</text>
+<line x1="229.841" y1="111" x2="229.841" y2="115" stroke="#536268" stroke-width="0.3" />
+<text x="229.841" y="119" fill="#536268" font-size="2.7" font-weight="400" text-anchor="middle">2453</text>
+<line x1="238.959" y1="111" x2="238.959" y2="115" stroke="#536268" stroke-width="0.3" />
+<text x="238.959" y="119" fill="#536268" font-size="2.7" font-weight="400" text-anchor="middle">2647</text>
+<line x1="283.891" y1="111" x2="283.891" y2="115" stroke="#536268" stroke-width="0.3" />
+<text x="283.891" y="119" fill="#536268" font-size="2.7" font-weight="400" text-anchor="middle">3603</text>
+<line x1="293.009" y1="111" x2="293.009" y2="115" stroke="#536268" stroke-width="0.3" />
+<text x="293.009" y="119" fill="#536268" font-size="2.7" font-weight="400" text-anchor="middle">3797</text>
+<text x="185.05" y="119" fill="#536268" font-size="2.7" font-weight="400" text-anchor="start">FFL 0</text>
+<text x="387.15" y="119" fill="#536268" font-size="2.7" font-weight="400" text-anchor="end">Y north →</text>
+<text x="170" y="126.5" fill="#536268" font-size="3.05" font-weight="400" text-anchor="start">Washer 598 W × 600 closed D × 848 H. Rest and transit outlines show the bare body.</text>
+<text x="170" y="130.9" fill="#536268" font-size="3.05" font-weight="400" text-anchor="start">W9 outline Z1515 is the conservative native base/spigot envelope. Raised support is unbound.</text>
+<text x="170" y="135.3" fill="#536268" font-size="3.05" font-weight="400" text-anchor="start">A handled check requires support surfaces, actual transport gear, captive connections</text>
+<text x="170" y="139.7" fill="#536268" font-size="3.05" font-weight="400" text-anchor="start">and the threshold/head profile in a joined section.</text>
+<line x1="170" y1="144.5" x2="403" y2="144.5" stroke="#e5eae8" stroke-width="0.47" />
+<text x="170" y="155" fill="#20323a" font-size="4.35" font-weight="700" text-anchor="start">Plan checks and operating states</text>
+<circle cx="174" cy="164" r="3.2" fill="white" stroke="#166969" stroke-width=".45"/>
+<text x="174" y="165.05" fill="#166969" font-size="3" font-weight="700" text-anchor="middle">a</text>
+<text x="181" y="164.3" fill="#166969" font-size="3.28" font-weight="700" text-anchor="start">Utility arch</text>
+<text x="181" y="168.5" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">Raw X10250–11150; finished X10277–11123. Centred body clears each jamb by 124.</text>
+<text x="181" y="172.4" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">This passage control uses the current layout without the unadopted south W9 trial.</text>
+<circle cx="174" cy="179.6" r="3.2" fill="white" stroke="#9d6b32" stroke-width=".45"/>
+<text x="174" y="180.65" fill="#9d6b32" font-size="3" font-weight="700" text-anchor="middle">b</text>
+<text x="181" y="179.9" fill="#9d6b32" font-size="3.28" font-weight="700" text-anchor="start">Protected Plant approach</text>
+<text x="181" y="184.1" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">Reference leaf and swing clear the washer. The Plant approach is blocked during</text>
+<text x="181" y="188" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">transfer and clear again at the proposed east rest. Transfer controls remain open.</text>
+<circle cx="174" cy="195.2" r="3.2" fill="white" stroke="#a44526" stroke-width=".45"/>
+<text x="174" y="196.25" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">c</text>
+<text x="181" y="195.5" fill="#a44526" font-size="3.28" font-weight="700" text-anchor="start">South W9 and stationary strips</text>
+<text x="181" y="199.7" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">The base starts 25 north of the finished face. Every upright floor-level yaw is blocked.</text>
+<text x="181" y="203.6" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">Both 956-deep strips (880 west, 447.5 east) fail to hold the complete 1006 × 597 base.</text>
+<text x="181" y="207.5" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">West-aligned turned base also occupies the masonry and fully open leaf.</text>
+<circle cx="174" cy="214.3" r="3.2" fill="white" stroke="#a44526" stroke-width=".45"/>
+<text x="174" y="215.35" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">d</text>
+<text x="181" y="214.6" fill="#a44526" font-size="3.28" font-weight="700" text-anchor="start">North W9 clashes at X10400/Y5147</text>
+<text x="181" y="218.8" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">Base overlap: buffer station 375 × 503; hydraulic controls 510.5 × 263.5.</text>
+<text x="181" y="222.7" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">South service field overlap: cylinder work 745 × 178; buffer station 375 × 147.</text>
+<circle cx="174" cy="229.9" r="3.2" fill="white" stroke="#a44526" stroke-width=".45"/>
+<text x="174" y="230.95" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">e</text>
+<text x="181" y="230.2" fill="#a44526" font-size="3.28" font-weight="700" text-anchor="start">Service host remains unassigned</text>
+<text x="181" y="234.4" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">Native Ø200 ports shown: S supply, E extract, I outdoor intake, X exhaust.</text>
+<text x="181" y="238.3" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">Front access clashes. Actual duct and condensate endpoints and isolation are unbound.</text>
+<text x="170" y="246" fill="#166969" font-size="3.18" font-weight="700" text-anchor="start">1   Existing rest X10375/Y1800</text>
+<text x="274" y="246" fill="#166969" font-size="3.18" font-weight="700" text-anchor="start">2   Bare east rest X11220.25/Y3125</text>
+<text x="170" y="252" fill="#536268" font-size="3.06" font-weight="400" text-anchor="start">East rest reserves 51.25 mm each side to east wall and Plant approach. Bare plan only.</text>
+<text x="16" y="271" fill="#20323a" font-size="3.3" font-weight="700" text-anchor="start">Source identities at occupied baseline fa75345a5be86c81d6322dc514ba5f60d2b7e358</text>
+<text x="16" y="277" fill="#536268" font-size="3.08" font-weight="400" text-anchor="start">HAD water-replan 089f0dac  ·  MAT whole-house-service-baseline 049161eb  ·  IAS utility-first-release be84a646</text>
+<text x="16" y="283" fill="#536268" font-size="3.08" font-weight="400" text-anchor="start">HAD current-house-services a6bd1664  ·  MAT balanced-service-architecture 152b5d97  ·  MAT plant-room-rewind 0d696e6e</text>
+<text x="16" y="289" fill="#536268" font-size="3.08" font-weight="400" text-anchor="start">MAT w9-network-development 9033863c</text>
+<text x="403" y="289" fill="#536268" font-size="3.08" font-weight="400" text-anchor="end">Pre-site comparison  /  paired sheet</text>
+</svg>
