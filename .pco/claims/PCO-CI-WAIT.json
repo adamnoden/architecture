@@ -1,40 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-WAIT",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "021af0b1-409e-46ac-8007-bfa2c0f78b2b",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "4049670c-1e82-42dd-af9b-878ae115689d",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick PCO-CI-WAIT directed recovery"
+    "label": "Wick PCO-CI-WAIT measured serial closeout 20261213"
   },
-  "claimedAt": "2026-12-12T21:28:13.960Z",
-  "heartbeatAt": "2026-12-12T23:58:19.449Z",
-  "expiresAt": "2026-12-12T23:58:19.449Z",
+  "claimedAt": "2026-12-13T01:41:11.725Z",
+  "heartbeatAt": "2026-12-13T01:41:11.725Z",
+  "expiresAt": "2026-12-13T04:41:11.725Z",
   "checkpoint": {
-    "evidence": "PR 1773 head 383d4a3d, exact tree d7f255c4, base 510f812e; all 16 blobs verified; g2 branch preserved",
-    "next": "Await ordinary exact-head CI and independent verification; reconcile moved main; do not merge ahead of 1772"
+    "evidence": "Merged 1773 560ccabe; exact ordinary Pages 49043027380 success; one observed hosted STR span 1233.688→1151.992s and authored receipts equal. Current main 4940efd.",
+    "next": "Record bounded serial acceptance only and lifecycle result; exact pair of files, protected CI and merge; no concurrency or RH-C1 reuse"
   },
-  "branch": "work/wick-ci-wait-recovery-g3-20261212",
+  "branch": "work/wick-pco-ci-wait-closeout-20261213",
   "predecessor": {
-    "leaseId": "2d3400a3-0f52-44e1-95ac-ea2b91ee8116",
-    "generation": 2,
-    "branch": "work/zerg-ci-serial-20261212",
+    "leaseId": "021af0b1-409e-46ac-8007-bfa2c0f78b2b",
+    "generation": 3,
+    "branch": "work/wick-ci-wait-recovery-g3-20261212",
+    "pr": 1773,
     "checkpoint": {
-      "evidence": "Registered main510f812e after1758 and reviewed reader batch; original patcha39aa75c and independent7653734218; no optimisation active yet",
-      "next": "Apply exact serial patch, preserve receipts/failures, selectively replay bindings, independent STR review and one ordinary exact-head canary"
+      "evidence": "PR 1773 head 383d4a3d, exact tree d7f255c4, base 510f812e; all 16 blobs verified; g2 branch preserved",
+      "next": "Await ordinary exact-head CI and independent verification; reconcile moved main; do not merge ahead of 1772"
     }
   },
   "recoverySource": {
-    "leaseId": "2d3400a3-0f52-44e1-95ac-ea2b91ee8116",
-    "generation": 2,
-    "branch": "work/zerg-ci-serial-20261212",
+    "leaseId": "021af0b1-409e-46ac-8007-bfa2c0f78b2b",
+    "generation": 3,
+    "branch": "work/wick-ci-wait-recovery-g3-20261212",
+    "pr": 1773,
     "checkpoint": {
-      "evidence": "Registered main510f812e after1758 and reviewed reader batch; original patcha39aa75c and independent7653734218; no optimisation active yet",
-      "next": "Apply exact serial patch, preserve receipts/failures, selectively replay bindings, independent STR review and one ordinary exact-head canary"
+      "evidence": "PR 1773 head 383d4a3d, exact tree d7f255c4, base 510f812e; all 16 blobs verified; g2 branch preserved",
+      "next": "Await ordinary exact-head CI and independent verification; reconcile moved main; do not merge ahead of 1772"
     }
-  },
-  "pr": 1773,
-  "releasedAt": "2026-12-12T23:58:19.449Z",
-  "releaseReason": "completed"
+  }
 }
