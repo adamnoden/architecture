@@ -717,12 +717,15 @@ if __name__ == '__main__':
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     result = produce()
+    # Preserve the byte-bound floor receipt consumed by the Study assembly.
+    damp_break = result.pop('courtDampBreak')
     outputs = {HERE / f'{STEM}.results.json': json.dumps(result, indent=2, ensure_ascii=False) + '\n',
+               HERE / 'court-wall-damp-break.results.json': json.dumps(damp_break, indent=2, ensure_ascii=False) + '\n',
                HERE / f'{STEM}.svg': figure(result),
                HERE / 'subfloor-vent-mouth.svg': mouth_figure(result),
                HERE / 'subfloor-vent-crossing.svg': path_figure(result),
                HERE / 'court-wall-tray.svg': tray_figure(result['courtWallTray']),
-               HERE / 'court-wall-damp-break.svg': damp_break_plate(result['courtDampBreak']),
+               HERE / 'court-wall-damp-break.svg': damp_break_plate(damp_break),
                HERE / 'ground-core-paths.svg': paths_figure(result['directShaftCorePaths'])}
     for path, contents in outputs.items():
         if args.check:
