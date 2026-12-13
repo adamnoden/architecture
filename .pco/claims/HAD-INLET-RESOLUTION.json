@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 96,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "de1300bb-feb4-4068-87a0-3ca391f34954",
   "holder": {
     "kind": "codex",
     "label": "Codex GZR-04 Plant support"
   },
   "claimedAt": "2026-12-13T10:20:58.252Z",
-  "heartbeatAt": "2026-12-13T10:28:58.311Z",
-  "expiresAt": "2026-12-13T13:28:58.311Z",
+  "heartbeatAt": "2026-12-13T12:36:31.000Z",
+  "expiresAt": "2026-12-13T12:36:31.000Z",
   "checkpoint": {
     "evidence": "PR #1785 exact head e47d92d1; independent 20/20 focused tests and release run 49098393192",
     "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
@@ -36,5 +36,7 @@
       "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
     }
   },
-  "pr": 1785
+  "pr": 1785,
+  "releasedAt": "2026-12-13T12:36:31.000Z",
+  "releaseReason": "handoff"
 }
