@@ -1,0 +1,48 @@
+{
+  "schema": "rwt-east-ground-warning-observation/1",
+  "id": "raised-observed-overfall",
+  "comparisonRef": "588cec0890e4d8f3651320a9518bf99d009ac47e",
+  "datum": "occupied-HAD-ground-FFL-Z0",
+  "observer": {
+    "feet": [16935, 7725, 0],
+    "bodyRadius": 300,
+    "bodyHeight": 1800,
+    "eyeHeight": 1500,
+    "eyePlanTolerance": 25,
+    "eyeHeightTolerance": 50
+  },
+  "approachAfterReleaseStation": [[13100, 7775, 0], [15775, 7775, 0], [16500, 7775, 0], [16935, 7725, 0]],
+  "landingPlan": [16200, 7325, 1200, 2075],
+  "landingBottomZ": -180,
+  "landingTopZ": 0,
+  "guard": {
+    "planeY": 7325,
+    "extentX": [16200, 17400],
+    "thickness": 20,
+    "toeZ": [0, 100],
+    "topRailZ": [1075, 1125],
+    "barZ": [100, 1075],
+    "barWidth": 16,
+    "barCentresX": [16215, 16305, 16395, 16485, 16575, 16665, 16755, 16840, 16946, 17025, 17115, 17205, 17295, 17385],
+    "sightSlotBarsX": [16840, 16946]
+  },
+  "tolerance": 5,
+  "declaredNormalWaterZ": -1600,
+  "normalWaterAllowance": 5,
+  "wetCorridor": [16000, 6100, -2100, 1400, 1600, 850],
+  "goodsLiftReservation": [16200, 9450, -1800, 3000, 1500, 4800],
+  "landingStructureReservations": [
+    ["west-beam", [16150, 5850, -180, 100, 3550, 100]],
+    ["east-beam", [17350, 5850, -180, 100, 3550, 100]],
+    ["south-west-pier", [16150, 5850, -2100, 100, 100, 1920]],
+    ["north-west-pier", [16150, 9300, -2100, 100, 100, 1920]],
+    ["south-east-pier", [17350, 5850, -2100, 100, 100, 1920]],
+    ["north-east-pier", [17350, 9300, -2100, 100, 100, 1920]]
+  ],
+  "channelWallReservations": [
+    ["south-retaining-wall", [14500, 6100, -1800, 2250, 25, 625]],
+    ["north-outer-wall", [14500, 7225, -1800, 2150, 25, 625]],
+    ["north-return-wall", [16625, 6725, -1800, 25, 525, 625]],
+    ["throat-north-wall", [16625, 6725, -1800, 125, 25, 625]]
+  ]
+}

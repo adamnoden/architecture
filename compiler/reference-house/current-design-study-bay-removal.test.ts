@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 import { prepareCurrentDesignCompile } from './current-design/compile.js'
 import { compileStudyBayTrial, readStudyBayTrialReferenceCase } from './current-design/assemblies/study-bay-trial.js'
 import { compileStudyBayRemoval, studyBayDPullComparison } from './study-bay-removal.js'
@@ -101,4 +103,12 @@ test('the native Study kit recomputes the removal screen and preserves independe
   const toeFailure = compileStudyBayRemoval({ ...baseline, bayTrial: unsupportedToes }, methodGitBlob)
   assert.ok(toeFailure.diagnostics.some(issue => issue.code === 'IAS_BAY_REMOVAL_TOE_DOMAIN_UNSUPPORTED'))
   assert.equal(toeFailure.withdrawal?.forwardBearingReserveMm, 0)
+})
+
+test('the saved Study plates reproduce from current engineering bindings', () => {
+  const generator = fileURLToPath(new URL(
+    '../../publication/specimens/drawing-offensive/detail/study-window-bay/study-bay-review-plates.mjs',
+    import.meta.url,
+  ))
+  execFileSync(process.execPath, ['--import', 'tsx', generator, '--check'])
 })

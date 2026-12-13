@@ -5,6 +5,7 @@ import { readCurrentCourtIntake } from '../../../project/rwt/studies/selected-wa
 import { sha256SemanticFingerprint } from '../../core/identity.js'
 import type { DrawingSceneV2 } from '../../publication-drawing-v2/model.js'
 import type { CurrentDesignResolution } from './resolve.js'
+import { bindEastGroundWarningSources, runEastGroundWarning } from './east-ground-warning.js'
 
 const receivingPath = 'project/rwt/studies/selected-receiving-interface.json'
 const sourcePath = 'project/rwt/studies/east-ground-outfall.mjs'
@@ -26,6 +27,7 @@ type ReceivingReference = EastGroundReceivingReference & {
 }
 type NativeSchedule = ReturnType<typeof eastGroundReceiving> & {
   readonly rim: number
+  readonly basin: readonly [number, number, number, number]
   readonly low: Pair
   readonly high: Pair
 }
@@ -33,6 +35,7 @@ export interface EastGroundContainmentSettings {
   readonly nonSpillCrestZMm: Readonly<Record<string, number | null>>
   /** Authored comparison allowance only; no qualification is implied. */
   readonly additionalAllowanceMm: number | null
+  readonly warning?: unknown
 }
 
 function defaultContainment(receiving: ReceivingReference, nativeRimMm: number): EastGroundContainmentSettings {
@@ -43,9 +46,10 @@ function defaultContainment(receiving: ReceivingReference, nativeRimMm: number):
 }
 
 function admitContainment(input: unknown, receiving: ReceivingReference): EastGroundContainmentSettings {
-  if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).length !== 2 ||
+  const allowedKeys = ['nonSpillCrestZMm', 'additionalAllowanceMm', 'warning']
+  if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).some(key => !allowedKeys.includes(key)) ||
       !Object.hasOwn(input, 'nonSpillCrestZMm') || !Object.hasOwn(input, 'additionalAllowanceMm')) {
-    throw new Error('Expected only source-keyed non-spill crests and a declared comparison allowance')
+    throw new Error('Expected only source-keyed non-spill crests, a declared comparison allowance and optional warning settings')
   }
   const value = input as EastGroundContainmentSettings
   const ids = receiving.east.directedSpillBoundary.nonSpillBoundaries.map(row => row.id).sort()
@@ -118,7 +122,7 @@ function readReference(resolved: CurrentDesignResolution) {
   const nativeRimMm = (eastGroundReceiving(receiving, assignedFlowsLps, maximumLevelMm) as NativeSchedule).rim
   if (!Number.isFinite(nativeRimMm)) throw new Error('The native receiving comparison has no authored rim')
   return {
-    planDigest: binding.applicability.planDigest, bindingDigest: binding.digest, receiving,
+    planDigest: binding.applicability.planDigest, bindingDigest: binding.digest, receiving, identities: binding.identities,
     inputs: { [receivingPath]: receivingBlob, [intake.path]: intake.blob },
     method: { id: 'RWT-06-EAST-GROUND-OUTFALL', sourcePath, gitBlob, entryPoints: ['eastGroundReceiving', 'lane'] },
     assignedFlowsLps, maximumLevelMm, nativeRimMm,
@@ -137,6 +141,11 @@ export function readEastGroundReceivingCase(resolved: CurrentDesignResolution) {
       containment: defaultContainment(reference.receiving, reference.nativeRimMm),
     },
   }
+}
+
+export function readEastGroundWarningSource(resolved: CurrentDesignResolution) {
+  const { inputs, sourceDigest } = bindEastGroundWarningSources(readReference(resolved))
+  return { inputs, sourceDigest }
 }
 
 export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, input: unknown) {
@@ -158,10 +167,16 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
   }
 
   const schedule = eastGroundReceiving(reference.receiving, reference.assignedFlowsLps, trial.farEndWaterLevelMm) as NativeSchedule
-  const containment = containmentComparison(reference.receiving, schedule, Object.hasOwn(input, 'containment')
-    ? admitContainment(trial.containment, reference.receiving) : defaultContainment(reference.receiving, reference.nativeRimMm))
+  const admittedContainment = Object.hasOwn(input, 'containment')
+    ? admitContainment(trial.containment, reference.receiving) : defaultContainment(reference.receiving, reference.nativeRimMm)
+  const { warning: warningSettings, ...rimSettings } = admittedContainment
+  const containment = containmentComparison(reference.receiving, schedule, rimSettings)
+  const warning = Object.hasOwn(admittedContainment, 'warning')
+    ? runEastGroundWarning(warningSettings, schedule, reference) : undefined
+  // A separate warning boundary does not change the native rim calculation.
+  const nativeCase = warning ? { ...trial, containment: rimSettings } : trial
   const source = { planDigest: reference.planDigest, bindingDigest: reference.bindingDigest,
-    caseDigest: sha256SemanticFingerprint(trial), inputs: reference.inputs }
+    caseDigest: sha256SemanticFingerprint(nativeCase), inputs: reference.inputs }
   const scaleDenominator = 25
   const top = Math.max(schedule.crest, containment.firstEscape.declaredFaultWaterZMm,
     ...containment.boundaries.flatMap(row => row.crestZMm === null ? [] : [row.crestZMm]))
@@ -259,7 +274,7 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
       ? 'withheld' as const : 'within-declared-comparison' as const
   return { schema: 'rwt-east-ground-receiving-result/1' as const,
     status: hydraulicStatus, hydraulicStatus, comparisonStatus, wholeRouteAdmission: 'withheld' as const,
-    source, method: reference.method, schedule, containment, drawing, planDrawing,
+    source, method: reference.method, schedule, containment, drawing, planDrawing, ...(warning ? { warning } : {}),
     diagnostics: [{ portId, code: 'SITE_AND_INSTALLED_ADMISSION_OUTSIDE_SCOPE',
       message: 'Bounded subcritical level comparison. Survey, spill direction, actual losses and installed admission remain open.' },
       { portId, code: 'DIRECTED_SPILL_ADMISSION_WITHHELD',
@@ -268,6 +283,7 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
         message: 'The nominated spill edge and fault-water demand do not establish the first harmful fabric or threshold level.' },
       { portId, code: 'WHOLE_ROUTE_AND_NORTH_BOUNDARY_UNCOMPUTED',
         message: 'This local east comparison does not compute the north boundary, roof-to-court connection, divider/channel retaining sides, or their continuous wet joins. Full-route admission is withheld.' },
+      ...(warning?.diagnostics ?? []),
       ...containment.boundaries.filter(row => row.status !== 'within-declared-geometry-comparison').map(row => ({
         portId: row.id, code: row.status !== 'rejected-non-spill-boundary' ? 'NON_SPILL_BOUNDARY_INPUT_UNKNOWN'
           : row.crestZMm! <= row.faultWaterZMm ? 'NON_SPILL_BOUNDARY_AT_OR_BELOW_FAULT_WATER' : 'DECLARED_NON_SPILL_ALLOWANCE_INSUFFICIENT',
