@@ -1,46 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 11,
-  "state": "released",
-  "leaseId": "02dd9e04-dc5d-43e3-80a8-88b462ea9afd",
+  "generation": 12,
+  "state": "claimed",
+  "leaseId": "ad2ff9b2-d018-4285-a6ba-29cc42cf6ae5",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg Water drainage 20261212"
+    "label": "zerg-rwt-warning-20261213"
   },
-  "claimedAt": "2026-12-12T13:52:55.927Z",
-  "heartbeatAt": "2026-12-12T16:23:20.719Z",
-  "expiresAt": "2026-12-12T16:23:20.719Z",
-  "branch": "work/zerg-rwt-catch-end-20261212",
-  "note": "Directed pre-site native shortened catch-pipe and independent drop study. No change to shared compilation or selected geometry.",
+  "claimedAt": "2026-12-13T10:22:46.031Z",
+  "heartbeatAt": "2026-12-13T10:22:46.031Z",
+  "expiresAt": "2026-12-13T11:07:46.031Z",
+  "branch": "work/zerg-rwt-warning-20261213",
+  "note": "Owner-directed 07; successors to #1762 and 588cec08; bounded warning replay on current main",
   "predecessor": {
-    "leaseId": "bfae85a1-7a85-4604-96e8-63d284ca0fe9",
-    "generation": 10,
-    "branch": "work/wick-rwt-ground-join-evidence-20261212",
-    "pr": 1754,
+    "leaseId": "02dd9e04-dc5d-43e3-80a8-88b462ea9afd",
+    "generation": 11,
+    "branch": "work/zerg-rwt-catch-end-20261212",
+    "pr": 1762,
     "checkpoint": {
-      "evidence": "Draft #1754 exact afd1bf03f007256fdf75727b6551144470e488bf/tree bcb2b585157274236acb1d696fa4d40d0d94ae88 on base 7f4584953e5f66230e229b050cd1b1e4b67acc52; only RWT existing source note and exact archived Y6900 SVG; four native input algebra intersections verified.",
-      "next": "Observe natural exact-head Validate; hold draft and reaffirm normal preflight until separate direction.",
-      "blocker": "No receiving-detail selection, installed geometry, actual first harm, warning performance, lifecycle or public plate admission."
+      "evidence": "Draft #1762 head af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Native 231/231 and all seven exact hosted jobs passed on old base, run 48983063196. Separate unadmitted emergency child 588cec0890e4d8f3651320a9518bf99d009ac47e, native RWT 232/232, issue #1674 comment 7654696578.",
+      "next": "Keep both branches. Successor reconciles advanced main, obtains fresh ownership and requires exact-head checks/preflight before integration.",
+      "blocker": "Distinct site continuation, actual earliest wet harm, fitting support and physical clearing remain open. No lifecycle completion."
     }
   },
   "recoverySource": {
-    "leaseId": "bfae85a1-7a85-4604-96e8-63d284ca0fe9",
-    "generation": 10,
-    "branch": "work/wick-rwt-ground-join-evidence-20261212",
-    "pr": 1754,
+    "leaseId": "02dd9e04-dc5d-43e3-80a8-88b462ea9afd",
+    "generation": 11,
+    "branch": "work/zerg-rwt-catch-end-20261212",
+    "pr": 1762,
     "checkpoint": {
-      "evidence": "Draft #1754 exact afd1bf03f007256fdf75727b6551144470e488bf/tree bcb2b585157274236acb1d696fa4d40d0d94ae88 on base 7f4584953e5f66230e229b050cd1b1e4b67acc52; only RWT existing source note and exact archived Y6900 SVG; four native input algebra intersections verified.",
-      "next": "Observe natural exact-head Validate; hold draft and reaffirm normal preflight until separate direction.",
-      "blocker": "No receiving-detail selection, installed geometry, actual first harm, warning performance, lifecycle or public plate admission."
+      "evidence": "Draft #1762 head af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Native 231/231 and all seven exact hosted jobs passed on old base, run 48983063196. Separate unadmitted emergency child 588cec0890e4d8f3651320a9518bf99d009ac47e, native RWT 232/232, issue #1674 comment 7654696578.",
+      "next": "Keep both branches. Successor reconciles advanced main, obtains fresh ownership and requires exact-head checks/preflight before integration.",
+      "blocker": "Distinct site continuation, actual earliest wet harm, fitting support and physical clearing remain open. No lifecycle completion."
     }
-  },
-  "pr": 1762,
-  "checkpoint": {
-    "evidence": "Draft #1762 head af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Native 231/231 and all seven exact hosted jobs passed on old base, run 48983063196. Separate unadmitted emergency child 588cec0890e4d8f3651320a9518bf99d009ac47e, native RWT 232/232, issue #1674 comment 7654696578.",
-    "next": "Keep both branches. Successor reconciles advanced main, obtains fresh ownership and requires exact-head checks/preflight before integration.",
-    "blocker": "Distinct site continuation, actual earliest wet harm, fitting support and physical clearing remain open. No lifecycle completion."
-  },
-  "releasedAt": "2026-12-12T16:23:20.719Z",
-  "releaseReason": "handoff"
+  }
 }
