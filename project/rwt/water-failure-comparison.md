@@ -356,7 +356,9 @@ transfer losses, and actual terminal rating unassessed.
 
 Reproduce the comparison through the existing engineering-document compiler.
 The emitter applies the chosen warning input to the checked-in receiving
-document. Run `baseline`, `archived`, `flush`, `raised-stage`, `low-stage`
+document at `stages.eastGroundReceiving.containment.warning`. This opt-in
+case must carry the exact warning source identity. Run `baseline`, `archived`,
+`flush`, `raised-stage`, `low-stage`
 or `submerged` through the same command. Extract `warningPlanDrawing` and
 `warningSectionDrawing` from `engineering.eastGroundReceiving.warning` and
 render each with `renderDrawingSceneV2Svg`. The drawings and diagnostics

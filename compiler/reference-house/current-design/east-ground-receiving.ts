@@ -5,7 +5,7 @@ import { readCurrentCourtIntake } from '../../../project/rwt/studies/selected-wa
 import { sha256SemanticFingerprint } from '../../core/identity.js'
 import type { DrawingSceneV2 } from '../../publication-drawing-v2/model.js'
 import type { CurrentDesignResolution } from './resolve.js'
-import { runEastGroundWarning } from './east-ground-warning.js'
+import { bindEastGroundWarningSources, runEastGroundWarning } from './east-ground-warning.js'
 
 const receivingPath = 'project/rwt/studies/selected-receiving-interface.json'
 const sourcePath = 'project/rwt/studies/east-ground-outfall.mjs'
@@ -35,6 +35,7 @@ export interface EastGroundContainmentSettings {
   readonly nonSpillCrestZMm: Readonly<Record<string, number | null>>
   /** Authored comparison allowance only; no qualification is implied. */
   readonly additionalAllowanceMm: number | null
+  readonly warning?: unknown
 }
 
 function defaultContainment(receiving: ReceivingReference, nativeRimMm: number): EastGroundContainmentSettings {
@@ -45,9 +46,10 @@ function defaultContainment(receiving: ReceivingReference, nativeRimMm: number):
 }
 
 function admitContainment(input: unknown, receiving: ReceivingReference): EastGroundContainmentSettings {
-  if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).length !== 2 ||
+  const allowedKeys = ['nonSpillCrestZMm', 'additionalAllowanceMm', 'warning']
+  if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).some(key => !allowedKeys.includes(key)) ||
       !Object.hasOwn(input, 'nonSpillCrestZMm') || !Object.hasOwn(input, 'additionalAllowanceMm')) {
-    throw new Error('Expected only source-keyed non-spill crests and a declared comparison allowance')
+    throw new Error('Expected only source-keyed non-spill crests, a declared comparison allowance and optional warning settings')
   }
   const value = input as EastGroundContainmentSettings
   const ids = receiving.east.directedSpillBoundary.nonSpillBoundaries.map(row => row.id).sort()
@@ -141,14 +143,19 @@ export function readEastGroundReceivingCase(resolved: CurrentDesignResolution) {
   }
 }
 
+export function readEastGroundWarningSource(resolved: CurrentDesignResolution) {
+  const { inputs, sourceDigest } = bindEastGroundWarningSources(readReference(resolved))
+  return { inputs, sourceDigest }
+}
+
 export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, input: unknown) {
   const reference = readReference(resolved)
   const keys = ['schema', 'planDigest', 'bindingDigest', 'portId', 'farEndWaterLevelMm']
   if (!input || typeof input !== 'object' || Array.isArray(input) ||
-      Object.keys(input).some(key => ![...keys, 'containment', 'warning'].includes(key)) || keys.some(key => !Object.hasOwn(input, key))) {
+      Object.keys(input).some(key => ![...keys, 'containment'].includes(key)) || keys.some(key => !Object.hasOwn(input, key))) {
     throw new Error('Expected a versioned east ground receiving case with one explicit level')
   }
-  const trial = input as ReturnType<typeof readEastGroundReceivingCase>['receiving'] & { warning?: unknown }
+  const trial = input as ReturnType<typeof readEastGroundReceivingCase>['receiving']
   if (trial.schema !== 'rwt-east-ground-receiving-case/1' || trial.portId !== portId) {
     throw new Error('East ground receiving supports only the bound far-end water level')
   }
@@ -160,12 +167,16 @@ export function runEastGroundReceivingCase(resolved: CurrentDesignResolution, in
   }
 
   const schedule = eastGroundReceiving(reference.receiving, reference.assignedFlowsLps, trial.farEndWaterLevelMm) as NativeSchedule
-  const containment = containmentComparison(reference.receiving, schedule, Object.hasOwn(input, 'containment')
-    ? admitContainment(trial.containment, reference.receiving) : defaultContainment(reference.receiving, reference.nativeRimMm))
-  const warning = Object.hasOwn(trial, 'warning')
-    ? runEastGroundWarning(trial.warning, schedule, reference) : undefined
+  const admittedContainment = Object.hasOwn(input, 'containment')
+    ? admitContainment(trial.containment, reference.receiving) : defaultContainment(reference.receiving, reference.nativeRimMm)
+  const { warning: warningSettings, ...rimSettings } = admittedContainment
+  const containment = containmentComparison(reference.receiving, schedule, rimSettings)
+  const warning = Object.hasOwn(admittedContainment, 'warning')
+    ? runEastGroundWarning(warningSettings, schedule, reference) : undefined
+  // A separate warning boundary does not change the native rim calculation.
+  const nativeCase = warning ? { ...trial, containment: rimSettings } : trial
   const source = { planDigest: reference.planDigest, bindingDigest: reference.bindingDigest,
-    caseDigest: sha256SemanticFingerprint(trial), inputs: reference.inputs }
+    caseDigest: sha256SemanticFingerprint(nativeCase), inputs: reference.inputs }
   const scaleDenominator = 25
   const top = Math.max(schedule.crest, containment.firstEscape.declaredFaultWaterZMm,
     ...containment.boundaries.flatMap(row => row.crestZMm === null ? [] : [row.crestZMm]))

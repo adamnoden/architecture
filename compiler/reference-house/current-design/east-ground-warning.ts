@@ -14,6 +14,8 @@ const paths = {
   observationMethod: 'project/rwt/studies/east-ground-warning-observation.mjs',
   hydraulicMethod: 'project/rwt/studies/east-ground-warning-hydraulics.mjs',
   drawingMethod: 'compiler/reference-house/current-design/east-ground-warning-drawing.ts',
+  warningAdapter: 'compiler/reference-house/current-design/east-ground-warning.ts',
+  receivingAdapter: 'compiler/reference-house/current-design/east-ground-receiving.ts',
 } as const
 
 const configurations = ['retained', 'archived-raised-break', 'flush-independent-break'] as const
@@ -46,19 +48,34 @@ interface Settings {
   readonly configuration: Configuration
   readonly chamberWaterZMm: number | null
   readonly downstreamWaterZMm: number | null
+  readonly sourceDigest: string
+}
+
+interface WarningReference {
+  readonly planDigest: string
+  readonly bindingDigest: string
+  readonly receiving: unknown
+  readonly assignedFlowsLps: readonly number[]
+  readonly identities: Readonly<Record<string, string>>
+  readonly inputs: Readonly<Record<string, string>>
+  readonly method: { sourcePath: string; gitBlob: string }
 }
 
 type Diagnostic = { portId: string; code: string; message: string }
 
 function admitSettings(input: unknown): Settings {
   if (input === null || typeof input !== 'object' || Array.isArray(input) ||
-      Object.keys(input).length !== 3 || !['configuration', 'chamberWaterZMm', 'downstreamWaterZMm'].every(key => Object.hasOwn(input, key))) {
-    throw new TypeError('East warning requires a configuration and two explicit nullable water levels')
+      Object.keys(input).length !== 4 ||
+      !['configuration', 'chamberWaterZMm', 'downstreamWaterZMm', 'sourceDigest'].every(key => Object.hasOwn(input, key))) {
+    throw new TypeError('East warning requires a configuration, two explicit nullable water levels and a source digest')
   }
   const value = input as Settings
   if (!configurations.includes(value.configuration) ||
       [value.chamberWaterZMm, value.downstreamWaterZMm].some(z => z !== null && !Number.isFinite(z))) {
     throw new TypeError('East warning requires a known configuration and finite water levels or explicit null')
+  }
+  if (typeof value.sourceDigest !== 'string' || !/^[a-f0-9]{64}$/.test(value.sourceDigest)) {
+    throw new TypeError('The east warning source digest must be a SHA-256 identity')
   }
   if (value.configuration === 'retained' && [value.chamberWaterZMm, value.downstreamWaterZMm].some(z => z !== null)) {
     throw new TypeError('The retained receiver has no authored warning chamber or separate terminal levels')
@@ -69,6 +86,20 @@ function admitSettings(input: unknown): Settings {
 function sourceBytes(path: string) {
   const bytes = readFileSync(new URL('../../../' + path, import.meta.url))
   return { bytes, blob: createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex') }
+}
+
+export function bindEastGroundWarningSources(reference: WarningReference) {
+  const binding = Object.fromEntries(Object.values(paths).map(path => [path, sourceBytes(path)]))
+  if (binding[paths.had].blob !== reference.identities[paths.had]) {
+    throw new Error('The east warning assessment differs from the bound current HAD source')
+  }
+  const inputs = {
+    ...reference.inputs,
+    [reference.method.sourcePath]: reference.method.gitBlob,
+    ...Object.fromEntries(Object.entries(binding).map(([path, value]) => [path, value.blob])),
+  }
+  const sourceDigest = sha256SemanticFingerprint({ planDigest: reference.planDigest, bindingDigest: reference.bindingDigest, inputs })
+  return { binding, inputs, sourceDigest }
 }
 
 function comparisonGeometry(source: WarningGeometry, schedule: Schedule, configuration: Configuration) {
@@ -127,20 +158,12 @@ const holdDiagnostics = [
   warningDiagnostic('EAST_WARNING_SIGNAL_UNQUALIFIED', 'A visible wet-flow signal before harm has not been qualified.'),
 ] as const
 
-export function runEastGroundWarning(
-  input: unknown, schedule: Schedule, reference: {
-    receiving: unknown
-    assignedFlowsLps: readonly number[]
-    identities: Readonly<Record<string, string>>
-    inputs: Readonly<Record<string, string>>
-    method: { sourcePath: string; gitBlob: string }
-  },
-) {
-  const { receiving, assignedFlowsLps, identities } = reference
+export function runEastGroundWarning(input: unknown, schedule: Schedule, reference: WarningReference) {
+  const { receiving, assignedFlowsLps } = reference
   const settings = admitSettings(input)
-  const binding = Object.fromEntries(Object.values(paths).map(path => [path, sourceBytes(path)]))
-  if (binding[paths.had].blob !== identities[paths.had]) {
-    throw new Error('The east warning assessment differs from the bound current HAD source')
+  const { binding, inputs, sourceDigest } = bindEastGroundWarningSources(reference)
+  if (settings.sourceDigest !== sourceDigest) {
+    throw new Error('Stale east ground warning source binding; explicitly read and review a refreshed case')
   }
   // The high endpoint has its own declared head cap, independent of native low-lane tailwater.
   const source = JSON.parse(binding[paths.geometry].bytes.toString('utf8')) as WarningGeometry
@@ -191,19 +214,14 @@ export function runEastGroundWarning(
     } : null,
     candidate, hydraulics, status, diagnosticCodes: diagnostics.map(row => row.code),
   })
-  const inputs = {
-    ...reference.inputs,
-    [reference.method.sourcePath]: reference.method.gitBlob,
-    ...Object.fromEntries(Object.entries(binding).map(([path, value]) => [path, value.blob])),
-  }
-  const caseDigest = sha256SemanticFingerprint({ inputs, settings, assignedFlowsLps, schedule })
+  const caseDigest = sha256SemanticFingerprint({ sourceDigest, settings, assignedFlowsLps, schedule })
   const bindDrawing = (drawing: DrawingSceneV2): DrawingSceneV2 => ({
     ...drawing, primitives: drawing.primitives.map(row => row.id === 'title'
       ? { ...row, metadata: { ...row.metadata, caseDigest } } : row),
   })
   return {
     schema: 'rwt-east-ground-warning-result/1' as const,
-    source: { datum: source.datum, archive: source.archive, inputs, caseDigest, applicability: 'occupied-source-comparison-only' as const },
+    source: { datum: source.datum, archive: source.archive, inputs, sourceDigest, caseDigest, applicability: 'occupied-source-comparison-only' as const },
     settings, status, diagnostics, hydraulics, observation, candidate, chamberRimReserveMm: rimReserveMm,
     warningPlanDrawing: bindDrawing(drawings.warningPlanDrawing),
     warningSectionDrawing: bindDrawing(drawings.warningSectionDrawing),

@@ -48,8 +48,6 @@ const additionalImplementationFiles = [
   'project/had/studies/store-discharge-release.mjs',
   'project/had/studies/store-exchange.mjs',
   'project/oas/studies/study-dry-seam.mjs',
-  'project/rwt/studies/east-ground-warning-hydraulics.mjs',
-  'project/rwt/studies/east-ground-warning-observation.mjs',
   'project/ias/studies/study-furniture-motion.py',
   'project/ias/studies/study-floor-handling.py',
   'project/ias/studies/study-structural-renewal.py',
@@ -139,8 +137,7 @@ function sourceBindings(resolved: CurrentDesignResolution): SourceBindings {
   const paths = [...implementationRoots.flatMap(implementationFiles), ...additionalImplementationFiles].sort()
   return {
     disciplines: Object.fromEntries(resolved.disciplineBindings.map(binding => [binding.id, binding.digest]).sort(([a], [b]) => a.localeCompare(b))),
-    authoredDefaults: Object.fromEntries(['project/ias/studies/crafted-study-handling-plan.json', studyLightingDefaultsPath, studyLightingComponentsPath,firstLightingLiningDefaultsPath, steelPrecastDefaultsPath,
-      'project/rwt/studies/east-ground-warning.json', 'project/rwt/studies/east-ground-warning-observation.json'].map(path => {
+    authoredDefaults: Object.fromEntries(['project/ias/studies/crafted-study-handling-plan.json', studyLightingDefaultsPath, studyLightingComponentsPath,firstLightingLiningDefaultsPath, steelPrecastDefaultsPath].map(path => {
       const bytes = readFileSync(new URL(path, repository))
       return [path, createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')]
     })),
@@ -263,7 +260,7 @@ function admitStages(value: unknown): EngineeringStages {
     ...(Object.hasOwn(value, 'houseVerticalProfile') ? { houseVerticalProfile: settings(value.houseVerticalProfile, [], 'house vertical profile') } : {}),
     ...(Object.hasOwn(value, 'serviceFloor') ? { serviceFloor: settings(value.serviceFloor, ['caseId', 'settings'], 'service floor') } : {}),
     ...(Object.hasOwn(value, 'roofPitch') ? { roofPitch: settings(value.roofPitch, ['pitchDeg'], 'roof pitch') } : {}),
-    ...(Object.hasOwn(value, 'eastGroundReceiving') ? { eastGroundReceiving: settings(value.eastGroundReceiving, ['farEndWaterLevelMm', 'containment', 'warning'], 'east ground receiving') } : {}),
+    ...(Object.hasOwn(value, 'eastGroundReceiving') ? { eastGroundReceiving: settings(value.eastGroundReceiving, ['farEndWaterLevelMm', 'containment'], 'east ground receiving') } : {}),
     ...(Object.hasOwn(value, 'northCollector') ? { northCollector: settings(value.northCollector, northFields, 'north collector') } : {}),
     ...(Object.hasOwn(value, 'rearFoulVent') ? { rearFoulVent: settings(value.rearFoulVent, foulFields, 'rear foul vent') } : {}),
     ...(Object.hasOwn(value, 'inletSillInsert') ? { inletSillInsert: settings(value.inletSillInsert, insertFields, 'inlet sill insert') } : {}),
@@ -382,13 +379,12 @@ export async function compileEngineeringDocument(input: unknown) {
     for (const row of manifest.filter(item => item.stage !== 'stairRoute')) row.applicability = { state: 'withheld-for-stage-change', controllingStage: 'stairRoute', reason }
   }
   if (stages.eastGroundReceiving) {
-    if (!['farEndWaterLevelMm', 'containment'].every(key => Object.hasOwn(stages.eastGroundReceiving!, key))) {
+    if (!exactKeys(stages.eastGroundReceiving, ['farEndWaterLevelMm', 'containment'])) {
       throw new TypeError('The saved east receiving stage requires its level and complete source-keyed containment comparison')
     }
     const request = await compile.readEastGroundReceivingCase()
     engineering.eastGroundReceiving = await compile.eastGroundReceiving({ ...request.receiving, ...stages.eastGroundReceiving })
-    recordResult('eastGroundReceiving', stages.eastGroundReceiving, engineering.eastGroundReceiving,
-      engineering.eastGroundReceiving.warning ? ['bindings.authoredDefaults'] : [])
+    recordResult('eastGroundReceiving', stages.eastGroundReceiving, engineering.eastGroundReceiving)
     coordinationDiagnostics.push(...engineering.eastGroundReceiving.diagnostics.map(row => ({ ...row,
       state: 'uncoordinated-comparisons' as const, stages: ['eastGroundReceiving'] })))
   }

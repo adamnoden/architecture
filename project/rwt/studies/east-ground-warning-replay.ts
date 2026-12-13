@@ -1,4 +1,6 @@
 import { readFileSync } from 'node:fs'
+import { readEastGroundWarningSource } from '../../../compiler/reference-house/current-design/east-ground-receiving.js'
+import { resolveCurrentDesign } from '../../../compiler/reference-house/current-design/resolve.js'
 
 const flush = {
   configuration: 'flush-independent-break', chamberWaterZMm: -1663, downstreamWaterZMm: -1800,
@@ -22,7 +24,8 @@ const document = JSON.parse(readFileSync(new URL('./failure-replay/existing.json
 const receiving = document.stages.eastGroundReceiving
 if (!receiving) throw new Error('Current design did not provide an east ground receiving stage')
 
+const { sourceDigest } = readEastGroundWarningSource(resolveCurrentDesign(document.design))
 const replay = { ...document, stages: { eastGroundReceiving: {
-  ...receiving, warning: cases[name as keyof typeof cases],
+  ...receiving, containment: { ...receiving.containment, warning: { ...cases[name as keyof typeof cases], sourceDigest } },
 } } }
 process.stdout.write(JSON.stringify(replay, null, 2) + '\n')
