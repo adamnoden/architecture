@@ -1,0 +1,20 @@
+diff --git a/project/control/nodes/structure.ts b/project/control/nodes/structure.ts
+index 890c501..e9821c7 100644
+--- a/project/control/nodes/structure.ts
++++ b/project/control/nodes/structure.ts
+@@ -2,6 +2,15 @@ import { defineNodes } from '../types.js'
+ 
+ /** Structural design proposition; competent engineering retains its existing owners. */
+ export const structureNodes = defineNodes([
++  {
++    id: 'STR-ROOF-BRACING-RESULT',
++    owners: ['STR', 'CCR'],
++    title: 'Make the roof-bracing result explicit and verify bounded reuse',
++    dependencies: ['CCR-STRUCTURE-INTEGRATION'],
++    lifecycle: 'planned',
++    agentDispatch: { mode: 'manual', reason: 'Owner-directed native proof maintenance (#1783). Acquire a normal lease after registration. Preserve every direct check and require independent numerical, provenance and failure parity before considering reuse.' },
++    closeoutEvidence: ['project/str/roof-bracing-result.md']
++  },
+   {
+     id: 'STR-00',
+     owners: ['STR'],

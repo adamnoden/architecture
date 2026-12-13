@@ -1,0 +1,285 @@
+diff --git a/project/ccr/studies/source-coverage.json b/project/ccr/studies/source-coverage.json
+index 848c262..d8feb6c 100644
+--- a/project/ccr/studies/source-coverage.json
++++ b/project/ccr/studies/source-coverage.json
+@@ -3822,7 +3822,7 @@
+     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
+     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
+     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
+-    "project/ccr/studies/working-house-comparison.json": "8e123eb5a96d320fdb4c16513dbc1b66d4c7ba61",
++    "project/ccr/studies/working-house-comparison.json": "61e53649319b3de38926e65f02285a6a0382dc84",
+     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
+     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
+     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
+diff --git a/project/ccr/studies/working-house-comparison.json b/project/ccr/studies/working-house-comparison.json
+index 8e123eb..61e5364 100644
+--- a/project/ccr/studies/working-house-comparison.json
++++ b/project/ccr/studies/working-house-comparison.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/had/studies/plant-exchange-operation/existing.document.json b/project/had/studies/plant-exchange-operation/existing.document.json
+index 3c1a8a1..023a181 100644
+--- a/project/had/studies/plant-exchange-operation/existing.document.json
++++ b/project/had/studies/plant-exchange-operation/existing.document.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/had/studies/plant-exchange-operation/failing.document.json b/project/had/studies/plant-exchange-operation/failing.document.json
+index 84d0361..bfbec37 100644
+--- a/project/had/studies/plant-exchange-operation/failing.document.json
++++ b/project/had/studies/plant-exchange-operation/failing.document.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/had/studies/plant-exchange-operation/manifest.json b/project/had/studies/plant-exchange-operation/manifest.json
+index 95dfab3..b86da38 100644
+--- a/project/had/studies/plant-exchange-operation/manifest.json
++++ b/project/had/studies/plant-exchange-operation/manifest.json
+@@ -6,13 +6,13 @@
+     "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
+   ],
+   "files": {
+-    "existing.document.json": "e36d29809931c34068cb70a6dbb929f9c9dde5de89784d45da08fa77254999a0",
++    "existing.document.json": "1b8abead08cfc2779e9d28361ef7dbb3e9eeb11c5143e8a0150ed99e480f638c",
+     "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+     "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+-    "failing.document.json": "e38d93e94b95c0f87b4ce08c69e9a7d90eab409cc10a7d667dbbc725f2f912f3",
++    "failing.document.json": "1d8de0fd2894fc669600c47a7d4e5e375a8cf3b1875ffdf50e686d84bbc51067",
+     "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+     "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+-    "wider.document.json": "305026773ae0748cbb9bb07812a1d0e19e02e5efb6ad6f958979c8e6564659b9",
++    "wider.document.json": "2ae1d100d3c582a07e53e3ceeaef21906fa20c557fad2d446865d5c917ee5072",
+     "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+     "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
+   },
+diff --git a/project/had/studies/plant-exchange-operation/wider.document.json b/project/had/studies/plant-exchange-operation/wider.document.json
+index 64fcb93..57d72af 100644
+--- a/project/had/studies/plant-exchange-operation/wider.document.json
++++ b/project/had/studies/plant-exchange-operation/wider.document.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/ias/studies/first-lighting-lining.results.json b/project/ias/studies/first-lighting-lining.results.json
+index c405d49..6bcfec8 100644
+--- a/project/ias/studies/first-lighting-lining.results.json
++++ b/project/ias/studies/first-lighting-lining.results.json
+@@ -2,7 +2,7 @@
+   "schema": "ias-first-lighting-lining-development/1",
+   "source": {
+     "savedDocument": "project/ccr/studies/working-house-comparison.json",
+-    "savedDocumentDigest": "d6ee6e428cb3b71f67b1cc0903a644eaa04d5734aea5ed230871bac6c2abf76e",
++    "savedDocumentDigest": "93b8bbbe923b3ae745f5c5580d0be3a39efd1c7d3e6fc1be105066eb77fd9ecc",
+     "currentLightingSource": {
+       "room": {
+         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
+diff --git a/project/ias/studies/first-lighting-whole-cut.results.json b/project/ias/studies/first-lighting-whole-cut.results.json
+index 8d7031c..814bf16 100644
+--- a/project/ias/studies/first-lighting-whole-cut.results.json
++++ b/project/ias/studies/first-lighting-whole-cut.results.json
+@@ -17843,7 +17843,7 @@
+   },
+   "source": {
+     "savedDocument": "project/ccr/studies/working-house-comparison.json",
+-    "savedDocumentDigest": "d6ee6e428cb3b71f67b1cc0903a644eaa04d5734aea5ed230871bac6c2abf76e",
++    "savedDocumentDigest": "93b8bbbe923b3ae745f5c5580d0be3a39efd1c7d3e6fc1be105066eb77fd9ecc",
+     "currentLightingSource": {
+       "room": {
+         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
+diff --git a/project/ias/studies/removable-study-bay/request.json b/project/ias/studies/removable-study-bay/request.json
+index 7ca62b0..2ff1149 100644
+--- a/project/ias/studies/removable-study-bay/request.json
++++ b/project/ias/studies/removable-study-bay/request.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/rwt/studies/failure-replay/existing.json b/project/rwt/studies/failure-replay/existing.json
+index 78008d7..7c3bce2 100644
+--- a/project/rwt/studies/failure-replay/existing.json
++++ b/project/rwt/studies/failure-replay/existing.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/rwt/studies/failure-replay/higher-rims.json b/project/rwt/studies/failure-replay/higher-rims.json
+index d6eea90..da9f9ee 100644
+--- a/project/rwt/studies/failure-replay/higher-rims.json
++++ b/project/rwt/studies/failure-replay/higher-rims.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/rwt/studies/failure-replay/low-rims.json b/project/rwt/studies/failure-replay/low-rims.json
+index a490507..a4160dd 100644
+--- a/project/rwt/studies/failure-replay/low-rims.json
++++ b/project/rwt/studies/failure-replay/low-rims.json
+@@ -1104,7 +1104,7 @@
+       "mat-roof-pitch-reference": "1cd9c573ec01bc81d20790c6718cf56e64b0d9f7d0f5dab4e31fb5a33dc498da",
+       "oas-window-replacement": "f0bccda5b2c897604dbeb3e7f2ab22fcb2c5747d5060bbc9208159c306c3ae8e",
+       "rwt-conditional-receiving": "3bbebcc6ef4455619710090e8d367452ce5e5af288df785ef3c7efb684bc8666",
+-      "str-conditional-interface": "fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd",
++      "str-conditional-interface": "8ea39aec9558f7a316514e69e01cbb87ca22b424f8f352c424451f9d67e7ca50",
+       "str-finite-joint-development": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+       "str-masonry-frame-comparison": "3e9ac3ff116b7eb0579ba6d9f740169dbed99b04d2053247203cdb9be062c4eb",
+       "str-steel-precast-comparison": "74675a695a0b0755dc0e66d37304a30f6dbb4a6fc9812d008110a6e3d760f48a",
+@@ -1296,7 +1296,7 @@
+       "compiler/reference-house/current-design/structural-ground-pockets.ts": "3db5096c451a481fe9dd4edf10d8a6ec3abde6c3",
+       "compiler/reference-house/current-design/structural-ground.ts": "533a741386a47a69e54a1881d4cdaf314f8ae72a",
+       "compiler/reference-house/current-design/structural-house-coupling.ts": "a2c0a9c1ed7b54d439a6f6dfa4dac785f1dbd0bb",
+-      "compiler/reference-house/current-design/structural-interfaces.ts": "0feb380fcd4be333f0a7f81adb0707a8d0a960d5",
++      "compiler/reference-house/current-design/structural-interfaces.ts": "548544bcc850254c7bd36b4d9ff5a4ee650c2abd",
+       "compiler/reference-house/current-design/structural-lower-masonry-settings.ts": "a6a915a71e663b15d9a9395d1e5a951298eaa823",
+       "compiler/reference-house/current-design/structural-lower-masonry.ts": "a8dfa746a8042264cf6958d34c53a3218a20dda8",
+       "compiler/reference-house/current-design/structural-masonry-frame.ts": "fb30b702b4db8dd377d114c74a73b2b42f9a933e",
+diff --git a/project/rwt/studies/failure-replay/proof-receipt.json b/project/rwt/studies/failure-replay/proof-receipt.json
+index 24f3e69..fdd9a4d 100644
+--- a/project/rwt/studies/failure-replay/proof-receipt.json
++++ b/project/rwt/studies/failure-replay/proof-receipt.json
+@@ -10,11 +10,11 @@
+     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
+     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
+     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
+-    "project/ccr/studies/source-coverage.json": "47385a87f8b563e2460cfccb3f1ce61da6e2bf5a"
++    "project/ccr/studies/source-coverage.json": "d8feb6ce0d9380040468010c37e009760fd3eb82"
+   },
+   "cases": {
+     "existing": {
+-      "documentSha256": "96b8ebf7f4959c91d6d4d42ddbc3b3be7e6d3afd7ac2b4c8467613b0771c1cc6",
++      "documentSha256": "6cc905bce8ff46d0e283c1f65ad71a6de42179b41842b581d4d7e05ec38bcb7f",
+       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
+       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
+       "comparisonStatus": "withheld",
+@@ -24,7 +24,7 @@
+       }
+     },
+     "higher-rims": {
+-      "documentSha256": "bf36c4be002ddf8e9f939a4c553757a1a563ed0633b9b943a57ac937bba1ec01",
++      "documentSha256": "e231a21acb18ea9c2e03a287626c205935cf5fdb0fb09d47b9c0bc9bffd8f29f",
+       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
+       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
+       "comparisonStatus": "within-declared-comparison",
+@@ -34,7 +34,7 @@
+       }
+     },
+     "low-rims": {
+-      "documentSha256": "5692cb8520d10915a1605df85981275798e3c9260c6136f5e13a11ea63c1a41c",
++      "documentSha256": "f89cd782344f4cc9819134116c0b67f0538a40a22a544236091485197532819a",
+       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
+       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
+       "comparisonStatus": "rejected",
+diff --git a/publication/specimens/drawing-offensive/detail/source-receipt.json b/publication/specimens/drawing-offensive/detail/source-receipt.json
+index 27f789f..8513be7 100644
+--- a/publication/specimens/drawing-offensive/detail/source-receipt.json
++++ b/publication/specimens/drawing-offensive/detail/source-receipt.json
+@@ -2,7 +2,7 @@
+   "baseline": "fd28d0c56b6627352e990ebddee0397fd8c913f3",
+   "source": "occupied SW200; not nominal book plan",
+   "inputs": {
+-    "project/ccr/studies/working-house-comparison.json": "75be4850a65b14f4113ed0a9bdb2e0c888855903f7db171a045c1bf36ad3929b",
++    "project/ccr/studies/working-house-comparison.json": "57096bb249c04ca9f68a8322c0751ea9b6ffeeb879f273cb260e00ace0363082",
+     "compiler/reference-house/current-design/assemblies/study-room-assembly.ts": "efe5e099c8c179c218e6228e51578e68c77037850130dde9a13bab4e1f1ae588",
+     "compiler/reference-house/current-design/assemblies/study-wall-transition.ts": "7588bf25adb563f125e952b5cae273e75d3aab8f5db0af89fc3fc829d4a70b67",
+     "project/ias/crafted-room-kit-result.md": "a0f78ab8f06db20e51b7448900ffbacfa46d93de80c3f858d85c1b762e8c3b6d",
