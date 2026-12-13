@@ -36,7 +36,7 @@ A centred opening confined to the existing upper timber face leaves only 25 mm a
 
 ## Replay and limits
 
-Run the [segment test](../../compiler/reference-house/current-design-study-lighting-segment.test.ts) against the saved house with the command below. An 11.5 mm effective straight-mouth comparison reduces the protected tip reserve from +1.00 to −0.25 mm. A 45 mm bend changes both local tangents while preserving the finished faces and socket axis. The existing whole-cut test retains the full-wall bend and core-only control. The new bounded check concerns the two ends at this occurrence. A positive straight mouth reserve establishes local geometric clearance alone. The packet establishes no whole-route renewal, de-energised physical handling, product fit, fire or electrical approval.
+Run the [segment test](../../compiler/reference-house/current-design-study-lighting-segment.test.ts) against the saved house with the command below. An 11.5 mm effective straight-mouth comparison reduces the protected tip reserve from +1.00 to −0.25 mm. Moving the hall turn 5 mm increases its straight axis to 125.5 mm and leaves the Study tangent, finished faces and retained socket fixed. The existing whole-cut test retains the full-wall bend and core-only control. The new bounded check concerns the two ends at this occurrence. A positive straight mouth reserve establishes local geometric clearance alone. The packet establishes no whole-route renewal, de-energised physical handling, product fit, fire or electrical approval.
 
 ```sh
 node --import tsx --test compiler/reference-house/current-design-study-lighting-segment.test.ts compiler/reference-house/current-design-first-lighting-whole-cut.test.ts
