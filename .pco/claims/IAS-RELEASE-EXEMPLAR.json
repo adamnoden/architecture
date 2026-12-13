@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-RELEASE-EXEMPLAR",
   "generation": 12,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick IAS window-bay comparison 20261213"
   },
   "claimedAt": "2026-12-13T04:42:02.846Z",
-  "heartbeatAt": "2026-12-13T04:43:20.838Z",
-  "expiresAt": "2026-12-13T07:43:20.838Z",
+  "heartbeatAt": "2026-12-13T06:12:58.279Z",
+  "expiresAt": "2026-12-13T06:12:58.279Z",
   "checkpoint": {
     "evidence": "Draft 1778 e008215f on f97c41e; exact two historical comparison files and prior 17/17 unchanged focused inputs",
     "next": "Await ordinary exact CI, review the bounded rejection, then native protected handoff; do not adopt a physical choice or complete registry node"
@@ -38,5 +38,7 @@
       "blocker": "Validate48989076356 final preflight150701007861 missing ancestor08c7a899. No physical release or positive keeper proof."
     }
   },
-  "pr": 1778
+  "pr": 1778,
+  "releasedAt": "2026-12-13T06:12:58.279Z",
+  "releaseReason": "handoff"
 }
