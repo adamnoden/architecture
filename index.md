@@ -23,7 +23,7 @@ import { withBase } from 'vitepress'
 
 <div class="home-actions">
 
-[Explore the house](docs/reference-house/) [Read the PDF](/ovids-house.pdf)
+[Explore the house](docs/reference-house/) [Read the Technical Edition](/ovids-house.pdf)
 
 </div>
 </div>

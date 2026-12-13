@@ -484,6 +484,18 @@ jobs:
           npm run publication:build
           npm run publication:build:primer
 
+      - name: Verify the isolated Print Edition target when changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if ! git diff --quiet "$BASE_SHA" HEAD -- publication/print-edition publication/print-edition.test.ts; then
+            npm run publication:build:print-edition
+            proof=publication/.proof/print-edition/ovids-house-print-edition.pdf
+            test "$(pdfinfo "$proof" | awk '/^Pages:/ {print $2}')" = 16
+            pdftotext -layout "$proof" - | grep -F 'The Reference House is an unbuilt design study.'
+            test ! -e publication/dist/ovids-house-print-edition.pdf
+          fi
+
       # Candidate bytes remain inspectable even when a later metadata or
       # rendered-content check rejects them. This is not an acceptance receipt.
       - name: Retain candidate publication PDFs for visual review

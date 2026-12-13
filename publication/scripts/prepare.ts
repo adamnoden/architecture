@@ -124,7 +124,7 @@ function normalizePreparedHeading(entry: PublicationEntry, markdown: string): st
   return markdown.replace(/^# .+$/m, `# ${entry.title}`)
 }
 
-function writeTitlePage(metadata: ReturnType<typeof editionMetadata>, editionLabel: 'Working Edition' | 'Primer' | typeof preSiteLabel): string {
+function writeTitlePage(metadata: ReturnType<typeof editionMetadata>, editionLabel: 'Technical Edition' | 'Primer' | typeof preSiteLabel): string {
   const path = 'publication-title.html'
   const compactContents = editionLabel === 'Primer'
     ? `<nav class="primer-contents" aria-label="Contents"><h2>Contents</h2><ol>${entries.map((entry) =>
@@ -165,7 +165,7 @@ if (currentAssets) {
 
 const metadata = editionMetadata()
 if (freshIdentity) metadata.revision = freshIdentity.sourceCommit
-const editionLabel = preSiteMode ? preSiteLabel : primerMode ? 'Primer' : 'Working Edition'
+const editionLabel = preSiteMode ? preSiteLabel : primerMode ? 'Primer' : 'Technical Edition'
 const titlePage = smokeMode ? null : writeTitlePage(metadata, editionLabel)
 const contentsPage = fullMode ? writeContentsTemplate() : null
 // Explicit source dependencies may live outside docs/ (for example the owner-house charter).
