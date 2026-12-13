@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "CCR-EDIT-JUNCTION",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8fb760bb-a9f5-490a-897e-e4e12641a30f",
   "holder": {
     "kind": "chatgpt",
     "label": "GZR-06 Edit Propagation Command"
   },
   "claimedAt": "2026-12-13T10:37:38.786Z",
-  "heartbeatAt": "2026-12-13T19:03:48.155Z",
-  "expiresAt": "2026-12-13T22:03:48.155Z",
+  "heartbeatAt": "2026-12-13T20:46:42.000Z",
+  "expiresAt": "2026-12-13T20:46:42.000Z",
   "checkpoint": {
     "evidence": "Predecessor #1787 merged at d0759cc8; exact e68c1de9 health passed. The freshest independent real Pages Chrome and roof CLI evidence is on #1672.",
     "next": "Compose d0759cc8 and verify exact hosted gate in the coordinated next slot, then merge and follow Pages."
   },
   "branch": "work/gzr06-edit-junction",
   "note": "Explicit bounded bootstrap; temporarily undispatchable from accepted main until registration.",
-  "pr": 1793
+  "pr": 1793,
+  "releasedAt": "2026-12-13T20:46:42.000Z",
+  "releaseReason": "completed"
 }
