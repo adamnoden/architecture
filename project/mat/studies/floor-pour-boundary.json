@@ -129,6 +129,32 @@
     },
     "role": "Two tapered limited-length metal tray wings outboard of the court door aprons. Outlets occupy formed perpendicular joints above the comparison mineral plinth. The high jamb return laps over the wing. Collection at its heel, the lower wet wall, court corners, masonry support and thermal behaviour remain open."
   },
+  "courtDampBreak": {
+    "slateBandLayers_mm": [
+      ["bedding", 10], ["masonry", 65], ["bedding", 10], ["slate", 5], ["bedding", 10],
+      ["slate", 5], ["bedding", 10], ["slate", 5], ["bedding", 10]
+    ],
+    "perpendComparison": {"ordinaryWidth_mm": 10, "formedWidth_mm": 20, "eccentricity_mm": 4},
+    "mortarBypassReplay": {"projectionFromOuterLeaf_mm": 50},
+    "replays": {
+      "baseline": {"slateBand": false, "spoutSetDown_mm": 0, "bandRise_mm": 0, "finishCanReachTip": false},
+      "candidate": {"slateBand": true, "spoutSetDown_mm": 0, "bandRise_mm": 0, "finishCanReachTip": false},
+      "adverse": {"slateBand": true, "spoutSetDown_mm": 4, "bandRise_mm": 5, "finishCanReachTip": true},
+      "layerSensitivity": {
+        "slateBand": true, "spoutSetDown_mm": 4, "bandRise_mm": 0, "finishCanReachTip": true,
+        "layerRise_mm": {"masonry": 2, "bedding": 1.5, "slate": 1}, "gaugeRise_mm": 0.5
+      },
+      "contact": {"slateBand": false, "spoutSetDown_mm": 4, "bandRise_mm": 4.5, "finishCanReachTip": false},
+      "tipContact": {"slateBand": false, "spoutSetDown_mm": 4, "bandRise_mm": 4, "finishCanReachTip": true},
+      "overlap": {"slateBand": false, "spoutSetDown_mm": 4, "bandRise_mm": 5, "finishCanReachTip": false}
+    },
+    "qualification": {
+      "claim": "Working geometry only. The normal outlet clearance is separate from capillary, water and structural admission.",
+      "slateAndBeds": "Declared comparison sizes, not product or workmanship tolerances. Qualify actual DPC-use slate, thickness, fully supporting bedding, strength, seating, movement, staggered transverse joints and ends. No thin slip or bed is credited as a proven single barrier.",
+      "waterAndBypasses": "Qualify spout and formed joint set-out through the outer leaf, removable access, splash, lower wall wetting, back-turn/ends, mortar and pointing/finish bridges, and masonry-to-floor continuity. The distinct low jamb/apron stays on its retained geometry.",
+      "repair": "Demonstrate clearing and inspection from the court through the exposed outlet and record the separately released joint if a nozzle must be replaced. Neither integral tray nor loaded slate band has a proven replacement without opening masonry."
+    }
+  },
   "binderEvidence": {
     "product": "Cemex Portland, Rugby works, CEM I 52.5 N",
     "dop": "018-02090",
