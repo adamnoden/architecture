@@ -138,7 +138,7 @@
 <text x="181" y="195.5" fill="#a44526" font-size="3.28" font-weight="700" text-anchor="start">South W9 and stationary strips</text>
 <text x="181" y="199.7" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">The base starts 25 north of the finished face. Every upright floor-level yaw is blocked.</text>
 <text x="181" y="203.6" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">Both 956-deep strips (880 west, 447.5 east) fail to hold the complete 1006 × 597 base.</text>
-<text x="181" y="207.5" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">West-aligned turned base also occupies the masonry and fully open leaf.</text>
+<text x="181" y="207.5" fill="#20323a" font-size="2.92" font-weight="400" text-anchor="start">The archived west trial’s front field overlaps the pier and parked leaf.</text>
 <circle cx="174" cy="214.3" r="3.2" fill="white" stroke="#a44526" stroke-width=".45"/>
 <text x="174" y="215.35" fill="#a44526" font-size="3" font-weight="700" text-anchor="middle">d</text>
 <text x="181" y="214.6" fill="#a44526" font-size="3.28" font-weight="700" text-anchor="start">North W9 clashes at X10400/Y5147</text>
