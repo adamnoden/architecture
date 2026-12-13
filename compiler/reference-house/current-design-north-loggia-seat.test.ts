@@ -6,7 +6,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { test } from 'node:test'
 import { replayNorthLoggiaClosure } from '../../project/str/studies/north-loggia-seat-closure.js'
-import { replayNorthLoggiaUplift } from './current-design/north-loggia-seat.js'
+import { replayNorthLoggiaUplift } from './structural-north-loggia-seat.js'
 
 const studies = new URL('../../project/str/studies/', import.meta.url)
 const read = (name: string) => JSON.parse(readFileSync(new URL(name, studies), 'utf8'))

@@ -1,6 +1,6 @@
-import { signedSimpleBeamStatics } from './beam-statics-kernel.js'
-import type { EnvelopeArch } from './upper-envelope-core-kernel.js'
-import { ringRoofHeight, type RingRoofSource } from '../georgian/roof-surfaces.js'
+import { signedSimpleBeamStatics } from './current-design/beam-statics-kernel.js'
+import type { EnvelopeArch } from './current-design/upper-envelope-core-kernel.js'
+import { ringRoofHeight, type RingRoofSource } from './georgian/roof-surfaces.js'
 
 type Rect = readonly [number, number, number, number]
 type Box = readonly [number, number, number, number, number, number]

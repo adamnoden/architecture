@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { sha256SemanticFingerprint } from '../../../compiler/core/identity.js'
-import { checkNorthLoggiaSeat, replayNorthLoggiaUplift, type NorthLoggiaSource, type NorthLoggiaSeatChoice, type PortalEnd } from '../../../compiler/reference-house/current-design/north-loggia-seat.js'
+import { checkNorthLoggiaSeat, replayNorthLoggiaUplift, type NorthLoggiaSource, type NorthLoggiaSeatChoice, type PortalEnd } from '../../../compiler/reference-house/structural-north-loggia-seat.js'
 import type { EnvelopeArch } from '../../../compiler/reference-house/current-design/upper-envelope-core-kernel.js'
 import { readCurrentDesignResolution } from '../../../compiler/reference-house/current-design/resolve.js'
 import { readBoundOccupiedServices } from '../../../compiler/reference-house/current-design/occupied-services.js'
