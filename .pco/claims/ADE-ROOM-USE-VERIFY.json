@@ -9,11 +9,11 @@
     "label": "Wick ADE Study VERIFY recovery 20261212"
   },
   "claimedAt": "2026-12-12T21:29:26.696Z",
-  "heartbeatAt": "2026-12-12T21:29:26.696Z",
-  "expiresAt": "2026-12-13T00:29:26.696Z",
+  "heartbeatAt": "2026-12-13T00:11:06.645Z",
+  "expiresAt": "2026-12-13T01:26:06.645Z",
   "checkpoint": {
-    "evidence": "Preserved Work g2 predecessor; verifier 477848cb and independent closed, Chrome and rollback proof sealed",
-    "next": "Review exact closed composition independently; no public promotion before protected editor and Pages verification"
+    "evidence": "Closed 1774 c2e5bdc green exact before 560ccabe; new STR binding changes embedded Study basis despite disjoint file paths",
+    "next": "Independently re-pin closed Study and safe family-bath artifact proof to actual main; keep public flag false and no PR binding until authorized rollback operator proved"
   },
   "branch": "work/wick-study-verify-recovery-20261212",
   "predecessor": {
