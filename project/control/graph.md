@@ -374,6 +374,7 @@ flowchart LR
     n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>READY</b>"]
     n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>READY</b>"]
     n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>DONE</b>"]
+    n_CCR_EDIT_JUNCTION["CCR-EDIT-JUNCTION<br/>Verify hosted-opening edits through compilation and retained drafts<br/><b>DONE</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -904,6 +905,9 @@ flowchart LR
   n_ADE_BROWSER_EDITOR --> n_ADE_PUBLIC_DOOR
   n_ADE_BROWSER_EDITOR --> n_ADE_DOOR_WORKFLOW
   n_CCR_EDIT_CONTRACT --> n_ADE_DOOR_WORKFLOW
+  n_CCR_MUTATION_AUDIT --> n_CCR_EDIT_JUNCTION
+  n_ADE_DOOR_WORKFLOW --> n_CCR_EDIT_JUNCTION
+  n_ADE_PUBLIC_DOOR --> n_CCR_EDIT_JUNCTION
   n_DEL_BRIEF --> n_BCR_BAY_BRIEF
   n_HRS_BASELINE --> n_BCR_BAY_BRIEF
   n_BCR_PREFLIGHT --> n_BCR_BAY_BRIEF
@@ -1176,6 +1180,7 @@ flowchart LR
   class n_DEL_BRIEF done;
   class n_DEL_ISSUE_PROFILES done;
   class n_ADE_DOOR_WORKFLOW done;
+  class n_CCR_EDIT_JUNCTION done;
   class n_ADE_DELIVERY_AUDIT done;
   class n_BCR_BAY_BRIEF done;
   class n_BCR_BAY_INTERFACES done;

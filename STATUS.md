@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 13 · **Active:** 1 · **Blocked:** 31 · **Held:** 2 · **Done:** 166 · **Cancelled:** 0
+**Structurally ready:** 13 · **Active:** 1 · **Blocked:** 31 · **Held:** 2 · **Done:** 167 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
