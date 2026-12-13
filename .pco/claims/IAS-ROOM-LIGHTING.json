@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 31,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
   "holder": {
     "kind": "chatgpt",
     "label": "Giga 03 Study lighting segment"
   },
   "claimedAt": "2026-12-13T10:18:42.180Z",
-  "heartbeatAt": "2026-12-13T15:14:29.273Z",
-  "expiresAt": "2026-12-13T17:14:29.273Z",
+  "heartbeatAt": "2026-12-13T16:17:31.791Z",
+  "expiresAt": "2026-12-13T16:17:31.791Z",
   "branch": "work/giga-03-study-lighting-segment-20261213",
   "predecessor": {
     "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
@@ -37,5 +37,7 @@
     "evidence": "PR #1786 exact a6dcbfd0007f0f4ecbe15462aa0c10f1d608eed7. All jobs and canonical preflight passed at d98a4e30 before #1795 advanced main. Four Study file blobs remain exact. Validate 49125203072 in progress on the current base.",
     "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
     "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
-  }
+  },
+  "releasedAt": "2026-12-13T16:17:31.791Z",
+  "releaseReason": "handoff"
 }
