@@ -1,46 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 94,
-  "state": "released",
-  "leaseId": "10b226fe-2dea-4f54-b6c2-db1500e47104",
+  "generation": 95,
+  "state": "claimed",
+  "leaseId": "215a3904-c309-4f43-bd6d-a9aad83aa5f2",
   "holder": {
     "kind": "chatgpt",
-    "label": "Zerg Water Plant 20261212"
+    "label": "Wick Plant guarded-rest comparison 20261213"
   },
-  "claimedAt": "2026-12-12T14:01:16.483Z",
-  "heartbeatAt": "2026-12-12T16:24:06.553Z",
-  "expiresAt": "2026-12-12T16:24:06.553Z",
-  "branch": "work/zerg-plant-guarded-rest-20261212",
-  "note": "Directed fitted east-deck exchange handoff comparison, with physical supports, equipment and drainage withheld. No shared changes.",
+  "claimedAt": "2026-12-13T06:15:23.471Z",
+  "heartbeatAt": "2026-12-13T06:15:23.471Z",
+  "expiresAt": "2026-12-13T09:15:23.471Z",
+  "checkpoint": {
+    "evidence": "Recovered #1765 exact four-path comparison; current main 2bc6d03a real-source replay and five focused tests pass; no operational permission.",
+    "next": "Open only bounded geometric comparison on fresh main; preserve #1755 rejection, run protected validation and hand back lease without lifecycle change."
+  },
+  "branch": "work/wick-had-plant-guarded-rest-20261213",
   "predecessor": {
-    "leaseId": "aae421b4-3db6-4f8f-b3df-a67f91bd6075",
-    "generation": 93,
-    "branch": "work/wick-had-plant-exchange-rejection-20261212",
-    "pr": 1755,
+    "leaseId": "10b226fe-2dea-4f54-b6c2-db1500e47104",
+    "generation": 94,
+    "branch": "work/zerg-plant-guarded-rest-20261212",
+    "pr": 1765,
     "checkpoint": {
-      "evidence": "Draft #1755 exact head 4d3375a0a6179b3e1a72de96d0f49659ddee4279/tree bcbfa6d0d3cb358b66c2ec620c451c60085cc8c0 on base c3f2ab58e57e109c6595332df744d6e338b585a6; sole existing Plant result note, exact applied/reversed, three scoped numeric observations independently recovered.",
-      "next": "Observe all seven natural exact Validate jobs, retain draft for separate root direction, repeat fresh protected preflight before any landing, or hand off before expiry if unsafe.",
-      "blocker": "Installed equipment, load, operation, support, guard/egress, route and lifecycle remain unproved. No design or plate adoption."
+      "evidence": "Draft #1765 head 4f82158e20bee08c90f6c7e2829a45f391b71edd tree cc3444a8068edb30ceed32d79bc6202a232524e3. Independent #1765 review 7653272919 and native HAD 124/124. Hosted 48985248693 health, specialist and aggregate passed; preflight 150695919340 rejected advanced main ancestry. Separate Lodge archive hashes and support/lift rejection recovered in #1477 comment 7654189696.",
+      "next": "Keep exact draft/source branch. Successor reconciles latest main, obtains fresh ownership and requires new exact-head checks and preflight.",
+      "blocker": "Factory support and drainage, guard hardware, threshold bearing and actual onward route are unproved. No lifecycle completion or Lodge integration."
     }
   },
   "recoverySource": {
-    "leaseId": "aae421b4-3db6-4f8f-b3df-a67f91bd6075",
-    "generation": 93,
-    "branch": "work/wick-had-plant-exchange-rejection-20261212",
-    "pr": 1755,
+    "leaseId": "10b226fe-2dea-4f54-b6c2-db1500e47104",
+    "generation": 94,
+    "branch": "work/zerg-plant-guarded-rest-20261212",
+    "pr": 1765,
     "checkpoint": {
-      "evidence": "Draft #1755 exact head 4d3375a0a6179b3e1a72de96d0f49659ddee4279/tree bcbfa6d0d3cb358b66c2ec620c451c60085cc8c0 on base c3f2ab58e57e109c6595332df744d6e338b585a6; sole existing Plant result note, exact applied/reversed, three scoped numeric observations independently recovered.",
-      "next": "Observe all seven natural exact Validate jobs, retain draft for separate root direction, repeat fresh protected preflight before any landing, or hand off before expiry if unsafe.",
-      "blocker": "Installed equipment, load, operation, support, guard/egress, route and lifecycle remain unproved. No design or plate adoption."
+      "evidence": "Draft #1765 head 4f82158e20bee08c90f6c7e2829a45f391b71edd tree cc3444a8068edb30ceed32d79bc6202a232524e3. Independent #1765 review 7653272919 and native HAD 124/124. Hosted 48985248693 health, specialist and aggregate passed; preflight 150695919340 rejected advanced main ancestry. Separate Lodge archive hashes and support/lift rejection recovered in #1477 comment 7654189696.",
+      "next": "Keep exact draft/source branch. Successor reconciles latest main, obtains fresh ownership and requires new exact-head checks and preflight.",
+      "blocker": "Factory support and drainage, guard hardware, threshold bearing and actual onward route are unproved. No lifecycle completion or Lodge integration."
     }
-  },
-  "pr": 1765,
-  "checkpoint": {
-    "evidence": "Draft #1765 head 4f82158e20bee08c90f6c7e2829a45f391b71edd tree cc3444a8068edb30ceed32d79bc6202a232524e3. Independent #1765 review 7653272919 and native HAD 124/124. Hosted 48985248693 health, specialist and aggregate passed; preflight 150695919340 rejected advanced main ancestry. Separate Lodge archive hashes and support/lift rejection recovered in #1477 comment 7654189696.",
-    "next": "Keep exact draft/source branch. Successor reconciles latest main, obtains fresh ownership and requires new exact-head checks and preflight.",
-    "blocker": "Factory support and drainage, guard hardware, threshold bearing and actual onward route are unproved. No lifecycle completion or Lodge integration."
-  },
-  "releasedAt": "2026-12-12T16:24:06.553Z",
-  "releaseReason": "handoff"
+  }
 }
