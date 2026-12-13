@@ -9,8 +9,8 @@
     "label": "Ovid Mission 01 north loggia"
   },
   "claimedAt": "2026-12-13T10:19:35.941Z",
-  "heartbeatAt": "2026-12-13T13:14:52.617Z",
-  "expiresAt": "2026-12-13T14:54:52.617Z",
+  "heartbeatAt": "2026-12-13T14:24:19.643Z",
+  "expiresAt": "2026-12-13T16:04:19.643Z",
   "branch": "work/giga-north-loggia-seat-20261213",
   "note": "Directed X7300 bounded roof seat decision",
   "predecessor": {
@@ -35,8 +35,8 @@
   },
   "pr": 1787,
   "checkpoint": {
-    "evidence": "PR #1787 at 9b9019448383778086d829c0fa5de6553f513d07; unchanged verified dimensioned section and replay; native, finite, ground, publication and browser workflows green",
-    "next": "Complete signed wind and full health, verify fresh hosted publication preflight, then expected-head merge",
-    "blocker": "Full repository health and remaining signed wind cases running; local executor offline"
+    "evidence": "PR #1787 at c457705ac8a4bcc81d3a01eed1ad745684c12631; unchanged seven-file scope with prior full repository green; exact-head hosted native and publication green",
+    "next": "Complete current full health and signed wind; fresh hosted publication preflight and protected merge",
+    "blocker": "Remaining exact-head CI active; local executor offline"
   }
 }
