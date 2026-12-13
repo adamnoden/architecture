@@ -282,3 +282,88 @@ edition publication is renewed.
 At Y6900 the uncut chute bed intersects both walls of the MAT catch pipe in the direct-run model imported by HAD: X12582.720–12587.140 for the upper wall and X12696.167–12700.587 for the lower wall. The intervening interval is hollow bore, not solid pipe. This rejects the two unmodified geometries together. It does not establish the route of an installed pipe or admit a new joint. The exact Git blobs for those three source records, in that order, are `847eecc74b95fc189dab3f45e02f54cdb41c6d29`, `213e122e6c9244d82178feee836cf04ed27fef0d`, and `089f0dac2f2e89272dc2ea85a10c2208f2fd797d`.
 
 The catch outlet overlaps the main basin in plan, but its distinct receiver and separating join are unlocated. If it shares the basin at the declared fault level, the catch receiver's limit is exceeded by 50 mm; plan overlap alone does not establish a shared pool. Actual first harmful entry, local water, reliable warning, support, hydraulic performance and installed clearance remain unproved. The joined receiving detail remains unresolved.
+
+## East outlet warning decision, 13 December 2026
+
+Reject the current east receiver as a blockage warning. The two mouths at
+X16000 are under the deck, which ends at X16200. The later depressed exposed
+apron could be wet at the allowed ordinary tailwater, so a wet bed there
+does not discriminate blockage. The comparison for the raised X16800 lip
+established a geometric sight fan from the guarded upper landing. It left
+delivery to the lip, the detectable flow and the first connected vulnerable
+entry open. Preserve that distinction when using the [archived observation](https://github.com/adamnoden/architecture/blob/5963635c67b03eb09a7df5dab0ee0041b12d8f40/project/rwt/receiving-observation-comparison.md).
+
+Advance one downstream detail for the held comparison. Keep the 600 mm clear
+high reach from X17400/Y6125–6725/Z−1725, its 1500 mm run at 1:50 and the
+separate ordinary lane. Keep the open chamber at X18900–20100/Y6000–6850.
+Place an inspectable 600 mm crest on its east edge at X20100 across
+Y6125–6725, level with the incoming reach invert Z−1755. The
+[archived chamber](https://github.com/adamnoden/architecture/blob/588cec0890e4d8f3651320a9518bf99d009ac47e/project/rwt/east-ground-emergency-study.md)
+used a Z−1720 crest and left its plan position unspecified. The flush level
+removes the 35 mm rise in the comparison. Credit only 300 mm clear after
+obstruction and spill to a distinct open, protected apron east of the chamber.
+An open approach can be inspected for debris from the dry side once clearing
+access is designed. It requires no submerged moving part, check valve or
+shared gully. The apron needs an independently drained receiving territory.
+The proposal gives no basis to put an actual plot's outlet at any elevation.
+
+The two alternative source events are 3.60375 and 4.43895 L/s. At the larger
+duty and 300 mm clear, the archived comparison requires chamber stage strictly
+between Z−1658.691 and Z−1633.067. The flush proposal changes only the lower
+limit, to Z−1693.691. It uses a declared comparison chamber stage Z−1663 and
+declared water downstream of the crest at Z−1800. The larger event leaves
+29.275 mm of upstream energy head and 30.691 mm of terminal head. The
+smaller event leaves 32.746 mm and 37.996 mm. The chamber bounds are compared
+at X18900 in the occupied-house FFL datum. They do not supply a simultaneous
+equilibrium stage or a surveyed tailwater range. The independent free-control
+screen requires downstream water below Z−1760 for this crest, using the
+5 mm adverse level. That leaves 40 mm at the declared comparison level.
+
+| Deliberate change, 4.43895 L/s | Consequence |
+| --- | --- |
+| Archive chamber rises from Z−1640 to Z−1633 | Exceeds the upper chamber stage limit. |
+| Flush chamber rises to Z−1632 | The straight-reach head reserve is −1.052 mm. |
+| Flush chamber falls to Z−1694 | The terminal head reserve is −0.309 mm. |
+| Flush chamber stays at Z−1663, water beyond the crest rises to Z−1760 | The free-control requirement fails at equality. The two chamber arithmetic margins cannot restore it. |
+| Ordinary and high continuations rejoin at an obstructable downstream asset | Reject independence regardless of different terminal labels. |
+
+Ordinary flow uses the low mouth. A plugged low mouth drives the high crest,
+subject to the independent high route remaining available. The guarded
+standing comparison at X16935/Y7725/Z0 looks towards the high overfall at
+X16800/Y6125–6725/Z−1515. The section is a closed-cover, inactive-maintenance
+walkout comparison. At a submerged terminal or a common flood, withdraw the
+high-route credit. Neither the retaining rim nor chute lip establishes an
+earliest harmful opening. The current occupied east service arch source fixes
+X12000 and finished Y6300–7500. Its deck Z0 is walking geometry. The sill or
+susceptible entry level and its wet connection have no admitted value.
+
+**Restart from one coordinated east receiving and access section.** HAD owns
+the lowest susceptible entry XYZ and tolerance, and the guarded dry approach
+and onward exit in the occupied section. RWT owns the visible flow through
+the upper transition and lip, the joined spill reach and clearing from the
+dry side. The future site design owns the independent receiving grade and
+adverse downstream water for both routes, including common flooding. Record
+those on one connected section and flow plan before establishing the first
+wetting order. On loss of free discharge, or if the dry position/exit or the
+first susceptible entry cannot be bounded, the held case remains withheld.
+
+The [1:50 plan](studies/east-ground-warning-plan.svg) and
+[1:50 longitudinal section](studies/east-ground-warning-section.svg) show
+the flush comparison. The plotted sight fan and approach use the trial guard
+and closed covers. The hydraulic section applies one declared chamber stage
+at the inlet and terminal screen. It leaves the longitudinal stage change,
+transfer losses, and actual terminal rating unassessed.
+
+Reproduce the comparison through the existing engineering-document compiler.
+The emitter applies the chosen warning input to the checked-in receiving
+document. Run `baseline`, `archived`, `flush`, `raised-stage`, `low-stage`
+or `submerged` through the same command. Extract `warningPlanDrawing` and
+`warningSectionDrawing` from `engineering.eastGroundReceiving.warning` and
+render each with `renderDrawingSceneV2Svg`. The drawings and diagnostics
+share the same case identity.
+
+```sh
+node --import tsx project/rwt/studies/east-ground-warning-replay.ts flush > /tmp/east-warning-flush.json
+node --import tsx scripts/compile-current-design.ts --bundle /tmp/east-warning-flush.json
+node --import tsx --test compiler/reference-house/current-design-east-ground-warning.test.ts
+```

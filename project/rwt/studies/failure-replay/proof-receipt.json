@@ -1,20 +1,20 @@
 {
   "schema": "water-failure-proof-receipt/1",
   "baselineMain": "303e3adfb3400705c686c6148dfc7ad4789fbe8d",
-  "recordedAt": "2026-12-08T10:01:21.850Z",
+  "recordedAt": "2026-12-13T10:40:49.718Z",
   "sourceBlobs": {
-    "compiler/reference-house/current-design/east-ground-receiving.ts": "0ec8654d7e0e52a224400cabb35315a7a4c8d0f1",
-    "compiler/reference-house/current-design/engineering-document.ts": "135e7f96c56b22d08d9719b2b5810d4f721062a6",
+    "compiler/reference-house/current-design/east-ground-receiving.ts": "c655457c2599801861eaf429cd7b4e58c247e6e1",
+    "compiler/reference-house/current-design/engineering-document.ts": "a7493bdf19486b281c17b0b8dc0249c801faed24",
     "compiler/reference-house/current-design-water-failure.test.ts": "defcb58fffacba1c6e2f11dc071246047193ccc1",
     "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "47385a87f8b563e2460cfccb3f1ce61da6e2bf5a"
+    "project/ccr/studies/source-coverage.json": "655458006a0fd1e8541c4b612740664fdedac515"
   },
   "cases": {
     "existing": {
-      "documentSha256": "96b8ebf7f4959c91d6d4d42ddbc3b3be7e6d3afd7ac2b4c8467613b0771c1cc6",
+      "documentSha256": "792e8a9fa038b9c7cdfa57bb971e8eb8b7e3502ae40c1fbe8b5b087da91bb815",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -24,7 +24,7 @@
       }
     },
     "higher-rims": {
-      "documentSha256": "bf36c4be002ddf8e9f939a4c553757a1a563ed0633b9b943a57ac937bba1ec01",
+      "documentSha256": "f4308343381ca3819139977bab821a148543dbb8295d8a61693b25c195970595",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -34,7 +34,7 @@
       }
     },
     "low-rims": {
-      "documentSha256": "5692cb8520d10915a1605df85981275798e3c9260c6136f5e13a11ea63c1a41c",
+      "documentSha256": "0b65487c4fb2c1d67027bd8d2fcdb3af62e36a344c89d33119df7d18ac9906c3",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",
@@ -59,5 +59,6 @@
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json"
     ]
   },
-  "integrationBaseline": "e0f68d192b07ed4563c7765c697257c5e8c3d0ab"
+  "integrationBaseline": "fa75345a5be86c81d6322dc514ba5f60d2b7e358",
+  "previousReceiptRecordedAt": "2026-12-08T10:01:21.850Z"
 }

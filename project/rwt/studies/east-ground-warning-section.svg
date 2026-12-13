@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250mm" height="161.1mm" viewBox="0 0 250 161.1" role="img" aria-labelledby="title desc" data-view-id="RWT-EAST-GROUND-WARNING-SECTION" data-source-id="RWT-EAST-GROUND-WARNING" data-scale-denominator="50">
+<title id="title">East ground blocked outlet longitudinal section</title>
+<desc id="desc">Existing low and high controls, optional raised lip and continuation, plus distinct chamber-stage and terminal-tailwater checks. A level comparison cannot establish wetting of a connected opening.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="16" y="8" class="text-label" text-anchor="start" data-entity="title" data-caseDigest="c3ac147d1d01e0c786df95787f96437ce559ec8c284d64aa725459a0657d3704">East ground outlet · longitudinal section</text>
+<text x="16" y="15" class="text-note" text-anchor="start" data-entity="scope">1:50 · mm · occupied HAD walking deck Z0 · low and high profiles projected together</text>
+<line x1="16" y1="26" x2="16" y2="59" class="line-secondary dash-datum" data-entity="source-portal-plane"/>
+<line x1="26" y1="59" x2="66" y2="59" class="line-primary" data-entity="source-basin-bed"/>
+<line x1="66" y1="59" x2="96" y2="60.5" class="line-secondary dash-datum" data-entity="source-low-bed"/>
+<line x1="66" y1="59" x2="66" y2="52" class="line-cut" data-entity="source-high-crest"/>
+<text x="16" y="22" class="text-note" text-anchor="start" data-entity="source-portal-marker">HAD portal</text>
+<text x="58" y="49" class="text-note" text-anchor="start" data-entity="source-high-crest-marker">High crest</text>
+<text x="16" y="78.1" class="text-note" text-anchor="start" data-entity="source-geometry-key">Receiver bed Z-1650. Normal low mouth X14500. High control X14500/Z-1300. Low boundary X16000/Z-1725 bed.</text>
+<line x1="16" y1="26" x2="100" y2="26" class="line-secondary dash-overhead" data-entity="source-walking-deck"/>
+<line x1="26" y1="57.484" x2="46" y2="57.484" class="line-secondary dash-datum" data-entity="normal-clear-required-head-0" data-flowLps="3.60375" data-requiredHeadZMm="-1574.2202312517413"/>
+<line x1="46" y1="57.208" x2="66" y2="57.208" class="line-secondary dash-datum" data-entity="normal-half-required-head-0" data-flowLps="3.60375" data-requiredHeadZMm="-1560.3753087366517"/>
+<line x1="26" y1="51.246" x2="66" y2="51.246" class="line-primary" data-entity="fault-pool-0" data-flowLps="3.60375" data-zMm="-1262.2859004835566"/>
+<text x="16" y="85.1" class="text-note" text-anchor="start" data-entity="source-flow-0">3.60375 L/s · low clear/half required inlet head Z-1574.22 / Z-1560.375 (cap Z-1400). Low blocked pool estimate Z-1262.286 (cap Z-1250).</text>
+<line x1="26" y1="57.433" x2="46" y2="57.433" class="line-secondary dash-datum" data-entity="normal-clear-required-head-1" data-flowLps="4.43895" data-requiredHeadZMm="-1571.6688352926078"/>
+<line x1="46" y1="56.983" x2="66" y2="56.983" class="line-secondary dash-datum" data-entity="normal-half-required-head-1" data-flowLps="4.43895" data-requiredHeadZMm="-1549.1570583204552"/>
+<line x1="26" y1="51.148" x2="66" y2="51.148" class="line-primary dash-provisional" data-entity="fault-pool-1" data-flowLps="4.43895" data-zMm="-1257.4088710319477"/>
+<text x="16" y="92.1" class="text-note" text-anchor="start" data-entity="source-flow-1">4.43895 L/s · low clear/half required inlet head Z-1571.669 / Z-1549.157 (cap Z-1400). Low blocked pool estimate Z-1257.409 (cap Z-1250).</text>
+<line x1="66" y1="54" x2="112" y2="56.3" class="line-profile" data-entity="trial-high-profile-0"/>
+<line x1="112" y1="56.3" x2="112" y2="59.3" class="line-profile" data-entity="trial-high-profile-1"/>
+<line x1="112" y1="59.3" x2="124" y2="60.5" class="line-profile" data-entity="trial-high-profile-2"/>
+<text x="128" y="55.5" class="text-note" text-anchor="start" data-entity="trial-reach-marker">Trial high reach</text>
+<line x1="124" y1="60.5" x2="154" y2="61.1" class="line-primary" data-entity="trial-high-reach-bed"/>
+<line x1="154" y1="59.26" x2="178" y2="59.26" class="line-primary dash-datum" data-entity="trial-chamber-stage" data-zMm="-1663"/>
+<line x1="154" y1="57.8" x2="178" y2="57.8" class="line-secondary dash-overhead" data-entity="trial-chamber-rim-projection" data-zMm="-1590"/>
+<line x1="176.4" y1="61.1" x2="179.6" y2="61.1" class="line-cut" data-entity="trial-terminal-crest" data-xMm="20100" data-zMm="-1755"/>
+<text x="182" y="58.1" class="text-note" text-anchor="start" data-entity="terminal-marker">Trial outlet</text>
+<line x1="180" y1="62" x2="193" y2="62" class="line-secondary dash-datum" data-entity="trial-terminal-tailwater" data-declaredComparison="true" data-zMm="-1800"/>
+<line x1="110.6" y1="56.3" x2="113.4" y2="56.3" class="line-cut" data-entity="trial-lip-section" data-xMm="16800" data-zMm="-1515"/>
+<text x="108" y="53.3" class="text-note" text-anchor="start" data-entity="trial-lip-marker">Lip</text>
+<text x="16" y="99.1" class="text-note" text-anchor="start" data-entity="sequence-1">Normal comparison uses the separate low route. Ponding behind a stopped low mouth can feed the high crest.</text>
+<text x="16" y="106.1" class="text-note" text-anchor="start" data-entity="sequence-2">Warning trial: the exposed lip is the proposed signal. View and access are conditional. Local water stage, arrival and reliable wetting remain held.</text>
+<text x="16" y="113.1" class="text-note" text-anchor="start" data-entity="sequence-3">Escalation trial: high reach ends X18900/Z-1755 at the open chamber.</text>
+<text x="16" y="120.1" class="text-note" text-anchor="start" data-entity="sequence-4">Terminal crest Z-1755 at X20100, 600 clear. Connection to a safe final destination is unassessed.</text>
+<text x="16" y="129.1" class="text-note" text-anchor="start" data-entity="chamber-limits" data-maximumExclusiveZMm="-1633.0667272708397" data-minimumExclusiveZMm="-1693.6907608946656" data-stageZMm="-1663">Chamber stage Z-1663. Strict screen: Z-1693.691 &lt; chamber &lt; Z-1633.067, rounded. Bounds use declared flow and clear width.</text>
+<text x="16" y="136.1" class="text-note" text-anchor="start" data-entity="terminal-limits" data-tailwaterZMm="-1800" data-upperExclusiveZMm="-1760">Independent terminal tail Z-1800. Must remain below Z-1760. Free terminal and separate ultimate destinations require evidence.</text>
+<text x="16" y="143.1" class="text-note" text-anchor="start" data-entity="hydraulic-comparison-status" data-failures="" data-status="within-declared-screen">Hydraulic screen: within-declared-screen.</text>
+<text x="16" y="152.1" class="text-marker" text-anchor="start" data-entity="status" data-diagnostics="EAST_WARNING_DESTINATION_UNBOUND EAST_WARNING_FIRST_HARM_UNQUALIFIED EAST_WARNING_SIGNAL_UNQUALIFIED EAST_WARNING_OCCUPIED_OBSERVATION EAST_WARNING_OCCUPIED_OBSERVATION EAST_WARNING_OCCUPIED_OBSERVATION EAST_WARNING_OCCUPIED_OBSERVATION" data-status="withheld">Overall: withheld. Portal sill unknown. First connected harm and warning before harm remain unassessed.</text>
+</svg>
