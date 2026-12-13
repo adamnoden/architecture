@@ -2,14 +2,6 @@ import { defineNodes } from '../types.js'
 
 export const codificationNodes = defineNodes([
   {
-    id: 'CCR-EDIT-JUNCTION', owners: ['CCR', 'ADE'],
-    title: 'Verify hosted-opening edits through compilation and retained drafts',
-    dependencies: ['CCR-MUTATION-AUDIT', 'ADE-DOOR-WORKFLOW', 'ADE-PUBLIC-DOOR'],
-    lifecycle: 'complete',
-    agentDispatch: { mode: 'manual', reason: 'Owner-directed edit propagation and fail-closed Family Bath draft import.' },
-    closeoutEvidence: ['project/ccr/edit-propagation-integration-result.md'],
-  },
-  {
     id: 'CCR-MUTATION-AUDIT', owners: ['CCR'],
     title: 'Prove mutation propagation and document-bound analysis replies',
     dependencies: ['CCR-CHANGE-PROOF'], lifecycle: 'complete',
