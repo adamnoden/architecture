@@ -9,6 +9,15 @@ import type { CurrentDesignResolution } from './resolve.js'
 const execute = promisify(execFile)
 const root = new URL('../../../', import.meta.url)
 const studies = 'project/str/studies/'
+const roofBracingReplaySources = [
+  studies + 'roof_bracing_result.py',
+  studies + 'current-house-roof-bracing.py',
+  studies + 'current-house-membrane.py',
+  studies + 'structural-linear.py',
+  studies + 'current-house-welded-network.json',
+  studies + 'current-house-welded-heel.json',
+  'project/had/studies/water-replan.json',
+] as const
 const methods = {
   'north-floor-collar': { file: 'floor-portal-north-collar', comparison: 'stdout', sourceKey: 'sourceHashes',
     extra: [studies + 'court_tie_starter_paths.py'] },
@@ -16,11 +25,11 @@ const methods = {
   'outward-arch-widths': { file: 'current-house-outward-arches', comparison: 'check', sourceKey: 'sources',
     extra: ['project/had/studies/water-replan.json', studies + 'current-house-arch-jambs.json',
       'project/oas/studies/north-export-occurrence.json'] },
-  'roof-action-route': { file: 'current-house-roof-route', comparison: 'check', sourceKey: 'sources', extra: [] },
+  'roof-action-route': { file: 'current-house-roof-route', comparison: 'check', sourceKey: 'sources', extra: roofBracingReplaySources },
   'roof-stiffness': { file: 'current-house-roof-stiffness', comparison: 'check', sourceKey: null,
-    extra: [studies + 'current-house-roof-route.py', studies + 'current-house-roof-route.json'] },
+    extra: [...roofBracingReplaySources, studies + 'current-house-roof-route.py', studies + 'current-house-roof-route.json'] },
   'floor-membrane': { file: 'current-house-membrane-reactions', comparison: 'check', sourceKey: null,
-    extra: [studies + 'current-house-roof-bracing.py', studies + 'current-house-membrane.py', studies + 'current-house-floor-closure.json'] },
+    extra: [...roofBracingReplaySources, studies + 'current-house-floor-closure.json'] },
   'floor-stops': { file: 'current-house-floor-stops', comparison: 'check', sourceKey: null,
     extra: [studies + 'current-house-joined-foundation.py', studies + 'current-house-joined-foundation.json', studies + 'current-house-floor-closure.py'] },
   'wall-load-transfers': { file: 'current-house-wall-transfers', comparison: 'check', sourceKey: null,
@@ -168,17 +177,18 @@ async function verifyInterface(id: InterfaceId, identities: Readonly<Record<stri
   const report = JSON.parse(receipt.bytes.toString('utf8')) as ReceiptSources
   const sources = spec.sourceKey === null ? undefined : report[spec.sourceKey]
   if (spec.sourceKey !== null && (!sources || !Object.keys(sources).length)) throw new Error(`Missing source list for ${id}`)
-  const inputs = Object.fromEntries([
-    ...Object.entries(sources ?? {}).map(([name, digest]) => {
-      const path = name.includes('/') ? name : studies + name
-      const source = readBoundFile(path, identities)
-      if (createHash('sha256').update(source.bytes).digest('hex') !== digest) {
-        throw new Error(`The structural interface receipt is stale at ${path}`)
-      }
-      return [path, source.blob] as const
-    }),
-    ...spec.extra.map(path => [path, readBoundFile(path, identities).blob] as const),
-  ])
+  const inputs = new Map<string, string>()
+  for (const [name, digest] of Object.entries(sources ?? {})) {
+    const path = name.includes('/') ? name : studies + name
+    const source = readBoundFile(path, identities)
+    if (createHash('sha256').update(source.bytes).digest('hex') !== digest) {
+      throw new Error(`The structural interface receipt is stale at ${path}`)
+    }
+    inputs.set(path, source.blob)
+  }
+  for (const path of spec.extra) {
+    if (!inputs.has(path)) inputs.set(path, readBoundFile(path, identities).blob)
+  }
   const { stdout } = await execute('python3', [
     '-B', fileURLToPath(method.url), spec.comparison === 'check' ? '--check' : fileURLToPath(root),
   ], { encoding: 'utf8' })
@@ -188,7 +198,7 @@ async function verifyInterface(id: InterfaceId, identities: Readonly<Record<stri
   return {
     geometry: comparisonGeometry(id, report),
     method: { path: method.path, blob: method.blob }, receipt: { path: receipt.path, blob: receipt.blob },
-    inputs, disposition: interfaceDisposition(id), successorProof: 'not-established' as const,
+    inputs: Object.fromEntries(inputs), disposition: interfaceDisposition(id), successorProof: 'not-established' as const,
     installedAcceptance: false as const,
   }
 }
