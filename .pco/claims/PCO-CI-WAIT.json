@@ -9,11 +9,11 @@
     "label": "Wick PCO-CI-WAIT measured serial closeout 20261213"
   },
   "claimedAt": "2026-12-13T01:41:11.725Z",
-  "heartbeatAt": "2026-12-13T01:41:11.725Z",
-  "expiresAt": "2026-12-13T04:41:11.725Z",
+  "heartbeatAt": "2026-12-13T01:41:50.622Z",
+  "expiresAt": "2026-12-13T04:41:50.622Z",
   "checkpoint": {
-    "evidence": "Merged 1773 560ccabe; exact ordinary Pages 49043027380 success; one observed hosted STR span 1233.688→1151.992s and authored receipts equal. Current main 4940efd.",
-    "next": "Record bounded serial acceptance only and lifecycle result; exact pair of files, protected CI and merge; no concurrency or RH-C1 reuse"
+    "evidence": "Draft 1776 exact 9ad28dba/4940efd; two files and 34 focused tests; actual live Pages 49043027380 exact card/asset verified",
+    "next": "Wait natural exact draft Validate, then fresh preflight/expected-head merge; keep 1775 ordinary Pages deployment intact and verify generated status after reconcile"
   },
   "branch": "work/wick-pco-ci-wait-closeout-20261213",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR 1773 head 383d4a3d, exact tree d7f255c4, base 510f812e; all 16 blobs verified; g2 branch preserved",
       "next": "Await ordinary exact-head CI and independent verification; reconcile moved main; do not merge ahead of 1772"
     }
-  }
+  },
+  "pr": 1776
 }
