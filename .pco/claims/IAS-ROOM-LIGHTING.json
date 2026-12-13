@@ -9,8 +9,8 @@
     "label": "Giga 03 Study lighting segment"
   },
   "claimedAt": "2026-12-13T10:18:42.180Z",
-  "heartbeatAt": "2026-12-13T11:38:00.000Z",
-  "expiresAt": "2026-12-13T12:23:00.000Z",
+  "heartbeatAt": "2026-12-13T12:21:53.380Z",
+  "expiresAt": "2026-12-13T13:51:53.380Z",
   "branch": "work/giga-03-study-lighting-segment-20261213",
   "predecessor": {
     "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
@@ -34,8 +34,8 @@
   },
   "pr": 1786,
   "checkpoint": {
-    "evidence": "PR #1786 exact 296aa9fbe6c42862174f488870fa767000cb3dd4; four Study blobs independently replayed 4/4, focused regression 8/8, A3 reviewed. Validate 49101332446 started.",
-    "next": "Observe exact protected validation and canonical preflight, then merge with expected head if current main and ownership still agree.",
-    "blocker": "Hosted validation is running. Local executor offline."
+    "evidence": "PR #1786 exact 296aa9fbe6c42862174f488870fa767000cb3dd4; Validate 49101332446 passed publication, ground, native and finite saved-room. Gateway 49107399946 refused stale request before mutation; connector CAS preserves generation 31.",
+    "next": "Observe full repository health and the exact-hosted canonical preflight; merge with expected head if main and ownership still agree.",
+    "blocker": "Full repository health in progress. Local executor offline."
   }
 }
