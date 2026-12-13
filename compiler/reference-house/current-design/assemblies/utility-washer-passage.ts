@@ -6,6 +6,28 @@ import { deriveBoundOccupiedServiceHouse, readNativeOccupiedServiceBinding } fro
 
 type Point = [number, number]
 type Rect = [number, number, number, number] // x, y, width, depth in mm
+type OccupiedWasherModel = {
+  shell: number
+  envelope: number
+  sections: { groundFFL: number }
+  groundWalls: { id: string; finishedFaces: Point; faceFinish: Point; holes?: Point[] }[]
+  groundFurniture: Record<string, Rect>
+  utilityDisposition: { opening: Point; operation: string }
+  plantReferenceDoor: {
+    northHingeReference: Point; fullyOpenEastLeaf: Rect; leafReference: Point
+    operatorCentrePath: Point[]; retainedBodyRadius: number
+  }
+  internalArchControls: { elbowOutsideArch: { plan: Rect; fullZ: Point } }
+  architecturalServices: {
+    utility: { washerFirstRest: Rect; rackFoot: Rect; rackPost: Rect; seatPlan: Rect[] }
+    plant: {
+      cylinder: { station: Rect; workingEast: Rect }
+      primaryBuffer: { station: Rect }
+      riserGross: Rect; controlsHydraulics: Rect
+    }
+    emitters: { id: string; completePlanWithValvesAndBrackets: Rect }[]
+  }
+}
 const root = new URL('../../../../', import.meta.url)
 const reach = (r: Rect, axis: 0 | 1) => r[axis] + r[axis + 2]!
 const centre = (r: Rect): Point => [r[0] + r[2] / 2, r[1] + r[3] / 2]
@@ -72,7 +94,7 @@ function emptyNorthDiskBound(room: Rect, obstacles: Rect[], exclusiveWork: Rect,
 export function runUtilityWasherPassage() {
   const binding = readNativeOccupiedServiceBinding()
   const house = deriveBoundOccupiedServiceHouse(binding)
-  const h = house.model
+  const h = house.model as unknown as OccupiedWasherModel
   const u = h.architecturalServices.utility
   const p = h.architecturalServices.plant
   const door = h.plantReferenceDoor
@@ -82,8 +104,8 @@ export function runUtilityWasherPassage() {
   const utilityWall = h.groundWalls.find((w: { id: string }) => w.id === 'utility-north')
   const plantWall = h.groundWalls.find((w: { id: string }) => w.id === 'plant-intermediate-arch')
   const northWall = h.groundWalls.find((w: { id: string }) => w.id === 'plant-north')
-  if (!utilityWall || !plantWall || !northWall || !h.utilityDisposition.operation.startsWith('OPENARCH') ||
-    !utilityWall.holes.some((hole: Point) => hole.every((x, i) => x === h.utilityDisposition.opening[i]))) {
+  if (!utilityWall || !plantWall?.holes?.length || !northWall || !h.utilityDisposition.operation.startsWith('OPENARCH') ||
+    !utilityWall.holes?.some((hole: Point) => hole.every((x, i) => x === h.utilityDisposition.opening[i]))) {
     throw new Error('Utility washer passage requires the occupied open arch and Plant partition')
   }
   const [southFace, northFace] = utilityWall.finishedFaces
@@ -104,7 +126,8 @@ export function runUtilityWasherPassage() {
   const northTrial: Rect = north.data.proposal.W9
   const frontDepth = south.data.W9VestibuleHost.frontTrialField[3]
   const northFront: Rect = [northTrial[0], northTrial[1] - frontDepth, northTrial[2], frontDepth]
-  const emitter: Rect = h.architecturalServices.emitters.find((e: { id: string }) => e.id === 'plant-N').completePlanWithValvesAndBrackets
+  const emitter = h.architecturalServices.emitters.find(e => e.id === 'plant-N')?.completePlanWithValvesAndBrackets
+  if (!emitter) throw new Error('Utility washer passage requires the occupied Plant emitter')
   const [pierWest, pierEast] = plantWall.holes[0]
   const parkedLeaf: Rect = door.fullyOpenEastLeaf
   const plantWestPier = bounds(west, plantSouth, pierWest + plantWall.faceFinish[0], plantNorth)
@@ -122,7 +145,7 @@ export function runUtilityWasherPassage() {
     'plant-reference-leaf-plan-enclosure': bounds(west, northFace, leafEastX, plantSouth) }
   const archX = (jambs[0] + jambs[1]) / 2
   const vestibuleY = (northFace + plantSouth) / 2
-  const [operatorTurn, operatorArrival] = door.operatorCentrePath.slice(1) as Point[]
+  const [operatorTurn, operatorArrival] = door.operatorCentrePath.slice(1)
   const operatorRadius = door.retainedBodyRadius + 25 // inherited plan allowance
   if (operatorTurn[0] !== operatorArrival[0]) throw new Error('Utility comparison requires the retained northbound operator leg')
   const operatorEastX = operatorTurn[0] + operatorRadius
@@ -130,7 +153,7 @@ export function runUtilityWasherPassage() {
   const path: Point[] = [centre(restOne), [archX, centre(restOne)[1]], [archX, vestibuleY], [restTwoX, vestibuleY]]
   const clearLegs = sweptLegs(path, width, depth, obstacles)
   const restTwo = sweptLegs([path[3]!, path[3]!], width, depth, obstacles)[0]!.box
-  const operatorSegments = (door.operatorCentrePath as Point[]).slice(1).map((to, i) => segment(door.operatorCentrePath[i], to))
+  const operatorSegments = (door.operatorCentrePath).slice(1).map((to, i) => segment(door.operatorCentrePath[i], to))
   const operatorRestClearance = Math.min(...operatorSegments.map(line => distance(line, restTwo))) - operatorRadius
   const parkedLineY = parkedLeaf[1]
   const northLegEndGap = Math.max(0, parkedLineY - vestibuleY - depth / 2)
