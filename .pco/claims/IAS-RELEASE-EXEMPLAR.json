@@ -9,8 +9,8 @@
     "label": "Codex Work Study lining 08"
   },
   "claimedAt": "2026-12-13T10:27:59.411Z",
-  "heartbeatAt": "2026-12-13T10:27:59.411Z",
-  "expiresAt": "2026-12-13T11:12:59.411Z",
+  "heartbeatAt": "2026-12-13T10:39:52.211Z",
+  "expiresAt": "2026-12-13T12:09:52.211Z",
   "branch": "work/giga08-study-lining-20261213",
   "predecessor": {
     "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
@@ -31,5 +31,9 @@
       "evidence": "Draft 1778 e008215f on f97c41e; exact two historical comparison files and prior 17/17 unchanged focused inputs",
       "next": "Await ordinary exact CI, review the bounded rejection, then native protected handoff; do not adopt a physical choice or complete registry node"
     }
+  },
+  "checkpoint": {
+    "evidence": "4dec86d0; focused native replay passed and A3 plates rendered; final provenance tightening in progress",
+    "next": "Open scoped PR with exact PDF and receipt, then await standard CI and perform fresh merge preflight"
   }
 }
