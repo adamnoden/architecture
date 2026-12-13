@@ -25,10 +25,6 @@ flowchart LR
     n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>READY</b>"]
     n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>READY</b>"]
   end
-  subgraph g_PCO["PCO"]
-    direction TB
-    n_PCO_CI_WAIT["PCO-CI-WAIT<br/>Reduce measured CI execution time without reducing proof<br/><b>READY</b>"]
-  end
   subgraph g_HAD["HAD"]
     direction TB
     n_HAD_OWNER_DESIGN_REVIEW["HAD-OWNER-DESIGN-REVIEW<br/>Receive the owner’s decision on the coordinated architectural design<br/><b>BLOCKED</b>"]
@@ -179,7 +175,6 @@ flowchart LR
 
   linkStyle default stroke:#aab1a9,stroke-width:1.5px;
   style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
-  style g_PCO fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_IAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_BCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -209,7 +204,6 @@ flowchart LR
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
   class n_CCR_CURRENT_RELEASE blocked;
-  class n_PCO_CI_WAIT ready;
   class n_HAD_STAIR_ROUTE active;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
@@ -306,7 +300,7 @@ flowchart LR
     direction TB
     n_PCO_EXECUTABLE_DESIGN["PCO-EXECUTABLE-DESIGN<br/>Require executable design, early current-house integration and an editor-ready model contract<br/><b>DONE</b>"]
     n_PCO_ROOM_USE["PCO-ROOM-USE<br/>Register the five owner-directed room-use editing lanes<br/><b>DONE</b>"]
-    n_PCO_CI_WAIT["PCO-CI-WAIT<br/>Reduce measured CI execution time without reducing proof<br/><b>READY</b>"]
+    n_PCO_CI_WAIT["PCO-CI-WAIT<br/>Reduce measured CI execution time without reducing proof<br/><b>DONE</b>"]
     n_PCO_RELEASE_SURFACES["PCO-RELEASE-SURFACES<br/>Register the two bounded ordinary release-surface packets<br/><b>DONE</b>"]
     n_PCO_PRINCIPAL_FOUL_HOST["PCO-PRINCIPAL-FOUL-HOST<br/>Register the owner-directed principal shower waste-host comparison<br/><b>DONE</b>"]
     n_PCO_STAIR_ROUTE["PCO-STAIR-ROUTE<br/>Register the owner-directed source-bound stair route successor<br/><b>DONE</b>"]
@@ -1024,7 +1018,7 @@ flowchart LR
   class n_CCR_CURRENT_RELEASE blocked;
   class n_ADE_BROWSER_EDITOR done;
   class n_PCO_ROOM_USE done;
-  class n_PCO_CI_WAIT ready;
+  class n_PCO_CI_WAIT done;
   class n_PCO_RELEASE_SURFACES done;
   class n_PCO_PRINCIPAL_FOUL_HOST done;
   class n_PCO_STAIR_ROUTE done;
