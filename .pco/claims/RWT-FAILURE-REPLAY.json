@@ -9,8 +9,8 @@
     "label": "zerg-rwt-warning-20261213"
   },
   "claimedAt": "2026-12-13T10:22:46.031Z",
-  "heartbeatAt": "2026-12-13T13:24:48.889Z",
-  "expiresAt": "2026-12-13T14:09:48.889Z",
+  "heartbeatAt": "2026-12-13T13:51:03.831Z",
+  "expiresAt": "2026-12-13T14:36:03.831Z",
   "branch": "work/zerg-rwt-warning-20261213",
   "note": "Owner-directed 07; successors to #1762 and 588cec08; bounded warning replay on current main",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1795,
   "checkpoint": {
-    "evidence": "Exact #1795 44495a4d89be3378f39795766cdfaed71d284fbe. Publication, native evidence, ADE and PLT passed on the reconciled head. Ground, finite and repository health are running.",
-    "next": "Verify exact hosted health and fresh canonical publication preflight on the current base before merge."
+    "evidence": "Exact #1795 31447dd2e89bcfe75280cf6f70c9db1c9dcbb055 on current 742086534b443ad46b04ed1d351b01aafe81c478. Publication and PLT passed. Remaining jobs on host run 49116779507 are executing.",
+    "next": "Verify the exact validation and canonical publication preflight, then merge and release through the protected path."
   }
 }
