@@ -9,11 +9,11 @@
     "label": "GZR-06 Edit Propagation Command"
   },
   "claimedAt": "2026-12-13T10:37:38.786Z",
-  "heartbeatAt": "2026-12-13T14:40:44.279Z",
-  "expiresAt": "2026-12-13T17:40:44.279Z",
+  "heartbeatAt": "2026-12-13T16:46:06.247Z",
+  "expiresAt": "2026-12-13T19:46:06.247Z",
   "checkpoint": {
-    "evidence": "Exact incoming 2021e407 full repository health passed in run 49110462698. Older preflight refused main ancestry. Issue #1672 comment 7674016010.",
-    "next": "Reconcile 74208653, run exact hosted gate and merge. Follow ordinary Pages."
+    "evidence": "Exact 74a046d8 full repository health, current ordinary roof-pitch replay, floor and Family Bath junction cases passed in Validate 49125176855. Main advanced to 0e04516c.",
+    "next": "Preserve the tested editor and ordinary replay. Reconcile the disjoint Study lighting tests and rerun exact hosted preflight, then merge and follow Pages."
   },
   "branch": "work/gzr06-edit-junction",
   "note": "Explicit bounded bootstrap; temporarily undispatchable from accepted main until registration.",
