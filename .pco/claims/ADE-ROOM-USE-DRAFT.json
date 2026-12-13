@@ -2,18 +2,19 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8ba62794-53b0-492e-8cb0-aa6c9c506431",
   "holder": {
     "kind": "codex",
     "label": "GZR-09 Study editor integrator"
   },
   "claimedAt": "2026-12-13T10:36:24.734Z",
-  "heartbeatAt": "2026-12-13T10:36:24.734Z",
-  "expiresAt": "2026-12-13T11:21:24.734Z",
+  "heartbeatAt": "2026-12-13T11:07:56.110Z",
+  "expiresAt": "2026-12-13T11:07:56.110Z",
   "checkpoint": {
-    "evidence": "Draft #1774, locally composed current-main closed tree fe557707. Current native build awaits hosted replay.",
-    "next": "Verify exact closed candidate against current source with admission disabled."
+    "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+    "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+    "blocker": "Local executor offline. Study production admission remains disabled."
   },
   "branch": "work/gzr-09-study-editor-20261213",
   "note": "Owner-directed integration of recovered closed Study candidate. Connector CAS used after executor delays.",
@@ -36,5 +37,8 @@
       "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; preserved DRAFT and test blobs 11f2aeef and 6d2c983a from exact Work; Pages admission false",
       "next": "Complete scoped source-bound persistence proof and hand receipt to sole UI integrator; no feature mutation, admission or release"
     }
-  }
+  },
+  "pr": 1789,
+  "releasedAt": "2026-12-13T11:07:56.110Z",
+  "releaseReason": "handoff"
 }
