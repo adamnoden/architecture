@@ -9,8 +9,8 @@
     "label": "Codex Work Study lining 08"
   },
   "claimedAt": "2026-12-13T10:27:59.411Z",
-  "heartbeatAt": "2026-12-13T15:53:22.000Z",
-  "expiresAt": "2026-12-13T16:38:22.000Z",
+  "heartbeatAt": "2026-12-13T16:21:37.000Z",
+  "expiresAt": "2026-12-13T17:06:37.000Z",
   "branch": "work/giga08-study-lining-20261213",
   "predecessor": {
     "leaseId": "9cd20183-bc0e-4459-be7d-3b3bf51a9e4d",
@@ -33,9 +33,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1792 exact head fcbf1bc73d8484d5f56a6374156fbab392ec255c. Plate proof, publication, ground, finite and native checks passed. Full health still running in run 49125347868.",
-    "next": "Observe full health with native receipt regeneration, then exact hosted preflight, merge and release the claim.",
-    "blocker": "Executor offline; full health remains in progress."
+    "evidence": "PR #1792 exact head 256a87f41b9ed91ee300dd8641e3d09f583f5ba2. The disjoint lighting merge changed integration ancestry only; all seven lining blobs are byte-identical to the independently reviewed rebound head.",
+    "next": "Observe current exact hosted health and canonical preflight, then verify merged print and release.",
+    "blocker": "Executor offline. A fresh head was required when unrelated main advanced."
   },
   "pr": 1792
 }
