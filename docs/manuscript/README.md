@@ -2,7 +2,7 @@
 
 *Ovid’s House* asks how to design a house for the people who will live in it, repair it and change it. The argument takes shape in a design for a courtyard house in London. A site has yet to be chosen.
 
-[Read the Working Edition (PDF)](/ovids-house.pdf) or begin with the [Preface](preface.md).
+[Read the Technical Edition (PDF)](/ovids-house.pdf) or begin with the [Preface](preface.md).
 
 ## Contents {#canonical-reading-sequence}
 

@@ -83,7 +83,8 @@ function internalHtmlHref(source: string, target: string, suffix: string): strin
   const sourceDirectory = posix.dirname(source)
   const targetHtml = target.replace(/\.md$/, '.html')
   const relative = posix.relative(sourceDirectory, targetHtml)
-  return `${relative || posix.basename(targetHtml)}${suffix}`
+  // VitePress prefixes numeric heading IDs with an underscore. Vivliostyle uses the numeric slug.
+  return `${relative || posix.basename(targetHtml)}${suffix.replace(/^#_(?=\d+-)/, '#')}`
 }
 function rewritePublicationLinks(source: string, markdown: string, included: Set<string>): string {
   return markdown.replace(markdownLinkPattern, (whole, rawHref: string, tail: string) => {

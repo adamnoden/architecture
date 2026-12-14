@@ -21,10 +21,11 @@ ASSETS = Path("assets/ade-door")
 REFERENCE_HOUSE = Path("reference-house/index.html")
 PREVIEW_HREF = "/architecture/door.html"
 PREVIEW_MARKER = "data-family-bath-preview"
-# Stage provenance and resize proof: project/ade/public-door-result.md.
+# Stage provenance is recorded in project/ade/public-door-result.md and
+# project/ccr/edit-propagation-integration-result.md.
 PINS = {
-    Path("door.html"): "65f32e3bd67cfbace6aed2f95169246c3b5d4f4aa9ec0510a89ce4a6fda33d9f",
-    ASSETS / "door-ChBIGV3K.js": "9a74f45915034ab4dad0a6fd31cb2a4b4e6cc96c38d5ee72cb5f617bb9a97e0f",
+    Path("door.html"): "cc0e340b8e82e3595d0ee1be046a2f82cbfe8af21c4817eb5bcb3b26278e2c47",
+    ASSETS / "door-SxOWVSBW.js": "95179273fc41e1307ccf4a275cefb7c8c832d396ea848a11e02cea655053d4c1",
     ASSETS / "door-Dhik-WQg.css": "58690d9b5fb89ce0d7ad92486002f2d0ec9757a0957a7c2734329addac4f3534",
     ASSETS / "plan-worker-CDJayAmM.js": "6029576d78f3d916cddac8f274c4feb5780649ebae27204d6145a184cf92704c",
 }

@@ -1,0 +1,46 @@
+# North-loggia roof seat at X7300
+
+**Reject the raised comparison as a complete roof seat.** The geometry locates a compression route from each heel to its portal. The proposed keeper has no authored continuation to portal steel. All four steel-to-padstone interfaces are compression-only, and the `/10` comparison has no qualified continuation below the pads. Carry forward a centred bearing shoe on the full-width bed, a separate inspectable keeper to each portal and an end cleat and tie to substructure at both ends. The tied seat needs a floor-edge and anchorage module before it can enter the house design.
+
+## Section and source authority
+
+The drawing and replay use the same current-compiler geometry and choice. The section cuts the paired heels at **X7300** and turns through their two portals to show the lower bearings. [Dimensioned section](studies/north-loggia-seat-decision-section.svg) · [Replay](studies/north-loggia-seat-closure.ts).
+
+HAD supplies the occupied plan and ring roof recipe. The exact `/10` structural comparison supplies the receiving wall and bearing geometry and lifts the first finished floor from Z3450 to Z3800. Translate the source wall-line eave Z7100 by that 350 mm difference to **Z7450**. [HAD source](../had/studies/water-replan.json) · [Structural comparison](studies/steel-precast-upper-envelope-core.json).
+
+The preserved comparison at `a28e9032ead55d7cf793d756cc7a88f796176ab0` adds 120 mm of member depth normal to the 25° pitch, or 132.405350 mm vertical. Its trial wall-line eave is Z7582.405350. The rejected X7505.625 control lies in a separate cut 205.625 mm east, where the full eave nose clashes with the hip. [Preserved raised comparison](https://github.com/adamnoden/architecture/pull/1753/files).
+
+The native receiver faces in the `/10` comparison are at Y8012.5–8152.5 court and Y11597.5–11737.5 garden. The proposed 140 × 140 mm heads at X7230–7370 are within the corresponding native steel-plan allocations. The proposed masonry top Z6830 carries 10 mm lower bedding, a 150 mm head block, 10 mm upper bedding and a 12 mm sole, from Z7000 to Z7012. The nominal 60 × 100 mm sole and its 80 × 120 mm set-out envelope are distinct. The 200 × 140 × 12 steel primary contributes shape only from the [welded member comparison](studies/current-house-welded-network.json). The local taper, load-introduction welds, access, imposed movement and roof end support remain detail duties.
+
+Gravity follows the primary and shoe through the finite upper bed, masonry and portal steel, then through east and west finite beds into the two lower loggia walls. The native lower bearings are centred on reaction axes X4459.375 and X7540.625, with 163.75 mm of nominal longitudinal contact per end and padstones at Z3260–3460. Existing pressure/contact screens give geometric and demand evidence. The support below the lower masonry and any positive tension path into it remain unauthored for this comparison.
+
+## One successor and its first input
+
+Keep the X7300 bearing plane and the comparison weather line while developing the centred bearing shoe. Support the bearing and keeper as separate compression and tension interfaces. A fixed and a translating heel can be considered once the complete roof supplies its restraint and movement law. Hold-downs must retain vertical capture through the declared motion. Opening a bed must not make the tie, masonry or air seal an accidental bearing. Keep access on the dry side and keep the primary and backup water routes independently supported and inspectable.
+
+Continue both portal ends through a mechanically connected cleat and inspectable dry-side tie into a dedicated outboard anchorage tied to verified substructure. The old RC caps serve only as a geometric comparator. At the widened `/10` lower wall faces X4213.75 and X7786.25, that stock gives only 13.75 mm of outboard overlap per side. An illustrative 40 mm passage about X4155 or X7845 at the pad centres intersects `west-gallery-north/P1` and `east-gallery-north/P1` at the court, and `north-west-inner/P3` and `north-east/P1` at the garden. The nearest court gap within the pad band is 47.5 mm against 60 mm for the passage plus the same 10 mm on each end used for this set-out challenge. A passage on the trial axes with a 55 mm illustrative cap-edge reserve reaches X4080 or X7920, 120 mm beyond the respective historical cap edge. The 222.5 mm offset from the beam end to the rod axis also requires an explicit local force path. These are geometric challenges, with no rod, edge-distance or cap resistance assigned.
+
+**STR-FLOOR-PORTAL owns the first input, with HAD.** Author the finite cleat, framed floor opening, dry tie and outboard anchorage module for `portal-court/east` through the `east-gallery-north/P1` floor edge. Check its fit and support independently at the three other named pads before repeating it. The module must preserve adjacent plank support, clear the occupied finish and arch, and establish the anchored connection through the cap into the supporting grid. The roof gate can then author the matching fixed/moving interface and solve the simultaneous heel action cases. The illustrative rod axes require their own reaction calculation at their actual force introduction points and with the local couples included once.
+
+## Reproducible limits
+
+The vertical diagnostic uses N positive downwards and the native west/east axes. At X7300 its signed unit increments are `77/986 N` west and `909/986 N` east. The replay keeps the one loaded court heel, the available upper path and the west lower interface in its deliberately failing witness, removing only `portal-court/east` lower restraint. The garden heel remains unloaded. The fixture establishes an interface failure and force/first-moment balance at the existing bearing axes. It supplies no real anchor demand, assembly capacity or site load. An intact successor witness establishes graph continuity only.
+
+For actual actions, ROF/STR need a same-case pair of force and moment vectors at the two heel points, contact/release state and imposed translation and rotation from the matched roof, crown, tie, collector and receivers. The preserved comparison changes the primary-centre-to-sole action lever from 200 to 162.924 mm. A tie axis at Z7072.924 would preserve the old primary-to-tie vertical separation. The tie and collector remain unauthored. Separate physical stock, permanent roof/seam/wet inventory and erection states from site load magnitudes. A bare 200 × 140 × 12 primary from Y7550 to Y12200 is 5.131 m long on the 25° slopes, or approximately 3.055 kN on the inherited steel-weight basis. Each 532.5 mm projected tail alone contributes about 0.350 kN and a 0.093 kNm bare-steel cut moment. The inherited structural tails need an explicit supported arrangement or separate disposition.
+
+At 25°, a normal pressure `p` on a sloped face with horizontal projected area `A` contributes `Fz = −pA` and `|Fy| = |pA| tan(25°)` on the north run, with opposite Y directions on the court and garden slopes. A suction case reverses both components. Use each pressure area's actual centroid and surface normal before distributing the wrench. The old equivalent-plan row pressures were vertical challenges. They supply neither lateral actions nor a coupled heel response. The 3585 mm heel spacing gives 2.581 mm free relative travel for the old 720 microstrain sensitivity. The complete roof restraint law determines the actual relative motion and secondary forces. Setting and receiver bedding allowances supply no operational movement.
+
+The existing per-member portal screen contains a generic roof-pressure proxy. The whole-floor ledger excludes it and already includes portal stock and provisional upper masonry. Replace any displaced masonry allowance and add actual head, shoe and hardware inventory once. Combine the signed roof actions only in the matched load case. Apply any action-point shift once. Lateral, imposed-movement, torque and local solid/contact resistance remain outside the vertical fixture.
+
+The raised trial's weather surface at the 200 mm eave noses lies at Z7489.144, outside the archived RWT added-pressure export's Z6000–7400 applicability range. Re-export actual formed drip edges, roof pressure faces, water routes and independent overflow with the changed weather geometry. In the earlier water/structure comparison, extending the primary to trial water pickups gives −4.0 and −24.0 mm hip clearance after setting. Keep water edges independently supported. [Preserved wet-edge comparison](https://github.com/adamnoden/architecture/blob/a9a9c245c62062306cde67efdd1fc4e21b7606ee/project/str/north-roof-fit.md).
+
+Run the source replay and redraw the A3 section with the same output.
+
+```sh
+node --import tsx project/str/studies/north-loggia-seat-closure.ts > /tmp/north-loggia-seat.json
+node project/str/studies/north-loggia-seat-decision-section.mjs \
+  /tmp/north-loggia-seat.json project/str/studies/north-loggia-seat-decision-section.svg
+node --import tsx --test compiler/reference-house/current-design-north-loggia-seat.test.ts
+```
+
+Reference design study. Actual roof and floor source bindings remain open for the successor. Construction release is outside this evidence.

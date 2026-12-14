@@ -1,0 +1,496 @@
+{
+  "status": "comparison",
+  "stationX_mm": 4450,
+  "sourceWingX_mm": [
+    4250,
+    5050
+  ],
+  "sameWingOutletsX_mm": [
+    4450.0,
+    4850.0
+  ],
+  "sectionY_mm": [
+    3987.5,
+    4147.5,
+    4250,
+    4255
+  ],
+  "outerLeafY_mm": [
+    4147.5,
+    4250
+  ],
+  "cavityY_mm": [
+    4097.5,
+    4147.5
+  ],
+  "glassY_mm": [
+    3987.5,
+    4097.5
+  ],
+  "coreY_mm": [
+    3847.5,
+    3987.5
+  ],
+  "beamY_mm": [
+    3650.0,
+    4250.0
+  ],
+  "wallFinishY_mm": 3820.5,
+  "groundSlabZ_mm": [
+    -380,
+    -180
+  ],
+  "backTurnTopZ_mm": 455,
+  "landingZ_mm": 0,
+  "landingRun_mm": 1500,
+  "landingDrop_mm": 30,
+  "spoutClearWidthHeight_mm": [
+    7,
+    20
+  ],
+  "perpendComparison": {
+    "spoutOutsideWidthBeforeBendsOrWeld_mm": 10.0,
+    "ordinaryWidth_mm": 10,
+    "ordinaryCentredSideGap_mm": 0.0,
+    "formedWidth_mm": 20,
+    "eccentricity_mm": 4,
+    "formedMinimumSideGap_mm": 1.0,
+    "formedMinimumSideGapWithGaugeStress_mm": 0.5
+  },
+  "opening": {
+    "id": "grand-court-entry-south",
+    "x_mm": [
+      5100.0,
+      6900.0
+    ],
+    "geometricEntryZ_mm": 15,
+    "qualifiedFirstSusceptibleZ_mm": null
+  },
+  "retainedJamb": {
+    "minRetainedDripClearOfStop_mm": 10.25,
+    "wingSaddleRise_mm": 4.0,
+    "wingSaddleRiseAfter4mmDifferential_mm": 0.0,
+    "adoptedByThisComparison": false
+  },
+  "deliberateMortarBypass": {
+    "projectionFromOuterLeaf_mm": 50,
+    "remainingDrainedGap_mm": 0.0,
+    "contactsInnerCavityBoundary": true,
+    "scope": "A synthetic mortar obstruction reaching the inner cavity boundary defeats separation. Transfer into the inner core is unqualified."
+  },
+  "inner": {
+    "material": "bonded brick comparator",
+    "bandZ_mm": [
+      -180,
+      -30
+    ],
+    "headerY_mm": [
+      3810.0,
+      4025.0
+    ],
+    "roomFinishY_mm": 3820.5,
+    "localConcreteCoreIds": [],
+    "separateConcreteCoreIds": [
+      "P46",
+      "P47",
+      "P24"
+    ],
+    "concreteSourceRole": "Historical pile-to-core paths in the pinned floor-pour comparison. No current complete material connectivity is inferred.",
+    "qualified": false
+  },
+  "cases": {
+    "baseline": {
+      "invertZ_mm": [
+        300.25,
+        290.25,
+        280,
+        279.5
+      ],
+      "backTurnTopZ_mm": 455,
+      "backUpstandFromRearInvert_mm": 154.75,
+      "gauge_mm": 1.5,
+      "bandZ_mm": [
+        120,
+        270
+      ],
+      "layers": [],
+      "faceGap_mm": 8.5,
+      "tipGap_mm": 8.0,
+      "governingGap_mm": 8.5,
+      "jambDripClearOfStop_mm": 10.25,
+      "status": "open",
+      "stress": {
+        "slateBand": false,
+        "spoutSetDown_mm": 0,
+        "bandRise_mm": 0,
+        "finishCanReachTip": false
+      }
+    },
+    "candidate": {
+      "invertZ_mm": [
+        300.25,
+        290.25,
+        280,
+        279.5
+      ],
+      "backTurnTopZ_mm": 455,
+      "backUpstandFromRearInvert_mm": 154.75,
+      "gauge_mm": 1.5,
+      "bandZ_mm": [
+        120,
+        250
+      ],
+      "layers": [
+        {
+          "material": "bedding",
+          "z_mm": [
+            120,
+            130
+          ]
+        },
+        {
+          "material": "masonry",
+          "z_mm": [
+            130,
+            195
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            195,
+            205
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            205,
+            210
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            210,
+            220
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            220,
+            225
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            225,
+            235
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            235,
+            240
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            240,
+            250
+          ]
+        }
+      ],
+      "faceGap_mm": 28.5,
+      "tipGap_mm": 28.0,
+      "governingGap_mm": 28.5,
+      "jambDripClearOfStop_mm": 10.25,
+      "status": "open",
+      "stress": {
+        "slateBand": true,
+        "spoutSetDown_mm": 0,
+        "bandRise_mm": 0,
+        "finishCanReachTip": false
+      }
+    },
+    "adverse": {
+      "invertZ_mm": [
+        296.25,
+        286.25,
+        276,
+        275.5
+      ],
+      "backTurnTopZ_mm": 451,
+      "backUpstandFromRearInvert_mm": 154.75,
+      "gauge_mm": 1.5,
+      "bandZ_mm": [
+        120,
+        255
+      ],
+      "layers": [
+        {
+          "material": "bedding",
+          "z_mm": [
+            120,
+            130
+          ]
+        },
+        {
+          "material": "masonry",
+          "z_mm": [
+            130,
+            195
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            195,
+            205
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            205,
+            210
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            210,
+            220
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            220,
+            225
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            225,
+            235
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            235,
+            240
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            240,
+            250
+          ]
+        }
+      ],
+      "faceGap_mm": 19.5,
+      "tipGap_mm": 19.0,
+      "governingGap_mm": 19.0,
+      "jambDripClearOfStop_mm": 14.25,
+      "status": "open",
+      "stress": {
+        "slateBand": true,
+        "spoutSetDown_mm": 4,
+        "bandRise_mm": 5,
+        "finishCanReachTip": true
+      }
+    },
+    "layerSensitivity": {
+      "invertZ_mm": [
+        296.25,
+        286.25,
+        276,
+        275.5
+      ],
+      "backTurnTopZ_mm": 451,
+      "backUpstandFromRearInvert_mm": 154.75,
+      "gauge_mm": 2.0,
+      "bandZ_mm": [
+        120,
+        262.5
+      ],
+      "layers": [
+        {
+          "material": "bedding",
+          "z_mm": [
+            120,
+            131.5
+          ]
+        },
+        {
+          "material": "masonry",
+          "z_mm": [
+            131.5,
+            198.5
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            198.5,
+            210.0
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            210.0,
+            216.0
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            216.0,
+            227.5
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            227.5,
+            233.5
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            233.5,
+            245.0
+          ]
+        },
+        {
+          "material": "slate",
+          "z_mm": [
+            245.0,
+            251.0
+          ]
+        },
+        {
+          "material": "bedding",
+          "z_mm": [
+            251.0,
+            262.5
+          ]
+        }
+      ],
+      "faceGap_mm": 11.5,
+      "tipGap_mm": 11.0,
+      "governingGap_mm": 11.0,
+      "jambDripClearOfStop_mm": 14.25,
+      "status": "open",
+      "stress": {
+        "slateBand": true,
+        "spoutSetDown_mm": 4,
+        "bandRise_mm": 0,
+        "finishCanReachTip": true,
+        "layerRise_mm": {
+          "masonry": 2,
+          "bedding": 1.5,
+          "slate": 1
+        },
+        "gaugeRise_mm": 0.5
+      }
+    },
+    "contact": {
+      "invertZ_mm": [
+        296.25,
+        286.25,
+        276,
+        275.5
+      ],
+      "backTurnTopZ_mm": 451,
+      "backUpstandFromRearInvert_mm": 154.75,
+      "gauge_mm": 1.5,
+      "bandZ_mm": [
+        120,
+        274.5
+      ],
+      "layers": [],
+      "faceGap_mm": 0.0,
+      "tipGap_mm": -0.5,
+      "governingGap_mm": 0.0,
+      "jambDripClearOfStop_mm": 14.25,
+      "status": "contact",
+      "stress": {
+        "slateBand": false,
+        "spoutSetDown_mm": 4,
+        "bandRise_mm": 4.5,
+        "finishCanReachTip": false
+      }
+    },
+    "tipContact": {
+      "invertZ_mm": [
+        296.25,
+        286.25,
+        276,
+        275.5
+      ],
+      "backTurnTopZ_mm": 451,
+      "backUpstandFromRearInvert_mm": 154.75,
+      "gauge_mm": 1.5,
+      "bandZ_mm": [
+        120,
+        274
+      ],
+      "layers": [],
+      "faceGap_mm": 0.5,
+      "tipGap_mm": 0.0,
+      "governingGap_mm": 0.0,
+      "jambDripClearOfStop_mm": 14.25,
+      "status": "contact",
+      "stress": {
+        "slateBand": false,
+        "spoutSetDown_mm": 4,
+        "bandRise_mm": 4,
+        "finishCanReachTip": true
+      }
+    },
+    "overlap": {
+      "invertZ_mm": [
+        296.25,
+        286.25,
+        276,
+        275.5
+      ],
+      "backTurnTopZ_mm": 451,
+      "backUpstandFromRearInvert_mm": 154.75,
+      "gauge_mm": 1.5,
+      "bandZ_mm": [
+        120,
+        275
+      ],
+      "layers": [],
+      "faceGap_mm": -0.5,
+      "tipGap_mm": -1.0,
+      "governingGap_mm": -0.5,
+      "jambDripClearOfStop_mm": 14.25,
+      "status": "overlap",
+      "stress": {
+        "slateBand": false,
+        "spoutSetDown_mm": 4,
+        "bandRise_mm": 5,
+        "finishCanReachTip": false
+      }
+    }
+  },
+  "qualification": {
+    "claim": "Working geometry only. The normal outlet clearance is separate from capillary, water and structural admission.",
+    "slateAndBeds": "Declared comparison sizes, not product or workmanship tolerances. Qualify actual DPC-use slate, thickness, fully supporting bedding, strength, seating, movement, staggered transverse joints and ends. No thin slip or bed is credited as a proven single barrier.",
+    "waterAndBypasses": "Qualify spout and formed joint set-out through the outer leaf, removable access, splash, lower wall wetting, back-turn/ends, mortar and pointing/finish bridges, and masonry-to-floor continuity. The distinct low jamb/apron stays on its retained geometry.",
+    "repair": "Demonstrate clearing and inspection from the court through the exposed outlet and record the separately released joint if a nozzle must be replaced. Neither integral tray nor loaded slate band has a proven replacement without opening masonry."
+  }
+}

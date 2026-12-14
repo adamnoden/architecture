@@ -11,7 +11,7 @@ const output = resolve('node_modules/.cache/ovids-house/homepage-proof')
 assert.ok(existsSync(resolve(root, 'index.html')), 'Build the website before browser review')
 mkdirSync(output, { recursive: true })
 const workingEditionPath = '/architecture/ovids-house.pdf'
-const readPdfLink = '.home-actions ::-p-aria([name="Read the PDF"][role="link"])'
+const readPdfLink = '.home-actions ::-p-aria([name="Read the Technical Edition"][role="link"])'
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.ico': 'image/x-icon' }
 const server = createServer((request, response) => {
   try {

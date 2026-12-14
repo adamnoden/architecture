@@ -102,12 +102,12 @@ function renderFacts() {
   btn('redo').disabled = timeline.cursor === timeline.centres.length
   el('draft-status').textContent = `Browser draft · ${timeline.cursor} kept edit${timeline.cursor === 1 ? '' : 's'} · revision ${state.revision}`
 }
-async function refreshSaved() {
+async function refreshSaved(compiled?: Plans) {
   const epoch = ++displayEpoch; const current = state
   savedPlans = undefined; drawPlan('plan', undefined); drawPlan('saved-plan', undefined)
   el('plan-caption').textContent = 'Rebuilding kept plan…'
   try {
-    const plans = await requestPlans(current.design, uid())
+    const plans = compiled ?? await requestPlans(current.design, uid())
     if (epoch !== displayEpoch || current !== state) return
     savedPlans = plans
     if (!reviewed) { drawPlan('plan', plans.FIRST, true); el('plan-caption').textContent = `Kept browser draft · revision ${state.revision}` }
@@ -167,19 +167,23 @@ el('position-form').addEventListener('submit', async event => {
     : 'Proposal ready. Compare the plan and review the held checks before keeping it.')
   el('review-heading').focus()
 })
-async function persist(next: EditorState, nextTimeline: DoorTimeline, stillCurrent: () => boolean = () => true) {
+type CheckedDraft = { readonly state: EditorState; readonly plans: Plans }
+
+async function persist(next: EditorState, nextTimeline: DoorTimeline, checked?: CheckedDraft, stillCurrent: () => boolean = () => true) {
   if (saving) throw new Error('A draft save is already pending')
   const held = saveHold(); const locks = navigator.locks
   if (held || !locks) throw new Error(`${held || 'Browser saving is unavailable.'} Nothing was saved. You can download a file instead.`)
   const base = state; const captured = intent
   saving = true; renderReviewActions(); btn('undo').disabled = true; btn('redo').disabled = true; btn('import').disabled = true
   try {
+    // A draft that passes snapshot admission can still cross a plan junction.
+    const plans = checked?.state === next ? checked.plans : await requestPlans(next.design, uid())
     await locks.request(doorStorageKey, () => {
       if (base !== state || captured !== intent || !stillCurrent()) throw new Error('The draft, proposed position or imported file changed while waiting to save. Review again.')
       if (localStorage.getItem(doorStorageKey) !== storedRaw) throw new Error('Another tab changed this draft. Reload to use its latest checkpoint; this proposal has not been saved.')
       const raw = packTimeline(nextTimeline)
       localStorage.setItem(doorStorageKey, raw)
-      storedRaw = raw; state = next; timeline = nextTimeline; renderFacts(); void refreshSaved()
+      storedRaw = raw; state = next; timeline = nextTimeline; renderFacts(); void refreshSaved(plans)
     })
   } finally {
     saving = false; btn('import').disabled = false; renderFacts(); renderReviewActions()
@@ -204,12 +208,12 @@ function currentReview() {
   if (result.status === 'rejected' || JSON.stringify(result.state.design) !== JSON.stringify(review.state.design)) {
     invalidate(); error('Proposal no longer matches the current draft. Review again.'); return
   }
-  return { review, state: result.state }
+  return review
 }
 btn('commit').addEventListener('click', async () => {
   const current = currentReview()
   if (!current) return
-  try { await persist(current.state, appendTimeline(timeline, current.review.centre)); closeProposal('draft-status'); message('Kept in this browser draft. The actual house is unchanged.') }
+  try { await persist(current.state, appendTimeline(timeline, current.centre), current); closeProposal('draft-status'); message('Kept in this browser draft. The actual house is unchanged.') }
   catch (reason) { error(`Could not save. Proposal remains uncommitted: ${String(reason)}`) }
 })
 for (const direction of ['undo', 'redo'] as const) btn(direction).addEventListener('click', async () => {
@@ -229,23 +233,30 @@ btn('export-proposal').addEventListener('click', () => {
   if (!current) return
   // This file is the still-displayed review, not the latest checkpoint. No
   // storage read, lock or write is needed for a detached proposal download.
-  exportDraft(current.review.state, 'ovid-family-bath-door-proposal.json')
+  exportDraft(current.state, 'ovid-family-bath-door-proposal.json')
   message(`Download requested. This tab’s kept draft is unchanged (${doorCentre(state)} mm).`)
 })
 const fileInput = el<HTMLInputElement>('draft-file')
 btn('import').addEventListener('click', () => fileInput.click())
 fileInput.addEventListener('change', async () => {
-  const selectedImport = ++importIntent
   const file = fileInput.files?.[0]; fileInput.value = ''; if (!file) return
+  const selectedImport = ++importIntent
   importPending = selectedImport
   withdrawReview('Reading the selected draft. Nothing has changed yet.')
   const base = state; const captured = intent
+  const stillCurrent = () => state === base && intent === captured && selectedImport === importIntent
   try {
     const text = await file.text()
-    if (state !== base || intent !== captured || selectedImport !== importIntent) { message('The draft, proposal or selected file changed while reading. Import again.'); return }
+    if (!stillCurrent()) throw new Error('The draft or proposal changed while reading the selected file. Import again.')
     const imported = requireDoorDesign(loadDesignDraft(text, uid()), nominal)
-    await persist(imported, initialTimeline(imported), () => selectedImport === importIntent); closeProposal('draft-status'); message('Imported into this browser draft. Imported design starts with empty history.')
-  } catch (reason) { error(`Import rejected; kept draft unchanged. ${String(reason)}`) }
+    const plans = await requestPlans(imported.design, uid())
+    if (!stillCurrent()) throw new Error('The draft or proposal changed while checking the imported plan. Import again.')
+    await persist(imported, initialTimeline(imported), { state: imported, plans }, stillCurrent)
+    closeProposal('draft-status')
+    message('Imported into this browser draft. Imported design starts with empty history.')
+  } catch (reason) {
+    if (importPending === selectedImport) error(`Import rejected; kept draft unchanged. ${String(reason)}`)
+  }
   finally {
     if (importPending === selectedImport) {
       importPending = undefined

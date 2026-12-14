@@ -48,7 +48,7 @@ const placements: readonly FigurePlacement[] = [
   {
     entryId: 'part-iii',
     anchor:
-      'The Physical Service Index asks for enough durable, local information that a future competent person can find primary systems and isolations even when the original software, contractor or owner is gone.',
+      'The Physical Service Index asks for enough durable, local information that a future competent person can find primary systems and isolations even when the original software, contractor or owner is gone. A degraded-stewardship test imposes the corresponding limit: the physical building should remain recoverable if that index or its richer digital records later degrade.',
     image: '../docs/manuscript/figures/pattern-language-fields-sequence.svg',
     alt: 'Pattern-language fields and one generative service-topology sequence',
     caption:
@@ -104,7 +104,11 @@ export function applyPublicationFigures(entryId: string, markdown: string): stri
     }
 
     const end = first + placement.anchor.length
-    markdown = `${markdown.slice(0, end)}\n\n${figureBlock(placement)}${markdown.slice(end)}`
+    const rest = markdown.slice(end)
+    if (rest.trim() && !/^\r?\n[ \t]*\r?\n/.test(rest)) {
+      throw new Error(`${figureLabel(placement)} anchor ends inside a paragraph in ${entryId}.`)
+    }
+    markdown = `${markdown.slice(0, end)}\n\n${figureBlock(placement)}${rest}`
   }
 
   return linkPlateCaptions(entryId, applyPublicationPlates(entryId, markdown))

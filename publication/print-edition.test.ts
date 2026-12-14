@@ -24,3 +24,17 @@ test('the print dummy selects sixteen leaves and omits the technical appendix', 
   assert.match(source, /The Reference House is an unbuilt design study\./)
   assert.match(source, /https:\/\/adamnoden\.github\.io\/architecture\/ovids-house\.pdf/)
 })
+
+test('public releases and failure-path artifacts allow only the standard and primer PDFs', () => {
+  const full = 'publication/dist/ovids-house.pdf'
+  const primer = 'publication/dist/ovids-house-primer.pdf'
+  const validate = read('../.github/workflows/validate-pr.yml')
+  const artifacts = validate.split('- name: Retain candidate publication PDFs for visual review')[1].split('- name:')[0]
+  assert.ok(artifacts.includes("hashFiles('" + full + "', '" + primer + "')"))
+  assert.deepEqual(artifacts.split(/\n/).map(line => line.trim()).filter(line => line.startsWith('publication/')), [full, primer])
+  assert.doesNotMatch(artifacts, /\*|print-edition/)
+  const pages = read('../.github/workflows/docs-pages.yml')
+  assert.doesNotMatch(pages, /publication\/dist\/[^\s]*\*|print-edition/)
+  assert.match(pages, /publication\/dist\/ovids-house\.pdf/)
+  assert.match(pages, /publication\/dist\/ovids-house-primer\.pdf/)
+})
