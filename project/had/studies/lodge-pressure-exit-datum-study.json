@@ -1,0 +1,55 @@
+{
+  "schema": "had-lodge-pressure-exit-datum-study/1",
+  "authority": "private-unselected-pre-site-comparison",
+  "main": "54bf6bc13fa384d015af884000acf9031a216392",
+  "sources": {
+    "archivedPatchSHA256": "2508202a6ea9c9baba47ec1ace714d472b3341461544295004f184ad78adfd2e",
+    "files": {
+      "project/had/studies/boundary-service-lodge.json": "edccc843f1829bf583e517095442ad9fe481da53",
+      "project/had/boundary-service-lodge-options-result.md": "3fa7801ea88fd36391322e813028e0cfb005ff1d",
+      "project/had/inlet-resolution.md": "5d22d78eb1a8a14175941d026d2052229b9b7bba",
+      "project/had/studies/inlet-split-plant-room-candidate.json": "0c1ae72ef1555b4ceca31f61d6fa7b6cf02a8eb8"
+    }
+  },
+  "houseFromOccupiedTranslationMm": [
+    0,
+    0,
+    530
+  ],
+  "plantCutOccupiedMm": [
+    12130,
+    3975,
+    1000
+  ],
+  "dockComparison": {
+    "xMm": 14230,
+    "deckTopOccupiedZMm": -26,
+    "riseFromLocalGradeMm": 1774
+  },
+  "lodgeComparison": {
+    "clearLocalPlanMm": [
+      600,
+      600
+    ],
+    "minSeparationToElectricalCellTrialMm": 1000,
+    "genericRunBenchmarkMm": 12000,
+    "genericCrownCoverBenchmarkMm": 900,
+    "genericTubeODMm": 32
+  },
+  "unselectedPressureFaceHouseMm": [
+    17700,
+    3975,
+    -1100
+  ],
+  "requiredSourceJoin": {
+    "lodgeToHouseTransform": null,
+    "pressureFaceProductDatum": null,
+    "fixedChamberFaces": null,
+    "chamberAndContinuationGradeProfile": null,
+    "providerIsolation": null,
+    "privateB0AndDownstreamCuts": null,
+    "retainedReleaseAxesAndStrokes": null,
+    "dryToolAndReceivingRestEnvelopes": null
+  },
+  "adoption": false
+}
