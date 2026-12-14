@@ -101,6 +101,7 @@ try {
       filter: scheme === 'dark' ? 'invert(0.82)' : 'none'
     }, `Homepage drawing must sit on the page paper without a caption at ${width}px (${scheme})`)
     assert.equal(await page.$('.home-note'), null, 'The standalone homepage note must stay removed')
+    assert.equal(await page.$('.site-build-provenance'), null, 'Build provenance belongs to the dataplate, not the reader footer')
     assert.deepEqual(await page.$$eval('.home-utility a', (links) =>
       links.map((a) => [a.textContent.trim(), a.getAttribute('href')])), [['Reading guide', '/architecture/reading-guide']])
     assert.doesNotMatch(result.copy, /Project map|Build and verification|What is authoritative|current project brief excludes flat roofs/)
@@ -199,6 +200,7 @@ try {
   await page.setJavaScriptEnabled(false)
   await page.goto(base, { waitUntil: 'networkidle0' })
   assert.equal((await page.$$('.home-actions a')).length, 2)
+  assert.equal(await page.$('.site-build-provenance'), null, 'Server-rendered homepage must not show a build stamp')
   assert.match(await page.$eval('.vp-doc', (e) => e.innerText), /Ovid’s House explores/)
   assert.deepEqual(report.errors, [], 'Browser JavaScript errors')
   report.result = 'PASS'
