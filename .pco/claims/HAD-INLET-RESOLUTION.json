@@ -1,42 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 96,
-  "state": "released",
-  "leaseId": "de1300bb-feb4-4068-87a0-3ca391f34954",
+  "generation": 97,
+  "state": "claimed",
+  "leaseId": "8b608d45-ede8-4770-a057-fc78864974ac",
   "holder": {
-    "kind": "codex",
-    "label": "Codex GZR-04 Plant support"
+    "kind": "chatgpt",
+    "label": "Wick Lodge exit datum evidence"
   },
-  "claimedAt": "2026-12-13T10:20:58.252Z",
-  "heartbeatAt": "2026-12-13T12:36:31.000Z",
-  "expiresAt": "2026-12-13T12:36:31.000Z",
-  "checkpoint": {
-    "evidence": "PR #1785 exact head e47d92d1; independent 20/20 focused tests and release run 49098393192",
-    "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
-  },
-  "branch": "work/codex-plant-support-transfer-20261213",
+  "claimedAt": "2026-12-14T00:28:34.181Z",
+  "heartbeatAt": "2026-12-14T00:28:34.181Z",
+  "expiresAt": "2026-12-14T03:28:34.181Z",
+  "branch": "work/wick-had-lodge-datum-20261213",
+  "note": "Three additive held Lodge datum study files only; no lifecycle or installed route.",
   "predecessor": {
-    "leaseId": "215a3904-c309-4f43-bd6d-a9aad83aa5f2",
-    "generation": 95,
-    "branch": "work/wick-had-plant-guarded-rest-20261213",
-    "pr": 1779,
+    "leaseId": "de1300bb-feb4-4068-87a0-3ca391f34954",
+    "generation": 96,
+    "branch": "work/codex-plant-support-transfer-20261213",
+    "pr": 1785,
     "checkpoint": {
-      "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
-      "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
+      "evidence": "PR #1785 exact head e47d92d1; independent 20/20 focused tests and release run 49098393192",
+      "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
     }
   },
   "recoverySource": {
-    "leaseId": "215a3904-c309-4f43-bd6d-a9aad83aa5f2",
-    "generation": 95,
-    "branch": "work/wick-had-plant-guarded-rest-20261213",
-    "pr": 1779,
+    "leaseId": "de1300bb-feb4-4068-87a0-3ca391f34954",
+    "generation": 96,
+    "branch": "work/codex-plant-support-transfer-20261213",
+    "pr": 1785,
     "checkpoint": {
-      "evidence": "Draft #1779 exact 4-file a89103d2 on 2bc6d03a; local actual-source geometry replay and five tests passed, no operation permission.",
-      "next": "Await exact protected validation; verify comparison only, then hand off without acceptance or lifecycle change."
+      "evidence": "PR #1785 exact head e47d92d1; independent 20/20 focused tests and release run 49098393192",
+      "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
     }
-  },
-  "pr": 1785,
-  "releasedAt": "2026-12-13T12:36:31.000Z",
-  "releaseReason": "handoff"
+  }
 }
