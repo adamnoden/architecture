@@ -8,9 +8,11 @@ on:
       - 'project/ade/browser-editor-result.md'
       - 'project/ade/door-workflow*'
       - 'project/ade/door-pages-*'
+      - 'project/ade/room-use-*'
       - 'docs/reference-house/README.md'
       - '.vitepress/config.ts'
       - 'scripts/assemble-family-bath-pages.py'
+      - 'scripts/assemble-study-room-use-pages.py'
       - '.github/workflows/docs-pages.yml'
       - 'compiler/reference-house/current-design/**'
       - 'project/str/studies/**'
@@ -21,6 +23,12 @@ on:
       - '.nvmrc'
       - 'package.json'
       - 'package-lock.json'
+      # The Study basis fingerprints native compiler and source inputs outside ADE.
+      - 'compiler/**'
+      - 'project/**'
+      - 'docs/reference-house/**'
+      - 'scripts/compile-current-design.ts'
+      - 'tsconfig.json'
       - '.github/workflows/ade-browser-editor-proof.yml'
   workflow_dispatch:
 
@@ -189,3 +197,74 @@ jobs:
             ${{ runner.temp }}/door-review/recovery/*.png
             ${{ runner.temp }}/door-review/recovery/recovery-results.json
             ${{ runner.temp }}/door-review/public-assembly.json
+
+  room-use:
+    name: Study room-use Chrome and guarded Pages assembly
+    needs: scope
+    if: needs.scope.outputs.run != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      ADE_REVIEW_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.ADE_REVIEW_HEAD }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            project/str/studies/cage-requirements.txt
+            project/str/studies/vertical-floor-requirements.txt
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install locked tooling and numerical dependencies
+        run: |
+          npm ci --no-audit --no-fund
+          python -m pip install -r project/str/studies/cage-requirements.txt -r project/str/studies/vertical-floor-requirements.txt playwright==1.62.0
+      - name: Check room-use contract, native evidence and draft persistence
+        env:
+          NODE_OPTIONS: --max-old-space-size=384 --max-semi-space-size=8
+        run: |
+          node --import tsx --test compiler/reference-house/room-use-intent.test.ts project/ade/room-use-draft.test.ts
+          node --import tsx --test compiler/reference-house/current-design-room-use-evidence.test.ts
+      - name: Build and identify the static review candidate
+        run: |
+          test "$(git rev-parse HEAD)" = "$ADE_REVIEW_HEAD"
+          mkdir -p "$RUNNER_TEMP/ade-room-use/evidence"
+          node --max-old-space-size=384 --max-semi-space-size=8 node_modules/vite/bin/vite.js build --config project/ade/browser-editor/vite.room-use.config.ts --outDir "$RUNNER_TEMP/ade-room-use/dist"
+          git show -s --format='commit %H%ntree %T' > "$RUNNER_TEMP/ade-room-use/evidence/checkout.txt"
+          (
+            cd "$RUNNER_TEMP/ade-room-use/dist"
+            find . -type f -print0 | sort -z | xargs -0 sha256sum
+          ) > "$RUNNER_TEMP/ade-room-use/evidence/artifact-sha256.txt"
+      - name: Exercise the static candidate in Chrome
+        env:
+          NODE_OPTIONS: --max-old-space-size=384 --max-semi-space-size=8
+        run: |
+          google-chrome --version
+          python project/ade/room-use-workflow-test.py --dist "$RUNNER_TEMP/ade-room-use/dist" --evidence "$RUNNER_TEMP/ade-room-use/evidence/chrome"
+      - name: Prove ordinary Pages assembly and default-off rollback
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python project/ade/room-use-pages-release-test.py "$RUNNER_TEMP/ade-room-use/dist" "$RUNNER_TEMP/ade-room-use/evidence/public-assembly.json"
+      - name: Retain the static Study review candidate
+        uses: actions/upload-artifact@v6
+        with:
+          name: study-room-use-static-review
+          path: ${{ runner.temp }}/ade-room-use/dist
+          if-no-files-found: error
+      - name: Retain the exact-head Chrome evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: study-room-use-release-evidence
+          path: ${{ runner.temp }}/ade-room-use/evidence

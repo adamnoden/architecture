@@ -83,13 +83,27 @@ export default withMermaid(
           }
         })
         // Site-only: do not put browser controls in the shared book source.
-        md.core.ruler.before('public-routes', 'family-bath-pages-link', (state) => {
+        md.core.ruler.before('public-routes', 'editor-pages-links', (state) => {
           const realPath = state.env.realPath ?? state.env.path
           if (!realPath || relative(process.cwd(), realPath).split(sep).join('/') !== 'docs/reference-house/README.md') return
 
-          const admission = process.env.OVID_FAMILY_BATH_PAGES_ADMITTED
-          if (admission === undefined || admission === '' || admission === 'false') return
-          if (admission !== 'true') throw new Error('Invalid Family Bath Pages build admission')
+          const previews = [
+            {
+              admission: process.env.OVID_FAMILY_BATH_PAGES_ADMITTED,
+              name: 'Family Bath',
+              html: `<p><a data-family-bath-preview="true" href="${siteBase}door.html" target="_self">Try moving the Family Bath door</a> in Chrome. It changes the first-floor plan preview, not the house.</p>\n`,
+            },
+            {
+              admission: process.env.OVID_STUDY_ROOM_USE_PAGES_ADMITTED,
+              name: 'Study room use',
+              html: `<p><a data-study-room-use-preview="true" href="${siteBase}room-use.html" target="_self">Try changing the Study's use</a> in Chrome. Compare a dry reading room and see which technical evidence needs reassessment.</p>\n`,
+            },
+          ].filter(({ admission, name }) => {
+            if (admission === undefined || admission === '' || admission === 'false') return false
+            if (admission !== 'true') throw new Error(`Invalid ${name} Pages build admission`)
+            return true
+          })
+          if (!previews.length) return
 
           const tokens = state.tokens
           const headings = tokens.flatMap((token, index) =>
@@ -101,13 +115,16 @@ export default withMermaid(
               tokens[heading + 3]?.type !== 'paragraph_open' || intro?.type !== 'inline' ||
               !intro.children?.some(token => token.type === 'link_open' && token.attrGet('href') === '../drawings.md') ||
               tokens[heading + 5]?.type !== 'paragraph_close') {
-            throw new Error('Expected one Reference House Drawings introduction for the Family Bath Pages link')
+            throw new Error('Expected one Reference House Drawings introduction for the editor Pages links')
           }
 
-          const preview = new state.Token('html_block', '', 0)
-          preview.block = true
-          preview.content = `<p><a data-family-bath-preview="true" href="${siteBase}door.html" target="_self">Try moving the Family Bath door</a> in Chrome. It changes the first-floor plan preview, not the house.</p>\n`
-          tokens.splice(heading + 6, 0, preview)
+          const links = previews.map(({ html }) => {
+            const preview = new state.Token('html_block', '', 0)
+            preview.block = true
+            preview.content = html
+            return preview
+          })
+          tokens.splice(heading + 6, 0, ...links)
         })
       }
     },
