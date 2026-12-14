@@ -8,6 +8,8 @@ next:
 
 [Read the Technical Edition (PDF)](/ovids-house.pdf), or start with the [Preface](manuscript/preface.md) to read the book here.
 
+For a shorter introduction, [read the Primer (PDF)](/ovids-house-primer.pdf).
+
 ## The book {#read-the-architectural-argument}
 
 1. [Preface](manuscript/preface.md)
