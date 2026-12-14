@@ -9,12 +9,12 @@
     "label": "wick-loft-evidence"
   },
   "claimedAt": "2026-12-14T10:25:16.457Z",
-  "heartbeatAt": "2026-12-14T10:25:16.457Z",
-  "expiresAt": "2026-12-14T12:25:16.457Z",
+  "heartbeatAt": "2026-12-14T10:25:57.030Z",
+  "expiresAt": "2026-12-14T12:25:57.030Z",
   "checkpoint": {
-    "evidence": "Recover exact released #1791 head a2916074831bbe1ef0c7d27482f08c3819a01b91 note blob 7075467106de9ecba831005ad59036069824e070, preserving original branch.",
-    "next": "Submit the verified evidence-only note against actual main; require normal validation and canonical publication preflight.",
-    "blocker": "Installed soffit and supporting reaction remain unverified; no adopted geometry."
+    "evidence": "Exact #1801 ae5a0ea5a6c06e069d970683ebbb227cf5aefda2 from main 0032f40b5009858cea38a50e713d85b3270561b6 and released #1791 head; single stair note +16/-0 with original reviewed bytes.",
+    "next": "Wait for normal exact-head full validation and canonical publication preflight, then check latest main and lease before expected-head protected merge.",
+    "blocker": "Candidate is evidence only; installed support and finite section remain unverified."
   },
   "branch": "work/wick-loft-evidence-20261214",
   "note": "Owner-directed handoff, one reviewed evidence note only. Connector-only compare-and-swap acquisition; no canonical CLI execution claimed.",
@@ -39,5 +39,6 @@
       "next": "Monitor STR and IAS successors on the desk order. After the slot is available, join actual main, run normal exact-head validation and fresh canonical publication preflight, then verify an expected-head merge.",
       "blocker": "The evidence note is validated on its earlier base; adopted route remains withheld at the inboard midlanding load path. The local executor is offline."
     }
-  }
+  },
+  "pr": 1801
 }
