@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 10,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-loft-evidence"
   },
   "claimedAt": "2026-12-14T10:25:16.457Z",
-  "heartbeatAt": "2026-12-14T10:25:57.030Z",
-  "expiresAt": "2026-12-14T12:25:57.030Z",
+  "heartbeatAt": "2026-12-14T11:40:31.727Z",
+  "expiresAt": "2026-12-14T11:40:31.727Z",
   "checkpoint": {
     "evidence": "Exact #1801 ae5a0ea5a6c06e069d970683ebbb227cf5aefda2 from main 0032f40b5009858cea38a50e713d85b3270561b6 and released #1791 head; single stair note +16/-0 with original reviewed bytes.",
     "next": "Wait for normal exact-head full validation and canonical publication preflight, then check latest main and lease before expected-head protected merge.",
@@ -40,5 +40,7 @@
       "blocker": "The evidence note is validated on its earlier base; adopted route remains withheld at the inboard midlanding load path. The local executor is offline."
     }
   },
-  "pr": 1801
+  "pr": 1801,
+  "releasedAt": "2026-12-14T11:40:31.727Z",
+  "releaseReason": "handoff"
 }
