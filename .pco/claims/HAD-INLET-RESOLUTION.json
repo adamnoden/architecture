@@ -9,8 +9,8 @@
     "label": "Wick Lodge exit datum evidence"
   },
   "claimedAt": "2026-12-14T00:28:34.181Z",
-  "heartbeatAt": "2026-12-14T00:29:43.294Z",
-  "expiresAt": "2026-12-14T01:14:43.294Z",
+  "heartbeatAt": "2026-12-14T00:30:47.460Z",
+  "expiresAt": "2026-12-14T03:30:47.460Z",
   "branch": "work/wick-had-lodge-datum-20261213",
   "note": "Three additive held Lodge datum study files only; no lifecycle or installed route.",
   "predecessor": {
@@ -33,5 +33,9 @@
       "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
     }
   },
-  "pr": 1797
+  "pr": 1797,
+  "checkpoint": {
+    "evidence": "Draft #1797 exact e152ddb446e1959238f32e8eb53991b859c84328; three additive held Lodge datum files; native focused replay 5/5.",
+    "next": "Await normal exact-head CI and separate protected publication decision. Keep Lodge placement and incoming route held without lifecycle transition."
+  }
 }
