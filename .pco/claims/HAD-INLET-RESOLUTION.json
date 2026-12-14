@@ -1,43 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 97,
-  "state": "released",
-  "leaseId": "8b608d45-ede8-4770-a057-fc78864974ac",
+  "generation": 98,
+  "state": "claimed",
+  "leaseId": "8b334d2b-9f01-4f9f-9c4f-2945165cf95f",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Lodge exit datum evidence"
+    "label": "Wick Plant-only Lodge local chamber comparison"
   },
-  "claimedAt": "2026-12-14T00:28:34.181Z",
-  "heartbeatAt": "2026-12-14T01:56:24.199Z",
-  "expiresAt": "2026-12-14T01:56:24.199Z",
-  "branch": "work/wick-had-lodge-datum-20261213",
-  "note": "Three additive held Lodge datum study files only; no lifecycle or installed route.",
+  "claimedAt": "2026-12-14T23:58:11.433Z",
+  "heartbeatAt": "2026-12-14T23:58:11.433Z",
+  "expiresAt": "2026-12-15T00:43:11.433Z",
+  "branch": "work/wick-lodge-plant-chamber-20261214",
   "predecessor": {
-    "leaseId": "de1300bb-feb4-4068-87a0-3ca391f34954",
-    "generation": 96,
-    "branch": "work/codex-plant-support-transfer-20261213",
-    "pr": 1785,
+    "leaseId": "8b608d45-ede8-4770-a057-fc78864974ac",
+    "generation": 97,
+    "branch": "work/wick-had-lodge-datum-20261213",
+    "pr": 1797,
     "checkpoint": {
-      "evidence": "PR #1785 exact head e47d92d1; independent 20/20 focused tests and release run 49098393192",
-      "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
+      "evidence": "Draft #1797 exact e152ddb446e1959238f32e8eb53991b859c84328; three additive held Lodge datum files; native focused replay 5/5.",
+      "next": "Await normal exact-head CI and separate protected publication decision. Keep Lodge placement and incoming route held without lifecycle transition."
     }
   },
   "recoverySource": {
-    "leaseId": "de1300bb-feb4-4068-87a0-3ca391f34954",
-    "generation": 96,
-    "branch": "work/codex-plant-support-transfer-20261213",
-    "pr": 1785,
+    "leaseId": "8b608d45-ede8-4770-a057-fc78864974ac",
+    "generation": 97,
+    "branch": "work/wick-had-lodge-datum-20261213",
+    "pr": 1797,
     "checkpoint": {
-      "evidence": "PR #1785 exact head e47d92d1; independent 20/20 focused tests and release run 49098393192",
-      "next": "Monitor full hosted validation and run fresh publication preflight before exact-head merge"
+      "evidence": "Draft #1797 exact e152ddb446e1959238f32e8eb53991b859c84328; three additive held Lodge datum files; native focused replay 5/5.",
+      "next": "Await normal exact-head CI and separate protected publication decision. Keep Lodge placement and incoming route held without lifecycle transition."
     }
-  },
-  "pr": 1797,
-  "checkpoint": {
-    "evidence": "Draft #1797 exact e152ddb446e1959238f32e8eb53991b859c84328; three additive held Lodge datum files; native focused replay 5/5.",
-    "next": "Await normal exact-head CI and separate protected publication decision. Keep Lodge placement and incoming route held without lifecycle transition."
-  },
-  "releasedAt": "2026-12-14T01:56:24.199Z",
-  "releaseReason": "handoff"
+  }
 }
