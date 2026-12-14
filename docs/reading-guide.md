@@ -6,7 +6,7 @@ next:
 
 # Reading guide
 
-[Read the complete Working Edition (PDF)](/ovids-house.pdf), or start with the [Preface](manuscript/preface.md) to read the book here.
+[Read the Technical Edition (PDF)](/ovids-house.pdf), or start with the [Preface](manuscript/preface.md) to read the book here.
 
 ## The book {#read-the-architectural-argument}
 
