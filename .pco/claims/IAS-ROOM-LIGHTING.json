@@ -1,43 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 31,
-  "state": "released",
-  "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
+  "generation": 32,
+  "state": "claimed",
+  "leaseId": "54f1c51a-dce6-4310-a1f1-5f614c54fd6c",
   "holder": {
     "kind": "chatgpt",
-    "label": "Giga 03 Study lighting segment"
+    "label": "Wick Study roomward lighting receiver comparison"
   },
-  "claimedAt": "2026-12-13T10:18:42.180Z",
-  "heartbeatAt": "2026-12-13T16:17:31.791Z",
-  "expiresAt": "2026-12-13T16:17:31.791Z",
-  "branch": "work/giga-03-study-lighting-segment-20261213",
+  "claimedAt": "2026-12-14T23:59:15.667Z",
+  "heartbeatAt": "2026-12-14T23:59:15.667Z",
+  "expiresAt": "2026-12-15T00:44:15.667Z",
+  "branch": "work/wick-lighting-study-receiver-20261214",
   "predecessor": {
-    "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
-    "generation": 30,
-    "branch": "work/zerg-study-120-bay-20261212",
+    "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
+    "generation": 31,
+    "branch": "work/giga-03-study-lighting-segment-20261213",
+    "pr": 1786,
     "checkpoint": {
-      "evidence": "Remote 0c5af399d0b55f2a553e2d1c06ba73d55aaac1e9 tree837c5e9cc851d7399f11577bd93901703ea2269a base08c7a899. 5/5 independent replay, reversed order -6.63427 vs +33.36573 mm. Typecheck and integrity pass. project/ias/study-lighting-deep-bay-result.md",
-      "next": "Root or next canonical claimant after registry. Acquire fresh lease and reconcile once with main. No depth variants. Preserve #1760. Explicitly state D7.5–9.5 rail within D0–27 lining has no embed detail.",
-      "blocker": "Rejected. Shell minimum97.35 vs75 retaining D43. Grip straight91 vs73, bare17 vs20. Side band186 vs185. Rests need23 more separation. No installation or handling credit."
+      "evidence": "PR #1786 exact a6dcbfd0007f0f4ecbe15462aa0c10f1d608eed7. All jobs and canonical preflight passed at d98a4e30 before #1795 advanced main. Four Study file blobs remain exact. Validate 49125203072 in progress on the current base.",
+      "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
+      "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
     }
   },
   "recoverySource": {
-    "leaseId": "0f5a1234-7291-4cd2-bccc-9224848ffe0b",
-    "generation": 30,
-    "branch": "work/zerg-study-120-bay-20261212",
+    "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
+    "generation": 31,
+    "branch": "work/giga-03-study-lighting-segment-20261213",
+    "pr": 1786,
     "checkpoint": {
-      "evidence": "Remote 0c5af399d0b55f2a553e2d1c06ba73d55aaac1e9 tree837c5e9cc851d7399f11577bd93901703ea2269a base08c7a899. 5/5 independent replay, reversed order -6.63427 vs +33.36573 mm. Typecheck and integrity pass. project/ias/study-lighting-deep-bay-result.md",
-      "next": "Root or next canonical claimant after registry. Acquire fresh lease and reconcile once with main. No depth variants. Preserve #1760. Explicitly state D7.5–9.5 rail within D0–27 lining has no embed detail.",
-      "blocker": "Rejected. Shell minimum97.35 vs75 retaining D43. Grip straight91 vs73, bare17 vs20. Side band186 vs185. Rests need23 more separation. No installation or handling credit."
+      "evidence": "PR #1786 exact a6dcbfd0007f0f4ecbe15462aa0c10f1d608eed7. All jobs and canonical preflight passed at d98a4e30 before #1795 advanced main. Four Study file blobs remain exact. Validate 49125203072 in progress on the current base.",
+      "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
+      "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
     }
-  },
-  "pr": 1786,
-  "checkpoint": {
-    "evidence": "PR #1786 exact a6dcbfd0007f0f4ecbe15462aa0c10f1d608eed7. All jobs and canonical preflight passed at d98a4e30 before #1795 advanced main. Four Study file blobs remain exact. Validate 49125203072 in progress on the current base.",
-    "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
-    "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
-  },
-  "releasedAt": "2026-12-13T16:17:31.791Z",
-  "releaseReason": "handoff"
+  }
 }
