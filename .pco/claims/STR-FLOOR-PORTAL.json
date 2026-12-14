@@ -1,44 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 99,
-  "state": "released",
-  "leaseId": "c4efa2e9-922e-4e62-a839-581e87c1654c",
+  "generation": 100,
+  "state": "claimed",
+  "leaseId": "1dc85d58-1971-4253-9455-b39f195b535e",
   "holder": {
     "kind": "chatgpt",
-    "label": "Ovid Mission 01 north loggia"
+    "label": "Wick loft midlanding bearing comparison"
   },
-  "claimedAt": "2026-12-13T10:19:35.941Z",
-  "heartbeatAt": "2026-12-13T19:02:38.129Z",
-  "expiresAt": "2026-12-13T19:02:38.129Z",
-  "branch": "work/giga-north-loggia-seat-20261213",
-  "note": "Directed X7300 bounded roof seat decision",
+  "claimedAt": "2026-12-14T23:57:24.944Z",
+  "heartbeatAt": "2026-12-14T23:57:24.944Z",
+  "expiresAt": "2026-12-15T00:42:24.944Z",
+  "branch": "work/wick-loft-bearing-20261214",
   "predecessor": {
-    "leaseId": "5015cd3f-c001-49d5-98d6-b12bb4d55626",
-    "generation": 98,
-    "branch": "work/zerg-str-linked-floor-20261212",
+    "leaseId": "c4efa2e9-922e-4e62-a839-581e87c1654c",
+    "generation": 99,
+    "branch": "work/giga-north-loggia-seat-20261213",
+    "pr": 1787,
     "checkpoint": {
-      "evidence": "Linked /10 floor 96e0620d7331438125459c4d0a1be4c4db861280 tree 5a21fd98ebaa105da1cdc522d317308b5d9ca056 on 08c7a899. #1757 comment 7656858083. 16 tests, strict TS, validator. /8 comparison only. Bridge 10 reserve after correction. #1763 held draft.",
-      "next": "Link one section to source revision 43959a07 only after review. Re-evaluate actual edge and joint occupation. No shared generation.",
-      "blocker": "Late plank 15 intrusion. Header joints, partial contact, rail seat loss, higher loads and resistance unresolved."
+      "evidence": "PR #1787 at dd7e1fa0ae37bf3d05d82d27cc62bf1c73591e68; seven reviewed files byte-identical; previous full and parallel checks passed",
+      "next": "Verify current exact-head full CI and canonical preflight, then merge and release",
+      "blocker": "Current hosted validation active after clean base reconciliation"
     }
   },
   "recoverySource": {
-    "leaseId": "5015cd3f-c001-49d5-98d6-b12bb4d55626",
-    "generation": 98,
-    "branch": "work/zerg-str-linked-floor-20261212",
+    "leaseId": "c4efa2e9-922e-4e62-a839-581e87c1654c",
+    "generation": 99,
+    "branch": "work/giga-north-loggia-seat-20261213",
+    "pr": 1787,
     "checkpoint": {
-      "evidence": "Linked /10 floor 96e0620d7331438125459c4d0a1be4c4db861280 tree 5a21fd98ebaa105da1cdc522d317308b5d9ca056 on 08c7a899. #1757 comment 7656858083. 16 tests, strict TS, validator. /8 comparison only. Bridge 10 reserve after correction. #1763 held draft.",
-      "next": "Link one section to source revision 43959a07 only after review. Re-evaluate actual edge and joint occupation. No shared generation.",
-      "blocker": "Late plank 15 intrusion. Header joints, partial contact, rail seat loss, higher loads and resistance unresolved."
+      "evidence": "PR #1787 at dd7e1fa0ae37bf3d05d82d27cc62bf1c73591e68; seven reviewed files byte-identical; previous full and parallel checks passed",
+      "next": "Verify current exact-head full CI and canonical preflight, then merge and release",
+      "blocker": "Current hosted validation active after clean base reconciliation"
     }
-  },
-  "pr": 1787,
-  "checkpoint": {
-    "evidence": "PR #1787 at dd7e1fa0ae37bf3d05d82d27cc62bf1c73591e68; seven reviewed files byte-identical; previous full and parallel checks passed",
-    "next": "Verify current exact-head full CI and canonical preflight, then merge and release",
-    "blocker": "Current hosted validation active after clean base reconciliation"
-  },
-  "releasedAt": "2026-12-13T19:02:38.129Z",
-  "releaseReason": "handoff"
+  }
 }
