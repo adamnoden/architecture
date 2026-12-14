@@ -168,3 +168,15 @@ def compare_damp_break(control, tray, pinned, current, section, concrete_paths):
         'cases': cases,
         'qualification': control['qualification'],
     }
+
+
+def formed_perpend_applicability(result):
+    """Local signed clearance only; does not qualify the formed joint."""
+    perpend = result['perpendComparison']
+    gap = perpend['formedMinimumSideGapWithGaugeStress_mm']
+    return {
+        'formedWidth_mm': perpend['formedWidth_mm'],
+        'governingGap_mm': gap,
+        'state': 'clearance-only' if gap > 0 else 'withheld',
+        'diagnostic': None if gap > 0 else 'MAT_COURT_PERPEND_CLEARANCE_NONPOSITIVE',
+    }
