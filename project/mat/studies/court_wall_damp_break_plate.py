@@ -17,7 +17,7 @@ def elevation(z):
     return f'{z:+g}' if z else '0'
 
 
-def damp_break_plate(result):
+def damp_break_plate(result, *, perpend_applicability=None):
     """All physical geometry and written dimensions come from one result."""
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title desc">',
@@ -281,6 +281,13 @@ def damp_break_plate(result):
     for x, lines in notes:
         for row, words in enumerate(lines):
             label(x, 248 + row * 5, words, 3.15, fill=SECONDARY)
+    if perpend_applicability is not None:
+        detail = perpend_applicability
+        gap = detail['governingGap_mm']
+        width = detail['formedWidth_mm']
+        state = detail['state']
+        label(14, 263, f'Formed opening {width:g} mm · governing side gap {gap:+g} mm · {state}',
+              3.15, fill=FAULT if state == 'withheld' else SECONDARY)
     path([(14, 267), (406, 267)], RULE)
     label(14, 276, 'Pre-site comparison · court wall tray / floor-pour replay', 3.15, fill=SECONDARY)
     label(406, 276, 'A3    420 × 297 mm', 3.15, align='end', fill=SECONDARY)
