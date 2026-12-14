@@ -14,4 +14,4 @@ After construction, verify the promised access, working space, isolation, replac
 
 Selected checks can expose inconsistent geometry, invalid crossings, missing relationships and unsupported assumptions. They support drawings and traceable decisions; they do not establish whole-house engineering adequacy, building-physics performance or regulatory compliance. Software earns its place where it catches a real architectural error or makes an obligation easier to inspect.
 
-The [Working Edition](https://adamnoden.github.io/architecture/ovids-house.pdf) develops the argument, evidence, full pattern language and Reference House in detail.
+The [Technical Edition](https://adamnoden.github.io/architecture/ovids-house.pdf) develops the argument, evidence, full pattern language and Reference House in detail.

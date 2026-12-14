@@ -30,12 +30,12 @@ The plan is generated during composition from the current house model. `figure.t
 
 Title and contents share one page. Keep each governing rule with its explanation and each pattern with its evidence label and qualification. Inspect every rendered page after substantive revision; a successful source check cannot establish good pagination or an accurate drawing.
 
-Use the same pinned Source Serif 4 / Source Sans 3 font sources as the Working Edition, embedded during preparation. Host font substitutions must not determine the Primer’s pagination or drawing-label fit.
+Use the same pinned Source Serif 4 / Source Sans 3 font sources as the Technical Edition, embedded during preparation. Host font substitutions must not determine the Primer’s pagination or drawing-label fit.
 
 ## Publication and assurance
 
-The public title is **Ovid’s House — Primer**, derived from `project/identity.ts`, and the stable download is `/architecture/ovids-house-primer.pdf`. The Working Edition develops the full argument, evidence and detailed design material. Development history, workstream records, procurement detail and operating instructions belong outside the Primer.
+The public title is **Ovid’s House — Primer**, derived from `project/identity.ts`, and the stable download is `/architecture/ovids-house-primer.pdf`. The Technical Edition develops the full argument, evidence and detailed design material. Development history, workstream records, procurement detail and operating instructions belong outside the Primer.
 
-Both editions use shared preparation/rendering infrastructure and are built from the same repository commit. The full Working Edition additionally uses the released production typography overlays defined in `publication/vivliostyle.config.js`.
+The Primer and Technical Edition use shared preparation/rendering infrastructure and are built from the same repository commit. The full Technical Edition additionally uses the released production typography overlays defined in `publication/vivliostyle.config.js`.
 
 Use the repository’s publication preparation, adapter/figure tests, validation and integrity checks. Reconcile PDF metadata and the generated data plate when pagination changes. A bounded Primer revision does not discharge the later whole-book editorial, physical-print or manufacture gates.

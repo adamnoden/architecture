@@ -79,11 +79,14 @@ npm run publication:validate       # validate publication source/figure contract
 npm run publication:integrity      # check publication integrity invariants
 npm run publication:build:smoke    # build the smoke publication
 npm run publication:build:primer   # build the primer
-npm run publication:build          # prepare and build the full publication PDF
+npm run publication:build          # prepare and build the Technical Edition
 npm run publication:metadata:check # verify committed publication metadata
+npm run publication:build:print-edition # build the independent print dummy
 ```
 
 Use the dedicated specimen command named by a drawing/proof record when validating a physical page, spread, typography or scale boundary. Do not substitute a generic PDF build for a specialised proof that checks more specific geometry or physical-output invariants.
+
+The [Print Edition](print-edition/) is an opt-in editorial proof. It is not copied into Pages or substituted for the Technical Edition or Primer.
 
 ## Authored Primer framing
 

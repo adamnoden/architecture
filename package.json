@@ -13,6 +13,8 @@
     "publication:build:smoke": "npm run publication:prepare:smoke && vivliostyle build -c publication/vivliostyle.config.js",
     "publication:prepare:primer": "tsx publication/scripts/prepare.ts --primer",
     "publication:build:primer": "npm run publication:prepare:primer && vivliostyle build -c publication/vivliostyle.config.js",
+    "publication:prepare:print-edition": "node --import tsx publication/print-edition/prepare.ts",
+    "publication:build:print-edition": "npm run publication:prepare:print-edition && vivliostyle build -c publication/print-edition/vivliostyle.config.js",
     "publication:prepare": "tsx publication/scripts/prepare.ts --full",
     "publication:build": "npm run publication:prepare && vivliostyle build -c publication/vivliostyle.config.js",
     "publication:metadata:write": "tsx publication/scripts/metadata.ts --write",

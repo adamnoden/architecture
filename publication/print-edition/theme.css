@@ -1,0 +1,21 @@
+@page {
+  size: 176mm 250mm;
+  margin: 21mm 18mm 20mm;
+}
+@page :left { margin-left: 17mm; margin-right: 21mm; }
+@page :right { margin-left: 21mm; margin-right: 17mm; }
+
+:root { color: #22231f; font: 12pt/1.55 'House Serif', Georgia, serif; }
+body, main, figure { margin: 0; }
+.leaf + .leaf { break-before: page; }
+.cover { padding-top: 32mm; }
+.cover h1 { font-size: 61pt; font-weight: normal; letter-spacing: -.035em; line-height: .88; margin: 0 0 12mm; }
+.cover p, .note { font: 9pt/1.45 'House Sans', Arial, sans-serif; }
+.note { padding-top: 153mm; }
+.note p { margin: 0 0 1.5mm; }
+.prose { padding-top: 30mm; }
+.prose h2 { font-size: 29pt; font-weight: normal; line-height: 1.1; margin: 0 0 8mm; }
+.prose p { max-width: 110mm; margin: 0 0 4mm; }
+.plate { padding-top: 12mm; }
+.plate img { display: block; width: 100%; height: 152mm; object-fit: contain; }
+figcaption { border-top: .2mm solid #99978e; margin-top: 6mm; padding-top: 3mm; font: 9pt/1.4 'House Sans', Arial, sans-serif; }

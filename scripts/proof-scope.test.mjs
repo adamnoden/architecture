@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import {load as loadYaml} from 'js-yaml'
 import {selectProofScope} from './proof-scope.mjs'
 import {mkdtempSync,mkdirSync,readFileSync,readdirSync,rmSync,writeFileSync} from 'node:fs'
 import {tmpdir} from 'node:os'
@@ -79,7 +80,22 @@ test('publication review fingerprints the checked editions and uploads only the 
  const candidate=workflow.slice(workflow.indexOf('- name: Retain candidate publication PDFs for visual review'),workflow.indexOf('- name: Check publication PDF metadata'))
  assert.match(candidate,/if: always\(\)/)
  assert.match(candidate,/name: publication-candidate-pdfs/)
- assert.match(candidate,/path: publication\/dist\/\*\.pdf/)
+ const files=[workingEdition.file,primer.file]
+ const assertReleasePdfInputs=source=>{
+  const matches=loadYaml(source).jobs.publication.steps.filter(step=>step.name==='Retain candidate publication PDFs for visual review')
+  assert.equal(matches.length,1)
+  const [upload]=matches
+  assert.equal(upload.uses,'actions/upload-artifact@v6')
+  assert.deepEqual(upload.with.path.trim().split(/\n/).map(line=>line.trim()),files)
+  assert.equal(upload.if,`always() && hashFiles('${files.join("', '")}') != ''`)
+ }
+ assertReleasePdfInputs(workflow)
+ for(const forbiddenPath of ['publication/dist/extra.pdf','publication/dist/*.pdf','publication/.proof/print-edition/ovids-house-print-edition.pdf']){
+  const withExtraPath=candidate.replace(`            ${primer.file}\n`,`            ${primer.file}\n            ${forbiddenPath}\n`)
+  assert.throws(()=>assertReleasePdfInputs(workflow.replace(candidate,withExtraPath)),{code:'ERR_ASSERTION'})
+  const withExtraFingerprint=candidate.replace(`'${primer.file}')`,`'${primer.file}', '${forbiddenPath}')`)
+  assert.throws(()=>assertReleasePdfInputs(workflow.replace(candidate,withExtraFingerprint)),{code:'ERR_ASSERTION'})
+ }
  assert.ok(workflow.indexOf('- name: Build publication PDFs')<workflow.indexOf(candidate))
  const retained=workflow.slice(workflow.indexOf('- name: Fingerprint validated publication PDFs'))
  assert.ok(workflow.indexOf('- name: Prove rendered nomenclature regressions')<workflow.indexOf(retained))

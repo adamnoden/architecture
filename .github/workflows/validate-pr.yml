@@ -484,14 +484,36 @@ jobs:
           npm run publication:build
           npm run publication:build:primer
 
+      - name: Install Poppler for Print Edition verification
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Verify the isolated Print Edition target when changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if ! git diff --quiet "$BASE_SHA" HEAD -- publication/print-edition publication/print-edition.test.ts; then
+            npm run publication:build:print-edition
+            proof=publication/.proof/print-edition/ovids-house-print-edition.pdf
+            test "$(pdfinfo "$proof" | awk '/^Pages:/ {print $2}')" = 16
+            pdftotext -layout "$proof" "$RUNNER_TEMP/print-edition-proof.txt"
+            grep -F 'The Reference House is an unbuilt design study.' "$RUNNER_TEMP/print-edition-proof.txt"
+            if grep -E 'Legacy Doctrine Register Crosswalk|Reference House Implementation Schedule|Appendix [ABC]' "$RUNNER_TEMP/print-edition-proof.txt"; then
+              echo 'Print Edition contains a Technical Edition appendix heading.' >&2
+              exit 1
+            fi
+            test ! -e publication/dist/ovids-house-print-edition.pdf
+          fi
+
       # Candidate bytes remain inspectable even when a later metadata or
       # rendered-content check rejects them. This is not an acceptance receipt.
       - name: Retain candidate publication PDFs for visual review
-        if: always() && hashFiles('publication/dist/*.pdf') != ''
+        if: always() && hashFiles('publication/dist/ovids-house.pdf', 'publication/dist/ovids-house-primer.pdf') != ''
         uses: actions/upload-artifact@v6
         with:
           name: publication-candidate-pdfs
-          path: publication/dist/*.pdf
+          path: |
+            publication/dist/ovids-house.pdf
+            publication/dist/ovids-house-primer.pdf
           if-no-files-found: error
           retention-days: 7
 

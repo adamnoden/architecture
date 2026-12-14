@@ -127,8 +127,8 @@ export default withMermaid(
         {
           text: 'PDF',
           items: [
-            { text: 'Primer · compact', link: `/architecture/${projectIdentity.slug}-primer.pdf` },
-            { text: 'Working Edition · complete', link: `/architecture/${projectIdentity.slug}.pdf` }
+            { text: 'Technical Edition', link: `/architecture/${projectIdentity.slug}.pdf` },
+            { text: 'Primer · short introduction', link: `/architecture/${projectIdentity.slug}-primer.pdf` }
           ]
         }
       ],

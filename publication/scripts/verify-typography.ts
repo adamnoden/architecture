@@ -133,6 +133,9 @@ for (const format of ['a4', 'b5'] as const) {
   const readerPath = preSite ? preSiteReaderFiles[format] : `${format}/publication-typography-production-${format}.pdf`
   const pdf = resolve(proofRoot, readerPath)
   const info = command('pdfinfo', [pdf])
+  if (!preSite && !/^Title:\s+Ovid’s House — Technical Edition$/m.test(info)) {
+    failures.push(`${format.toUpperCase()} PDF metadata does not name the Technical Edition.`)
+  }
   const pages = parsePageCount(info)
   pageCounts[format] = pages
   if (!preSite && format === 'a4' && pages !== metadata.workingEdition.pages) {
@@ -171,7 +174,7 @@ for (const format of ['a4', 'b5'] as const) {
   // The visibly tracked small caps can extract with spaces between their letters.
   const titleIndex = textPages.findIndex(page => page.includes('Ovid’s House') && (preSite
     ? page.replaceAll(' ', '').includes(preSiteLabel.toUpperCase().replaceAll(' ', ''))
-    : page.includes('WORKING EDITION')))
+    : page.replaceAll(' ', '').includes('TECHNICALEDITION')))
   if (titleIndex < 0) throw new Error(`${format.toUpperCase()} title page not found.`)
   if (/Revision\b|adamnoden\.github\.io\/architecture\/|\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}\b/.test(textPages[titleIndex])) {
     failures.push(`${format.toUpperCase()} principal title page contains provenance metadata.`)
