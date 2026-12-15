@@ -9,11 +9,11 @@
     "label": "Wick Study roomward release comparison"
   },
   "claimedAt": "2026-12-15T05:12:04.954Z",
-  "heartbeatAt": "2026-12-15T07:56:12.315Z",
-  "expiresAt": "2026-12-15T08:41:12.315Z",
+  "heartbeatAt": "2026-12-15T08:26:42.448Z",
+  "expiresAt": "2026-12-15T09:11:42.448Z",
   "checkpoint": {
-    "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks. Main deployment or reconcile job not yet confirmed.",
-    "next": "Release the closed comparison lease once ordinary reconciliation is verified; no installed acceptance."
+    "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks; post-merge Pages and reconcile not indexed.",
+    "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
   },
   "branch": "work/wick-study-y3000-release-20261215",
   "predecessor": {
