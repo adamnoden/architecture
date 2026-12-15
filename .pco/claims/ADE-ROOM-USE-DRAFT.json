@@ -9,8 +9,8 @@
     "label": "Wick Study draft core"
   },
   "claimedAt": "2026-12-15T15:58:42.207Z",
-  "heartbeatAt": "2026-12-15T15:59:42.137Z",
-  "expiresAt": "2026-12-15T18:29:42.137Z",
+  "heartbeatAt": "2026-12-15T17:26:49.633Z",
+  "expiresAt": "2026-12-15T19:56:49.633Z",
   "checkpoint": {
     "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
     "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
