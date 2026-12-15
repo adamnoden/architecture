@@ -18,16 +18,22 @@ test('only the explicit Print Edition target opts into its isolated configuratio
   assert.doesNotMatch(config, /'dist'/)
 })
 
-test('the print dummy selects eighteen leaves and omits the technical appendix', () => {
+test('the print sequence pairs the house plans and selected renewal topology without technical apparatus', () => {
   const source = read('print-edition/book.html')
-  assert.equal([...source.matchAll(/class="leaf\b/g)].length, 18)
+  assert.equal([...source.matchAll(/class="leaf\b/g)].length, 16)
   const leaves = [...source.matchAll(/<section class="leaf\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0])
-  assert.equal(leaves.length, 18)
+  assert.equal(leaves.length, 16)
   const courtSpread = leaves.slice(3, 6).map(leaf => leaf.match(/src="images\/([^"]+)"/)?.[1])
   assert.deepEqual(courtSpread, ['front-elevation.svg', 'court-elevation.svg', 'ground-plan.svg'])
-  const images = leaves.slice(7, 13).map(leaf => leaf.match(/src="images\/([^"]+)"/)?.[1])
-  assert.deepEqual(images, ['principal-section.svg', 'first-plan.svg', 'service-elevation.svg',
-    'service-section.svg', 'study-fixed.svg', 'study-timber.svg'])
+  assert.match(leaves[6], /images\/first-plan.svg/)
+  assert.match(leaves[8], /images\/principal-section.svg/)
+  assert.match(leaves[11], /images\/window-in-place.svg/)
+  assert.match(leaves[12], /images\/window-removed.svg/)
+  assert.doesNotMatch(source, /images\/(study-|window-access|window-sill)/)
+  const prepare = read('print-edition/prepare.ts')
+  assert.match(prepare, /selected-opening-renewal\.svg/)
+  assert.doesNotMatch(prepare, /window-replacement-access\.svg|window-replacement-head-jamb-sill\.svg/)
+  assert.match(source, /support and handling arrangement remains to be designed/)
   assert.doesNotMatch(source, /github\.com|\bAppendix\b|\bRevision\b/)
   assert.match(source, /The Reference House is an unbuilt design study\./)
   assert.match(source, /https:\/\/adamnoden\.github\.io\/architecture\/ovids-house\.pdf/)

@@ -5,7 +5,7 @@
 @page :left { margin-left: 17mm; margin-right: 21mm; }
 @page :right { margin-left: 21mm; margin-right: 17mm; }
 
-:root { color: #22231f; font: 12pt/1.55 'House Serif', Georgia, serif; }
+:root { color: #222; font: 12pt/1.55 'House Serif', Georgia, serif; }
 body, main, figure { margin: 0; }
 .leaf + .leaf { break-before: page; }
 .cover { padding-top: 32mm; }
@@ -19,4 +19,9 @@ body, main, figure { margin: 0; }
 .prose p { max-width: 110mm; margin: 0 0 4mm; }
 .plate { padding-top: 12mm; }
 .plate img { display: block; width: 100%; height: 152mm; object-fit: contain; }
-figcaption { border-top: .2mm solid #99978e; margin-top: 6mm; padding-top: 3mm; font: 9pt/1.4 'House Sans', Arial, sans-serif; }
+figcaption { margin-top: 6mm; padding-top: 3mm; font: 9pt/1.4 'House Sans', Arial, sans-serif; }
+.assembly img { width: 138mm; height: 125mm; margin: auto; }
+.assembly h2 { font-size: 24pt; font-weight: normal; line-height: 1.1; margin: 3mm 0 5mm; }
+.assembly-intro { font-size: 11pt; line-height: 1.45; margin: 0 0 3mm; max-width: 115mm; }
+.assembly + .assembly { padding-top: 50mm; }
+.plate-note { margin: 3mm 0 0; font: 8pt/1.4 'House Sans', Arial, sans-serif; }
