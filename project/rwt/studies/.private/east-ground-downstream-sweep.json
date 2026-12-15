@@ -1,0 +1,249 @@
+{
+  "schema": "rwt-east-ground-downstream-failure-sweep/1",
+  "mainHead": "5c3633b0a45061d7a59423e16f4c57b0ec621a04",
+  "inputs": {
+    "project/rwt/studies/east-ground-warning.json": "515c9c95d90658da8ade2518705076a2c938a987",
+    "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc",
+    "project/rwt/studies/east-ground-warning-hydraulics.mjs": "9d940a3501eedd35df50fe513c6755bb6aae1848",
+    "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
+    "project/rwt/studies/east-ground-downstream.json": "03e32b08c433eddf1856c656cec39a347ed97b11"
+  },
+  "applicability": "Source-loaded finite hydraulic rejection screen; no site outfall, separator, dry exit or first harmful opening is inferred.",
+  "request": {
+    "flowsLps": [
+      3.60375,
+      4.43895
+    ],
+    "reach": {
+      "startBedZMm": -1725,
+      "endBedZMm": -1755,
+      "lengthMm": 1500,
+      "clearWidthMm": 300,
+      "maximumInletHeadZMm": -1600
+    },
+    "outlet": {
+      "crestZMm": -1755,
+      "clearWidthMm": 300
+    },
+    "chamberStageZMm": -1663,
+    "terminalTailwaterZMm": null
+  },
+  "epsilonMm": 0.000001,
+  "mouths": {
+    "highX": 20100,
+    "highY": [
+      6125,
+      6725
+    ],
+    "lowX": 20100,
+    "lowY": [
+      7275,
+      7675
+    ]
+  },
+  "strictBounds": {
+    "highTerminalStageUpperExclusiveZMm": -1760,
+    "chamberStageLowerExclusiveZMm": -1693.6907608946656,
+    "chamberStageUpperExclusiveZMm": -1633.0667272708397
+  },
+  "sharedStageSweep": [
+    {
+      "stageZMm": -1761,
+      "highFreeDischargeReserveMm": 1,
+      "rejectedTrialDividerReserveMm": 21,
+      "status": "within-declared-screen",
+      "failures": [],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    },
+    {
+      "stageZMm": -1760.000001,
+      "highFreeDischargeReserveMm": 0.0000010000001111620804,
+      "rejectedTrialDividerReserveMm": 20.00000100000011,
+      "status": "within-declared-screen",
+      "failures": [],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    },
+    {
+      "stageZMm": -1760,
+      "highFreeDischargeReserveMm": 0,
+      "rejectedTrialDividerReserveMm": 20,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "terminal-tailwater-submerges-outlet"
+      ],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    },
+    {
+      "stageZMm": -1759.999999,
+      "highFreeDischargeReserveMm": -0.0000010000001111620804,
+      "rejectedTrialDividerReserveMm": 19.99999899999989,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "terminal-tailwater-submerges-outlet"
+      ],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    },
+    {
+      "stageZMm": -1740.000001,
+      "highFreeDischargeReserveMm": -19.99999899999989,
+      "rejectedTrialDividerReserveMm": 0.0000010000001111620804,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "terminal-tailwater-submerges-outlet"
+      ],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    },
+    {
+      "stageZMm": -1740,
+      "highFreeDischargeReserveMm": -20,
+      "rejectedTrialDividerReserveMm": 0,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "terminal-tailwater-submerges-outlet"
+      ],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    },
+    {
+      "stageZMm": -1739.999999,
+      "highFreeDischargeReserveMm": -20.00000100000011,
+      "rejectedTrialDividerReserveMm": -0.0000010000001111620804,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "terminal-tailwater-submerges-outlet"
+      ],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    },
+    {
+      "stageZMm": -1739,
+      "highFreeDischargeReserveMm": -21,
+      "rejectedTrialDividerReserveMm": -1,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "terminal-tailwater-submerges-outlet"
+      ],
+      "scope": "Hydraulic screen only; trial divider is unadopted, unsealed and finite ends/bottom remain unbound."
+    }
+  ],
+  "chamberSweep": [
+    {
+      "chamberStageZMm": -1694,
+      "inletReserveMm": 45.51744228445705,
+      "outletReserveMm": -0.3092391053344272,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "outlet-stage-too-low"
+      ]
+    },
+    {
+      "chamberStageZMm": -1693.6907618946657,
+      "inletReserveMm": 45.51744228445705,
+      "outletReserveMm": -0.0000010000001111620804,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "outlet-stage-too-low"
+      ]
+    },
+    {
+      "chamberStageZMm": -1693.6907608946656,
+      "inletReserveMm": 45.51744228445705,
+      "outletReserveMm": 0,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "outlet-stage-too-low"
+      ]
+    },
+    {
+      "chamberStageZMm": -1693.6907598946655,
+      "inletReserveMm": 45.51744228445705,
+      "outletReserveMm": 0.0000010000001111620804,
+      "status": "within-declared-screen",
+      "failures": []
+    },
+    {
+      "chamberStageZMm": -1693,
+      "inletReserveMm": 45.51744228445705,
+      "outletReserveMm": 0.6907608946655728,
+      "status": "within-declared-screen",
+      "failures": []
+    },
+    {
+      "chamberStageZMm": -1663,
+      "inletReserveMm": 29.275089866218877,
+      "outletReserveMm": 30.690760894665573,
+      "status": "within-declared-screen",
+      "failures": []
+    },
+    {
+      "chamberStageZMm": -1634,
+      "inletReserveMm": 0.9200881306360316,
+      "outletReserveMm": 59.69076089466557,
+      "status": "within-declared-screen",
+      "failures": []
+    },
+    {
+      "chamberStageZMm": -1633.0667282708398,
+      "inletReserveMm": 9.860418686002959e-7,
+      "outletReserveMm": 60.62403262382577,
+      "status": "within-declared-screen",
+      "failures": []
+    },
+    {
+      "chamberStageZMm": -1633.0667272708397,
+      "inletReserveMm": 0,
+      "outletReserveMm": 60.62403362382588,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "reach-stage-too-high"
+      ]
+    },
+    {
+      "chamberStageZMm": -1633.0667262708396,
+      "inletReserveMm": -9.860416412266204e-7,
+      "outletReserveMm": 60.62403462382599,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "reach-stage-too-high"
+      ]
+    },
+    {
+      "chamberStageZMm": -1633,
+      "inletReserveMm": -0.06579666361517411,
+      "outletReserveMm": 60.69076089466557,
+      "status": "rejected-declared-screen",
+      "failures": [
+        "reach-stage-too-high"
+      ]
+    }
+  ],
+  "failureCases": {
+    "highBlocked": {
+      "capacityCreditedLps": 0,
+      "status": "rejected",
+      "reason": "A fully blocked emergency route has no credited receiving capacity. Native method requires positive clear width; zero width is outside its domain. No finite equilibrium or receiving stage is invented."
+    },
+    "lowBlocked": {
+      "fullDutyAssignedToHighLps": [
+        3.60375,
+        4.43895
+      ],
+      "status": "withheld",
+      "conditions": [
+        "High route remains unblocked at its declared adverse clear width",
+        "High chamber lies strictly inside the computed stage window",
+        "High terminal tailwater remains strictly below computed free-discharge limit",
+        "Physically independent receiving route, visible warning, dry exit and first vulnerable opening remain unbound"
+      ]
+    },
+    "sharedDownstreamFlood": {
+      "status": "rejected",
+      "firstHydraulicFailureZMm": -1760,
+      "trialSharedStageZMm": -1739,
+      "highFreeDischargeReserveMm": -21,
+      "rejectedTrialDividerReserveMm": -1,
+      "reason": "Shared downstream stage removes high free discharge before reaching the rejected trial divider crest."
+    }
+  },
+  "wholeRouteAdmission": "withheld",
+  "warningBeforeHarm": "withheld",
+  "dryEscape": "withheld"
+}

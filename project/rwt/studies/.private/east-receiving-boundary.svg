@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1150" viewBox="0 0 1200 1150"><rect width="1200" height="1150" fill="#f8f7f2"/><g font-family="Arial, sans-serif">
+<metadata>{&quot;authority&quot;: &quot;PRIVATE SOURCE-BOUND REJECTION COMPARISON; no adopted divider, terrain or site approval&quot;, &quot;downstreamSourceSHA256&quot;: &quot;2613abd596d08ff9f9742f7829e5de8ce20396daa65cbd6bcb4bc119d973797d&quot;, &quot;failureEvidenceSHA256&quot;: &quot;ebe414cdd5cc968e1ca5e76d30f9fd6d7380412950a16ff8e0d2de214ca25795&quot;, &quot;historicalHypothesis&quot;: {&quot;dividerCrestZMm&quot;: -1740, &quot;sharedStageZMm&quot;: -1739}, &quot;sourceSHA256&quot;: {&quot;project/had/studies/water-replan.json&quot;: &quot;735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc&quot;, &quot;project/rwt/studies/east-ground-warning-observation.json&quot;: &quot;153cfa6c72fea7e330da53fef920851bc2f79c6bee5c53bdf85e9c234ec32bb1&quot;, &quot;project/rwt/studies/east-ground-warning.json&quot;: &quot;97d5217d3ef987558a7a4c9e46dc2c9f6cfccb3f036bbebc896eca6d0c9c6e1d&quot;}}</metadata>
+<text x="45" y="46" font-size="27" fill="#24323a" font-weight="bold">EAST RECEIVING BOUNDARY</text>
+<text x="45" y="75" font-size="18" fill="#24323a" font-weight="normal">Reject the shared destination. Two bands do not create two independent routes.</text>
+<text x="45" y="100" font-size="13" fill="#24323a" font-weight="normal">Private source-bound comparison · house coordinates in mm · no terrain or final outfall is assumed</text>
+<line x1="45" y1="119" x2="1155" y2="119" stroke="#58666d" stroke-width="1"/>
+<text x="45" y="150" font-size="18" fill="#24323a" font-weight="bold">01  PLAN — authored receiving face, downstream unknown</text>
+<rect x="95.0" y="274.1666666666667" width="450.0" height="66.66666666666667" fill="#e1e9ec" stroke="#b9c2c7"/>
+<rect x="345.0" y="411.66666666666663" width="200.0" height="141.66666666666666" fill="#d8e8f0" stroke="#b9c2c7"/>
+<rect x="95.0" y="432.5" width="250.0" height="100.0" fill="#d8e8f0" stroke="#b9c2c7"/>
+<line x1="545.0" y1="236.66666666666666" x2="545.0" y2="586.6666666666667" stroke="#24323a" stroke-width="2"/>
+<line x1="545.0" y1="532.5" x2="545.0" y2="432.5" stroke="#1b6284" stroke-width="5"/>
+<line x1="545.0" y1="340.8333333333333" x2="545.0" y2="274.1666666666667" stroke="#566b74" stroke-width="5"/>
+<text x="95" y="206" font-size="14" fill="#24323a" font-weight="normal">X17400</text>
+<text x="310.0" y="206" font-size="14" fill="#24323a" font-weight="normal">X18900</text>
+<text x="510.0" y="206" font-size="14" fill="#24323a" font-weight="normal">X20100</text>
+<text x="112" y="302.1666666666667" font-size="13" fill="#24323a" font-weight="normal">LOW · Y7275–7675 · 400 clear</text>
+<text x="112" y="475.5" font-size="13" fill="#24323a" font-weight="normal">HIGH · Y6125–6725 · 600 clear</text>
+<text x="357.0" y="576.3333333333333" font-size="13" fill="#24323a" font-weight="normal">Chamber 1200 × 850</text>
+<line x1="95.0" y1="608.3333333333333" x2="345.0" y2="608.3333333333333" stroke="#58666d" stroke-width="1"/>
+<line x1="95.0" y1="604.3333333333333" x2="95.0" y2="612.3333333333333" stroke="#58666d" stroke-width="1"/>
+<line x1="345.0" y1="604.3333333333333" x2="345.0" y2="612.3333333333333" stroke="#58666d" stroke-width="1"/>
+<text x="190.0" y="600.3333333333333" font-size="12" fill="#24323a" font-weight="normal">1500</text>
+<line x1="345.0" y1="608.3333333333333" x2="545.0" y2="608.3333333333333" stroke="#58666d" stroke-width="1"/>
+<line x1="345.0" y1="604.3333333333333" x2="345.0" y2="612.3333333333333" stroke="#58666d" stroke-width="1"/>
+<line x1="545.0" y1="604.3333333333333" x2="545.0" y2="612.3333333333333" stroke="#58666d" stroke-width="1"/>
+<text x="415.0" y="600.3333333333333" font-size="12" fill="#24323a" font-weight="normal">1200</text>
+<line x1="577.0" y1="432.5" x2="577.0" y2="340.8333333333333" stroke="#58666d" stroke-width="1"/>
+<line x1="572.0" y1="432.5" x2="582.0" y2="432.5" stroke="#58666d" stroke-width="1"/>
+<line x1="572.0" y1="340.8333333333333" x2="582.0" y2="340.8333333333333" stroke="#58666d" stroke-width="1"/>
+<text x="587.0" y="386.66666666666663" font-size="13" fill="#24323a" font-weight="normal">550 gap</text>
+<text x="587.0" y="406.66666666666663" font-size="12" fill="#973d30" font-weight="bold">NO SEPARATOR</text>
+<rect x="850" y="235" width="280" height="200" fill="#f2eee6" stroke="#9b9180" stroke-dasharray="5 5"/>
+<text x="869" y="266" font-size="14" fill="#973d30" font-weight="bold">DOWNSTREAM NOT AUTHORED</text>
+<text x="869" y="294" font-size="14" fill="#24323a" font-weight="normal">No continuous divider or bottom seal</text>
+<text x="869" y="319" font-size="14" fill="#24323a" font-weight="normal">No bound ends or discharge routes</text>
+<text x="869" y="344" font-size="14" fill="#24323a" font-weight="normal">No surveyed terrain / receiving stage</text>
+<text x="869" y="369" font-size="14" fill="#24323a" font-weight="normal">First reconnection: unknown</text>
+<text x="869" y="407" font-size="12" fill="#24323a" font-weight="normal">This box is not a reserved footprint.</text>
+<line x1="549.0" y1="482.5" x2="835" y2="482.5" stroke="#973d30" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="549.0" y1="307.5" x2="835" y2="307.5" stroke="#973d30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="95" y="643.3333333333333" font-size="12" fill="#24323a" font-weight="normal">Exact plan dimensions derive from current JSON. The dashed continuation marks missing evidence, not a proposed channel.</text>
+<line x1="45" y1="650" x2="1155" y2="650" stroke="#58666d" stroke-width="1"/>
+<text x="45" y="682" font-size="18" fill="#24323a" font-weight="bold">02  TERMINAL SECTION — level comparison; downstream X and extent unknown</text>
+<line x1="95" y1="850.0" x2="505" y2="850.0" stroke="#1b6284" stroke-width="3"/>
+<text x="95" y="840.0" font-size="14" fill="#1b6284" font-weight="bold">High flush outlet crest Z-1755</text>
+<line x1="95" y1="870" x2="505" y2="870" stroke="#4d7675" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="95" y="896" font-size="13" fill="#4d7675" font-weight="normal">Free-discharge bound: downstream stage strictly below Z-1760</text>
+<line x1="95" y1="786" x2="1050" y2="786" stroke="#973d30" stroke-width="2"/>
+<text x="95" y="774" font-size="14" fill="#973d30" font-weight="bold">Shared flood stage Z-1739  →  free-discharge margin -21 mm</text>
+<line x1="680" y1="790" x2="1045" y2="790" stroke="#9b9180" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="680" y="813" font-size="13" fill="#973d30" font-weight="normal">Trial divider crest Z-1740 · overtopped 1 mm</text>
+<text x="680" y="903" font-size="12" fill="#24323a" font-weight="normal">100 mm thickness hypothesis; no finite solid drawn.</text>
+<text x="680" y="927" font-size="12" fill="#24323a" font-weight="normal">Historical hypothesis only; never adopted.</text>
+<text x="680" y="946" font-size="12" fill="#24323a" font-weight="normal">Divider base, ends and length are unbound.</text>
+<text x="95" y="935" font-size="13" fill="#24323a" font-weight="normal">A higher divider cannot restore free discharge while both exits</text>
+<text x="95" y="954" font-size="13" fill="#24323a" font-weight="normal">remain connected to the same stage. Separate their receiving routes.</text>
+<line x1="45" y1="977" x2="1155" y2="977" stroke="#58666d" stroke-width="1"/>
+<text x="45" y="1005" font-size="17" fill="#24323a" font-weight="bold">03  FAILURE PATH / WARNING / ESCAPE</text>
+<rect x="45" y="1020" width="245" height="48" fill="#e1e9ec" stroke="#b9c2c7"/>
+<text x="60" y="1049" font-size="13" fill="#24323a" font-weight="normal">Low blocked / high operating</text>
+<rect x="334" y="1020" width="245" height="48" fill="#e1e9ec" stroke="#b9c2c7"/>
+<text x="348" y="1049" font-size="13" fill="#24323a" font-weight="normal">Shared downstream stage rises</text>
+<rect x="623" y="1020" width="245" height="48" fill="#f0dcd4" stroke="#b9c2c7"/>
+<text x="638" y="1049" font-size="13" fill="#24323a" font-weight="normal">High free discharge lost at -1760</text>
+<rect x="912" y="1020" width="243" height="48" fill="#f0dcd4" stroke="#b9c2c7"/>
+<text x="927" y="1049" font-size="13" fill="#24323a" font-weight="normal">Trial overtopped above -1740</text>
+<line x1="295" y1="1044" x2="327" y2="1044" stroke="#973d30" stroke-width="2"/>
+<line x1="584" y1="1044" x2="616" y2="1044" stroke="#973d30" stroke-width="2"/>
+<line x1="873" y1="1044" x2="905" y2="1044" stroke="#973d30" stroke-width="2"/>
+<text x="45" y="1091" font-size="12" fill="#24323a" font-weight="normal">Existing witness: X16800/Z-1515; observer (16935, 7725, 0). Optical/closed-floor comparison only.</text>
+<text x="45" y="1111" font-size="12" fill="#973d30" font-weight="normal">Opening east-outdoor-water-portal: sill NOT AUTHORED; dry site exit and first harmful entry remain unbound.</text>
+<text x="45" y="1132" font-size="12" fill="#24323a" font-weight="bold">Decision: physically separate receiving territories through verified outlets; preserve explicit unknowns until their complete geometry is bound.</text>
+</g></svg>
