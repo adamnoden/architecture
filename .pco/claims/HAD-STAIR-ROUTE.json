@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-15T23:17:32.540Z",
-  "expiresAt": "2026-12-16T00:02:32.540Z",
+  "heartbeatAt": "2026-12-15T23:42:37.743Z",
+  "expiresAt": "2026-12-16T00:27:37.743Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "PR #1818 exact5c92c0e7c3cc248f07d29c4b77f85f5edead0cb8 treee6ffd9186c9dc67e4fba4c123f89d0b40ba33180;4 specialist jobs pass; normal health retry run49663560791 attempt2 passed setup/lease/browser and executing fullhealth; independent review6361392525; no physical route adoption",
-    "next": "Observe health attempt2 and companion wind checks; then fresh exact-head/current-main canonical preflight and expected-head merge if all required gates pass; reconcile and release",
-    "blocker": "Full hosted health still executing. Earlier Microsoft apt403 resolved by normal retry. Roof assembly/inboard support remain unselected architectural hold, not a CI bypass."
+    "evidence": "PR #1818 exact5c92c0e7c3cc248f07d29c4b77f85f5edead0cb8 treee6ffd9186c9dc67e4fba4c123f89d0b40ba33180;4 specialist jobs and3 companion workflows success; health attempt2 executing repositorysuite after successful setup; all geometric inputs unchanged and no installedroute accepted",
+    "next": "Wait for fullhealth and downstream canonical gate; verify fresh main/head/lease then expected-head merge if every required check passes; release/cleanup, leaving wider stair route started",
+    "blocker": "Full repository health still running on normal failed-job retry. No new source failure or bypass; current roof arrangement remains rejected."
   }
 }
