@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1070 918" role="img" aria-labelledby="title description">
+<title id="title">Lodge hatch proposed section and transfer sweep</title>
+<desc id="description">Dimensioned longitudinal section, plan and transverse section. The proposed flush opening and independent receiving rest are comparison geometry, not installed parts. The parked cover negative intersects the horizontal sweep between clear endpoints.</desc>
+<style>
+.title{font:700 25px Georgia,serif;fill:#181c1a}.head{font:700 17px Georgia,serif;fill:#181c1a}.label{font:13px system-ui,sans-serif;fill:#181c1a}.minor{font:13px system-ui,sans-serif;fill:#4a504d}
+line,rect{stroke-width:1.35}.bound{fill:none;stroke:#a5aaa6}.rim{fill:none;stroke:#242926;stroke-width:2}.rest{fill:none;stroke:#83694a;stroke-width:2}.gauge{fill:#d4e5d9;fill-opacity:.47;stroke:#295b43}.lower{fill:none;stroke:#295b43;stroke-dasharray:3 4}.allow{fill:none;stroke:#377956;stroke-dasharray:6 4}.negative{fill:#cf9333;fill-opacity:.34;stroke:#815723}.park{fill:none;stroke:#815723}.cut{stroke:#738179;stroke-dasharray:3 5}.travel{stroke:#295b43;marker-end:url(#arrow)}
+</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#295b43"/></marker></defs>
+<rect width="1070" height="918" fill="#fff"/>
+<text x="30" y="34" class="title">Lodge hatch · open rim and first receiving rest</text>
+<text x="30" y="56" class="minor">PROPOSED PRE-SITE GAUGE COMPARISON · mm · no installed fit or supported extraction</text>
+<text x="30" y="92" class="head">L · longitudinal at X210</text>
+<line x1="260" y1="227.6" x2="372" y2="227.6" class="rim"/>
+<line x1="484" y1="227.6" x2="596" y2="227.6" class="rim"/>
+<line x1="624" y1="199.6" x2="803.2" y2="199.6" class="rest"/>
+<rect x="380.4" y="121.2" width="95.2" height="67.2" class="gauge"/>
+<rect x="660.4" y="121.2" width="95.2" height="67.2" class="gauge"/>
+<rect x="660.4" y="132.4" width="95.2" height="67.2" class="lower"/>
+<line x1="477.84" y1="153.68" x2="655.92" y2="153.68" class="travel"/>
+<text x="509.2" y="145.68" class="label">+500 Y at Z670</text>
+<text x="380.4" y="111.2" class="label">Start: Z670</text>
+<text x="660.4" y="111.2" class="label">Above rest: Z670</text>
+<text x="624" y="233.6" class="label">Z650 receiving face · lower 20</text>
+<text x="260" y="249.6" class="label">Z600 inner lid and proposed upper mouth</text>
+<text x="379.28" y="267.6" class="label">Y200–400 clear</text>
+<text x="30" y="310" class="head">P · plan (+Y right)</text>
+<rect x="260" y="269" width="336" height="336" class="bound"/>
+<rect x="372" y="414.6" width="112" height="145.6" class="rim"/>
+<rect x="624" y="409" width="179.2" height="156.8" class="rest"/>
+<rect x="58.4" y="397.8" width="179.2" height="179.2" class="park"/>
+<rect x="512" y="397.8" width="28" height="179.2" class="negative"/>
+<rect x="374.8" y="420.2" width="386.4" height="134.4" class="allow"/>
+<rect x="380.4" y="425.8" width="95.2" height="123.2" class="gauge"/>
+<rect x="660.4" y="425.8" width="95.2" height="123.2" class="gauge"/>
+<line x1="260" y1="487.4" x2="803.2" y2="487.4" class="cut"/>
+<line x1="428" y1="605" x2="428" y2="269" class="cut"/>
+<text x="58.4" y="387.8" class="label">Park proxy</text>
+<text x="279" y="323" class="label">Inherited 600 × 600 chamber</text>
+<text x="598.8" y="395" class="label">Receiving footprint</text>
+<text x="510" y="625" class="label">Shaded bar: counterexample park</text>
+<text x="30" y="647" class="minor">Gauge outlines at start and end. Dashed green: complete horizontal sweep plus 10 mm allowance.</text>
+<text x="30" y="689" class="head">Geometry checks</text>
+<text x="30" y="718" class="label">Z670 − Z650 − 10 = 10 mm reserve on the horizontal travel.</text>
+<text x="30" y="741" class="label">Rest 3 mm high and transfer 2 mm low leaves 5 mm after allowance.</text>
+<text x="30" y="764" class="label">Lower 15 mm in that case. A fixed 20 mm stroke penetrates by 5 mm.</text>
+<text x="30" y="805" class="minor">Held: actual mouth and cover, handling, continuous support, capacity and grade.</text>
+<text x="685" y="689" class="head">T · transverse at Y300</text>
+<line x1="695" y1="862.6" x2="739.8" y2="862.6" class="rim"/>
+<line x1="885.4" y1="862.6" x2="1031" y2="862.6" class="rim"/>
+<rect x="751" y="756.2" width="123.2" height="67.2" class="gauge"/>
+<rect x="745.4" y="750.6" width="134.4" height="78.4" class="allow"/>
+<text x="739.8" y="890.6" class="label">X80–340 clear · Z600 proposed mouth</text>
+<text x="739.8" y="742.6" class="label">Gauge above mouth; throat not tested</text>
+</svg>
