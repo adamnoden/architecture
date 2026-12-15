@@ -9,11 +9,11 @@
     "label": "Wick Study private draft adapter"
   },
   "claimedAt": "2026-12-15T20:26:45.456Z",
-  "heartbeatAt": "2026-12-15T20:26:45.456Z",
-  "expiresAt": "2026-12-15T21:11:45.456Z",
+  "heartbeatAt": "2026-12-15T20:27:47.944Z",
+  "expiresAt": "2026-12-15T22:57:47.944Z",
   "checkpoint": {
-    "evidence": "Current main 5c3633b0; private native 8/8 and real Chrome abort and retry passed",
-    "next": "Run exact protected validation on the three-file draft"
+    "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
+    "next": "Wait for exact protected validation, keep public Study off"
   },
   "branch": "work/wick-study-draft-lock-20261215",
   "note": "Owner-directed continuation of released DRAFT; isolated private save-lock adapter and regression, no public routing or lifecycle change",
@@ -36,5 +36,6 @@
       "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
       "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
     }
-  }
+  },
+  "pr": 1816
 }
