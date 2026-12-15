@@ -9,8 +9,8 @@
     "label": "Wick integrate verified loft bearing evidence"
   },
   "claimedAt": "2026-12-15T01:12:29.303Z",
-  "heartbeatAt": "2026-12-15T01:12:29.303Z",
-  "expiresAt": "2026-12-15T01:57:29.303Z",
+  "heartbeatAt": "2026-12-15T01:13:44.219Z",
+  "expiresAt": "2026-12-15T01:58:44.219Z",
   "branch": "work/wick-loft-bearing-20261215",
   "predecessor": {
     "leaseId": "1dc85d58-1971-4253-9455-b39f195b535e",
@@ -27,5 +27,10 @@
       "next": "Verify current exact-head full CI and canonical preflight, then merge and release",
       "blocker": "Current hosted validation active after clean base reconciliation"
     }
+  },
+  "pr": 1804,
+  "checkpoint": {
+    "evidence": "Evidence-only draft #1804, exact 445ea2dec61ee6678c3e1a3cf43341e5da29771b, three new files and focused 3/3",
+    "next": "Read exact-head hosted checks, independent source review and protected publication preflight; no adoption or lifecycle change"
   }
 }
