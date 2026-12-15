@@ -13,6 +13,7 @@ body, main, figure { margin: 0; }
 .cover p, .note { font: 9pt/1.45 'House Sans', Arial, sans-serif; }
 .note { padding-top: 153mm; }
 .note p { margin: 0 0 1.5mm; }
+.note a { color: inherit; text-underline-offset: .15em; }
 .prose { padding-top: 30mm; }
 .prose h2 { font-size: 29pt; font-weight: normal; line-height: 1.1; margin: 0 0 8mm; }
 .prose p { max-width: 110mm; margin: 0 0 4mm; }
