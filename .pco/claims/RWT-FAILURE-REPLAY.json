@@ -9,12 +9,12 @@
     "label": "east-receiving-commander"
   },
   "claimedAt": "2026-12-15T22:07:49.970Z",
-  "heartbeatAt": "2026-12-15T22:31:55.158Z",
-  "expiresAt": "2026-12-15T23:16:55.158Z",
+  "heartbeatAt": "2026-12-15T22:50:26.659Z",
+  "expiresAt": "2026-12-15T23:35:26.659Z",
   "checkpoint": {
-    "evidence": "PR #1821 head6cb78b65d705a1bf4b890e0842282a30241d064d; eight reviewed binding refreshes, six fresh unchanged native replay outputs and nine unchanged Study SVGs",
-    "next": "Verify new ordinary exact-head CI and canonical publication preflight; then integrate",
-    "blocker": "Hosted checks pending; no physical receiving admission"
+    "evidence": "PR #1821 head abb22d12bb78958b273c98f7f5f6544c6f8d8930 includes current main eb7c1664; review, source-mutation, current draft-lock and unchanged Study artwork checks pass",
+    "next": "Wait for ordinary combined-head validation and canonical preflight, then merge and release handoff",
+    "blocker": "Current main validation queued behind superseded preflight; wind/browser/drawing jobs progressing; no code defect on current head"
   },
   "branch": "work/rwt-east-receiving-separation",
   "predecessor": {
