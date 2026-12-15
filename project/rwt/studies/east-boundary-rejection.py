@@ -17,6 +17,9 @@ paths=['project/rwt/studies/east-ground-warning.json','project/rwt/studies/east-
 raw={x:(a.repo/x).read_bytes() for x in paths};g,o,h=[json.loads(raw[x]) for x in paths]
 profile=g['highProfileXZMm'];start,z=profile[-1];cx,cy,cl,cw=g['chamber']['planMm'];lx,ly,ll,lw=g['ordinaryLanePlanMm'];hy0,hy1=g['highLaneYRangeMm'];xe=cx+cl
 assert cx==start+g['extendedReach']['lengthMm'] and lx+ll==xe
+mouth_y1=hy0+g['outletClearWidthMm']
+assert hy0 < mouth_y1 <= hy1
+assert evidence['mouths']['highY']==[hy0,mouth_y1], 'Failure evidence does not bind the finite outlet mouth'
 crest=z-g['extendedReach']['lengthMm']/g['extendedReach']['fallDenominator'];bound=evidence['strictBounds']['highTerminalStageUpperExclusiveZMm']
 assert evidence['request']['outlet']['crestZMm']==crest
 trial_source=downstream['rejectedSensitivity'];stage=trial_source['sharedStageZMm'];trial=trial_source['dividerCrestZMm'];thickness=trial_source['dividerThicknessMm']
@@ -35,19 +38,20 @@ txt(45,100,'Private source-bound comparison · house coordinates in mm · no ter
 line(45,119,1155,119)
 txt(45,150,'01  PLAN — authored receiving face, downstream unknown',18,weight='bold')
 # plan with north upwards, exact scale for geometry only
-x0=17400;sx=lambda x:95+(x-x0)/6;sy=lambda y:220+(8000-y)/6
+x0=start;sx=lambda x:95+(x-x0)/6;sy=lambda y:220+(8000-y)/6
 for plan,color in [(g['ordinaryLanePlanMm'],'#e1e9ec'),(g['chamber']['planMm'],'#d8e8f0')]:
  x,y,w,hh=plan;box(sx(x),sy(y+hh),w/6,hh/6,color)
 box(sx(start),sy(hy1),(cx-start)/6,(hy1-hy0)/6,'#d8e8f0')
 line(sx(xe),sy(7900),sx(xe),sy(5800),'#24323a',2)
-line(sx(xe),sy(hy0),sx(xe),sy(hy1),'#1b6284',5);line(sx(xe),sy(ly),sx(xe),sy(ly+lw),'#566b74',5)
+line(sx(xe),sy(hy0),sx(xe),sy(mouth_y1),'#1b6284',5);line(sx(xe),sy(ly),sx(xe),sy(ly+lw),'#566b74',5)
 txt(95,206,f'X{start}');txt(sx(cx)-35,206,f'X{cx}');txt(sx(xe)-35,206,f'X{xe}')
 txt(112,sy(ly+lw)+28,f'LOW · Y{ly}–{ly+lw} · {lw} clear',13)
 txt(112,sy(hy1)+43,f'HIGH · Y{hy0}–{hy1} · {hy1-hy0} clear',13)
+if mouth_y1!=hy1: txt(112,sy(hy1)+63,f'Terminal clear {g["outletClearWidthMm"]} · Y{hy0}–{mouth_y1}',12)
 txt(sx(cx)+12,sy(cy)+23,f'Chamber {cl} × {cw}',13)
 dim(sx(start),sx(cx),sy(cy)+55,f'{cx-start}');dim(sx(cx),sx(xe),sy(cy)+55,f'{cl}')
 # dimension vertical gap with clear leader
-xgap=sx(xe)+32;line(xgap,sy(hy1),xgap,sy(ly));line(xgap-5,sy(hy1),xgap+5,sy(hy1));line(xgap-5,sy(ly),xgap+5,sy(ly));txt(xgap+10,(sy(hy1)+sy(ly))/2,f'{ly-hy1} gap',13);txt(xgap+10,(sy(hy1)+sy(ly))/2+20,'NO SEPARATOR',12,'#973d30',weight='bold')
+xgap=sx(xe)+32;line(xgap,sy(mouth_y1),xgap,sy(ly));line(xgap-5,sy(mouth_y1),xgap+5,sy(mouth_y1));line(xgap-5,sy(ly),xgap+5,sy(ly));txt(xgap+10,(sy(mouth_y1)+sy(ly))/2,f'{ly-mouth_y1} gap',13);txt(xgap+10,(sy(mouth_y1)+sy(ly))/2+20,'NO SEPARATOR',12,'#973d30',weight='bold')
 box(850,235,280,200,'#f2eee6','#9b9180','5 5');txt(869,266,'DOWNSTREAM NOT AUTHORED',14,'#973d30',weight='bold');txt(869,294,'No continuous divider or bottom seal');txt(869,319,'No bound ends or discharge routes');txt(869,344,'No surveyed terrain / receiving stage');txt(869,369,'First reconnection: unknown');txt(869,407,'This box is not a reserved footprint.',12)
 for yy in [sy((hy0+hy1)/2),sy(ly+lw/2)]:line(sx(xe)+4,yy,835,yy,'#973d30',2,'6 5')
 txt(95,sy(cy)+90,'Exact plan dimensions derive from current JSON. The dashed continuation marks missing evidence, not a proposed channel.',12)

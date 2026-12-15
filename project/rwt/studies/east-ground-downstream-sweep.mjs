@@ -80,7 +80,7 @@ const report = {
     [relative(root, downstreamPath), blob(downstreamBytes)]]),
   applicability: 'Source-loaded finite hydraulic rejection screen; no site outfall, separator, dry exit or first harmful opening is inferred.',
   request, epsilonMm,
-  mouths: { highX: geometry.chamber.planMm[0] + geometry.chamber.planMm[2], highY: geometry.highLaneYRangeMm,
+  mouths: { highX: geometry.chamber.planMm[0] + geometry.chamber.planMm[2], highY: [geometry.highLaneYRangeMm[0], geometry.highLaneYRangeMm[0] + geometry.outletClearWidthMm],
     lowX: geometry.ordinaryLanePlanMm[0] + geometry.ordinaryLanePlanMm[2],
     lowY: [geometry.ordinaryLanePlanMm[1], geometry.ordinaryLanePlanMm[1] + geometry.ordinaryLanePlanMm[3]] },
   strictBounds: { highTerminalStageUpperExclusiveZMm: upper,

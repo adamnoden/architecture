@@ -1,5 +1,8 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readFileSync, writeFileSync, cpSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { dirname, join } from 'node:path'
+import { tmpdir } from 'node:os'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
@@ -73,4 +76,41 @@ test('the private dimensioned plate remains reproducible from current source and
   const evidence = fileURLToPath(new URL('./.private/east-ground-downstream-sweep.json', import.meta.url))
   const result = spawnSync('python3', [script, '--evidence', evidence, '--check'], { encoding: 'utf8' })
   assert.equal(result.status, 0, result.stdout + result.stderr)
+})
+
+test('the private plate uses the finite outlet mouth after a width edit and rejects a mixed receipt', () => {
+  const root = fileURLToPath(new URL('../../../', import.meta.url))
+  const fixture = mkdtempSync(join(tmpdir(), 'rwt-mouth-plate-'))
+  try {
+    const evidence = JSON.parse(readFileSync(new URL('./.private/east-ground-downstream-sweep.json', import.meta.url)))
+    const paths = new Set([...Object.keys(evidence.inputs),
+      'project/rwt/studies/east-ground-warning-observation.json', 'project/had/studies/water-replan.json'])
+    for (const path of paths) {
+      mkdirSync(dirname(join(fixture, path)), { recursive: true })
+      cpSync(join(root, path), join(fixture, path))
+    }
+    const geometryPath = 'project/rwt/studies/east-ground-warning.json'
+    const geometry = JSON.parse(readFileSync(join(fixture, geometryPath)))
+    geometry.outletClearWidthMm -= 1
+    const bytes = JSON.stringify(geometry, null, 2) + '\n'
+    writeFileSync(join(fixture, geometryPath), bytes)
+    evidence.inputs[geometryPath] = createHash('sha1').update(`blob ${Buffer.byteLength(bytes)}\0`).update(bytes).digest('hex')
+    // Only the nominal terminal width changes. The unchanged 300 mm adverse
+    // hydraulic comparison retains its original calculations and source bytes.
+    evidence.mouths.highY[1] -= 1
+    const receipt = join(fixture, 'evidence.json'), output = join(fixture, 'plate.svg')
+    writeFileSync(receipt, JSON.stringify(evidence))
+    const script = fileURLToPath(new URL('./east-boundary-rejection.py', import.meta.url))
+    const args = [script, '--repo', fixture, '--evidence', receipt, '--out', output]
+    const fresh = spawnSync('python3', args, { encoding: 'utf8' })
+    assert.equal(fresh.status, 0, fresh.stdout + fresh.stderr)
+    const svg = readFileSync(output, 'utf8')
+    assert.ok(svg.includes('551 gap'))
+    assert.ok(svg.includes('Terminal clear 599'))
+    evidence.mouths.highY = geometry.highLaneYRangeMm
+    writeFileSync(receipt, JSON.stringify(evidence))
+    const mixed = spawnSync('python3', args, { encoding: 'utf8' })
+    assert.notEqual(mixed.status, 0)
+    assert.match(mixed.stderr, /does not bind the finite outlet mouth/)
+  } finally { rmSync(fixture, { recursive: true, force: true }) }
 })
