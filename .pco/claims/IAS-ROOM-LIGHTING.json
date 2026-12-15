@@ -9,11 +9,11 @@
     "label": "Wick Study roomward release comparison"
   },
   "claimedAt": "2026-12-15T05:12:04.954Z",
-  "heartbeatAt": "2026-12-15T06:57:32.981Z",
-  "expiresAt": "2026-12-15T07:42:32.981Z",
+  "heartbeatAt": "2026-12-15T07:25:58.312Z",
+  "expiresAt": "2026-12-15T08:10:58.312Z",
   "checkpoint": {
-    "evidence": "Exact 9b2d3ca4 on main 164a1ce2: four hosted partner jobs green; full repository health still running, no scope change.",
-    "next": "Verify full exact-hosted health and canonical preflight before ordinary protected merge. Preserve socket, tool, stroke, support and adoption holds."
+    "evidence": "Exact 9b2d3ca4 on 164a1ce2: four hosted companion checks passed; full health still running at 07:25 UTC.",
+    "next": "Verify full health and canonical current-main protection on this exact head before normal merge. Preserve non-adoption and socket/tool/stroke/support holds."
   },
   "branch": "work/wick-study-y3000-release-20261215",
   "predecessor": {
