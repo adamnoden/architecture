@@ -9,11 +9,11 @@
     "label": "Wick native Study editor contract and evidence"
   },
   "claimedAt": "2026-12-15T08:29:20.918Z",
-  "heartbeatAt": "2026-12-15T08:47:23.985Z",
-  "expiresAt": "2026-12-15T09:32:23.985Z",
+  "heartbeatAt": "2026-12-15T09:11:41.962Z",
+  "expiresAt": "2026-12-15T09:56:41.962Z",
   "checkpoint": {
-    "evidence": "Exact #1809 head adc01e6b recomputes current native receipts and withdraws four Study receipts; local 6/6.",
-    "next": "Verify hosted exact head. Preserve geometry and do not claim browser parity or public admission."
+    "evidence": "Exact native 6/6 local and 4/4 companions; authentic prior Chrome export recovered.",
+    "next": "Private cross-revision browser parity remains required; no public admission."
   },
   "branch": "work/wick-study-native-room-use-20261215",
   "predecessor": {
