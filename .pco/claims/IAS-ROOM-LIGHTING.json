@@ -1,27 +1,25 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 32,
+  "generation": 33,
   "state": "claimed",
-  "leaseId": "54f1c51a-dce6-4310-a1f1-5f614c54fd6c",
+  "leaseId": "1401a9be-6d8a-4276-bf11-5bc09f28a630",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study roomward lighting receiver comparison"
+    "label": "Wick Study roomward release comparison"
   },
-  "claimedAt": "2026-12-14T23:59:15.667Z",
-  "heartbeatAt": "2026-12-14T23:59:15.667Z",
-  "expiresAt": "2026-12-15T00:44:15.667Z",
-  "branch": "work/wick-lighting-study-receiver-20261214",
+  "claimedAt": "2026-12-15T05:12:04.954Z",
+  "heartbeatAt": "2026-12-15T05:12:04.954Z",
+  "expiresAt": "2026-12-15T05:57:04.954Z",
+  "checkpoint": {
+    "evidence": "Expired g32 predecessor retained; separately reviewed Y3000 rear-plane screen has three packaged tests and three source blobs match exact current 6efe81a5.",
+    "next": "Bind the bounded section and compare screen against current source; get independent proof before opening a non-adopting draft. Retain actual tool, socket, stroke and support holds."
+  },
+  "branch": "work/wick-study-y3000-release-20261215",
   "predecessor": {
-    "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
-    "generation": 31,
-    "branch": "work/giga-03-study-lighting-segment-20261213",
-    "pr": 1786,
-    "checkpoint": {
-      "evidence": "PR #1786 exact a6dcbfd0007f0f4ecbe15462aa0c10f1d608eed7. All jobs and canonical preflight passed at d98a4e30 before #1795 advanced main. Four Study file blobs remain exact. Validate 49125203072 in progress on the current base.",
-      "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
-      "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
-    }
+    "leaseId": "54f1c51a-dce6-4310-a1f1-5f614c54fd6c",
+    "generation": 32,
+    "branch": "work/wick-lighting-study-receiver-20261214"
   },
   "recoverySource": {
     "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
