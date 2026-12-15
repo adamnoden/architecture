@@ -29,7 +29,7 @@ def para(x,y,t,width=105,size=9,leading=12):
 
 txt(32,803,'Plant vessel / factory drawing request',21,True)
 txt(32,782,'PRE-SITE DESIGN ENQUIRY - NOT SENT - NO ORDER OR INSTALLATION APPROVAL',8.3,True,c=accent)
-para(32,761,'Please return one revision-controlled general arrangement and support-transfer drawing for a bespoke direct DHW vessel with a captive base, installed on a fixed dock and received from the east by a separate floor-supported carrier.',108,9,12)
+para(32,761,'Please return one revision-controlled general arrangement and support-transfer drawing for a bespoke mineral-clad direct DHW vessel with a captive base, installed on a fixed dock and received from the east by a separate floor-supported carrier.',108,9,12)
 ln(32,724,563,724)
 txt(32,706,'1 / RESERVED ENVELOPE AND ONE VERTICAL DATUM',10,True)
 # Side elevation: only reservation drawn; bearing deliberately not represented.

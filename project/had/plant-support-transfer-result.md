@@ -2,7 +2,7 @@
 
 Pinned source: main `5c3633b0a45061d7a59423e16f4c57b0ec621a04`; #1779 head `a89103d2a1d404189aeb613f7d6c97778890d901`, merged as `fa75345a5be86c81d6322dc514ba5f60d2b7e358`. The occupied installation is a design reservation; no actual installation or transfer event is evidenced.
 
-**Reject the present unqualified vessel/carrier package. Retain the room and fitted east route. Require one port-matched pressure-rated direct-DHW vessel with a factory-qualified captive base from day one, an east-accessible fixed dock, and a separate independently supported receiver.** This closes the decision on the current package. It does not claim that the replacement package exists or is mechanically proved.
+**Reject the present unqualified vessel/carrier package. Retain the room and fitted east route. Require one port-matched, mineral-clad, pressure-rated direct-DHW vessel with a factory-qualified captive base from day one, an east-accessible fixed dock, and a separate independently supported receiver.** This closes the decision on the current package. It does not claim that the replacement package exists or is mechanically proved.
 
 ## Same-case reservation
 
