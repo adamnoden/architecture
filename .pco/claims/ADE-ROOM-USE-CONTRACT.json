@@ -9,8 +9,8 @@
     "label": "Wick native Study closeout"
   },
   "claimedAt": "2026-12-15T12:13:40.998Z",
-  "heartbeatAt": "2026-12-15T13:40:52.053Z",
-  "expiresAt": "2026-12-15T14:25:52.053Z",
+  "heartbeatAt": "2026-12-15T14:11:28.950Z",
+  "expiresAt": "2026-12-15T14:56:28.950Z",
   "checkpoint": {
     "evidence": "Exact Study closeout 8f0a5c39, four hosted jobs green; full repository health still running",
     "next": "Verify protected health and final canonical preflight, then exact-head protected merge"
