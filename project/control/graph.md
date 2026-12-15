@@ -22,8 +22,6 @@ flowchart LR
     n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
-    n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>READY</b>"]
-    n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>READY</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -231,8 +229,6 @@ flowchart LR
   class n_PLT_FINAL_PREP blocked;
   class n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE blocked;
   class n_PLT_PRINT_REVIEW blocked;
-  class n_ADE_ROOM_USE_CONTRACT ready;
-  class n_CCR_ROOM_USE ready;
   class n_ADE_ROOM_USE_UI ready;
   class n_ADE_ROOM_USE_DRAFT ready;
   class n_ADE_ROOM_USE_VERIFY ready;
@@ -371,8 +367,8 @@ flowchart LR
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
     n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
     n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
-    n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>READY</b>"]
-    n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>READY</b>"]
+    n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>DONE</b>"]
+    n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>DONE</b>"]
     n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>DONE</b>"]
     n_CCR_EDIT_JUNCTION["CCR-EDIT-JUNCTION<br/>Verify hosted-opening edits through compilation and retained drafts<br/><b>DONE</b>"]
   end
@@ -1171,8 +1167,8 @@ flowchart LR
   class n_PLT_PRINT_REVIEW blocked;
   class n_EDA_ARGUMENT done;
   class n_EDA_NARRATIVE done;
-  class n_ADE_ROOM_USE_CONTRACT ready;
-  class n_CCR_ROOM_USE ready;
+  class n_ADE_ROOM_USE_CONTRACT done;
+  class n_CCR_ROOM_USE done;
   class n_ADE_ROOM_USE_UI ready;
   class n_ADE_ROOM_USE_DRAFT ready;
   class n_ADE_ROOM_USE_VERIFY ready;
