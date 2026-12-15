@@ -9,11 +9,11 @@
     "label": "Wick Study roomward release comparison"
   },
   "claimedAt": "2026-12-15T05:12:04.954Z",
-  "heartbeatAt": "2026-12-15T05:12:04.954Z",
-  "expiresAt": "2026-12-15T05:57:04.954Z",
+  "heartbeatAt": "2026-12-15T05:26:32.290Z",
+  "expiresAt": "2026-12-15T06:11:32.290Z",
   "checkpoint": {
-    "evidence": "Expired g32 predecessor retained; separately reviewed Y3000 rear-plane screen has three packaged tests and three source blobs match exact current 6efe81a5.",
-    "next": "Bind the bounded section and compare screen against current source; get independent proof before opening a non-adopting draft. Retain actual tool, socket, stroke and support holds."
+    "evidence": "Draft #1807 at exact 6223e9d3 publishes five additive Study study files; three tests, A4 section and independent scope review pass.",
+    "next": "Wait for normal exact-head checks. Preserve actual socket, tooling, withdrawal, support and adoption holds."
   },
   "branch": "work/wick-study-y3000-release-20261215",
   "predecessor": {
@@ -31,5 +31,6 @@
       "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
       "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
     }
-  }
+  },
+  "pr": 1807
 }
