@@ -1,45 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 5,
-  "state": "released",
-  "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
+  "generation": 6,
+  "state": "claimed",
+  "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study draft core"
+    "label": "Wick Study private draft adapter"
   },
-  "claimedAt": "2026-12-15T15:58:42.207Z",
-  "heartbeatAt": "2026-12-15T18:26:09.311Z",
-  "expiresAt": "2026-12-15T18:26:09.311Z",
+  "claimedAt": "2026-12-15T20:26:45.456Z",
+  "heartbeatAt": "2026-12-15T20:26:45.456Z",
+  "expiresAt": "2026-12-15T21:11:45.456Z",
   "checkpoint": {
-    "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
-    "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
+    "evidence": "Current main 5c3633b0; private native 8/8 and real Chrome abort and retry passed",
+    "next": "Run exact protected validation on the three-file draft"
   },
-  "branch": "work/wick-study-draft-core-20261215",
-  "note": "Owner-directed continuation of released #1789 DRAFT only; isolated draft core, unit proof and evidence, no lifecycle or publication change",
+  "branch": "work/wick-study-draft-lock-20261215",
+  "note": "Owner-directed continuation of released DRAFT; isolated private save-lock adapter and regression, no public routing or lifecycle change",
   "predecessor": {
-    "leaseId": "8ba62794-53b0-492e-8cb0-aa6c9c506431",
-    "generation": 4,
-    "branch": "work/gzr-09-study-editor-20261213",
-    "pr": 1789,
+    "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
+    "generation": 5,
+    "branch": "work/wick-study-draft-core-20261215",
+    "pr": 1814,
     "checkpoint": {
-      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-      "blocker": "Local executor offline. Study production admission remains disabled."
+      "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
+      "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
     }
   },
   "recoverySource": {
-    "leaseId": "8ba62794-53b0-492e-8cb0-aa6c9c506431",
-    "generation": 4,
-    "branch": "work/gzr-09-study-editor-20261213",
-    "pr": 1789,
+    "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
+    "generation": 5,
+    "branch": "work/wick-study-draft-core-20261215",
+    "pr": 1814,
     "checkpoint": {
-      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-      "blocker": "Local executor offline. Study production admission remains disabled."
+      "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
+      "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
     }
-  },
-  "pr": 1814,
-  "releasedAt": "2026-12-15T18:26:09.311Z",
-  "releaseReason": "handoff"
+  }
 }
