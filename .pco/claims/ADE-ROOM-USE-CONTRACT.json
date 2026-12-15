@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-CONTRACT",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8c0289bf-968d-498b-ac6f-1ad3e19d2b6b",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick native Study closeout"
   },
   "claimedAt": "2026-12-15T12:13:40.998Z",
-  "heartbeatAt": "2026-12-15T14:11:28.950Z",
-  "expiresAt": "2026-12-15T14:56:28.950Z",
+  "heartbeatAt": "2026-12-15T14:27:45.000Z",
+  "expiresAt": "2026-12-15T14:27:45.000Z",
   "checkpoint": {
     "evidence": "Exact Study closeout 8f0a5c39, four hosted jobs green; full repository health still running",
     "next": "Verify protected health and final canonical preflight, then exact-head protected merge"
@@ -36,5 +36,7 @@
       "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
     }
   },
-  "pr": 1812
+  "pr": 1812,
+  "releasedAt": "2026-12-15T14:27:45.000Z",
+  "releaseReason": "completed"
 }
