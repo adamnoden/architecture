@@ -9,11 +9,11 @@
     "label": "Wick native Study editor contract and evidence"
   },
   "claimedAt": "2026-12-15T08:28:51.591Z",
-  "heartbeatAt": "2026-12-15T08:28:51.591Z",
-  "expiresAt": "2026-12-15T09:13:51.591Z",
+  "heartbeatAt": "2026-12-15T08:46:58.350Z",
+  "expiresAt": "2026-12-15T09:31:58.350Z",
   "checkpoint": {
-    "evidence": "Released g4 #1789 owner handoff; five native-only files apply to actual 23e2d9eb and six focused tests pass.",
-    "next": "Review the exact native contract and current negative controls; no browser or public admission changes."
+    "evidence": "Exact #1809 head adc01e6b with five native files tested 6/6 on main 23e2d9eb; hosted run 49497965044 in progress.",
+    "next": "Verify exact controls and protected checks. Preserve private/public admission separation."
   },
   "branch": "work/wick-study-native-room-use-20261215",
   "predecessor": {
@@ -37,5 +37,6 @@
       "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
       "blocker": "Local executor offline. Study production admission remains disabled."
     }
-  }
+  },
+  "pr": 1809
 }
