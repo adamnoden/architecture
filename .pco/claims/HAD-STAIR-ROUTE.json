@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-15T22:25:04.039Z",
-  "expiresAt": "2026-12-15T23:10:04.039Z",
+  "heartbeatAt": "2026-12-15T22:37:34.435Z",
+  "expiresAt": "2026-12-15T23:22:34.435Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "PR #1818 head0e00e3d4e3873b5f27e067b7207d505c60c9f843 tree89c68113d4296cb2433f33cc7622b34ecca24067; continuous455.986to2000.986 roof-only bound; independently cleared13metadata collateral files; earlier run correctly rejected stale saved input",
-    "next": "Observe ordinary exact-head hosted checks and internal review; merge only after fresh expected-head preflight; retain unresolved finite assembly and inboard-bearing boundary",
-    "blocker": "Normal CI pending; no physical stair/roof adoption. Local full launcher IPC and skfem runtime unavailable; no check bypass."
+    "evidence": "PR #1818 joined head5c92c0e7c3cc248f07d29c4b77f85f5edead0cb8 treee6ffd9186c9dc67e4fba4c123f89d0b40ba33180 on main eb7c1664; exact internal review6361392525; native workinghouse52heads136parts pass; focused27 and finalsourcecoverage12 pass; no physical route adopted",
+    "next": "Observe normal run49663560791 and companion checks; fresh exact-head canonical preflight then guarded merge if green; release and reconcile issue without closing wider stair packet",
+    "blocker": "Hosted checks queued/running; current roof arrangement rejected; future roof assembly and inboard bearing remain unselected; no bypass"
   }
 }
