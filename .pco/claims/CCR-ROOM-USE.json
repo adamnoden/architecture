@@ -1,44 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "CCR-ROOM-USE",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "d3eb8aea-72ae-4e0a-8985-c13cbe9c348d",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "5d9420fd-8291-4821-9d76-353ce4fced7c",
   "holder": {
-    "kind": "codex",
-    "label": "GZR-09 Study editor integrator"
+    "kind": "chatgpt",
+    "label": "Wick native Study editor contract and evidence"
   },
-  "claimedAt": "2026-12-13T10:36:24.734Z",
-  "heartbeatAt": "2026-12-13T11:07:50.934Z",
-  "expiresAt": "2026-12-13T11:07:50.934Z",
+  "claimedAt": "2026-12-15T08:29:20.918Z",
+  "heartbeatAt": "2026-12-15T08:29:20.918Z",
+  "expiresAt": "2026-12-15T09:14:20.918Z",
   "checkpoint": {
-    "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-    "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-    "blocker": "Local executor offline. Study production admission remains disabled."
+    "evidence": "Released g4 #1789 owner handoff; native replay derives fresh receipts on 23e2d9eb and passes four withdrawal and unchanged geometry controls.",
+    "next": "Publish only exact native comparison with ADE; do not claim browser parity or public admission."
   },
-  "branch": "work/gzr-09-study-editor-20261213",
-  "note": "Owner-directed integration of recovered closed Study candidate. Connector CAS used after executor delays.",
+  "branch": "work/wick-study-native-room-use-20261215",
   "predecessor": {
-    "leaseId": "08258953-768e-4e88-86cb-4baa2434dabe",
-    "generation": 3,
-    "branch": "work/wick-study-ui-closed-recovery-20261212",
-    "pr": 1774,
+    "leaseId": "d3eb8aea-72ae-4e0a-8985-c13cbe9c348d",
+    "generation": 4,
+    "branch": "work/gzr-09-study-editor-20261213",
+    "pr": 1789,
     "checkpoint": {
-      "evidence": "Published closed #1774 c2e5bdc78675520d00165eb66a4148cbe3e83d02 tree 8217188a2870d292b9e298265180e572aa6ec9dc on main 7dcda6d4. Exact native Study and tests match Work; working-house source/stages unchanged. Own CCR only; no adoption or UI claim.",
-      "next": "Use focused exact-head native Study/Reading and stale-source checks, hand receipts to sole integration writer, retain closure/approval boundary."
+      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+      "blocker": "Local executor offline. Study production admission remains disabled."
     }
   },
   "recoverySource": {
-    "leaseId": "08258953-768e-4e88-86cb-4baa2434dabe",
-    "generation": 3,
-    "branch": "work/wick-study-ui-closed-recovery-20261212",
-    "pr": 1774,
+    "leaseId": "d3eb8aea-72ae-4e0a-8985-c13cbe9c348d",
+    "generation": 4,
+    "branch": "work/gzr-09-study-editor-20261213",
+    "pr": 1789,
     "checkpoint": {
-      "evidence": "Published closed #1774 c2e5bdc78675520d00165eb66a4148cbe3e83d02 tree 8217188a2870d292b9e298265180e572aa6ec9dc on main 7dcda6d4. Exact native Study and tests match Work; working-house source/stages unchanged. Own CCR only; no adoption or UI claim.",
-      "next": "Use focused exact-head native Study/Reading and stale-source checks, hand receipts to sole integration writer, retain closure/approval boundary."
+      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+      "blocker": "Local executor offline. Study production admission remains disabled."
     }
-  },
-  "pr": 1789,
-  "releasedAt": "2026-12-13T11:07:50.934Z",
-  "releaseReason": "handoff"
+  }
 }
