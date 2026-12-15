@@ -25,6 +25,7 @@ const artwork = [
 mkdirSync(resolve(output, 'images'), { recursive: true })
 const printOmissions: Partial<Record<(typeof artwork)[number][0], readonly string[]>> = {
   'first-plan': ['scale-label'],
+  'ground-plan': ['scale-label'],
   'front-elevation': ['scale-label', 'scope'],
   'principal-section': ['ridge-key', 'framing-key', 'riser-key', 'foundation-key', 'scale-label']
 }
