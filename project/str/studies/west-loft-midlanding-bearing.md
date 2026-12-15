@@ -4,6 +4,8 @@ The [isolated exclusion replay](west-loft-midlanding-bearing.mjs) uses the nomin
 
 A direct member at the +5081 mm midlanding leaves at most 1631 mm above the +3450 mm first-floor gallery, 369 mm short before adding member depth. The archived post at X2765 / Y8056 crosses the lower landing footprint and has no proven base. The north dry partition is not a structural receiver. The distance east of the stair to the gallery walking body is at most 182.5 mm, or 132.5 mm to the payload’s plan projection where its actual swept volume governs. These are bounds before any tolerances, not verified clear widths or candidate seat dimensions.
 
+The [pinned layout revision](https://github.com/adamnoden/architecture/blob/b4cb7b06cb6fe1b9b94411ab2dc9cee202eac369/compiler/reference-house/current-design/layout-revision.ts) places the bedroom door axis at X3300 and the rear dry partition axis at Y8230. The latter is 62.5 mm from the nominal landing edge at Y8167.5, measured to the axis rather than to a finished face.
+
 **Keep the inboard bearing on hold.** To reconsider it, supply a same-revision finite contact and positively restrained load path to a named downstream receiver, with installed extents clear of the lower stair and gallery movement. Treat the west window and independent guarding as separate checks. This replay does not qualify the finished roof/soffit, carrying or construction.
 
 `node --test project/str/studies/west-loft-midlanding-bearing.test.mjs`
