@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 34,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
   "holder": {
     "kind": "chatgpt",
     "label": "Giga Study physical bay commander"
   },
   "claimedAt": "2026-12-15T22:10:04.103Z",
-  "heartbeatAt": "2026-12-15T22:17:57.418Z",
-  "expiresAt": "2026-12-15T23:02:57.418Z",
+  "heartbeatAt": "2026-12-15T22:18:40.313Z",
+  "expiresAt": "2026-12-15T22:18:40.313Z",
   "checkpoint": {
     "evidence": "PR #1819 head41a777a6a2d56648ed6a5a3aa29eeb77852ad2d2 treee7ab40a5; new5/5 existing11/11, independent held-scope review; protected49661220934 pending",
     "next": "Observe protected validation, reacquire/verify ownership and normal fresh preflight before integration; physical development waits fitted socket projection",
@@ -37,5 +37,7 @@
       "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
     }
   },
-  "pr": 1819
+  "pr": 1819,
+  "releasedAt": "2026-12-15T22:18:40.313Z",
+  "releaseReason": "handoff"
 }
