@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 33,
-  "state": "released",
-  "leaseId": "1401a9be-6d8a-4276-bf11-5bc09f28a630",
+  "generation": 34,
+  "state": "claimed",
+  "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study roomward release comparison"
+    "label": "Giga Study physical bay commander"
   },
-  "claimedAt": "2026-12-15T05:12:04.954Z",
-  "heartbeatAt": "2026-12-15T09:02:38.015Z",
-  "expiresAt": "2026-12-15T09:02:38.015Z",
+  "claimedAt": "2026-12-15T22:10:04.103Z",
+  "heartbeatAt": "2026-12-15T22:10:04.103Z",
+  "expiresAt": "2026-12-15T22:55:04.103Z",
   "checkpoint": {
-    "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks; post-merge Pages and reconcile not indexed.",
-    "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
+    "evidence": "Main 5c3633b0 and #1807 rebound; six source and adversarial lanes establish missing fitted socket and support geometry",
+    "next": "Integrate held occupied section and source-driven invalidation; no replacement admission"
   },
-  "branch": "work/wick-study-y3000-release-20261215",
+  "branch": "work/giga-study-physical-bay-20261215",
   "predecessor": {
-    "leaseId": "54f1c51a-dce6-4310-a1f1-5f614c54fd6c",
-    "generation": 32,
-    "branch": "work/wick-lighting-study-receiver-20261214"
-  },
-  "recoverySource": {
-    "leaseId": "4bafddc7-2604-4105-8033-b8adba1fb2c6",
-    "generation": 31,
-    "branch": "work/giga-03-study-lighting-segment-20261213",
-    "pr": 1786,
+    "leaseId": "1401a9be-6d8a-4276-bf11-5bc09f28a630",
+    "generation": 33,
+    "branch": "work/wick-study-y3000-release-20261215",
+    "pr": 1807,
     "checkpoint": {
-      "evidence": "PR #1786 exact a6dcbfd0007f0f4ecbe15462aa0c10f1d608eed7. All jobs and canonical preflight passed at d98a4e30 before #1795 advanced main. Four Study file blobs remain exact. Validate 49125203072 in progress on the current base.",
-      "next": "Confirm the new exact-head protected checks and canonical preflight, recheck actual main and branch and use ordinary expected-head merge.",
-      "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
+      "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks; post-merge Pages and reconcile not indexed.",
+      "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
     }
   },
-  "pr": 1807,
-  "releasedAt": "2026-12-15T09:02:38.015Z",
-  "releaseReason": "completed"
+  "recoverySource": {
+    "leaseId": "1401a9be-6d8a-4276-bf11-5bc09f28a630",
+    "generation": 33,
+    "branch": "work/wick-study-y3000-release-20261215",
+    "pr": 1807,
+    "checkpoint": {
+      "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks; post-merge Pages and reconcile not indexed.",
+      "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
+    }
+  }
 }
