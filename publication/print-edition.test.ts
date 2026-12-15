@@ -18,9 +18,14 @@ test('only the explicit Print Edition target opts into its isolated configuratio
   assert.doesNotMatch(config, /'dist'/)
 })
 
-test('the print dummy selects sixteen leaves and omits the technical appendix', () => {
+test('the print dummy selects eighteen leaves and omits the technical appendix', () => {
   const source = read('print-edition/book.html')
-  assert.equal([...source.matchAll(/class="leaf\b/g)].length, 16)
+  assert.equal([...source.matchAll(/class="leaf\b/g)].length, 18)
+  const leaves = [...source.matchAll(/<section class="leaf\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0])
+  assert.equal(leaves.length, 18)
+  const images = leaves.slice(7, 13).map(leaf => leaf.match(/src="images\/([^"]+)"/)?.[1])
+  assert.deepEqual(images, ['principal-section.svg', 'first-plan.svg', 'service-elevation.svg',
+    'service-section.svg', 'study-fixed.svg', 'study-timber.svg'])
   assert.doesNotMatch(source, /github\.com|\bAppendix\b|\bRevision\b/)
   assert.match(source, /The Reference House is an unbuilt design study\./)
   assert.match(source, /https:\/\/adamnoden\.github\.io\/architecture\/ovids-house\.pdf/)
