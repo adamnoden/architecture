@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
+import { omitPlateLabel } from './print-edition/omit-plate-label.js'
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
 const scripts = JSON.parse(read('../package.json')).scripts as Record<string, string>
@@ -37,4 +38,22 @@ test('public releases and failure-path artifacts allow only the standard and pri
   assert.doesNotMatch(pages, /publication\/dist\/[^\s]*\*|print-edition/)
   assert.match(pages, /publication\/dist\/ovids-house\.pdf/)
   assert.match(pages, /publication\/dist\/ovids-house-primer\.pdf/)
+})
+
+test('print label omission preserves all other bytes and fails closed on ambiguous selection', () => {
+  const target = '<text data-entity="scale-label"><tspan>1:100</tspan></text>'
+  const other = [
+    '<path data-entity="scale-label" d="M0 0h30"/>',
+    '<text data-entity="scale-distance">3 m</text>',
+    '<text metadata-data-entity="scale-label">Other</text>',
+    '<text data-note=\' data-entity="scale-label" \'>Quoted</text>',
+    '<text-extra data-entity="scale-label">Wrong tag</text-extra>',
+    '<!-- ' + target + ' -->'
+  ].join('')
+  const omit = (svg: string) => omitPlateLabel(svg, 'scale-label', 'plate.svg')
+  assert.equal(omit('<svg>' + target + other + '</svg>'), '<svg>' + other + '</svg>')
+  for (const wrong of [other, target + target, '<text data-entity="scale-label"/>',
+    '<text data-entity="scale-label" data-entity="unrelated">Label</text>']) {
+    assert.throws(() => omit('<svg>' + wrong + '</svg>'), /requires inspection/)
+  }
 })
