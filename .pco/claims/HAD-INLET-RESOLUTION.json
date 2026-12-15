@@ -9,8 +9,8 @@
     "label": "plant-support-transfer-20261215"
   },
   "claimedAt": "2026-12-15T22:08:36.332Z",
-  "heartbeatAt": "2026-12-15T22:15:15.882Z",
-  "expiresAt": "2026-12-15T23:00:15.882Z",
+  "heartbeatAt": "2026-12-15T22:36:29.809Z",
+  "expiresAt": "2026-12-15T23:21:29.809Z",
   "branch": "work/plant-support-datum-20261215",
   "predecessor": {
     "leaseId": "44544756-0990-4cd4-97c6-03e087cec681",
@@ -34,7 +34,7 @@
   },
   "pr": 1817,
   "checkpoint": {
-    "evidence": "PR1817 exact f89b654bea2694b728554b19de7679ea2374a795 preserves rejection, factory request and capture/datum screen. Focused18/HAD154/current compile/route perturbation/typecheck/integrity pass; internal cold reviews passed. Full local health passed189 controls then failed only tsx IPC EPERM; exact-head CI required.",
-    "next": "Inspect Validate and publication preflight on exact head; resolve real failures, recheck current main and lease, safe merge only after all gates; preserve physical hold and factory return blocker."
+    "evidence": "PR1817 FINAL4965383682666c0ed60bd80a8cc368a4f94f07ed/tree4616e03c3e9823f681bcbeb5e23f34e626f0c668. Native and publication PASS in exact-head Validate49661385538; health and two editor jobs still running. Focused18/HAD154/current compiler/typecheck/integrity and independent capture/datum/render checks pass. Request PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0; unsent. Physical transfer still held5/5 unbound.",
+    "next": "Wait for all exact-head gates and canonical publication preflight. Recheck main/head/lease and safe merge1817; release lease and verify auto branch deletion. Node remains open for real factory and floor/threshold evidence; no transfer admission."
   }
 }
