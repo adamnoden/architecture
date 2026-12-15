@@ -1,26 +1,25 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 98,
+  "generation": 99,
   "state": "claimed",
-  "leaseId": "8b334d2b-9f01-4f9f-9c4f-2945165cf95f",
+  "leaseId": "44544756-0990-4cd4-97c6-03e087cec681",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Plant-only Lodge local chamber comparison"
+    "label": "Wick Lodge opened rim and rest comparison"
   },
-  "claimedAt": "2026-12-14T23:58:11.433Z",
-  "heartbeatAt": "2026-12-14T23:58:11.433Z",
-  "expiresAt": "2026-12-15T00:43:11.433Z",
-  "branch": "work/wick-lodge-plant-chamber-20261214",
+  "claimedAt": "2026-12-15T03:26:30.441Z",
+  "heartbeatAt": "2026-12-15T03:26:30.441Z",
+  "expiresAt": "2026-12-15T04:11:30.441Z",
+  "checkpoint": {
+    "evidence": "Expired g98 preserves R2 local gauge; exact main 4116074e9 still has no finished outer mouth or first supported rest.",
+    "next": "Author a dimensioned flush-rim section and swept two-phase comparison; no physical adoption or release until independent review."
+  },
+  "branch": "work/wick-lodge-open-rim-20261215",
   "predecessor": {
-    "leaseId": "8b608d45-ede8-4770-a057-fc78864974ac",
-    "generation": 97,
-    "branch": "work/wick-had-lodge-datum-20261213",
-    "pr": 1797,
-    "checkpoint": {
-      "evidence": "Draft #1797 exact e152ddb446e1959238f32e8eb53991b859c84328; three additive held Lodge datum files; native focused replay 5/5.",
-      "next": "Await normal exact-head CI and separate protected publication decision. Keep Lodge placement and incoming route held without lifecycle transition."
-    }
+    "leaseId": "8b334d2b-9f01-4f9f-9c4f-2945165cf95f",
+    "generation": 98,
+    "branch": "work/wick-lodge-plant-chamber-20261214"
   },
   "recoverySource": {
     "leaseId": "8b608d45-ede8-4770-a057-fc78864974ac",
