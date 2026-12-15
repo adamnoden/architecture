@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-15T22:15:08.802Z",
-  "expiresAt": "2026-12-15T23:00:08.802Z",
+  "heartbeatAt": "2026-12-15T22:25:04.039Z",
+  "expiresAt": "2026-12-15T23:10:04.039Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "PR #1818 head9edecc07dab69a13dff773e213711bbddb4ab259 tree442e53934b0663c22926da7c7eaa5c88030a24bb; retained roof impossible even zero-depth; local focused27/27, plate1/1, control189/189; hosted checks pending",
-    "next": "Independent exact-head review; observe normal validation, final preflight only if all checks pass; otherwise retain bounded rejection with explicit handoff",
-    "blocker": "No finished installed loft route; geometry-only roof1545/1544 boundary is not design adoption; exact-head hosted validation pending"
+    "evidence": "PR #1818 head0e00e3d4e3873b5f27e067b7207d505c60c9f843 tree89c68113d4296cb2433f33cc7622b34ecca24067; continuous455.986to2000.986 roof-only bound; independently cleared13metadata collateral files; earlier run correctly rejected stale saved input",
+    "next": "Observe ordinary exact-head hosted checks and internal review; merge only after fresh expected-head preflight; retain unresolved finite assembly and inboard-bearing boundary",
+    "blocker": "Normal CI pending; no physical stair/roof adoption. Local full launcher IPC and skfem runtime unavailable; no check bypass."
   }
 }
