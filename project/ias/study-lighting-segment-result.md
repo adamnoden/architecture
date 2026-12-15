@@ -1,5 +1,7 @@
 # Study lighting · the sleeve segment
 
+The [occupied-bay release decision](study-lighting-occupied-bay-result.md) rebinds this rejection to the current occupied section and names the first missing fitted-socket measurement. It retains the fixed lining and withholds every supported replacement state.
+
 **Reject both replacement operations at the retained north Study bay.** A hall-side handoff has no owned receiving or working section. The earlier Study-side upper transfer stops at its first contact. The shorter segment has no accessible release and reception at its two ends. Retain the finished face and the crossing. If this crossing is developed further, draw the short segment with straight reception towards the Study first. The existing upper handoff would carry the raw cable into another bend and another transfer before it reaches a supported station.
 
 This is the bounded [IAS/HAD lighting](adaptable-room-lighting-result.md) decision for `DB-UTILITY/L3/STUDY-LIGHTING` at **X960 / Z2925**, rebound to the saved SW200 model at `fa75345a`. The retained upper timber face spans X891.25–1298.5 and Z2731.5–2950. The other high crossing at X1000 / Z2965 belongs to the socket. The lower fronts, separate south-window face and shaped lining trial supply no access at this occurrence. [Saved house](../ccr/studies/working-house-comparison.json) · [Circuit derivation](../../compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts) · [Lining comparison](first-lighting-lining-result.md)

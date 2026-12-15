@@ -127,6 +127,7 @@
         "project/ias/studies/sink-renewal.ts",
         "project/ias/studies/stair-rail-renewal.py",
         "project/ias/studies/study-door-reveal.py",
+        "project/ias/studies/study-lighting-occupied-section.ts",
         "project/ias/studies/study-y3000-release-envelope.mjs",
         "project/ias/studies/three-bathing-sections.py",
         "project/ias/studies/three_bathing_figure.py",
