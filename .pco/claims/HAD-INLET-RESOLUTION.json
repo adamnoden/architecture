@@ -9,8 +9,8 @@
     "label": "plant-support-transfer-20261215"
   },
   "claimedAt": "2026-12-15T22:08:36.332Z",
-  "heartbeatAt": "2026-12-15T22:36:29.809Z",
-  "expiresAt": "2026-12-15T23:21:29.809Z",
+  "heartbeatAt": "2026-12-15T23:04:14.353Z",
+  "expiresAt": "2026-12-15T23:49:14.353Z",
   "branch": "work/plant-support-datum-20261215",
   "predecessor": {
     "leaseId": "44544756-0990-4cd4-97c6-03e087cec681",
@@ -34,7 +34,7 @@
   },
   "pr": 1817,
   "checkpoint": {
-    "evidence": "PR1817 FINAL4965383682666c0ed60bd80a8cc368a4f94f07ed/tree4616e03c3e9823f681bcbeb5e23f34e626f0c668. Native and publication PASS in exact-head Validate49661385538; health and two editor jobs still running. Focused18/HAD154/current compiler/typecheck/integrity and independent capture/datum/render checks pass. Request PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0; unsent. Physical transfer still held5/5 unbound.",
-    "next": "Wait for all exact-head gates and canonical publication preflight. Recheck main/head/lease and safe merge1817; release lease and verify auto branch deletion. Node remains open for real factory and floor/threshold evidence; no transfer admission."
+    "evidence": "PR1817 CURRENT96a978b69954975275fc342f842cab6fb21d7851/tree d8ab5828cad214b545d275eb6c5dc5ff1b888044 includes accepted main eb7c1664681278fa99863b3577607952d84f5490. Exact-head Validate49665701408: publication PASS; health/native/ground/finite all running. Post-main native Plant output byte-identical114766f0; no Plant source change. Focused18/HAD154 and independent adversaries/render review pass. Factory request PDF71ff086b... remains unsent. Five actual phases unbound; no physical transfer admitted.",
+    "next": "Inspect all seven terminal jobs of49665701408; on real failure resolve within Plant scope. After exact-head CI and canonical preflight pass, fresh main/head/lease check then expected-head merge1817. Verify source and auto branch deletion, release g100; leave broader HAD node open for actual factory/floor/threshold evidence."
   }
 }
