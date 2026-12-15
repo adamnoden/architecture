@@ -25,6 +25,7 @@ const artwork = [
 mkdirSync(resolve(output, 'images'), { recursive: true })
 const printOmissions: Partial<Record<(typeof artwork)[number][0], readonly string[]>> = {
   'first-plan': ['scale-label'],
+  'front-elevation': ['scale-label', 'scope'],
   'principal-section': ['ridge-key', 'framing-key', 'riser-key', 'foundation-key', 'scale-label']
 }
 const assetReceipts: {path: string; sha256: string; view?: string; sourceSha256?: string; crop?: string; omittedLabels?: readonly string[]; printSha256?: string}[] = artwork.map(([name]) => {
@@ -44,6 +45,8 @@ const assetReceipts: {path: string; sha256: string; view?: string; sourceSha256?
 
 // Render the accepted layout views locally for Print only; do not change shared assets.
 const serviceArtwork = [
+  { name: 'court-elevation', view: 'COURT-ENTRY', alt: 'Elevation of the inner face of the open courtyard',
+    omittedLabels: ['scale-label', 'scope', 'height'] },
   { name: 'service-elevation', view: 'SERVICE', alt: 'East elevation of the courtyard house',
     omittedLabels: ['scale-label', 'scope'] },
   { name: 'service-section', view: 'SERVICE-SECTION', alt: 'Section through the wet rooms and the vertical space reserved for services',
