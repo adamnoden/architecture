@@ -1,45 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 12,
-  "state": "released",
-  "leaseId": "ad2ff9b2-d018-4285-a6ba-29cc42cf6ae5",
+  "generation": 13,
+  "state": "claimed",
+  "leaseId": "3cc3d744-62d1-4ec1-8a4f-b2e211a8e27b",
   "holder": {
     "kind": "chatgpt",
-    "label": "zerg-rwt-warning-20261213"
+    "label": "east-receiving-commander"
   },
-  "claimedAt": "2026-12-13T10:22:46.031Z",
-  "heartbeatAt": "2026-12-13T15:02:34.674Z",
-  "expiresAt": "2026-12-13T15:02:34.674Z",
-  "branch": "work/zerg-rwt-warning-20261213",
-  "note": "Owner-directed 07; successors to #1762 and 588cec08; bounded warning replay on current main",
+  "claimedAt": "2026-12-15T22:07:49.970Z",
+  "heartbeatAt": "2026-12-15T22:07:49.970Z",
+  "expiresAt": "2026-12-15T22:52:49.970Z",
+  "checkpoint": {
+    "evidence": "Issue #1674; #1757 start checkpoint 7751377859",
+    "next": "Reject shared stage using source-bound downstream checker and dimensioned decision"
+  },
+  "branch": "work/rwt-east-receiving-separation",
   "predecessor": {
-    "leaseId": "02dd9e04-dc5d-43e3-80a8-88b462ea9afd",
-    "generation": 11,
-    "branch": "work/zerg-rwt-catch-end-20261212",
-    "pr": 1762,
+    "leaseId": "ad2ff9b2-d018-4285-a6ba-29cc42cf6ae5",
+    "generation": 12,
+    "branch": "work/zerg-rwt-warning-20261213",
+    "pr": 1795,
     "checkpoint": {
-      "evidence": "Draft #1762 head af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Native 231/231 and all seven exact hosted jobs passed on old base, run 48983063196. Separate unadmitted emergency child 588cec0890e4d8f3651320a9518bf99d009ac47e, native RWT 232/232, issue #1674 comment 7654696578.",
-      "next": "Keep both branches. Successor reconciles advanced main, obtains fresh ownership and requires exact-head checks/preflight before integration.",
-      "blocker": "Distinct site continuation, actual earliest wet harm, fitting support and physical clearing remain open. No lifecycle completion."
+      "evidence": "Exact #1795 31447dd2e89bcfe75280cf6f70c9db1c9dcbb055. Four main validation jobs and complete wind, ADE and PLT workflows passed. Full repository health remains in progress on host run 49116779507.",
+      "next": "Verify full health and canonical publication preflight on the exact current ancestry before merge and lease release."
     }
   },
   "recoverySource": {
-    "leaseId": "02dd9e04-dc5d-43e3-80a8-88b462ea9afd",
-    "generation": 11,
-    "branch": "work/zerg-rwt-catch-end-20261212",
-    "pr": 1762,
+    "leaseId": "ad2ff9b2-d018-4285-a6ba-29cc42cf6ae5",
+    "generation": 12,
+    "branch": "work/zerg-rwt-warning-20261213",
+    "pr": 1795,
     "checkpoint": {
-      "evidence": "Draft #1762 head af885a11db15d64f1ed4d4d87a0ff1bbf10b7e21 tree d14cb7e27f7e8061e27b9f892a638f96ef22e892. Native 231/231 and all seven exact hosted jobs passed on old base, run 48983063196. Separate unadmitted emergency child 588cec0890e4d8f3651320a9518bf99d009ac47e, native RWT 232/232, issue #1674 comment 7654696578.",
-      "next": "Keep both branches. Successor reconciles advanced main, obtains fresh ownership and requires exact-head checks/preflight before integration.",
-      "blocker": "Distinct site continuation, actual earliest wet harm, fitting support and physical clearing remain open. No lifecycle completion."
+      "evidence": "Exact #1795 31447dd2e89bcfe75280cf6f70c9db1c9dcbb055. Four main validation jobs and complete wind, ADE and PLT workflows passed. Full repository health remains in progress on host run 49116779507.",
+      "next": "Verify full health and canonical publication preflight on the exact current ancestry before merge and lease release."
     }
-  },
-  "pr": 1795,
-  "checkpoint": {
-    "evidence": "Exact #1795 31447dd2e89bcfe75280cf6f70c9db1c9dcbb055. Four main validation jobs and complete wind, ADE and PLT workflows passed. Full repository health remains in progress on host run 49116779507.",
-    "next": "Verify full health and canonical publication preflight on the exact current ancestry before merge and lease release."
-  },
-  "releasedAt": "2026-12-13T15:02:34.674Z",
-  "releaseReason": "handoff"
+  }
 }
