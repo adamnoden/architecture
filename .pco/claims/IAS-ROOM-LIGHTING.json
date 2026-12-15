@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 33,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "1401a9be-6d8a-4276-bf11-5bc09f28a630",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Study roomward release comparison"
   },
   "claimedAt": "2026-12-15T05:12:04.954Z",
-  "heartbeatAt": "2026-12-15T08:26:42.448Z",
-  "expiresAt": "2026-12-15T09:11:42.448Z",
+  "heartbeatAt": "2026-12-15T09:02:38.015Z",
+  "expiresAt": "2026-12-15T09:02:38.015Z",
   "checkpoint": {
     "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks; post-merge Pages and reconcile not indexed.",
     "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
@@ -32,5 +32,7 @@
       "blocker": "Latest hosted suite runs on the updated implementation bindings. Local executor offline."
     }
   },
-  "pr": 1807
+  "pr": 1807,
+  "releasedAt": "2026-12-15T09:02:38.015Z",
+  "releaseReason": "completed"
 }
