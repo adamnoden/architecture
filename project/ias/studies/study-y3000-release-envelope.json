@@ -1,0 +1,23 @@
+{
+  "authority": "proposed-standalone-pre-site-envelope-not-installed-fit",
+  "main": "6efe81a503a2f9b328000f9c804acec5927f1dea",
+  "pinnedEvidence": {
+    "project/ias/study-lighting-segment-result.md": "1a91c220bbf25a900b94c829ea4bdc7a64e75504",
+    "compiler/reference-house/current-design/assemblies/study-lighting-circuit.ts": "709374565df1133e4dc8de54fccdbd1d4a3f2dfb",
+    "project/ias/studies/lighting-component-references.json": "e53ac5bf94308c1267e17e9ba3e5b6cdadae9830"
+  },
+  "inputs": {
+    "releaseY": 3000,
+    "axisX": 960,
+    "axisZ": 2925,
+    "headHalfMm": 24.5,
+    "rearHeadMm": 50,
+    "allowanceMm": 10,
+    "finishY": 3150.5,
+    "socketCoreNearY": 3177.5,
+    "socketRiserSetbackMm": 59,
+    "bareSocketODMm": 6.6,
+    "socketBendRadiusMm": 50,
+    "hardwareProjection": null
+  }
+}

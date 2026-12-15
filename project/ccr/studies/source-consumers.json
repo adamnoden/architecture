@@ -127,6 +127,7 @@
         "project/ias/studies/sink-renewal.ts",
         "project/ias/studies/stair-rail-renewal.py",
         "project/ias/studies/study-door-reveal.py",
+        "project/ias/studies/study-y3000-release-envelope.mjs",
         "project/ias/studies/three-bathing-sections.py",
         "project/ias/studies/three_bathing_figure.py",
         "project/ias/studies/upper-wc-release.py",
@@ -142,6 +143,7 @@
       "state": "verification-only",
       "decision": "project/ias/interior-architecture-system-programme.md",
       "entries": [
+        "project/ias/studies/study-y3000-release-envelope.test.mjs",
         "project/ias/studies/utility-first-release.test.mjs"
       ],
       "boundary": "Regression evidence is scoped by supplied receipt or specimen."
