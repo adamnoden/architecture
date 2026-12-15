@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="595.276" height="841.89" preserveAspectRatio="xMinYMin meet" viewBox="0 0 595 841" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="595.276" height="841.89"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-841)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="32" y="803" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1606) scale(1,-1)">Plant vessel / factory drawing request</text>
+			<text x="32" y="782" style="font-family: Helvetica-Bold; font-size: 8.3px;fill: rgb(57%,29%,19%); stroke:none;" transform="translate(0,1564) scale(1,-1)">PRE-SITE DESIGN ENQUIRY - NOT SENT - NO ORDER OR INSTALLATION APPROVAL</text>
+			<text x="32" y="761" style="font-family: Helvetica; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1522) scale(1,-1)">Please return one revision-controlled general arrangement and support-transfer drawing for a bespoke direct</text>
+			<text x="32" y="749" style="font-family: Helvetica; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1498) scale(1,-1)">DHW vessel with a captive base, installed on a fixed dock and received from the east by a separate</text>
+			<text x="32" y="737" style="font-family: Helvetica; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1474) scale(1,-1)">floor-supported carrier.</text>
+			<path d="M 32,724 L 563,724 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="706" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1412) scale(1,-1)">1 / RESERVED ENVELOPE AND ONE VERTICAL DATUM</text>
+			<rect x="91" y="474" width="87.14999999999998" height="192.14999999999998" style="stroke: rgb(14%,23%,22%); stroke-linecap: butt; stroke-width: 0.8; fill: none; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<rect x="94.675" y="474" width="79.8" height="173.25" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,94%,92%); fill-rule: evenodd;"/>
+			<path d="M 62,474 L 199,474 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65; stroke-dasharray: 3, 3;"/>
+			<text x="65" y="459" style="font-family: Helvetica; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,918) scale(1,-1)">Z0 = occupied finished floor</text>
+			<path d="M 94.675,647.25 L 202,647.25 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65; stroke-dasharray: 2, 2;"/>
+			<circle cx="159" cy="655.65" r="2" style="stroke: rgb(57%,29%,19%); stroke-linecap: butt; stroke-width: 1; fill: rgb(57%,29%,19%); fill-rule: evenodd;"/>
+			<path d="M 159,655.65 L 223,655.65 Z" style="stroke: rgb(57%,29%,19%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="227" y="652.65" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(57%,29%,19%); stroke:none;" transform="translate(0,1305) scale(1,-1)">T&amp;P outlet axis Z+1730</text>
+			<path d="M 52,474 L 52,666.15 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<path d="M 49,474 L 55,474 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<path d="M 49,666.15 L 55,666.15 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33" y="673.15" style="font-family: Helvetica; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1346) scale(1,-1)">1830 COMPLETE max</text>
+			<path d="M 194,474 L 194,647.25 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<path d="M 191,474 L 197,474 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<path d="M 191,647.25 L 197,647.25 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="180" y="634.25" style="font-family: Helvetica; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1268) scale(1,-1)">1650 jacket</text>
+			<path d="M 94.675,446 L 174.475,446 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<path d="M 94.675,443 L 94.675,449 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<path d="M 174.475,443 L 174.475,449 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="89" y="434" style="font-family: Helvetica; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,868) scale(1,-1)">760 jacket diameter</text>
+			<text x="215" y="618" style="font-family: Helvetica; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1236) scale(1,-1)">All dimensions in mm.</text>
+			<text x="215" y="602" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1204) scale(1,-1)">B = lowest approved bearing plane.</text>
+			<text x="215" y="587" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(57%,29%,19%); stroke:none;" transform="translate(0,1174) scale(1,-1)">Its installed Z elevation b_i is UNKNOWN.</text>
+			<text x="215" y="571" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1142) scale(1,-1)">Maker must dimension every port, jacket</text>
+			<text x="215" y="559" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1118) scale(1,-1)">end and retained fitting from B.</text>
+			<text x="215" y="541" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1082) scale(1,-1)">b_i + h_TP(B) = 1730</text>
+			<text x="215" y="525" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1050) scale(1,-1)">0 &lt;= Z_low(t); Z_high(t) &lt;= 1830</text>
+			<text x="215" y="512" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1024) scale(1,-1)">Z_high(t) = b(t) + H_high(B,t)</text>
+			<text x="215" y="494" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,988) scale(1,-1)">Matched ports: lift + rise above T&amp;P</text>
+			<text x="215" y="482" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,964) scale(1,-1)">axis &lt;= 100; include adverse tolerances.</text>
+			<text x="215" y="465" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(57%,29%,19%); stroke:none;" transform="translate(0,930) scale(1,-1)">No support or native contact is drawn.</text>
+			<text x="215" y="449" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,898) scale(1,-1)">Vessel axis X9830/Y4250; cargo axis X9848/Y4248.</text>
+			<text x="215" y="437" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,874) scale(1,-1)">+X east; +Y north. Nominal jacket reservation only.</text>
+			<circle cx="480" cy="618" r="56.025000000000006" style="stroke: rgb(14%,23%,22%); stroke-linecap: butt; stroke-width: 0.8; fill: none; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<circle cx="477.57" cy="618.27" r="51.300000000000004" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.8; fill: none; fill-rule: evenodd;"/>
+			<circle cx="480" cy="618" r="1.6" style="stroke: rgb(14%,23%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,23%,22%); fill-rule: evenodd;"/>
+			<circle cx="477.57" cy="618.27" r="1" style="stroke: rgb(57%,29%,19%); stroke-linecap: butt; stroke-width: 1; fill: rgb(57%,29%,19%); fill-rule: evenodd;"/>
+			<text x="426" y="684" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1368) scale(1,-1)">PLAN / 830 complete</text>
+			<text x="420" y="544" style="font-family: Helvetica; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1088) scale(1,-1)">18.11 axis eccentricity</text>
+			<text x="420" y="531" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(57%,29%,19%); stroke:none;" transform="translate(0,1062) scale(1,-1)">16.89 least radial spare</text>
+			<text x="420" y="518" style="font-family: Helvetica; font-size: 8px;fill: rgb(57%,29%,19%); stroke:none;" transform="translate(0,1036) scale(1,-1)">before new hardware</text>
+			<text x="420" y="504" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,1008) scale(1,-1)">Upright gauge; actual orientation</text>
+			<text x="420" y="493" style="font-family: Helvetica; font-size: 7.2px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,986) scale(1,-1)">and profile to be qualified.</text>
+			<path d="M 32,424 L 563,424 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="407" style="font-family: Helvetica-Bold; font-size: 9.2px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,814) scale(1,-1)">2 / OCCUPIED AXES - AUTHORIAL TARGETS; ACTUAL FITTINGS UNKNOWN</text>
+			<text x="32" y="390" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,780) scale(1,-1)">Interface</text>
+			<text x="300" y="390" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,780) scale(1,-1)">X east</text>
+			<text x="390" y="390" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,780) scale(1,-1)">Y north</text>
+			<text x="480" y="390" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,780) scale(1,-1)">Z above FFL</text>
+			<text x="32" y="375" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,750) scale(1,-1)">T&amp;P outlet</text>
+			<text x="300" y="375" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,750) scale(1,-1)">10035</text>
+			<text x="390" y="375" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,750) scale(1,-1)">4550</text>
+			<text x="480" y="375" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,750) scale(1,-1)">1730</text>
+			<path d="M 32,371 L 563,371 Z" style="stroke: rgb(84%,87%,85%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="363" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,726) scale(1,-1)">Expansion outlet</text>
+			<text x="300" y="363" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,726) scale(1,-1)">10120</text>
+			<text x="390" y="363" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,726) scale(1,-1)">4760</text>
+			<text x="480" y="363" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,726) scale(1,-1)">1720</text>
+			<path d="M 32,359 L 563,359 Z" style="stroke: rgb(84%,87%,85%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="351" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,702) scale(1,-1)">Removable manifold</text>
+			<text x="300" y="351" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,702) scale(1,-1)">10035</text>
+			<text x="390" y="351" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,702) scale(1,-1)">4660</text>
+			<text x="480" y="351" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,702) scale(1,-1)">1620</text>
+			<path d="M 32,347 L 563,347 Z" style="stroke: rgb(84%,87%,85%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="339" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,678) scale(1,-1)">Fixed tundish</text>
+			<text x="300" y="339" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,678) scale(1,-1)">10035</text>
+			<text x="390" y="339" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,678) scale(1,-1)">4800</text>
+			<text x="480" y="339" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,678) scale(1,-1)">1400</text>
+			<path d="M 32,335 L 563,335 Z" style="stroke: rgb(84%,87%,85%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="327" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,654) scale(1,-1)">Cold inlet</text>
+			<text x="300" y="327" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,654) scale(1,-1)">10131.5</text>
+			<text x="390" y="327" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,654) scale(1,-1)">4018.71</text>
+			<text x="480" y="327" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,654) scale(1,-1)">380</text>
+			<path d="M 32,323 L 563,323 Z" style="stroke: rgb(84%,87%,85%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="309" style="font-family: Helvetica; font-size: 7.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,618) scale(1,-1)">Proposed drain X10208.814/Y4280/Z150; wet low point X9830/Y4250/Z160.</text>
+			<text x="32" y="299" style="font-family: Helvetica; font-size: 7.4px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,598) scale(1,-1)">Port sources: project/had/studies/current-house-services.json; inlet-store-drain.ts (same revision).</text>
+			<text x="32" y="289" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,578) scale(1,-1)">3 / REQUIRED FACTORY RETURN</text>
+			<text x="32" y="274" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,548) scale(1,-1)">Duty and useful volume</text>
+			<text x="32" y="262" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,524) scale(1,-1)">Exact article: at least 300 L usable DHW at 3.5 bar duty, approved safety group, low 3 kW element. Give</text>
+			<text x="32" y="251" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,502) scale(1,-1)">usable-volume basis; distinguish operating rating, regulator, inlet limit and relief settings.</text>
+			<text x="32" y="234" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,468) scale(1,-1)">Bearing and capture</text>
+			<text x="32" y="222" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,444) scale(1,-1)">From B: native lands, captive base, dock and receiver contacts/reactions/ratings; capture and locks. Prove</text>
+			<text x="32" y="211" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,422) scale(1,-1)">positive overlap; release dock only after receiver-alone full-load bearing AND positive capture.</text>
+			<text x="32" y="194" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,388) scale(1,-1)">Whole moving package</text>
+			<text x="32" y="182" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,364) scale(1,-1)">3D profile of vessel, base, carrier, wheels, handles, caps and sensing T&amp;P valve in EVERY state. Fit 830 diameter</text>
+			<text x="32" y="171" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,342) scale(1,-1)">x 1830 upright gauge at stated eccentricity, with stroke/tolerances charged once.</text>
+			<text x="32" y="154" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,308) scale(1,-1)">Mass and centre of gravity</text>
+			<text x="32" y="142" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,284) scale(1,-1)">Dry vessel, all moving hardware, residual and combined 3D CG bounds at each support. Screen: 250 kg complete dry</text>
+			<text x="32" y="131" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,262) scale(1,-1)">ceiling plus 2 kg residual. Give floor reactions and contact/capture witness conditions.</text>
+			<text x="32" y="114" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,228) scale(1,-1)">Ports and service split</text>
+			<text x="32" y="102" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,204) scale(1,-1)">Return hot/return from B; threads, face projections, nut travel, tools and disconnect/reinstate sequence. Keep</text>
+			<text x="32" y="91" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(14%,23%,22%); stroke:none;" transform="translate(0,182) scale(1,-1)">sensing valve on vessel; tundish/downstream support fixed. No bare-jacket clearance credit.</text>
+			<path d="M 32,64 L 563,64 Z" style="stroke: rgb(31%,38%,36%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="32" y="50" style="font-family: Helvetica-Bold; font-size: 8.4px;fill: rgb(57%,29%,19%); stroke:none;" transform="translate(0,100) scale(1,-1)">PASS ONLY with qualified contact + capture throughout; dimension or rating absent = HOLD.</text>
+			<text x="32" y="36" style="font-family: Helvetica; font-size: 7.4px;fill: rgb(31%,38%,36%); stroke:none;" transform="translate(0,72) scale(1,-1)">Reservation basis: main 5c3633b0a450 / Plant support-transfer result. Not a construction detail.</text>
+			<text x="32" y="24" style="font-family: Helvetica; font-size: 7.4px;fill: rgb(31%,38%,36%); stroke:none;" transform="translate(0,48) scale(1,-1)">Capability precedent only: Howden MS catalogue (July 2025); stock MS103 is NOT the requested article.</text>
+		</g>
+	</g>
+</svg>
