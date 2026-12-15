@@ -4,6 +4,7 @@ import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { buildCurrentPublicationAssets } from '../current-assets.js'
 import { fetchPublicationFonts } from '../fonts.js'
+import { omitPlateLabel } from './omit-plate-label.js'
 
 const repo = fileURLToPath(new URL('../../', import.meta.url))
 const output = resolve(repo, 'publication/.proof/print-edition/work')
@@ -19,12 +20,23 @@ const artwork = [
   ['principal-section', 'A section through the entrance and open courtyard']
 ] as const
 mkdirSync(resolve(output, 'images'), { recursive: true })
-const assetReceipts: {path: string; sha256: string; crop?: string}[] = artwork.map(([name]) => {
+const printOmissions: Partial<Record<(typeof artwork)[number][0], readonly string[]>> = {
+  'first-plan': ['scale-label'],
+  'principal-section': ['ridge-key', 'framing-key', 'riser-key', 'foundation-key', 'scale-label']
+}
+const assetReceipts: {path: string; sha256: string; crop?: string; omittedLabels?: readonly string[]; printSha256?: string}[] = artwork.map(([name]) => {
   const path = `publication/current/${name}.svg`
   const asset = assets.find(candidate => candidate.path === path)
   if (!asset || sha256(asset.svg) !== asset.sha256) throw new Error(`Missing or inconsistent print plate: ${path}`)
-  writeFileSync(resolve(output, 'images', `${name}.svg`), asset.svg)
-  return { path, sha256: asset.sha256 }
+  const omittedLabels = printOmissions[name]
+  let composed = asset.svg
+  // Preserve the parent plates and graphical scale bars. Print layout resizes
+  // the figures, so a fixed numeric scale would not describe the printed page.
+  for (const key of omittedLabels ?? []) {
+    composed = omitPlateLabel(composed, key, path)
+  }
+  writeFileSync(resolve(output, 'images', `${name}.svg`), composed)
+  return { path, sha256: asset.sha256, ...(omittedLabels ? { omittedLabels, printSha256: sha256(composed) } : {}) }
 })
 
 // Reframe the SVG viewport only. Keep geometry unaltered and record the parent bytes.
