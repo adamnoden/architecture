@@ -9,11 +9,11 @@
     "label": "Wick Study draft core"
   },
   "claimedAt": "2026-12-15T15:58:42.207Z",
-  "heartbeatAt": "2026-12-15T15:58:42.207Z",
-  "expiresAt": "2026-12-15T18:28:42.207Z",
+  "heartbeatAt": "2026-12-15T15:59:42.137Z",
+  "expiresAt": "2026-12-15T18:29:42.137Z",
   "checkpoint": {
-    "evidence": "Current main 0f13e49a; exact historic core/test plus fresh 7/7 and private two-UI-writer receipt",
-    "next": "Land the isolated core through normal checks; keep public UI, VERIFY and DRAFT delivery separate"
+    "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
+    "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
   },
   "branch": "work/wick-study-draft-core-20261215",
   "note": "Owner-directed continuation of released #1789 DRAFT only; isolated draft core, unit proof and evidence, no lifecycle or publication change",
@@ -38,5 +38,6 @@
       "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
       "blocker": "Local executor offline. Study production admission remains disabled."
     }
-  }
+  },
+  "pr": 1814
 }
