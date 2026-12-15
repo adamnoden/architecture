@@ -9,8 +9,8 @@
     "label": "plant-support-transfer-20261215"
   },
   "claimedAt": "2026-12-15T22:08:36.332Z",
-  "heartbeatAt": "2026-12-15T22:08:36.332Z",
-  "expiresAt": "2026-12-15T22:53:36.332Z",
+  "heartbeatAt": "2026-12-15T22:15:15.882Z",
+  "expiresAt": "2026-12-15T23:00:15.882Z",
   "branch": "work/plant-support-datum-20261215",
   "predecessor": {
     "leaseId": "44544756-0990-4cd4-97c6-03e087cec681",
@@ -31,5 +31,10 @@
       "evidence": "Exact Lodge comparison #1805 head 19d8ea6164e5461cdb720c8ea281f0a204670334: all four companion jobs passed, full health still running as of 04:40.",
       "next": "Wait for Validate 49455450665 including canonical publication preflight; check current base and exact lease before protected merge. Keep selected/installed route held."
     }
+  },
+  "pr": 1817,
+  "checkpoint": {
+    "evidence": "PR1817 exact f89b654bea2694b728554b19de7679ea2374a795 preserves rejection, factory request and capture/datum screen. Focused18/HAD154/current compile/route perturbation/typecheck/integrity pass; internal cold reviews passed. Full local health passed189 controls then failed only tsx IPC EPERM; exact-head CI required.",
+    "next": "Inspect Validate and publication preflight on exact head; resolve real failures, recheck current main and lease, safe merge only after all gates; preserve physical hold and factory return blocker."
   }
 }
