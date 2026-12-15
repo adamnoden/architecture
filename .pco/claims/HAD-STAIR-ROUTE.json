@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-15T22:37:34.435Z",
-  "expiresAt": "2026-12-15T23:22:34.435Z",
+  "heartbeatAt": "2026-12-15T22:54:14.074Z",
+  "expiresAt": "2026-12-15T23:39:14.074Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "PR #1818 joined head5c92c0e7c3cc248f07d29c4b77f85f5edead0cb8 treee6ffd9186c9dc67e4fba4c123f89d0b40ba33180 on main eb7c1664; exact internal review6361392525; native workinghouse52heads136parts pass; focused27 and finalsourcecoverage12 pass; no physical route adopted",
-    "next": "Observe normal run49663560791 and companion checks; fresh exact-head canonical preflight then guarded merge if green; release and reconcile issue without closing wider stair packet",
-    "blocker": "Hosted checks queued/running; current roof arrangement rejected; future roof assembly and inboard bearing remain unselected; no bypass"
+    "evidence": "PR #1818 exact5c92c0e7c3cc248f07d29c4b77f85f5edead0cb8 treee6ffd9186c9dc67e4fba4c123f89d0b40ba33180; review6361392525; publication/native adapters green; local fullworkinghouse52heads136parts and stairCLI pass; no physical route accepted",
+    "next": "Let remaining finite/ground jobs finish; retry only failed health setup job; coordinate announced main landing, then exact current-base preflight and protected merge if all required checks pass",
+    "blocker": "Health setup apt Microsoft403 before tests; rerun blocked while workflow active. Finite and ground editor proofs running. No gate weakening or source changes."
   }
 }
