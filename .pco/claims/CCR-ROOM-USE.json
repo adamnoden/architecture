@@ -9,11 +9,11 @@
     "label": "Wick native Study editor contract and evidence"
   },
   "claimedAt": "2026-12-15T08:29:20.918Z",
-  "heartbeatAt": "2026-12-15T10:41:37.881Z",
-  "expiresAt": "2026-12-15T11:26:37.881Z",
+  "heartbeatAt": "2026-12-15T11:15:42.500Z",
+  "expiresAt": "2026-12-15T12:00:42.500Z",
   "checkpoint": {
-    "evidence": "Exact native head 1fa7b7f8: six focused tests passed; private Chrome 37/37 and inverse passed; required health still running",
-    "next": "Verify full hosted health and fresh exact merge-check; keep public Study off"
+    "evidence": "Native PR 1809 merged; successor local lifecycle and evidence candidate 38ad856c prepared",
+    "next": "Complete private exact Chrome and control verification, then rebind to successor PR"
   },
   "branch": "work/wick-study-native-room-use-20261215",
   "predecessor": {
