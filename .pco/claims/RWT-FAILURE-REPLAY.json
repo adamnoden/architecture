@@ -9,11 +9,12 @@
     "label": "east-receiving-commander"
   },
   "claimedAt": "2026-12-15T22:07:49.970Z",
-  "heartbeatAt": "2026-12-15T22:07:49.970Z",
-  "expiresAt": "2026-12-15T22:52:49.970Z",
+  "heartbeatAt": "2026-12-15T22:18:58.445Z",
+  "expiresAt": "2026-12-15T23:03:58.445Z",
   "checkpoint": {
-    "evidence": "Issue #1674; #1757 start checkpoint 7751377859",
-    "next": "Reject shared stage using source-bound downstream checker and dimensioned decision"
+    "evidence": "PR #1821 head 7a9f3fd83ada16df6846034209f420fc07f40af3; independent rejection review and local source mutation proof passed",
+    "next": "Verify ordinary exact-head CI and canonical publication preflight; merge rejection-only change",
+    "blocker": "Hosted checks pending; physical receiving/access geometry remains unbound"
   },
   "branch": "work/rwt-east-receiving-separation",
   "predecessor": {
@@ -35,5 +36,6 @@
       "evidence": "Exact #1795 31447dd2e89bcfe75280cf6f70c9db1c9dcbb055. Four main validation jobs and complete wind, ADE and PLT workflows passed. Full repository health remains in progress on host run 49116779507.",
       "next": "Verify full health and canonical publication preflight on the exact current ancestry before merge and lease release."
     }
-  }
+  },
+  "pr": 1821
 }
