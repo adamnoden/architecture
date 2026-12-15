@@ -9,12 +9,12 @@
     "label": "east-receiving-commander"
   },
   "claimedAt": "2026-12-15T22:07:49.970Z",
-  "heartbeatAt": "2026-12-15T22:18:58.445Z",
-  "expiresAt": "2026-12-15T23:03:58.445Z",
+  "heartbeatAt": "2026-12-15T22:31:55.158Z",
+  "expiresAt": "2026-12-15T23:16:55.158Z",
   "checkpoint": {
-    "evidence": "PR #1821 head 7a9f3fd83ada16df6846034209f420fc07f40af3; independent rejection review and local source mutation proof passed",
-    "next": "Verify ordinary exact-head CI and canonical publication preflight; merge rejection-only change",
-    "blocker": "Hosted checks pending; physical receiving/access geometry remains unbound"
+    "evidence": "PR #1821 head6cb78b65d705a1bf4b890e0842282a30241d064d; eight reviewed binding refreshes, six fresh unchanged native replay outputs and nine unchanged Study SVGs",
+    "next": "Verify new ordinary exact-head CI and canonical publication preflight; then integrate",
+    "blocker": "Hosted checks pending; no physical receiving admission"
   },
   "branch": "work/rwt-east-receiving-separation",
   "predecessor": {
