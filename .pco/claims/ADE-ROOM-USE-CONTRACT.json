@@ -9,11 +9,11 @@
     "label": "Wick native Study closeout"
   },
   "claimedAt": "2026-12-15T12:13:40.998Z",
-  "heartbeatAt": "2026-12-15T12:13:40.998Z",
-  "expiresAt": "2026-12-15T12:58:40.998Z",
+  "heartbeatAt": "2026-12-15T12:41:05.785Z",
+  "expiresAt": "2026-12-15T13:26:05.785Z",
   "checkpoint": {
-    "evidence": "Recover draft 1811 exact 8f0a5c39: private Chrome native parity 37/37, project-control 189/189",
-    "next": "Open successor at same evidence tree after hosted validation resolves, bind new leases and run current publication preflight"
+    "evidence": "PR 1812 is identical to tested tree 99c8103e; prior #1811 substantive jobs green, private Chrome 37/37, project-control 189/189",
+    "next": "Require successor hosted checks and fresh exact-head canonical publication preflight; public Study remains off"
   },
   "branch": "work/wick-study-closeout-recovery-20261215",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
       "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
     }
-  }
+  },
+  "pr": 1812
 }
