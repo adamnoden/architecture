@@ -9,11 +9,11 @@
     "label": "Wick native Study editor contract and evidence"
   },
   "claimedAt": "2026-12-15T08:28:51.591Z",
-  "heartbeatAt": "2026-12-15T09:11:06.619Z",
-  "expiresAt": "2026-12-15T09:56:06.619Z",
+  "heartbeatAt": "2026-12-15T09:41:25.559Z",
+  "expiresAt": "2026-12-15T10:26:25.559Z",
   "checkpoint": {
-    "evidence": "Exact native 6/6 local and 4/4 hosted companions at adc01e6; full health pending.",
-    "next": "After protected merge, separate true ADE lifecycle and parity still private."
+    "evidence": "Exact 1fa7b7f8 local native 6/6, hosted companions 4/4; private Chrome 37/37 PASS, not admitted.",
+    "next": "Wait exact full health then protected native merge; postmerge closeout requires separate verified evidence."
   },
   "branch": "work/wick-study-native-room-use-20261215",
   "predecessor": {
