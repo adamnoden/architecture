@@ -9,11 +9,11 @@
     "label": "Wick Lodge opened rim and rest comparison"
   },
   "claimedAt": "2026-12-15T03:26:30.441Z",
-  "heartbeatAt": "2026-12-15T03:41:41.060Z",
-  "expiresAt": "2026-12-15T04:26:41.060Z",
+  "heartbeatAt": "2026-12-15T04:11:26.632Z",
+  "expiresAt": "2026-12-15T04:56:26.632Z",
   "checkpoint": {
-    "evidence": "Draft #1805 exact head 19d8ea6164e5461cdb720c8ea281f0a204670334, four additive studies; independent drawing/sweep review, native 7/7, rendered section and hosted publication check passed.",
-    "next": "Wait for normal exact-head Validate 49455450665 and canonical preflight, then current-main protected publication review. Actual opened mouth, cover, hold/support and capacity are not qualified."
+    "evidence": "Draft #1805 exact head 19d8ea6164e5461cdb720c8ea281f0a204670334: four companion jobs green, full health still running; four additive reviewed studies, 7/7 native.",
+    "next": "Finish exact-head Validate 49455450665 and canonical preflight, then verify current main/normal protected publication. Do not admit physical geometry."
   },
   "branch": "work/wick-lodge-open-rim-20261215",
   "predecessor": {
