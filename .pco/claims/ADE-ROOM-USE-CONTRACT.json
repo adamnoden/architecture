@@ -9,13 +9,13 @@
     "label": "Wick native Study editor contract and evidence"
   },
   "claimedAt": "2026-12-15T08:28:51.591Z",
-  "heartbeatAt": "2026-12-15T11:15:25.693Z",
-  "expiresAt": "2026-12-15T12:00:25.693Z",
+  "heartbeatAt": "2026-12-15T11:18:09.280Z",
+  "expiresAt": "2026-12-15T12:03:09.280Z",
   "checkpoint": {
-    "evidence": "Native PR 1809 merged; successor local lifecycle and evidence candidate 38ad856c prepared",
-    "next": "Complete private exact Chrome and control verification, then rebind to successor PR"
+    "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
+    "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
   },
-  "branch": "work/wick-study-native-room-use-20261215",
+  "branch": "work/wick-study-closeout-20261215",
   "predecessor": {
     "leaseId": "d4371815-bd46-4a92-a600-a5bbd91721ca",
     "generation": 4,
@@ -38,5 +38,5 @@
       "blocker": "Local executor offline. Study production admission remains disabled."
     }
   },
-  "pr": 1809
+  "pr": 1811
 }
