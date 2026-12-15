@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Study private draft adapter"
   },
   "claimedAt": "2026-12-15T20:26:45.456Z",
-  "heartbeatAt": "2026-12-15T20:27:47.944Z",
-  "expiresAt": "2026-12-15T22:57:47.944Z",
+  "heartbeatAt": "2026-12-15T22:26:52.418Z",
+  "expiresAt": "2026-12-15T22:26:52.418Z",
   "checkpoint": {
     "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
     "next": "Wait for exact protected validation, keep public Study off"
@@ -37,5 +37,7 @@
       "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
     }
   },
-  "pr": 1816
+  "pr": 1816,
+  "releasedAt": "2026-12-15T22:26:52.418Z",
+  "releaseReason": "handoff"
 }
