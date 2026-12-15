@@ -23,6 +23,8 @@ test('the print dummy selects eighteen leaves and omits the technical appendix',
   assert.equal([...source.matchAll(/class="leaf\b/g)].length, 18)
   const leaves = [...source.matchAll(/<section class="leaf\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0])
   assert.equal(leaves.length, 18)
+  const courtSpread = leaves.slice(3, 6).map(leaf => leaf.match(/src="images\/([^"]+)"/)?.[1])
+  assert.deepEqual(courtSpread, ['front-elevation.svg', 'court-elevation.svg', 'ground-plan.svg'])
   const images = leaves.slice(7, 13).map(leaf => leaf.match(/src="images\/([^"]+)"/)?.[1])
   assert.deepEqual(images, ['principal-section.svg', 'first-plan.svg', 'service-elevation.svg',
     'service-section.svg', 'study-fixed.svg', 'study-timber.svg'])
