@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 99,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "44544756-0990-4cd4-97c6-03e087cec681",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Lodge opened rim and rest comparison"
   },
   "claimedAt": "2026-12-15T03:26:30.441Z",
-  "heartbeatAt": "2026-12-15T04:41:09.111Z",
-  "expiresAt": "2026-12-15T05:26:09.111Z",
+  "heartbeatAt": "2026-12-15T05:11:27.414Z",
+  "expiresAt": "2026-12-15T05:11:27.414Z",
   "checkpoint": {
     "evidence": "Exact Lodge comparison #1805 head 19d8ea6164e5461cdb720c8ea281f0a204670334: all four companion jobs passed, full health still running as of 04:40.",
     "next": "Wait for Validate 49455450665 including canonical publication preflight; check current base and exact lease before protected merge. Keep selected/installed route held."
@@ -31,5 +31,7 @@
       "next": "Await normal exact-head CI and separate protected publication decision. Keep Lodge placement and incoming route held without lifecycle transition."
     }
   },
-  "pr": 1805
+  "pr": 1805,
+  "releasedAt": "2026-12-15T05:11:27.414Z",
+  "releaseReason": "completed"
 }
