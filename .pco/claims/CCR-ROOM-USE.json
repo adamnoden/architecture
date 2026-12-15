@@ -9,11 +9,11 @@
     "label": "Wick native Study editor contract and evidence"
   },
   "claimedAt": "2026-12-15T08:29:20.918Z",
-  "heartbeatAt": "2026-12-15T09:41:43.368Z",
-  "expiresAt": "2026-12-15T10:26:43.368Z",
+  "heartbeatAt": "2026-12-15T10:12:51.508Z",
+  "expiresAt": "2026-12-15T10:57:51.508Z",
   "checkpoint": {
-    "evidence": "Exact 1fa7b7f8 closed static Chrome 37/37, browser/native same bytes; genuine old export rejected with history kept.",
-    "next": "After protected native merge rebind evidence and obtain separate CCR closeout; no UI admission."
+    "evidence": "Exact 1fa7b7f8 closed Chrome 37/37 and local rendered inverse; independently reproducible recipe retained.",
+    "next": "Wait protected native merge, replay actual closeout basis and keep public rollback operator separate."
   },
   "branch": "work/wick-study-native-room-use-20261215",
   "predecessor": {
