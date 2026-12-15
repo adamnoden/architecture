@@ -9,11 +9,11 @@
     "label": "Wick Lodge opened rim and rest comparison"
   },
   "claimedAt": "2026-12-15T03:26:30.441Z",
-  "heartbeatAt": "2026-12-15T03:26:30.441Z",
-  "expiresAt": "2026-12-15T04:11:30.441Z",
+  "heartbeatAt": "2026-12-15T03:41:41.060Z",
+  "expiresAt": "2026-12-15T04:26:41.060Z",
   "checkpoint": {
-    "evidence": "Expired g98 preserves R2 local gauge; exact main 4116074e9 still has no finished outer mouth or first supported rest.",
-    "next": "Author a dimensioned flush-rim section and swept two-phase comparison; no physical adoption or release until independent review."
+    "evidence": "Draft #1805 exact head 19d8ea6164e5461cdb720c8ea281f0a204670334, four additive studies; independent drawing/sweep review, native 7/7, rendered section and hosted publication check passed.",
+    "next": "Wait for normal exact-head Validate 49455450665 and canonical preflight, then current-main protected publication review. Actual opened mouth, cover, hold/support and capacity are not qualified."
   },
   "branch": "work/wick-lodge-open-rim-20261215",
   "predecessor": {
@@ -30,5 +30,6 @@
       "evidence": "Draft #1797 exact e152ddb446e1959238f32e8eb53991b859c84328; three additive held Lodge datum files; native focused replay 5/5.",
       "next": "Await normal exact-head CI and separate protected publication decision. Keep Lodge placement and incoming route held without lifecycle transition."
     }
-  }
+  },
+  "pr": 1805
 }
