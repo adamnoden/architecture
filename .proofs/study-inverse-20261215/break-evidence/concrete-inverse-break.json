@@ -1,0 +1,35 @@
+{
+  "candidate": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "patchScope": "Hypothetical true->false only; actual candidate already false",
+  "actualStagePins": {
+    "assets/room-use-9Saa49IC.js": "fc350f5046c05c2f6b3d9bcabb51e957bc0add2c36e9f0f75db8669b99053999",
+    "assets/room-use-BydeuoZD.css": "786716b924bee7dd0a930a8504f7aff1e3d10bbcfdb1cf0e6a75fe4e9b116a23",
+    "room-use.html": "0dab05d161ed78696b6d2ae005cc349c83e998dc25cb0b8d455ffd22a1c629fa"
+  },
+  "results": [
+    {
+      "test": "one-Boolean full-index inverse preserves unrelated README and assembler source bytes",
+      "result": "pass",
+      "preserved": {
+        "README.md": "28ad4eced2d5c899ba3dbf5146a3d4a8ee23da3e12e02b412fd5e8d9f69d4381",
+        "scripts/assemble-study-room-use-pages.py": "788b108b3dd0fb615ff57e9f3d6dccf35f6943cad80d404ed10a68fab390cd6e"
+      }
+    },
+    {
+      "test": "actual mixed artifact assets/room-use-9Saa49IC.js",
+      "result": "rejected without mutation"
+    },
+    {
+      "test": "actual mixed artifact assets/room-use-BydeuoZD.css",
+      "result": "rejected without mutation"
+    },
+    {
+      "test": "actual mixed artifact room-use.html",
+      "result": "rejected without mutation"
+    },
+    {
+      "test": "off assembly rejects actual on-output unchanged, requires clean rebuild",
+      "result": "pass"
+    }
+  ]
+}

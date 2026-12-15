@@ -1,0 +1,32 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "chrome": "158.0.8127.0",
+  "stagePins": {
+    "assets/room-use-9Saa49IC.js": "fc350f5046c05c2f6b3d9bcabb51e957bc0add2c36e9f0f75db8669b99053999",
+    "assets/room-use-BydeuoZD.css": "786716b924bee7dd0a930a8504f7aff1e3d10bbcfdb1cf0e6a75fe4e9b116a23",
+    "room-use.html": "0dab05d161ed78696b6d2ae005cc349c83e998dc25cb0b8d455ffd22a1c629fa"
+  },
+  "familyBathPins": {
+    "assets/ade-door/door-ChBIGV3K.js": "9a74f45915034ab4dad0a6fd31cb2a4b4e6cc96c38d5ee72cb5f617bb9a97e0f",
+    "assets/ade-door/door-Dhik-WQg.css": "58690d9b5fb89ce0d7ad92486002f2d0ec9757a0957a7c2734329addac4f3534",
+    "assets/ade-door/plan-worker-CDJayAmM.js": "6029576d78f3d916cddac8f274c4feb5780649ebae27204d6145a184cf92704c",
+    "door.html": "65f32e3bd67cfbace6aed2f95169246c3b5d4f4aa9ec0510a89ce4a6fda33d9f"
+  },
+  "inverseReceiptSha256": "a5a91c80a60a012b2f1f7ccc61d314279ded41e14793742c3b9e9133ac6d8f93",
+  "checks": [
+    "real-study-keep-and-reload",
+    "family-bath-save-does-not-write-study-key",
+    "rollback-direct404-preserves-both-byte-strings",
+    "rollback-reload404-preserves-study-history",
+    "already-open-study-stays-resident-until-reload",
+    "family-bath-keep-and-reload-during-rollback",
+    "same-revision-readmission-restores-study-byte-identically",
+    "study-undo-redo-history-survives-without-touching-family-bath",
+    "separate-profile-resident-tab-can-still-save-during-withdrawal",
+    "stale-saved-source-held-without-overwriting-either-namespace"
+  ],
+  "study_checkpoint_sha256": "b364314acb972580e034a823bb19d49ebb2fbc1fd5b9e9e03db1536e4bb9f775",
+  "family_bath_before_sha256": "bd111004ab3d29d1156f2a3bfe68ab0b5cb6fbb02bc87080b03837bb1b8c0f08",
+  "family_bath_after_sha256": "bf84d7f74ecb5876fd6bb6aab37d74e469cf684a37672d38abfb63499b7a3d63",
+  "limit": "Same-revision readmission. A changed sourceRevision rejects stale Study history without overwriting it. Resident loaded tabs remain usable until reload."
+}

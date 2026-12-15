@@ -1,0 +1,9 @@
+diff --git a/project/ade/room-use-pages-admission.json b/project/ade/room-use-pages-admission.json
+index db1a854c8560f5379d93f0667495883930dcab39..29e625565a58f653a02523e7843ca00ce94b57ff 100644
+--- a/project/ade/room-use-pages-admission.json
++++ b/project/ade/room-use-pages-admission.json
+@@ -1,3 +1,3 @@
+ {
+-  "admitted": true
++  "admitted": false
+ }

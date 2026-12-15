@@ -1,0 +1,11 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "chrome": "158.0.8127.0",
+  "countermeasure": "Off route tombstone plus no-store/no-cache/max-age0 and Clear-Site-Data cache header in private fixture; stronger than current static artifact contract",
+  "cached_new_tab_still_opens_and_saves": true,
+  "off_requests_from_cached_tab": 0,
+  "fresh_profile_receives_tombstone": true,
+  "resident_stays_usable": true,
+  "storage_clear_not_attempted": true,
+  "decision": "NO inverse-only static change can guarantee immediate removal in cached/resident contexts. Already running code has no revocation fetch or message channel."
+}

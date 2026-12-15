@@ -1,0 +1,398 @@
+{
+  "main": "5c3633b0a45061d7a59423e16f4c57b0ec621a04",
+  "mainTree": "9519dbe33ad76c93442a1fb50aaf85ee2b49776c",
+  "pages": {
+    "run": 49630109111,
+    "buildJob": 152850929527,
+    "deployJob": 152923859109,
+    "liveDataplateMatches": true,
+    "studyDirectStatus": 404,
+    "studyLink": false,
+    "familyBathLink": "/architecture/door.html"
+  },
+  "candidate": {
+    "url": "https://api.github.com/repos/adamnoden/architecture/pulls/1789",
+    "id": 5803665754,
+    "node_id": "PR_kwDOU36cBc8AAAABWezpWg",
+    "html_url": "https://github.com/adamnoden/architecture/pull/1789",
+    "diff_url": "https://github.com/adamnoden/architecture/pull/1789.diff",
+    "patch_url": "https://github.com/adamnoden/architecture/pull/1789.patch",
+    "issue_url": "https://api.github.com/repos/adamnoden/architecture/issues/1789",
+    "commits_url": "https://api.github.com/repos/adamnoden/architecture/pulls/1789/commits",
+    "review_comments_url": "https://api.github.com/repos/adamnoden/architecture/pulls/1789/comments",
+    "review_comment_url": "https://api.github.com/repos/adamnoden/architecture/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/adamnoden/architecture/issues/1789/comments",
+    "statuses_url": "https://api.github.com/repos/adamnoden/architecture/statuses/fda670ed47e294da8ea867d44df5e65084cbd9ef",
+    "number": 1789,
+    "state": "open",
+    "locked": false,
+    "title": "Verify the closed Study room-use editor on current main",
+    "user": {
+      "login": "adamnoden",
+      "id": 107278274,
+      "node_id": "U_kgDOBmTvwg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/107278274?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adamnoden",
+      "html_url": "https://github.com/adamnoden",
+      "followers_url": "https://api.github.com/users/adamnoden/followers",
+      "following_url": "https://api.github.com/users/adamnoden/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adamnoden/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adamnoden/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adamnoden/subscriptions",
+      "organizations_url": "https://api.github.com/users/adamnoden/orgs",
+      "repos_url": "https://api.github.com/users/adamnoden/repos",
+      "events_url": "https://api.github.com/users/adamnoden/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adamnoden/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "Work: ADE-ROOM-USE-CONTRACT, CCR-ROOM-USE, ADE-ROOM-USE-UI, ADE-ROOM-USE-DRAFT\nLease: ADE-ROOM-USE-CONTRACT / d4371815-bd46-4a92-a600-a5bbd91721ca / generation 4\nLease: CCR-ROOM-USE / d3eb8aea-72ae-4e0a-8985-c13cbe9c348d / generation 4\nLease: ADE-ROOM-USE-UI / 7f440fd4-acbd-43ab-a7a4-0dd8f424e526 / generation 4\nLease: ADE-ROOM-USE-DRAFT / 8ba62794-53b0-492e-8cb0-aa6c9c506431 / generation 4\n\nClosed review candidate for [mission 09 on #1774](https://github.com/adamnoden/architecture/pull/1774#issuecomment-7670474944). Replays the existing 20 paths on current main `fa75345a`; closed replay `599a3f2a`, tree `fe557707`. Current successor `fda670ed`, tree `47f3532d`. Keep this a draft. Study admission is false, production pins are empty and independent VERIFY remains open.\n\nThe current saved engineering document and source-binding digests changed while the nominal plan digest stayed exact. Ten local intent and draft tests passed. The current native engineering analysis and Vite processes exited 137 in the shared executor. The predecessor's exact hosted run 49029937215 remains historical evidence. Natural non-deploying ADE checks should establish the new native, Chrome, and closed assembly evidence.\n\nThe successor brings the unchanged plan and actionable warning ahead of detailed evidence. It adds a source-bound Study-only worker and Chrome coverage of delayed, mismatched and failed reviews. The original plan worker and Family Bath draft and publication paths are intact.\n\nRelease needs the attributable rollback standby, a private inverse verified against the final reviewed assets, exact hosted checks and public Chrome readback. Do not dispatch Pages for rehearsal.",
+    "labels": [],
+    "milestone": null,
+    "active_lock_reason": null,
+    "created_at": "2026-12-13T10:36:49Z",
+    "updated_at": "2026-12-13T16:10:50Z",
+    "closed_at": null,
+    "merged_at": null,
+    "merge_commit_sha": null,
+    "assignee": null,
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "head": {
+      "label": "adamnoden:work/gzr-09-study-editor-20261213",
+      "ref": "work/gzr-09-study-editor-20261213",
+      "sha": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+      "user": {
+        "login": "adamnoden",
+        "id": 107278274,
+        "node_id": "U_kgDOBmTvwg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/107278274?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/adamnoden",
+        "html_url": "https://github.com/adamnoden",
+        "followers_url": "https://api.github.com/users/adamnoden/followers",
+        "following_url": "https://api.github.com/users/adamnoden/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adamnoden/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/adamnoden/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adamnoden/subscriptions",
+        "organizations_url": "https://api.github.com/users/adamnoden/orgs",
+        "repos_url": "https://api.github.com/users/adamnoden/repos",
+        "events_url": "https://api.github.com/users/adamnoden/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/adamnoden/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "base": {
+      "label": "adamnoden:main",
+      "ref": "main",
+      "sha": "fa75345a5be86c81d6322dc514ba5f60d2b7e358",
+      "user": {
+        "login": "adamnoden",
+        "id": 107278274,
+        "node_id": "U_kgDOBmTvwg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/107278274?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/adamnoden",
+        "html_url": "https://github.com/adamnoden",
+        "followers_url": "https://api.github.com/users/adamnoden/followers",
+        "following_url": "https://api.github.com/users/adamnoden/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adamnoden/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/adamnoden/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adamnoden/subscriptions",
+        "organizations_url": "https://api.github.com/users/adamnoden/orgs",
+        "repos_url": "https://api.github.com/users/adamnoden/repos",
+        "events_url": "https://api.github.com/users/adamnoden/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/adamnoden/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "_links": {
+      "comments": {
+        "href": "https://api.github.com/repos/adamnoden/architecture/issues/1789/comments"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/adamnoden/architecture/pulls/1789/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/adamnoden/architecture/statuses/fda670ed47e294da8ea867d44df5e65084cbd9ef"
+      },
+      "html": {
+        "href": "https://github.com/adamnoden/architecture/pull/1789"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/adamnoden/architecture/issues/1789"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/adamnoden/architecture/pulls/1789/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/adamnoden/architecture/pulls/comments{/number}"
+      },
+      "self": {
+        "href": "https://api.github.com/repos/adamnoden/architecture/pulls/1789"
+      }
+    },
+    "author_association": "OWNER",
+    "auto_merge": null,
+    "draft": true,
+    "merged": false,
+    "mergeable": false,
+    "rebaseable": false,
+    "mergeable_state": "dirty",
+    "merged_by": null,
+    "comments": 6,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 2,
+    "additions": 2628,
+    "deletions": 9,
+    "changed_files": 22
+  },
+  "comments": [
+    {
+      "url": "https://github.com/adamnoden/architecture/pull/1789#issuecomment-7670716542",
+      "body": "Candidate successor `fda670ed47e294da8ea867d44df5e65084cbd9ef`, tree `47f3532d4e98fa2f3953c50522eb6a1c28f54bf4`, retains admission false and empty pins. Bring the unchanged-plan summary, consequences and draft actions ahead of the technical detail. Chrome 155 on the exact old artifact and a private interaction overlay measured Keep at y641 rather than y1292 in a 1280×800 viewport, with the warning announced before Keep. Independent worker development smoke on the authentic old source passed discarded replies, import supersession, deliberate focus and fatal-retry recovery without altering the kept draft. Extending the Family Bath worker changed three official pinned assets in a controlled rebuild, so the scoped Study worker leaves the published Family Bath worker and storage intact. The complete current-source successor still requires its own normal ADE proof and private inverse. No deploy."
+    },
+    {
+      "url": "https://github.com/adamnoden/architecture/pull/1789#issuecomment-7670738646",
+      "body": "Private inverse and exact release restart\n\n1. Require the [ordinary ADE proof](https://github.com/adamnoden/architecture/actions/runs/49099460018) on the current draft head. In a private detached checkout of that SHA, compare `git show -s --format='commit %H%ntree %T'` with the evidence checkout identity. From the unpacked `study-room-use-static-review` directory, verify its exact three files with `sha256sum -c` against `artifact-sha256.txt`. The closed assembly receipt must show zero Study additions and admitted Family Bath.\n2. With the locked dependencies, make one private activation commit touching only `project/ade/room-use-pages-admission.json` and `PINS` in `scripts/assemble-study-room-use-pages.py`. Run `PYTHONDONTWRITEBYTECODE=1 python project/ade/room-use-pages-release-test.py \"$STAGE\" \"$ADMITTED_RECEIPT\"`. Require the three exact Study files, one same-tab entry, admitted and negative controls, and preserved Family Bath and PDF sentinels.\n3. Record the full-index exact inverse privately, revert the activation commit, and require `git diff --exit-code \"$CLOSED_SHA\" HEAD` and identical tree hashes. Rerun the same canonical test into a separate receipt. Require Study route, link and assets absent, Family Bath and its four pins present, and the closed ordinary file count restored. Retain the two receipts and inverse digest. No Pages dispatch is part of this procedure.\n4. With an attributable standby confirmed, use a separate activation-only PR and ordinary main-push Pages. In actual Chrome open **Explore the house → Try changing the Study’s use**, select Study in the plan, choose Dry reading room and review, Keep, reload, then export/import in a disposable profile. Bracket with the actual Pages dataplate commit/tree, check the restored receipt and verify Family Bath and real PDFs in that same deployment."
+    },
+    {
+      "url": "https://github.com/adamnoden/architecture/pull/1789#issuecomment-7670776501",
+      "body": "Independent Chrome 155 development replay of the complete `fda670ed` interaction on the authentic hosted #1774 comparison passed. Original, proposed and kept drawing primitives were identical, the Cloak receipt stayed equal, and the dry reading room withdrew four Study rows. Keep survived reload, export/import preserved the source-bound intent, and a returned schedule with a changed area was withheld without altering the kept draft. Keyboard recovery passed at five widths. This establishes the interaction on the earlier authenticated basis. The exact current-source build still awaits [ADE 49099460018](https://github.com/adamnoden/architecture/actions/runs/49099460018). The local exact Vite command exited 137."
+    },
+    {
+      "url": "https://github.com/adamnoden/architecture/pull/1789#issuecomment-7670946431",
+      "body": "Native current-source readback on exact `fda670ed` gives `sourceRevision=d817d957ed01f6749b08462d0b65676d45eabc92dda243b238f8f1d3d6766847`. The accepted plan digest remains `073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e`; the saved engineering document and bindings changed. The unmodified `reading-room.json` exported by hosted #1774 Chrome admitted on its original `54a825e82aff05d07201fef31802d2382f0b66a8af0bab78e22e0d641b07cd56` basis and was rejected on the current revision by the exact native portable parser. Exact current Chrome file replay is still pending. The [same-head Family Bath hosted job](https://github.com/adamnoden/architecture/actions/runs/49099460018/job/151036710810) passed and assembled its four exact pinned assets."
+    },
+    {
+      "url": "https://github.com/adamnoden/architecture/pull/1789#issuecomment-7671088234",
+      "body": "Hosted Study and Family Bath candidate checks passed on `fda670ed`. All four integration leases were released for handoff after the executor went offline. Acquire fresh leases and rerun canonical publication preflight before any merge. The closed draft remains the review candidate. The private inverse and standby confirmation remain open."
+    },
+    {
+      "url": "https://github.com/adamnoden/architecture/pull/1789#issuecomment-7675674564",
+      "body": "**OVID-ZERG-CHECKPOINT · exact private rollback rehearsal passed · 16:10 UTC**\n\nThe guarded rehearsal on closed review head `fda670ed47e294da8ea867d44df5e65084cbd9ef`, with the [ordinary ADE proof](https://github.com/adamnoden/architecture/actions/runs/49099460018), completed both ways. The temporary patch changed only the admission switch and the three reviewed asset pins. It assembled exactly those three files with one same-tab entry and passed the negative controls. The inverse restored the exact original tree `47f3532d4e98fa2f3953c50522eb6a1c28f54bf4` and removed the Study route, link and assets. Both assemblies preserved 1,166 ordinary files, Family Bath and the two PDF sentinels. Independent readback verified both receipts and the exact inverse.\n\nNo public admission, external artifact upload or Pages dispatch. Still held pending fresh proof on the actual composed release, normal protected admission, and an attributable independent standby able to disable and redeploy. This rehearsal does not supply that standby."
+    }
+  ],
+  "claimsRef": "b64291fc8bc5e51cd5df0c72970298ae0b0e3296",
+  "claims": {
+    "ADE-ROOM-USE-CONTRACT": {
+      "schemaVersion": 1,
+      "node": "ADE-ROOM-USE-CONTRACT",
+      "generation": 6,
+      "state": "released",
+      "leaseId": "8c0289bf-968d-498b-ac6f-1ad3e19d2b6b",
+      "holder": {
+        "kind": "chatgpt",
+        "label": "Wick native Study closeout"
+      },
+      "claimedAt": "2026-12-15T12:13:40.998Z",
+      "heartbeatAt": "2026-12-15T14:27:45.000Z",
+      "expiresAt": "2026-12-15T14:27:45.000Z",
+      "checkpoint": {
+        "evidence": "Exact Study closeout 8f0a5c39, four hosted jobs green; full repository health still running",
+        "next": "Verify protected health and final canonical preflight, then exact-head protected merge"
+      },
+      "branch": "work/wick-study-closeout-recovery-20261215",
+      "predecessor": {
+        "leaseId": "0a451bbc-d700-4bf6-a7f6-f11be1c50fb4",
+        "generation": 5,
+        "branch": "work/wick-study-closeout-20261215",
+        "pr": 1811,
+        "checkpoint": {
+          "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
+          "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
+        }
+      },
+      "recoverySource": {
+        "leaseId": "0a451bbc-d700-4bf6-a7f6-f11be1c50fb4",
+        "generation": 5,
+        "branch": "work/wick-study-closeout-20261215",
+        "pr": 1811,
+        "checkpoint": {
+          "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
+          "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
+        }
+      },
+      "pr": 1812,
+      "releasedAt": "2026-12-15T14:27:45.000Z",
+      "releaseReason": "completed"
+    },
+    "ADE-ROOM-USE-DRAFT": {
+      "schemaVersion": 1,
+      "node": "ADE-ROOM-USE-DRAFT",
+      "generation": 6,
+      "state": "claimed",
+      "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
+      "holder": {
+        "kind": "chatgpt",
+        "label": "Wick Study private draft adapter"
+      },
+      "claimedAt": "2026-12-15T20:26:45.456Z",
+      "heartbeatAt": "2026-12-15T20:27:47.944Z",
+      "expiresAt": "2026-12-15T22:57:47.944Z",
+      "checkpoint": {
+        "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
+        "next": "Wait for exact protected validation, keep public Study off"
+      },
+      "branch": "work/wick-study-draft-lock-20261215",
+      "note": "Owner-directed continuation of released DRAFT; isolated private save-lock adapter and regression, no public routing or lifecycle change",
+      "predecessor": {
+        "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
+        "generation": 5,
+        "branch": "work/wick-study-draft-core-20261215",
+        "pr": 1814,
+        "checkpoint": {
+          "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
+          "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
+        }
+      },
+      "recoverySource": {
+        "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
+        "generation": 5,
+        "branch": "work/wick-study-draft-core-20261215",
+        "pr": 1814,
+        "checkpoint": {
+          "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
+          "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
+        }
+      },
+      "pr": 1816
+    },
+    "ADE-ROOM-USE-UI": {
+      "schemaVersion": 1,
+      "node": "ADE-ROOM-USE-UI",
+      "generation": 4,
+      "state": "released",
+      "leaseId": "7f440fd4-acbd-43ab-a7a4-0dd8f424e526",
+      "holder": {
+        "kind": "codex",
+        "label": "GZR-09 Study editor integrator"
+      },
+      "claimedAt": "2026-12-13T10:27:58.951Z",
+      "heartbeatAt": "2026-12-13T11:07:54.056Z",
+      "expiresAt": "2026-12-13T11:07:54.056Z",
+      "checkpoint": {
+        "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+        "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+        "blocker": "Local executor offline. Study production admission remains disabled."
+      },
+      "branch": "work/gzr-09-study-editor-20261213",
+      "note": "Owner-directed current-main Study candidate and release-boundary verification",
+      "predecessor": {
+        "leaseId": "17691577-a05c-49d5-9f37-1d1249d39697",
+        "generation": 3,
+        "branch": "work/wick-study-ui-closed-recovery-20261212",
+        "pr": 1774,
+        "checkpoint": {
+          "evidence": "Closed exact #1774 c2e5bdc tree8217188a; sole UI writer, false gate and empty pins, preserve Family Bath",
+          "next": "Observe natural exact-head CI with four-node declarations; independent VERIFY separate; no readiness or admission"
+        }
+      },
+      "recoverySource": {
+        "leaseId": "17691577-a05c-49d5-9f37-1d1249d39697",
+        "generation": 3,
+        "branch": "work/wick-study-ui-closed-recovery-20261212",
+        "pr": 1774,
+        "checkpoint": {
+          "evidence": "Closed exact #1774 c2e5bdc tree8217188a; sole UI writer, false gate and empty pins, preserve Family Bath",
+          "next": "Observe natural exact-head CI with four-node declarations; independent VERIFY separate; no readiness or admission"
+        }
+      },
+      "pr": 1789,
+      "releasedAt": "2026-12-13T11:07:54.056Z",
+      "releaseReason": "handoff"
+    },
+    "ADE-ROOM-USE-VERIFY": {
+      "schemaVersion": 1,
+      "node": "ADE-ROOM-USE-VERIFY",
+      "generation": 4,
+      "state": "released",
+      "leaseId": "72ceae1c-6674-43d7-bb02-28f20e0c3d19",
+      "holder": {
+        "kind": "chatgpt",
+        "label": "Wick Study editor verification takeover 20261213"
+      },
+      "claimedAt": "2026-12-13T15:07:30.518Z",
+      "heartbeatAt": "2026-12-13T16:12:07.990Z",
+      "expiresAt": "2026-12-13T16:12:07.990Z",
+      "branch": "work/wick-study-verify-takeover-20261213-g4",
+      "note": "Owner-directed recovery of expired independent VERIFY lease; private inverse only, admission stays closed",
+      "predecessor": {
+        "leaseId": "6a47a778-33a1-4eb3-a116-907802752f33",
+        "generation": 3,
+        "branch": "work/wick-study-verify-recovery-20261212",
+        "checkpoint": {
+          "evidence": "Closed 1774 c2e5bdc green exact before 560ccabe; new STR binding changes embedded Study basis despite disjoint file paths",
+          "next": "Independently re-pin closed Study and safe family-bath artifact proof to actual main; keep public flag false and no PR binding until authorized rollback operator proved"
+        }
+      },
+      "recoverySource": {
+        "leaseId": "d098e86a-6bfb-4fd9-8a95-16fffb6bccc0",
+        "generation": 1,
+        "branch": "work/ade-room-use-20261211",
+        "pr": 1751,
+        "checkpoint": {
+          "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
+          "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+        }
+      },
+      "checkpoint": {
+        "evidence": "Prior VERIFY generation 3 expired; integration draft #1789 fda670ed closed assembly/Chrome evidence remains separate",
+        "next": "Independently recover exact closed artifact and rehearse its private inverse without public Pages dispatch",
+        "blocker": "No verified standby; recheck present environment and actual-main evidence before admission"
+      },
+      "releasedAt": "2026-12-13T16:12:07.990Z",
+      "releaseReason": "handoff"
+    },
+    "CCR-ROOM-USE": {
+      "schemaVersion": 1,
+      "node": "CCR-ROOM-USE",
+      "generation": 6,
+      "state": "released",
+      "leaseId": "b9aaa4d2-bb87-417e-a8a7-a50762c9d9b6",
+      "holder": {
+        "kind": "chatgpt",
+        "label": "Wick native Study closeout"
+      },
+      "claimedAt": "2026-12-15T12:14:03.587Z",
+      "heartbeatAt": "2026-12-15T14:27:47.000Z",
+      "expiresAt": "2026-12-15T14:27:47.000Z",
+      "checkpoint": {
+        "evidence": "Exact Study closeout 8f0a5c39, four hosted jobs green; full repository health still running",
+        "next": "Verify protected health and final canonical preflight, then exact-head protected merge"
+      },
+      "branch": "work/wick-study-closeout-recovery-20261215",
+      "predecessor": {
+        "leaseId": "5d9420fd-8291-4821-9d76-353ce4fced7c",
+        "generation": 5,
+        "branch": "work/wick-study-closeout-20261215",
+        "pr": 1811,
+        "checkpoint": {
+          "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
+          "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
+        }
+      },
+      "recoverySource": {
+        "leaseId": "5d9420fd-8291-4821-9d76-353ce4fced7c",
+        "generation": 5,
+        "branch": "work/wick-study-closeout-20261215",
+        "pr": 1811,
+        "checkpoint": {
+          "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
+          "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
+        }
+      },
+      "pr": 1812,
+      "releasedAt": "2026-12-15T14:27:47.000Z",
+      "releaseReason": "completed"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# PRIVATE FIXTURE ONLY. This is NOT applicable to the actual off candidate as a release inverse.
+# Exact candidate fda670ed47e294da8ea867d44df5e65084cbd9ef already has admitted:false.
+# Apply in a disposable fixture containing exactly {"admitted":true} plus newline:
+# git apply --check /absolute/private/inverse.patch
+# git apply /absolute/private/inverse.patch
+# Then assemble a fresh output as described in RUNBOOK-v2.md.
+diff --git a/private-study-admission.json b/private-study-admission.json
+--- a/private-study-admission.json
++++ b/private-study-admission.json
+@@ -1 +1 @@
+-{"admitted":true}
++{"admitted":false}

@@ -1,0 +1,22 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "changedHTML": 159,
+  "normalisation": {
+    "exactAssetHashReplacements": {
+      "2qWg4HTL": "C24U0R4E",
+      "Bmh9A9_j": "jry622wx",
+      "ZlzU_Hgz": "MX_il94g",
+      "L-nlCWY9": "DiC715Ou",
+      "DxGm2mOH": "DigZlBlG"
+    },
+    "buildTimes": [
+      "2026-12-15T22:04:22.560Z",
+      "2026-12-15T22:03:19.534Z"
+    ],
+    "footerMinutes": [
+      "15 Dec 2026 22:04 UTC",
+      "15 Dec 2026 22:03 UTC"
+    ]
+  },
+  "remainingDifferencesOutsideReference": []
+}

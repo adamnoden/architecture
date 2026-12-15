@@ -1,0 +1,21 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "assemblyExitCode": 0,
+  "receiptSha256": "34fad9ea5c0893baf42ce0cc30eb15548c9fee8294f3bcc8d76782922435b33e",
+  "beforeFiles": 1167,
+  "afterFiles": 1164,
+  "removed": 9,
+  "added": 6,
+  "changed": 160,
+  "familyBathFiles": {
+    "door.html": "65f32e3bd67cfbace6aed2f95169246c3b5d4f4aa9ec0510a89ce4a6fda33d9f",
+    "assets/ade-door/door-ChBIGV3K.js": "9a74f45915034ab4dad0a6fd31cb2a4b4e6cc96c38d5ee72cb5f617bb9a97e0f",
+    "assets/ade-door/door-Dhik-WQg.css": "58690d9b5fb89ce0d7ad92486002f2d0ec9757a0957a7c2734329addac4f3534",
+    "assets/ade-door/plan-worker-CDJayAmM.js": "6029576d78f3d916cddac8f274c4feb5780649ebae27204d6145a184cf92704c"
+  },
+  "familyBathByteEquality": true,
+  "studyRouteAfter": false,
+  "trackedDiff": "",
+  "browserProofNotRun": true,
+  "pdfBuildNotRun": true
+}

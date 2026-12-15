@@ -1,0 +1,375 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "chrome": "158.0.8127.0",
+  "headers": "public, max-age=600; SHA256 ETag",
+  "checks": [
+    {
+      "test": "resident tab saves after withdrawal",
+      "result": "pass"
+    },
+    {
+      "test": "same-context new-tab direct navigation after withdrawal",
+      "result": {
+        "status": 200,
+        "planVisible": true,
+        "serverRequests": 0
+      }
+    },
+    {
+      "test": "cached NEW tab can still review and save after withdrawal",
+      "result": "pass"
+    },
+    {
+      "test": "ordinary reload after withdrawal",
+      "result": {
+        "status": 404,
+        "planVisible": false,
+        "serverRequests": 1
+      }
+    },
+    {
+      "test": "hard/cache-disabled reload after withdrawal",
+      "result": {
+        "status": 404,
+        "planVisible": false
+      }
+    },
+    {
+      "test": "fresh profile direct navigation after withdrawal",
+      "result": {
+        "status": 404,
+        "planVisible": false
+      }
+    },
+    {
+      "test": "cached normal reader still has Study link and opens working cached Study after inverse",
+      "result": {
+        "readerStatus": 200,
+        "serverRequests": 0,
+        "planVisible": true
+      }
+    }
+  ],
+  "httpRequests": [
+    {
+      "path": "/architecture/room-use.html",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/room-use-BydeuoZD.css",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/room-use-9Saa49IC.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/room-use.html",
+      "site": "off-site",
+      "status": 404,
+      "requestCacheControl": "max-age=0",
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/room-use.html",
+      "site": "off-site",
+      "status": 404,
+      "requestCacheControl": "no-cache",
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/room-use.html",
+      "site": "off-site",
+      "status": 404,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/reference-house/",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/vp-icons.css",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/style.DUVdCdVR.css",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/app.EtuvlXfg.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/inter-roman-latin.Di8DUHzh.woff2",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/chunks/framework.D-XI8BGO.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/chunks/theme.BM2K-a8w.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/chunks/virtual_mermaid-config.DDnGl6nM.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_index.md.N6f_EgBM.lean.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/chunks/mermaid.core.C7Tweah1.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/manuscript_preface.md.D_uzbd_r.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/index.md.DzuhsxzZ.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/drawings.md.Cp3_XO_4.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/manuscript_index.md.Dpg2GoOf.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/patterns_index.md.Bf9oX96n.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/research_index.md.Cxy8FPom.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/grammar_index.md.DhD1PdZc.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/prototypes_index.md.DE4uiYPy.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/computational_index.md.BJuFycDM.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/delivery_index.md.BCUViXC5.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/project_repository.md.BsXkHNN9.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reading-guide.md.B88NPN8q.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_current-house-basis.md.IPEOATwm.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/project_dependency-graph.md.CB7FJY5e.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_material-policy.md.gXTlmax3.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_structural-brief.md.D9ATu9sU.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_g01-v0.1-conformance-d12.md.Da2WdDZ2.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_ground-water-policy.md.9AnJ-uI3.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_pattern-occurrence-register.md.BkeDWrGZ.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_tectonic-architectural-language.md.DrPgufRQ.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_exterior-isometrics.md.B3GLbikV.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/reference-house_vertical-bay-coordination.md.RrGYNPyt.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/room-use.html",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/room-use-BydeuoZD.css",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    },
+    {
+      "path": "/architecture/assets/room-use-9Saa49IC.js",
+      "site": "on-site",
+      "status": 200,
+      "requestCacheControl": null,
+      "ifNoneMatch": null
+    }
+  ],
+  "cdpResponses": [
+    {
+      "url": "http://127.0.0.1:41579/architecture/room-use.html",
+      "status": 200,
+      "fromDiskCache": true,
+      "type": "Document"
+    },
+    {
+      "url": "http://127.0.0.1:41579/architecture/assets/room-use-BydeuoZD.css",
+      "status": 200,
+      "fromDiskCache": true,
+      "type": "Stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:41579/architecture/assets/room-use-9Saa49IC.js",
+      "status": 200,
+      "fromDiskCache": true,
+      "type": "Script"
+    },
+    {
+      "url": "http://127.0.0.1:41579/architecture/room-use.html",
+      "status": 404,
+      "fromDiskCache": false,
+      "type": "Document"
+    },
+    {
+      "url": "http://127.0.0.1:41579/architecture/room-use.html",
+      "status": 404,
+      "fromDiskCache": false,
+      "type": "Document"
+    }
+  ],
+  "scope": "Private same-origin static server, no network routing interception; real HTTP cache enabled. Static inverse cannot revoke resident or cached candidate."
+}

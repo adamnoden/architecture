@@ -1,0 +1,75 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "scope": "Guard adversarial fixtures, synthetic asset bytes; does not prove release assets or browser behaviour",
+  "results": [
+    {
+      "test": "off admission rejects leftover room-use.html",
+      "result": "rejected",
+      "error": "Refusing to overwrite or expose a reserved Study room-use route: /tmp/tmpaz50ivbv/stale0/room-use.html"
+    },
+    {
+      "test": "off admission rejects leftover room-use",
+      "result": "rejected",
+      "error": "Refusing to overwrite or expose a reserved Study room-use route: /tmp/tmpaz50ivbv/stale1/room-use"
+    },
+    {
+      "test": "off admission rejects leftover assets/room-use-stale.js",
+      "result": "rejected",
+      "error": "Refusing to overwrite or expose a reserved Study room-use asset: /tmp/tmpaz50ivbv/stale2/assets/room-use-stale.js"
+    },
+    {
+      "test": "off admission rejects leftover assets/room-use-stale.css",
+      "result": "rejected",
+      "error": "Refusing to overwrite or expose a reserved Study room-use asset: /tmp/tmpaz50ivbv/stale3/assets/room-use-stale.css"
+    },
+    {
+      "test": "off admission rejects leftover assets/room-use-unexpected.txt",
+      "result": "rejected",
+      "error": "Refusing to overwrite or expose a reserved Study room-use asset: /tmp/tmpaz50ivbv/stale4/assets/room-use-unexpected.txt"
+    },
+    {
+      "test": "off admission rejects link /architecture/room-use.html?old=1",
+      "result": "rejected",
+      "error": "Rendered Reference House link does not match Study room-use admission"
+    },
+    {
+      "test": "off admission rejects link  /architecture/room-use.html ",
+      "result": "rejected",
+      "error": "Rendered Reference House link does not match Study room-use admission"
+    },
+    {
+      "test": "off admission rejects link /architecture/%72oom-use.html",
+      "result": "rejected",
+      "error": "Rendered Reference House link does not match Study room-use admission"
+    },
+    {
+      "test": "off admission rejects link /architecture/room-use",
+      "result": "rejected",
+      "error": "Rendered Reference House link does not match Study room-use admission"
+    },
+    {
+      "test": "off admission rejects link /architecture/room-use/",
+      "result": "rejected",
+      "error": "Rendered Reference House link does not match Study room-use admission"
+    },
+    {
+      "test": "mixed build room-use.html",
+      "result": "rejected",
+      "error": "Reviewed Study room-use byte digest differs: room-use.html"
+    },
+    {
+      "test": "mixed build assets/room-use-abc.js",
+      "result": "rejected",
+      "error": "Reviewed Study room-use byte digest differs: room-use-abc.js"
+    },
+    {
+      "test": "mixed build assets/room-use-def.css",
+      "result": "rejected",
+      "error": "Reviewed Study room-use byte digest differs: room-use-def.css"
+    },
+    {
+      "test": "exact three synthetic files stage without unrelated mutation",
+      "result": "pass"
+    }
+  ]
+}

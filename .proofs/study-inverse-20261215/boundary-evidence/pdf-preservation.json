@@ -1,0 +1,22 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "scope": "Actual live PDF bytes inserted as existing copy targets into private native on/off output; exact candidate guard stage/off assembly preserves both. Not a PDF rebuild or candidate-source PDF identity claim.",
+  "observedLiveSource": "5c3633b0a45061d7a59423e16f4c57b0ec621a04",
+  "beforeStudyAssembly": {
+    "ovids-house.pdf": "41b84fb1a8dfbbe84f9afd9f86d9b7b73473a2a56c94c98e0f92fab488a95f93",
+    "ovids-house-primer.pdf": "04fc325d31c25cac64093363e93e5d83fef5422ae8311ba867aacc33aa6f07fd"
+  },
+  "afterStudyAssembly": {
+    "ovids-house.pdf": "41b84fb1a8dfbbe84f9afd9f86d9b7b73473a2a56c94c98e0f92fab488a95f93",
+    "ovids-house-primer.pdf": "04fc325d31c25cac64093363e93e5d83fef5422ae8311ba867aacc33aa6f07fd"
+  },
+  "beforeInverseAssembly": {
+    "ovids-house.pdf": "41b84fb1a8dfbbe84f9afd9f86d9b7b73473a2a56c94c98e0f92fab488a95f93",
+    "ovids-house-primer.pdf": "04fc325d31c25cac64093363e93e5d83fef5422ae8311ba867aacc33aa6f07fd"
+  },
+  "afterInverseAssembly": {
+    "ovids-house.pdf": "41b84fb1a8dfbbe84f9afd9f86d9b7b73473a2a56c94c98e0f92fab488a95f93",
+    "ovids-house-primer.pdf": "04fc325d31c25cac64093363e93e5d83fef5422ae8311ba867aacc33aa6f07fd"
+  },
+  "productionModified": false
+}

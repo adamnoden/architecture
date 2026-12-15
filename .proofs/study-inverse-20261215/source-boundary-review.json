@@ -1,0 +1,51 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "htmlChanged": 160,
+  "htmlEqualAfterExplicitHashAndTimestampNormalization": 159,
+  "soleReaderChange": "Study paragraph removed from reference-house/index.html",
+  "searchDocumentURLCount": 2349,
+  "searchURLsUnchanged": true,
+  "searchPostingChanges": 20,
+  "searchAffectedURLs": [
+    "/architecture/reference-house/#drawings"
+  ],
+  "familyBathActualFilesUnchanged": [
+    "assets/ade-door/door-ChBIGV3K.js",
+    "assets/ade-door/door-Dhik-WQg.css",
+    "assets/ade-door/plan-worker-CDJayAmM.js",
+    "door.html"
+  ],
+  "pdfCoverage": "No PDFs in original inverse manifests; cannot claim PDF byte preservation from this test.",
+  "normalization": {
+    "assetHashRenames": [
+      [
+        "2qWg4HTL",
+        "C24U0R4E"
+      ],
+      [
+        "Bmh9A9_j",
+        "jry622wx"
+      ],
+      [
+        "ZlzU_Hgz",
+        "MX_il94g"
+      ],
+      [
+        "L-nlCWY9",
+        "DiC715Ou"
+      ],
+      [
+        "DxGm2mOH",
+        "DigZlBlG"
+      ]
+    ],
+    "buildTimestamp": [
+      "2026-12-15T22:04:22.560Z",
+      "2026-12-15T22:03:19.534Z"
+    ],
+    "displayTimestamp": [
+      "15 Dec 2026 22:04",
+      "15 Dec 2026 22:03"
+    ]
+  }
+}

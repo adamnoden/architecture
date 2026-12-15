@@ -1,0 +1,22 @@
+{
+  "head": "fda670ed47e294da8ea867d44df5e65084cbd9ef",
+  "private": true,
+  "productionAdmission": false,
+  "inverseReceiptSHA256": "a5a91c80a60a012b2f1f7ccc61d314279ded41e14793742c3b9e9133ac6d8f93",
+  "checks": [
+    "candidate normal reader: home > Explore the house > one Study and one Family Bath entry",
+    "candidate Study real UI keep and reload survives",
+    "observed surviving old-tab Study controls after inverse",
+    "old Study tab reload returns404 after inverse",
+    "fresh direct Study route returns404 after inverse",
+    "inverse reader Study entry absent, Family Bath entry retained",
+    "inverse Family Bath opens, saves5700 via UI and survives reload"
+  ],
+  "browser": {
+    "version": "158.0.8127.0",
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "binary": "/tmp/chromium"
+  },
+  "openTabAfterInverse": "Already loaded Study tab can still review and save local drafts until reloaded; static inverse cannot revoke loaded JavaScript.",
+  "status": "PASS with explicit live-tab revocation limitation"
+}
