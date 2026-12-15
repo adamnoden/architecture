@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 101,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick integrate verified loft bearing evidence"
   },
   "claimedAt": "2026-12-15T01:12:29.303Z",
-  "heartbeatAt": "2026-12-15T02:41:56.226Z",
-  "expiresAt": "2026-12-15T03:26:56.226Z",
+  "heartbeatAt": "2026-12-15T03:10:51.783Z",
+  "expiresAt": "2026-12-15T03:10:51.783Z",
   "branch": "work/wick-loft-bearing-20261215",
   "predecessor": {
     "leaseId": "1dc85d58-1971-4253-9455-b39f195b535e",
@@ -32,5 +32,7 @@
   "checkpoint": {
     "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
     "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
-  }
+  },
+  "releasedAt": "2026-12-15T03:10:51.783Z",
+  "releaseReason": "completed"
 }
