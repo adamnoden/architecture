@@ -1,44 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "8ba62794-53b0-492e-8cb0-aa6c9c506431",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
   "holder": {
-    "kind": "codex",
-    "label": "GZR-09 Study editor integrator"
+    "kind": "chatgpt",
+    "label": "Wick Study draft core"
   },
-  "claimedAt": "2026-12-13T10:36:24.734Z",
-  "heartbeatAt": "2026-12-13T11:07:56.110Z",
-  "expiresAt": "2026-12-13T11:07:56.110Z",
+  "claimedAt": "2026-12-15T15:58:42.207Z",
+  "heartbeatAt": "2026-12-15T15:58:42.207Z",
+  "expiresAt": "2026-12-15T18:28:42.207Z",
   "checkpoint": {
-    "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-    "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-    "blocker": "Local executor offline. Study production admission remains disabled."
+    "evidence": "Current main 0f13e49a; exact historic core/test plus fresh 7/7 and private two-UI-writer receipt",
+    "next": "Land the isolated core through normal checks; keep public UI, VERIFY and DRAFT delivery separate"
   },
-  "branch": "work/gzr-09-study-editor-20261213",
-  "note": "Owner-directed integration of recovered closed Study candidate. Connector CAS used after executor delays.",
+  "branch": "work/wick-study-draft-core-20261215",
+  "note": "Owner-directed continuation of released #1789 DRAFT only; isolated draft core, unit proof and evidence, no lifecycle or publication change",
   "predecessor": {
-    "leaseId": "8929f585-3379-488c-92ac-36669943310a",
-    "generation": 3,
-    "branch": "work/wick-study-ui-closed-recovery-20261212",
-    "pr": 1774,
+    "leaseId": "8ba62794-53b0-492e-8cb0-aa6c9c506431",
+    "generation": 4,
+    "branch": "work/gzr-09-study-editor-20261213",
+    "pr": 1789,
     "checkpoint": {
-      "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; preserved DRAFT and test blobs 11f2aeef and 6d2c983a from exact Work; Pages admission false",
-      "next": "Complete scoped source-bound persistence proof and hand receipt to sole UI integrator; no feature mutation, admission or release"
+      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+      "blocker": "Local executor offline. Study production admission remains disabled."
     }
   },
   "recoverySource": {
-    "leaseId": "8929f585-3379-488c-92ac-36669943310a",
-    "generation": 3,
-    "branch": "work/wick-study-ui-closed-recovery-20261212",
-    "pr": 1774,
+    "leaseId": "8ba62794-53b0-492e-8cb0-aa6c9c506431",
+    "generation": 4,
+    "branch": "work/gzr-09-study-editor-20261213",
+    "pr": 1789,
     "checkpoint": {
-      "evidence": "Closed draft #1774 c2e5bdc7/tree8217188a; preserved DRAFT and test blobs 11f2aeef and 6d2c983a from exact Work; Pages admission false",
-      "next": "Complete scoped source-bound persistence proof and hand receipt to sole UI integrator; no feature mutation, admission or release"
+      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
+      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
+      "blocker": "Local executor offline. Study production admission remains disabled."
     }
-  },
-  "pr": 1789,
-  "releasedAt": "2026-12-13T11:07:56.110Z",
-  "releaseReason": "handoff"
+  }
 }
