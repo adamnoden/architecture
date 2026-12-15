@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "CCR-ROOM-USE",
-  "generation": 5,
+  "generation": 6,
   "state": "claimed",
-  "leaseId": "5d9420fd-8291-4821-9d76-353ce4fced7c",
+  "leaseId": "b9aaa4d2-bb87-417e-a8a7-a50762c9d9b6",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick native Study editor contract and evidence"
+    "label": "Wick native Study closeout"
   },
-  "claimedAt": "2026-12-15T08:29:20.918Z",
-  "heartbeatAt": "2026-12-15T11:18:28.140Z",
-  "expiresAt": "2026-12-15T12:03:28.140Z",
+  "claimedAt": "2026-12-15T12:14:03.587Z",
+  "heartbeatAt": "2026-12-15T12:14:03.587Z",
+  "expiresAt": "2026-12-15T12:59:03.587Z",
   "checkpoint": {
-    "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
-    "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
+    "evidence": "Recover draft 1811 exact 8f0a5c39: private Chrome native parity 37/37, project-control 189/189",
+    "next": "Open successor at same evidence tree after hosted validation resolves, bind new leases and run current publication preflight"
   },
-  "branch": "work/wick-study-closeout-20261215",
+  "branch": "work/wick-study-closeout-recovery-20261215",
   "predecessor": {
-    "leaseId": "d3eb8aea-72ae-4e0a-8985-c13cbe9c348d",
-    "generation": 4,
-    "branch": "work/gzr-09-study-editor-20261213",
-    "pr": 1789,
+    "leaseId": "5d9420fd-8291-4821-9d76-353ce4fced7c",
+    "generation": 5,
+    "branch": "work/wick-study-closeout-20261215",
+    "pr": 1811,
     "checkpoint": {
-      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-      "blocker": "Local executor offline. Study production admission remains disabled."
+      "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
+      "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
     }
   },
   "recoverySource": {
-    "leaseId": "d3eb8aea-72ae-4e0a-8985-c13cbe9c348d",
-    "generation": 4,
-    "branch": "work/gzr-09-study-editor-20261213",
-    "pr": 1789,
+    "leaseId": "5d9420fd-8291-4821-9d76-353ce4fced7c",
+    "generation": 5,
+    "branch": "work/wick-study-closeout-20261215",
+    "pr": 1811,
     "checkpoint": {
-      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-      "blocker": "Local executor offline. Study production admission remains disabled."
+      "evidence": "Native PR 1809 merged; exact two-file successor 8f0a5c39 pushed; 189 project-control tests green and private Chrome proof retained",
+      "next": "Verify current-base Chrome and all hosted checks before exact-head protected merge"
     }
-  },
-  "pr": 1811
+  }
 }
