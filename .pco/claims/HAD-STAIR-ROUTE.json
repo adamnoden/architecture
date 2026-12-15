@@ -1,46 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 10,
-  "state": "released",
-  "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
+  "generation": 11,
+  "state": "claimed",
+  "leaseId": "bc2c6de6-7c5c-4f83-bc9a-20848ae14844",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-loft-evidence"
+    "label": "loft-smallest-change-20261215"
   },
-  "claimedAt": "2026-12-14T10:25:16.457Z",
-  "heartbeatAt": "2026-12-14T11:40:31.727Z",
-  "expiresAt": "2026-12-14T11:40:31.727Z",
-  "checkpoint": {
-    "evidence": "Exact #1801 ae5a0ea5a6c06e069d970683ebbb227cf5aefda2 from main 0032f40b5009858cea38a50e713d85b3270561b6 and released #1791 head; single stair note +16/-0 with original reviewed bytes.",
-    "next": "Wait for normal exact-head full validation and canonical publication preflight, then check latest main and lease before expected-head protected merge.",
-    "blocker": "Candidate is evidence only; installed support and finite section remain unverified."
-  },
-  "branch": "work/wick-loft-evidence-20261214",
-  "note": "Owner-directed handoff, one reviewed evidence note only. Connector-only compare-and-swap acquisition; no canonical CLI execution claimed.",
+  "claimedAt": "2026-12-15T22:06:03.333Z",
+  "heartbeatAt": "2026-12-15T22:06:03.333Z",
+  "expiresAt": "2026-12-15T22:51:03.333Z",
+  "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
-    "leaseId": "81e87ce5-ae39-45be-9178-06325fde59ec",
-    "generation": 9,
-    "branch": "work/giga-12-loft-stair-20261213",
-    "pr": 1791,
+    "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
+    "generation": 10,
+    "branch": "work/wick-loft-evidence-20261214",
+    "pr": 1801,
     "checkpoint": {
-      "evidence": "PR #1791 head a2916074831bbe1ef0c7d27482f08c3819a01b91 tree 4f9e31cbcdc2df1778a36f475c93746f4079f844; all five substantive jobs and aggregate validate in run 49110618847 passed. Canonical job 151100716498 refused current main 742086534b443ad46b04ed1d351b01aafe81c478 ancestry only. Wick #1796 comment 7673345695 orders #1787, #1792, then #1791.",
-      "next": "Monitor STR and IAS successors on the desk order. After the slot is available, join actual main, run normal exact-head validation and fresh canonical publication preflight, then verify an expected-head merge.",
-      "blocker": "The evidence note is validated on its earlier base; adopted route remains withheld at the inboard midlanding load path. The local executor is offline."
+      "evidence": "Exact #1801 ae5a0ea5a6c06e069d970683ebbb227cf5aefda2 from main 0032f40b5009858cea38a50e713d85b3270561b6 and released #1791 head; single stair note +16/-0 with original reviewed bytes.",
+      "next": "Wait for normal exact-head full validation and canonical publication preflight, then check latest main and lease before expected-head protected merge.",
+      "blocker": "Candidate is evidence only; installed support and finite section remain unverified."
     }
   },
   "recoverySource": {
-    "leaseId": "81e87ce5-ae39-45be-9178-06325fde59ec",
-    "generation": 9,
-    "branch": "work/giga-12-loft-stair-20261213",
-    "pr": 1791,
+    "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
+    "generation": 10,
+    "branch": "work/wick-loft-evidence-20261214",
+    "pr": 1801,
     "checkpoint": {
-      "evidence": "PR #1791 head a2916074831bbe1ef0c7d27482f08c3819a01b91 tree 4f9e31cbcdc2df1778a36f475c93746f4079f844; all five substantive jobs and aggregate validate in run 49110618847 passed. Canonical job 151100716498 refused current main 742086534b443ad46b04ed1d351b01aafe81c478 ancestry only. Wick #1796 comment 7673345695 orders #1787, #1792, then #1791.",
-      "next": "Monitor STR and IAS successors on the desk order. After the slot is available, join actual main, run normal exact-head validation and fresh canonical publication preflight, then verify an expected-head merge.",
-      "blocker": "The evidence note is validated on its earlier base; adopted route remains withheld at the inboard midlanding load path. The local executor is offline."
+      "evidence": "Exact #1801 ae5a0ea5a6c06e069d970683ebbb227cf5aefda2 from main 0032f40b5009858cea38a50e713d85b3270561b6 and released #1791 head; single stair note +16/-0 with original reviewed bytes.",
+      "next": "Wait for normal exact-head full validation and canonical publication preflight, then check latest main and lease before expected-head protected merge.",
+      "blocker": "Candidate is evidence only; installed support and finite section remain unverified."
     }
-  },
-  "pr": 1801,
-  "releasedAt": "2026-12-14T11:40:31.727Z",
-  "releaseReason": "handoff"
+  }
 }
