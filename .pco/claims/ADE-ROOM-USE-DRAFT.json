@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Study draft core"
   },
   "claimedAt": "2026-12-15T15:58:42.207Z",
-  "heartbeatAt": "2026-12-15T17:26:49.633Z",
-  "expiresAt": "2026-12-15T19:56:49.633Z",
+  "heartbeatAt": "2026-12-15T18:26:09.311Z",
+  "expiresAt": "2026-12-15T18:26:09.311Z",
   "checkpoint": {
     "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
     "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
@@ -39,5 +39,7 @@
       "blocker": "Local executor offline. Study production admission remains disabled."
     }
   },
-  "pr": 1814
+  "pr": 1814,
+  "releasedAt": "2026-12-15T18:26:09.311Z",
+  "releaseReason": "handoff"
 }
