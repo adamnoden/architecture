@@ -6,13 +6,13 @@
     "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
   ],
   "files": {
-    "existing.document.json": "6bf64c02895f43c5b6411fc915f57934cba42df858fa464637a21d6863a8a558",
+    "existing.document.json": "f97b87738a79f9dd37cdd16947b3c09749f3529f12b45b3410e76b7e3dc33c66",
     "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
     "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
-    "failing.document.json": "e2a1bf8f2ae2835fc501f7264f89cf48486c18cc81b33488722de4cc599ecd23",
+    "failing.document.json": "c1724c6834ed715b679ccf8d7d77ca134650ab2184f08617bc5f38fb22f37f77",
     "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
     "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
-    "wider.document.json": "2df4f1d792b45917794c54d4568a10cf0fd8a1c4a8f5b091fdf5bda3dd2e84f8",
+    "wider.document.json": "477cccbae0b4eb20e2be0bc382955cf311f329dedfcb76d549873d2a9e79c72f",
     "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
     "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
   },
@@ -20,18 +20,18 @@
   "loadCapacityQualified": false,
   "integrationBaseline": "6633220f88095bfebe4cd70b3718b2a0951491cb",
   "bindingRefreshReplay": {
-    "recordedAt": "2026-12-15T22:28:31.555Z",
+    "recordedAt": "2026-12-16T01:58:58.693Z",
     "commands": [
       "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/existing.document.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/failing.document.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/wider.document.json"
     ],
-    "documentChange": "Only saved binding identity for compiler/reference-house/current-design/east-ground-warning.ts; design, authored stages and defaults unchanged.",
+    "documentChange": "Joined the already-reviewed stair and east-warning implementation bindings; design, authored stages and defaults unchanged.",
     "ordinaryCliReplays": 3,
     "byteIdenticalReviewAndSvgOutputs": 6,
     "physicalOperationDemonstrated": false,
-    "baseHead": "7a9f3fd83ada16df6846034209f420fc07f40af3",
-    "workingTree": "Reviewed metadata-only binding refresh applied locally and not yet committed; exact new document bytes are identified in files above. This is not exact-head CI evidence.",
-    "sourceAccountSha256": "12110b0234ab49ae26d48c5ab0e94294896244ea37a03008b2570fe4b4115422"
+    "baseHead": "81640753f283a129c8608e633ea4d64ca3373184",
+    "workingTree": "Ordinary local CLI replay on the uncommitted two-parent join of 81640753f283a129c8608e633ea4d64ca3373184 and 87c700c2e9e35bfc164bcc0586f68d05983307ff. Three review JSON and three SVG outputs remained byte-identical. Fresh protected CI is still required.",
+    "sourceAccountSha256": "948e9c4c5b50b07da9aa75f1fafc797596f004eabc85e78463d6944ee71bb977"
   }
 }
