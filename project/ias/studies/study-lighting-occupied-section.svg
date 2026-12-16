@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title desc"><title id="title">Occupied Study lighting bay — held release</title><desc id="desc">Closed fixed timber, separate lighting and socket-feeder cuts from the live model. Missing fitted enclosure, tool, moving assembly and support geometry withhold every replacement state.</desc><defs><clipPath id="cutA"><rect x="158" y="77" width="248" height="38"/></clipPath><clipPath id="cutB"><rect x="158" y="158" width="248" height="38"/></clipPath><pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 3L3 0M2 4L4 2" stroke="#adb2aa" stroke-width=".25"/></pattern></defs><style>text{font-family:'Liberation Sans',Arial,sans-serif;fill:#25332d}.title,.heading{font-family:'Liberation Serif',Georgia,serif}.title{font-size:10px}.heading{font-size:4.5px}.body{font-size:3px}.small{font-size:2.6px}.tiny{font-size:2.2px}.kicker{font-size:2.8px;letter-spacing:.4px}.alert{font-size:2.8px;fill:#913b2b}.muted{font-size:2.8px;fill:#58625a}.line{stroke:#5e6b61;stroke-width:.3}.faint{stroke:#aaa;stroke-width:.2}.timber{fill:#ddc39b;stroke:#816d50;stroke-width:.4}.lining{fill:#e2d7bf;stroke:#816d50;stroke-width:.3}.core{fill:url(#hatch);stroke:#727d73;stroke-width:.3}.bore{fill:#faf7ef}.sleeve{stroke:#4f675b;stroke-width:.5}.datum{stroke:#7b8177;stroke-width:.2;stroke-dasharray:1 1}.proposal{stroke:#913b2b;stroke-width:.5;stroke-dasharray:2 1}.cable,.socketCable{fill:none;stroke:#9f4735;stroke-linecap:round;stroke-linejoin:round}.socketCable{stroke:#4f675b}.cableAxis{stroke:#9f4735;stroke-width:.4}.socketAxis{stroke:#4f675b;stroke-width:.4}.state{fill:#efeee5}</style><rect width="420" height="297" fill="#faf7ef"/><text x="13" y="14" class="kicker">OVID’S HOUSE / IAS–HAD</text>
+<text x="13" y="27" class="title">One occupied bay; the release remains held</text>
+<text x="13" y="37" class="body">Lighting X960 / Z2925 · adjacent socket feeder X1000 / Z2965 · mm</text>
+<text x="319" y="14" class="alert">DEVELOPMENT REVIEW</text>
+<line x1="13" y1="43" x2="406" y2="43" class="line"/>
+<text x="13" y="55" class="heading">Closed north face</text>
+<text x="13" y="62" class="body">Retained timber · no access door</text>
+<rect x="21" y="79.67" width="73.305" height="39.33" class="timber"/>
+<line x1="31.375" y1="84.17" x2="35.375" y2="84.17" class="cableAxis"/>
+<line x1="33.375" y1="82.17" x2="33.375" y2="86.17" class="cableAxis"/>
+<line x1="38.575" y1="76.97" x2="42.575" y2="76.97" class="socketAxis"/>
+<line x1="40.575" y1="74.97" x2="40.575" y2="78.97" class="socketAxis"/>
+<text x="13" y="132" class="body">Face X891.25–1298.5</text>
+<text x="13" y="138" class="body">Z2731.5–2950; Y3150.5</text>
+<text x="13" y="146" class="body">Axis to top: 25 mm</text>
+<text x="13" y="155" class="alert">A  lighting, behind fixed finish</text>
+<text x="13" y="162" class="muted">B  socket feeder, adjacent cut</text>
+<text x="13" y="175" class="heading">Service state: HELD</text>
+<text x="13" y="183" class="body">No fitted high enclosure is authored.</text>
+<text x="13" y="190" class="body">No timber face is shown open.</text>
+<text x="13" y="197" class="body">G1 remains separate and fixed.</text>
+<text x="13" y="207" class="body">No tool, temporary capture or rest</text>
+<text x="13" y="214" class="body">is given a fictional zero envelope.</text>
+<line x1="145" y1="49" x2="145" y2="220" class="faint"/>
+<text x="158" y="65" class="heading">A / plan cut at X960, Z2925</text>
+<text x="158" y="72" class="muted">Study room ←                                      → Hall</text>
+<rect x="248.21" y="78" width="11.34" height="36" class="lining"/>
+<rect x="259.55" y="78" width="58.8" height="36" class="core"/>
+<rect x="318.35" y="78" width="11.34" height="36" class="lining"/>
+<rect x="248.21" y="91.8" width="81.48" height="8.4" class="bore"/>
+<line x1="248.21" y1="92.64" x2="329.69" y2="92.64" class="sleeve"/>
+<line x1="248.21" y1="99.36" x2="329.69" y2="99.36" class="sleeve"/>
+<line x1="248.21" y1="92.64" x2="248.21" y2="93.06" class="sleeve"/>
+<line x1="248.21" y1="99.36" x2="248.21" y2="98.94" class="sleeve"/>
+<line x1="329.69" y1="92.64" x2="329.69" y2="93.06" class="sleeve"/>
+<line x1="329.69" y1="99.36" x2="329.69" y2="98.94" class="sleeve"/>
+<polyline clip-path="url(#cutA)" points="-113.2,3748.74 -77.5,3748.74 -76.401,3748.711 -75.305,3748.625 -74.215,3748.481 -73.134,3748.281 -72.065,3748.024 -71.011,3747.712 -69.974,3747.345 -68.959,3746.924 -67.966,3746.451 -67,3745.927 -66.063,3745.352 -65.157,3744.729 -64.284,3744.06 -63.448,3743.346 -62.651,3742.589 -61.894,3741.792 -61.18,3740.956 -60.511,3740.083 -59.888,3739.177 -59.313,3738.24 -58.789,3737.274 -58.316,3736.281 -57.895,3735.266 -57.528,3734.229 -57.216,3733.175 -56.959,3732.106 -56.759,3731.025 -56.615,3729.935 -56.529,3728.839 -56.5,3727.74 -56.5,3519 -56.471,3517.901 -56.385,3516.805 -56.241,3515.715 -56.041,3514.634 -55.784,3513.565 -55.472,3512.511 -55.105,3511.474 -54.684,3510.459 -54.211,3509.466 -53.687,3508.5 -53.112,3507.563 -52.489,3506.657 -51.82,3505.784 -51.106,3504.948 -50.349,3504.151 -49.552,3503.394 -48.716,3502.68 -47.843,3502.011 -46.937,3501.388 -46,3500.813 -45.034,3500.289 -44.041,3499.816 -43.026,3499.395 -41.989,3499.028 -40.935,3498.716 -39.866,3498.459 -38.785,3498.259 -37.695,3498.115 -36.599,3498.029 -35.5,3498 380.3,3498 381.399,3497.971 382.495,3497.885 383.585,3497.741 384.666,3497.541 385.735,3497.284 386.789,3496.972 387.826,3496.605 388.841,3496.184 389.834,3495.711 390.8,3495.187 391.737,3494.612 392.643,3493.989 393.516,3493.32 394.352,3492.606 395.149,3491.849 395.906,3491.052 396.62,3490.216 397.289,3489.343 397.912,3488.437 398.487,3487.5 399.011,3486.534 399.484,3485.541 399.905,3484.526 400.272,3483.489 400.584,3482.435 400.841,3481.366 401.041,3480.285 401.185,3479.195 401.271,3478.099 401.3,3477 401.3,117 401.271,115.901 401.185,114.805 401.041,113.715 400.841,112.634 400.584,111.565 400.272,110.511 399.905,109.474 399.484,108.459 399.011,107.466 398.487,106.5 397.912,105.563 397.289,104.657 396.62,103.784 395.906,102.948 395.149,102.151 394.352,101.394 393.516,100.68 392.643,100.011 391.737,99.388 390.8,98.813 389.834,98.289 388.841,97.816 387.826,97.395 386.789,97.028 385.735,96.716 384.666,96.459 383.585,96.259 382.495,96.115 381.399,96.029 380.3,96 255.77,96 254.671,96.029 253.575,96.115 252.485,96.259 251.404,96.459 250.335,96.716 249.281,97.028 248.244,97.395 247.229,97.816 246.236,98.289 245.27,98.813 244.333,99.388 243.427,100.011 242.554,100.68 241.718,101.394 240.921,102.151 240.164,102.948 239.45,103.784 238.781,104.657 238.158,105.563 237.583,106.5 237.059,107.466 236.586,108.459 236.165,109.474 235.798,110.511 235.486,111.565 235.229,112.634 235.029,113.715 234.885,114.805 234.799,115.901 234.77,117 234.77,177.9" class="cable" style="stroke-width:2.772"/>
+<line x1="248.21" y1="76" x2="248.21" y2="120" class="datum"/>
+<line x1="259.55" y1="76" x2="259.55" y2="120" class="datum"/>
+<line x1="318.35" y1="76" x2="318.35" y2="120" class="datum"/>
+<line x1="329.69" y1="76" x2="329.69" y2="120" class="datum"/>
+<text x="246.21" y="125" class="small">3150.5</text>
+<text x="257.55" y="131" class="small">3177.5</text>
+<text x="316.35" y="131" class="small">3317.5</text>
+<text x="327.69" y="125" class="small">3344.5</text>
+<line x1="185" y1="78" x2="185" y2="114" class="proposal"/>
+<text x="158" y="135" class="alert">Y3000 = proposed release plane only; no adopted interface</text>
+<text x="158" y="146" class="heading">B / plan cut at X1000, Z2965</text>
+<text x="158" y="153" class="muted">Study room ←                                      → Hall</text>
+<rect x="248.21" y="159" width="11.34" height="36" class="lining"/>
+<rect x="259.55" y="159" width="58.8" height="36" class="core"/>
+<rect x="318.35" y="159" width="11.34" height="36" class="lining"/>
+<polyline clip-path="url(#cutB)" points="-130,3829.74 -77.5,3829.74 -76.401,3829.711 -75.305,3829.625 -74.215,3829.481 -73.134,3829.281 -72.065,3829.024 -71.011,3828.712 -69.974,3828.345 -68.959,3827.924 -67.966,3827.451 -67,3826.927 -66.063,3826.352 -65.157,3825.729 -64.284,3825.06 -63.448,3824.346 -62.651,3823.589 -61.894,3822.792 -61.18,3821.956 -60.511,3821.083 -59.888,3820.177 -59.313,3819.24 -58.789,3818.274 -58.316,3817.281 -57.895,3816.266 -57.528,3815.229 -57.216,3814.175 -56.959,3813.106 -56.759,3812.025 -56.615,3810.935 -56.529,3809.839 -56.5,3808.74 -56.5,3600 -56.471,3598.901 -56.385,3597.805 -56.241,3596.715 -56.041,3595.634 -55.784,3594.565 -55.472,3593.511 -55.105,3592.474 -54.684,3591.459 -54.211,3590.466 -53.687,3589.5 -53.112,3588.563 -52.489,3587.657 -51.82,3586.784 -51.106,3585.948 -50.349,3585.151 -49.552,3584.394 -48.716,3583.68 -47.843,3583.011 -46.937,3582.388 -46,3581.813 -45.034,3581.289 -44.041,3580.816 -43.026,3580.395 -41.989,3580.028 -40.935,3579.716 -39.866,3579.459 -38.785,3579.259 -37.695,3579.115 -36.599,3579.029 -35.5,3579 363.5,3579 364.599,3578.971 365.695,3578.885 366.785,3578.741 367.866,3578.541 368.935,3578.284 369.989,3577.972 371.026,3577.605 372.041,3577.184 373.034,3576.711 374,3576.187 374.937,3575.612 375.843,3574.989 376.716,3574.32 377.552,3573.606 378.349,3572.849 379.106,3572.052 379.82,3571.216 380.489,3570.343 381.112,3569.437 381.687,3568.5 382.211,3567.534 382.684,3566.541 383.105,3565.526 383.472,3564.489 383.784,3563.435 384.041,3562.366 384.241,3561.285 384.385,3560.195 384.471,3559.099 384.5,3558 384.5,198 384.471,196.901 384.385,195.805 384.241,194.715 384.041,193.634 383.784,192.565 383.472,191.511 383.105,190.474 382.684,189.459 382.211,188.466 381.687,187.5 381.112,186.563 380.489,185.657 379.82,184.784 379.106,183.948 378.349,183.151 377.552,182.394 376.716,181.68 375.843,181.011 374.937,180.388 374,179.813 373.034,179.289 372.041,178.816 371.026,178.395 369.989,178.028 368.935,177.716 367.866,177.459 366.785,177.259 365.695,177.115 364.599,177.029 363.5,177 255.77,177 254.671,177.029 253.575,177.115 252.485,177.259 251.404,177.459 250.335,177.716 249.281,178.028 248.244,178.395 247.229,178.816 246.236,179.289 245.27,179.813 244.333,180.388 243.427,181.011 242.554,181.68 241.718,182.394 240.921,183.151 240.164,183.948 239.45,184.784 238.781,185.657 238.158,186.563 237.583,187.5 237.059,188.466 236.586,189.459 236.165,190.474 235.798,191.511 235.486,192.565 235.229,193.634 235.029,194.715 234.885,195.805 234.799,196.901 234.77,198 234.77,252.6" class="socketCable" style="stroke-width:2.772"/>
+<line x1="248.21" y1="157" x2="248.21" y2="201" class="datum"/>
+<line x1="259.55" y1="157" x2="259.55" y2="201" class="datum"/>
+<line x1="318.35" y1="157" x2="318.35" y2="201" class="datum"/>
+<line x1="329.69" y1="157" x2="329.69" y2="201" class="datum"/>
+<text x="246.21" y="206" class="small">3150.5</text>
+<text x="257.55" y="212" class="small">3177.5</text>
+<text x="316.35" y="212" class="small">3317.5</text>
+<text x="327.69" y="206" class="small">3344.5</text>
+<text x="158" y="216" class="alert">Socket sleeve / fitted enclosure / backshell: UNKNOWN; path only</text>
+<line x1="13" y1="225" x2="406" y2="225" class="line"/>
+<text x="13" y="236" class="heading">Replacement sequence · all five states withheld</text>
+<rect x="13" y="242" width="75" height="25" class="state"/>
+<text x="16" y="249" class="heading">Release</text>
+<text x="16" y="257" class="small">Capture + tool absent</text>
+<text x="16" y="263" class="alert">HELD</text>
+<rect x="92" y="242" width="75" height="25" class="state"/>
+<text x="95" y="249" class="heading">Withdraw</text>
+<text x="95" y="257" class="small">Finished object absent</text>
+<text x="95" y="263" class="alert">HELD</text>
+<rect x="171" y="242" width="75" height="25" class="state"/>
+<text x="174" y="249" class="heading">Receive</text>
+<text x="174" y="257" class="small">First rest absent</text>
+<text x="174" y="263" class="alert">HELD</text>
+<rect x="250" y="242" width="75" height="25" class="state"/>
+<text x="253" y="249" class="heading">Replace</text>
+<text x="253" y="257" class="small">Reverse support absent</text>
+<text x="253" y="263" class="alert">HELD</text>
+<rect x="329" y="242" width="75" height="25" class="state"/>
+<text x="332" y="249" class="heading">Reinstate</text>
+<text x="332" y="257" class="small">Closure access absent</text>
+<text x="332" y="263" class="alert">HELD</text>
+<text x="13" y="276" class="small">Solid: retained source geometry. Dashed rust: proposed plane. Neither line nor empty space is a hardware/support proof.</text>
+<text x="13" y="282" class="tiny">Source-bound occupied result 2a1bcdf8b44188d11d86b0f55da7e14bcae0ac2793cb66e0ad1df73dd3672ea9</text>
+<text x="13" y="288" class="small">Ø14 mouth and ≤Ø12 whole-object screen are necessary bounds; no finished hardware selected.</text></svg>
