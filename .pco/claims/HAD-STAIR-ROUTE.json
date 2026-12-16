@@ -9,8 +9,8 @@
     "label": "Wick loft integration"
   },
   "claimedAt": "2026-12-16T01:59:20.652Z",
-  "heartbeatAt": "2026-12-16T01:59:20.652Z",
-  "expiresAt": "2026-12-16T03:59:20.652Z",
+  "heartbeatAt": "2026-12-16T02:01:34.819Z",
+  "expiresAt": "2026-12-16T04:01:34.819Z",
   "branch": "work/wick-loft-post-rainwater-recovery-20261216",
   "predecessor": {
     "leaseId": "bc2c6de6-7c5c-4f83-bc9a-20848ae14844",
@@ -33,5 +33,11 @@
       "next": "Recover preserved PR on a capable executor; join actual main81640753f283a129c8608e633ea4d64ca3373184 (#1821), reconcile shared source bindings and generated hashes preserving both changes, rerun proof/CI, fresh canonical preflight under new lease before guarded merge; finish local cleanup and restore local git http.sslVerify default.",
       "blocker": "Executor offline; exec-server websocket fails HTTP502. Current main advanced and is not incorporated. No merge/preflight/cleanup possible locally. Connector-only own-g11 handoff release; no CLI execution claimed. PR and branch retained; broad HAD-STAIR-ROUTE stays started."
     }
+  },
+  "pr": 1823,
+  "checkpoint": {
+    "evidence": "PR #1823 exact c22f0603 tree34fc7427; combined 81640753 and 87c700c2; 20 focused checks, 15 byte-exact Plant/RWT outputs, +5/+3/-1 SW200",
+    "next": "Existing Wick 15-minute watch owns exact protected validation; require fresh canonical preflight and expected-head merge, otherwise hand off safely.",
+    "blocker": "Fresh protected CI; no authentic complete loft route or bearing geometry admitted."
   }
 }
