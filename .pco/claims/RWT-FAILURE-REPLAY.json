@@ -9,8 +9,8 @@
     "label": "east-receiving-commander"
   },
   "claimedAt": "2026-12-15T22:07:49.970Z",
-  "heartbeatAt": "2026-12-16T00:57:06.331Z",
-  "expiresAt": "2026-12-16T01:42:06.331Z",
+  "heartbeatAt": "2026-12-16T01:23:34.240Z",
+  "expiresAt": "2026-12-16T02:08:34.240Z",
   "checkpoint": {
     "evidence": "PR #1821 final head89df1689603d16e3984e9d350c19ebe9abf8bdeb tree55b13567; independent exact-tree approval, pure7/7 and unchanged baseline plate/sweep",
     "next": "Verify final-head ordinary validation, wind/browser/drawing proofs and canonical preflight; merge and hand off physical geometry",
