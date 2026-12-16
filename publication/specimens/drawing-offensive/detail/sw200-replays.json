@@ -4,8 +4,8 @@
   "cases": [
     {
       "liftMm": 10,
-      "documentDigest": "7c5fa34ed171e1154d3edc1f53f8fe14c8c90cd44eb6e8da8a9cb0f01f013bf3",
-      "sourceFileSha256": "081e85e474ba1e41e3766c92ffe4cb7ff0660c1799f1b9bafe154214e2eaac78",
+      "documentDigest": "d9b73a970dab6f90ff9b5d21b2286caeec45eb093031e6543f153868e872138b",
+      "sourceFileSha256": "4063b3cbe20a2c5164fc2ea76aca0bc457b1a3058819fdf89a5b1e8df81024da",
       "assemblyInputDigest": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
       "state": "candidate-unqualified",
       "releaseReserveMm": 5,
@@ -143,8 +143,8 @@
     },
     {
       "liftMm": 12,
-      "documentDigest": "61de13b02614a5a06ebb110645b2a9a3a8737e9742696a292eb575745832a58f",
-      "sourceFileSha256": "081e85e474ba1e41e3766c92ffe4cb7ff0660c1799f1b9bafe154214e2eaac78",
+      "documentDigest": "c7066e1b51815789739a3194edc18b435fda916273ad4a6dda0a7e31c7430b4f",
+      "sourceFileSha256": "4063b3cbe20a2c5164fc2ea76aca0bc457b1a3058819fdf89a5b1e8df81024da",
       "assemblyInputDigest": "28199a00de5c269f4bdb534c54de0a01e4d536bce1351e913cb2a16bbc04993a",
       "state": "candidate-unqualified",
       "releaseReserveMm": 3,
@@ -282,8 +282,8 @@
     },
     {
       "liftMm": 16,
-      "documentDigest": "7b2247601c9e87e7dc50d0647fd9925501d4c810f7500814dccc1272d584db35",
-      "sourceFileSha256": "081e85e474ba1e41e3766c92ffe4cb7ff0660c1799f1b9bafe154214e2eaac78",
+      "documentDigest": "c0f18b3e50ddcc83317e41dffc4688f983b725044c254f5434eeeb1ae314d763",
+      "sourceFileSha256": "4063b3cbe20a2c5164fc2ea76aca0bc457b1a3058819fdf89a5b1e8df81024da",
       "assemblyInputDigest": "1273fdabcd93a17a88949ccb80263302f81c51815c3336411c87f84d3115f40d",
       "state": "geometry-rejected",
       "releaseReserveMm": -1,
