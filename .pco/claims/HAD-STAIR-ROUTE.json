@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-16T00:24:22.877Z",
-  "expiresAt": "2026-12-16T01:09:22.877Z",
+  "heartbeatAt": "2026-12-16T00:35:21.072Z",
+  "expiresAt": "2026-12-16T01:20:21.072Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "Final head3dd5d4ec93d6fa4af30ab4e478e0f6e98ce9864c treec452895bebb072f00915c66838f68c00e34840d2; independent review6362608679; all receipt generators pass without geometry changes; publication green; Validate49681536535 health/native/ground/finite executing; three companions executing",
-    "next": "Wait for exact-head required CI; recheck main and canonical preflight; guarded merge only if all green, then release and cleanup",
-    "blocker": "Full hosted health and specialist jobs pending; no installed loft route admitted"
+    "evidence": "Exact3dd5d4ec treec452895b unchanged; main eb7c1664 stable00:35Z; publication and PLT companion green; fullhealth and remaining specialist/browser/wind jobs active; review6362608679 and receipt closure complete; executor recovered cleanly",
+    "next": "Continue exact-head CI watch; fresh current-main/head/lease merge-check immediately before guarded merge when all required checks pass; release and cleanup",
+    "blocker": "Normal full suite pending. Retained roof/deck rejected; no finished stair or bearing adopted"
   }
 }
