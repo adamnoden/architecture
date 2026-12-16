@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 14,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7963ff05-4fa4-4f45-b0f2-1c3c68ed536b",
   "holder": {
     "kind": "chatgpt",
     "label": "wick-rwt-compiler-20261216"
   },
   "claimedAt": "2026-12-16T20:03:02.264Z",
-  "heartbeatAt": "2026-12-16T20:41:35.960Z",
-  "expiresAt": "2026-12-16T21:41:35.960Z",
+  "heartbeatAt": "2026-12-16T21:11:40.507Z",
+  "expiresAt": "2026-12-16T21:11:40.507Z",
   "branch": "work/wick-rwt-native-fault-regression-20261216",
   "predecessor": {
     "leaseId": "3cc3d744-62d1-4ec1-8a4f-b2e211a8e27b",
@@ -39,5 +39,7 @@
     "evidence": "Exact PR head 2f76f1939966: focused downstream/warning 3/3; four protected jobs passing at 20:40 UTC.",
     "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
     "blocker": "Physical RWT validation remains independently open."
-  }
+  },
+  "releasedAt": "2026-12-16T21:11:40.507Z",
+  "releaseReason": "handoff"
 }
