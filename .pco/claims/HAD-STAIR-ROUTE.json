@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-16T00:48:04.038Z",
-  "expiresAt": "2026-12-16T01:33:04.038Z",
+  "heartbeatAt": "2026-12-16T00:57:44.329Z",
+  "expiresAt": "2026-12-16T01:42:44.329Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "Joined87c700c2e9e35bfc164bcc0586f68d05983307ff tree324e591373bd52f5c4ce8cd24cc28b6c935336db on actualmain76e9d0fb (#1817);25owned and8Plant files byteexact; jointproof4outputsverify; all previoushead specialist/companions green; new exactCI49686515589 starting; independent joinreview6362934405",
-    "next": "Await fresh joint CI; fresh main/head/lease preflight then guarded merge only if all checks pass; release and cleanup",
-    "blocker": "Fresh joint fullhealth pending. Retained roof/deck rejected; no installed stair or bearing selected"
+    "evidence": "Head87c700c2 tree324e5913 on main76e9d0fb unchanged;25own and8Plant blobs exact; independent joinreview6362934405 and jointproof pass; joined Validate49686515589 pending behind cancelled predecessor finalaggregate; companions advancing, no source failure",
+    "next": "Maintain exacthead CI watch; after normal gates pass verify fresh main/head/lease in canonical preflight and guarded merge; release and cleanup",
+    "blocker": "Ordinary hosted queue pending. No finished route: retained roof/deck impossible and direct midlanding bearer independently deficient"
   }
 }
