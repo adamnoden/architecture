@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-16T01:34:41.134Z",
-  "expiresAt": "2026-12-16T02:19:41.134Z",
+  "heartbeatAt": "2026-12-16T01:46:21.897Z",
+  "expiresAt": "2026-12-16T02:31:21.897Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "Exact head 87c700c2 tree 324e5913 unchanged; all four specialist/publication jobs and all three companion workflows green; sole remaining full health 153055465648 executing repository suite; independent review 6362934405 and all source/receipt proofs complete",
-    "next": "Await full health and downstream validation/preflight; fresh main/head/lease merge-check, protected expected-head merge only if all green; release and cleanup",
-    "blocker": "Normal full health pending. Retained roof/deck rejected; no finished stair route adopted"
+    "evidence": "Head 87c700c2e9e35bfc164bcc0586f68d05983307ff unchanged; tree 324e591373bd52f5c4ce8cd24cc28b6c935336db; all companions and specialist jobs green; full health 153055465648 still repository suite; main 76e9d0fb stable at 01:43Z; review and all numerical/plate proofs complete",
+    "next": "Await health and downstream gates; fresh main/head/lease merge-check; protected expected-head merge only when all green; release and cleanup",
+    "blocker": "Normal full health pending. Retained roof/deck rejected, no installed loft route admitted"
   }
 }
