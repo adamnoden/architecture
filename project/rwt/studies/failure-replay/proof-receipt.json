@@ -1,7 +1,7 @@
 {
   "schema": "water-failure-proof-receipt/1",
   "baselineMain": "5c3633b0a45061d7a59423e16f4c57b0ec621a04",
-  "recordedAt": "2026-12-15T22:28:33.473Z",
+  "recordedAt": "2026-12-16T01:58:58.693Z",
   "sourceBlobs": {
     "compiler/reference-house/current-design/east-ground-receiving.ts": "a07298c9faba5c83ad520b37883294651a7075b7",
     "compiler/reference-house/current-design/engineering-document.ts": "135e7f96c56b22d08d9719b2b5810d4f721062a6",
@@ -10,12 +10,13 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "e92e2f1503a1845f40d14429cb36b5af87a7edf3",
-    "compiler/reference-house/current-design/east-ground-warning.ts": "de7e34f719d47f09fc683810dd97442dfa491d9a"
+    "project/ccr/studies/source-coverage.json": "2cd8f1e56a07837695682d6d28b88393d9a01f4e",
+    "compiler/reference-house/current-design/east-ground-warning.ts": "de7e34f719d47f09fc683810dd97442dfa491d9a",
+    "compiler/reference-house/current-design/stair-route.ts": "051d3d8a2ec141f095363606a9b3882f36570eff"
   },
   "cases": {
     "existing": {
-      "documentSha256": "8c383a99f00e7c58d5c76a07adb99f01f67eb4c375b3cd8832084e131abc412e",
+      "documentSha256": "334140dda1bbeb39add7a714c8ef00fc83beb85c4903838026f1fdc2f96a7aa7",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -25,7 +26,7 @@
       }
     },
     "higher-rims": {
-      "documentSha256": "7297244884a4082aff302b3e265cafa67de9969f11b86969d515ddbdbd5c4d5f",
+      "documentSha256": "db73b2cf4a2b5e0b5157014e54cb048723b62d529e1e80a66004257d8e25220d",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -35,7 +36,7 @@
       }
     },
     "low-rims": {
-      "documentSha256": "c0ebada597deb80fac0daa042075ef6263641671cc9f9f7ab1774a04ecd91ab7",
+      "documentSha256": "083b196ff1a492a338e70720306818f248200a4bcb43ff7b2a3dc384ba78cbaf",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",
@@ -64,7 +65,7 @@
   "previousReceiptRecordedAt": "2026-12-13T10:53:16.216Z",
   "replayHead": "7a9f3fd83ada16df6846034209f420fc07f40af3",
   "replayTree": "ff49f45c9daf298b7fdbdbce9db1e096db8cf16d",
-  "replaySource": "Three ordinary saved-document replays after reviewed implementation-binding-only refresh. Prior execution retained in Git history.",
+  "replaySource": "Three ordinary saved-document CLI replays on the joined stair and east-warning bindings. Result JSON and both SVGs were byte-identical per case. Historic code-execution baseline and prior receipts are retained.",
   "replayCodeBaselineHead": "7a9f3fd83ada16df6846034209f420fc07f40af3",
-  "replayWorkspaceState": "Reviewed metadata refresh atop code baseline; current sourceBlobs and documentSha256 values pin the replayed bytes. No design, stage or method changes."
+  "replayWorkspaceState": "Uncommitted two-parent join of accepted 81640753f283a129c8608e633ea4d64ca3373184 and reviewed 87c700c2e9e35bfc164bcc0586f68d05983307ff; sourceBlobs and documentSha256 pin the replayed inputs. Original replayHead and replayTree above name the historic east-only code baseline. No change to design, stages or warning method; fresh exact-head CI required."
 }
