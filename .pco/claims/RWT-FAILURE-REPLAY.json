@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 13,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3cc3d744-62d1-4ec1-8a4f-b2e211a8e27b",
   "holder": {
     "kind": "chatgpt",
     "label": "east-receiving-commander"
   },
   "claimedAt": "2026-12-15T22:07:49.970Z",
-  "heartbeatAt": "2026-12-16T01:23:34.240Z",
-  "expiresAt": "2026-12-16T02:08:34.240Z",
+  "heartbeatAt": "2026-12-16T01:50:59.228Z",
+  "expiresAt": "2026-12-16T01:50:59.228Z",
   "checkpoint": {
     "evidence": "PR #1821 final head89df1689603d16e3984e9d350c19ebe9abf8bdeb tree55b13567; independent exact-tree approval, pure7/7 and unchanged baseline plate/sweep",
     "next": "Verify final-head ordinary validation, wind/browser/drawing proofs and canonical preflight; merge and hand off physical geometry",
@@ -37,5 +37,7 @@
       "next": "Verify full health and canonical publication preflight on the exact current ancestry before merge and lease release."
     }
   },
-  "pr": 1821
+  "pr": 1821,
+  "releasedAt": "2026-12-16T01:50:59.228Z",
+  "releaseReason": "handoff"
 }
