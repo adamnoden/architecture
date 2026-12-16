@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 100,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "9fec307f-8159-41ad-afa4-c40d781c76b2",
   "holder": {
     "kind": "chatgpt",
     "label": "plant-support-transfer-20261215"
   },
   "claimedAt": "2026-12-15T22:08:36.332Z",
-  "heartbeatAt": "2026-12-16T00:38:36.964Z",
-  "expiresAt": "2026-12-16T01:23:36.964Z",
+  "heartbeatAt": "2026-12-16T00:39:09.216Z",
+  "expiresAt": "2026-12-16T00:39:09.216Z",
   "branch": "work/plant-support-datum-20261215",
   "predecessor": {
     "leaseId": "44544756-0990-4cd4-97c6-03e087cec681",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "MERGED PR1817 as76e9d0fb53aa07bf88ea44b0e526fad1c4bba54a; exact-head96a978b69954975275fc342f842cab6fb21d7851 all7 Validate49665701408 jobs PASS. Fresh canonical preflight00:37:44Z passed. All8 Plant files verified identical on main; remote head auto deletion checked. Request PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0 remains unsent. Package rejected;5/5 phase records unbound; geometry26/35/40 unchanged.",
     "next": "Bounded rejection and supplier-ready request complete. Keep broader HAD node OPEN. Only resume physical admission with exact factory article, usable volume/duty, B-to-port dimensions, qualified captive base/dock/receiver contacts and capture, full retained profile, actual CG/reactions and floor/threshold support. No external contact or procurement authorised by this packet."
-  }
+  },
+  "releasedAt": "2026-12-16T00:39:09.216Z",
+  "releaseReason": "handoff"
 }
