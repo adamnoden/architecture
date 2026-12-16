@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-16T01:16:56.330Z",
-  "expiresAt": "2026-12-16T02:01:56.330Z",
+  "heartbeatAt": "2026-12-16T01:25:54.853Z",
+  "expiresAt": "2026-12-16T02:10:54.853Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "Head 87c700c2, tree 324e5913 unchanged; independent join review 6362934405; publication and PLT green; full health 153055465648 in repository suite; native, ground, finite, browser and wind proofs active without failure; second executor restart recovered clean source and live claim",
-    "next": "Await all required exact-head CI; fresh main/head/lease canonical preflight, protected expected-head merge if green, then release and cleanup",
-    "blocker": "Normal full suite pending. Retained roof/deck rejected; no installed stair or bearing admitted"
+    "evidence": "Head 87c700c2 tree 324e5913 unchanged; independent join review 6362934405; publication, native, finite, wind and PLT green; Ground and full health active; ADE main proof in final live-server exercise; no source failure",
+    "next": "Wait for Ground, ADE and health plus downstream gates; verify fresh main/head/lease preflight; protected expected-head merge when all green, then release and cleanup",
+    "blocker": "Normal required CI pending. Retained roof/deck rejected; no installed loft route admitted"
   }
 }
