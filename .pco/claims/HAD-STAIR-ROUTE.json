@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-16T00:13:54.265Z",
-  "expiresAt": "2026-12-16T00:58:54.265Z",
+  "heartbeatAt": "2026-12-16T00:24:22.877Z",
+  "expiresAt": "2026-12-16T01:09:22.877Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "Head6a0fe29c treea100ec80; sole health failure fixed by two Study plate identity hashes; removal2/2 and PDF bytecheck pass; review6362581860; two additional SW200 source byte receipts being refreshed without geometry changes",
-    "next": "Complete SW200 source identity audit and successor; validate fresh exact-head CI, canonical merge preflight, guarded merge then release",
-    "blocker": "Required full CI not yet green on successor. No installed stair route; retained roof and deck rejected"
+    "evidence": "Final head3dd5d4ec93d6fa4af30ab4e478e0f6e98ce9864c treec452895bebb072f00915c66838f68c00e34840d2; independent review6362608679; all receipt generators pass without geometry changes; publication green; Validate49681536535 health/native/ground/finite executing; three companions executing",
+    "next": "Wait for exact-head required CI; recheck main and canonical preflight; guarded merge only if all green, then release and cleanup",
+    "blocker": "Full hosted health and specialist jobs pending; no installed loft route admitted"
   }
 }
