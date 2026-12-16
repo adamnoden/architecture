@@ -9,8 +9,8 @@
     "label": "Wick Study lighting integration"
   },
   "claimedAt": "2026-12-16T00:57:24.353Z",
-  "heartbeatAt": "2026-12-16T00:58:27.568Z",
-  "expiresAt": "2026-12-16T02:58:27.568Z",
+  "heartbeatAt": "2026-12-16T01:56:50.315Z",
+  "expiresAt": "2026-12-16T03:56:50.315Z",
   "branch": "work/wick-study-lighting-occupied-recovery-20261216",
   "predecessor": {
     "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
@@ -36,8 +36,8 @@
   },
   "pr": 1822,
   "checkpoint": {
-    "evidence": "PR #1822 exact 2e1c5be7 tree a3ef3ce4; 8 prior blobs on 76e9d0fb; section regeneration and 5 focused passes",
-    "next": "Wick 15-minute integration watch owns exact pending PR CI; on protected green, fresh main/head/lease preflight and expected-head merge; otherwise rejoin moved main or hand off without a merge",
-    "blocker": "Fresh exact-head CI and fitted socket geometry are independent; no design admission."
+    "evidence": "PR #1822 head193f30e6 tree24027f71 with 81640753 ancestor; 8 exact prior blobs, section and 5 focused pass",
+    "next": "Existing Wick 15-min monitor checks fresh exact protected CI; fresh main/head/lease preflight and expected-head merge only once green; hand off if unable to stay covered",
+    "blocker": "Exact protected CI; no hardware or supported replacement established"
   }
 }
