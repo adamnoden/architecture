@@ -9,8 +9,8 @@
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-16T00:35:21.072Z",
-  "expiresAt": "2026-12-16T01:20:21.072Z",
+  "heartbeatAt": "2026-12-16T00:48:04.038Z",
+  "expiresAt": "2026-12-16T01:33:04.038Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,8 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "Exact3dd5d4ec treec452895b unchanged; main eb7c1664 stable00:35Z; publication and PLT companion green; fullhealth and remaining specialist/browser/wind jobs active; review6362608679 and receipt closure complete; executor recovered cleanly",
-    "next": "Continue exact-head CI watch; fresh current-main/head/lease merge-check immediately before guarded merge when all required checks pass; release and cleanup",
-    "blocker": "Normal full suite pending. Retained roof/deck rejected; no finished stair or bearing adopted"
+    "evidence": "Joined87c700c2e9e35bfc164bcc0586f68d05983307ff tree324e591373bd52f5c4ce8cd24cc28b6c935336db on actualmain76e9d0fb (#1817);25owned and8Plant files byteexact; jointproof4outputsverify; all previoushead specialist/companions green; new exactCI49686515589 starting; independent joinreview6362934405",
+    "next": "Await fresh joint CI; fresh main/head/lease preflight then guarded merge only if all checks pass; release and cleanup",
+    "blocker": "Fresh joint fullhealth pending. Retained roof/deck rejected; no installed stair or bearing selected"
   }
 }
