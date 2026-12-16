@@ -9,8 +9,8 @@
     "label": "wick-rwt-compiler-20261216"
   },
   "claimedAt": "2026-12-16T20:03:02.264Z",
-  "heartbeatAt": "2026-12-16T20:03:02.264Z",
-  "expiresAt": "2026-12-16T21:03:02.264Z",
+  "heartbeatAt": "2026-12-16T20:03:57.611Z",
+  "expiresAt": "2026-12-16T21:03:57.611Z",
   "branch": "work/wick-rwt-native-fault-regression-20261216",
   "predecessor": {
     "leaseId": "3cc3d744-62d1-4ec1-8a4f-b2e211a8e27b",
@@ -33,5 +33,10 @@
       "next": "Verify final-head ordinary validation, wind/browser/drawing proofs and canonical preflight; merge and hand off physical geometry",
       "blocker": "Final-head CI running; no engine/design/admission change from finite-mouth presentation correction"
     }
+  },
+  "pr": 1824,
+  "checkpoint": {
+    "evidence": "PR #1824 exact 2f76f1939966d964374e418c744df5ac4c810e85; focused Node test 1/1 and diff check passed; test only",
+    "next": "Verify protected exact-head CI and canonical preflight; ordinary guarded merge only when green; leave programme node open"
   }
 }
