@@ -1,43 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 34,
-  "state": "released",
-  "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
+  "generation": 35,
+  "state": "claimed",
+  "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
   "holder": {
     "kind": "chatgpt",
-    "label": "Giga Study physical bay commander"
+    "label": "Wick Study lighting integration"
   },
-  "claimedAt": "2026-12-15T22:10:04.103Z",
-  "heartbeatAt": "2026-12-15T22:18:40.313Z",
-  "expiresAt": "2026-12-15T22:18:40.313Z",
-  "checkpoint": {
-    "evidence": "PR #1819 head41a777a6a2d56648ed6a5a3aa29eeb77852ad2d2 treee7ab40a5; new5/5 existing11/11, independent held-scope review; protected49661220934 pending",
-    "next": "Observe protected validation, reacquire/verify ownership and normal fresh preflight before integration; physical development waits fitted socket projection",
-    "blocker": "No fitted socket projection, actual tooling, two-end interfaces or supported sequence; no replacement admission"
-  },
-  "branch": "work/giga-study-physical-bay-20261215",
+  "claimedAt": "2026-12-16T00:57:24.353Z",
+  "heartbeatAt": "2026-12-16T00:57:24.353Z",
+  "expiresAt": "2026-12-16T02:57:24.353Z",
+  "branch": "work/wick-study-lighting-occupied-recovery-20261216",
   "predecessor": {
-    "leaseId": "1401a9be-6d8a-4276-bf11-5bc09f28a630",
-    "generation": 33,
-    "branch": "work/wick-study-y3000-release-20261215",
-    "pr": 1807,
+    "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
+    "generation": 34,
+    "branch": "work/giga-study-physical-bay-20261215",
+    "pr": 1819,
     "checkpoint": {
-      "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks; post-merge Pages and reconcile not indexed.",
-      "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
+      "evidence": "PR #1819 head41a777a6a2d56648ed6a5a3aa29eeb77852ad2d2 treee7ab40a5; new5/5 existing11/11, independent held-scope review; protected49661220934 pending",
+      "next": "Observe protected validation, reacquire/verify ownership and normal fresh preflight before integration; physical development waits fitted socket projection",
+      "blocker": "No fitted socket projection, actual tooling, two-end interfaces or supported sequence; no replacement admission"
     }
   },
   "recoverySource": {
-    "leaseId": "1401a9be-6d8a-4276-bf11-5bc09f28a630",
-    "generation": 33,
-    "branch": "work/wick-study-y3000-release-20261215",
-    "pr": 1807,
+    "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
+    "generation": 34,
+    "branch": "work/giga-study-physical-bay-20261215",
+    "pr": 1819,
     "checkpoint": {
-      "evidence": "Evidence-only #1807 merged at 23e2d9eb after exact green protected checks; post-merge Pages and reconcile not indexed.",
-      "next": "Verify ordinary reconciliation and release the evidence branch; no design adoption."
+      "evidence": "PR #1819 head41a777a6a2d56648ed6a5a3aa29eeb77852ad2d2 treee7ab40a5; new5/5 existing11/11, independent held-scope review; protected49661220934 pending",
+      "next": "Observe protected validation, reacquire/verify ownership and normal fresh preflight before integration; physical development waits fitted socket projection",
+      "blocker": "No fitted socket projection, actual tooling, two-end interfaces or supported sequence; no replacement admission"
     }
-  },
-  "pr": 1819,
-  "releasedAt": "2026-12-15T22:18:40.313Z",
-  "releaseReason": "handoff"
+  }
 }
