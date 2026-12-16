@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 11,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "bc2c6de6-7c5c-4f83-bc9a-20848ae14844",
   "holder": {
     "kind": "chatgpt",
     "label": "loft-smallest-change-20261215"
   },
   "claimedAt": "2026-12-15T22:06:03.333Z",
-  "heartbeatAt": "2026-12-16T01:46:21.897Z",
-  "expiresAt": "2026-12-16T02:31:21.897Z",
+  "heartbeatAt": "2026-12-16T01:51:45.000Z",
+  "expiresAt": "2026-12-16T01:51:45.000Z",
   "branch": "work/loft-smallest-change-20261215",
   "predecessor": {
     "leaseId": "e1ef9242-2eb9-49d2-ac8d-ee97af068b7c",
@@ -36,8 +36,10 @@
   },
   "pr": 1818,
   "checkpoint": {
-    "evidence": "Head 87c700c2e9e35bfc164bcc0586f68d05983307ff unchanged; tree 324e591373bd52f5c4ce8cd24cc28b6c935336db; all companions and specialist jobs green; full health 153055465648 still repository suite; main 76e9d0fb stable at 01:43Z; review and all numerical/plate proofs complete",
-    "next": "Await health and downstream gates; fresh main/head/lease merge-check; protected expected-head merge only when all green; release and cleanup",
-    "blocker": "Normal full health pending. Retained roof/deck rejected, no installed loft route admitted"
-  }
+    "evidence": "PR #1818 head 87c700c2e9e35bfc164bcc0586f68d05983307ff tree 324e591373bd52f5c4ce8cd24cc28b6c935336db; all companions and four specialist/publication jobs green; health still running; independent review 6362934405. Retained roof/deck rejected; roof-only 455.986 to 2000.986 at +1545, +1544 rejects1999.986; direct bearer short369 before depth.",
+    "next": "Recover preserved PR on a capable executor; join actual main81640753f283a129c8608e633ea4d64ca3373184 (#1821), reconcile shared source bindings and generated hashes preserving both changes, rerun proof/CI, fresh canonical preflight under new lease before guarded merge; finish local cleanup and restore local git http.sslVerify default.",
+    "blocker": "Executor offline; exec-server websocket fails HTTP502. Current main advanced and is not incorporated. No merge/preflight/cleanup possible locally. Connector-only own-g11 handoff release; no CLI execution claimed. PR and branch retained; broad HAD-STAIR-ROUTE stays started."
+  },
+  "releasedAt": "2026-12-16T01:51:45.000Z",
+  "releaseReason": "handoff"
 }
