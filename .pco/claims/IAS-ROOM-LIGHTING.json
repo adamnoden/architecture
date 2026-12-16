@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 35,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Study lighting integration"
   },
   "claimedAt": "2026-12-16T00:57:24.353Z",
-  "heartbeatAt": "2026-12-16T02:57:30.904Z",
-  "expiresAt": "2026-12-16T04:57:30.904Z",
+  "heartbeatAt": "2026-12-16T03:56:44.558Z",
+  "expiresAt": "2026-12-16T03:56:44.558Z",
   "branch": "work/wick-study-lighting-occupied-recovery-20261216",
   "predecessor": {
     "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
@@ -38,5 +38,7 @@
   "checkpoint": {
     "evidence": "Head cea48deaff88b013e888a8f380d1fca10f4024f4 joins current main d4868f05408f5553b2e995844815c0ae5bf4c3c6; all eight Study paths retained, five focused tests and occupied section reproduction pass. No replacement operation is established.",
     "next": "15-minute staffing watch checks exact ordinary protected runs and main ancestry, then canonical preflight and expected-head merge if green. Physical handoff still requires fitted socket projection and complete supported operation."
-  }
+  },
+  "releasedAt": "2026-12-16T03:56:44.558Z",
+  "releaseReason": "handoff"
 }
