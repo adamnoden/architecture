@@ -1,0 +1,7 @@
+{
+  "schema": "ias-study-lighting-occupied-bay/1",
+  "units": "mm",
+  "id": "IAS/STUDY/lighting-sleeve-short-segment",
+  "proposedReleaseYMm": 3000,
+  "fittedSocketRoomwardProjectionMm": null
+}

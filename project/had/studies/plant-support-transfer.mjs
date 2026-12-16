@@ -51,6 +51,51 @@ function assertStudy(study) {
       throw new TypeError('Expected five positive phases forming one contiguous stroke')
     }
   }
+  if (study.transfer.capture !== undefined && (!Array.isArray(study.transfer.capture) ||
+      study.transfer.capture.some(item => !named(item?.id) || !supportIds.includes(item.support) || item.evidence !== 'synthetic' ||
+        !interval(item.guaranteedStrokeMm)) ||
+      new Set(study.transfer.capture.map(item => item.id)).size !== study.transfer.capture.length)) {
+    throw new TypeError('Expected distinct synthetic capture states with guaranteed whole-stroke intervals')
+  }
+  const datum = study.transfer.datum
+  if (datum !== undefined && (datum?.name !== 'occupied-ground-FFL' ||
+      ![datum.lowestBearingZMm, datum.lowestRetainedFromBearingMm, datum.reliefOutletFromBearingMm, datum.highestRetainedFromBearingMm].every(Number.isFinite) ||
+      datum.reliefOutletFromBearingMm < 0 || datum.highestRetainedFromBearingMm < datum.reliefOutletFromBearingMm ||
+      datum.highestRetainedFromBearingMm < datum.lowestRetainedFromBearingMm ||
+      !vector(datum.verticalStrokeMm, 2) || datum.verticalStrokeMm[0] > datum.verticalStrokeMm[1])) {
+    throw new TypeError('Expected finite common-datum bearing, relief, highest retained point and vertical stroke bounds')
+  }
+}
+
+function compareCaptureAndDatum(transfer, profile, occupiedInterface, report) {
+  const capture = phaseIds.map(phase => {
+    const stroke = transfer.phases[phase]
+    const supports = phaseSupports[phase].map(support => {
+      const guaranteed = (transfer.capture ?? []).filter(item => item.support === support &&
+        item.guaranteedStrokeMm[0] <= stroke[0] && item.guaranteedStrokeMm[1] >= stroke[1])
+      if (!guaranteed.length) report(phase, 'missing-positive-capture',
+        `No ${support} captive restraint is declared through the whole stroke ${stroke.join('–')} mm`)
+      return { support, captureIds: guaranteed.map(item => item.id) }
+    })
+    return { phase, supports, evidence: 'synthetic', physicallyQualified: false }
+  })
+  const datum = transfer.datum
+  if (!datum || !occupiedInterface) {
+    report('installed', 'missing-common-datum-input',
+      'Bind the factory lowest bearing, relief outlet and highest retained point to the occupied source interface before screening the vertical stroke')
+    return { capture, datum: null }
+  }
+  const reliefOutletZMm = datum.lowestBearingZMm + datum.reliefOutletFromBearingMm
+  const reliefMismatchMm = reliefOutletZMm - occupiedInterface.reliefOutletZMm
+  const lowestRetainedZMm = datum.lowestBearingZMm + datum.verticalStrokeMm[0] + datum.lowestRetainedFromBearingMm
+  const highestRetainedZMm = datum.lowestBearingZMm + datum.verticalStrokeMm[1] + datum.highestRetainedFromBearingMm
+  const headReserveMm = profile.heightMm - highestRetainedZMm - transfer.settingEachMm
+  if (Math.abs(reliefMismatchMm) > 1e-6) report('installed', 'relief-datum-mismatch',
+    `The factory relief outlet differs from the bound occupied interface by ${reliefMismatchMm} mm; re-author the service interface rather than inherit its fit`)
+  if (lowestRetainedZMm < 0 || headReserveMm < 0) report('moving', 'datum-exceeds-cargo-profile',
+    `The complete retained assembly needs lower bound >=0 and nonnegative height reserve: lower ${lowestRetainedZMm} mm, head ${headReserveMm} mm`)
+  return { capture, datum: { reliefOutletZMm, reliefMismatchMm, lowestRetainedZMm, highestRetainedZMm, headReserveMm,
+    evidence: 'synthetic', physicallyQualified: false } }
 }
 
 function contactExtent([x, y, width, depth], setting) {
@@ -199,8 +244,12 @@ function destinationAtRest(review, load, guardedRest, report) {
 // cover the vessel, retained parts and residual at its seats and the resulting loaded assemblies at the floor.
 // The hardware boxes bound containment through the stroke and route, without modelling dock-part clashes.
 // This is a geometric screen. Compliance, reactions, capacity and dynamic stability require actual evidence.
-export function comparePlantSupportTransfer(review, study, guardedRest) {
+export function comparePlantSupportTransfer(review, study, guardedRest, occupiedInterface) {
   assertStudy(study)
+  if (occupiedInterface !== undefined && (occupiedInterface?.datum !== review?.datum ||
+      occupiedInterface?.datum !== 'occupied-ground-FFL' || !Number.isFinite(occupiedInterface.reliefOutletZMm))) {
+    throw new TypeError('Expected the source-owned occupied-FFL relief outlet datum')
+  }
   const { load, ...sourceGeometry } = readSourceGeometry(review)
   const diagnostics = []
   const report = (stage, code, detail) => diagnostics.push({ stage, code, detail })
@@ -227,8 +276,9 @@ export function comparePlantSupportTransfer(review, study, guardedRest) {
     return { id, strokeMm, supports: phaseSupports[id].map(support => compareSupports(id, strokeMm, support, transfer, report)) }
   })
   const hardware = compareHardware(transfer.movingHardware, load.profile, transfer.settingEachMm, report)
+  const interfaceScreen = compareCaptureAndDatum(transfer, load.profile, occupiedInterface, report)
   return { ...basis, status: diagnostics.length ? 'rejected-synthetic-transfer' : 'synthetic-necessary-screens-only',
-    phases, hardware }
+    phases, hardware, ...interfaceScreen }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
@@ -237,13 +287,17 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const { readGeorgianDesignSnapshot } = await import('../../../compiler/reference-house/current-design/georgian-source.ts')
   const { readCurrentDesignResolution } = await import('../../../compiler/reference-house/current-design/resolve.ts')
   const { readInletSourceEnvelopeCase } = await import('../../../compiler/reference-house/current-design/inlet-source-envelope.ts')
+  const { readBoundOccupiedServices } = await import('../../../compiler/reference-house/current-design/occupied-services.ts')
   const { compareGuardedRest, readGuardedRestStudy } = await import('./plant-guarded-rest.mjs')
   const base = await readEngineeringDocument(readGeorgianDesignSnapshot())
-  const inlet = readInletSourceEnvelopeCase(readCurrentDesignResolution()).sourceEnvelope
+  const resolution = readCurrentDesignResolution()
+  const inlet = readInletSourceEnvelopeCase(resolution).sourceEnvelope
+  const services = readBoundOccupiedServices(resolution).house.model.architecturalServices
   const document = { ...base, stages: { roofPitch: base.stages.roofPitch,
     inletSourceEnvelope: { ...inlet.settings, splitPlantRoom: inlet.splitPlantRoom } } }
   const result = await compileEngineeringDocument(document)
   const review = result.engineering.plantExchangeReview
   const destination = compareGuardedRest(review, readGuardedRestStudy())
-  console.log(JSON.stringify(comparePlantSupportTransfer(review, readPlantSupportTransferStudy(), destination), null, 2))
+  console.log(JSON.stringify(comparePlantSupportTransfer(review, readPlantSupportTransferStudy(), destination,
+    { datum: review.datum, reliefOutletZMm: services.plant.independentSafety.directTopTP[2] }), null, 2))
 }

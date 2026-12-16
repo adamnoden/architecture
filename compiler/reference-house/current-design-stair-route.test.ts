@@ -194,3 +194,50 @@ test('ordinary engineering-document compile and CLI replay source-bound candidat
   const stale=structuredClone(d) as any;stale.stages.stairRoute.case.source.references[Object.keys(v.source.references)[0]]='0'.repeat(40)
   await assert.rejects(compileEngineeringDocument(stale),/source reference/)
 })
+
+
+test('global roof/deck impossibility survives every stair position and distinguishes an envelope from a route', async () => {
+  const { original } = await fixture(), result = compileStairRoute(original)
+  const bound = result.loft.roofDeckBound
+  assert.equal(bound.state, 'impossible-even-without-roof-depth')
+  assert.ok(Math.abs(bound.maximumWeatherHeadroomMm - 1078.903774) < 0.00001)
+  assert.ok(Math.abs(bound.maximumRepresentedHeadroomMm - 778.903774) < 0.00001)
+  assert.ok(Math.abs(bound.representedDeficitMm - 1221.096226) < 0.00001)
+  assert.equal(bound.routeEstablished, false)
+  assert.equal(bound.source.id, original.source.id)
+  const relocated = { ...original, stair: { ...original.stair,
+    originXYMm: [original.stair.originXYMm[0] + 100, original.stair.originXYMm[1]] as const } }
+  assert.deepEqual(compileStairRoute(relocated).loft.roofDeckBound, bound)
+  const enough = structuredClone(original)
+  enough.roof.eaves += bound.representedDeficitMm + 10
+  const envelope = compileStairRoute(enough)
+  assert.equal(envelope.loft.roofDeckBound.state, 'not-excluded')
+  assert.equal(envelope.loft.roofDeckBound.routeEstablished, false)
+  assert.equal(envelope.loft.fullRoute, 'unsupported-no-authored-loft-stair')
+  enough.roof.eaves -= 11
+  assert.equal(compileStairRoute(enough).loft.roofDeckBound.state, 'impossible-with-declared-depth')
+})
+
+test('continuous south loft comparison rejects a one mm roof edit without changing its lower stair control', async () => {
+  const { original } = await fixture(), lower = preferred(original)
+  const option = loft(lower, 1545).loftOption!, s = option.stair
+  const upperX = s.originXYMm[0] + s.flightWidthMm + s.wellGapMm
+  const routeX = upperX + (s.flightWidthMm - lower.occupation.stairRailProjectionMm) / 2
+  const candidate: StairRouteGeometry = { ...lower, loftOption: { ...option, routePointsXYMm: [
+    [routeX, s.originXYMm[1] - option.routeBodyWidthMm / 2], [routeX, 2150],
+  ] } }
+  const pass = compileStairRoute(candidate)
+  assert.equal(pass.loftOption!.screen, true)
+  assert.ok(Math.abs(pass.loftOption!.minimumWholeRouteHeadroomMm - 2000.9857203) < 0.00001)
+  const witness = pass.loftOption!.controllingRoofWitness
+  assert.deepEqual(witness.xyMm, [2817.5, 4032.5])
+  const adverse = { ...candidate, loftOption: { ...candidate.loftOption!, eavesRiseMm: 1544 } }
+  const reject = compileStairRoute(adverse)
+  assert.equal(reject.loftOption!.screen, false)
+  assert.ok(Math.abs(reject.loftOption!.minimumWholeRouteHeadroomMm - 1999.9857203) < 0.00001)
+  assert.deepEqual(reject.headroom, pass.headroom)
+  assert.deepEqual(pass.headroom, compileStairRoute(lower).headroom)
+  assert.notEqual(reject.revisionDigest, pass.revisionDigest)
+  assert.equal(pass.evidence.structuralAcceptance, false)
+  assert.equal(pass.loft.fullRoute, 'unsupported-no-authored-loft-stair')
+})
