@@ -8,6 +8,8 @@ import { comparePlantSupportTransfer, readPlantSupportTransferStudy } from './pl
 const review = JSON.parse(readFileSync(new URL('./plant-exchange-operation/existing.review.json', import.meta.url), 'utf8'))
 const guardedRest = compareGuardedRest(review, readGuardedRestStudy())
 const caseSchema = 'had-plant-support-transfer-case/1'
+// Deliberate synthetic interface fixture: it is not factory evidence.
+const occupiedInterface = { datum: 'occupied-ground-FFL', reliefOutletZMm: 1730 }
 
 function feet(name, from, to) {
   return [[-120, -80], [-120, 60], [100, -80], [100, 60]].map(([x, y], index) => ({
@@ -24,6 +26,12 @@ function synthetic() {
     schema: caseSchema,
     transfer: {
       kind: 'synthetic-comparison',
+      capture: [
+        { id: 'installed-base-lock', support: 'installed', evidence: 'synthetic', guaranteedStrokeMm: [0, 3] },
+        { id: 'receiver-base-lock', support: 'receiver', evidence: 'synthetic', guaranteedStrokeMm: [1, 5] },
+      ],
+      datum: { name: 'occupied-ground-FFL', lowestBearingZMm: 0, lowestRetainedFromBearingMm: 0, reliefOutletFromBearingMm: 1730,
+        highestRetainedFromBearingMm: 1829, verticalStrokeMm: [0, 0] },
       settingEachMm: 1,
       cgBoxMm: [-20, -20, 20, 20],
       contacts: {
@@ -43,8 +51,62 @@ function synthetic() {
 }
 
 function replay(input = synthetic(), source = review, rest = guardedRest) {
-  return comparePlantSupportTransfer(source, input, rest)
+  return comparePlantSupportTransfer(source, input, rest, occupiedInterface)
 }
+
+test('positive capture must cover each whole phase before and after support release', () => {
+  const missing = synthetic()
+  delete missing.transfer.capture
+  expectDiagnostic(replay(missing), 'overlap', 'missing-positive-capture')
+  const absent = synthetic()
+  absent.transfer.capture = []
+  expectDiagnostic(replay(absent), 'clear', 'missing-positive-capture')
+  const gap = synthetic()
+  gap.transfer.capture[0].guaranteedStrokeMm = [0, 2.9]
+  expectDiagnostic(replay(gap), 'moving', 'missing-positive-capture')
+  const wrongSupport = synthetic()
+  wrongSupport.transfer.capture = [
+    { id: 'fixed-dock-only', support: 'installed', evidence: 'synthetic', guaranteedStrokeMm: [0, 5] },
+  ]
+  expectDiagnostic(replay(wrongSupport), 'overlap', 'missing-positive-capture')
+  expectDiagnostic(replay(wrongSupport), 'clear', 'missing-positive-capture')
+})
+
+test('a factory bearing or relief datum change cannot inherit the occupied port fit', () => {
+  const moved = synthetic()
+  moved.transfer.datum.lowestBearingZMm += 1
+  expectDiagnostic(replay(moved), 'installed', 'relief-datum-mismatch')
+  const changedRelief = synthetic()
+  changedRelief.transfer.datum.reliefOutletFromBearingMm += 1
+  expectDiagnostic(replay(changedRelief), 'installed', 'relief-datum-mismatch')
+  const missing = synthetic()
+  delete missing.transfer.datum
+  expectDiagnostic(replay(missing), 'installed', 'missing-common-datum-input')
+  expectDiagnostic(comparePlantSupportTransfer(review, synthetic(), guardedRest), 'installed', 'missing-common-datum-input')
+  assert.throws(() => comparePlantSupportTransfer(review, synthetic(), guardedRest,
+    { datum: 'different-FFL', reliefOutletZMm: 1730 }), /source-owned occupied-FFL/)
+})
+
+test('all underbuild, retained hardware and vertical stroke consume the complete gauge', () => {
+  const exact = replay()
+  assert.equal(exact.datum.headReserveMm, 0)
+  assert.equal(exact.datum.physicallyQualified, false)
+  assert.ok(exact.capture.every(state => state.physicallyQualified === false))
+  const cap = synthetic()
+  cap.transfer.datum.highestRetainedFromBearingMm += 1
+  expectDiagnostic(replay(cap), 'moving', 'datum-exceeds-cargo-profile')
+  const stroke = synthetic()
+  stroke.transfer.datum.verticalStrokeMm = [0, 1]
+  expectDiagnostic(replay(stroke), 'moving', 'datum-exceeds-cargo-profile')
+  const lowered = synthetic()
+  lowered.transfer.datum.verticalStrokeMm = [-1, 0]
+  expectDiagnostic(replay(lowered), 'moving', 'datum-exceeds-cargo-profile')
+  const carrierBelowBearing = synthetic()
+  carrierBelowBearing.transfer.datum.lowestRetainedFromBearingMm = -1
+  const below = replay(carrierBelowBearing)
+  expectDiagnostic(below, 'moving', 'datum-exceeds-cargo-profile')
+  assert.equal(below.datum.lowestRetainedZMm, -1)
+})
 
 function expectDiagnostic(result, stage, code) {
   assert.equal(result.status, 'rejected-synthetic-transfer')
