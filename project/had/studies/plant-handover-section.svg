@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120"><title>Plant vessel: the missing handover</title><desc>One occupied section and five required support and capture states. All five actual states are unbound; no transfer is qualified.</desc><style>text{font-family:Arial,sans-serif;fill:#173b39}.title{font-size:34px;font-weight:700}.head{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:15px}.tiny{font-size:13px}.alert{font-size:18px;fill:#a3442d;font-weight:700}.box{fill:white;stroke:#c4ccc3;stroke-width:1.5}.bodyfill{fill:#d3dfd7;stroke:#294c43;stroke-width:2}.unknown{fill:none;stroke:#aa4c32;stroke-width:2;stroke-dasharray:5 5}.gauge{fill:none;stroke:#50857a;stroke-width:1.5;stroke-dasharray:7 5}.thin{stroke:#71837a;stroke-width:1.2}.datum{stroke:#87948c;stroke-width:1;stroke-dasharray:3 5}.required{stroke:#aa4c32;stroke-width:2;stroke-dasharray:5 5;fill:none}.muted{font-size:16px;fill:#64766e}</style><rect width="1600" height="1120" fill="#faf8f1"/>
+<text x="42" y="53" class="title" text-anchor="start">Plant vessel · the missing handover</text>
+<text x="42" y="86" class="body" text-anchor="start">Current package rejected · room and fitted east route retained as reservations</text>
+<text x="42" y="117" class="alert" text-anchor="start">5 / 5 actual support-and-capture phases unbound. First stop: receiver engagement.</text>
+<rect x="42" y="146" width="560" height="477" class="box"/>
+<text x="62" y="179" class="head" text-anchor="start">Occupied section · same FFL datum</text>
+<rect x="182.75" y="258.5" width="124.5" height="274.5" class="gauge"/>
+<rect x="188" y="285.5" width="114" height="247.5" class="bodyfill"/>
+<line x1="73" y1="533" x2="575" y2="533" class="datum"/>
+<text x="445" y="555" class="small" text-anchor="start">FFL 0</text>
+<line x1="302" y1="273.5" x2="350" y2="273.5" class="thin"/>
+<circle cx="302" cy="273.5" r="4" fill="#a3442d"/>
+<text x="357" y="279.5" class="small" text-anchor="start">P: +1730 T&amp;P</text>
+<line x1="127" y1="258.5" x2="127" y2="533" class="thin"/>
+<line x1="123" y1="258.5" x2="131" y2="258.5" class="thin"/>
+<line x1="123" y1="533" x2="131" y2="533" class="thin"/>
+<text x="118" y="395.75" class="small" text-anchor="middle" transform="rotate(-90 118 395.75)">1830 complete</text>
+<line x1="172" y1="285.5" x2="172" y2="533" class="thin"/>
+<line x1="168" y1="285.5" x2="176" y2="285.5" class="thin"/>
+<line x1="168" y1="533" x2="176" y2="533" class="thin"/>
+<text x="163" y="409.25" class="small" text-anchor="middle" transform="rotate(-90 163 409.25)">1650 body</text>
+<line x1="188" y1="272.5" x2="302" y2="272.5" class="thin"/>
+<text x="245" y="240.5" class="small" text-anchor="middle">Ø760 nominal jacket</text>
+<text x="320" y="333" class="small" text-anchor="start">100 mm above outlet centre</text>
+<text x="320" y="358" class="small" text-anchor="start">before retained fittings,</text>
+<text x="320" y="381" class="small" text-anchor="start">carrier level change and lift</text>
+<text x="320" y="447" class="alert" text-anchor="start">B elevation not drawn</text>
+<text x="62" y="578" class="small" text-anchor="start">Nominal jacket bottom shown at FFL; bearing plane B unlocated.</text>
+<text x="62" y="601" class="small" text-anchor="start">B = factory lowest approved bearing plane.</text>
+<rect x="625" y="146" width="932" height="477" class="box"/>
+<text x="646" y="179" class="head" text-anchor="start">Smallest package change: factory captive base + separate receiver</text>
+<text x="646" y="214" class="body" text-anchor="start">Fixed dock remains stationary; receiver enters from east while dock carries the whole drained load.</text>
+<text x="646" y="248" class="head" text-anchor="start">Port match: zB,installed + hBP = 1730 mm</text>
+<text x="646" y="285" class="head" text-anchor="start">Moving gauge: max [ zB,moving(s) + hBP + hretained(s) ] + aH ≤ 1830 mm</text>
+<text x="646" y="323" class="head" text-anchor="start">Therefore max [ zB,moving(s) − zB,installed + hretained(s) ] + aH ≤ 100 mm</text>
+<text x="646" y="350" class="small" text-anchor="start">aH = adverse allowance, once. Full moving package lower extent ≥ 0 mm FFL.</text>
+<text x="646" y="377" class="alert" text-anchor="start">No numeric base height, lift stroke, bearing land or capture tolerance is qualified.</text>
+<line x1="647" y1="394" x2="1534" y2="394" class="thin"/>
+<text x="646" y="425" class="body" text-anchor="start">Continuous handover: Rdock(s) + Rreceiver(s) = W; moment equilibrium at every s.</text>
+<text x="646" y="458" class="body" text-anchor="start">Every contact reaction ≥ 0 and ≤ its qualified limit; CG and floor load paths remain valid.</text>
+<text x="646" y="491" class="body" text-anchor="start">Positive retention covers the entire interval; receiver alone passes before dock release.</text>
+<text x="646" y="530" class="head" text-anchor="start">Reverse interlock: dock fully seated, loaded and locked BEFORE receiver release.</text>
+<text x="646" y="562" class="small" text-anchor="start">Dashed red shapes below are missing interfaces, not proposed dimensioned hardware.</text>
+<text x="646" y="591" class="small" text-anchor="start">A passing clearance silhouette cannot supply these bearing or capture dimensions.</text>
+<rect x="42" y="647" width="290" height="334" class="box"/>
+<text x="58" y="679" class="head" text-anchor="start">01 Installed</text>
+<rect x="158" y="698" width="58" height="117" class="gauge"/>
+<rect x="164" y="709" width="46" height="94" class="bodyfill"/>
+<rect x="160" y="811" width="54" height="12" class="unknown"/>
+<rect x="134" y="839" width="45" height="14" class="unknown"/>
+<rect x="203" y="839" width="45" height="14" class="unknown"/>
+<line x1="188" y1="824" x2="157" y2="839" class="required"/>
+<line x1="188" y1="824" x2="226" y2="839" class="required"/>
+<text x="58" y="883" class="body" text-anchor="start">Dock carries W</text>
+<text x="58" y="909" class="body" text-anchor="start">Dock lock engaged</text>
+<text x="58" y="940" class="tiny" text-anchor="start">Approved base → dock → floor</text>
+<text x="58" y="963" class="tiny" text-anchor="start">Ports isolated; retained parts bounded</text>
+<rect x="348" y="647" width="290" height="334" class="box"/>
+<text x="364" y="679" class="head" text-anchor="start">02 First overlap</text>
+<rect x="464" y="698" width="58" height="117" class="gauge"/>
+<rect x="470" y="709" width="46" height="94" class="bodyfill"/>
+<rect x="466" y="811" width="54" height="12" class="unknown"/>
+<rect x="440" y="839" width="45" height="14" class="unknown"/>
+<rect x="509" y="839" width="45" height="14" class="unknown"/>
+<line x1="494" y1="824" x2="463" y2="839" class="required"/>
+<line x1="494" y1="824" x2="532" y2="839" class="required"/>
+<text x="364" y="883" class="body" text-anchor="start">Dock still carries W</text>
+<text x="364" y="909" class="body" text-anchor="start">Receiver captures base</text>
+<text x="364" y="940" class="tiny" text-anchor="start">Independent receiver floor support</text>
+<text x="364" y="963" class="tiny" text-anchor="start">STOP: contact and capture unbound</text>
+<rect x="654" y="647" width="290" height="334" class="box"/>
+<text x="670" y="679" class="head" text-anchor="start">03 Transfer interval</text>
+<rect x="770" y="698" width="58" height="117" class="gauge"/>
+<rect x="776" y="709" width="46" height="94" class="bodyfill"/>
+<rect x="772" y="811" width="54" height="12" class="unknown"/>
+<rect x="746" y="839" width="45" height="14" class="unknown"/>
+<rect x="815" y="839" width="45" height="14" class="unknown"/>
+<line x1="800" y1="824" x2="769" y2="839" class="required"/>
+<line x1="800" y1="824" x2="838" y2="839" class="required"/>
+<text x="670" y="883" class="body" text-anchor="start">Load shares continuously</text>
+<text x="670" y="909" class="body" text-anchor="start">Capture never opens</text>
+<text x="670" y="940" class="tiny" text-anchor="start">R stays nonnegative and within limits</text>
+<text x="670" y="963" class="tiny" text-anchor="start">Receiver alone accepted before release</text>
+<rect x="960" y="647" width="290" height="334" class="box"/>
+<text x="976" y="679" class="head" text-anchor="start">04 Dock separation</text>
+<rect x="1076" y="698" width="58" height="117" class="gauge"/>
+<rect x="1082" y="709" width="46" height="94" class="bodyfill"/>
+<rect x="1078" y="811" width="54" height="12" class="unknown"/>
+<rect x="1052" y="839" width="45" height="14" class="unknown"/>
+<rect x="1121" y="839" width="45" height="14" class="unknown"/>
+<line x1="1106" y1="824" x2="1075" y2="839" class="required"/>
+<line x1="1106" y1="824" x2="1144" y2="839" class="required"/>
+<text x="976" y="883" class="body" text-anchor="start">Receiver carries W</text>
+<text x="976" y="909" class="body" text-anchor="start">Receiver lock engaged</text>
+<text x="976" y="940" class="tiny" text-anchor="start">Dock / release / tools clear departure</text>
+<text x="976" y="963" class="tiny" text-anchor="start">No unmodelled carrier projection</text>
+<rect x="1266" y="647" width="290" height="334" class="box"/>
+<text x="1282" y="679" class="head" text-anchor="start">05 Route + rest</text>
+<rect x="1382" y="698" width="58" height="117" class="gauge"/>
+<rect x="1388" y="709" width="46" height="94" class="bodyfill"/>
+<rect x="1384" y="811" width="54" height="12" class="unknown"/>
+<rect x="1358" y="839" width="45" height="14" class="unknown"/>
+<rect x="1427" y="839" width="45" height="14" class="unknown"/>
+<line x1="1412" y1="824" x2="1381" y2="839" class="required"/>
+<line x1="1412" y1="824" x2="1450" y2="839" class="required"/>
+<text x="1282" y="883" class="body" text-anchor="start">Receiver carries W</text>
+<text x="1282" y="909" class="body" text-anchor="start">Receiver remains captive</text>
+<text x="1282" y="940" class="tiny" text-anchor="start">Threshold bearing remains unqualified</text>
+<text x="1282" y="963" class="tiny" text-anchor="start">Rest X12690 / Y4575, return interlocked</text>
+<text x="42" y="1016" class="body" text-anchor="start">Conditional gauge only: Ø830 × 1830. Eccentric jacket leaves 16.89 mm worst radial spare for every retained part and carrier.</text>
+<text x="42" y="1047" class="body" text-anchor="start">Existing guarded-rest clearance: 35 mm moving / 40 mm open against 25 mm. Neither proves threshold support nor restraint.</text>
+<text x="42" y="1086" class="small" text-anchor="start">Source: main 5c3633b0a45061d7a59423e16f4c57b0ec621a04 · support case transfer:null · #1779 preserved as geometry-only evidence.</text>
+</svg>
