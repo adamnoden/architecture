@@ -9,8 +9,8 @@
     "label": "plant-support-transfer-20261215"
   },
   "claimedAt": "2026-12-15T22:08:36.332Z",
-  "heartbeatAt": "2026-12-15T23:35:15.023Z",
-  "expiresAt": "2026-12-16T00:20:15.023Z",
+  "heartbeatAt": "2026-12-16T00:10:51.538Z",
+  "expiresAt": "2026-12-16T00:55:51.538Z",
   "branch": "work/plant-support-datum-20261215",
   "predecessor": {
     "leaseId": "44544756-0990-4cd4-97c6-03e087cec681",
@@ -34,7 +34,7 @@
   },
   "pr": 1817,
   "checkpoint": {
-    "evidence": "PR1817 exact96a978b69954975275fc342f842cab6fb21d7851 remains based on main eb7c1664681278fa99863b3577607952d84f5490. Validate49665701408: publication/native/ground/finite PASS; FULL HEALTH still running at23:34Z. No source change. Post-main Plant replay byte-identical114766f0; focused18/HAD154 independent missing-capture/datum and render reviews pass. Unsent request PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0. Package remains rejected, five phases unbound.",
-    "next": "Wait full health then aggregate validate and canonical publication preflight on49665701408. Recheck fresh main/head/lease, expected-head squash merge1817 if all pass, verify eight files and auto branch deletion, release g100. Keep whole HAD node open for exact factory support/port/CG/reaction drawing and threshold evidence."
+    "evidence": "PR1817 remains exact96a978b69954975275fc342f842cab6fb21d7851 on main eb7c1664681278fa99863b3577607952d84f5490. Validate49665701408 publication/native/ground/finite PASS; full health still running at2026-12-16T00:05Z. Executor recovered cleanly, same source and PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0; no CI restart/source edits. Log archive not yet available. Factory request unsent; actual five-phase transfer unbound.",
+    "next": "Continue monitoring full health without weakening protected checks. On all exact-head gates and canonical publication preflight success, fresh main/head/lease verification and expected-head merge1817, verify main bytes and branch deletion, release g100. Whole HAD node stays open; factory bearing/port/capture/CG/reaction and threshold evidence are missing."
   }
 }
