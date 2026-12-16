@@ -33,7 +33,7 @@ import {resolveCurrentDesign} from './compiler/reference-house/current-design/re
 const design=readGeorgianDesignSnapshot(), resolved=resolveCurrentDesign(design), compile=prepareCurrentDesignCompile(design)
 const {receiving}=await compile.readEastGroundReceivingCase()
 const digest=()=>readEastGroundWarningSource(resolved).sourceDigest
-const request=(sourceDigest:string,downstreamFailure?:'shared-obstruction')=>({...receiving,containment:{...receiving.containment,warning:{configuration:'flush-independent-break',chamberWaterZMm:-1663,downstreamWaterZMm:-1800,sourceDigest,...(downstreamFailure?{downstreamFailure}:{})}}})
+const request=(sourceDigest:string,downstreamFailure?:'high-blocked'|'low-blocked'|'shared-obstruction')=>({...receiving,containment:{...receiving.containment,warning:{configuration:'flush-independent-break',chamberWaterZMm:-1663,downstreamWaterZMm:-1800,sourceDigest,...(downstreamFailure?{downstreamFailure}:{})}}})
 const originalDigest=digest(), original=await compile.eastGroundReceiving(request(originalDigest))
 assert.equal(original.warning!.downstream.planGapMm,550)
 assert.equal(original.warning!.downstream.rejectedSensitivity.dividerReserveMm,-1)
@@ -73,6 +73,23 @@ try {
  assert.equal(blocked.warning!.downstream.emergencyAvailability,'rejected')
  assert.ok(blocked.warning!.downstream.failures.includes('SHARED_DOWNSTREAM_OBSTRUCTION'))
  assert.deepEqual(nativeControl(blocked),nativeControl(original))
+ const highBlocked=await compile.eastGroundReceiving(request(digest(),'high-blocked'))
+ const lowBlocked=await compile.eastGroundReceiving(request(digest(),'low-blocked'))
+ assert.equal(highBlocked.warning!.status,'rejected')
+ assert.equal(highBlocked.warning!.downstream.emergencyAvailability,'rejected')
+ assert.ok(highBlocked.warning!.downstream.failures.includes('EMERGENCY_RECEIVING_ROUTE_BLOCKED'))
+ assert.equal(lowBlocked.warning!.status,'withheld')
+ assert.equal(lowBlocked.warning!.downstream.emergencyAvailability,'withheld')
+ assert.ok(lowBlocked.warning!.downstream.holds.includes('HIGH_RECEIVING_ROUTE_UNBOUND'))
+ for(const result of [highBlocked,lowBlocked]) {
+  const {downstream}=result.warning!
+  assert.equal(downstream.independence,'withheld')
+  assert.equal(downstream.firstHarmMarginMm,null)
+  assert.equal(downstream.dryExitMarginMm,null)
+  assert.equal(downstream.warningBeforeHarm,'withheld')
+  assert.equal(downstream.dryEscape,'withheld')
+  assert.deepEqual(nativeControl(result),nativeControl(original))
+ }
  console.log('PASS: actual compiler source mutation -> stale rejection -> refreshed geometry; divider end 1 mm bypass; outlet width 1 mm -> gap 550 -> 551; shared obstruction rejects; native schedule/source/drawings unchanged')
 } finally {writeFileSync(sourcePath,sourceBytes);writeFileSync(outletPath,outletBytes)}
 `;
