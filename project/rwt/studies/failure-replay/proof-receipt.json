@@ -14,7 +14,7 @@
   },
   "cases": {
     "existing": {
-      "documentSha256": "cf821115bf4b9affa619c47cef0c54c2406bebd716f8b4004e64fa45454d048f",
+      "documentSha256": "01ac1a8d9ee56b8fb8253566e17ba4d825a354c52634f265cf4326832e1790c4",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -24,7 +24,7 @@
       }
     },
     "higher-rims": {
-      "documentSha256": "dd4be8118acb53d318220370676a3d73b91204dcb6fac8a45a006c426da3a6f6",
+      "documentSha256": "2b51c5dd264aac1f30103355ada1bd288e2c1234d4edf59c1ff856d8a87e20d1",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -34,7 +34,7 @@
       }
     },
     "low-rims": {
-      "documentSha256": "ced0392715f40bf9edb0d88e66afa871cca217787de23078931b2c0a1e2a9a1a",
+      "documentSha256": "3675bfcf00d0c7ef900cf4108e7377d75143442acb6c2584a47a0d0ea4b540d4",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",

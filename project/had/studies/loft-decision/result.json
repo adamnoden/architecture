@@ -1,0 +1,1601 @@
+{
+  "schema": "loft-decision-comparison/1",
+  "units": "mm",
+  "datum": "shell-south-west/source-ground-floor",
+  "source": {
+    "id": "RH-LAYOUT-REVISION-02",
+    "basis": "nominal",
+    "references": {
+      "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3"
+    },
+    "geometryDigest": "4f308e1c374606d61e3ab216a67157855db5b164dd7892734d7657714b872294"
+  },
+  "implementationBlobs": {
+    "compiler/reference-house/georgian/section-source.ts": "1617867dc3441206c116ddf877dcfd5ba89fb5a4",
+    "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+    "compiler/reference-house/georgian/roof-surfaces.ts": "1296453bfa827a5742ccc2285256651d4b1ccae0",
+    "compiler/reference-house/current-design/stair-route.ts": "051d3d8a2ec141f095363606a9b3882f36570eff"
+  },
+  "authored": {
+    "northShiftMm": 200,
+    "southDestinationPastRidgeMm": 25,
+    "passingLiftMm": 1545,
+    "rejectingLiftMm": 1544
+  },
+  "decision": "REJECT_CURRENT_ROOF_AND_DIRECT_MIDLANDING_BEARER",
+  "routeEstablished": false,
+  "scope": "Upper-only roof/opening geometry comparison. The nominal lower source is untouched and is not readmitted. No installed roof, bearer or stair is selected.",
+  "inputs": {
+    "levels": {
+      "groundMm": 0,
+      "firstMm": 3450,
+      "groundCeilingMm": 3100,
+      "upperCeilingMm": 6550,
+      "storageDeckMm": 6712
+    },
+    "roof": {
+      "shell": 12000,
+      "courtInset": 4250,
+      "ridgeInset": 2125,
+      "overhang": 200,
+      "eaves": 6800,
+      "pitchDeg": 25,
+      "buildDepth": 300
+    },
+    "upper": {
+      "stair": {
+        "id": "LOFT/upper-only-NORTH-200",
+        "originXYMm": [
+          417.5,
+          4032.5
+        ],
+        "flightWidthMm": 1100,
+        "wellGapMm": 200,
+        "landingDepthMm": 1435,
+        "goingMm": 300,
+        "risers": 20
+      },
+      "aperture": {
+        "id": "LOFT/upper-only-opening",
+        "rectanglesXYWHMm": [
+          [
+            417.5,
+            4032.5,
+            2400,
+            4135
+          ]
+        ]
+      },
+      "eavesRiseMm": 0,
+      "routeBodyWidthMm": 600,
+      "upperArrivalDepthMm": 1100,
+      "routePointsXYMm": [
+        [
+          2222.5,
+          3732.5
+        ],
+        [
+          2222.5,
+          2150
+        ]
+      ]
+    }
+  },
+  "roofDeckBound": {
+    "state": "impossible-even-without-roof-depth",
+    "requiredMm": 2000,
+    "maximumWeatherHeadroomMm": 1078.9037735793718,
+    "maximumRepresentedHeadroomMm": 778.9037735793718,
+    "weatherDeficitMm": 921.0962264206282,
+    "representedDeficitMm": 1221.0962264206282,
+    "witness": {
+      "xyMm": [
+        2125,
+        6000
+      ],
+      "weatherZMm": 7790.903773579372,
+      "representedUndersideZMm": 7490.903773579372,
+      "deckZMm": 6712
+    },
+    "source": {
+      "id": "RH-LAYOUT-REVISION-02",
+      "fields": [
+        "roof",
+        "levels.storageDeckMm",
+        "screen.loftHeightMm"
+      ],
+      "references": {
+        "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3"
+      }
+    },
+    "routeEstablished": false,
+    "scope": "Global necessary roof/deck bound. Declared buildDepth is a vertical reserve, not a selected finished assembly; no opening, bearing or route acceptance follows."
+  },
+  "cases": [
+    {
+      "id": "retained",
+      "minimumStairHeadroomMm": 455.9857203070351,
+      "minimumArrivalHeadroomMm": 455.9857203070351,
+      "minimumGalleryHeadroomMm": 593.5464794627605,
+      "minimumWholeRouteHeadroomMm": 455.9857203070351,
+      "controllingRoofWitness": {
+        "zone": "flight-cell-1",
+        "xyMm": [
+          2817.5,
+          4032.5
+        ],
+        "clearanceMm": 455.9857203070351
+      },
+      "minimumEavesRiseForDeclaredRouteMm": 1544.014279692965,
+      "roofEnvelope": {
+        "eavesBeforeMm": 6800,
+        "eavesAfterMm": 6800,
+        "ridgeBeforeMm": 7790.903773579372,
+        "ridgeAfterMm": 7790.903773579372,
+        "addedGrossElevationAreaMm2": 0
+      },
+      "screen": false,
+      "stairSection": {
+        "noses": [
+          {
+            "riser": 1,
+            "xyzMm": [
+              967.5,
+              4032.5,
+              3613.1
+            ],
+            "open": true,
+            "headroomMm": 3338.0526592649608
+          },
+          {
+            "riser": 2,
+            "xyzMm": [
+              967.5,
+              4332.5,
+              3776.2
+            ],
+            "open": true,
+            "headroomMm": 3174.952659264961
+          },
+          {
+            "riser": 3,
+            "xyzMm": [
+              967.5,
+              4632.5,
+              3939.3
+            ],
+            "open": true,
+            "headroomMm": 3011.8526592649605
+          },
+          {
+            "riser": 4,
+            "xyzMm": [
+              967.5,
+              4932.5,
+              4102.4
+            ],
+            "open": true,
+            "headroomMm": 2848.752659264961
+          },
+          {
+            "riser": 5,
+            "xyzMm": [
+              967.5,
+              5232.5,
+              4265.5
+            ],
+            "open": true,
+            "headroomMm": 2685.6526592649607
+          },
+          {
+            "riser": 6,
+            "xyzMm": [
+              967.5,
+              5532.5,
+              4428.6
+            ],
+            "open": true,
+            "headroomMm": 2522.5526592649603
+          },
+          {
+            "riser": 7,
+            "xyzMm": [
+              967.5,
+              5832.5,
+              4591.7
+            ],
+            "open": true,
+            "headroomMm": 2359.452659264961
+          },
+          {
+            "riser": 8,
+            "xyzMm": [
+              967.5,
+              6132.5,
+              4754.8
+            ],
+            "open": true,
+            "headroomMm": 2196.3526592649605
+          },
+          {
+            "riser": 9,
+            "xyzMm": [
+              967.5,
+              6432.5,
+              4917.9
+            ],
+            "open": true,
+            "headroomMm": 2033.252659264961
+          },
+          {
+            "riser": 10,
+            "xyzMm": [
+              967.5,
+              6732.5,
+              5081
+            ],
+            "open": true,
+            "headroomMm": 1870.1526592649607
+          },
+          {
+            "riser": 11,
+            "xyzMm": [
+              2267.5,
+              6732.5,
+              5244.1
+            ],
+            "open": true,
+            "headroomMm": 2180.3549322922845
+          },
+          {
+            "riser": 12,
+            "xyzMm": [
+              2267.5,
+              6432.5,
+              5407.2
+            ],
+            "open": true,
+            "headroomMm": 2017.254932292285
+          },
+          {
+            "riser": 13,
+            "xyzMm": [
+              2267.5,
+              6132.5,
+              5570.299999999999
+            ],
+            "open": true,
+            "headroomMm": 1854.1549322922856
+          },
+          {
+            "riser": 14,
+            "xyzMm": [
+              2267.5,
+              5832.5,
+              5733.4
+            ],
+            "open": true,
+            "headroomMm": 1691.0549322922852
+          },
+          {
+            "riser": 15,
+            "xyzMm": [
+              2267.5,
+              5532.5,
+              5896.5
+            ],
+            "open": true,
+            "headroomMm": 1527.9549322922849
+          },
+          {
+            "riser": 16,
+            "xyzMm": [
+              2267.5,
+              5232.5,
+              6059.6
+            ],
+            "open": true,
+            "headroomMm": 1364.8549322922845
+          },
+          {
+            "riser": 17,
+            "xyzMm": [
+              2267.5,
+              4932.5,
+              6222.7
+            ],
+            "open": true,
+            "headroomMm": 1201.754932292285
+          },
+          {
+            "riser": 18,
+            "xyzMm": [
+              2267.5,
+              4632.5,
+              6385.799999999999
+            ],
+            "open": true,
+            "headroomMm": 1038.6549322922856
+          },
+          {
+            "riser": 19,
+            "xyzMm": [
+              2267.5,
+              4332.5,
+              6548.9
+            ],
+            "open": true,
+            "headroomMm": 875.5549322922852
+          },
+          {
+            "riser": 20,
+            "xyzMm": [
+              2267.5,
+              4032.5,
+              6712
+            ],
+            "open": true,
+            "headroomMm": 712.4549322922849
+          }
+        ],
+        "cells": [
+          {
+            "flight": 0,
+            "xywhMm": [
+              417.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 5081,
+            "minimumHeadroomMm": 1613.6834472797118,
+            "controllingObjectId": "ring-roof-underside"
+          },
+          {
+            "flight": 1,
+            "xywhMm": [
+              1717.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 6712,
+            "minimumHeadroomMm": 455.9857203070351,
+            "controllingObjectId": "ring-roof-underside"
+          }
+        ],
+        "approaches": {
+          "lowerFirstPose": [
+            417.5,
+            3732.5,
+            1100,
+            600
+          ],
+          "lowerFirstHeadroomMm": 2936.9,
+          "topArrival": [
+            1717.5,
+            2932.5,
+            1100,
+            1100
+          ],
+          "upperArrivalHeadroomMm": 455.9857203070351
+        },
+        "flatDomains": [
+          {
+            "id": "midlanding",
+            "xywhMm": [
+              417.5,
+              6732.5,
+              2400,
+              1435
+            ],
+            "zMm": 5081
+          },
+          {
+            "id": "bottom-first-nose-body",
+            "xywhMm": [
+              417.5,
+              3732.5,
+              1100,
+              600
+            ],
+            "zMm": 3613.1
+          },
+          {
+            "id": "top-arrival",
+            "xywhMm": [
+              1717.5,
+              2932.5,
+              1100,
+              1100
+            ],
+            "zMm": 6712
+          }
+        ],
+        "landing": {
+          "xywhMm": [
+            417.5,
+            6732.5,
+            2400,
+            1435
+          ],
+          "zMm": 5081,
+          "open": true,
+          "headroomMm": 1613.6834472797118
+        },
+        "ceilingDatumsMm": [
+          6550
+        ],
+        "floorDatumsMm": [
+          3450,
+          6712
+        ],
+        "roof": {
+          "shell": 12000,
+          "courtInset": 4250,
+          "ridgeInset": 2125,
+          "overhang": 200,
+          "eaves": 6800,
+          "pitchDeg": 25,
+          "buildDepth": 300
+        },
+        "storageDeckMm": 6712,
+        "roofInsteadOfFlatUpperCeiling": true
+      },
+      "gallerySegments": [
+        {
+          "segment": 0,
+          "sweptXYWHMm": [
+            1922.5,
+            1850,
+            600,
+            2182.5
+          ],
+          "controlling": {
+            "xyMm": [
+              2522.5,
+              4032.5
+            ],
+            "clearanceMm": 593.5464794627605
+          }
+        }
+      ],
+      "scope": "Same existing return-stair kernel, existing ring-roof law and all branch vertices across finite flight widths, full landing, arrival and declared square body swept gallery. Geometry only; new deck/opening/support, rooms, services, guarding, assembly and adoption remain held.",
+      "roofGeometryScreen": false,
+      "compilerCombinedScreen": false,
+      "routeEstablished": false
+    },
+    {
+      "id": "mathematical-boundary",
+      "minimumStairHeadroomMm": 2000,
+      "minimumArrivalHeadroomMm": 2000,
+      "minimumGalleryHeadroomMm": 2137.5607591557255,
+      "minimumWholeRouteHeadroomMm": 2000,
+      "controllingRoofWitness": {
+        "zone": "flight-cell-1",
+        "xyMm": [
+          2817.5,
+          4032.5
+        ],
+        "clearanceMm": 2000
+      },
+      "minimumEavesRiseForDeclaredRouteMm": 1544.014279692965,
+      "roofEnvelope": {
+        "eavesBeforeMm": 6800,
+        "eavesAfterMm": 8344.014279692965,
+        "ridgeBeforeMm": 7790.903773579372,
+        "ridgeAfterMm": 9334.918053272337,
+        "addedGrossElevationAreaMm2": 95728885.34096383
+      },
+      "screen": false,
+      "stairSection": {
+        "noses": [
+          {
+            "riser": 1,
+            "xyzMm": [
+              967.5,
+              4032.5,
+              3613.1
+            ],
+            "open": true,
+            "headroomMm": 4882.066938957925
+          },
+          {
+            "riser": 2,
+            "xyzMm": [
+              967.5,
+              4332.5,
+              3776.2
+            ],
+            "open": true,
+            "headroomMm": 4718.966938957926
+          },
+          {
+            "riser": 3,
+            "xyzMm": [
+              967.5,
+              4632.5,
+              3939.3
+            ],
+            "open": true,
+            "headroomMm": 4555.866938957925
+          },
+          {
+            "riser": 4,
+            "xyzMm": [
+              967.5,
+              4932.5,
+              4102.4
+            ],
+            "open": true,
+            "headroomMm": 4392.766938957926
+          },
+          {
+            "riser": 5,
+            "xyzMm": [
+              967.5,
+              5232.5,
+              4265.5
+            ],
+            "open": true,
+            "headroomMm": 4229.666938957926
+          },
+          {
+            "riser": 6,
+            "xyzMm": [
+              967.5,
+              5532.5,
+              4428.6
+            ],
+            "open": true,
+            "headroomMm": 4066.5669389579252
+          },
+          {
+            "riser": 7,
+            "xyzMm": [
+              967.5,
+              5832.5,
+              4591.7
+            ],
+            "open": true,
+            "headroomMm": 3903.466938957926
+          },
+          {
+            "riser": 8,
+            "xyzMm": [
+              967.5,
+              6132.5,
+              4754.8
+            ],
+            "open": true,
+            "headroomMm": 3740.3669389579254
+          },
+          {
+            "riser": 9,
+            "xyzMm": [
+              967.5,
+              6432.5,
+              4917.9
+            ],
+            "open": true,
+            "headroomMm": 3577.266938957926
+          },
+          {
+            "riser": 10,
+            "xyzMm": [
+              967.5,
+              6732.5,
+              5081
+            ],
+            "open": true,
+            "headroomMm": 3414.1669389579256
+          },
+          {
+            "riser": 11,
+            "xyzMm": [
+              2267.5,
+              6732.5,
+              5244.1
+            ],
+            "open": true,
+            "headroomMm": 3724.3692119852494
+          },
+          {
+            "riser": 12,
+            "xyzMm": [
+              2267.5,
+              6432.5,
+              5407.2
+            ],
+            "open": true,
+            "headroomMm": 3561.26921198525
+          },
+          {
+            "riser": 13,
+            "xyzMm": [
+              2267.5,
+              6132.5,
+              5570.299999999999
+            ],
+            "open": true,
+            "headroomMm": 3398.1692119852505
+          },
+          {
+            "riser": 14,
+            "xyzMm": [
+              2267.5,
+              5832.5,
+              5733.4
+            ],
+            "open": true,
+            "headroomMm": 3235.06921198525
+          },
+          {
+            "riser": 15,
+            "xyzMm": [
+              2267.5,
+              5532.5,
+              5896.5
+            ],
+            "open": true,
+            "headroomMm": 3071.96921198525
+          },
+          {
+            "riser": 16,
+            "xyzMm": [
+              2267.5,
+              5232.5,
+              6059.6
+            ],
+            "open": true,
+            "headroomMm": 2908.8692119852494
+          },
+          {
+            "riser": 17,
+            "xyzMm": [
+              2267.5,
+              4932.5,
+              6222.7
+            ],
+            "open": true,
+            "headroomMm": 2745.76921198525
+          },
+          {
+            "riser": 18,
+            "xyzMm": [
+              2267.5,
+              4632.5,
+              6385.799999999999
+            ],
+            "open": true,
+            "headroomMm": 2582.6692119852505
+          },
+          {
+            "riser": 19,
+            "xyzMm": [
+              2267.5,
+              4332.5,
+              6548.9
+            ],
+            "open": true,
+            "headroomMm": 2419.56921198525
+          },
+          {
+            "riser": 20,
+            "xyzMm": [
+              2267.5,
+              4032.5,
+              6712
+            ],
+            "open": true,
+            "headroomMm": 2256.46921198525
+          }
+        ],
+        "cells": [
+          {
+            "flight": 0,
+            "xywhMm": [
+              417.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 5081,
+            "minimumHeadroomMm": 3157.6977269726776,
+            "controllingObjectId": "ring-roof-underside"
+          },
+          {
+            "flight": 1,
+            "xywhMm": [
+              1717.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 6712,
+            "minimumHeadroomMm": 2000,
+            "controllingObjectId": "ring-roof-underside"
+          }
+        ],
+        "approaches": {
+          "lowerFirstPose": [
+            417.5,
+            3732.5,
+            1100,
+            600
+          ],
+          "lowerFirstHeadroomMm": 2936.9,
+          "topArrival": [
+            1717.5,
+            2932.5,
+            1100,
+            1100
+          ],
+          "upperArrivalHeadroomMm": 2000
+        },
+        "flatDomains": [
+          {
+            "id": "midlanding",
+            "xywhMm": [
+              417.5,
+              6732.5,
+              2400,
+              1435
+            ],
+            "zMm": 5081
+          },
+          {
+            "id": "bottom-first-nose-body",
+            "xywhMm": [
+              417.5,
+              3732.5,
+              1100,
+              600
+            ],
+            "zMm": 3613.1
+          },
+          {
+            "id": "top-arrival",
+            "xywhMm": [
+              1717.5,
+              2932.5,
+              1100,
+              1100
+            ],
+            "zMm": 6712
+          }
+        ],
+        "landing": {
+          "xywhMm": [
+            417.5,
+            6732.5,
+            2400,
+            1435
+          ],
+          "zMm": 5081,
+          "open": true,
+          "headroomMm": 3157.6977269726776
+        },
+        "ceilingDatumsMm": [
+          6550
+        ],
+        "floorDatumsMm": [
+          3450,
+          6712
+        ],
+        "roof": {
+          "shell": 12000,
+          "courtInset": 4250,
+          "ridgeInset": 2125,
+          "overhang": 200,
+          "eaves": 8344.014279692965,
+          "pitchDeg": 25,
+          "buildDepth": 300
+        },
+        "storageDeckMm": 6712,
+        "roofInsteadOfFlatUpperCeiling": true
+      },
+      "gallerySegments": [
+        {
+          "segment": 0,
+          "sweptXYWHMm": [
+            1922.5,
+            1850,
+            600,
+            2182.5
+          ],
+          "controlling": {
+            "xyMm": [
+              2522.5,
+              4032.5
+            ],
+            "clearanceMm": 2137.5607591557255
+          }
+        }
+      ],
+      "scope": "Same existing return-stair kernel, existing ring-roof law and all branch vertices across finite flight widths, full landing, arrival and declared square body swept gallery. Geometry only; new deck/opening/support, rooms, services, guarding, assembly and adoption remain held.",
+      "roofGeometryScreen": true,
+      "compilerCombinedScreen": false,
+      "routeEstablished": false
+    },
+    {
+      "id": "lift-1544-reject",
+      "minimumStairHeadroomMm": 1999.985720307035,
+      "minimumArrivalHeadroomMm": 1999.985720307035,
+      "minimumGalleryHeadroomMm": 2137.5464794627605,
+      "minimumWholeRouteHeadroomMm": 1999.985720307035,
+      "controllingRoofWitness": {
+        "zone": "flight-cell-1",
+        "xyMm": [
+          2817.5,
+          4032.5
+        ],
+        "clearanceMm": 1999.985720307035
+      },
+      "minimumEavesRiseForDeclaredRouteMm": 1544.014279692965,
+      "roofEnvelope": {
+        "eavesBeforeMm": 6800,
+        "eavesAfterMm": 8344,
+        "ridgeBeforeMm": 7790.903773579372,
+        "ridgeAfterMm": 9334.903773579372,
+        "addedGrossElevationAreaMm2": 95728000
+      },
+      "screen": false,
+      "stairSection": {
+        "noses": [
+          {
+            "riser": 1,
+            "xyzMm": [
+              967.5,
+              4032.5,
+              3613.1
+            ],
+            "open": true,
+            "headroomMm": 4882.05265926496
+          },
+          {
+            "riser": 2,
+            "xyzMm": [
+              967.5,
+              4332.5,
+              3776.2
+            ],
+            "open": true,
+            "headroomMm": 4718.952659264961
+          },
+          {
+            "riser": 3,
+            "xyzMm": [
+              967.5,
+              4632.5,
+              3939.3
+            ],
+            "open": true,
+            "headroomMm": 4555.8526592649605
+          },
+          {
+            "riser": 4,
+            "xyzMm": [
+              967.5,
+              4932.5,
+              4102.4
+            ],
+            "open": true,
+            "headroomMm": 4392.752659264961
+          },
+          {
+            "riser": 5,
+            "xyzMm": [
+              967.5,
+              5232.5,
+              4265.5
+            ],
+            "open": true,
+            "headroomMm": 4229.652659264961
+          },
+          {
+            "riser": 6,
+            "xyzMm": [
+              967.5,
+              5532.5,
+              4428.6
+            ],
+            "open": true,
+            "headroomMm": 4066.5526592649603
+          },
+          {
+            "riser": 7,
+            "xyzMm": [
+              967.5,
+              5832.5,
+              4591.7
+            ],
+            "open": true,
+            "headroomMm": 3903.452659264961
+          },
+          {
+            "riser": 8,
+            "xyzMm": [
+              967.5,
+              6132.5,
+              4754.8
+            ],
+            "open": true,
+            "headroomMm": 3740.3526592649605
+          },
+          {
+            "riser": 9,
+            "xyzMm": [
+              967.5,
+              6432.5,
+              4917.9
+            ],
+            "open": true,
+            "headroomMm": 3577.252659264961
+          },
+          {
+            "riser": 10,
+            "xyzMm": [
+              967.5,
+              6732.5,
+              5081
+            ],
+            "open": true,
+            "headroomMm": 3414.1526592649607
+          },
+          {
+            "riser": 11,
+            "xyzMm": [
+              2267.5,
+              6732.5,
+              5244.1
+            ],
+            "open": true,
+            "headroomMm": 3724.3549322922845
+          },
+          {
+            "riser": 12,
+            "xyzMm": [
+              2267.5,
+              6432.5,
+              5407.2
+            ],
+            "open": true,
+            "headroomMm": 3561.254932292285
+          },
+          {
+            "riser": 13,
+            "xyzMm": [
+              2267.5,
+              6132.5,
+              5570.299999999999
+            ],
+            "open": true,
+            "headroomMm": 3398.1549322922856
+          },
+          {
+            "riser": 14,
+            "xyzMm": [
+              2267.5,
+              5832.5,
+              5733.4
+            ],
+            "open": true,
+            "headroomMm": 3235.0549322922852
+          },
+          {
+            "riser": 15,
+            "xyzMm": [
+              2267.5,
+              5532.5,
+              5896.5
+            ],
+            "open": true,
+            "headroomMm": 3071.954932292285
+          },
+          {
+            "riser": 16,
+            "xyzMm": [
+              2267.5,
+              5232.5,
+              6059.6
+            ],
+            "open": true,
+            "headroomMm": 2908.8549322922845
+          },
+          {
+            "riser": 17,
+            "xyzMm": [
+              2267.5,
+              4932.5,
+              6222.7
+            ],
+            "open": true,
+            "headroomMm": 2745.754932292285
+          },
+          {
+            "riser": 18,
+            "xyzMm": [
+              2267.5,
+              4632.5,
+              6385.799999999999
+            ],
+            "open": true,
+            "headroomMm": 2582.6549322922856
+          },
+          {
+            "riser": 19,
+            "xyzMm": [
+              2267.5,
+              4332.5,
+              6548.9
+            ],
+            "open": true,
+            "headroomMm": 2419.5549322922852
+          },
+          {
+            "riser": 20,
+            "xyzMm": [
+              2267.5,
+              4032.5,
+              6712
+            ],
+            "open": true,
+            "headroomMm": 2256.454932292285
+          }
+        ],
+        "cells": [
+          {
+            "flight": 0,
+            "xywhMm": [
+              417.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 5081,
+            "minimumHeadroomMm": 3157.6834472797127,
+            "controllingObjectId": "ring-roof-underside"
+          },
+          {
+            "flight": 1,
+            "xywhMm": [
+              1717.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 6712,
+            "minimumHeadroomMm": 1999.985720307035,
+            "controllingObjectId": "ring-roof-underside"
+          }
+        ],
+        "approaches": {
+          "lowerFirstPose": [
+            417.5,
+            3732.5,
+            1100,
+            600
+          ],
+          "lowerFirstHeadroomMm": 2936.9,
+          "topArrival": [
+            1717.5,
+            2932.5,
+            1100,
+            1100
+          ],
+          "upperArrivalHeadroomMm": 1999.985720307035
+        },
+        "flatDomains": [
+          {
+            "id": "midlanding",
+            "xywhMm": [
+              417.5,
+              6732.5,
+              2400,
+              1435
+            ],
+            "zMm": 5081
+          },
+          {
+            "id": "bottom-first-nose-body",
+            "xywhMm": [
+              417.5,
+              3732.5,
+              1100,
+              600
+            ],
+            "zMm": 3613.1
+          },
+          {
+            "id": "top-arrival",
+            "xywhMm": [
+              1717.5,
+              2932.5,
+              1100,
+              1100
+            ],
+            "zMm": 6712
+          }
+        ],
+        "landing": {
+          "xywhMm": [
+            417.5,
+            6732.5,
+            2400,
+            1435
+          ],
+          "zMm": 5081,
+          "open": true,
+          "headroomMm": 3157.6834472797127
+        },
+        "ceilingDatumsMm": [
+          6550
+        ],
+        "floorDatumsMm": [
+          3450,
+          6712
+        ],
+        "roof": {
+          "shell": 12000,
+          "courtInset": 4250,
+          "ridgeInset": 2125,
+          "overhang": 200,
+          "eaves": 8344,
+          "pitchDeg": 25,
+          "buildDepth": 300
+        },
+        "storageDeckMm": 6712,
+        "roofInsteadOfFlatUpperCeiling": true
+      },
+      "gallerySegments": [
+        {
+          "segment": 0,
+          "sweptXYWHMm": [
+            1922.5,
+            1850,
+            600,
+            2182.5
+          ],
+          "controlling": {
+            "xyMm": [
+              2522.5,
+              4032.5
+            ],
+            "clearanceMm": 2137.5464794627605
+          }
+        }
+      ],
+      "scope": "Same existing return-stair kernel, existing ring-roof law and all branch vertices across finite flight widths, full landing, arrival and declared square body swept gallery. Geometry only; new deck/opening/support, rooms, services, guarding, assembly and adoption remain held.",
+      "roofGeometryScreen": false,
+      "compilerCombinedScreen": false,
+      "routeEstablished": false
+    },
+    {
+      "id": "lift-1545-roof-only-pass",
+      "minimumStairHeadroomMm": 2000.985720307035,
+      "minimumArrivalHeadroomMm": 2000.985720307035,
+      "minimumGalleryHeadroomMm": 2138.5464794627605,
+      "minimumWholeRouteHeadroomMm": 2000.985720307035,
+      "controllingRoofWitness": {
+        "zone": "flight-cell-1",
+        "xyMm": [
+          2817.5,
+          4032.5
+        ],
+        "clearanceMm": 2000.985720307035
+      },
+      "minimumEavesRiseForDeclaredRouteMm": 1544.014279692965,
+      "roofEnvelope": {
+        "eavesBeforeMm": 6800,
+        "eavesAfterMm": 8345,
+        "ridgeBeforeMm": 7790.903773579372,
+        "ridgeAfterMm": 9335.903773579372,
+        "addedGrossElevationAreaMm2": 95790000
+      },
+      "screen": false,
+      "stairSection": {
+        "noses": [
+          {
+            "riser": 1,
+            "xyzMm": [
+              967.5,
+              4032.5,
+              3613.1
+            ],
+            "open": true,
+            "headroomMm": 4883.05265926496
+          },
+          {
+            "riser": 2,
+            "xyzMm": [
+              967.5,
+              4332.5,
+              3776.2
+            ],
+            "open": true,
+            "headroomMm": 4719.952659264961
+          },
+          {
+            "riser": 3,
+            "xyzMm": [
+              967.5,
+              4632.5,
+              3939.3
+            ],
+            "open": true,
+            "headroomMm": 4556.8526592649605
+          },
+          {
+            "riser": 4,
+            "xyzMm": [
+              967.5,
+              4932.5,
+              4102.4
+            ],
+            "open": true,
+            "headroomMm": 4393.752659264961
+          },
+          {
+            "riser": 5,
+            "xyzMm": [
+              967.5,
+              5232.5,
+              4265.5
+            ],
+            "open": true,
+            "headroomMm": 4230.652659264961
+          },
+          {
+            "riser": 6,
+            "xyzMm": [
+              967.5,
+              5532.5,
+              4428.6
+            ],
+            "open": true,
+            "headroomMm": 4067.5526592649603
+          },
+          {
+            "riser": 7,
+            "xyzMm": [
+              967.5,
+              5832.5,
+              4591.7
+            ],
+            "open": true,
+            "headroomMm": 3904.452659264961
+          },
+          {
+            "riser": 8,
+            "xyzMm": [
+              967.5,
+              6132.5,
+              4754.8
+            ],
+            "open": true,
+            "headroomMm": 3741.3526592649605
+          },
+          {
+            "riser": 9,
+            "xyzMm": [
+              967.5,
+              6432.5,
+              4917.9
+            ],
+            "open": true,
+            "headroomMm": 3578.252659264961
+          },
+          {
+            "riser": 10,
+            "xyzMm": [
+              967.5,
+              6732.5,
+              5081
+            ],
+            "open": true,
+            "headroomMm": 3415.1526592649607
+          },
+          {
+            "riser": 11,
+            "xyzMm": [
+              2267.5,
+              6732.5,
+              5244.1
+            ],
+            "open": true,
+            "headroomMm": 3725.3549322922845
+          },
+          {
+            "riser": 12,
+            "xyzMm": [
+              2267.5,
+              6432.5,
+              5407.2
+            ],
+            "open": true,
+            "headroomMm": 3562.254932292285
+          },
+          {
+            "riser": 13,
+            "xyzMm": [
+              2267.5,
+              6132.5,
+              5570.299999999999
+            ],
+            "open": true,
+            "headroomMm": 3399.1549322922856
+          },
+          {
+            "riser": 14,
+            "xyzMm": [
+              2267.5,
+              5832.5,
+              5733.4
+            ],
+            "open": true,
+            "headroomMm": 3236.0549322922852
+          },
+          {
+            "riser": 15,
+            "xyzMm": [
+              2267.5,
+              5532.5,
+              5896.5
+            ],
+            "open": true,
+            "headroomMm": 3072.954932292285
+          },
+          {
+            "riser": 16,
+            "xyzMm": [
+              2267.5,
+              5232.5,
+              6059.6
+            ],
+            "open": true,
+            "headroomMm": 2909.8549322922845
+          },
+          {
+            "riser": 17,
+            "xyzMm": [
+              2267.5,
+              4932.5,
+              6222.7
+            ],
+            "open": true,
+            "headroomMm": 2746.754932292285
+          },
+          {
+            "riser": 18,
+            "xyzMm": [
+              2267.5,
+              4632.5,
+              6385.799999999999
+            ],
+            "open": true,
+            "headroomMm": 2583.6549322922856
+          },
+          {
+            "riser": 19,
+            "xyzMm": [
+              2267.5,
+              4332.5,
+              6548.9
+            ],
+            "open": true,
+            "headroomMm": 2420.5549322922852
+          },
+          {
+            "riser": 20,
+            "xyzMm": [
+              2267.5,
+              4032.5,
+              6712
+            ],
+            "open": true,
+            "headroomMm": 2257.454932292285
+          }
+        ],
+        "cells": [
+          {
+            "flight": 0,
+            "xywhMm": [
+              417.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 5081,
+            "minimumHeadroomMm": 3158.6834472797127,
+            "controllingObjectId": "ring-roof-underside"
+          },
+          {
+            "flight": 1,
+            "xywhMm": [
+              1717.5,
+              4032.5,
+              1100,
+              2700
+            ],
+            "open": true,
+            "maximumWalkingZMm": 6712,
+            "minimumHeadroomMm": 2000.985720307035,
+            "controllingObjectId": "ring-roof-underside"
+          }
+        ],
+        "approaches": {
+          "lowerFirstPose": [
+            417.5,
+            3732.5,
+            1100,
+            600
+          ],
+          "lowerFirstHeadroomMm": 2936.9,
+          "topArrival": [
+            1717.5,
+            2932.5,
+            1100,
+            1100
+          ],
+          "upperArrivalHeadroomMm": 2000.985720307035
+        },
+        "flatDomains": [
+          {
+            "id": "midlanding",
+            "xywhMm": [
+              417.5,
+              6732.5,
+              2400,
+              1435
+            ],
+            "zMm": 5081
+          },
+          {
+            "id": "bottom-first-nose-body",
+            "xywhMm": [
+              417.5,
+              3732.5,
+              1100,
+              600
+            ],
+            "zMm": 3613.1
+          },
+          {
+            "id": "top-arrival",
+            "xywhMm": [
+              1717.5,
+              2932.5,
+              1100,
+              1100
+            ],
+            "zMm": 6712
+          }
+        ],
+        "landing": {
+          "xywhMm": [
+            417.5,
+            6732.5,
+            2400,
+            1435
+          ],
+          "zMm": 5081,
+          "open": true,
+          "headroomMm": 3158.6834472797127
+        },
+        "ceilingDatumsMm": [
+          6550
+        ],
+        "floorDatumsMm": [
+          3450,
+          6712
+        ],
+        "roof": {
+          "shell": 12000,
+          "courtInset": 4250,
+          "ridgeInset": 2125,
+          "overhang": 200,
+          "eaves": 8345,
+          "pitchDeg": 25,
+          "buildDepth": 300
+        },
+        "storageDeckMm": 6712,
+        "roofInsteadOfFlatUpperCeiling": true
+      },
+      "gallerySegments": [
+        {
+          "segment": 0,
+          "sweptXYWHMm": [
+            1922.5,
+            1850,
+            600,
+            2182.5
+          ],
+          "controlling": {
+            "xyMm": [
+              2522.5,
+              4032.5
+            ],
+            "clearanceMm": 2138.5464794627605
+          }
+        }
+      ],
+      "scope": "Same existing return-stair kernel, existing ring-roof law and all branch vertices across finite flight widths, full landing, arrival and declared square body swept gallery. Geometry only; new deck/opening/support, rooms, services, guarding, assembly and adoption remain held.",
+      "roofGeometryScreen": true,
+      "compilerCombinedScreen": false,
+      "routeEstablished": false
+    }
+  ],
+  "lowerUnchanged": {
+    "headroomAndPlanEqual": true,
+    "sourceMinimumMm": -350,
+    "sourceWalkingScreen": false
+  },
+  "bearer": {
+    "midlandingMm": 5081,
+    "galleryMm": 3450,
+    "maximumBeforeMemberDepthMm": 1631,
+    "deficitMm": 369,
+    "finiteReceiver": null,
+    "installedRouteEstablished": false
+  },
+  "architecturalCost": {
+    "smallestTestedRoofOnlyLiftMm": 1544.014279692965,
+    "eavesAfterMm": 8344.014279692965,
+    "ridgeAfterMm": 9334.918053272337,
+    "addedGrossElevationEnvelopeM2": 95.72888534096383,
+    "planAreaChangeM2": 0,
+    "pitchDegUnchanged": 25,
+    "dormerAdded": false,
+    "warning": "Uniform roof elevation only; taller external and courtyard wall envelope. Not a sufficient finished-route redesign."
+  },
+  "inheritedFinishedCuts": {
+    "provenance": "93384eb5adb364e88c7b85929ed001fa9ad9e976 / project/had/studies/loft-route/finished-section.md; preserved by #1801",
+    "cases": [
+      {
+        "eavesMm": 7700,
+        "pitchDeg": 50,
+        "borrowedRoofNormalMm": 620.7,
+        "addedLiningNormalMm": 15,
+        "planLossMm": 10,
+        "verticalLossMm": 20,
+        "coordinateMm": [
+          2827.5,
+          4022.5
+        ],
+        "clearanceMm": 1674.2958487301003,
+        "disposition": "REJECT_AS_INSTALLED_ROUTE: borrowed depth; nominal receiver, engagement and restraint absent"
+      },
+      {
+        "eavesMm": 8050,
+        "pitchDeg": 50,
+        "borrowedRoofNormalMm": 620.7,
+        "addedLiningNormalMm": 15,
+        "planLossMm": 10,
+        "verticalLossMm": 20,
+        "coordinateMm": [
+          2827.5,
+          4022.5
+        ],
+        "clearanceMm": 2024.2958487301003,
+        "disposition": "REJECT_AS_INSTALLED_ROUTE: borrowed depth; nominal receiver, engagement and restraint absent"
+      }
+    ],
+    "furtherLocalDrop": {
+      "lossMm": 25,
+      "clearanceMm": 1999.2958487301003
+    },
+    "originalRoughCut": {
+      "archivedUndersideMm": 6550,
+      "verticalLossMm": 20,
+      "clearanceMm": -182
+    }
+  }
+}
