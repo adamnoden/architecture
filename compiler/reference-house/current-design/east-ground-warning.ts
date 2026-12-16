@@ -5,10 +5,13 @@ import type { DrawingSceneV2 } from '../../publication-drawing-v2/model.js'
 import type { eastGroundReceiving } from '../../../project/rwt/studies/east-ground-outfall.mjs'
 import { screenEastGroundWarningHydraulics } from '../../../project/rwt/studies/east-ground-warning-hydraulics.mjs'
 import { assessEastGroundWarningObservation } from '../../../project/rwt/studies/east-ground-warning-observation.mjs'
+import { assessEastGroundDownstream } from '../../../project/rwt/studies/east-ground-downstream.mjs'
 import { renderEastGroundWarningScenes } from './east-ground-warning-drawing.js'
 
 const paths = {
   geometry: 'project/rwt/studies/east-ground-warning.json',
+  downstreamGeometry: 'project/rwt/studies/east-ground-downstream.json',
+  downstreamMethod: 'project/rwt/studies/east-ground-downstream.mjs',
   had: 'project/had/studies/water-replan.json',
   observation: 'project/rwt/studies/east-ground-warning-observation.json',
   observationMethod: 'project/rwt/studies/east-ground-warning-observation.mjs',
@@ -49,6 +52,7 @@ interface Settings {
   readonly chamberWaterZMm: number | null
   readonly downstreamWaterZMm: number | null
   readonly sourceDigest: string
+  readonly downstreamFailure?: 'none' | 'high-blocked' | 'low-blocked' | 'shared-obstruction'
 }
 
 interface WarningReference {
@@ -65,11 +69,14 @@ type Diagnostic = { portId: string; code: string; message: string }
 
 function admitSettings(input: unknown): Settings {
   if (input === null || typeof input !== 'object' || Array.isArray(input) ||
-      Object.keys(input).length !== 4 ||
+      Object.keys(input).some(key => !['configuration', 'chamberWaterZMm', 'downstreamWaterZMm', 'sourceDigest', 'downstreamFailure'].includes(key)) ||
       !['configuration', 'chamberWaterZMm', 'downstreamWaterZMm', 'sourceDigest'].every(key => Object.hasOwn(input, key))) {
     throw new TypeError('East warning requires a configuration, two explicit nullable water levels and a source digest')
   }
   const value = input as Settings
+  if (value.downstreamFailure !== undefined && !['none', 'high-blocked', 'low-blocked', 'shared-obstruction'].includes(value.downstreamFailure)) {
+    throw new TypeError('Unknown east downstream failure case')
+  }
   if (!configurations.includes(value.configuration) ||
       [value.chamberWaterZMm, value.downstreamWaterZMm].some(z => z !== null && !Number.isFinite(z))) {
     throw new TypeError('East warning requires a known configuration and finite water levels or explicit null')
@@ -182,16 +189,30 @@ export function runEastGroundWarning(input: unknown, schedule: Schedule, referen
     chamberStageZMm: settings.chamberWaterZMm,
     terminalTailwaterZMm: settings.downstreamWaterZMm,
   })
+  const downstream = assessEastGroundDownstream({
+    expectedDatum: source.datum,
+    source: JSON.parse(binding[paths.downstreamGeometry].bytes.toString('utf8')),
+    mouths: candidate?.outletXMm != null ? {
+      high: { xMm: candidate.outletXMm, yRangeMm: [candidate.terminalEdgeXyMm![0][1], candidate.terminalEdgeXyMm![1][1]],
+        freeDischargeStageUpperExclusiveZMm: hydraulics ? hydraulics.terminalTailwaterUpperZMm : null },
+      low: { xMm: candidate.ordinaryLanePlanMm[0] + candidate.ordinaryLanePlanMm[2],
+        yRangeMm: [candidate.ordinaryLanePlanMm[1], candidate.ordinaryLanePlanMm[1] + candidate.ordinaryLanePlanMm[3]],
+        freeDischargeStageUpperExclusiveZMm: null },
+    } : null,
+    failure: settings.downstreamFailure,
+  })
   const geometry = observation.geometry
   const failedObservation = observation.optical.status === 'occluded' || observation.approach.status === 'blocked-or-unsupported' ||
     (geometry?.normalSeparationMm != null && geometry.normalSeparationMm <= 0)
   const rimReserveMm = candidate && settings.chamberWaterZMm !== null
     ? candidate.chamberRimZMm - settings.chamberWaterZMm : null
   const overtopsRim = rimReserveMm !== null && rimReserveMm <= 0
-  const status = !candidate || hydraulics?.status === 'rejected-declared-screen' || failedObservation || overtopsRim
+  const status = !candidate || hydraulics?.status === 'rejected-declared-screen' || failedObservation || overtopsRim || downstream.status === 'rejected'
     ? 'rejected' as const : 'withheld' as const
   const diagnostics = [
     ...holdDiagnostics,
+    ...downstream.failures.map(code => warningDiagnostic(code, 'The source-bound downstream receiving comparison rejects this failure case.')),
+    ...downstream.holds.map(code => warningDiagnostic(code, 'Downstream receiving geometry or evidence is missing; independence, warning and escape remain withheld.')),
     ...(!candidate ? [warningDiagnostic('EAST_WARNING_RETAINED_NO_WITNESS', 'The retained under-deck outlets have no authored visible warning or dry standing position.')] : []),
     ...(overtopsRim ? [warningDiagnostic('EAST_WARNING_CHAMBER_RIM_REACHED',
       'The chamber stage reaches its comparison rim. Retained water and directed discharge are withdrawn.')] : []),
@@ -222,7 +243,7 @@ export function runEastGroundWarning(input: unknown, schedule: Schedule, referen
   return {
     schema: 'rwt-east-ground-warning-result/1' as const,
     source: { datum: source.datum, archive: source.archive, inputs, sourceDigest, caseDigest, applicability: 'occupied-source-comparison-only' as const },
-    settings, status, diagnostics, hydraulics, observation, candidate, chamberRimReserveMm: rimReserveMm,
+    settings, status, diagnostics, hydraulics, observation, candidate, downstream, chamberRimReserveMm: rimReserveMm,
     warningPlanDrawing: bindDrawing(drawings.warningPlanDrawing),
     warningSectionDrawing: bindDrawing(drawings.warningSectionDrawing),
     warningBeforeHarm: 'withheld' as const,

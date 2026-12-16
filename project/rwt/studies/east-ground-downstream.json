@@ -1,0 +1,18 @@
+{
+  "schema": "rwt-east-ground-downstream-rejection/1",
+  "authority": "Building-side rejection contract only. Nulls are missing authored geometry; no downstream territory or outfall is adopted.",
+  "highRouteBeyondMouth": null,
+  "lowRouteBeyondMouth": null,
+  "sharedDownstreamObjects": null,
+  "separator": null,
+  "firstConnectedVulnerableOpening": null,
+  "dryEgress": null,
+  "drySideInspectionAndClearing": null,
+  "rejectedSensitivity": {
+    "authority": "Unadopted 100 mm divider sensitivity; finite ends, bottom and receiving routes were never established.",
+    "dividerThicknessMm": 100,
+    "dividerCrestZMm": -1740,
+    "sharedStageZMm": -1739
+  },
+  "datum": "Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm"
+}
