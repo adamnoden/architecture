@@ -9,8 +9,8 @@
     "label": "Wick Study lighting integration"
   },
   "claimedAt": "2026-12-16T00:57:24.353Z",
-  "heartbeatAt": "2026-12-16T01:56:50.315Z",
-  "expiresAt": "2026-12-16T03:56:50.315Z",
+  "heartbeatAt": "2026-12-16T02:57:30.904Z",
+  "expiresAt": "2026-12-16T04:57:30.904Z",
   "branch": "work/wick-study-lighting-occupied-recovery-20261216",
   "predecessor": {
     "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
@@ -36,8 +36,7 @@
   },
   "pr": 1822,
   "checkpoint": {
-    "evidence": "PR #1822 head193f30e6 tree24027f71 with 81640753 ancestor; 8 exact prior blobs, section and 5 focused pass",
-    "next": "Existing Wick 15-min monitor checks fresh exact protected CI; fresh main/head/lease preflight and expected-head merge only once green; hand off if unable to stay covered",
-    "blocker": "Exact protected CI; no hardware or supported replacement established"
+    "evidence": "Head cea48deaff88b013e888a8f380d1fca10f4024f4 joins current main d4868f05408f5553b2e995844815c0ae5bf4c3c6; all eight Study paths retained, five focused tests and occupied section reproduction pass. No replacement operation is established.",
+    "next": "15-minute staffing watch checks exact ordinary protected runs and main ancestry, then canonical preflight and expected-head merge if green. Physical handoff still requires fitted socket projection and complete supported operation."
   }
 }
