@@ -9,8 +9,8 @@
     "label": "Wick Study depth regression"
   },
   "claimedAt": "2026-12-18T08:06:02.615Z",
-  "heartbeatAt": "2026-12-18T08:07:38.107Z",
-  "expiresAt": "2026-12-18T09:37:38.107Z",
+  "heartbeatAt": "2026-12-18T09:24:59.179Z",
+  "expiresAt": "2026-12-18T10:54:59.179Z",
   "branch": "work/wick-study-depth-20261218",
   "predecessor": {
     "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
@@ -34,7 +34,7 @@
   },
   "pr": 1825,
   "checkpoint": {
-    "evidence": "Exact 29c899eb: PR1825 open draft, native occupied Study tests 6/6 pass against pinned main plus single test.",
-    "next": "Verify exact hosted Validate then native publication preflight, ready review and guarded merge if green. Do not claim replacement or lifecycle closure."
+    "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
+    "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
   }
 }
