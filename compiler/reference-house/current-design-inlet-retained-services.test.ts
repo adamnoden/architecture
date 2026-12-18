@@ -69,3 +69,40 @@ test('a real own-dogleg edit recomputes fitting reserves, quantities and exact r
  plant.pointsMm[5][0]-=1;plant.pointsMm[6][0]-=1
  assert.deepEqual(compareInletIndoorRouteCandidate(input,changed),before)
 })
+
+test('north-east Utility approach still crosses the independent Plant drop',()=>{
+ const paths=r.paths.map((p:any)=>({id:p.id,pointsMm:p.pointsMm}))
+ const utility=paths.find((p:any)=>p.id==='utility/upstream')
+ // Preserve both real source/valve endpoints and the vertical lead into the cut.
+ // One plan diagonal returns from the new drop, not a short second elbow leg.
+ const [source,upperSource,,,,,lowerValve,cut]=utility.pointsMm
+ utility.pointsMm=[source,upperSource,[11515,upperSource[1],2740],
+  [11515,2400,2740],[11515,2400,1020],lowerValve,cut]
+ const route=compareInletIndoorRouteCandidate(input,{schema:'had-indoor-route-candidate/1',paths})
+ const trial=route.paths.find(p=>p.id==='utility/upstream')!
+ const plant=route.paths.find(p=>p.id==='plant/downstream')!
+ assert.ok(trial.straightLeg84MmTakeoffScreen)
+ assert.deepEqual(plant.pointsMm,r.paths.find((p:any)=>p.id==='plant/downstream').pointsMm)
+ const retained=inletRouteRetainedServices(route,r.retainedServiceComparison.services)
+ assert.ok(!retained.failures.some(v=>v.path==='utility/upstream'&&'segment' in v&&v.segment===3))
+ const hit=route.nearestPair
+ assert.deepEqual([hit.a,hit.aSegment,hit.b,hit.bSegment],['utility/upstream',2,'plant/downstream',2])
+ assert.ok(Math.abs(hit.afterTwoJacketsAndSettingsMm-(15-100.1))<1e-8)
+ assert.ok(route.diagnostics.includes('INLET_INDOOR_ROUTE_COLLISION'))
+})
+
+test('fixed-Y west-shift comparison still fouls retained condensate',()=>{
+ const paths=r.paths.map((p:any)=>({id:p.id,pointsMm:p.pointsMm}))
+ const plant=paths.find((p:any)=>p.id==='plant/downstream')
+ const x=11520.45-Math.sqrt(100.1**2-52.95**2)
+ plant.pointsMm=plant.pointsMm.map((p:number[],k:number)=>k===2||k===3?[x,p[1],p[2]]:p)
+ const route=compareInletIndoorRouteCandidate(input,{schema:'had-indoor-route-candidate/1',paths})
+ const trial=route.paths.find(p=>p.id==='plant/downstream')!
+ assert.ok(Math.abs(trial.minimumLegMm-(x-11360))<1e-8)
+ assert.equal(trial.straightLeg84MmTakeoffScreen,false)
+ const retained=inletRouteRetainedServices(route,r.retainedServiceComparison.services)
+ const hit=retained.failures.find(v=>v.path==='plant/downstream'&&'segment' in v&&v.segment===2
+  &&v.obstacle==='actual-utility-fan-condensate'&&'obstacleSegment' in v&&v.obstacleSegment===3)
+ assert.ok(hit)
+ assert.ok(Math.abs(hit.reserveMm+37.55)<1e-8)
+})
