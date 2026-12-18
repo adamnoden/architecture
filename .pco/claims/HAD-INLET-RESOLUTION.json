@@ -9,11 +9,11 @@
     "label": "Wick Utility inlet recovery"
   },
   "claimedAt": "2026-12-18T08:42:00.017Z",
-  "heartbeatAt": "2026-12-18T08:45:11.415Z",
-  "expiresAt": "2026-12-18T10:15:11.415Z",
+  "heartbeatAt": "2026-12-18T09:42:41.345Z",
+  "expiresAt": "2026-12-18T11:12:41.345Z",
   "checkpoint": {
-    "evidence": "Draft PR #1826 exact head 00a20380812f6f48f63ff1ff0ed66a5c52bf6302; local 6/6, independent review clear; non-adoption, two reversible negative cases.",
-    "next": "Await exact-head hosted validation, then fresh canonical merge-check and protected merge only if all gates pass."
+    "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
+    "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
   },
   "branch": "work/wick-utility-inlet-20261218",
   "predecessor": {
