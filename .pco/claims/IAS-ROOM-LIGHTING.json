@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 36,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d0de7524-7c4a-46c3-8b8a-d4cb55b1f78c",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Study depth regression"
   },
   "claimedAt": "2026-12-18T08:06:02.615Z",
-  "heartbeatAt": "2026-12-18T09:24:59.179Z",
-  "expiresAt": "2026-12-18T10:54:59.179Z",
+  "heartbeatAt": "2026-12-18T09:42:09.940Z",
+  "expiresAt": "2026-12-18T09:42:09.940Z",
   "branch": "work/wick-study-depth-20261218",
   "predecessor": {
     "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
     "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
-  }
+  },
+  "releasedAt": "2026-12-18T09:42:09.940Z",
+  "releaseReason": "handoff"
 }
