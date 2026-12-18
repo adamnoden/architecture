@@ -9,11 +9,11 @@
     "label": "Wick Utility inlet recovery"
   },
   "claimedAt": "2026-12-18T08:42:00.017Z",
-  "heartbeatAt": "2026-12-18T08:42:00.017Z",
-  "expiresAt": "2026-12-18T10:12:00.017Z",
+  "heartbeatAt": "2026-12-18T08:45:11.415Z",
+  "expiresAt": "2026-12-18T10:15:11.415Z",
   "checkpoint": {
-    "evidence": "Exact 4b839a9: bounded negative for independent Utility drop through retained fan, maintenance and Plant-pipe field; no physical admission.",
-    "next": "Replay one fixed-endpoint Utility comparison and land only validated non-adoption evidence."
+    "evidence": "Draft PR #1826 exact head 00a20380812f6f48f63ff1ff0ed66a5c52bf6302; local 6/6, independent review clear; non-adoption, two reversible negative cases.",
+    "next": "Await exact-head hosted validation, then fresh canonical merge-check and protected merge only if all gates pass."
   },
   "branch": "work/wick-utility-inlet-20261218",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "MERGED PR1817 as76e9d0fb53aa07bf88ea44b0e526fad1c4bba54a; exact-head96a978b69954975275fc342f842cab6fb21d7851 all7 Validate49665701408 jobs PASS. Fresh canonical preflight00:37:44Z passed. All8 Plant files verified identical on main; remote head auto deletion checked. Request PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0 remains unsent. Package rejected;5/5 phase records unbound; geometry26/35/40 unchanged.",
       "next": "Bounded rejection and supplier-ready request complete. Keep broader HAD node OPEN. Only resume physical admission with exact factory article, usable volume/duty, B-to-port dimensions, qualified captive base/dock/receiver contacts and capture, full retained profile, actual CG/reactions and floor/threshold support. No external contact or procurement authorised by this packet."
     }
-  }
+  },
+  "pr": 1826
 }
