@@ -1,44 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 35,
-  "state": "released",
-  "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
+  "generation": 36,
+  "state": "claimed",
+  "leaseId": "d0de7524-7c4a-46c3-8b8a-d4cb55b1f78c",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study lighting integration"
+    "label": "Wick Study depth regression"
   },
-  "claimedAt": "2026-12-16T00:57:24.353Z",
-  "heartbeatAt": "2026-12-16T03:56:44.558Z",
-  "expiresAt": "2026-12-16T03:56:44.558Z",
-  "branch": "work/wick-study-lighting-occupied-recovery-20261216",
+  "claimedAt": "2026-12-18T08:06:02.615Z",
+  "heartbeatAt": "2026-12-18T08:06:02.615Z",
+  "expiresAt": "2026-12-18T09:36:02.615Z",
+  "branch": "work/wick-study-depth-20261218",
   "predecessor": {
-    "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
-    "generation": 34,
-    "branch": "work/giga-study-physical-bay-20261215",
-    "pr": 1819,
+    "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
+    "generation": 35,
+    "branch": "work/wick-study-lighting-occupied-recovery-20261216",
+    "pr": 1822,
     "checkpoint": {
-      "evidence": "PR #1819 head41a777a6a2d56648ed6a5a3aa29eeb77852ad2d2 treee7ab40a5; new5/5 existing11/11, independent held-scope review; protected49661220934 pending",
-      "next": "Observe protected validation, reacquire/verify ownership and normal fresh preflight before integration; physical development waits fitted socket projection",
-      "blocker": "No fitted socket projection, actual tooling, two-end interfaces or supported sequence; no replacement admission"
+      "evidence": "Head cea48deaff88b013e888a8f380d1fca10f4024f4 joins current main d4868f05408f5553b2e995844815c0ae5bf4c3c6; all eight Study paths retained, five focused tests and occupied section reproduction pass. No replacement operation is established.",
+      "next": "15-minute staffing watch checks exact ordinary protected runs and main ancestry, then canonical preflight and expected-head merge if green. Physical handoff still requires fitted socket projection and complete supported operation."
     }
   },
   "recoverySource": {
-    "leaseId": "94054920-41db-44b9-a382-f49879ecedc0",
-    "generation": 34,
-    "branch": "work/giga-study-physical-bay-20261215",
-    "pr": 1819,
+    "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
+    "generation": 35,
+    "branch": "work/wick-study-lighting-occupied-recovery-20261216",
+    "pr": 1822,
     "checkpoint": {
-      "evidence": "PR #1819 head41a777a6a2d56648ed6a5a3aa29eeb77852ad2d2 treee7ab40a5; new5/5 existing11/11, independent held-scope review; protected49661220934 pending",
-      "next": "Observe protected validation, reacquire/verify ownership and normal fresh preflight before integration; physical development waits fitted socket projection",
-      "blocker": "No fitted socket projection, actual tooling, two-end interfaces or supported sequence; no replacement admission"
+      "evidence": "Head cea48deaff88b013e888a8f380d1fca10f4024f4 joins current main d4868f05408f5553b2e995844815c0ae5bf4c3c6; all eight Study paths retained, five focused tests and occupied section reproduction pass. No replacement operation is established.",
+      "next": "15-minute staffing watch checks exact ordinary protected runs and main ancestry, then canonical preflight and expected-head merge if green. Physical handoff still requires fitted socket projection and complete supported operation."
     }
-  },
-  "pr": 1822,
-  "checkpoint": {
-    "evidence": "Head cea48deaff88b013e888a8f380d1fca10f4024f4 joins current main d4868f05408f5553b2e995844815c0ae5bf4c3c6; all eight Study paths retained, five focused tests and occupied section reproduction pass. No replacement operation is established.",
-    "next": "15-minute staffing watch checks exact ordinary protected runs and main ancestry, then canonical preflight and expected-head merge if green. Physical handoff still requires fitted socket projection and complete supported operation."
-  },
-  "releasedAt": "2026-12-16T03:56:44.558Z",
-  "releaseReason": "handoff"
+  }
 }
