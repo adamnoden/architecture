@@ -70,7 +70,7 @@ test('a real own-dogleg edit recomputes fitting reserves, quantities and exact r
  assert.deepEqual(compareInletIndoorRouteCandidate(input,changed),before)
 })
 
-test('north-east Utility drop still hits the retained independent Plant pipe',()=>{
+test('north-east Utility approach still crosses the independent Plant drop',()=>{
  const paths=r.paths.map((p:any)=>({id:p.id,pointsMm:p.pointsMm}))
  const utility=paths.find((p:any)=>p.id==='utility/upstream')
  // Preserve both real source/valve endpoints and the vertical lead into the cut.
@@ -91,7 +91,7 @@ test('north-east Utility drop still hits the retained independent Plant pipe',()
  assert.ok(route.diagnostics.includes('INLET_INDOOR_ROUTE_COLLISION'))
 })
 
-test('minimum west shift at fixed Y does not clear retained Plant condensate',()=>{
+test('fixed-Y west-shift comparison still fouls retained condensate',()=>{
  const paths=r.paths.map((p:any)=>({id:p.id,pointsMm:p.pointsMm}))
  const plant=paths.find((p:any)=>p.id==='plant/downstream')
  const x=11520.45-Math.sqrt(100.1**2-52.95**2)
