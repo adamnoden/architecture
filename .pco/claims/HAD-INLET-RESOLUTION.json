@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 101,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
   "holder": {
     "kind": "chatgpt",
     "label": "Wick Utility inlet recovery"
   },
   "claimedAt": "2026-12-18T08:42:00.017Z",
-  "heartbeatAt": "2026-12-18T09:42:41.345Z",
-  "expiresAt": "2026-12-18T11:12:41.345Z",
+  "heartbeatAt": "2026-12-18T10:56:10.608Z",
+  "expiresAt": "2026-12-18T10:56:10.608Z",
   "checkpoint": {
     "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
     "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
@@ -36,5 +36,7 @@
       "next": "Bounded rejection and supplier-ready request complete. Keep broader HAD node OPEN. Only resume physical admission with exact factory article, usable volume/duty, B-to-port dimensions, qualified captive base/dock/receiver contacts and capture, full retained profile, actual CG/reactions and floor/threshold support. No external contact or procurement authorised by this packet."
     }
   },
-  "pr": 1826
+  "pr": 1826,
+  "releasedAt": "2026-12-18T10:56:10.608Z",
+  "releaseReason": "handoff"
 }
