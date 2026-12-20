@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 37,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-20T22:56:33.596Z",
-  "heartbeatAt": "2026-12-20T22:56:33.596Z",
-  "expiresAt": "2026-12-20T23:41:33.596Z",
+  "heartbeatAt": "2026-12-20T22:58:25.285Z",
+  "expiresAt": "2026-12-20T22:58:25.285Z",
   "predecessor": {
     "leaseId": "d0de7524-7c4a-46c3-8b8a-d4cb55b1f78c",
     "generation": 36,
@@ -30,5 +30,7 @@
       "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
       "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
     }
-  }
+  },
+  "releasedAt": "2026-12-20T22:58:25.285Z",
+  "releaseReason": "completed"
 }
