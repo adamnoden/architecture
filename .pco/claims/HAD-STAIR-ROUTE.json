@@ -1,45 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 13,
-  "state": "released",
-  "leaseId": "d7dfad57-877f-44a1-8624-726f13a5127b",
+  "generation": 14,
+  "state": "claimed",
+  "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
   "holder": {
     "kind": "chatgpt",
-    "label": "North corridor loft integration"
+    "label": "Retain existing roof; remove loft scope"
   },
-  "claimedAt": "2026-12-20T13:57:37.723Z",
-  "heartbeatAt": "2026-12-20T17:10:43.219Z",
-  "expiresAt": "2026-12-20T17:10:43.219Z",
-  "branch": "work/had-north-corridor-20261220",
+  "claimedAt": "2026-12-20T18:08:16.935Z",
+  "heartbeatAt": "2026-12-20T18:08:16.935Z",
+  "expiresAt": "2026-12-20T18:53:16.935Z",
+  "checkpoint": {
+    "evidence": "Direct owner scope decision recorded in #1673 comment 7891809545. Previous g13 completed merged #1828; roof, north corridor and lower stair remain.",
+    "next": "Bind live no-loft section scope and visible assertions. Preserve historical comparisons and lower stair. Open bounded branch; require exact CI and fresh preflight before merge."
+  },
+  "branch": "work/ovid-retain-roof-no-loft-20261220",
   "predecessor": {
-    "leaseId": "6e38a0b6-e058-4959-95ba-61cb647b6454",
-    "generation": 12,
-    "branch": "work/wick-loft-post-rainwater-recovery-20261216",
-    "pr": 1823,
+    "leaseId": "d7dfad57-877f-44a1-8624-726f13a5127b",
+    "generation": 13,
+    "branch": "work/had-north-corridor-20261220",
+    "pr": 1828,
     "checkpoint": {
-      "evidence": "PR #1823 exact c22f0603 tree34fc7427; combined 81640753 and 87c700c2; 20 focused checks, 15 byte-exact Plant/RWT outputs, +5/+3/-1 SW200",
-      "next": "Existing Wick 15-minute watch owns exact protected validation; require fresh canonical preflight and expected-head merge, otherwise hand off safely.",
-      "blocker": "Fresh protected CI; no authentic complete loft route or bearing geometry admitted."
+      "evidence": "PR #1828 merged as aef07e0678d72796fa419b3781d8e135c93c9892. Main tree 037f895a70743c7f576c70d8a5b1d99e8c571f92 equals validated joined 9ee43314; run 50643615505 and live preflight passed.",
+      "next": "Bind one same-basis section for a useful lower loft destination and non-stacked turn under the retained roof. Carry the east X7400 transfer, west edge and fitted Study separately into that revision.",
+      "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
     }
   },
   "recoverySource": {
-    "leaseId": "6e38a0b6-e058-4959-95ba-61cb647b6454",
-    "generation": 12,
-    "branch": "work/wick-loft-post-rainwater-recovery-20261216",
-    "pr": 1823,
+    "leaseId": "d7dfad57-877f-44a1-8624-726f13a5127b",
+    "generation": 13,
+    "branch": "work/had-north-corridor-20261220",
+    "pr": 1828,
     "checkpoint": {
-      "evidence": "PR #1823 exact c22f0603 tree34fc7427; combined 81640753 and 87c700c2; 20 focused checks, 15 byte-exact Plant/RWT outputs, +5/+3/-1 SW200",
-      "next": "Existing Wick 15-minute watch owns exact protected validation; require fresh canonical preflight and expected-head merge, otherwise hand off safely.",
-      "blocker": "Fresh protected CI; no authentic complete loft route or bearing geometry admitted."
+      "evidence": "PR #1828 merged as aef07e0678d72796fa419b3781d8e135c93c9892. Main tree 037f895a70743c7f576c70d8a5b1d99e8c571f92 equals validated joined 9ee43314; run 50643615505 and live preflight passed.",
+      "next": "Bind one same-basis section for a useful lower loft destination and non-stacked turn under the retained roof. Carry the east X7400 transfer, west edge and fitted Study separately into that revision.",
+      "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
     }
-  },
-  "pr": 1828,
-  "checkpoint": {
-    "evidence": "PR #1828 merged as aef07e0678d72796fa419b3781d8e135c93c9892. Main tree 037f895a70743c7f576c70d8a5b1d99e8c571f92 equals validated joined 9ee43314; run 50643615505 and live preflight passed.",
-    "next": "Bind one same-basis section for a useful lower loft destination and non-stacked turn under the retained roof. Carry the east X7400 transfer, west edge and fitted Study separately into that revision.",
-    "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
-  },
-  "releasedAt": "2026-12-20T17:10:43.219Z",
-  "releaseReason": "handoff"
+  }
 }
