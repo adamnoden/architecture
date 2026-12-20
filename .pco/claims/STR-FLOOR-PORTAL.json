@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-20T23:16:46.293Z",
-  "heartbeatAt": "2026-12-20T23:16:46.293Z",
-  "expiresAt": "2026-12-21T00:01:46.293Z",
+  "heartbeatAt": "2026-12-20T23:18:20.858Z",
+  "expiresAt": "2026-12-21T00:03:20.858Z",
   "branch": "work/str-portal-binding-review-20261220",
   "predecessor": {
     "leaseId": "0338955e-20a1-41f9-b8fc-31d93bfb91bc",
@@ -26,5 +26,11 @@
       "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
       "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
     }
+  },
+  "pr": 1830,
+  "checkpoint": {
+    "evidence": "PR #1830 head 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact patch passed all 13 steel/precast tests and typecheck.",
+    "next": "Resume PR #1830 only. Require independent approval, current head and base checks, updated lease declaration and live merge preflight.",
+    "blocker": "Review and validation run 50693729840 pending."
   }
 }
