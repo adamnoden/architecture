@@ -1,38 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 101,
-  "state": "released",
-  "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
+  "generation": 102,
+  "state": "claimed",
+  "leaseId": "7e996534-33ae-407c-ad38-c11d13a81355",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick integrate verified loft bearing evidence"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-15T01:12:29.303Z",
-  "heartbeatAt": "2026-12-15T03:10:51.783Z",
-  "expiresAt": "2026-12-15T03:10:51.783Z",
-  "branch": "work/wick-loft-bearing-20261215",
+  "claimedAt": "2026-12-20T22:35:08.358Z",
+  "heartbeatAt": "2026-12-20T22:35:08.358Z",
+  "expiresAt": "2026-12-20T23:20:08.358Z",
   "predecessor": {
-    "leaseId": "1dc85d58-1971-4253-9455-b39f195b535e",
-    "generation": 100,
-    "branch": "work/wick-loft-bearing-20261214"
-  },
-  "recoverySource": {
-    "leaseId": "c4efa2e9-922e-4e62-a839-581e87c1654c",
-    "generation": 99,
-    "branch": "work/giga-north-loggia-seat-20261213",
-    "pr": 1787,
+    "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
+    "generation": 101,
+    "branch": "work/wick-loft-bearing-20261215",
+    "pr": 1804,
     "checkpoint": {
-      "evidence": "PR #1787 at dd7e1fa0ae37bf3d05d82d27cc62bf1c73591e68; seven reviewed files byte-identical; previous full and parallel checks passed",
-      "next": "Verify current exact-head full CI and canonical preflight, then merge and release",
-      "blocker": "Current hosted validation active after clean base reconciliation"
+      "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
+      "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
     }
   },
-  "pr": 1804,
-  "checkpoint": {
-    "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
-    "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
-  },
-  "releasedAt": "2026-12-15T03:10:51.783Z",
-  "releaseReason": "completed"
+  "recoverySource": {
+    "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
+    "generation": 101,
+    "branch": "work/wick-loft-bearing-20261215",
+    "pr": 1804,
+    "checkpoint": {
+      "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
+      "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
+    }
+  }
 }
