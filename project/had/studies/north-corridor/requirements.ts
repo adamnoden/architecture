@@ -1,4 +1,4 @@
-import type { PlanRequirements } from '../../../../compiler/reference-house/current-design/plan-requirements.js'
+import type { PlanRequirements } from '../../../../compiler/reference-house/plan-requirements.js'
 import { readGeorgianDesignSnapshot } from '../../../../compiler/reference-house/current-design/georgian-source.js'
 import type { DesignSnapshot, StoreyObjectId } from '../../../../compiler/reference-house/current-design/snapshot.js'
 import { createNorthCorridorCandidate, northCorridorIds as ids } from './source.js'

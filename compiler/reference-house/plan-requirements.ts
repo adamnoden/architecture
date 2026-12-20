@@ -1,8 +1,8 @@
-import { sha256SemanticFingerprint } from '../../core/identity.js'
-import { inspectResolvedHostedOpening } from '../construction-bay/opening-inspection.js'
-import { compileCurrentDesignBundle } from './compile.js'
-import { resolveCurrentDesign } from './resolve.js'
-import { lookupDesignWall, type DesignSnapshot, type StoreyId, type StoreyObjectId } from './snapshot.js'
+import { sha256SemanticFingerprint } from '../core/identity.js'
+import { inspectResolvedHostedOpening } from './construction-bay/opening-inspection.js'
+import { compileCurrentDesignBundle } from './current-design/compile.js'
+import { resolveCurrentDesign } from './current-design/resolve.js'
+import { lookupDesignWall, type DesignSnapshot, type StoreyId, type StoreyObjectId } from './current-design/snapshot.js'
 
 type Point = readonly [number, number]
 type Interval = readonly [number, number]

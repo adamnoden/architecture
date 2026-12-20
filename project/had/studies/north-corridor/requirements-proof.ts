@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import { compileCandidatePlanRequirements } from '../../../../compiler/reference-house/current-design/plan-requirements.js'
+import { compileCandidatePlanRequirements } from '../../../../compiler/reference-house/plan-requirements.js'
 import { createNorthCorridorCandidate } from './source.js'
 import { readNorthCorridorRequirements } from './requirements.js'
 

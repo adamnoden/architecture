@@ -4,7 +4,7 @@ import test from 'node:test'
 import { applyDesignEdit, editBase, loadDesignDraft, replayDesignEdit, saveDesignDraft, type EditConsumer } from './current-design/edit.js'
 import { createFreeStandingPartitionSpecimen } from './current-design/editor-specimen.js'
 import { readGeorgianDesignSnapshot } from './current-design/georgian-source.js'
-import { compileCandidatePlanRequirements, type PlanRequirements } from './current-design/plan-requirements.js'
+import { compileCandidatePlanRequirements, type PlanRequirements } from './plan-requirements.js'
 import { admitDesignSnapshot, type DesignSnapshot } from './current-design/snapshot.js'
 
 const corridorWall = 'FIRST/corridor-wall'

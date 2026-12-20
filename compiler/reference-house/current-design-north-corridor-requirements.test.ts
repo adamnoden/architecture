@@ -4,7 +4,7 @@ import test from 'node:test'
 import { createNorthCorridorCandidate, northCorridorIds as ids } from '../../project/had/studies/north-corridor/source.js'
 import { readNorthCorridorRequirements } from '../../project/had/studies/north-corridor/requirements.js'
 import { applyDesignEdit, editBase, loadDesignDraft, replayDesignEdit, saveDesignDraft } from './current-design/edit.js'
-import { compileCandidatePlanRequirements } from './current-design/plan-requirements.js'
+import { compileCandidatePlanRequirements } from './plan-requirements.js'
 import type { DesignSnapshot } from './current-design/snapshot.js'
 
 const requirements = readNorthCorridorRequirements()
