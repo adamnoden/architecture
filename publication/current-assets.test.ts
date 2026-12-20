@@ -204,3 +204,14 @@ test('book elevations and section regenerate the exact current gallery geometry 
       ? { ...opening, widthMm: opening.widthMm - 10 } : opening) } } }
   assert.throws(() => compilePublicationArchitectureAssets(stale), /differs from the current Georgian layout/)
 })
+
+
+test('current book sections retain the roof and floor without a loft storage deck', () => {
+  for (const view of ['PRINCIPAL', 'SERVICE-SECTION'] as const) {
+    const ids = createLayoutFamilyScene(view, 100).primitives.map(({ id }) => id)
+    assert.ok(!ids.some(id => id.startsWith('storage-deck-')), `${view}: loft storage deck`)
+    for (const prefix of ['section-roof-', 'roof-ceiling-', 'first-floor-']) {
+      assert.ok(ids.some(id => id.startsWith(prefix)), `${view}: missing ${prefix}`)
+    }
+  }
+})

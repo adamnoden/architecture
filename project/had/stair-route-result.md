@@ -1,5 +1,7 @@
 # A source-bound ground-to-first stair comparison
 
+**Current owner scope, 20 December 2026:** retain the existing roof and drop the loft, its stair and its storage deck. Retain the north corridor without a walk-in wardrobe and the ground-to-first stair. The loft trials and any recommendations for their next iteration below are historical comparisons, not live work. This decision does not release the lower stair interfaces or the separate Study, structural or guarding holds. [Owner scope record](https://github.com/adamnoden/architecture/issues/1673#issuecomment-7891809545).
+
 **Disposition: retain a digital comparison, not the selected house.** This implements an opt-in stair-route stage on the nominal Rev 02 basis. It does not adopt a new plan, section, structural arrangement, service route or loft. The separate occupied stair is still a different source, not an alternative in this nominal study.
 
 The existing bounded case preserves the failing walking screen. The preferred trial moves the start 200 mm north, shortens the midlanding to 1,435 mm, explicitly authors a 2,400 × 4,135 mm aperture and re-hands the south courtyard doors outward on their unchanged host. The north end and ground/first floor datums stay fixed. The represented minimum headroom is 2,927.5 mm; upper arrival is 1,320 mm. The declared body and fixed-orientation payload screens are conditional geometric witnesses. Shortening upper arrival to 1,020 mm fails its 1,100 mm screen; moving the stair back in the fixed candidate aperture restores walking failure.

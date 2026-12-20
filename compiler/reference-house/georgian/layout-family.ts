@@ -194,7 +194,9 @@ export function layoutSectionAt(x:number){
  const floorRuns=court?[[e,c.y-e],[c.y+c.depth+e,d.shell-e]]:[[e,d.shell-e]]
  const voidCut=x>entryVoid.x&&x<entryVoid.x+entryVoid.width
  const firstFloorRuns=floorRuns.flatMap(([a,b])=>!voidCut||b<=entryVoid.y||a>=entryVoid.y+entryVoid.depth?[[a,b]]:[[a,entryVoid.y],[entryVoid.y+entryVoid.depth,b]].filter(([a,b])=>b>a))
- const storageDeckRuns=floorRuns.map(([a,b])=>[Math.max(a,1000),Math.min(b,d.shell-1000)]).map(([a,b],i)=>court?(i===0?[a,c.y-1000]:[c.y+c.depth+1000,b]):[a,b]).filter(([a,b])=>b>a)
+ // The retained roof encloses an unoccupied void, not a storage deck.
+ // Pass an intentional empty list; omission would use the historical exemplar defaults.
+ const storageDeckRuns:number[][]=[]
  return {x,court,walls,partitions,floorRuns,firstFloorRuns,storageDeckRuns,voidCut}
 }
 export const roofHeight=(distance:number)=>ringRoofHeightAtDistance(roofHeightSource(),distance)
