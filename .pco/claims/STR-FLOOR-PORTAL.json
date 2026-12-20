@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 103,
-  "state": "released",
-  "leaseId": "0338955e-20a1-41f9-b8fc-31d93bfb91bc",
+  "generation": 104,
+  "state": "claimed",
+  "leaseId": "de67ce45-68e2-4bc0-9b9b-4a511f4f4bd7",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-20T23:12:33.273Z",
-  "heartbeatAt": "2026-12-20T23:14:41.083Z",
-  "expiresAt": "2026-12-20T23:14:41.083Z",
-  "branch": "work/str-portal-binding-20261220",
+  "claimedAt": "2026-12-20T23:16:46.293Z",
+  "heartbeatAt": "2026-12-20T23:16:46.293Z",
+  "expiresAt": "2026-12-21T00:01:46.293Z",
+  "branch": "work/str-portal-binding-review-20261220",
   "predecessor": {
-    "leaseId": "7e996534-33ae-407c-ad38-c11d13a81355",
-    "generation": 102
+    "leaseId": "0338955e-20a1-41f9-b8fc-31d93bfb91bc",
+    "generation": 103,
+    "branch": "work/str-portal-binding-20261220"
   },
   "recoverySource": {
     "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
@@ -25,7 +26,5 @@
       "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
       "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
     }
-  },
-  "releasedAt": "2026-12-20T23:14:41.083Z",
-  "releaseReason": "handoff"
+  }
 }
