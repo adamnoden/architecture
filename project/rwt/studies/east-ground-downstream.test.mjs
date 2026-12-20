@@ -68,6 +68,7 @@ test('route aliases, a shared terminal and a shared backwater domain reject inde
     [{ terminal: 'FIRST-DESTINATION' }, 'SHARED_DOWNSTREAM_TERMINAL'],
     [{ backwaterDomain: 'Flood-A' }, 'SHARED_DOWNSTREAM_BACKWATER_DOMAIN'],
     [{ path: ['first-destination'] }, 'SHARED_DOWNSTREAM_ROUTE_COMPONENT'],
+    [{ path: ['flood-a'] }, 'SHARED_DOWNSTREAM_ROUTE_COMPONENT'],
   ]) {
     const result = compareTopology({ low: { ...topology.low, ...low } })
     assert.deepEqual(result.failures, [code])

@@ -26,7 +26,7 @@ function canonicalReceivingTopology(topology) {
   }
   const high = route(topology.high)
   const low = route(topology.low)
-  const allObjects = value => new Set([...(value.path ?? []), value.terminal].filter(id => id !== null))
+  const allObjects = value => new Set([...(value.path ?? []), value.terminal, value.backwaterDomain].filter(id => id !== null))
   const lowObjects = allObjects(low)
   const sharedObjectIds = [...allObjects(high)].filter(id => lowObjects.has(id))
   const sharedTerminalId = high.terminal === low.terminal ? high.terminal : null
@@ -69,7 +69,7 @@ export function assessEastGroundDownstream({ source, mouths, expectedDatum, fail
   const receiverTopology = canonicalReceivingTopology(source.receiverTopology)
   if (receiverTopology) {
     const { high, low, sharedObjectIds, sharedTerminalId, sharedBackwaterDomainId } = receiverTopology
-    if (sharedObjectIds.some(id => id !== sharedTerminalId)) failures.push('SHARED_DOWNSTREAM_ROUTE_COMPONENT')
+    if (sharedObjectIds.some(id => id !== sharedTerminalId && id !== sharedBackwaterDomainId)) failures.push('SHARED_DOWNSTREAM_ROUTE_COMPONENT')
     if (sharedTerminalId !== null) failures.push('SHARED_DOWNSTREAM_TERMINAL')
     if (sharedBackwaterDomainId !== null) failures.push('SHARED_DOWNSTREAM_BACKWATER_DOMAIN')
     const incomplete = route => route.path === null || route.path.includes(null) ||
