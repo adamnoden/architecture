@@ -9,8 +9,8 @@
     "label": "North corridor loft integration"
   },
   "claimedAt": "2026-12-20T13:57:37.723Z",
-  "heartbeatAt": "2026-12-20T14:36:39.134Z",
-  "expiresAt": "2026-12-20T16:36:39.134Z",
+  "heartbeatAt": "2026-12-20T14:49:59.798Z",
+  "expiresAt": "2026-12-20T16:49:59.798Z",
   "branch": "work/had-north-corridor-20261220",
   "predecessor": {
     "leaseId": "6e38a0b6-e058-4959-95ba-61cb647b6454",
@@ -36,8 +36,8 @@
   },
   "pr": 1828,
   "checkpoint": {
-    "evidence": "Exact 1e2f349bce850dee0138519fb2ef18f2d4065d05: independent clean review, native evidence, finite editor, publication and plate companion pass; run 50635990033",
-    "next": "Await ground editor and full health; exact canonical publication preflight and guarded squash once all gates clear",
-    "blocker": "Hosted ground/editor and full health. Installed stair, carry, east/west support and fitted Study remain held."
+    "evidence": "Exact 1e2f349bce850dee0138519fb2ef18f2d4065d05, run 50635990033: publication, native, ground editor, finite editor and plate companion pass. Independent review passed.",
+    "next": "Wait for exact full health and hosted preflight, then fresh local canonical preflight and guarded squash",
+    "blocker": "Full repository health still executing. Physical stair, carry, supports and fitted Study remain open."
   }
 }
