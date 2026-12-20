@@ -1,0 +1,194 @@
+{
+  "schema": "north-corridor-west-section/1",
+  "units": "mm",
+  "datum": "south-west-at-ground-floor",
+  "status": "held-no-bound-structural-receiver",
+  "basis": {
+    "nominalCandidate": {
+      "kind": "contrast-specimen",
+      "id": "SPECIMEN-NORTH-CORRIDOR",
+      "state": "candidate"
+    },
+    "designDigest": "e7cbb2f2528d7adbfd01faf8acb3be46094973065b29e77e303e0eed8f8ea98f",
+    "nominalStair": "RH-LAYOUT-REVISION-02",
+    "sourceBlobs": {
+      "project/had/studies/open-north-loggia.json": "25faad2c4d40df2b7da7212f73808843a88d2f52",
+      "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+      "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+      "project/str/studies/current-house-floor-stops.json": "eaa3b7ac8fadb9583fb1bf6810495ac3ea4bbbb2",
+      "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+      "project/had/studies/north-corridor/source.ts": "99dd4d92d198795b5f0574ffe08d4ef16d7c0f70"
+    }
+  },
+  "nominal": {
+    "cutXmm": 2670,
+    "returnId": "FIRST/north-corridor-west-return",
+    "returnAxisXmm": 2732.5,
+    "returnYmm": [
+      8230,
+      9205
+    ],
+    "returnFinishedXmm": [
+      2670,
+      2795
+    ],
+    "betweenCrossWallFacesMm": 850,
+    "onlyPlanProjection": {
+      "stairXmm": [
+        417.5,
+        2817.5
+      ],
+      "stairYmm": [
+        3832.5,
+        8167.5
+      ],
+      "midlandingYmm": [
+        6532.5,
+        8167.5
+      ],
+      "midlandingZmm": 1725
+    },
+    "shoulderSouthFaceYmm": 8167.5,
+    "firstFFL": 3450,
+    "longitudinalGroundPartitionOnReturnAxis": null
+  },
+  "masonrySensitivity": {
+    "coreMm": 140,
+    "finishesMm": [
+      27,
+      27
+    ],
+    "corridorSideFaceXmm": 2795,
+    "finishedXmm": [
+      2601,
+      2795
+    ],
+    "coreXmm": [
+      2628,
+      2768
+    ],
+    "loadedSectionXmm": 2698,
+    "coreIntrusionAtUnchangedShoulderAxisMm": 7.5,
+    "finishIntrusionAtUnchangedShoulderAxisMm": 34.5,
+    "minimumShoulderAxisYmmBeforeSettingAllowance": 8264.5,
+    "leadingShoulderCoreYmm": 8194.5,
+    "grossReserveFromStairToCoreMm": 27
+  },
+  "occupiedComparison": {
+    "rawOpeningXmm": [
+      417.5,
+      2817.5
+    ],
+    "rawOpeningYmm": [
+      4432.5,
+      8767.5
+    ],
+    "finishedOpeningNorthYmm": 8755.5,
+    "solidRearCoreYmm": [
+      8782.5,
+      8922.5
+    ],
+    "overlapAlongReturnCentreLineMm": 140,
+    "directReceivingBands": [
+      {
+        "id": "stair-trimmer",
+        "xMm": [
+          2817.5,
+          3017.5
+        ],
+        "unchangedAxisCoreGapMm": 15,
+        "unchangedAxisCoreOverlapMm": 0,
+        "preservedHallFaceCoreGapMm": 49.5,
+        "preservedHallFaceCoreOverlapMm": 0
+      },
+      {
+        "id": "wet-collector",
+        "xMm": [
+          2802.5,
+          3002.5
+        ],
+        "unchangedAxisCoreGapMm": 0,
+        "unchangedAxisCoreOverlapMm": 0,
+        "preservedHallFaceCoreGapMm": 34.5,
+        "preservedHallFaceCoreOverlapMm": 0
+      },
+      {
+        "id": "protected-stair-wall",
+        "xMm": [
+          2844.5,
+          2944.5
+        ],
+        "unchangedAxisCoreGapMm": 42,
+        "unchangedAxisCoreOverlapMm": 0,
+        "preservedHallFaceCoreGapMm": 76.5,
+        "preservedHallFaceCoreOverlapMm": 0
+      }
+    ],
+    "ifNewSlabProjectsOverOldOccupiedMidlanding": {
+      "bareSoffitZmm": 3170,
+      "occupiedMidlandingZmm": 1725,
+      "bareHeadroomMm": 1445,
+      "shortOfWalkingScreenMm": 555
+    },
+    "firstFFL": 3450
+  },
+  "receivingTest": {
+    "scope": "Separate concrete development trial. Source support territories locate the proposed load path. Contact and resistance remain unverified.",
+    "infillExtentYmmIfRebindingOccupiedFloorToNominalNorthEdge": [
+      8167.5,
+      8767.5
+    ],
+    "differenceOfNorthEdgesMm": 600,
+    "slabBenchmarkZmm": [
+      3170,
+      3370
+    ],
+    "west": {
+      "contactBandXmm": [
+        262.5,
+        402.5
+      ],
+      "groundGrid": "outer-W",
+      "heads": [
+        "P15",
+        "P16"
+      ]
+    },
+    "east": {
+      "contactBandXmm": [
+        2817.5,
+        3017.5
+      ],
+      "groundGrid": "stair-post",
+      "heads": [
+        "P46",
+        "P47"
+      ]
+    },
+    "separateNorthStrip": {
+      "rectXYXYMm": [
+        332.5,
+        8852.5,
+        2902.5,
+        11667.5
+      ],
+      "contactBandXmm": [
+        2802.5,
+        3002.5
+      ],
+      "groundGrid": "wet",
+      "heads": [
+        "P47",
+        "P24"
+      ]
+    },
+    "missing": [
+      "Revised mounted stair and carrying clearance on the same basis",
+      "Infill and edge bars, seat engagement, restraint and edge load transfer",
+      "Recomputed reactions and competing loads down trimmer, wet collector, masonry and grid"
+    ],
+    "installedBearing": null,
+    "meshAndAnchorage": null,
+    "structuralAcceptance": false
+  }
+}

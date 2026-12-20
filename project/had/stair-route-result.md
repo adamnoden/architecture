@@ -84,3 +84,7 @@ The 20 ordinary compile replays match the entire previous stair-stage results. T
 - The independent historical folio checker already failed on unmodified `303e3adf` for the old saved-document source anchor. The unchanged folio also refuses the new input; neither its pins nor its previously issued artefact have been reissued or silently promoted. The exact publication PR must still pass the repository's usual hosted checks and fresh canonical preflight.
 
 This packet remains started for bounded review, not closed as selected stair, coordinated house or construction evidence.
+
+## Selected north-corridor plan
+
+The [north-corridor study](studies/north-corridor/README.md) records the owner-selected first-floor arrangement with independent bedroom doors, both privacy returns and the walk-in wardrobe absorbed into the principal room. The study uses the ordinary authored-plan compiler as a candidate and retains separate evidence for the loft arrival, east collector, west return and Ground Study opening. The physical route remains held and this packet stays started.
