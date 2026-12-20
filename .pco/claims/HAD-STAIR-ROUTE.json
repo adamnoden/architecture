@@ -9,12 +9,12 @@
     "label": "Retain existing roof; remove loft scope"
   },
   "claimedAt": "2026-12-20T18:08:16.935Z",
-  "heartbeatAt": "2026-12-20T18:09:55.491Z",
-  "expiresAt": "2026-12-20T18:54:55.491Z",
+  "heartbeatAt": "2026-12-20T18:39:57.975Z",
+  "expiresAt": "2026-12-20T19:24:57.975Z",
   "checkpoint": {
-    "evidence": "PR #1829 exact head 32042334d0d201fd9ef9d203852b068aa9c683da implements omission of storage overlay from current sections, adds roof/ceiling/lower-floor assertions and scopes old loft comparisons as historical. Six paths only; old work preserved.",
-    "next": "Validate exact-head hosted full suite and fresh publication preflight against actual main; only then merge using the validated SHA. Check publication outputs rather than sending editions.",
-    "blocker": "No valid architecture checkout in the selected cloud; ordinary native local tool and merge-check unavailable. No physical gate or lower stair acceptance claimed."
+    "evidence": "Exact refreshed PR #1829 head df1a923e620d61e4708c39effae9082c58508b6b: source binding change only in 8 saved documents and deterministic evidence identities. Hosted publication/typography, ground loads/editor, native evidence/adapters and all scoped companion workflows including finite wind green on 18:39 read.",
+    "next": "Full repository health and finite joint/saved room editor still running in 50661720576. Verify successful exact fresh Canonical publication preflight before guarded merge. Keep lower stair and historic evidence unchanged.",
+    "blocker": "Remaining two exact protected jobs and fresh canonical preflight. No admission of physical structure, roof access or loft."
   },
   "branch": "work/ovid-retain-roof-no-loft-20261220",
   "predecessor": {
