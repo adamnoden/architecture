@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import test from 'node:test';
 import { screenEastGroundWarningHydraulics } from './east-ground-warning-hydraulics.mjs';
 
@@ -57,6 +58,27 @@ test('terminal tailwater can independently remove free discharge with identical 
   assert.deepEqual(submerged.failures, ['terminal-tailwater-submerges-outlet']);
   assert.deepEqual(submerged.rows, free.rows);
   assert.equal(submerged.terminalTailwaterReserveMm, 0);
+});
+
+test('continuous high floor drains to the existing crest without borrowing the historical stage limit', () => {
+  const report = JSON.parse(execFileSync(process.execPath, [
+    'project/rwt/studies/east-ground-downstream-sweep.mjs', '--repo', '.',
+    '--downstream', 'project/rwt/studies/east-ground-downstream.json', '--chamber', '-1663', '--drainable-chamber',
+  ], { encoding: 'utf8' }));
+  const floor = report.drainableChamberComparison;
+  assert.deepEqual(floor.profileXZMm, [[17400, -1725], [18900, -1725 - 1500/90], [20100, -1755]]);
+  assert.equal(floor.fallDenominator, 90);
+  millimetres(floor.adverseChamberFallMm, 10 / 3);
+  assert.equal(floor.highTerminalStageUpperExclusiveZMm, report.strictBounds.highTerminalStageUpperExclusiveZMm);
+  assert.equal(floor.stageLimitsExclusiveZMm[0], report.strictBounds.chamberStageLowerExclusiveZMm);
+  millimetres(floor.stageLimitsExclusiveZMm[1], -1633.294904);
+  assert.equal(floor.status, 'local-comparison');
+  assert.equal(floor.wholeRouteAdmission, 'withheld');
+  const current = screenEastGroundWarningHydraulics(flush);
+  assert.deepEqual(screenEastGroundWarningHydraulics({
+    ...flush, reach: { ...flush.reach, endBedZMm: floor.profileXZMm[1][1] },
+    chamberStageZMm: current.maximumChamberStageExclusiveZMm,
+  }).failures, ['reach-stage-too-high']);
 });
 
 test('unknown levels withhold results, and invalid or unworkable inputs cannot preserve a passing screen', () => {

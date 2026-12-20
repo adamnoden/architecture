@@ -30,6 +30,56 @@ test('blocked high and shared obstruction reject; blocked low cannot establish a
   assert.equal(run({}, 'low-blocked').status, 'withheld')
   assert.ok(run({ sharedDownstreamObjects: ['one-common-drain'] }).failures.includes('SHARED_DOWNSTREAM_OBJECT'))
 })
+
+const topology = {
+  identities: [
+    { id: 'high-receiver', aliases: ['east-hatch-high', 'high-rill'] },
+    { id: 'low-receiver', aliases: ['east-hatch-low'] },
+    { id: 'high-terminal', aliases: ['first-discharge', 'first-destination'] },
+    { id: 'low-terminal', aliases: ['second-discharge'] },
+    { id: 'high-domain', aliases: ['surcharge-a', 'flood-a'] },
+    { id: 'low-domain', aliases: ['surcharge-b'] },
+  ],
+  high: { path: ['east-hatch-high'], terminal: 'first-discharge', backwaterDomain: 'surcharge-a' },
+  low: { path: ['east-hatch-low'], terminal: 'second-discharge', backwaterDomain: 'surcharge-b' },
+}
+const compareTopology = (changes = {}) => run({
+  receiverTopology: { ...topology, ...changes },
+  sharedDownstreamObjects: [],
+})
+
+test('separate canonical names still withhold independence and unresolved references stay unknown', () => {
+  const distinct = compareTopology()
+  assert.equal(distinct.independence, 'withheld')
+  assert.deepEqual(distinct.receiverTopology.high, {
+    path: ['high-receiver'], terminal: 'high-terminal', backwaterDomain: 'high-domain',
+  })
+  const partial = compareTopology({ low: { path: ['east-hatch-low', null, 'unregistered'], terminal: null, backwaterDomain: null } })
+  assert.deepEqual(partial.receiverTopology.low.path, ['low-receiver', null, null])
+  assert.ok(partial.holds.includes('LOW_RECEIVER_TOPOLOGY_UNBOUND'))
+  assert.equal(partial.independence, 'withheld')
+  assert.equal(partial.firstHarmMarginMm, null)
+  assert.equal(partial.dryExitMarginMm, null)
+})
+
+test('route aliases, a shared terminal and a shared backwater domain reject independently', () => {
+  for (const [low, code] of [
+    [{ path: [' HIGH-RILL ', null] }, 'SHARED_DOWNSTREAM_ROUTE_COMPONENT'],
+    [{ terminal: 'FIRST-DESTINATION' }, 'SHARED_DOWNSTREAM_TERMINAL'],
+    [{ backwaterDomain: 'Flood-A' }, 'SHARED_DOWNSTREAM_BACKWATER_DOMAIN'],
+    [{ path: ['first-destination'] }, 'SHARED_DOWNSTREAM_ROUTE_COMPONENT'],
+    [{ path: ['flood-a'] }, 'SHARED_DOWNSTREAM_ROUTE_COMPONENT'],
+  ]) {
+    const result = compareTopology({ low: { ...topology.low, ...low } })
+    assert.deepEqual(result.failures, [code])
+    assert.equal(result.independence, 'rejected')
+    assert.equal(result.warningBeforeHarm, 'withheld')
+    assert.equal(result.dryEscape, 'withheld')
+  }
+  assert.throws(() => compareTopology({
+    identities: [...topology.identities, { id: 'separate-id', aliases: [' High-Rill '] }],
+  }), /Ambiguous downstream topology alias/)
+})
 test('finite separator loses its result at crest, either end or bottom, despite a plan gap', () => {
   const bed = outletBed - 100, join = warning.highProfileXZMm.at(-1)[0], end = mouths.high.xMm
   const separator = { extentXMm: [join,end], extentYMm: [mouths.high.yRangeMm[1],mouths.high.yRangeMm[1]+100],
