@@ -9,8 +9,8 @@
     "label": "North corridor loft integration"
   },
   "claimedAt": "2026-12-20T13:57:37.723Z",
-  "heartbeatAt": "2026-12-20T15:47:46.863Z",
-  "expiresAt": "2026-12-20T17:47:46.863Z",
+  "heartbeatAt": "2026-12-20T16:03:49.149Z",
+  "expiresAt": "2026-12-20T18:03:49.149Z",
   "branch": "work/had-north-corridor-20261220",
   "predecessor": {
     "leaseId": "6e38a0b6-e058-4959-95ba-61cb647b6454",
@@ -36,8 +36,8 @@
   },
   "pr": 1828,
   "checkpoint": {
-    "evidence": "Exact joined 9ee433141096f78b489e7ec6b834db943a31c5f1; publication, native, finite/ground editor and plate companion passed; reviewed as byte-identical candidate patch with independent RWT replay.",
-    "next": "Observe full repository health and canonical hosted publication preflight, then repeat fresh exact local merge-check",
-    "blocker": "Full repository health executing; roof and installed physical design holds remain open."
+    "evidence": "Joined exact 9ee433141096f78b489e7ec6b834db943a31c5f1; independently reviewed. Native, ground/finite editor, publication and plate checks passed. Full health still active on 50643615505.",
+    "next": "Observe exact full health and hosted preflight. Read back main/head/lease and run fresh local canonical preflight before guarded squash.",
+    "blocker": "Full repository health in progress. Installed stair, carry, east/west support and fitted Study remain held."
   }
 }
