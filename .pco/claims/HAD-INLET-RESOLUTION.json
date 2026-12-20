@@ -1,42 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 101,
-  "state": "released",
-  "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
+  "generation": 102,
+  "state": "claimed",
+  "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Utility inlet recovery"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-18T08:42:00.017Z",
-  "heartbeatAt": "2026-12-18T10:56:10.608Z",
-  "expiresAt": "2026-12-18T10:56:10.608Z",
-  "checkpoint": {
-    "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
-    "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
-  },
-  "branch": "work/wick-utility-inlet-20261218",
+  "claimedAt": "2026-12-20T22:36:43.118Z",
+  "heartbeatAt": "2026-12-20T22:36:43.118Z",
+  "expiresAt": "2026-12-20T23:21:43.118Z",
   "predecessor": {
-    "leaseId": "9fec307f-8159-41ad-afa4-c40d781c76b2",
-    "generation": 100,
-    "branch": "work/plant-support-datum-20261215",
-    "pr": 1817,
+    "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
+    "generation": 101,
+    "branch": "work/wick-utility-inlet-20261218",
+    "pr": 1826,
     "checkpoint": {
-      "evidence": "MERGED PR1817 as76e9d0fb53aa07bf88ea44b0e526fad1c4bba54a; exact-head96a978b69954975275fc342f842cab6fb21d7851 all7 Validate49665701408 jobs PASS. Fresh canonical preflight00:37:44Z passed. All8 Plant files verified identical on main; remote head auto deletion checked. Request PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0 remains unsent. Package rejected;5/5 phase records unbound; geometry26/35/40 unchanged.",
-      "next": "Bounded rejection and supplier-ready request complete. Keep broader HAD node OPEN. Only resume physical admission with exact factory article, usable volume/duty, B-to-port dimensions, qualified captive base/dock/receiver contacts and capture, full retained profile, actual CG/reactions and floor/threshold support. No external contact or procurement authorised by this packet."
+      "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
+      "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
     }
   },
   "recoverySource": {
-    "leaseId": "9fec307f-8159-41ad-afa4-c40d781c76b2",
-    "generation": 100,
-    "branch": "work/plant-support-datum-20261215",
-    "pr": 1817,
+    "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
+    "generation": 101,
+    "branch": "work/wick-utility-inlet-20261218",
+    "pr": 1826,
     "checkpoint": {
-      "evidence": "MERGED PR1817 as76e9d0fb53aa07bf88ea44b0e526fad1c4bba54a; exact-head96a978b69954975275fc342f842cab6fb21d7851 all7 Validate49665701408 jobs PASS. Fresh canonical preflight00:37:44Z passed. All8 Plant files verified identical on main; remote head auto deletion checked. Request PDF71ff086b90b3adbaed38648f4a697ac40e619adff766ac904ea0bad8a58102a0 remains unsent. Package rejected;5/5 phase records unbound; geometry26/35/40 unchanged.",
-      "next": "Bounded rejection and supplier-ready request complete. Keep broader HAD node OPEN. Only resume physical admission with exact factory article, usable volume/duty, B-to-port dimensions, qualified captive base/dock/receiver contacts and capture, full retained profile, actual CG/reactions and floor/threshold support. No external contact or procurement authorised by this packet."
+      "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
+      "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
     }
-  },
-  "pr": 1826,
-  "releasedAt": "2026-12-18T10:56:10.608Z",
-  "releaseReason": "handoff"
+  }
 }
