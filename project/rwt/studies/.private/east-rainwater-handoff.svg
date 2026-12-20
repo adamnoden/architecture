@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="1050" viewBox="0 0 1330 1050" role="img" aria-labelledby="title desc">
+<title id="title">East rainwater receiving and access</title>
+<desc id="desc">Plan and occupied section of the rejected shared east drainage boundary. The two mouths, sightline, finite aperture and dry landing conditions are dimensioned along with unresolved connections.</desc>
+<style>
+.paper{fill:#fbfaf5}.ink{fill:#252b29}.title{font:34px Georgia,serif;fill:#252b29}.sub{font:14px Georgia,serif;fill:#4e5651}
+.label,.note,.minor,.kicker,.dim,.wettext,.holdtext{font-family:Arial,Helvetica,sans-serif;fill:#252b29}
+.label{font-size:13px;font-weight:bold}.note{font-size:12px}.minor{font-size:10px;fill:#5e6862}.kicker{font-size:11px;letter-spacing:1.2px;font-weight:bold}
+.dim{font-size:11px;fill:#58655d;stroke-width:0.7}.wettext{font-size:12px;fill:#20586a;font-weight:bold}.holdtext{font-size:12px;fill:#973a25;font-weight:bold}
+.edge,.cut,.ghost,.grid,.rule,.trial,.wet,.wetfill,.dry,.obs,.leader,.dim,.hold,.stair,.flow{stroke-linejoin:round;stroke-linecap:round}
+line.dim{stroke:#58655d}.edge{stroke:#343d37;stroke-width:1;fill:none}.cut{stroke:#252b29;stroke-width:2.1;fill:none}
+.grid{stroke:#bcc5bb;stroke-width:0.7;stroke-dasharray:2 5;fill:none}.rule{stroke:#959e92;stroke-width:0.7;fill:none}
+.ghost{stroke:#8a938b;stroke-width:1;stroke-dasharray:5 4;fill:#eeefe8;fill-opacity:0.35}
+.trial{stroke:#6b7770;stroke-width:1.2;stroke-dasharray:6 4;fill:none}.dry{stroke:#586b5b;stroke-width:1.1;fill:#e9eee4}
+.wet{stroke:#267088;stroke-width:1.4;fill:none}.wetfill{stroke:#267088;stroke-width:1.1;fill:#e3edf0}
+.flow{stroke:#267088;stroke-width:1.3;stroke-dasharray:5 4;fill:none;marker-end:url(#arrow)}
+.hold{stroke:#9a4833;stroke-width:1.7;stroke-dasharray:5 3;fill:none}.obs{stroke:#927033;stroke-width:1.25;fill:none;stroke-dasharray:5 3}
+.leader{stroke:#6c746f;stroke-width:0.65}.stair{stroke:#879486;stroke-width:0.7}.shade{fill:#eef0e9;stroke:none}
+</style>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#267088"/></marker></defs>
+<rect class="paper" x="0" y="0" width="1330" height="1050"/>
+<text class="title" x="57" y="58" text-anchor="start">East rainwater receiving and access</text>
+<text class="sub" x="57" y="84" text-anchor="start">Retain two separate continuations beyond the mouths. Verify the warning and dry escape in the occupied section.</text>
+<text class="kicker" x="1273" y="48" text-anchor="end">OVID’S HOUSE</text>
+<text class="minor" x="1273" y="69" text-anchor="end">PRE-SITE COORDINATION</text>
+<line class="rule" x1="57" y1="100" x2="1273" y2="100"/>
+<text class="kicker" x="57" y="124" text-anchor="start">PLAN</text>
+<text class="kicker" x="1030" y="124" text-anchor="start">RECEIVING BOUNDARY</text>
+<line class="grid" x1="566.8" y1="145" x2="566.8" y2="472"/>
+<line class="grid" x1="749.5" y1="145" x2="749.5" y2="472"/>
+<line class="grid" x1="801.7" y1="145" x2="801.7" y2="472"/>
+<line class="grid" x1="958.3" y1="145" x2="958.3" y2="472"/>
+<line class="dim" x1="566.8" y1="134" x2="566.8" y2="149"/>
+<text class="dim" x="566.8" y="129" text-anchor="middle">X17400</text>
+<line class="dim" x1="749.5" y1="134" x2="749.5" y2="149"/>
+<text class="dim" x="749.5" y="129" text-anchor="middle">X19500</text>
+<line class="dim" x1="801.7" y1="134" x2="801.7" y2="149"/>
+<text class="dim" x="801.7" y="129" text-anchor="middle">X20100</text>
+<line class="dim" x1="958.3" y1="134" x2="958.3" y2="149"/>
+<text class="dim" x="958.3" y="129" text-anchor="middle">X21900</text>
+<rect class="ghost" x="97" y="145" width="365.4" height="304.5"/>
+<text class="minor" x="110" y="163" text-anchor="start">Upper deck continues north</text>
+<rect class="wetfill" x="140.5" y="301.6" width="174" height="139.2"/>
+<line class="cut" x1="97" y1="423.4" x2="97" y2="319"/>
+<text class="note" x="108" y="258" text-anchor="start">Occupied portal</text>
+<text class="holdtext" x="108" y="274" text-anchor="start">Sill unbound</text>
+<rect class="ghost" x="314.5" y="342.925" width="130.5" height="95.7"/>
+<rect class="ghost" x="314.5" y="303.775" width="130.5" height="34.8"/>
+<rect class="wetfill" x="566.8" y="386.425" width="130.5" height="52.2"/>
+<rect class="wetfill" x="697.3" y="375.55" width="104.4" height="73.95"/>
+<rect class="wetfill" x="566.8" y="303.775" width="234.9" height="34.8"/>
+<rect class="dry" x="462.4" y="153.7" width="104.4" height="180.525"/>
+<rect class="dry" x="566.8" y="166.75" width="287.1" height="78.3"/>
+<rect class="trial" x="853.9" y="166.75" width="104.4" height="78.3"/>
+<line class="stair" x1="592.9" y1="245.05" x2="592.9" y2="166.75"/>
+<line class="stair" x1="619" y1="245.05" x2="619" y2="166.75"/>
+<line class="stair" x1="645.1" y1="245.05" x2="645.1" y2="166.75"/>
+<line class="stair" x1="671.2" y1="245.05" x2="671.2" y2="166.75"/>
+<line class="stair" x1="697.3" y1="245.05" x2="697.3" y2="166.75"/>
+<line class="stair" x1="723.4" y1="245.05" x2="723.4" y2="166.75"/>
+<line class="stair" x1="749.5" y1="245.05" x2="749.5" y2="166.75"/>
+<line class="stair" x1="775.6" y1="245.05" x2="775.6" y2="166.75"/>
+<line class="stair" x1="801.7" y1="245.05" x2="801.7" y2="166.75"/>
+<line class="stair" x1="827.8" y1="245.05" x2="827.8" y2="166.75"/>
+<text class="note" x="658.15" y="206.77" text-anchor="start">Trial descent</text>
+<text class="note" x="864.775" y="193.72" text-anchor="start">Trial landing</text>
+<text class="label" x="864.775" y="210.25" text-anchor="start">Z−1800</text>
+<line class="hold" x1="566.8" y1="334.225" x2="566.8" y2="245.05"/>
+<circle class="ink" cx="526.345" cy="299.425" r="3.5"/>
+<text class="label" x="520.345" y="289.425" text-anchor="end">E</text>
+<line class="obs" x1="526.345" y1="299.425" x2="749.5" y2="438.625"/>
+<line class="obs" x1="526.345" y1="299.425" x2="749.5" y2="386.425"/>
+<line class="obs" x1="749.5" y1="438.625" x2="749.5" y2="386.425"/>
+<rect class="obs" x="742.068" y="383.484" width="4.442" height="53.287"/>
+<line class="cut" x1="801.7" y1="438.625" x2="801.7" y2="386.425"/>
+<line class="cut" x1="801.7" y1="338.575" x2="801.7" y2="303.775"/>
+<line class="flow" x1="801.7" y1="412.525" x2="862.6" y2="412.525"/>
+<line class="flow" x1="801.7" y1="321.175" x2="862.6" y2="321.175"/>
+<line class="dim" x1="813.7" y1="386.425" x2="813.7" y2="338.575"/>
+<line class="dim" x1="809.7" y1="386.425" x2="817.7" y2="386.425"/>
+<line class="dim" x1="809.7" y1="338.575" x2="817.7" y2="338.575"/>
+<text class="minor" x="819.7" y="362.5" text-anchor="start">550 gap</text>
+<text class="wettext" x="695.56" y="314.65" text-anchor="end">Ordinary lane</text>
+<text class="wettext" x="636.4" y="402.175" text-anchor="middle">High reach</text>
+<text class="note" x="749.5" y="470.5" text-anchor="middle">Chamber</text>
+<text class="note" x="1030" y="151" text-anchor="start">X20100 in occupied house datum.</text>
+<text class="note" x="1030" y="167" text-anchor="start">Continuation arrows are schematic.</text>
+<text class="wettext" x="1030" y="201" text-anchor="start">ORDINARY MOUTH</text>
+<text class="note" x="1030" y="222" text-anchor="start">Y7275–7675, 400 mm clear.</text>
+<text class="note" x="1030" y="238" text-anchor="start">Invert and tailwater unbound.</text>
+<text class="wettext" x="1030" y="274" text-anchor="start">EMERGENCY MOUTH</text>
+<text class="note" x="1030" y="295" text-anchor="start">Y6125–6725, 600 mm clear.</text>
+<text class="note" x="1030" y="311" text-anchor="start">Flush crest Z−1755.</text>
+<text class="note" x="1030" y="327" text-anchor="start">Tailwater strictly below Z−1760.</text>
+<text class="holdtext" x="1030" y="377" text-anchor="start">SHARED BOUNDARY REJECTED</text>
+<text class="note" x="1030" y="399" text-anchor="start">The 550 mm gap provides no separation.</text>
+<text class="note" x="1030" y="415" text-anchor="start">Both continuations need independent</text>
+<text class="note" x="1030" y="431" text-anchor="start">receiving levels, spill paths and clearing.</text>
+<text class="note" x="1030" y="447" text-anchor="start">Their site connection remains unbound.</text>
+<line class="rule" x1="57" y1="490" x2="1273" y2="490"/>
+<text class="kicker" x="57" y="517" text-anchor="start">OCCUPIED SECTION</text>
+<text class="minor" x="224" y="517" text-anchor="start">Sight fan projected onto high-route X/Z. Staff stair shown beyond.</text>
+<text class="kicker" x="1030" y="517" text-anchor="start">FINITE SIGHT AND ACCESS</text>
+<line class="grid" x1="566.8" y1="544" x2="566.8" y2="951"/>
+<line class="grid" x1="749.5" y1="544" x2="749.5" y2="951"/>
+<line class="grid" x1="801.7" y1="544" x2="801.7" y2="951"/>
+<line class="cut" x1="97" y1="744" x2="462.4" y2="744"/>
+<line class="trial" x1="462.4" y1="744" x2="566.8" y2="744"/>
+<line class="edge" x1="97" y1="759.66" x2="462.4" y2="759.66"/>
+<line class="cut" x1="97" y1="744" x2="97" y2="665.7"/>
+<text class="note" x="99" y="732" text-anchor="start">Z0 walking deck</text>
+<text class="note" x="104" y="665" text-anchor="start">Portal X12000</text>
+<text class="holdtext" x="104" y="684" text-anchor="start">Lowest connected susceptible entry unbound</text>
+<polyline class="trial" points="566.8,744 566.8,757.05 592.9,757.05 592.9,770.1 619,770.1 619,783.15 645.1,783.15 645.1,796.2 671.2,796.2 671.2,809.25 697.3,809.25 697.3,822.3 723.4,822.3 723.4,835.35 749.5,835.35 749.5,848.4 775.6,848.4 775.6,861.45 801.7,861.45 801.7,874.5 827.8,874.5 827.8,887.55 853.9,887.55 853.9,900.6 958.3,900.6"/>
+<text class="label" x="958.3" y="924.6" text-anchor="end">Walking Z−1800</text>
+<line class="cut" x1="140.5" y1="887.55" x2="314.5" y2="887.55"/>
+<line class="cut" x1="314.5" y1="887.55" x2="314.5" y2="857.1"/>
+<polyline class="wet" points="314.5,865.8 514.6,875.805 514.6,888.855 566.8,894.075 697.3,896.685 801.7,896.685"/>
+<line class="trial" x1="697.3" y1="882.33" x2="801.7" y2="882.33"/>
+<rect class="wetfill" x="697.3" y="888.681" width="104.4" height="8.004"/>
+<line class="wet" x1="697.3" y1="888.681" x2="801.7" y2="888.681"/>
+<text class="wettext" x="320.59" y="847.1" text-anchor="start">High crest Z−1300</text>
+<text class="note" x="597.25" y="864.33" text-anchor="start">Rim Z−1590</text>
+<text class="wettext" x="590.725" y="917.681" text-anchor="start">Declared chamber Z−1663</text>
+<line class="leader" x1="801.7" y1="896.685" x2="818.7" y2="850.685"/>
+<circle class="ink" cx="801.7" cy="896.685" r="2"/>
+<text class="note" x="822.7" y="853.685" text-anchor="start">Crest Z−1755</text>
+<line class="hold" x1="808.225" y1="895.293" x2="958.3" y2="895.293"/>
+<text class="holdtext" x="958.3" y="886.293" text-anchor="end">Shared stage Z−1739</text>
+<circle class="ink" cx="526.345" cy="613.5" r="4"/>
+<line class="grid" x1="526.345" y1="744" x2="526.345" y2="613.5"/>
+<text class="label" x="519.345" y="600.5" text-anchor="end">E · eye Z1500</text>
+<line class="obs" x1="526.345" y1="613.5" x2="749.5" y2="888.681"/>
+<circle class="ink" cx="749.5" cy="888.681" r="3.5"/>
+<line class="hold" x1="566.8" y1="744" x2="566.8" y2="669.593"/>
+<line class="hold" x1="566.8" y1="657.122" x2="566.8" y2="646.125"/>
+<text class="holdtext" x="576.8" y="643.95" text-anchor="start">East return guard</text>
+<text class="note" x="576.8" y="660.95" text-anchor="start">Its finite opening is unbound.</text>
+<text class="note" x="749.5" y="946.681" text-anchor="middle">X19500 water target</text>
+<text class="note" x="1030" y="544" text-anchor="start">Eye E: X16935, Y7725, Z1500.</text>
+<text class="note" x="1030" y="560" text-anchor="start">Eye spread: ±25 plan, ±50 height.</text>
+<text class="label" x="1030" y="595" text-anchor="start">EAST RETURN AT X17400</text>
+<text class="note" x="1030" y="617" text-anchor="start">Sight fan Y7402–7573 / Z855–999.</text>
+<text class="note" x="1030" y="633" text-anchor="start">An opaque return would hide this target.</text>
+<text class="note" x="1030" y="649" text-anchor="start">Bind actual guard and clear thickness.</text>
+<text class="label" x="1030" y="682" text-anchor="start">CHAMBER AT X19500</text>
+<text class="note" x="1030" y="704" text-anchor="start">Rim-plane fan X19414–19466,</text>
+<text class="note" x="1030" y="720" text-anchor="start">Y6146–6759 at Z−1590.</text>
+<text class="note" x="1030" y="736" text-anchor="start">Outward-rounded bounds across the</text>
+<text class="note" x="1030" y="752" text-anchor="start">flush stage window. At declared stage</text>
+<text class="note" x="1030" y="768" text-anchor="start">the water sits 73 mm below the rim.</text>
+<text class="label" x="1030" y="803" text-anchor="start">DRY WORK AND RETREAT</text>
+<text class="note" x="1030" y="825" text-anchor="start">At least 980 mm in plan to low mouth</text>
+<text class="note" x="1030" y="841" text-anchor="start">and 1930 mm to high from the trial stair.</text>
+<text class="note" x="1030" y="857" text-anchor="start">Bind support, cover and debris sweep</text>
+<text class="note" x="1030" y="873" text-anchor="start">from a dry working bay with a first rest.</text>
+<text class="note" x="1030" y="889" text-anchor="start">If connected, shared water covers the</text>
+<text class="note" x="1030" y="905" text-anchor="start">trial lower landing by 61 mm.</text>
+<text class="kicker" x="57" y="933" text-anchor="start">FUTURE 1:90 HIGH FLOOR COMPARISON</text>
+<text class="note" x="57" y="953" text-anchor="start">X17400/Z−1725 → X18900/Z−1741.667 → X20100/Z−1755.</text>
+<text class="note" x="57" y="969" text-anchor="start">Chamber fall 13.333 mm, with 3.333 mm left after opposite 5 mm endpoint errors.</text>
+<line class="rule" x1="57" y1="977" x2="1273" y2="977"/>
+<text class="minor" x="57" y="1000" text-anchor="start">Dimensions in mm. Occupied finished floor Z0. Solid mouths and drawn access are comparison geometry. Amber marks the trial sightline.</text>
+<text class="minor" x="57" y="1019" text-anchor="start">Hold admission pending a fault-only signal, the first connected susceptible entry, clearance of both outlets, and an independently dry onward route.</text>
+<text class="minor" x="1273" y="1019" text-anchor="end">SOURCE b82f21796565</text>
+</svg>
