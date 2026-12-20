@@ -1,42 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 36,
-  "state": "released",
-  "leaseId": "d0de7524-7c4a-46c3-8b8a-d4cb55b1f78c",
+  "generation": 37,
+  "state": "claimed",
+  "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study depth regression"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-18T08:06:02.615Z",
-  "heartbeatAt": "2026-12-18T09:42:09.940Z",
-  "expiresAt": "2026-12-18T09:42:09.940Z",
-  "branch": "work/wick-study-depth-20261218",
+  "claimedAt": "2026-12-20T22:56:33.596Z",
+  "heartbeatAt": "2026-12-20T22:56:33.596Z",
+  "expiresAt": "2026-12-20T23:41:33.596Z",
   "predecessor": {
-    "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
-    "generation": 35,
-    "branch": "work/wick-study-lighting-occupied-recovery-20261216",
-    "pr": 1822,
+    "leaseId": "d0de7524-7c4a-46c3-8b8a-d4cb55b1f78c",
+    "generation": 36,
+    "branch": "work/wick-study-depth-20261218",
+    "pr": 1825,
     "checkpoint": {
-      "evidence": "Head cea48deaff88b013e888a8f380d1fca10f4024f4 joins current main d4868f05408f5553b2e995844815c0ae5bf4c3c6; all eight Study paths retained, five focused tests and occupied section reproduction pass. No replacement operation is established.",
-      "next": "15-minute staffing watch checks exact ordinary protected runs and main ancestry, then canonical preflight and expected-head merge if green. Physical handoff still requires fitted socket projection and complete supported operation."
+      "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
+      "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
     }
   },
   "recoverySource": {
-    "leaseId": "bb14adcb-406b-4764-8244-eb497a43df87",
-    "generation": 35,
-    "branch": "work/wick-study-lighting-occupied-recovery-20261216",
-    "pr": 1822,
+    "leaseId": "d0de7524-7c4a-46c3-8b8a-d4cb55b1f78c",
+    "generation": 36,
+    "branch": "work/wick-study-depth-20261218",
+    "pr": 1825,
     "checkpoint": {
-      "evidence": "Head cea48deaff88b013e888a8f380d1fca10f4024f4 joins current main d4868f05408f5553b2e995844815c0ae5bf4c3c6; all eight Study paths retained, five focused tests and occupied section reproduction pass. No replacement operation is established.",
-      "next": "15-minute staffing watch checks exact ordinary protected runs and main ancestry, then canonical preflight and expected-head merge if green. Physical handoff still requires fitted socket projection and complete supported operation."
+      "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
+      "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
     }
-  },
-  "pr": 1825,
-  "checkpoint": {
-    "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
-    "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
-  },
-  "releasedAt": "2026-12-18T09:42:09.940Z",
-  "releaseReason": "handoff"
+  }
 }
