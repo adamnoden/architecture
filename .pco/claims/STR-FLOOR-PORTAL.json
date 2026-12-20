@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 104,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "de67ce45-68e2-4bc0-9b9b-4a511f4f4bd7",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-20T23:16:46.293Z",
-  "heartbeatAt": "2026-12-20T23:18:20.858Z",
-  "expiresAt": "2026-12-21T00:03:20.858Z",
+  "heartbeatAt": "2026-12-20T23:19:50.005Z",
+  "expiresAt": "2026-12-20T23:19:50.005Z",
   "branch": "work/str-portal-binding-review-20261220",
   "predecessor": {
     "leaseId": "0338955e-20a1-41f9-b8fc-31d93bfb91bc",
@@ -32,5 +32,7 @@
     "evidence": "PR #1830 head 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact patch passed all 13 steel/precast tests and typecheck.",
     "next": "Resume PR #1830 only. Require independent approval, current head and base checks, updated lease declaration and live merge preflight.",
     "blocker": "Review and validation run 50693729840 pending."
-  }
+  },
+  "releasedAt": "2026-12-20T23:19:50.005Z",
+  "releaseReason": "handoff"
 }
