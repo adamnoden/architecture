@@ -9,8 +9,8 @@
     "label": "North corridor loft integration"
   },
   "claimedAt": "2026-12-20T13:57:37.723Z",
-  "heartbeatAt": "2026-12-20T13:57:37.723Z",
-  "expiresAt": "2026-12-20T15:27:37.723Z",
+  "heartbeatAt": "2026-12-20T14:09:53.019Z",
+  "expiresAt": "2026-12-20T16:09:53.019Z",
   "branch": "work/had-north-corridor-20261220",
   "predecessor": {
     "leaseId": "6e38a0b6-e058-4959-95ba-61cb647b6454",
@@ -33,5 +33,11 @@
       "next": "Existing Wick 15-minute watch owns exact protected validation; require fresh canonical preflight and expected-head merge, otherwise hand off safely.",
       "blocker": "Fresh protected CI; no authentic complete loft route or bearing geometry admitted."
     }
+  },
+  "pr": 1828,
+  "checkpoint": {
+    "evidence": "PR #1828 head 059c3a84650b051d5fa6a6926e0c4eda3c75dab8, tested tree 285947ec71d760a606a1e31e8142c6d4eaf39075; 12 compiler and 2 HAD groups pass",
+    "next": "Clean exact-head review, protected CI and canonical preflight, then guarded merge of bounded candidate only",
+    "blocker": "Hosted checks pending. The joined physical stair, support and fitted Ground Study remain held."
   }
 }
