@@ -1,0 +1,186 @@
+{
+  "nominalComparisonSource": "RH-LAYOUT-REVISION-02",
+  "sourcesSha256": {
+    "scripts/compile-current-design.ts": "ddf7ebcf8706d9f4b600eebcb6ca6ab46c42bdd8083e512a8fe1c002ad2cbe22",
+    "compiler/reference-house/current-design/georgian-source.ts": "8bd85d3e6b5f0cb69099d7150c4b2aa676a991cfe76e7db573d17d655da0035d",
+    "compiler/reference-house/georgian/layout-revision.ts": "d05fd7755a286db5b19db022950131982c5eed7e798a6808fa103d19f9a3c670",
+    "project/had/studies/current-house.mjs": "d4aaa78821f1fea4da3412a3d780fe3f30b2f852e76bb29abcc744e0e41443dd",
+    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+    "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e"
+  },
+  "occupiedInputsGitBlobs": {
+    "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+    "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+    "project/mat/studies/service-material-offer.json": "e5686440fa6a3f68387576883b1e0c768e0596bb",
+    "project/mat/studies/tempered-kitchen-air.json": "b18044acaec99caf00eab9a542fff78e510857c9",
+    "project/mat/studies/local-extract-heat-and-store.json": "550709d0e0ca0acff81cb42e502640771f4ac2d0",
+    "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+    "project/mat/studies/whole-house-leakage-duty.json": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
+    "project/mat/studies/loggia-soffit.json": "c9c914169547bd42b90cd69512ba1a28d97ca6fe",
+    "project/mat/studies/joined-cooker-system.json": "d04dd78ba3fd040c7abd1aecb94aa9a3ce95d5e0",
+    "project/ias/studies/shared-family-bathing.json": "8f49647baf8c07260438fd909c11af8eaaad4ba8",
+    "project/ias/studies/household-water.json": "30c96e79dd3a35c96bb30e355b668c9a710a4060",
+    "project/ias/studies/fitted-wc-schedule.json": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
+    "project/ias/studies/utility-first-release.json": "be84a64623c8042a002af108a784b8668acd7542",
+    "project/ias/studies/utility-host-revised-route.json": "6573da78a943647c900ae876d6b0701dbe2ca0cb",
+    "project/str/studies/reconciled-house-interface.json": "4b680b7012bda54d4aff83da8f8718b3b191ea69",
+    "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
+    "project/str/studies/house-corner-rewind.json": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640"
+  },
+  "cutY": 9205,
+  "state": "held",
+  "nominalCandidate": {
+    "sourceId": "SPECIMEN-NORTH-CORRIDOR",
+    "capX": [
+      9157.5,
+      9282.5
+    ],
+    "capY": [
+      8230,
+      9205
+    ],
+    "capCoreAndResistance": null,
+    "capLineLoadPickup": null,
+    "groundKitchen": {
+      "x": 8167.5,
+      "y": 8167.5,
+      "width": 3832.5,
+      "depth": 3832.5
+    },
+    "lowerPartitionsAtCut": [],
+    "capSourceId": "FIRST/north-corridor-east-cap",
+    "collectorSourceId": "FIRST/north-corridor-wall",
+    "nearestSpineEndpoint": [
+      9500,
+      8105
+    ],
+    "pantryNorthStart": [
+      9500,
+      8105
+    ],
+    "sameBasisNorthCorridorCollector": null,
+    "missing": "Locate a nominal interior receiver with a continuous lower load path. Bind support along the full cap base, the load pickup connection to the collector, both finite end nodes and the full crossing section."
+  },
+  "occupiedComparison": {
+    "sourceId": "HAD-SERVICES-02",
+    "sameBasisAsNominalCandidate": false,
+    "grossAxes": [
+      7622.5,
+      11667.5
+    ],
+    "axisSpan": 4045.0,
+    "clearBetweenCoreFaces": 3905.0,
+    "westReceiver": {
+      "coreX": [
+        7552.5,
+        7692.5
+      ],
+      "wallY": [
+        7750,
+        12000
+      ],
+      "planOverlapWithSlab": 140.0,
+      "below": {
+        "id": "loggia-E",
+        "x": [
+          7200.0,
+          7800.0
+        ],
+        "z": [
+          -630,
+          -180
+        ],
+        "headPair": [
+          [
+            "P30",
+            8050
+          ],
+          [
+            "P31",
+            9875
+          ]
+        ],
+        "seatProjectionOverlap": 140.0,
+        "seatAxisOffset": 122.5,
+        "nearAndFarHeadDistances": [
+          1155,
+          670
+        ],
+        "acceptedContact": null
+      }
+    },
+    "eastReceiver": {
+      "coreX": [
+        11597.5,
+        11737.5
+      ],
+      "nearestWindowEdgeDistance": 195.0,
+      "openingAtCut": null,
+      "planOverlapWithSlab": 70.0,
+      "below": {
+        "id": "outer-E",
+        "x": [
+          11217.5,
+          12117.5
+        ],
+        "z": [
+          -630,
+          -180
+        ],
+        "headPair": [
+          [
+            "P19",
+            7800
+          ],
+          [
+            "P12",
+            10807.5
+          ]
+        ],
+        "seatProjectionOverlap": 140.0,
+        "seatAxisOffset": 0.0,
+        "nearAndFarHeadDistances": [
+          1405,
+          1602.5
+        ],
+        "acceptedContact": null
+      }
+    },
+    "retainedConcreteZ": [
+      3170,
+      3370
+    ],
+    "steelInsertBetweenMatsAdverseComparison": 52,
+    "steelInsertCoverAssumptionAdverse": 50,
+    "steelInsertIsFormedOpening": false,
+    "actualBarPaths": null,
+    "trunkX": [
+      10340.0,
+      10660.0
+    ],
+    "trunkZ": [
+      2815.0,
+      3075.0
+    ],
+    "slabSoffitToTrunkTopNominal": 95.0,
+    "slabSoffitToCeilingNominal": 70,
+    "missing": "Actual longitudinal and transverse reinforcement paths through the two finite end nodes and combined declared signed actions; developed cap pickup, bar placement and trunk/ceiling coordination. The clear between mats is concrete, not an existing slot."
+  },
+  "separateTimberComparison": {
+    "nominalFinishDeckFramingServicesCeilingDepths": [
+      20,
+      22,
+      238,
+      55,
+      15
+    ],
+    "framingZ": [
+      3170,
+      3408
+    ],
+    "assembly": null,
+    "finiteSeats": null,
+    "missing": "Bind an independent member/connection and prove combined end seats, diaphragm, enclosure and declared loads on the nominal geometry."
+  }
+}

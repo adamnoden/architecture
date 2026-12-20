@@ -1,0 +1,69 @@
+{
+  "schema": "had-north-corridor-local-platform-sensitivity/1",
+  "units": "mm",
+  "datum": "shell-south-west/source-ground-floor",
+  "nominalSource": "RH-LAYOUT-REVISION-02",
+  "sourceRevision": "18d9f1446d830cc7d93bd5561cf0d9c5127a0a588b67be7a149b6cad50588ebf",
+  "northCorridorDesignDigest": "e7cbb2f2528d7adbfd01faf8acb3be46094973065b29e77e303e0eed8f8ea98f",
+  "scope": "A local platform volume checked over the existing NORTH-200 lower stair comparison. The selected north corridor supplies the room and hall geometry. The revised stair is unbound.",
+  "maximum900BareDeckMm": 5581.065327409623,
+  "maximum900RepresentedDeckMm": 5281.065327409623,
+  "minimumDeckOverFirstFloorWalkMm": 5612,
+  "minimumDeckOverUnchangedCeilingMm": 6712,
+  "platform": {
+    "id": "NORTH-CORRIDOR/local-platform-sensitivity",
+    "xywhMm": [
+      1575,
+      6200,
+      1100,
+      1100
+    ],
+    "topMm": 5200,
+    "bottomMm": 5038,
+    "role": "structure"
+  },
+  "overhead": {
+    "xyMm": [
+      1575,
+      6200
+    ],
+    "clearanceMm": 2034.434561594123
+  },
+  "lowerWalkComparison": {
+    "apertureXYWHMm": [
+      417.5,
+      4032.5,
+      2400,
+      4135
+    ],
+    "touchedRooms": [],
+    "eastFlightFirstNoseMm": [
+      2267.5,
+      6732.5,
+      1897.5
+    ],
+    "governingEastPitchMm": 2203.6875,
+    "midlandingZMm": 1725,
+    "baselineWalkingScreen": true,
+    "platformWalkingScreen": true,
+    "localClearanceBelowPlatformMm": 2834.3125,
+    "southShiftMm": 1500,
+    "southShiftWalkingScreen": false,
+    "southShiftDiagnostics": [
+      {
+        "code": "STAIR_ROUTE_BODY_CONFLICT",
+        "objectId": "NORTH-CORRIDOR/local-platform-sensitivity",
+        "message": "Declared structure body intersects the finite flight walking envelope."
+      }
+    ]
+  },
+  "bestUprightCarryReserveMm": -9.096226420628227,
+  "withheld": [
+    "Connecting flight and full loft route",
+    "Revised lower stair",
+    "Finished roof assembly",
+    "Bearing and load path",
+    "Fitted rails and guard",
+    "Supported carrying"
+  ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="840" viewBox="0 0 1100 840">
+<rect width="1100" height="840" fill="#faf7f0"/><g font-family="sans-serif" fill="#21201d">
+<text x="45" y="37" font-size="27">North corridor | east load path</text>
+<text x="45" y="70" font-size="20">A. Nominal candidate and lower-plan readback</text>
+<line x1="45" y1="97.0" x2="1000" y2="97.0" stroke="#9d4938" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="479.95" y1="175.97500000000002" x2="479.95" y2="97.0" stroke="#6f493f" stroke-width="2"/>
+<line x1="531.75" y1="186.10000000000002" x2="994.25" y2="186.10000000000002" stroke="#41413a" stroke-width="2"/>
+<line x1="531.75" y1="186.10000000000002" x2="531.75" y2="210" stroke="#41413a" stroke-width="2"/>
+<text x="489.95" y="151" font-size="17">Cap X9220, 975 mm long</text>
+<text x="45" y="88.0" font-size="17">Cut at Y9205</text>
+<text x="557" y="185" font-size="17">Lower pantry wall begins at X9500 / Y8105</text>
+<text x="45" y="230" font-size="17">No nominal internal masonry on this cut. Full cap pickup and same-basis seats are held.</text>
+<text x="45" y="285" font-size="20">B. Occupied RC comparison at same station | separate basis</text>
+<rect x="106.25" y="358.4" width="826.4875" height="16.0" fill="#ccd0cd" stroke="#303030"/>
+<rect x="171.4625" y="374.4" width="25.9" height="253.6" fill="#ccbca7" stroke="#303030"/>
+<rect x="919.7875" y="374.4" width="25.9" height="253.6" fill="#ccbca7" stroke="#303030"/>
+<rect x="687.15" y="382.0" width="59.2" height="20.8" fill="#b5ced2" stroke="#303030"/>
+<rect x="106.25" y="642.4" width="111.0" height="36.0" fill="#c0c4c0" stroke="#303030"/>
+<rect x="849.4875" y="642.4" width="166.5" height="36.0" fill="#c0c4c0" stroke="#303030"/>
+<line x1="184.4125" y1="348.8" x2="932.7375" y2="348.8" stroke="#9d4938" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="239.4125" y="337.8" font-size="17">4045 mm axis span / 3905 mm clear between cores</text>
+<line x1="184.4125" y1="380.0" x2="932.7375" y2="380.0" stroke="#6b6b66" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="236" y="396" font-size="17">RC soffit +3170 / retained ceiling +3100</text>
+<text x="582.15" y="432" font-size="17">Protected trunk X10340–10660</text>
+<text x="582.15" y="455" font-size="17">+2815–3075, 95 mm below RC soffit</text>
+<text x="207" y="474" font-size="17">Loggia east masonry</text>
+<text x="207" y="497" font-size="17">X7552.5–7692.5</text>
+<text x="755" y="474" font-size="17">Outer east masonry</text>
+<text x="755" y="497" font-size="17">X11597.5–11737.5</text>
+<text x="25" y="704" font-size="17">Loggia-E grid heads P30 / P31. Wall-to-grid contact is held.</text>
+<text x="580" y="704" font-size="17">Outer-E grid heads P19 / P12. End seat is held.</text>
+<text x="255" y="551" font-size="17">Intermediate wall-to-grid integration and site response unproved</text>
+<text x="45" y="754" font-size="17">RC comparison reserves 52 mm between adverse mat surfaces. The zone is concrete. Actual bar paths are held.</text>
+<text x="45" y="780" font-size="17">The separate timber family reserves 238 mm of framing. Member, seats and connections are held.</text>
+</g>
+</svg>

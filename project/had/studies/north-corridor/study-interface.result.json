@@ -1,0 +1,164 @@
+{
+  "schema": "had-north-corridor-study-interface-comparison/1",
+  "units": "mm",
+  "datum": "shell-south-west/source-ground-floor",
+  "source": {
+    "id": "RH-LAYOUT-REVISION-02",
+    "basis": "nominal",
+    "references": {
+      "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3"
+    },
+    "geometryDigest": "4f308e1c374606d61e3ab216a67157855db5b164dd7892734d7657714b872294"
+  },
+  "baseline": {
+    "threshold": {
+      "openingId": "GROUND/study-door",
+      "hostId": "GROUND/study-north",
+      "wallAxisYMm": 2650,
+      "hostXMm": [
+        0,
+        3400
+      ],
+      "nominalWallFacesYMm": [
+        2587.5,
+        2712.5
+      ],
+      "originalRoughXMm": [
+        2400,
+        3300
+      ],
+      "trialRoughXMm": [
+        2250,
+        3300
+      ],
+      "requiredClearMm": 900,
+      "westFaceXMm": 417.5,
+      "grossRoughWestParkingMm": 1832.5
+    },
+    "specSlideCasedComparison": {
+      "source": {
+        "sizingChart": "https://special-lite.com/wp-content/uploads/2024/03/special-lite-specslide-sizing-chart-measurement-guide.pdf",
+        "instructions": "https://special-lite.com/wp-content/uploads/2024/03/special-lite-specslide-installation-instructions.pdf",
+        "roughToClearIn": 6.5,
+        "maximumListedClearIn": 52,
+        "minimumListedClearIn": 26,
+        "listedIncrementIn": 0.5,
+        "clearToLeafIn": 8,
+        "trackExtraIn": 11,
+        "selfCloseExtraIn": 3.5,
+        "minimumBlockingIn": [
+          0.75,
+          3.5
+        ]
+      },
+      "minimumNewConstructionBlockingMm": [
+        19.05,
+        88.9
+      ],
+      "optimisticInterpolatedClearMm": 884.9,
+      "interpolatedRoughAtTargetMm": 1065.1,
+      "largestFittingRow": {
+        "roughMm": 1041.4,
+        "clearMm": 876.3,
+        "leafMm": 1079.5,
+        "trackMm": 2032,
+        "selfCloseTrackMm": 2120.9
+      },
+      "firstTargetRow": {
+        "roughMm": 1066.8,
+        "clearMm": 901.7,
+        "leafMm": 1104.9,
+        "trackMm": 2082.8,
+        "selfCloseTrackMm": 2171.7
+      },
+      "listedWidthScreen": false
+    },
+    "hawaFullOpeningSectionComparison": {
+      "source": {
+        "catalog": "https://www.hawa.com/_Resources/Persistent/a/0/d/3/a0d31539ed0eddf06147951c13a5df1704967d07/EN_Brochure_Hawa_Junior_Acoustics_A4.pdf",
+        "manual": "https://www.tmhardware.com/files/attachments/9272/Hawa-Acoustic-100B-Wall-Installation.pdf",
+        "manualDocument": "30428 b, pp. 7, 13, 15, 20 and 21",
+        "fullOpeningWestOverlapMm": 120,
+        "frameFaceRangeMm": [
+          30,
+          60
+        ],
+        "insideWidthRangeMm": [
+          750,
+          1250
+        ],
+        "leafThicknessRangeMm": [
+          44,
+          50
+        ],
+        "maximumLeafMassKg": 100
+      },
+      "liningPerJambMm": 50,
+      "frameFaceMm": 40,
+      "insideXMm": [
+        2300,
+        3250
+      ],
+      "insideWidthMm": 950,
+      "insideWidthReserveMm": 50,
+      "widthInProductRange": true,
+      "leafWidthMm": 1110,
+      "cutTrackLengthMm": 2100,
+      "closedLeafXMm": [
+        2180,
+        3290
+      ],
+      "parkedLeafXMm": [
+        1190,
+        2300
+      ],
+      "travelMm": 990,
+      "grossWestParkReserveMm": 772.5,
+      "unobstructedLongitudinalProjectionOnly": true,
+      "idealGuideAxisOuterBoundXMm": [
+        2180,
+        2300
+      ],
+      "idealGuideAxisOuterBoundWidthMm": 120,
+      "actualGuide": null,
+      "actualFittedClearMm": null,
+      "trackBacking": null,
+      "pull": null,
+      "support": null,
+      "nextCheck": "Bind the actual rail, stop, pull, guide, and fastener solids to the local floor and wall. Check sliding, parked, and service positions against the stair route."
+    },
+    "firstFloorReinstatement": {
+      "nominalAperture": {
+        "id": "RH-LAYOUT-REVISION-02/first-floor-stair-aperture",
+        "rectanglesXYWHMm": []
+      },
+      "nominalAboveCeilingFloorBandZMm": [
+        3100,
+        3450
+      ],
+      "obsoleteInstalledCut": null,
+      "revisedInstalledCut": null,
+      "floorReinstatement": null,
+      "required": "Bind both physical cuts. Determine obsolete cut minus revised cut, floor layers, edge reactions and guard transitions from the same design."
+    },
+    "revisedGroundStair": {
+      "priorFinding": "Straight bare stair plan clear on the shifted comparison. Fitted route remains held.",
+      "fittedRail": null,
+      "stringers": null,
+      "supports": null,
+      "walkingWitness": null
+    },
+    "disposition": "held-fitted-study-slider-and-ground-stair"
+  },
+  "adverse": {
+    "narrowerRoughMm": 990,
+    "narrowerHawaInsideReserveMm": -10,
+    "hypotheticalWholeDoorShiftMm": -800,
+    "shiftedHawaWestParkReserveMm": -27.5,
+    "shiftedGuideAxisOuterBoundXMm": [
+      1380,
+      1500
+    ],
+    "specSlideAndReinstatementControlsUnchanged": true
+  }
+}

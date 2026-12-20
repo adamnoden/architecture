@@ -1,0 +1,232 @@
+{
+  "schema": "north-corridor-plan-study/1",
+  "planDigest": "e7cbb2f2528d7adbfd01faf8acb3be46094973065b29e77e303e0eed8f8ea98f",
+  "hall": {
+    "courtNorthMm": 8167.5,
+    "hallNorthMm": 9142.5,
+    "turnWidthsMm": [
+      1037.5,
+      990
+    ],
+    "minimumHallMm": 975,
+    "afterAllowanceMm": 925,
+    "allowanceMm": 50,
+    "targetMm": 900,
+    "masonrySensitivity": [
+      {
+        "finishedDepthMm": 170,
+        "retainedAxisHallMm": 952.5,
+        "afterAllowanceMm": 902.5,
+        "minimumNorthShiftForTargetMm": 0,
+        "northShiftToPreserveHallFaceMm": 22.5,
+        "retainedAxisEastTurnAfterAllowanceMm": 917.5,
+        "retainedAxisEastJambGapMm": 0,
+        "minimumEastCapShiftForRoughOpeningMm": 0,
+        "eastShiftToPreserveJambGapMm": 22.5
+      },
+      {
+        "finishedDepthMm": 194,
+        "retainedAxisHallMm": 940.5,
+        "afterAllowanceMm": 890.5,
+        "minimumNorthShiftForTargetMm": 9.5,
+        "northShiftToPreserveHallFaceMm": 34.5,
+        "retainedAxisEastTurnAfterAllowanceMm": 905.5,
+        "retainedAxisEastJambGapMm": -12,
+        "minimumEastCapShiftForRoughOpeningMm": 12,
+        "eastShiftToPreserveJambGapMm": 34.5
+      },
+      {
+        "finishedDepthMm": 245,
+        "retainedAxisHallMm": 915,
+        "afterAllowanceMm": 865,
+        "minimumNorthShiftForTargetMm": 35,
+        "northShiftToPreserveHallFaceMm": 60,
+        "retainedAxisEastTurnAfterAllowanceMm": 880,
+        "retainedAxisEastJambGapMm": -37.5,
+        "minimumEastCapShiftForRoughOpeningMm": 37.5,
+        "eastShiftToPreserveJambGapMm": 60
+      }
+    ],
+    "eastRoughJambToCapMm": 22.5
+  },
+  "doors": [
+    {
+      "id": "FIRST/bed4-door",
+      "roughIntervalMm": [
+        3225,
+        4275
+      ],
+      "fittedClearMm": 924,
+      "inward": true,
+      "roughApertureObstructions": [],
+      "sweepBoundingBoxMm": [
+        3266,
+        9183,
+        968,
+        968
+      ],
+      "sweepConflicts": [],
+      "parkedBoxMm": [
+        4190,
+        9205,
+        44,
+        924
+      ],
+      "parkedConflicts": []
+    },
+    {
+      "id": "FIRST/principal-door",
+      "roughIntervalMm": [
+        8085,
+        9135
+      ],
+      "fittedClearMm": 924,
+      "inward": true,
+      "roughApertureObstructions": [],
+      "sweepBoundingBoxMm": [
+        8126,
+        9183,
+        968,
+        968
+      ],
+      "sweepConflicts": [],
+      "parkedBoxMm": [
+        8126,
+        9205,
+        44,
+        924
+      ],
+      "parkedConflicts": []
+    }
+  ],
+  "routes": [
+    {
+      "id": "both-hall-turns",
+      "pathMm": [
+        [
+          3313.75,
+          7550
+        ],
+        [
+          3313.75,
+          8655
+        ],
+        [
+          8662.5,
+          8655
+        ],
+        [
+          8662.5,
+          7550
+        ]
+      ],
+      "body": {
+        "pass": true,
+        "controlling": {
+          "objectId": "FIRST/court-north",
+          "segment": 1,
+          "reserveMm": 187.5,
+          "contactFraction": null
+        },
+        "firstObstruction": null
+      }
+    },
+    {
+      "id": "independent-bedroom-4",
+      "pathMm": [
+        [
+          3313.75,
+          7550
+        ],
+        [
+          3313.75,
+          8655
+        ],
+        [
+          3750,
+          8655
+        ],
+        [
+          3750,
+          9905
+        ]
+      ],
+      "body": {
+        "pass": true,
+        "controlling": {
+          "objectId": "FIRST/bed4-door/open/leaf-0",
+          "segment": 2,
+          "reserveMm": 140,
+          "contactFraction": null
+        },
+        "firstObstruction": null
+      }
+    },
+    {
+      "id": "independent-principal",
+      "pathMm": [
+        [
+          3313.75,
+          7550
+        ],
+        [
+          3313.75,
+          8655
+        ],
+        [
+          8610,
+          8655
+        ],
+        [
+          8610,
+          9905
+        ]
+      ],
+      "body": {
+        "pass": true,
+        "controlling": {
+          "objectId": "FIRST/principal-door/open/leaf-0",
+          "segment": 2,
+          "reserveMm": 140,
+          "contactFraction": null
+        },
+        "firstObstruction": null
+      }
+    },
+    {
+      "id": "principal-to-en-suite",
+      "pathMm": [
+        [
+          8610,
+          9905
+        ],
+        [
+          10900,
+          9905
+        ],
+        [
+          10900,
+          7680
+        ]
+      ],
+      "body": {
+        "pass": true,
+        "controlling": {
+          "objectId": "FIRST/principal-ensuite-door/open/leaf-0",
+          "segment": 1,
+          "reserveMm": 65,
+          "contactFraction": null
+        },
+        "firstObstruction": null
+      }
+    }
+  ],
+  "withheld": [
+    "selected-masonry-build-up",
+    "installed-door-hardware",
+    "stair-connection-and-guarding",
+    "carry-and-loading",
+    "service-clearance",
+    "structural-support-and-restraint"
+  ]
+}
