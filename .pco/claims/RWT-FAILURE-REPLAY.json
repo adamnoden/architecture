@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 14,
-  "state": "released",
-  "leaseId": "7963ff05-4fa4-4f45-b0f2-1c3c68ed536b",
+  "generation": 15,
+  "state": "claimed",
+  "leaseId": "c832020f-868f-4d79-b30b-1c8b1a7cd0e7",
   "holder": {
     "kind": "chatgpt",
-    "label": "wick-rwt-compiler-20261216"
+    "label": "rwt-east-territory-20261220"
   },
-  "claimedAt": "2026-12-16T20:03:02.264Z",
-  "heartbeatAt": "2026-12-16T21:11:40.507Z",
-  "expiresAt": "2026-12-16T21:11:40.507Z",
-  "branch": "work/wick-rwt-native-fault-regression-20261216",
+  "claimedAt": "2026-12-20T13:57:51.456Z",
+  "heartbeatAt": "2026-12-20T13:57:51.456Z",
+  "expiresAt": "2026-12-20T14:42:51.456Z",
+  "branch": "work/rwt-east-territory-20261220",
   "predecessor": {
-    "leaseId": "3cc3d744-62d1-4ec1-8a4f-b2e211a8e27b",
-    "generation": 13,
-    "branch": "work/rwt-east-receiving-separation",
-    "pr": 1821,
+    "leaseId": "7963ff05-4fa4-4f45-b0f2-1c3c68ed536b",
+    "generation": 14,
+    "branch": "work/wick-rwt-native-fault-regression-20261216",
+    "pr": 1824,
     "checkpoint": {
-      "evidence": "PR #1821 final head89df1689603d16e3984e9d350c19ebe9abf8bdeb tree55b13567; independent exact-tree approval, pure7/7 and unchanged baseline plate/sweep",
-      "next": "Verify final-head ordinary validation, wind/browser/drawing proofs and canonical preflight; merge and hand off physical geometry",
-      "blocker": "Final-head CI running; no engine/design/admission change from finite-mouth presentation correction"
+      "evidence": "Exact PR head 2f76f1939966: focused downstream/warning 3/3; four protected jobs passing at 20:40 UTC.",
+      "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
+      "blocker": "Physical RWT validation remains independently open."
     }
   },
   "recoverySource": {
-    "leaseId": "3cc3d744-62d1-4ec1-8a4f-b2e211a8e27b",
-    "generation": 13,
-    "branch": "work/rwt-east-receiving-separation",
-    "pr": 1821,
+    "leaseId": "7963ff05-4fa4-4f45-b0f2-1c3c68ed536b",
+    "generation": 14,
+    "branch": "work/wick-rwt-native-fault-regression-20261216",
+    "pr": 1824,
     "checkpoint": {
-      "evidence": "PR #1821 final head89df1689603d16e3984e9d350c19ebe9abf8bdeb tree55b13567; independent exact-tree approval, pure7/7 and unchanged baseline plate/sweep",
-      "next": "Verify final-head ordinary validation, wind/browser/drawing proofs and canonical preflight; merge and hand off physical geometry",
-      "blocker": "Final-head CI running; no engine/design/admission change from finite-mouth presentation correction"
+      "evidence": "Exact PR head 2f76f1939966: focused downstream/warning 3/3; four protected jobs passing at 20:40 UTC.",
+      "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
+      "blocker": "Physical RWT validation remains independently open."
     }
-  },
-  "pr": 1824,
-  "checkpoint": {
-    "evidence": "Exact PR head 2f76f1939966: focused downstream/warning 3/3; four protected jobs passing at 20:40 UTC.",
-    "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
-    "blocker": "Physical RWT validation remains independently open."
-  },
-  "releasedAt": "2026-12-16T21:11:40.507Z",
-  "releaseReason": "handoff"
+  }
 }
