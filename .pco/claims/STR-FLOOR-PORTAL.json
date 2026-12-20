@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 102,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7e996534-33ae-407c-ad38-c11d13a81355",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-20T22:35:08.358Z",
-  "heartbeatAt": "2026-12-20T22:35:08.358Z",
-  "expiresAt": "2026-12-20T23:20:08.358Z",
+  "heartbeatAt": "2026-12-20T22:36:28.479Z",
+  "expiresAt": "2026-12-20T22:36:28.479Z",
   "predecessor": {
     "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
     "generation": 101,
@@ -30,5 +30,7 @@
       "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
       "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
     }
-  }
+  },
+  "releasedAt": "2026-12-20T22:36:28.479Z",
+  "releaseReason": "completed"
 }
