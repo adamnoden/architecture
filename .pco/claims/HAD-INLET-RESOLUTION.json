@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 102,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-20T22:36:43.118Z",
-  "heartbeatAt": "2026-12-20T22:36:43.118Z",
-  "expiresAt": "2026-12-20T23:21:43.118Z",
+  "heartbeatAt": "2026-12-20T22:41:14.625Z",
+  "expiresAt": "2026-12-20T22:41:14.625Z",
   "predecessor": {
     "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
     "generation": 101,
@@ -30,5 +30,7 @@
       "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
       "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
     }
-  }
+  },
+  "releasedAt": "2026-12-20T22:41:14.625Z",
+  "releaseReason": "completed"
 }
