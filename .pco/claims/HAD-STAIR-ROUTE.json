@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 14,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
   "holder": {
     "kind": "chatgpt",
     "label": "Retain existing roof; remove loft scope"
   },
   "claimedAt": "2026-12-20T18:08:16.935Z",
-  "heartbeatAt": "2026-12-20T18:39:57.975Z",
-  "expiresAt": "2026-12-20T19:24:57.975Z",
+  "heartbeatAt": "2026-12-20T19:11:01.079Z",
+  "expiresAt": "2026-12-20T19:11:01.079Z",
   "checkpoint": {
-    "evidence": "Exact refreshed PR #1829 head df1a923e620d61e4708c39effae9082c58508b6b: source binding change only in 8 saved documents and deterministic evidence identities. Hosted publication/typography, ground loads/editor, native evidence/adapters and all scoped companion workflows including finite wind green on 18:39 read.",
-    "next": "Full repository health and finite joint/saved room editor still running in 50661720576. Verify successful exact fresh Canonical publication preflight before guarded merge. Keep lower stair and historic evidence unchanged.",
-    "blocker": "Remaining two exact protected jobs and fresh canonical preflight. No admission of physical structure, roof access or loft."
+    "evidence": "PR #1829 merged at 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact validated head df1a923e, 20/20 changed blob identities verified. Full required CI, all companions, and fresh canonical hosted preflight green.",
+    "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
+    "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
   },
   "branch": "work/ovid-retain-roof-no-loft-20261220",
   "predecessor": {
@@ -39,5 +39,7 @@
       "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
     }
   },
-  "pr": 1829
+  "pr": 1829,
+  "releasedAt": "2026-12-20T19:11:01.079Z",
+  "releaseReason": "handoff"
 }
