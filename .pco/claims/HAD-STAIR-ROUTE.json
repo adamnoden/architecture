@@ -9,8 +9,8 @@
     "label": "North corridor loft integration"
   },
   "claimedAt": "2026-12-20T13:57:37.723Z",
-  "heartbeatAt": "2026-12-20T14:09:53.019Z",
-  "expiresAt": "2026-12-20T16:09:53.019Z",
+  "heartbeatAt": "2026-12-20T14:23:25.475Z",
+  "expiresAt": "2026-12-20T16:23:25.475Z",
   "branch": "work/had-north-corridor-20261220",
   "predecessor": {
     "leaseId": "6e38a0b6-e058-4959-95ba-61cb647b6454",
@@ -36,8 +36,8 @@
   },
   "pr": 1828,
   "checkpoint": {
-    "evidence": "PR #1828 head 059c3a84650b051d5fa6a6926e0c4eda3c75dab8, tested tree 285947ec71d760a606a1e31e8142c6d4eaf39075; 12 compiler and 2 HAD groups pass",
-    "next": "Clean exact-head review, protected CI and canonical preflight, then guarded merge of bounded candidate only",
-    "blocker": "Hosted checks pending. The joined physical stair, support and fitted Ground Study remain held."
+    "evidence": "PR #1828 repaired head 1e2f349bce850dee0138519fb2ef18f2d4065d05; Study binding/readback and independent review pass; exact run 50635990033 publication and companion plate pass",
+    "next": "Await native, editor and repository health on this exact head, then fresh preflight and guarded squash",
+    "blocker": "Hosted remaining validation. Physical loft/support/fitted Study gates held."
   }
 }
