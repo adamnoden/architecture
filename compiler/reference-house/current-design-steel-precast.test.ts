@@ -456,4 +456,13 @@ test('saved engineering document, public CLI and shared compiler agree and withh
   assert.ok(bundle.coordinationDiagnostics.some(v => v.code === 'STEEL_PRECAST_NOT_JOINED_TO_SOURCE_HOUSE'))
   const stale = { ...doc, bindings: { ...doc.bindings, authoredDefaults: { ...doc.bindings.authoredDefaults, 'project/str/studies/steel-precast-inputs.json': 'stale' } } }
   await assert.rejects(compileEngineeringDocument(stale), /Stale engineering/)
+
+  const kernel = 'compiler/reference-house/current-design/portal-bearing-kernel.ts'
+  const saved = doc.bindings.implementations[kernel]
+  assert.match(saved, /^[0-9a-f]{40}$/)
+  const changed = (saved.startsWith('0') ? '1' : '0') + saved.slice(1)
+  const stalePortal = { ...doc, bindings: { ...doc.bindings, implementations: {
+    ...doc.bindings.implementations, [kernel]: changed,
+  } } }
+  await assert.rejects(compileEngineeringDocument(stalePortal), /Stale engineering source or implementation binding/)
 })
