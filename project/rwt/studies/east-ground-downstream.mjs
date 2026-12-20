@@ -1,3 +1,39 @@
+function canonicalReceivingTopology(topology) {
+  if (topology == null) return null
+  if (!Array.isArray(topology.identities)) throw new TypeError('Expected downstream topology identity records')
+  const key = value => {
+    if (typeof value !== 'string' || !value.trim()) throw new TypeError('Expected a nonempty downstream topology identity')
+    return value.trim().toLowerCase()
+  }
+  const references = new Map()
+  const identities = new Set()
+  for (const identity of topology.identities) {
+    const id = key(identity?.id)
+    if (identities.has(id) || !Array.isArray(identity.aliases)) throw new TypeError('Expected distinct downstream canonical identities and alias arrays')
+    identities.add(id)
+    for (const reference of [id, ...identity.aliases.map(key)]) {
+      if (references.has(reference) && references.get(reference) !== id) throw new TypeError('Ambiguous downstream topology alias')
+      references.set(reference, id)
+    }
+  }
+  const resolve = reference => reference === null ? null : references.get(key(reference)) ?? null
+  const route = value => {
+    if (!value || !['path', 'terminal', 'backwaterDomain'].every(field => Object.hasOwn(value, field)) ||
+        (value.path !== null && !Array.isArray(value.path))) {
+      throw new TypeError('Expected downstream route path, terminal and backwater domain, with explicit nulls for unknowns')
+    }
+    return { path: value.path?.map(resolve) ?? null, terminal: resolve(value.terminal), backwaterDomain: resolve(value.backwaterDomain) }
+  }
+  const high = route(topology.high)
+  const low = route(topology.low)
+  const allObjects = value => new Set([...(value.path ?? []), value.terminal, value.backwaterDomain].filter(id => id !== null))
+  const lowObjects = allObjects(low)
+  const sharedObjectIds = [...allObjects(high)].filter(id => lowObjects.has(id))
+  const sharedTerminalId = high.terminal === low.terminal ? high.terminal : null
+  const sharedBackwaterDomainId = high.backwaterDomain === low.backwaterDomain ? high.backwaterDomain : null
+  return { high, low, sharedObjectIds, sharedTerminalId, sharedBackwaterDomainId }
+}
+
 /** Bounded rejection screen, mm in the occupied-house datum.
  * This method deliberately has no positive whole-route admission. Finite geometry
  * can falsify independence; authored rectangles and a list of different IDs cannot
@@ -30,6 +66,17 @@ export function assessEastGroundDownstream({ source, mouths, expectedDatum, fail
   if (source.sharedDownstreamObjects === null) holds.push('DOWNSTREAM_RECONNECTION_UNBOUND')
   else if (!Array.isArray(source.sharedDownstreamObjects)) throw new TypeError('Expected downstream shared object IDs or null')
   else if (source.sharedDownstreamObjects.length) failures.push('SHARED_DOWNSTREAM_OBJECT')
+  const receiverTopology = canonicalReceivingTopology(source.receiverTopology)
+  if (receiverTopology) {
+    const { high, low, sharedObjectIds, sharedTerminalId, sharedBackwaterDomainId } = receiverTopology
+    if (sharedObjectIds.some(id => id !== sharedTerminalId && id !== sharedBackwaterDomainId)) failures.push('SHARED_DOWNSTREAM_ROUTE_COMPONENT')
+    if (sharedTerminalId !== null) failures.push('SHARED_DOWNSTREAM_TERMINAL')
+    if (sharedBackwaterDomainId !== null) failures.push('SHARED_DOWNSTREAM_BACKWATER_DOMAIN')
+    const incomplete = route => route.path === null || route.path.includes(null) ||
+      route.terminal === null || route.backwaterDomain === null
+    if (incomplete(high)) holds.push('HIGH_RECEIVER_TOPOLOGY_UNBOUND')
+    if (incomplete(low)) holds.push('LOW_RECEIVER_TOPOLOGY_UNBOUND')
+  }
   for (const [field, code] of [
     ['highRouteBeyondMouth', 'HIGH_RECEIVING_ROUTE_UNBOUND'],
     ['lowRouteBeyondMouth', 'LOW_RECEIVING_ROUTE_UNBOUND'],
@@ -72,7 +119,7 @@ export function assessEastGroundDownstream({ source, mouths, expectedDatum, fail
   return {
     schema: 'rwt-east-ground-downstream-rejection-result/1',
     status: failures.length ? 'rejected' : 'withheld', failure,
-    mouths, planGapMm: gapMm, separator,
+    mouths, planGapMm: gapMm, separator, ...(receiverTopology ? { receiverTopology } : {}),
     emergencyAvailability: failure === 'high-blocked' || failure === 'shared-obstruction' ? 'rejected' : 'withheld',
     rejectedSensitivity: {
       ...trial,

@@ -102,6 +102,33 @@ const report = {
   },
   wholeRouteAdmission: 'withheld', warningBeforeHarm: 'withheld', dryEscape: 'withheld',
 }
+if (args.includes('--drainable-chamber')) {
+  // Comparison only: straighten the fall through the chamber without moving
+  // either outer control. The current saved-document geometry stays pinned.
+  const chamberLengthMm = geometry.chamber.planMm[2]
+  const totalLengthMm = reach.lengthMm + chamberLengthMm
+  const fallMm = startBedZMm - request.outlet.crestZMm
+  const chamberInletBedZMm = startBedZMm - fallMm * reach.lengthMm / totalLengthMm
+  const chamberFallMm = chamberInletBedZMm - request.outlet.crestZMm
+  const endpointSensitivityMm = 5
+  const adverseChamberFallMm = chamberFallMm - 2 * endpointSensitivityMm
+  // Give the comparison the same tailwater sensitivity just below the strict
+  // limit. This level represents no surveyed condition or installation margin.
+  const hydraulics = screen({ ...request, reach: { ...request.reach, endBedZMm: chamberInletBedZMm },
+    terminalTailwaterZMm: upper - 1 })
+  report.drainableChamberComparison = {
+    profileXZMm: [[startX, startBedZMm], [startX + reach.lengthMm, chamberInletBedZMm],
+      [startX + totalLengthMm, request.outlet.crestZMm]],
+    fallDenominator: totalLengthMm / fallMm,
+    chamberFallMm, endpointSensitivityMm, adverseChamberFallMm,
+    stageLimitsExclusiveZMm: [hydraulics.minimumChamberStageExclusiveZMm, hydraulics.maximumChamberStageExclusiveZMm],
+    highTerminalStageUpperExclusiveZMm: hydraulics.terminalTailwaterUpperZMm,
+    declaredStageInletReserveMm: hydraulics.inletHeadReserveMm,
+    declaredStageOutletReserveMm: hydraulics.outletHeadReserveMm,
+    status: adverseChamberFallMm > 0 && hydraulics.failures.length === 0 ? 'local-comparison' : 'rejected',
+    wholeRouteAdmission: 'withheld',
+  }
+}
 const output = JSON.stringify(report, null, 2) + '\n'
 if (args.includes('--write')) writeFileSync(resolve(option('--write')), output)
 else process.stdout.write(output)
