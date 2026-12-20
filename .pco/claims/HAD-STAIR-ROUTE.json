@@ -9,11 +9,12 @@
     "label": "Retain existing roof; remove loft scope"
   },
   "claimedAt": "2026-12-20T18:08:16.935Z",
-  "heartbeatAt": "2026-12-20T18:08:16.935Z",
-  "expiresAt": "2026-12-20T18:53:16.935Z",
+  "heartbeatAt": "2026-12-20T18:09:55.491Z",
+  "expiresAt": "2026-12-20T18:54:55.491Z",
   "checkpoint": {
-    "evidence": "Direct owner scope decision recorded in #1673 comment 7891809545. Previous g13 completed merged #1828; roof, north corridor and lower stair remain.",
-    "next": "Bind live no-loft section scope and visible assertions. Preserve historical comparisons and lower stair. Open bounded branch; require exact CI and fresh preflight before merge."
+    "evidence": "PR #1829 exact head 32042334d0d201fd9ef9d203852b068aa9c683da implements omission of storage overlay from current sections, adds roof/ceiling/lower-floor assertions and scopes old loft comparisons as historical. Six paths only; old work preserved.",
+    "next": "Validate exact-head hosted full suite and fresh publication preflight against actual main; only then merge using the validated SHA. Check publication outputs rather than sending editions.",
+    "blocker": "No valid architecture checkout in the selected cloud; ordinary native local tool and merge-check unavailable. No physical gate or lower stair acceptance claimed."
   },
   "branch": "work/ovid-retain-roof-no-loft-20261220",
   "predecessor": {
@@ -37,5 +38,6 @@
       "next": "Bind one same-basis section for a useful lower loft destination and non-stacked turn under the retained roof. Carry the east X7400 transfer, west edge and fitted Study separately into that revision.",
       "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
     }
-  }
+  },
+  "pr": 1829
 }
