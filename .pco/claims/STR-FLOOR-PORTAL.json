@@ -1,25 +1,20 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 102,
-  "state": "released",
-  "leaseId": "7e996534-33ae-407c-ad38-c11d13a81355",
+  "generation": 103,
+  "state": "claimed",
+  "leaseId": "0338955e-20a1-41f9-b8fc-31d93bfb91bc",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-20T22:35:08.358Z",
-  "heartbeatAt": "2026-12-20T22:36:28.479Z",
-  "expiresAt": "2026-12-20T22:36:28.479Z",
+  "claimedAt": "2026-12-20T23:12:33.273Z",
+  "heartbeatAt": "2026-12-20T23:12:33.273Z",
+  "expiresAt": "2026-12-20T23:57:33.273Z",
+  "branch": "work/str-portal-binding-20261220",
   "predecessor": {
-    "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
-    "generation": 101,
-    "branch": "work/wick-loft-bearing-20261215",
-    "pr": 1804,
-    "checkpoint": {
-      "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
-      "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
-    }
+    "leaseId": "7e996534-33ae-407c-ad38-c11d13a81355",
+    "generation": 102
   },
   "recoverySource": {
     "leaseId": "176e0e76-6d12-4ee8-b32a-0fc9877257ae",
@@ -30,7 +25,5 @@
       "evidence": "Exact 36afe5babc071bdbc955b0efa57349e375de3488: six companion checks green, full repository health running at 02:40 UTC.",
       "next": "Verify exact hosted full repository health 49440597240 and current main, then normal canonical preflight, ready review and protected merge only if warranted."
     }
-  },
-  "releasedAt": "2026-12-20T22:36:28.479Z",
-  "releaseReason": "completed"
+  }
 }
