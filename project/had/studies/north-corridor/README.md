@@ -1,4 +1,6 @@
-# North corridor and loft stair
+# North corridor; historical loft comparisons
+
+**Owner scope, 20 December 2026:** retain the existing roof and the selected north corridor, with independent bedroom doors and no walk-in wardrobe. The ground-to-first stair stays; no loft, loft stair or storage deck is selected. This document preserves the earlier loft comparisons and their limits, not an active loft workstream.
 
 The selected first-floor arrangement gives Bedroom 4 and the principal bedroom independent entrances from a corridor north of the courtyard. The former walk-in wardrobe belongs to the principal bedroom. Both returns remain in the plan to close the bedroom boundaries. The courtyard and the principal suite's route to the en-suite remain part of the brief.
 
@@ -28,7 +30,7 @@ The [west section](west-section.svg) shows the 600 mm difference between the two
 
 The [Study receipt](study-interface.result.json) gives 876.3 mm for the largest listed SpecSlide row within 1050 mm rough. The separate Hawa section comparison screens at 950 mm with 772.5 mm gross west park. Its guide, track backing, pull and interference with the fitted stair remain to be supplied. The nominal compiler has no admitted physical aperture to use as an old slab cut.
 
-The next deciding input is one coordinated first-floor-to-loft section. It needs the actual treads and landings, finished roof underside, supported first-floor opening and fitted rail and guard. Keep the main roof and use the retained-roof clearance bound to eliminate routes before detailing a carrying transition. A lower deck trial needs its ceiling and floor stack and confirmation that first-floor rooms still meet the brief. Where one deck overlies a first-floor walk, stacking both 2 m clearances with the 162 mm trial deck and 300 mm roof reserve falls short by 121.096 mm even at the ridge. The selected plan's overlap with that lower walk remains to be defined.
+The previous loft study would have needed one coordinated first-floor-to-loft section. That follow-up is superseded by the owner scope above. It needs the actual treads and landings, finished roof underside, supported first-floor opening and fitted rail and guard. Keep the main roof and use the retained-roof clearance bound to eliminate routes before detailing a carrying transition. A lower deck trial needs its ceiling and floor stack and confirmation that first-floor rooms still meet the brief. Where one deck overlies a first-floor walk, stacking both 2 m clearances with the 162 mm trial deck and 300 mm roof reserve falls short by 121.096 mm even at the ridge. The selected plan's overlap with that lower walk remains to be defined.
 
 The [local platform comparison](local-platform.json) bounds one lower destination without cutting room area. Its 1100 mm square at +5200, X1575–2675 and Y6200–7300, sits in the earlier NORTH-200 opening. This separate trial has 2034.435 mm under the represented roof and 2834.313 mm over the lower stair. Moving it 1500 mm south creates a lower-route conflict in the same compiler. The pocket needs a connecting flight and a real bearing, and upright carry still fails before side and handling allowances. To keep the retained roof and room ceilings, a useful lower destination must fit within available voids. The nominal +6712 storage deck cannot serve that route.
 

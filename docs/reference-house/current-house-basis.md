@@ -37,6 +37,8 @@ The eastern plant reservation is about 8.03 m² clear in the current plan. The r
 
 The roof has 25° inward and outward pitches, +6800 mm eaves and a 2125 mm ridge inset. Both inner and outer eaves need collection and failure-path design. The courtyard cannot be assumed to receive only direct rainfall. Collection, overflow, discharge, safe maintenance and any PV field remain unselected; older low-slope roof results do not answer these questions.
 
+The owner confirmed on 20 December 2026 that the existing roof form stays and the loft is out of scope. The roof encloses an unoccupied void, not a usable attic or storage deck. There is no loft stair or associated upper opening in the brief. The ground-to-first stair, its first-floor arrival and the selected north-corridor layout are unchanged by this decision. Roof framing, restraint and any maintenance access remain separate design questions.
+
 ## Technical position
 
 The [structural brief](structural-brief.md) now directs investigation of solid masonry, aligned support, real arches and non-timber primary structure. Earlier engineered-timber framing is an inherited concept, not a selected system or an exemption from that brief. The entrance void, stair and service interruptions need current load paths and member/connection design. A diagram of short spans does not establish that the house needs no transfer structure. The [structural architecture programme](https://github.com/adamnoden/architecture/blob/main/project/str/structural-architecture-programme.md) must earn any changes to the present partition and floor reservations through coordinated source revision.

@@ -36,8 +36,9 @@ proofs remain reproducible historical records, never mixed into the current set.
   bands reserve depth, without selecting framing direction or an 11 m member.
 - Shared ADE wall/head/substructure, floor-package and cut/framed-aperture
   functions continue to draw the sections. The house adapter now supplies
-  separate first-floor intervals for the atrium and source-derived storage
-  deck extents. Historical calls retain exact primitive ordering and defaults.
+  separate first-floor intervals for the atrium. The current sections explicitly
+  omit the loft storage deck without removing the roof-ceiling reservation or
+  changing the roof geometry. Historical calls retain their defaults.
   This is bounded section representation, not automatic structural design.
 - Five elevations derive aperture widths/axes from the revised opening records.
   Both courtyard face readings now show paired ground doors. The rear has a
