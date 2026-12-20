@@ -9,8 +9,8 @@
     "label": "North corridor loft integration"
   },
   "claimedAt": "2026-12-20T13:57:37.723Z",
-  "heartbeatAt": "2026-12-20T16:52:27.119Z",
-  "expiresAt": "2026-12-20T17:37:27.119Z",
+  "heartbeatAt": "2026-12-20T17:10:10.631Z",
+  "expiresAt": "2026-12-20T17:55:10.631Z",
   "branch": "work/had-north-corridor-20261220",
   "predecessor": {
     "leaseId": "6e38a0b6-e058-4959-95ba-61cb647b6454",
@@ -36,8 +36,8 @@
   },
   "pr": 1828,
   "checkpoint": {
-    "evidence": "Joined exact 9ee433141096f78b489e7ec6b834db943a31c5f1; independently reviewed. Native, ground/finite editor, publication and plate checks passed. Full health still active on 50643615505.",
-    "next": "Observe exact full health and hosted preflight. Read back main/head/lease and run fresh local canonical preflight before guarded squash.",
-    "blocker": "Full repository health in progress. Installed stair, carry, east/west support and fitted Study remain held."
+    "evidence": "PR #1828 merged as aef07e0678d72796fa419b3781d8e135c93c9892. Main tree 037f895a70743c7f576c70d8a5b1d99e8c571f92 equals validated joined 9ee43314; run 50643615505 and live preflight passed.",
+    "next": "Bind one same-basis section for a useful lower loft destination and non-stacked turn under the retained roof. Carry the east X7400 transfer, west edge and fitted Study separately into that revision.",
+    "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
   }
 }
