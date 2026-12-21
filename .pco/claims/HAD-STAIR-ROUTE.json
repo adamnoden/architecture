@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T10:39:12.924Z",
-  "heartbeatAt": "2026-12-21T11:24:47.932Z",
-  "expiresAt": "2026-12-21T13:24:47.932Z",
+  "heartbeatAt": "2026-12-21T11:35:48.804Z",
+  "expiresAt": "2026-12-21T13:35:48.804Z",
   "checkpoint": {
-    "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. All editor checks passed. All three ancillary workflows green. Full health still executing before preflight, main unchanged.",
+    "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Health job 156711897514 running. Failed checks traced to predecessor runs 50779912044 and 50779912060 only, no current failures.",
     "next": "Verify all fresh jobs for this PR and exact base, then local merge-check and expected-head integration only if green."
   },
   "branch": "work/had-stair-reviewed-20261221",
