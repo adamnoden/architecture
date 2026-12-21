@@ -1,39 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 16,
-  "state": "released",
-  "leaseId": "d8f7dacf-bd3a-4fa7-b347-596dda6a3c00",
+  "generation": 17,
+  "state": "claimed",
+  "leaseId": "de5b48e4-2f56-484a-997f-30c7b70fe160",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-21T10:21:47.066Z",
-  "heartbeatAt": "2026-12-21T10:25:25.773Z",
-  "expiresAt": "2026-12-21T10:25:25.773Z",
-  "branch": "work/had-stair-persisted-20261221",
-  "predecessor": {
-    "leaseId": "0d1628a7-b7e0-4708-ad4f-328d727a1d09",
-    "generation": 15,
-    "branch": "work/had-lower-stair-only-20261221"
+  "claimedAt": "2026-12-21T10:39:12.924Z",
+  "heartbeatAt": "2026-12-21T10:39:12.924Z",
+  "expiresAt": "2026-12-21T12:39:12.924Z",
+  "checkpoint": {
+    "evidence": "Reviewed draft #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, exact two diffs confirmed on 2d61c828",
+    "next": "Fresh successor PR and supervised validation under new ownership."
   },
-  "recoverySource": {
-    "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
-    "generation": 14,
-    "branch": "work/ovid-retain-roof-no-loft-20261220",
-    "pr": 1829,
+  "branch": "work/had-stair-reviewed-20261221",
+  "predecessor": {
+    "leaseId": "d8f7dacf-bd3a-4fa7-b347-596dda6a3c00",
+    "generation": 16,
+    "branch": "work/had-stair-persisted-20261221",
+    "pr": 1832,
     "checkpoint": {
-      "evidence": "PR #1829 merged at 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact validated head df1a923e, 20/20 changed blob identities verified. Full required CI, all companions, and fresh canonical hosted preflight green.",
-      "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
-      "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
+      "evidence": "Draft PR #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, 12 stair tests and typecheck passed, CLI historical result identical.",
+      "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
+      "blocker": "Head-specific independent review pending."
     }
   },
-  "pr": 1832,
-  "checkpoint": {
-    "evidence": "Draft PR #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, 12 stair tests and typecheck passed, CLI historical result identical.",
-    "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
-    "blocker": "Head-specific independent review pending."
-  },
-  "releasedAt": "2026-12-21T10:25:25.773Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "d8f7dacf-bd3a-4fa7-b347-596dda6a3c00",
+    "generation": 16,
+    "branch": "work/had-stair-persisted-20261221",
+    "pr": 1832,
+    "checkpoint": {
+      "evidence": "Draft PR #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, 12 stair tests and typecheck passed, CLI historical result identical.",
+      "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
+      "blocker": "Head-specific independent review pending."
+    }
+  }
 }
