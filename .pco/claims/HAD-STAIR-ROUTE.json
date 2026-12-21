@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 14,
-  "state": "released",
-  "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
+  "generation": 15,
+  "state": "claimed",
+  "leaseId": "0d1628a7-b7e0-4708-ad4f-328d727a1d09",
   "holder": {
     "kind": "chatgpt",
-    "label": "Retain existing roof; remove loft scope"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-20T18:08:16.935Z",
-  "heartbeatAt": "2026-12-20T19:11:01.079Z",
-  "expiresAt": "2026-12-20T19:11:01.079Z",
-  "checkpoint": {
-    "evidence": "PR #1829 merged at 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact validated head df1a923e, 20/20 changed blob identities verified. Full required CI, all companions, and fresh canonical hosted preflight green.",
-    "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
-    "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
-  },
-  "branch": "work/ovid-retain-roof-no-loft-20261220",
+  "claimedAt": "2026-12-21T09:58:26.535Z",
+  "heartbeatAt": "2026-12-21T09:58:26.535Z",
+  "expiresAt": "2026-12-21T10:43:26.535Z",
+  "branch": "work/had-lower-stair-only-20261221",
   "predecessor": {
-    "leaseId": "d7dfad57-877f-44a1-8624-726f13a5127b",
-    "generation": 13,
-    "branch": "work/had-north-corridor-20261220",
-    "pr": 1828,
+    "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
+    "generation": 14,
+    "branch": "work/ovid-retain-roof-no-loft-20261220",
+    "pr": 1829,
     "checkpoint": {
-      "evidence": "PR #1828 merged as aef07e0678d72796fa419b3781d8e135c93c9892. Main tree 037f895a70743c7f576c70d8a5b1d99e8c571f92 equals validated joined 9ee43314; run 50643615505 and live preflight passed.",
-      "next": "Bind one same-basis section for a useful lower loft destination and non-stacked turn under the retained roof. Carry the east X7400 transfer, west edge and fitted Study separately into that revision.",
-      "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
+      "evidence": "PR #1829 merged at 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact validated head df1a923e, 20/20 changed blob identities verified. Full required CI, all companions, and fresh canonical hosted preflight green.",
+      "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
+      "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
     }
   },
   "recoverySource": {
-    "leaseId": "d7dfad57-877f-44a1-8624-726f13a5127b",
-    "generation": 13,
-    "branch": "work/had-north-corridor-20261220",
-    "pr": 1828,
+    "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
+    "generation": 14,
+    "branch": "work/ovid-retain-roof-no-loft-20261220",
+    "pr": 1829,
     "checkpoint": {
-      "evidence": "PR #1828 merged as aef07e0678d72796fa419b3781d8e135c93c9892. Main tree 037f895a70743c7f576c70d8a5b1d99e8c571f92 equals validated joined 9ee43314; run 50643615505 and live preflight passed.",
-      "next": "Bind one same-basis section for a useful lower loft destination and non-stacked turn under the retained roof. Carry the east X7400 transfer, west edge and fitted Study separately into that revision.",
-      "blocker": "Retained roof rejects +5675. The +5200 NORTH-200 pocket lacks the connecting flight and physical support. Fitted Study and both load paths remain held."
+      "evidence": "PR #1829 merged at 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact validated head df1a923e, 20/20 changed blob identities verified. Full required CI, all companions, and fresh canonical hosted preflight green.",
+      "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
+      "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
     }
-  },
-  "pr": 1829,
-  "releasedAt": "2026-12-20T19:11:01.079Z",
-  "releaseReason": "handoff"
+  }
 }
