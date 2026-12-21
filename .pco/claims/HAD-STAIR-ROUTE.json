@@ -1,27 +1,21 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 15,
-  "state": "released",
-  "leaseId": "0d1628a7-b7e0-4708-ad4f-328d727a1d09",
+  "generation": 16,
+  "state": "claimed",
+  "leaseId": "d8f7dacf-bd3a-4fa7-b347-596dda6a3c00",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-21T09:58:26.535Z",
-  "heartbeatAt": "2026-12-21T10:09:11.916Z",
-  "expiresAt": "2026-12-21T10:09:11.916Z",
-  "branch": "work/had-lower-stair-only-20261221",
+  "claimedAt": "2026-12-21T10:21:47.066Z",
+  "heartbeatAt": "2026-12-21T10:21:47.066Z",
+  "expiresAt": "2026-12-21T11:06:47.066Z",
+  "branch": "work/had-stair-persisted-20261221",
   "predecessor": {
-    "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
-    "generation": 14,
-    "branch": "work/ovid-retain-roof-no-loft-20261220",
-    "pr": 1829,
-    "checkpoint": {
-      "evidence": "PR #1829 merged at 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact validated head df1a923e, 20/20 changed blob identities verified. Full required CI, all companions, and fresh canonical hosted preflight green.",
-      "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
-      "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
-    }
+    "leaseId": "0d1628a7-b7e0-4708-ad4f-328d727a1d09",
+    "generation": 15,
+    "branch": "work/had-lower-stair-only-20261221"
   },
   "recoverySource": {
     "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
@@ -33,7 +27,5 @@
       "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
       "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
     }
-  },
-  "releasedAt": "2026-12-21T10:09:11.916Z",
-  "releaseReason": "handoff"
+  }
 }
