@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { resolveCurrentDesign } from './current-design/resolve.js'
 import { readGeorgianDesignSnapshot } from './current-design/georgian-source.js'
@@ -264,4 +266,32 @@ test('continuous south loft comparison rejects a one mm roof edit without changi
   assert.notEqual(reject.revisionDigest, pass.revisionDigest)
   assert.equal(pass.evidence.structuralAcceptance, false)
   assert.equal(pass.loft!.fullRoute, 'unsupported-no-authored-loft-stair')
+})
+
+test('persisted numeric stair requires a reviewed wrapper refresh and retains its historical comparison', async () => {
+  // Exact readStairRouteDocument(readGeorgianDesignSnapshot()) saved at 2d61c828a098e50203104b7d65f852804e536a86.
+  const saved = readFileSync(new URL('./fixtures/stair-route-2d61c828.json', import.meta.url), 'utf8')
+  const sha = (bytes: string) => createHash('sha256').update(bytes).digest('hex')
+  assert.equal(sha(saved), '0b07cffd33f3f81d143b62c4b2eb24eb25c285c83ac87a1b36a62d9d2be50173')
+  await assert.rejects(compileEngineeringDocument(JSON.parse(saved)), /Stale engineering source or implementation binding/)
+
+  // Review only this implementation change. Fail closed on any other wrapper drift.
+  const { document } = await fixture()
+  const rebound = JSON.parse(saved)
+  const path = 'compiler/reference-house/current-design/stair-route.ts'
+  assert.equal(rebound.bindings.implementations[path], '051d3d8a2ec141f095363606a9b3882f36570eff')
+  rebound.bindings.implementations[path] = 'c2f0bf5e4ca526bbc063b6850283615207c46b94'
+  assert.deepEqual(rebound.bindings, document.bindings)
+  assert.deepEqual(rebound.design, document.design)
+  assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')
+  const old = (await compileEngineeringDocument(rebound)).engineering.stairRoute!
+  assert.equal(old.section.storageDeckMm, 6712)
+  // SHA-256 of JSON.stringify([plan, section, loft]) from the original --bundle replay.
+  assert.equal(sha(JSON.stringify([old.plan, old.section, old.loft])), 'f3b8d742fa0880b0cf0898ea2598f252f977eb1cf5f490955d67a22cd984e4c2')
+
+  const current = (await compileEngineeringDocument(document)).engineering.stairRoute!
+  assert.equal(current.loft, null)
+  assert.ok(!Object.hasOwn(current.section, 'storageDeckMm'))
+  assert.deepEqual(current.plan, old.plan)
+  assert.deepEqual(old.section, { ...current.section, storageDeckMm: 6712 })
 })
