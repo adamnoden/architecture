@@ -15,7 +15,7 @@ const request = JSON.parse(readFileSync(requestPath, 'utf8')) as {
   cases: { id: string; case: UpperLandingOneYawCase }[]
 }
 assert.equal(request.schema, 'had-upper-landing-one-yaw-study/1')
-const original = await readStairRouteCase(readCurrentDesignResolution())
+const original = await readStairRouteCase(readCurrentDesignResolution(), 'historical-deck')
 const source = { id: original.source.id, geometryDigest: original.source.geometryDigest }
 assert.deepEqual(source, request.source)
 const s = original.stair

@@ -1,15 +1,20 @@
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
 import test from 'node:test'
+import { resolveCurrentDesign } from './current-design/resolve.js'
 import { readGeorgianDesignSnapshot } from './current-design/georgian-source.js'
 import { compileEngineeringDocument, readStairRouteDocument } from './current-design/engineering-document.js'
-import { admitStairRouteCase, compileStairRoute, type StairRouteGeometry } from './current-design/stair-route.js'
+import { readStairRouteCase, admitStairRouteCase, compileStairRoute, type StairRouteGeometry } from './current-design/stair-route.js'
 import { createNominalStairOccupationDefaults } from './current-design/assemblies/stair-route-occupation.js'
 import { currentSynthesisFaces } from './georgian/sectional-synthesis.js'
 
-async function fixture() {
+async function fixture(scope: 'lower-only' | 'historical-deck' = 'lower-only') {
   const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
-  return { document, original: document.stages.stairRoute.case }
+  const original = scope === 'lower-only' ? document.stages.stairRoute.case
+    : await readStairRouteCase(resolveCurrentDesign(document.design), scope)
+  return { document, original }
 }
 function preferred(original: StairRouteGeometry): StairRouteGeometry {
   const v = structuredClone(original) as any
@@ -96,7 +101,7 @@ test('payload and body envelopes recompute the U-turn and height rather than ret
 })
 
 test('loft complete-route roof replay checks current, plausible raised and deliberate gallery failure at branch extrema',async()=>{
-  const {original}=await fixture(),v=preferred(original),a=compileStairRoute(loft(v,0)),b=compileStairRoute(loft(v,2000)),c=compileStairRoute(loft(v,1600))
+  const {original}=await fixture('historical-deck'),v=preferred(original),a=compileStairRoute(loft(v,0)),b=compileStairRoute(loft(v,2000)),c=compileStairRoute(loft(v,1600))
   assert.equal(a.loftOption!.screen,false);assert.equal(b.loftOption!.screen,true);assert.equal(c.loftOption!.screen,false)
   assert.ok(c.loftOption!.minimumStairHeadroomMm>=2000)
   assert.ok(c.loftOption!.minimumGalleryHeadroomMm<2000)
@@ -104,14 +109,14 @@ test('loft complete-route roof replay checks current, plausible raised and delib
   assert.ok(Math.abs(b.loftOption!.minimumEavesRiseForDeclaredRouteMm-1908.90002219925)<1e-8)
   assert.equal(b.loftOption!.roofEnvelope.addedGrossElevationAreaMm2,124000000)
   assert.equal(b.loftOption!.roofEnvelope.eavesAfterMm,8800)
-  assert.equal(b.loft.fullRoute,'unsupported-no-authored-loft-stair')
+  assert.equal(b.loft!.fullRoute,'unsupported-no-authored-loft-stair')
   assert.equal(b.evidence.architecturalAdoption,false)
   const noHole=loft(v,2000) as any;noHole.loftOption.aperture.rectanglesXYWHMm=[]
   assert.equal(compileStairRoute(noHole).loftOption!.screen,false)
 })
 
 test('the west midlanding cuts through the nominal lower sash during an inward cleaning tilt', async () => {
-  const { original } = await fixture()
+  const { original } = await fixture('historical-deck')
   const lower = preferred(original)
   const trial = loft(lower, 2000) // Existing stacked stair control, no roof change here.
   const result = compileStairRoute(trial)
@@ -183,13 +188,34 @@ test('missing references, nonfinite or missing fields, dangling hosts and unsupp
 test('ordinary engineering-document compile and CLI replay source-bound candidate views with explicit baseline invalidation',async()=>{
   const {document,original}=await fixture(),v=preferred(original)
   const d={...document,stages:{stairRoute:{case:v}}},result=await compileEngineeringDocument(JSON.parse(JSON.stringify(d)))
-  assert.equal(result.engineering.stairRoute!.headroom.walkingScreen,true)
+  const lower = result.engineering.stairRoute!
+  assert.equal(lower.headroom.walkingScreen,true)
+  assert.equal(v.levels.storageDeckMm, null)
+  assert.equal(lower.loft, null)
+  assert.equal(lower.loftOption, null)
+  assert.equal(lower.section.landing.zMm, 1725)
+  assert.ok(!Object.hasOwn(lower.section, 'storageDeckMm'))
+  assert.ok(!Object.hasOwn(result.candidateViews!.section, 'storageDeckMm'))
+  assert.ok(!result.coordinationDiagnostics.some(d => /loft/i.test(d.code + d.message)))
+  assert.equal(lower.serviceReview.verticalClearanceEstablished, false)
+  assert.equal(lower.diagnostics.filter(d => d.code === 'STAIR_ROUTE_UNRESOLVED_ASSEMBLY').length, 2)
+  assert.deepEqual(lower.evidence, { architecturalAdoption: false, structuralAcceptance: false, ownerAcceptance: false, carryingAcceptance: false })
+  const archived = preferred((await fixture('historical-deck')).original)
+  const comparison = compileStairRoute(archived)
+  assert.equal(comparison.section.storageDeckMm, 6712)
+  assert.ok(comparison.diagnostics.some(d => d.code === 'STAIR_ROUTE_LOFT_ENVELOPE_CONFLICT'))
+  assert.notEqual(comparison.revisionDigest, lower.revisionDigest)
+  assert.deepEqual(comparison.plan, lower.plan)
+  assert.deepEqual(comparison.headroom, lower.headroom)
+  assert.deepEqual(comparison.section, { ...lower.section, storageDeckMm: 6712 })
+  assert.throws(() => compileStairRoute(loft(v, 0)), /level datums/)
   assert.ok('basisRole' in result.plans);assert.equal(result.plans.basisRole,'nominal-baseline-comparison-only')
   assert.equal(result.candidateViews!.revisionDigest,result.engineering.stairRoute!.revisionDigest)
   assert.ok(result.manifest.find(r=>r.stage==='plans')!.applicability?.controllingStage==='stairRoute')
   const cli=spawnSync(process.execPath,['--import','tsx','scripts/compile-current-design.ts','--bundle','-'],{input:JSON.stringify(d),encoding:'utf8',maxBuffer:32*1024*1024})
   assert.equal(cli.status,0,cli.stderr)
   const replay=JSON.parse(cli.stdout);assert.deepEqual(replay.engineering.stairRoute,JSON.parse(JSON.stringify(result.engineering.stairRoute)))
+  assert.ok(!Object.hasOwn(replay.candidateViews.section, 'storageDeckMm'))
   const wrongBasis=structuredClone(d) as any;wrongBasis.stages.stairRoute.case.source.basis='occupied';await assert.rejects(compileEngineeringDocument(wrongBasis),/source basis/)
   const stale=structuredClone(d) as any;stale.stages.stairRoute.case.source.references[Object.keys(v.source.references)[0]]='0'.repeat(40)
   await assert.rejects(compileEngineeringDocument(stale),/source reference/)
@@ -197,8 +223,8 @@ test('ordinary engineering-document compile and CLI replay source-bound candidat
 
 
 test('global roof/deck impossibility survives every stair position and distinguishes an envelope from a route', async () => {
-  const { original } = await fixture(), result = compileStairRoute(original)
-  const bound = result.loft.roofDeckBound
+  const { original } = await fixture('historical-deck'), result = compileStairRoute(original)
+  const bound = result.loft!.roofDeckBound
   assert.equal(bound.state, 'impossible-even-without-roof-depth')
   assert.ok(Math.abs(bound.maximumWeatherHeadroomMm - 1078.903774) < 0.00001)
   assert.ok(Math.abs(bound.maximumRepresentedHeadroomMm - 778.903774) < 0.00001)
@@ -207,19 +233,19 @@ test('global roof/deck impossibility survives every stair position and distingui
   assert.equal(bound.source.id, original.source.id)
   const relocated = { ...original, stair: { ...original.stair,
     originXYMm: [original.stair.originXYMm[0] + 100, original.stair.originXYMm[1]] as const } }
-  assert.deepEqual(compileStairRoute(relocated).loft.roofDeckBound, bound)
+  assert.deepEqual(compileStairRoute(relocated).loft!.roofDeckBound, bound)
   const enough = structuredClone(original)
   enough.roof.eaves += bound.representedDeficitMm + 10
   const envelope = compileStairRoute(enough)
-  assert.equal(envelope.loft.roofDeckBound.state, 'not-excluded')
-  assert.equal(envelope.loft.roofDeckBound.routeEstablished, false)
-  assert.equal(envelope.loft.fullRoute, 'unsupported-no-authored-loft-stair')
+  assert.equal(envelope.loft!.roofDeckBound.state, 'not-excluded')
+  assert.equal(envelope.loft!.roofDeckBound.routeEstablished, false)
+  assert.equal(envelope.loft!.fullRoute, 'unsupported-no-authored-loft-stair')
   enough.roof.eaves -= 11
-  assert.equal(compileStairRoute(enough).loft.roofDeckBound.state, 'impossible-with-declared-depth')
+  assert.equal(compileStairRoute(enough).loft!.roofDeckBound.state, 'impossible-with-declared-depth')
 })
 
 test('continuous south loft comparison rejects a one mm roof edit without changing its lower stair control', async () => {
-  const { original } = await fixture(), lower = preferred(original)
+  const { original } = await fixture('historical-deck'), lower = preferred(original)
   const option = loft(lower, 1545).loftOption!, s = option.stair
   const upperX = s.originXYMm[0] + s.flightWidthMm + s.wellGapMm
   const routeX = upperX + (s.flightWidthMm - lower.occupation.stairRailProjectionMm) / 2
@@ -239,5 +265,33 @@ test('continuous south loft comparison rejects a one mm roof edit without changi
   assert.deepEqual(pass.headroom, compileStairRoute(lower).headroom)
   assert.notEqual(reject.revisionDigest, pass.revisionDigest)
   assert.equal(pass.evidence.structuralAcceptance, false)
-  assert.equal(pass.loft.fullRoute, 'unsupported-no-authored-loft-stair')
+  assert.equal(pass.loft!.fullRoute, 'unsupported-no-authored-loft-stair')
+})
+
+test('persisted numeric stair requires a reviewed wrapper refresh and retains its historical comparison', async () => {
+  // Exact readStairRouteDocument(readGeorgianDesignSnapshot()) saved at 2d61c828a098e50203104b7d65f852804e536a86.
+  const saved = readFileSync(new URL('./fixtures/stair-route-2d61c828.json', import.meta.url), 'utf8')
+  const sha = (bytes: string) => createHash('sha256').update(bytes).digest('hex')
+  assert.equal(sha(saved), '0b07cffd33f3f81d143b62c4b2eb24eb25c285c83ac87a1b36a62d9d2be50173')
+  await assert.rejects(compileEngineeringDocument(JSON.parse(saved)), /Stale engineering source or implementation binding/)
+
+  // Review only this implementation change. Fail closed on any other wrapper drift.
+  const { document } = await fixture()
+  const rebound = JSON.parse(saved)
+  const path = 'compiler/reference-house/current-design/stair-route.ts'
+  assert.equal(rebound.bindings.implementations[path], '051d3d8a2ec141f095363606a9b3882f36570eff')
+  rebound.bindings.implementations[path] = 'c2f0bf5e4ca526bbc063b6850283615207c46b94'
+  assert.deepEqual(rebound.bindings, document.bindings)
+  assert.deepEqual(rebound.design, document.design)
+  assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')
+  const old = (await compileEngineeringDocument(rebound)).engineering.stairRoute!
+  assert.equal(old.section.storageDeckMm, 6712)
+  // SHA-256 of JSON.stringify([plan, section, loft]) from the original --bundle replay.
+  assert.equal(sha(JSON.stringify([old.plan, old.section, old.loft])), 'f3b8d742fa0880b0cf0898ea2598f252f977eb1cf5f490955d67a22cd984e4c2')
+
+  const current = (await compileEngineeringDocument(document)).engineering.stairRoute!
+  assert.equal(current.loft, null)
+  assert.ok(!Object.hasOwn(current.section, 'storageDeckMm'))
+  assert.deepEqual(current.plan, old.plan)
+  assert.deepEqual(old.section, { ...current.section, storageDeckMm: 6712 })
 })

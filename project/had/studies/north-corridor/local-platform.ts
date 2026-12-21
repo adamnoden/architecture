@@ -1,14 +1,12 @@
 import assert from 'node:assert/strict'
 import { readFile, writeFile } from 'node:fs/promises'
 import { sha256SemanticFingerprint } from '../../../../compiler/core/identity.js'
-import { readGeorgianDesignSnapshot } from '../../../../compiler/reference-house/current-design/georgian-source.js'
-import { readStairRouteDocument } from '../../../../compiler/reference-house/current-design/engineering-document.js'
-import { compileStairRoute, roofMinusWalkingMinimum, type StairRouteGeometry } from '../../../../compiler/reference-house/current-design/stair-route.js'
+import { readCurrentDesignResolution } from '../../../../compiler/reference-house/current-design/resolve.js'
+import { readStairRouteCase, compileStairRoute, roofMinusWalkingMinimum, type StairRouteGeometry } from '../../../../compiler/reference-house/current-design/stair-route.js'
 import { createNominalStairOccupationDefaults } from '../../../../compiler/reference-house/current-design/assemblies/stair-route-occupation.js'
 import { createNorthCorridorCandidate } from './source.js'
 
-const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
-const native = document.stages.stairRoute.case
+const native = await readStairRouteCase(readCurrentDesignResolution(), 'historical-deck')
 const s = { ...native.stair, originXYMm: [native.stair.originXYMm[0], native.stair.originXYMm[1] + 200] as const, landingDepthMm: native.stair.landingDepthMm - 200 }
 const north200 = { ...native, stair: s, aperture: { ...native.aperture,
   rectanglesXYWHMm: [[...s.originXYMm, 2 * s.flightWidthMm + s.wellGapMm, (s.risers / 2 - 1) * s.goingMm + s.landingDepthMm]] },
@@ -18,6 +16,7 @@ const occupation = createNominalStairOccupationDefaults(north200, native.occupat
 const lower = { ...north200, occupation: { ...occupation, doorStates: occupation.doorStates.map(d => d.openingId === 'GROUND/grand-court-entry-south' ? { ...d, state: 'open' } : d) } } satisfies StairRouteGeometry
 
 const nativeResult = compileStairRoute(native)
+assert.ok(native.levels.storageDeckMm !== null && nativeResult.loft)
 const atRidge = [native.roof.ridgeInset - 450, 6200, 900, 1100] as const
 const minWeatherMm = roofMinusWalkingMinimum(atRidge, native.roof, () => 0).clearanceMm + native.roof.buildDepth
 const maximum900BareDeckMm = minWeatherMm - native.screen.loftHeightMm

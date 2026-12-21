@@ -14,7 +14,7 @@ export interface StairRouteGeometry {
   readonly units: 'mm'
   readonly datum: 'shell-south-west/source-ground-floor'
   readonly source: { readonly id: string; readonly basis: 'nominal' | 'occupied'; readonly geometryDigest: string; readonly references: Readonly<Record<string, string>> }
-  readonly levels: { readonly groundMm: number; readonly firstMm: number; readonly groundCeilingMm: number; readonly upperCeilingMm: number; readonly storageDeckMm: number }
+  readonly levels: { readonly groundMm: number; readonly firstMm: number; readonly groundCeilingMm: number; readonly upperCeilingMm: number; readonly storageDeckMm: number | null }
   readonly shell: { readonly sizeMm: number; readonly envelopeMm: number; readonly courtXYWHMm: Rect; readonly entranceVoidXYWHMm: Rect }
   readonly stair: { readonly id: string; readonly originXYMm: XY; readonly flightWidthMm: number; readonly wellGapMm: number; readonly landingDepthMm: number; readonly goingMm: number; readonly risers: number }
   readonly aperture: { readonly id: string; readonly rectanglesXYWHMm: readonly Rect[] }
@@ -40,7 +40,8 @@ export function admitStairRouteCase(input: unknown): StairRouteGeometry {
   const v = input as unknown as StairRouteGeometry
   if (!v.id || !v.source || !['nominal', 'occupied'].includes(v.source.basis) || !v.source.id || !/^[0-9a-f]{64}$/.test(v.source.geometryDigest)
       || !object(v.source.references) || !Object.keys(v.source.references).length || Object.values(v.source.references).some(b => !/^[0-9a-f]{40}$/.test(b))) throw new TypeError('Stair route requires authenticated source references and explicit basis')
-  if (!required(v.levels, ['groundMm','firstMm','groundCeilingMm','upperCeilingMm','storageDeckMm']) || !Object.values(v.levels).every(finite) || v.levels.firstMm <= v.levels.groundMm || v.levels.groundCeilingMm >= v.levels.firstMm || v.levels.upperCeilingMm <= v.levels.firstMm) throw new TypeError('Unsupported stair-route level datums')
+  if (!required(v.levels, ['groundMm','firstMm','groundCeilingMm','upperCeilingMm','storageDeckMm']) || !Object.entries(v.levels).every(([key, value]) =>
+      finite(value) || (key === 'storageDeckMm' && value === null && v.loftOption === null)) || v.levels.firstMm <= v.levels.groundMm || v.levels.groundCeilingMm >= v.levels.firstMm || v.levels.upperCeilingMm <= v.levels.firstMm) throw new TypeError('Unsupported stair-route level datums')
   if (!v.shell || !positive(v.shell.sizeMm) || !positive(v.shell.envelopeMm) || !rect(v.shell.courtXYWHMm) || !rect(v.shell.entranceVoidXYWHMm)) throw new TypeError('Stair route requires finite shell, court and entrance-void geometry')
   const s = v.stair
   if (!s?.id || !xy(s.originXYMm) || ![s.flightWidthMm, s.wellGapMm, s.landingDepthMm, s.goingMm].every(positive) || !Number.isInteger(s.risers) || s.risers < 4 || s.risers % 2 || s.landingDepthMm < s.flightWidthMm) throw new TypeError('Supported stair route is an equal parallel two-flight return with a full-width landing')
@@ -89,6 +90,30 @@ export function roofMinusWalkingMinimum(r: Rect, roof: RingRoofSource, walkingZ:
     points.push({xyMm:[xx,yy],clearanceMm:ringRoofHeight(roof,xx,yy)-roof.buildDepth-walkingZ(xx,yy)})
   }
   return points.sort((a,b)=>a.clearanceMm-b.clearanceMm)[0]
+}
+
+// A numeric deck is an explicit comparison input. Null is the retained lower stair.
+function compareLoftEnvelope(v: StairRouteGeometry, deckMm: number) {
+  const roofWeatherMaximum = ringRoofHeightAtDistance(v.roof, v.roof.ridgeInset)
+  const roofUnder = roofWeatherMaximum - v.roof.buildDepth, available = roofUnder - deckMm
+  const weatherAvailable = roofWeatherMaximum - deckMm
+  // A necessary global bound: relocation cannot exceed the roof's ridge height.
+  // Even an adequate bound establishes neither a finite route nor its assembly.
+  const roofDeckBound = {
+    state: weatherAvailable < v.screen.loftHeightMm ? 'impossible-even-without-roof-depth' as const
+      : available < v.screen.loftHeightMm ? 'impossible-with-declared-depth' as const : 'not-excluded' as const,
+    requiredMm: v.screen.loftHeightMm, maximumWeatherHeadroomMm: weatherAvailable,
+    maximumRepresentedHeadroomMm: available,
+    weatherDeficitMm: Math.max(0, v.screen.loftHeightMm - weatherAvailable),
+    representedDeficitMm: Math.max(0, v.screen.loftHeightMm - available),
+    witness: { xyMm: [v.roof.ridgeInset, v.shell.sizeMm / 2] as XY,
+      weatherZMm: roofWeatherMaximum, representedUndersideZMm: roofUnder, deckZMm: deckMm },
+    source: { id: v.source.id, fields: ['roof', 'levels.storageDeckMm', 'screen.loftHeightMm'], references: v.source.references },
+    routeEstablished: false as const,
+    scope: 'Global necessary roof/deck bound. Declared buildDepth is a vertical reserve, not a selected finished assembly; no opening, bearing or route acceptance follows.',
+  }
+  const stripDistance = v.roof.ridgeInset - v.screen.loftWidthMm / 2, stripHeadroom = ringRoofHeightAtDistance(v.roof, stripDistance) - v.roof.buildDepth - deckMm
+  return { roofDeckBound, maximumHeadroomMm: available, declaredRidgeStripHeadroomMm: stripHeadroom, minimumEavesRiseForPointMm: Math.max(0, v.screen.loftHeightMm - available), minimumEavesRiseForDeclaredStripMm: Math.max(0, v.screen.loftHeightMm - stripHeadroom), minimumPitchForDeclaredStripDeg: stripDistance > 0 ? Math.atan2(deckMm + v.screen.loftHeightMm + v.roof.buildDepth - v.roof.eaves, stripDistance) * 180 / Math.PI : null, fullRoute: 'unsupported-no-authored-loft-stair' as const, scope: 'Necessary retained-deck/roof bounds only, not a designed stair or a global minimum redesign.' }
 }
 
 /** Exact affine pitch extrema over rectangular source apertures; finite flight width is included. */
@@ -140,25 +165,8 @@ export function compileStairRoute(input: unknown) {
     const flatOverlaps = flatDomains.filter(f => { const a=f.xywhMm,b=body.xywhMm; return a[0]<b[0]+b[2] && a[0]+a[2]>b[0] && a[1]<b[1]+b[3] && a[1]+a[3]>b[1] && body.topMm>f.zMm && body.bottomMm<f.zMm+v.screen.walkingHeightMm })
     return overlaps.length || flatOverlaps.length ? [{ objectId: body.id, role: body.role, flights: [...new Set(overlaps.map(c => c.flight))], flatDomains: flatOverlaps.map(f=>f.id), status: 'represented-body-overlap' as const }] : []
   })
-  const roofWeatherMaximum = ringRoofHeightAtDistance(v.roof, v.roof.ridgeInset)
-  const roofUnder = roofWeatherMaximum - v.roof.buildDepth, available = roofUnder - v.levels.storageDeckMm
-  const weatherAvailable = roofWeatherMaximum - v.levels.storageDeckMm
-  // A necessary global bound: relocation cannot exceed the roof's ridge height.
-  // Even an adequate bound establishes neither a finite route nor its assembly.
-  const roofDeckBound = {
-    state: weatherAvailable < v.screen.loftHeightMm ? 'impossible-even-without-roof-depth' as const
-      : available < v.screen.loftHeightMm ? 'impossible-with-declared-depth' as const : 'not-excluded' as const,
-    requiredMm: v.screen.loftHeightMm, maximumWeatherHeadroomMm: weatherAvailable,
-    maximumRepresentedHeadroomMm: available,
-    weatherDeficitMm: Math.max(0, v.screen.loftHeightMm - weatherAvailable),
-    representedDeficitMm: Math.max(0, v.screen.loftHeightMm - available),
-    witness: { xyMm: [v.roof.ridgeInset, v.shell.sizeMm / 2] as XY,
-      weatherZMm: roofWeatherMaximum, representedUndersideZMm: roofUnder, deckZMm: v.levels.storageDeckMm },
-    source: { id: v.source.id, fields: ['roof', 'levels.storageDeckMm', 'screen.loftHeightMm'], references: v.source.references },
-    routeEstablished: false as const,
-    scope: 'Global necessary roof/deck bound. Declared buildDepth is a vertical reserve, not a selected finished assembly; no opening, bearing or route acceptance follows.',
-  }
-  const stripDistance = v.roof.ridgeInset - v.screen.loftWidthMm / 2, stripHeadroom = ringRoofHeightAtDistance(v.roof, stripDistance) - v.roof.buildDepth - v.levels.storageDeckMm
+  const deckMm = v.levels.storageDeckMm
+  const loft = deckMm === null ? null : compareLoftEnvelope(v, deckMm)
   const footprint: Rect = [x,y,width,length], e=v.shell.envelopeMm,n=v.shell.sizeMm
   const overlapsRect=(a:Rect,b:Rect)=>a[0]<b[0]+b[2]&&a[0]+a[2]>b[0]&&a[1]<b[1]+b[3]&&a[1]+a[3]>b[1]
   const spatialConflicts=[...(x<e||y<e||x+width>n-e||y+length>n-e?['outside-shell-clear-domain']:[]),...(overlapsRect(footprint,v.shell.courtXYWHMm)?['open-court']:[]),...(overlapsRect(footprint,v.shell.entranceVoidXYWHMm)?['entrance-floor-void']:[])]
@@ -171,18 +179,18 @@ export function compileStairRoute(input: unknown) {
   const rail=v.occupation.stairRailProjectionMm,lowerRouteX=x+rail+(s.flightWidthMm-rail)/2,upperRouteX=upperX+(s.flightWidthMm-rail)/2
   const anchorConflicts=v.occupation.routes.filter(r=>{if(r.stairConnection==='none')return false;const expected:XY=r.stairConnection==='bottom-end'?[lowerRouteX,y]:[upperRouteX,y],actual=r.stairConnection==='bottom-end'?r.pointsXYMm.at(-1)!:r.pointsXYMm[0];return actual[0]!==expected[0]||actual[1]!==expected[1]}).map(r=>r.id)
   let loftOptionResult: null | {minimumStairHeadroomMm:number;minimumArrivalHeadroomMm:number;minimumGalleryHeadroomMm:number;minimumWholeRouteHeadroomMm:number;controllingRoofWitness:{zone:string;xyMm:XY;clearanceMm:number};minimumEavesRiseForDeclaredRouteMm:number;roofEnvelope:{eavesBeforeMm:number;eavesAfterMm:number;ridgeBeforeMm:number;ridgeAfterMm:number;addedGrossElevationAreaMm2:number};screen:boolean;stairSection:unknown;gallerySegments:unknown[];scope:string} = null
-  if(v.loftOption){
+  if(v.loftOption && deckMm !== null){
     const q=v.loftOption,roof={...v.roof,eaves:v.roof.eaves+q.eavesRiseMm}
-    const upper: {section:{cells:typeof cells;noses:typeof noses;landing:{xywhMm:Rect;zMm:number;open:boolean;headroomMm:number};approaches:{lowerFirstPose:Rect;lowerFirstHeadroomMm:number;topArrival:Rect;upperArrivalHeadroomMm:number};[key:string]:unknown};headroom:{minimumMm:number;walkingScreen:boolean}}=compileStairRoute({...v,loftOption:null,stair:q.stair,aperture:q.aperture,levels:{...v.levels,groundMm:v.levels.firstMm,firstMm:v.levels.storageDeckMm,groundCeilingMm:v.levels.upperCeilingMm,upperCeilingMm:ringRoofHeightAtDistance(roof,roof.courtInset/2)+v.screen.walkingHeightMm}})
-    const st=q.stair,[sx,sy]=st.originXYMm,urise=(v.levels.storageDeckMm-v.levels.firstMm)/st.risers,uhalf=st.risers/2,urun=(uhalf-1)*st.goingMm
+    const upper: {section:{cells:typeof cells;noses:typeof noses;landing:{xywhMm:Rect;zMm:number;open:boolean;headroomMm:number};approaches:{lowerFirstPose:Rect;lowerFirstHeadroomMm:number;topArrival:Rect;upperArrivalHeadroomMm:number};[key:string]:unknown};headroom:{minimumMm:number;walkingScreen:boolean}}=compileStairRoute({...v,loftOption:null,stair:q.stair,aperture:q.aperture,levels:{...v.levels,groundMm:v.levels.firstMm,firstMm:deckMm,groundCeilingMm:v.levels.upperCeilingMm,upperCeilingMm:ringRoofHeightAtDistance(roof,roof.courtInset/2)+v.screen.walkingHeightMm}})
+    const st=q.stair,[sx,sy]=st.originXYMm,urise=(deckMm-v.levels.firstMm)/st.risers,uhalf=st.risers/2,urun=(uhalf-1)*st.goingMm
     const z=(f:number,yy:number)=>v.levels.firstMm+(f===0?1+(yy-sy)/st.goingMm:uhalf+1+(sy+urun-yy)/st.goingMm)*urise
     const flightRoof=upper.section.cells.map(c=>roofMinusWalkingMinimum(c.xywhMm,roof,(_,yy)=>z(c.flight,yy)))
     const landingRoof=roofMinusWalkingMinimum(upper.section.landing.xywhMm,roof,()=>v.levels.firstMm+uhalf*urise)
     const upperX=sx+st.flightWidthMm+st.wellGapMm
     const arrival:Rect=[upperX,sy-q.upperArrivalDepthMm,st.flightWidthMm,q.upperArrivalDepthMm]
-    const arrivalRoof=roofMinusWalkingMinimum(arrival,roof,()=>v.levels.storageDeckMm)
+    const arrivalRoof=roofMinusWalkingMinimum(arrival,roof,()=>deckMm)
     if(!inside(arrival,q.routePointsXYMm[0][0],q.routePointsXYMm[0][1]))throw new TypeError('Loft gallery route must begin on its declared upper arrival')
-    const gallerySegments=q.routePointsXYMm.slice(1).map((b,i)=>{const a=q.routePointsXYMm[i];if(a[0]!==b[0]&&a[1]!==b[1])throw new TypeError('Loft gallery route supports explicit axial segments only');const half=q.routeBodyWidthMm/2,r:Rect=[Math.min(a[0],b[0])-half,Math.min(a[1],b[1])-half,Math.abs(b[0]-a[0])+2*half,Math.abs(b[1]-a[1])+2*half];return {segment:i,sweptXYWHMm:r,controlling:roofMinusWalkingMinimum(r,roof,()=>v.levels.storageDeckMm)}})
+    const gallerySegments=q.routePointsXYMm.slice(1).map((b,i)=>{const a=q.routePointsXYMm[i];if(a[0]!==b[0]&&a[1]!==b[1])throw new TypeError('Loft gallery route supports explicit axial segments only');const half=q.routeBodyWidthMm/2,r:Rect=[Math.min(a[0],b[0])-half,Math.min(a[1],b[1])-half,Math.abs(b[0]-a[0])+2*half,Math.abs(b[1]-a[1])+2*half];return {segment:i,sweptXYWHMm:r,controlling:roofMinusWalkingMinimum(r,roof,()=>deckMm)}})
     const controllingRoofWitness=[...flightRoof.map((p,i)=>({zone:`flight-cell-${i}`,...p})),{zone:'midlanding',...landingRoof},{zone:'upper-arrival',...arrivalRoof},...gallerySegments.map(p=>({zone:`gallery-${p.segment}`,...p.controlling}))].sort((a,b)=>a.clearanceMm-b.clearanceMm)[0]
     const stairMin=Math.min(upper.headroom.minimumMm,...flightRoof.map(p=>p.clearanceMm),landingRoof.clearanceMm),galleryMin=Math.min(...gallerySegments.map(p=>p.controlling.clearanceMm)),whole=Math.min(stairMin,arrivalRoof.clearanceMm,galleryMin)
     loftOptionResult={minimumStairHeadroomMm:stairMin,minimumArrivalHeadroomMm:arrivalRoof.clearanceMm,minimumGalleryHeadroomMm:galleryMin,minimumWholeRouteHeadroomMm:whole,controllingRoofWitness,minimumEavesRiseForDeclaredRouteMm:Math.max(0,q.eavesRiseMm+v.screen.loftHeightMm-Math.min(...flightRoof.map(p=>p.clearanceMm),landingRoof.clearanceMm,arrivalRoof.clearanceMm,galleryMin)),roofEnvelope:{eavesBeforeMm:v.roof.eaves,eavesAfterMm:roof.eaves,ridgeBeforeMm:ringRoofHeightAtDistance(v.roof,v.roof.courtInset/2),ridgeAfterMm:ringRoofHeightAtDistance(roof,roof.courtInset/2),addedGrossElevationAreaMm2:(4*v.shell.sizeMm+2*(v.shell.courtXYWHMm[2]+v.shell.courtXYWHMm[3]))*q.eavesRiseMm},screen:whole>=v.screen.loftHeightMm&&upper.headroom.walkingScreen,stairSection:{...upper.section,roof,ceilingDatumsMm:[v.levels.upperCeilingMm],roofInsteadOfFlatUpperCeiling:true,noses:upper.section.noses.map(p=>({...p,headroomMm:ringRoofHeight(roof,p.xyzMm[0],p.xyzMm[1])-roof.buildDepth-p.xyzMm[2]})),cells:upper.section.cells.map((c,i)=>({...c,minimumHeadroomMm:flightRoof[i].clearanceMm,controllingObjectId:'ring-roof-underside'})),approaches:{...upper.section.approaches,upperArrivalHeadroomMm:arrivalRoof.clearanceMm},landing:{...upper.section.landing,headroomMm:landingRoof.clearanceMm}},gallerySegments,scope:'Same existing return-stair kernel, existing ring-roof law and all branch vertices across finite flight widths, full landing, arrival and declared square body swept gallery. Geometry only; new deck/opening/support, rooms, services, guarding, assembly and adoption remain held.'}
@@ -195,22 +203,23 @@ export function compileStairRoute(input: unknown) {
     ...spatialConflicts.map(objectId=>({code:'STAIR_ROUTE_SPATIAL_CONFLICT',objectId,message:'The finite stair/landing footprint leaves the declared interior domain or enters an open void.'})),
     ...(minimum < v.screen.walkingHeightMm ? [{ code: 'STAIR_ROUTE_HEADROOM_CONFLICT', objectId: s.id, message: `Represented finite-width minimum ${minimum} mm is below the declared ${v.screen.walkingHeightMm} mm walking envelope; first-floor aperture or ceiling is controlling.` }] : []),
     ...obstructions.map(b => ({ code: 'STAIR_ROUTE_BODY_CONFLICT', objectId: b.objectId, message: `Declared ${b.role} body intersects the finite flight walking envelope.` })),
-    { code: 'STAIR_ROUTE_FULL_LOFT_UNAUTHORED', objectId: s.id, message: 'This source has no authored first-to-loft stair, opening or arrival; ground-first geometry cannot prove the full route.' },
-    ...(available < v.screen.loftHeightMm ? [{ code: 'STAIR_ROUTE_LOFT_ENVELOPE_CONFLICT', objectId: 'roof', message: `Maximum represented roof/deck headroom ${available} mm is below ${v.screen.loftHeightMm} mm.` }] : []),
+    ...(loft ? [{ code: 'STAIR_ROUTE_FULL_LOFT_UNAUTHORED', objectId: s.id, message: 'This source has no authored first-to-loft stair, opening or arrival; ground-first geometry cannot prove the full route.' }] : []),
+    ...(loft && loft.maximumHeadroomMm < v.screen.loftHeightMm ? [{ code: 'STAIR_ROUTE_LOFT_ENVELOPE_CONFLICT', objectId: 'roof', message: `Maximum represented roof/deck headroom ${loft.maximumHeadroomMm} mm is below ${v.screen.loftHeightMm} mm.` }] : []),
     ...v.unresolved.map(message => ({ code: 'STAIR_ROUTE_UNRESOLVED_ASSEMBLY', objectId: s.id, message })),
   ]
   const provenance = { sourceIds: [v.source.id, s.id, v.aperture.id], authority: 'provisional' as const, precision: 'approximate' as const }
   const plan = returnStairToDrawingPrimitives({ kind: 'return-stair', id: s.id, origin: { x: mm(0), y: mm(0) }, riserCount: s.risers, floorToFloor: mm(v.levels.firstMm - v.levels.groundMm), going: mm(s.goingMm), clearWidth: mm(s.flightWidthMm), landingDepth: mm(s.landingDepthMm), wellGap: mm(s.wellGapMm), cutHeight: mm((v.levels.firstMm - v.levels.groundMm) / 3), level: 'FIRST', provenance }, { scaleDenominator: 1, point: (a: number, b: number) => ({ x: x + b, y: y + length - a }), length: (a: number) => a, rect: (b) => ({ x:x+b.y,y:y+length-b.x-b.width,width:b.height,height:b.width }) })
-  const section = { noses, cells, approaches: { lowerFirstPose, lowerFirstHeadroomMm: lowerFirstHeadroom, topArrival, upperArrivalHeadroomMm: v.levels.upperCeilingMm-v.levels.firstMm }, flatDomains, landing: { xywhMm: landingRect, zMm: v.levels.groundMm + half * rise, open: landingOpen, headroomMm: landingHeadroom }, ceilingDatumsMm: [v.levels.groundCeilingMm, v.levels.upperCeilingMm], floorDatumsMm: [v.levels.groundMm, v.levels.firstMm], roof: v.roof, storageDeckMm: v.levels.storageDeckMm }
+  const section = { noses, cells, approaches: { lowerFirstPose, lowerFirstHeadroomMm: lowerFirstHeadroom, topArrival, upperArrivalHeadroomMm: v.levels.upperCeilingMm-v.levels.firstMm }, flatDomains, landing: { xywhMm: landingRect, zMm: v.levels.groundMm + half * rise, open: landingOpen, headroomMm: landingHeadroom }, ceilingDatumsMm: [v.levels.groundCeilingMm, v.levels.upperCeilingMm], floorDatumsMm: [v.levels.groundMm, v.levels.firstMm], roof: v.roof, ...(deckMm === null ? {} : { storageDeckMm: deckMm }) }
   return { schema: 'current-stair-route-result/1' as const, id: v.id, source: v.source, geometryRole: 'explicit-candidate-from-authenticated-native-origin' as const, revisionDigest: sha256SemanticFingerprint(v),
     method: 'finite-width-affine-pitch-over-rectangular-apertures/1', stair: { ...s, riseMm: rise, runMm: run, widthMm: width, lengthMm: length }, plan: { shell: v.shell, routes: v.occupation.routes, stairPrimitives: plan as DrawingPrimitiveV2[], aperture: v.aperture, walls: v.walls, openings: v.openings, obstructions: v.obstructions }, section,
     arrivalReview, serviceReview:{reservations:v.serviceReservations,panels:v.servicePanels,planIntersections:servicePlanIntersections,verticalClearanceEstablished:false,scope:'Source-owned XY reservations and panel anchors only. Unknown heights/projections never become invented 3D obstructions or a services-clear pass.'}, loftOption: loftOptionResult, occupation, headroom: { minimumMm: minimum, walkingScreen: minimum >= v.screen.walkingHeightMm && !obstructions.length && !spatialConflicts.length && !anchorConflicts.length && !servicePlanIntersections.length && arrivalReview.pass, carryingHeightOnlyScreen: minimum >= Math.max(v.screen.carryingHeightMm,v.occupation.payloadXYZMm[2]+v.occupation.payloadLiftMm), requiredCarryHeightMm: Math.max(v.screen.carryingHeightMm,v.occupation.payloadXYZMm[2]+v.occupation.payloadLiftMm), controllingCell: minCell, governingZones, finiteFlightWidthIncluded: true, wholeBodyCarrySweepProven: false },
-    loft: { roofDeckBound, maximumHeadroomMm: available, declaredRidgeStripHeadroomMm: stripHeadroom, minimumEavesRiseForPointMm: Math.max(0, v.screen.loftHeightMm - available), minimumEavesRiseForDeclaredStripMm: Math.max(0, v.screen.loftHeightMm - stripHeadroom), minimumPitchForDeclaredStripDeg: stripDistance > 0 ? Math.atan2(v.levels.storageDeckMm + v.screen.loftHeightMm + v.roof.buildDepth - v.roof.eaves, stripDistance) * 180 / Math.PI : null, fullRoute: 'unsupported-no-authored-loft-stair' as const, scope: 'Necessary retained-deck/roof bounds only, not a designed stair or a global minimum redesign.' },
+    loft,
     diagnostics, evidence: { architecturalAdoption: false, structuralAcceptance: false, ownerAcceptance: false, carryingAcceptance: false } }
 }
 
 /** Native sources are sampled once while authoring a document; pure replay uses only its saved geometry. */
-export async function readStairRouteCase(resolved: CurrentDesignResolution) {
+export async function readStairRouteCase(resolved: CurrentDesignResolution, scope: 'lower-only' | 'historical-deck' = 'lower-only') {
+  if (scope !== 'lower-only' && scope !== 'historical-deck') throw new TypeError('Unsupported stair-route scope')
   const { layoutRevision: d, revisionOpenings, entryVoid } = await import('../georgian/layout-revision.js')
   const { sectionAssemblyChoices: a } = await import('../georgian/section-source.js')
   if (resolved.design.source.kind !== 'georgian-layout-revision') throw new TypeError('Stair source adapter requires the accepted current nominal basis')
@@ -230,7 +239,7 @@ export async function readStairRouteCase(resolved: CurrentDesignResolution) {
   const openings = (['GROUND', 'FIRST'] as const).flatMap(level => revisionOpenings(level).map(o => ({ id: `${level}/${o.id}`, level, hostId: `${level}/${o.wall}`, centreMm: o.centre, widthMm: o.width, kind: o.kind, swing: o.swing ?? 'left', hinge: o.hinge ?? 'low', leaves: o.leaves ?? 1 })))
   const serviceReservations=[['riser','BOTH',d.services.riser],['upper-lining','FIRST',d.services.upperLining],['plant-dry','GROUND',d.services.plantDry],['plant-working','GROUND',d.services.plantWorking]].map(([id,level,b])=>{const q=b as {x:number;y:number;width:number;depth?:number;height?:number};return{id:`services/${id}`,level,xywhMm:[q.x,q.y,q.width,q.depth??q.height],vertical:'unknown'}})
   const servicePanels=d.services.panels.map((p,i)=>({id:`services/panel-${i}`,level:p.level,anchorXYMm:[p.x,p.y],widthMm:p.width,projectionDepth:'unknown',vertical:'unknown'}))
-  const geometry = { serviceReservations, servicePanels, levels: { groundMm: d.levels.ground, firstMm: d.levels.first, groundCeilingMm: d.levels.ceilingGround, upperCeilingMm: a.roofCeiling.top - a.roofCeiling.member - a.roofCeiling.lining, storageDeckMm: a.roofCeiling.top + a.roofCeiling.deck },
+  const geometry = { serviceReservations, servicePanels, levels: { groundMm: d.levels.ground, firstMm: d.levels.first, groundCeilingMm: d.levels.ceilingGround, upperCeilingMm: a.roofCeiling.top - a.roofCeiling.member - a.roofCeiling.lining, storageDeckMm: scope === 'historical-deck' ? a.roofCeiling.top + a.roofCeiling.deck : null },
     shell: { sizeMm: d.shell, envelopeMm: d.envelope, courtXYWHMm: [d.court.x, d.court.y, d.court.width, d.court.depth], entranceVoidXYWHMm: [entryVoid.x, entryVoid.y, entryVoid.width, entryVoid.depth] },
     stair: { id: `${d.id}/return-stair`, originXYMm: [d.stair.x, d.stair.y], flightWidthMm: d.stair.flight, wellGapMm: d.stair.well, landingDepthMm: d.stair.landing, goingMm: d.stair.going, risers: d.stair.risers },
     aperture: { id: `${d.id}/first-floor-stair-aperture`, rectanglesXYWHMm: [] }, walls, openings, obstructions: [],
@@ -238,5 +247,5 @@ export async function readStairRouteCase(resolved: CurrentDesignResolution) {
   const furniture=Object.entries(d.furniture).filter(([key])=>['bed2','bed3','bed4','principal'].includes(key)).map(([key,b])=>({id:`FIRST/furniture/${key}`,level:'FIRST' as const,xywhMm:[b.x,b.y,b.width,b.depth] as Rect}))
   const occupation=createNominalStairOccupationDefaults(geometry as unknown as StairRouteGeometry, furniture)
   return admitStairRouteCase({ occupation, loftOption: null, schema: 'current-stair-route-case/1', id: 'HAD-STAIR-ROUTE-NOMINAL-COMPARISON', units: 'mm', datum: 'shell-south-west/source-ground-floor', source: { id: d.id, basis: 'nominal', references, geometryDigest: sha256SemanticFingerprint(geometry) }, ...geometry,
-    screen: { walkingHeightMm: 2000, carryingHeightMm: 2300, loftWidthMm: 1100, loftHeightMm: 2000 }, unresolved: ['First-floor aperture edge members, connections, protection, guarding and finished stair build-up remain unselected.', 'No finite current nominal service bodies are source-owned over this stair; service reservations/panel anchors are explicit, but a vertical services-clear result is withheld.', 'No authored first-to-loft stair or landing exists in this source.'] })
+    screen: { walkingHeightMm: 2000, carryingHeightMm: 2300, loftWidthMm: 1100, loftHeightMm: 2000 }, unresolved: ['First-floor aperture edge members, connections, protection, guarding and finished stair build-up remain unselected.', 'No finite current nominal service bodies are source-owned over this stair; service reservations/panel anchors are explicit, but a vertical services-clear result is withheld.', ...(scope === 'historical-deck' ? ['No authored first-to-loft stair or landing exists in this source.'] : [])] })
 }

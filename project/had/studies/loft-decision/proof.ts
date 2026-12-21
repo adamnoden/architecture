@@ -2,16 +2,17 @@ import assert from 'node:assert/strict'
 import { readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
+import { resolveCurrentDesign } from '../../../../compiler/reference-house/current-design/resolve.js'
 import { readGeorgianDesignSnapshot } from '../../../../compiler/reference-house/current-design/georgian-source.js'
 import { readStairRouteDocument } from '../../../../compiler/reference-house/current-design/engineering-document.js'
-import { compileStairRoute, roofMinusWalkingMinimum } from '../../../../compiler/reference-house/current-design/stair-route.js'
+import { readStairRouteCase, compileStairRoute, roofMinusWalkingMinimum } from '../../../../compiler/reference-house/current-design/stair-route.js'
 
 // Comparison inputs, not current-house defaults. Only the upper geometry changes.
 const authored = { northShiftMm: 200, southDestinationPastRidgeMm: 25, passingLiftMm: 1545, rejectingLiftMm: 1544 }
 const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
 const provenancePaths = ['compiler/reference-house/georgian/section-source.ts', 'compiler/reference-house/georgian/layout-revision.ts', 'compiler/reference-house/georgian/roof-surfaces.ts', 'compiler/reference-house/current-design/stair-route.ts']
 const implementationBlobs = Object.fromEntries(provenancePaths.map(path => { const blob = document.bindings.implementations[path]; assert.ok(blob, `Missing source binding ${path}`); return [path, blob] }))
-const original = document.stages.stairRoute.case
+const original = await readStairRouteCase(resolveCurrentDesign(document.design), 'historical-deck')
 const lowerBefore = compileStairRoute(original)
 let v = structuredClone(original)
 const s = { ...v.stair, id: 'LOFT/upper-only-NORTH-200', originXYMm: [v.stair.originXYMm[0], v.stair.originXYMm[1] + authored.northShiftMm] as const,
@@ -23,6 +24,8 @@ v = { ...v, loftOption: { stair: s, aperture: { id: 'LOFT/upper-only-opening', r
   eavesRiseMm: 0, routeBodyWidthMm: v.occupation.personDiameterMm, upperArrivalDepthMm: width,
   routePointsXYMm: [[routeX, y - s.goingMm], [routeX, v.roof.ridgeInset + authored.southDestinationPastRidgeMm]] } }
 const baseline = compileStairRoute(v)
+const deckMm = v.levels.storageDeckMm
+assert.ok(deckMm !== null && baseline.loft)
 const threshold = baseline.loftOption!.minimumEavesRiseForDeclaredRouteMm
 const atLift = (lift: number) => compileStairRoute({ ...v, loftOption: { ...v.loftOption!, eavesRiseMm: lift } })
 const boundary = atLift(threshold), passing = atLift(authored.passingLiftMm), rejecting = atLift(authored.rejectingLiftMm)
@@ -34,13 +37,13 @@ assert.deepEqual(v.stair, original.stair)
 assert.deepEqual(v.aperture, original.aperture)
 const q = baseline.loftOption!, section = q.stairSection as typeof baseline.section
 const f = (n: number) => n.toFixed(3)
-const pitchRise = (v.levels.storageDeckMm - v.levels.firstMm) / s.risers
+const pitchRise = (deckMm - v.levels.firstMm) / s.risers
 const midZ = v.levels.firstMm + pitchRise * s.risers / 2
 const bearerMaximum = midZ - v.levels.firstMm
 const envelopeArea = boundary.loftOption!.roofEnvelope.addedGrossElevationAreaMm2 / 1e6
 const comparison = [7700, 8050].map(eavesMm => ({ eavesMm, pitchDeg: 50, borrowedRoofNormalMm: 620.7, addedLiningNormalMm: 15,
   planLossMm: 10, verticalLossMm: 20, coordinateMm: [upperX + width + 10, y - 10],
-  clearanceMm: eavesMm + (v.roof.courtInset - (upperX + width + 10)) * Math.tan(50 * Math.PI / 180) - (620.7 + 15) / Math.cos(50 * Math.PI / 180) - 20 - v.levels.storageDeckMm,
+  clearanceMm: eavesMm + (v.roof.courtInset - (upperX + width + 10)) * Math.tan(50 * Math.PI / 180) - (620.7 + 15) / Math.cos(50 * Math.PI / 180) - 20 - deckMm,
   disposition: 'REJECT_AS_INSTALLED_ROUTE: borrowed depth; nominal receiver, engagement and restraint absent' }))
 const result = {
   schema: 'loft-decision-comparison/1', units: 'mm', datum: original.datum, source: original.source, implementationBlobs, authored,
@@ -55,7 +58,7 @@ const result = {
   architecturalCost: { smallestTestedRoofOnlyLiftMm: threshold, eavesAfterMm: v.roof.eaves + threshold, ridgeAfterMm: boundary.loftOption!.roofEnvelope.ridgeAfterMm,
     addedGrossElevationEnvelopeM2: envelopeArea, planAreaChangeM2: 0, pitchDegUnchanged: v.roof.pitchDeg, dormerAdded: false,
     warning: 'Uniform roof elevation only; taller external and courtyard wall envelope. Not a sufficient finished-route redesign.' },
-  inheritedFinishedCuts: { provenance: '93384eb5adb364e88c7b85929ed001fa9ad9e976 / project/had/studies/loft-route/finished-section.md; preserved by #1801', cases: comparison, furtherLocalDrop: { lossMm: 25, clearanceMm: comparison[1].clearanceMm - 25 }, originalRoughCut: { archivedUndersideMm: 6550, verticalLossMm: 20, clearanceMm: 6550 - v.levels.storageDeckMm - 20 } },
+  inheritedFinishedCuts: { provenance: '93384eb5adb364e88c7b85929ed001fa9ad9e976 / project/had/studies/loft-route/finished-section.md; preserved by #1801', cases: comparison, furtherLocalDrop: { lossMm: 25, clearanceMm: comparison[1].clearanceMm - 25 }, originalRoughCut: { archivedUndersideMm: 6550, verticalLossMm: 20, clearanceMm: 6550 - deckMm - 20 } },
 }
 
 const xml = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
@@ -83,7 +86,7 @@ const route = v.loftOption!.routePointsXYMm
 plate += line(px(route[0][0]), py(route[0][1]), px(route[1][0]), py(route[1][1]), '#36745c')
 plate += `<circle cx="${px(upperX + width)}" cy="${py(y)}" r="5" fill="#a93e31"/>`
 plate += text(42, 624, `Upper cut ${fullWidth} × ${length}; flight ${width}; midlanding ${s.landingDepthMm} mm`, 15)
-plate += text(42, 650, `Controlling east edge: X${upperX + width} / Y${y} / deck +${v.levels.storageDeckMm}`, 15)
+plate += text(42, 650, `Controlling east edge: X${upperX + width} / Y${y} / deck +${deckMm}`, 15)
 plate += text(42, 676, 'South route ends near ridge; no lower room or stair moved.', 15)
 plate += text(610, 175, 'CONTINUOUS UNFOLDED UPPER SECTION', 18)
 plate += text(610, 201, 'Finite-width roof envelope; affine pitch line and full landings', 15)
@@ -94,9 +97,9 @@ const minRoof = (domain: Parameters<typeof roofMinusWalkingMinimum>[0]) => roofM
 const walk = [
   { name: 'west flight', len: run, z0: v.levels.firstMm + pitchRise, z1: midZ, roof: minRoof(section.cells[0].xywhMm) },
   { name: 'midlanding', len: fullWidth, z0: midZ, z1: midZ, roof: minRoof(section.landing.xywhMm) },
-  { name: 'east flight', len: run, z0: midZ + pitchRise, z1: v.levels.storageDeckMm, roof: minRoof(section.cells[1].xywhMm) },
-  { name: 'arrival', len: width, z0: v.levels.storageDeckMm, z1: v.levels.storageDeckMm, roof: minRoof(section.approaches.topArrival) },
-  { name: 'south route', len: Math.abs(route[0][1] - route[1][1]), z0: v.levels.storageDeckMm, z1: v.levels.storageDeckMm, roof: minRoof(galleryDomain) },
+  { name: 'east flight', len: run, z0: midZ + pitchRise, z1: deckMm, roof: minRoof(section.cells[1].xywhMm) },
+  { name: 'arrival', len: width, z0: deckMm, z1: deckMm, roof: minRoof(section.approaches.topArrival) },
+  { name: 'south route', len: Math.abs(route[0][1] - route[1][1]), z0: deckMm, z1: deckMm, roof: minRoof(galleryDomain) },
 ]
 let distance = 0
 let precedingZ = v.levels.firstMm
@@ -134,16 +137,16 @@ for (const [i, c] of comparison.entries()) {
   rejected += text(640, 235 + i * 100, `Eaves +${c.eavesMm}: ${f(c.clearanceMm)} mm`, 23, color)
   rejected += text(640, 267 + i * 100, i ? 'One geometric section clears; installed support still missing.' : `${f(v.screen.walkingHeightMm - c.clearanceMm)} mm below the 2000 mm screen.`, 16)
 }
-rejected += line(80, rz(v.levels.storageDeckMm), 590, rz(v.levels.storageDeckMm))
-rejected += line(80, rz(v.levels.storageDeckMm + 2000), 590, rz(v.levels.storageDeckMm + 2000), '#8b917d', '6 4')
-rejected += text(90, 735, `Deck +${v.levels.storageDeckMm}; east flight edge plus setting loss X${comparison[0].coordinateMm[0]}`, 16)
+rejected += line(80, rz(deckMm), 590, rz(deckMm))
+rejected += line(80, rz(deckMm + 2000), 590, rz(deckMm + 2000), '#8b917d', '6 4')
+rejected += text(90, 735, `Deck +${deckMm}; east flight edge plus setting loss X${comparison[0].coordinateMm[0]}`, 16)
 rejected += text(42, 795, 'Borrowed 620.7 mm occupied roof depth +15 mm lining, both normal to slope; +20 mm adverse vertical loss.', 17)
 rejected += text(42, 828, 'These thicknesses are sensitivities, not a matching nominal assembly or a continuous structural load path.', 17)
 rejected += text(42, 875, `A further 25 mm local drop makes the +8050 trial ${f(comparison[1].clearanceMm - 25)} mm: reject.`, 18, '#953d2f')
-rejected += text(42, 918, `Original east rough cut: ${f(6550 - v.levels.storageDeckMm - 20)} mm; projected top-header seats are not installed bearings.`, 16)
+rejected += text(42, 918, `Original east rough cut: ${f(6550 - deckMm - 20)} mm; projected top-header seats are not installed bearings.`, 16)
 rejected += text(42, 965, 'Retained provenance: 93384eb5adb364e88c7b85929ed001fa9ad9e976 / finished-section.md; main #1801 note.', 14)
 
-const md = `# Loft decision: reject the current arrangement\n\nNo ordinary permanent loft route is established under the current roof. At the fixed +${v.levels.storageDeckMm} deck, the nominal represented ridge offers only ${f(baseline.loft.maximumHeadroomMm)} mm; no opening or plan move can recover 2000 mm. The weather face alone offers less than 2000 mm even with all material omitted.\n\nThe smallest **uniform roof-elevation change on the tested upper geometry** is +${f(threshold)} mm, retaining 25° pitch. This changes eaves +${v.roof.eaves} to +${f(v.roof.eaves + threshold)}, ridge to +${f(boundary.loftOption!.roofEnvelope.ridgeAfterMm)}, and adds ${f(envelopeArea)} m² gross external/courtyard elevation envelope. It is a necessary geometric boundary, not a supported finished design. A roof-only lift of 1544 mm rejects at ${f(rejecting.loftOption!.minimumWholeRouteHeadroomMm)} mm; 1545 mm passes that screen at ${f(passing.loftOption!.minimumWholeRouteHeadroomMm)} mm. The controlling location is the upper east flight/arrival edge X${upperX + width}, Y${y}.\n\nThe upper-only trial copies source flight, going, riser count and width, then authors the inherited 200 mm north shift and 200 mm landing shortening. Its opening is explicit. The south walking route is derived from the rail-clear upper axis to the ridge inset plus 25 mm. Lower stair, aperture, plan and headroom remain exactly unchanged; the source lower result is ${f(lowerBefore.headroom.minimumMm)} mm and is not readmitted by this study. Historical NORTH-200 lower evidence remains separate. The existing combined loft screen also remains false because its recursive occupation anchors retain the untouched lower stair; this report calls only the scalar roof clearance a roof-only pass.\n\nThe direct midlanding bearer independently fails: +${midZ} above the +${v.levels.firstMm} gallery leaves at most ${bearerMaximum} mm, short by ${v.screen.walkingHeightMm - bearerMaximum} mm before depth. A finite inboard receiver, engagement, restraint and continuous load path are absent. Thus **no single scalar change yields an installed route**: roof elevation must move by at least the tested bound, and the bearing topology must independently be resolved. Missing installed geometry stays missing.\n\nThe 300 mm vertical roof reserve is not a finished assembly. The separate rejected plate recalculates only #1801’s controlling 50° cuts using the borrowed 620.7 mm normal roof depth plus 15 mm normal lining, 10 mm plan loss and 20 mm vertical loss. +7700 gives ${f(comparison[0].clearanceMm)} mm; +8050 gives ${f(comparison[1].clearanceMm)} mm but no installed bearing. Neither is selected. No other roof pitches were searched.\n\n## Reproduce\n\n\`node --import tsx project/had/studies/loft-decision/proof.ts --write\` regenerates result.json and both SVG plates. \`--check\` verifies exact bytes against a fresh ordinary source read. The current compiler enumerates all roof branch extrema across full-width flight cells, the complete landing, arrival rectangle and swept south route. The unfolded plate shows their continuous conservative lower roof envelopes; it is not a handful of nosing checks.\n\nInputs: ordinary source-owned nominal layout/section and versioned engineering document; explicit upper study edits above. Method: existing stair compiler and ring-roof branch-extrema kernel. Consumers: this rejection JSON, report and plates only. Evidence affected: loft admissibility and roof-height bounds; installed roof, support, service, guard and carrying evidence remain unavailable. Ground-to-first, north-loggia seat, Print Edition and Study editor are unchanged. This comparison is not construction approval.\n`
+const md = `# Loft decision: reject the current arrangement\n\nNo ordinary permanent loft route is established under the current roof. At the fixed +${deckMm} deck, the nominal represented ridge offers only ${f(baseline.loft.maximumHeadroomMm)} mm; no opening or plan move can recover 2000 mm. The weather face alone offers less than 2000 mm even with all material omitted.\n\nThe smallest **uniform roof-elevation change on the tested upper geometry** is +${f(threshold)} mm, retaining 25° pitch. This changes eaves +${v.roof.eaves} to +${f(v.roof.eaves + threshold)}, ridge to +${f(boundary.loftOption!.roofEnvelope.ridgeAfterMm)}, and adds ${f(envelopeArea)} m² gross external/courtyard elevation envelope. It is a necessary geometric boundary, not a supported finished design. A roof-only lift of 1544 mm rejects at ${f(rejecting.loftOption!.minimumWholeRouteHeadroomMm)} mm; 1545 mm passes that screen at ${f(passing.loftOption!.minimumWholeRouteHeadroomMm)} mm. The controlling location is the upper east flight/arrival edge X${upperX + width}, Y${y}.\n\nThe upper-only trial copies source flight, going, riser count and width, then authors the inherited 200 mm north shift and 200 mm landing shortening. Its opening is explicit. The south walking route is derived from the rail-clear upper axis to the ridge inset plus 25 mm. Lower stair, aperture, plan and headroom remain exactly unchanged; the source lower result is ${f(lowerBefore.headroom.minimumMm)} mm and is not readmitted by this study. Historical NORTH-200 lower evidence remains separate. The existing combined loft screen also remains false because its recursive occupation anchors retain the untouched lower stair; this report calls only the scalar roof clearance a roof-only pass.\n\nThe direct midlanding bearer independently fails: +${midZ} above the +${v.levels.firstMm} gallery leaves at most ${bearerMaximum} mm, short by ${v.screen.walkingHeightMm - bearerMaximum} mm before depth. A finite inboard receiver, engagement, restraint and continuous load path are absent. Thus **no single scalar change yields an installed route**: roof elevation must move by at least the tested bound, and the bearing topology must independently be resolved. Missing installed geometry stays missing.\n\nThe 300 mm vertical roof reserve is not a finished assembly. The separate rejected plate recalculates only #1801’s controlling 50° cuts using the borrowed 620.7 mm normal roof depth plus 15 mm normal lining, 10 mm plan loss and 20 mm vertical loss. +7700 gives ${f(comparison[0].clearanceMm)} mm; +8050 gives ${f(comparison[1].clearanceMm)} mm but no installed bearing. Neither is selected. No other roof pitches were searched.\n\n## Reproduce\n\n\`node --import tsx project/had/studies/loft-decision/proof.ts --write\` regenerates result.json and both SVG plates. \`--check\` verifies exact bytes against a fresh ordinary source read. The current compiler enumerates all roof branch extrema across full-width flight cells, the complete landing, arrival rectangle and swept south route. The unfolded plate shows their continuous conservative lower roof envelopes; it is not a handful of nosing checks.\n\nInputs: ordinary source-owned nominal layout/section and versioned engineering document; explicit upper study edits above. Method: existing stair compiler and ring-roof branch-extrema kernel. Consumers: this rejection JSON, report and plates only. Evidence affected: loft admissibility and roof-height bounds; installed roof, support, service, guard and carrying evidence remain unavailable. Ground-to-first, north-loggia seat, Print Edition and Study editor are unchanged. This comparison is not construction approval.\n`
 const outputs = { 'result.json': JSON.stringify(result, null, 2) + '\n', 'decision.svg': svg(plate), 'comparison.svg': svg(rejected), 'README.md': md }
 const dir = dirname(fileURLToPath(import.meta.url))
 for (const [name, content] of Object.entries(outputs)) {
