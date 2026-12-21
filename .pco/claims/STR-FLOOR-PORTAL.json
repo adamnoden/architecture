@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T08:16:46.348Z",
-  "heartbeatAt": "2026-12-21T08:28:50.761Z",
-  "expiresAt": "2026-12-21T10:18:50.761Z",
+  "heartbeatAt": "2026-12-21T08:41:21.204Z",
+  "expiresAt": "2026-12-21T10:21:21.204Z",
   "branch": "work/str-portal-recovery-20261221",
   "predecessor": {
     "leaseId": "de67ce45-68e2-4bc0-9b9b-4a511f4f4bd7",
@@ -36,7 +36,7 @@
   },
   "pr": 1831,
   "checkpoint": {
-    "evidence": "PR #1831 replaces #1830 at reviewed 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Run 50758623452 passed publication validation and early lease check. Four jobs active. Companion run 50758623115 passed.",
+    "evidence": "PR #1831 replaces #1830 at reviewed 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Run 50758623452 passed native evidence, finite joint and publication. Full health and ground checks active. Head and main reconfirmed.",
     "next": "Supervise run 50758623452 through final preflight, recheck exact identities and local merge-check, then verify merge and release."
   }
 }
