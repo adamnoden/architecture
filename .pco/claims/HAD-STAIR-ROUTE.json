@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T10:39:12.924Z",
-  "heartbeatAt": "2026-12-21T10:40:11.020Z",
-  "expiresAt": "2026-12-21T12:40:11.020Z",
+  "heartbeatAt": "2026-12-21T10:50:47.339Z",
+  "expiresAt": "2026-12-21T12:50:47.339Z",
   "checkpoint": {
-    "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Read back generation 17 declaration and all four new runs on 2d61c828.",
+    "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Drawing proof and Validate publication passed. Health and finite checks active. Base unchanged.",
     "next": "Verify all fresh jobs for this PR and exact base, then local merge-check and expected-head integration only if green."
   },
   "branch": "work/had-stair-reviewed-20261221",
