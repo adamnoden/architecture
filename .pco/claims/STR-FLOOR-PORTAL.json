@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T08:16:46.348Z",
-  "heartbeatAt": "2026-12-21T09:06:30.777Z",
-  "expiresAt": "2026-12-21T10:26:30.777Z",
+  "heartbeatAt": "2026-12-21T09:19:11.136Z",
+  "expiresAt": "2026-12-21T10:29:11.136Z",
   "branch": "work/str-portal-recovery-20261221",
   "predecessor": {
     "leaseId": "de67ce45-68e2-4bc0-9b9b-4a511f4f4bd7",
@@ -36,7 +36,7 @@
   },
   "pr": 1831,
   "checkpoint": {
-    "evidence": "PR #1831 replaces #1830 at reviewed 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. At 09:06 UTC run 50758623452 is checking full repository health. Remote merge 49a57babbe55d3818a4dc67ddb4b82411762c326 and both parents confirmed unchanged.",
+    "evidence": "PR #1831 replaces #1830 at reviewed 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. At 09:19 UTC run 50758623452 exceeds one hour. Four jobs passed, health running. Same live generation and reviewed refs verified.",
     "next": "Supervise run 50758623452 through final preflight, recheck exact identities and local merge-check, then verify merge and release."
   }
 }
