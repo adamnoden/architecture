@@ -1,13 +1,15 @@
 import assert from 'node:assert/strict'
 import { readFile, writeFile } from 'node:fs/promises'
+import { resolveCurrentDesign } from '../../../../compiler/reference-house/current-design/resolve.js'
 import { readGeorgianDesignSnapshot } from '../../../../compiler/reference-house/current-design/georgian-source.js'
 import { readStairRouteDocument } from '../../../../compiler/reference-house/current-design/engineering-document.js'
-import { compileStairRoute } from '../../../../compiler/reference-house/current-design/stair-route.js'
+import { readStairRouteCase, compileStairRoute } from '../../../../compiler/reference-house/current-design/stair-route.js'
 import { ringRoofHeightAtDistance } from '../../../../compiler/reference-house/georgian/roof-surfaces.js'
 
 const document = await readStairRouteDocument(readGeorgianDesignSnapshot())
-const native = document.stages.stairRoute.case
+const native = await readStairRouteCase(resolveCurrentDesign(document.design), 'historical-deck')
 const result = compileStairRoute(native)
+assert.ok(native.levels.storageDeckMm !== null && result.loft)
 const originatingMain = 'b82f217965650974f366b879ccec1dddd6d6dcd2'
 const sourcePaths = [
   'compiler/reference-house/georgian/layout-revision.ts',
@@ -69,11 +71,13 @@ const loftOption = {
 } satisfies NonNullable<typeof native.loftOption>
 assert.throws(() => compileStairRoute({ ...deckOnly, loftOption }), /unsupported stair-route level datums/i)
 const deckBound = compileStairRoute(deckOnly)
+assert.ok(deckBound.loft)
 assert.deepEqual(deckBound.headroom, result.headroom)
 assert.deepEqual(deckBound.plan, result.plan)
 const nativeLayerDepth = native.levels.storageDeckMm - native.levels.upperCeilingMm
 const upperCeilingTrialMm = deckTrialMm - nativeLayerDepth
 const trial = compileStairRoute({ ...deckOnly, levels: { ...deckOnly.levels, upperCeilingMm: upperCeilingTrialMm }, loftOption })
+assert.ok(trial.loft)
 assert.equal(trial.loftOption?.screen, false)
 assert.equal(trial.loft.roofDeckBound.state, 'impossible-with-declared-depth')
 const walk = trial.loftOption!
