@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 15,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0d1628a7-b7e0-4708-ad4f-328d727a1d09",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T09:58:26.535Z",
-  "heartbeatAt": "2026-12-21T09:58:26.535Z",
-  "expiresAt": "2026-12-21T10:43:26.535Z",
+  "heartbeatAt": "2026-12-21T10:09:11.916Z",
+  "expiresAt": "2026-12-21T10:09:11.916Z",
   "branch": "work/had-lower-stair-only-20261221",
   "predecessor": {
     "leaseId": "21c5593a-a84c-428f-9de1-bbc0fbc7515f",
@@ -33,5 +33,7 @@
       "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
       "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
     }
-  }
+  },
+  "releasedAt": "2026-12-21T10:09:11.916Z",
+  "releaseReason": "handoff"
 }
