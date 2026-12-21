@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T10:39:12.924Z",
-  "heartbeatAt": "2026-12-21T10:39:12.924Z",
-  "expiresAt": "2026-12-21T12:39:12.924Z",
+  "heartbeatAt": "2026-12-21T10:40:11.020Z",
+  "expiresAt": "2026-12-21T12:40:11.020Z",
   "checkpoint": {
-    "evidence": "Reviewed draft #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, exact two diffs confirmed on 2d61c828",
-    "next": "Fresh successor PR and supervised validation under new ownership."
+    "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Read back generation 17 declaration and all four new runs on 2d61c828.",
+    "next": "Verify all fresh jobs for this PR and exact base, then local merge-check and expected-head integration only if green."
   },
   "branch": "work/had-stair-reviewed-20261221",
   "predecessor": {
@@ -37,5 +37,6 @@
       "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
       "blocker": "Head-specific independent review pending."
     }
-  }
+  },
+  "pr": 1833
 }
