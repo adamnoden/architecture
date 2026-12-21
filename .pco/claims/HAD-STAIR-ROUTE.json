@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 16,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d8f7dacf-bd3a-4fa7-b347-596dda6a3c00",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T10:21:47.066Z",
-  "heartbeatAt": "2026-12-21T10:25:12.737Z",
-  "expiresAt": "2026-12-21T11:10:12.737Z",
+  "heartbeatAt": "2026-12-21T10:25:25.773Z",
+  "expiresAt": "2026-12-21T10:25:25.773Z",
   "branch": "work/had-stair-persisted-20261221",
   "predecessor": {
     "leaseId": "0d1628a7-b7e0-4708-ad4f-328d727a1d09",
@@ -33,5 +33,7 @@
     "evidence": "Draft PR #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, 12 stair tests and typecheck passed, CLI historical result identical.",
     "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
     "blocker": "Head-specific independent review pending."
-  }
+  },
+  "releasedAt": "2026-12-21T10:25:25.773Z",
+  "releaseReason": "handoff"
 }
