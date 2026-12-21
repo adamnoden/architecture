@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-21T10:21:47.066Z",
-  "heartbeatAt": "2026-12-21T10:21:47.066Z",
-  "expiresAt": "2026-12-21T11:06:47.066Z",
+  "heartbeatAt": "2026-12-21T10:25:12.737Z",
+  "expiresAt": "2026-12-21T11:10:12.737Z",
   "branch": "work/had-stair-persisted-20261221",
   "predecessor": {
     "leaseId": "0d1628a7-b7e0-4708-ad4f-328d727a1d09",
@@ -27,5 +27,11 @@
       "next": "Current owner brief has no loft or loft stair. Keep lower stair, north corridor and independent unresolved fittings/load paths. Track publication separately; no more loft route variants.",
       "blocker": "Remaining lower-stair/Study support and roof external maintenance separate; no physical closure or programme completion claim."
     }
+  },
+  "pr": 1832,
+  "checkpoint": {
+    "evidence": "Draft PR #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, 12 stair tests and typecheck passed, CLI historical result identical.",
+    "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
+    "blocker": "Head-specific independent review pending."
   }
 }
