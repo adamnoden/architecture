@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T15:41:36.784Z",
-  "heartbeatAt": "2026-12-22T16:36:32.332Z",
-  "expiresAt": "2026-12-22T18:36:32.332Z",
+  "heartbeatAt": "2026-12-22T16:48:24.676Z",
+  "expiresAt": "2026-12-22T18:48:24.676Z",
   "branch": "work/str-bearing-interfaces-20261222",
   "predecessor": {
     "leaseId": "79449f21-afc8-424f-99a6-2dabcb2c758c",
@@ -34,7 +34,7 @@
   },
   "pr": 1838,
   "checkpoint": {
-    "evidence": "PR #1838 head 4793827cbf324b96599d51b85d4c923d7198b833 on b4cae681. 16:36 UTC repository health 157794712853 still active. 23 other jobs passed. Main unchanged. No retries or additional workflows.",
+    "evidence": "PR #1838 head 4793827cbf324b96599d51b85d4c923d7198b833 on b4cae681. 16:48 UTC repository health in progress at 59 minutes. All completed jobs green. Original main unchanged and final gate pending.",
     "next": "Supervise run 51100678606 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
