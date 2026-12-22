@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1190">
+<title>Study shoulder and east court discharge limits</title>
+<rect width="1600" height="1190" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#193349">
+<text x="32" y="44" font-size="30" fill="#193349">STR   /   Study shoulder and east court discharge</text>
+<text x="1070" y="43" font-size="19" fill="#aa431f">GEOMETRY ONLY    /    UNADOPTED    /    mm</text>
+<path d="M32 66 L1568 66" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M706 88 L706 1118" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="32" y="108" font-size="23" fill="#193349">01    Study    /    steel Y–Z at A</text>
+<text x="32" y="140" font-size="17" fill="#193349">FFL 3800 only     ·     Study south     /     protected route north</text>
+<rect x="139.4" y="194.128" width="305.2" height="45" fill="#e2eaf0" stroke="#193349"/>
+<text x="200" y="222.128" font-size="17" fill="#193349">Complete flange</text>
+<rect x="130.68" y="239.128" width="322.64" height="53.192" fill="#fff6eb" stroke="#aa431f"/>
+<text x="166" y="271.128" font-size="17" fill="#aa431f">Pad + beds + head   ≤ 24.4</text>
+<polygon points="130.68,292.32 453.32,292.32 444.6,305.4 139.4,305.4" fill="#d1ede5" stroke="#193349"/>
+<rect x="139.4" y="305.4" width="305.2" height="247" fill="#f9fafb" stroke="#193349"/>
+<rect x="80.54" y="458" width="58.86" height="92" fill="#f4e1cb" stroke="#193349"/>
+<text x="94.54" y="511" font-size="17" fill="#193349">27</text>
+<path d="M80.54 458 L80.54 305.4" stroke="#aa431f" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="444.6" y="458" width="58.86" height="92" fill="#f4e1cb" stroke="#193349"/>
+<text x="458.6" y="511" font-size="17" fill="#193349">27</text>
+<path d="M444.6 458 L444.6 305.4" stroke="#aa431f" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M453.32 239.128 L512 239.128" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M453.32 292.32 L512 292.32" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M453.32 305.4 L512 305.4" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M453.32 458 L512 458" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="523" y="245.128" font-size="17" fill="#193349">Z3200.4</text>
+<text x="523" y="288.32" font-size="17" fill="#193349">Z3176</text>
+<text x="523" y="319.4" font-size="17" fill="#193349">Z3170</text>
+<text x="523" y="464" font-size="17" fill="#193349">Z3100</text>
+<path d="M34 458 L80.54 458" stroke="#00695e" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="179" y="359" font-size="17" fill="#193349">Reserve sensitivity   70</text>
+<text x="178" y="389" font-size="17" fill="#aa431f">Continuity unresolved</text>
+<text x="228" y="510" font-size="17" fill="#193349">Neck   140</text>
+<text x="34" y="590" font-size="17" fill="#193349">Shoulder 4 each side    /    trial rise 6 including setting</text>
+<text x="34" y="619" font-size="17" fill="#aa431f">Gross 100.4    /    net 30.4    /    internal layer depths unknown</text>
+<path d="M32 649 L675 649" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="32" y="691" font-size="22" fill="#193349">02    West starter    /    plan at J</text>
+<rect x="95" y="796.56" width="474.24" height="230.88" fill="#d1ede5" stroke="#193349"/>
+<rect x="98.12" y="799.68" width="468" height="224.64" fill="#f4e1cb" stroke="#193349"/>
+<rect x="171.986" y="802.8" width="229.788" height="218.4" fill="#e2eaf0" stroke="#193349"/>
+<path d="M286.88 760 L286.88 1043" stroke="#00695e" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="58" y="733" font-size="17" fill="#193349">Head X2819.5 – 3123.5     /     pad X2821.5 – 3121.5</text>
+<text x="304" y="784" font-size="17" fill="#193349">A  X2942.5</text>
+<text x="306" y="888" font-size="17" fill="#193349">Flange</text>
+<text x="306" y="915" font-size="17" fill="#193349">unchanged</text>
+<text x="306" y="955" font-size="17" fill="#193349">e = -29</text>
+<text x="55" y="1071" font-size="17" fill="#193349">West gaps   2 + 2 nominal    /    both zero at adverse setting</text>
+<text x="55" y="1101" font-size="17" fill="#aa431f">Separate neck placement would lose full contact.</text>
+<text x="742" y="108" font-size="23" fill="#193349">03    Court east    /    X–Z through Y5900</text>
+<text x="742" y="140" font-size="17" fill="#193349">West discharge     /     stainless trial     /     separate outer break</text>
+<rect x="769" y="694.2" width="474" height="67.15" fill="#e2eaf0" stroke="#193349"/>
+<rect x="1025.75" y="575.7" width="169.85" height="118.5" fill="#f4e1cb" stroke="#193349"/>
+<rect x="1055.38" y="192.55" width="110.6" height="383.15" fill="#e2eaf0" stroke="#193349"/>
+<rect x="1165.97" y="192.55" width="21.33" height="359.45" fill="#d1ede5" stroke="#193349"/>
+<rect x="968.475" y="575.7" width="57.275" height="118.5" fill="#f1f7fa" stroke="#193349"/>
+<rect x="969.66" y="192.55" width="85.715" height="383.15" fill="#f1f7fa" stroke="#193349"/>
+<rect x="848" y="457.2" width="80.975" height="237" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="449.3" width="80.975" height="7.9" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="397.95" width="80.975" height="51.35" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="390.05" width="80.975" height="7.9" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="386.1" width="80.975" height="3.95" fill="#193349" stroke="#193349"/>
+<rect x="848" y="378.2" width="80.975" height="7.9" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="374.25" width="80.975" height="3.95" fill="#193349" stroke="#193349"/>
+<rect x="848" y="366.35" width="80.975" height="7.9" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="362.4" width="80.975" height="3.95" fill="#193349" stroke="#193349"/>
+<rect x="848" y="354.5" width="80.975" height="7.9" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="331.991" width="80.975" height="22.5091" fill="#f4e1cb" stroke="#193349"/>
+<rect x="848" y="192.55" width="80.975" height="113.162" fill="#f4e1cb" stroke="#193349"/>
+<polygon points="836.15,331.985 848,330.8 848,331.991 836.15,333.176" fill="#00695e" stroke="#193349"/>
+<polygon points="848,330.8 928.975,322.702 928.975,323.893 848,331.991" fill="#00695e" stroke="#193349"/>
+<polygon points="928.975,322.702 968.475,320.234 968.475,321.421 928.975,323.89" fill="#00695e" stroke="#193349"/>
+<rect x="968.475" y="192.55" width="1.185" height="128.871" fill="#00695e" stroke="#193349"/>
+<path d="M836.15 316.185 L928.975 306.902" stroke="#00695e" stroke-width="2" stroke-dasharray="none"/>
+<path d="M928.975 290.154 L968.475 287.686" stroke="#aa431f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="748" y="171" font-size="16" fill="#00695e">Tip 278.5   /   face 280   /   throat 290.25   /   rear 293.375   /   return 455</text>
+<text x="745" y="301" font-size="16" fill="#193349">Probe →</text>
+<path d="M745 333.2 L928.975 314.803" stroke="#00695e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="752" y="387" font-size="17" fill="#193349">Outer</text>
+<text x="752" y="409" font-size="17" fill="#193349">break</text>
+<text x="752" y="431" font-size="17" fill="#193349">120–250</text>
+<text x="991" y="390" font-size="15" fill="#193349">Glass</text>
+<text x="1108" y="390" font-size="17" fill="#193349">Core</text>
+<text x="975" y="610" font-size="15" fill="#193349">72.5</text>
+<text x="1067" y="618" font-size="17" fill="#193349">Header</text>
+<text x="805" y="734" font-size="17" fill="#193349">court-E     Z-180    /    continues to -630</text>
+<text x="1256" y="224" font-size="18" fill="#aa431f">Gap 50    /    drop 0</text>
+<text x="1256" y="264" font-size="17" fill="#193349">Sheet 1.5   /   mouth 7 × 20</text>
+<text x="1256" y="298" font-size="17" fill="#193349">Projection 15    /    leaf 102.5</text>
+<text x="1256" y="332" font-size="17" fill="#193349">Dashed   stop behind</text>
+<text x="1256" y="389" font-size="17" fill="#193349">Core X8012.5 – 8152.5</text>
+<text x="1256" y="424" font-size="17" fill="#193349">Header X7975 – 8190</text>
+<text x="1256" y="459" font-size="17" fill="#193349">Grid axis X7950</text>
+<text x="1256" y="494" font-size="17" fill="#193349">Offset +132.5 east</text>
+<text x="1256" y="529" font-size="17" fill="#193349">My +0.1325 kNm per kN</text>
+<text x="1256" y="590" font-size="17" fill="#aa431f">Wet level unknown.</text>
+<text x="1256" y="621" font-size="17" fill="#193349">No tray or discharge</text>
+<text x="1256" y="649" font-size="17" fill="#193349">assumed in the source.</text>
+<path d="M740 778 L1568 778" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="742" y="815" font-size="20" fill="#193349">04    Weeps and stops</text>
+<rect x="808" y="865" width="65" height="1.08" fill="#aa431f" stroke="#193349"/>
+<rect x="808" y="1058.32" width="65" height="1.08" fill="#aa431f" stroke="#193349"/>
+<rect x="808" y="865" width="65" height="194.4" fill="none" stroke="#193349"/>
+<rect x="743" y="886.2" width="65" height="8" fill="#00695e" stroke="#193349"/>
+<text x="885" y="896.2" font-size="17" fill="#193349">Y5900</text>
+<rect x="743" y="1030.2" width="65" height="8" fill="#00695e" stroke="#193349"/>
+<text x="885" y="1040.2" font-size="17" fill="#193349">Y6100</text>
+<text x="745" y="851" font-size="16" fill="#193349">West ←    /    +Y down</text>
+<text x="747" y="1090" font-size="16" fill="#193349">40 upstands at both ends</text>
+<text x="1041" y="815" font-size="20" fill="#193349">05    Receiver    /    relative levels</text>
+<text x="1041" y="850" font-size="16" fill="#193349">West ←     1:30     /     fall exaggerated</text>
+<polygon points="1100,935 1420,908 1420,950 1100,977" fill="#f4e1cb" stroke="#193349"/>
+<path d="M1082 989 L1438 959" stroke="#00695e" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1100 912 L1420 885" stroke="#aa431f" stroke-width="1.5" stroke-dasharray="7 4"/>
+<text x="1430" y="922" font-size="17" fill="#193349">W</text>
+<text x="1228" y="946" font-size="17" fill="#193349">Lift 30</text>
+<text x="1042" y="1024" font-size="17" fill="#193349">Fixed plane    W − 20 to W − 23.333</text>
+<text x="1042" y="1056" font-size="17" fill="#193349">Downstream ≤ W − 33.333    /    trial gap 10</text>
+<text x="1042" y="1090" font-size="16" fill="#00695e">Fall retained with panel removed.</text>
+<path d="M32 1125 L1568 1125" stroke="#193349" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="32" y="1162" font-size="18" fill="#193349">HOLD    /    Resolve shoulder bedding, protected closure, tray termination, surveyed wet levels and accessible discharge. No physical acceptance.</text>
+</g></svg>

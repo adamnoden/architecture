@@ -1,0 +1,566 @@
+{
+  "scope": "Finite geometric trials, mm. No adoption, load, fire or water performance.",
+  "study": {
+    "axis": [
+      2942.5,
+      2650
+    ],
+    "flange": [
+      2868.85,
+      2580,
+      3016.15,
+      2720
+    ],
+    "pad": [
+      2821.5,
+      2578,
+      3121.5,
+      2722
+    ],
+    "head": [
+      2819.5,
+      2576,
+      3123.5,
+      2724
+    ],
+    "neck": [
+      2819.5,
+      2580,
+      3123.5,
+      2720
+    ],
+    "faces": [
+      2553,
+      2747
+    ],
+    "padEast": 4.0,
+    "eccentricity": -29.0,
+    "worstWSEN": [
+      [
+        45.34999999999991,
+        0,
+        103.34999999999991,
+        0
+      ],
+      [
+        0.0,
+        0,
+        0.0,
+        0
+      ],
+      [
+        0.0,
+        31.5,
+        1674.5,
+        31.5
+      ]
+    ],
+    "minusOneWest": -1.0,
+    "frameClear": [
+      569.5,
+      408.5
+    ],
+    "cloakClear": 179.5,
+    "dry": 27,
+    "exposedSpare": [
+      -4,
+      -4
+    ],
+    "ffl": 3800,
+    "soffit": 3200.4,
+    "ceiling": 3100,
+    "reserve": 70,
+    "gross": 100.4,
+    "net": 30.4,
+    "offsets": [
+      4,
+      4
+    ],
+    "trialRise": 6,
+    "transitionZ": [
+      3170,
+      3176
+    ],
+    "separateNeckWorst": [
+      0.0,
+      -2,
+      1674.5,
+      -2
+    ],
+    "remainingForPadBedsAndHead": 24.4,
+    "sourceDepths": {
+      "pad": null,
+      "bedding": null,
+      "head": null
+    },
+    "serviceBands": [
+      {
+        "id": "ground-front-west",
+        "minPlanGap": 625.1385846354391,
+        "minBelowCeiling": 25.0
+      },
+      {
+        "id": "ground-rear-east",
+        "minPlanGap": 5252.744830086457,
+        "minBelowCeiling": 25.0
+      },
+      {
+        "id": "ground-study",
+        "minPlanGap": 159.5,
+        "minBelowCeiling": 25.0
+      },
+      {
+        "id": "ground-WC-branch",
+        "minPlanGap": 4816.5,
+        "minBelowCeiling": 25.0
+      },
+      {
+        "id": "ground-utility",
+        "minPlanGap": 7073.5619209843635,
+        "minBelowCeiling": 25.0
+      }
+    ],
+    "crossoverZ": [
+      2370,
+      2630
+    ],
+    "rcOnlyLayers": [
+      [
+        "bare mineral board",
+        12
+      ],
+      [
+        "mechanical joint/fit territory",
+        3
+      ],
+      [
+        "service/support reservation",
+        55
+      ]
+    ],
+    "fireSideX": [
+      2843.85,
+      3041.15
+    ],
+    "fireSideOverReturn": 70.65000000000009,
+    "steelLocalFireAirClosure": null
+  },
+  "court": {
+    "station": 5900,
+    "source": {
+      "highestCrown": 6515,
+      "rawAboveCrown": 107.4057602656867,
+      "station": 5900,
+      "deltaY": 72.64548416188518,
+      "weather": [
+        7750,
+        7852.5
+      ],
+      "drain": [
+        7852.5,
+        7902.5
+      ],
+      "glass": [
+        7902.5,
+        8012.5
+      ],
+      "core": [
+        8012.5,
+        8152.5
+      ],
+      "finish": [
+        8152.5,
+        8179.5
+      ],
+      "dpc": [
+        7975,
+        8190
+      ],
+      "z": [
+        -180,
+        -30
+      ],
+      "drop": 0,
+      "beamX": [
+        7650,
+        8250
+      ],
+      "beamY": [
+        3950,
+        8050
+      ],
+      "beamZ": [
+        -630,
+        -180
+      ],
+      "head": [
+        7950,
+        6100
+      ],
+      "capX": [
+        7650,
+        8250
+      ],
+      "capY": [
+        5775,
+        6425
+      ],
+      "capZ": [
+        -750,
+        -180
+      ],
+      "margins": [
+        362.5,
+        97.5
+      ],
+      "eccentricity": 132.5,
+      "clearY": [
+        5865,
+        6135
+      ],
+      "cases": [
+        {
+          "strip": [
+            5847.645484161885,
+            6097.645484161885
+          ],
+          "y": 5972.645484161885,
+          "overlap": 232.64548416188518,
+          "ends": [
+            222.64548416188518,
+            242.64548416188518
+          ],
+          "worst": 222.64548416188518,
+          "aboutHead": [
+            0,
+            0,
+            -1,
+            0.12735451583811483,
+            0.1325,
+            0
+          ],
+          "edgeMy": [
+            0.0625,
+            0.2025
+          ]
+        },
+        {
+          "strip": [
+            6000,
+            6250
+          ],
+          "y": 6125,
+          "overlap": 135,
+          "ends": [
+            145,
+            125
+          ],
+          "worst": 125,
+          "aboutHead": [
+            0,
+            0,
+            -1,
+            -0.025,
+            0.1325,
+            0
+          ],
+          "edgeMy": [
+            0.0625,
+            0.2025
+          ]
+        }
+      ],
+      "shifts": [
+        {
+          "westShift": 0,
+          "moved": [
+            7975,
+            8190
+          ],
+          "margins": [
+            37.5,
+            37.5
+          ],
+          "uncovered": 0,
+          "glassLeft": 72.5,
+          "drainLost": 0
+        },
+        {
+          "westShift": 37.5,
+          "moved": [
+            7937.5,
+            8152.5
+          ],
+          "margins": [
+            75,
+            0
+          ],
+          "uncovered": 0,
+          "glassLeft": 35,
+          "drainLost": 0
+        },
+        {
+          "westShift": 38.5,
+          "moved": [
+            7936.5,
+            8151.5
+          ],
+          "margins": [
+            76,
+            -1
+          ],
+          "uncovered": 1,
+          "glassLeft": 34,
+          "drainLost": 0
+        },
+        {
+          "westShift": 132.5,
+          "moved": [
+            7842.5,
+            8057.5
+          ],
+          "margins": [
+            170,
+            -95
+          ],
+          "uncovered": 95,
+          "glassLeft": 0,
+          "drainLost": 50
+        }
+      ],
+      "recenteredWeatherOverlap": 10,
+      "passageStart": [
+        9300,
+        6100
+      ],
+      "transverseSearchY": [
+        5837.645484161885,
+        6260
+      ]
+    },
+    "coverGaps": [
+      100,
+      400
+    ],
+    "mouthGaps": [
+      350,
+      400
+    ],
+    "mouthDistance": 531.5072906367325,
+    "mouthFloor": -125,
+    "outerLayers": [
+      {
+        "material": "bedding",
+        "z_mm": [
+          120,
+          130
+        ]
+      },
+      {
+        "material": "masonry",
+        "z_mm": [
+          130,
+          195
+        ]
+      },
+      {
+        "material": "bedding",
+        "z_mm": [
+          195,
+          205
+        ]
+      },
+      {
+        "material": "slate",
+        "z_mm": [
+          205,
+          210
+        ]
+      },
+      {
+        "material": "bedding",
+        "z_mm": [
+          210,
+          220
+        ]
+      },
+      {
+        "material": "slate",
+        "z_mm": [
+          220,
+          225
+        ]
+      },
+      {
+        "material": "bedding",
+        "z_mm": [
+          225,
+          235
+        ]
+      },
+      {
+        "material": "slate",
+        "z_mm": [
+          235,
+          240
+        ]
+      },
+      {
+        "material": "bedding",
+        "z_mm": [
+          240,
+          250
+        ]
+      }
+    ],
+    "outerBand": [
+      120,
+      250
+    ],
+    "gauge": 1.5,
+    "x": [
+      7735,
+      7750,
+      7852.5,
+      7902.5
+    ],
+    "invert": [
+      278.5,
+      280,
+      290.25,
+      293.375
+    ],
+    "rearSheet": [
+      7902.5,
+      7904.0
+    ],
+    "backTop": 455,
+    "backAbovePeak": 159.695,
+    "leafSkinVertical": 1.5074813431681333,
+    "traySkinVertical": 1.5029268320513811,
+    "outletY": [
+      5900,
+      6100
+    ],
+    "slots": [
+      [
+        5890.0,
+        5910.0
+      ],
+      [
+        6090.0,
+        6110.0
+      ]
+    ],
+    "clear": [
+      7,
+      20
+    ],
+    "outsideWidth": 10.0,
+    "requiredSlotZ": [
+      278.49251865683186,
+      311.75748134316814
+    ],
+    "sideGap": 5.0,
+    "eccentricLimit": 5.0,
+    "nominalPerpendGap": 0.0,
+    "stopY": [
+      [
+        5865,
+        5866.5
+      ],
+      [
+        6133.5,
+        6135
+      ]
+    ],
+    "stopRise": 40,
+    "stopTopZ": [
+      331.45,
+      334.575
+    ],
+    "endRatio": 25,
+    "centralRatio": 50,
+    "falls": {
+      "acrossGap": 3.125,
+      "throughLeaf": 10.25,
+      "shortTip": 0.5,
+      "extendedTip": 1.5,
+      "originalEnd": 0.6,
+      "shortEnd": 1.2,
+      "saddle": 1.93
+    },
+    "afterOne": {
+      "acrossGap": 2.125,
+      "throughLeaf": 9.25,
+      "shortTip": -0.5,
+      "extendedTip": 0.5,
+      "originalEnd": -0.4,
+      "shortEnd": 0.2,
+      "saddle": 0.93
+    },
+    "faceAboveBand": 28.492518656831862,
+    "tipAboveBand": 26.992518656831862,
+    "probe": [
+      5,
+      10
+    ],
+    "brushHalfGaps": [
+      1.0,
+      5.0
+    ],
+    "receiver": {
+      "top": null,
+      "run": 100,
+      "ratio": 30,
+      "thickness": 20,
+      "drop": 3.33333333,
+      "fixedSkinVertical": 1.5008331019803633,
+      "minTop": -155.16583356801965,
+      "maxTop": -30,
+      "lowerLimit": {
+        "top": -155.16583356801965,
+        "beamGap": 0.0,
+        "dampSpare": 125.16583356801965,
+        "bareInvert": -178.49916689801964,
+        "maxDownstream": -188.49916689801964,
+        "downstreamSpare": null
+      },
+      "upperLimit": {
+        "top": -30,
+        "beamGap": 125.16583356801965,
+        "dampSpare": 0,
+        "bareInvert": -53.33333333,
+        "maxDownstream": -63.33333333,
+        "downstreamSpare": null
+      },
+      "actual": null
+    },
+    "panel": [
+      7655,
+      5870,
+      7745,
+      6130
+    ],
+    "underPanelClearY": [
+      5880,
+      6120
+    ],
+    "openDepth": 5,
+    "lift": 30,
+    "pull": 100,
+    "moved": [
+      7555,
+      5870,
+      7645,
+      6130
+    ],
+    "rampGap": 180,
+    "liftGap": 276.99251865683186,
+    "rampToTip": 360,
+    "localWetLevel": null,
+    "downstream": null,
+    "dischargeProved": false
+  },
+  "accepted": false
+}
