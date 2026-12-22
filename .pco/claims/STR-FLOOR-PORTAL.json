@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 107,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5af03853-d4b4-4966-8bfb-157d19bf4864",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T11:19:29.966Z",
-  "heartbeatAt": "2026-12-22T12:21:14.831Z",
-  "expiresAt": "2026-12-22T14:21:14.831Z",
+  "heartbeatAt": "2026-12-22T12:24:23.031Z",
+  "expiresAt": "2026-12-22T12:24:23.031Z",
   "branch": "work/str-study-stair-cut-20261222",
   "predecessor": {
     "leaseId": "0b702613-f01c-43e9-9f9d-dd08f9f53b9b",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "PR #1835 head 27941ca9e12e1a7062ea6bfc576d82e96762dc84 on 0ebdd6ef. Health 157602819368 in Check repository health at 12:21 UTC. Prior successful workflows retained, no bypass of pending preflight.",
     "next": "Supervise run 51045118677 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  }
+  },
+  "releasedAt": "2026-12-22T12:24:23.031Z",
+  "releaseReason": "completed"
 }
