@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T21:54:04.631Z",
-  "heartbeatAt": "2026-12-22T22:55:16.872Z",
-  "expiresAt": "2026-12-23T00:55:16.872Z",
+  "heartbeatAt": "2026-12-22T23:06:18.882Z",
+  "expiresAt": "2026-12-23T01:06:18.882Z",
   "branch": "work/str-seats-20261222",
   "predecessor": {
     "leaseId": "80a06742-a945-448d-a0e0-38fa95a06466",
@@ -34,7 +34,7 @@
   },
   "pr": 1842,
   "checkpoint": {
-    "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 22:55 UTC health remains active at 55 minutes. 23 checks green, unchanged base. Await original preflight.",
+    "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 23:06 UTC full repository health still running at 66 minutes. No failures. Same main. Keep ownership for dependent gates.",
     "next": "Supervise run 51180819813 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
