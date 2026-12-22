@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" role="img" aria-labelledby="title desc" data-view-id="STR-FIXED-ROOF" data-source-id="775753f8de9f9f3d74074fbc1a3481db1d1b969344eb5dc4fe1a42b3568e45f5" data-scale-denominator="75">
+<title id="title">Retained roof and portal clearance</title>
+<desc id="desc">Vertical screens only. Fixed openings require guarding and alignment review. Zero reserve gives no tolerance. No roof lift or loft.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="10" y="10" class="text-marker" text-anchor="start" data-entity="title">STR   /   FLOOR + PORTAL     •     Retained roof, no loft     /     Paired end plates    v9</text>
+<text x="10" y="16" class="text-note" text-anchor="start" data-entity="scope">Comparison only   ·   Vertical scale 1:75   /   mm   ·   Common ridge +7790.904   /   eaves +6800   /   upper ceiling +6550   /   arch crown +3065</text>
+<line x1="10" y1="20" x2="286" y2="20" class="line-profile" data-entity="top"/>
+<text x="10" y="148" class="text-note" text-anchor="start" data-entity="name-0">Zone / stack reserve</text>
+<text x="10" y="155" class="text-note" text-anchor="start" data-entity="name-1">Soffit / arch gap</text>
+<text x="10" y="162" class="text-note" text-anchor="start" data-entity="name-2">Gap less required 25</text>
+<text x="10" y="169" class="text-note" text-anchor="start" data-entity="name-3">Moved head / margin</text>
+<text x="10" y="176" class="text-note" text-anchor="start" data-entity="name-4">Fixed sill above FFL</text>
+<text x="54" y="26" class="text-marker" text-anchor="start" data-entity="two-clear-title">01   /   Both clear 3000</text>
+<line x1="54" y1="46.333" x2="82.333" y2="33.121" class="line-profile" data-entity="two-clear-roof-a"/>
+<line x1="82.333" y1="33.121" x2="110.667" y2="46.333" class="line-profile" data-entity="two-clear-roof-b"/>
+<line x1="54" y1="49.667" x2="110.667" y2="49.667" class="line-profile" data-entity="two-clear-ceiling"/>
+<line x1="54" y1="49.667" x2="54" y2="137" class="line-profile" data-entity="two-clear-wall"/>
+<line x1="54" y1="137" x2="110.667" y2="137" class="line-profile" data-entity="two-clear-ground"/>
+<rect x="54" y="89.667" width="56.667" height="7.333" class="line-profile fill-faint" data-entity="two-clear-floor"/>
+<rect x="57" y="53" width="4" height="28" class="line-primary" data-entity="two-clear-opening-0"/>
+<rect x="63" y="51.667" width="4" height="28" class="line-primary dash-datum" data-entity="two-clear-opening-1"/>
+<text x="72" y="69.667" class="text-label" text-anchor="start" data-entity="two-clear-upper">3000 clear</text>
+<text x="72" y="87.667" class="text-marker" text-anchor="start" data-entity="two-clear-ffl">FFL +3550</text>
+<text x="72" y="117" class="text-label" text-anchor="start" data-entity="two-clear-lower">3000 clear</text>
+<line x1="87" y1="97.8" x2="110.667" y2="97.8" class="line-profile" data-entity="two-clear-soffit"/>
+<line x1="87" y1="96.133" x2="110.667" y2="96.133" class="line-secondary dash-datum" data-entity="two-clear-crown"/>
+<text x="54" y="148" class="text-note" text-anchor="start" data-entity="two-clear-value-0">550 / -119.6</text>
+<text x="54" y="155" class="text-note" text-anchor="start" data-entity="two-clear-value-1">2940 / -125</text>
+<text x="54" y="162" class="text-marker" text-anchor="start" data-entity="two-clear-value-2">-150   SHORT</text>
+<text x="54" y="169" class="text-note" text-anchor="start" data-entity="two-clear-value-3">6400 / 150</text>
+<text x="54" y="176" class="text-note" text-anchor="start" data-entity="two-clear-value-4">650</text>
+<text x="113" y="26" class="text-marker" text-anchor="start" data-entity="equal-title">02   /   Equal rooms</text>
+<line x1="113" y1="46.333" x2="141.333" y2="33.121" class="line-profile" data-entity="equal-roof-a"/>
+<line x1="141.333" y1="33.121" x2="169.667" y2="46.333" class="line-profile" data-entity="equal-roof-b"/>
+<line x1="113" y1="49.667" x2="169.667" y2="49.667" class="line-profile" data-entity="equal-ceiling"/>
+<line x1="113" y1="49.667" x2="113" y2="137" class="line-profile" data-entity="equal-wall"/>
+<line x1="113" y1="137" x2="169.667" y2="137" class="line-profile" data-entity="equal-ground"/>
+<rect x="113" y="88.667" width="56.667" height="9.333" class="line-profile fill-faint" data-entity="equal-floor"/>
+<rect x="116" y="53" width="4" height="28" class="line-primary" data-entity="equal-opening-0"/>
+<rect x="122" y="50.667" width="4" height="28" class="line-primary dash-datum" data-entity="equal-opening-1"/>
+<text x="131" y="69.167" class="text-label" text-anchor="start" data-entity="equal-upper">2925 clear</text>
+<text x="131" y="86.667" class="text-marker" text-anchor="start" data-entity="equal-ffl">FFL +3625</text>
+<text x="131" y="117.5" class="text-label" text-anchor="start" data-entity="equal-lower">2925 clear</text>
+<line x1="146" y1="96.8" x2="169.667" y2="96.8" class="line-profile" data-entity="equal-soffit"/>
+<line x1="146" y1="96.133" x2="169.667" y2="96.133" class="line-secondary dash-datum" data-entity="equal-crown"/>
+<text x="113" y="148" class="text-note" text-anchor="start" data-entity="equal-value-0">700 / 30.4</text>
+<text x="113" y="155" class="text-note" text-anchor="start" data-entity="equal-value-1">3015 / -50</text>
+<text x="113" y="162" class="text-marker" text-anchor="start" data-entity="equal-value-2">-75   SHORT</text>
+<text x="113" y="169" class="text-note" text-anchor="start" data-entity="equal-value-3">6475 / 75</text>
+<text x="113" y="176" class="text-note" text-anchor="start" data-entity="equal-value-4">575</text>
+<text x="172" y="26" class="text-marker" text-anchor="start" data-entity="threshold-title">03   /   Portal threshold</text>
+<line x1="172" y1="46.333" x2="200.333" y2="33.121" class="line-profile" data-entity="threshold-roof-a"/>
+<line x1="200.333" y1="33.121" x2="228.667" y2="46.333" class="line-profile" data-entity="threshold-roof-b"/>
+<line x1="172" y1="49.667" x2="228.667" y2="49.667" class="line-profile" data-entity="threshold-ceiling"/>
+<line x1="172" y1="49.667" x2="172" y2="137" class="line-profile" data-entity="threshold-wall"/>
+<line x1="172" y1="137" x2="228.667" y2="137" class="line-profile" data-entity="threshold-ground"/>
+<rect x="172" y="87.667" width="56.667" height="9.333" class="line-profile fill-faint" data-entity="threshold-floor"/>
+<rect x="175" y="53" width="4" height="28" class="line-primary" data-entity="threshold-opening-0"/>
+<rect x="181" y="49.667" width="4" height="28" class="line-primary dash-datum" data-entity="threshold-opening-1"/>
+<text x="190" y="68.667" class="text-label" text-anchor="start" data-entity="threshold-upper">2850 clear</text>
+<text x="190" y="85.667" class="text-marker" text-anchor="start" data-entity="threshold-ffl">FFL +3700</text>
+<text x="190" y="117" class="text-label" text-anchor="start" data-entity="threshold-lower">3000 clear</text>
+<line x1="205" y1="95.8" x2="228.667" y2="95.8" class="line-profile" data-entity="threshold-soffit"/>
+<line x1="205" y1="96.133" x2="228.667" y2="96.133" class="line-secondary dash-datum" data-entity="threshold-crown"/>
+<text x="172" y="148" class="text-note" text-anchor="start" data-entity="threshold-value-0">700 / 30.4</text>
+<text x="172" y="155" class="text-note" text-anchor="start" data-entity="threshold-value-1">3090 / 25</text>
+<text x="172" y="162" class="text-marker" text-anchor="start" data-entity="threshold-value-2">0   LIMIT</text>
+<text x="172" y="169" class="text-note" text-anchor="start" data-entity="threshold-value-3">6550 / 0</text>
+<text x="172" y="176" class="text-note" text-anchor="start" data-entity="threshold-value-4">500</text>
+<text x="231" y="26" class="text-marker" text-anchor="start" data-entity="full-title">04   /   Full floor rise</text>
+<line x1="231" y1="46.333" x2="259.333" y2="33.121" class="line-profile" data-entity="full-roof-a"/>
+<line x1="259.333" y1="33.121" x2="287.667" y2="46.333" class="line-profile" data-entity="full-roof-b"/>
+<line x1="231" y1="49.667" x2="287.667" y2="49.667" class="line-profile" data-entity="full-ceiling"/>
+<line x1="231" y1="49.667" x2="231" y2="137" class="line-profile" data-entity="full-wall"/>
+<line x1="231" y1="137" x2="287.667" y2="137" class="line-profile" data-entity="full-ground"/>
+<rect x="231" y="86.333" width="56.667" height="9.333" class="line-profile fill-faint" data-entity="full-floor"/>
+<rect x="234" y="53" width="4" height="28" class="line-primary" data-entity="full-opening-0"/>
+<rect x="240" y="48.333" width="4" height="28" class="line-primary dash-datum" data-entity="full-opening-1"/>
+<text x="249" y="68" class="text-label" text-anchor="start" data-entity="full-upper">2750 clear</text>
+<text x="249" y="84.333" class="text-marker" text-anchor="start" data-entity="full-ffl">FFL +3800</text>
+<text x="249" y="116.333" class="text-label" text-anchor="start" data-entity="full-lower">3100 clear</text>
+<line x1="264" y1="94.467" x2="287.667" y2="94.467" class="line-profile" data-entity="full-soffit"/>
+<line x1="264" y1="96.133" x2="287.667" y2="96.133" class="line-secondary dash-datum" data-entity="full-crown"/>
+<text x="231" y="148" class="text-note" text-anchor="start" data-entity="full-value-0">700 / 30.4</text>
+<text x="231" y="155" class="text-note" text-anchor="start" data-entity="full-value-1">3190 / 125</text>
+<text x="231" y="162" class="text-marker" text-anchor="start" data-entity="full-value-2">100   RESERVE</text>
+<text x="231" y="169" class="text-note" text-anchor="start" data-entity="full-value-3">6650 / -100</text>
+<text x="231" y="176" class="text-note" text-anchor="start" data-entity="full-value-4">400</text>
+<line x1="10" y1="141" x2="286" y2="141" class="line-profile" data-entity="table"/>
+<line x1="10" y1="181" x2="286" y2="181" class="line-profile" data-entity="foot"/>
+<text x="10" y="188" class="text-marker" text-anchor="start" data-entity="limit">Earliest nominal portal FFL +3700   /   zero tolerance margin.   Ordinary stack 669.6 versus baseline 664.6.   No adoption or structural approval.</text>
+<text x="10" y="194" class="text-note" text-anchor="start" data-entity="windows">Upper openings   /   solid = fixed +4200 to +6300 (250 above head), dashed = moved with floor. Review guarding and alignment.</text>
+<text x="10" y="200" class="text-note" text-anchor="start" data-entity="portal">Portal   /   solid = insulated soffit, dashed = retained arch crown. See signed gaps above for near-coincident lines. Horizontal positions schematic.</text>
+</svg>
