@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T12:28:12.597Z",
-  "heartbeatAt": "2026-12-22T13:10:21.043Z",
-  "expiresAt": "2026-12-22T15:10:21.043Z",
+  "heartbeatAt": "2026-12-22T13:22:09.766Z",
+  "expiresAt": "2026-12-22T15:22:09.766Z",
   "branch": "work/str-east-heel-20261222",
   "predecessor": {
     "leaseId": "5af03853-d4b4-4966-8bfb-157d19bf4864",
@@ -34,7 +34,7 @@
   },
   "pr": 1836,
   "checkpoint": {
-    "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. 13:10 UTC finite joint passed. Health 157649246452 remains active. 23 green jobs, no main movement or failures. Await actual final gate.",
+    "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. 13:22 UTC repository health still in Check repository health. Other jobs green, base unchanged. Final preflight outstanding.",
     "next": "Supervise run 51058744273 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
