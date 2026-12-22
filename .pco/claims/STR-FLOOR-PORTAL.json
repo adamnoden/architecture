@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 110,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "bba6bf7a-a661-4895-94d9-749cad8159a7",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T15:41:36.784Z",
-  "heartbeatAt": "2026-12-22T17:23:22.863Z",
-  "expiresAt": "2026-12-22T19:23:22.863Z",
+  "heartbeatAt": "2026-12-22T17:34:11.323Z",
+  "expiresAt": "2026-12-22T17:34:11.323Z",
   "branch": "work/str-bearing-interfaces-20261222",
   "predecessor": {
     "leaseId": "79449f21-afc8-424f-99a6-2dabcb2c758c",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "PR #1838 head 4793827cbf324b96599d51b85d4c923d7198b833 on b4cae681. 17:23 UTC 94 minutes from PR opening. Health job 157794712853 still active. Main unchanged, no failures or reruns.",
     "next": "Supervise run 51100678606 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  }
+  },
+  "releasedAt": "2026-12-22T17:34:11.323Z",
+  "releaseReason": "completed"
 }
