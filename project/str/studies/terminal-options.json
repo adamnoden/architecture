@@ -1,0 +1,388 @@
+{
+  "scope": "Unadopted geometry in mm. No load, fire, moisture or discharge approval.",
+  "study": {
+    "axis": 2942.5,
+    "turn": {
+      "core": [
+        2747.5,
+        2650,
+        2887.5,
+        3247.5
+      ],
+      "base": [
+        2710.0,
+        2650,
+        2925.0,
+        3247.5
+      ],
+      "finished": [
+        2720.5,
+        2650,
+        2914.5,
+        3247.5
+      ],
+      "holes": []
+    },
+    "arm": [
+      2817.5,
+      2553,
+      4800,
+      2747
+    ],
+    "fire": [
+      2843.85,
+      3041.15
+    ],
+    "hard": 45.65000000000009,
+    "full": 72.65000000000009,
+    "postLimit": 23.0,
+    "plateLimit": 20.699999999999818,
+    "whole": [
+      {
+        "dx": 0,
+        "post": 23.0,
+        "parentCoverage": 20.699999999999818,
+        "door": 27.5,
+        "westTool": 5.700000000000003
+      },
+      {
+        "dx": 45.65000000000009,
+        "post": -22.65000000000009,
+        "parentCoverage": -24.950000000000273,
+        "door": -18.15000000000009,
+        "westTool": -39.95000000000009
+      },
+      {
+        "dx": 72.65000000000009,
+        "post": -49.65000000000009,
+        "parentCoverage": -51.95000000000027,
+        "door": -45.15000000000009,
+        "westTool": -21.64999999999991
+      }
+    ],
+    "local": [
+      {
+        "axis": 2988.15,
+        "flange": [
+          2914.5,
+          2580,
+          3061.8,
+          2720
+        ],
+        "pad": [
+          2863.15,
+          2578,
+          3163.15,
+          2722
+        ],
+        "head": [
+          2861.15,
+          2576,
+          3165.15,
+          2724
+        ],
+        "additionalMy": 0.04565000000000009,
+        "contact": [
+          0,
+          0.0,
+          31.5
+        ],
+        "minimumFireGaps": [
+          0.0,
+          -27.0
+        ],
+        "exposedFinish": [
+          -4,
+          -4
+        ],
+        "cloakGap": 137.8499999999999,
+        "fixedBeamOnMovedPad": 3.699999999999818,
+        "unchangedBeamOverReturn": [
+          70.65000000000009,
+          597.5
+        ],
+        "capToWebAxis": 45.65000000000009,
+        "capAcrossFlange": 28.0,
+        "webFaceGap": 42.05000000000009,
+        "plankWestOverhang": 20.65000000000009,
+        "straightWebOverlap": -38.45000000000009,
+        "connection": null
+      },
+      {
+        "axis": 3015.15,
+        "flange": [
+          2941.5,
+          2580,
+          3088.8,
+          2720
+        ],
+        "pad": [
+          2890.15,
+          2578,
+          3190.15,
+          2722
+        ],
+        "head": [
+          2888.15,
+          2576,
+          3192.15,
+          2724
+        ],
+        "additionalMy": 0.07265000000000009,
+        "contact": [
+          0,
+          0.0,
+          31.5
+        ],
+        "minimumFireGaps": [
+          27.0,
+          0.0
+        ],
+        "exposedFinish": [
+          -4,
+          -4
+        ],
+        "cloakGap": 110.84999999999991,
+        "fixedBeamOnMovedPad": -23.300000000000182,
+        "unchangedBeamOverReturn": [
+          70.65000000000009,
+          597.5
+        ],
+        "capToWebAxis": 72.65000000000009,
+        "capAcrossFlange": 1.0,
+        "webFaceGap": 69.0500000000001,
+        "plankWestOverhang": 47.65000000000009,
+        "straightWebOverlap": -65.45000000000009,
+        "connection": null
+      }
+    ],
+    "returnAfterY": 3249.5,
+    "capY": [
+      3120.2,
+      3374.8
+    ],
+    "plank": "south-west-gallery/P1",
+    "changedPlankRun": 524.5,
+    "soffit": 3200.4,
+    "ceiling": 3100,
+    "transition": [
+      3170,
+      3176
+    ],
+    "flange": [
+      2868.85,
+      2580,
+      3016.15,
+      2720
+    ],
+    "reserve": 70,
+    "package": 24.4,
+    "unknown": {
+      "pad": null,
+      "bedding": null,
+      "head": null
+    },
+    "moves": [
+      {
+        "west": 2720.5,
+        "east": 2914.5,
+        "body": 4.187853143415339,
+        "service": 60.5,
+        "frame": 470.5,
+        "jointLap": 70.0,
+        "fire": -72.65000000000009
+      },
+      {
+        "west": 2674.85,
+        "east": 2868.85,
+        "body": -41.16429438734701,
+        "service": 14.849999999999909,
+        "frame": 424.8499999999999,
+        "jointLap": 24.34999999999991,
+        "fire": -27.0
+      },
+      {
+        "west": 2647.85,
+        "east": 2841.85,
+        "body": -67.93315079486266,
+        "service": -12.150000000000091,
+        "frame": 397.8499999999999,
+        "jointLap": -2.650000000000091,
+        "fire": 0.0
+      }
+    ],
+    "maxMoveAtKnot": 4.211548999965487,
+    "fixedWestCore": 67.34999999999991,
+    "bareWestCore": 94.34999999999991,
+    "upperJointGap": 2.650000000000091,
+    "topOnlySlopeSpare": -42.25000000000009,
+    "trimKnot": [
+      2400,
+      2600,
+      300
+    ],
+    "serviceEast": 2660.0,
+    "protectedNorth": 2747,
+    "fireClosure": null,
+    "restrained": false
+  },
+  "court": {
+    "wRange": [
+      -155.16583356801965,
+      -30
+    ],
+    "limit": -63.333333333333336,
+    "rampZ": -21.81818181818182,
+    "rampRun": 275,
+    "rampDeficit": 41.515151515151516,
+    "coverDeficit": 63.333333333333336,
+    "liftLimitAtFixedTip": 26.992518656831862,
+    "ramp": [
+      6725,
+      5750,
+      7375,
+      6300
+    ],
+    "coverY": 6300,
+    "targets": [
+      {
+        "y": 6625,
+        "z": -65.0,
+        "fall": 1.6666666666666643,
+        "worst": -0.3333333333333357,
+        "lengthBudget": -33.33333333333357,
+        "chord": 1688.564479076828,
+        "crossingY": 6042.622950819672,
+        "crosses": true,
+        "southBound": 3884.586623609842,
+        "southMinW": 9.179199569431752,
+        "northOrthogonal": 3800,
+        "widthBudget": -3833.3333333333335,
+        "spareAt50": -3883.3333333333335
+      },
+      {
+        "y": 7398.5,
+        "z": -95.94,
+        "fall": 32.60666666666666,
+        "worst": 30.606666666666662,
+        "lengthBudget": 3060.666666666666,
+        "chord": 2138.0194690413837,
+        "crossingY": 6194.786885245901,
+        "crosses": true,
+        "southBound": 4578.514896063682,
+        "southMinW": -14.821517706029844,
+        "northOrthogonal": 3026.5,
+        "widthBudget": 34.16666666666606,
+        "spareAt50": -15.83333333333394
+      },
+      {
+        "y": 7393.5,
+        "z": -95.74,
+        "fall": 32.40666666666666,
+        "worst": 30.40666666666666,
+        "lengthBudget": 3040.666666666666,
+        "chord": 2134.518036934802,
+        "crossingY": 6193.803278688524,
+        "crosses": true,
+        "southBound": 4573.909928361615,
+        "southMinW": -14.667567383050509,
+        "northOrthogonal": 3031.5,
+        "widthBudget": 9.16666666666606,
+        "spareAt50": -40.83333333333394
+      }
+    ],
+    "strip": [
+      7550,
+      5750,
+      7650,
+      6135
+    ],
+    "bare": -53.33333333,
+    "edgeY": [
+      5865,
+      6135
+    ],
+    "panel": [
+      7655,
+      5870,
+      7745,
+      6130
+    ],
+    "moved": [
+      7555,
+      5870,
+      7645,
+      6130
+    ],
+    "feet": [
+      {
+        "state": "N",
+        "box": [
+          7425.0,
+          5975.0,
+          7675.0,
+          6225.0
+        ],
+        "strip": [
+          100,
+          160.0
+        ],
+        "panel": [
+          20.0,
+          155.0
+        ],
+        "liftedWest": [
+          90,
+          155.0
+        ],
+        "shiftStripSouth": 162.0,
+        "northRoom": 73.0,
+        "shiftWest": 127.0,
+        "westRoom": 48.0,
+        "needSouth": 477.0
+      },
+      {
+        "state": "E",
+        "box": [
+          7575.0,
+          6100.0,
+          7675.0,
+          6200.0
+        ],
+        "strip": [
+          75.0,
+          35.0
+        ],
+        "panel": [
+          20.0,
+          30.0
+        ],
+        "liftedWest": [
+          70.0,
+          30.0
+        ],
+        "shiftStripSouth": 37.0,
+        "northRoom": 98.0,
+        "shiftWest": 127.0,
+        "westRoom": 198.0,
+        "needSouth": 452.0
+      }
+    ],
+    "rampGap": 175,
+    "thresholdGap": 150.0,
+    "bodyGap": 200,
+    "turnGap": 165,
+    "grade": {
+      "startMax": -65.33333333333334,
+      "minimumFall": 5.85,
+      "endMax": -71.18333333333334
+    },
+    "length": 385,
+    "requiredDropPerLowerW": 1,
+    "actualW": null,
+    "independentReceiver": null,
+    "visibleOverflow": null,
+    "accepted": false
+  },
+  "accepted": false
+}

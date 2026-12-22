@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1080">
+<title>Local stair offset and separate court strip | dimensional holds</title>
+<rect width="1500" height="1080" fill="white"/><g font-family="DejaVu Sans" fill="#162e43">
+<text x="36" y="48" font-size="30" fill="#162e43">STR    /    Local changes at two constrained junctions</text>
+<text x="1060" y="46" font-size="21" fill="#aa3e22">UNADOPTED     /     mm     /     N ↑</text>
+<path d="M36 70 L1464 70" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="none"/>
+<path d="M742 94 L742 1028" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="none"/>
+<text x="36" y="115" font-size="24" fill="#162e43">01    Study    /    steel comparison only</text>
+<text x="770" y="115" font-size="24" fill="#162e43">02    Court    /    separate wet strip</text>
+<rect x="139.53" y="236.15" width="128.04" height="274.85" fill="#e1e9ef" stroke="#162e43" stroke-width="2" fill-opacity=".65"/>
+<rect x="157.35" y="236.15" width="92.4" height="274.85" fill="#e1e9ef" stroke="#162e43" stroke-width="2" fill-opacity=".65"/>
+<rect x="203.55" y="466.38" width="235.95" height="89.24" fill="#e1e9ef" stroke="#162e43" stroke-width="2" fill-opacity=".65"/>
+<rect x="60" y="177.592" width="226.05" height="117.116" fill="#f8d5bf" stroke="#aa3e22" stroke-width="2" fill-opacity=".65"/>
+<text x="73" y="206" font-size="17" fill="#aa3e22">Fixed cap</text>
+<path d="M220.941 543.2 L220.941 177.5" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M351.159 543.2 L351.159 177.5" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="233.679" y="477.88" width="198" height="66.24" fill="#c4e8df" stroke="#006f70" stroke-width="2" fill-opacity=".65"/>
+<rect x="267.57" y="235.23" width="97.218" height="307.97" fill="#c4e8df" stroke="#006f70" stroke-width="2" fill-opacity=".65"/>
+<path d="M316.179 543.2 L316.179 235.23" fill="none" stroke="#006f70" stroke-width="2" stroke-dasharray="none"/>
+<path d="M286.05 236.15 L316.179 236.15" fill="none" stroke="#aa3e22" stroke-width="2" stroke-dasharray="none"/>
+<text x="49" y="361" font-size="16" fill="#162e43">L return</text>
+<text x="49" y="390" font-size="16" fill="#162e43">140 core</text>
+<text x="49" y="417" font-size="16" fill="#162e43">+ 27 each</text>
+<text x="65" y="586" font-size="16" fill="#006f70">Pad  2863.15 – 3163.15</text>
+<text x="465" y="172" font-size="16" fill="#162e43">Fixed fire sides</text>
+<text x="465" y="199" font-size="19" fill="#006f70">2843.85 / 3041.15</text>
+<text x="465" y="240" font-size="16" fill="#162e43">Trial web axis</text>
+<text x="465" y="267" font-size="19" fill="#006f70">X 2988.15   (+45.65)</text>
+<text x="465" y="308" font-size="16" fill="#162e43">Cap to web face</text>
+<text x="465" y="335" font-size="19" fill="#aa3e22">42.05 gap</text>
+<text x="465" y="376" font-size="16" fill="#162e43">Earliest return</text>
+<text x="465" y="403" font-size="19" fill="#006f70">Y 3249.5</text>
+<text x="465" y="444" font-size="16" fill="#162e43">Finish margin</text>
+<text x="465" y="471" font-size="19" fill="#aa3e22">-27</text>
+<text x="465" y="512" font-size="16" fill="#162e43">Full relief</text>
+<text x="465" y="539" font-size="19" fill="#006f70">+72.65   →   X 3015.15</text>
+<rect x="810" y="181" width="69.75" height="374" fill="#e1e9ef" stroke="#162e43" stroke-width="2" fill-opacity=".65"/>
+<rect x="1042.5" y="293.2" width="93" height="261.8" fill="#c4e8df" stroke="#006f70" stroke-width="2" fill-opacity=".65"/>
+<rect x="1140.15" y="296.6" width="83.7" height="176.8" fill="#e1e9ef" stroke="#162e43" stroke-width="2" fill-opacity=".65"/>
+<rect x="926.25" y="232" width="232.5" height="170" fill="#f8d5bf" stroke="#aa3e22" stroke-width="2" fill-opacity=".65"/>
+<text x="934.25" y="255.0" font-size="16" fill="#aa3e22">N</text>
+<rect x="1065.75" y="249" width="93" height="68" fill="#f8d5bf" stroke="#aa3e22" stroke-width="2" fill-opacity=".65"/>
+<text x="1073.75" y="272.0" font-size="16" fill="#aa3e22">E</text>
+<path d="M800 181 L1250 181" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="none"/>
+<text x="905" y="166" font-size="16" fill="#162e43">Cover begins Y 6300</text>
+<text x="792" y="580" font-size="16" fill="#162e43">Ramp</text>
+<text x="1005" y="580" font-size="16" fill="#006f70">X 7550 – 7650</text>
+<text x="1250" y="225" font-size="18" fill="#aa3e22">N work foot</text>
+<text x="1250" y="253" font-size="16" fill="#162e43">Strip   100 × 160</text>
+<text x="1250" y="278" font-size="16" fill="#162e43">Panel   20 × 155</text>
+<text x="1250" y="303" font-size="16" fill="#162e43">Pulled   90 × 155</text>
+<text x="1250" y="358" font-size="18" fill="#aa3e22">E work foot</text>
+<text x="1250" y="386" font-size="16" fill="#162e43">Strip   75 × 35</text>
+<text x="1250" y="411" font-size="16" fill="#162e43">Panel   20 × 30</text>
+<text x="1250" y="436" font-size="16" fill="#162e43">Pulled   70 × 30</text>
+<text x="1250" y="530" font-size="16" fill="#aa3e22">Separate states</text>
+<path d="M36 611 L708 611" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="none"/>
+<path d="M770 611 L1464 611" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="none"/>
+<text x="36" y="655" font-size="22" fill="#162e43">03    Upper return    /    X–Z setback trial</text>
+<text x="770" y="655" font-size="22" fill="#162e43">04    Bare edge    /    limiting Y–Z grade</text>
+<rect x="124.625" y="803" width="161" height="140" fill="#e1e9ef" stroke="#162e43" stroke-width="2" fill-opacity=".65"/>
+<rect x="124.625" y="742.2" width="77.4525" height="60.8" fill="#c4e8df" stroke="#006f70" stroke-width="2" fill-opacity=".65"/>
+<path d="M285.625 803 L202.077 742.2" fill="none" stroke="#aa3e22" stroke-width="2" stroke-dasharray="none"/>
+<path d="M235.427 742.2 L235.427 688.2" fill="none" stroke="#aa3e22" stroke-width="2" stroke-dasharray="none"/>
+<path d="M264.177 742.2 L433.573 742.2" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="none"/>
+<text x="301" y="721" font-size="16" fill="#162e43">UB underside 3200.4</text>
+<text x="141" y="885" font-size="16" fill="#162e43">70 held</text>
+<text x="320" y="795" font-size="18" fill="#006f70">Core left 67.35 with finish</text>
+<text x="320" y="836" font-size="18" fill="#aa3e22">1:1 trial short by 42.25</text>
+<text x="320" y="877" font-size="18" fill="#162e43">Pad + beds + head ≤ 24.4</text>
+<text x="320" y="914" font-size="17" fill="#162e43">Depths and restraint unknown</text>
+<text x="72" y="971" font-size="17" fill="#162e43">Ceiling 3100   /   fixed west core face</text>
+<path d="M1002.2 765 L1347.8 765" fill="none" stroke="#162e43" stroke-width="2" stroke-dasharray="none"/>
+<text x="952" y="733" font-size="17" fill="#162e43">Fixed edge Z -53.333 at W -30</text>
+<path d="M855 925.65 L1347.8 873" fill="none" stroke="#006f70" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1347.8 765 L1347.8 873" fill="none" stroke="#aa3e22" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="800" y="846" font-size="17" fill="#006f70">← South    /    385 run    /    5.85 fall</text>
+<text x="1175" y="858" font-size="17" fill="#162e43">Start ≤ -65.333</text>
+<text x="800" y="964" font-size="18" fill="#aa3e22">Y 5750   end ≤ -71.183</text>
+<text x="1240" y="964" font-size="17" fill="#162e43">Y 6135</text>
+<text x="36" y="1030" font-size="18" fill="#aa3e22">HOLD    /    joint, plank and fire closure</text>
+<text x="770" y="1030" font-size="18" fill="#aa3e22">HOLD    /    temporary supports, invert and visible overflow</text>
+</g></svg>
