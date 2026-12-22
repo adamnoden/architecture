@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T19:00:33.737Z",
-  "heartbeatAt": "2026-12-22T19:20:00.544Z",
-  "expiresAt": "2026-12-22T21:20:00.544Z",
+  "heartbeatAt": "2026-12-22T19:30:26.636Z",
+  "expiresAt": "2026-12-22T21:30:26.636Z",
   "branch": "work/str-offset-20261222",
   "predecessor": {
     "leaseId": "b972afd5-e6a1-4f5a-99f0-b6fa27bc606f",
@@ -34,7 +34,7 @@
   },
   "pr": 1840,
   "checkpoint": {
-    "evidence": "PR #1840 head c3d2f73ab9bddfbe7bd3cdf4e61641d57943b955 on dec82d22. 19:19 UTC early declaration passed, four validation jobs running including lower masonry admission. Editor 3 and wind 1 green. Main unchanged.",
+    "evidence": "PR #1840 head c3d2f73ab9bddfbe7bd3cdf4e61641d57943b955 on dec82d22. 19:30 UTC wind 14 green, editor 4 green. Native adapters and declaration passed. Two saved editor jobs and full health still running on same base.",
     "next": "Supervise run 51144843465 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
