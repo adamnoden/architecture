@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T11:19:29.966Z",
-  "heartbeatAt": "2026-12-22T11:58:37.689Z",
-  "expiresAt": "2026-12-22T13:58:37.689Z",
+  "heartbeatAt": "2026-12-22T12:10:06.904Z",
+  "expiresAt": "2026-12-22T14:10:06.904Z",
   "branch": "work/str-study-stair-cut-20261222",
   "predecessor": {
     "leaseId": "0b702613-f01c-43e9-9f9d-dd08f9f53b9b",
@@ -34,7 +34,7 @@
   },
   "pr": 1835,
   "checkpoint": {
-    "evidence": "PR #1835 head 27941ca9e12e1a7062ea6bfc576d82e96762dc84 on 0ebdd6ef. All 14 wind and five editor jobs green. Health continues after 23 successful jobs. Main still 0ebdd6ef.",
+    "evidence": "PR #1835 head 27941ca9e12e1a7062ea6bfc576d82e96762dc84 on 0ebdd6ef. Read back open PR at intended head and base, no failed checks. Supervised health pending and no integration yet.",
     "next": "Supervise run 51045118677 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
