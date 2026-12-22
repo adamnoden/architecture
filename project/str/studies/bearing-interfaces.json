@@ -1,0 +1,351 @@
+{
+  "scope": "Unadopted geometry in mm. Downward unit action only. No resistance or assembly approval.",
+  "sources": {
+    "south": "70c9595245fc2ff990cb9fbfb708828cb9bdf3c7575ec6ce1cef041e97516e90",
+    "east": "ef6647e55ffad42fb21de2e140424c1b698090fea163b9581d77cac8b92d337d"
+  },
+  "study": {
+    "fixedWestPadMin": 198.6500000000001,
+    "fixedWestHostMin": 202.6500000000001,
+    "axis": [
+      2942.5,
+      2650
+    ],
+    "trial": {
+      "error": 1,
+      "relative": 2,
+      "x": {
+        "contact": [
+          2868.85,
+          3016.15
+        ],
+        "minimumPad": 151.30000000000018,
+        "minimumHost": 155.30000000000018,
+        "pad": [
+          2819.5,
+          3119.5
+        ],
+        "host": [
+          2817.5,
+          3121.5
+        ],
+        "flangeToPad": [
+          47.34999999999991,
+          101.34999999999991
+        ],
+        "padToHost": [
+          0,
+          0
+        ]
+      },
+      "y": {
+        "contact": [
+          2580,
+          2720
+        ],
+        "minimumPad": 144,
+        "minimumHost": 148,
+        "pad": [
+          2578,
+          2722
+        ],
+        "host": [
+          2576,
+          2724
+        ],
+        "flangeToPad": [
+          0,
+          0
+        ],
+        "padToHost": [
+          0,
+          0
+        ]
+      }
+    },
+    "starter": {
+      "x": [
+        0,
+        1678.5
+      ],
+      "y": [
+        33.5,
+        33.5
+      ]
+    },
+    "starterY": [
+      2542.5,
+      2757.5
+    ],
+    "faces": [
+      2553,
+      2747
+    ],
+    "spaces": [
+      23,
+      23
+    ],
+    "layers": [
+      [
+        "lime scratch",
+        10
+      ],
+      [
+        "lime float",
+        10
+      ],
+      [
+        "fine lime finish",
+        4
+      ],
+      [
+        "pure-silicate/preparation territory",
+        1
+      ],
+      [
+        "application/plane allowance",
+        2
+      ]
+    ],
+    "southStudyX": [
+      2817.5,
+      3121.5
+    ],
+    "northProtectedX": [
+      2914.5,
+      3121.5
+    ],
+    "eastClear": 181.5,
+    "margins": [
+      {
+        "named": -4,
+        "bare": -1,
+        "lowerTarget": 0,
+        "extraOne": -1,
+        "thickerFloat": -1,
+        "thickerSkim": -1,
+        "shiftedFixedFace": -1
+      },
+      {
+        "named": -4,
+        "bare": -1,
+        "lowerTarget": 0,
+        "extraOne": -1,
+        "thickerFloat": -1,
+        "thickerSkim": -1,
+        "shiftedFixedFace": -1
+      }
+    ],
+    "firstLoss": {
+      "pad143": [
+        -0.5,
+        -0.5
+      ],
+      "host147": [
+        -0.5,
+        -0.5
+      ],
+      "originalX": [
+        -2,
+        2
+      ],
+      "independentStarterX": [
+        -2,
+        1676.5
+      ]
+    }
+  },
+  "court": {
+    "highestCrown": 6515,
+    "rawAboveCrown": 107.4057602656867,
+    "station": 5900,
+    "deltaY": 72.64548416188518,
+    "weather": [
+      7750,
+      7852.5
+    ],
+    "drain": [
+      7852.5,
+      7902.5
+    ],
+    "glass": [
+      7902.5,
+      8012.5
+    ],
+    "core": [
+      8012.5,
+      8152.5
+    ],
+    "finish": [
+      8152.5,
+      8179.5
+    ],
+    "dpc": [
+      7975,
+      8190
+    ],
+    "z": [
+      -180,
+      -30
+    ],
+    "drop": 0,
+    "beamX": [
+      7650,
+      8250
+    ],
+    "beamY": [
+      3950,
+      8050
+    ],
+    "beamZ": [
+      -630,
+      -180
+    ],
+    "head": [
+      7950,
+      6100
+    ],
+    "capX": [
+      7650,
+      8250
+    ],
+    "capY": [
+      5775,
+      6425
+    ],
+    "capZ": [
+      -750,
+      -180
+    ],
+    "margins": [
+      362.5,
+      97.5
+    ],
+    "eccentricity": 132.5,
+    "clearY": [
+      5865,
+      6135
+    ],
+    "cases": [
+      {
+        "strip": [
+          5847.645484161885,
+          6097.645484161885
+        ],
+        "y": 5972.645484161885,
+        "overlap": 232.64548416188518,
+        "ends": [
+          222.64548416188518,
+          242.64548416188518
+        ],
+        "worst": 222.64548416188518,
+        "aboutHead": [
+          0,
+          0,
+          -1,
+          0.12735451583811483,
+          0.1325,
+          0
+        ],
+        "edgeMy": [
+          0.0625,
+          0.2025
+        ]
+      },
+      {
+        "strip": [
+          6000,
+          6250
+        ],
+        "y": 6125,
+        "overlap": 135,
+        "ends": [
+          145,
+          125
+        ],
+        "worst": 125,
+        "aboutHead": [
+          0,
+          0,
+          -1,
+          -0.025,
+          0.1325,
+          0
+        ],
+        "edgeMy": [
+          0.0625,
+          0.2025
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "westShift": 0,
+        "moved": [
+          7975,
+          8190
+        ],
+        "margins": [
+          37.5,
+          37.5
+        ],
+        "uncovered": 0,
+        "glassLeft": 72.5,
+        "drainLost": 0
+      },
+      {
+        "westShift": 37.5,
+        "moved": [
+          7937.5,
+          8152.5
+        ],
+        "margins": [
+          75,
+          0
+        ],
+        "uncovered": 0,
+        "glassLeft": 35,
+        "drainLost": 0
+      },
+      {
+        "westShift": 38.5,
+        "moved": [
+          7936.5,
+          8151.5
+        ],
+        "margins": [
+          76,
+          -1
+        ],
+        "uncovered": 1,
+        "glassLeft": 34,
+        "drainLost": 0
+      },
+      {
+        "westShift": 132.5,
+        "moved": [
+          7842.5,
+          8057.5
+        ],
+        "margins": [
+          170,
+          -95
+        ],
+        "uncovered": 95,
+        "glassLeft": 0,
+        "drainLost": 50
+      }
+    ],
+    "recenteredWeatherOverlap": 10,
+    "passageStart": [
+      9300,
+      6100
+    ],
+    "transverseSearchY": [
+      5837.645484161885,
+      6260
+    ]
+  },
+  "adopted": false,
+  "physicalAcceptance": false
+}

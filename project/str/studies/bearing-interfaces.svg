@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="204mm" viewBox="0 0 297 204" role="img" aria-labelledby="title desc" data-view-id="STR-BEARING-INTERFACES" data-source-id="e35305df1ecee48f2e75652ada73f3b33ea20e4f90f3d1955b9e719a1638756c" data-scale-denominator="5">
+<title id="title">Bearing interfaces</title>
+<desc id="desc">Unadopted geometry in mm. Downward unit action only. No resistance or assembly approval.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="12" y="10" class="text-marker" text-anchor="start" data-entity="title">STR    /    BEARING INTERFACES     •     Study stair and east court</text>
+<text x="215" y="10" class="text-note" text-anchor="start" data-entity="status">UNADOPTED    /    geometry only    /    mm</text>
+<line x1="12" y1="15" x2="285" y2="15" class="line-profile" data-entity="rule"/>
+<line x1="142" y1="21" x2="142" y2="186" class="line-profile" data-entity="divider"/>
+<text x="12" y="24" class="text-marker" text-anchor="start" data-entity="a">01    Study    /    Y section at X2942.5</text>
+<text x="12" y="31" class="text-note" text-anchor="start" data-entity="south">South   •   Study</text>
+<text x="89" y="31" class="text-note" text-anchor="start" data-entity="north-face">North   •   protected route</text>
+<rect x="38" y="41" width="70" height="10" class="line-secondary" data-entity="stack-0"/>
+<text x="49" y="47" class="text-note" text-anchor="start" data-entity="size-0">Flange    2580 – 2720</text>
+<rect x="37" y="56" width="72" height="10" class="line-secondary fill-faint" data-entity="stack-1"/>
+<text x="49" y="62" class="text-note" text-anchor="start" data-entity="size-1">Pad    2578 – 2722</text>
+<rect x="36" y="71" width="74" height="10" class="line-secondary" data-entity="stack-2"/>
+<text x="49" y="77" class="text-note" text-anchor="start" data-entity="size-2">Host    2576 – 2724</text>
+<rect x="19.25" y="86" width="107.5" height="10" class="line-secondary fill-faint" data-entity="stack-3"/>
+<text x="49" y="92" class="text-note" text-anchor="start" data-entity="size-3">Mineral base    2542.5 – 2757.5</text>
+<line x1="24.5" y1="37" x2="24.5" y2="84" class="line-secondary dash-datum" data-entity="face-0"/>
+<text x="20.5" y="36" class="text-note" text-anchor="start" data-entity="face-text-0">2553</text>
+<text x="27.5" y="77" class="text-note" text-anchor="start" data-entity="lining-0">23</text>
+<line x1="121.5" y1="37" x2="121.5" y2="84" class="line-secondary dash-datum" data-entity="face-1"/>
+<text x="117.5" y="36" class="text-note" text-anchor="start" data-entity="face-text-1">2747</text>
+<text x="113.5" y="77" class="text-note" text-anchor="start" data-entity="lining-1">23</text>
+<text x="12" y="103" class="text-note" text-anchor="start" data-entity="scale">Widths 1:2    /    Z schematic    /    pad and bed depths held</text>
+<text x="12" y="114" class="text-marker" text-anchor="start" data-entity="plan">Plan    /    retained length, ±1 per body</text>
+<text x="12" y="122" class="text-note" text-anchor="start" data-entity="pad">Pad X2819.5 – 3119.5     •     host X2817.5 – 3121.5</text>
+<text x="12" y="130" class="text-note" text-anchor="start" data-entity="north">Exposed north from X2914.5    /    cloak clear 181.5</text>
+<text x="12" y="138" class="text-note" text-anchor="start" data-entity="setting">Worst Y margins   0 flange to pad   /   0 pad to host</text>
+<text x="12" y="150" class="text-marker" text-anchor="start" data-entity="coat">Lining per face    /    available 23</text>
+<text x="12" y="158" class="text-note" text-anchor="start" data-entity="named">Named 27   /   bare 24    •    deficits 4 and 1</text>
+<text x="12" y="166" class="text-note" text-anchor="start" data-entity="trial">Trial 10 + 8 + 2 + 1 + 2    /    spare 0</text>
+<text x="12" y="174" class="text-note" text-anchor="start" data-entity="hold">A 1 mm extra coat fails. Resolve the mixed substrate,</text>
+<text x="12" y="181" class="text-note" text-anchor="start" data-entity="hold2">setting and return before any lining or bearing choice.</text>
+<text x="151" y="24" class="text-marker" text-anchor="start" data-entity="b">02    Court east    /    X–Z at MAT Y5900</text>
+<text x="151" y="31" class="text-note" text-anchor="start" data-entity="detail">1:5    /    occupied finish at X8179.5    /    drain 50</text>
+<rect x="157" y="90" width="120" height="24" class="line-secondary fill-faint" data-entity="grid"/>
+<rect x="222" y="60" width="43" height="30" class="line-secondary" data-entity="header"/>
+<rect x="229.5" y="41" width="28" height="19" class="line-secondary fill-faint" data-entity="wall"/>
+<rect x="257.5" y="41" width="5.4" height="13" class="line-secondary" data-entity="finish"/>
+<rect x="177" y="41" width="20.5" height="49" class="line-secondary fill-faint" data-entity="leaf"/>
+<rect x="207.5" y="60" width="14.5" height="30" class="line-secondary" data-entity="insulation"/>
+<rect x="207.5" y="41" width="22" height="19" class="line-secondary" data-entity="upper-glass"/>
+<line x1="217" y1="38" x2="217" y2="96" class="line-secondary dash-datum" data-entity="datum"/>
+<line x1="243.5" y1="38" x2="243.5" y2="96" class="line-secondary dash-datum" data-entity="core-axis"/>
+<line x1="217" y1="37" x2="243.5" y2="37" class="line-profile" data-entity="lever"/>
+<text x="224" y="36" class="text-note" text-anchor="start" data-entity="moment">132.5</text>
+<text x="179" y="52" class="text-note" text-anchor="start" data-entity="brick">Brick</text>
+<text x="209.5" y="52" class="text-note" text-anchor="start" data-entity="glass">Glass</text>
+<text x="208.5" y="78" class="text-note" text-anchor="start" data-entity="glass2">72.5</text>
+<text x="225" y="73" class="text-note" text-anchor="start" data-entity="dpc">Header 215</text>
+<text x="153" y="88" class="text-note" text-anchor="start" data-entity="base">Z-180</text>
+<text x="267" y="59" class="text-note" text-anchor="start" data-entity="top">Z-30</text>
+<text x="161" y="100" class="text-note" text-anchor="start" data-entity="beam">court-E    X7650 – 8250</text>
+<text x="161" y="108" class="text-note" text-anchor="start" data-entity="truncated">To Z-630</text>
+<text x="231" y="103" class="text-note" text-anchor="start" data-entity="cap">Shared footprint</text>
+<text x="231" y="110" class="text-note" text-anchor="start" data-entity="head">P36  X7950</text>
+<text x="151" y="121" class="text-note" text-anchor="start" data-entity="limit">Core X8012.5 – 8152.5     •     header X7975 – 8190</text>
+<text x="151" y="129" class="text-note" text-anchor="start" data-entity="shift">West shift limit 37.5    /    recenter loses 95 core</text>
+<text x="151" y="140" class="text-marker" text-anchor="start" data-entity="ref">Separate unit actions about P36    /    kNm per kN</text>
+<text x="151" y="148" class="text-note" text-anchor="start" data-entity="column-0">Y centre</text>
+<text x="180" y="148" class="text-note" text-anchor="start" data-entity="column-1">Mx</text>
+<text x="211" y="148" class="text-note" text-anchor="start" data-entity="column-2">My</text>
+<text x="237" y="148" class="text-note" text-anchor="start" data-entity="column-3">Overlap / worst</text>
+<text x="151" y="156" class="text-note" text-anchor="start" data-entity="v00">5972.645</text>
+<text x="180" y="156" class="text-note" text-anchor="start" data-entity="v01">0.127355</text>
+<text x="211" y="156" class="text-note" text-anchor="start" data-entity="v02">0.1325</text>
+<text x="237" y="156" class="text-note" text-anchor="start" data-entity="v03">232.645   /   222.645</text>
+<text x="151" y="164" class="text-note" text-anchor="start" data-entity="v10">6125</text>
+<text x="180" y="164" class="text-note" text-anchor="start" data-entity="v11">-0.025000</text>
+<text x="211" y="164" class="text-note" text-anchor="start" data-entity="v12">0.1325</text>
+<text x="237" y="164" class="text-note" text-anchor="start" data-entity="v13">135   /   125</text>
+<text x="151" y="174" class="text-note" text-anchor="start" data-entity="window">Y5865 – 6135    /    ±10 along wall    /    projection only</text>
+<text x="151" y="181" class="text-note" text-anchor="start" data-entity="wet">Cavity drop 0    /    no demonstrated tray or finite joint</text>
+<line x1="12" y1="189" x2="285" y2="189" class="line-profile" data-entity="bottom"/>
+<text x="12" y="197" class="text-marker" text-anchor="start" data-entity="scope">No adopted floor level, member, pressure or pile load. Existing roof retained without loft. Resolve contacts and drainage before use.</text>
+</svg>
