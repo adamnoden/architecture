@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T21:54:04.631Z",
-  "heartbeatAt": "2026-12-22T21:54:04.631Z",
-  "expiresAt": "2026-12-22T23:54:04.631Z",
+  "heartbeatAt": "2026-12-22T22:00:24.271Z",
+  "expiresAt": "2026-12-23T00:00:24.271Z",
   "branch": "work/str-seats-20261222",
   "predecessor": {
     "leaseId": "80a06742-a945-448d-a0e0-38fa95a06466",
@@ -31,5 +31,10 @@
       "evidence": "PR #1841 head 9a3ab27e506540746c74db38e93de0e4f4063962 on 2ee2b93c. 21:38 UTC full repository health active at 56 minutes. Wind and editor passed. No source drift, await dependent gates.",
       "next": "Supervise run 51165002316 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1842,
+  "checkpoint": {
+    "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 22:00 UTC native 9/9 passed. Validation 51180819813, browser editor 51180819828 and wind 51180819912 verified for exact revisions.",
+    "next": "Supervise run 51180819813 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
