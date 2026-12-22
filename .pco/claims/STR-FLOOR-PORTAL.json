@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T23:35:36.589Z",
-  "heartbeatAt": "2026-12-22T23:35:36.589Z",
-  "expiresAt": "2026-12-23T01:35:36.589Z",
+  "heartbeatAt": "2026-12-22T23:40:05.543Z",
+  "expiresAt": "2026-12-23T01:40:05.543Z",
   "branch": "work/str-limits-20261222",
   "predecessor": {
     "leaseId": "5ab02d19-0382-4467-94c2-74bafa754c80",
@@ -31,5 +31,10 @@
       "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 23:27 UTC resumed monitoring after interruption. Lease and exact head and base verified live. Original full health active, all other completed checks green.",
       "next": "Supervise run 51180819813 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1843,
+  "checkpoint": {
+    "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23:40 UTC validation 51199872152, editor 51199872151 and wind 51199872268 verified for exact head and base. Local 11/11 passed.",
+    "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
