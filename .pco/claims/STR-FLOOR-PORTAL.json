@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T21:54:04.631Z",
-  "heartbeatAt": "2026-12-22T22:00:24.271Z",
-  "expiresAt": "2026-12-23T00:00:24.271Z",
+  "heartbeatAt": "2026-12-22T22:11:21.730Z",
+  "expiresAt": "2026-12-23T00:11:21.730Z",
   "branch": "work/str-seats-20261222",
   "predecessor": {
     "leaseId": "80a06742-a945-448d-a0e0-38fa95a06466",
@@ -34,7 +34,7 @@
   },
   "pr": 1842,
   "checkpoint": {
-    "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 22:00 UTC native 9/9 passed. Validation 51180819813, browser editor 51180819828 and wind 51180819912 verified for exact revisions.",
+    "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 22:11 UTC early publication passed. Four primary validation jobs in progress, three editor and one wind passed. Main unchanged.",
     "next": "Supervise run 51180819813 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
