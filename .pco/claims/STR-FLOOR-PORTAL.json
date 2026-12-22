@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T20:35:54.076Z",
-  "heartbeatAt": "2026-12-22T21:05:29.088Z",
-  "expiresAt": "2026-12-22T23:05:29.088Z",
+  "heartbeatAt": "2026-12-22T21:16:40.006Z",
+  "expiresAt": "2026-12-22T23:16:40.006Z",
   "branch": "work/str-diagonal-20261222",
   "predecessor": {
     "leaseId": "75389c45-2592-4610-a888-584773298f44",
@@ -34,7 +34,7 @@
   },
   "pr": 1841,
   "checkpoint": {
-    "evidence": "PR #1841 head 9a3ab27e506540746c74db38e93de0e4f4063962 on 2ee2b93c. 21:05 UTC native evidence passed. Editor 4 and wind 13 green. Health plus two saved editor jobs running, no failures or main change.",
+    "evidence": "PR #1841 head 9a3ab27e506540746c74db38e93de0e4f4063962 on 2ee2b93c. 21:16 UTC 23 jobs passed including all browser editor and wind checks. Health job 158019863407 remains active, dependent gates pending.",
     "next": "Supervise run 51165002316 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
