@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T12:28:12.597Z",
-  "heartbeatAt": "2026-12-22T12:35:05.350Z",
-  "expiresAt": "2026-12-22T14:35:05.350Z",
+  "heartbeatAt": "2026-12-22T12:46:36.204Z",
+  "expiresAt": "2026-12-22T14:46:36.204Z",
   "branch": "work/str-east-heel-20261222",
   "predecessor": {
     "leaseId": "5af03853-d4b4-4966-8bfb-157d19bf4864",
@@ -34,7 +34,7 @@
   },
   "pr": 1836,
   "checkpoint": {
-    "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. Validation 51058744273, editor 51058744286 and wind 51058744282 started for verified head and base. Three local tests, types and coverage passed.",
+    "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. 12:46 UTC early publication passed, four validation jobs active, no failures. Main unchanged. Final preflight pending.",
     "next": "Supervise run 51058744273 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
