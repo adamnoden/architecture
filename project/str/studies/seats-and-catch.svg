@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1060">
+<title>West and east seat limits and direct pickup</title>
+<rect width="1480" height="1060" fill="white"/><g fill="#193347" font-family="DejaVu Sans">
+<text x="38" y="50" font-size="32" fill="#193347">STR    /    Seats and direct pickup</text>
+<text x="866" y="48" font-size="19" fill="#a13822">HISTORICAL RC200    /    UNADOPTED    /    mm    /    N ↑</text>
+<path d="M38 78H1442 M38 520H1442 M760 100V1008" stroke="#91a8b5"/>
+<text x="38" y="123" font-size="23" fill="#193347">01    W    /    conditional section X–Z</text>
+<polygon points="100.15,480 287.75,480 287.75,390.9 100.15,390.9" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="193.95,390.9 375.52,390.9 375.52,228.9 193.95,228.9" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="122.58,390.9 193.95,390.9 193.95,228.9 122.58,228.9" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polygon points="100.15,228.9 287.75,228.9 287.75,164.1 100.15,164.1" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="287.75,228.9 375.52,228.9 375.52,180.3 287.75,180.3" stroke="#193347" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polygon points="287.75,180.3 375.52,180.3 375.52,164.1 287.75,164.1" stroke="#193347" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polyline points="104.17,390.9 283.73,390.9" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="130" y="285" font-size="16" fill="#006960">Reach</text>
+<text x="230" y="294" font-size="17" fill="#193347">RC200</text>
+<text x="117" y="446" font-size="17" fill="#193347">Core 140</text>
+<text x="410" y="180" font-size="18" fill="#193347">FFL 3450    /    60 + 20</text>
+<text x="410" y="227" font-size="18" fill="#193347">Upper course at 3370</text>
+<text x="410" y="274" font-size="18" fill="#193347">Reach 53.261 west</text>
+<text x="410" y="321" font-size="18" fill="#193347">Min X 279.239</text>
+<text x="410" y="368" font-size="18" fill="#a13822">Bed to 3170 unknown</text>
+<text x="410" y="415" font-size="18" fill="#a13822">134 trial leaves 1–5 shoulders</text>
+<text x="410" y="462" font-size="18" fill="#a13822">Return gap 233.047</text>
+<text x="795" y="123" font-size="23" fill="#193347">02    E    /    widened footprint X–Y</text>
+<polygon points="862.5,456.291 1037.5,456.291 1037.5,221.709 862.5,221.709" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polyline points="862.5,198.426 1037.5,198.426" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="862.5,339 1037.5,339" stroke="#193347" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="950,456.291 950,221.709" stroke="#006960" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="990.625,456.291 990.625,221.709" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="990.625,339 996.845,339" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="796" y="174" font-size="16" fill="#a13822">Ring begins Y 4460.294</text>
+<text x="822" y="493" font-size="16" fill="#193347">Axis in green    /    P32 in red</text>
+<text x="1113" y="177" font-size="18" fill="#193347">Y 4225.872 – 4439.128</text>
+<text x="1113" y="225" font-size="18" fill="#193347">Extension 6.628 each</text>
+<text x="1113" y="273" font-size="18" fill="#193347">X spare 0.114</text>
+<text x="1113" y="321" font-size="18" fill="#a13822">Extreme X 3954.976</text>
+<text x="1113" y="369" font-size="18" fill="#a13822">P45 share -0.494%</text>
+<text x="1113" y="417" font-size="18" fill="#193347">Head to Z 3070 less bed</text>
+<text x="1113" y="465" font-size="18" fill="#193347">Finished underside 3055</text>
+<text x="38" y="569" font-size="23" fill="#193347">03    Direct catch    /    X–Y</text>
+<polygon points="69.8,964 314.2,964 314.2,657.64 69.8,657.64" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="223.2,964 310.3,964 310.3,657.64 223.2,657.64" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polygon points="77.6,798.4 215.4,798.4 215.4,664.54 77.6,664.54" stroke="#193347" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polygon points="77.6,798.4 101,798.4 101,664.54 77.6,664.54" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="197.2,798.4 215.4,798.4 215.4,664.54 197.2,664.54" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="231,770.8 257,770.8 257,743.2 231,743.2" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polygon points="231,703.18 257,703.18 257,675.58 231,675.58" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polyline points="62,653.5 127,653.5" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="55" y="630" font-size="16" fill="#a13822">North foot begins at 5975</text>
+<text x="61" y="994" font-size="16" fill="#193347">X 7653 – 7747   /   Y 5750 – 5972</text>
+<text x="366" y="627" font-size="18" fill="#193347">Beam shoulder 100</text>
+<text x="366" y="675" font-size="18" fill="#193347">3 each side, 1 adverse</text>
+<text x="366" y="723" font-size="18" fill="#193347">P36 overlap 197 along Y</text>
+<text x="366" y="771" font-size="18" fill="#193347">Panel lifts 30 then west 100</text>
+<text x="366" y="819" font-size="18" fill="#193347">Pickup and drop stay fixed</text>
+<text x="366" y="867" font-size="18" fill="#193347">Channel 33.5    /    31.5 adverse</text>
+<text x="366" y="915" font-size="18" fill="#a13822">Best terminal -69.573</text>
+<text x="366" y="963" font-size="18" fill="#a13822">Independent site level missing</text>
+<text x="795" y="569" font-size="23" fill="#193347">04    Pickup    /    X–Z at Y5900</text>
+<polygon points="838,931.2 914,931.2 914,842.28 838,842.28" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polyline points="1012.8,819.48 876,842.28" stroke="#006960" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="929.2,781.48 1104,764" stroke="#193347" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="929.2,792.937 1104,775.457" stroke="#193347" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="929.2,833.413 929.2,792.937" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="805" y="683" font-size="17" fill="#193347">Tip X 7727   /   skin 276.193</text>
+<text x="807" y="969" font-size="16" fill="#193347">Drop clear 7 × 17</text>
+<text x="1160" y="628" font-size="17" fill="#193347">Gap 5.326</text>
+<text x="1160" y="676" font-size="17" fill="#193347">Worst 2.993</text>
+<text x="1160" y="724" font-size="17" fill="#193347">Pickup 1 in 6</text>
+<text x="1160" y="772" font-size="17" fill="#193347">Clear area 140 → 119</text>
+<text x="1160" y="820" font-size="17" fill="#a13822">No capacity credit</text>
+<text x="1160" y="868" font-size="17" fill="#a13822">Both blocked</text>
+<text x="1160" y="916" font-size="17" fill="#a13822">Eye limit 258.321</text>
+<text x="1160" y="964" font-size="17" fill="#a13822">No visible alarm proved</text>
+<text x="38" y="1032" font-size="18" fill="#a13822">HOLD    /    continuity, bedding, centroid and moment path</text>
+<text x="795" y="1032" font-size="18" fill="#a13822">HOLD    /    support, blockage warning and discharge</text>
+</g></svg>

@@ -1,0 +1,458 @@
+{
+  "scope": "Conditional section envelopes in mm. No installation, load or water admission.",
+  "west": {
+    "core": [
+      262.5,
+      402.5
+    ],
+    "span": [
+      2744.9965018601306,
+      2944.45349813987
+    ],
+    "reach": 53.261049492134646,
+    "minX": 279.23895050786535,
+    "layerGap": 16.738950507865354,
+    "returnGaps": [
+      233.04650186012987,
+      233.04650186012987
+    ],
+    "trials": [
+      {
+        "width": 134,
+        "body": [
+          265.5,
+          399.5
+        ],
+        "area": 26727.2375014851,
+        "sideGaps": [
+          1.0,
+          5.0
+        ],
+        "allContain": true,
+        "tongueMargins": [
+          13.738950507865354,
+          11.738950507865354
+        ],
+        "maxUpperShoulder": 5.0
+      },
+      {
+        "width": 136,
+        "body": [
+          264.5,
+          400.5
+        ],
+        "area": 27126.151494044578,
+        "sideGaps": [
+          0.0,
+          4.0
+        ],
+        "allContain": false,
+        "tongueMargins": [
+          14.738950507865354,
+          12.738950507865354
+        ],
+        "maxUpperShoulder": 4.0
+      },
+      {
+        "width": 140,
+        "body": [
+          262.5,
+          402.5
+        ],
+        "area": 27923.979479163536,
+        "sideGaps": [
+          -2.0,
+          2.0
+        ],
+        "allContain": false,
+        "tongueMargins": [
+          16.738950507865354,
+          14.738950507865354
+        ],
+        "maxUpperShoulder": 2.0
+      }
+    ],
+    "common": 136,
+    "oneDirectionOverlap": 138,
+    "fullHostRequired": 144,
+    "settingY": 0,
+    "floor": [
+      3170,
+      3370,
+      60,
+      20,
+      3450
+    ],
+    "bed": null,
+    "continuousHead": null,
+    "upperFullyCarried": false
+  },
+  "east": {
+    "x": 3917.5,
+    "y": 4332.5,
+    "core": [
+      3847.5,
+      3987.5
+    ],
+    "patchX": [
+      3847.613745267173,
+      3987.386254732827
+    ],
+    "patchY": [
+      4225.872041685243,
+      4439.127958314757
+    ],
+    "extension": 6.627958314757052,
+    "archStart": 4460.294117647059,
+    "archPlan": 21.16615933230173,
+    "radialFinishedBare": [
+      267.52754990821984,
+      278.60853538900244
+    ],
+    "xSpare": 0.11374526717281697,
+    "Lmax": 32.123151250133105,
+    "plusOne": -0.8098772461989794,
+    "Z": [
+      3055,
+      3070,
+      3370
+    ],
+    "capMargins": [
+      [
+        197.61374526717282,
+        262.6137452671728
+      ],
+      [
+        193.37204168524295,
+        193.37204168524295
+      ]
+    ],
+    "gridZ": [
+      -630,
+      -180
+    ],
+    "span": 1007.5,
+    "beyondGirder": 37.38625473282718,
+    "centred": [
+      {
+        "P45": 0.03424317617866005,
+        "P32": 0.96575682382134,
+        "appliedMx": 0.0,
+        "pairAdmissible": true
+      },
+      {
+        "P45": 0.03225806451612903,
+        "P32": 0.967741935483871,
+        "appliedMx": 0.0,
+        "pairAdmissible": true
+      },
+      {
+        "P45": 0.030272952853598014,
+        "P32": 0.969727047146402,
+        "appliedMx": 0.0,
+        "pairAdmissible": true
+      }
+    ],
+    "limitX": 3954.976188823592,
+    "edge": {
+      "P45": -0.004939145234334601,
+      "P32": 1.0049391452343346,
+      "appliedMx": 0.0,
+      "pairAdmissible": false
+    },
+    "offAxis": [
+      {
+        "P45": 0.03225806451612903,
+        "P32": 0.967741935483871,
+        "appliedMx": 0.002,
+        "pairAdmissible": false
+      },
+      {
+        "P45": 0.03225806451612903,
+        "P32": 0.967741935483871,
+        "appliedMx": -0.002,
+        "pairAdmissible": false
+      }
+    ],
+    "head": null,
+    "bed": null
+  },
+  "ledger": {
+    "incidence": {
+      "unitDeltaSouth_OldW_NewW_E": [
+        -0.24665676077265974,
+        -0.2101375841638327,
+        0.2789400278940028,
+        0.17785431704248966
+      ],
+      "removed": [
+        "CW-west to return"
+      ],
+      "retained": [
+        "CW-east to court-W",
+        "return self weight",
+        "long trimmer",
+        "all slab cells and field reactions"
+      ],
+      "oldPointOnlyViaReturn": [
+        0.24665676077265974,
+        0.7533432392273403
+      ],
+      "newPointOnlyWE": [
+        0.2789400278940028,
+        0.7210599721059973
+      ],
+      "cwEndReferenceKN": 5.689453125000001,
+      "archivedHeaderKN": [
+        30.02036886377492,
+        38.71576567512379
+      ],
+      "residualCount": 71,
+      "residualArea": 7.634225,
+      "swCount": 4,
+      "unchangedLedgerSHA256": "44fd5cca606ff2c9806dc481d0cb6350856793709dc41ca747de53b4518ed067",
+      "revisedReactions": null
+    },
+    "archiveOnly": {
+      "parent_roof": "ca7f61af19b7cb6955f4986d87fc3d9cd443c2d7539be97b2fda1b9c8c6bb918",
+      "upper_internal_wall_challenge": "bbb36751c85decd7e8b06d3b00626258a51653f91d6d0f0f7c212fa9718549d1",
+      "ground_internal_wall_challenge": "ad2f01d6644431677c5f816120f59557e0001a99e013b2ec87943896a10d7eaa",
+      "axis_floor": "e568923de02a29a5ab83fefd68b2edc10320745d4d407fe5c0973f986c04660b",
+      "named_stair_wet_receivers": "7633a08d142af8524651f9e064de6369a39affde8993da5cb7d88e42a00e32b2"
+    },
+    "revisedReactions": null
+  },
+  "catch": {
+    "host": [
+      7653.0,
+      5750,
+      7747,
+      5972
+    ],
+    "area": 20868.0,
+    "beamX": [
+      7650.0,
+      8250.0
+    ],
+    "beamY": [
+      3950,
+      8050
+    ],
+    "beamZ": [
+      -630,
+      -180
+    ],
+    "capOverlap": [
+      94.0,
+      197.0
+    ],
+    "shoulderWorst": [
+      1.0,
+      1
+    ],
+    "formerExitMiss": 3.0,
+    "feet": [
+      {
+        "state": "N",
+        "box": [
+          7425.0,
+          5975.0,
+          7675.0,
+          6225.0
+        ],
+        "strip": 3.0,
+        "stripWorst": 1.0,
+        "panelSweep": 8.0,
+        "sweepWorst": 6.0
+      },
+      {
+        "state": "E",
+        "box": [
+          7575.0,
+          6100.0,
+          7675.0,
+          6200.0
+        ],
+        "strip": 128.0,
+        "stripWorst": 126.0,
+        "panelSweep": 133.0,
+        "sweepWorst": 131.0
+      }
+    ],
+    "solid": [
+      29.0,
+      27.0
+    ],
+    "slots": [
+      [
+        5890.0,
+        5910.0
+      ],
+      [
+        5939.0,
+        5959.0
+      ]
+    ],
+    "formerLandWorst": 1.0,
+    "runs": [
+      30.0,
+      21.0,
+      181.0
+    ],
+    "ratios": [
+      13,
+      9,
+      42
+    ],
+    "adverseFall": [
+      0.15384615384615374,
+      0.11111111111111116,
+      2.261904761904762
+    ],
+    "tip": [
+      7727,
+      277.7
+    ],
+    "tipSpare": 0.10000000000000009,
+    "tipSkin": 276.19251865683185,
+    "pickupZ": 270.8666666666667,
+    "tipGap": 5.325851990165177,
+    "tipWorst": 2.992518656831843,
+    "overlapWorst": 9,
+    "runoutWorst": 5,
+    "pickupSpare": 0.6666666666666665,
+    "dropClear": [
+      7.0,
+      17.0
+    ],
+    "areas": [
+      140,
+      119.0
+    ],
+    "channelWidth": 33.5,
+    "dropGaps": [
+      3.0,
+      20.5
+    ],
+    "dropWorst": [
+      1.0,
+      18.5
+    ],
+    "states": [
+      {
+        "panel": [
+          7656.0,
+          5870,
+          7709,
+          5967
+        ],
+        "dropout": [
+          7715.0,
+          7725.0
+        ],
+        "channel": [
+          7712,
+          7745.5
+        ],
+        "pickup": [
+          [
+            7738,
+            272.7
+          ],
+          [
+            7720,
+            269.7
+          ]
+        ],
+        "dryAccess": null,
+        "capacity": null
+      },
+      {
+        "panel": null,
+        "dropout": [
+          7715.0,
+          7725.0
+        ],
+        "channel": [
+          7712,
+          7745.5
+        ],
+        "pickup": [
+          [
+            7738,
+            272.7
+          ],
+          [
+            7720,
+            269.7
+          ]
+        ],
+        "dryAccess": null,
+        "capacity": null
+      }
+    ],
+    "seats": [
+      [
+        7656.0,
+        7665.0
+      ],
+      [
+        7702,
+        7709
+      ]
+    ],
+    "seatWorst": [
+      7.0,
+      5
+    ],
+    "lift": 30,
+    "carried": [
+      7556.0,
+      5870,
+      7609,
+      5967
+    ],
+    "liftWorst": 4.0,
+    "rampGap": 181.0,
+    "thresholdGap": 253.0,
+    "channelWorst": 31.5,
+    "panelChannelWorst": 1,
+    "line": {
+      "startMax": -65.33333333333334,
+      "minimumFall": 4.24,
+      "endMax": -69.57333333333334
+    },
+    "belowW": 39.57333333333334,
+    "skin": 1.500273556745367,
+    "minWBeforeBed": -136.92639310992132,
+    "oldLowDeficit": 18.23944045809833,
+    "Wmax": -30,
+    "actualMargin": null,
+    "warning": {
+      "crest": 305,
+      "saddle": 294.80555555555554,
+      "stop": 332.5576923076923,
+      "planeY": 5900,
+      "leaf": [
+        7750,
+        7852.5
+      ],
+      "operator": [
+        7050,
+        5900
+      ],
+      "rampZ": -21.81818181818182,
+      "faceZ": [
+        406.5420560747664,
+        451.2461059190031
+      ],
+      "eyeLimit": 258.32071713147405,
+      "blockedBothCatchWarns": false,
+      "visible": null
+    },
+    "sharedReceiver": false,
+    "dischargeProved": false,
+    "anchors": null
+  },
+  "adopted": false
+}
