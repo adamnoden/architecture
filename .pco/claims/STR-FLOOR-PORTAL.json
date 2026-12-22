@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 113,
-  "state": "released",
-  "leaseId": "80a06742-a945-448d-a0e0-38fa95a06466",
+  "generation": 114,
+  "state": "claimed",
+  "leaseId": "5ab02d19-0382-4467-94c2-74bafa754c80",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-22T20:35:54.076Z",
-  "heartbeatAt": "2026-12-22T21:51:26.790Z",
-  "expiresAt": "2026-12-22T21:51:26.790Z",
-  "branch": "work/str-diagonal-20261222",
+  "claimedAt": "2026-12-22T21:54:04.631Z",
+  "heartbeatAt": "2026-12-22T21:54:04.631Z",
+  "expiresAt": "2026-12-22T23:54:04.631Z",
+  "branch": "work/str-seats-20261222",
   "predecessor": {
-    "leaseId": "75389c45-2592-4610-a888-584773298f44",
-    "generation": 112,
-    "branch": "work/str-offset-20261222",
-    "pr": 1840,
+    "leaseId": "80a06742-a945-448d-a0e0-38fa95a06466",
+    "generation": 113,
+    "branch": "work/str-diagonal-20261222",
+    "pr": 1841,
     "checkpoint": {
-      "evidence": "PR #1840 head c3d2f73ab9bddfbe7bd3cdf4e61641d57943b955 on dec82d22. 20:27 UTC full health still running at 79 minutes. Same main and no failures. Wait for original final preflight.",
-      "next": "Supervise run 51144843465 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1841 head 9a3ab27e506540746c74db38e93de0e4f4063962 on 2ee2b93c. 21:38 UTC full repository health active at 56 minutes. Wind and editor passed. No source drift, await dependent gates.",
+      "next": "Supervise run 51165002316 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
   "recoverySource": {
-    "leaseId": "75389c45-2592-4610-a888-584773298f44",
-    "generation": 112,
-    "branch": "work/str-offset-20261222",
-    "pr": 1840,
+    "leaseId": "80a06742-a945-448d-a0e0-38fa95a06466",
+    "generation": 113,
+    "branch": "work/str-diagonal-20261222",
+    "pr": 1841,
     "checkpoint": {
-      "evidence": "PR #1840 head c3d2f73ab9bddfbe7bd3cdf4e61641d57943b955 on dec82d22. 20:27 UTC full health still running at 79 minutes. Same main and no failures. Wait for original final preflight.",
-      "next": "Supervise run 51144843465 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1841 head 9a3ab27e506540746c74db38e93de0e4f4063962 on 2ee2b93c. 21:38 UTC full repository health active at 56 minutes. Wind and editor passed. No source drift, await dependent gates.",
+      "next": "Supervise run 51165002316 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
-  },
-  "pr": 1841,
-  "checkpoint": {
-    "evidence": "PR #1841 head 9a3ab27e506540746c74db38e93de0e4f4063962 on 2ee2b93c. 21:38 UTC full repository health active at 56 minutes. Wind and editor passed. No source drift, await dependent gates.",
-    "next": "Supervise run 51165002316 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "releasedAt": "2026-12-22T21:51:26.790Z",
-  "releaseReason": "completed"
+  }
 }
