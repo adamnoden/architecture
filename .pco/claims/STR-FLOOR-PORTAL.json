@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T20:35:54.076Z",
-  "heartbeatAt": "2026-12-22T20:35:54.076Z",
-  "expiresAt": "2026-12-22T22:35:54.076Z",
+  "heartbeatAt": "2026-12-22T20:43:16.906Z",
+  "expiresAt": "2026-12-22T22:43:16.906Z",
   "branch": "work/str-diagonal-20261222",
   "predecessor": {
     "leaseId": "75389c45-2592-4610-a888-584773298f44",
@@ -31,5 +31,10 @@
       "evidence": "PR #1840 head c3d2f73ab9bddfbe7bd3cdf4e61641d57943b955 on dec82d22. 20:27 UTC full health still running at 79 minutes. Same main and no failures. Wait for original final preflight.",
       "next": "Supervise run 51144843465 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1841,
+  "checkpoint": {
+    "evidence": "PR #1841 head 9a3ab27e506540746c74db38e93de0e4f4063962 on 2ee2b93c. 20:43 UTC validation 51165002316, editor 51165002031 and wind 51165001941 verified for the same source revisions. Native tests 9/9.",
+    "next": "Supervise run 51165002316 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
