@@ -1,44 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 105,
-  "state": "released",
-  "leaseId": "0b0c6ae6-a8a8-4983-869e-41b178cb758f",
+  "generation": 106,
+  "state": "claimed",
+  "leaseId": "0b702613-f01c-43e9-9f9d-dd08f9f53b9b",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-21T08:16:46.348Z",
-  "heartbeatAt": "2026-12-21T09:36:51.219Z",
-  "expiresAt": "2026-12-21T09:36:51.219Z",
-  "branch": "work/str-portal-recovery-20261221",
+  "claimedAt": "2026-12-22T10:06:23.394Z",
+  "heartbeatAt": "2026-12-22T10:06:23.394Z",
+  "expiresAt": "2026-12-22T12:06:23.394Z",
+  "branch": "work/str-fixed-roof-section-20261222",
   "predecessor": {
-    "leaseId": "de67ce45-68e2-4bc0-9b9b-4a511f4f4bd7",
-    "generation": 104,
-    "branch": "work/str-portal-binding-review-20261220",
-    "pr": 1830,
+    "leaseId": "0b0c6ae6-a8a8-4983-869e-41b178cb758f",
+    "generation": 105,
+    "branch": "work/str-portal-recovery-20261221",
+    "pr": 1831,
     "checkpoint": {
-      "evidence": "PR #1830 head 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact patch passed all 13 steel/precast tests and typecheck.",
-      "next": "Resume PR #1830 only. Require independent approval, current head and base checks, updated lease declaration and live merge preflight.",
-      "blocker": "Review and validation run 50693729840 pending."
+      "evidence": "PR #1831 replaces #1830 at reviewed 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Health job 156632195957 still checking repository at 09:31 UTC past prior run duration. Both job reads confirm 4 successes on run 50758623452. Remote refs unchanged.",
+      "next": "Supervise run 50758623452 through final preflight, recheck exact identities and local merge-check, then verify merge and release."
     }
   },
   "recoverySource": {
-    "leaseId": "de67ce45-68e2-4bc0-9b9b-4a511f4f4bd7",
-    "generation": 104,
-    "branch": "work/str-portal-binding-review-20261220",
-    "pr": 1830,
+    "leaseId": "0b0c6ae6-a8a8-4983-869e-41b178cb758f",
+    "generation": 105,
+    "branch": "work/str-portal-recovery-20261221",
+    "pr": 1831,
     "checkpoint": {
-      "evidence": "PR #1830 head 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Exact patch passed all 13 steel/precast tests and typecheck.",
-      "next": "Resume PR #1830 only. Require independent approval, current head and base checks, updated lease declaration and live merge preflight.",
-      "blocker": "Review and validation run 50693729840 pending."
+      "evidence": "PR #1831 replaces #1830 at reviewed 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Health job 156632195957 still checking repository at 09:31 UTC past prior run duration. Both job reads confirm 4 successes on run 50758623452. Remote refs unchanged.",
+      "next": "Supervise run 50758623452 through final preflight, recheck exact identities and local merge-check, then verify merge and release."
     }
-  },
-  "pr": 1831,
-  "checkpoint": {
-    "evidence": "PR #1831 replaces #1830 at reviewed 3eb9e0e19c95de4d87e2e81fc742c74fe889bbcc on 6aa0ade81ba41fa58ec9c4688b5409c39a02b43d. Health job 156632195957 still checking repository at 09:31 UTC past prior run duration. Both job reads confirm 4 successes on run 50758623452. Remote refs unchanged.",
-    "next": "Supervise run 50758623452 through final preflight, recheck exact identities and local merge-check, then verify merge and release."
-  },
-  "releasedAt": "2026-12-21T09:36:51.219Z",
-  "releaseReason": "completed"
+  }
 }
