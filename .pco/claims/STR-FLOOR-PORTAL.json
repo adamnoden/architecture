@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 111,
-  "state": "released",
-  "leaseId": "b972afd5-e6a1-4f5a-99f0-b6fa27bc606f",
+  "generation": 112,
+  "state": "claimed",
+  "leaseId": "75389c45-2592-4610-a888-584773298f44",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-22T17:36:28.535Z",
-  "heartbeatAt": "2026-12-22T18:56:33.571Z",
-  "expiresAt": "2026-12-22T18:56:33.571Z",
-  "branch": "work/str-finite-junctions-20261222",
+  "claimedAt": "2026-12-22T19:00:33.737Z",
+  "heartbeatAt": "2026-12-22T19:00:33.737Z",
+  "expiresAt": "2026-12-22T21:00:33.737Z",
+  "branch": "work/str-offset-20261222",
   "predecessor": {
-    "leaseId": "bba6bf7a-a661-4895-94d9-749cad8159a7",
-    "generation": 110,
-    "branch": "work/str-bearing-interfaces-20261222",
-    "pr": 1838,
+    "leaseId": "b972afd5-e6a1-4f5a-99f0-b6fa27bc606f",
+    "generation": 111,
+    "branch": "work/str-finite-junctions-20261222",
+    "pr": 1839,
     "checkpoint": {
-      "evidence": "PR #1838 head 4793827cbf324b96599d51b85d4c923d7198b833 on b4cae681. 17:23 UTC 94 minutes from PR opening. Health job 157794712853 still active. Main unchanged, no failures or reruns.",
-      "next": "Supervise run 51100678606 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1839 head 43a985ef706f8370bd328a1588601af5ab80a18d on 95058369. 18:43 UTC full repository health still running at 59 minutes. No failures or base changes. Await original final gate.",
+      "next": "Supervise run 51126732597 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
   "recoverySource": {
-    "leaseId": "bba6bf7a-a661-4895-94d9-749cad8159a7",
-    "generation": 110,
-    "branch": "work/str-bearing-interfaces-20261222",
-    "pr": 1838,
+    "leaseId": "b972afd5-e6a1-4f5a-99f0-b6fa27bc606f",
+    "generation": 111,
+    "branch": "work/str-finite-junctions-20261222",
+    "pr": 1839,
     "checkpoint": {
-      "evidence": "PR #1838 head 4793827cbf324b96599d51b85d4c923d7198b833 on b4cae681. 17:23 UTC 94 minutes from PR opening. Health job 157794712853 still active. Main unchanged, no failures or reruns.",
-      "next": "Supervise run 51100678606 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1839 head 43a985ef706f8370bd328a1588601af5ab80a18d on 95058369. 18:43 UTC full repository health still running at 59 minutes. No failures or base changes. Await original final gate.",
+      "next": "Supervise run 51126732597 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
-  },
-  "pr": 1839,
-  "checkpoint": {
-    "evidence": "PR #1839 head 43a985ef706f8370bd328a1588601af5ab80a18d on 95058369. 18:43 UTC full repository health still running at 59 minutes. No failures or base changes. Await original final gate.",
-    "next": "Supervise run 51126732597 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "releasedAt": "2026-12-22T18:56:33.571Z",
-  "releaseReason": "completed"
+  }
 }
