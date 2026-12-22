@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T11:19:29.966Z",
-  "heartbeatAt": "2026-12-22T11:19:29.966Z",
-  "expiresAt": "2026-12-22T13:19:29.966Z",
+  "heartbeatAt": "2026-12-22T11:24:42.004Z",
+  "expiresAt": "2026-12-22T13:24:42.004Z",
   "branch": "work/str-study-stair-cut-20261222",
   "predecessor": {
     "leaseId": "0b702613-f01c-43e9-9f9d-dd08f9f53b9b",
@@ -31,5 +31,10 @@
       "evidence": "PR #1834 head 88659e845c3c7b2e1a64354c970eb22ddddd6b8f on 9577f7d7. 23 successful jobs confirmed. No new commits, health still running at 11:08 UTC, awaiting validate and final lease gate.",
       "next": "Supervise run 51030917284 and associated workflows, check source and review, validate final preflight before any merge."
     }
+  },
+  "pr": 1835,
+  "checkpoint": {
+    "evidence": "PR #1835 head 27941ca9e12e1a7062ea6bfc576d82e96762dc84 on 0ebdd6ef. Three native tests and TypeScript passed, plan inspected. All fresh workflow IDs and exact PR declaration confirmed.",
+    "next": "Supervise run 51045118677 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
