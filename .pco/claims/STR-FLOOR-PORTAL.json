@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T13:46:05.913Z",
-  "heartbeatAt": "2026-12-22T13:46:05.913Z",
-  "expiresAt": "2026-12-22T15:46:05.913Z",
+  "heartbeatAt": "2026-12-22T13:53:12.587Z",
+  "expiresAt": "2026-12-22T15:53:12.587Z",
   "branch": "work/str-study-base-20261222",
   "predecessor": {
     "leaseId": "643d0e71-95fc-4fd4-a5e4-5115c48fdfcf",
@@ -31,5 +31,10 @@
       "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. 13:33 UTC health job active at 59 minutes. 23 successful jobs unchanged. No publication until final preflight and fresh local gate.",
       "next": "Supervise run 51058744273 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1837,
+  "checkpoint": {
+    "evidence": "PR #1837 head f144f29fd4391a0c17f3b4d9385e7c5c59509ee9 on 631f3c5e. 13:53 UTC verified validation 51074688239, editor 51074688247 and wind 51074688095 on exact head and base. Native 5/5, types and source coverage passed.",
+    "next": "Supervise run 51074688239 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
