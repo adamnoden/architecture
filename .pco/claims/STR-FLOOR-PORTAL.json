@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T17:36:28.535Z",
-  "heartbeatAt": "2026-12-22T18:08:25.242Z",
-  "expiresAt": "2026-12-22T20:08:25.242Z",
+  "heartbeatAt": "2026-12-22T18:20:16.587Z",
+  "expiresAt": "2026-12-22T20:20:16.587Z",
   "branch": "work/str-finite-junctions-20261222",
   "predecessor": {
     "leaseId": "bba6bf7a-a661-4895-94d9-749cad8159a7",
@@ -34,7 +34,7 @@
   },
   "pr": 1839,
   "checkpoint": {
-    "evidence": "PR #1839 head 43a985ef706f8370bd328a1588601af5ab80a18d on 95058369. 18:08 UTC wind complete, four primary jobs passed. One editor job and repository health active. Main unchanged.",
+    "evidence": "PR #1839 head 43a985ef706f8370bd328a1588601af5ab80a18d on 95058369. 18:20 UTC 23 successful jobs, full health running. No changes on main. Final preflight still required.",
     "next": "Supervise run 51126732597 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
