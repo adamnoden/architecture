@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1060">
+<title>RC200 diagonal and revised east court capture</title>
+<rect width="1480" height="1060" fill="white"/><g fill="#193347" font-family="DejaVu Sans">
+<text x="38" y="50" font-size="32" fill="#193347">STR    /    Two local alternatives</text>
+<text x="866" y="48" font-size="19" fill="#a13822">HISTORICAL RC200    /    UNADOPTED    /    mm    /    N ↑</text>
+<path d="M38 78H1442 M38 520H1442 M760 100V1008" stroke="#91a8b5"/>
+<text x="38" y="123" font-size="23" fill="#193347">01    Constant width through C</text>
+<polygon points="92.1,210.54 717.9,210.54 717.9,176.94 92.1,176.94" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="118.14,176.94 521.34,176.94 521.34,146.7 118.14,146.7" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<text x="200" y="161" font-size="17" fill="#193347">Stair opening   /   south edge 4432.5</text>
+<polygon points="108.127,460.441 706.14,212.265 706.14,187.268 701.873,176.986 103.86,425.161 103.86,450.158" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polyline points="103.86,443.686 538.14,263.46 706.14,193.74" stroke="#006960" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="103.86" y="481.686" font-size="16" fill="#193347">W   332.5, 2844.725</text>
+<text x="516.14" y="312.46" font-size="16" fill="#193347">C   2917.5, 3917.5</text>
+<text x="574.14" y="158.74" font-size="16" fill="#193347">E   3917.5, 4332.5</text>
+<text x="398" y="453" font-size="18" fill="#006960">Length 3881.456    /    width 200</text>
+<text x="398" y="483" font-size="17" fill="#193347">Aperture spare 446.231 adverse</text>
+<text x="794" y="123" font-size="23" fill="#193347">02    E   /   header end in plan</text>
+<polygon points="822.14,436 1039.1,436 1039.1,210 822.14,210" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polyline points="822.14,207.175 1039.1,207.175" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="969.915,441.23 1036.71,413.509 950.085,204.77 883.289,232.491 969.915,441.23" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polygon points="988.702,433.433 1017.92,421.305 931.298,212.567 902.075,224.695" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polyline points="960,323 996.725,323" stroke="#193347" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="803" y="183" font-size="16" fill="#a13822">Ring box Y 4435</text>
+<text x="800" y="468" font-size="16" fill="#193347">Nominal patches    /    ±2 in checks</text>
+<text x="1110" y="195" font-size="18" fill="#006960">L 14   /   Y spare +0.272</text>
+<text x="1110" y="247" font-size="18" fill="#a13822">L 15   /   Y spare -0.112</text>
+<text x="1110" y="299" font-size="18" fill="#a13822">L 32   /   Y spare -6.628</text>
+<text x="1110" y="364" font-size="19" fill="#193347">Limit L 14.708</text>
+<text x="1110" y="407" font-size="17" fill="#193347">Header Z 3070 – 3370</text>
+<text x="1110" y="438" font-size="17" fill="#193347">Finish 3055    /    slab 3170</text>
+<text x="1110" y="469" font-size="17" fill="#193347">No local radial intersection</text>
+<text x="38" y="569" font-size="23" fill="#193347">03    East court   /   panel and work feet</text>
+<polygon points="136,960 276,960 276,774.91 136,774.91" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polygon points="143,860.4 269,860.4 269,779.06 143,779.06" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="283,860.4 409,860.4 409,779.06 283,779.06" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="283,860.4 409,860.4 409,852.1 283,852.1" stroke="#193347" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polygon points="283,787.36 409,787.36 409,779.06 283,779.06" stroke="#193347" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polygon points="395,843.8 559.5,843.8 559.5,827.2 395,827.2" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polygon points="395,802.3 559.5,802.3 559.5,785.7 395,785.7" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polygon points="66,773.25 311,773.25 311,615.55 66,615.55" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<text x="75" y="764.25" font-size="16" fill="#a13822">N</text>
+<polygon points="171,669.5 311,669.5 311,615.55 171,615.55" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<text x="180" y="660.5" font-size="16" fill="#a13822">E</text>
+<text x="66" y="608" font-size="15" fill="#193347">Feet clipped   /   separate states</text>
+<text x="68" y="991" font-size="17" fill="#006960">South boundary Y 5750</text>
+<text x="574" y="638" font-size="15" fill="#193347">Strip 100 × 223</text>
+<text x="574" y="677" font-size="15" fill="#193347">X 7550 – 7650</text>
+<text x="574" y="716" font-size="15" fill="#193347">Y 5750 – 5973</text>
+<text x="574" y="755" font-size="15" fill="#193347">Panel 90 × 98</text>
+<text x="574" y="794" font-size="15" fill="#193347">Lift 30, west 100</text>
+<text x="574" y="833" font-size="15" fill="#193347">Outlets 5900 / 5950</text>
+<text x="574" y="872" font-size="15" fill="#193347">Solid 30, worst 28</text>
+<text x="574" y="911" font-size="15" fill="#a13822">N gap 2, worst 0</text>
+<text x="574" y="950" font-size="15" fill="#a13822">No support credit</text>
+<text x="794" y="569" font-size="23" fill="#193347">04    Continuous trough   /   Y–Z</text>
+<polyline points="818.375,745.8 885.875,783 901.625,783 950,738.567 998.375,783 1014.12,783 1343.75,692.17 1419.12,650.63" stroke="#006960" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="871.25,792.3 916.25,792.3" stroke="#193347" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="869.75" y="823" font-size="17" fill="#193347">5900</text>
+<polyline points="983.75,792.3 1028.75,792.3" stroke="#193347" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="982.25" y="823" font-size="17" fill="#193347">5950</text>
+<text x="800" y="625" font-size="17" fill="#193347">Vertical exaggerated    /    clear lip Z 290.25</text>
+<text x="1003" y="662" font-size="17" fill="#193347">North rise 4.27    /    back spare 157.355</text>
+<text x="797" y="708" font-size="17" fill="#006960">Saddle +1.433</text>
+<text x="1257" y="823" font-size="17" fill="#193347">North →</text>
+<text x="796" y="879" font-size="18" fill="#a13822">Opposing ±1 levels    /    1 in 15 saddle fails by 0.567</text>
+<text x="796" y="922" font-size="18" fill="#006960">Trial 1 in 14, 10, 42    /    minimum spare 0.143</text>
+<text x="796" y="966" font-size="18" fill="#193347">Y 5750 needs Z ≤ -69.563 at best W</text>
+<text x="38" y="1036" font-size="18" fill="#a13822">HOLD    /    seat continuity, restraint and anchorage</text>
+<text x="796" y="1036" font-size="18" fill="#a13822">HOLD    /    support, formed slots and independent outfall</text>
+</g></svg>
