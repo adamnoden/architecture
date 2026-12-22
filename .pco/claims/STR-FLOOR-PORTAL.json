@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T15:41:36.784Z",
-  "heartbeatAt": "2026-12-22T15:41:36.784Z",
-  "expiresAt": "2026-12-22T17:41:36.784Z",
+  "heartbeatAt": "2026-12-22T15:49:08.609Z",
+  "expiresAt": "2026-12-22T17:49:08.609Z",
   "branch": "work/str-bearing-interfaces-20261222",
   "predecessor": {
     "leaseId": "79449f21-afc8-424f-99a6-2dabcb2c758c",
@@ -31,5 +31,10 @@
       "evidence": "PR #1837 head f144f29fd4391a0c17f3b4d9385e7c5c59509ee9 on 631f3c5e. 15:26 UTC health job 157703956925 pending after 93 minutes. All completed jobs passed. Main unchanged. Monitoring original run only.",
       "next": "Supervise run 51074688239 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1838,
+  "checkpoint": {
+    "evidence": "PR #1838 head 4793827cbf324b96599d51b85d4c923d7198b833 on b4cae681. 15:49 UTC verified validation 51100678606, editor 51100678595 and wind 51100678593 on exact head and base. Both comparisons native-tested and types green.",
+    "next": "Supervise run 51100678606 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
