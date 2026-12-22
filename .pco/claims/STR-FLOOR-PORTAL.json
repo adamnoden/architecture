@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 111,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b972afd5-e6a1-4f5a-99f0-b6fa27bc606f",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T17:36:28.535Z",
-  "heartbeatAt": "2026-12-22T18:44:00.913Z",
-  "expiresAt": "2026-12-22T20:44:00.913Z",
+  "heartbeatAt": "2026-12-22T18:56:33.571Z",
+  "expiresAt": "2026-12-22T18:56:33.571Z",
   "branch": "work/str-finite-junctions-20261222",
   "predecessor": {
     "leaseId": "bba6bf7a-a661-4895-94d9-749cad8159a7",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "PR #1839 head 43a985ef706f8370bd328a1588601af5ab80a18d on 95058369. 18:43 UTC full repository health still running at 59 minutes. No failures or base changes. Await original final gate.",
     "next": "Supervise run 51126732597 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  }
+  },
+  "releasedAt": "2026-12-22T18:56:33.571Z",
+  "releaseReason": "completed"
 }
