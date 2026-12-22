@@ -1,0 +1,160 @@
+{
+  "schema": "str-fixed-roof-section/1",
+  "units": "mm",
+  "adopted": false,
+  "structuralAcceptance": false,
+  "scope": "Vertical screens only. Fixed openings require guarding and alignment review. Zero reserve gives no tolerance. No roof lift or loft.",
+  "sources": {
+    "baseline": "68e1cfc81a0cec5a4b017b58ba2983e709c5f203ca3cbe06cdcdf79f2a8753e0",
+    "pairedEndPlate": "a7edddd924152e08e5508a04d258bdee093f35d94817249fea557de58569040b",
+    "retainedGeometry": "91c5ad287f1c62265acb500b0e6b91e40a6bde15b9ffd0a23b184cdc70a62f4f",
+    "openings": "937027b73503fe5f726218a27929a070bb85f3e6c46a36722dd1c742c3309ff8"
+  },
+  "retained": {
+    "groundMm": 0,
+    "firstMm": 3450,
+    "groundCeilingMm": 3100,
+    "upperCeilingMm": 6550,
+    "storageDeckMm": null,
+    "eavesMm": 6800,
+    "ridgeMm": 7790.903773579372,
+    "currentZoneMm": 350,
+    "windowCount": 25,
+    "sillZMm": 4200,
+    "headZMm": 6300
+  },
+  "baselineStackMm": 664.6,
+  "pairedStackMm": 669.6,
+  "archOuterCrownMm": 3065,
+  "minimumArchClearanceMm": 25,
+  "portalDropMm": 610,
+  "earliestNominalPortalFflMm": 3700,
+  "rows": [
+    {
+      "id": "two-clear",
+      "caseDigest": "da485411cb7ce88bd29b4835d2eb548b183de1afb7f49e74caccc24f7e4d30c5",
+      "firstFflMm": 3550,
+      "groundClearMm": 3000,
+      "upperClearMm": 3000,
+      "zoneMm": 550,
+      "stackMarginMm": -119.60000000000002,
+      "portalSoffitMm": 2940,
+      "archClearanceMm": -125,
+      "portalMarginMm": -150,
+      "fixedWindow": {
+        "sillZMm": 4200,
+        "headZMm": 6300,
+        "sillAboveFloorMm": 650,
+        "headMarginMm": 250
+      },
+      "translatedWindow": {
+        "sillZMm": 4300,
+        "headZMm": 6400,
+        "sillAboveFloorMm": 750,
+        "headMarginMm": 150
+      }
+    },
+    {
+      "id": "equal",
+      "caseDigest": "78bac52ea6c879e3a34cdd3d4edb0b5149a68a2faa41ac2db6cfbdf9641e707c",
+      "firstFflMm": 3625,
+      "groundClearMm": 2925,
+      "upperClearMm": 2925,
+      "zoneMm": 700,
+      "stackMarginMm": 30.399999999999977,
+      "portalSoffitMm": 3015,
+      "archClearanceMm": -50,
+      "portalMarginMm": -75,
+      "fixedWindow": {
+        "sillZMm": 4200,
+        "headZMm": 6300,
+        "sillAboveFloorMm": 575,
+        "headMarginMm": 250
+      },
+      "translatedWindow": {
+        "sillZMm": 4375,
+        "headZMm": 6475,
+        "sillAboveFloorMm": 750,
+        "headMarginMm": 75
+      }
+    },
+    {
+      "id": "threshold",
+      "caseDigest": "08d1f44600a9be1b0f437120e164be00e445238ed373ace35a6a5cc1b7b42cb5",
+      "firstFflMm": 3700,
+      "groundClearMm": 3000,
+      "upperClearMm": 2850,
+      "zoneMm": 700,
+      "stackMarginMm": 30.399999999999977,
+      "portalSoffitMm": 3090,
+      "archClearanceMm": 25,
+      "portalMarginMm": 0,
+      "fixedWindow": {
+        "sillZMm": 4200,
+        "headZMm": 6300,
+        "sillAboveFloorMm": 500,
+        "headMarginMm": 250
+      },
+      "translatedWindow": {
+        "sillZMm": 4450,
+        "headZMm": 6550,
+        "sillAboveFloorMm": 750,
+        "headMarginMm": 0
+      }
+    },
+    {
+      "id": "full",
+      "caseDigest": "1e6e1285b12b9a16ac7882b12dd253970bb2dc67c2ae947aedefecd5bb331975",
+      "firstFflMm": 3800,
+      "groundClearMm": 3100,
+      "upperClearMm": 2750,
+      "zoneMm": 700,
+      "stackMarginMm": 30.399999999999977,
+      "portalSoffitMm": 3190,
+      "archClearanceMm": 125,
+      "portalMarginMm": 100,
+      "fixedWindow": {
+        "sillZMm": 4200,
+        "headZMm": 6300,
+        "sillAboveFloorMm": 400,
+        "headMarginMm": 250
+      },
+      "translatedWindow": {
+        "sillZMm": 4550,
+        "headZMm": 6650,
+        "sillAboveFloorMm": 750,
+        "headMarginMm": -100
+      }
+    }
+  ],
+  "adverse": {
+    "id": "below-threshold",
+    "caseDigest": "d8aece6a2c817aa5f85e661c08b78c18eba3b56def01c9baec746bb1d27aa292",
+    "firstFflMm": 3699,
+    "groundClearMm": 2999,
+    "upperClearMm": 2851,
+    "zoneMm": 700,
+    "stackMarginMm": 30.399999999999977,
+    "portalSoffitMm": 3089,
+    "archClearanceMm": 24,
+    "portalMarginMm": -1,
+    "fixedWindow": {
+      "sillZMm": 4200,
+      "headZMm": 6300,
+      "sillAboveFloorMm": 501,
+      "headMarginMm": 250
+    },
+    "translatedWindow": {
+      "sillZMm": 4449,
+      "headZMm": 6549,
+      "sillAboveFloorMm": 750,
+      "headMarginMm": 1
+    }
+  },
+  "extraCamberAtThreshold": {
+    "caseDigest": "7a57af6bc0ed58d193e680ac2919f33457596e8a1ea0b614d5fc81a31dcd6f3e",
+    "camberReserveMm": 26,
+    "archClearanceMm": 24,
+    "stackMarginMm": 29.399999999999977
+  }
+}
