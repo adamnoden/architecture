@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T19:00:33.737Z",
-  "heartbeatAt": "2026-12-22T19:00:33.737Z",
-  "expiresAt": "2026-12-22T21:00:33.737Z",
+  "heartbeatAt": "2026-12-22T19:08:23.112Z",
+  "expiresAt": "2026-12-22T21:08:23.112Z",
   "branch": "work/str-offset-20261222",
   "predecessor": {
     "leaseId": "b972afd5-e6a1-4f5a-99f0-b6fa27bc606f",
@@ -31,5 +31,10 @@
       "evidence": "PR #1839 head 43a985ef706f8370bd328a1588601af5ab80a18d on 95058369. 18:43 UTC full repository health still running at 59 minutes. No failures or base changes. Await original final gate.",
       "next": "Supervise run 51126732597 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1840,
+  "checkpoint": {
+    "evidence": "PR #1840 head c3d2f73ab9bddfbe7bd3cdf4e61641d57943b955 on dec82d22. 19:08 UTC validation 51144843465, editor 51144843496 and wind 51144843474 verified on exact head and base after 9 native checks passed.",
+    "next": "Supervise run 51144843465 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
