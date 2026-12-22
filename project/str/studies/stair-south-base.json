@@ -1,0 +1,343 @@
+{
+  "scope": "Study south projection only, mm. No load, joint, resistance or adoption.",
+  "basis": {
+    "gridBlob": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+    "caseDigest": "a7edddd924152e08e5508a04d258bdee093f35d94817249fea557de58569040b",
+    "bindingDigest": "419ba149a987df8d113b6c3053e162c546be97cd823225b725adccc861fa5bde",
+    "receiver": "pad/stair-south-seat/beam-seat",
+    "terminalCount": 47
+  },
+  "axis": [
+    2942.5,
+    2650
+  ],
+  "pad": [
+    2817.5,
+    2580,
+    3117.5,
+    2720
+  ],
+  "flange": [
+    2868.85,
+    2580,
+    3016.15,
+    2720
+  ],
+  "arm": {
+    "core": [
+      2817.5,
+      2580,
+      4800,
+      2720
+    ],
+    "base": [
+      2817.5,
+      2542.5,
+      4800,
+      2757.5
+    ],
+    "finished": [
+      2817.5,
+      2553,
+      4800,
+      2747
+    ],
+    "holes": []
+  },
+  "turn": {
+    "core": [
+      2747.5,
+      2650,
+      2887.5,
+      3247.5
+    ],
+    "base": [
+      2710.0,
+      2650,
+      2925.0,
+      3247.5
+    ],
+    "finished": [
+      2720.5,
+      2650,
+      2914.5,
+      3247.5
+    ],
+    "holes": []
+  },
+  "north": {
+    "core": [
+      0,
+      3177.5,
+      2817.5,
+      3317.5
+    ],
+    "base": [
+      0,
+      3140.0,
+      2817.5,
+      3355.0
+    ],
+    "finished": [
+      0,
+      3150.5,
+      2817.5,
+      3344.5
+    ],
+    "holes": [
+      [
+        1350,
+        2250
+      ]
+    ]
+  },
+  "door": [
+    1350,
+    2250
+  ],
+  "framePiecesXYWH": [
+    [
+      1350,
+      3132.5,
+      25,
+      230
+    ],
+    [
+      2225,
+      3132.5,
+      25,
+      230
+    ]
+  ],
+  "frameGapsXY": [
+    [
+      1442.5,
+      412.5
+    ],
+    [
+      567.5,
+      412.5
+    ]
+  ],
+  "J": [
+    2817.5,
+    2650
+  ],
+  "girder": [
+    2817.5,
+    2350.0,
+    4800,
+    2950.0
+  ],
+  "returnGrid": [
+    2517.5,
+    2650,
+    3117.5,
+    4332.5
+  ],
+  "gridZ": [
+    -630,
+    -180
+  ],
+  "contactPadCoreBaseGridWSEN": [
+    [
+      51.34999999999991,
+      0,
+      101.34999999999991,
+      0
+    ],
+    [
+      0.0,
+      0,
+      1682.5,
+      0
+    ],
+    [
+      0.0,
+      37.5,
+      0,
+      37.5
+    ],
+    [
+      0.0,
+      192.5,
+      0,
+      192.5
+    ]
+  ],
+  "corner": {
+    "core": [
+      2817.5,
+      2650,
+      2887.5,
+      2720
+    ],
+    "base": [
+      2817.5,
+      2650,
+      2925.0,
+      2757.5
+    ]
+  },
+  "trialCut": {
+    "x": 2925.0,
+    "signedSeparation": 1,
+    "width": 215.0,
+    "openArea": 215.0,
+    "axisEast": 17.5,
+    "flangeAcross": [
+      56.15000000000009,
+      91.15000000000009
+    ]
+  },
+  "outsideCoreUnionMm2": {
+    "west1": 70.0,
+    "north1": 230.0,
+    "south1": 300.0
+  },
+  "field": {
+    "earlierFieldInArmMm2": 37558.5,
+    "widenedFieldInArmMm2": 0,
+    "widenedFieldM2": 82.22890525
+  },
+  "floorZ": [
+    0,
+    -15,
+    -80,
+    -180,
+    -380
+  ],
+  "dpcZ": [
+    -180,
+    -170,
+    -105,
+    -95,
+    -30
+  ],
+  "topAllowance": 30,
+  "rcReference": {
+    "FFL": 3450,
+    "finish": 20,
+    "IAS_function": 60,
+    "slab_top": 3370,
+    "slab_soffit": 3170,
+    "services": 55,
+    "ceiling": 15,
+    "ceiling_underside": 3100
+  },
+  "steel": {
+    "ffl": 3800,
+    "top": 3460,
+    "soffit": 3200.4,
+    "padDepth": null,
+    "bedBelowBeam": null
+  },
+  "west1": [
+    -1.0,
+    0,
+    1683.5,
+    0
+  ],
+  "north1": [
+    0.0,
+    1,
+    1682.5,
+    -1
+  ],
+  "trials": [
+    {
+      "inset": 0,
+      "relativeError": 1,
+      "patch": [
+        2817.5,
+        2580,
+        3117.5,
+        2720
+      ],
+      "area": 42000.0,
+      "worst": [
+        -1.0,
+        -1,
+        1681.5,
+        -1
+      ],
+      "flangeInPatch": [
+        51.34999999999991,
+        0,
+        101.34999999999991,
+        0
+      ]
+    },
+    {
+      "inset": 1,
+      "relativeError": 1,
+      "patch": [
+        2818.5,
+        2581,
+        3116.5,
+        2719
+      ],
+      "area": 41124.0,
+      "worst": [
+        0.0,
+        0,
+        1682.5,
+        0
+      ],
+      "flangeInPatch": [
+        50.34999999999991,
+        -1,
+        100.34999999999991,
+        -1
+      ]
+    },
+    {
+      "inset": 1,
+      "relativeError": 2,
+      "patch": [
+        2818.5,
+        2581,
+        3116.5,
+        2719
+      ],
+      "area": 41124.0,
+      "worst": [
+        -1.0,
+        -1,
+        1681.5,
+        -1
+      ],
+      "flangeInPatch": [
+        50.34999999999991,
+        -1,
+        100.34999999999991,
+        -1
+      ]
+    },
+    {
+      "inset": 2,
+      "relativeError": 2,
+      "patch": [
+        2819.5,
+        2582,
+        3115.5,
+        2718
+      ],
+      "area": 40256.0,
+      "worst": [
+        0.0,
+        0,
+        1682.5,
+        0
+      ],
+      "flangeInPatch": [
+        49.34999999999991,
+        -2,
+        99.34999999999991,
+        -2
+      ]
+    }
+  ],
+  "belowPadLoadPathAccepted": false,
+  "adopted": false
+}
