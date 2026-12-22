@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="193mm" viewBox="0 0 297 193" role="img" aria-labelledby="title desc" data-view-id="STR-EAST-HEEL" data-source-id="ef6647e55ffad42fb21de2e140424c1b698090fea163b9581d77cac8b92d337d" data-scale-denominator="25">
+<title id="title">East roof heel</title>
+<desc id="desc">Retained east roof • local geometry only • mm • unadopted • no load or resistance</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="12" y="10" class="text-marker" text-anchor="start" data-entity="title">STR    /    EAST WING     •     Retained roof   +   local bearing envelope</text>
+<text x="207" y="10" class="text-note" text-anchor="start" data-entity="status">UNADOPTED     /     geometry only     /     mm</text>
+<line x1="12" y1="14" x2="285" y2="14" class="line-profile" data-entity="rule"/>
+<text x="12" y="22" class="text-marker" text-anchor="start" data-entity="section">01    X–Z   /   Y6125    •    1:25    •    25°    •    no loft</text>
+<text x="80" y="28.364" class="text-note" text-anchor="start" data-entity="ridge">X9875   Z7790.904</text>
+<line x1="14" y1="72" x2="99" y2="32.364" class="line-profile" data-entity="court"/>
+<line x1="14" y1="84" x2="99" y2="44.364" class="line-secondary dash-datum" data-entity="court-raw"/>
+<line x1="24.5" y1="79.104" x2="24.5" y2="89" class="line-profile" data-entity="court8012.5"/>
+<line x1="30.1" y1="76.492" x2="30.1" y2="89" class="line-profile" data-entity="court8152.5"/>
+<line x1="27.3" y1="61.798" x2="27.3" y2="100" class="line-secondary dash-datum" data-entity="court-axis"/>
+<text x="17.3" y="105" class="text-note" text-anchor="start" data-entity="court-id">court   X8082.5</text>
+<line x1="26.3" y1="98" x2="28.3" y2="96" class="line-profile" data-entity="court-tick"/>
+<text x="13.3" y="61" class="text-note" text-anchor="start" data-entity="court-eave">Z6800</text>
+<line x1="184" y1="72" x2="99" y2="32.364" class="line-profile" data-entity="outer"/>
+<line x1="184" y1="84" x2="99" y2="44.364" class="line-secondary dash-datum" data-entity="outer-raw"/>
+<line x1="173.5" y1="79.104" x2="173.5" y2="89" class="line-profile" data-entity="outer11737.5"/>
+<line x1="167.9" y1="76.492" x2="167.9" y2="89" class="line-profile" data-entity="outer11597.5"/>
+<line x1="170.7" y1="61.798" x2="170.7" y2="100" class="line-secondary dash-datum" data-entity="outer-axis"/>
+<text x="160.7" y="105" class="text-note" text-anchor="start" data-entity="outer-id">outer   X11667.5</text>
+<line x1="169.7" y1="98" x2="171.7" y2="96" class="line-profile" data-entity="outer-tick"/>
+<text x="166.7" y="61" class="text-note" text-anchor="start" data-entity="outer-eave">Z6800</text>
+<line x1="30.7" y1="82" x2="167.3" y2="82" class="line-profile" data-entity="ceiling-6550"/>
+<line x1="30.7" y1="76.4" x2="167.3" y2="76.4" class="line-profile" data-entity="ceiling-6690"/>
+<text x="76" y="74" class="text-note" text-anchor="start" data-entity="ceiling">Ceiling    Z6550 – 6690</text>
+<text x="89" y="55" class="text-note" text-anchor="start" data-entity="reserve">Dashed skin</text>
+<text x="89" y="60" class="text-note" text-anchor="start" data-entity="depth">300 vertical</text>
+<line x1="27.3" y1="97" x2="170.7" y2="97" class="line-profile" data-entity="span"/>
+<text x="84" y="94" class="text-note" text-anchor="start" data-entity="span-id">3585   core axes</text>
+<text x="202" y="22" class="text-marker" text-anchor="start" data-entity="detail">02    Court core    /    1:5</text>
+<line x1="205" y1="42.057" x2="233" y2="29" class="line-profile" data-entity="weather"/>
+<text x="237" y="30" class="text-note" text-anchor="start" data-entity="weather-id">weather   6987.689</text>
+<text x="237" y="43.057" class="text-note" text-anchor="start" data-entity="weather-low">low   6922.406</text>
+<line x1="205" y1="102.057" x2="233" y2="89" class="line-secondary dash-datum" data-entity="raw"/>
+<text x="237" y="90" class="text-note" text-anchor="start" data-entity="raw-id">raw   6687.689</text>
+<text x="237" y="103.057" class="text-note" text-anchor="start" data-entity="raw-low">low   6622.406</text>
+<line x1="205" y1="42.057" x2="205" y2="106" class="line-secondary dash-datum" data-entity="edge8012.5"/>
+<line x1="233" y1="29" x2="233" y2="106" class="line-secondary dash-datum" data-entity="edge8152.5"/>
+<line x1="205" y1="106" x2="233" y2="106" class="line-profile" data-entity="width"/>
+<text x="212" y="111" class="text-note" text-anchor="start" data-entity="width-id">140  core</text>
+<line x1="205" y1="46.057" x2="233" y2="46.057" class="line-secondary dash-datum" data-entity="cap"/>
+<text x="237" y="47.057" class="text-note" text-anchor="start" data-entity="cap-id">cap   6902.406</text>
+<line x1="205" y1="70.538" x2="233" y2="70.538" class="line-profile" data-entity="seat"/>
+<text x="237" y="71.538" class="text-note" text-anchor="start" data-entity="seat-id">seat   6780</text>
+<line x1="205" y1="85" x2="233" y2="85" class="line-secondary dash-datum" data-entity="floor"/>
+<text x="237" y="86" class="text-note" text-anchor="start" data-entity="floor-id">floor   6707.689</text>
+<text x="209" y="60.538" class="text-note" text-anchor="start" data-entity="top-room">h ≤ 122.406</text>
+<text x="209" y="78.538" class="text-note" text-anchor="start" data-entity="base-room">m ≤ 72.311</text>
+<line x1="12" y1="116" x2="285" y2="116" class="line-profile" data-entity="table"/>
+<text x="12" y="124" class="text-marker" text-anchor="start" data-entity="trials">03    Local seat    /    ±10 seat and ±10 roof in Z</text>
+<text x="155" y="124" class="text-marker" text-anchor="start" data-entity="limit">04    Along-wall checks    /    signed Y gaps</text>
+<text x="12" y="132" class="text-note" text-anchor="start" data-entity="cell-0-0">Seat Z</text>
+<text x="35" y="132" class="text-note" text-anchor="start" data-entity="cell-0-1">m max</text>
+<text x="58" y="132" class="text-note" text-anchor="start" data-entity="cell-0-2">h max</text>
+<text x="81" y="132" class="text-note" text-anchor="start" data-entity="cell-0-3">After 110 Z</text>
+<text x="116" y="132" class="text-note" text-anchor="start" data-entity="cell-0-4">After 110 ⟂</text>
+<text x="12" y="139" class="text-note" text-anchor="start" data-entity="cell-1-0">6780</text>
+<text x="35" y="139" class="text-note" text-anchor="start" data-entity="cell-1-1">72.311</text>
+<text x="58" y="139" class="text-note" text-anchor="start" data-entity="cell-1-2">122.406</text>
+<text x="81" y="139" class="text-note" text-anchor="start" data-entity="cell-1-3">12.406</text>
+<text x="116" y="139" class="text-note" text-anchor="start" data-entity="cell-1-4">1.034</text>
+<text x="12" y="146" class="text-note" text-anchor="start" data-entity="cell-2-0">6800</text>
+<text x="35" y="146" class="text-note" text-anchor="start" data-entity="cell-2-1">92.311</text>
+<text x="58" y="146" class="text-note" text-anchor="start" data-entity="cell-2-2">102.406</text>
+<text x="81" y="146" class="text-note" text-anchor="start" data-entity="cell-2-3">-7.594</text>
+<text x="116" y="146" class="text-note" text-anchor="start" data-entity="cell-2-4">-18.966</text>
+<text x="12" y="153" class="text-note" text-anchor="start" data-entity="cell-3-0">6850</text>
+<text x="35" y="153" class="text-note" text-anchor="start" data-entity="cell-3-1">142.311</text>
+<text x="58" y="153" class="text-note" text-anchor="start" data-entity="cell-3-2">52.406</text>
+<text x="81" y="153" class="text-note" text-anchor="start" data-entity="cell-3-3">-57.594</text>
+<text x="116" y="153" class="text-note" text-anchor="start" data-entity="cell-3-4">-68.966</text>
+<text x="12" y="163" class="text-note" text-anchor="start" data-entity="budget">m + h ≤ 194.717    /    110 normal consumes 121.372 vertical.</text>
+<text x="155" y="132" class="text-note" text-anchor="start" data-entity="strip-0">Y6000 – 6250     /     court FIRST radial   -89.706</text>
+<text x="155" y="138" class="text-note" text-anchor="start" data-entity="gap-0">Outer GROUND jamb   23     /     radial   -144.415</text>
+<text x="155" y="148" class="text-note" text-anchor="start" data-entity="strip-1">Y5875 – 6125     /     court FIRST radial   35.294</text>
+<text x="155" y="154" class="text-note" text-anchor="start" data-entity="gap-1">Outer GROUND jamb   148     /     radial   -19.415</text>
+<text x="155" y="163" class="text-note" text-anchor="start" data-entity="warning">Common gap    /    radial 265.879    /    full ring setback 193</text>
+<line x1="12" y1="169" x2="285" y2="169" class="line-profile" data-entity="foot"/>
+<text x="12" y="177" class="text-marker" text-anchor="start" data-entity="scope">Local mineral depth m below seat   +   heel and all upper layers h above. No through tie, capacity or assembly selected.</text>
+<text x="12" y="185" class="text-note" text-anchor="start" data-entity="next">Resolve the finite arch and seat junction, bearing footprint, anchorage and layer returns before assigning any support.</text>
+</svg>
