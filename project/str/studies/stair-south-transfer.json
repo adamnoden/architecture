@@ -1,0 +1,145 @@
+{
+  "schema": "str-stair-south-transfer/1",
+  "source": {
+    "gridBlob": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+    "caseDigest": "a7edddd924152e08e5508a04d258bdee093f35d94817249fea557de58569040b",
+    "bindingDigest": "419ba149a987df8d113b6c3053e162c546be97cd823225b725adccc861fa5bde",
+    "receiver": "pad/stair-south-seat/beam-seat",
+    "terminalCount": 47
+  },
+  "scope": "Unit downward action only. Conditional grid equilibrium. No assigned pile loads, vertical transfer, stiffness or capacity acceptance.",
+  "convention": "XY mm east/north. Up positive. [Fx,Fy,Fz,Mx,My,Mz] in kN and kNm per kN. External P13 side, balancing cut on that body.",
+  "wallOpeningsAboveLinkXMm": [
+    [
+      1350,
+      2250
+    ]
+  ],
+  "axis": [
+    2942.5,
+    2650
+  ],
+  "pad": [
+    2817.5,
+    2580,
+    3117.5,
+    2720
+  ],
+  "commonCapXYXYMm": [
+    3100,
+    2350,
+    3700,
+    2950
+  ],
+  "overlapMm": [
+    17.5,
+    140
+  ],
+  "westOfCapMm": 157.5,
+  "westOfCentreMm": 457.5,
+  "isolated": {
+    "P49": -0.3267857142857143,
+    "P51": 1.3267857142857142,
+    "compressionOnly": false
+  },
+  "pairs": {
+    "tested": 1326,
+    "containing": [],
+    "nearestStrictlyWest": {
+      "id": "P13",
+      "distanceMm": 2677.5186740712006
+    }
+  },
+  "headAxes": {
+    "P13": [
+      332.5,
+      3247.5
+    ],
+    "P50": [
+      3400,
+      1200
+    ],
+    "P51": [
+      3400,
+      2650
+    ],
+    "P49": [
+      4800,
+      2650
+    ]
+  },
+  "witness": {
+    "fractions": {
+      "P13": 0.1491442542787286,
+      "P50": 0.0614577185734761,
+      "P51": 0.7893980271477953
+    },
+    "residual": [
+      0,
+      0,
+      0,
+      0,
+      -5.551115123125783e-17,
+      0
+    ],
+    "compressionOnly": true
+  },
+  "cuts": {
+    "J": {
+      "origin": [
+        2817.5,
+        2650
+      ],
+      "external": [
+        0,
+        0,
+        0.1491442542787286,
+        0.08911369193154034,
+        0.37062347188264055,
+        0
+      ],
+      "balancingCut": [
+        0,
+        0,
+        -0.1491442542787286,
+        -0.08911369193154034,
+        -0.37062347188264055,
+        0
+      ]
+    },
+    "K": {
+      "origin": [
+        2817.5,
+        3247.5
+      ],
+      "external": [
+        0,
+        0,
+        0.1491442542787286,
+        0,
+        0.37062347188264055,
+        0
+      ],
+      "balancingCut": [
+        0,
+        0,
+        -0.1491442542787286,
+        0,
+        -0.37062347188264055,
+        0
+      ]
+    }
+  },
+  "gridZMm": [
+    -630,
+    -180
+  ],
+  "capZMm": [
+    -750,
+    -180
+  ],
+  "actualHeadReactions": null,
+  "belowPadLoadPathAccepted": false,
+  "structuralAcceptance": false,
+  "adopted": false
+}

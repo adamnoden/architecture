@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="168mm" viewBox="0 0 297 168" role="img" aria-labelledby="title desc" data-view-id="STR-STUDY-SOUTH" data-source-id="26ead6832922c23591b68e3143b7a8cc29608a5cc1edaac7612a24ff20ee214f" data-scale-denominator="25">
+<title id="title">Study stair south seat</title>
+<desc id="desc">Unit downward action only. Conditional grid equilibrium. No assigned pile loads, vertical transfer, stiffness or capacity acceptance.</desc>
+<style>.line-cut{stroke:#000000;stroke-width:0.5;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-profile{stroke:#000000;stroke-width:0.35;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-primary{stroke:#000000;stroke-width:0.25;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.line-secondary{stroke:#000000;stroke-width:0.18;fill:none;stroke-linecap:butt;stroke-linejoin:miter}.text-label{font-family:Arial, Helvetica, sans-serif;font-size:2.646px;font-weight:400;fill:#000000}.text-note{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:400;fill:#000000}.text-marker{font-family:Arial, Helvetica, sans-serif;font-size:2.293px;font-weight:700;fill:#000000}.dash-overhead{stroke-dasharray:3 1.5}.dash-datum{stroke-dasharray:6 1.5 1 1.5}.dash-provisional{stroke-dasharray:1 1}.fill-paper{fill:#ffffff;stroke:none}.fill-ink{fill:#000000;stroke:none}.fill-context{fill:#666666;stroke:none}.fill-faint{fill:#a6a6a6;stroke:none}</style>
+<text x="12" y="10" class="text-marker" text-anchor="start" data-entity="title">STR   /   STUDY STAIR     •     South seat to ground grid</text>
+<text x="12" y="16" class="text-note" text-anchor="start" data-entity="scope">Unit downward force at A   /   N up   /   selected axes in mm   /   1:25   /   conditional comparison only</text>
+<line x1="12" y1="21" x2="285" y2="21" class="line-profile" data-entity="top"/>
+<rect x="126.7" y="56.9" width="24" height="24" class="line-secondary fill-faint" data-entity="P51-cap"/>
+<rect x="115.4" y="66.1" width="12" height="5.6" class="line-secondary" data-entity="pad"/>
+<line x1="16" y1="45" x2="115.4" y2="45" class="line-profile" data-entity="study-L-north"/>
+<line x1="115.4" y1="45" x2="115.4" y2="68.9" class="line-profile" data-entity="study-L-return"/>
+<line x1="115.4" y1="68.9" x2="138.7" y2="68.9" class="line-profile" data-entity="study-north"/>
+<line x1="138.7" y1="68.9" x2="138.7" y2="126.9" class="line-profile" data-entity="cloak-west"/>
+<line x1="138.7" y1="68.9" x2="194.7" y2="68.9" class="line-secondary dash-datum" data-entity="east"/>
+<rect x="15.2" y="44.2" width="1.6" height="1.6" class="fill-ink" data-entity="dot-P13"/>
+<text x="14" y="40" class="text-marker" text-anchor="start" data-entity="label-P13">P13</text>
+<rect x="193.9" y="68.1" width="1.6" height="1.6" class="fill-ink" data-entity="dot-P49"/>
+<text x="192.7" y="63.9" class="text-marker" text-anchor="start" data-entity="label-P49">P49</text>
+<rect x="137.9" y="126.1" width="1.6" height="1.6" class="fill-ink" data-entity="dot-P50"/>
+<text x="131.7" y="121.9" class="text-marker" text-anchor="start" data-entity="label-P50">P50</text>
+<rect x="137.9" y="68.1" width="1.6" height="1.6" class="fill-ink" data-entity="dot-P51"/>
+<text x="136.7" y="63.9" class="text-marker" text-anchor="start" data-entity="label-P51">P51</text>
+<rect x="119.6" y="68.1" width="1.6" height="1.6" class="fill-ink" data-entity="dot-A"/>
+<text x="118.4" y="75.9" class="text-marker" text-anchor="start" data-entity="label-A">A</text>
+<rect x="114.6" y="68.1" width="1.6" height="1.6" class="fill-ink" data-entity="dot-J"/>
+<text x="108.4" y="62.9" class="text-marker" text-anchor="start" data-entity="label-J">J</text>
+<rect x="114.6" y="44.2" width="1.6" height="1.6" class="fill-ink" data-entity="dot-K"/>
+<text x="113.4" y="40" class="text-marker" text-anchor="start" data-entity="label-K">K</text>
+<line x1="56.7" y1="38" x2="92.7" y2="38" class="line-secondary dash-datum" data-entity="opening-0"/>
+<text x="56.7" y="35" class="text-note" text-anchor="start" data-entity="opening-label-0">900 opening in wall above</text>
+<text x="44" y="51" class="text-note" text-anchor="start" data-entity="north">study-L-north   /   2485</text>
+<text x="83.4" y="57" class="text-note" text-anchor="start" data-entity="return">study-L-return   /   597.5</text>
+<text x="153.7" y="63.9" class="text-note" text-anchor="start" data-entity="study">study-north</text>
+<text x="142.7" y="103" class="text-note" text-anchor="start" data-entity="cloak">cloak-west   /   1450</text>
+<text x="16" y="85" class="text-marker" text-anchor="start" data-entity="pad-label">A   /   stair-south-seat    (2942.5, 2650)</text>
+<text x="16" y="92" class="text-note" text-anchor="start" data-entity="offset">457.5 west of P51 centre   /   157.5 outside cap</text>
+<text x="16" y="99" class="text-note" text-anchor="start" data-entity="overlap">Pad outline overlaps shaded cap by 17.5 × 140 in plan only.</text>
+<text x="16" y="110" class="text-note" text-anchor="start" data-entity="span">P13 is the nearest head strictly west of A   /   2677.5</text>
+<text x="16" y="117" class="text-note" text-anchor="start" data-entity="gap">Vertical pad-to-grid transfer remains unproved.</text>
+<line x1="204" y1="27" x2="204" y2="137" class="line-profile" data-entity="division"/>
+<text x="211" y="32" class="text-marker" text-anchor="start" data-entity="pair">01    /    Isolated line fails</text>
+<text x="211" y="40" class="text-note" text-anchor="start" data-entity="pair-result">P49   -0.326786       P51   1.326786</text>
+<text x="211" y="47" class="text-note" text-anchor="start" data-entity="none">No containing pair among 1326 tested.</text>
+<text x="211" y="60" class="text-marker" text-anchor="start" data-entity="three">02    /    Possible fractions only</text>
+<text x="211" y="68" class="text-note" text-anchor="start" data-entity="fraction-P13">P13     0.149144</text>
+<text x="211" y="75" class="text-note" text-anchor="start" data-entity="fraction-P50">P50     0.061458</text>
+<text x="211" y="82" class="text-note" text-anchor="start" data-entity="fraction-P51">P51     0.789398</text>
+<text x="211" y="96" class="text-marker" text-anchor="start" data-entity="cut">03    /    P13 side, external actions</text>
+<text x="211" y="103" class="text-note" text-anchor="start" data-entity="units">Fz in kN   /   Mx, My in kNm per kN</text>
+<text x="211" y="112" class="text-note" text-anchor="start" data-entity="cut-J">J    0.149144   /   0.089114   /   0.370623</text>
+<text x="211" y="120" class="text-note" text-anchor="start" data-entity="cut-K">K    0.149144   /   0   /   0.370623</text>
+<text x="211" y="129" class="text-note" text-anchor="start" data-entity="balance">Balancing cut takes opposite signs.</text>
+<line x1="12" y1="143" x2="285" y2="143" class="line-profile" data-entity="foot"/>
+<text x="12" y="151" class="text-marker" text-anchor="start" data-entity="interpret">My is torsion on the north–south return and bending on the transverse link only for a single route.</text>
+<text x="12" y="158" class="text-note" text-anchor="start" data-entity="limit">Parallel paths share the aggregate demand. Joint continuity, reinforcement, anchorage, pile reactions and resistance remain unresolved.</text>
+</svg>
