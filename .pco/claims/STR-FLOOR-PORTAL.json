@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 114,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5ab02d19-0382-4467-94c2-74bafa754c80",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T21:54:04.631Z",
-  "heartbeatAt": "2026-12-22T23:27:29.438Z",
-  "expiresAt": "2026-12-23T01:27:29.438Z",
+  "heartbeatAt": "2026-12-22T23:33:38.979Z",
+  "expiresAt": "2026-12-22T23:33:38.979Z",
   "branch": "work/str-seats-20261222",
   "predecessor": {
     "leaseId": "80a06742-a945-448d-a0e0-38fa95a06466",
@@ -36,5 +36,7 @@
   "checkpoint": {
     "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 23:27 UTC resumed monitoring after interruption. Lease and exact head and base verified live. Original full health active, all other completed checks green.",
     "next": "Supervise run 51180819813 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  }
+  },
+  "releasedAt": "2026-12-22T23:33:38.979Z",
+  "releaseReason": "completed"
 }
