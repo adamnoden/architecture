@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 108,
-  "state": "released",
-  "leaseId": "643d0e71-95fc-4fd4-a5e4-5115c48fdfcf",
+  "generation": 109,
+  "state": "claimed",
+  "leaseId": "79449f21-afc8-424f-99a6-2dabcb2c758c",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-22T12:28:12.597Z",
-  "heartbeatAt": "2026-12-22T13:43:44.596Z",
-  "expiresAt": "2026-12-22T13:43:44.596Z",
-  "branch": "work/str-east-heel-20261222",
+  "claimedAt": "2026-12-22T13:46:05.913Z",
+  "heartbeatAt": "2026-12-22T13:46:05.913Z",
+  "expiresAt": "2026-12-22T15:46:05.913Z",
+  "branch": "work/str-study-base-20261222",
   "predecessor": {
-    "leaseId": "5af03853-d4b4-4966-8bfb-157d19bf4864",
-    "generation": 107,
-    "branch": "work/str-study-stair-cut-20261222",
-    "pr": 1835,
+    "leaseId": "643d0e71-95fc-4fd4-a5e4-5115c48fdfcf",
+    "generation": 108,
+    "branch": "work/str-east-heel-20261222",
+    "pr": 1836,
     "checkpoint": {
-      "evidence": "PR #1835 head 27941ca9e12e1a7062ea6bfc576d82e96762dc84 on 0ebdd6ef. Health 157602819368 in Check repository health at 12:21 UTC. Prior successful workflows retained, no bypass of pending preflight.",
-      "next": "Supervise run 51045118677 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. 13:33 UTC health job active at 59 minutes. 23 successful jobs unchanged. No publication until final preflight and fresh local gate.",
+      "next": "Supervise run 51058744273 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
   "recoverySource": {
-    "leaseId": "5af03853-d4b4-4966-8bfb-157d19bf4864",
-    "generation": 107,
-    "branch": "work/str-study-stair-cut-20261222",
-    "pr": 1835,
+    "leaseId": "643d0e71-95fc-4fd4-a5e4-5115c48fdfcf",
+    "generation": 108,
+    "branch": "work/str-east-heel-20261222",
+    "pr": 1836,
     "checkpoint": {
-      "evidence": "PR #1835 head 27941ca9e12e1a7062ea6bfc576d82e96762dc84 on 0ebdd6ef. Health 157602819368 in Check repository health at 12:21 UTC. Prior successful workflows retained, no bypass of pending preflight.",
-      "next": "Supervise run 51045118677 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. 13:33 UTC health job active at 59 minutes. 23 successful jobs unchanged. No publication until final preflight and fresh local gate.",
+      "next": "Supervise run 51058744273 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
-  },
-  "pr": 1836,
-  "checkpoint": {
-    "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. 13:33 UTC health job active at 59 minutes. 23 successful jobs unchanged. No publication until final preflight and fresh local gate.",
-    "next": "Supervise run 51058744273 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "releasedAt": "2026-12-22T13:43:44.596Z",
-  "releaseReason": "completed"
+  }
 }
