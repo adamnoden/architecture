@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T12:28:12.597Z",
-  "heartbeatAt": "2026-12-22T12:28:12.597Z",
-  "expiresAt": "2026-12-22T14:28:12.597Z",
+  "heartbeatAt": "2026-12-22T12:35:05.350Z",
+  "expiresAt": "2026-12-22T14:35:05.350Z",
   "branch": "work/str-east-heel-20261222",
   "predecessor": {
     "leaseId": "5af03853-d4b4-4966-8bfb-157d19bf4864",
@@ -31,5 +31,10 @@
       "evidence": "PR #1835 head 27941ca9e12e1a7062ea6bfc576d82e96762dc84 on 0ebdd6ef. Health 157602819368 in Check repository health at 12:21 UTC. Prior successful workflows retained, no bypass of pending preflight.",
       "next": "Supervise run 51045118677 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1836,
+  "checkpoint": {
+    "evidence": "PR #1836 head 533a765e30246b650490cf9d95457a0b47423fcb on db376a24. Validation 51058744273, editor 51058744286 and wind 51058744282 started for verified head and base. Three local tests, types and coverage passed.",
+    "next": "Supervise run 51058744273 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
