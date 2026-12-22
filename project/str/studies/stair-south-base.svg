@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1080">
+<title>Study stair south bearing · geometry only</title>
+<rect width="1500" height="1080" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#19364a">
+<text x="36" y="42" font-size="27" fill="#19364a">STR    /    Study stair     ·     South bearing to ground grid</text>
+<text x="1040" y="41" font-size="17" fill="#a1411d">GEOMETRY ONLY    /    mm    /    UNADOPTED</text>
+<path d="M36 61 L1464 61" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="36" y="96" font-size="20" fill="#19364a">01    Y–Z through A    /    X2942.5</text>
+<text x="36" y="124" font-size="16" fill="#a1411d">Paired-endplate steel case only</text>
+<rect x="83.1" y="836.34" width="97.8" height="73.35" fill="#e7edf2" stroke="#19364a"/>
+<rect x="114.477" y="811.89" width="35.045" height="24.45" fill="#d4eee8" stroke="#19364a"/>
+<rect x="120.59" y="285.335" width="22.82" height="526.555" fill="#fff5ea" stroke="#19364a"/>
+<rect x="120.59" y="243.02" width="22.82" height="42.3148" fill="#e7edf2" stroke="#19364a"/>
+<path d="M132 187.6 L132 909.69" stroke="#00695e" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M57 187.6 L204 187.6" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="211" y="192.60000000000002" font-size="16" fill="#19364a">FFL   Z3800</text>
+<path d="M57 243.02 L204 243.02" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="211" y="248.01999999999998" font-size="16" fill="#19364a">Edge top   Z3460</text>
+<path d="M57 285.335 L204 285.335" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="211" y="290.3348" font-size="16" fill="#19364a">Soffit   Z3200.4</text>
+<path d="M57 807 L204 807" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="211" y="812.0" font-size="16" fill="#19364a">Ground FFL   Z0</text>
+<path d="M57 836.34 L204 836.34" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="211" y="841.34" font-size="16" fill="#19364a">Grid top   Z-180</text>
+<path d="M57 909.69 L204 909.69" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="211" y="914.69" font-size="16" fill="#19364a">Grid bottom   Z-630</text>
+<text x="36" y="343" font-size="20" fill="#00695e">A</text>
+<path d="M58 336 L132 336" stroke="#00695e" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="175" y="343" font-size="16" fill="#19364a">Y2650</text>
+<text x="175" y="393" font-size="17" fill="#a1411d">Projected core</text>
+<text x="175" y="422" font-size="16" fill="#19364a">140 wide</text>
+<text x="175" y="461" font-size="16" fill="#19364a">Pad depth and bed</text>
+<text x="175" y="484" font-size="16" fill="#19364a">remain unlocated.</text>
+<text x="175" y="524" font-size="16" fill="#19364a">No continuous</text>
+<text x="175" y="547" font-size="16" fill="#19364a">contact assumed.</text>
+<text x="36" y="960" font-size="16" fill="#a1411d">Separate RC datum    /    no steel seat inferred</text>
+<text x="36" y="986" font-size="16" fill="#19364a">FFL 3450   ·   slab 3170 – 3370</text>
+<path d="M438 84 L438 1000" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="465" y="96" font-size="20" fill="#19364a">02    Ground plan    /    north up</text>
+<text x="1020" y="96" font-size="17" fill="#00695e">Pad 300 × 140    /    A (2942.5, 2650)</text>
+<rect x="1072.3" y="364" width="353.7" height="216" fill="#e7edf2" stroke="#9eb3c2"/>
+<rect x="964.3" y="148" width="216" height="324" fill="#e7edf2" stroke="#9eb3c2"/>
+<rect x="490" y="218.2" width="54" height="77.4" fill="#d4eee8" stroke="#19364a"/>
+<rect x="868" y="218.2" width="204.3" height="77.4" fill="#d4eee8" stroke="#19364a"/>
+<rect x="1033.6" y="256.9" width="77.4" height="215.1" fill="#d4eee8" stroke="#19364a"/>
+<rect x="1072.3" y="433.3" width="353.7" height="77.4" fill="#d4eee8" stroke="#19364a"/>
+<rect x="490" y="231.7" width="54" height="50.4" fill="white" stroke="#19364a"/>
+<rect x="868" y="231.7" width="204.3" height="50.4" fill="white" stroke="#19364a"/>
+<rect x="1047.1" y="256.9" width="50.4" height="215.1" fill="white" stroke="#19364a"/>
+<rect x="1072.3" y="446.8" width="353.7" height="50.4" fill="white" stroke="#19364a"/>
+<rect x="544" y="215.5" width="9" height="82.8" fill="#a1411d" stroke="#19364a"/>
+<rect x="859" y="215.5" width="9" height="82.8" fill="#a1411d" stroke="#19364a"/>
+<rect x="1072.3" y="446.8" width="108" height="50.4" fill="#ffdbbc" stroke="#a1411d"/>
+<rect x="1090.79" y="446.8" width="53.028" height="50.4" fill="none" stroke="#00695e"/>
+<path d="M1117.3 396.4 L1117.3 533.2" stroke="#00695e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="511.6" y="176" font-size="16" fill="#19364a">Study frame   /   rough 900</text>
+<path d="M868 324 L1072.3 324" stroke="#a1411d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M868 317 L868 331" stroke="#a1411d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M1072.3 317 L1072.3 331" stroke="#a1411d" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="878.8" y="353" font-size="16" fill="#a1411d">ΔX 567.5</text>
+<text x="526" y="409" font-size="17" fill="#a1411d">Frame to pad    /    ΔY 412.5</text>
+<text x="526" y="447" font-size="16" fill="#19364a">J (2817.5, 2650)</text>
+<path d="M700 442 L1072.3 472" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="1213" y="265" font-size="17" fill="#19364a">Grid return</text>
+<text x="1213" y="291" font-size="16" fill="#19364a">Core 140</text>
+<text x="1213" y="317" font-size="17" fill="#00695e">Base 215</text>
+<text x="1213" y="349" font-size="16" fill="#00695e">A   /   beam contact</text>
+<text x="1213" y="405" font-size="16" fill="#a1411d">Orange   /   pad</text>
+<text x="516" y="568" font-size="16" fill="#19364a">Grid Y2350 – 2950    /    wall and girder continue east to X4800</text>
+<path d="M466 597 L1464 597" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="466" y="630" font-size="20" fill="#19364a">03    Mineral base    /    Y–Z at A</text>
+<rect x="484" y="705" width="138.6" height="10.8" fill="#e7edf2" stroke="#19364a"/>
+<rect x="777.4" y="705" width="138.6" height="10.8" fill="#e7edf2" stroke="#19364a"/>
+<rect x="484" y="715.8" width="138.6" height="46.8" fill="#f1e5d1" stroke="#19364a"/>
+<rect x="777.4" y="715.8" width="138.6" height="46.8" fill="#f1e5d1" stroke="#19364a"/>
+<rect x="484" y="762.6" width="138.6" height="72" fill="#d4eee8" stroke="#19364a"/>
+<rect x="777.4" y="762.6" width="138.6" height="72" fill="#d4eee8" stroke="#19364a"/>
+<rect x="484" y="834.6" width="138.6" height="144" fill="#e7edf2" stroke="#19364a"/>
+<rect x="777.4" y="834.6" width="138.6" height="144" fill="#e7edf2" stroke="#19364a"/>
+<rect x="622.6" y="827.4" width="154.8" height="7.2" fill="#19364a" stroke="#19364a"/>
+<rect x="622.6" y="780.6" width="154.8" height="46.8" fill="#f5ccb2" stroke="#19364a"/>
+<rect x="622.6" y="773.4" width="154.8" height="7.2" fill="#19364a" stroke="#19364a"/>
+<rect x="622.6" y="726.6" width="154.8" height="46.8" fill="#f5ccb2" stroke="#19364a"/>
+<rect x="649.6" y="662" width="100.8" height="64.6" fill="white" stroke="#19364a"/>
+<rect x="484" y="834.6" width="432" height="144" fill="#e7edf2" stroke="#19364a"/>
+<text x="478" y="687" font-size="16" fill="#19364a">FFL 0</text>
+<text x="807" y="687" font-size="16" fill="#19364a">Z-30 neck</text>
+<text x="492" y="745" font-size="16" fill="#19364a">Screed</text>
+<text x="492" y="808" font-size="16" fill="#19364a">Cellular glass</text>
+<text x="648" y="761" font-size="16" fill="#19364a">Mineral</text>
+<text x="648" y="815" font-size="16" fill="#19364a">Mineral</text>
+<text x="795" y="832" font-size="16" fill="#19364a">Z-180</text>
+<text x="506" y="884" font-size="16" fill="#19364a">Common grid / slab zone    ·    grid continues</text>
+<text x="506" y="910" font-size="16" fill="#19364a">No reinforcement or pour continuity inferred.</text>
+<text x="484" y="1007" font-size="16" fill="#19364a">DPC Y2542.5 – 2757.5    /    beds shown dark</text>
+<text x="980" y="630" font-size="20" fill="#19364a">04    J    /    base and core overlaps</text>
+<rect x="1022.55" y="663.6" width="184.9" height="206.4" fill="none" stroke="#00695e"/>
+<rect x="1115" y="777.55" width="309.6" height="184.9" fill="none" stroke="#00695e"/>
+<rect x="1115" y="777.55" width="92.45" height="92.45" fill="#d4eee8" stroke="#00695e"/>
+<rect x="1054.8" y="663.6" width="120.4" height="206.4" fill="none" stroke="#a1411d"/>
+<rect x="1115" y="809.8" width="309.6" height="120.4" fill="none" stroke="#a1411d"/>
+<rect x="1115" y="809.8" width="60.2" height="60.2" fill="#fff5ea" stroke="#a1411d"/>
+<path d="M1207.45 962.45 L1207.45 777.55" stroke="#a1411d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1230" y="697" font-size="17" fill="#19364a">Overlap sides</text>
+<text x="1230" y="724" font-size="16" fill="#00695e">Base 107.5</text>
+<text x="1230" y="751" font-size="16" fill="#a1411d">Core 70</text>
+<text x="1230" y="837" font-size="16" fill="#19364a">Trial cut X2925</text>
+<text x="1230" y="862" font-size="15" fill="#19364a">A  +17.5 east</text>
+<text x="1230" y="897" font-size="16" fill="#a1411d">1 mm opening</text>
+<text x="1230" y="922" font-size="16" fill="#a1411d">215 mm² strip</text>
+<text x="980" y="1007" font-size="16" fill="#19364a">Plan intersection supplies no unit bond or lap.</text>
+<path d="M36 1024 L1464 1024" stroke="#19364a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="36" y="1058" font-size="18" fill="#19364a">HOLD    /    Locate the pad and beds, corner units and moisture return, then detail the reinforced grid joint. No capacity or floor choice.</text>
+</g></svg>
