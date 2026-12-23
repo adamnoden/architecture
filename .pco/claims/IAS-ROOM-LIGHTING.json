@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T02:29:54.385Z",
-  "heartbeatAt": "2026-12-23T02:29:54.385Z",
-  "expiresAt": "2026-12-23T04:29:54.385Z",
+  "heartbeatAt": "2026-12-23T02:37:42.070Z",
+  "expiresAt": "2026-12-23T04:37:42.070Z",
   "branch": "work/ias-study-feed-20261223",
   "predecessor": {
     "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
@@ -25,5 +25,9 @@
       "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
       "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
     }
+  },
+  "checkpoint": {
+    "evidence": "02:37 UTC local Study stock feed f460d0c07a6e6560 and plate rendered. First reach fails by 25.60 mm even at favourable nose leading end. Source kit and circuit replay in progress. No splice or design change.",
+    "next": "Finish adversarial and source regression, verify staged tree, then exact-head CI for the held comparison."
   }
 }
