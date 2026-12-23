@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T02:29:54.385Z",
-  "heartbeatAt": "2026-12-23T03:10:42.587Z",
-  "expiresAt": "2026-12-23T05:10:42.587Z",
+  "heartbeatAt": "2026-12-23T03:21:46.852Z",
+  "expiresAt": "2026-12-23T05:21:46.852Z",
   "branch": "work/ias-study-feed-20261223",
   "predecessor": {
     "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
@@ -27,7 +27,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:10 UTC six jobs green on e40b9104 including both editors and native evidence. Full repository health in progress on unchanged base. Await aggregate and late gate.",
+    "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:21 UTC health still running in run 51231558088. Remaining six checks green and base unchanged. Keep old event superseded.",
     "next": "Supervise run 51231558088 and associated workflows, verify main and review state and exact local merge-check before any integration."
   },
   "pr": 1845
