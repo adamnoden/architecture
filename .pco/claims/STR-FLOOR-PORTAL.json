@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-22T23:35:36.589Z",
-  "heartbeatAt": "2026-12-22T23:51:02.310Z",
-  "expiresAt": "2026-12-23T01:51:02.310Z",
+  "heartbeatAt": "2026-12-23T00:01:59.379Z",
+  "expiresAt": "2026-12-23T02:01:59.379Z",
   "branch": "work/str-limits-20261222",
   "predecessor": {
     "leaseId": "5ab02d19-0382-4467-94c2-74bafa754c80",
@@ -34,7 +34,7 @@
   },
   "pr": 1843,
   "checkpoint": {
-    "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23:51 UTC early publication passed, four validations active including pinned contour. Three editor and one wind jobs green, main unchanged.",
+    "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23 Dec 00:02 UTC native evidence and finite joint editor passed. Ground loads and health active. 11 wind and 4 browser jobs green.",
     "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
