@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T00:41:14.172Z",
-  "heartbeatAt": "2026-12-23T00:48:09.861Z",
-  "expiresAt": "2026-12-23T02:48:09.861Z",
+  "heartbeatAt": "2026-12-23T00:57:57.426Z",
+  "expiresAt": "2026-12-23T02:57:57.426Z",
   "branch": "work/had-cassette-20261223",
   "predecessor": {
     "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
@@ -28,7 +28,7 @@
   },
   "pr": 1844,
   "checkpoint": {
-    "evidence": "PR #1844 head f60350d1333eac67f5a86992747c4b7616181279 on 5cb09c71. 00:48 UTC current compiler and plate replay passed, 27 native tests, typecheck and CCR clean. Verified exact head and base, hosted validation queued.",
+    "evidence": "PR #1844 head f60350d1333eac67f5a86992747c4b7616181279 on 5cb09c71. 00:57 UTC independent review held original head for superseded P0 binding. Rebinding live independent branch, incident path cases and drain before new exact-head CI. Do not merge f60350d1.",
     "next": "Supervise run 51211872868 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
