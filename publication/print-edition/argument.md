@@ -34,9 +34,11 @@ It is worth drawing the same plan for a person recovering from an injury or help
 
 This is the principle of selective permanence. The architect decides where continuity is valuable and where change is probable, then gives the two a means of coexisting. The decision might be as small as where to stop the plaster.
 
+Permanent fabric should not be the routine distribution or attachment zone for systems renewed more often. Necessary crossings and fixings should be sparse, deliberate, concentrated where practical and documented. There is no objection to a sound mechanical fixing in its proper place.
+
 ## reckoning
 
-There is a cost to keeping options open. A sleeve fitted while a wall is being built might add very little to the work. A service passage running the length of a house takes floor area on the day the house is occupied and on every day thereafter. Its benefits may never be realised.
+There is a cost to keeping options open. A sleeve fitted while a wall is being built might add very little to the work. A service passage running the length of a house takes floor area on the day the house is occupied and on every day thereafter. Its benefits may never be realised. The provision should be proportionate to the frequency and consequence of the work and the difficulty of providing it later.
 
 The proper comparison begins with a well-made conventional detail and a credible account of its repair. Suppose the finish over a pipe would in any case be renewed when the pipe is replaced. Only the extra work attributable to reaching the pipe can be counted as a saving. If the finish is likely to be renewed much earlier, that may be the occasion to inspect the pipe and arrange the two jobs together.
 
@@ -62,9 +64,11 @@ In the proposal overleaf the masonry opening outlasts the window. The trim can b
 
 A standard fixing in an accessible position may be a better inheritance than a special clip whose release depends on a tool nobody else possesses. Where a special part earns its place, a dimensioned drawing and a practicable way of making another become part of the provision.
 
+A small number of durable engineered anchors can carry a rail for future linings or joinery, allowing them to change without each generation drilling the masonry again. Ordinary parts and tools remain the presumption; controlled manufacture can make replaceable work easier to reproduce. Skilled site craft should be spent where it creates architectural value, rather than in rescuing an unresolved repeated fixing.
+
 ## installed
 
-@window-in-place | Masonry opening, trim and window frame in their assembled relationship | The window in place. | The trim finishes the edge of the opening. In the selected architectural arrangement it is intended to come away without cutting the surrounding finish.
+@window-in-place | Masonry opening, trim and window frame in their assembled relationship | The window in place. | The trim finishes the edge of the opening but does not support the frame. In the selected architectural arrangement it is intended to come away without cutting the surrounding finish.
 
 ## removed
 
@@ -94,7 +98,7 @@ A bedroom that sheds the heat of the day through open windows may work well on a
 
 Before deciding how much equipment to provide, establish how much heat can be kept out. The position and extent of the glass, the depth of the reveal and the shade available at the hours when the sun reaches that elevation all bear on the answer. Shade that leaves the room dependent on electric light throughout the day has a cost of its own.
 
-The test needs an actual site and credible weather, including hotter summers during the life of the house. It needs a plausible account of how people will use the room. Where the building alone cannot maintain healthy conditions, provide the necessary active systems and give them a practicable route for maintenance.
+The test needs an actual site and credible future weather, including hotter summers during the life of the house. It needs a plausible account of how people will use the room. The same forward judgement applies to other site-specific hazards, such as flooding, where changes to levels and drainage would be difficult later. Where the building alone cannot maintain healthy conditions, provide the necessary active systems and give them a practicable route for maintenance.
 
 There is a further question about time. If those systems stop, how quickly does the room become difficult or dangerous to occupy? A place that remains tolerable for longer gives somebody time to respond. The answer requires calculation, including the circumstances of occupants least able to move to another room.
 
@@ -120,7 +124,7 @@ The most extensive work carried out in a room during its first twenty years may 
 
 In a drawing of a study it is easy to move a chair a little to one side. In the room the chair may already have been moved to escape the reflection of the window in a screen. Moving it again can put the sitter in the path of the door. It is worth finding out how much of the apparent freedom in the plan has already been spent in making the room bearable.
 
-Repose begins with the physical conditions of occupation. Fresh air should be obtainable without an intolerable disturbance from outside. There should be enough light for the task and somewhere for the eye to rest away from glare. A person seated for a long time may be particularly aware of a cold surface or a small current of air. The temperature at a thermostat on the other side of the room tells only part of that story.
+Repose is the architectural aim of minimising unnecessary vigilance in the house, beginning with the physical conditions of occupation. Fresh air should be obtainable without an intolerable disturbance from outside. There should be enough light for the task and somewhere for the eye to rest away from glare. A person seated for a long time may be particularly aware of a cold surface or a small current of air. The temperature at a thermostat on the other side of the room tells only part of that story.
 
 ## control
 
@@ -130,7 +134,7 @@ A blind within reach can restore that choice as the light changes. Its usefulnes
 
 There is evidence bearing on perceived control, privacy and the way people respond to interiors.[7] Repose is an architectural judgement drawing on that work. It has no single clinical measure. A room full of books and objects can be an easy place in which to settle when its entrances and places of retreat are clear, and its occupants can make small adjustments without having to understand the workings of the entire house.
 
-A switch at the door makes good sense on entering a room. It may be very inconvenient when the last person to leave is reading in bed. Decisions about the position and grouping of controls belong with the drawing of the furnished room.
+An apparently adequate passage or fitting may still demand repeated contortion or a careful workaround. In those cases it helps to draw and test the action rather than the dimension alone. The benefit of any change should justify the space or complexity it introduces.
 
 ## weight
 
@@ -148,11 +152,13 @@ The pair of views that follows holds the position of the observer and the furnit
 
 ## timber
 
-@study-timber | The same eye-level view with a removable timber lining | The study: timber treatment. | Neither treatment is selected. A grip check for the proposed hung window-bay face failed. Loaded handling remains unproved. The images cannot establish the tactile, lighting or acoustic qualities of a built interior.
+@study-timber | The same eye-level view with a removable timber lining | The study: timber treatment. | Neither treatment is selected. A grip check for the inherited hung window-bay proposal failed. The separate revised trial remains unproved under load. These images cannot establish the tactile, lighting or acoustic qualities of a built interior.
 
 ## lining
 
-The window bay exposes a difficulty that is invisible in the view. To lift a hung face off its rail one must first take hold of it. In the detail studied, the space above the face was twenty millimetres. The assumed fingers needed twenty-five. The side joint offered three millimetres and the space behind the face only sixteen and a half. More lift would have left the first operation just as difficult.
+The window bay exposes a difficulty that is invisible in the view. To lift a hung face off its rail one must first take hold of it. In the inherited arrangement the space above the face was twenty millimetres; the assumed fingers needed twenty-five. Neither the side joint nor the space behind the face admitted that grip. More lift would have left the first operation just as difficult.
+
+The inherited hung arrangement was rejected for the prototype. The preferred revision for a guarded full-scale dry trial sits on independent lower supports, uses five accessible screws and two ordinary pulls, and requires no lift. Handling under load and the appearance of the revised detail remain unproved. The fixed treatment, with its separate screwed service cover, provides equivalent access to the services actually mapped here. It is the potentially renewable decorative finish that the alternative must justify.
 
 A lining intended for repeated removal has to work just as well between visits. Removable pieces must seat properly and remain quiet; a heavy lining needs a safe way to be handled. Continuous acoustic, fire and moisture performance cannot be surrendered simply in order to reach a fixing.
 
