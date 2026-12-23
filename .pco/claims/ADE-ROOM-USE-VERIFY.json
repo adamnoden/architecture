@@ -1,42 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-VERIFY",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "72ceae1c-6674-43d7-bb02-28f20e0c3d19",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "07c87c08-e292-401d-af82-55d7a13be712",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study editor verification takeover 20261213"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-13T15:07:30.518Z",
-  "heartbeatAt": "2026-12-13T16:12:07.990Z",
-  "expiresAt": "2026-12-13T16:12:07.990Z",
-  "branch": "work/wick-study-verify-takeover-20261213-g4",
-  "note": "Owner-directed recovery of expired independent VERIFY lease; private inverse only, admission stays closed",
+  "claimedAt": "2026-12-23T21:47:29.000Z",
+  "heartbeatAt": "2026-12-23T21:47:29.000Z",
+  "expiresAt": "2026-12-24T00:47:29.000Z",
+  "branch": "work/study-hosted-evidence-20261223",
+  "note": "Owner-approved private hosted verification tooling only. Independent nonauthor dispatch and review required. Study off, no VERIFY closure or Pages admission.",
   "predecessor": {
-    "leaseId": "6a47a778-33a1-4eb3-a116-907802752f33",
-    "generation": 3,
-    "branch": "work/wick-study-verify-recovery-20261212",
+    "leaseId": "72ceae1c-6674-43d7-bb02-28f20e0c3d19",
+    "generation": 4,
+    "branch": "work/wick-study-verify-takeover-20261213-g4",
     "checkpoint": {
-      "evidence": "Closed 1774 c2e5bdc green exact before 560ccabe; new STR binding changes embedded Study basis despite disjoint file paths",
-      "next": "Independently re-pin closed Study and safe family-bath artifact proof to actual main; keep public flag false and no PR binding until authorized rollback operator proved"
+      "evidence": "Prior VERIFY generation 3 expired; integration draft #1789 fda670ed closed assembly/Chrome evidence remains separate",
+      "next": "Independently recover exact closed artifact and rehearse its private inverse without public Pages dispatch",
+      "blocker": "No verified standby; recheck present environment and actual-main evidence before admission"
     }
   },
   "recoverySource": {
-    "leaseId": "d098e86a-6bfb-4fd9-8a95-16fffb6bccc0",
-    "generation": 1,
-    "branch": "work/ade-room-use-20261211",
-    "pr": 1751,
+    "leaseId": "72ceae1c-6674-43d7-bb02-28f20e0c3d19",
+    "generation": 4,
+    "branch": "work/wick-study-verify-takeover-20261213-g4",
     "checkpoint": {
-      "evidence": "Draft #1751 exact107c2eab7c86f0a2ca94780b67886104b123202a reconciles main7f458495; app/native inputs identical cd6e405c Chrome19 proof; new-head global CI pending",
-      "next": "Commander monitors full repository CI and registration #1746; retain feature draft, no public deployment; no source edits unless actual failure"
+      "evidence": "Prior VERIFY generation 3 expired; integration draft #1789 fda670ed closed assembly/Chrome evidence remains separate",
+      "next": "Independently recover exact closed artifact and rehearse its private inverse without public Pages dispatch",
+      "blocker": "No verified standby; recheck present environment and actual-main evidence before admission"
     }
-  },
-  "checkpoint": {
-    "evidence": "Prior VERIFY generation 3 expired; integration draft #1789 fda670ed closed assembly/Chrome evidence remains separate",
-    "next": "Independently recover exact closed artifact and rehearse its private inverse without public Pages dispatch",
-    "blocker": "No verified standby; recheck present environment and actual-main evidence before admission"
-  },
-  "releasedAt": "2026-12-13T16:12:07.990Z",
-  "releaseReason": "handoff"
+  }
 }
