@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 6,
-  "state": "released",
-  "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
+  "generation": 7,
+  "state": "claimed",
+  "leaseId": "1d60ce8f-a339-41ef-a1f4-b77385881f36",
   "holder": {
     "kind": "chatgpt",
-    "label": "Wick Study private draft adapter"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-15T20:26:45.456Z",
-  "heartbeatAt": "2026-12-15T22:26:52.418Z",
-  "expiresAt": "2026-12-15T22:26:52.418Z",
-  "checkpoint": {
-    "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
-    "next": "Wait for exact protected validation, keep public Study off"
-  },
-  "branch": "work/wick-study-draft-lock-20261215",
-  "note": "Owner-directed continuation of released DRAFT; isolated private save-lock adapter and regression, no public routing or lifecycle change",
+  "claimedAt": "2026-12-23T05:35:36.060Z",
+  "heartbeatAt": "2026-12-23T05:35:36.060Z",
+  "expiresAt": "2026-12-23T07:35:36.060Z",
+  "branch": "work/ade-draft-snapshot-20261223",
+  "note": "Owner-directed private DRAFT continuation. Bind reviewed action before asynchronous grant and test current adapter lifecycle. No release, public or UI change.",
   "predecessor": {
-    "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
-    "generation": 5,
-    "branch": "work/wick-study-draft-core-20261215",
-    "pr": 1814,
+    "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
+    "generation": 6,
+    "branch": "work/wick-study-draft-lock-20261215",
+    "pr": 1816,
     "checkpoint": {
-      "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
-      "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
+      "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
+      "next": "Wait for exact protected validation, keep public Study off"
     }
   },
   "recoverySource": {
-    "leaseId": "8cd21d3c-9c6c-4ab8-9b35-3c3da3d761a3",
-    "generation": 5,
-    "branch": "work/wick-study-draft-core-20261215",
-    "pr": 1814,
+    "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
+    "generation": 6,
+    "branch": "work/wick-study-draft-lock-20261215",
+    "pr": 1816,
     "checkpoint": {
-      "evidence": "Exact three-file draft core 2261fafc; independent 7/7 unit tests and private two-UI-writer receipt",
-      "next": "Complete normal protected validation; keep DRAFT lifecycle and public admission open"
+      "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
+      "next": "Wait for exact protected validation, keep public Study off"
     }
-  },
-  "pr": 1816,
-  "releasedAt": "2026-12-15T22:26:52.418Z",
-  "releaseReason": "handoff"
+  }
 }
