@@ -1,45 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
-  "generation": 5,
-  "state": "released",
-  "leaseId": "8af630ba-531e-46eb-a803-af9a16d0c625",
+  "generation": 6,
+  "state": "claimed",
+  "leaseId": "447b67cf-5c85-4de5-b725-d380b89518f5",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-23T06:50:44.133Z",
-  "heartbeatAt": "2026-12-23T08:42:47.773Z",
-  "expiresAt": "2026-12-23T08:42:47.773Z",
-  "branch": "work/ade-study-entry-20261223",
-  "note": "Directed private Study entry validation comparison against warm cache and resident effects only. No public admission, pins, release or VERIFY closure.",
+  "claimedAt": "2026-12-23T18:25:26.000Z",
+  "heartbeatAt": "2026-12-23T18:25:26.000Z",
+  "expiresAt": "2026-12-23T21:25:26.000Z",
+  "branch": "work/study-file-read-20261223",
+  "note": "Owner-directed private import pre-read withdrawal fix, dual entry checks and narrow regressions. No admission, pins or VERIFY.",
   "predecessor": {
-    "leaseId": "7f440fd4-acbd-43ab-a7a4-0dd8f424e526",
-    "generation": 4,
-    "branch": "work/gzr-09-study-editor-20261213",
-    "pr": 1789,
+    "leaseId": "8af630ba-531e-46eb-a803-af9a16d0c625",
+    "generation": 5,
+    "branch": "work/ade-study-entry-20261223",
+    "pr": 1848,
     "checkpoint": {
-      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-      "blocker": "Local executor offline. Study production admission remains disabled."
+      "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 08:36:36 UTC repository health still running with no failure. Base unchanged, four primary jobs green.",
+      "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
   "recoverySource": {
-    "leaseId": "7f440fd4-acbd-43ab-a7a4-0dd8f424e526",
-    "generation": 4,
-    "branch": "work/gzr-09-study-editor-20261213",
-    "pr": 1789,
+    "leaseId": "8af630ba-531e-46eb-a803-af9a16d0c625",
+    "generation": 5,
+    "branch": "work/ade-study-entry-20261223",
+    "pr": 1848,
     "checkpoint": {
-      "evidence": "Exact draft #1789 fda670ed tree47f3532d; Study hosted 151036710803 and Family Bath 151036710810 passed; mission handoff #1774 comment 7671078635.",
-      "next": "Acquire fresh claims and run the private inverse against exact candidate, confirm operator, and rerun canonical publication preflight.",
-      "blocker": "Local executor offline. Study production admission remains disabled."
+      "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 08:36:36 UTC repository health still running with no failure. Base unchanged, four primary jobs green.",
+      "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
-  },
-  "pr": 1848,
-  "checkpoint": {
-    "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 08:36:36 UTC repository health still running with no failure. Base unchanged, four primary jobs green.",
-    "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "releasedAt": "2026-12-23T08:42:47.773Z",
-  "releaseReason": "completed"
+  }
 }
