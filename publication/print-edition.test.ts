@@ -39,7 +39,16 @@ test('Print carries the argument through eight chapters before the worked exampl
   assert.match(html, /Familiarity creates the opposite risk: a choice can stop looking like a choice\./)
   assert.match(html, /selective permanence/)
   assert.match(html, /Support, safe handling, temporary weather protection and reinstatement of the seals remain to be resolved/)
-  assert.match(html, /Neither treatment is selected.*grip check.*failed.*Loaded handling remains unproved/)
+  assert.ok(pages[index('timber')].text.includes(
+    'Neither treatment is selected. A grip check for the inherited hung window-bay proposal failed. ' +
+    'The separate revised trial remains unproved under load.'
+  ))
+  assert.ok(pages[index('lining')].text.includes(
+    'The inherited hung arrangement was rejected for the prototype. ' +
+    'The preferred revision for a guarded full-scale dry trial sits on independent lower supports, ' +
+    'uses five accessible screws and two ordinary pulls, and requires no lift. ' +
+    'Handling under load and the appearance of the revised detail remain unproved.'
+  ))
   assert.match(html, /one unbuilt house/)
   assert.match(html, /unoccupied void/)
   assert.match(html, /final height remain unresolved/)

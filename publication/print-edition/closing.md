@@ -6,7 +6,7 @@ A well-ordered service route and an isolation point that can be found and unders
 
 ## handover
 
-Handover provides an opportunity to discover whether the claims survived construction. Commissioning ordinarily asks whether the installation performs, through operation and appropriate measurement. Where serviceability is claimed, the actual intervention should also be rehearsed with the intended tools and routes. An access piece needs to be opened and closed again; a component intended for withdrawal needs its complete handling operation demonstrated. The restoration of the relevant boundaries is part of the demonstration.
+Handover provides an opportunity to discover whether the claims survived construction. Commissioning ordinarily asks whether the installation performs, through operation and appropriate measurement. Where serviceability is claimed, the actual intervention should also be rehearsed with the intended tools and routes. An access piece needs to be opened and closed again; a component intended for withdrawal needs its complete handling operation demonstrated. The restoration of the relevant boundaries is part of the demonstration. The routes outside the building also need to be checked after the finished levels and landscaping are in place.
 
 It is especially useful to test a consequential non-standard assembly with someone who did not design it. What the installer has to improvise is evidence about the detail. An adverse result may mean returning to the conventional construction rather than making another exception.
 
