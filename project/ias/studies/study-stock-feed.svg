@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 930" width="1300" height="930">
+<title>Study north · straight stock and temporary downward bend, held</title>
+<style>text{font:17px sans-serif;fill:#153546}.big{font:bold 32px sans-serif}.head{font:bold 21px sans-serif;fill:#006653}.warn{font:bold 18px sans-serif;fill:#a5411c}.face{fill:#f0cd99;stroke:#986129}.layer{fill:#dae4e6;stroke:#99adb3}.void{fill:white;stroke:#183d4a}.move{fill:none;stroke:#be4e26;stroke-width:2;stroke-dasharray:6 4}.tip{fill:#028470;fill-opacity:.32;stroke:#006653}.axis{fill:none;stroke:#006653;stroke-width:3}</style>
+<rect width="1300" height="930" fill="#fafaf6"/>
+<text x="44" y="55" class="big">Study north   /   Feed the continuous length</text>
+<text x="44" y="92" class="warn">HELD    ·    No sleeve joint, fitted-body extraction or authorised work. Dimensions in mm.</text>
+<text x="44" y="146" class="head">01   Section X960   ·   Study left, hall beyond core →</text>
+<rect x="518.05" y="202" width="1.8500000000000227" height="394" class="layer"/>
+<rect x="516.2" y="202" width="1.849999999999909" height="394" class="layer"/>
+<rect x="492.15" y="202" width="24.050000000000068" height="394" class="layer"/>
+<rect x="490.3" y="202" width="1.849999999999966" height="394" class="layer"/>
+<rect x="466.80500000000035" y="202" width="23.494999999999663" height="394" class="layer"/>
+<rect x="459.4050000000003" y="202" width="7.400000000000034" height="394" class="layer"/>
+<rect x="420.55500000000035" y="202" width="38.849999999999966" height="394" class="face"/>
+<rect x="519.9" y="202" width="186.10000000000002" height="394" class="layer"/>
+<rect x="420" y="276.7" width="286" height="66.60000000000002" class="void"/>
+<rect x="420" y="284.1" width="286" height="51.799999999999955" class="tip"/>
+<rect x="323.8" y="291.5" width="74" height="37" class="tip"/>
+<path class="axis" d="M706 310 H397.8 A185 185 0 0 0 212.79999999999998 495"/>
+<rect x="194.29999999999998" y="495" width="37" height="74" class="tip"/>
+<rect x="177.56305165168754" y="287.8" width="223.93694834831246" height="284.90000000000003" class="move"/>
+<text x="47" y="212" class="">Tangent Y3144.5 / Z2925</text>
+<text x="47" y="240" class="">Rear datum · Ø10 × 20 ahead</text>
+<text x="47" y="341" class="">R50 turn</text>
+<text x="47" y="369" class="">Cap sweep</text>
+<text x="28" y="469" class="">Y3094.5 / Z2875</text>
+<text x="535" y="250" class="">Core Y3177.5</text>
+<text x="535" y="391" class="">ID 16 / mouth 14</text>
+<text x="535" y="420" class="">Straight screen</text>
+<text x="535" y="449" class="warn">Cut unproved</text>
+<text x="45" y="620" class="">Finish Y3150.5   ·   oak Y3150.65–3161.15   ·   hall finish Y3344.5</text>
+<text x="782" y="146" class="head">02   Retained face   /   XZ detail</text>
+<rect x="798.1875" y="317.25" width="449.8125" height="152.75" class="face"/>
+<path d="M798.1875 295.75 H1248" class="move"/>
+<circle cx="946" cy="371" r="19.349999999999998" class="void"/><circle cx="1032" cy="285" r="19.349999999999998" class="void"/>
+<text x="845" y="213" class="">Socket X1000 / Z2965 stationary</text>
+<text x="1070" y="277" class="">Lift to 2960</text>
+<text x="1070" y="349" class="">Top 2950</text>
+<text x="842" y="435" class="">Lighting X960 / Z2925</text>
+<text x="790" y="507" class="">OD 18 socket sleeve screen, if continuous</text>
+<text x="790" y="533" class="">Top gap 6 → -4 on lift before draw</text>
+<text x="790" y="559" class="">Lighting slot bound 18 × 28 before setting</text>
+<text x="790" y="585" class="">No face cut or first rest established.</text>
+<path d="M44 655H1256" stroke="#9badad"/>
+<text x="44" y="700" class="head">03   Registration governs</text>
+<text x="44" y="739" class="">Local tip spare 0 · stock 1.7</text>
+<text x="44" y="765" class="">Rear / centre / lead to finish</text>
+<text x="44" y="791" class="">5 / -5 / -15 with assumed inflation</text>
+<text x="44" y="817" class="">Actual capture datum unknown.</text>
+<text x="462" y="700" class="head">04   Access fails</text>
+<text x="462" y="739" class="">Shoulder reach 600</text>
+<text x="462" y="765" class="">Mouth -45.54 · leading tip -25.6</text>
+<text x="462" y="791" class="">Type80 overlap 145 × 127.5 × 250</text>
+<text x="462" y="817" class="">No supported presentation.</text>
+<text x="885" y="700" class="head">05   Whole route held</text>
+<text x="885" y="739" class="">Hall straight 120.5</text>
+<text x="885" y="765" class="">Installed plan tangent Y3168.5</text>
+<text x="885" y="791" class="">Downturn is a temporary trial.</text>
+<text x="885" y="817" class="">No return to installed path proved.</text>
+<text x="44" y="891" class="">IAS    /    source f460d0c07a6e6560    ·    Dimensions govern. Service fronts below the cut stay separate from the upper oak face.</text>
+</svg>
