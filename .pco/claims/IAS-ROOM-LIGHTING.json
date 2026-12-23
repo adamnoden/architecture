@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T02:29:54.385Z",
-  "heartbeatAt": "2026-12-23T03:32:55.093Z",
-  "expiresAt": "2026-12-23T05:32:55.093Z",
+  "heartbeatAt": "2026-12-23T03:43:59.704Z",
+  "expiresAt": "2026-12-23T05:43:59.704Z",
   "branch": "work/ias-study-feed-20261223",
   "predecessor": {
     "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
@@ -27,7 +27,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:32 UTC unchanged main and six green checks. Full repository health has continued beyond the superseded failure point, final validation pending.",
+    "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:43 UTC run 51231558088 still checking full health. Six greens on same head and main still fad5eefb. Continue through dependent publication preflight.",
     "next": "Supervise run 51231558088 and associated workflows, verify main and review state and exact local merge-check before any integration."
   },
   "pr": 1845
