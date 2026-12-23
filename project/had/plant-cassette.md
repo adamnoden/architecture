@@ -1,0 +1,22 @@
+# Plant cylinder · keep one set of floor contacts
+
+[Drawing](studies/plant-cassette.svg) · [Result and complete isolation sequence](studies/plant-cassette.json) · [Fixed dock reference](plant-support-transfer-result.md) · [Guarded rest](plant-exchange-operation-result.md)
+
+**Ask for the factory section of a captive running base first.** This unadopted alternative removes the vertical changeover at the vessel. The same gear must carry prolonged wet duty, drained movement, guarded rest and return. The parked restraint takes horizontal action only. Keep positive independent control before unlocking and until locked again. A jack, levelling foot taking weight, loose trolley, fabric anchor requiring building changes or unsupported interval defeats this comparison. The external crossing and receiving floor still need actual bearings. No room, roof, loft, floor level or selected service change.
+
+## What fits
+
+Use the fitted east exchange review in occupied local FFL coordinates. The earlier Ø850 route and earlier X12590 rest do not govern this trial. The jacket centre (9830,4250) lies (−18,+2) from the Ø830 gauge centre. For a jacket-centred square of half-side h, the farthest aligned corner is hypot(h+18,h+2). Whole-assembly rotation preserves that radius. Independent yaw can align a diagonal with the offset, requiring √2 h + hypot(18,2). Side limits are 566.680 and 561.286 mm. A **560 mm complete** footprint leaves 4.722 and 0.909 mm respectively. One extra radial millimetre fails free yaw. Its corners already extend 15.98 mm beyond the Ø760 jacket radius. Check parked tools, supported drain removal, restraints, stops, swivel and swept hardware as real solids. A circle alone cannot show steering through the first turn.
+
+Travel 667 mm east before turning north. Retain the approach (11400,4575) and guarded rest (12690,4575). Conditional clearances after setting remain 26 mm indoors, 35 with moving guard and 40 through the open gate. No change to the separate buffer exchange.
+
+Require B installed + factory B-to-relief = 1730 mm. Across the route require rise of B + retained projection + allowance ≤100 mm and **all** parts within Z0–1830. Only the ideal flat rigid case has zero rise. Check actual wheel compliance, threshold, tilt, floor and load change. The 1650 jacket gives no bearing height. Preserve cold, hot, return, immersion, drain, T&P and expansion interfaces including tool space. A displaced port withdraws the applicable comparison.
+
+## Release and return remain held
+
+- Preserve [fixed station](inlet-fixed-station.md) cuts. B0 isolates upstream of I0, provider isolation is needed for B0. I0 isolates U0/P0 cartridge work. U0 and H0 remain separate Utility cuts. Retain high P0 and independent fixed supports. Closing P0 cannot empty the store.
+- Isolate power, heat and supplies including hot and return, cool to ≤40 °C, verify zero pressure and safe air admission. Keep charged protection available. Follow the [dedicated drain](store-drain-development.md) with cold terminal still made, supported continuation attached with cock closed and receiving verified. Check residual, capture and remove continuation and drain module, restore cap and blank before terminal release.
+- Retain and cap both sides as applicable. Independently support cold drop, manifold and services through release and rest. Clear incompatible bridge and stand work before motion. Preserve the open gravity D2 and only retain a factory-approved directly sensing T&P within gauge. Verify actual first draws and full disconnected sweep before travel. Keep independent weather closure, supported dry crossing, guard and retreat. Reverse under restraint, lock at the matched datum, restore and test supports, joints, covers, safety, expansion and discharge before filling or enabling heat.
+- Require direct DHW ≥300 usable litres at 3.5 bar, low 3 kW element and qualified mineral construction. The dry design ceiling **includes the cassette**, 250 kg plus 2 kg residual. The factored dry one-wheel action is 3.708 kN. Useful water alone is approximately 300 kg at 1 kg/L. Neither gives wet reactions. Require actual wet and drained mass, 3D CG, wheel contacts, creep, stops, locking, floor, threshold and rest evidence. No product, pressure, capacity or operational acceptance.
+
+From repository root run `node --import tsx project/had/studies/plant-cassette.mjs` to check the live result and drawing. Use `--write` to regenerate. Run `node --test project/had/studies/plant-cassette.test.mjs` for adverse cases.

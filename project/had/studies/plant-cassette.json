@@ -1,0 +1,327 @@
+{
+  "sourceDigest": "114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7",
+  "datum": "occupied-ground-FFL",
+  "basis": {
+    "selection": "HAD-SERVICES-02",
+    "cuts": [
+      {
+        "work": "Utility head cold branch",
+        "cuts": [
+          "U0"
+        ],
+        "residual": "Cold backbone and lower branch; drain in the utility10L receiver, never the2L witness alone."
+      },
+      {
+        "work": "Utility head hot branch",
+        "cuts": [
+          "H0"
+        ],
+        "residual": "Lower hot drop and captured head tails; store remains separated upstream."
+      },
+      {
+        "work": "Plant/cold bridge",
+        "cuts": [
+          "P0"
+        ],
+        "residual": "Connected vessel and safety system must first be made cold, empty and unpressurised through the dedicated store method."
+      },
+      {
+        "work": "U0 or P0 cartridge",
+        "cuts": [
+          "I0"
+        ],
+        "residual": "Close downstream terminal cuts, discharge local inventory and positively verify both faces. A failed I0 requiresB0."
+      },
+      {
+        "work": "I0 or any joint before I0",
+        "cuts": [
+          "B0"
+        ],
+        "residual": "Verify boundary closure, drain both sides in controlled batches and remove branch cartridges before I0 tools/capture."
+      },
+      {
+        "work": "Boundary B0 itself",
+        "cuts": [
+          "provider upstream isolation"
+        ],
+        "residual": "Undertaker/site-specific service method; the house I0 cannot isolate the boundary stop upstream."
+      }
+    ],
+    "fixed": [
+      [
+        11385,
+        3370,
+        1475
+      ],
+      [
+        11385,
+        3370,
+        2260
+      ],
+      [
+        10245,
+        3370,
+        2260
+      ],
+      [
+        10245,
+        3797,
+        2260
+      ],
+      [
+        10222.5,
+        3842.9,
+        2260
+      ]
+    ],
+    "drop": [
+      [
+        10222.5,
+        3842.9,
+        2260
+      ],
+      [
+        10170,
+        3950,
+        2260
+      ],
+      [
+        10170,
+        3950,
+        520
+      ]
+    ],
+    "cold": [
+      10131.5,
+      4018.71,
+      380
+    ],
+    "support": "Suspend and laterally retain the long narrow drop from the permanent high rail until a captured receiver takes its load. Use no fixed low rail or stand in the cradle field. A maker-matched short final connector must reach this port and leave it with the cradle restrained.",
+    "drain": {
+      "outerEnvelopeUnchanged": true,
+      "outerRadiusMm": 380,
+      "ordinaryColdTerminalUnchanged": true,
+      "safetyPortsAndOpenReliefUnchanged": true,
+      "newDedicatedPortLocalMm": [
+        10208.813938497517,
+        4280,
+        150
+      ],
+      "newDedicatedPortAbsoluteMm": [
+        10208.813938497517,
+        4280,
+        680
+      ],
+      "lowestWettedPointLocalMm": [
+        9830,
+        4250,
+        160
+      ],
+      "lowestWettedPointAbsoluteMm": [
+        9830,
+        4250,
+        690
+      ],
+      "factoryPassageRequiredLocalMm": [
+        [
+          9830,
+          4250,
+          160
+        ],
+        [
+          10208.813938497517,
+          4280,
+          150
+        ]
+      ],
+      "requiredContinuousFallMm": 10,
+      "requiredNoIsolatedBottomPocket": true,
+      "maximumPickupLipAboveLowestWetPointMm": 2,
+      "hydraulicLowPointAndPressureWallPhysicallyQualified": false,
+      "immersionRenewal": "Remove the cold/drained external drain module before the existing700mm east immersion/tool withdrawal. Retained factory blank must clear the matched heater face and tools; actual heater height and complete width remain unqualified, not invented from the old XY-only source.",
+      "thermalBoundary": "Factory continuous bottom pressure passage and replaceable mineral insulation/metal closure within unchanged casing; no loose field-drilled pressure port or removed safety device. Actual welds, material, local heat bridge, pressure and inspection require matched factory design."
+    },
+    "sequence": [
+      "Install factory bottom passage, independent support, normally closed drain cock, inspected8mmmaximum restriction and metalcap before first filling. Keep all factory safety paths open.",
+      "Isolate source and heat, cool<=40C, establish zero gauge pressure and safe air admission; isolate/drain hot/cold/return upper energy.",
+      "Keep SE380port and upward520terminal made. With drain CLOSED, remove cap and attach/support complete temporary continuation to actual pan mouth; open its removable cover and verify independent receiving.",
+      "Open the dedicated drain fully; fixedbore bounds flow. Establish unobstructed discharge and air admission. Drain to the declared lowest wetted pickup and verify the residual requirement.",
+      "Close cock. Capture and axially disconnect temporary continuation, lift through open floorcover, then north/west to positive firstrest; restore cap.",
+      "With vessel cold/drained, independently capture external valve/module, release its zeropilot factory face and draw100mm east onto supported rest. Restore the <=10mm complete factoryblank.",
+      "Release original SEterminal only after verifying remaining trapped contents; retain all fixed ends. Charge declared residualbudget to actual cargo mass/CG/wheel/support proof before transport.",
+      "Restore tested pressure/thermal/safety interfaces and covers before filling or enabling heat. No charged-unattended fault credit."
+    ],
+    "cargo": {
+      "completeDryDesignCeilingKg": 250,
+      "residualDesignCeilingKg": 2,
+      "completeColdCargoDesignCeilingKg": 252,
+      "dynamicFactor": 1.5,
+      "oneWheelActionIncludingDynamicN": 3708.1800000000003,
+      "actualMassOrRatedCapacity": false,
+      "allCargoOnOneWheel": true,
+      "appliedToActualRoom": true
+    }
+  },
+  "geometry": {
+    "installedCentreMm": [
+      9830,
+      4250
+    ],
+    "cargoCentreMm": [
+      9848,
+      4248
+    ],
+    "captureOffsetMm": 18.110770276274835,
+    "remainingRadialGaugeMm": 16.889229723725165,
+    "remainingBareHeightMm": 180,
+    "jacketMm": [
+      760,
+      1650
+    ],
+    "cargoMm": [
+      830,
+      1830
+    ],
+    "occupiedFloorDatumMm": 0,
+    "westAndSouthFinishMm": [
+      9397,
+      3797
+    ]
+  },
+  "ports": {
+    "relief": [
+      10035,
+      4550,
+      1730
+    ],
+    "manifoldRelease": {
+      "firstDraw": [
+        -65,
+        28,
+        12
+      ],
+      "faceOpeningMM": [
+        11.313708498984758,
+        9.242424242424242,
+        12
+      ],
+      "maxEngagementMM": 0,
+      "jacketClearanceLowerMM": {
+        "topUnion": 30.00457367689046,
+        "topTube": 26.661239880915993,
+        "expansionLeg": 56.04518496550934,
+        "commonLeg": 55.87336257627896,
+        "verticalLeg": 185.79809927088954
+      },
+      "upperJoinSpanMM": 155.56349186104046,
+      "comparisonConnectorLengthMM": 42,
+      "comparisonSpannerAF": 24,
+      "qualification": "Factory-approved common manifold, actual bore and port direction; all captive nuts fully backed clear, no residual pilot, seals retained. Prove both spanners, independently supported lift, qualified removable group and open gravity discharge."
+    },
+    "element": {
+      "port": [
+        10210,
+        4250
+      ],
+      "immersionAndTool": [
+        550,
+        150
+      ],
+      "endX": 10910
+    }
+  },
+  "side": 560,
+  "offset": [
+    -18,
+    2
+  ],
+  "square": {
+    "alignedLimit": 566.680492261333,
+    "alignedSpare": 4.722045437486372,
+    "yawLimit": 561.2861314351031,
+    "yawSpare": 0.9094322592586082
+  },
+  "alignedRejected": false,
+  "freeYawRejected": false,
+  "route": [
+    [
+      9848,
+      4248
+    ],
+    [
+      10515,
+      4248
+    ],
+    [
+      10515,
+      4560
+    ],
+    [
+      11050,
+      4560
+    ],
+    [
+      11400,
+      4575
+    ],
+    [
+      12690,
+      4575
+    ]
+  ],
+  "eastDraw": 667,
+  "interior": 25.999999999842714,
+  "destination": {
+    "interiorApproachMm": [
+      11400,
+      4575
+    ],
+    "restMm": [
+      12690,
+      4575
+    ],
+    "gateMovingMm": 35,
+    "gateOpenMm": 39.99999999969572,
+    "requiredMm": 25,
+    "status": "conditional-geometry-only",
+    "thresholdBearingQualified": false
+  },
+  "flatProjectionAndAllowance": 100,
+  "actualHeight": null,
+  "waterOnlyKgAtOneKgPerL": 300,
+  "comparison": [
+    {
+      "state": "wet locked",
+      "verticalSupport": "same captive running gear",
+      "parkingVerticalShare": 0
+    },
+    {
+      "state": "cold locked and disconnected",
+      "verticalSupport": "same captive running gear",
+      "parkingVerticalShare": 0
+    },
+    {
+      "state": "restrained withdrawal",
+      "verticalSupport": "same captive running gear",
+      "parkingVerticalShare": 0
+    },
+    {
+      "state": "guarded rest",
+      "verticalSupport": "same captive running gear",
+      "parkingVerticalShare": 0
+    },
+    {
+      "state": "restrained return",
+      "verticalSupport": "same captive running gear",
+      "parkingVerticalShare": 0
+    },
+    {
+      "state": "locked before reconnection",
+      "verticalSupport": "same captive running gear",
+      "parkingVerticalShare": 0
+    }
+  ],
+  "actualReactions": null,
+  "operationalPermission": false,
+  "status": "held-for-factory-and-floor-evidence"
+}

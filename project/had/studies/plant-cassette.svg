@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1152 846" width="1152" height="846">
+<title>Plant · captive cassette gauge, height budget and guarded route</title>
+<style>text{font:17px sans-serif;fill:#173345}.title{font:bold 30px sans-serif}.h{font:bold 19px sans-serif;fill:#006961}.hold{font:bold 17px sans-serif;fill:#993910}</style>
+<rect width="1152" height="846" fill="#faf9f3"/>
+<text x="36" y="48" class="title">Plant   /   One captive support from parked duty to rest</text>
+<text x="36" y="82" class="hold">OCCUPIED FFL   ·   mm   /   hypothetical geometry only   /   no load, service or movement approval</text>
+<text x="36" y="125" class="h">01    Plan   ·   north up</text>
+<g transform="translate(220 317) scale(.43 -.43)" fill="none" stroke-width="5">
+<circle r="415" stroke="#006961"/>
+<g transform="translate(-18 2)">
+<circle r="380" stroke="#7097ac" stroke-dasharray="15 9"/>
+<rect x="-280" y="-280" width="560" height="560" fill="#006961" fill-opacity=".09" stroke="#173345"/>
+<path d="M-30 0H30M0 -30V30" stroke="#993910"/>
+</g></g>
+<text x="430" y="125" class="h">02    Jacket-centred trial</text>
+<text x="430" y="163" class="">Complete Ø830  /  jacket Ø760</text>
+<text x="430" y="190" class="">Square 560  ·  offset (-18, +2)</text>
+<text x="430" y="217" class="">Aligned spare   4.72</text>
+<text x="430" y="244" class="">Free yaw spare   0.91</text>
+<text x="430" y="271" class="">Include swivel, brakes and locks.</text>
+<text x="430" y="330" class="h">03    Same running gear</text>
+<text x="430" y="365" class="">Wet and locked → cool and drain</text>
+<text x="430" y="392" class="">Support and release services</text>
+<text x="430" y="419" class="">Restrain → travel → hold at rest</text>
+<text x="430" y="446" class="">Return → lock → reinstate and test</text>
+<text x="430" y="473" class="">Horizontal parking restraint only</text>
+<g stroke="#006961" fill="none" stroke-width="2">
+<rect x="784" y="144" width="80" height="342"/>
+<rect x="784" y="144" width="80" height="18.688524590163933" fill="#f8ceae"/>
+<path d="M758 486H1100M864 144H1090"/></g>
+<text x="770" y="125" class="h">04    Height limits</text>
+<text x="880" y="180" class="">Z1830 complete</text>
+<text x="880" y="207" class="">Z1730 relief axis</text>
+<text x="880" y="234" class="">ΔB + top + error ≤ 100</text>
+<text x="880" y="261" class=""></text>
+<text x="880" y="288" class="">No commanded lift.</text>
+<text x="880" y="315" class="">B and wheel heights</text>
+<text x="880" y="342" class="">remain unknown.</text>
+<text x="880" y="369" class=""></text>
+<text x="880" y="396" class="">Z0 floor contact</text>
+<text x="36" y="543" class="h">05    Centre path   /   guarded extension replaces the earlier rest   /   no wheel-track proof</text>
+<polyline points="110,690 323.44,690 323.44,590.16 494.64,590.16 606.64,585.36 1019.44,585.36" fill="none" stroke="#006961" stroke-width="5"/>
+<circle cx="110" cy="690" r="6" fill="#173345"/><circle cx="323.44" cy="690" r="6" fill="#173345"/><circle cx="323.44" cy="590.16" r="6" fill="#173345"/><circle cx="494.64" cy="590.16" r="6" fill="#173345"/><circle cx="606.64" cy="585.36" r="6" fill="#173345"/><circle cx="1019.44" cy="585.36" r="6" fill="#173345"/>
+<text x="60" y="653" class="">667 east to first turn</text>
+<text x="60" y="721" class="">Start  9848, 4248</text>
+<text x="470" y="623" class="">Hold  11400, 4575</text>
+<text x="890" y="623" class="">Rest  12690, 4575</text>
+<text x="425" y="680" class="">After setting    interior 26.00    /    moving guard 35.00    /    open gate 40.00</text>
+<text x="36" y="774" class="hold">HELD    ·    Verify the factory article, wet and dry reactions, restraint, threshold, floor and rest.</text>
+<text x="36" y="808" class="">Keep independent service supports, pressure protection, open discharge and dry access throughout the applicable states.</text>
+</svg>

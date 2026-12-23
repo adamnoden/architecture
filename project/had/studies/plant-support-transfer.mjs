@@ -281,7 +281,7 @@ export function comparePlantSupportTransfer(review, study, guardedRest, occupied
     phases, hardware, ...interfaceScreen }
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+export async function readOccupiedExchange() {
   const { readEngineeringDocument, compileEngineeringDocument } =
     await import('../../../compiler/reference-house/current-design/engineering-document.ts')
   const { readGeorgianDesignSnapshot } = await import('../../../compiler/reference-house/current-design/georgian-source.ts')
@@ -298,6 +298,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const result = await compileEngineeringDocument(document)
   const review = result.engineering.plantExchangeReview
   const destination = compareGuardedRest(review, readGuardedRestStudy())
+  return { review, destination, services }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const { review, destination, services } = await readOccupiedExchange()
   console.log(JSON.stringify(comparePlantSupportTransfer(review, readPlantSupportTransferStudy(), destination,
     { datum: review.datum, reliefOutletZMm: services.plant.independentSafety.directTopTP[2] }), null, 2))
 }
