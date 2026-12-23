@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-VERIFY",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "07c87c08-e292-401d-af82-55d7a13be712",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T21:47:29.000Z",
-  "heartbeatAt": "2026-12-23T23:35:27.000Z",
-  "expiresAt": "2026-12-24T00:20:27.000Z",
+  "heartbeatAt": "2026-12-23T23:35:30.000Z",
+  "expiresAt": "2026-12-23T23:35:30.000Z",
   "branch": "work/study-hosted-evidence-20261223",
   "note": "Owner-approved private hosted verification tooling only. Independent nonauthor dispatch and review required. Study off, no VERIFY closure or Pages admission.",
   "predecessor": {
@@ -38,5 +38,7 @@
     "evidence": "PR #1853 merged 1651d870 after 7 checks. Independent reviewer dispatched reviewed-1852 run 51464440146 once. Private verification failed, cleanup passed, zero artifacts.",
     "next": "Identify failing stage with approved fixed stage codes before further private replay. Study remains off.",
     "blocker": "No Chrome identity or scenario results. Browser acceptance and public gates open."
-  }
+  },
+  "releasedAt": "2026-12-23T23:35:30.000Z",
+  "releaseReason": "handoff"
 }
