@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 38,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "02d68540-697a-4305-a5a2-357adb5507cd",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T02:29:54.385Z",
-  "heartbeatAt": "2026-12-23T03:55:04.327Z",
-  "expiresAt": "2026-12-23T05:55:04.327Z",
+  "heartbeatAt": "2026-12-23T04:01:23.884Z",
+  "expiresAt": "2026-12-23T04:01:23.884Z",
   "branch": "work/ias-study-feed-20261223",
   "predecessor": {
     "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
@@ -30,5 +30,7 @@
     "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:55 UTC repository health running after 66 minutes. Six successes and no failing jobs. Base stable and no re-run requested.",
     "next": "Supervise run 51231558088 and associated workflows, verify main and review state and exact local merge-check before any integration."
   },
-  "pr": 1845
+  "pr": 1845,
+  "releasedAt": "2026-12-23T04:01:23.884Z",
+  "releaseReason": "completed"
 }
