@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T21:47:29.000Z",
-  "heartbeatAt": "2026-12-23T23:27:35.000Z",
-  "expiresAt": "2026-12-24T02:27:35.000Z",
+  "heartbeatAt": "2026-12-23T23:35:27.000Z",
+  "expiresAt": "2026-12-24T00:20:27.000Z",
   "branch": "work/study-hosted-evidence-20261223",
   "note": "Owner-approved private hosted verification tooling only. Independent nonauthor dispatch and review required. Study off, no VERIFY closure or Pages admission.",
   "predecessor": {
@@ -35,8 +35,8 @@
   },
   "pr": 1853,
   "checkpoint": {
-    "evidence": "PR #1853 132c91ed private hosted verification tooling. Independent static review, 10 policy tests, 9 adverse controls, 15 native tests passed. Run 51446012131 four primary checks green, full health still running. Both reviews passed.",
-    "next": "Check required exact-head results, review and merge-check; after verified merge request nonauthor hosted dispatch and retain hold on public gates.",
-    "blocker": "CI pending. Hosted replay not yet observed."
+    "evidence": "PR #1853 merged 1651d870 after 7 checks. Independent reviewer dispatched reviewed-1852 run 51464440146 once. Private verification failed, cleanup passed, zero artifacts.",
+    "next": "Identify failing stage with approved fixed stage codes before further private replay. Study remains off.",
+    "blocker": "No Chrome identity or scenario results. Browser acceptance and public gates open."
   }
 }
