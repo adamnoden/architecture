@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8af630ba-531e-46eb-a803-af9a16d0c625",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T06:50:44.133Z",
-  "heartbeatAt": "2026-12-23T08:36:42.774Z",
-  "expiresAt": "2026-12-23T10:36:42.774Z",
+  "heartbeatAt": "2026-12-23T08:42:47.773Z",
+  "expiresAt": "2026-12-23T08:42:47.773Z",
   "branch": "work/ade-study-entry-20261223",
   "note": "Directed private Study entry validation comparison against warm cache and resident effects only. No public admission, pins, release or VERIFY closure.",
   "predecessor": {
@@ -39,5 +39,7 @@
   "checkpoint": {
     "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 08:36:36 UTC repository health still running with no failure. Base unchanged, four primary jobs green.",
     "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  }
+  },
+  "releasedAt": "2026-12-23T08:42:47.773Z",
+  "releaseReason": "completed"
 }
