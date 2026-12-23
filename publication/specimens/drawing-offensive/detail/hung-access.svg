@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="783" viewBox="0 0 1210 783">
+ <rect width="1210" height="783" fill="#f5f5f0"/>
+ <g font-family="DejaVu Sans, sans-serif">
+ <text x="32" y="45" fill="#182f41" font-size="30" font-weight="700">Study   /   Access to the first gravity-hung face</text>
+ <text x="32" y="73" fill="#182f41" font-size="16" font-weight="400">SW200     •     south/0/0/0     •     mm     •     +Y down in plan, +Z up in section     •     red marks the panel and blocked crossing</text>
+ <g transform="translate(32 113)">
+  <text x="0" y="0" fill="#182f41" font-size="21" font-weight="700">01    Daily   /   no stance</text>
+  <g transform="translate(-49 -13) scale(.122)">
+  <rect x="1289.5" y="429.5" width="3413.5" height="60" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="489.5" y="489.5" width="4213.5" height="613.5" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="489.5" y="1103" width="2813.5" height="186.5" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="429.5" y="1289.5" width="2873.5" height="1263.5" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="429.5" y="2553" width="2291" height="597.5" fill="#fff" stroke="#182f41" stroke-width="4"/>
+  <rect x="262.5" y="262.5" width="245" height="1027" fill="#bac6cb" stroke="#182f41" stroke-width="6"/><rect x="262.5" y="262.5" width="1027" height="245" fill="#bac6cb" stroke="#182f41" stroke-width="6"/><rect x="429.5" y="1289.5" width="205" height="1190.5" fill="#bac6cb" stroke="#182f41" stroke-width="6"/>
+  <rect x="680" y="600" width="1600" height="700" fill="#d1e4ec" stroke="#182f41" stroke-width="6"/><text x="1366" y="993" fill="#182f41" font-size="99" font-weight="700">desk</text><rect x="900" y="1400" width="1000" height="900" fill="#d1e4ec" stroke="#182f41" stroke-width="6"/><text x="1286" y="1893" fill="#182f41" font-size="99" font-weight="700">chair</text>
+  <rect x="1341" y="418.85" width="207.5" height="50.5" fill="#a53f24" stroke="#a53f24" stroke-width="14"/>
+
+
+  </g></g><g transform="translate(602 113)">
+  <text x="0" y="0" fill="#182f41" font-size="21" font-weight="700">02    Prepared   /   stance only</text>
+  <g transform="translate(-49 -13) scale(.122)">
+  <rect x="1289.5" y="429.5" width="3413.5" height="60" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="489.5" y="489.5" width="4213.5" height="613.5" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="489.5" y="1103" width="2813.5" height="186.5" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="429.5" y="1289.5" width="2873.5" height="1263.5" fill="#fff" stroke="#182f41" stroke-width="4"/><rect x="429.5" y="2553" width="2291" height="597.5" fill="#fff" stroke="#182f41" stroke-width="4"/>
+  <rect x="262.5" y="262.5" width="245" height="1027" fill="#bac6cb" stroke="#182f41" stroke-width="6"/><rect x="262.5" y="262.5" width="1027" height="245" fill="#bac6cb" stroke="#182f41" stroke-width="6"/><rect x="429.5" y="1289.5" width="205" height="1190.5" fill="#bac6cb" stroke="#182f41" stroke-width="6"/>
+  <rect x="660" y="1400" width="1600" height="700" fill="#d1e4ec" stroke="#182f41" stroke-width="6"/><text x="1346" y="1705" fill="#182f41" font-size="99" font-weight="700">desk</text><rect x="2325" y="1470" width="900" height="1000" fill="#d1e4ec" stroke="#182f41" stroke-width="6"/><text x="2661" y="2013" fill="#182f41" font-size="99" font-weight="700">chair</text>
+  <rect x="1341" y="418.85" width="207.5" height="50.5" fill="#a53f24" stroke="#a53f24" stroke-width="14"/>
+  <rect x="1139.75" y="545" width="610" height="610" fill="#bbded5" stroke="#11685e" stroke-width="12"/><text x="1330.75" y="893" fill="#182f41" font-size="99" font-weight="700">low</text><circle cx="2275" cy="2800" r="60" fill="#a53f24"/><text x="1725" y="2833" fill="#a53f24" font-size="106" font-weight="400">return</text>
+  <path stroke="#a53f24" stroke-width="17" stroke-dasharray="45 18" d="M429.5 1785H3303"/>
+  </g></g>
+ <text x="32" y="512" fill="#176782" font-size="16" font-weight="700">Daily desk   /   680 / 600 / 2280 / 1300</text><text x="32" y="537" fill="#182f41" font-size="16" font-weight="400">South Y ≤ 295 or west X ≤ 375 falls outside the room.</text><text x="32" y="562" fill="#182f41" font-size="16" font-weight="400">Minimum centre X and Y are at least 734.5.</text><text x="32" y="587" fill="#182f41" font-size="16" font-weight="400">East leaves 1036.5 lateral. North leaves 1135.65 normal.</text><text x="32" y="612" fill="#182f41" font-size="16" font-weight="400">Either exceeds the 600 reach even to the nearest edge.</text>
+ <text x="602" y="512" fill="#176782" font-size="16" font-weight="700">Parked desk   /   660 / 1400 / 2260 / 2100</text><text x="602" y="537" fill="#182f41" font-size="16" font-weight="400">Chair   /   2325 / 1470 / 3225 / 2470</text><text x="602" y="562" fill="#182f41" font-size="16" font-weight="400">Low body   /   1139.75 / 545 / 1749.75 / 1155</text><text x="602" y="587" fill="#182f41" font-size="16" font-weight="400">At Y 1785 the openings are at most 230.5 / 65 / 78.</text><text x="602" y="612" fill="#182f41" font-size="16" font-weight="400">Body width 610. No crossing from the return point.</text>
+ <path d="M32 636H1178" stroke="#9cabaf"/>
+ <g transform="translate(-5 775) scale(.14)">
+ <rect x="418.85" y="-880" width="10.5" height="728.5" fill="#176782" stroke="#176782" stroke-width="1"/><rect x="458.85" y="-890" width="10.5" height="728.5" fill="#a53f24" stroke="#a53f24" stroke-width="1"/>
+ <rect x="418.85" y="-946.5" width="10.5" height="45" fill="#182f41" stroke="#182f41" stroke-width="1"/>
+ <path d="M418.85 -890H469.35" stroke="#11685e" stroke-width="3"/>
+ </g>
+ <text x="120" y="666" fill="#176782" font-size="16" font-weight="700">Y–Z   /   207.5 × 728.5 × 10.5     •     1.03169 kg</text><text x="120" y="691" fill="#182f41" font-size="16" font-weight="400">Blue installed Z 151.5–880. Lift 10, then draw 40 to Y 469.35.</text><text x="120" y="716" fill="#182f41" font-size="16" font-weight="400">Upper gap 21.5 → 11.5. Body to sweep 75.65.</text><text x="120" y="741" fill="#182f41" font-size="16" font-weight="400">Midpoint distances   /   429.00 → 427.15 → 387.82.</text>
+ <text x="660" y="666" fill="#176782" font-size="16" font-weight="700">Held   /   comparison only</text><text x="660" y="691" fill="#182f41" font-size="16" font-weight="400">Point reach cannot demonstrate a grip or stop release.</text><text x="660" y="716" fill="#182f41" font-size="16" font-weight="400">No support transfer, first rest or crew access proved.</text><text x="660" y="741" fill="#182f41" font-size="16" font-weight="400">Replay   /   ca0dd33ca0d5a7290e0a13288b</text>
+ </g></svg>

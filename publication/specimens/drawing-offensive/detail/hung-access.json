@@ -1,0 +1,439 @@
+{
+  "dailySweepGap": 130.64999999999998,
+  "parkSweepGap": 930.65,
+  "schema": "sw200-hung-face-access/1",
+  "input": {
+    "source": {
+      "document": "9e97500e73cf82508f65b5c26b8af17ff1fa5733b5cc4f8e8199768785ec5e17",
+      "room": "9ca4d63094b2863d4fece636872cceceda0cfc88562a85f053e78fc79cea1936",
+      "assembly": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
+      "context": "b933b2d892cc512b799cb5774c71da4cd2833d1a6cbef9a3deb0ac91c13695b3",
+      "preparation": "06bb21a6a4cc2cd6f6aadd61f61ece7df38ce4399f0a86bb08d03c1eef5dea1f",
+      "chair": "3ebdd8711d96647bccf9a303fd133de148b0e8120fb46aa7957641cc5511071a"
+    },
+    "piece": {
+      "id": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+      "box": [
+        1339.5,
+        150,
+        1550,
+        900
+      ],
+      "faceBox": [
+        1341,
+        151.5,
+        1548.5,
+        880
+      ],
+      "sizeMm": [
+        207.5,
+        728.5
+      ],
+      "movingKg": 1.03169259375,
+      "family": "gravity-hung-cassette",
+      "releaseMm": 10,
+      "roomwardDrawMm": 40,
+      "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+      "independentOfAdjacentPanels": true,
+      "supports": {
+        "method": "two-independent-hard-lands",
+        "capacity": "unqualified",
+        "totalGravityN": 10.120904344687501,
+        "oneLandLossN": 10.120904344687501
+      },
+      "evidence": "candidate-unqualified"
+    },
+    "release": {
+      "faceId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0",
+      "localStopId": "GROUND/G-STUDY/room-kit/wall/south/0/0/0/release-rail",
+      "family": "gravity-hung-cassette",
+      "installedNormalZMm": [
+        16.35,
+        151.5,
+        26.85,
+        880
+      ],
+      "liftedNormalZMm": [
+        16.35,
+        161.5,
+        26.85,
+        890
+      ],
+      "drawnNormalZMm": [
+        56.35,
+        161.5,
+        66.85,
+        890
+      ],
+      "releasePocketMm": 20,
+      "settingMm": 5,
+      "releaseReserveMm": 5,
+      "upperFaceId": "GROUND/G-STUDY/room-kit/wall/south/0/1/0",
+      "upperFaceGapMm": 21.5,
+      "fixedProtectivePlaneDisturbed": false,
+      "hardwareQualified": false
+    },
+    "core": 402.5,
+    "finish": 429.5,
+    "poses": [
+      [
+        1341,
+        418.85,
+        151.5,
+        1548.5,
+        429.35,
+        880
+      ],
+      [
+        1341,
+        418.85,
+        161.5,
+        1548.5,
+        429.35,
+        890
+      ],
+      [
+        1341,
+        458.85,
+        161.5,
+        1548.5,
+        469.35,
+        890
+      ]
+    ],
+    "baseBands": [
+      [
+        429.5,
+        429.5,
+        4703,
+        1103
+      ],
+      [
+        429.5,
+        1103,
+        3303,
+        2553
+      ],
+      [
+        429.5,
+        2553,
+        2720.5,
+        3150.5
+      ]
+    ],
+    "bands": [
+      [
+        1289.5,
+        429.5,
+        4703,
+        489.5
+      ],
+      [
+        489.5,
+        489.5,
+        4703,
+        1103
+      ],
+      [
+        489.5,
+        1103,
+        3303,
+        1289.5
+      ],
+      [
+        429.5,
+        1289.5,
+        3303,
+        2553
+      ],
+      [
+        429.5,
+        2553,
+        2720.5,
+        3150.5
+      ]
+    ],
+    "fixed": {
+      "service-emitter-study-W": [
+        429.5,
+        1325,
+        629.5,
+        2475
+      ],
+      "wall:study-east:0": [
+        4685,
+        0,
+        4915,
+        1200
+      ],
+      "wall:cloak-west:0": [
+        3285,
+        1200,
+        3515,
+        2650
+      ],
+      "wall:cloak-south:0": [
+        3400,
+        1085,
+        4800,
+        1315
+      ],
+      "wall:study-cloak-north:0": [
+        2817.5,
+        2535,
+        4800,
+        2765
+      ],
+      "wall:study-L-return:0": [
+        2702.5,
+        2650,
+        2932.5,
+        3247.5
+      ],
+      "wall:study-L-north:0": [
+        0,
+        3132.5,
+        1350,
+        3362.5
+      ],
+      "wall:study-L-north:1": [
+        2250,
+        3132.5,
+        2817.5,
+        3362.5
+      ],
+      "outer-W": [
+        -10000,
+        -10000,
+        447.5,
+        22000
+      ],
+      "outer-S": [
+        -10000,
+        -10000,
+        22000,
+        447.5
+      ],
+      "study-frame:0": [
+        1350,
+        3132.5,
+        1375,
+        3362.5
+      ],
+      "study-frame:1": [
+        2225,
+        3132.5,
+        2250,
+        3362.5
+      ],
+      "FLOOR/CORNER/SW/west-face": [
+        262.5,
+        262.5,
+        507.5,
+        1289.5
+      ],
+      "FLOOR/CORNER/SW/south-face": [
+        262.5,
+        262.5,
+        1289.5,
+        507.5
+      ],
+      "study-emitter-plinth": [
+        429.5,
+        1289.5,
+        634.5,
+        2480
+      ]
+    },
+    "inlet": [
+      [
+        2846.5,
+        429.5,
+        1906.08,
+        3243.5,
+        608,
+        2304.58
+      ],
+      [
+        2836.5,
+        429.5,
+        1903.58,
+        2866.5,
+        900,
+        1933.58
+      ],
+      [
+        2826.5,
+        429.5,
+        1773.58,
+        2876.5,
+        437.5,
+        1933.58
+      ],
+      [
+        3223.5,
+        429.5,
+        1903.58,
+        3253.5,
+        900,
+        1933.58
+      ],
+      [
+        3213.5,
+        429.5,
+        1773.58,
+        3263.5,
+        437.5,
+        1933.58
+      ],
+      [
+        2845,
+        675,
+        1903.58,
+        3245,
+        900,
+        1933.58
+      ]
+    ],
+    "daily": {
+      "desk": [
+        680,
+        600,
+        2280,
+        1300
+      ],
+      "chair": [
+        900,
+        1400,
+        1900,
+        2300
+      ]
+    },
+    "west": [
+      660,
+      600,
+      2260,
+      1300
+    ],
+    "park": {
+      "desk": [
+        660,
+        1400,
+        2260,
+        2100
+      ],
+      "chair": [
+        2325,
+        1470,
+        3225,
+        2470
+      ]
+    },
+    "returnPoint": [
+      2275,
+      2800
+    ],
+    "crew": {
+      "radius": 300,
+      "setting": 5,
+      "shoulder": 600,
+      "reach": 600
+    }
+  },
+  "body": [
+    1139.75,
+    545,
+    1749.75,
+    1155
+  ],
+  "swept": [
+    1341,
+    418.85,
+    151.5,
+    1548.5,
+    469.35,
+    890
+  ],
+  "inletPlanGap": 1076.75,
+  "liftSweep": [
+    1341,
+    418.85,
+    151.5,
+    1548.5,
+    429.35,
+    890
+  ],
+  "drawSweep": [
+    1341,
+    418.85,
+    161.5,
+    1548.5,
+    469.35,
+    890
+  ],
+  "remainingUpperGap": 11.5,
+  "limits": {
+    "minX": 734.5,
+    "minY": 734.5,
+    "westMax": 375,
+    "southMax": 295,
+    "eastMin": 2585,
+    "northMin": 1605
+  },
+  "dailyExcluded": true,
+  "dailyLateral": 1036.5,
+  "dailyNormal": 1135.65,
+  "panelGap": 75.64999999999998,
+  "distances": [
+    429.00406175233354,
+    427.15276541303115,
+    387.82403870827807
+  ],
+  "bodyGaps": [
+    {
+      "name": "FLOOR/CORNER/SW/south-face",
+      "axisGap": 37.5
+    },
+    {
+      "name": "outer-S",
+      "axisGap": 97.5
+    },
+    {
+      "name": "desk",
+      "axisGap": 245
+    },
+    {
+      "name": "study-emitter-plinth",
+      "axisGap": 505.25
+    },
+    {
+      "name": "service-emitter-study-W",
+      "axisGap": 510.25
+    },
+    {
+      "name": "chair",
+      "axisGap": 575.25
+    }
+  ],
+  "pointOnly": true,
+  "cut": {
+    "y": 1785,
+    "limits": [
+      429.5,
+      3303
+    ],
+    "gaps": [
+      230.5,
+      65,
+      78
+    ],
+    "largest": 230.5,
+    "blocked": true
+  },
+  "firstRest": null,
+  "grip": null,
+  "continuousSupport": null,
+  "accessProved": false,
+  "operationQualified": false,
+  "digest": "ca0dd33ca0d5a7290e0a13288beb642636c1033cd5c171c136227d3f9174e9ed"
+}
