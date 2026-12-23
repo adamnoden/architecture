@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T18:25:26.000Z",
-  "heartbeatAt": "2026-12-23T19:27:09.000Z",
-  "expiresAt": "2026-12-23T22:27:09.000Z",
+  "heartbeatAt": "2026-12-23T19:39:37.000Z",
+  "expiresAt": "2026-12-23T22:39:37.000Z",
   "branch": "work/study-file-read-20261223",
   "note": "Owner-directed private import pre-read withdrawal fix, dual entry checks and narrow regressions. No admission, pins or VERIFY.",
   "predecessor": {
