@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 103,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T00:41:14.172Z",
-  "heartbeatAt": "2026-12-23T02:20:49.662Z",
-  "expiresAt": "2026-12-23T04:20:49.662Z",
+  "heartbeatAt": "2026-12-23T02:27:20.862Z",
+  "expiresAt": "2026-12-23T02:27:20.862Z",
   "branch": "work/had-cassette-20261223",
   "predecessor": {
     "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
@@ -30,5 +30,7 @@
   "checkpoint": {
     "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:20 UTC validation still active at Check repository health, four other primary successes and main unchanged. Awaiting aggregate and late gate.",
     "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  }
+  },
+  "releasedAt": "2026-12-23T02:27:20.862Z",
+  "releaseReason": "completed"
 }
