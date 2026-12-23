@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T21:47:29.000Z",
-  "heartbeatAt": "2026-12-23T22:13:34.000Z",
-  "expiresAt": "2026-12-24T01:13:34.000Z",
+  "heartbeatAt": "2026-12-23T22:25:53.000Z",
+  "expiresAt": "2026-12-24T01:25:53.000Z",
   "branch": "work/study-hosted-evidence-20261223",
   "note": "Owner-approved private hosted verification tooling only. Independent nonauthor dispatch and review required. Study off, no VERIFY closure or Pages admission.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1853,
   "checkpoint": {
-    "evidence": "PR #1853 132c91ed private hosted verification tooling. Independent static review, 10 policy tests, 9 adverse controls, 15 native tests passed. Run 51446012131 publication, native adapters, ground and finite green. Health pending.",
+    "evidence": "PR #1853 132c91ed private hosted verification tooling. Independent static review, 10 policy tests, 9 adverse controls, 15 native tests passed. Run 51446012131 four primary checks green, full health still running. Both reviews passed.",
     "next": "Check required exact-head results, review and merge-check; after verified merge request nonauthor hosted dispatch and retain hold on public gates.",
     "blocker": "CI pending. Hosted replay not yet observed."
   }
