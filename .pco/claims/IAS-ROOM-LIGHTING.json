@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T02:29:54.385Z",
-  "heartbeatAt": "2026-12-23T02:37:42.070Z",
-  "expiresAt": "2026-12-23T04:37:42.070Z",
+  "heartbeatAt": "2026-12-23T02:40:58.818Z",
+  "expiresAt": "2026-12-23T04:40:58.818Z",
   "branch": "work/ias-study-feed-20261223",
   "predecessor": {
     "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
@@ -27,7 +27,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "02:37 UTC local Study stock feed f460d0c07a6e6560 and plate rendered. First reach fails by 25.60 mm even at favourable nose leading end. Source kit and circuit replay in progress. No splice or design change.",
-    "next": "Finish adversarial and source regression, verify staged tree, then exact-head CI for the held comparison."
-  }
+    "evidence": "PR #1845 head cad9dfb23ce999602eeab75d86b5791998b535e7 on fad5eefb. 02:40 UTC wider lighting suite 26/26 green including circuit, segment, occupied bay and feed. Exact PR head, declaration and base read back. Fresh validation 51230359833 and PLT 51230359932.",
+    "next": "Supervise run 51230359833 and associated workflows, verify main and review state and exact local merge-check before any integration."
+  },
+  "pr": 1845
 }
