@@ -1,25 +1,20 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 102,
-  "state": "released",
-  "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
+  "generation": 103,
+  "state": "claimed",
+  "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-20T22:36:43.118Z",
-  "heartbeatAt": "2026-12-20T22:41:14.625Z",
-  "expiresAt": "2026-12-20T22:41:14.625Z",
+  "claimedAt": "2026-12-23T00:41:14.172Z",
+  "heartbeatAt": "2026-12-23T00:41:14.172Z",
+  "expiresAt": "2026-12-23T02:41:14.172Z",
+  "branch": "work/had-cassette-20261223",
   "predecessor": {
-    "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
-    "generation": 101,
-    "branch": "work/wick-utility-inlet-20261218",
-    "pr": 1826,
-    "checkpoint": {
-      "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
-      "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
-    }
+    "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
+    "generation": 102
   },
   "recoverySource": {
     "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
@@ -30,7 +25,5 @@
       "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
       "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
     }
-  },
-  "releasedAt": "2026-12-20T22:41:14.625Z",
-  "releaseReason": "completed"
+  }
 }
