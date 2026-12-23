@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T00:41:14.172Z",
-  "heartbeatAt": "2026-12-23T01:36:42.192Z",
-  "expiresAt": "2026-12-23T03:36:42.192Z",
+  "heartbeatAt": "2026-12-23T01:47:48.855Z",
+  "expiresAt": "2026-12-23T03:47:48.855Z",
   "branch": "work/had-cassette-20261223",
   "predecessor": {
     "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
@@ -28,7 +28,7 @@
   },
   "pr": 1844,
   "checkpoint": {
-    "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 01:36 UTC same live ownership verified after workspace reconnection. Four jobs passed including native evidence. Repository health running, main unchanged.",
+    "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 01:47 UTC run still active in full repository health after the other four green primary jobs. Main unchanged, final publication waiting on aggregate validation.",
     "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
