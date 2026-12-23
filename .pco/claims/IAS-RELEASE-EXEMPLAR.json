@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T04:04:51.792Z",
-  "heartbeatAt": "2026-12-23T04:58:51.948Z",
-  "expiresAt": "2026-12-23T06:58:51.948Z",
+  "heartbeatAt": "2026-12-23T05:10:12.535Z",
+  "expiresAt": "2026-12-23T07:10:12.535Z",
   "branch": "work/ias-hung-access-20261223",
   "predecessor": {
     "leaseId": "94a06754-d664-408f-a0a9-855dbbc2ac1b",
@@ -33,7 +33,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1846 head 0cfdc24b980fea150a5ce480f8c5b3d0f452eda1 on ec3e5e35. 04:58:47 UTC repository health running with unchanged main, all other current checks green. Waiting on final publication preflight.",
+    "evidence": "PR #1846 head 0cfdc24b980fea150a5ce480f8c5b3d0f452eda1 on ec3e5e35. 05:10:08 UTC no base drift. Full repository health still in progress. Six completed checks green.",
     "next": "Supervise run 51244922449 and associated workflows, verify main and review state and exact local merge-check before any integration."
   },
   "pr": 1846
