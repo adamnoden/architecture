@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T00:41:14.172Z",
-  "heartbeatAt": "2026-12-23T01:58:54.230Z",
-  "expiresAt": "2026-12-23T03:58:54.230Z",
+  "heartbeatAt": "2026-12-23T02:09:39.639Z",
+  "expiresAt": "2026-12-23T04:09:39.639Z",
   "branch": "work/had-cassette-20261223",
   "predecessor": {
     "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
@@ -28,7 +28,7 @@
   },
   "pr": 1844,
   "checkpoint": {
-    "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 01:58 UTC rechecked unchanged main 5cb09c71 and original corrected validation. Health pending after 55 minutes, four primary successes, no publication until final preflight.",
+    "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:09 UTC exact-base validation still running full repository health. No failure or replacement run observed. Holding through final publication preflight.",
     "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
