@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T23:38:50.000Z",
-  "heartbeatAt": "2026-12-23T23:41:33.000Z",
-  "expiresAt": "2026-12-24T02:41:33.000Z",
+  "heartbeatAt": "2026-12-23T23:53:54.000Z",
+  "expiresAt": "2026-12-24T02:53:54.000Z",
   "branch": "work/study-hosted-stages-20261223",
   "note": "Owner-directed private hosted withdrawal verification diagnostic stages and isolated setup only. No admission, pins or VERIFY closure.",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1854,
   "checkpoint": {
-    "evidence": "PR #1854 5f8add47 diagnostic stages/tests. Local tests and two independent static passes. Head verified.",
+    "evidence": "PR #1854 5f8add47 diagnostic stages/tests. Run 51465776410 publication passed. Four parallel checks running.",
     "next": "Check required exact-head results, review and merge-check; after verified merge nonauthor hosted dispatch, public gates held.",
     "blocker": "CI pending."
   }
