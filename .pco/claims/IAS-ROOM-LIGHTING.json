@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T02:29:54.385Z",
-  "heartbeatAt": "2026-12-23T02:40:58.818Z",
-  "expiresAt": "2026-12-23T04:40:58.818Z",
+  "heartbeatAt": "2026-12-23T02:48:33.182Z",
+  "expiresAt": "2026-12-23T04:48:33.182Z",
   "branch": "work/ias-study-feed-20261223",
   "predecessor": {
     "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
@@ -27,8 +27,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1845 head cad9dfb23ce999602eeab75d86b5791998b535e7 on fad5eefb. 02:40 UTC wider lighting suite 26/26 green including circuit, segment, occupied bay and feed. Exact PR head, declaration and base read back. Fresh validation 51230359833 and PLT 51230359932.",
-    "next": "Supervise run 51230359833 and associated workflows, verify main and review state and exact local merge-check before any integration."
+    "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 02:48 UTC first health run exposed two missing IAS source-consumer registrations. Registered only those paths. Local reproduction fixed, all 13 CCR tests passed. New validation 51231558088 and PLT 51231558072 verified on exact replacement head.",
+    "next": "Supervise run 51231558088 and associated workflows, verify main and review state and exact local merge-check before any integration."
   },
   "pr": 1845
 }
