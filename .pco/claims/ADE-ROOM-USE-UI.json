@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T06:50:44.133Z",
-  "heartbeatAt": "2026-12-23T07:53:39.673Z",
-  "expiresAt": "2026-12-23T09:53:39.673Z",
+  "heartbeatAt": "2026-12-23T08:04:14.944Z",
+  "expiresAt": "2026-12-23T10:04:14.944Z",
   "branch": "work/ade-study-entry-20261223",
   "note": "Directed private Study entry validation comparison against warm cache and resident effects only. No public admission, pins, release or VERIFY closure.",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1848,
   "checkpoint": {
-    "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 07:53:34 UTC full repository health in progress. Earlier checks green, unchanged main. No new source changes.",
+    "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 08:04:08 UTC primary checks still four green, full health pending. Verified main 20c47199, no failed checks.",
     "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
