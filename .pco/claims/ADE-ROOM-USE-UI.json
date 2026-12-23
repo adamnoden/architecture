@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T18:25:26.000Z",
-  "heartbeatAt": "2026-12-23T18:28:22.000Z",
-  "expiresAt": "2026-12-23T21:28:22.000Z",
+  "heartbeatAt": "2026-12-23T18:40:57.000Z",
+  "expiresAt": "2026-12-23T21:40:57.000Z",
   "branch": "work/study-file-read-20261223",
   "note": "Owner-directed private import pre-read withdrawal fix, dual entry checks and narrow regressions. No admission, pins or VERIFY.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1852,
   "checkpoint": {
-    "evidence": "PR #1852 e2dfe967 private pre/post read guards; 15 native, both builds, four Bath pins, typecheck and independent static/native review passed. Submitted for protected checks.",
+    "evidence": "PR #1852 e2dfe967 private pre/post read guards; 15 native, both builds, four Bath pins, typecheck and independent static/native review passed. Run 51406876466 publication passed; four primary jobs still running.",
     "next": "Verify all exact-head checks and fresh merge-check before bounded private merge; release after main readback.",
     "blocker": "CI pending. Chrome for Testing unavailable; no browser acceptance or public admission."
   }
