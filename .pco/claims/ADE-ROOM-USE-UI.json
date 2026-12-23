@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "447b67cf-5c85-4de5-b725-d380b89518f5",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T18:25:26.000Z",
-  "heartbeatAt": "2026-12-23T19:52:02.000Z",
-  "expiresAt": "2026-12-23T22:52:02.000Z",
+  "heartbeatAt": "2026-12-23T20:02:15.000Z",
+  "expiresAt": "2026-12-23T20:02:15.000Z",
   "branch": "work/study-file-read-20261223",
   "note": "Owner-directed private import pre-read withdrawal fix, dual entry checks and narrow regressions. No admission, pins or VERIFY.",
   "predecessor": {
@@ -38,5 +38,7 @@
     "evidence": "PR #1852 e2dfe967 pre/post read guards; independent static/native review, 15 tests, both builds, four Bath pins, typecheck passed. Run 51406876466 four primary checks green.",
     "next": "Check health, hosted preflight, review and local merge-check before private merge, then verify and release.",
     "blocker": "CI pending. Chrome for Testing unavailable; no browser acceptance or public admission."
-  }
+  },
+  "releasedAt": "2026-12-23T20:02:15.000Z",
+  "releaseReason": "handoff"
 }
