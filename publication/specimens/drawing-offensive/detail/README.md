@@ -95,3 +95,31 @@ recorded geometry. It is not a second release checker. Do not advance the
 packet to complete on the strength of this sheet: next inspect one real
 seating, retention and unloaded-to-loaded transfer arrangement against the
 fixed conventional alternative, including the retained serviced-access field.
+
+### Can a worker approach the first gravity-hung face?
+
+[The access plate](hung-access.svg) and [replay](hung-access.json) use the SW200
+south/0/0/0 receipt. The furniture obstruction called “occupied” in the floor
+renewal already includes the 20 mm west shift. Daily use starts earlier.
+For preparation the socket is isolated and unplugged, the chair temporarily
+moves for the desk shift and returns, then the chair parks and the desk moves
+north. Those source sweeps and their reversal remain prerequisites.
+
+For this screen the floor worker radius becomes an axis-aligned square half-width
+with the release setting added. A shoulder over its centre uses the low 600 mm
+height and reach from the installation study as trial dimensions. Even ignoring
+height, no such square can stand beside the daily desk within reach. This says
+nothing about leaning or reaching under furniture. The parked layout fits one
+stationary square. Distances to the front midpoint peak at endpoints on each
+straight stroke. This tests a point, with no swept arm or tool model.
+
+The return point after parking and the trial stance lie on opposite sides of
+the dashed cut. Even omitting the plinth and trim, no gap passes a 600 mm body.
+A revised preparation sequence must demonstrate entry and retreat before
+relying on this stance. Stop handling, grip, rail support, first rest and
+reinstatement remain open. No physical operation is authorised.
+
+From the repository root run
+`node --import tsx publication/specimens/drawing-offensive/detail/hung-access.mjs --check`
+and `node --import tsx --test compiler/reference-house/current-design-study-hung-access.test.ts`.
+Use `--write` in place of `--check` to regenerate this pair only.
