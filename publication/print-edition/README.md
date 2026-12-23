@@ -1,39 +1,33 @@
 # Print Edition
 
-An independent illustrated reading edition, composed as sixteen B5 pages.
-House and room organisation lead to a selected window-renewal relationship:
-what remains, what is renewed, and what the design still has to provide.
-The separate Technical Edition retains the technical apparatus and the Primer
-remains unchanged.
+This is a private B5 reading edition. The argument for selective permanence
+comes first. The unbuilt house in chapter eight is one application. The
+Technical Edition and Primer retain their own adapters and release paths.
 
-```sh
-npm run publication:build:print-edition
-node --import tsx --test publication/print-edition.test.ts
-```
+Edit the ordered leaves in opening, argument, closing and notes. A double
+hash starts a leaf with a stable name and, on chapter openings, a label and
+title separated by vertical bars. A leading equals sign selects one exact
+canonical preface paragraph by unique prefix. An at sign introduces a plate
+name, alternative text, subject and caption. A triple hash sets a subheading.
+Contents and folios follow the actual sequence.
 
-The normal build prepares the proof and renders it with Vivliostyle. To use an
-already installed browser, run preparation and then:
+Before refreshing a source lock in sources.json, read the affected chapters
+against the changed source. Each line anchor hashes the entire matched line
+without its newline. The file hash also protects the surrounding argument.
+Review plates.json against the actual sources, viewports, omitted labels and
+composed SVG bytes. Keep the renewal pair diagrammatic and unscaled. The
+Study pair compares unselected finishes. The plan pair retains graphical
+scales at a common reduction. The sections show reservations and provisional
+construction, without implying verified structure or installed systems.
 
-```sh
-npm run publication:prepare:print-edition
-npx vivliostyle build -c publication/print-edition/vivliostyle.config.js --executable-browser /absolute/path/to/chrome
-```
+Run from the repository root with the publication dependencies and Poppler.
 
-Preparation retains the original drawings. Print-only typography, ink and label
-omissions preserve geometry and graphical scale bars. The ground and first
-plans face each other at the same size. Two compositions from the selected
-opening-family schematic replace the detailed, unadmitted handling candidate;
-they do not depict or prove a carrying route. The unselected Study comparisons
-are excluded. Source identities, parent and composed artwork digests, viewports,
-assembly authority, manuscript and stylesheet are recorded in the proof receipt.
+    node --import tsx --test publication/print-edition.test.ts
+    npm run publication:build:print-edition
+    python3 publication/print-edition/verify.py
 
-The house is an unbuilt design study. Nominal roof, floor and foundation lines
-are not selected construction. The opening schematic records an architectural
-relationship, with support, handling and weather reinstatement still to be
-resolved. Artwork at editorial size is not a scale drawing; graphical scales
-remain useful. The assembly schematic is unscaled.
-
-The output, `publication/.proof/print-edition/ovids-house-print-edition.pdf`,
-stays private and does not enter Pages or ordinary publication artifacts.
-Inspect the actual-size reading proof before owner acceptance. This is neither
-a construction release nor printer imposition or a print order.
+Inspect every page at 176 × 250 mm, especially matched spreads, line weights
+and captions. The private directory publication/.proof/print-edition contains
+the PDF, work/receipt.json and the verified PDF and receipt digests in
+verified.json. These are reading proofs only. Do not put them in Pages,
+public artifacts or a print order.

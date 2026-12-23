@@ -1,27 +1,37 @@
-@page {
-  size: 176mm 250mm;
-  margin: 21mm 18mm 20mm;
-}
+@page { size: 176mm 250mm; margin: 20mm 19mm; }
 @page :left { margin-left: 17mm; margin-right: 21mm; }
 @page :right { margin-left: 21mm; margin-right: 17mm; }
 
-:root { color: #222; font: 12pt/1.55 'House Serif', Georgia, serif; }
-body, main, figure { margin: 0; }
+:root { color: #222; font: 11.4pt/1.45 'House Serif', Georgia, serif; }
+body, main, figure, p, h1, h2 { margin: 0; }
+.leaf { position: relative; padding: 0 8mm; }
 .leaf + .leaf { break-before: page; }
-.cover { padding-top: 32mm; }
-.cover h1 { font-size: 61pt; font-weight: normal; letter-spacing: -.035em; line-height: .88; margin: 0 0 12mm; }
-.cover p, .note { font: 9pt/1.45 'House Sans', Arial, sans-serif; }
-.note { padding-top: 153mm; }
-.note p { margin: 0 0 1.5mm; }
-.note a { color: inherit; text-underline-offset: .15em; }
-.prose { padding-top: 30mm; }
-.prose h2 { font-size: 29pt; font-weight: normal; line-height: 1.1; margin: 0 0 8mm; }
-.prose p { max-width: 110mm; margin: 0 0 4mm; }
-.plate { padding-top: 12mm; }
-.plate img { display: block; width: 100%; height: 152mm; object-fit: contain; }
-figcaption { margin-top: 6mm; padding-top: 3mm; font: 9pt/1.4 'House Sans', Arial, sans-serif; }
-.assembly img { width: 138mm; height: 125mm; margin: auto; }
-.assembly h2 { font-size: 24pt; font-weight: normal; line-height: 1.1; margin: 3mm 0 5mm; }
-.assembly-intro { font-size: 11pt; line-height: 1.45; margin: 0 0 3mm; max-width: 115mm; }
-.assembly + .assembly { padding-top: 50mm; }
-.plate-note { margin: 3mm 0 0; font: 8pt/1.4 'House Sans', Arial, sans-serif; }
+footer { position: absolute; top: 215mm; right: 8mm; font-size: 9pt; }
+.leaf:nth-child(even) footer { left: 8mm; right: auto; }
+p + p { text-indent: 1.4em; }
+h1, h2 { font-weight: normal; }
+small { font: 9pt 'House Sans', sans-serif; letter-spacing: .08em; }
+h1 { font-size: 25pt; letter-spacing: -.025em; line-height: 1.12; margin: 2mm 0 9mm; }
+h2 { font-size: 15pt; font-style: italic; margin: 0 0 5mm; }
+sup { font-size: 65%; vertical-align: super; line-height: 0; }
+#title, #contents { padding-top: 40mm; }
+#title h1 { font-size: 46pt; margin-bottom: 5mm; }
+#contents div { line-height: 2.1; }
+#contents span { float: right; }
+figure { margin: 8mm -8mm 0; }
+img { display: block; margin: auto; width: 128mm; height: 78mm; object-fit: contain; }
+figcaption { font-size: 10pt; line-height: 1.35; margin: 5mm 8mm 0; }
+figure:first-child { margin-top: 0; padding-top: 9mm; }
+figure:first-child img { width: 138mm; height: 152mm; }
+#installed img, #removed img { height: 124.2mm; }
+#installed figure, #removed figure { padding-top: 21mm; }
+#practice img { width: 138mm; height: 90mm; }
+#practice figure { margin: 4mm -8mm; }
+#practice figcaption { margin-top: 1mm; }
+.notes { font-size: 10.5pt; }
+.notes p { margin: 0 0 4mm; text-indent: 0; }
+.notes h2 { padding-top: 10mm; margin-bottom: 1mm; }
+#recovery figure { margin-top: 0; padding-top: 0; }
+#recovery img { width: 128mm; height: 78mm; }
+figure + p { margin-top: 6mm; }
+#practice figure + p { margin-top: 3mm; }

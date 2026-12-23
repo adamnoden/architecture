@@ -1,0 +1,229 @@
+{
+  "docs/manuscript/preface.md": {
+    "sha256": "44cb110e4636e0d75494211d2ce6ceccac730f0fe7a30b4b068de185878de014",
+    "anchors": {
+      "Preface": {
+        "A house may": "2c7893964075c6165868d75cbdfa2d57c4f83a56928d6dfa72d5b7fd397d2683",
+        "Somewhere between": "38c9bc131a12856672544dc4aacb8295c8f43cd96526c1f3b402868c84eb95f4",
+        "Dick and Mac": "68645b8a172f33f21a9492f1a9541b930a1c9d6d01742d40d01f8cd27b433c72",
+        "Before containerisation": "33727c1bbcb0ff516f9632958243fd40566249c35b3f3836480620c2089acdfc",
+        "Architecture contains": "3ed3f49a365a1459e73e84fc5f94034e7356d2c07be63b5ceeee2cd26871e137",
+        "An outsider": "9ed47d3c3fe5bc27e1e0e0b0ea57bdf9fe0d7cec59c582064308393c7be2a592",
+        "Standardisation is": "03145026217cfc033edb3790618193e8f11370a33f8257d7b7be02188426f545",
+        "The problem of accommodating": "1fe6fd1b6fa4dc793eb4430321737fd4a485e1057c659a0fb1eaecfaa8810537",
+        "The name **Ovid": "07943a15a5f3ec9d33262c0db8a360cd2ca25ccdd3d9d22e21da479622d98975"
+      }
+    }
+  },
+  "docs/manuscript/governing-principles.md": {
+    "sha256": "c6c5f1491221ed8a4126ba8d3e4ae4495685eb139cc72282f0a1dda281b6a69c",
+    "anchors": {
+      "1": {
+        "## 1.": "f255ac4f490da662909c9c2945aa29c10f5dc8de774cfa71a4ab42f4dba559d3"
+      },
+      "2": {
+        "## 1.": "f255ac4f490da662909c9c2945aa29c10f5dc8de774cfa71a4ab42f4dba559d3",
+        "## 2.": "b814fa1a6178ff77825aa23aa94b738190a882594261a7cebb9a4ffdf2f41c01",
+        "## 7.": "8f79e16e51df6ba46d2b24fbd083ae67c8ee0243396dce9bb8a36f9db4c8117a",
+        "## Governing constraints": "99246945d528539a63dcfca6ba8742acb601e302dca05dd4ac951755fb807937"
+      },
+      "3": {
+        "## 2.": "b814fa1a6178ff77825aa23aa94b738190a882594261a7cebb9a4ffdf2f41c01",
+        "## 3.": "31578f61128ce36264c0dd992d83d7f15297bc0343c7147032cd004c7f8ba346",
+        "## 6.": "daebd4803bc3a62f4ee47dd395aef09f85bdfd55294eef675c2e691c819059d8",
+        "## 11.": "1e4f5ae90cbc5309360b57b901f92332902eaed512c560bea67cfefc2d7fd173"
+      },
+      "4": {
+        "## 4.": "39edf39101d22807908e14502bc5ba547fa7c2de214c65d362ea213e0b05327f",
+        "## 9.": "c8abf17576534bbfa56eec0b17ddd46a0b7941cc4dec9ace0af126363b49a840"
+      },
+      "5": {
+        "## 5.": "3c4fc9caba1f8ab7832829a540daf94607da722ea8fc7e6314725011671d088c"
+      },
+      "6": {
+        "## 7.": "8f79e16e51df6ba46d2b24fbd083ae67c8ee0243396dce9bb8a36f9db4c8117a",
+        "## 8.": "bf783788b60fe421220c9c4784f3c79f228d491f190e4ea3632635e40e12c292",
+        "## 11.": "1e4f5ae90cbc5309360b57b901f92332902eaed512c560bea67cfefc2d7fd173"
+      },
+      "7": {
+        "## 10.": "1c6f58c3a98f1e039d86e031a8b8c05aa691ab5ceaedf495b23dde84ee83ce98",
+        "## 6.": "daebd4803bc3a62f4ee47dd395aef09f85bdfd55294eef675c2e691c819059d8"
+      }
+    }
+  },
+  "docs/manuscript/part-i.md": {
+    "sha256": "b4cc7448b58ddad1c45494501831d27a3b5af3db78bc28fc7cb3f9c7cc323a33",
+    "anchors": {
+      "1": {
+        "Architecture often ends": "cdd34d0596b5ec01013df28291cf51163227010c60301dd7cfceb1353d3b843f",
+        "A building does not possess": "0c18ad96f701652e97af87fedfceab2e8458068e5db7c491322dae846ae16ea3",
+        "This observation has a substantial": "2eb8975000dd10cdc80827ef00f9be1eab166bba693f8067b21d0b40191ad4f0",
+        "If two components have very different": "f5b04d94909bafab93133bbe457399f8b969153af44a2fde653e3939ac9921bf",
+        "Three whole-life tasks": "5d9d9542b59e2b0426a294aebe6bff8a6c7d9c2ccccea6095fe86cd378d5b318",
+        "## Assembly hierarchy": "810dc4740442e5b2ec77813af7b743dd7a3aaec47342c4a5cec559dcbdd12c76"
+      },
+      "2": {
+        "The useful distinction is **where permanence": "fb3f1245fb46561e2ac01b3cc3414cd9073ee66eab6fb6264b1d3f010ae5a2e0",
+        "## Permanence without stasis": "793b57f12deb60ff91b64fac0d6f75fa8c68608e89c258a79fd804a4de19f88d",
+        "## Permanent fabric": "965c0379d7e5034437e2d8dffeabd1d36ebaaa7b4c4c748f56ee0abbc4cf5e17",
+        "## Repose as a domestic requirement": "74849ac2fcc824b7e33c3f9dc83c1c235cd0dab307558eac0b581befad557756"
+      },
+      "Notes": {
+        "[2] ": "59c4afece5361813eea1214f403a17926bdb4bbff971c458b54e6f3e9d0ea027",
+        "[4] ": "12611b8fadc7779a62b3e8099f5c44c900ccb828a4e24c41d06e150f1fbebced",
+        "[5] ": "246f7654b0c8c3a2eb81381b07aca7fd5a6799ab6a646ea325d5f7c0df9ead91",
+        "[6] ": "ea3cf3327ea1738b1f13d4fe7c9db2d1a6d804f08421f7bf10a646a94e9ea141",
+        "[19] ": "f9e547d7e00b6a70e62530971160b20fad7b97778a9788dd3f490221520e0f58",
+        "[20] ": "a15fff7a366ca38c619689aad7afed468c6c5e22045fae01bd241fba143f9777",
+        "[21] ": "65809a0ea7eb07be2814c1f9483242c1353663a16652342c128cdcd74aeb4239",
+        "[22] ": "f2f041c289469da4e56613b34a13544b947285595d48971e7da20eafa8f2bd37",
+        "[23] ": "1c65e77477857813ed553c7576b720f00e48129196158d84a8bd69ad1f8fd427",
+        "[24] ": "d5781748f1e15fe6f7dd157e723ea6e485324b9375eed8db30fc771b0e856632"
+      }
+    }
+  },
+  "docs/manuscript/part-v.md": {
+    "sha256": "3deb997f9276da94dd76665aae6e8b250515eb0c07897b31820a78d591f0fdb0",
+    "anchors": {
+      "2": {
+        "## Four burdens": "b2ed9a8786bc8d419de57b402bd9552f2e89bef33c250d295489fcf0c6e6ce05",
+        "## Count only real avoided destruction": "72981bab416ca6cce50596d19b4d5be57fc25b22c6764689dd9ef0c9e721cab9",
+        "## Permanence has the same burden": "ab196d7a36b359855ea2c0b9a896753f4c7a00692190082291fa6c71f1170f7a"
+      },
+      "3": {
+        "## Standardise the interface": "001a75209685192690ef18b5a108321baa7c3514fa3a51ea3c9d1187fdcfad84",
+        "## Tolerance translation": "75e4d5f8c98552c051a3edce4e348c5523b224ad9a8ceca0acc086a1733dce66"
+      },
+      "6": {
+        "## Architectural acceptance": "abeeadb7f6e1f404fd8a1ff2507efac702dcc433809ae171a4fab0075692ff21"
+      },
+      "7": {
+        "## Representative-installer trial": "6dbbfc678c21933245a78e99b5cea823f879ef7815100d88dacbffb3e7df9363",
+        "## First-article sequence": "3f52fed0a282bc965d0311e8816f7c61800cd10a3c199ac74687b3776438763f",
+        "## Maintainability commissioning": "53f1e074d33732dedd41fb849333b50dbaab2cb9abc54b005c799efba5289468",
+        "## Reinstatement matters": "f35232055c22ec1950b7e389fd1de96c57b6377e2e0c2d07c44e1e5a51d4a5c3",
+        "## External maintenance scenarios": "833fdd0ae3853889c4806d3fe59e2914e1d6f4a176b89fc8bcf28b566907e1e1"
+      }
+    }
+  },
+  "docs/manuscript/part-ii.md": {
+    "sha256": "a94ffd43845686d88f2ebe29797b3d9ba865e64adf236e38243d990aaac97083",
+    "anchors": {
+      "3": {
+        "## Separate the functions": "9cd4f60a4b0913806c52a80bdb3a4dbeb331f37904e6a244daf3f488801ba047",
+        "## Movement is ordinary": "3e77eaec5676ad3e0aaf15678375b48e115c8f2c54ad3a55db015a3718c0d63f",
+        "## The window as a model interface": "ba75fb6374a7fa50e1d47b8e6754862f8e506fe33774387b0436d7c7af2693d4",
+        "## Boundary independence": "5b469917683c589ac012df1ca02743d693337be7f6bd7d4c313194a56fb1b90c",
+        "## The attachment hierarchy": "16de2e7fef0b27395c4c5f4fd4681f203115f24dd005ecf47e77d7d1433430a8"
+      },
+      "4": {
+        "## A hierarchy of failure control": "5ce8a97c1edde7dfedf51ed27907f16fd7465273e1afb2da03b0c6386aeba6b5",
+        "## Passive first": "0b63920e01a038dd2d1b39dbe483676d68edcabee28881e1ffba9b8811f8088b",
+        "## Drying is part": "e6d1c3226598d04ecda28f37c6f5972fce0377c4b9502dfb53181c92b9935d5d",
+        "## Failure should be local": "2aeb278f6c00976d9e23c5e59310ebc569c901c47eba9e5881bb10ddb6eaeb6b",
+        "## Compartment rather": "37c493ab1d785e3b5f974f3ef14c4994b0bdc5d0be9c483a63e29bf2fee95ffc",
+        "## Passive architecture": "4a9873d9b765b4bcc79798a745bf01224c55847b15000859d39b976e7cc868e0",
+        "## Future climate": "d28967940ac1130b34bab279389426288765b4c093ee05baeab9f96a266ae513",
+        "## Passive survivability": "93a06d1964a17156af5dacaad4b9066d89429b889fc40831068659e73e946a03"
+      },
+      "5": {
+        "## The maintenance route": "0ea5919c63412cf1f205bd21341cd343ae310cfe0ef108a41dce2ff1d9dca949",
+        "## Frequency and consequence": "933cb52b47efa943b17e2a625881cf9284a5e170dd3a8a8762e1d1b83476bf52",
+        "## Clustering and service density": "5557420b1ce02d8f548a15561d9d46c276a4b0ec607080977d9b4da87b1e1d50"
+      },
+      "6": {
+        "## Repose constrains": "04a415cf2b74c7aa1cd6ea5c4840f7669ad697c92de41c18e4815b35ad5f5ebd",
+        "## The lining is not": "b9ea16d6780022a699def6627a57a5de0ba3d4a84e078b624e14b444208b9a37",
+        "## Wet work": "bf88ca20d2f9726c165ed16f34ace65d5a98ffc44566ab4d91b3318b95a5c382",
+        "## Floor as platform": "9595cb81ec44bbdcf2a0c822b614d8058b5c2a71a3adf75eb3cf2ff0ee048712"
+      },
+      "7": {
+        "## The building record": "71c3cc7fe0afb911fafd8f61d8f20077d20d529fcf5a07cfa05967a6379252b8",
+        "## Physical redundancy": "b931b9fec9a7fa7bc5520d50b7b2eeb4ccf6865a5d526264fbfab4c2576531bc",
+        "## Change control": "152c3ed8fff44fcc553039492018937be0c47307bb3d333001e56bab1c731dab",
+        "## Commissioning as": "982d8bd212750dd11a8551e5028530f932b7a47964df90a75fbf7b5318323c0e",
+        "RIBA's Plan for Use": "6bde772dd5fd58a3a333a8c8d12365d7b445871dc50aa9201930bca7a612a82a"
+      },
+      "8": {
+        "## Floor as platform": "9595cb81ec44bbdcf2a0c822b614d8058b5c2a71a3adf75eb3cf2ff0ee048712"
+      }
+    }
+  },
+  "docs/reference-house/opening-assembly-selection.md": {
+    "sha256": "c654bc4be74f8209d96c911f8ac4c16bdbf92fc3bf6edfe1509784296b507b20",
+    "anchors": {
+      "3": {
+        "# ": "71d408596b2342036b9abb4e81117fa87fadc95c06e3297e9ff780b8fc8e2a64"
+      }
+    }
+  },
+  "docs/manuscript/maintenance-geography-external.md": {
+    "sha256": "3c5a492fea78f396564d9dc284382e39e537a8f4b4894591cd158e329faaf772",
+    "anchors": {
+      "5": {
+        "## The maintenance route begins": "aeea4ec2b1a1e942448aae174b5a3f4cc342a0344ba0307a6447f06f11101aa1",
+        "## The ground beside": "bb64f0a0907c7f0284cf6537026354c57f0ae962ec10b4b199523d71525af0b6",
+        "## Do not depend": "efb59eabf2b902630c3cc01fb34d2ff533c112544a636fd1a7b39cfc667070c3"
+      }
+    }
+  },
+  "docs/patterns/service-topology-sequence.md": {
+    "sha256": "f4868032e753e3165966d9497c1c13d330e853d71e44b2eb927a9aaafb3be1ae",
+    "anchors": {
+      "5": {
+        "# Service Topology": "3a6f63365b356b088a88f7776f2f2922171aba60903f883c6de67d71bec6364d"
+      }
+    }
+  },
+  "docs/manuscript/principle-08-repose.md": {
+    "sha256": "1d35026905f1c1b9a5478818923c3ddcf16bd7671a973dfc0f154b5e9516f94e",
+    "anchors": {
+      "6": {
+        "### Physical conditions": "d5c6bdcbe4736ed36590fffb5431b967553ba0df690260ed938f5c55391cadd6",
+        "### Embodied ease": "e58579c3dbabf7bfc6e1984dd9336fb5ecbb35389d546f204f8c9f10ff390b23",
+        "### Comprehensible space": "40ce13aea197d12bfd95ad94221438978043c23ce77d29e9c9ebad8636d3e0fe",
+        "### Regulated exposure": "17ca155590e620715b20ac0e31d34265358b7e480277f28fae1fbd6fc1e0f250",
+        "### Effective local control": "3d75b55447a9013613e59d278b2cdc0d48adbbeb73543c41b742bbe5159a787e",
+        "### Structural reading": "fbc2e56ee17a7fa63e12955410862a798ecbc2c5b1933e1ff4d94b44135f9b7c",
+        "### Technical subordination": "5cee0a8b629a1d3f33a42d12414b32600517e328ed1993ba95abb22efb9d3e09"
+      }
+    }
+  },
+  "project/ias/removable-study-bay-result.md": {
+    "sha256": "cbc56918a7afa764163bc98ba1b3905a72a777e9b141779a64620f1d5f7b3115",
+    "anchors": {
+      "6": {
+        "Installed grip acquisition fails independently": "4c12ec50a5332d5a609a929f4f6d26560120c269178beb15ca95a409d13ba640"
+      }
+    }
+  },
+  "docs/patterns/physical-service-index.md": {
+    "sha256": "5f8010493c40367af181be3e71ff83c7856ee5bdf19f2a51398c8d98bb195081",
+    "anchors": {
+      "7": {
+        "# ": "f69314af916956c0d4853c91c0c0ecf40a008623613a426d016d1ea4f919d7f4"
+      }
+    }
+  },
+  "docs/manuscript/part-iv.md": {
+    "sha256": "e64bbe26c840265c52233ef447e7fbca4c78e4e255c3ff455cf97334ce8f9f1f",
+    "anchors": {
+      "8": {
+        "## A courtyard house": "2d62e943777beee3347f4c8b94f67fd26822f736fc60c9f09e465f61c30569e5",
+        "## Section as architecture": "6ed80e59bc94e9c4baad83f92e48b4f4f841c4239cf6a6b1f430078f76fed885",
+        "## Quiet walls": "18f52374b392db0068d6a2a1d2644ed1a1ea7180d1b1af66e4d86cbb482d2e8f"
+      }
+    }
+  },
+  "docs/reference-house/current-house-basis.md": {
+    "sha256": "717fac71591c02ab6394a9f3df99430f3b41d2b0b28ce2b4d413ba95459db6e9",
+    "anchors": {
+      "8": {
+        "The **selected architectural development**": "262bc2e48a91f0f52b742b94fac4095f1b5a0aca3812b0e933298c2e7ff38ed2",
+        "The shell is 12000": "6c97690b40b31a4433c767be4ab7f7f30678bbfc6d6f1ed1466cbf2bbb23080b",
+        "The owner confirmed on 20 December": "10692a56790f93bf33ca94dd8f8c13361483483547b59633dd6387627b5bf06b",
+        "The eastern plant reservation": "f5e22f2374b2be66df2cec76c16f1f858549f5954a1093eac57dd6c7c9d4fcbd"
+      }
+    }
+  }
+}

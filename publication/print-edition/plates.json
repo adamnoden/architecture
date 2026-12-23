@@ -1,0 +1,123 @@
+[
+  {
+    "name": "selective-permanence-platform",
+    "path": "docs/manuscript/figures/selective-permanence-platform.svg",
+    "sha256": "d36f3569ba8e0662242af76c44b29ef91eb177ec678a6c20a1f3d29a2c553b28",
+    "printSha256": "d36f3569ba8e0662242af76c44b29ef91eb177ec678a6c20a1f3d29a2c553b28",
+    "crop": "0 0 128 78"
+  },
+  {
+    "name": "designed-interface-functions",
+    "path": "docs/manuscript/figures/designed-interface-functions.svg",
+    "sha256": "b8c79d9a5117b8800d7d2166e5e951e3b8c5cf672dcb75e387ee0a3a68b133d1",
+    "printSha256": "b8c79d9a5117b8800d7d2166e5e951e3b8c5cf672dcb75e387ee0a3a68b133d1",
+    "crop": "0 0 128 78"
+  },
+  {
+    "name": "window-in-place",
+    "path": "project/oas/studies/selected-opening-renewal.svg",
+    "sha256": "944bd27f635fd5e02607ee2b37084653a0e2cd5dbf99afb3b5dfc3aa8fa2a2f3",
+    "printSha256": "7800cd90bb62f3af377040b0d520b12a0dab55ec52c8afa0996746bc35e25963",
+    "composition": "Selected source rectangles; diagrammatic page translation, callout labels; no carrying route",
+    "crop": "0 0 400 360"
+  },
+  {
+    "name": "window-removed",
+    "path": "project/oas/studies/selected-opening-renewal.svg",
+    "sha256": "944bd27f635fd5e02607ee2b37084653a0e2cd5dbf99afb3b5dfc3aa8fa2a2f3",
+    "printSha256": "fc336e969e29c2faf8fe8339a81124235114fa9666d04a0db3575626ab0e5249",
+    "composition": "Selected source rectangles; masonry and frame shown separately at matched scale; no carrying route",
+    "crop": "0 0 400 360"
+  },
+  {
+    "name": "failure-architecture-sequence",
+    "path": "docs/manuscript/figures/failure-architecture-sequence.svg",
+    "sha256": "6260b8163e92c0ffea8a5c76febbf79a9e2405146395be5620f0456274889a2e",
+    "printSha256": "6260b8163e92c0ffea8a5c76febbf79a9e2405146395be5620f0456274889a2e",
+    "crop": "0 0 128 78"
+  },
+  {
+    "name": "maintenance-geography-route",
+    "path": "docs/manuscript/figures/maintenance-geography-route.svg",
+    "sha256": "0f9e2ef231b21b26b062c9cb85d4d55d771c7a70ab8f938405c6237da613c5d5",
+    "printSha256": "0f9e2ef231b21b26b062c9cb85d4d55d771c7a70ab8f938405c6237da613c5d5",
+    "crop": "0 0 128 78"
+  },
+  {
+    "name": "study-fixed",
+    "path": "publication/current/study-fixed.svg",
+    "view": "fixed",
+    "composition": "project/ias/studies/crafted-study-eye-level-day.svg",
+    "sourceSha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
+    "sha256": "a8e70db7a981eb1feefd2bbdd8946809f519b6572dce0dd0875d71315c4bebfc",
+    "printSha256": "a8e70db7a981eb1feefd2bbdd8946809f519b6572dce0dd0875d71315c4bebfc",
+    "crop": "0 0 1000 1000"
+  },
+  {
+    "name": "study-timber",
+    "path": "publication/current/study-timber.svg",
+    "view": "removable",
+    "composition": "project/ias/studies/crafted-study-eye-level-day.svg",
+    "sourceSha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
+    "sha256": "d6e471152dff1d8bef425c37ea0825f5a5ead963f4cc84bf8bd8dad11607a25c",
+    "printSha256": "d6e471152dff1d8bef425c37ea0825f5a5ead963f4cc84bf8bd8dad11607a25c",
+    "crop": "0 0 1000 1000"
+  },
+  {
+    "name": "south-east",
+    "path": "public/drawings/exterior-isometrics/south-east.svg",
+    "sha256": "9f8a599a7792bd448eb9ce7805ccfeeb5058283c7064facd77f60e5e1c6ae6c7",
+    "printSha256": "a1d4e837b31b0364afa56fd87131cdd5d241cccdbe43ba688c2823244a5f91f6",
+    "crop": "0 0 420 390"
+  },
+  {
+    "name": "ground-plan",
+    "path": "publication/current/ground-plan.svg",
+    "sha256": "db4e435dd66644a019080f309e363cef9501828ba6673c70ee7ffab383f16012",
+    "omittedLabels": [
+      "scale-label"
+    ],
+    "printSha256": "3d8b6d516b58c37765b13c4184471f48d6e5325fb4d3e181d0a5e48d735526e0",
+    "crop": "0 0 168 176"
+  },
+  {
+    "name": "first-plan",
+    "path": "publication/current/first-plan.svg",
+    "sha256": "ec857210538af60dcb46b97c95bd1e406f03dd0dda7fd40f31b9353bd558e6a7",
+    "omittedLabels": [
+      "scale-label"
+    ],
+    "printSha256": "74e46762f8221802626e4cf6c42340bf9db485eac1b0c1ba89ad994aee9e586c",
+    "crop": "0 0 168 176"
+  },
+  {
+    "name": "principal-section",
+    "path": "publication/current/principal-section.svg",
+    "sha256": "702a6d546bdf80377bf8cef2b8580b96692c71c5432fa62f3b1708e033b0e067",
+    "omittedLabels": [
+      "ridge-key",
+      "framing-key",
+      "riser-key",
+      "foundation-key",
+      "scale-label"
+    ],
+    "printSha256": "9e79c06f6efeba5325d0e25c48e5d18537ac7441bf1ce12874883abfd61d77d1",
+    "crop": "0 0 145 190"
+  },
+  {
+    "name": "service-section",
+    "path": "compiler/reference-house/georgian/layout-family.ts",
+    "view": "SERVICE-SECTION",
+    "sourceSha256": "752714952bf7485bfdfbb595241953f2a78374623268967aba22286d9e7403bd",
+    "sha256": "7104aaa8edb9fc8b52c7e916ce28dedfba8a60b6748644d8caa86acd800439b2",
+    "printSha256": "76903627f14ee16c2412c4340f575515a5f257086a9f99fc4029a601255bd248",
+    "omittedLabels": [
+      "scale-label",
+      "ridge-key",
+      "framing-key",
+      "riser-key",
+      "foundation-key"
+    ],
+    "crop": "0 0 145 190"
+  }
+]
