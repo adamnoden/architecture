@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T05:35:36.060Z",
-  "heartbeatAt": "2026-12-23T06:14:21.152Z",
-  "expiresAt": "2026-12-23T08:14:21.152Z",
+  "heartbeatAt": "2026-12-23T06:25:32.878Z",
+  "expiresAt": "2026-12-23T08:25:32.878Z",
   "branch": "work/ade-draft-snapshot-20261223",
   "note": "Owner-directed private DRAFT continuation. Bind reviewed action before asynchronous grant and test current adapter lifecycle. No release, public or UI change.",
   "predecessor": {
@@ -34,7 +34,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:14:14 UTC nine checks passed. Repository health running, base unchanged. Await final preflight.",
+    "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:25:28 UTC supervised CI, ADE including Family Bath passed. Main still 4d849e24. Full health pending.",
     "next": "Supervise run 51258452404 and associated workflows, verify main and review state and exact local merge-check before any integration."
   },
   "pr": 1847
