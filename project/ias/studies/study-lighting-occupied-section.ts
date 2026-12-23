@@ -97,16 +97,20 @@ export function drawStudyLightingOccupiedSection(
  return `<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-labelledby="title desc"><title id="title">Occupied Study lighting bay — held release</title><desc id="desc">Closed fixed timber, separate lighting and socket-feeder cuts from the live model. Missing fitted enclosure, tool, moving assembly and support geometry withhold every replacement state.</desc><defs><clipPath id="cutA"><rect x="158" y="77" width="248" height="38"/></clipPath><clipPath id="cutB"><rect x="158" y="158" width="248" height="38"/></clipPath><pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 3L3 0M2 4L4 2" stroke="#adb2aa" stroke-width=".25"/></pattern></defs><style>text{font-family:'Liberation Sans',Arial,sans-serif;fill:#25332d}.title,.heading{font-family:'Liberation Serif',Georgia,serif}.title{font-size:10px}.heading{font-size:4.5px}.body{font-size:3px}.small{font-size:2.6px}.tiny{font-size:2.2px}.kicker{font-size:2.8px;letter-spacing:.4px}.alert{font-size:2.8px;fill:#913b2b}.muted{font-size:2.8px;fill:#58625a}.line{stroke:#5e6b61;stroke-width:.3}.faint{stroke:#aaa;stroke-width:.2}.timber{fill:#ddc39b;stroke:#816d50;stroke-width:.4}.lining{fill:#e2d7bf;stroke:#816d50;stroke-width:.3}.core{fill:url(#hatch);stroke:#727d73;stroke-width:.3}.bore{fill:#faf7ef}.sleeve{stroke:#4f675b;stroke-width:.5}.datum{stroke:#7b8177;stroke-width:.2;stroke-dasharray:1 1}.proposal{stroke:#913b2b;stroke-width:.5;stroke-dasharray:2 1}.cable,.socketCable{fill:none;stroke:#9f4735;stroke-linecap:round;stroke-linejoin:round}.socketCable{stroke:#4f675b}.cableAxis{stroke:#9f4735;stroke-width:.4}.socketAxis{stroke:#4f675b;stroke-width:.4}.state{fill:#efeee5}</style><rect width="420" height="297" fill="#faf7ef"/>${texts.join('\n')}</svg>\n`
 }
 
-export function produceStudyLightingOccupiedSection() {
+export function readStudyLightingSection() {
  const d=readEngineeringEditDocument(read('project/ccr/studies/working-house-comparison.json'))
  const resolved=resolveCurrentDesign(d.design)
  if(!d.stages.studyRoomKit||!d.stages.distributedFloor||!d.stages.studyLighting)throw Error('IAS_OCCUPIED_PLATE_SAVED_STAGES_REQUIRED')
  const kit=compileStudyRoomKit(resolved,{schema:'ias-study-room-kit-case/1',units:'mm',...d.stages.studyRoomKit},readStudyStructuralGeometry(resolved,d.stages.distributedFloor))
  // lightingBasis consumes semantic room data; it does not use rendered projections.
  const basis=lightingBasis(resolved,kit as Parameters<typeof lightingBasis>[1]),components=readLightingComponents()
- const circuit=deriveStudyLighting({schema:'ias-study-lighting-case/1',units:'mm',...d.stages.studyLighting},basis,components).circuit
+ const lighting=deriveStudyLighting({schema:'ias-study-lighting-case/1',units:'mm',...d.stages.studyLighting},basis,components)
  const bellmouth=admitFirstLightingLiningChoice(read('project/ias/studies/first-lighting-lining-inputs.json'))
  if(!bellmouth)throw Error('IAS_OCCUPIED_PLATE_LINING_REQUIRED')
+ return {basis,circuit:lighting.circuit,components,bellmouth,assembly:kit.roomAssembly,lighting}
+}
+export function produceStudyLightingOccupiedSection() {
+ const {basis,circuit,components,bellmouth}=readStudyLightingSection()
  const candidate=read('project/ias/studies/study-lighting-occupied-bay.json')
  const result=checkStudyLightingOccupiedBay(circuit,components.circuitDesign,bellmouth,candidate)
  return drawStudyLightingOccupiedSection(result,basis,circuit)

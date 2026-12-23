@@ -1,0 +1,336 @@
+{
+  "method": "ias-study-continuous-stock-feed/1",
+  "standOff": 6,
+  "circuitDigest": "96b77666e3b727d3d9c56dda4bd69a34d71fab5ba1c0a375de49151fee8b47f3",
+  "roomDigest": "9ca4d63094b2863d4fece636872cceceda0cfc88562a85f053e78fc79cea1936",
+  "continuity": {
+    "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+    "from": [
+      9657,
+      2240,
+      1540
+    ],
+    "to": [
+      1115,
+      3118.5,
+      250
+    ],
+    "box": [
+      890,
+      3094.5,
+      175,
+      225,
+      75,
+      100
+    ],
+    "renewal": {
+      "retiredCableRecoveryRequired": false,
+      "newInstalledIntermediateJoints": 0,
+      "continuousPhysicalMILengths": 5,
+      "sequence": [
+        "isolate-lock-prove-dead-all-sources",
+        "support-retained-circuit-and-retired-sections",
+        "disconnect-labelled-ends-and-release-glands",
+        "cut-consumed-cable-into-supported-scrap-lengths",
+        "remove-retired-sections-without-disturbing-retained-services",
+        "progressively-feed-new-continuous-length-through-accessible-planned-sleeves",
+        "form-bends-and-attach-independent-supports-progressively",
+        "make-matched-sealed-ends-and-test-before-energising"
+      ],
+      "newCoilFeedAndFormAccessQualified": false,
+      "installedContinuityQualified": false,
+      "scope": "Consumed cable may be cut after safe isolation. Reusable sourcebox, rails, covers and retained circuits keep their separate complete renewal checks. Historical local intact-body sweeps are narrow geometry screens, not a whole-house intact-cable extraction proof."
+    },
+    "stock": {
+      "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+      "initialCutLengthMm": 14891.74675938898,
+      "knownCableKg": 2.784756644005739,
+      "coilCapacityReserveMm": 502.3820457807178
+    },
+    "installedPlanTangent": 3168.5,
+    "installedStraightMouthReserve": -0.9083534777330584
+  },
+  "wall": {
+    "face": 3150.5,
+    "hall": 3344.5,
+    "core": [
+      3177.5,
+      3317.5
+    ],
+    "axis": [
+      960,
+      2925
+    ],
+    "socket": [
+      1000,
+      2965
+    ],
+    "layers": [
+      {
+        "role": "fixed-air-plane",
+        "y": [
+          3177,
+          3177.5
+        ]
+      },
+      {
+        "role": "fixed-correction",
+        "y": [
+          3176.5,
+          3177
+        ]
+      },
+      {
+        "role": "fixed-mineral-backing",
+        "y": [
+          3170,
+          3176.5
+        ]
+      },
+      {
+        "role": "local-hard-pack",
+        "y": [
+          3169.5,
+          3170
+        ]
+      },
+      {
+        "role": "rail-allocation",
+        "y": [
+          3163.15,
+          3169.5
+        ]
+      },
+      {
+        "role": "fitting-allocation",
+        "y": [
+          3161.15,
+          3163.15
+        ]
+      },
+      {
+        "role": "complete-moving-face",
+        "y": [
+          3150.65,
+          3161.15
+        ]
+      }
+    ],
+    "panelId": "GROUND/G-STUDY/room-kit/wall/north-door/1/2/0",
+    "parked": [
+      891.25,
+      3150.65,
+      2731.5,
+      1298.5,
+      3161.15,
+      2950
+    ],
+    "lifted": [
+      891.25,
+      3150.65,
+      2741.5,
+      1298.5,
+      3161.15,
+      2960
+    ],
+    "drawn": [
+      891.25,
+      3110.65,
+      2741.5,
+      1298.5,
+      3121.15,
+      2960
+    ],
+    "finishResidual": 0.15000000000009095,
+    "lowerBay": [
+      890,
+      3082.5,
+      1300,
+      3150.5
+    ],
+    "lowerTop": 2100,
+    "retainedLowerFaces": [
+      [],
+      [
+        [
+          891.25,
+          2100,
+          1298.5,
+          2710
+        ]
+      ]
+    ],
+    "serviceFrontIndices": [
+      1,
+      2
+    ],
+    "clearAboveLowerBay": 825,
+    "cutIfLiftOverSleeve": [
+      18,
+      28
+    ],
+    "socketSleeveRadius": 9,
+    "installedSocketEdge": 6,
+    "liftedSocketEdge": -4,
+    "liftedBareSocketEdge": 1.6828662487778632,
+    "firstRest": "unspecified"
+  },
+  "feed": {
+    "guide": {
+      "way": "DB-UTILITY/L3/STUDY-LIGHTING",
+      "wallId": "study-L-north",
+      "centreMm": [
+        960,
+        3247.5,
+        2925
+      ],
+      "boreDiameterMm": 20,
+      "coreNormalRangeMm": [
+        3177.5,
+        3317.5
+      ],
+      "archReserveMm": 155,
+      "straightThroughCore": true,
+      "duty": "New bounded sleeved/sealed side-spandrel crossing; no longitudinal chase or retrospective drilling authorisation.",
+      "masonryQualified": false,
+      "fireAirAcousticSealQualified": false,
+      "sleeveOuterMm": 18,
+      "sleeveClearMm": 16,
+      "mouthClearMm": 14,
+      "capEnvelopeMm": [
+        10,
+        20
+      ],
+      "capDiametralReserveMm": 2,
+      "boreDiametralReserveMm": 2,
+      "fullWallLengthMm": 194,
+      "coreLengthMm": 140,
+      "suppliedHardwareQualified": false
+    },
+    "stock": 4.3,
+    "allowance": 1,
+    "cap": 5,
+    "L": 20,
+    "R": 50,
+    "stockMouthSpare": 2.7,
+    "capMouthSpare": 1,
+    "localTipSpare": 0,
+    "stockTurnSpare": 1.7000000000000002,
+    "tangent": [
+      960,
+      3144.5,
+      2925
+    ],
+    "end": [
+      960,
+      3094.5,
+      2875
+    ],
+    "cases": [
+      {
+        "trailing": 0,
+        "y": [
+          3084.976500446402,
+          3145.5
+        ],
+        "z": [
+          2854,
+          2931
+        ],
+        "finishReserve": 5,
+        "straightCaptureY": [
+          3123.5,
+          3145.5
+        ]
+      },
+      {
+        "trailing": 10,
+        "y": [
+          3087.5983005625053,
+          3155.5
+        ],
+        "z": [
+          2864,
+          2931.9016994374947
+        ],
+        "finishReserve": -5,
+        "straightCaptureY": [
+          3133.5,
+          3155.5
+        ]
+      },
+      {
+        "trailing": 20,
+        "y": [
+          3088.5,
+          3165.5
+        ],
+        "z": [
+          2874,
+          2934.523499553598
+        ],
+        "finishReserve": -15,
+        "straightCaptureY": [
+          3143.5,
+          3165.5
+        ]
+      }
+    ],
+    "socketSleeveXGap": 25,
+    "hallTangent": 3465,
+    "hallStraight": 120.5,
+    "hallAfterCap": 100.5
+  },
+  "access": {
+    "shoulder": [
+      1300,
+      2650,
+      2700
+    ],
+    "gripRear": 10,
+    "gripAtTangentSpare": -4,
+    "leadingPointSpare": -25.599912084392827,
+    "earliestReachY": 3090.198818717179,
+    "extraStraightToReach": 34.301181282820835,
+    "reach": 600,
+    "mouthSpare": -45.542601227835235,
+    "tangentSpare": -40.90190357027336,
+    "turnEndSpare": 13.6509145568657,
+    "body": [
+      1000,
+      2350,
+      0,
+      1600,
+      2950,
+      2900
+    ],
+    "fixture": [
+      1071.5,
+      2822.5,
+      1595,
+      1216.5,
+      3082.5,
+      1845
+    ],
+    "overlap": [
+      145,
+      127.5,
+      250
+    ],
+    "platformConflict": true
+  },
+  "holds": [
+    "continuous installed plan route to temporary downward turn and back",
+    "local face, rail and seal openings",
+    "stationary fitted socket and retained tails",
+    "actual nose registration and guide",
+    "hall presentation and independent rests",
+    "supported feed, hands, tooling and forming sweeps",
+    "closure, supports, electrical tests and seal reinstatement"
+  ],
+  "status": "held",
+  "minimumWholeClearanceMm": null,
+  "unsupportedStateCount": null,
+  "installationQualified": false,
+  "digest": "f460d0c07a6e656081711ed1eb62bc05653d5e3f7a61032dd986d11a5fbac7db"
+}
