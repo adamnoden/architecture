@@ -26,6 +26,19 @@ class Seats(unittest.TestCase):
         self.assertEqual(tongue_margin(w['reach']-1,w['reach'],0,1,1),[-1,0])
         self.assertFalse(w['upperFullyCarried'])
 
+    def test_bed_must_itself_be_supported_and_confined(self):
+        body,core,span = [-67,67],[-70,70],[0,100]
+        def check(bed, support=core, layers=core):
+            return contained(contact(body,core,support,bed,layers,span,span))
+        self.assertTrue(check(core))
+        for bed in ([-71,71], [-71,70], [-70,71]):
+            self.assertFalse(check(bed))
+            self.assertFalse(check(bed,support=[-72,72]))
+            self.assertFalse(check(bed,layers=[-72,72]))
+        self.assertFalse(check(core,support=[-68,72]))
+        self.assertFalse(check(core,layers=[-72,68]))
+        self.assertFalse(check(body,support=None))
+
     def test_radial_and_centroid(self):
         e = self.r['east']
         for key,value in [('archStart',4460.294118),('archPlan',21.166159),

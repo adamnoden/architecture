@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1060">
+<title>Pier access, bearing and two court sections</title>
+<rect width="1480" height="1060" fill="white"/><g fill="#193347" font-family="DejaVu Sans">
+<text x="38" y="50" font-size="32" fill="#193347">STR    /    Access and support limits</text>
+<text x="866" y="48" font-size="19" fill="#a13822">HISTORICAL RC200    /    UNADOPTED    /    mm    /    N ↑</text>
+<path d="M38 78H1442 M38 520H1442 M760 100V1008" stroke="#91a8b5"/>
+<text x="38" y="123" font-size="23" fill="#193347">01    P32    /    contact in plan</text>
+<polygon points="213.392,452.979 315.064,418.635 183.208,160.021 81.5356,194.365" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="250.76,440.357 315.064,418.635 250.76,292.513" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polyline points="250.76,478 250.76,149" stroke="#a13822" stroke-width="2" fill="none" fill-opacity=".72"/>
+<polyline points="65,306.5 323,306.5" stroke="#006960" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="64" y="493" font-size="16" fill="#006960">P45–P32 axis in green</text>
+<text x="380" y="183" font-size="18" fill="#193347">Cut X 3948 for ±2</text>
+<text x="380" y="228" font-size="18" fill="#a13822">Loss 1974.0 mm²</text>
+<text x="380" y="273" font-size="18" fill="#193347">15.42% of face area</text>
+<text x="380" y="318" font-size="18" fill="#193347">No capacity inference</text>
+<text x="380" y="363" font-size="18" fill="#193347">West shift 37.386</text>
+<text x="380" y="408" font-size="18" fill="#193347">Available 0.114</text>
+<text x="380" y="453" font-size="18" fill="#a13822">Zero area on head line</text>
+<text x="796" y="123" font-size="23" fill="#193347">02    Centred pier    /    landing section in plan</text>
+<polygon points="810,456 1107.38,456 1107.38,404.846 810,404.846" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="1107.38,186.951 1401.5,186.951 1401.5,146.449 1107.38,146.449" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="1019.95,289.521 1194.8,289.521 1194.8,218.774 1019.95,218.774" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<text x="824" y="205" font-size="16" fill="#193347">Stair side</text>
+<text x="1124" y="165" font-size="16" fill="#193347">Protected partition</text>
+<text x="829" y="260" font-size="16" fill="#193347">X 2817.5</text>
+<text x="824" y="443" font-size="16" fill="#193347">Study wall</text>
+<text x="1240" y="265" font-size="17" fill="#a13822">North 121</text>
+<text x="1240" y="365" font-size="17" fill="#a13822">South 438.5</text>
+<polyline points="810,374.996 1401.5,374.996" stroke="#006960" stroke-width="2" fill="none" fill-opacity=".72"/>
+<text x="810" y="490" font-size="17" fill="#006960">Green line needs the wall 211.5 south for R300 + 25</text>
+<text x="38" y="568" font-size="23" fill="#193347">03    Open trough    /    plan reservation</text>
+<polygon points="75.26,946 302.74,946 302.74,628.54 75.26,628.54" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="99.46,946 299.11,946 299.11,628.54 99.46,628.54" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<polygon points="242.24,745.8 266.44,745.8 266.44,717.2 242.24,717.2" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polygon points="242.24,675.73 266.44,675.73 266.44,647.13 242.24,647.13" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<text x="65" y="974" font-size="16" fill="#193347">X 7653 – 7747   /   Y 5750 – 5972</text>
+<text x="64" y="605" font-size="16" fill="#193347">Guard west   /   tips in rust</text>
+<text x="360" y="638" font-size="18" fill="#193347">Two open-faced chutes</text>
+<text x="360" y="686" font-size="18" fill="#193347">No panel or enclosed drop</text>
+<text x="360" y="734" font-size="18" fill="#193347">Clear 82.5 → 80.5</text>
+<text x="360" y="782" font-size="18" fill="#193347">Adverse tip gaps 62 / 16.5</text>
+<text x="360" y="830" font-size="18" fill="#193347">North slot end 11 adverse</text>
+<text x="360" y="878" font-size="18" fill="#193347">Terminal ≤ -69.573 at best W</text>
+<text x="360" y="926" font-size="18" fill="#a13822">Both blocked isolate trough</text>
+<text x="796" y="568" font-size="23" fill="#193347">04    Covered drop    /    opposing settings</text>
+<polygon points="828,861 1129.5,861 1129.5,661 828,661" stroke="#193347" stroke-width="2" fill="#dbe6ef" fill-opacity=".72"/>
+<polygon points="855,861 1026,861 1026,661 855,661" stroke="#a13822" stroke-width="2" fill="#f9dcc2" fill-opacity=".72"/>
+<polygon points="855,861 990,861 990,661 855,661" stroke="#006960" stroke-width="2" fill="#bce6d9" fill-opacity=".72"/>
+<text x="814" y="639" font-size="16" fill="#193347">X 7715 fixed west cheek</text>
+<text x="1150" y="661" font-size="17" fill="#193347">East X    /    clear mm²</text>
+<text x="1150" y="706" font-size="18" fill="#a13822">7729    135 vs 140</text>
+<text x="1150" y="755" font-size="18" fill="#006960">7730    150 vs 140</text>
+<text x="1150" y="804" font-size="18" fill="#a13822">7733    195 vs 198</text>
+<text x="1150" y="853" font-size="18" fill="#006960">7734    210 vs 198</text>
+<text x="810" y="903" font-size="17" fill="#193347">Green to X7730    /    extended stress trial to X7734</text>
+<text x="810" y="949" font-size="17" fill="#193347">Both retain the panel lift and fixed pickup.</text>
+<text x="38" y="1024" font-size="18" fill="#a13822">HOLD    /    signed transfer and protected access</text>
+<text x="796" y="1024" font-size="18" fill="#a13822">HOLD    /    survey, blockage warning and cleaning trial</text>
+</g></svg>

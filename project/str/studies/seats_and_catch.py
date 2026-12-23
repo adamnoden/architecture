@@ -25,13 +25,14 @@ def contact(body, upper, lower, bed, layers, span, need):
     for p,q in (body,upper,lower,bed,layers,span,need):
         assert math.isfinite(p) and math.isfinite(q) and p < q
     return dict(upper=gaps(body,upper), lower=gaps(body,lower), absolute=gaps(body,layers),
-                bed=gaps(body,bed), longitudinal=gaps(need,span),
+                bed=gaps(body,bed), bedLayers=gaps(bed,layers), bedSupport=gaps(bed,lower),
+                longitudinal=gaps(need,span),
                 upperOverhang=[max(0,v) for v in gaps(body,upper)])
 
 
 def contained(c):
     return bool(c and min(*c['upper'],*c['lower']) >= 1 and
-                min(*c['absolute'],*c['bed'],*c['longitudinal']) >= 0)
+                min(*c['absolute'],*c['bed'],*c['bedLayers'],*c['bedSupport'],*c['longitudinal']) >= 0)
 
 
 def tongue_margin(reach, required, head_z, bed, underside):
