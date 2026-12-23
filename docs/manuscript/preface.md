@@ -1,5 +1,7 @@
 # Preface — The Obvious, Eventually
 
+A house may stand for generations while much of what it contains lasts for years or decades. Yet the replacement of a short-lived part often entails disturbing fabric that could otherwise endure. This book examines how architecture might be organised around that difference: what should remain, what should be allowed to change, and how the two should meet.
+
 Somewhere between 1595 and 1603, John Thorpe drew a line through a house.
 
 The drawing was for Beaufort House in Chelsea. The line passes through the centre of the plan and gives access to rooms on either side. We would call it a corridor. The Sir John Soane's Museum describes its use here as innovative; nearly four centuries later, Robin Evans cautiously identified Beaufort House as the earliest English example he had found of a corridor used to remove traffic from rooms.[1]
@@ -46,45 +48,31 @@ An outsider can therefore mistake accumulated intelligence for inertia. Familiar
 
 Questioning an established detail is only the beginning. Any alternative must be judged against excellent conventional construction, not a caricature of it. Where its merit depends on being replaceable, it should be tested by replacing it. If the conventional detail performs better, it should remain.
 
+The propositions in this book therefore move from argument to pattern, drawing and prototype. Some will survive; others should not.
+
 * * *
 
-The concerns behind this enquiry are not new. Architects, engineers, conservationists, facilities managers and building researchers have spent decades thinking about service life, adaptability, support and infill, changing layers, maintainability, loose fit, standardisation and design for disassembly. The chapters that follow owe a great deal to that work. No claim is made here to have discovered that buildings change or that maintenance matters.
+The problem of accommodating different lifetimes in buildings is not new. Architects, engineers, conservationists and building researchers have spent decades studying service life, adaptability and how different layers of construction can change independently. The chapters that follow owe a great deal to that work. No claim is made here to have discovered that buildings change or that maintenance matters.
 
-The dissatisfaction begins with the ordinary house. A house may stand for generations while much of what it contains lasts for years or decades. These timescales meet everywhere: windows meet masonry, pipes meet walls, services meet structure, tiles meet waterproofing, joinery meets plaster. Each junction is an agreement between things that may have different lives, movements and replacement cycles.
+In the ordinary house, these different lifetimes meet in the simplest details. A window frame meets masonry; a pipe passes through a wall. Each junction is an agreement between things that may have different lives, movements and replacement cycles.
 
-Too often the agreement is made permanent by default. Wet work closes the gap. Adhesive joins the layers. Filler erases the line. A chase makes room. Sealant becomes the last negotiator between materials. The completed junction must then accommodate their different replacement cycles.
+Too often the agreement is made permanent by default. A window frame can become so absorbed into the surrounding finish that replacing it destroys otherwise sound work. The finished junction still has to accommodate the differing movements and lives of the parts it joins.
 
 I do not accept that maintenance must ordinarily begin with demolition, or that a short-lived system acquires a right to consume long-lived fabric because burying it is convenient during construction. Predictable movement should not become an unforeseeable defect because the junction was drawn as a line. A hatch is not useful access if a person, tool or replacement component cannot perform the work. Technical necessity does not exempt anything visible from the obligations of architecture.
 
-None of this means that services must be exposed, plaster is obsolete, every wall should be a panel or every floor should lift. There is no virtue in replacing a durable, quiet and inexpensive construction with a complicated machine merely because the machine can be dismantled.
+This does not make plaster obsolete or require services to be exposed. Nor need every lining be removable. There is no virtue in replacing a durable, quiet and inexpensive construction with a complicated machine merely because the machine can be dismantled. Novelty should be concentrated where the inherited arrangement does not withstand examination. The rest can be ancient.
 
-Nor is permanence the enemy. I want walls with mass and rooms with settled proportions. I want stairs that belong to the house rather than to a lease cycle; brick that weathers as brick, timber that wears as timber, brass that records the evidence of hands. I want architecture confident enough not to reorganise itself whenever a technology changes.
+Nor is permanence the enemy. I want walls with mass and rooms with settled proportions. I want stairs that belong to the house rather than to a lease cycle, and brick that weathers as brick. I want architecture confident enough not to reorganise itself whenever a technology changes.
 
-That permanence may depend on the interfaces between building layers. One answer may be to stop faster-changing systems from continually consuming slower ones. Movement can be given a joint instead of a crack. Maintenance can have a geography rather than a trail of damage. A permanent wall can receive a small number of deliberate attachment points instead of generations of arbitrary holes. Traditional elements—skirtings, architraves, thresholds, cornices—can sometimes recover practical work alongside their architectural role.
+That permanence may depend on the interfaces between building layers. Movement can be given a joint instead of a crack. Maintenance can have a geography rather than a trail of damage. A permanent wall can receive a small number of deliberate attachment points instead of generations of arbitrary holes. A skirting board can sometimes recover practical work alongside its architectural role.
 
 And after all of that, the room should simply look like a room. The ambition is not to live inside the diagram.
 
 * * *
 
-There is an ideological position beneath the technical one, though I hope it is modest.
-
-Things that exist deserve to be understood before they are rejected. Old things deserve more than the assumption that they are obsolete; new things deserve less than the assumption that they are progress. A traditional detail may reveal sophistication only when somebody tries to replace it. A new system may solve the problem cleanly. Either result is acceptable.
-
-What is not useful is refusing the question because the arrangement has become familiar.
-
-I am interested in the moment when something ordinary becomes strange again: when the corridor returns to being a line somebody chose to draw; when a kitchen becomes bodies moving through space rather than a list of appliances; when the container becomes an agreement at its corners.
-
-Expertise is needed to test what follows from that reconsideration. The propositions in this book therefore move from argument to pattern, drawing and prototype. Some will survive; others should not. Where the conventional answer proves better, it should remain.
-
-Novelty should be concentrated where the inherited arrangement does not withstand examination. The rest can be ancient.
-
-This book is an attempt to give change its own architecture: not a house that changes continually, but a house able to remain itself because the things that must change have been given somewhere else to go.
-
-* * *
-
 The name **Ovid’s House** came late to this enquiry. Ovid’s *Metamorphoses* is a poem of altered forms, but the connection is not that Roman poetry contains a concealed theory of building. It does not. The useful affinity is narrower: transformation repeatedly makes identity a question. What has changed, what remains, and when has one thing become another?[4]
 
-Architecture usually meets that question without magic. A boiler is replaced. Wiring is renewed. A window reaches the end of its useful life. A room accepts another use. Roof coverings, controls and finishes disappear while structure and spatial order continue. Over a sufficiently long life, a house can become materially different from the thing first handed over while remaining, in ordinary architectural and cultural terms, the same house.
+Architecture usually meets that question without magic. A boiler is replaced; a room accepts another use. Equipment and finishes disappear while structure and spatial order continue. Over a sufficiently long life, a house can become materially different from the thing first handed over while remaining, in ordinary architectural and cultural terms, the same house.
 
 Nor is transformation automatically good. In Ovid it is often violent, punitive or irreversible. In buildings too, change can destroy as easily as renew. The task is to decide what should endure, what should be allowed to change, and how necessary change can occur without needlessly consuming the rest.
 

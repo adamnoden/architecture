@@ -1,3 +1,4 @@
+import { composeBook, readSource, select } from './print-edition/book.js'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
@@ -18,25 +19,54 @@ test('only the explicit Print Edition target opts into its isolated configuratio
   assert.doesNotMatch(config, /'dist'/)
 })
 
-test('the print sequence pairs the house plans and selected renewal topology without technical apparatus', () => {
-  const source = read('print-edition/book.html')
-  assert.equal([...source.matchAll(/class="leaf\b/g)].length, 16)
-  const leaves = [...source.matchAll(/<section class="leaf\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0])
-  assert.equal(leaves.length, 16)
-  const courtSpread = leaves.slice(3, 6).map(leaf => leaf.match(/src="images\/([^"]+)"/)?.[1])
-  assert.deepEqual(courtSpread, ['front-elevation.svg', 'court-elevation.svg', 'ground-plan.svg'])
-  assert.match(leaves[6], /images\/first-plan.svg/)
-  assert.match(leaves[8], /images\/principal-section.svg/)
-  assert.match(leaves[11], /images\/window-in-place.svg/)
-  assert.match(leaves[12], /images\/window-removed.svg/)
-  assert.doesNotMatch(source, /images\/(study-|window-access|window-sill)/)
-  const prepare = read('print-edition/prepare.ts')
-  assert.match(prepare, /selected-opening-renewal\.svg/)
-  assert.doesNotMatch(prepare, /window-replacement-access\.svg|window-replacement-head-jamb-sill\.svg/)
-  assert.match(source, /support and handling arrangement remains to be designed/)
-  assert.doesNotMatch(source, /github\.com|\bAppendix\b|\bRevision\b/)
-  assert.match(source, /The Reference House is an unbuilt design study\./)
-  assert.match(source, /https:\/\/adamnoden\.github\.io\/architecture\/ovids-house\.pdf/)
+test('Print carries the argument through eight chapters before the worked example and notes', () => {
+  const { html, pages, sources } = composeBook()
+  const index = (id: string) => pages.findIndex(p => p.id === id)
+  assert.deepEqual([...new Set(pages.map(p => p.chapter))], ['', 'Preface', '1','2','3','4','5','6','7','8','Notes'])
+  assert.equal(pages.length, [...html.matchAll(/class="leaf\b/g)].length)
+  assert.ok(pages.every((p, i) => p.page === i + 1 && p.text.length > 10))
+  assert.equal(pages.find(p => p.text.includes('The Reference House'))?.id, 'practice')
+  for (const [left, right] of [['installed','removed'], ['fixed','timber'], ['ground','first']]) {
+    assert.equal(index(left) % 2, 1)
+    assert.equal(index(right), index(left) + 1)
+  }
+  const rules = sources['docs/manuscript/governing-principles.md'].anchors
+  const provisions = Object.values(rules).flatMap(a => Object.keys(a))
+  for (let i = 1; i <= 11; i++) assert.ok(provisions.includes('## ' + i + '.'))
+  assert.match(html, /A house may stand for generations/)
+  assert.match(html, /Somewhere between 1595 and 1603, John Thorpe drew a line through a house\./)
+  assert.match(html, /Some durable inventions are agreements about where things meet\./)
+  assert.match(html, /Familiarity creates the opposite risk: a choice can stop looking like a choice\./)
+  assert.match(html, /selective permanence/)
+  assert.match(html, /Support, safe handling, temporary weather protection and reinstatement of the seals remain to be resolved/)
+  assert.match(html, /Neither treatment is selected.*grip check.*failed.*Loaded handling remains unproved/)
+  assert.match(html, /one unbuilt house/)
+  assert.match(html, /unoccupied void/)
+  assert.match(html, /final height remain unresolved/)
+  assert.match(html, /conventional dry floors/)
+  assert.match(html, /hydraulic performance are not established/)
+  assert.doesNotMatch(html, /github\.com|Appendix|Revision|Reader.s Guide|https?:/)
+  const plates = JSON.parse(read('print-edition/plates.json'))
+  assert.deepEqual(pages.map(p => p.plate).filter(Boolean), plates.map((a: {name: string}) => a.name))
+  assert.equal(plates.length, 13)
+  for (const i of [2, 6, 9]) assert.equal(plates[i].crop, plates[i + 1].crop)
+  assert.match(read('print-edition/prepare.ts'), /selected-opening-renewal\.svg/)
+  assert.doesNotMatch(read('print-edition/prepare.ts'), /window-replacement-access|window-replacement-head-jamb-sill/)
+  assert.match(read('../.github/workflows/validate-pr.yml'), /python3 publication\/print-edition\/verify\.py/)
+})
+
+test('Print refuses drift, ambiguous extracts, reordered plates, broken spreads and lost notes', () => {
+  assert.throws(() => select('abc\nabc', 'ab'), /Ambiguous/)
+  assert.throws(() => select('abc', 'bc'), /missing/)
+  function alter(file: string, from: string, to: string) {
+    return () => composeBook(path => path.endsWith('/' + file)
+      ? Buffer.from(readSource(path).toString().replace(from, to)) : readSource(path))
+  }
+  assert.throws(alter('preface.md', 'John Thorpe drew', 'Thorpe drew'), /anchor/)
+  assert.throws(alter('part-i.md', ' ', '  '), /Print source|anchor/)
+  assert.throws(alter('argument.md', '@study-fixed', '@study-timber'), /plate order/)
+  assert.throws(alter('argument.md', '## installed', '## insert\n\nExtra text\n\n## installed'), /must face/)
+  assert.throws(alter('argument.md', '[5]', ''), /notes/)
 })
 
 test('public releases and failure-path artifacts allow only the standard and primer PDFs', () => {

@@ -494,9 +494,8 @@ jobs:
           if ! git diff --quiet "$BASE_SHA" HEAD -- publication/print-edition publication/print-edition.test.ts; then
             npm run publication:build:print-edition
             proof=publication/.proof/print-edition/ovids-house-print-edition.pdf
-            test "$(pdfinfo "$proof" | awk '/^Pages:/ {print $2}')" = 16
+            python3 publication/print-edition/verify.py
             pdftotext -layout "$proof" "$RUNNER_TEMP/print-edition-proof.txt"
-            grep -F 'The Reference House is an unbuilt design study.' "$RUNNER_TEMP/print-edition-proof.txt"
             if grep -E 'Legacy Doctrine Register Crosswalk|Reference House Implementation Schedule|Appendix [ABC]' "$RUNNER_TEMP/print-edition-proof.txt"; then
               echo 'Print Edition contains a Technical Edition appendix heading.' >&2
               exit 1
