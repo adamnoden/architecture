@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { compareCassette, heightScreen, readReleaseBasis, squareScreen } from './plant-cassette.mjs'
+import { compareCassette, heightScreen, squareScreen } from './plant-cassette.mjs'
 import { drawCassette } from './plant-cassette-drawing.mjs'
 import { readOccupiedExchange } from './plant-support-transfer.mjs'
 
@@ -11,9 +11,9 @@ const close = (a, b) => assert.ok(Math.abs(a-b) < 1e-6, a + ' vs ' + b)
 
 test('current inlet stage, release contracts and guarded extension reproduce the held plate', async () => {
   await import('tsx/esm')
-  const live = await readOccupiedExchange()
-  const basis = readReleaseBasis()
-  const r = compareCassette(live, basis)
+  const live = await readOccupiedExchange({ includeDrain: true })
+  const r = compareCassette(live)
+  const { basis } = r
   assert.deepEqual(r, saved)
   assert.equal(drawCassette(r), file('svg'))
   assert.deepEqual(r.offset, [-18,2])
@@ -31,10 +31,32 @@ test('current inlet stage, release contracts and guarded extension reproduce the
   assert.equal(r.waterOnlyKgAtOneKgPerL, 300)
   close(basis.cargo.oneWheelActionIncludingDynamicN, 3708.18)
   assert.ok(r.waterOnlyKgAtOneKgPerL > basis.cargo.completeColdCargoDesignCeilingKg)
-  assert.equal(compareCassette(live, basis, 567).alignedRejected, true)
-  assert.throws(() => compareCassette(live, { ...basis, cold: [10131.5,4018.71,381] }))
-  assert.throws(() => compareCassette(live, { ...basis, cuts: [] }))
-  assert.throws(() => compareCassette({ ...live, destination: null }, basis))
+  assert.equal(compareCassette(live, 567).alignedRejected, true)
+  const high = id => basis.cuts.find(c => c.id === id).arms['store-high-split']
+  assert.deepEqual(high('both-cuts-charged-downstream'), {
+    'common-outlet-tee': ['upper-cold-tree'], 'store-low-split': ['store-side'],
+  })
+  assert.deepEqual(high('both-cuts-store-drained-tree-unproved')['common-outlet-tee'], ['upper-cold-tree'])
+  assert.deepEqual(high('cold-maintenance-verified-boundaries'), { 'common-outlet-tee': [], 'store-low-split': [] })
+  assert.equal(basis.actualDrainableLitres, null)
+  const store = basis.paths.filter(p => p.id.startsWith('plant/store-'))
+  assert.deepEqual(store.map(p => p.removable), [false,true,true])
+  close(store.reduce((s,p) => s + p.referenceWaterKg, 0), 1.736163)
+  assert.deepEqual(store[1].points[0], [10262.5,3867.9,2260])
+  assert.deepEqual(store[2].points[0], [10210,3950,520])
+  const changed = structuredClone(live.isolation)
+  const wrong = { ...live, isolation: changed }
+  const split = changed.stations.find(s => s.role === 'store-high-split')
+  const current = split.localPointMm
+  split.localPointMm = [10222.5,3842.9,2260] // withdrawn P0, same factory port
+  assert.throws(() => compareCassette(wrong))
+  split.localPointMm = current
+  changed.cases.find(c => c.id === 'cold-maintenance-verified-boundaries').assumedBoundaryState.tree = 'possible'
+  assert.throws(() => compareCassette(wrong))
+  assert.throws(() => compareCassette({ ...live, destination: null }))
+  const plant = structuredClone(live.services.plant)
+  plant.independentSafety.mainsPortTrial[2] += 1
+  assert.throws(() => compareCassette({ ...live, services: {plant} }))
 })
 
 test('aligned corners, whole rotation and independently yawing footprint', () => {
@@ -53,6 +75,8 @@ test('synthetic B match at the exact upper boundary loses one mm with rise or ha
   const trial = { installedB: 50, portFromB: 1680, maxRise: 0, projection: 95, allowance: 5, lower: 0, upper: 1825 }
   const check = changes => heightScreen(saved.geometry.cargoMm[1], saved.ports.relief[2], { ...trial, ...changes })
   assert.equal(check({}).fits, true)
+  // An unrelated handle high on a tilted crossing governs despite exact relief alignment.
+  assert.equal(check({ projection: 0, upper: 1831, allowance: 0 }).fits, false)
   for (const edit of [{maxRise:1},{projection:96},{allowance:6},{lower:-1},{upper:1826},{installedB:49}])
     assert.equal(check(edit).fits, false)
   assert.equal(heightScreen(1830,1730,null), null)

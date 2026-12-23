@@ -1,102 +1,441 @@
 {
-  "sourceDigest": "114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7",
+  "sourceDigest": "667c25ffe395bd71788b98470c10a9351694dfbc196ea9858b14abee04617aff",
   "datum": "occupied-ground-FFL",
   "basis": {
-    "selection": "HAD-SERVICES-02",
-    "cuts": [
+    "branch": "HAD/plant-independent-east-entry-development",
+    "binding": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+    "stationDigest": "a5824c6dd6c36bf8047dd0088c4865cf99aba715a7400615a05b1b8450c83cd8",
+    "paths": [
       {
-        "work": "Utility head cold branch",
-        "cuts": [
-          "U0"
+        "id": "plant/upstream",
+        "points": [
+          [
+            12130,
+            3975,
+            1000
+          ],
+          [
+            11360,
+            3975,
+            1000
+          ],
+          [
+            11360,
+            3975,
+            1370
+          ]
         ],
-        "residual": "Cold backbone and lower branch; drain in the utility10L receiver, never the2L witness alone."
+        "removable": false,
+        "centrelineLengthMm": 1140,
+        "referenceWaterKg": 0.6080559681022442
       },
       {
-        "work": "Utility head hot branch",
-        "cuts": [
-          "H0"
+        "id": "plant/outlet-stem",
+        "points": [
+          [
+            11360,
+            3975,
+            1530
+          ],
+          [
+            11360,
+            3975,
+            2260
+          ]
         ],
-        "residual": "Lower hot drop and captured head tails; store remains separated upstream."
+        "removable": false,
+        "centrelineLengthMm": 730,
+        "referenceWaterKg": 0.3893691725567002
       },
       {
-        "work": "Plant/cold bridge",
-        "cuts": [
-          "P0"
+        "id": "plant/store-fixed",
+        "points": [
+          [
+            11360,
+            3975,
+            2260
+          ],
+          [
+            10262.5,
+            3975,
+            2260
+          ],
+          [
+            10262.5,
+            3867.9,
+            2260
+          ]
         ],
-        "residual": "Connected vessel and safety system must first be made cold, empty and unpressurised through the dedicated store method."
+        "removable": false,
+        "centrelineLengthMm": 1204.6,
+        "referenceWaterKg": 0.6425124729613713
       },
       {
-        "work": "U0 or P0 cartridge",
-        "cuts": [
-          "I0"
+        "id": "plant/tree-fixed",
+        "points": [
+          [
+            11360,
+            3975,
+            2260
+          ],
+          [
+            11360,
+            3975,
+            2945
+          ],
+          [
+            11360,
+            5000,
+            2945
+          ],
+          [
+            10350,
+            5000,
+            2945
+          ]
         ],
-        "residual": "Close downstream terminal cuts, discharge local inventory and positively verify both faces. A failed I0 requiresB0."
+        "removable": false,
+        "centrelineLengthMm": 2720,
+        "referenceWaterKg": 1.4508002045948283
       },
       {
-        "work": "I0 or any joint before I0",
-        "cuts": [
-          "B0"
+        "id": "plant/store-removable-drop",
+        "points": [
+          [
+            10262.5,
+            3867.9,
+            2260
+          ],
+          [
+            10210,
+            3950,
+            2260
+          ],
+          [
+            10210,
+            3950,
+            520
+          ]
         ],
-        "residual": "Verify boundary closure, drain both sides in controlled batches and remove branch cartridges before I0 tools/capture."
+        "removable": true,
+        "centrelineLengthMm": 1837.4508081033707,
+        "referenceWaterKg": 0.9800639736504791
       },
       {
-        "work": "Boundary B0 itself",
-        "cuts": [
-          "provider upstream isolation"
+        "id": "plant/store-terminal",
+        "points": [
+          [
+            10210,
+            3950,
+            520
+          ],
+          [
+            10210,
+            3950,
+            475
+          ],
+          [
+            10183.072848061485,
+            3979.1468688950554,
+            380
+          ],
+          [
+            10131.5,
+            4018.71,
+            380
+          ]
         ],
-        "residual": "Undertaker/site-specific service method; the house I0 cannot isolate the boundary stop upstream."
+        "removable": true,
+        "centrelineLengthMm": 212.95441456249236,
+        "referenceWaterKg": 0.11358614272670434
       }
     ],
-    "fixed": [
-      [
-        11385,
-        3370,
-        1475
-      ],
-      [
-        11385,
-        3370,
-        2260
-      ],
-      [
-        10245,
-        3370,
-        2260
-      ],
-      [
-        10245,
-        3797,
-        2260
-      ],
-      [
-        10222.5,
-        3842.9,
-        2260
-      ]
-    ],
-    "drop": [
-      [
-        10222.5,
-        3842.9,
-        2260
-      ],
-      [
-        10170,
-        3950,
-        2260
-      ],
-      [
-        10170,
-        3950,
-        520
-      ]
+    "cuts": [
+      {
+        "id": "ordinary-service",
+        "assumed": {
+          "lodge": "open",
+          "indoor": "open",
+          "store": "possible",
+          "tree": "possible"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [
+              "incoming-branch",
+              "upper-cold-tree"
+            ],
+            "store-low-split": [
+              "store-side"
+            ]
+          },
+          "store-low-split": {
+            "store-high-split": [
+              "incoming-branch",
+              "upper-cold-tree"
+            ],
+            "store-terminal/vertex-1": [
+              "store-side"
+            ]
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [
+              "incoming-branch",
+              "upper-cold-tree"
+            ],
+            "store-side": [
+              "store-side"
+            ]
+          }
+        }
+      },
+      {
+        "id": "lodge-only",
+        "assumed": {
+          "lodge": "verified-shut-intact",
+          "indoor": "open",
+          "store": "possible",
+          "tree": "possible"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [
+              "upper-cold-tree"
+            ],
+            "store-low-split": [
+              "store-side"
+            ]
+          },
+          "store-low-split": {
+            "store-high-split": [
+              "upper-cold-tree"
+            ],
+            "store-terminal/vertex-1": [
+              "store-side"
+            ]
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [
+              "upper-cold-tree"
+            ],
+            "store-side": [
+              "store-side"
+            ]
+          }
+        }
+      },
+      {
+        "id": "indoor-only",
+        "assumed": {
+          "lodge": "open",
+          "indoor": "verified-shut-intact",
+          "store": "possible",
+          "tree": "possible"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [
+              "upper-cold-tree"
+            ],
+            "store-low-split": [
+              "store-side"
+            ]
+          },
+          "store-low-split": {
+            "store-high-split": [
+              "upper-cold-tree"
+            ],
+            "store-terminal/vertex-1": [
+              "store-side"
+            ]
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [
+              "upper-cold-tree"
+            ],
+            "store-side": [
+              "store-side"
+            ]
+          }
+        }
+      },
+      {
+        "id": "both-cuts-charged-downstream",
+        "assumed": {
+          "lodge": "verified-shut-intact",
+          "indoor": "verified-shut-intact",
+          "store": "possible",
+          "tree": "possible"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [
+              "upper-cold-tree"
+            ],
+            "store-low-split": [
+              "store-side"
+            ]
+          },
+          "store-low-split": {
+            "store-high-split": [
+              "upper-cold-tree"
+            ],
+            "store-terminal/vertex-1": [
+              "store-side"
+            ]
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [
+              "upper-cold-tree"
+            ],
+            "store-side": [
+              "store-side"
+            ]
+          }
+        }
+      },
+      {
+        "id": "lodge-failed-open-indoor-shut",
+        "assumed": {
+          "lodge": "failed-open",
+          "indoor": "verified-shut-intact",
+          "store": "possible",
+          "tree": "possible"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [
+              "upper-cold-tree"
+            ],
+            "store-low-split": [
+              "store-side"
+            ]
+          },
+          "store-low-split": {
+            "store-high-split": [
+              "upper-cold-tree"
+            ],
+            "store-terminal/vertex-1": [
+              "store-side"
+            ]
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [
+              "upper-cold-tree"
+            ],
+            "store-side": [
+              "store-side"
+            ]
+          }
+        }
+      },
+      {
+        "id": "both-unknown",
+        "assumed": {
+          "lodge": "unknown",
+          "indoor": "unknown",
+          "store": "possible",
+          "tree": "possible"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [
+              "incoming-branch",
+              "upper-cold-tree"
+            ],
+            "store-low-split": [
+              "store-side"
+            ]
+          },
+          "store-low-split": {
+            "store-high-split": [
+              "incoming-branch",
+              "upper-cold-tree"
+            ],
+            "store-terminal/vertex-1": [
+              "store-side"
+            ]
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [
+              "incoming-branch",
+              "upper-cold-tree"
+            ],
+            "store-side": [
+              "store-side"
+            ]
+          }
+        }
+      },
+      {
+        "id": "both-cuts-store-drained-tree-unproved",
+        "assumed": {
+          "lodge": "verified-shut-intact",
+          "indoor": "verified-shut-intact",
+          "store": "independently-isolated-depressurised-and-drained",
+          "tree": "possible"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [
+              "upper-cold-tree"
+            ],
+            "store-low-split": []
+          },
+          "store-low-split": {
+            "store-high-split": [
+              "upper-cold-tree"
+            ],
+            "store-terminal/vertex-1": []
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [
+              "upper-cold-tree"
+            ],
+            "store-side": []
+          }
+        }
+      },
+      {
+        "id": "cold-maintenance-verified-boundaries",
+        "assumed": {
+          "lodge": "verified-shut-intact",
+          "indoor": "verified-shut-intact",
+          "store": "independently-isolated-depressurised-and-drained",
+          "tree": "independently-isolated-depressurised-and-drained"
+        },
+        "arms": {
+          "store-high-split": {
+            "common-outlet-tee": [],
+            "store-low-split": []
+          },
+          "store-low-split": {
+            "store-high-split": [],
+            "store-terminal/vertex-1": []
+          },
+          "store-factory-port": {
+            "store-terminal/vertex-2": [],
+            "store-side": []
+          }
+        }
+      }
     ],
     "cold": [
       10131.5,
       4018.71,
       380
     ],
-    "support": "Suspend and laterally retain the long narrow drop from the permanent high rail until a captured receiver takes its load. Use no fixed low rail or stand in the cradle field. A maker-matched short final connector must reach this port and leave it with the cradle restrained.",
+    "support": "Independently isolate Lodge and store/upper inventory; drain and verify zero pressure; capture and remove BOTH explicitly removable store connections before goods transit. Fixed source and tree remain positively supported.",
+    "obligations": [
+      "trapped-water-in-each-opened-leg",
+      "verify-zero-pressure-cooling-and-independent-electrical-isolation",
+      "verify-no-hot-return-crossfeed-expansion-or-primary-bypass",
+      "retain-relief-and-safety-paths",
+      "confirm-actual-valve-seat-and-rupture-boundary",
+      "verify-capture-drainage-receiving-and-positive-support"
+    ],
+    "actualDrainableLitres": null,
+    "workAuthorised": false,
     "drain": {
       "outerEnvelopeUnchanged": true,
       "outerRadiusMm": 380,
@@ -160,6 +499,20 @@
       "actualMassOrRatedCapacity": false,
       "allCargoOnOneWheel": true,
       "appliedToActualRoom": true
+    },
+    "application": {
+      "completeDryDesignCeilingKg": 250,
+      "residualDesignCeilingKg": 2,
+      "completeColdCargoDesignCeilingKg": 252,
+      "dynamicFactor": 1.5,
+      "oneWheelActionIncludingDynamicN": 3708.1800000000003,
+      "actualMassOrRatedCapacity": false,
+      "allCargoOnOneWheel": true,
+      "retainedCoarseControlWheelN": 3442.9291947287993,
+      "appliedWheelN": 3708.1800000000003,
+      "bridgeThicknessMm": 31,
+      "outfallClearHeightMm": 138,
+      "actualMassAndRatedCapacity": false
     }
   },
   "geometry": {

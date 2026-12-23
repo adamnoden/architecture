@@ -4,27 +4,51 @@ import { pathToFileURL } from 'node:url'
 import { comparePlantSupportTransfer, readOccupiedExchange, readPlantSupportTransferStudy } from './plant-support-transfer.mjs'
 import { drawCassette } from './plant-cassette-drawing.mjs'
 
-const read = name => JSON.parse(readFileSync(new URL(name + '.json', import.meta.url), 'utf8'))
-
-// The independent drain and fixed station are development comparisons. Keep their
-// local coordinates separate from the floor profile's absolute elevations.
-export function readReleaseBasis() {
-  const water = read('incoming-water')
-  const station = read('inlet-fixed-station')
-  const drain = read('inlet-local-pocket.results').storeDrain.comparison
-  assert.equal(water.packet, 'HAD-INLET-RESOLUTION')
-  assert.equal(water.selection, station.selection)
-  assert.equal(water.adoption.adopted, false)
-  assert.deepEqual(Object.keys(station.rows).sort(), ['I0', 'P0', 'U0'])
-  assert.deepEqual(station.paths.plant.at(-1), station.removal.plantSplit)
-  assert.equal(station.removal.completeDryLoadAndMotionProved, false)
+// Use the same compiled independent branch for the route, cold cut graph and
+// factory-drain comparison. All points here are local to occupied FFL.
+export function readReleaseBasis({ inletResult, isolation }) {
+  const branch = inletResult.joinedDirection.room.indoorRoutes.splitStationComparison.branchDevelopment.comparison
+  const drain = inletResult.storeDrain.comparison
+  assert.equal(branch.sourceIndependent, true)
+  assert.equal(drain.source.branchBinding, branch.sourceBindingDigest)
+  assert.equal(drain.source.groundFflMm, branch.groundFflMm)
   assert.equal(drain.proposal.restoreLowProfileMetalBlankBeforeCargo, true)
   assert.equal(drain.proposal.moduleReleasedOnlyAfterDrainAndCapture, true)
+  assert.equal(isolation.workAuthorised, false)
+  const paths = branch.paths.map(({id, points, removable, centrelineLengthMm, stock}) => ({
+    id, points, removable, centrelineLengthMm,
+    referenceWaterKg: stock.reduce((sum, segment) => sum + segment.referenceWaterKg, 0),
+  }))
+  assert.deepEqual(paths.filter(p => p.removable).map(p => p.id).sort(), ['plant/store-removable-drop', 'plant/store-terminal'])
+  const station = role => isolation.stations.find(s => s.role === role).localPointMm
+  for (const [id, start, end] of [
+    ['store-fixed', 'common-outlet-tee', 'store-high-split'],
+    ['store-removable-drop', 'store-high-split', 'store-low-split'],
+    ['store-terminal', 'store-low-split', 'store-factory-port'],
+    ['tree-fixed', 'common-outlet-tee', 'cold-tree-interface'],
+  ]) {
+    const {points} = paths.find(p => p.id === 'plant/' + id)
+    assert.deepEqual(points[0], station(start))
+    assert.deepEqual(points.at(-1), station(end))
+  }
+  const cuts = isolation.cases.map(c => ({
+    id: c.id, assumed: c.assumedBoundaryState,
+    arms: Object.fromEntries(isolation.stations.flatMap((s, i) =>
+      ['store-high-split','store-low-split','store-factory-port'].includes(s.role)
+        ? [[s.role, Object.fromEntries(s.incidentArms.map((arm,j) => [arm, c.possibleFeedsByStationArm[i][j]]))]]
+        : [])),
+  }))
+  const verified = cuts.find(c => c.id === 'cold-maintenance-verified-boundaries')
+  const drained = 'independently-isolated-depressurised-and-drained'
+  assert.deepEqual(verified.assumed, { lodge: 'verified-shut-intact', indoor: 'verified-shut-intact', store: drained, tree: drained })
+  for (const arms of Object.values(verified.arms))
+    for (const feeds of Object.values(arms)) assert.deepEqual(feeds, [])
   return {
-    selection: water.selection, cuts: water.station.functionalCuts,
-    fixed: station.paths.plant, drop: station.paths.removablePlantDrop,
-    cold: station.removal.factoryColdPort, support: station.removal.support,
-    drain: drain.factoryDesign, sequence: drain.sequence, cargo: drain.cargoDemand,
+    branch: branch.id, binding: branch.sourceBindingDigest, stationDigest: isolation.stationInventoryDigest,
+    paths, cuts, cold: station('store-factory-port'), support: branch.replacementMode,
+    obligations: isolation.unchangedObligations, actualDrainableLitres: isolation.actualDrainableLitres,
+    workAuthorised: isolation.workAuthorised, drain: drain.factoryDesign, sequence: drain.sequence,
+    cargo: drain.cargoDemand, application: drain.cargoApplication,
   }
 }
 
@@ -46,7 +70,9 @@ export function squareScreen(radius, offset, side, extra = 0) {
   }
 }
 
-// A numerical necessary screen only. Missing as-built bounds stay unknown.
+// lower and upper are the worst swept elevations of ALL parts over the
+// entire route, including tilt and rise, before the adverse top allowance.
+// maxRise is the most adverse change in B. Missing bounds stay unknown.
 export function heightScreen(height, port, trial) {
   if (trial === null) return null
   const { installedB, portFromB, maxRise, projection, allowance, lower, upper } = trial
@@ -57,7 +83,9 @@ export function heightScreen(height, port, trial) {
   return { mismatch, lower, spare: height - top, fits: mismatch === 0 && lower >= 0 && top <= height }
 }
 
-export function compareCassette({ review, destination, services }, basis, side = 560) {
+export function compareCassette(live, side = 560) {
+  const { review, destination, services } = live
+  const basis = readReleaseBasis(live)
   const { cylinder, independentSafety: safety } = services.plant
   const port = safety.directTopTP[2]
   const ref = comparePlantSupportTransfer(review, readPlantSupportTransferStudy(), destination,
@@ -71,11 +99,12 @@ export function compareCassette({ review, destination, services }, basis, side =
   assert.deepEqual(basis.drain.lowestWettedPointLocalMm.slice(0, 2), cylinder.centre)
   assert.equal(basis.drain.outerRadiusMm * 2, g.jacketMm[0])
   assert.equal(basis.drain.safetyPortsAndOpenReliefUnchanged, true)
-  assert.deepEqual(basis.cuts.find(c => c.work === 'Plant/cold bridge')?.cuts, ['P0'])
+  assert.equal(basis.workAuthorised, false)
   const cargo = basis.cargo
   assert.equal(cargo.completeDryDesignCeilingKg + cargo.residualDesignCeilingKg, cargo.completeColdCargoDesignCeilingKg)
   assert.ok(Math.abs(cargo.completeColdCargoDesignCeilingKg * 9.81 * cargo.dynamicFactor - cargo.oneWheelActionIncludingDynamicN) < 1e-6)
   assert.equal(cargo.actualMassOrRatedCapacity, false)
+  assert.equal(basis.application.appliedWheelN, cargo.oneWheelActionIncludingDynamicN)
   const load = review.loads.find(l => l.id === 'actual-cylinder-full-profile')
   assert.equal(load.reverseGeometryIdentical, true)
   const path = load.profile.pathMm
@@ -100,7 +129,8 @@ export function compareCassette({ review, destination, services }, basis, side =
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const result = compareCassette(await readOccupiedExchange(), readReleaseBasis())
+  const live = await readOccupiedExchange({ includeDrain: true })
+  const result = compareCassette(live)
   const svg = drawCassette(result)
   for (const [ext, data] of [['json', JSON.stringify(result, null, 2) + '\n'], ['svg', svg]]) {
     const file = new URL('./plant-cassette.' + ext, import.meta.url)
