@@ -12,9 +12,7 @@ Thorpe's line gave movement a place of its own. Once that relationship exists, t
 
 * * *
 
-Three and a half centuries later, two brothers in California closed a successful restaurant.
-
-Dick and Mac McDonald's drive-in was not failing for want of customers. They could have improved it in familiar ways: more staff, better equipment, a revised menu. Instead, in 1948, they temporarily shut the business and reconsidered the operation itself.
+Dick and Mac McDonald's drive-in in California was not failing for want of customers. They could have improved it in familiar ways: more staff, better equipment, a revised menu. Instead, in 1948, they temporarily shut the business and reconsidered the operation itself.
 
 Part of that work took place on a tennis court. They drew a kitchen at full scale in chalk and had workers move through the imagined stations. They watched where bodies crossed and where one task obstructed another, then erased and redrew the arrangement. A rainstorm reportedly washed the exercise away; they drew it again.[2]
 
@@ -22,19 +20,19 @@ The eventual Speedee Service System changed the relationship between familiar th
 
 Mature practices are very good at producing local intelligence. A difficulty appears; a trade or profession learns to manage it. Tools and techniques improve. Standards accumulate. Specialists become very good at solving the problems presented to them.
 
-The shape of the problem can survive all of that improvement untouched. A service can be chased more neatly into a wall. A better panel can be added to reach it. A more forgiving sealant can be specified at a crack-prone joint. Each response may be competent. Sometimes the more useful question is one level earlier: why is the service in the wall? Why is the replaceable component behind a surface that must be destroyed to reach it? Why are two assemblies known to move differently being asked to appear monolithic?
+The shape of the problem can survive all of that improvement untouched. In a building, the distinction becomes clearest when something needs to be repaired. A service can be chased more neatly into a wall. A better panel can be added to reach it. A more forgiving sealant can be specified at a crack-prone joint. Each response may be competent. Sometimes the more useful question is one level earlier: why is the service in the wall? Why is the replaceable component behind a surface that must be destroyed to reach it? Why are two assemblies known to move differently being asked to appear monolithic?
 
 Those questions are not automatically better. Conventional construction often survives them easily. Their value is that they reopen decisions which familiarity has allowed to disappear.
 
 * * *
 
-In 1956 an ageing tanker called the *Ideal-X* left Newark carrying fifty-eight aluminium truck bodies on its deck.
+Before containerisation, the transfer of freight from lorry to ship was a slow and costly interruption in its journey. Malcolm McLean, a trucking entrepreneur from North Carolina, set out to reduce that repeated handling. In 1955 he bought a shipping company. The following year the converted tanker *Ideal-X* left Newark for Houston carrying fifty-eight detachable truck bodies on its deck.
 
 Metal boxes for freight were not new, nor were ships, cranes, railways or lorries. The consequential idea was a system that allowed the same load unit to move among them without being unpacked and handled piece by piece.
 
 Early containerisation still had a boundary problem. Shipping companies used different dimensions and corner fittings, so a box that worked elegantly inside one operator's system could become useless when it met another. The object had improved while the system remained fragmented.
 
-Common dimensions and interfaces changed that. Independently owned ships, cranes, ports, trains and lorries could participate in the same physical language. ISO's freight-container work, begun through a technical committee created in 1961, helped formalise that language internationally; its first freight-container standard appeared in 1968.[3]
+Common dimensions and interfaces changed that. Independently owned ships, cranes, ports, trains and lorries could participate in the same physical language. In 1961 the International Organization for Standardization (ISO), which brings national standards bodies together, established a committee to agree standards for freight containers. Its first freight-container standard appeared in 1968.[3]
 
 Malcolm McLean is rightly central to this history, but the useful lesson is larger than the inventor. Engineers, ports, manufacturers, unions, shipping companies, military requirements and standards committees turned competing private systems into interoperable infrastructure. The breakthrough survived because the interface became larger than its originator.
 
@@ -42,15 +40,11 @@ Standardisation is often imagined as the enemy of variety. At the right layer it
 
 * * *
 
-I am not an architect. That fact requires neither apology nor romanticisation. Architecture contains knowledge that is difficult to see from outside it. Details that first appear irrational may embody lessons purchased through fire, water, movement, labour, litigation and failure. A regulation that frustrates a clean diagram may exist because somebody has already experienced the consequence of the simpler answer. A builder's conservative preference may reflect hundreds of repetitions of a detail that works. A plastered wall, properly made in the right place, can be beautiful, robust and extremely difficult to improve upon.
+Architecture contains knowledge that is difficult to see from outside it. Details that first appear irrational may embody lessons purchased through fire, water, movement, labour, litigation and failure. A regulation that frustrates a clean diagram may exist because somebody has already experienced the consequence of the simpler answer. A builder's conservative preference may reflect hundreds of repetitions of a detail that works.
 
 An outsider can therefore mistake accumulated intelligence for inertia. Familiarity creates the opposite risk: a choice can stop looking like a choice.
 
-Surprise proves nothing. It opens the question. The responsibility then reverses: if the proposed alternative cannot survive the accumulated knowledge of the profession, it should die.
-
-A new detail earns nothing by being new. If a removable floor is noisy, it has failed. If a demountable wall feels hollow and temporary, it has failed. If an ingenious service interface depends on a vanished proprietary clip twenty years from now, it has failed. If a custom structural connection creates ambiguity where an ordinary certified hanger would work, the hanger should win. The comparison must be against excellent conventional construction, not a caricature of it.
-
-Research before invention. Calculate where calculation decides. Mock up at full scale where touch, sound and movement decide. If something is claimed to be disassemblable, disassemble it. Try to replace the component. Count the tools. Check which boundaries were opened and whether they can be made whole again. Keep the right to abandon the idea.
+Questioning an established detail is only the beginning. Any alternative must be judged against excellent conventional construction, not a caricature of it. Where its merit depends on being replaceable, it should be tested by replacing it. If the conventional detail performs better, it should remain.
 
 * * *
 
@@ -104,7 +98,7 @@ Permanence, then, need not mean stasis. A house may remain itself not by refusin
 
 [2] Smithsonian Magazine, “The Story of How McDonald's First Got Its Start”, on Dick and Mac McDonald's 1948 redesign and full-scale chalk rehearsal of the Speedee Service System; see also McDonald's corporate history of the system.
 
-[3] Smithsonian Magazine, “The Now-Ubiquitous Shipping Container Was an Idea Before Its Time”; International Organization for Standardization, ISO/TC 104, *Freight containers*. ISO records the committee's creation in 1961 and the publication of its first freight-container standard in 1968.
+[3] Smithsonian Magazine, “The Now-Ubiquitous Shipping Container Was an Idea Before Its Time”. See also the Smithsonian’s National Museum of American History, [“Transforming the Waterfront”](https://americanhistory.si.edu/explore/exhibitions/america-on-the-move/online/transforming-waterfront), on McLean’s purchase of a steamship company in 1955, and Maersk, [“Explore our history”](https://www.maersk.com/about/our-history/explore-our-history), on cargo handling and the 1956 voyage of the *Ideal-X*. The International Organization for Standardization records the creation of [ISO/TC 104, *Freight containers*](https://www.iso.org/committee/51156.html), in 1961 and the publication of [its first freight-container standard](https://www.iso.org/about) in 1968.
 
 
 [4] Llewelyn Morgan, *Ovid: A Very Short Introduction*, ch. 4, “Metamorphoses” (Oxford University Press, 2020); Alessandro Barchiesi, “Reading Metamorphosis in Ovid’s Metamorphoses”, in Alison Sharrock, Daniel Möller and Mats Malm (eds.), *Metamorphic Readings* (Oxford University Press, 2020); Marie Louise von Glinski, *Simile and Identity in Ovid’s Metamorphoses* (Cambridge University Press, 2012).
