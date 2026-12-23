@@ -166,6 +166,75 @@ try {
   await door.waitForFunction(() => document.querySelector('#saved-position').textContent.includes('5700'))
   assert.equal(await raw(door, bathKey), saved)
   console.log('Fresh 404 and Family Bath four pins, save and reload passed')
+  // Use the exported file and a picker actually opened while admitted. Observe
+  // completion of the async change handler, not just a quiet interval in the UI.
+  for (const scenario of ['withdraw-before-read', 'withdraw-during-read', 'change-selection']) {
+    mode = 'on'
+    const tab = await ctx.newPage()
+    tab.setDefaultTimeout(12000)
+    const early = scenario === 'withdraw-before-read'
+    await tab.evaluateOnNewDocument(holdRead => {
+      const trace = window.importTrace = { reads: 0, completed: 0, dispatches: 0, settled: false }
+      const listen = HTMLInputElement.prototype.addEventListener
+      HTMLInputElement.prototype.addEventListener = function (type, listener, options) {
+        if (this.id !== 'draft-file' || type !== 'change') return listen.call(this, type, listener, options)
+        return listen.call(this, type, async function (event) {
+          await listener.call(this, event)
+          trace.settled = true
+        }, options)
+      }
+      const post = Worker.prototype.postMessage
+      Worker.prototype.postMessage = function (...args) {
+        trace.dispatches++
+        return post.apply(this, args)
+      }
+      const read = File.prototype.text
+      File.prototype.text = async function () {
+        trace.reads++
+        const result = await read.call(this)
+        trace.completed++
+        if (holdRead) await new Promise(resolve => { window.finishImportRead = resolve })
+        return result
+      }
+    }, !early)
+    await tab.goto(origin + entry)
+    await ready(tab)
+    await click(tab, 'find-study')
+    if (scenario === 'change-selection') await tab.select('#room-use', 'dry-reading-room')
+    assert.equal(await raw(tab), initial)
+    const probes = from => requests.slice(from).filter(r => r.probe).map(r => r.mode)
+    const opening = requests.length
+    const [chooser] = await Promise.all([tab.waitForFileChooser(), click(tab, 'import')])
+    assert.deepEqual(probes(opening), ['on'])
+    const start = requests.length
+    if (early) mode = 'off'
+    await chooser.accept([file])
+    if (!early) {
+      await tab.waitForFunction(() => Boolean(window.finishImportRead))
+      assert.deepEqual(probes(start), ['on'])
+      if (scenario === 'withdraw-during-read') mode = 'off'
+      else await tab.select('#room-use', 'study')
+      await tab.evaluate(() => window.finishImportRead())
+    }
+    await tab.waitForFunction(() => window.importTrace.settled)
+    if (scenario === 'change-selection') {
+      await ready(tab)
+      assert.deepEqual(probes(start), ['on']) // stale ticket fails before fetch
+    } else {
+      await denied(tab)
+      assert.deepEqual(probes(start), early ? ['off'] : ['on', 'off'])
+    }
+    assert.deepEqual(await tab.evaluate(() => window.importTrace), {
+      reads: early ? 0 : 1, completed: early ? 0 : 1, dispatches: 0, settled: true
+    })
+    assert.equal(await raw(tab), initial)
+    assert.equal(await tab.$eval('#room-use', el => el.value), 'study')
+    assert.equal(await tab.$eval('#review-panel', el => el.hidden), true)
+    assert.equal(await tab.$eval('#receipt', el => el.textContent), '')
+    assert.equal(await tab.$eval('#plan-status', el => el.dataset.mode), 'accepted')
+    await tab.close()
+    console.log(scenario, 'passed', probes(start))
+  }
   // Independently prime each resident control, withdraw its entry, then try the effect.
   for (const id of ['draft-reset', 'draft-undo', 'draft-redo', 'download-proposal', 'export', 'import', 'draft-file', 'restore']) {
     mode = 'on'

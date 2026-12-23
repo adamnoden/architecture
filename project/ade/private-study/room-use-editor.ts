@@ -510,6 +510,8 @@ function initialize() {
     importingVersion = expectedVersion
     renderControls()
     try {
+      if (!await check(ticket, sourceRevision) || !current(ticket)) return
+      if (version !== expectedVersion || !canUseReviewBasis()) return
       const raw = await file.text()
       if (!await check(ticket, sourceRevision) || !current(ticket)) return
       if (version !== expectedVersion || !canUseReviewBasis()) return
@@ -517,7 +519,7 @@ function initialize() {
       selectStudy()
       await propose(intent, true)
     } catch (reason) {
-      if (version === expectedVersion) error.textContent = `Import rejected. ${errorText(reason)}`
+      if (current(ticket) && version === expectedVersion) error.textContent = `Import rejected. ${errorText(reason)}`
     } finally {
       if (importingVersion === expectedVersion) importingVersion = undefined
       renderControls()

@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { entry, matchesEntry, protocol } from './entry-protocol.js'
@@ -18,4 +19,23 @@ test('Study entry needs the exact source marker, URL, response type and status',
     { status: 206 }, { status: 404 }, { headers: new Headers({ 'Content-Type': 'text/plain' }) }]) {
     assert.equal(accepts(html, change), false)
   }
+})
+
+test('the private chooser rechecks entry and draft basis on both sides of its only byte read', () => {
+  const source = readFileSync(new URL('./room-use-editor.ts', import.meta.url), 'utf8')
+  const start = source.indexOf("fileInput.addEventListener('change'")
+  const end = source.indexOf('} catch', start)
+  assert.ok(start >= 0 && end > start)
+  const handler = source.slice(start, end).split('\n').map(line => line.trim())
+  const read = 'const raw = await file.text()'
+  const guards = [
+    'if (!await check(ticket, sourceRevision) || !current(ticket)) return',
+    'if (version !== expectedVersion || !canUseReviewBasis()) return'
+  ]
+  assert.equal(source.split('file.text()').length, 2)
+  assert.deepEqual(handler.slice(handler.indexOf('try {') + 1, -1), [
+    ...guards, read, ...guards,
+    'const intent = readRoomUseDraft(raw, sourceRevision)',
+    'selectStudy()', 'await propose(intent, true)'
+  ])
 })
