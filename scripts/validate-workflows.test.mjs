@@ -58,3 +58,45 @@ test('isolated validation workers keep one merge revision and reconstruct native
  assert.ok(jobs.finite.steps.some(step=>step.run?.includes('vite.js build --config project/ade/browser-editor/vite.config.ts')), 'Finite browser proof needs its own compiled editor')
  assert.equal(jobs['publication-preflight'].steps.find(step=>step.uses?.startsWith('actions/checkout@')).with.ref,'${{ github.event.pull_request.head.sha }}')
 })
+
+test('private Study diagnostics fail closed and publish only fixed stages',()=>{
+ const workflow=validateWorkflowSource(readFileSync(new URL('../.github/workflows/ade-private-study-evidence.yml',import.meta.url),'utf8'))
+ assert.deepEqual(workflow.permissions,{contents:'read'})
+ assert.deepEqual(Object.keys(workflow.on),['workflow_dispatch'])
+ const {steps}=workflow.jobs.withdrawal
+ assert.equal(steps.at(-1).if,'always()')
+ const shell=steps.find(step=>step.run?.includes("<<'PRIVATE'")).run
+ const inner=shell.split("<<'PRIVATE'\n")[1].split('\nPRIVATE\n')[0]
+ for(const script of [shell,inner])assert.equal(spawnSync('bash',['-n'],{input:script}).status,0)
+ // Exercise the actual shell boundary without checkout, installs, browser or real inputs.
+ const trap=inner.split('\n')[1]
+ const fail=(body,label)=>{
+  const script=shell.replace(inner,()=>`echo synthetic-private; echo synthetic-error >&2\n${body}`)
+  const result=spawnSync('bash',['-c',script],{encoding:'utf8',env:{
+   PATH:process.env.PATH,RUNNER_TEMP:'/tmp',GITHUB_RUN_ID:'test-'+process.pid,GITHUB_RUN_ATTEMPT:'1',TARGET_SHA:'0'.repeat(40)
+  }})
+  assert.equal(result.status,1)
+  assert.equal(result.stderr,'')
+  assert.equal(result.stdout,`Private Study evidence: FAIL ${label}\n`)
+ }
+ const stages=[...inner.matchAll(/^stage=(\d+) # ([a-z-]+)$/gm)]
+ assert.ok(stages.length>=25)
+ for(const [,code,label] of stages)fail(`stage=${code}\n${trap}\nvalue=$(false)`,label)
+ fail('exit 127','unknown')
+ fail('echo synthetic-private >"$HOME/identity"','identity')
+ const replay=inner.slice(inner.indexOf('stage=46 '),inner.indexOf('stage=47 '))
+ for(const [marker,label] of [['','replay-start'],['Chrome/','lifecycle'],['Review, Keep, Undo, Redo and Reset passed','held-lock'],
+  ['Delayed Keep invalidated','warm-cache'],['Warm tab used','resident'],['Resident Keep denied','history'],
+  ['History return held','fresh-bath'],['restore held after withdrawal','invalid-responses'],['offline denied','browser-close'],['Fresh 404 and Family Bath','chooser-before'],
+  ['withdraw-before-read passed ','chooser-during'],['withdraw-during-read passed ','chooser-selection'],
+  ['change-selection passed ','resident-effects']]){
+  fail(replay.replace(/^if ! PUPPETEER_EXECUTABLE_PATH=.*$/m,
+   `echo "${marker}synthetic-private" >"$HOME/results"\nif ! false; then`),label)
+ }
+ const version=inner.slice(inner.indexOf('reported='),inner.indexOf('stage=40 '))
+ for(const [product,pass] of [['Google Chrome for Testing 1.2.3.4 ',true],['Google Chrome for Testing 1.2.3.4',true],
+  ['HeadlessChrome 1.2.3.4',false],['Google Chrome for Testing 1.2.3.40',false],['Google Chrome for Testing 1.2.3.4 extra',false]]){
+  const result=spawnSync('bash',['-ec','version=1.2.3.4\n'+version.replace(/^reported=.*$/m,`reported='${product}'`)])
+  assert.equal(result.status===0,pass)
+ }
+})
