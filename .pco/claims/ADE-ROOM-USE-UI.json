@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T06:50:44.133Z",
-  "heartbeatAt": "2026-12-23T06:58:28.162Z",
-  "expiresAt": "2026-12-23T08:58:28.162Z",
+  "heartbeatAt": "2026-12-23T07:09:11.238Z",
+  "expiresAt": "2026-12-23T09:09:11.238Z",
   "branch": "work/ade-study-entry-20261223",
   "note": "Directed private Study entry validation comparison against warm cache and resident effects only. No public admission, pins, release or VERIFY closure.",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1848,
   "checkpoint": {
-    "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 06:58 UTC verified private PR declaration and exact validation run. Chrome 152 warm, resident, BFCache, negatives and Family Bath checks passed. No release.",
+    "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 07:09:05 UTC early publication validation green. Four remaining primary jobs running. No movement on main.",
     "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
   }
 }
