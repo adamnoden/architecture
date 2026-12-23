@@ -281,23 +281,34 @@ export function comparePlantSupportTransfer(review, study, guardedRest, occupied
     phases, hardware, ...interfaceScreen }
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+export async function readOccupiedExchange({ includeDrain = false } = {}) {
   const { readEngineeringDocument, compileEngineeringDocument } =
     await import('../../../compiler/reference-house/current-design/engineering-document.ts')
   const { readGeorgianDesignSnapshot } = await import('../../../compiler/reference-house/current-design/georgian-source.ts')
   const { readCurrentDesignResolution } = await import('../../../compiler/reference-house/current-design/resolve.ts')
-  const { readInletSourceEnvelopeCase } = await import('../../../compiler/reference-house/current-design/inlet-source-envelope.ts')
+  const { readInletSourceEnvelopeCase, readLocalUtilityPocketSettings } = await import('../../../compiler/reference-house/current-design/inlet-source-envelope.ts')
   const { readBoundOccupiedServices } = await import('../../../compiler/reference-house/current-design/occupied-services.ts')
   const { compareGuardedRest, readGuardedRestStudy } = await import('./plant-guarded-rest.mjs')
   const base = await readEngineeringDocument(readGeorgianDesignSnapshot())
   const resolution = readCurrentDesignResolution()
   const inlet = readInletSourceEnvelopeCase(resolution).sourceEnvelope
   const services = readBoundOccupiedServices(resolution).house.model.architecturalServices
+  const ground = includeDrain
+    ? (await import('../../../compiler/reference-house/current-design/structural-ground.ts')).readGroundSectionCase(resolution).ground
+    : null
   const document = { ...base, stages: { roofPitch: base.stages.roofPitch,
-    inletSourceEnvelope: { ...inlet.settings, splitPlantRoom: inlet.splitPlantRoom } } }
+    ...(ground ? { groundSection: { caseId: ground.caseId, settings: ground.settings } } : {}),
+    inletSourceEnvelope: { ...(includeDrain ? readLocalUtilityPocketSettings() : inlet.settings), splitPlantRoom: inlet.splitPlantRoom,
+      ...(includeDrain ? { storeDrain: inlet.storeDrain } : {}) } } }
   const result = await compileEngineeringDocument(document)
   const review = result.engineering.plantExchangeReview
   const destination = compareGuardedRest(review, readGuardedRestStudy())
+  return { review, destination, services, inletResult: result.engineering.inletSourceEnvelope,
+    isolation: result.engineering.plantColdIsolationReview }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const { review, destination, services } = await readOccupiedExchange()
   console.log(JSON.stringify(comparePlantSupportTransfer(review, readPlantSupportTransferStudy(), destination,
     { datum: review.datum, reliefOutletZMm: services.plant.independentSafety.directTopTP[2] }), null, 2))
 }
