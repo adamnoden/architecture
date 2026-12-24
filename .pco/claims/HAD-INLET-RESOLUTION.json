@@ -9,8 +9,8 @@
     "label": "dot-had-pavilion-20261224"
   },
   "claimedAt": "2026-12-24T09:17:00.117Z",
-  "heartbeatAt": "2026-12-24T10:41:38.622Z",
-  "expiresAt": "2026-12-24T11:26:38.622Z",
+  "heartbeatAt": "2026-12-24T11:11:38.635Z",
+  "expiresAt": "2026-12-24T11:56:38.635Z",
   "branch": "work/had-pavilion-20261224",
   "predecessor": {
     "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
@@ -34,7 +34,7 @@
   },
   "pr": 1858,
   "checkpoint": {
-    "evidence": "Draft #1858 exact 00b1e0dd with unchanged six source/result blobs, prior native 1/1 passed and inspected drawing; protected run51557844361 four jobs successful, health active. Main advanced to 34954e867 after #1855, so previous ancestry/preflight stale. Draft body records detached pavilion, separate pedestrian walkway, four wet interbuilding cuts + separate held house cold. No complete geometry/route or lifecycle pass. Connector CAS renewal after verified repeated executor reset, no native preflight claimed.",
-    "next": "Preserve old exact draft and prepare versioned detached successor locally; #1856 integration first. After current-base sequencing, rebind source and rerun exact CI plus normal native publication preflight. No merge, source adoption or closure without root direction."
+    "evidence": "Draft #1858 exact 00b1e0dd still intact, prior native 1/1 pass. Old protected run51557844361: all five substantive jobs and aggregate validate success; canonical publication preflight job159389841841 failed only stale base (main34954e867 not ancestor of old head; merge-base exit1). No old-head rerun or native publication preflight claimed. Detached successor v1 source-pinned private checkpoint prepared: 13.05m independent pedestrian approach and four wet interbuilding + separate held house cold; hosted pure-function adverse replay and Node syntax pass, actual native successor tests pending. No complete route/site/lifecycle pass. Connector exact-CAS renewal, executor offline.",
+    "next": "Preserve exact historical six-file study; #1856 integration first, then coordinated successor on new actual main, exact source/CI/native preflight. No push, merge, adoption or closure without root direction."
   }
 }
