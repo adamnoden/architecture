@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T10:39:01.000Z",
-  "heartbeatAt": "2026-12-24T11:14:05.000Z",
-  "expiresAt": "2026-12-24T14:14:05.000Z",
+  "heartbeatAt": "2026-12-24T11:25:59.000Z",
+  "expiresAt": "2026-12-24T14:25:59.000Z",
   "branch": "work/ade-draft-event-order-20261224",
   "note": "Owner-directed DRAFT only. Correct missed-event fixture after #1855, verify real recovery privately. No public admission.",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1860,
   "checkpoint": {
-    "evidence": "PR #1860 a09da1c4 DRAFT. 11:14 exact head and base unchanged, supervised health still in progress. No merge ahead of #1856.",
+    "evidence": "PR #1860 a09da1c4 DRAFT. 11:26 run 51567571927 still pending health, aggregate and final preflight. Coordinated merge sequence.",
     "next": "Check exact-head validation, independent review, merge-check and private DRAFT evidence.",
     "blocker": "CI pending."
   }
