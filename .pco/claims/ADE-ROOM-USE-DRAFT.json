@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T14:43:54.000Z",
-  "heartbeatAt": "2026-12-24T15:36:41.000Z",
-  "expiresAt": "2026-12-24T18:36:41.000Z",
+  "heartbeatAt": "2026-12-24T15:45:54.000Z",
+  "expiresAt": "2026-12-24T18:45:54.000Z",
   "branch": "work/ade-draft-core-integration-20261224",
   "note": "Owner-directed integration of exact reviewed 4bc4e874 and independent draft-main. No DRAFT closeout or public admission.",
   "predecessor": {
@@ -35,8 +35,8 @@
   },
   "pr": 1861,
   "checkpoint": {
-    "evidence": "PR #1861 4bc4e874. 15:37 UTC supervised CI, health and its two dependent checks outstanding.",
-    "next": "Verify final exact checks, review and merge-check then one nonauthor draft-main on merged main. Coordinate closure separately.",
-    "blocker": "CI pending."
+    "evidence": "PR #1861 4bc4e874. Merged 49a95492 after seven checks and fresh native preflight. Nonauthor draft-main 51617803808 attempt 1 running.",
+    "next": "Verify fixed labels and cleanup, release, coordinate separate DRAFT decision.",
+    "blocker": "Independent outcome pending."
   }
 }
