@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 7,
-  "state": "released",
-  "leaseId": "1d60ce8f-a339-41ef-a1f4-b77385881f36",
+  "generation": 8,
+  "state": "claimed",
+  "leaseId": "6756d244-ccb7-43f4-8311-bff7f73a4c86",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-23T05:35:36.060Z",
-  "heartbeatAt": "2026-12-23T06:48:13.275Z",
-  "expiresAt": "2026-12-23T06:48:13.275Z",
-  "branch": "work/ade-draft-snapshot-20261223",
-  "note": "Owner-directed private DRAFT continuation. Bind reviewed action before asynchronous grant and test current adapter lifecycle. No release, public or UI change.",
+  "claimedAt": "2026-12-24T09:03:35.000Z",
+  "heartbeatAt": "2026-12-24T09:03:35.000Z",
+  "expiresAt": "2026-12-24T12:03:35.000Z",
+  "branch": "work/ade-private-draft-recovery-20261224",
+  "note": "Owner-directed DRAFT private editor recovery and portability replay only. No public admission or VERIFY closure.",
   "predecessor": {
-    "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
-    "generation": 6,
-    "branch": "work/wick-study-draft-lock-20261215",
-    "pr": 1816,
+    "leaseId": "1d60ce8f-a339-41ef-a1f4-b77385881f36",
+    "generation": 7,
+    "branch": "work/ade-draft-snapshot-20261223",
+    "pr": 1847,
     "checkpoint": {
-      "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
-      "next": "Wait for exact protected validation, keep public Study off"
+      "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:36:40 UTC repository health running with nine completed checks green. No main or head change observed.",
+      "next": "Supervise run 51258452404 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
   "recoverySource": {
-    "leaseId": "0adcc69d-985f-4bf7-a600-d303d493f407",
-    "generation": 6,
-    "branch": "work/wick-study-draft-lock-20261215",
-    "pr": 1816,
+    "leaseId": "1d60ce8f-a339-41ef-a1f4-b77385881f36",
+    "generation": 7,
+    "branch": "work/ade-draft-snapshot-20261223",
+    "pr": 1847,
     "checkpoint": {
-      "evidence": "PR #1816 at 41993f4d; private native 8/8 and real Chrome Web Lock abort/retry passed",
-      "next": "Wait for exact protected validation, keep public Study off"
+      "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:36:40 UTC repository health running with nine completed checks green. No main or head change observed.",
+      "next": "Supervise run 51258452404 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
-  },
-  "checkpoint": {
-    "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:36:40 UTC repository health running with nine completed checks green. No main or head change observed.",
-    "next": "Supervise run 51258452404 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "pr": 1847,
-  "releasedAt": "2026-12-23T06:48:13.275Z",
-  "releaseReason": "completed"
+  }
 }
