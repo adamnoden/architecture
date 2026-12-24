@@ -13,7 +13,7 @@ export const houseDeliveryNodes = defineNodes([
   ] as const).map(([id, title, owners, reason]) => ({
     id, title, owners: [...owners],
     dependencies: ['ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
-    lifecycle: id === 'ADE-ROOM-USE-CONTRACT' || id === 'CCR-ROOM-USE' ? 'complete' as const : 'planned' as const,
+    lifecycle: id === 'ADE-ROOM-USE-CONTRACT' || id === 'CCR-ROOM-USE' || id === 'ADE-ROOM-USE-DRAFT' ? 'complete' as const : 'planned' as const,
     agentDispatch: { mode: 'manual' as const, reason },
     closeoutEvidence: ['project/ade/room-use-workflow-result.md'],
   })),
