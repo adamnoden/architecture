@@ -1,44 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 11,
-  "state": "released",
-  "leaseId": "f0449b91-d7a6-435f-999c-a83b30a5c8d4",
+  "generation": 12,
+  "state": "claimed",
+  "leaseId": "b29189ce-da7f-4161-b483-feceb9c2cc26",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-24T14:43:54.000Z",
-  "heartbeatAt": "2026-12-24T15:50:09.000Z",
-  "expiresAt": "2026-12-24T15:50:09.000Z",
-  "branch": "work/ade-draft-core-integration-20261224",
-  "note": "Owner-directed integration of exact reviewed 4bc4e874 and independent draft-main. No DRAFT closeout or public admission.",
+  "claimedAt": "2026-12-24T21:55:22.000Z",
+  "heartbeatAt": "2026-12-24T21:55:22.000Z",
+  "expiresAt": "2026-12-25T00:55:22.000Z",
+  "branch": "work/ade-draft-closeout-20261224",
+  "note": "Owner-directed private DRAFT closeout only against independent 51617803808 at 49a95492. Preserve separate UI and VERIFY.",
   "predecessor": {
-    "leaseId": "7920df87-72f2-49f3-8f33-053e32710ce8",
-    "generation": 10,
-    "branch": "work/ade-core-polling-20261224",
+    "leaseId": "f0449b91-d7a6-435f-999c-a83b30a5c8d4",
+    "generation": 11,
+    "branch": "work/ade-draft-core-integration-20261224",
+    "pr": 1861,
     "checkpoint": {
-      "evidence": "Local 4bc4e874a21d5a36171fda80146979fa7ceca3bc on 7b7e4768. 26 tests, independent source review, Chromium 154 core silent and editor pass. Hidden late enqueue missed by RAF; timer observed. Old hosted cause unknown.",
-      "next": "Coordinate queue before push. Fresh branch and exact CI, then independent hosted draft-main on merged source.",
-      "blocker": "Local only. No public admission or DRAFT completion. Await integration order."
+      "evidence": "PR #1861 4bc4e874. Merged #1861 49a95492aee3d51dbb695f52f7cba9cfebb0fca7. Independent draft-main 51617803808 attempt 1 Chrome 155.0.8059.39 passed both fixed lines, cleanup green.",
+      "next": "Coordinate separate source-aware DRAFT closeout on immutable evidence with fresh lease, review and CI.",
+      "blocker": "Public admission and VERIFY remain separate."
     }
   },
   "recoverySource": {
-    "leaseId": "7920df87-72f2-49f3-8f33-053e32710ce8",
-    "generation": 10,
-    "branch": "work/ade-core-polling-20261224",
+    "leaseId": "f0449b91-d7a6-435f-999c-a83b30a5c8d4",
+    "generation": 11,
+    "branch": "work/ade-draft-core-integration-20261224",
+    "pr": 1861,
     "checkpoint": {
-      "evidence": "Local 4bc4e874a21d5a36171fda80146979fa7ceca3bc on 7b7e4768. 26 tests, independent source review, Chromium 154 core silent and editor pass. Hidden late enqueue missed by RAF; timer observed. Old hosted cause unknown.",
-      "next": "Coordinate queue before push. Fresh branch and exact CI, then independent hosted draft-main on merged source.",
-      "blocker": "Local only. No public admission or DRAFT completion. Await integration order."
+      "evidence": "PR #1861 4bc4e874. Merged #1861 49a95492aee3d51dbb695f52f7cba9cfebb0fca7. Independent draft-main 51617803808 attempt 1 Chrome 155.0.8059.39 passed both fixed lines, cleanup green.",
+      "next": "Coordinate separate source-aware DRAFT closeout on immutable evidence with fresh lease, review and CI.",
+      "blocker": "Public admission and VERIFY remain separate."
     }
-  },
-  "pr": 1861,
-  "checkpoint": {
-    "evidence": "PR #1861 4bc4e874. Merged #1861 49a95492aee3d51dbb695f52f7cba9cfebb0fca7. Independent draft-main 51617803808 attempt 1 Chrome 155.0.8059.39 passed both fixed lines, cleanup green.",
-    "next": "Coordinate separate source-aware DRAFT closeout on immutable evidence with fresh lease, review and CI.",
-    "blocker": "Public admission and VERIFY remain separate."
-  },
-  "releasedAt": "2026-12-24T15:50:09.000Z",
-  "releaseReason": "handoff"
+  }
 }
