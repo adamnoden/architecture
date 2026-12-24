@@ -260,7 +260,39 @@
       }
     },
     "siteGradeZ": null,
-    "actualRoofReceiver": null
+    "actualRoofReceiver": null,
+    "protectedPlan": {
+      "dock": [
+        12130,
+        3400,
+        2100,
+        1950
+      ],
+      "heatPump": [
+        13000,
+        2500,
+        5500,
+        4200
+      ],
+      "eastReceiver": [
+        12500,
+        6100,
+        2000,
+        1600
+      ],
+      "eastSpill": [
+        14500,
+        6100,
+        1500,
+        1600
+      ],
+      "utilityStage": [
+        12250,
+        1200,
+        700,
+        2020
+      ]
+    }
   },
   "equipment": {
     "store": {
@@ -358,7 +390,7 @@
       }
     ],
     "exteriorPrimary50RadialOD": 134,
-    "exteriorPrimaryFits": false,
+    "exteriorPrimaryRawBoreFit": false,
     "actualThermalTransition": null,
     "sideReserve": 315,
     "siblingReserve": 30,
@@ -897,6 +929,18 @@
     "upperWallPenetrationPermitted": false,
     "completeContainmentDepth": null,
     "completeRouteProved": false,
+    "containmentTrial": {
+      "stoppedApproachMm": 2745,
+      "stoppedTotalMm": 4495,
+      "doorApproachIncludingUnprovedFanMm": 3075,
+      "illustrativeExtraDepthBudget": 45,
+      "stoppedFallAt1in100": 27.45,
+      "stoppedFallAt1in40": 68.625,
+      "completeDoorFallAt1in100": 30.75,
+      "completeDoorFallAt1in40": 76.875,
+      "adoptedFall": null,
+      "capacity": null
+    },
     "boundedProfileFits": true
   },
   "productComparisons": [

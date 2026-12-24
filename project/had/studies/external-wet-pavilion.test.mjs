@@ -14,15 +14,15 @@ test('owner-selected external development compares current held operation with e
   assert.equal(r.transom.lowerReserve,60);assert.equal(r.transom.upperReserve,60)
   assert.equal(r.transom.siblingReserve,30)
   assert.deepEqual(r.transom.ports.map(v=>v.radialBudgetIfSettingEccentric),[8,8,11.5,3,3])
-  assert.equal(r.transom.exteriorPrimary50RadialOD,134);assert.equal(r.transom.exteriorPrimaryFits,false)
-  assert.ok(Math.abs(r.alternateHigh.southHPReserve-13.72583)<0.001);assert.equal(r.alternateHigh.stageTopReserve,70)
+  assert.equal(r.transom.exteriorPrimary50RadialOD,134);assert.equal(r.transom.exteriorPrimaryRawBoreFit,false)
+  assert.ok(Math.abs(r.alternateHigh.southHPReserve-13.72583)<0.001);assert.equal(r.alternateHigh.stageTopReserve,70);assert.equal(r.alternateHigh.containmentTrial.stoppedApproachMm,2745);assert.equal(r.alternateHigh.containmentTrial.stoppedTotalMm,4495);assert.equal(r.alternateHigh.containmentTrial.stoppedFallAt1in100,27.45);assert.equal(r.alternateHigh.containmentTrial.stoppedFallAt1in40,68.625);assert.equal(r.alternateHigh.containmentTrial.doorApproachIncludingUnprovedFanMm,3075)
   assert.ok(Math.abs(r.alternateHigh.nearWallReserve-3.72583)<0.001);assert.equal(r.alternateHigh.nominalFanOutMinSpan,770);assert.equal(r.alternateHigh.existingStageMaintenanceFits,false);assert.equal(r.alternateHigh.verticalReachFromExistingStage,760)
   const badWall=structuredClone(c);badWall.alternateHigh.pathXY[3][0]=12000;assert.equal(comparePavilion(b,badWall).alternateHigh.boundedProfileFits,false)
   const expanded=structuredClone(c);expanded.alternateHigh.bandWidth=340;assert.equal(comparePavilion(b,expanded).alternateHigh.boundedProfileFits,false)
   assert.ok(Math.abs(r.indoorStation.frameReserve-22.054)<0.01)
   assert.ok(Math.abs(r.indoorStation.maxReach-Math.hypot(370,150,350))<1e-9)
   assert.equal(r.productComparisons[1].manufacturerSideReserve,-200)
-  assert.equal(r.chase.sharedStageY,230);assert.equal(r.chase.maximumOutwardBeforeStageContact,250);assert.equal(r.chase.wholeChaseCompatible,null);assert.equal(r.completeGeometryScreen,false);assert.equal(r.operationalPermission,false);assert.equal(r.actualDrainableLitres,null);assert.equal(r.actualReactions,null)
+  assert.deepEqual(r.pavilion.protectedPlan.dock,[12130,3400,2100,1950]);assert.deepEqual(r.pavilion.protectedPlan.utilityStage,[12250,1200,700,2020]);assert.deepEqual(r.pavilion.protectedPlan.heatPump,[13000,2500,5500,4200]);assert.equal(r.chase.sharedStageY,230);assert.equal(r.chase.maximumOutwardBeforeStageContact,250);assert.equal(r.chase.wholeChaseCompatible,null);assert.equal(r.completeGeometryScreen,false);assert.equal(r.operationalPermission,false);assert.equal(r.actualDrainableLitres,null);assert.equal(r.actualReactions,null)
   for(const [mutate,code] of [
     [x=>x.store.doorWidth=999,'store-envelope'],
     [x=>x.pavilion.storeBayWidth=1599,'store-envelope'],

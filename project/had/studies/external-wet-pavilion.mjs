@@ -105,7 +105,7 @@ export function comparePavilion(b, c) {
       currentInternalJacketOD:jacketOD[j],rawRadialBudget:(t.sleeveDiameter-jacketOD[j])/2,
       radialBudgetIfSettingEccentric:(t.sleeveDiameter-jacketOD[j])/2-t.settingEach})),
     exteriorPrimary50RadialOD:diam.heat32+2*(50-b.pipeInsulation.selectedInternalRadialThickness),
-    exteriorPrimaryFits:false, actualThermalTransition:null,
+    exteriorPrimaryRawBoreFit:t.sleeveDiameter>=diam.heat32+2*(50-b.pipeInsulation.selectedInternalRadialThickness), actualThermalTransition:null,
     sideReserve:Math.min(ys[0]-r-b.door.rawY[0],b.door.rawY[1]-ys[4]-r),
     siblingReserve:Math.min(...ys.slice(1).map((v,j)=>v-ys[j]-2*r)),
     lowerReserve:t.centreLocalZ-r-b.door.cargoHead,upperReserve:b.door.spring-t.centreLocalZ-r,
@@ -138,6 +138,17 @@ export function comparePavilion(b, c) {
     pavilionNorthShellOverlap:Math.max(0,p.rect[1]+p.rect[3]+a.bandWidth/2+a.settingEach-a.pathXY[0][1]),
     existingStageMaintenanceFits:false, upperWallPenetrationPermitted:false, completeContainmentDepth:null,
     completeRouteProved:false}
+  const stoppedLegLengths=a.pathXY.slice(1).map((v,j)=>Math.hypot(v[0]-a.pathXY[j][0],v[1]-a.pathXY[j][1]))
+  const stoppedApproachMm=stoppedLegLengths[1]+stoppedLegLengths[2]
+  const doorApproachIncludingUnprovedFanMm=stoppedApproachMm+a.pathXY[3][0]-b.house[2]
+  const depthBudget=alternateHigh.stageTopReserve-25
+  alternateHigh.containmentTrial={
+    stoppedApproachMm,stoppedTotalMm:stoppedLegLengths.reduce((a,v)=>a+v,0),doorApproachIncludingUnprovedFanMm,
+    illustrativeExtraDepthBudget:depthBudget,
+    stoppedFallAt1in100:stoppedApproachMm/100, stoppedFallAt1in40:stoppedApproachMm/40,
+    completeDoorFallAt1in100:doorApproachIncludingUnprovedFanMm/100, completeDoorFallAt1in40:doorApproachIncludingUnprovedFanMm/40,
+    adoptedFall:null,capacity:null
+  }
   const alternateClear=Math.min(alternateHigh.southHPReserve,alternateHigh.westHPReserve,alternateHigh.stageTopReserve,alternateHigh.lowerDoorReserve,alternateHigh.nearWallReserve)>=0
   alternateHigh.boundedProfileFits=alternateClear
   const diagnostics=[]
@@ -163,7 +174,7 @@ export function comparePavilion(b, c) {
     {id:'Adveco SSB-E500',source:'https://adveco.co/wp-content/uploads/2021/04/TR200035.r6-SSB-E-Stainless-Steel-Buffer-Electric-Data-Sheet-1.pdf', statedLitres:481,bare:[850,1785],listedMassKg:124, pressureBar:6, manufacturerSideClearEach:500, manufacturerSideReserve:storeBay[2]-850-1000,approvedAt3point5:false,usefulLitres:null}
   ].map(v=>({...v,bareGaugeReserve:[s.movingWidth-v.bare[0],s.movingHeight-v.bare[1]],selected:false}))
   return {schema:'had-external-wet-pavilion-result/1',source:b.source, designDevelopmentOnly:true,adoptedHouse:false,siteAccepted:false,
-    permission:false, old: b.previous, house:b.house, pavilion:{body:p.rect,clear,working, grossM2:w*d/1e6,workingM2:w*p.workingDepth/1e6,exclusions:externalGaps,siteGradeZ:null,actualRoofReceiver:null},
+    permission:false, old: b.previous, house:b.house, pavilion:{body:p.rect,clear,working, grossM2:w*d/1e6,workingM2:w*p.workingDepth/1e6,exclusions:externalGaps,siteGradeZ:null,actualRoofReceiver:null,protectedPlan:{...b.exclusions,utilityStage:[b.house[2]+b.utilityStage.normal[0],b.utilityStage.alongY[0],b.utilityStage.normal[1]-b.utilityStage.normal[0],b.utilityStage.alongY[1]-b.utilityStage.alongY[0]]}},
     equipment:eq, transom, indoorStation:stance, chase, alternateHigh, productComparisons,
     productWidthSensitivity:{candidateOnly:true, grossWidth:w+200, storeClear:p.storeBayWidth+200, bufferClear:bayWidth, stillRequiresSiteCheck:true},
     geometryScreen:diagnostics.length===0,geometryScope:'Declared local envelopes only; unknown stage projection, lower chase/drain and actual leaf/tool clearances withhold complete geometry.',completeGeometryScreen:false,diagnostics,holds,
@@ -179,7 +190,7 @@ export function drawPavilion(r,c) {
   const scale=.036, X=x=>38+x*scale, Y=y=>515-y*scale
   const box=(a,colour,fill,id)=>rect(X(a[0]),Y(a[1]+a[3]),a[2]*scale,a[3]*scale,colour,fill,id)
   const blue='#315b88',red='#b54b34',green='#30675b',grey='#7a8279',ochre='#977f40'
-  const hp=[13000,2500,5500,4200], stage=[12250,1200,700,2020], dock=[12130,3400,2100,1950]
+  const {heatPump:hp,utilityStage:stage,dock}=r.pavilion.protectedPlan
   const port=r.alternateHigh.pathXY[3]
   const marks=[
     title(32,35,'External wet-service pavilion — development comparison'),
@@ -189,17 +200,17 @@ export function drawPavilion(r,c) {
     box(r.pavilion.body,green,'#dcebe3','pavilion'),box(r.pavilion.working,green,'#f1f4ee','working-strip'),
     line(r.alternateHigh.pathXY.map(q=>[X(q[0]),Y(q[1])]),blue,'stroke-dasharray="5 4"'),
     line([[X(port[0]),Y(4575)],[X(12090),Y(4575)]],red,'stroke-dasharray="3 3"'),
-    box([12000,r.chase.atEastWallY[0],250,r.chase.atEastWallY[1]-r.chase.atEastWallY[0]],red,'#b54b34','held-low-chase'),
+    box([r.house[2],r.chase.atEastWallY[0],r.chase.maximumOutwardBeforeStageContact??0,r.chase.atEastWallY[1]-r.chase.atEastWallY[0]],red,'#b54b34','held-low-chase'),
     title(60,106,'01   Site plan reservation'),text(60,129,'House outline fixed; pavilion/working field conditional'),
     text(60,473,'Main house'),text(60,492,'12000 × 12000'),
     text(529,288,'HP exclusion'),text(465,332,'Dock'),text(485,458,'Utility stage'),
-    text(548,516,'3450 × 2100'),text(548,565,'1500 grade working'),
+    text(548,516,r.pavilion.body[2]+' × '+r.pavilion.body[3]),text(548,565,r.pavilion.working[3]+' grade working'),
     line([[X(12750),Y(4575)],[560,320],[654,320]],red),text(562,316,'STOP: fan-down held'),
     line([[X(12750),Y(2250)],[479,570],[350,570]],blue),text(350,587,'High silhouette Z3200 only'),
-    text(32,609,'Lower chase shares 230 in Y with actual Utility renewal stage.'),text(32,628,'High silhouette leaves 14 to HP and 70 above stage; actual renewal, supports and wet capture held.'),
+    text(32,609,'Lower chase shares '+r.chase.sharedStageY+' in Y with actual Utility renewal stage.'),text(32,628,'High silhouette leaves '+Math.round(Math.min(r.alternateHigh.southHPReserve,r.alternateHigh.westHPReserve))+' to HP and '+r.alternateHigh.stageTopReserve+' above stage; actual renewal, supports and wet capture held.'),
     line([[32,655],[104,655]],grey),text(32,675,'2 m plan scale'),
     title(735,88,'02   Pavilion plan — local clearance'),
-    text(735,110,'3450 × 2100 gross; separate grade-accessible bays'),
+    text(735,110,r.pavilion.body[2]+' × '+r.pavilion.body[3]+' gross; separate grade-accessible bays'),
   ]
   const p=r.pavilion.body,k=.107, ox=748,oy=360
   const qx=x=>ox+(x-p[0])*k,qy=y=>oy-(y-p[1])*k
@@ -214,7 +225,7 @@ export function drawPavilion(r,c) {
       line([[cx-eq.doorWidth*k/2,oy],[cx+eq.doorWidth*k/2,oy]],blue),
       text(cx-40,oy+20,eq.doorWidth+' door'))
   }
-  marks.push(text(760,oy+134,'1500 independent working / first-rest reservation'),
+  marks.push(text(760,oy+134,r.pavilion.working[3]+' independent working / first-rest reservation'),
     title(735,552,'03   East arch transom — local section'),
     text(735,572,'1400 raw; 1000 × 2300 retained exit'),
     text(965,592,'5 × Ø110 sleeves'),
@@ -224,8 +235,8 @@ export function drawPavilion(r,c) {
     text(965,664,'No upper-wall penetration'))
   const sx=755,sy=820,sk=.087
   marks.push(rect(sx,sy-2550*sk,1400*sk,2550*sk,grey,'#f6f4ed','raw-arch-reservation'),rect(sx+200*sk,sy-2300*sk,1000*sk,2300*sk,green,'white','retained-door'))
-  for(const v of r.transom.ports) marks.push('<circle cx="'+(sx+(v.centre[1]-3900)*sk)+'" cy="'+(sy-v.centre[2]*sk)+'" r="'+(55*sk)+'" fill="'+green+'"/>')
-  marks.push(text(965,702,'Store 950 × 2250 complete gauge'),text(965,720,'Door settings consume nominal reserve.'),text(965,738,'Site, bearing and operation held.'))
+  for(const v of r.transom.ports) marks.push('<circle cx="'+(sx+(v.centre[1]-3900)*sk)+'" cy="'+(sy-v.centre[2]*sk)+'" r="'+(v.sleeve/2*sk)+'" fill="'+green+'"/>')
+  marks.push(text(965,702,'Store '+c.store.movingWidth+' × '+c.store.movingHeight+' complete gauge'),text(965,720,'Door settings consume nominal reserve.'),text(965,738,'Site, bearing and operation held.'))
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 850" width="1220" height="850" font-family="sans-serif" fill="#23362f"><title>External wet pavilion: conditional plan and transom section</title><rect width="1220" height="850" fill="#fcfaf4"/><line x1="710" y1="72" x2="710" y2="830" stroke="#ced4c9"/>'+marks.join('')+'</svg>\n'
 }
 
