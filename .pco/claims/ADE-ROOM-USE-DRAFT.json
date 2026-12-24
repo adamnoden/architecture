@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
   "generation": 10,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7920df87-72f2-49f3-8f33-053e32710ce8",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T14:34:12.000Z",
-  "heartbeatAt": "2026-12-24T14:36:35.000Z",
-  "expiresAt": "2026-12-24T16:06:35.000Z",
+  "heartbeatAt": "2026-12-24T14:36:45.000Z",
+  "expiresAt": "2026-12-24T14:36:45.000Z",
   "branch": "work/ade-core-polling-20261224",
   "note": "Directed local DRAFT core failure isolation and background Web Lock test only. Coordinate before push. No public change.",
   "predecessor": {
@@ -39,5 +39,7 @@
     "evidence": "Local 4bc4e874a21d5a36171fda80146979fa7ceca3bc on 7b7e4768. 26 tests, independent source review, Chromium 154 core silent and editor pass. Hidden late enqueue missed by RAF; timer observed. Old hosted cause unknown.",
     "next": "Coordinate queue before push. Fresh branch and exact CI, then independent hosted draft-main on merged source.",
     "blocker": "Local only. No public admission or DRAFT completion. Await integration order."
-  }
+  },
+  "releasedAt": "2026-12-24T14:36:45.000Z",
+  "releaseReason": "handoff"
 }
