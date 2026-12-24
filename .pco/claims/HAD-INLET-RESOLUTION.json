@@ -1,36 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 103,
-  "state": "released",
-  "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
+  "generation": 104,
+  "state": "claimed",
+  "leaseId": "cf9114a6-4b07-4626-ad4d-5a7b39ae6c99",
   "holder": {
     "kind": "chatgpt",
-    "label": "work-pilot-20261220-single"
+    "label": "dot-had-pavilion-20261224"
   },
-  "claimedAt": "2026-12-23T00:41:14.172Z",
-  "heartbeatAt": "2026-12-23T02:27:20.862Z",
-  "expiresAt": "2026-12-23T02:27:20.862Z",
-  "branch": "work/had-cassette-20261223",
+  "claimedAt": "2026-12-24T09:17:00.117Z",
+  "heartbeatAt": "2026-12-24T09:17:00.117Z",
+  "expiresAt": "2026-12-24T10:02:00.117Z",
+  "branch": "work/had-pavilion-20261224",
   "predecessor": {
-    "leaseId": "166bb800-34bb-4cbb-bcf3-dab014655693",
-    "generation": 102
-  },
-  "recoverySource": {
-    "leaseId": "4a861323-cbfd-4a02-9cc3-69d67c2c8f96",
-    "generation": 101,
-    "branch": "work/wick-utility-inlet-20261218",
-    "pr": 1826,
+    "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
+    "generation": 103,
+    "branch": "work/had-cassette-20261223",
+    "pr": 1844,
     "checkpoint": {
-      "evidence": "Exact head 974f9a493e8174ad60446e12dab57364e750ae7b fast-forwarded to contain new main efc975a1 with only two HAD test fixtures in its diff; old CI superseded.",
-      "next": "Await fresh exact-base hosted checks; canonical merge-check and protected squash only if unchanged."
+      "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:20 UTC validation still active at Check repository health, four other primary successes and main unchanged. Awaiting aggregate and late gate.",
+      "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
-  "pr": 1844,
-  "checkpoint": {
-    "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:20 UTC validation still active at Check repository health, four other primary successes and main unchanged. Awaiting aggregate and late gate.",
-    "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "releasedAt": "2026-12-23T02:27:20.862Z",
-  "releaseReason": "completed"
+  "recoverySource": {
+    "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
+    "generation": 103,
+    "branch": "work/had-cassette-20261223",
+    "pr": 1844,
+    "checkpoint": {
+      "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:20 UTC validation still active at Check repository health, four other primary successes and main unchanged. Awaiting aggregate and late gate.",
+      "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
+    }
+  }
 }
