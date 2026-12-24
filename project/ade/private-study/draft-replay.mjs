@@ -71,6 +71,19 @@ try {
   const first = await raw(a)
   const intent = { schema: 'current-room-use/1', roomId: 'GROUND/G-STUDY', sourceRevision: revision, use: reading }
   assert.deepEqual(JSON.parse(first).timeline, [null, intent])
+  // Register before the editor on reload. A later window listener cannot
+  // reliably stop the editor from handling the same at-target event first.
+  await a.evaluateOnNewDocument(k => {
+    window.skipped = 0
+    window.addEventListener('storage', event => {
+      if (event.key !== k) return
+      window.lastDraft = event.newValue
+      if (window.skipDraft) {
+        window.skipped++
+        event.stopImmediatePropagation()
+      }
+    }, true)
+  }, key)
   await a.reload()
   await ready(a)
   await kept(a)
@@ -126,7 +139,7 @@ try {
     void navigator.locks.request(k, () => new Promise(resolve => { window.releaseDraft = resolve }))
   }, key)
   await b.waitForFunction(() => Boolean(window.releaseDraft))
-  const pending = n => b.waitForFunction(async (k, count) =>
+  const pending = n => (n === 1 ? b : a).waitForFunction(async (k, count) =>
     (await navigator.locks.query()).pending.filter(x => x.name === k).length === count, { polling: 50 }, key, n)
   await click(b, 'draft-undo')
   await pending(1)
@@ -149,6 +162,7 @@ try {
   assert.notEqual(checkpointId, JSON.parse(first).checkpointId)
   assert.deepEqual({ ...rest, checkpointId: JSON.parse(first).checkpointId }, JSON.parse(first))
   await a.bringToFront()
+  await a.waitForFunction(value => window.lastDraft === value, {}, aba)
   await held(a)
   for (const id of ['draft-undo', 'draft-reset', 'export', 'import']) assert.ok(await a.$eval('#' + id, el => el.disabled))
   await click(a, 'restore')
@@ -156,10 +170,7 @@ try {
   assert.equal(await raw(a), aba)
   // Miss both notifications on purpose. A stale click must compare the exact
   // checkpoint even when the remote tab has returned to the same logical state.
-  await a.evaluate(() => {
-    window.skipStorage = event => event.stopImmediatePropagation()
-    window.addEventListener('storage', window.skipStorage, true)
-  })
+  await a.evaluate(() => { window.skipDraft = true })
   await click(b, 'draft-undo')
   await b.waitForSelector('#draft-redo:enabled')
   await click(b, 'draft-redo')
@@ -167,10 +178,13 @@ try {
   const latest = await raw(b)
   assert.notEqual(JSON.parse(latest).checkpointId, checkpointId)
   assert.deepEqual({ ...JSON.parse(latest), checkpointId }, JSON.parse(aba))
+  await a.bringToFront()
+  await a.waitForFunction(value => window.skipped === 2 && window.lastDraft === value, {}, latest)
+  assert.ok(await a.$eval('#draft-reset', el => !el.disabled))
+  await a.evaluate(() => { window.skipDraft = false })
   await click(a, 'draft-reset')
   await held(a)
   assert.equal(await raw(a), latest)
-  await a.evaluate(() => window.removeEventListener('storage', window.skipStorage, true))
   await click(a, 'restore')
   await kept(a)
   // Same decoded object and id, different exact storage bytes.
