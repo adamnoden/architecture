@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 11 · **Active:** 1 · **Blocked:** 31 · **Held:** 2 · **Done:** 169 · **Cancelled:** 0
+**Structurally ready:** 11 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 170 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -39,7 +39,7 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Owner |
 |---|---|---|
-| `HAD-STAIR-ROUTE` | Compare and compile a source-bound stair and landing route | HAD / CCR |
+| — | No node is currently active | — |
 
 ### Blocked
 
