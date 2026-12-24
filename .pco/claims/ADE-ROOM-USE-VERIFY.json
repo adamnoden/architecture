@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T23:38:50.000Z",
-  "heartbeatAt": "2026-12-24T00:52:48.000Z",
-  "expiresAt": "2026-12-24T03:52:48.000Z",
+  "heartbeatAt": "2026-12-24T01:03:10.000Z",
+  "expiresAt": "2026-12-24T04:03:10.000Z",
   "branch": "work/study-hosted-stages-20261223",
   "note": "Owner-directed private hosted withdrawal verification diagnostic stages and isolated setup only. No admission, pins or VERIFY closure.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1854,
   "checkpoint": {
-    "evidence": "PR #1854 5f8add47 diagnostic stages/tests. Four green, health pending at 0052 UTC.",
-    "next": "Review final checks and merge-check before any independent dispatch.",
-    "blocker": "CI pending."
+    "evidence": "PR #1854 cc9aa928 merged, seven green. Nonauthor #1852 hosted replay 51478162315 passed Chrome 155.0.8059.39 all fixed results and cleanup.",
+    "next": "Separate rollback authority, owner acceptance, guarded admission and deployed VERIFY still held.",
+    "blocker": "No public Study admission."
   }
 }
