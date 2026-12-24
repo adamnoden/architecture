@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
   "generation": 18,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3b0648d7-f7dc-488d-bcc9-10ee983dd923",
   "holder": {
     "kind": "chatgpt",
     "label": "dot-had-stair-bounded-closeout-20261224"
   },
   "claimedAt": "2026-12-24T09:15:34.047Z",
-  "heartbeatAt": "2026-12-24T10:45:13.434Z",
-  "expiresAt": "2026-12-24T12:45:13.434Z",
+  "heartbeatAt": "2026-12-24T12:17:56.000Z",
+  "expiresAt": "2026-12-24T12:17:56.000Z",
   "branch": "work/had-stair-bounded-closeout-20261224",
   "note": "Owner-directed bounded comparator review #1673 only; no physical or structural disposition.",
   "predecessor": {
@@ -38,5 +38,7 @@
     "evidence": "Ready PR #1856 reconciled with main34954e867 to head bd9897c7ee57721b3d1d000f05cdecfaedaae4fc; native status regeneration unchanged original five scoped blobs; local/API tree c0e55631b3b1186d3039cbeed73d00996b512568 identical. Prior exact head 215/215 native tests; no physical closure.",
     "next": "Verify current-head focused source and independent review, normal protected CI then fresh actual canonical preflight against current main. Integrate only with coordinated approval.",
     "blocker": "Current-base full protected CI and fresh independent review/preflight pending; DRAFT remains separate and open."
-  }
+  },
+  "releasedAt": "2026-12-24T12:17:56.000Z",
+  "releaseReason": "completed"
 }
