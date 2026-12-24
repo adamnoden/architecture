@@ -1,44 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "HAD-STAIR-ROUTE",
-  "generation": 17,
-  "state": "released",
-  "leaseId": "de5b48e4-2f56-484a-997f-30c7b70fe160",
+  "generation": 18,
+  "state": "claimed",
+  "leaseId": "3b0648d7-f7dc-488d-bcc9-10ee983dd923",
   "holder": {
     "kind": "chatgpt",
-    "label": "work-pilot-20261220-single"
+    "label": "dot-had-stair-bounded-closeout-20261224"
   },
-  "claimedAt": "2026-12-21T10:39:12.924Z",
-  "heartbeatAt": "2026-12-21T11:48:10.385Z",
-  "expiresAt": "2026-12-21T11:48:10.385Z",
-  "checkpoint": {
-    "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Health job 156711897514 running. Failed checks traced to predecessor runs 50779912044 and 50779912060 only, no current failures.",
-    "next": "Verify all fresh jobs for this PR and exact base, then local merge-check and expected-head integration only if green."
-  },
-  "branch": "work/had-stair-reviewed-20261221",
+  "claimedAt": "2026-12-24T09:15:34.047Z",
+  "heartbeatAt": "2026-12-24T09:15:34.047Z",
+  "expiresAt": "2026-12-24T11:15:34.047Z",
+  "branch": "work/had-stair-bounded-closeout-20261224",
+  "note": "Owner-directed bounded comparator review #1673 only; no physical or structural disposition.",
   "predecessor": {
-    "leaseId": "d8f7dacf-bd3a-4fa7-b347-596dda6a3c00",
-    "generation": 16,
-    "branch": "work/had-stair-persisted-20261221",
-    "pr": 1832,
+    "leaseId": "de5b48e4-2f56-484a-997f-30c7b70fe160",
+    "generation": 17,
+    "branch": "work/had-stair-reviewed-20261221",
+    "pr": 1833,
     "checkpoint": {
-      "evidence": "Draft PR #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, 12 stair tests and typecheck passed, CLI historical result identical.",
-      "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
-      "blocker": "Head-specific independent review pending."
+      "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Health job 156711897514 running. Failed checks traced to predecessor runs 50779912044 and 50779912060 only, no current failures.",
+      "next": "Verify all fresh jobs for this PR and exact base, then local merge-check and expected-head integration only if green."
     }
   },
   "recoverySource": {
-    "leaseId": "d8f7dacf-bd3a-4fa7-b347-596dda6a3c00",
-    "generation": 16,
-    "branch": "work/had-stair-persisted-20261221",
-    "pr": 1832,
+    "leaseId": "de5b48e4-2f56-484a-997f-30c7b70fe160",
+    "generation": 17,
+    "branch": "work/had-stair-reviewed-20261221",
+    "pr": 1833,
     "checkpoint": {
-      "evidence": "Draft PR #1832 head 405f5eda40e1466627fe559ec06bcbc60a5533de, 12 stair tests and typecheck passed, CLI historical result identical.",
-      "next": "Independently review exact head and recover with fresh canonical ownership before validation and publication.",
-      "blocker": "Head-specific independent review pending."
+      "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Health job 156711897514 running. Failed checks traced to predecessor runs 50779912044 and 50779912060 only, no current failures.",
+      "next": "Verify all fresh jobs for this PR and exact base, then local merge-check and expected-head integration only if green."
     }
-  },
-  "pr": 1833,
-  "releasedAt": "2026-12-21T11:48:10.385Z",
-  "releaseReason": "completed"
+  }
 }
