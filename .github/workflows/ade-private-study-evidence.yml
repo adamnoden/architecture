@@ -60,7 +60,7 @@ jobs:
           # Use only tracked input files. All dependencies and products die with HOME.
           if [[ "$DRAFT" == yes ]]; then
             replay=project/ade/private-study/draft-replay.mjs
-            test "$(sha256sum "$replay" | cut -d' ' -f1)" = cd18b4e4085fc3673bd90e98e4c49407358f10eb23344b6ff5fcfbea20685852
+            test "$(sha256sum "$replay" | cut -d' ' -f1)" = 90555d5af4eb24c48bdad7019ecf3616a6ccc4adf606f7c99a502e20cf0f4567
             core=project/ade/room-use-draft-replay.mjs
             test "$(sha256sum "$core" | cut -d' ' -f1)" = e83f38ba1516bb5806a189593b7506537739e8737a8da09000261ca04f2607e1
           fi
