@@ -80,10 +80,16 @@ test('private Study diagnostics fail closed and publish only fixed stages',()=>{
   assert.equal(result.stdout,`Private Study evidence: FAIL ${label}\n`)
  }
  const stages=[...inner.matchAll(/^ *stage=(\d+) # ([a-z-]+)$/gm)]
- assert.ok(stages.length>=27)
+ assert.ok(stages.length>=28)
  for(const [,code,label] of stages)fail(`stage=${code}\n${trap}\nvalue=$(false)`,label)
  fail('exit 127','unknown')
  fail('echo synthetic-private >"$HOME/identity"','identity')
+ const core=inner.slice(inner.lastIndexOf('if [[ "$DRAFT"',inner.indexOf('stage=67 ')),inner.indexOf('stage=46 '))
+ for(const [command,label] of [['return 7','draft-core-exit'],['echo private >&2; return 7','draft-core-exit'],
+  ['echo private >&2','draft-core-stderr'],['return 0','unknown']]){
+  // A silent success alone reaches the sentinel exit. Never emit command output.
+  fail(`${trap}\nchrome=test core=test\nnode(){ echo private; ${command}; }\n${core}\nexit 127`,label,'yes')
+ }
  const replay=inner.slice(inner.indexOf('stage=46 '),inner.indexOf('stage=47 '))
  for(const [marker,label] of [['','replay-start'],['Chrome/','lifecycle'],['Review, Keep, Undo, Redo and Reset passed','held-lock'],
   ['Delayed Keep invalidated','warm-cache'],['Warm tab used','resident'],['Resident Keep denied','history'],
