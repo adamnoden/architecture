@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T09:03:35.000Z",
-  "heartbeatAt": "2026-12-24T09:03:35.000Z",
-  "expiresAt": "2026-12-24T12:03:35.000Z",
+  "heartbeatAt": "2026-12-24T09:08:09.000Z",
+  "expiresAt": "2026-12-24T12:08:09.000Z",
   "branch": "work/ade-private-draft-recovery-20261224",
   "note": "Owner-directed DRAFT private editor recovery and portability replay only. No public admission or VERIFY closure.",
   "predecessor": {
@@ -32,5 +32,11 @@
       "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:36:40 UTC repository health running with nine completed checks green. No main or head change observed.",
       "next": "Supervise run 51258452404 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1855,
+  "checkpoint": {
+    "evidence": "PR #1855 d8a3dac1 DRAFT. Two static passes, native and isolated build passed.",
+    "next": "Check exact-head validation, independent review, merge-check and private DRAFT evidence.",
+    "blocker": "CI pending."
   }
 }
