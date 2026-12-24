@@ -1,45 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 10,
-  "state": "released",
-  "leaseId": "7920df87-72f2-49f3-8f33-053e32710ce8",
+  "generation": 11,
+  "state": "claimed",
+  "leaseId": "f0449b91-d7a6-435f-999c-a83b30a5c8d4",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-24T14:34:12.000Z",
-  "heartbeatAt": "2026-12-24T14:36:45.000Z",
-  "expiresAt": "2026-12-24T14:36:45.000Z",
-  "branch": "work/ade-core-polling-20261224",
-  "note": "Directed local DRAFT core failure isolation and background Web Lock test only. Coordinate before push. No public change.",
+  "claimedAt": "2026-12-24T14:43:54.000Z",
+  "heartbeatAt": "2026-12-24T14:43:54.000Z",
+  "expiresAt": "2026-12-24T17:43:54.000Z",
+  "branch": "work/ade-draft-core-integration-20261224",
+  "note": "Owner-directed integration of exact reviewed 4bc4e874 and independent draft-main. No DRAFT closeout or public admission.",
   "predecessor": {
-    "leaseId": "56795beb-8429-464e-a0e7-4764dec9c5e6",
-    "generation": 9,
-    "branch": "work/ade-draft-event-order-20261224",
-    "pr": 1860,
+    "leaseId": "7920df87-72f2-49f3-8f33-053e32710ce8",
+    "generation": 10,
+    "branch": "work/ade-core-polling-20261224",
     "checkpoint": {
-      "evidence": "Merged #1860 at 7b7e4768. Run 51601386677 failed draft-core before editor. Cleanup green, no artifacts. Local Chromium both passed.",
-      "next": "Distinguish core exit from nonempty stderr using fixed safe labels. Check background lock polling. Preserve independent real Chrome and editor gates.",
-      "blocker": "No hosted DRAFT acceptance. Do not rerun unchanged or close DRAFT."
+      "evidence": "Local 4bc4e874a21d5a36171fda80146979fa7ceca3bc on 7b7e4768. 26 tests, independent source review, Chromium 154 core silent and editor pass. Hidden late enqueue missed by RAF; timer observed. Old hosted cause unknown.",
+      "next": "Coordinate queue before push. Fresh branch and exact CI, then independent hosted draft-main on merged source.",
+      "blocker": "Local only. No public admission or DRAFT completion. Await integration order."
     }
   },
   "recoverySource": {
-    "leaseId": "56795beb-8429-464e-a0e7-4764dec9c5e6",
-    "generation": 9,
-    "branch": "work/ade-draft-event-order-20261224",
-    "pr": 1860,
+    "leaseId": "7920df87-72f2-49f3-8f33-053e32710ce8",
+    "generation": 10,
+    "branch": "work/ade-core-polling-20261224",
     "checkpoint": {
-      "evidence": "Merged #1860 at 7b7e4768. Run 51601386677 failed draft-core before editor. Cleanup green, no artifacts. Local Chromium both passed.",
-      "next": "Distinguish core exit from nonempty stderr using fixed safe labels. Check background lock polling. Preserve independent real Chrome and editor gates.",
-      "blocker": "No hosted DRAFT acceptance. Do not rerun unchanged or close DRAFT."
+      "evidence": "Local 4bc4e874a21d5a36171fda80146979fa7ceca3bc on 7b7e4768. 26 tests, independent source review, Chromium 154 core silent and editor pass. Hidden late enqueue missed by RAF; timer observed. Old hosted cause unknown.",
+      "next": "Coordinate queue before push. Fresh branch and exact CI, then independent hosted draft-main on merged source.",
+      "blocker": "Local only. No public admission or DRAFT completion. Await integration order."
     }
-  },
-  "checkpoint": {
-    "evidence": "Local 4bc4e874a21d5a36171fda80146979fa7ceca3bc on 7b7e4768. 26 tests, independent source review, Chromium 154 core silent and editor pass. Hidden late enqueue missed by RAF; timer observed. Old hosted cause unknown.",
-    "next": "Coordinate queue before push. Fresh branch and exact CI, then independent hosted draft-main on merged source.",
-    "blocker": "Local only. No public admission or DRAFT completion. Await integration order."
-  },
-  "releasedAt": "2026-12-24T14:36:45.000Z",
-  "releaseReason": "handoff"
+  }
 }
