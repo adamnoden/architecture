@@ -80,8 +80,10 @@ try {
     action.intent.use = 'study'
     action.kind = 'reset'
   }, keep)
+  // A can be hidden while B queues its request. Animation frames may stop
+  // after the initial query, so observe the actual queue on a timer.
   const pending = n => a.waitForFunction(async count =>
-    (await navigator.locks.query()).pending.filter(x => x.name === api.roomUseStorageKey).length === count, {}, n)
+    (await navigator.locks.query()).pending.filter(x => x.name === api.roomUseStorageKey).length === count, { polling: 50 }, n)
   await pending(1)
   await a.evaluate(() => {
     window.second = window.save(null, { kind: 'reset' }).then(() => 'unexpected write', e => e.message)

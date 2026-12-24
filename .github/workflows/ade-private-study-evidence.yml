@@ -62,7 +62,7 @@ jobs:
             replay=project/ade/private-study/draft-replay.mjs
             test "$(sha256sum "$replay" | cut -d' ' -f1)" = 90555d5af4eb24c48bdad7019ecf3616a6ccc4adf606f7c99a502e20cf0f4567
             core=project/ade/room-use-draft-replay.mjs
-            test "$(sha256sum "$core" | cut -d' ' -f1)" = e83f38ba1516bb5806a189593b7506537739e8737a8da09000261ca04f2607e1
+            test "$(sha256sum "$core" | cut -d' ' -f1)" = dcc33ca8dce23c2c0d11cd48e8c175e88809239448b56fea46c73bf4de8ce606
           fi
           stage=33 # tracked-inputs
           mkdir "$HOME/source"
@@ -108,8 +108,9 @@ jobs:
           stage=45 # products
           find "$out" -type f -exec sha256sum {} + >"$HOME/products"
           if [[ "$DRAFT" == yes ]]; then
-            stage=67 # draft-core
+            stage=67 # draft-core-exit
             PUPPETEER_EXECUTABLE_PATH="$chrome" node --import tsx "$core" 2>"$HOME/core-errors"
+            stage=73 # draft-core-stderr
             test ! -s "$HOME/core-errors"
           fi
           stage=46 # replay-start
@@ -203,7 +204,8 @@ jobs:
               64) failure=resident-effects ;;
               65) failure=invalid-responses ;;
               66) failure=browser-close ;;
-              67) failure=draft-core ;;
+              67) failure=draft-core-exit ;;
+              73) failure=draft-core-stderr ;;
               68) failure=draft-portable ;;
               69) failure=draft-imports ;;
               70) failure=draft-conflict ;;
