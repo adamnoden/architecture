@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
   "generation": 8,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "6756d244-ccb7-43f4-8311-bff7f73a4c86",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T09:03:35.000Z",
-  "heartbeatAt": "2026-12-24T10:38:40.000Z",
-  "expiresAt": "2026-12-24T13:38:40.000Z",
+  "heartbeatAt": "2026-12-24T10:38:43.000Z",
+  "expiresAt": "2026-12-24T10:38:43.000Z",
   "branch": "work/ade-private-draft-recovery-20261224",
   "note": "Owner-directed DRAFT private editor recovery and portability replay only. No public admission or VERIFY closure.",
   "predecessor": {
@@ -38,5 +38,7 @@
     "evidence": "Merged #1855 34954e86. Run 51565842834 draft-conflict. Chromium 154 timed out at missed-event Reset. Early listener fixture passed locally.",
     "next": "Reclaim for fixture correction, independent replay and source-aware closeout.",
     "blocker": "Missed storage events must be intercepted before editor startup."
-  }
+  },
+  "releasedAt": "2026-12-24T10:38:43.000Z",
+  "releaseReason": "handoff"
 }
