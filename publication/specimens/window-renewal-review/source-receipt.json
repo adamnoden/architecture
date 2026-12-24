@@ -1,0 +1,103 @@
+{
+  "schema": "window-renewal-print-review/1",
+  "status": "Presentation candidate only; no design admission",
+  "caseDigest": "00ce3ce14722e70c34e75bad026c5b898fe3d0cd7d1315ef00ab3fe8d0b4e9b8",
+  "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+  "opening": {
+    "centreMm": 2100,
+    "crownZMm": 2850,
+    "hostId": "GROUND/outer-north",
+    "id": "GROUND/north-window-0",
+    "sillZMm": 750,
+    "springZMm": 2550,
+    "widthMm": 1000
+  },
+  "frame": {
+    "bottomZMm": 789,
+    "crownZMm": 2811,
+    "depthMm": 140,
+    "exteriorFaceQMm": 220,
+    "springZMm": 2540.0649268529296,
+    "widthMm": 922
+  },
+  "interface": {
+    "driverDiameterMm": 20,
+    "driverReachMm": 200,
+    "fixingQMm": 300,
+    "frameRebateToolWidthMm": 30,
+    "returnInsetMm": 27,
+    "sacrificialBackingMm": 12,
+    "sealCutDepthMm": 8,
+    "sillUpstandQMm": 380,
+    "sillUpstandTopZMm": 820,
+    "trimAvailableDrawMm": 60,
+    "trimDrawMm": 40,
+    "weatherJointQMm": 220,
+    "weatherToolReachMm": 250
+  },
+  "dimensions": {
+    "openingRadiusMm": 566.6666666666666,
+    "frameRadiusMm": 527.6666666666669,
+    "jambReserveMm": 12,
+    "archDomain": "supported-cap",
+    "headReserveMm": 12,
+    "headVerticalReserveMm": 12,
+    "innerArchRadiusMm": 539.6666666666666,
+    "sillReserveMm": 12,
+    "frameBackQMm": 360,
+    "fixingReachReserveMm": 70.5,
+    "fixingWidthReserveMm": 10,
+    "backingReserveMm": 4,
+    "weatherReachReserveMm": 30,
+    "requiredDrawMm": 460,
+    "drawReserveMm": 140,
+    "sweptQMm": [
+      -380,
+      360
+    ],
+    "handling": {
+      "widthMm": 1122,
+      "heightMm": 2222,
+      "depthMm": 340
+    },
+    "stageWidthReserveMm": 378,
+    "stageDepthReserveMm": 860,
+    "routeWidthReserveMm": 78,
+    "routeHeightReserveMm": 178,
+    "sillAboveAuthoredGradeMm": 2550,
+    "crownAboveAuthoredGradeMm": 4650
+  },
+  "evidence": {
+    "sourceOpening": "EXACT_BOUND_OCCURRENCE",
+    "fixingCapacity": "NOT_QUALIFIED",
+    "weatherPerformance": "NOT_QUALIFIED",
+    "safeHandling": "NOT_QUALIFIED",
+    "unchangedControl": "6c478a987d5b25749e56ccdc29a77bf4af28757c4c060440e66d719b6f5f4855",
+    "withdrawn": [],
+    "scope": "Geometric candidate only; changes recompute geometry and never renew physical/product evidence"
+  },
+  "sourceFiles": [
+    {
+      "path": "project/oas/studies/window-replacement-head-jamb-sill.svg",
+      "sha256": "c576f1fce0ab40668facbc7968c81f54fdb3eede0939b203e255ab5af33ba39d"
+    },
+    {
+      "path": "project/oas/studies/window-replacement-access.svg",
+      "sha256": "283281c02a425604a7bb7acf3c06c0cb2e613c5faacb6cbfbf94e66be66cc242"
+    },
+    {
+      "path": "project/oas/window-replacement-result.md",
+      "sha256": "9a74e523fcf5ab23d5ff07727cd559ea803cee7deb2e137b8e6f135c04d5fa3f"
+    },
+    {
+      "path": "project/oas/studies/window-replacement-case.json",
+      "sha256": "e7bb26c9706eff2b009253c644dea2901a779f09bef46a731b91177be33fa19f"
+    }
+  ],
+  "outputs": [
+    "window-retained-a4.svg",
+    "window-sequence-a4.svg",
+    "window-retained-b5.svg",
+    "window-sequence-b5.svg"
+  ]
+}
