@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
   "generation": 9,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "56795beb-8429-464e-a0e7-4764dec9c5e6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T10:39:01.000Z",
-  "heartbeatAt": "2026-12-24T14:12:26.000Z",
-  "expiresAt": "2026-12-24T17:12:26.000Z",
+  "heartbeatAt": "2026-12-24T14:12:29.000Z",
+  "expiresAt": "2026-12-24T14:12:29.000Z",
   "branch": "work/ade-draft-event-order-20261224",
   "note": "Owner-directed DRAFT only. Correct missed-event fixture after #1855, verify real recovery privately. No public admission.",
   "predecessor": {
@@ -40,5 +40,7 @@
     "evidence": "Merged #1860 at 7b7e4768. Run 51601386677 failed draft-core before editor. Cleanup green, no artifacts. Local Chromium both passed.",
     "next": "Distinguish core exit from nonempty stderr using fixed safe labels. Check background lock polling. Preserve independent real Chrome and editor gates.",
     "blocker": "No hosted DRAFT acceptance. Do not rerun unchanged or close DRAFT."
-  }
+  },
+  "releasedAt": "2026-12-24T14:12:29.000Z",
+  "releaseReason": "handoff"
 }
