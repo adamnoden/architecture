@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T10:39:01.000Z",
-  "heartbeatAt": "2026-12-24T13:12:28.683Z",
-  "expiresAt": "2026-12-24T16:12:28.683Z",
+  "heartbeatAt": "2026-12-24T13:23:15.000Z",
+  "expiresAt": "2026-12-24T16:23:15.000Z",
   "branch": "work/ade-draft-event-order-20261224",
   "note": "Owner-directed DRAFT only. Correct missed-event fixture after #1855, verify real recovery privately. No public admission.",
   "predecessor": {
@@ -37,8 +37,8 @@
   },
   "pr": 1860,
   "checkpoint": {
-    "evidence": "#1860 38fa8a62 on afe2e713 four green at 13:11 UTC, health still running. Run 51584261547.",
-    "next": "Fresh exact-head preflight and protected merge, then nonauthor draft-main on actual merged source.",
-    "blocker": "CLI auth unavailable; using connector CAS. Public gates held."
+    "evidence": "PR #1860 38fa8a62 DRAFT. 13:23 UTC CLI restored, g9 verified. Four passed, current health running.",
+    "next": "Check exact-head validation, independent review, merge-check and private DRAFT evidence.",
+    "blocker": "CI pending."
   }
 }
