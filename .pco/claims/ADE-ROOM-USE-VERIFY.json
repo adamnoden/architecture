@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-23T23:38:50.000Z",
-  "heartbeatAt": "2026-12-24T00:18:22.000Z",
-  "expiresAt": "2026-12-24T03:18:22.000Z",
+  "heartbeatAt": "2026-12-24T00:30:35.000Z",
+  "expiresAt": "2026-12-24T03:30:35.000Z",
   "branch": "work/study-hosted-stages-20261223",
   "note": "Owner-directed private hosted withdrawal verification diagnostic stages and isolated setup only. No admission, pins or VERIFY closure.",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1854,
   "checkpoint": {
-    "evidence": "PR #1854 5f8add47 diagnostic stages/tests. Run 51465776410 four passed. Health 159042210655 running, aggregate and final preflight outstanding.",
+    "evidence": "PR #1854 5f8add47 diagnostic stages/tests. 00:30 UTC run 51465776410 four passed. Health 159042210655 in progress.",
     "next": "Check required exact-head results, review and merge-check; after verified merge nonauthor hosted dispatch, public gates held.",
     "blocker": "CI pending."
   }
