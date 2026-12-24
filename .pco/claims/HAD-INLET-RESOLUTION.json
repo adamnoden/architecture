@@ -9,8 +9,8 @@
     "label": "dot-had-pavilion-20261224"
   },
   "claimedAt": "2026-12-24T09:17:00.117Z",
-  "heartbeatAt": "2026-12-24T09:17:00.117Z",
-  "expiresAt": "2026-12-24T10:02:00.117Z",
+  "heartbeatAt": "2026-12-24T09:36:56.812Z",
+  "expiresAt": "2026-12-24T10:21:56.812Z",
   "branch": "work/had-pavilion-20261224",
   "predecessor": {
     "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
@@ -31,5 +31,10 @@
       "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:20 UTC validation still active at Check repository health, four other primary successes and main unchanged. Awaiting aggregate and late gate.",
       "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1858,
+  "checkpoint": {
+    "evidence": "Draft #1858 exact bd74f383, six verified source/result blobs, native numeric regen passed, final local replay and hosted CI pending; whole geometry false.",
+    "next": "Verify exact native and hosted results, independent review, no scope closure; retain draft pending author and canonical preflight."
   }
 }
