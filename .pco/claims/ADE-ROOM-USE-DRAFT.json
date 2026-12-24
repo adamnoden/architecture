@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T09:03:35.000Z",
-  "heartbeatAt": "2026-12-24T09:20:22.000Z",
-  "expiresAt": "2026-12-24T12:20:22.000Z",
+  "heartbeatAt": "2026-12-24T09:32:17.000Z",
+  "expiresAt": "2026-12-24T12:32:17.000Z",
   "branch": "work/ade-private-draft-recovery-20261224",
   "note": "Owner-directed DRAFT private editor recovery and portability replay only. No public admission or VERIFY closure.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1855,
   "checkpoint": {
-    "evidence": "PR #1855 d8a3dac1 DRAFT. Run 51552200349 publication passed and four checks running.",
+    "evidence": "PR #1855 d8a3dac1 DRAFT. Run 51552200349 native, ground, finite and publication passed. Health running at 09:32.",
     "next": "Check exact-head validation, independent review, merge-check and private DRAFT evidence.",
     "blocker": "CI pending."
   }
