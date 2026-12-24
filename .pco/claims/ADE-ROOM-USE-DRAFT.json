@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T21:55:22.000Z",
-  "heartbeatAt": "2026-12-24T22:18:20.000Z",
-  "expiresAt": "2026-12-25T01:18:20.000Z",
+  "heartbeatAt": "2026-12-24T22:28:43.000Z",
+  "expiresAt": "2026-12-25T01:28:43.000Z",
   "branch": "work/ade-draft-closeout-20261224",
   "note": "Owner-directed private DRAFT closeout only against independent 51617803808 at 49a95492. Preserve separate UI and VERIFY.",
   "predecessor": {
@@ -37,7 +37,7 @@
   },
   "pr": 1862,
   "checkpoint": {
-    "evidence": "PR #1862 3d545ae6. 22:18 UTC run 51674053879 native, ground and publication passed, finite and health pending.",
+    "evidence": "PR #1862 3d545ae6. 22:29 UTC run 51674053879 four checks passed. Health and downstream gates pending.",
     "next": "Verify exact checks, reviews, preflight and local merge-check before expected-head merge; verify projections and release.",
     "blocker": "CI pending."
   }
