@@ -82,7 +82,6 @@ flowchart LR
   subgraph g_ADE["ADE"]
     direction TB
     n_ADE_ROOM_USE_UI["ADE-ROOM-USE-UI<br/>Admit the separate Study room-use inspector on ordinary Pages<br/><b>READY</b>"]
-    n_ADE_ROOM_USE_DRAFT["ADE-ROOM-USE-DRAFT<br/>Prove source-bound room-use draft recovery and portability<br/><b>READY</b>"]
     n_ADE_ROOM_USE_VERIFY["ADE-ROOM-USE-VERIFY<br/>Independently verify room-use Chrome and deployed Pages<br/><b>READY</b>"]
     n_ADE_DETAILS["ADE-DETAILS<br/>Produce source-bound technical bay drawings and details<br/><b>BLOCKED</b>"]
     n_ADE_SCHEDULES["ADE-SCHEDULES<br/>Produce linked bay schedules specifications and quantities<br/><b>BLOCKED</b>"]
@@ -228,7 +227,6 @@ flowchart LR
   class n_PLT_OWNER_FINAL_DESIGN_ACCEPTANCE blocked;
   class n_PLT_PRINT_REVIEW blocked;
   class n_ADE_ROOM_USE_UI ready;
-  class n_ADE_ROOM_USE_DRAFT ready;
   class n_ADE_ROOM_USE_VERIFY ready;
   class n_BCR_BAY_DESIGN blocked;
   class n_ADE_DETAILS blocked;
@@ -279,7 +277,7 @@ flowchart LR
     n_ADE_PRESITE_EDITOR["ADE-PRESITE-EDITOR<br/>Protect current pre-site editor intent and admitted draft history<br/><b>DONE</b>"]
     n_ADE_BROWSER_EDITOR["ADE-BROWSER-EDITOR<br/>Demonstrate browser authoring through the shared current engineering document<br/><b>DONE</b>"]
     n_ADE_ROOM_USE_UI["ADE-ROOM-USE-UI<br/>Admit the separate Study room-use inspector on ordinary Pages<br/><b>READY</b>"]
-    n_ADE_ROOM_USE_DRAFT["ADE-ROOM-USE-DRAFT<br/>Prove source-bound room-use draft recovery and portability<br/><b>READY</b>"]
+    n_ADE_ROOM_USE_DRAFT["ADE-ROOM-USE-DRAFT<br/>Prove source-bound room-use draft recovery and portability<br/><b>DONE</b>"]
     n_ADE_ROOM_USE_VERIFY["ADE-ROOM-USE-VERIFY<br/>Independently verify room-use Chrome and deployed Pages<br/><b>READY</b>"]
     n_ADE_DOOR_WORKFLOW["ADE-DOOR-WORKFLOW<br/>Stage one source-bound Family Bath door review and local recovery workflow<br/><b>DONE</b>"]
     n_ADE_DELIVERY_AUDIT["ADE-DELIVERY-AUDIT<br/>Map construction-information needs to existing capabilities<br/><b>DONE</b>"]
@@ -1168,7 +1166,7 @@ flowchart LR
   class n_ADE_ROOM_USE_CONTRACT done;
   class n_CCR_ROOM_USE done;
   class n_ADE_ROOM_USE_UI ready;
-  class n_ADE_ROOM_USE_DRAFT ready;
+  class n_ADE_ROOM_USE_DRAFT done;
   class n_ADE_ROOM_USE_VERIFY ready;
   class n_ADE_PUBLIC_DOOR done;
   class n_DEL_BRIEF done;

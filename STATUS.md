@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 11 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 170 · **Cancelled:** 0
+**Structurally ready:** 10 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 171 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -27,7 +27,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 | `STR-FLOOR-PORTAL` | Resolve the floor collector and portal load path before house selection | STR | ROF-RWT-GATE |
 | `IAS-RELEASE-EXEMPLAR` | Derive and review local cassette release geometry without invented hardware | IAS / PLT | — |
 | `ADE-ROOM-USE-UI` | Admit the separate Study room-use inspector on ordinary Pages | ADE | — |
-| `ADE-ROOM-USE-DRAFT` | Prove source-bound room-use draft recovery and portability | ADE | — |
 | `ADE-ROOM-USE-VERIFY` | Independently verify room-use Chrome and deployed Pages | ADE | — |
 | `DPL-COMMISSION` | Receive owner-nominated real plot and authorised assessment scope | DPL | DPL-SITE-ASSESSMENT |
 | `PHY-04` | Wall/ceiling movement-junction build and test | PHY | — |
