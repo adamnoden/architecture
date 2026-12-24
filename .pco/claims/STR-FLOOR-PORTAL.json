@@ -9,8 +9,8 @@
     "label": "ownerheight-20261224"
   },
   "claimedAt": "2026-12-24T09:13:21.882Z",
-  "heartbeatAt": "2026-12-24T09:13:21.882Z",
-  "expiresAt": "2026-12-24T09:58:21.882Z",
+  "heartbeatAt": "2026-12-24T09:22:00.699Z",
+  "expiresAt": "2026-12-24T11:22:00.699Z",
   "branch": "work/owner-fixed-roof-3800-20261224",
   "predecessor": {
     "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
@@ -31,5 +31,11 @@
       "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23 Dec 00:27 UTC transport recovered. Same live lease verified and interrupted renewal did not write. Main unchanged, four validation jobs passed and health pending.",
       "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
+  },
+  "pr": 1857,
+  "checkpoint": {
+    "evidence": "PR #1857 exact head 32d60077f0340edcb05c80fdcf2197e072807638 and six blob readbacks; native candidate replay passed; no active source-family mutation.",
+    "next": "Finish exact local sequential regressions, independent review, protected CI and fresh preflight; keep STR open.",
+    "blocker": "Hosted CI and final exact checks pending."
   }
 }
