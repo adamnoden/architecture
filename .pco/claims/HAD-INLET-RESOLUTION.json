@@ -9,8 +9,8 @@
     "label": "dot-had-pavilion-20261224"
   },
   "claimedAt": "2026-12-24T09:17:00.117Z",
-  "heartbeatAt": "2026-12-24T11:40:46.789Z",
-  "expiresAt": "2026-12-24T12:25:46.789Z",
+  "heartbeatAt": "2026-12-24T12:12:08.941Z",
+  "expiresAt": "2026-12-24T12:57:08.941Z",
   "branch": "work/had-pavilion-20261224",
   "predecessor": {
     "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
@@ -34,7 +34,7 @@
   },
   "pr": 1858,
   "checkpoint": {
-    "evidence": "Draft #1858 exact 00b1e0dd still intact; prior native 1/1 pass and all substantive+aggregate checks on run51557844361 successful, canonical preflight159389841841 failed only stale base after main34954e867. No old-head rerun. Detached v1 private source-pinned successor and deterministic adverse replay retained; native tests pending. Independent canopy area/rain arithmetic 18.165m2/1.0899L/s at authored216mm/h, no dry-route or actual site claim. Executor still offline. Connector exact-CAS renewal; current #1856/#1860 health/integration sequencing takes priority.",
-    "next": "Preserve historical six-file study and private additive successor; wait for root-coordinated current base after prior integration. Rebind source and run exact native/CI/preflight when capable runner available. No push, merge, adoption or closure without root direction."
+    "evidence": "Draft #1858 exact 00b1e0dd still intact; prior native 1/1 pass and all substantive+aggregate checks on run51557844361 successful, canonical preflight159389841841 failed only stale base after main34954e867. No old-head rerun. Private detached v1 successor, deterministic adverse replay, independent canopy area/rain arithmetic all retained; native successor tests pending. Actual site and complete route remain held. Executor verified offline; documented exact-CAS renewal. #1856 now all seven checks green with author normal guarded integration instructed; no competing push.",
+    "next": "Wait for actual post-#1856 main and explicit root ordering; preserve original six-file study, rebind detached successor source pins and run exact native/CI/preflight on a capable runner, no push/merge/adoption/closure without root direction."
   }
 }
