@@ -70,17 +70,17 @@ test('private Study diagnostics fail closed and publish only fixed stages',()=>{
  for(const script of [shell,inner])assert.equal(spawnSync('bash',['-n'],{input:script}).status,0)
  // Exercise the actual shell boundary without checkout, installs, browser or real inputs.
  const trap=inner.split('\n')[1]
- const fail=(body,label)=>{
+ const fail=(body,label,draft='no')=>{
   const script=shell.replace(inner,()=>`echo synthetic-private; echo synthetic-error >&2\n${body}`)
   const result=spawnSync('bash',['-c',script],{encoding:'utf8',env:{
-   PATH:process.env.PATH,RUNNER_TEMP:'/tmp',GITHUB_RUN_ID:'test-'+process.pid,GITHUB_RUN_ATTEMPT:'1',TARGET_SHA:'0'.repeat(40)
+   PATH:process.env.PATH,DRAFT_ONLY:draft,RUNNER_TEMP:'/tmp',GITHUB_RUN_ID:'test-'+process.pid,GITHUB_RUN_ATTEMPT:'1',TARGET_SHA:'0'.repeat(40)
   }})
   assert.equal(result.status,1)
   assert.equal(result.stderr,'')
   assert.equal(result.stdout,`Private Study evidence: FAIL ${label}\n`)
  }
- const stages=[...inner.matchAll(/^stage=(\d+) # ([a-z-]+)$/gm)]
- assert.ok(stages.length>=25)
+ const stages=[...inner.matchAll(/^ *stage=(\d+) # ([a-z-]+)$/gm)]
+ assert.ok(stages.length>=27)
  for(const [,code,label] of stages)fail(`stage=${code}\n${trap}\nvalue=$(false)`,label)
  fail('exit 127','unknown')
  fail('echo synthetic-private >"$HOME/identity"','identity')
@@ -92,6 +92,16 @@ test('private Study diagnostics fail closed and publish only fixed stages',()=>{
   ['change-selection passed ','resident-effects']]){
   fail(replay.replace(/^if ! PUPPETEER_EXECUTABLE_PATH=.*$/m,
    `echo "${marker}synthetic-private" >"$HOME/results"\nif ! false; then`),label)
+ }
+ for(const [marker,label] of [['','draft-portable'],['draft portable','draft-imports'],
+  ['draft imports','draft-conflict'],['draft conflict','draft-recovery']]){
+  fail(replay.replace(/^if ! PUPPETEER_EXECUTABLE_PATH=.*$/m,
+   `echo "${marker}" >"$HOME/results"\nif ! false; then`),label,'yes')
+ }
+ const results=inner.slice(inner.indexOf('if [[ "$DRAFT"',inner.indexOf('stage=49 ')),inner.indexOf('stage=52 '))
+ const markers=['portable','imports','conflict','recovery'].map(x=>'draft '+x)
+ for(const missing of markers){
+  fail(`${trap}\ncat >"$HOME/results" <<'END'\n${markers.filter(x=>x!==missing).join('\n')}\nEND\n${results}`,'draft-results','yes')
  }
  const version=inner.slice(inner.indexOf('reported='),inner.indexOf('stage=40 '))
  for(const [product,pass] of [['Google Chrome for Testing 1.2.3.4 ',true],['Google Chrome for Testing 1.2.3.4',true],
