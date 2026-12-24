@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 115,
-  "state": "released",
-  "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
+  "generation": 116,
+  "state": "claimed",
+  "leaseId": "9dd251e4-122f-4a9e-9de5-9d7f2d0020cd",
   "holder": {
     "kind": "chatgpt",
-    "label": "work-pilot-20261220-single"
+    "label": "ownerheight-20261224"
   },
-  "claimedAt": "2026-12-22T23:35:36.589Z",
-  "heartbeatAt": "2026-12-23T00:38:56.783Z",
-  "expiresAt": "2026-12-23T00:38:56.783Z",
-  "branch": "work/str-limits-20261222",
+  "claimedAt": "2026-12-24T09:13:21.882Z",
+  "heartbeatAt": "2026-12-24T09:13:21.882Z",
+  "expiresAt": "2026-12-24T09:58:21.882Z",
+  "branch": "work/owner-fixed-roof-3800-20261224",
   "predecessor": {
-    "leaseId": "5ab02d19-0382-4467-94c2-74bafa754c80",
-    "generation": 114,
-    "branch": "work/str-seats-20261222",
-    "pr": 1842,
+    "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
+    "generation": 115,
+    "branch": "work/str-limits-20261222",
+    "pr": 1843,
     "checkpoint": {
-      "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 23:27 UTC resumed monitoring after interruption. Lease and exact head and base verified live. Original full health active, all other completed checks green.",
-      "next": "Supervise run 51180819813 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23 Dec 00:27 UTC transport recovered. Same live lease verified and interrupted renewal did not write. Main unchanged, four validation jobs passed and health pending.",
+      "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
   "recoverySource": {
-    "leaseId": "5ab02d19-0382-4467-94c2-74bafa754c80",
-    "generation": 114,
-    "branch": "work/str-seats-20261222",
-    "pr": 1842,
+    "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
+    "generation": 115,
+    "branch": "work/str-limits-20261222",
+    "pr": 1843,
     "checkpoint": {
-      "evidence": "PR #1842 head d1aa07161207eb8458ba827abbef81abe2656cfa on 35e92c31. 23:27 UTC resumed monitoring after interruption. Lease and exact head and base verified live. Original full health active, all other completed checks green.",
-      "next": "Supervise run 51180819813 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23 Dec 00:27 UTC transport recovered. Same live lease verified and interrupted renewal did not write. Main unchanged, four validation jobs passed and health pending.",
+      "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
-  },
-  "pr": 1843,
-  "checkpoint": {
-    "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23 Dec 00:27 UTC transport recovered. Same live lease verified and interrupted renewal did not write. Main unchanged, four validation jobs passed and health pending.",
-    "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "releasedAt": "2026-12-23T00:38:56.783Z",
-  "releaseReason": "completed"
+  }
 }
