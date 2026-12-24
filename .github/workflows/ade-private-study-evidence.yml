@@ -9,7 +9,7 @@ on:
         required: true
         type: choice
         default: reviewed-1852
-        options: [reviewed-1852, dispatch-main]
+        options: [reviewed-1852, dispatch-main, draft-main]
 
 permissions:
   contents: read
@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
+      DRAFT_ONLY: ${{ inputs.target == 'draft-main' && 'yes' || 'no' }}
       TARGET_SHA: ${{ inputs.target == 'reviewed-1852' && '2395ac338ed50630d30b6827213d0f59b2cca7bf' || github.sha }}
     steps:
       - uses: actions/checkout@v5
@@ -43,7 +44,7 @@ jobs:
           trap 'rm -rf -- "$private" 2>/dev/null' EXIT
           trap 'exit 1' INT TERM HUP
           # No Actions command files, tokens, inherited browser, profile or cache.
-          if env -i PATH="$PATH" HOME="$private" TMPDIR="$private" TARGET="$TARGET_SHA" \
+          if env -i PATH="$PATH" HOME="$private" TMPDIR="$private" TARGET="$TARGET_SHA" DRAFT="${DRAFT_ONLY:-no}" \
             bash -euo pipefail >"$private/session.log" 2>&1 <<'PRIVATE'
           stage=30 # checkout
           trap 'exit "$stage"' ERR
@@ -57,6 +58,12 @@ jobs:
           test "$(sha256sum "$replay" | cut -d' ' -f1)" = ff5f5a068f0cbc436f02bfe86b7d9774a30c3f7dee139847a475e7cbc576c125
 
           # Use only tracked input files. All dependencies and products die with HOME.
+          if [[ "$DRAFT" == yes ]]; then
+            replay=project/ade/private-study/draft-replay.mjs
+            test "$(sha256sum "$replay" | cut -d' ' -f1)" = cd18b4e4085fc3673bd90e98e4c49407358f10eb23344b6ff5fcfbea20685852
+            core=project/ade/room-use-draft-replay.mjs
+            test "$(sha256sum "$core" | cut -d' ' -f1)" = e83f38ba1516bb5806a189593b7506537739e8737a8da09000261ca04f2607e1
+          fi
           stage=33 # tracked-inputs
           mkdir "$HOME/source"
           git checkout-index --all --prefix="$HOME/source/"
@@ -100,6 +107,11 @@ jobs:
           NATIVE
           stage=45 # products
           find "$out" -type f -exec sha256sum {} + >"$HOME/products"
+          if [[ "$DRAFT" == yes ]]; then
+            stage=67 # draft-core
+            PUPPETEER_EXECUTABLE_PATH="$chrome" node --import tsx "$core" 2>"$HOME/core-errors"
+            test ! -s "$HOME/core-errors"
+          fi
           stage=46 # replay-start
           if ! PUPPETEER_EXECUTABLE_PATH="$chrome" node "$replay" "$out/artifact" "$out/bath" >"$HOME/results" 2>"$HOME/errors"; then
             # Report the interval after the last completed milestone, never replay text.
@@ -115,6 +127,12 @@ jobs:
             if grep -q '^change-selection passed ' "$HOME/results"; then stage=64; fi
             if grep -q '^restore held after withdrawal' "$HOME/results"; then stage=65; fi
             if grep -q '^offline denied' "$HOME/results"; then stage=66; fi
+            if [[ "$DRAFT" == yes ]]; then
+              stage=68
+              if grep -Fxq 'draft portable' "$HOME/results"; then stage=69; fi
+              if grep -Fxq 'draft imports' "$HOME/results"; then stage=70; fi
+              if grep -Fxq 'draft conflict' "$HOME/results"; then stage=71; fi
+            fi
             exit "$stage"
           fi
           stage=47 # product-readback
@@ -123,12 +141,19 @@ jobs:
           test ! -s "$HOME/errors"
           stage=49 # browser-identity
           grep -Fxq "Chrome/$version" "$HOME/results"
-          stage=50 # bfcache
-          grep -Fxq 'History return held BFCache' "$HOME/results"
-          stage=51 # chooser-results
-          for scenario in withdraw-before-read withdraw-during-read change-selection; do
-            grep -Fq "$scenario passed " "$HOME/results"
-          done
+          if [[ "$DRAFT" == yes ]]; then
+            stage=72 # draft-results
+            for scenario in portable imports conflict recovery; do
+              grep -Fxq "draft $scenario" "$HOME/results"
+            done
+          else
+            stage=50 # bfcache
+            grep -Fxq 'History return held BFCache' "$HOME/results"
+            stage=51 # chooser-results
+            for scenario in withdraw-before-read withdraw-during-read change-selection; do
+              grep -Fq "$scenario passed " "$HOME/results"
+            done
+          fi
           stage=52 # lock-readback
           test "$(sha256sum package-lock.json | cut -d' ' -f1)" = "$lock"
           stage=53 # chrome-readback
@@ -178,6 +203,12 @@ jobs:
               64) failure=resident-effects ;;
               65) failure=invalid-responses ;;
               66) failure=browser-close ;;
+              67) failure=draft-core ;;
+              68) failure=draft-portable ;;
+              69) failure=draft-imports ;;
+              70) failure=draft-conflict ;;
+              71) failure=draft-recovery ;;
+              72) failure=draft-results ;;
               *) failure=unknown ;;
             esac
             echo "Private Study evidence: FAIL $failure"
@@ -190,6 +221,11 @@ jobs:
           trap - ERR
           printf 'source=%s lock_sha256=%s chrome=%s chrome_sha256=%s\n' "$TARGET_SHA" "${id[@]}"
           result=PASS
+          if [[ "${DRAFT_ONLY:-no}" == yes ]]; then
+            echo "$result: native basis, unchanged products, locked draft core, reload and portable chooser roundtrip"
+            echo "$result: stale and malformed imports, escaped duplicate, two-tab conflict, ABA, restore, undo, redo, corrupt recovery and explicit reset"
+            exit 0
+          fi
           echo "$result: native revision, unchanged products, positive lifecycle, held lock, warm and resident withdrawal, BFCache, fresh 404"
           echo "$result: chooser withdrawal before read, deferred read withdrawal, selection invalidation"
           echo "$result: denied resident effects, invalid responses, offline, Family Bath pins and reload"
