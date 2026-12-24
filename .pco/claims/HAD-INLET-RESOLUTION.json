@@ -9,8 +9,8 @@
     "label": "dot-had-pavilion-20261224"
   },
   "claimedAt": "2026-12-24T09:17:00.117Z",
-  "heartbeatAt": "2026-12-24T09:36:56.812Z",
-  "expiresAt": "2026-12-24T10:21:56.812Z",
+  "heartbeatAt": "2026-12-24T09:43:36.568Z",
+  "expiresAt": "2026-12-24T10:28:36.568Z",
   "branch": "work/had-pavilion-20261224",
   "predecessor": {
     "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
@@ -34,7 +34,7 @@
   },
   "pr": 1858,
   "checkpoint": {
-    "evidence": "Draft #1858 exact bd74f383, six verified source/result blobs, native numeric regen passed, final local replay and hosted CI pending; whole geometry false.",
-    "next": "Verify exact native and hosted results, independent review, no scope closure; retain draft pending author and canonical preflight."
+    "evidence": "Draft #1858 exact 00b1e0dd; six verified blobs; final native regen and focused test 1/1 passed (89.47s); rendered drawing inspected. Complete geometry false, 11 holds.",
+    "next": "Await exact protected run 51557844361 and canonical preflight; independent static review passed scope. Retain draft/no merge or lifecycle promotion until root directions."
   }
 }
