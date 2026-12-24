@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T09:03:35.000Z",
-  "heartbeatAt": "2026-12-24T09:56:06.000Z",
-  "expiresAt": "2026-12-24T12:56:06.000Z",
+  "heartbeatAt": "2026-12-24T10:08:00.000Z",
+  "expiresAt": "2026-12-24T13:08:00.000Z",
   "branch": "work/ade-private-draft-recovery-20261224",
   "note": "Owner-directed DRAFT private editor recovery and portability replay only. No public admission or VERIFY closure.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1855,
   "checkpoint": {
-    "evidence": "PR #1855 d8a3dac1 DRAFT. 09:56 UTC health in progress, aggregate and canonical preflight outstanding.",
+    "evidence": "PR #1855 d8a3dac1 DRAFT. 10:08 UTC supervised validation still running. Manual replay reserved for independent reviewer after merge.",
     "next": "Check exact-head validation, independent review, merge-check and private DRAFT evidence.",
     "blocker": "CI pending."
   }
