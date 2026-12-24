@@ -9,8 +9,8 @@
     "label": "dot-had-stair-bounded-closeout-20261224"
   },
   "claimedAt": "2026-12-24T09:15:34.047Z",
-  "heartbeatAt": "2026-12-24T09:15:34.047Z",
-  "expiresAt": "2026-12-24T11:15:34.047Z",
+  "heartbeatAt": "2026-12-24T09:19:12.601Z",
+  "expiresAt": "2026-12-24T11:19:12.601Z",
   "branch": "work/had-stair-bounded-closeout-20261224",
   "note": "Owner-directed bounded comparator review #1673 only; no physical or structural disposition.",
   "predecessor": {
@@ -32,5 +32,11 @@
       "evidence": "PR #1833 head 405f5eda40e1466627fe559ec06bcbc60a5533de run 50782417453. Health job 156711897514 running. Failed checks traced to predecessor runs 50779912044 and 50779912060 only, no current failures.",
       "next": "Verify all fresh jobs for this PR and exact base, then local merge-check and expected-head integration only if green."
     }
+  },
+  "pr": 1856,
+  "checkpoint": {
+    "evidence": "Draft PR #1856 head ebc20db25a92f9ba2297fa10dc5cdbd224fbf5c8; 38/38 baseline focused native tests, exact five local/generated file bytes verified remotely; no physical closure.",
+    "next": "Recheck post-change focused and control tests plus full protected exact-head CI; independent review and actual canonical fresh publication preflight required.",
+    "blocker": "Draft only; protected CI and independent publication preflight not yet proven."
   }
 }
