@@ -9,8 +9,8 @@
     "label": "ownerheight-20261224"
   },
   "claimedAt": "2026-12-24T09:13:21.882Z",
-  "heartbeatAt": "2026-12-24T09:22:00.699Z",
-  "expiresAt": "2026-12-24T11:22:00.699Z",
+  "heartbeatAt": "2026-12-24T10:46:16.879Z",
+  "expiresAt": "2026-12-24T12:46:16.879Z",
   "branch": "work/owner-fixed-roof-3800-20261224",
   "predecessor": {
     "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
@@ -34,8 +34,7 @@
   },
   "pr": 1857,
   "checkpoint": {
-    "evidence": "PR #1857 exact head 32d60077f0340edcb05c80fdcf2197e072807638 and six blob readbacks; native candidate replay passed; no active source-family mutation.",
-    "next": "Finish exact local sequential regressions, independent review, protected CI and fresh preflight; keep STR open.",
-    "blocker": "Hosted CI and final exact checks pending."
+    "evidence": "PR #1857 fixed-roof evidence retained as historical isolated comparison; successor weather-only +525 and cold-space controls locally reproducible, no physical acceptance.",
+    "next": "Coordinate current-base verification and successor integration after #1856; keep STR-FLOOR-PORTAL open; no unsupported collector, roof or anchor admission."
   }
 }
