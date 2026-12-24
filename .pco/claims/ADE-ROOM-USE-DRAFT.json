@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T14:43:54.000Z",
-  "heartbeatAt": "2026-12-24T14:44:29.000Z",
-  "expiresAt": "2026-12-24T17:44:29.000Z",
+  "heartbeatAt": "2026-12-24T14:55:03.000Z",
+  "expiresAt": "2026-12-24T17:55:03.000Z",
   "branch": "work/ade-draft-core-integration-20261224",
   "note": "Owner-directed integration of exact reviewed 4bc4e874 and independent draft-main. No DRAFT closeout or public admission.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1861,
   "checkpoint": {
-    "evidence": "PR #1861 4bc4e874. Reviewed patch unchanged, 26 local tests green, head and declaration verified.",
+    "evidence": "PR #1861 4bc4e874. Run 51607431300 publication passed. Four parallel checks in progress.",
     "next": "Verify final exact checks, review and merge-check then one nonauthor draft-main on merged main. Coordinate closure separately.",
     "blocker": "CI pending."
   }
