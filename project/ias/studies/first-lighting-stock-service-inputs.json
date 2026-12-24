@@ -1,0 +1,12 @@
+{
+  "stock": {
+    "designation": "Yorkshire Copper Tube / YCT R290 15 × 1.2 mm",
+    "catalogue": "https://www.sintefcertification.no/product/index/380",
+    "dimensionalStandard": "https://standards.iteh.ai/catalog/standards/sist/dd34cd96-9ea3-4321-b61c-3817306db354/sist-en-1057-2006a1-2010",
+    "nominalOutsideDiameterMm": 15,
+    "localOutsideDiameterToleranceMm": 0.04,
+    "nominalWallMm": 1.2,
+    "wallFractionTolerance": 0.13
+  },
+  "adverseFullThroatDiameterLossMm": 0.5
+}
