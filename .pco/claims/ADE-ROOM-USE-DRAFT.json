@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T14:34:12.000Z",
-  "heartbeatAt": "2026-12-24T14:34:12.000Z",
-  "expiresAt": "2026-12-24T16:04:12.000Z",
+  "heartbeatAt": "2026-12-24T14:36:35.000Z",
+  "expiresAt": "2026-12-24T16:06:35.000Z",
   "branch": "work/ade-core-polling-20261224",
   "note": "Directed local DRAFT core failure isolation and background Web Lock test only. Coordinate before push. No public change.",
   "predecessor": {
@@ -34,5 +34,10 @@
       "next": "Distinguish core exit from nonempty stderr using fixed safe labels. Check background lock polling. Preserve independent real Chrome and editor gates.",
       "blocker": "No hosted DRAFT acceptance. Do not rerun unchanged or close DRAFT."
     }
+  },
+  "checkpoint": {
+    "evidence": "Local 4bc4e874a21d5a36171fda80146979fa7ceca3bc on 7b7e4768. 26 tests, independent source review, Chromium 154 core silent and editor pass. Hidden late enqueue missed by RAF; timer observed. Old hosted cause unknown.",
+    "next": "Coordinate queue before push. Fresh branch and exact CI, then independent hosted draft-main on merged source.",
+    "blocker": "Local only. No public admission or DRAFT completion. Await integration order."
   }
 }
