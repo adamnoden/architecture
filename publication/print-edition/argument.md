@@ -156,7 +156,7 @@ The pair of views that follows holds the position of the observer and the furnit
 
 ## lining
 
-The window bay exposes a difficulty invisible in the view. Before lifting a hanging panel one has to take hold of it. There were twenty millimetres above the panel; the assumed grip required twenty-five, and there was no way to get hold of it from the sides or behind. More room to lift it would have made no difference.
+The window bay exposes a difficulty invisible in the view. Before lifting a hanging panel one has to take hold of it. There were twenty millimetres above the panel; the assumed grip required twenty-five, and neither the side joint nor the space behind would admit it. A longer lift would not have supplied that initial grip.
 
 That arrangement was rejected for the prototype. The preferred revision for a guarded full-scale dry trial rests on independent lower supports and is released by five accessible screws and two ordinary pulls, with no lift. Neither handling under load nor the appearance of the revised detail has yet been established. The fixed treatment already gives equivalent access to the services identified in the bay, through its own screwed cover. What the alternative must justify, therefore, is the renewal of the decorative surface itself.
 

@@ -45,7 +45,8 @@ test('Print carries the argument through eight chapters before the worked exampl
   ))
   assert.ok(pages[index('lining')].text.includes(
     'There were twenty millimetres above the panel; the assumed grip required twenty-five, ' +
-    'and there was no way to get hold of it from the sides or behind.'
+    'and neither the side joint nor the space behind would admit it. ' +
+    'A longer lift would not have supplied that initial grip.'
   ))
   assert.ok(pages[index('lining')].text.includes(
     'That arrangement was rejected for the prototype. ' +
