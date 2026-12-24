@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-24T21:55:22.000Z",
-  "heartbeatAt": "2026-12-24T21:55:22.000Z",
-  "expiresAt": "2026-12-25T00:55:22.000Z",
+  "heartbeatAt": "2026-12-24T21:57:23.000Z",
+  "expiresAt": "2026-12-25T00:57:23.000Z",
   "branch": "work/ade-draft-closeout-20261224",
   "note": "Owner-directed private DRAFT closeout only against independent 51617803808 at 49a95492. Preserve separate UI and VERIFY.",
   "predecessor": {
@@ -34,5 +34,11 @@
       "next": "Coordinate separate source-aware DRAFT closeout on immutable evidence with fresh lease, review and CI.",
       "blocker": "Public admission and VERIFY remain separate."
     }
+  },
+  "pr": 1862,
+  "checkpoint": {
+    "evidence": "PR #1862 3d545ae6. 203 local tests passed and two independent exact-head passes. Receipt 51617803808 verified. Only DRAFT closes.",
+    "next": "Verify exact checks, reviews, preflight and local merge-check before expected-head merge; verify projections and release.",
+    "blocker": "CI pending."
   }
 }
