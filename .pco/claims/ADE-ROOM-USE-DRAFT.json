@@ -1,44 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-DRAFT",
-  "generation": 8,
-  "state": "released",
-  "leaseId": "6756d244-ccb7-43f4-8311-bff7f73a4c86",
+  "generation": 9,
+  "state": "claimed",
+  "leaseId": "56795beb-8429-464e-a0e7-4764dec9c5e6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-24T09:03:35.000Z",
-  "heartbeatAt": "2026-12-24T10:38:43.000Z",
-  "expiresAt": "2026-12-24T10:38:43.000Z",
-  "branch": "work/ade-private-draft-recovery-20261224",
-  "note": "Owner-directed DRAFT private editor recovery and portability replay only. No public admission or VERIFY closure.",
+  "claimedAt": "2026-12-24T10:39:01.000Z",
+  "heartbeatAt": "2026-12-24T10:39:01.000Z",
+  "expiresAt": "2026-12-24T13:39:01.000Z",
+  "branch": "work/ade-draft-event-order-20261224",
+  "note": "Owner-directed DRAFT only. Correct missed-event fixture after #1855, verify real recovery privately. No public admission.",
   "predecessor": {
-    "leaseId": "1d60ce8f-a339-41ef-a1f4-b77385881f36",
-    "generation": 7,
-    "branch": "work/ade-draft-snapshot-20261223",
-    "pr": 1847,
+    "leaseId": "6756d244-ccb7-43f4-8311-bff7f73a4c86",
+    "generation": 8,
+    "branch": "work/ade-private-draft-recovery-20261224",
+    "pr": 1855,
     "checkpoint": {
-      "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:36:40 UTC repository health running with nine completed checks green. No main or head change observed.",
-      "next": "Supervise run 51258452404 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "Merged #1855 34954e86. Run 51565842834 draft-conflict. Chromium 154 timed out at missed-event Reset. Early listener fixture passed locally.",
+      "next": "Reclaim for fixture correction, independent replay and source-aware closeout.",
+      "blocker": "Missed storage events must be intercepted before editor startup."
     }
   },
   "recoverySource": {
-    "leaseId": "1d60ce8f-a339-41ef-a1f4-b77385881f36",
-    "generation": 7,
-    "branch": "work/ade-draft-snapshot-20261223",
-    "pr": 1847,
+    "leaseId": "6756d244-ccb7-43f4-8311-bff7f73a4c86",
+    "generation": 8,
+    "branch": "work/ade-private-draft-recovery-20261224",
+    "pr": 1855,
     "checkpoint": {
-      "evidence": "PR #1847 head 4e2f7e75a934acdfc952d4ea061fec84c28463fe on 4d849e24. 06:36:40 UTC repository health running with nine completed checks green. No main or head change observed.",
-      "next": "Supervise run 51258452404 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "Merged #1855 34954e86. Run 51565842834 draft-conflict. Chromium 154 timed out at missed-event Reset. Early listener fixture passed locally.",
+      "next": "Reclaim for fixture correction, independent replay and source-aware closeout.",
+      "blocker": "Missed storage events must be intercepted before editor startup."
     }
-  },
-  "pr": 1855,
-  "checkpoint": {
-    "evidence": "Merged #1855 34954e86. Run 51565842834 draft-conflict. Chromium 154 timed out at missed-event Reset. Early listener fixture passed locally.",
-    "next": "Reclaim for fixture correction, independent replay and source-aware closeout.",
-    "blocker": "Missed storage events must be intercepted before editor startup."
-  },
-  "releasedAt": "2026-12-24T10:38:43.000Z",
-  "releaseReason": "handoff"
+  }
 }
