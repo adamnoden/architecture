@@ -9,8 +9,8 @@
     "label": "dot-had-stair-bounded-closeout-20261224"
   },
   "claimedAt": "2026-12-24T09:15:34.047Z",
-  "heartbeatAt": "2026-12-24T09:19:12.601Z",
-  "expiresAt": "2026-12-24T11:19:12.601Z",
+  "heartbeatAt": "2026-12-24T10:45:13.434Z",
+  "expiresAt": "2026-12-24T12:45:13.434Z",
   "branch": "work/had-stair-bounded-closeout-20261224",
   "note": "Owner-directed bounded comparator review #1673 only; no physical or structural disposition.",
   "predecessor": {
@@ -35,8 +35,8 @@
   },
   "pr": 1856,
   "checkpoint": {
-    "evidence": "Draft PR #1856 head ebc20db25a92f9ba2297fa10dc5cdbd224fbf5c8; 38/38 baseline focused native tests, exact five local/generated file bytes verified remotely; no physical closure.",
-    "next": "Recheck post-change focused and control tests plus full protected exact-head CI; independent review and actual canonical fresh publication preflight required.",
-    "blocker": "Draft only; protected CI and independent publication preflight not yet proven."
+    "evidence": "Ready PR #1856 reconciled with main34954e867 to head bd9897c7ee57721b3d1d000f05cdecfaedaae4fc; native status regeneration unchanged original five scoped blobs; local/API tree c0e55631b3b1186d3039cbeed73d00996b512568 identical. Prior exact head 215/215 native tests; no physical closure.",
+    "next": "Verify current-head focused source and independent review, normal protected CI then fresh actual canonical preflight against current main. Integrate only with coordinated approval.",
+    "blocker": "Current-base full protected CI and fresh independent review/preflight pending; DRAFT remains separate and open."
   }
 }
