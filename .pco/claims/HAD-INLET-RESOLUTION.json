@@ -9,8 +9,8 @@
     "label": "dot-had-pavilion-20261224"
   },
   "claimedAt": "2026-12-24T09:17:00.117Z",
-  "heartbeatAt": "2026-12-24T12:48:15.653Z",
-  "expiresAt": "2026-12-24T13:33:15.653Z",
+  "heartbeatAt": "2026-12-24T13:13:19.489Z",
+  "expiresAt": "2026-12-24T13:58:19.489Z",
   "branch": "work/had-pavilion-20261224",
   "predecessor": {
     "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
@@ -34,7 +34,7 @@
   },
   "pr": 1858,
   "checkpoint": {
-    "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate checks success, canonical preflight stale-base only. Current main afe2e713 after #1856. Detached v1/v2 native21/21 and separate v3 native15/15 focused checks passed at exact sparse base, both durable private archives verified. 4250 transit-only; maker serviceability 6000+delta by2300 conditional lower bound, delta unresolved; strict domain guards retained. No adoption, site/product/route or publication pass. DRAFT #1860 protected run51584261547 four success, full health active. Native renewal setup exact locked deps succeeded, runtime 165-blob partial read stalled; both local read processes terminated before any mailbox request, no outstanding mutation. Explicitly authorized exact-CAS fallback only.",
-    "next": "Await root-coordinated current base after #1860 protected integration; preserve predecessor six-file and private additive v1/v2/v3. Rebind actual source, run exact native/CI/preflight before any integration. No source push, merge, adoption or closure without root direction."
+    "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate checks success, canonical preflight stale-base only. Current main afe2e713. Private v1/v2 native21/21 and v3 native15/15 focused checks passed; separate durable recovery archives preserved. 4250 transit-only, maker clearance 6000+delta by2300 conditional lower bound with unknown fitted nose, no product/site/route adoption. Prior normal native renewal stalled in 165-blob Git snapshot and both local reads stopped before mailbox/mutation. Current executor reset removed checkout, locked deps and mailbox; explicitly authorized existing exact-CAS fallback. No source/preflight/merge claim.",
+    "next": "Await root-coordinated current-base ordering after prior protected integration. Preserve exact predecessor and v1/v2/v3; complete small private provenance guard, rebind actual source and run exact native/CI/preflight before any integration. No source push, merge, adoption or closure without root direction."
   }
 }
