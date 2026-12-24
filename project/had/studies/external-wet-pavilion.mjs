@@ -170,26 +170,63 @@ export function comparePavilion(b, c) {
     actualDrainableLitres:null,actualReactions:null,operationalPermission:false,completeRouteProved:false}
 }
 
-export function drawPavilion(result,c) {
-  const r=result,p=r.pavilion
+export function drawPavilion(r,c) {
   const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;')
-  const box=(a,colour,id)=>'<rect id="'+id+'" x="'+a[0]+'" y="'+(-a[1]-a[3])+'" width="'+a[2]+'" height="'+a[3]+'" fill="none" stroke="'+colour+'" stroke-width="24"/>'
-  const label=(x,y,v)=>'<text x="'+x+'" y="'+(-y)+'" font-size="190" fill="#25352d">'+esc(v)+'</text>'
-  const [x,y,w,d]=p.body
-  const poly=(points,colour,id)=>'<polyline id="'+id+'" points="'+points.map(v=>v[0]+','+(-v[1])).join(' ')+'" fill="none" stroke="'+colour+'" stroke-width="44" stroke-dasharray="120 90"/>'
-  const hp=[13000,2500,5500,4200],stage=[12250,1200,700,2020]
-  const plan=[box(hp,'#938248','retained-heatpump'),box(stage,'#b54b34','utility-stage'),
-    box([12000,r.chase.atEastWallY[0],250,r.chase.atEastWallY[1]-r.chase.atEastWallY[0]],'#b54b34','held-low-chase'),
-    poly(r.alternateHigh.pathXY,'#315b88','bounded-high-trial'),
-    poly([[r.alternateHigh.pathXY[3][0],4575],[12090,4575]],'#b54b34','unproved-fan-down'),
-    label(12150,4850,'STOP: fan-down held'),label(13200,6250,'HP keep clear'),label(12820,3300,'LOW CHASE HELD'),label(14100,2150,'High trial Z3200'),box(r.house,'#55635c','house'),box(p.body,'#184f45','pavilion'),box(p.working,'#9a8259','working'),box(r.equipment.store.clearBay,'#184f45','store'),box(r.equipment.buffer.clearBay,'#184f45','buffer'),
-    label(8000,1000,'12 × 12 m retained main house'),label(x,y+d+250,'Wet-service pavilion '+w+' × '+d),label(x,y-700,c.pavilion.workingDepth+' working strip'),label(x+200,y+1300,'STORE'),label(x+1950,y+1300,'BUFFER')].join('')
-  const sectionX=14000,sectionY=6500
-  const section=[box([sectionX,sectionY,1400,2550],'#55635c','arch-cut'),label(sectionX,sectionY+2850,'East arch transom, local section'),box([sectionX+200,sectionY,1000,2300],'#9a8259','retained-door'),
-    ...r.transom.ports.map(v=>'<circle cx="'+(sectionX+v.centre[1]-3900)+'" cy="'+(-sectionY-v.centre[2])+'" r="55" fill="#184f45"/>'),
-    label(sectionX,sectionY-300,'1000 × 2300 exit retained'),
-    label(sectionX,sectionY-590,'5 × Ø110; 60 head/spring reserve'),label(sectionX,sectionY-880,'30 sibling reserve; actual frame held'),label(sectionX,sectionY-1170,'No upper-wall / RC penetration')].join('')
-  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-250 -12400 18800 14400" width="1200" height="920"><title>External wet pavilion: conditional plan and transom section</title><rect x="-250" y="-12400" width="18800" height="14400" fill="#fcfaf4"/>'+plan+section+label(13800,10600,'Site grade, receiving and equipment held')+'</svg>\n'
+  const title=(x,y,v)=>'<text x="'+x+'" y="'+y+'" font-size="17" font-weight="600">'+esc(v)+'</text>'
+  const text=(x,y,v)=>'<text x="'+x+'" y="'+y+'" font-size="12">'+esc(v)+'</text>'
+  const rect=(x,y,w,h,stroke,fill='none',id='')=>'<rect id="'+id+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.2"/>'
+  const line=(points,colour,style='')=>'<polyline points="'+points.map(v=>v.join(',')).join(' ')+'" stroke="'+colour+'" stroke-width="2" fill="none" '+style+'/>'
+  const scale=.036, X=x=>38+x*scale, Y=y=>515-y*scale
+  const box=(a,colour,fill,id)=>rect(X(a[0]),Y(a[1]+a[3]),a[2]*scale,a[3]*scale,colour,fill,id)
+  const blue='#315b88',red='#b54b34',green='#30675b',grey='#7a8279',ochre='#977f40'
+  const hp=[13000,2500,5500,4200], stage=[12250,1200,700,2020], dock=[12130,3400,2100,1950]
+  const port=r.alternateHigh.pathXY[3]
+  const marks=[
+    title(32,35,'External wet-service pavilion — development comparison'),
+    text(32,56,'Retained 12 × 12 m main house | millimetres | no site grade, fitted route or product approval'),
+    box(r.house,grey,'#f6f4ed','house'),box(hp,ochre,'#f2ebd8','heat-pump'),
+    box(dock,grey,'#e9eae4','retained-dock'),box(stage,red,'#f3e3dc','utility-renewal'),
+    box(r.pavilion.body,green,'#dcebe3','pavilion'),box(r.pavilion.working,green,'#f1f4ee','working-strip'),
+    line(r.alternateHigh.pathXY.map(q=>[X(q[0]),Y(q[1])]),blue,'stroke-dasharray="5 4"'),
+    line([[X(port[0]),Y(4575)],[X(12090),Y(4575)]],red,'stroke-dasharray="3 3"'),
+    box([12000,r.chase.atEastWallY[0],250,r.chase.atEastWallY[1]-r.chase.atEastWallY[0]],red,'#b54b34','held-low-chase'),
+    title(60,106,'01   Site plan reservation'),text(60,129,'House outline fixed; pavilion/working field conditional'),
+    text(60,473,'Main house'),text(60,492,'12000 × 12000'),
+    text(529,288,'HP exclusion'),text(465,332,'Dock'),text(485,458,'Utility stage'),
+    text(548,516,'3450 × 2100'),text(548,565,'1500 grade working'),
+    line([[X(12750),Y(4575)],[560,320],[654,320]],red),text(562,316,'STOP: fan-down held'),
+    line([[X(12750),Y(2250)],[479,570],[350,570]],blue),text(350,587,'High silhouette Z3200 only'),
+    text(32,609,'Lower chase shares 230 in Y with actual Utility renewal stage.'),text(32,628,'High silhouette leaves 14 to HP and 70 above stage; actual renewal, supports and wet capture held.'),
+    line([[32,655],[104,655]],grey),text(32,675,'2 m plan scale'),
+    title(735,88,'02   Pavilion plan — local clearance'),
+    text(735,110,'3450 × 2100 gross; separate grade-accessible bays'),
+  ]
+  const p=r.pavilion.body,k=.107, ox=748,oy=360
+  const qx=x=>ox+(x-p[0])*k,qy=y=>oy-(y-p[1])*k
+  const pbox=(a,stroke,fill,id)=>rect(qx(a[0]),qy(a[1]+a[3]),a[2]*k,a[3]*k,stroke,fill,id)
+  marks.push(pbox(p,green,'#edf2eb','pavilion-detail'),pbox(r.pavilion.working,green,'#f5f5ef','detail-work'),pbox(r.equipment.store.clearBay,green,'white','store-bay'),pbox(r.equipment.buffer.clearBay,green,'white','buffer-bay'))
+  const bays=[['Store',r.equipment.store,c.store],['Buffer',r.equipment.buffer,c.buffer]]
+  for(const [name,bay,eq] of bays){
+    const cx=qx(bay.doorCentre),cy=qy(bay.clearBay[1]+bay.clearBay[3]*.58),rad=eq.movingWidth*k/2
+    marks.push('<circle cx="'+cx+'" cy="'+cy+'" r="'+rad+'" fill="#dcebe3" stroke="'+green+'" stroke-dasharray="3 3"/>')
+    marks.push(text(qx(bay.clearBay[0])+10,qy(bay.clearBay[1]+bay.clearBay[3])+15,name+' '+bay.clearBay[2]+' clear'),
+      text(cx-29,cy+4,'Ø'+eq.movingWidth+' gauge'),
+      line([[cx-eq.doorWidth*k/2,oy],[cx+eq.doorWidth*k/2,oy]],blue),
+      text(cx-40,oy+20,eq.doorWidth+' door'))
+  }
+  marks.push(text(760,oy+134,'1500 independent working / first-rest reservation'),
+    title(735,552,'03   East arch transom — local section'),
+    text(735,572,'1400 raw; 1000 × 2300 retained exit'),
+    text(965,592,'5 × Ø110 sleeves'),
+    text(965,610,'60 to head / spring'),
+    text(965,628,'30 sibling reserve'),
+    text(965,646,'Actual frame / fan-out held'),
+    text(965,664,'No upper-wall penetration'))
+  const sx=755,sy=820,sk=.087
+  marks.push(rect(sx,sy-2550*sk,1400*sk,2550*sk,grey,'#f6f4ed','raw-arch-reservation'),rect(sx+200*sk,sy-2300*sk,1000*sk,2300*sk,green,'white','retained-door'))
+  for(const v of r.transom.ports) marks.push('<circle cx="'+(sx+(v.centre[1]-3900)*sk)+'" cy="'+(sy-v.centre[2]*sk)+'" r="'+(55*sk)+'" fill="'+green+'"/>')
+  marks.push(text(965,702,'Store 950 × 2250 complete gauge'),text(965,720,'Door settings consume nominal reserve.'),text(965,738,'Site, bearing and operation held.'))
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 850" width="1220" height="850" font-family="sans-serif" fill="#23362f"><title>External wet pavilion: conditional plan and transom section</title><rect width="1220" height="850" fill="#fcfaf4"/><line x1="710" y1="72" x2="710" y2="830" stroke="#ced4c9"/>'+marks.join('')+'</svg>\n'
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
