@@ -9,8 +9,8 @@
     "label": "ownerheight-20261224"
   },
   "claimedAt": "2026-12-24T09:13:21.882Z",
-  "heartbeatAt": "2026-12-24T10:46:16.879Z",
-  "expiresAt": "2026-12-24T12:46:16.879Z",
+  "heartbeatAt": "2026-12-24T12:22:07.089Z",
+  "expiresAt": "2026-12-24T14:22:07.089Z",
   "branch": "work/owner-fixed-roof-3800-20261224",
   "predecessor": {
     "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
@@ -34,7 +34,7 @@
   },
   "pr": 1857,
   "checkpoint": {
-    "evidence": "PR #1857 fixed-roof evidence retained as historical isolated comparison; successor weather-only +525 and cold-space controls locally reproducible, no physical acceptance.",
-    "next": "Coordinate current-base verification and successor integration after #1856; keep STR-FLOOR-PORTAL open; no unsupported collector, roof or anchor admission."
+    "evidence": "Historical #1857 isolated candidate kept; current-main raised-roof successor deterministic 10 tests verified and recoverable; local raised-tie source comparison rejects actual purlin clash and unbound collector/heel.",
+    "next": "Coordinate successor integration after DRAFT #1860 protected checks; retain all physical holds and open STR node."
   }
 }
