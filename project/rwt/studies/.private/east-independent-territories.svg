@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1770" viewBox="0 0 1600 1770" role="img" aria-label="East rainwater independent receiving territories">
+<metadata>{&quot;normal&quot;:{&quot;datum&quot;:&quot;Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm&quot;,&quot;archive&quot;:&quot;588cec0890e4d8f3651320a9518bf99d009ac47e&quot;,&quot;inputs&quot;:{&quot;project/rwt/studies/selected-receiving-interface.json&quot;:&quot;847eecc74b95fc189dab3f45e02f54cdb41c6d29&quot;,&quot;project/had/studies/court-intake-selection.json&quot;:&quot;d4e6c37dbac7777abeb83e85ee3232f608523bdc&quot;,&quot;project/rwt/studies/east-ground-outfall.mjs&quot;:&quot;85fc0521a066d24570806238407189edbbacb8df&quot;,&quot;project/rwt/studies/east-ground-warning.json&quot;:&quot;515c9c95d90658da8ade2518705076a2c938a987&quot;,&quot;project/rwt/studies/east-ground-downstream.json&quot;:&quot;03e32b08c433eddf1856c656cec39a347ed97b11&quot;,&quot;project/rwt/studies/east-ground-downstream.mjs&quot;:&quot;5639d3568b9463eeb44f2a4e0c4825a9a3912dd9&quot;,&quot;project/rwt/studies/east-ground-territories.json&quot;:&quot;bb0ffa12fef25fded3d19726290480a8a0837301&quot;,&quot;project/rwt/studies/east-ground-territories.mjs&quot;:&quot;ac4e1345cf15b7a1b94fbb68291d2e4f37c0510e&quot;,&quot;project/rwt/studies/east-ground-territory-access.json&quot;:&quot;fca469cfbbbc136b157adee26865ebd08ea82f4b&quot;,&quot;project/rwt/studies/east-ground-territory-access.mjs&quot;:&quot;f3810f18cfb090bd9c493ce008545a60376b5813&quot;,&quot;project/had/studies/water-replan.json&quot;:&quot;089f0dac2f2e89272dc2ea85a10c2208f2fd797d&quot;,&quot;project/rwt/studies/east-ground-warning-observation.json&quot;:&quot;096a23019f85a36a2e2e710e5e42f0532cdfdb00&quot;,&quot;project/rwt/studies/east-ground-warning-observation.mjs&quot;:&quot;2ba16eacbb27b38e9a409f51a2c3b39892a2c016&quot;,&quot;project/rwt/studies/east-ground-warning-hydraulics.mjs&quot;:&quot;9d940a3501eedd35df50fe513c6755bb6aae1848&quot;,&quot;compiler/reference-house/current-design/east-ground-warning-drawing.ts&quot;:&quot;286f7b010eb4cccc0f4cedf05a84da015fe1cb66&quot;,&quot;compiler/reference-house/current-design/east-ground-warning.ts&quot;:&quot;a5741918df3c3b15ddd77bfa345f75003030e62f&quot;,&quot;compiler/reference-house/current-design/east-ground-receiving.ts&quot;:&quot;a07298c9faba5c83ad520b37883294651a7075b7&quot;},&quot;sourceDigest&quot;:&quot;b76e022378fd28faa8b097159d5102af4f389a4280ffe0fd94c135b4a4bf31d9&quot;,&quot;caseDigest&quot;:&quot;84c2ea62cb6eb63582702c4622b5ffdeef93e43b6abcbae7c5f48410b2e9304b&quot;,&quot;applicability&quot;:&quot;occupied-source-comparison-only&quot;},&quot;lowBlocked&quot;:{&quot;datum&quot;:&quot;Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm&quot;,&quot;archive&quot;:&quot;588cec0890e4d8f3651320a9518bf99d009ac47e&quot;,&quot;inputs&quot;:{&quot;project/rwt/studies/selected-receiving-interface.json&quot;:&quot;847eecc74b95fc189dab3f45e02f54cdb41c6d29&quot;,&quot;project/had/studies/court-intake-selection.json&quot;:&quot;d4e6c37dbac7777abeb83e85ee3232f608523bdc&quot;,&quot;project/rwt/studies/east-ground-outfall.mjs&quot;:&quot;85fc0521a066d24570806238407189edbbacb8df&quot;,&quot;project/rwt/studies/east-ground-warning.json&quot;:&quot;515c9c95d90658da8ade2518705076a2c938a987&quot;,&quot;project/rwt/studies/east-ground-downstream.json&quot;:&quot;03e32b08c433eddf1856c656cec39a347ed97b11&quot;,&quot;project/rwt/studies/east-ground-downstream.mjs&quot;:&quot;5639d3568b9463eeb44f2a4e0c4825a9a3912dd9&quot;,&quot;project/rwt/studies/east-ground-territories.json&quot;:&quot;bb0ffa12fef25fded3d19726290480a8a0837301&quot;,&quot;project/rwt/studies/east-ground-territories.mjs&quot;:&quot;ac4e1345cf15b7a1b94fbb68291d2e4f37c0510e&quot;,&quot;project/rwt/studies/east-ground-territory-access.json&quot;:&quot;fca469cfbbbc136b157adee26865ebd08ea82f4b&quot;,&quot;project/rwt/studies/east-ground-territory-access.mjs&quot;:&quot;f3810f18cfb090bd9c493ce008545a60376b5813&quot;,&quot;project/had/studies/water-replan.json&quot;:&quot;089f0dac2f2e89272dc2ea85a10c2208f2fd797d&quot;,&quot;project/rwt/studies/east-ground-warning-observation.json&quot;:&quot;096a23019f85a36a2e2e710e5e42f0532cdfdb00&quot;,&quot;project/rwt/studies/east-ground-warning-observation.mjs&quot;:&quot;2ba16eacbb27b38e9a409f51a2c3b39892a2c016&quot;,&quot;project/rwt/studies/east-ground-warning-hydraulics.mjs&quot;:&quot;9d940a3501eedd35df50fe513c6755bb6aae1848&quot;,&quot;compiler/reference-house/current-design/east-ground-warning-drawing.ts&quot;:&quot;286f7b010eb4cccc0f4cedf05a84da015fe1cb66&quot;,&quot;compiler/reference-house/current-design/east-ground-warning.ts&quot;:&quot;a5741918df3c3b15ddd77bfa345f75003030e62f&quot;,&quot;compiler/reference-house/current-design/east-ground-receiving.ts&quot;:&quot;a07298c9faba5c83ad520b37883294651a7075b7&quot;},&quot;sourceDigest&quot;:&quot;b76e022378fd28faa8b097159d5102af4f389a4280ffe0fd94c135b4a4bf31d9&quot;,&quot;caseDigest&quot;:&quot;661dfdf7531fbf7dffe861f19851cf8255e83e8f882614972b83ba777f67dea0&quot;,&quot;applicability&quot;:&quot;occupied-source-comparison-only&quot;},&quot;shared&quot;:{&quot;datum&quot;:&quot;Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm&quot;,&quot;archive&quot;:&quot;588cec0890e4d8f3651320a9518bf99d009ac47e&quot;,&quot;inputs&quot;:{&quot;project/rwt/studies/selected-receiving-interface.json&quot;:&quot;847eecc74b95fc189dab3f45e02f54cdb41c6d29&quot;,&quot;project/had/studies/court-intake-selection.json&quot;:&quot;d4e6c37dbac7777abeb83e85ee3232f608523bdc&quot;,&quot;project/rwt/studies/east-ground-outfall.mjs&quot;:&quot;85fc0521a066d24570806238407189edbbacb8df&quot;,&quot;project/rwt/studies/east-ground-warning.json&quot;:&quot;515c9c95d90658da8ade2518705076a2c938a987&quot;,&quot;project/rwt/studies/east-ground-downstream.json&quot;:&quot;03e32b08c433eddf1856c656cec39a347ed97b11&quot;,&quot;project/rwt/studies/east-ground-downstream.mjs&quot;:&quot;5639d3568b9463eeb44f2a4e0c4825a9a3912dd9&quot;,&quot;project/rwt/studies/east-ground-territories.json&quot;:&quot;bb0ffa12fef25fded3d19726290480a8a0837301&quot;,&quot;project/rwt/studies/east-ground-territories.mjs&quot;:&quot;ac4e1345cf15b7a1b94fbb68291d2e4f37c0510e&quot;,&quot;project/rwt/studies/east-ground-territory-access.json&quot;:&quot;fca469cfbbbc136b157adee26865ebd08ea82f4b&quot;,&quot;project/rwt/studies/east-ground-territory-access.mjs&quot;:&quot;f3810f18cfb090bd9c493ce008545a60376b5813&quot;,&quot;project/had/studies/water-replan.json&quot;:&quot;089f0dac2f2e89272dc2ea85a10c2208f2fd797d&quot;,&quot;project/rwt/studies/east-ground-warning-observation.json&quot;:&quot;096a23019f85a36a2e2e710e5e42f0532cdfdb00&quot;,&quot;project/rwt/studies/east-ground-warning-observation.mjs&quot;:&quot;2ba16eacbb27b38e9a409f51a2c3b39892a2c016&quot;,&quot;project/rwt/studies/east-ground-warning-hydraulics.mjs&quot;:&quot;9d940a3501eedd35df50fe513c6755bb6aae1848&quot;,&quot;compiler/reference-house/current-design/east-ground-warning-drawing.ts&quot;:&quot;286f7b010eb4cccc0f4cedf05a84da015fe1cb66&quot;,&quot;compiler/reference-house/current-design/east-ground-warning.ts&quot;:&quot;a5741918df3c3b15ddd77bfa345f75003030e62f&quot;,&quot;compiler/reference-house/current-design/east-ground-receiving.ts&quot;:&quot;a07298c9faba5c83ad520b37883294651a7075b7&quot;},&quot;sourceDigest&quot;:&quot;b76e022378fd28faa8b097159d5102af4f389a4280ffe0fd94c135b4a4bf31d9&quot;,&quot;caseDigest&quot;:&quot;542d47305cd522bfe4912bf23778db238f2c283228d789c32c16af40c3096a42&quot;,&quot;applicability&quot;:&quot;occupied-source-comparison-only&quot;},&quot;authority&quot;:&quot;bounded comparison only&quot;}</metadata>
+<defs><marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#245e7e"/></marker><marker id="amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ab5b21"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#252b24}.title{font-family:Georgia,serif;font-size:34px}.subtitle{font-size:15px;fill:#525952}.head{font-size:21px;font-weight:bold}.label{font-size:15px;font-weight:bold}.note{font-size:14px}.small{font-size:12px;fill:#4d554d}.measure{font-size:12px;font-weight:bold;fill:#4d554d}.blueText{font-size:14px;font-weight:bold;fill:#245e7e}.amberText{font-size:14px;font-weight:bold;fill:#ab5b21}.redText{font-size:14px;font-weight:bold;fill:#9b3333}.ink{stroke:#343b34;stroke-width:1.8;fill:none}.dim{stroke:#626c62;stroke-width:1;fill:none}.grid{stroke:#dce1d8;stroke-width:1;fill:none;stroke-dasharray:3 5}.boundary{stroke:#706f68;stroke-width:1.2;fill:none;stroke-dasharray:7 5}.high{fill:#f4e4d1;stroke:#ab5b21;stroke-width:1.7}.low{fill:#deedf3;stroke:#245e7e;stroke-width:1.7}.wall{fill:#606860;stroke:#343b34;stroke-width:1}.deck{fill:#e4e8de;fill-opacity:.64;stroke:#5e685f;stroke-width:1.5;stroke-dasharray:5 3}.walk{fill:#d6dfd2;stroke:#5d6b5d;stroke-width:1.2}.hatch{fill:#faf7ee;stroke:#343b34;stroke-width:2;stroke-dasharray:4 2}.rest{fill:#f3e2ac;stroke:#7f6a2a;stroke-width:1.4}.highflow{fill:none;stroke:#ab5b21;stroke-width:3.2;marker-end:url(#amber)}.lowflow{fill:none;stroke:#245e7e;stroke-width:3.2;marker-end:url(#blue)}.highstage{fill:none;stroke:#ab5b21;stroke-width:2.1;stroke-dasharray:6 3}.lowstage{fill:none;stroke:#245e7e;stroke-width:2.1;stroke-dasharray:6 3}.failure{fill:none;stroke:#9b3333;stroke-width:2.5;stroke-dasharray:6 4}.level{fill:none;stroke:#3e7150;stroke-width:2.2}.rule{stroke:#7d8478;stroke-width:1}.faint{stroke:#999e94;fill:none;stroke-width:1;stroke-dasharray:5 3}</style>
+<rect width="1600" height="1770" fill="#fffdf7"/>
+<text x="42" y="50" class="title">East rainwater · two receiving territories</text>
+<text x="43" y="80" class="subtitle">OVID’S HOUSE  /  RWT-FAILURE-REPLAY  /  BOUNDED LOCAL COMPARISON — SITE AND INSTALLATION HELD</text>
+<line x1="42" y1="100" x2="1558" y2="100" class="rule"/>
+<text x="45" y="130" class="head">01   Plan · normal and called emergency</text>
+<line x1="252.5" y1="694.5" x2="252.5" y2="157" class="grid"/>
+<text x="252.5" y="147" class="small">X16000</text>
+<line x1="427.5" y1="694.5" x2="427.5" y2="157" class="grid"/>
+<text x="427.5" y="147" class="small">X17400</text>
+<line x1="615" y1="694.5" x2="615" y2="157" class="grid"/>
+<text x="615" y="147" class="small">X18900</text>
+<line x1="765" y1="694.5" x2="765" y2="157" class="grid"/>
+<text x="765" y="147" class="small">X20100</text>
+<line x1="915" y1="694.5" x2="915" y2="157" class="grid"/>
+<text x="915" y="147" class="small">X21300</text>
+<line x1="65" y1="619.5" x2="990" y2="619.5" class="grid"/>
+<text x="65" y="608.25" class="small">Y6000</text>
+<line x1="65" y1="494.5" x2="990" y2="494.5" class="grid"/>
+<text x="65" y="483.25" class="small">Y7000</text>
+<line x1="65" y1="369.5" x2="990" y2="369.5" class="grid"/>
+<text x="65" y="358.25" class="small">Y8000</text>
+<line x1="65" y1="244.5" x2="990" y2="244.5" class="grid"/>
+<text x="65" y="233.25" class="small">Y9000</text>
+<rect x="65" y="466.375" width="187.5" height="137.5" class="boundary"/>
+<rect x="65" y="528.875" width="362.5" height="75" class="high"/>
+<rect x="427.5" y="528.875" width="187.5" height="75" class="high"/>
+<rect x="615" y="513.25" width="150" height="106.25" class="high"/>
+<rect x="65" y="410.125" width="700" height="50" class="low"/>
+<rect x="352.5" y="410.125" width="75" height="50" class="hatch"/>
+<rect x="427.5" y="410.125" width="75" height="50" class="hatch"/>
+<polygon points="765,616.375 915,666.375 915,553.875 765,516.375" class="wall"/>
+<polygon points="765,603.875 915,653.875 915,566.375 765,528.875" class="high"/>
+<polygon points="765,616.375 915,666.375 915,653.875 765,603.875" class="wall"/>
+<polygon points="765,528.875 915,566.375 915,553.875 765,516.375" class="wall"/>
+<polygon points="765,472.625 915,472.625 915,397.625 765,397.625" class="wall"/>
+<polygon points="765,460.125 915,460.125 915,410.125 765,410.125" class="low"/>
+<polygon points="765,472.625 915,472.625 915,460.125 765,460.125" class="wall"/>
+<polygon points="765,410.125 915,410.125 915,397.625 765,397.625" class="wall"/>
+<rect x="427.5" y="213.25" width="300" height="112.5" class="walk"/>
+<rect x="702.5" y="213.25" width="287.5" height="475" class="deck"/>
+<rect x="727.5" y="213.25" width="150" height="112.5" class="walk"/>
+<rect x="877.5" y="213.25" width="112.5" height="475" class="walk"/>
+<rect x="715" y="521.375" width="81.25" height="90" class="hatch"/>
+<rect x="815" y="607" width="43.75" height="81.25" class="rest"/>
+<rect x="717.5" y="523.875" width="3.125" height="85" class="faint"/>
+<circle cx="836.875" cy="566.375" r="11" fill="#fffdf7" stroke="#343b34"/>
+<rect x="715" y="402.625" width="81.25" height="65" class="hatch"/>
+<rect x="815" y="328.875" width="43.75" height="56.25" class="rest"/>
+<rect x="717.5" y="405.125" width="3.125" height="60" class="faint"/>
+<circle cx="836.875" cy="435.125" r="11" fill="#fffdf7" stroke="#343b34"/>
+<polyline points="115,566.375 427.5,566.375 615,566.375 765,566.375 915,610.125" class="highflow"/>
+<polyline points="115,435.125 252.5,435.125 915,435.125" class="lowflow"/>
+<line x1="750" y1="528.875" x2="750" y2="460.125" class="dim"/>
+<line x1="746" y1="532.875" x2="754" y2="524.875" class="dim"/>
+<line x1="746" y1="464.125" x2="754" y2="456.125" class="dim"/>
+<text x="640" y="494.5" class="measure">550 clear</text>
+<line x1="765" y1="694.5" x2="915" y2="694.5" class="dim"/>
+<line x1="761" y1="698.5" x2="769" y2="690.5" class="dim"/>
+<line x1="911" y1="698.5" x2="919" y2="690.5" class="dim"/>
+<text x="765" y="686.5" class="measure">1200 local apron</text>
+<text x="90" y="519.5" class="amberText">EMERGENCY CALLED</text>
+<text x="90" y="395.125" class="blueText">ORDINARY FULL DUTY</text>
+<text x="121.25" y="480.75" class="small">Native high 1100 clear · restricted trial 600</text>
+<text x="340" y="388.25" class="small">low free break + inspection</text>
+<text x="427.5" y="189.5" class="small">dry descent</text>
+<text x="702.5" y="188.25" class="small">raised deck</text>
+<text x="890" y="183.25" class="small">bypass</text>
+<text x="752.5" y="662" class="small">high diverges south</text>
+<line x1="915" y1="694.5" x2="915" y2="213.25" class="boundary"/>
+<text x="1015" y="176" class="label">Two separate open liners</text>
+<text x="1015" y="201" class="amberText">X20100  high Y6125–6725</text>
+<text x="1015" y="224" class="blueText">X20100  low Y7275–7675</text>
+<text x="1015" y="252" class="note">100 mm walls, distinct closed bases.</text>
+<text x="1015" y="275" class="note">Dry gap 350 minimum; 650 at local end.</text>
+<text x="1015" y="298" class="note">High end Y5725–6425; low Y7275–7675.</text>
+<text x="1015" y="326" class="label">Beyond X21300: no site outfall asserted.</text>
+<text x="1015" y="350" class="note">Survey independently the full receiving extent, actual</text>
+<text x="1015" y="370" class="note">terminals, surcharge domains and all flood connections.</text>
+<text x="1015" y="400" class="label">Deck: dry standing, hatches, cover parks, rests.</text>
+<text x="1015" y="423" class="note">Independent covered pavilion route is not a carrier.</text>
+<text x="1015" y="453" class="redText">Shared receiver remains rejected</text>
+<text x="1015" y="476" class="redText">Shared tail Z−1739; high mouth reserve −21 mm.</text>
+<text x="1015" y="500" class="note">A common trench or higher divider cannot fix this.</text>
+<text x="1015" y="535" class="label">Normal → low lane.  Blocked low → high lane.</text>
+<text x="1015" y="558" class="note">High standby blockage can be latent; inspect both.</text>
+<text x="1015" y="581" class="note">No credited discharge with both routes blocked.</text>
+<line x1="42" y1="704" x2="1558" y2="704" class="rule"/>
+<text x="45" y="733" class="head">02   Longitudinal wet sections · strict stages</text>
+<text x="1055" y="732" class="small">Levels in mm relative to ground FFL. Vertical scale exaggerated.</text>
+<line x1="54" y1="833.919" x2="764" y2="833.919" class="grid"/>
+<text x="58" y="829.919" class="small">Z−1600</text>
+<line x1="54" y1="921.757" x2="764" y2="921.757" class="grid"/>
+<text x="58" y="917.757" class="small">Z−1800</text>
+<line x1="54" y1="1009.595" x2="764" y2="1009.595" class="grid"/>
+<text x="58" y="1005.595" class="small">Z−2000</text>
+<line x1="54" y1="1097.432" x2="764" y2="1097.432" class="grid"/>
+<text x="58" y="1093.432" class="small">Z−2200</text>
+<line x1="54" y1="790" x2="54" y2="1115" class="grid"/>
+<text x="57" y="782" class="small">X17400</text>
+<line x1="327.077" y1="790" x2="327.077" y2="1115" class="grid"/>
+<text x="330.077" y="782" class="small">X18900</text>
+<line x1="545.538" y1="790" x2="545.538" y2="1115" class="grid"/>
+<text x="548.538" y="782" class="small">X20100</text>
+<line x1="764" y1="790" x2="764" y2="1115" class="grid"/>
+<text x="767" y="782" class="small">X21300</text>
+<polyline points="54,888.818 327.077,896.137 545.538,901.993 545.538,963.48 764,976.655" class="ink"/>
+<polyline points="545.538,875.642 764,888.818" class="boundary"/>
+<polygon points="545.538,963.48 764,976.655 764,1020.574 545.538,1007.399" class="wall"/>
+<circle cx="54" cy="888.8175675675676" r="2.5" fill="#343b34"/>
+<circle cx="327.0769230769231" cy="896.1373873873874" r="2.5" fill="#343b34"/>
+<circle cx="545.5384615384615" cy="901.9932432432432" r="2.5" fill="#343b34"/>
+<circle cx="545.5384615384615" cy="963.4797297297298" r="2.5" fill="#343b34"/>
+<circle cx="764" cy="976.6554054054054" r="2.5" fill="#343b34"/>
+<line x1="418.103" y1="861.588" x2="545.538" y2="861.588" class="highstage"/>
+<line x1="454.513" y1="904.189" x2="545.538" y2="904.189" class="failure"/>
+<line x1="654.769" y1="943.716" x2="764" y2="943.716" class="highstage"/>
+<line x1="682.077" y1="978.851" x2="764" y2="978.851" class="failure"/>
+<line x1="713.026" y1="987.635" x2="764" y2="987.635" class="highstage"/>
+<text x="54" y="765" class="amberText">HIGH  ·  emergency</text>
+<text x="299" y="765" class="small">1:90 floor / called stage Z−1663</text>
+<text x="66" y="1109" class="label">Mouth free tail &lt; Z−1760    |    Local end free tail &lt; Z−1930</text>
+<text x="66" y="1133" class="small">Local stage Z−1850; declared final tail Z−1950; downstream survey held.</text>
+<text x="66" y="1152" class="small">Local invert Z−1895 → −1925; separate wall crests shown dashed.</text>
+<line x1="835" y1="833.919" x2="1545" y2="833.919" class="grid"/>
+<text x="839" y="829.919" class="small">Z−1600</text>
+<line x1="835" y1="921.757" x2="1545" y2="921.757" class="grid"/>
+<text x="839" y="917.757" class="small">Z−1800</text>
+<line x1="835" y1="1009.595" x2="1545" y2="1009.595" class="grid"/>
+<text x="839" y="1005.595" class="small">Z−2000</text>
+<line x1="835" y1="1097.432" x2="1545" y2="1097.432" class="grid"/>
+<text x="839" y="1093.432" class="small">Z−2200</text>
+<line x1="835" y1="790" x2="835" y2="1115" class="grid"/>
+<text x="838" y="782" class="small">X16000</text>
+<line x1="1022.547" y1="790" x2="1022.547" y2="1115" class="grid"/>
+<text x="1025.547" y="782" class="small">X17400</text>
+<line x1="1384.245" y1="790" x2="1384.245" y2="1115" class="grid"/>
+<text x="1387.245" y="782" class="small">X20100</text>
+<line x1="1545" y1="790" x2="1545" y2="1115" class="grid"/>
+<text x="1548" y="782" class="small">X21300</text>
+<polyline points="835,888.818 1022.547,901.115 1022.547,962.601 1384.245,975.777 1384.245,1037.264 1545,1050.439" class="ink"/>
+<polyline points="1384.245,949.426 1545,962.601" class="boundary"/>
+<polygon points="1384.245,1037.264 1545,1050.439 1545,1094.358 1384.245,1081.182" class="wall"/>
+<circle cx="835" cy="888.8175675675676" r="2.5" fill="#343b34"/>
+<circle cx="1022.5471698113207" cy="901.1148648648649" r="2.5" fill="#343b34"/>
+<circle cx="1022.5471698113207" cy="962.6013513513514" r="2.5" fill="#343b34"/>
+<circle cx="1384.245283018868" cy="975.7770270270271" r="2.5" fill="#343b34"/>
+<circle cx="1384.245283018868" cy="1037.2635135135135" r="2.5" fill="#343b34"/>
+<circle cx="1545" cy="1050.4391891891892" r="2.5" fill="#343b34"/>
+<line x1="944.849" y1="859.392" x2="1022.547" y2="859.392" class="lowstage"/>
+<line x1="1310.566" y1="933.834" x2="1384.245" y2="933.834" class="lowstage"/>
+<line x1="1317.264" y1="977.973" x2="1384.245" y2="977.973" class="failure"/>
+<line x1="1464.623" y1="1010.912" x2="1545" y2="1010.912" class="lowstage"/>
+<line x1="1484.717" y1="1052.635" x2="1545" y2="1052.635" class="failure"/>
+<line x1="1507.491" y1="1062.297" x2="1545" y2="1062.297" class="lowstage"/>
+<text x="835" y="765" class="blueText">LOW  ·  ordinary</text>
+<text x="1080" y="765" class="small">free break Z−1753 / −1893</text>
+<text x="847" y="1109" class="label">Mouth free tail &lt; Z−1928    |    Local end free tail &lt; Z−2098</text>
+<text x="847" y="1133" class="small">Local stage Z−2003; declared final tail Z−2120; downstream survey held.</text>
+<text x="847" y="1152" class="small">Local invert Z−2063 → −2093; separate wall crests shown dashed.</text>
+<line x1="42" y1="1175" x2="1558" y2="1175" class="rule"/>
+<text x="45" y="1203" class="head">03   Dry approach section · access separate from wet receiving</text>
+<polyline points="65,1230 65,1241.7 127.4,1241.7 127.4,1253.4 189.8,1253.4 189.8,1265.1 252.2,1265.1 252.2,1276.8 314.6,1276.8 314.6,1288.5 377,1288.5 377,1300.2 439.4,1300.2 439.4,1311.9 501.8,1311.9 501.8,1323.6 564.2,1323.6 564.2,1335.3" class="level"/>
+<line x1="522.6" y1="1335.3" x2="1001" y2="1335.3" class="level"/>
+<line x1="522.6" y1="1343.1" x2="1001" y2="1343.1" class="ink"/>
+<line x1="65" y1="1354.8" x2="1001" y2="1354.8" class="failure"/>
+<text x="80" y="1369.8" class="redText">Declared flood Z−1600</text>
+<line x1="522.6" y1="1347" x2="1001" y2="1347" class="boundary"/>
+<line x1="730.6" y1="1335.3" x2="730.6" y2="1347" class="dim"/>
+<line x1="726.6" y1="1339.3" x2="734.6" y2="1331.3" class="dim"/>
+<line x1="726.6" y1="1351" x2="734.6" y2="1343" class="dim"/>
+<text x="740.6" y="1327.3" class="measure">+150</text>
+<text x="65" y="1220" class="small">Z0 · approach</text>
+<text x="522.6" y="1325.3" class="label">Z−1350 standing</text>
+<text x="1100" y="1236" class="label">Dry section is conditional</text>
+<text x="1100" y="1260" class="note">Flood allowance 100 mm → dry reserve 150 mm.</text>
+<text x="1100" y="1284" class="note">Underside clearance to liner crest 245 mm.</text>
+<text x="1100" y="1308" class="note">No onward dry grade or bearing is assumed.</text>
+<text x="1100" y="1332" class="note">Wet/fault witness mark Z−1715 … −1695</text>
+<text x="1100" y="1356" class="note">First harmful connected opening remains unbound.</text>
+<line x1="751.4" y1="1370.4" x2="1001" y2="1370.4" class="failure"/>
+<text x="731.4" y="1386.4" class="redText">Prior trial Z−1800</text>
+<text x="1100" y="1380" class="redText">Prior trial: Z−1761 connected tail → 39 mm wet.</text>
+<line x1="42" y1="1410" x2="1558" y2="1410" class="rule"/>
+<text x="45" y="1439" class="head">04   Passive warning · finite eye-to-water section</text>
+<line x1="56.625" y1="1469.9" x2="924.275" y2="1678.79" class="highstage"/>
+<line x1="56.625" y1="1469.9" x2="924.275" y2="1673.397" class="highstage"/>
+<line x1="56.625" y1="1463.3" x2="924.275" y2="1678.79" class="highstage"/>
+<line x1="56.625" y1="1463.3" x2="924.275" y2="1673.397" class="highstage"/>
+<line x1="73.375" y1="1469.9" x2="924.275" y2="1678.79" class="highstage"/>
+<line x1="73.375" y1="1469.9" x2="924.275" y2="1673.397" class="highstage"/>
+<line x1="73.375" y1="1463.3" x2="924.275" y2="1678.79" class="highstage"/>
+<line x1="73.375" y1="1463.3" x2="924.275" y2="1673.397" class="highstage"/>
+<line x1="220.775" y1="1565.6" x2="220.775" y2="1511.48" class="ink"/>
+<line x1="220.775" y1="1497.62" x2="220.775" y2="1485.74" class="ink"/>
+<rect x="217.425" y="1497.62" width="6.7" height="13.86" class="hatch"/>
+<line x1="723.275" y1="1670.54" x2="885.75" y2="1670.54" class="ink"/>
+<line x1="924.275" y1="1670.54" x2="1125.275" y2="1670.54" class="ink"/>
+<line x1="924.275" y1="1678.79" x2="924.275" y2="1673.397" class="level"/>
+<text x="65" y="1456.6" class="small">eye box</text>
+<text x="230.775" y="1485.62" class="label">guard aperture Z820…1030</text>
+<text x="715.75" y="1662.54" class="small">finite cover sight opening</text>
+<text x="819.275" y="1693.397" class="label">wet/dry witness</text>
+<text x="1090" y="1486" class="label">Adverse sightline reserve</text>
+<text x="1090" y="1510" class="note">Guard 5.4 mm; cover 3.6 mm.</text>
+<text x="1090" y="1534" class="note">Geometry declared-geometric-fan-clear.</text>
+<text x="1090" y="1558" class="note">Witness mark Z−1715…−1695.</text>
+<text x="1090" y="1586" class="label">Normal wetting and first connected harm</text>
+<text x="1090" y="1609" class="note">are still unqualified. A latent dry blockage</text>
+<text x="1090" y="1630" class="note">will not necessarily change the mark.</text>
+<line x1="42" y1="1720" x2="1558" y2="1720" class="rule"/>
+<text x="43" y="1745" class="small">Source b76e022378fd28fa   •   normal 84c2ea62cb6e   •   low blocked 661dfdf7531f   •   shared 542d47305cd5</text>
+</svg>

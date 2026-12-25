@@ -42,6 +42,8 @@ The 50 mm drop sensitivity at each mouth leaves **no chamber-stage window** at a
 | High, diverging | −1895→−1925 | (−1861.678, −1832.528) | −1850; +15.351/+11.678 mm | <−1930; trial −1950 (+20) |
 | Low, straight | −2063→−2093 | (−2014.214, −1990.582) | −2003; +11.588/+11.214 mm | <−2098; trial −2120 (+22) |
 
+The high apron calculation uses the projected 1200 mm X reach. A supplementary longest three-dimensional side-path screen (1265.267 mm) gives +14.859 mm inlet and +11.678 mm outlet reserve at the same declared stage, using the same method and adverse perpendicular width 284.605 mm. Neither comparison is an installed rating.
+
 The high wall crest falls −1695→−1725, low falls −1863→−1893. At each local end, an independently verified receiving territory must sustain the required discharge and flood levels. A ditch that merely stores finite positive inflow indefinitely is not a terminal. Local floor/crest arithmetic does not establish physical impact capture, splash, liner/support strength, joint sealing, erosion, groundwater or uncontrolled route reconnection.
 
 ## Survey envelope, not a fictional plot
@@ -84,7 +86,7 @@ Declared connected flood Z−1600 with 100 mm allowance leaves +150 mm to Z−13
 
 Ordinary operation assigns the event to the low lane; full low obstruction calls the separate high branch, subject to every independent high screen. Partial blockage credits only the adverse clear width, not a presumed flow split. A full high obstruction leaves no emergency availability, even if ordinary operation appears quiet. A shared obstruction or shared flood loses both boundaries; a sustained positive input with both discharges zero has no finite steady storage stage without another independently qualified exit. Do not order first overtopping from unrelated rims or infer fill time without stage–storage and the connected spill graph.
 
-The saved stage opts into the new comparison; the existing native schedule and historical replay remain intact. Fresh source identities include the geometry/methods, current occupied observation and hydraulics; a changed source cannot reuse an old saved receipt. New meaningful negatives include mouth/final tailwater equality, local liner wall end/bottom bypass, common connection or flood saddle, insufficient inlet drop, opaque/cropped sight panel, normal witness wetting, flooded/obstructed dry route and survey first-harm equality. The compiler emits a bounded comparison, not whole-route admission. The packet's physical gate remains held.
+The saved stage opts into the new comparison; the existing native schedule and historical replay remain intact. The retained warning plan/section scenes describe the upstream historical comparison, not the new liner or staff-deck geometry. The new source-bound plate consumes the separate calculated `territoryComparison` and `territoryAccess` results. Fresh source identities include the geometry/methods, current occupied observation and hydraulics; a changed source cannot reuse an old saved receipt. New meaningful negatives include mouth/final tailwater equality, local liner wall end/bottom bypass, common connection or flood saddle, insufficient inlet drop, opaque/cropped sight panel, normal witness wetting, flooded/obstructed dry route and survey first-harm equality. The compiler emits a bounded comparison, not whole-route admission. The packet's physical gate remains held.
 
 ```sh
 node --import tsx project/rwt/studies/east-ground-territories-replay.ts low-blocked > /tmp/east-territory.json
@@ -94,6 +96,7 @@ for case in none low-blocked high-blocked shared-obstruction; do
 done
 node --import tsx --test compiler/reference-house/current-design-east-ground-territories.test.ts
 node --test project/rwt/studies/east-ground-territory-access.test.mjs
+node --import tsx project/rwt/studies/.private/east-independent-territories-plate.ts --check
 npm run test:rwt
 ```
 
