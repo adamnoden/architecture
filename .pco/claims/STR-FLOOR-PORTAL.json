@@ -9,10 +9,10 @@
     "label": "court-east-loaded-zerg-20261225"
   },
   "claimedAt": "2026-12-25T15:49:56.035Z",
-  "heartbeatAt": "2026-12-25T15:49:56.035Z",
-  "expiresAt": "2026-12-25T16:34:56.035Z",
+  "heartbeatAt": "2026-12-25T16:10:07.360Z",
+  "expiresAt": "2026-12-25T16:55:07.360Z",
   "branch": "work/str-court-east-loaded-20261225",
-  "note": "Owner-directed G122 exact 78fea21d; real signed load/displacement, collector, lower shear/tension, HAD/MAT/RWT. Isolated review only.",
+  "note": "G122 active: exact native loaded budget, joined pin/collector signed replay, finite coform and interface checks, independent adversarial corrections. Preparing A1 and reproducible review-only checkpoint; no protected dispatch or physical approval.",
   "predecessor": {
     "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
     "generation": 121,
