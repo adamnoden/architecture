@@ -1,0 +1,148 @@
+{
+  "schema": "had-external-wet-pavilion/1",
+  "units": "mm",
+  "house": {
+    "id": "RH-LAYOUT-REVISION-02",
+    "width": 12000,
+    "depth": 12000
+  },
+  "pavilion": {
+    "rect": [
+      14500,
+      0,
+      3450,
+      2100
+    ],
+    "wallReservation": 200,
+    "divider": 100,
+    "storeBayWidth": 1650,
+    "clearHeight": 2500,
+    "workingDepth": 1500,
+    "siteGradeZ": null
+  },
+  "store": {
+    "movingWidth": 950,
+    "movingHeight": 2250,
+    "bodyWidth": 600,
+    "settingEach": 25,
+    "doorWidth": 1000,
+    "doorHeight": 2300
+  },
+  "buffer": {
+    "movingWidth": 600,
+    "movingHeight": 2250,
+    "bodyWidth": 600,
+    "settingEach": 25,
+    "doorWidth": 700,
+    "doorHeight": 2300
+  },
+  "transom": {
+    "centresY": [
+      4280,
+      4440,
+      4600,
+      4760,
+      4920
+    ],
+    "centreLocalZ": 2425,
+    "sleeveDiameter": 110,
+    "settingEach": 10,
+    "services": [
+      "plant-cold",
+      "dhw-hot",
+      "dhw-return",
+      "heating-flow",
+      "heating-return"
+    ]
+  },
+  "indoorStation": {
+    "rect": [
+      9680,
+      3925,
+      300,
+      650
+    ],
+    "bodyCentre": [
+      10450,
+      4250
+    ],
+    "bodyRadius": 300,
+    "shoulderZ": 1450,
+    "reach": 650,
+    "gripX": 10080,
+    "gripsYZ": [
+      [
+        4100,
+        1100
+      ],
+      [
+        4400,
+        1100
+      ],
+      [
+        4100,
+        1450
+      ],
+      [
+        4400,
+        1450
+      ],
+      [
+        4100,
+        1800
+      ]
+    ]
+  },
+  "outsideChase": {
+    "atEastWallY": [
+      2990,
+      3320
+    ],
+    "localZ": [
+      null,
+      2425
+    ],
+    "completeWallProjection": null
+  },
+  "siteEvidence": {
+    "grade": null,
+    "approach": null,
+    "frost": null,
+    "roofReceiving": null,
+    "pressureCurve": null,
+    "storedInventory": null,
+    "floorReactions": null,
+    "actualParts": null,
+    "toolSweeps": null,
+    "thermalSupport": null,
+    "doorSweep": null,
+    "releaseSequence": null
+  },
+  "alternateHigh": {
+    "pathXY": [
+      [
+        14500,
+        2250
+      ],
+      [
+        12750,
+        2250
+      ],
+      [
+        12750,
+        4575
+      ],
+      [
+        12330,
+        4575
+      ]
+    ],
+    "centreLocalZ": 3200,
+    "bandWidth": 320,
+    "bandHeight": 260,
+    "settingEach": 10,
+    "actualExternalBand": null,
+    "supportAndDrain": null,
+    "transomFanOut": null
+  }
+}

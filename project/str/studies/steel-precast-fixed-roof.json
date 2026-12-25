@@ -5,8 +5,8 @@
   "structuralAcceptance": false,
   "scope": "Vertical screens only. Fixed openings require guarding and alignment review. Zero reserve gives no tolerance. No roof lift or loft.",
   "sources": {
-    "baseline": "68e1cfc81a0cec5a4b017b58ba2983e709c5f203ca3cbe06cdcdf79f2a8753e0",
-    "pairedEndPlate": "a7edddd924152e08e5508a04d258bdee093f35d94817249fea557de58569040b",
+    "baseline": "3d7ca4841ef352883abac12b29de64991e69b173b6bfecbc1be483c31092e825",
+    "pairedEndPlate": "bde0715cee8318a305b7c0c23b20e7802b6ee81dbbf0606c2a6d37d9f4e208eb",
     "retainedGeometry": "91c5ad287f1c62265acb500b0e6b91e40a6bde15b9ffd0a23b184cdc70a62f4f",
     "openings": "937027b73503fe5f726218a27929a070bb85f3e6c46a36722dd1c742c3309ff8"
   },
@@ -32,7 +32,7 @@
   "rows": [
     {
       "id": "two-clear",
-      "caseDigest": "da485411cb7ce88bd29b4835d2eb548b183de1afb7f49e74caccc24f7e4d30c5",
+      "caseDigest": "ae48f5f132748288957e39b63581854d395fbc166a0a7a19c4ab4c2b4ec6c0fa",
       "firstFflMm": 3550,
       "groundClearMm": 3000,
       "upperClearMm": 3000,
@@ -56,7 +56,7 @@
     },
     {
       "id": "equal",
-      "caseDigest": "78bac52ea6c879e3a34cdd3d4edb0b5149a68a2faa41ac2db6cfbdf9641e707c",
+      "caseDigest": "a0b81b816071e45a0ba449ae085025f5d473c11103b2c41709d5ed2ba34bfc98",
       "firstFflMm": 3625,
       "groundClearMm": 2925,
       "upperClearMm": 2925,
@@ -80,7 +80,7 @@
     },
     {
       "id": "threshold",
-      "caseDigest": "08d1f44600a9be1b0f437120e164be00e445238ed373ace35a6a5cc1b7b42cb5",
+      "caseDigest": "f211f0a4f48a5f89a03eda8d9d5c073818c14e81497d9239b86308fafe0dc1a1",
       "firstFflMm": 3700,
       "groundClearMm": 3000,
       "upperClearMm": 2850,
@@ -104,7 +104,7 @@
     },
     {
       "id": "full",
-      "caseDigest": "1e6e1285b12b9a16ac7882b12dd253970bb2dc67c2ae947aedefecd5bb331975",
+      "caseDigest": "dbb85d0ac68f1c32bb9ae022e322f12cd58d60c55bd380af439e2a5e4ef7ffc1",
       "firstFflMm": 3800,
       "groundClearMm": 3100,
       "upperClearMm": 2750,
@@ -129,7 +129,7 @@
   ],
   "adverse": {
     "id": "below-threshold",
-    "caseDigest": "d8aece6a2c817aa5f85e661c08b78c18eba3b56def01c9baec746bb1d27aa292",
+    "caseDigest": "6a71f3a18683e5ab1c937c54c048ac947d05bfdd622fcca64119e2d52d4ed57c",
     "firstFflMm": 3699,
     "groundClearMm": 2999,
     "upperClearMm": 2851,
@@ -152,7 +152,7 @@
     }
   },
   "extraCamberAtThreshold": {
-    "caseDigest": "7a57af6bc0ed58d193e680ac2919f33457596e8a1ea0b614d5fc81a31dcd6f3e",
+    "caseDigest": "d005d1398e6dcb47994193685ee7d7693dbef5af4cd81142ba8688ec9e8f0244",
     "camberReserveMm": 26,
     "archClearanceMm": 24,
     "stackMarginMm": 29.399999999999977

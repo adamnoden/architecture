@@ -3338,7 +3338,7 @@
     "compiler/reference-house/current-design/inlet-fixed-entry.ts": "9ad3f449b36d8770ac1a1bfe167210fbca7581bf",
     "compiler/reference-house/current-design/inlet-fixed-case.ts": "6a6670cf3dab365e41b4bf5e7c4a82ee2a0cd82f",
     "compiler/reference-house/current-design/inlet-fixed-operating.ts": "8d2a9e0132d300e697cff2661f01222a7b661b45",
-    "compiler/reference-house/current-design/compile.ts": "9a68115e0e97dfca1f072e7194ef48353eacf5f3",
+    "compiler/reference-house/current-design/compile.ts": "b3ff34a3d9f88bf24b653dcb1d3bdc751063522f",
     "project/mat/envelope-ground-boundary.md": "7aae65350ded7bff6e21c4425153af3cdaec41d2",
     "project/owner-house-charter.md": "f62e5df863f65468913b509e0c16eeecdb88f7ff",
     "project/mat/studies/conventional-ground-junction.json": "5d899197848d0f951d8ff4573983aff81d4fd32f",
@@ -3398,7 +3398,7 @@
     "compiler/reference-house/current-design/house-vertical-profile.ts": "702d5cda1182e25d576e2f4cce754f3d816b0f2d",
     "compiler/reference-house/current-design/inlet-fixed-shared-service-frame.ts": "43a0ff67f3a38aa1f050859c893efbb8f5087f32",
     "project/had/fixed-inlet-shared-service-frame-development.md": "6b52562f403e1b2c2c8df405c0471408f0952feb",
-    "scripts/compile-current-design.ts": "f8441a164ad1a5e260a5d71cd445d64ddccc168c",
+    "scripts/compile-current-design.ts": "67d2a761442122feecc79de72a098b3f21ad905e",
     "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
     "project/str/vertical-rc-floor-gravity-result.md": "0e1e13b47a082c77ebc9d652b54b5b10a36b814d",
     "project/str/studies/vertical-rc-floor-proof.json": "55d3f2ddae0c23fd04524b41988fa0a13f9d9869",
@@ -3820,7 +3820,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "efdd6958e11669eefb68107e0c39ee25b191c591",
+    "project/ccr/studies/working-house-comparison.json": "99821361af678d4051a2868faf85024ce5f6c104",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3901,6 +3901,12 @@
     "project/oas/studies/window-replacement-case.json": "077a2ee10fc40bd760595296832a8b41890a2b13",
     "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857",
     "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4",
-    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103"
+    "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103",
+    "compiler/reference-house/current-design/plant-pavilion.ts": "42cd849964a2e070eaa652d9c72b5c4b24811ee3",
+    "project/ccr/studies/plant-pavilion-v1.json": "f59ec7e5c94ce87f89938c23783717f1763700de",
+    "project/ccr/studies/plant-pavilion-1858.json": "25aa46ccb7bfdf8d7190b9f34fa1517680a54890",
+    "project/ccr/studies/plant-pavilion-1858-result.json": "d6ca7a04d48c4ea9036e3eb20ced4c199efb16ec",
+    "project/ccr/plant-pavilion-edit-result.md": "8df7e9038f7e352bc21c1459661b4ff4d9ce4e2b",
+    "compiler/reference-house/current-design-plant-pavilion.test.ts": "0c2b82af050b3f39ac08919c58fdec4fe6e553e2"
   }
 }

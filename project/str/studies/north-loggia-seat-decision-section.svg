@@ -148,7 +148,7 @@
 <text x="786" y="1058" class="label">Single removed restraint fails at portal-court/east/steel-to-lower-restraint.</text>
 <text x="786" y="1080" class="small critical">Red crosses show unresolved positive restraint at the current pads.</text>
 <polyline class="rule" points="56,1104 1624,1104"/>
-<text x="57" y="1133" class="small muted">STR /10 case 57054e85b68ffb83 · comparison a28e9032 · matched elevation +132.405 mm</text>
+<text x="57" y="1133" class="small muted">STR /10 case d4c46188aaa394ca · comparison a28e9032 · matched elevation +132.405 mm</text>
 <text x="57" y="1157" class="small muted">Brown dashed fill marks proposed geometry. The gray dashed roof line is the nominal weather datum.</text>
 <text x="786" y="1157" class="small muted">Below-pad footing connections are unauthored for this STR /10 comparison.</text>
 </svg>

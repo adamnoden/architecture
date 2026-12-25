@@ -2,8 +2,8 @@
   "scope": "Study south projection only, mm. No load, joint, resistance or adoption.",
   "basis": {
     "gridBlob": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
-    "caseDigest": "a7edddd924152e08e5508a04d258bdee093f35d94817249fea557de58569040b",
-    "bindingDigest": "419ba149a987df8d113b6c3053e162c546be97cd823225b725adccc861fa5bde",
+    "caseDigest": "bde0715cee8318a305b7c0c23b20e7802b6ee81dbbf0606c2a6d37d9f4e208eb",
+    "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
     "receiver": "pad/stair-south-seat/beam-seat",
     "terminalCount": 47
   },

@@ -1,7 +1,7 @@
 {
   "nominalComparisonSource": "RH-LAYOUT-REVISION-02",
   "sourcesSha256": {
-    "scripts/compile-current-design.ts": "ddf7ebcf8706d9f4b600eebcb6ca6ab46c42bdd8083e512a8fe1c002ad2cbe22",
+    "scripts/compile-current-design.ts": "194b9175dbc96cd75d0062067c020384c7bb21d23cc251dee69470162c4118c1",
     "compiler/reference-house/current-design/georgian-source.ts": "8bd85d3e6b5f0cb69099d7150c4b2aa676a991cfe76e7db573d17d655da0035d",
     "compiler/reference-house/georgian/layout-revision.ts": "d05fd7755a286db5b19db022950131982c5eed7e798a6808fa103d19f9a3c670",
     "project/had/studies/current-house.mjs": "d4aaa78821f1fea4da3412a3d780fe3f30b2f852e76bb29abcc744e0e41443dd",

@@ -23,6 +23,14 @@ const trialModes: Readonly<Record<string, TrialMode>> = {
     schema: 'ias-study-room-kit-request/1', key: 'kit', name: 'Study room kit',
     run: (compile, value) => compile.studyRoomKit(value),
   },
+  '--plant-pavilion': {
+    schema: 'ccr-plant-pavilion-request/1', key: 'comparison', name: 'Plant pavilion',
+    run: (compile, value) => compile.plantPavilion(value),
+  },
+  '--read-plant-pavilion': {
+    schema: 'ccr-plant-pavilion-author/1', key: 'draft', name: 'Plant pavilion draft',
+    run: (compile, value) => compile.readPlantPavilionCase(value),
+  },
   '--study-draft-room-kit': {
     schema: 'ias-study-draft-request/1', key: 'draftCase', name: 'Study draft room kit',
     run: (compile, value) => compile.studyDraftRoomKit(value),

@@ -5,7 +5,7 @@ export const ccrNodes = defineNodes([
     id: 'CCR-PLANT-PAVILION-EDIT', owners: ['CCR', 'HAD'],
     title: 'Replay a saved Plant opening edit against the pavilion comparison in the shared compiler and CLI',
     dependencies: ['PCO-PLANT-PAVILION-EDIT', 'CCR-EDIT-CONTRACT', 'CCR-SERVICES-INTEGRATION', 'CCR-MUTATION-AUDIT', 'HAD-SERVICES-ADOPTION'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Assign CCR with HAD explicitly after registration. Require an attributable comparison source and a fresh lease. No physical or public admission.' },
     closeoutEvidence: ['project/ccr/plant-pavilion-edit-result.md']
   },

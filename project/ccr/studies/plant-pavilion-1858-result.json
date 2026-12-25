@@ -1,0 +1,1015 @@
+{
+  "schema": "had-external-wet-pavilion-result/1",
+  "source": {
+    "house": "HAD-SERVICES-02",
+    "inputs": {
+      "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+      "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "project/mat/studies/service-material-offer.json": "e5686440fa6a3f68387576883b1e0c768e0596bb",
+      "project/mat/studies/tempered-kitchen-air.json": "b18044acaec99caf00eab9a542fff78e510857c9",
+      "project/mat/studies/local-extract-heat-and-store.json": "550709d0e0ca0acff81cb42e502640771f4ac2d0",
+      "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+      "project/mat/studies/whole-house-leakage-duty.json": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
+      "project/mat/studies/loggia-soffit.json": "c9c914169547bd42b90cd69512ba1a28d97ca6fe",
+      "project/mat/studies/joined-cooker-system.json": "d04dd78ba3fd040c7abd1aecb94aa9a3ce95d5e0",
+      "project/ias/studies/shared-family-bathing.json": "8f49647baf8c07260438fd909c11af8eaaad4ba8",
+      "project/ias/studies/household-water.json": "30c96e79dd3a35c96bb30e355b668c9a710a4060",
+      "project/ias/studies/fitted-wc-schedule.json": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
+      "project/ias/studies/utility-first-release.json": "be84a64623c8042a002af108a784b8668acd7542",
+      "project/ias/studies/utility-host-revised-route.json": "6573da78a943647c900ae876d6b0701dbe2ca0cb",
+      "project/str/studies/reconciled-house-interface.json": "4b680b7012bda54d4aff83da8f8718b3b191ea69",
+      "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
+      "project/str/studies/house-corner-rewind.json": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640"
+    },
+    "occupiedExchange": "667c25ffe395bd71788b98470c10a9351694dfbc196ea9858b14abee04617aff",
+    "receiver": "b0c85061120dcf1ef79e0d40606848b2f82802801a58ae197b3950c371130b65",
+    "material": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "framedBayComparison": "5a22ae39749d99c3b86e5a31121fa7fb7e06ef24f133e6974524e0bdff9352b3",
+    "dock": "3cc494ddaf6bcdfebb8c1e9108d987f26196ac58fcf84ecd313659fa763cfa4b"
+  },
+  "designDevelopmentOnly": true,
+  "adoptedHouse": false,
+  "siteAccepted": false,
+  "permission": false,
+  "old": {
+    "gauge": [
+      830,
+      1830
+    ],
+    "turnFirstLeg": 667,
+    "relief": [
+      10035,
+      4550,
+      1730
+    ],
+    "route": [
+      [
+        9848,
+        4248
+      ],
+      [
+        10515,
+        4248
+      ],
+      [
+        10515,
+        4560
+      ],
+      [
+        11050,
+        4560
+      ],
+      [
+        11400,
+        4575
+      ],
+      [
+        12690,
+        4575
+      ]
+    ],
+    "interior": 25.999999999842714,
+    "rest": [
+      12690,
+      4575
+    ],
+    "statuses": "held-for-factory-and-floor-evidence",
+    "actualReactions": null,
+    "branches": [
+      {
+        "id": "plant/upstream",
+        "points": [
+          [
+            12130,
+            3975,
+            1000
+          ],
+          [
+            11360,
+            3975,
+            1000
+          ],
+          [
+            11360,
+            3975,
+            1370
+          ]
+        ],
+        "removable": false
+      },
+      {
+        "id": "plant/outlet-stem",
+        "points": [
+          [
+            11360,
+            3975,
+            1530
+          ],
+          [
+            11360,
+            3975,
+            2260
+          ]
+        ],
+        "removable": false
+      },
+      {
+        "id": "plant/store-fixed",
+        "points": [
+          [
+            11360,
+            3975,
+            2260
+          ],
+          [
+            10262.5,
+            3975,
+            2260
+          ],
+          [
+            10262.5,
+            3867.9,
+            2260
+          ]
+        ],
+        "removable": false
+      },
+      {
+        "id": "plant/tree-fixed",
+        "points": [
+          [
+            11360,
+            3975,
+            2260
+          ],
+          [
+            11360,
+            3975,
+            2945
+          ],
+          [
+            11360,
+            5000,
+            2945
+          ],
+          [
+            10350,
+            5000,
+            2945
+          ]
+        ],
+        "removable": false
+      },
+      {
+        "id": "plant/store-removable-drop",
+        "points": [
+          [
+            10262.5,
+            3867.9,
+            2260
+          ],
+          [
+            10210,
+            3950,
+            2260
+          ],
+          [
+            10210,
+            3950,
+            520
+          ]
+        ],
+        "removable": true
+      },
+      {
+        "id": "plant/store-terminal",
+        "points": [
+          [
+            10210,
+            3950,
+            520
+          ],
+          [
+            10210,
+            3950,
+            475
+          ],
+          [
+            10183.072848061485,
+            3979.1468688950554,
+            380
+          ],
+          [
+            10131.5,
+            4018.71,
+            380
+          ]
+        ],
+        "removable": true
+      }
+    ],
+    "storedLitres": null
+  },
+  "house": [
+    0,
+    0,
+    12000,
+    12000
+  ],
+  "pavilion": {
+    "body": [
+      14500,
+      0,
+      3450,
+      2100
+    ],
+    "clear": [
+      14700,
+      200,
+      3050,
+      1700
+    ],
+    "working": [
+      14500,
+      -1500,
+      3450,
+      1500
+    ],
+    "grossM2": 7.245,
+    "workingM2": 5.175,
+    "exclusions": {
+      "dock": {
+        "bodyGap": 1327.7424449041312,
+        "workingGap": 3410.703739699477,
+        "intersects": false
+      },
+      "heatPump": {
+        "bodyGap": 400,
+        "workingGap": 2500,
+        "intersects": false
+      },
+      "eastReceiver": {
+        "bodyGap": 4000,
+        "workingGap": 6100,
+        "intersects": false
+      },
+      "eastSpill": {
+        "bodyGap": 4000,
+        "workingGap": 6100,
+        "intersects": false
+      }
+    },
+    "siteGradeZ": null,
+    "actualRoofReceiver": null,
+    "protectedPlan": {
+      "dock": [
+        12130,
+        3400,
+        2100,
+        1950
+      ],
+      "heatPump": [
+        13000,
+        2500,
+        5500,
+        4200
+      ],
+      "eastReceiver": [
+        12500,
+        6100,
+        2000,
+        1600
+      ],
+      "eastSpill": [
+        14500,
+        6100,
+        1500,
+        1600
+      ],
+      "utilityStage": [
+        12250,
+        1200,
+        700,
+        2020
+      ]
+    }
+  },
+  "equipment": {
+    "store": {
+      "clearBay": [
+        14700,
+        200,
+        1650,
+        1700
+      ],
+      "sideReserve": 50,
+      "doorWidthReserve": 0,
+      "doorHeightReserve": 0,
+      "clearHeightReserve": 200,
+      "clearDepthReserve": 700,
+      "firstRestWidthReserve": 650,
+      "doorCentre": 15525
+    },
+    "buffer": {
+      "clearBay": [
+        16450,
+        200,
+        1300,
+        1700
+      ],
+      "sideReserve": 50,
+      "doorWidthReserve": 50,
+      "doorHeightReserve": 0,
+      "clearHeightReserve": 200,
+      "clearDepthReserve": 1050,
+      "firstRestWidthReserve": 650,
+      "doorCentre": 17100
+    }
+  },
+  "transom": {
+    "ports": [
+      {
+        "id": "plant-cold",
+        "centre": [
+          12000,
+          4280,
+          2425
+        ],
+        "sleeve": 110,
+        "currentInternalJacketOD": 74,
+        "rawRadialBudget": 18,
+        "radialBudgetIfSettingEccentric": 8
+      },
+      {
+        "id": "dhw-hot",
+        "centre": [
+          12000,
+          4440,
+          2425
+        ],
+        "sleeve": 110,
+        "currentInternalJacketOD": 74,
+        "rawRadialBudget": 18,
+        "radialBudgetIfSettingEccentric": 8
+      },
+      {
+        "id": "dhw-return",
+        "centre": [
+          12000,
+          4600,
+          2425
+        ],
+        "sleeve": 110,
+        "currentInternalJacketOD": 67,
+        "rawRadialBudget": 21.5,
+        "radialBudgetIfSettingEccentric": 11.5
+      },
+      {
+        "id": "heating-flow",
+        "centre": [
+          12000,
+          4760,
+          2425
+        ],
+        "sleeve": 110,
+        "currentInternalJacketOD": 84,
+        "rawRadialBudget": 13,
+        "radialBudgetIfSettingEccentric": 3
+      },
+      {
+        "id": "heating-return",
+        "centre": [
+          12000,
+          4920,
+          2425
+        ],
+        "sleeve": 110,
+        "currentInternalJacketOD": 84,
+        "rawRadialBudget": 13,
+        "radialBudgetIfSettingEccentric": 3
+      }
+    ],
+    "exteriorPrimary50RadialOD": 134,
+    "exteriorPrimaryRawBoreFit": false,
+    "actualThermalTransition": null,
+    "sideReserve": 315,
+    "siblingReserve": 30,
+    "lowerReserve": 60,
+    "upperReserve": 60,
+    "actualFrameSweep": null,
+    "actualSpoolSupports": null,
+    "containment": null
+  },
+  "indoorStation": {
+    "frameReserve": 22.05447341809122,
+    "bodyToFrame": 170,
+    "bodyToGripX": 70,
+    "maxReach": 530.9425580983313,
+    "retainedFurniture": {
+      "service-emitter-plant-N": 287.2895367704076,
+      "plant-controls": 1008.6636313430581,
+      "plant-riser": 372.68120235368553
+    },
+    "approach": [
+      [
+        11570.5,
+        4575
+      ],
+      [
+        10450,
+        4575
+      ],
+      [
+        10450,
+        4250
+      ]
+    ],
+    "actualSweptRoute": null,
+    "cutPairs": [
+      {
+        "id": "plant-cold",
+        "grip": [
+          10080,
+          4100,
+          1100
+        ],
+        "independentlySupported": null,
+        "actualValveAndTool": null,
+        "drainAndProof": null
+      },
+      {
+        "id": "dhw-hot",
+        "grip": [
+          10080,
+          4400,
+          1100
+        ],
+        "independentlySupported": null,
+        "actualValveAndTool": null,
+        "drainAndProof": null
+      },
+      {
+        "id": "dhw-return",
+        "grip": [
+          10080,
+          4100,
+          1450
+        ],
+        "independentlySupported": null,
+        "actualValveAndTool": null,
+        "drainAndProof": null
+      },
+      {
+        "id": "heating-flow",
+        "grip": [
+          10080,
+          4400,
+          1450
+        ],
+        "independentlySupported": null,
+        "actualValveAndTool": null,
+        "drainAndProof": null
+      },
+      {
+        "id": "heating-return",
+        "grip": [
+          10080,
+          4100,
+          1800
+        ],
+        "independentlySupported": null,
+        "actualValveAndTool": null,
+        "drainAndProof": null
+      }
+    ]
+  },
+  "chase": {
+    "atEastWallY": [
+      2990,
+      3320
+    ],
+    "localZ": [
+      null,
+      2425
+    ],
+    "completeWallProjection": null,
+    "utilityRenewal": {
+      "alongY": [
+        1200,
+        3220
+      ],
+      "normal": [
+        250,
+        950
+      ],
+      "deckZ": 990,
+      "completeTopZ": 2990,
+      "feet": [
+        [
+          1200,
+          250,
+          100,
+          100
+        ],
+        [
+          1200,
+          850,
+          100,
+          100
+        ],
+        [
+          3120,
+          250,
+          100,
+          100
+        ],
+        [
+          3120,
+          850,
+          100,
+          100
+        ]
+      ]
+    },
+    "sharedStageY": 230,
+    "maximumOutwardBeforeStageContact": 250,
+    "priorFramedBay": {
+      "status": "PREFERRED_FRAMED_BAY_PRE_SITE_RESERVATION",
+      "frameY": [
+        3035,
+        3335
+      ],
+      "structuralY": [
+        2885,
+        3485
+      ],
+      "weatherFaceX": 12090,
+      "pipes": [
+        {
+          "id": "ordinary",
+          "y": 3115,
+          "bodyY": [
+            3065,
+            3165
+          ],
+          "bodyZ": [
+            79.99000099980006,
+            190.39999900019993
+          ],
+          "doglegPlanVertices": [
+            [
+              12090,
+              3115
+            ],
+            [
+              12600,
+              3115
+            ],
+            [
+              12905,
+              2810
+            ],
+            [
+              13717.5,
+              2810
+            ]
+          ]
+        },
+        {
+          "id": "blocked-primary relief",
+          "y": 3245,
+          "bodyY": [
+            3195,
+            3295
+          ],
+          "bodyZ": [
+            139.99000099980006,
+            250.39999900019993
+          ],
+          "doglegPlanVertices": [
+            [
+              12090,
+              3245
+            ],
+            [
+              12775,
+              3245
+            ],
+            [
+              13055,
+              2965
+            ],
+            [
+              13450,
+              2965
+            ]
+          ]
+        }
+      ],
+      "spill": {
+        "y": [
+          3080,
+          3300
+        ],
+        "z": [
+          315,
+          425
+        ],
+        "outsideZ": [
+          304.61,
+          414.61
+        ],
+        "terminalX": 13815,
+        "firstExitZ": 270.11,
+        "maximumReceivingZ": 245.11,
+        "minimumEdgeClearanceAfterSettingMM": 25
+      }
+    },
+    "retainedFrontTrunk": {
+      "id": "ground-front-west",
+      "level": 0,
+      "path": [
+        [
+          9800,
+          5000
+        ],
+        [
+          10350,
+          5000
+        ],
+        [
+          10350,
+          3200
+        ],
+        [
+          8500,
+          3200
+        ],
+        [
+          8500,
+          3500
+        ],
+        [
+          3500,
+          3500
+        ],
+        [
+          3390,
+          3500
+        ],
+        [
+          3390,
+          5000
+        ],
+        [
+          3500,
+          5000
+        ],
+        [
+          3500,
+          8500
+        ],
+        [
+          3500,
+          9200
+        ]
+      ],
+      "duties": [
+        "heat",
+        "cold",
+        "hot",
+        "hot-return"
+      ],
+      "axisZ": 2945,
+      "lengthMM": 15420,
+      "ordinaryBand": [
+        320,
+        260
+      ],
+      "section": "Metal demountable cover, pipe independently fixed; heat/hot insulation and cold vapour jacket kept separate; electrical tray separate.",
+      "selected3DProfile": [
+        [
+          9800,
+          5000,
+          2945
+        ],
+        [
+          10350,
+          5000,
+          2945
+        ],
+        [
+          10350,
+          4000,
+          2945
+        ],
+        [
+          10350,
+          4000,
+          2500
+        ],
+        [
+          10350,
+          3700,
+          2500
+        ],
+        [
+          10350,
+          3400,
+          2500
+        ],
+        [
+          10350,
+          3400,
+          2945
+        ],
+        [
+          10350,
+          3200,
+          2945
+        ],
+        [
+          9600,
+          3200,
+          2945
+        ],
+        [
+          9600,
+          3200,
+          2500
+        ],
+        [
+          9300,
+          3200,
+          2500
+        ],
+        [
+          9000,
+          3200,
+          2500
+        ],
+        [
+          9000,
+          3200,
+          2945
+        ],
+        [
+          8500,
+          3200,
+          2945
+        ],
+        [
+          8500,
+          3200,
+          2945
+        ],
+        [
+          8500,
+          3500,
+          2945
+        ],
+        [
+          8500,
+          3500,
+          2945
+        ],
+        [
+          3500,
+          3500,
+          2945
+        ],
+        [
+          3500,
+          3500,
+          2945
+        ],
+        [
+          3390,
+          3500,
+          2945
+        ],
+        [
+          3390,
+          3500,
+          2945
+        ],
+        [
+          3390,
+          4000,
+          2945
+        ],
+        [
+          3390,
+          4000,
+          2500
+        ],
+        [
+          3390,
+          4250,
+          2500
+        ],
+        [
+          3390,
+          4500,
+          2500
+        ],
+        [
+          3390,
+          4500,
+          2945
+        ],
+        [
+          3390,
+          5000,
+          2945
+        ],
+        [
+          3390,
+          5000,
+          2945
+        ],
+        [
+          3500,
+          5000,
+          2945
+        ],
+        [
+          3500,
+          5000,
+          2945
+        ],
+        [
+          3500,
+          8500,
+          2945
+        ],
+        [
+          3500,
+          8500,
+          2945
+        ],
+        [
+          3500,
+          9200,
+          2945
+        ]
+      ],
+      "profileLengthMM": 18090,
+      "profileRule": "Separate low2500 crossings at retained3700arch and9300spine; full300shoulders, normal2945corner whollysouthofwall. Actual1275/900arches with27radialfinish checked. No packet through a solid westpier."
+    },
+    "previousHeatPath": [
+      [
+        14500,
+        4200,
+        -800
+      ],
+      [
+        12500,
+        4200,
+        -800
+      ],
+      [
+        12500,
+        4300,
+        300
+      ],
+      [
+        12000,
+        4300,
+        300
+      ],
+      [
+        11000,
+        4300,
+        300
+      ]
+    ],
+    "wholeChaseCompatible": null,
+    "completePathProved": false
+  },
+  "alternateHigh": {
+    "pathXY": [
+      [
+        14500,
+        2250
+      ],
+      [
+        12750,
+        2250
+      ],
+      [
+        12750,
+        4575
+      ],
+      [
+        12330,
+        4575
+      ]
+    ],
+    "centreLocalZ": 3200,
+    "bandWidth": 320,
+    "bandHeight": 260,
+    "settingEach": 10,
+    "actualExternalBand": null,
+    "supportAndDrain": null,
+    "transomFanOut": null,
+    "basis": "bounded internal-band silhouette only; not exterior insulation or supported containment",
+    "southHPReserve": 13.725830020304784,
+    "westHPReserve": 13.725830020304784,
+    "stageTopReserve": 70,
+    "lowerDoorReserve": 760,
+    "nearWallReserve": 3.725830020304784,
+    "rejectedUnshortenedEndpointReserve": -326.2741699796952,
+    "unshortenedBandCrossesOldRingZ": true,
+    "nominalFanOutMinSpan": 770,
+    "verticalReachFromExistingStage": 760,
+    "raisedDeckBodyTop": 3100,
+    "pavilionNorthShellOverlap": 20,
+    "existingStageMaintenanceFits": false,
+    "upperWallPenetrationPermitted": false,
+    "completeContainmentDepth": null,
+    "completeRouteProved": false,
+    "containmentTrial": {
+      "stoppedApproachMm": 2745,
+      "stoppedTotalMm": 4495,
+      "doorApproachIncludingUnprovedFanMm": 3075,
+      "illustrativeExtraDepthBudget": 45,
+      "stoppedFallAt1in100": 27.45,
+      "stoppedFallAt1in40": 68.625,
+      "completeDoorFallAt1in100": 30.75,
+      "completeDoorFallAt1in40": 76.875,
+      "adoptedFall": null,
+      "capacity": null
+    },
+    "boundedProfileFits": true
+  },
+  "productComparisons": [
+    {
+      "id": "Dutypoint EUHPC50045V-DR",
+      "source": "https://www.dutypoint.com/app/uploads/2025/11/EUHPC50045V-DR.pdf",
+      "nominalLitres": 500,
+      "drawOffReheatBasisLitres": 350,
+      "bare": [
+        756,
+        1690
+      ],
+      "listedMassKg": 90,
+      "pressureBar": 4.5,
+      "approvedAt3point5": false,
+      "usefulLitres": null,
+      "bareGaugeReserve": [
+        194,
+        560
+      ],
+      "selected": false
+    },
+    {
+      "id": "Adveco SSB-E500",
+      "source": "https://adveco.co/wp-content/uploads/2021/04/TR200035.r6-SSB-E-Stainless-Steel-Buffer-Electric-Data-Sheet-1.pdf",
+      "statedLitres": 481,
+      "bare": [
+        850,
+        1785
+      ],
+      "listedMassKg": 124,
+      "pressureBar": 6,
+      "manufacturerSideClearEach": 500,
+      "manufacturerSideReserve": -200,
+      "approvedAt3point5": false,
+      "usefulLitres": null,
+      "bareGaugeReserve": [
+        100,
+        465
+      ],
+      "selected": false
+    }
+  ],
+  "productWidthSensitivity": {
+    "candidateOnly": true,
+    "grossWidth": 3650,
+    "storeClear": 1850,
+    "bufferClear": 1300,
+    "stillRequiresSiteCheck": true
+  },
+  "geometryScreen": true,
+  "geometryScope": "Declared local envelopes only; unknown stage projection, lower chase/drain and actual leaf/tool clearances withhold complete geometry.",
+  "completeGeometryScreen": false,
+  "diagnostics": [],
+  "holds": [
+    "surveyed grade and dry receiving/access",
+    "independent stationary base and actual supported release/rest/return",
+    "five complete supported insulated through-transom spools, actual fittings/parting/counterhold and continuous tool sweeps",
+    "external chase shares 230mm Y with the actual Utility service stage; no admitted projection or continuous route. Earlier framed bay/drains comparison cannot coexist without requalification. Reconnect actual front trunk and retire/recompute prior HP crossing.",
+    "actual local cold/hot/return/heating cuts and zero-energy confirmation; no bypass; no isolation of directly sensing relief",
+    "actual joint source curve and simultaneous 20/45 L/min (65 shared), complete external length/elevation/pressure losses",
+    "independent external wet receiving incl blocked/common obstruction or submerged outlet and stored max inventory/failed nonreturn",
+    "frost-safe power-loss, thermal/support and moisture/weather/fire continuity; separate roof runoff without house receiver credit",
+    "actual vessel useful volume, material and pressure approval; actual wet/drained mass, CG, bearing and movements",
+    "withdraw old internal cold transfer and vessel/return branch once new topology passes; retain Utility direct cold and own indoor cut",
+    "reconcile changed occupied services and 52-head load model; no inherited reaction or approval"
+  ],
+  "actualDrainableLitres": null,
+  "actualReactions": null,
+  "operationalPermission": false,
+  "completeRouteProved": false
+}
