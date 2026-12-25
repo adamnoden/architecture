@@ -1,42 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 117,
-  "state": "released",
-  "leaseId": "c822565c-a23b-4a1c-95de-b5089c15f136",
+  "generation": 118,
+  "state": "claimed",
+  "leaseId": "1f00ad9b-9e64-42af-a493-215db29fc02e",
   "holder": {
     "kind": "chatgpt",
-    "label": "court-east-zerg-20261225"
+    "label": "court-east-joined-zerg-20261225"
   },
-  "claimedAt": "2026-12-25T11:06:32.083Z",
-  "heartbeatAt": "2026-12-25T11:26:33.129Z",
-  "expiresAt": "2026-12-25T11:26:33.129Z",
-  "branch": "work/str-court-east-20261225",
-  "note": "Directed GIGA ZERG: source-bound court-east finite joint comparison, no main merge or CI gate changes",
+  "claimedAt": "2026-12-25T11:33:54.477Z",
+  "heartbeatAt": "2026-12-25T11:33:54.477Z",
+  "expiresAt": "2026-12-25T12:18:54.477Z",
+  "branch": "work/str-court-east-joined-20261225",
+  "note": "Continue exact c56c7671 joined T-base; finite transfer and positive lower receiver, source replay; no CI or main merge",
   "predecessor": {
-    "leaseId": "9dd251e4-122f-4a9e-9de5-9d7f2d0020cd",
-    "generation": 116,
-    "branch": "work/owner-fixed-roof-3800-20261224",
-    "pr": 1857,
+    "leaseId": "c822565c-a23b-4a1c-95de-b5089c15f136",
+    "generation": 117,
+    "branch": "work/str-court-east-20261225",
     "checkpoint": {
-      "evidence": "Historical #1857 isolated candidate kept; current-main raised-roof successor deterministic 10 tests verified and recoverable; local raised-tie source comparison rejects actual purlin clash and unbound collector/heel.",
-      "next": "Coordinate successor integration after DRAFT #1860 protected checks; retain all physical holds and open STR node."
+      "evidence": "Remote c56c7671ae0a81c1b06afd74fb1409169a709bc9 tree cfe5e947c09c5fd2da5ffefbbcc13deceadb5df4 exact local tree; native 4, adverse 4, drawing1, source audit, projections, repository integrity pass; branch-only candidate",
+      "next": "Finish existing regression observation; handoff court-east joined T-wall base, actual mechanical transfer and positive grid resistance; do not merge or close STR"
     }
   },
   "recoverySource": {
-    "leaseId": "9dd251e4-122f-4a9e-9de5-9d7f2d0020cd",
-    "generation": 116,
-    "branch": "work/owner-fixed-roof-3800-20261224",
-    "pr": 1857,
+    "leaseId": "c822565c-a23b-4a1c-95de-b5089c15f136",
+    "generation": 117,
+    "branch": "work/str-court-east-20261225",
     "checkpoint": {
-      "evidence": "Historical #1857 isolated candidate kept; current-main raised-roof successor deterministic 10 tests verified and recoverable; local raised-tie source comparison rejects actual purlin clash and unbound collector/heel.",
-      "next": "Coordinate successor integration after DRAFT #1860 protected checks; retain all physical holds and open STR node."
+      "evidence": "Remote c56c7671ae0a81c1b06afd74fb1409169a709bc9 tree cfe5e947c09c5fd2da5ffefbbcc13deceadb5df4 exact local tree; native 4, adverse 4, drawing1, source audit, projections, repository integrity pass; branch-only candidate",
+      "next": "Finish existing regression observation; handoff court-east joined T-wall base, actual mechanical transfer and positive grid resistance; do not merge or close STR"
     }
-  },
-  "checkpoint": {
-    "evidence": "Remote c56c7671ae0a81c1b06afd74fb1409169a709bc9 tree cfe5e947c09c5fd2da5ffefbbcc13deceadb5df4 exact local tree; native 4, adverse 4, drawing1, source audit, projections, repository integrity pass; branch-only candidate",
-    "next": "Finish existing regression observation; handoff court-east joined T-wall base, actual mechanical transfer and positive grid resistance; do not merge or close STR"
-  },
-  "releasedAt": "2026-12-25T11:26:33.129Z",
-  "releaseReason": "handoff"
+  }
 }
