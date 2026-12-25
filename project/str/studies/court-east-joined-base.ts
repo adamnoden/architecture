@@ -13,8 +13,9 @@ const touches=(a:readonly number[],b:Rect)=>a[0]<=b[2]&&a[2]>=b[0]&&a[1]<=b[3]&&
 export function readJoinedBaseSource():JoinedBaseSource {
  const resolved=readCurrentDesignResolution(),request=readSteelPrecastCase(resolved)
  const r=runSteelPrecastCase(resolved,{...request.comparison,settings:{...request.comparison.settings,caseId:'rear-endplate-upper-envelope-core-budget',schema:'str-steel-precast-settings/10',serviceSpineSupport:'masonry-ns-east',camberReserveMm:25,rearEndPlate:read('rear-endplate-inputs.json'),upperWallEdits:read('upper-wall-termination-inputs.json'),upperEnvelopeCore:read('upper-envelope-core-inputs.json')}})
- const native=r.wholeFloorGravity,stock=native.upperEnvelopeCoreStock
- if(native.status!=='computed-boundary-ledger'||!stock||!native.envelopeReceiverPaths)throw new Error('Expected current native /10 whole-floor ledger and envelope routes')
+ const native=r.wholeFloorGravity
+ if(native.status!=='computed-boundary-ledger'||!native.upperEnvelopeCoreStock||!native.envelopeReceiverPaths)throw new Error('Expected current native /10 whole-floor ledger and envelope routes')
+ const stock=native.upperEnvelopeCoreStock
  const wall=r.geometry.floorSupportWalls.find(w=>w.id==='loggia-east-weather'),pad=r.portalBearings.pads.find(p=>p.id==='portal-court/east'),seat=native.locatedPadInterfaces.find(p=>p.padId==='portal-court/east')
  const court=stock.walls.find(w=>w.id==='court-north'),host=r.precastFloor.units.find(u=>u.id==='east-gallery-north/P1'),control=r.precastFloor.units.find(u=>u.id==='east-gallery/P4')
  const prior=read('court-east-restraint-replay.json'),priorInput=read('court-east-restraint-inputs.json')

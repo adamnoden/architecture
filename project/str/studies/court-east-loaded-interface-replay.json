@@ -1,0 +1,2499 @@
+{
+  "schema": "str-court-east-loaded-interface/1",
+  "sources": {
+    "collectorIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+    "nativeIdentity": "8af022de665fad125844ec251bb6d8dedec8415bc422c44a4269c8b96cc16adb",
+    "matBlob": "af18f652f8bf299e297888d8cd5cf50db2f81a0d",
+    "edgeBlob": "731c85d24e775259f1cf84d264d4ceaf75d89774",
+    "haunchBlob": "b224cff50fb7ae63fffa32c7bc5c17f2b77d7db3",
+    "renewalBlob": "9295239cbc361e7a2a4fcdf7df60548cc4543769",
+    "matUpstream": {
+      "HADselected": {
+        "path": "project/had/studies/open-north-loggia.json",
+        "blob": "25faad2c4d40df2b7da7212f73808843a88d2f52"
+      },
+      "HADsceneProjection": {
+        "path": "project/had/studies/open-north-facade-projection.json",
+        "blob": "eb70d77ee57571088c4a73caa076681dc00590cd"
+      },
+      "HADgeneratorSHA256": "2c60c151478b7596acc3dda8fe5630d43f6365e118956aee22b57b419fd954a6",
+      "STR": {
+        "path": "project/str/studies/open-loggia-support.json",
+        "blob": "20dec4384d09a0d02075fdd34a247e775532763b"
+      },
+      "MATedge": {
+        "path": "project/mat/studies/loggia-roof-edge.json",
+        "blob": "731c85d24e775259f1cf84d264d4ceaf75d89774"
+      },
+      "MATthermal": {
+        "path": "project/mat/studies/loggia-roof-wall-thermal.json",
+        "blob": "3e6c7e91d80249e3ca1c16081d76bd36c88a4345"
+      }
+    }
+  },
+  "options": {
+    "formThicknessMm": 1,
+    "formEndSeamMm": 1,
+    "coformSignedErrorMm": 5,
+    "formGaugeMm": 4,
+    "settingMm": 20,
+    "motionMm": 3,
+    "throughPlaneMotionMm": 3,
+    "insertionMm": 1,
+    "flangeMm": 10,
+    "localFabricationMm": 1,
+    "transitionDepthMm": 40
+  },
+  "choice": {
+    "schema": "str-court-east-collector-choice/1",
+    "sourceIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+    "settingMm": 20,
+    "shopRelativeMm": 1,
+    "weldToeMm": 4,
+    "joinedClosureRelativeMm": 5,
+    "plateOutboardInsetMm": 8,
+    "gardenEastPlateInsetMm": 26,
+    "plateInboardEndMm": 140,
+    "plateHalfWidthYMm": 60,
+    "seatTopZMm": 3790,
+    "mastInsetMm": 50,
+    "gardenEastMastInsetMm": 55,
+    "mastWidthXMm": 44,
+    "mastWidthYMm": 90,
+    "mastWallMm": 6,
+    "roof": {
+      "raiseRailMm": 130,
+      "headerHalfWidthYMm": 60,
+      "headerOuterReachMm": 40,
+      "headerEndToeMm": 6,
+      "headerWallMm": 8,
+      "lowerBottomZMm": 6660,
+      "lowerDepthMm": 40,
+      "lowerWidthMm": 60,
+      "lowerWallMm": 6,
+      "lowerEndInsetMm": 120,
+      "webThicknessMm": 12
+    },
+    "courtWestMastInsetMm": 36.8,
+    "movementScreenMm": 3
+  },
+  "closure": {
+    "id": "closure-87",
+    "nativeFlangeRectXY": [
+      7458.75,
+      7979.6,
+      7622.5,
+      8185.4
+    ],
+    "joinedStepBox": [
+      7520,
+      7992.5,
+      3679.6,
+      7600,
+      8172.5,
+      3750
+    ],
+    "joinedMainBox": [
+      7520,
+      7992.5,
+      3750,
+      8172.5,
+      8172.5,
+      3790
+    ],
+    "joinedStemBox": [
+      7532.5,
+      8172.5,
+      3750,
+      7712.5,
+      8417.5,
+      3790
+    ],
+    "nativeClosureRectXY": [
+      4377.5,
+      8185.4,
+      7622.5,
+      8210.4
+    ],
+    "nativeClosureZMm": [
+      3470,
+      3670
+    ],
+    "nearestPlankRectXY": [
+      4441.25,
+      8210.4,
+      7558.75,
+      9400.4
+    ],
+    "fullClosureWidthMm": 25,
+    "fullClosureDepthMm": 200,
+    "volumeMm3": 16225000,
+    "nativeSharedDatumY": 8185.4,
+    "stepToFaceNominalMm": 12.899999999999636,
+    "stepToFaceAfterToeMm": 8.899999999999636,
+    "independentSetting20AfterToeMm": -11.100000000000364,
+    "coformSignedBudgetMm": 5,
+    "coformToleranceCorners": [
+      {
+        "relativeErrorMm": -5,
+        "stepToFaceAfterToeMm": 3.899999999999636,
+        "gaugeAfterErrorMm": -0.1000000000003638
+      },
+      {
+        "relativeErrorMm": 5,
+        "stepToFaceAfterToeMm": 13.899999999999636,
+        "gaugeAfterErrorMm": 9.899999999999636
+      }
+    ],
+    "coformMinAfterToeMm": 3.899999999999636,
+    "independentClosureWidthAfterSettingMm": 5,
+    "shutterTrial": {
+      "box": [
+        7500,
+        8184.4,
+        3485.2,
+        7620,
+        8185.4,
+        3664.4
+      ],
+      "localControlLengthMm": 120,
+      "fullClosureLengthMm": 3245,
+      "portalFlangeInnerZMm": [
+        3484.2,
+        3665.4
+      ],
+      "sideVoidToRootMm": 85.5,
+      "nearestNorthStiffenerAfterToeShopMm": 4,
+      "existingBoltEnvelopeAfterToeShopMm": 68.19999999999982,
+      "topBottomSeamsMm": 1,
+      "thicknessMm": 1,
+      "behindNativeGroutFace": true,
+      "localFit": true,
+      "restOfRunFormAndEndSeamsUnproved": true,
+      "materialFixingAndFormPressureAccepted": false
+    },
+    "gaugeTrial": {
+      "bladeBox": [
+        7520,
+        8176.5,
+        3695,
+        7600,
+        8180.5,
+        3705
+      ],
+      "sweepBox": [
+        7400,
+        8176.5,
+        3695,
+        7600,
+        8180.5,
+        3705
+      ],
+      "approachTranslationMm": 120,
+      "minVerticalAvoidanceMm": 15.400000000000091,
+      "physicalFlangeDatumWitness": {
+        "shoeBox": [
+          7520,
+          8185.4,
+          3674,
+          7600,
+          8189.4,
+          3677
+        ],
+        "sweptApproachBox": [
+          7520,
+          8185.4,
+          3674,
+          7600,
+          8209.4,
+          3677
+        ],
+        "flangeExposedHeightNominalMm": 9.599999999999909,
+        "verticalClearanceMm": 2.599999999999909,
+        "requiresMeasuredClosureTopRelativeZMm": 2,
+        "verticalAfterMeasuredRelativeZMm": 0.599999999999909,
+        "independent50mmCamberCanObscureWitness": true,
+        "nominalAccess": true,
+        "asBuiltMeasured": false,
+        "scope": "Steel-edge shoe tests flange reference at Z+4..+7 above native closure; separate direct near-face survey before pour and cured top edge required. The projected toe blade alone cannot contact cured vertical face."
+      },
+      "nominalPassageReserveMm": 4.899999999999636,
+      "minSignedPassageReserveMm": -0.1000000000003638,
+      "relativeErrorUpperLimitForGaugeMm": 4.899999999999636,
+      "requiresMeasuredAbsoluteErrorStrictlyBelowMm": 4.899999999999636,
+      "gaugeAtBudgetPass": false,
+      "nominalGeometricTrial": true,
+      "asBuiltMeasured": false
+    },
+    "tighterCoJigTarget": {
+      "trialSignedErrorMm": 4,
+      "minimumAfterToeMm": 4.899999999999636,
+      "minimumGaugeReserveMm": 0.8999999999996362,
+      "positiveGaugeComparison": true,
+      "toleranceAllocation": [
+        {
+          "stage": "flange datum transfer calibration",
+          "maxAbsMm": 0.5
+        },
+        {
+          "stage": "step relative set",
+          "maxAbsMm": 1
+        },
+        {
+          "stage": "shutter face to datum",
+          "maxAbsMm": 0.5
+        },
+        {
+          "stage": "pour/closure face movement",
+          "maxAbsMm": 1
+        },
+        {
+          "stage": "combined witness measurement uncertainty",
+          "maxAbsMm": 1
+        }
+      ],
+      "absoluteSumMm": 4,
+      "stations": [
+        {
+          "shoeBox": [
+            7525,
+            8185.4,
+            3674,
+            7535,
+            8189.4,
+            3677
+          ],
+          "shoeSweepBox": [
+            7525,
+            8185.4,
+            3674,
+            7535,
+            8209.4,
+            3677
+          ],
+          "plankPlanSeparationMm": 1,
+          "plankPlanAfterIndependentMm": -19,
+          "plankZAfterIndependentMm": -46,
+          "postPlankFittedApproach": false,
+          "datumRiserBox": [
+            7525,
+            8187.4,
+            3677,
+            7535,
+            8189.4,
+            3725
+          ],
+          "returnArmBox": [
+            7525,
+            8177.5,
+            3723,
+            7535,
+            8189.4,
+            3725
+          ],
+          "slidingJawEnvelope": [
+            7525,
+            8168.5,
+            3715,
+            7535,
+            8177.5,
+            3725
+          ],
+          "jawContactSignedYRangeMm": [
+            8168.5,
+            8176.5
+          ],
+          "retractedArmToMaxStepFaceMm": 1,
+          "retractedArmAfterCalibrationMm": 0.5,
+          "signedJawCorners": [
+            {
+              "actualStepFaceY": 8168.5,
+              "advanceMm": 9,
+              "contactJawBox": [
+                7525,
+                8168.5,
+                3715,
+                7535,
+                8177.5,
+                3725
+              ],
+              "positiveBeforeContact": true
+            },
+            {
+              "actualStepFaceY": 8176.5,
+              "advanceMm": 1,
+              "contactJawBox": [
+                7525,
+                8176.5,
+                3715,
+                7535,
+                8177.5,
+                3725
+              ],
+              "positiveBeforeContact": true
+            }
+          ],
+          "jawExtensionRangeMm": [
+            1,
+            9
+          ],
+          "retractedApproachTranslationYMm": 20,
+          "upperArmToJoinedMainMm": 25,
+          "minNominalRiserToFlangeYMm": 2,
+          "riserAfterCalibrationYMm": 1.5,
+          "conditionalGeometry": true
+        },
+        {
+          "shoeBox": [
+            7585,
+            8185.4,
+            3674,
+            7595,
+            8189.4,
+            3677
+          ],
+          "shoeSweepBox": [
+            7585,
+            8185.4,
+            3674,
+            7595,
+            8209.4,
+            3677
+          ],
+          "plankPlanSeparationMm": 26.25,
+          "plankPlanAfterIndependentMm": 6.25,
+          "plankZAfterIndependentMm": -46,
+          "postPlankFittedApproach": true,
+          "datumRiserBox": [
+            7585,
+            8187.4,
+            3677,
+            7595,
+            8189.4,
+            3725
+          ],
+          "returnArmBox": [
+            7585,
+            8177.5,
+            3723,
+            7595,
+            8189.4,
+            3725
+          ],
+          "slidingJawEnvelope": [
+            7585,
+            8168.5,
+            3715,
+            7595,
+            8177.5,
+            3725
+          ],
+          "jawContactSignedYRangeMm": [
+            8168.5,
+            8176.5
+          ],
+          "retractedArmToMaxStepFaceMm": 1,
+          "retractedArmAfterCalibrationMm": 0.5,
+          "signedJawCorners": [
+            {
+              "actualStepFaceY": 8168.5,
+              "advanceMm": 9,
+              "contactJawBox": [
+                7585,
+                8168.5,
+                3715,
+                7595,
+                8177.5,
+                3725
+              ],
+              "positiveBeforeContact": true
+            },
+            {
+              "actualStepFaceY": 8176.5,
+              "advanceMm": 1,
+              "contactJawBox": [
+                7585,
+                8176.5,
+                3715,
+                7595,
+                8177.5,
+                3725
+              ],
+              "positiveBeforeContact": true
+            }
+          ],
+          "jawExtensionRangeMm": [
+            1,
+            9
+          ],
+          "retractedApproachTranslationYMm": 20,
+          "upperArmToJoinedMainMm": 25,
+          "minNominalRiserToFlangeYMm": 2,
+          "riserAfterCalibrationYMm": 1.5,
+          "conditionalGeometry": true
+        }
+      ],
+      "allNominalStationsFit": true,
+      "allPostPlankStationsFit": false,
+      "requiresBeforePlankOrAlternativeSurvey": true,
+      "scope": "Temporary two-level steel-edge / mid-height step-face gauge. Approach with upper sliding jaw retracted, contact exposed flange first then advance jaw to the actual mid-height step face; station west sweep can fail after independent plank setting/camber; only pre-plank nominal approach or separate as-built survey allowed. Requires no weld protrusion at witness station and calibrated rigid fixture before relying on datum transfer. Separate shutter setting and directly observed as-built cured grout face must meet whole signed budget. Proposed allocations only; no shop capability or form retention assumed.",
+      "instrumentCalibrationAndShopCapabilityAccepted": false,
+      "actualAchievementWitnessed": false
+    },
+    "sequence": [
+      "survey common flange/step datum before final joined T and masonry enclosure",
+      "fit local side shutter in native flange void and retain the remote run and end seams; establish separate form-pressure method",
+      "inspect flush near-face line against actual flange, set plank on its own datum, and survey both closure faces",
+      "pour/cure qualified closure without admitting structural bearing transfer; directly survey cured top edge and use separate flange datum witness and projected 4mm toe gauge before mast and upper masonry enclose access; if independent camber obscures the witness, require pre-pour evidence and alternative measured survey, not a hidden pass",
+      "withdraw temporary gauge from above/from west; no underside worker assumed; stop rather than pack if gauge or form-retention witness fails"
+    ],
+    "conditionalClear": true,
+    "strictGaugeAtSpecifiedWorstCase": false,
+    "allAsBuiltTolerancesAccepted": false,
+    "groutFillAndShearAccepted": false,
+    "scope": "The local shutter bounds an existing grout edge; this is not a new structural bearing or a continuous water/air seal. 5mm error is only a screening bound. The 4mm gauge fails its adverse corner: a tighter measured co-jig is necessary."
+  },
+  "material": {
+    "planeY": 11450,
+    "planeQ": 550,
+    "oldRoofDatumMm": 7100,
+    "currentRoofDatumMm": 7450,
+    "datumChangeMm": 350,
+    "route": {
+      "oldPolylineQZ": [
+        [
+          550,
+          6918.7591915328285
+        ],
+        [
+          550,
+          6640
+        ],
+        [
+          489.5,
+          6640
+        ],
+        [
+          489.5,
+          6513
+        ],
+        [
+          429.5,
+          6513
+        ],
+        [
+          429.5,
+          6300
+        ]
+      ],
+      "trialFlatPolylineQZ": [
+        [
+          550,
+          7268.7591915328285
+        ],
+        [
+          550,
+          6620
+        ],
+        [
+          429.5,
+          6620
+        ],
+        [
+          429.5,
+          6300
+        ]
+      ],
+      "actualRoofEndpointZMm": 7268.7591915328285,
+      "roofUndersideAtPlaneZMm": 7154.007887960729,
+      "roofMetalThicknessNormalMm": 1,
+      "normalAboveAVCLMm": 396.7,
+      "traverseSteelInterfaceBandZMm": [
+        6620,
+        7268.7591915328285
+      ],
+      "flatCeilingFinishMm": 6550,
+      "flatCeilingTopMm": 6620,
+      "ownerClearHeightMm": 2750,
+      "legacyCollectorBoxQZ": [
+        202.5,
+        6540,
+        462.5,
+        6680
+      ],
+      "legacyRouteReceiverDropMm": 37,
+      "legacyCollectorBelowFlatFinishMm": 10,
+      "flatReturnIntersectionLegacyMm": [
+        33,
+        1
+      ],
+      "flatReturnWithLegacyStockPass": false,
+      "historicalLowerReturnZMm": 6640,
+      "historicalCollectorFinishQ": 489.5,
+      "transformedHeadStock": [
+        {
+          "id": "portal-court/west/header",
+          "qRangeMm": [
+            3857.5,
+            3977.5
+          ],
+          "zRangeMm": [
+            6840,
+            6960
+          ],
+          "marginToBottomReturnMm": 3284.5
+        },
+        {
+          "id": "portal-court/east/header",
+          "qRangeMm": [
+            3857.5,
+            3977.5
+          ],
+          "zRangeMm": [
+            6840,
+            6960
+          ],
+          "marginToBottomReturnMm": 3284.5
+        },
+        {
+          "id": "portal-garden/west/header",
+          "qRangeMm": [
+            272.5,
+            392.5
+          ],
+          "zRangeMm": [
+            6840,
+            6960
+          ],
+          "marginToBottomReturnMm": 197
+        },
+        {
+          "id": "portal-garden/east/header",
+          "qRangeMm": [
+            272.5,
+            392.5
+          ],
+          "zRangeMm": [
+            6840,
+            6960
+          ],
+          "marginToBottomReturnMm": 197
+        }
+      ],
+      "transformedMastStock": [
+        {
+          "id": "portal-court/west",
+          "qRangeMm": [
+            3872.5,
+            3962.5
+          ],
+          "zRangeMm": [
+            3790,
+            6840
+          ],
+          "marginToBottomReturnMm": 3299.5
+        },
+        {
+          "id": "portal-court/east",
+          "qRangeMm": [
+            3872.5,
+            3962.5
+          ],
+          "zRangeMm": [
+            3790,
+            6840
+          ],
+          "marginToBottomReturnMm": 3299.5
+        },
+        {
+          "id": "portal-garden/west",
+          "qRangeMm": [
+            287.5,
+            377.5
+          ],
+          "zRangeMm": [
+            3790,
+            6840
+          ],
+          "marginToBottomReturnMm": 29
+        },
+        {
+          "id": "portal-garden/east",
+          "qRangeMm": [
+            287.5,
+            377.5
+          ],
+          "zRangeMm": [
+            3790,
+            6840
+          ],
+          "marginToBottomReturnMm": 29
+        }
+      ],
+      "flatReturnClearOfTransformedSteel": true,
+      "legacyCollectorDispositionRequired": true,
+      "mechanicallySupportedFlatReceiverAccepted": false
+    },
+    "fittedCollars": {
+      "profiles": [
+        {
+          "id": "rail-1",
+          "centreX": 4584,
+          "actualStock": [
+            {
+              "id": "rail-1/raised",
+              "rectXZ": [
+                4554,
+                6840,
+                4614,
+                6960
+              ],
+              "yMm": [
+                8142.5,
+                11607.5
+              ]
+            },
+            {
+              "id": "rail-1/lower",
+              "rectXZ": [
+                4554,
+                6660,
+                4614,
+                6700
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            },
+            {
+              "id": "rail-1/web",
+              "rectXZ": [
+                4578,
+                6700,
+                4590,
+                6840
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            }
+          ],
+          "stockContourXZ": [
+            [
+              4554,
+              6660
+            ],
+            [
+              4614,
+              6660
+            ],
+            [
+              4614,
+              6700
+            ],
+            [
+              4590,
+              6700
+            ],
+            [
+              4590,
+              6840
+            ],
+            [
+              4614,
+              6840
+            ],
+            [
+              4614,
+              6960
+            ],
+            [
+              4554,
+              6960
+            ],
+            [
+              4554,
+              6840
+            ],
+            [
+              4578,
+              6840
+            ],
+            [
+              4578,
+              6700
+            ],
+            [
+              4554,
+              6700
+            ]
+          ],
+          "openingContourXZ": [
+            [
+              4530,
+              6636
+            ],
+            [
+              4638,
+              6636
+            ],
+            [
+              4638,
+              6724
+            ],
+            [
+              4614,
+              6724
+            ],
+            [
+              4614,
+              6816
+            ],
+            [
+              4638,
+              6816
+            ],
+            [
+              4638,
+              6984
+            ],
+            [
+              4530,
+              6984
+            ],
+            [
+              4530,
+              6816
+            ],
+            [
+              4554,
+              6816
+            ],
+            [
+              4554,
+              6724
+            ],
+            [
+              4530,
+              6724
+            ]
+          ],
+          "outerFlangeContourXZ": [
+            [
+              4520,
+              6626
+            ],
+            [
+              4648,
+              6626
+            ],
+            [
+              4648,
+              6734
+            ],
+            [
+              4624,
+              6734
+            ],
+            [
+              4624,
+              6806
+            ],
+            [
+              4648,
+              6806
+            ],
+            [
+              4648,
+              6994
+            ],
+            [
+              4520,
+              6994
+            ],
+            [
+              4520,
+              6806
+            ],
+            [
+              4544,
+              6806
+            ],
+            [
+              4544,
+              6734
+            ],
+            [
+              4520,
+              6734
+            ]
+          ],
+          "openingBoxXZ": [
+            4530,
+            6636,
+            4638,
+            6984
+          ],
+          "outerFlangeBoundsXZ": [
+            4520,
+            6626,
+            4648,
+            6994
+          ],
+          "openingAreaMm2": 33168,
+          "rectangularBoundingAreaMm2": 37584,
+          "openingPerimeterMm": 1008,
+          "outerPerimeterMm": 1088,
+          "outerMinusOpeningAreaMm2": 10480,
+          "apertureSettingMm": 20,
+          "apertureMotionMm": 3,
+          "positiveInsertionMm": 1,
+          "flangeLandMm": 10,
+          "localFabricationMm": 1,
+          "flangeLandAfterTwoIndependentLocalSettingsMm": 8,
+          "concaveCorners": 4,
+          "splitSeamLengthsMm": [
+            10,
+            10
+          ],
+          "splitSheetX": 4584,
+          "splitRing": {
+            "halfTravelMm": 74,
+            "halves": [
+              {
+                "id": "west",
+                "polygonXZ": [
+                  [
+                    4584,
+                    6626
+                  ],
+                  [
+                    4520,
+                    6626
+                  ],
+                  [
+                    4520,
+                    6734
+                  ],
+                  [
+                    4544,
+                    6734
+                  ],
+                  [
+                    4544,
+                    6806
+                  ],
+                  [
+                    4520,
+                    6806
+                  ],
+                  [
+                    4520,
+                    6994
+                  ],
+                  [
+                    4584,
+                    6994
+                  ],
+                  [
+                    4584,
+                    6984
+                  ],
+                  [
+                    4530,
+                    6984
+                  ],
+                  [
+                    4530,
+                    6816
+                  ],
+                  [
+                    4554,
+                    6816
+                  ],
+                  [
+                    4554,
+                    6724
+                  ],
+                  [
+                    4530,
+                    6724
+                  ],
+                  [
+                    4530,
+                    6636
+                  ],
+                  [
+                    4584,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  4446,
+                  6626,
+                  4584,
+                  6994
+                ],
+                "translationX": 74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 166,
+                "minReserveToOtherMovedSteelAfterLocalMm": 178,
+                "sequentialNeighborGeometry": true
+              },
+              {
+                "id": "east",
+                "polygonXZ": [
+                  [
+                    4584,
+                    6626
+                  ],
+                  [
+                    4648,
+                    6626
+                  ],
+                  [
+                    4648,
+                    6734
+                  ],
+                  [
+                    4624,
+                    6734
+                  ],
+                  [
+                    4624,
+                    6806
+                  ],
+                  [
+                    4648,
+                    6806
+                  ],
+                  [
+                    4648,
+                    6994
+                  ],
+                  [
+                    4584,
+                    6994
+                  ],
+                  [
+                    4584,
+                    6984
+                  ],
+                  [
+                    4638,
+                    6984
+                  ],
+                  [
+                    4638,
+                    6816
+                  ],
+                  [
+                    4614,
+                    6816
+                  ],
+                  [
+                    4614,
+                    6724
+                  ],
+                  [
+                    4638,
+                    6724
+                  ],
+                  [
+                    4638,
+                    6636
+                  ],
+                  [
+                    4584,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  4584,
+                  6626,
+                  4722,
+                  6994
+                ],
+                "translationX": -74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 28,
+                "minReserveToOtherMovedSteelAfterLocalMm": 40,
+                "sequentialNeighborGeometry": true
+              }
+            ],
+            "scope": "Translate the half-ring monotonically toward the profile from the outside along X; aperture skips the entire set/motion stock envelope at all its z intervals. Sequential installation necessary; simultaneous half sweeps can overlap.",
+            "sequentialNeighborGeometry": true
+          },
+          "plateThicknessMm": 1,
+          "plateY": [
+            11450,
+            11451
+          ],
+          "transitionY": [
+            11410,
+            11450
+          ],
+          "transitionInsideStock": true,
+          "nearestThroughPlaneMemberEndMm": 96.5,
+          "throughPlaneMemberEndReserveMm": 72.5,
+          "throughPlaneMotionMm": 3,
+          "transitionDepthAfterSettingMotionMm": 16,
+          "minimumFlangeToCeilingMm": 5,
+          "minimumFlangeToRoofUndersideMm": 159.00788796072902,
+          "fit": true,
+          "trialTwoSplitPlateHalves": true,
+          "continuousFoldedOrFlexibleSealSpecified": false,
+          "actualFireAirVapourWaterSealAccepted": false
+        },
+        {
+          "id": "rail-2",
+          "centreX": 4816,
+          "actualStock": [
+            {
+              "id": "rail-2/raised",
+              "rectXZ": [
+                4786,
+                6840,
+                4846,
+                6960
+              ],
+              "yMm": [
+                8142.5,
+                11607.5
+              ]
+            },
+            {
+              "id": "rail-2/lower",
+              "rectXZ": [
+                4786,
+                6660,
+                4846,
+                6700
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            },
+            {
+              "id": "rail-2/web",
+              "rectXZ": [
+                4810,
+                6700,
+                4822,
+                6840
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            }
+          ],
+          "stockContourXZ": [
+            [
+              4786,
+              6660
+            ],
+            [
+              4846,
+              6660
+            ],
+            [
+              4846,
+              6700
+            ],
+            [
+              4822,
+              6700
+            ],
+            [
+              4822,
+              6840
+            ],
+            [
+              4846,
+              6840
+            ],
+            [
+              4846,
+              6960
+            ],
+            [
+              4786,
+              6960
+            ],
+            [
+              4786,
+              6840
+            ],
+            [
+              4810,
+              6840
+            ],
+            [
+              4810,
+              6700
+            ],
+            [
+              4786,
+              6700
+            ]
+          ],
+          "openingContourXZ": [
+            [
+              4762,
+              6636
+            ],
+            [
+              4870,
+              6636
+            ],
+            [
+              4870,
+              6724
+            ],
+            [
+              4846,
+              6724
+            ],
+            [
+              4846,
+              6816
+            ],
+            [
+              4870,
+              6816
+            ],
+            [
+              4870,
+              6984
+            ],
+            [
+              4762,
+              6984
+            ],
+            [
+              4762,
+              6816
+            ],
+            [
+              4786,
+              6816
+            ],
+            [
+              4786,
+              6724
+            ],
+            [
+              4762,
+              6724
+            ]
+          ],
+          "outerFlangeContourXZ": [
+            [
+              4752,
+              6626
+            ],
+            [
+              4880,
+              6626
+            ],
+            [
+              4880,
+              6734
+            ],
+            [
+              4856,
+              6734
+            ],
+            [
+              4856,
+              6806
+            ],
+            [
+              4880,
+              6806
+            ],
+            [
+              4880,
+              6994
+            ],
+            [
+              4752,
+              6994
+            ],
+            [
+              4752,
+              6806
+            ],
+            [
+              4776,
+              6806
+            ],
+            [
+              4776,
+              6734
+            ],
+            [
+              4752,
+              6734
+            ]
+          ],
+          "openingBoxXZ": [
+            4762,
+            6636,
+            4870,
+            6984
+          ],
+          "outerFlangeBoundsXZ": [
+            4752,
+            6626,
+            4880,
+            6994
+          ],
+          "openingAreaMm2": 33168,
+          "rectangularBoundingAreaMm2": 37584,
+          "openingPerimeterMm": 1008,
+          "outerPerimeterMm": 1088,
+          "outerMinusOpeningAreaMm2": 10480,
+          "apertureSettingMm": 20,
+          "apertureMotionMm": 3,
+          "positiveInsertionMm": 1,
+          "flangeLandMm": 10,
+          "localFabricationMm": 1,
+          "flangeLandAfterTwoIndependentLocalSettingsMm": 8,
+          "concaveCorners": 4,
+          "splitSeamLengthsMm": [
+            10,
+            10
+          ],
+          "splitSheetX": 4816,
+          "splitRing": {
+            "halfTravelMm": 74,
+            "halves": [
+              {
+                "id": "west",
+                "polygonXZ": [
+                  [
+                    4816,
+                    6626
+                  ],
+                  [
+                    4752,
+                    6626
+                  ],
+                  [
+                    4752,
+                    6734
+                  ],
+                  [
+                    4776,
+                    6734
+                  ],
+                  [
+                    4776,
+                    6806
+                  ],
+                  [
+                    4752,
+                    6806
+                  ],
+                  [
+                    4752,
+                    6994
+                  ],
+                  [
+                    4816,
+                    6994
+                  ],
+                  [
+                    4816,
+                    6984
+                  ],
+                  [
+                    4762,
+                    6984
+                  ],
+                  [
+                    4762,
+                    6816
+                  ],
+                  [
+                    4786,
+                    6816
+                  ],
+                  [
+                    4786,
+                    6724
+                  ],
+                  [
+                    4762,
+                    6724
+                  ],
+                  [
+                    4762,
+                    6636
+                  ],
+                  [
+                    4816,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  4678,
+                  6626,
+                  4816,
+                  6994
+                ],
+                "translationX": 74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 28,
+                "minReserveToOtherMovedSteelAfterLocalMm": 40,
+                "sequentialNeighborGeometry": true
+              },
+              {
+                "id": "east",
+                "polygonXZ": [
+                  [
+                    4816,
+                    6626
+                  ],
+                  [
+                    4880,
+                    6626
+                  ],
+                  [
+                    4880,
+                    6734
+                  ],
+                  [
+                    4856,
+                    6734
+                  ],
+                  [
+                    4856,
+                    6806
+                  ],
+                  [
+                    4880,
+                    6806
+                  ],
+                  [
+                    4880,
+                    6994
+                  ],
+                  [
+                    4816,
+                    6994
+                  ],
+                  [
+                    4816,
+                    6984
+                  ],
+                  [
+                    4870,
+                    6984
+                  ],
+                  [
+                    4870,
+                    6816
+                  ],
+                  [
+                    4846,
+                    6816
+                  ],
+                  [
+                    4846,
+                    6724
+                  ],
+                  [
+                    4870,
+                    6724
+                  ],
+                  [
+                    4870,
+                    6636
+                  ],
+                  [
+                    4816,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  4816,
+                  6626,
+                  4954,
+                  6994
+                ],
+                "translationX": -74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 166,
+                "minReserveToOtherMovedSteelAfterLocalMm": 178,
+                "sequentialNeighborGeometry": true
+              }
+            ],
+            "scope": "Translate the half-ring monotonically toward the profile from the outside along X; aperture skips the entire set/motion stock envelope at all its z intervals. Sequential installation necessary; simultaneous half sweeps can overlap.",
+            "sequentialNeighborGeometry": true
+          },
+          "plateThicknessMm": 1,
+          "plateY": [
+            11450,
+            11451
+          ],
+          "transitionY": [
+            11410,
+            11450
+          ],
+          "transitionInsideStock": true,
+          "nearestThroughPlaneMemberEndMm": 96.5,
+          "throughPlaneMemberEndReserveMm": 72.5,
+          "throughPlaneMotionMm": 3,
+          "transitionDepthAfterSettingMotionMm": 16,
+          "minimumFlangeToCeilingMm": 5,
+          "minimumFlangeToRoofUndersideMm": 159.00788796072902,
+          "fit": true,
+          "trialTwoSplitPlateHalves": true,
+          "continuousFoldedOrFlexibleSealSpecified": false,
+          "actualFireAirVapourWaterSealAccepted": false
+        },
+        {
+          "id": "rail-3",
+          "centreX": 7184,
+          "actualStock": [
+            {
+              "id": "rail-3/raised",
+              "rectXZ": [
+                7154,
+                6840,
+                7214,
+                6960
+              ],
+              "yMm": [
+                8142.5,
+                11607.5
+              ]
+            },
+            {
+              "id": "rail-3/lower",
+              "rectXZ": [
+                7154,
+                6660,
+                7214,
+                6700
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            },
+            {
+              "id": "rail-3/web",
+              "rectXZ": [
+                7178,
+                6700,
+                7190,
+                6840
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            }
+          ],
+          "stockContourXZ": [
+            [
+              7154,
+              6660
+            ],
+            [
+              7214,
+              6660
+            ],
+            [
+              7214,
+              6700
+            ],
+            [
+              7190,
+              6700
+            ],
+            [
+              7190,
+              6840
+            ],
+            [
+              7214,
+              6840
+            ],
+            [
+              7214,
+              6960
+            ],
+            [
+              7154,
+              6960
+            ],
+            [
+              7154,
+              6840
+            ],
+            [
+              7178,
+              6840
+            ],
+            [
+              7178,
+              6700
+            ],
+            [
+              7154,
+              6700
+            ]
+          ],
+          "openingContourXZ": [
+            [
+              7130,
+              6636
+            ],
+            [
+              7238,
+              6636
+            ],
+            [
+              7238,
+              6724
+            ],
+            [
+              7214,
+              6724
+            ],
+            [
+              7214,
+              6816
+            ],
+            [
+              7238,
+              6816
+            ],
+            [
+              7238,
+              6984
+            ],
+            [
+              7130,
+              6984
+            ],
+            [
+              7130,
+              6816
+            ],
+            [
+              7154,
+              6816
+            ],
+            [
+              7154,
+              6724
+            ],
+            [
+              7130,
+              6724
+            ]
+          ],
+          "outerFlangeContourXZ": [
+            [
+              7120,
+              6626
+            ],
+            [
+              7248,
+              6626
+            ],
+            [
+              7248,
+              6734
+            ],
+            [
+              7224,
+              6734
+            ],
+            [
+              7224,
+              6806
+            ],
+            [
+              7248,
+              6806
+            ],
+            [
+              7248,
+              6994
+            ],
+            [
+              7120,
+              6994
+            ],
+            [
+              7120,
+              6806
+            ],
+            [
+              7144,
+              6806
+            ],
+            [
+              7144,
+              6734
+            ],
+            [
+              7120,
+              6734
+            ]
+          ],
+          "openingBoxXZ": [
+            7130,
+            6636,
+            7238,
+            6984
+          ],
+          "outerFlangeBoundsXZ": [
+            7120,
+            6626,
+            7248,
+            6994
+          ],
+          "openingAreaMm2": 33168,
+          "rectangularBoundingAreaMm2": 37584,
+          "openingPerimeterMm": 1008,
+          "outerPerimeterMm": 1088,
+          "outerMinusOpeningAreaMm2": 10480,
+          "apertureSettingMm": 20,
+          "apertureMotionMm": 3,
+          "positiveInsertionMm": 1,
+          "flangeLandMm": 10,
+          "localFabricationMm": 1,
+          "flangeLandAfterTwoIndependentLocalSettingsMm": 8,
+          "concaveCorners": 4,
+          "splitSeamLengthsMm": [
+            10,
+            10
+          ],
+          "splitSheetX": 7184,
+          "splitRing": {
+            "halfTravelMm": 74,
+            "halves": [
+              {
+                "id": "west",
+                "polygonXZ": [
+                  [
+                    7184,
+                    6626
+                  ],
+                  [
+                    7120,
+                    6626
+                  ],
+                  [
+                    7120,
+                    6734
+                  ],
+                  [
+                    7144,
+                    6734
+                  ],
+                  [
+                    7144,
+                    6806
+                  ],
+                  [
+                    7120,
+                    6806
+                  ],
+                  [
+                    7120,
+                    6994
+                  ],
+                  [
+                    7184,
+                    6994
+                  ],
+                  [
+                    7184,
+                    6984
+                  ],
+                  [
+                    7130,
+                    6984
+                  ],
+                  [
+                    7130,
+                    6816
+                  ],
+                  [
+                    7154,
+                    6816
+                  ],
+                  [
+                    7154,
+                    6724
+                  ],
+                  [
+                    7130,
+                    6724
+                  ],
+                  [
+                    7130,
+                    6636
+                  ],
+                  [
+                    7184,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  7046,
+                  6626,
+                  7184,
+                  6994
+                ],
+                "translationX": 74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 166,
+                "minReserveToOtherMovedSteelAfterLocalMm": 178,
+                "sequentialNeighborGeometry": true
+              },
+              {
+                "id": "east",
+                "polygonXZ": [
+                  [
+                    7184,
+                    6626
+                  ],
+                  [
+                    7248,
+                    6626
+                  ],
+                  [
+                    7248,
+                    6734
+                  ],
+                  [
+                    7224,
+                    6734
+                  ],
+                  [
+                    7224,
+                    6806
+                  ],
+                  [
+                    7248,
+                    6806
+                  ],
+                  [
+                    7248,
+                    6994
+                  ],
+                  [
+                    7184,
+                    6994
+                  ],
+                  [
+                    7184,
+                    6984
+                  ],
+                  [
+                    7238,
+                    6984
+                  ],
+                  [
+                    7238,
+                    6816
+                  ],
+                  [
+                    7214,
+                    6816
+                  ],
+                  [
+                    7214,
+                    6724
+                  ],
+                  [
+                    7238,
+                    6724
+                  ],
+                  [
+                    7238,
+                    6636
+                  ],
+                  [
+                    7184,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  7184,
+                  6626,
+                  7322,
+                  6994
+                ],
+                "translationX": -74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 28,
+                "minReserveToOtherMovedSteelAfterLocalMm": 40,
+                "sequentialNeighborGeometry": true
+              }
+            ],
+            "scope": "Translate the half-ring monotonically toward the profile from the outside along X; aperture skips the entire set/motion stock envelope at all its z intervals. Sequential installation necessary; simultaneous half sweeps can overlap.",
+            "sequentialNeighborGeometry": true
+          },
+          "plateThicknessMm": 1,
+          "plateY": [
+            11450,
+            11451
+          ],
+          "transitionY": [
+            11410,
+            11450
+          ],
+          "transitionInsideStock": true,
+          "nearestThroughPlaneMemberEndMm": 96.5,
+          "throughPlaneMemberEndReserveMm": 72.5,
+          "throughPlaneMotionMm": 3,
+          "transitionDepthAfterSettingMotionMm": 16,
+          "minimumFlangeToCeilingMm": 5,
+          "minimumFlangeToRoofUndersideMm": 159.00788796072902,
+          "fit": true,
+          "trialTwoSplitPlateHalves": true,
+          "continuousFoldedOrFlexibleSealSpecified": false,
+          "actualFireAirVapourWaterSealAccepted": false
+        },
+        {
+          "id": "rail-4",
+          "centreX": 7416,
+          "actualStock": [
+            {
+              "id": "rail-4/raised",
+              "rectXZ": [
+                7386,
+                6840,
+                7446,
+                6960
+              ],
+              "yMm": [
+                8142.5,
+                11607.5
+              ]
+            },
+            {
+              "id": "rail-4/lower",
+              "rectXZ": [
+                7386,
+                6660,
+                7446,
+                6700
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            },
+            {
+              "id": "rail-4/web",
+              "rectXZ": [
+                7410,
+                6700,
+                7422,
+                6840
+              ],
+              "yMm": [
+                8202.5,
+                11547.5
+              ]
+            }
+          ],
+          "stockContourXZ": [
+            [
+              7386,
+              6660
+            ],
+            [
+              7446,
+              6660
+            ],
+            [
+              7446,
+              6700
+            ],
+            [
+              7422,
+              6700
+            ],
+            [
+              7422,
+              6840
+            ],
+            [
+              7446,
+              6840
+            ],
+            [
+              7446,
+              6960
+            ],
+            [
+              7386,
+              6960
+            ],
+            [
+              7386,
+              6840
+            ],
+            [
+              7410,
+              6840
+            ],
+            [
+              7410,
+              6700
+            ],
+            [
+              7386,
+              6700
+            ]
+          ],
+          "openingContourXZ": [
+            [
+              7362,
+              6636
+            ],
+            [
+              7470,
+              6636
+            ],
+            [
+              7470,
+              6724
+            ],
+            [
+              7446,
+              6724
+            ],
+            [
+              7446,
+              6816
+            ],
+            [
+              7470,
+              6816
+            ],
+            [
+              7470,
+              6984
+            ],
+            [
+              7362,
+              6984
+            ],
+            [
+              7362,
+              6816
+            ],
+            [
+              7386,
+              6816
+            ],
+            [
+              7386,
+              6724
+            ],
+            [
+              7362,
+              6724
+            ]
+          ],
+          "outerFlangeContourXZ": [
+            [
+              7352,
+              6626
+            ],
+            [
+              7480,
+              6626
+            ],
+            [
+              7480,
+              6734
+            ],
+            [
+              7456,
+              6734
+            ],
+            [
+              7456,
+              6806
+            ],
+            [
+              7480,
+              6806
+            ],
+            [
+              7480,
+              6994
+            ],
+            [
+              7352,
+              6994
+            ],
+            [
+              7352,
+              6806
+            ],
+            [
+              7376,
+              6806
+            ],
+            [
+              7376,
+              6734
+            ],
+            [
+              7352,
+              6734
+            ]
+          ],
+          "openingBoxXZ": [
+            7362,
+            6636,
+            7470,
+            6984
+          ],
+          "outerFlangeBoundsXZ": [
+            7352,
+            6626,
+            7480,
+            6994
+          ],
+          "openingAreaMm2": 33168,
+          "rectangularBoundingAreaMm2": 37584,
+          "openingPerimeterMm": 1008,
+          "outerPerimeterMm": 1088,
+          "outerMinusOpeningAreaMm2": 10480,
+          "apertureSettingMm": 20,
+          "apertureMotionMm": 3,
+          "positiveInsertionMm": 1,
+          "flangeLandMm": 10,
+          "localFabricationMm": 1,
+          "flangeLandAfterTwoIndependentLocalSettingsMm": 8,
+          "concaveCorners": 4,
+          "splitSeamLengthsMm": [
+            10,
+            10
+          ],
+          "splitSheetX": 7416,
+          "splitRing": {
+            "halfTravelMm": 74,
+            "halves": [
+              {
+                "id": "west",
+                "polygonXZ": [
+                  [
+                    7416,
+                    6626
+                  ],
+                  [
+                    7352,
+                    6626
+                  ],
+                  [
+                    7352,
+                    6734
+                  ],
+                  [
+                    7376,
+                    6734
+                  ],
+                  [
+                    7376,
+                    6806
+                  ],
+                  [
+                    7352,
+                    6806
+                  ],
+                  [
+                    7352,
+                    6994
+                  ],
+                  [
+                    7416,
+                    6994
+                  ],
+                  [
+                    7416,
+                    6984
+                  ],
+                  [
+                    7362,
+                    6984
+                  ],
+                  [
+                    7362,
+                    6816
+                  ],
+                  [
+                    7386,
+                    6816
+                  ],
+                  [
+                    7386,
+                    6724
+                  ],
+                  [
+                    7362,
+                    6724
+                  ],
+                  [
+                    7362,
+                    6636
+                  ],
+                  [
+                    7416,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  7278,
+                  6626,
+                  7416,
+                  6994
+                ],
+                "translationX": 74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 28,
+                "minReserveToOtherMovedSteelAfterLocalMm": 40,
+                "sequentialNeighborGeometry": true
+              },
+              {
+                "id": "east",
+                "polygonXZ": [
+                  [
+                    7416,
+                    6626
+                  ],
+                  [
+                    7480,
+                    6626
+                  ],
+                  [
+                    7480,
+                    6734
+                  ],
+                  [
+                    7456,
+                    6734
+                  ],
+                  [
+                    7456,
+                    6806
+                  ],
+                  [
+                    7480,
+                    6806
+                  ],
+                  [
+                    7480,
+                    6994
+                  ],
+                  [
+                    7416,
+                    6994
+                  ],
+                  [
+                    7416,
+                    6984
+                  ],
+                  [
+                    7470,
+                    6984
+                  ],
+                  [
+                    7470,
+                    6816
+                  ],
+                  [
+                    7446,
+                    6816
+                  ],
+                  [
+                    7446,
+                    6724
+                  ],
+                  [
+                    7470,
+                    6724
+                  ],
+                  [
+                    7470,
+                    6636
+                  ],
+                  [
+                    7416,
+                    6636
+                  ]
+                ],
+                "areaMm2": 5240,
+                "sweepXZ": [
+                  7416,
+                  6626,
+                  7554,
+                  6994
+                ],
+                "translationX": -74,
+                "minReserveToOtherFittedOuterLandAfterLocalMm": 166,
+                "minReserveToOtherMovedSteelAfterLocalMm": 178,
+                "sequentialNeighborGeometry": true
+              }
+            ],
+            "scope": "Translate the half-ring monotonically toward the profile from the outside along X; aperture skips the entire set/motion stock envelope at all its z intervals. Sequential installation necessary; simultaneous half sweeps can overlap.",
+            "sequentialNeighborGeometry": true
+          },
+          "plateThicknessMm": 1,
+          "plateY": [
+            11450,
+            11451
+          ],
+          "transitionY": [
+            11410,
+            11450
+          ],
+          "transitionInsideStock": true,
+          "nearestThroughPlaneMemberEndMm": 96.5,
+          "throughPlaneMemberEndReserveMm": 72.5,
+          "throughPlaneMotionMm": 3,
+          "transitionDepthAfterSettingMotionMm": 16,
+          "minimumFlangeToCeilingMm": 5,
+          "minimumFlangeToRoofUndersideMm": 159.00788796072902,
+          "fit": true,
+          "trialTwoSplitPlateHalves": true,
+          "continuousFoldedOrFlexibleSealSpecified": false,
+          "actualFireAirVapourWaterSealAccepted": false
+        }
+      ],
+      "gaps": [
+        {
+          "left": "rail-1",
+          "right": "rail-2",
+          "adjacentOuterFlangesAfterSettingMm": 102
+        },
+        {
+          "left": "rail-2",
+          "right": "rail-3",
+          "adjacentOuterFlangesAfterSettingMm": 2238
+        },
+        {
+          "left": "rail-3",
+          "right": "rail-4",
+          "adjacentOuterFlangesAfterSettingMm": 102
+        }
+      ],
+      "wallPlanSweeps": [
+        {
+          "profile": "rail-4",
+          "half": "east",
+          "wall": "rear-divider",
+          "sweepPlan": [
+            7416,
+            11450,
+            7554,
+            11451
+          ],
+          "corePlan": [
+            7552.5,
+            8167.5,
+            7692.5,
+            12000
+          ],
+          "finishedPlan": [
+            7525.5,
+            8167.5,
+            7719.5,
+            12000
+          ],
+          "coreMarginMm": -1.5,
+          "finishedMarginMm": -28.5,
+          "wallTopAndStagingAccepted": false
+        }
+      ],
+      "requiresPreWallOrMeasuredHeadClearance": true,
+      "apertureOffsetMm": 24,
+      "flangeOffsetMm": 34,
+      "transitionQ": [
+        550,
+        590
+      ],
+      "plateThicknessMm": 1,
+      "historicalPurlinCornersQZ": [
+        [
+          422.8107663889005,
+          6832.968807810009
+        ],
+        [
+          477.1892336110995,
+          6858.32590351445
+        ],
+        [
+          527.9034250199834,
+          6749.568969070052
+        ],
+        [
+          473.52495779778445,
+          6724.211873365611
+        ]
+      ],
+      "currentRecipePurlinCornersQZ": [
+        [
+          422.8107663889005,
+          7182.968807810008
+        ],
+        [
+          477.1892336110995,
+          7208.325903514451
+        ],
+        [
+          527.9034250199834,
+          7099.568969070053
+        ],
+        [
+          473.52495779778445,
+          7074.21187336561
+        ]
+      ],
+      "purlinToPlateAfter10AndThicknessMm": 11.096574980016612,
+      "finiteComparisonGeometry": true,
+      "sequence": [
+        "fit supported one-millimetre split plane frame to each surveyed steel profile with positive insertion before the adjacent head/wall receivers close",
+        "retain 10mm flange land at stepped contour and all reentrant corners; fit halves from either side before rigid adjacent sheet closure",
+        "reserve inward 40mm transition depth with no claimed boot material or connection; differential movement 3mm requires flexible/folded slip-compatible full-perimeter seal, not a rigid welded bridge fixed at both ends",
+        "connect supported roof tie at calculated AVCL level and mechanically supported flat ceiling receiver only after actual legacy collector disposition and qualified connection",
+        "test all four seams, corner continuity, water/drainage, fire and movement together; no access or seal acceptance from these trial dimensions"
+      ],
+      "thermalFireAirWaterMovementAccepted": false,
+      "fixingMaterialAndMethodAccepted": false,
+      "assemblyAccessAccepted": false
+    },
+    "flatProfiledReturnCandidate": true,
+    "actualHADMATReentryAccepted": false,
+    "actualLegacyStockRemovalAuthorized": false,
+    "scope": "No new material qualification. A 1mm finite split plate and 10mm land are geometrical trial dimensions, not a connection or seal; the inward transition corridor itself has no specified flexible assembly. Old 37mm receiver drop is incompatible with owner flat ceiling."
+  },
+  "cold": {
+    "retainedDistinctExitQ": [
+      -200,
+      -220
+    ],
+    "historicalExitZMm": [
+      7006.738468369001,
+      6913.88660674044
+    ],
+    "currentRecipeExitZMm": [
+      7356.738468369001,
+      7263.88660674044
+    ],
+    "historicalGutter": {
+      "qMm": [
+        -370,
+        -170
+      ],
+      "worldYMm": [
+        12370,
+        12170
+      ],
+      "bottomZMm": 6730,
+      "backCrestZMm": 6880,
+      "frontSpillZMm": 6840
+    },
+    "candidateGutter": {
+      "qMm": [
+        -370,
+        -170
+      ],
+      "worldYMm": [
+        12370,
+        12170
+      ],
+      "bottomZMm": 7080,
+      "backCrestZMm": 7230,
+      "frontSpillZMm": 7190
+    },
+    "oldTipToBackMm": [
+      126.73846836900066,
+      33.886606740439674
+    ],
+    "unchangedGutterTipToBackMm": [
+      476.73846836900066,
+      383.8866067404397
+    ],
+    "candidateTipToBackMm": [
+      126.73846836900066,
+      33.886606740439674
+    ],
+    "candidateMaintenanceSweepQ": [
+      -770,
+      -170
+    ],
+    "candidateMaintenanceSweepZ": [
+      6930,
+      7230
+    ],
+    "sameReceiverForBothExits": true,
+    "independentReceiverRedundancy": false,
+    "candidateSynchronousLevelChangeOnly": true,
+    "gutterSupportGeometryAndAccessAccepted": false,
+    "windCaptureAndCapacityAccepted": false,
+    "actualRWTReentryAccepted": false,
+    "scope": "Lift comparison reproduces only historical relative outlet geometry; cold support, access, drainage/cavity continuity, edge movement, wind capture and outlet geography are unqualified."
+  },
+  "held": {
+    "actualHADReentryAccepted": false,
+    "actualMATReentryAccepted": false,
+    "actualRWTReentryAccepted": false,
+    "physicalAcceptance": false,
+    "constructionReadiness": false,
+    "haunchBlob": "b224cff50fb7ae63fffa32c7bc5c17f2b77d7db3",
+    "railRenewalBlob": "9295239cbc361e7a2a4fcdf7df60548cc4543769",
+    "scope": "Held exact blob identities only; no live native reentry or transport recomputation in this interface lane."
+  },
+  "receipts": [
+    {
+      "stage": "coformed-closure",
+      "inputDigest": "b444f7cb71526cd1c714be4dea7a3a788a3aeacac3ec706d0af15d8a3e18f111",
+      "resultDigest": "52bf37ea7efbcfdbd791ee6e9db2d0319fd51306f5436c265cfa2b6ca75e4df5"
+    },
+    {
+      "stage": "profiled-material-return",
+      "inputDigest": "d0dc2cff3c6d4edd2c403d153f58c91482b0097af8902ab797f2572732c571f6",
+      "resultDigest": "780222b0ef8b44d042ad6c8234aa2d0d26e725c1d4db6563d3c547e8c6fc2bf8"
+    },
+    {
+      "stage": "cold-side-level-trial",
+      "inputDigest": "8e51d10ff394631790c14db47c08000bd0c104c927a47683c7efa593922eccb2",
+      "resultDigest": "cf4d271a74ec6127574d8afee031df93fc238ca317f3b60d01ad244748490e70"
+    },
+    {
+      "stage": "unchanged-haunch-and-renewal-holds",
+      "inputDigest": "bca8ad05ca40900ade19eeebedea89becc0e15cb695b7e377450f7527a4b5547",
+      "resultDigest": "ff64a7ca3855d7458c0800a872d73e68c58bbf86da4e83ce2c2a47373a4fad4d"
+    },
+    {
+      "stage": "inherited-independent-evidence",
+      "inputDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+      "resultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df"
+    }
+  ],
+  "previousEvidence": [],
+  "actualPhysicalApproval": false,
+  "actualStructuralAdequacy": false,
+  "constructionReadiness": false
+}
