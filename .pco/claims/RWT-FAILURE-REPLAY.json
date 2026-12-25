@@ -9,12 +9,12 @@
     "label": "rwt-independent-territory-successor-20261225"
   },
   "claimedAt": "2026-12-25T12:17:55.480Z",
-  "heartbeatAt": "2026-12-25T14:14:45.422Z",
-  "expiresAt": "2026-12-25T18:14:45.422Z",
+  "heartbeatAt": "2026-12-25T14:24:09.684Z",
+  "expiresAt": "2026-12-25T18:24:09.684Z",
   "checkpoint": {
-    "evidence": "Resumed exact held 042dd6be; applied Wick reviewed 8067822470 access patch with exact blob 5d5a930ba15b076012ccbf5a7b16350cea2bdb7a; three independent regeneration and rejection lanes started.",
-    "next": "Execute direct and saved negative controls, regenerate two private plates and three actual rim replay receipts, then exact new-head protected validation in Wick queue.",
-    "blocker": "Held head must not merge; real receiving survey and physical equipment evidence remain withheld."
+    "evidence": "Exact reviewed successor c01a076706bfeedf6bf9152480631047f525b7b1 tree 860625e594ab46a272a5d6bbba84444de74678fe; exact access blob 5d5a930; 268 RWT, full native 3/3, 36 saved replay attempts, strict TS, two plate checks and 3 rim bundles with 9 retained outputs, eight admitted unchanged documents.",
+    "next": "Observe normal fresh exact protected validation while retaining generation 17, coordinate Wick queue and fresh immediate canonical merge preflight only after exact green.",
+    "blocker": "Required exact protected validation pending; held 042dd6be never merge; physical site and equipment unknown, admission withheld."
   },
   "branch": "work/rwt-east-territory-binding-20261225-2",
   "predecessor": {
