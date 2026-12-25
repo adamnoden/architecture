@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-VALIDATION-MAINTENANCE",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c8c1f550-a7a7-4d57-ae78-9deb69a9a682",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T19:21:55.000Z",
-  "heartbeatAt": "2026-12-25T20:24:58.000Z",
-  "expiresAt": "2026-12-26T00:24:58.000Z",
+  "heartbeatAt": "2026-12-25T21:05:18.000Z",
+  "expiresAt": "2026-12-25T21:05:18.000Z",
   "checkpoint": {
     "evidence": "PR #1882 exact 9b866d38 independent scoped review PASS, early admission, publication, finite, native and ground succeeded on run 51836641139.",
     "next": "Wait for health and both final gates, then require fresh control:merge-check and expected-head merge."
@@ -37,5 +37,7 @@
       "next": "Monitor exact validation. Require green checks and immediate fresh canonical preflight, verify merged planned registration, then release as handoff."
     }
   },
-  "pr": 1882
+  "pr": 1882,
+  "releasedAt": "2026-12-25T21:05:18.000Z",
+  "releaseReason": "completed"
 }
