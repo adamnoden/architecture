@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-CI-VALIDATION-MAINTENANCE",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "c4ca681a-4742-4dc6-a0aa-7449634c053d",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-25T18:05:37.804Z",
+  "heartbeatAt": "2026-12-25T18:05:37.804Z",
+  "expiresAt": "2026-12-25T22:05:37.804Z",
+  "checkpoint": {
+    "evidence": "Issue #1880 recorded before CAS. No active claims, three dependencies complete.",
+    "next": "Register the single manual planned PCO/CCR/PUB node, generate three projections, verify protected checks and preflight, release as handoff."
+  },
+  "branch": "work/pco-ci-validation-maintenance-registry-20261225",
+  "note": "#1880 owner-authorized registry only, absent from main 9098e277. Temporary fail-closed dispatch acknowledged. Release as handoff."
+}
