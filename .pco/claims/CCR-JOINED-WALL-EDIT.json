@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T06:43:09.000Z",
-  "heartbeatAt": "2026-12-25T07:39:49.000Z",
-  "expiresAt": "2026-12-25T10:39:49.000Z",
+  "heartbeatAt": "2026-12-25T07:52:01.000Z",
+  "expiresAt": "2026-12-25T10:52:01.000Z",
   "branch": "work/ccr-joined-wall-edit-20261225",
   "note": "CCR/ADE explicitly assigned after #1867. One nominal joined partition edit and evidence only.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1868,
   "checkpoint": {
-    "evidence": "PR #1868 9d07ea7c on 9563cec7. Run 51748971614. Independent review, 84 scoped tests, TypeScript, 190 control tests, native receipts and all four Family Bath hashes passed locally.",
+    "evidence": "PR #1868 9d07ea7c on 9563cec7. Run 51748971614. Publication and PLT green. Independent byte-level review confirms ordinary parser and all pinned receipts.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release completed after verified merge."
   }
 }
