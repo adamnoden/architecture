@@ -1,0 +1,1462 @@
+{
+  "schema": "str-court-east-upper-reverse-replay/1",
+  "sourceIdentity": "a54ecf312bc32e419bafa34b5944403d425ca55990f234c37630b815f6216939",
+  "source": {
+    "nativeBasis": {
+      "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+      "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+      "caseDigest": "d4c46188aaa394ca8ce8f74706f52af5760c8d2cf1027b20aa03c8d272d911b8",
+      "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "files": {
+        "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+        "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+        "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+        "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+        "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+        "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+        "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+        "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+        "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+        "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+        "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+        "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+        "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+        "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+        "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+        "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+        "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+        "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+        "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+        "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+        "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+        "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+        "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+        "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+        "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+        "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+        "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+        "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+        "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+        "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+        "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+        "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+        "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+        "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+        "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+        "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+        "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+      }
+    },
+    "restraintRevision": "ff05c89e31d05c9c007135dce26fe0f6444b8057c421f8d0c3e5a82ccfe9f7de",
+    "joinedRevision": "a524effad20f04527df1742b7e718b8f2ae883c712dcb8f7770445898f9f8f99",
+    "mechanicalRevision": "2642db9d8b78bd3b36c75cc1366aa3f6f2349ea2dd2ae4793c97506326b8ce5f",
+    "cageRevision": "bd68fbd3411b6c1c0702a13e15d54aadc77073912d34febab657406fbfe1e34a",
+    "cageLayoutIdentity": "00b02c6b45e6ee54ffb85868bdcf37b0fc6b248dbf37890d2e7019db6f142100",
+    "axis": [
+      7880,
+      8082.5
+    ],
+    "tie": {
+      "axisXYMm": [
+        7880,
+        8082.5
+      ],
+      "grossDiameterMm": 40,
+      "settingEachMm": 10,
+      "connectorWidthMm": 70,
+      "connectorDepthMm": 60,
+      "access": "below",
+      "topZMm": 3659.6,
+      "bottomZMm": -450
+    },
+    "arm": [
+      7622.5,
+      8042.5,
+      3659.6,
+      7920,
+      8122.5,
+      3679.6
+    ],
+    "diaphragm": [
+      7622.5,
+      8042.5,
+      3490,
+      7642.5,
+      8122.5,
+      3659.6
+    ],
+    "portal": {
+      "id": "portal-court/east",
+      "end": {
+        "reactionXYMm": [
+          7540.625,
+          8082.5
+        ],
+        "steelContactXYXYMm": [
+          7458.75,
+          7979.6,
+          7622.5,
+          8185.4
+        ],
+        "padXYXYMm": [
+          7458.75,
+          7932.5,
+          7658.75,
+          8232.5
+        ],
+        "padTopZMm": 3460,
+        "padBottomZMm": 3260,
+        "wallCoreXMm": [
+          7458.75,
+          7786.25
+        ],
+        "wallExtentYMm": [
+          7750,
+          12000
+        ]
+      },
+      "steelTopZMm": 3679.6,
+      "steelBottomZMm": 3470,
+      "sectionId": "203x203x60 UC",
+      "section": {
+        "id": "203x203x60 UC",
+        "depthMm": 209.6,
+        "widthMm": 205.8,
+        "massKgM": 60,
+        "ixxCm4": 6162,
+        "iyyCm4": 2065,
+        "webThicknessMm": 9.4,
+        "flangeThicknessMm": 14.2,
+        "rootRadiusMm": 12.7,
+        "plasticModulusCm3": 660,
+        "warpingDm6": 0.197,
+        "torsionCm4": 49.1,
+        "areaCm2": 76.9
+      }
+    },
+    "host": {
+      "id": "east-gallery-north/P1",
+      "rect": [
+        7686.25,
+        7980,
+        9330,
+        8285
+      ],
+      "type": "solid-precast",
+      "direction": "EW",
+      "bearings": [
+        {
+          "supportId": "loggia-east-weather",
+          "nominalMm": 100,
+          "afterPositionLossMm": 75,
+          "centreMm": 7736.25
+        },
+        {
+          "supportId": "service-spine-wall",
+          "nominalMm": 100,
+          "afterPositionLossMm": 75,
+          "centreMm": 9280
+        }
+      ]
+    },
+    "opening": [
+      7825,
+      8027.5,
+      7935,
+      8137.5
+    ],
+    "trough": {
+      "id": "east-gallery-north/P1/formed-top-recess",
+      "rectXYXYMm": [
+        7686.25,
+        8027.5,
+        7935,
+        8137.5
+      ],
+      "depthMm": 75
+    },
+    "plankZ": [
+      3470,
+      3670
+    ],
+    "settingMm": 10,
+    "camberAndSettingMm": 50,
+    "upper": {
+      "neckSquare": 32,
+      "holeSquare": 34,
+      "flangeSquare": 56,
+      "flangeDepth": 8,
+      "bodySquare": 32,
+      "bodyDepth": 45,
+      "rodDiameter": 20,
+      "threadEngagement": 30,
+      "threadBoreDepth": 35.4
+    },
+    "upperWeb": {
+      "cheekBoxes": [
+        [
+          7520,
+          8065.8,
+          3505,
+          7622.5,
+          8077.8,
+          3645
+        ],
+        [
+          7520,
+          8087.2,
+          3505,
+          7622.5,
+          8099.2,
+          3645
+        ]
+      ],
+      "flatWeb": [
+        3496.8999999999996,
+        3652.7000000000003
+      ],
+      "boltCentres": [
+        [
+          7560,
+          8082.5,
+          3535
+        ],
+        [
+          7560,
+          8082.5,
+          3615
+        ],
+        [
+          7600,
+          8082.5,
+          3535
+        ],
+        [
+          7600,
+          8082.5,
+          3615
+        ]
+      ],
+      "boltEnvelopeY": [
+        8053.8,
+        8111.2
+      ],
+      "holeEdge": 13.5,
+      "toolWebReserve": 20.200000000000273,
+      "rootClearance": 7.700000000000273,
+      "minBoltSpacingMm": 40,
+      "toolDiaphClearanceMm": 5,
+      "toolToAdjacentHeadMm": 7.5,
+      "shopHoleCount": 4,
+      "fastenerRadialFit": 1,
+      "cheekToDiaph": true,
+      "cheekSeamFaceAreaMm2": 3360,
+      "armDiaphSeamFaceAreaMm2": 1600,
+      "topFlangeEndContactMm2": 1136,
+      "padVerticalGapMm": 45,
+      "plateHostGapMm": 43.75,
+      "geometry": true,
+      "weldOrFastenerResistanceAccepted": false
+    },
+    "oldCapture": {
+      "neck": [
+        7864,
+        8066.5,
+        7896,
+        8098.5
+      ],
+      "cut": [
+        7863,
+        8065.5,
+        7897,
+        8099.5
+      ],
+      "flange": [
+        7852,
+        8054.5,
+        7908,
+        8110.5
+      ],
+      "body": [
+        7864,
+        8066.5,
+        7896,
+        8098.5
+      ],
+      "mouthZ": 3614.6,
+      "upperRodTopZ": 3644.6,
+      "flangeZ": [
+        3679.6,
+        3687.6
+      ],
+      "bodyZ": [
+        3614.6,
+        3659.6
+      ],
+      "afterSettingGap": 12.400000000000091,
+      "shopNeckClearanceMm": 1,
+      "shopBodyInsertionClearanceMm": 1,
+      "coversAxis": true,
+      "flangeLedgeMm": 11,
+      "flangeBearingPlanMm2": 1980,
+      "armEdgeAfterHoleMm": 23,
+      "flangeContainmentMm": 12,
+      "bodyOpeningAfterSettingMm": 29,
+      "bodyOpeningAfterOpposingSettingMm": 19,
+      "threadEngagementMm": 30,
+      "threadBottomReserveMm": 5.399999999999999,
+      "upperRodEndClearOfCleatMm": 15,
+      "geometry": true,
+      "threadOrPlateResistanceAccepted": false
+    },
+    "oldAccess": {
+      "shaftPlan": [
+        7825,
+        8027.5,
+        7935,
+        8137.5
+      ],
+      "shaftClashes": [],
+      "shaftOpposingClashes": [
+        "rear-east",
+        "loggia-east-weather"
+      ],
+      "shaftClearToDryFaceAfterSettingMm": 1.75,
+      "sweepPlan": [
+        7840.844171325061,
+        8043.344171325061,
+        8191.482662464271,
+        8121.655828674939
+      ],
+      "sweepClashes": [],
+      "nominalClearGalleryAfterShaftMm": 1268,
+      "rodZ": [
+        520,
+        3644.6
+      ],
+      "rodLengthMm": 3124.6,
+      "stubTopZ": 470,
+      "preEngagementBottomZ": 490,
+      "preEngagementStubGapMm": 20,
+      "preEngagementAfterSettingMm": 10,
+      "tiltedBottomAtMouth": 501.89004634253206,
+      "tiltedBottomOffsetMm": 272.3268337893327,
+      "tiltedThroughOpeningReserveMm": 22.310940878717922,
+      "carriedJamNutSquareMm": 40,
+      "pivotZ": 3609.6,
+      "tipDiskClearanceMm": 4.128442572523419,
+      "pivotPlumbBottomZ": 485,
+      "pivotStubGapAfterSettingMm": 5,
+      "firstFixEastSweepMm": 311.4826624642712,
+      "openingDepthMm": 144.5999999999999,
+      "sleeveParkZ": [
+        360,
+        470
+      ],
+      "sleeveFinalZ": [
+        440,
+        550
+      ],
+      "sleeveTravelMm": 80,
+      "lowerNutZ": [
+        430,
+        440
+      ],
+      "upperNutZ": [
+        550,
+        560
+      ],
+      "engagementEachMm": 30,
+      "toolSquare": 70,
+      "openPanelZ": [
+        350,
+        630
+      ],
+      "toolReserveMm": 10,
+      "lowerThreadRunReserveMm": 10,
+      "geometry": true,
+      "threadPhaseAdjustmentAndHandlingHeld": true,
+      "finishedRenewalProved": false
+    },
+    "roomSweep": [
+      7840.844171325061,
+      8043.344171325061,
+      8191.482662464271,
+      8121.655828674939
+    ],
+    "movement": {
+      "scope": "bare upper bar between socket mouth and lower sleeve, not whole tie",
+      "probeMm": 10,
+      "freeLengthMm": 3064.6,
+      "straightChordTiltDeg": 0.18695939489618016,
+      "chordLengthIncreaseMm": 0.016315299518737447,
+      "rigidThreadedEnds": true,
+      "geometricRodOpeningReserveMm": 15,
+      "articulationOrSlipClaimed": false,
+      "operativeMovementAccepted": false,
+      "required": "signed imposed displacements/rotations, rod tension-bending, slack/preload, sleeve/web/cleat/pad contact and actual thread locking"
+    },
+    "bridge": [
+      7520,
+      7992.5,
+      3750,
+      8172.5,
+      8172.5,
+      3790
+    ],
+    "seatBoxes": [
+      {
+        "id": "west",
+        "kind": "steel",
+        "supportId": "portal-court/east",
+        "box": [
+          7520,
+          7992.5,
+          3679.6,
+          7600,
+          8172.5,
+          3750
+        ]
+      },
+      {
+        "id": "east",
+        "kind": "plank",
+        "supportId": "east-gallery-north/P1",
+        "box": [
+          7950,
+          7992.5,
+          3670,
+          8172.5,
+          8172.5,
+          3750
+        ]
+      },
+      {
+        "id": "south",
+        "kind": "direct-wall-trial",
+        "supportId": "loggia-east-weather",
+        "box": [
+          7570,
+          8245,
+          3460,
+          7675,
+          8287.5,
+          3750
+        ]
+      },
+      {
+        "id": "north",
+        "kind": "direct-wall-trial",
+        "supportId": "loggia-east-weather",
+        "box": [
+          7570,
+          8287.5,
+          3460,
+          7610,
+          8407.5,
+          3750
+        ]
+      }
+    ],
+    "lower": {
+      "axis": [
+        7880,
+        8082.5
+      ],
+      "plate": [
+        7835,
+        8030.5,
+        7925,
+        8134.5
+      ],
+      "plateZ": [
+        -555,
+        -535
+      ],
+      "nutCircumDiameter": 40,
+      "holeDiameter": 22,
+      "rodDiameter": 20,
+      "opposedNuts": true,
+      "upperNut": [
+        7860,
+        8062.5,
+        -535,
+        7900,
+        8102.5,
+        -515
+      ],
+      "lowerNut": [
+        7860,
+        8062.5,
+        -575,
+        7900,
+        8102.5,
+        -555
+      ],
+      "rodZMm": [
+        -580,
+        470
+      ],
+      "lowerDuct": [
+        7847.5,
+        8050,
+        -400,
+        7912.5,
+        8115,
+        -380
+      ],
+      "upperDuct": [
+        7835,
+        8032.5,
+        -380,
+        7912.5,
+        8132.5,
+        0
+      ],
+      "layoutIdentity": "00b02c6b45e6ee54ffb85868bdcf37b0fc6b248dbf37890d2e7019db6f142100"
+    },
+    "shaft": [
+      7835,
+      8032.5,
+      0,
+      7935,
+      8132.5,
+      2750
+    ],
+    "shaftFit": true,
+    "stemPartial": {
+      "nominal": {
+        "shiftTowardEastMm": 0,
+        "loadedLengthMm": 93.51331200520599,
+        "peakMpa": 2.1245415006382773,
+        "forceKn": 4.2217993846154105,
+        "centroidX": 7643.828895998265
+      },
+      "adverse": {
+        "shiftTowardEastMm": 10,
+        "loadedLengthMm": 63.51331200520599,
+        "peakMpa": 3.1280515209301507,
+        "forceKn": 4.2217993846154105,
+        "centroidX": 7653.828895998265
+      },
+      "actualResistanceAccepted": false
+    },
+    "retainedControls": [
+      {
+        "stage": "unrelated-source-unit",
+        "method": "str-court-east-joined-base/1",
+        "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+        "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "upperWeb",
+        "settingsDigest": "ba061ccd6a80500ecbe5651d8c683e2e08d2cae1254e8f9d1be298d3b5a7982e",
+        "resultDigest": "5795dbf3e437317cf5546e87f678f99c3239ba96937a30a9802bcbc9943fd476",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "groundAccess",
+        "settingsDigest": "221f754fc60cf3cd96036cc2671605c1834044be0f9332ca43ad8078abb5e7b9",
+        "resultDigest": "9cdb1a7789d06a5e90808b655da40e9c3834bfb3c6dc45c5dc10a24588a5f527",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "movement",
+        "settingsDigest": "4e0d8a8c5f29684b84b5a2d3dab1a8dfa1cd4bbfbbe36440b34dff193d1aa06c",
+        "resultDigest": "0adf9c5b73cd38fd6a4f6c5c41a790b0bf5e67ab9ed0c912a05f2d7bc059ea80",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "anchor-module",
+        "method": "str-court-east-anchor-cage/1",
+        "settingsDigest": "e19e49e76e22ba7149a6e9e862d10a80df0abb6ba960c326b173f7a3437c753d",
+        "resultDigest": "02616d6b81128202246b1def6c9ff7c189ac44779e1b4ef70fc7ff2c7e0c8eeb",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "starter-continuation",
+        "method": "str-court-east-anchor-cage/1",
+        "settingsDigest": "8dfc23e12a8f365028f999a57b1909b5aa066840360cfc4da966f33ca273d84b",
+        "resultDigest": "2d344f28aa340609aad5c8367bb9d1bb4f73c1a058a4c275ba94945589d45e50",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "bar-paths",
+        "method": "str-court-east-anchor-cage/1",
+        "settingsDigest": "ebf17182ede6f933340afe4349d41a7d2334169514a19bdd656e9cc000494ea3",
+        "resultDigest": "d2aea07978308950d6ea98b1cf292649f874b80018b0a4e94db4d92e8463aa69",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "finite-stock",
+        "method": "str-court-east-anchor-cage/1",
+        "settingsDigest": "cf8a408ec9a1a3279e554f5d7911a3b73f632cb0647c4dc60581916711cd42b4",
+        "resultDigest": "20803fc0497c37c049d090c1c2b2ad269b3b4aa84c6f39e073f4d978c10c411e",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "cover",
+        "method": "str-court-east-anchor-cage/1",
+        "settingsDigest": "dfee379032d5a35618a6b5ae12a815873a989cc442520e0765d676af7294c4b6",
+        "resultDigest": "03177c6b86e0e680466f67acf5645a678c45b7d08f091bc649eb0b42593e06ac",
+        "evidence": "comparison-only"
+      },
+      {
+        "stage": "first-fix-sweep",
+        "method": "str-court-east-anchor-cage/1",
+        "settingsDigest": "9b228666d573004a09bf0f6f0f4d05bd808520ddcea29a176d3b0a1f9fbdfa15",
+        "resultDigest": "627eb49e5cfd29856c4d2168fa81c6a2faf8807b0a77b1f2077e9308548fd7ec",
+        "evidence": "comparison-only"
+      }
+    ]
+  },
+  "candidate": {
+    "schema": "str-court-east-upper-reverse/1",
+    "id": "portal-court/east/keyed-upper-reverse-capture",
+    "units": "mm",
+    "scope": "shop geometry trial, not weld, mechanical product or tie resistance",
+    "collar": {
+      "enabled": true,
+      "squareMm": 56,
+      "depthMm": 7,
+      "holeSquareMm": 34,
+      "axialGapMm": 0.5,
+      "assembledGapToleranceMm": 0.25,
+      "centeringToleranceEachMm": 0.25,
+      "clockingToleranceDeg": 0.25,
+      "grooveMouthSquareMm": 42,
+      "grooveDepthMm": 4,
+      "closedSeam": true,
+      "flushWeldProjectionMm": 0
+    },
+    "shopSizeToleranceMm": 0.25,
+    "pairedArmToP1SetoutMaxMm": 10,
+    "captureTrialNormalKn": 1
+  },
+  "revision": "090024e8b630ebde36540d6fadb60e09d32e9c9664ecf860b5524a7ff7c3be80",
+  "checks": {
+    "capture": {
+      "axis": [
+        7880,
+        8082.5
+      ],
+      "neck": [
+        7864,
+        8066.5,
+        7896,
+        8098.5
+      ],
+      "body": [
+        7864,
+        8066.5,
+        3614.6,
+        7896,
+        8098.5,
+        3659.6
+      ],
+      "cut": [
+        7863,
+        8065.5,
+        7897,
+        8099.5
+      ],
+      "topFlange": [
+        7852,
+        8054.5,
+        3679.6,
+        7908,
+        8110.5,
+        3687.6
+      ],
+      "undersideCollar": [
+        7852,
+        8054.5,
+        3652.1,
+        7908,
+        8110.5,
+        3659.1
+      ],
+      "collarHole": [
+        7863,
+        8065.5,
+        7897,
+        8099.5
+      ],
+      "collarEnabled": true,
+      "grooveMouth": [
+        7859,
+        8061.5,
+        7901,
+        8103.5
+      ],
+      "grooveZ": [
+        3652.1,
+        3656.1
+      ],
+      "boreRoofZMm": 3650,
+      "mouthZMm": 3614.6,
+      "rodTopZMm": 3644.6,
+      "threadEngagementMm": 30,
+      "gapRangeMm": [
+        0.25,
+        0.75
+      ],
+      "nominalGapMm": 0.5,
+      "shopKeyInsertionMarginMm": 0.75,
+      "shopKeyMaximumPlayEachMm": 1.25,
+      "maximumKeyYawDeg": 4.710290291298227,
+      "maximumCollarClockingDeg": 0.25,
+      "yawCorrelatedTopHalfSpanMm": 30.33956692913386,
+      "yawAndShopClockingCollarHalfSpanMm": 30.721189468248376,
+      "cutAlwaysInsideFlange": true,
+      "cutAlwaysInsideCollar": true,
+      "collarAssemblyMarginMm": 0.42979513616161924,
+      "grooveRadialWidthMarginMm": 3.75,
+      "grooveSideStockMarginMm": 6.75,
+      "grooveRootLandMm": 2.5,
+      "maximumGrooveRootGapMm": 1.5,
+      "boreRoofWorstToleranceConsumesBothBodyDepthAndBoreDepthMm": 0.5,
+      "keyRemainsThroughArmAfterFullAxialTakeUp": true,
+      "seamClosedGeometricPerimeterMm": 128,
+      "grooveFlushBelowBody": true,
+      "collarAndGrooveToBoreRoofWorstMarginMm": 1.099999999999909,
+      "positiveWeldTopology": true,
+      "actualWeldEffectiveThroatFusionAndResistanceAccepted": false,
+      "topContainmentAfterShopToleranceMm": 9.66043307086602,
+      "collarContainmentAfterShopToleranceMm": 9.278810531751333,
+      "fullCapturedStockPlan": [
+        7849.278810531751,
+        8051.778810531751,
+        7910.721189468249,
+        8113.221189468249
+      ],
+      "apertureAfterOpposingSettingMm": 4.278810531751333,
+      "collectorReserveAfter50AndMaximumReverseTravelMm": 11.400000000000091,
+      "nominalTopBearingMm2": 1980,
+      "nominalBottomBearingMm2": 1980,
+      "minimumTopBearingBoundMm2": 1935,
+      "minimumBottomBearingBoundMm2": 1725.8494640263216,
+      "positiveTensionGeometry": true,
+      "positiveCompressionGeometry": true,
+      "positiveBothSignsGeometry": true,
+      "installationUnconditional": false,
+      "weldOrBearingResistanceAccepted": false,
+      "directions": {
+        "Tpositive": {
+          "bodyTravelUpRangeMm": [
+            0,
+            0
+          ],
+          "active": "top flange underside → cleat top",
+          "otherContact": "underside collar remains open",
+          "firstFaceZMm": 3679.6
+        },
+        "Tnegative": {
+          "bodyTravelUpRangeMm": [
+            0.25,
+            0.75
+          ],
+          "active": "body → continuous shop groove seam → underside collar top → cleat underside",
+          "otherContact": "top flange opens by the actual take-up",
+          "firstFaceZMm": 3659.6
+        },
+        "zero": {
+          "bodyTravelUpRangeMm": [
+            0,
+            0.75
+          ],
+          "active": "not prescribed; no preload, friction or simultaneous face credit"
+        }
+      }
+    },
+    "contact": {
+      "scope": "aligned direct axial contact samples under shop key play; all-yaw finite area bounded separately, not pressure or rotational law",
+      "nominal": {
+        "bodyAxis": [
+          7880,
+          8082.5
+        ],
+        "cut": [
+          7863,
+          8065.5,
+          7897,
+          8099.5
+        ],
+        "flange": [
+          7852,
+          8054.5,
+          7908,
+          8110.5
+        ],
+        "collar": [
+          7852,
+          8054.5,
+          7908,
+          8110.5
+        ],
+        "collarHole": [
+          7863,
+          8065.5,
+          7897,
+          8099.5
+        ],
+        "topCells": [
+          [
+            7852,
+            8054.5,
+            7863,
+            8065.5
+          ],
+          [
+            7852,
+            8065.5,
+            7863,
+            8099.5
+          ],
+          [
+            7852,
+            8099.5,
+            7863,
+            8110.5
+          ],
+          [
+            7863,
+            8054.5,
+            7897,
+            8065.5
+          ],
+          [
+            7863,
+            8099.5,
+            7897,
+            8110.5
+          ],
+          [
+            7897,
+            8054.5,
+            7908,
+            8065.5
+          ],
+          [
+            7897,
+            8065.5,
+            7908,
+            8099.5
+          ],
+          [
+            7897,
+            8099.5,
+            7908,
+            8110.5
+          ]
+        ],
+        "bottomCells": [
+          [
+            7852,
+            8054.5,
+            7863,
+            8065.5
+          ],
+          [
+            7852,
+            8065.5,
+            7863,
+            8099.5
+          ],
+          [
+            7852,
+            8099.5,
+            7863,
+            8110.5
+          ],
+          [
+            7863,
+            8054.5,
+            7897,
+            8065.5
+          ],
+          [
+            7863,
+            8099.5,
+            7897,
+            8110.5
+          ],
+          [
+            7897,
+            8054.5,
+            7908,
+            8065.5
+          ],
+          [
+            7897,
+            8065.5,
+            7908,
+            8099.5
+          ],
+          [
+            7897,
+            8099.5,
+            7908,
+            8110.5
+          ]
+        ],
+        "topAreaMm2": 1980,
+        "bottomAreaMm2": 1980
+      },
+      "top": {
+        "areaMm2": 1980,
+        "netCentroidXYMm": [
+          7880,
+          8082.5
+        ],
+        "loadCentroidXYMm": [
+          7880,
+          8082.5
+        ],
+        "firstMomentsKnm": [
+          0,
+          0
+        ],
+        "normalKn": 1,
+        "secondMomentsMm4": [
+          708180.0000000001,
+          708180.0000000001,
+          0
+        ],
+        "minimumMPa": 0.5050505050505051,
+        "maximumMPa": 0.5050505050505051,
+        "forceAndMomentResidual": [
+          0,
+          0,
+          0
+        ],
+        "fullFaceCompressionComparison": true,
+        "partialContactRequired": false,
+        "resultantOutsideEnvelope": false,
+        "actualPressureOrResistanceAccepted": false
+      },
+      "bottom": {
+        "areaMm2": 1980,
+        "netCentroidXYMm": [
+          7880,
+          8082.5
+        ],
+        "loadCentroidXYMm": [
+          7880,
+          8082.5
+        ],
+        "firstMomentsKnm": [
+          0,
+          0
+        ],
+        "normalKn": 1,
+        "secondMomentsMm4": [
+          708180.0000000001,
+          708180.0000000001,
+          0
+        ],
+        "minimumMPa": 0.5050505050505051,
+        "maximumMPa": 0.5050505050505051,
+        "forceAndMomentResidual": [
+          0,
+          0,
+          0
+        ],
+        "fullFaceCompressionComparison": true,
+        "partialContactRequired": false,
+        "resultantOutsideEnvelope": false,
+        "actualPressureOrResistanceAccepted": false
+      },
+      "cornerPlay": [
+        {
+          "bodyAxis": [
+            7878.75,
+            8081.25
+          ],
+          "top": {
+            "areaMm2": 1935,
+            "netCentroidXYMm": [
+              7877.992207687338,
+              8080.492207687338
+            ],
+            "loadCentroidXYMm": [
+              7878.75,
+              8081.25
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              687387.3239127857,
+              687387.3239127857,
+              -2944.082337214335
+            ],
+            "minimumMPa": 0.4567493627879109,
+            "maximumMPa": 0.5801983761308644,
+            "forceAndMomentResidual": [
+              0,
+              1.1368683772161602e-19,
+              1.1368683772161602e-19
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          },
+          "bottom": {
+            "areaMm2": 1834.5,
+            "netCentroidXYMm": [
+              7877.979328495503,
+              8080.479328495503
+            ],
+            "loadCentroidXYMm": [
+              7878.75,
+              8081.25
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              668990.8918790404,
+              668990.8918790404,
+              -2533.4049959596086
+            ],
+            "minimumMPa": 0.48184420412056483,
+            "maximumMPa": 0.6107794692239876,
+            "forceAndMomentResidual": [
+              0,
+              0,
+              0
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          }
+        },
+        {
+          "bodyAxis": [
+            7878.75,
+            8083.75
+          ],
+          "top": {
+            "areaMm2": 1935,
+            "netCentroidXYMm": [
+              7877.992207687338,
+              8084.507792312662
+            ],
+            "loadCentroidXYMm": [
+              7878.75,
+              8083.75
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              687387.3239127856,
+              687387.3239127857,
+              2944.0823372143495
+            ],
+            "minimumMPa": 0.4567493627879109,
+            "maximumMPa": 0.5801983761308644,
+            "forceAndMomentResidual": [
+              0,
+              0,
+              0
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          },
+          "bottom": {
+            "areaMm2": 1834.5,
+            "netCentroidXYMm": [
+              7877.979328495503,
+              8084.520671504497
+            ],
+            "loadCentroidXYMm": [
+              7878.75,
+              8083.75
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              668990.8918790404,
+              668990.8918790404,
+              2533.4049959596014
+            ],
+            "minimumMPa": 0.48184420412056483,
+            "maximumMPa": 0.6107794692239876,
+            "forceAndMomentResidual": [
+              0,
+              0,
+              0
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          }
+        },
+        {
+          "bodyAxis": [
+            7881.25,
+            8081.25
+          ],
+          "top": {
+            "areaMm2": 1935,
+            "netCentroidXYMm": [
+              7882.007792312662,
+              8080.492207687338
+            ],
+            "loadCentroidXYMm": [
+              7881.25,
+              8081.25
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              687387.3239127856,
+              687387.3239127856,
+              2944.0823372143423
+            ],
+            "minimumMPa": 0.4567493627879109,
+            "maximumMPa": 0.5801983761308644,
+            "forceAndMomentResidual": [
+              0,
+              0,
+              0
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          },
+          "bottom": {
+            "areaMm2": 1834.5,
+            "netCentroidXYMm": [
+              7882.020671504497,
+              8080.479328495503
+            ],
+            "loadCentroidXYMm": [
+              7881.25,
+              8081.25
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              668990.8918790403,
+              668990.8918790405,
+              2533.4049959596014
+            ],
+            "minimumMPa": 0.48184420412056483,
+            "maximumMPa": 0.6107794692239876,
+            "forceAndMomentResidual": [
+              0,
+              0,
+              0
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          }
+        },
+        {
+          "bodyAxis": [
+            7881.25,
+            8083.75
+          ],
+          "top": {
+            "areaMm2": 1935,
+            "netCentroidXYMm": [
+              7882.007792312662,
+              8084.507792312662
+            ],
+            "loadCentroidXYMm": [
+              7881.25,
+              8083.75
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              687387.3239127856,
+              687387.3239127859,
+              -2944.0823372143495
+            ],
+            "minimumMPa": 0.4567493627879109,
+            "maximumMPa": 0.5801983761308644,
+            "forceAndMomentResidual": [
+              0,
+              0,
+              -1.1368683772161602e-19
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          },
+          "bottom": {
+            "areaMm2": 1834.5,
+            "netCentroidXYMm": [
+              7882.020671504497,
+              8084.520671504497
+            ],
+            "loadCentroidXYMm": [
+              7881.25,
+              8083.75
+            ],
+            "firstMomentsKnm": [
+              0,
+              0
+            ],
+            "normalKn": 1,
+            "secondMomentsMm4": [
+              668990.8918790403,
+              668990.8918790404,
+              -2533.4049959596014
+            ],
+            "minimumMPa": 0.48184420412056483,
+            "maximumMPa": 0.6107794692239876,
+            "forceAndMomentResidual": [
+              0,
+              1.1368683772161602e-19,
+              0
+            ],
+            "fullFaceCompressionComparison": true,
+            "partialContactRequired": false,
+            "resultantOutsideEnvelope": false,
+            "actualPressureOrResistanceAccepted": false
+          }
+        }
+      ],
+      "addedCoupleRejectsGrossFullContact": {
+        "areaMm2": 1980,
+        "netCentroidXYMm": [
+          7880,
+          8082.5
+        ],
+        "loadCentroidXYMm": [
+          7910,
+          8082.5
+        ],
+        "firstMomentsKnm": [
+          0.03,
+          0
+        ],
+        "normalKn": 1,
+        "secondMomentsMm4": [
+          708180.0000000001,
+          708180.0000000001,
+          0
+        ],
+        "minimumMPa": -0.6810886121230947,
+        "maximumMPa": 1.6911896222241047,
+        "forceAndMomentResidual": [
+          0,
+          0,
+          0
+        ],
+        "fullFaceCompressionComparison": false,
+        "partialContactRequired": false,
+        "resultantOutsideEnvelope": true,
+        "actualPressureOrResistanceAccepted": false
+      },
+      "joinedSouthPartialRetained": {
+        "nominal": {
+          "shiftTowardEastMm": 0,
+          "loadedLengthMm": 93.51331200520599,
+          "peakMpa": 2.1245415006382773,
+          "forceKn": 4.2217993846154105,
+          "centroidX": 7643.828895998265
+        },
+        "adverse": {
+          "shiftTowardEastMm": 10,
+          "loadedLengthMm": 63.51331200520599,
+          "peakMpa": 3.1280515209301507,
+          "forceKn": 4.2217993846154105,
+          "centroidX": 7653.828895998265
+        },
+        "actualResistanceAccepted": false
+      },
+      "actualPartialOrFullBearingResistanceAccepted": false
+    },
+    "assembly": {
+      "sequence": [
+        "Shop insert keyed body from above into 34-square cut; present collar from below before arm/module installation, jig collar to body and gauge both faces with removable radial split shim; make continuous underside groove seam while socket remains undrilled. Remove shim, machine bore/thread from open lower mouth after complete joining; inspect and re-gauge fit/axial travel and flush seam.",
+        "Assemble checked cleat/web cheeks and fasteners to UC before erection; preserve real web/bolt tool access outside P1.",
+        "Place P1 on its existing two wall bearing reservations before UC/cleat lowering, not over a preinstalled arm; survey both P1 trough and portal support positions. Actual reduced-depth wall bearings and construction stability held.",
+        "Lift complete UC + cleat module vertically down only with measured arm/P1 paired set-out. Do not translate collar/body across the adverse trough floor. Opposite beam-end access, full member erection, wall temporary stability and lifting engineering remain required.",
+        "With shaft and ceiling open and joined collector absent, hold the upper flange seated with temporary tooling from above; install retained segmented rod from below at 5 degrees east with travelling nut, pivot and engage original mouth. Survey and align upper/lower thread axes before sleeve engagement; tighten and lock by qualified procedure.",
+        "Fit separate joined gravity seats/base after connector engagement and release the temporary tools; do not bed the collector on receiver flange. Fit the dry envelope only after the sleeve is locked."
+      ],
+      "collarCanBePlacedBeforeSeam": true,
+      "onePieceOpposedFlangeCannotPassKeyCut": true,
+      "shopSeamBeforeThreadMachining": true,
+      "fieldWeldOrBlindCollarBoltRequired": false,
+      "armInP1": [
+        7686.25,
+        8042.5,
+        7920,
+        8122.5
+      ],
+      "nominalArmToTroughMm": 15,
+      "afterPairedSetoutMm": 5,
+      "afterIndependentOpposing20Mm": -5,
+      "independentArmP1Fit": false,
+      "pairedSetoutMaximumMm": 10,
+      "pairedSetoutGaugeRequired": true,
+      "pairedSetoutSiteEvidenceAccepted": false,
+      "p1IndependentBearingReservations": true,
+      "p1BearingReservations": [
+        {
+          "supportId": "loggia-east-weather",
+          "nominalMm": 100,
+          "afterPositionLossMm": 75,
+          "centreMm": 7736.25
+        },
+        {
+          "supportId": "service-spine-wall",
+          "nominalMm": 100,
+          "afterPositionLossMm": 75,
+          "centreMm": 9280
+        }
+      ],
+      "armToAdverseTroughBottomMm": 14.599999999999909,
+      "UCBodyToP1AfterOpposingMm": 43.75,
+      "diaphragmToP1AfterOpposingMm": 23.75,
+      "bodySlideAcrossAdverseTroughMarginMm": -30.40000000000009,
+      "horizontalCleatSlideRejected": true,
+      "dropP1OverPreinstalledArmRejected": true,
+      "localVerticalModuleDropConditional": true,
+      "fullUCWestEndErectionAndTemporaryWorksAccepted": false,
+      "retainedFirstFix": {
+        "rodLengthMm": 3124.6,
+        "shaft": [
+          7835,
+          8032.5,
+          0,
+          7935,
+          8132.5,
+          2750
+        ],
+        "shaftFit": true,
+        "tiltSweepPlan": [
+          7840.844171325061,
+          8043.344171325061,
+          8191.482662464271,
+          8121.655828674939
+        ],
+        "firstFixEastSweepMm": 311.4826624642712,
+        "pivotZ": 3609.6,
+        "pivotStubGapAfterSettingMm": 5,
+        "rodTipBelowMouthUnchanged": true,
+        "throughOpeningReserveMm": 22.310940878717922,
+        "additionalIndependentSettingAndKeyOffsetReserveMm": 11.060940878717922,
+        "upperFlangeSeatedByTemporaryToolBeforeCollectorRequired": true,
+        "toolEnvelopeMm": 70,
+        "shaftToolReserveAfterOpposingMm": -5,
+        "wetSealFireAndFinishedRenewalAccepted": false
+      }
+    },
+    "movement": {
+      "scope": "axial take-up is manufactured movement only, not imposed building displacement/rotation solution",
+      "verticalTakeUpRangeMm": [
+        0.25,
+        0.75
+      ],
+      "lateralShopPlayEachMm": 1.25,
+      "threadedBothEndsRigid": true,
+      "independentUpperLowerSettingDifferenceMm": 20,
+      "straightChordTiltAtIndependent20Deg": 0.37391480856148046,
+      "straightChordLengthIncreaseMm": 0.06526067693039295,
+      "coaxialThreadPilotAndAssembledMovementProved": false,
+      "firstFixAxisSurveyAndAdjustmentRequired": true,
+      "operatingArticulationClaimed": false,
+      "grossUnrestrainedComparison": {
+        "lengthMm": 3064.6,
+        "grossDiameterMm": 20,
+        "radiusOfGyrationMm": 5,
+        "slendernessLOverR": 612.92,
+        "unqualifiedMaterialEndRestraintImperfectionThreadRootAndIntermediateBracing": true,
+        "compressionResistanceAccepted": false
+      },
+      "fullReversibleLoadPathAccepted": false
+    }
+  },
+  "receipts": [
+    {
+      "stage": "capture",
+      "settingsDigest": "af2f48e36c54f7999b1bdad2d48a79476502d92bd556a2161e13cbfcf4c585cb",
+      "resultDigest": "940cce368ff64782841f27b0e6b367349d2d3b3a5bf107d6ba3f6e26e35aad4e",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "contact",
+      "settingsDigest": "060173c4cd30d5a98fe5304bc3abb862a1930476c32a6ed2268ab06d527647e8",
+      "resultDigest": "67a6984d9f37e19b31a16303a919f9e4111e3680e29a4a8a31727adcd30f863c",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "assembly",
+      "settingsDigest": "5dbf25d9e7621559bf3244b5ebea9af0480c0177cb3919ff8b85f781cc9a52d8",
+      "resultDigest": "e71d35a982fd25bd97546998590500c1ee5fbacae1b333ee8fab30db7a8ffce4",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "movement",
+      "settingsDigest": "003278011e38ba6c9d583eb811f3d740070d8a3a35ffafabe370ac27f80f0a3d",
+      "resultDigest": "b9f87e2282172d31f28004bc0ab702863b1de9195fae57f0f29b70c70a6ae182",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "unchanged",
+      "settingsDigest": "5e64c39e004ec10a1f157ff22213c6ffd385ab040b3f6ce862470806f6c80751",
+      "resultDigest": "5e64c39e004ec10a1f157ff22213c6ffd385ab040b3f6ce862470806f6c80751",
+      "evidence": "comparison-only"
+    }
+  ],
+  "previousEvidence": [],
+  "holds": [
+    "local vertical module route conditional on measured paired set-out and temporary works; independent placement fails",
+    "actual positive groove joint/weld effective throat and inspection, socket machining, locking, neck/key/arm strength and contact",
+    "no qualified reversed thrust capacity of the long Ø20 gross rod; instability, movement and contact activation unresolved",
+    "no accepted upper-to-lower coaxial setting, finished renewal, dry/fire/thermal seal or whole P1 trimmer reinforcement",
+    "retained gravity partial bearing and lower cage are comparison evidence only"
+  ],
+  "completeSignedPathAccepted": false,
+  "structuralAdequacyAccepted": false,
+  "constructionReadiness": false
+}
