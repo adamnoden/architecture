@@ -9,12 +9,12 @@
     "label": "giga-ias-low-station-20261225"
   },
   "claimedAt": "2026-12-25T11:41:28.142Z",
-  "heartbeatAt": "2026-12-25T12:06:35.087Z",
-  "expiresAt": "2026-12-25T12:51:35.087Z",
+  "heartbeatAt": "2026-12-25T12:08:10.383Z",
+  "expiresAt": "2026-12-25T12:53:10.383Z",
   "checkpoint": {
-    "evidence": "Draft #1877 exact head d622088eae1cdcbed010188f3c53ae43a256e5de / tree a5c1971f0a1eb71d25fafa52564ed75003d0d440 / predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and 3 SVG renders pass; 23 focused tests prior pass, final rerun underway. Wick coordination #1874 comment 8065534431. Main progressed only CI shadow #1871.",
-    "next": "Keep #1877 draft; coordinate Wick and exact protected CI; resolve hall trim, global escape and fitted tool/support/isolation evidence before any adoption. Preserve lamp-first and former negative receipts.",
-    "blocker": "Original X800 hall presenter overlaps escape by 47.05 mm; shifted X1150 plus hypothetical 40 mm landing has local 26.96 mm reserve only, global fixed 17.5 mm, trim overlap 3532.24 mm2. Actual fitted port, independent isolation continuity, protection and supported renewal unproved. No physical acceptance."
+    "evidence": "Draft #1877 exact d622088eae1cdcbed010188f3c53ae43a256e5de tree a5c1971f0a1eb71d25fafa52564ed75003d0d440, predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and three SVG renders, 23/23 exact focused tests and strict TS exit 0; final review #1877 comment 8065573078. Exact CI runs 51782309087/51782309083/51782309115 pending. Main 0d9940a8 only CI shadow; no overlapping paths. Wick merge hold #1874 comment 8065534431.",
+    "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
+    "blocker": "Original X800 presenter overlaps escape 47.05 mm. Shifted X1150 + hypothetical 40 mm landing only local 26.96 mm reserve; global fixed 17.5 mm and 3532.24 mm2 trim overlap. Fitted port/liner, protection, independent isolation and supported renewal unproved. No physical acceptance."
   },
   "branch": "work/giga-ias-low-station-20261225",
   "predecessor": {
