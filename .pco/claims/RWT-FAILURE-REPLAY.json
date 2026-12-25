@@ -9,8 +9,8 @@
     "label": "rwt-east-independent-territory-20261225"
   },
   "claimedAt": "2026-12-25T11:09:29.082Z",
-  "heartbeatAt": "2026-12-25T11:09:29.082Z",
-  "expiresAt": "2026-12-25T11:54:29.082Z",
+  "heartbeatAt": "2026-12-25T11:31:13.756Z",
+  "expiresAt": "2026-12-25T12:16:13.756Z",
   "branch": "work/rwt-east-independent-territory-20261225",
   "predecessor": {
     "leaseId": "c832020f-868f-4d79-b30b-1c8b1a7cd0e7",
@@ -28,5 +28,10 @@
       "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
       "blocker": "Physical RWT validation remains independently open."
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote checkpoint 20042a917a3e17da92e19e7096bb08cfb0e3a355 tree 9932fa2bd903e8647dc7fc597fda95e2b6c37b45; native RWT 246/246, direct 7/7.",
+    "next": "Finish frozen saved replay and dimensioned compiler plate, publish draft PR and verify protected CI.",
+    "blocker": "Physical site/receiving and clearing holds; local full typecheck SIGKILL."
   }
 }
