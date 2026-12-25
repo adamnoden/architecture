@@ -1,27 +1,22 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 15,
-  "state": "released",
-  "leaseId": "c832020f-868f-4d79-b30b-1c8b1a7cd0e7",
+  "generation": 16,
+  "state": "claimed",
+  "leaseId": "e9b2f563-19ed-490d-bc65-26bfb5c0ebdf",
   "holder": {
     "kind": "chatgpt",
-    "label": "rwt-east-territory-20261220"
+    "label": "rwt-east-independent-territory-20261225"
   },
-  "claimedAt": "2026-12-20T13:57:51.456Z",
-  "heartbeatAt": "2026-12-20T15:23:15.645Z",
-  "expiresAt": "2026-12-20T15:23:15.645Z",
-  "branch": "work/rwt-east-territory-20261220",
+  "claimedAt": "2026-12-25T11:09:29.082Z",
+  "heartbeatAt": "2026-12-25T11:09:29.082Z",
+  "expiresAt": "2026-12-25T11:54:29.082Z",
+  "branch": "work/rwt-east-independent-territory-20261225",
   "predecessor": {
-    "leaseId": "7963ff05-4fa4-4f45-b0f2-1c3c68ed536b",
-    "generation": 14,
-    "branch": "work/wick-rwt-native-fault-regression-20261216",
-    "pr": 1824,
-    "checkpoint": {
-      "evidence": "Exact PR head 2f76f1939966: focused downstream/warning 3/3; four protected jobs passing at 20:40 UTC.",
-      "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
-      "blocker": "Physical RWT validation remains independently open."
-    }
+    "leaseId": "c832020f-868f-4d79-b30b-1c8b1a7cd0e7",
+    "generation": 15,
+    "branch": "work/rwt-east-territory-20261220",
+    "pr": 1827
   },
   "recoverySource": {
     "leaseId": "7963ff05-4fa4-4f45-b0f2-1c3c68ed536b",
@@ -33,8 +28,5 @@
       "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
       "blocker": "Physical RWT validation remains independently open."
     }
-  },
-  "pr": 1827,
-  "releasedAt": "2026-12-20T15:23:15.645Z",
-  "releaseReason": "handoff"
+  }
 }
