@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T06:43:09.000Z",
-  "heartbeatAt": "2026-12-25T09:05:04.000Z",
-  "expiresAt": "2026-12-25T12:05:04.000Z",
+  "heartbeatAt": "2026-12-25T09:17:16.000Z",
+  "expiresAt": "2026-12-25T12:17:16.000Z",
   "branch": "work/ccr-joined-wall-edit-20261225",
   "note": "CCR/ADE explicitly assigned after #1867. One nominal joined partition edit and evidence only.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1868,
   "checkpoint": {
-    "evidence": "PR #1868 9d07ea7c on 9563cec7. Run 51748971614. 09:05 UTC, still monitoring full health. 25 successful checks and no failures on the corrected head.",
+    "evidence": "PR #1868 9d07ea7c on 9563cec7. Run 51748971614. 09:17 UTC. Confirmed health job active on unchanged source, all other workflows passed.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release completed after verified merge."
   }
 }
