@@ -275,12 +275,27 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   assert.equal(sha(saved), '0b07cffd33f3f81d143b62c4b2eb24eb25c285c83ac87a1b36a62d9d2be50173')
   await assert.rejects(compileEngineeringDocument(JSON.parse(saved)), /Stale engineering source or implementation binding/)
 
-  // Review only this implementation change. Fail closed on any other wrapper drift.
+  // Refresh only the reviewed wrapper identities. Fail closed on any other wrapper drift.
   const { document } = await fixture()
   const rebound = JSON.parse(saved)
   const path = 'compiler/reference-house/current-design/stair-route.ts'
   assert.equal(rebound.bindings.implementations[path], '051d3d8a2ec141f095363606a9b3882f36570eff')
   rebound.bindings.implementations[path] = 'c2f0bf5e4ca526bbc063b6850283615207c46b94'
+  // The Plant comparison adds one implementation and changes the shared compiler and eight consumer digests.
+  Object.assign(rebound.bindings.disciplines, {
+    'had-closed-service-floor': '0ed3aa9a9ba2be2680eeaf5e21710b91f0f4bfc7b18bfccb2fbd10b2e9e5e3bd',
+    'had-fixed-inlet-arrangement': 'f7911015752505ed2b12f58420999b05a926e2cd07552af65fef19cc1bdf6885',
+    'ias-study-lighting': '40a1d02198c6b6931fca99bcfcf81729915249e84bb21abfd0ffe821ec386fb4',
+    'ias-study-room-perspective': 'f4820ebd02dec9a1e8cb4ad5093724c9b26bf5a40e6a0419e6c495adf68e11e3',
+    'oas-window-replacement': 'f91f002986f4ee4796acbd5b4148b353becf8155441f185bca47770ce8812c10',
+    'str-masonry-frame-comparison': '8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d',
+    'str-steel-precast-comparison': 'c9cef37027b3343bd6173e1ca476a4351911d01be40c26a80eb95b567e6d2234',
+    'str-vertical-floor-comparison': '752d7950e020821f9059d89d09608c4778e1c9c610c5d45adfc18e01b9d496dd'
+  })
+  Object.assign(rebound.bindings.implementations, {
+    'compiler/reference-house/current-design/compile.ts': 'b3ff34a3d9f88bf24b653dcb1d3bdc751063522f',
+    'compiler/reference-house/current-design/plant-pavilion.ts': '38ed014eab9dc4316925aeed4067f6c5eed02029'
+  })
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')

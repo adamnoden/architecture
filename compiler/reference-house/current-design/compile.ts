@@ -383,6 +383,16 @@ export function prepareCurrentDesignCompile(input: unknown) {
       const lighting = compileStudyLighting(resolved, input, kit)
       return { lighting, comparisonSvg: drawStudyLightingComparison(lighting), serviceCornerSvg: drawStudyLightingServiceCorner(lighting), kitchenSvg: drawKitchenLightingCheck(lighting), routesSvg: drawStudyLightingRoutes(lighting), constructionSvg: drawStudyLightingConstruction(lighting), commonDepthCornerSvg: drawCommonDepthCornerComparison(lighting) }
     },
+    readPlantPavilionCase: async (draft: unknown) => {
+      const saved = structuredClone(draft)
+      const { readPlantPavilionCase } = await import('./plant-pavilion.js')
+      return readPlantPavilionCase(resolved, saved)
+    },
+    plantPavilion: async (input: unknown) => {
+      const saved = structuredClone(input)
+      const { compilePlantPavilion } = await import('./plant-pavilion.js')
+      return compilePlantPavilion(resolved, saved)
+    },
     studyDraftRoomKit: async (input: unknown) => {
       const { compileStudyDraftRoomKit } = await import('./assemblies/study-draft-room-kit.js')
       return compileStudyDraftRoomKit(resolved, input)

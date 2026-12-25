@@ -1,0 +1,10 @@
+{
+  "schema": "ccr-detached-pavilion-aperture/1",
+  "units": "mm",
+  "house": "HAD-SERVICES-02",
+  "openingId": "GROUND/plant-replacement",
+  "hostWallId": "GROUND/outer-east",
+  "centresY": [4335, 4495, 4705, 4865],
+  "sleeveDiameter": 110,
+  "settingEach": 10
+}
