@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 121,
-  "state": "released",
-  "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
+  "generation": 122,
+  "state": "claimed",
+  "leaseId": "8c5905a7-ca13-4a92-9e4f-c4095508293c",
   "holder": {
     "kind": "chatgpt",
-    "label": "court-east-positive-zerg-20261225"
+    "label": "court-east-loaded-zerg-20261225"
   },
-  "claimedAt": "2026-12-25T14:58:26.775Z",
-  "heartbeatAt": "2026-12-25T15:41:57.456Z",
-  "expiresAt": "2026-12-25T15:41:57.456Z",
-  "branch": "work/str-court-east-positive-20261225",
-  "note": "G121 midpoint: 22+48 inherited tests, live /10 native setting mutation and positive-head geometry controls pass locally; collector and fitted seat under review, no remote acceptance or competing integration. Exact recovery c62af924.",
+  "claimedAt": "2026-12-25T15:49:56.035Z",
+  "heartbeatAt": "2026-12-25T15:49:56.035Z",
+  "expiresAt": "2026-12-25T16:34:56.035Z",
+  "branch": "work/str-court-east-loaded-20261225",
+  "note": "Owner-directed G122 exact 78fea21d; real signed load/displacement, collector, lower shear/tension, HAD/MAT/RWT. Isolated review only.",
   "predecessor": {
-    "leaseId": "11769e20-bfc1-4ec5-999e-410e9b6fe023",
-    "generation": 120,
-    "branch": "work/str-court-east-reverse-20261225",
+    "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
+    "generation": 121,
+    "branch": "work/str-court-east-positive-20261225",
     "checkpoint": {
-      "evidence": "Remote c62af92459e516fbc330661d9b6eb3b7f449f92f tree 4d4fae3d83e2735ee3d4b745c5be6c1d41f8fcb7 exact local; #1103 comment 8067673709; 22 native +48 focused, 70 separate CCR/control pass; no PR/CI/merge",
-      "next": "Actual paired roof collector and compression/torsion/shear path, rail/haunch reentry HAD/MAT/RWT, qualified reinforcement and simultaneous actions; reconcile Wick exact-head review; fresh main and normal lease only",
-      "blocker": "Bidirectional local geometry passes, roof independent roll fails; conditional paired roll only, compression/fixity/anchorage unresolved; haunch +1.9955 mm nonadopted with lost rail cap overlap; no site/foundation capacity"
+      "evidence": "Exact remote 78fea21d1f9d22fc6316e734786ae17282d65254 tree f056ac9a5cafad89cd14abdd292a6e497f9008bd parent c62af924; local identical tree 33152194. #1103 comment 8070155560. G121 41+2 new/70 inherited focused pass; ordinary 202/203 HAD auth timeout; deterministic native, receipts, source coverage and SVG; no protected run.",
+      "next": "Reacquire ordinary claim against fresh main, recover exact remote and Wick review. Retain pin-first 3mm local relief and 196.588/230 renewal candidate; measure independently loaded pin while seat locked, actual deflection and cheek contact, qualified actual rail/anchor/girder/support. Develop closure87 5mm relative coform, mast 44 comparison/positive lower shear and signed anchorage, actual heel and four MAT saddle details with HAD/MAT/RWT.",
+      "blocker": "Collector independent closure87 fails -11.1; measured coform +3.9 conditional. Actual net mast actions, section/serviceability and lower receiving tension/shear, actual support and withdrawal task, retained girder reinforcement and site/foundation resistance not qualified. HAD/MAT/RWT reentry unadmitted; ordinary unchanged HAD auth timed out. No construction or STR closure."
     }
   },
   "recoverySource": {
-    "leaseId": "11769e20-bfc1-4ec5-999e-410e9b6fe023",
-    "generation": 120,
-    "branch": "work/str-court-east-reverse-20261225",
+    "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
+    "generation": 121,
+    "branch": "work/str-court-east-positive-20261225",
     "checkpoint": {
-      "evidence": "Remote c62af92459e516fbc330661d9b6eb3b7f449f92f tree 4d4fae3d83e2735ee3d4b745c5be6c1d41f8fcb7 exact local; #1103 comment 8067673709; 22 native +48 focused, 70 separate CCR/control pass; no PR/CI/merge",
-      "next": "Actual paired roof collector and compression/torsion/shear path, rail/haunch reentry HAD/MAT/RWT, qualified reinforcement and simultaneous actions; reconcile Wick exact-head review; fresh main and normal lease only",
-      "blocker": "Bidirectional local geometry passes, roof independent roll fails; conditional paired roll only, compression/fixity/anchorage unresolved; haunch +1.9955 mm nonadopted with lost rail cap overlap; no site/foundation capacity"
+      "evidence": "Exact remote 78fea21d1f9d22fc6316e734786ae17282d65254 tree f056ac9a5cafad89cd14abdd292a6e497f9008bd parent c62af924; local identical tree 33152194. #1103 comment 8070155560. G121 41+2 new/70 inherited focused pass; ordinary 202/203 HAD auth timeout; deterministic native, receipts, source coverage and SVG; no protected run.",
+      "next": "Reacquire ordinary claim against fresh main, recover exact remote and Wick review. Retain pin-first 3mm local relief and 196.588/230 renewal candidate; measure independently loaded pin while seat locked, actual deflection and cheek contact, qualified actual rail/anchor/girder/support. Develop closure87 5mm relative coform, mast 44 comparison/positive lower shear and signed anchorage, actual heel and four MAT saddle details with HAD/MAT/RWT.",
+      "blocker": "Collector independent closure87 fails -11.1; measured coform +3.9 conditional. Actual net mast actions, section/serviceability and lower receiving tension/shear, actual support and withdrawal task, retained girder reinforcement and site/foundation resistance not qualified. HAD/MAT/RWT reentry unadmitted; ordinary unchanged HAD auth timed out. No construction or STR closure."
     }
-  },
-  "checkpoint": {
-    "evidence": "Exact remote 78fea21d1f9d22fc6316e734786ae17282d65254 tree f056ac9a5cafad89cd14abdd292a6e497f9008bd parent c62af924; local identical tree 33152194. #1103 comment 8070155560. G121 41+2 new/70 inherited focused pass; ordinary 202/203 HAD auth timeout; deterministic native, receipts, source coverage and SVG; no protected run.",
-    "next": "Reacquire ordinary claim against fresh main, recover exact remote and Wick review. Retain pin-first 3mm local relief and 196.588/230 renewal candidate; measure independently loaded pin while seat locked, actual deflection and cheek contact, qualified actual rail/anchor/girder/support. Develop closure87 5mm relative coform, mast 44 comparison/positive lower shear and signed anchorage, actual heel and four MAT saddle details with HAD/MAT/RWT.",
-    "blocker": "Collector independent closure87 fails -11.1; measured coform +3.9 conditional. Actual net mast actions, section/serviceability and lower receiving tension/shear, actual support and withdrawal task, retained girder reinforcement and site/foundation resistance not qualified. HAD/MAT/RWT reentry unadmitted; ordinary unchanged HAD auth timed out. No construction or STR closure."
-  },
-  "releasedAt": "2026-12-25T15:41:57.456Z",
-  "releaseReason": "handoff"
+  }
 }
