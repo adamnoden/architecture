@@ -9,11 +9,12 @@
     "label": "rwt-independent-territory-successor-20261225"
   },
   "claimedAt": "2026-12-25T12:17:55.480Z",
-  "heartbeatAt": "2026-12-25T12:17:55.480Z",
-  "expiresAt": "2026-12-25T13:17:55.480Z",
+  "heartbeatAt": "2026-12-25T12:39:38.510Z",
+  "expiresAt": "2026-12-25T13:39:38.510Z",
   "checkpoint": {
-    "evidence": "Preserved #1875 head 124a965a failed CI; fresh main 0d9940a8",
-    "next": "Coordinate CCR/Wick canonical binding refresh, downstream site/clearing controls, exact protected validation"
+    "evidence": "Exact failed #1875 preserved. Main 0d9940a8; g17 local canonical binding repaired one actual path, new saved blob 4eca9881/document identity c6de95ff; full authored design+stages unchanged; fresh whole-cut write/check pass; 19/19 integrated RWT direct tests; independent review fixes integrated.",
+    "next": "Finish actual matched Study receipt/view regeneration and source audit; saved compiler plate and source mutations, push exact successor then keep live lease through protected validation.",
+    "blocker": "Actual site topology/first harm, physical engagement/support and surveyed dry exit remain held; no construction approval.,"
   },
   "branch": "work/rwt-east-territory-binding-20261225-2",
   "predecessor": {
