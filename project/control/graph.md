@@ -14,6 +14,7 @@ flowchart LR
   %% Generated from project/control. Do not hand-edit graph topology.
   subgraph g_SHARED["Shared integration gates"]
     direction TB
+    n_ADE_JOINED_WALL_DRAFT["ADE-JOINED-WALL-DRAFT<br/>Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity<br/><b>READY</b>"]
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
@@ -204,6 +205,7 @@ flowchart LR
   classDef claimGrace fill:#eee5d8,stroke:#957044,color:#634a2d,stroke-width:3px,stroke-dasharray:4 3;
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
+  class n_ADE_JOINED_WALL_DRAFT ready;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_PCO_CI_SHADOW ready;
   class n_HAD_INLET_RESOLUTION ready;
@@ -271,6 +273,7 @@ flowchart LR
     direction TB
     n_CCR_PLANT_PAVILION_EDIT["CCR-PLANT-PAVILION-EDIT<br/>Replay a saved Plant opening edit against the pavilion comparison in the shared compiler and CLI<br/><b>DONE</b>"]
     n_CCR_JOINED_WALL_EDIT["CCR-JOINED-WALL-EDIT<br/>Replay one registered joined-wall edit through the nominal compiler and draft history<br/><b>DONE</b>"]
+    n_ADE_JOINED_WALL_DRAFT["ADE-JOINED-WALL-DRAFT<br/>Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity<br/><b>READY</b>"]
     n_CCR_CURRENT_SOURCE["CCR-CURRENT-SOURCE<br/>Implement one versioned current-design snapshot and inventory active consumers<br/><b>DONE</b>"]
     n_CCR_STRUCTURE_INTEGRATION["CCR-STRUCTURE-INTEGRATION<br/>Integrate active structural computations through current-source parameters and methods<br/><b>DONE</b>"]
     n_CCR_SERVICES_INTEGRATION["CCR-SERVICES-INTEGRATION<br/>Integrate active service and water computations through current-source contracts<br/><b>DONE</b>"]
@@ -559,6 +562,9 @@ flowchart LR
   n_CCR_MUTATION_AUDIT --> n_CCR_PLANT_PAVILION_EDIT
   n_HAD_SERVICES_ADOPTION --> n_CCR_PLANT_PAVILION_EDIT
   n_CCR_EDIT_JUNCTION --> n_CCR_JOINED_WALL_EDIT
+  n_CCR_JOINED_WALL_EDIT --> n_ADE_JOINED_WALL_DRAFT
+  n_ADE_BROWSER_EDITOR --> n_ADE_JOINED_WALL_DRAFT
+  n_CCR_EDIT_CONTRACT --> n_ADE_JOINED_WALL_DRAFT
   n_CCR_PLAN --> n_CCR_IDENTITY
   n_CCR_STAIR --> n_CCR_IDENTITY
   n_CCR_DRAINAGE --> n_CCR_IDENTITY
@@ -1014,6 +1020,7 @@ flowchart LR
   class n_ACO_04 done;
   class n_CCR_PLANT_PAVILION_EDIT done;
   class n_CCR_JOINED_WALL_EDIT done;
+  class n_ADE_JOINED_WALL_DRAFT ready;
   class n_CCR_PLAN done;
   class n_CCR_STAIR done;
   class n_CCR_DRAINAGE done;

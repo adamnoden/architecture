@@ -18,6 +18,14 @@ export const ccrNodes = defineNodes([
     closeoutEvidence: ['project/ccr/joined-wall-edit-result.md']
   },
   {
+    id: 'ADE-JOINED-WALL-DRAFT', owners: ['ADE', 'CCR'],
+    title: 'Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity',
+    dependencies: ['CCR-JOINED-WALL-EDIT', 'ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed bounded successor (#1878). Assign ADE with CCR after registry admission and a fresh normal lease. One registered GROUND/cloak-south nominal topology, local-only draft and recovery, strict source binding and stale-evidence withdrawal; no public, occupied, technical or physical admission.' },
+    closeoutEvidence: ['project/ade/private-joined-wall-draft-result.md']
+  },
+  {
     id: 'CCR-PLAN',
     owners: ['CCR'],
     title: 'Repair rectangle-union area and plate closure',
