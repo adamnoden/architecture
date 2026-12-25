@@ -9,8 +9,8 @@
     "label": "giga-zerg-ade-20261225"
   },
   "claimedAt": "2026-12-25T11:11:27.329Z",
-  "heartbeatAt": "2026-12-25T11:23:26.186Z",
-  "expiresAt": "2026-12-25T12:08:26.186Z",
+  "heartbeatAt": "2026-12-25T11:34:22.386Z",
+  "expiresAt": "2026-12-25T12:19:22.386Z",
   "branch": "work/ade-engine-harness-20261225",
   "note": "Owner-directed private live room-use browser harness and read-only joined-wall contract; no public admission, gates or compiler edits",
   "predecessor": {
@@ -36,8 +36,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Remote candidate 9377e1a44aaa73f688f1fdca585cb267dd87233f tree 2a74a26318749a9f861269efc23734d190db44d0; native 19 tests, public route check, all four Family Bath pins verified; first native cold and Vite/typecheck killed 137",
-    "next": "Finish exact private build, independent Chrome, cold native parity and full normal review; no admission or VERIFY changes",
-    "blocker": "Shared executor resource contention; no new browser acceptance yet"
-  }
+    "evidence": "Draft #1873 exact 0f26d2d753a75d87efc4061dcc23e3fad5635d13; private build, three integrated independent Chrome replays, isolated actual nominal browser/native receipt and both SVG byte parity, four Bath pins, route check, native 19/19 and direct cold-native stage passed. Validate run 51778504970 in progress.",
+    "next": "Finish direct Chrome/cold-native parity, exact integrated visual review and local typecheck; inspect normal CI and fresh main/lease preflight before any merge.",
+    "blocker": "Full ordinary health/local typecheck and actual cold/browser parity pending; gates remain off."
+  },
+  "pr": 1873
 }
