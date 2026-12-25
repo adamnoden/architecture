@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" role="img" aria-labelledby="title desc">
+<title id="title">Court-east portal hold-down · floor edge and lower receiver</title>
+<desc id="desc">A source-bound floor-edge module study, with separate floor plan, floor joint cut, lower grid plan and positive tie reservation. Persistent structural and occupied-finish holds are marked.</desc>
+<defs>
+<pattern id="masonry" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#e4e8e1"/><path d="M0 0V10" stroke="#a1ada6" stroke-width="1"/></pattern>
+<pattern id="concrete" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#eee8dc"/><path d="M2 2l2 1 M8 7l-1 2" stroke="#aa9c83" stroke-width="1"/></pattern>
+<pattern id="newConcrete" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#dcebe7"/><path d="M0 0V9" stroke="#74aba2" stroke-width="1.25"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#28716c"/></marker>
+</defs>
+<style>text{font-family:Arial,sans-serif;fill:#23332e}.heading{font-size:34px;font-weight:600;letter-spacing:-.5px}.sub{font-size:17px;fill:#516b63}.section{font-size:22px;font-weight:600}.label{font-size:15px}.small{font-size:13px}.key{font-size:15px;font-weight:bold}.dimText{font-size:13px;fill:#386967}.hold{font-size:14px;fill:#9b4034;font-weight:bold}.note{font-size:13px;fill:#4b5a54}.rule,.line,.leader,.dimension,.axis,.existing,.steel,.concrete,.masonry,.proposed,.newConcrete,.projection,.reject,.void,.reserve,.arrow{stroke-linejoin:round;stroke-linecap:round}.rule{stroke:#c8d1c9;stroke-width:1;fill:none}.line{stroke:#425d54;stroke-width:1.5;fill:none}.leader{stroke:#63796f;stroke-width:1.15;fill:none}.dimension{stroke:#386967;stroke-width:1;fill:none}.axis{stroke:#3b8079;stroke-width:1.3;stroke-dasharray:7 4;fill:none}.existing{fill:#efebe2;stroke:#766e5e;stroke-width:1.5}.steel{fill:#6c8b8a;stroke:#31575a;stroke-width:1.6}.concrete{fill:url(#concrete);stroke:#817764;stroke-width:1.6}.masonry{fill:url(#masonry);stroke:#6d8177;stroke-width:1.4}.proposed{fill:#b8d7cd;stroke:#28716c;stroke-width:1.8}.newConcrete{fill:url(#newConcrete);stroke:#28716c;stroke-width:1.8}.projection{fill:none;stroke:#71827d;stroke-width:1.5;stroke-dasharray:6 4}.reject{fill:none;stroke:#a34b3f;stroke-width:1.7;stroke-dasharray:7 4}.void{fill:#faf9f5;stroke:#28716c;stroke-width:1.4}.reserve{fill:none;stroke:#28716c;stroke-width:1.3;stroke-dasharray:4 3}.arrow{fill:none;stroke:#28716c;stroke-width:2.2;marker-end:url(#arrow)}</style>
+<rect width="1680" height="1188" fill="#faf9f5"/>
+<text x="54" y="55" text-anchor="start" class="heading">Court-east portal · floor edge and lower restraint</text>
+<text x="55" y="87" text-anchor="start" class="sub">Pre-site development comparison · millimetres · source stock and proposed envelopes kept distinct</text>
+<text x="1622" y="55" text-anchor="end" class="key">STR  /  COURT-EAST</text>
+<text x="1622" y="86" text-anchor="end" class="sub">Ground 3100 clear · owner target FIRST 2750 · no loft</text>
+<polyline class="rule" points="54,103 1626,103"/>
+<rect x="57" y="119" width="26" height="16" class="concrete"/>
+<text x="93" y="132" text-anchor="start" class="small">Existing stock</text>
+<rect x="270" y="119" width="26" height="16" class="steel"/>
+<text x="306" y="132" text-anchor="start" class="small">Portal steel</text>
+<rect x="465" y="119" width="26" height="16" class="proposed"/>
+<text x="501" y="132" text-anchor="start" class="small">Proposed envelope</text>
+<rect x="723" y="119" width="26" height="16" class="projection"/>
+<text x="759" y="132" text-anchor="start" class="small">Projected / unseen</text>
+<rect x="965" y="119" width="26" height="16" class="reject"/>
+<text x="1001" y="132" text-anchor="start" class="small">Rejected / superseded</text>
+<text x="1619" y="132" text-anchor="end" class="hold">No member, anchor, fire or site acceptance.</text>
+<polyline class="rule" points="54,148 1626,148"/>
+<polyline class="rule" points="830,158 830,1097"/>
+<polyline class="rule" points="54,615 1626,615"/>
+<text x="55" y="183" text-anchor="start" class="section">A   Floor-edge metalwork / plan</text>
+<text x="55" y="206" text-anchor="start" class="note">1:6 at A3 · north ↑ · upper enclosure and gravity bridge overlaid</text>
+<polygon class="masonry" points="122.5,551.667 340.833,551.667 340.833,245 122.5,245"/>
+<polygon class="concrete" points="274.167,485 556.667,485 556.667,281.667 274.167,281.667"/>
+<polygon class="existing" points="274.167,485 340.833,485 340.833,281.667 274.167,281.667"/>
+<polygon class="concrete" points="122.5,516.667 255.833,516.667 255.833,316.667 122.5,316.667"/>
+<polygon class="steel" points="70,485.267 231.667,485.267 231.667,348.067 70,348.067"/>
+<polyline class="projection" points="122.5,485.267 122.5,348.067"/>
+<polygon class="reserve" points="274.167,453.333 440,453.333 440,380 274.167,380"/>
+<polygon class="void" points="366.667,453.333 440,453.333 440,380 366.667,380"/>
+<polygon class="proposed" points="231.667,443.333 430,443.333 430,390 231.667,390"/>
+<polygon class="proposed" points="231.667,443.333 245,443.333 245,390 231.667,390"/>
+<polygon class="proposed" points="380,440 426.667,440 426.667,393.333 380,393.333"/>
+<circle cx="403.333" cy="416.667" r="13.333" class="steel"/>
+<polygon class="reserve" points="373.333,446.667 433.333,446.667 433.333,386.667 373.333,386.667"/>
+<polyline class="projection" points="358.833,551.667 358.833,245"/>
+<polygon class="projection" points="70,463.333 556.667,463.333 556.667,370 70,370"/>
+<polygon class="projection" points="163.333,476.667 516.667,476.667 516.667,356.667 163.333,356.667"/>
+<polygon class="projection" points="163.333,476.667 216.667,476.667 216.667,356.667 163.333,356.667"/>
+<polygon class="projection" points="450,476.667 516.667,476.667 516.667,356.667 450,356.667"/>
+<polygon class="reject" points="185,360 278.333,360 278.333,245 185,245"/>
+<polyline class="axis" points="70,416.667 556.667,416.667"/>
+<polyline class="axis" points="403.333,551.667 403.333,245"/>
+<text x="74" y="410.667" text-anchor="start" class="key">B</text>
+<text x="562.667" y="410.667" text-anchor="start" class="key">B</text>
+<polyline class="projection" points="556.667,485 556.667,281.667"/>
+<polyline class="dimension" points="231.667,224 231.667,234"/>
+<polyline class="dimension" points="403.333,224 403.333,234"/>
+<polyline class="dimension" points="231.667,229 403.333,229"/>
+<text x="317.5" y="222" text-anchor="middle" class="dimText">257.5 offset</text>
+<polyline class="dimension" points="274.167,577 274.167,587"/>
+<polyline class="dimension" points="340.833,577 340.833,587"/>
+<polyline class="dimension" points="274.167,582 340.833,582"/>
+<text x="307.5" y="575" text-anchor="middle" class="dimText">100 seat</text>
+<polyline class="dimension" points="366.667,561 366.667,571"/>
+<polyline class="dimension" points="440,561 440,571"/>
+<polyline class="dimension" points="366.667,566 440,566"/>
+<text x="403.333" y="559" text-anchor="middle" class="dimText">110 aperture</text>
+<text x="590" y="239" text-anchor="start" class="key">P1 · solid precast</text>
+<text x="590" y="259" text-anchor="start" class="small">1643.75 × 305 × 200</text>
+<polyline class="leader" points="583,253 468,291.667"/>
+<text x="590" y="292" text-anchor="start" class="key">Retained masonry seat</text>
+<text x="590" y="312" text-anchor="start" class="small">X7686.25–7786.25</text>
+<polyline class="leader" points="583,304 332.833,475"/>
+<text x="590" y="345" text-anchor="start" class="key">Trial gross opening</text>
+<text x="590" y="365" text-anchor="start" class="small">110 × 110 · full depth</text>
+<polyline class="leader" points="583,357 440,445.333"/>
+<text x="590" y="398" text-anchor="start" class="key">Dry face to opening</text>
+<text x="590" y="418" text-anchor="start" class="small">11.75 nominal; 1.75 after setting</text>
+<polyline class="leader" points="583,410 358.833,416.667"/>
+<text x="590" y="451" text-anchor="start" class="key">Tie axis</text>
+<text x="590" y="471" text-anchor="start" class="small">X7880 / Y8082.5 · setting ±10</text>
+<polyline class="leader" points="583,465 403.333,416.667"/>
+<text x="590" y="504" text-anchor="start" class="key">Upper court wall / bypass</text>
+<text x="590" y="524" text-anchor="start" class="small">dashed outlines</text>
+<polyline class="leader" points="583,518 511.333,476.667"/>
+<text x="590" y="549" text-anchor="start" class="hold">Rear-divider projection</text>
+<text x="590" y="568" text-anchor="start" class="small">bypass overlap 5 mm</text>
+<polyline class="leader" points="583,541 185,360"/>
+<polyline class="dimension" points="71,588 137.667,588"/>
+<polyline class="dimension" points="71,584 71,592"/>
+<polyline class="dimension" points="137.667,584 137.667,592"/>
+<text x="71" y="581" text-anchor="start" class="small">0</text>
+<text x="137.667" y="581" text-anchor="middle" class="small">100 mm</text>
+<text x="855" y="183" text-anchor="start" class="section">B   Portal end / section along tie axis</text>
+<text x="855" y="206" text-anchor="start" class="note">1:10 at A3 · section Y8082.5 · lower ceiling and FIRST levels retained</text>
+<polygon class="masonry" points="897.5,539 1028.5,539 1028.5,475 897.5,475"/>
+<polygon class="concrete" points="897.5,475 977.5,475 977.5,395 897.5,395"/>
+<polygon class="existing" points="897.5,395 963,395 963,391 897.5,391"/>
+<polygon class="steel" points="866,391 963,391 963,307.16 866,307.16"/>
+<polygon class="concrete" points="988.5,391 1158,391 1158,311 988.5,311"/>
+<polygon class="void" points="988.5,341 1088,341 1088,311 988.5,311"/>
+<polygon class="void" points="1044,391 1088,391 1088,311 1044,311"/>
+<polygon class="proposed" points="963,383 971,383 971,315.16 963,315.16"/>
+<polygon class="proposed" points="963,315.16 1082,315.16 1082,307.16 963,307.16"/>
+<polygon class="proposed" points="1052,339.16 1080,339.16 1080,315.16 1052,315.16"/>
+<polygon class="proposed" points="1058,539 1074,539 1074,307.16 1058,307.16"/>
+<polyline class="projection" points="1039.3,539 1039.3,391"/>
+<polygon class="newConcrete" points="922,307.16 954,307.16 954,279 922,279"/>
+<polygon class="newConcrete" points="1094,311 1134,311 1134,279 1094,279"/>
+<polygon class="proposed" points="922,279 1134,279 1134,263 922,263"/>
+<polygon class="masonry" points="866,259 1158,259 1158,235 866,235"/>
+<polyline class="projection" points="866,259 1158,259"/>
+<polyline class="axis" points="866,259 1158,259"/>
+<text x="866" y="252" text-anchor="start" class="small">FIRST FFL Z3800</text>
+<polyline class="axis" points="866,539 1158,539"/>
+<text x="866" y="532" text-anchor="start" class="small">Ground ceiling Z3100</text>
+<polyline class="dimension" points="963,226 963,236"/>
+<polyline class="dimension" points="1066,226 1066,236"/>
+<polyline class="dimension" points="963,231 1066,231"/>
+<text x="1014.5" y="224" text-anchor="middle" class="dimText">257.5</text>
+<text x="1200" y="249" text-anchor="start" class="key">Seated gravity bypass trial</text>
+<text x="1200" y="270" text-anchor="start" class="small">Z3750–3790 · 530 span envelope</text>
+<text x="1200" y="290" text-anchor="start" class="small">Gap 70.4 nominal; 10 to FIRST FFL</text>
+<polyline class="leader" points="1193,264 1028,271"/>
+<text x="1200" y="324" text-anchor="start" class="key">Existing portal / pad</text>
+<text x="1200" y="345" text-anchor="start" class="small">Steel Z3470–3679.6</text>
+<text x="1200" y="365" text-anchor="start" class="small">Compression pad Z3260–3460</text>
+<polyline class="leader" points="1193,342 947,363"/>
+<text x="1200" y="400" text-anchor="start" class="key">Floor module / proposed cleat</text>
+<text x="1200" y="421" text-anchor="start" class="small">Plank Z3470–3670; recess 75 deep</text>
+<text x="1200" y="441" text-anchor="start" class="small">Cleat Z3659.6–3679.6 · 20 thick</text>
+<text x="1200" y="459" text-anchor="start" class="small">Connector 70 × 60; 125 residual plank</text>
+<polyline class="leader" points="1193,413 1022.5,311.16"/>
+<text x="1200" y="476" text-anchor="start" class="key">Dry tie territory</text>
+<text x="1200" y="497" text-anchor="start" class="small">Ø40 comparison · no hardware selected</text>
+<text x="1200" y="517" text-anchor="start" class="note">Roof operational movement not established.</text>
+<polyline class="leader" points="1193,485 1066,507"/>
+<text x="855" y="561" text-anchor="start" class="hold">Inspection from below. No upper hatch or bearing through the cleat is credited.</text>
+<text x="855" y="581" text-anchor="start" class="note">Intact P1 receipt withdrawn. Adjacent T-wall base and bypass resistance remain held.</text>
+<polyline class="dimension" points="867,603 967,603"/>
+<polyline class="dimension" points="867,599 867,607"/>
+<polyline class="dimension" points="967,599 967,607"/>
+<text x="867" y="596" text-anchor="start" class="small">0</text>
+<text x="967" y="596" text-anchor="middle" class="small">250 mm</text>
+<text x="55" y="647" text-anchor="start" class="section">C   Lower receiver / grid plan</text>
+<text x="55" y="670" text-anchor="start" class="note">1:20 at A3 · north → · comparison frame, no soil or pile resistance</text>
+<polygon class="existing" points="224,970 224,850 654,850 654,970"/>
+<polygon class="existing" points="74,880 74,760 224,760 224,880"/>
+<polygon class="existing" points="164,910 164,820 284,820 284,910"/>
+<polygon class="concrete" points="164,970 164,850 284,850 284,970"/>
+<polygon class="concrete" points="529,970 529,850 649,850 649,970"/>
+<polygon class="concrete" points="89,880 89,760 219,760 219,880"/>
+<polygon class="projection" points="74,880 74,760 224,760 224,880"/>
+<polygon class="newConcrete" points="164,910 164,796 284,796 284,910"/>
+<polygon class="newConcrete" points="159,856 159,736 289,736 289,856"/>
+<polygon class="projection" points="164,970 164,850 284,850 284,970"/>
+<polygon class="reject" points="89,880 89,760 219,760 219,880"/>
+<polygon class="reserve" points="215.5,849 215.5,819 245.5,819 245.5,849"/>
+<circle cx="230.5" cy="834" r="4" class="steel"/>
+<circle cx="224" cy="910" r="40" class="projection"/>
+<polyline class="axis" points="219,910 229,910"/>
+<polyline class="axis" points="224,905 224,915"/>
+<text x="233" y="901" text-anchor="start" class="small">P30</text>
+<circle cx="589" cy="910" r="40" class="projection"/>
+<polyline class="axis" points="584,910 594,910"/>
+<polyline class="axis" points="589,905 589,915"/>
+<text x="598" y="901" text-anchor="start" class="small">P31</text>
+<circle cx="224" cy="796" r="40" class="projection"/>
+<polyline class="axis" points="219,796 229,796"/>
+<polyline class="axis" points="224,791 224,801"/>
+<text x="233" y="787" text-anchor="start" class="small">P37</text>
+<circle cx="154" cy="820" r="40" class="reject"/>
+<polygon class="reserve" points="215.5,849 215.5,819 245.5,819 245.5,849"/>
+<circle cx="230.5" cy="834" r="4" class="steel"/>
+<polyline class="reject" points="154,820 224,796"/>
+<text x="145" y="810" text-anchor="end" class="small">old P37</text>
+<text x="674" y="734" text-anchor="start" class="key">P37 moved</text>
+<text x="674" y="754" text-anchor="start" class="small">ΔX120 / ΔY350</text>
+<text x="674" y="774" text-anchor="start" class="small">X8070 / Y8050</text>
+<text x="674" y="815" text-anchor="start" class="key">Trial anchor reserve</text>
+<text x="674" y="835" text-anchor="start" class="small">150 × 150</text>
+<polyline class="leader" points="668,829 520,818 245.5,819"/>
+<text x="674" y="878" text-anchor="start" class="key">Crossbeam reaches</text>
+<text x="674" y="898" text-anchor="start" class="small">X8070</text>
+<text x="674" y="918" text-anchor="start" class="small">cap union overlap 30</text>
+<text x="55" y="1031" text-anchor="start" class="hold">New P30/P37 cap overlap is one monolithic union, not two independent touching capacities.</text>
+<text x="55" y="1052" text-anchor="start" class="note">Old P37 outline retained as a red dashed negative; the revised terminal needs its own detailed joint and cage.</text>
+<polyline class="dimension" points="70,1080 170,1080"/>
+<polyline class="dimension" points="70,1076 70,1084"/>
+<polyline class="dimension" points="170,1076 170,1084"/>
+<text x="70" y="1073" text-anchor="start" class="small">0</text>
+<text x="170" y="1073" text-anchor="middle" class="small">500 mm</text>
+<text x="855" y="647" text-anchor="start" class="section">D   Dry tie and positive receiver / section</text>
+<text x="855" y="670" text-anchor="start" class="note">Overall 1:45 at A3 · local receiver 1:12 · section along tie axis</text>
+<polygon class="masonry" points="873.778,1031.667 902.889,1031.667 902.889,741.889 873.778,741.889"/>
+<polygon class="concrete" points="873.778,741.889 891.556,741.889 891.556,724.111 873.778,724.111"/>
+<polygon class="steel" points="873.778,723.222 888.333,723.222 888.333,704.591 873.778,704.591"/>
+<polygon class="concrete" points="894,723.222 929.556,723.222 929.556,705.444 894,705.444"/>
+<polygon class="proposed" points="909.444,1071.667 913,1071.667 913,706.369 909.444,706.369"/>
+<polygon class="reserve" points="904.556,1087.667 917.889,1087.667 917.889,1047.667 904.556,1047.667"/>
+<polyline class="axis" points="865,1031.667 929,1031.667"/>
+<polyline class="axis" points="865,756.111 929,756.111"/>
+<polyline class="axis" points="865,693.889 929,693.889"/>
+<text x="943" y="698.889" text-anchor="start" class="small">+3800 FIRST</text>
+<text x="943" y="761.111" text-anchor="start" class="small">+3100 ceiling</text>
+<text x="943" y="1036.667" text-anchor="start" class="small">0 GROUND</text>
+<polyline class="axis" points="911.222,715.258 911.222,1064.556"/>
+<text x="943" y="865" text-anchor="start" class="key">Dry route</text>
+<text x="943" y="886" text-anchor="start" class="small">Axis X7880</text>
+<text x="943" y="906" text-anchor="start" class="small">Z-450–3659.6</text>
+<polyline class="leader" points="938,878 911.222,880.556"/>
+<polygon class="concrete" points="1120,998.333 1320,998.333 1320,808.333 1120,808.333"/>
+<polygon class="newConcrete" points="1220,958.333 1410,958.333 1410,808.333 1220,808.333"/>
+<polygon class="newConcrete" points="1310,998.333 1510,998.333 1510,808.333 1310,808.333"/>
+<polygon class="projection" points="1120,998.333 1320,998.333 1320,808.333 1120,808.333"/>
+<polygon class="reject" points="1270,998.333 1470,998.333 1470,808.333 1270,808.333"/>
+<polyline class="projection" points="1154.219,998.333 1154.219,1020"/>
+<polyline class="projection" points="1285.781,998.333 1285.781,1020"/>
+<text x="1220" y="1033" text-anchor="middle" class="small">P30</text>
+<polyline class="projection" points="1344.219,998.333 1344.219,1020"/>
+<polyline class="projection" points="1475.781,998.333 1475.781,1020"/>
+<text x="1410" y="1033" text-anchor="middle" class="small">P37</text>
+<polygon class="proposed" points="1340,898.333 1353.333,898.333 1353.333,748.333 1340,748.333"/>
+<polygon class="reserve" points="1321.667,958.333 1371.667,958.333 1371.667,808.333 1321.667,808.333"/>
+<polyline class="axis" points="1120,748.333 1510,748.333"/>
+<text x="1120" y="704" text-anchor="start" class="key">Local receiving form and cap projection</text>
+<text x="1120" y="725" text-anchor="start" class="note">Grid Z-630–-180 · anchor design not authored</text>
+<polyline class="arrow" points="1346.667,795 1346.667,843.333"/>
+<text x="1120" y="1053" text-anchor="start" class="hold">The arrow names a proposed positive load path only.</text>
+<text x="1120" y="1074" text-anchor="start" class="note">Positive head connections &amp; shaft depth unbound.</text>
+<polyline class="dimension" points="1490,1085 1573.333,1085"/>
+<polyline class="dimension" points="1490,1081 1490,1089"/>
+<polyline class="dimension" points="1573.333,1081 1573.333,1089"/>
+<text x="1490" y="1078" text-anchor="start" class="small">0</text>
+<text x="1573.333" y="1078" text-anchor="middle" class="small">250 mm</text>
+<polyline class="rule" points="54,1101 1626,1101"/>
+<text x="54" y="1129" text-anchor="start" class="key">Source / scope</text>
+<text x="54" y="1152" text-anchor="start" class="note">STR source case d4c46188aaa394ca · one revised court-east interface · other pads remain independently held</text>
+<text x="1625" y="1129" text-anchor="end" class="hold">Geometry does not qualify construction.</text>
+<text x="1625" y="1152" text-anchor="end" class="note">Sheet STR-CE · dimensioned comparison · units mm</text>
+</svg>

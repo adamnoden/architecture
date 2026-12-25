@@ -1,0 +1,3357 @@
+{
+  "schema": "str-court-east-restraint-replay/1",
+  "source": {
+    "schema": "str-court-east-source/1",
+    "basis": {
+      "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+      "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+      "caseDigest": "d4c46188aaa394ca8ce8f74706f52af5760c8d2cf1027b20aa03c8d272d911b8",
+      "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "files": {
+        "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+        "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+        "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+        "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+        "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+        "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+        "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+        "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+        "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+        "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+        "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+        "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+        "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+        "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+        "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+        "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+        "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+        "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+        "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+        "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+        "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+        "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+        "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+        "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+        "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+        "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+        "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+        "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+        "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+        "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+        "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+        "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+        "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+        "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+        "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+        "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+        "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+        "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+        "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+        "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+        "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+        "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+        "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+        "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+        "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+        "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+        "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+      }
+    },
+    "portal": {
+      "id": "portal-court/east",
+      "end": {
+        "reactionXYMm": [
+          7540.625,
+          8082.5
+        ],
+        "steelContactXYXYMm": [
+          7458.75,
+          7979.6,
+          7622.5,
+          8185.4
+        ],
+        "padXYXYMm": [
+          7458.75,
+          7932.5,
+          7658.75,
+          8232.5
+        ],
+        "padTopZMm": 3460,
+        "padBottomZMm": 3260,
+        "wallCoreXMm": [
+          7458.75,
+          7786.25
+        ],
+        "wallExtentYMm": [
+          7750,
+          12000
+        ]
+      },
+      "steelTopZMm": 3679.6,
+      "steelBottomZMm": 3470,
+      "sectionId": "203x203x60 UC",
+      "section": {
+        "id": "203x203x60 UC",
+        "depthMm": 209.6,
+        "widthMm": 205.8,
+        "massKgM": 60,
+        "ixxCm4": 6162,
+        "iyyCm4": 2065,
+        "webThicknessMm": 9.4,
+        "flangeThicknessMm": 14.2,
+        "rootRadiusMm": 12.7,
+        "plasticModulusCm3": 660,
+        "warpingDm6": 0.197,
+        "torsionCm4": 49.1,
+        "areaCm2": 76.9
+      }
+    },
+    "floor": {
+      "host": {
+        "id": "east-gallery-north/P1",
+        "rect": [
+          7686.25,
+          7980,
+          9330,
+          8285
+        ],
+        "type": "solid-precast",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "loggia-east-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 7736.25
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      "neighbours": [
+        {
+          "id": "south-west/P1",
+          "rect": [
+            337.5,
+            302.5,
+            1527.5,
+            3237.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "study-north-cap",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 3178.85
+            }
+          ]
+        },
+        {
+          "id": "south-west/P2",
+          "rect": [
+            1537.5,
+            302.5,
+            2170,
+            3237.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "study-north-cap",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 3178.85
+            }
+          ]
+        },
+        {
+          "id": "south-west/P3",
+          "rect": [
+            2180,
+            302.5,
+            2812.5,
+            3237.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "study-north-cap",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 3178.85
+            }
+          ]
+        },
+        {
+          "id": "south-west-front/P1",
+          "rect": [
+            2822.5,
+            302.5,
+            4012.5,
+            2680
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "study-cloak-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 2630
+            }
+          ]
+        },
+        {
+          "id": "south-west-front/P2",
+          "rect": [
+            4022.5,
+            302.5,
+            4795,
+            2680
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "study-cloak-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 2630
+            }
+          ]
+        },
+        {
+          "id": "south-east-front/P1",
+          "rect": [
+            7205,
+            302.5,
+            8395,
+            2680
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "wc-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 2630
+            }
+          ]
+        },
+        {
+          "id": "south-east-front/P2",
+          "rect": [
+            8405,
+            302.5,
+            9295,
+            2680
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "wc-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 2630
+            }
+          ]
+        },
+        {
+          "id": "west-arrival/P1",
+          "rect": [
+            343.4,
+            3257.5,
+            1533.4,
+            4322.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "study-north-cap",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 3316.15
+            },
+            {
+              "supportId": "stair-header",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 4263.85
+            }
+          ]
+        },
+        {
+          "id": "west-arrival/P2",
+          "rect": [
+            1543.4,
+            3257.5,
+            2208.625,
+            4322.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "study-north-cap",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 3316.15
+            },
+            {
+              "supportId": "stair-header",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 4263.85
+            }
+          ]
+        },
+        {
+          "id": "west-arrival/P3",
+          "rect": [
+            2218.625,
+            3257.5,
+            2883.85,
+            4322.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "study-north-cap",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 3316.15
+            },
+            {
+              "supportId": "stair-header",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 4263.85
+            }
+          ]
+        },
+        {
+          "id": "south-west-gallery/P1",
+          "rect": [
+            2893.85,
+            2725,
+            4790,
+            3912.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "stair-edge",
+              "nominalMm": 122.30000000000018,
+              "afterPositionLossMm": 97.30000000000018,
+              "centreMm": 2955
+            },
+            {
+              "supportId": "entrance-west",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 4731.35
+            }
+          ]
+        },
+        {
+          "id": "south-east-gallery/P1",
+          "rect": [
+            7210,
+            2725,
+            9330,
+            3912.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "entrance-east",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 7268.65
+            },
+            {
+              "supportId": "service-spine-wall",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 9280
+            }
+          ]
+        },
+        {
+          "id": "south-west-corner/P1",
+          "rect": [
+            2893.85,
+            3922.5,
+            3947.5,
+            4327.5
+          ],
+          "type": "solid-precast",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "stair-edge",
+              "nominalMm": 122.30000000000018,
+              "afterPositionLossMm": 97.30000000000018,
+              "centreMm": 2955
+            },
+            {
+              "supportId": "court-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 3897.5
+            }
+          ]
+        },
+        {
+          "id": "west-gallery/P1",
+          "rect": [
+            2893.85,
+            4337.5,
+            3947.5,
+            5527.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "stair-edge",
+              "nominalMm": 122.30000000000018,
+              "afterPositionLossMm": 97.30000000000018,
+              "centreMm": 2955
+            },
+            {
+              "supportId": "court-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 3897.5
+            }
+          ]
+        },
+        {
+          "id": "west-gallery/P2",
+          "rect": [
+            2893.85,
+            5537.5,
+            3947.5,
+            6727.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "stair-edge",
+              "nominalMm": 122.30000000000018,
+              "afterPositionLossMm": 97.30000000000018,
+              "centreMm": 2955
+            },
+            {
+              "supportId": "court-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 3897.5
+            }
+          ]
+        },
+        {
+          "id": "west-gallery/P3",
+          "rect": [
+            2893.85,
+            6737.5,
+            3947.5,
+            7348.75
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "stair-edge",
+              "nominalMm": 122.30000000000018,
+              "afterPositionLossMm": 97.30000000000018,
+              "centreMm": 2955
+            },
+            {
+              "supportId": "court-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 3897.5
+            }
+          ]
+        },
+        {
+          "id": "west-gallery/P4",
+          "rect": [
+            2893.85,
+            7358.75,
+            3947.5,
+            7970
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "stair-edge",
+              "nominalMm": 122.30000000000018,
+              "afterPositionLossMm": 97.30000000000018,
+              "centreMm": 2955
+            },
+            {
+              "supportId": "court-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 3897.5
+            }
+          ]
+        },
+        {
+          "id": "west-gallery-north/P1",
+          "rect": [
+            2893.85,
+            7980,
+            4313.75,
+            8847.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "stair-edge",
+              "nominalMm": 122.30000000000018,
+              "afterPositionLossMm": 97.30000000000018,
+              "centreMm": 2955
+            },
+            {
+              "supportId": "loggia-west-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 4263.75
+            }
+          ]
+        },
+        {
+          "id": "east-gallery/P1",
+          "rect": [
+            8052.5,
+            3922.5,
+            9330,
+            5112.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "court-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8102.5
+            },
+            {
+              "supportId": "service-spine-wall",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 9280
+            }
+          ]
+        },
+        {
+          "id": "east-gallery/P2",
+          "rect": [
+            8052.5,
+            5122.5,
+            9330,
+            6312.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "court-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8102.5
+            },
+            {
+              "supportId": "service-spine-wall",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 9280
+            }
+          ]
+        },
+        {
+          "id": "east-gallery/P3",
+          "rect": [
+            8052.5,
+            6322.5,
+            9330,
+            7141.25
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "court-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8102.5
+            },
+            {
+              "supportId": "service-spine-wall",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 9280
+            }
+          ]
+        },
+        {
+          "id": "east-gallery/P4",
+          "rect": [
+            8052.5,
+            7151.25,
+            9330,
+            7970
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "court-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8102.5
+            },
+            {
+              "supportId": "service-spine-wall",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 9280
+            }
+          ]
+        },
+        {
+          "id": "east-south/P1",
+          "rect": [
+            9375,
+            302.5,
+            10565,
+            6490
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "bath-north",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 6431.35
+            }
+          ]
+        },
+        {
+          "id": "east-south/P2",
+          "rect": [
+            10575,
+            302.5,
+            11656.6,
+            6490
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "outer-south",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "bath-north",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 6431.35
+            }
+          ]
+        },
+        {
+          "id": "east-bath-north/P1",
+          "rect": [
+            9375,
+            6510,
+            10565,
+            8282.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "bath-north",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 6568.65
+            },
+            {
+              "supportId": "rear-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8232.5
+            }
+          ]
+        },
+        {
+          "id": "east-bath-north/P2",
+          "rect": [
+            10575,
+            6510,
+            11656.6,
+            8282.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "bath-north",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 6568.65
+            },
+            {
+              "supportId": "rear-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8232.5
+            }
+          ]
+        },
+        {
+          "id": "north-west-outer/P1",
+          "rect": [
+            302.5,
+            8857.5,
+            2892.5,
+            10047.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "outer-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "rear-wet",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 2833.85
+            }
+          ]
+        },
+        {
+          "id": "north-west-outer/P2",
+          "rect": [
+            302.5,
+            10057.5,
+            2892.5,
+            10855
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "outer-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "rear-wet",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 2833.85
+            }
+          ]
+        },
+        {
+          "id": "north-west-outer/P3",
+          "rect": [
+            302.5,
+            10865,
+            2892.5,
+            11662.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "outer-west",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 352.5
+            },
+            {
+              "supportId": "rear-wet",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 2833.85
+            }
+          ]
+        },
+        {
+          "id": "north-west-inner/P1",
+          "rect": [
+            2912.5,
+            8857.5,
+            4313.75,
+            10047.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "rear-wet",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 2971.15
+            },
+            {
+              "supportId": "loggia-west-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 4263.75
+            }
+          ]
+        },
+        {
+          "id": "north-west-inner/P2",
+          "rect": [
+            2912.5,
+            10057.5,
+            4313.75,
+            10855
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "rear-wet",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 2971.15
+            },
+            {
+              "supportId": "loggia-west-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 4263.75
+            }
+          ]
+        },
+        {
+          "id": "north-west-inner/P3",
+          "rect": [
+            2912.5,
+            10865,
+            4313.75,
+            11662.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "rear-wet",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 2971.15
+            },
+            {
+              "supportId": "loggia-west-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 4263.75
+            }
+          ]
+        },
+        {
+          "id": "over-loggia/P1",
+          "rect": [
+            4441.25,
+            8210.4,
+            7558.75,
+            9400.4
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "loggia-west-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 4491.25
+            },
+            {
+              "supportId": "loggia-east-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 7508.75
+            }
+          ]
+        },
+        {
+          "id": "over-loggia/P2",
+          "rect": [
+            4441.25,
+            9410.4,
+            7558.75,
+            10600.4
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "loggia-west-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 4491.25
+            },
+            {
+              "supportId": "loggia-east-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 7508.75
+            }
+          ]
+        },
+        {
+          "id": "over-loggia/P3",
+          "rect": [
+            4441.25,
+            10610.4,
+            7558.75,
+            11539.6
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "loggia-west-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 4491.25
+            },
+            {
+              "supportId": "loggia-east-weather",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 7508.75
+            }
+          ]
+        },
+        {
+          "id": "north-east/P1",
+          "rect": [
+            7627.5,
+            8297.5,
+            8817.5,
+            11697.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "rear-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8347.5
+            },
+            {
+              "supportId": "outer-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 11647.5
+            }
+          ]
+        },
+        {
+          "id": "north-east/P2",
+          "rect": [
+            8827.5,
+            8297.5,
+            10017.5,
+            11697.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "rear-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8347.5
+            },
+            {
+              "supportId": "outer-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 11647.5
+            }
+          ]
+        },
+        {
+          "id": "north-east/P3",
+          "rect": [
+            10027.5,
+            8297.5,
+            10840,
+            11697.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "rear-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8347.5
+            },
+            {
+              "supportId": "outer-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 11647.5
+            }
+          ]
+        },
+        {
+          "id": "north-east/P4",
+          "rect": [
+            10850,
+            8297.5,
+            11662.5,
+            11697.5
+          ],
+          "type": "hollowcore",
+          "direction": "NS",
+          "bearings": [
+            {
+              "supportId": "rear-east",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 8347.5
+            },
+            {
+              "supportId": "outer-north",
+              "nominalMm": 100,
+              "afterPositionLossMm": 75,
+              "centreMm": 11647.5
+            }
+          ]
+        },
+        {
+          "id": "entrance-bridge/P1",
+          "rect": [
+            4810,
+            2740,
+            7190,
+            3912.5
+          ],
+          "type": "hollowcore",
+          "direction": "EW",
+          "bearings": [
+            {
+              "supportId": "entrance-west",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 4868.65
+            },
+            {
+              "supportId": "entrance-east",
+              "nominalMm": 117.30000000000018,
+              "afterPositionLossMm": 92.30000000000018,
+              "centreMm": 7131.35
+            }
+          ]
+        }
+      ],
+      "plankZMm": [
+        3470,
+        3670
+      ],
+      "camberAndSettingMm": 50,
+      "firstFflMm": 3800,
+      "groundCeilingMm": 3100
+    },
+    "upperCoreRect": [
+      3847.5,
+      8012.5,
+      8152.5,
+      8152.5
+    ],
+    "upperCoreId": "court-north",
+    "upperWallStock": [
+      {
+        "id": "FIRST/bed2-east",
+        "rect": [
+          4730,
+          0,
+          4870,
+          2650
+        ]
+      },
+      {
+        "id": "FIRST/bed2-north-main",
+        "rect": [
+          2817.5,
+          2580,
+          4800,
+          2720
+        ]
+      },
+      {
+        "id": "FIRST/bed2-L-return",
+        "rect": [
+          2747.5,
+          2650,
+          2887.5,
+          3247.5
+        ]
+      },
+      {
+        "id": "FIRST/bed2-L-north",
+        "rect": [
+          0,
+          3177.5,
+          2817.5,
+          3317.5
+        ]
+      },
+      {
+        "id": "FIRST/bed3-west",
+        "rect": [
+          7130,
+          0,
+          7270,
+          2650
+        ]
+      },
+      {
+        "id": "FIRST/bed3-north-main",
+        "rect": [
+          7200,
+          2580,
+          9300,
+          2720
+        ]
+      },
+      {
+        "id": "FIRST/wet-spine",
+        "rect": [
+          9230,
+          2650,
+          9370,
+          6500
+        ]
+      },
+      {
+        "id": "FIRST/bed3-L-north",
+        "rect": [
+          9300,
+          3630,
+          12000,
+          3770
+        ]
+      },
+      {
+        "id": "FIRST/bath-north",
+        "rect": [
+          9300,
+          6430,
+          11737.5,
+          6570
+        ]
+      },
+      {
+        "id": "FIRST/rear-west",
+        "rect": [
+          2902.5,
+          8782.5,
+          4377.5,
+          8922.5
+        ]
+      },
+      {
+        "id": "FIRST/rear-west-return",
+        "rect": [
+          4307.5,
+          8012.5,
+          4447.5,
+          8852.5
+        ]
+      },
+      {
+        "id": "FIRST/rear-east",
+        "rect": [
+          7552.5,
+          8182.5,
+          9300,
+          8397.5
+        ]
+      },
+      {
+        "id": "FIRST/rear-divider",
+        "rect": [
+          7552.5,
+          8167.5,
+          7692.5,
+          12000
+        ]
+      },
+      {
+        "id": "FIRST/rear-wet-east",
+        "rect": [
+          2832.5,
+          8852.5,
+          2972.5,
+          11737.5
+        ]
+      },
+      {
+        "id": "FIRST/wet-spine-principal",
+        "rect": [
+          9230,
+          6500,
+          9370,
+          8290
+        ]
+      },
+      {
+        "id": "FIRST/rear-east-principal",
+        "rect": [
+          9300,
+          8182.5,
+          12000,
+          8397.5
+        ]
+      },
+      {
+        "id": "FIRST/rear-wet-south",
+        "rect": [
+          0,
+          8782.5,
+          2902.5,
+          8922.5
+        ]
+      }
+    ],
+    "finishDepthMm": 27,
+    "lower": {
+      "heads": [
+        {
+          "id": "P01",
+          "xy": [
+            332.5,
+            332.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-W",
+            "outer-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P02",
+          "xy": [
+            1192.5,
+            332.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P03",
+          "xy": [
+            332.5,
+            1192.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P04",
+          "xy": [
+            11667.5,
+            332.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-E",
+            "outer-S"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P05",
+          "xy": [
+            10807.5,
+            332.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P06",
+          "xy": [
+            11667.5,
+            1192.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-E"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P07",
+          "xy": [
+            332.5,
+            11667.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-W",
+            "outer-NW"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P08",
+          "xy": [
+            1192.5,
+            11667.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-NW"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P09",
+          "xy": [
+            332.5,
+            10807.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P10",
+          "xy": [
+            11667.5,
+            11667.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-E",
+            "outer-NE"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P11",
+          "xy": [
+            10807.5,
+            11667.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-NE"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P12",
+          "xy": [
+            11667.5,
+            10807.5
+          ],
+          "roles": [
+            "stability corner group",
+            "outer-E"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P13",
+          "xy": [
+            332.5,
+            3247.5
+          ],
+          "roles": [
+            "outer-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P14",
+          "xy": [
+            332.5,
+            4332.5
+          ],
+          "roles": [
+            "outer-W",
+            "stair-header"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P15",
+          "xy": [
+            332.5,
+            6500
+          ],
+          "roles": [
+            "outer-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P16",
+          "xy": [
+            332.5,
+            8852.5
+          ],
+          "roles": [
+            "outer-W",
+            "rear-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P17",
+          "xy": [
+            11667.5,
+            3400
+          ],
+          "roles": [
+            "outer-E"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P18",
+          "xy": [
+            11667.5,
+            6000
+          ],
+          "roles": [
+            "outer-E"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P19",
+          "xy": [
+            11667.5,
+            7800
+          ],
+          "roles": [
+            "outer-E"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P20",
+          "xy": [
+            3400,
+            332.5
+          ],
+          "roles": [
+            "outer-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P21",
+          "xy": [
+            4800,
+            332.5
+          ],
+          "roles": [
+            "outer-S",
+            "study-east"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P22",
+          "xy": [
+            7200,
+            332.5
+          ],
+          "roles": [
+            "outer-S",
+            "wc-west"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P23",
+          "xy": [
+            9300,
+            332.5
+          ],
+          "roles": [
+            "outer-S",
+            "spine"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P24",
+          "xy": [
+            2902.5,
+            11667.5
+          ],
+          "roles": [
+            "outer-NW",
+            "wet"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P25",
+          "xy": [
+            4500,
+            11667.5
+          ],
+          "roles": [
+            "outer-NW",
+            "loggia-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P26",
+          "xy": [
+            7500,
+            11667.5
+          ],
+          "roles": [
+            "outer-NE",
+            "loggia-E"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P27",
+          "xy": [
+            9300,
+            11667.5
+          ],
+          "roles": [
+            "outer-NE"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P28",
+          "xy": [
+            4500,
+            8050
+          ],
+          "roles": [
+            "loggia-W",
+            "court-NW"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P29",
+          "xy": [
+            4500,
+            9875
+          ],
+          "roles": [
+            "loggia-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P30",
+          "xy": [
+            7500,
+            8050
+          ],
+          "roles": [
+            "loggia-E"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P31",
+          "xy": [
+            7500,
+            9875
+          ],
+          "roles": [
+            "loggia-E"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P32",
+          "xy": [
+            3950,
+            4332.5
+          ],
+          "roles": [
+            "court-W",
+            "stair-header"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P33",
+          "xy": [
+            3950,
+            6200
+          ],
+          "roles": [
+            "court-W"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P34",
+          "xy": [
+            3950,
+            8050
+          ],
+          "roles": [
+            "court-W",
+            "court-NW"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P35",
+          "xy": [
+            7950,
+            3950
+          ],
+          "roles": [
+            "court-E",
+            "court-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P36",
+          "xy": [
+            7950,
+            6100
+          ],
+          "roles": [
+            "court-E"
+          ],
+          "capXY": [
+            600,
+            650
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P37",
+          "xy": [
+            7950,
+            7700
+          ],
+          "roles": [
+            "court-E"
+          ],
+          "capXY": [
+            600,
+            650
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P38",
+          "xy": [
+            4785,
+            3917.5
+          ],
+          "roles": [
+            "court-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P39",
+          "xy": [
+            6000,
+            3950
+          ],
+          "roles": [
+            "court-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P40",
+          "xy": [
+            7215,
+            3917.5
+          ],
+          "roles": [
+            "court-S"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P41",
+          "xy": [
+            9300,
+            2650
+          ],
+          "roles": [
+            "spine",
+            "wc-north"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P42",
+          "xy": [
+            9300,
+            4100
+          ],
+          "roles": [
+            "spine"
+          ],
+          "capXY": [
+            900,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P43",
+          "xy": [
+            9300,
+            6100
+          ],
+          "roles": [
+            "spine"
+          ],
+          "capXY": [
+            900,
+            650
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P44",
+          "xy": [
+            9300,
+            7700
+          ],
+          "roles": [
+            "spine"
+          ],
+          "capXY": [
+            900,
+            650
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P45",
+          "xy": [
+            2942.5,
+            4332.5
+          ],
+          "roles": [
+            "stair-post",
+            "stair-header"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P46",
+          "xy": [
+            2942.5,
+            7257.5
+          ],
+          "roles": [
+            "stair-post"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P47",
+          "xy": [
+            2942.5,
+            8852.5
+          ],
+          "roles": [
+            "stair-post",
+            "rear-W",
+            "wet"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P48",
+          "xy": [
+            4800,
+            1200
+          ],
+          "roles": [
+            "study-east"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P49",
+          "xy": [
+            4800,
+            2650
+          ],
+          "roles": [
+            "study-east",
+            "study-north"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P50",
+          "xy": [
+            3400,
+            1200
+          ],
+          "roles": [
+            "cloak-west"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P51",
+          "xy": [
+            3400,
+            2650
+          ],
+          "roles": [
+            "cloak-west",
+            "study-north"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        },
+        {
+          "id": "P52",
+          "xy": [
+            7200,
+            2650
+          ],
+          "roles": [
+            "wc-west",
+            "wc-north"
+          ],
+          "capXY": [
+            600,
+            600
+          ],
+          "capZ": [
+            -750,
+            -180
+          ],
+          "shaftDiameter": 400,
+          "siteResistance": null
+        }
+      ],
+      "crossBeam": {
+        "a": [
+          7500,
+          8050
+        ],
+        "b": [
+          7950,
+          8050
+        ],
+        "start": "loggia-E",
+        "end": "court-E",
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ]
+      },
+      "courtGirder": {
+        "axis": "y",
+        "datum": 7950,
+        "extent": [
+          3950,
+          8050
+        ],
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ],
+        "heads": [
+          {
+            "id": "P35",
+            "u": 3950,
+            "offset": 0
+          },
+          {
+            "id": "P36",
+            "u": 6100,
+            "offset": 0
+          },
+          {
+            "id": "P37",
+            "u": 7700,
+            "offset": 0
+          }
+        ],
+        "maximumPitch": 2150,
+        "endCantilevers": [
+          0,
+          350
+        ]
+      },
+      "loggiaGirder": {
+        "axis": "y",
+        "datum": 7500,
+        "extent": [
+          8050,
+          11667.5
+        ],
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ],
+        "heads": [
+          {
+            "id": "P30",
+            "u": 8050,
+            "offset": 0
+          },
+          {
+            "id": "P31",
+            "u": 9875,
+            "offset": 0
+          },
+          {
+            "id": "P26",
+            "u": 11667.5,
+            "offset": 0
+          }
+        ],
+        "maximumPitch": 1825,
+        "endCantilevers": [
+          0,
+          0
+        ]
+      },
+      "historicalComparatorOnly": true
+    }
+  },
+  "candidate": {
+    "schema": "str-court-east-restraint-case/1",
+    "units": "mm",
+    "datum": "native /10 ground FFL",
+    "id": "portal-court/east",
+    "sourceIdentity": "6e5c1cbd51f20fa8a1ea04a5d6b48c4cff55c501c93aabcc61b2dfaa05eaaf9e",
+    "ownerIntent": {
+      "groundCeilingMm": 3100,
+      "upperCeilingMm": 2750,
+      "loft": false
+    },
+    "tie": {
+      "axisXYMm": [
+        7880,
+        8082.5
+      ],
+      "grossDiameterMm": 40,
+      "settingEachMm": 10,
+      "connectorWidthMm": 70,
+      "connectorDepthMm": 60,
+      "access": "below",
+      "topZMm": 3659.6,
+      "bottomZMm": -450
+    },
+    "opening": {
+      "id": "east-gallery-north/P1/formed-through-opening",
+      "rectXYXYMm": [
+        7825,
+        8027.5,
+        7935,
+        8137.5
+      ]
+    },
+    "trough": {
+      "id": "east-gallery-north/P1/formed-top-recess",
+      "rectXYXYMm": [
+        7686.25,
+        8027.5,
+        7935,
+        8137.5
+      ],
+      "depthMm": 75
+    },
+    "cleat": {
+      "id": "portal-court/east/cleat",
+      "boxXYZXYZMm": [
+        7622.5,
+        8042.5,
+        3659.6,
+        7920,
+        8122.5,
+        3679.6
+      ],
+      "diaphragmBoxXYZXYZMm": [
+        7622.5,
+        8042.5,
+        3490,
+        7642.5,
+        8122.5,
+        3659.6
+      ]
+    },
+    "gravityBridge": {
+      "id": "portal-court/east/upper-gravity-bridge",
+      "boxXYZXYZMm": [
+        7520,
+        7992.5,
+        3750,
+        8050,
+        8172.5,
+        3790
+      ],
+      "westSeatBoxXYZXYZMm": [
+        7520,
+        7992.5,
+        3679.6,
+        7600,
+        8172.5,
+        3750
+      ],
+      "eastSeatBoxXYZXYZMm": [
+        7950,
+        7992.5,
+        3670,
+        8050,
+        8172.5,
+        3750
+      ]
+    },
+    "receiver": {
+      "id": "P37",
+      "headCentreXYMm": [
+        8070,
+        8050
+      ],
+      "requiredReserveMm": 75,
+      "commonCapUnion": true
+    }
+  },
+  "revision": "ff05c89e31d05c9c007135dce26fe0f6444b8057c421f8d0c3e5a82ccfe9f7de",
+  "checks": {
+    "opening": {
+      "aperture": [
+        7825,
+        8027.5,
+        7935,
+        8137.5
+      ],
+      "tieGrossRect": [
+        7850,
+        8052.5,
+        7910,
+        8112.5
+      ],
+      "connectorRect": [
+        7835,
+        8037.5,
+        7925,
+        8127.5
+      ],
+      "grossOpeningAreaMm2": 12100,
+      "nativeBearingRect": [
+        7686.25,
+        7980,
+        7786.25,
+        8285
+      ],
+      "nominalBearingLossMm2": 0,
+      "openingNominalMarginMm": 38.75,
+      "openingSettingMarginMm": 28.75,
+      "clearanceToFinishMm": 11.75,
+      "clearanceToFinishAfterSettingMm": 1.75,
+      "hostOuterReserveMm": 47.5,
+      "connectorVerticalFits": true,
+      "connectorPackingReserveMm": 10,
+      "upperCoreOverlap": [
+        7825,
+        8027.5,
+        7935,
+        8137.5
+      ],
+      "upperCoreRemovedProjectionMm2": 12100,
+      "upperStockClashes": [],
+      "neighbourOpeningClashes": [],
+      "openingGeometry": true,
+      "upperWallTransferRequired": true,
+      "upperWallTransferAccepted": false,
+      "productCapacityAccepted": false
+    },
+    "clearances": {
+      "removedPanelVolumeM3": 0.0035646875,
+      "recess": [
+        7686.25,
+        8027.5,
+        7935,
+        8137.5
+      ],
+      "depthMm": 75,
+      "residualDepthMm": 125,
+      "recessBottomZMm": 3595,
+      "adverseRecessBottomZMm": 3645,
+      "plateInsideHost": [
+        7686.25,
+        8042.5,
+        7920,
+        8122.5
+      ],
+      "plateReserves": {
+        "verticalMm": 14.599999999999909,
+        "transverseSouthMm": 5,
+        "transverseNorthMm": 5,
+        "eastMm": 5
+      },
+      "bearingTopRecessAreaMm2": 11000,
+      "plateTouchesPortalEnd": true,
+      "cleatEngagesTie": true,
+      "diaphragmFaceEngaged": true,
+      "diaphragmGapToP1Mm": 43.75,
+      "diaphragmGapToPadMm": 30,
+      "diaphragmContactAreaMm2": 1600,
+      "diaphragmSharesCleatFootprint": true,
+      "diaphragmGeometry": true,
+      "connectorVerticalExtent": [
+        3599.6,
+        3659.6
+      ],
+      "pocketGeometry": true,
+      "reducedDepthBearingQualified": false,
+      "completeAccessAndToolEnvelopeProved": false,
+      "connectionCapacityAccepted": false
+    },
+    "gravityBridge": {
+      "bridgePlan": [
+        7520,
+        7992.5,
+        8050,
+        8172.5
+      ],
+      "westPlan": [
+        7520,
+        7992.5,
+        7600,
+        8172.5
+      ],
+      "eastPlan": [
+        7950,
+        7992.5,
+        8050,
+        8172.5
+      ],
+      "westSeatMarginMm": 12.899999999999636,
+      "eastSeatMarginMm": 12.5,
+      "westToCleatMm": 22.5,
+      "eastToOpeningMm": 15,
+      "eastToRecessMm": 15,
+      "disturbedUpperCoreRect": [
+        7686.25,
+        8027.5,
+        7935,
+        8137.5
+      ],
+      "adjacentStockProjectionOverlaps": [
+        {
+          "id": "FIRST/rear-divider",
+          "rect": [
+            7552.5,
+            8167.5,
+            7692.5,
+            8172.5
+          ],
+          "areaMm2": 700
+        }
+      ],
+      "dividerGapMm": 15,
+      "dividerIndependentSettingDeficitMm": 5,
+      "adjacentWallTransferAccepted": false,
+      "bridgeCoversRecessCore": true,
+      "verticalClearanceAfterCamberSettingMm": 20.40000000000009,
+      "highestPlankToLowestBridgeMm": 5,
+      "unitLoadAxisMm": 7880,
+      "unitSeatAxesMm": [
+        7560,
+        8000
+      ],
+      "unitReactionsKn": [
+        0.2727272727272727,
+        0.7272727272727273
+      ],
+      "unitForceResidualKn": 0,
+      "unitMomentResidualKnm": 0,
+      "bridgeGeometry": true,
+      "actualUpperWallTransferRecomputed": false,
+      "gravityBridgeCapacityAccepted": false
+    },
+    "receiver": {
+      "oldHeadRect": [
+        7650,
+        7375,
+        8250,
+        8025
+      ],
+      "proposedHeadRect": [
+        7770,
+        7725,
+        8370,
+        8375
+      ],
+      "existingP30Rect": [
+        7200,
+        7750,
+        7800,
+        8350
+      ],
+      "anchorReserveRect": [
+        7805,
+        8007.5,
+        7955,
+        8157.5
+      ],
+      "anchorReserveMarginMm": 35,
+      "shaftFinishMarginMm": 36.75,
+      "tieEngagesCapDepth": true,
+      "crossBeamPlan": [
+        7500,
+        7750,
+        8070,
+        8350
+      ],
+      "crossBeamCapCoverageResidualMm2": 0,
+      "capOverlapRect": [
+        7770,
+        7750,
+        7800,
+        8350
+      ],
+      "capOverlapAreaMm2": 18000,
+      "capUnionAreaMm2": 732000,
+      "oldCapOverlapAreaMm2": 41250,
+      "oldCapUnionAreaMm2": 708750,
+      "capUnionVolumeM3": 0.41724,
+      "minimumAdverseShaftClearanceMm": 150,
+      "oldCapUnionVolumeM3": 0.4039875,
+      "headSeparation": [
+        {
+          "id": "P01",
+          "shaftClearanceMm": 10528.344453758767,
+          "adverseShaftClearanceMm": 10500.060206255743,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P02",
+          "shaftClearanceMm": 9937.301993266909,
+          "adverseShaftClearanceMm": 9909.064579291373,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P03",
+          "shaftClearanceMm": 9938.965736474804,
+          "adverseShaftClearanceMm": 9910.73287889857,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P04",
+          "shaftClearanceMm": 8114.7996159627855,
+          "adverseShaftClearanceMm": 8088.2278774783135,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P05",
+          "shaftClearanceMm": 7788.633127695976,
+          "adverseShaftClearanceMm": 7763.106792147216,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P06",
+          "shaftClearanceMm": 7343.856435910986,
+          "adverseShaftClearanceMm": 7316.858978885126,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P07",
+          "shaftClearanceMm": 8141.382352991815,
+          "adverseShaftClearanceMm": 8114.7996159627855,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P08",
+          "shaftClearanceMm": 7370.863047306908,
+          "adverseShaftClearanceMm": 7343.856435910986,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P09",
+          "shaftClearanceMm": 7814.177530343497,
+          "adverseShaftClearanceMm": 7788.633127695976,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P10",
+          "shaftClearanceMm": 4701.7950272428625,
+          "adverseShaftClearanceMm": 4673.510865268744,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P11",
+          "shaftClearanceMm": 4136.541909869235,
+          "adverseShaftClearanceMm": 4108.526644037938,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P12",
+          "shaftClearanceMm": 4132.748890022477,
+          "adverseShaftClearanceMm": 4104.7100350633,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P13",
+          "shaftClearanceMm": 8706.750929942029,
+          "adverseShaftClearanceMm": 8679.213209303987,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P14",
+          "shaftClearanceMm": 8184.212980815422,
+          "adverseShaftClearanceMm": 8157.529579265267,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P15",
+          "shaftClearanceMm": 7491.223368401125,
+          "adverseShaftClearanceMm": 7467.700188110881,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P16",
+          "shaftClearanceMm": 7379.0045957050315,
+          "adverseShaftClearanceMm": 7357.068550683306,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P17",
+          "shaftClearanceMm": 5479.158634532666,
+          "adverseShaftClearanceMm": 5451.102994307997,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P18",
+          "shaftClearanceMm": 3740.5924998724513,
+          "adverseShaftClearanceMm": 3713.320586825199,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P19",
+          "shaftClearanceMm": 3206.176125759805,
+          "adverseShaftClearanceMm": 3184.8858071073896,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P20",
+          "shaftClearanceMm": 8620.460423393033,
+          "adverseShaftClearanceMm": 8592.997623151026,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P21",
+          "shaftClearanceMm": 7981.688746905364,
+          "adverseShaftClearanceMm": 7955.477619502071,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P22",
+          "shaftClearanceMm": 7366.383086739928,
+          "adverseShaftClearanceMm": 7344.288621300217,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P23",
+          "shaftClearanceMm": 7414.902830489961,
+          "adverseShaftClearanceMm": 7392.021961596361,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P24",
+          "shaftClearanceMm": 5907.880983341394,
+          "adverseShaftClearanceMm": 5880.028861398649,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P25",
+          "shaftClearanceMm": 4682.440973587396,
+          "adverseShaftClearanceMm": 4654.157323431869,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P26",
+          "shaftClearanceMm": 3262.1313807672163,
+          "adverseShaftClearanceMm": 3239.3002418047345,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P27",
+          "shaftClearanceMm": 3420.890766562164,
+          "adverseShaftClearanceMm": 3395.537676008499,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P28",
+          "shaftClearanceMm": 3170,
+          "adverseShaftClearanceMm": 3150,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P29",
+          "shaftClearanceMm": 3609.429510541369,
+          "adverseShaftClearanceMm": 3582.5274638098863,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P30",
+          "shaftClearanceMm": 170,
+          "adverseShaftClearanceMm": 150,
+          "capOverlapRect": [
+            7770,
+            7750,
+            7800,
+            8350
+          ]
+        },
+        {
+          "id": "P31",
+          "shaftClearanceMm": 1511.942729267799,
+          "adverseShaftClearanceMm": 1486.9353460042028,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P32",
+          "shaftClearanceMm": 5149.2527650126,
+          "adverseShaftClearanceMm": 5121.005909252408,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P33",
+          "shaftClearanceMm": 4116.292727448034,
+          "adverseShaftClearanceMm": 4089.866367721872,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P34",
+          "shaftClearanceMm": 3720,
+          "adverseShaftClearanceMm": 3700,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P35",
+          "shaftClearanceMm": 3701.7557216392106,
+          "adverseShaftClearanceMm": 3681.225306204008,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P36",
+          "shaftClearanceMm": 1553.6888186197925,
+          "adverseShaftClearanceMm": 1532.5889371514054,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P38",
+          "shaftClearanceMm": 4879.089054941202,
+          "adverseShaftClearanceMm": 4850.988597397636,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P39",
+          "shaftClearanceMm": 4192.918462154537,
+          "adverseShaftClearanceMm": 4166.059570351662,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P40",
+          "shaftClearanceMm": 3820.0214750638406,
+          "adverseShaftClearanceMm": 3796.41290270631,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P41",
+          "shaftClearanceMm": 5138.312017212465,
+          "adverseShaftClearanceMm": 5114.390265478133,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P42",
+          "shaftClearanceMm": 3737.076262289589,
+          "adverseShaftClearanceMm": 3712.0554470969873,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P43",
+          "shaftClearanceMm": 1905.5151268209024,
+          "adverseShaftClearanceMm": 1877.9376637651876,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P44",
+          "shaftClearanceMm": 878.8275880665071,
+          "adverseShaftClearanceMm": 854.1929676090517,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P45",
+          "shaftClearanceMm": 5933.329495612873,
+          "adverseShaftClearanceMm": 5905.399471881223,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P46",
+          "shaftClearanceMm": 4788.382455062464,
+          "adverseShaftClearanceMm": 4765.589269386408,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P47",
+          "shaftClearanceMm": 4789.919315365125,
+          "adverseShaftClearanceMm": 4767.094202741034,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P48",
+          "shaftClearanceMm": 7190.480880682067,
+          "adverseShaftClearanceMm": 7163.821785314616,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P49",
+          "shaftClearanceMm": 5912.915332871177,
+          "adverseShaftClearanceMm": 5885.4514555439855,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P50",
+          "shaftClearanceMm": 7890.440277813959,
+          "adverseShaftClearanceMm": 7862.650906337505,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P51",
+          "shaftClearanceMm": 6739.2506609587535,
+          "adverseShaftClearanceMm": 6711.040711457079,
+          "capOverlapRect": null
+        },
+        {
+          "id": "P52",
+          "shaftClearanceMm": 5069.634357066293,
+          "adverseShaftClearanceMm": 5046.732965732761,
+          "capOverlapRect": null
+        }
+      ],
+      "otherCapClashes": [],
+      "shiftedCrossBeam": {
+        "a": [
+          7500,
+          8050
+        ],
+        "b": [
+          8070,
+          8050
+        ],
+        "start": "loggia-E",
+        "end": "court-E",
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ]
+      },
+      "shiftedCourtGirder": {
+        "axis": "y",
+        "datum": 7950,
+        "extent": [
+          3950,
+          8050
+        ],
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ],
+        "heads": [
+          {
+            "id": "P35",
+            "u": 3950,
+            "offset": 0
+          },
+          {
+            "id": "P36",
+            "u": 6100,
+            "offset": 0
+          },
+          {
+            "id": "P37",
+            "u": 8050,
+            "offset": 120
+          }
+        ],
+        "maximumPitch": 2150,
+        "endCantilevers": [
+          0,
+          0
+        ]
+      },
+      "receiverGeometry": true,
+      "monolithicUnionRequired": true,
+      "substructureContinuityQualified": false,
+      "siteResistanceAccepted": false
+    },
+    "unitProbe": {
+      "scope": "synthetic vertical 1 kN; no roof or product action",
+      "forceResidualKn": 0,
+      "beamEndToTieOffsetXYMm": [
+        257.5,
+        0
+      ],
+      "localMomentKnm": [
+        0,
+        0.2575,
+        0
+      ],
+      "balancingCoupleKnm": [
+        0,
+        -0.2575,
+        0
+      ],
+      "momentResidualKnm": [
+        0,
+        0,
+        0
+      ],
+      "reactionAxisToTieOffsetXYMm": [
+        339.375,
+        0
+      ],
+      "anchorToP37AppliedUpliftMomentKnm": [
+        0.0325,
+        0.19,
+        0
+      ],
+      "lowerUnit": {
+        "headIds": [
+          "P30",
+          "P37",
+          "P31"
+        ],
+        "nominal": {
+          "weights": [
+            0.3155251141552512,
+            0.6666666666666666,
+            0.01780821917808219
+          ],
+          "forceResidualKn": 0,
+          "firstMomentResidualKnm": [
+            9.094947017729283e-16,
+            0
+          ]
+        },
+        "cornerCount": 256,
+        "minReactionKn": [
+          0.26947849074741653,
+          0.631578947368421,
+          0.00684931506849315
+        ],
+        "signReversesForUplift": true,
+        "siteResistanceAccepted": false
+      },
+      "actualForceMomentEnvelopeAccepted": false
+    },
+    "control": {
+      "unitId": "east-gallery/P4",
+      "sourceUnit": {
+        "id": "east-gallery/P4",
+        "rect": [
+          8052.5,
+          7151.25,
+          9330,
+          7970
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "court-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8102.5
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      "scope": "unchanged source unit geometry only; no whole-floor acceptance"
+    }
+  },
+  "receipts": [
+    {
+      "stage": "opening",
+      "controls": [
+        "candidate.opening",
+        "candidate.trough.rectXYXYMm",
+        "candidate.tie"
+      ],
+      "dependsOn": [
+        "source.floor",
+        "source.portal.end",
+        "source.upperCoreRect",
+        "source.upperWallStock",
+        "source.finishDepthMm"
+      ],
+      "method": "str-court-east-restraint/1",
+      "settingsDigest": "19ca844019631e53f41e3818b0e25b2bab9acbfae77100432ecb75d6df7a7db2",
+      "resultDigest": "011c80c4536ca35deb7b2a604c62988223676b18805fc5f36440b142ece84521",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "cleat-recess",
+      "controls": [
+        "candidate.opening",
+        "candidate.trough",
+        "candidate.cleat",
+        "candidate.tie"
+      ],
+      "dependsOn": [
+        "source.portal",
+        "source.floor"
+      ],
+      "method": "str-court-east-restraint/1",
+      "settingsDigest": "6e825d3895bd538e617d248e857e936e56ef441d68d5131daefb42c9217ab469",
+      "resultDigest": "483798b100a7785146536c0603998dc491f3d64839e0b150290d7a84026d3b7d",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "gravity-bridge",
+      "controls": [
+        "candidate.gravityBridge",
+        "candidate.opening",
+        "candidate.trough",
+        "candidate.cleat",
+        "candidate.tie.settingEachMm"
+      ],
+      "dependsOn": [
+        "source.portal",
+        "source.floor",
+        "source.upperCoreRect",
+        "source.upperWallStock"
+      ],
+      "method": "str-court-east-restraint/1",
+      "settingsDigest": "f057e9be3b60767071137ea2d3bbe641903fa5b3c4f885c6594a6eefcce8013f",
+      "resultDigest": "95124d0ce458414e2fd882d01b2da97a5911728677fd80074b90de40ae876e09",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "receiver",
+      "controls": [
+        "candidate.receiver",
+        "candidate.tie.axisXYMm",
+        "candidate.tie.settingEachMm"
+      ],
+      "dependsOn": [
+        "source.lower"
+      ],
+      "method": "str-court-east-restraint/1",
+      "settingsDigest": "3c0a6c9347b79c28ea9b6db1f19c1f3524e26ae548fcd42630559e3be9950064",
+      "resultDigest": "8c12016d9f1ed62da095460ca0ea17736b7fd039d6814e6046144b3ae8b2ec45",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "unit-probe",
+      "controls": [
+        "candidate.tie.axisXYMm",
+        "candidate.tie.settingEachMm",
+        "candidate.receiver.headCentreXYMm"
+      ],
+      "dependsOn": [
+        "source.portal.end",
+        "source.lower"
+      ],
+      "method": "str-court-east-restraint/1",
+      "settingsDigest": "e7644755cc30ea0a0798fb182316e6e01ad011c86afb1cdafb0ce172895a6762",
+      "resultDigest": "2d339c14d06e717ed761757c615e48fff0b53dfaf7a24338e5f0dc2e8ab2d9e4",
+      "evidence": "comparison-only"
+    },
+    {
+      "stage": "unrelated-source-unit",
+      "controls": [],
+      "dependsOn": [
+        "source.floor.neighbours/east-gallery/P4"
+      ],
+      "method": "str-court-east-restraint/1",
+      "settingsDigest": "01546ef6c604a8f05d8a9ba216b38f0f9e00ef4ada84565f2fbeb8ead340f987",
+      "resultDigest": "36ed8d1ae7d4c1779dabaf2ca91db05bc444c4cbeaa92eb53ff684d690619239",
+      "evidence": "comparison-only"
+    }
+  ],
+  "previousEvidence": [],
+  "diagnostics": [
+    "COURT_EAST_UPPER_WALL_TRANSFER_UNRESOLVED",
+    "COURT_EAST_ADJACENT_WALL_TRANSFER_UNRESOLVED",
+    "COURT_EAST_REDUCED_BEARING_PRODUCT_HELD",
+    "COURT_EAST_DRY_ACCESS_AND_CONNECTION_HELD",
+    "COURT_EAST_RECEIVER_AND_SIGNED_ACTIONS_HELD"
+  ],
+  "evidence": {
+    "scope": "candidate comparison only",
+    "ownerUpperFlatCeilingZMm": 6550,
+    "ownerNoLoft": true,
+    "architecturalSelectionAdopted": false,
+    "structuralAdequacyAccepted": false,
+    "constructionReadiness": false
+  }
+}

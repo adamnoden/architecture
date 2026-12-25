@@ -1,0 +1,19 @@
+{
+  "schema": "str-court-east-restraint-case/1",
+  "units": "mm",
+  "datum": "native /10 ground FFL",
+  "id": "portal-court/east",
+  "sourceIdentity": "6e5c1cbd51f20fa8a1ea04a5d6b48c4cff55c501c93aabcc61b2dfaa05eaaf9e",
+  "ownerIntent":{"groundCeilingMm":3100,"upperCeilingMm":2750,"loft":false},
+  "tie": {"axisXYMm":[7880,8082.5],"grossDiameterMm":40,"settingEachMm":10,"connectorWidthMm":70,"connectorDepthMm":60,"access":"below","topZMm":3659.6,"bottomZMm":-450},
+  "opening": {"id":"east-gallery-north/P1/formed-through-opening","rectXYXYMm":[7825,8027.5,7935,8137.5]},
+  "trough": {"id":"east-gallery-north/P1/formed-top-recess","rectXYXYMm":[7686.25,8027.5,7935,8137.5],"depthMm":75},
+  "cleat": {"id":"portal-court/east/cleat","boxXYZXYZMm":[7622.5,8042.5,3659.6,7920,8122.5,3679.6],"diaphragmBoxXYZXYZMm":[7622.5,8042.5,3490,7642.5,8122.5,3659.6]},
+  "gravityBridge": {
+    "id":"portal-court/east/upper-gravity-bridge",
+    "boxXYZXYZMm":[7520,7992.5,3750,8050,8172.5,3790],
+    "westSeatBoxXYZXYZMm":[7520,7992.5,3679.6,7600,8172.5,3750],
+    "eastSeatBoxXYZXYZMm":[7950,7992.5,3670,8050,8172.5,3750]
+  },
+  "receiver":{"id":"P37","headCentreXYMm":[8070,8050],"requiredReserveMm":75,"commonCapUnion":true}
+}
