@@ -9,11 +9,12 @@
     "label": "giga-ias-low-station-20261225"
   },
   "claimedAt": "2026-12-25T11:41:28.142Z",
-  "heartbeatAt": "2026-12-25T11:41:28.142Z",
-  "expiresAt": "2026-12-25T12:26:28.142Z",
+  "heartbeatAt": "2026-12-25T12:06:35.087Z",
+  "expiresAt": "2026-12-25T12:51:35.087Z",
   "checkpoint": {
-    "evidence": "Recover exact predecessor PR #1874 head 5d4c286a77f48dfea78a5ef90bdabac0f710ede8 and tree 27554224c44ceebe775785461be0f03541bc12eb; generation 39 released.",
-    "next": "Prove front-open low Study station, independent supported feed, hall access and task-light photometric comparison; preserve earlier receipts."
+    "evidence": "Draft #1877 exact head d622088eae1cdcbed010188f3c53ae43a256e5de / tree a5c1971f0a1eb71d25fafa52564ed75003d0d440 / predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and 3 SVG renders pass; 23 focused tests prior pass, final rerun underway. Wick coordination #1874 comment 8065534431. Main progressed only CI shadow #1871.",
+    "next": "Keep #1877 draft; coordinate Wick and exact protected CI; resolve hall trim, global escape and fitted tool/support/isolation evidence before any adoption. Preserve lamp-first and former negative receipts.",
+    "blocker": "Original X800 hall presenter overlaps escape by 47.05 mm; shifted X1150 plus hypothetical 40 mm landing has local 26.96 mm reserve only, global fixed 17.5 mm, trim overlap 3532.24 mm2. Actual fitted port, independent isolation continuity, protection and supported renewal unproved. No physical acceptance."
   },
   "branch": "work/giga-ias-low-station-20261225",
   "predecessor": {
@@ -37,5 +38,6 @@
       "next": "Reacquire fresh canonical lease, inspect exact candidate and resolve front-open fitted station/protected hall capture and upstream independent accessible feed; verify task optics and support, then review exact head with current main.",
       "blocker": "Actual fitted outlet ports/terminal/protection, supported fixed-feed renewal and hall-side working/escape allowance are not qualified; photometry not proven; full CI not run."
     }
-  }
+  },
+  "pr": 1877
 }
