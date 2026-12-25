@@ -15,6 +15,7 @@ flowchart LR
   subgraph g_SHARED["Shared integration gates"]
     direction TB
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
+    n_PCO_CI_VALIDATION_MAINTENANCE["PCO-CI-VALIDATION-MAINTENANCE<br/>Check saved engineering bindings and publication patterns before expensive validation<br/><b>READY</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
@@ -206,6 +207,7 @@ flowchart LR
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_PCO_CI_SHADOW ready;
+  class n_PCO_CI_VALIDATION_MAINTENANCE ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -278,6 +280,7 @@ flowchart LR
     n_CCR_EDIT_CONTRACT["CCR-EDIT-CONTRACT<br/>Prove serialisable semantic edits reversal and revision-bound compiler responses<br/><b>DONE</b>"]
     n_CCR_CURRENT_GALLERY["CCR-CURRENT-GALLERY<br/>Route public floor plans and occupied service drawings through the current compiler<br/><b>DONE</b>"]
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
+    n_PCO_CI_VALIDATION_MAINTENANCE["PCO-CI-VALIDATION-MAINTENANCE<br/>Check saved engineering bindings and publication patterns before expensive validation<br/><b>READY</b>"]
     n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>DONE</b>"]
     n_TRIAD_IFACE_FREEZE["TRIAD-IFACE-FREEZE<br/>Shared IAS/OAS/HAD interface freeze<br/><b>DONE</b>"]
     n_IAS_OAS_JUNCTION["IAS-OAS-JUNCTION<br/>Interior-system to opening-assembly junction reconciliation<br/><b>DONE</b>"]
@@ -597,6 +600,9 @@ flowchart LR
   n_CCR_CHANGE_PROOF --> n_ADE_BROWSER_EDITOR
   n_PCO_OPERATIONS --> n_PCO_CI_WAIT
   n_PCO_CI_WAIT --> n_PCO_CI_SHADOW
+  n_PCO_CI_WAIT --> n_PCO_CI_VALIDATION_MAINTENANCE
+  n_PCO_06 --> n_PCO_CI_VALIDATION_MAINTENANCE
+  n_CCR_MUTATION_AUDIT --> n_PCO_CI_VALIDATION_MAINTENANCE
   n_PCO_PRESITE_EDITION --> n_PCO_PRINCIPAL_FOUL_HOST
   n_PCO_PRESITE_EDITION --> n_PCO_STAIR_ROUTE
   n_PCO_CURRENT_GALLERY --> n_PCO_PRESITE_EDITION
@@ -1036,6 +1042,7 @@ flowchart LR
   class n_PCO_ROOM_USE done;
   class n_PCO_CI_WAIT done;
   class n_PCO_CI_SHADOW ready;
+  class n_PCO_CI_VALIDATION_MAINTENANCE ready;
   class n_PCO_RELEASE_SURFACES done;
   class n_PCO_PRINCIPAL_FOUL_HOST done;
   class n_PCO_STAIR_ROUTE done;
