@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T18:05:37.804Z",
-  "heartbeatAt": "2026-12-25T18:05:37.804Z",
-  "expiresAt": "2026-12-25T22:05:37.804Z",
+  "heartbeatAt": "2026-12-25T18:08:42.000Z",
+  "expiresAt": "2026-12-25T22:08:42.000Z",
   "checkpoint": {
-    "evidence": "Issue #1880 recorded before CAS. No active claims, three dependencies complete.",
-    "next": "Register the single manual planned PCO/CCR/PUB node, generate three projections, verify protected checks and preflight, release as handoff."
+    "evidence": "Registry-only PR #1881, head 91f4da5a on 9098e277. 190 tests, tsc, registry and repeat generation passed. Initial preflight 18:08:10 UTC. Run 51826809208 started.",
+    "next": "Monitor exact validation. Require green checks and immediate fresh canonical preflight, verify merged planned registration, then release as handoff."
   },
   "branch": "work/pco-ci-validation-maintenance-registry-20261225",
-  "note": "#1880 owner-authorized registry only, absent from main 9098e277. Temporary fail-closed dispatch acknowledged. Release as handoff."
+  "note": "#1880 owner-authorized registry only, absent from main 9098e277. Temporary fail-closed dispatch acknowledged. Release as handoff.",
+  "pr": 1881
 }
