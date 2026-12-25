@@ -9,8 +9,8 @@
     "label": "had-pavilion-recovery-20261225"
   },
   "claimedAt": "2026-12-25T11:06:16.067Z",
-  "heartbeatAt": "2026-12-25T11:06:16.067Z",
-  "expiresAt": "2026-12-25T12:36:16.067Z",
+  "heartbeatAt": "2026-12-25T11:28:37.810Z",
+  "expiresAt": "2026-12-25T12:13:37.810Z",
   "branch": "work/had-pavilion-recovery-20261225",
   "predecessor": {
     "leaseId": "cf9114a6-4b07-4626-ad4d-5a7b39ae6c99",
@@ -31,5 +31,11 @@
       "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate success, stale-base preflight only. Current main afe2e713. Durable detached v1/v2/v3 and private width-only engine exemplars passed native21/21,15/15,4/4,3/3. Private shared seam actual direct/CLI full output equality and fail-closed checks3/3, exact candidate patch archived. No adoption/public/site/technical route or publication pass; no remote source push.",
       "next": "Await root protected integration ordering, rebind actual main and review source-family/receipt provenance before any guarded successor. No source push/merge/closure without root direction."
     }
+  },
+  "pr": 1872,
+  "checkpoint": {
+    "evidence": "PR #1872 exact 0d2de840: 11-file candidate, focused 15/15, full typecheck pass, exact native generated receipt and reviewed SVG; source hashes read back.",
+    "next": "Await exact-head hosted validation, verify native receipt check, review actual north terminal fan-down and retained wet spool capture/crossing/receiver before any guarded integration.",
+    "blocker": "No physical route, support, site/pressure/receiving or product acceptance. No merge; review protected gates/preflight."
   }
 }
