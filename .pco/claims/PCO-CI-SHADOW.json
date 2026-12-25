@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T12:29:44.000Z",
-  "expiresAt": "2026-12-25T15:29:44.000Z",
+  "heartbeatAt": "2026-12-25T12:41:20.000Z",
+  "expiresAt": "2026-12-25T15:41:20.000Z",
   "checkpoint": {
-    "evidence": "Merged #1871 0d9940a8. Single manual 51782333863 attempt 1, STR failed post-command clean source check 12:27:58 UTC, upload skipped. Isolated portal test passed and created nine untracked pyc files locally. No parity claim.",
+    "evidence": "Merged #1871 0d9940a8. Single manual 51782333863 attempt 1, Core and RH 1-4 passed. STR dirty checkout after command, missing receipt. Candidate span 1530s, no parity. Oracles running 12:41 UTC.",
     "next": "Observe existing run only. Capture actual job and parity outcome, keep gates unchanged and hand off."
   },
   "branch": "work/pco-ci-shadow-20261225",
