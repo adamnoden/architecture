@@ -1,0 +1,1062 @@
+{
+  "independent": {
+    "schema": "str-court-east-pin-first-comparison/1",
+    "sourceIdentity": "19c5e33040b6e548b330627ffe80030ce0ec6a3fba391f824ace89a67508b41c",
+    "candidate": {
+      "schema": "str-court-east-pin-first-choice/1",
+      "reliefDepthMm": 3,
+      "reliefSouthReserveMm": 1,
+      "reliefTopology": "rail-strip-only",
+      "sleeveGapMm": 0.375,
+      "cheekGapMm": 0.375,
+      "seatRelativeVerticalSettingMm": 1,
+      "requiresMeasuredSeatRelativeSetting": false
+    },
+    "pin": {
+      "replayed": {
+        "pinAxialY": [
+          7218,
+          7332
+        ],
+        "retainerBoxes": [
+          [
+            7938,
+            7218,
+            -1033.7279411764707,
+            7962,
+            7224,
+            -1009.7279411764706
+          ],
+          [
+            7938,
+            7326,
+            -1033.7279411764707,
+            7962,
+            7332,
+            -1009.7279411764706
+          ]
+        ],
+        "retainerShoulderReserveMm": 2,
+        "retainerCheekAxialGapMm": 6,
+        "retainerTopToMovingAfter45Mm": 12.375,
+        "initialPinInsertionY": [
+          7104,
+          7332
+        ],
+        "initialPinInsertionOnlyBeforeEBody": true,
+        "railY": [
+          7250,
+          7300
+        ],
+        "railTube": [
+          50,
+          100,
+          5
+        ],
+        "sleeveZ": -1022.3529411764706,
+        "pinZ": -1021.7279411764706,
+        "slotZ": -1021.1029411764706,
+        "cheekDownGapMm": 0.375,
+        "cheekUpGapMm": 1.625,
+        "measuredPairSettingMm": 0.25,
+        "cheekY": [
+          [
+            7230,
+            7240
+          ],
+          [
+            7310,
+            7320
+          ]
+        ],
+        "cheekZ": [
+          -1042.3529411764707,
+          -1002.3529411764706
+        ],
+        "bottomLigamentMm": 18,
+        "topLigamentMm": 58,
+        "downGapMm": 0.375,
+        "upGapMm": 1.625,
+        "longitudinalReserveMm": 5,
+        "cheekLowerLigamentMm": 12.25,
+        "cheekUpperLigamentMm": 9.75,
+        "sidePlayMm": 2,
+        "cheekTopToMovingAfter45Mm": 5,
+        "sleeveTopToMovingAfter45Mm": 13,
+        "closed": true,
+        "loadPath": "Rail shop sleeve to permanently retained closed pin, double cheek to permanent low return/drop/plate and headed rods. No removable seat in this path. Actual down contact must be measured before release. Slot free travel is not longitudinal resistance."
+      },
+      "sleeveDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "eachCheekDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "sleeveUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "eachCheekUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "worstTravelToBothCheeksMm": 1.25,
+      "possibleDifferentialCheekGapMm": 0.5,
+      "priorZeroGapCheck": false,
+      "actualEqualCheekContactMeasured": false,
+      "actualIndependentSupportVerified": false
+    },
+    "seat": {
+      "cutPlanMm": [
+        7925,
+        7229,
+        7975,
+        7300
+      ],
+      "cutTopZByX": [
+        -1055.0588235294117,
+        -1055.6470588235293
+      ],
+      "remainingMinimumShoeThicknessMm": 17,
+      "reliefBeforeAdverseRailSouthMm": 1,
+      "lockChamberYWithShopMm": [
+        7151,
+        7179
+      ],
+      "stripToLockChamberMm": 50,
+      "topChamberWebAfterShopMm": 4,
+      "originalLockGeometry": {
+        "localShoeDepthMm": 33.5,
+        "chamberDiameterMm": 26,
+        "chamberZ": [
+          -1076.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarEngagedZ": [
+          -1076.3529411764707,
+          -1072.3529411764707
+        ],
+        "collarRaisedZ": [
+          -1061.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarTravelMm": 15,
+        "upperShoulderContactResidualMm": 0,
+        "chamberRadialFitAfterShopMm": 1,
+        "bottomWebMm": 8.5,
+        "upperWebMm": 4,
+        "edgeWebMm": 11,
+        "neckAvailableBeforeReleaseMm": 14,
+        "neckToJawReserveMm": 2
+      },
+      "neckToJawReserveMm": 2,
+      "matchedUndersideResidualMm": 0,
+      "removedVolumeMm3": 10650,
+      "standbyContactAreaAfterSettingMm2": 900,
+      "seatRelativeVerticalGapRangeMm": [
+        2,
+        4
+      ],
+      "lowestStandbySeparationAfterPinTravelMm": 0.75,
+      "retainedBodyBoundingBox": [
+        7925,
+        7140,
+        -1088.6470588235293,
+        7975,
+        7300,
+        -1052.0588235294117
+      ],
+      "retainedFittedTransportZ": [
+        -891.5882352941176,
+        -695
+      ],
+      "scope": "Rail-only relief preserves original unmachined latch, lock and matched wedge underside. Standby catch is not credited simultaneously with the pin; actual deflection and impact resistance held."
+    },
+    "fit": {
+      "pinAssemblyNoInterference": true,
+      "retainedPinStock": true,
+      "originalRouteStillFits": true,
+      "exactHeadRetained": true,
+      "reliefCoversRail": true,
+      "localLockPreserved": true,
+      "finiteStandbyStock": true,
+      "seatSettingBound": true,
+      "positiveSeparationBeforeUnknownElasticMovement": true
+    },
+    "geometryComparisonPass": true,
+    "receipts": {
+      "retainedPin": "2ae93e2472672f31629ba6ac898f629ac4a0608ccf0d6813eb5ace23429867b0",
+      "standbyRelief": "d6919b5dfd664b8d6ddd89224ddcdba1ecd8f153fca3c8b4c53d311aa6778e3c",
+      "recomputedRoute": "65aa13fe45e0698a1b2063b3739b83ab253cfc611605b5465f3f345507cd9089",
+      "retainedToolEnvelope": "45274152bad30b052529d0ebfb4943d23981c455045abc63ca3c9c13f463f5a1",
+      "retainedHead": "68e3a20de82c6245523d0843b6d010f487721ef5fe1d72d1bdaa4128efbc377b",
+      "unrelatedHaunch": "981dcb2e31a8c6dc527e5c82c0befdd84fd9cf61a8f4888628b2284793cd0d66"
+    },
+    "previousEvidence": [],
+    "sequence": [
+      "Fit sleeve and both cheeks with finite noninterference gap; insert positively retained pin before E body assembly.",
+      "Install relieved standby seat; prove both cheek contacts, complete independent signed pin/host capacity and measured remaining seat gap under simultaneous actions.",
+      "Only after measured independent support, remove E bodies/shields, engage captive pickup, release standby shoe through retained fitted route.",
+      "Return seat while pin supports rail; verify measured gap and lock before E reassembly."
+    ],
+    "holds": [
+      "Nominal contact is not measured contact: differential cheek contact, elastic rail/pin/drop/host movement remain unknown.",
+      "No original reaction reused as resistance. Actual pin, sleeve, cheek, rail, drop, anchor, girder strengths and service response required before release.",
+      "No standby impact or site capacity credit. No worker beneath girder."
+    ],
+    "actualMeasuredSettingAccepted": false,
+    "actualIndependentSupportVerified": false,
+    "physicalRenewalAccepted": false,
+    "structuralAdequacyAccepted": false
+  },
+  "measuredTwo": {
+    "schema": "str-court-east-pin-first-comparison/1",
+    "sourceIdentity": "19c5e33040b6e548b330627ffe80030ce0ec6a3fba391f824ace89a67508b41c",
+    "candidate": {
+      "schema": "str-court-east-pin-first-choice/1",
+      "reliefDepthMm": 2,
+      "reliefSouthReserveMm": 1,
+      "reliefTopology": "rail-strip-only",
+      "sleeveGapMm": 0.375,
+      "cheekGapMm": 0.375,
+      "seatRelativeVerticalSettingMm": 0.25,
+      "requiresMeasuredSeatRelativeSetting": true
+    },
+    "pin": {
+      "replayed": {
+        "pinAxialY": [
+          7218,
+          7332
+        ],
+        "retainerBoxes": [
+          [
+            7938,
+            7218,
+            -1033.7279411764707,
+            7962,
+            7224,
+            -1009.7279411764706
+          ],
+          [
+            7938,
+            7326,
+            -1033.7279411764707,
+            7962,
+            7332,
+            -1009.7279411764706
+          ]
+        ],
+        "retainerShoulderReserveMm": 2,
+        "retainerCheekAxialGapMm": 6,
+        "retainerTopToMovingAfter45Mm": 12.375,
+        "initialPinInsertionY": [
+          7104,
+          7332
+        ],
+        "initialPinInsertionOnlyBeforeEBody": true,
+        "railY": [
+          7250,
+          7300
+        ],
+        "railTube": [
+          50,
+          100,
+          5
+        ],
+        "sleeveZ": -1022.3529411764706,
+        "pinZ": -1021.7279411764706,
+        "slotZ": -1021.1029411764706,
+        "cheekDownGapMm": 0.375,
+        "cheekUpGapMm": 1.625,
+        "measuredPairSettingMm": 0.25,
+        "cheekY": [
+          [
+            7230,
+            7240
+          ],
+          [
+            7310,
+            7320
+          ]
+        ],
+        "cheekZ": [
+          -1042.3529411764707,
+          -1002.3529411764706
+        ],
+        "bottomLigamentMm": 18,
+        "topLigamentMm": 58,
+        "downGapMm": 0.375,
+        "upGapMm": 1.625,
+        "longitudinalReserveMm": 5,
+        "cheekLowerLigamentMm": 12.25,
+        "cheekUpperLigamentMm": 9.75,
+        "sidePlayMm": 2,
+        "cheekTopToMovingAfter45Mm": 5,
+        "sleeveTopToMovingAfter45Mm": 13,
+        "closed": true,
+        "loadPath": "Rail shop sleeve to permanently retained closed pin, double cheek to permanent low return/drop/plate and headed rods. No removable seat in this path. Actual down contact must be measured before release. Slot free travel is not longitudinal resistance."
+      },
+      "sleeveDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "eachCheekDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "sleeveUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "eachCheekUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "worstTravelToBothCheeksMm": 1.25,
+      "possibleDifferentialCheekGapMm": 0.5,
+      "priorZeroGapCheck": false,
+      "actualEqualCheekContactMeasured": false,
+      "actualIndependentSupportVerified": false
+    },
+    "seat": {
+      "cutPlanMm": [
+        7925,
+        7229,
+        7975,
+        7300
+      ],
+      "cutTopZByX": [
+        -1054.0588235294117,
+        -1054.6470588235293
+      ],
+      "remainingMinimumShoeThicknessMm": 18,
+      "reliefBeforeAdverseRailSouthMm": 1,
+      "lockChamberYWithShopMm": [
+        7151,
+        7179
+      ],
+      "stripToLockChamberMm": 50,
+      "topChamberWebAfterShopMm": 4,
+      "originalLockGeometry": {
+        "localShoeDepthMm": 33.5,
+        "chamberDiameterMm": 26,
+        "chamberZ": [
+          -1076.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarEngagedZ": [
+          -1076.3529411764707,
+          -1072.3529411764707
+        ],
+        "collarRaisedZ": [
+          -1061.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarTravelMm": 15,
+        "upperShoulderContactResidualMm": 0,
+        "chamberRadialFitAfterShopMm": 1,
+        "bottomWebMm": 8.5,
+        "upperWebMm": 4,
+        "edgeWebMm": 11,
+        "neckAvailableBeforeReleaseMm": 14,
+        "neckToJawReserveMm": 2
+      },
+      "neckToJawReserveMm": 2,
+      "matchedUndersideResidualMm": 0,
+      "removedVolumeMm3": 7100,
+      "standbyContactAreaAfterSettingMm2": 900,
+      "seatRelativeVerticalGapRangeMm": [
+        1.75,
+        2.25
+      ],
+      "lowestStandbySeparationAfterPinTravelMm": 0.5,
+      "retainedBodyBoundingBox": [
+        7925,
+        7140,
+        -1088.6470588235293,
+        7975,
+        7300,
+        -1052.0588235294117
+      ],
+      "retainedFittedTransportZ": [
+        -891.5882352941176,
+        -695
+      ],
+      "scope": "Rail-only relief preserves original unmachined latch, lock and matched wedge underside. Standby catch is not credited simultaneously with the pin; actual deflection and impact resistance held."
+    },
+    "fit": {
+      "pinAssemblyNoInterference": true,
+      "retainedPinStock": true,
+      "originalRouteStillFits": true,
+      "exactHeadRetained": true,
+      "reliefCoversRail": true,
+      "localLockPreserved": true,
+      "finiteStandbyStock": true,
+      "seatSettingBound": true,
+      "positiveSeparationBeforeUnknownElasticMovement": true
+    },
+    "geometryComparisonPass": true,
+    "receipts": {
+      "retainedPin": "2ae93e2472672f31629ba6ac898f629ac4a0608ccf0d6813eb5ace23429867b0",
+      "standbyRelief": "8a4735570a6b0328c88bc308e64ac91637cf7f27c43fa301030d09e3da1d5a7b",
+      "recomputedRoute": "65aa13fe45e0698a1b2063b3739b83ab253cfc611605b5465f3f345507cd9089",
+      "retainedToolEnvelope": "45274152bad30b052529d0ebfb4943d23981c455045abc63ca3c9c13f463f5a1",
+      "retainedHead": "68e3a20de82c6245523d0843b6d010f487721ef5fe1d72d1bdaa4128efbc377b",
+      "unrelatedHaunch": "981dcb2e31a8c6dc527e5c82c0befdd84fd9cf61a8f4888628b2284793cd0d66"
+    },
+    "previousEvidence": [],
+    "sequence": [
+      "Fit sleeve and both cheeks with finite noninterference gap; insert positively retained pin before E body assembly.",
+      "Install relieved standby seat; prove both cheek contacts, complete independent signed pin/host capacity and measured remaining seat gap under simultaneous actions.",
+      "Only after measured independent support, remove E bodies/shields, engage captive pickup, release standby shoe through retained fitted route.",
+      "Return seat while pin supports rail; verify measured gap and lock before E reassembly."
+    ],
+    "holds": [
+      "Nominal contact is not measured contact: differential cheek contact, elastic rail/pin/drop/host movement remain unknown.",
+      "No original reaction reused as resistance. Actual pin, sleeve, cheek, rail, drop, anchor, girder strengths and service response required before release.",
+      "No standby impact or site capacity credit. No worker beneath girder."
+    ],
+    "actualMeasuredSettingAccepted": false,
+    "actualIndependentSupportVerified": false,
+    "physicalRenewalAccepted": false,
+    "structuralAdequacyAccepted": false
+  },
+  "independentTwo": {
+    "schema": "str-court-east-pin-first-comparison/1",
+    "sourceIdentity": "19c5e33040b6e548b330627ffe80030ce0ec6a3fba391f824ace89a67508b41c",
+    "candidate": {
+      "schema": "str-court-east-pin-first-choice/1",
+      "reliefDepthMm": 2,
+      "reliefSouthReserveMm": 1,
+      "reliefTopology": "rail-strip-only",
+      "sleeveGapMm": 0.375,
+      "cheekGapMm": 0.375,
+      "seatRelativeVerticalSettingMm": 1,
+      "requiresMeasuredSeatRelativeSetting": false
+    },
+    "pin": {
+      "replayed": {
+        "pinAxialY": [
+          7218,
+          7332
+        ],
+        "retainerBoxes": [
+          [
+            7938,
+            7218,
+            -1033.7279411764707,
+            7962,
+            7224,
+            -1009.7279411764706
+          ],
+          [
+            7938,
+            7326,
+            -1033.7279411764707,
+            7962,
+            7332,
+            -1009.7279411764706
+          ]
+        ],
+        "retainerShoulderReserveMm": 2,
+        "retainerCheekAxialGapMm": 6,
+        "retainerTopToMovingAfter45Mm": 12.375,
+        "initialPinInsertionY": [
+          7104,
+          7332
+        ],
+        "initialPinInsertionOnlyBeforeEBody": true,
+        "railY": [
+          7250,
+          7300
+        ],
+        "railTube": [
+          50,
+          100,
+          5
+        ],
+        "sleeveZ": -1022.3529411764706,
+        "pinZ": -1021.7279411764706,
+        "slotZ": -1021.1029411764706,
+        "cheekDownGapMm": 0.375,
+        "cheekUpGapMm": 1.625,
+        "measuredPairSettingMm": 0.25,
+        "cheekY": [
+          [
+            7230,
+            7240
+          ],
+          [
+            7310,
+            7320
+          ]
+        ],
+        "cheekZ": [
+          -1042.3529411764707,
+          -1002.3529411764706
+        ],
+        "bottomLigamentMm": 18,
+        "topLigamentMm": 58,
+        "downGapMm": 0.375,
+        "upGapMm": 1.625,
+        "longitudinalReserveMm": 5,
+        "cheekLowerLigamentMm": 12.25,
+        "cheekUpperLigamentMm": 9.75,
+        "sidePlayMm": 2,
+        "cheekTopToMovingAfter45Mm": 5,
+        "sleeveTopToMovingAfter45Mm": 13,
+        "closed": true,
+        "loadPath": "Rail shop sleeve to permanently retained closed pin, double cheek to permanent low return/drop/plate and headed rods. No removable seat in this path. Actual down contact must be measured before release. Slot free travel is not longitudinal resistance."
+      },
+      "sleeveDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "eachCheekDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "sleeveUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "eachCheekUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "worstTravelToBothCheeksMm": 1.25,
+      "possibleDifferentialCheekGapMm": 0.5,
+      "priorZeroGapCheck": false,
+      "actualEqualCheekContactMeasured": false,
+      "actualIndependentSupportVerified": false
+    },
+    "seat": {
+      "cutPlanMm": [
+        7925,
+        7229,
+        7975,
+        7300
+      ],
+      "cutTopZByX": [
+        -1054.0588235294117,
+        -1054.6470588235293
+      ],
+      "remainingMinimumShoeThicknessMm": 18,
+      "reliefBeforeAdverseRailSouthMm": 1,
+      "lockChamberYWithShopMm": [
+        7151,
+        7179
+      ],
+      "stripToLockChamberMm": 50,
+      "topChamberWebAfterShopMm": 4,
+      "originalLockGeometry": {
+        "localShoeDepthMm": 33.5,
+        "chamberDiameterMm": 26,
+        "chamberZ": [
+          -1076.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarEngagedZ": [
+          -1076.3529411764707,
+          -1072.3529411764707
+        ],
+        "collarRaisedZ": [
+          -1061.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarTravelMm": 15,
+        "upperShoulderContactResidualMm": 0,
+        "chamberRadialFitAfterShopMm": 1,
+        "bottomWebMm": 8.5,
+        "upperWebMm": 4,
+        "edgeWebMm": 11,
+        "neckAvailableBeforeReleaseMm": 14,
+        "neckToJawReserveMm": 2
+      },
+      "neckToJawReserveMm": 2,
+      "matchedUndersideResidualMm": 0,
+      "removedVolumeMm3": 7100,
+      "standbyContactAreaAfterSettingMm2": 900,
+      "seatRelativeVerticalGapRangeMm": [
+        1,
+        3
+      ],
+      "lowestStandbySeparationAfterPinTravelMm": -0.25,
+      "retainedBodyBoundingBox": [
+        7925,
+        7140,
+        -1088.6470588235293,
+        7975,
+        7300,
+        -1052.0588235294117
+      ],
+      "retainedFittedTransportZ": [
+        -891.5882352941176,
+        -695
+      ],
+      "scope": "Rail-only relief preserves original unmachined latch, lock and matched wedge underside. Standby catch is not credited simultaneously with the pin; actual deflection and impact resistance held."
+    },
+    "fit": {
+      "pinAssemblyNoInterference": true,
+      "retainedPinStock": true,
+      "originalRouteStillFits": true,
+      "exactHeadRetained": true,
+      "reliefCoversRail": true,
+      "localLockPreserved": true,
+      "finiteStandbyStock": true,
+      "seatSettingBound": true,
+      "positiveSeparationBeforeUnknownElasticMovement": false
+    },
+    "geometryComparisonPass": false,
+    "receipts": {
+      "retainedPin": "2ae93e2472672f31629ba6ac898f629ac4a0608ccf0d6813eb5ace23429867b0",
+      "standbyRelief": "01644d601184c3f92f48a40f26637fcc98ec8435565e53cbc42c21d01d83c7ff",
+      "recomputedRoute": "65aa13fe45e0698a1b2063b3739b83ab253cfc611605b5465f3f345507cd9089",
+      "retainedToolEnvelope": "45274152bad30b052529d0ebfb4943d23981c455045abc63ca3c9c13f463f5a1",
+      "retainedHead": "68e3a20de82c6245523d0843b6d010f487721ef5fe1d72d1bdaa4128efbc377b",
+      "unrelatedHaunch": "981dcb2e31a8c6dc527e5c82c0befdd84fd9cf61a8f4888628b2284793cd0d66"
+    },
+    "previousEvidence": [],
+    "sequence": [
+      "Fit sleeve and both cheeks with finite noninterference gap; insert positively retained pin before E body assembly.",
+      "Install relieved standby seat; prove both cheek contacts, complete independent signed pin/host capacity and measured remaining seat gap under simultaneous actions.",
+      "Only after measured independent support, remove E bodies/shields, engage captive pickup, release standby shoe through retained fitted route.",
+      "Return seat while pin supports rail; verify measured gap and lock before E reassembly."
+    ],
+    "holds": [
+      "Nominal contact is not measured contact: differential cheek contact, elastic rail/pin/drop/host movement remain unknown.",
+      "No original reaction reused as resistance. Actual pin, sleeve, cheek, rail, drop, anchor, girder strengths and service response required before release.",
+      "No standby impact or site capacity credit. No worker beneath girder."
+    ],
+    "actualMeasuredSettingAccepted": false,
+    "actualIndependentSupportVerified": false,
+    "physicalRenewalAccepted": false,
+    "structuralAdequacyAccepted": false
+  },
+  "fullFaceTwo": {
+    "schema": "str-court-east-pin-first-comparison/1",
+    "sourceIdentity": "19c5e33040b6e548b330627ffe80030ce0ec6a3fba391f824ace89a67508b41c",
+    "candidate": {
+      "schema": "str-court-east-pin-first-choice/1",
+      "reliefDepthMm": 2,
+      "reliefSouthReserveMm": 1,
+      "reliefTopology": "full-face",
+      "sleeveGapMm": 0.375,
+      "cheekGapMm": 0.375,
+      "seatRelativeVerticalSettingMm": 0.25,
+      "requiresMeasuredSeatRelativeSetting": true
+    },
+    "pin": {
+      "replayed": {
+        "pinAxialY": [
+          7218,
+          7332
+        ],
+        "retainerBoxes": [
+          [
+            7938,
+            7218,
+            -1033.7279411764707,
+            7962,
+            7224,
+            -1009.7279411764706
+          ],
+          [
+            7938,
+            7326,
+            -1033.7279411764707,
+            7962,
+            7332,
+            -1009.7279411764706
+          ]
+        ],
+        "retainerShoulderReserveMm": 2,
+        "retainerCheekAxialGapMm": 6,
+        "retainerTopToMovingAfter45Mm": 12.375,
+        "initialPinInsertionY": [
+          7104,
+          7332
+        ],
+        "initialPinInsertionOnlyBeforeEBody": true,
+        "railY": [
+          7250,
+          7300
+        ],
+        "railTube": [
+          50,
+          100,
+          5
+        ],
+        "sleeveZ": -1022.3529411764706,
+        "pinZ": -1021.7279411764706,
+        "slotZ": -1021.1029411764706,
+        "cheekDownGapMm": 0.375,
+        "cheekUpGapMm": 1.625,
+        "measuredPairSettingMm": 0.25,
+        "cheekY": [
+          [
+            7230,
+            7240
+          ],
+          [
+            7310,
+            7320
+          ]
+        ],
+        "cheekZ": [
+          -1042.3529411764707,
+          -1002.3529411764706
+        ],
+        "bottomLigamentMm": 18,
+        "topLigamentMm": 58,
+        "downGapMm": 0.375,
+        "upGapMm": 1.625,
+        "longitudinalReserveMm": 5,
+        "cheekLowerLigamentMm": 12.25,
+        "cheekUpperLigamentMm": 9.75,
+        "sidePlayMm": 2,
+        "cheekTopToMovingAfter45Mm": 5,
+        "sleeveTopToMovingAfter45Mm": 13,
+        "closed": true,
+        "loadPath": "Rail shop sleeve to permanently retained closed pin, double cheek to permanent low return/drop/plate and headed rods. No removable seat in this path. Actual down contact must be measured before release. Slot free travel is not longitudinal resistance."
+      },
+      "sleeveDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "eachCheekDownGapRangeMm": [
+        0.125,
+        0.625
+      ],
+      "sleeveUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "eachCheekUpGapRangeMm": [
+        1.375,
+        1.875
+      ],
+      "worstTravelToBothCheeksMm": 1.25,
+      "possibleDifferentialCheekGapMm": 0.5,
+      "priorZeroGapCheck": false,
+      "actualEqualCheekContactMeasured": false,
+      "actualIndependentSupportVerified": false
+    },
+    "seat": {
+      "cutPlanMm": [
+        7925,
+        7140,
+        7975,
+        7300
+      ],
+      "cutTopZByX": [
+        -1054.0588235294117,
+        -1054.6470588235293
+      ],
+      "remainingMinimumShoeThicknessMm": 18,
+      "reliefBeforeAdverseRailSouthMm": 90,
+      "lockChamberYWithShopMm": [
+        7151,
+        7179
+      ],
+      "stripToLockChamberMm": -39,
+      "topChamberWebAfterShopMm": 2,
+      "originalLockGeometry": {
+        "localShoeDepthMm": 33.5,
+        "chamberDiameterMm": 26,
+        "chamberZ": [
+          -1076.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarEngagedZ": [
+          -1076.3529411764707,
+          -1072.3529411764707
+        ],
+        "collarRaisedZ": [
+          -1061.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarTravelMm": 15,
+        "upperShoulderContactResidualMm": 0,
+        "chamberRadialFitAfterShopMm": 1,
+        "bottomWebMm": 8.5,
+        "upperWebMm": 4,
+        "edgeWebMm": 11,
+        "neckAvailableBeforeReleaseMm": 14,
+        "neckToJawReserveMm": 2
+      },
+      "neckToJawReserveMm": 4,
+      "matchedUndersideResidualMm": 0,
+      "removedVolumeMm3": 16000,
+      "standbyContactAreaAfterSettingMm2": 900,
+      "seatRelativeVerticalGapRangeMm": [
+        1.75,
+        2.25
+      ],
+      "lowestStandbySeparationAfterPinTravelMm": 0.5,
+      "retainedBodyBoundingBox": [
+        7925,
+        7140,
+        -1088.6470588235293,
+        7975,
+        7300,
+        -1052.0588235294117
+      ],
+      "retainedFittedTransportZ": [
+        -891.5882352941176,
+        -695
+      ],
+      "scope": "Rail-only relief preserves original unmachined latch, lock and matched wedge underside. Standby catch is not credited simultaneously with the pin; actual deflection and impact resistance held."
+    },
+    "fit": {
+      "pinAssemblyNoInterference": true,
+      "retainedPinStock": true,
+      "originalRouteStillFits": true,
+      "exactHeadRetained": true,
+      "reliefCoversRail": true,
+      "localLockPreserved": false,
+      "finiteStandbyStock": true,
+      "seatSettingBound": true,
+      "positiveSeparationBeforeUnknownElasticMovement": true
+    },
+    "geometryComparisonPass": false,
+    "receipts": {
+      "retainedPin": "2ae93e2472672f31629ba6ac898f629ac4a0608ccf0d6813eb5ace23429867b0",
+      "standbyRelief": "7a433d7539f46f37cc0a72797298fec9fc4d0c3168803b4558c9a24b0059c622",
+      "recomputedRoute": "65aa13fe45e0698a1b2063b3739b83ab253cfc611605b5465f3f345507cd9089",
+      "retainedToolEnvelope": "45274152bad30b052529d0ebfb4943d23981c455045abc63ca3c9c13f463f5a1",
+      "retainedHead": "68e3a20de82c6245523d0843b6d010f487721ef5fe1d72d1bdaa4128efbc377b",
+      "unrelatedHaunch": "981dcb2e31a8c6dc527e5c82c0befdd84fd9cf61a8f4888628b2284793cd0d66"
+    },
+    "previousEvidence": [],
+    "sequence": [
+      "Fit sleeve and both cheeks with finite noninterference gap; insert positively retained pin before E body assembly.",
+      "Install relieved standby seat; prove both cheek contacts, complete independent signed pin/host capacity and measured remaining seat gap under simultaneous actions.",
+      "Only after measured independent support, remove E bodies/shields, engage captive pickup, release standby shoe through retained fitted route.",
+      "Return seat while pin supports rail; verify measured gap and lock before E reassembly."
+    ],
+    "holds": [
+      "Nominal contact is not measured contact: differential cheek contact, elastic rail/pin/drop/host movement remain unknown.",
+      "No original reaction reused as resistance. Actual pin, sleeve, cheek, rail, drop, anchor, girder strengths and service response required before release.",
+      "No standby impact or site capacity credit. No worker beneath girder."
+    ],
+    "actualMeasuredSettingAccepted": false,
+    "actualIndependentSupportVerified": false,
+    "physicalRenewalAccepted": false,
+    "structuralAdequacyAccepted": false
+  },
+  "edgeTouchPin": {
+    "schema": "str-court-east-pin-first-comparison/1",
+    "sourceIdentity": "19c5e33040b6e548b330627ffe80030ce0ec6a3fba391f824ace89a67508b41c",
+    "candidate": {
+      "schema": "str-court-east-pin-first-choice/1",
+      "reliefDepthMm": 3,
+      "reliefSouthReserveMm": 1,
+      "reliefTopology": "rail-strip-only",
+      "sleeveGapMm": 0.25,
+      "cheekGapMm": 0.25,
+      "seatRelativeVerticalSettingMm": 1,
+      "requiresMeasuredSeatRelativeSetting": false
+    },
+    "pin": {
+      "replayed": {
+        "pinAxialY": [
+          7218,
+          7332
+        ],
+        "retainerBoxes": [
+          [
+            7938,
+            7218,
+            -1033.6029411764707,
+            7962,
+            7224,
+            -1009.6029411764706
+          ],
+          [
+            7938,
+            7326,
+            -1033.6029411764707,
+            7962,
+            7332,
+            -1009.6029411764706
+          ]
+        ],
+        "retainerShoulderReserveMm": 2,
+        "retainerCheekAxialGapMm": 6,
+        "retainerTopToMovingAfter45Mm": 12.25,
+        "initialPinInsertionY": [
+          7104,
+          7332
+        ],
+        "initialPinInsertionOnlyBeforeEBody": true,
+        "railY": [
+          7250,
+          7300
+        ],
+        "railTube": [
+          50,
+          100,
+          5
+        ],
+        "sleeveZ": -1022.3529411764706,
+        "pinZ": -1021.6029411764706,
+        "slotZ": -1020.8529411764706,
+        "cheekDownGapMm": 0.25,
+        "cheekUpGapMm": 1.75,
+        "measuredPairSettingMm": 0.25,
+        "cheekY": [
+          [
+            7230,
+            7240
+          ],
+          [
+            7310,
+            7320
+          ]
+        ],
+        "cheekZ": [
+          -1042.3529411764707,
+          -1002.3529411764706
+        ],
+        "bottomLigamentMm": 18,
+        "topLigamentMm": 58,
+        "downGapMm": 0.25,
+        "upGapMm": 1.75,
+        "longitudinalReserveMm": 5,
+        "cheekLowerLigamentMm": 12.5,
+        "cheekUpperLigamentMm": 9.5,
+        "sidePlayMm": 2,
+        "cheekTopToMovingAfter45Mm": 5,
+        "sleeveTopToMovingAfter45Mm": 13,
+        "closed": true,
+        "loadPath": "Rail shop sleeve to permanently retained closed pin, double cheek to permanent low return/drop/plate and headed rods. No removable seat in this path. Actual down contact must be measured before release. Slot free travel is not longitudinal resistance."
+      },
+      "sleeveDownGapRangeMm": [
+        0,
+        0.5
+      ],
+      "eachCheekDownGapRangeMm": [
+        0,
+        0.5
+      ],
+      "sleeveUpGapRangeMm": [
+        1.5,
+        2
+      ],
+      "eachCheekUpGapRangeMm": [
+        1.5,
+        2
+      ],
+      "worstTravelToBothCheeksMm": 1,
+      "possibleDifferentialCheekGapMm": 0.5,
+      "priorZeroGapCheck": false,
+      "actualEqualCheekContactMeasured": false,
+      "actualIndependentSupportVerified": false
+    },
+    "seat": {
+      "cutPlanMm": [
+        7925,
+        7229,
+        7975,
+        7300
+      ],
+      "cutTopZByX": [
+        -1055.0588235294117,
+        -1055.6470588235293
+      ],
+      "remainingMinimumShoeThicknessMm": 17,
+      "reliefBeforeAdverseRailSouthMm": 1,
+      "lockChamberYWithShopMm": [
+        7151,
+        7179
+      ],
+      "stripToLockChamberMm": 50,
+      "topChamberWebAfterShopMm": 4,
+      "originalLockGeometry": {
+        "localShoeDepthMm": 33.5,
+        "chamberDiameterMm": 26,
+        "chamberZ": [
+          -1076.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarEngagedZ": [
+          -1076.3529411764707,
+          -1072.3529411764707
+        ],
+        "collarRaisedZ": [
+          -1061.3529411764707,
+          -1057.3529411764707
+        ],
+        "collarTravelMm": 15,
+        "upperShoulderContactResidualMm": 0,
+        "chamberRadialFitAfterShopMm": 1,
+        "bottomWebMm": 8.5,
+        "upperWebMm": 4,
+        "edgeWebMm": 11,
+        "neckAvailableBeforeReleaseMm": 14,
+        "neckToJawReserveMm": 2
+      },
+      "neckToJawReserveMm": 2,
+      "matchedUndersideResidualMm": 0,
+      "removedVolumeMm3": 10650,
+      "standbyContactAreaAfterSettingMm2": 900,
+      "seatRelativeVerticalGapRangeMm": [
+        2,
+        4
+      ],
+      "lowestStandbySeparationAfterPinTravelMm": 1,
+      "retainedBodyBoundingBox": [
+        7925,
+        7140,
+        -1088.6470588235293,
+        7975,
+        7300,
+        -1052.0588235294117
+      ],
+      "retainedFittedTransportZ": [
+        -891.5882352941176,
+        -695
+      ],
+      "scope": "Rail-only relief preserves original unmachined latch, lock and matched wedge underside. Standby catch is not credited simultaneously with the pin; actual deflection and impact resistance held."
+    },
+    "fit": {
+      "pinAssemblyNoInterference": false,
+      "retainedPinStock": true,
+      "originalRouteStillFits": true,
+      "exactHeadRetained": true,
+      "reliefCoversRail": true,
+      "localLockPreserved": true,
+      "finiteStandbyStock": true,
+      "seatSettingBound": true,
+      "positiveSeparationBeforeUnknownElasticMovement": true
+    },
+    "geometryComparisonPass": false,
+    "receipts": {
+      "retainedPin": "a539a1a185a9f17915d29bd9fa98cfd63ab70a62f66a0b81767017da6d5683ec",
+      "standbyRelief": "c78a6fdc2a9b3796ec4a25608704e660ff9e4284fe439b98983f397037ddc599",
+      "recomputedRoute": "74c6f2deb09586f96c245855b0b1457b902d2b58c9eca8f060a86105d85061c3",
+      "retainedToolEnvelope": "45274152bad30b052529d0ebfb4943d23981c455045abc63ca3c9c13f463f5a1",
+      "retainedHead": "68e3a20de82c6245523d0843b6d010f487721ef5fe1d72d1bdaa4128efbc377b",
+      "unrelatedHaunch": "981dcb2e31a8c6dc527e5c82c0befdd84fd9cf61a8f4888628b2284793cd0d66"
+    },
+    "previousEvidence": [],
+    "sequence": [
+      "Fit sleeve and both cheeks with finite noninterference gap; insert positively retained pin before E body assembly.",
+      "Install relieved standby seat; prove both cheek contacts, complete independent signed pin/host capacity and measured remaining seat gap under simultaneous actions.",
+      "Only after measured independent support, remove E bodies/shields, engage captive pickup, release standby shoe through retained fitted route.",
+      "Return seat while pin supports rail; verify measured gap and lock before E reassembly."
+    ],
+    "holds": [
+      "Nominal contact is not measured contact: differential cheek contact, elastic rail/pin/drop/host movement remain unknown.",
+      "No original reaction reused as resistance. Actual pin, sleeve, cheek, rail, drop, anchor, girder strengths and service response required before release.",
+      "No standby impact or site capacity credit. No worker beneath girder."
+    ],
+    "actualMeasuredSettingAccepted": false,
+    "actualIndependentSupportVerified": false,
+    "physicalRenewalAccepted": false,
+    "structuralAdequacyAccepted": false
+  }
+}

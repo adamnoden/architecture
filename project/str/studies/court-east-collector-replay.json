@@ -1,0 +1,3848 @@
+{
+  "schema": "str-court-east-collector-replay/1",
+  "sourceIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+  "choice": {
+    "schema": "str-court-east-collector-choice/1",
+    "sourceIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+    "settingMm": 20,
+    "shopRelativeMm": 1,
+    "weldToeMm": 4,
+    "joinedClosureRelativeMm": 5,
+    "plateOutboardInsetMm": 20,
+    "gardenEastPlateInsetMm": 26,
+    "plateInboardEndMm": 140,
+    "plateHalfWidthYMm": 60,
+    "seatTopZMm": 3790,
+    "mastInsetMm": 44,
+    "gardenEastMastInsetMm": 52.5,
+    "mastWidthXMm": 32,
+    "mastWidthYMm": 90,
+    "mastWallMm": 6,
+    "roof": {
+      "raiseRailMm": 130,
+      "headerHalfWidthYMm": 60,
+      "headerOuterReachMm": 40,
+      "headerEndToeMm": 6,
+      "headerWallMm": 8,
+      "lowerBottomZMm": 6660,
+      "lowerDepthMm": 40,
+      "lowerWidthMm": 60,
+      "lowerWallMm": 6,
+      "lowerEndInsetMm": 120,
+      "webThicknessMm": 12
+    },
+    "courtWestMastInsetMm": 42.5,
+    "movementScreenMm": 3
+  },
+  "masts": [
+    {
+      "id": "portal-court/west",
+      "atXY": [
+        4420,
+        8082.5
+      ],
+      "base": [
+        4397.5,
+        8022.5,
+        3679.6,
+        4517.5,
+        8142.5,
+        3790
+      ],
+      "mast": [
+        4404,
+        8037.5,
+        3790,
+        4436,
+        8127.5,
+        6840
+      ],
+      "retainedJoinedBase": false,
+      "seatChecks": {
+        "padFullFootprintAfterIndependentMm": 3.75,
+        "flangeAndWeldShopMarginMm": 15,
+        "mastToeToSeatAfterShopMm": 1.5,
+        "wallCoreAfterIndependentMm": 5,
+        "archMargins": [
+          {
+            "id": "court-north-0",
+            "marginMm": 4.294117647058556
+          },
+          {
+            "id": "court-north-1",
+            "marginMm": 1554.2941176470586
+          }
+        ],
+        "minArchMm": 4.294117647058556,
+        "archAfterSeparateMotionMm": 1.294117647058556,
+        "coreAfterSeparateMotionMm": 2,
+        "joinedMainToeMarginMm": null,
+        "floor": {
+          "minMarginMm": 18.899999999999636,
+          "closest": [
+            {
+              "id": "closure-87",
+              "kind": "steel-side-grouted-closure",
+              "marginMm": 18.899999999999636
+            },
+            {
+              "id": "over-loggia/P1",
+              "kind": "plank",
+              "marginMm": 43.899999999999636
+            },
+            {
+              "id": "west-gallery-north/P1",
+              "kind": "plank",
+              "marginMm": 59.75
+            },
+            {
+              "id": "closure-23",
+              "kind": "grouted-unit-joint",
+              "marginMm": 59.75
+            }
+          ],
+          "clashes": [],
+          "clear": true
+        },
+        "coForm": null,
+        "independentFloorStockClear": true,
+        "conditionalLocalGeometry": true
+      },
+      "stiffener": {
+        "trialThicknessMm": 10,
+        "panels": [
+          {
+            "xMm": [
+              4399,
+              4409
+            ],
+            "yzPolygon": [
+              [
+                8077.8,
+                3501.8999999999996
+              ],
+              [
+                8060.1,
+                3484.2
+              ],
+              [
+                7989.6,
+                3484.2
+              ],
+              [
+                7989.6,
+                3665.4
+              ],
+              [
+                8060.1,
+                3665.4
+              ],
+              [
+                8077.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              4399,
+              4409
+            ],
+            "yzPolygon": [
+              [
+                8087.2,
+                3501.8999999999996
+              ],
+              [
+                8104.9,
+                3484.2
+              ],
+              [
+                8175.4,
+                3484.2
+              ],
+              [
+                8175.4,
+                3665.4
+              ],
+              [
+                8104.9,
+                3665.4
+              ],
+              [
+                8087.2,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              4431,
+              4441
+            ],
+            "yzPolygon": [
+              [
+                8077.8,
+                3501.8999999999996
+              ],
+              [
+                8060.1,
+                3484.2
+              ],
+              [
+                7989.6,
+                3484.2
+              ],
+              [
+                7989.6,
+                3665.4
+              ],
+              [
+                8060.1,
+                3665.4
+              ],
+              [
+                8077.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              4431,
+              4441
+            ],
+            "yzPolygon": [
+              [
+                8087.2,
+                3501.8999999999996
+              ],
+              [
+                8104.9,
+                3484.2
+              ],
+              [
+                8175.4,
+                3484.2
+              ],
+              [
+                8175.4,
+                3665.4
+              ],
+              [
+                8104.9,
+                3665.4
+              ],
+              [
+                8087.2,
+                3647.7000000000003
+              ]
+            ]
+          }
+        ],
+        "existingCheekReserveMm": null,
+        "stiffenerInSeatStockMm": 16.5,
+        "mastToStiffenerXOffsetsMm": [
+          16,
+          -16
+        ],
+        "maxLocalLongitudinalLoadSpreadMm": 16,
+        "existingToolPathPreserved": null,
+        "clearStraightWebMm": 155.8,
+        "copeLegMm": 17.7,
+        "outerToeReserveMm": 5,
+        "webWeldLengthMm": 145.80000000000027,
+        "eachFlangeWeldLengthMm": 70.5,
+        "addedKg": 4.919924700000007,
+        "rootCopeRadiusMm": 12.7,
+        "positiveWeldToTopBottomAndWebRequired": true,
+        "finiteRootProfileAndFabricationHeld": true
+      },
+      "sectionScreen": {
+        "areaMm2": 1320,
+        "IxMm4": 1153080,
+        "ZxMm3": 25624,
+        "wallThicknessMm": 6,
+        "medianEnclosedAreaMm2": 2184,
+        "solidAreaMm2": 2880,
+        "solidZxMm3": 43200,
+        "solidAdditionalKg": 37.3503,
+        "idealSolidPinnedGrossEulerKn": 52.14843273553821
+      },
+      "mastKg": 31.6041,
+      "baseKg": 12.47961600000001,
+      "openLengthMm": 3050,
+      "IweakMm4": 193760,
+      "idealPinnedGrossEulerKn": 41.114421902823416,
+      "grossCompressionResistanceAccepted": false,
+      "assembly": "fabricate complete solid end block / seated UC module with internal stiffeners; CE retain joined step and main; erect steel mast before masonry with positive welded ends; no plank cuts or reliance on mortar tension; specialist bolted erection substitute and full lateral support unqualified"
+    },
+    {
+      "id": "portal-court/east",
+      "atXY": [
+        7578.5,
+        8082.5
+      ],
+      "base": [
+        7520,
+        7992.5,
+        3679.6,
+        7600,
+        8172.5,
+        3750
+      ],
+      "mast": [
+        7562.5,
+        8037.5,
+        3790,
+        7594.5,
+        8127.5,
+        6840
+      ],
+      "retainedJoinedBase": true,
+      "seatChecks": {
+        "padFullFootprintAfterIndependentMm": 38.75,
+        "flangeAndWeldShopMarginMm": 7.899999999999636,
+        "mastToeToSeatAfterShopMm": 0.5,
+        "wallCoreAfterIndependentMm": 5,
+        "archMargins": [
+          {
+            "id": "court-north-0",
+            "marginMm": 1702.7941176470586
+          },
+          {
+            "id": "court-north-1",
+            "marginMm": 152.79411764705856
+          }
+        ],
+        "minArchMm": 152.79411764705856,
+        "archAfterSeparateMotionMm": 149.79411764705856,
+        "coreAfterSeparateMotionMm": 2,
+        "joinedMainToeMarginMm": 37.5,
+        "floor": {
+          "minMarginMm": -11.100000000000364,
+          "closest": [
+            {
+              "id": "closure-87",
+              "kind": "steel-side-grouted-closure",
+              "marginMm": -11.100000000000364
+            },
+            {
+              "id": "over-loggia/P1",
+              "kind": "plank",
+              "marginMm": 13.899999999999636
+            },
+            {
+              "id": "east-gallery-north/P1",
+              "kind": "plank",
+              "marginMm": 62.25
+            },
+            {
+              "id": "closure-39",
+              "kind": "grouted-unit-joint",
+              "marginMm": 62.25
+            }
+          ],
+          "clashes": [
+            {
+              "id": "closure-87",
+              "kind": "steel-side-grouted-closure",
+              "marginMm": -11.100000000000364
+            }
+          ],
+          "clear": false
+        },
+        "coForm": {
+          "minMarginMm": 3.899999999999636,
+          "closest": [
+            {
+              "id": "closure-87",
+              "kind": "steel-side-grouted-closure",
+              "marginMm": 3.899999999999636
+            },
+            {
+              "id": "over-loggia/P1",
+              "kind": "plank",
+              "marginMm": 13.899999999999636
+            },
+            {
+              "id": "east-gallery-north/P1",
+              "kind": "plank",
+              "marginMm": 62.25
+            },
+            {
+              "id": "closure-39",
+              "kind": "grouted-unit-joint",
+              "marginMm": 62.25
+            }
+          ],
+          "clashes": [],
+          "clear": true
+        },
+        "independentFloorStockClear": false,
+        "conditionalLocalGeometry": true
+      },
+      "stiffener": {
+        "trialThicknessMm": 10,
+        "panels": [
+          {
+            "xMm": [
+              7475,
+              7485
+            ],
+            "yzPolygon": [
+              [
+                8077.8,
+                3501.8999999999996
+              ],
+              [
+                8060.1,
+                3484.2
+              ],
+              [
+                7989.6,
+                3484.2
+              ],
+              [
+                7989.6,
+                3665.4
+              ],
+              [
+                8060.1,
+                3665.4
+              ],
+              [
+                8077.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              7475,
+              7485
+            ],
+            "yzPolygon": [
+              [
+                8087.2,
+                3501.8999999999996
+              ],
+              [
+                8104.9,
+                3484.2
+              ],
+              [
+                8175.4,
+                3484.2
+              ],
+              [
+                8175.4,
+                3665.4
+              ],
+              [
+                8104.9,
+                3665.4
+              ],
+              [
+                8087.2,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              7500,
+              7510
+            ],
+            "yzPolygon": [
+              [
+                8077.8,
+                3501.8999999999996
+              ],
+              [
+                8060.1,
+                3484.2
+              ],
+              [
+                7989.6,
+                3484.2
+              ],
+              [
+                7989.6,
+                3665.4
+              ],
+              [
+                8060.1,
+                3665.4
+              ],
+              [
+                8077.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              7500,
+              7510
+            ],
+            "yzPolygon": [
+              [
+                8087.2,
+                3501.8999999999996
+              ],
+              [
+                8104.9,
+                3484.2
+              ],
+              [
+                8175.4,
+                3484.2
+              ],
+              [
+                8175.4,
+                3665.4
+              ],
+              [
+                8104.9,
+                3665.4
+              ],
+              [
+                8087.2,
+                3647.7000000000003
+              ]
+            ]
+          }
+        ],
+        "existingCheekReserveMm": 5,
+        "stiffenerInSeatStockMm": 11.25,
+        "mastToStiffenerXOffsetsMm": [
+          98.5,
+          73.5
+        ],
+        "maxLocalLongitudinalLoadSpreadMm": 98.5,
+        "existingToolPathPreserved": true,
+        "clearStraightWebMm": 155.8,
+        "copeLegMm": 17.7,
+        "outerToeReserveMm": 5,
+        "webWeldLengthMm": 145.80000000000027,
+        "eachFlangeWeldLengthMm": 70.5,
+        "addedKg": 4.919924700000007,
+        "rootCopeRadiusMm": 12.7,
+        "positiveWeldToTopBottomAndWebRequired": true,
+        "finiteRootProfileAndFabricationHeld": true
+      },
+      "sectionScreen": {
+        "areaMm2": 1320,
+        "IxMm4": 1153080,
+        "ZxMm3": 25624,
+        "wallThicknessMm": 6,
+        "medianEnclosedAreaMm2": 2184,
+        "solidAreaMm2": 2880,
+        "solidZxMm3": 43200,
+        "solidAdditionalKg": 37.3503,
+        "idealSolidPinnedGrossEulerKn": 52.14843273553821
+      },
+      "mastKg": 31.6041,
+      "baseKg": 0,
+      "openLengthMm": 3050,
+      "IweakMm4": 193760,
+      "idealPinnedGrossEulerKn": 41.114421902823416,
+      "grossCompressionResistanceAccepted": false,
+      "assembly": "fabricate complete solid end block / seated UC module with internal stiffeners; CE retain joined step and main; erect steel mast before masonry with positive welded ends; no plank cuts or reliance on mortar tension; specialist bolted erection substitute and full lateral support unqualified"
+    },
+    {
+      "id": "portal-garden/west",
+      "atXY": [
+        4421.5,
+        11667.5
+      ],
+      "base": [
+        4397.5,
+        11607.5,
+        3679.6,
+        4517.5,
+        11727.5,
+        3790
+      ],
+      "mast": [
+        4405.5,
+        11622.5,
+        3790,
+        4437.5,
+        11712.5,
+        6840
+      ],
+      "retainedJoinedBase": false,
+      "seatChecks": {
+        "padFullFootprintAfterIndependentMm": 3.75,
+        "flangeAndWeldShopMarginMm": 15,
+        "mastToeToSeatAfterShopMm": 3,
+        "wallCoreAfterIndependentMm": 5,
+        "archMargins": [
+          {
+            "id": "north-window-0",
+            "marginMm": 1595.7941176470586
+          },
+          {
+            "id": "north-window-1",
+            "marginMm": 123.02941176470631
+          },
+          {
+            "id": "north-window-3",
+            "marginMm": 3280.0294117647063
+          },
+          {
+            "id": "north-window-4",
+            "marginMm": 4752.7941176470595
+          }
+        ],
+        "minArchMm": 123.02941176470631,
+        "archAfterSeparateMotionMm": 120.02941176470631,
+        "coreAfterSeparateMotionMm": 2,
+        "joinedMainToeMarginMm": null,
+        "floor": {
+          "minMarginMm": 18.899999999999636,
+          "closest": [
+            {
+              "id": "closure-88",
+              "kind": "steel-side-grouted-closure",
+              "marginMm": 18.899999999999636
+            },
+            {
+              "id": "over-loggia/P3",
+              "kind": "plank",
+              "marginMm": 43.899999999999636
+            },
+            {
+              "id": "north-west-inner/P3",
+              "kind": "plank",
+              "marginMm": 59.75
+            },
+            {
+              "id": "closure-28",
+              "kind": "grouted-unit-joint",
+              "marginMm": 59.75
+            }
+          ],
+          "clashes": [],
+          "clear": true
+        },
+        "coForm": null,
+        "independentFloorStockClear": true,
+        "conditionalLocalGeometry": true
+      },
+      "stiffener": {
+        "trialThicknessMm": 10,
+        "panels": [
+          {
+            "xMm": [
+              4400.5,
+              4410.5
+            ],
+            "yzPolygon": [
+              [
+                11662.8,
+                3501.8999999999996
+              ],
+              [
+                11645.1,
+                3484.2
+              ],
+              [
+                11574.6,
+                3484.2
+              ],
+              [
+                11574.6,
+                3665.4
+              ],
+              [
+                11645.1,
+                3665.4
+              ],
+              [
+                11662.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              4400.5,
+              4410.5
+            ],
+            "yzPolygon": [
+              [
+                11672.2,
+                3501.8999999999996
+              ],
+              [
+                11689.9,
+                3484.2
+              ],
+              [
+                11760.4,
+                3484.2
+              ],
+              [
+                11760.4,
+                3665.4
+              ],
+              [
+                11689.9,
+                3665.4
+              ],
+              [
+                11672.2,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              4432.5,
+              4442.5
+            ],
+            "yzPolygon": [
+              [
+                11662.8,
+                3501.8999999999996
+              ],
+              [
+                11645.1,
+                3484.2
+              ],
+              [
+                11574.6,
+                3484.2
+              ],
+              [
+                11574.6,
+                3665.4
+              ],
+              [
+                11645.1,
+                3665.4
+              ],
+              [
+                11662.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              4432.5,
+              4442.5
+            ],
+            "yzPolygon": [
+              [
+                11672.2,
+                3501.8999999999996
+              ],
+              [
+                11689.9,
+                3484.2
+              ],
+              [
+                11760.4,
+                3484.2
+              ],
+              [
+                11760.4,
+                3665.4
+              ],
+              [
+                11689.9,
+                3665.4
+              ],
+              [
+                11672.2,
+                3647.7000000000003
+              ]
+            ]
+          }
+        ],
+        "existingCheekReserveMm": null,
+        "stiffenerInSeatStockMm": 18,
+        "mastToStiffenerXOffsetsMm": [
+          16,
+          -16
+        ],
+        "maxLocalLongitudinalLoadSpreadMm": 16,
+        "existingToolPathPreserved": null,
+        "clearStraightWebMm": 155.8,
+        "copeLegMm": 17.7,
+        "outerToeReserveMm": 5,
+        "webWeldLengthMm": 145.80000000000027,
+        "eachFlangeWeldLengthMm": 70.5,
+        "addedKg": 4.919924700000007,
+        "rootCopeRadiusMm": 12.7,
+        "positiveWeldToTopBottomAndWebRequired": true,
+        "finiteRootProfileAndFabricationHeld": true
+      },
+      "sectionScreen": {
+        "areaMm2": 1320,
+        "IxMm4": 1153080,
+        "ZxMm3": 25624,
+        "wallThicknessMm": 6,
+        "medianEnclosedAreaMm2": 2184,
+        "solidAreaMm2": 2880,
+        "solidZxMm3": 43200,
+        "solidAdditionalKg": 37.3503,
+        "idealSolidPinnedGrossEulerKn": 52.14843273553821
+      },
+      "mastKg": 31.6041,
+      "baseKg": 12.47961600000001,
+      "openLengthMm": 3050,
+      "IweakMm4": 193760,
+      "idealPinnedGrossEulerKn": 41.114421902823416,
+      "grossCompressionResistanceAccepted": false,
+      "assembly": "fabricate complete solid end block / seated UC module with internal stiffeners; CE retain joined step and main; erect steel mast before masonry with positive welded ends; no plank cuts or reliance on mortar tension; specialist bolted erection substitute and full lateral support unqualified"
+    },
+    {
+      "id": "portal-garden/east",
+      "atXY": [
+        7570,
+        11667.5
+      ],
+      "base": [
+        7482.5,
+        11607.5,
+        3679.6,
+        7596.5,
+        11727.5,
+        3790
+      ],
+      "mast": [
+        7554,
+        11622.5,
+        3790,
+        7586,
+        11712.5,
+        6840
+      ],
+      "retainedJoinedBase": false,
+      "seatChecks": {
+        "padFullFootprintAfterIndependentMm": 3.75,
+        "flangeAndWeldShopMarginMm": 18.75,
+        "mastToeToSeatAfterShopMm": 5.5,
+        "wallCoreAfterIndependentMm": 5,
+        "archMargins": [
+          {
+            "id": "north-window-0",
+            "marginMm": 4744.294117647059
+          },
+          {
+            "id": "north-window-1",
+            "marginMm": 3271.5294117647063
+          },
+          {
+            "id": "north-window-3",
+            "marginMm": 131.5294117647063
+          },
+          {
+            "id": "north-window-4",
+            "marginMm": 1604.2941176470595
+          }
+        ],
+        "minArchMm": 131.5294117647063,
+        "archAfterSeparateMotionMm": 128.5294117647063,
+        "coreAfterSeparateMotionMm": 2,
+        "joinedMainToeMarginMm": null,
+        "floor": {
+          "minMarginMm": 2,
+          "closest": [
+            {
+              "id": "closure-38",
+              "kind": "grouted-unit-joint",
+              "marginMm": 2
+            },
+            {
+              "id": "north-east/P1",
+              "kind": "plank",
+              "marginMm": 7
+            },
+            {
+              "id": "closure-88",
+              "kind": "steel-side-grouted-closure",
+              "marginMm": 18.899999999999636
+            },
+            {
+              "id": "over-loggia/P3",
+              "kind": "plank",
+              "marginMm": 43.899999999999636
+            }
+          ],
+          "clashes": [],
+          "clear": true
+        },
+        "coForm": null,
+        "independentFloorStockClear": true,
+        "conditionalLocalGeometry": true
+      },
+      "stiffener": {
+        "trialThicknessMm": 10,
+        "panels": [
+          {
+            "xMm": [
+              7549,
+              7559
+            ],
+            "yzPolygon": [
+              [
+                11662.8,
+                3501.8999999999996
+              ],
+              [
+                11645.1,
+                3484.2
+              ],
+              [
+                11574.6,
+                3484.2
+              ],
+              [
+                11574.6,
+                3665.4
+              ],
+              [
+                11645.1,
+                3665.4
+              ],
+              [
+                11662.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              7549,
+              7559
+            ],
+            "yzPolygon": [
+              [
+                11672.2,
+                3501.8999999999996
+              ],
+              [
+                11689.9,
+                3484.2
+              ],
+              [
+                11760.4,
+                3484.2
+              ],
+              [
+                11760.4,
+                3665.4
+              ],
+              [
+                11689.9,
+                3665.4
+              ],
+              [
+                11672.2,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              7581,
+              7591
+            ],
+            "yzPolygon": [
+              [
+                11662.8,
+                3501.8999999999996
+              ],
+              [
+                11645.1,
+                3484.2
+              ],
+              [
+                11574.6,
+                3484.2
+              ],
+              [
+                11574.6,
+                3665.4
+              ],
+              [
+                11645.1,
+                3665.4
+              ],
+              [
+                11662.8,
+                3647.7000000000003
+              ]
+            ]
+          },
+          {
+            "xMm": [
+              7581,
+              7591
+            ],
+            "yzPolygon": [
+              [
+                11672.2,
+                3501.8999999999996
+              ],
+              [
+                11689.9,
+                3484.2
+              ],
+              [
+                11760.4,
+                3484.2
+              ],
+              [
+                11760.4,
+                3665.4
+              ],
+              [
+                11689.9,
+                3665.4
+              ],
+              [
+                11672.2,
+                3647.7000000000003
+              ]
+            ]
+          }
+        ],
+        "existingCheekReserveMm": null,
+        "stiffenerInSeatStockMm": 26.5,
+        "mastToStiffenerXOffsetsMm": [
+          16,
+          -16
+        ],
+        "maxLocalLongitudinalLoadSpreadMm": 16,
+        "existingToolPathPreserved": null,
+        "clearStraightWebMm": 155.8,
+        "copeLegMm": 17.7,
+        "outerToeReserveMm": 5,
+        "webWeldLengthMm": 145.80000000000027,
+        "eachFlangeWeldLengthMm": 70.5,
+        "addedKg": 4.919924700000007,
+        "rootCopeRadiusMm": 12.7,
+        "positiveWeldToTopBottomAndWebRequired": true,
+        "finiteRootProfileAndFabricationHeld": true
+      },
+      "sectionScreen": {
+        "areaMm2": 1320,
+        "IxMm4": 1153080,
+        "ZxMm3": 25624,
+        "wallThicknessMm": 6,
+        "medianEnclosedAreaMm2": 2184,
+        "solidAreaMm2": 2880,
+        "solidZxMm3": 43200,
+        "solidAdditionalKg": 37.3503,
+        "idealSolidPinnedGrossEulerKn": 52.14843273553821
+      },
+      "mastKg": 31.6041,
+      "baseKg": 11.855635200000009,
+      "openLengthMm": 3050,
+      "IweakMm4": 193760,
+      "idealPinnedGrossEulerKn": 41.114421902823416,
+      "grossCompressionResistanceAccepted": false,
+      "assembly": "fabricate complete solid end block / seated UC module with internal stiffeners; CE retain joined step and main; erect steel mast before masonry with positive welded ends; no plank cuts or reliance on mortar tension; specialist bolted erection substitute and full lateral support unqualified"
+    }
+  ],
+  "roof": {
+    "headerSeats": [
+      {
+        "id": "portal-court/west",
+        "header": "portal-court/west/header",
+        "mastFootprintSupportedAfterWeldShopMm": 10,
+        "railSideFaceToeAfterShopMm": 1,
+        "headerEndFaceZMm": [
+          6840,
+          6960
+        ],
+        "flushPreparedGrooveTopBottom": true,
+        "resistanceAccepted": false
+      },
+      {
+        "id": "portal-court/east",
+        "header": "portal-court/east/header",
+        "mastFootprintSupportedAfterWeldShopMm": 10,
+        "railSideFaceToeAfterShopMm": 1,
+        "headerEndFaceZMm": [
+          6840,
+          6960
+        ],
+        "flushPreparedGrooveTopBottom": true,
+        "resistanceAccepted": false
+      },
+      {
+        "id": "portal-garden/west",
+        "header": "portal-garden/west/header",
+        "mastFootprintSupportedAfterWeldShopMm": 10,
+        "railSideFaceToeAfterShopMm": 1,
+        "headerEndFaceZMm": [
+          6840,
+          6960
+        ],
+        "flushPreparedGrooveTopBottom": true,
+        "resistanceAccepted": false
+      },
+      {
+        "id": "portal-garden/east",
+        "header": "portal-garden/east/header",
+        "mastFootprintSupportedAfterWeldShopMm": 10,
+        "railSideFaceToeAfterShopMm": 1,
+        "headerEndFaceZMm": [
+          6840,
+          6960
+        ],
+        "flushPreparedGrooveTopBottom": true,
+        "resistanceAccepted": false
+      }
+    ],
+    "members": [
+      {
+        "id": "portal-court/west/header",
+        "kind": "header",
+        "box": [
+          4380,
+          8022.5,
+          6840,
+          4852,
+          8142.5,
+          6960
+        ],
+        "areaMm2": 3584,
+        "lengthMm": 472,
+        "connection": "closed transverse header, rail end face terminates at its inner Y face; positive shop end weld; real internal diaphragm resistance remains held",
+        "checks": {
+          "roofMarginMm": 35.28135965961701,
+          "ceilingMarginMm": 200,
+          "archChecks": [
+            {
+              "id": "court-north-0",
+              "outerRingMaxZMm": 6813.893924781967,
+              "marginMm": 6.106075218032856
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 30.882436685152243,
+          "ceilingMarginMm": 197,
+          "archChecks": [
+            {
+              "id": "court-north-0",
+              "outerRingMaxZMm": 6815.028473250073,
+              "marginMm": 1.971526749926852
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 13.2794368
+      },
+      {
+        "id": "portal-court/east/header",
+        "kind": "header",
+        "box": [
+          7148,
+          8022.5,
+          6840,
+          7618.5,
+          8142.5,
+          6960
+        ],
+        "areaMm2": 3584,
+        "lengthMm": 470.5,
+        "connection": "closed transverse header, rail end face terminates at its inner Y face; positive shop end weld; real internal diaphragm resistance remains held",
+        "checks": {
+          "roofMarginMm": 35.28135965961701,
+          "ceilingMarginMm": 200,
+          "archChecks": [
+            {
+              "id": "court-north-1",
+              "outerRingMaxZMm": 6737.411904896244,
+              "marginMm": 82.58809510375613
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 30.882436685152243,
+          "ceilingMarginMm": 197,
+          "archChecks": [
+            {
+              "id": "court-north-1",
+              "outerRingMaxZMm": 6739.36517537896,
+              "marginMm": 77.63482462104002
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 13.237235199999999
+      },
+      {
+        "id": "portal-garden/west/header",
+        "kind": "header",
+        "box": [
+          4381.5,
+          11607.5,
+          6840,
+          4852,
+          11727.5,
+          6960
+        ],
+        "areaMm2": 3584,
+        "lengthMm": 470.5,
+        "connection": "closed transverse header, rail end face terminates at its inner Y face; positive shop end weld; real internal diaphragm resistance remains held",
+        "checks": {
+          "roofMarginMm": 35.28135965961701,
+          "ceilingMarginMm": 200,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 30.882436685152243,
+          "ceilingMarginMm": 197,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 13.237235199999999
+      },
+      {
+        "id": "portal-garden/east/header",
+        "kind": "header",
+        "box": [
+          7148,
+          11607.5,
+          6840,
+          7610,
+          11727.5,
+          6960
+        ],
+        "areaMm2": 3584,
+        "lengthMm": 462,
+        "connection": "closed transverse header, rail end face terminates at its inner Y face; positive shop end weld; real internal diaphragm resistance remains held",
+        "checks": {
+          "roofMarginMm": 35.28135965961701,
+          "ceilingMarginMm": 200,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 30.882436685152243,
+          "ceilingMarginMm": 197,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 12.998092799999998
+      },
+      {
+        "id": "rail-1/raised",
+        "kind": "retained-raised-rail",
+        "box": [
+          4554,
+          8142.5,
+          6840,
+          4614,
+          11607.5,
+          6960
+        ],
+        "areaMm2": 2624,
+        "lengthMm": 3465,
+        "connection": "positive shop weld to transverse header end face; moved existing steel, do not double-count its mass",
+        "checks": {
+          "roofMarginMm": 91.2382786382168,
+          "ceilingMarginMm": 200,
+          "archChecks": [
+            {
+              "id": "court-north-0",
+              "outerRingMaxZMm": 6670.48474291844,
+              "marginMm": 149.51525708155987
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 86.83935566375203,
+          "ceilingMarginMm": 197,
+          "archChecks": [
+            {
+              "id": "court-north-0",
+              "outerRingMaxZMm": 6673.10767812783,
+              "marginMm": 143.8923218721702
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0
+      },
+      {
+        "id": "rail-1/lower",
+        "kind": "lower-chord",
+        "box": [
+          4554,
+          8202.5,
+          6660,
+          4614,
+          11547.5,
+          6700
+        ],
+        "areaMm2": 1056,
+        "lengthMm": 3345,
+        "connection": "ends stop within clear roof sector; not in arch territory",
+        "checks": {
+          "roofMarginMm": 379.2167381275167,
+          "ceilingMarginMm": 20,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 374.8178151530519,
+          "ceilingMarginMm": 17,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 27.728711999999998
+      },
+      {
+        "id": "rail-1/web",
+        "kind": "longitudinal-web",
+        "box": [
+          4578,
+          8202.5,
+          6700,
+          4590,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 1680,
+        "lengthMm": 3345,
+        "connection": "continuous web welded to both longitudinal chord faces; short upper-RHS end remains explicit bending/shear duty",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 44.113859999999995
+      },
+      {
+        "id": "rail-1/end-1",
+        "kind": "end-diaphragm",
+        "box": [
+          4554,
+          8202.5,
+          6700,
+          4614,
+          8214.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      },
+      {
+        "id": "rail-1/end-2",
+        "kind": "end-diaphragm",
+        "box": [
+          4554,
+          11535.5,
+          6700,
+          4614,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      },
+      {
+        "id": "rail-2/raised",
+        "kind": "retained-raised-rail",
+        "box": [
+          4786,
+          8142.5,
+          6840,
+          4846,
+          11607.5,
+          6960
+        ],
+        "areaMm2": 2624,
+        "lengthMm": 3465,
+        "connection": "positive shop weld to transverse header end face; moved existing steel, do not double-count its mass",
+        "checks": {
+          "roofMarginMm": 91.2382786382168,
+          "ceilingMarginMm": 200,
+          "archChecks": [
+            {
+              "id": "court-north-0",
+              "outerRingMaxZMm": 6811.582451271541,
+              "marginMm": 8.417548728459224
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 86.83935566375203,
+          "ceilingMarginMm": 197,
+          "archChecks": [
+            {
+              "id": "court-north-0",
+              "outerRingMaxZMm": 6812.745273033924,
+              "marginMm": 4.254726966076305
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0
+      },
+      {
+        "id": "rail-2/lower",
+        "kind": "lower-chord",
+        "box": [
+          4786,
+          8202.5,
+          6660,
+          4846,
+          11547.5,
+          6700
+        ],
+        "areaMm2": 1056,
+        "lengthMm": 3345,
+        "connection": "ends stop within clear roof sector; not in arch territory",
+        "checks": {
+          "roofMarginMm": 379.2167381275167,
+          "ceilingMarginMm": 20,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 374.8178151530519,
+          "ceilingMarginMm": 17,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 27.728711999999998
+      },
+      {
+        "id": "rail-2/web",
+        "kind": "longitudinal-web",
+        "box": [
+          4810,
+          8202.5,
+          6700,
+          4822,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 1680,
+        "lengthMm": 3345,
+        "connection": "continuous web welded to both longitudinal chord faces; short upper-RHS end remains explicit bending/shear duty",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 44.113859999999995
+      },
+      {
+        "id": "rail-2/end-1",
+        "kind": "end-diaphragm",
+        "box": [
+          4786,
+          8202.5,
+          6700,
+          4846,
+          8214.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      },
+      {
+        "id": "rail-2/end-2",
+        "kind": "end-diaphragm",
+        "box": [
+          4786,
+          11535.5,
+          6700,
+          4846,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      },
+      {
+        "id": "rail-3/raised",
+        "kind": "retained-raised-rail",
+        "box": [
+          7154,
+          8142.5,
+          6840,
+          7214,
+          11607.5,
+          6960
+        ],
+        "areaMm2": 2624,
+        "lengthMm": 3465,
+        "connection": "positive shop weld to transverse header end face; moved existing steel, do not double-count its mass",
+        "checks": {
+          "roofMarginMm": 91.2382786382168,
+          "ceilingMarginMm": 200,
+          "archChecks": [
+            {
+              "id": "court-north-1",
+              "outerRingMaxZMm": 6733.446229511972,
+              "marginMm": 86.55377048802802
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 86.83935566375203,
+          "ceilingMarginMm": 197,
+          "archChecks": [
+            {
+              "id": "court-north-1",
+              "outerRingMaxZMm": 6735.438982578743,
+              "marginMm": 81.56101742125702
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0
+      },
+      {
+        "id": "rail-3/lower",
+        "kind": "lower-chord",
+        "box": [
+          7154,
+          8202.5,
+          6660,
+          7214,
+          11547.5,
+          6700
+        ],
+        "areaMm2": 1056,
+        "lengthMm": 3345,
+        "connection": "ends stop within clear roof sector; not in arch territory",
+        "checks": {
+          "roofMarginMm": 379.2167381275167,
+          "ceilingMarginMm": 20,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 374.8178151530519,
+          "ceilingMarginMm": 17,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 27.728711999999998
+      },
+      {
+        "id": "rail-3/web",
+        "kind": "longitudinal-web",
+        "box": [
+          7178,
+          8202.5,
+          6700,
+          7190,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 1680,
+        "lengthMm": 3345,
+        "connection": "continuous web welded to both longitudinal chord faces; short upper-RHS end remains explicit bending/shear duty",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 44.113859999999995
+      },
+      {
+        "id": "rail-3/end-1",
+        "kind": "end-diaphragm",
+        "box": [
+          7154,
+          8202.5,
+          6700,
+          7214,
+          8214.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      },
+      {
+        "id": "rail-3/end-2",
+        "kind": "end-diaphragm",
+        "box": [
+          7154,
+          11535.5,
+          6700,
+          7214,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      },
+      {
+        "id": "rail-4/raised",
+        "kind": "retained-raised-rail",
+        "box": [
+          7386,
+          8142.5,
+          6840,
+          7446,
+          11607.5,
+          6960
+        ],
+        "areaMm2": 2624,
+        "lengthMm": 3465,
+        "connection": "positive shop weld to transverse header end face; moved existing steel, do not double-count its mass",
+        "checks": {
+          "roofMarginMm": 91.2382786382168,
+          "ceilingMarginMm": 200,
+          "archChecks": [
+            {
+              "id": "court-north-1",
+              "outerRingMaxZMm": 6492.53594546793,
+              "marginMm": 327.4640545320699
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 86.83935566375203,
+          "ceilingMarginMm": 197,
+          "archChecks": [
+            {
+              "id": "court-north-1",
+              "outerRingMaxZMm": 6497.378956154995,
+              "marginMm": 319.62104384500526
+            }
+          ],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0
+      },
+      {
+        "id": "rail-4/lower",
+        "kind": "lower-chord",
+        "box": [
+          7386,
+          8202.5,
+          6660,
+          7446,
+          11547.5,
+          6700
+        ],
+        "areaMm2": 1056,
+        "lengthMm": 3345,
+        "connection": "ends stop within clear roof sector; not in arch territory",
+        "checks": {
+          "roofMarginMm": 379.2167381275167,
+          "ceilingMarginMm": 20,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 374.8178151530519,
+          "ceilingMarginMm": 17,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 27.728711999999998
+      },
+      {
+        "id": "rail-4/web",
+        "kind": "longitudinal-web",
+        "box": [
+          7410,
+          8202.5,
+          6700,
+          7422,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 1680,
+        "lengthMm": 3345,
+        "connection": "continuous web welded to both longitudinal chord faces; short upper-RHS end remains explicit bending/shear duty",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 44.113859999999995
+      },
+      {
+        "id": "rail-4/end-1",
+        "kind": "end-diaphragm",
+        "box": [
+          7386,
+          8202.5,
+          6700,
+          7446,
+          8214.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      },
+      {
+        "id": "rail-4/end-2",
+        "kind": "end-diaphragm",
+        "box": [
+          7386,
+          11535.5,
+          6700,
+          7446,
+          11547.5,
+          6840
+        ],
+        "areaMm2": 8400,
+        "lengthMm": 12,
+        "connection": "positive closure plate connects both chords and web; subtract coincident web steel in accounting",
+        "checks": {
+          "roofMarginMm": 239.2167381275167,
+          "ceilingMarginMm": 60,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "motionChecks": {
+          "roofMarginMm": 234.81781515305192,
+          "ceilingMarginMm": 57,
+          "archChecks": [],
+          "archClear": true,
+          "clear": true
+        },
+        "addedKg": 0.6330239999999999
+      }
+    ],
+    "topCentreZMm": 6900,
+    "lowerCentreZMm": 6680,
+    "railSpanMm": 3465,
+    "lowerSpanMm": 3345,
+    "upperEndCantileverMm": 60,
+    "bottomZ": 6840,
+    "topZ": 6960
+  },
+  "checks": {
+    "allIndependentFloorStockClear": false,
+    "localConditional": true,
+    "roofClear": true,
+    "motionClear": true,
+    "geometryPassed": false,
+    "conditionalPositiveSteelGeometry": true,
+    "matCrossings": [
+      {
+        "id": "rail-1/raised",
+        "yMm": 11450,
+        "xzMm": [
+          4554,
+          6840,
+          4614,
+          6918.7591915328285
+        ]
+      },
+      {
+        "id": "rail-1/lower",
+        "yMm": 11450,
+        "xzMm": [
+          4554,
+          6660,
+          4614,
+          6700
+        ]
+      },
+      {
+        "id": "rail-1/web",
+        "yMm": 11450,
+        "xzMm": [
+          4578,
+          6700,
+          4590,
+          6840
+        ]
+      },
+      {
+        "id": "rail-2/raised",
+        "yMm": 11450,
+        "xzMm": [
+          4786,
+          6840,
+          4846,
+          6918.7591915328285
+        ]
+      },
+      {
+        "id": "rail-2/lower",
+        "yMm": 11450,
+        "xzMm": [
+          4786,
+          6660,
+          4846,
+          6700
+        ]
+      },
+      {
+        "id": "rail-2/web",
+        "yMm": 11450,
+        "xzMm": [
+          4810,
+          6700,
+          4822,
+          6840
+        ]
+      },
+      {
+        "id": "rail-3/raised",
+        "yMm": 11450,
+        "xzMm": [
+          7154,
+          6840,
+          7214,
+          6918.7591915328285
+        ]
+      },
+      {
+        "id": "rail-3/lower",
+        "yMm": 11450,
+        "xzMm": [
+          7154,
+          6660,
+          7214,
+          6700
+        ]
+      },
+      {
+        "id": "rail-3/web",
+        "yMm": 11450,
+        "xzMm": [
+          7178,
+          6700,
+          7190,
+          6840
+        ]
+      },
+      {
+        "id": "rail-4/raised",
+        "yMm": 11450,
+        "xzMm": [
+          7386,
+          6840,
+          7446,
+          6918.7591915328285
+        ]
+      },
+      {
+        "id": "rail-4/lower",
+        "yMm": 11450,
+        "xzMm": [
+          7386,
+          6660,
+          7446,
+          6700
+        ]
+      },
+      {
+        "id": "rail-4/web",
+        "yMm": 11450,
+        "xzMm": [
+          7410,
+          6700,
+          7422,
+          6840
+        ]
+      }
+    ],
+    "headPockets": [
+      {
+        "member": "portal-court/west/header",
+        "wall": "rear-west-return",
+        "expandedHeadReservation": [
+          4360,
+          8002.5,
+          4872,
+          8162.5
+        ],
+        "zMm": [
+          6820,
+          6980
+        ]
+      },
+      {
+        "member": "portal-garden/east/header",
+        "wall": "rear-divider",
+        "expandedHeadReservation": [
+          7128,
+          11587.5,
+          7630,
+          11747.5
+        ],
+        "zMm": [
+          6820,
+          6980
+        ]
+      }
+    ],
+    "archHeadReentry": [
+      {
+        "id": "south-window-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "south-window-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "south-window-2",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "south-window-3",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "south-window-4",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "east-window-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "east-window-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "east-window-2",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "east-window-3",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "west-window-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "west-window-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "west-window-2",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "west-window-3",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "north-window-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "north-window-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "north-window-3",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "north-window-4",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-south-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-south-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-north-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-north-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-east-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-east-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-west-0",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      },
+      {
+        "id": "court-west-1",
+        "openingHeadZ": 6650,
+        "ringCrownZ": 6865,
+        "headAboveFlatMm": 100,
+        "acceptance": false
+      }
+    ],
+    "materialReentryAccepted": false,
+    "actualCeilingDrop": false
+  },
+  "actions": {
+    "held": false,
+    "addedStock": [
+      {
+        "id": "portal-court/west/mast",
+        "kg": 31.6041,
+        "at": [
+          4420,
+          8082.5,
+          5315
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "portal-court/west/stiffener",
+        "kg": 4.919924700000007,
+        "at": [
+          4420,
+          8082.5,
+          3574.8
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "portal-court/west/base",
+        "kg": 12.47961600000001,
+        "at": [
+          4457.5,
+          8082.5,
+          3734.8
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "portal-court/east/mast",
+        "kg": 31.6041,
+        "at": [
+          7578.5,
+          8082.5,
+          5315
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "portal-court/east/stiffener",
+        "kg": 4.919924700000007,
+        "at": [
+          7578.5,
+          8082.5,
+          3574.8
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "portal-garden/west/mast",
+        "kg": 31.6041,
+        "at": [
+          4421.5,
+          11667.5,
+          5315
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "portal-garden/west/stiffener",
+        "kg": 4.919924700000007,
+        "at": [
+          4421.5,
+          11667.5,
+          3574.8
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "portal-garden/west/base",
+        "kg": 12.47961600000001,
+        "at": [
+          4457.5,
+          11667.5,
+          3734.8
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "portal-garden/east/mast",
+        "kg": 31.6041,
+        "at": [
+          7570,
+          11667.5,
+          5315
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "portal-garden/east/stiffener",
+        "kg": 4.919924700000007,
+        "at": [
+          7570,
+          11667.5,
+          3574.8
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "portal-garden/east/base",
+        "kg": 11.855635200000009,
+        "at": [
+          7539.5,
+          11667.5,
+          3734.8
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "portal-court/west/header",
+        "kg": 13.2794368,
+        "at": [
+          4616,
+          8082.5,
+          6900
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "portal-court/east/header",
+        "kg": 13.237235199999999,
+        "at": [
+          7383.25,
+          8082.5,
+          6900
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "portal-garden/west/header",
+        "kg": 13.237235199999999,
+        "at": [
+          4616.75,
+          11667.5,
+          6900
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "portal-garden/east/header",
+        "kg": 12.998092799999998,
+        "at": [
+          7379,
+          11667.5,
+          6900
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-1/lower/portal-court",
+        "kg": 13.864355999999999,
+        "at": [
+          4584,
+          8082.5,
+          6680
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-1/lower/portal-garden",
+        "kg": 13.864355999999999,
+        "at": [
+          4584,
+          11667.5,
+          6680
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-1/web/portal-court",
+        "kg": 22.056929999999998,
+        "at": [
+          4584,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-1/web/portal-garden",
+        "kg": 22.056929999999998,
+        "at": [
+          4584,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-1/end-1/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          4584,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-1/end-1/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          4584,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-1/end-2/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          4584,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-1/end-2/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          4584,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-2/lower/portal-court",
+        "kg": 13.864355999999999,
+        "at": [
+          4816,
+          8082.5,
+          6680
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-2/lower/portal-garden",
+        "kg": 13.864355999999999,
+        "at": [
+          4816,
+          11667.5,
+          6680
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-2/web/portal-court",
+        "kg": 22.056929999999998,
+        "at": [
+          4816,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-2/web/portal-garden",
+        "kg": 22.056929999999998,
+        "at": [
+          4816,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-2/end-1/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          4816,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-2/end-1/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          4816,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-2/end-2/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          4816,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-2/end-2/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          4816,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-3/lower/portal-court",
+        "kg": 13.864355999999999,
+        "at": [
+          7184,
+          8082.5,
+          6680
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-3/lower/portal-garden",
+        "kg": 13.864355999999999,
+        "at": [
+          7184,
+          11667.5,
+          6680
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-3/web/portal-court",
+        "kg": 22.056929999999998,
+        "at": [
+          7184,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-3/web/portal-garden",
+        "kg": 22.056929999999998,
+        "at": [
+          7184,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-3/end-1/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          7184,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-3/end-1/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          7184,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-3/end-2/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          7184,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-3/end-2/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          7184,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-4/lower/portal-court",
+        "kg": 13.864355999999999,
+        "at": [
+          7416,
+          8082.5,
+          6680
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-4/lower/portal-garden",
+        "kg": 13.864355999999999,
+        "at": [
+          7416,
+          11667.5,
+          6680
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-4/web/portal-court",
+        "kg": 22.056929999999998,
+        "at": [
+          7416,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-4/web/portal-garden",
+        "kg": 22.056929999999998,
+        "at": [
+          7416,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-4/end-1/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          7416,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-4/end-1/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          7416,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      },
+      {
+        "id": "rail-4/end-2/portal-court",
+        "kg": 0.31651199999999996,
+        "at": [
+          7416,
+          8082.5,
+          6770
+        ],
+        "portal": "portal-court"
+      },
+      {
+        "id": "rail-4/end-2/portal-garden",
+        "kg": 0.31651199999999996,
+        "at": [
+          7416,
+          11667.5,
+          6770
+        ],
+        "portal": "portal-garden"
+      }
+    ],
+    "cases": [
+      {
+        "id": "unit-normal-pressure",
+        "control": {
+          "id": "unit-normal-pressure-strict-interior",
+          "kind": "correlated-interface-control",
+          "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+          "gf": 1,
+          "qf": 1,
+          "tieKn": 1,
+          "actions": [
+            {
+              "id": "portal-court",
+              "caseId": "unit-normal-pressure-strict-interior",
+              "atXYZMm": [
+                7300,
+                8082.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                3.340584346679456,
+                -9.697452324294002
+              ],
+              "momentKnm": [
+                0.6917268268851835,
+                -12.796736451715713,
+                -4.342759650683296
+              ]
+            },
+            {
+              "id": "portal-garden",
+              "caseId": "unit-normal-pressure-strict-interior",
+              "atXYZMm": [
+                7300,
+                11667.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                -3.340584346679456,
+                -9.810996120966001
+              ],
+              "momentKnm": [
+                -0.6917268268851835,
+                -12.770918464490741,
+                4.342759650683296
+              ]
+            },
+            {
+              "id": "lower-grid",
+              "caseId": "unit-normal-pressure-strict-interior",
+              "atXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "forceKn": [
+                0.1,
+                0.15,
+                -0.25
+              ],
+              "momentKnm": [
+                0.02,
+                -0.01,
+                0.03
+              ]
+            }
+          ],
+          "motion": {
+            "offsetXYMm": [
+              0.1,
+              0.2
+            ],
+            "bodyRiseMm": 0,
+            "rotationRad": [
+              0.001,
+              -0.002
+            ]
+          },
+          "tieMomentKnm": [
+            0.003,
+            0.025
+          ]
+        },
+        "oldC_Knm": 19.299651796290895,
+        "roofHorizontalPairRollKnm": 10.758017830046521,
+        "freeRollAtRaisedRailKnm": 8.541633966244374,
+        "chordPitchMm": 220,
+        "chords": [
+          {
+            "xMm": 4584,
+            "upperCourtKn": -10.541548321038471,
+            "lowerCourtKn": 9.706402234368607,
+            "gardenUpperKn": 10.541548321038471,
+            "gardenLowerKn": -9.706402234368607
+          },
+          {
+            "xMm": 4816,
+            "upperCourtKn": -10.541548321038471,
+            "lowerCourtKn": 9.706402234368607,
+            "gardenUpperKn": 10.541548321038471,
+            "gardenLowerKn": -9.706402234368607
+          },
+          {
+            "xMm": 7184,
+            "upperCourtKn": -10.541548321038471,
+            "lowerCourtKn": 9.706402234368607,
+            "gardenUpperKn": 10.541548321038471,
+            "gardenLowerKn": -9.706402234368607
+          },
+          {
+            "xMm": 7416,
+            "upperCourtKn": -10.541548321038471,
+            "lowerCourtKn": 9.706402234368607,
+            "gardenUpperKn": 10.541548321038471,
+            "gardenLowerKn": -9.706402234368607
+          }
+        ],
+        "residuals": {
+          "Fy": 0,
+          "Mz": 0,
+          "MxAboutFloor": 0
+        },
+        "individualHeaderDuties": [
+          {
+            "id": "portal-court/west",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.3968795741781,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.845001851920177,
+              "idealBendingPlusApproxTorsionVMMPa": 370.68772155606257,
+              "sameEnvelopeSolidMxBendingMPa": 219.10707505112825,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": -1.6702921733397282,
+            "collectorOnlyMzKnm": -0.467681808535124,
+            "collectorOnlyMxAtHeaderKnm": 4.37103451352257,
+            "collectorOnlyMxAtMastBaseKnm": 9.46542564220874,
+            "eachLowerChordEndCoupleKnm": [
+              2.1354084915610936,
+              2.1354084915610936
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          },
+          {
+            "id": "portal-court/east",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.3968795741781,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.74940362771346,
+              "idealBendingPlusApproxTorsionVMMPa": 370.6739519126726,
+              "sameEnvelopeSolidMxBendingMPa": 219.10707505112825,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": -1.6702921733397282,
+            "collectorOnlyMzKnm": 0.4651763702751144,
+            "collectorOnlyMxAtHeaderKnm": 4.37103451352257,
+            "collectorOnlyMxAtMastBaseKnm": 9.46542564220874,
+            "eachLowerChordEndCoupleKnm": [
+              2.1354084915610936,
+              2.1354084915610936
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          },
+          {
+            "id": "portal-garden/west",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.3968795741781,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.74940362771346,
+              "idealBendingPlusApproxTorsionVMMPa": 370.6739519126726,
+              "sameEnvelopeSolidMxBendingMPa": 219.10707505112825,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": 1.6702921733397282,
+            "collectorOnlyMzKnm": 0.4651763702751144,
+            "collectorOnlyMxAtHeaderKnm": -4.37103451352257,
+            "collectorOnlyMxAtMastBaseKnm": -9.46542564220874,
+            "eachLowerChordEndCoupleKnm": [
+              -2.1354084915610936,
+              -2.1354084915610936
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          },
+          {
+            "id": "portal-garden/east",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.3968795741781,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.20768035720874,
+              "idealBendingPlusApproxTorsionVMMPa": 370.5973116861042,
+              "sameEnvelopeSolidMxBendingMPa": 219.10707505112825,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": 1.6702921733397282,
+            "collectorOnlyMzKnm": -0.45097888680172665,
+            "collectorOnlyMxAtHeaderKnm": -4.37103451352257,
+            "collectorOnlyMxAtMastBaseKnm": -9.46542564220874,
+            "eachLowerChordEndCoupleKnm": [
+              -2.1354084915610936,
+              -2.1354084915610936
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          }
+        ],
+        "sameEnvelopeSolidTrial": {
+          "additionalKg": 149.4012,
+          "additionalGravityKn": 1.4656257719999999,
+          "allFourNativeSeatForces": [
+            {
+              "id": "portal-court/west",
+              "downKn": 14.415327470613144,
+              "atXYMm": [
+                4459.375,
+                8082.772594115259
+              ]
+            },
+            {
+              "id": "portal-court/east",
+              "downKn": 18.55928737544793,
+              "atXYMm": [
+                7540.625,
+                8082.225352734703
+              ]
+            },
+            {
+              "id": "portal-garden/west",
+              "downKn": 21.45626310377276,
+              "atXYMm": [
+                4459.375,
+                11667.300739364151
+              ]
+            },
+            {
+              "id": "portal-garden/east",
+              "downKn": 20.99894708910618,
+              "atXYMm": [
+                7540.625,
+                11667.300739364147
+              ]
+            }
+          ],
+          "actualUnresolvedWrenchKnKnm": [
+            0.1,
+            0.15,
+            -1.4210854715202004e-14,
+            0.027000000000043656,
+            -0.018000000000029104,
+            0.4354999999999998
+          ],
+          "lowerStockContained": true,
+          "sectionAndRestraintQualified": false,
+          "scope": "Same envelope solid trial changes G only; new torsion/local weld/section resistance, fixity, movement and positive lower reaction path must be checked before selecting it. No strength assumption; no automatic adoption."
+        },
+        "addedSteelKn": 5.180635945260002,
+        "postAddedWeight": {
+          "allFourNativeSeatMargins": [
+            {
+              "id": "portal-court/west",
+              "downKn": 14.048742655308232,
+              "atXYMm": [
+                4459.375,
+                8082.772573810107
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            },
+            {
+              "id": "portal-court/east",
+              "downKn": 18.193059304752836,
+              "atXYMm": [
+                7540.625,
+                8082.225332429551
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            },
+            {
+              "id": "portal-garden/west",
+              "downKn": 21.08884588437828,
+              "atXYMm": [
+                4459.375,
+                11667.297239547
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            },
+            {
+              "id": "portal-garden/east",
+              "downKn": 20.633551422500663,
+              "atXYMm": [
+                7540.625,
+                11667.297239546997
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            }
+          ],
+          "normalContactComparison": {
+            "resultantXYMm": [
+              7905,
+              8079.5
+            ],
+            "firstMomentsKnm": [
+              0.025,
+              -0.003
+            ],
+            "upperPartial": {
+              "nonnegativeFiniteWitness": true,
+              "sweptHexBox": [
+                7863,
+                8065.5,
+                7897,
+                8099.5
+              ],
+              "patches": [
+                {
+                  "box": [
+                    7852,
+                    8054.5,
+                    7853.5,
+                    8056
+                  ],
+                  "atXYMm": [
+                    7852.75,
+                    8055.25
+                  ],
+                  "normalKn": 0.022914737816682084,
+                  "pressureMpa": 10.184327918525371
+                },
+                {
+                  "box": [
+                    7852,
+                    8109,
+                    7853.5,
+                    8110.5
+                  ],
+                  "atXYMm": [
+                    7852.75,
+                    8109.75
+                  ],
+                  "normalKn": 0.01836966585304266,
+                  "pressureMpa": 8.164295934685628
+                },
+                {
+                  "box": [
+                    7906.5,
+                    8054.5,
+                    7908,
+                    8056
+                  ],
+                  "atXYMm": [
+                    7907.25,
+                    8055.25
+                  ],
+                  "normalKn": 0.532131133742951,
+                  "pressureMpa": 236.50272610797822
+                },
+                {
+                  "box": [
+                    7906.5,
+                    8109,
+                    7908,
+                    8110.5
+                  ],
+                  "atXYMm": [
+                    7907.25,
+                    8109.75
+                  ],
+                  "normalKn": 0.4265844625873243,
+                  "pressureMpa": 189.59309448325524
+                }
+              ],
+              "peakMpa": 236.50272610797822,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "lowerPartial": {
+              "nonnegativeFiniteWitness": true,
+              "sweptHexBox": [
+                7860,
+                8062.5,
+                7900,
+                8102.5
+              ],
+              "patches": [
+                {
+                  "box": [
+                    7835,
+                    8030.5,
+                    7845,
+                    8040.5
+                  ],
+                  "atXYMm": [
+                    7840,
+                    8035.5
+                  ],
+                  "normalKn": 0.09973404255319149,
+                  "pressureMpa": 0.9973404255319148
+                },
+                {
+                  "box": [
+                    7835,
+                    8124.5,
+                    7845,
+                    8134.5
+                  ],
+                  "atXYMm": [
+                    7840,
+                    8129.5
+                  ],
+                  "normalKn": 0.08776595744680851,
+                  "pressureMpa": 0.8776595744680852
+                },
+                {
+                  "box": [
+                    7915,
+                    8030.5,
+                    7925,
+                    8040.5
+                  ],
+                  "atXYMm": [
+                    7920,
+                    8035.5
+                  ],
+                  "normalKn": 0.43218085106382975,
+                  "pressureMpa": 4.321808510638298
+                },
+                {
+                  "box": [
+                    7915,
+                    8124.5,
+                    7925,
+                    8134.5
+                  ],
+                  "atXYMm": [
+                    7920,
+                    8129.5
+                  ],
+                  "normalKn": 0.38031914893617025,
+                  "pressureMpa": 3.8031914893617023
+                }
+              ],
+              "peakMpa": 4.321808510638298,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "unsupportedMomentWithoutNormal": false,
+            "axialOnlyCompatibilityAccepted": false,
+            "nominalAlignedFacesOnly": true,
+            "simultaneousYawTiltAndPressureAccepted": false,
+            "normalContactGeometryPossible": true
+          },
+          "lowerStockContained": true,
+          "portals": [
+            {
+              "id": "portal-court",
+              "negativeSeatIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                0,
+                3.340584346679456,
+                0,
+                -2.3113021913045984e-14,
+                -7.105427357601002e-15,
+                5.146587759103034
+              ],
+              "seats": [
+                {
+                  "id": "portal-court/west",
+                  "downKn": 14.048742655308232,
+                  "atXYMm": [
+                    4459.375,
+                    8082.772573810107
+                  ]
+                },
+                {
+                  "id": "portal-court/east",
+                  "downKn": 18.193059304752836,
+                  "atXYMm": [
+                    7540.625,
+                    8082.225332429551
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "portal-garden",
+              "negativeSeatIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                0,
+                -3.340584346679456,
+                0,
+                4.449045298837717e-14,
+                7.105427357601002e-15,
+                -5.146587759103034
+              ],
+              "seats": [
+                {
+                  "id": "portal-garden/west",
+                  "downKn": 21.08884588437828,
+                  "atXYMm": [
+                    4459.375,
+                    11667.297239547
+                  ]
+                },
+                {
+                  "id": "portal-garden/east",
+                  "downKn": 20.633551422500663,
+                  "atXYMm": [
+                    7540.625,
+                    11667.297239546997
+                  ]
+                }
+              ]
+            }
+          ],
+          "actualUnresolvedWrenchKnKnm": [
+            0.1,
+            0.15,
+            -1.4210854715202004e-14,
+            0.027000000000043656,
+            -0.018000000000029104,
+            0.4354999999999998
+          ]
+        },
+        "memberResistanceAccepted": false
+      },
+      {
+        "id": "unit-normal-suction",
+        "control": {
+          "id": "unit-normal-suction-strict-interior",
+          "kind": "correlated-interface-control",
+          "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+          "gf": 1,
+          "qf": 1,
+          "tieKn": -1,
+          "actions": [
+            {
+              "id": "portal-court",
+              "caseId": "unit-normal-suction-strict-interior",
+              "atXYZMm": [
+                7300,
+                8082.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                -3.340584346679456,
+                4.630360175705999
+              ],
+              "momentKnm": [
+                -0.7033228013150428,
+                5.829419798284296,
+                4.342759650683296
+              ]
+            },
+            {
+              "id": "portal-garden",
+              "caseId": "unit-normal-suction-strict-interior",
+              "atXYZMm": [
+                7300,
+                11667.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                3.340584346679456,
+                4.5168163790339975
+              ],
+              "momentKnm": [
+                0.7033228013150428,
+                5.855237785509266,
+                -4.342759650683296
+              ]
+            },
+            {
+              "id": "lower-grid",
+              "caseId": "unit-normal-suction-strict-interior",
+              "atXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "forceKn": [
+                -0.1,
+                -0.15,
+                0.25
+              ],
+              "momentKnm": [
+                -0.02,
+                0.01,
+                -0.03
+              ]
+            }
+          ],
+          "motion": {
+            "offsetXYMm": [
+              0.1,
+              0.2
+            ],
+            "bodyRiseMm": 0.5,
+            "rotationRad": [
+              0.001,
+              -0.002
+            ]
+          },
+          "tieMomentKnm": [
+            -0.003,
+            -0.025
+          ]
+        },
+        "oldC_Knm": -19.311247770720755,
+        "roofHorizontalPairRollKnm": -10.758017830046521,
+        "freeRollAtRaisedRailKnm": -8.553229940674234,
+        "chordPitchMm": 220,
+        "chords": [
+          {
+            "xMm": 4584,
+            "upperCourtKn": 10.554725564708766,
+            "lowerCourtKn": -9.719579478038902,
+            "gardenUpperKn": -10.554725564708766,
+            "gardenLowerKn": 9.719579478038902
+          },
+          {
+            "xMm": 4816,
+            "upperCourtKn": 10.554725564708766,
+            "lowerCourtKn": -9.719579478038902,
+            "gardenUpperKn": -10.554725564708766,
+            "gardenLowerKn": 9.719579478038902
+          },
+          {
+            "xMm": 7184,
+            "upperCourtKn": 10.554725564708766,
+            "lowerCourtKn": -9.719579478038902,
+            "gardenUpperKn": -10.554725564708766,
+            "gardenLowerKn": 9.719579478038902
+          },
+          {
+            "xMm": 7416,
+            "upperCourtKn": 10.554725564708766,
+            "lowerCourtKn": -9.719579478038902,
+            "gardenUpperKn": -10.554725564708766,
+            "gardenLowerKn": 9.719579478038902
+          }
+        ],
+        "residuals": {
+          "Fy": 0,
+          "Mz": 0,
+          "MxAboutFloor": 0
+        },
+        "individualHeaderDuties": [
+          {
+            "id": "portal-court/west",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.62315131999924,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.845001851920177,
+              "idealBendingPlusApproxTorsionVMMPa": 370.913205837986,
+              "sameEnvelopeSolidMxBendingMPa": 219.2412877181403,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": 1.6702921733397282,
+            "collectorOnlyMzKnm": 0.467681808535124,
+            "collectorOnlyMxAtHeaderKnm": -4.376832500737501,
+            "collectorOnlyMxAtMastBaseKnm": -9.471223629423662,
+            "eachLowerChordEndCoupleKnm": [
+              -2.1383074851685584,
+              -2.1383074851685584
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          },
+          {
+            "id": "portal-court/east",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.62315131999924,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.74940362771346,
+              "idealBendingPlusApproxTorsionVMMPa": 370.899444565701,
+              "sameEnvelopeSolidMxBendingMPa": 219.2412877181403,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": 1.6702921733397282,
+            "collectorOnlyMzKnm": -0.4651763702751144,
+            "collectorOnlyMxAtHeaderKnm": -4.376832500737501,
+            "collectorOnlyMxAtMastBaseKnm": -9.471223629423662,
+            "eachLowerChordEndCoupleKnm": [
+              -2.1383074851685584,
+              -2.1383074851685584
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          },
+          {
+            "id": "portal-garden/west",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.62315131999924,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.74940362771346,
+              "idealBendingPlusApproxTorsionVMMPa": 370.899444565701,
+              "sameEnvelopeSolidMxBendingMPa": 219.2412877181403,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": -1.6702921733397282,
+            "collectorOnlyMzKnm": -0.4651763702751144,
+            "collectorOnlyMxAtHeaderKnm": 4.376832500737501,
+            "collectorOnlyMxAtMastBaseKnm": 9.471223629423662,
+            "eachLowerChordEndCoupleKnm": [
+              2.1383074851685584,
+              2.1383074851685584
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          },
+          {
+            "id": "portal-garden/east",
+            "comparativeElasticScreen": {
+              "MxGrossElasticBendingMPa": 369.62315131999924,
+              "MzMedianThinWallTorsionalShearApproxMPa": 17.20768035720874,
+              "idealBendingPlusApproxTorsionVMMPa": 370.8228509430813,
+              "sameEnvelopeSolidMxBendingMPa": 219.2412877181403,
+              "actualCombinedSectionActionAvailable": false,
+              "steelGradeAndResistanceAccepted": false,
+              "scope": "Vertical mast Z axis: Mz is torsion NOT weak-axis bending. Rectangular gross and median closed-cell torsion are illustrative, not actual peak stress; excludes other actions, stress concentrations, deflection, buckling, root/corner and weld effects."
+            },
+            "collectorOnlyFyKn": -1.6702921733397282,
+            "collectorOnlyMzKnm": 0.45097888680172665,
+            "collectorOnlyMxAtHeaderKnm": 4.376832500737501,
+            "collectorOnlyMxAtMastBaseKnm": 9.471223629423662,
+            "eachLowerChordEndCoupleKnm": [
+              2.1383074851685584,
+              2.1383074851685584
+            ],
+            "shortUpperRailEndMm": 60,
+            "actualNetMastWrenchAvailable": false
+          }
+        ],
+        "sameEnvelopeSolidTrial": {
+          "additionalKg": 149.4012,
+          "additionalGravityKn": 1.4656257719999999,
+          "allFourNativeSeatForces": [
+            {
+              "id": "portal-court/west",
+              "downKn": 7.487932376799753,
+              "atXYMm": [
+                4459.375,
+                8082.771587211708
+              ]
+            },
+            {
+              "id": "portal-court/east",
+              "downKn": 9.158869969261318,
+              "atXYMm": [
+                7540.625,
+                8082.224345831151
+              ]
+            },
+            {
+              "id": "portal-garden/west",
+              "downKn": 14.29235685377276,
+              "atXYMm": [
+                4459.375,
+                11667.388495825862
+              ]
+            },
+            {
+              "id": "portal-garden/east",
+              "downKn": 13.835040839106183,
+              "atXYMm": [
+                7540.625,
+                11667.388495825859
+              ]
+            }
+          ],
+          "actualUnresolvedWrenchKnKnm": [
+            -0.1,
+            -0.15,
+            -1.4210854715202004e-14,
+            -0.02699999999992997,
+            0.017999999999858574,
+            -0.4354999999999998
+          ],
+          "lowerStockContained": true,
+          "sectionAndRestraintQualified": false,
+          "scope": "Same envelope solid trial changes G only; new torsion/local weld/section resistance, fixity, movement and positive lower reaction path must be checked before selecting it. No strength assumption; no automatic adoption."
+        },
+        "addedSteelKn": 5.180635945260002,
+        "postAddedWeight": {
+          "allFourNativeSeatMargins": [
+            {
+              "id": "portal-court/west",
+              "downKn": 7.121347561494845,
+              "atXYMm": [
+                4459.375,
+                8082.771499707151
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            },
+            {
+              "id": "portal-court/east",
+              "downKn": 8.792641898566226,
+              "atXYMm": [
+                7540.625,
+                8082.224258326594
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            },
+            {
+              "id": "portal-garden/west",
+              "downKn": 13.924939634378278,
+              "atXYMm": [
+                4459.375,
+                11667.38551305769
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            },
+            {
+              "id": "portal-garden/east",
+              "downKn": 13.469645172500666,
+              "atXYMm": [
+                7540.625,
+                11667.385513057687
+              ],
+              "marginMm": 81.875,
+              "geometricFiniteContactPossible": true,
+              "resistanceAccepted": false
+            }
+          ],
+          "normalContactComparison": {
+            "resultantXYMm": [
+              7905,
+              8079.5
+            ],
+            "firstMomentsKnm": [
+              0.025,
+              -0.003
+            ],
+            "upperPartial": {
+              "nonnegativeFiniteWitness": true,
+              "sweptHexBox": [
+                7863,
+                8065.5,
+                7897,
+                8099.5
+              ],
+              "patches": [
+                {
+                  "box": [
+                    7852,
+                    8054.5,
+                    7853.5,
+                    8056
+                  ],
+                  "atXYMm": [
+                    7852.75,
+                    8055.25
+                  ],
+                  "normalKn": 0.022914737816682084,
+                  "pressureMpa": 10.184327918525371
+                },
+                {
+                  "box": [
+                    7852,
+                    8109,
+                    7853.5,
+                    8110.5
+                  ],
+                  "atXYMm": [
+                    7852.75,
+                    8109.75
+                  ],
+                  "normalKn": 0.01836966585304266,
+                  "pressureMpa": 8.164295934685628
+                },
+                {
+                  "box": [
+                    7906.5,
+                    8054.5,
+                    7908,
+                    8056
+                  ],
+                  "atXYMm": [
+                    7907.25,
+                    8055.25
+                  ],
+                  "normalKn": 0.532131133742951,
+                  "pressureMpa": 236.50272610797822
+                },
+                {
+                  "box": [
+                    7906.5,
+                    8109,
+                    7908,
+                    8110.5
+                  ],
+                  "atXYMm": [
+                    7907.25,
+                    8109.75
+                  ],
+                  "normalKn": 0.4265844625873243,
+                  "pressureMpa": 189.59309448325524
+                }
+              ],
+              "peakMpa": 236.50272610797822,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "lowerPartial": {
+              "nonnegativeFiniteWitness": true,
+              "sweptHexBox": [
+                7860,
+                8062.5,
+                7900,
+                8102.5
+              ],
+              "patches": [
+                {
+                  "box": [
+                    7835,
+                    8030.5,
+                    7845,
+                    8040.5
+                  ],
+                  "atXYMm": [
+                    7840,
+                    8035.5
+                  ],
+                  "normalKn": 0.09973404255319149,
+                  "pressureMpa": 0.9973404255319148
+                },
+                {
+                  "box": [
+                    7835,
+                    8124.5,
+                    7845,
+                    8134.5
+                  ],
+                  "atXYMm": [
+                    7840,
+                    8129.5
+                  ],
+                  "normalKn": 0.08776595744680851,
+                  "pressureMpa": 0.8776595744680852
+                },
+                {
+                  "box": [
+                    7915,
+                    8030.5,
+                    7925,
+                    8040.5
+                  ],
+                  "atXYMm": [
+                    7920,
+                    8035.5
+                  ],
+                  "normalKn": 0.43218085106382975,
+                  "pressureMpa": 4.321808510638298
+                },
+                {
+                  "box": [
+                    7915,
+                    8124.5,
+                    7925,
+                    8134.5
+                  ],
+                  "atXYMm": [
+                    7920,
+                    8129.5
+                  ],
+                  "normalKn": 0.38031914893617025,
+                  "pressureMpa": 3.8031914893617023
+                }
+              ],
+              "peakMpa": 4.321808510638298,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "unsupportedMomentWithoutNormal": false,
+            "axialOnlyCompatibilityAccepted": false,
+            "nominalAlignedFacesOnly": true,
+            "simultaneousYawTiltAndPressureAccepted": false,
+            "normalContactGeometryPossible": true
+          },
+          "lowerStockContained": true,
+          "portals": [
+            {
+              "id": "portal-court",
+              "negativeSeatIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                0,
+                -3.340584346679456,
+                0,
+                -2.0869807618173475e-14,
+                -7.105427357601002e-15,
+                -5.146587759103034
+              ],
+              "seats": [
+                {
+                  "id": "portal-court/west",
+                  "downKn": 7.121347561494845,
+                  "atXYMm": [
+                    4459.375,
+                    8082.771499707151
+                  ]
+                },
+                {
+                  "id": "portal-court/east",
+                  "downKn": 8.792641898566226,
+                  "atXYMm": [
+                    7540.625,
+                    8082.224258326594
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "portal-garden",
+              "negativeSeatIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                0,
+                3.340584346679456,
+                0,
+                5.193111565771069e-14,
+                7.105427357601002e-15,
+                5.146587759103034
+              ],
+              "seats": [
+                {
+                  "id": "portal-garden/west",
+                  "downKn": 13.924939634378278,
+                  "atXYMm": [
+                    4459.375,
+                    11667.38551305769
+                  ]
+                },
+                {
+                  "id": "portal-garden/east",
+                  "downKn": 13.469645172500666,
+                  "atXYMm": [
+                    7540.625,
+                    11667.385513057687
+                  ]
+                }
+              ]
+            }
+          ],
+          "actualUnresolvedWrenchKnKnm": [
+            -0.1,
+            -0.15,
+            -1.4210854715202004e-14,
+            -0.027000000000157343,
+            0.01799999999997226,
+            -0.4354999999999998
+          ]
+        },
+        "memberResistanceAccepted": false
+      }
+    ],
+    "actualDemandAvailable": false,
+    "physicalClosureAccepted": false
+  },
+  "receipts": {
+    "plateStock": "d1659fb2e78f89402d0b36dc667599acc60e2571ed6709e39a08c0c2ea84ab5c",
+    "archAndRoof": "b1f3e12240208a4fac9d22bd919740a4dc8c5ebf11fbaf5431d117afae0e4047",
+    "mastSeat": "5db06c7222ba1a42b74ed51316f4810a45b5ceb8494ea700efddd110d2db47fc",
+    "materialReentry": "e51e82e037eb0b83e588a199837d3cfe96cbbe7a6a216450ec99352d10fc78c6",
+    "simultaneous": "b1dcdf2dcb3335b6ab5c6b38a2076a29b66353d3a1df02cbfc1ab067f81cabd6",
+    "inheritedGravity": "473d70392c4f13a8beb1f52ec7bb9abf9cda602ae93ae5059fb2bdb9e30cbe54",
+    "inheritedUnrelated": {
+      "stage": "unrelated-source-unit",
+      "method": "str-court-east-joined-base/1",
+      "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+      "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+      "evidence": "comparison-only"
+    }
+  },
+  "previousEvidence": [],
+  "holds": [
+    "roof rails moved upward: actual purlin/heel/hip weld and weather/vent independence require ROF/MAT reentry",
+    "upper return head pockets and retained court-east closure-87 measured co-form require architectural and grout/shear evidence; no active source changes",
+    "closed mast ideal Euler and severe gross bending/torsion screen only; actual section strength, lateral guide/fixity, serviceability, weld/stiffener, corrosion/fire and action combinations held; solid same-envelope is a separate weight-sensitive comparison, not adoption",
+    "owner ceiling is native FFL plus 2750; represented FIRST arch opening heads above that plane require HAD ceiling/opening reentry; no ceiling drop credited",
+    "positive header/end face welds and finite support stock do not qualify bearing, weld, base/web, lower tie/cage or foundation resistance",
+    "added dead stock is a transparent simultaneous comparison, not accepted global G/Q/pressure distribution",
+    "lower-grid signed residual remains a physical duty; no placeholder credit"
+  ],
+  "actualDemandAvailable": false,
+  "physicalAcceptance": false,
+  "constructionReadiness": false
+}
