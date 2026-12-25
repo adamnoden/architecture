@@ -236,8 +236,25 @@ export async function persistLockedJoinedWallDraft(
 ): Promise<StoredCheckpoint> {
   const snapshot = structuredClone(draft)
   const portable = serializeJoinedWallDraft(snapshot)
-  // Validate the snapshot, including its complete redo suffix, before the lock.
-  restoreJoinedWallDraft(portable, snapshot.basis)
+  // The portable bytes omit the live edit base and the compiler's internal
+  // history stacks. Validate these separately against cold reconstruction.
+  const { sessionId, revision, undo, redo } = snapshot.editor
+  if (typeof sessionId !== 'string' || !sessionId.trim() || !Number.isSafeInteger(revision)
+    || revision < 0 || Object.is(revision, -0)) throw new TypeError('Invalid live joined-wall edit base.')
+  const verified = restoreJoinedWallDraft(portable, snapshot.basis, sessionId)
+  // Reconstruction has the minimal revision for the retained timeline/cursor;
+  // prior undo/redo roundtrips and discarded branches add pairs of revisions.
+  // An untouched timeline cannot have any edit revision: Undo retains its redo suffix.
+  if ((verified.timeline.length === 1 && revision !== 0) || revision < verified.editor.revision
+    || (revision - verified.editor.revision) % 2 !== 0) {
+    throw new TypeError('Live joined-wall revision does not match the reconstructed history and cursor.')
+  }
+  if (JSON.stringify(undo) !== JSON.stringify(verified.editor.undo) || JSON.stringify(redo) !== JSON.stringify(verified.editor.redo)) {
+    throw new TypeError('Live joined-wall history does not match the reconstructed compiler history.')
+  }
+  // Never return the unchecked clone. Keep the valid live edit base without
+  // importing a new session or rolling revision numbers back on Save.
+  const validatedDraft = { ...verified, editor: { ...verified.editor, revision } }
   return requestExclusive(JOINED_WALL_STORAGE_KEY, () => {
     if (!isCurrent()) throw new Error('The joined-wall edit or checkpoint changed while waiting to save.')
     if (storage.getItem(JOINED_WALL_STORAGE_KEY) !== expectedRaw) {
@@ -246,6 +263,6 @@ export async function persistLockedJoinedWallDraft(
     const raw = JSON.stringify({ schema: checkpointSchema, checkpointId: crypto.randomUUID(), draft: portable })
     storage.setItem(JOINED_WALL_STORAGE_KEY, raw)
     if (storage.getItem(JOINED_WALL_STORAGE_KEY) !== raw) throw new Error('The kept joined-wall checkpoint failed exact write readback.')
-    return { raw, draft: snapshot }
+    return { raw, draft: validatedDraft }
   })
 }
