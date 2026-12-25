@@ -9,8 +9,8 @@
     "label": "court-east-cage-zerg-20261225"
   },
   "claimedAt": "2026-12-25T12:16:15.828Z",
-  "heartbeatAt": "2026-12-25T12:16:15.828Z",
-  "expiresAt": "2026-12-25T13:01:15.828Z",
+  "heartbeatAt": "2026-12-25T12:56:07.393Z",
+  "expiresAt": "2026-12-25T13:41:07.393Z",
   "branch": "work/str-court-east-cage-20261225",
   "note": "Continue exact 5dbc5b53; joined reinforcement/setting, assembly and signed continuity comparison; no competing CI or merge",
   "predecessor": {
@@ -32,5 +32,10 @@
       "next": "Start from fresh main 0d9940a8 and exact branch, reconcile Wick; actual cage/shaft signed continuity, co-jig or changed cage, partial bearing, simultaneous signed actions and lower dry stock remain held; no premature STR closure",
       "blocker": "Independent rod/duct vs starter setting 1.267mm deficit; north chord clash 2.267mm; current cage and capacity unqualified"
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote 7537dd333aeb6d785c4504e8572ae989c5fa26a0 tree 0ca219c561bbe18d7004a85b1b3315878f7531cc exact local, #1103 comment 8066830479; 18 native +27 ordinary focused pass; source 20 families/0 findings; no PR/CI/merge",
+    "next": "Reconcile Wick exact-head geometry review on fresh main; actual cage closure and developed full reinforcement, nonadopted rear-E haunch reentry HAD/MAT/RWT, qualified upper unilateral restraint/partial bearing and simultaneous wall/roof/grid/site path; keep STR open",
+    "blocker": "Selected local cage geometry passes under bounded total setout; independent rear-E unchanged form fails 8.005mm, haunch is unadopted; reverse upper flange fails, actual signed actions/development/site capacities held"
   }
 }
