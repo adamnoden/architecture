@@ -105,6 +105,17 @@
       "boundary": "Exact predecessor room comparisons, documented external socket/cable dimensions, independently resolved occupied hall access and assumed direct task photometry. Hall escape conflicts and hypothetical relocation/landing sensitivity are not adopted; fitted ports, independent supports, electrical safety, materials, optics and physical acceptance remain held."
     },
     {
+      "id": "ias-room-lighting-direct-station-candidate",
+      "state": "current-conditional-consumer",
+      "decision": "project/ias/room-lighting-direct-station-candidate.md",
+      "entries": [
+        "project/ias/studies/room-lighting-direct-drawing.ts",
+        "project/ias/studies/room-lighting-direct-photometry.ts",
+        "project/ias/studies/room-lighting-direct-station.ts"
+      ],
+      "boundary": "Preserved generation-40 result; ordinary full X1150 rear-entry, separately declared furniture and hall geometry comparisons, source-fed direct task illuminance and explicit reverse sequence. No adopted furniture, cable, stair, trim, protected path, tools, supports, shared engineering refresh or installed acceptance."
+    },
+    {
       "id": "ias-removable-study-bay",
       "state": "bounded-study-or-rendering",
       "decision": "project/ias/removable-study-bay-result.md",
