@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 16,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "e9b2f563-19ed-490d-bc65-26bfb5c0ebdf",
   "holder": {
     "kind": "chatgpt",
     "label": "rwt-east-independent-territory-20261225"
   },
   "claimedAt": "2026-12-25T11:09:29.082Z",
-  "heartbeatAt": "2026-12-25T11:40:08.339Z",
-  "expiresAt": "2026-12-25T12:25:08.339Z",
+  "heartbeatAt": "2026-12-25T11:40:42.832Z",
+  "expiresAt": "2026-12-25T11:40:42.832Z",
   "branch": "work/rwt-east-independent-territory-20261225",
   "predecessor": {
     "leaseId": "c832020f-868f-4d79-b30b-1c8b1a7cd0e7",
@@ -34,5 +34,7 @@
     "next": "Reacquire ordinary lease and check exact-head protected workflows before integration. Keep both receiving/flood domains separate; collect survey stages, first harmful opening, dry onward route and qualify X17400/X21300 clearing.",
     "blocker": "Exact-head hosted CI pending; full local tsc SIGKILL. Site topology, real outfalls, physical support/rating/visibility and dry escape/clearing remain withheld; do not complete gate."
   },
-  "pr": 1875
+  "pr": 1875,
+  "releasedAt": "2026-12-25T11:40:42.832Z",
+  "releaseReason": "handoff"
 }
