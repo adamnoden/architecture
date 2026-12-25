@@ -9,8 +9,8 @@
     "label": "giga-ias-direct-station-20261225"
   },
   "claimedAt": "2026-12-25T12:19:00.622Z",
-  "heartbeatAt": "2026-12-25T12:19:00.622Z",
-  "expiresAt": "2026-12-25T13:04:00.622Z",
+  "heartbeatAt": "2026-12-25T12:46:12.239Z",
+  "expiresAt": "2026-12-25T13:31:12.239Z",
   "branch": "work/giga-ias-direct-station-20261225",
   "predecessor": {
     "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
