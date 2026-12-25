@@ -30,7 +30,9 @@ test('east receiving territory and occupied access source edits rebind saved com
 })
 
 const PROOF = String.raw`import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync } from 'node:fs'
+import { sha256SemanticFingerprint } from './compiler/core/identity.js'
 import { readGeorgianDesignSnapshot } from './compiler/reference-house/current-design/georgian-source.js'
 import { prepareCurrentDesignCompile } from './compiler/reference-house/current-design/compile.js'
 import { resolveCurrentDesign } from './compiler/reference-house/current-design/resolve.js'
@@ -38,10 +40,11 @@ import { readEastGroundWarningSource } from './compiler/reference-house/current-
 import { compileEngineeringDocument, readSteelPrecastDocument } from './compiler/reference-house/current-design/engineering-document.js'
 
 const design = readGeorgianDesignSnapshot()
-const digest = () => readEastGroundWarningSource(resolveCurrentDesign(design)).sourceDigest
 const compiler = prepareCurrentDesignCompile(design)
 const { receiving } = await compiler.readEastGroundReceivingCase()
 const document = readSteelPrecastDocument(design)
+const warningSource = () => readEastGroundWarningSource(resolveCurrentDesign(document.design))
+const digest = () => warningSource().sourceDigest
 const native = await compiler.eastGroundReceiving(receiving)
 const save = (sourceDigest = digest(), downstreamWaterZMm = -1800, downstreamFailure = 'none') => ({
   ...document, stages: { eastGroundReceiving: {
@@ -56,6 +59,25 @@ const replay = caseDocument => compileEngineeringDocument(JSON.parse(JSON.string
 const warning = bundle => bundle.engineering.eastGroundReceiving.warning
 const unrelated = bundle => bundle.manifest.filter(row => row.stage !== 'eastGroundReceiving')
 const resultDigest = bundle => bundle.manifest.find(row => row.stage === 'eastGroundReceiving').resultDigest
+// Exact held G17 predecessor ticket and sole changed warning-method blob.
+const heldMethodBlob = 'b7b2a30fae33ccc3fc1c59870aacb7b8b9922c6d'
+const heldWarningDigest = '972f54a58e0d7e56f266de6802f8f909b2c7aa73a0a8e8ba7c444bb22519c938'
+const accessMethodPath = 'project/rwt/studies/east-ground-territory-access.mjs'
+const currentSource = warningSource()
+const methodBytes = readFileSync(accessMethodPath)
+const actualMethodBlob = createHash('sha1').update('blob ' + methodBytes.length + '\0').update(methodBytes).digest('hex')
+assert.equal(currentSource.inputs[accessMethodPath], actualMethodBlob)
+assert.notEqual(actualMethodBlob, heldMethodBlob)
+assert.notEqual(currentSource.sourceDigest, heldWarningDigest)
+await assert.rejects(replay(save(heldWarningDigest)), /Stale east ground warning source binding/)
+// Isolate the method boundary even if other authored sources subsequently change.
+const oldMethodOnlyDigest = sha256SemanticFingerprint({
+  planDigest: receiving.planDigest, bindingDigest: receiving.bindingDigest,
+  inputs: { ...currentSource.inputs, [accessMethodPath]: heldMethodBlob },
+})
+assert.notEqual(oldMethodOnlyDigest, currentSource.sourceDigest)
+if (oldMethodOnlyDigest !== heldWarningDigest)
+  await assert.rejects(replay(save(oldMethodOnlyDigest)), /Stale east ground warning source binding/)
 const saved = save()
 const control = await replay(saved)
 const initial = warning(control)
@@ -70,6 +92,7 @@ const retainedEvidence = bundle => {
 }
 assert.equal(initial.status, 'withheld')
 assert.equal(initial.source.sourceDigest, saved.stages.eastGroundReceiving.containment.warning.sourceDigest)
+assert.equal(initial.source.inputs[accessMethodPath], actualMethodBlob)
 assert.equal(initial.downstream.planGapMm, 550)
 assert.equal(initial.downstream.rejectedSensitivity.dividerReserveMm, -1)
 assert.equal(initial.downstream.rejectedSensitivity.highFreeDischargeReserveMm, -21)
@@ -135,6 +158,13 @@ assert.equal(access(control).dry.bypassWidthMm, 900)
 assert.equal(access(control).geometry.deckTopZMm, -1200)
 assert.ok(access(control).extendedClearing.stations.break.geometry.debrisPathXYZMm.length > 1)
 assert.ok(access(control).extendedClearing.stations.high.geometry.debrisPathXYZMm.length > 1)
+const highClearing = bundle => access(bundle).extendedClearing.stations.high
+const highBaseline = highClearing(control)
+assert.equal(highBaseline.survey.transitReserveMm, 11.125)
+assert.equal(highBaseline.comparison.transitBottomZMm, -1685.5625)
+assert.deepEqual(highBaseline.requirements.surveyedTransitBottomRangeExclusiveZMm,
+  highBaseline.comparison.nominalTransitBottomRangeExclusiveZMm)
+assert.equal(access(control).extendedClearing.physicalAdmission, 'withheld')
 assert.ok(access(control).extendedClearing.stations.low.geometry.debrisPathXYZMm.length > 1)
 assert.ok(access(control).sight.guardReserveMm > 0)
 assert.ok(access(control).sight.coverReserveMm > 0)
@@ -191,6 +221,43 @@ const mutateSource = async (path, edit, inspect) => {
     inspect(refreshed)
   } finally { writeFileSync(path, bytes) }
 }
+// A positive surveyed interval is insufficient if it excludes the unchanged
+// swept nominal path. These are explicitly synthetic survey edits, not site evidence.
+await mutateSource(accessPath, source => {
+  Object.assign(source.survey.extendedClearing.high, {
+    maximumInterveningSolidCrestZMm: -1715, stationaryGuideIntrusionMm: 100,
+  })
+}, changed => {
+  const high = highClearing(changed)
+  const code = 'SURVEY_EXTENDED_CLEARING_NOMINAL_TRANSIT_OUTSIDE_SURVEY_HIGH'
+  assert.equal(high.survey.transitReserveMm, 5)
+  assert.deepEqual(high.requirements.surveyedTransitBottomRangeExclusiveZMm, [-1685, -1680])
+  assert.deepEqual(high.geometry, highBaseline.geometry)
+  assert.equal(high.comparison.transitBottomZMm, highBaseline.comparison.transitBottomZMm)
+  assert.equal(access(changed).status, 'rejected')
+  assert.equal(warning(changed).status, 'rejected')
+  assert.ok(access(changed).failures.includes(code))
+  assert.ok(changed.coordinationDiagnostics.some(row => row.code === code))
+  assert.equal(access(changed).extendedClearing.physicalAdmission, 'withheld')
+  assert.deepEqual(territory(changed), territory(control))
+})
+await mutateSource(accessPath, source => {
+  Object.assign(source.survey.extendedClearing.high, {
+    maximumInterveningSolidCrestZMm: -1716, stationaryGuideIntrusionMm: 104,
+  })
+}, changed => {
+  const high = highClearing(changed)
+  assert.equal(high.survey.transitReserveMm, 2)
+  assert.deepEqual(high.requirements.surveyedTransitBottomRangeExclusiveZMm, [-1686, -1684])
+  assert.deepEqual(high.geometry, highBaseline.geometry)
+  assert.equal(high.comparison.transitBottomZMm, highBaseline.comparison.transitBottomZMm)
+  assert.equal(access(changed).status, 'within-declared-comparison')
+  assert.equal(access(changed).extendedClearing.status, 'conditional-local-comparison')
+  assert.equal(warning(changed).status, 'withheld')
+  assert.equal(access(changed).extendedClearing.physicalAdmission, 'withheld')
+  assert.deepEqual(territory(changed), territory(control))
+})
+
 for (const [edit, code] of [
   [source => { source.connectedFloodStageZMm = -1300 }, 'DRY_RETREAT_FLOODED'],
   [source => { source.guardOpening.yRangeMm = [7460, 7540] }, 'GUARD_SIGHT_OCCLUDED'],

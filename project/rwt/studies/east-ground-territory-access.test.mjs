@@ -196,6 +196,67 @@ test('guide equality, old deck and lost capture control reject the extra clearin
   assert.equal(capture.extendedClearing.status,'rejected')
 })
 
+// Keep the nominal, source-derived, swept path fixed. A newly measured positive
+// clearance elsewhere in the section does not prove that particular path fits.
+test('unset surveyed guide retains the drawn allowance, not a fictional zero intrusion',()=>{
+  const r=access(),e=r.extendedClearing
+  assert.equal(e.status,'conditional-local-comparison')
+  assert.equal(e.physicalAdmission,'withheld')
+  for(const id of ['break','high','low']){
+    const s=e.stations[id]
+    assert.ok(s.survey.missingFields.includes('stationaryGuideIntrusionMm'))
+    assert.equal(s.survey.transitReserveMm,s.comparison.nominalTransitReserveMm)
+    assert.deepEqual(s.requirements.surveyedTransitBottomRangeExclusiveZMm,s.comparison.nominalTransitBottomRangeExclusiveZMm)
+    assert.equal(s.admission,'withheld')
+  }
+  assert.equal(e.stations.high.survey.transitReserveMm,11.125)
+  assert.equal(e.stations.high.comparison.transitBottomZMm,-1685.5625)
+})
+
+test('positive surveyed height cannot certify the fixed nominal sweep outside its strict interval',()=>{
+  const baseline=access().extendedClearing.stations.high
+  const cases=[
+    {name:'positive interval entirely above nominal',site:{maximumInterveningSolidCrestZMm:-1715,stationaryGuideIntrusionMm:100},
+      range:[-1685,-1680],reserve:5},
+    {name:'lower equality',site:{maximumInterveningSolidCrestZMm:-1685.5625-30,stationaryGuideIntrusionMm:100},
+      range:[-1685.5625,-1680],reserve:5.5625},
+    {name:'upper equality',site:{stationaryGuideIntrusionMm:105.5625},
+      range:[-1691.125,-1685.5625],reserve:5.5625},
+    {name:'upper equality with nominal guide allowance when unset',site:{minimumOverheadUndersideZMm:-1355.5625},
+      range:[-1691.125,-1685.5625],reserve:5.5625},
+  ]
+  for(const {name,site,range,reserve} of cases){
+    const r=access(mutate(source,a=>Object.assign(a.survey.extendedClearing.high,site)))
+    const e=r.extendedClearing,s=e.stations.high
+    assert.equal(r.status,'rejected',name)
+    assert.equal(e.status,'rejected',name)
+    assert.equal(s.survey.transitReserveMm,reserve,name)
+    assert.deepEqual(s.requirements.surveyedTransitBottomRangeExclusiveZMm,range,name)
+    assert.ok(r.failures.includes('SURVEY_EXTENDED_CLEARING_NOMINAL_TRANSIT_OUTSIDE_SURVEY_HIGH'),name)
+    assert.ok(!r.failures.includes('SURVEY_EXTENDED_CLEARING_TRANSIT_CLOSED_HIGH'),name)
+    assert.deepEqual(s.geometry,baseline.geometry,name)
+    assert.deepEqual(s.comparison,baseline.comparison,name)
+    assert.equal(e.physicalAdmission,'withheld',name)
+    assert.equal(s.admission,'withheld',name)
+  }
+})
+
+test('compatible surveyed interval admits the unchanged nominal sweep as conditional only',()=>{
+  const baseline=access().extendedClearing.stations.high
+  const r=access(mutate(source,a=>Object.assign(a.survey.extendedClearing.high,{
+    maximumInterveningSolidCrestZMm:-1716,stationaryGuideIntrusionMm:104,
+  }))),e=r.extendedClearing,s=e.stations.high
+  assert.deepEqual(s.requirements.surveyedTransitBottomRangeExclusiveZMm,[-1686,-1684])
+  assert.equal(s.survey.transitReserveMm,2)
+  assert.equal(r.status,'within-declared-comparison')
+  assert.equal(e.status,'conditional-local-comparison')
+  assert.ok(!r.failures.includes('SURVEY_EXTENDED_CLEARING_NOMINAL_TRANSIT_OUTSIDE_SURVEY_HIGH'))
+  assert.deepEqual(s.geometry,baseline.geometry)
+  assert.deepEqual(s.comparison,baseline.comparison)
+  assert.equal(e.physicalAdmission,'withheld')
+  assert.equal(s.admission,'withheld')
+})
+
 test('finite guard, supports, probe stroke and actual terminal transfer corridor reject exact negatives',()=>{
   const guard=access(mutate(source,a=>{a.extendedClearing.break.stanceXYMm[0]=19180}))
   assert.ok(guard.failures.includes('EXTENDED_CLEARING_DRY_APPROACH_BLOCKED_BREAK'))

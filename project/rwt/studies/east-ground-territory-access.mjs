@@ -248,9 +248,15 @@ function assessExtendedClearing({source,observation,warning,lowBreak,lowProfileX
     const allowance=Math.max(site.applicableFloodAllowanceMm??0,isBreak?0:(stageInputs.additionalFloodAllowanceMm??0))
     const limitingLower=Math.max(knownCrest,site.maximumInterveningSolidCrestZMm??-Infinity,waterStage===null?-Infinity:waterStage+allowance)
     const limitingUpper=Math.min(knownUnderside,site.minimumOverheadUndersideZMm??Infinity)
-    const actualIntrusion=site.stationaryGuideIntrusionMm??0
+    // Until actual guide intrusion is supplied, retain the guide allowance used
+    // to draw the nominal path. A positive different survey interval cannot
+    // certify that path; changing its altitude would require a fresh sweep.
+    const actualIntrusion=site.stationaryGuideIntrusionMm??intrusion
+    const surveyedTransitRange=[limitingLower+m,limitingUpper-actualIntrusion-gauge[2]-m]
     const surveyedTransitReserve=limitingUpper-actualIntrusion-limitingLower-minHeight
     add(surveyedTransitReserve<=0,'SURVEY_EXTENDED_CLEARING_TRANSIT_CLOSED_'+id.toUpperCase())
+    add(surveyedTransitReserve>0&&!(transitBottom>surveyedTransitRange[0]&&transitBottom<surveyedTransitRange[1]),
+      'SURVEY_EXTENDED_CLEARING_NOMINAL_TRANSIT_OUTSIDE_SURVEY_'+id.toUpperCase())
     add(site.captureCorridorClearPlanMm!==null&&!inRect(rect(site.captureCorridorClearPlanMm),requiredCorridor),'SURVEY_EXTENDED_CLEARING_CORRIDOR_TOO_NARROW_'+id.toUpperCase())
     add(site.receivingWetOuterPlanMm!==null&&supportPlans.some(post=>!separates(rect(post),rect(site.receivingWetOuterPlanMm),t)),'SURVEY_EXTENDED_CLEARING_FOOTING_IN_RECEIVER_'+id.toUpperCase())
     add(site.maximumFittedMovingGaugeMm!==null&&site.maximumFittedMovingGaugeMm.some((v,i)=>v>gauge[i]),'SURVEY_EXTENDED_CLEARING_MOVING_GAUGE_EXCEEDED_'+id.toUpperCase())
@@ -279,7 +285,7 @@ function assessExtendedClearing({source,observation,warning,lowBreak,lowProfileX
         historicalBareCutReserveMm:isBreak?null:q.historicalStaffDeckTopZMm-d.thicknessMm-liner.crestMinimumZMm-gauge[2]-2*q.minimumTransitClearanceMm,
         westSeatAdverseReserveMm:isBreak?westSeatReserve:null,eastSeatAdverseReserveMm:isBreak?eastSeatReserve:null},
       requirements:{minimumEffectiveTransitHeightExclusiveMm:minHeight,maximumStationaryGuideIntrusionExclusiveMm:maximumStationaryIntrusion,
-        surveyedTransitBottomRangeExclusiveZMm:[limitingLower+m,limitingUpper-actualIntrusion-gauge[2]-m],minimumRequiredClearPlanMm:planOfRect(requiredCorridor),
+        surveyedTransitBottomRangeExclusiveZMm:surveyedTransitRange,minimumRequiredClearPlanMm:planOfRect(requiredCorridor),
         standingFloodPlusAllowanceUpperExclusiveZMm:standingMinimum,maximumCompleteMovingGaugeMm:gauge,
         minimumQualifiedGuideCapacityStrictlyAboveKg:site.maximumCapturedLoadKg,minimumVerticalInspectionStrokeMm:minimumVerticalInspectionStroke,minimumHorizontalGuideTravelMm:maximumHorizontalGuideTravel,
         continuity:'Prove remote inspection, engagement and release from actual debris on the bed, and the full swept under-deck corridor continuously. Rigid captured gauge cannot start below the maximum bed over its footprint; the lower inspection point is not its support datum. At X21300 surveyed onward geometry is required. Above-water translation follows positive capture, not hand reach. Do not infer fixed-guide fit or installed capacity.'},
