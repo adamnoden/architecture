@@ -9,8 +9,8 @@
     "label": "had-wet-terminal-20261225"
   },
   "claimedAt": "2026-12-25T12:14:34.225Z",
-  "heartbeatAt": "2026-12-25T12:56:19.415Z",
-  "expiresAt": "2026-12-25T14:26:19.415Z",
+  "heartbeatAt": "2026-12-25T13:04:53.603Z",
+  "expiresAt": "2026-12-25T14:34:53.603Z",
   "branch": "work/had-wet-terminal-20261225",
   "predecessor": {
     "leaseId": "74cdce38-b368-40d9-b04d-fa3c23293aa1",
@@ -35,8 +35,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Exact branch checkpoint 51f11e987f5ec5864af8a1d087b8314fbc4c64f2/tree 28a7a875c9e70da91c68a5d038648b121cab0564 fetched/read back; 11 predecessor blobs preserved, 15/15 predecessor + 23/23 new, typecheck, native write/check and two inspected drawings; issue #1477 comment 8066834655; broad bounded HAD underway.",
-    "next": "After coordinated normal live-lease reacquisition with Wick, bind successor PR to current main and complete exact protected gates before any integration; resolve actual north access and cold-preserving straight cutover with real fittings/load/receiver evidence.",
-    "blocker": "Full actual wet-service route rejected: cold presegment clash -94.040, north stance deficit >=45.822, opposed gallery setting contact, actual supports/capture/seals/site/pressure/receiver missing. #1872 preflight failed because prior lease unbound; no competing merge."
+    "evidence": "Exact branch 51f11e987f5ec5864af8a1d087b8314fbc4c64f2/tree 28a7a875c9e70da91c68a5d038648b121cab0564 read back; 11 predecessor blobs intact; 15/15 predecessor + 23/23 new, typecheck, native write/check, water-replan read-only check and two reviewed drawings. Supplemental broad HAD stopped after 10 min: 100 passed, inherited closed715 Python 120 s timeout, remaining suite incomplete. Issue #1477 checkpoint 8066834655.",
+    "next": "Canonically reacquire; coordinate Wick before a live-lease-bound successor PR and complete exact protected CI; resolve north dry stance and actual straight cutover/real fittings/support/receiving. Repeat broad inherited regression on adequate runtime.",
+    "blocker": "Full route fails: cold presegment clash -94.040, north stance deficit at least 45.822, opposed gallery setting contact; actual support/capture/seals/site/pressure/receiver missing. #1872 technical lanes passed but unbound prior-lease preflight failed. No competing merge or physical adoption."
   }
 }
