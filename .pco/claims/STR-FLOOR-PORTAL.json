@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 121,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
   "holder": {
     "kind": "chatgpt",
     "label": "court-east-positive-zerg-20261225"
   },
   "claimedAt": "2026-12-25T14:58:26.775Z",
-  "heartbeatAt": "2026-12-25T15:41:30.365Z",
-  "expiresAt": "2026-12-25T16:26:30.365Z",
+  "heartbeatAt": "2026-12-25T15:41:57.456Z",
+  "expiresAt": "2026-12-25T15:41:57.456Z",
   "branch": "work/str-court-east-positive-20261225",
   "note": "G121 midpoint: 22+48 inherited tests, live /10 native setting mutation and positive-head geometry controls pass locally; collector and fitted seat under review, no remote acceptance or competing integration. Exact recovery c62af924.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "Exact remote 78fea21d1f9d22fc6316e734786ae17282d65254 tree f056ac9a5cafad89cd14abdd292a6e497f9008bd parent c62af924; local identical tree 33152194. #1103 comment 8070155560. G121 41+2 new/70 inherited focused pass; ordinary 202/203 HAD auth timeout; deterministic native, receipts, source coverage and SVG; no protected run.",
     "next": "Reacquire ordinary claim against fresh main, recover exact remote and Wick review. Retain pin-first 3mm local relief and 196.588/230 renewal candidate; measure independently loaded pin while seat locked, actual deflection and cheek contact, qualified actual rail/anchor/girder/support. Develop closure87 5mm relative coform, mast 44 comparison/positive lower shear and signed anchorage, actual heel and four MAT saddle details with HAD/MAT/RWT.",
     "blocker": "Collector independent closure87 fails -11.1; measured coform +3.9 conditional. Actual net mast actions, section/serviceability and lower receiving tension/shear, actual support and withdrawal task, retained girder reinforcement and site/foundation resistance not qualified. HAD/MAT/RWT reentry unadmitted; ordinary unchanged HAD auth timed out. No construction or STR closure."
-  }
+  },
+  "releasedAt": "2026-12-25T15:41:57.456Z",
+  "releaseReason": "handoff"
 }
