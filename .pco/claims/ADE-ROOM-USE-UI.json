@@ -9,11 +9,12 @@
     "label": "giga-zerg-ade-continuation-20261225"
   },
   "claimedAt": "2026-12-25T11:49:33.781Z",
-  "heartbeatAt": "2026-12-25T11:49:33.781Z",
-  "expiresAt": "2026-12-25T12:34:33.781Z",
+  "heartbeatAt": "2026-12-25T12:02:55.481Z",
+  "expiresAt": "2026-12-25T12:47:55.481Z",
   "checkpoint": {
-    "evidence": "Released generation 7 exact #1873 head 0f26d2d7; ready review protected run 51778504970 in flight. Actual old error reproduced in Chrome.",
-    "next": "Isolate ticket guard; independent old/fixed browser reproduction, preserve actual #1873 and coordinate Wick; report separate proposed persistence successor to CCR/ADE authority."
+    "evidence": "Exact old #1873 0f26d2d7 unchanged. Protected CI 51778504970 four jobs passed, full health pending. Draft stacked #1876 remote 47879e7b0bace04ae6ef87441dfd6baf4eb117ae exact tree 38972a246e0666c055f946066df5f40813958cbf; old/fixed genuine worker rejection across export and chooser, both independent Chrome PASS, all four Bath pins, unchanged worker/lifecycle/draft replays PASS. No additional main validation dispatched.",
+    "next": "Keep #1876 stacked draft and do not merge into tested #1873; coordinate Wick, verify exact original CI and live main. Complete separately scoped proposed persistent CCR/ADE evidence (no engine/registry edit), canonical handoff; verify exact race typecheck.",
+    "blocker": "Protected full repository health still in progress, ordinary integration awaits Wick/main/lease preflight; persistent geometry successor requires canonical registration before integration."
   },
   "branch": "work/ade-stale-error-20261225",
   "note": "Owner-directed isolated private room-use stale-worker display fix only; original #1873 exact head unchanged pending protected CI; proposed joined-wall successor investigated outside canonical source, no gate/engine changes",
@@ -38,5 +39,6 @@
       "next": "Observe exact-head ordinary CI, reconcile any moved main, recover via canonical dispatcher and update lease declaration if handoff; recheck merge preflight with validated head and current generation before normal merge. Preserve private scope and all holds.",
       "blocker": "Four normal CI jobs still running (full health and three structural/native saved-editor jobs). Do not merge until exact required checks pass."
     }
-  }
+  },
+  "pr": 1876
 }
