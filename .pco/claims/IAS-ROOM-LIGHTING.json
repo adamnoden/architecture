@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 40,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
   "holder": {
     "kind": "chatgpt",
     "label": "giga-ias-low-station-20261225"
   },
   "claimedAt": "2026-12-25T11:41:28.142Z",
-  "heartbeatAt": "2026-12-25T12:08:10.383Z",
-  "expiresAt": "2026-12-25T12:53:10.383Z",
+  "heartbeatAt": "2026-12-25T12:08:40.037Z",
+  "expiresAt": "2026-12-25T12:08:40.037Z",
   "checkpoint": {
     "evidence": "Draft #1877 exact d622088eae1cdcbed010188f3c53ae43a256e5de tree a5c1971f0a1eb71d25fafa52564ed75003d0d440, predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and three SVG renders, 23/23 exact focused tests and strict TS exit 0; final review #1877 comment 8065573078. Exact CI runs 51782309087/51782309083/51782309115 pending. Main 0d9940a8 only CI shadow; no overlapping paths. Wick merge hold #1874 comment 8065534431.",
     "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
@@ -39,5 +39,7 @@
       "blocker": "Actual fitted outlet ports/terminal/protection, supported fixed-feed renewal and hall-side working/escape allowance are not qualified; photometry not proven; full CI not run."
     }
   },
-  "pr": 1877
+  "pr": 1877,
+  "releasedAt": "2026-12-25T12:08:40.037Z",
+  "releaseReason": "handoff"
 }
