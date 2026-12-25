@@ -13,7 +13,7 @@ export const ccrNodes = defineNodes([
     id: 'CCR-JOINED-WALL-EDIT', owners: ['CCR', 'ADE'],
     title: 'Replay one registered joined-wall edit through the nominal compiler and draft history',
     dependencies: ['CCR-EDIT-JUNCTION'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Explicitly assign CCR with ADE after registry-only admission and a fresh normal lease. Scope is one source-bound nominal joined partition transaction; no public or occupied technical admission.' },
     closeoutEvidence: ['project/ccr/joined-wall-edit-result.md']
   },
