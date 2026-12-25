@@ -6,12 +6,18 @@ import type { eastGroundReceiving } from '../../../project/rwt/studies/east-grou
 import { screenEastGroundWarningHydraulics } from '../../../project/rwt/studies/east-ground-warning-hydraulics.mjs'
 import { assessEastGroundWarningObservation } from '../../../project/rwt/studies/east-ground-warning-observation.mjs'
 import { assessEastGroundDownstream } from '../../../project/rwt/studies/east-ground-downstream.mjs'
+import { assessEastGroundTerritories } from '../../../project/rwt/studies/east-ground-territories.mjs'
+import { assessEastGroundTerritoryAccess } from '../../../project/rwt/studies/east-ground-territory-access.mjs'
 import { renderEastGroundWarningScenes } from './east-ground-warning-drawing.js'
 
 const paths = {
   geometry: 'project/rwt/studies/east-ground-warning.json',
   downstreamGeometry: 'project/rwt/studies/east-ground-downstream.json',
   downstreamMethod: 'project/rwt/studies/east-ground-downstream.mjs',
+  territoryGeometry: 'project/rwt/studies/east-ground-territories.json',
+  territoryMethod: 'project/rwt/studies/east-ground-territories.mjs',
+  territoryAccessGeometry: 'project/rwt/studies/east-ground-territory-access.json',
+  territoryAccessMethod: 'project/rwt/studies/east-ground-territory-access.mjs',
   had: 'project/had/studies/water-replan.json',
   observation: 'project/rwt/studies/east-ground-warning-observation.json',
   observationMethod: 'project/rwt/studies/east-ground-warning-observation.mjs',
@@ -53,6 +59,8 @@ interface Settings {
   readonly downstreamWaterZMm: number | null
   readonly sourceDigest: string
   readonly downstreamFailure?: 'none' | 'high-blocked' | 'low-blocked' | 'shared-obstruction'
+  /** Explicit replay of the new geometry; historical configurations remain distinct. */
+  readonly independentTerritories?: true
 }
 
 interface WarningReference {
@@ -69,7 +77,7 @@ type Diagnostic = { portId: string; code: string; message: string }
 
 function admitSettings(input: unknown): Settings {
   if (input === null || typeof input !== 'object' || Array.isArray(input) ||
-      Object.keys(input).some(key => !['configuration', 'chamberWaterZMm', 'downstreamWaterZMm', 'sourceDigest', 'downstreamFailure'].includes(key)) ||
+      Object.keys(input).some(key => !['configuration', 'chamberWaterZMm', 'downstreamWaterZMm', 'sourceDigest', 'downstreamFailure', 'independentTerritories'].includes(key)) ||
       !['configuration', 'chamberWaterZMm', 'downstreamWaterZMm', 'sourceDigest'].every(key => Object.hasOwn(input, key))) {
     throw new TypeError('East warning requires a configuration, two explicit nullable water levels and a source digest')
   }
@@ -83,6 +91,9 @@ function admitSettings(input: unknown): Settings {
   }
   if (typeof value.sourceDigest !== 'string' || !/^[a-f0-9]{64}$/.test(value.sourceDigest)) {
     throw new TypeError('The east warning source digest must be a SHA-256 identity')
+  }
+  if (value.independentTerritories !== undefined && (value.independentTerritories !== true || value.configuration !== 'flush-independent-break')) {
+    throw new TypeError('Independent receiving territories require the flush comparison and explicit true')
   }
   if (value.configuration === 'retained' && [value.chamberWaterZMm, value.downstreamWaterZMm].some(z => z !== null)) {
     throw new TypeError('The retained receiver has no authored warning chamber or separate terminal levels')
@@ -189,36 +200,66 @@ export function runEastGroundWarning(input: unknown, schedule: Schedule, referen
     chamberStageZMm: settings.chamberWaterZMm,
     terminalTailwaterZMm: settings.downstreamWaterZMm,
   })
+  const mouths = candidate?.outletXMm != null ? {
+      high: { xMm: candidate.outletXMm, yRangeMm: [candidate.terminalEdgeXyMm![0][1], candidate.terminalEdgeXyMm![1][1]] as const,
+        freeDischargeStageUpperExclusiveZMm: hydraulics ? hydraulics.terminalTailwaterUpperZMm : null },
+      low: { xMm: candidate.ordinaryLanePlanMm[0] + candidate.ordinaryLanePlanMm[2],
+        yRangeMm: [candidate.ordinaryLanePlanMm[1], candidate.ordinaryLanePlanMm[1] + candidate.ordinaryLanePlanMm[3]] as const,
+        freeDischargeStageUpperExclusiveZMm: null },
+    } : null
   const downstream = assessEastGroundDownstream({
     expectedDatum: source.datum,
     source: JSON.parse(binding[paths.downstreamGeometry].bytes.toString('utf8')),
-    mouths: candidate?.outletXMm != null ? {
-      high: { xMm: candidate.outletXMm, yRangeMm: [candidate.terminalEdgeXyMm![0][1], candidate.terminalEdgeXyMm![1][1]],
-        freeDischargeStageUpperExclusiveZMm: hydraulics ? hydraulics.terminalTailwaterUpperZMm : null },
-      low: { xMm: candidate.ordinaryLanePlanMm[0] + candidate.ordinaryLanePlanMm[2],
-        yRangeMm: [candidate.ordinaryLanePlanMm[1], candidate.ordinaryLanePlanMm[1] + candidate.ordinaryLanePlanMm[3]],
-        freeDischargeStageUpperExclusiveZMm: null },
-    } : null,
+    mouths,
     failure: settings.downstreamFailure,
   })
+  const territoryComparison = settings.independentTerritories && candidate && mouths ? assessEastGroundTerritories({
+    source: JSON.parse(binding[paths.territoryGeometry].bytes.toString('utf8')),
+    candidate, schedule, flowsLps: assignedFlowsLps,
+    // The declared native tail is already checked against its source cap;
+    // a lower saved level tightens this continuation screen.
+    nativeLowCapZMm: schedule.tail,
+    chamberWaterZMm: settings.chamberWaterZMm, downstreamWaterZMm: settings.downstreamWaterZMm,
+    failure: settings.downstreamFailure ?? 'none', expectedDatum: source.datum,
+  }) : null
+  const revisedHigh = territoryComparison?.hydraulics?.high
+  const revisedLow = territoryComparison?.hydraulics?.low
+  const highLimits = revisedHigh && revisedHigh.maximumChamberStageExclusiveZMm !== null &&
+    revisedHigh.maximumChamberStageExclusiveZMm > revisedHigh.minimumChamberStageExclusiveZMm
+    ? [revisedHigh.minimumChamberStageExclusiveZMm, revisedHigh.maximumChamberStageExclusiveZMm] as const : null
+  const territoryAccess = territoryComparison && mouths ? assessEastGroundTerritoryAccess({
+    source: JSON.parse(binding[paths.territoryAccessGeometry].bytes.toString('utf8')),
+    observation: JSON.parse(binding[paths.observation].bytes.toString('utf8')),
+    warning: source, mouths, had,
+    localTerritories: territoryComparison.local,
+    highStageLimitsExclusiveZMm: highLimits,
+    lowTerminalBedZMm: revisedLow?.profileXZMm.at(-1)?.[1] ?? null,
+    highTerminalBedZMm: revisedHigh?.profileXZMm.at(-1)?.[1] ?? null,
+  }) : null
   const geometry = observation.geometry
-  const failedObservation = observation.optical.status === 'occluded' || observation.approach.status === 'blocked-or-unsupported' ||
-    (geometry?.normalSeparationMm != null && geometry.normalSeparationMm <= 0)
+  const failedObservation = observation.approach.status === 'blocked-or-unsupported' ||
+    (!settings.independentTerritories && (observation.optical.status === 'occluded' ||
+      (geometry?.normalSeparationMm != null && geometry.normalSeparationMm <= 0)))
   const rimReserveMm = candidate && settings.chamberWaterZMm !== null
     ? candidate.chamberRimZMm - settings.chamberWaterZMm : null
   const overtopsRim = rimReserveMm !== null && rimReserveMm <= 0
-  const status = !candidate || hydraulics?.status === 'rejected-declared-screen' || failedObservation || overtopsRim || downstream.status === 'rejected'
+  const status = !candidate || (!settings.independentTerritories && hydraulics?.status === 'rejected-declared-screen') || failedObservation || overtopsRim || downstream.status === 'rejected'
+    || territoryComparison?.status === 'rejected' || territoryAccess?.status === 'rejected'
     ? 'rejected' as const : 'withheld' as const
   const diagnostics = [
     ...holdDiagnostics,
+    ...(territoryComparison?.failures ?? []).map(code => warningDiagnostic(code, 'Independent receiving territory comparison rejects the declared condition.')),
+    ...(territoryComparison?.holds ?? []).map(code => warningDiagnostic(code, 'Independent receiving territory has an unresolved site or physical boundary.')),
+    ...(territoryAccess?.failures ?? []).map(code => warningDiagnostic(code, 'Independent territory dry-access comparison rejects the declared condition.')),
+    ...(territoryAccess?.holds ?? []).map(code => warningDiagnostic(code, 'Independent territory access remains conditional upon physical or surveyed evidence.')),
     ...downstream.failures.map(code => warningDiagnostic(code, 'The source-bound downstream receiving comparison rejects this failure case.')),
     ...downstream.holds.map(code => warningDiagnostic(code, 'Downstream receiving geometry or evidence is missing; independence, warning and escape remain withheld.')),
     ...(!candidate ? [warningDiagnostic('EAST_WARNING_RETAINED_NO_WITNESS', 'The retained under-deck outlets have no authored visible warning or dry standing position.')] : []),
     ...(overtopsRim ? [warningDiagnostic('EAST_WARNING_CHAMBER_RIM_REACHED',
       'The chamber stage reaches its comparison rim. Retained water and directed discharge are withdrawn.')] : []),
-    ...(hydraulics?.failures ?? []).map(code => warningDiagnostic(code, 'The declared east warning hydraulic comparison fails this bound.')),
-    ...(hydraulics?.holds ?? []).map(code => warningDiagnostic(code, 'The east warning hydraulic comparison requires an explicit level.')),
-    ...observation.diagnostics.map(message => warningDiagnostic('EAST_WARNING_OCCUPIED_OBSERVATION', message)),
+    ...(settings.independentTerritories ? [] : hydraulics?.failures ?? []).map(code => warningDiagnostic(code, 'The declared east warning hydraulic comparison fails this bound.')),
+    ...(settings.independentTerritories ? [] : hydraulics?.holds ?? []).map(code => warningDiagnostic(code, 'The east warning hydraulic comparison requires an explicit level.')),
+    ...observation.diagnostics.map(message => warningDiagnostic('EAST_WARNING_OCCUPIED_OBSERVATION', settings.independentTerritories ? `Retained upstream observation comparison: ${message}` : message)),
   ]
   const drawings = renderEastGroundWarningScenes({
     schedule,
@@ -246,6 +287,7 @@ export function runEastGroundWarning(input: unknown, schedule: Schedule, referen
     settings, status, diagnostics, hydraulics, observation, candidate, downstream, chamberRimReserveMm: rimReserveMm,
     warningPlanDrawing: bindDrawing(drawings.warningPlanDrawing),
     warningSectionDrawing: bindDrawing(drawings.warningSectionDrawing),
+    territoryComparison, territoryAccess,
     warningBeforeHarm: 'withheld' as const,
   }
 }
