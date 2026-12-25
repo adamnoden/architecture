@@ -2,8 +2,8 @@
   "schema": "str-steel-ground-cut-witness/1",
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "419ba149a987df8d113b6c3053e162c546be97cd823225b725adccc861fa5bde",
-    "caseDigest": "780ba71a8afb42bca14cf92c32f8eb00c29f6e4c30b5f2c8cdda8b915989f54b",
+    "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+    "caseDigest": "a877a71b28de270396647837541d7774de2cfd98632104dd32bd9a96c0e6793a",
     "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
     "files": {
       "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
