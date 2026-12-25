@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-SHADOW",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "815e1480-afb2-4aaa-a178-15ca56f226af",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T09:27:54.743Z",
-  "heartbeatAt": "2026-12-25T10:28:49.000Z",
-  "expiresAt": "2026-12-25T13:28:49.000Z",
+  "heartbeatAt": "2026-12-25T10:39:24.000Z",
+  "expiresAt": "2026-12-25T10:39:24.000Z",
   "branch": "work/pco-ci-shadow-registry-20261225",
   "note": "#1869 exceptional registration only. Dispatch may fail closed until registration or handoff. No CI implementation.",
   "pr": 1870,
   "checkpoint": {
     "evidence": "PR #1870 738044c5 on d1202b02. Run 51763238857. 10:28 UTC four green jobs and full health running. Verified current base and branch.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff after verified registration."
-  }
+  },
+  "releasedAt": "2026-12-25T10:39:24.000Z",
+  "releaseReason": "handoff"
 }
