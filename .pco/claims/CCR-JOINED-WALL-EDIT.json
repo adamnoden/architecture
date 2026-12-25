@@ -9,13 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T05:20:29.924Z",
-  "heartbeatAt": "2026-12-25T05:44:06.000Z",
-  "expiresAt": "2026-12-25T08:44:06.000Z",
+  "heartbeatAt": "2026-12-25T05:56:14.000Z",
+  "expiresAt": "2026-12-25T08:56:14.000Z",
   "branch": "work/ccr-joined-wall-registry-20261225",
   "note": "#1866 exceptional registration only. Dispatch may fail closed until registration or handoff. No feature implementation.",
   "pr": 1867,
   "checkpoint": {
-    "evidence": "PR #1867 d9fe4e99 on 339c0231. Run 51731196764. Publication, finite joint and native adapters passed. Health and ground loads running.",
+    "evidence": "PR #1867 d9fe4e99 on 339c0231. Run 51731196764. Four primary checks passed. Full repository health remains active.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff while planned."
   }
 }
