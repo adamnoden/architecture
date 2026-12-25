@@ -1,23 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-SHADOW",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "815e1480-afb2-4aaa-a178-15ca56f226af",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "0e0ab704-9383-47e4-a087-57d922e99f9d",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-25T09:27:54.743Z",
-  "heartbeatAt": "2026-12-25T10:39:24.000Z",
-  "expiresAt": "2026-12-25T10:39:24.000Z",
-  "branch": "work/pco-ci-shadow-registry-20261225",
-  "note": "#1869 exceptional registration only. Dispatch may fail closed until registration or handoff. No CI implementation.",
-  "pr": 1870,
+  "claimedAt": "2026-12-25T10:41:06.000Z",
+  "heartbeatAt": "2026-12-25T10:41:06.000Z",
+  "expiresAt": "2026-12-25T13:41:06.000Z",
   "checkpoint": {
-    "evidence": "PR #1870 738044c5 on d1202b02. Run 51763238857. 10:28 UTC four green jobs and full health running. Verified current base and branch.",
-    "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff after verified registration."
+    "evidence": "Main cf14d2dd verified clean. Generation 1 released handoff. Manual assignment confirmed.",
+    "next": "Await chunk 1 of 5 in this Work chat, verify pinned source before reconstruction."
   },
-  "releasedAt": "2026-12-25T10:39:24.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-ci-shadow-20261225",
+  "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
+  "predecessor": {
+    "leaseId": "815e1480-afb2-4aaa-a178-15ca56f226af",
+    "generation": 1,
+    "branch": "work/pco-ci-shadow-registry-20261225",
+    "pr": 1870,
+    "checkpoint": {
+      "evidence": "PR #1870 738044c5 on d1202b02. Run 51763238857. 10:28 UTC four green jobs and full health running. Verified current base and branch.",
+      "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff after verified registration."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "815e1480-afb2-4aaa-a178-15ca56f226af",
+    "generation": 1,
+    "branch": "work/pco-ci-shadow-registry-20261225",
+    "pr": 1870,
+    "checkpoint": {
+      "evidence": "PR #1870 738044c5 on d1202b02. Run 51763238857. 10:28 UTC four green jobs and full health running. Verified current base and branch.",
+      "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff after verified registration."
+    }
+  }
 }
