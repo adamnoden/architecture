@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
   "generation": 7,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c0c9c716-52d1-4015-82e7-6fa54e27755f",
   "holder": {
     "kind": "chatgpt",
     "label": "giga-zerg-ade-20261225"
   },
   "claimedAt": "2026-12-25T11:11:27.329Z",
-  "heartbeatAt": "2026-12-25T11:42:54.186Z",
-  "expiresAt": "2026-12-25T12:27:54.186Z",
+  "heartbeatAt": "2026-12-25T11:43:43.321Z",
+  "expiresAt": "2026-12-25T11:43:43.321Z",
   "branch": "work/ade-engine-harness-20261225",
   "note": "Owner-directed private live room-use browser harness and read-only joined-wall contract; no public admission, gates or compiler edits",
   "predecessor": {
@@ -40,5 +40,7 @@
     "next": "Observe exact-head ordinary CI, reconcile any moved main, recover via canonical dispatcher and update lease declaration if handoff; recheck merge preflight with validated head and current generation before normal merge. Preserve private scope and all holds.",
     "blocker": "Four normal CI jobs still running (full health and three structural/native saved-editor jobs). Do not merge until exact required checks pass."
   },
-  "pr": 1873
+  "pr": 1873,
+  "releasedAt": "2026-12-25T11:43:43.321Z",
+  "releaseReason": "handoff"
 }
