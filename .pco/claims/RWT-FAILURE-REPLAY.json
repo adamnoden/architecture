@@ -9,12 +9,12 @@
     "label": "rwt-independent-territory-successor-20261225"
   },
   "claimedAt": "2026-12-25T12:17:55.480Z",
-  "heartbeatAt": "2026-12-25T12:54:56.669Z",
-  "expiresAt": "2026-12-25T13:54:56.669Z",
+  "heartbeatAt": "2026-12-25T13:12:19.532Z",
+  "expiresAt": "2026-12-25T14:12:19.532Z",
   "checkpoint": {
-    "evidence": "PR #1879 exact head 59f2e870c800822ea8f48b5620e8f3fea6f9ae2d; actual identity refresh, 19 RWT cases, native source edits, generated Study receipt/view checks and two plates.",
-    "next": "Await exact protected validation and coordinate Wick/CCR before publication; independently execute finite saved bundle.",
-    "blocker": "Surveyed independent destinations, first harmful entry, flooding and physical guide/support unbound; no physical admission."
+    "evidence": "PR #1879 exact 59f2e870; 265/265 RWT, all four binding controls, archived stair regression, native source-bound replay, Study producers and views, hosted publication and native evidence, PLT and browser subproofs, wind prepare (3 provenance controls) green; exact preflight 12:58.",
+    "next": "Observe exact protected CI through health, saved finite/browser and signed wind; coordinate Wick and repeat preflight before any publication.",
+    "blocker": "Physical site/guide/ground support/first harmful entry and actual outfalls unbound; full hosted CI pending."
   },
   "branch": "work/rwt-east-territory-binding-20261225-2",
   "predecessor": {
