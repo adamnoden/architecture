@@ -22,6 +22,10 @@ flowchart LR
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
   end
+  subgraph g_PCO["PCO"]
+    direction TB
+    n_PCO_CI_SHADOW["PCO-CI-SHADOW<br/>Measure authenticated shadow-only compiler health partition parity<br/><b>READY</b>"]
+  end
   subgraph g_HAD["HAD"]
     direction TB
     n_HAD_OWNER_DESIGN_REVIEW["HAD-OWNER-DESIGN-REVIEW<br/>Receive the owner’s decision on the coordinated architectural design<br/><b>BLOCKED</b>"]
@@ -171,6 +175,7 @@ flowchart LR
 
   linkStyle default stroke:#aab1a9,stroke-width:1.5px;
   style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
+  style g_PCO fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_IAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_BCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -200,6 +205,7 @@ flowchart LR
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
   class n_CCR_CURRENT_RELEASE blocked;
+  class n_PCO_CI_SHADOW ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -334,6 +340,7 @@ flowchart LR
     n_PCO_PLANT_PAVILION_EDIT["PCO-PLANT-PAVILION-EDIT<br/>Register one shared Plant opening and pavilion edit comparison<br/><b>DONE</b>"]
     n_PCO_ROOM_USE["PCO-ROOM-USE<br/>Register the five owner-directed room-use editing lanes<br/><b>DONE</b>"]
     n_PCO_CI_WAIT["PCO-CI-WAIT<br/>Reduce measured CI execution time without reducing proof<br/><b>DONE</b>"]
+    n_PCO_CI_SHADOW["PCO-CI-SHADOW<br/>Measure authenticated shadow-only compiler health partition parity<br/><b>READY</b>"]
     n_PCO_RELEASE_SURFACES["PCO-RELEASE-SURFACES<br/>Register the two bounded ordinary release-surface packets<br/><b>DONE</b>"]
     n_PCO_PRINCIPAL_FOUL_HOST["PCO-PRINCIPAL-FOUL-HOST<br/>Register the owner-directed principal shower waste-host comparison<br/><b>DONE</b>"]
     n_PCO_STAIR_ROUTE["PCO-STAIR-ROUTE<br/>Register the owner-directed source-bound stair route successor<br/><b>DONE</b>"]
@@ -589,6 +596,7 @@ flowchart LR
   n_ADE_EVIDENCE --> n_CCR_CURRENT_RELEASE
   n_CCR_CHANGE_PROOF --> n_ADE_BROWSER_EDITOR
   n_PCO_OPERATIONS --> n_PCO_CI_WAIT
+  n_PCO_CI_WAIT --> n_PCO_CI_SHADOW
   n_PCO_PRESITE_EDITION --> n_PCO_PRINCIPAL_FOUL_HOST
   n_PCO_PRESITE_EDITION --> n_PCO_STAIR_ROUTE
   n_PCO_CURRENT_GALLERY --> n_PCO_PRESITE_EDITION
@@ -1027,6 +1035,7 @@ flowchart LR
   class n_PCO_PLANT_PAVILION_EDIT done;
   class n_PCO_ROOM_USE done;
   class n_PCO_CI_WAIT done;
+  class n_PCO_CI_SHADOW ready;
   class n_PCO_RELEASE_SURFACES done;
   class n_PCO_PRINCIPAL_FOUL_HOST done;
   class n_PCO_STAIR_ROUTE done;
