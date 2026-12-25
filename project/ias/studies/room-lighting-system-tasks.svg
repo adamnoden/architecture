@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 838" width="1480" height="838"><title>Study desk and kitchen table task elevations</title><style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#2c2c28}.title{font:40px Georgia,serif}.head{font:26px Georgia,serif}.sub{font-size:16px;fill:#62665e}.note{font-size:14px}.small{font-size:11px;fill:#686a62}.label{font-size:12px;font-weight:600}.warn{font-size:14px;font-weight:600;fill:#9a4a32}.edge{stroke:#454942;stroke-width:2;fill:none}.wall{stroke:#454942;stroke-width:7;fill:none}.floor{fill:#fffdf7;stroke:none}.furniture{fill:#e6dfcf;stroke:#9a8f78;stroke-width:1.2}.window{stroke:#829eae;stroke-width:7;fill:none}.windowDetail{stroke:#f5f5ef;stroke-width:2;fill:none}.door{stroke:#fffdf7;stroke-width:9;fill:none}.doorEdge{stroke:#77796c;stroke-width:1.4;fill:none;stroke-dasharray:4 3}.dimension{stroke:#77796c;stroke-width:.9;fill:none}.lamp{fill:#e8b965;stroke:#795621;stroke-width:1.8}.task{fill:none;stroke:#a87b32;stroke-width:1.4;stroke-dasharray:3 2}.outlet{fill:#477969;stroke:white;stroke-width:1}.cord{fill:none;stroke:#477969;stroke-width:2;stroke-dasharray:6 4;stroke-linejoin:round}.rule{stroke:#c8c7bc;stroke-width:1;fill:none}.access{fill:#d1e2db;stroke:#477969;stroke-width:1.4;stroke-dasharray:6 4}.held{fill:none;stroke:#ad563b;stroke-width:2;stroke-dasharray:6 5}.surface{fill:#dad5c7;stroke:#898476;stroke-width:1}.stock{fill:#b4c7be;stroke:#477969;stroke-width:1.2}</style><rect fill="#f7f5ee" width="1480" height="838"/><text x="48" y="63" class="title" text-anchor="start">Light where it is needed</text>
+<text x="48" y="94" class="sub" text-anchor="start">Actual source and task elevations · geometric witnesses, not simulated illumination</text>
+<path class="rule" d="M48 120 L1432 120"/>
+<text x="58" y="164" class="head" text-anchor="start">01   Desk task</text>
+<text x="58" y="190" class="sub" text-anchor="start">Emitter Y 800 / task Y 950 · XZ projection</text>
+<path class="edge" d="M118 624.3 L668 624.3"/>
+<path class="edge" d="M118 212 L668 212"/>
+<text x="122" y="205" class="small" text-anchor="start">Clear height 3100 mm</text>
+<path class="edge" d="M189.55 527.21 L402.35 527.21"/>
+<path class="edge" d="M208.17 527.21 L208.17 484.65"/>
+<circle class="lamp" cx="208.17" cy="484.65" r="11"/>
+<circle class="task" cx="258.71" cy="527.21" r="10"/>
+<path class="cord" d="M208.17 484.65 L258.71 527.21"/>
+<text x="223.17" y="474.65" class="label" text-anchor="start">Emitter Z 1050</text>
+<text x="273.71" y="551.21" class="label" text-anchor="start">Task Z 730</text>
+<path class="dimension" d="M98 212 L98 624.3"/><path class="dimension" d="M94 216 L102 208"/><path class="dimension" d="M94 628.3 L102 620.3"/><text class="small" text-anchor="middle" transform="translate(91 418.15) rotate(-90)">3100 mm</text>
+<path class="dimension" d="M189.55 654.3 L402.35 654.3"/><path class="dimension" d="M185.55 658.3 L193.55 650.3"/><path class="dimension" d="M398.35 658.3 L406.35 650.3"/><text x="295.95" y="647.3" class="small" text-anchor="middle">1600 mm support width</text>
+<text x="58" y="700" class="note" text-anchor="start">True XYZ source–task separation: 518.9 mm</text>
+<text x="58" y="728" class="small" text-anchor="start">Shield source from seated eye and reflective screen.</text>
+<text x="788" y="164" class="head" text-anchor="start">02   Central kitchen prep</text>
+<text x="788" y="190" class="sub" text-anchor="start">Emitter Y 9400 / task Y 9400 · XZ projection</text>
+<path class="edge" d="M848 611 L1398 611"/>
+<path class="held" d="M848 212 L1398 212"/>
+<text x="852" y="205" class="small" text-anchor="start">Clear height held</text>
+<path class="edge" d="M919.55 511.25 L1025.95 511.25"/>
+<path class="edge" d="M932.85 212 L932.85 245.25"/>
+<circle class="lamp" cx="932.85" cy="245.25" r="11"/>
+<circle class="task" cx="946.15" cy="511.25" r="10"/>
+<path class="cord" d="M932.85 245.25 L946.15 511.25"/>
+<text x="947.85" y="235.25" class="label" text-anchor="start">Emitter Z 2750</text>
+<text x="961.15" y="535.25" class="label" text-anchor="start">Task Z 750</text>
+<path class="dimension" d="M828 212 L828 611"/><path class="dimension" d="M824 216 L832 208"/><path class="dimension" d="M824 615 L832 607"/><text class="small" text-anchor="middle" transform="translate(821 411.5) rotate(-90)">3000 mm reference</text>
+<path class="dimension" d="M919.55 641 L1025.95 641"/><path class="dimension" d="M915.55 645 L923.55 637"/><path class="dimension" d="M1021.95 645 L1029.95 637"/><text x="972.75" y="634" class="small" text-anchor="middle">800 mm support width</text>
+<text x="788" y="700" class="note" text-anchor="start">True XYZ source–task separation: 2002.5 mm</text>
+<text x="788" y="728" class="small" text-anchor="start">Keep fixed task source independent; no portable cord across table.</text>
+<path class="rule" d="M48 765 L1432 765"/>
+<text x="48" y="800" class="warn" text-anchor="start">The sightline is a distance witness only. Verify actual optic, glare, shadows, supports and maintenance access.</text>
+<text x="1432" y="800" class="small" text-anchor="end">Source 5b03a9589eb078ad</text></svg>
