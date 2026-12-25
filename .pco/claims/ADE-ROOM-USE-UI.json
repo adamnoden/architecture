@@ -9,8 +9,8 @@
     "label": "giga-zerg-ade-20261225"
   },
   "claimedAt": "2026-12-25T11:11:27.329Z",
-  "heartbeatAt": "2026-12-25T11:34:22.386Z",
-  "expiresAt": "2026-12-25T12:19:22.386Z",
+  "heartbeatAt": "2026-12-25T11:42:54.186Z",
+  "expiresAt": "2026-12-25T12:27:54.186Z",
   "branch": "work/ade-engine-harness-20261225",
   "note": "Owner-directed private live room-use browser harness and read-only joined-wall contract; no public admission, gates or compiler edits",
   "predecessor": {
@@ -36,9 +36,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Draft #1873 exact 0f26d2d753a75d87efc4061dcc23e3fad5635d13; private build, three integrated independent Chrome replays, isolated actual nominal browser/native receipt and both SVG byte parity, four Bath pins, route check, native 19/19 and direct cold-native stage passed. Validate run 51778504970 in progress.",
-    "next": "Finish direct Chrome/cold-native parity, exact integrated visual review and local typecheck; inspect normal CI and fresh main/lease preflight before any merge.",
-    "blocker": "Full ordinary health/local typecheck and actual cold/browser parity pending; gates remain off."
+    "evidence": "Ready PR #1873 exact head 0f26d2d753a75d87efc4061dcc23e3fad5635d13. Full integrated actual Chrome/cold-native byte parity, history/rollback, worker reply/refusal, independent desktop/mobile, four Bath pins, typecheck, 25 targeted native tests and normal publication/homepage checks PASS. Scope private only; no gates, protected tests, release or engine source changes. Canonical exact-head preflight PASS at 11:41Z. Review run 51778504970.",
+    "next": "Observe exact-head ordinary CI, reconcile any moved main, recover via canonical dispatcher and update lease declaration if handoff; recheck merge preflight with validated head and current generation before normal merge. Preserve private scope and all holds.",
+    "blocker": "Four normal CI jobs still running (full health and three structural/native saved-editor jobs). Do not merge until exact required checks pass."
   },
   "pr": 1873
 }
