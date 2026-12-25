@@ -1,8 +1,8 @@
 # IAS room lighting — engineering-document binding handoff
 
 **HOLD on shared reviewed binding refresh and exact-head hosted health.** This record is a
-read-only admission diagnosis and replay plan, not a shared source refresh, native stage
-result, physical acceptance or permission to merge.
+private admission and retained-stage replay diagnosis with a coordinated replay plan,
+not a shared source refresh, full native/hosted admission, physical acceptance or permission to merge.
 
 ## Owner and scope
 
@@ -34,7 +34,9 @@ must not be passed off as the final head.
 - The IAS generation 41 lease is not a shared CCR/RWT/HAD source licence.
   The [RWT generation 17 sole-writer coordination](https://github.com/adamnoden/architecture/pull/1877#issuecomment-8065893202)
   and [IAS acknowledgement](https://github.com/adamnoden/architecture/pull/1877#issuecomment-8065989249)
-  allocate the shared refresh to RWT's nominated writer. No competing edit of saved
+  allocate the shared refresh to RWT's nominated writer. The writer subsequently
+  [confirmed the mandatory removable Study-bay document and its actual plate replay](https://github.com/adamnoden/architecture/pull/1877#issuecomment-8066663447).
+  No competing edit of saved
   documents, coverage watch or other commanders' evidence from this IAS branch.
 
 ## Exact historical read-only finding
@@ -85,6 +87,50 @@ The removable trial's authored values are different and remain its own compariso
 The three HAD documents preserve their own roofPitch and inletSourceEnvelope
 stages; the three RWT documents preserve their own eastGroundReceiving stage.
 The bindings-only trial does not run any one of those stages.
+
+## Generation 41 frozen implementation replay
+
+After the independent review correction to worker/escape geometry, the two
+additional implementation leaves were frozen and the same private reader was
+rerun with `REVIEWED_IMPL_DELTA=10` in a **separate private checkout** of
+d622088e plus the two exact methods. It completed successfully (exit 0).
+The eight historical entries above remained byte-identical. The implementation
+blobs were then rechecked against the published G41 checkpoint
+`963cdb5f` / tree `430e063309116ef5470a048630ac7cf1812ecb8b`, whose remaining
+candidate files do not change the observed implementation list. The two new
+entries were:
+
+| Implementation (same assembly directory) | Git blob |
+| --- | --- |
+| room-lighting-direct-fitted.ts | 596bf922882b0df75897543518ed7b2d31e592ae |
+| room-lighting-direct-hall.ts | fff28ac7b5f8db53124155f8e99d30ae62930584 |
+
+All eight originals again failed stale admission. Every private copy admitted
+with the same design, stage values, discipline/default bindings and unchanged
+old implementation entries, now 281 implementation entries total. The common
+plan digest was unchanged, `073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e`;
+the common new bindings digest is
+`4ac0afe761234357522017852630f6847606d34047f43b8263ede2cf38dcbad4`.
+
+| Saved document | Final Gen41 private trial semantic document digest |
+| --- | --- |
+| project/ccr/studies/working-house-comparison.json | d7d3cde2a792039ff0568a47aeaf500e9470cb7be7030500e25db7ca8f28d29c |
+| project/ias/studies/removable-study-bay/request.json | 8bd07541dcb88ae662c511776eefbe401e1a9c66923bca25f1f5fa4504ce550e |
+| project/had/studies/plant-exchange-operation/existing.document.json | db4b962c1c0f25b78c820f2dfce563a46db68b7fdd2bcf7b7b76c45610394c31 |
+| project/had/studies/plant-exchange-operation/failing.document.json | cfe18fbb809077d6a0043a9bafd52d912cade62e61c2b69f246a1d6457991f89 |
+| project/had/studies/plant-exchange-operation/wider.document.json | 7f11df38f38b7722127948b11df2075239331f738baeace017e2f6d2aec6b214 |
+| project/rwt/studies/failure-replay/existing.json | f2d6a8697fcfb40c0500311478ae0cf3977a4bba2aff961df10b920a009f1cb6 |
+| project/rwt/studies/failure-replay/higher-rims.json | ddb898f7fe1705ee8a6d687fee071c17563961e3212452945397b5795cfb9ce5 |
+| project/rwt/studies/failure-replay/low-rims.json | e0c5a134abec4ba4930c71396feb699e8ffdb8186157d743d39b7a7de8a6c09f |
+
+
+This proves the exact frozen implementation binding surface, not that any
+subsequent join or edited method has been checked. Repeat on the actual joined
+head; the sole writer must still coordinate the saved document refresh and
+remaining actual stage/artifact replays below. The local private reader
+receipt was written outside the shared checkout; no canonical saved JSON was
+modified. An intermediate ten-entry replay before the corrected hall geometry
+is superseded and is deliberately not reported as final evidence.
 
 ## Read-only reproduction / final refresh input review
 
@@ -150,6 +196,62 @@ JS
 
 This is an admission witness, not a script to rewrite engineering documents.
 It uses the observed binding, not the stage defaults from the steel/precast reader.
+
+## Actual private retained-lighting stage replay
+
+In that same private checkout only, the admitted working-house JSON was copied
+into its saved-document position. The single working-house watch in the private
+source-account copy was then updated to that actual file's Git blob. No other
+of the eight private substitutions was applied to the checkout. The private
+auditor reported **zero findings**; all discipline-family identity digests were
+exactly equal to the old document's discipline bindings.
+
+| Private input | Original | Reviewed trial |
+| --- | --- | --- |
+| Working document Git blob | 763e600b559a53374d293292053835d375656451 | 8fa9f3f2e516503f3b8e993e66287f649b829f87 |
+| Working document SHA-256 | a4b90c88b5bf2db2fe0a87cf5ef2ed8c6c948e9872aaebb05add9236d266466a | da4afe5629663dff0396c288ea0ba0e40c0357735ab8fc6a51e6d0c4cb95fe74 |
+| Source account SHA-256 | c7decbbbb89ebbcbf4541aa05756625c26cec089eac1ea9f0fd555db0907277d | 610c63965451939a3ea6bc0c9d84ecc026d1f7e3e657eea8d523d74a3b4bdc07 |
+
+The actual `node --import tsx project/ias/studies/first-lighting-whole-cut.ts --write`
+completed successfully and ran the existing Study room-kit and whole-cut
+geometry methods, not a synthetic receipt rehash. The result JSON was deep-equal
+to the d622088e saved receipt after restoring only `source.savedDocumentDigest`
+(the old digest `1793eca6b81361bc9dac5018b9acdd76f1600c78731d60f52f0a0ae01f2310fa`,
+new `d7d3cde2a792039ff0568a47aeaf500e9470cb7be7030500e25db7ca8f28d29c`).
+Its file SHA-256 changed from
+`fb36209d9cc86f5bc35e612b8a67ae5264abe0847bed124fa8127f961fc0e55c`
+to `6e949bfc49e88fccee4c91cbf4c996c030697855159d233da06e8f7d5e668d00`.
+
+The verdict remains **NECESSARY_WHOLE_CUT_GEOMETRY_REJECTED**:
+81 phases, 11 failed phases at `wall/study-L-north`, maximum analytic
+cut residual 0 mm. A successful replay says the negative result is preserved,
+not that the operation is physically demonstrated.
+
+The subsequent actual `node --import tsx project/ias/studies/first-lighting-lining.ts --write`
+also completed successfully. It rederived the Study room kit, lining method
+and matched failure controls. Its result JSON was deep-equal after restoring
+only the same `source.savedDocumentDigest`; no geometry, diagnostic, qualified
+status or authored comparison changed. File SHA-256 changed from
+`93697eab2f8a045ff4457fbe40876781827c9a35b5a73eafc59994e19c12405a`
+to `55e597f864e3d6803c39f3f7b70343604fe6a0af08c59c5921d565a8b0a1d9f4`.
+
+| Retained lining SVG (in project/ias/studies/) | Identical byte size | Identical SHA-256 |
+| --- | ---: | --- |
+| first-lighting-lining.svg | 13342 | bb7ad517143b09be0e0eca531a8e3fa728794459530cb76a2e47b62dd97b9127 |
+| first-lighting-lining-normal.svg | 13310 | 0fb22508750c48048bb2c76bb854df0b856ad3d915f09ad1759d47c11bb365fd |
+| first-lighting-lining-land.svg | 13814 | 4ea9f350c52260d258b336214a1445c0e8be6ea06098139e65baba06705c026b |
+| first-lighting-lining-reserve.svg | 13747 | da0272b8aed01d3a44d6b28b6416f37653a7c40e752454ed12e3aa941fc69f28 |
+
+
+Normal-thickness case remains negative, the short/long land and additional
+reserve negative controls are retained, and both narrow/oversize body
+controls remain rejected for the nominated comparison. The favourable
+unadopted geometry remains a reservation, not supplied hardware, support,
+seal/fire/air/acoustic or physical-operation qualification. Both executed
+producer writes occurred exclusively in the private checkout. The only
+tracked private changes were the working document, its source-account watch,
+and two result receipts; the four SVG bytes were unchanged.
+The actual shared-writer replay on the final joined head is still required.
 
 ## Required coordinated actual replays
 
@@ -274,7 +376,8 @@ identity, full implementation delta and command outcomes.
    result remains a hold.
 
 This handoff deliberately contains no shared refreshed documents or newly
-asserted physical acceptance. The only executed proof recorded here is ordinary
-identity-reader admission and stale rejection of private copies at the identified
-historical implementation tree; the stage and dependent replay work above
-remains with the coordinated writer.
+asserted physical acceptance. The executed proofs recorded here are the ordinary
+identity-reader admissions, stale rejections and the two private retained-lighting
+operation replays described above.
+The shared staged refresh, remaining dependent replays and hosted health still
+remain with the coordinated writer.
