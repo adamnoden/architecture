@@ -1,44 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
-  "generation": 6,
-  "state": "released",
-  "leaseId": "447b67cf-5c85-4de5-b725-d380b89518f5",
+  "generation": 7,
+  "state": "claimed",
+  "leaseId": "c0c9c716-52d1-4015-82e7-6fa54e27755f",
   "holder": {
     "kind": "chatgpt",
-    "label": "work-pilot-20261220-single"
+    "label": "giga-zerg-ade-20261225"
   },
-  "claimedAt": "2026-12-23T18:25:26.000Z",
-  "heartbeatAt": "2026-12-23T20:02:15.000Z",
-  "expiresAt": "2026-12-23T20:02:15.000Z",
-  "branch": "work/study-file-read-20261223",
-  "note": "Owner-directed private import pre-read withdrawal fix, dual entry checks and narrow regressions. No admission, pins or VERIFY.",
+  "claimedAt": "2026-12-25T11:11:27.329Z",
+  "heartbeatAt": "2026-12-25T11:11:27.329Z",
+  "expiresAt": "2026-12-25T11:56:27.329Z",
+  "branch": "work/ade-engine-harness-20261225",
+  "note": "Owner-directed private live room-use browser harness and read-only joined-wall contract; no public admission, gates or compiler edits",
   "predecessor": {
-    "leaseId": "8af630ba-531e-46eb-a803-af9a16d0c625",
-    "generation": 5,
-    "branch": "work/ade-study-entry-20261223",
-    "pr": 1848,
+    "leaseId": "447b67cf-5c85-4de5-b725-d380b89518f5",
+    "generation": 6,
+    "branch": "work/study-file-read-20261223",
+    "pr": 1852,
     "checkpoint": {
-      "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 08:36:36 UTC repository health still running with no failure. Base unchanged, four primary jobs green.",
-      "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1852 e2dfe967 pre/post read guards; independent static/native review, 15 tests, both builds, four Bath pins, typecheck passed. Run 51406876466 four primary checks green.",
+      "next": "Check health, hosted preflight, review and local merge-check before private merge, then verify and release.",
+      "blocker": "CI pending. Chrome for Testing unavailable; no browser acceptance or public admission."
     }
   },
   "recoverySource": {
-    "leaseId": "8af630ba-531e-46eb-a803-af9a16d0c625",
-    "generation": 5,
-    "branch": "work/ade-study-entry-20261223",
-    "pr": 1848,
+    "leaseId": "447b67cf-5c85-4de5-b725-d380b89518f5",
+    "generation": 6,
+    "branch": "work/study-file-read-20261223",
+    "pr": 1852,
     "checkpoint": {
-      "evidence": "PR #1848 head 8d8feef1887e3eecaf4740b8ea8d1cc0402184d8 on 20c47199. 08:36:36 UTC repository health still running with no failure. Base unchanged, four primary jobs green.",
-      "next": "Supervise run 51271064826 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "PR #1852 e2dfe967 pre/post read guards; independent static/native review, 15 tests, both builds, four Bath pins, typecheck passed. Run 51406876466 four primary checks green.",
+      "next": "Check health, hosted preflight, review and local merge-check before private merge, then verify and release.",
+      "blocker": "CI pending. Chrome for Testing unavailable; no browser acceptance or public admission."
     }
-  },
-  "pr": 1852,
-  "checkpoint": {
-    "evidence": "PR #1852 e2dfe967 pre/post read guards; independent static/native review, 15 tests, both builds, four Bath pins, typecheck passed. Run 51406876466 four primary checks green.",
-    "next": "Check health, hosted preflight, review and local merge-check before private merge, then verify and release.",
-    "blocker": "CI pending. Chrome for Testing unavailable; no browser acceptance or public admission."
-  },
-  "releasedAt": "2026-12-23T20:02:15.000Z",
-  "releaseReason": "handoff"
+  }
 }
