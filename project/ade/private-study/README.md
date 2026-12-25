@@ -117,3 +117,17 @@ independent browser acceptance. Fitted, occupied-service, water and
 structural applicability must be derived for the changed candidate or remain
 withheld. This bounded comparison does not admit that capability, public
 Study release, or public verification.
+
+A lighter isolated diagnostic exercises the identical joined-wall browser
+module without the occupied Study comparison. It is useful when the native
+occupied-model adapter cannot build on the available executor, but is not
+proof of the integrated entry, worker or draft lifecycle:
+
+```sh
+PUPPETEER_EXECUTABLE_PATH=/path/to/chrome node --import tsx project/ade/private-study/joined-wall-browser-replay.mjs "$out/joined-diagnostic"
+```
+
+It supplies actual Georgian source to the browser (not a native receipt),
+compares the actual browser result to the native candidate, and records both
+SVGs, receipt and source/output digests and a diagnostic screenshot. The
+integrated build and replays above are still required separately.

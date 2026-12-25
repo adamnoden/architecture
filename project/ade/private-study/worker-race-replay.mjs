@@ -5,6 +5,8 @@ import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { join } from 'node:path'
+import { mkdtemp, rm, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
 import { setTimeout as sleep } from 'node:timers/promises'
 import puppeteer from 'puppeteer'
 
@@ -24,6 +26,7 @@ const server = createServer((req, res) => {
 })
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
 let browser
+const downloads = await mkdtemp(join(tmpdir(), 'ade-worker-race-'))
 try {
   browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] })
   console.log(await browser.version())
@@ -117,7 +120,28 @@ try {
   assert.equal(await page.evaluate(() => window.workerTrace.sent.length), 4)
   assert.deepEqual(errors, [])
   console.log('Corrupted transport rejected; exact authentic review recovered without draft write')
+
+  // A malformed portable intent must clear even a previously completed, unkept
+  // review. The real chooser and file reader exercise the private import path.
+  const malformed = join(downloads, 'malformed.json')
+  await writeFile(malformed, '{')
+  const choose = async file => {
+    const [picker] = await Promise.all([page.waitForFileChooser(), page.click('#import')])
+    await picker.accept([file])
+  }
+  await choose(malformed)
+  await page.waitForFunction(() => document.querySelector('#error').textContent.includes('Import rejected.'))
+  await blank()
+  const portable = join(downloads, 'portable.json')
+  await writeFile(portable, JSON.stringify(JSON.parse(fresh).proposed.intent))
+  await choose(portable)
+  await ready()
+  assert.equal(await receipt(), fresh)
+  assert.equal(await raw(), null)
+  assert.equal(await page.evaluate(() => window.workerTrace.sent.length), 5)
+  console.log('Malformed actual file chooser clears a live proposal; valid intent restores exact review')
 } finally {
   await browser?.close()
   server.close()
+  await rm(downloads, { recursive: true, force: true })
 }
