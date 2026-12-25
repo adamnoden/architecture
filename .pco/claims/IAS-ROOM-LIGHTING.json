@@ -1,45 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 40,
-  "state": "released",
-  "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
+  "generation": 41,
+  "state": "claimed",
+  "leaseId": "45a22d37-1a9b-46d7-81cc-ece184f8387d",
   "holder": {
     "kind": "chatgpt",
-    "label": "giga-ias-low-station-20261225"
+    "label": "giga-ias-direct-station-20261225"
   },
-  "claimedAt": "2026-12-25T11:41:28.142Z",
-  "heartbeatAt": "2026-12-25T12:08:40.037Z",
-  "expiresAt": "2026-12-25T12:08:40.037Z",
-  "checkpoint": {
-    "evidence": "Draft #1877 exact d622088eae1cdcbed010188f3c53ae43a256e5de tree a5c1971f0a1eb71d25fafa52564ed75003d0d440, predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and three SVG renders, 23/23 exact focused tests and strict TS exit 0; final review #1877 comment 8065573078. Exact CI runs 51782309087/51782309083/51782309115 pending. Main 0d9940a8 only CI shadow; no overlapping paths. Wick merge hold #1874 comment 8065534431.",
-    "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
-    "blocker": "Original X800 presenter overlaps escape 47.05 mm. Shifted X1150 + hypothetical 40 mm landing only local 26.96 mm reserve; global fixed 17.5 mm and 3532.24 mm2 trim overlap. Fitted port/liner, protection, independent isolation and supported renewal unproved. No physical acceptance."
-  },
-  "branch": "work/giga-ias-low-station-20261225",
+  "claimedAt": "2026-12-25T12:19:00.622Z",
+  "heartbeatAt": "2026-12-25T12:19:00.622Z",
+  "expiresAt": "2026-12-25T13:04:00.622Z",
+  "branch": "work/giga-ias-direct-station-20261225",
   "predecessor": {
-    "leaseId": "14f10b06-c336-49ef-9282-cd152bba94ef",
-    "generation": 39,
-    "branch": "work/giga-ias-room-lighting-20261225",
-    "pr": 1874,
+    "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
+    "generation": 40,
+    "branch": "work/giga-ias-low-station-20261225",
+    "pr": 1877,
     "checkpoint": {
-      "evidence": "Draft PR #1874 head 5d4c286a77f48dfea78a5ef90bdabac0f710ede8 tree 27554224c44ceebe775785461be0f03541bc12eb; native write/check, 10/10 focused tests and strict focused TS, source inventory, repository integrity, CLI passed. Three generated SVGs; no merge, no adoption.",
-      "next": "Reacquire fresh canonical lease, inspect exact candidate and resolve front-open fitted station/protected hall capture and upstream independent accessible feed; verify task optics and support, then review exact head with current main.",
-      "blocker": "Actual fitted outlet ports/terminal/protection, supported fixed-feed renewal and hall-side working/escape allowance are not qualified; photometry not proven; full CI not run."
+      "evidence": "Draft #1877 exact d622088eae1cdcbed010188f3c53ae43a256e5de tree a5c1971f0a1eb71d25fafa52564ed75003d0d440, predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and three SVG renders, 23/23 exact focused tests and strict TS exit 0; final review #1877 comment 8065573078. Exact CI runs 51782309087/51782309083/51782309115 pending. Main 0d9940a8 only CI shadow; no overlapping paths. Wick merge hold #1874 comment 8065534431.",
+      "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
+      "blocker": "Original X800 presenter overlaps escape 47.05 mm. Shifted X1150 + hypothetical 40 mm landing only local 26.96 mm reserve; global fixed 17.5 mm and 3532.24 mm2 trim overlap. Fitted port/liner, protection, independent isolation and supported renewal unproved. No physical acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "14f10b06-c336-49ef-9282-cd152bba94ef",
-    "generation": 39,
-    "branch": "work/giga-ias-room-lighting-20261225",
-    "pr": 1874,
+    "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
+    "generation": 40,
+    "branch": "work/giga-ias-low-station-20261225",
+    "pr": 1877,
     "checkpoint": {
-      "evidence": "Draft PR #1874 head 5d4c286a77f48dfea78a5ef90bdabac0f710ede8 tree 27554224c44ceebe775785461be0f03541bc12eb; native write/check, 10/10 focused tests and strict focused TS, source inventory, repository integrity, CLI passed. Three generated SVGs; no merge, no adoption.",
-      "next": "Reacquire fresh canonical lease, inspect exact candidate and resolve front-open fitted station/protected hall capture and upstream independent accessible feed; verify task optics and support, then review exact head with current main.",
-      "blocker": "Actual fitted outlet ports/terminal/protection, supported fixed-feed renewal and hall-side working/escape allowance are not qualified; photometry not proven; full CI not run."
+      "evidence": "Draft #1877 exact d622088eae1cdcbed010188f3c53ae43a256e5de tree a5c1971f0a1eb71d25fafa52564ed75003d0d440, predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and three SVG renders, 23/23 exact focused tests and strict TS exit 0; final review #1877 comment 8065573078. Exact CI runs 51782309087/51782309083/51782309115 pending. Main 0d9940a8 only CI shadow; no overlapping paths. Wick merge hold #1874 comment 8065534431.",
+      "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
+      "blocker": "Original X800 presenter overlaps escape 47.05 mm. Shifted X1150 + hypothetical 40 mm landing only local 26.96 mm reserve; global fixed 17.5 mm and 3532.24 mm2 trim overlap. Fitted port/liner, protection, independent isolation and supported renewal unproved. No physical acceptance."
     }
-  },
-  "pr": 1877,
-  "releasedAt": "2026-12-25T12:08:40.037Z",
-  "releaseReason": "handoff"
+  }
 }
