@@ -16,7 +16,41 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Bind the exact synthetic merge before provisioning any numerical/browser
+  # worker. The later live lease and canonical submitted-head checks still run.
+  source-preflight:
+    name: Saved engineering source preflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Check preflight controls
+        run: node --test scripts/current-engineering-bindings-preflight.test.mjs
+
+      - name: Require every current saved engineering document to admit
+        run: node --import tsx scripts/current-engineering-bindings-preflight.mjs "$GITHUB_SHA"
+
+      - name: Observe live packet and lease before expensive validation
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node --import tsx scripts/control-operations.ts packet-check
+
   health:
+    needs: [source-preflight]
     name: Full repository health
     runs-on: ubuntu-latest
     steps:
@@ -113,6 +147,7 @@ jobs:
         run: npx tsx scripts/validate-public-nomenclature.ts --source
 
   native:
+    needs: [source-preflight]
     name: Native evidence and adapters
     runs-on: ubuntu-latest
     steps:
@@ -228,6 +263,7 @@ jobs:
           node --import tsx --test compiler/reference-house/current-design-lower-masonry.test.ts
 
   ground:
+    needs: [source-preflight]
     name: Ground loads and saved editor
     runs-on: ubuntu-latest
     steps:
@@ -320,6 +356,7 @@ jobs:
           retention-days: 7
 
   finite:
+    needs: [source-preflight]
     name: Finite joint and saved room editor
     runs-on: ubuntu-latest
     steps:
@@ -417,22 +454,25 @@ jobs:
   # succeed; failed, cancelled or skipped workers cannot turn into a green gate.
   validate:
     if: always()
-    needs: [health, native, ground, finite]
+    needs: [source-preflight, health, native, ground, finite]
     runs-on: ubuntu-latest
     steps:
       - name: Require every validation worker to succeed
         env:
+          SOURCE_PREFLIGHT_RESULT: ${{ needs.source-preflight.result }}
           HEALTH_RESULT: ${{ needs.health.result }}
           NATIVE_RESULT: ${{ needs.native.result }}
           GROUND_RESULT: ${{ needs.ground.result }}
           FINITE_RESULT: ${{ needs.finite.result }}
         run: |
+          test "$SOURCE_PREFLIGHT_RESULT" = success
           test "$HEALTH_RESULT" = success
           test "$NATIVE_RESULT" = success
           test "$GROUND_RESULT" = success
           test "$FINITE_RESULT" = success
 
   publication:
+    needs: [source-preflight]
     name: Validate publication
     runs-on: ubuntu-latest
     steps:
@@ -564,7 +604,7 @@ jobs:
   publication-preflight:
     name: Canonical publication preflight
     if: always()
-    needs: [validate, publication]
+    needs: [source-preflight, validate, publication]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -572,9 +612,11 @@ jobs:
     steps:
       - name: Require successful validation and publication before preflight
         env:
+          SOURCE_PREFLIGHT_RESULT: ${{ needs.source-preflight.result }}
           VALIDATE_RESULT: ${{ needs.validate.result }}
           PUBLICATION_RESULT: ${{ needs.publication.result }}
         run: |
+          test "$SOURCE_PREFLIGHT_RESULT" = success
           test "$VALIDATE_RESULT" = success
           test "$PUBLICATION_RESULT" = success
       - uses: actions/checkout@v5
