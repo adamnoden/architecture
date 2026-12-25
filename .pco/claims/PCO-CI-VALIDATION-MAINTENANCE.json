@@ -1,23 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-VALIDATION-MAINTENANCE",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "c4ca681a-4742-4dc6-a0aa-7449634c053d",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "c8c1f550-a7a7-4d57-ae78-9deb69a9a682",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-25T18:05:37.804Z",
-  "heartbeatAt": "2026-12-25T19:19:24.000Z",
-  "expiresAt": "2026-12-25T19:19:24.000Z",
+  "claimedAt": "2026-12-25T19:21:55.000Z",
+  "heartbeatAt": "2026-12-25T19:21:55.000Z",
+  "expiresAt": "2026-12-25T23:21:55.000Z",
   "checkpoint": {
-    "evidence": "PR #1881 head 91f4da5a on 9098e277, run 51826809208. At 18:36 UTC publication, native, ground and finite passed. Full health running. No source edits.",
-    "next": "Monitor exact validation. Require green checks and immediate fresh canonical preflight, verify merged planned registration, then release as handoff."
+    "evidence": "Main d831f79c after registry handoff. Zero occupancy, manual eligibility confirmed.",
+    "next": "Verify five reviewed paths on current source. Run native checks and protected validation before guarded integration."
   },
-  "branch": "work/pco-ci-validation-maintenance-registry-20261225",
-  "note": "#1880 owner-authorized registry only, absent from main 9098e277. Temporary fail-closed dispatch acknowledged. Release as handoff.",
-  "pr": 1881,
-  "releasedAt": "2026-12-25T19:19:24.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-ci-validation-maintenance-20261225",
+  "note": "Owner-directed PCO/CCR/PUB after #1881. Early saved-source and packet checks, workflow assertions and early pattern rejection only.",
+  "predecessor": {
+    "leaseId": "c4ca681a-4742-4dc6-a0aa-7449634c053d",
+    "generation": 1,
+    "branch": "work/pco-ci-validation-maintenance-registry-20261225",
+    "pr": 1881,
+    "checkpoint": {
+      "evidence": "PR #1881 head 91f4da5a on 9098e277, run 51826809208. At 18:36 UTC publication, native, ground and finite passed. Full health running. No source edits.",
+      "next": "Monitor exact validation. Require green checks and immediate fresh canonical preflight, verify merged planned registration, then release as handoff."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "c4ca681a-4742-4dc6-a0aa-7449634c053d",
+    "generation": 1,
+    "branch": "work/pco-ci-validation-maintenance-registry-20261225",
+    "pr": 1881,
+    "checkpoint": {
+      "evidence": "PR #1881 head 91f4da5a on 9098e277, run 51826809208. At 18:36 UTC publication, native, ground and finite passed. Full health running. No source edits.",
+      "next": "Monitor exact validation. Require green checks and immediate fresh canonical preflight, verify merged planned registration, then release as handoff."
+    }
+  }
 }
