@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-SHADOW",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "0e0ab704-9383-47e4-a087-57d922e99f9d",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "2187511b-529c-47b2-b705-ca39c2238bce",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T13:51:00.000Z",
-  "expiresAt": "2026-12-25T13:51:00.000Z",
-  "checkpoint": {
-    "evidence": "Merged #1871 at 0d9940a8, seven protected jobs passed. Manual 51782333863 attempt 1 failed. STR and serial post-command dirty tree, no receipts. Six lanes span 1530s sum 7138s. RH counts 1115/1110/5 match, no authenticated parity.",
-    "next": "Investigate checkout hygiene under fresh authority. Local continuous-rc-portal.test.mjs passed leaving 9 untracked pyc files. Preserve strict source guard. No retry or promotion."
-  },
-  "branch": "work/pco-ci-shadow-20261225",
-  "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
+  "claimedAt": "2026-12-25T21:07:58.000Z",
+  "heartbeatAt": "2026-12-25T21:07:58.000Z",
+  "expiresAt": "2026-12-26T01:07:58.000Z",
+  "branch": "work/pco-ci-shadow-hygiene-g3-20261225",
+  "note": "Explicit PCO assignment. Shadow V1 bytecode hygiene and one authorized manual parity trial only. No protected validation changes.",
   "predecessor": {
-    "leaseId": "815e1480-afb2-4aaa-a178-15ca56f226af",
-    "generation": 1,
-    "branch": "work/pco-ci-shadow-registry-20261225",
-    "pr": 1870,
+    "leaseId": "0e0ab704-9383-47e4-a087-57d922e99f9d",
+    "generation": 2,
+    "branch": "work/pco-ci-shadow-20261225",
+    "pr": 1871,
     "checkpoint": {
-      "evidence": "PR #1870 738044c5 on d1202b02. Run 51763238857. 10:28 UTC four green jobs and full health running. Verified current base and branch.",
-      "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff after verified registration."
+      "evidence": "Merged #1871 at 0d9940a8, seven protected jobs passed. Manual 51782333863 attempt 1 failed. STR and serial post-command dirty tree, no receipts. Six lanes span 1530s sum 7138s. RH counts 1115/1110/5 match, no authenticated parity.",
+      "next": "Investigate checkout hygiene under fresh authority. Local continuous-rc-portal.test.mjs passed leaving 9 untracked pyc files. Preserve strict source guard. No retry or promotion."
     }
   },
   "recoverySource": {
-    "leaseId": "815e1480-afb2-4aaa-a178-15ca56f226af",
-    "generation": 1,
-    "branch": "work/pco-ci-shadow-registry-20261225",
-    "pr": 1870,
+    "leaseId": "0e0ab704-9383-47e4-a087-57d922e99f9d",
+    "generation": 2,
+    "branch": "work/pco-ci-shadow-20261225",
+    "pr": 1871,
     "checkpoint": {
-      "evidence": "PR #1870 738044c5 on d1202b02. Run 51763238857. 10:28 UTC four green jobs and full health running. Verified current base and branch.",
-      "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff after verified registration."
+      "evidence": "Merged #1871 at 0d9940a8, seven protected jobs passed. Manual 51782333863 attempt 1 failed. STR and serial post-command dirty tree, no receipts. Six lanes span 1530s sum 7138s. RH counts 1115/1110/5 match, no authenticated parity.",
+      "next": "Investigate checkout hygiene under fresh authority. Local continuous-rc-portal.test.mjs passed leaving 9 untracked pyc files. Preserve strict source guard. No retry or promotion."
     }
-  },
-  "pr": 1871,
-  "releasedAt": "2026-12-25T13:51:00.000Z",
-  "releaseReason": "handoff"
+  }
 }
