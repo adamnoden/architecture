@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T02:07:43.000Z",
-  "heartbeatAt": "2026-12-25T02:21:06.000Z",
-  "expiresAt": "2026-12-25T06:21:06.000Z",
+  "heartbeatAt": "2026-12-25T04:34:39.000Z",
+  "expiresAt": "2026-12-25T07:34:39.000Z",
   "branch": "work/ccr-plant-pavilion-edit-20261225",
   "note": "Owner-directed CCR/HAD saved Plant opening geometry comparison per #1864, pinned #1858 comparison only.",
   "checkpoint": {
-    "evidence": "Pushed 601699f7621f1dbee53e5510187683c03a54f05b, independent review passed, tsc and 55/55 native tests including saved CLI and historic replay.",
-    "next": "Close only this software comparison on successful protected merge. Validate control projections and exact checks, fresh native preflight."
-  }
+    "evidence": "PR #1865 exact 6fa0f513, independent review and native north-loggia 5/5 passed. Final validation 51722697923 on main 67d3f813.",
+    "next": "Supervise remaining hosted checks and require fresh exact-head preflight before merge and release."
+  },
+  "pr": 1865
 }
