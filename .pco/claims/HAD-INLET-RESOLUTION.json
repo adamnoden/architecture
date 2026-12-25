@@ -9,8 +9,8 @@
     "label": "had-wet-terminal-20261225"
   },
   "claimedAt": "2026-12-25T12:14:34.225Z",
-  "heartbeatAt": "2026-12-25T12:14:34.225Z",
-  "expiresAt": "2026-12-25T13:44:34.225Z",
+  "heartbeatAt": "2026-12-25T12:56:19.415Z",
+  "expiresAt": "2026-12-25T14:26:19.415Z",
   "branch": "work/had-wet-terminal-20261225",
   "predecessor": {
     "leaseId": "74cdce38-b368-40d9-b04d-fa3c23293aa1",
@@ -33,5 +33,10 @@
       "next": "Await exact-head hosted validation, verify native receipt check, review actual north terminal fan-down and retained wet spool capture/crossing/receiver before any guarded integration.",
       "blocker": "No physical route, support, site/pressure/receiving or product acceptance. No merge; review protected gates/preflight."
     }
+  },
+  "checkpoint": {
+    "evidence": "Exact branch checkpoint 51f11e987f5ec5864af8a1d087b8314fbc4c64f2/tree 28a7a875c9e70da91c68a5d038648b121cab0564 fetched/read back; 11 predecessor blobs preserved, 15/15 predecessor + 23/23 new, typecheck, native write/check and two inspected drawings; issue #1477 comment 8066834655; broad bounded HAD underway.",
+    "next": "After coordinated normal live-lease reacquisition with Wick, bind successor PR to current main and complete exact protected gates before any integration; resolve actual north access and cold-preserving straight cutover with real fittings/load/receiver evidence.",
+    "blocker": "Full actual wet-service route rejected: cold presegment clash -94.040, north stance deficit >=45.822, opposed gallery setting contact, actual supports/capture/seals/site/pressure/receiver missing. #1872 preflight failed because prior lease unbound; no competing merge."
   }
 }
