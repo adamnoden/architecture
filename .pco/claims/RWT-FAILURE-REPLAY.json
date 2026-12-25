@@ -9,8 +9,8 @@
     "label": "rwt-east-independent-territory-20261225"
   },
   "claimedAt": "2026-12-25T11:09:29.082Z",
-  "heartbeatAt": "2026-12-25T11:31:13.756Z",
-  "expiresAt": "2026-12-25T12:16:13.756Z",
+  "heartbeatAt": "2026-12-25T11:40:08.339Z",
+  "expiresAt": "2026-12-25T12:25:08.339Z",
   "branch": "work/rwt-east-independent-territory-20261225",
   "predecessor": {
     "leaseId": "c832020f-868f-4d79-b30b-1c8b1a7cd0e7",
@@ -30,8 +30,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Remote checkpoint 20042a917a3e17da92e19e7096bb08cfb0e3a355 tree 9932fa2bd903e8647dc7fc597fda95e2b6c37b45; native RWT 246/246, direct 7/7.",
-    "next": "Finish frozen saved replay and dimensioned compiler plate, publish draft PR and verify protected CI.",
-    "blocker": "Physical site/receiving and clearing holds; local full typecheck SIGKILL."
-  }
+    "evidence": "Draft PR #1875 exact head 124a965aa3fd2ac8c84da005cfe52da7b4d424fc tree e19cf0219e40e92f6f5e7f3f7e8381a9a846788d; 246/246 native, 7/7 final direct, earlier full saved mutation suite 1/1, final native-tail saved replay and targeted strict TS pass; 3 deterministic actual plate replays pass; live merge preflight passed 11:39 UTC (not CI).",
+    "next": "Reacquire ordinary lease and check exact-head protected workflows before integration. Keep both receiving/flood domains separate; collect survey stages, first harmful opening, dry onward route and qualify X17400/X21300 clearing.",
+    "blocker": "Exact-head hosted CI pending; full local tsc SIGKILL. Site topology, real outfalls, physical support/rating/visibility and dry escape/clearing remain withheld; do not complete gate."
+  },
+  "pr": 1875
 }
