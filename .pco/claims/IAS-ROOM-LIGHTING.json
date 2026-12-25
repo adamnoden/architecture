@@ -9,8 +9,8 @@
     "label": "giga-ias-direct-station-20261225"
   },
   "claimedAt": "2026-12-25T12:19:00.622Z",
-  "heartbeatAt": "2026-12-25T12:46:12.239Z",
-  "expiresAt": "2026-12-25T13:31:12.239Z",
+  "heartbeatAt": "2026-12-25T12:58:18.904Z",
+  "expiresAt": "2026-12-25T13:43:18.904Z",
   "branch": "work/giga-ias-direct-station-20261225",
   "predecessor": {
     "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
@@ -33,5 +33,10 @@
       "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
       "blocker": "Original X800 presenter overlaps escape 47.05 mm. Shifted X1150 + hypothetical 40 mm landing only local 26.96 mm reserve; global fixed 17.5 mm and 3532.24 mm2 trim overlap. Fitted port/liner, protection, independent isolation and supported renewal unproved. No physical acceptance."
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote verified branch exact 963cdb5fec4aa76c1edcebb7cb8fa1854d741224 tree 430e063309116ef5470a048630ac7cf1812ecb8b; predecessor #1877 d622088e; native result 5a456151ac875082772b5fe54e9f03334893649406312e3ad4b6bbeff1a2b36a; 12/12 new focused tests and independent drawing check; 8/8 private stale rejections and refreshed identity admissions, ten exact new bindings, unchanged authored design/stages/defaults/discipline; binding digest 4ac0afe761234357522017852630f6847606d34047f43b8263ede2cf38dcbad4; #1877 coordination 8066713156.",
+    "next": "Private IAS actual first-lighting native stage replays and final strict TS then source evidence handoff. RWT g17/Wick single composed reviewed binding and stage regeneration, protected CI; resolve fitted port/tool/rest/isolation and actual protected route. No competing merge.",
+    "blocker": "Shared binding and dependent canonical replay not yet refreshed. +50/+239 square reserve -88.396597, +180/+239 +25.385925 but global25 exact, unadopted; actual supports, tools, port, isolation and route held."
   }
 }
