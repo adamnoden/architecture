@@ -1,0 +1,50 @@
+{
+  "schema": "rwt-east-ground-territories-comparison/1",
+  "datum": "Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm",
+  "authority": "Bounded receiving geometry and hydraulic sensitivity only; no surveyed outfall, flood terrain, retaining construction or installation adopted.",
+  "low": {
+    "firstFallDenominator": 50,
+    "secondFallDenominator": 90,
+    "breakDropMm": 140,
+    "adverseClearFraction": 0.5,
+    "firstStageZMm": -1658,
+    "secondStageZMm": -1827.5,
+    "externalTailwaterZMm": -1950,
+    "continuousFallDenominator": 90,
+    "continuousStageZMm": -1678.5,
+    "continuousTailwaterZMm": -1800,
+    "breakBayLengthMm": 600,
+    "breakRimAboveCrestMm": 200
+  },
+  "local": {
+    "lengthMm": 1200,
+    "highSouthShiftMm": 300,
+    "highFlareMm": 100,
+    "wallThicknessMm": 100,
+    "baseThicknessMm": 100,
+    "wallFootEmbedMm": 50,
+    "wallStartOffsetMm": 0,
+    "wallEndShortfallMm": 0,
+    "inletDropMm": 140,
+    "fallDenominator": 40,
+    "wallHeightAboveBedMm": 200,
+    "endpointErrorMm": 5,
+    "highStageZMm": -1850,
+    "lowStageZMm": -2003,
+    "highFinalTailwaterZMm": -1950,
+    "lowFinalTailwaterZMm": -2120
+  },
+  "survey": {
+    "highMouthMaximumStageZMm": null,
+    "lowMouthMaximumStageZMm": null,
+    "highFloodMaximumStageZMm": null,
+    "lowFloodMaximumStageZMm": null,
+    "externalFloodMaximumStageZMm": null,
+    "lowestReconnectionSaddleZMm": null,
+    "additionalFloodAllowanceMm": null,
+    "highFinalMaximumStageZMm": null,
+    "lowFinalMaximumStageZMm": null
+  },
+  "siteTopology": null,
+  "firstHarmSurvey": null
+}

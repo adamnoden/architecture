@@ -297,6 +297,12 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
     'compiler/reference-house/current-design/compile.ts': 'b3ff34a3d9f88bf24b653dcb1d3bdc751063522f',
     'compiler/reference-house/current-design/plant-pavilion.ts': '42cd849964a2e070eaa652d9c72b5c4b24811ee3'
   })
+  // RWT's reviewed downstream receiving method changed the common wrapper
+  // identity, not this historical stair's authored stage or geometry.
+  const rainwaterAdapter = 'compiler/reference-house/current-design/east-ground-warning.ts'
+  assert.equal(rebound.bindings.implementations[rainwaterAdapter], 'de7e34f719d47f09fc683810dd97442dfa491d9a')
+  assert.equal(document.bindings.implementations[rainwaterAdapter], '429819186ddae8dc04280791434ec6576a8f502c')
+  rebound.bindings.implementations[rainwaterAdapter] = document.bindings.implementations[rainwaterAdapter]
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')

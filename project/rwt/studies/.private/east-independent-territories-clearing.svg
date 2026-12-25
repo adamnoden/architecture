@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2480" viewBox="0 0 1600 2480" role="img" aria-label="East rainwater independent receiving cuts and clearing arrangements">
+<metadata>{&quot;normal&quot;:{&quot;datum&quot;:&quot;Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm&quot;,&quot;archive&quot;:&quot;588cec0890e4d8f3651320a9518bf99d009ac47e&quot;,&quot;inputs&quot;:{&quot;project/rwt/studies/selected-receiving-interface.json&quot;:&quot;847eecc74b95fc189dab3f45e02f54cdb41c6d29&quot;,&quot;project/had/studies/court-intake-selection.json&quot;:&quot;d4e6c37dbac7777abeb83e85ee3232f608523bdc&quot;,&quot;project/rwt/studies/east-ground-outfall.mjs&quot;:&quot;85fc0521a066d24570806238407189edbbacb8df&quot;,&quot;project/rwt/studies/east-ground-warning.json&quot;:&quot;515c9c95d90658da8ade2518705076a2c938a987&quot;,&quot;project/rwt/studies/east-ground-downstream.json&quot;:&quot;03e32b08c433eddf1856c656cec39a347ed97b11&quot;,&quot;project/rwt/studies/east-ground-downstream.mjs&quot;:&quot;5639d3568b9463eeb44f2a4e0c4825a9a3912dd9&quot;,&quot;project/rwt/studies/east-ground-territories.json&quot;:&quot;56ef9f09f2fc6ed45a662c56626c6a8a0ee7171e&quot;,&quot;project/rwt/studies/east-ground-territories.mjs&quot;:&quot;fdd6559315c39d13ec9c98539c43486693faef8b&quot;,&quot;project/rwt/studies/east-ground-territory-access.json&quot;:&quot;292a06cf51a8c92aea659a6d042b3e393f69ffbc&quot;,&quot;project/rwt/studies/east-ground-territory-access.mjs&quot;:&quot;b7b2a30fae33ccc3fc1c59870aacb7b8b9922c6d&quot;,&quot;project/had/studies/water-replan.json&quot;:&quot;089f0dac2f2e89272dc2ea85a10c2208f2fd797d&quot;,&quot;project/rwt/studies/east-ground-warning-observation.json&quot;:&quot;096a23019f85a36a2e2e710e5e42f0532cdfdb00&quot;,&quot;project/rwt/studies/east-ground-warning-observation.mjs&quot;:&quot;2ba16eacbb27b38e9a409f51a2c3b39892a2c016&quot;,&quot;project/rwt/studies/east-ground-warning-hydraulics.mjs&quot;:&quot;9d940a3501eedd35df50fe513c6755bb6aae1848&quot;,&quot;compiler/reference-house/current-design/east-ground-warning-drawing.ts&quot;:&quot;286f7b010eb4cccc0f4cedf05a84da015fe1cb66&quot;,&quot;compiler/reference-house/current-design/east-ground-warning.ts&quot;:&quot;429819186ddae8dc04280791434ec6576a8f502c&quot;,&quot;compiler/reference-house/current-design/east-ground-receiving.ts&quot;:&quot;a07298c9faba5c83ad520b37883294651a7075b7&quot;},&quot;sourceDigest&quot;:&quot;972f54a58e0d7e56f266de6802f8f909b2c7aa73a0a8e8ba7c444bb22519c938&quot;,&quot;caseDigest&quot;:&quot;c87bc6fdc832cba08bc17edd0208c871a4b7f3d7afbdab34b91f4483de9b2969&quot;,&quot;applicability&quot;:&quot;occupied-source-comparison-only&quot;},&quot;lowBlocked&quot;:{&quot;datum&quot;:&quot;Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm&quot;,&quot;archive&quot;:&quot;588cec0890e4d8f3651320a9518bf99d009ac47e&quot;,&quot;inputs&quot;:{&quot;project/rwt/studies/selected-receiving-interface.json&quot;:&quot;847eecc74b95fc189dab3f45e02f54cdb41c6d29&quot;,&quot;project/had/studies/court-intake-selection.json&quot;:&quot;d4e6c37dbac7777abeb83e85ee3232f608523bdc&quot;,&quot;project/rwt/studies/east-ground-outfall.mjs&quot;:&quot;85fc0521a066d24570806238407189edbbacb8df&quot;,&quot;project/rwt/studies/east-ground-warning.json&quot;:&quot;515c9c95d90658da8ade2518705076a2c938a987&quot;,&quot;project/rwt/studies/east-ground-downstream.json&quot;:&quot;03e32b08c433eddf1856c656cec39a347ed97b11&quot;,&quot;project/rwt/studies/east-ground-downstream.mjs&quot;:&quot;5639d3568b9463eeb44f2a4e0c4825a9a3912dd9&quot;,&quot;project/rwt/studies/east-ground-territories.json&quot;:&quot;56ef9f09f2fc6ed45a662c56626c6a8a0ee7171e&quot;,&quot;project/rwt/studies/east-ground-territories.mjs&quot;:&quot;fdd6559315c39d13ec9c98539c43486693faef8b&quot;,&quot;project/rwt/studies/east-ground-territory-access.json&quot;:&quot;292a06cf51a8c92aea659a6d042b3e393f69ffbc&quot;,&quot;project/rwt/studies/east-ground-territory-access.mjs&quot;:&quot;b7b2a30fae33ccc3fc1c59870aacb7b8b9922c6d&quot;,&quot;project/had/studies/water-replan.json&quot;:&quot;089f0dac2f2e89272dc2ea85a10c2208f2fd797d&quot;,&quot;project/rwt/studies/east-ground-warning-observation.json&quot;:&quot;096a23019f85a36a2e2e710e5e42f0532cdfdb00&quot;,&quot;project/rwt/studies/east-ground-warning-observation.mjs&quot;:&quot;2ba16eacbb27b38e9a409f51a2c3b39892a2c016&quot;,&quot;project/rwt/studies/east-ground-warning-hydraulics.mjs&quot;:&quot;9d940a3501eedd35df50fe513c6755bb6aae1848&quot;,&quot;compiler/reference-house/current-design/east-ground-warning-drawing.ts&quot;:&quot;286f7b010eb4cccc0f4cedf05a84da015fe1cb66&quot;,&quot;compiler/reference-house/current-design/east-ground-warning.ts&quot;:&quot;429819186ddae8dc04280791434ec6576a8f502c&quot;,&quot;compiler/reference-house/current-design/east-ground-receiving.ts&quot;:&quot;a07298c9faba5c83ad520b37883294651a7075b7&quot;},&quot;sourceDigest&quot;:&quot;972f54a58e0d7e56f266de6802f8f909b2c7aa73a0a8e8ba7c444bb22519c938&quot;,&quot;caseDigest&quot;:&quot;a0a56e4d58c63123a2161a91ab1c3fe71bc4969df4888bc79d293f0f8915ccbb&quot;,&quot;applicability&quot;:&quot;occupied-source-comparison-only&quot;},&quot;shared&quot;:{&quot;datum&quot;:&quot;Occupied HAD ground finished floor Z0, X east, Y north, Z up; mm&quot;,&quot;archive&quot;:&quot;588cec0890e4d8f3651320a9518bf99d009ac47e&quot;,&quot;inputs&quot;:{&quot;project/rwt/studies/selected-receiving-interface.json&quot;:&quot;847eecc74b95fc189dab3f45e02f54cdb41c6d29&quot;,&quot;project/had/studies/court-intake-selection.json&quot;:&quot;d4e6c37dbac7777abeb83e85ee3232f608523bdc&quot;,&quot;project/rwt/studies/east-ground-outfall.mjs&quot;:&quot;85fc0521a066d24570806238407189edbbacb8df&quot;,&quot;project/rwt/studies/east-ground-warning.json&quot;:&quot;515c9c95d90658da8ade2518705076a2c938a987&quot;,&quot;project/rwt/studies/east-ground-downstream.json&quot;:&quot;03e32b08c433eddf1856c656cec39a347ed97b11&quot;,&quot;project/rwt/studies/east-ground-downstream.mjs&quot;:&quot;5639d3568b9463eeb44f2a4e0c4825a9a3912dd9&quot;,&quot;project/rwt/studies/east-ground-territories.json&quot;:&quot;56ef9f09f2fc6ed45a662c56626c6a8a0ee7171e&quot;,&quot;project/rwt/studies/east-ground-territories.mjs&quot;:&quot;fdd6559315c39d13ec9c98539c43486693faef8b&quot;,&quot;project/rwt/studies/east-ground-territory-access.json&quot;:&quot;292a06cf51a8c92aea659a6d042b3e393f69ffbc&quot;,&quot;project/rwt/studies/east-ground-territory-access.mjs&quot;:&quot;b7b2a30fae33ccc3fc1c59870aacb7b8b9922c6d&quot;,&quot;project/had/studies/water-replan.json&quot;:&quot;089f0dac2f2e89272dc2ea85a10c2208f2fd797d&quot;,&quot;project/rwt/studies/east-ground-warning-observation.json&quot;:&quot;096a23019f85a36a2e2e710e5e42f0532cdfdb00&quot;,&quot;project/rwt/studies/east-ground-warning-observation.mjs&quot;:&quot;2ba16eacbb27b38e9a409f51a2c3b39892a2c016&quot;,&quot;project/rwt/studies/east-ground-warning-hydraulics.mjs&quot;:&quot;9d940a3501eedd35df50fe513c6755bb6aae1848&quot;,&quot;compiler/reference-house/current-design/east-ground-warning-drawing.ts&quot;:&quot;286f7b010eb4cccc0f4cedf05a84da015fe1cb66&quot;,&quot;compiler/reference-house/current-design/east-ground-warning.ts&quot;:&quot;429819186ddae8dc04280791434ec6576a8f502c&quot;,&quot;compiler/reference-house/current-design/east-ground-receiving.ts&quot;:&quot;a07298c9faba5c83ad520b37883294651a7075b7&quot;},&quot;sourceDigest&quot;:&quot;972f54a58e0d7e56f266de6802f8f909b2c7aa73a0a8e8ba7c444bb22519c938&quot;,&quot;caseDigest&quot;:&quot;9c7812f5f2ff9d0b27102e2cdaffe83c928e9261959a5af5ce6dbab3d672cad2&quot;,&quot;applicability&quot;:&quot;occupied-source-comparison-only&quot;},&quot;authority&quot;:&quot;bounded comparison only&quot;}</metadata>
+<defs><marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#245e7e"/></marker><marker id="amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ab5b21"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#252b24}.title{font-family:Georgia,serif;font-size:34px}.subtitle{font-size:15px;fill:#525952}.head{font-size:21px;font-weight:bold}.label{font-size:15px;font-weight:bold}.note{font-size:14px}.small{font-size:12px;fill:#4d554d}.measure{font-size:12px;font-weight:bold;fill:#4d554d}.blueText{font-size:14px;font-weight:bold;fill:#245e7e}.amberText{font-size:14px;font-weight:bold;fill:#ab5b21}.redText{font-size:14px;font-weight:bold;fill:#9b3333}.ink{stroke:#343b34;stroke-width:1.8;fill:none}.dim{stroke:#626c62;stroke-width:1;fill:none}.grid{stroke:#dce1d8;stroke-width:1;fill:none;stroke-dasharray:3 5}.boundary{stroke:#706f68;stroke-width:1.2;fill:none;stroke-dasharray:7 5}.high{fill:#f4e4d1;stroke:#ab5b21;stroke-width:1.7}.low{fill:#deedf3;stroke:#245e7e;stroke-width:1.7}.wall{fill:#606860;stroke:#343b34;stroke-width:1}.deck{fill:#e4e8de;fill-opacity:.64;stroke:#5e685f;stroke-width:1.5;stroke-dasharray:5 3}.walk{fill:#d6dfd2;stroke:#5d6b5d;stroke-width:1.2}.hatch{fill:#faf7ee;stroke:#343b34;stroke-width:2;stroke-dasharray:4 2}.rest{fill:#f3e2ac;stroke:#7f6a2a;stroke-width:1.4}.highflow{fill:none;stroke:#ab5b21;stroke-width:3.2;marker-end:url(#amber)}.lowflow{fill:none;stroke:#245e7e;stroke-width:3.2;marker-end:url(#blue)}.highstage{fill:none;stroke:#ab5b21;stroke-width:2.1;stroke-dasharray:6 3}.lowstage{fill:none;stroke:#245e7e;stroke-width:2.1;stroke-dasharray:6 3}.failure{fill:none;stroke:#9b3333;stroke-width:2.5;stroke-dasharray:6 4}.level{fill:none;stroke:#3e7150;stroke-width:2.2}.rule{stroke:#7d8478;stroke-width:1}.faint{stroke:#999e94;fill:none;stroke-width:1;stroke-dasharray:5 3}.corridor{stroke:#a86c29;stroke-width:1.7;stroke-dasharray:6 4;fill:#e9cfa0;fill-opacity:.28}.drypath{stroke:#3b7952;stroke-width:3.2;stroke-dasharray:5 3;fill:none}.gaugepath{stroke:#a86c29;stroke-width:2.8;stroke-dasharray:6 4;fill:none}.gauge{stroke:#a86c29;stroke-width:1.6;fill:#f3dda8;fill-opacity:.75}.support{fill:#4d564c;stroke:#343b34;stroke-width:1}.guide{stroke:#a86c29;stroke-width:1.5;fill:none;stroke-dasharray:4 3}.fineLabel{font-size:12px;font-weight:bold;fill:#252b24}</style>
+<rect width="1600" height="2480" fill="#fffdf7"/>
+<text x="42" y="50" class="title">Independent receiving cuts · dry fault clearing</text>
+<text x="43" y="80" class="subtitle">OVID’S HOUSE  /  RWT-FAILURE-REPLAY  /  LOCAL COMPARISON — SITE CONTINUATION, GUIDE AND SUPPORT HELD</text>
+<line x1="42" y1="100" x2="1558" y2="100" class="rule"/>
+<text x="45" y="131" class="head">05   Three actual cut interfaces · no site geometry invented</text>
+<text x="50" y="161" class="small">EAST: X cut, Y transverse.  NORTH: Y cut, X transverse.  Independent cut bands, not a common plan.</text>
+<rect x="95" y="199" width="279" height="26" class="high"/>
+<rect x="126" y="203" width="217" height="18" class="hatch"/>
+<line x1="234.5" y1="190" x2="234.5" y2="234" class="ink"/>
+<line x1="95" y1="237" x2="374" y2="237" class="dim"/>
+<line x1="91" y1="241" x2="99" y2="233" class="dim"/>
+<line x1="370" y1="241" x2="378" y2="233" class="dim"/>
+<text x="95" y="255" class="measure">900 occupied</text>
+<text x="580" y="201" class="amberText">HIGH  X21300 Y6075  invert Z−1925</text>
+<text x="580" y="222" class="note">Clear 700; occupied Y 5625…6525</text>
+<text x="580" y="245" class="small">Mouth Z−1815.351 &lt; max &lt; Z−1760 | end &lt; Z−1930</text>
+<rect x="95" y="299" width="186" height="26" class="low"/>
+<rect x="126" y="303" width="124" height="18" class="hatch"/>
+<line x1="188" y1="290" x2="188" y2="334" class="ink"/>
+<line x1="95" y1="337" x2="281" y2="337" class="dim"/>
+<line x1="91" y1="341" x2="99" y2="333" class="dim"/>
+<line x1="277" y1="341" x2="285" y2="333" class="dim"/>
+<text x="95" y="355" class="measure">600 occupied</text>
+<text x="580" y="301" class="blueText">LOW  X21300 Y7475  invert Z−2093</text>
+<text x="580" y="322" class="note">Clear 400; occupied Y 7175…7775</text>
+<text x="580" y="345" class="small">Mouth Z−1961.588 &lt; max &lt; Z−1928 | end &lt; Z−2098</text>
+<rect x="95" y="399" width="465" height="26" class="walk"/>
+<rect x="95" y="403" width="465" height="18" class="hatch"/>
+<line x1="327.5" y1="390" x2="327.5" y2="434" class="ink"/>
+<line x1="95" y1="437" x2="560" y2="437" class="dim"/>
+<line x1="91" y1="441" x2="99" y2="433" class="dim"/>
+<line x1="556" y1="441" x2="564" y2="433" class="dim"/>
+<text x="95" y="455" class="measure">1500 occupied</text>
+<text x="580" y="401" class="label">NORTH  X5000 Y16650  invert UNBOUND</text>
+<text x="580" y="422" class="note">Clear 1500; occupied X 4250…5750</text>
+<text x="580" y="445" class="small">Far end ≤ Z−1000; fault reference Z−650</text>
+<line x1="1007" y1="173" x2="1007" y2="466" class="rule"/>
+<text x="1030" y="161" class="label">Harm inventory · service portal</text>
+<rect x="1052" y="227" width="422.598" height="42" class="wall"/>
+<rect x="1061.099" y="227" width="404.4" height="42" class="hatch"/>
+<line x1="1052" y1="204" x2="1474.598" y2="204" class="dim"/>
+<line x1="1048" y1="208" x2="1056" y2="200" class="dim"/>
+<line x1="1470.598" y1="208" x2="1478.598" y2="200" class="dim"/>
+<text x="1052" y="196" class="measure">1254 raw</text>
+<line x1="1061.099" y1="292" x2="1465.499" y2="292" class="dim"/>
+<line x1="1057.099" y1="296" x2="1065.099" y2="288" class="dim"/>
+<line x1="1461.499" y1="296" x2="1469.499" y2="288" class="dim"/>
+<text x="1061.099" y="310" class="measure">1200 finished</text>
+<text x="1052" y="331" class="small">X12000  raw Y6273…7527; finished Y6300…7500</text>
+<text x="1052" y="353" class="redText">Walking deck Z0 ≠ sill Z?.</text>
+<text x="1052" y="379" class="note">24 authored openings; 6 without authored sill.</text>
+<text x="1052" y="401" class="small">Include lower, indirect and additional connected entries.</text>
+<text x="1052" y="425" class="redText">First harmful entry UNBOUND.</text>
+<text x="1052" y="447" class="small">Equivalent entry stage less allowance &gt; Z−1695.</text>
+<line x1="42" y1="478" x2="1558" y2="478" class="rule"/>
+<text x="45" y="505" class="label">Strict continuation screen</text>
+<text x="45" y="530" class="note">No shared physical or hydraulic body, surcharge domain or intersecting receiving extents.</text>
+<text x="45" y="552" class="note">Pairwise saddle &gt; both route maxima, upstream mouths and external flood + allowance.</text>
+<text x="45" y="574" class="note">Each route independently rated for 4.439 L/s; surveyed continuity and terminal body required.</text>
+<text x="1010" y="505" class="redText">Site availability zero / zero</text>
+<text x="1010" y="530" class="note">All site bounds are requirements, not surveyed facts.</text>
+<text x="1010" y="552" class="note">External dry retreat remains held.</text>
+<text x="1010" y="574" class="small">Cut bed &lt; invert − 10 and &lt; adverse water − 5 mm (north invert held).</text>
+<line x1="42" y1="600" x2="1558" y2="600" class="rule"/>
+<text x="45" y="629" class="head">06   X17400 · free-break clearing from an independent dry spur</text>
+<text x="45" y="654" class="small">H = extraction hatch   P = parked cover   R = isolated rest   • = stance   · grey dashed = cover sweep</text>
+<text x="45" y="675" class="small">Green = operator access/retreat; amber = capture path / clear corridor; grey = inspection path.</text>
+<line x1="72" y1="1119.2" x2="890.4" y2="1119.2" class="grid"/>
+<text x="72" y="1110.52" class="small">Y7000</text>
+<line x1="72" y1="970.4" x2="890.4" y2="970.4" class="grid"/>
+<text x="72" y="961.72" class="small">Y7600</text>
+<line x1="72" y1="796.8" x2="890.4" y2="796.8" class="grid"/>
+<text x="72" y="788.12" class="small">Y8300</text>
+<rect x="171.2" y="951.8" width="148.8" height="99.2" class="low"/>
+<rect x="320" y="951.8" width="148.8" height="99.2" class="low"/>
+<rect x="126.56" y="956.76" width="548.08" height="89.28" class="corridor"/>
+<rect x="320" y="790.6" width="223.2" height="192.2" class="walk"/>
+<rect x="543.2" y="790.6" width="297.6" height="303.8" class="deck"/>
+<rect x="816" y="790.6" width="24.8" height="341" class="boundary"/>
+<rect x="816" y="1106.8" width="24.8" height="24.8" class="support"/>
+<rect x="816" y="790.6" width="24.8" height="12.4" class="support"/>
+<rect x="555.6" y="950.56" width="148.8" height="115.32" class="hatch"/>
+<rect x="560.56" y="955.52" width="138.88" height="105.4" class="faint"/>
+<rect x="560.56" y="955.52" width="6.2" height="105.4" class="boundary"/>
+<rect x="716.8" y="995.2" width="111.6" height="93" class="rest"/>
+<polyline points="244.36,873.06 754,873.06 754,873.06" class="drypath"/>
+<polyline points="320,1001.4 320,1001.4 630,1001.4 630,1001.4 772.6,1001.4 772.6,1041.7 772.6,1041.7" class="gaugepath"/>
+<polyline points="630,1001.4 630,1001.4 320,1001.4 320,1001.4" class="faint"/>
+<circle cx="754" cy="873.06" r="5" fill="#fffdf7" stroke="#343b34" stroke-width="1.5"/>
+<line x1="171.2" y1="1001.4" x2="468.8" y2="1001.4" class="guide"/>
+<text x="622.56" y="998.994" class="fineLabel">H</text>
+<text x="767.02" y="1027.75" class="fineLabel">R</text>
+<text x="560.56" y="955.52" class="fineLabel">P</text>
+<line x1="543.2" y1="1105.56" x2="840.8" y2="1105.56" class="dim"/>
+<line x1="539.2" y1="1109.56" x2="547.2" y2="1101.56" class="dim"/>
+<line x1="836.8" y1="1109.56" x2="844.8" y2="1101.56" class="dim"/>
+<text x="543.2" y="1121.56" class="measure">1200 platform</text>
+<line x1="320" y1="1144" x2="320" y2="734.8" class="boundary"/>
+<text x="324.96" y="734.8" class="label">X17400</text>
+<text x="72" y="1144" class="small">Source upstream &amp; catch geometry only</text>
+<text x="1015" y="712" class="label">LOW FREE BREAK  ·  XZ capture (vertical scale varies)</text>
+<line x1="1015" y1="950.753" x2="1535" y2="950.753" class="grid"/>
+<text x="1017" y="946.753" class="small">Z−1737.9</text>
+<line x1="1015" y1="938.2" x2="1535" y2="938.2" class="grid"/>
+<text x="1017" y="934.2" class="small">Z−1553</text>
+<line x1="1015" y1="844.985" x2="1535" y2="844.985" class="grid"/>
+<text x="1017" y="840.985" class="small">Z−180</text>
+<line x1="1015" y1="832.764" x2="1535" y2="832.764" class="grid"/>
+<text x="1017" y="828.764" class="small">Z0</text>
+<rect x="1163.571" y="832.764" width="151.948" height="5.431" class="deck"/>
+<rect x="1315.519" y="832.764" width="202.597" height="5.431" class="deck"/>
+<rect x="1323.961" y="832.764" width="101.299" height="5.431" class="hatch"/>
+<line x1="1163.571" y1="938.2" x2="1374.61" y2="938.2" class="boundary"/>
+<line x1="1163.571" y1="844.985" x2="1374.61" y2="844.985" class="boundary"/>
+<line x1="1163.571" y1="851.774" x2="1374.61" y2="851.774" class="guide"/>
+<polyline points="1374.61,832.764 1374.61,901.776 1163.571,901.776 1163.571,961.283" class="faint"/>
+<polyline points="1163.571,950.414 1163.571,901.776 1374.61,901.776 1374.61,754.689 1471.688,754.689 1471.688,754.689 1471.688,832.764" class="gaugepath"/>
+<rect x="1138.247" y="888.198" width="50.649" height="13.578" class="gauge"/>
+<rect x="1349.286" y="888.198" width="50.649" height="13.578" class="gauge"/>
+<rect x="1446.364" y="741.11" width="50.649" height="13.578" class="gauge"/>
+<line x1="1163.571" y1="970" x2="1163.571" y2="735" class="faint"/>
+<text x="1138.571" y="988" class="small">X17400</text>
+<text x="1015" y="1012" class="small">Crest Z−1553 / underside Z−180 / transit bottom Z−1016.5</text>
+<text x="1015" y="1031" class="small">Guide capture → raise → translate beneath deck → hatch → lift → rest.</text>
+<text x="1015" y="1050" class="note">Effective vertical transit &gt; 260 mm; bed Z−1901.389…−1737.9.</text>
+<text x="75" y="1185" class="label">LOW FREE BREAK  ·  deck Z0</text>
+<text x="75" y="1208" class="small">Corridor plan X16620 Y7295; 2210 × 360</text>
+<text x="75" y="1229" class="small">Capture centre X16800…18000; clear Y7275…7675</text>
+<text x="75" y="1250" class="note">Hatch 600 × 465; package 300 × 300 × 200 mm max.</text>
+<text x="75" y="1271" class="small">Capture / hatch / rest reserves +45 / +30 / +37.5 mm.</text>
+<text x="75" y="1292" class="small">Transit bottom Z−1523 &lt; z &lt; Z−510 (100 guide trial, strict).</text>
+<text x="75" y="1313" class="note">Nominal reserve +1013; fixed guide intrusion &lt; 1113 mm.</text>
+<text x="75" y="1334" class="redText">Standing flood + allowance &lt; Z0.</text>
+<text x="75" y="1355" class="small">Inspection stroke ≥ 884.9; guide travel ≥ 1850 mm.</text>
+<text x="880" y="1185" class="label">Spur uses existing upper approach at Z0.</text>
+<text x="880" y="1208" class="note">Seat adverse reserve west/east +40 / +90 mm.</text>
+<text x="880" y="1229" class="note">No standing on the break channel; positive guide capture,</text>
+<text x="880" y="1250" class="note">not hand-reach into falling water.</text>
+<text x="880" y="1271" class="redText">Support, anchorage, debris load and guide installation held.</text>
+<line x1="42" y1="1375" x2="1558" y2="1375" class="rule"/>
+<text x="45" y="1405" class="head">07   X21300 · separate terminal pods and retained 900 mm bypass</text>
+<text x="45" y="1427" class="small">Terminal water routes end here in authored geometry. Dashed corridor is a survey requirement only.</text>
+<line x1="76" y1="2025.7" x2="519.3" y2="2025.7" class="grid"/>
+<text x="76" y="2020.695" class="small">Y5500</text>
+<line x1="76" y1="1954.2" x2="519.3" y2="1954.2" class="grid"/>
+<text x="76" y="1949.195" class="small">Y6000</text>
+<line x1="76" y1="1811.2" x2="519.3" y2="1811.2" class="grid"/>
+<text x="76" y="1806.195" class="small">Y7000</text>
+<line x1="76" y1="1668.2" x2="519.3" y2="1668.2" class="grid"/>
+<text x="76" y="1663.195" class="small">Y8000</text>
+<line x1="76" y1="1525.2" x2="519.3" y2="1525.2" class="grid"/>
+<text x="76" y="1520.195" class="small">Y9000</text>
+<line x1="90.3" y1="2025.7" x2="90.3" y2="1468" class="grid"/>
+<text x="90.3" y="1459.42" class="small">X20100</text>
+<line x1="261.9" y1="2025.7" x2="261.9" y2="1468" class="grid"/>
+<text x="261.9" y="1459.42" class="small">X21300</text>
+<line x1="347.7" y1="2025.7" x2="347.7" y2="1468" class="grid"/>
+<text x="347.7" y="1459.42" class="small">X21900</text>
+<line x1="505" y1="2025.7" x2="505" y2="1468" class="grid"/>
+<text x="505" y="1459.42" class="small">X23000</text>
+<polygon points="90.3,1950.625 261.9,2007.825 261.9,1879.125 90.3,1836.225" class="wall"/>
+<polygon points="90.3,1936.325 261.9,1993.525 261.9,1893.425 90.3,1850.525" class="high"/>
+<polygon points="90.3,1950.625 261.9,2007.825 261.9,1993.525 90.3,1936.325" class="wall"/>
+<polygon points="90.3,1850.525 261.9,1893.425 261.9,1879.125 90.3,1836.225" class="wall"/>
+<polygon points="90.3,1786.175 261.9,1786.175 261.9,1700.375 90.3,1700.375" class="wall"/>
+<polygon points="90.3,1771.875 261.9,1771.875 261.9,1714.675 90.3,1714.675" class="low"/>
+<polygon points="90.3,1786.175 261.9,1786.175 261.9,1771.875 90.3,1771.875" class="wall"/>
+<polygon points="90.3,1714.675 261.9,1714.675 261.9,1700.375 90.3,1700.375" class="wall"/>
+<rect x="76" y="1489.45" width="271.7" height="543.4" class="deck"/>
+<rect x="219" y="1489.45" width="128.7" height="543.4" class="walk"/>
+<rect x="76" y="1489.45" width="100.1" height="128.7" class="deck"/>
+<rect x="236.16" y="1896.166" width="181.967" height="87.23" class="corridor"/>
+<rect x="347.7" y="1789.75" width="157.3" height="214.5" class="deck"/>
+<rect x="347.7" y="1789.75" width="7.15" height="214.5" class="boundary"/>
+<rect x="497.85" y="1789.75" width="7.15" height="214.5" class="boundary"/>
+<rect x="347.7" y="1997.1" width="7.15" height="7.15" class="support"/>
+<rect x="347.7" y="1789.75" width="7.15" height="7.15" class="support"/>
+<rect x="497.85" y="1997.1" width="7.15" height="7.15" class="support"/>
+<rect x="497.85" y="1789.75" width="7.15" height="7.15" class="support"/>
+<rect x="354.85" y="1889.85" width="75.075" height="107.25" class="hatch"/>
+<rect x="357.71" y="1892.71" width="69.355" height="101.53" class="faint"/>
+<rect x="357.71" y="1892.71" width="3.575" height="101.53" class="boundary"/>
+<rect x="447.8" y="1889.85" width="53.625" height="107.25" class="rest"/>
+<polyline points="283.35,1839.8 394.175,1839.8 394.175,1839.8" class="drypath"/>
+<polyline points="261.9,1939.781 261.9,1939.781 392.387,1939.781 392.387,1939.781 474.612,1939.781 474.612,1943.475 474.612,1943.475" class="gaugepath"/>
+<polyline points="392.387,1939.781 392.387,1939.781 261.9,1939.781 261.9,1939.781" class="faint"/>
+<circle cx="394.175" cy="1839.8" r="5" fill="#fffdf7" stroke="#343b34" stroke-width="1.5"/>
+<line x1="261.9" y1="1939.781" x2="261.9" y2="1939.781" class="guide"/>
+<text x="388.634" y="1934.895" class="fineLabel">H</text>
+<text x="471.931" y="1927.388" class="fineLabel">R</text>
+<text x="357.71" y="1892.71" class="fineLabel">P</text>
+<line x1="347.7" y1="2010.685" x2="505" y2="2010.685" class="dim"/>
+<line x1="343.7" y1="2014.685" x2="351.7" y2="2006.685" class="dim"/>
+<line x1="501" y1="2014.685" x2="509" y2="2006.685" class="dim"/>
+<text x="347.7" y="2026.685" class="measure">1100 platform</text>
+<rect x="236.16" y="1717.535" width="181.967" height="51.48" class="corridor"/>
+<rect x="347.7" y="1611" width="157.3" height="171.6" class="deck"/>
+<rect x="347.7" y="1611" width="7.15" height="171.6" class="boundary"/>
+<rect x="497.85" y="1611" width="7.15" height="171.6" class="boundary"/>
+<rect x="347.7" y="1775.45" width="7.15" height="7.15" class="support"/>
+<rect x="347.7" y="1611" width="7.15" height="7.15" class="support"/>
+<rect x="497.85" y="1775.45" width="7.15" height="7.15" class="support"/>
+<rect x="497.85" y="1611" width="7.15" height="7.15" class="support"/>
+<rect x="354.85" y="1711.1" width="75.075" height="64.35" class="hatch"/>
+<rect x="357.71" y="1713.96" width="69.355" height="58.63" class="faint"/>
+<rect x="357.71" y="1713.96" width="3.575" height="58.63" class="boundary"/>
+<rect x="447.8" y="1711.1" width="53.625" height="64.35" class="rest"/>
+<polyline points="283.35,1661.05 394.175,1661.05 394.175,1661.05" class="drypath"/>
+<polyline points="261.9,1743.275 261.9,1743.275 392.387,1743.275 392.387,1743.275 474.612,1743.275 474.612,1743.275 474.612,1743.275" class="gaugepath"/>
+<polyline points="392.387,1743.275 392.387,1743.275 261.9,1743.275 261.9,1743.275" class="faint"/>
+<circle cx="394.175" cy="1661.05" r="5" fill="#fffdf7" stroke="#343b34" stroke-width="1.5"/>
+<line x1="261.9" y1="1743.275" x2="261.9" y2="1743.275" class="guide"/>
+<text x="388.634" y="1738.127" class="fineLabel">H</text>
+<text x="471.931" y="1733.622" class="fineLabel">R</text>
+<text x="357.71" y="1713.96" class="fineLabel">P</text>
+<line x1="347.7" y1="1789.035" x2="505" y2="1789.035" class="dim"/>
+<line x1="343.7" y1="1793.035" x2="351.7" y2="1785.035" class="dim"/>
+<line x1="501" y1="1793.035" x2="509" y2="1785.035" class="dim"/>
+<text x="347.7" y="1805.035" class="measure">1100 platform</text>
+<text x="356.995" y="1813.345" class="amberText">HIGH</text>
+<text x="356.995" y="1634.595" class="blueText">LOW</text>
+<line x1="261.9" y1="2040" x2="261.9" y2="1468" class="boundary"/>
+<text x="268.335" y="2018.55" class="fineLabel">LOCAL CUT</text>
+<text x="610" y="1465" class="label">HATCH / COVER / REST · two independent guarded pods</text>
+<text x="610" y="1502" class="label">HIGH TERMINAL  ·  deck Z−1200</text>
+<text x="610" y="1525" class="small">Corridor plan X21120 Y5795.833; 1272.5 × 610</text>
+<text x="610" y="1546" class="small">Capture centre X21300…21300; clear Y5776.667…6425</text>
+<text x="610" y="1567" class="note">Hatch 525 × 750; package 300 × 550 × 200 mm max.</text>
+<text x="610" y="1588" class="small">Capture / hatch / rest reserves +44.2 / +49.2 / +37.5 mm.</text>
+<text x="610" y="1609" class="small">Transit bottom Z−1691.125 &lt; z &lt; Z−1680 (100 guide trial, strict).</text>
+<text x="610" y="1630" class="note">Nominal reserve +11.125; fixed guide intrusion &lt; 111.125 mm.</text>
+<text x="610" y="1651" class="redText">Standing flood + allowance &lt; Z−1200.</text>
+<text x="610" y="1672" class="small">Inspection stroke ≥ 239.4; guide travel ≥ 912.5 mm.</text>
+<text x="610" y="1700" class="label">LOW TERMINAL  ·  deck Z−1200</text>
+<text x="610" y="1723" class="small">Corridor plan X21120 Y7295; 1272.5 × 360</text>
+<text x="610" y="1744" class="small">Capture centre X21300…21300; clear Y7275…7675</text>
+<text x="610" y="1765" class="note">Hatch 525 × 450; package 300 × 300 × 200 mm max.</text>
+<text x="610" y="1786" class="small">Capture / hatch / rest reserves +45 / +50 / +37.5 mm.</text>
+<text x="610" y="1807" class="small">Transit bottom Z−1859.125 &lt; z &lt; Z−1680 (100 guide trial, strict).</text>
+<text x="610" y="1828" class="note">Nominal reserve +179.125; fixed guide intrusion &lt; 279.125 mm.</text>
+<text x="610" y="1849" class="redText">Standing flood + allowance &lt; Z−1200.</text>
+<text x="610" y="1870" class="small">Inspection stroke ≥ 323.4; guide travel ≥ 912.5 mm.</text>
+<text x="610" y="1900" class="label">Dry retreat: pod → retained bypass → staff stair → upper landing.</text>
+<text x="610" y="1924" class="note">Standing reserve +300 mm; liner headroom 395 mm.</text>
+<text x="610" y="1948" class="redText">Prior Z−1350 deck: high bare cut +25 mm before fixed guide.</text>
+<text x="610" y="1972" class="redText">No separate site continuum or pavilion route credited.</text>
+<line x1="42" y1="2045" x2="1558" y2="2045" class="rule"/>
+<text x="55" y="2062" class="label">HIGH TERMINAL  ·  XZ capture (vertical scale varies)</text>
+<line x1="55" y1="2307.26" x2="765" y2="2307.26" class="grid"/>
+<text x="57" y="2303.26" class="small">Z−1921.125</text>
+<line x1="55" y1="2286.691" x2="765" y2="2286.691" class="grid"/>
+<text x="57" y="2282.691" class="small">Z−1721.125</text>
+<line x1="55" y1="2248.523" x2="765" y2="2248.523" class="grid"/>
+<text x="57" y="2244.523" class="small">Z−1350</text>
+<line x1="55" y1="2233.096" x2="765" y2="2233.096" class="grid"/>
+<text x="57" y="2229.096" class="small">Z−1200</text>
+<rect x="355.385" y="2233.096" width="375.481" height="10.284" class="deck"/>
+<rect x="372.452" y="2233.096" width="179.207" height="10.284" class="hatch"/>
+<line x1="150.577" y1="2286.691" x2="462.055" y2="2286.691" class="boundary"/>
+<line x1="150.577" y1="2248.523" x2="462.055" y2="2248.523" class="boundary"/>
+<line x1="150.577" y1="2258.807" x2="462.055" y2="2258.807" class="guide"/>
+<polyline points="462.055,2233.096 462.055,2283.034 150.577,2283.034 150.577,2307.659" class="faint"/>
+<polyline points="150.577,2306.746 150.577,2283.034 462.055,2283.034 462.055,2114.825 658.329,2114.825 658.329,2114.825 658.329,2233.096" class="gaugepath"/>
+<rect x="99.375" y="2262.465" width="102.404" height="20.569" class="gauge"/>
+<rect x="410.853" y="2262.465" width="102.404" height="20.569" class="gauge"/>
+<rect x="607.127" y="2094.256" width="102.404" height="20.569" class="gauge"/>
+<line x1="150.577" y1="2320" x2="150.577" y2="2085" class="faint"/>
+<text x="125.577" y="2338" class="small">X21300</text>
+<text x="55" y="2362" class="small">Crest Z−1721.125 / underside Z−1350 / transit bottom Z−1685.563</text>
+<text x="55" y="2381" class="small">Guide capture → raise → translate beneath deck → hatch → lift → rest.</text>
+<text x="55" y="2400" class="note">Effective vertical transit &gt; 260 mm; bed Z−1925…−1921.125.</text>
+<text x="835" y="2062" class="label">LOW TERMINAL  ·  XZ capture (vertical scale varies)</text>
+<line x1="835" y1="2308.133" x2="1545" y2="2308.133" class="grid"/>
+<text x="837" y="2304.133" class="small">Z−2089.125</text>
+<line x1="835" y1="2288.972" x2="1545" y2="2288.972" class="grid"/>
+<text x="837" y="2284.972" class="small">Z−1889.125</text>
+<line x1="835" y1="2237.324" x2="1545" y2="2237.324" class="grid"/>
+<text x="837" y="2233.324" class="small">Z−1350</text>
+<line x1="835" y1="2222.954" x2="1545" y2="2222.954" class="grid"/>
+<text x="837" y="2218.954" class="small">Z−1200</text>
+<rect x="1135.385" y="2222.954" width="375.481" height="9.58" class="deck"/>
+<rect x="1152.452" y="2222.954" width="179.207" height="9.58" class="hatch"/>
+<line x1="930.577" y1="2288.972" x2="1242.055" y2="2288.972" class="boundary"/>
+<line x1="930.577" y1="2237.324" x2="1242.055" y2="2237.324" class="boundary"/>
+<line x1="930.577" y1="2246.904" x2="1242.055" y2="2246.904" class="guide"/>
+<polyline points="1242.055,2222.954 1242.055,2277.518 930.577,2277.518 930.577,2308.504" class="faint"/>
+<polyline points="930.577,2307.654 930.577,2277.518 1242.055,2277.518 1242.055,2112.782 1438.329,2112.782 1438.329,2112.782 1438.329,2222.954" class="gaugepath"/>
+<rect x="879.375" y="2258.358" width="102.404" height="19.16" class="gauge"/>
+<rect x="1190.853" y="2258.358" width="102.404" height="19.16" class="gauge"/>
+<rect x="1387.127" y="2093.622" width="102.404" height="19.16" class="gauge"/>
+<line x1="930.577" y1="2320" x2="930.577" y2="2085" class="faint"/>
+<text x="905.577" y="2338" class="small">X21300</text>
+<text x="835" y="2362" class="small">Crest Z−1889.125 / underside Z−1350 / transit bottom Z−1769.563</text>
+<text x="835" y="2381" class="small">Guide capture → raise → translate beneath deck → hatch → lift → rest.</text>
+<text x="835" y="2400" class="note">Effective vertical transit &gt; 260 mm; bed Z−2093…−2089.125.</text>
+<line x1="42" y1="2420" x2="1558" y2="2420" class="rule"/>
+<text x="43" y="2444" class="redText">Local geometric comparison only: guide fit, real loaded capture and bearing; full wet and dry site continuity all withheld.</text>
+<text x="43" y="2465" class="small">Source 972f54a58e0d7e56   •   normal c87bc6fdc832   •   low blocked a0a56e4d58c6   •   shared 9c7812f5f2ff   •   failed #1875 preserved at 124a965a</text>
+</svg>

@@ -1,5 +1,7 @@
 # Saved receiving-boundary replays
 
+**Historical evidence.** These three exact saved cases and their original result/receipt bytes are retained, not refreshed by the independent-territories successor. Their old rainwater implementation binding deliberately fails current document identity admission. To replay the historical cases, use the matching pre-successor checkout `0d9940a84ae897f5909cb67131e751c83dec3f4a`; for current source-bound independent receiving and clearing cases, use the [successor reproduction](../../east-independent-territories-successor.md). Do not silently rebind these historical receipts.
+
 These are three `current-engineering-document/1` inputs for the ordinary compiler. They bind one accepted nominal design and the source-owned RWT receiving comparison. They do not reconcile the separate nominal/occupied roof families or adopt the proposed retaining works. No independent drainage engine or replacement house source lives here.
 
 | Input | Change | Expected aggregate result | Wider admission |
