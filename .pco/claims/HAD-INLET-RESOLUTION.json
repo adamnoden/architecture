@@ -1,43 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 105,
-  "state": "released",
-  "leaseId": "74cdce38-b368-40d9-b04d-fa3c23293aa1",
+  "generation": 106,
+  "state": "claimed",
+  "leaseId": "c1f9a3e4-2da8-4926-922d-5d122f8221a4",
   "holder": {
     "kind": "codex",
-    "label": "had-pavilion-recovery-20261225"
+    "label": "had-wet-terminal-20261225"
   },
-  "claimedAt": "2026-12-25T11:06:16.067Z",
-  "heartbeatAt": "2026-12-25T11:29:29.627Z",
-  "expiresAt": "2026-12-25T11:29:29.627Z",
-  "branch": "work/had-pavilion-recovery-20261225",
+  "claimedAt": "2026-12-25T12:14:34.225Z",
+  "heartbeatAt": "2026-12-25T12:14:34.225Z",
+  "expiresAt": "2026-12-25T13:44:34.225Z",
+  "branch": "work/had-wet-terminal-20261225",
   "predecessor": {
-    "leaseId": "cf9114a6-4b07-4626-ad4d-5a7b39ae6c99",
-    "generation": 104,
-    "branch": "work/had-pavilion-20261224",
-    "pr": 1858,
+    "leaseId": "74cdce38-b368-40d9-b04d-fa3c23293aa1",
+    "generation": 105,
+    "branch": "work/had-pavilion-recovery-20261225",
+    "pr": 1872,
     "checkpoint": {
-      "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate success, stale-base preflight only. Current main afe2e713. Durable detached v1/v2/v3 and private width-only engine exemplars passed native21/21,15/15,4/4,3/3. Private shared seam actual direct/CLI full output equality and fail-closed checks3/3, exact candidate patch archived. No adoption/public/site/technical route or publication pass; no remote source push.",
-      "next": "Await root protected integration ordering, rebind actual main and review source-family/receipt provenance before any guarded successor. No source push/merge/closure without root direction."
+      "evidence": "PR #1872 exact 0d2de840: 11-file candidate, focused 15/15, full typecheck pass, exact native generated receipt and reviewed SVG; source hashes read back.",
+      "next": "Await exact-head hosted validation, verify native receipt check, review actual north terminal fan-down and retained wet spool capture/crossing/receiver before any guarded integration.",
+      "blocker": "No physical route, support, site/pressure/receiving or product acceptance. No merge; review protected gates/preflight."
     }
   },
   "recoverySource": {
-    "leaseId": "cf9114a6-4b07-4626-ad4d-5a7b39ae6c99",
-    "generation": 104,
-    "branch": "work/had-pavilion-20261224",
-    "pr": 1858,
+    "leaseId": "74cdce38-b368-40d9-b04d-fa3c23293aa1",
+    "generation": 105,
+    "branch": "work/had-pavilion-recovery-20261225",
+    "pr": 1872,
     "checkpoint": {
-      "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate success, stale-base preflight only. Current main afe2e713. Durable detached v1/v2/v3 and private width-only engine exemplars passed native21/21,15/15,4/4,3/3. Private shared seam actual direct/CLI full output equality and fail-closed checks3/3, exact candidate patch archived. No adoption/public/site/technical route or publication pass; no remote source push.",
-      "next": "Await root protected integration ordering, rebind actual main and review source-family/receipt provenance before any guarded successor. No source push/merge/closure without root direction."
+      "evidence": "PR #1872 exact 0d2de840: 11-file candidate, focused 15/15, full typecheck pass, exact native generated receipt and reviewed SVG; source hashes read back.",
+      "next": "Await exact-head hosted validation, verify native receipt check, review actual north terminal fan-down and retained wet spool capture/crossing/receiver before any guarded integration.",
+      "blocker": "No physical route, support, site/pressure/receiving or product acceptance. No merge; review protected gates/preflight."
     }
-  },
-  "pr": 1872,
-  "checkpoint": {
-    "evidence": "PR #1872 exact 0d2de840: 11-file candidate, focused 15/15, full typecheck pass, exact native generated receipt and reviewed SVG; source hashes read back.",
-    "next": "Await exact-head hosted validation, verify native receipt check, review actual north terminal fan-down and retained wet spool capture/crossing/receiver before any guarded integration.",
-    "blocker": "No physical route, support, site/pressure/receiving or product acceptance. No merge; review protected gates/preflight."
-  },
-  "releasedAt": "2026-12-25T11:29:29.627Z",
-  "releaseReason": "handoff"
+  }
 }
