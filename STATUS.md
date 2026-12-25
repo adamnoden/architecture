@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 12 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 174 · **Cancelled:** 0
+**Structurally ready:** 11 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 175 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -22,7 +22,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 | Node | Work | Owner | Completion would immediately unlock |
 |---|---|---|---|
 | `PCO-CI-SHADOW` | Measure authenticated shadow-only compiler health partition parity | PCO | — |
-| `PCO-CI-VALIDATION-MAINTENANCE` | Check saved engineering bindings and publication patterns before expensive validation | PCO / CCR / PUB | — |
 | `HAD-INLET-RESOLUTION` | Resolve the selected incoming-water route and isolation station | HAD / MAT / IAS | — |
 | `IAS-ROOM-LIGHTING` | Adaptable room lighting and services | IAS / HAD | — |
 | `RWT-FAILURE-REPLAY` | Compare failed outlets and replay pre-site receiving boundaries | RWT / CCR | — |
