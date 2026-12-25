@@ -371,3 +371,17 @@ node --import tsx project/rwt/studies/east-ground-warning-replay.ts flush > /tmp
 node --import tsx scripts/compile-current-design.ts --bundle /tmp/east-warning-flush.json
 node --import tsx --test compiler/reference-house/current-design-east-ground-warning.test.ts
 ```
+
+## East downstream receiving territories, 25 December 2026
+
+Retain the shared receiver rejection. Advance the [two independent east
+receiving territories](east-independent-territories-comparison.md) as an opt-in
+saved-compiler comparison: two separately rated local open liners, a finite
+downstream witness and raised staff retreat/clearing geometry, and strict
+at-mouth, local-end and reconnection-stage bounds. No actual terminal,
+first-harm threshold, physical support/handling qualification or whole-route
+admission is supplied. The earlier numerical comparisons remain on their own
+source revisions; neither the local riser improvement nor #1827's high-floor
+sensitivity is credited as the completed downstream gate.
+
+- [Independent receiving territories — binding, site-envelope and clearing successor](east-independent-territories-successor.md): preserves failed #1875; current source-fed comparison, not adopted site or construction gate.
