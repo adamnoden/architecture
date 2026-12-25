@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "CCR-JOINED-WALL-EDIT",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c8b7c952-d8f8-4fe1-ab2b-4c97d193303c",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T06:43:09.000Z",
-  "heartbeatAt": "2026-12-25T09:17:16.000Z",
-  "expiresAt": "2026-12-25T12:17:16.000Z",
+  "heartbeatAt": "2026-12-25T09:25:54.000Z",
+  "expiresAt": "2026-12-25T09:25:54.000Z",
   "branch": "work/ccr-joined-wall-edit-20261225",
   "note": "CCR/ADE explicitly assigned after #1867. One nominal joined partition edit and evidence only.",
   "predecessor": {
@@ -37,5 +37,7 @@
   "checkpoint": {
     "evidence": "PR #1868 9d07ea7c on 9563cec7. Run 51748971614. 09:17 UTC. Confirmed health job active on unchanged source, all other workflows passed.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release completed after verified merge."
-  }
+  },
+  "releasedAt": "2026-12-25T09:25:54.000Z",
+  "releaseReason": "completed"
 }
