@@ -8,6 +8,15 @@ import { readEngineeringDocumentIdentity, readSteelPrecastDocument } from '../co
 
 export const workingHousePath = 'project/ccr/studies/working-house-comparison.json'
 export const studyBayPath = 'project/ias/studies/removable-study-bay/request.json'
+export const acceptedReplayPaths = [
+  'project/rwt/studies/failure-replay/existing.json',
+  'project/rwt/studies/failure-replay/higher-rims.json',
+  'project/rwt/studies/failure-replay/low-rims.json',
+  'project/had/studies/plant-exchange-operation/existing.document.json',
+  'project/had/studies/plant-exchange-operation/failing.document.json',
+  'project/had/studies/plant-exchange-operation/wider.document.json',
+] as const
+export const acceptedSavedDocumentPaths = [workingHousePath, studyBayPath, ...acceptedReplayPaths] as const
 const accountPath = 'project/ccr/studies/source-coverage.json'
 const repository = new URL('../', import.meta.url)
 const gitBlob = (bytes: Buffer) => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')
@@ -16,10 +25,11 @@ const choices = (document: { schema: unknown, design: unknown, stages: unknown }
   ({ schema: document.schema, design: document.design, stages: document.stages })
 
 /** Explicit review repair ONLY for an implementation-only change to one of the
- * two enumerated saved documents. Never admit a stale document, invent a binding,
+ * eight enumerated saved documents. Never admit a stale document, invent a binding,
  * alter choices or repin an existing result. Their producers must rerun. */
 function reviewImplementationBinding(
   oldBytes: Buffer, expectedOldBlob: string, reviewedPaths: readonly string[], label: string,
+  sameDesignReference?: ReturnType<typeof readSteelPrecastDocument>,
 ) {
   assert.match(expectedOldBlob, /^[a-f0-9]{40}$/)
   assert.equal(gitBlob(oldBytes), expectedOldBlob, `${label} original blob differs from review target`)
@@ -29,7 +39,7 @@ function reviewImplementationBinding(
   assert.deepEqual(Object.keys(old.bindings).sort(), ['authoredDefaults', 'disciplines', 'implementations'])
   assert.ok(reviewedPaths.length && new Set(reviewedPaths).size === reviewedPaths.length, 'Name distinct reviewed implementation paths')
 
-  const current = readSteelPrecastDocument(old.design)
+  const current = sameDesignReference ?? readSteelPrecastDocument(old.design)
   assert.equal(stableJsonStringify(current.design), stableJsonStringify(old.design), 'Authored design is not the current accepted basis')
   assert.equal(stableJsonStringify(old.bindings.disciplines), stableJsonStringify(current.bindings.disciplines), 'Discipline binding drift needs separate source review')
   assert.equal(stableJsonStringify(old.bindings.authoredDefaults), stableJsonStringify(current.bindings.authoredDefaults), 'Authored-default drift needs separate source review')
@@ -45,6 +55,7 @@ function reviewImplementationBinding(
   const identity = readEngineeringDocumentIdentity(candidate)
   assert.equal(identity.digest, sha256SemanticFingerprint(candidate), 'Shared admission does not reproduce the exact candidate identity')
   const documentBytes = encode(candidate)
+  assert.equal(stableJsonStringify(JSON.parse(documentBytes.toString('utf8'))), stableJsonStringify(candidate), 'Serialized candidate differs from admitted document')
   const newBlob = gitBlob(documentBytes)
   return { documentBytes, identity,
     report: { expectedOldBlob, newBlob, identity,
@@ -76,7 +87,76 @@ export function reviewStudyBayBinding(oldBytes: Buffer, expectedOldBlob: string,
   return reviewImplementationBinding(oldBytes, expectedOldBlob, reviewedPaths, 'Study-bay')
 }
 
+type ReplayInput = { path: string, oldBytes: Buffer, expectedOldBlob: string }
+
+/** These six inputs are live accepted examples, not their derived receipts.
+ * Review their entire fixed inventory; reject a missing, unauthorized, duplicate,
+ * wrongly staged or differently authored original before changing any file. */
+export function reviewAcceptedReplayBindings(
+  inputs: readonly ReplayInput[], accountBytes: Buffer, reviewedPaths: readonly string[],
+) {
+  assert.deepEqual(inputs.map(row => row.path).sort(), [...acceptedReplayPaths].sort(), 'Require the complete enumerated six accepted replay documents')
+  const account = JSON.parse(accountBytes.toString('utf8'))
+  const originals = acceptedReplayPaths.map(path => {
+    const row = inputs.find(value => value.path === path)!
+    assert.match(row.expectedOldBlob, /^[a-f0-9]{40}$/)
+    assert.equal(gitBlob(row.oldBytes), row.expectedOldBlob, `${path}: original blob differs from review target`)
+    assert.ok(!Object.hasOwn(account.gitBlobs, path), `${path}: replay unexpectedly belongs to the source account; review the account first`)
+    const old = JSON.parse(row.oldBytes.toString('utf8'))
+    const expectedStages = path.startsWith('project/rwt/') ? ['eastGroundReceiving'] : ['inletSourceEnvelope', 'roofPitch']
+    assert.deepEqual(Object.keys(old.stages).sort(), expectedStages, `${path}: unexpected authored replay stages`)
+    return { ...row, old }
+  })
+  // The same exact authored design admits the same current binding map; no
+  // result or stage is cached. Every original and candidate is independently
+  // admitted by readEngineeringDocumentIdentity in reviewImplementationBinding.
+  const design = stableJsonStringify(originals[0]!.old.design)
+  for (const row of originals) assert.equal(stableJsonStringify(row.old.design), design, `${row.path}: differing authored design needs separate review`)
+  const current = readSteelPrecastDocument(originals[0]!.old.design)
+  return originals.map(row => ({ path: row.path,
+    ...reviewImplementationBinding(row.oldBytes, row.expectedOldBlob, reviewedPaths, row.path, current),
+  }))
+}
+
+function runAcceptedReplays(args: readonly string[]) {
+  const mode = args[0], separator = args.indexOf('--originals')
+  assert.ok(['--review', '--write'].includes(mode!) && separator >= 2,
+    'Usage: review-working-house-binding.ts --accepted-replays (--review|--write) REVIEWED_IMPLEMENTATION_PATH [...] --originals REPLAY_PATH=ORIGINAL_GIT_BLOB [...]')
+  const paths = args.slice(1, separator)
+  const records = args.slice(separator + 1).map(value => {
+    const [path, expectedOldBlob, extra] = value.split('=')
+    assert.ok(path && expectedOldBlob && extra === undefined, 'Expected REPLAY_PATH=ORIGINAL_GIT_BLOB')
+    return { path, expectedOldBlob }
+  })
+  assert.deepEqual(records.map(row => row.path).sort(), [...acceptedReplayPaths].sort(), 'Require the complete enumerated six accepted replay documents')
+  const sourceAccountPath = new URL(accountPath, repository), account = readFileSync(sourceAccountPath)
+  const inputs = records.map(row => ({ ...row, oldBytes: readFileSync(new URL(row.path, repository)) }))
+  const candidates = reviewAcceptedReplayBindings(inputs, account, paths)
+  if (mode === '--write') {
+    for (const row of inputs) assert.deepEqual(readFileSync(new URL(row.path, repository)), row.oldBytes, `${row.path}: document changed since review`)
+    assert.deepEqual(readFileSync(sourceAccountPath), account, 'Source account changed since review')
+    for (const { path, current } of candidates[0]!.report.changed) {
+      assert.equal(gitBlob(readFileSync(new URL(path, repository))), current, `${path}: implementation changed since review`)
+    }
+    try {
+      for (const row of candidates) writeFileSync(new URL(row.path, repository), row.documentBytes)
+      for (const row of candidates) {
+        const written = readFileSync(new URL(row.path, repository))
+        assert.deepEqual(written, row.documentBytes, `${row.path}: written bytes differ from admitted candidate`)
+        assert.deepEqual(readEngineeringDocumentIdentity(JSON.parse(written.toString('utf8'))), row.identity,
+          `${row.path}: written document no longer admits the reviewed identity`)
+      }
+      assert.deepEqual(readFileSync(sourceAccountPath), account, 'Shared source account changed during accepted replay review')
+    } catch (error) {
+      for (const row of inputs) writeFileSync(new URL(row.path, repository), row.oldBytes)
+      throw error
+    }
+  }
+  console.log(JSON.stringify({ mode, documents: candidates.map(row => ({ documentPath: row.path, ...row.report })) }, null, 2))
+}
+
 function run(rawArgs: readonly string[]) {
+  if (rawArgs[0] === '--accepted-replays') return runAcceptedReplays(rawArgs.slice(1))
   const studyBay = rawArgs[0] === '--study-bay'
   const args = studyBay ? rawArgs.slice(1) : rawArgs
   assert.ok(args.length >= 3 && ['--review', '--write'].includes(args[0]!),

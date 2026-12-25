@@ -6,13 +6,13 @@
     "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
   ],
   "files": {
-    "existing.document.json": "f97b87738a79f9dd37cdd16947b3c09749f3529f12b45b3410e76b7e3dc33c66",
+    "existing.document.json": "8406bc03fd8447af89acd66335b43cc9dc3a0622c1b2d498bae45901c4417831",
     "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
     "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
-    "failing.document.json": "c1724c6834ed715b679ccf8d7d77ca134650ab2184f08617bc5f38fb22f37f77",
+    "failing.document.json": "06935e771e522b21d59eca37302b9ac3b7865111e2f107925bfa95ca15c3b1e3",
     "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
     "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
-    "wider.document.json": "477cccbae0b4eb20e2be0bc382955cf311f329dedfcb76d549873d2a9e79c72f",
+    "wider.document.json": "dad2a283942bf5ae46785657ede27fc6c3a89816daf9130b24a19e647f50fee3",
     "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
     "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
   },
@@ -33,5 +33,152 @@
     "baseHead": "81640753f283a129c8608e633ea4d64ca3373184",
     "workingTree": "Ordinary local CLI replay on the uncommitted two-parent join of 81640753f283a129c8608e633ea4d64ca3373184 and 87c700c2e9e35bfc164bcc0586f68d05983307ff. Three review JSON and three SVG outputs remained byte-identical. Fresh protected CI is still required.",
     "sourceAccountSha256": "948e9c4c5b50b07da9aa75f1fafc797596f004eabc85e78463d6944ee71bb977"
+  },
+  "rwtBindingRefreshReplay": {
+    "recordedAt": "2026-12-25T13:22:22.754Z",
+    "baselineHead": "0d9940a84ae897f5909cb67131e751c83dec3f4a",
+    "baselineManifestSha256": "3f590e1821190dd06cc525ee18c8dd1ecb8feda93679ef47dd2c010419f88712",
+    "baselineCurrentFiles": {
+      "existing.document.json": "7cd3ab46eab83728b8ae18920ac12b52a688a575d4b82caed92dfb0d26cf5328",
+      "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+      "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+      "failing.document.json": "efe8f7f839ffadf7aa7a6d079045ba86a53927abaefd31efd83bbeef50584d33",
+      "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+      "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+      "wider.document.json": "24effdb3bd2ca43f01f5d0170d0a1952c51d4f68e89ffdf4cad42db63ffac8de",
+      "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+      "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
+    },
+    "scope": "Reviewed canonical adapter-only binding refresh of three retained Plant documents; no HAD geometry, source, design, authored stages or defaults changed.",
+    "canonicalImplementationBinding": {
+      "path": "compiler/reference-house/current-design/east-ground-warning.ts",
+      "previous": "de7e34f719d47f09fc683810dd97442dfa491d9a",
+      "current": "429819186ddae8dc04280791434ec6576a8f502c"
+    },
+    "commands": [
+      "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/existing.document.json",
+      "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/failing.document.json",
+      "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/wider.document.json"
+    ],
+    "ordinaryCliReplays": 3,
+    "byteIdenticalReviewAndSvgOutputs": 6,
+    "interpretation": "Generated plantExchangeReview (excluding reviewSvg) and raw reviewSvg each match exact main bytes. Plans, roof pitch, cold isolation review and interior checks retain their prior parity between cases. Existing/wider necessary screens only; short deck rejection retained. Final loaded physical operation still withheld.",
+    "cases": [
+      {
+        "name": "existing",
+        "oldDocumentSha256": "7cd3ab46eab83728b8ae18920ac12b52a688a575d4b82caed92dfb0d26cf5328",
+        "currentDocumentSha256": "8406bc03fd8447af89acd66335b43cc9dc3a0622c1b2d498bae45901c4417831",
+        "changedBindings": [
+          "implementations:compiler/reference-house/current-design/east-ground-warning.ts"
+        ],
+        "reviewSha256": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+        "svgSha256": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+        "sourceDigest": "114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7",
+        "resultDigest": "4ea3114374e681647294323a12711491e19f825ed30a0837e8da7a641ff89e74",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1165,
+          1205
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "installedAcceptance": false,
+        "completeOperationDemonstrated": false,
+        "loadCapacityQualified": false,
+        "timing": {
+          "elapsedSeconds": 59.26426312900003,
+          "maxRssKiB": 495308,
+          "returncode": 0,
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/existing.document.json"
+          ]
+        }
+      },
+      {
+        "name": "failing",
+        "oldDocumentSha256": "efe8f7f839ffadf7aa7a6d079045ba86a53927abaefd31efd83bbeef50584d33",
+        "currentDocumentSha256": "06935e771e522b21d59eca37302b9ac3b7865111e2f107925bfa95ca15c3b1e3",
+        "changedBindings": [
+          "implementations:compiler/reference-house/current-design/east-ground-warning.ts"
+        ],
+        "reviewSha256": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+        "svgSha256": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+        "sourceDigest": "ece7cdebd5147b01db97ed68f4b0132654fa23b35cca78d499c037eba6412e83",
+        "resultDigest": "7926f73e863b008feda9e512fc09ba642ecf3c0cee7754d9930804c540416ee5",
+        "geometryState": [
+          "REJECT",
+          "REJECT"
+        ],
+        "eastAfterSettingMm": [
+          -435,
+          -395
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "installedAcceptance": false,
+        "completeOperationDemonstrated": false,
+        "loadCapacityQualified": false,
+        "timing": {
+          "elapsedSeconds": 69.22172608899928,
+          "maxRssKiB": 500324,
+          "returncode": 0,
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/failing.document.json"
+          ]
+        }
+      },
+      {
+        "name": "wider",
+        "oldDocumentSha256": "24effdb3bd2ca43f01f5d0170d0a1952c51d4f68e89ffdf4cad42db63ffac8de",
+        "currentDocumentSha256": "dad2a283942bf5ae46785657ede27fc6c3a89816daf9130b24a19e647f50fee3",
+        "changedBindings": [
+          "implementations:compiler/reference-house/current-design/east-ground-warning.ts"
+        ],
+        "reviewSha256": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+        "svgSha256": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef",
+        "sourceDigest": "74909aed7aabdb351da8fc2ac3f082f7d7f84f7dc41fd9b0548ab5930b08afad",
+        "resultDigest": "d0ca54343ea4cd1e99c6bca0da26ea18f41418efcdf80951c8667c3e6078bc73",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1365,
+          1405
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "installedAcceptance": false,
+        "completeOperationDemonstrated": false,
+        "loadCapacityQualified": false,
+        "timing": {
+          "elapsedSeconds": 55.59444968800017,
+          "maxRssKiB": 492020,
+          "returncode": 0,
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/wider.document.json"
+          ]
+        }
+      }
+    ],
+    "physicalOperationDemonstrated": false,
+    "loadCapacityQualified": false,
+    "installedAcceptance": false,
+    "sourceAccountSha256": "1fb82e8d42772e5147dcd58f2ed6c210ac5f3da8be1ecd02f321e066aa54e846"
   }
 }

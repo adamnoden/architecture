@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 import { readEngineeringDocumentIdentity, readSteelPrecastDocument } from '../../../compiler/reference-house/current-design/engineering-document.ts'
-import { reviewStudyBayBinding, reviewWorkingHouseBinding, studyBayPath, workingHousePath } from '../../../scripts/review-working-house-binding.ts'
+import { acceptedReplayPaths, acceptedSavedDocumentPaths, reviewAcceptedReplayBindings, reviewStudyBayBinding, reviewWorkingHouseBinding, studyBayPath, workingHousePath } from '../../../scripts/review-working-house-binding.ts'
 const root = new URL('../../../', import.meta.url)
 const read = path => JSON.parse(readFileSync(new URL(path, root), 'utf8'))
 const path = 'compiler/reference-house/current-design/east-ground-warning.ts'
@@ -81,4 +83,47 @@ test('the explicitly checked Study-bay request admits only its reviewed implemen
   delete absentTrial.stages.studyRoomKit.wallBayTrial
   const absentBytes = encode(absentTrial)
   assert.throws(() => reviewStudyBayBinding(absentBytes, blob(absentBytes), [path]), /Expected the saved Study-bay trial/)
+})
+
+test('tracked engineering-document inventory has eight enumerated accepted documents and only the pinned stair archive exception', () => {
+  const archive = 'compiler/reference-house/fixtures/stair-route-2d61c828.json'
+  const files = execFileSync('git', ['ls-files', '-z', '--', '*.json'], { cwd: fileURLToPath(root), encoding: 'utf8' }).split('\0').filter(Boolean)
+  const found = files.filter(file => {
+    const bytes = readFileSync(new URL(file, root), 'utf8')
+    return bytes.includes('"current-engineering-document/1"') && JSON.parse(bytes)?.schema === 'current-engineering-document/1'
+  })
+  assert.deepEqual(found.sort(), [...acceptedSavedDocumentPaths, archive].sort())
+  // The stair-route regression separately checks its stale admission and
+  // exact reviewed historical replay. Its archived original never changes.
+  assert.equal(createHash('sha256').update(readFileSync(new URL(archive, root))).digest('hex'), '0b07cffd33f3f81d143b62c4b2eb24eb25c285c83ac87a1b36a62d9d2be50173')
+})
+
+test('all eight enumerated accepted saved documents remain current; incomplete, altered or wrongly accounted replay inventories fail closed', () => {
+  assert.equal(acceptedSavedDocumentPaths.length, 8)
+  assert.equal(new Set(acceptedSavedDocumentPaths).size, 8)
+  const sourceBindingsDigest = readEngineeringDocumentIdentity(saved).sourceBindingsDigest
+  const originals = acceptedReplayPaths.map(documentPath => {
+    const current = read(documentPath)
+    assert.deepEqual(current.bindings, fresh.bindings, documentPath)
+    assert.equal(Object.hasOwn(account.gitBlobs, documentPath), false)
+    assert.equal(readEngineeringDocumentIdentity(current).sourceBindingsDigest, sourceBindingsDigest)
+    const old = structuredClone(current)
+    old.bindings.implementations[path] = '0'.repeat(40)
+    const bytes = encode(old)
+    return { path: documentPath, oldBytes: bytes, expectedOldBlob: blob(bytes) }
+  })
+  const accountBytes = encode(account)
+  assert.throws(() => reviewAcceptedReplayBindings(originals.slice(1), accountBytes, [path]), /complete enumerated six/)
+  assert.throws(() => reviewAcceptedReplayBindings([...originals.slice(1), originals[1]], accountBytes, [path]), /complete enumerated six/)
+  assert.throws(() => readEngineeringDocumentIdentity(JSON.parse(originals[0].oldBytes)), /Stale engineering/)
+  assert.throws(() => readEngineeringDocumentIdentity(JSON.parse(originals[3].oldBytes)), /Stale engineering/)
+  const altered = JSON.parse(originals[0].oldBytes)
+  altered.stages.eastGroundReceiving.farEndWaterLevelMm -= 1
+  assert.throws(() => reviewAcceptedReplayBindings([{ ...originals[0], oldBytes: encode(altered) }, ...originals.slice(1)], accountBytes, [path]), /original blob/)
+  const wronglyStaged = JSON.parse(originals[3].oldBytes)
+  delete wronglyStaged.stages.roofPitch
+  const wrongBytes = encode(wronglyStaged)
+  assert.throws(() => reviewAcceptedReplayBindings([...originals.slice(0, 3), { ...originals[3], oldBytes: wrongBytes, expectedOldBlob: blob(wrongBytes) }, ...originals.slice(4)], accountBytes, [path]), /unexpected authored replay stages/)
+  const wrongAccount = encode({ ...account, gitBlobs: { ...account.gitBlobs, [originals[0].path]: originals[0].expectedOldBlob } })
+  assert.throws(() => reviewAcceptedReplayBindings(originals, wrongAccount, [path]), /unexpectedly belongs to the source account/)
 })
