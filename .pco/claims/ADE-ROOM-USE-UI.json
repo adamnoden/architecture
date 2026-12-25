@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
   "generation": 8,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "e615697b-5b53-4c01-819b-7439992e5035",
   "holder": {
     "kind": "chatgpt",
     "label": "giga-zerg-ade-continuation-20261225"
   },
   "claimedAt": "2026-12-25T11:49:33.781Z",
-  "heartbeatAt": "2026-12-25T12:14:44.920Z",
-  "expiresAt": "2026-12-25T12:59:44.920Z",
+  "heartbeatAt": "2026-12-25T12:15:30.014Z",
+  "expiresAt": "2026-12-25T12:15:30.014Z",
   "checkpoint": {
     "evidence": "Exact #1873 0f26d2d7 unchanged, protected run 51778504970 four jobs passed/full health running. #1876 stacked draft exact 47879e7b tree 38972a246e: actual old/fixed export and chooser Chrome proof, original Bath four pins, existing worker/lifecycle/draft replays and full tsc PASS. Proposed separate persistent comparison ed53d4fc tree 2564ae88, canonical registration handoff issue #1878, no compiler/registry changes: native 4/4, two actual Chrome passes, six independent cold-native exact phases, full tsc PASS; archive 19a3b062c88b4669f7d27c36c105cfcf9a8c428aee5cb169384d045b6ebb010f. Wick #1871 merged, live main 0d9940a8; disjoint twelve added CI-shadow files.",
     "next": "Keep #1873 exact tested head while CI pending; after full health complete reconcile live main, fresh normal dispatcher claim/lease declaration and exact resulting checks before ordinary integration. Do not merge #1876 into tested #1873. Register proposed ADE/CCR successor through normal registry-only review (#1878) before integration and acquire its ordinary fresh lease.",
@@ -40,5 +40,7 @@
       "blocker": "Four normal CI jobs still running (full health and three structural/native saved-editor jobs). Do not merge until exact required checks pass."
     }
   },
-  "pr": 1876
+  "pr": 1876,
+  "releasedAt": "2026-12-25T12:15:30.014Z",
+  "releaseReason": "handoff"
 }
