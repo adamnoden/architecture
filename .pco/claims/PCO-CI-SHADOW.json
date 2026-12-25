@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T12:05:38.000Z",
-  "expiresAt": "2026-12-25T15:05:38.000Z",
+  "heartbeatAt": "2026-12-25T12:17:09.000Z",
+  "expiresAt": "2026-12-25T15:17:09.000Z",
   "checkpoint": {
-    "evidence": "PR #1871 merged 0d9940a84ae897f5909cb67131e751c83dec3f4a, seven checks passed 51775009627 and live preflight at 12:05:17 UTC. Exact tree confirmed. Public repo with standard ubuntu-latest only.",
-    "next": "Single manual V1 comparison on adopted exact main. Read back run before any further action. No protected gate promotion."
+    "evidence": "Merged #1871 0d9940a8. Single manual 51782333863 attempt 1, core passed 12:15:59 UTC, seven others executing at 12:17 UTC.",
+    "next": "Observe existing run only. Capture actual job and parity outcome, keep gates unchanged and hand off."
   },
   "branch": "work/pco-ci-shadow-20261225",
   "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
