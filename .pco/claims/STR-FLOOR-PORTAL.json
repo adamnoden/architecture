@@ -9,8 +9,8 @@
     "label": "court-east-joined-zerg-20261225"
   },
   "claimedAt": "2026-12-25T11:33:54.477Z",
-  "heartbeatAt": "2026-12-25T11:33:54.477Z",
-  "expiresAt": "2026-12-25T12:18:54.477Z",
+  "heartbeatAt": "2026-12-25T12:06:49.490Z",
+  "expiresAt": "2026-12-25T12:51:49.490Z",
   "branch": "work/str-court-east-joined-20261225",
   "note": "Continue exact c56c7671 joined T-base; finite transfer and positive lower receiver, source replay; no CI or main merge",
   "predecessor": {
@@ -30,5 +30,10 @@
       "evidence": "Remote c56c7671ae0a81c1b06afd74fb1409169a709bc9 tree cfe5e947c09c5fd2da5ffefbbcc13deceadb5df4 exact local tree; native 4, adverse 4, drawing1, source audit, projections, repository integrity pass; branch-only candidate",
       "next": "Finish existing regression observation; handoff court-east joined T-wall base, actual mechanical transfer and positive grid resistance; do not merge or close STR"
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote 5dbc5b53475d2c706c98c577c5edb921352dfda3 tree d592d0d7246dc5e483871cc0f9567a2daa0f82c8 exact local tree; #1103 comment 8065535552; native 8 and combined 17 pass; source/graph/projections pass; no CI",
+    "next": "Start from fresh main 0d9940a8 and exact branch, reconcile Wick; actual cage/shaft signed continuity, co-jig or changed cage, partial bearing, simultaneous signed actions and lower dry stock remain held; no premature STR closure",
+    "blocker": "Independent rod/duct vs starter setting 1.267mm deficit; north chord clash 2.267mm; current cage and capacity unqualified"
   }
 }
