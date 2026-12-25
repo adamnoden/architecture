@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T10:41:06.000Z",
-  "expiresAt": "2026-12-25T13:41:06.000Z",
+  "heartbeatAt": "2026-12-25T10:53:12.000Z",
+  "expiresAt": "2026-12-25T13:53:12.000Z",
   "checkpoint": {
-    "evidence": "Main cf14d2dd verified clean. Generation 1 released handoff. Manual assignment confirmed.",
-    "next": "Await chunk 1 of 5 in this Work chat, verify pinned source before reconstruction."
+    "evidence": "Transfer chunks 1 to 3 of 5 verified locally against eight exact blob IDs on cf14d2dd. No publication or execution.",
+    "next": "Receive chunks 4 and 5 under the same assignment. Verify all pins before testing."
   },
   "branch": "work/pco-ci-shadow-20261225",
   "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
