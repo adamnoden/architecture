@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T11:03:18.000Z",
-  "expiresAt": "2026-12-25T14:03:18.000Z",
+  "heartbeatAt": "2026-12-25T11:05:26.000Z",
+  "expiresAt": "2026-12-25T14:05:26.000Z",
   "checkpoint": {
-    "evidence": "Local candidate fe0c1b6087e689481dfe511fce7c7cdd00b6cfb6 on cf14d2dd, all 12 pins exact. Node 24.24 native 9/9 and controls 190/190, tsc and project validation pass. No hosted result.",
-    "next": "Review exact candidate and confirm four RH shards plus core and STR before publication. Keep protected oracle intact."
+    "evidence": "PR #1871 exact fe0c1b6087e689481dfe511fce7c7cdd00b6cfb6 independently reviewed, 12 pinned additions only. Native 9/9, control 190/190, TypeScript and workflow validation passed. Protected run 51775009627 started.",
+    "next": "Check all exact jobs, reviews, main and lease before publication preflight. Manual shadow parity still pending."
   },
   "branch": "work/pco-ci-shadow-20261225",
   "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
@@ -36,5 +36,6 @@
       "evidence": "PR #1870 738044c5 on d1202b02. Run 51763238857. 10:28 UTC four green jobs and full health running. Verified current base and branch.",
       "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff after verified registration."
     }
-  }
+  },
+  "pr": 1871
 }
