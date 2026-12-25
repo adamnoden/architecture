@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T06:43:09.000Z",
-  "heartbeatAt": "2026-12-25T08:28:30.000Z",
-  "expiresAt": "2026-12-25T11:28:30.000Z",
+  "heartbeatAt": "2026-12-25T08:40:39.000Z",
+  "expiresAt": "2026-12-25T11:40:39.000Z",
   "branch": "work/ccr-joined-wall-edit-20261225",
   "note": "CCR/ADE explicitly assigned after #1867. One nominal joined partition edit and evidence only.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1868,
   "checkpoint": {
-    "evidence": "PR #1868 9d07ea7c on 9563cec7. Run 51748971614. Full health active at 08:28 UTC on unchanged head and base. All other workflows green.",
+    "evidence": "PR #1868 9d07ea7c on 9563cec7. Run 51748971614. 08:40 UTC, supervised health still running. Current main and lease read back. Four primary and three additional workflows green.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release completed after verified merge."
   }
 }
