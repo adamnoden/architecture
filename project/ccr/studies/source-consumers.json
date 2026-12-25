@@ -96,6 +96,15 @@
       "boundary": "Source-bound nominal and occupied room comparisons plus low ordinary appliance renewal and independent low crossing. Candidate geometry only; no public admission, fitted renewal, material, photometric or electrical qualification."
     },
     {
+      "id": "ias-room-lighting-low-station-candidate",
+      "state": "current-conditional-consumer",
+      "decision": "project/ias/room-lighting-low-station-candidate.md",
+      "entries": [
+        "project/ias/studies/room-lighting-low-station.ts"
+      ],
+      "boundary": "Exact predecessor room comparisons, documented external socket/cable dimensions, independently resolved occupied hall access and assumed direct task photometry. Hall escape conflicts and hypothetical relocation/landing sensitivity are not adopted; fitted ports, independent supports, electrical safety, materials, optics and physical acceptance remain held."
+    },
+    {
       "id": "ias-removable-study-bay",
       "state": "bounded-study-or-rendering",
       "decision": "project/ias/removable-study-bay-result.md",
