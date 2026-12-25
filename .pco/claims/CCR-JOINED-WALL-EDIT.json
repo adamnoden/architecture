@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T06:43:09.000Z",
-  "heartbeatAt": "2026-12-25T06:43:09.000Z",
-  "expiresAt": "2026-12-25T09:43:09.000Z",
+  "heartbeatAt": "2026-12-25T06:53:01.000Z",
+  "expiresAt": "2026-12-25T09:53:01.000Z",
   "branch": "work/ccr-joined-wall-edit-20261225",
   "note": "CCR/ADE explicitly assigned after #1867. One nominal joined partition edit and evidence only.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "evidence": "PR #1867 d9fe4e99 on 339c0231. Run 51731196764. Full health running at 06:32 UTC. All four other primary jobs passed. No base movement.",
       "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff while planned."
     }
+  },
+  "pr": 1868,
+  "checkpoint": {
+    "evidence": "PR #1868 082cd491 on 9563cec7. Run 51742810624. TypeScript, 80 scoped tests plus hung access, 190 control tests and native producer checks passed. Independent review passed.",
+    "next": "Supervise validation, verify fresh preflight and merge only if green. Release completed after verified merge."
   }
 }
