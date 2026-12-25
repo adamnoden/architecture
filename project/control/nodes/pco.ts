@@ -2,6 +2,13 @@ import { defineNodes } from '../types.js'
 
 export const pcoNodes = defineNodes([
   {
+    id: 'PCO-PLANT-PAVILION-EDIT', owners: ['PCO'],
+    title: 'Register one shared Plant opening and pavilion edit comparison',
+    dependencies: [], lifecycle: 'complete',
+    agentDispatch: { mode: 'manual', reason: 'Exceptional owner-directed registration only. No implementation, service selection or physical acceptance.' },
+    closeoutEvidence: ['project/pco/plant-pavilion-edit-registration.md']
+  },
+  {
     id: 'PCO-ROOM-USE', owners: ['PCO'],
     title: 'Register the five owner-directed room-use editing lanes',
     dependencies: [], lifecycle: 'complete',
