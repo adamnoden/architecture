@@ -1,46 +1,42 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
-  "generation": 7,
-  "state": "released",
-  "leaseId": "c0c9c716-52d1-4015-82e7-6fa54e27755f",
+  "generation": 8,
+  "state": "claimed",
+  "leaseId": "e615697b-5b53-4c01-819b-7439992e5035",
   "holder": {
     "kind": "chatgpt",
-    "label": "giga-zerg-ade-20261225"
+    "label": "giga-zerg-ade-continuation-20261225"
   },
-  "claimedAt": "2026-12-25T11:11:27.329Z",
-  "heartbeatAt": "2026-12-25T11:43:43.321Z",
-  "expiresAt": "2026-12-25T11:43:43.321Z",
-  "branch": "work/ade-engine-harness-20261225",
-  "note": "Owner-directed private live room-use browser harness and read-only joined-wall contract; no public admission, gates or compiler edits",
+  "claimedAt": "2026-12-25T11:49:33.781Z",
+  "heartbeatAt": "2026-12-25T11:49:33.781Z",
+  "expiresAt": "2026-12-25T12:34:33.781Z",
+  "checkpoint": {
+    "evidence": "Released generation 7 exact #1873 head 0f26d2d7; ready review protected run 51778504970 in flight. Actual old error reproduced in Chrome.",
+    "next": "Isolate ticket guard; independent old/fixed browser reproduction, preserve actual #1873 and coordinate Wick; report separate proposed persistence successor to CCR/ADE authority."
+  },
+  "branch": "work/ade-stale-error-20261225",
+  "note": "Owner-directed isolated private room-use stale-worker display fix only; original #1873 exact head unchanged pending protected CI; proposed joined-wall successor investigated outside canonical source, no gate/engine changes",
   "predecessor": {
-    "leaseId": "447b67cf-5c85-4de5-b725-d380b89518f5",
-    "generation": 6,
-    "branch": "work/study-file-read-20261223",
-    "pr": 1852,
+    "leaseId": "c0c9c716-52d1-4015-82e7-6fa54e27755f",
+    "generation": 7,
+    "branch": "work/ade-engine-harness-20261225",
+    "pr": 1873,
     "checkpoint": {
-      "evidence": "PR #1852 e2dfe967 pre/post read guards; independent static/native review, 15 tests, both builds, four Bath pins, typecheck passed. Run 51406876466 four primary checks green.",
-      "next": "Check health, hosted preflight, review and local merge-check before private merge, then verify and release.",
-      "blocker": "CI pending. Chrome for Testing unavailable; no browser acceptance or public admission."
+      "evidence": "Ready PR #1873 exact head 0f26d2d753a75d87efc4061dcc23e3fad5635d13. Full integrated actual Chrome/cold-native byte parity, history/rollback, worker reply/refusal, independent desktop/mobile, four Bath pins, typecheck, 25 targeted native tests and normal publication/homepage checks PASS. Scope private only; no gates, protected tests, release or engine source changes. Canonical exact-head preflight PASS at 11:41Z. Review run 51778504970.",
+      "next": "Observe exact-head ordinary CI, reconcile any moved main, recover via canonical dispatcher and update lease declaration if handoff; recheck merge preflight with validated head and current generation before normal merge. Preserve private scope and all holds.",
+      "blocker": "Four normal CI jobs still running (full health and three structural/native saved-editor jobs). Do not merge until exact required checks pass."
     }
   },
   "recoverySource": {
-    "leaseId": "447b67cf-5c85-4de5-b725-d380b89518f5",
-    "generation": 6,
-    "branch": "work/study-file-read-20261223",
-    "pr": 1852,
+    "leaseId": "c0c9c716-52d1-4015-82e7-6fa54e27755f",
+    "generation": 7,
+    "branch": "work/ade-engine-harness-20261225",
+    "pr": 1873,
     "checkpoint": {
-      "evidence": "PR #1852 e2dfe967 pre/post read guards; independent static/native review, 15 tests, both builds, four Bath pins, typecheck passed. Run 51406876466 four primary checks green.",
-      "next": "Check health, hosted preflight, review and local merge-check before private merge, then verify and release.",
-      "blocker": "CI pending. Chrome for Testing unavailable; no browser acceptance or public admission."
+      "evidence": "Ready PR #1873 exact head 0f26d2d753a75d87efc4061dcc23e3fad5635d13. Full integrated actual Chrome/cold-native byte parity, history/rollback, worker reply/refusal, independent desktop/mobile, four Bath pins, typecheck, 25 targeted native tests and normal publication/homepage checks PASS. Scope private only; no gates, protected tests, release or engine source changes. Canonical exact-head preflight PASS at 11:41Z. Review run 51778504970.",
+      "next": "Observe exact-head ordinary CI, reconcile any moved main, recover via canonical dispatcher and update lease declaration if handoff; recheck merge preflight with validated head and current generation before normal merge. Preserve private scope and all holds.",
+      "blocker": "Four normal CI jobs still running (full health and three structural/native saved-editor jobs). Do not merge until exact required checks pass."
     }
-  },
-  "checkpoint": {
-    "evidence": "Ready PR #1873 exact head 0f26d2d753a75d87efc4061dcc23e3fad5635d13. Full integrated actual Chrome/cold-native byte parity, history/rollback, worker reply/refusal, independent desktop/mobile, four Bath pins, typecheck, 25 targeted native tests and normal publication/homepage checks PASS. Scope private only; no gates, protected tests, release or engine source changes. Canonical exact-head preflight PASS at 11:41Z. Review run 51778504970.",
-    "next": "Observe exact-head ordinary CI, reconcile any moved main, recover via canonical dispatcher and update lease declaration if handoff; recheck merge preflight with validated head and current generation before normal merge. Preserve private scope and all holds.",
-    "blocker": "Four normal CI jobs still running (full health and three structural/native saved-editor jobs). Do not merge until exact required checks pass."
-  },
-  "pr": 1873,
-  "releasedAt": "2026-12-25T11:43:43.321Z",
-  "releaseReason": "handoff"
+  }
 }
