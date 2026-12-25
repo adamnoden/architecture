@@ -1,40 +1,41 @@
 {
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
-  "generation": 16,
-  "state": "released",
-  "leaseId": "e9b2f563-19ed-490d-bc65-26bfb5c0ebdf",
+  "generation": 17,
+  "state": "claimed",
+  "leaseId": "09c97555-cd08-483f-bb12-7af49833d46c",
   "holder": {
     "kind": "chatgpt",
-    "label": "rwt-east-independent-territory-20261225"
+    "label": "rwt-independent-territory-successor-20261225"
   },
-  "claimedAt": "2026-12-25T11:09:29.082Z",
-  "heartbeatAt": "2026-12-25T11:40:42.832Z",
-  "expiresAt": "2026-12-25T11:40:42.832Z",
-  "branch": "work/rwt-east-independent-territory-20261225",
+  "claimedAt": "2026-12-25T12:17:55.480Z",
+  "heartbeatAt": "2026-12-25T12:17:55.480Z",
+  "expiresAt": "2026-12-25T13:17:55.480Z",
+  "checkpoint": {
+    "evidence": "Preserved #1875 head 124a965a failed CI; fresh main 0d9940a8",
+    "next": "Coordinate CCR/Wick canonical binding refresh, downstream site/clearing controls, exact protected validation"
+  },
+  "branch": "work/rwt-east-territory-binding-20261225-2",
   "predecessor": {
-    "leaseId": "c832020f-868f-4d79-b30b-1c8b1a7cd0e7",
-    "generation": 15,
-    "branch": "work/rwt-east-territory-20261220",
-    "pr": 1827
-  },
-  "recoverySource": {
-    "leaseId": "7963ff05-4fa4-4f45-b0f2-1c3c68ed536b",
-    "generation": 14,
-    "branch": "work/wick-rwt-native-fault-regression-20261216",
-    "pr": 1824,
+    "leaseId": "e9b2f563-19ed-490d-bc65-26bfb5c0ebdf",
+    "generation": 16,
+    "branch": "work/rwt-east-independent-territory-20261225",
+    "pr": 1875,
     "checkpoint": {
-      "evidence": "Exact PR head 2f76f1939966: focused downstream/warning 3/3; four protected jobs passing at 20:40 UTC.",
-      "next": "Wait for full repository health, then fresh canonical merge-check and protected expected-head squash.",
-      "blocker": "Physical RWT validation remains independently open."
+      "evidence": "Draft PR #1875 exact head 124a965aa3fd2ac8c84da005cfe52da7b4d424fc tree e19cf0219e40e92f6f5e7f3f7e8381a9a846788d; 246/246 native, 7/7 final direct, earlier full saved mutation suite 1/1, final native-tail saved replay and targeted strict TS pass; 3 deterministic actual plate replays pass; live merge preflight passed 11:39 UTC (not CI).",
+      "next": "Reacquire ordinary lease and check exact-head protected workflows before integration. Keep both receiving/flood domains separate; collect survey stages, first harmful opening, dry onward route and qualify X17400/X21300 clearing.",
+      "blocker": "Exact-head hosted CI pending; full local tsc SIGKILL. Site topology, real outfalls, physical support/rating/visibility and dry escape/clearing remain withheld; do not complete gate."
     }
   },
-  "checkpoint": {
-    "evidence": "Draft PR #1875 exact head 124a965aa3fd2ac8c84da005cfe52da7b4d424fc tree e19cf0219e40e92f6f5e7f3f7e8381a9a846788d; 246/246 native, 7/7 final direct, earlier full saved mutation suite 1/1, final native-tail saved replay and targeted strict TS pass; 3 deterministic actual plate replays pass; live merge preflight passed 11:39 UTC (not CI).",
-    "next": "Reacquire ordinary lease and check exact-head protected workflows before integration. Keep both receiving/flood domains separate; collect survey stages, first harmful opening, dry onward route and qualify X17400/X21300 clearing.",
-    "blocker": "Exact-head hosted CI pending; full local tsc SIGKILL. Site topology, real outfalls, physical support/rating/visibility and dry escape/clearing remain withheld; do not complete gate."
-  },
-  "pr": 1875,
-  "releasedAt": "2026-12-25T11:40:42.832Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "e9b2f563-19ed-490d-bc65-26bfb5c0ebdf",
+    "generation": 16,
+    "branch": "work/rwt-east-independent-territory-20261225",
+    "pr": 1875,
+    "checkpoint": {
+      "evidence": "Draft PR #1875 exact head 124a965aa3fd2ac8c84da005cfe52da7b4d424fc tree e19cf0219e40e92f6f5e7f3f7e8381a9a846788d; 246/246 native, 7/7 final direct, earlier full saved mutation suite 1/1, final native-tail saved replay and targeted strict TS pass; 3 deterministic actual plate replays pass; live merge preflight passed 11:39 UTC (not CI).",
+      "next": "Reacquire ordinary lease and check exact-head protected workflows before integration. Keep both receiving/flood domains separate; collect survey stages, first harmful opening, dry onward route and qualify X17400/X21300 clearing.",
+      "blocker": "Exact-head hosted CI pending; full local tsc SIGKILL. Site topology, real outfalls, physical support/rating/visibility and dry escape/clearing remain withheld; do not complete gate."
+    }
+  }
 }
