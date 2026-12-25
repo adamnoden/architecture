@@ -23,6 +23,13 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-wait-result.md']
   },
   {
+    id: 'PCO-CI-SHADOW', owners: ['PCO'],
+    title: 'Measure authenticated shadow-only compiler health partition parity',
+    dependencies: ['PCO-CI-WAIT'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit PCO assignment after registry-only admission and a fresh normal lease. Compare exact-input shadow evidence against the unchanged ordinary health oracle; no required check, runner policy or gate change.' },
+    closeoutEvidence: ['project/pco/ci-shadow-result.md']
+  },
+  {
     id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
     title: 'Register the two bounded ordinary release-surface packets',
     dependencies: [], lifecycle: 'complete',
