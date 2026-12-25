@@ -17,7 +17,7 @@ test('workflow guard rejects duplicate keys and missing execution while permitti
 const pullRequestWorkflow=()=>validateWorkflowSource(readFileSync(new URL('../.github/workflows/validate-pr.yml',import.meta.url),'utf8'))
 test('parallel validation and publication gates fail closed for failed, cancelled, skipped or missing prerequisites',()=>{
  const workflow=pullRequestWorkflow()
- for(const [jobId,expected] of [['validate',['health','native','ground','finite']],['publication-preflight',['validate','publication']]]){
+ for(const [jobId,expected] of [['validate',['source-preflight','health','native','ground','finite']],['publication-preflight',['source-preflight','validate','publication']]]){
   const job=workflow.jobs[jobId]
   assert.equal(job.if,'always()')
   assert.deepEqual(job.needs,expected)
@@ -34,7 +34,7 @@ test('parallel validation and publication gates fail closed for failed, cancelle
   assert.equal(Object.keys(env).length,expected.length)
   const run=changes=>spawnSync('bash',['-e','-c',guard.run],{env:{...process.env,...env,...changes},encoding:'utf8'})
   assert.equal(run({}).status,0)
-  for(const key of Object.keys(env))for(const result of ['failure','cancelled','skipped',''])assert.notEqual(run({[key]:result}).status,0,`${jobId} accepted ${key}=${result}`)
+  for(const key of Object.keys(env))for(const result of ['failure','cancelled','skipped','',undefined])assert.notEqual(run({[key]:result}).status,0,`${jobId} accepted ${key}=${result}`)
  }
  assert.equal(workflow.jobs.publication.name,'Validate publication')
  assert.equal(workflow.jobs['publication-preflight'].name,'Canonical publication preflight')
@@ -42,13 +42,29 @@ test('parallel validation and publication gates fail closed for failed, cancelle
 
 test('isolated validation workers keep one merge revision and reconstruct native and browser prerequisites',()=>{
  const {jobs}=pullRequestWorkflow(),workers=['health','native','ground','finite']
- for(const id of [...workers,'publication']){
+ const early=jobs['source-preflight']
+ const packet='node --import tsx scripts/control-operations.ts packet-check'
+ assert.equal(early.needs,undefined)
+ assert.equal(early.if,undefined)
+ assert.notEqual(early['continue-on-error'],true)
+ assert.deepEqual(early.steps.filter(step=>step.run).map(step=>step.run),[
+  'npm ci --no-audit --no-fund',
+  'node --test scripts/current-engineering-bindings-preflight.test.mjs',
+  'node --import tsx scripts/current-engineering-bindings-preflight.mjs "$GITHUB_SHA"',
+  packet,
+ ])
+ assert.ok(early.steps.every(step=>step.if===undefined&&step['continue-on-error']===undefined))
+ assert.ok(jobs.health.steps.some(step=>step.run===packet),'Retain the existing health lease check')
+ for(const id of ['source-preflight',...workers,'publication']){
   const job=jobs[id],checkout=job.steps.find(step=>step.uses?.startsWith('actions/checkout@'))
   assert.equal(checkout.with.ref,'${{ github.sha }}')
   assert.equal(checkout.with['fetch-depth'],0)
+  if(id!=='source-preflight'){
+   assert.deepEqual(job.needs,['source-preflight'],'All five workers must depend only on the early preflight')
+   assert.equal(job.if,undefined)
+   assert.equal(job['continue-on-error'],undefined)
+  }
   if(workers.includes(id)){
-   assert.equal(job.needs,undefined,'Independent workers must begin together')
-   assert.notEqual(job['continue-on-error'],true)
    const setup=job.steps.find(step=>step.run?.includes('STR_FINITE_SOLID_PYTHON=')&&step.run.includes('GITHUB_ENV'))
    assert.ok(setup?.run.includes('--no-deps --require-hashes -r project/str/studies/finite-joint-solid-requirements.txt'),`${id} lost its pinned finite runtime`)
   }

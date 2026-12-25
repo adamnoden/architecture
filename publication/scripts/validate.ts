@@ -16,7 +16,6 @@ import { readPublicationScope, renderPublicationScope } from '../scope-report.js
 import { buildCurrentPublicationAssets, currentPublicationAssetPaths } from '../current-assets.js'
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
-const compiledCurrentAssets = new Map(buildCurrentPublicationAssets(repoRoot).assets.map(asset => [resolve(repoRoot, asset.path), asset.svg]))
 const unsupportedSourceConstructs = [
   { label: '<script setup>', test: /<script\s+setup\b/i },
   { label: 'Vue v-if/v-for directive', test: /\bv-(?:if|for|else|show)\s*=/i },
@@ -46,6 +45,64 @@ function validateLocalImages(source: string, markdown: string): void {
     const target = resolve(sourceDirectory, pathOnly)
     if (!compiledCurrentAssets.has(target) && !existsSync(target)) throw new Error(`Missing local image in ${source}: ${href}`)
   }
+}
+
+function validatePatternIdentity(entry: PublicationEntry): void {
+  if (entry.patternId) {
+    if (patternMachineId.test(entry.title)) {
+      throw new Error(
+        `${entry.source}: reader-facing pattern title must not be constructed from machine identity (${entry.title}).`
+      )
+    }
+
+    const markdown = readFileSync(localPath(entry.source), 'utf8')
+    const sourceId = readFrontmatterValue(markdown, 'id')
+    const state = readFrontmatterValue(markdown, 'state')
+    if (sourceId !== entry.patternId) {
+      throw new Error(`${entry.source}: manifest id ${entry.patternId} does not match frontmatter ${sourceId}`)
+    }
+    if (state !== 'active') throw new Error(`${entry.source}: publication pattern must be active, got ${state}`)
+  }
+}
+
+function validatePatternOrder(): void {
+  const fullPatternIds = publicationEntries
+    .map((entry) => entry.patternId)
+    .filter((id): id is string => Boolean(id))
+  if (fullPatternIds.length !== canonicalPatternOrder.length) {
+    throw new Error(`Expected ${canonicalPatternOrder.length} canonical patterns, found ${fullPatternIds.length}.`)
+  }
+  for (let index = 0; index < canonicalPatternOrder.length; index += 1) {
+    if (fullPatternIds[index] !== canonicalPatternOrder[index]) {
+      throw new Error(
+        `Canonical pattern order mismatch at ${index + 1}: expected ${canonicalPatternOrder[index]}, got ${fullPatternIds[index]}`
+      )
+    }
+  }
+  const numericPatternOrder = [...canonicalPatternOrder].sort((left, right) => left.localeCompare(right))
+  if (canonicalPatternOrder.every((id, index) => id === numericPatternOrder[index])) {
+    throw new Error(
+      'Pattern publication order has collapsed to machine-ID order; reading sequence must remain an explicit independent editorial decision.'
+    )
+  }
+}
+
+// The nomenclature regression intentionally rejects these source-only cases.
+// Check them before the expensive native current-assets producer, while retaining
+// the original entry and order checks at their normal points on every passing run.
+function rejectCheapPatternFailures(): void {
+  const entrySets = [smokePublicationEntries, primerPublicationEntries, publicationEntries,
+    ...(process.argv.includes('--pre-site') ? [preSiteProofEntries] : [])]
+  for (const entries of entrySets) {
+    for (const entry of entries) {
+      if (!entry.patternId || extname(entry.source) !== '.md') continue
+      const sourcePath = localPath(entry.source)
+      // Missing/nonregular sources remain the owning full entry validator's error.
+      if (!existsSync(sourcePath) || !lstatSync(sourcePath).isFile()) continue
+      validatePatternIdentity(entry)
+    }
+  }
+  validatePatternOrder()
 }
 
 function validateEntries(label: string, entries: readonly PublicationEntry[]): void {
@@ -93,21 +150,7 @@ function validateEntries(label: string, entries: readonly PublicationEntry[]): v
     if (!composed.trim()) throw new Error(`${label} composition produced empty output for ${entry.source}`)
     validateLocalImages(entry.source, composed)
 
-    if (entry.patternId) {
-      if (patternMachineId.test(entry.title)) {
-        throw new Error(
-          `${entry.source}: reader-facing pattern title must not be constructed from machine identity (${entry.title}).`
-        )
-      }
-
-      const markdown = readFileSync(localPath(entry.source), 'utf8')
-      const sourceId = readFrontmatterValue(markdown, 'id')
-      const state = readFrontmatterValue(markdown, 'state')
-      if (sourceId !== entry.patternId) {
-        throw new Error(`${entry.source}: manifest id ${entry.patternId} does not match frontmatter ${sourceId}`)
-      }
-      if (state !== 'active') throw new Error(`${entry.source}: publication pattern must be active, got ${state}`)
-    }
+    validatePatternIdentity(entry)
   }
 }
 
@@ -178,6 +221,9 @@ function validatePlateRegister(): void {
   }
 }
 
+rejectCheapPatternFailures()
+const compiledCurrentAssets = new Map(buildCurrentPublicationAssets(repoRoot).assets.map(asset => [resolve(repoRoot, asset.path), asset.svg]))
+
 validateEntries('smoke', smokePublicationEntries)
 validateEntries('primer', primerPublicationEntries)
 validateEntries('publication', publicationEntries)
@@ -192,26 +238,7 @@ if (!readFileSync(localPath(mermaidFixture.source), 'utf8').includes('```mermaid
   throw new Error(`${mermaidFixture.source} no longer contains the Mermaid fixture expected by G1.`)
 }
 
-const fullPatternIds = publicationEntries
-  .map((entry) => entry.patternId)
-  .filter((id): id is string => Boolean(id))
-if (fullPatternIds.length !== canonicalPatternOrder.length) {
-  throw new Error(`Expected ${canonicalPatternOrder.length} canonical patterns, found ${fullPatternIds.length}.`)
-}
-for (let index = 0; index < canonicalPatternOrder.length; index += 1) {
-  if (fullPatternIds[index] !== canonicalPatternOrder[index]) {
-    throw new Error(
-      `Canonical pattern order mismatch at ${index + 1}: expected ${canonicalPatternOrder[index]}, got ${fullPatternIds[index]}`
-    )
-  }
-}
-
-const numericPatternOrder = [...canonicalPatternOrder].sort((left, right) => left.localeCompare(right))
-if (canonicalPatternOrder.every((id, index) => id === numericPatternOrder[index])) {
-  throw new Error(
-    'Pattern publication order has collapsed to machine-ID order; reading sequence must remain an explicit independent editorial decision.'
-  )
-}
+validatePatternOrder()
 
 console.log(
   `Publication manifests, adapters, figure/plate composition and generated scope report valid: ${smokePublicationEntries.length} smoke entries; ${primerPublicationEntries.length} Primer entries; ${publicationEntries.length} Working Edition entries.`
