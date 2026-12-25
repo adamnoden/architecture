@@ -9,12 +9,12 @@
     "label": "rwt-independent-territory-successor-20261225"
   },
   "claimedAt": "2026-12-25T12:17:55.480Z",
-  "heartbeatAt": "2026-12-25T13:19:22.395Z",
-  "expiresAt": "2026-12-25T17:19:22.395Z",
+  "heartbeatAt": "2026-12-25T13:27:00.082Z",
+  "expiresAt": "2026-12-25T17:27:00.082Z",
   "checkpoint": {
-    "evidence": "Wick independent hold 8067130557 on 59f2e870 accepted; all eight exact saved docs now actually admitted with six original stale rejected and authored choices preserved. Local full saved finite bundle and 8/8 independent controls passed; prior exact CI preserved.",
-    "next": "Complete six real saved producer replays, exact inventory regressions, verify successor tree and update same #1879 with fresh protected validation; coordinate Wick and repeat preflight before merge.",
-    "blocker": "Six current derived receipt replays in progress; physical site and equipment held; no merge of predecessor."
+    "evidence": "Exact complete eight-doc successor #1879 head 042dd6be9980f2157e58706d3307384d3eee35ed tree 2391aa7c9448eaeef78249ae66b300eb35affbfd; actual postwrite canonical admission all 6, 15/15 dependent artifacts identical, original held/rejected cases, 265 RWT, 6 focused bindings, actual finite and predecessor protected finite browser green. New protected runs active.",
+    "next": "Wick integration queue: observe exact new protected runs, preserve fresh g17; no merge until all required checks green and immediate fresh canonical preflight and coordination.",
+    "blocker": "Pending exact protected validation, real surveyed receiving independence/first-harm/flood/dry route and physical guide bearing/capacity withheld."
   },
   "branch": "work/rwt-east-territory-binding-20261225-2",
   "predecessor": {
