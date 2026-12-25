@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T06:43:09.000Z",
-  "heartbeatAt": "2026-12-25T07:05:14.000Z",
-  "expiresAt": "2026-12-25T10:05:14.000Z",
+  "heartbeatAt": "2026-12-25T07:17:24.000Z",
+  "expiresAt": "2026-12-25T10:17:24.000Z",
   "branch": "work/ccr-joined-wall-edit-20261225",
   "note": "CCR/ADE explicitly assigned after #1867. One nominal joined partition edit and evidence only.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1868,
   "checkpoint": {
-    "evidence": "PR #1868 082cd491 on 9563cec7. Run 51742810624. Publication passed. Four primary jobs active. All scoped local tests passed.",
+    "evidence": "PR #1868 082cd491 on 9563cec7. Run 51742810624. Three primary checks plus wind and PLT passed. Full health, finite joint and ADE active.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release completed after verified merge."
   }
 }
