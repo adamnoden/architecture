@@ -30,6 +30,13 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-shadow-result.md']
   },
   {
+    id: 'PCO-CI-VALIDATION-MAINTENANCE', owners: ['PCO', 'CCR', 'PUB'],
+    title: 'Check saved engineering bindings and publication patterns before expensive validation',
+    dependencies: ['PCO-CI-WAIT', 'PCO-06', 'CCR-MUTATION-AUDIT'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit PCO assignment with CCR and PUB after registry admission and a fresh lease. Limit work to early saved-source and packet checks, workflow assertions and early pattern rejection. Preserve all required jobs, late checks, runner policy, protection and public admission. No paid capacity, test partitioning, source refresh or aggregate wiring.' },
+    closeoutEvidence: ['project/pco/ci-validation-maintenance-result.md']
+  },
+  {
     id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
     title: 'Register the two bounded ordinary release-surface packets',
     dependencies: [], lifecycle: 'complete',
