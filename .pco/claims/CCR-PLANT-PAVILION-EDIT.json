@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "CCR-PLANT-PAVILION-EDIT",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ea613276-b3ee-41c0-b622-d41f35bb94e6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T02:07:43.000Z",
-  "heartbeatAt": "2026-12-25T04:34:39.000Z",
-  "expiresAt": "2026-12-25T07:34:39.000Z",
+  "heartbeatAt": "2026-12-25T05:17:31.000Z",
+  "expiresAt": "2026-12-25T05:17:31.000Z",
   "branch": "work/ccr-plant-pavilion-edit-20261225",
   "note": "Owner-directed CCR/HAD saved Plant opening geometry comparison per #1864, pinned #1858 comparison only.",
   "checkpoint": {
     "evidence": "PR #1865 exact 6fa0f513, independent review and native north-loggia 5/5 passed. Final validation 51722697923 on main 67d3f813.",
     "next": "Supervise remaining hosted checks and require fresh exact-head preflight before merge and release."
   },
-  "pr": 1865
+  "pr": 1865,
+  "releasedAt": "2026-12-25T05:17:31.000Z",
+  "releaseReason": "completed"
 }
