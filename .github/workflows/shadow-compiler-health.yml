@@ -1,0 +1,461 @@
+name: Shadow compiler health rehearsal (non-gating)
+
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Exact 40-character commit SHA of the selected workflow ref
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+
+concurrency:
+  group: shadow-compiler-health-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  core:
+    name: Shadow compiler / core
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: core
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-core
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  str:
+    name: Shadow compiler / str
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: str
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-str
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-1:
+    name: Shadow compiler / rh-1
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: rh-1
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-rh-1
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-2:
+    name: Shadow compiler / rh-2
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: rh-2
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-rh-2
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-3:
+    name: Shadow compiler / rh-3
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: rh-3
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-rh-3
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-4:
+    name: Shadow compiler / rh-4
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: rh-4
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-rh-4
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  monolith:
+    name: Shadow compiler / monolith
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: monolith
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-monolith
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-oracle:
+    name: Shadow compiler / rh-oracle
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - name: Checkout exact selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          SHADOW_LANE: rh-oracle
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          helper_dir="$RUNNER_TEMP/shadow-helpers"
+          receipt_dir="$RUNNER_TEMP/shadow-receipt"
+          mkdir "$helper_dir" "$receipt_dir"
+          for file in partition-planner.mjs shadow-receipt-core.mjs shadow-test-reporter.mjs shadow-runner.mjs; do
+            git show "HEAD:scripts/ci-shadow/$file" > "$helper_dir/$file"
+          done
+          node "$helper_dir/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          node "$helper_dir/shadow-runner.mjs" --shadow-only "$SHADOW_LANE" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$receipt_dir/receipt.json"
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: shadow-health-${{ github.run_id }}-${{ github.run_attempt }}-rh-oracle
+          path: ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  compare:
+    name: Shadow compiler / authenticated comparison
+    if: always()
+    needs: [core, str, rh-1, rh-2, rh-3, rh-4, monolith, rh-oracle]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Require all independent worker outcomes and upload identities
+        env:
+          NEEDS_JSON: ${{ toJSON(needs) }}
+        run: |
+          node --input-type=module - <<'JS'
+          import assert from 'node:assert/strict'
+          const ids=['core','str','rh-1','rh-2','rh-3','rh-4','monolith','rh-oracle']
+          const needs=JSON.parse(process.env.NEEDS_JSON)
+          assert.deepEqual(Object.keys(needs).sort(),ids.sort())
+          for (const value of Object.values(needs)) {
+            assert.equal(value.result,'success')
+            assert.match(value.outputs.artifact_id,/^[1-9][0-9]*$/)
+            assert.match(value.outputs.artifact_digest,/^[a-f0-9]{64}$/)
+          }
+          JS
+      - name: Checkout the same selected SHA
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require exact requested commit
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$EXPECTED_SHA" = "$GITHUB_SHA"
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+      - name: Prepare independent comparison runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'false'
+      - name: Authenticate hosted worker artifacts and compare native evidence
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          NEEDS_JSON: ${{ toJSON(needs) }}
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/ci-shadow/shadow-aggregate.mjs
