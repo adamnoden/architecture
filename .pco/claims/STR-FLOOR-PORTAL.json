@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 120,
-  "state": "released",
-  "leaseId": "11769e20-bfc1-4ec5-999e-410e9b6fe023",
+  "generation": 121,
+  "state": "claimed",
+  "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
   "holder": {
     "kind": "chatgpt",
-    "label": "court-east-reverse-zerg-20261225"
+    "label": "court-east-positive-zerg-20261225"
   },
-  "claimedAt": "2026-12-25T13:09:22.361Z",
-  "heartbeatAt": "2026-12-25T13:37:59.605Z",
-  "expiresAt": "2026-12-25T13:37:59.605Z",
-  "branch": "work/str-court-east-reverse-20261225",
-  "note": "Continue exact 7537dd33; upper reversible capture/compatible actions and proposed lower haunch reentry; no competing CI or merge",
+  "claimedAt": "2026-12-25T14:58:26.775Z",
+  "heartbeatAt": "2026-12-25T14:58:26.775Z",
+  "expiresAt": "2026-12-25T15:43:26.775Z",
+  "branch": "work/str-court-east-positive-20261225",
+  "note": "Exact c62af924 and both Wick independent reviews; positive upper collector and independently retained rail seat/renewal; no competing integration or CI",
   "predecessor": {
-    "leaseId": "ac7345a4-5587-4b1f-a57f-8294f428728e",
-    "generation": 119,
-    "branch": "work/str-court-east-cage-20261225",
+    "leaseId": "11769e20-bfc1-4ec5-999e-410e9b6fe023",
+    "generation": 120,
+    "branch": "work/str-court-east-reverse-20261225",
     "checkpoint": {
-      "evidence": "Remote 7537dd333aeb6d785c4504e8572ae989c5fa26a0 tree 0ca219c561bbe18d7004a85b1b3315878f7531cc exact local, #1103 comment 8066830479; 18 native +27 ordinary focused pass; source 20 families/0 findings; no PR/CI/merge",
-      "next": "Reconcile Wick exact-head geometry review on fresh main; actual cage closure and developed full reinforcement, nonadopted rear-E haunch reentry HAD/MAT/RWT, qualified upper unilateral restraint/partial bearing and simultaneous wall/roof/grid/site path; keep STR open",
-      "blocker": "Selected local cage geometry passes under bounded total setout; independent rear-E unchanged form fails 8.005mm, haunch is unadopted; reverse upper flange fails, actual signed actions/development/site capacities held"
+      "evidence": "Remote c62af92459e516fbc330661d9b6eb3b7f449f92f tree 4d4fae3d83e2735ee3d4b745c5be6c1d41f8fcb7 exact local; #1103 comment 8067673709; 22 native +48 focused, 70 separate CCR/control pass; no PR/CI/merge",
+      "next": "Actual paired roof collector and compression/torsion/shear path, rail/haunch reentry HAD/MAT/RWT, qualified reinforcement and simultaneous actions; reconcile Wick exact-head review; fresh main and normal lease only",
+      "blocker": "Bidirectional local geometry passes, roof independent roll fails; conditional paired roll only, compression/fixity/anchorage unresolved; haunch +1.9955 mm nonadopted with lost rail cap overlap; no site/foundation capacity"
     }
   },
   "recoverySource": {
-    "leaseId": "ac7345a4-5587-4b1f-a57f-8294f428728e",
-    "generation": 119,
-    "branch": "work/str-court-east-cage-20261225",
+    "leaseId": "11769e20-bfc1-4ec5-999e-410e9b6fe023",
+    "generation": 120,
+    "branch": "work/str-court-east-reverse-20261225",
     "checkpoint": {
-      "evidence": "Remote 7537dd333aeb6d785c4504e8572ae989c5fa26a0 tree 0ca219c561bbe18d7004a85b1b3315878f7531cc exact local, #1103 comment 8066830479; 18 native +27 ordinary focused pass; source 20 families/0 findings; no PR/CI/merge",
-      "next": "Reconcile Wick exact-head geometry review on fresh main; actual cage closure and developed full reinforcement, nonadopted rear-E haunch reentry HAD/MAT/RWT, qualified upper unilateral restraint/partial bearing and simultaneous wall/roof/grid/site path; keep STR open",
-      "blocker": "Selected local cage geometry passes under bounded total setout; independent rear-E unchanged form fails 8.005mm, haunch is unadopted; reverse upper flange fails, actual signed actions/development/site capacities held"
+      "evidence": "Remote c62af92459e516fbc330661d9b6eb3b7f449f92f tree 4d4fae3d83e2735ee3d4b745c5be6c1d41f8fcb7 exact local; #1103 comment 8067673709; 22 native +48 focused, 70 separate CCR/control pass; no PR/CI/merge",
+      "next": "Actual paired roof collector and compression/torsion/shear path, rail/haunch reentry HAD/MAT/RWT, qualified reinforcement and simultaneous actions; reconcile Wick exact-head review; fresh main and normal lease only",
+      "blocker": "Bidirectional local geometry passes, roof independent roll fails; conditional paired roll only, compression/fixity/anchorage unresolved; haunch +1.9955 mm nonadopted with lost rail cap overlap; no site/foundation capacity"
     }
-  },
-  "checkpoint": {
-    "evidence": "Remote c62af92459e516fbc330661d9b6eb3b7f449f92f tree 4d4fae3d83e2735ee3d4b745c5be6c1d41f8fcb7 exact local; #1103 comment 8067673709; 22 native +48 focused, 70 separate CCR/control pass; no PR/CI/merge",
-    "next": "Actual paired roof collector and compression/torsion/shear path, rail/haunch reentry HAD/MAT/RWT, qualified reinforcement and simultaneous actions; reconcile Wick exact-head review; fresh main and normal lease only",
-    "blocker": "Bidirectional local geometry passes, roof independent roll fails; conditional paired roll only, compression/fixity/anchorage unresolved; haunch +1.9955 mm nonadopted with lost rail cap overlap; no site/foundation capacity"
-  },
-  "releasedAt": "2026-12-25T13:37:59.605Z",
-  "releaseReason": "handoff"
+  }
 }
