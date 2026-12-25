@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-VALIDATION-MAINTENANCE",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c4ca681a-4742-4dc6-a0aa-7449634c053d",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T18:05:37.804Z",
-  "heartbeatAt": "2026-12-25T18:36:47.000Z",
-  "expiresAt": "2026-12-25T22:36:47.000Z",
+  "heartbeatAt": "2026-12-25T19:19:24.000Z",
+  "expiresAt": "2026-12-25T19:19:24.000Z",
   "checkpoint": {
     "evidence": "PR #1881 head 91f4da5a on 9098e277, run 51826809208. At 18:36 UTC publication, native, ground and finite passed. Full health running. No source edits.",
     "next": "Monitor exact validation. Require green checks and immediate fresh canonical preflight, verify merged planned registration, then release as handoff."
   },
   "branch": "work/pco-ci-validation-maintenance-registry-20261225",
   "note": "#1880 owner-authorized registry only, absent from main 9098e277. Temporary fail-closed dispatch acknowledged. Release as handoff.",
-  "pr": 1881
+  "pr": 1881,
+  "releasedAt": "2026-12-25T19:19:24.000Z",
+  "releaseReason": "handoff"
 }
