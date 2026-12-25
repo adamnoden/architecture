@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "RWT-FAILURE-REPLAY",
   "generation": 17,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "09c97555-cd08-483f-bb12-7af49833d46c",
   "holder": {
     "kind": "chatgpt",
     "label": "rwt-independent-territory-successor-20261225"
   },
   "claimedAt": "2026-12-25T12:17:55.480Z",
-  "heartbeatAt": "2026-12-25T15:59:18.773Z",
-  "expiresAt": "2026-12-25T19:59:18.773Z",
+  "heartbeatAt": "2026-12-25T18:01:55.274Z",
+  "expiresAt": "2026-12-25T18:01:55.274Z",
   "checkpoint": {
     "evidence": "Exact submitted bf88fbe9375fba742545b486a1d17f911e77c3d8 tree 8ba942e4a3b10949b9cb671c50eab4eb905180a9. Actual Study six outputs, hung renewal source/digest SVG, three SW200 replays rebuilt and checked, exact focused red/green, all 8 raw document dependant inventory audited, current IAS producer checks and source/outputs/publication integrity green; authored docs, historical plate, RWT unchanged.",
     "next": "Observe fresh ordinary exact protected validation, Wick independently review composed head, retain same G17 and merge only after exact required green plus live immediate canonical preflight current main.",
@@ -39,5 +39,7 @@
       "blocker": "Exact-head hosted CI pending; full local tsc SIGKILL. Site topology, real outfalls, physical support/rating/visibility and dry escape/clearing remain withheld; do not complete gate."
     }
   },
-  "pr": 1879
+  "pr": 1879,
+  "releasedAt": "2026-12-25T18:01:55.274Z",
+  "releaseReason": "handoff"
 }
