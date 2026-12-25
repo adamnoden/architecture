@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T13:40:48.000Z",
-  "expiresAt": "2026-12-25T16:40:48.000Z",
+  "heartbeatAt": "2026-12-25T13:50:50.000Z",
+  "expiresAt": "2026-12-25T16:50:50.000Z",
   "checkpoint": {
-    "evidence": "Merged #1871 0d9940a8. Single manual 51782333863 attempt 1, 13:40 UTC serial comparison executing. Six successful receipts including full RH, STR failure, no promotion.",
-    "next": "Observe existing run only. Capture actual job and parity outcome, keep gates unchanged and hand off."
+    "evidence": "Merged #1871 at 0d9940a8, seven protected jobs passed. Manual 51782333863 attempt 1 failed. STR and serial post-command dirty tree, no receipts. Six lanes span 1530s sum 7138s. RH counts 1115/1110/5 match, no authenticated parity.",
+    "next": "Investigate checkout hygiene under fresh authority. Local continuous-rc-portal.test.mjs passed leaving 9 untracked pyc files. Preserve strict source guard. No retry or promotion."
   },
   "branch": "work/pco-ci-shadow-20261225",
   "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
