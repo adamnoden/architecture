@@ -1,0 +1,2689 @@
+{
+  "schema": "had-detached-pavilion-result/1",
+  "units": "mm",
+  "scope": "source-bound unadopted reservations",
+  "sources": {
+    "case": {
+      "path": "project/had/studies/detached-pavilion-case.json",
+      "blob": "b57842f89cf8ef0ad53e1937e33db56912376c60"
+    },
+    "dock": {
+      "path": "project/mat/studies/plant-threshold.json",
+      "blob": "58c0c78aa8985d4299c8d8b8750e55c98a129de2"
+    },
+    "material": {
+      "path": "project/mat/studies/whole-house-service-baseline.json",
+      "blob": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+    },
+    "receiver": {
+      "path": "project/rwt/studies/selected-receiving-interface.json",
+      "blob": "847eecc74b95fc189dab3f45e02f54cdb41c6d29"
+    },
+    "underSill": {
+      "path": "project/had/studies/south-inlet-under-sill.json",
+      "blob": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9"
+    },
+    "pressure": {
+      "path": "project/had/studies/inlet-source-envelope.results.json",
+      "blob": "b5ea4f74cbbebf85db825b62d6ba95ce61b31ba0"
+    },
+    "framed": {
+      "path": "project/had/studies/inlet-framed-bay.json",
+      "blob": "0c596574e24081b585abcc23a27d4c10ce25b3c1"
+    },
+    "oldInput": {
+      "path": "project/ccr/studies/plant-pavilion-1858.json",
+      "blob": "25aa46ccb7bfdf8d7190b9f34fa1517680a54890"
+    },
+    "oldResult": {
+      "path": "project/ccr/studies/plant-pavilion-1858-result.json",
+      "blob": "d6ca7a04d48c4ea9036e3eb20ced4c199efb16ec"
+    },
+    "aperture": {
+      "path": "project/ccr/studies/plant-pavilion-v1.json",
+      "blob": "f59ec7e5c94ce87f89938c23783717f1763700de"
+    },
+    "driver": {
+      "path": "project/had/studies/detached-pavilion.mjs",
+      "blob": "ebac6c4a2a2deb7ee7446d8eb94ace06d88cfdad"
+    },
+    "utilities": {
+      "path": "project/had/studies/detached-pavilion-utilities.mjs",
+      "blob": "1367c7d2d79293973562e34f6e8d18c5c578e201"
+    },
+    "access": {
+      "path": "project/had/studies/detached-pavilion-access.mjs",
+      "blob": "9636fa809195a0b01c96e052bce22894e1ae2ce8"
+    },
+    "drawing": {
+      "path": "project/had/studies/detached-pavilion-drawing.mjs",
+      "blob": "cbca41e45a0e17f30683eb9f52c55217599718a3"
+    }
+  },
+  "acceptedOccupied": {
+    "id": "HAD-SERVICES-02",
+    "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+    "identities": {
+      "compiler/reference-house/current-design/occupied-services.ts": "80f31158e629120a3719a8d3b26774b7f2f07da2",
+      "project/had/inhabited-services-selection.md": "4ff15ebce20dccee4205a9cea70b7b1ab533db30",
+      "project/had/studies/cooker-fault.mjs": "8eaf819eac101f22e306d62376c6836ac67beb49",
+      "project/had/studies/current-house-service-outputs.mjs": "ed9b9796099e5b8736d11a1d90bb93a566bfe12d",
+      "project/had/studies/current-house-services.json": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+      "project/had/studies/current-house.mjs": "58bf1a6248af8268de70d838cce23f249ce30b91",
+      "project/had/studies/fitted-house-services.mjs": "a22e08e94dc1d8fc2ae84b5fed5a71eaf97e3dd5",
+      "project/had/studies/incoming-water.mjs": "cf7ac8e90a3fa52d3be5942d7a8c01b587ee320e",
+      "project/had/studies/inhabited-service-compose.mjs": "632421d4b4b4dcdc028590694e877d290d768485",
+      "project/had/studies/inhabited-service-faults.mjs": "0499f4a2e648838dad54578412fc04bfe60ff31e",
+      "project/had/studies/inhabited-service-rooms.mjs": "07035847ee3475cbfd22a1f67bbf1fa435b1986c",
+      "project/had/studies/occupied-condensate-port.mjs": "74149aa363733c8902ff9721adb62cbe8a4a98ab",
+      "project/had/studies/occupied-service-plate.mjs": "1d5b59e2945bcc58234d7ee96d41ec3473aa1ec2",
+      "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+      "project/had/studies/selected-service-interfaces.mjs": "712065e8dfefc0c2d357e232ca17bbed5a376ea2",
+      "project/had/studies/selected-service-plate.mjs": "732c5d440d2963a6092a0bf2bfdd8df8e198a54b",
+      "project/had/studies/selected-water-duties.mjs": "332755d589080661042af6491d0f23d7947829bf",
+      "project/had/studies/service-apertures.mjs": "ecfe9aed698346a8a260ac6f0f35981717dd08c0",
+      "project/had/studies/service-head-maintenance.mjs": "2c10be026021f6baeb64f0b7802ba931d48d6bb7",
+      "project/had/studies/service-interface-geometry.mjs": "0d5383132ae49bd1323492ae5eaa7337319c68f2",
+      "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
+      "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
+      "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+      "project/ias/studies/fitted-wc-schedule.json": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
+      "project/ias/studies/household-water.json": "30c96e79dd3a35c96bb30e355b668c9a710a4060",
+      "project/ias/studies/shared-family-bathing.json": "8f49647baf8c07260438fd909c11af8eaaad4ba8",
+      "project/ias/studies/utility-first-release.json": "be84a64623c8042a002af108a784b8668acd7542",
+      "project/ias/studies/utility-host-revised-route.json": "6573da78a943647c900ae876d6b0701dbe2ca0cb",
+      "project/ias/studies/workable-floor-tiles.mjs": "af462e054441fdf8bb40fccbd6021bbe0f0726d0",
+      "project/ias/studies/workable-lining-dimensions.mjs": "c028959c486242d72f95eeac9dc9e8854191cb6d",
+      "project/ias/studies/workable-room-assemblies.json": "6be5770a7caf3155a34a4cfd5236c4908aa46b15",
+      "project/ias/studies/workable-room-assemblies.mjs": "927dd01ea360cac019c7d2635ae477ba187e987c",
+      "project/ias/studies/workable-study-floor.json": "4cc89e12782021fa6de7752d3313d3487b22f872",
+      "project/ias/studies/workable-study-floor.mjs": "d00522ea819fad915e82e76fe733ce4073beed9c",
+      "project/ias/studies/workable-study-release.json": "6b890c098e2e025b0db29bb2568a5fc256b64b8d",
+      "project/ias/studies/workable-study-release.mjs": "c35969d287854cfec00e249226f8da0a0caf2f4e",
+      "project/mat/studies/joined-cooker-system.json": "d04dd78ba3fd040c7abd1aecb94aa9a3ce95d5e0",
+      "project/mat/studies/local-extract-heat-and-store.json": "550709d0e0ca0acff81cb42e502640771f4ac2d0",
+      "project/mat/studies/loggia-soffit.json": "c9c914169547bd42b90cd69512ba1a28d97ca6fe",
+      "project/mat/studies/service-material-offer.json": "e5686440fa6a3f68387576883b1e0c768e0596bb",
+      "project/mat/studies/tempered-kitchen-air.json": "b18044acaec99caf00eab9a542fff78e510857c9",
+      "project/mat/studies/whole-house-leakage-duty.json": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
+      "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "project/mat/studies/whole-house-service-baseline.py": "e1c4e1a645ee707622c9bcc7a064fcd430715a63",
+      "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
+      "project/mra/studies/internal-leak-study.mjs": "13b386c13babd955150969cee325d30c9c441cb5",
+      "project/rwt/studies/outer-network.py": "39fbdd10eb8a8e463cee5c28b4210e132503ad04",
+      "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
+      "project/str/studies/house-corner-rewind.json": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640",
+      "project/str/studies/reconciled-house-interface.json": "4b680b7012bda54d4aff83da8f8718b3b191ea69"
+    },
+    "house": [
+      0,
+      0,
+      12000,
+      12000
+    ]
+  },
+  "prior": {
+    "head": "00b1e0ddb03db8917b5c221497e7ede307a07ace",
+    "fivePortCentresY": [
+      4280,
+      4440,
+      4600,
+      4760,
+      4920
+    ],
+    "inputCorrespondence": [
+      {
+        "path": "project/had/studies/water-replan.json",
+        "prior": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "current": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "same": true
+      },
+      {
+        "path": "project/mat/studies/whole-house-service-baseline.json",
+        "prior": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "current": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "same": true
+      },
+      {
+        "path": "project/mat/studies/service-material-offer.json",
+        "prior": "e5686440fa6a3f68387576883b1e0c768e0596bb",
+        "current": "e5686440fa6a3f68387576883b1e0c768e0596bb",
+        "same": true
+      },
+      {
+        "path": "project/mat/studies/tempered-kitchen-air.json",
+        "prior": "b18044acaec99caf00eab9a542fff78e510857c9",
+        "current": "b18044acaec99caf00eab9a542fff78e510857c9",
+        "same": true
+      },
+      {
+        "path": "project/mat/studies/local-extract-heat-and-store.json",
+        "prior": "550709d0e0ca0acff81cb42e502640771f4ac2d0",
+        "current": "550709d0e0ca0acff81cb42e502640771f4ac2d0",
+        "same": true
+      },
+      {
+        "path": "project/had/studies/receiver-selection.json",
+        "prior": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+        "current": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+        "same": true
+      },
+      {
+        "path": "project/mat/studies/whole-house-leakage-duty.json",
+        "prior": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
+        "current": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
+        "same": true
+      },
+      {
+        "path": "project/mat/studies/loggia-soffit.json",
+        "prior": "c9c914169547bd42b90cd69512ba1a28d97ca6fe",
+        "current": "c9c914169547bd42b90cd69512ba1a28d97ca6fe",
+        "same": true
+      },
+      {
+        "path": "project/mat/studies/joined-cooker-system.json",
+        "prior": "d04dd78ba3fd040c7abd1aecb94aa9a3ce95d5e0",
+        "current": "d04dd78ba3fd040c7abd1aecb94aa9a3ce95d5e0",
+        "same": true
+      },
+      {
+        "path": "project/ias/studies/shared-family-bathing.json",
+        "prior": "8f49647baf8c07260438fd909c11af8eaaad4ba8",
+        "current": "8f49647baf8c07260438fd909c11af8eaaad4ba8",
+        "same": true
+      },
+      {
+        "path": "project/ias/studies/household-water.json",
+        "prior": "30c96e79dd3a35c96bb30e355b668c9a710a4060",
+        "current": "30c96e79dd3a35c96bb30e355b668c9a710a4060",
+        "same": true
+      },
+      {
+        "path": "project/ias/studies/fitted-wc-schedule.json",
+        "prior": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
+        "current": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
+        "same": true
+      },
+      {
+        "path": "project/ias/studies/utility-first-release.json",
+        "prior": "be84a64623c8042a002af108a784b8668acd7542",
+        "current": "be84a64623c8042a002af108a784b8668acd7542",
+        "same": true
+      },
+      {
+        "path": "project/ias/studies/utility-host-revised-route.json",
+        "prior": "6573da78a943647c900ae876d6b0701dbe2ca0cb",
+        "current": "6573da78a943647c900ae876d6b0701dbe2ca0cb",
+        "same": true
+      },
+      {
+        "path": "project/str/studies/reconciled-house-interface.json",
+        "prior": "4b680b7012bda54d4aff83da8f8718b3b191ea69",
+        "current": "4b680b7012bda54d4aff83da8f8718b3b191ea69",
+        "same": true
+      },
+      {
+        "path": "project/str/studies/current-house-arch-movement.json",
+        "prior": "05db94a987c7bf45b885c6d02f701b31bcf91740",
+        "current": "05db94a987c7bf45b885c6d02f701b31bcf91740",
+        "same": true
+      },
+      {
+        "path": "project/str/studies/house-corner-rewind.json",
+        "prior": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640",
+        "current": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640",
+        "same": true
+      }
+    ],
+    "completeRouteProved": false,
+    "oldHighStoppedReserve": 3.725830020304784,
+    "oldHighReach": 760,
+    "oldHighFall": {
+      "stoppedApproachMm": 2745,
+      "stoppedTotalMm": 4495,
+      "doorApproachIncludingUnprovedFanMm": 3075,
+      "illustrativeExtraDepthBudget": 45,
+      "stoppedFallAt1in100": 27.45,
+      "stoppedFallAt1in40": 68.625,
+      "completeDoorFallAt1in100": 30.75,
+      "completeDoorFallAt1in40": 76.875,
+      "adoptedFall": null,
+      "capacity": null
+    },
+    "oldLowChaseOverlap": 230
+  },
+  "basis": {
+    "housing": [
+      0,
+      0,
+      12000,
+      12000
+    ],
+    "protectedPlan": {
+      "dock": [
+        12130,
+        3400,
+        2100,
+        1950
+      ],
+      "heatPump": [
+        13000,
+        2500,
+        5500,
+        4200
+      ],
+      "eastReceiver": [
+        12500,
+        6100,
+        2000,
+        1600
+      ],
+      "eastSpill": [
+        14500,
+        6100,
+        1500,
+        1600
+      ],
+      "utilityStage": [
+        12250,
+        1200,
+        700,
+        2020
+      ]
+    },
+    "weatherFaceX": 12090,
+    "stageZ": [
+      990,
+      2990
+    ],
+    "retainedTrunk": {
+      "id": "ground-front-west",
+      "level": 0,
+      "path": [
+        [
+          9800,
+          5000
+        ],
+        [
+          10350,
+          5000
+        ],
+        [
+          10350,
+          3200
+        ],
+        [
+          8500,
+          3200
+        ],
+        [
+          8500,
+          3500
+        ],
+        [
+          3500,
+          3500
+        ],
+        [
+          3390,
+          3500
+        ],
+        [
+          3390,
+          5000
+        ],
+        [
+          3500,
+          5000
+        ],
+        [
+          3500,
+          8500
+        ],
+        [
+          3500,
+          9200
+        ]
+      ],
+      "duties": [
+        "heat",
+        "cold",
+        "hot",
+        "hot-return"
+      ],
+      "axisZ": 2945,
+      "lengthMM": 15420,
+      "ordinaryBand": [
+        320,
+        260
+      ],
+      "section": "Metal demountable cover, pipe independently fixed; heat/hot insulation and cold vapour jacket kept separate; electrical tray separate.",
+      "selected3DProfile": [
+        [
+          9800,
+          5000,
+          2945
+        ],
+        [
+          10350,
+          5000,
+          2945
+        ],
+        [
+          10350,
+          4000,
+          2945
+        ],
+        [
+          10350,
+          4000,
+          2500
+        ],
+        [
+          10350,
+          3700,
+          2500
+        ],
+        [
+          10350,
+          3400,
+          2500
+        ],
+        [
+          10350,
+          3400,
+          2945
+        ],
+        [
+          10350,
+          3200,
+          2945
+        ],
+        [
+          9600,
+          3200,
+          2945
+        ],
+        [
+          9600,
+          3200,
+          2500
+        ],
+        [
+          9300,
+          3200,
+          2500
+        ],
+        [
+          9000,
+          3200,
+          2500
+        ],
+        [
+          9000,
+          3200,
+          2945
+        ],
+        [
+          8500,
+          3200,
+          2945
+        ],
+        [
+          8500,
+          3200,
+          2945
+        ],
+        [
+          8500,
+          3500,
+          2945
+        ],
+        [
+          8500,
+          3500,
+          2945
+        ],
+        [
+          3500,
+          3500,
+          2945
+        ],
+        [
+          3500,
+          3500,
+          2945
+        ],
+        [
+          3390,
+          3500,
+          2945
+        ],
+        [
+          3390,
+          3500,
+          2945
+        ],
+        [
+          3390,
+          4000,
+          2945
+        ],
+        [
+          3390,
+          4000,
+          2500
+        ],
+        [
+          3390,
+          4250,
+          2500
+        ],
+        [
+          3390,
+          4500,
+          2500
+        ],
+        [
+          3390,
+          4500,
+          2945
+        ],
+        [
+          3390,
+          5000,
+          2945
+        ],
+        [
+          3390,
+          5000,
+          2945
+        ],
+        [
+          3500,
+          5000,
+          2945
+        ],
+        [
+          3500,
+          5000,
+          2945
+        ],
+        [
+          3500,
+          8500,
+          2945
+        ],
+        [
+          3500,
+          8500,
+          2945
+        ],
+        [
+          3500,
+          9200,
+          2945
+        ]
+      ],
+      "profileLengthMM": 18090,
+      "profileRule": "Separate low2500 crossings at retained3700arch and9300spine; full300shoulders, normal2945corner whollysouthofwall. Actual1275/900arches with27radialfinish checked. No packet through a solid westpier."
+    },
+    "door": {
+      "rawY": [
+        3900,
+        5300
+      ],
+      "spring": 2550,
+      "head": 2850
+    },
+    "coldAxes": [
+      [
+        10080,
+        -90,
+        450
+      ],
+      [
+        10285,
+        -90,
+        570
+      ]
+    ]
+  },
+  "case": {
+    "schema": "had-detached-pavilion-arrangement/1",
+    "units": "mm",
+    "pavilion": {
+      "body": [
+        14500,
+        0,
+        3450,
+        2100
+      ],
+      "wallReservation": 200,
+      "divider": 100,
+      "storeBayWidth": 1650,
+      "workDepth": 1800
+    },
+    "store": {
+      "movingWidth": 950,
+      "movingHeight": 2250,
+      "doorWidth": 1000,
+      "doorHeight": 2300,
+      "settingEach": 25
+    },
+    "buffer": {
+      "movingWidth": 600,
+      "movingHeight": 2250,
+      "doorWidth": 700,
+      "doorHeight": 2300,
+      "settingEach": 25
+    },
+    "walkway": {
+      "centres": [
+        [
+          6000,
+          -1500
+        ],
+        [
+          6000,
+          -5500
+        ],
+        [
+          18775,
+          -5500
+        ],
+        [
+          18775,
+          550
+        ]
+      ],
+      "clearWidth": 1200,
+      "outerWidth": 1450,
+      "settingEach": 25,
+      "siteGradeZ": null,
+      "actualRoofReceiver": null
+    },
+    "houseDoorWidthEditControl": 1200,
+    "houseDoorWidthAdverseControl": 600,
+    "transomCentreZ": 2425,
+    "site": {
+      "boundary": null,
+      "grade": null,
+      "sourcePressureCurve": null,
+      "sourceMaximum": null,
+      "sourceDatum": null,
+      "independentReceiving": null,
+      "frostAndFlood": null,
+      "approvedMaterialAssembly": null,
+      "vesselProductsAndFittedToolSweeps": null,
+      "ratedSupportAndReactions": null,
+      "storedAndDrainableInventory": null
+    }
+  },
+  "wetSettings": {
+    "units": "mm",
+    "house": [
+      0,
+      0,
+      12000,
+      12000
+    ],
+    "pavilion": [
+      14500,
+      0,
+      3450,
+      2100
+    ],
+    "cargo": [
+      14500,
+      -1800,
+      3450,
+      1800
+    ],
+    "protected": {
+      "dock": [
+        12130,
+        3400,
+        2100,
+        1950
+      ],
+      "heatPump": [
+        13000,
+        2500,
+        5500,
+        4200
+      ],
+      "eastReceiver": [
+        12500,
+        6100,
+        2000,
+        1600
+      ],
+      "eastSpill": [
+        14500,
+        6100,
+        1500,
+        1600
+      ],
+      "utilityStage": [
+        12250,
+        1200,
+        700,
+        2020
+      ]
+    },
+    "wet": {
+      "path": [
+        [
+          14500,
+          700
+        ],
+        [
+          12800,
+          700
+        ],
+        [
+          12800,
+          5750
+        ]
+      ],
+      "width": 340,
+      "setting": 10,
+      "turn": [
+        12500,
+        400,
+        600,
+        600
+      ],
+      "northMast": [
+        12120,
+        5400,
+        200,
+        650
+      ],
+      "operator": {
+        "centre": [
+          12650,
+          5750
+        ],
+        "radius": 300
+      },
+      "pullClearance": 100,
+      "turnClearance": 25,
+      "restWidth": 600,
+      "terminalLink": [
+        [
+          12800,
+          5750
+        ],
+        [
+          12400,
+          5750
+        ]
+      ],
+      "fanPath": [
+        [
+          12400,
+          5750
+        ],
+        [
+          12550,
+          5750
+        ],
+        [
+          12550,
+          4600
+        ]
+      ],
+      "fanCentreZ": 3400,
+      "fanHeight": 260,
+      "fanWidth": 320,
+      "transomZ": 2425,
+      "portsY": [
+        4335,
+        4495,
+        4705,
+        4865
+      ],
+      "sleeveDiameter": 110,
+      "sleeveSettingEach": 10,
+      "doorHeight": 2300,
+      "weatherFaceX": 12090,
+      "springZ": 2550,
+      "secondaryJacketODs": [
+        74,
+        67,
+        84,
+        84
+      ],
+      "exteriorPrimaryJacketOD": 134
+    },
+    "dry": {
+      "path": [
+        [
+          17500,
+          2100
+        ],
+        [
+          17500,
+          2300
+        ],
+        [
+          19700,
+          2300
+        ],
+        [
+          19700,
+          -6500
+        ],
+        [
+          4500,
+          -6500
+        ],
+        [
+          4500,
+          -450
+        ]
+      ],
+      "width": 220,
+      "setting": 10,
+      "terminalProof": null
+    },
+    "cold": {
+      "houseAxesX": [
+        10080,
+        10285
+      ],
+      "housePressureZ": [
+        450,
+        570
+      ],
+      "weatherFaceY": -90,
+      "utilityDuty": 20,
+      "plantFamilyDuty": 45,
+      "sharedDuty": 65,
+      "houseIndoorCutsKept": true,
+      "comparison": {
+        "minDynamicBar": 3.5,
+        "maxTotalGaugeBar": 9,
+        "atmosphereMaxBar": 1.1,
+        "densityLower": 990,
+        "utilityApertureMm": 6.5,
+        "plantApertureMm": 10.2,
+        "apertureToleranceMm": 0.1,
+        "oldReceiverLpm": 101.179931
+      }
+    },
+    "walkwayRects": [
+      [
+        5250,
+        -6250,
+        1500,
+        5500
+      ],
+      [
+        5250,
+        -6250,
+        14275,
+        1500
+      ],
+      [
+        18025,
+        -6250,
+        1500,
+        7550
+      ]
+    ],
+    "actual": {
+      "sourceCurve": null,
+      "sourcePressureDatum": null,
+      "measuredMaxSource": null,
+      "jointSourceDistribution": null,
+      "exteriorGrade": null,
+      "groundwater": null,
+      "actualFoundations": null,
+      "crossingSection": null,
+      "frostAndLoss": null,
+      "wetPartsAndToolSweeps": null,
+      "pressureAndMaterialAcceptance": null,
+      "thermalTransition": null,
+      "dryEntryAndCable": null,
+      "actualIsolationAndDrain": null,
+      "positiveSupportAndRest": null,
+      "receiverAndWarning": null,
+      "storedInventory": null
+    }
+  },
+  "accessSettings": {
+    "walkway": {
+      "centres": [
+        [
+          6000,
+          -1500
+        ],
+        [
+          6000,
+          -5500
+        ],
+        [
+          18775,
+          -5500
+        ],
+        [
+          18775,
+          550
+        ]
+      ],
+      "clearWidth": 1200,
+      "outerWidth": 1450,
+      "settingEach": 25,
+      "proposedClearHeadroom": 2300,
+      "postWidth": 75,
+      "postOffset": 675,
+      "postStations": [
+        {
+          "segment": 0,
+          "at": 1200
+        },
+        {
+          "segment": 0,
+          "at": 2700
+        },
+        {
+          "segment": 1,
+          "at": 1500
+        },
+        {
+          "segment": 1,
+          "at": 4500
+        },
+        {
+          "segment": 1,
+          "at": 7500
+        },
+        {
+          "segment": 1,
+          "at": 10500
+        },
+        {
+          "segment": 1,
+          "at": 12000
+        },
+        {
+          "segment": 2,
+          "at": 1500
+        },
+        {
+          "segment": 2,
+          "at": 3500
+        },
+        {
+          "segment": 2,
+          "at": 5400
+        }
+      ],
+      "independentSupport": true,
+      "sharedStructure": false,
+      "enclosed": false,
+      "utilityCarrier": false,
+      "roofRunoffToExistingReceiver": false,
+      "siteGradeZ": null,
+      "actualStructure": null,
+      "actualRoofReceiver": null,
+      "actualFoundation": null
+    },
+    "cargo": {
+      "homeOffsetY": 1385,
+      "restOffsetY": -600,
+      "waitingOffsetX": -150,
+      "waitingOffsetY": -1450,
+      "personDiameter": 600,
+      "actorGap": 25,
+      "independentReceivingSupport": true,
+      "simultaneousExchanges": false,
+      "actualSupport": null,
+      "actualRatedLoad": null,
+      "actualDoorKit": null
+    },
+    "utilityExclusions": [
+      {
+        "id": "wetSouthPull",
+        "rect": [
+          12500,
+          -4675,
+          600,
+          5555
+        ]
+      },
+      {
+        "id": "wetSouthTurn",
+        "rect": [
+          12500,
+          400,
+          600,
+          600
+        ]
+      },
+      {
+        "id": "wetNorthMast",
+        "rect": [
+          12120,
+          5400,
+          200,
+          650
+        ]
+      },
+      {
+        "id": "wetRun0",
+        "rect": [
+          12620,
+          520,
+          2060,
+          360
+        ]
+      },
+      {
+        "id": "wetRun1",
+        "rect": [
+          12620,
+          520,
+          360,
+          5410
+        ]
+      },
+      {
+        "id": "dryRun0",
+        "rect": [
+          17380,
+          1980,
+          240,
+          440
+        ]
+      },
+      {
+        "id": "dryRun1",
+        "rect": [
+          17380,
+          2180,
+          2440,
+          240
+        ]
+      },
+      {
+        "id": "dryRun2",
+        "rect": [
+          19580,
+          -6620,
+          240,
+          9040
+        ]
+      },
+      {
+        "id": "dryRun3",
+        "rect": [
+          4380,
+          -6620,
+          15440,
+          240
+        ]
+      },
+      {
+        "id": "dryRun4",
+        "rect": [
+          4380,
+          -6620,
+          240,
+          6290
+        ]
+      }
+    ],
+    "house": [
+      0,
+      0,
+      12000,
+      12000
+    ],
+    "frontDoor": {
+      "centre": 6000,
+      "width": 1800,
+      "spring": 2550,
+      "head": 2850
+    },
+    "frontLandingRun": 1500,
+    "frontLandingDrop": 30,
+    "sourceApproach": {
+      "authoredExteriorGrade": -1800,
+      "front": {
+        "rise": 1800,
+        "slope": 20,
+        "slopingRun": 36000,
+        "flights": [
+          9000,
+          9000,
+          9000,
+          9000
+        ],
+        "landingLength": 1200,
+        "landings": 5,
+        "totalStraightReservation": 42000
+      },
+      "garden": {
+        "terrace": -152.5,
+        "rise": 1647.5,
+        "slope": 20,
+        "slopingRun": 32950,
+        "flights": [
+          8000,
+          8000,
+          8000,
+          8000,
+          950
+        ],
+        "landingLength": 1200,
+        "landings": 6,
+        "totalStraightReservation": 40150
+      },
+      "clearWidthReservation": 1200,
+      "supersededD1300Comparison": {
+        "authoredExteriorGrade": -1300,
+        "front": {
+          "rise": 1300,
+          "slope": 20,
+          "slopingRun": 26000,
+          "flights": [
+            9000,
+            9000,
+            8000
+          ],
+          "landingLength": 1200,
+          "landings": 4,
+          "totalStraightReservation": 30800
+        },
+        "garden": {
+          "terrace": -152.5,
+          "rise": 1147.5,
+          "slope": 20,
+          "slopingRun": 22950,
+          "flights": [
+            8000,
+            8000,
+            6950
+          ],
+          "landingLength": 1200,
+          "landings": 4,
+          "totalStraightReservation": 27750
+        },
+        "clearWidthReservation": 1200,
+        "scope": "Finite authored plot reservation, not a compliant access design or available site. Guards, edge protection, turning/door/approach geometry and actual access category remain to qualify. Court/loggia not credited as protected final exit."
+      },
+      "scope": "D1800 is ONE pre-site comparator exterior/solum basis, not a surveyed plot or adopted foundation. Actual derived flights/landings preserve prior flight-length controls; no access-category, turning/guard/door or compliance acceptance."
+    },
+    "protectedPlan": {
+      "dock": [
+        12130,
+        3400,
+        2100,
+        1950
+      ],
+      "heatPump": [
+        13000,
+        2500,
+        5500,
+        4200
+      ],
+      "eastReceiver": [
+        12500,
+        6100,
+        2000,
+        1600
+      ],
+      "eastSpill": [
+        14500,
+        6100,
+        1500,
+        1600
+      ],
+      "utilityStage": [
+        12250,
+        1200,
+        700,
+        2020
+      ]
+    },
+    "pavilion": {
+      "body": [
+        14500,
+        0,
+        3450,
+        2100
+      ],
+      "wallReservation": 200,
+      "divider": 100,
+      "storeBayWidth": 1650,
+      "workDepth": 1800
+    },
+    "store": {
+      "movingWidth": 950,
+      "movingHeight": 2250,
+      "doorWidth": 1000,
+      "doorHeight": 2300,
+      "settingEach": 25
+    },
+    "buffer": {
+      "movingWidth": 600,
+      "movingHeight": 2250,
+      "doorWidth": 700,
+      "doorHeight": 2300,
+      "settingEach": 25
+    }
+  },
+  "utilities": {
+    "scope": "Independent conditional grade-separated reservation only; no actual fitted route or site",
+    "topology": {
+      "selected": "Split before pavilion wet machinery; keep direct house cold and indoor cuts",
+      "nodesAndEdges": [
+        [
+          "provider",
+          "B0",
+          "source"
+        ],
+        [
+          "B0",
+          "U-Lodge",
+          "utility"
+        ],
+        [
+          "U-Lodge",
+          "U-house",
+          "utility-restriction"
+        ],
+        [
+          "U-house",
+          "utility-cold",
+          "utility-indoor-cut"
+        ],
+        [
+          "B0",
+          "P-Lodge",
+          "plant-family"
+        ],
+        [
+          "P-Lodge",
+          "P-split",
+          "plant-family-restriction"
+        ],
+        [
+          "P-split",
+          "P-house",
+          "house-cold-branch"
+        ],
+        [
+          "P-house",
+          "house-cold",
+          "house-indoor-cut"
+        ],
+        [
+          "P-split",
+          "P-pavilion",
+          "pavilion-cold-branch"
+        ],
+        [
+          "P-pavilion",
+          "pavilion-cold",
+          "pavilion-local-cut"
+        ]
+      ],
+      "existingHousePressureAxes": [
+        [
+          10080,
+          -90,
+          450
+        ],
+        [
+          10285,
+          -90,
+          570
+        ]
+      ],
+      "axisScope": "Retained comparative under-sill faces; actual provider location and complete geographic branch routes remain held.",
+      "independentHouseIndoorCutsRequired": true,
+      "selectedInterbuildingWetLegs": 4,
+      "dutyLpm": {
+        "utility": 20,
+        "plantFamily": 45,
+        "shared": 65,
+        "arithmeticConsistent": true,
+        "actualHousePavilionSplit": null,
+        "explanation": "45 L/min combined family demand, not 45 duplicated per branch"
+      },
+      "states": {
+        "all-open": [
+          "utility-cold",
+          "house-cold",
+          "pavilion-cold"
+        ],
+        "pavilion-isolated": [
+          "utility-cold",
+          "house-cold"
+        ],
+        "house-isolated": [
+          "utility-cold",
+          "pavilion-cold"
+        ],
+        "utility-isolated": [
+          "house-cold",
+          "pavilion-cold"
+        ],
+        "plant-family-isolated": [
+          "utility-cold"
+        ],
+        "source-isolated": []
+      },
+      "alternative": {
+        "description": "Common cold feed through pavilion then back to house; fifth crossing",
+        "interbuildingWetLegs": 5,
+        "states": {
+          "all-open": [
+            "utility-cold",
+            "house-cold",
+            "pavilion-cold"
+          ],
+          "pavilion-isolated": [
+            "utility-cold"
+          ],
+          "house-isolated": [
+            "utility-cold",
+            "pavilion-cold"
+          ],
+          "utility-isolated": [
+            "house-cold",
+            "pavilion-cold"
+          ],
+          "plant-family-isolated": [
+            "utility-cold"
+          ],
+          "source-isolated": []
+        },
+        "rejected": true
+      },
+      "sourcePressure": {
+        "actualSourceCurve": null,
+        "actualDatum": null,
+        "actualMax": null,
+        "accepted": false,
+        "historicalComparisonOnly": {
+          "minDynamicBar": 3.5,
+          "maxTotalGaugeBar": 9,
+          "utilityUpperLpm": 92.72291795609985,
+          "plantFamilyUpperLpm": 225.82585780446814,
+          "pairedUpperLpm": 318.548775760568,
+          "oldReceiverLpm": 101.179931,
+          "oldPlantReceiverShortfallLpm": 124.64592680446815,
+          "oldPlantReceiverRejected": true,
+          "basis": "Cd ≤1, largest historical aperture, 10.1 bar absolute vs zero absolute; density 990, unmeasured source envelope, not site capacity"
+        }
+      },
+      "eachWetLegRequires": [
+        "independent pavilion-side cut",
+        "independent indoor cut",
+        "positive zero-energy/pressure/temperature proof",
+        "individual safe drain and retained end blank",
+        "do not isolate directly sensing relief"
+      ],
+      "dryBranchRequires": [
+        "independent isolation",
+        "zero-energy and auto-restart prevention",
+        "separate protected route and supports"
+      ]
+    },
+    "wet": {
+      "widthBeforeSetting": 340,
+      "effectiveWidth": 360,
+      "runs": [
+        {
+          "from": [
+            14500,
+            700
+          ],
+          "to": [
+            12800,
+            700
+          ],
+          "length": 1700,
+          "envelope": [
+            12620,
+            520,
+            2060,
+            360
+          ]
+        },
+        {
+          "from": [
+            12800,
+            700
+          ],
+          "to": [
+            12800,
+            5750
+          ],
+          "length": 5050,
+          "envelope": [
+            12620,
+            520,
+            360,
+            5410
+          ]
+        }
+      ],
+      "terminalRuns": [
+        {
+          "from": [
+            12800,
+            5750
+          ],
+          "to": [
+            12400,
+            5750
+          ],
+          "length": 400,
+          "envelope": [
+            12220,
+            5570,
+            760,
+            360
+          ]
+        }
+      ],
+      "protectedIntersections": {
+        "dock": [
+          2520,
+          -850
+        ],
+        "heatPump": [
+          1620,
+          20
+        ],
+        "eastReceiver": [
+          5220,
+          170
+        ],
+        "eastSpill": [
+          5220,
+          1529.4770348063419
+        ],
+        "utilityStage": [
+          320,
+          -330
+        ]
+      },
+      "heatPumpPlanClear": true,
+      "crossings": [
+        {
+          "id": "Utility stage",
+          "centrelineLength": 2020,
+          "actualVerticalClearance": null,
+          "coverAndFoundationProof": false
+        },
+        {
+          "id": "retained dock",
+          "centrelineLength": 1950,
+          "actualVerticalClearance": null,
+          "coverAndFoundationProof": false
+        },
+        {
+          "id": "pedestrian approach",
+          "planClearance": 3345,
+          "actualVerticalClearance": null,
+          "carrier": false,
+          "coverAndFoundationProof": false
+        }
+      ],
+      "northPocket": 750,
+      "stageDockGap": 180,
+      "chamberBetweenStageAndDockReserve": -420,
+      "northPocketMastReserve": 100,
+      "turnChamber": [
+        12500,
+        400,
+        600,
+        600
+      ],
+      "northMast": [
+        12120,
+        5400,
+        200,
+        650
+      ],
+      "operator": {
+        "centre": [
+          12650,
+          5750
+        ],
+        "radius": 300
+      },
+      "operatorBodyMargins": {
+        "mast": 30,
+        "wall": 260,
+        "dock": 100,
+        "heatPump": 50,
+        "eastReceiver": 50
+      },
+      "endpointMargins": {
+        "turnToStage": 200,
+        "turnToHouse": 500,
+        "turnToPavilion": 1400,
+        "turnToCargo": 1456.0219778561036,
+        "mastToDock": 50,
+        "mastToReceiver": 186.81541692269406,
+        "mastToWeather": 30,
+        "mastToHeatPump": 680
+      },
+      "southPull": {
+        "length": 5050,
+        "necessaryDraw": 5375,
+        "sweep": [
+          12500,
+          -4675,
+          600,
+          5555
+        ],
+        "firstRest": [
+          12500,
+          -4675,
+          600,
+          5050
+        ],
+        "oldDraw": {
+          "necessaryDraw": 5150,
+          "firstRest": [
+            12500,
+            -4450,
+            600,
+            5050
+          ],
+          "turnReserve": -200,
+          "rejected": true
+        },
+        "addedDraw": 225,
+        "firstRestToRetainedTurn": 25,
+        "protectedMargins": {
+          "dock": 2520,
+          "heatPump": 1620,
+          "eastReceiver": 5220,
+          "eastSpill": 5404.479623423517,
+          "utilityStage": 320
+        },
+        "walkwayClearance": 75,
+        "cargoClearance": 1400,
+        "declaredPlanClear": true,
+        "actualBodyToolSupport": null,
+        "actualSiteProof": false
+      },
+      "northPull": {
+        "sweep": [
+          12500,
+          5570,
+          600,
+          5330
+        ],
+        "firstRest": [
+          12500,
+          5850,
+          600,
+          5050
+        ],
+        "protectedMargins": {
+          "dock": 220,
+          "heatPump": -100,
+          "eastReceiver": -600,
+          "eastSpill": 1400,
+          "utilityStage": 2350
+        },
+        "rejected": true
+      },
+      "fan": {
+        "runs": [
+          {
+            "from": [
+              12400,
+              5750
+            ],
+            "to": [
+              12550,
+              5750
+            ],
+            "length": 150,
+            "envelope": [
+              12230,
+              5580,
+              490,
+              340
+            ]
+          },
+          {
+            "from": [
+              12550,
+              5750
+            ],
+            "to": [
+              12550,
+              4600
+            ],
+            "length": 1150,
+            "envelope": [
+              12380,
+              4430,
+              340,
+              1490
+            ]
+          }
+        ],
+        "centreZ": 3400,
+        "lowerBandZ": 3260,
+        "endAxis": [
+          12550,
+          4600
+        ],
+        "endNearWeatherReserve": 219.58369439657383,
+        "endNearHPReserve": 209.58369439657383,
+        "ports": [
+          {
+            "id": "dhw-hot",
+            "centre": [
+              12000,
+              4335,
+              2425
+            ],
+            "jacketOD": 74,
+            "rawRadialAfterSetting": 8
+          },
+          {
+            "id": "dhw-return",
+            "centre": [
+              12000,
+              4495,
+              2425
+            ],
+            "jacketOD": 67,
+            "rawRadialAfterSetting": 11.5
+          },
+          {
+            "id": "heating-flow-secondary",
+            "centre": [
+              12000,
+              4705,
+              2425
+            ],
+            "jacketOD": 84,
+            "rawRadialAfterSetting": 3
+          },
+          {
+            "id": "heating-return-secondary",
+            "centre": [
+              12000,
+              4865,
+              2425
+            ],
+            "jacketOD": 84,
+            "rawRadialAfterSetting": 3
+          }
+        ],
+        "lowestPortReserveToDoorHead": 60,
+        "portReserveToSpring": 60,
+        "exteriorPrimaryRawFit": false,
+        "actualMastTransition": false,
+        "actualFanDown": false,
+        "actualFittedSpools": false,
+        "actualAccessAndRest": false,
+        "actualWetReceiving": false,
+        "explanation": "Short terminal silhouette only; independent supports, fan-down, tool sweeps, local thermal transition and overhead containment remain held. No masonry/RC penetration."
+      },
+      "renewal": [
+        "Isolate one leg at both ends; prevent restart and prove zero pressure/temperature/energy.",
+        "Drain to qualified independent receiver; cap retained siblings and preserve directly sensing relief.",
+        "Open both endpoint chambers from separate dry work fields; establish independent captured support before releasing any joint.",
+        "Withdraw the whole joint-free straight north spool south through reserved lane; no inaccessible intermediate union below Utility stage/dock; place on independent rated first rest.",
+        "Return, recapture, remake supported joints, inspect covers/thermal/weather closes and pass qualified pressure/leak proof."
+      ],
+      "completeRouteProved": false
+    },
+    "dry": {
+      "runs": [
+        {
+          "from": [
+            17500,
+            2100
+          ],
+          "to": [
+            17500,
+            2300
+          ],
+          "length": 200,
+          "envelope": [
+            17380,
+            1980,
+            240,
+            440
+          ]
+        },
+        {
+          "from": [
+            17500,
+            2300
+          ],
+          "to": [
+            19700,
+            2300
+          ],
+          "length": 2200,
+          "envelope": [
+            17380,
+            2180,
+            2440,
+            240
+          ]
+        },
+        {
+          "from": [
+            19700,
+            2300
+          ],
+          "to": [
+            19700,
+            -6500
+          ],
+          "length": 8800,
+          "envelope": [
+            19580,
+            -6620,
+            240,
+            9040
+          ]
+        },
+        {
+          "from": [
+            19700,
+            -6500
+          ],
+          "to": [
+            4500,
+            -6500
+          ],
+          "length": 15200,
+          "envelope": [
+            4380,
+            -6620,
+            15440,
+            240
+          ]
+        },
+        {
+          "from": [
+            4500,
+            -6500
+          ],
+          "to": [
+            4500,
+            -450
+          ],
+          "length": 6050,
+          "envelope": [
+            4380,
+            -6620,
+            240,
+            6290
+          ]
+        }
+      ],
+      "nearestWetClearance": 2915.4759474226503,
+      "southRestClearance": 1705,
+      "cargoClearance": 1630,
+      "protectedMargins": {
+        "dock": 3298.92406702549,
+        "heatPump": 80,
+        "eastReceiver": 4672.986197283275,
+        "eastSpill": 3930.241722846064,
+        "utilityStage": 4430
+      },
+      "terminal": [
+        4500,
+        -450
+      ],
+      "actualEntryAndCable": null,
+      "actualSupport": false,
+      "commonReceiver": false
+    },
+    "walkway": {
+      "wetPlan": 3345,
+      "dryPlan": 55,
+      "southPull": 75,
+      "northPull": 6518.322253463693,
+      "turn": 4925,
+      "northMast": 7025.455501246876,
+      "carrier": false,
+      "sharedStructure": false,
+      "verticalCrossingQualified": false
+    },
+    "adverse": [
+      {
+        "caseId": "source pressure/datum absent",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "failed/missing aperture or bypass",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "stored inventory and failed nonreturn",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "blocked primary independent relief",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "submerged receiving or common obstruction",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "loss of frost/heat power",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "wet jet into electrical route",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "crossing foundation/cover not accessible",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "blocked dry retreat or wet service access",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "no captured support or first rest",
+        "accepted": false,
+        "credit": "WITHHELD"
+      },
+      {
+        "caseId": "pavement/cover/load failure",
+        "accepted": false,
+        "credit": "WITHHELD"
+      }
+    ],
+    "explicitHolds": [
+      "sourceCurve",
+      "sourcePressureDatum",
+      "measuredMaxSource",
+      "jointSourceDistribution",
+      "exteriorGrade",
+      "groundwater",
+      "actualFoundations",
+      "crossingSection",
+      "frostAndLoss",
+      "wetPartsAndToolSweeps",
+      "pressureAndMaterialAcceptance",
+      "thermalTransition",
+      "dryEntryAndCable",
+      "actualIsolationAndDrain",
+      "positiveSupportAndRest",
+      "receiverAndWarning",
+      "storedInventory"
+    ],
+    "siteAccepted": false,
+    "physicalAccepted": false,
+    "completeRouteProved": false
+  },
+  "access": {
+    "scope": "Conditional plan envelopes, not fitted access, site, support transfer or construction",
+    "house": [
+      0,
+      0,
+      12000,
+      12000
+    ],
+    "frontDoor": {
+      "centre": 6000,
+      "width": 1800,
+      "spring": 2550,
+      "head": 2850
+    },
+    "frontLandingRun": 1500,
+    "frontLandingDrop": 30,
+    "sourceApproach": {
+      "authoredExteriorGrade": -1800,
+      "front": {
+        "rise": 1800,
+        "slope": 20,
+        "slopingRun": 36000,
+        "flights": [
+          9000,
+          9000,
+          9000,
+          9000
+        ],
+        "landingLength": 1200,
+        "landings": 5,
+        "totalStraightReservation": 42000
+      },
+      "garden": {
+        "terrace": -152.5,
+        "rise": 1647.5,
+        "slope": 20,
+        "slopingRun": 32950,
+        "flights": [
+          8000,
+          8000,
+          8000,
+          8000,
+          950
+        ],
+        "landingLength": 1200,
+        "landings": 6,
+        "totalStraightReservation": 40150
+      },
+      "clearWidthReservation": 1200,
+      "supersededD1300Comparison": {
+        "authoredExteriorGrade": -1300,
+        "front": {
+          "rise": 1300,
+          "slope": 20,
+          "slopingRun": 26000,
+          "flights": [
+            9000,
+            9000,
+            8000
+          ],
+          "landingLength": 1200,
+          "landings": 4,
+          "totalStraightReservation": 30800
+        },
+        "garden": {
+          "terrace": -152.5,
+          "rise": 1147.5,
+          "slope": 20,
+          "slopingRun": 22950,
+          "flights": [
+            8000,
+            8000,
+            6950
+          ],
+          "landingLength": 1200,
+          "landings": 4,
+          "totalStraightReservation": 27750
+        },
+        "clearWidthReservation": 1200,
+        "scope": "Finite authored plot reservation, not a compliant access design or available site. Guards, edge protection, turning/door/approach geometry and actual access category remain to qualify. Court/loggia not credited as protected final exit."
+      },
+      "scope": "D1800 is ONE pre-site comparator exterior/solum basis, not a surveyed plot or adopted foundation. Actual derived flights/landings preserve prior flight-length controls; no access-category, turning/guard/door or compliance acceptance."
+    },
+    "pavilion": {
+      "body": [
+        14500,
+        0,
+        3450,
+        2100
+      ],
+      "working": [
+        14500,
+        -1800,
+        3450,
+        1800
+      ]
+    },
+    "walkway": {
+      "centres": [
+        [
+          6000,
+          -1500
+        ],
+        [
+          6000,
+          -5500
+        ],
+        [
+          18775,
+          -5500
+        ],
+        [
+          18775,
+          550
+        ]
+      ],
+      "clearWidth": 1200,
+      "outerWidth": 1450,
+      "settingEach": 25,
+      "proposedClearHeadroom": 2300,
+      "postWidth": 75,
+      "postOffset": 675,
+      "postStations": [
+        {
+          "segment": 0,
+          "at": 1200
+        },
+        {
+          "segment": 0,
+          "at": 2700
+        },
+        {
+          "segment": 1,
+          "at": 1500
+        },
+        {
+          "segment": 1,
+          "at": 4500
+        },
+        {
+          "segment": 1,
+          "at": 7500
+        },
+        {
+          "segment": 1,
+          "at": 10500
+        },
+        {
+          "segment": 1,
+          "at": 12000
+        },
+        {
+          "segment": 2,
+          "at": 1500
+        },
+        {
+          "segment": 2,
+          "at": 3500
+        },
+        {
+          "segment": 2,
+          "at": 5400
+        }
+      ],
+      "independentSupport": true,
+      "sharedStructure": false,
+      "enclosed": false,
+      "utilityCarrier": false,
+      "roofRunoffToExistingReceiver": false,
+      "siteGradeZ": null,
+      "actualStructure": null,
+      "actualRoofReceiver": null,
+      "actualFoundation": null,
+      "pathLength": 22825,
+      "segments": [
+        {
+          "a": [
+            6000,
+            -1500
+          ],
+          "b": [
+            6000,
+            -5500
+          ],
+          "length": 4000
+        },
+        {
+          "a": [
+            6000,
+            -5500
+          ],
+          "b": [
+            18775,
+            -5500
+          ],
+          "length": 12775
+        },
+        {
+          "a": [
+            18775,
+            -5500
+          ],
+          "b": [
+            18775,
+            550
+          ],
+          "length": 6050
+        }
+      ],
+      "clearBands": [
+        [
+          5400,
+          -6100,
+          1200,
+          5200
+        ],
+        [
+          5400,
+          -6100,
+          13975,
+          1200
+        ],
+        [
+          18175,
+          -6100,
+          1200,
+          7250
+        ]
+      ],
+      "outerBands": [
+        [
+          5250,
+          -6250,
+          1500,
+          5500
+        ],
+        [
+          5250,
+          -6250,
+          14275,
+          1500
+        ],
+        [
+          18025,
+          -6250,
+          1500,
+          7550
+        ]
+      ],
+      "postEnvelopeRectangles": [
+        [
+          5262.5,
+          -2762.5,
+          125,
+          125
+        ],
+        [
+          6612.5,
+          -2762.5,
+          125,
+          125
+        ],
+        [
+          5262.5,
+          -4262.5,
+          125,
+          125
+        ],
+        [
+          6612.5,
+          -4262.5,
+          125,
+          125
+        ],
+        [
+          7437.5,
+          -6237.5,
+          125,
+          125
+        ],
+        [
+          7437.5,
+          -4887.5,
+          125,
+          125
+        ],
+        [
+          10437.5,
+          -6237.5,
+          125,
+          125
+        ],
+        [
+          10437.5,
+          -4887.5,
+          125,
+          125
+        ],
+        [
+          13437.5,
+          -6237.5,
+          125,
+          125
+        ],
+        [
+          13437.5,
+          -4887.5,
+          125,
+          125
+        ],
+        [
+          16437.5,
+          -6237.5,
+          125,
+          125
+        ],
+        [
+          16437.5,
+          -4887.5,
+          125,
+          125
+        ],
+        [
+          17937.5,
+          -6237.5,
+          125,
+          125
+        ],
+        [
+          17937.5,
+          -4887.5,
+          125,
+          125
+        ],
+        [
+          19387.5,
+          -4062.5,
+          125,
+          125
+        ],
+        [
+          18037.5,
+          -4062.5,
+          125,
+          125
+        ],
+        [
+          19387.5,
+          -2062.5,
+          125,
+          125
+        ],
+        [
+          18037.5,
+          -2062.5,
+          125,
+          125
+        ],
+        [
+          19387.5,
+          -162.5,
+          125,
+          125
+        ],
+        [
+          18037.5,
+          -162.5,
+          125,
+          125
+        ]
+      ],
+      "postMinClear": 12.5,
+      "postOuterReserve": 12.5,
+      "frontJoinReserve": 275,
+      "eastArrivalGap": 75,
+      "exclusionGaps": {
+        "dock": 4312.283135789039,
+        "heatPump": 1175,
+        "eastReceiver": 5930.302259331595,
+        "eastSpill": 5184.6664960436765,
+        "utilityStage": 5050,
+        "wetSouthPull": 50,
+        "wetSouthTurn": 4900,
+        "wetNorthMast": 7000.455501246876,
+        "wetRun0": 3320,
+        "wetRun1": 5020,
+        "dryRun0": 766.4701510480353,
+        "dryRun1": 855,
+        "dryRun2": 30,
+        "dryRun3": 105,
+        "dryRun4": 605,
+        "house": 725,
+        "pavilion": 50,
+        "working": 50
+      },
+      "sourceRamp": {
+        "rise": 1800,
+        "slope": 20,
+        "slopingRun": 36000,
+        "flights": [
+          9000,
+          9000,
+          9000,
+          9000
+        ],
+        "landingLength": 1200,
+        "landings": 5,
+        "totalStraightReservation": 42000
+      },
+      "frontDatumQualified": false,
+      "coveredFromThresholdProved": false,
+      "pedestrianAccessPermission": false,
+      "endUse": "Open-sided canopy ends at independent east-side arrival; dry graded final approach to controlled south doors remains held."
+    },
+    "controlledApproach": {
+      "centres": [
+        [
+          18775,
+          -1450
+        ],
+        [
+          17800,
+          -1450
+        ]
+      ],
+      "waitingCentre": [
+        17800,
+        -1450
+      ],
+      "waitBand": [
+        17475,
+        -1775,
+        1625,
+        650
+      ],
+      "waitRadius": 325,
+      "waitToCargo": {
+        "store": 1450.2155012273176,
+        "buffer": 50
+      },
+      "waitToProtected": {
+        "dock": 5543.271724691604,
+        "heatPump": 3600,
+        "eastReceiver": 7788.529932111351,
+        "eastSpill": 7349.025359327156,
+        "utilityStage": 5062.361791734494,
+        "wetSouthPull": 4350,
+        "wetSouthTurn": 4608.168462294459,
+        "wetNorthMast": 8290.626855505243,
+        "wetRun0": 3218.1543287361455,
+        "wetRun1": 4761.548861131577,
+        "dryRun0": 3080,
+        "dryRun1": 3280,
+        "dryRun2": 455,
+        "dryRun3": 4580,
+        "dryRun4": 12830,
+        "house": 5564.387265166013,
+        "pavilion": 1100
+      },
+      "onFinalLeg": true,
+      "finalLinkCovered": false,
+      "actualGradeContinuity": null,
+      "doorIngressHeld": true
+    },
+    "cargo": {
+      "homeOffsetY": 1385,
+      "restOffsetY": -600,
+      "waitingOffsetX": -150,
+      "waitingOffsetY": -1450,
+      "personDiameter": 600,
+      "actorGap": 25,
+      "independentReceivingSupport": true,
+      "simultaneousExchanges": false,
+      "actualSupport": null,
+      "actualRatedLoad": null,
+      "actualDoorKit": null,
+      "equipment": {
+        "store": {
+          "bay": [
+            14700,
+            200,
+            1650,
+            1700
+          ],
+          "doorCentre": 15525,
+          "home": [
+            15525,
+            1385
+          ],
+          "firstRest": [
+            15525,
+            -600
+          ],
+          "bodyHome": [
+            15025,
+            885,
+            1000,
+            1000
+          ],
+          "bodyRest": [
+            15025,
+            -1100,
+            1000,
+            1000
+          ],
+          "actorHome": [
+            15200,
+            210,
+            650,
+            650
+          ],
+          "actorRest": [
+            15200,
+            -1775,
+            650,
+            650
+          ],
+          "bodySwept": [
+            15025,
+            -1100,
+            1000,
+            2985
+          ],
+          "actorSwept": [
+            15200,
+            -1775,
+            650,
+            2635
+          ],
+          "doorWidthReserve": 0,
+          "doorHeightReserve": 0,
+          "actorWidthReserve": 350,
+          "cargoHomeReserve": 15,
+          "actorHomeReserve": 10,
+          "cargoRestReserve": 100,
+          "actorRestReserve": 25,
+          "sideActorReserve": -325,
+          "sideBySideActorFits": false,
+          "clearSouthFace": 100,
+          "cargoToWalkway": 1975,
+          "actorToWalkway": 2150,
+          "operationExclusionGaps": {
+            "dock": 1685.9208047130646,
+            "heatPump": 590,
+            "eastReceiver": 4222.56989348027,
+            "eastSpill": 4190,
+            "utilityStage": 2050,
+            "wetSouthPull": 1900,
+            "wetSouthTurn": 1900,
+            "wetNorthMast": 4410.341024092736,
+            "wetRun0": 320,
+            "wetRun1": 2020,
+            "dryRun0": 1333.326175850263,
+            "dryRun1": 1361.7407832756633,
+            "dryRun2": 3530,
+            "dryRun3": 4580,
+            "dryRun4": 10380
+          },
+          "minimumClearWorkingDepth": 1775,
+          "actualTransferPermission": false
+        },
+        "buffer": {
+          "bay": [
+            16450,
+            200,
+            1300,
+            1700
+          ],
+          "doorCentre": 17100,
+          "home": [
+            17100,
+            1385
+          ],
+          "firstRest": [
+            17100,
+            -600
+          ],
+          "bodyHome": [
+            16775,
+            1060,
+            650,
+            650
+          ],
+          "bodyRest": [
+            16775,
+            -925,
+            650,
+            650
+          ],
+          "actorHome": [
+            16775,
+            385,
+            650,
+            650
+          ],
+          "actorRest": [
+            16775,
+            -1600,
+            650,
+            650
+          ],
+          "bodySwept": [
+            16775,
+            -925,
+            650,
+            2635
+          ],
+          "actorSwept": [
+            16775,
+            -1600,
+            650,
+            2635
+          ],
+          "doorWidthReserve": 50,
+          "doorHeightReserve": 0,
+          "actorWidthReserve": 50,
+          "cargoHomeReserve": 190,
+          "actorHomeReserve": 185,
+          "cargoRestReserve": 275,
+          "actorRestReserve": 200,
+          "sideActorReserve": -325,
+          "sideBySideActorFits": false,
+          "clearSouthFace": 275,
+          "cargoToWalkway": 575,
+          "actorToWalkway": 575,
+          "operationExclusionGaps": {
+            "dock": 3030.0163665682708,
+            "heatPump": 765,
+            "eastReceiver": 4919.4640761158325,
+            "eastSpill": 4432.883466399721,
+            "utilityStage": 3800,
+            "wetSouthPull": 3650,
+            "wetSouthTurn": 3650,
+            "wetNorthMast": 5759.7320594820985,
+            "wetRun0": 2070,
+            "wetRun1": 3770,
+            "dryRun0": 245,
+            "dryRun1": 445,
+            "dryRun2": 2130,
+            "dryRun3": 4755,
+            "dryRun4": 12130
+          },
+          "minimumClearWorkingDepth": 1600,
+          "actualTransferPermission": false
+        }
+      },
+      "minimumClearWorkingDepth": 1775,
+      "independentReceivingSupportQualified": false,
+      "actualOccupancyPermission": false,
+      "safeCargoMovementPermission": false
+    },
+    "passedDeclaredGeometry": true,
+    "diagnostics": [],
+    "holds": [
+      "Surveyed grade and front approach tie remain held; a horizontal plan cannot substitute for the D1800 comparison of 36000 sloping run and five landings.",
+      "Independent roof, structure, foundations and runoff receiving remain held; no utility carrier/receiver or excavated footing is credited.",
+      "Door, loaded guide, actual part/support geometry and pressure-safe receiving are not selected; straight draw uses an ahead actor reservation, not the demonstrably too narrow centred side-by-side lane.",
+      "A separate walkway reaches the dry arrival only. No simultaneous personnel ingress through an occupied cargo door, nor crossing of an open clearing task, is credited."
+    ],
+    "completeAccessProved": false,
+    "operationalPermission": false
+  },
+  "aperture": {
+    "current": {
+      "method": "ccr-plant-pavilion-aperture/1",
+      "units": "mm",
+      "sources": {
+        "plan": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "occupied": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "proposal": "f59ec7e5c94ce87f89938c23783717f1763700de",
+        "implementation": "42cd849964a2e070eaa652d9c72b5c4b24811ee3",
+        "compiler": "b3ff34a3d9f88bf24b653dcb1d3bdc751063522f",
+        "cli": "67d2a761442122feecc79de72a098b3f21ad905e"
+      },
+      "caseDigest": "292efca2e3d4878081838b5c467bd58a7fdc1d25536f04a67521a9c06f0af5ab",
+      "draftDigest": "7926bab381f2acfecc9fcfbe71cd2051601af7610ecd81fb5c8dfd125814d5ce",
+      "openingId": "GROUND/plant-replacement",
+      "hostWallId": "GROUND/outer-east",
+      "rawY": [
+        3900,
+        5300
+      ],
+      "centreMargins": [
+        425,
+        425
+      ],
+      "sleeveMargins": [
+        370,
+        370
+      ],
+      "siblingMargin": 30,
+      "cargoWidth": 1000,
+      "cargoSurplus": 400,
+      "status": "RAW_GEOMETRY_ONLY",
+      "projection": [
+        {
+          "y": 4335,
+          "sleeveDiameter": 110
+        },
+        {
+          "y": 4495,
+          "sleeveDiameter": 110
+        },
+        {
+          "y": 4705,
+          "sleeveDiameter": 110
+        },
+        {
+          "y": 4865,
+          "sleeveDiameter": 110
+        }
+      ],
+      "fittedClearance": null,
+      "physicalAcceptance": false,
+      "siteAcceptance": false
+    },
+    "edit": {
+      "method": "ccr-plant-pavilion-aperture/1",
+      "units": "mm",
+      "sources": {
+        "plan": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "occupied": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "proposal": "f59ec7e5c94ce87f89938c23783717f1763700de",
+        "implementation": "42cd849964a2e070eaa652d9c72b5c4b24811ee3",
+        "compiler": "b3ff34a3d9f88bf24b653dcb1d3bdc751063522f",
+        "cli": "67d2a761442122feecc79de72a098b3f21ad905e"
+      },
+      "caseDigest": "ec5f7aa599ef1599deaa359441fac37147d3b49275105e0653728e9ea2f05d02",
+      "draftDigest": "3ed4e47dd9b8d4d6ae5194572b8fea0b30c62f926628831b581dc939d0ec9a14",
+      "openingId": "GROUND/plant-replacement",
+      "hostWallId": "GROUND/outer-east",
+      "rawY": [
+        4000,
+        5200
+      ],
+      "centreMargins": [
+        325,
+        325
+      ],
+      "sleeveMargins": [
+        270,
+        270
+      ],
+      "siblingMargin": 30,
+      "cargoWidth": 1000,
+      "cargoSurplus": 200,
+      "status": "RAW_GEOMETRY_ONLY",
+      "projection": [
+        {
+          "y": 4335,
+          "sleeveDiameter": 110
+        },
+        {
+          "y": 4495,
+          "sleeveDiameter": 110
+        },
+        {
+          "y": 4705,
+          "sleeveDiameter": 110
+        },
+        {
+          "y": 4865,
+          "sleeveDiameter": 110
+        }
+      ],
+      "fittedClearance": null,
+      "physicalAcceptance": false,
+      "siteAcceptance": false
+    },
+    "adverse": {
+      "method": "ccr-plant-pavilion-aperture/1",
+      "units": "mm",
+      "sources": {
+        "plan": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "occupied": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "proposal": "f59ec7e5c94ce87f89938c23783717f1763700de",
+        "implementation": "42cd849964a2e070eaa652d9c72b5c4b24811ee3",
+        "compiler": "b3ff34a3d9f88bf24b653dcb1d3bdc751063522f",
+        "cli": "67d2a761442122feecc79de72a098b3f21ad905e"
+      },
+      "caseDigest": "6d57af484593a4c0d2d8c1194b9e3fd6ae220378068595a2bef400f28b3972af",
+      "draftDigest": "4d042e8fc84d19016e4ab533d9f93a12cba29739742df3c155dec038f5d7b7f2",
+      "openingId": "GROUND/plant-replacement",
+      "hostWallId": "GROUND/outer-east",
+      "rawY": [
+        4300,
+        4900
+      ],
+      "centreMargins": [
+        25,
+        25
+      ],
+      "sleeveMargins": [
+        -30,
+        -30
+      ],
+      "siblingMargin": 30,
+      "cargoWidth": 1000,
+      "cargoSurplus": -400,
+      "status": "WITHHELD",
+      "projection": null,
+      "fittedClearance": null,
+      "physicalAcceptance": false,
+      "siteAcceptance": false
+    },
+    "vertical": {
+      "lower": 60,
+      "upper": 60
+    },
+    "services": [
+      "dhw-hot",
+      "dhw-return",
+      "heating-flow",
+      "heating-return"
+    ],
+    "jacketOD": [
+      74,
+      67,
+      84,
+      84
+    ],
+    "internalRawRadialAfterSetting": [
+      8,
+      11.5,
+      3,
+      3
+    ],
+    "exteriorPrimaryOD": 134,
+    "actualThermalTransition": null
+  },
+  "completeGeometry": false,
+  "physicalAcceptance": false,
+  "siteAcceptance": false,
+  "adoptedHouse": false,
+  "storedInventory": null,
+  "actualReactions": null,
+  "holds": [
+    "site datum, plot, entry pressure and independent passive receiving",
+    "real supported wet/drained apparatus and complete product/tools",
+    "frost/thermal/material, external load/separation/support and complete containment",
+    "actual indoor rerouting and cut cold-tree connection, occupied and structure reconciliation"
+  ]
+}
