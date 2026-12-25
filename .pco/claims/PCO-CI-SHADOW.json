@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T13:29:18.000Z",
-  "expiresAt": "2026-12-25T16:29:18.000Z",
+  "heartbeatAt": "2026-12-25T13:40:48.000Z",
+  "expiresAt": "2026-12-25T16:40:48.000Z",
   "checkpoint": {
-    "evidence": "Merged #1871 0d9940a8. Single manual 51782333863 attempt 1, RH oracle passed 13:19:22 UTC. Logged counts 1115 tests, 1110 passed, 5 skipped equal four shards. STR missing, monolith pending, no authenticated parity.",
+    "evidence": "Merged #1871 0d9940a8. Single manual 51782333863 attempt 1, 13:40 UTC serial comparison executing. Six successful receipts including full RH, STR failure, no promotion.",
     "next": "Observe existing run only. Capture actual job and parity outcome, keep gates unchanged and hand off."
   },
   "branch": "work/pco-ci-shadow-20261225",
