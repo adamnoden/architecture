@@ -4,6 +4,7 @@ import { defineConfig } from 'vite'
 import { candidatePlanMethod, createCandidatePlanScene } from '../../../compiler/reference-house/current-design/candidate-plan.js'
 import { readGeorgianDesignSnapshot } from '../../../compiler/reference-house/current-design/georgian-source.js'
 import { prepareRoomUseComparison } from '../../../compiler/reference-house/room-use/comparison.js'
+import { loadJoinedWallReference } from './joined-wall-reference.js'
 import { renderDrawingSceneV2Svg } from '../../../compiler/publication-drawing-v2/svg.js'
 
 const root = fileURLToPath(new URL('./', import.meta.url))
@@ -20,6 +21,7 @@ async function loadRoomUseDocument() {
   const { widthMm, depthMm } = design.envelope
   return {
     basis,
+    joinedWallReference: await loadJoinedWallReference(design),
     planSourceId: design.source.id,
     planSvg: renderDrawingSceneV2Svg(plan),
     projection: {

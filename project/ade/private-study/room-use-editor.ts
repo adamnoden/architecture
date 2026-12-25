@@ -1,4 +1,7 @@
 import source from 'virtual:ade-room-use-document'
+import { compareJoinedWallInBrowser } from './joined-wall-browser.js'
+import { regionUnionArea } from '../../../compiler/plan-slice/region-area.js'
+import { toSquareMetres } from '../../../compiler/units.js'
 import { createPlanPaperProjection } from '../../../compiler/publication-drawing/projection.js'
 import { isCurrentRoomUseEvidence } from '../../../compiler/reference-house/room-use/evidence.js'
 import { compileRoomUseSchedule, roomUseIntent, type RoomUse, type RoomUseIntent } from '../../../compiler/reference-house/room-use/intent.js'
@@ -92,6 +95,7 @@ function initialize() {
   let version = 0
   let importingVersion: number | undefined
   let reviewingVersion: number | undefined
+  let joinedRunning = false
 
   function svgElement<Tag extends keyof SVGElementTagNameMap>(tag: Tag, attributes: Record<string, string | number>) {
     const node = document.createElementNS('http://www.w3.org/2000/svg', tag)
@@ -174,6 +178,7 @@ function initialize() {
     field.disabled = restoreRequired
     button('review').disabled = restoreRequired || reviewingVersion === version
     button('import').disabled = Boolean(storageIssue)
+    button('joined-wall-run').disabled = joinedRunning || saving || importingVersion === version || reviewingVersion === version
     button('commit').disabled = !canChangeDraft('keep')
     button('download-proposal').disabled = !proposal || Boolean(storageIssue)
     button('undo').disabled = restoreRequired || (!proposal && reviewingVersion !== version && field.value === reviewBase().intent.use)
@@ -189,6 +194,14 @@ function initialize() {
     saveAvailability.textContent = hold
   }
 
+  function equalBytes(a: unknown, b: unknown) {
+    return JSON.stringify(a) === JSON.stringify(b)
+  }
+
+  function reservationText(boxes: Room['boxes']) {
+    return boxes.map(({ x, y, width, depth }) => `${x}, ${y} · ${width} × ${depth}`).join(' / ')
+  }
+
   function renderPlan() {
     const visible = proposal ?? reviewBase()
     const mode = proposal ? 'Proposed' : checkpoint.intent === null || storageIssue ? 'Accepted' : 'Kept'
@@ -197,6 +210,16 @@ function initialize() {
     status.dataset.mode = mode.toLowerCase()
     status.dataset.use = visible.intent.use
     status.textContent = `${mode} room use · ${useNames[visible.intent.use]}`
+    const rows = [visible.schedule.study, visible.schedule.cloak].map(room => {
+      const row = tableRow(room.label, [reservationText(room.boxes), `${area.format(room.nominalAreaM2)} m²`])
+      row.dataset.roomId = room.id
+      const id = document.createElement('small')
+      id.textContent = room.id
+      row.cells[0].append(id)
+      return row
+    })
+    element('current-dimensions').replaceChildren(...rows)
+    element('current-room-receipt').textContent = JSON.stringify(visible, null, 2)
   }
 
   function renderKept() {
@@ -207,7 +230,7 @@ function initialize() {
     status.dataset.kept = String(hasKept)
     status.textContent = storageIssue?.message ?? (hasKept ? `Kept room use · ${useNames[kept.intent.use]}` : 'No kept draft')
     element('kept-evidence').hidden = !hasKept
-    element('kept-evidence-rows').replaceChildren(...kept.evidence.rows.map(row => {
+    element('kept-evidence-rows').replaceChildren(...(hasKept ? kept.evidence.rows : []).map(row => {
       const item = document.createElement('li')
       item.textContent = `${row.label} · ${evidenceNames[row.state]}. ${row.reason}`
       return item
@@ -221,6 +244,9 @@ function initialize() {
     proposal = undefined
     element('review-panel').hidden = true
     element('receipt').textContent = ''
+    element('geometry-status').textContent = ''
+    element('changed-outputs').textContent = ''
+    element('proposal-status').textContent = ''
     element('schedule-rows').replaceChildren()
     element('evidence-rows').replaceChildren()
     error.textContent = ''
@@ -253,7 +279,12 @@ function initialize() {
       : `${useNames[before.intent.use]} → ${useNames[next.intent.use]} · proposed`
     const rooms = [scheduleRow(before.schedule.study, next.schedule.study), scheduleRow(before.schedule.cloak, next.schedule.cloak)]
     element('schedule-rows').replaceChildren(...rooms)
-    element('geometry-status').textContent = 'The nominal plan keeps the same room footprints, walls and openings.'
+    const sameStudyBoxes = equalBytes(before.schedule.study.boxes, next.schedule.study.boxes)
+    const sameCloak = equalBytes(before.schedule.cloak, next.schedule.cloak)
+    element('geometry-status').textContent = `Nominal Study reservation ${sameStudyBoxes ? 'byte-identical' : 'changed'}; Cloak schedule record ${sameCloak ? 'byte-identical' : 'changed'}. Walls and openings are outside this room-use operation.`
+    const changedEvidence = next.evidence.rows.filter(row => !equalBytes(row, before.evidence.rows.find(prior => prior.id === row.id)))
+    const withdrawn = next.evidence.rows.filter(row => row.state === 'withdrawn')
+    element('changed-outputs').textContent = `${changedEvidence.length} evidence rows changed; ${withdrawn.length} withdrawn. ${withdrawn.length ? 'No previous measurements or technical receipts carry into the proposed use.' : 'Only the source-bound Study comparisons apply; no installation approval.'}`
     element('evidence-rows').replaceChildren(...next.evidence.rows.map(row => {
       const beforeRow = before.evidence.rows.find(item => item.id === row.id)
       const tr = tableRow(row.label, [beforeRow ? evidenceNames[beforeRow.state] : 'Unavailable', evidenceNames[row.state]])
@@ -331,6 +362,8 @@ function initialize() {
     try {
       void propose(roomUseIntent(sourceRevision, field.value as RoomUse))
     } catch (reason) {
+      begin()
+      clearProposal()
       error.textContent = `Room use could not be reviewed. ${errorText(reason)}`
     }
   })
@@ -506,7 +539,9 @@ function initialize() {
     fileInput.value = ''
     if (!file || storageIssue || !canUseReviewBasis()) return
     const ticket = begin()
-    const expectedVersion = ++version
+    clearProposal()
+    field.value = reviewBase().intent.use
+    const expectedVersion = version
     importingVersion = expectedVersion
     renderControls()
     try {
@@ -529,6 +564,111 @@ function initialize() {
     if (event.storageArea === localStorage && (event.key === roomUseStorageKey || event.key === null)) {
       begin()
       canUseReviewBasis()
+    }
+  })
+  // Separate fixed comparison: no edit, save or import path from this specimen.
+  // The browser runs the registered transaction and plan renderer, then matches
+  // exact native compiler scenes/effects before presenting its drawings.
+  function clearJoinedComparison() {
+    element('joined-wall-results').hidden = true
+    element('joined-wall-browser-receipt').textContent = ''
+    element('joined-wall-receipt').textContent = ''
+    element('joined-wall-summary').textContent = ''
+    element('joined-wall-changes').replaceChildren()
+    element('joined-wall-controls').replaceChildren()
+    element('joined-wall-holds').replaceChildren()
+    element<HTMLImageElement>('joined-wall-before').removeAttribute('src')
+    element<HTMLImageElement>('joined-wall-after').removeAttribute('src')
+  }
+
+  function listItems(values: readonly string[]) {
+    return values.map(value => {
+      const item = document.createElement('li')
+      item.textContent = value
+      return item
+    })
+  }
+
+  // Withdrawal conceals the main shell; discard any displayed comparison too.
+  const main = document.querySelector('main')!
+  new MutationObserver(() => { if (main.hidden) clearJoinedComparison() }).observe(main, { attributes: true, attributeFilter: ['hidden'] })
+
+  button('joined-wall-run').addEventListener('click', async () => {
+    if (joinedRunning || saving || importingVersion === version || reviewingVersion === version) return
+    const ticket = begin()
+    const status = element('joined-wall-status')
+    joinedRunning = true
+    renderControls()
+    clearJoinedComparison()
+    status.textContent = 'Checking the separate private candidate…'
+    try {
+      if (!await check(ticket, sourceRevision) || !current(ticket)) return
+      const local = await compareJoinedWallInBrowser(source.joinedWallReference.input)
+      if (!await check(ticket, sourceRevision) || !current(ticket)) return
+      const native = source.joinedWallReference.receipt
+      const expected = {
+        candidateId: native.candidateId,
+        operation: native.operation,
+        before: { groundHash: native.before.groundHash, firstHash: native.before.firstHash },
+        after: { groundHash: native.after.groundHash, firstHash: native.after.firstHash },
+        changes: native.changes,
+        effects: native.effects,
+        ordinaryRejection: native.ordinaryRejection,
+        adverseRejection: native.adverseRejection,
+      }
+      if (!equalBytes(local.receipt, expected) || local.beforeSvg !== source.joinedWallReference.beforeSvg || local.afterSvg !== source.joinedWallReference.afterSvg) {
+        throw new Error('Browser geometry does not match the native candidate comparison.')
+      }
+      const format = (value: unknown) => {
+        if (Array.isArray(value) && value.every(item => typeof item === 'number')) return value.join(', ')
+        if (Array.isArray(value)) return value.map(box => `${box.x}, ${box.y} · ${box.width} × ${box.depth}`).join(' / ')
+        return String(value)
+      }
+      const rows = local.receipt.changes.map(change => {
+        const row = tableRow(change.objectId, [format(change.before), format(change.after)])
+        const field = document.createElement('small')
+        field.textContent = change.field
+        row.cells[0].append(field)
+        return row
+      })
+      element('joined-wall-changes').replaceChildren(...rows)
+      const controls = native.controls
+      const roomArea = (boxes: Room['boxes']) => toSquareMetres(regionUnionArea(boxes.map(({ x, y, width, depth }) => ({ kind: 'box2d', x, y, width, height: depth }))))
+      const areas = local.receipt.changes.filter(change => change.field === 'boxes').map(change => {
+        const before = roomArea(change.before as Room['boxes'])
+        const after = roomArea(change.after as Room['boxes'])
+        const delta = after - before
+        return `${change.objectId}: ${area.format(before)} → ${area.format(after)} m² nominal reservation (${delta >= 0 ? '+' : '−'}${area.format(Math.abs(delta))} m²).`
+      })
+      element('joined-wall-controls').replaceChildren(...listItems([
+        ...areas,
+        `Ground plan scenes ${controls.groundChanged ? 'changed' : 'unchanged'}; first-floor scenes ${controls.firstUnchanged ? 'byte-identical' : 'changed'}.`,
+        `Cloak opening row ${controls.openingRowUnchanged ? 'byte-identical' : 'changed'}; opening cutout ${controls.openingCutoutUnchanged ? 'byte-identical' : 'changed'}. Nominal aperture ${native.after.openingRow.axisIntervalMm.join('–')} mm; width ${native.after.openingRow.widthMm} mm.`,
+        `Ordinary editor rejected: ${native.ordinaryRejection.code} — ${native.ordinaryRejection.message}.`,
+        `Adverse private move rejected: ${native.adverseRejection.code} — ${native.adverseRejection.message}.`,
+      ]))
+      const hold = (domain: string, messages: readonly { code: string; message: string }[]) => messages.map(diagnostic => `${domain}: ${diagnostic.code} — ${diagnostic.message}`)
+      element('joined-wall-holds').replaceChildren(...listItems([
+        ...hold('Plan', native.planDiagnostics),
+        ...hold('Occupied services', native.occupiedServices.diagnostics),
+        ...hold('Selected water event', native.selectedWaterEvent.diagnostics),
+        `Stair correspondence: ${native.stairCorrespondence === null ? 'withheld (null)—no applicable selected discipline binding' : 'unexpected result'}.`,
+        ...Array.from(new Set(native.effects.filter(effect => effect.action === 'stale').map(effect => effect.consumerId)), id => `${id}: previous evidence is stale after the registered move.`),
+      ]))
+      element('joined-wall-summary').textContent = `${native.status} · ${native.candidateId} · Y ${native.operation.coordinateMm} mm. The browser operation matches the native plan scene bytes; occupied services and water diagnostics are from the native candidate compiler.`
+      element<HTMLImageElement>('joined-wall-before').src = `data:image/svg+xml,${encodeURIComponent(local.beforeSvg)}`
+      element<HTMLImageElement>('joined-wall-after').src = `data:image/svg+xml,${encodeURIComponent(local.afterSvg)}`
+      element('joined-wall-browser-receipt').textContent = JSON.stringify(local.receipt, null, 2)
+      element('joined-wall-receipt').textContent = JSON.stringify(native, null, 2)
+      element('joined-wall-results').hidden = false
+      status.textContent = 'Read-only comparison matches the native compiler. Technical evidence remains withheld.'
+    } catch (reason) {
+      clearJoinedComparison()
+      if (current(ticket)) status.textContent = `Comparison unavailable. ${errorText(reason)}`
+    } finally {
+      if (!current(ticket)) status.textContent = 'Comparison superseded; run again to review.'
+      joinedRunning = false
+      renderControls()
     }
   })
   renderKept()
