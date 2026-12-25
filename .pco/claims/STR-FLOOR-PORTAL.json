@@ -9,10 +9,10 @@
     "label": "court-east-positive-zerg-20261225"
   },
   "claimedAt": "2026-12-25T14:58:26.775Z",
-  "heartbeatAt": "2026-12-25T14:58:26.775Z",
-  "expiresAt": "2026-12-25T15:43:26.775Z",
+  "heartbeatAt": "2026-12-25T15:15:25.272Z",
+  "expiresAt": "2026-12-25T16:00:25.272Z",
   "branch": "work/str-court-east-positive-20261225",
-  "note": "Exact c62af924 and both Wick independent reviews; positive upper collector and independently retained rail seat/renewal; no competing integration or CI",
+  "note": "G121 midpoint: 22+48 inherited tests, live /10 native setting mutation and positive-head geometry controls pass locally; collector and fitted seat under review, no remote acceptance or competing integration. Exact recovery c62af924.",
   "predecessor": {
     "leaseId": "11769e20-bfc1-4ec5-999e-410e9b6fe023",
     "generation": 120,
