@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T11:52:15.000Z",
-  "expiresAt": "2026-12-25T14:52:15.000Z",
+  "heartbeatAt": "2026-12-25T12:05:38.000Z",
+  "expiresAt": "2026-12-25T15:05:38.000Z",
   "checkpoint": {
-    "evidence": "PR #1871 fe0c1b60 protected run 51775009627 attempt 1. Four passed, health still executing npm run check at 11:52 UTC. No rerun.",
-    "next": "Await full protected checks, re-read reviews and current main, then exact native merge-check. Shadow parity pending."
+    "evidence": "PR #1871 merged 0d9940a84ae897f5909cb67131e751c83dec3f4a, seven checks passed 51775009627 and live preflight at 12:05:17 UTC. Exact tree confirmed. Public repo with standard ubuntu-latest only.",
+    "next": "Single manual V1 comparison on adopted exact main. Read back run before any further action. No protected gate promotion."
   },
   "branch": "work/pco-ci-shadow-20261225",
   "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
