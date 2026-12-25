@@ -9,8 +9,8 @@
     "label": "court-east-loaded-zerg-20261225"
   },
   "claimedAt": "2026-12-25T15:49:56.035Z",
-  "heartbeatAt": "2026-12-25T16:10:07.360Z",
-  "expiresAt": "2026-12-25T16:55:07.360Z",
+  "heartbeatAt": "2026-12-25T16:24:48.861Z",
+  "expiresAt": "2026-12-25T17:09:48.861Z",
   "branch": "work/str-court-east-loaded-20261225",
   "note": "G122 active: exact native loaded budget, joined pin/collector signed replay, finite coform and interface checks, independent adversarial corrections. Preparing A1 and reproducible review-only checkpoint; no protected dispatch or physical approval.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "next": "Reacquire ordinary claim against fresh main, recover exact remote and Wick review. Retain pin-first 3mm local relief and 196.588/230 renewal candidate; measure independently loaded pin while seat locked, actual deflection and cheek contact, qualified actual rail/anchor/girder/support. Develop closure87 5mm relative coform, mast 44 comparison/positive lower shear and signed anchorage, actual heel and four MAT saddle details with HAD/MAT/RWT.",
       "blocker": "Collector independent closure87 fails -11.1; measured coform +3.9 conditional. Actual net mast actions, section/serviceability and lower receiving tension/shear, actual support and withdrawal task, retained girder reinforcement and site/foundation resistance not qualified. HAD/MAT/RWT reentry unadmitted; ordinary unchanged HAD auth timed out. No construction or STR closure."
     }
+  },
+  "checkpoint": {
+    "evidence": "Exact remote fa77d2510f327b4205e2e1a19b21d89eb8c0c273 fetched with tree 8cd08071d75fbb34f0bb8490be301155f41b558c and parent 78fea21d1f9d22fc6316e734786ae17282d65254; #1103 comment 8071024315; 154/154 focused + 190/190 control, full typecheck, six exact receipts; isolated HAD timeout and traced pass, broad fresh HAD 102.664s pass; no gate edits or protected dispatch.",
+    "next": "Recover exact fa77d251; independently support the pair of guide rows at 6680/6840 via real lower reversible shear/hold-down spine, derive finite stiffness/resistance and as-built fit, establish pin loaded two-cheek contact and actual wheel/load provenance before release; coordinate Wick, HAD/MAT/RWT; no merge without fresh exact review.",
+    "blocker": "44x90 free mast 122.317mm and even translational guide 5.102mm vs 3mm; compact pin conditional .031608mm axis reserve, lower through-flange/rod setting and finite closure/coform/MAT reentry rejected; no physical support, site/foundation resistance or approved renewal."
   }
 }
