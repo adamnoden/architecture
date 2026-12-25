@@ -54,3 +54,11 @@ adverse mutations and exact CLI replay. The source account records the active
 input and predecessor separately. Live engineering wrappers retain their
 designs and stages. No Study, roof, floor, public editor or physical acceptance
 decision changes.
+
+For asynchronous work, create the ticket with `plantPavilionTicket` and
+admit the reply through `currentPlantPavilionOutput`. The generic revision
+guard alone accepts a cached 1200 result returned under a fresh 600 ticket.
+The Plant guard binds the method, full case, draft and sources, then compares
+the entire reply with a fresh bounded calculation. It rejects that substitution
+and a projected result relabelled with current digests. A genuine 600 diagnostic
+remains available with its projection withdrawn.

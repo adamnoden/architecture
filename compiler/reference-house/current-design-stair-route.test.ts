@@ -294,7 +294,7 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   })
   Object.assign(rebound.bindings.implementations, {
     'compiler/reference-house/current-design/compile.ts': 'b3ff34a3d9f88bf24b653dcb1d3bdc751063522f',
-    'compiler/reference-house/current-design/plant-pavilion.ts': '38ed014eab9dc4316925aeed4067f6c5eed02029'
+    'compiler/reference-house/current-design/plant-pavilion.ts': '42cd849964a2e070eaa652d9c72b5c4b24811ee3'
   })
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)

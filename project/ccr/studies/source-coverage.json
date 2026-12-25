@@ -3820,7 +3820,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "8546a6c393671d799c9ccbcc152a4aa4ce51082d",
+    "project/ccr/studies/working-house-comparison.json": "99821361af678d4051a2868faf85024ce5f6c104",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3902,11 +3902,11 @@
     "compiler/reference-house/current-design/plant-exchange.ts": "4973c08448c9147734d8c60a0e5ba7add2213857",
     "compiler/reference-house/current-design/candidate-plan.ts": "bae1f2a09d1e5c136ec705e7c803a35f24fc10a4",
     "compiler/reference-house/current-design/assemblies/study-bay-trial.ts": "40273fe9122f7ceee0ffcb983217dd35ea223103",
-    "compiler/reference-house/current-design/plant-pavilion.ts": "38ed014eab9dc4316925aeed4067f6c5eed02029",
+    "compiler/reference-house/current-design/plant-pavilion.ts": "42cd849964a2e070eaa652d9c72b5c4b24811ee3",
     "project/ccr/studies/plant-pavilion-v1.json": "f59ec7e5c94ce87f89938c23783717f1763700de",
     "project/ccr/studies/plant-pavilion-1858.json": "25aa46ccb7bfdf8d7190b9f34fa1517680a54890",
     "project/ccr/studies/plant-pavilion-1858-result.json": "d6ca7a04d48c4ea9036e3eb20ced4c199efb16ec",
-    "project/ccr/plant-pavilion-edit-result.md": "92876c2393037a59a0997357794cc7f44797fac9",
-    "compiler/reference-house/current-design-plant-pavilion.test.ts": "5f1770176b274503a2b63d19f8c5409e2de6de14"
+    "project/ccr/plant-pavilion-edit-result.md": "8df7e9038f7e352bc21c1459661b4ff4d9ce4e2b",
+    "compiler/reference-house/current-design-plant-pavilion.test.ts": "0c2b82af050b3f39ac08919c58fdec4fe6e553e2"
   }
 }

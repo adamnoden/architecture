@@ -7,7 +7,8 @@ import { prepareCurrentDesignCompile } from './current-design/compile.js'
 import { applyDesignEdit, beginDesignEdit, editBase, loadDesignDraft, replayDesignEdit, saveDesignDraft, type EditorState } from './current-design/edit.js'
 import { readGeorgianDesignSnapshot } from './current-design/georgian-source.js'
 import { currentAnalysisOutput, runRevisionAnalysis } from './current-design/revision-analysis.js'
-import { plantPavilionTicket } from './current-design/plant-pavilion.js'
+import { resolveCurrentDesign } from './current-design/resolve.js'
+import { currentPlantPavilionOutput, plantPavilionTicket } from './current-design/plant-pavilion.js'
 
 const design = readGeorgianDesignSnapshot()
 const compiler = prepareCurrentDesignCompile(design)
@@ -78,13 +79,28 @@ test('cargo controls before sleeve overlap and a stale successful reply cannot r
   const ticket = plantPavilionTicket(current, active)
   const reply = await runRevisionAnalysis(current, ticket, new AbortController().signal, async draft =>
     compiler.plantPavilion(await compiler.readPlantPavilionCase({schema:'current-design-draft/1', design:draft})))
-  assert.ok(currentAnalysisOutput(current,ticket,reply)?.projection)
+  const resolved = resolveCurrentDesign(design)
+  const projected = currentPlantPavilionOutput(resolved,current,active,reply)
+  assert.ok(projected?.projection)
+  assert.equal(currentPlantPavilionOutput(resolved,current,null,reply), undefined)
   assert.equal(currentAnalysisOutput(current,ticket,reply)?.caseDigest, ticket.requestId)
   const altered = structuredClone(active)
   altered.aperture.settingEach++
-  assert.equal(currentAnalysisOutput(current,plantPavilionTicket(current,altered),reply), undefined)
+  assert.equal(currentPlantPavilionOutput(resolved,current,altered,reply), undefined)
   assert.throws(() => plantPavilionTicket(next,active), /not active/)
   assert.equal(currentAnalysisOutput(next,ticket,reply), undefined)
+  const narrowed = await compiler.readPlantPavilionCase(saved(next))
+  const fresh = plantPavilionTicket(next,narrowed)
+  const signal = new AbortController().signal
+  const cached = await runRevisionAnalysis(next,fresh,signal,()=>projected)
+  assert.equal(currentAnalysisOutput(next,fresh,cached), projected)
+  assert.equal(currentPlantPavilionOutput(resolved,next,narrowed,cached), undefined)
+  const actual = await runRevisionAnalysis(next,fresh,signal,()=>compiler.plantPavilion(narrowed))
+  const withheld = currentPlantPavilionOutput(resolved,next,narrowed,actual)
+  assert.equal(withheld?.status, 'WITHHELD')
+  assert.equal(withheld?.projection, null)
+  const forged = await runRevisionAnalysis(next,fresh,signal,()=>({...withheld!,projection:projected.projection}))
+  assert.equal(currentPlantPavilionOutput(resolved,next,narrowed,forged), undefined)
   assert.equal(currentAnalysisOutput(current,null,reply), undefined)
 })
 

@@ -2,7 +2,7 @@ import { isDeepStrictEqual } from 'node:util'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { sha256SemanticFingerprint as digest, stableJsonStringify as json } from '../../core/identity.js'
-import { analysisTicket } from './revision-analysis.js'
+import { analysisTicket, currentAnalysisOutput } from './revision-analysis.js'
 import { admitSavedDesignDraft, type EditorState } from './edit.js'
 import { readBoundOccupiedServices } from './occupied-services.js'
 import { resolveCurrentDesign, type CurrentDesignResolution } from './resolve.js'
@@ -108,4 +108,25 @@ export function compilePlantPavilion(resolved: CurrentDesignResolution, input: u
     projection: fits ? centresY.map(y => ({ y, sleeveDiameter })) : null,
     fittedClearance: null, physicalAcceptance: false, siteAcceptance: false,
   } as const
+}
+
+type Output = ReturnType<typeof compilePlantPavilion>
+type Reply = Parameters<typeof currentAnalysisOutput<Output>>[2]
+
+/** A matching transport ticket alone cannot establish the contents of a cached reply. */
+export function currentPlantPavilionOutput(resolved: CurrentDesignResolution, state: EditorState,
+  active: PlantPavilionCase | null, reply: Reply): Output | undefined {
+  if (!active) return undefined
+  try {
+    const ticket = plantPavilionTicket(state, active)
+    const output = currentAnalysisOutput(state, ticket, reply)
+    if (!output || output.method !== plantPavilionMethod || output.caseDigest !== ticket.requestId
+        || output.draftDigest !== digest(state.design) || !isDeepStrictEqual(output.sources, active.sources)) return undefined
+    // Recheck live sources and every derived field, including a withdrawn projection.
+    const expected = compilePlantPavilion(resolved, active)
+    return isDeepStrictEqual(output, expected) ? expected : undefined
+  } catch {
+    // Invalidated draft, settings or source. Only a fresh compile can restore evidence.
+    return undefined
+  }
 }
