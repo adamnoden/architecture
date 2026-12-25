@@ -1,36 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 38,
-  "state": "released",
-  "leaseId": "02d68540-697a-4305-a5a2-357adb5507cd",
+  "generation": 39,
+  "state": "claimed",
+  "leaseId": "14f10b06-c336-49ef-9282-cd152bba94ef",
   "holder": {
     "kind": "chatgpt",
-    "label": "work-pilot-20261220-single"
+    "label": "giga-ias-room-lighting-20261225"
   },
-  "claimedAt": "2026-12-23T02:29:54.385Z",
-  "heartbeatAt": "2026-12-23T04:01:23.884Z",
-  "expiresAt": "2026-12-23T04:01:23.884Z",
-  "branch": "work/ias-study-feed-20261223",
+  "claimedAt": "2026-12-25T11:07:44.216Z",
+  "heartbeatAt": "2026-12-25T11:07:44.216Z",
+  "expiresAt": "2026-12-25T11:52:44.216Z",
+  "branch": "work/giga-ias-room-lighting-20261225",
   "predecessor": {
-    "leaseId": "09f7c231-edf3-40c5-b5c1-f643b7573fe3",
-    "generation": 37
-  },
-  "recoverySource": {
-    "leaseId": "d0de7524-7c4a-46c3-8b8a-d4cb55b1f78c",
-    "generation": 36,
-    "branch": "work/wick-study-depth-20261218",
-    "pr": 1825,
+    "leaseId": "02d68540-697a-4305-a5a2-357adb5507cd",
+    "generation": 38,
+    "branch": "work/ias-study-feed-20261223",
+    "pr": 1845,
     "checkpoint": {
-      "evidence": "PR #1825 exact 29c899eb833e47b5defc15ebb3507cd6131506fb against 4b839a9: five hosted companion checks green, full health running; work is test only.",
-      "next": "Fresh canonical merge-check after exact hosted full health, then expected-head guarded merge only if unchanged."
+      "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:55 UTC repository health running after 66 minutes. Six successes and no failing jobs. Base stable and no re-run requested.",
+      "next": "Supervise run 51231558088 and associated workflows, verify main and review state and exact local merge-check before any integration."
     }
   },
-  "checkpoint": {
-    "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:55 UTC repository health running after 66 minutes. Six successes and no failing jobs. Base stable and no re-run requested.",
-    "next": "Supervise run 51231558088 and associated workflows, verify main and review state and exact local merge-check before any integration."
-  },
-  "pr": 1845,
-  "releasedAt": "2026-12-23T04:01:23.884Z",
-  "releaseReason": "completed"
+  "recoverySource": {
+    "leaseId": "02d68540-697a-4305-a5a2-357adb5507cd",
+    "generation": 38,
+    "branch": "work/ias-study-feed-20261223",
+    "pr": 1845,
+    "checkpoint": {
+      "evidence": "PR #1845 head e40b9104ee54a2df0d44298c6aed944d5c471dd9 on fad5eefb. 03:55 UTC repository health running after 66 minutes. Six successes and no failing jobs. Base stable and no re-run requested.",
+      "next": "Supervise run 51231558088 and associated workflows, verify main and review state and exact local merge-check before any integration."
+    }
+  }
 }
