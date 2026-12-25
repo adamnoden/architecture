@@ -1,0 +1,155 @@
+{
+  "schema": "rwt-east-ground-territory-access/1",
+  "authority": "Pre-site dimensional comparison only; no installed support, handling equipment, flood level, pavilion alignment or warning qualification is adopted.",
+  "guardOpening": {
+    "thicknessMm": 20,
+    "yRangeMm": [
+      7440,
+      7540
+    ],
+    "zRangeMm": [
+      820,
+      1030
+    ],
+    "clearProtectedSightPanel": true
+  },
+  "coverOpening": {
+    "thicknessMm": 25,
+    "xRangeMm": [
+      19385,
+      19500
+    ],
+    "yRangeMm": [
+      6415,
+      6495
+    ],
+    "clearProtectedSightPanel": true
+  },
+  "witness": {
+    "targetWidthMm": 10,
+    "markZRangeMm": [
+      -1710,
+      -1700
+    ],
+    "settingToleranceMm": 5
+  },
+  "normalWitnessStageUpperZMm": -1716,
+  "connectedFloodStageZMm": -1600,
+  "floodAllowanceMm": 100,
+  "stair": {
+    "yRangeMm": [
+      8350,
+      9250
+    ],
+    "riserCount": 9,
+    "riserMm": 150,
+    "goingMm": 300,
+    "minimumLandingLengthMm": 1200
+  },
+  "workDeck": {
+    "planMm": [
+      19600,
+      5450,
+      2300,
+      3800
+    ],
+    "thicknessMm": 100,
+    "clearBypassXRangeMm": [
+      21000,
+      21900
+    ],
+    "minimumBypassWidthMm": 900,
+    "guardHeightMm": 1100,
+    "endBearingYRangesMm": [
+      [
+        5450,
+        5500
+      ],
+      [
+        9200,
+        9250
+      ]
+    ],
+    "independentlySupported": true,
+    "receivesNoRouteWater": true,
+    "notPavilionPedestrianRoute": true
+  },
+  "handling": {
+    "coverParkIntrusionMm": 25,
+    "guardBeforeOpen": true,
+    "coverCaptured": true,
+    "debrisCaptured": true,
+    "debrisLiftBottomAboveDeckMm": 1150,
+    "minimumMovingClearanceMm": 25,
+    "maximumToolReachFromShoulderMm": 2300,
+    "shoulderHeightMm": 1450,
+    "maximumHandReachMm": 600,
+    "guardFrameIntrusionMm": 20
+  },
+  "bays": {
+    "high": {
+      "hatchPlanMm": [
+        19700,
+        6065,
+        650,
+        720
+      ],
+      "stanceXYMm": [
+        20675,
+        6425
+      ],
+      "restPlanMm": [
+        20500,
+        5450,
+        350,
+        650
+      ],
+      "restCentreXYMm": [
+        20675,
+        5775
+      ],
+      "debrisEnvelopeMm": [
+        300,
+        600,
+        200
+      ]
+    },
+    "low": {
+      "hatchPlanMm": [
+        19700,
+        7215,
+        650,
+        520
+      ],
+      "stanceXYMm": [
+        20675,
+        7475
+      ],
+      "restPlanMm": [
+        20500,
+        7875,
+        350,
+        450
+      ],
+      "restCentreXYMm": [
+        20675,
+        8100
+      ],
+      "debrisEnvelopeMm": [
+        300,
+        400,
+        200
+      ]
+    }
+  },
+  "survey": {
+    "normalWitnessWettingUpperZMm": null,
+    "firstConnectedHarmOpening": null,
+    "connectedFloodStageUpperZMm": null,
+    "applicableFloodAllowanceMm": null,
+    "onwardDryGrade": null,
+    "pavilionPedestrianRoutePlanMm": null,
+    "supportAndReceivingCorridorJunction": null,
+    "equipmentAndMaximumRetainedObstruction": null
+  }
+}
