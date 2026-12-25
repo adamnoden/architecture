@@ -50,7 +50,6 @@ export type EditOperation =
   | (HostedOpeningRef & { readonly kind: 'resize-opening'; readonly widthMm: number })
   | (HostedOpeningRef & { readonly kind: 'move-opening'; readonly centreMm: number })
   | { readonly kind: 'move-wall'; readonly level: StoreyId; readonly wallId: StoreyObjectId; readonly coordinateMm: number }
-  | { readonly kind: 'move-joined-wall'; readonly level: StoreyId; readonly wallId: StoreyObjectId; readonly coordinateMm: number; readonly incidentWallIds: readonly StoreyObjectId[]; readonly adjacentRoomIds: readonly StoreyObjectId[]; readonly basisDesignJson: string }
   | { readonly kind: 'set-assembly-depth'; readonly assemblyId: AssemblyId; readonly depthMm: number }
 
 export interface EditTransaction {
@@ -159,15 +158,6 @@ function parseOperation(input: unknown): EditOperation {
       if (isRecord(input, ['kind', 'level', 'wallId', 'coordinateMm']) && isLevel(input.level)
         && isId(input.wallId, input.level) && isFiniteNumber(input.coordinateMm)) return input as unknown as EditOperation
       break
-    case 'move-joined-wall':
-      if (isRecord(input, ['kind','level','wallId','coordinateMm','incidentWallIds','adjacentRoomIds','basisDesignJson'])
-        && isLevel(input.level) && isId(input.wallId, input.level) && isFiniteNumber(input.coordinateMm)
-        && Array.isArray(input.incidentWallIds) && input.incidentWallIds.every(id => isId(id, input.level as StoreyId))
-        && new Set(input.incidentWallIds).size === input.incidentWallIds.length
-        && Array.isArray(input.adjacentRoomIds) && input.adjacentRoomIds.every(id => isId(id, input.level as StoreyId))
-        && new Set(input.adjacentRoomIds).size === input.adjacentRoomIds.length
-        && typeof input.basisDesignJson === 'string') return input as unknown as EditOperation
-      break
     case 'set-assembly-depth':
       if (isRecord(input, ['kind', 'assemblyId', 'depthMm']) && isId(input.assemblyId, 'assembly')
         && isFiniteNumber(input.depthMm) && input.depthMm > 0) return input as unknown as EditOperation
@@ -220,8 +210,101 @@ function moveWall(design: DesignSnapshot, edit: Extract<EditOperation, { kind: '
   return updateStorey(design, level, { ...storey, partitions: storey.partitions.map(item => item.id === wallId ? { ...item, from, to } : item) })
 }
 
+function applyOperation(design: DesignSnapshot, edit: EditOperation, changes: Change[]): DesignSnapshot {
+  if (edit.kind === 'move-wall') return moveWall(design, edit, changes)
+  if (edit.kind === 'set-assembly-depth') {
+    const { assemblyId, depthMm } = edit
+    const assembly = design.assemblies.find(item => item.id === assemblyId)
+    if (!assembly) throw new Rejection('missing-assembly', 'Assembly was not found', [assemblyId])
+    changes.push({ objectId: assemblyId, field: 'depthMm', before: assembly.depthMm, after: depthMm })
+    return { ...design, assemblies: design.assemblies.map(item => item.id === assemblyId ? { ...item, depthMm } : item) }
+  }
+
+  const { level, openingId, hostWallId } = edit
+  const storey = design.storeys[level]
+  const opening = storey.openings.find(item => item.id === openingId)
+  if (!opening) throw new Rejection('missing-opening', 'Opening was not found on this storey', [openingId])
+  if (opening.hostWallId !== hostWallId) throw new Rejection('host-mismatch', 'Opening has a different host', [openingId, hostWallId])
+  const field = edit.kind === 'move-opening' ? 'centreMm' : 'widthMm'
+  const after = edit.kind === 'move-opening' ? edit.centreMm : edit.widthMm
+  changes.push({ objectId: openingId, field, before: opening[field], after })
+  return updateStorey(design, level, { ...storey, openings: storey.openings.map(item => item.id === openingId ? { ...item, [field]: after } : item) })
+}
+
+function netChanges(changes: readonly Change[]) {
+  const net = new Map<string, Change>()
+  for (const change of changes) {
+    const key = change.objectId + ':' + change.field
+    const earlier = net.get(key)
+    net.set(key, earlier ? { ...change, before: earlier.before } : change)
+  }
+  return [...net.values()].filter(({ before, after }) => JSON.stringify(before) !== JSON.stringify(after))
+}
+
+export function applyDesignEdit(state: EditorState, input: unknown, consumers: readonly EditConsumer[]): EditResult {
+  try {
+    if (!isRecord(input, ['schema', 'units', 'base', 'operations']) || input.schema !== 'current-design-edit/1'
+      || input.units !== 'mm' || !isBase(input.base) || !Array.isArray(input.operations) || !input.operations.length) {
+      throw new Rejection('invalid-transaction', 'Expected a versioned, nonempty transaction in mm with a base revision')
+    }
+    assertBase(state, input.base)
+    const operations = input.operations.map(parseOperation)
+    const changes: Change[] = []
+    let edited = state.design
+    for (const operation of operations) edited = applyOperation(edited, operation, changes)
+    try { edited = admitDesignSnapshot(edited) } catch (error) {
+      throw new Rejection('geometry-invalid', error instanceof Error ? error.message : 'Geometry validation failed', [...new Set(changes.map(change => change.objectId))])
+    }
+    const net = netChanges(changes)
+    if (!net.length) return { status: 'applied', state, effects: [] }
+    const record = { before: state.design, after: edited, changes: net }
+    return {
+      status: 'applied', effects: affected(net, consumers),
+      state: { ...state, revision: state.revision + 1, design: edited, undo: [...state.undo, record], redo: [] },
+    }
+  } catch (error) {
+    if (error instanceof Rejection) return rejected(state, error)
+    throw error
+  }
+}
+
+export function replayDesignEdit(state: EditorState, base: EditBase, direction: 'undo' | 'redo', consumers: readonly EditConsumer[]): EditResult {
+  if (!sameEditBase(state, base)) return rejected(state, new Rejection('stale-base', 'History request belongs to a different revision'))
+  const record = state[direction].at(-1)
+  if (!record) return rejected(state, new Rejection('history-empty', 'There is no edit to restore'))
+  const undoing = direction === 'undo'
+  const changes = undoing ? record.changes.map(change => ({ ...change, before: change.after, after: change.before })) : record.changes
+  return {
+    status: 'applied', effects: affected(changes, consumers),
+    state: {
+      ...state, revision: state.revision + 1, design: undoing ? record.before : record.after,
+      undo: undoing ? state.undo.slice(0, -1) : [...state.undo, record],
+      redo: undoing ? [...state.redo, record] : state.redo.slice(0, -1),
+    },
+  }
+}
+
+/** Cheap nominal geometry check. The editor retains a well-formed candidate with a finding. */
+export function inspectDraftGeometry(state: EditorState) {
+  const geometry = inspectNominalGeometry(state.design)
+  return { ...geometry, diagnostics: geometry.diagnostics.map(finding => ({ ...finding, base: editBase(state) })) } as const
+}
+
+export type JoinedWallOperation = { readonly kind: 'move-joined-wall'; readonly level: StoreyId; readonly wallId: StoreyObjectId; readonly coordinateMm: number; readonly incidentWallIds: readonly StoreyObjectId[]; readonly adjacentRoomIds: readonly StoreyObjectId[]; readonly basisDesignJson: string }
+
+function parseJoinedWall(input: unknown): JoinedWallOperation {
+  if (isRecord(input, ['kind','level','wallId','coordinateMm','incidentWallIds','adjacentRoomIds','basisDesignJson'])
+    && input.kind === 'move-joined-wall' && isLevel(input.level) && isId(input.wallId, input.level) && isFiniteNumber(input.coordinateMm)
+    && Array.isArray(input.incidentWallIds) && input.incidentWallIds.every(id => isId(id, input.level as StoreyId))
+    && new Set(input.incidentWallIds).size === input.incidentWallIds.length
+    && Array.isArray(input.adjacentRoomIds) && input.adjacentRoomIds.every(id => isId(id, input.level as StoreyId))
+    && new Set(input.adjacentRoomIds).size === input.adjacentRoomIds.length
+    && typeof input.basisDesignJson === 'string') return input as unknown as JoinedWallOperation
+  throw new Rejection('unsupported-operation', 'Expected a registered joined wall request')
+}
+
 /** V1 admits one registered joined partition topology; derive all geometry from the live admitted candidate. */
-function moveJoinedWall(design: DesignSnapshot, edit: Extract<EditOperation, { kind: 'move-joined-wall' }>, changes: Change[]) {
+function moveJoinedWall(design: DesignSnapshot, edit: JoinedWallOperation, changes: Change[]) {
   const { level, wallId, coordinateMm: nextY } = edit
   const fail = (msg: string): never => { throw new Rejection('unsupported-topology', msg, [wallId]) }
   if (design.source.state !== 'candidate' || edit.basisDesignJson !== JSON.stringify(design))
@@ -293,52 +376,19 @@ function moveJoinedWall(design: DesignSnapshot, edit: Extract<EditOperation, { k
   return updateStorey(design,level,{...s,partitions,rooms:s.rooms.map(r=>r.id===study.id?{...r,boxes:studyBoxes}:r.id===cloak.id?{...r,boxes:cloakBoxes}:r)})
 }
 
-function applyOperation(design: DesignSnapshot, edit: EditOperation, changes: Change[]): DesignSnapshot {
-  if (edit.kind === 'move-joined-wall') return moveJoinedWall(design, edit, changes)
-  if (edit.kind === 'move-wall') return moveWall(design, edit, changes)
-  if (edit.kind === 'set-assembly-depth') {
-    const { assemblyId, depthMm } = edit
-    const assembly = design.assemblies.find(item => item.id === assemblyId)
-    if (!assembly) throw new Rejection('missing-assembly', 'Assembly was not found', [assemblyId])
-    changes.push({ objectId: assemblyId, field: 'depthMm', before: assembly.depthMm, after: depthMm })
-    return { ...design, assemblies: design.assemblies.map(item => item.id === assemblyId ? { ...item, depthMm } : item) }
-  }
-
-  const { level, openingId, hostWallId } = edit
-  const storey = design.storeys[level]
-  const opening = storey.openings.find(item => item.id === openingId)
-  if (!opening) throw new Rejection('missing-opening', 'Opening was not found on this storey', [openingId])
-  if (opening.hostWallId !== hostWallId) throw new Rejection('host-mismatch', 'Opening has a different host', [openingId, hostWallId])
-  const field = edit.kind === 'move-opening' ? 'centreMm' : 'widthMm'
-  const after = edit.kind === 'move-opening' ? edit.centreMm : edit.widthMm
-  changes.push({ objectId: openingId, field, before: opening[field], after })
-  return updateStorey(design, level, { ...storey, openings: storey.openings.map(item => item.id === openingId ? { ...item, [field]: after } : item) })
-}
-
-function netChanges(changes: readonly Change[]) {
-  const net = new Map<string, Change>()
-  for (const change of changes) {
-    const key = change.objectId + ':' + change.field
-    const earlier = net.get(key)
-    net.set(key, earlier ? { ...change, before: earlier.before } : change)
-  }
-  return [...net.values()].filter(({ before, after }) => JSON.stringify(before) !== JSON.stringify(after))
-}
-
-export function applyDesignEdit(state: EditorState, input: unknown, consumers: readonly EditConsumer[]): EditResult {
+/** Private nominal transaction. The ordinary public edit vocabulary stays closed. */
+export function applyJoinedWallDesignEdit(state: EditorState, input: unknown, consumers: readonly EditConsumer[]): EditResult {
   try {
     if (!isRecord(input, ['schema', 'units', 'base', 'operations']) || input.schema !== 'current-design-edit/1'
-      || input.units !== 'mm' || !isBase(input.base) || !Array.isArray(input.operations) || !input.operations.length) {
-      throw new Rejection('invalid-transaction', 'Expected a versioned, nonempty transaction in mm with a base revision')
+      || input.units !== 'mm' || !isBase(input.base) || !Array.isArray(input.operations) || input.operations.length !== 1) {
+      throw new Rejection('invalid-transaction', 'Expected exactly one joined wall operation in mm with a base revision')
     }
     assertBase(state, input.base)
-    const operations = input.operations.map(parseOperation)
-    if (operations.some(op=>op.kind==='move-joined-wall') && operations.length!==1)
-      throw new Rejection('invalid-transaction','Joined wall must be the only operation in its atomic transaction')
+    const operation = parseJoinedWall(input.operations[0])
     const changes: Change[] = []
-    let edited = state.design
-    for (const operation of operations) edited = applyOperation(edited, operation, changes)
-    try { edited = admitDesignSnapshot(edited) } catch (error) {
+    const candidate = moveJoinedWall(state.design, operation, changes)
+    let edited: DesignSnapshot
+    try { edited = admitDesignSnapshot(candidate) } catch (error) {
       throw new Rejection('geometry-invalid', error instanceof Error ? error.message : 'Geometry validation failed', [...new Set(changes.map(change => change.objectId))])
     }
     const net = netChanges(changes)
@@ -352,26 +402,4 @@ export function applyDesignEdit(state: EditorState, input: unknown, consumers: r
     if (error instanceof Rejection) return rejected(state, error)
     throw error
   }
-}
-
-export function replayDesignEdit(state: EditorState, base: EditBase, direction: 'undo' | 'redo', consumers: readonly EditConsumer[]): EditResult {
-  if (!sameEditBase(state, base)) return rejected(state, new Rejection('stale-base', 'History request belongs to a different revision'))
-  const record = state[direction].at(-1)
-  if (!record) return rejected(state, new Rejection('history-empty', 'There is no edit to restore'))
-  const undoing = direction === 'undo'
-  const changes = undoing ? record.changes.map(change => ({ ...change, before: change.after, after: change.before })) : record.changes
-  return {
-    status: 'applied', effects: affected(changes, consumers),
-    state: {
-      ...state, revision: state.revision + 1, design: undoing ? record.before : record.after,
-      undo: undoing ? state.undo.slice(0, -1) : [...state.undo, record],
-      redo: undoing ? [...state.redo, record] : state.redo.slice(0, -1),
-    },
-  }
-}
-
-/** Cheap nominal geometry check. The editor retains a well-formed candidate with a finding. */
-export function inspectDraftGeometry(state: EditorState) {
-  const geometry = inspectNominalGeometry(state.design)
-  return { ...geometry, diagnostics: geometry.diagnostics.map(finding => ({ ...finding, base: editBase(state) })) } as const
 }

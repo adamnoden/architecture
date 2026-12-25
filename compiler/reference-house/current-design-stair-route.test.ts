@@ -293,7 +293,7 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
     'str-vertical-floor-comparison': '752d7950e020821f9059d89d09608c4778e1c9c610c5d45adfc18e01b9d496dd'
   })
   Object.assign(rebound.bindings.implementations, {
-    'compiler/reference-house/current-design/edit.ts': '505538341ad40ecfdbaefa49fbe443ceb298e4a1',
+    'compiler/reference-house/current-design/edit.ts': '5a65d24733606d21f4e90a3f2ead4e66be07f741',
     'compiler/reference-house/current-design/compile.ts': 'b3ff34a3d9f88bf24b653dcb1d3bdc751063522f',
     'compiler/reference-house/current-design/plant-pavilion.ts': '42cd849964a2e070eaa652d9c72b5c4b24811ee3'
   })

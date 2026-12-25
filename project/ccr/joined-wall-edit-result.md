@@ -2,7 +2,7 @@
 
 CCR and ADE tested one nominal edit against the Georgian source at
 `9563cec7d54f9387e20271a155f5b89c17a61a5e`. The [draft editor](../../compiler/reference-house/current-design/edit.ts)
-accepts a single `move-joined-wall` operation on `GROUND/cloak-south`.
+has a private `applyJoinedWallDesignEdit` entry that accepts a single `move-joined-wall` operation on `GROUND/cloak-south`.
 The caller supplies the candidate document basis, wall and room identities
 and a new Y coordinate. The editor derives the connected endpoints and
 room boxes from that document. No wall or opening is deleted or rehosted.
@@ -35,10 +35,15 @@ fitted clearance, public editor, occupied use or physical acceptance follows.
 Run `node --import tsx --test compiler/reference-house/current-design-joined-wall.test.ts`
 and `node --import tsx --test project/ccr/studies/source-coverage.test.mjs` from the repository root.
 
-The editor Git blob is `505538341ad40ecfdbaefa49fbe443ceb298e4a1`.
+The editor Git blob is `5a65d24733606d21f4e90a3f2ead4e66be07f741`.
 Only that implementation binding changed in the eight live engineering
 documents. The [working comparison](studies/working-house-comparison.json)
-is `73caf296b054eaba60e82ec10d1c0c6910f48bf8`. The
+is `763e600b559a53374d293292053835d375656451`. The
 [source account](studies/source-coverage.json) pins it alongside the other
 811 verified inputs. The archived stair document is unchanged. Its test
 refreshes the implementation binding in memory and retains the saved stages.
+
+The ordinary edit parser rejects the joined request. Both entry points use
+the same history and effect records. A mixed two-edit sequence restores
+both documents in either direction. A private staged Family Bath build
+retained all four pinned HTML, script, worker and stylesheet hashes.
