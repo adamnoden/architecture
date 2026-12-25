@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T11:05:26.000Z",
-  "expiresAt": "2026-12-25T14:05:26.000Z",
+  "heartbeatAt": "2026-12-25T11:15:53.000Z",
+  "expiresAt": "2026-12-25T14:15:53.000Z",
   "checkpoint": {
-    "evidence": "PR #1871 exact fe0c1b6087e689481dfe511fce7c7cdd00b6cfb6 independently reviewed, 12 pinned additions only. Native 9/9, control 190/190, TypeScript and workflow validation passed. Protected run 51775009627 started.",
-    "next": "Check all exact jobs, reviews, main and lease before publication preflight. Manual shadow parity still pending."
+    "evidence": "PR #1871 fe0c1b60, protected run 51775009627 attempt 1. Publication passed 11:08:04 UTC, health and three engineering jobs running 11:15 UTC.",
+    "next": "Wait for all seven jobs and review readback, then exact main and native merge-check. No hosted shadow result yet."
   },
   "branch": "work/pco-ci-shadow-20261225",
   "note": "Explicit PCO assignment after #1870. Manual non-gating comparison against unchanged ordinary health on cf14d2dd67b2c85202e0e1454680962f29cc65d3.",
