@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "CCR-JOINED-WALL-EDIT",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8de5c3c0-0996-4e7a-8fc6-703eb5a23ff6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T05:20:29.924Z",
-  "heartbeatAt": "2026-12-25T06:32:41.000Z",
-  "expiresAt": "2026-12-25T09:32:41.000Z",
+  "heartbeatAt": "2026-12-25T06:41:13.000Z",
+  "expiresAt": "2026-12-25T06:41:13.000Z",
   "branch": "work/ccr-joined-wall-registry-20261225",
   "note": "#1866 exceptional registration only. Dispatch may fail closed until registration or handoff. No feature implementation.",
   "pr": 1867,
   "checkpoint": {
     "evidence": "PR #1867 d9fe4e99 on 339c0231. Run 51731196764. Full health running at 06:32 UTC. All four other primary jobs passed. No base movement.",
     "next": "Supervise validation, verify fresh preflight and merge only if green. Release as handoff while planned."
-  }
+  },
+  "releasedAt": "2026-12-25T06:41:13.000Z",
+  "releaseReason": "handoff"
 }
