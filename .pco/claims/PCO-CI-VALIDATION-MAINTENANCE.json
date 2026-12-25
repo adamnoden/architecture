@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T19:21:55.000Z",
-  "heartbeatAt": "2026-12-25T19:29:40.000Z",
-  "expiresAt": "2026-12-25T23:29:40.000Z",
+  "heartbeatAt": "2026-12-25T20:24:58.000Z",
+  "expiresAt": "2026-12-26T00:24:58.000Z",
   "checkpoint": {
-    "evidence": "PR #1882 head 9b866d38989feb1e792d5f0d713e3b145a0a8592 on d831f79c, local controls and remote preflight passed.",
-    "next": "Review exact protected outcomes and fresh canonical preflight before expected-head merge."
+    "evidence": "PR #1882 exact 9b866d38 independent scoped review PASS, early admission, publication, finite, native and ground succeeded on run 51836641139.",
+    "next": "Wait for health and both final gates, then require fresh control:merge-check and expected-head merge."
   },
   "branch": "work/pco-ci-validation-maintenance-20261225",
   "note": "Owner-directed PCO/CCR/PUB after #1881. Early saved-source and packet checks, workflow assertions and early pattern rejection only.",
