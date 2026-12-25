@@ -9,12 +9,12 @@
     "label": "giga-zerg-ade-continuation-20261225"
   },
   "claimedAt": "2026-12-25T11:49:33.781Z",
-  "heartbeatAt": "2026-12-25T12:02:55.481Z",
-  "expiresAt": "2026-12-25T12:47:55.481Z",
+  "heartbeatAt": "2026-12-25T12:14:44.920Z",
+  "expiresAt": "2026-12-25T12:59:44.920Z",
   "checkpoint": {
-    "evidence": "Exact old #1873 0f26d2d7 unchanged. Protected CI 51778504970 four jobs passed, full health pending. Draft stacked #1876 remote 47879e7b0bace04ae6ef87441dfd6baf4eb117ae exact tree 38972a246e0666c055f946066df5f40813958cbf; old/fixed genuine worker rejection across export and chooser, both independent Chrome PASS, all four Bath pins, unchanged worker/lifecycle/draft replays PASS. No additional main validation dispatched.",
-    "next": "Keep #1876 stacked draft and do not merge into tested #1873; coordinate Wick, verify exact original CI and live main. Complete separately scoped proposed persistent CCR/ADE evidence (no engine/registry edit), canonical handoff; verify exact race typecheck.",
-    "blocker": "Protected full repository health still in progress, ordinary integration awaits Wick/main/lease preflight; persistent geometry successor requires canonical registration before integration."
+    "evidence": "Exact #1873 0f26d2d7 unchanged, protected run 51778504970 four jobs passed/full health running. #1876 stacked draft exact 47879e7b tree 38972a246e: actual old/fixed export and chooser Chrome proof, original Bath four pins, existing worker/lifecycle/draft replays and full tsc PASS. Proposed separate persistent comparison ed53d4fc tree 2564ae88, canonical registration handoff issue #1878, no compiler/registry changes: native 4/4, two actual Chrome passes, six independent cold-native exact phases, full tsc PASS; archive 19a3b062c88b4669f7d27c36c105cfcf9a8c428aee5cb169384d045b6ebb010f. Wick #1871 merged, live main 0d9940a8; disjoint twelve added CI-shadow files.",
+    "next": "Keep #1873 exact tested head while CI pending; after full health complete reconcile live main, fresh normal dispatcher claim/lease declaration and exact resulting checks before ordinary integration. Do not merge #1876 into tested #1873. Register proposed ADE/CCR successor through normal registry-only review (#1878) before integration and acquire its ordinary fresh lease.",
+    "blocker": "Original full CI still pending, actual main advanced; #1876 stacked draft only, no competing merge. New proposed geometry source not canonically registered/admitted. Public gates remain off."
   },
   "branch": "work/ade-stale-error-20261225",
   "note": "Owner-directed isolated private room-use stale-worker display fix only; original #1873 exact head unchanged pending protected CI; proposed joined-wall successor investigated outside canonical source, no gate/engine changes",
