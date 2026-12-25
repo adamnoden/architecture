@@ -345,13 +345,20 @@ function initialize() {
       }
       renderProposal(next, focusReview)
     } catch (reason) {
-      if (version === expectedVersion && canUseReviewBasis()) {
+      if (current(ticket) && version === expectedVersion && canUseReviewBasis()) {
         notice.textContent = ''
         error.textContent = `Room use could not be reviewed. ${errorText(reason)}`
       }
     } finally {
       focusWatch.abort()
-      if (reviewingVersion === expectedVersion) reviewingVersion = undefined
+      if (reviewingVersion === expectedVersion) {
+        reviewingVersion = undefined
+        // A begin-only action can supersede the request without changing its
+        // version. Clear only this review's still-pending notice, never a newer one.
+        if (!current(ticket) && version === expectedVersion && notice.textContent === 'Reviewing room use…') {
+          notice.textContent = 'Review superseded. Review room use again.'
+        }
+      }
       renderControls()
     }
   }
