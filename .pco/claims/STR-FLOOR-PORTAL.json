@@ -1,40 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 116,
+  "generation": 117,
   "state": "claimed",
-  "leaseId": "9dd251e4-122f-4a9e-9de5-9d7f2d0020cd",
+  "leaseId": "c822565c-a23b-4a1c-95de-b5089c15f136",
   "holder": {
     "kind": "chatgpt",
-    "label": "ownerheight-20261224"
+    "label": "court-east-zerg-20261225"
   },
-  "claimedAt": "2026-12-24T09:13:21.882Z",
-  "heartbeatAt": "2026-12-24T12:22:07.089Z",
-  "expiresAt": "2026-12-24T14:22:07.089Z",
-  "branch": "work/owner-fixed-roof-3800-20261224",
+  "claimedAt": "2026-12-25T11:06:32.083Z",
+  "heartbeatAt": "2026-12-25T11:06:32.083Z",
+  "expiresAt": "2026-12-25T11:51:32.083Z",
+  "branch": "work/str-court-east-20261225",
+  "note": "Directed GIGA ZERG: source-bound court-east finite joint comparison, no main merge or CI gate changes",
   "predecessor": {
-    "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
-    "generation": 115,
-    "branch": "work/str-limits-20261222",
-    "pr": 1843,
+    "leaseId": "9dd251e4-122f-4a9e-9de5-9d7f2d0020cd",
+    "generation": 116,
+    "branch": "work/owner-fixed-roof-3800-20261224",
+    "pr": 1857,
     "checkpoint": {
-      "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23 Dec 00:27 UTC transport recovered. Same live lease verified and interrupted renewal did not write. Main unchanged, four validation jobs passed and health pending.",
-      "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "Historical #1857 isolated candidate kept; current-main raised-roof successor deterministic 10 tests verified and recoverable; local raised-tie source comparison rejects actual purlin clash and unbound collector/heel.",
+      "next": "Coordinate successor integration after DRAFT #1860 protected checks; retain all physical holds and open STR node."
     }
   },
   "recoverySource": {
-    "leaseId": "613f7056-fd53-4852-aca8-b7dc8b217242",
-    "generation": 115,
-    "branch": "work/str-limits-20261222",
-    "pr": 1843,
+    "leaseId": "9dd251e4-122f-4a9e-9de5-9d7f2d0020cd",
+    "generation": 116,
+    "branch": "work/owner-fixed-roof-3800-20261224",
+    "pr": 1857,
     "checkpoint": {
-      "evidence": "PR #1843 head d7222cd4100eb808941e7768c1929927951a09e3 on 71352257. 23 Dec 00:27 UTC transport recovered. Same live lease verified and interrupted renewal did not write. Main unchanged, four validation jobs passed and health pending.",
-      "next": "Supervise run 51199872152 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "Historical #1857 isolated candidate kept; current-main raised-roof successor deterministic 10 tests verified and recoverable; local raised-tie source comparison rejects actual purlin clash and unbound collector/heel.",
+      "next": "Coordinate successor integration after DRAFT #1860 protected checks; retain all physical holds and open STR node."
     }
-  },
-  "pr": 1857,
-  "checkpoint": {
-    "evidence": "Historical #1857 isolated candidate kept; current-main raised-roof successor deterministic 10 tests verified and recoverable; local raised-tie source comparison rejects actual purlin clash and unbound collector/heel.",
-    "next": "Coordinate successor integration after DRAFT #1860 protected checks; retain all physical holds and open STR node."
   }
 }
