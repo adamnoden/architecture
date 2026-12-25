@@ -2,15 +2,17 @@
   "schemaVersion": 1,
   "node": "PCO-PLANT-PAVILION-EDIT",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8cbba94e-756f-4449-b290-1f16c03e36f1",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T00:29:54.228Z",
-  "heartbeatAt": "2026-12-25T00:29:54.228Z",
-  "expiresAt": "2026-12-25T03:29:54.228Z",
+  "heartbeatAt": "2026-12-25T01:27:54.000Z",
+  "expiresAt": "2026-12-25T01:27:54.000Z",
   "branch": "work/pco-plant-pavilion-edit-20261225",
-  "note": "Exceptional registry-only bootstrap #1863. Automatic dispatch may fail closed until registration or release. No feature or HAD claim."
+  "note": "Exceptional registry-only bootstrap #1863. Automatic dispatch may fail closed until registration or release. No feature or HAD claim.",
+  "releasedAt": "2026-12-25T01:27:54.000Z",
+  "releaseReason": "completed"
 }
