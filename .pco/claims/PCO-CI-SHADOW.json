@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T10:41:06.000Z",
-  "heartbeatAt": "2026-12-25T11:39:23.000Z",
-  "expiresAt": "2026-12-25T14:39:23.000Z",
+  "heartbeatAt": "2026-12-25T11:52:15.000Z",
+  "expiresAt": "2026-12-25T14:52:15.000Z",
   "checkpoint": {
-    "evidence": "PR #1871 fe0c1b60 protected run 51775009627 attempt 1. Four passed including ground 11:32 UTC. Health active 11:39 UTC, aggregate and preflight downstream.",
+    "evidence": "PR #1871 fe0c1b60 protected run 51775009627 attempt 1. Four passed, health still executing npm run check at 11:52 UTC. No rerun.",
     "next": "Await full protected checks, re-read reviews and current main, then exact native merge-check. Shadow parity pending."
   },
   "branch": "work/pco-ci-shadow-20261225",
