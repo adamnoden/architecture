@@ -9,12 +9,12 @@
     "label": "rwt-independent-territory-successor-20261225"
   },
   "claimedAt": "2026-12-25T12:17:55.480Z",
-  "heartbeatAt": "2026-12-25T14:24:09.684Z",
-  "expiresAt": "2026-12-25T18:24:09.684Z",
+  "heartbeatAt": "2026-12-25T15:45:45.627Z",
+  "expiresAt": "2026-12-25T19:45:45.627Z",
   "checkpoint": {
-    "evidence": "Exact reviewed successor c01a076706bfeedf6bf9152480631047f525b7b1 tree 860625e594ab46a272a5d6bbba84444de74678fe; exact access blob 5d5a930; 268 RWT, full native 3/3, 36 saved replay attempts, strict TS, two plate checks and 3 rim bundles with 9 retained outputs, eight admitted unchanged documents.",
-    "next": "Observe normal fresh exact protected validation while retaining generation 17, coordinate Wick queue and fresh immediate canonical merge preflight only after exact green.",
-    "blocker": "Required exact protected validation pending; held 042dd6be never merge; physical site and equipment unknown, admission withheld."
+    "evidence": "Resumed exact held c01a0767; Wick independent review scoped pass, health 160138094503 exact failure stale drawing-offensive current receipt input of newly bound working-house doc. Actual producer, hung and SW200 replays, all raw-document dependant audit underway.",
+    "next": "Coordinate IAS/PUB/CCR sole generated-output regeneration, prove actual retained geometry and physical hold, targeted reproduction then new exact protected validation.",
+    "blocker": "Held c01a0767 cannot merge; protected health failure and physical site/equipment not admitted."
   },
   "branch": "work/rwt-east-territory-binding-20261225-2",
   "predecessor": {
