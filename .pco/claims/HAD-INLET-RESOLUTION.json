@@ -1,40 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 104,
+  "generation": 105,
   "state": "claimed",
-  "leaseId": "cf9114a6-4b07-4626-ad4d-5a7b39ae6c99",
+  "leaseId": "74cdce38-b368-40d9-b04d-fa3c23293aa1",
   "holder": {
-    "kind": "chatgpt",
-    "label": "dot-had-pavilion-20261224"
+    "kind": "codex",
+    "label": "had-pavilion-recovery-20261225"
   },
-  "claimedAt": "2026-12-24T09:17:00.117Z",
-  "heartbeatAt": "2026-12-24T13:42:50.682Z",
-  "expiresAt": "2026-12-24T14:27:50.682Z",
-  "branch": "work/had-pavilion-20261224",
+  "claimedAt": "2026-12-25T11:06:16.067Z",
+  "heartbeatAt": "2026-12-25T11:06:16.067Z",
+  "expiresAt": "2026-12-25T12:36:16.067Z",
+  "branch": "work/had-pavilion-recovery-20261225",
   "predecessor": {
-    "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
-    "generation": 103,
-    "branch": "work/had-cassette-20261223",
-    "pr": 1844,
+    "leaseId": "cf9114a6-4b07-4626-ad4d-5a7b39ae6c99",
+    "generation": 104,
+    "branch": "work/had-pavilion-20261224",
+    "pr": 1858,
     "checkpoint": {
-      "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:20 UTC validation still active at Check repository health, four other primary successes and main unchanged. Awaiting aggregate and late gate.",
-      "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate success, stale-base preflight only. Current main afe2e713. Durable detached v1/v2/v3 and private width-only engine exemplars passed native21/21,15/15,4/4,3/3. Private shared seam actual direct/CLI full output equality and fail-closed checks3/3, exact candidate patch archived. No adoption/public/site/technical route or publication pass; no remote source push.",
+      "next": "Await root protected integration ordering, rebind actual main and review source-family/receipt provenance before any guarded successor. No source push/merge/closure without root direction."
     }
   },
   "recoverySource": {
-    "leaseId": "8cd5b878-4377-4a09-99e6-2070aa791f9a",
-    "generation": 103,
-    "branch": "work/had-cassette-20261223",
-    "pr": 1844,
+    "leaseId": "cf9114a6-4b07-4626-ad4d-5a7b39ae6c99",
+    "generation": 104,
+    "branch": "work/had-pavilion-20261224",
+    "pr": 1858,
     "checkpoint": {
-      "evidence": "PR #1844 head 02939a57eb5d6c7a8a8be190fe1473f8e4f2a656 on 5cb09c71. 02:20 UTC validation still active at Check repository health, four other primary successes and main unchanged. Awaiting aggregate and late gate.",
-      "next": "Supervise run 51214401576 and associated workflows, verify main and review state and exact local merge-check before any integration."
+      "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate success, stale-base preflight only. Current main afe2e713. Durable detached v1/v2/v3 and private width-only engine exemplars passed native21/21,15/15,4/4,3/3. Private shared seam actual direct/CLI full output equality and fail-closed checks3/3, exact candidate patch archived. No adoption/public/site/technical route or publication pass; no remote source push.",
+      "next": "Await root protected integration ordering, rebind actual main and review source-family/receipt provenance before any guarded successor. No source push/merge/closure without root direction."
     }
-  },
-  "pr": 1858,
-  "checkpoint": {
-    "evidence": "Historical #1858 exact00b1e0dd, prior native and substantive/aggregate success, stale-base preflight only. Current main afe2e713. Durable detached v1/v2/v3 and private width-only engine exemplars passed native21/21,15/15,4/4,3/3. Private shared seam actual direct/CLI full output equality and fail-closed checks3/3, exact candidate patch archived. No adoption/public/site/technical route or publication pass; no remote source push.",
-    "next": "Await root protected integration ordering, rebind actual main and review source-family/receipt provenance before any guarded successor. No source push/merge/closure without root direction."
   }
 }
