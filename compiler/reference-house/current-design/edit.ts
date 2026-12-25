@@ -3,8 +3,9 @@ import { inspectNominalGeometry } from './nominal-geometry.js'
 
 type Point = readonly [number, number]
 type EntityId = StoreyObjectId | AssemblyId
-type Field = 'widthMm' | 'centreMm' | 'depthMm' | 'from' | 'to'
-type FieldValue = number | Point
+type RoomBox = DesignSnapshot['storeys'][StoreyId]['rooms'][number]['boxes'][number]
+type Field = 'widthMm' | 'centreMm' | 'depthMm' | 'from' | 'to' | 'boxes'
+type FieldValue = number | Point | readonly RoomBox[]
 
 export interface EditBase {
   readonly sessionId: string
@@ -49,6 +50,7 @@ export type EditOperation =
   | (HostedOpeningRef & { readonly kind: 'resize-opening'; readonly widthMm: number })
   | (HostedOpeningRef & { readonly kind: 'move-opening'; readonly centreMm: number })
   | { readonly kind: 'move-wall'; readonly level: StoreyId; readonly wallId: StoreyObjectId; readonly coordinateMm: number }
+  | { readonly kind: 'move-joined-wall'; readonly level: StoreyId; readonly wallId: StoreyObjectId; readonly coordinateMm: number; readonly incidentWallIds: readonly StoreyObjectId[]; readonly adjacentRoomIds: readonly StoreyObjectId[]; readonly basisDesignJson: string }
   | { readonly kind: 'set-assembly-depth'; readonly assemblyId: AssemblyId; readonly depthMm: number }
 
 export interface EditTransaction {
@@ -157,6 +159,15 @@ function parseOperation(input: unknown): EditOperation {
       if (isRecord(input, ['kind', 'level', 'wallId', 'coordinateMm']) && isLevel(input.level)
         && isId(input.wallId, input.level) && isFiniteNumber(input.coordinateMm)) return input as unknown as EditOperation
       break
+    case 'move-joined-wall':
+      if (isRecord(input, ['kind','level','wallId','coordinateMm','incidentWallIds','adjacentRoomIds','basisDesignJson'])
+        && isLevel(input.level) && isId(input.wallId, input.level) && isFiniteNumber(input.coordinateMm)
+        && Array.isArray(input.incidentWallIds) && input.incidentWallIds.every(id => isId(id, input.level as StoreyId))
+        && new Set(input.incidentWallIds).size === input.incidentWallIds.length
+        && Array.isArray(input.adjacentRoomIds) && input.adjacentRoomIds.every(id => isId(id, input.level as StoreyId))
+        && new Set(input.adjacentRoomIds).size === input.adjacentRoomIds.length
+        && typeof input.basisDesignJson === 'string') return input as unknown as EditOperation
+      break
     case 'set-assembly-depth':
       if (isRecord(input, ['kind', 'assemblyId', 'depthMm']) && isId(input.assemblyId, 'assembly')
         && isFiniteNumber(input.depthMm) && input.depthMm > 0) return input as unknown as EditOperation
@@ -209,7 +220,81 @@ function moveWall(design: DesignSnapshot, edit: Extract<EditOperation, { kind: '
   return updateStorey(design, level, { ...storey, partitions: storey.partitions.map(item => item.id === wallId ? { ...item, from, to } : item) })
 }
 
+/** V1 admits one registered joined partition topology; derive all geometry from the live admitted candidate. */
+function moveJoinedWall(design: DesignSnapshot, edit: Extract<EditOperation, { kind: 'move-joined-wall' }>, changes: Change[]) {
+  const { level, wallId, coordinateMm: nextY } = edit
+  const fail = (msg: string): never => { throw new Rejection('unsupported-topology', msg, [wallId]) }
+  if (design.source.state !== 'candidate' || edit.basisDesignJson !== JSON.stringify(design))
+    throw new Rejection('stale-base', 'Joined wall request belongs to a different candidate document', [wallId])
+  if (level !== 'GROUND' || wallId !== 'GROUND/cloak-south') fail('No registered joined-wall topology for this wall')
+  const s = design.storeys[level]
+  const getWall = (id: StoreyObjectId) => s.partitions.find(w => w.id === id) ?? fail('Missing registered wall '+id)
+  const target = getWall(wallId), west = getWall('GROUND/cloak-west'), east = getWall('GROUND/cloak-east'), south = getWall('GROUND/study-east')
+  const [x0,y] = target.from, [x1,y1] = target.to
+  if (y !== y1 || x0 >= x1) fail('Registered selected wall must be west-to-east horizontal')
+  const samePoint = (a: Point,b: Point) => a[0] === b[0] && a[1] === b[1]
+  const sameIds = (a: readonly string[],b: readonly string[]) => a.length===b.length && [...a].sort().join('|') === [...b].sort().join('|')
+  const remote = (wall: typeof target, end: Point): Point => {
+    if (samePoint(wall.from,end)) return wall.to
+    if (samePoint(wall.to,end)) return wall.from
+    return fail('Incident wall has no matching endpoint')
+  }
+  const contacts = s.partitions.filter(w => w.id !== target.id && meets(rect(target.from,target.to),rect(w.from,w.to)))
+  const ids = [west.id,east.id,south.id]
+  if (!sameIds(contacts.map(w=>w.id),ids) || !sameIds(edit.incidentWallIds,ids))
+    fail('Incomplete or unsupported endpoint/interior incidence')
+  const wEnd = remote(west,target.from), eEnd = remote(east,target.to), sEnd = remote(south,target.to)
+  const top=wEnd[1], bottom=sEnd[1]
+  if (wEnd[0]!==x0 || eEnd[0]!==x1 || sEnd[0]!==x1 || eEnd[1]!==top || !(bottom<y && y<top))
+    fail('Registered incident direction/continuation changed')
+  if (!(bottom<nextY && nextY<top)) fail('Joined translation collapses an incident wall or room')
+  const sweep=rect([x0, Math.min(y,nextY)],[x1,Math.max(y,nextY)])
+  const {widthMm,depthMm,court}=design.envelope
+  if(sweep.x0<=0||sweep.y0<=0||sweep.x1>=widthMm||sweep.y1>=depthMm||meets(sweep,rect([court.x,court.y],[court.x+court.width,court.y+court.depth])))
+    fail('Joined sweep enters envelope or court')
+  if(s.partitions.some(w=>w.id!==target.id&&!ids.includes(w.id)&&meets(sweep,rect(w.from,w.to))))
+    fail('Joined sweep meets an unregistered wall')
+  if(s.openings.some(o=>o.hostWallId===target.id)) fail('Selected moving wall cannot host apertures in this registered operation')
+  const roomIds=['GROUND/G-STUDY','GROUND/G-CLOAK'] as const
+  if(!sameIds(edit.adjacentRoomIds,roomIds)) fail('Incomplete or wrong room incidence')
+  const getRoom=(id:StoreyObjectId)=>s.rooms.find(r=>r.id===id)??fail('Missing registered room '+id)
+  const study=getRoom(roomIds[0]), cloak=getRoom(roomIds[1])
+  if(study.boxes.length!==2||cloak.boxes.length!==1) fail('Registered room decomposition changed')
+  // Infer lower and upper Study rectangles using their exact shared boundary, not caller-derived endpoints.
+  const lower=study.boxes.find(b=>b.y===bottom&&b.y+b.depth===y&&b.x+b.width===x1)
+  const upper=study.boxes.find(b=>b.y===y&&b.y+b.depth===top&&b.x+b.width===x0)
+  const c=cloak.boxes[0]
+  if(!lower||!upper||lower===upper||lower.x!==upper.x||lower.x>=x0||
+      c.x!==x0||c.y!==y||c.x+c.width!==x1||c.y+c.depth!==top)
+    return fail('Room boundary decomposition no longer matches the registered wall topology')
+  // Union is a single unchanged rectangle; all four edges are derived from admitted boxes and incident walls.
+  const intersectsInterior=(a:RoomBox,b:RoomBox)=>a.x<b.x+b.width&&b.x<a.x+a.width&&a.y<b.y+b.depth&&b.y<a.y+a.depth
+  const reservation={x:lower.x,y:bottom,width:x1-lower.x,depth:top-bottom}
+  if(s.rooms.some(r=>!roomIds.some(id=>id===r.id)&&r.boxes.some(b=>intersectsInterior(b,reservation))))
+    fail('Other room enters registered combined reservation')
+  const studyBoxes=study.boxes.map(b=>b===lower?{...b,depth:nextY-bottom}:{...b,y:nextY,depth:top-nextY})
+  const cloakBoxes=[{...c,y:nextY,depth:top-nextY}]
+  // Exact pre/post rectangle union and strict positive dimensions follow from equal outer bounds and shared break.
+  const area=(boxes:readonly RoomBox[])=>boxes.reduce((sum,b)=>sum+b.width*b.depth,0)
+  const before=[...study.boxes,...cloak.boxes], after=[...studyBoxes,...cloakBoxes]
+  const valid=(boxes:readonly RoomBox[])=>boxes.every((a,i)=>a.width>0&&a.depth>0&&boxes.every((b,j)=>i===j||!intersectsInterior(a,b)))
+  if(!valid(before)||!valid(after)||area(before)!==area(after)||area(after)!==reservation.width*reservation.depth)
+    fail('Room reservation union is not conserved exactly')
+  const moved=(p:Point):Point=>[p[0],nextY]
+  const partitions=s.partitions.map(w=>{
+    const from=w.id===wallId||ids.includes(w.id)&& (samePoint(w.from,target.from)||samePoint(w.from,target.to))?moved(w.from):w.from
+    const to=w.id===wallId||ids.includes(w.id)&& (samePoint(w.to,target.from)||samePoint(w.to,target.to))?moved(w.to):w.to
+    if(w.from!==from) changes.push({objectId:w.id,field:'from',before:w.from,after:from})
+    if(w.to!==to) changes.push({objectId:w.id,field:'to',before:w.to,after:to})
+    return {...w,from,to}
+  })
+  changes.push({objectId:study.id,field:'boxes',before:study.boxes,after:studyBoxes},{objectId:cloak.id,field:'boxes',before:cloak.boxes,after:cloakBoxes})
+  // Whole-document admission after return checks every affected host's strict aperture bounds, positive walls, IDs and envelope.
+  return updateStorey(design,level,{...s,partitions,rooms:s.rooms.map(r=>r.id===study.id?{...r,boxes:studyBoxes}:r.id===cloak.id?{...r,boxes:cloakBoxes}:r)})
+}
+
 function applyOperation(design: DesignSnapshot, edit: EditOperation, changes: Change[]): DesignSnapshot {
+  if (edit.kind === 'move-joined-wall') return moveJoinedWall(design, edit, changes)
   if (edit.kind === 'move-wall') return moveWall(design, edit, changes)
   if (edit.kind === 'set-assembly-depth') {
     const { assemblyId, depthMm } = edit
@@ -248,6 +333,8 @@ export function applyDesignEdit(state: EditorState, input: unknown, consumers: r
     }
     assertBase(state, input.base)
     const operations = input.operations.map(parseOperation)
+    if (operations.some(op=>op.kind==='move-joined-wall') && operations.length!==1)
+      throw new Rejection('invalid-transaction','Joined wall must be the only operation in its atomic transaction')
     const changes: Change[] = []
     let edited = state.design
     for (const operation of operations) edited = applyOperation(edited, operation, changes)
