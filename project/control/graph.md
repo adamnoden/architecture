@@ -14,6 +14,7 @@ flowchart LR
   %% Generated from project/control. Do not hand-edit graph topology.
   subgraph g_SHARED["Shared integration gates"]
     direction TB
+    n_CCR_PLANT_PAVILION_EDIT["CCR-PLANT-PAVILION-EDIT<br/>Replay a saved Plant opening edit against the pavilion comparison in the shared compiler and CLI<br/><b>READY</b>"]
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
@@ -199,6 +200,7 @@ flowchart LR
   classDef claimGrace fill:#eee5d8,stroke:#957044,color:#634a2d,stroke-width:3px,stroke-dasharray:4 3;
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
+  class n_CCR_PLANT_PAVILION_EDIT ready;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
@@ -261,6 +263,45 @@ flowchart LR
     n_ACO_03["ACO-03<br/>Repository and agent integration<br/><b>DONE</b>"]
     n_ACO_04["ACO-04<br/>Self-hosted adversarial closeout<br/><b>DONE</b>"]
   end
+  subgraph g_SHARED["Shared integration gates"]
+    direction TB
+    n_CCR_PLANT_PAVILION_EDIT["CCR-PLANT-PAVILION-EDIT<br/>Replay a saved Plant opening edit against the pavilion comparison in the shared compiler and CLI<br/><b>READY</b>"]
+    n_CCR_CURRENT_SOURCE["CCR-CURRENT-SOURCE<br/>Implement one versioned current-design snapshot and inventory active consumers<br/><b>DONE</b>"]
+    n_CCR_STRUCTURE_INTEGRATION["CCR-STRUCTURE-INTEGRATION<br/>Integrate active structural computations through current-source parameters and methods<br/><b>DONE</b>"]
+    n_CCR_SERVICES_INTEGRATION["CCR-SERVICES-INTEGRATION<br/>Integrate active service and water computations through current-source contracts<br/><b>DONE</b>"]
+    n_CCR_ASSEMBLY_INTEGRATION["CCR-ASSEMBLY-INTEGRATION<br/>Integrate editable floor wall skirting grate and opening assembly families<br/><b>DONE</b>"]
+    n_CCR_EDIT_CONTRACT["CCR-EDIT-CONTRACT<br/>Prove serialisable semantic edits reversal and revision-bound compiler responses<br/><b>DONE</b>"]
+    n_CCR_CURRENT_GALLERY["CCR-CURRENT-GALLERY<br/>Route public floor plans and occupied service drawings through the current compiler<br/><b>DONE</b>"]
+    n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
+    n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>DONE</b>"]
+    n_TRIAD_IFACE_FREEZE["TRIAD-IFACE-FREEZE<br/>Shared IAS/OAS/HAD interface freeze<br/><b>DONE</b>"]
+    n_IAS_OAS_JUNCTION["IAS-OAS-JUNCTION<br/>Interior-system to opening-assembly junction reconciliation<br/><b>DONE</b>"]
+    n_IAS_HAD_JUNCTION["IAS-HAD-JUNCTION<br/>Interior-system to architectural-expression reconciliation<br/><b>DONE</b>"]
+    n_OAS_HAD_JUNCTION["OAS-HAD-JUNCTION<br/>Opening-assembly to facade/interior-expression reconciliation<br/><b>DONE</b>"]
+    n_HAD_SERVICES_ADOPTION["HAD-SERVICES-ADOPTION<br/>Select and export one service system for the occupied house<br/><b>DONE</b>"]
+    n_HAD_PRINCIPAL_FOUL_HOST["HAD-PRINCIPAL-FOUL-HOST<br/>Compare dry maintainable waste routes for the principal shower<br/><b>DONE</b>"]
+    n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
+    n_HAD_WATER_REPLAN["HAD-WATER-REPLAN<br/>Recompose the selected court and roof with independent passive water exits<br/><b>DONE</b>"]
+    n_HAD_COURT_INTAKE["HAD-COURT-INTAKE<br/>Join the east court intake, guarded access and live roof-corner renewal<br/><b>DONE</b>"]
+    n_HAD_COURT_BYPASS["HAD-COURT-BYPASS<br/>Select the permanent courtyard receiver and its blocked-basket return<br/><b>DONE</b>"]
+    n_OAS_WINDOW_REPLACEMENT["OAS-WINDOW-REPLACEMENT<br/>Source-bound complete window replacement and reusable clearance check<br/><b>DONE</b>"]
+    n_IAS_CRAFT_ROOM_KIT["IAS-CRAFT-ROOM-KIT<br/>Design a beautiful gravity-led prefabricated room kit with serviceable timber and tile surfaces<br/><b>DONE</b>"]
+    n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
+    n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
+    n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
+    n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
+    n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
+    n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
+    n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>DONE</b>"]
+    n_CCR_PLATE_PROJECTION["CCR-PLATE-PROJECTION<br/>Expose exact-scale candidate plan projection through the ordinary compiler<br/><b>DONE</b>"]
+    n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
+    n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
+    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
+    n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>DONE</b>"]
+    n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>DONE</b>"]
+    n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>DONE</b>"]
+    n_CCR_EDIT_JUNCTION["CCR-EDIT-JUNCTION<br/>Verify hosted-opening edits through compilation and retained drafts<br/><b>DONE</b>"]
+  end
   subgraph g_CCR["CCR"]
     direction TB
     n_CCR_PLAN["CCR-PLAN<br/>Repair rectangle-union area and plate closure<br/><b>DONE</b>"]
@@ -291,6 +332,7 @@ flowchart LR
   subgraph g_PCO["PCO"]
     direction TB
     n_PCO_EXECUTABLE_DESIGN["PCO-EXECUTABLE-DESIGN<br/>Require executable design, early current-house integration and an editor-ready model contract<br/><b>DONE</b>"]
+    n_PCO_PLANT_PAVILION_EDIT["PCO-PLANT-PAVILION-EDIT<br/>Register one shared Plant opening and pavilion edit comparison<br/><b>DONE</b>"]
     n_PCO_ROOM_USE["PCO-ROOM-USE<br/>Register the five owner-directed room-use editing lanes<br/><b>DONE</b>"]
     n_PCO_CI_WAIT["PCO-CI-WAIT<br/>Reduce measured CI execution time without reducing proof<br/><b>DONE</b>"]
     n_PCO_RELEASE_SURFACES["PCO-RELEASE-SURFACES<br/>Register the two bounded ordinary release-surface packets<br/><b>DONE</b>"]
@@ -329,44 +371,6 @@ flowchart LR
     n_PCO_SWARM["PCO-SWARM<br/>Swarm continuation, startup transport and evidence-based run reporting<br/><b>DONE</b>"]
     n_PCO_CRAFT_ROOM_KIT["PCO-CRAFT-ROOM-KIT<br/>Register the beauty-first gravity-led crafted room kit brief<br/><b>DONE</b>"]
     n_PCO_ROOM_LIGHTING["PCO-ROOM-LIGHTING<br/>Register adaptable room lighting and service interfaces<br/><b>DONE</b>"]
-  end
-  subgraph g_SHARED["Shared integration gates"]
-    direction TB
-    n_CCR_CURRENT_SOURCE["CCR-CURRENT-SOURCE<br/>Implement one versioned current-design snapshot and inventory active consumers<br/><b>DONE</b>"]
-    n_CCR_STRUCTURE_INTEGRATION["CCR-STRUCTURE-INTEGRATION<br/>Integrate active structural computations through current-source parameters and methods<br/><b>DONE</b>"]
-    n_CCR_SERVICES_INTEGRATION["CCR-SERVICES-INTEGRATION<br/>Integrate active service and water computations through current-source contracts<br/><b>DONE</b>"]
-    n_CCR_ASSEMBLY_INTEGRATION["CCR-ASSEMBLY-INTEGRATION<br/>Integrate editable floor wall skirting grate and opening assembly families<br/><b>DONE</b>"]
-    n_CCR_EDIT_CONTRACT["CCR-EDIT-CONTRACT<br/>Prove serialisable semantic edits reversal and revision-bound compiler responses<br/><b>DONE</b>"]
-    n_CCR_CURRENT_GALLERY["CCR-CURRENT-GALLERY<br/>Route public floor plans and occupied service drawings through the current compiler<br/><b>DONE</b>"]
-    n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
-    n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>DONE</b>"]
-    n_TRIAD_IFACE_FREEZE["TRIAD-IFACE-FREEZE<br/>Shared IAS/OAS/HAD interface freeze<br/><b>DONE</b>"]
-    n_IAS_OAS_JUNCTION["IAS-OAS-JUNCTION<br/>Interior-system to opening-assembly junction reconciliation<br/><b>DONE</b>"]
-    n_IAS_HAD_JUNCTION["IAS-HAD-JUNCTION<br/>Interior-system to architectural-expression reconciliation<br/><b>DONE</b>"]
-    n_OAS_HAD_JUNCTION["OAS-HAD-JUNCTION<br/>Opening-assembly to facade/interior-expression reconciliation<br/><b>DONE</b>"]
-    n_HAD_SERVICES_ADOPTION["HAD-SERVICES-ADOPTION<br/>Select and export one service system for the occupied house<br/><b>DONE</b>"]
-    n_HAD_PRINCIPAL_FOUL_HOST["HAD-PRINCIPAL-FOUL-HOST<br/>Compare dry maintainable waste routes for the principal shower<br/><b>DONE</b>"]
-    n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
-    n_HAD_WATER_REPLAN["HAD-WATER-REPLAN<br/>Recompose the selected court and roof with independent passive water exits<br/><b>DONE</b>"]
-    n_HAD_COURT_INTAKE["HAD-COURT-INTAKE<br/>Join the east court intake, guarded access and live roof-corner renewal<br/><b>DONE</b>"]
-    n_HAD_COURT_BYPASS["HAD-COURT-BYPASS<br/>Select the permanent courtyard receiver and its blocked-basket return<br/><b>DONE</b>"]
-    n_OAS_WINDOW_REPLACEMENT["OAS-WINDOW-REPLACEMENT<br/>Source-bound complete window replacement and reusable clearance check<br/><b>DONE</b>"]
-    n_IAS_CRAFT_ROOM_KIT["IAS-CRAFT-ROOM-KIT<br/>Design a beautiful gravity-led prefabricated room kit with serviceable timber and tile surfaces<br/><b>DONE</b>"]
-    n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
-    n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
-    n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
-    n_RWT_SHED["RWT-SHED<br/>Develop free-shedding edges and planted ground-receiver comparisons<br/><b>DONE</b>"]
-    n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
-    n_STR_HOUSE["STR-HOUSE<br/>Coordinate whole-house structure with the inhabited plan and section<br/><b>DONE</b>"]
-    n_EDA_WORKING_ACCURACY["EDA-WORKING-ACCURACY<br/>Correct source accuracy in the ordinary Working Edition<br/><b>DONE</b>"]
-    n_CCR_PLATE_PROJECTION["CCR-PLATE-PROJECTION<br/>Expose exact-scale candidate plan projection through the ordinary compiler<br/><b>DONE</b>"]
-    n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
-    n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
-    n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
-    n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>DONE</b>"]
-    n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>DONE</b>"]
-    n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>DONE</b>"]
-    n_CCR_EDIT_JUNCTION["CCR-EDIT-JUNCTION<br/>Verify hosted-opening edits through compilation and retained drafts<br/><b>DONE</b>"]
   end
   subgraph g_HAD["HAD"]
     direction TB
@@ -543,6 +547,11 @@ flowchart LR
   n_ACO_01 --> n_ACO_02
   n_ACO_02 --> n_ACO_03
   n_ACO_03 --> n_ACO_04
+  n_PCO_PLANT_PAVILION_EDIT --> n_CCR_PLANT_PAVILION_EDIT
+  n_CCR_EDIT_CONTRACT --> n_CCR_PLANT_PAVILION_EDIT
+  n_CCR_SERVICES_INTEGRATION --> n_CCR_PLANT_PAVILION_EDIT
+  n_CCR_MUTATION_AUDIT --> n_CCR_PLANT_PAVILION_EDIT
+  n_HAD_SERVICES_ADOPTION --> n_CCR_PLANT_PAVILION_EDIT
   n_CCR_PLAN --> n_CCR_IDENTITY
   n_CCR_STAIR --> n_CCR_IDENTITY
   n_CCR_DRAINAGE --> n_CCR_IDENTITY
@@ -956,10 +965,10 @@ flowchart LR
 
   linkStyle default stroke:#aab1a9,stroke-width:1.5px;
   style g_ACO fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
+  style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_CCR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_ADE fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_PCO fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
-  style g_SHARED fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_HAD fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_BSR fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
   style g_IAS fill:#f8f7f4,stroke:#d4d0c7,stroke-width:1px;
@@ -995,6 +1004,7 @@ flowchart LR
   class n_ACO_02 done;
   class n_ACO_03 done;
   class n_ACO_04 done;
+  class n_CCR_PLANT_PAVILION_EDIT ready;
   class n_CCR_PLAN done;
   class n_CCR_STAIR done;
   class n_CCR_DRAINAGE done;
@@ -1013,6 +1023,7 @@ flowchart LR
   class n_CCR_CURRENT_GALLERY done;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_ADE_BROWSER_EDITOR done;
+  class n_PCO_PLANT_PAVILION_EDIT done;
   class n_PCO_ROOM_USE done;
   class n_PCO_CI_WAIT done;
   class n_PCO_RELEASE_SURFACES done;
