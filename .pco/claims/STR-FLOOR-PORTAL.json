@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 124,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d42b1d39-4518-4a5a-96f8-1e920e793779",
   "holder": {
     "kind": "chatgpt",
     "label": "court-east-two-head-20261226"
   },
   "claimedAt": "2026-12-26T10:29:08.485Z",
-  "heartbeatAt": "2026-12-26T12:34:39.553Z",
-  "expiresAt": "2026-12-26T14:04:39.553Z",
+  "heartbeatAt": "2026-12-26T12:35:26.222Z",
+  "expiresAt": "2026-12-26T12:35:26.222Z",
   "branch": "work/str-court-east-two-head-renewal-20261226",
   "note": "Owner-directed independent two-head receiving boundary. Automatic dispatch unsafe solely due to separate PCO-CI-SHADOW-V2 unregistered live claim; ordinary directed canonical STR acquisition only; no force or shared gate edits.",
   "predecessor": {
@@ -39,5 +39,7 @@
     "evidence": "https://github.com/adamnoden/architecture/issues/1103#issuecomment-8093085067 exact 8579653091e120a3737bc02e7e1b37f483ee61cc tree d5b95e4e954809b0569c3730c0fed1fcccccd8f0; predecessor 353/353 ordinary, final 62/62 focused + 7/7 native, 6 exact replay/drawing, typecheck/repo; no PR/CI/merge",
     "next": "Wick review exact source; qualify real R2/P44 positive rail-web capture independent access and cap reinforcement, actual coupled signed whole-house/thermal law and continuous XYZ R2/R1 contact witness; no pin release",
     "blocker": "Actual positive independent R2 and R1 support, site/cap resistance, signed coupled whole-house/thermal movement, co-jig/actual loaded fitted contact absent. Conditional standby 0.525547 mm; old independent worst fitted axis -0.108698 mm. Lock engaged."
-  }
+  },
+  "releasedAt": "2026-12-26T12:35:26.222Z",
+  "releaseReason": "handoff"
 }
