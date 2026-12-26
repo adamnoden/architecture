@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T21:07:58.000Z",
-  "heartbeatAt": "2026-12-25T23:27:33.000Z",
-  "expiresAt": "2026-12-26T03:27:33.000Z",
+  "heartbeatAt": "2026-12-26T00:21:08.000Z",
+  "expiresAt": "2026-12-26T04:21:08.000Z",
   "branch": "work/pco-ci-shadow-hygiene-g3-20261225",
   "note": "Explicit PCO assignment. Shadow V1 bytecode hygiene and one authorized manual parity trial only. No protected validation changes.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1883,
   "checkpoint": {
-    "evidence": "PR #1883 exact 59ea3fd4 scoped review and all protected jobs green. Single manual V1 run 51857996580 attempt 1, all six candidate lanes passed in 20m26s span.",
-    "next": "Await both independent workers and authenticated aggregate. No further dispatch."
+    "evidence": "PR #1883 59ea3fd4. Trial 51857996580 attempt 1 passed authenticated comparison 160363953246. Exact 239-file parity, 1116 tests, five skips, six jobs spanned 1226s.",
+    "next": "Record measured closeout, independent review and fresh protected validation. No redispatch."
   }
 }
