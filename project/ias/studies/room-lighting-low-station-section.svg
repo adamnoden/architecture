@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1380" width="1480" height="1380"><title>Low Study lighting station – fitted envelope and escape comparison</title><defs><pattern id="core" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#d8c9ae"/><path d="M-1 1L1-1M0 9L9 0M8 10L10 8" stroke="#a89b83" stroke-width=".65"/></pattern></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#30352f}.title{font:40px Georgia,serif}.head{font:25px Georgia,serif}.sub{font-size:16px;fill:#656c61}.body{font-size:15px}.small{font-size:12px;fill:#686e65}.bold{font-size:14px;font-weight:600}.alert{font-size:14px;font-weight:600;fill:#9c4833}.fine{fill:none;stroke:#777d73;stroke-width:1}.rule{fill:none;stroke:#c4c6bb;stroke-width:1}.wall{fill:#e0d7c5;stroke:#8c8170;stroke-width:1}.core{fill:url(#core);stroke:#8c8170;stroke-width:1}.bodybox{fill:#bdc8c6;stroke:#485f5c;stroke-width:1.5}.held{fill:none;stroke:#ad563b;stroke-width:2;stroke-dasharray:7 4}.axis{fill:none;stroke:#447a67;stroke-width:1.4;stroke-dasharray:7 5}.route{fill:none;stroke:#b9cbd9;stroke-opacity:.72;stroke-linejoin:round;stroke-linecap:round}.routeaxis{fill:none;stroke:#426585;stroke-width:2;stroke-dasharray:5 5}.altSweep{fill:none;stroke:#8db795;stroke-opacity:.35;stroke-linejoin:round;stroke-linecap:round}.alternate{fill:none;stroke:#6d8b6f;stroke-width:2;stroke-dasharray:6 4}.floor{fill:#fffdf6;stroke:#797f75;stroke-width:1.2}.obstacle{fill:#dad3c2;stroke:#8b8272;stroke-width:1}.presenter{fill:#e8c8bb;fill-opacity:.65;stroke:#a74c35;stroke-width:2;stroke-dasharray:6 4}.reserve{fill:#d8e1d9;fill-opacity:.36;stroke:#447a67;stroke-dasharray:6 4}.step{fill:#eac784;stroke:#8b692f;stroke-width:1.1}.turn{fill:none;stroke:#a66b27;stroke-width:2.3;stroke-dasharray:3 3}.gridBorder{fill:none;stroke:#7b8075;stroke-width:1.3}.gridText{font-size:13px;font-weight:600;fill:#30352f}.gridDark{font-size:13px;font-weight:600;fill:#fffdf5}</style><rect width="1480" height="1380" fill="#f7f5ee"/><text x="48" y="63" class="title" text-anchor="start">Open the station, not the wall</text>
+<text x="48" y="94" class="sub" text-anchor="start">Study · retained wall and dimensional product witnesses · millimetres</text>
+<text x="1432" y="62" class="small" text-anchor="end">REFERENCE HOUSE / IAS</text>
+<path class="rule" d="M48 120L1432 120"/>
+<text x="48" y="164" class="head" text-anchor="start">01   Section through the low crossing</text>
+<text x="48" y="190" class="sub" text-anchor="start">X 800 / Z 600  ·  Study ←   Hall →</text>
+<rect x="570" y="244.9" width="300.7" height="254.2" class="wall"/>
+<rect x="611.85" y="244.9" width="217" height="254.2" class="core"/>
+<rect x="570" y="361.15" width="300.7" height="21.7" class="floor"/>
+<path class="axis" d="M238.3 372L1202.4 372"/>
+<rect x="490.95" y="305.35" width="79.05" height="133.3" class="bodybox"/>
+<path class="held" d="M453.75 244.9L453.75 499.1"/>
+<path class="fine" d="M490.95 244.9L490.95 499.1"/>
+<text x="48" y="233" class="bold" text-anchor="start">Product envelope only</text>
+<text x="48" y="256" class="body" text-anchor="start">MK Electric Metalclad Plus K2977ALM</text>
+<text x="48" y="277" class="small" text-anchor="start">86 × 86 × 51 mm (W × H × D)</text>
+<text x="48" y="298" class="small" text-anchor="start">Box depth 38 · knockouts Ø20</text>
+<text x="48" y="320" class="alert" text-anchor="start">Nominal central port; actual fit/terminals held.</text>
+<text x="1020" y="233" class="bold" text-anchor="start">No fitted port inferred</text>
+<text x="1020" y="255" class="small" text-anchor="start">Wall mouth Ø14 comparison</text>
+<text x="1020" y="277" class="small" text-anchor="start">Stock diagonal 12.71 · &gt;14.71 effective</text>
+<text x="1020" y="299" class="alert" text-anchor="start">Bore and boundary seal not selected.</text>
+<path class="fine" d="M490.95 229.9L570 229.9"/><path class="fine" d="M486.95 233.9L494.95 225.9"/><path class="fine" d="M566 233.9L574 225.9"/><text x="530.48" y="222.9" class="small" text-anchor="middle">51 body</text>
+<path class="fine" d="M453.75 204.9L490.95 204.9"/><path class="fine" d="M449.75 208.9L457.75 200.9"/><path class="fine" d="M486.95 208.9L494.95 200.9"/><text x="472.35" y="197.9" class="small" text-anchor="middle">24 gross</text>
+<path class="fine" d="M570 523.1L870.7 523.1"/><path class="fine" d="M566 527.1L574 519.1"/><path class="fine" d="M866.7 527.1L874.7 519.1"/><text x="720.35" y="516.1" class="small" text-anchor="middle">194 wall</text>
+<path class="fine" d="M238.3 553.1L570 553.1"/><path class="fine" d="M234.3 557.1L242.3 549.1"/><path class="fine" d="M566 557.1L574 549.1"/><text x="404.15" y="546.1" class="small" text-anchor="middle">214 raw receiver</text>
+<path class="fine" d="M870.7 553.1L1202.4 553.1"/><path class="fine" d="M866.7 557.1L874.7 549.1"/><path class="fine" d="M1198.4 557.1L1206.4 549.1"/><text x="1036.55" y="546.1" class="small" text-anchor="middle">214 raw presenter</text>
+<text x="48" y="576" class="small" text-anchor="start">Retained high axes: X960 / Z2925  ·  X1000 / Z2965</text>
+<text x="48" y="602" class="alert" text-anchor="start">Catalogue envelope and nominal port only; liner, actual terminals, tools and supported front draw remain held.</text>
+<path class="rule" d="M48 630L1432 630"/>
+<text x="48" y="670" class="head" text-anchor="start">02   Hall access conflict</text>
+<text x="812" y="670" class="head" text-anchor="start">03   Fixed-feed renewal sequence</text>
+<circle cx="459.95" cy="372" r="4" class="step"/>
+<circle cx="269.3" cy="372" r="4" class="step"/>
+<circle cx="901.7" cy="372" r="4" class="step"/>
+<circle cx="1171.4" cy="372" r="4" class="step"/>
+<text x="1020" y="329" class="small" text-anchor="start">Dots: required positive capture points.</text>
+<text x="48" y="700" class="sub" text-anchor="start">Existing escape radius 300 mm · presenter reserve -47.05 mm</text>
+<defs><clipPath id="hallClip"><rect x="48" y="722" width="730" height="465"/></clipPath></defs><g clip-path="url(#hallClip)">
+<rect x="131.65" y="791.7" width="474.78" height="216.31" class="floor"/>
+<rect x="583.56" y="1023.73" width="45.73" height="125.95" class="obstacle"/>
+<rect x="42.67" y="1004.44" width="275.56" height="45.73" class="obstacle"/>
+<rect x="490.02" y="1004.44" width="119.99" height="45.73" class="obstacle"/>
+<rect x="602.85" y="-109.94" width="37.78" height="956.81" class="obstacle"/>
+<rect x="602.85" y="809.1" width="37.78" height="37.78" class="obstacle"/>
+<rect x="42.67" y="-631.04" width="92.55" height="2222.2" class="obstacle"/>
+<rect x="129.26" y="-70.17" width="477.16" height="861.88" class="obstacle"/>
+<rect x="642.51" y="823.62" width="157.86" height="8.75" class="obstacle"/>
+<rect x="314.66" y="1004.44" width="4.97" height="45.73" class="obstacle"/>
+<rect x="488.62" y="1004.44" width="4.97" height="45.73" class="obstacle"/>
+<rect x="131.65" y="791.7" width="17.89" height="59.65" class="obstacle"/>
+<polyline points="238.61,857.81 238.61,920.94 682.47,920.94 682.47,980.09 1239.16,980.09 1239.16,1589.96" class="route" stroke-width="119.29"/>
+<polyline points="238.61,857.81 238.61,920.94 682.47,920.94 682.47,980.09 1239.16,980.09 1239.16,1589.96" class="routeaxis" />
+<polyline points="284.54,856.32 477.79,856.32 487.13,920.94 682.47,920.94 682.47,980.09 1239.16,980.09 1239.16,1589.96" class="altSweep" stroke-width="119.29"/>
+<polyline points="284.54,856.32 477.79,856.32 487.13,920.94 682.47,920.94 682.47,980.09 1239.16,980.09 1239.16,1589.96" class="alternate" />
+<rect x="140.19" y="880.18" width="119.29" height="119.29" class="reserve"/>
+<circle cx="199.84" cy="939.82" r="59.65" class="held"/>
+<rect x="195.37" y="965.47" width="19.88" height="42.55" class="presenter"/>
+<circle cx="205.31" cy="1008.02" r="5" class="step"/>
+<text x="218.31" y="1025.02" class="small" text-anchor="start">X800 low axis</text>
+</g>
+<text x="48" y="1204" class="small" text-anchor="start">Blue: existing escape sweep · red rectangle: presenter · dashed circle: worker</text>
+<text x="48" y="1227" class="small" text-anchor="start">Existing fixed reserve 17.5 mm; presenter fails before tools.</text>
+<text x="48" y="1247" class="small" text-anchor="start">At +25 setting, max projection 135.0 mm vs 214 required.</text>
+<text x="48" y="1267" class="small" text-anchor="start">Local view only; alternate route and worker are not accepted.</text>
+<circle cx="824" cy="715" r="13" class="step"/>
+<text x="824" y="720" class="bold" text-anchor="middle">1</text>
+<text x="850" y="709" class="bold" text-anchor="start">normal service stopped</text>
+<text x="850" y="732" class="small" text-anchor="start">Identify independent upstream isolation and retained circuits.</text>
+<circle cx="824" cy="783" r="13" class="step"/>
+<text x="824" y="788" class="bold" text-anchor="middle">2</text>
+<text x="850" y="777" class="bold" text-anchor="start">front opening / prepare</text>
+<text x="850" y="800" class="small" text-anchor="start">Engage separate front-component rest before last fixing releases.</text>
+<circle cx="824" cy="851" r="13" class="step"/>
+<text x="824" y="856" class="bold" text-anchor="middle">3</text>
+<text x="850" y="845" class="bold" text-anchor="start">old feed release / receive</text>
+<text x="850" y="868" class="small" text-anchor="start">Capture old stock at both mouths before final release.</text>
+<circle cx="824" cy="919" r="13" class="step"/>
+<text x="824" y="924" class="bold" text-anchor="middle">4</text>
+<text x="850" y="913" class="bold" text-anchor="start">continuous stock place</text>
+<text x="850" y="936" class="small" text-anchor="start">Introduce new stock on overlapping positive supports.</text>
+<circle cx="824" cy="987" r="13" class="step"/>
+<text x="824" y="992" class="bold" text-anchor="middle">5</text>
+<text x="850" y="981" class="bold" text-anchor="start">terminate / restore</text>
+<text x="850" y="1004" class="small" text-anchor="start">Restore protection, closures and complete required tests.</text>
+<text x="812" y="1050" class="head" text-anchor="start">04   Upstream isolation territory</text>
+<rect x="846" y="1084" width="64.5" height="139.75" class="bodybox"/>
+<rect x="910.5" y="1084" width="215" height="139.75" class="reserve"/>
+<text x="878" y="1144" class="small" text-anchor="middle">Board</text>
+<text x="1018" y="1144" class="small" text-anchor="middle">Working field</text>
+<path class="fine" d="M846 1239L910.5 1239"/><path class="fine" d="M842 1243L850 1235"/><path class="fine" d="M906.5 1243L914.5 1235"/><text x="878.25" y="1232" class="small" text-anchor="middle">300</text>
+<path class="fine" d="M910.5 1239L1125.5 1239"/><path class="fine" d="M906.5 1243L914.5 1235"/><path class="fine" d="M1121.5 1243L1129.5 1235"/><text x="1018" y="1232" class="small" text-anchor="middle">1000</text>
+<path class="fine" d="M830 1084L830 1223.75"/><path class="fine" d="M826 1088L834 1080"/><path class="fine" d="M826 1227.75L834 1219.75"/><text class="small" text-anchor="middle" transform="translate(821 1153.88) rotate(-90)">650</text>
+<text x="1170" y="1098" class="small" text-anchor="start">X9397 / Y1750</text>
+<text x="1170" y="1120" class="small" text-anchor="start">0 declared static conflicts</text>
+<text x="1170" y="1142" class="small" text-anchor="start">Actual device, spare way,</text>
+<text x="1170" y="1162" class="alert" text-anchor="start">standing and tool fit held.</text>
+<path class="rule" d="M48 1300L1432 1300"/>
+<text x="48" y="1330" class="alert" text-anchor="start">No proven circuit isolation, fitted support, safe escape arrangement, electrical tests or physical acceptance.</text>
+<text x="1432" y="1358" class="small" text-anchor="end">Source 8d3fdc30332d6fe9</text></svg>

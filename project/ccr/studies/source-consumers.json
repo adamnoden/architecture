@@ -86,6 +86,25 @@
       "boundary": "Compile the unselected furnished Study/kitchen arrangements and local enclosure, carrier, entry branches and first rest through the shared saved current-design stage. The straight-sleeve whole-cut failure remains a current-input negative control; the shaped lining comparator is available only through its explicit optional saved stage. Local geometric fit supplies neither connected common riser/feeder, material admission, measured lighting performance, installed resistance, physical trial nor owner acceptance."
     },
     {
+      "id": "ias-room-lighting-system-candidate",
+      "state": "current-conditional-consumer",
+      "decision": "project/ias/adaptable-room-lighting-system-candidate.md",
+      "entries": [
+        "project/ias/studies/room-lighting-service.ts",
+        "project/ias/studies/room-lighting-system.ts"
+      ],
+      "boundary": "Source-bound nominal and occupied room comparisons plus low ordinary appliance renewal and independent low crossing. Candidate geometry only; no public admission, fitted renewal, material, photometric or electrical qualification."
+    },
+    {
+      "id": "ias-room-lighting-low-station-candidate",
+      "state": "current-conditional-consumer",
+      "decision": "project/ias/room-lighting-low-station-candidate.md",
+      "entries": [
+        "project/ias/studies/room-lighting-low-station.ts"
+      ],
+      "boundary": "Exact predecessor room comparisons, documented external socket/cable dimensions, independently resolved occupied hall access and assumed direct task photometry. Hall escape conflicts and hypothetical relocation/landing sensitivity are not adopted; fitted ports, independent supports, electrical safety, materials, optics and physical acceptance remain held."
+    },
+    {
       "id": "ias-removable-study-bay",
       "state": "bounded-study-or-rendering",
       "decision": "project/ias/removable-study-bay-result.md",

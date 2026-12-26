@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1144" width="1480" height="1144"><title>Study desk and kitchen worktop illuminance comparisons</title><defs><pattern id="core" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#d8c9ae"/><path d="M-1 1L1-1M0 9L9 0M8 10L10 8" stroke="#a89b83" stroke-width=".65"/></pattern></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#30352f}.title{font:40px Georgia,serif}.head{font:25px Georgia,serif}.sub{font-size:16px;fill:#656c61}.body{font-size:15px}.small{font-size:12px;fill:#686e65}.bold{font-size:14px;font-weight:600}.alert{font-size:14px;font-weight:600;fill:#9c4833}.fine{fill:none;stroke:#777d73;stroke-width:1}.rule{fill:none;stroke:#c4c6bb;stroke-width:1}.wall{fill:#e0d7c5;stroke:#8c8170;stroke-width:1}.core{fill:url(#core);stroke:#8c8170;stroke-width:1}.bodybox{fill:#bdc8c6;stroke:#485f5c;stroke-width:1.5}.held{fill:none;stroke:#ad563b;stroke-width:2;stroke-dasharray:7 4}.axis{fill:none;stroke:#447a67;stroke-width:1.4;stroke-dasharray:7 5}.route{fill:none;stroke:#b9cbd9;stroke-opacity:.72;stroke-linejoin:round;stroke-linecap:round}.routeaxis{fill:none;stroke:#426585;stroke-width:2;stroke-dasharray:5 5}.altSweep{fill:none;stroke:#8db795;stroke-opacity:.35;stroke-linejoin:round;stroke-linecap:round}.alternate{fill:none;stroke:#6d8b6f;stroke-width:2;stroke-dasharray:6 4}.floor{fill:#fffdf6;stroke:#797f75;stroke-width:1.2}.obstacle{fill:#dad3c2;stroke:#8b8272;stroke-width:1}.presenter{fill:#e8c8bb;fill-opacity:.65;stroke:#a74c35;stroke-width:2;stroke-dasharray:6 4}.reserve{fill:#d8e1d9;fill-opacity:.36;stroke:#447a67;stroke-dasharray:6 4}.step{fill:#eac784;stroke:#8b692f;stroke-width:1.1}.turn{fill:none;stroke:#a66b27;stroke-width:2.3;stroke-dasharray:3 3}.gridBorder{fill:none;stroke:#7b8075;stroke-width:1.3}.gridText{font-size:13px;font-weight:600;fill:#30352f}.gridDark{font-size:13px;font-weight:600;fill:#fffdf5}</style><rect width="1480" height="1144" fill="#f7f5ee"/><text x="48" y="63" class="title" text-anchor="start">Light on the working plane</text>
+<text x="48" y="94" class="sub" text-anchor="start">Occupied furniture and authored emitters · direct illuminance comparison (lux), not installed performance</text>
+<path class="rule" d="M48 120L1432 120"/>
+<text x="48" y="170" class="head" text-anchor="start">desk reading</text>
+<text x="48" y="198" class="sub" text-anchor="start">Plane Z 730 mm · mean / sample min target 500 / 200 lx</text>
+<rect x="138" y="235" width="366" height="244" class="floor"/>
+<rect x="138" y="418" width="45.75" height="61" fill="#819f85" stroke="#f7f5ee" stroke-width="1"/>
+<text x="160.88" y="452.5" class="gridDark" text-anchor="middle">1542</text>
+<rect x="183.75" y="418" width="91.5" height="61" fill="#819f85" stroke="#f7f5ee" stroke-width="1"/>
+<text x="229.5" y="452.5" class="gridDark" text-anchor="middle">1197</text>
+<rect x="275.25" y="418" width="91.5" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="321" y="452.5" class="gridText" text-anchor="middle">859</text>
+<rect x="366.75" y="418" width="91.5" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="412.5" y="452.5" class="gridText" text-anchor="middle">599</text>
+<rect x="458.25" y="418" width="45.75" height="61" fill="#e8d7a0" stroke="#f7f5ee" stroke-width="1"/>
+<text x="481.13" y="452.5" class="gridText" text-anchor="middle">418</text>
+<rect x="138" y="296" width="45.75" height="122" fill="#819f85" stroke="#f7f5ee" stroke-width="1"/>
+<text x="160.88" y="361" class="gridDark" text-anchor="middle">1362</text>
+<rect x="183.75" y="296" width="91.5" height="122" fill="#819f85" stroke="#f7f5ee" stroke-width="1"/>
+<text x="229.5" y="361" class="gridDark" text-anchor="middle">1105</text>
+<rect x="275.25" y="296" width="91.5" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="321" y="361" class="gridText" text-anchor="middle">824</text>
+<rect x="366.75" y="296" width="91.5" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="412.5" y="361" class="gridText" text-anchor="middle">593</text>
+<rect x="458.25" y="296" width="45.75" height="122" fill="#e8d7a0" stroke="#f7f5ee" stroke-width="1"/>
+<text x="481.13" y="361" class="gridText" text-anchor="middle">423</text>
+<rect x="138" y="235" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="160.88" y="269.5" class="gridText" text-anchor="middle">879</text>
+<rect x="183.75" y="235" width="91.5" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="229.5" y="269.5" class="gridText" text-anchor="middle">780</text>
+<rect x="275.25" y="235" width="91.5" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="321" y="269.5" class="gridText" text-anchor="middle">631</text>
+<rect x="366.75" y="235" width="91.5" height="61" fill="#e8d7a0" stroke="#f7f5ee" stroke-width="1"/>
+<text x="412.5" y="269.5" class="gridText" text-anchor="middle">485</text>
+<rect x="458.25" y="235" width="45.75" height="61" fill="#e8d7a0" stroke="#f7f5ee" stroke-width="1"/>
+<text x="481.13" y="269.5" class="gridText" text-anchor="middle">364</text>
+<rect x="138" y="235" width="366" height="244" class="gridBorder"/>
+<path class="fine" d="M138 498L504 498"/><path class="fine" d="M134 502L142 494"/><path class="fine" d="M500 502L508 494"/><text x="321" y="491" class="small" text-anchor="middle">300 mm</text>
+<path class="fine" d="M118 235L118 479"/><path class="fine" d="M114 239L122 231"/><path class="fine" d="M114 483L122 475"/><text class="small" text-anchor="middle" transform="translate(109 357) rotate(-90)">200 mm</text>
+<text x="48" y="520" class="bold" text-anchor="start">Min 364.4   ·   mean 804.2   ·   max 1542.1 lx   ·   U₀ 0.45</text>
+<text x="48" y="542" class="small" text-anchor="start">360 cd · cosine^4 · 452 lm (hypothetical)</text>
+<text x="48" y="564" class="small" text-anchor="start">Clear full output; degraded output and occlusion cases are separate comparisons.</text>
+<text x="48" y="584" class="small" text-anchor="start">Emitter: 820 / 800 / 1050 mm (X / Y / Z)</text>
+<text x="778" y="170" class="head" text-anchor="start">central prep</text>
+<text x="778" y="198" class="sub" text-anchor="start">Plane Z 750 mm · mean / sample min target 500 / 200 lx</text>
+<rect x="868" y="235" width="183" height="244" class="floor"/>
+<rect x="868" y="448.5" width="22.88" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="879.44" y="467.75" class="gridText" text-anchor="middle">590</text>
+<rect x="890.88" y="448.5" width="45.75" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="913.75" y="467.75" class="gridText" text-anchor="middle">591</text>
+<rect x="936.63" y="448.5" width="45.75" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="959.5" y="467.75" class="gridText" text-anchor="middle">584</text>
+<rect x="982.38" y="448.5" width="45.75" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1005.25" y="467.75" class="gridText" text-anchor="middle">568</text>
+<rect x="1028.13" y="448.5" width="22.88" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1039.56" y="467.75" class="gridText" text-anchor="middle">544</text>
+<rect x="868" y="387.5" width="22.88" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="879.44" y="422" class="gridText" text-anchor="middle">614</text>
+<rect x="890.88" y="387.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="913.75" y="422" class="gridText" text-anchor="middle">616</text>
+<rect x="936.63" y="387.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="959.5" y="422" class="gridText" text-anchor="middle">608</text>
+<rect x="982.38" y="387.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1005.25" y="422" class="gridText" text-anchor="middle">591</text>
+<rect x="1028.13" y="387.5" width="22.88" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1039.56" y="422" class="gridText" text-anchor="middle">566</text>
+<rect x="868" y="326.5" width="22.88" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="879.44" y="361" class="gridText" text-anchor="middle">623</text>
+<rect x="890.88" y="326.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="913.75" y="361" class="gridText" text-anchor="middle">624</text>
+<rect x="936.63" y="326.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="959.5" y="361" class="gridText" text-anchor="middle">616</text>
+<rect x="982.38" y="326.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1005.25" y="361" class="gridText" text-anchor="middle">599</text>
+<rect x="1028.13" y="326.5" width="22.88" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1039.56" y="361" class="gridText" text-anchor="middle">574</text>
+<rect x="868" y="265.5" width="22.88" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="879.44" y="300" class="gridText" text-anchor="middle">614</text>
+<rect x="890.88" y="265.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="913.75" y="300" class="gridText" text-anchor="middle">616</text>
+<rect x="936.63" y="265.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="959.5" y="300" class="gridText" text-anchor="middle">608</text>
+<rect x="982.38" y="265.5" width="45.75" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1005.25" y="300" class="gridText" text-anchor="middle">591</text>
+<rect x="1028.13" y="265.5" width="22.88" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1039.56" y="300" class="gridText" text-anchor="middle">566</text>
+<rect x="868" y="235" width="22.88" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="879.44" y="254.25" class="gridText" text-anchor="middle">590</text>
+<rect x="890.88" y="235" width="45.75" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="913.75" y="254.25" class="gridText" text-anchor="middle">591</text>
+<rect x="936.63" y="235" width="45.75" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="959.5" y="254.25" class="gridText" text-anchor="middle">584</text>
+<rect x="982.38" y="235" width="45.75" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1005.25" y="254.25" class="gridText" text-anchor="middle">568</text>
+<rect x="1028.13" y="235" width="22.88" height="30.5" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1039.56" y="254.25" class="gridText" text-anchor="middle">544</text>
+<rect x="868" y="235" width="183" height="244" class="gridBorder"/>
+<path class="fine" d="M868 498L1051 498"/><path class="fine" d="M864 502L872 494"/><path class="fine" d="M1047 502L1055 494"/><text x="959.5" y="491" class="small" text-anchor="middle">300 mm</text>
+<path class="fine" d="M848 235L848 479"/><path class="fine" d="M844 239L852 231"/><path class="fine" d="M844 483L852 475"/><text class="small" text-anchor="middle" transform="translate(839 357) rotate(-90)">400 mm</text>
+<text x="778" y="520" class="bold" text-anchor="start">Min 543.8   ·   mean 591.2   ·   max 624.5 lx   ·   U₀ 0.92</text>
+<text x="778" y="542" class="small" text-anchor="start">2500 cd · cosine^8 · 1745 lm (hypothetical)</text>
+<text x="778" y="564" class="small" text-anchor="start">Clear full output; degraded output and occlusion cases are separate comparisons.</text>
+<text x="778" y="584" class="small" text-anchor="start">Emitter: 8600 / 9400 / 2750 mm (X / Y / Z)</text>
+<text x="48" y="622" class="head" text-anchor="start">sink work</text>
+<text x="48" y="650" class="sub" text-anchor="start">Plane Z 900 mm · mean / sample min target 500 / 200 lx</text>
+<rect x="138" y="687" width="488" height="244" class="floor"/>
+<rect x="138" y="870" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="168.5" y="904.5" class="gridText" text-anchor="middle">528</text>
+<rect x="199" y="870" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="260" y="904.5" class="gridText" text-anchor="middle">555</text>
+<rect x="321" y="870" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="382" y="904.5" class="gridText" text-anchor="middle">565</text>
+<rect x="443" y="870" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="504" y="904.5" class="gridText" text-anchor="middle">555</text>
+<rect x="565" y="870" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="595.5" y="904.5" class="gridText" text-anchor="middle">528</text>
+<rect x="138" y="748" width="61" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="168.5" y="813" class="gridText" text-anchor="middle">546</text>
+<rect x="199" y="748" width="122" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="260" y="813" class="gridText" text-anchor="middle">574</text>
+<rect x="321" y="748" width="122" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="382" y="813" class="gridText" text-anchor="middle">584</text>
+<rect x="443" y="748" width="122" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="504" y="813" class="gridText" text-anchor="middle">574</text>
+<rect x="565" y="748" width="61" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="595.5" y="813" class="gridText" text-anchor="middle">546</text>
+<rect x="138" y="687" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="168.5" y="721.5" class="gridText" text-anchor="middle">546</text>
+<rect x="199" y="687" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="260" y="721.5" class="gridText" text-anchor="middle">574</text>
+<rect x="321" y="687" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="382" y="721.5" class="gridText" text-anchor="middle">584</text>
+<rect x="443" y="687" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="504" y="721.5" class="gridText" text-anchor="middle">574</text>
+<rect x="565" y="687" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="595.5" y="721.5" class="gridText" text-anchor="middle">546</text>
+<rect x="138" y="687" width="488" height="244" class="gridBorder"/>
+<path class="fine" d="M138 950L626 950"/><path class="fine" d="M134 954L142 946"/><path class="fine" d="M622 954L630 946"/><text x="382" y="943" class="small" text-anchor="middle">400 mm</text>
+<path class="fine" d="M118 687L118 931"/><path class="fine" d="M114 691L122 683"/><path class="fine" d="M114 935L122 927"/><text class="small" text-anchor="middle" transform="translate(109 809) rotate(-90)">200 mm</text>
+<text x="48" y="972" class="bold" text-anchor="start">Min 527.9   ·   mean 558.6   ·   max 583.9 lx   ·   U₀ 0.95</text>
+<text x="48" y="994" class="small" text-anchor="start">1900 cd · cosine^8 · 1326 lm (hypothetical)</text>
+<text x="48" y="1016" class="small" text-anchor="start">Clear full output; degraded output and occlusion cases are separate comparisons.</text>
+<text x="48" y="1036" class="small" text-anchor="start">Emitter: 9150 / 11150 / 2700 mm (X / Y / Z)</text>
+<text x="778" y="622" class="head" text-anchor="start">hob work</text>
+<text x="778" y="650" class="sub" text-anchor="start">Plane Z 900 mm · mean / sample min target 500 / 200 lx</text>
+<rect x="868" y="687" width="488" height="244" class="floor"/>
+<rect x="868" y="870" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="898.5" y="904.5" class="gridText" text-anchor="middle">528</text>
+<rect x="929" y="870" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="990" y="904.5" class="gridText" text-anchor="middle">555</text>
+<rect x="1051" y="870" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1112" y="904.5" class="gridText" text-anchor="middle">565</text>
+<rect x="1173" y="870" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1234" y="904.5" class="gridText" text-anchor="middle">555</text>
+<rect x="1295" y="870" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1325.5" y="904.5" class="gridText" text-anchor="middle">528</text>
+<rect x="868" y="748" width="61" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="898.5" y="813" class="gridText" text-anchor="middle">546</text>
+<rect x="929" y="748" width="122" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="990" y="813" class="gridText" text-anchor="middle">574</text>
+<rect x="1051" y="748" width="122" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1112" y="813" class="gridText" text-anchor="middle">584</text>
+<rect x="1173" y="748" width="122" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1234" y="813" class="gridText" text-anchor="middle">574</text>
+<rect x="1295" y="748" width="61" height="122" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1325.5" y="813" class="gridText" text-anchor="middle">546</text>
+<rect x="868" y="687" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="898.5" y="721.5" class="gridText" text-anchor="middle">546</text>
+<rect x="929" y="687" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="990" y="721.5" class="gridText" text-anchor="middle">574</text>
+<rect x="1051" y="687" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1112" y="721.5" class="gridText" text-anchor="middle">584</text>
+<rect x="1173" y="687" width="122" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1234" y="721.5" class="gridText" text-anchor="middle">574</text>
+<rect x="1295" y="687" width="61" height="61" fill="#b6c7aa" stroke="#f7f5ee" stroke-width="1"/>
+<text x="1325.5" y="721.5" class="gridText" text-anchor="middle">546</text>
+<rect x="868" y="687" width="488" height="244" class="gridBorder"/>
+<path class="fine" d="M868 950L1356 950"/><path class="fine" d="M864 954L872 946"/><path class="fine" d="M1352 954L1360 946"/><text x="1112" y="943" class="small" text-anchor="middle">400 mm</text>
+<path class="fine" d="M848 687L848 931"/><path class="fine" d="M844 691L852 683"/><path class="fine" d="M844 935L852 927"/><text class="small" text-anchor="middle" transform="translate(839 809) rotate(-90)">200 mm</text>
+<text x="778" y="972" class="bold" text-anchor="start">Min 527.9   ·   mean 558.6   ·   max 583.9 lx   ·   U₀ 0.95</text>
+<text x="778" y="994" class="small" text-anchor="start">1900 cd · cosine^8 · 1326 lm (hypothetical)</text>
+<text x="778" y="1016" class="small" text-anchor="start">Clear full output; degraded output and occlusion cases are separate comparisons.</text>
+<text x="778" y="1036" class="small" text-anchor="start">Emitter: 11050 / 11150 / 2700 mm (X / Y / Z)</text>
+<path class="rule" d="M48 1074L1432 1074"/>
+<text x="48" y="1102" class="alert" text-anchor="start">Each cell shows one sample (not continuous illumination). Daylight, interreflection, actual optics, screen glare, maintenance and installation remain held.</text>
+<text x="1432" y="1125" class="small" text-anchor="end">Source 8d3fdc30332d6fe9</text></svg>
