@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 109,
-  "state": "released",
-  "leaseId": "927450be-403e-4671-a83f-9ca405901e82",
+  "generation": 110,
+  "state": "claimed",
+  "leaseId": "27dc400c-b2e5-4d60-88ed-a1df7270c474",
   "holder": {
     "kind": "codex",
-    "label": "had-dedicated-terminal-bay-20261226"
+    "label": "had-south-service-route-20261226"
   },
-  "claimedAt": "2026-12-26T11:20:13.993Z",
-  "heartbeatAt": "2026-12-26T11:49:17.974Z",
-  "expiresAt": "2026-12-26T11:49:17.974Z",
-  "branch": "work/had-dedicated-terminal-bay-20261226",
-  "note": "Owner-directed G108 follow-up from fresh f3119c0; dedicated terminal bay without altering RWT/STR/Print registry; no competing merge.",
+  "claimedAt": "2026-12-26T15:38:37.322Z",
+  "heartbeatAt": "2026-12-26T15:38:37.322Z",
+  "expiresAt": "2026-12-26T17:08:37.322Z",
+  "branch": "work/had-south-service-route-20261226",
+  "note": "Owner-directed G109 southern service route follow-up from exact 77a457e5; fixed bay, RWT and independent pedestrian structure; no competing protected run or merge.",
   "predecessor": {
-    "leaseId": "bffe29cc-1382-48fa-9f6f-b87fc0167918",
-    "generation": 108,
-    "branch": "work/had-opposed-receiver-20261226",
+    "leaseId": "927450be-403e-4671-a83f-9ca405901e82",
+    "generation": 109,
+    "branch": "work/had-dedicated-terminal-bay-20261226",
     "checkpoint": {
-      "evidence": "Exact branch 44243e30217b10e618b4e2a164f9ff55d3f38742/tree 67e98b121cf356940965a54ee57404e2fb3a5950 fetched/read back clean; 10 new HAD-only files. 14/14 new +23/23 wet-terminal +15/15 pavilion tests; typecheck; native predecessor --check, new receipt --write/--check, rendered drawing. 136 exact source constituents and 74 reentry phases. Main advanced to f3119c0, four PCO/status files only; #1477 issue 8091133707. No protected CI or competing PR.",
-      "next": "Canonically reacquire against live main, coordinate Wick and RWT/STR on a relocated independent terminal service bay or explicitly requalified platform/access boundary; demonstrate actual stationary restraint and moving capture/loads, dry approach and real fitted joints, independent receiving before any protected integration.",
-      "blocker": "Mast overlaps actual RWT cartridge by 6350 mm2 and fails source track/platform/wet-lane reentry; west max Y5965 < minimum start5983, east length580 vs650; HP+213 still no dry clearance or actual support. Actual fitting/tool/rating, ground, pressure/receiving unknown. No physical or adoption credit."
+      "evidence": "Exact ac09f7b50ef2a4e299d8a918e680f13e602ee9f3 tree 2dcdeaf8515ae4780dd68c0a1a32af4cfb52e35a, 14 HAD-only files fetched and verified; #1477 comment 8092214464; 60/60 tests, typecheck, native and new checks, rendered plan, independent replay; main f3119c03 unchanged, old 44243e30 preserved.",
+      "next": "Reacquire on live main; coordinate Wick, RWT and STR to qualify a direct south house interface (unpositioned 690 mm raw sleeve band), independent actual short-module support/rest, protection and receiving without altering independent cold entry.",
+      "blocker": "2429x2880 local bay bounded, not adopted. Actual upper bridge has 1465 mm unsupported projection; long draw sibling -182.054, 4785x600 rest and 393 vs255 offset; upper pair5.893<15, retained cold inlet fails; grade, actual capture/rating/fitting and supply held. No competing merge or protected admission."
     }
   },
   "recoverySource": {
-    "leaseId": "bffe29cc-1382-48fa-9f6f-b87fc0167918",
-    "generation": 108,
-    "branch": "work/had-opposed-receiver-20261226",
+    "leaseId": "927450be-403e-4671-a83f-9ca405901e82",
+    "generation": 109,
+    "branch": "work/had-dedicated-terminal-bay-20261226",
     "checkpoint": {
-      "evidence": "Exact branch 44243e30217b10e618b4e2a164f9ff55d3f38742/tree 67e98b121cf356940965a54ee57404e2fb3a5950 fetched/read back clean; 10 new HAD-only files. 14/14 new +23/23 wet-terminal +15/15 pavilion tests; typecheck; native predecessor --check, new receipt --write/--check, rendered drawing. 136 exact source constituents and 74 reentry phases. Main advanced to f3119c0, four PCO/status files only; #1477 issue 8091133707. No protected CI or competing PR.",
-      "next": "Canonically reacquire against live main, coordinate Wick and RWT/STR on a relocated independent terminal service bay or explicitly requalified platform/access boundary; demonstrate actual stationary restraint and moving capture/loads, dry approach and real fitted joints, independent receiving before any protected integration.",
-      "blocker": "Mast overlaps actual RWT cartridge by 6350 mm2 and fails source track/platform/wet-lane reentry; west max Y5965 < minimum start5983, east length580 vs650; HP+213 still no dry clearance or actual support. Actual fitting/tool/rating, ground, pressure/receiving unknown. No physical or adoption credit."
+      "evidence": "Exact ac09f7b50ef2a4e299d8a918e680f13e602ee9f3 tree 2dcdeaf8515ae4780dd68c0a1a32af4cfb52e35a, 14 HAD-only files fetched and verified; #1477 comment 8092214464; 60/60 tests, typecheck, native and new checks, rendered plan, independent replay; main f3119c03 unchanged, old 44243e30 preserved.",
+      "next": "Reacquire on live main; coordinate Wick, RWT and STR to qualify a direct south house interface (unpositioned 690 mm raw sleeve band), independent actual short-module support/rest, protection and receiving without altering independent cold entry.",
+      "blocker": "2429x2880 local bay bounded, not adopted. Actual upper bridge has 1465 mm unsupported projection; long draw sibling -182.054, 4785x600 rest and 393 vs255 offset; upper pair5.893<15, retained cold inlet fails; grade, actual capture/rating/fitting and supply held. No competing merge or protected admission."
     }
-  },
-  "checkpoint": {
-    "evidence": "Exact ac09f7b50ef2a4e299d8a918e680f13e602ee9f3 tree 2dcdeaf8515ae4780dd68c0a1a32af4cfb52e35a, 14 HAD-only files fetched and verified; #1477 comment 8092214464; 60/60 tests, typecheck, native and new checks, rendered plan, independent replay; main f3119c03 unchanged, old 44243e30 preserved.",
-    "next": "Reacquire on live main; coordinate Wick, RWT and STR to qualify a direct south house interface (unpositioned 690 mm raw sleeve band), independent actual short-module support/rest, protection and receiving without altering independent cold entry.",
-    "blocker": "2429x2880 local bay bounded, not adopted. Actual upper bridge has 1465 mm unsupported projection; long draw sibling -182.054, 4785x600 rest and 393 vs255 offset; upper pair5.893<15, retained cold inlet fails; grade, actual capture/rating/fitting and supply held. No competing merge or protected admission."
-  },
-  "releasedAt": "2026-12-26T11:49:17.974Z",
-  "releaseReason": "handoff"
+  }
 }
