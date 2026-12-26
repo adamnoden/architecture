@@ -37,6 +37,13 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-validation-maintenance-result.md']
   },
   {
+    id: 'PCO-CI-SHADOW-V2', owners: ['PCO'],
+    title: 'Qualify source-preserving weighted compiler health shadow partitions',
+    dependencies: ['PCO-CI-SHADOW', 'PCO-CI-VALIDATION-MAINTENANCE'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed PCO assignment after registry-only admission and a fresh normal lease. Qualify isolated shadow-only current RH, STR and core partitions against one unchanged ordinary health oracle and one independently authenticated RH oracle on the same exact source. Preserve every original test, command, required job and protection. No bound source edits, test-body splits, protected promotion, changed runner policy, companion gate change or paid capacity.' },
+    closeoutEvidence: ['project/pco/ci-shadow-v2-result.md']
+  },
+  {
     id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
     title: 'Register the two bounded ordinary release-surface packets',
     dependencies: [], lifecycle: 'complete',
