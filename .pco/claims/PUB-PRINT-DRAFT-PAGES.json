@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T10:40:15.121Z",
-  "heartbeatAt": "2026-12-26T10:40:15.121Z",
-  "expiresAt": "2026-12-26T14:40:15.121Z",
+  "heartbeatAt": "2026-12-26T10:48:13.000Z",
+  "expiresAt": "2026-12-26T14:48:13.000Z",
   "checkpoint": {
-    "evidence": "Issue #1889 records exceptional decision before CAS. Three dependencies complete, HAD/STR unrelated.",
-    "next": "Register one planned manual packet and three projections, verify exact checks and preflight, then release as handoff."
+    "evidence": "PR #1890 at 384acf798. Wick exact review passed, 190 controls and typecheck passed.",
+    "next": "Wait for all protected checks then fresh canonical preflight, expected-head merge and handoff release."
   },
   "branch": "work/pub-print-draft-pages-registry-g1-20261226",
-  "note": "#1889 delegated exceptional registration only, absent at f3119c03. Temporary fail-closed dispatch acknowledged. No publication."
+  "note": "#1889 delegated exceptional registration only, absent at f3119c03. Temporary fail-closed dispatch acknowledged. No publication.",
+  "pr": 1890
 }
