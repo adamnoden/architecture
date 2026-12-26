@@ -1,7 +1,9 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {readDevelopmentSource,compileDevelopment,compileDevelopmentStudy,alteredStarterEnds,trial} from './court-east-reversible-development.mjs'
+import {tsImport} from 'tsx/esm/api'
+const {readDevelopmentSource,compileDevelopment,compileDevelopmentStudy,alteredStarterEnds,trial}=
+  await tsImport('./court-east-reversible-development.mjs',import.meta.url)
 
 const source=readDevelopmentSource(),r=compileDevelopmentStudy(source),b=r.baseline
 const same=(a,b,t=1e-7)=>assert.ok(Math.abs(a-b)<t,Math.abs(a-b)+' differs: '+a+' / '+b)

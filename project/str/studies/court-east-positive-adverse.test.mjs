@@ -1,8 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {sha256SemanticFingerprint as digest} from '../../../compiler/core/identity.js'
-import {compileNativeAccess} from './court-east-positive-native.ts'
+import {tsImport} from 'tsx/esm/api'
+import {sha256SemanticFingerprint as digest} from '../../../compiler/core/identity.ts'
+const {compileNativeAccess}=await tsImport('./court-east-positive-native.ts',import.meta.url)
 
 const readNative=()=>JSON.parse(readFileSync(new URL('court-east-positive-native-source.json',import.meta.url),'utf8'))
 const near=(a,b,t=1e-9)=>assert.ok(Math.abs(a-b)<t,`${a} is not ${b} to ${t}`)
