@@ -1,44 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 41,
-  "state": "released",
-  "leaseId": "45a22d37-1a9b-46d7-81cc-ece184f8387d",
+  "generation": 42,
+  "state": "claimed",
+  "leaseId": "ad541a4f-ef4f-48a0-8767-a9998bb4fe12",
   "holder": {
     "kind": "chatgpt",
-    "label": "giga-ias-direct-station-20261225"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-25T12:19:00.622Z",
-  "heartbeatAt": "2026-12-25T13:05:27.384Z",
-  "expiresAt": "2026-12-25T13:05:27.384Z",
-  "branch": "work/giga-ias-direct-station-20261225",
+  "claimedAt": "2026-12-26T04:03:58.000Z",
+  "heartbeatAt": "2026-12-26T04:03:58.000Z",
+  "expiresAt": "2026-12-26T08:03:58.000Z",
+  "branch": "work/ias-room-lighting-g42-20261226",
+  "note": "Sole coordinated IAS source qualification with CCR/HAD/RWT review. Ten implementation additions and actual producer replay. Physical and whole-route adoption held.",
   "predecessor": {
-    "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
-    "generation": 40,
-    "branch": "work/giga-ias-low-station-20261225",
-    "pr": 1877,
+    "leaseId": "45a22d37-1a9b-46d7-81cc-ece184f8387d",
+    "generation": 41,
+    "branch": "work/giga-ias-direct-station-20261225",
     "checkpoint": {
-      "evidence": "Draft #1877 exact d622088eae1cdcbed010188f3c53ae43a256e5de tree a5c1971f0a1eb71d25fafa52564ed75003d0d440, predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and three SVG renders, 23/23 exact focused tests and strict TS exit 0; final review #1877 comment 8065573078. Exact CI runs 51782309087/51782309083/51782309115 pending. Main 0d9940a8 only CI shadow; no overlapping paths. Wick merge hold #1874 comment 8065534431.",
-      "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
-      "blocker": "Original X800 presenter overlaps escape 47.05 mm. Shifted X1150 + hypothetical 40 mm landing only local 26.96 mm reserve; global fixed 17.5 mm and 3532.24 mm2 trim overlap. Fitted port/liner, protection, independent isolation and supported renewal unproved. No physical acceptance."
+      "evidence": "Final verified remote head 6166426ad59aa8402d2e08cc43684a11a98a81e3 tree 890af38ffb8efb9cdee6b73fae5411e12c2c837b (doc-only ff of 963cdb5f) predecessor #1877 d622088e. Native result 5a456151ac875082772b5fe54e9f03334893649406312e3ad4b6bbeff1a2b36a; 12/12 new native tests, focused strict TS, consumer inventory, independent --check/all 12 hashes+3 SVGs passed. Private all eight stale reject/refreshed admit with 10 new leaves and unchanged authored design/stages/defaults/disciplines, binding digest 4ac0afe761234357522017852630f6847606d34047f43b8263ede2cf38dcbad4. Private actual whole-cut and lining producer exits 0, only savedDocumentDigest changes, 4 SVGs byte-identical; whole-cut remains 11/81 failures. Final #1877 coordination 8067006395.",
+      "next": "RWT g17/Wick sole coordinated writer compose reviewed binding and all remaining native stage and artifact replays on actual joined tree, unmodified protected CI. Obtain actual fitted terminal/port/protection/tool/cradle evidence, independent isolation and HAD/STR joint route proof; measure smaller working envelope before stair alteration. No competing merge.",
+      "blocker": "Shared canonical binding/dependent replays and hosted health remain held. X1150 +50/+239 square -88.396597, +180/+239 +25.385925 global25 exact, unadopted. Ø14 mouth fails, actual fitted tools/supports/isolation/route and physical acceptance not proved."
     }
   },
   "recoverySource": {
-    "leaseId": "26680dd0-0d07-455d-af2d-70031e568f0a",
-    "generation": 40,
-    "branch": "work/giga-ias-low-station-20261225",
-    "pr": 1877,
+    "leaseId": "45a22d37-1a9b-46d7-81cc-ece184f8387d",
+    "generation": 41,
+    "branch": "work/giga-ias-direct-station-20261225",
     "checkpoint": {
-      "evidence": "Draft #1877 exact d622088eae1cdcbed010188f3c53ae43a256e5de tree a5c1971f0a1eb71d25fafa52564ed75003d0d440, predecessor #1874 5d4c286a. Receipt 8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69; independent native --check and three SVG renders, 23/23 exact focused tests and strict TS exit 0; final review #1877 comment 8065573078. Exact CI runs 51782309087/51782309083/51782309115 pending. Main 0d9940a8 only CI shadow; no overlapping paths. Wick merge hold #1874 comment 8065534431.",
-      "next": "Keep #1877 draft; coordinate Wick and exact protected CI. Resolve actual hall trim, global escape, fitted tool/support, isolation continuity and conventional carrier before adoption; preserve lamp-first and former negative feeds. Photometry remains declared-source only.",
-      "blocker": "Original X800 presenter overlaps escape 47.05 mm. Shifted X1150 + hypothetical 40 mm landing only local 26.96 mm reserve; global fixed 17.5 mm and 3532.24 mm2 trim overlap. Fitted port/liner, protection, independent isolation and supported renewal unproved. No physical acceptance."
+      "evidence": "Final verified remote head 6166426ad59aa8402d2e08cc43684a11a98a81e3 tree 890af38ffb8efb9cdee6b73fae5411e12c2c837b (doc-only ff of 963cdb5f) predecessor #1877 d622088e. Native result 5a456151ac875082772b5fe54e9f03334893649406312e3ad4b6bbeff1a2b36a; 12/12 new native tests, focused strict TS, consumer inventory, independent --check/all 12 hashes+3 SVGs passed. Private all eight stale reject/refreshed admit with 10 new leaves and unchanged authored design/stages/defaults/disciplines, binding digest 4ac0afe761234357522017852630f6847606d34047f43b8263ede2cf38dcbad4. Private actual whole-cut and lining producer exits 0, only savedDocumentDigest changes, 4 SVGs byte-identical; whole-cut remains 11/81 failures. Final #1877 coordination 8067006395.",
+      "next": "RWT g17/Wick sole coordinated writer compose reviewed binding and all remaining native stage and artifact replays on actual joined tree, unmodified protected CI. Obtain actual fitted terminal/port/protection/tool/cradle evidence, independent isolation and HAD/STR joint route proof; measure smaller working envelope before stair alteration. No competing merge.",
+      "blocker": "Shared canonical binding/dependent replays and hosted health remain held. X1150 +50/+239 square -88.396597, +180/+239 +25.385925 global25 exact, unadopted. Ø14 mouth fails, actual fitted tools/supports/isolation/route and physical acceptance not proved."
     }
-  },
-  "checkpoint": {
-    "evidence": "Final verified remote head 6166426ad59aa8402d2e08cc43684a11a98a81e3 tree 890af38ffb8efb9cdee6b73fae5411e12c2c837b (doc-only ff of 963cdb5f) predecessor #1877 d622088e. Native result 5a456151ac875082772b5fe54e9f03334893649406312e3ad4b6bbeff1a2b36a; 12/12 new native tests, focused strict TS, consumer inventory, independent --check/all 12 hashes+3 SVGs passed. Private all eight stale reject/refreshed admit with 10 new leaves and unchanged authored design/stages/defaults/disciplines, binding digest 4ac0afe761234357522017852630f6847606d34047f43b8263ede2cf38dcbad4. Private actual whole-cut and lining producer exits 0, only savedDocumentDigest changes, 4 SVGs byte-identical; whole-cut remains 11/81 failures. Final #1877 coordination 8067006395.",
-    "next": "RWT g17/Wick sole coordinated writer compose reviewed binding and all remaining native stage and artifact replays on actual joined tree, unmodified protected CI. Obtain actual fitted terminal/port/protection/tool/cradle evidence, independent isolation and HAD/STR joint route proof; measure smaller working envelope before stair alteration. No competing merge.",
-    "blocker": "Shared canonical binding/dependent replays and hosted health remain held. X1150 +50/+239 square -88.396597, +180/+239 +25.385925 global25 exact, unadopted. Ø14 mouth fails, actual fitted tools/supports/isolation/route and physical acceptance not proved."
-  },
-  "releasedAt": "2026-12-25T13:05:27.384Z",
-  "releaseReason": "handoff"
+  }
 }
