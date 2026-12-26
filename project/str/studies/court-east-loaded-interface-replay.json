@@ -5,8 +5,8 @@
     "nativeIdentity": "8af022de665fad125844ec251bb6d8dedec8415bc422c44a4269c8b96cc16adb",
     "matBlob": "af18f652f8bf299e297888d8cd5cf50db2f81a0d",
     "edgeBlob": "731c85d24e775259f1cf84d264d4ceaf75d89774",
-    "haunchBlob": "08d7b0aa199646bff5423af08355bb5408ea5d9b",
-    "renewalBlob": "7d08eb36d2714894bbb19a47d2cb2c5e508875bf",
+    "haunchBlob": "9ef6d2a361ab658c79217eabbaaa1a6f178a20ad",
+    "renewalBlob": "bbec20f3274872bcc1d2ab90d5c604916af51e7f",
     "matUpstream": {
       "HADselected": {
         "path": "project/had/studies/open-north-loggia.json",
@@ -2461,8 +2461,8 @@
     "actualRWTReentryAccepted": false,
     "physicalAcceptance": false,
     "constructionReadiness": false,
-    "haunchBlob": "08d7b0aa199646bff5423af08355bb5408ea5d9b",
-    "railRenewalBlob": "7d08eb36d2714894bbb19a47d2cb2c5e508875bf",
+    "haunchBlob": "9ef6d2a361ab658c79217eabbaaa1a6f178a20ad",
+    "railRenewalBlob": "bbec20f3274872bcc1d2ab90d5c604916af51e7f",
     "scope": "Held exact blob identities only; no live native reentry or transport recomputation in this interface lane."
   },
   "receipts": [
@@ -2483,8 +2483,8 @@
     },
     {
       "stage": "unchanged-haunch-and-renewal-holds",
-      "inputDigest": "ea72fb5d3f9726057c36ee0b7470faba9bc367d229c15b5b1b71d3b1b983e5a6",
-      "resultDigest": "d5a23cb8347162a2a72697f8341abcd8f05d623694a606308f60879acc61bf44"
+      "inputDigest": "8e8a81ecab988f3cdd0bb644b812dc0888d6f7049af96f0cd0420f6a5ccfda15",
+      "resultDigest": "9bddff402622362c78963aa97340e639ade7fbac6cb4cefcf5a31e811f7f448d"
     },
     {
       "stage": "inherited-independent-evidence",
