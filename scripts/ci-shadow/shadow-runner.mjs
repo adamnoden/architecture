@@ -60,8 +60,13 @@ function runtime(){
     need(!process.env[name],'Unexpected execution override '+name)
   }
   need(process.env.OPENBLAS_NUM_THREADS==='1'&&process.env.OMP_NUM_THREADS==='1','Numerical thread contract differs')
+  need(process.env.PYTHONDONTWRITEBYTECODE==='1','Python bytecode suppression required')
   const finite=process.env.STR_FINITE_SOLID_PYTHON
   need(typeof finite==='string'&&isAbsolute(finite)&&existsSync(finite),'Missing existing finite runtime prelude')
+  for(const cmd of ['python','python3',finite]){
+    need(execFileSync(cmd,['-c','import sys; print(int(sys.dont_write_bytecode))'],{encoding:'utf8'}).trim()==='1',
+      'Python bytecode suppression ineffective for '+cmd)
+  }
   return {node:process.version,npm:version('npm'),python:version('python'),finitePython:version(finite),nodeExecutable:process.execPath,
     openblasThreads:'1',ompThreads:'1'}
 }
