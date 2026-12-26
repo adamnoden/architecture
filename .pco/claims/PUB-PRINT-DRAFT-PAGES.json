@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "PUB-PRINT-DRAFT-PAGES",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "0aab801d-c007-4d18-8c76-269bd12902a3",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "51befa1f-74c4-4dde-bbfd-b1ae6f9cf242",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-26T12:13:39.000Z",
-  "heartbeatAt": "2026-12-26T14:05:47.000Z",
-  "expiresAt": "2026-12-26T14:05:47.000Z",
-  "branch": "work/pub-print-draft-pages-g2-20261226",
-  "note": "Owner-directed verified Print Edition draft only. Combined reviewed source, preserve #1891 as provenance. No printing.",
+  "claimedAt": "2026-12-26T18:02:17.000Z",
+  "heartbeatAt": "2026-12-26T18:02:17.000Z",
+  "expiresAt": "2026-12-26T22:02:17.000Z",
+  "branch": "work/pub-print-draft-pages-g3-20261226",
+  "note": "Directed revision of verified Print draft only from a5e4d52b. No press or physical admission.",
   "predecessor": {
-    "leaseId": "3765a531-9b91-4acf-9f14-b56828df4d57",
-    "generation": 1,
-    "branch": "work/pub-print-draft-pages-registry-g1-20261226",
-    "pr": 1890,
+    "leaseId": "0aab801d-c007-4d18-8c76-269bd12902a3",
+    "generation": 2,
+    "branch": "work/pub-print-draft-pages-g2-20261226",
+    "pr": 1892,
     "checkpoint": {
-      "evidence": "PR #1890 at 384acf798. Wick exact review passed, 190 controls and typecheck passed.",
-      "next": "Wait for all protected checks then fresh canonical preflight, expected-head merge and handoff release."
+      "evidence": "PR #1892 at 23e56d267. 37 B5 pages, 13 plates, complete dry assembly and 17 controls passed.",
+      "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
     }
   },
   "recoverySource": {
-    "leaseId": "3765a531-9b91-4acf-9f14-b56828df4d57",
-    "generation": 1,
-    "branch": "work/pub-print-draft-pages-registry-g1-20261226",
-    "pr": 1890,
+    "leaseId": "0aab801d-c007-4d18-8c76-269bd12902a3",
+    "generation": 2,
+    "branch": "work/pub-print-draft-pages-g2-20261226",
+    "pr": 1892,
     "checkpoint": {
-      "evidence": "PR #1890 at 384acf798. Wick exact review passed, 190 controls and typecheck passed.",
-      "next": "Wait for all protected checks then fresh canonical preflight, expected-head merge and handoff release."
+      "evidence": "PR #1892 at 23e56d267. 37 B5 pages, 13 plates, complete dry assembly and 17 controls passed.",
+      "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
     }
-  },
-  "pr": 1892,
-  "checkpoint": {
-    "evidence": "PR #1892 at 23e56d267. 37 B5 pages, 13 plates, complete dry assembly and 17 controls passed.",
-    "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
-  },
-  "releasedAt": "2026-12-26T14:05:47.000Z",
-  "releaseReason": "handoff"
+  }
 }
