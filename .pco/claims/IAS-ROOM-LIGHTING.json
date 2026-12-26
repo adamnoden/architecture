@@ -1,45 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 43,
-  "state": "released",
-  "leaseId": "7ebf7efe-dbff-4cd4-911a-e635165e7867",
+  "generation": 44,
+  "state": "claimed",
+  "leaseId": "3746d4e5-cc5f-4123-a07c-8c2c9733cebe",
   "holder": {
     "kind": "chatgpt",
-    "label": "giga-ias-dry-niche-20261226"
+    "label": "giga-ias-independent-feeder-20261226"
   },
-  "claimedAt": "2026-12-26T16:04:12.698Z",
-  "heartbeatAt": "2026-12-26T16:43:07.854Z",
-  "expiresAt": "2026-12-26T16:43:07.854Z",
-  "branch": "work/giga-ias-dry-niche-20261226",
-  "note": "Owner-directed dry service niche alternative; preserve stair, prior binding and protected gate",
+  "claimedAt": "2026-12-26T16:58:24.491Z",
+  "heartbeatAt": "2026-12-26T16:58:24.491Z",
+  "expiresAt": "2026-12-26T17:43:24.491Z",
+  "checkpoint": {
+    "evidence": "Exact G43 remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec. Main 77a457e5 unchanged; G43 released. Owner directs independent visible feeder comparison.",
+    "next": "Read actual occupied, maintained escape and station sources; compare supported dry crossing, end-only withdrawal and alternatives. Retain G43 conditional."
+  },
+  "branch": "work/giga-ias-independent-feeder-20261226",
   "predecessor": {
-    "leaseId": "ad541a4f-ef4f-48a0-8767-a9998bb4fe12",
-    "generation": 42,
-    "branch": "work/ias-room-lighting-g42-20261226",
-    "pr": 1885,
+    "leaseId": "7ebf7efe-dbff-4cd4-911a-e635165e7867",
+    "generation": 43,
+    "branch": "work/giga-ias-dry-niche-20261226",
     "checkpoint": {
-      "evidence": "PR #1885 head dc9f88d155cfcdbe0972ecfeecc72d1656fdf551 merged as 07fbbbb8876da363a599d38cd7f7a3e7c52d6183 at 06:06:36 UTC. Verified identical tree 924cb983d02b872ceb4d775b5085470b3a57fca1. 29 checks passed including 51895848692. Wick PASS 8084539682, RWT full bundle comparison 8084842180.",
-      "next": "Fresh ordinary owner to qualify actual fitted tool, retention, cradle, support, independent isolation and global escape with HAD and STR before physical adoption.",
-      "blocker": "X1150 +50/+239 fails -88.396597 mm. +180/+239 unadopted. Diameter 14 mouth insufficient. No physical closure."
+      "evidence": "Remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec, parent main 77a457e5; fetched exact tree diff empty. Receipt abe65cb438bec4fbaed0dccb9fe77ed6864fcfa4d70e685cdc4c4fb65ac7fe7e, 27 hashes verified, 15/15 native-backed tests, byte-equal redraw/replay, typecheck, repo integrity, inventory 0 findings/1 test. Wick/CCR/HAD/STR review requested #1614 comment 8098069133.",
+      "next": "Review held +125 Study–Cloak niche; test visible independently supported crossing with remote dry end access and no midpoint worker, actual 3D route/isolation/support/classification; coordinate CCR/HAD/STR before any authoritative source, PR or protected run.",
+      "blocker": "Independent dry low worker crossover 185 mm short; actual upstream circuit/route, terminal and fitted door/closure/tools/positive supports unqualified. Preserve stair, stored negatives, 17.5 mm escape, and no physical acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "ad541a4f-ef4f-48a0-8767-a9998bb4fe12",
-    "generation": 42,
-    "branch": "work/ias-room-lighting-g42-20261226",
-    "pr": 1885,
+    "leaseId": "7ebf7efe-dbff-4cd4-911a-e635165e7867",
+    "generation": 43,
+    "branch": "work/giga-ias-dry-niche-20261226",
     "checkpoint": {
-      "evidence": "PR #1885 head dc9f88d155cfcdbe0972ecfeecc72d1656fdf551 merged as 07fbbbb8876da363a599d38cd7f7a3e7c52d6183 at 06:06:36 UTC. Verified identical tree 924cb983d02b872ceb4d775b5085470b3a57fca1. 29 checks passed including 51895848692. Wick PASS 8084539682, RWT full bundle comparison 8084842180.",
-      "next": "Fresh ordinary owner to qualify actual fitted tool, retention, cradle, support, independent isolation and global escape with HAD and STR before physical adoption.",
-      "blocker": "X1150 +50/+239 fails -88.396597 mm. +180/+239 unadopted. Diameter 14 mouth insufficient. No physical closure."
+      "evidence": "Remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec, parent main 77a457e5; fetched exact tree diff empty. Receipt abe65cb438bec4fbaed0dccb9fe77ed6864fcfa4d70e685cdc4c4fb65ac7fe7e, 27 hashes verified, 15/15 native-backed tests, byte-equal redraw/replay, typecheck, repo integrity, inventory 0 findings/1 test. Wick/CCR/HAD/STR review requested #1614 comment 8098069133.",
+      "next": "Review held +125 Study–Cloak niche; test visible independently supported crossing with remote dry end access and no midpoint worker, actual 3D route/isolation/support/classification; coordinate CCR/HAD/STR before any authoritative source, PR or protected run.",
+      "blocker": "Independent dry low worker crossover 185 mm short; actual upstream circuit/route, terminal and fitted door/closure/tools/positive supports unqualified. Preserve stair, stored negatives, 17.5 mm escape, and no physical acceptance."
     }
-  },
-  "checkpoint": {
-    "evidence": "Remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec, parent main 77a457e5; fetched exact tree diff empty. Receipt abe65cb438bec4fbaed0dccb9fe77ed6864fcfa4d70e685cdc4c4fb65ac7fe7e, 27 hashes verified, 15/15 native-backed tests, byte-equal redraw/replay, typecheck, repo integrity, inventory 0 findings/1 test. Wick/CCR/HAD/STR review requested #1614 comment 8098069133.",
-    "next": "Review held +125 Study–Cloak niche; test visible independently supported crossing with remote dry end access and no midpoint worker, actual 3D route/isolation/support/classification; coordinate CCR/HAD/STR before any authoritative source, PR or protected run.",
-    "blocker": "Independent dry low worker crossover 185 mm short; actual upstream circuit/route, terminal and fitted door/closure/tools/positive supports unqualified. Preserve stair, stored negatives, 17.5 mm escape, and no physical acceptance."
-  },
-  "releasedAt": "2026-12-26T16:43:07.854Z",
-  "releaseReason": "handoff"
+  }
 }
