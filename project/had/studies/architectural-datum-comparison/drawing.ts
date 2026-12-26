@@ -21,7 +21,7 @@ function sheet(c:C,id:string,title:string,scale:number|'NTS'=100) {
  const rect=(id:string,p:P,x:number,y:number,w:number,h:number,fill:'none'|'faint'|'context'='none',dash?:DrawingDashRole,role:DrawingLineRole='primary')=>push({kind:'path',id,rings:[[p(x,y),p(x+w,y),p(x+w,y+h),p(x,y+h)]],stroke:role,dash,fill})
  text('brand',18,15,'OVID’S HOUSE  /  ARCHITECTURAL DEVELOPMENT','marker')
  text('heading',18,25,title,'marker')
- text('status',402,15,'UNSELECTED DATUM COMPARISON','note','end')
+ text('status',402,15,'RC +3675  /  GEOMETRIC STUDY · HOLD','note','end')
  line('header',{x:18,y:30},{x:402,y:30})
  line('footer',{x:18,y:274},{x:402,y:274})
  text('footer-status',18,282,'Design-level drawing · no construction or publication acceptance','note')
@@ -71,7 +71,26 @@ export function plans(c:C){
  const labels0:[number,number,string][]=[[1750,1670,'Study'],[4080,1900,'Cloak'],[8200,1250,'Guest WC'],[10500,1400,'Utility'],[10450,3300,'Service'],[10450,3000,'reserve'],[10450,4900,'Service'],[10450,4600,'reserve'],[2400,10500,'Living'],[9750,10400,'Kitchen / dining'],[6000,9800,'Open loggia'],[6000,1250,'Entrance hall'],[6000,6000,'Courtyard'],[6000,5500,'3500 × 3500']]
  labels0.forEach(([x,y,t],i)=>label(sh,p0,'g-room'+i,x,y,t,t==='3500 × 3500'?'note':'label'))
  for(const [i,b] of [c.data.portal.courtFaces,c.data.portal.gardenFaces].entries()) sh.rect('loggia-portal-reservation-'+i,p0,6000-c.data.portal.rawSpan/2,b[0],c.data.portal.rawSpan,b[1]-b[0],'none','overhead')
- sh.rect('occupied-stair',p0,...c.data.stair,'none','overhead');label(sh,p0,'g-stair',1650,6400,'Stair reserve','note')
+ const d=c.data.development,st=d.stair
+ // Actual traced finished aperture/tread positions, no new railing or bearing.
+ sh.rect('occupied-stair',p0,...st.finishedAperture as [number,number,number,number],'none','overhead')
+ for(const [i,b] of [st.lowerFlightX,st.upperFlightX].entries()){
+  for(let n=0;n<=st.treadGeometry.goingsEachFlight;n++){
+   const y=st.treadGeometry.lowerFirstNose[0]+n*st.treadGeometry.going
+   sh.line('stair-tread-'+i+'-'+n,p0(b[0],y),p0(b[1],y),'secondary',i===1?'overhead':undefined)
+  }
+  const x=(b[0]+b[1])/2,start=i===0?5100:6600,end=i===0?6600:5100
+  sh.line('stair-flow-'+i,p0(x,start),p0(x,end),'primary')
+  sh.line('stair-arrow-a-'+i,p0(x,end),p0(x-150,end+(i===0?-250:250)),'primary')
+  sh.line('stair-arrow-b-'+i,p0(x,end),p0(x+150,end+(i===0?-250:250)),'primary')
+ }
+ label(sh,p0,'g-stair-landing',1620,7950,'Landing','note')
+ for(const door of d.doors.filter((d:any)=>d.hinge&&d.leaf)){
+  const [hx,hy]=door.hinge,w=door.leaf[0],study=door.id==='STUDY'
+  const points=Array.from({length:13},(_,i)=>{const a=i*Math.PI/24;return p0(hx+(study?1:-1)*w*Math.cos(a),hy+(study?-1:1)*w*Math.sin(a))})
+  for(let i=1;i<points.length;i++)sh.line('door-arc-'+door.id+'-'+i,points[i-1],points[i],'secondary')
+  sh.line('door-leaf-'+door.id,p0(hx,hy),points.at(-1)!,'primary')
+ }
  const n=c.compiled.plans.FIRST,margin=(n.widthMm-S/100)/2
  for(const q of n.primitives)sh.push(translateDrawingPrimitive(q,240-margin,60-margin))
  for(const r of c.snapshot.storeys.FIRST.rooms){
@@ -89,8 +108,8 @@ export function plans(c:C){
   label(sh,p,'section-a1'+i,5350,-500,'A','note');label(sh,p,'section-a2'+i,5350,12350,'A','note')
  }
  scale(sh,142,207,100);scale(sh,342,207,100)
- sh.text('note1',40,226,'HAD interior wall bands and raw openings; portals dashed.','note')
- sh.text('note2',40,233,'Former Plant: service entry/isolation reservation.','note')
+ sh.text('note1',40,226,'HAD wall bands, 3 authored door swings and source stair goings.','note')
+ sh.text('note2',40,233,'Stair and other rough door openings: fitting/support held.','note')
  sh.text('note3',240,226,'Selected corridor; all 25 occupied raw apertures.','note')
  sh.text('note4',240,233,'429.5 envelope; two front jamb/partition conflicts (07).','note')
  sh.text('note5',40,257,'Technical orientation: entrance = south, garden = north. No site bearing asserted.','note')
@@ -125,13 +144,25 @@ export function section(c:C) {
    }else sh.rect(level+w.id+'-wall',p,a,base,b-a,top-base,'faint',undefined,'cut')
   }
  }
- // Undifferentiated floor band, limited to source shell/court and the inherited void reservation.
- const v=c.data.void,voidCut=x>v.x&&x<v.x+v.width
+ // Candidate RC section reservation; never draw slab through either void.
+ const d=c.data.development,rc=d.rc,cl=d.roof,v=c.data.void,voidCut=x>v.x&&x<v.x+v.width
  const runs:[[number,number],[number,number]]=[[f,cy-f],[ny+f,S-f]]
  for(const [i,[a,b]]of runs.entries()){
-  const start=i===0&&voidCut?Math.max(a,v.y+v.depth):a
-  sh.rect('floor-reserve-'+i,p,start,L.groundCeiling,b-start,c.data.reserve,'faint','overhead','primary')
+  const ov=c.data.occupiedVoid, occupiedCut=x>ov[0]&&x<ov[0]+ov[2]
+  const start=i===0?Math.max(a,voidCut?v.y+v.depth:a,occupiedCut?ov[1]+ov[3]:a):a
+  sh.rect('floor-reserve-'+i,p,start,L.groundCeiling,b-start,c.data.reserve,'none','overhead','secondary')
+  sh.rect('rc-field-trial-'+i,p,start,rc.bottom,b-start,rc.depth,'faint','provisional')
+  sh.line('trial-ffl-'+i,p(start,L.first),p(b,L.first),'primary')
   sh.line('flat-finished-ceiling-'+i,p(a,L.upperCeiling),p(b,L.upperCeiling),'primary','provisional')
+  if(i===1)sh.rect('portal-insulation-trial',p,a,rc.soffit,b-a,rc.wrap,'none','provisional')
+ }
+ for(const [id,box] of cl.protected as [string,number[]][]){
+  if(x>box[0]&&x<box[0]+box[2])sh.rect('protected-closure-'+id,p,box[1],L.upperCeiling,box[3],cl.stack,'none','provisional','primary')
+ }
+ // Bounded unresolved head/roof connection in place. No invented support member.
+ for(const [i,[aa,bb]]of [[0,f],[cy-f,cy],[ny,ny+f],[S-f,S]].entries()){
+  const ya=ringRoofHeight(c.data.roof,x,aa)-c.data.roof.buildDepth,yb=ringRoofHeight(c.data.roof,x,bb)-c.data.roof.buildDepth
+  sh.push({kind:'path',id:'unresolved-roof-head-'+i,rings:[[p(aa,L.upperCeiling),p(bb,L.upperCeiling),p(bb,yb),p(aa,ya)]],stroke:'primary',dash:'provisional',fill:'none'})
  }
  for(const [i,b] of [c.data.portal.courtFaces,c.data.portal.gardenFaces].entries())sh.rect('loggia-portal-section-reservation-'+i,p,b[0],0,b[1]-b[0],c.data.portal.rawCrown,'none','overhead')
  sh.line('ground-0',p(0,0),p(cy,0),'cut');sh.line('ground-1',p(ny,0),p(S,0),'cut')
@@ -142,7 +173,7 @@ export function section(c:C) {
   sh.push({kind:'path',id:'roof-'+i,rings:[[...points.map(([y,z])=>p(y,z)),...points.slice().reverse().map(([y,z])=>p(y,z-c.data.roof.buildDepth))]],stroke:'profile',fill:'faint'})
  }
  for(const [i,z]of [0,L.groundCeiling,L.first,L.upperCeiling].entries()){
-  sh.line('datum-'+i,p(-800,z),p(S+400,z),'secondary','datum')
+  sh.line('datum-'+i,p(-800,z),p(-50,z),'secondary','datum')
   const q=p(-950,z);sh.text('datum-label-'+i,q.x,q.y-1.2,'+'+z,'note','end')
  }
  const m=c.data.roofComparisons[0]
@@ -153,14 +184,16 @@ export function section(c:C) {
  label(sh,p,'corridor',8750,4080,'Corridor','note')
  const y=226
  sh.text('roof-key',52,y,'Ring eaves +'+m.roof.eaves+'  /  ridge +'+m.ridge.toFixed(1)+'  /  552.461 vertical reserve, not selected build-up','label')
- sh.text('reserve-key',52,y+8,'475 floor reserve FAILS current native stock by 194.6 (see 06). No substitute member selected.','note')
- sh.text('void-key',52,y+15,'Dashed first ceiling: +6325 finished plane, not an assembly. No loft deck, stair or guard drawn.','note')
+ sh.text('reserve-key',52,y+8,'RC200 geometric reservation +3395..3595; portal wrap to +3115. Native RC guard refuses changed datum (06).','note')
+ sh.line('head-hold-1',p(430,6500),{x:85,y:67},'secondary');sh.text('closure-note',86,66,'Closure held','note')
+ sh.line('head-hold-2',p(11570,6500),{x:268,y:67},'secondary');sh.text('closure-note-2',267,66,'Closure held','note','end')
+ sh.text('void-key',52,y+15,'Dotted head zones: actual unresolved closure. 176 reserve only within retained entrance void at this cut.','note')
  sh.text('loggia-key',52,y+22,'Raw loggia portals; dashed 775 axial envelopes, wrap/tie/finished head held. Wall/roof closure and grade held.','note')
  sh.text('side-title',315,60,'DIMENSIONS','marker')
- for(const [i,t]of ['2750 upper clear','475 floor reserve','3100 ground clear','25 raw head margin','625 / 725 / 825 raw sills','No occupied loft'].entries())sh.text('side'+i,315,70+i*9,t,'label')
+ for(const [i,t]of ['2750 upper clear','575 floor reserve','3100 ground clear','125 raw head margin','525 / 625 / 725 raw sills','No occupied loft'].entries())sh.text('side'+i,315,70+i*9,t,'label')
  sh.text('roof-title',315,139,'ROOF PROFILE','marker')
  for(const [i,t]of ['Eaves / wall-line underside',...c.data.roofComparisons.map(r=>r.roof.eaves+' / '+((r.roof.eaves-r.roof.buildDepth).toFixed(1))+'  ('+(r.wallLineClear>=0?'+':'')+r.wallLineClear.toFixed(1)+' to ceiling)')].entries())sh.text('roof-t'+i,315,148+i*7,t,'note')
- sh.text('roof-hold',315,187,'+6800 eave: ring deficit 267.5.','note')
+ sh.text('roof-hold',315,187,'Purlin reserve 57.45; head held.','note')
  scale(sh,315,206,50)
  return sh
 }
@@ -174,7 +207,7 @@ function archOutline(sh:Sheet,p:P,a:Aperture){
  }
 }
 export function exterior(c:C){
- const sh=sheet(c,'03','Exterior elevations  ·  fixed raw openings',100)
+ const sh=sheet(c,'03','Entrance and garden elevations  ·  fixed raw openings',100)
  const views=[['outer-south','ENTRANCE',40],['outer-north','GARDEN',240]] as const
  for(const [host,title,x]of views){
   const p:P=(u,z)=>({x:x+u/100,y:148-z/100})
@@ -186,22 +219,25 @@ export function exterior(c:C){
   for(const a of c.data.apertures.filter(a=>a.host===host&&a.level==='GROUND'))archOutline(sh,p,host==='outer-north'?{...a,u:S-a.u}:a)
   const upper=c.data.apertures.filter(a=>a.host===host&&a.level==='FIRST')
   for(const a of upper)archOutline(sh,p,host==='outer-north'?{...a,u:S-a.u}:a)
-  // Only discrepant nominal outlines, not fitted framing: compare exact rhythms.
-  for(const a of c.data.nominalUpper.filter(a=>a.host===host&&c.data.occupiedUpperDifferences.some(d=>d.id===a.id))){
-    const u=host==='outer-north'?S-a.u:a.u
-    sh.rect('nominal-'+a.id,p,u-a.width/2,a.sill,a.width,a.head-a.sill,'none','overhead','secondary')
-  }
   for(const [i,z]of [c.data.levels.first,c.data.levels.upperCeiling,6300].entries()){
-   sh.line(host+'-datum'+i,p(-300,z),p(S+300,z),'secondary','datum')
+   sh.line(host+'-datum'+i,p(-700,z),p(-80,z),'secondary','datum')
+   const q=p(-810,z);sh.text(host+'-datum-label'+i,q.x,q.y+(i===2?2.5:-1),'+'+z,'note','end')
+  }
+  const nominalP:P=(u,z)=>({x:x+u/100,y:219-(z-4200)/100})
+  sh.text('nominal-title-'+host,x+60,189,'NOMINAL RAW BOUNDING BOXES / NOT SELECTED','note','middle')
+  sh.rect('nominal-field-'+host,nominalP,0,4000,S,2500,'none',undefined,'secondary')
+  for(const a of c.data.nominalUpper.filter(a=>a.host===host)){
+   const u=host==='outer-north'?S-a.u:a.u
+   sh.rect('nominal-'+a.id,nominalP,u-a.width/2,a.sill,a.width,a.head-a.sill,'none',undefined,'primary')
   }
   label(sh,p,host+'-datum1',6000,-730,'12 000','note')
-  sh.text(host+'-dim',x,166,'FIRST +3575  /  raw heads +6300  /  flat ceiling +6325','note')
-  scale(sh,x+90,179,100)
+  sh.text(host+'-dim',x,166,'FIRST +3675  /  heads +6300  /  ceiling +6425','note')
+  scale(sh,x+90,173,100)
  }
- sh.text('note1',40,205,'Ground: occupied raw segmental aperture outlines; garden loggia open, not glazed.','label')
- sh.text('note2',40,215,'Upper: occupied segmental register solid; discrepant nominal rhythm dashed. All raw heads +6300.','label')
- sh.text('note3',40,225,'Retained roof comparison: no dormers, no loft openings, no occupied deck. Pavilion vertical envelope not authored.','label')
- sh.text('note4',40,244,'Garden inner raw jambs: 470 each to portal, versus 120 nominal. No fitted joinery or bearing selected.','note')
+ sh.text('note1',40,240,'Upper profiles: bound occupied register above; nominal bounding extents below (not alternate arch profiles).','label')
+ sh.text('note2',40,248,'Ground loggia open; all raw heads +6300; no joinery or bearing selected.','note')
+ sh.text('note3',40,255,'Retained roof, no loft occupation. Six under-sill renewals and side jambs held (07–08).','note')
+ 
  return sh
 }
 export function setting(c:C){
@@ -219,17 +255,17 @@ export function setting(c:C){
  const centres=c.data.pavilion.walkway.centres
  centres.slice(0,-1).forEach((a,i)=>sh.line('ped-axis-'+i,p(...a),p(...centres[i+1]),'secondary','datum'))
  label(sh,p,'pavilion-label',px+pw/2,py+ph+1000,'Detached pavilion','marker')
- label(sh,p,'pavilion-size',px+pw/2,py+ph/2,'3450 × 2100','note')
+ label(sh,p,'pavilion-size',px+pw/2,py+ph/2,pw+' × '+ph,'note')
  label(sh,p,'work-label',px+pw/2,py-850,'Working reserve','note')
  label(sh,p,'walk-label',12300,-4500,'Pedestrian-only covered route reserve','note')
  label(sh,p,'front-label',4200,-800,'Entrance','note')
- const qa=p(S,2600),qb=p(px,2600);sh.line('gap',qa,qb);sh.text('gap-label',(qa.x+qb.x)/2,qa.y-2,'2500','note','middle')
+ const qa=p(S,2600),qb=p(px,2600);sh.line('gap',qa,qb);sh.text('gap-label',(qa.x+qb.x)/2,qa.y-2,String(px-S),'note','middle')
  sh.text('title-note',245,50,'SOURCE RESERVATIONS','marker')
- for(const [i,t]of ['Detached body 3450 × 2100','Separation to house 2500','1200 clear walkway','1450 nominal + settings = 1500 outer','22 825 centreline length','19 525 × 18 250 overall reservation','No threshold-to-threshold proof','Independent structure, no enclosure','Independent wet/dry service routes','No walkway utility carrier','No site boundary or site grade','No pavilion or canopy height selected'].entries())sh.text('note'+i,245,63+i*9,t,'label')
+ for(const [i,t]of ['Detached body '+pw+' × '+ph,'Separation to house '+(px-S),'1200 clear walkway','1450 nominal + settings = 1500 outer','22 825 centreline length','19 525 × 18 250 overall reservation','Front gap 750 outer / 900 clear','Pavilion edge gap 75 outer / 225 clear','Final approach uncovered / grade held','Independent structure, no enclosure','Independent wet/dry service routes','No walkway utility carrier','No site boundary or site grade','No pavilion or canopy height selected'].entries())sh.text('note'+i,245,63+i*9,t,'label')
  scale(sh,75,190,150,3000)
- sh.text('hold1',75,211,'Only the source-defined footprint and access reservation are shown.','label')
- sh.text('hold2',75,222,'Pavilion architecture remains detached; no fictional roof, post, connection or service route.','label')
- sh.text('hold3',75,233,'Existing in-house wet entry, isolation, fitted maintenance and the new southern route remain separate held design work.','note')
+ const w=c.data.development.walkway; sh.line('front-gap',p(6000,0),p(6000,-w.frontShellGap),'primary');sh.text('front-gap-label',p(6000,0).x+10,p(6000,0).y+5,'750 gap','note');sh.line('end-gap',p(px+pw,550),p(px+pw+w.endOuterGap,550),'primary');sh.line('end-gap-leader',p(px+pw+w.endOuterGap/2,550),{x:214,y:112},'secondary');sh.text('end-gap-label',215,111,'75 outer','note');sh.text('hold1',75,219,'No covered threshold link: approach and actual grade remain held.','label')
+ sh.text('hold2',75,230,'Pavilion architecture remains detached; no fictional roof, post, connection or service route.','label')
+ sh.text('hold3',75,241,'Existing in-house wet entry, isolation, fitted maintenance and the new southern route remain separate held design work.','note')
  return sh
 }
 
@@ -254,14 +290,19 @@ export function review(c:C){
  sh.text('detail-title',260,40,'RAW HEAD / CEILING  /  1:10','marker')
  sh.rect('window-head',d,0,6300,c.data.upperEnvelope,215,'none','provisional')
  sh.line('raw-head-detail',d(-80,6300),d(600,6300),'profile')
+ const cl=c.data.development.roof
+ sh.rect('protected-stack-trial',d,c.data.upperEnvelope,L.upperCeiling,170,cl.stack,'none','provisional')
+ sh.line('wall-line-underside-detail',d(0,cl.wallUnderside),d(600,cl.wallUnderside),'secondary','overhead')
+ sh.text('stack-top-label',340,76,'+6601 stack trial','note')
+ sh.line('stack-top-leader',d(600,cl.stackTop),{x:338,y:75},'secondary')
  sh.line('finished-plane-detail',d(0,L.upperCeiling),d(600,L.upperCeiling),'primary','datum')
  const z0=d(620,6300),z1=d(620,L.upperCeiling)
  sh.line('head-dimension',z0,z1,'primary');sh.line('head-tick-l',d(590,6300),d(650,6300));sh.line('head-tick-h',d(590,L.upperCeiling),d(650,L.upperCeiling))
- sh.text('dimension25',347,105,'25','marker')
+ sh.text('dimension25',347,105,String(c.data.margin),'marker')
  sh.text('headlabel',260,119,'+6300 raw opening head','note')
- sh.text('ceillabel',260,127,'+6325 finished ceiling','note')
+ sh.text('ceillabel',260,127,'+6425 finished ceiling','note')
  sh.text('headhold',260,137,'Dashed 215 raw arch ring reservation; not a bearing proof.','note')
- sh.text('headhold2',260,145,'No actual ceiling build-up, lining or arch head selected.','note')
+ sh.text('headhold2',260,145,'176 stack trial at wall: 53.46 conflict; local extent held.','note')
  sh.text('roofhold',260,153,'At +6800, historical 300 reserve also clips ring by 15.','note')
  sh.text('differences',18,190,'HISTORICAL EIGHT  /  NOMINAL VS RAW HAD FIXTURE  (centre, raw width, global sill, global head)','marker')
  sh.text('diff-name',18,200,'Window ID','note');sh.text('diff-nom',144,200,'Uniform nominal comparator','note');sh.text('diff-occ',270,200,'Raw HAD — superseded (see 07)','note')
@@ -272,54 +313,47 @@ export function review(c:C){
  return sh
 }
 export function conflicts(c:C){
- const sh=sheet(c,'06','Coordination hold  ·  actual steel, services and stair', 'NTS')
- const n=c.data.coordination,base=n.cases[0].section!,L=c.data.levels
- const p:P=(x,z)=>({x:40+x/10,y:137-(z-2700)/10})
- sh.text('title-a',38,39,'A / ORDINARY FLOOR AND PORTAL  1:10','marker')
- sh.rect('ordinary-required',p,0,L.first-base.requiredOrdinaryFloorZoneMm,350,base.requiredOrdinaryFloorZoneMm,'faint')
- sh.rect('ordinary-available',p,0,L.groundCeiling,350,c.data.reserve,'none','overhead','profile')
- sh.rect('portal-envelope',p,560,base.portalInsulatedSoffitMm,350,base.portalSteelTopMm-base.portalInsulatedSoffitMm,'faint','overhead')
- sh.line('ring-crown',p(500,n.rcSensitivity.rawCrown),p(980,n.rcSensitivity.rawCrown),'profile')
- for(const [i,z]of [L.first,L.groundCeiling,base.portalInsulatedSoffitMm,n.rcSensitivity.rawCrown].entries()){
-   const q=p(0,z);sh.line('a-datum'+i,p(-100,z),p(1050,z),'secondary','datum')
-   sh.text('a-z'+i,30,q.y-1,'+'+z,'note','end')
+ const sh=sheet(c,'06','RC floor, north portal and stair  ·  dimensional holds','NTS')
+ const d=c.data.development,r=d.rc,t=d.stair
+ const p:P=(x,z)=>({x:40+x/10,y:140-(z-2700)/10})
+ sh.text('title-a',38,39,'A / RC200 GEOMETRIC SECTION  1:10','marker')
+ sh.rect('rc-slab',p,0,r.bottom,450,r.depth,'faint','provisional')
+ sh.rect('finish-reserve',p,0,r.top,450,r.finish,'none','provisional')
+ sh.rect('wrap',p,0,r.soffit,450,r.wrap,'none','overhead')
+ sh.line('ring-crown',p(-50,r.ringCrown),p(600,r.ringCrown),'profile')
+ for(const [i,z]of [3675,r.top,r.bottom,r.soffit,r.ringCrown].entries()){
+  const q=p(0,z);sh.line('a-level'+i,p(470,z),p(650,z),'secondary','datum')
+  sh.text('a-note'+i,108,q.y+1,'+'+z,'note')
  }
- sh.text('ordinary-title',40,147,'475 available / 669.6 required','note')
- sh.text('ordinary-fail',40,155,'194.6 deficit','marker')
- sh.text('portal-title',103,147,'Portal soffit / arch ring','note')
- sh.text('portal-fail',103,155,'100 overlap','marker')
- sh.text('a-min',38,166,'+3770 FIRST: 670 reserve, only 0.4 spare; +95 ring gap.','note')
- sh.text('a-rc',38,174,'RC200 + 80 above, 280 wrap: +3650 arithmetic lower bound.','note')
- sh.text('a-rc2',38,182,'At +3575 RC soffit +3015: 50 overlap, 75 short of 25 gap.','note')
- const m=n.mat
- const b:P=(x,z)=>({x:231+x/10,y:137-(z-2500)/10})
- sh.text('title-b',220,39,'B / MAT AT ENTRANCE BEAM  1:10','marker')
- const beam=m.beams.find(x=>x.id==='entrance-west')!
- sh.rect('beam',b,0,beam.bottom,beam.width,beam.depth,'faint')
- sh.rect('fire',b,-25,beam.bottom-m.fire,beam.width+2*m.fire,beam.depth+2*m.fire,'none','overhead')
- sh.rect('mat-existing',b,0,m.groundAxis-m.height/2,m.width,m.height,'none','overhead','profile')
- sh.rect('mat-lowered',b,450,m.loweredTrialAxis-m.height/2,m.width,m.height,'none','provisional','profile')
- sh.line('ground-ceil',b(-80,3100),b(900,3100),'secondary','datum')
- sh.text('beam-z',317,85,'Beam underside','note');sh.text('beam-z2',317,90,'+2980.9','note')
- sh.text('mat-z',317,102,'Existing MAT top','note');sh.text('mat-z2',317,107,'+3075','note');sh.text('mat-offset',315,122,'Lowered packet','note');sh.text('mat-offset2',315,127,'offset for comparison','note')
- sh.text('mat-overlap',220,147,'94.1 overlap at two entrance beams','marker')
- sh.text('mat-trial',220,155,'Trial axis +2800 / bottom +2670','note')
- sh.text('mat-upper',220,166,'Upper trunk top +6525 vs ceiling +6325: 200 conflict.','note')
- sh.text('mat-upper2',220,174,'Axis ≤+6170 / bottom +6040 with 25 clearance.','note')
- sh.text('mat-hold',220,182,'Visible lowered packet only; turns, supports and renewals held.','note')
- const q:P=(x,z)=>({x:42+x/12,y:263-(z-1700)/12})
- const st=n.stair
- sh.text('title-c',38,194,'C / STAIR WINDOW  1:12','marker')
- // Local detail clipped to sill/landing zone; full 1100 raw window is not redrawn.
- sh.rect('window-sill',q,0,1700,1000,st.source.sill-1700,'faint')
- sh.line('actual-sill',q(0,st.source.sill),q(1000,st.source.sill),'profile')
- sh.line('landing',q(-50,st.midlanding),q(1050,st.midlanding),'secondary','datum')
- sh.line('needed-sill',q(-50,st.requiredSill),q(1050,st.requiredSill),'primary','overhead')
- sh.text('stair-sill-adjacent',135,258,'+1750 sill','note');sh.text('stair-mid-adjacent',135,250,'+1787.5 landing','note');sh.text('stair-needed-adjacent',135,242,'+1812.5 required sill','note');sh.line('sill-leader',q(1000,st.source.sill),{x:133,y:257});sh.line('landing-leader',q(1050,st.midlanding),{x:133,y:249});sh.line('needed-leader',q(1050,st.requiredSill),{x:133,y:241});sh.text('stair-hold',38,210,'Raw window retained at Y7400 / width 1000','note')
- sh.text('stair-z1',38,218,'+1750 sill / +1787.5 landing / +1812.5 trial sill','note')
- sh.text('stair-z2',38,226,'62.5 short of 25 clearance; guard and carry volume held.','note')
- sh.text('datum-hold',220,198,'NO COMMON ADOPTABLE DATUM','marker')
- for(const [i,t]of ['+3575: current ordinary floor and portal fail.','+3650: RC geometric lower bound, no receiving proof.','+3770: existing stock floor only; 160 stair sill change.','+3770 ceiling +6520: 27.5 to retained roof underside.','Native /10 rejects 2750 wall / old local head 2850.','Corridor Y9205 vs receivers Y8852.5 / 8290:','352.5 / 915 offsets; no new bearing invented.'].entries())sh.text('d'+i,220,210+i*8,t,'note')
+ sh.text('a1',38,150,'50 ring gap / 25 above target','marker')
+ sh.text('a2',38,159,'15 underside above +3100 ceiling.','note')
+ sh.text('a3',38,168,'Historical RC guard refuses changed datum.','note')
+ sh.text('a4',38,176,'200 slab + 80 finish + 280 wrap only.','note')
+ const h:P=(x,z)=>({x:230+x/15,y:151-(z-2000)/15})
+ sh.text('title-b',220,39,'B / LOWER NORTH RECEIVER  1:15','marker')
+ const path=r.lowerPaths[0],sz=path.skewbackXYZMm[2]
+ sh.rect('pier',h,0,2000,212.5,sz-2000,'faint')
+ sh.rect('receiving-gap',h,0,sz,212.5,r.bottom-sz,'none','provisional')
+ sh.rect('slab-held',h,-100,r.bottom,500,r.depth,'none','overhead')
+ for(const [i,z]of [sz,r.bottom].entries()){const q=h(0,z);sh.line('receiver-level-'+i,h(250,z),h(500,z),'secondary');sh.text('receiver-level-label-'+i,267,q.y+1,'+'+z.toFixed(1),'note')}
+ sh.text('gap-r',270,93,'1067.85 mm gap','marker')
+ sh.text('b1',220,160,'4 historical lower paths, none complete.','marker')
+ sh.text('b2',220,167,'28 receiving ports held; no transferable joint.','note')
+ sh.text('b3',220,174,'Native closed-link cage fabrication rejected.','note')
+ sh.text('b4',220,181,'Y9205 corridor offset 352.5 / 915 from old receivers.','note')
+ sh.line('rule',{x:18,y:187},{x:402,y:187})
+ const q:P=(x,z)=>({x:38+x/12,y:261-(z-1700)/12})
+ sh.text('title-c',38,197,'C / STAIR LANDING AND FIXED SILL  1:12','marker')
+ sh.rect('window-sill',q,0,1700,1000,t.rawSill-1700,'faint')
+ for(const [i,z]of [t.rawSill,t.landing,t.requiredSill].entries()){
+  sh.line('stair-datum'+i,q(0,z),q(1000,z),'primary',i===0?undefined:'provisional')
+  const labelY=[262,247,237][i];sh.line('stair-leader'+i,q(1000,z),{x:127,y:labelY-1},'secondary');sh.text('stair-z'+i,130,labelY,'+'+z+(i===0?' sill':i===1?' landing':' +25 target'),'note')
+ }
+ sh.text('rise',38,208,'20 rises × '+t.treadGeometry.rise+' / 9 × 300 goings each','note')
+ sh.text('stair-miss',38,218,'112.5 deficit; guard and support cannot transfer.','marker')
+ sh.text('stair-hold',38,226,'Raw head +2850 retained; whole carry/rail/renewal held.','note')
+ sh.text('datum-hold',220,197,'NO COMMON ADOPTABLE DATUM','marker')
+ for(const [i,v]of ['+3650: zero surplus to 25 arch clearance.','+3675: conditional reserve, native RC refuses.','RC and roof geometric range: +3650 .. +3732.45.','With 25 purlin reserve, upper limit +3707.45.','+3770 steel: protected closure clips purlin by 37.55.','No floor, support, arch, guard or closure selected.'].entries())sh.text('decision'+i,220,209+i*9,v,'note')
  return sh
 }
 export function apertures(c:C){
@@ -349,4 +383,72 @@ export function apertures(c:C){
  sh.text('corridor',18,266,'Corridor 963 nominal clear / 928.5 at 194 wall band. Principal door: 12 overlap at actual band. Support and opening junctions held.','note')
  return sh
 }
-export const family=(c=candidate())=>[plans(c),section(c),exterior(c),setting(c),review(c),conflicts(c),apertures(c)]
+export function services(c:C){
+ const sh=sheet(c,'08','Mechanical routes and under-sill renewal  ·  actual adverse intersections','NTS'),d=c.data.development,m=d.mat
+ const p:P=(x,y)=>({x:26+x/100,y:169-y/100})
+ sh.text('plan-title',26,40,'FIRST / RETAINED MAT CENTRELINES  1:100','marker')
+ const n=c.compiled.plans.FIRST,marg=(n.widthMm-120)/2
+ for(const q of n.primitives)sh.push(translateDrawingPrimitive(q,26-marg,49-marg))
+ for(const tr of m.trunks)for(let i=1;i<tr.path.length;i++){
+  const a=tr.path[i-1],b=tr.path[i];if(a[0]===b[0]&&a[1]===b[1])continue
+  sh.line('mat-path-'+tr.id+'-'+i,p(a[0],a[1]),p(b[0],b[1]),'primary','provisional')
+ }
+ for(const [i,k] of m.crossings.entries()){
+  const x=k.wall.includes('east-cap')?k.at:k.along,y=k.wall.includes('east-cap')?k.along:k.at
+  const a=p(x,y);sh.line('mat-cross-a-'+i,{x:a.x-2,y:a.y-2},{x:a.x+2,y:a.y+2},'profile');sh.line('mat-cross-b-'+i,{x:a.x-2,y:a.y+2},{x:a.x+2,y:a.y-2},'profile')
+  sh.text('mat-index-'+i,a.x+3,a.y-2,String(i+1),'note')
+ }
+ sh.rect('principal-bed-park',p,...d.parked as [number,number,number,number],'none','overhead')
+ sh.text('plan-note',26,179,'Dotted trunks / crossed wall intersections; dotted parked bed.','note')
+ sh.text('cross-title',180,40,'RETAINED PATHS DO NOT TRANSFER','marker')
+ for(const [i,k]of m.crossings.entries()){
+  sh.text('cross-a'+i,180,52+i*15,(i+1)+'  '+k.trunk+' / '+k.wall.replace('FIRST/',''),'note')
+  sh.text('cross-b'+i,180,58+i*15,'Axis '+k.at+' / along '+k.along+' / '+(k.hole?'door margin '+k.margin:'solid wall, no aperture'),'note')
+ }
+ sh.text('mat-v',180,124,'Upper trunk +6525 top; 100 above ceiling','marker')
+ sh.text('mat-v2',180,135,'Axis ≤+6270, bottom +6140 at 25 gap; plan still fails.','note')
+ sh.text('mat-v3',180,145,'Above 176 closure: purlin overlap 227.55.','note')
+ sh.text('mat-v4',180,155,'Ground top +3075, 320 to bare RC; receiving held.','note')
+ sh.text('park',180,167,'Principal parked bed: 85 × 117.5 and 125 × 55 overlaps.','note')
+ sh.text('park2',180,176,'Old service access cannot be silently mapped to new rooms.','note')
+ sh.line('sep',{x:18,y:186},{x:402,y:186})
+ sh.text('rad-title',18,194,'SIX RETAINED RADIATORS / FIXED GLOBAL SILLS  ·  ALL DIMENSIONS MM','marker')
+ for(const [i,[x,v]]of [[18,'Emitter'],[92,'Opening'],[210,'Plan overlap'],[265,'Installed'],[310,'With lift'],[358,'Needed sill']].entries())sh.text('rad-col'+i,x as number,201,v as string,'note')
+ for(const [i,r]of d.radiator.entries()){
+  const y=209+i*8
+  for(const [j,[x,v]]of [[18,r.id],[92,r.aperture.replace('FIRST-','')],[210,r.overlap],[265,r.installedGap],[310,r.liftGap],[358,'+'+r.neededSill]].entries())sh.text('rad-row-'+i+'-'+j,x as number,y,String(v),'note')
+ }
+ sh.text('rad-last',18,264,'All six installed −125; lift −175; retained post-lift reserve −225. Raising sill requires full window/renewal requalification.','note')
+ return sh
+}
+export function renewal(c:C){
+ const sh=sheet(c,'09','Window and service renewal  ·  the minimum architectural choice','NTS'),d=c.data.development
+ const r=d.radiator.find((x:any)=>x.id==='bed2-S'),p:P=(x,z)=>({x:35+x/10,y:142-(z-3675)/10})
+ sh.text('sill-title',18,40,'A / RETAINED H600 EMITTER  1:10','marker')
+ sh.rect('body',p,100,r.bodyBottom,220,r.bodyTop-r.bodyBottom,'faint')
+ sh.rect('lift',p,100,r.bodyBottom+r.lift,220,r.bodyTop-r.bodyBottom,'none','overhead')
+ sh.rect('cill',p,0,r.underside,430,r.sill-r.underside,'faint')
+ sh.rect('needed-cill',p,0,r.neededSill-50,430,50,'none','provisional')
+ for(const [i,z]of [r.sill,r.bodyTop,r.neededSill].entries()){const a=p(0,z);sh.text('emitter-z'+i,83,a.y+1,'+'+z+' '+['raw sill','body top','required sill'][i],'note')}
+ sh.text('lift-note',38,145,'Dashed body: 50 lift','note');sh.text('sill1',18,153,'Required +225 sill raise for existing renewal.','marker')
+ sh.text('sill2',18,162,'Five H600 sill +4525; bed4 H700 sill +4625.','note')
+ sh.text('sill3',18,171,'Do not shrink, move or replace radiators without new duty/access.','note')
+ sh.text('head-title',180,40,'B / WEST REAR SERVICE HEAD  ·  NATIVE REPLAY','marker')
+ for(const [i,k]of d.renewals.entries()){
+  if(k.id!=='west-window-3')continue
+  sh.text('ren-deck'+i,180,54+i*11,'FIRST +'+k.first+' / deck '+k.deck,'note')
+  sh.text('ren-body'+i,273,54+i*11,'Body '+k.bodyGap,'note')
+  sh.text('ren-arm'+i,337,54+i*11,'Arm '+k.armGap,'note')
+ }
+ sh.text('ren1',180,115,'Retained 900 deck fails: −121.85 body / −42.356 arm.','marker')
+ sh.text('ren2',180,126,'753 is largest whole-mm deck at 25 body gap; 754 fails.','note')
+ sh.text('ren3',180,137,'750 gives 28.142, but platform/support and full renewal held.','note')
+ sh.text('ren4',180,148,'Exterior stage retains only 27 roof gap; no site proof.','note')
+ sh.text('ren5',180,159,'Principal fixed-head control: body307.889 / arm186.570.','note')
+ sh.line('sep',{x:18,y:185},{x:402,y:185})
+ sh.text('choice-title',18,195,'OWNER CHOICE  /  DO NOT ADOPT A DATUM ALONE','marker')
+ const lines=['Retain +3675 section as geometric development; commission a real RC receiving and closure reauthoring.','SIDE WINDOWS: move partition +37.5 nominal / +72 actual-band, OR shift raw aperture by the same amount.','UPPER SILLS: raise six affected sill tops +225 or redesign emitters/renewal; fixed global arch heads remain held.','NORTH CORNER: translated '+d.windowOperation.north.angle+'° purge leaf clips finished arch by '+d.windowOperation.north.conflict+'; fixed leaf loses local guard/operation height.','PRINCIPAL EAST: retained bed/headboard needs leaf/frame ≥+'+d.windowOperation.principal.neededLeaf+'; present sill +'+d.windowOperation.principal.sill+' cannot inherit operation.','No joined source state proves the changed room, masonry, window, stair, services or closure.']
+ for(const [i,l]of lines.entries())sh.text('choice'+i,18,208+i*10,l,'note')
+ return sh
+}
+export const family=(c=candidate())=>[plans(c),section(c),exterior(c),setting(c),review(c),conflicts(c),apertures(c),services(c),renewal(c)]

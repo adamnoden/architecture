@@ -13,7 +13,7 @@ const svgName=(id:string)=>'Ovid-datum-'+id+'.svg'
  * actual compiler result and full snapshot; the drawing receipt includes all
  * rendered scene geometry, text, and final SVGs carrying that source identity. */
 export function buildDrawingReceipt(c:Candidate=candidate()) {
- verifyCandidateBasis(c)
+ c=verifyCandidateBasis(c)
  const sheets=family(c)
  const artifacts:Record<string,string>={}
  artifacts['source-snapshot.json']=json({schema:c.schema,data:c.data,snapshot:c.snapshot,compiled:c.compiled,producers:c.producers,digest:c.digest,status:'unselected',physicalAcceptance:false})

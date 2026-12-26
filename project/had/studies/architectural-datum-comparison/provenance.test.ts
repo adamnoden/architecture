@@ -15,8 +15,8 @@ test('receipt binds actual compiler digest, every primitive, room labels, snapsh
  assert.equal(base.receipt.sourceSnapshotDigest,sha256SemanticFingerprint(c.snapshot))
  assert.equal(base.receipt.nativeFirstPrimitivesDigest,sha256SemanticFingerprint(c.compiled.plans.FIRST.primitives))
  assert.equal(base.receipt.nativeFirstRoomLabelsDigest,sha256SemanticFingerprint(c.snapshot.storeys.FIRST.rooms.map(r=>({id:r.id,label:r.label}))))
- assert.equal(base.receipt.producerDigest,producerManifest([...Object.keys(c.data.occupiedBinding.identities),...Object.keys(c.data.coordination.bindings)]).digest)
- assert.equal(base.receipt.views.length,7)
+ assert.equal(base.receipt.producerDigest,producerManifest([...Object.keys(c.data.occupiedBinding.identities),...Object.keys(c.data.coordination.bindings),...c.data.development.extraSources]).digest)
+ assert.equal(base.receipt.views.length,9)
  assert.ok(Object.keys(c.producers.sources).some(p=>p.endsWith('/candidate-plan.ts')))
  assert.ok(Object.keys(c.producers.sources).some(p=>p.endsWith('/svg.ts')))
  assert.ok(Object.keys(c.producers.sources).some(p=>p.endsWith('/water-replan.json')))
@@ -25,21 +25,18 @@ test('receipt binds actual compiler digest, every primitive, room labels, snapsh
 test('real one-millimetre partition mutation recompiles and rejects old receipt',()=>{
  const modified={...selected,storeys:{...selected.storeys,FIRST:{...selected.storeys.FIRST,partitions:selected.storeys.FIRST.partitions.map(w=>
   w.id==='FIRST/bed4-east'?{...w,from:[w.from[0]+1,w.from[1]] as const,to:[w.to[0]+1,w.to[1]] as const}:w)}}}
- const next=candidate(datum,modified), built=buildDrawingReceipt(next)
+ const next=candidate(datum,modified)
  assert.notEqual(next.compiled.source.planDigest,c.compiled.source.planDigest)
- assert.notEqual(built.receipt.nativeFirstPrimitivesDigest,base.receipt.nativeFirstPrimitivesDigest)
- assert.notEqual(built.receipt.views[0].primitivesDigest,base.receipt.views[0].primitivesDigest)
- assert.throws(()=>verifyDrawingReceipt(base.receipt,base.artifacts,next),/Stale or substituted drawing receipt/)
+ assert.notEqual(sha256SemanticFingerprint(next.compiled.plans.FIRST.primitives),base.receipt.nativeFirstPrimitivesDigest)
+ assert.throws(()=>buildDrawingReceipt(next),/Stale or substituted independently derived drawing data|Stale or substituted native source snapshot/)
 })
 test('room-label-only mutation changes actual plan digest and rendered label receipt',()=>{
  const modified={...selected,storeys:{...selected.storeys,FIRST:{...selected.storeys.FIRST,rooms:selected.storeys.FIRST.rooms.map(r=>r.id==='FIRST/U-BED2'?{...r,label:'Bedroom two'}:r)}}}
- const next=candidate(datum,modified), built=buildDrawingReceipt(next)
+ const next=candidate(datum,modified)
  assert.notEqual(next.compiled.source.planDigest,c.compiled.source.planDigest)
- assert.equal(built.receipt.nativeFirstPrimitivesDigest,base.receipt.nativeFirstPrimitivesDigest)
- assert.notEqual(built.receipt.nativeFirstRoomLabelsDigest,base.receipt.nativeFirstRoomLabelsDigest)
- assert.notEqual(built.receipt.views[0].textDigest,base.receipt.views[0].textDigest)
- assert.match(built.artifacts['Ovid-datum-01.svg'],/Bedroom two/)
- assert.throws(()=>verifyDrawingReceipt(base.receipt,base.artifacts,next),/Stale or substituted drawing receipt/)
+ assert.equal(sha256SemanticFingerprint(next.compiled.plans.FIRST.primitives),base.receipt.nativeFirstPrimitivesDigest)
+ assert.notEqual(next.snapshot.storeys.FIRST.rooms.find(r=>r.id==='FIRST/U-BED2')?.label,'Bedroom 2')
+ assert.throws(()=>buildDrawingReceipt(next),/Stale or substituted independently derived drawing data|Stale or substituted native source snapshot/)
 })
 test('substituted compiled result or producer account fails even with refreshed source digest',()=>{
  const bad=structuredClone(c)
@@ -49,7 +46,7 @@ test('substituted compiled result or producer account fails even with refreshed 
  const stale=structuredClone(c)
  stale.producers.digest='0'.repeat(64)
  const {digest:__,...other}=stale
- assert.throws(()=>verifyCandidateBasis({...other,digest:sha256SemanticFingerprint(other)}),/Stale producer identities/)
+ assert.throws(()=>verifyCandidateBasis({...other,digest:sha256SemanticFingerprint(other)}),/Stale or substituted complete producer manifest/)
 })
 test('modified SVG, scene or full saved snapshot all rejected; hash-only rebless rejected',()=>{
  for(const name of ['Ovid-datum-01.svg','Ovid-datum-01.scene.json','source-snapshot.json']){
@@ -88,16 +85,31 @@ test('actual on-disk occupied operating state and MAT trunk mutation each withdr
   const run=()=>spawnSync(process.execPath,['--import','tsx','project/had/studies/architectural-datum-comparison/render.ts','--check',out],{cwd:src,encoding:'utf8'})
   const baseline=run()
   assert.equal(baseline.status,0,baseline.stderr)
-  for(const path of ['project/had/studies/water-replan.json','project/mat/studies/whole-house-service-baseline.json']){
-   const file=join(src,path),old=readFileSync(file,'utf8'),json=JSON.parse(old)
+  for(const path of ['project/had/studies/water-replan.json','project/mat/studies/whole-house-service-baseline.json','.nvmrc']){
+   const file=join(src,path),old=readFileSync(file,'utf8'),json=path==='.nvmrc'?null:JSON.parse(old)
    if(path.includes('water-replan'))json.model.archOpeningRegister.GROUND.find((a:any)=>a.id==='west-window-2').operation='OPENABLE'
-   else json.trunks.find((a:any)=>a.id==='upper-front-west').axisZ+=100
-   writeFileSync(file,JSON.stringify(json,null,2)+'\n')
+   else if(path!=='.nvmrc')json.trunks.find((a:any)=>a.id==='upper-front-west').axisZ+=100
+   writeFileSync(file,path==='.nvmrc'?old+'\n':JSON.stringify(json,null,2)+'\n')
    const bad=run()
    assert.notEqual(bad.status,0)
-   assert.match(bad.stderr,/Stale native coordination input|Current discipline source binding failed|source binding|source receipt/i)
+   assert.match(bad.stderr,/Stale native coordination input|Current discipline source binding failed|source binding|source receipt|Stale or substituted drawing receipt/i)
    writeFileSync(file,old)
   }
   assert.equal(run().status,0)
  }finally{rmSync(tmp,{recursive:true,force:true})}
+})
+
+test('supplied pavilion shift with caller-rehashed data and stale separation is refused',()=>{
+ const altered=structuredClone(c)
+ altered.data.pavilion.pavilion.body[0]=14600
+ const {digest:_,...body}=altered
+ assert.throws(()=>buildDrawingReceipt({...body,digest:sha256SemanticFingerprint(body)}),/independently derived drawing data/)
+})
+test('tampered .nvmrc ledger rejected with claimed identical or rehashed manifest',()=>{
+ for(const rehash of [false,true]){
+  const bad=structuredClone(c);bad.producers.sources['.nvmrc']='f'.repeat(64)
+  if(rehash){const {digest:_,...rest}=bad.producers;bad.producers.digest=sha256SemanticFingerprint(rest)}
+  const {digest:_,...basis}=bad
+  assert.throws(()=>buildDrawingReceipt({...basis,digest:sha256SemanticFingerprint(basis)}),/complete producer manifest/)
+ }
 })
