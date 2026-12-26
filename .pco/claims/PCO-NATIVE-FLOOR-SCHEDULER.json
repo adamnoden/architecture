@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T23:25:36.000Z",
-  "heartbeatAt": "2026-12-26T23:25:36.000Z",
-  "expiresAt": "2026-12-27T03:25:36.000Z",
+  "heartbeatAt": "2026-12-26T23:30:03.000Z",
+  "expiresAt": "2026-12-27T03:30:03.000Z",
   "branch": "work/pco-native-floor-scheduler-g2-20261226",
   "note": "Explicit G2 for reviewed 46ac8047 opt-in scheduler and two Print provenance locks only. Serial default. No physics, public or protection change.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "evidence": "PR #1896 exact f95377fa, 190 controls, validator, typecheck and projection equivalence passed.",
       "next": "Verify exact review, protected checks, immediate preflight, merge readback and G1 handoff."
     }
+  },
+  "pr": 1897,
+  "checkpoint": {
+    "evidence": "PR #1897, 713e6d2f exact 36+2. Fresh admission, account, 54 focused tests, 7 receipts and 38-page proof pass.",
+    "next": "Await exact protected validation, independent review and live preflight before expected-head merge and handoff."
   }
 }
