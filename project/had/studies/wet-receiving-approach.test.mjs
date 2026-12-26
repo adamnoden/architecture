@@ -1,0 +1,45 @@
+import test from 'node:test';import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {compareWetReceivingApproach} from './wet-receiving-approach.mjs'
+const g=JSON.parse(readFileSync(new URL('./wet-dry-result.json',import.meta.url))),r=compareWetReceivingApproach(g)
+test('exact G112 receipt, retained cold, rack and east arch comparison pinned',()=>{
+ assert.equal(r.exactG112ResultBlob,'f8fb443c3c24e3ad1508d495600f65c7904c8771')
+ assert.deepEqual(r.receiving.unchangedRack,[9960,3905.9,1130,1758]);assert.deepEqual(r.receiving.unchangedDryAisle,[9960,3905.9,1130,700])
+ assert.deepEqual(r.opening.sourceRawX,[9650,10925]);assert.deepEqual(r.opening.trialRawX,[9650,11050])
+ assert.equal(r.opening.eastClearMm,730.997144);assert.equal(r.opening.necessaryEastRawJambMm,11019.002856)
+ assert.equal(r.opening.actualSupportAndFrame,null)
+ const drift=structuredClone(g);drift.trunk.rack.southAisle.rack[1]+=1;assert.throws(()=>compareWetReceivingApproach(drift),/Exact G112/)
+ assert.throws(()=>compareWetReceivingApproach(g,{actual:{qualifiedDryEscape:'invented'}}),/No actual/)
+})
+test('continuous exact finite cold barrier disconnects locally viable east aisle',()=>{
+ assert.deepEqual(r.topology.finiteColdStraightX,[10320,11310])
+ assert.deepEqual(r.topology.coldForbiddenCentreIntervalAtY3370,[9922.997144,11707.002856])
+ assert.deepEqual(r.topology.hallDoorCentreInterval,[3141.5,3184])
+ assert.equal(r.topology.disconnectedByMm,179.002856);assert(r.topology.topologyProvedDisconnected)
+ assert.equal(r.approach.afterRetirementBody.pipeRows.find(p=>p.id==='retained-cold/plant').reserveMm,-382.002856)
+ assert.equal(r.approach.afterRetirementBody.minimumPipeMm,-387.025701)
+ assert.equal(r.approach.incumbentBody.minimumBoxMm,-335)
+ assert.equal(r.approach.afterRetirementBody.minimumBoxMm,30)
+})
+test('low full comparison gauge can pass after retirement but not with old cargo; no accompanied receipt',()=>{
+ assert.equal(r.gaugeTransfers[1].afterRetirementMinimumMm,35.498572)
+ assert.equal(r.gaugeTransfers[1].incumbentMinimumMm,-612.498572)
+ assert(r.gaugeTransfers.every(v=>v.actualCapturedDrive===null))
+ assert.equal(r.receiving.separateAisleResidualIfOccupiedByGaugeMm,20)
+ assert.deepEqual(r.receiving.shortfalls,{west:117,east:199.5,south:571.1,north:563.4})
+ assert.equal(r.receiving.actualSeparateFirstRestAndSupportedTransfer,null)
+})
+test('lower rest can reach aisle only by consuming it; each upper movement fails native packet and arrivals',()=>{
+ assert(r.restTransfers.slice(0,2).every(v=>v.minimumMm>15&&v.occupiesIndependentAisle))
+ assert(r.restTransfers.slice(2).every(v=>v.minimumMm===-153&&v.minimumSettingMm===-153))
+ assert(r.restTransfers.every(v=>v.actualTransportAndIndependentReceiving===null))
+})
+test('adverse old jamb and raised cold branch sensitivity cannot close assembled access',()=>{
+ const old=compareWetReceivingApproach(g,{eastRawJamb:10925})
+ assert.equal(old.opening.eastClearMm,605.997144);assert(old.topology.topologyProvedDisconnected)
+ assert.equal(r.coldSensitivity.minimumPacketMm,-47.002856)
+ assert.equal(r.coldSensitivity.trialBody.minimumPipeMm,-387.025701)
+ assert.deepEqual(r.coldSensitivity.raisedTrial.vertices.at(-1),r.retainedCold.vertices.at(-1))
+ assert.equal(r.coldSensitivity.actualReauthorAndIsolatedCutover,null)
+ assert.equal(r.completeRouteProved,false);assert.equal(r.physicalAcceptance,false)
+})
