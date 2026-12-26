@@ -1,23 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "PUB-PRINT-DRAFT-PAGES",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "3765a531-9b91-4acf-9f14-b56828df4d57",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "0aab801d-c007-4d18-8c76-269bd12902a3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-26T10:40:15.121Z",
-  "heartbeatAt": "2026-12-26T12:10:52.000Z",
-  "expiresAt": "2026-12-26T12:10:52.000Z",
-  "checkpoint": {
-    "evidence": "PR #1890 at 384acf798. Wick exact review passed, 190 controls and typecheck passed.",
-    "next": "Wait for all protected checks then fresh canonical preflight, expected-head merge and handoff release."
+  "claimedAt": "2026-12-26T12:13:39.000Z",
+  "heartbeatAt": "2026-12-26T12:13:39.000Z",
+  "expiresAt": "2026-12-26T16:13:39.000Z",
+  "branch": "work/pub-print-draft-pages-g2-20261226",
+  "note": "Owner-directed verified Print Edition draft only. Combined reviewed source, preserve #1891 as provenance. No printing.",
+  "predecessor": {
+    "leaseId": "3765a531-9b91-4acf-9f14-b56828df4d57",
+    "generation": 1,
+    "branch": "work/pub-print-draft-pages-registry-g1-20261226",
+    "pr": 1890,
+    "checkpoint": {
+      "evidence": "PR #1890 at 384acf798. Wick exact review passed, 190 controls and typecheck passed.",
+      "next": "Wait for all protected checks then fresh canonical preflight, expected-head merge and handoff release."
+    }
   },
-  "branch": "work/pub-print-draft-pages-registry-g1-20261226",
-  "note": "#1889 delegated exceptional registration only, absent at f3119c03. Temporary fail-closed dispatch acknowledged. No publication.",
-  "pr": 1890,
-  "releasedAt": "2026-12-26T12:10:52.000Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "3765a531-9b91-4acf-9f14-b56828df4d57",
+    "generation": 1,
+    "branch": "work/pub-print-draft-pages-registry-g1-20261226",
+    "pr": 1890,
+    "checkpoint": {
+      "evidence": "PR #1890 at 384acf798. Wick exact review passed, 190 controls and typecheck passed.",
+      "next": "Wait for all protected checks then fresh canonical preflight, expected-head merge and handoff release."
+    }
+  }
 }
