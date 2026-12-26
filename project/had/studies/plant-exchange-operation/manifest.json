@@ -6,13 +6,13 @@
     "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
   ],
   "files": {
-    "existing.document.json": "0fbf88626b8880f62d7d77af472e53e4a607669fdc284bc22bff1642bd175633",
+    "existing.document.json": "17030d0659b404bd7b55f8f8e9cd2a03b5f1283bd6b23227fc00cbdf5f017e16",
     "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
     "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
-    "failing.document.json": "d7c6aec04d3c5754452561c0911d41306b7c3bb1bc444aa33b26878e147d69f7",
+    "failing.document.json": "e809d36aec5b7c1e5c3b048d85078c490bb15d23c664b5ab92f2104cb384fa6f",
     "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
     "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
-    "wider.document.json": "733606ea3213f96a7670501b549ebff24c72fd16a41b3c53dd041d41e1e9726e",
+    "wider.document.json": "b25641e4ac78bcb074930c1e87866c5b248647993e15846223268b5b81b4d661",
     "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
     "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
   },
@@ -347,6 +347,288 @@
           "reproducedAt": "2026-12-26T04:07:45.178539Z",
           "bundleSha256": "a9f7303639cd8989d9f09cf128426d5040bfd511434e0954d025d6499a2fdbc1",
           "documentSha256": "733606ea3213f96a7670501b549ebff24c72fd16a41b3c53dd041d41e1e9726e"
+        }
+      }
+    ]
+  },
+  "schedulerBindingRefreshReplay": {
+    "recordedAt": "2026-12-26T16:36:05.193Z",
+    "baselineHead": "77a457e52ed91498c00b811cfe4cc292676625b9",
+    "baselineManifestSha256": "d8abe7b3203a4782aea1883c8c40846018b31a557b8ad0430fde697d674f2684",
+    "baselineCurrentFiles": {
+      "existing.document.json": "0fbf88626b8880f62d7d77af472e53e4a607669fdc284bc22bff1642bd175633",
+      "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+      "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+      "failing.document.json": "d7c6aec04d3c5754452561c0911d41306b7c3bb1bc444aa33b26878e147d69f7",
+      "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+      "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+      "wider.document.json": "733606ea3213f96a7670501b549ebff24c72fd16a41b3c53dd041d41e1e9726e",
+      "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+      "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
+    },
+    "replayHead": "580e494de42ab80246f879ca9af0aa2fafd4bd1b",
+    "replayTree": "f8f4526979d45e5761dcf8dfcaf44ceaefe551c1",
+    "scope": "Retained authored Plant design and stage comparison under the separately qualified scheduler source binding. No geometry or operation is adopted.",
+    "executionBoundary": "Serial ordinary saved document CLI, STR_FLOOR_NATIVE_WORKERS unset; current source guard retained. Record replay tree plus exact current input and source-account hashes.",
+    "sourceAccountSha256": "a789ee8545de15e2264214f95052e448c01a4a1b66f2fd1f6f63767bf0b6a508",
+    "commands": [
+      "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/existing.document.json",
+      "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/failing.document.json",
+      "node --import tsx scripts/compile-current-design.ts --bundle project/had/studies/plant-exchange-operation/wider.document.json"
+    ],
+    "ordinaryCliReplays": 3,
+    "byteIdenticalReviewAndSvgOutputs": 6,
+    "physicalOperationDemonstrated": false,
+    "loadCapacityQualified": false,
+    "installedAcceptance": false,
+    "cases": [
+      {
+        "name": "existing",
+        "oldDocumentSha256": "0fbf88626b8880f62d7d77af472e53e4a607669fdc284bc22bff1642bd175633",
+        "currentDocumentSha256": "17030d0659b404bd7b55f8f8e9cd2a03b5f1283bd6b23227fc00cbdf5f017e16",
+        "oldDocumentGitBlob": "2691ba22e9f1714c3808c5cd7a2bb59b212f3af3",
+        "currentDocumentGitBlob": "3958cf3d8c84010bf460e18cbb33e113b13e6b9b",
+        "bindingChanges": [
+          {
+            "group": "disciplines",
+            "key": "str-finite-joint-development",
+            "before": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+            "after": "b43f54b7e5dcc1306c8674fbdfaf4df1c88a00ffa92508605341d4caa948b4b7"
+          },
+          {
+            "group": "disciplines",
+            "key": "str-masonry-frame-comparison",
+            "before": "8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d",
+            "after": "3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-current-finite-joint.ts",
+            "before": "4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e",
+            "after": "d31bf745b8f54c783b15de3612a113626c27cd25"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-interface-adapter.ts",
+            "before": "1dcedb315d084683ce9f423029cc1e260e7ff34f",
+            "after": "c05086aa26928c67d26c23ae51c31c5b90c54c47"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-native-batch.ts",
+            "before": null,
+            "after": "a3cd29f45d833c7beba23d957657bc73dde79f6e"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-section.ts",
+            "before": "bc74cf0217b80be3e8a2a45f38211814362732ef",
+            "after": "4667f17e6c418ae3b16c3beb014d91afc1c25bd7"
+          }
+        ],
+        "reviewSha256": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+        "svgSha256": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+        "sourceDigest": "114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7",
+        "resultDigest": "4ea3114374e681647294323a12711491e19f825ed30a0837e8da7a641ff89e74",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1165,
+          1205
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "installedAcceptance": false,
+        "loadCapacityQualified": false,
+        "completeOperationDemonstrated": false,
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/existing.document.json"
+          ],
+          "executionStartedAt": "2026-12-26T16:34:39.133Z",
+          "reproducedAt": "2026-12-26T16:35:13.598Z",
+          "elapsedSeconds": 34.463230131,
+          "returncode": 0,
+          "resourceUsage": {
+            "wallS": 34.267764541999895,
+            "userS": 33.387909,
+            "systemS": 3.689457,
+            "maxChildRssKiB": 466816,
+            "returncode": 0
+          },
+          "bundleSha256": "62e4e41b20b80e78f5551531945e8b010215fd279e2758e64d593c9d1ad2e3b4"
+        }
+      },
+      {
+        "name": "failing",
+        "oldDocumentSha256": "d7c6aec04d3c5754452561c0911d41306b7c3bb1bc444aa33b26878e147d69f7",
+        "currentDocumentSha256": "e809d36aec5b7c1e5c3b048d85078c490bb15d23c664b5ab92f2104cb384fa6f",
+        "oldDocumentGitBlob": "1d9def5b2c40d4ac160fc020e91cd51643d50162",
+        "currentDocumentGitBlob": "628c11927a82f9f34d0b69bd80e0075a7675b341",
+        "bindingChanges": [
+          {
+            "group": "disciplines",
+            "key": "str-finite-joint-development",
+            "before": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+            "after": "b43f54b7e5dcc1306c8674fbdfaf4df1c88a00ffa92508605341d4caa948b4b7"
+          },
+          {
+            "group": "disciplines",
+            "key": "str-masonry-frame-comparison",
+            "before": "8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d",
+            "after": "3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-current-finite-joint.ts",
+            "before": "4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e",
+            "after": "d31bf745b8f54c783b15de3612a113626c27cd25"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-interface-adapter.ts",
+            "before": "1dcedb315d084683ce9f423029cc1e260e7ff34f",
+            "after": "c05086aa26928c67d26c23ae51c31c5b90c54c47"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-native-batch.ts",
+            "before": null,
+            "after": "a3cd29f45d833c7beba23d957657bc73dde79f6e"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-section.ts",
+            "before": "bc74cf0217b80be3e8a2a45f38211814362732ef",
+            "after": "4667f17e6c418ae3b16c3beb014d91afc1c25bd7"
+          }
+        ],
+        "reviewSha256": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+        "svgSha256": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+        "sourceDigest": "ece7cdebd5147b01db97ed68f4b0132654fa23b35cca78d499c037eba6412e83",
+        "resultDigest": "7926f73e863b008feda9e512fc09ba642ecf3c0cee7754d9930804c540416ee5",
+        "geometryState": [
+          "REJECT",
+          "REJECT"
+        ],
+        "eastAfterSettingMm": [
+          -435,
+          -395
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "installedAcceptance": false,
+        "loadCapacityQualified": false,
+        "completeOperationDemonstrated": false,
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/failing.document.json"
+          ],
+          "executionStartedAt": "2026-12-26T16:35:13.787Z",
+          "reproducedAt": "2026-12-26T16:35:39.493Z",
+          "elapsedSeconds": 25.705951444,
+          "returncode": 0,
+          "resourceUsage": {
+            "wallS": 25.66050528200003,
+            "userS": 25.445362,
+            "systemS": 2.676017,
+            "maxChildRssKiB": 502132,
+            "returncode": 0
+          },
+          "bundleSha256": "a72651c7440765a2f18f853398f24672a366721a0ace8091a7126986947463fd"
+        }
+      },
+      {
+        "name": "wider",
+        "oldDocumentSha256": "733606ea3213f96a7670501b549ebff24c72fd16a41b3c53dd041d41e1e9726e",
+        "currentDocumentSha256": "b25641e4ac78bcb074930c1e87866c5b248647993e15846223268b5b81b4d661",
+        "oldDocumentGitBlob": "15bf2ab76117d7e218e4c32b6f0817ad5bfa3838",
+        "currentDocumentGitBlob": "290a4948758259951c5f0c3f5c7f21bc069f8d50",
+        "bindingChanges": [
+          {
+            "group": "disciplines",
+            "key": "str-finite-joint-development",
+            "before": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+            "after": "b43f54b7e5dcc1306c8674fbdfaf4df1c88a00ffa92508605341d4caa948b4b7"
+          },
+          {
+            "group": "disciplines",
+            "key": "str-masonry-frame-comparison",
+            "before": "8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d",
+            "after": "3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-current-finite-joint.ts",
+            "before": "4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e",
+            "after": "d31bf745b8f54c783b15de3612a113626c27cd25"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-interface-adapter.ts",
+            "before": "1dcedb315d084683ce9f423029cc1e260e7ff34f",
+            "after": "c05086aa26928c67d26c23ae51c31c5b90c54c47"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-native-batch.ts",
+            "before": null,
+            "after": "a3cd29f45d833c7beba23d957657bc73dde79f6e"
+          },
+          {
+            "group": "implementations",
+            "key": "compiler/reference-house/current-design/structural-floor-section.ts",
+            "before": "bc74cf0217b80be3e8a2a45f38211814362732ef",
+            "after": "4667f17e6c418ae3b16c3beb014d91afc1c25bd7"
+          }
+        ],
+        "reviewSha256": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+        "svgSha256": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef",
+        "sourceDigest": "74909aed7aabdb351da8fc2ac3f082f7d7f84f7dc41fd9b0548ab5930b08afad",
+        "resultDigest": "d0ca54343ea4cd1e99c6bca0da26ea18f41418efcdf80951c8667c3e6078bc73",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1365,
+          1405
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "installedAcceptance": false,
+        "loadCapacityQualified": false,
+        "completeOperationDemonstrated": false,
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/wider.document.json"
+          ],
+          "executionStartedAt": "2026-12-26T16:35:39.619Z",
+          "reproducedAt": "2026-12-26T16:36:05.117Z",
+          "elapsedSeconds": 25.497948559000005,
+          "returncode": 0,
+          "resourceUsage": {
+            "wallS": 25.454503292000027,
+            "userS": 26.904027,
+            "systemS": 1.68306,
+            "maxChildRssKiB": 495572,
+            "returncode": 0
+          },
+          "bundleSha256": "38ab89f7fd18d3cfbe702c5255be889a2dba1d2143bc956f88833f0f3d5e9b42"
         }
       }
     ]
