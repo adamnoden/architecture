@@ -44,16 +44,28 @@ test('Print carries the argument through eight chapters before the worked exampl
     'The separate revised trial remains unproved under load.'
   ))
   assert.ok(pages[index('lining')].text.includes(
-    'The inherited hung arrangement was rejected for the prototype. ' +
-    'The preferred revision for a guarded full-scale dry trial sits on independent lower supports, ' +
-    'uses five accessible screws and two ordinary pulls, and requires no lift. ' +
-    'Handling under load and the appearance of the revised detail remain unproved.'
+    'There were twenty millimetres above the panel; the assumed grip required twenty-five, ' +
+    'and neither the side joint nor the space behind would admit it. ' +
+    'A longer lift would not have supplied that initial grip.'
+  ))
+  assert.ok(pages[index('lining')].text.includes(
+    'That arrangement was rejected for the prototype. ' +
+    'The preferred revision for a guarded full-scale dry trial rests on independent lower supports and is released by ' +
+    'five accessible screws and two ordinary pulls, with no lift. ' +
+    'Neither handling under load nor the appearance of the revised detail has yet been established. ' +
+    'The fixed treatment already gives equivalent access to the services identified in the bay, through its own screwed cover.'
   ))
   assert.match(html, /one unbuilt house/)
   assert.match(html, /unoccupied void/)
   assert.match(html, /final height remain unresolved/)
   assert.match(html, /conventional dry floors/)
-  assert.match(html, /hydraulic performance are not established/)
+  assert.ok(pages[index('choices')].text.includes(
+    'A north route for ordinary runoff and an east fallback beneath the dry gallery for a blocked north mouth ' +
+    'are under study, but have not yet been reconciled with the plans shown here. ' +
+    'The fallback must make a blockage visible, protect the dry approaches and lead water safely beyond the house. ' +
+    'Until its final discharge, independence under failure and hydraulic performance are established, ' +
+    'the court and site arrangement must not depend upon it.'
+  ))
   assert.doesNotMatch(html, /github\.com|Appendix|Revision|Reader.s Guide|https?:/)
   const plates = JSON.parse(read('print-edition/plates.json'))
   assert.deepEqual(pages.map(p => p.plate).filter(Boolean), plates.map((a: {name: string}) => a.name))

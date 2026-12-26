@@ -156,9 +156,9 @@ The pair of views that follows holds the position of the observer and the furnit
 
 ## lining
 
-The window bay exposes a difficulty that is invisible in the view. To lift a hung face off its rail one must first take hold of it. In the inherited arrangement the space above the face was twenty millimetres; the assumed fingers needed twenty-five. Neither the side joint nor the space behind the face admitted that grip. More lift would have left the first operation just as difficult.
+The window bay exposes a difficulty invisible in the view. Before lifting a hanging panel one has to take hold of it. There were twenty millimetres above the panel; the assumed grip required twenty-five, and neither the side joint nor the space behind would admit it. A longer lift would not have supplied that initial grip.
 
-The inherited hung arrangement was rejected for the prototype. The preferred revision for a guarded full-scale dry trial sits on independent lower supports, uses five accessible screws and two ordinary pulls, and requires no lift. Handling under load and the appearance of the revised detail remain unproved. The fixed treatment, with its separate screwed service cover, provides equivalent access to the services actually mapped here. It is the potentially renewable decorative finish that the alternative must justify.
+That arrangement was rejected for the prototype. The preferred revision for a guarded full-scale dry trial rests on independent lower supports and is released by five accessible screws and two ordinary pulls, with no lift. Neither handling under load nor the appearance of the revised detail has yet been established. The fixed treatment already gives equivalent access to the services identified in the bay, through its own screwed cover. What the alternative must justify, therefore, is the renewal of the decorative surface itself.
 
 A lining intended for repeated removal has to work just as well between visits. Removable pieces must seat properly and remain quiet; a heavy lining needs a safe way to be handled. Continuous acoustic, fire and moisture performance cannot be surrendered simply in order to reach a fixing.
 
