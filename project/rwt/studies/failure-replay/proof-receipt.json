@@ -1,7 +1,7 @@
 {
   "schema": "water-failure-proof-receipt/1",
-  "baselineMain": "9193e906da54bd17dd736d48f4c93f933dd194fd",
-  "recordedAt": "2026-12-26T04:08:41.796Z",
+  "baselineMain": "77a457e52ed91498c00b811cfe4cc292676625b9",
+  "recordedAt": "2026-12-26T16:37:15.296947Z",
   "sourceBlobs": {
     "compiler/reference-house/current-design/east-ground-receiving.ts": "a07298c9faba5c83ad520b37883294651a7075b7",
     "compiler/reference-house/current-design/engineering-document.ts": "135e7f96c56b22d08d9719b2b5810d4f721062a6",
@@ -10,7 +10,7 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "51fba8e499e52ce19042700f2bf6a4c4ef8f4927",
+    "project/ccr/studies/source-coverage.json": "c79570172f3c1d99d842ef239eab9a014d71516e",
     "compiler/reference-house/current-design/east-ground-warning.ts": "429819186ddae8dc04280791434ec6576a8f502c",
     "compiler/reference-house/current-design/stair-route.ts": "c2f0bf5e4ca526bbc063b6850283615207c46b94",
     "compiler/publication-drawing-v2/svg.ts": "55f7d764aed56638cc97400f69ef69a5c2c20a5b",
@@ -20,7 +20,7 @@
   },
   "cases": {
     "existing": {
-      "documentSha256": "2f401ebe65d457662be9491e11c251fabc290ac9283630738e1721c30ba30d5d",
+      "documentSha256": "632612ea668631958e6948de052198ce8918e401d6894d8390c29537564565f4",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -28,19 +28,19 @@
         "plan": "5df49bdbbc45b4f974a80935892b74b6f8a80bc30d69a5f3a8430f48d57fd292",
         "section": "71b0908e6423540fe8aceb31a081a6491dd665b14145dc4f2188990b970ebbf2"
       },
-      "reproducedAt": "2026-12-26T04:06:39.472387Z",
-      "executionStartedAt": "2026-12-26T04:06:32.776320Z",
-      "bundleSha256": "edd9d4fb2a6c90bfe6e4c3ba1112d32e4a97e86a806c970d19c00694954523bf",
+      "reproducedAt": "2026-12-26T16:36:57.611329Z",
+      "executionStartedAt": "2026-12-26T16:36:47.276657Z",
+      "bundleSha256": "27171c56aa621714085bf7dfa70c48e2ca5fbb571029a4f89a2c95e084384ef9",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 6.695703602017602,
-      "maximumChildRssKiB": 522644
+      "executionWallSeconds": 10.334348974000022,
+      "maximumChildRssKiB": 506744
     },
     "higher-rims": {
-      "documentSha256": "2581716a88e30fb679316aab48538e75483aadba4d4657135609f71a7a70255f",
+      "documentSha256": "0544058429966a7ec93a99a35cb74b0580bf1be6f4e482b34efbb9498e73c7b8",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -48,19 +48,19 @@
         "plan": "b731c6bf60a33ef84a9ff42917c6a389b41b0cbc2fb3251f6bb53d6b0184710f",
         "section": "486a7ee439cd80012a8c7062fc315df2b7cb27d948d0be7235ff1d4beea7938b"
       },
-      "reproducedAt": "2026-12-26T04:06:44.931404Z",
-      "executionStartedAt": "2026-12-26T04:06:39.474486Z",
-      "bundleSha256": "c009e1848a0d3a9543105e15ae300f92780cdcd1c9d86221fd1ab5b42b8004fc",
+      "reproducedAt": "2026-12-26T16:37:07.166006Z",
+      "executionStartedAt": "2026-12-26T16:36:58.387382Z",
+      "bundleSha256": "6702cfcad0e49c12cdc0d66591d13d081625997eee9c2b9415d4c922f424aee0",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 5.456820940016769,
-      "maximumChildRssKiB": 514688
+      "executionWallSeconds": 8.778552151999975,
+      "maximumChildRssKiB": 440372
     },
     "low-rims": {
-      "documentSha256": "744e367a213164ff1dc5e89454394aa56b81516b7df785e397c32aa8809a3394",
+      "documentSha256": "c6991c2a258271c3e1dac555cdc47cf4b3e719b00ef4149b80ae8c4df8b9ca24",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",
@@ -68,16 +68,16 @@
         "plan": "61aa652d420d788ea795e39ea8e2bc4df9ad71fb6c7c96d9797534fdaac55888",
         "section": "c9acf7d53892ad3d505ea3ff83cf7d274cb0f3a1abdcc5d8fe1c43bae40fcad2"
       },
-      "reproducedAt": "2026-12-26T04:06:50.575350Z",
-      "executionStartedAt": "2026-12-26T04:06:44.932875Z",
-      "bundleSha256": "61c77fc3aa3bc3a21010aa287353a7827309c3afc763edca1d0bd92b5683b0d7",
+      "reproducedAt": "2026-12-26T16:37:15.053404Z",
+      "executionStartedAt": "2026-12-26T16:37:07.541471Z",
+      "bundleSha256": "93222627f2df76a58956e5cae8107b29b45520b16a4658d49aa5c0bc197415c3",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 5.6423883859824855,
-      "maximumChildRssKiB": 516300
+      "executionWallSeconds": 7.511900387999958,
+      "maximumChildRssKiB": 477532
     }
   },
   "wholeRouteAdmission": "withheld",
@@ -87,47 +87,34 @@
     "regeneratedResultJsonAndSvgOutputs": 9,
     "identicalResultJsonAndSvgOutputs": 9,
     "normalReaderBindingChecks": 3,
-    "authoredDesignStagesDefaults": "Preserved all designs, stages, authored defaults, discipline identities and prior implementation entries. Ten new implementation keys only.",
+    "staleOriginalRejections": 3,
+    "authoredDesignStagesDefaults": "All three designs, stages and defaults verified exact, no authored changes. Reviewed scheduler/finite/structural source binding changes only.",
     "reviewedImplementationBindingUpdates": {
-      "compiler/reference-house/current-design/assemblies/room-lighting-direct-fitted.ts": {
-        "before": null,
-        "after": "596bf922882b0df75897543518ed7b2d31e592ae"
+      "compiler/reference-house/current-design/structural-current-finite-joint.ts": {
+        "before": "4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e",
+        "after": "d31bf745b8f54c783b15de3612a113626c27cd25"
       },
-      "compiler/reference-house/current-design/assemblies/room-lighting-direct-hall.ts": {
-        "before": null,
-        "after": "fff28ac7b5f8db53124155f8e99d30ae62930584"
+      "compiler/reference-house/current-design/structural-floor-interface-adapter.ts": {
+        "before": "1dcedb315d084683ce9f423029cc1e260e7ff34f",
+        "after": "c05086aa26928c67d26c23ae51c31c5b90c54c47"
       },
-      "compiler/reference-house/current-design/assemblies/room-lighting-drawing.ts": {
+      "compiler/reference-house/current-design/structural-floor-native-batch.ts": {
         "before": null,
-        "after": "ad2d7bbb0f74b90c01879bf6fb5faa182101c55b"
+        "after": "a3cd29f45d833c7beba23d957657bc73dde79f6e"
       },
-      "compiler/reference-house/current-design/assemblies/room-lighting-fitted-station.ts": {
-        "before": null,
-        "after": "e957850384e0aac73f4567a3b8af0bfad0fee52d"
+      "compiler/reference-house/current-design/structural-floor-section.ts": {
+        "before": "bc74cf0217b80be3e8a2a45f38211814362732ef",
+        "after": "4667f17e6c418ae3b16c3beb014d91afc1c25bd7"
+      }
+    },
+    "reviewedDisciplineBindingUpdates": {
+      "str-finite-joint-development": {
+        "before": "b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b",
+        "after": "b43f54b7e5dcc1306c8674fbdfaf4df1c88a00ffa92508605341d4caa948b4b7"
       },
-      "compiler/reference-house/current-design/assemblies/room-lighting-hall-access.ts": {
-        "before": null,
-        "after": "63d316e6c6ab6d3a5110ca94a0bf17aa28eda9d0"
-      },
-      "compiler/reference-house/current-design/assemblies/room-lighting-low-station-drawing.ts": {
-        "before": null,
-        "after": "4aa1a9bd158e8e94f3fb3a4c07461dd4d06a7524"
-      },
-      "compiler/reference-house/current-design/assemblies/room-lighting-occupied.ts": {
-        "before": null,
-        "after": "9ee365c1bd39a23cb953c007992ac79caa799ed4"
-      },
-      "compiler/reference-house/current-design/assemblies/room-lighting-photometry.ts": {
-        "before": null,
-        "after": "aaf43416dd11963ecda232177335e711c83dd17c"
-      },
-      "compiler/reference-house/current-design/assemblies/room-lighting-service.ts": {
-        "before": null,
-        "after": "36d4a7ebdf4ff85af5890fa8741129928625dd2c"
-      },
-      "compiler/reference-house/current-design/assemblies/room-lighting.ts": {
-        "before": null,
-        "after": "dd902cfdd1b582821e156d579145063c11768c5c"
+      "str-masonry-frame-comparison": {
+        "before": "8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d",
+        "after": "3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7"
       }
     },
     "exactHeadHostedHealth": "Local replay evidence only. Final integrated head requires independent protected validation.",
@@ -136,10 +123,11 @@
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json"
-    ]
+    ],
+    "schedulerMode": "Serial default (STR_FLOOR_NATIVE_WORKERS unset)."
   },
-  "integrationBaseline": "9193e906da54bd17dd736d48f4c93f933dd194fd",
-  "previousReceiptRecordedAt": "2026-12-25T14:15:36.922Z",
+  "integrationBaseline": "77a457e52ed91498c00b811cfe4cc292676625b9",
+  "previousReceiptRecordedAt": "2026-12-26T04:08:41.796Z",
   "historicalEvidence": {
     "acceptedMain": "0d9940a84ae897f5909cb67131e751c83dec3f4a",
     "failedIndependentTerritoriesHead": "124a965aa3fd2ac8c84da005cfe52da7b4d424fc",
@@ -164,11 +152,18 @@
           "after": "5d5a930ba15b076012ccbf5a7b16350cea2bdb7a"
         }
       }
+    },
+    "priorSchedulerMigrationReplay": {
+      "head": "77a457e52ed91498c00b811cfe4cc292676625b9",
+      "receiptSha256": "d54c43f1d0c231e99f702284f2de872af5ca3b19038142d2604da7433f8ca734",
+      "recordedAt": "2026-12-26T04:08:41.796Z",
+      "replayHead": "6036ede7d4e089ec2b430890a9fa02fede95a704",
+      "scope": "Prior exact historical documents, bundle pins and nine derived-output bytes retained in the named Git object."
     }
   },
-  "replayHead": "6036ede7d4e089ec2b430890a9fa02fede95a704",
-  "replayTree": "ea85fcb78520d02bf804f3d811f4d6e2f449e74c",
-  "replayCodeBaselineHead": "6036ede7d4e089ec2b430890a9fa02fede95a704",
-  "replaySource": "Ordinary CLI bundles for all three saved rim cases after ten reviewed IAS implementation additions. No warning stage in the saved rim cases.",
-  "replayWorkspaceState": "Clean replay input commit before output receipts. Each result, plan and section was extracted or rendered from its new bundle and compared with the prior main bytes."
+  "replayHead": "580e494de42ab80246f879ca9af0aa2fafd4bd1b",
+  "replayTree": "f8f4526979d45e5761dcf8dfcaf44ceaefe551c1",
+  "replayCodeBaselineHead": "580e494de42ab80246f879ca9af0aa2fafd4bd1b",
+  "replaySource": "Ordinary serial CLI bundles on three accepted source-requalified saved rim cases; no warning stage and no authored hydraulic edits.",
+  "replayWorkspaceState": "Input documents byte-identical to exact replay input commit; derived outputs produced in scratch and compared with exact prior main. No production implementation mutation."
 }
