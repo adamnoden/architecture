@@ -133,6 +133,25 @@
       "boundary": "Unadopted G43 actual editor and occupied comparison; local slide, support, restoration, photometry and independent upstream rejection. No shared selected source/binding, physical acceptance or protected escape change."
     },
     {
+      "id": "ias-room-lighting-independent-feeder-exploration",
+      "state": "bounded-study-or-rendering",
+      "decision": "project/ias/room-lighting-independent-feeder-candidate.md",
+      "entries": [
+        "project/ias/studies/room-lighting-independent-feeder-comparison.ts",
+        "project/ias/studies/room-lighting-independent-feeder-drawing.ts",
+        "project/ias/studies/room-lighting-independent-feeder-geometry.test.ts",
+        "project/ias/studies/room-lighting-independent-feeder-geometry.ts",
+        "project/ias/studies/room-lighting-independent-feeder-renewal.test.ts",
+        "project/ias/studies/room-lighting-independent-feeder-renewal.ts",
+        "project/ias/studies/room-lighting-independent-feeder-source.test.ts",
+        "project/ias/studies/room-lighting-independent-feeder-source.ts",
+        "project/ias/studies/room-lighting-independent-feeder-support.test.ts",
+        "project/ias/studies/room-lighting-independent-feeder-support.ts",
+        "project/ias/studies/room-lighting-independent-feeder.ts"
+      ],
+      "boundary": "G44 conditional sequel; current occupied and actual G43 editor/fitted/access replay, historical structural comparison, independently supported visible-crossing negative/positive local screens, complete renewal and west supply/board alternative holds. No shared engineering document, adopted geometry, protected route change or physical acceptance."
+    },
+    {
       "id": "ias-removable-study-bay",
       "state": "bounded-study-or-rendering",
       "decision": "project/ias/removable-study-bay-result.md",
