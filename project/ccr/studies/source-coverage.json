@@ -3550,7 +3550,7 @@
     "project/had/studies/inlet-indoor-routes.svg": "6b48d96f57d31c44954c0fb1ae5642fdd6692e27",
     "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "ab75ad0f9728bf7b54717c53cdfe316340987437",
     "compiler/reference-house/current-design-engineering-browser-boundary.test.ts": "3533ab5d95b025428c659291d0f48def691eb749",
-    "project/str/studies/floor-interface-proof.json": "bca9ffd3b852ebfc3035701085eb2ae5ebd8bc87",
+    "project/str/studies/floor-interface-proof.json": "79b5362716914a5b5f1bc4395cdee7681ce6a522",
     "project/str/studies/monolithic_rc_sweep.py": "589405c2b97917e002b338695be7c73f3a79078e",
     "project/str/studies/monolithic-rc-native96-proof.json": "d7866cbd8d97d86dcc896ec59168101d2e813c20",
     "project/str/studies/monolithic-rc-native96-floor.svg": "adfde50230f33af6da05227d5c8fd0452c662d0b",
@@ -3824,7 +3824,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "2b6dc01af94b392c53cb758bb8669c04355c3b17",
+    "project/ccr/studies/working-house-comparison.json": "9790940a23e96030d8d81eab86f7daaae99218e4",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3912,7 +3912,7 @@
     "project/ccr/studies/plant-pavilion-1858-result.json": "d6ca7a04d48c4ea9036e3eb20ced4c199efb16ec",
     "project/ccr/plant-pavilion-edit-result.md": "8df7e9038f7e352bc21c1459661b4ff4d9ce4e2b",
     "compiler/reference-house/current-design-plant-pavilion.test.ts": "0c2b82af050b3f39ac08919c58fdec4fe6e553e2",
-    "compiler/reference-house/current-design/structural-floor-native-batch.ts": "d09465e92d39cad8104a247ba8dbb7f8186c2b4b",
-    "compiler/reference-house/current-design/structural-floor-native-batch.py": "5e937747e77cc4d34b2b854f7b0b9ab70877d6ba"
+    "compiler/reference-house/current-design/structural-floor-native-batch.ts": "a3cd29f45d833c7beba23d957657bc73dde79f6e",
+    "compiler/reference-house/current-design/structural-floor-native-batch.py": "74578641175775e6b4380e8814bf456849a0e3bc"
   }
 }
