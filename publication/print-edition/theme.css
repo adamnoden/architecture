@@ -14,7 +14,8 @@ small { font: 9pt 'House Sans', sans-serif; letter-spacing: .08em; }
 h1 { font-size: 25pt; letter-spacing: -.025em; line-height: 1.12; margin: 2mm 0 9mm; }
 h2 { font-size: 15pt; font-style: italic; margin: 0 0 5mm; }
 sup { font-size: 65%; vertical-align: super; line-height: 0; }
-#title, #contents { padding-top: 40mm; }
+#title { padding-top: 40mm; }
+#contents { padding-top: 7mm; }
 #title h1 { font-size: 46pt; margin-bottom: 5mm; }
 #contents div { line-height: 2.1; }
 #contents span { float: right; }
@@ -35,3 +36,16 @@ figure:first-child img { width: 138mm; height: 152mm; }
 #recovery img { width: 128mm; height: 78mm; }
 figure + p { margin-top: 6mm; }
 #practice figure + p { margin-top: 3mm; }
+/* Plate-specific Print composition: reduce dead image-box space without shrinking text. */
+#title .subtitle { font-size: 16pt; margin-bottom: 7mm; }
+#installed img, #removed img { height: 106.95mm; }
+#installed figure, #removed figure { padding-top: 26mm; }
+#fixed img, #timber img { height: 138mm; }
+#fixed figure, #timber figure { padding-top: 16mm; }
+#section img, #flank img { height: 110.4mm; }
+#section figure, #flank figure { padding-top: 26mm; }
+#layers img, #junction img, #recovery img, #geography img { width: 138mm; height: 84.09375mm; }
+#junction figure { margin-top: 5mm; }
+#practice img { width: 138mm; height: 122.6667mm; }
+#practice figcaption { margin-top: 3mm; }
+#ovid p:last-of-type, #choices p:last-of-type { margin-top: 5mm; text-indent: 0; }

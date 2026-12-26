@@ -1,8 +1,12 @@
 import { composeBook, readSource, select } from './print-edition/book.js'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readFileSync, mkdtempSync, mkdirSync, writeFileSync, symlinkSync, linkSync, rmSync, realpathSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import test from 'node:test'
 import { omitPlateLabel } from './print-edition/omit-plate-label.js'
+import { createHash } from 'node:crypto'
+import { publicPrintFilename, validateVerifiedPrint, validatePrintPdfObjects, validatePrintSurface, listPrintSurface } from './print-edition/release.js'
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
 const scripts = JSON.parse(read('../package.json')).scripts as Record<string, string>
@@ -26,7 +30,7 @@ test('Print carries the argument through eight chapters before the worked exampl
   assert.equal(pages.length, [...html.matchAll(/class="leaf\b/g)].length)
   assert.ok(pages.every((p, i) => p.page === i + 1 && p.text.length > 10))
   assert.equal(pages.find(p => p.text.includes('The Reference House'))?.id, 'practice')
-  for (const [left, right] of [['installed','removed'], ['fixed','timber'], ['ground','first']]) {
+  for (const [left, right] of [['installed','removed'], ['fixed','timber'], ['ground','first'], ['section','flank']]) {
     assert.equal(index(left) % 2, 1)
     assert.equal(index(right), index(left) + 1)
   }
@@ -34,34 +38,71 @@ test('Print carries the argument through eight chapters before the worked exampl
   const provisions = Object.values(rules).flatMap(a => Object.keys(a))
   for (let i = 1; i <= 11; i++) assert.ok(provisions.includes('## ' + i + '.'))
   assert.match(html, /A house may stand for generations/)
-  assert.match(html, /Somewhere between 1595 and 1603, John Thorpe drew a line through a house\./)
+  assert.match(html, /John Thorpe’s 1595–1603 plan for Beaufort House in Chelsea probably proposed its reconstruction/)
+  const preface = read('../docs/manuscript/preface.md')
+  const opening = pages.filter(p => p.chapter === 'Preface').map(p => p.text).join('\n')
+  for (const prefix of ['A house may stand for generations', 'Architecture contains knowledge',
+    'An outsider can therefore', 'Standardisation is often']) {
+    assert.ok(opening.includes(select(preface, prefix)), 'Preserve approved passage: ' + prefix)
+  }
   assert.match(html, /Some durable inventions are agreements about where things meet\./)
   assert.match(html, /Familiarity creates the opposite risk: a choice can stop looking like a choice\./)
   assert.match(html, /selective permanence/)
   assert.match(html, /Support, safe handling, temporary weather protection and reinstatement of the seals remain to be resolved/)
-  assert.ok(pages[index('timber')].text.includes(
-    'Neither treatment is selected. A grip check for the inherited hung window-bay proposal failed. ' +
-    'The separate revised trial remains unproved under load.'
+  assert.match(pages[index('timber')].text, /Neither treatment is selected/)
+  assert.match(pages[index('timber')].text, /does not depict the separate no-lift fixing proposal/)
+  assert.match(pages[index('timber')].text, /Handling under load.*remain unproved/)
+  assert.ok(pages[index('lining')].text.includes(
+    'A dimensional screen of the window bay allowed twenty millimetres above the panel; the assumed grip required twenty-five, ' +
+    'and neither the side joint nor the space behind would admit it. A longer lift would not supply that initial grip. No specimen was made or tested.'
   ))
   assert.ok(pages[index('lining')].text.includes(
-    'The inherited hung arrangement was rejected for the prototype. ' +
-    'The preferred revision for a guarded full-scale dry trial sits on independent lower supports, ' +
-    'uses five accessible screws and two ordinary pulls, and requires no lift. ' +
-    'Handling under load and the appearance of the revised detail remain unproved.'
+    'That hung arrangement was rejected for a prototype. ' +
+    'A separate proposal for a guarded full-scale dry trial rests on independent lower supports and is released by ' +
+    'five accessible screws and two ordinary pulls, with no lift. ' +
+    'Neither handling under load nor the appearance of this detail has been established. ' +
+    'On the mapped face, the fixed treatment provides equivalent access to the identified services through its own screwed cover.'
   ))
   assert.match(html, /one unbuilt house/)
   assert.match(html, /unoccupied void/)
-  assert.match(html, /final height remain unresolved/)
+  assert.match(html, /final heights remain unresolved/)
   assert.match(html, /conventional dry floors/)
-  assert.match(html, /hydraulic performance are not established/)
+  assert.ok(pages[index('choices')].text.includes(
+    'A north route for ordinary runoff and an east fallback beneath the dry gallery for a blocked north mouth ' +
+    'are under study, but have not yet been reconciled with the plans shown here. ' +
+    'The fallback must make a blockage visible, protect the dry approaches and lead water safely beyond the house. ' +
+    'Until its final discharge, independence under failure and hydraulic performance are established, ' +
+    'the court and site arrangement must not depend upon it.'
+  ))
   assert.doesNotMatch(html, /github\.com|Appendix|Revision|Reader.s Guide|https?:/)
   const plates = JSON.parse(read('print-edition/plates.json'))
   assert.deepEqual(pages.map(p => p.plate).filter(Boolean), plates.map((a: {name: string}) => a.name))
   assert.equal(plates.length, 13)
-  for (const i of [2, 6, 9]) assert.equal(plates[i].crop, plates[i + 1].crop)
+  for (const i of [2, 6, 9, 11]) assert.equal(plates[i].crop, plates[i + 1].crop)
   assert.match(read('print-edition/prepare.ts'), /selected-opening-renewal\.svg/)
   assert.doesNotMatch(read('print-edition/prepare.ts'), /window-replacement-access|window-replacement-head-jamb-sill/)
   assert.match(read('../.github/workflows/validate-pr.yml'), /python3 publication\/print-edition\/verify\.py/)
+})
+
+test('Print retains the approved bridge, domestic comparison, adverse precedent and honest application', () => {
+  const { pages } = composeBook()
+  const chapter = (id: string) => pages.filter(p => p.chapter === id).map(p => p.text).join('\n')
+  assert.match(chapter('Preface'), /The shape of the problem can survive all of that improvement untouched\.\s+In a building, the distinction becomes clearest when something needs to be repaired\./)
+  for (const phrase of ['ISO 20887', 'NEXT21', 'Hiroyuki Sasakura', 'lost kitchen access',
+    'temporary accommodation', 'not a controlled trial', 'from isolation to restored use',
+    'excellent conventional construction at equal performance', 'area, material and cost reserved beforehand']) {
+    assert.ok(chapter('1').includes(phrase), phrase)
+  }
+  assert.match(chapter('2'), /maintenance savings cannot be presumed to return through the sale price/)
+  assert.match(chapter('3'), /first be assessed for repair in place or renewal of its worn members/)
+  assert.match(chapter('7'), /money, authority to alter it or access to a competent trade/)
+  for (const phrase of ['favourable conditions', 'earlier drawing set', 'walk-in wardrobe',
+    'detached wet-service pavilion are not incorporated', 'If a simpler arrangement gives better rooms']) {
+    assert.ok(chapter('8').includes(phrase), phrase)
+  }
+  assert.ok(pages.find(p => p.id === 'choices')?.text.endsWith(
+    'One day someone who has never met the architect will need to take a window out of a wall. ' +
+    'What they ought to find is the freedom to replace it, and a wall worth keeping.'))
 })
 
 test('Print refuses drift, ambiguous extracts, reordered plates, broken spreads and lost notes', () => {
@@ -75,10 +116,11 @@ test('Print refuses drift, ambiguous extracts, reordered plates, broken spreads 
   assert.throws(alter('part-i.md', ' ', '  '), /Print source|anchor/)
   assert.throws(alter('argument.md', '@study-fixed', '@study-timber'), /plate order/)
   assert.throws(alter('argument.md', '## installed', '## insert\n\nExtra text\n\n## installed'), /must face/)
+  assert.throws(alter('closing.md', '## section', '## insert\n\nExtra text\n\n## section'), /must face/)
   assert.throws(alter('argument.md', '[5]', ''), /notes/)
 })
 
-test('public releases and failure-path artifacts allow only the standard and primer PDFs', () => {
+test('Pages admits only the verified rendered Print draft; failure artifacts remain Technical and Primer only', () => {
   const full = 'publication/dist/ovids-house.pdf'
   const primer = 'publication/dist/ovids-house-primer.pdf'
   const validate = read('../.github/workflows/validate-pr.yml')
@@ -86,10 +128,119 @@ test('public releases and failure-path artifacts allow only the standard and pri
   assert.ok(artifacts.includes("hashFiles('" + full + "', '" + primer + "')"))
   assert.deepEqual(artifacts.split(/\n/).map(line => line.trim()).filter(line => line.startsWith('publication/')), [full, primer])
   assert.doesNotMatch(artifacts, /\*|print-edition/)
+  assert.match(validate, /test ! -e publication\/dist\/ovids-house-print-edition\.pdf/)
   const pages = read('../.github/workflows/docs-pages.yml')
-  assert.doesNotMatch(pages, /publication\/dist\/[^\s]*\*|print-edition/)
-  assert.match(pages, /publication\/dist\/ovids-house\.pdf/)
-  assert.match(pages, /publication\/dist\/ovids-house-primer\.pdf/)
+  assert.doesNotMatch(pages, /publication\/dist\/[^\s]*\*|cp\s+[^\n]*\.proof\//)
+  const build = pages.split('- name: Build and verify isolated public Print Edition draft')[1].split('- name:')[0]
+  assert.ok(build.indexOf('rm -rf -- publication/.proof/print-edition') < build.indexOf('npm run publication:build:print-edition'))
+  assert.ok(build.indexOf('npm run publication:build:print-edition') < build.indexOf('python3 publication/print-edition/verify.py'))
+  assert.ok(build.indexOf('normalize-pdf-destinations.ts') < build.indexOf('python3 publication/print-edition/verify.py'))
+  assert.match(build, /test ! -e publication\/dist\/ovids-house-print-edition\.pdf/)
+  const ordinary = pages.split('- name: Assemble Pages artifact')[1].split('- name:')[0]
+  assert.deepEqual(ordinary.split(/\n/).map(line => line.trim()).filter(line => line.startsWith('cp ')), [
+    'cp ' + full + ' .vitepress/dist/ovids-house.pdf',
+    'cp ' + primer + ' .vitepress/dist/ovids-house-primer.pdf'
+  ])
+  const assemble = pages.split('- name: Assemble verified public Print Edition draft')[1].split('- name:')[0]
+  assert.match(assemble, /node --import tsx publication\/print-edition\/release\.ts/)
+  assert.match(assemble, /check_public_pdf \.vitepress\/dist\/ovids-house-print-edition\.pdf/)
+  assert.ok(pages.indexOf('- name: Assemble admitted Family Bath preview') < pages.indexOf('- name: Assemble verified public Print Edition draft'))
+  assert.ok(pages.indexOf('- name: Assemble verified public Print Edition draft') < pages.indexOf('- name: Upload Pages artifact'))
+  const nav = read('../.vitepress/config.ts').split("text: 'PDF'")[1]
+  assert.ok(nav.indexOf("text: 'Print Edition · draft'") < nav.indexOf("text: 'Technical Edition'"))
+  assert.ok(nav.indexOf("text: 'Technical Edition'") < nav.indexOf("text: 'Primer · short introduction'"))
+  assert.match(nav, /\$\{projectIdentity.slug\}-print-edition\.pdf/)
+})
+
+test('Print draft release binds exact verified PDF, current dynamic leaves and artwork', () => {
+  const expected = composeBook()
+  assert.match(expected.pages[0].text, /Draft reading proof/)
+  assert.doesNotMatch(expected.pages[0].text, /Private reading proof/)
+  const plates = JSON.parse(read('print-edition/plates.json'))
+  const hash = (value: Buffer | string) => createHash('sha256').update(value).digest('hex')
+  const bytes = (value: unknown) => Buffer.from(JSON.stringify(value))
+  // Only a synthetic prefix here; actual rendered-page verification is unchanged.
+  const pdf = Buffer.from('%PDF-1.7\nsynthetic test')
+  const receipt = {
+    edition: 'Print Edition', maturity: 'private reading proof', trim: { widthMm: 176, heightMm: 250 },
+    pages: expected.pages, manuscriptSha256: hash(expected.html), inputs: Object.fromEntries(expected.snapshot), assets: plates
+  }
+  const proof = (value: typeof receipt, rendered = pdf) => {
+    const receiptBytes = bytes(value)
+    return { receiptBytes, verified: bytes({ pages: expected.pages.length, pdfSha256: hash(rendered), receiptSha256: hash(receiptBytes) }) }
+  }
+  const good = proof(receipt)
+  assert.equal(validateVerifiedPrint(pdf, good.receiptBytes, good.verified, expected, plates), hash(pdf))
+  const continuation = receipt.pages.find(page => page.chapter && 'title' in page && page.title === undefined)
+  assert.ok(continuation, 'Expected an authored continuation without a title')
+  assert.ok(Object.hasOwn(continuation, 'title'), 'In-memory authored continuation has an optional undefined title')
+  const wireContinuation = JSON.parse(good.receiptBytes.toString()).pages.find((page: {id: string}) => page.id === continuation.id)
+  assert.ok(wireContinuation && !Object.hasOwn(wireContinuation, 'title'), 'JSON receipt omits the undefined title')
+  assert.throws(() => validateVerifiedPrint(Buffer.concat([pdf, Buffer.from('drift')]), good.receiptBytes, good.verified, expected, plates), /stale/)
+  assert.throws(() => validateVerifiedPrint(pdf, Buffer.concat([good.receiptBytes, Buffer.from(' ')]), good.verified, expected, plates), /stale/)
+  for (const changed of [
+    { ...receipt, pages: receipt.pages.slice(1) },
+    { ...receipt, pages: receipt.pages.map(page => page.id === continuation.id ? { ...page, title: null } : page) },
+    { ...receipt, pages: receipt.pages.map(page => page.id === continuation.id ? { ...page, title: 'Invented title' } : page) },
+    { ...receipt, manuscriptSha256: 'wrong' },
+    { ...receipt, inputs: {} },
+    { ...receipt, assets: plates.slice(1) },
+    { ...receipt, trim: { widthMm: 210, heightMm: 297 } }
+  ]) {
+    const correlated = proof(changed)
+    assert.throws(() => validateVerifiedPrint(pdf, correlated.receiptBytes, correlated.verified, expected, plates))
+  }
+})
+
+test('Print PDF inspection and Pages surface refuse private proof and action leakage', () => {
+  const normal = { qpdf: [{ jsonversion: 2 }, { 'obj:1 0 R': { value: { '/Type': '/Catalog', '/OpenAction': ['1 0 R', '/Fit'] } } }], attachments: {} }
+  validatePrintPdfObjects(normal, 'Title: Ovid’s House')
+  for (const injected of [
+    { '/EmbeddedFiles': {} }, { '/Type': '/Filespec' }, { '/S': '/Launch' },
+    { '/S': '/JavaScript' }, { '/URI': 'u:file:///home/runner/work/book.html' },
+    { '/Title': 'u:publication/.proof/print-edition/work/receipt.json' }
+  ]) assert.throws(() => validatePrintPdfObjects({ ...normal, qpdf: [...normal.qpdf, injected] }, 'Title: draft'))
+  assert.throws(() => validatePrintPdfObjects(normal, 'XMP: file:///workspace/private'), /metadata/)
+  assert.throws(() => validatePrintPdfObjects({ ...normal, attachments: { proof: {} } }, ''), /attachment/)
+  const existing = ['index.html', 'ovids-house.pdf', 'ovids-house-primer.pdf', 'dataplate.json', 'door.html', 'assets', 'assets/ade-door', 'assets/ade-door/plan.js']
+  validatePrintSurface(existing, false)
+  validatePrintSurface([...existing, publicPrintFilename], true)
+  for (const leaked of ['publication/.proof', 'publication/.proof/print-edition/work/receipt.json',
+    'print-edition/verified.json', 'print-edition/book.html', 'assets/' + publicPrintFilename,
+    'receipt.json', 'verified.json', 'work/book.html', 'book.html', 'fonts.css', 'images', 'fonts', 'vivliostyle']) {
+    assert.throws(() => validatePrintSurface([...existing, publicPrintFilename, leaked], true), /Unexpected Print/)
+    assert.throws(() => validatePrintSurface([...existing, leaked], false), /Unexpected Print/)
+  }
+  assert.throws(() => validatePrintSurface([...existing, publicPrintFilename], false))
+  assert.throws(() => validatePrintSurface(existing, true))
+  for (const path of ['/absolute', '../private', 'assets/../private', 'assets\\\\private', 'assets//private']) {
+    assert.throws(() => validatePrintSurface([...existing, path], false), /Unsafe Pages path/)
+  }
+  assert.throws(() => validatePrintSurface([...existing, 'index.html'], false), /Duplicate Pages path/)
+})
+
+test('Print Pages filesystem walk rejects external symlinks and aliased files', () => {
+  const temporary = mkdtempSync(join(realpathSync(tmpdir()), 'print-pages-surface-'))
+  try {
+    const site = join(temporary, 'site'), privateDir = join(temporary, 'private')
+    mkdirSync(site); mkdirSync(privateDir)
+    writeFileSync(join(site, 'index.html'), '<html>public</html>')
+    writeFileSync(join(privateDir, 'receipt.json'), 'private')
+    assert.deepEqual(listPrintSurface(site), ['index.html'])
+    const alias = join(site, 'alias')
+    symlinkSync(privateDir, alias, 'dir')
+    assert.throws(() => listPrintSurface(site), /Noncanonical Pages entry/)
+    rmSync(alias)
+    symlinkSync(join(privateDir, 'receipt.json'), alias, 'file')
+    assert.throws(() => listPrintSurface(site), /Noncanonical Pages entry/)
+    rmSync(alias)
+    linkSync(join(privateDir, 'receipt.json'), alias)
+    assert.throws(() => listPrintSurface(site), /Noncanonical Pages entry/)
+    rmSync(alias)
+    mkdirSync(join(site, 'assets'))
+    writeFileSync(join(site, 'assets/receipt.json'), 'private')
+    assert.throws(() => validatePrintSurface(listPrintSurface(site), false), /Unexpected Print/)
+  } finally { rmSync(temporary, { recursive: true, force: true }) }
 })
 
 test('print label omission preserves all other bytes and fails closed on ambiguous selection', () => {

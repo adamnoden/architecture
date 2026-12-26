@@ -108,6 +108,32 @@ jobs:
             fi
           done
 
+      - name: Build and verify isolated public Print Edition draft
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Rebuild in the isolated proof workspace; never reuse a prior PDF or receipt.
+          rm -rf -- publication/.proof/print-edition
+          npm run publication:build:print-edition
+          proof=publication/.proof/print-edition/ovids-house-print-edition.pdf
+          source "$RUNNER_TEMP/public-pdf-check.sh"
+          if check_public_pdf "$proof" && qpdf --check "$proof"; then
+            printf 'Compatible as built, preserving original Print bytes: %s\n' "$proof"
+          else
+            node --import tsx publication/scripts/normalize-pdf-destinations.ts "$proof"
+            check_public_pdf "$proof"
+            qpdf --check "$proof"
+          fi
+          # The final bytes, including any compatibility normalization, must
+          # pass every existing trim, text, folio and vector-plate check.
+          python3 publication/print-edition/verify.py
+          pdftotext -layout "$proof" "$RUNNER_TEMP/print-edition-proof.txt"
+          if grep -E 'Legacy Doctrine Register Crosswalk|Reference House Implementation Schedule|Appendix [ABC]' "$RUNNER_TEMP/print-edition-proof.txt"; then
+            echo 'Print Edition contains a Technical Edition appendix heading.' >&2
+            exit 1
+          fi
+          test ! -e publication/dist/ovids-house-print-edition.pdf
+
       - name: Check publication PDF metadata
         run: npm run publication:metadata:check
 
@@ -129,6 +155,12 @@ jobs:
 
       - name: Assemble admitted Family Bath preview
         run: python3 scripts/assemble-family-bath-pages.py .vitepress/dist
+
+      - name: Assemble verified public Print Edition draft
+        run: |
+          node --import tsx publication/print-edition/release.ts
+          source "$RUNNER_TEMP/public-pdf-check.sh"
+          check_public_pdf .vitepress/dist/ovids-house-print-edition.pdf
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

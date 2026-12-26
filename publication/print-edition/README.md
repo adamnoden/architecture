@@ -1,6 +1,6 @@
 # Print Edition
 
-This is a private B5 reading edition. The argument for selective permanence
+This is a B5 reading edition, released on Pages only as a labelled public draft. The argument for selective permanence
 comes first. The unbuilt house in chapter eight is one application. The
 Technical Edition and Primer retain their own adapters and release paths.
 
@@ -29,5 +29,9 @@ Run from the repository root with the publication dependencies and Poppler.
 Inspect every page at 176 × 250 mm, especially matched spreads, line weights
 and captions. The private directory publication/.proof/print-edition contains
 the PDF, work/receipt.json and the verified PDF and receipt digests in
-verified.json. These are reading proofs only. Do not put them in Pages,
-public artifacts or a print order.
+verified.json. These remain the isolated reading-proof workspace; do not publish the work,
+receipt, verified.json, sources or intermediate files. The owner authorizes only
+the final verified rendered PDF in Pages, under `Print Edition · draft`, before
+the Technical Edition and Primer. Pages rebuilds it from current sources,
+verifies the final bytes and copies only that PDF. No other release, construction
+admission or print order is authorized.

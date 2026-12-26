@@ -3,7 +3,7 @@
     "name": "selective-permanence-platform",
     "path": "docs/manuscript/figures/selective-permanence-platform.svg",
     "sha256": "d36f3569ba8e0662242af76c44b29ef91eb177ec678a6c20a1f3d29a2c553b28",
-    "printSha256": "d36f3569ba8e0662242af76c44b29ef91eb177ec678a6c20a1f3d29a2c553b28",
+    "printSha256": "92950f5d90ee7c8edc089f7132adf3c035ea039dab03e8ed9e297b77f36dd223",
     "crop": "0 0 128 78"
   },
   {
@@ -17,17 +17,17 @@
     "name": "window-in-place",
     "path": "project/oas/studies/selected-opening-renewal.svg",
     "sha256": "944bd27f635fd5e02607ee2b37084653a0e2cd5dbf99afb3b5dfc3aa8fa2a2f3",
-    "printSha256": "7800cd90bb62f3af377040b0d520b12a0dab55ec52c8afa0996746bc35e25963",
+    "printSha256": "9a458829cac913578229a102d9f07ef050741d5ea345e11b9bd78896f97ac8e5",
     "composition": "Selected source rectangles; diagrammatic page translation, callout labels; no carrying route",
-    "crop": "0 0 400 360"
+    "crop": "0 15 400 310"
   },
   {
     "name": "window-removed",
     "path": "project/oas/studies/selected-opening-renewal.svg",
     "sha256": "944bd27f635fd5e02607ee2b37084653a0e2cd5dbf99afb3b5dfc3aa8fa2a2f3",
-    "printSha256": "fc336e969e29c2faf8fe8339a81124235114fa9666d04a0db3575626ab0e5249",
+    "printSha256": "34ec1fdd7fbe810f046d0a7979bff35338e3e4e3d48f82dca57cc6a14030f46d",
     "composition": "Selected source rectangles; masonry and frame shown separately at matched scale; no carrying route",
-    "crop": "0 0 400 360"
+    "crop": "0 15 400 310"
   },
   {
     "name": "failure-architecture-sequence",
@@ -50,7 +50,7 @@
     "composition": "project/ias/studies/crafted-study-eye-level-day.svg",
     "sourceSha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
     "sha256": "a8e70db7a981eb1feefd2bbdd8946809f519b6572dce0dd0875d71315c4bebfc",
-    "printSha256": "a8e70db7a981eb1feefd2bbdd8946809f519b6572dce0dd0875d71315c4bebfc",
+    "printSha256": "9d0c0399a9f5d32a15b7cda70df29dd177a99d57612f2475b046614fbc31e23f",
     "crop": "0 0 1000 1000"
   },
   {
@@ -60,15 +60,15 @@
     "composition": "project/ias/studies/crafted-study-eye-level-day.svg",
     "sourceSha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
     "sha256": "d6e471152dff1d8bef425c37ea0825f5a5ead963f4cc84bf8bd8dad11607a25c",
-    "printSha256": "d6e471152dff1d8bef425c37ea0825f5a5ead963f4cc84bf8bd8dad11607a25c",
+    "printSha256": "c7574fea17456e8d8ee645aacaaafc9789e2aabd3ce255cb01fbaae568b4ef31",
     "crop": "0 0 1000 1000"
   },
   {
     "name": "south-east",
     "path": "public/drawings/exterior-isometrics/south-east.svg",
     "sha256": "9f8a599a7792bd448eb9ce7805ccfeeb5058283c7064facd77f60e5e1c6ae6c7",
-    "printSha256": "a1d4e837b31b0364afa56fd87131cdd5d241cccdbe43ba688c2823244a5f91f6",
-    "crop": "0 0 420 390"
+    "printSha256": "f688d7b327dc65062069de21686ae4ce61549fec7bdf860a3105ff7372261f1f",
+    "crop": "30 35 360 320"
   },
   {
     "name": "ground-plan",
@@ -77,7 +77,7 @@
     "omittedLabels": [
       "scale-label"
     ],
-    "printSha256": "3d8b6d516b58c37765b13c4184471f48d6e5325fb4d3e181d0a5e48d735526e0",
+    "printSha256": "79ebdc720a2511e7893e7d30b046a4c0b69d906ae0e5ba8f1196d17546a618de",
     "crop": "0 0 168 176"
   },
   {
@@ -87,7 +87,7 @@
     "omittedLabels": [
       "scale-label"
     ],
-    "printSha256": "74e46762f8221802626e4cf6c42340bf9db485eac1b0c1ba89ad994aee9e586c",
+    "printSha256": "691b9af7249b45317b77d07b30fff313c1fd08b4d013cd83bbabdd1322535c9a",
     "crop": "0 0 168 176"
   },
   {
@@ -101,8 +101,8 @@
       "foundation-key",
       "scale-label"
     ],
-    "printSha256": "9e79c06f6efeba5325d0e25c48e5d18537ac7441bf1ce12874883abfd61d77d1",
-    "crop": "0 0 145 190"
+    "printSha256": "b2a4fc2812ccb82dcc65d62ed5941ad9811d70f1a0bc45a70aa2bf113feffeef",
+    "crop": "0 52 145 116"
   },
   {
     "name": "service-section",
@@ -110,7 +110,7 @@
     "view": "SERVICE-SECTION",
     "sourceSha256": "752714952bf7485bfdfbb595241953f2a78374623268967aba22286d9e7403bd",
     "sha256": "7104aaa8edb9fc8b52c7e916ce28dedfba8a60b6748644d8caa86acd800439b2",
-    "printSha256": "76903627f14ee16c2412c4340f575515a5f257086a9f99fc4029a601255bd248",
+    "printSha256": "364d9b9c1e14cb0684af0194e50480b9f36b5cb1f3a68c46b7911809061d57c0",
     "omittedLabels": [
       "scale-label",
       "ridge-key",
@@ -118,6 +118,6 @@
       "riser-key",
       "foundation-key"
     ],
-    "crop": "0 0 145 190"
+    "crop": "0 52 145 116"
   }
 ]

@@ -88,14 +88,14 @@ export function composeBook(read: Reader = readSource) {
       contents.map(l => l.chapter).join() !== 'Preface,1,2,3,4,5,6,7,8,Notes') throw new Error('Print chapter order')
   const plates = leaves.filter(l => l.plate)
   if (plates.map(l => l.chapter + ':' + l.plate).join() !== sequence.join()) throw new Error('Print plate order')
-  for (const first of ['window-in-place', 'study-fixed', 'ground-plan']) {
+  for (const first of ['window-in-place', 'study-fixed', 'ground-plan', 'principal-section']) {
     const i = plates.findIndex(l => l.plate === first)
     if (plates[i].page % 2 || plates[i + 1].page !== plates[i].page + 1) throw new Error('Print pair must face: ' + first)
   }
   const toc = contents.map(l => '<div><span>' + l.page + '</span>' +
-    (l.chapter === 'Notes' ? 'Notes' : l.title) + '</div>').join('')
+    l.title + '</div>').join('')
   const front = [
-    {id: 'title', body: '<h1>Ovid’s House</h1><small>Print Edition</small>', page: 1},
+    {id: 'title', body: '<h1>Ovid’s House</h1><p class="subtitle">An argument for selective permanence</p><small>Draft reading proof</small>', page: 1},
     {id: 'contents', body: '<h1>Contents</h1>' + toc, page: 2}
   ].map(l => ({...l, chapter: '', plate: ''}))
   const pages = [...front, ...leaves]
