@@ -9,8 +9,8 @@
     "label": "had-receiving-stations-20261226"
   },
   "claimedAt": "2026-12-26T18:41:48.166Z",
-  "heartbeatAt": "2026-12-26T18:41:48.166Z",
-  "expiresAt": "2026-12-26T20:41:48.166Z",
+  "heartbeatAt": "2026-12-26T18:59:51.049Z",
+  "expiresAt": "2026-12-26T20:59:51.049Z",
   "branch": "work/had-receiving-stations-20261226",
   "note": "Owner-directed G112 successor; +125 east Plant jamb, independent west dry receiving station. No IAS/shared design edits or protected run.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "next": "Review exact held G112; reauthor independently supplied dry host and separate renewable end stations/all circuits, wet trunk fitting and positive capture, independent wet dry access, emitter and old duty retirement with site/receiver; Wick IAS STR CCR coordinate before selection.",
       "blocker": "No complete operation: feeder receiver 18900 mm2 aisle overlap, rigid withdrawal deficits, PV crossing, wet approach 179/94 mm short, emitter pull conflict, actual supports pressure drainage/site held. No protected run or adoption."
     }
+  },
+  "checkpoint": {
+    "evidence": "07dcff2b125c1174fb4e59a9f3f2ff4902e51544 tree 345d4fffd2d055b42bbb22d4cbee9b856e11350f; 21 G113 +25 G112 +16 native tests, typecheck, byte exact replay, 3 fresh-eye reviews culminating final PNG review; #1477 comment 8100827186; #1614 comment 8100827404",
+    "next": "Wick/IAS/STR review exact held comparison, independent wet access around retained cold and arrivals, +199.5 clear east rest lower bound, dry >=850 separately occupied station and independent receiver/feeder; complete isolation/capture and actual site drainage evidence.",
+    "blocker": "No complete operation. Wet +125 local only, continuity -179.003, upper rest -153, no catchment upstand. Dry sidecar -25 common body, -175 separate actor+receiver, frontage -109 target; no actual site, supply, fitting, rating or structural approval. No merge or adoption."
   }
 }
