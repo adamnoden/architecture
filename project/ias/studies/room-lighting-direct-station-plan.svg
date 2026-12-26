@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1015" viewBox="0 0 1500 1015"><title>Direct Study outlet – local and whole-path comparison</title><style>text{fill:#333831;font-family:DejaVu Sans,Arial,sans-serif}.title{font:39px Georgia,serif}.head{font:24px Georgia,serif}.body{font-size:15px}.small{font-size:12px;fill:#596056}.key{font-size:15px;font-weight:bold}.hold{font-size:14px;fill:#994631;font-weight:bold}.fine{stroke:#747b70;stroke-width:1;fill:none}.wall{fill:#ded6c5;stroke:#887e6c;stroke-width:1}.floor{fill:#fffef8;stroke:#bec0b5}.old{stroke:#8b8e84;stroke-dasharray:5 4;stroke-width:1.4;fill:none}.oldRoute{stroke:#8197ae;stroke-opacity:.27;stroke-linecap:round;stroke-linejoin:round;fill:none}.newRoute{stroke:#7da483;stroke-opacity:.36;stroke-linecap:round;stroke-linejoin:round;fill:none}.pathOld{stroke:#637e94;stroke-dasharray:5 4;stroke-width:1.4;fill:none}.pathNew{stroke:#3f704f;stroke-width:1.7;fill:none}.bodybox{fill:#bed0c8;stroke:#345d51;stroke-width:1.3}.furniture{fill:#c8bba6;stroke:#7c6f5e}.worker{fill:#b7c8d5;fill-opacity:.48;stroke:#496b83;stroke-width:1.5;stroke-dasharray:5 3}.presenter{fill:#e8bfac;fill-opacity:.67;stroke:#b05a40;stroke-width:1.5}.turn{fill:#e7cc95;fill-opacity:.63;stroke:#9d7228;stroke-width:1.6}.trim{fill:#a43f29;stroke:#a43f29}.lead{fill:none;stroke:#376f6a;stroke-width:1.7;stroke-dasharray:3 3}.mark{fill:#d28e47;stroke:#795320}.door{fill:none;stroke:#94724d;stroke-width:1.7}</style><rect width="1500" height="1015" fill="#f7f5ee"/><text x="44" y="56" class="title" text-anchor="start">Direct to the rear port</text>
+<text x="44" y="82" class="body" text-anchor="start">Study / hall · full outlet relocation · source-fed comparison, not adoption</text>
+<text x="1454" y="56" class="small" text-anchor="end">OVID’S HOUSE / IAS</text>
+<path d="M44 105L1454 105" class="fine"/>
+<text x="44" y="140" class="head" text-anchor="start">01   Local working and capture reservations</text>
+<text x="44" y="163" class="small" text-anchor="start">Plan · millimetres · retained room bands, explicit furniture sensitivity</text>
+<defs><clipPath id="local"><rect x="48" y="185" width="650" height="665"/></clipPath></defs><g clip-path="url(#local)">
+<rect x="271.13" y="1196.87" width="810.71" height="14.25" class="floor"/>
+<rect x="81.13" y="1051.16" width="1000.71" height="145.71" class="floor"/>
+<rect x="81.13" y="1006.87" width="668.21" height="44.29" class="floor"/>
+<rect x="66.88" y="706.79" width="682.46" height="300.08" class="floor"/>
+<rect x="66.88" y="564.88" width="544.11" height="141.91" class="floor"/>
+<rect x="1077.56" y="1023.85" width="54.63" height="293.55" class="wall"/>
+<rect x="1077.56" y="905.1" width="54.63" height="127.3" class="wall"/>
+<rect x="1077.56" y="679.47" width="54.63" height="44.17" class="wall"/>
+<rect x="745.06" y="679.47" width="54.63" height="352.93" class="wall"/>
+<rect x="768.1" y="1000.81" width="341.05" height="54.63" class="wall"/>
+<rect x="629.76" y="656.44" width="479.39" height="54.63" class="wall"/>
+<rect x="606.72" y="537.57" width="54.63" height="150.46" class="wall"/>
+<rect x="-39.4" y="514.53" width="329.18" height="54.63" class="wall"/>
+<rect x="494.97" y="514.53" width="143.33" height="54.63" class="wall"/>
+<rect x="1647.56" y="679.47" width="55.34" height="637.92" class="wall"/>
+<rect x="1670.6" y="656.44" width="115.42" height="55.34" class="wall"/>
+<rect x="1991.22" y="656.44" width="186.67" height="55.34" class="wall"/>
+<rect x="2146.31" y="655.72" width="54.63" height="661.67" class="wall"/>
+<rect x="2146.31" y="-660.02" width="54.63" height="1110.55" class="wall"/>
+<rect x="2169.35" y="680.19" width="234.17" height="54.63" class="wall"/>
+<rect x="2608.72" y="680.19" width="210.42" height="54.63" class="wall"/>
+<rect x="2169.35" y="407.06" width="91.67" height="54.63" class="wall"/>
+<rect x="2555.29" y="407.06" width="263.86" height="54.63" class="wall"/>
+<rect x="2169.35" y="-187.4" width="649.8" height="131.93" class="wall"/>
+<rect x="-39.4" y="-816.66" width="744.8" height="54.63" class="wall"/>
+<rect x="910.6" y="-816.66" width="98.21" height="54.63" class="wall"/>
+<rect x="1754.32" y="-691.97" width="174.21" height="72.44" class="wall"/>
+<rect x="2133.72" y="-691.97" width="317.3" height="72.44" class="wall"/>
+<rect x="2656.22" y="-691.97" width="162.92" height="72.44" class="wall"/>
+<rect x="977.22" y="-1541.15" width="131.93" height="1017.92" class="wall"/>
+<rect x="1670.6" y="-1541.15" width="131.93" height="1017.92" class="wall"/>
+<rect x="629.76" y="-816.66" width="45.13" height="1142.97" class="wall"/>
+<rect x="629.76" y="281.19" width="45.13" height="45.13" class="wall"/>
+<rect x="1863.57" y="281.19" width="62.88" height="45.13" class="wall"/>
+<rect x="2131.65" y="281.19" width="62.88" height="45.13" class="wall"/>
+<rect x="2192.39" y="-595.78" width="626.76" height="131.93" class="wall"/>
+<rect x="2146.31" y="-472.4" width="131.93" height="293.55" class="wall"/>
+<rect x="-39.4" y="1206.84" width="1219.8" height="110.56" class="wall"/>
+<rect x="1599.35" y="1206.84" width="1219.8" height="110.56" class="wall"/>
+<rect x="-39.4" y="-1541.15" width="1082.05" height="110.56" class="wall"/>
+<rect x="1737.1" y="-1541.15" width="1082.05" height="110.56" class="wall"/>
+<rect x="-39.4" y="-1439.14" width="110.56" height="2654.54" class="wall"/>
+<rect x="2708.59" y="382.6" width="110.56" height="832.79" class="wall"/>
+<rect x="2708.59" y="-1439.14" width="110.56" height="1497.79" class="wall"/>
+<rect x="867.97" y="299.48" width="312.43" height="110.56" class="wall"/>
+<rect x="1599.35" y="299.48" width="312.43" height="110.56" class="wall"/>
+<rect x="867.97" y="-633.78" width="174.68" height="110.56" class="wall"/>
+<rect x="1737.1" y="-633.78" width="174.68" height="110.56" class="wall"/>
+<rect x="867.97" y="-531.77" width="110.56" height="839.8" class="wall"/>
+<rect x="1801.22" y="-531.77" width="110.56" height="839.8" class="wall"/>
+<rect x="612.66" y="-853.47" width="83.13" height="128.25" class="wall"/>
+<rect x="612.66" y="-1478.81" width="83.13" height="121.84" class="wall"/>
+<rect x="634.03" y="-450.91" width="70.06" height="80.75" class="wall"/>
+<rect x="120.44" y="1004.38" width="380" height="166.25" class="wall"/>
+<rect x="805.03" y="852.97" width="267.19" height="142.5" class="wall"/>
+<rect x="2035.88" y="1020.41" width="85.5" height="124.69" class="wall"/>
+<rect x="1698.63" y="1055.44" width="68.88" height="111.63" class="wall"/>
+<rect x="2209.25" y="213.5" width="180.5" height="180.5" class="wall"/>
+<rect x="2197.38" y="30.63" width="130.63" height="166.25" class="wall"/>
+<rect x="66.88" y="-1430" width="71.25" height="178.13" class="wall"/>
+<rect x="154.88" y="-1275.63" width="201.88" height="451.25" class="wall"/>
+<rect x="154.88" y="-1352.81" width="71.25" height="71.25" class="wall"/>
+<rect x="520.03" y="-1192.5" width="451.25" height="178.13" class="wall"/>
+<rect x="891.13" y="-1002.5" width="71.25" height="71.25" class="wall"/>
+<rect x="1983.63" y="-1133.13" width="190" height="285" class="wall"/>
+<rect x="1864.88" y="-978.75" width="118.75" height="118.75" class="wall"/>
+<rect x="1864.88" y="-1121.25" width="118.75" height="118.75" class="wall"/>
+<rect x="2173.63" y="-978.75" width="118.75" height="118.75" class="wall"/>
+<rect x="2173.63" y="-1121.25" width="118.75" height="118.75" class="wall"/>
+<rect x="2031.13" y="-1434.87" width="213.75" height="142.5" class="wall"/>
+<rect x="2518" y="-1434.87" width="142.5" height="142.5" class="wall"/>
+<rect x="2558.49" y="-913.44" width="154.38" height="154.38" class="wall"/>
+<rect x="2678.31" y="-1397.22" width="34.44" height="53.2" class="wall"/>
+<rect x="66.88" y="743.13" width="47.5" height="273.13" class="wall"/>
+<rect x="66.88" y="-1240" width="47.5" height="225.63" class="wall"/>
+<rect x="701.72" y="-1434.87" width="225.63" height="47.5" class="wall"/>
+<rect x="2665.37" y="736.48" width="47.5" height="154.38" class="wall"/>
+<rect x="2572.63" y="363.84" width="130.63" height="47.5" class="wall"/>
+<rect x="796.13" y="613.09" width="130.63" height="47.5" class="wall"/>
+<rect x="2103.09" y="731.25" width="47.5" height="130.63" class="wall"/>
+<rect x="2552.56" y="-59.74" width="154.38" height="71.25" class="wall"/>
+<rect x="2357.92" y="980.63" width="142.03" height="142.5" class="wall"/>
+<rect x="2561.94" y="994.88" width="142.5" height="142.5" class="wall"/>
+<rect x="2351.75" y="1146.88" width="356.25" height="59.38" class="wall"/>
+<rect x="2506.13" y="980.63" width="55.81" height="166.25" class="wall"/>
+<rect x="2196.66" y="743.13" width="71.25" height="154.38" class="wall"/>
+<rect x="2196.66" y="1028.13" width="59.38" height="118.75" class="wall"/>
+<rect x="2256.75" y="-1434.87" width="237.5" height="47.5" class="wall"/>
+<rect x="962.38" y="629.6" width="65.31" height="31.11" class="wall"/>
+<rect x="658.38" y="636.96" width="101.17" height="23.75" class="wall"/>
+<rect x="2382.03" y="-16.28" width="129.44" height="129.44" class="wall"/>
+<rect x="2021.86" y="1144.38" width="107.82" height="51.77" class="wall"/>
+<rect x="1798.26" y="-1428.81" width="47.5" height="320.63" class="wall"/>
+<rect x="64.03" y="-769.16" width="570" height="1017.69" class="wall"/>
+<rect x="974.25" y="-527.5" width="831.25" height="831.25" class="wall"/>
+<rect x="677.14" y="298.52" width="188.57" height="10.45" class="wall"/>
+<rect x="1928.7" y="298.52" width="200.69" height="10.45" class="wall"/>
+<rect x="285.5" y="514.53" width="5.94" height="54.63" class="wall"/>
+<rect x="493.31" y="514.53" width="5.94" height="54.63" class="wall"/>
+<rect x="66.88" y="248.53" width="21.38" height="71.25" class="wall"/>
+<polyline class="oldRoute" points="194.66,339.38 194.66,414.78 724.88,414.78 724.88,485.44 1389.88,485.44 1389.88,1213.97" stroke-width="142.5"/>
+<polyline class="newRoute" points="249.52,325.72 480.37,325.72 491.53,414.78 724.88,414.78 724.88,487.81 1389.88,487.81 1389.88,1213.97" stroke-width="142.5"/>
+<polyline class="pathOld" points="194.66,339.38 194.66,414.78 724.88,414.78 724.88,485.44 1389.88,485.44 1389.88,1213.97" />
+<polyline class="pathNew" points="249.52,325.72 480.37,325.72 491.53,414.78 724.88,414.78 724.88,487.81 1389.88,487.81 1389.88,1213.97" />
+<rect x="126.38" y="1004.38" width="380" height="166.25" class="furniture"/>
+<rect x="66.88" y="725.31" width="47.5" height="273.13" class="furniture"/>
+<rect x="76.38" y="618.32" width="59.38" height="59.38" class="old"/>
+<rect x="178.63" y="766.88" width="237.5" height="213.75" class="old"/>
+<rect x="74.01" y="618.32" width="59.38" height="59.38" class="furniture"/>
+<rect x="178.63" y="770.44" width="237.5" height="213.75" class="furniture"/>
+<rect x="139.44" y="622" width="142.5" height="142.5" class="worker"/>
+<rect x="77.09" y="366.09" width="142.5" height="142.5" class="worker"/>
+<rect x="226.13" y="564.88" width="23.75" height="50.82" class="presenter"/>
+<rect x="226.13" y="467.98" width="23.75" height="50.82" class="presenter"/>
+<rect x="226.13" y="427.31" width="46.61" height="34.73" class="turn"/>
+<rect x="226.13" y="462.04" width="23.75" height="5.94" class="turn"/>
+<rect x="226.13" y="514.53" width="23.75" height="4.27" class="trim"/>
+<rect x="227.79" y="564.88" width="20.43" height="12.11" class="bodybox"/>
+<rect x="186.22" y="570.82" width="32.3" height="23.99" class="bodybox"/>
+<polyline class="lead" points="103.69,648.01 103.69,584.12 238,584.12 238,584.12" />
+<polyline class="pathOld" points="505.19,648.13 505.19,693.25 210.69,693.25" />
+<path d="M293.81 541.84L490.94 541.84" class="door"/>
+<path d="M293.81 541.84L293.81 738.97" class="door"/>
+<path class="door" d="M490.94 541.84A197.13 197.13 0 0 1 293.81 738.97"/>
+<circle cx="238" cy="576.99" r="4" class="mark"/>
+</g>
+<text x="210.69" y="697.25" class="small" text-anchor="middle">Study worker</text>
+<text x="148.34" y="441.34" class="small" text-anchor="middle">Hall work field</text>
+<text x="103.69" y="652.01" class="small" text-anchor="middle">Lamp</text>
+<text x="297.38" y="824" class="small" text-anchor="middle">Chair</text>
+<circle cx="148.34" cy="437.34" r="71.25" class="old"/>
+<path d="M154.88 619.99L238 619.99" class="fine"/>
+<text x="196.44" y="614.99" class="small" text-anchor="middle">350 shift</text>
+<text x="248" y="568.99" class="small" text-anchor="start">X1150</text>
+<text x="44" y="870" class="small" text-anchor="start">Blue/green: retained/trial escape. Red: axial receiver. Amber: turn. Green box: separate front rest.</text>
+<text x="44" y="892" class="small" text-anchor="start">Door arc is native inward leaf centreline; dashed path is closed-door worker access/reverse.</text>
+<text x="44" y="915" class="hold" text-anchor="start">Actual door operation, emergency exit and moving support remain unqualified.</text>
+<text x="740" y="140" class="head" text-anchor="start">02   Whole escape replay</text>
+<text x="740" y="163" class="small" text-anchor="start">Recorded path vs trial tail and landing; no source change.</text>
+<defs><clipPath id="global"><rect x="740" y="185" width="690" height="515"/></clipPath></defs><g clip-path="url(#global)">
+<rect x="1204" y="579.37" width="22.78" height="122.41" class="wall"/>
+<rect x="1204" y="529.85" width="22.78" height="53.08" class="wall"/>
+<rect x="1204" y="435.77" width="22.78" height="18.42" class="wall"/>
+<rect x="1065.34" y="435.77" width="22.78" height="147.17" class="wall"/>
+<rect x="1074.95" y="569.76" width="142.22" height="22.78" class="wall"/>
+<rect x="1017.26" y="426.16" width="199.91" height="22.78" class="wall"/>
+<rect x="1007.65" y="376.59" width="22.78" height="62.74" class="wall"/>
+<rect x="738.22" y="366.98" width="137.27" height="22.78" class="wall"/>
+<rect x="961.05" y="366.98" width="59.77" height="22.78" class="wall"/>
+<rect x="1441.69" y="435.77" width="23.08" height="266.02" class="wall"/>
+<rect x="1451.29" y="426.16" width="48.13" height="23.08" class="wall"/>
+<rect x="1585" y="426.16" width="77.84" height="23.08" class="wall"/>
+<rect x="1649.67" y="425.86" width="22.78" height="275.92" class="wall"/>
+<rect x="1649.67" y="-122.81" width="22.78" height="463.1" class="wall"/>
+<rect x="1659.28" y="436.06" width="97.65" height="22.78" class="wall"/>
+<rect x="1842.5" y="436.06" width="87.75" height="22.78" class="wall"/>
+<rect x="1659.28" y="322.17" width="38.23" height="22.78" class="wall"/>
+<rect x="1820.21" y="322.17" width="110.03" height="22.78" class="wall"/>
+<rect x="1659.28" y="74.28" width="270.97" height="55.02" class="wall"/>
+<rect x="738.22" y="-188.13" width="310.58" height="22.78" class="wall"/>
+<rect x="1134.37" y="-188.13" width="40.95" height="22.78" class="wall"/>
+<rect x="1486.21" y="-136.13" width="72.64" height="30.21" class="wall"/>
+<rect x="1644.42" y="-136.13" width="132.32" height="30.21" class="wall"/>
+<rect x="1862.3" y="-136.13" width="67.94" height="30.21" class="wall"/>
+<rect x="1162.15" y="-490.24" width="55.02" height="424.48" class="wall"/>
+<rect x="1451.29" y="-490.24" width="55.02" height="424.48" class="wall"/>
+<rect x="1017.26" y="-188.13" width="18.82" height="476.62" class="wall"/>
+<rect x="1017.26" y="269.68" width="18.82" height="18.82" class="wall"/>
+<rect x="1531.76" y="269.68" width="26.22" height="18.82" class="wall"/>
+<rect x="1643.55" y="269.68" width="26.22" height="18.82" class="wall"/>
+<rect x="1668.88" y="-96.02" width="261.36" height="55.02" class="wall"/>
+<rect x="1649.67" y="-44.57" width="55.02" height="122.41" class="wall"/>
+<rect x="738.22" y="655.68" width="508.66" height="46.1" class="wall"/>
+<rect x="1421.58" y="655.68" width="508.66" height="46.1" class="wall"/>
+<rect x="738.22" y="-490.24" width="451.22" height="46.1" class="wall"/>
+<rect x="1479.03" y="-490.24" width="451.22" height="46.1" class="wall"/>
+<rect x="738.22" y="-447.71" width="46.1" height="1106.95" class="wall"/>
+<rect x="1884.14" y="311.97" width="46.1" height="347.28" class="wall"/>
+<rect x="1884.14" y="-447.71" width="46.1" height="624.59" class="wall"/>
+<rect x="1116.59" y="277.3" width="130.29" height="46.1" class="wall"/>
+<rect x="1421.58" y="277.3" width="130.29" height="46.1" class="wall"/>
+<rect x="1116.59" y="-111.87" width="72.84" height="46.1" class="wall"/>
+<rect x="1479.03" y="-111.87" width="72.84" height="46.1" class="wall"/>
+<rect x="1116.59" y="-69.33" width="46.1" height="350.2" class="wall"/>
+<rect x="1505.77" y="-69.33" width="46.1" height="350.2" class="wall"/>
+<rect x="1010.13" y="-203.48" width="34.66" height="53.48" class="wall"/>
+<rect x="1010.13" y="-464.25" width="34.66" height="50.81" class="wall"/>
+<rect x="1019.04" y="-35.61" width="29.22" height="33.67" class="wall"/>
+<rect x="804.87" y="571.25" width="158.46" height="69.33" class="wall"/>
+<rect x="829.13" y="472.21" width="99.04" height="89.13" class="wall"/>
+<rect x="1090.35" y="508.11" width="111.42" height="59.42" class="wall"/>
+<rect x="1603.62" y="577.94" width="35.65" height="52" class="wall"/>
+<rect x="1462.98" y="592.54" width="28.72" height="46.55" class="wall"/>
+<rect x="1675.91" y="241.45" width="75.27" height="75.27" class="wall"/>
+<rect x="1670.96" y="165.19" width="54.47" height="69.33" class="wall"/>
+<rect x="782.54" y="-443.89" width="29.71" height="74.28" class="wall"/>
+<rect x="819.23" y="-379.52" width="84.18" height="188.17" class="wall"/>
+<rect x="819.23" y="-411.71" width="29.71" height="29.71" class="wall"/>
+<rect x="971.5" y="-344.86" width="188.17" height="74.28" class="wall"/>
+<rect x="1126.25" y="-265.63" width="29.71" height="29.71" class="wall"/>
+<rect x="1581.83" y="-320.1" width="79.23" height="118.85" class="wall"/>
+<rect x="1532.31" y="-255.72" width="49.52" height="49.52" class="wall"/>
+<rect x="1532.31" y="-315.14" width="49.52" height="49.52" class="wall"/>
+<rect x="1661.06" y="-255.72" width="49.52" height="49.52" class="wall"/>
+<rect x="1661.06" y="-315.14" width="49.52" height="49.52" class="wall"/>
+<rect x="1601.63" y="-445.92" width="89.13" height="59.42" class="wall"/>
+<rect x="1804.66" y="-445.92" width="59.42" height="59.42" class="wall"/>
+<rect x="1821.55" y="-228.49" width="64.38" height="64.38" class="wall"/>
+<rect x="1871.51" y="-430.23" width="14.36" height="22.18" class="wall"/>
+<rect x="782.54" y="462.31" width="19.81" height="113.89" class="wall"/>
+<rect x="782.54" y="-364.66" width="19.81" height="94.09" class="wall"/>
+<rect x="1047.27" y="-445.92" width="94.09" height="19.81" class="wall"/>
+<rect x="1866.12" y="459.53" width="19.81" height="64.38" class="wall"/>
+<rect x="1827.44" y="304.14" width="54.47" height="19.81" class="wall"/>
+<rect x="1086.63" y="408.08" width="54.47" height="19.81" class="wall"/>
+<rect x="1631.64" y="457.36" width="19.81" height="54.47" class="wall"/>
+<rect x="1819.07" y="127.51" width="64.38" height="29.71" class="wall"/>
+<rect x="1737.91" y="561.35" width="59.22" height="59.42" class="wall"/>
+<rect x="1822.99" y="567.29" width="59.42" height="59.42" class="wall"/>
+<rect x="1735.34" y="630.67" width="148.56" height="24.76" class="wall"/>
+<rect x="1799.71" y="561.35" width="23.27" height="69.33" class="wall"/>
+<rect x="1670.66" y="462.31" width="29.71" height="64.38" class="wall"/>
+<rect x="1670.66" y="581.15" width="24.76" height="49.52" class="wall"/>
+<rect x="1695.72" y="-445.92" width="99.04" height="19.81" class="wall"/>
+<rect x="1155.96" y="414.97" width="27.24" height="12.97" class="wall"/>
+<rect x="1029.19" y="418.04" width="42.19" height="9.9" class="wall"/>
+<rect x="1747.96" y="145.63" width="53.98" height="53.98" class="wall"/>
+<rect x="1597.77" y="629.63" width="44.96" height="21.59" class="wall"/>
+<rect x="1504.53" y="-443.4" width="19.81" height="133.7" class="wall"/>
+<rect x="781.35" y="-168.32" width="237.69" height="424.38" class="wall"/>
+<rect x="1160.91" y="-67.55" width="346.63" height="346.63" class="wall"/>
+<rect x="1037.02" y="276.91" width="78.64" height="4.36" class="wall"/>
+<rect x="1558.92" y="276.91" width="83.69" height="4.36" class="wall"/>
+<rect x="873.7" y="366.98" width="2.48" height="22.78" class="wall"/>
+<rect x="960.36" y="366.98" width="2.48" height="22.78" class="wall"/>
+<rect x="782.54" y="256.06" width="8.91" height="29.71" class="wall"/>
+<polyline class="oldRoute" points="835.82,293.94 835.82,325.39 1056.92,325.39 1056.92,354.85 1334.23,354.85 1334.23,658.65" stroke-width="59.42"/>
+<polyline class="newRoute" points="858.7,288.25 954.96,288.25 959.62,325.39 1056.92,325.39 1056.92,355.84 1334.23,355.84 1334.23,658.65" stroke-width="59.42"/>
+<polyline class="pathOld" points="835.82,293.94 835.82,325.39 1056.92,325.39 1056.92,354.85 1334.23,354.85 1334.23,658.65" />
+<polyline class="pathNew" points="858.7,288.25 954.96,288.25 959.62,325.39 1056.92,325.39 1056.92,355.84 1334.23,355.84 1334.23,658.65" />
+</g>
+<text x="740" y="730" class="key" text-anchor="start">Landing nose 4432.5 → 4482.5 mm</text>
+<text x="740" y="755" class="body" text-anchor="start">Tail Y3485 → 3475; global fixed reserve 25 mm</text>
+<text x="740" y="779" class="body" text-anchor="start">Circular-body / escape 34.33 mm; square field -88.4 mm</text>
+<text x="740" y="803" class="body" text-anchor="start">Stock reach 15.13 mm; outer turn reach 66.04 mm</text>
+<text x="740" y="827" class="small" text-anchor="start">Turn setback +239 · trim gap 221 · global spare to 25 mm: 0 mm</text>
+<text x="740" y="851" class="hold" text-anchor="start">Square work field fails escape; stem/trim entry unqualified.</text>
+<text x="740" y="875" class="hold" text-anchor="start">Separate 25 mm continuation; supports and fitted tools held.</text>
+<path d="M44 944L1454 944" class="fine"/>
+<text x="44" y="970" class="hold" text-anchor="start">Comparison only · geometry reservations and catalogue envelope; no construction or electrical admission.</text>
+<text x="1454" y="993" class="small" text-anchor="end">Source 5a456151ac875082</text></svg>

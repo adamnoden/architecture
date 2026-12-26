@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1020" viewBox="0 0 1500 1020"><title>Direct Study outlet – wall section and renewal</title><style>text{fill:#333831;font-family:DejaVu Sans,Arial,sans-serif}.title{font:39px Georgia,serif}.head{font:24px Georgia,serif}.body{font-size:15px}.small{font-size:12px;fill:#596056}.key{font-size:15px;font-weight:bold}.hold{font-size:14px;fill:#994631;font-weight:bold}.fine{stroke:#747b70;stroke-width:1;fill:none}.wall{fill:#ded6c5;stroke:#887e6c;stroke-width:1}.floor{fill:#fffef8;stroke:#bec0b5}.old{stroke:#8b8e84;stroke-dasharray:5 4;stroke-width:1.4;fill:none}.oldRoute{stroke:#8197ae;stroke-opacity:.27;stroke-linecap:round;stroke-linejoin:round;fill:none}.newRoute{stroke:#7da483;stroke-opacity:.36;stroke-linecap:round;stroke-linejoin:round;fill:none}.pathOld{stroke:#637e94;stroke-dasharray:5 4;stroke-width:1.4;fill:none}.pathNew{stroke:#3f704f;stroke-width:1.7;fill:none}.bodybox{fill:#bed0c8;stroke:#345d51;stroke-width:1.3}.furniture{fill:#c8bba6;stroke:#7c6f5e}.worker{fill:#b7c8d5;fill-opacity:.48;stroke:#496b83;stroke-width:1.5;stroke-dasharray:5 3}.presenter{fill:#e8bfac;fill-opacity:.67;stroke:#b05a40;stroke-width:1.5}.turn{fill:#e7cc95;fill-opacity:.63;stroke:#9d7228;stroke-width:1.6}.trim{fill:#a43f29;stroke:#a43f29}.lead{fill:none;stroke:#376f6a;stroke-width:1.7;stroke-dasharray:3 3}.mark{fill:#d28e47;stroke:#795320}.door{fill:none;stroke:#94724d;stroke-width:1.7}</style><rect width="1500" height="1020" fill="#f7f5ee"/><text x="44" y="56" class="title" text-anchor="start">A front-open station, not a concealed carrier</text>
+<text x="44" y="82" class="body" text-anchor="start">Section X1150 · station datum Y3099.5. Z600 · all dimensions mm</text>
+<path d="M44 105L1454 105" class="fine"/>
+<text x="44" y="142" class="head" text-anchor="start">01   Wall section and support obligation</text>
+<text x="44" y="170" class="small" text-anchor="start">Study ←             retained fabric              → Hall</text>
+<rect x="370" y="268" width="217.28" height="224" class="wall"/>
+<rect x="400.24" y="268" width="156.8" height="224" class="wall"/>
+<rect x="370" y="372.16" width="217.28" height="15.68" class="floor"/>
+<rect x="312.88" y="331.84" width="57.12" height="96.32" class="bodybox"/>
+<path d="M130.32 380L826.96 380" class="lead"/>
+<path d="M312.88 245L370 245" class="fine"/><path d="M308.88 249L316.88 241" class="fine"/><path d="M366 249L374 241" class="fine"/><text x="341.44" y="237" class="small" text-anchor="middle">51 nominal depth</text>
+<path d="M370 535L587.28 535" class="fine"/><path d="M366 539L374 531" class="fine"/><path d="M583.28 539L591.28 531" class="fine"/><text x="478.64" y="527" class="small" text-anchor="middle">194 face-to-face</text>
+<path d="M130.32 563L370 563" class="fine"/><path d="M126.32 567L134.32 559" class="fine"/><path d="M366 567L374 559" class="fine"/><text x="250.16" y="555" class="small" text-anchor="middle">214 axial receiver</text>
+<path d="M587.28 563L826.96 563" class="fine"/><path d="M583.28 567L591.28 559" class="fine"/><path d="M822.96 567L830.96 559" class="fine"/><text x="707.12" y="555" class="small" text-anchor="middle">214 axial presenter</text>
+<circle cx="290.48" cy="380" r="4" class="mark"/>
+<circle cx="152.72" cy="380" r="4" class="mark"/>
+<circle cx="609.68" cy="380" r="4" class="mark"/>
+<circle cx="804.56" cy="380" r="4" class="mark"/>
+<text x="44" y="602" class="key" text-anchor="start">MK Electric Metalclad Plus K2977ALM 1-gang DP switched socket with dual earth terminals · 86 × 86 × 51 nominal. Rear KO Ø20.</text>
+<text x="44" y="623" class="body" text-anchor="start">Ø14 current rejected; &gt;14.71 effective mouth before fitted head.</text>
+<text x="44" y="645" class="small" text-anchor="start">Gold points are required positive capture/transfer locations, not selected loaded supports.</text>
+<text x="44" y="666" class="hold" text-anchor="start">Actual terminal, liner, pin, grip, fixing and protective seal are unqualified.</text>
+<text x="44" y="712" class="head" text-anchor="start">02   Independent upstream territory</text>
+<defs><clipPath id="board"><rect x="44" y="735" width="490" height="142"/></clipPath></defs><g clip-path="url(#board)">
+<rect x="44" y="735" width="65.54" height="142" class="bodybox"/>
+<rect x="109.54" y="735" width="218.46" height="142" class="worker"/>
+</g>
+<text x="44" y="896" class="small" text-anchor="start">Board X9397 Y1750 · 300 × 650; field 1000 × 650</text>
+<text x="44" y="919" class="hold" text-anchor="start">Existing field only; actual isolator, spare way and circuit continuity held.</text>
+<text x="850" y="142" class="head" text-anchor="start">03   Supported removal and reverse sequence</text>
+<text x="850" y="185" class="key" text-anchor="start">1. isolated and unplugged</text>
+<text x="850" y="208" class="small" text-anchor="start">Isolate at identified upstream device; remove plug, no load on tails.</text>
+<text x="850" y="296" class="key" text-anchor="start">2. front engaged and disconnected</text>
+<text x="850" y="319" class="small" text-anchor="start">Engage positive independent front support before final fixing releases.</text>
+<text x="850" y="407" class="key" text-anchor="start">3. front received separately</text>
+<text x="850" y="430" class="small" text-anchor="start">Draw 50 normal / 150 lateral to separate rest; clear axial strip.</text>
+<text x="850" y="518" class="key" text-anchor="start">4. old cable captured</text>
+<text x="850" y="541" class="small" text-anchor="start">Engage both axial capture supports; transfer old stock to separate rest.</text>
+<text x="850" y="629" class="key" text-anchor="start">5. new continuous raw cable presented</text>
+<text x="850" y="652" class="small" text-anchor="start">Present replacement in reverse; overlap support before every release.</text>
+<text x="850" y="740" class="key" text-anchor="start">6. new cable secured and front reinstated</text>
+<text x="850" y="763" class="small" text-anchor="start">Re-establish protection and closures; reverse front route; test before service.</text>
+<text x="850" y="870" class="body" text-anchor="start">Separate front rest → receiver reserve 32 mm</text>
+<text x="850" y="893" class="hold" text-anchor="start">Actual components and unsupported-state count unqualified.</text>
+<path d="M44 952L1454 952" class="fine"/>
+<text x="44" y="978" class="hold" text-anchor="start">No opening, change of cable or construction admitted; previous high feed negatives preserved.</text>
+<text x="1454" y="1000" class="small" text-anchor="end">Source 5a456151ac875082</text></svg>
