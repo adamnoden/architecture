@@ -22,6 +22,13 @@
         <p class="context" id="plan-basis"></p>
         <div id="plan"></div>
         <p class="context" id="plan-status"></p>
+        <table aria-label="Current room reservations">
+          <caption>Nominal room reservations (mm)</caption>
+          <thead><tr><th scope="col">Room</th><th scope="col">Origin X, Y · width × depth</th><th scope="col">Area</th></tr></thead>
+          <tbody id="current-dimensions"></tbody>
+        </table>
+        <p class="context">Reservations are plan coordinates, not clear finished floor dimensions.</p>
+        <details><summary>Current compiler receipt</summary><pre id="current-room-receipt"></pre></details>
       </section>
       <aside aria-label="Room inspector and draft">
         <section class="card" aria-labelledby="room-heading">
@@ -48,6 +55,7 @@
           <h2 id="review-heading" tabindex="-1" aria-describedby="proposal-status geometry-status">Review room use</h2>
           <p class="context" id="proposal-status"></p>
           <p id="geometry-status"></p>
+          <p class="context" id="changed-outputs"></p>
           <p id="review-warning">The reading room needs its own checks for furniture fit, lighting, cable access and services.</p>
           <p class="context" id="save-availability" hidden></p>
           <div class="actions">
@@ -92,6 +100,32 @@
         </section>
       </aside>
     </div>
+    <section class="card joined-comparison" aria-labelledby="joined-wall-heading">
+      <h2 id="joined-wall-heading">Study–Cloak joined partition</h2>
+      <p>This fixed, read-only geometry comparison uses a separate candidate document. It cannot change the kept room-use draft or the accepted house.</p>
+      <p class="context">The ordinary room-use editor accepts use alone, not wall movement. The registered private joined-wall transaction must move both room reservations, three incident wall ends and the selected wall atomically.</p>
+      <button type="button" id="joined-wall-run">Run read-only geometry comparison</button>
+      <p id="joined-wall-status" role="status"></p>
+      <section id="joined-wall-results" hidden aria-label="Joined-wall comparison results">
+        <p class="context" id="joined-wall-summary"></p>
+        <div class="joined-figures">
+          <figure><img id="joined-wall-before" alt="Nominal ground plan before the registered joined partition move"><figcaption>Before</figcaption></figure>
+          <figure><img id="joined-wall-after" alt="Nominal ground plan after the registered joined partition move"><figcaption>After</figcaption></figure>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption>Changed plan interfaces (mm)</caption>
+            <thead><tr><th scope="col">Object / field</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+            <tbody id="joined-wall-changes"></tbody>
+          </table>
+        </div>
+        <ul id="joined-wall-controls"></ul>
+        <h3>Technical results withheld</h3>
+        <ul id="joined-wall-holds"></ul>
+        <details><summary>Browser transaction receipt</summary><pre id="joined-wall-browser-receipt"></pre></details>
+        <details><summary>Native compiler comparison receipt</summary><pre id="joined-wall-receipt"></pre></details>
+      </section>
+    </section>
   </main>
   <script type="module" src="./room-use-editor.ts"></script>
 </body>
