@@ -1,0 +1,829 @@
+{
+  "method": "ias-study-room-service/1",
+  "sourceId": "cfdd2bdcb7e94d46be31e051b8dadae41da6af92f47b9d9a24706813e4491da8",
+  "choice": {
+    "schema": "ias-room-service-study/1",
+    "stationId": "IAS/STUDY/north-ordinary-appliance-station",
+    "operatorTangentialOffsetMm": 200,
+    "operatorNormalOffsetMm": 430,
+    "lowCrossingHeightMm": 600,
+    "lowCrossingDoorwardOffsetMm": -550,
+    "minimumAccessGapMm": 25,
+    "authority": "Candidate geometry only. Ordinary north station derives from live corner and remains comparison-only; the proposed lower boundary cut offsets from the actual left door rough and is separate from both held high crossings. Operator offsets and gap are access requirements, not supplier or anthropometric acceptance. Do not drill or select a cable.",
+    "receiverWidthMm": 100,
+    "surfaceStationProjectionMm": 75,
+    "surfaceStationWidthMm": 150,
+    "newStationOperatorTangentialOffsetMm": 300
+  },
+  "source": {
+    "roomKitCaseDigest": "9ca4d63094b2863d4fece636872cceceda0cfc88562a85f053e78fc79cea1936",
+    "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+    "circuitDesignDigest": "96b77666e3b727d3d9c56dda4bd69a34d71fab5ba1c0a375de49151fee8b47f3"
+  },
+  "appliance": {
+    "method": "ias-room-appliance-service/1",
+    "sourceId": "cfdd2bdcb7e94d46be31e051b8dadae41da6af92f47b9d9a24706813e4491da8",
+    "stationId": "IAS/STUDY/north-ordinary-appliance-station",
+    "outlet": [
+      1145,
+      3102.5,
+      600
+    ],
+    "inward": [
+      0,
+      -1
+    ],
+    "installedPlanMm": [
+      1115,
+      3072.5,
+      1175,
+      3102.5
+    ],
+    "withdrawnPlanMm": [
+      1115,
+      2990.5,
+      1175,
+      3042.5
+    ],
+    "normalDrawPlanMm": [
+      1115,
+      2990.5,
+      1175,
+      3102.5
+    ],
+    "usePlanMm": [
+      1115,
+      2972.5,
+      1175,
+      3102.5
+    ],
+    "normalDepthMm": 112,
+    "useDepthMm": 130,
+    "plugZRangeMm": [
+      565,
+      635
+    ],
+    "operatorCentreMm": [
+      1345,
+      2672.5
+    ],
+    "operatorPlanMm": [
+      1045,
+      2372.5,
+      1645,
+      2972.5
+    ],
+    "kneelingShoulderMm": 600,
+    "useContained": true,
+    "operatorContained": true,
+    "reachReserveMm": 125.76377194482495,
+    "verticalReserveMm": 565,
+    "obstructions": [
+      {
+        "id": "study-desk",
+        "plugDrawGapMm": 1690.5,
+        "useGapMm": 1672.5,
+        "operatorGapMm": 1072.5
+      },
+      {
+        "id": "study-chair",
+        "plugDrawGapMm": 690.5,
+        "useGapMm": 672.5,
+        "operatorGapMm": 72.5
+      },
+      {
+        "id": "service-emitter-study-W",
+        "plugDrawGapMm": 708.1316967909289,
+        "useGapMm": 695.1377561318332,
+        "operatorGapMm": 415.5
+      },
+      {
+        "id": "candidate-floor-lamp-base",
+        "plugDrawGapMm": 400.8057509567446,
+        "useGapMm": 398.2828768601533,
+        "operatorGapMm": 325.5
+      }
+    ],
+    "issues": [],
+    "status": "CONDITIONAL_APPLIANCE_ACCESS",
+    "supportedSequence": [
+      {
+        "phase": "identify and disconnect",
+        "support": "Lamp remains on its own floor or tabletop bearing; hold plug at exposed outlet, not cable.",
+        "boundary": "Isolate fixed circuit if enclosure work is required. Ordinary unplugging touches only the plug."
+      },
+      {
+        "phase": "normal plug draw",
+        "support": "Same lamp bearing; grip plug and withdraw through the explicit roomward access strip.",
+        "boundary": "No high sleeve, lining release, gland or hidden connector is involved."
+      },
+      {
+        "phase": "receive at first safe rest",
+        "support": "Keep isolated lamp upright at its existing bearing; gather and support the released cord and plug separately without dangling.",
+        "boundary": "Actual factory flex, plug position, hand/temporary rest and body envelope must be confirmed."
+      },
+      {
+        "phase": "renew and replace",
+        "support": "Replace an actual user-replaceable source on its stable base, or carry the isolated complete appliance using its tested grip and packed cord to a separate stable rest.",
+        "boundary": "No assumed complete fitted moving envelope, mass or carrying capacity."
+      },
+      {
+        "phase": "reinstate",
+        "support": "Replacement bears on the same verified position before reconnecting; lead returns to the declared protected route.",
+        "boundary": "Ordinary manual function check; fixed-circuit tests remain separate."
+      }
+    ],
+    "minimumWholeClearanceMm": null,
+    "unsupportedStateCount": null,
+    "completeFittedMovingEnvelopeQualified": false,
+    "fixedSupplyRenewalQualified": false,
+    "physicalAcceptance": false,
+    "fixedSupplyBoundary": "This comparison begins at the exposed ordinary station. A geometrically available plug does not establish independently supplied upstream cable, containment, terminations or safe protective boundary.",
+    "applicabilityDigest": "0e350e51b98712432da3fb85ce2d7d621e7837211370df12c80e35d122bfcd16"
+  },
+  "lowBoundary": {
+    "method": "ias-room-low-boundary/1",
+    "sourceId": "cfdd2bdcb7e94d46be31e051b8dadae41da6af92f47b9d9a24706813e4491da8",
+    "previousAxisXZMm": [
+      960,
+      2925
+    ],
+    "retainedAdjacentAxisXZMm": [
+      1000,
+      2965
+    ],
+    "crossingXZMm": [
+      800,
+      600
+    ],
+    "coreFacesYMm": [
+      3177.5,
+      3317.5
+    ],
+    "finishFacesYMm": [
+      3150.5,
+      3344.5
+    ],
+    "fullCrossingMm": 194,
+    "boreRequirementMm": 20,
+    "mouthMm": 14,
+    "rawRadialReserveMm": 2.7,
+    "capRadialReserveMm": 1,
+    "openingReserveMm": 535,
+    "adjacentCentresMm": [
+      2330.4988736319956,
+      2373.4415939727696
+    ],
+    "axialRequirementMm": 214,
+    "studyStraightReceiverYMm": [
+      2936.5,
+      3150.5
+    ],
+    "hallStraightPresenterYMm": [
+      3344.5,
+      3558.5
+    ],
+    "issues": [],
+    "status": "LOW_STRAIGHT_COMPARISON_ONLY",
+    "strategy": "Separate new low straight access through an approved boundary (not adopted); each side receives an independently fixed, externally openable service box/trough and enough tangent for the new continuous raw cable before any forming. Isolate and support; consume old cable into supported scrap; open containment; support presentation and capture at both straight mouths; lay new raw cable in open runs; form outside finished lining; make terminations only after placing stock; reinstate supports, covers and boundary seals and test.",
+    "conventional": "Ordinary sheathed fixed wiring in independently supported surface metal trunking with removable lid and accessible standard boxes would eliminate the MI sealpot at this local crossing; cable and route dimensions, protection, material exception and sealing must be evidenced before replacing the existing MI direction. No cable substituted or product selected.",
+    "holds": [
+      "New boundary aperture and structural/fire/air/acoustic seal approval; no retrospective cutting.",
+      "Complete two-side enclosure/ports, tangent/support/cradle/hand/tool envelopes, each under current furniture and circulation.",
+      "Continuous protected upstream supply/fault/thermal/segregation route and independently supported local bends.",
+      "Fitted moving and reverse-state clearances, actual safe access, material admission and electrical testing."
+    ],
+    "newBoundaryQualified": false,
+    "continuousSupplyQualified": false,
+    "minimumWholeClearanceMm": null,
+    "unsupportedStateCount": null,
+    "physicalAcceptance": false,
+    "applicabilityDigest": "37eb485db3b7e51668189ea7a8a00c08319bbdc865246633c5cde4c12ebab3c7"
+  },
+  "receivers": {
+    "study": {
+      "planMm": [
+        750,
+        2936.5,
+        850,
+        3150.5
+      ],
+      "objectChecks": [
+        {
+          "id": "study-desk",
+          "gapMm": 1636.5,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "study-chair",
+          "gapMm": 638.460844531597,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-study-W",
+          "gapMm": 476.97222141336493,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "candidate-floor-lamp-base",
+          "gapMm": 32.42298567374695,
+          "requiredGapMm": 25
+        }
+      ],
+      "conflicts": [],
+      "roomContained": true,
+      "scope": "Declared geometry only. Unknown hall floor/circulation containment is withheld.",
+      "status": "CONDITIONAL_STRIP_GEOMETRY"
+    },
+    "hall": {
+      "planMm": [
+        750,
+        3344.5,
+        850,
+        3558.5
+      ],
+      "objectChecks": [
+        {
+          "id": "study-east",
+          "gapMm": 4409.590598910516,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "cloak-east",
+          "gapMm": 3915.0912186052574,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "cloak-west",
+          "gapMm": 2549.419394685778,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "cloak-south",
+          "gapMm": 3270.2838179583127,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "study-cloak-north",
+          "gapMm": 2056.225303803063,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "study-L-return",
+          "gapMm": 1873.01341426056,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "wc-west",
+          "gapMm": 6291.449693830509,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "wc-north",
+          "gapMm": 6378.048780779276,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-spine",
+          "gapMm": 8353,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "utility-north",
+          "gapMm": 8478.738482227176,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "plant-intermediate-arch",
+          "gapMm": 8450.117173743805,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "plant-north",
+          "gapMm": 8737.264102681112,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "rear-west",
+          "gapMm": 5197,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "rear-east",
+          "gapMm": 8127.479021812361,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "loggia-west-weather",
+          "gapMm": 5416.364324895437,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "loggia-east-weather",
+          "gapMm": 7608.62485932905,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "protected-stair-east",
+          "gapMm": 2061.2293661793196,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "protected-west-cross",
+          "gapMm": 2061.2293661793196,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "protected-east-cross",
+          "gapMm": 7188.811897664314,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "east-passage-north-weather",
+          "gapMm": 9412.04713385988,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "gallery-east-water-weather",
+          "gapMm": 8791.38392120376,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "study-desk",
+          "gapMm": 2044.5,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "study-chair",
+          "gapMm": 1045.6960600480427,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "cloak-hanging",
+          "gapMm": 3033.5301630278877,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "guest-WC-pan",
+          "gapMm": 8148.462677094373,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "guest-WC-basin",
+          "gapMm": 6834.3134439386085,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "plant-water-reserve",
+          "gapMm": 8605.639560776412,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "plant-riser",
+          "gapMm": 8625.86356546404,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "rear-stack",
+          "gapMm": 7241.529016720157,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "reading-sofa1900x850",
+          "gapMm": 5441.5,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "reading-side-table300",
+          "gapMm": 7366.5,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "family-sofa1900x750",
+          "gapMm": 6416.305673828204,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "family-side-table300",
+          "gapMm": 6634.174571866495,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "dining-table1200x800",
+          "gapMm": 9446.20147202038,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "dining-chair-west-south",
+          "gapMm": 9076.748991241302,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "dining-chair-west-north",
+          "gapMm": 9458.180176439864,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "dining-chair-east-south",
+          "gapMm": 10132.490920301878,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "dining-chair-east-north",
+          "gapMm": 10475.551166883775,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "north-sink-station",
+          "gapMm": 10796.306961178901,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "north-cooking-station",
+          "gapMm": 12367.204372856462,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "cold-storage",
+          "gapMm": 11318.466879396698,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-kitchen-feed-column",
+          "gapMm": 13039.934633655186,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-study-W",
+          "gapMm": 952.155712055544,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-living-W",
+          "gapMm": 6242.66309358434,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-living-N2",
+          "gapMm": 8130.258313854487,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-utility-E",
+          "gapMm": 10560.34528318085,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-plant-N",
+          "gapMm": 10132.807224555296,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-protected-G",
+          "gapMm": 2679.5725405370163,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-guest-WC-E",
+          "gapMm": 8201.922899540083,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "plant-controls",
+          "gapMm": 10227.715006295395,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-utility-washer",
+          "gapMm": 9428.687938944633,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-utility-sink",
+          "gapMm": 10282.278213022637,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-utility-rearServiceChase",
+          "gapMm": 9572.532593310927,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-utility-valveBay",
+          "gapMm": 10040.098617543556,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-utility-electricalStation",
+          "gapMm": 8599.028389882196,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-utility-PVinverter",
+          "gapMm": 8811.928804183566,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "low-food-larder",
+          "gapMm": 11767.214793654442,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "supplement-protected-ground-fan",
+          "gapMm": 3382.324976994375,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "supplement-protected-ground-panel",
+          "gapMm": 2128.944867769008,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "plant-primary-buffer-FCBVS0300",
+          "gapMm": 9446.390434975678,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "guest-WC-cistern",
+          "gapMm": 8243.159406441197,
+          "requiredGapMm": 25
+        },
+        {
+          "id": "service-emitter-kitchen-W",
+          "gapMm": 9551.605231582804,
+          "requiredGapMm": 25
+        }
+      ],
+      "conflicts": [],
+      "roomContained": null,
+      "scope": "Declared geometry only. Unknown hall floor/circulation containment is withheld.",
+      "status": "BOUNDED_OBSTACLE_SCREEN_ONLY"
+    },
+    "doorRoughGapMm": 500,
+    "scope": "100 mm candidate presentation corridor is reserved only; not a supplied guide, cradle, rest or worker. Hall furniture/wall screen does not establish containment or simultaneous worker/escape route."
+  },
+  "localOpenRoute": {
+    "wallSidePathMm": [
+      [
+        800,
+        3150.5,
+        600
+      ],
+      [
+        800,
+        3075.5,
+        600
+      ]
+    ],
+    "directNormalFinishOffsetMm": 75,
+    "stationPlanMm": [
+      725,
+      3075.5,
+      875,
+      3150.5
+    ],
+    "newOutlet": [
+      800,
+      3075.5,
+      600
+    ],
+    "newStation": {
+      "method": "ias-room-appliance-service/1",
+      "sourceId": "cfdd2bdcb7e94d46be31e051b8dadae41da6af92f47b9d9a24706813e4491da8",
+      "stationId": "IAS/STUDY/direct-low-ordinary-outlet",
+      "outlet": [
+        800,
+        3075.5,
+        600
+      ],
+      "inward": [
+        0,
+        -1
+      ],
+      "installedPlanMm": [
+        770,
+        3045.5,
+        830,
+        3075.5
+      ],
+      "withdrawnPlanMm": [
+        770,
+        2963.5,
+        830,
+        3015.5
+      ],
+      "normalDrawPlanMm": [
+        770,
+        2963.5,
+        830,
+        3075.5
+      ],
+      "usePlanMm": [
+        770,
+        2945.5,
+        830,
+        3075.5
+      ],
+      "normalDepthMm": 112,
+      "useDepthMm": 130,
+      "plugZRangeMm": [
+        565,
+        635
+      ],
+      "operatorCentreMm": [
+        1100,
+        2645.5
+      ],
+      "operatorPlanMm": [
+        800,
+        2345.5,
+        1400,
+        2945.5
+      ],
+      "kneelingShoulderMm": 600,
+      "useContained": true,
+      "operatorContained": true,
+      "reachReserveMm": 75.69093084326687,
+      "verticalReserveMm": 565,
+      "obstructions": [
+        {
+          "id": "study-desk",
+          "plugDrawGapMm": 1663.5,
+          "useGapMm": 1645.5,
+          "operatorGapMm": 1045.5
+        },
+        {
+          "id": "study-chair",
+          "plugDrawGapMm": 667.1823214084737,
+          "useGapMm": 649.2844137972204,
+          "operatorGapMm": 45.5
+        },
+        {
+          "id": "service-emitter-study-W",
+          "plugDrawGapMm": 508.30355104012403,
+          "useGapMm": 491.03003981426633,
+          "operatorGapMm": 170.5
+        },
+        {
+          "id": "candidate-floor-lamp-base",
+          "plugDrawGapMm": 63.20007911387453,
+          "useGapMm": 54.31620384378864,
+          "operatorGapMm": 80.5
+        }
+      ],
+      "issues": [],
+      "status": "CONDITIONAL_APPLIANCE_ACCESS",
+      "supportedSequence": [
+        {
+          "phase": "identify and disconnect",
+          "support": "Lamp remains on its own floor or tabletop bearing; hold plug at exposed outlet, not cable.",
+          "boundary": "Isolate fixed circuit if enclosure work is required. Ordinary unplugging touches only the plug."
+        },
+        {
+          "phase": "normal plug draw",
+          "support": "Same lamp bearing; grip plug and withdraw through the explicit roomward access strip.",
+          "boundary": "No high sleeve, lining release, gland or hidden connector is involved."
+        },
+        {
+          "phase": "receive at first safe rest",
+          "support": "Keep isolated lamp upright at its existing bearing; gather and support the released cord and plug separately without dangling.",
+          "boundary": "Actual factory flex, plug position, hand/temporary rest and body envelope must be confirmed."
+        },
+        {
+          "phase": "renew and replace",
+          "support": "Replace an actual user-replaceable source on its stable base, or carry the isolated complete appliance using its tested grip and packed cord to a separate stable rest.",
+          "boundary": "No assumed complete fitted moving envelope, mass or carrying capacity."
+        },
+        {
+          "phase": "reinstate",
+          "support": "Replacement bears on the same verified position before reconnecting; lead returns to the declared protected route.",
+          "boundary": "Ordinary manual function check; fixed-circuit tests remain separate."
+        }
+      ],
+      "minimumWholeClearanceMm": null,
+      "unsupportedStateCount": null,
+      "completeFittedMovingEnvelopeQualified": false,
+      "fixedSupplyRenewalQualified": false,
+      "physicalAcceptance": false,
+      "fixedSupplyBoundary": "This comparison begins at the exposed ordinary station. A geometrically available plug does not establish independently supplied upstream cable, containment, terminations or safe protective boundary.",
+      "applicabilityDigest": "e1c5eed567ac065813d148dcf71d48045dc513c9b29ee90923af3855b7ae2d76"
+    },
+    "surfaceStationReservation": {
+      "widthMm": 150,
+      "projectionMm": 75,
+      "referenceSocketPlateMm": [
+        86,
+        86
+      ],
+      "referenceRecessedBoxMm": [
+        72,
+        72,
+        47
+      ],
+      "grossDepthBeyondBoxWitnessMm": 28,
+      "completeFittedAssemblyQualified": false
+    },
+    "applianceLeadPathMm": [
+      [
+        594.5,
+        2800.5,
+        0
+      ],
+      [
+        594.5,
+        3045.5,
+        0
+      ],
+      [
+        800,
+        3045.5,
+        0
+      ],
+      [
+        800,
+        3045.5,
+        600
+      ]
+    ],
+    "leadLengthMm": 1050.5,
+    "leadAllowanceMm": 200,
+    "suppliedReferenceLeadMm": 2500,
+    "leadReserveMm": 1249.5,
+    "leadClearance": [
+      {
+        "id": "study-desk",
+        "centrelineGapMm": 1502.933963951843,
+        "requiredGapMm": 25
+      },
+      {
+        "id": "study-chair",
+        "centrelineGapMm": 586.3706165898834,
+        "requiredGapMm": 25
+      },
+      {
+        "id": "service-emitter-study-W",
+        "centrelineGapMm": 325.5,
+        "requiredGapMm": 25
+      }
+    ],
+    "leadInstallationQualified": false,
+    "routingDuty": "Direct accessible ordinary low outlet, independently supported; no Study-side fixed bend or room-side trunk from X800 to X1145. Open front/independent closure must expose straight crossing for supported raw-stock renewal; fixed station must not be trapped over sleeve. On hall side, separate open-front surface containment routes to upstream and bends outside lining. Actual box rear entry, head and seal, gland/termination, opening/supports, flex exit and strain relief, room-side unplug grip and complete carry remain unqualified."
+  },
+  "sourceWitness": {
+    "existingPlugReference": {
+      "manufacturer": "ML Accessories",
+      "reference": "SN1382 manufacturer datasheet created 23 August 2023, hosted by distributor",
+      "url": "https://www.electricalcounter.co.uk/amfile/file/download/file/43517/product/245335/",
+      "widthMm": 50,
+      "heightMm": 52,
+      "depthMm": 42,
+      "insertedProjectionMm": 20,
+      "materialAdmission": "NOT_ADMITTED: manufacturer declares polypropylene; the reference is a space witness, not an approved exception or instruction to replace a supplied plug."
+    },
+    "deskLampReference": {
+      "manufacturer": "Anglepoise",
+      "reference": "Type 75 desk lamp",
+      "url": "https://www.anglepoise.com/product/type-75-desk-lamp-jet-black/",
+      "baseDiameterMm": 195,
+      "shadeDiameterMm": 145,
+      "shadeHeightMm": 192,
+      "maximumReachMm": 900,
+      "leadLengthMm": 2700,
+      "materialAdmission": "NOT_ADMITTED: painted metal, insulation, wiring, switch, supplied lamp and full constituents remain unresolved."
+    },
+    "floorLampReference": {
+      "manufacturer": "Anglepoise",
+      "reference": "Type 75 floor lamp, Edition 4 dimensional witness only; colour not selected",
+      "url": "https://www.anglepoise.com/product/type-75-floor-lamp-paul-smith-edition-4/",
+      "baseDiameterMm": 250,
+      "poleHeightMm": 910,
+      "maximumReachMm": 1750,
+      "leadLengthMm": 2500,
+      "materialAdmission": "NOT_ADMITTED: painted metal, insulation, wiring, foot switch, supplied lamp and full constituents remain unresolved."
+    },
+    "previousCircuit": "DB-UTILITY/L3/STUDY-LIGHTING",
+    "retainedSocketCircuit": "DB-UTILITY/L3/STUDY-SOCKETS",
+    "existingLightingContinuity": {
+      "retiredCableRecoveryRequired": false,
+      "newInstalledIntermediateJoints": 0,
+      "continuousPhysicalMILengths": 5,
+      "sequence": [
+        "isolate-lock-prove-dead-all-sources",
+        "support-retained-circuit-and-retired-sections",
+        "disconnect-labelled-ends-and-release-glands",
+        "cut-consumed-cable-into-supported-scrap-lengths",
+        "remove-retired-sections-without-disturbing-retained-services",
+        "progressively-feed-new-continuous-length-through-accessible-planned-sleeves",
+        "form-bends-and-attach-independent-supports-progressively",
+        "make-matched-sealed-ends-and-test-before-energising"
+      ],
+      "newCoilFeedAndFormAccessQualified": false,
+      "installedContinuityQualified": false,
+      "scope": "Consumed cable may be cut after safe isolation. Reusable sourcebox, rails, covers and retained circuits keep their separate complete renewal checks. Historical local intact-body sweeps are narrow geometry screens, not a whole-house intact-cable extraction proof."
+    },
+    "existingLightingInstalledMouthQualified": false
+  },
+  "decision": "Compare ordinary plug-in appliance lighting with a source-independent room-side service route at a low straight access; retain high sleeve and adjacent socket as held evidence. No installed topology changed.",
+  "physicalAcceptance": false,
+  "ownerAcceptance": false
+}

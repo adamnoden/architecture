@@ -1,0 +1,14 @@
+{
+  "schema": "ias-room-service-study/1",
+  "stationId": "IAS/STUDY/north-ordinary-appliance-station",
+  "operatorTangentialOffsetMm": 200,
+  "operatorNormalOffsetMm": 430,
+  "lowCrossingHeightMm": 600,
+  "lowCrossingDoorwardOffsetMm": -550,
+  "minimumAccessGapMm": 25,
+  "authority": "Candidate geometry only. Ordinary north station derives from live corner and remains comparison-only; the proposed lower boundary cut offsets from the actual left door rough and is separate from both held high crossings. Operator offsets and gap are access requirements, not supplier or anthropometric acceptance. Do not drill or select a cable.",
+  "receiverWidthMm": 100,
+  "surfaceStationProjectionMm": 75,
+  "surfaceStationWidthMm": 150,
+  "newStationOperatorTangentialOffsetMm": 300
+}

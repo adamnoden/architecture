@@ -1,0 +1,479 @@
+{
+  "schema": "ias-room-photometry-input/1",
+  "units": "mm-cd-lux",
+  "rooms": [
+    {
+      "roomId": "GROUND/G-STUDY",
+      "sources": [
+        {
+          "lampId": "study/desk-task",
+          "peakCd": 360,
+          "exponent": 4,
+          "aim": {
+            "kind": "task",
+            "taskId": "study/desk-reading"
+          }
+        },
+        {
+          "lampId": "study/floor-arrival",
+          "peakCd": 120,
+          "exponent": 1,
+          "aim": {
+            "kind": "down"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "taskId": "study/desk-reading",
+          "supportId": "study-desk",
+          "offsetsXMm": [
+            -150,
+            -75,
+            0,
+            75,
+            150
+          ],
+          "offsetsYMm": [
+            -100,
+            0,
+            100
+          ],
+          "averageTargetLux": 500,
+          "minimumTargetLux": 200,
+          "observer": {
+            "anchor": {
+              "kind": "furniture",
+              "id": "study-chair"
+            },
+            "offsetMm": [
+              -50,
+              -300,
+              1200
+            ]
+          },
+          "scenarios": [
+            {
+              "id": "clear-full",
+              "scales": [],
+              "occluders": []
+            },
+            {
+              "id": "normal-occupant",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "seated-occupant",
+                  "anchor": {
+                    "kind": "furniture",
+                    "id": "study-chair"
+                  },
+                  "minMm": [
+                    -300,
+                    -300,
+                    730
+                  ],
+                  "maxMm": [
+                    300,
+                    200,
+                    1450
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "half-output",
+              "scales": [
+                {
+                  "lampId": "study/desk-task",
+                  "fraction": 0.5
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "lamp-off",
+              "scales": [
+                {
+                  "lampId": "study/desk-task",
+                  "fraction": 0
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "adverse-occlusion",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "hand-screening-paper",
+                  "anchor": {
+                    "kind": "task",
+                    "id": "study/desk-reading"
+                  },
+                  "minMm": [
+                    -225,
+                    -70,
+                    40
+                  ],
+                  "maxMm": [
+                    -50,
+                    70,
+                    200
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomId": "GROUND/G-KITCHEN",
+      "sources": [
+        {
+          "lampId": "kitchen/floor-ambient",
+          "peakCd": 120,
+          "exponent": 1,
+          "aim": {
+            "kind": "down"
+          }
+        },
+        {
+          "lampId": "kitchen/table-task",
+          "peakCd": 2500,
+          "exponent": 8,
+          "aim": {
+            "kind": "down"
+          }
+        },
+        {
+          "lampId": "kitchen/sink-task",
+          "peakCd": 1900,
+          "exponent": 8,
+          "aim": {
+            "kind": "down"
+          }
+        },
+        {
+          "lampId": "kitchen/hob-task",
+          "peakCd": 1900,
+          "exponent": 8,
+          "aim": {
+            "kind": "down"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "taskId": "kitchen/central-prep",
+          "supportId": "dining-table1200x800",
+          "offsetsXMm": [
+            -150,
+            -75,
+            0,
+            75,
+            150
+          ],
+          "offsetsYMm": [
+            -200,
+            -100,
+            0,
+            100,
+            200
+          ],
+          "averageTargetLux": 500,
+          "minimumTargetLux": 200,
+          "observer": {
+            "anchor": {
+              "kind": "furniture",
+              "id": "dining-chair-west-south"
+            },
+            "offsetMm": [
+              100,
+              0,
+              1200
+            ]
+          },
+          "scenarios": [
+            {
+              "id": "clear-full",
+              "scales": [],
+              "occluders": []
+            },
+            {
+              "id": "normal-occupant",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "seated-west-body",
+                  "anchor": {
+                    "kind": "furniture",
+                    "id": "dining-chair-west-south"
+                  },
+                  "minMm": [
+                    -200,
+                    -175,
+                    750
+                  ],
+                  "maxMm": [
+                    200,
+                    175,
+                    1450
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "half-output",
+              "scales": [
+                {
+                  "lampId": "kitchen/table-task",
+                  "fraction": 0.5
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "lamp-off",
+              "scales": [
+                {
+                  "lampId": "kitchen/table-task",
+                  "fraction": 0
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "adverse-occlusion",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "leaning-west-body",
+                  "anchor": {
+                    "kind": "furniture",
+                    "id": "dining-chair-west-south"
+                  },
+                  "minMm": [
+                    100,
+                    -175,
+                    850
+                  ],
+                  "maxMm": [
+                    450,
+                    175,
+                    1650
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "taskId": "kitchen/sink-work",
+          "supportId": "north-sink-station",
+          "offsetsXMm": [
+            -200,
+            -100,
+            0,
+            100,
+            200
+          ],
+          "offsetsYMm": [
+            -100,
+            0,
+            100
+          ],
+          "averageTargetLux": 500,
+          "minimumTargetLux": 200,
+          "observer": {
+            "anchor": {
+              "kind": "task",
+              "id": "kitchen/sink-work"
+            },
+            "offsetMm": [
+              0,
+              -350,
+              750
+            ]
+          },
+          "scenarios": [
+            {
+              "id": "clear-full",
+              "scales": [],
+              "occluders": []
+            },
+            {
+              "id": "normal-occupant",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "standing-sink-body",
+                  "anchor": {
+                    "kind": "task",
+                    "id": "kitchen/sink-work"
+                  },
+                  "minMm": [
+                    -220,
+                    -600,
+                    -900
+                  ],
+                  "maxMm": [
+                    220,
+                    -250,
+                    750
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "half-output",
+              "scales": [
+                {
+                  "lampId": "kitchen/sink-task",
+                  "fraction": 0.5
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "lamp-off",
+              "scales": [
+                {
+                  "lampId": "kitchen/sink-task",
+                  "fraction": 0
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "adverse-occlusion",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "leaning-sink-body",
+                  "anchor": {
+                    "kind": "task",
+                    "id": "kitchen/sink-work"
+                  },
+                  "minMm": [
+                    -220,
+                    -450,
+                    250
+                  ],
+                  "maxMm": [
+                    220,
+                    -15,
+                    800
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "taskId": "kitchen/hob-work",
+          "supportId": "north-cooking-station",
+          "offsetsXMm": [
+            -200,
+            -100,
+            0,
+            100,
+            200
+          ],
+          "offsetsYMm": [
+            -100,
+            0,
+            100
+          ],
+          "averageTargetLux": 500,
+          "minimumTargetLux": 200,
+          "observer": {
+            "anchor": {
+              "kind": "task",
+              "id": "kitchen/hob-work"
+            },
+            "offsetMm": [
+              0,
+              -350,
+              750
+            ]
+          },
+          "scenarios": [
+            {
+              "id": "clear-full",
+              "scales": [],
+              "occluders": []
+            },
+            {
+              "id": "normal-occupant",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "standing-hob-body",
+                  "anchor": {
+                    "kind": "task",
+                    "id": "kitchen/hob-work"
+                  },
+                  "minMm": [
+                    -220,
+                    -600,
+                    -900
+                  ],
+                  "maxMm": [
+                    220,
+                    -250,
+                    750
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "half-output",
+              "scales": [
+                {
+                  "lampId": "kitchen/hob-task",
+                  "fraction": 0.5
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "lamp-off",
+              "scales": [
+                {
+                  "lampId": "kitchen/hob-task",
+                  "fraction": 0
+                }
+              ],
+              "occluders": []
+            },
+            {
+              "id": "adverse-occlusion",
+              "scales": [],
+              "occluders": [
+                {
+                  "id": "leaning-hob-body",
+                  "anchor": {
+                    "kind": "task",
+                    "id": "kitchen/hob-work"
+                  },
+                  "minMm": [
+                    -220,
+                    -450,
+                    250
+                  ],
+                  "maxMm": [
+                    220,
+                    -15,
+                    800
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

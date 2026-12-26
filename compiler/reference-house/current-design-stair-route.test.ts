@@ -303,6 +303,25 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   assert.equal(rebound.bindings.implementations[rainwaterAdapter], 'de7e34f719d47f09fc683810dd97442dfa491d9a')
   assert.equal(document.bindings.implementations[rainwaterAdapter], '429819186ddae8dc04280791434ec6576a8f502c')
   rebound.bindings.implementations[rainwaterAdapter] = document.bindings.implementations[rainwaterAdapter]
+  // The optional IAS lighting assemblies enter the shared implementation inventory.
+  // This historical wrapper had none of them. Only these exact additions are reviewed.
+  const lighting = {
+    'compiler/reference-house/current-design/assemblies/room-lighting-direct-fitted.ts': '596bf922882b0df75897543518ed7b2d31e592ae',
+    'compiler/reference-house/current-design/assemblies/room-lighting-direct-hall.ts': 'fff28ac7b5f8db53124155f8e99d30ae62930584',
+    'compiler/reference-house/current-design/assemblies/room-lighting-drawing.ts': 'ad2d7bbb0f74b90c01879bf6fb5faa182101c55b',
+    'compiler/reference-house/current-design/assemblies/room-lighting-fitted-station.ts': 'e957850384e0aac73f4567a3b8af0bfad0fee52d',
+    'compiler/reference-house/current-design/assemblies/room-lighting-hall-access.ts': '63d316e6c6ab6d3a5110ca94a0bf17aa28eda9d0',
+    'compiler/reference-house/current-design/assemblies/room-lighting-low-station-drawing.ts': '4aa1a9bd158e8e94f3fb3a4c07461dd4d06a7524',
+    'compiler/reference-house/current-design/assemblies/room-lighting-occupied.ts': '9ee365c1bd39a23cb953c007992ac79caa799ed4',
+    'compiler/reference-house/current-design/assemblies/room-lighting-photometry.ts': 'aaf43416dd11963ecda232177335e711c83dd17c',
+    'compiler/reference-house/current-design/assemblies/room-lighting-service.ts': '36d4a7ebdf4ff85af5890fa8741129928625dd2c',
+    'compiler/reference-house/current-design/assemblies/room-lighting.ts': 'dd902cfdd1b582821e156d579145063c11768c5c',
+  }
+  for (const [key, blob] of Object.entries(lighting)) {
+    assert.equal(Object.hasOwn(rebound.bindings.implementations, key), false)
+    assert.equal(document.bindings.implementations[key], blob)
+    rebound.bindings.implementations[key] = blob
+  }
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')

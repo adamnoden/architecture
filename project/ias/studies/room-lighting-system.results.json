@@ -1,0 +1,3466 @@
+{
+  "schema": "ias-room-lighting-system-result/1",
+  "identity": "5b03a9589eb078adaa7b95a9f1d2b2c7a44ac59dff29c9908944297a6ce40234",
+  "scope": "candidate only; nominal and occupied results independent",
+  "sourceHashes": {
+    "project/ias/studies/room-lighting-candidate.json": "ec6efa3f2f042b04b6e8ae04fd00cfe3dcbedc0d5248c944fc9dc038bedafd63",
+    "project/ias/studies/room-lighting-occupied-candidate.json": "fc85f855089aa6c51dc1ecdc9bc82552e0b59f62bf8466dfa23194224970c927",
+    "project/ias/studies/room-lighting-service-inputs.json": "7fd6973d5bf08f56f871755e4e568883eb51c1351b135914676a7fed867562e2",
+    "project/ias/studies/room-lighting-service.results.json": "7182ea64ae1e1c6bd6946c529898d825064dcd9260a8001c8b4e9c2ebb8a172e",
+    "compiler/reference-house/current-design/assemblies/room-lighting.ts": "5d0e3321694209b03094a4c8caa0a3b827d826d7ca63c8329369622156716da6",
+    "compiler/reference-house/current-design/assemblies/room-lighting-occupied.ts": "9c7c8ecef4064c5fbddb71d1b5a34f8fb8906b4a076dd65aede1fa71347bc709",
+    "compiler/reference-house/current-design/assemblies/room-lighting-service.ts": "94c496ae8a49dd1a08de0ffeba5bc7a9ef22db4996097e492a4c20602b54bee8",
+    "compiler/reference-house/current-design/assemblies/room-lighting-drawing.ts": "31b68127391989d23051865a825dc80b811758eb65e37218c28f48d75689ee5d",
+    "project/ias/studies/room-lighting-service.ts": "30622eb249598b9175eb384569ae8db8be0711e8fe0f0ea65eb5762b6b115abf",
+    "project/ias/studies/room-lighting-system.ts": "9f170226f3d159b71616f78296bb1675cf9558d29e693b3b6354dc0e113c4a91"
+  },
+  "nominal": {
+    "schema": "ias-room-lighting/1",
+    "scope": "nominal-plan geometric comparison; physical service, photometry and construction unproved",
+    "units": "mm",
+    "source": {
+      "id": "RH-LAYOUT-REVISION-02",
+      "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+      "caseDigest": "8e94c73e6c13d3c6203205103a1cdb48125cb0b3d9c9d2420d7b86a8ffe3d28b"
+    },
+    "rooms": [
+      {
+        "roomId": "GROUND/G-STUDY",
+        "status": "comparison-only",
+        "dependencyDigest": "052ef01132887b783dc895028b977bac265b4de6513a60efeb8801b2e9295ff2",
+        "roomBoxesMm": [
+          [
+            0,
+            0,
+            4800,
+            1200
+          ],
+          [
+            0,
+            1200,
+            3400,
+            2650
+          ]
+        ],
+        "areaM2": 10.69,
+        "clearHeightMm": 3100,
+        "domain": "nominal-room-reservation",
+        "heightScreen": "reference-clear-height-only",
+        "nominalWallLands": [
+          {
+            "hostId": "GROUND/outer-south",
+            "box": [
+              0,
+              0,
+              4800,
+              417.5
+            ]
+          },
+          {
+            "hostId": "GROUND/outer-west",
+            "box": [
+              0,
+              0,
+              417.5,
+              2650
+            ]
+          },
+          {
+            "hostId": "GROUND/study-north",
+            "box": [
+              0,
+              2587.5,
+              3400,
+              2650
+            ]
+          },
+          {
+            "hostId": "GROUND/study-east",
+            "box": [
+              4737.5,
+              0,
+              4800,
+              1200
+            ]
+          },
+          {
+            "hostId": "GROUND/cloak-west",
+            "box": [
+              3337.5,
+              1200,
+              3400,
+              2650
+            ]
+          },
+          {
+            "hostId": "GROUND/cloak-south",
+            "box": [
+              3400,
+              1137.5,
+              4800,
+              1200
+            ]
+          }
+        ],
+        "openings": [
+          {
+            "id": "GROUND/south-window-0",
+            "hostWallId": "GROUND/outer-south",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window",
+            "centerPlanMm": [
+              1800,
+              0
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                12000,
+                0
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 1300,
+                "high": 2300,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/south-window-1",
+            "hostWallId": "GROUND/outer-south",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "kind": "window",
+            "centerPlanMm": [
+              3900,
+              0
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                12000,
+                0
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 3400,
+                "high": 4400,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/west-window-0",
+            "hostWallId": "GROUND/outer-west",
+            "centreMm": 1800,
+            "widthMm": 1000,
+            "kind": "window",
+            "centerPlanMm": [
+              0,
+              1800
+            ],
+            "axis": 1,
+            "hostReference": {
+              "from": [
+                0,
+                12000
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 1300,
+                "high": 2300,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/study-door",
+            "hostWallId": "GROUND/study-north",
+            "centreMm": 2850,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            },
+            "centerPlanMm": [
+              2850,
+              2650
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                0,
+                2650
+              ],
+              "to": [
+                3400,
+                2650
+              ],
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "roomContactWidthMm": 900,
+            "cuts": [
+              {
+                "low": 2400,
+                "high": 3300,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": "outward",
+            "doorApproachBoxesMm": [
+              [
+                2400,
+                1687.5,
+                3300,
+                2587.5
+              ]
+            ]
+          }
+        ],
+        "stations": [
+          {
+            "id": "study/desk-outlet",
+            "hostWallId": "GROUND/outer-west",
+            "alongMm": 800,
+            "faceInsetMm": 452.5,
+            "zMm": 600,
+            "accessWidthMm": 200,
+            "accessDepthMm": 120,
+            "centreMm": [
+              452.5,
+              800,
+              600
+            ],
+            "accessBoxMm": [
+              452.5,
+              700,
+              572.5,
+              900
+            ],
+            "requiredInsetMm": 417.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "study/arrival-outlet",
+            "hostWallId": "GROUND/study-north",
+            "alongMm": 700,
+            "faceInsetMm": 62.5,
+            "zMm": 600,
+            "accessWidthMm": 200,
+            "accessDepthMm": 120,
+            "centreMm": [
+              700,
+              2587.5,
+              600
+            ],
+            "accessBoxMm": [
+              600,
+              2467.5,
+              800,
+              2587.5
+            ],
+            "requiredInsetMm": 62.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "study/arrival-switch",
+            "hostWallId": "GROUND/study-north",
+            "alongMm": 2200,
+            "faceInsetMm": 62.5,
+            "zMm": 1100,
+            "accessWidthMm": 250,
+            "accessDepthMm": 300,
+            "centreMm": [
+              2200,
+              2587.5,
+              1100
+            ],
+            "accessBoxMm": [
+              2075,
+              2287.5,
+              2325,
+              2587.5
+            ],
+            "requiredInsetMm": 62.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          }
+        ],
+        "lamps": [
+          {
+            "id": "study/desk-task",
+            "kind": "portable",
+            "positionMm": [
+              740,
+              800,
+              1050
+            ],
+            "connectionMm": [
+              740,
+              800,
+              730
+            ],
+            "stationId": "study/desk-outlet",
+            "leadRouteMm": [
+              [
+                452.5,
+                800,
+                600
+              ],
+              [
+                575,
+                800,
+                600
+              ],
+              [
+                575,
+                800,
+                730
+              ],
+              [
+                740,
+                800,
+                730
+              ]
+            ],
+            "maxLeadMm": 2700,
+            "feedQualification": "lead geometry only; fixed circuit remains held",
+            "actualLeadMm": 417.5,
+            "spareLeadMm": 2282.5,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "study/nominal-desk"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "study/floor-arrival",
+            "kind": "portable",
+            "positionMm": [
+              700,
+              2400,
+              1500
+            ],
+            "connectionMm": [
+              700,
+              2400,
+              0
+            ],
+            "stationId": "study/arrival-outlet",
+            "leadRouteMm": [
+              [
+                700,
+                2587.5,
+                600
+              ],
+              [
+                700,
+                2587.5,
+                0
+              ],
+              [
+                700,
+                2400,
+                0
+              ]
+            ],
+            "maxLeadMm": 2500,
+            "feedQualification": "lead geometry only; fixed circuit remains held",
+            "actualLeadMm": 787.5,
+            "spareLeadMm": 1712.5,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [],
+            "issues": [],
+            "state": "route-screen-only"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "study/arrival",
+            "positionMm": [
+              2200,
+              2400,
+              850
+            ],
+            "preferredLampIds": [
+              "study/floor-arrival"
+            ],
+            "maxDistanceMm": 1800,
+            "distances": [
+              {
+                "lampId": "study/floor-arrival",
+                "distanceMm": 1634.7782724271815,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/west-window-0",
+              "planDistanceMm": 2202.271554554524
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "study/desk-reading",
+            "positionMm": [
+              1200,
+              950,
+              730
+            ],
+            "preferredLampIds": [
+              "study/desk-task"
+            ],
+            "maxDistanceMm": 800,
+            "distances": [
+              {
+                "lampId": "study/desk-task",
+                "distanceMm": 580.086200490927,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/south-window-0",
+              "planDistanceMm": 955.24865872714
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "study/seated-surround",
+            "positionMm": [
+              1500,
+              1700,
+              1000
+            ],
+            "preferredLampIds": [
+              "study/floor-arrival"
+            ],
+            "maxDistanceMm": 1600,
+            "distances": [
+              {
+                "lampId": "study/floor-arrival",
+                "distanceMm": 1174.734012447073,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/west-window-0",
+              "planDistanceMm": 1500
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          }
+        ],
+        "issues": [],
+        "obstructionOutsideRoom": [],
+        "partialApertures": [],
+        "daylight": {
+          "windowCount": 3,
+          "windowContactWidthMm": 3000,
+          "state": "plan-aperture-proxy-only"
+        },
+        "doorCount": 1,
+        "obstructions": [
+          {
+            "id": "study/nominal-desk",
+            "boxMm": [
+              600,
+              600,
+              2200,
+              1300
+            ]
+          },
+          {
+            "id": "study/nominal-chair",
+            "boxMm": [
+              1000,
+              1400,
+              2000,
+              2300
+            ]
+          }
+        ],
+        "withheld": [
+          "installed/fitted clearance and removal",
+          "door hardware and actual circulation",
+          "illuminance / glare / reflectance / daylight sufficiency",
+          "electrical circuit protection, support and renewal",
+          "thermal, wet-zone and product suitability"
+        ]
+      },
+      {
+        "roomId": "GROUND/G-KITCHEN",
+        "status": "findings",
+        "dependencyDigest": "b4af60ef7156ea252958cfa6c7058e362afce2eb287e1944a52c196b222a117f",
+        "roomBoxesMm": [
+          [
+            8167.5,
+            8167.5,
+            12000,
+            12000
+          ]
+        ],
+        "areaM2": 14.68805625,
+        "clearHeightMm": 3100,
+        "domain": "nominal-room-reservation",
+        "heightScreen": "reference-clear-height-only",
+        "nominalWallLands": [
+          {
+            "hostId": "GROUND/outer-east",
+            "box": [
+              11582.5,
+              8167.5,
+              12000,
+              12000
+            ]
+          },
+          {
+            "hostId": "GROUND/outer-north",
+            "box": [
+              8167.5,
+              11582.5,
+              12000,
+              12000
+            ]
+          },
+          {
+            "hostId": "GROUND/pantry-north",
+            "box": [
+              9500,
+              8105,
+              12000,
+              8167.5
+            ]
+          }
+        ],
+        "openings": [
+          {
+            "id": "GROUND/east-window-3",
+            "hostWallId": "GROUND/outer-east",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window",
+            "centerPlanMm": [
+              12000,
+              10200
+            ],
+            "axis": 1,
+            "hostReference": {
+              "from": [
+                12000,
+                0
+              ],
+              "to": [
+                12000,
+                12000
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 9700,
+                "high": 10700,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/north-window-3",
+            "hostWallId": "GROUND/outer-north",
+            "centreMm": 8100,
+            "widthMm": 1000,
+            "kind": "window",
+            "centerPlanMm": [
+              8100,
+              12000
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                12000,
+                12000
+              ],
+              "to": [
+                0,
+                12000
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 432.5,
+            "cuts": [
+              {
+                "low": 8167.5,
+                "high": 8600,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/north-window-4",
+            "hostWallId": "GROUND/outer-north",
+            "centreMm": 10200,
+            "widthMm": 1000,
+            "kind": "window",
+            "centerPlanMm": [
+              10200,
+              12000
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                12000,
+                12000
+              ],
+              "to": [
+                0,
+                12000
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 9700,
+                "high": 10700,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/pantry-door",
+            "hostWallId": "GROUND/pantry-north",
+            "centreMm": 10900,
+            "widthMm": 900,
+            "kind": "door",
+            "operation": {
+              "leaves": 1,
+              "swing": "left",
+              "hinge": "high"
+            },
+            "centerPlanMm": [
+              10900,
+              8105
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                9500,
+                8105
+              ],
+              "to": [
+                12000,
+                8105
+              ],
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "roomContactWidthMm": 900,
+            "cuts": [
+              {
+                "low": 10450,
+                "high": 11350,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": "outward",
+            "doorApproachBoxesMm": [
+              [
+                10450,
+                8167.5,
+                11350,
+                9067.5
+              ]
+            ]
+          }
+        ],
+        "stations": [
+          {
+            "id": "kitchen/ambient-outlet",
+            "hostWallId": "GROUND/pantry-north",
+            "alongMm": 10000,
+            "faceInsetMm": 125,
+            "zMm": 600,
+            "accessWidthMm": 250,
+            "accessDepthMm": 120,
+            "centreMm": [
+              10000,
+              8230,
+              600
+            ],
+            "accessBoxMm": [
+              9875,
+              8230,
+              10125,
+              8350
+            ],
+            "requiredInsetMm": 62.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "kitchen/high-accessible-feed",
+            "hostWallId": "GROUND/pantry-north",
+            "alongMm": 10000,
+            "faceInsetMm": 125,
+            "zMm": 3000,
+            "accessWidthMm": 600,
+            "accessDepthMm": 650,
+            "centreMm": [
+              10000,
+              8230,
+              3000
+            ],
+            "accessBoxMm": [
+              9700,
+              8230,
+              10300,
+              8880
+            ],
+            "requiredInsetMm": 62.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "kitchen/arrival-switch",
+            "hostWallId": "GROUND/pantry-north",
+            "alongMm": 10300,
+            "faceInsetMm": 125,
+            "zMm": 1100,
+            "accessWidthMm": 200,
+            "accessDepthMm": 300,
+            "centreMm": [
+              10300,
+              8230,
+              1100
+            ],
+            "accessBoxMm": [
+              10200,
+              8230,
+              10400,
+              8530
+            ],
+            "requiredInsetMm": 62.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          }
+        ],
+        "lamps": [
+          {
+            "id": "kitchen/floor-ambient",
+            "kind": "portable",
+            "positionMm": [
+              10000,
+              8390,
+              1500
+            ],
+            "connectionMm": [
+              10000,
+              8390,
+              0
+            ],
+            "stationId": "kitchen/ambient-outlet",
+            "leadRouteMm": [
+              [
+                10000,
+                8230,
+                600
+              ],
+              [
+                10000,
+                8230,
+                0
+              ],
+              [
+                10000,
+                8390,
+                0
+              ]
+            ],
+            "maxLeadMm": 2500,
+            "feedQualification": "lead geometry only; fixed circuit remains held",
+            "actualLeadMm": 760,
+            "spareLeadMm": 1740,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "kitchen/table-task",
+            "kind": "fixed-task",
+            "positionMm": [
+              9000,
+              9400,
+              2750
+            ],
+            "connectionMm": [
+              9000,
+              9400,
+              3000
+            ],
+            "stationId": "kitchen/high-accessible-feed",
+            "leadRouteMm": [
+              [
+                10000,
+                8230,
+                3000
+              ],
+              [
+                10000,
+                9400,
+                3000
+              ],
+              [
+                9000,
+                9400,
+                3000
+              ]
+            ],
+            "maxLeadMm": null,
+            "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified",
+            "actualLeadMm": 2170,
+            "spareLeadMm": null,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "kitchen/nominal-table",
+              "kitchen/nominal-east-south-chair"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "kitchen/sink-task",
+            "kind": "fixed-task",
+            "positionMm": [
+              9150,
+              11150,
+              2700
+            ],
+            "connectionMm": [
+              9150,
+              11150,
+              3000
+            ],
+            "stationId": "kitchen/high-accessible-feed",
+            "leadRouteMm": [
+              [
+                10000,
+                8230,
+                3000
+              ],
+              [
+                10000,
+                11150,
+                3000
+              ],
+              [
+                9150,
+                11150,
+                3000
+              ]
+            ],
+            "maxLeadMm": null,
+            "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified",
+            "actualLeadMm": 3770,
+            "spareLeadMm": null,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "kitchen/nominal-east-south-chair",
+              "kitchen/nominal-east-north-chair",
+              "kitchen/nominal-sink"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "kitchen/hob-task",
+            "kind": "fixed-task",
+            "positionMm": [
+              11050,
+              11150,
+              2700
+            ],
+            "connectionMm": [
+              11050,
+              11150,
+              3000
+            ],
+            "stationId": "kitchen/high-accessible-feed",
+            "leadRouteMm": [
+              [
+                10000,
+                8230,
+                3000
+              ],
+              [
+                10000,
+                11150,
+                3000
+              ],
+              [
+                11050,
+                11150,
+                3000
+              ]
+            ],
+            "maxLeadMm": null,
+            "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified",
+            "actualLeadMm": 3970,
+            "spareLeadMm": null,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "kitchen/nominal-east-south-chair",
+              "kitchen/nominal-east-north-chair",
+              "kitchen/nominal-hob"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "kitchen/arrival-ambient",
+            "positionMm": [
+              10500,
+              8490,
+              850
+            ],
+            "preferredLampIds": [
+              "kitchen/floor-ambient"
+            ],
+            "maxDistanceMm": 1800,
+            "distances": [
+              {
+                "lampId": "kitchen/floor-ambient",
+                "distanceMm": 826.1355820929153,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/east-window-3",
+              "planDistanceMm": 1927.2000415109999
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/dining-ambient",
+            "positionMm": [
+              9300,
+              9700,
+              750
+            ],
+            "preferredLampIds": [
+              "kitchen/floor-ambient",
+              "kitchen/table-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/floor-ambient",
+                "distanceMm": 1663.9110553151572,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              },
+              {
+                "lampId": "kitchen/table-task",
+                "distanceMm": 2044.5048300260873,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-4",
+              "planDistanceMm": 2334.5235059857505
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/central-prep",
+            "positionMm": [
+              9100,
+              9400,
+              750
+            ],
+            "preferredLampIds": [
+              "kitchen/table-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/table-task",
+                "distanceMm": 2002.4984394500786,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-3",
+              "planDistanceMm": 2647.6404589747453
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/sink-work",
+            "positionMm": [
+              9150,
+              11100,
+              900
+            ],
+            "preferredLampIds": [
+              "kitchen/sink-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/sink-task",
+                "distanceMm": 1800.6943105369107,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-3",
+              "planDistanceMm": 1054.7511554864493
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/hob-work",
+            "positionMm": [
+              11050,
+              11100,
+              900
+            ],
+            "preferredLampIds": [
+              "kitchen/hob-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/hob-task",
+                "distanceMm": 1800.6943105369107,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-4",
+              "planDistanceMm": 965.6603957913984
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          }
+        ],
+        "issues": [
+          "APERTURE_ONLY_PARTIALLY_BORDERS_ROOM"
+        ],
+        "obstructionOutsideRoom": [],
+        "partialApertures": [
+          "GROUND/north-window-3"
+        ],
+        "daylight": {
+          "windowCount": 3,
+          "windowContactWidthMm": 2432.5,
+          "state": "plan-aperture-proxy-only"
+        },
+        "doorCount": 1,
+        "obstructions": [
+          {
+            "id": "kitchen/nominal-table",
+            "boxMm": [
+              8900,
+              9100,
+              9700,
+              10300
+            ]
+          },
+          {
+            "id": "kitchen/nominal-west-south-chair",
+            "boxMm": [
+              8400,
+              9150,
+              8900,
+              9650
+            ]
+          },
+          {
+            "id": "kitchen/nominal-west-north-chair",
+            "boxMm": [
+              8400,
+              9750,
+              8900,
+              10250
+            ]
+          },
+          {
+            "id": "kitchen/nominal-east-south-chair",
+            "boxMm": [
+              9700,
+              9150,
+              10200,
+              9650
+            ]
+          },
+          {
+            "id": "kitchen/nominal-east-north-chair",
+            "boxMm": [
+              9700,
+              9750,
+              10200,
+              10250
+            ]
+          },
+          {
+            "id": "kitchen/nominal-sink",
+            "boxMm": [
+              8700,
+              10970.5,
+              9600,
+              11570.5
+            ]
+          },
+          {
+            "id": "kitchen/nominal-hob",
+            "boxMm": [
+              10750,
+              10970.5,
+              11350,
+              11570.5
+            ]
+          },
+          {
+            "id": "kitchen/nominal-cold-storage",
+            "boxMm": [
+              10920.5,
+              8725,
+              11570.5,
+              9375
+            ]
+          },
+          {
+            "id": "kitchen/nominal-larder",
+            "boxMm": [
+              9650,
+              11370.5,
+              10650,
+              11570.5
+            ]
+          }
+        ],
+        "withheld": [
+          "installed/fitted clearance and removal",
+          "door hardware and actual circulation",
+          "illuminance / glare / reflectance / daylight sufficiency",
+          "electrical circuit protection, support and renewal",
+          "thermal, wet-zone and product suitability"
+        ]
+      }
+    ],
+    "occupiedEvidence": {
+      "state": "withheld",
+      "reason": "Occupied evidence is separate from this nominal comparison; correspondence and fitted renewal not established.",
+      "selectedBindingDigests": {
+        "occupied": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "study": "40a1d02198c6b6931fca99bcfcf81729915249e84bb21abfd0ffe821ec386fb4"
+      }
+    }
+  },
+  "occupied": {
+    "schema": "ias-occupied-room-lighting/1",
+    "status": "comparison",
+    "scope": "Exact occupied-development source; candidate lighting and any edited geometry not adopted. No fitted clearance, photometry, electrical or physical release acceptance.",
+    "source": {
+      "occupiedBindingId": "had-occupied-services",
+      "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+      "identities": {
+        "compiler/reference-house/current-design/occupied-services.ts": "80f31158e629120a3719a8d3b26774b7f2f07da2",
+        "project/had/inhabited-services-selection.md": "4ff15ebce20dccee4205a9cea70b7b1ab533db30",
+        "project/had/studies/cooker-fault.mjs": "8eaf819eac101f22e306d62376c6836ac67beb49",
+        "project/had/studies/current-house-service-outputs.mjs": "ed9b9796099e5b8736d11a1d90bb93a566bfe12d",
+        "project/had/studies/current-house-services.json": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+        "project/had/studies/current-house.mjs": "58bf1a6248af8268de70d838cce23f249ce30b91",
+        "project/had/studies/fitted-house-services.mjs": "a22e08e94dc1d8fc2ae84b5fed5a71eaf97e3dd5",
+        "project/had/studies/incoming-water.mjs": "cf7ac8e90a3fa52d3be5942d7a8c01b587ee320e",
+        "project/had/studies/inhabited-service-compose.mjs": "632421d4b4b4dcdc028590694e877d290d768485",
+        "project/had/studies/inhabited-service-faults.mjs": "0499f4a2e648838dad54578412fc04bfe60ff31e",
+        "project/had/studies/inhabited-service-rooms.mjs": "07035847ee3475cbfd22a1f67bbf1fa435b1986c",
+        "project/had/studies/occupied-condensate-port.mjs": "74149aa363733c8902ff9721adb62cbe8a4a98ab",
+        "project/had/studies/occupied-service-plate.mjs": "1d5b59e2945bcc58234d7ee96d41ec3473aa1ec2",
+        "project/had/studies/receiver-selection.json": "f43ca5bc2bb8d5800d80c2dd6951ac7c3f5e8354",
+        "project/had/studies/selected-service-interfaces.mjs": "712065e8dfefc0c2d357e232ca17bbed5a376ea2",
+        "project/had/studies/selected-service-plate.mjs": "732c5d440d2963a6092a0bf2bfdd8df8e198a54b",
+        "project/had/studies/selected-water-duties.mjs": "332755d589080661042af6491d0f23d7947829bf",
+        "project/had/studies/service-apertures.mjs": "ecfe9aed698346a8a260ac6f0f35981717dd08c0",
+        "project/had/studies/service-head-maintenance.mjs": "2c10be026021f6baeb64f0b7802ba931d48d6bb7",
+        "project/had/studies/service-interface-geometry.mjs": "0d5383132ae49bd1323492ae5eaa7337319c68f2",
+        "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
+        "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/ias/studies/fitted-wc-schedule.json": "5e20c73409b5406a2de9d7ee7e5853e9302189c8",
+        "project/ias/studies/household-water.json": "30c96e79dd3a35c96bb30e355b668c9a710a4060",
+        "project/ias/studies/shared-family-bathing.json": "8f49647baf8c07260438fd909c11af8eaaad4ba8",
+        "project/ias/studies/utility-first-release.json": "be84a64623c8042a002af108a784b8668acd7542",
+        "project/ias/studies/utility-host-revised-route.json": "6573da78a943647c900ae876d6b0701dbe2ca0cb",
+        "project/ias/studies/workable-floor-tiles.mjs": "af462e054441fdf8bb40fccbd6021bbe0f0726d0",
+        "project/ias/studies/workable-lining-dimensions.mjs": "c028959c486242d72f95eeac9dc9e8854191cb6d",
+        "project/ias/studies/workable-room-assemblies.json": "6be5770a7caf3155a34a4cfd5236c4908aa46b15",
+        "project/ias/studies/workable-room-assemblies.mjs": "927dd01ea360cac019c7d2635ae477ba187e987c",
+        "project/ias/studies/workable-study-floor.json": "4cc89e12782021fa6de7752d3313d3487b22f872",
+        "project/ias/studies/workable-study-floor.mjs": "d00522ea819fad915e82e76fe733ce4073beed9c",
+        "project/ias/studies/workable-study-release.json": "6b890c098e2e025b0db29bb2568a5fc256b64b8d",
+        "project/ias/studies/workable-study-release.mjs": "c35969d287854cfec00e249226f8da0a0caf2f4e",
+        "project/mat/studies/joined-cooker-system.json": "d04dd78ba3fd040c7abd1aecb94aa9a3ce95d5e0",
+        "project/mat/studies/local-extract-heat-and-store.json": "550709d0e0ca0acff81cb42e502640771f4ac2d0",
+        "project/mat/studies/loggia-soffit.json": "c9c914169547bd42b90cd69512ba1a28d97ca6fe",
+        "project/mat/studies/service-material-offer.json": "e5686440fa6a3f68387576883b1e0c768e0596bb",
+        "project/mat/studies/tempered-kitchen-air.json": "b18044acaec99caf00eab9a542fff78e510857c9",
+        "project/mat/studies/whole-house-leakage-duty.json": "5b93cdd9ea1ee7d825fa4596a44caf06431afc49",
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+        "project/mat/studies/whole-house-service-baseline.py": "e1c4e1a645ee707622c9bcc7a064fcd430715a63",
+        "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
+        "project/mra/studies/internal-leak-study.mjs": "13b386c13babd955150969cee325d30c9c441cb5",
+        "project/rwt/studies/outer-network.py": "39fbdd10eb8a8e463cee5c28b4210e132503ad04",
+        "project/str/studies/current-house-arch-movement.json": "05db94a987c7bf45b885c6d02f701b31bcf91740",
+        "project/str/studies/house-corner-rewind.json": "2a3f6ccb0f869c0ab860ba7846bbdbe2613ee640",
+        "project/str/studies/reconciled-house-interface.json": "4b680b7012bda54d4aff83da8f8718b3b191ea69"
+      },
+      "studyBasis": {
+        "room": {
+          "currentPlanBasis": "RH-LAYOUT-REVISION-02",
+          "occupiedHouse": "HAD-SERVICES-02",
+          "roomId": "GROUND/G-STUDY",
+          "bindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+          "floor": {
+            "path": "project/ias/studies/workable-study-floor.json",
+            "sha256": "db86483f5d040c819b9d169c98f70e4f267cfca838ed942cd98c766f9d7f4593"
+          },
+          "release": {
+            "path": "project/ias/studies/workable-study-release.json",
+            "sha256": "c902cc720c22b53340b1b70e219d332b1625b211711137d16ec40be6d357067c"
+          },
+          "furnishedGeometrySha256": "ff387bfb8119310c7fccbd54848d8982bd2feba8541b297b0583bd8640f1352e",
+          "structuralConsequenceDigest": "b933b2d892cc512b799cb5774c71da4cd2833d1a6cbef9a3deb0ac91c13695b3"
+        },
+        "roomKitCaseDigest": "9ca4d63094b2863d4fece636872cceceda0cfc88562a85f053e78fc79cea1936",
+        "wallTransitionDigest": "6c11ef7c4ea9de265ce3f79c380ccddcfdfe315dec07e9fe42cfa3bfeb98a275",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "inputsSHA256": {
+          "project/ias/studies/adaptable-study-lighting.json": "02fb40391ab20ff76f90aef1074b82fca711f6b46bb8d6dd66a36fb5778f2302",
+          "project/ias/studies/lighting-component-references.json": "e9b6396f3a538f8a3e283387449fe1027d49f419322848fd45712cd59f7ed5a9"
+        }
+      },
+      "geometryDigest": "b3e4f9186a4dc1a9fb3115f659c36ca241bceca1b40b2534e4e1b9e555a8332e",
+      "caseDigest": "45549776e7bda3dc9ce8162b3b8f05adb62ad46ffc6cdea4f33b68f3302ed3bc",
+      "variant": null,
+      "currentGeometryDigest": "49ee0583dd2cf5449e3c1823648863c2cd73ea7b64290f90bb59d1fdafa87939"
+    },
+    "rooms": [
+      {
+        "roomId": "GROUND/G-STUDY",
+        "status": "comparison-only",
+        "dependencyDigest": "d788fd8e0e92997cb00122146723f32ea192c2ab17f228f4487f990ad0213719",
+        "roomBoxesMm": [
+          [
+            1289.5,
+            429.5,
+            4703,
+            489.5
+          ],
+          [
+            489.5,
+            489.5,
+            4703,
+            1103
+          ],
+          [
+            489.5,
+            1103,
+            3303,
+            1289.5
+          ],
+          [
+            429.5,
+            1289.5,
+            3303,
+            2553
+          ],
+          [
+            429.5,
+            2553,
+            2720.5,
+            3150.5
+          ]
+        ],
+        "areaM2": 8.31404975,
+        "clearHeightMm": 3100,
+        "domain": "occupied-room-bands",
+        "heightScreen": "reference-clear-height-only",
+        "nominalWallLands": [],
+        "openings": [
+          {
+            "id": "GROUND/south-window-0",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850,
+            "centerPlanMm": [
+              2100,
+              0
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                12000,
+                0
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 1600,
+                "high": 2600,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/south-window-1",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850,
+            "centerPlanMm": [
+              3900,
+              0
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                12000,
+                0
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 3400,
+                "high": 4400,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/west-window-0",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850,
+            "centerPlanMm": [
+              0,
+              2100
+            ],
+            "axis": 1,
+            "hostReference": {
+              "from": [
+                0,
+                12000
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 1600,
+                "high": 2600,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/study-door",
+            "hostWallId": "GROUND/study-L-north",
+            "kind": "door",
+            "centreMm": 1800,
+            "widthMm": 900,
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            },
+            "centerPlanMm": [
+              1800,
+              3247.5
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                0,
+                3247.5
+              ],
+              "to": [
+                2817.5,
+                3247.5
+              ],
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "roomContactWidthMm": 900,
+            "cuts": [
+              {
+                "low": 1350,
+                "high": 2250,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": "outward",
+            "doorApproachBoxesMm": [
+              [
+                1350,
+                2250.5,
+                2250,
+                3150.5
+              ]
+            ]
+          }
+        ],
+        "stations": [
+          {
+            "id": "study/desk-outlet",
+            "hostWallId": "GROUND/outer-west",
+            "alongMm": 800,
+            "faceInsetMm": 537.5,
+            "zMm": 600,
+            "accessWidthMm": 200,
+            "accessDepthMm": 120,
+            "centreMm": [
+              537.5,
+              800,
+              600
+            ],
+            "accessBoxMm": [
+              537.5,
+              700,
+              657.5,
+              900
+            ],
+            "requiredInsetMm": 429.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "study/arrival-outlet",
+            "hostWallId": "GROUND/study-L-north",
+            "alongMm": 800,
+            "faceInsetMm": 172,
+            "zMm": 600,
+            "accessWidthMm": 150,
+            "accessDepthMm": 130,
+            "centreMm": [
+              800,
+              3075.5,
+              600
+            ],
+            "accessBoxMm": [
+              725,
+              2945.5,
+              875,
+              3075.5
+            ],
+            "requiredInsetMm": 97,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "study/arrival-switch",
+            "hostWallId": "GROUND/study-L-north",
+            "alongMm": 1145,
+            "faceInsetMm": 145,
+            "zMm": 1100,
+            "accessWidthMm": 310,
+            "accessDepthMm": 120,
+            "centreMm": [
+              1145,
+              3102.5,
+              1100
+            ],
+            "accessBoxMm": [
+              990,
+              2982.5,
+              1300,
+              3102.5
+            ],
+            "requiredInsetMm": 97,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          }
+        ],
+        "lamps": [
+          {
+            "id": "study/desk-task",
+            "kind": "portable",
+            "positionMm": [
+              820,
+              800,
+              1050
+            ],
+            "connectionMm": [
+              820,
+              800,
+              730
+            ],
+            "stationId": "study/desk-outlet",
+            "leadRouteMm": [
+              [
+                537.5,
+                800,
+                600
+              ],
+              [
+                650,
+                800,
+                600
+              ],
+              [
+                650,
+                800,
+                730
+              ],
+              [
+                820,
+                800,
+                730
+              ]
+            ],
+            "maxLeadMm": 2700,
+            "feedQualification": "lead geometry only; fixed circuit remains held",
+            "actualLeadMm": 412.5,
+            "spareLeadMm": 2287.5,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "study-desk"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "study/floor-arrival",
+            "kind": "portable",
+            "positionMm": [
+              594.5,
+              2800.5,
+              1500
+            ],
+            "connectionMm": [
+              594.5,
+              2800.5,
+              0
+            ],
+            "stationId": "study/arrival-outlet",
+            "leadRouteMm": [
+              [
+                800,
+                3075.5,
+                600
+              ],
+              [
+                800,
+                3045.5,
+                600
+              ],
+              [
+                800,
+                3045.5,
+                0
+              ],
+              [
+                594.5,
+                3045.5,
+                0
+              ],
+              [
+                594.5,
+                2800.5,
+                0
+              ]
+            ],
+            "maxLeadMm": 2500,
+            "feedQualification": "lead geometry only; fixed circuit remains held",
+            "actualLeadMm": 1080.5,
+            "spareLeadMm": 1419.5,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [],
+            "issues": [],
+            "state": "route-screen-only"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "study/arrival",
+            "positionMm": [
+              1800,
+              2900,
+              850
+            ],
+            "preferredLampIds": [
+              "study/floor-arrival"
+            ],
+            "maxDistanceMm": 1800,
+            "distances": [
+              {
+                "lampId": "study/floor-arrival",
+                "distanceMm": 1373.182617134371,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/west-window-0",
+              "planDistanceMm": 1824.8287590894656
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "study/desk-reading",
+            "positionMm": [
+              1200,
+              950,
+              730
+            ],
+            "preferredLampIds": [
+              "study/desk-task"
+            ],
+            "maxDistanceMm": 800,
+            "distances": [
+              {
+                "lampId": "study/desk-task",
+                "distanceMm": 518.9412298131648,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/south-window-0",
+              "planDistanceMm": 1030.776406404415
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "study/seated-surround",
+            "positionMm": [
+              1350,
+              1850,
+              1000
+            ],
+            "preferredLampIds": [
+              "study/floor-arrival"
+            ],
+            "maxDistanceMm": 1600,
+            "distances": [
+              {
+                "lampId": "study/floor-arrival",
+                "distanceMm": 1313.0995773360069,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/west-window-0",
+              "planDistanceMm": 1350
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          }
+        ],
+        "issues": [],
+        "obstructionOutsideRoom": [],
+        "partialApertures": [],
+        "daylight": {
+          "windowCount": 3,
+          "windowContactWidthMm": 3000,
+          "state": "plan-aperture-proxy-only"
+        },
+        "doorCount": 1,
+        "obstructions": [
+          {
+            "id": "study-desk",
+            "boxMm": [
+              680,
+              600,
+              2280,
+              1300
+            ]
+          },
+          {
+            "id": "study-chair",
+            "boxMm": [
+              900,
+              1400,
+              1900,
+              2300
+            ]
+          },
+          {
+            "id": "service-emitter-study-W",
+            "boxMm": [
+              429.5,
+              1325,
+              629.5,
+              2475
+            ]
+          }
+        ],
+        "withheld": [
+          "installed/fitted clearance and removal",
+          "door hardware and actual circulation",
+          "illuminance / glare / reflectance / daylight sufficiency",
+          "electrical circuit protection, support and renewal",
+          "thermal, wet-zone and product suitability"
+        ]
+      },
+      {
+        "roomId": "GROUND/G-KITCHEN",
+        "status": "comparison-only",
+        "dependencyDigest": "5c29fb7d36894b9b673272c0e9afb2f07b1395cf3a3481eb7effc8ae91694bb1",
+        "roomBoxesMm": [
+          [
+            7719.5,
+            8424.5,
+            11570.5,
+            11570.5
+          ]
+        ],
+        "areaM2": 12.115246,
+        "clearHeightMm": null,
+        "domain": "occupied-room-bands",
+        "heightScreen": "unavailable-no-source-clear-height",
+        "nominalWallLands": [],
+        "openings": [
+          {
+            "id": "GROUND/east-window-3",
+            "hostWallId": "GROUND/outer-east",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850,
+            "operableConfigurationMinimumUnobstructedGlassM2": 0.5724000000000001,
+            "centerPlanMm": [
+              12000,
+              9900
+            ],
+            "axis": 1,
+            "hostReference": {
+              "from": [
+                12000,
+                0
+              ],
+              "to": [
+                12000,
+                12000
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 9400,
+                "high": 10400,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/north-window-3",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 8300,
+            "widthMm": 700,
+            "sillMm": 1050,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.55,
+            "centerPlanMm": [
+              8300,
+              12000
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                12000,
+                12000
+              ],
+              "to": [
+                0,
+                12000
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 700,
+            "cuts": [
+              {
+                "low": 7950,
+                "high": 8650,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/north-window-4",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 1050,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.85,
+            "centerPlanMm": [
+              9900,
+              12000
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                12000,
+                12000
+              ],
+              "to": [
+                0,
+                12000
+              ],
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "roomContactWidthMm": 1000,
+            "cuts": [
+              {
+                "low": 9400,
+                "high": 10400,
+                "inward": -1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": []
+          },
+          {
+            "id": "GROUND/rear-east-passage-0",
+            "hostWallId": "GROUND/rear-east",
+            "kind": "passage",
+            "centreMm": 8700,
+            "widthMm": 900,
+            "centerPlanMm": [
+              8700,
+              8290
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                7552.5,
+                8290
+              ],
+              "to": [
+                12000,
+                8290
+              ],
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "roomContactWidthMm": 900,
+            "cuts": [
+              {
+                "low": 8250,
+                "high": 9150,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": [
+              [
+                8250,
+                8424.5,
+                9150,
+                9324.5
+              ]
+            ]
+          },
+          {
+            "id": "GROUND/rear-east-passage-1",
+            "hostWallId": "GROUND/rear-east",
+            "kind": "passage",
+            "centreMm": 10900,
+            "widthMm": 900,
+            "centerPlanMm": [
+              10900,
+              8290
+            ],
+            "axis": 0,
+            "hostReference": {
+              "from": [
+                7552.5,
+                8290
+              ],
+              "to": [
+                12000,
+                8290
+              ],
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "roomContactWidthMm": 900,
+            "cuts": [
+              {
+                "low": 10450,
+                "high": 11350,
+                "inward": 1
+              }
+            ],
+            "roomSideDoorSwing": null,
+            "doorApproachBoxesMm": [
+              [
+                10450,
+                8424.5,
+                11350,
+                9324.5
+              ]
+            ]
+          }
+        ],
+        "stations": [
+          {
+            "id": "kitchen/ambient-outlet",
+            "hostWallId": "GROUND/rear-east",
+            "alongMm": 9750,
+            "faceInsetMm": 185,
+            "zMm": 600,
+            "accessWidthMm": 250,
+            "accessDepthMm": 120,
+            "centreMm": [
+              9750,
+              8475,
+              600
+            ],
+            "accessBoxMm": [
+              9625,
+              8475,
+              9875,
+              8595
+            ],
+            "requiredInsetMm": 134.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "kitchen/high-accessible-feed",
+            "hostWallId": "GROUND/rear-east",
+            "alongMm": 9750,
+            "faceInsetMm": 185,
+            "zMm": 3000,
+            "accessWidthMm": 600,
+            "accessDepthMm": 600,
+            "centreMm": [
+              9750,
+              8475,
+              3000
+            ],
+            "accessBoxMm": [
+              9450,
+              8475,
+              10050,
+              9075
+            ],
+            "requiredInsetMm": 134.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          },
+          {
+            "id": "kitchen/arrival-switch",
+            "hostWallId": "GROUND/rear-east",
+            "alongMm": 10050,
+            "faceInsetMm": 185,
+            "zMm": 1100,
+            "accessWidthMm": 200,
+            "accessDepthMm": 300,
+            "centreMm": [
+              10050,
+              8475,
+              1100
+            ],
+            "accessBoxMm": [
+              9950,
+              8475,
+              10150,
+              8775
+            ],
+            "requiredInsetMm": 134.5,
+            "issues": [],
+            "state": "access-reserve-screen-only",
+            "doorIntersections": [],
+            "obstructionIntersections": [],
+            "apertureIntersections": []
+          }
+        ],
+        "lamps": [
+          {
+            "id": "kitchen/floor-ambient",
+            "kind": "portable",
+            "positionMm": [
+              9750,
+              8625,
+              1500
+            ],
+            "connectionMm": [
+              9750,
+              8625,
+              0
+            ],
+            "stationId": "kitchen/ambient-outlet",
+            "leadRouteMm": [
+              [
+                9750,
+                8475,
+                600
+              ],
+              [
+                9750,
+                8475,
+                0
+              ],
+              [
+                9750,
+                8625,
+                0
+              ]
+            ],
+            "maxLeadMm": 2500,
+            "feedQualification": "lead geometry only; fixed circuit remains held",
+            "actualLeadMm": 750,
+            "spareLeadMm": 1750,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "kitchen/table-task",
+            "kind": "fixed-task",
+            "positionMm": [
+              8600,
+              9400,
+              2750
+            ],
+            "connectionMm": [
+              8600,
+              9400,
+              3000
+            ],
+            "stationId": "kitchen/high-accessible-feed",
+            "leadRouteMm": [
+              [
+                9750,
+                8475,
+                3000
+              ],
+              [
+                9750,
+                9400,
+                3000
+              ],
+              [
+                8600,
+                9400,
+                3000
+              ]
+            ],
+            "maxLeadMm": null,
+            "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified",
+            "actualLeadMm": 2075,
+            "spareLeadMm": null,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "dining-table1200x800",
+              "dining-chair-east-south"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "kitchen/sink-task",
+            "kind": "fixed-task",
+            "positionMm": [
+              9150,
+              11150,
+              2700
+            ],
+            "connectionMm": [
+              9150,
+              11150,
+              3000
+            ],
+            "stationId": "kitchen/high-accessible-feed",
+            "leadRouteMm": [
+              [
+                9750,
+                8475,
+                3000
+              ],
+              [
+                9750,
+                11150,
+                3000
+              ],
+              [
+                9150,
+                11150,
+                3000
+              ]
+            ],
+            "maxLeadMm": null,
+            "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified",
+            "actualLeadMm": 3275,
+            "spareLeadMm": null,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "dining-chair-east-south",
+              "dining-chair-east-north",
+              "north-sink-station"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          },
+          {
+            "id": "kitchen/hob-task",
+            "kind": "fixed-task",
+            "positionMm": [
+              11050,
+              11150,
+              2700
+            ],
+            "connectionMm": [
+              11050,
+              11150,
+              3000
+            ],
+            "stationId": "kitchen/high-accessible-feed",
+            "leadRouteMm": [
+              [
+                9750,
+                8475,
+                3000
+              ],
+              [
+                9750,
+                11150,
+                3000
+              ],
+              [
+                11050,
+                11150,
+                3000
+              ]
+            ],
+            "maxLeadMm": null,
+            "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified",
+            "actualLeadMm": 3975,
+            "spareLeadMm": null,
+            "wallLandCrossings": [],
+            "doorPlanCrossings": [],
+            "obstructionPlanCrossings": [
+              "dining-chair-east-south",
+              "dining-chair-east-north",
+              "north-cooking-station"
+            ],
+            "issues": [],
+            "state": "route-screen-only"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "kitchen/arrival-ambient",
+            "positionMm": [
+              10200,
+              8800,
+              850
+            ],
+            "preferredLampIds": [
+              "kitchen/floor-ambient"
+            ],
+            "maxDistanceMm": 1800,
+            "distances": [
+              {
+                "lampId": "kitchen/floor-ambient",
+                "distanceMm": 809.7067370350824,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/east-window-3",
+              "planDistanceMm": 1897.3665961010277
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/dining-ambient",
+            "positionMm": [
+              8900,
+              9700,
+              750
+            ],
+            "preferredLampIds": [
+              "kitchen/floor-ambient",
+              "kitchen/table-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/floor-ambient",
+                "distanceMm": 1562.2499799967993,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "lead geometry only; fixed circuit remains held"
+              },
+              {
+                "lampId": "kitchen/table-task",
+                "distanceMm": 2044.5048300260873,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-3",
+              "planDistanceMm": 2313.547060251855
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/central-prep",
+            "positionMm": [
+              8700,
+              9400,
+              750
+            ],
+            "preferredLampIds": [
+              "kitchen/table-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/table-task",
+                "distanceMm": 2002.4984394500786,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-3",
+              "planDistanceMm": 2600.4807247891686
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/sink-work",
+            "positionMm": [
+              9150,
+              11100,
+              900
+            ],
+            "preferredLampIds": [
+              "kitchen/sink-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/sink-task",
+                "distanceMm": 1800.6943105369107,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-4",
+              "planDistanceMm": 934.0770846134702
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          },
+          {
+            "id": "kitchen/hob-work",
+            "positionMm": [
+              11050,
+              11100,
+              900
+            ],
+            "preferredLampIds": [
+              "kitchen/hob-task"
+            ],
+            "maxDistanceMm": 2200,
+            "distances": [
+              {
+                "lampId": "kitchen/hob-task",
+                "distanceMm": 1800.6943105369107,
+                "geometricSourceAvailable": true,
+                "operationalSourceVerified": false,
+                "feedQualification": "fixed feed, ceiling support, terminal and maintenance route not qualified"
+              }
+            ],
+            "nearestWindow": {
+              "windowId": "GROUND/north-window-4",
+              "planDistanceMm": 1110.1801655587258
+            },
+            "issues": [],
+            "state": "geometric-hypothesis-only"
+          }
+        ],
+        "issues": [],
+        "obstructionOutsideRoom": [],
+        "partialApertures": [],
+        "daylight": {
+          "windowCount": 3,
+          "windowContactWidthMm": 2700,
+          "state": "plan-aperture-proxy-only"
+        },
+        "doorCount": 2,
+        "obstructions": [
+          {
+            "id": "dining-table1200x800",
+            "boxMm": [
+              8500,
+              9100,
+              9300,
+              10300
+            ]
+          },
+          {
+            "id": "dining-chair-west-south",
+            "boxMm": [
+              8000,
+              9150,
+              8500,
+              9650
+            ]
+          },
+          {
+            "id": "dining-chair-west-north",
+            "boxMm": [
+              8000,
+              9750,
+              8500,
+              10250
+            ]
+          },
+          {
+            "id": "dining-chair-east-south",
+            "boxMm": [
+              9300,
+              9150,
+              9800,
+              9650
+            ]
+          },
+          {
+            "id": "dining-chair-east-north",
+            "boxMm": [
+              9300,
+              9750,
+              9800,
+              10250
+            ]
+          },
+          {
+            "id": "north-sink-station",
+            "boxMm": [
+              8700,
+              10970.5,
+              9600,
+              11570.5
+            ]
+          },
+          {
+            "id": "north-cooking-station",
+            "boxMm": [
+              10750,
+              10970.5,
+              11350,
+              11570.5
+            ]
+          },
+          {
+            "id": "cold-storage",
+            "boxMm": [
+              10920.5,
+              8725,
+              11570.5,
+              9375
+            ]
+          },
+          {
+            "id": "service-kitchen-feed-column",
+            "boxMm": [
+              11425,
+              11188,
+              11570,
+              11412
+            ]
+          },
+          {
+            "id": "low-food-larder",
+            "boxMm": [
+              9650,
+              11370.5,
+              10650,
+              11570.5
+            ]
+          },
+          {
+            "id": "service-emitter-kitchen-W",
+            "boxMm": [
+              7719.5,
+              10195,
+              7919.5,
+              11545
+            ]
+          }
+        ],
+        "withheld": [
+          "installed/fitted clearance and removal",
+          "door hardware and actual circulation",
+          "illuminance / glare / reflectance / daylight sufficiency",
+          "electrical circuit protection, support and renewal",
+          "thermal, wet-zone and product suitability"
+        ]
+      }
+    ],
+    "geometry": [
+      {
+        "roomId": "GROUND/G-STUDY",
+        "domain": "occupied-room-bands",
+        "boxes": [
+          [
+            1289.5,
+            429.5,
+            4703,
+            489.5
+          ],
+          [
+            489.5,
+            489.5,
+            4703,
+            1103
+          ],
+          [
+            489.5,
+            1103,
+            3303,
+            1289.5
+          ],
+          [
+            429.5,
+            1289.5,
+            3303,
+            2553
+          ],
+          [
+            429.5,
+            2553,
+            2720.5,
+            3150.5
+          ]
+        ],
+        "clearHeightMm": 3100,
+        "hosts": [
+          {
+            "hostId": "GROUND/outer-south",
+            "host": {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                12000,
+                0
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5,
+            "additionalFaceInsetsMm": [
+              429.5,
+              489.5
+            ]
+          },
+          {
+            "hostId": "GROUND/outer-east",
+            "host": {
+              "from": [
+                12000,
+                0
+              ],
+              "to": [
+                12000,
+                12000
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/outer-north",
+            "host": {
+              "from": [
+                12000,
+                12000
+              ],
+              "to": [
+                0,
+                12000
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/outer-west",
+            "host": {
+              "from": [
+                0,
+                12000
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5,
+            "additionalFaceInsetsMm": [
+              429.5,
+              489.5
+            ]
+          },
+          {
+            "hostId": "GROUND/study-east",
+            "host": {
+              "from": [
+                4800,
+                0
+              ],
+              "to": [
+                4800,
+                1200
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/cloak-west",
+            "host": {
+              "from": [
+                3400,
+                1200
+              ],
+              "to": [
+                3400,
+                2650
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/cloak-south",
+            "host": {
+              "from": [
+                3400,
+                1200
+              ],
+              "to": [
+                4800,
+                1200
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/study-cloak-north",
+            "host": {
+              "from": [
+                2817.5,
+                2650
+              ],
+              "to": [
+                4800,
+                2650
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/study-L-return",
+            "host": {
+              "from": [
+                2817.5,
+                2650
+              ],
+              "to": [
+                2817.5,
+                3247.5
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/study-L-north",
+            "host": {
+              "from": [
+                0,
+                3247.5
+              ],
+              "to": [
+                2817.5,
+                3247.5
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/rear-east",
+            "host": {
+              "from": [
+                7552.5,
+                8290
+              ],
+              "to": [
+                12000,
+                8290
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 134.5,
+            "additionalFaceInsetsMm": []
+          },
+          {
+            "hostId": "GROUND/loggia-east-weather",
+            "host": {
+              "from": [
+                7622.5,
+                7750
+              ],
+              "to": [
+                7622.5,
+                12000
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 422.5,
+            "additionalFaceInsetsMm": []
+          }
+        ],
+        "openings": [
+          {
+            "id": "GROUND/south-window-0",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/south-window-1",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/south-window-3",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 8100,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/south-window-4",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850,
+            "operableConfigurationMinimumUnobstructedGlassM2": 0.5724000000000001
+          },
+          {
+            "id": "GROUND/east-window-0",
+            "hostWallId": "GROUND/outer-east",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.87
+          },
+          {
+            "id": "GROUND/east-window-3",
+            "hostWallId": "GROUND/outer-east",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850,
+            "operableConfigurationMinimumUnobstructedGlassM2": 0.5724000000000001
+          },
+          {
+            "id": "GROUND/west-window-0",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/west-window-1",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 4600,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2450,
+            "headMm": 2750
+          },
+          {
+            "id": "GROUND/west-window-2",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 7400,
+            "widthMm": 1000,
+            "sillMm": 1750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/west-window-3",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/north-window-0",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/north-window-1",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 3700,
+            "widthMm": 700,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/north-window-3",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 8300,
+            "widthMm": 700,
+            "sillMm": 1050,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.55
+          },
+          {
+            "id": "GROUND/north-window-4",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 1050,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.85
+          },
+          {
+            "id": "GROUND/study-door",
+            "hostWallId": "GROUND/study-L-north",
+            "kind": "door",
+            "centreMm": 1800,
+            "widthMm": 900,
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "GROUND/rear-east-passage-0",
+            "hostWallId": "GROUND/rear-east",
+            "kind": "passage",
+            "centreMm": 8700,
+            "widthMm": 900
+          },
+          {
+            "id": "GROUND/rear-east-passage-1",
+            "hostWallId": "GROUND/rear-east",
+            "kind": "passage",
+            "centreMm": 10900,
+            "widthMm": 900
+          }
+        ]
+      },
+      {
+        "roomId": "GROUND/G-KITCHEN",
+        "domain": "occupied-room-bands",
+        "boxes": [
+          [
+            7719.5,
+            8424.5,
+            11570.5,
+            11570.5
+          ]
+        ],
+        "clearHeightMm": null,
+        "hosts": [
+          {
+            "hostId": "GROUND/outer-south",
+            "host": {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                12000,
+                0
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5
+          },
+          {
+            "hostId": "GROUND/outer-east",
+            "host": {
+              "from": [
+                12000,
+                0
+              ],
+              "to": [
+                12000,
+                12000
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5
+          },
+          {
+            "hostId": "GROUND/outer-north",
+            "host": {
+              "from": [
+                12000,
+                12000
+              ],
+              "to": [
+                0,
+                12000
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5
+          },
+          {
+            "hostId": "GROUND/outer-west",
+            "host": {
+              "from": [
+                0,
+                12000
+              ],
+              "to": [
+                0,
+                0
+              ],
+              "reference": "right-face",
+              "assemblyId": "assembly/RH-ADE-ENVELOPE"
+            },
+            "requiredInsetMm": 429.5
+          },
+          {
+            "hostId": "GROUND/study-east",
+            "host": {
+              "from": [
+                4800,
+                0
+              ],
+              "to": [
+                4800,
+                1200
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97
+          },
+          {
+            "hostId": "GROUND/cloak-west",
+            "host": {
+              "from": [
+                3400,
+                1200
+              ],
+              "to": [
+                3400,
+                2650
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97
+          },
+          {
+            "hostId": "GROUND/cloak-south",
+            "host": {
+              "from": [
+                3400,
+                1200
+              ],
+              "to": [
+                4800,
+                1200
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97
+          },
+          {
+            "hostId": "GROUND/study-cloak-north",
+            "host": {
+              "from": [
+                2817.5,
+                2650
+              ],
+              "to": [
+                4800,
+                2650
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97
+          },
+          {
+            "hostId": "GROUND/study-L-return",
+            "host": {
+              "from": [
+                2817.5,
+                2650
+              ],
+              "to": [
+                2817.5,
+                3247.5
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97
+          },
+          {
+            "hostId": "GROUND/study-L-north",
+            "host": {
+              "from": [
+                0,
+                3247.5
+              ],
+              "to": [
+                2817.5,
+                3247.5
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 97
+          },
+          {
+            "hostId": "GROUND/rear-east",
+            "host": {
+              "from": [
+                7552.5,
+                8290
+              ],
+              "to": [
+                12000,
+                8290
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 134.5
+          },
+          {
+            "hostId": "GROUND/loggia-east-weather",
+            "host": {
+              "from": [
+                7622.5,
+                7750
+              ],
+              "to": [
+                7622.5,
+                12000
+              ],
+              "reference": "centreline",
+              "assemblyId": "assembly/RH-PART-DRY-01"
+            },
+            "requiredInsetMm": 422.5
+          }
+        ],
+        "openings": [
+          {
+            "id": "GROUND/south-window-0",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/south-window-1",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 3900,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/south-window-3",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 8100,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/south-window-4",
+            "hostWallId": "GROUND/outer-south",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850,
+            "operableConfigurationMinimumUnobstructedGlassM2": 0.5724000000000001
+          },
+          {
+            "id": "GROUND/east-window-0",
+            "hostWallId": "GROUND/outer-east",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.87
+          },
+          {
+            "id": "GROUND/east-window-3",
+            "hostWallId": "GROUND/outer-east",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850,
+            "operableConfigurationMinimumUnobstructedGlassM2": 0.5724000000000001
+          },
+          {
+            "id": "GROUND/west-window-0",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/west-window-1",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 4600,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2450,
+            "headMm": 2750
+          },
+          {
+            "id": "GROUND/west-window-2",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 7400,
+            "widthMm": 1000,
+            "sillMm": 1750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/west-window-3",
+            "hostWallId": "GROUND/outer-west",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/north-window-0",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 2100,
+            "widthMm": 1000,
+            "sillMm": 750,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/north-window-1",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 3700,
+            "widthMm": 700,
+            "sillMm": 850,
+            "springMm": 2550,
+            "headMm": 2850
+          },
+          {
+            "id": "GROUND/north-window-3",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 8300,
+            "widthMm": 700,
+            "sillMm": 1050,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.55
+          },
+          {
+            "id": "GROUND/north-window-4",
+            "hostWallId": "GROUND/outer-north",
+            "kind": "window",
+            "centreMm": 9900,
+            "widthMm": 1000,
+            "sillMm": 1050,
+            "springMm": 2550,
+            "headMm": 2850,
+            "opaqueHeadBottomMm": 2200,
+            "lowerGlazedFieldBeforeEdgeDeductionsM2": 0.85
+          },
+          {
+            "id": "GROUND/study-door",
+            "hostWallId": "GROUND/study-L-north",
+            "kind": "door",
+            "centreMm": 1800,
+            "widthMm": 900,
+            "operation": {
+              "leaves": 1,
+              "swing": "right",
+              "hinge": "low"
+            }
+          },
+          {
+            "id": "GROUND/rear-east-passage-0",
+            "hostWallId": "GROUND/rear-east",
+            "kind": "passage",
+            "centreMm": 8700,
+            "widthMm": 900
+          },
+          {
+            "id": "GROUND/rear-east-passage-1",
+            "hostWallId": "GROUND/rear-east",
+            "kind": "passage",
+            "centreMm": 10900,
+            "widthMm": 900
+          }
+        ]
+      }
+    ],
+    "changed": [],
+    "occupiedPhysicalEvidence": {
+      "state": "withheld",
+      "reason": "Existing rejected Study whole-feed replacement remains held; no installed/physical acceptance."
+    }
+  },
+  "editWitness": {
+    "window": {
+      "beforeMm": 3000,
+      "afterMm": 3020,
+      "changed": [
+        {
+          "roomId": "GROUND/G-STUDY",
+          "previousDigest": "d788fd8e0e92997cb00122146723f32ea192c2ab17f228f4487f990ad0213719",
+          "currentDigest": "531d3f785ca187b37c6f5e695babeaf5b64118f777d850e13216ce74aeb87a2d",
+          "state": "withdrawn-for-changed-or-unavailable-inputs"
+        },
+        {
+          "roomId": "GROUND/G-KITCHEN",
+          "previousDigest": "5c29fb7d36894b9b673272c0e9afb2f07b1395cf3a3481eb7effc8ae91694bb1",
+          "currentDigest": "5c29fb7d36894b9b673272c0e9afb2f07b1395cf3a3481eb7effc8ae91694bb1",
+          "state": "unchanged-comparison-inputs"
+        }
+      ]
+    },
+    "door": {
+      "changed": [
+        {
+          "roomId": "GROUND/G-STUDY",
+          "previousDigest": "d788fd8e0e92997cb00122146723f32ea192c2ab17f228f4487f990ad0213719",
+          "currentDigest": "7b32568c06ccdb6fad46432a977c431a47ec777c95f351ee6037a61449653114",
+          "state": "withdrawn-for-changed-or-unavailable-inputs"
+        },
+        {
+          "roomId": "GROUND/G-KITCHEN",
+          "previousDigest": "5c29fb7d36894b9b673272c0e9afb2f07b1395cf3a3481eb7effc8ae91694bb1",
+          "currentDigest": "5c29fb7d36894b9b673272c0e9afb2f07b1395cf3a3481eb7effc8ae91694bb1",
+          "state": "unchanged-comparison-inputs"
+        }
+      ],
+      "arrivalStation": {
+        "id": "study/arrival-outlet",
+        "hostWallId": "GROUND/study-L-north",
+        "alongMm": 800,
+        "faceInsetMm": 172,
+        "zMm": 600,
+        "accessWidthMm": 150,
+        "accessDepthMm": 130,
+        "centreMm": [
+          800,
+          3075.5,
+          600
+        ],
+        "accessBoxMm": [
+          725,
+          2945.5,
+          875,
+          3075.5
+        ],
+        "requiredInsetMm": 97,
+        "issues": [
+          "APERTURE_PLAN_OVERLAP",
+          "DOOR_APPROACH_OVERLAP"
+        ],
+        "state": "blocked",
+        "doorIntersections": [
+          "GROUND/study-door"
+        ],
+        "obstructionIntersections": [],
+        "apertureIntersections": [
+          "GROUND/study-door"
+        ]
+      }
+    }
+  },
+  "serviceReceipt": "e1c5eed567ac065813d148dcf71d48045dc513c9b29ee90923af3855b7ae2d76",
+  "retainedOutletReceipt": "0e350e51b98712432da3fb85ce2d7d621e7837211370df12c80e35d122bfcd16",
+  "lowBoundaryReceipt": "37eb485db3b7e51668189ea7a8a00c08319bbdc865246633c5cde4c12ebab3c7"
+}

@@ -1,0 +1,390 @@
+{
+  "schema": "ias-room-lighting-case/1",
+  "units": "mm",
+  "rooms": [
+    {
+      "roomId": "GROUND/G-STUDY",
+      "stations": [
+        {
+          "id": "study/desk-outlet",
+          "hostWallId": "GROUND/outer-west",
+          "alongMm": 800,
+          "faceInsetMm": 537.5,
+          "zMm": 600,
+          "accessWidthMm": 200,
+          "accessDepthMm": 120
+        },
+        {
+          "id": "study/arrival-outlet",
+          "hostWallId": "GROUND/study-L-north",
+          "alongMm": 800,
+          "faceInsetMm": 172,
+          "zMm": 600,
+          "accessWidthMm": 150,
+          "accessDepthMm": 130
+        },
+        {
+          "id": "study/arrival-switch",
+          "hostWallId": "GROUND/study-L-north",
+          "alongMm": 1145,
+          "faceInsetMm": 145,
+          "zMm": 1100,
+          "accessWidthMm": 310,
+          "accessDepthMm": 120
+        }
+      ],
+      "lamps": [
+        {
+          "id": "study/desk-task",
+          "kind": "portable",
+          "positionMm": [
+            820,
+            800,
+            1050
+          ],
+          "connectionMm": [
+            820,
+            800,
+            730
+          ],
+          "stationId": "study/desk-outlet",
+          "leadRouteMm": [
+            [
+              537.5,
+              800,
+              600
+            ],
+            [
+              650,
+              800,
+              600
+            ],
+            [
+              650,
+              800,
+              730
+            ],
+            [
+              820,
+              800,
+              730
+            ]
+          ],
+          "maxLeadMm": 2700
+        },
+        {
+          "id": "study/floor-arrival",
+          "kind": "portable",
+          "positionMm": [
+            594.5,
+            2800.5,
+            1500
+          ],
+          "connectionMm": [
+            594.5,
+            2800.5,
+            0
+          ],
+          "stationId": "study/arrival-outlet",
+          "leadRouteMm": [
+            [
+              800,
+              3075.5,
+              600
+            ],
+            [
+              800,
+              3045.5,
+              600
+            ],
+            [
+              800,
+              3045.5,
+              0
+            ],
+            [
+              594.5,
+              3045.5,
+              0
+            ],
+            [
+              594.5,
+              2800.5,
+              0
+            ]
+          ],
+          "maxLeadMm": 2500
+        }
+      ],
+      "tasks": [
+        {
+          "id": "study/arrival",
+          "positionMm": [
+            1800,
+            2900,
+            850
+          ],
+          "preferredLampIds": [
+            "study/floor-arrival"
+          ],
+          "maxDistanceMm": 1800
+        },
+        {
+          "id": "study/desk-reading",
+          "positionMm": [
+            1200,
+            950,
+            730
+          ],
+          "preferredLampIds": [
+            "study/desk-task"
+          ],
+          "maxDistanceMm": 800
+        },
+        {
+          "id": "study/seated-surround",
+          "positionMm": [
+            1350,
+            1850,
+            1000
+          ],
+          "preferredLampIds": [
+            "study/floor-arrival"
+          ],
+          "maxDistanceMm": 1600
+        }
+      ],
+      "obstructions": []
+    },
+    {
+      "roomId": "GROUND/G-KITCHEN",
+      "stations": [
+        {
+          "id": "kitchen/ambient-outlet",
+          "hostWallId": "GROUND/rear-east",
+          "alongMm": 9750,
+          "faceInsetMm": 185,
+          "zMm": 600,
+          "accessWidthMm": 250,
+          "accessDepthMm": 120
+        },
+        {
+          "id": "kitchen/high-accessible-feed",
+          "hostWallId": "GROUND/rear-east",
+          "alongMm": 9750,
+          "faceInsetMm": 185,
+          "zMm": 3000,
+          "accessWidthMm": 600,
+          "accessDepthMm": 600
+        },
+        {
+          "id": "kitchen/arrival-switch",
+          "hostWallId": "GROUND/rear-east",
+          "alongMm": 10050,
+          "faceInsetMm": 185,
+          "zMm": 1100,
+          "accessWidthMm": 200,
+          "accessDepthMm": 300
+        }
+      ],
+      "lamps": [
+        {
+          "id": "kitchen/floor-ambient",
+          "kind": "portable",
+          "positionMm": [
+            9750,
+            8625,
+            1500
+          ],
+          "connectionMm": [
+            9750,
+            8625,
+            0
+          ],
+          "stationId": "kitchen/ambient-outlet",
+          "leadRouteMm": [
+            [
+              9750,
+              8475,
+              600
+            ],
+            [
+              9750,
+              8475,
+              0
+            ],
+            [
+              9750,
+              8625,
+              0
+            ]
+          ],
+          "maxLeadMm": 2500
+        },
+        {
+          "id": "kitchen/table-task",
+          "kind": "fixed-task",
+          "positionMm": [
+            8600,
+            9400,
+            2750
+          ],
+          "connectionMm": [
+            8600,
+            9400,
+            3000
+          ],
+          "stationId": "kitchen/high-accessible-feed",
+          "leadRouteMm": [
+            [
+              9750,
+              8475,
+              3000
+            ],
+            [
+              9750,
+              9400,
+              3000
+            ],
+            [
+              8600,
+              9400,
+              3000
+            ]
+          ],
+          "maxLeadMm": null
+        },
+        {
+          "id": "kitchen/sink-task",
+          "kind": "fixed-task",
+          "positionMm": [
+            9150,
+            11150,
+            2700
+          ],
+          "connectionMm": [
+            9150,
+            11150,
+            3000
+          ],
+          "stationId": "kitchen/high-accessible-feed",
+          "leadRouteMm": [
+            [
+              9750,
+              8475,
+              3000
+            ],
+            [
+              9750,
+              11150,
+              3000
+            ],
+            [
+              9150,
+              11150,
+              3000
+            ]
+          ],
+          "maxLeadMm": null
+        },
+        {
+          "id": "kitchen/hob-task",
+          "kind": "fixed-task",
+          "positionMm": [
+            11050,
+            11150,
+            2700
+          ],
+          "connectionMm": [
+            11050,
+            11150,
+            3000
+          ],
+          "stationId": "kitchen/high-accessible-feed",
+          "leadRouteMm": [
+            [
+              9750,
+              8475,
+              3000
+            ],
+            [
+              9750,
+              11150,
+              3000
+            ],
+            [
+              11050,
+              11150,
+              3000
+            ]
+          ],
+          "maxLeadMm": null
+        }
+      ],
+      "tasks": [
+        {
+          "id": "kitchen/arrival-ambient",
+          "positionMm": [
+            10200,
+            8800,
+            850
+          ],
+          "preferredLampIds": [
+            "kitchen/floor-ambient"
+          ],
+          "maxDistanceMm": 1800
+        },
+        {
+          "id": "kitchen/dining-ambient",
+          "positionMm": [
+            8900,
+            9700,
+            750
+          ],
+          "preferredLampIds": [
+            "kitchen/floor-ambient",
+            "kitchen/table-task"
+          ],
+          "maxDistanceMm": 2200
+        },
+        {
+          "id": "kitchen/central-prep",
+          "positionMm": [
+            8700,
+            9400,
+            750
+          ],
+          "preferredLampIds": [
+            "kitchen/table-task"
+          ],
+          "maxDistanceMm": 2200
+        },
+        {
+          "id": "kitchen/sink-work",
+          "positionMm": [
+            9150,
+            11100,
+            900
+          ],
+          "preferredLampIds": [
+            "kitchen/sink-task"
+          ],
+          "maxDistanceMm": 2200
+        },
+        {
+          "id": "kitchen/hob-work",
+          "positionMm": [
+            11050,
+            11100,
+            900
+          ],
+          "preferredLampIds": [
+            "kitchen/hob-task"
+          ],
+          "maxDistanceMm": 2200
+        }
+      ],
+      "obstructions": []
+    }
+  ]
+}

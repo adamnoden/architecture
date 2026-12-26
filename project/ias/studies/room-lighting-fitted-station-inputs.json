@@ -1,0 +1,103 @@
+{
+  "schema": "ias-room-fitted-station/1",
+  "socket": {
+    "model": "MK Electric Metalclad Plus K2977ALM 1-gang DP switched socket with dual earth terminals",
+    "url": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/brochures/HBT-EP-CATALOG-FULL-MK-ELECTRIC-EN.pdf?download=false#page=227",
+    "technicalSheetUrl": "https://www.tlc-direct.co.uk/Technical/DataSheets/MK/Metalclad_Socket_Outlets.pdf",
+    "catalogueUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/brochures/HBT-EP-CATALOG-FULL-MK-ELECTRIC-EN.pdf?download=false#page=229",
+    "overallWHDMm": [
+      86,
+      86,
+      51
+    ],
+    "backboxDepthMm": 38,
+    "fixingCentresMm": 60.3,
+    "knockoutDiameterMm": 20,
+    "knockoutCount": 6,
+    "rearKnockoutPresent": true,
+    "maxTerminalCapacity": "2 x 6 mm\u00b2 stranded (max); dual earth terminals",
+    "rearEntryOffsetXZMm": [
+      0,
+      0
+    ],
+    "internalBodyDepthMm": null,
+    "independentFrontSupportEvidence": null,
+    "backboxCatalogueUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/brochures/HBT-EP-CATALOG-FULL-MK-ELECTRIC-EN.pdf?download=false#page=235"
+  },
+  "conventionalCable": {
+    "model": "Doncaster Cables H6242B 2.5 mm\u00b2 XLPE insulated, LSNH sheathed with bare CPC",
+    "url": "https://www.doncastercables.com/uploads/6242b_datasheet.pdf",
+    "mainSectionMm2": 2.5,
+    "cpcSectionMm2": 1.5,
+    "outerMaxWHMm": [
+      11.2,
+      6
+    ],
+    "minBendDiameterMultiple": 6,
+    "comparisonStock": [
+      {
+        "sectionMm2": 1.5,
+        "cpcSectionMm2": 1,
+        "outerMaxWHMm": [
+          9.7,
+          5.3
+        ]
+      }
+    ]
+  },
+  "requirements": {
+    "trialEffectiveMouthMm": 16,
+    "targetPullHeadDiameterLengthMm": [
+      13,
+      20
+    ],
+    "inletTangentMm": 20,
+    "supportClearanceMm": 25
+  },
+  "electricalEvidence": [
+    {
+      "model": "BS 7671:2018+A4:2026 edition information",
+      "url": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations"
+    },
+    {
+      "model": "IET protective, isolation and switching devices explained, July 2026",
+      "url": "https://electrical.theiet.org/wiring-matters/years/2026/110-july-2026/protective-isolation-and-switching-devices-explained-electrical-safety-guide/"
+    },
+    {
+      "model": "Electrical Safety First Best Practice Guide 2 safe isolation",
+      "url": "https://www.electricalsafetyfirst.org.uk/downloads/best-practice-guide-2-issue-3/#page=13"
+    }
+  ],
+  "adverseSocket": {
+    "model": "Scolmore Click CL035 complete Metal Clad 1 Gang 13A DP switched socket outlet",
+    "url": "https://scolmore.com/product/CL035",
+    "technicalSheetUrl": "https://lamplec.co.uk/ProductImages/PDFImages/CL035/2Technical%20Data%20Sheet.pdf",
+    "overallWHDMm": [
+      80,
+      80,
+      42
+    ],
+    "backboxDepthMm": 40,
+    "rearKnockoutPresent": false
+  },
+  "alternateSocket": {
+    "model": "BG Electrical MC521-01 Metal Clad 13A 1 Gang DP switched socket outlet",
+    "url": "https://www.bgelectrical.uk/uk/wiring-devices/metal-clad/13a-sockets/MC521-01",
+    "technicalSheetUrl": "https://res.cloudinary.com/lu1/fl_attachment:BG_SPCDOC_EN_20230124AQ_Metal-Clad-13A-Socket/665114/Original.pdf",
+    "catalogueUrl": "https://www.bgelectrical.uk/media/e2ejzezd/bg-cataglogue_metal-clad-2023.pdf#page=3",
+    "overallWHDMm": [
+      81.5,
+      81.5,
+      51
+    ],
+    "backboxDepthMm": null,
+    "fixingCentresMm": 60.3,
+    "knockoutDiameterMm": 20,
+    "knockoutCount": 5,
+    "rearKnockoutPresent": true,
+    "maxTerminalCapacity": "3 x 2.5 mm\u00b2, 3 x 4 mm\u00b2 or 2 x 6 mm\u00b2; two earth terminals",
+    "rearEntryOffsetXZMm": null,
+    "internalBodyDepthMm": null,
+    "independentFrontSupportEvidence": null
+  }
+}
