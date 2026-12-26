@@ -1,44 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 123,
-  "state": "released",
-  "leaseId": "b65394e8-23a9-4996-bfe9-9be9aabcb20f",
+  "generation": 124,
+  "state": "claimed",
+  "leaseId": "d42b1d39-4518-4a5a-96f8-1e920e793779",
   "holder": {
     "kind": "chatgpt",
-    "label": "work-pilot-20261220-single"
+    "label": "court-east-two-head-20261226"
   },
-  "claimedAt": "2026-12-26T06:09:32.000Z",
-  "heartbeatAt": "2026-12-26T08:51:31.000Z",
-  "expiresAt": "2026-12-26T08:51:31.000Z",
-  "branch": "work/str-floor-portal-g123-20261226",
-  "note": "Recover 116 G122 court-east files against post-IAS main, verify source and test joined guide support. Physical and roof gates held.",
+  "claimedAt": "2026-12-26T10:29:08.485Z",
+  "heartbeatAt": "2026-12-26T10:29:08.485Z",
+  "expiresAt": "2026-12-26T11:59:08.485Z",
+  "branch": "work/str-court-east-two-head-20261226",
+  "note": "Owner-directed independent two-head receiving boundary. Automatic dispatch unsafe solely due to separate PCO-CI-SHADOW-V2 unregistered live claim; ordinary directed canonical STR acquisition only; no force or shared gate edits.",
   "predecessor": {
-    "leaseId": "8c5905a7-ca13-4a92-9e4f-c4095508293c",
-    "generation": 122,
-    "branch": "work/str-court-east-loaded-20261225",
+    "leaseId": "b65394e8-23a9-4996-bfe9-9be9aabcb20f",
+    "generation": 123,
+    "branch": "work/str-floor-portal-g123-20261226",
+    "pr": 1886,
     "checkpoint": {
-      "evidence": "Exact remote fa77d2510f327b4205e2e1a19b21d89eb8c0c273 fetched with tree 8cd08071d75fbb34f0bb8490be301155f41b558c and parent 78fea21d1f9d22fc6316e734786ae17282d65254; #1103 comment 8071024315; 154/154 focused + 190/190 control, full typecheck, six exact receipts; isolated HAD timeout and traced pass, broad fresh HAD 102.664s pass; no gate edits or protected dispatch.",
-      "next": "Recover exact fa77d251; independently support the pair of guide rows at 6680/6840 via real lower reversible shear/hold-down spine, derive finite stiffness/resistance and as-built fit, establish pin loaded two-cheek contact and actual wheel/load provenance before release; coordinate Wick, HAD/MAT/RWT; no merge without fresh exact review.",
-      "blocker": "44x90 free mast 122.317mm and even translational guide 5.102mm vs 3mm; compact pin conditional .031608mm axis reserve, lower through-flange/rod setting and finite closure/coform/MAT reentry rejected; no physical support, site/foundation resistance or approved renewal."
+      "evidence": "PR #1886 b04025038d7c5f15cbbdcbe41f1fa74956084847 merged as 53d7ddd616b9fb73fd31a9ed544515621ff3ba19 at 08:51:06 UTC. Verified identical tree 594abcca7996d48c21003fee6b3cd000eef9b740. 29 green incl health 160506876973 244/244. Wick PASS 8087573103. See project/str/court-east-guide-receiver.md.",
+      "next": "Fresh owner to obtain real signed head and shaft resistance, rotation and stiffness, reinforcement, occupied wall slot and fitted reversible support. Prove loaded pin equilibrium and complete supported release before reconsideration.",
+      "blocker": "Trial needs P29 hold-down 9.931 kN or P28 7.787 kN in reversal. Adverse independent setting width deficit 36.5 mm. Physical and roof gates held."
     }
   },
   "recoverySource": {
-    "leaseId": "8c5905a7-ca13-4a92-9e4f-c4095508293c",
-    "generation": 122,
-    "branch": "work/str-court-east-loaded-20261225",
+    "leaseId": "b65394e8-23a9-4996-bfe9-9be9aabcb20f",
+    "generation": 123,
+    "branch": "work/str-floor-portal-g123-20261226",
+    "pr": 1886,
     "checkpoint": {
-      "evidence": "Exact remote fa77d2510f327b4205e2e1a19b21d89eb8c0c273 fetched with tree 8cd08071d75fbb34f0bb8490be301155f41b558c and parent 78fea21d1f9d22fc6316e734786ae17282d65254; #1103 comment 8071024315; 154/154 focused + 190/190 control, full typecheck, six exact receipts; isolated HAD timeout and traced pass, broad fresh HAD 102.664s pass; no gate edits or protected dispatch.",
-      "next": "Recover exact fa77d251; independently support the pair of guide rows at 6680/6840 via real lower reversible shear/hold-down spine, derive finite stiffness/resistance and as-built fit, establish pin loaded two-cheek contact and actual wheel/load provenance before release; coordinate Wick, HAD/MAT/RWT; no merge without fresh exact review.",
-      "blocker": "44x90 free mast 122.317mm and even translational guide 5.102mm vs 3mm; compact pin conditional .031608mm axis reserve, lower through-flange/rod setting and finite closure/coform/MAT reentry rejected; no physical support, site/foundation resistance or approved renewal."
+      "evidence": "PR #1886 b04025038d7c5f15cbbdcbe41f1fa74956084847 merged as 53d7ddd616b9fb73fd31a9ed544515621ff3ba19 at 08:51:06 UTC. Verified identical tree 594abcca7996d48c21003fee6b3cd000eef9b740. 29 green incl health 160506876973 244/244. Wick PASS 8087573103. See project/str/court-east-guide-receiver.md.",
+      "next": "Fresh owner to obtain real signed head and shaft resistance, rotation and stiffness, reinforcement, occupied wall slot and fitted reversible support. Prove loaded pin equilibrium and complete supported release before reconsideration.",
+      "blocker": "Trial needs P29 hold-down 9.931 kN or P28 7.787 kN in reversal. Adverse independent setting width deficit 36.5 mm. Physical and roof gates held."
     }
-  },
-  "checkpoint": {
-    "evidence": "PR #1886 b04025038d7c5f15cbbdcbe41f1fa74956084847 merged as 53d7ddd616b9fb73fd31a9ed544515621ff3ba19 at 08:51:06 UTC. Verified identical tree 594abcca7996d48c21003fee6b3cd000eef9b740. 29 green incl health 160506876973 244/244. Wick PASS 8087573103. See project/str/court-east-guide-receiver.md.",
-    "next": "Fresh owner to obtain real signed head and shaft resistance, rotation and stiffness, reinforcement, occupied wall slot and fitted reversible support. Prove loaded pin equilibrium and complete supported release before reconsideration.",
-    "blocker": "Trial needs P29 hold-down 9.931 kN or P28 7.787 kN in reversal. Adverse independent setting width deficit 36.5 mm. Physical and roof gates held."
-  },
-  "pr": 1886,
-  "releasedAt": "2026-12-26T08:51:31.000Z",
-  "releaseReason": "handoff"
+  }
 }
