@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T15:56:08.000Z",
-  "heartbeatAt": "2026-12-26T15:56:08.000Z",
-  "expiresAt": "2026-12-26T19:56:08.000Z",
+  "heartbeatAt": "2026-12-26T16:08:27.000Z",
+  "expiresAt": "2026-12-26T20:08:27.000Z",
   "branch": "work/pco-ci-shadow-v2-q1-g2-20261226",
   "note": "Owner-directed Q1 shadow only. Rebind reviewed combined source on 77a457e5. No protected changes or promotion.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "evidence": "Registry-only #1888 merged f3119c03c23e12c000ce24281ccf506b1690e64c at 10:36:38 UTC. Exact tree a6030a16712f40ae3922b492bccb41a38fd72bd3 verified. 8 protected jobs green, independent PASS 8089455965. PCO-CI-SHADOW-V2 planned manual.",
       "next": "Only after separate explicit PCO assignment and a fresh ordinary lease, qualify the bounded shadow scope. No implementation or trial under G1."
     }
+  },
+  "pr": 1893,
+  "checkpoint": {
+    "evidence": "PR #1893, 87e5d0a7, 190 controls, Print and raw site observations recorded. Search index output ordering risk.",
+    "next": "Require independent exact review, protected success, canonical preflight, default-branch adoption and separately authenticated W before one trial."
   }
 }
