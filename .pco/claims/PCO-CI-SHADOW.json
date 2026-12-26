@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-25T21:07:58.000Z",
-  "heartbeatAt": "2026-12-26T00:21:08.000Z",
-  "expiresAt": "2026-12-26T04:21:08.000Z",
+  "heartbeatAt": "2026-12-26T01:25:53.000Z",
+  "expiresAt": "2026-12-26T05:25:53.000Z",
   "branch": "work/pco-ci-shadow-hygiene-g3-20261225",
   "note": "Explicit PCO assignment. Shadow V1 bytecode hygiene and one authorized manual parity trial only. No protected validation changes.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1883,
   "checkpoint": {
-    "evidence": "PR #1883 59ea3fd4. Trial 51857996580 attempt 1 passed authenticated comparison 160363953246. Exact 239-file parity, 1116 tests, five skips, six jobs spanned 1226s.",
-    "next": "Record measured closeout, independent review and fresh protected validation. No redispatch."
+    "evidence": "PR #1883 final 54f87fd2. Wick scope and evidence PASS. Run 51870380794 five jobs green, repository health in progress. Trial 51857996580 authenticated.",
+    "next": "Require remaining protected gates, fresh immediate canonical preflight and expected-head merge. Verify main and release. No more trial."
   }
 }
