@@ -9,8 +9,8 @@
     "label": "court-east-two-head-20261226"
   },
   "claimedAt": "2026-12-26T10:29:08.485Z",
-  "heartbeatAt": "2026-12-26T10:29:08.485Z",
-  "expiresAt": "2026-12-26T11:59:08.485Z",
+  "heartbeatAt": "2026-12-26T11:08:34.076Z",
+  "expiresAt": "2026-12-26T12:38:34.076Z",
   "branch": "work/str-court-east-two-head-20261226",
   "note": "Owner-directed independent two-head receiving boundary. Automatic dispatch unsafe solely due to separate PCO-CI-SHADOW-V2 unregistered live claim; ordinary directed canonical STR acquisition only; no force or shared gate edits.",
   "predecessor": {
@@ -34,5 +34,10 @@
       "next": "Fresh owner to obtain real signed head and shaft resistance, rotation and stiffness, reinforcement, occupied wall slot and fitted reversible support. Prove loaded pin equilibrium and complete supported release before reconsideration.",
       "blocker": "Trial needs P29 hold-down 9.931 kN or P28 7.787 kN in reversal. Adverse independent setting width deficit 36.5 mm. Physical and roof gates held."
     }
+  },
+  "checkpoint": {
+    "evidence": "https://github.com/adamnoden/architecture/issues/1103#issuecomment-8091469579 exact branch f913af16bda0d1237dfd34fc8aeb5411848b911e tree 96ee2292197e4fb94c161568e41c64d9ee744856, 291 ordinary plain + 49 final exact focused tests pass",
+    "next": "Coordinate Wick exact base then independently verify finite cap anchorage and rotational stiffness, reauthor wall/rib receiving and fire/thermal/DPC, rerun same-state full-house signed east rail contact witness; no pin release",
+    "blocker": "No actual cap foundation stiffness or resistance, same-state wall/roof/grid or independent pin loading; 0.525547mm conditional reserve"
   }
 }
