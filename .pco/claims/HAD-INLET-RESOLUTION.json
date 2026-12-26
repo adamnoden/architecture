@@ -9,8 +9,8 @@
     "label": "had-dedicated-terminal-bay-20261226"
   },
   "claimedAt": "2026-12-26T11:20:13.993Z",
-  "heartbeatAt": "2026-12-26T11:20:13.993Z",
-  "expiresAt": "2026-12-26T12:50:13.993Z",
+  "heartbeatAt": "2026-12-26T11:48:48.685Z",
+  "expiresAt": "2026-12-26T13:18:48.685Z",
   "branch": "work/had-dedicated-terminal-bay-20261226",
   "note": "Owner-directed G108 follow-up from fresh f3119c0; dedicated terminal bay without altering RWT/STR/Print registry; no competing merge.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "next": "Canonically reacquire against live main, coordinate Wick and RWT/STR on a relocated independent terminal service bay or explicitly requalified platform/access boundary; demonstrate actual stationary restraint and moving capture/loads, dry approach and real fitted joints, independent receiving before any protected integration.",
       "blocker": "Mast overlaps actual RWT cartridge by 6350 mm2 and fails source track/platform/wet-lane reentry; west max Y5965 < minimum start5983, east length580 vs650; HP+213 still no dry clearance or actual support. Actual fitting/tool/rating, ground, pressure/receiving unknown. No physical or adoption credit."
     }
+  },
+  "checkpoint": {
+    "evidence": "Exact ac09f7b50ef2a4e299d8a918e680f13e602ee9f3 tree 2dcdeaf8515ae4780dd68c0a1a32af4cfb52e35a, 14 HAD-only files fetched and verified; #1477 comment 8092214464; 60/60 tests, typecheck, native and new checks, rendered plan, independent replay; main f3119c03 unchanged, old 44243e30 preserved.",
+    "next": "Reacquire on live main; coordinate Wick, RWT and STR to qualify a direct south house interface (unpositioned 690 mm raw sleeve band), independent actual short-module support/rest, protection and receiving without altering independent cold entry.",
+    "blocker": "2429x2880 local bay bounded, not adopted. Actual upper bridge has 1465 mm unsupported projection; long draw sibling -182.054, 4785x600 rest and 393 vs255 offset; upper pair5.893<15, retained cold inlet fails; grade, actual capture/rating/fitting and supply held. No competing merge or protected admission."
   }
 }
