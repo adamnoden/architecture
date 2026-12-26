@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 123,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b65394e8-23a9-4996-bfe9-9be9aabcb20f",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T06:09:32.000Z",
-  "heartbeatAt": "2026-12-26T08:51:28.000Z",
-  "expiresAt": "2026-12-26T11:51:28.000Z",
+  "heartbeatAt": "2026-12-26T08:51:31.000Z",
+  "expiresAt": "2026-12-26T08:51:31.000Z",
   "branch": "work/str-floor-portal-g123-20261226",
   "note": "Recover 116 G122 court-east files against post-IAS main, verify source and test joined guide support. Physical and roof gates held.",
   "predecessor": {
@@ -38,5 +38,7 @@
     "next": "Fresh owner to obtain real signed head and shaft resistance, rotation and stiffness, reinforcement, occupied wall slot and fitted reversible support. Prove loaded pin equilibrium and complete supported release before reconsideration.",
     "blocker": "Trial needs P29 hold-down 9.931 kN or P28 7.787 kN in reversal. Adverse independent setting width deficit 36.5 mm. Physical and roof gates held."
   },
-  "pr": 1886
+  "pr": 1886,
+  "releasedAt": "2026-12-26T08:51:31.000Z",
+  "releaseReason": "handoff"
 }
