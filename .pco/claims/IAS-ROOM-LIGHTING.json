@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 44,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3746d4e5-cc5f-4123-a07c-8c2c9733cebe",
   "holder": {
     "kind": "chatgpt",
     "label": "giga-ias-independent-feeder-20261226"
   },
   "claimedAt": "2026-12-26T16:58:24.491Z",
-  "heartbeatAt": "2026-12-26T17:23:26.909Z",
-  "expiresAt": "2026-12-26T18:08:26.909Z",
+  "heartbeatAt": "2026-12-26T17:24:03.337Z",
+  "expiresAt": "2026-12-26T17:24:03.337Z",
   "checkpoint": {
     "evidence": "Remote a74231d8d1eebb1c39da29f957e658e78ed2d40c tree 71b4d68549326911b66ef663093f39abb5a5d9b9 parent e74d5127; fetched tree diff empty versus tested local 95645959; main 77a457e5 unchanged. Receipt f7a0e0b309cecab27b3b403de0746b8047805b13e6f05d6817ededb2a55853fd, 41 source +7 implementation hashes independently verified, exact SVG e5211959f0ab1e4371814d365ca9f9aebfbc9ee383fe8e008074a077181c388a, 17/17 tests and independent redraw, typecheck/repo/inventory 0 findings +1/1. Wick/CCR/HAD/STR coordination #1614 comment 8098888371. No PR or protected run.",
     "next": "Review exact held G44 candidate; author truly independently supplied dry west service territory with short renewable branch, or reallocate east board plus maintenance territory; coordinate HAD/STR/CCR before any design edit, source adoption, or protected run. Preserve G43 +125 local conditional, cloak storage, stair and retained escape.",
@@ -36,5 +36,7 @@
       "next": "Review held +125 Study–Cloak niche; test visible independently supported crossing with remote dry end access and no midpoint worker, actual 3D route/isolation/support/classification; coordinate CCR/HAD/STR before any authoritative source, PR or protected run.",
       "blocker": "Independent dry low worker crossover 185 mm short; actual upstream circuit/route, terminal and fitted door/closure/tools/positive supports unqualified. Preserve stair, stored negatives, 17.5 mm escape, and no physical acceptance."
     }
-  }
+  },
+  "releasedAt": "2026-12-26T17:24:03.337Z",
+  "releaseReason": "handoff"
 }
