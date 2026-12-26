@@ -1,0 +1,71 @@
+{
+  "schema": "had-detached-pavilion-arrangement/1",
+  "units": "mm",
+  "pavilion": {
+    "body": [
+      14500,
+      0,
+      3450,
+      2100
+    ],
+    "wallReservation": 200,
+    "divider": 100,
+    "storeBayWidth": 1650,
+    "workDepth": 1800
+  },
+  "store": {
+    "movingWidth": 950,
+    "movingHeight": 2250,
+    "doorWidth": 1000,
+    "doorHeight": 2300,
+    "settingEach": 25
+  },
+  "buffer": {
+    "movingWidth": 600,
+    "movingHeight": 2250,
+    "doorWidth": 700,
+    "doorHeight": 2300,
+    "settingEach": 25
+  },
+  "walkway": {
+    "centres": [
+      [
+        6000,
+        -1500
+      ],
+      [
+        6000,
+        -5500
+      ],
+      [
+        18775,
+        -5500
+      ],
+      [
+        18775,
+        550
+      ]
+    ],
+    "clearWidth": 1200,
+    "outerWidth": 1450,
+    "settingEach": 25,
+    "siteGradeZ": null,
+    "actualRoofReceiver": null
+  },
+  "houseDoorWidthEditControl": 1200,
+  "houseDoorWidthAdverseControl": 600,
+  "transomCentreZ": 2425,
+  "site": {
+    "boundary": null,
+    "grade": null,
+    "sourcePressureCurve": null,
+    "sourceMaximum": null,
+    "sourceDatum": null,
+    "independentReceiving": null,
+    "frostAndFlood": null,
+    "approvedMaterialAssembly": null,
+    "vesselProductsAndFittedToolSweeps": null,
+    "ratedSupportAndReactions": null,
+    "storedAndDrainableInventory": null
+  }
+}
