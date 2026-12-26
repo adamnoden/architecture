@@ -1,0 +1,56 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {bindWetDedicatedBayProvenance} from './wet-dedicated-bay-provenance.mjs'
+import {compareWetDedicatedBayRoute,wetDedicatedBayRouteSettings as defaults} from './wet-dedicated-bay-route.mjs'
+
+const bound=bindWetDedicatedBayProvenance(),r=compareWetDedicatedBayRoute(bound.sourceReceipt,bound.geometry)
+test('four independent finite envelopes meet only their own reserved riser axes, not invented grades',()=>{
+ assert.deepEqual(r.lowerUpperJoins.map(j=>j.riserXY),[[12650,-2300],[12650,-2850],[12650,-3400],[12650,-3950]])
+ assert(r.lowerUpperJoins.every(j=>j.actualVerticalBridgeLength===null&&j.actualGrade===null))
+ assert.equal(r.lower.minimumPairReserveMm,65.892917)
+ assert.equal(r.lower.minimumPlanReserveMm,422.946459)
+ assert.equal(r.upper.minimumPairReserveMm,5.892917)
+ assert.equal(r.upper.minimumRetainedReserveMm,87.946459)
+ assert.equal(r.reentry.length,74)
+ assert(r.reentry.every(c=>c.actualReentryQualified!==true))
+ assert.equal(r.utilityRemoval.stages.length,4)
+ assert(r.utilityRemoval.stages.every(s=>s.minimumNewEnvelopeMargin>0))
+ assert.equal(r.utilityRemoval.physicalRemovalAccepted,false)
+})
+test('bay pads are optimistic independent support reservations, not a complete bridge',()=>{
+ assert.deepEqual(r.padChecks.map(p=>p.protectedFeederMinMm),[232.941731,179.946459,103.417071,19.946459])
+ assert(r.centredLoads.every(c=>c.insideOptimisticFootprintHullMm>0))
+ assert.equal(r.independentBridge.interimStageDockStripRawMm,180)
+ assert.equal(r.independentBridge.interimNominalFootDepthAtSettingsAndReserveMm,110)
+ assert.equal(r.independentBridge.dockWestUsableMm,-30)
+ assert.equal(r.independentBridge.dockEastStripRawMm,-1230)
+ assert.deepEqual(r.independentBridge.projectionBeyondOptimisticDockSouthBearing.map(s=>s.necessaryUnsupportedProjectionMm),[935,1095,1305,1465])
+ assert.equal(r.independentBridge.balancedIndependentBridgeProved,false)
+ assert(r.retention.every(s=>s.actualStationaryTailSupport===null&&!s.qualified))
+ const pads=structuredClone(defaults.bayPads);pads[3][1]=-2120
+ const adverse=compareWetDedicatedBayRoute(bound.sourceReceipt,bound.geometry,{...defaults,bayPads:pads})
+ assert(adverse.padChecks[3].protectedFeederMinMm<0)
+})
+test('whole straight does not fit, and shorter draw still crosses stationary siblings and rest overlaps independent pads',()=>{
+ assert.deepEqual(r.renewal.draw.map(s=>s.jointFreeLongitudinalStraightMm),[6435,7145,7905,8615])
+ assert.deepEqual(r.renewal.draw.map(s=>s.shorterCrossingStraightMm),[4235,4395,4605,4765])
+ assert.deepEqual(r.renewal.southAlignedDraw.map(s=>s.minimumSiblingReserveMm),[-182.053541,-182.053541,-182.053541,37.946459])
+ assert.deepEqual(r.renewal.latestNorthAlignedDraw.map(s=>s.minimumSiblingReserveMm),[-182.053541,-22.053541,37.946459,37.946459])
+ assert.deepEqual(r.renewal.restFieldPadOverlapMm2,[17000,0,17000,0])
+ assert(r.renewal.alternateDraw.latestNorthAlignedDraw.every(s=>s.minimumSiblingReserveMm===37.946459&&!s.qualified))
+ assert.deepEqual(r.renewal.alternateDraw.restFieldPadOverlapMm2,[16000,0,16000,0])
+ assert.equal(r.renewal.alternateDraw.adopted,false)
+ assert.equal(r.renewal.qualified,false)
+})
+test('existing native entry remains rejected and south raw band is only an unpositioned alternative',()=>{
+ assert.equal(r.inlet.actualExteriorPrimaryRawReserveMm,-22)
+ assert.equal(r.inlet.retainedColdConflictMm,-94.040156)
+ assert.equal(r.inlet.southAlternative.requiredOpeningWidthBeforeFrameMm,660)
+ assert.equal(r.inlet.southAlternative.with15ResidualEachMm,690)
+ assert.deepEqual(r.inlet.southAlternative.existingSeparateColdAxes,[[10080,-90,450],[10285,-90,570]])
+ assert.equal(r.inlet.southAlternative.newNativeStructuralOpening,null)
+ assert.equal(r.completeRouteProved,false)
+ assert.equal(r.siteAcceptance,false)
+ assert.equal(r.physicalAcceptance,false)
+ assert.throws(()=>compareWetDedicatedBayRoute(bound.sourceReceipt,bound.geometry,{...defaults,actual:{...defaults.actual,actualBearingAndFoundations:'provided'}}),/Actual evidence cannot be invented/)
+})

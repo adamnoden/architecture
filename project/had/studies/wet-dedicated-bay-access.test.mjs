@@ -1,0 +1,65 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {compareWetDedicatedBayAccess as compare} from './wet-dedicated-bay-access.mjs'
+const get=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'))
+const bound={wetTerminal:get('./wet-terminal-result.json'),detached:get('./detached-pavilion-result.json'),reentry:get('../../str/studies/court-east-haunch-reentry-replay.json').checks}
+const run=(v={})=>compare(bound,v),has=(v,k)=>assert.ok(v.diagnostics.includes(k),v.diagnostics.join('; '))
+test('source-fed bay preserves all represented external plans and 74 retained phases',()=>{
+ const v=run()
+ assert.deepEqual(v.bay,[12153,-4715,2312,2880]);assert.deepEqual(v.inner,[12188,-4680,2242,2810])
+ assert.equal(v.reentry.length,74);assert.equal(v.reentry.filter(r=>r.knownAxes===1).length,2)
+ assert.equal(Math.min(...v.reentry.map(r=>r.afterOpposedSetting)),2335)
+ assert.ok(v.obstacles.every(r=>r.afterOpposedSetting>0))
+ assert.equal(Math.min(...v.obstacles.map(r=>r.afterOpposedSetting)),15)
+ assert.equal(v.sourceExteriorX.conditionalCommonSupportAfterOpposed,15.5)
+ assert.equal(v.utilitySweeps.length,4)
+ assert.deepEqual(v.utilitySweeps.map(r=>r.id),['initial-positive-capture-lift','stage-1','stage-2','stage-3'])
+ assert.ok(v.utilitySweeps.every(r=>r.afterOpposedSetting>0))
+ assert.equal(v.retired.bayRestOverlap,1728000);assert.equal(v.retired.sourcePreserved,true)
+ assert.deepEqual(v.diagnostics,[]);assert.equal(v.localAccessReservationPositive,true)
+ assert.equal(v.physicalAcceptance,false);assert.equal(v.completeRouteProved,false);assert.equal(v.operationalPermission,false)
+})
+test('four individual 210 handling sweeps, distinct first rests and finite reach',()=>{
+ const v=run()
+ assert.deepEqual(v.stations.map(s=>[s.id,...s.centre]),[
+ ['heating-return',12650,-3950],['heating-flow',12650,-3400],['dhw-return',12650,-2850],['dhw-hot',12650,-2300]])
+ assert.ok(v.stations.every(s=>s.draw===220&&s.restDisjointGap===10&&s.restLateralReserve===20&&s.otherMargins.every(r=>r.reserve>=120)))
+ assert.equal(Math.min(...v.stations.map(s=>s.normal.bodyInsideWork)),45)
+ assert.ok(Math.min(...v.stations.map(s=>s.firstRest.minReachReserve))>45)
+ assert.ok(v.stations.every(s=>s.firstRest.centre[1]===s.centre[1]))
+ assert.equal(v.individualRenewal.nominalAxialModuleLength,600);assert.equal(v.individualRenewal.restEndAllowance,150)
+ assert.equal(v.individualRenewal.actualThermalAndProductFit,null)
+ has(run({individualTravel:200}),'individual-rest-or-access-contact')
+ has(run({stationYs:[-3950,-3700,-2850,-2300]}),'individual-rest-or-access-contact')
+})
+test('shared full complete gauge shifts east to first rest with separate escape',()=>{
+ const v=run(),g=v.gaugeRenewal
+ assert.deepEqual(g.sourcePackage,[620,610,700]);assert.deepEqual(g.effectiveDims,[640,630,720])
+ assert.equal(g.travel,665);assert.equal(g.stationPitch,550);assert.equal(g.simultaneousGaugeGap,-80)
+ assert.equal(g.minimumPitchWith15Free,645);assert.equal(g.rotatedGaugeMinimumPitchWith15Free,655)
+ assert.ok(g.rows.every(s=>s.restGap===15&&s.restReserve===10&&s.innerReserve>0&&s.escapeGap===100&&s.releasePathToInstalledGap===35&&s.siblings.every(r=>r.installedHandlingGap>=120)))
+ assert.ok(g.rows.some(s=>s.workOverlapArea>0));assert.equal(g.localWorkAisleClosedDuringMotion,true)
+ assert.equal(g.physicalGaugeWithdrawalAccepted,false)
+ has(run({gaugeTravel:640}),'complete-gauge-or-first-rest-contact')
+ has(run({simultaneousFullGauges:true}),'simultaneous-full-gauge-lanes-contact')
+ has(run({exclusiveGaugeMove:false}),'gauge-motion-without-exclusive-work-clearance')
+})
+test('independent dry origin and intact escape during local working aisle closure',()=>{
+ const v=run();assert.equal(v.aisleGaps.normalWidth,900);assert.equal(v.aisleGaps.persistentWidth,685)
+ assert.equal(v.aisleGaps.escapeCentreSideReserve,17.5)
+ assert.ok(v.approach.normalPaths.every(a=>a.insideInnerAfterEntry>=0&&Math.min(...a.margins.map(r=>r.reserve))===92.5))
+ assert.equal(Math.min(...v.approach.escapeMargins.map(r=>r.reserve)),200)
+ assert.ok(v.approach.gaugeEscapeMargins.every(r=>r.reserve>100))
+ assert.equal(v.approach.canopySupportsUtility,false);assert.equal(v.approach.actualAccessQualified,false)
+ has(run({escapeCentreX:13500}),'dry-approach-or-escape-contact')
+ has(run({escapeAisleX:[13800,14430]}),'insufficient-dry-aisles')
+})
+test('old wet rest, missing or changed retained phase, and invented actuals fail',()=>{
+ has(run({retirePriorWetTrial:false}),'prior-rest-still-occupied')
+ assert.throws(()=>compare({...bound,reentry:bound.reentry.slice(1)}),/74 unique/)
+ const rows=bound.reentry.map((r,i)=>i===0?{...r,axesXYZMm:[[12100,14500],[-4800,-1800],null]}:r)
+ has(compare({...bound,reentry:rows}),'bay-obstructs-reentry-phase')
+ assert.throws(()=>run({actual:{siteGrade:0}}),/may not be invented/)
+ has(run({bay:[12153,-4600,2420,2880]}),'bay-obstructs-retained-plan')
+})
