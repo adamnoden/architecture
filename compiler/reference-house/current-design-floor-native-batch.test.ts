@@ -60,3 +60,21 @@ test('fresh batch accepts each exact command once, rejects live-byte mismatch, n
  }finally{second.close()}
  assert.throws(()=>startFloorNativeBatch(jobs,{[helper]:'0'.repeat(40)},1),/source changed/)
 })
+
+test('fresh two-worker timeout retains finite refusal after owned ordinary shell-child drain',t=>{
+ const code='import sys;sys.stdout.write(sys.stdin.read())'
+ const command=(input:string):FloorNativeCommand=>({file:'python3',args:['-B','-c',code],input,maxBuffer:1024})
+ const jobs={ordinary:command('actual ordinary'),finite:{file:'/bin/sh',args:['-c','sleep 0.03; cat'],input:'exact-input-finite',timeout:5,maxBuffer:1024},manifest:command('actual manifest')}
+ const pins=Object.fromEntries(floorNativeBatchPaths.map(path=>{
+  const bytes=readFileSync(new URL('../../'+path,import.meta.url))
+  return [path,createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')]
+ }))
+ const batch=startFloorNativeBatch(jobs,pins,2)
+ if(!batch){t.skip('Host admission withheld actual two-worker batch; no native timeout qualification here');return}
+ try{
+  assert.equal(batch.run('ordinary')(jobs.ordinary),jobs.ordinary.input)
+  assert.throws(()=>batch.run('finite')(jobs.finite),/ETIMEDOUT/)
+  assert.equal(batch.run('manifest')(jobs.manifest),jobs.manifest.input)
+  batch.complete()
+ }finally{batch.close()}
+})

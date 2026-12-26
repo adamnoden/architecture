@@ -1,5 +1,6 @@
 """Synthetic lifecycle controls; no engineering solver imported or executed."""
 import contextlib
+import ctypes
 import importlib.util
 import json
 import os
@@ -28,6 +29,40 @@ def await_absent(pids):
     return not any(live(pid) for pid in pids)
 
 
+def birth(pid):
+    try:return int((Path("/proc")/str(pid)/"stat").read_text().rsplit(")",1)[1].split()[19])
+    except FileNotFoundError:return None
+
+@contextlib.contextmanager
+def fixture_subreaper():
+    # A failing regression must not leak a test-created detached process.
+    libc=ctypes.CDLL(None,use_errno=True)
+    previous=ctypes.c_int()
+    assert libc.prctl(37,ctypes.byref(previous),0,0,0)==0
+    assert libc.prctl(36,1,0,0,0)==0
+    try:yield
+    finally:assert libc.prctl(36,previous.value,0,0,0)==0
+
+def cleanup_detached_fixture(path):
+    for marker in path.glob("*.grandchild.birth"):
+        pid,ticks=map(int,marker.read_text().split())
+        if birth(pid)!=ticks:continue
+        try:fd=os.pidfd_open(pid)
+        except ProcessLookupError:continue
+        try:
+            if birth(pid)==ticks:
+                try:signal.pidfd_send_signal(fd,signal.SIGKILL)
+                except ProcessLookupError:pass
+        finally:os.close(fd)
+        deadline=time.monotonic()+5
+        while time.monotonic()<deadline:
+            try:
+                if os.waitpid(pid,os.WNOHANG)[0]:break
+            except ChildProcessError:break
+            time.sleep(.01)
+        else:raise AssertionError('Fixture child did not reap')
+
+
 def jobs(directory, mode):
     # Write owned PID markers (and optional real child PID) before sleeping.
     out=[]
@@ -41,13 +76,25 @@ def jobs(directory, mode):
             if mode=="post-wait" and name=="ordinary":
                 delay=.45
                 extra="p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(30)']);pathlib.Path('ordinary.grandchild').write_text(str(p.pid));"
+        if (mode,name) in (("detached-normal","ordinary"),("detached-fatal","finite")):
+            extra=("p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(30)'],start_new_session=True);"
+                   f"pathlib.Path({(name+'.grandchild')!r}).write_text(str(p.pid));"
+                   "f=pathlib.Path('/proc',str(p.pid),'stat').read_text().rsplit(')',1)[1].split();"
+                   f"pathlib.Path({(name+'.grandchild.birth')!r}).write_text(str(p.pid)+' '+f[19]);")
+            delay=30 if mode=="detached-fatal" else .25
+        if mode=="detached-fatal" and name=="ordinary":delay=.5
+        if mode=="late-clean" and name=="finite":
+            extra="exec(\"while not pathlib.Path('finite.release').exists():time.sleep(.005)\");"
+            delay=1.2
         code=("import os,pathlib,subprocess,sys,time;"
               f"pathlib.Path({name+'.pid'!r}).write_text(str(os.getpid()));"
               +extra+f"time.sleep({delay});"
-              +("sys.exit(7)" if (mode=="fatal" and name=="ordinary") or (mode=="finite-error" and name=="finite") else "print(sys.stdin.read(),end='')"))
+              +("sys.exit(7)" if (mode in ("fatal","detached-fatal") and name=="ordinary") or (mode=="finite-error" and name=="finite") else "print(sys.stdin.read(),end='')"))
         out.append({"name":name,"file":sys.executable,"args":["-B","-c",code],
                     "input":"input-"+name,"cwd":str(directory),"maxBuffer":1024*1024,
-                    "timeout":100 if mode=="timeout" and name=="finite" else None})
+                    "timeout":100 if mode=="timeout" and name=="finite" else 1000 if mode=="late-clean" and name=="finite" else None})
+        if mode=="shell-timeout" and name=="finite":
+            out[-1].update(file="/bin/sh",args=["-c","sleep 0.03; cat"],timeout=5)
     return out
 
 
@@ -104,6 +151,65 @@ class Controls(unittest.TestCase):
                 for name in ("ordinary","manifest"):
                     self.assertIsNone(rows[name]["failure"]);self.assertEqual((path/f"{name}.stdout").read_text(),"input-"+name)
                 self.assertTrue(await_absent(self.markers(path)))
+    def test_original_shell_timeout_preserves_finite_unsupported(self):
+        for cap in (1,2):
+            with self.subTest(cap=cap),tempfile.TemporaryDirectory() as tmp:
+                path=Path(tmp);p=self.launch(path,"shell-timeout",cap);out,err=p.communicate(timeout=10)
+                self.assertEqual(p.returncode,0,err.decode());r=json.loads(out);rows={row["name"]:row for row in r["children"]}
+                self.assertEqual(rows["finite"]["failure"],"timeout")
+                self.assertEqual(r["cleanup"],{"boundary":"linux-subreaper","reapedECHILD":True})
+                for name in ("ordinary","manifest"):
+                    self.assertIsNone(rows[name]["failure"]);self.assertEqual((path/f"{name}.stdout").read_text(),"input-"+name)
+                self.assertTrue(await_absent(self.markers(path)))
+    def test_reaped_clean_exit_after_deadline_is_timeout(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp);p=self.launch(path,"late-clean",2)
+            fd=os.pidfd_open(p.pid)
+            try:
+                until=time.monotonic()+5
+                while not (path/"finite.pid").exists() and time.monotonic()<until:time.sleep(.005)
+                self.assertTrue((path/"finite.pid").exists())
+                pid=int((path/"finite.pid").read_text())
+                signal.pidfd_send_signal(fd,signal.SIGSTOP)
+                until=time.monotonic()+2
+                while time.monotonic()<until:
+                    state=(Path("/proc")/str(p.pid)/"stat").read_text().rsplit(")",1)[1].split()[0]
+                    if state=="T":break
+                    time.sleep(.005)
+                else:self.fail("Supervisor did not stop")
+                (path/"finite.release").write_text("outer controller witnessed stop")
+                until=time.monotonic()+5
+                while live(pid) and time.monotonic()<until:time.sleep(.005)
+                # Stopped supervisor must still own the exited leader as a zombie.
+                self.assertEqual((Path("/proc")/str(pid)/"stat").read_text().rsplit(")",1)[1].split()[0],"Z")
+                signal.pidfd_send_signal(fd,signal.SIGCONT)
+                out,err=p.communicate(timeout=10)
+                self.assertEqual(p.returncode,0,err.decode());r=json.loads(out);rows={row["name"]:row for row in r["children"]}
+                self.assertEqual(rows["finite"]["returncode"],0)
+                self.assertEqual(rows["finite"]["failure"],"timeout")
+                self.assertEqual(r["cleanup"],{"boundary":"linux-subreaper","reapedECHILD":True})
+            finally:
+                if p.poll() is None:
+                    signal.pidfd_send_signal(fd,signal.SIGCONT);signal.pidfd_send_signal(fd,signal.SIGKILL);p.wait(timeout=5)
+                os.close(fd)
+    def test_detached_children_rejected_and_fully_reaped(self):
+        for mode in ("detached-normal","detached-fatal"):
+            with self.subTest(mode=mode),fixture_subreaper(),tempfile.TemporaryDirectory() as tmp:
+                path=Path(tmp);p=self.launch(path,mode,2)
+                try:
+                    out,err=p.communicate(timeout=10)
+                    self.assertNotEqual(p.returncode,0,err.decode())
+                    reports=[json.loads(line.removeprefix("STR_FLOOR_NATIVE_BATCH ")) for line in err.decode().splitlines() if line.startswith("STR_FLOOR_NATIVE_BATCH ")]
+                    self.assertEqual(len(reports),1,err.decode())
+                    self.assertEqual(reports[0]["cleanup"],{"boundary":"linux-subreaper","reapedECHILD":True})
+                    marker=path/("ordinary.grandchild.birth" if mode=="detached-normal" else "finite.grandchild.birth")
+                    self.assertTrue(marker.is_file(),err.decode())
+                    pid,ticks=map(int,marker.read_text().split())
+                    self.assertNotEqual(birth(pid),ticks,"escaped process or unreaped zombie")
+                    self.assertFalse((path/"manifest.pid").exists())
+                finally:
+                    if p.poll() is None:p.kill();p.wait(timeout=5)
+                    cleanup_detached_fixture(path)
     def test_fatal_sibling_and_graceful_interrupt_reap_groups(self):
         for mode in ("fatal","interrupt","post-wait"):
             with self.subTest(mode=mode),tempfile.TemporaryDirectory() as tmp:

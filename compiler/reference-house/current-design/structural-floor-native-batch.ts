@@ -62,7 +62,10 @@ export function startFloorNativeBatch(jobs:Jobs,sourceBlobs:Readonly<Record<stri
   process.stderr.write(`STR_FLOOR_NATIVE_BATCH ${JSON.stringify(report)}\n`)
   verifySources()
   if(report.status==='not-started'&&report.actualMaxActive===0&&Array.isArray(report.children)&&!report.children.length)return undefined
-  if(report.status!=='completed'||report.workers!==workers||!Number.isInteger(report.actualMaxActive)||
+  // A completed batch must attest that the Linux subreaper exhausted its
+  // owned child boundary. A prelaunch deferral is the only serial fallback.
+  if(report.status!=='completed'||report.cleanup?.boundary!=='linux-subreaper'||report.cleanup?.reapedECHILD!==true||
+    Object.keys(report.cleanup).length!==2||report.workers!==workers||!Number.isInteger(report.actualMaxActive)||
     report.actualMaxActive<1||report.actualMaxActive>workers||!Array.isArray(report.children)||report.children.length!==3||
     !names.every(name=>report.children.filter((row:any)=>row?.name===name).length===1))throw new Error('Invalid fresh native batch report')
   const consumed=new Set<Operation>()
@@ -79,9 +82,12 @@ export function startFloorNativeBatch(jobs:Jobs,sourceBlobs:Readonly<Record<stri
    if(!input.equals(Buffer.from(expected.input))||row.inputSHA256!==sha(input)||stdoutBytes!==row.stdoutBytes||stderrBytes!==row.stderrBytes)
     throw new Error(`Native batch fresh result identity changed: ${name}`)
    if(stdoutBytes>expected.maxBuffer||stderrBytes>expected.maxBuffer){
-    if(row.failure!=='maxBuffer')throw new Error(`Native batch invalid oversized result status: ${name}`)
+    // A stopped or delayed supervisor may see both a missed monotonic
+    // deadline and excess bytes. Preserve its timeout refusal, without
+    // reading an oversized buffer or treating it as a fresh success.
+    if(row.failure!=='maxBuffer'&&row.failure!=='timeout')throw new Error(`Native batch invalid oversized result status: ${name}`)
     consumed.add(name)
-    throw new Error(`spawnSync ${expected.file} ENOBUFS`)
+    throw new Error(`spawnSync ${expected.file} ${row.failure==='timeout'?'ETIMEDOUT':'ENOBUFS'}`)
    }
    const stdout=readFileSync(stdoutPath),stderr=readFileSync(stderrPath)
    if(sha(stdout)!==row.stdoutSHA256||sha(stderr)!==row.stderrSHA256)throw new Error(`Native batch output bytes changed: ${name}`)
