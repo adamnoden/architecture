@@ -37,3 +37,32 @@ From exact review source and ordinary installed dependencies; no paid CI:
     npm run typecheck
 
 Historical coordination-native.json remains the bound +3575 steel control; it is not RC validation. New RC guard runs from actual Python source for every candidate. Strict candidate admission independently rederives all drawing data, compiles native FIRST and compares complete producer manifest, complete snapshot and compiled result, not caller's rehashed digest. Tests include +100 pavilion X with stale separation, .nvmrc forged ledger with both old and rehashed digest, actual mutable on-disk producer, labels, geometry, MAT and occupied binding mutations. Receipt hashes complete output and scene/SVG bytes. Never merely rebless.
+
+## Recovered nine-sheet handoff and +3700 comparison (26 December)
+
+The existing uncommitted source and exact original nine sheets survived. Recovered source, PDF, all 19 receipt-bound files, 18-pass regression and seven-sheet predecessor replay are preserved in evidence/recovered-3675. Original tree ef4ad588566cab75f8e57a7ac414d7fadcd2af7f is the exact recovered checkpoint; the first local checkpoint was newly created, not a prior commit. The corrected 02 labels now sit outside the roof profile. Other sheets are the +3675 comparison, not a +3700 rendering.
+
+Run `node --import tsx "$D/reconcile-datums.ts"` for independently recompiled +3675/+3700 candidates, source digests, native guard rejection, actual MAT wall intersections, six radiators, head operation and roof/RC constraints.
+
+| Required reserve / deficit (mm) | +3675 | +3700 |
+|---|---:|---:|
+| Flat ceiling | 6425 | 6450 |
+| RC slab | 3395–3595 | 3420–3620 |
+| Portal wrap soffit | 3115 | 3140 |
+| Ring clearance / surplus over 25 | 50 / 25 | 75 / 50 |
+| Ground MAT top to bare RC | 320 | 345 |
+| Ground MAT top to finished ceiling | 25 | 25 |
+| Upper retained MAT top beyond ceiling | 100 | 75 |
+| Upper ordinary axis at 25 gap | 6270 | 6295 |
+| Protected 176 stack to purlin | 57.45 | 32.45 |
+| Protected stack at wall underside conflict | 53.461 | 78.461 |
+| Stair-window sill deficit | 112.5 | 125 |
+| Each six emitters installed/lift/renewal | −125/−175/−225 | −150/−200/−250 |
+| H600/H700 needed global sills | 4525/4625 | 4550/4650 |
+| West platform max integer deck at 25 body clearance | 753 | 728 |
+| Lower RC skewback to slab underside | 1067.848 | 1092.848 |
+| Complete RC receiving paths | 0/28 | 0/28 |
+
+Neither datum can meet the retained design even in necessary geometry: six emitter renewals require FIRST ≤3450 but portal RC requires FIRST ≥3650; ordinary upper MAT needs FIRST ≥3800 for 25 clearance while protected roof stack needs FIRST ≤3707.45 for 25 reserve. Ground ceiling reserve does not increase with floor rise; the native rear-west high crossing is only a nominal plan doorway, not a high-level pipe port. Seven retained upper lowered pipe crossovers with panel underside5800 lose local door/trim clearance by195/220 respectively; translating those paths to maintain the old door clearance needs real reauthoring of heads and room layout, not merely lowering the ordinary trunk. Four changed plan crossings (three solid) and two principal parked-bed conflicts remain. Existing furniture/wet-room geometry intersects selected nominal walls, so no six complete continuous renewal routes transfer. With fixed sills, shorter H600 bodies ≤375/350 and H700 ≤475/450 would still require duty and whole removal requalification. Raising six sills +225/+250 changes operation and window design. The north purge conflict grows19.078→44.078; separate east principal leaf envelope needs4425→4450 against4200. No new member, support, service or hardware assumed. Both guards reject; +3675 is the less destructive development baseline only.
+
+Independent final visual review: all nine pages at 1819×1287 and 850×602, passed as a development HOLD; 02 labels/leaders clear the roof and text. Dense registers require full-size zoom. No Print or physical admission.

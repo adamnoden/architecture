@@ -185,8 +185,8 @@ export function section(c:C) {
  const y=226
  sh.text('roof-key',52,y,'Ring eaves +'+m.roof.eaves+'  /  ridge +'+m.ridge.toFixed(1)+'  /  552.461 vertical reserve, not selected build-up','label')
  sh.text('reserve-key',52,y+8,'RC200 geometric reservation +3395..3595; portal wrap to +3115. Native RC guard refuses changed datum (06).','note')
- sh.line('head-hold-1',p(430,6500),{x:85,y:67},'secondary');sh.text('closure-note',86,66,'Closure held','note')
- sh.line('head-hold-2',p(11570,6500),{x:268,y:67},'secondary');sh.text('closure-note-2',267,66,'Closure held','note','end')
+ sh.line('head-hold-1',p(430,6500),{x:66,y:91},'secondary');sh.text('closure-note',67,90,'Closure held','note')
+ sh.line('head-hold-2',p(11570,6500),{x:278,y:91},'secondary');sh.text('closure-note-2',277,90,'Closure held','note','end')
  sh.text('void-key',52,y+15,'Dotted head zones: actual unresolved closure. 176 reserve only within retained entrance void at this cut.','note')
  sh.text('loggia-key',52,y+22,'Raw loggia portals; dashed 775 axial envelopes, wrap/tie/finished head held. Wall/roof closure and grade held.','note')
  sh.text('side-title',315,60,'DIMENSIONS','marker')

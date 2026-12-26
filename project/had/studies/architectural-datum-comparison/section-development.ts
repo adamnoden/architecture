@@ -68,7 +68,7 @@ export function developSection(model:any,L:Levels,upper:Aperture[],walls:Wall[],
   const r=headMaintenance(h,m)
   return {id,first,deck:r.roomDeckLocalZ,bodyGap:round(r.roomBodyToInstalledDuctMM),armGap:round(r.cartridges[0].roomRelease.armToInstalledDuctMinimumMM),stageRoofGap:r.stage.roofVerticalReserveMM}
  }
- const renewals=[maintenance('west-window-3',model.sections.firstFFL),...([900,754,753,750].map(deck=>maintenance('west-window-3',L.first,deck))),maintenance('east-window-2',L.first)]
+ const renewals=[maintenance('west-window-3',model.sections.firstFFL),...((L.first===3700?[900,754,753,750,729,728,725]:[900,754,753,750]).map(deck=>maintenance('west-window-3',L.first,deck))),maintenance('east-window-2',L.first)]
  const north=model.archOpeningRegister.FIRST.find((a:any)=>a.id==='north-window-0'),purge=north.selectedPurge
  const arch=upper.find(a=>a.id==='FIRST-north-window-0')!,riseArch=arch.head-arch.spring!,radius=((arch.width/2)**2+riseArch**2)/(2*riseArch)
  const radialFinish=model.internalArchControls.actualRadialFinish

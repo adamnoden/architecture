@@ -8,7 +8,7 @@ source=load_joined_rc_floor_source(root)
 original=source['floor']['successor']['values']['floor-portal-monolithic-drag']['geometry']['soffitAndOrdinarySlabTopZMm']
 _source_geometry_guard(source)
 trials=[]
-for ffl in [3650,3675,3770]:
+for ffl in [3650,3675,3700,3770]:
     modified=copy.deepcopy(source)
     slab=[ffl-280,ffl-80]
     modified['floor']['successor']['values']['floor-portal-monolithic-drag']['geometry']['soffitAndOrdinarySlabTopZMm']=slab
