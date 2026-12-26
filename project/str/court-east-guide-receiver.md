@@ -10,7 +10,9 @@ For mass only, put two closed 70 × 140 rectangles on 440 mm centres inside that
 
 The mast is 110.5 mm away from the proposed spine face. The top force at Z6840 is a mathematical end action. A finite shoe centred at 6824.5 would need a new coupled solution. No force is transplanted there. The Ø57.4 tool leaves 6.3 mm per side in 70 mm stock, short by 13.7 mm under independent 20 mm setting.
 
-All 41 planks and 88 closures are checked in plan. Allowing 20 mm relative setting and a 4 mm toe leaves 3.6 mm to closure 87 and 3.75 mm to over-loggia/P1. With adverse independent 20 mm settings for both objects, six plan envelopes conflict. At the shared Y interval the 127.5 mm slot between west-gallery-north/P1 and over-loggia/P1 would need 158 mm. No X translation alone recovers the 30.5 mm deficit. This is a conditional envelope check, separate from the retained co-form and connector limits.
+All 41 planks and 88 closures are checked in plan. Including 20 mm relative setting, 3 mm movement and a 4 mm toe leaves 0.6 mm to closure 87 and 0.75 mm to over-loggia/P1. Moving 1 mm south or east fails by 0.4 or 0.25 mm respectively. With adverse independent 20 mm settings for both objects, six plan envelopes conflict. At the shared Y interval the 127.5 mm slot between west-gallery-north/P1 and over-loggia/P1 would need 164 mm. No X translation alone recovers the 36.5 mm deficit. This is a conditional envelope check, separate from the retained co-form and connector limits.
+
+The entire nominal rectangle is inside the retained upper rear-west-return structural core. The wall has no authored opening there. A formed slot, fire protection and thermal closure still need evidence. The nearest of the four MAT transitions begins 2592 mm beyond the spine. That separation gives no credit for seal movement or rail 4 withdrawal.
 
 ## Signed actions at girder top
 

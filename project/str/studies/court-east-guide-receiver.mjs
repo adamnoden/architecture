@@ -3,13 +3,16 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {readFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
+import {compileLoadedInterface} from './court-east-loaded-interface.mjs'
 import {readCollectorSource} from './court-east-collector.mjs'
 import {compileCollectorLoaded} from './court-east-collector-loaded.mjs'
 
 const pins = {
   'current-house-grid.json': 'c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294',
   'current-house-joined-foundation.json': '1b21b4215bc1d5b164f7d50c705617a2014d91e6fe00e0cc4f6b58a37586a648',
-  'court-east-collector-loaded-replay.json': 'fdba11dd638765e51afc3f76afd75cfb9d10027977ff8ca1dc7263d36a25a542'
+  'court-east-collector-loaded-replay.json': 'fdba11dd638765e51afc3f76afd75cfb9d10027977ff8ca1dc7263d36a25a542',
+  '../../had/studies/open-north-loggia.json': '542781c6bb1d277b20492e8433cea498e98eaea5db2e737a5ec7e9655f9d18fd',
+  'court-east-loaded-interface-replay.json': 'dc3a0f49c9da9ac75c85dce412c9fdd6913c89b8b4bc8f723e2452379f22d6b5'
 }
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
 const read = path => readFileSync(new URL(path, import.meta.url))
@@ -28,8 +31,8 @@ export function headNormals(pitchMm, offsetMm, weightKn, mxKnm) {
 }
 
 export function compareReceiver(bytes = receiverInputs()) {
-  assert.equal(bytes.length, 3)
-  const [grid, foundation, loaded] = bytes.map((raw, i) => {
+  assert.equal(bytes.length, Object.keys(pins).length)
+  const [grid, foundation, loaded, had, interfaces] = bytes.map((raw, i) => {
     assert.equal(hash(raw), Object.values(pins)[i], 'Unreviewed guide input')
     return JSON.parse(raw)
   })
@@ -38,6 +41,7 @@ export function compareReceiver(bytes = receiverInputs()) {
       assert.equal(hash(read('../../../' + file)), digest, 'Stale receiver dependency ' + file)
   }
   assert.deepEqual(JSON.parse(JSON.stringify(compileCollectorLoaded())), loaded, 'Stale guide demand')
+  assert.deepEqual(JSON.parse(JSON.stringify(compileLoadedInterface())), interfaces, 'Stale material interface')
   const girder = grid.girders['loggia-W'], cross = grid.crossBeams['rear-W-end']
   const [south,north] = ['P28','P29'].map((id,i) => {
     const head = grid.heads.find(h => h.id === id)
@@ -80,16 +84,29 @@ export function compareReceiver(bytes = receiverInputs()) {
   const {stock} = readCollectorSource().native
   assert(stock.zMm[0] > baseZ && stock.zMm[1] < header.box[2])
   const pieces = [...stock.units,...stock.closures]
-  const margins = pieces.map(({id,rect:[a,b,c,d]}) => {
-    const gap = Math.max(x-width/2-c,a-x-width/2,y-depth/2-d,b-y-depth/2)
-    return {id,gap,oneSettingMm:gap-setting-toe,twoSettingsMm:gap-2*setting-toe}
+  const wall = had.upperWalls.find(w=>w.id==='rear-west-return')
+  assert.deepEqual(wall.holes,[])
+  assert(x-width/2 > wall.structuralCore[0] && x+width/2 < wall.structuralCore[1] &&
+    y-depth/2 > wall.a[1] && y+depth/2 < wall.b[1])
+  const profiles = interfaces.material.fittedCollars.profiles
+  const motion = loaded.collectorChoice.movementScreenMm
+  assert(profiles.length===4 && profiles.every(p=>p.apertureMotionMm===motion &&
+    p.actualFireAirVapourWaterSealAccepted===false))
+  const transitionGapMm = Math.min(...profiles.map(p=>p.transitionY[0]))-(y+depth/2)
+  const envelope = setting+toe+motion
+  const marginsAt = (cx,cy) => pieces.map(({id,rect:[a,b,c,d]}) => {
+    const gap = Math.max(cx-width/2-c,a-cx-width/2,cy-depth/2-d,b-cy-depth/2)
+    return {id,gap,oneSettingMm:gap-envelope,twoSettingsMm:gap-envelope-setting}
   }).sort((a,b)=>a.gap-b.gap)
+  const margins = marginsAt(x,y)
   const west = stock.units.find(u=>u.id==='west-gallery-north/P1').rect
   const east = stock.units.find(u=>u.id==='over-loggia/P1').rect
   assert(Math.max(west[1],east[1],y-depth/2)<Math.min(west[3],east[3],y+depth/2))
   const slot = east[0]-west[2]
-  const floor = {pieces:pieces.length,slot,oneSettingSpareMm:slot-width-2*(setting+toe),
-    twoSettingsSpareMm:slot-width-2*(2*setting+toe),closest:margins.slice(0,4),
+  const floor = {pieces:pieces.length,occupiedCore:wall.id,formedSlotProven:false,transitionGapMm,
+    motion,slot,eastOneMm:marginsAt(x+1,y)[0],southOneMm:marginsAt(x,y-1)[0],
+    oneSettingSpareMm:slot-width-2*envelope,
+    twoSettingsSpareMm:slot-width-2*(envelope+setting),closest:margins.slice(0,4),
     adverseConflicts:margins.filter(m=>m.twoSettingsMm<=0).map(m=>m.id)}
   const rows = loaded.cases.map(c => {
     const guide = c.masts.find(m => m.id === seat.id).twoIndependentRows
