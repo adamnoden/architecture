@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T06:09:32.000Z",
-  "heartbeatAt": "2026-12-26T06:19:25.000Z",
-  "expiresAt": "2026-12-26T10:19:25.000Z",
+  "heartbeatAt": "2026-12-26T06:28:24.000Z",
+  "expiresAt": "2026-12-26T10:28:24.000Z",
   "branch": "work/str-floor-portal-g123-20261226",
   "note": "Recover 116 G122 court-east files against post-IAS main, verify source and test joined guide support. Physical and roof gates held.",
   "predecessor": {
@@ -34,8 +34,9 @@
     }
   },
   "checkpoint": {
-    "evidence": "Remote 2054de383e4a9766b39a911d7f9f0d5f851e84b3 tree 9959f52107c1a450cfd143e8f6b8f9b27b61286b, #1103 comment 8086417226. G122 full 116 additions, seven producer regenerations (19 provenance leaves), three guide comparison files. 133 JS + 27 native, 190 controls, ordinary HAD, repo and typecheck passed.",
-    "next": "Independent exact scope review, all protected checks, live publication preflight and expected-head merge then handoff.",
+    "evidence": "PR #1886 Wick PASS 8086572987. Remote 2054de383e4a9766b39a911d7f9f0d5f851e84b3 tree 9959f52107c1a450cfd143e8f6b8f9b27b61286b, #1103 comment 8086417226. G122 full 116 additions, seven producer regenerations (19 provenance leaves), three guide comparison files. 133 JS + 27 native, 190 controls, ordinary HAD, repo and typecheck passed.",
+    "next": "Await all protected checks, live publication preflight and expected-head merge then handoff.",
     "blocker": "West guide trial reverses required hold-down. No wall slot, shaft, signed foundation stiffness, fitted capture or actual release evidence. Physical and roof acceptance held."
-  }
+  },
+  "pr": 1886
 }
