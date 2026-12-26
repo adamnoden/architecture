@@ -9,8 +9,8 @@
     "label": "had-opposed-receiver-20261226"
   },
   "claimedAt": "2026-12-26T10:29:30.354Z",
-  "heartbeatAt": "2026-12-26T10:29:30.354Z",
-  "expiresAt": "2026-12-26T11:59:30.354Z",
+  "heartbeatAt": "2026-12-26T10:49:32.155Z",
+  "expiresAt": "2026-12-26T12:19:32.155Z",
   "branch": "work/had-opposed-receiver-20261226",
   "note": "Owner-directed recovery G107 from 53d7ddd6; independent wet spool capture and dry receiver; no competing merge.",
   "predecessor": {
@@ -34,5 +34,10 @@
       "next": "Fresh lease from actual main. Prove installed cutover, dry north access, supported renewal, independent receiving and pressure before any physical closure. Do not replay historical branches.",
       "blocker": "Cold clash 94.040 mm, north stance deficit at least 45.822 mm, gallery setting contact, real fittings/supports/seals/capture/site and supply unproved."
     }
+  },
+  "checkpoint": {
+    "evidence": "Exact branch 44243e30217b10e618b4e2a164f9ff55d3f38742/tree 67e98b121cf356940965a54ee57404e2fb3a5950 fetched/read back clean; 10 new HAD-only files. 14/14 new +23/23 wet-terminal +15/15 pavilion tests; typecheck; native predecessor --check, new receipt --write/--check, rendered drawing. 136 exact source constituents and 74 reentry phases. Main advanced to f3119c0, four PCO/status files only; #1477 issue 8091133707. No protected CI or competing PR.",
+    "next": "Canonically reacquire against live main, coordinate Wick and RWT/STR on a relocated independent terminal service bay or explicitly requalified platform/access boundary; demonstrate actual stationary restraint and moving capture/loads, dry approach and real fitted joints, independent receiving before any protected integration.",
+    "blocker": "Mast overlaps actual RWT cartridge by 6350 mm2 and fails source track/platform/wet-lane reentry; west max Y5965 < minimum start5983, east length580 vs650; HP+213 still no dry clearance or actual support. Actual fitting/tool/rating, ground, pressure/receiving unknown. No physical or adoption credit."
   }
 }
