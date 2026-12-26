@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 115,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "2a13ecf6-c637-44c0-9e17-1327d4465097",
   "holder": {
     "kind": "codex",
     "label": "had-detached-maintenance-20261226"
   },
   "claimedAt": "2026-12-26T21:55:20.233Z",
-  "heartbeatAt": "2026-12-26T22:23:57.771Z",
-  "expiresAt": "2026-12-27T00:23:57.771Z",
+  "heartbeatAt": "2026-12-26T22:24:20.954Z",
+  "expiresAt": "2026-12-26T22:24:20.954Z",
   "branch": "work/had-detached-maintenance-20261226",
   "note": "Owner-directed G114 successor: complete detached wet/dry maintenance, preserve exact G114/cold/house and Study windows, no shared edits/protected integration or adoption.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "Exact remote 5e9fb37c5fe508794fadf6472920b240d8917d76 tree 46131525d3af1d3da751f77f5d22ec0635196150; 26 G115 +26 G114 +16 native, typecheck, replay, eight blind images; issue checkpoints 8104774647 and 8104775031",
     "next": "Owner decision: separate wet receiving and working territory or relocate cell; preserve folded approach and relocate dry host or explicitly reauthor full approach; coordinate with Wick",
     "blocker": "Both expanded territories rejected: wet separated depth short 1222mm, receiver overlap; dry folded approach overlap and adverse crossing head short 875mm; site, pressure, fittings and professional evidence held"
-  }
+  },
+  "releasedAt": "2026-12-26T22:24:20.954Z",
+  "releaseReason": "handoff"
 }
