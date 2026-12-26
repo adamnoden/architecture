@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T09:00:55.898Z",
-  "heartbeatAt": "2026-12-26T09:14:32.000Z",
-  "expiresAt": "2026-12-26T13:14:32.000Z",
+  "heartbeatAt": "2026-12-26T10:15:45.000Z",
+  "expiresAt": "2026-12-26T14:15:45.000Z",
   "checkpoint": {
     "evidence": "Issue #1887 prior approval, PR #1888 exact head 47c851e21c165b4d9cedc689cb524b0886ec9e27 tree a6030a16712f40ae3922b492bccb41a38fd72bd3, independent PASS 8089455965, 190 controls, typecheck, validation and two identical status runs.",
     "next": "Await protected validation, fresh canonical merge-check, expected-head merge and main readback then release handoff. No implementation."
