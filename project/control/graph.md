@@ -21,6 +21,7 @@ flowchart LR
     n_RWT_FAILURE_REPLAY["RWT-FAILURE-REPLAY<br/>Compare failed outlets and replay pre-site receiving boundaries<br/><b>READY</b>"]
     n_ROF_RWT_GATE["ROF-RWT-GATE<br/>Reference House roof and rainwater reconciliation gate<br/><b>BLOCKED</b>"]
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
+    n_PUB_PRINT_DRAFT_PAGES["PUB-PRINT-DRAFT-PAGES<br/>Release the verified Print Edition draft through ordinary Pages<br/><b>READY</b>"]
   end
   subgraph g_PCO["PCO"]
     direction TB
@@ -226,6 +227,7 @@ flowchart LR
   class n_MRA_04 blocked;
   class n_MRA_05 blocked;
   class n_IAS_RELEASE_EXEMPLAR ready;
+  class n_PUB_PRINT_DRAFT_PAGES ready;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;
   class n_PUB_02_FINAL blocked;
@@ -303,6 +305,7 @@ flowchart LR
     n_IAS_RELEASE_EXEMPLAR["IAS-RELEASE-EXEMPLAR<br/>Derive and review local cassette release geometry without invented hardware<br/><b>READY</b>"]
     n_PUB_PRESITE_PROOF["PUB-PRESITE-PROOF<br/>Write and render the bounded pre-site book and drawing proof<br/><b>DONE</b>"]
     n_PUB_PRESITE_EDITION["PUB-PRESITE-EDITION<br/>Assemble and internally review the pre-site edition for the owner<br/><b>DONE</b>"]
+    n_PUB_PRINT_DRAFT_PAGES["PUB-PRINT-DRAFT-PAGES<br/>Release the verified Print Edition draft through ordinary Pages<br/><b>READY</b>"]
     n_ADE_ROOM_USE_CONTRACT["ADE-ROOM-USE-CONTRACT<br/>Bind the Study room-use operation to its native design sources<br/><b>DONE</b>"]
     n_CCR_ROOM_USE["CCR-ROOM-USE<br/>Recompute or withdraw native room-use dependent evidence<br/><b>DONE</b>"]
     n_ADE_PUBLIC_DOOR["ADE-PUBLIC-DOOR<br/>Release the bounded Chrome Family Bath workflow on ordinary Pages<br/><b>DONE</b>"]
@@ -890,6 +893,9 @@ flowchart LR
   n_CCR_PRESITE_HANDOFF --> n_PUB_PRESITE_EDITION
   n_ADE_PRESITE_EDITOR --> n_PUB_PRESITE_EDITION
   n_PUB_PRESITE_PROOF --> n_PUB_PRESITE_EDITION
+  n_EDA_NARRATIVE --> n_PUB_PRINT_DRAFT_PAGES
+  n_PUB_PRESITE_EDITION --> n_PUB_PRINT_DRAFT_PAGES
+  n_SWE_PUBLICATION --> n_PUB_PRINT_DRAFT_PAGES
   n_BSR_ROOT --> n_PLT_CURRENT_REVIEW
   n_PLT_FINAL_PREP --> n_PLT_FINAL_FREEZE
   n_PLT_PRINT_REVIEW --> n_PLT_FINAL_FREEZE
@@ -1182,6 +1188,7 @@ flowchart LR
   class n_IAS_RELEASE_EXEMPLAR ready;
   class n_PUB_PRESITE_PROOF done;
   class n_PUB_PRESITE_EDITION done;
+  class n_PUB_PRINT_DRAFT_PAGES ready;
   class n_PLT_CURRENT_REVIEW done;
   class n_PLT_FINAL_FREEZE blocked;
   class n_EDA_RENEWED blocked;
