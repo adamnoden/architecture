@@ -1,14 +1,14 @@
 ## life | 1 | The life of a house
 
-For the first few years after a house is built, the distinction between a part and its surroundings can be difficult to appreciate. The plumber has gone, the wall is closed and the room has the continuous surface intended for it. When the plumber comes back, the division of labour that produced the wall becomes visible. A small repair may require a plasterer, a decorator and a second visit from each as the work dries.
+The plumber has gone, the wall is closed and the room has the continuous surface intended for it. When the plumber comes back, the division of labour that produced the wall becomes visible. A small repair may require a plasterer, a decorator and a second visit from each as the work dries.
 
 A bill for the plumbing alone would give a peculiar account of the cost of that repair. The household has also lost the use of a room, perhaps for longer than it took to put the pipe right. Most of the work has gone into putting back something that was perfectly satisfactory before the fault occurred.
 
-The wall and the pipe have acquired a common service life at this point. Whichever needs attention first will determine when the other is disturbed. This is a consequence of the way they meet. A change of pipe material might postpone the occasion without altering the relationship at all.
+The pipe can no longer be repaired without disturbing the wall. A change of pipe material might postpone the occasion without altering that relationship.
 
 ## layers
 
-A building does not possess one useful life. Even within a window the life of a seal bears little relation to that of the opening in the wall. A frame which is long-lived in the company of its seals is itself a renewable part of the elevation.
+A building does not possess one useful life. A window frame may outlast several sets of seals and still need replacing within the life of the masonry opening.
 
 @selective-permanence-platform | Four layers of construction with an interface between the durable fabric and ordinary renewal | Relative lives. | The line marks where routine renewal is intended to stop. The distances between layers imply no particular number of years.
 
@@ -16,9 +16,9 @@ In the arrangement shown here, work on the faster layers can usually stop short 
 
 ## separation
 
-The distinction has a substantial architectural history. N. John Habraken’s work on support and infill asked, among other things, who had the power to change a dwelling. A durable collective provision could give an inhabitant considerable freedom within it.
+The architect N. John Habraken’s work on support and infill asked who had the power to change a dwelling. A lasting structure and shared services could give inhabitants freedom to alter the rooms and fittings within them.
 
-In a different line of enquiry Frank Duffy described the office building in terms of elements changing at different rates. Stewart Brand developed this account into six “shearing layers”. He drew particular attention to the need for slippage between them. A fast layer embedded in a slow one can do considerable harm as it changes.[5]
+The architect Frank Duffy described the office building in terms of elements changing at different rates. The writer Stewart Brand developed this account into six “shearing layers”, drawing attention to their need to change independently. A fast layer embedded in a slow one can do considerable harm as it changes.[5]
 
 To apply that insight to a detail it helps to draw three quite different occasions in its life. On an ordinary visit, a person needs to be able to inspect and adjust what is there. At renewal the whole component may have to leave the building while the rest continues in use. At the end of the building’s life there may be an opportunity to recover material or to use the component elsewhere.
 
@@ -28,7 +28,7 @@ An opening large enough for the first visit may be useless on the second. Equall
 
 A room may accommodate a succession of quite different lives without a single alteration to its construction. The depth of the room, the position of the door and the reach of daylight may allow a bed to take the place of a desk. A wall strong enough to receive a bookcase and quiet enough to sleep beside is useful in either case.
 
-There is a positive architectural decision here. In asking what should remain we are deciding what it would be a loss to change. The form of a stair can give a house its bearings. The depth of an opening can make a place to sit. An arrangement of rooms that allows people to be together and also to withdraw from one another may outlast many changes of household.
+In asking what should remain we are deciding what it would be a loss to change. An arrangement of rooms that allows people to be together and also to withdraw from one another may outlast many changes of household.
 
 It is worth drawing the same plan for a person recovering from an injury or helping another person to wash. The few inches won by hanging a door differently may be more valuable than an elaborate provision for moving the entire partition. Space that would be difficult to recover later deserves particular attention. Specialist equipment can often wait until the need is known.
 
@@ -48,7 +48,7 @@ Permanence carries this burden too. More material in a structure that is hard to
 
 ## junction | 3 | Where things meet
 
-Consider the bottom corner of a window. The weight of the frame has to pass into the wall. Wind can press the window in or pull it out. Rain reaching the sill must be led clear, including water that has found its way past the first line of defence.
+At the bottom corner of a window, the weight of the frame has to pass into the wall. Wind can press the window in or pull it out. Rain reaching the sill must be led clear, including water that has found its way past the first line of defence.
 
 It is possible to draw a single neat line round the frame and leave almost every one of these matters to the person fitting it. The most awkward decisions will then be made at the least convenient moment, when the opening is already built and the window has arrived.
 
@@ -64,7 +64,7 @@ In the proposal overleaf the masonry opening outlasts the window. The trim can b
 
 A standard fixing in an accessible position may be a better inheritance than a special clip whose release depends on a tool nobody else possesses. Where a special part earns its place, a dimensioned drawing and a practicable way of making another become part of the provision.
 
-A small number of durable engineered anchors can carry a rail for future linings or joinery, allowing them to change without each generation drilling the masonry again. Ordinary parts and tools remain the presumption; controlled manufacture can make replaceable work easier to reproduce. Skilled site craft should be spent where it creates architectural value, rather than in rescuing an unresolved repeated fixing.
+A small number of durable engineered anchors can carry a rail for future linings or joinery, allowing them to change without each generation drilling the masonry again. Controlled manufacture can make replaceable work easier to reproduce. Skilled site craft should be spent where it creates architectural value, rather than in rescuing an unresolved repeated fixing.
 
 ## installed
 
@@ -100,13 +100,13 @@ Before deciding how much equipment to provide, establish how much heat can be ke
 
 The test needs an actual site and credible future weather, including hotter summers during the life of the house. It needs a plausible account of how people will use the room. The same forward judgement applies to other site-specific hazards, such as flooding, where changes to levels and drainage would be difficult later. Where the building alone cannot maintain healthy conditions, provide the necessary active systems and give them a practicable route for maintenance.
 
-There is a further question about time. If those systems stop, how quickly does the room become difficult or dangerous to occupy? A place that remains tolerable for longer gives somebody time to respond. The answer requires calculation, including the circumstances of occupants least able to move to another room.
+If those systems stop, how quickly does the room become difficult or dangerous to occupy? A place that remains tolerable for longer gives somebody time to respond. The answer requires calculation, including the circumstances of occupants least able to move to another room.
 
 ## geography | 5 | The geography of maintenance
 
 The first part of a drawing of a plant room may lie outside the building. A replacement has to arrive somewhere, be unloaded and brought to the door. One tight turn between the gate and the house can settle the largest size of equipment that will ever pass that way in one piece.
 
-@maintenance-geography-route | Four views of the space needed to approach, work, disconnect and withdraw an item | Space for the work. | The same component occupies the same place in each view. The surrounding space is used differently at successive stages. No particular appliance or clearance is assumed.
+@maintenance-geography-route | Four views of the space needed to approach, work, disconnect and withdraw an item | Space for the work. | The same component is followed through approach, work, disconnection and withdrawal. No particular appliance or clearance is assumed.
 
 ## route
 
@@ -120,7 +120,7 @@ The route for a frequent inspection should be easy to use. An exceptional replac
 
 ## occupation | 6 | The occupied room
 
-The most extensive work carried out in a room during its first twenty years may occupy a few days. A badly placed opening, a rattling panel or a draught at the writing table can be a nuisance every day of those years.
+A rattling panel or a draught at the writing table can be a nuisance every day. Ease of maintenance has to be judged against that ordinary occupation.
 
 In a drawing of a study it is easy to move a chair a little to one side. In the room the chair may already have been moved to escape the reflection of the window in a screen. Moving it again can put the sitter in the path of the door. It is worth finding out how much of the apparent freedom in the plan has already been spent in making the room bearable.
 
@@ -132,9 +132,9 @@ The chair also has a relationship to other people. From one position a person ca
 
 A blind within reach can restore that choice as the light changes. Its usefulness depends on what happens when it is lowered. If privacy costs the whole view and most of the daylight, a division within the blind might do more for the room than a more elaborate mechanism for raising it.
 
-There is evidence bearing on perceived control, privacy and the way people respond to interiors.[7] Repose is an architectural judgement drawing on that work. It has no single clinical measure. A room full of books and objects can be an easy place in which to settle when its entrances and places of retreat are clear, and its occupants can make small adjustments without having to understand the workings of the entire house.
+Research on perceived control, privacy and responses to interiors informs this judgement.[7] It supplies no single clinical measure of repose. A room full of books and objects can be an easy place in which to settle when its entrances and places of retreat are clear, and its occupants can make small adjustments without having to understand the workings of the entire house.
 
-An apparently adequate passage or fitting may still demand repeated contortion or a careful workaround. In those cases it helps to draw and test the action rather than the dimension alone. The benefit of any change should justify the space or complexity it introduces.
+Where ordinary use demands repeated contortion or a careful workaround, test the complete action rather than the dimension alone.
 
 ## weight
 
@@ -148,20 +148,20 @@ The pair of views that follows holds the position of the observer and the furnit
 
 ## fixed
 
-@study-fixed | Eye-level study with fixed treatment below the window and the desk in place | The study: fixed treatment. | One proposed interior to the same room and occupied geometry.
+@study-fixed | Eye-level study with fixed treatment below the window and the desk in place | The study: fixed treatment. | A fixed lining below the window. The furniture and viewpoint are the same in the timber comparison opposite.
 
 ## timber
 
-@study-timber | The same eye-level view with a removable timber lining | The study: timber treatment. | Neither treatment is selected. A grip check for the inherited hung window-bay proposal failed. The separate revised trial remains unproved under load. These images cannot establish the tactile, lighting or acoustic qualities of a built interior.
+@study-timber | The same eye-level view with a removable timber lining | The study: timber treatment. | Neither treatment is selected. This finish comparison does not depict the separate no-lift fixing proposal described overleaf. Handling under load and the tactile, lighting and acoustic qualities of a built interior remain unproved.
 
 ## lining
 
-The window bay exposes a difficulty that is invisible in the view. To lift a hung face off its rail one must first take hold of it. In the inherited arrangement the space above the face was twenty millimetres; the assumed fingers needed twenty-five. Neither the side joint nor the space behind the face admitted that grip. More lift would have left the first operation just as difficult.
+Before lifting a hanging panel one has to take hold of it. There were twenty millimetres above the panel in the window-bay study; the assumed grip required twenty-five, and neither the side joint nor the space behind would admit it. A longer lift would not have supplied that initial grip.
 
-The inherited hung arrangement was rejected for the prototype. The preferred revision for a guarded full-scale dry trial sits on independent lower supports, uses five accessible screws and two ordinary pulls, and requires no lift. Handling under load and the appearance of the revised detail remain unproved. The fixed treatment, with its separate screwed service cover, provides equivalent access to the services actually mapped here. It is the potentially renewable decorative finish that the alternative must justify.
+That hung arrangement was rejected for the prototype. A separate proposal for a guarded full-scale dry trial rests on independent lower supports and is released by five accessible screws and two ordinary pulls, with no lift. Neither handling under load nor the appearance of this detail has been established. The fixed treatment already gives equivalent access to the services identified in the bay, through its own screwed cover. What the alternative must justify is the renewal of the decorative surface itself.
 
 A lining intended for repeated removal has to work just as well between visits. Removable pieces must seat properly and remain quiet; a heavy lining needs a safe way to be handled. Continuous acoustic, fire and moisture performance cannot be surrendered simply in order to reach a fixing.
 
-This bears on the choice of how much is removable. Where mortar, plaster or bonded finishes unite construction intended to last together, they may be excellent. In a room subject to repeated installation, a dry assembly supported independently of the primary fabric may be more useful. Both require architectural composition and appropriate finishes. The use of a releasable panel does not, in itself, require a room full of conspicuous seams; architectural depth at a dado or an architrave can belong to the construction as well as to the composition.
+Mortar, plaster and bonded finishes may be excellent where they unite parts intended to last together. Where repeated access is needed, a dry assembly supported independently of the primary fabric may be more useful. Either must belong to the room’s composition. A releasable panel need not produce conspicuous seams; a dado or architrave can provide depth in the construction as well as in the room.
 
 A full-scale specimen can establish the feel of a joint in a way that an image cannot. If an ordinary fixed treatment works better in occupation and service, it should be chosen.

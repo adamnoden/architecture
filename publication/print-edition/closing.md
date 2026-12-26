@@ -22,32 +22,28 @@ The house is twelve metres square, with a genuine open court three and a half me
 
 ## ground
 
-@ground-plan | Ground floor plan with the entrance opposite the garden across the court | Ground floor. | The entrance axis meets the open court. Maintenance-intensive rooms gather along one flank; the principal living spaces face the garden.
+@ground-plan | Ground floor plan with the entrance opposite the garden across the court | Ground floor. | The entrance axis meets the open court. Utility and plant rooms occupy the service side; the principal living spaces face the garden.
 
 ## first
 
-@first-plan | First floor plan at the same scale, with the hall void beside the court | First floor. | Four bedrooms occupy the perimeter. Upper wet-room reservations relate to the service geography below. The entrance void interrupts the floor beside the court.
+@first-plan | First floor plan at the same scale, with the hall void beside the court | First floor. | Four bedrooms occupy the perimeter, with bathrooms above the service side. Beside the court, an opening looks down into the entrance hall.
 
 ## court
 
 The hall and the court organise the house as places rather than simply circulation. The court offers outlook within the plan and the possibility of daylight from more than one direction. Its dimensions also impose a considerable liability. Two storeys around a relatively narrow court do not make it a reliable sunny garden, and its enclosing walls and roof edges increase the work demanded of the envelope. The rear garden is intended to carry the principal sunny amenity, subject to actual orientation and surroundings.
 
-In the present layout both occupied storeys have a nominal clear height of 3.10 metres. The intermediate floor construction and its final height remain unresolved. The section gives the entrance its different scale without making every space monumental; above the upper floor the pitched roof encloses an unoccupied void. The plan and section allow the consequences of these enduring relationships to be tested together. A useful room reached by stairs, a service connection beside it and the structure over the opening must be reconciled at the same time.
-
-On the service flank, the plan reserves space for plant beside the utility room and groups high-service spaces near the upper bathroom. The reservations describe places in which maintenance and distribution could occur. They do not prove that equipment and its working clearances fit, that a replacement can be carried out, or that all the required separation and drainage can be provided. Those are reasons to alter the reservations if needed.
+In the illustrated layout both occupied storeys have a nominal clear height of 3.10 metres. The intermediate floor construction and its final height remain unresolved. The section gives the entrance its different scale without making every space monumental; above the upper floor the pitched roof encloses an unoccupied void.
 
 ## section
 
-@principal-section | Section through the entrance void, upper circulation and open courtyard | Section through the entrance and court. | The vertical relationship of the hall, the upper circulation and the open court. The roof form is shown without occupied loft accommodation; structural and environmental assemblies remain to be resolved.
+@principal-section | Section through the entrance void, upper circulation and open courtyard | Section through the entrance and court. | The entrance hall rises beside the open court, with upper circulation looking into the hall. The roof encloses an unoccupied void. Structural and environmental assemblies remain to be resolved.
 
 ## flank
 
-@service-section | Section through the wet rooms and the vertical space reserved for services | The service flank in section. | The vertical reservation beside the wet rooms and connection to the service zone below are drawn in their architectural context. They are reservations for subsequent coordination, not demonstrated clearances or service installation.
+@service-section | Section through the wet rooms and the vertical space reserved for services | The service flank in section. | A vertical space beside the bathrooms connects to the service zone below. These reserved spaces do not yet demonstrate equipment fit, working or replacement clearances, separation or drainage.
 
 ## choices
 
-The floor illustrates how the proposed doctrine can lead back to a familiar construction. The current design retains conventional dry floors. A more elaborate removable floor platform, designed to accept different finishes, has not earned its additional depth, handling and reinstatement burden against the conventional alternative. The life-separated window arrangement illustrated earlier remains worth pursuing as a local intervention, with its support, handling, seals and performance still to be resolved. The architectural order does not require both choices to have the same degree of reversibility.
+The pitched roof falls both inwards and outwards, placing an unusual obligation on the court. A north route for ordinary runoff and an east fallback beneath the dry gallery for a blocked north mouth are under study, but have not yet been reconciled with the plans shown here. The fallback must make a blockage visible, protect the dry approaches and lead water safely beyond the house. Until its final discharge, independence under failure and hydraulic performance are established, the court and site arrangement must not depend upon it.
 
-The pitched roof falls both inwards and outwards. A separate architectural development locates a north route for ordinary courtyard runoff and an east fallback beneath the dry gallery if the north mouth is blocked. This arrangement is not reconciled with the room plans shown here. The fallback exposes questions about visible warning, the protection of dry approaches and the receiving conditions outside the house. Its final discharge, independence under failure and hydraulic performance are not established. The court and site arrangement must accommodate the result, rather than depend on an unverified route.
-
-The design is an attempt to give recurring work somewhere to happen so that the principal rooms can remain recognisably themselves. Its drawings establish that intention and make visible the places where it still has to be worked out. They describe a house in design, not a house proved in use.
+The floor illustrates how selective permanence can lead back to a familiar construction. The illustrated design retains conventional dry floors. A more elaborate removable platform, designed to accept different finishes, has not earned its additional depth, handling and reinstatement burden against the conventional alternative. The window arrangement illustrated earlier remains worth pursuing as a local intervention, with its support, handling, seals and performance still to be resolved. The architectural order does not require both choices to have the same degree of reversibility.

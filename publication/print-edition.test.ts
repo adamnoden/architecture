@@ -34,26 +34,42 @@ test('Print carries the argument through eight chapters before the worked exampl
   const provisions = Object.values(rules).flatMap(a => Object.keys(a))
   for (let i = 1; i <= 11; i++) assert.ok(provisions.includes('## ' + i + '.'))
   assert.match(html, /A house may stand for generations/)
-  assert.match(html, /Somewhere between 1595 and 1603, John Thorpe drew a line through a house\./)
+  assert.match(html, /John Thorpe’s plan for Beaufort House in Chelsea, dated 1595–1603/)
+  const preface = read('../docs/manuscript/preface.md')
+  const opening = pages.filter(p => p.chapter === 'Preface').map(p => p.text).join('\n')
+  for (const prefix of ['A house may stand for generations', 'Architecture contains knowledge',
+    'An outsider can therefore', 'Standardisation is often']) {
+    assert.ok(opening.includes(select(preface, prefix)), 'Preserve approved passage: ' + prefix)
+  }
   assert.match(html, /Some durable inventions are agreements about where things meet\./)
   assert.match(html, /Familiarity creates the opposite risk: a choice can stop looking like a choice\./)
   assert.match(html, /selective permanence/)
   assert.match(html, /Support, safe handling, temporary weather protection and reinstatement of the seals remain to be resolved/)
-  assert.ok(pages[index('timber')].text.includes(
-    'Neither treatment is selected. A grip check for the inherited hung window-bay proposal failed. ' +
-    'The separate revised trial remains unproved under load.'
+  assert.match(pages[index('timber')].text, /Neither treatment is selected/)
+  assert.match(pages[index('timber')].text, /does not depict the separate no-lift fixing proposal/)
+  assert.match(pages[index('timber')].text, /Handling under load.*remain unproved/)
+  assert.ok(pages[index('lining')].text.includes(
+    'There were twenty millimetres above the panel in the window-bay study; the assumed grip required twenty-five, ' +
+    'and neither the side joint nor the space behind would admit it. A longer lift would not have supplied that initial grip.'
   ))
   assert.ok(pages[index('lining')].text.includes(
-    'The inherited hung arrangement was rejected for the prototype. ' +
-    'The preferred revision for a guarded full-scale dry trial sits on independent lower supports, ' +
-    'uses five accessible screws and two ordinary pulls, and requires no lift. ' +
-    'Handling under load and the appearance of the revised detail remain unproved.'
+    'That hung arrangement was rejected for the prototype. ' +
+    'A separate proposal for a guarded full-scale dry trial rests on independent lower supports and is released by ' +
+    'five accessible screws and two ordinary pulls, with no lift. ' +
+    'Neither handling under load nor the appearance of this detail has been established. ' +
+    'The fixed treatment already gives equivalent access to the services identified in the bay, through its own screwed cover.'
   ))
   assert.match(html, /one unbuilt house/)
   assert.match(html, /unoccupied void/)
   assert.match(html, /final height remain unresolved/)
   assert.match(html, /conventional dry floors/)
-  assert.match(html, /hydraulic performance are not established/)
+  assert.ok(pages[index('choices')].text.includes(
+    'A north route for ordinary runoff and an east fallback beneath the dry gallery for a blocked north mouth ' +
+    'are under study, but have not yet been reconciled with the plans shown here. ' +
+    'The fallback must make a blockage visible, protect the dry approaches and lead water safely beyond the house. ' +
+    'Until its final discharge, independence under failure and hydraulic performance are established, ' +
+    'the court and site arrangement must not depend upon it.'
+  ))
   assert.doesNotMatch(html, /github\.com|Appendix|Revision|Reader.s Guide|https?:/)
   const plates = JSON.parse(read('print-edition/plates.json'))
   assert.deepEqual(pages.map(p => p.plate).filter(Boolean), plates.map((a: {name: string}) => a.name))
