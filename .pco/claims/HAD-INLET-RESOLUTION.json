@@ -1,45 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 108,
-  "state": "released",
-  "leaseId": "bffe29cc-1382-48fa-9f6f-b87fc0167918",
+  "generation": 109,
+  "state": "claimed",
+  "leaseId": "927450be-403e-4671-a83f-9ca405901e82",
   "holder": {
     "kind": "codex",
-    "label": "had-opposed-receiver-20261226"
+    "label": "had-dedicated-terminal-bay-20261226"
   },
-  "claimedAt": "2026-12-26T10:29:30.354Z",
-  "heartbeatAt": "2026-12-26T10:50:02.887Z",
-  "expiresAt": "2026-12-26T10:50:02.887Z",
-  "branch": "work/had-opposed-receiver-20261226",
-  "note": "Owner-directed recovery G107 from 53d7ddd6; independent wet spool capture and dry receiver; no competing merge.",
+  "claimedAt": "2026-12-26T11:20:13.993Z",
+  "heartbeatAt": "2026-12-26T11:20:13.993Z",
+  "expiresAt": "2026-12-26T12:50:13.993Z",
+  "branch": "work/had-dedicated-terminal-bay-20261226",
+  "note": "Owner-directed G108 follow-up from fresh f3119c0; dedicated terminal bay without altering RWT/STR/Print registry; no competing merge.",
   "predecessor": {
-    "leaseId": "650bf972-f685-45ba-a12b-24bdbe31e7b3",
-    "generation": 107,
-    "branch": "work/had-inlet-wet-terminal-g107-20261226",
-    "pr": 1884,
+    "leaseId": "bffe29cc-1382-48fa-9f6f-b87fc0167918",
+    "generation": 108,
+    "branch": "work/had-opposed-receiver-20261226",
     "checkpoint": {
-      "evidence": "PR #1884 merged 9193e906da54bd17dd736d48f4c93f933dd194fd with all ten checks green. 31 diagnostic files, 100 pins, 192 HAD tests and 38 focused. See project/had/wet-terminal-result.md.",
-      "next": "Fresh lease from actual main. Prove installed cutover, dry north access, supported renewal, independent receiving and pressure before any physical closure. Do not replay historical branches.",
-      "blocker": "Cold clash 94.040 mm, north stance deficit at least 45.822 mm, gallery setting contact, real fittings/supports/seals/capture/site and supply unproved."
+      "evidence": "Exact branch 44243e30217b10e618b4e2a164f9ff55d3f38742/tree 67e98b121cf356940965a54ee57404e2fb3a5950 fetched/read back clean; 10 new HAD-only files. 14/14 new +23/23 wet-terminal +15/15 pavilion tests; typecheck; native predecessor --check, new receipt --write/--check, rendered drawing. 136 exact source constituents and 74 reentry phases. Main advanced to f3119c0, four PCO/status files only; #1477 issue 8091133707. No protected CI or competing PR.",
+      "next": "Canonically reacquire against live main, coordinate Wick and RWT/STR on a relocated independent terminal service bay or explicitly requalified platform/access boundary; demonstrate actual stationary restraint and moving capture/loads, dry approach and real fitted joints, independent receiving before any protected integration.",
+      "blocker": "Mast overlaps actual RWT cartridge by 6350 mm2 and fails source track/platform/wet-lane reentry; west max Y5965 < minimum start5983, east length580 vs650; HP+213 still no dry clearance or actual support. Actual fitting/tool/rating, ground, pressure/receiving unknown. No physical or adoption credit."
     }
   },
   "recoverySource": {
-    "leaseId": "650bf972-f685-45ba-a12b-24bdbe31e7b3",
-    "generation": 107,
-    "branch": "work/had-inlet-wet-terminal-g107-20261226",
-    "pr": 1884,
+    "leaseId": "bffe29cc-1382-48fa-9f6f-b87fc0167918",
+    "generation": 108,
+    "branch": "work/had-opposed-receiver-20261226",
     "checkpoint": {
-      "evidence": "PR #1884 merged 9193e906da54bd17dd736d48f4c93f933dd194fd with all ten checks green. 31 diagnostic files, 100 pins, 192 HAD tests and 38 focused. See project/had/wet-terminal-result.md.",
-      "next": "Fresh lease from actual main. Prove installed cutover, dry north access, supported renewal, independent receiving and pressure before any physical closure. Do not replay historical branches.",
-      "blocker": "Cold clash 94.040 mm, north stance deficit at least 45.822 mm, gallery setting contact, real fittings/supports/seals/capture/site and supply unproved."
+      "evidence": "Exact branch 44243e30217b10e618b4e2a164f9ff55d3f38742/tree 67e98b121cf356940965a54ee57404e2fb3a5950 fetched/read back clean; 10 new HAD-only files. 14/14 new +23/23 wet-terminal +15/15 pavilion tests; typecheck; native predecessor --check, new receipt --write/--check, rendered drawing. 136 exact source constituents and 74 reentry phases. Main advanced to f3119c0, four PCO/status files only; #1477 issue 8091133707. No protected CI or competing PR.",
+      "next": "Canonically reacquire against live main, coordinate Wick and RWT/STR on a relocated independent terminal service bay or explicitly requalified platform/access boundary; demonstrate actual stationary restraint and moving capture/loads, dry approach and real fitted joints, independent receiving before any protected integration.",
+      "blocker": "Mast overlaps actual RWT cartridge by 6350 mm2 and fails source track/platform/wet-lane reentry; west max Y5965 < minimum start5983, east length580 vs650; HP+213 still no dry clearance or actual support. Actual fitting/tool/rating, ground, pressure/receiving unknown. No physical or adoption credit."
     }
-  },
-  "checkpoint": {
-    "evidence": "Exact branch 44243e30217b10e618b4e2a164f9ff55d3f38742/tree 67e98b121cf356940965a54ee57404e2fb3a5950 fetched/read back clean; 10 new HAD-only files. 14/14 new +23/23 wet-terminal +15/15 pavilion tests; typecheck; native predecessor --check, new receipt --write/--check, rendered drawing. 136 exact source constituents and 74 reentry phases. Main advanced to f3119c0, four PCO/status files only; #1477 issue 8091133707. No protected CI or competing PR.",
-    "next": "Canonically reacquire against live main, coordinate Wick and RWT/STR on a relocated independent terminal service bay or explicitly requalified platform/access boundary; demonstrate actual stationary restraint and moving capture/loads, dry approach and real fitted joints, independent receiving before any protected integration.",
-    "blocker": "Mast overlaps actual RWT cartridge by 6350 mm2 and fails source track/platform/wet-lane reentry; west max Y5965 < minimum start5983, east length580 vs650; HP+213 still no dry clearance or actual support. Actual fitting/tool/rating, ground, pressure/receiving unknown. No physical or adoption credit."
-  },
-  "releasedAt": "2026-12-26T10:50:02.887Z",
-  "releaseReason": "handoff"
+  }
 }
