@@ -1,0 +1,2454 @@
+name: Q1 combined compiler rehearsal (non-gating, ordinary projection held)
+
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Independently reviewed selected W commit SHA
+        required: true
+        type: string
+      execution_basis_base64:
+        description: Exact independently approved canonical basis JSON bytes (base64)
+        required: true
+        type: string
+      execution_basis_sha256:
+        description: Independent raw execution basis SHA256
+        required: true
+        type: string
+      helper_approval_base64:
+        description: Exact separately approved full resulting W addition manifest (base64)
+        required: true
+        type: string
+      helper_approval_sha256:
+        description: Independent raw helper approval SHA256
+        required: true
+        type: string
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  EXPECTED_SHA: ${{ inputs.expected_sha }}
+  STR_Q1_EXECUTION_BASIS_SHA256: ${{ inputs.execution_basis_sha256 }}
+  COMBINED_Q1_HELPER_APPROVAL_SHA256: ${{ inputs.helper_approval_sha256 }}
+concurrency:
+  group: combined-q1-shadow-${{ github.sha }}
+  cancel-in-progress: false
+jobs:
+  core-a:
+    name: Combined Q1 / core-a
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - &launcher_preflight
+        name: Refuse ambient launch overrides before checkout or setup
+        shell: bash
+        run: |
+          set -euo pipefail
+          q1_phase=before-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+      - &checkout
+        name: Checkout exact selected W commit
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - &source_admission
+        name: Require independently approved reviewed S and exact selected W before any project runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          q1_phase=before-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          umask 077
+          set -o noclobber
+          /usr/bin/cat > "$RUNNER_TEMP/q1-trusted-source.mjs" <<'Q1_TRUSTED_SOURCE'
+          // Trusted inline workflow bootstrap, exact historical S + independently approved W.
+          // No candidate helper import or project runtime before complete bounded Git delta check.
+          import assert from 'node:assert/strict'
+          import {createHash} from 'node:crypto'
+          import {execFileSync} from 'node:child_process'
+          import {readFileSync,writeFileSync,lstatSync,realpathSync,mkdirSync,chmodSync,readdirSync,fstatSync,openSync,closeSync,constants} from 'node:fs'
+          import {join,dirname,relative,sep} from 'node:path'
+          import {pathToFileURL} from 'node:url'
+          const env=process.env,root=realpathSync(process.cwd()),rt=env.RUNNER_TEMP,workflow='.github/workflows/shadow-core-str-rh-q1.yml'
+          const reviewed={commit:'77a457e52ed91498c00b811cfe4cc292676625b9',tree:'bb6bdf1b87c2e5c880b689a655bce30948d01581',packageBlob:'e26920dd2c4f54ee65ecbf5ccaae62c29bc31064',lockBlob:'26468c355e680d8b25d5e8047813014225976ab4'}
+          const pins=[["scripts/ci-shadow/q1-combined/core/partition-planner.mjs","f60b265614db04a585ffbbfc622cc8d3d19e6259","e74de059fd3182406bb1e8610050739818adf21fa5676dc2a4268c69226d7293"],["scripts/ci-shadow/q1-combined/core/shadow-aggregate.mjs","3c707983897ff2a01db1d0f4915c48a896e44753","c83939a685e78d05e416baeb1afeb9c6c1633c435ac2beee72e8650b51aa81d2"],["scripts/ci-shadow/q1-combined/core/shadow-receipt-core.mjs","b9a7a3f01c1629837e99281a2698b8a4b4be7444","681b0778c7b5e57c0ca63fb8d7ca30bd2926ee9fdd9fcff05cfd2326161b4d2a"],["scripts/ci-shadow/q1-combined/core/shadow-runner.mjs","d3158a4647038cd1bf10bf078877d399c2b63512","411a93056b99e0aa4176247c213b3df5fbe5d1e560d7cff92d4b5f2df0a40866"],["scripts/ci-shadow/q1-combined/core/shadow-test-reporter.mjs","6d646d99426da14b40899323ebee37cdcc873b22","c0ed7fac13da1d4f5c217a245e304fb13cf3beca4806826cbdf7b50a852f8545"],["scripts/ci-shadow/q1-combined/rh/combined-rh-adapter.mjs","5f5e2e183db070f569d3590b104e04ab65147430","d481a7c99ff845ab862b97142d415a33ed90a1369eac468bc2249b74da894506"],["scripts/ci-shadow/q1-combined/rh/partition-planner.mjs","9eecb7ace71aed857100d22700e8da88fddf5e36","898cd42efe32f6f9c1932c9a22519fe43c44bec76012d1bc11538a79e6844e1a"],["scripts/ci-shadow/q1-combined/rh/shadow-aggregate.mjs","d08ab059ce02a3c191e7a8da39b611714e6845d9","dce80051e370c25f3a1d5b9bedc755e8194cff50fc839afdde20e52e54e9fd36"],["scripts/ci-shadow/q1-combined/rh/shadow-receipt-core.mjs","9bab18756e0ece92f307c3192e31983455102956","4fcf7563b7a60e228ba901c578575339a1ee2ef85b789fdf00f80791f6c4a1b7"],["scripts/ci-shadow/q1-combined/rh/shadow-runner.mjs","fc07e0c9984a730ee6f821906e1f8fdf9303c3f7","c40c10c3671b83ca242f37b4ad8f3b776cfd3988881596d8a85012d38bec4b9a"],["scripts/ci-shadow/q1-combined/rh/shadow-test-reporter.mjs","6d646d99426da14b40899323ebee37cdcc873b22","c0ed7fac13da1d4f5c217a245e304fb13cf3beca4806826cbdf7b50a852f8545"],["scripts/ci-shadow/q1-combined/rh/weighted-rh-q1-reviewed.json","6d7a2db79b81d77704c6abe273a4044a54f6debc","65b5e675a64c4bbbf0b9bf19fb08f83a3165fb4b998c676650e57a078d7de1c8"],["scripts/ci-shadow/q1-combined/rh/weighted-rh-q1.mjs","f7f864ba7b0eccc1e43f43e4b96e8c8e2671be51","5ada92077503d61553be9e446310c448025320b0aab6105c1a130ebe05ba9ce0"],["scripts/ci-shadow/q1-combined/shared/archive-decoder.mjs","30efb2d3b74374a102540688115df05edb773e64","2c89d1843a5b1a7394d913aff304e213d4b1118299569bb2f03cf9a32bdc8862"],["scripts/ci-shadow/q1-combined/shared/combined-aggregate.mjs","b88d949142dd486c1cb1b794e05830581ed6a0d3","dfc0550b6038c9cc2cf512a21dadc32001698c955273a9310b5b4d3677d70473"],["scripts/ci-shadow/q1-combined/shared/combined-role-contract.mjs","23c2e97b4115eb4bd1ea89cda935d99054125796","05c769ae30f74df24070a7ead3781322c3c7abb99863b4ccfc7fd4c7675daec6"],["scripts/ci-shadow/q1-combined/shared/monolith-runner.mjs","3c89bcf5d21b6d05dc9b47f77aa17f4aedbe83db","da4b6f2ff80515798bc4a14fba7124b559a89cb0886e8649e5fe1c7cad0ff4d4"],["scripts/ci-shadow/q1-combined/shared/provider-auth.mjs","1dfef4779ba1d51445dcd52e30984b130e85d86f","dad7e6bc0778583e8aab4c1351cfc490a721ce7699bf8112c5de683105575fed"],["scripts/ci-shadow/q1-combined/shared/source-basis.mjs","c6ccc29b0e9989b484ffd46ec915729849c0e757","7491c172f3ae0cea3e0061a177b777ef7451f5974c26758354428687a8de69c9"],["scripts/ci-shadow/q1-combined/str/str-combined-aggregate.mjs","ed3737079d66cd15cd51fde0c16fc32d99440fac","3b2777848c81fad0e2d959d3b8caa8d7a4c597b1305c244f479c187a7ef7a648"],["scripts/ci-shadow/q1-combined/str/str-contract.mjs","4a669ed0763a1572b7d968bcec0ba4f25d52f2aa","7d2a08eeca39caccdc5491b430581db6eb61c3c59ccd964a15414ed97a5ae0bf"],["scripts/ci-shadow/q1-combined/str/str-manifest.json","8ca1fb8ebf598ca01c69a8faa054628ab944bbac","27c23a6ed0f5c20a4ba1749fc77a5c751424b461506abbe39e8572a6f945d3b3"],["scripts/ci-shadow/q1-combined/str/str-reporter.mjs","119328ccf99000c62b2c8bd4a96291c7b43930b5","6b6cc876c9efefed00b5ae5c9e4405dd2c3e899817314d52f3e41a93c003150a"],["scripts/ci-shadow/q1-combined/str/str-runner.mjs","939b676e329372455343be7c5044724891f25d97","35c376482fc89e26802eb8f458b0f849f916ff0424e21719d9ec8675333c2ea8"],["scripts/ci-shadow/q1-combined/str/str-runtime.mjs","886ab6a7f221f5ade73795bf2397b45450efb7d2","b64f799373194ac028c78681e572b00df07d75b13d9783327361e5824b042787"]]
+          const ids=['core-a','core-b','core-c','core-oracle','str-1','str-2','str-3','str-4','str-5','str-oracle','rh-1','rh-2','rh-3','rh-4','rh-oracle','monolith']
+          const job=env.GITHUB_JOB,phase=process.argv[2]
+          const need=(v,m)=>{if(!v)throw Error(m)},eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sha=b=>createHash('sha256').update(b).digest('hex')
+          const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')
+          const hex=x=>typeof x==='string'&&/^[0-9a-f]{64}$/.test(x),gitHex=x=>typeof x==='string'&&/^[0-9a-f]{40}$/.test(x)
+          const id=x=>typeof x==='string'&&/^[1-9][0-9]*$/.test(x)
+          const keys=(x,k)=>x&&typeof x==='object'&&!Array.isArray(x)&&Object.keys(x).length===k.length&&k.every(y=>Object.hasOwn(x,y))
+          const inside=(base,p)=>{const r=relative(base,p);return r!==''&&r!=='..'&&!r.startsWith('..'+sep)&&!r.startsWith('/')}
+          const text=b=>{const t=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(b);need(Buffer.from(t).equals(b),'Noncanonical UTF8');return t}
+          const json=b=>{const t=text(b),v=JSON.parse(t);need(t===JSON.stringify(v)+'\n','Noncanonical source authorization JSON');return v}
+          const strict64=x=>{need(typeof x==='string'&&x.length>0&&x.length<=32768,'Missing/oversized external authorization input');const raw=Buffer.from(x,'base64');need(raw.toString('base64')===x,'Noncanonical base64 authorization input');return raw}
+          const G=(...a)=>execFileSync('/usr/bin/git',['--no-optional-locks','-c','core.fsmonitor=false','-c','core.untrackedCache=false','-c','core.filemode=true',...a],{cwd:root,env:{...env,GIT_OPTIONAL_LOCKS:'0',GIT_NO_REPLACE_OBJECTS:'1'},maxBuffer:64*1024*1024})
+          const txt=(...a)=>text(G(...a)).trim()
+          const nul=b=>{const t=text(b);need(!t||t.endsWith('\0'),'Malformed NUL Git output');return t?t.slice(0,-1).split('\0'):[]}
+          function regular(p,mode){
+           const s=lstatSync(p,{bigint:true});need(s.isFile()&&!s.isSymbolicLink()&&s.nlink===1n&&realpathSync(p)===p,'Noncanonical source/authorization file')
+           if(mode!==undefined)need(Number(s.mode&0o7777n)===mode,'Unexpected source file mode')
+           const same=t=>['dev','ino','size','mode','nlink','mtimeNs','ctimeNs'].every(k=>t[k]===s[k])
+           const fd=openSync(p,constants.O_RDONLY|constants.O_NOFOLLOW)
+           try{need(same(fstatSync(fd,{bigint:true})),'Source changed before read');const b=readFileSync(fd);need(BigInt(b.length)===s.size&&same(fstatSync(fd,{bigint:true}))&&same(lstatSync(p,{bigint:true})),'Source changed during read');return b}finally{closeSync(fd)}
+          }
+          function freshDir(p){need(inside(rt,p),'Scratch outside runner temp');mkdirSync(p,{mode:0o700});need(realpathSync(p)===p,'Noncanonical scratch directory')}
+          function freshFile(p,b,mode){writeFileSync(p,b,{flag:'wx',mode});chmodSync(p,mode);need(regular(p,mode).equals(b),'Copied bytes changed')}
+          function checkContext(){
+           need(process.platform==='linux'&&root==='/home/runner/work/architecture/architecture'&&rt==='/home/runner/work/_temp'&&realpathSync(rt)===rt&&inside(rt,env.GITHUB_EVENT_PATH),'Canonical hosted workflow paths required')
+           need(env.GITHUB_ACTIONS==='true'&&env.GITHUB_EVENT_NAME==='workflow_dispatch'&&env.GITHUB_REPOSITORY==='adamnoden/architecture'&&env.GITHUB_REF_TYPE==='branch'&&env.GITHUB_REF==='refs/heads/'+env.GITHUB_REF_NAME&&env.GITHUB_WORKFLOW_REF===env.GITHUB_REPOSITORY+'/'+workflow+'@'+env.GITHUB_REF&&env.GITHUB_WORKFLOW_SHA===env.GITHUB_SHA&&id(env.GITHUB_RUN_ID)&&id(env.GITHUB_RUN_ATTEMPT)&&id(env.GITHUB_REPOSITORY_ID),'Exact actual manual workflow context required')
+           need(ids.includes(job)||job==='authenticated-comparison','Unsupported role')
+           need(!Object.keys(env).some(k=>k.startsWith('GIT_')&&!['GIT_TERMINAL_PROMPT','GIT_OPTIONAL_LOCKS'].includes(k)),'Ambient Git execution override')
+           need(env.OPENBLAS_NUM_THREADS==='1'&&env.OMP_NUM_THREADS==='1'&&env.PYTHONDONTWRITEBYTECODE==='1','Unexpected numerical/bytecode environment')
+          }
+          function observe(){
+           checkContext()
+           const event=JSON.parse(text(regular(env.GITHUB_EVENT_PATH)))
+           need(String(event.repository?.id)===env.GITHUB_REPOSITORY_ID&&event.repository?.full_name===env.GITHUB_REPOSITORY,'Dispatch repository differs')
+           const W=txt('rev-parse','HEAD'),tree=txt('rev-parse','HEAD^{tree}')
+           need(gitHex(W)&&W===env.EXPECTED_SHA&&W===env.GITHUB_SHA&&W===event.inputs?.expected_sha&&W!==reviewed.commit&&tree!==reviewed.tree,'Wrong reviewed/selected source')
+           need(txt('rev-parse',reviewed.commit+'^{tree}')===reviewed.tree&&txt('replace','-l')===''&&txt('rev-parse','--show-toplevel')===root,'Reviewed source/root identity differs')
+           G('merge-base','--is-ancestor',reviewed.commit,W)
+           need(!txt('status','--porcelain=v1','--untracked-files=all')&&nul(G('ls-files','-v','-z')).every(x=>x.startsWith('H ')),'Dirty/untracked/hidden source')
+           const index=nul(G('ls-files','--stage','-z')).map(x=>{const m=/^(100644|100755|120000) ([a-f0-9]{40}) 0\t(.+)$/.exec(x);need(m,'Invalid stage');return [m[3],m[1],m[2]]}).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0)
+           const head=nul(G('ls-tree','-r','-z','HEAD')).map(x=>{const m=/^(100644|100755|120000) blob ([a-f0-9]{40})\t(.+)$/.exec(x);need(m,'Invalid HEAD tree entry');return [m[3],m[1],m[2]]}).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0)
+           need(eq(index,head)&&new Set(head.map(x=>x[0])).size===head.length&&eq(nul(G('ls-files','-v','-z')).map(x=>x.slice(2)).sort(),head.map(x=>x[0])),'Index/HEAD/tag inventory differs')
+           const executed={commit:W,tree,packageBlob:txt('rev-parse','HEAD:package.json'),lockBlob:txt('rev-parse','HEAD:package-lock.json')}
+           need(executed.packageBlob===reviewed.packageBlob&&executed.lockBlob===reviewed.lockBlob,'Dependency source differs')
+           const basisBytes=strict64(event.inputs?.execution_basis_base64),approvalBytes=strict64(event.inputs?.helper_approval_base64)
+           const basisSHA=event.inputs?.execution_basis_sha256,approvalSHA=event.inputs?.helper_approval_sha256
+           need(hex(basisSHA)&&hex(approvalSHA)&&basisSHA===env.STR_Q1_EXECUTION_BASIS_SHA256&&approvalSHA===env.COMBINED_Q1_HELPER_APPROVAL_SHA256&&sha(basisBytes)===basisSHA&&sha(approvalBytes)===approvalSHA,'External source approval bytes/digests differ')
+           const basis=json(basisBytes),approval=json(approvalBytes)
+           need(keys(basis,['reviewed','executed','ancestry','changes'])&&eq(basis.reviewed,reviewed)&&eq(basis.executed,executed)&&basis.ancestry===true&&keys(approval,['schema','reviewed','executed','additions'])&&approval.schema==='combined-q1-execution-basis/2'&&eq(approval.reviewed,reviewed)&&eq(approval.executed,executed),'Wrong external source approval')
+           const paths=[workflow,...pins.map(x=>x[0])].sort(),rows=nul(G('diff','--raw','-z','--abbrev=40','--no-renames',reviewed.commit,W))
+           need(rows.length===paths.length*2,'Exact W delta inventory differs')
+           const observed=[]
+           for(let i=0;i<rows.length;i+=2){const m=/^:000000 100644 0{40} ([a-f0-9]{40}) A$/.exec(rows[i]);need(m&&paths.includes(rows[i+1]),'Unexpected W addition or changed existing file');observed.push({path:rows[i+1],status:'A',oldBlob:null,newBlob:m[1],mode:'100644'})}
+           observed.sort((a,b)=>a.path<b.path?-1:a.path>b.path?1:0)
+           need(eq(observed.map(x=>x.path),paths)&&eq(basis.changes,observed)&&Array.isArray(approval.additions)&&approval.additions.length===paths.length,'W basis differs')
+           const addedBytes=new Map()
+           for(const [i,x] of approval.additions.entries()){
+             need(keys(x,['path','status','oldBlob','newBlob','mode','rawSHA256'])&&eq({path:x.path,status:x.status,oldBlob:x.oldBlob,newBlob:x.newBlob,mode:x.mode},observed[i])&&hex(x.rawSHA256),'Wrong approved delta tuple')
+             const b=G('show','HEAD:'+x.path)
+             need(regular(join(root,x.path),0o644).equals(b)&&blob(b)===x.newBlob&&sha(b)===x.rawSHA256,'Actual approved W raw source differs')
+             if(x.path!==workflow){const p=pins.find(y=>y[0]===x.path);need(p&&p[1]===x.newBlob&&p[2]===x.rawSHA256,'Reviewed module pin differs')}
+             addedBytes.set(x.path,b)
+           }
+           const raw={package:regular(join(root,"package.json")),lock:regular(join(root,'package-lock.json')),rhReview:addedBytes.get('scripts/ci-shadow/q1-combined/rh/weighted-rh-q1-reviewed.json'),strManifest:addedBytes.get('scripts/ci-shadow/q1-combined/str/str-manifest.json')}
+           need(blob(raw.package)===reviewed.packageBlob&&blob(raw.lock)===reviewed.lockBlob,'Actual raw dependency source differs')
+           const run={repository:env.GITHUB_REPOSITORY,runId:env.GITHUB_RUN_ID,attempt:env.GITHUB_RUN_ATTEMPT,workflowSha:W}
+           return {args:[basis,basisBytes,basisSHA,approvalBytes,approvalSHA,addedBytes,run,raw],basisBytes,approvalBytes,addedBytes}
+          }
+          function copyScope(added,scope,dir,names){
+           freshDir(dir)
+           for(const n of names){const b=added.get('scripts/ci-shadow/q1-combined/'+scope+'/'+n);need(Buffer.isBuffer(b),'Missing exact approved helper');freshFile(join(dir,n),b,0o644)}
+          }
+          function scopeNames(scope){return pins.filter(x=>x[0].startsWith('scripts/ci-shadow/q1-combined/'+scope+'/')).map(x=>x[0].split('/').at(-1))}
+          function returnOutputGuard(){console.log('Exact visible raw member inventory verified; no private stage included in upload')}
+          const basisFile=join(rt,'str-q1-execution-basis.json'),approvalFile=join(rt,'combined-q1-approved-helpers.json')
+          need(process.argv.length===3&&['--source-only','--prepare-role','--verify-output'].includes(phase),'Wrong trusted workflow bootstrap mode')
+          const verified=observe()
+          if(phase==='--source-only'){
+           freshFile(basisFile,verified.basisBytes,0o600);freshFile(approvalFile,verified.approvalBytes,0o600)
+           console.log('Independent exact reviewed S / approved W A-only source check passed (no native or provider evidence)')
+          }else{
+           need(regular(basisFile,0o600).equals(verified.basisBytes)&&regular(approvalFile,0o600).equals(verified.approvalBytes),'External authorization changed during runtime setup')
+           if(phase==='--verify-output'){
+            need(ids.includes(job),'No aggregate archive output')
+            const str=job.startsWith('str-'),mono=job==='monolith',ranges={'str-1':[1,2],'str-2':[3,43],'str-3':[44,44],'str-4':[45,49],'str-5':[50,53],'str-oracle':[1,53]}
+            const dir=join(rt,mono?'combined-q1-monolith':str?'str-q1-'+job:'shadow-receipt')
+            need(realpathSync(dir)===dir&&lstatSync(dir).isDirectory(),'Noncanonical output directory')
+            let names=['receipt.json']
+            if(mono)names.push('stdout.raw','stderr.raw','before.snapshot.json','after.snapshot.json','before.site.json','after.site.json')
+            if(str){const [a,b]=ranges[job];for(let i=a;i<=b;i++){const p=String(i).padStart(3,'0');names.push(p+'.stdout',p+'.stderr')}if(a===1)names.push('events.ndjson');names.push('.receipt.tmp')}
+            need(eq(readdirSync(dir).sort(),names.sort()),'Missing or extra worker raw output member')
+            const receipts=[]
+            for(const n of names){const p=join(dir,n),st=lstatSync(p);need(st.isFile()&&!st.isSymbolicLink()&&realpathSync(p)===p,'Nonregular worker raw output');if(str&&['receipt.json','.receipt.tmp'].includes(n)){need(st.nlink===2&&st.size>0,'STR private receipt stage link differs');receipts.push([st.dev,st.ino,st.size])}else need(st.nlink===1&&(!n.endsWith('.json')||st.size>0),'Unexpected worker output alias/empty JSON')}
+            need(!str||eq(receipts[0],receipts[1]),'STR staged receipt identity differs')
+            returnOutputGuard()
+           }else{
+           const added=verified.addedBytes,helpers=join(rt,'shadow-helpers'),shared=join(rt,'shared')
+           if(job==='authenticated-comparison'){
+            for(const scope of ['core','rh','str','shared'])copyScope(added,scope,join(rt,scope),scopeNames(scope))
+           }else if(job.startsWith('core-')){
+            copyScope(added,'core',helpers,['partition-planner.mjs','shadow-receipt-core.mjs','shadow-test-reporter.mjs','shadow-runner.mjs'])
+           }else if(job.startsWith('rh-')){
+            copyScope(added,'rh',helpers,['weighted-rh-q1.mjs','combined-rh-adapter.mjs','shadow-receipt-core.mjs','partition-planner.mjs','shadow-runner.mjs','shadow-test-reporter.mjs','weighted-rh-q1-reviewed.json'])
+            copyScope(added,'shared',shared,['combined-role-contract.mjs'])
+           }else if(job.startsWith('str-')){
+            copyScope(added,'str',join(rt,'str-q1-helpers'),['str-runner.mjs','str-reporter.mjs','str-contract.mjs','str-runtime.mjs','str-manifest.json'])
+           }else if(job==='monolith'){
+            const d=join(rt,'combined-q1-helpers');freshDir(d)
+            for(const [scope,n] of [['shared','monolith-runner.mjs'],['shared','combined-role-contract.mjs'],['str','str-runtime.mjs'],['str','str-contract.mjs']])freshFile(join(d,n),added.get('scripts/ci-shadow/q1-combined/'+scope+'/'+n),0o644)
+           }
+           if(job.startsWith('rh-')){
+            const contract=await import(pathToFileURL(join(shared,'combined-role-contract.mjs')).href)
+            const plan=contract.buildCombinedPlan(...verified.args)
+            const runner=await import(pathToFileURL(join(helpers,'shadow-runner.mjs')).href)
+            const out=join(rt,'shadow-receipt');freshDir(out)
+            await runner.runCombinedRhRole(verified.args,plan,job,join(out,'receipt.json'))
+           }
+          }
+          }
+          Q1_TRUSTED_SOURCE
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --source-only
+      - &worker_runtime
+        name: Prepare isolated current health runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --shadow-only "$GITHUB_JOB" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$RUNNER_TEMP/shadow-receipt/receipt.json"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-core-a
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  core-b:
+    name: Combined Q1 / core-b
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --shadow-only "$GITHUB_JOB" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$RUNNER_TEMP/shadow-receipt/receipt.json"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-core-b
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  core-c:
+    name: Combined Q1 / core-c
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --shadow-only "$GITHUB_JOB" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$RUNNER_TEMP/shadow-receipt/receipt.json"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-core-c
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  core-oracle:
+    name: Combined Q1 / core-oracle
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
+          "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --shadow-only "$GITHUB_JOB" "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json" "$RUNNER_TEMP/shadow-receipt/receipt.json"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-core-oracle
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  str-1:
+    name: Combined Q1 / str-1
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_STR_Q1_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-str-1
+          path: |
+            ${{ runner.temp }}/str-q1-str-1/receipt.json
+            ${{ runner.temp }}/str-q1-str-1/001.stdout
+            ${{ runner.temp }}/str-q1-str-1/001.stderr
+            ${{ runner.temp }}/str-q1-str-1/002.stdout
+            ${{ runner.temp }}/str-q1-str-1/002.stderr
+            ${{ runner.temp }}/str-q1-str-1/events.ndjson
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  str-2:
+    name: Combined Q1 / str-2
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_STR_Q1_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-str-2
+          path: |
+            ${{ runner.temp }}/str-q1-str-2/receipt.json
+            ${{ runner.temp }}/str-q1-str-2/003.stdout
+            ${{ runner.temp }}/str-q1-str-2/003.stderr
+            ${{ runner.temp }}/str-q1-str-2/004.stdout
+            ${{ runner.temp }}/str-q1-str-2/004.stderr
+            ${{ runner.temp }}/str-q1-str-2/005.stdout
+            ${{ runner.temp }}/str-q1-str-2/005.stderr
+            ${{ runner.temp }}/str-q1-str-2/006.stdout
+            ${{ runner.temp }}/str-q1-str-2/006.stderr
+            ${{ runner.temp }}/str-q1-str-2/007.stdout
+            ${{ runner.temp }}/str-q1-str-2/007.stderr
+            ${{ runner.temp }}/str-q1-str-2/008.stdout
+            ${{ runner.temp }}/str-q1-str-2/008.stderr
+            ${{ runner.temp }}/str-q1-str-2/009.stdout
+            ${{ runner.temp }}/str-q1-str-2/009.stderr
+            ${{ runner.temp }}/str-q1-str-2/010.stdout
+            ${{ runner.temp }}/str-q1-str-2/010.stderr
+            ${{ runner.temp }}/str-q1-str-2/011.stdout
+            ${{ runner.temp }}/str-q1-str-2/011.stderr
+            ${{ runner.temp }}/str-q1-str-2/012.stdout
+            ${{ runner.temp }}/str-q1-str-2/012.stderr
+            ${{ runner.temp }}/str-q1-str-2/013.stdout
+            ${{ runner.temp }}/str-q1-str-2/013.stderr
+            ${{ runner.temp }}/str-q1-str-2/014.stdout
+            ${{ runner.temp }}/str-q1-str-2/014.stderr
+            ${{ runner.temp }}/str-q1-str-2/015.stdout
+            ${{ runner.temp }}/str-q1-str-2/015.stderr
+            ${{ runner.temp }}/str-q1-str-2/016.stdout
+            ${{ runner.temp }}/str-q1-str-2/016.stderr
+            ${{ runner.temp }}/str-q1-str-2/017.stdout
+            ${{ runner.temp }}/str-q1-str-2/017.stderr
+            ${{ runner.temp }}/str-q1-str-2/018.stdout
+            ${{ runner.temp }}/str-q1-str-2/018.stderr
+            ${{ runner.temp }}/str-q1-str-2/019.stdout
+            ${{ runner.temp }}/str-q1-str-2/019.stderr
+            ${{ runner.temp }}/str-q1-str-2/020.stdout
+            ${{ runner.temp }}/str-q1-str-2/020.stderr
+            ${{ runner.temp }}/str-q1-str-2/021.stdout
+            ${{ runner.temp }}/str-q1-str-2/021.stderr
+            ${{ runner.temp }}/str-q1-str-2/022.stdout
+            ${{ runner.temp }}/str-q1-str-2/022.stderr
+            ${{ runner.temp }}/str-q1-str-2/023.stdout
+            ${{ runner.temp }}/str-q1-str-2/023.stderr
+            ${{ runner.temp }}/str-q1-str-2/024.stdout
+            ${{ runner.temp }}/str-q1-str-2/024.stderr
+            ${{ runner.temp }}/str-q1-str-2/025.stdout
+            ${{ runner.temp }}/str-q1-str-2/025.stderr
+            ${{ runner.temp }}/str-q1-str-2/026.stdout
+            ${{ runner.temp }}/str-q1-str-2/026.stderr
+            ${{ runner.temp }}/str-q1-str-2/027.stdout
+            ${{ runner.temp }}/str-q1-str-2/027.stderr
+            ${{ runner.temp }}/str-q1-str-2/028.stdout
+            ${{ runner.temp }}/str-q1-str-2/028.stderr
+            ${{ runner.temp }}/str-q1-str-2/029.stdout
+            ${{ runner.temp }}/str-q1-str-2/029.stderr
+            ${{ runner.temp }}/str-q1-str-2/030.stdout
+            ${{ runner.temp }}/str-q1-str-2/030.stderr
+            ${{ runner.temp }}/str-q1-str-2/031.stdout
+            ${{ runner.temp }}/str-q1-str-2/031.stderr
+            ${{ runner.temp }}/str-q1-str-2/032.stdout
+            ${{ runner.temp }}/str-q1-str-2/032.stderr
+            ${{ runner.temp }}/str-q1-str-2/033.stdout
+            ${{ runner.temp }}/str-q1-str-2/033.stderr
+            ${{ runner.temp }}/str-q1-str-2/034.stdout
+            ${{ runner.temp }}/str-q1-str-2/034.stderr
+            ${{ runner.temp }}/str-q1-str-2/035.stdout
+            ${{ runner.temp }}/str-q1-str-2/035.stderr
+            ${{ runner.temp }}/str-q1-str-2/036.stdout
+            ${{ runner.temp }}/str-q1-str-2/036.stderr
+            ${{ runner.temp }}/str-q1-str-2/037.stdout
+            ${{ runner.temp }}/str-q1-str-2/037.stderr
+            ${{ runner.temp }}/str-q1-str-2/038.stdout
+            ${{ runner.temp }}/str-q1-str-2/038.stderr
+            ${{ runner.temp }}/str-q1-str-2/039.stdout
+            ${{ runner.temp }}/str-q1-str-2/039.stderr
+            ${{ runner.temp }}/str-q1-str-2/040.stdout
+            ${{ runner.temp }}/str-q1-str-2/040.stderr
+            ${{ runner.temp }}/str-q1-str-2/041.stdout
+            ${{ runner.temp }}/str-q1-str-2/041.stderr
+            ${{ runner.temp }}/str-q1-str-2/042.stdout
+            ${{ runner.temp }}/str-q1-str-2/042.stderr
+            ${{ runner.temp }}/str-q1-str-2/043.stdout
+            ${{ runner.temp }}/str-q1-str-2/043.stderr
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  str-3:
+    name: Combined Q1 / str-3
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_STR_Q1_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-str-3
+          path: |
+            ${{ runner.temp }}/str-q1-str-3/receipt.json
+            ${{ runner.temp }}/str-q1-str-3/044.stdout
+            ${{ runner.temp }}/str-q1-str-3/044.stderr
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  str-4:
+    name: Combined Q1 / str-4
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_STR_Q1_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-str-4
+          path: |
+            ${{ runner.temp }}/str-q1-str-4/receipt.json
+            ${{ runner.temp }}/str-q1-str-4/045.stdout
+            ${{ runner.temp }}/str-q1-str-4/045.stderr
+            ${{ runner.temp }}/str-q1-str-4/046.stdout
+            ${{ runner.temp }}/str-q1-str-4/046.stderr
+            ${{ runner.temp }}/str-q1-str-4/047.stdout
+            ${{ runner.temp }}/str-q1-str-4/047.stderr
+            ${{ runner.temp }}/str-q1-str-4/048.stdout
+            ${{ runner.temp }}/str-q1-str-4/048.stderr
+            ${{ runner.temp }}/str-q1-str-4/049.stdout
+            ${{ runner.temp }}/str-q1-str-4/049.stderr
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  str-5:
+    name: Combined Q1 / str-5
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_STR_Q1_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-str-5
+          path: |
+            ${{ runner.temp }}/str-q1-str-5/receipt.json
+            ${{ runner.temp }}/str-q1-str-5/050.stdout
+            ${{ runner.temp }}/str-q1-str-5/050.stderr
+            ${{ runner.temp }}/str-q1-str-5/051.stdout
+            ${{ runner.temp }}/str-q1-str-5/051.stderr
+            ${{ runner.temp }}/str-q1-str-5/052.stdout
+            ${{ runner.temp }}/str-q1-str-5/052.stderr
+            ${{ runner.temp }}/str-q1-str-5/053.stdout
+            ${{ runner.temp }}/str-q1-str-5/053.stderr
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  str-oracle:
+    name: Combined Q1 / str-oracle
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_STR_Q1_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-str-oracle
+          path: |
+            ${{ runner.temp }}/str-q1-str-oracle/receipt.json
+            ${{ runner.temp }}/str-q1-str-oracle/001.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/001.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/002.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/002.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/003.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/003.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/004.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/004.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/005.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/005.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/006.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/006.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/007.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/007.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/008.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/008.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/009.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/009.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/010.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/010.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/011.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/011.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/012.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/012.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/013.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/013.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/014.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/014.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/015.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/015.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/016.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/016.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/017.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/017.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/018.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/018.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/019.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/019.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/020.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/020.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/021.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/021.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/022.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/022.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/023.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/023.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/024.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/024.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/025.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/025.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/026.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/026.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/027.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/027.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/028.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/028.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/029.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/029.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/030.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/030.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/031.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/031.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/032.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/032.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/033.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/033.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/034.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/034.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/035.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/035.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/036.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/036.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/037.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/037.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/038.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/038.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/039.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/039.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/040.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/040.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/041.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/041.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/042.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/042.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/043.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/043.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/044.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/044.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/045.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/045.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/046.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/046.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/047.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/047.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/048.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/048.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/049.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/049.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/050.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/050.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/051.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/051.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/052.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/052.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/053.stdout
+            ${{ runner.temp }}/str-q1-str-oracle/053.stderr
+            ${{ runner.temp }}/str-q1-str-oracle/events.ndjson
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-1:
+    name: Combined Q1 / rh-1
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          CI_SHADOW_Q1_WEIGHTED: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-rh-1
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-2:
+    name: Combined Q1 / rh-2
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          CI_SHADOW_Q1_WEIGHTED: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-rh-2
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-3:
+    name: Combined Q1 / rh-3
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          CI_SHADOW_Q1_WEIGHTED: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-rh-3
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-4:
+    name: Combined Q1 / rh-4
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          CI_SHADOW_Q1_WEIGHTED: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-rh-4
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  rh-oracle:
+    name: Combined Q1 / rh-oracle
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_SHADOW_EXECUTE: '1'
+          CI_SHADOW_Q1_WEIGHTED: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-rh-oracle
+          path: |
+            ${{ runner.temp }}/shadow-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  monolith:
+    name: Combined Q1 / monolith
+    runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - *launcher_preflight
+      - *checkout
+      - *source_admission
+      - *worker_runtime
+      - name: Execute isolated comparison
+        shell: bash
+        env:
+          CI_COMBINED_Q1_MONOLITH_EXECUTE: '1'
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" "$RUNNER_TEMP/combined-q1-helpers/monolith-runner.mjs"
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
+      - name: Upload exact shadow receipt
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: combined-q1-${{ github.run_id }}-${{ github.run_attempt }}-monolith
+          path: |
+            ${{ runner.temp }}/combined-q1-monolith/receipt.json
+            ${{ runner.temp }}/combined-q1-monolith/stdout.raw
+            ${{ runner.temp }}/combined-q1-monolith/stderr.raw
+            ${{ runner.temp }}/combined-q1-monolith/before.snapshot.json
+            ${{ runner.temp }}/combined-q1-monolith/after.snapshot.json
+            ${{ runner.temp }}/combined-q1-monolith/before.site.json
+            ${{ runner.temp }}/combined-q1-monolith/after.site.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  authenticated-comparison:
+    name: Combined Q1 / authenticated comparison
+    if: always()
+    needs: [core-a, core-b, core-c, core-oracle, str-1, str-2, str-3, str-4, str-5, str-oracle, rh-1, rh-2, rh-3, rh-4, rh-oracle, monolith]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - *launcher_preflight
+      - name: Require all independent worker outcomes and upload identities
+        shell: bash
+        env:
+          COMBINED_Q1_NEEDS_JSON: ${{ toJSON(needs) }}
+        run: |
+          set -euo pipefail
+          q1_phase=before-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          "$node_bin" --input-type=module - <<'JS'
+          import assert from 'node:assert/strict'
+          const ids=["core-a","core-b","core-c","core-oracle","str-1","str-2","str-3","str-4","str-5","str-oracle","rh-1","rh-2","rh-3","rh-4","rh-oracle","monolith"]
+          const needs=JSON.parse(process.env.COMBINED_Q1_NEEDS_JSON)
+          assert.deepEqual(Object.keys(needs).sort(),ids.sort())
+          for(const value of Object.values(needs)){
+            assert.equal(value.result,'success')
+            assert.deepEqual(Object.keys(value.outputs).sort(),['artifact_digest','artifact_id'])
+            assert.equal(typeof value.outputs.artifact_id,'string')
+            assert.match(value.outputs.artifact_id,/^[1-9][0-9]*$/)
+            assert.equal(typeof value.outputs.artifact_digest,'string')
+            assert.match(value.outputs.artifact_digest,/^[a-f0-9]{64}$/)
+          }
+          JS
+      - *checkout
+      - *source_admission
+      - name: Prepare independent comparison runtime
+        uses: ./.github/actions/shadow-health-runtime
+        with:
+          render-prelude: 'true'
+      - name: Authenticate hosted worker artifacts and compare direct native evidence (retained HOLD)
+        shell: bash
+        env:
+          CI_COMBINED_Q1_AGGREGATE_EXECUTE: '1'
+          CI_SHADOW_EXECUTE: '1'
+          CI_SHADOW_Q1_WEIGHTED: '1'
+          TMPDIR: ${{ runner.temp }}
+          COMBINED_Q1_NEEDS_JSON: ${{ toJSON(needs) }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          q1_phase=after-runtime
+          # Bash built-ins first: refuse observed loader/launcher overrides before any
+          # authored child process, including Node. This does not authenticate the
+          # hosted shell/OS itself; pre-start shell injection remains a runner trust hold.
+          q1_guard_environment() {
+          for key in NODE_OPTIONS NODE_PATH NODE_TEST_CONTEXT NODE_V8_COVERAGE NODE_EXTRA_CA_CERTS NODE_TLS_REJECT_UNAUTHORIZED NODE_USE_ENV_PROXY NODE_REPL_EXTERNAL_MODULE NODE_REDIRECT_WARNINGS NODE_OPTIONS_FILE LD_PRELOAD LD_AUDIT LD_PROFILE LD_DEBUG PYTHONPATH PYTHONHOME PYTHONSTARTUP PYTHONUSERBASE PYTHONINSPECT npm_config_script_shell NPM_CONFIG_SCRIPT_SHELL npm_config_node_options NPM_CONFIG_NODE_OPTIONS STR_FINITE_MEMORY_TRACE BASH_ENV ENV OPENSSL_CONF OPENSSL_MODULES; do
+            if [[ -n "${!key-}" ]]; then
+              printf 'Unexpected runtime launcher override: %s\n' "$key" >&2
+              exit 1
+            fi
+          done
+          # Actual accepted V1 hosted job 160326101220 exported this exact Python
+          # setup path. Empty before setup is ordinary; neither arbitrary path lists nor
+          # values merely claiming the same prefix are accepted.
+          if [[ -n "${LD_LIBRARY_PATH:-}" ]]; then
+            [[ "$LD_LIBRARY_PATH" == '/opt/hostedtoolcache/Python/3.12.16/x64/lib' &&
+               "${pythonLocation:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' &&
+               "${Python_ROOT_DIR:-}" == '/opt/hostedtoolcache/Python/3.12.16/x64' ]] || {
+              printf 'Unexpected native loader library path\n' >&2
+              exit 1
+            }
+          fi
+          }
+          q1_validate_node_paths() {
+           local node_bin="$1" node_real="$2" q1_phase="$3"
+          if [[ "${q1_phase:-before-runtime}" == after-runtime ]]; then
+            [[ "$node_bin" == /opt/hostedtoolcache/node/24.24.0/x64/bin/node && "$node_real" == "$node_bin" ]] || {
+              printf 'Unexpected reviewed Node24 launcher after setup\n' >&2
+              return 1
+            }
+          else
+            if [[ "$node_bin" == /usr/bin/node ]]; then
+              [[ "$node_real" == /usr/bin/node || "$node_real" == /usr/bin/nodejs ]] || return 1
+            elif [[ "$node_bin" == /usr/local/bin/node ]]; then
+              [[ "$node_real" == /usr/local/bin/node ]] || return 1
+            else
+              [[ "$node_bin" == "$node_real" && "$node_real" =~ ^/opt/hostedtoolcache/node/[0-9]+\.[0-9]+\.[0-9]+/x64/bin/node$ ]] || {
+                printf 'Unexpected pre-setup Node launcher\n' >&2
+                return 1
+              }
+            fi
+          fi
+          }
+          q1_validate_git_paths() {
+            [[ "$1" == /usr/bin/git && "$2" == /usr/bin/git ]] || {
+              printf 'Unexpected trusted Git launcher\n' >&2
+              return 1
+            }
+          }
+          q1_resolve_git() {
+           git_bin="$(type -P git)"
+          [[ -n "$git_bin" && "$(command -v git)" == "$git_bin" && "$git_bin" == /* ]] || {
+            printf 'Unexpected Git launcher lookup\n' >&2
+            exit 1
+          }
+          git_real="$(/usr/bin/readlink -f -- "$git_bin")"
+          q1_validate_git_paths "$git_bin" "$git_real" || exit 1
+          [[ -x "$git_bin" && -f "$git_bin" ]] || exit 1
+          }
+          q1_guard_environment
+          q1_resolve_git
+          node_bin="$(type -P node)"
+          [[ -n "$node_bin" && "$(command -v node)" == "$node_bin" && "$node_bin" == /* ]] || {
+            printf 'Unexpected Node launcher lookup\n' >&2
+            exit 1
+          }
+          node_real="$(/usr/bin/readlink -f -- "$node_bin")"
+          q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
+          [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
+          "$node_bin" --input-type=module - <<'Q1_AUTHENTICATED_COMPARISON'
+          // Inline in independently reviewed selected W aggregate workflow, before importing any copied module.
+          // Not a second provider authentication authority; the external dispatch pins must have been approved outside W.
+          import assert from 'node:assert/strict'
+          import {createHash} from 'node:crypto'
+          import {execFileSync} from 'node:child_process'
+          import {readFileSync,lstatSync,realpathSync,openSync,closeSync,fstatSync,constants} from 'node:fs'
+          import {join,relative,sep} from 'node:path'
+          import {pathToFileURL} from 'node:url'
+          const sha=b=>createHash('sha256').update(b).digest('hex')
+          const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')
+          const env=process.env,root=realpathSync(process.cwd()),rt=env.RUNNER_TEMP
+          const workflow='.github/workflows/shadow-core-str-rh-q1.yml',S='77a457e52ed91498c00b811cfe4cc292676625b9',T='bb6bdf1b87c2e5c880b689a655bce30948d01581'
+          const hex=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s)
+          const inside=(base,p)=>{const r=relative(base,p);return r!==''&&r!=='..'&&!r.startsWith('..'+sep)&&!r.startsWith('/')}
+          assert.equal(root,'/home/runner/work/architecture/architecture')
+          assert.equal(rt,'/home/runner/work/_temp');assert.equal(realpathSync(rt),rt)
+          assert.equal(env.GITHUB_ACTIONS,'true');assert.equal(env.GITHUB_EVENT_NAME,'workflow_dispatch')
+          assert.equal(env.GITHUB_JOB,'authenticated-comparison');assert.equal(env.CI_COMBINED_Q1_AGGREGATE_EXECUTE,'1')
+          assert.equal(env.GITHUB_REPOSITORY,'adamnoden/architecture');assert.equal(env.GITHUB_REF_TYPE,'branch')
+          assert.equal(env.GITHUB_REF,'refs/heads/'+env.GITHUB_REF_NAME)
+          assert.equal(env.GITHUB_WORKFLOW_REF,env.GITHUB_REPOSITORY+'/'+workflow+'@'+env.GITHUB_REF)
+          assert.ok(!Object.keys(env).some(k=>k.startsWith('GIT_')&&!['GIT_TERMINAL_PROMPT','GIT_OPTIONAL_LOCKS'].includes(k)))
+          const G=(...a)=>execFileSync('/usr/bin/git',['--no-optional-locks','-c','core.fsmonitor=false','-c','core.untrackedCache=false','-c','core.filemode=true',...a],{cwd:root,env:{...env,GIT_OPTIONAL_LOCKS:'0',GIT_NO_REPLACE_OBJECTS:'1'},maxBuffer:64*1024*1024})
+          const text=(...a)=>G(...a).toString('utf8').trim()
+          const regular=p=>{
+           const s=lstatSync(p,{bigint:true});assert.ok(s.isFile()&&!s.isSymbolicLink()&&s.nlink===1n&&realpathSync(p)===p)
+           const same=t=>['dev','ino','size','mode','nlink','mtimeNs','ctimeNs'].every(k=>t[k]===s[k])
+           const fd=openSync(p,constants.O_RDONLY|constants.O_NOFOLLOW)
+           try{assert.ok(same(fstatSync(fd,{bigint:true})));const b=readFileSync(fd);assert.ok(BigInt(b.length)===s.size&&same(fstatSync(fd,{bigint:true}))&&same(lstatSync(p,{bigint:true})));return b}finally{closeSync(fd)}
+          }
+          assert.ok(inside(rt,env.GITHUB_EVENT_PATH))
+          const event=JSON.parse(regular(env.GITHUB_EVENT_PATH).toString('utf8'))
+          assert.equal(String(event.repository?.id),env.GITHUB_REPOSITORY_ID);assert.equal(event.repository?.full_name,env.GITHUB_REPOSITORY)
+          const W=text('rev-parse','HEAD'),tree=text('rev-parse','HEAD^{tree}')
+          assert.equal(W,env.EXPECTED_SHA);assert.equal(W,env.GITHUB_SHA);assert.equal(W,env.GITHUB_WORKFLOW_SHA);assert.equal(W,event.inputs?.expected_sha)
+          assert.notEqual(W,S);assert.equal(text('rev-parse',S+'^{tree}'),T);assert.equal(text('replace','-l'),'')
+          G('merge-base','--is-ancestor',S,W)
+          const aBytes=regular(join(rt,'combined-q1-approved-helpers.json')),bBytes=regular(join(rt,'str-q1-execution-basis.json'))
+          assert.ok(hex(env.COMBINED_Q1_HELPER_APPROVAL_SHA256)&&hex(env.STR_Q1_EXECUTION_BASIS_SHA256))
+          assert.equal(sha(aBytes),env.COMBINED_Q1_HELPER_APPROVAL_SHA256);assert.equal(sha(aBytes),event.inputs?.helper_approval_sha256)
+          assert.equal(sha(bBytes),env.STR_Q1_EXECUTION_BASIS_SHA256);assert.equal(sha(bBytes),event.inputs?.execution_basis_sha256)
+          const approval=JSON.parse(aBytes.toString('utf8')),basis=JSON.parse(bBytes.toString('utf8'))
+          assert.ok(Buffer.from(JSON.stringify(approval)+'\n').equals(aBytes)&&Buffer.from(JSON.stringify(basis)+'\n').equals(bBytes))
+          assert.equal(approval.schema,'combined-q1-execution-basis/2');assert.equal(approval.reviewed.commit,S);assert.equal(approval.reviewed.tree,T)
+          assert.equal(approval.executed.commit,W);assert.equal(approval.executed.tree,tree);assert.deepEqual(basis.reviewed,approval.reviewed);assert.deepEqual(basis.executed,approval.executed)
+          function verifyApproved(path,local){
+           const matches=approval.additions.filter(x=>x.path===path);assert.equal(matches.length,1)
+           const p=matches[0];assert.equal(p.status,'A');assert.equal(p.oldBlob,null);assert.equal(p.mode,'100644')
+           const committed=G('show','HEAD:'+path),disk=regular(join(root,path));assert.ok(disk.equals(committed))
+           assert.equal(text('rev-parse','HEAD:'+path),p.newBlob);assert.equal(blob(committed),p.newBlob);assert.equal(sha(committed),p.rawSHA256)
+           assert.equal(lstatSync(join(root,path)).mode&0o7777,0o644)
+           if(local){assert.ok(regular(local).equals(committed));assert.equal(lstatSync(local).mode&0o7777,0o644)}
+          }
+          verifyApproved(workflow)
+          const loaderPath=join(rt,'shared/source-basis.mjs')
+          verifyApproved('scripts/ci-shadow/q1-combined/shared/source-basis.mjs',loaderPath)
+          // Now the authenticated loader independently verifies every copied helper and
+          // actual source/index/runtime inputs BEFORE this aggregate module is imported.
+          const loader=await import(pathToFileURL(loaderPath).href)
+          loader.observeSourceBasis()
+          const aggregate=await import(pathToFileURL(join(rt,'shared/combined-aggregate.mjs')).href)
+          const needs=JSON.parse(env.COMBINED_Q1_NEEDS_JSON)
+          const result=await aggregate.runCombinedAggregate({needs})
+          // Current aggregate is intentionally HELD even after a successful comparison.
+          // Actual result collection/reporting and job outcome remain separately reviewed.
+          assert.equal(result.promotionAllowed,false);assert.equal(result.aggregateParity,false);assert.equal(result.protectedAuthority,false)
+          console.log(JSON.stringify(result))
+          
+          // Workflow result gate: a successful experimental job is a complete retained HOLD,
+          // never a protected or full parity success; any failed observation is a failed job.
+          assert.equal(result.reason,'UNOBSERVED_ORDINARY_EFFECTIVE_STR_ENVIRONMENT_AND_TRANSIENT_EFFECTS')
+          assert.equal(result.failedStage,'QUALIFICATION')
+          assert.equal(result.status,'HELD')
+          assert.equal(result.providerAuthentication,'VERIFIED_BY_REVIEWED_PROVIDER_ADAPTER')
+          assert.deepEqual(result.completed,['source-plan','provider-role-archives','rh-native-per-file-parity','core-direct-command-and-site-parity','str-direct-command-and-leaf-parity','ordinary-original-command-raw-consistency','final-source-archive-recheck'])
+          Q1_AUTHENTICATED_COMPARISON
