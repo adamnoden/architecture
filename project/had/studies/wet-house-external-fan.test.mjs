@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict'
+import {bindWetHouseSources} from './wet-house-sources.mjs'
+import {compareWetHouseExternalFan,outerFanSettings} from './wet-house-external-fan.mjs'
+const x=bindWetHouseSources(),r=compareWetHouseExternalFan(x)
+test('all exact G110 artifact bytes and immutable source bay retained',()=>{assert.equal(Object.keys(x.account.artifacts).length,23);assert.equal(x.prior.access.gaugeRenewal.minimumMovingSiblingReserve,-77.053541);assert.deepEqual(x.prior.exactFixedBay.access.bay,[12153,-4715,2429,2880]);assert.equal(x.prior.ownerConstraints.walkwayPedestrianOnly,true)})
+test('direct external relocation through the existing east opening collides with full Utility stage',()=>{assert.equal(r.spanMm,160);assert.equal(r.extensionMinimumAfterSettingMm,-153.5);assert.equal(r.requiredAxisOverStageMm,3158.5);assert.equal(r.riseFromActualOutletMm,658.5);assert.deepEqual(r.possibleCentreInterval,[12258.5,12081.5]);assert.equal(r.minimumStageSeparationIncreaseMm,177);assert.equal(r.physicalAcceptance,false)})
+test('actual fan, platform and fitted stress cannot occupy the narrow strip',()=>{assert.deepEqual(r.reservations.map(q=>q.excessMm),[-177,-390,-540,-500]);assert.equal(r.diagnostics.length,3);assert.throws(()=>compareWetHouseExternalFan(x,{...outerFanSettings,actual:{...outerFanSettings.actual,siteDatumAndApproach:'assumed'}}))})

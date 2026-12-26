@@ -1,0 +1,30 @@
+{
+  "commit": "f06144a90c242d9a750fdc77e29f429190977378",
+  "tree": "e9cf84565a1327e8ffdd58893843b25befad3e02",
+  "parent": "77a457e52ed91498c00b811cfe4cc292676625b9",
+  "artifacts": {
+    "project/had/studies/wet-dedicated-bay-access.mjs": "d81cd6acbecee8c49902bb8422b9a4d265f9b0ca",
+    "project/had/studies/wet-dedicated-bay-provenance.mjs": "70496ce66df53aedc38054179b6b4e641b3113e1",
+    "project/had/studies/wet-dedicated-bay-support.mjs": "597d908045565cb5a0870f70abda9bcde9149549",
+    "project/had/studies/wet-south-access-staggered.mjs": "ca7e8f5558f6638aaf1a65d46460d8df9bceb5c5",
+    "project/had/studies/wet-south-access-staggered.test.mjs": "d92255a6bc55c13f8c3fec693010cf973e4d2900",
+    "project/had/studies/wet-south-access.mjs": "c92343a14d39f367b8aa0130f10cca0a8ab3a4b5",
+    "project/had/studies/wet-south-access.test.mjs": "24a3aea581fdd518e8e7104fd533a7fd8cf8e53b",
+    "project/had/studies/wet-south-drawings.mjs": "03a83e4b39d5f24f0a889d932885a305a8e565c0",
+    "project/had/studies/wet-south-entry.mjs": "20d15a6f33c416eb263a4baba554ff5e005e80af",
+    "project/had/studies/wet-south-entry.test.mjs": "e76b6b5e66e61b51575c1f03b1ea282933dd10d2",
+    "project/had/studies/wet-south-g109-fixed.json": "414125d396875453df4683e392d0c17bca242b2d",
+    "project/had/studies/wet-south-interior.mjs": "5ae16015045652f0b15ae9edb35eec28c5989a0c",
+    "project/had/studies/wet-south-interior.test.mjs": "1e5858760cf8873d1427cc260115033ecdc4aeef",
+    "project/had/studies/wet-south-plan.svg": "5476ba369ef09f46ab5e9c47e2bc95747ab7a933",
+    "project/had/studies/wet-south-result.json": "bf82dfa1b8c337a301ca5b6fab294ed48a02b498",
+    "project/had/studies/wet-south-result.md": "e5b52d38b54e4dcf45b4fe69f76bf80e29360a84",
+    "project/had/studies/wet-south-route.mjs": "e1bec5e4d3d0b77e252288b28547434b0fb474da",
+    "project/had/studies/wet-south-route.test.mjs": "db8159fadda97679acf49b65f6d87d96e3408737",
+    "project/had/studies/wet-south-section.svg": "f83001a990b982fcd1810960a94245c0470244d7",
+    "project/had/studies/wet-south-sources.mjs": "d7aeea7f70b00b5b2edf5772d88ef2198f3e72a7",
+    "project/had/studies/wet-south-staggered-route.mjs": "7230e943842f198d4386089a290b3c90f0cdd80b",
+    "project/had/studies/wet-south-staggered-route.test.mjs": "70138bbfd1a752a6d35e2c0a90ffdcc508a4946a",
+    "project/had/studies/wet-south.mjs": "3bc0e52cc9b5950c32d2adee2ebee3cb60986d12"
+  }
+}
