@@ -9,11 +9,12 @@
     "label": "giga-ias-independent-feeder-20261226"
   },
   "claimedAt": "2026-12-26T16:58:24.491Z",
-  "heartbeatAt": "2026-12-26T16:58:24.491Z",
-  "expiresAt": "2026-12-26T17:43:24.491Z",
+  "heartbeatAt": "2026-12-26T17:23:26.909Z",
+  "expiresAt": "2026-12-26T18:08:26.909Z",
   "checkpoint": {
-    "evidence": "Exact G43 remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec. Main 77a457e5 unchanged; G43 released. Owner directs independent visible feeder comparison.",
-    "next": "Read actual occupied, maintained escape and station sources; compare supported dry crossing, end-only withdrawal and alternatives. Retain G43 conditional."
+    "evidence": "Remote a74231d8d1eebb1c39da29f957e658e78ed2d40c tree 71b4d68549326911b66ef663093f39abb5a5d9b9 parent e74d5127; fetched tree diff empty versus tested local 95645959; main 77a457e5 unchanged. Receipt f7a0e0b309cecab27b3b403de0746b8047805b13e6f05d6817ededb2a55853fd, 41 source +7 implementation hashes independently verified, exact SVG e5211959f0ab1e4371814d365ca9f9aebfbc9ee383fe8e008074a077181c388a, 17/17 tests and independent redraw, typecheck/repo/inventory 0 findings +1/1. Wick/CCR/HAD/STR coordination #1614 comment 8098888371. No PR or protected run.",
+    "next": "Review exact held G44 candidate; author truly independently supplied dry west service territory with short renewable branch, or reallocate east board plus maintenance territory; coordinate HAD/STR/CCR before any design edit, source adoption, or protected run. Preserve G43 +125 local conditional, cloak storage, stair and retained escape.",
+    "blocker": "Direct raised crossing through wet WC and 2230 void, board/PV 707.659 vs600 reach. North straight route 3 mm nominal solid-wall gap before trim and Plant opening conflict. Hall-only local positive reach but slide operator conflict, neither end private dry, no supported carrier/source/terminal links. West board needs new territory; 668 east shift conflicts retained maintenance. Actual isolation, continuous supports/withdrawal, fire/acoustic restoration and physical qualification withheld."
   },
   "branch": "work/giga-ias-independent-feeder-20261226",
   "predecessor": {
