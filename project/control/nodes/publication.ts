@@ -46,6 +46,13 @@ export const publicationNodes = defineNodes([
     closeoutEvidence: ['project/pub/pre-site-edition-result.md']
   },
   {
+    id: 'PUB-PRINT-DRAFT-PAGES', owners: ['PUB', 'EDA', 'SWE'],
+    title: 'Release the verified Print Edition draft through ordinary Pages',
+    dependencies: ['EDA-NARRATIVE', 'PUB-PRESITE-EDITION', 'SWE-PUBLICATION'], lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed bounded public reading-draft PDF only; require fresh exact current-source full rendered verification, draft-labelled first PDF menu, sole allowlisted Print PDF, no private proof artifacts, ordinary protected checks and live Pages verification. No final print, physical acceptance or other release.' },
+    closeoutEvidence: ['project/pub/print-draft-pages-result.md']
+  },
+  {
     id: 'PLT-CURRENT-REVIEW',
     owners: ['PLT'],
     title: 'Current-house digital plate capability and review handoff',
