@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 112,
-  "state": "released",
-  "leaseId": "36abf9e3-305b-4cc9-9c65-42cf60fb11c1",
+  "generation": 113,
+  "state": "claimed",
+  "leaseId": "6cf143d6-bc4d-4fff-933f-37d04f89aa69",
   "holder": {
     "kind": "codex",
-    "label": "had-coordinated-wet-dry-20261226"
+    "label": "had-receiving-stations-20261226"
   },
-  "claimedAt": "2026-12-26T17:51:24.802Z",
-  "heartbeatAt": "2026-12-26T18:12:55.859Z",
-  "expiresAt": "2026-12-26T18:12:55.859Z",
-  "branch": "work/had-coordinated-wet-dry-20261226",
-  "note": "Owner-directed G111 and G44 coordinated successor; HAD study only, no IAS/shared source writer or protected run.",
+  "claimedAt": "2026-12-26T18:41:48.166Z",
+  "heartbeatAt": "2026-12-26T18:41:48.166Z",
+  "expiresAt": "2026-12-26T20:41:48.166Z",
+  "branch": "work/had-receiving-stations-20261226",
+  "note": "Owner-directed G112 successor; +125 east Plant jamb, independent west dry receiving station. No IAS/shared design edits or protected run.",
   "predecessor": {
-    "leaseId": "8753b145-9181-43ce-88ce-19460cad0c2c",
-    "generation": 111,
-    "branch": "work/had-house-service-territory-20261226",
+    "leaseId": "36abf9e3-305b-4cc9-9c65-42cf60fb11c1",
+    "generation": 112,
+    "branch": "work/had-coordinated-wet-dry-20261226",
     "checkpoint": {
-      "evidence": "0f4e129c2e847b3a977dc3fa32b5048e2c1aa2e1; tree 16c5d318c21793f83dfdef0f57c57149f3c72ccb; 29 G111 + 68 inherited native tests; source replay and typecheck; #1477 comment 8098407677",
-      "next": "Qualify actual whole former Plant wet-only allocation with relocated emitter branch; genuinely separate dry electrical/PV host and approach, actual fitted wet route/support/capture, independent cold/isolation/drain/receiving. Wick review before integration.",
-      "blocker": "Represented whole room conditional only after old vessel/control/task and emitter relocation; split/dry approaches fail; actual full fitted renewal, trunk, load, separate dry host and site/receiving unresolved. No acceptance."
+      "evidence": "67edcf23e54a23dc81fd2bcf73b4619ac2b1f002 tree e6ad9cafbb41aa862c9ee35f68a59f50e8bc8cb0; 25 G112 +29 G111 +17 G44 tests; exact replay and typecheck; #1477 comment 8099887182; #1614 comment 8099886958",
+      "next": "Review exact held G112; reauthor independently supplied dry host and separate renewable end stations/all circuits, wet trunk fitting and positive capture, independent wet dry access, emitter and old duty retirement with site/receiver; Wick IAS STR CCR coordinate before selection.",
+      "blocker": "No complete operation: feeder receiver 18900 mm2 aisle overlap, rigid withdrawal deficits, PV crossing, wet approach 179/94 mm short, emitter pull conflict, actual supports pressure drainage/site held. No protected run or adoption."
     }
   },
   "recoverySource": {
-    "leaseId": "8753b145-9181-43ce-88ce-19460cad0c2c",
-    "generation": 111,
-    "branch": "work/had-house-service-territory-20261226",
+    "leaseId": "36abf9e3-305b-4cc9-9c65-42cf60fb11c1",
+    "generation": 112,
+    "branch": "work/had-coordinated-wet-dry-20261226",
     "checkpoint": {
-      "evidence": "0f4e129c2e847b3a977dc3fa32b5048e2c1aa2e1; tree 16c5d318c21793f83dfdef0f57c57149f3c72ccb; 29 G111 + 68 inherited native tests; source replay and typecheck; #1477 comment 8098407677",
-      "next": "Qualify actual whole former Plant wet-only allocation with relocated emitter branch; genuinely separate dry electrical/PV host and approach, actual fitted wet route/support/capture, independent cold/isolation/drain/receiving. Wick review before integration.",
-      "blocker": "Represented whole room conditional only after old vessel/control/task and emitter relocation; split/dry approaches fail; actual full fitted renewal, trunk, load, separate dry host and site/receiving unresolved. No acceptance."
+      "evidence": "67edcf23e54a23dc81fd2bcf73b4619ac2b1f002 tree e6ad9cafbb41aa862c9ee35f68a59f50e8bc8cb0; 25 G112 +29 G111 +17 G44 tests; exact replay and typecheck; #1477 comment 8099887182; #1614 comment 8099886958",
+      "next": "Review exact held G112; reauthor independently supplied dry host and separate renewable end stations/all circuits, wet trunk fitting and positive capture, independent wet dry access, emitter and old duty retirement with site/receiver; Wick IAS STR CCR coordinate before selection.",
+      "blocker": "No complete operation: feeder receiver 18900 mm2 aisle overlap, rigid withdrawal deficits, PV crossing, wet approach 179/94 mm short, emitter pull conflict, actual supports pressure drainage/site held. No protected run or adoption."
     }
-  },
-  "checkpoint": {
-    "evidence": "67edcf23e54a23dc81fd2bcf73b4619ac2b1f002 tree e6ad9cafbb41aa862c9ee35f68a59f50e8bc8cb0; 25 G112 +29 G111 +17 G44 tests; exact replay and typecheck; #1477 comment 8099887182; #1614 comment 8099886958",
-    "next": "Review exact held G112; reauthor independently supplied dry host and separate renewable end stations/all circuits, wet trunk fitting and positive capture, independent wet dry access, emitter and old duty retirement with site/receiver; Wick IAS STR CCR coordinate before selection.",
-    "blocker": "No complete operation: feeder receiver 18900 mm2 aisle overlap, rigid withdrawal deficits, PV crossing, wet approach 179/94 mm short, emitter pull conflict, actual supports pressure drainage/site held. No protected run or adoption."
-  },
-  "releasedAt": "2026-12-26T18:12:55.859Z",
-  "releaseReason": "handoff"
+  }
 }
