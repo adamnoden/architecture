@@ -6,6 +6,7 @@ import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { buildCurrentPublicationAssets } from '../current-assets.js'
 import { fetchPublicationFonts } from '../fonts.js'
+import { compileFirstFloorDevelopmentPlate, developmentPlateName, developmentSourcePath } from './first-floor-development.js'
 import { omitPlateLabel } from './omit-plate-label.js'
 import { createLayoutFamilyScene } from '../../compiler/reference-house/georgian/layout-family.js'
 import { PLT_CANDIDATE_TOKENS } from '../../compiler/publication-drawing-v2/plt-candidate-tokens.js'
@@ -68,12 +69,11 @@ function composeRenewal(source: string, removed: boolean): string {
 rmSync(resolve(output, '../verified.json'), { force: true })
 const { html, snapshot, sources, pages } = composeBook()
 const { assets, source } = buildCurrentPublicationAssets(repo)
-const artwork = ['first-plan', 'ground-plan', 'principal-section'] as const
+const artwork = ['ground-plan', 'principal-section'] as const
 rmSync(resolve(output, 'images'), { recursive: true, force: true })
 mkdirSync(resolve(output, 'images'), { recursive: true })
 const printOmissions: Partial<Record<(typeof artwork)[number], readonly string[]>> = {
-  'first-plan': ['scale-label'],
-  'ground-plan': ['scale-label'],
+  'ground-plan': ['scale-label', 'north'],
   'principal-section': ['ridge-key', 'framing-key', 'riser-key', 'foundation-key', 'scale-label']
 }
 const assetReceipts: {name: string; path: string; sha256: string; view?: string; sourceSha256?: string; crop?: string; composition?: string; omittedLabels?: readonly string[]; printSha256?: string}[] = artwork.map(name => {
@@ -91,20 +91,25 @@ const assetReceipts: {name: string; path: string; sha256: string; view?: string;
     // The enlarged hall label must not touch the partition.
     composed = replaceOne(composed, /<text x="89" y="134"[^>]*data-entity="hall-label"[^>]*>/,
       tag => tag.replace('x="89"', 'x="86.5"'))
-  }
-  if (name === 'first-plan') {
-    composed = replaceOne(composed, /<text x="122" y="58"[^>]*data-entity="U-PRINCIPAL-label"[^>]*>/,
-      tag => tag.replace('x="122"', 'x="123.8"'))
-    // Publication label placement only: keep the enlarged room labels off walls
-    // and their original leader. No room, opening or dimension moves.
-    composed = replaceOne(composed, /<text x="136" y="88"[^>]*data-entity="U-BATH-label"[^>]*>/,
-      tag => tag.replace('x="136" y="88"', 'x="134" y="99"'))
-    composed = replaceOne(composed, /<text x="114\.5"[^>]*data-entity="U-ENS3-label"[^>]*>/,
-      tag => tag.replace('x="114.5"', 'x="111.5"'))
+    composed = replaceOne(composed, /<\/svg>/, () =>
+      '<text x="135" y="22" class="text-note" text-anchor="middle" data-entity="reader-garden-side">Garden</text>' +
+      '<text x="87" y="155" class="text-note" text-anchor="middle" data-entity="reader-entrance-side">Entrance</text></svg>')
   }
   if (name === 'principal-section') composed = cropSection(composed)
   writeFileSync(resolve(output, 'images', `${name}.svg`), composed)
-  return { name, path, sha256: asset.sha256, ...(omittedLabels ? { omittedLabels, printSha256: sha256(composed) } : {}) }
+  return { name, path, sha256: asset.sha256, ...(omittedLabels ? { omittedLabels, printSha256: sha256(composed) } : {}),
+    ...(name === 'ground-plan' ? { composition: 'Earlier nominal ground plan; reader-relative Entrance/Garden labels only' } : {}) }
+})
+
+// Separate later arrangement; do not admit it into the earlier family.
+const development = compileFirstFloorDevelopmentPlate()
+writeFileSync(resolve(output, 'images', developmentPlateName + '.svg'), development.svg)
+assetReceipts.push({
+  name: developmentPlateName, path: developmentSourcePath, view: 'FIRST-DEVELOPMENT',
+  sourceSha256: sha256(readFileSync(resolve(repo, developmentSourcePath), 'utf8')),
+  sha256: development.parentSha256, printSha256: development.printSha256,
+  composition: 'Owner-selected nominal corridor candidate; plan digest ' + development.source.planDigest +
+    '; stair opening withheld; reader-relative labels and inherited void reservation',
 })
 
 // Render the accepted layout views locally for Print only; do not change shared assets.
@@ -207,6 +212,7 @@ writeFileSync(resolve(output, 'receipt.json'), JSON.stringify({
     sha256: sha256(readFileSync(resolve(repo, 'docs/reference-house/opening-assembly-selection.md'), 'utf8')),
     scope: 'Selected architectural family; schematic, unscaled, not a construction or handling detail' },
   drawingSource: source,
+  developmentDrawingSource: development.source,
   sources, pages, inputs: Object.fromEntries(snapshot),
   assets: selected
 }, null, 2) + '\n')

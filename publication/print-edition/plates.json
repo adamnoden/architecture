@@ -75,19 +75,21 @@
     "path": "publication/current/ground-plan.svg",
     "sha256": "db4e435dd66644a019080f309e363cef9501828ba6673c70ee7ffab383f16012",
     "omittedLabels": [
-      "scale-label"
+      "scale-label",
+      "north"
     ],
-    "printSha256": "79ebdc720a2511e7893e7d30b046a4c0b69d906ae0e5ba8f1196d17546a618de",
+    "printSha256": "05d51f2d8a77bd12225f8a5a49491d48f7f26f4bff39702b24a6588f834b7496",
+    "composition": "Earlier nominal ground plan; reader-relative Entrance/Garden labels only",
     "crop": "0 0 168 176"
   },
   {
-    "name": "first-plan",
-    "path": "publication/current/first-plan.svg",
-    "sha256": "ec857210538af60dcb46b97c95bd1e406f03dd0dda7fd40f31b9353bd558e6a7",
-    "omittedLabels": [
-      "scale-label"
-    ],
-    "printSha256": "691b9af7249b45317b77d07b30fff313c1fd08b4d013cd83bbabdd1322535c9a",
+    "name": "first-floor-development",
+    "path": "project/had/studies/north-corridor/source.ts",
+    "view": "FIRST-DEVELOPMENT",
+    "sourceSha256": "e4c91089db3cd0cdc94751a07c26080be064612f11e6fb5bd52c8dd9ef8b96b4",
+    "sha256": "df07644942f176dc6c3577346ea4ee6e9f9d103a1b25491d802a808f6ffc04e4",
+    "printSha256": "c86aa7f46bf06f280656ff05a1f9d484a8c21a32ca7a0aabf261bb37805365c7",
+    "composition": "Owner-selected nominal corridor candidate; plan digest e7cbb2f2528d7adbfd01faf8acb3be46094973065b29e77e303e0eed8f8ea98f; stair opening withheld; reader-relative labels and inherited void reservation",
     "crop": "0 0 168 176"
   },
   {

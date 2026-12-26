@@ -17,7 +17,11 @@ without its newline. The file hash also protects the surrounding argument.
 Review plates.json against the actual sources, viewports, omitted labels and
 composed SVG bytes. Keep the renewal pair diagrammatic and unscaled. The
 Study pair compares unselected finishes. The plan pair retains graphical
-scales at a common reduction. The sections show reservations and provisional
+scales at a common reduction, but the separately sourced first-floor corridor
+development is not a coordinated successor to the earlier ground, exterior and
+sections. Its stair opening is withheld; Entrance/Garden are design-relative
+reader labels, not geographic bearings. Canonical technical artwork is unchanged.
+The sections show reservations and provisional
 construction, without implying verified structure or installed systems.
 
 Run from the repository root with the publication dependencies and Poppler.

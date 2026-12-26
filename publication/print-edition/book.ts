@@ -14,7 +14,7 @@ const sequence = [
   '1:selective-permanence-platform', '3:designed-interface-functions',
   '3:window-in-place', '3:window-removed', '4:failure-architecture-sequence',
   '5:maintenance-geography-route', '6:study-fixed', '6:study-timber',
-  '8:south-east', '8:ground-plan', '8:first-plan', '8:principal-section', '8:service-section'
+  '8:south-east', '8:ground-plan', '8:first-floor-development', '8:principal-section', '8:service-section'
 ]
 const hash = (s: string) => createHash('sha256').update(s).digest('hex')
 
@@ -38,6 +38,7 @@ export function composeBook(read: Reader = readSource) {
   const sources: Pins = JSON.parse(local('sources.json'))
   const files = ['opening.md', 'argument.md', 'closing.md', 'notes.md']
   const snapshot = capturePublicationSourceSnapshot([...Object.keys(sources),
+    'project/had/studies/north-corridor/source.ts', root + 'first-floor-development.ts',
     ...[...files, 'book.html', 'theme.css', 'sources.json', 'plates.json'].map(file => root + file)], read)
   const covered = new Set<string>()
   for (const [path, pin] of Object.entries(sources)) {

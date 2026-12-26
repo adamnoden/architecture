@@ -18,16 +18,16 @@ The record should reflect the building that resulted, including any changes disc
 
 The Reference House applies the argument to one unbuilt house. A detached dwelling under one ownership offers favourable conditions for access and shared service routes, unavailable in many terraces, flats and shared buildings. There is no commissioned site: orientation, boundaries and environmental performance remain to be tested.
 
-@south-east | Exterior isometric from the south-east showing the central court | The Reference House. | The exterior, plans and sections reproduce one earlier architectural study; later owner directions are not incorporated. The court occupies the centre of the square plan.
+@south-east | Exterior isometric from the entrance side showing the central court | The Reference House. | The exterior, ground plan and sections reproduce an earlier architectural study. The first-floor plan separately illustrates the later corridor decision. The court occupies the centre of the square plan.
 
 
 ## ground
 
-@ground-plan | Ground floor plan with the entrance opposite the garden across the court | Ground floor. | The entrance axis meets the open court. Utility and plant rooms occupy the service side; the principal living spaces face the garden.
+@ground-plan | Ground floor plan with the entrance opposite the garden across the court | Ground floor — earlier study. | The entrance axis meets the open court. Utility and plant rooms occupy the service side; the principal living spaces face the garden.
 
 ## first
 
-@first-plan | First floor plan at the same scale, with the hall void beside the court | First floor. | Four bedrooms occupy the perimeter, with bathrooms above the service side. Beside the court, an opening looks down into the entrance hall.
+@first-floor-development | Later first-floor corridor development with independent rear bedroom entrances and the stair opening unresolved | First floor — later development. | The garden-side corridor gives the two rear bedrooms separate entrances, without a walk-in wardrobe. This is the selected room arrangement, not a coordinated new house. The stair opening, wall construction and fitted doors remain unresolved.
 
 
 ## section
@@ -46,11 +46,11 @@ The hall and the court organise the house as places rather than simply circulati
 
 The court and service flank must earn their place by the same test. If a simpler arrangement gives better rooms and a safer, less burdensome water or maintenance route, the architecture should change. Additional engineering is not, by itself, a reason to retain the original plan.
 
-These plates record an earlier drawing set: 3.10 metres nominal clear height on both occupied levels, with a walk-in wardrobe. Later directions for 3.10/2.75-metre heights, no walk-in wardrobe and a detached wet-service pavilion are not incorporated. The intermediate floor construction and final heights remain unresolved. The pitched roof encloses an unoccupied void.
+The earlier sections show 3.10 metres nominal clear height on both levels. The later brief calls for 3.10 metres below and a flat 2.75 metres above, with a detached wet-service pavilion and a separately supported covered pedestrian connection. The first-floor study shows the new room arrangement alone. The roof form is under reconsideration; its void remains unoccupied. The later levels and pavilion are not yet represented in a coordinated drawing set.
 
 ## choices
 
-The pitched roof falls both inwards and outwards, placing an unusual obligation on the court. A north route for ordinary runoff and an east fallback beneath the dry gallery for a blocked north mouth are under study, but have not yet been reconciled with the plans shown here. The fallback must make a blockage visible, protect the dry approaches and lead water safely beyond the house. Until its final discharge, independence under failure and hydraulic performance are established, the court and site arrangement must not depend upon it.
+The pitched roof falls both inwards and outwards, placing an unusual obligation on the court. A garden-side route for ordinary runoff and a separate service-side fallback beneath the dry gallery for a blocked garden-side outlet are under study, but have not yet been reconciled with the plans shown here. The fallback must make a blockage visible, protect the dry approaches and lead water safely beyond the house. Until its final discharge, independence under failure and hydraulic performance are established, the court and site arrangement must not depend upon it.
 
 The floor illustrates how selective permanence can lead back to a familiar construction. The illustrated design retains conventional dry floors. A more elaborate removable platform, designed to accept different finishes, has not earned its additional depth, handling and reinstatement burden against the conventional alternative. The window arrangement illustrated earlier remains worth pursuing as a local intervention, with its support, handling, seals and performance still to be resolved. The architectural order does not require both choices to have the same degree of reversibility.
 
