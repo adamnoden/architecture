@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 42,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ad541a4f-ef4f-48a0-8767-a9998bb4fe12",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T04:03:58.000Z",
-  "heartbeatAt": "2026-12-26T06:06:58.000Z",
-  "expiresAt": "2026-12-26T09:06:58.000Z",
+  "heartbeatAt": "2026-12-26T06:07:01.000Z",
+  "expiresAt": "2026-12-26T06:07:01.000Z",
   "branch": "work/ias-room-lighting-g42-20261226",
   "note": "Sole coordinated IAS source qualification with CCR/HAD/RWT review. Ten implementation additions and actual producer replay. Physical and whole-route adoption held.",
   "predecessor": {
@@ -38,5 +38,7 @@
     "evidence": "PR #1885 head dc9f88d155cfcdbe0972ecfeecc72d1656fdf551 merged as 07fbbbb8876da363a599d38cd7f7a3e7c52d6183 at 06:06:36 UTC. Verified identical tree 924cb983d02b872ceb4d775b5085470b3a57fca1. 29 checks passed including 51895848692. Wick PASS 8084539682, RWT full bundle comparison 8084842180.",
     "next": "Fresh ordinary owner to qualify actual fitted tool, retention, cradle, support, independent isolation and global escape with HAD and STR before physical adoption.",
     "blocker": "X1150 +50/+239 fails -88.396597 mm. +180/+239 unadopted. Diameter 14 mouth insufficient. No physical closure."
-  }
+  },
+  "releasedAt": "2026-12-26T06:07:01.000Z",
+  "releaseReason": "handoff"
 }
