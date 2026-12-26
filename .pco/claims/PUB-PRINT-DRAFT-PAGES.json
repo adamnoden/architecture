@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PUB-PRINT-DRAFT-PAGES",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0aab801d-c007-4d18-8c76-269bd12902a3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T12:13:39.000Z",
-  "heartbeatAt": "2026-12-26T12:19:10.000Z",
-  "expiresAt": "2026-12-26T16:19:10.000Z",
+  "heartbeatAt": "2026-12-26T14:05:47.000Z",
+  "expiresAt": "2026-12-26T14:05:47.000Z",
   "branch": "work/pub-print-draft-pages-g2-20261226",
   "note": "Owner-directed verified Print Edition draft only. Combined reviewed source, preserve #1891 as provenance. No printing.",
   "predecessor": {
@@ -37,5 +37,7 @@
   "checkpoint": {
     "evidence": "PR #1892 at 23e56d267. 37 B5 pages, 13 plates, complete dry assembly and 17 controls passed.",
     "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
-  }
+  },
+  "releasedAt": "2026-12-26T14:05:47.000Z",
+  "releaseReason": "handoff"
 }
