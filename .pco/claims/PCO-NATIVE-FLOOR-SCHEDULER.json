@@ -1,23 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-SCHEDULER",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "63b239ec-ce27-4c69-86d3-9d0a054e6063",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "115a8303-fb19-4b6f-b13d-0340d45ffebe",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-26T21:32:34.135Z",
-  "heartbeatAt": "2026-12-26T23:22:41.000Z",
-  "expiresAt": "2026-12-26T23:22:41.000Z",
-  "checkpoint": {
-    "evidence": "PR #1896 exact f95377fa, 190 controls, validator, typecheck and projection equivalence passed.",
-    "next": "Verify exact review, protected checks, immediate preflight, merge readback and G1 handoff."
+  "claimedAt": "2026-12-26T23:25:36.000Z",
+  "heartbeatAt": "2026-12-26T23:25:36.000Z",
+  "expiresAt": "2026-12-27T03:25:36.000Z",
+  "branch": "work/pco-native-floor-scheduler-g2-20261226",
+  "note": "Explicit G2 for reviewed 46ac8047 opt-in scheduler and two Print provenance locks only. Serial default. No physics, public or protection change.",
+  "predecessor": {
+    "leaseId": "63b239ec-ce27-4c69-86d3-9d0a054e6063",
+    "generation": 1,
+    "branch": "work/pco-native-floor-scheduler-g1-20261226",
+    "pr": 1896,
+    "checkpoint": {
+      "evidence": "PR #1896 exact f95377fa, 190 controls, validator, typecheck and projection equivalence passed.",
+      "next": "Verify exact review, protected checks, immediate preflight, merge readback and G1 handoff."
+    }
   },
-  "branch": "work/pco-native-floor-scheduler-g1-20261226",
-  "note": "#1895 exceptional registration only, absent at aff385f7. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1896,
-  "releasedAt": "2026-12-26T23:22:41.000Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "63b239ec-ce27-4c69-86d3-9d0a054e6063",
+    "generation": 1,
+    "branch": "work/pco-native-floor-scheduler-g1-20261226",
+    "pr": 1896,
+    "checkpoint": {
+      "evidence": "PR #1896 exact f95377fa, 190 controls, validator, typecheck and projection equivalence passed.",
+      "next": "Verify exact review, protected checks, immediate preflight, merge readback and G1 handoff."
+    }
+  }
 }
