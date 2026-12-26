@@ -9,8 +9,8 @@
     "label": "had-house-service-territory-20261226"
   },
   "claimedAt": "2026-12-26T16:31:35.703Z",
-  "heartbeatAt": "2026-12-26T16:31:35.703Z",
-  "expiresAt": "2026-12-26T18:01:35.703Z",
+  "heartbeatAt": "2026-12-26T16:59:30.079Z",
+  "expiresAt": "2026-12-26T18:29:30.079Z",
   "branch": "work/had-house-service-territory-20261226",
   "note": "Owner-directed G110 successor on actual main; compare separated house-side service territories, preserve south bay/cassette/escape and RWT. No protected competition or merge.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "next": "Move indoor service reservation outside retained fan operation; qualify actual small fitted renewal module, support/capture and separately dry access; Wick review before any integration",
       "blocker": "Full gauge renewals negative, stationary-tail and fan-worker clash, platform/escape overlap, real independent site/receiving/fittings/load not evidenced; no operational acceptance"
     }
+  },
+  "checkpoint": {
+    "evidence": "0f4e129c2e847b3a977dc3fa32b5048e2c1aa2e1; tree 16c5d318c21793f83dfdef0f57c57149f3c72ccb; 29 G111 + 68 inherited native tests; source replay and typecheck; #1477 comment 8098407677",
+    "next": "Qualify actual whole former Plant wet-only allocation with relocated emitter branch; genuinely separate dry electrical/PV host and approach, actual fitted wet route/support/capture, independent cold/isolation/drain/receiving. Wick review before integration.",
+    "blocker": "Represented whole room conditional only after old vessel/control/task and emitter relocation; split/dry approaches fail; actual full fitted renewal, trunk, load, separate dry host and site/receiving unresolved. No acceptance."
   }
 }
