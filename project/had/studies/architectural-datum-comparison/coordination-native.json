@@ -1,0 +1,3377 @@
+{
+  "schema": "architectural-native-coordination/1",
+  "scope": "Existing technical stock and occupied geometry comparison only, not the selected corridor structural compile or physical acceptance",
+  "cases": [
+    {
+      "schema": "str-steel-precast-settings/9",
+      "first": 3575,
+      "wall": 3100,
+      "section": {
+        "availableOrdinaryFloorZoneMm": 475,
+        "requiredOrdinaryFloorZoneMm": 669.6,
+        "ordinaryMarginMm": -194.60000000000002,
+        "plankEndTopMm": 3445,
+        "plankEndBottomMm": 3245,
+        "topBearingSteelTopMm": 3235,
+        "deepestSteelBottomMm": 2975.4,
+        "portalSteelTopMm": 3454.6,
+        "portalSteelBottomMm": 3245,
+        "portalInsulatedSoffitMm": 2965,
+        "archClearanceMm": -100,
+        "portalToWallCapEnvelopeGapMm": null,
+        "portalPadstoneBedMm": 10,
+        "portalFinishAndSettingMarginMm": 15.400000000000091,
+        "capPortalConnectionAndThermalAccepted": false,
+        "ordinaryPlankGuideCamberMm": 20.262833333333333,
+        "guideCamberIsNotAnAcceptanceTolerance": true
+      },
+      "stair": {
+        "risers": 20,
+        "goingMm": 300,
+        "footprintXYWHMm": [
+          417.5,
+          4432.5,
+          2400,
+          4335
+        ],
+        "finishedFlightWidthBeforeRailMm": 1094,
+        "bearingAxesYMm": [
+          4332.5,
+          7257.5
+        ],
+        "flightCentreXMm": [
+          976.5,
+          2270.5
+        ],
+        "landingNorthAxisYMm": 8852.5,
+        "sourcePostXYWHMm": [
+          2817.5,
+          7132.5,
+          250,
+          250
+        ],
+        "westSillXYWHMm": [
+          262.5,
+          6200,
+          140,
+          2100
+        ],
+        "headerFloorTributaryMm": 542.5,
+        "finishedWestEdgeMm": 429.5,
+        "referenceWindowSillMm": 1750,
+        "referenceWindowHeadMm": 2850,
+        "referenceGuardBaseMm": 1725,
+        "westWindowYMm": [
+          6900,
+          7900
+        ],
+        "guardLegsYMm": [
+          7100,
+          7700
+        ],
+        "referenceGuardBasePlateXMm": [
+          292.5,
+          382.5
+        ],
+        "referenceGuardSubstrate": "ActualRC140sillbeamx262.5–402.5/y6200–8300; fullplate isBELOWframecill1750, no frame/masonryvolumeoverlap.",
+        "referenceWestSillZMm": [
+          1335,
+          1725
+        ],
+        "referenceUpperHeadroomMm": 2994,
+        "groundSupportTopMm": -180,
+        "upperWindowYMm": [
+          4100,
+          5100
+        ],
+        "upperWindowOuterCrownMm": 2965,
+        "allWestOpeningsYMm": [
+          [
+            1600,
+            2600
+          ],
+          [
+            4100,
+            5100
+          ],
+          [
+            6900,
+            7900
+          ],
+          [
+            9400,
+            10400
+          ]
+        ],
+        "westRoofTributaryMm": 1792.5,
+        "southWallExtentXMm": [
+          2817.5,
+          4800
+        ],
+        "southWallOpeningsXMm": [],
+        "southWallCoreYMm": [
+          2580,
+          2720
+        ],
+        "riseMm": 178.75,
+        "pitchDegrees": 30.787895268765027,
+        "twoRiseGoingMm": 657.5,
+        "privateStairDimensionScreen": true,
+        "finishedTrimmerClearanceMm": 26.34999999999991,
+        "headroomAndStructureAccepted": false,
+        "flight": {
+          "bearingSpanMm": 2925,
+          "widthMm": 1094,
+          "horizontalAreaEachM2": 3.19995,
+          "waistVerticalMm": 197.88886208200577,
+          "permanentKnM2": 8.081596552050144,
+          "variableKnM2": 3,
+          "ordinaryEndPermanentKn": 12.930352443366427,
+          "ordinaryEndVariableKn": 4.799925,
+          "upperEndDepthMm": 305,
+          "upperEndExtraDepthMm": 107.11113791799423,
+          "upperEndExtraPermanentKn": 0.8788468866171427,
+          "groundToeRequiredEndDepthMm": 145,
+          "endReinforcementAndBearingAccepted": false
+        },
+        "landing": {
+          "firstFflMm": 1787.5,
+          "deltaMm": 62.5,
+          "spanMm": 1595,
+          "areaM2": 4.16295,
+          "permanentKnM2": 5.5,
+          "steelTopMm": 1552.5,
+          "steelBottomMm": 1298.4
+        },
+        "post": {
+          "axisXYMm": [
+            2942.5,
+            7257.5
+          ],
+          "fireEnvelopeXYWHMm": [
+            2842.5,
+            7157.5,
+            200,
+            200
+          ],
+          "sourceTerritoryScreen": true,
+          "heightToBeamUndersideMm": 3155.4,
+          "permanentKn": 38.571764331651984,
+          "variableKn": 13.925658898596234,
+          "ultimateKn": 72.96037019562453,
+          "grossStressMpa": 20.37999167475546,
+          "pinnedEulerLoadKn": 2545.872528320625,
+          "stabilityConnectionsAndBaseAccepted": false
+        },
+        "window": {
+          "sillMm": 1812.5,
+          "headMm": 2850,
+          "heightLossMm": 62.5,
+          "guardBaseMm": 1787.5,
+          "guardUpstandAboveSteelMm": 235,
+          "sillSteelAndFireWidthMm": null,
+          "sourceCoreScreen": true,
+          "guardAndWindowAccepted": false
+        },
+        "limitedHeadrooms": {
+          "firstNoseUnderHeaderMm": 2777.15,
+          "upperArrivalBelowRaisedRoofMm": 2994,
+          "continuousHeadroomAccepted": false
+        },
+        "network": {
+          "memberIds": [
+            "stair-east-south",
+            "stair-east-north",
+            "stair-upper-header",
+            "stair-midlanding",
+            "study-north-cap"
+          ],
+          "externalReceivers": [
+            {
+              "id": "ground-flight-toe",
+              "permanentKn": 12.930352443366427,
+              "variableKn": 4.799925,
+              "ultimateKn": 24.655863298544677
+            },
+            {
+              "id": "landing-rear-wall-at-half-height",
+              "permanentKn": 11.4481125,
+              "variableKn": 6.244425000000001,
+              "ultimateKn": 24.821589375000002
+            },
+            {
+              "id": "straight-post-base",
+              "permanentKn": 38.571764331651984,
+              "variableKn": 13.925658898596234,
+              "ultimateKn": 72.96037019562453
+            },
+            {
+              "id": "stair-upper-header-to-west-lintel",
+              "permanentKn": 8.93403283013537,
+              "variableKn": 2.858857159528244,
+              "ultimateKn": 16.349230059975117
+            },
+            {
+              "id": "stair-east-south-wall-0",
+              "permanentKn": 31.530170496985097,
+              "variableKn": 10.74559050643499,
+              "ultimateKn": 58.684115930582365
+            },
+            {
+              "id": "stair-east-north-to-rear-wet-endplate",
+              "permanentKn": 3.141580258125453,
+              "variableKn": 1.0682658390336224,
+              "ultimateKn": 5.843532107019795
+            },
+            {
+              "id": "study-north-cap-wall-0",
+              "permanentKn": 14.79217852060889,
+              "variableKn": 5.270229623692862,
+              "ultimateKn": 27.874785438361293
+            },
+            {
+              "id": "stair-west-pad-underface",
+              "permanentKn": 20.148261658237956,
+              "variableKn": 8.01200260827719,
+              "ultimateKn": 39.218157151037026
+            }
+          ],
+          "totalPermanentKn": 141.49645303911117,
+          "totalVariableKn": 52.92495463556314,
+          "permanentBalanceResidualKn": 0,
+          "variableBalanceResidualKn": 0,
+          "fullHouseLoadPathAccepted": false
+        }
+      },
+      "diagnostics": [
+        {
+          "code": "REAR_ENDPLATE_RESISTANCE_AND_CONTACT_REQUIRED",
+          "message": "The paired endplate candidate relocates the stair reaction onto the UC. Bolt/weld/plate/local steel, plate-top floor contact, rotation, erection, fire and lower receiver resistance remain unqualified."
+        },
+        {
+          "code": "EAST_NS_PRODUCT_AND_MASONRY_REQUIRED",
+          "message": "Eastern NS units remove the long service cap. Actual upper wall portions are partitioned into spanning/product and direct remainders. Long-unit wall point loads, source service openings, crossed wall heads, direct bath pad and masonry/lintel/ground resistance remain unqualified."
+        },
+        {
+          "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
+          "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
+        },
+        {
+          "code": "FLOOR_ZONE_TOO_SHALLOW",
+          "message": "The ordinary top-bearing beam, precast and explicit allowances do not fit."
+        },
+        {
+          "code": "PORTAL_THERMAL_ARCH_CLASH",
+          "message": "The insulated beam envelope conflicts with the retained arch or its clearance allowance."
+        },
+        {
+          "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
+          "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
+        },
+        {
+          "code": "EAST_ARCH_LINTEL_GEOMETRY_FAIL",
+          "message": "The proposed lintel pads, fire envelope or retained arch clearance do not fit."
+        },
+        {
+          "code": "WEST_STAIR_LINTEL_GEOMETRY_FAIL",
+          "message": "The upper stair header is above a window; the proposed independent lintel pads, fire envelope or arch clearance do not fit."
+        },
+        {
+          "code": "EAST_ARCH_RECEIVER_CAPACITY_REQUIRED",
+          "message": "The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified."
+        },
+        {
+          "code": "PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED",
+          "message": "Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified."
+        },
+        {
+          "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
+          "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+        },
+        {
+          "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
+          "message": "The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities."
+        },
+        {
+          "code": "PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED",
+          "message": "Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified."
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-court: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-garden: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "rear-wet: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-west: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-east: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "bath-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-south: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-upper-header: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-midlanding: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "study-north-cap: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "east-arch-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-west-upper-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "service-spine-bridge: withheld-for-joint-edit"
+        },
+        {
+          "code": "CONNECTION_AND_STABILITY_UNQUALIFIED",
+          "message": "Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified."
+        },
+        {
+          "code": "SOURCE_HOUSE_NOT_ADOPTED",
+          "message": "This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services."
+        }
+      ],
+      "source": {
+        "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+        "caseDigest": "01d15eab727b2352233b7b56de7e35e60cfa4aff522e6ab7059a6a1f440c26a1",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "files": {
+          "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+          "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+          "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+          "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+          "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+          "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+          "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+          "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+          "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+          "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+          "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+          "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+          "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+          "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+          "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+          "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+          "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+          "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+          "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+          "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+          "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+          "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+          "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+          "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+          "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+          "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+          "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+          "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+          "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+          "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+          "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+          "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+          "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+          "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+          "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+        }
+      }
+    },
+    {
+      "schema": "str-steel-precast-settings/9",
+      "first": 3699,
+      "wall": 3100,
+      "section": {
+        "availableOrdinaryFloorZoneMm": 599,
+        "requiredOrdinaryFloorZoneMm": 669.6,
+        "ordinaryMarginMm": -70.60000000000002,
+        "plankEndTopMm": 3569,
+        "plankEndBottomMm": 3369,
+        "topBearingSteelTopMm": 3359,
+        "deepestSteelBottomMm": 3099.4,
+        "portalSteelTopMm": 3578.6,
+        "portalSteelBottomMm": 3369,
+        "portalInsulatedSoffitMm": 3089,
+        "archClearanceMm": 24,
+        "portalToWallCapEnvelopeGapMm": null,
+        "portalPadstoneBedMm": 10,
+        "portalFinishAndSettingMarginMm": 15.400000000000091,
+        "capPortalConnectionAndThermalAccepted": false,
+        "ordinaryPlankGuideCamberMm": 20.262833333333333,
+        "guideCamberIsNotAnAcceptanceTolerance": true
+      },
+      "stair": {
+        "risers": 20,
+        "goingMm": 300,
+        "footprintXYWHMm": [
+          417.5,
+          4432.5,
+          2400,
+          4335
+        ],
+        "finishedFlightWidthBeforeRailMm": 1094,
+        "bearingAxesYMm": [
+          4332.5,
+          7257.5
+        ],
+        "flightCentreXMm": [
+          976.5,
+          2270.5
+        ],
+        "landingNorthAxisYMm": 8852.5,
+        "sourcePostXYWHMm": [
+          2817.5,
+          7132.5,
+          250,
+          250
+        ],
+        "westSillXYWHMm": [
+          262.5,
+          6200,
+          140,
+          2100
+        ],
+        "headerFloorTributaryMm": 542.5,
+        "finishedWestEdgeMm": 429.5,
+        "referenceWindowSillMm": 1750,
+        "referenceWindowHeadMm": 2850,
+        "referenceGuardBaseMm": 1725,
+        "westWindowYMm": [
+          6900,
+          7900
+        ],
+        "guardLegsYMm": [
+          7100,
+          7700
+        ],
+        "referenceGuardBasePlateXMm": [
+          292.5,
+          382.5
+        ],
+        "referenceGuardSubstrate": "ActualRC140sillbeamx262.5–402.5/y6200–8300; fullplate isBELOWframecill1750, no frame/masonryvolumeoverlap.",
+        "referenceWestSillZMm": [
+          1335,
+          1725
+        ],
+        "referenceUpperHeadroomMm": 2994,
+        "groundSupportTopMm": -180,
+        "upperWindowYMm": [
+          4100,
+          5100
+        ],
+        "upperWindowOuterCrownMm": 2965,
+        "allWestOpeningsYMm": [
+          [
+            1600,
+            2600
+          ],
+          [
+            4100,
+            5100
+          ],
+          [
+            6900,
+            7900
+          ],
+          [
+            9400,
+            10400
+          ]
+        ],
+        "westRoofTributaryMm": 1792.5,
+        "southWallExtentXMm": [
+          2817.5,
+          4800
+        ],
+        "southWallOpeningsXMm": [],
+        "southWallCoreYMm": [
+          2580,
+          2720
+        ],
+        "riseMm": 184.95,
+        "pitchDegrees": 31.65383219393288,
+        "twoRiseGoingMm": 669.9,
+        "privateStairDimensionScreen": true,
+        "finishedTrimmerClearanceMm": 26.34999999999991,
+        "headroomAndStructureAccepted": false,
+        "flight": {
+          "bearingSpanMm": 2925,
+          "widthMm": 1094,
+          "horizontalAreaEachM2": 3.19995,
+          "waistVerticalMm": 199.71000982674855,
+          "permanentKnM2": 8.204625245668714,
+          "variableKnM2": 3,
+          "ordinaryEndPermanentKn": 13.1271952774388,
+          "ordinaryEndVariableKn": 4.799925,
+          "upperEndDepthMm": 305,
+          "upperEndExtraDepthMm": 105.28999017325145,
+          "upperEndExtraPermanentKn": 0.8639043693715283,
+          "groundToeRequiredEndDepthMm": 145,
+          "endReinforcementAndBearingAccepted": false
+        },
+        "landing": {
+          "firstFflMm": 1849.5,
+          "deltaMm": 124.5,
+          "spanMm": 1595,
+          "areaM2": 4.16295,
+          "permanentKnM2": 5.5,
+          "steelTopMm": 1614.5,
+          "steelBottomMm": 1360.4
+        },
+        "post": {
+          "axisXYMm": [
+            2942.5,
+            7257.5
+          ],
+          "fireEnvelopeXYWHMm": [
+            2842.5,
+            7157.5,
+            200,
+            200
+          ],
+          "sourceTerritoryScreen": true,
+          "heightToBeamUndersideMm": 3279.4,
+          "permanentKn": 38.848642318493404,
+          "variableKn": 13.925658898596234,
+          "ultimateKn": 73.33415547786045,
+          "grossStressMpa": 20.4844009714694,
+          "pinnedEulerLoadKn": 2356.984423845149,
+          "stabilityConnectionsAndBaseAccepted": false
+        },
+        "window": {
+          "sillMm": 1874.5,
+          "headMm": 2850,
+          "heightLossMm": 124.5,
+          "guardBaseMm": 1849.5,
+          "guardUpstandAboveSteelMm": 235,
+          "sillSteelAndFireWidthMm": null,
+          "sourceCoreScreen": true,
+          "guardAndWindowAccepted": false
+        },
+        "limitedHeadrooms": {
+          "firstNoseUnderHeaderMm": 2894.9500000000003,
+          "upperArrivalBelowRaisedRoofMm": 2994,
+          "continuousHeadroomAccepted": false
+        },
+        "network": {
+          "memberIds": [
+            "stair-east-south",
+            "stair-east-north",
+            "stair-upper-header",
+            "stair-midlanding",
+            "study-north-cap"
+          ],
+          "externalReceivers": [
+            {
+              "id": "ground-flight-toe",
+              "permanentKn": 13.1271952774388,
+              "variableKn": 4.799925,
+              "ultimateKn": 24.92160112454238
+            },
+            {
+              "id": "landing-rear-wall-at-half-height",
+              "permanentKn": 11.4481125,
+              "variableKn": 6.244425000000001,
+              "ultimateKn": 24.821589375000002
+            },
+            {
+              "id": "straight-post-base",
+              "permanentKn": 38.848642318493404,
+              "variableKn": 13.925658898596234,
+              "ultimateKn": 73.33415547786045
+            },
+            {
+              "id": "stair-upper-header-to-west-lintel",
+              "permanentKn": 8.981170787602576,
+              "variableKn": 2.858857159528244,
+              "ultimateKn": 16.412866302555845
+            },
+            {
+              "id": "stair-east-south-wall-0",
+              "permanentKn": 31.616208756065635,
+              "variableKn": 10.74559050643499,
+              "ultimateKn": 58.80026758034109
+            },
+            {
+              "id": "stair-east-north-to-rear-wet-endplate",
+              "permanentKn": 3.141580258125453,
+              "variableKn": 1.0682658390336224,
+              "ultimateKn": 5.843532107019795
+            },
+            {
+              "id": "study-north-cap-wall-0",
+              "permanentKn": 14.79217852060889,
+              "variableKn": 5.270229623692862,
+              "ultimateKn": 27.874785438361293
+            },
+            {
+              "id": "stair-west-pad-underface",
+              "permanentKn": 20.347975403820307,
+              "variableKn": 8.01200260827719,
+              "ultimateKn": 39.4877707075732
+            }
+          ],
+          "totalPermanentKn": 142.30306382215505,
+          "totalVariableKn": 52.92495463556314,
+          "permanentBalanceResidualKn": 0,
+          "variableBalanceResidualKn": 0,
+          "fullHouseLoadPathAccepted": false
+        }
+      },
+      "diagnostics": [
+        {
+          "code": "REAR_ENDPLATE_RESISTANCE_AND_CONTACT_REQUIRED",
+          "message": "The paired endplate candidate relocates the stair reaction onto the UC. Bolt/weld/plate/local steel, plate-top floor contact, rotation, erection, fire and lower receiver resistance remain unqualified."
+        },
+        {
+          "code": "EAST_NS_PRODUCT_AND_MASONRY_REQUIRED",
+          "message": "Eastern NS units remove the long service cap. Actual upper wall portions are partitioned into spanning/product and direct remainders. Long-unit wall point loads, source service openings, crossed wall heads, direct bath pad and masonry/lintel/ground resistance remain unqualified."
+        },
+        {
+          "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
+          "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
+        },
+        {
+          "code": "FLOOR_ZONE_TOO_SHALLOW",
+          "message": "The ordinary top-bearing beam, precast and explicit allowances do not fit."
+        },
+        {
+          "code": "PORTAL_THERMAL_ARCH_CLASH",
+          "message": "The insulated beam envelope conflicts with the retained arch or its clearance allowance."
+        },
+        {
+          "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
+          "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
+        },
+        {
+          "code": "EAST_ARCH_LINTEL_GEOMETRY_FAIL",
+          "message": "The proposed lintel pads, fire envelope or retained arch clearance do not fit."
+        },
+        {
+          "code": "EAST_ARCH_RECEIVER_CAPACITY_REQUIRED",
+          "message": "The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified."
+        },
+        {
+          "code": "PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED",
+          "message": "Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified."
+        },
+        {
+          "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
+          "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+        },
+        {
+          "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
+          "message": "The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities."
+        },
+        {
+          "code": "PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED",
+          "message": "Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified."
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-court: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-garden: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "rear-wet: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-west: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-east: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "bath-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-south: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-upper-header: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-midlanding: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "study-north-cap: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "east-arch-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-west-upper-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "service-spine-bridge: withheld-for-joint-edit"
+        },
+        {
+          "code": "CONNECTION_AND_STABILITY_UNQUALIFIED",
+          "message": "Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified."
+        },
+        {
+          "code": "SOURCE_HOUSE_NOT_ADOPTED",
+          "message": "This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services."
+        }
+      ],
+      "source": {
+        "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+        "caseDigest": "194988f49e668dd2a6c2bec02de3a7524e166bccfee204fc543dc9dbd72c1621",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "files": {
+          "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+          "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+          "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+          "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+          "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+          "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+          "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+          "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+          "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+          "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+          "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+          "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+          "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+          "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+          "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+          "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+          "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+          "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+          "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+          "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+          "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+          "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+          "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+          "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+          "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+          "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+          "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+          "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+          "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+          "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+          "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+          "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+          "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+          "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+          "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+        }
+      }
+    },
+    {
+      "schema": "str-steel-precast-settings/9",
+      "first": 3700,
+      "wall": 3100,
+      "section": {
+        "availableOrdinaryFloorZoneMm": 600,
+        "requiredOrdinaryFloorZoneMm": 669.6,
+        "ordinaryMarginMm": -69.60000000000002,
+        "plankEndTopMm": 3570,
+        "plankEndBottomMm": 3370,
+        "topBearingSteelTopMm": 3360,
+        "deepestSteelBottomMm": 3100.4,
+        "portalSteelTopMm": 3579.6,
+        "portalSteelBottomMm": 3370,
+        "portalInsulatedSoffitMm": 3090,
+        "archClearanceMm": 25,
+        "portalToWallCapEnvelopeGapMm": null,
+        "portalPadstoneBedMm": 10,
+        "portalFinishAndSettingMarginMm": 15.400000000000091,
+        "capPortalConnectionAndThermalAccepted": false,
+        "ordinaryPlankGuideCamberMm": 20.262833333333333,
+        "guideCamberIsNotAnAcceptanceTolerance": true
+      },
+      "stair": {
+        "risers": 20,
+        "goingMm": 300,
+        "footprintXYWHMm": [
+          417.5,
+          4432.5,
+          2400,
+          4335
+        ],
+        "finishedFlightWidthBeforeRailMm": 1094,
+        "bearingAxesYMm": [
+          4332.5,
+          7257.5
+        ],
+        "flightCentreXMm": [
+          976.5,
+          2270.5
+        ],
+        "landingNorthAxisYMm": 8852.5,
+        "sourcePostXYWHMm": [
+          2817.5,
+          7132.5,
+          250,
+          250
+        ],
+        "westSillXYWHMm": [
+          262.5,
+          6200,
+          140,
+          2100
+        ],
+        "headerFloorTributaryMm": 542.5,
+        "finishedWestEdgeMm": 429.5,
+        "referenceWindowSillMm": 1750,
+        "referenceWindowHeadMm": 2850,
+        "referenceGuardBaseMm": 1725,
+        "westWindowYMm": [
+          6900,
+          7900
+        ],
+        "guardLegsYMm": [
+          7100,
+          7700
+        ],
+        "referenceGuardBasePlateXMm": [
+          292.5,
+          382.5
+        ],
+        "referenceGuardSubstrate": "ActualRC140sillbeamx262.5–402.5/y6200–8300; fullplate isBELOWframecill1750, no frame/masonryvolumeoverlap.",
+        "referenceWestSillZMm": [
+          1335,
+          1725
+        ],
+        "referenceUpperHeadroomMm": 2994,
+        "groundSupportTopMm": -180,
+        "upperWindowYMm": [
+          4100,
+          5100
+        ],
+        "upperWindowOuterCrownMm": 2965,
+        "allWestOpeningsYMm": [
+          [
+            1600,
+            2600
+          ],
+          [
+            4100,
+            5100
+          ],
+          [
+            6900,
+            7900
+          ],
+          [
+            9400,
+            10400
+          ]
+        ],
+        "westRoofTributaryMm": 1792.5,
+        "southWallExtentXMm": [
+          2817.5,
+          4800
+        ],
+        "southWallOpeningsXMm": [],
+        "southWallCoreYMm": [
+          2580,
+          2720
+        ],
+        "riseMm": 185,
+        "pitchDegrees": 31.6607510966366,
+        "twoRiseGoingMm": 670,
+        "privateStairDimensionScreen": true,
+        "finishedTrimmerClearanceMm": 26.34999999999991,
+        "headroomAndStructureAccepted": false,
+        "flight": {
+          "bearingSpanMm": 2925,
+          "widthMm": 1094,
+          "horizontalAreaEachM2": 3.19995,
+          "waistVerticalMm": 199.72488021720724,
+          "permanentKnM2": 8.20562200543018,
+          "variableKnM2": 3,
+          "ordinaryEndPermanentKn": 13.128790068138153,
+          "ordinaryEndVariableKn": 4.799925,
+          "upperEndDepthMm": 305,
+          "upperEndExtraDepthMm": 105.27511978279276,
+          "upperEndExtraPermanentKn": 0.8637823578178145,
+          "groundToeRequiredEndDepthMm": 145,
+          "endReinforcementAndBearingAccepted": false
+        },
+        "landing": {
+          "firstFflMm": 1850,
+          "deltaMm": 125,
+          "spanMm": 1595,
+          "areaM2": 4.16295,
+          "permanentKnM2": 5.5,
+          "steelTopMm": 1615,
+          "steelBottomMm": 1360.9
+        },
+        "post": {
+          "axisXYMm": [
+            2942.5,
+            7257.5
+          ],
+          "fireEnvelopeXYWHMm": [
+            2842.5,
+            7157.5,
+            200,
+            200
+          ],
+          "sourceTerritoryScreen": true,
+          "heightToBeamUndersideMm": 3280.4,
+          "permanentKn": 38.85088398558448,
+          "variableKn": 13.925658898596234,
+          "ultimateKn": 73.3371817284334,
+          "grossStressMpa": 20.4852462928585,
+          "pinnedEulerLoadKn": 2355.5476324957713,
+          "stabilityConnectionsAndBaseAccepted": false
+        },
+        "window": {
+          "sillMm": 1875,
+          "headMm": 2850,
+          "heightLossMm": 125,
+          "guardBaseMm": 1850,
+          "guardUpstandAboveSteelMm": 235,
+          "sillSteelAndFireWidthMm": null,
+          "sourceCoreScreen": true,
+          "guardAndWindowAccepted": false
+        },
+        "limitedHeadrooms": {
+          "firstNoseUnderHeaderMm": 2895.9,
+          "upperArrivalBelowRaisedRoofMm": 2994,
+          "continuousHeadroomAccepted": false
+        },
+        "network": {
+          "memberIds": [
+            "stair-east-south",
+            "stair-east-north",
+            "stair-upper-header",
+            "stair-midlanding",
+            "study-north-cap"
+          ],
+          "externalReceivers": [
+            {
+              "id": "ground-flight-toe",
+              "permanentKn": 13.128790068138153,
+              "variableKn": 4.799925,
+              "ultimateKn": 24.923754091986506
+            },
+            {
+              "id": "landing-rear-wall-at-half-height",
+              "permanentKn": 11.4481125,
+              "variableKn": 6.244425000000001,
+              "ultimateKn": 24.821589375000002
+            },
+            {
+              "id": "straight-post-base",
+              "permanentKn": 38.85088398558448,
+              "variableKn": 13.925658898596234,
+              "ultimateKn": 73.3371817284334
+            },
+            {
+              "id": "stair-upper-header-to-west-lintel",
+              "permanentKn": 8.981552459693402,
+              "variableKn": 2.858857159528244,
+              "ultimateKn": 16.41338155987846
+            },
+            {
+              "id": "stair-east-south-wall-0",
+              "permanentKn": 31.616905400638267,
+              "variableKn": 10.74559050643499,
+              "ultimateKn": 58.80120805051415
+            },
+            {
+              "id": "stair-east-north-to-rear-wet-endplate",
+              "permanentKn": 3.141580258125453,
+              "variableKn": 1.0682658390336224,
+              "ultimateKn": 5.843532107019795
+            },
+            {
+              "id": "study-north-cap-wall-0",
+              "permanentKn": 14.79217852060889,
+              "variableKn": 5.270229623692862,
+              "ultimateKn": 27.874785438361293
+            },
+            {
+              "id": "stair-west-pad-underface",
+              "permanentKn": 20.349593441610118,
+              "variableKn": 8.01200260827719,
+              "ultimateKn": 39.489955058589445
+            }
+          ],
+          "totalPermanentKn": 142.30959663439876,
+          "totalVariableKn": 52.92495463556314,
+          "permanentBalanceResidualKn": 0,
+          "variableBalanceResidualKn": 0,
+          "fullHouseLoadPathAccepted": false
+        }
+      },
+      "diagnostics": [
+        {
+          "code": "REAR_ENDPLATE_RESISTANCE_AND_CONTACT_REQUIRED",
+          "message": "The paired endplate candidate relocates the stair reaction onto the UC. Bolt/weld/plate/local steel, plate-top floor contact, rotation, erection, fire and lower receiver resistance remain unqualified."
+        },
+        {
+          "code": "EAST_NS_PRODUCT_AND_MASONRY_REQUIRED",
+          "message": "Eastern NS units remove the long service cap. Actual upper wall portions are partitioned into spanning/product and direct remainders. Long-unit wall point loads, source service openings, crossed wall heads, direct bath pad and masonry/lintel/ground resistance remain unqualified."
+        },
+        {
+          "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
+          "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
+        },
+        {
+          "code": "FLOOR_ZONE_TOO_SHALLOW",
+          "message": "The ordinary top-bearing beam, precast and explicit allowances do not fit."
+        },
+        {
+          "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
+          "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
+        },
+        {
+          "code": "EAST_ARCH_LINTEL_GEOMETRY_FAIL",
+          "message": "The proposed lintel pads, fire envelope or retained arch clearance do not fit."
+        },
+        {
+          "code": "EAST_ARCH_RECEIVER_CAPACITY_REQUIRED",
+          "message": "The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified."
+        },
+        {
+          "code": "PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED",
+          "message": "Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified."
+        },
+        {
+          "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
+          "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+        },
+        {
+          "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
+          "message": "The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities."
+        },
+        {
+          "code": "PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED",
+          "message": "Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified."
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-court: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-garden: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "rear-wet: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-west: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-east: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "bath-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-south: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-upper-header: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-midlanding: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "study-north-cap: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "east-arch-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-west-upper-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "service-spine-bridge: withheld-for-joint-edit"
+        },
+        {
+          "code": "CONNECTION_AND_STABILITY_UNQUALIFIED",
+          "message": "Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified."
+        },
+        {
+          "code": "SOURCE_HOUSE_NOT_ADOPTED",
+          "message": "This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services."
+        }
+      ],
+      "source": {
+        "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+        "caseDigest": "4119308afcbb8a0339d3f640737ff517201f40f6d4a1f0042c75c0e762fd9999",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "files": {
+          "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+          "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+          "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+          "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+          "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+          "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+          "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+          "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+          "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+          "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+          "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+          "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+          "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+          "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+          "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+          "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+          "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+          "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+          "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+          "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+          "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+          "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+          "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+          "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+          "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+          "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+          "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+          "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+          "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+          "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+          "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+          "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+          "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+          "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+          "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+        }
+      }
+    },
+    {
+      "schema": "str-steel-precast-settings/9",
+      "first": 3769,
+      "wall": 3100,
+      "section": {
+        "availableOrdinaryFloorZoneMm": 669,
+        "requiredOrdinaryFloorZoneMm": 669.6,
+        "ordinaryMarginMm": -0.6000000000000227,
+        "plankEndTopMm": 3639,
+        "plankEndBottomMm": 3439,
+        "topBearingSteelTopMm": 3429,
+        "deepestSteelBottomMm": 3169.4,
+        "portalSteelTopMm": 3648.6,
+        "portalSteelBottomMm": 3439,
+        "portalInsulatedSoffitMm": 3159,
+        "archClearanceMm": 94,
+        "portalToWallCapEnvelopeGapMm": null,
+        "portalPadstoneBedMm": 10,
+        "portalFinishAndSettingMarginMm": 15.400000000000091,
+        "capPortalConnectionAndThermalAccepted": false,
+        "ordinaryPlankGuideCamberMm": 20.262833333333333,
+        "guideCamberIsNotAnAcceptanceTolerance": true
+      },
+      "stair": {
+        "risers": 20,
+        "goingMm": 300,
+        "footprintXYWHMm": [
+          417.5,
+          4432.5,
+          2400,
+          4335
+        ],
+        "finishedFlightWidthBeforeRailMm": 1094,
+        "bearingAxesYMm": [
+          4332.5,
+          7257.5
+        ],
+        "flightCentreXMm": [
+          976.5,
+          2270.5
+        ],
+        "landingNorthAxisYMm": 8852.5,
+        "sourcePostXYWHMm": [
+          2817.5,
+          7132.5,
+          250,
+          250
+        ],
+        "westSillXYWHMm": [
+          262.5,
+          6200,
+          140,
+          2100
+        ],
+        "headerFloorTributaryMm": 542.5,
+        "finishedWestEdgeMm": 429.5,
+        "referenceWindowSillMm": 1750,
+        "referenceWindowHeadMm": 2850,
+        "referenceGuardBaseMm": 1725,
+        "westWindowYMm": [
+          6900,
+          7900
+        ],
+        "guardLegsYMm": [
+          7100,
+          7700
+        ],
+        "referenceGuardBasePlateXMm": [
+          292.5,
+          382.5
+        ],
+        "referenceGuardSubstrate": "ActualRC140sillbeamx262.5–402.5/y6200–8300; fullplate isBELOWframecill1750, no frame/masonryvolumeoverlap.",
+        "referenceWestSillZMm": [
+          1335,
+          1725
+        ],
+        "referenceUpperHeadroomMm": 2994,
+        "groundSupportTopMm": -180,
+        "upperWindowYMm": [
+          4100,
+          5100
+        ],
+        "upperWindowOuterCrownMm": 2965,
+        "allWestOpeningsYMm": [
+          [
+            1600,
+            2600
+          ],
+          [
+            4100,
+            5100
+          ],
+          [
+            6900,
+            7900
+          ],
+          [
+            9400,
+            10400
+          ]
+        ],
+        "westRoofTributaryMm": 1792.5,
+        "southWallExtentXMm": [
+          2817.5,
+          4800
+        ],
+        "southWallOpeningsXMm": [],
+        "southWallCoreYMm": [
+          2580,
+          2720
+        ],
+        "riseMm": 188.45,
+        "pitchDegrees": 32.13566884613519,
+        "twoRiseGoingMm": 676.9,
+        "privateStairDimensionScreen": true,
+        "finishedTrimmerClearanceMm": 26.34999999999991,
+        "headroomAndStructureAccepted": false,
+        "flight": {
+          "bearingSpanMm": 2925,
+          "widthMm": 1094,
+          "horizontalAreaEachM2": 3.19995,
+          "waistVerticalMm": 200.7579341797258,
+          "permanentKnM2": 8.274573354493146,
+          "variableKnM2": 3,
+          "ordinaryEndPermanentKn": 13.239110502855171,
+          "ordinaryEndVariableKn": 4.799925,
+          "upperEndDepthMm": 305,
+          "upperEndExtraDepthMm": 104.2420658202742,
+          "upperEndExtraPermanentKn": 0.8553061500553498,
+          "groundToeRequiredEndDepthMm": 145,
+          "endReinforcementAndBearingAccepted": false
+        },
+        "landing": {
+          "firstFflMm": 1884.5,
+          "deltaMm": 159.5,
+          "spanMm": 1595,
+          "areaM2": 4.16295,
+          "permanentKnM2": 5.5,
+          "steelTopMm": 1649.5,
+          "steelBottomMm": 1395.4
+        },
+        "post": {
+          "axisXYMm": [
+            2942.5,
+            7257.5
+          ],
+          "fireEnvelopeXYWHMm": [
+            2842.5,
+            7157.5,
+            200,
+            200
+          ],
+          "sourceTerritoryScreen": true,
+          "heightToBeamUndersideMm": 3349.4,
+          "permanentKn": 39.00589341605082,
+          "variableKn": 13.925658898596234,
+          "ultimateKn": 73.54644445956296,
+          "grossStressMpa": 20.543699569710327,
+          "pinnedEulerLoadKn": 2259.495419156556,
+          "stabilityConnectionsAndBaseAccepted": false
+        },
+        "window": {
+          "sillMm": 1909.5,
+          "headMm": 2850,
+          "heightLossMm": 159.5,
+          "guardBaseMm": 1884.5,
+          "guardUpstandAboveSteelMm": 235,
+          "sillSteelAndFireWidthMm": null,
+          "sourceCoreScreen": true,
+          "guardAndWindowAccepted": false
+        },
+        "limitedHeadrooms": {
+          "firstNoseUnderHeaderMm": 2961.4500000000003,
+          "upperArrivalBelowRaisedRoofMm": 2994,
+          "continuousHeadroomAccepted": false
+        },
+        "network": {
+          "memberIds": [
+            "stair-east-south",
+            "stair-east-north",
+            "stair-upper-header",
+            "stair-midlanding",
+            "study-north-cap"
+          ],
+          "externalReceivers": [
+            {
+              "id": "ground-flight-toe",
+              "permanentKn": 13.239110502855171,
+              "variableKn": 4.799925,
+              "ultimateKn": 25.07268667885448
+            },
+            {
+              "id": "landing-rear-wall-at-half-height",
+              "permanentKn": 11.4481125,
+              "variableKn": 6.244425000000001,
+              "ultimateKn": 24.821589375000002
+            },
+            {
+              "id": "straight-post-base",
+              "permanentKn": 39.00589341605082,
+              "variableKn": 13.925658898596234,
+              "ultimateKn": 73.54644445956296
+            },
+            {
+              "id": "stair-upper-header-to-west-lintel",
+              "permanentKn": 9.007946002058627,
+              "variableKn": 2.858857159528244,
+              "ultimateKn": 16.449012842071514
+            },
+            {
+              "id": "stair-east-south-wall-0",
+              "permanentKn": 31.665080047103405,
+              "variableKn": 10.74559050643499,
+              "ultimateKn": 58.86624382324208
+            },
+            {
+              "id": "stair-east-north-to-rear-wet-endplate",
+              "permanentKn": 3.141580258125453,
+              "variableKn": 1.0682658390336224,
+              "ultimateKn": 5.843532107019795
+            },
+            {
+              "id": "study-north-cap-wall-0",
+              "permanentKn": 14.79217852060889,
+              "variableKn": 5.270229623692862,
+              "ultimateKn": 27.874785438361293
+            },
+            {
+              "id": "stair-west-pad-underface",
+              "permanentKn": 20.46152152770201,
+              "variableKn": 8.01200260827719,
+              "ultimateKn": 39.6410579748135
+            }
+          ],
+          "totalPermanentKn": 142.76142277450438,
+          "totalVariableKn": 52.92495463556314,
+          "permanentBalanceResidualKn": 0,
+          "variableBalanceResidualKn": 0,
+          "fullHouseLoadPathAccepted": false
+        }
+      },
+      "diagnostics": [
+        {
+          "code": "REAR_ENDPLATE_RESISTANCE_AND_CONTACT_REQUIRED",
+          "message": "The paired endplate candidate relocates the stair reaction onto the UC. Bolt/weld/plate/local steel, plate-top floor contact, rotation, erection, fire and lower receiver resistance remain unqualified."
+        },
+        {
+          "code": "EAST_NS_PRODUCT_AND_MASONRY_REQUIRED",
+          "message": "Eastern NS units remove the long service cap. Actual upper wall portions are partitioned into spanning/product and direct remainders. Long-unit wall point loads, source service openings, crossed wall heads, direct bath pad and masonry/lintel/ground resistance remain unqualified."
+        },
+        {
+          "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
+          "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
+        },
+        {
+          "code": "FLOOR_ZONE_TOO_SHALLOW",
+          "message": "The ordinary top-bearing beam, precast and explicit allowances do not fit."
+        },
+        {
+          "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
+          "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
+        },
+        {
+          "code": "EAST_ARCH_RECEIVER_CAPACITY_REQUIRED",
+          "message": "The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified."
+        },
+        {
+          "code": "PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED",
+          "message": "Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified."
+        },
+        {
+          "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
+          "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+        },
+        {
+          "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
+          "message": "The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities."
+        },
+        {
+          "code": "PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED",
+          "message": "Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified."
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-court: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-garden: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "rear-wet: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-west: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-east: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "bath-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-south: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-upper-header: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-midlanding: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "study-north-cap: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "east-arch-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-west-upper-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "service-spine-bridge: withheld-for-joint-edit"
+        },
+        {
+          "code": "CONNECTION_AND_STABILITY_UNQUALIFIED",
+          "message": "Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified."
+        },
+        {
+          "code": "SOURCE_HOUSE_NOT_ADOPTED",
+          "message": "This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services."
+        }
+      ],
+      "source": {
+        "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+        "caseDigest": "997b07dddb7dccb4d707e84753a6ffbade6f7a6f736e6496940c6635cb1131f0",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "files": {
+          "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+          "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+          "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+          "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+          "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+          "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+          "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+          "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+          "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+          "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+          "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+          "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+          "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+          "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+          "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+          "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+          "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+          "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+          "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+          "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+          "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+          "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+          "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+          "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+          "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+          "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+          "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+          "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+          "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+          "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+          "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+          "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+          "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+          "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+          "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+        }
+      }
+    },
+    {
+      "schema": "str-steel-precast-settings/9",
+      "first": 3770,
+      "wall": 3100,
+      "section": {
+        "availableOrdinaryFloorZoneMm": 670,
+        "requiredOrdinaryFloorZoneMm": 669.6,
+        "ordinaryMarginMm": 0.39999999999997726,
+        "plankEndTopMm": 3640,
+        "plankEndBottomMm": 3440,
+        "topBearingSteelTopMm": 3430,
+        "deepestSteelBottomMm": 3170.4,
+        "portalSteelTopMm": 3649.6,
+        "portalSteelBottomMm": 3440,
+        "portalInsulatedSoffitMm": 3160,
+        "archClearanceMm": 95,
+        "portalToWallCapEnvelopeGapMm": null,
+        "portalPadstoneBedMm": 10,
+        "portalFinishAndSettingMarginMm": 15.400000000000091,
+        "capPortalConnectionAndThermalAccepted": false,
+        "ordinaryPlankGuideCamberMm": 20.262833333333333,
+        "guideCamberIsNotAnAcceptanceTolerance": true
+      },
+      "stair": {
+        "risers": 20,
+        "goingMm": 300,
+        "footprintXYWHMm": [
+          417.5,
+          4432.5,
+          2400,
+          4335
+        ],
+        "finishedFlightWidthBeforeRailMm": 1094,
+        "bearingAxesYMm": [
+          4332.5,
+          7257.5
+        ],
+        "flightCentreXMm": [
+          976.5,
+          2270.5
+        ],
+        "landingNorthAxisYMm": 8852.5,
+        "sourcePostXYWHMm": [
+          2817.5,
+          7132.5,
+          250,
+          250
+        ],
+        "westSillXYWHMm": [
+          262.5,
+          6200,
+          140,
+          2100
+        ],
+        "headerFloorTributaryMm": 542.5,
+        "finishedWestEdgeMm": 429.5,
+        "referenceWindowSillMm": 1750,
+        "referenceWindowHeadMm": 2850,
+        "referenceGuardBaseMm": 1725,
+        "westWindowYMm": [
+          6900,
+          7900
+        ],
+        "guardLegsYMm": [
+          7100,
+          7700
+        ],
+        "referenceGuardBasePlateXMm": [
+          292.5,
+          382.5
+        ],
+        "referenceGuardSubstrate": "ActualRC140sillbeamx262.5–402.5/y6200–8300; fullplate isBELOWframecill1750, no frame/masonryvolumeoverlap.",
+        "referenceWestSillZMm": [
+          1335,
+          1725
+        ],
+        "referenceUpperHeadroomMm": 2994,
+        "groundSupportTopMm": -180,
+        "upperWindowYMm": [
+          4100,
+          5100
+        ],
+        "upperWindowOuterCrownMm": 2965,
+        "allWestOpeningsYMm": [
+          [
+            1600,
+            2600
+          ],
+          [
+            4100,
+            5100
+          ],
+          [
+            6900,
+            7900
+          ],
+          [
+            9400,
+            10400
+          ]
+        ],
+        "westRoofTributaryMm": 1792.5,
+        "southWallExtentXMm": [
+          2817.5,
+          4800
+        ],
+        "southWallOpeningsXMm": [],
+        "southWallCoreYMm": [
+          2580,
+          2720
+        ],
+        "riseMm": 188.5,
+        "pitchDegrees": 32.142515701984756,
+        "twoRiseGoingMm": 677,
+        "privateStairDimensionScreen": true,
+        "finishedTrimmerClearanceMm": 26.34999999999991,
+        "headroomAndStructureAccepted": false,
+        "flight": {
+          "bearingSpanMm": 2925,
+          "widthMm": 1094,
+          "horizontalAreaEachM2": 3.19995,
+          "waistVerticalMm": 200.77300684548655,
+          "permanentKnM2": 8.275575171137163,
+          "variableKnM2": 3,
+          "ordinaryEndPermanentKn": 13.240713384440182,
+          "ordinaryEndVariableKn": 4.799925,
+          "upperEndDepthMm": 305,
+          "upperEndExtraDepthMm": 104.22699315451345,
+          "upperEndExtraPermanentKn": 0.8551824788327828,
+          "groundToeRequiredEndDepthMm": 145,
+          "endReinforcementAndBearingAccepted": false
+        },
+        "landing": {
+          "firstFflMm": 1885,
+          "deltaMm": 160,
+          "spanMm": 1595,
+          "areaM2": 4.16295,
+          "permanentKnM2": 5.5,
+          "steelTopMm": 1650,
+          "steelBottomMm": 1395.9
+        },
+        "post": {
+          "axisXYMm": [
+            2942.5,
+            7257.5
+          ],
+          "fireEnvelopeXYWHMm": [
+            2842.5,
+            7157.5,
+            200,
+            200
+          ],
+          "sourceTerritoryScreen": true,
+          "heightToBeamUndersideMm": 3350.4,
+          "permanentKn": 39.008144750270425,
+          "variableKn": 13.925658898596234,
+          "ultimateKn": 73.54948376075943,
+          "grossStressMpa": 20.54454853652498,
+          "pinnedEulerLoadKn": 2258.146829005352,
+          "stabilityConnectionsAndBaseAccepted": false
+        },
+        "window": {
+          "sillMm": 1910,
+          "headMm": 2850,
+          "heightLossMm": 160,
+          "guardBaseMm": 1885,
+          "guardUpstandAboveSteelMm": 235,
+          "sillSteelAndFireWidthMm": null,
+          "sourceCoreScreen": true,
+          "guardAndWindowAccepted": false
+        },
+        "limitedHeadrooms": {
+          "firstNoseUnderHeaderMm": 2962.4,
+          "upperArrivalBelowRaisedRoofMm": 2994,
+          "continuousHeadroomAccepted": false
+        },
+        "network": {
+          "memberIds": [
+            "stair-east-south",
+            "stair-east-north",
+            "stair-upper-header",
+            "stair-midlanding",
+            "study-north-cap"
+          ],
+          "externalReceivers": [
+            {
+              "id": "ground-flight-toe",
+              "permanentKn": 13.240713384440182,
+              "variableKn": 4.799925,
+              "ultimateKn": 25.074850568994247
+            },
+            {
+              "id": "landing-rear-wall-at-half-height",
+              "permanentKn": 11.4481125,
+              "variableKn": 6.244425000000001,
+              "ultimateKn": 24.821589375000002
+            },
+            {
+              "id": "straight-post-base",
+              "permanentKn": 39.008144750270425,
+              "variableKn": 13.925658898596234,
+              "ultimateKn": 73.54948376075943
+            },
+            {
+              "id": "stair-upper-header-to-west-lintel",
+              "permanentKn": 9.008329355717914,
+              "variableKn": 2.858857159528244,
+              "ultimateKn": 16.44953036951155
+            },
+            {
+              "id": "stair-east-south-wall-0",
+              "permanentKn": 31.66577976094825,
+              "variableKn": 10.74559050643499,
+              "ultimateKn": 58.86718843693262
+            },
+            {
+              "id": "stair-east-north-to-rear-wet-endplate",
+              "permanentKn": 3.141580258125453,
+              "variableKn": 1.0682658390336224,
+              "ultimateKn": 5.843532107019795
+            },
+            {
+              "id": "study-north-cap-wall-0",
+              "permanentKn": 14.79217852060889,
+              "variableKn": 5.270229623692862,
+              "ultimateKn": 27.874785438361293
+            },
+            {
+              "id": "stair-west-pad-underface",
+              "permanentKn": 20.46314776051073,
+              "variableKn": 8.01200260827719,
+              "ultimateKn": 39.64325338910527
+            }
+          ],
+          "totalPermanentKn": 142.76798629062185,
+          "totalVariableKn": 52.92495463556314,
+          "permanentBalanceResidualKn": 0,
+          "variableBalanceResidualKn": 0,
+          "fullHouseLoadPathAccepted": false
+        }
+      },
+      "diagnostics": [
+        {
+          "code": "REAR_ENDPLATE_RESISTANCE_AND_CONTACT_REQUIRED",
+          "message": "The paired endplate candidate relocates the stair reaction onto the UC. Bolt/weld/plate/local steel, plate-top floor contact, rotation, erection, fire and lower receiver resistance remain unqualified."
+        },
+        {
+          "code": "EAST_NS_PRODUCT_AND_MASONRY_REQUIRED",
+          "message": "Eastern NS units remove the long service cap. Actual upper wall portions are partitioned into spanning/product and direct remainders. Long-unit wall point loads, source service openings, crossed wall heads, direct bath pad and masonry/lintel/ground resistance remain unqualified."
+        },
+        {
+          "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
+          "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
+        },
+        {
+          "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
+          "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
+        },
+        {
+          "code": "EAST_ARCH_RECEIVER_CAPACITY_REQUIRED",
+          "message": "The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified."
+        },
+        {
+          "code": "PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED",
+          "message": "Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified."
+        },
+        {
+          "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
+          "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+        },
+        {
+          "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
+          "message": "The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities."
+        },
+        {
+          "code": "PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED",
+          "message": "Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified."
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-court: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-garden: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "rear-wet: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-west: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-east: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "bath-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-south: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-upper-header: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-midlanding: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "study-north-cap: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "east-arch-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-west-upper-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "service-spine-bridge: withheld-for-joint-edit"
+        },
+        {
+          "code": "CONNECTION_AND_STABILITY_UNQUALIFIED",
+          "message": "Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified."
+        },
+        {
+          "code": "SOURCE_HOUSE_NOT_ADOPTED",
+          "message": "This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services."
+        }
+      ],
+      "source": {
+        "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+        "caseDigest": "bece73ce592aeeb58274c9a5b050d30fc135109abb374d77cd46cc42492d9c9b",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "files": {
+          "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+          "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+          "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+          "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+          "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+          "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+          "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+          "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+          "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+          "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+          "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+          "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+          "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+          "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+          "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+          "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+          "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+          "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+          "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+          "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+          "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+          "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+          "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+          "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+          "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+          "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+          "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+          "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+          "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+          "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+          "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+          "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+          "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+          "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+          "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+        }
+      }
+    },
+    {
+      "schema": "str-steel-precast-settings/9",
+      "first": 3800,
+      "wall": 3100,
+      "section": {
+        "availableOrdinaryFloorZoneMm": 700,
+        "requiredOrdinaryFloorZoneMm": 669.6,
+        "ordinaryMarginMm": 30.399999999999977,
+        "plankEndTopMm": 3670,
+        "plankEndBottomMm": 3470,
+        "topBearingSteelTopMm": 3460,
+        "deepestSteelBottomMm": 3200.4,
+        "portalSteelTopMm": 3679.6,
+        "portalSteelBottomMm": 3470,
+        "portalInsulatedSoffitMm": 3190,
+        "archClearanceMm": 125,
+        "portalToWallCapEnvelopeGapMm": null,
+        "portalPadstoneBedMm": 10,
+        "portalFinishAndSettingMarginMm": 15.400000000000091,
+        "capPortalConnectionAndThermalAccepted": false,
+        "ordinaryPlankGuideCamberMm": 20.262833333333333,
+        "guideCamberIsNotAnAcceptanceTolerance": true
+      },
+      "stair": {
+        "risers": 20,
+        "goingMm": 300,
+        "footprintXYWHMm": [
+          417.5,
+          4432.5,
+          2400,
+          4335
+        ],
+        "finishedFlightWidthBeforeRailMm": 1094,
+        "bearingAxesYMm": [
+          4332.5,
+          7257.5
+        ],
+        "flightCentreXMm": [
+          976.5,
+          2270.5
+        ],
+        "landingNorthAxisYMm": 8852.5,
+        "sourcePostXYWHMm": [
+          2817.5,
+          7132.5,
+          250,
+          250
+        ],
+        "westSillXYWHMm": [
+          262.5,
+          6200,
+          140,
+          2100
+        ],
+        "headerFloorTributaryMm": 542.5,
+        "finishedWestEdgeMm": 429.5,
+        "referenceWindowSillMm": 1750,
+        "referenceWindowHeadMm": 2850,
+        "referenceGuardBaseMm": 1725,
+        "westWindowYMm": [
+          6900,
+          7900
+        ],
+        "guardLegsYMm": [
+          7100,
+          7700
+        ],
+        "referenceGuardBasePlateXMm": [
+          292.5,
+          382.5
+        ],
+        "referenceGuardSubstrate": "ActualRC140sillbeamx262.5–402.5/y6200–8300; fullplate isBELOWframecill1750, no frame/masonryvolumeoverlap.",
+        "referenceWestSillZMm": [
+          1335,
+          1725
+        ],
+        "referenceUpperHeadroomMm": 2994,
+        "groundSupportTopMm": -180,
+        "upperWindowYMm": [
+          4100,
+          5100
+        ],
+        "upperWindowOuterCrownMm": 2965,
+        "allWestOpeningsYMm": [
+          [
+            1600,
+            2600
+          ],
+          [
+            4100,
+            5100
+          ],
+          [
+            6900,
+            7900
+          ],
+          [
+            9400,
+            10400
+          ]
+        ],
+        "westRoofTributaryMm": 1792.5,
+        "southWallExtentXMm": [
+          2817.5,
+          4800
+        ],
+        "southWallOpeningsXMm": [],
+        "southWallCoreYMm": [
+          2580,
+          2720
+        ],
+        "riseMm": 190,
+        "pitchDegrees": 32.34744349944203,
+        "twoRiseGoingMm": 680,
+        "privateStairDimensionScreen": true,
+        "finishedTrimmerClearanceMm": 26.34999999999991,
+        "headroomAndStructureAccepted": false,
+        "flight": {
+          "bearingSpanMm": 2925,
+          "widthMm": 1094,
+          "horizontalAreaEachM2": 3.19995,
+          "waistVerticalMm": 201.22651691839997,
+          "permanentKnM2": 8.30566292296,
+          "variableKnM2": 3,
+          "ordinaryEndPermanentKn": 13.288853035162925,
+          "ordinaryEndVariableKn": 4.799925,
+          "upperEndDepthMm": 305,
+          "upperEndExtraDepthMm": 103.77348308160003,
+          "upperEndExtraPermanentKn": 0.8514614286845283,
+          "groundToeRequiredEndDepthMm": 145,
+          "endReinforcementAndBearingAccepted": false
+        },
+        "landing": {
+          "firstFflMm": 1900,
+          "deltaMm": 175,
+          "spanMm": 1595,
+          "areaM2": 4.16295,
+          "permanentKnM2": 5.5,
+          "steelTopMm": 1665,
+          "steelBottomMm": 1410.9
+        },
+        "post": {
+          "axisXYMm": [
+            2942.5,
+            7257.5
+          ],
+          "fireEnvelopeXYWHMm": [
+            2842.5,
+            7157.5,
+            200,
+            200
+          ],
+          "sourceTerritoryScreen": true,
+          "heightToBeamUndersideMm": 3380.4,
+          "permanentKn": 39.0757483449188,
+          "variableKn": 13.925658898596234,
+          "ultimateKn": 73.64074861353473,
+          "grossStressMpa": 20.57004151216054,
+          "pinnedEulerLoadKn": 2218.243977511604,
+          "stabilityConnectionsAndBaseAccepted": false
+        },
+        "window": {
+          "sillMm": 1925,
+          "headMm": 2850,
+          "heightLossMm": 175,
+          "guardBaseMm": 1900,
+          "guardUpstandAboveSteelMm": 235,
+          "sillSteelAndFireWidthMm": null,
+          "sourceCoreScreen": true,
+          "guardAndWindowAccepted": false
+        },
+        "limitedHeadrooms": {
+          "firstNoseUnderHeaderMm": 2990.9,
+          "upperArrivalBelowRaisedRoofMm": 2994,
+          "continuousHeadroomAccepted": false
+        },
+        "network": {
+          "memberIds": [
+            "stair-east-south",
+            "stair-east-north",
+            "stair-upper-header",
+            "stair-midlanding",
+            "study-north-cap"
+          ],
+          "externalReceivers": [
+            {
+              "id": "ground-flight-toe",
+              "permanentKn": 13.288853035162925,
+              "variableKn": 4.799925,
+              "ultimateKn": 25.13983909746995
+            },
+            {
+              "id": "landing-rear-wall-at-half-height",
+              "permanentKn": 11.4481125,
+              "variableKn": 6.244425000000001,
+              "ultimateKn": 24.821589375000002
+            },
+            {
+              "id": "straight-post-base",
+              "permanentKn": 39.0757483449188,
+              "variableKn": 13.925658898596234,
+              "ultimateKn": 73.64074861353473
+            },
+            {
+              "id": "stair-upper-header-to-west-lintel",
+              "permanentKn": 9.019841022972958,
+              "variableKn": 2.858857159528244,
+              "ultimateKn": 16.46507112030586
+            },
+            {
+              "id": "stair-east-south-wall-0",
+              "permanentKn": 31.686791358882406,
+              "variableKn": 10.74559050643499,
+              "ultimateKn": 58.89555409414373
+            },
+            {
+              "id": "stair-east-north-to-rear-wet-endplate",
+              "permanentKn": 3.141580258125453,
+              "variableKn": 1.0682658390336224,
+              "ultimateKn": 5.843532107019795
+            },
+            {
+              "id": "study-north-cap-wall-0",
+              "permanentKn": 14.79217852060889,
+              "variableKn": 5.270229623692862,
+              "ultimateKn": 27.874785438361293
+            },
+            {
+              "id": "stair-west-pad-underface",
+              "permanentKn": 20.51198863269314,
+              "variableKn": 8.01200260827719,
+              "ultimateKn": 39.709188566551525
+            }
+          ],
+          "totalPermanentKn": 142.96509367336458,
+          "totalVariableKn": 52.92495463556314,
+          "permanentBalanceResidualKn": 0,
+          "variableBalanceResidualKn": 0,
+          "fullHouseLoadPathAccepted": false
+        }
+      },
+      "diagnostics": [
+        {
+          "code": "REAR_ENDPLATE_RESISTANCE_AND_CONTACT_REQUIRED",
+          "message": "The paired endplate candidate relocates the stair reaction onto the UC. Bolt/weld/plate/local steel, plate-top floor contact, rotation, erection, fire and lower receiver resistance remain unqualified."
+        },
+        {
+          "code": "EAST_NS_PRODUCT_AND_MASONRY_REQUIRED",
+          "message": "Eastern NS units remove the long service cap. Actual upper wall portions are partitioned into spanning/product and direct remainders. Long-unit wall point loads, source service openings, crossed wall heads, direct bath pad and masonry/lintel/ground resistance remain unqualified."
+        },
+        {
+          "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
+          "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
+        },
+        {
+          "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
+          "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
+        },
+        {
+          "code": "EAST_ARCH_RECEIVER_CAPACITY_REQUIRED",
+          "message": "The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified."
+        },
+        {
+          "code": "PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED",
+          "message": "Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified."
+        },
+        {
+          "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
+          "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+        },
+        {
+          "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
+          "message": "The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities."
+        },
+        {
+          "code": "PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED",
+          "message": "Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified."
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-court: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-garden: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "rear-wet: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-west: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-east: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "bath-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-south: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-north: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-upper-header: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-midlanding: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "study-north-cap: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "east-arch-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-west-upper-lintel: withheld-for-joint-edit"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "service-spine-bridge: withheld-for-joint-edit"
+        },
+        {
+          "code": "CONNECTION_AND_STABILITY_UNQUALIFIED",
+          "message": "Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified."
+        },
+        {
+          "code": "SOURCE_HOUSE_NOT_ADOPTED",
+          "message": "This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services."
+        }
+      ],
+      "source": {
+        "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+        "caseDigest": "48d02944eb6fa294dabf661fb5bd393978c294be3ec8c7e9382023dc4e04674c",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "files": {
+          "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+          "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+          "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+          "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+          "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+          "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+          "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+          "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+          "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+          "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+          "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+          "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+          "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+          "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+          "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+          "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+          "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+          "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+          "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+          "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+          "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+          "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+          "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+          "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+          "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+          "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+          "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+          "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+          "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+          "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+          "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+          "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+          "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+          "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+          "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+        }
+      }
+    },
+    {
+      "schema": "str-steel-precast-settings/10",
+      "first": 3575,
+      "wall": 3100,
+      "section": {
+        "availableOrdinaryFloorZoneMm": 475,
+        "requiredOrdinaryFloorZoneMm": 669.6,
+        "ordinaryMarginMm": -194.60000000000002,
+        "plankEndTopMm": 3445,
+        "plankEndBottomMm": 3245,
+        "topBearingSteelTopMm": 3235,
+        "deepestSteelBottomMm": 2975.4,
+        "portalSteelTopMm": 3454.6,
+        "portalSteelBottomMm": 3245,
+        "portalInsulatedSoffitMm": 2965,
+        "archClearanceMm": -100,
+        "portalToWallCapEnvelopeGapMm": null,
+        "portalPadstoneBedMm": 10,
+        "portalFinishAndSettingMarginMm": 15.400000000000091,
+        "capPortalConnectionAndThermalAccepted": false,
+        "ordinaryPlankGuideCamberMm": 20.262833333333333,
+        "guideCamberIsNotAnAcceptanceTolerance": true
+      },
+      "stair": {
+        "risers": 20,
+        "goingMm": 300,
+        "footprintXYWHMm": [
+          417.5,
+          4432.5,
+          2400,
+          4335
+        ],
+        "finishedFlightWidthBeforeRailMm": 1094,
+        "bearingAxesYMm": [
+          4332.5,
+          7257.5
+        ],
+        "flightCentreXMm": [
+          976.5,
+          2270.5
+        ],
+        "landingNorthAxisYMm": 8852.5,
+        "sourcePostXYWHMm": [
+          2817.5,
+          7132.5,
+          250,
+          250
+        ],
+        "westSillXYWHMm": [
+          262.5,
+          6200,
+          140,
+          2100
+        ],
+        "headerFloorTributaryMm": 542.5,
+        "finishedWestEdgeMm": 429.5,
+        "referenceWindowSillMm": 1750,
+        "referenceWindowHeadMm": 2850,
+        "referenceGuardBaseMm": 1725,
+        "westWindowYMm": [
+          6900,
+          7900
+        ],
+        "guardLegsYMm": [
+          7100,
+          7700
+        ],
+        "referenceGuardBasePlateXMm": [
+          292.5,
+          382.5
+        ],
+        "referenceGuardSubstrate": "ActualRC140sillbeamx262.5–402.5/y6200–8300; fullplate isBELOWframecill1750, no frame/masonryvolumeoverlap.",
+        "referenceWestSillZMm": [
+          1335,
+          1725
+        ],
+        "referenceUpperHeadroomMm": 2994,
+        "groundSupportTopMm": -180,
+        "upperWindowYMm": [
+          4100,
+          5100
+        ],
+        "upperWindowOuterCrownMm": 2965,
+        "allWestOpeningsYMm": [
+          [
+            1600,
+            2600
+          ],
+          [
+            4100,
+            5100
+          ],
+          [
+            6900,
+            7900
+          ],
+          [
+            9400,
+            10400
+          ]
+        ],
+        "westRoofTributaryMm": 1792.5,
+        "southWallExtentXMm": [
+          2817.5,
+          4800
+        ],
+        "southWallOpeningsXMm": [],
+        "southWallCoreYMm": [
+          2580,
+          2720
+        ],
+        "riseMm": 178.75,
+        "pitchDegrees": 30.787895268765027,
+        "twoRiseGoingMm": 657.5,
+        "privateStairDimensionScreen": true,
+        "finishedTrimmerClearanceMm": 26.34999999999991,
+        "headroomAndStructureAccepted": false,
+        "flight": {
+          "bearingSpanMm": 2925,
+          "widthMm": 1094,
+          "horizontalAreaEachM2": 3.19995,
+          "waistVerticalMm": 197.88886208200577,
+          "permanentKnM2": 8.081596552050144,
+          "variableKnM2": 3,
+          "ordinaryEndPermanentKn": 12.930352443366427,
+          "ordinaryEndVariableKn": 4.799925,
+          "upperEndDepthMm": 305,
+          "upperEndExtraDepthMm": 107.11113791799423,
+          "upperEndExtraPermanentKn": 0.8788468866171427,
+          "groundToeRequiredEndDepthMm": 145,
+          "endReinforcementAndBearingAccepted": false
+        },
+        "landing": {
+          "firstFflMm": 1787.5,
+          "deltaMm": 62.5,
+          "spanMm": 1595,
+          "areaM2": 4.16295,
+          "permanentKnM2": 5.5,
+          "steelTopMm": 1552.5,
+          "steelBottomMm": 1298.4
+        },
+        "post": {
+          "axisXYMm": [
+            2942.5,
+            7257.5
+          ],
+          "fireEnvelopeXYWHMm": [
+            2842.5,
+            7157.5,
+            200,
+            200
+          ],
+          "sourceTerritoryScreen": true,
+          "heightToBeamUndersideMm": 3155.4,
+          "permanentKn": 38.571764331651984,
+          "variableKn": 13.925658898596234,
+          "ultimateKn": 72.96037019562453,
+          "grossStressMpa": 20.37999167475546,
+          "pinnedEulerLoadKn": 2545.872528320625,
+          "stabilityConnectionsAndBaseAccepted": false
+        },
+        "window": {
+          "sillMm": 1812.5,
+          "headMm": 2850,
+          "heightLossMm": 62.5,
+          "guardBaseMm": 1787.5,
+          "guardUpstandAboveSteelMm": 235,
+          "sillSteelAndFireWidthMm": null,
+          "sourceCoreScreen": true,
+          "guardAndWindowAccepted": false
+        },
+        "limitedHeadrooms": {
+          "firstNoseUnderHeaderMm": 2777.15,
+          "upperArrivalBelowRaisedRoofMm": 2994,
+          "continuousHeadroomAccepted": false
+        },
+        "network": {
+          "memberIds": [
+            "stair-east-south",
+            "stair-east-north",
+            "stair-upper-header",
+            "stair-midlanding",
+            "study-north-cap"
+          ],
+          "externalReceivers": [
+            {
+              "id": "ground-flight-toe",
+              "permanentKn": 12.930352443366427,
+              "variableKn": 4.799925,
+              "ultimateKn": 24.655863298544677
+            },
+            {
+              "id": "landing-rear-wall-at-half-height",
+              "permanentKn": 11.4481125,
+              "variableKn": 6.244425000000001,
+              "ultimateKn": 24.821589375000002
+            },
+            {
+              "id": "straight-post-base",
+              "permanentKn": 38.571764331651984,
+              "variableKn": 13.925658898596234,
+              "ultimateKn": 72.96037019562453
+            },
+            {
+              "id": "stair-upper-header-to-west-lintel",
+              "permanentKn": 8.93403283013537,
+              "variableKn": 2.858857159528244,
+              "ultimateKn": 16.349230059975117
+            },
+            {
+              "id": "stair-east-south-wall-0",
+              "permanentKn": 31.530170496985097,
+              "variableKn": 10.74559050643499,
+              "ultimateKn": 58.684115930582365
+            },
+            {
+              "id": "stair-east-north-to-rear-wet-endplate",
+              "permanentKn": 3.141580258125453,
+              "variableKn": 1.0682658390336224,
+              "ultimateKn": 5.843532107019795
+            },
+            {
+              "id": "study-north-cap-wall-0",
+              "permanentKn": 14.79217852060889,
+              "variableKn": 5.270229623692862,
+              "ultimateKn": 27.874785438361293
+            },
+            {
+              "id": "stair-west-pad-underface",
+              "permanentKn": 20.148261658237956,
+              "variableKn": 8.01200260827719,
+              "ultimateKn": 39.218157151037026
+            }
+          ],
+          "totalPermanentKn": 141.49645303911117,
+          "totalVariableKn": 52.92495463556314,
+          "permanentBalanceResidualKn": 0,
+          "variableBalanceResidualKn": 0,
+          "fullHouseLoadPathAccepted": false
+        }
+      },
+      "diagnostics": [
+        {
+          "code": "REAR_ENDPLATE_RESISTANCE_AND_CONTACT_REQUIRED",
+          "message": "The paired endplate candidate relocates the stair reaction onto the UC. Bolt/weld/plate/local steel, plate-top floor contact, rotation, erection, fire and lower receiver resistance remain unqualified."
+        },
+        {
+          "code": "EAST_NS_PRODUCT_AND_MASONRY_REQUIRED",
+          "message": "Eastern NS units remove the long service cap. Actual upper wall portions are partitioned into spanning/product and direct remainders. Long-unit wall point loads, source service openings, crossed wall heads, direct bath pad and masonry/lintel/ground resistance remain unqualified."
+        },
+        {
+          "code": "PORTAL_PADSTONE_RESISTANCE_REQUIRED",
+          "message": "Finite seats and compression-only pad demands are derived, including eccentric placement challenges. Pad bending, concrete/masonry strength, full wall stability, beam restraint and ties remain unqualified."
+        },
+        {
+          "code": "FLOOR_ZONE_TOO_SHALLOW",
+          "message": "The ordinary top-bearing beam, precast and explicit allowances do not fit."
+        },
+        {
+          "code": "PORTAL_THERMAL_ARCH_CLASH",
+          "message": "The insulated beam envelope conflicts with the retained arch or its clearance allowance."
+        },
+        {
+          "code": "STAIR_WEST_PAD_RESISTANCE_REQUIRED",
+          "message": "A factory pad replaces the longitudinal sill and crossed steel joint. New masonry spandrel, pad/concentrated bearing, beam restraint, post joint, thermal/fire end and both independent guard fixings remain unqualified. The source RC sill is not retained as hidden support."
+        },
+        {
+          "code": "EAST_ARCH_LINTEL_GEOMETRY_FAIL",
+          "message": "The proposed lintel pads, fire envelope or retained arch clearance do not fit."
+        },
+        {
+          "code": "WEST_STAIR_LINTEL_GEOMETRY_FAIL",
+          "message": "The upper stair header is above a window; the proposed independent lintel pads, fire envelope or arch clearance do not fit."
+        },
+        {
+          "code": "EAST_ARCH_RECEIVER_CAPACITY_REQUIRED",
+          "message": "The ordinary lintel transfers the bath-beam reaction plus explicit wall/floor/roof challenges to the existing side-pier axes. Its bolted joint, pier bearings, genuine arch and ground receivers remain unqualified."
+        },
+        {
+          "code": "PRECAST_STAIR_ENDS_AND_CONNECTIONS_REQUIRED",
+          "message": "Actual flight/landing gravity and transfer reactions are derived. Precast reinforcement/end profiles, bearings, bolted joints, post stability/base, guard upstands and full headroom remain unqualified."
+        },
+        {
+          "code": "STAIR_WINDOW_AND_GUARD_CHANGE",
+          "message": "The midlanding, window sill and guard base move by half the floor-datum change; the window head is retained. The source RC-sill guard mounting does not transfer to the new receiver."
+        },
+        {
+          "code": "REAR_COMMON_BEARING_RESISTANCE_REQUIRED",
+          "message": "The wet-wall beam and stair trimmer meet at one receiving wall. Their combined reaction and eccentricity must be designed together; separate nominal pad pressures are not independent capacities."
+        },
+        {
+          "code": "PRECAST_PRODUCT_AND_RECEIVER_DESIGN_REQUIRED",
+          "message": "Located units, closures, floor-layer reactions and affected steel screens are derived. Product prestress/lifting, service holes, wall-head blocks, eccentric restraint, ties and the remaining masonry/opening receivers remain unqualified."
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-court: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "portal-garden: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "rear-wet: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-west: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "entrance-east: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "bath-north: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-south: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-east-north: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-upper-header: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-midlanding: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "study-north-cap: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "east-arch-lintel: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "stair-west-upper-lintel: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "BEAM_BUCKLING_COMPARISON_FAIL",
+          "message": "service-spine-bridge: withheld-for-envelope-core-addition"
+        },
+        {
+          "code": "CONNECTION_AND_STABILITY_UNQUALIFIED",
+          "message": "Pure-bending section class, conditional unrestrained buckling and floor-body erection torque envelopes are derived. Actual end restraint, connection notches, finite-bearing overhangs, combined torsion, temporary works, concentrated bearing, diaphragm/ties, fire and installed materials remain unqualified."
+        },
+        {
+          "code": "UPPER_WALL_EDIT_SOURCE_SCREENS_WITHHELD",
+          "message": "Edited upper walls recompute the known-gravity ledger. Earlier gross-wall member, stability, product, bearing and room/junction comparisons are withheld for this load placement; their reference numbers are not new acceptance."
+        },
+        {
+          "code": "SOURCE_HOUSE_NOT_ADOPTED",
+          "message": "This changed floor and upper datum do not adopt or regenerate the occupied house, foundation reactions, roof, stair headroom, openings or services."
+        }
+      ],
+      "source": {
+        "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+        "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+        "caseDigest": "9f3c01af763f39d520d19a0426be96a4839f3ff8cd8827fe9f5060e279944c05",
+        "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+        "files": {
+          "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+          "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+          "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+          "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+          "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+          "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+          "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+          "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+          "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+          "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+          "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+          "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+          "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+          "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+          "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+          "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+          "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+          "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+          "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+          "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+          "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+          "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+          "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+          "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+          "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+          "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+          "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+          "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+          "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+          "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+          "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+          "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+          "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+          "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+          "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+          "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+          "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+          "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+          "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+          "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+          "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+          "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+          "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+          "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+          "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+          "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+          "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+          "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+          "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+        }
+      }
+    },
+    {
+      "schema": "str-steel-precast-settings/10",
+      "first": 3575,
+      "wall": 2750,
+      "refusal": "TypeError: Unsupported complete minor-segment FIRST aperture south-window-0"
+    }
+  ],
+  "bindings": {
+    "project/str/studies/steel-precast-rear-endplate.json": "167e9bc867e6345441089f24302a667614e2e80243e53b5d8fda9b37eb202e6b",
+    "project/str/studies/steel-precast-upper-envelope-core.json": "96a68bd8d110bb43448cb7a8e9b14eb61deea78b268a6e92a06d8a410169ed0d",
+    "project/mat/studies/whole-house-service-baseline.json": "ef9b3519e8d07d8539cfc4f2531f63aab3de90178a936d25a503dac4b163911e",
+    "project/had/studies/water-replan.json": "735bdb0475c25ff2b83426152b5545d583b8d175fc4549f4c6a0ac6055da54bc",
+    "project/str/studies/rear-endplate-inputs.json": "59b3a282bd45bd2f190cdffce10fa1b50e8d10cee7f8c58bb9a2e290ac45cbe1",
+    "project/str/studies/upper-wall-termination-inputs.json": "e336b72f30a1157a6be96c1a187fe6b55efc682619f0232dcc01f733bda3db5e",
+    "project/str/studies/upper-envelope-core-inputs.json": "9c93e7b1a10b830feb655723344bf242d5e70a2b744013cbc5b26003648e0eeb",
+    "project/str/studies/steel_precast_ground_cut.py": "9f87e6d8f7458d6e253e6409c66539e8e2bd70576b42c89438460706005d410d",
+    "project/str/studies/current-house-grid.json": "c191ab9814463f92962213e1938f441aef3108cfaca8a463be7081477c538294",
+    "project/str/studies/continuous_rc_portal.py": "b77a22b95bfa2a278b315d6a0b8cbe2c0e5e9f276a973d5d974754d60aa178c7",
+    "project/str/studies/distributed_floor_compatibility.py": "d1c6b5dde95f1d94be6ccf39160312a7b9a0f61c0835b76ffaa964b2d9225c7d",
+    "project/str/studies/joined_rc_floor.py": "6cd4ad347395bae8852e9f9493958d53ab3f0374ea79083edb9ec09fae926d21",
+    "project/str/studies/joined_rc_floor_views.py": "d4eef4f33877167a295cb9760ff0080f5886677239885b43fe2ec7c909a98bc4",
+    "project/str/studies/joined_successor_compatibility.py": "7eac877106625396533a74472ee21b7deef0e2e04dcc4f3822bc9fb98b1bbb8c",
+    "project/str/studies/joined_successor_kernel.py": "3e73ade791c3fe9a034d57a3046b151caac7ee399ae998cac7c028b04ccf8c76",
+    "project/str/studies/north_portal_receiving.py": "811b0e6a6a51980d1d600e85e92cf45a7a1d33f53c7e99f990cdec499f9df883",
+    "project/str/studies/perforated_floor_condensation.py": "c7fbb46717c0b54af02d42d5737993bb5b647214e9d10eaf70343771acb296c6",
+    "project/str/studies/rc_floor_house_loads.py": "d87579a72a3666c4c8ba7d1cab930e9324dcad2fd597df9fe81e98699e5c02e6",
+    "project/str/studies/rc_portal_monolithic.py": "1e5451d7ab632859643ae1f53465e04fd2a7665a6ac45cfcc23e2cb652886137",
+    "project/str/studies/retained_component_geometry.py": "477e20683671476c41dd0341aaca9109d363d75419a6697ba13381b0a93974e8",
+    "project/str/studies/retained_components.py": "ede525da63d19679eca1d99e63850d1663ea1f058883fcafe6dbdffeb080b808",
+    "project/str/studies/structural-linear.py": "5fd898afef23317d1be84a2136d2e7d3c233a3dadda7ff3995d136e28b5d6f4c",
+    "project/str/studies/vertical_floor_numerics.py": "6577f796caae74e4671a9e569749fc4161e836b75a48ca8bfbfbd23aab502b5b",
+    "project/str/studies/vertical_floor_plate.py": "4722a55a878d7c180a1febb94df56de1bb03b45fa8c5aa732e71c05a4ad88bcf",
+    "project/str/studies/vertical_rc_floor.py": "116f79b9651b44145c34fd9e464bd21fe4cfd803f9015926e46da5e93aef264d",
+    "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "8f62af8932c96db8c285eda2a1fef5e5af5694ff1b935556ba1765a64c4d22c0",
+    "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "4c12e857e6c89ad98791ff67e08ee2075291f462fafb31df4eb75c3d0cb884d8",
+    "project/str/studies/steel-precast-ground-cut-inputs.json": "ac346566221bfb7498649c913bbbbea2294006613c7aa88d9f9dcf2d35b01efc",
+    "project/str/studies/steel-precast-inputs.json": "9538fc701614a7fca3983366135140f1a0bcac9dc8afe1e3248238c29875fb9d",
+    "project/str/studies/steel-precast-sources.json": "304c4211ef6ce17d281936b7b3fd475d0f98622557f9c94778041deca5f91eea",
+    "project/str/studies/open-loggia-support.json": "b5f08104c0da327613b84e055420d58f7709c354facd205634bcfd69a05e09b5",
+    "project/str/studies/physical-slab-join.json": "9740fa55322013fd642bf33d09fbedcad447e4dd9c3edd390488bf6e41f2f45c",
+    "compiler/reference-house/georgian/layout-revision.ts": "d05fd7755a286db5b19db022950131982c5eed7e798a6808fa103d19f9a3c670",
+    "compiler/reference-house/current-design/steel-precast-kernel.ts": "7aa411b78126a0844b34a551cc8ac65f97b7e9aaeaed4637c2c8158f18f3faaa",
+    "compiler/reference-house/current-design/structural-steel-precast.ts": "2a77acf1168693a2e3b42d35335b4bc8ce0953eb313bbc6b5f1dd7bbfff4575a",
+    "compiler/reference-house/current-design/steel-precast-view.ts": "6997a543efd9fbd51b68a443abf1de9aeeb2897a4d7910095d262ae0a0ace446",
+    "compiler/reference-house/current-design/precast-floor-kernel.ts": "13e62b4d385109406fdafed725d8881e7a887083a6d317beff82ba943ec3a915",
+    "compiler/reference-house/current-design/portal-bearing-kernel.ts": "76b9287a3af4fe3d439c4c2cb4439698b573968df906078d8fc6ca43f8ea9db3",
+    "compiler/reference-house/current-design/steel-stability-kernel.ts": "f50003963a68f297c0f76ef61add4fff3ae66e1b30e83f3e986331be68a5fef3",
+    "compiler/reference-house/current-design/stair-bearing-kernel.ts": "1fe340c8239c168de2d99b3f6e09c553d096dadbfcfe04c4beedadf7c8ad570e",
+    "compiler/reference-house/current-design/service-spine-kernel.ts": "fcd254d0ed990ba0f16d45b8204cf926a689f1c959e10cac5958851f2dd67017",
+    "compiler/reference-house/current-design/beam-statics-kernel.ts": "0999d9f0fd96cb00ec3ce1593488b879684930a1965ef052c4ae83f4c64dffeb",
+    "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "6055cd77b37aa7f7f4077d32d2842b7825cbf3175f7f96743657a7ff13becc84",
+    "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "d32b71fdefdc8df011dd6ccf884ce4dbc219ad65f62f7acf0cbfce8bc08fddb2",
+    "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "b50b33ecb0d073917b5853d1fbce58f649f97e1568cf9a41aafe7ee51a6d0c9b",
+    "compiler/reference-house/current-design/upper-envelope-core-view.ts": "829d42ff68f455b9d26621e4039f0783217a2b841c9d18930cbd52f971c4d169",
+    "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "dc5e24afe8ebfa74dffbcdbfdd05d544ec8375d9ac56108501aa98e0048e6ab0",
+    "compiler/reference-house/current-design/rear-endplate-kernel.ts": "43b5354ea0658bb17f9e437cf2a5066d0db361de7c02af582b21142e6cb9d7a6",
+    "compiler/reference-house/current-design/rear-endplate-view.ts": "591ed81bf9f077ed09916d1d357ad8937b43252ec8bed96d959daac6e6b5a061",
+    "compiler/reference-house/current-design/occupied-plan.ts": "142596b81fc1cba4250f36b73dfbd69678faa47b494c8524e6188d5804d8d9d3",
+    "compiler/reference-house/current-design/masonry-spine-kernel.ts": "c1a2f5792839007ee71826b35241377b9bca665d74cc0a46fd4351310a06a437",
+    "compiler/reference-house/current-design/transverse-cap-kernel.ts": "595a9e8e27ac7b58191925430a7c23d773a4f4e935e5bfaabf8022edb62669e6"
+  },
+  "mat": {
+    "width": 320,
+    "height": 260,
+    "groundAxis": 2945,
+    "upperAxis": 6395,
+    "groundPath": [
+      [
+        9800,
+        5000,
+        2945
+      ],
+      [
+        10350,
+        5000,
+        2945
+      ],
+      [
+        10350,
+        4000,
+        2945
+      ],
+      [
+        10350,
+        4000,
+        2500
+      ],
+      [
+        10350,
+        3700,
+        2500
+      ],
+      [
+        10350,
+        3400,
+        2500
+      ],
+      [
+        10350,
+        3400,
+        2945
+      ],
+      [
+        10350,
+        3200,
+        2945
+      ],
+      [
+        9600,
+        3200,
+        2945
+      ],
+      [
+        9600,
+        3200,
+        2500
+      ],
+      [
+        9300,
+        3200,
+        2500
+      ],
+      [
+        9000,
+        3200,
+        2500
+      ],
+      [
+        9000,
+        3200,
+        2945
+      ],
+      [
+        8500,
+        3200,
+        2945
+      ],
+      [
+        8500,
+        3200,
+        2945
+      ],
+      [
+        8500,
+        3500,
+        2945
+      ],
+      [
+        8500,
+        3500,
+        2945
+      ],
+      [
+        3500,
+        3500,
+        2945
+      ],
+      [
+        3500,
+        3500,
+        2945
+      ],
+      [
+        3390,
+        3500,
+        2945
+      ],
+      [
+        3390,
+        3500,
+        2945
+      ],
+      [
+        3390,
+        4000,
+        2945
+      ],
+      [
+        3390,
+        4000,
+        2500
+      ],
+      [
+        3390,
+        4250,
+        2500
+      ],
+      [
+        3390,
+        4500,
+        2500
+      ],
+      [
+        3390,
+        4500,
+        2945
+      ],
+      [
+        3390,
+        5000,
+        2945
+      ],
+      [
+        3390,
+        5000,
+        2945
+      ],
+      [
+        3500,
+        5000,
+        2945
+      ],
+      [
+        3500,
+        5000,
+        2945
+      ],
+      [
+        3500,
+        8500,
+        2945
+      ],
+      [
+        3500,
+        8500,
+        2945
+      ],
+      [
+        3500,
+        9200,
+        2945
+      ]
+    ],
+    "upperPath": [
+      [
+        9800,
+        5000,
+        6395
+      ],
+      [
+        9800,
+        5900,
+        6395
+      ],
+      [
+        9800,
+        5900,
+        6395
+      ],
+      [
+        9550,
+        5900,
+        6395
+      ],
+      [
+        9550,
+        5900,
+        5950
+      ],
+      [
+        9300,
+        5900,
+        5950
+      ],
+      [
+        9050,
+        5900,
+        5950
+      ],
+      [
+        9050,
+        5900,
+        6395
+      ],
+      [
+        8500,
+        5900,
+        6395
+      ],
+      [
+        8500,
+        5900,
+        6395
+      ],
+      [
+        8500,
+        3500,
+        6395
+      ],
+      [
+        8500,
+        3500,
+        6395
+      ],
+      [
+        3500,
+        3500,
+        6395
+      ],
+      [
+        3500,
+        3500,
+        6395
+      ],
+      [
+        3500,
+        8500,
+        6395
+      ],
+      [
+        3500,
+        8500,
+        6395
+      ],
+      [
+        3550,
+        8500,
+        6395
+      ],
+      [
+        3550,
+        8500,
+        6395
+      ],
+      [
+        3550,
+        8602.5,
+        6395
+      ],
+      [
+        3550,
+        8602.5,
+        5950
+      ],
+      [
+        3550,
+        8852.5,
+        5950
+      ],
+      [
+        3550,
+        9102.5,
+        5950
+      ],
+      [
+        3550,
+        9102.5,
+        6395
+      ],
+      [
+        3550,
+        10800,
+        6395
+      ],
+      [
+        3550,
+        10800,
+        6395
+      ],
+      [
+        3152.5,
+        10800,
+        6395
+      ],
+      [
+        3152.5,
+        10800,
+        5950
+      ],
+      [
+        2902.5,
+        10800,
+        5950
+      ],
+      [
+        2652.5,
+        10800,
+        5950
+      ],
+      [
+        2652.5,
+        10800,
+        6395
+      ],
+      [
+        1800,
+        10800,
+        6395
+      ],
+      [
+        1800,
+        10800,
+        6395
+      ],
+      [
+        1800,
+        10000,
+        6395
+      ]
+    ],
+    "fire": 25,
+    "beams": [
+      {
+        "id": "entrance-west",
+        "a": [
+          4800,
+          262.5
+        ],
+        "b": [
+          4800,
+          3987.5
+        ],
+        "section": "254x254x73 UC",
+        "depth": 254.1,
+        "width": 254.6,
+        "bottom": 2980.9,
+        "overlap": 94.09999999999991
+      },
+      {
+        "id": "entrance-east",
+        "a": [
+          7200,
+          262.5
+        ],
+        "b": [
+          7200,
+          3987.5
+        ],
+        "section": "254x254x73 UC",
+        "depth": 254.1,
+        "width": 254.6,
+        "bottom": 2980.9,
+        "overlap": 94.09999999999991
+      },
+      {
+        "id": "stair-east-south",
+        "a": [
+          2942.5,
+          2580
+        ],
+        "b": [
+          2942.5,
+          7257.5
+        ],
+        "section": "254x146x43 UB",
+        "depth": 259.6,
+        "width": 147.3,
+        "bottom": 2975.4,
+        "overlap": 99.59999999999991
+      },
+      {
+        "id": "study-north-cap",
+        "a": [
+          262.5,
+          3247.5
+        ],
+        "b": [
+          2942.5,
+          3247.5
+        ],
+        "section": "254x254x73 UC",
+        "depth": 254.1,
+        "width": 254.6,
+        "bottom": 2980.9,
+        "overlap": 94.09999999999991
+      }
+    ],
+    "crossingIds": [
+      "entrance-west",
+      "entrance-east"
+    ],
+    "deepestStockAxis": 2795.4,
+    "axisMax": 2800.9,
+    "loweredTrialAxis": 2800,
+    "upperAxisMax": 6170
+  },
+  "stair": {
+    "source": {
+      "id": "west-window-2",
+      "wall": "outer-west",
+      "centre": 7400,
+      "width": 1000,
+      "kind": "window",
+      "swing": "left",
+      "hinge": "low",
+      "leaves": 1,
+      "sill": 1750,
+      "head": 2850,
+      "spring": 2550,
+      "radialRingTrial": 215,
+      "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted.",
+      "operation": "FIXED +independentrevealgrille"
+    },
+    "midlanding": 1787.5,
+    "requiredSill": 1812.5,
+    "deficit": 62.5
+  },
+  "rcSensitivity": {
+    "depth": 200,
+    "above": 80,
+    "portalDepth": 280,
+    "rawCrown": 3065,
+    "clearance": 25,
+    "minimumFfl": 3650
+  }
+}
