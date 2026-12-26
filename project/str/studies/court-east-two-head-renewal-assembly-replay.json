@@ -23493,6 +23493,14 @@
     "carrierLockEngaged": true,
     "physicalAcceptance": false
   },
+  "r2MovementBinding": {
+    "conditionalComparisonCovered": false,
+    "reason": "No reciprocal R2-displacement trial",
+    "rows": [],
+    "receipt": null,
+    "actualCorrelatedR2Movement": null,
+    "actualFittedR2Accepted": false
+  },
   "crossGridClosureScope": "PSD bound applies to one specified west wrench and conjugate east rail-to-shoe differential compliance (equal/opposite unit-force port), not absolute settlement. All other closing terms jointly debit SAME residual gap, no cancellation. Actual coupled grid and wall/roof/thermal field are missing.",
   "conditionalSelectedStateEnvelopeEligible": false,
   "conditionalWitnessBoundToSameFactoredActions": false,
@@ -23808,6 +23816,7 @@
     "axis": "a6e2ade8b96dda4ba56f41487d499d881d71361894e7517b9ec2328f4aa2f1e2",
     "jointActionLedger": "99955c9d5b1ec8eb8e993fc7432ea82db6b50344817ff96303d4d79bced2ca05",
     "reciprocalGrid": null,
+    "r2MovementBinding": null,
     "protectedWitnessInput": "4310e7e1276b8f4eab0da5afcd229b3e325331082cfec035bce7f3ce69c25be5",
     "conditionalWitness": null,
     "unrelated": "50620520bb6ae551a02466d259c1d17ef4deb7a86fa25e22c99aa78fe7e213e4",
