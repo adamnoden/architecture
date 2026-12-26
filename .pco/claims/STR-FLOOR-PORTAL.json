@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 122,
-  "state": "released",
-  "leaseId": "8c5905a7-ca13-4a92-9e4f-c4095508293c",
+  "generation": 123,
+  "state": "claimed",
+  "leaseId": "b65394e8-23a9-4996-bfe9-9be9aabcb20f",
   "holder": {
     "kind": "chatgpt",
-    "label": "court-east-loaded-zerg-20261225"
+    "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-25T15:49:56.035Z",
-  "heartbeatAt": "2026-12-25T16:25:15.561Z",
-  "expiresAt": "2026-12-25T16:25:15.561Z",
-  "branch": "work/str-court-east-loaded-20261225",
-  "note": "G122 active: exact native loaded budget, joined pin/collector signed replay, finite coform and interface checks, independent adversarial corrections. Preparing A1 and reproducible review-only checkpoint; no protected dispatch or physical approval.",
+  "claimedAt": "2026-12-26T06:09:32.000Z",
+  "heartbeatAt": "2026-12-26T06:09:32.000Z",
+  "expiresAt": "2026-12-26T10:09:32.000Z",
+  "branch": "work/str-floor-portal-g123-20261226",
+  "note": "Recover 116 G122 court-east files against post-IAS main, verify source and test joined guide support. Physical and roof gates held.",
   "predecessor": {
-    "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
-    "generation": 121,
-    "branch": "work/str-court-east-positive-20261225",
+    "leaseId": "8c5905a7-ca13-4a92-9e4f-c4095508293c",
+    "generation": 122,
+    "branch": "work/str-court-east-loaded-20261225",
     "checkpoint": {
-      "evidence": "Exact remote 78fea21d1f9d22fc6316e734786ae17282d65254 tree f056ac9a5cafad89cd14abdd292a6e497f9008bd parent c62af924; local identical tree 33152194. #1103 comment 8070155560. G121 41+2 new/70 inherited focused pass; ordinary 202/203 HAD auth timeout; deterministic native, receipts, source coverage and SVG; no protected run.",
-      "next": "Reacquire ordinary claim against fresh main, recover exact remote and Wick review. Retain pin-first 3mm local relief and 196.588/230 renewal candidate; measure independently loaded pin while seat locked, actual deflection and cheek contact, qualified actual rail/anchor/girder/support. Develop closure87 5mm relative coform, mast 44 comparison/positive lower shear and signed anchorage, actual heel and four MAT saddle details with HAD/MAT/RWT.",
-      "blocker": "Collector independent closure87 fails -11.1; measured coform +3.9 conditional. Actual net mast actions, section/serviceability and lower receiving tension/shear, actual support and withdrawal task, retained girder reinforcement and site/foundation resistance not qualified. HAD/MAT/RWT reentry unadmitted; ordinary unchanged HAD auth timed out. No construction or STR closure."
+      "evidence": "Exact remote fa77d2510f327b4205e2e1a19b21d89eb8c0c273 fetched with tree 8cd08071d75fbb34f0bb8490be301155f41b558c and parent 78fea21d1f9d22fc6316e734786ae17282d65254; #1103 comment 8071024315; 154/154 focused + 190/190 control, full typecheck, six exact receipts; isolated HAD timeout and traced pass, broad fresh HAD 102.664s pass; no gate edits or protected dispatch.",
+      "next": "Recover exact fa77d251; independently support the pair of guide rows at 6680/6840 via real lower reversible shear/hold-down spine, derive finite stiffness/resistance and as-built fit, establish pin loaded two-cheek contact and actual wheel/load provenance before release; coordinate Wick, HAD/MAT/RWT; no merge without fresh exact review.",
+      "blocker": "44x90 free mast 122.317mm and even translational guide 5.102mm vs 3mm; compact pin conditional .031608mm axis reserve, lower through-flange/rod setting and finite closure/coform/MAT reentry rejected; no physical support, site/foundation resistance or approved renewal."
     }
   },
   "recoverySource": {
-    "leaseId": "c08ef859-e537-44c2-af0b-b5ef05aed265",
-    "generation": 121,
-    "branch": "work/str-court-east-positive-20261225",
+    "leaseId": "8c5905a7-ca13-4a92-9e4f-c4095508293c",
+    "generation": 122,
+    "branch": "work/str-court-east-loaded-20261225",
     "checkpoint": {
-      "evidence": "Exact remote 78fea21d1f9d22fc6316e734786ae17282d65254 tree f056ac9a5cafad89cd14abdd292a6e497f9008bd parent c62af924; local identical tree 33152194. #1103 comment 8070155560. G121 41+2 new/70 inherited focused pass; ordinary 202/203 HAD auth timeout; deterministic native, receipts, source coverage and SVG; no protected run.",
-      "next": "Reacquire ordinary claim against fresh main, recover exact remote and Wick review. Retain pin-first 3mm local relief and 196.588/230 renewal candidate; measure independently loaded pin while seat locked, actual deflection and cheek contact, qualified actual rail/anchor/girder/support. Develop closure87 5mm relative coform, mast 44 comparison/positive lower shear and signed anchorage, actual heel and four MAT saddle details with HAD/MAT/RWT.",
-      "blocker": "Collector independent closure87 fails -11.1; measured coform +3.9 conditional. Actual net mast actions, section/serviceability and lower receiving tension/shear, actual support and withdrawal task, retained girder reinforcement and site/foundation resistance not qualified. HAD/MAT/RWT reentry unadmitted; ordinary unchanged HAD auth timed out. No construction or STR closure."
+      "evidence": "Exact remote fa77d2510f327b4205e2e1a19b21d89eb8c0c273 fetched with tree 8cd08071d75fbb34f0bb8490be301155f41b558c and parent 78fea21d1f9d22fc6316e734786ae17282d65254; #1103 comment 8071024315; 154/154 focused + 190/190 control, full typecheck, six exact receipts; isolated HAD timeout and traced pass, broad fresh HAD 102.664s pass; no gate edits or protected dispatch.",
+      "next": "Recover exact fa77d251; independently support the pair of guide rows at 6680/6840 via real lower reversible shear/hold-down spine, derive finite stiffness/resistance and as-built fit, establish pin loaded two-cheek contact and actual wheel/load provenance before release; coordinate Wick, HAD/MAT/RWT; no merge without fresh exact review.",
+      "blocker": "44x90 free mast 122.317mm and even translational guide 5.102mm vs 3mm; compact pin conditional .031608mm axis reserve, lower through-flange/rod setting and finite closure/coform/MAT reentry rejected; no physical support, site/foundation resistance or approved renewal."
     }
-  },
-  "checkpoint": {
-    "evidence": "Exact remote fa77d2510f327b4205e2e1a19b21d89eb8c0c273 fetched with tree 8cd08071d75fbb34f0bb8490be301155f41b558c and parent 78fea21d1f9d22fc6316e734786ae17282d65254; #1103 comment 8071024315; 154/154 focused + 190/190 control, full typecheck, six exact receipts; isolated HAD timeout and traced pass, broad fresh HAD 102.664s pass; no gate edits or protected dispatch.",
-    "next": "Recover exact fa77d251; independently support the pair of guide rows at 6680/6840 via real lower reversible shear/hold-down spine, derive finite stiffness/resistance and as-built fit, establish pin loaded two-cheek contact and actual wheel/load provenance before release; coordinate Wick, HAD/MAT/RWT; no merge without fresh exact review.",
-    "blocker": "44x90 free mast 122.317mm and even translational guide 5.102mm vs 3mm; compact pin conditional .031608mm axis reserve, lower through-flange/rod setting and finite closure/coform/MAT reentry rejected; no physical support, site/foundation resistance or approved renewal."
-  },
-  "releasedAt": "2026-12-25T16:25:15.561Z",
-  "releaseReason": "handoff"
+  }
 }
