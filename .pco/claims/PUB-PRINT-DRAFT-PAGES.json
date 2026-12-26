@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T18:02:17.000Z",
-  "heartbeatAt": "2026-12-26T18:02:17.000Z",
-  "expiresAt": "2026-12-26T22:02:17.000Z",
+  "heartbeatAt": "2026-12-26T18:06:10.000Z",
+  "expiresAt": "2026-12-26T22:06:10.000Z",
   "branch": "work/pub-print-draft-pages-g3-20261226",
   "note": "Directed revision of verified Print draft only from a5e4d52b. No press or physical admission.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "evidence": "PR #1892 at 23e56d267. 37 B5 pages, 13 plates, complete dry assembly and 17 controls passed.",
       "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
     }
+  },
+  "pr": 1894,
+  "checkpoint": {
+    "evidence": "PR #1894 at 938a21fb8. 38 B5 pages, 13 plates, complete dry assembly and 19 focused, 48 adapter and 2 corridor controls passed.",
+    "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
   }
 }
