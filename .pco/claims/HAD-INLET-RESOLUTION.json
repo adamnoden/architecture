@@ -9,8 +9,8 @@
     "label": "had-south-service-route-20261226"
   },
   "claimedAt": "2026-12-26T15:38:37.322Z",
-  "heartbeatAt": "2026-12-26T15:38:37.322Z",
-  "expiresAt": "2026-12-26T17:08:37.322Z",
+  "heartbeatAt": "2026-12-26T16:04:21.758Z",
+  "expiresAt": "2026-12-26T17:34:21.758Z",
   "branch": "work/had-south-service-route-20261226",
   "note": "Owner-directed G109 southern service route follow-up from exact 77a457e5; fixed bay, RWT and independent pedestrian structure; no competing protected run or merge.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "next": "Reacquire on live main; coordinate Wick, RWT and STR to qualify a direct south house interface (unpositioned 690 mm raw sleeve band), independent actual short-module support/rest, protection and receiving without altering independent cold entry.",
       "blocker": "2429x2880 local bay bounded, not adopted. Actual upper bridge has 1465 mm unsupported projection; long draw sibling -182.054, 4785x600 rest and 393 vs255 offset; upper pair5.893<15, retained cold inlet fails; grade, actual capture/rating/fitting and supply held. No competing merge or protected admission."
     }
+  },
+  "checkpoint": {
+    "evidence": "f06144a90c242d9a750fdc77e29f429190977378; tree e9cf84565a1327e8ffdd58893843b25befad3e02; 32 final focused tests, 61 initial combined, source-fed write/check and typecheck pass; issue #1477 comment 8097301397",
+    "next": "Move indoor service reservation outside retained fan operation; qualify actual small fitted renewal module, support/capture and separately dry access; Wick review before any integration",
+    "blocker": "Full gauge renewals negative, stationary-tail and fan-worker clash, platform/escape overlap, real independent site/receiving/fittings/load not evidenced; no operational acceptance"
   }
 }
