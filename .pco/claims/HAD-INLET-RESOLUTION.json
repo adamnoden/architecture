@@ -1,44 +1,38 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 107,
-  "state": "released",
-  "leaseId": "650bf972-f685-45ba-a12b-24bdbe31e7b3",
+  "generation": 108,
+  "state": "claimed",
+  "leaseId": "bffe29cc-1382-48fa-9f6f-b87fc0167918",
   "holder": {
-    "kind": "chatgpt",
-    "label": "work-pilot-20261220-single"
+    "kind": "codex",
+    "label": "had-opposed-receiver-20261226"
   },
-  "claimedAt": "2026-12-26T02:13:54.000Z",
-  "heartbeatAt": "2026-12-26T04:01:20.000Z",
-  "expiresAt": "2026-12-26T04:01:20.000Z",
-  "branch": "work/had-inlet-wet-terminal-g107-20261226",
-  "note": "Explicit HAD recovery from released G106. Verify all 31 detached pavilion and wet-terminal evidence files. Retain physical holds.",
+  "claimedAt": "2026-12-26T10:29:30.354Z",
+  "heartbeatAt": "2026-12-26T10:29:30.354Z",
+  "expiresAt": "2026-12-26T11:59:30.354Z",
+  "branch": "work/had-opposed-receiver-20261226",
+  "note": "Owner-directed recovery G107 from 53d7ddd6; independent wet spool capture and dry receiver; no competing merge.",
   "predecessor": {
-    "leaseId": "c1f9a3e4-2da8-4926-922d-5d122f8221a4",
-    "generation": 106,
-    "branch": "work/had-wet-terminal-20261225",
+    "leaseId": "650bf972-f685-45ba-a12b-24bdbe31e7b3",
+    "generation": 107,
+    "branch": "work/had-inlet-wet-terminal-g107-20261226",
+    "pr": 1884,
     "checkpoint": {
-      "evidence": "Exact branch 51f11e987f5ec5864af8a1d087b8314fbc4c64f2/tree 28a7a875c9e70da91c68a5d038648b121cab0564 read back; 11 predecessor blobs intact; 15/15 predecessor + 23/23 new, typecheck, native write/check, water-replan read-only check and two reviewed drawings. Supplemental broad HAD stopped after 10 min: 100 passed, inherited closed715 Python 120 s timeout, remaining suite incomplete. Issue #1477 checkpoint 8066834655.",
-      "next": "Canonically reacquire; coordinate Wick before a live-lease-bound successor PR and complete exact protected CI; resolve north dry stance and actual straight cutover/real fittings/support/receiving. Repeat broad inherited regression on adequate runtime.",
-      "blocker": "Full route fails: cold presegment clash -94.040, north stance deficit at least 45.822, opposed gallery setting contact; actual support/capture/seals/site/pressure/receiver missing. #1872 technical lanes passed but unbound prior-lease preflight failed. No competing merge or physical adoption."
+      "evidence": "PR #1884 merged 9193e906da54bd17dd736d48f4c93f933dd194fd with all ten checks green. 31 diagnostic files, 100 pins, 192 HAD tests and 38 focused. See project/had/wet-terminal-result.md.",
+      "next": "Fresh lease from actual main. Prove installed cutover, dry north access, supported renewal, independent receiving and pressure before any physical closure. Do not replay historical branches.",
+      "blocker": "Cold clash 94.040 mm, north stance deficit at least 45.822 mm, gallery setting contact, real fittings/supports/seals/capture/site and supply unproved."
     }
   },
   "recoverySource": {
-    "leaseId": "c1f9a3e4-2da8-4926-922d-5d122f8221a4",
-    "generation": 106,
-    "branch": "work/had-wet-terminal-20261225",
+    "leaseId": "650bf972-f685-45ba-a12b-24bdbe31e7b3",
+    "generation": 107,
+    "branch": "work/had-inlet-wet-terminal-g107-20261226",
+    "pr": 1884,
     "checkpoint": {
-      "evidence": "Exact branch 51f11e987f5ec5864af8a1d087b8314fbc4c64f2/tree 28a7a875c9e70da91c68a5d038648b121cab0564 read back; 11 predecessor blobs intact; 15/15 predecessor + 23/23 new, typecheck, native write/check, water-replan read-only check and two reviewed drawings. Supplemental broad HAD stopped after 10 min: 100 passed, inherited closed715 Python 120 s timeout, remaining suite incomplete. Issue #1477 checkpoint 8066834655.",
-      "next": "Canonically reacquire; coordinate Wick before a live-lease-bound successor PR and complete exact protected CI; resolve north dry stance and actual straight cutover/real fittings/support/receiving. Repeat broad inherited regression on adequate runtime.",
-      "blocker": "Full route fails: cold presegment clash -94.040, north stance deficit at least 45.822, opposed gallery setting contact; actual support/capture/seals/site/pressure/receiver missing. #1872 technical lanes passed but unbound prior-lease preflight failed. No competing merge or physical adoption."
+      "evidence": "PR #1884 merged 9193e906da54bd17dd736d48f4c93f933dd194fd with all ten checks green. 31 diagnostic files, 100 pins, 192 HAD tests and 38 focused. See project/had/wet-terminal-result.md.",
+      "next": "Fresh lease from actual main. Prove installed cutover, dry north access, supported renewal, independent receiving and pressure before any physical closure. Do not replay historical branches.",
+      "blocker": "Cold clash 94.040 mm, north stance deficit at least 45.822 mm, gallery setting contact, real fittings/supports/seals/capture/site and supply unproved."
     }
-  },
-  "pr": 1884,
-  "checkpoint": {
-    "evidence": "PR #1884 merged 9193e906da54bd17dd736d48f4c93f933dd194fd with all ten checks green. 31 diagnostic files, 100 pins, 192 HAD tests and 38 focused. See project/had/wet-terminal-result.md.",
-    "next": "Fresh lease from actual main. Prove installed cutover, dry north access, supported renewal, independent receiving and pressure before any physical closure. Do not replay historical branches.",
-    "blocker": "Cold clash 94.040 mm, north stance deficit at least 45.822 mm, gallery setting contact, real fittings/supports/seals/capture/site and supply unproved."
-  },
-  "releasedAt": "2026-12-26T04:01:20.000Z",
-  "releaseReason": "handoff"
+  }
 }
