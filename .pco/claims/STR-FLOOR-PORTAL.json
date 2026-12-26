@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T06:09:32.000Z",
-  "heartbeatAt": "2026-12-26T06:09:32.000Z",
-  "expiresAt": "2026-12-26T10:09:32.000Z",
+  "heartbeatAt": "2026-12-26T06:19:25.000Z",
+  "expiresAt": "2026-12-26T10:19:25.000Z",
   "branch": "work/str-floor-portal-g123-20261226",
   "note": "Recover 116 G122 court-east files against post-IAS main, verify source and test joined guide support. Physical and roof gates held.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "next": "Recover exact fa77d251; independently support the pair of guide rows at 6680/6840 via real lower reversible shear/hold-down spine, derive finite stiffness/resistance and as-built fit, establish pin loaded two-cheek contact and actual wheel/load provenance before release; coordinate Wick, HAD/MAT/RWT; no merge without fresh exact review.",
       "blocker": "44x90 free mast 122.317mm and even translational guide 5.102mm vs 3mm; compact pin conditional .031608mm axis reserve, lower through-flange/rod setting and finite closure/coform/MAT reentry rejected; no physical support, site/foundation resistance or approved renewal."
     }
+  },
+  "checkpoint": {
+    "evidence": "Remote 2054de383e4a9766b39a911d7f9f0d5f851e84b3 tree 9959f52107c1a450cfd143e8f6b8f9b27b61286b, #1103 comment 8086417226. G122 full 116 additions, seven producer regenerations (19 provenance leaves), three guide comparison files. 133 JS + 27 native, 190 controls, ordinary HAD, repo and typecheck passed.",
+    "next": "Independent exact scope review, all protected checks, live publication preflight and expected-head merge then handoff.",
+    "blocker": "West guide trial reverses required hold-down. No wall slot, shaft, signed foundation stiffness, fitted capture or actual release evidence. Physical and roof acceptance held."
   }
 }
