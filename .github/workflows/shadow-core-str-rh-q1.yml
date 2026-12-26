@@ -275,7 +275,7 @@ jobs:
              if(x.path!==workflow){const p=pins.find(y=>y[0]===x.path);need(p&&p[1]===x.newBlob&&p[2]===x.rawSHA256,'Reviewed module pin differs')}
              addedBytes.set(x.path,b)
            }
-           const raw={package:regular(join(root,'package.json')),lock:regular(join(root,'package-lock.json')),rhReview:addedBytes.get('scripts/ci-shadow/q1-combined/rh/weighted-rh-q1-reviewed.json'),strManifest:addedBytes.get('scripts/ci-shadow/q1-combined/str/str-manifest.json')}
+           const raw={package:regular(join(root,"package.json")),lock:regular(join(root,'package-lock.json')),rhReview:addedBytes.get('scripts/ci-shadow/q1-combined/rh/weighted-rh-q1-reviewed.json'),strManifest:addedBytes.get('scripts/ci-shadow/q1-combined/str/str-manifest.json')}
            need(blob(raw.package)===reviewed.packageBlob&&blob(raw.lock)===reviewed.lockBlob,'Actual raw dependency source differs')
            const run={repository:env.GITHUB_REPOSITORY,runId:env.GITHUB_RUN_ID,attempt:env.GITHUB_RUN_ATTEMPT,workflowSha:W}
            return {args:[basis,basisBytes,basisSHA,approvalBytes,approvalSHA,addedBytes,run,raw],basisBytes,approvalBytes,addedBytes}
@@ -332,7 +332,7 @@ jobs:
           }
           }
           Q1_TRUSTED_SOURCE
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --source-only
       - &worker_runtime
         name: Prepare isolated current health runtime
@@ -415,7 +415,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
           "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
@@ -519,7 +519,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
           "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
@@ -623,7 +623,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
           "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
@@ -727,7 +727,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           /usr/bin/mkdir -m 700 "$RUNNER_TEMP/shadow-receipt"
           "$node_bin" "$RUNNER_TEMP/shadow-helpers/shadow-runner.mjs" --prepare-shadow-only "$RUNNER_TEMP/shadow-identity.json" "$RUNNER_TEMP/shadow-plan.json"
@@ -831,7 +831,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
@@ -938,7 +938,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
@@ -1122,7 +1122,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
@@ -1226,7 +1226,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
@@ -1338,7 +1338,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
@@ -1448,7 +1448,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/str-q1-helpers/str-runner.mjs" "$GITHUB_JOB"
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
@@ -1658,7 +1658,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
       - name: Upload exact shadow receipt
@@ -1760,7 +1760,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
       - name: Upload exact shadow receipt
@@ -1862,7 +1862,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
       - name: Upload exact shadow receipt
@@ -1964,7 +1964,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
       - name: Upload exact shadow receipt
@@ -2066,7 +2066,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
       - name: Upload exact shadow receipt
@@ -2167,7 +2167,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" "$RUNNER_TEMP/combined-q1-helpers/monolith-runner.mjs"
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --verify-output
@@ -2373,7 +2373,7 @@ jobs:
           node_real="$(/usr/bin/readlink -f -- "$node_bin")"
           q1_validate_node_paths "$node_bin" "$node_real" "$q1_phase" || exit 1
           [[ -x "$node_bin" && -f "$node_bin" ]] || exit 1
-          printf '%s  %s\n' 'facd3451adfca63443d994d7347a8be28db4719ec544e697e7a5d4fad6465ca2' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
+          printf '%s  %s\n' 'bba4a62a23c2e73ede238ea76d107e7f9495c8b25a5c8202f29e3f60fbc1b633' "$RUNNER_TEMP/q1-trusted-source.mjs" | /usr/bin/sha256sum --check --status
           "$node_bin" "$RUNNER_TEMP/q1-trusted-source.mjs" --prepare-role
           "$node_bin" --input-type=module - <<'Q1_AUTHENTICATED_COMPARISON'
           // Inline in independently reviewed selected W aggregate workflow, before importing any copied module.
