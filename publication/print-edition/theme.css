@@ -40,8 +40,8 @@ figure + p { margin-top: 6mm; }
 #title .subtitle { font-size: 16pt; margin-bottom: 7mm; }
 #installed img, #removed img { height: 106.95mm; }
 #installed figure, #removed figure { padding-top: 26mm; }
-#fixed img, #timber img { height: 138mm; }
-#fixed figure, #timber figure { padding-top: 16mm; }
+#fixed img, #timber img { width: 138mm; height: 152mm; }
+#fixed figure, #timber figure { padding-top: 9mm; }
 #section img, #flank img { height: 110.4mm; }
 #section figure, #flank figure { padding-top: 26mm; }
 #layers img, #junction img, #recovery img, #geography img { width: 138mm; height: 84.09375mm; }

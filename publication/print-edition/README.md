@@ -16,8 +16,14 @@ against the changed source. Each line anchor hashes the entire matched line
 without its newline. The file hash also protects the surrounding argument.
 Review plates.json against the actual sources, viewports, omitted labels and
 composed SVG bytes. Keep the renewal pair diagrammatic and unscaled. The
-Study pair compares unselected finishes. The plan pair retains graphical
-scales at a common reduction. The sections show reservations and provisional
+Study spread locates the actual lower bay in the fixed occupied room, then shows
+the source-fed guarded no-lift trial as an unselected finish-renewal comparison.
+It makes no physical handling or selected-hardware claim. Chapter nine closes
+on ordinary occupation; its authority is pinned to Design for Repose. The plan pair retains graphical
+scales at a common reduction, but the separately sourced first-floor corridor
+development is not a coordinated successor to the earlier ground, exterior and
+sections. Its stair opening is withheld; Entrance/Garden are design-relative
+reader labels, not geographic bearings. Canonical technical artwork is unchanged. The sections show reservations and provisional
 construction, without implying verified structure or installed systems.
 
 Run from the repository root with the publication dependencies and Poppler.
