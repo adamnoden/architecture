@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Arial, Helvetica, sans-serif">
+<title>G124 — positive cap connection comparison</title>
+<rect x="0" y="0" width="594" height="420" fill="#fff" stroke="none" stroke-width="0.3" stroke-dasharray=""/>
+<text x="10" y="11" font-size="5" fill="#23383d" font-weight="600" text-anchor="start">OVID’S HOUSE  /  STRUCTURE</text>
+<text x="10" y="21" font-size="6.2" fill="#23383d" font-weight="600" text-anchor="start">COURT PORTAL  ·  P28 / P29 POSITIVE CAP CONNECTION</text>
+<text x="584" y="11" font-size="4.2" fill="#a73c2d" font-weight="600" text-anchor="end">G124  /  CONDITIONAL CAP WRENCH</text>
+<text x="584" y="20" font-size="3.2" fill="#647479" font-weight="400" text-anchor="end">A2 · mm / kN / kNm · NOT RELEASED FOR CONSTRUCTION</text>
+<line x1="10" y1="28" x2="584" y2="28" stroke="#23383d" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="302" y1="33" x2="302" y2="391" stroke="#647479" stroke-width="0.3" stroke-dasharray=""/>
+<line x1="10" y1="266" x2="584" y2="266" stroke="#647479" stroke-width="0.3" stroke-dasharray=""/>
+<text x="10" y="38" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">A  CAP PLAN / COMMON FLUSH PLATE</text>
+<text x="10" y="43" font-size="3" fill="#647479" font-weight="400" text-anchor="start">1:3 · P28 shown; P29 same local geometry. Red circle = shaft projection.</text>
+<rect x="28" y="56" width="200" height="200" fill="#e8e4d9" stroke="#647479" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="43" y="97.6667" width="106.6667" height="116.6667" fill="#c4d9df" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="128" cy="156" r="66.6667" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="2 1"/>
+<line x1="28" y1="156" x2="228" y2="156" stroke="#647479" stroke-width="0.25" stroke-dasharray="2 1"/>
+<text x="185" y="154" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">Girder begins Y8050</text>
+<line x1="44.6667" y1="97.6667" x2="44.6667" y2="214.3333" stroke="#a73c2d" stroke-width="0.45" stroke-dasharray="1.5 1"/>
+<rect x="62.1667" y="147.6667" width="16.6667" height="16.6667" fill="#245b74" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="70.5" cy="156" r="11.7851" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1 1"/>
+<rect x="95.5" y="147.6667" width="16.6667" height="16.6667" fill="#245b74" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="103.8333" cy="156" r="11.7851" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1 1"/>
+<rect x="83" y="206" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="83" y="172.6667" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="93" cy="191" r="6.6667" fill="#fff" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="93" cy="191" r="3.6667" fill="#fff" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="93" cy="191" r="3.3333" fill="#245b74" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="93" cy="191" r="9.5667" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1.4 1"/>
+<rect x="83" y="136" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="83" y="102.6667" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="93" cy="121" r="6.6667" fill="#fff" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="93" cy="121" r="3.6667" fill="#fff" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="93" cy="121" r="3.3333" fill="#245b74" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="93" cy="121" r="9.5667" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1.4 1"/>
+<rect x="116.3333" y="206" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="116.3333" y="172.6667" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="126.3333" cy="191" r="6.6667" fill="#fff" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="126.3333" cy="191" r="3.6667" fill="#fff" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="126.3333" cy="191" r="3.3333" fill="#245b74" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="126.3333" cy="191" r="9.5667" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1.4 1"/>
+<rect x="116.3333" y="136" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="116.3333" y="102.6667" width="20" height="3.3333" fill="#28695f" stroke="#28695f" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="126.3333" cy="121" r="6.6667" fill="#fff" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="126.3333" cy="121" r="3.6667" fill="#fff" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="126.3333" cy="121" r="3.3333" fill="#245b74" stroke="#23383d" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="126.3333" cy="121" r="9.5667" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1.4 1"/>
+<rect x="86.3333" y="149.3333" width="13.3333" height="13.3333" fill="#efd9d1" stroke="#a73c2d" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="119.6667" y="149.3333" width="13.3333" height="13.3333" fill="#efd9d1" stroke="#a73c2d" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="79.6667" y="107.6667" width="26.6667" height="26.6667" fill="none" stroke="#a73c2d" stroke-width="0.3" stroke-dasharray="2 1"/>
+<line x1="28" y1="52" x2="228" y2="52" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="27" y1="53" x2="29" y2="51" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="227" y1="53" x2="229" y2="51" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="128" y="50.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">600 cap</text>
+<line x1="43" y1="93.6667" x2="149.6667" y2="93.6667" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="42" y1="94.6667" x2="44" y2="92.6667" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="148.6667" y1="94.6667" x2="150.6667" y2="92.6667" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="96.3333" y="92.1667" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">320 plate</text>
+<line x1="21" y1="56" x2="21" y2="256" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="20" y1="57" x2="22" y2="55" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="20" y1="257" x2="22" y2="255" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="19.6" y="156" transform="rotate(-90 19.6 156)" font-size="2.8" fill="#647479" text-anchor="middle">600 cap</text>
+<line x1="39" y1="97.6667" x2="39" y2="214.3333" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="38" y1="98.6667" x2="40" y2="96.6667" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="38" y1="215.3333" x2="40" y2="213.3333" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="37.6" y="156" transform="rotate(-90 37.6 156)" font-size="2.8" fill="#647479" text-anchor="middle">350 plate</text>
+<line x1="93" y1="112" x2="126.3333" y2="112" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="92" y1="113" x2="94" y2="111" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="125.3333" y1="113" x2="127.3333" y2="111" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="109.6667" y="110.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">100 ports</text>
+<line x1="156.6667" y1="121" x2="156.6667" y2="191" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="155.6667" y1="122" x2="157.6667" y2="120" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="155.6667" y1="192" x2="157.6667" y2="190" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="155.2667" y="156" transform="rotate(-90 155.2667 156)" font-size="2.8" fill="#647479" text-anchor="middle">210 port pitch</text>
+<line x1="70.5" y1="173" x2="103.8333" y2="173" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="69.5" y1="174" x2="71.5" y2="172" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="102.8333" y1="174" x2="104.8333" y2="172" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="87.1667" y="171.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">100 feet</text>
+<polyline points="70.5,156 50,137 36,137" fill="none" stroke="#245b74" stroke-width="0.25" stroke-dasharray=""/>
+<text x="33" y="134" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="start">50 RHS</text>
+<text x="34" y="213" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="start">Ø20/22/40</text>
+<polyline points="44,209 61,205 93,191" fill="none" stroke="#245b74" stroke-width="0.25" stroke-dasharray=""/>
+<text x="190" y="94" font-size="2.8" fill="#a73c2d" font-weight="400" text-anchor="start">Ø57.4 tool</text>
+<polyline points="190,96 182,99 126.3333,121" fill="none" stroke="#a73c2d" stroke-width="0.25" stroke-dasharray=""/>
+<text x="229" y="61" font-size="3.2" fill="#23383d" font-weight="600" text-anchor="start">GRID 1:20</text>
+<rect x="240" y="175" width="30" height="30" fill="#e8e4d9" stroke="#647479" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="242.25" y="181.25" width="16" height="17.5" fill="#c4d9df" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="255" cy="190" r="10" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1 1"/>
+<text x="274" y="191" font-size="2.9" fill="#23383d" font-weight="600" text-anchor="start">P28</text>
+<rect x="240" y="83.75" width="30" height="30" fill="#e8e4d9" stroke="#647479" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="242.25" y="90" width="16" height="17.5" fill="#c4d9df" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<circle cx="255" cy="98.75" r="10" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1 1"/>
+<text x="274" y="99.75" font-size="2.9" fill="#23383d" font-weight="600" text-anchor="start">P29</text>
+<line x1="233" y1="98.75" x2="233" y2="190" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="232" y1="99.75" x2="234" y2="97.75" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="232" y1="191" x2="234" y2="189" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="231.6" y="144.375" transform="rotate(-90 231.6 144.375)" font-size="2.8" fill="#647479" text-anchor="middle">1825 centres</text>
+<text x="229" y="211" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">P28 Y8050</text>
+<text x="229" y="215.8" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">P29 Y9875</text>
+<text x="229" y="220.6" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">Shaft X4500 / Ø400</text>
+<text x="229" y="225.4" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">Plate X4245–4565</text>
+<text x="229" y="230.2" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">Y ±175</text>
+<text x="229" y="235" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">Ports X4395/4495</text>
+<text x="229" y="239.8" font-size="2.65" fill="#647479" font-weight="400" text-anchor="start">Y ±105</text>
+<text x="10" y="260" font-size="3" fill="#a73c2d" font-weight="600" text-anchor="start">X4250 red dashed edge rejected; X4245 comparative extension only. No cage/development credit.</text>
+<text x="312" y="38" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">B  HEAD / CAP / SHAFT SECTION</text>
+<text x="312" y="43" font-size="3" fill="#647479" font-weight="400" text-anchor="start">1:3 · X–Z at head centre; adjacent rod rows projected, not developed.</text>
+<rect x="342" y="58" width="200" height="190" fill="#e8e4d9" stroke="#647479" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="375.3333" y="248" width="133.3333" height="9" fill="#e8e4d9" stroke="#647479" stroke-width="0.3" stroke-dasharray="2 1"/>
+<rect x="357" y="58" width="106.6667" height="8.3333" fill="#c4d9df" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="358.6667" y1="58" x2="358.6667" y2="66.3333" stroke="#a73c2d" stroke-width="0.45" stroke-dasharray="1 1"/>
+<rect x="400.3333" y="66.3333" width="13.3333" height="26.6667" fill="#efd9d1" stroke="#a73c2d" stroke-width="0.4" stroke-dasharray=""/>
+<rect x="433.6667" y="66.3333" width="13.3333" height="26.6667" fill="#efd9d1" stroke="#a73c2d" stroke-width="0.4" stroke-dasharray=""/>
+<line x1="384.5" y1="51" x2="384.5" y2="58" stroke="#245b74" stroke-width="2" stroke-dasharray=""/>
+<text x="384.5" y="49" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="middle">X4327.5</text>
+<line x1="417.8333" y1="51" x2="417.8333" y2="58" stroke="#245b74" stroke-width="2" stroke-dasharray=""/>
+<text x="417.8333" y="49" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="middle">X4427.5</text>
+<rect x="403.3333" y="58" width="7.3333" height="8.3333" fill="#fff" stroke="#647479" stroke-width="0.25" stroke-dasharray="1 1"/>
+<line x1="407" y1="59" x2="407" y2="75.3333" stroke="#647479" stroke-width="0.35" stroke-dasharray="1 1"/>
+<rect x="436.6667" y="58" width="7.3333" height="8.3333" fill="#fff" stroke="#647479" stroke-width="0.25" stroke-dasharray="1 1"/>
+<line x1="440.3333" y1="59" x2="440.3333" y2="75.3333" stroke="#647479" stroke-width="0.35" stroke-dasharray="1 1"/>
+<line x1="442" y1="53" x2="442" y2="258" stroke="#647479" stroke-width="0.22" stroke-dasharray="2 1"/>
+<line x1="334" y1="58" x2="334" y2="248" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="333" y1="59" x2="335" y2="57" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="333" y1="249" x2="335" y2="247" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="332.6" y="153" transform="rotate(-90 332.6 153)" font-size="2.8" fill="#647479" text-anchor="middle">570 cap depth</text>
+<line x1="342" y1="245" x2="542" y2="245" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="341" y1="246" x2="343" y2="244" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="541" y1="246" x2="543" y2="244" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="442" y="243.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">600 cap</text>
+<line x1="375.3333" y1="260" x2="508.6667" y2="260" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="374.3333" y1="261" x2="376.3333" y2="259" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="507.6667" y1="261" x2="509.6667" y2="259" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="442" y="258.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">Ø400 shaft</text>
+<line x1="470.6667" y1="58" x2="470.6667" y2="66.3333" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="469.6667" y1="59" x2="471.6667" y2="57" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="469.6667" y1="67.3333" x2="471.6667" y2="65.3333" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="469.2667" y="62.1667" transform="rotate(-90 469.2667 62.1667)" font-size="2.8" fill="#647479" text-anchor="middle">25 flush plate</text>
+<line x1="455" y1="66.3333" x2="455" y2="93" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="454" y1="67.3333" x2="456" y2="65.3333" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="454" y1="94" x2="456" y2="92" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="453.6" y="79.6667" transform="rotate(-90 453.6 79.6667)" font-size="2.8" fill="#647479" text-anchor="middle">80 key</text>
+<text x="353" y="186" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Cap top Z-180 / shaft datum Z-750.</text>
+<text x="353" y="191" font-size="3" fill="#647479" font-weight="400" text-anchor="start">465 mm remaining concrete below key, not development.</text>
+<text x="353" y="196" font-size="3" fill="#647479" font-weight="400" text-anchor="start">P28 plate projects past girder by 175 mm (cap distinct).</text>
+<text x="353" y="201" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Shaft projection adverse. No cap spread, tension, shear</text>
+<text x="353" y="206" font-size="3" fill="#647479" font-weight="400" text-anchor="start">or reinforcement resistance inferred.</text>
+<text x="584" y="58" font-size="2.8" fill="#647479" font-weight="400" text-anchor="end">Z-180</text>
+<text x="584" y="249" font-size="2.8" fill="#647479" font-weight="400" text-anchor="end">Z-750</text>
+<text x="10" y="278" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">C  PORTS / COMPRESSION LANDS / KEY</text>
+<text x="10" y="283" font-size="3" fill="#647479" font-weight="400" text-anchor="start">1:2 · Y–Z through X4395 · only plate and key depth authored</text>
+<rect x="47.5" y="301" width="175" height="57.5" fill="#e8e4d9" stroke="#647479" stroke-width="0.25" stroke-dasharray="1 1"/>
+<rect x="47.5" y="301" width="175" height="12.5" fill="#c4d9df" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="125" y="313.5" width="20" height="40" fill="#efd9d1" stroke="#a73c2d" stroke-width="0.4" stroke-dasharray=""/>
+<rect x="77" y="301" width="11" height="12.5" fill="#fff" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="77.5" y="301" width="10" height="12.5" fill="#245b74" stroke="#245b74" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="72.5" y1="313.5" x2="92.5" y2="313.5" stroke="#647479" stroke-width="0.5" stroke-dasharray="1 1"/>
+<line x1="68.15" y1="297" x2="96.85" y2="297" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="67.15" y1="298" x2="69.15" y2="296" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="95.85" y1="298" x2="97.85" y2="296" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="82.5" y="295.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">Ø57.4</text>
+<line x1="82.5" y1="313.5" x2="82.5" y2="325.5" stroke="#647479" stroke-width="0.4" stroke-dasharray="1 1"/>
+<line x1="55" y1="314" x2="60" y2="314" stroke="#28695f" stroke-width="0.9" stroke-dasharray=""/>
+<line x1="105" y1="314" x2="110" y2="314" stroke="#28695f" stroke-width="0.9" stroke-dasharray=""/>
+<rect x="182" y="301" width="11" height="12.5" fill="#fff" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="182.5" y="301" width="10" height="12.5" fill="#245b74" stroke="#245b74" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="177.5" y1="313.5" x2="197.5" y2="313.5" stroke="#647479" stroke-width="0.5" stroke-dasharray="1 1"/>
+<line x1="173.15" y1="297" x2="201.85" y2="297" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="172.15" y1="298" x2="174.15" y2="296" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="200.85" y1="298" x2="202.85" y2="296" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="187.5" y="295.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">Ø57.4</text>
+<line x1="187.5" y1="313.5" x2="187.5" y2="325.5" stroke="#647479" stroke-width="0.4" stroke-dasharray="1 1"/>
+<line x1="160" y1="314" x2="165" y2="314" stroke="#28695f" stroke-width="0.9" stroke-dasharray=""/>
+<line x1="210" y1="314" x2="215" y2="314" stroke="#28695f" stroke-width="0.9" stroke-dasharray=""/>
+<line x1="230.5" y1="301" x2="230.5" y2="313.5" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="229.5" y1="302" x2="231.5" y2="300" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="229.5" y1="314.5" x2="231.5" y2="312.5" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="229.1" y="307.25" transform="rotate(-90 229.1 307.25)" font-size="2.8" fill="#647479" text-anchor="middle">25 plate</text>
+<line x1="153" y1="313.5" x2="153" y2="353.5" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="152" y1="314.5" x2="154" y2="312.5" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="152" y1="354.5" x2="154" y2="352.5" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="151.6" y="333.5" transform="rotate(-90 151.6 333.5)" font-size="2.8" fill="#647479" text-anchor="middle">80 key</text>
+<line x1="82.5" y1="358" x2="187.5" y2="358" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="81.5" y1="359" x2="83.5" y2="357" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="186.5" y1="359" x2="188.5" y2="357" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="135" y="356.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">210 rod centres</text>
+<text x="135" y="365" font-size="3" fill="#28695f" font-weight="600" text-anchor="middle">Green = 60 × 10 compression land; key 40 × 40.</text>
+<text x="12" y="373" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">Rod Ø20 / hole Ø22 / duct Ø40; socket Ø57.4 before frame welding only.</text>
+<text x="12" y="377.7" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">Dashed continuation: actual rod/duct depth, reinforcement and tension development undefined.</text>
+<text x="312" y="278" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">D  SIGNED CAP ACTIONS / FIT HOLDS</text>
+<text x="312" y="283" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Trial 150 kN/mm · 10000 kNm/rad; not actual cap stiffness</text>
+<rect x="312" y="289" width="272" height="10" fill="#e8e4d9" stroke="none" stroke-width="0.3" stroke-dasharray=""/>
+<text x="313" y="293" font-size="2.8" fill="#23383d" font-weight="600" text-anchor="start">STATE / HEAD</text>
+<text x="313" y="297" font-size="2.5" fill="#647479" font-weight="400" text-anchor="start">pressure / suction</text>
+<text x="358" y="293" font-size="2.8" fill="#23383d" font-weight="600" text-anchor="start">FOOT W / E</text>
+<text x="358" y="297" font-size="2.5" fill="#647479" font-weight="400" text-anchor="start">kN +comp / −T</text>
+<text x="409" y="293" font-size="2.8" fill="#23383d" font-weight="600" text-anchor="start">NET Fz</text>
+<text x="409" y="297" font-size="2.5" fill="#647479" font-weight="400" text-anchor="start">kN</text>
+<text x="443" y="293" font-size="2.8" fill="#23383d" font-weight="600" text-anchor="start">ROD T / LAND C</text>
+<text x="443" y="297" font-size="2.5" fill="#647479" font-weight="400" text-anchor="start">kN totals</text>
+<text x="492" y="293" font-size="2.8" fill="#23383d" font-weight="600" text-anchor="start">KEY Y PAIR / My TOP</text>
+<text x="492" y="297" font-size="2.5" fill="#647479" font-weight="400" text-anchor="start">kN / kNm on frame</text>
+<line x1="312" y1="299" x2="584" y2="299" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="313" y="303.7" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">P / P28</text>
+<text x="358" y="303.7" font-size="2.9" fill="#23383d" font-weight="600" text-anchor="start">10.14 / 7.13</text>
+<text x="409" y="303.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">17.26</text>
+<text x="443" y="303.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">4.38 / 21.65</text>
+<text x="492" y="303.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">-0.945 / 1.822 · 2.265</text>
+<line x1="312" y1="306" x2="584" y2="306" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="313" y="310.7" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">P / P29</text>
+<text x="358" y="310.7" font-size="2.9" fill="#a73c2d" font-weight="600" text-anchor="start">2.85 / -8.73</text>
+<text x="409" y="310.7" font-size="2.9" fill="#a73c2d" font-weight="400" text-anchor="start">-5.88</text>
+<text x="443" y="310.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">5.88 / 0.00</text>
+<text x="492" y="310.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">-1.573 / 2.565 · -0.141</text>
+<line x1="312" y1="313" x2="584" y2="313" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="313" y="317.7" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">S / P28</text>
+<text x="358" y="317.7" font-size="2.9" fill="#a73c2d" font-weight="600" text-anchor="start">4.47 / -5.84</text>
+<text x="409" y="317.7" font-size="2.9" fill="#a73c2d" font-weight="400" text-anchor="start">-1.36</text>
+<text x="443" y="317.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">4.93 / 3.56</text>
+<text x="492" y="317.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">-0.314 / -0.568 · 0.348</text>
+<line x1="312" y1="320" x2="584" y2="320" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="313" y="324.7" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">S / P29</text>
+<text x="358" y="324.7" font-size="2.9" fill="#23383d" font-weight="600" text-anchor="start">8.51 / 4.24</text>
+<text x="409" y="324.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">12.75</text>
+<text x="443" y="324.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">4.36 / 17.11</text>
+<text x="492" y="324.7" font-size="2.9" fill="#23383d" font-weight="400" text-anchor="start">-0.918 / -0.090 · 1.776</text>
+<line x1="312" y1="327" x2="584" y2="327" stroke="#647479" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="312" y1="334.5" x2="584" y2="334.5" stroke="#647479" stroke-width="0.15" stroke-dasharray=""/>
+<text x="313" y="333" font-size="2.85" fill="#23383d" font-weight="400" text-anchor="start">X4250 rejected / X4245 foot + toe reserve</text>
+<text x="583" y="333" font-size="2.85" fill="#a73c2d" font-weight="600" text-anchor="end">-1.855 / 3.145 mm</text>
+<line x1="312" y1="340.5" x2="584" y2="340.5" stroke="#647479" stroke-width="0.15" stroke-dasharray=""/>
+<text x="313" y="339" font-size="2.85" fill="#23383d" font-weight="400" text-anchor="start">Plate/cap / bare socket edge / post-frame tool</text>
+<text x="583" y="339" font-size="2.85" fill="#a73c2d" font-weight="600" text-anchor="end">5.000 / 1.300 / -3.055 mm</text>
+<line x1="312" y1="346.5" x2="584" y2="346.5" stroke="#647479" stroke-width="0.15" stroke-dasharray=""/>
+<text x="313" y="345" font-size="2.85" fill="#23383d" font-weight="400" text-anchor="start">Strip/duct coform / independently set</text>
+<text x="583" y="345" font-size="2.85" fill="#a73c2d" font-weight="600" text-anchor="end">5.000 / -15.000 mm</text>
+<line x1="312" y1="352.5" x2="584" y2="352.5" stroke="#647479" stroke-width="0.15" stroke-dasharray=""/>
+<text x="313" y="351" font-size="2.85" fill="#23383d" font-weight="400" text-anchor="start">Strip/key + toe coform / independently set</text>
+<text x="583" y="351" font-size="2.85" fill="#a73c2d" font-weight="600" text-anchor="end">6.000 / -14.000 mm</text>
+<line x1="312" y1="358.5" x2="584" y2="358.5" stroke="#647479" stroke-width="0.15" stroke-dasharray=""/>
+<text x="313" y="357" font-size="2.85" fill="#23383d" font-weight="400" text-anchor="start">Rod/hole radial / independent corner</text>
+<text x="583" y="357" font-size="2.85" fill="#a73c2d" font-weight="600" text-anchor="end">-39.000 / -55.569 mm</text>
+<line x1="312" y1="364.5" x2="584" y2="364.5" stroke="#647479" stroke-width="0.15" stroke-dasharray=""/>
+<text x="313" y="363" font-size="2.85" fill="#23383d" font-weight="400" text-anchor="start">Shaft projection: duct / foot / strip adverse</text>
+<text x="583" y="363" font-size="2.85" fill="#a73c2d" font-weight="600" text-anchor="end">-25.06 / -51.59 / -65.75 mm</text>
+<text x="312" y="372" font-size="3.1" fill="#a73c2d" font-weight="600" text-anchor="start">HOLD: no independent fit; no post-frame socket access.</text>
+<text x="312" y="378" font-size="2.85" fill="#647479" font-weight="400" text-anchor="start">Co-jig relative radial offset &lt; 1 mm not measured; no key seating under uplift.</text>
+<text x="312" y="382.5" font-size="2.85" fill="#647479" font-weight="400" text-anchor="start">No local plate, rod, land, key, cap, shaft, reinforcement or site resistance admitted.</text>
+<line x1="10" y1="391" x2="584" y2="391" stroke="#23383d" stroke-width="0.5" stroke-dasharray=""/>
+<text x="10" y="399" font-size="3.25" fill="#23383d" font-weight="600" text-anchor="start">SOURCE: exact signed k150/r10000 rows; finite unilateral centroid comparisons, no preload or contact law.</text>
+<text x="10" y="406" font-size="2.8" fill="#647479" font-weight="400" text-anchor="start">Native 8af022de665f / geometry f561923d24a1 / modes 2f527e49a956</text>
+<text x="584" y="406" font-size="3.2" fill="#23383d" font-weight="600" text-anchor="end">STR-FLOOR-PORTAL  ·  CAP CONNECTION  ·  A2 / 02</text>
+</svg>

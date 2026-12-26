@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Arial, Helvetica, sans-serif">
+<title>G124 — open R2/P44 reversible capture boundary</title>
+<rect x="0" y="0" width="594" height="420" fill="#fff" stroke="none" stroke-width="0.3" stroke-dasharray=""/>
+<text x="10" y="11" font-size="5" fill="#23383d" font-weight="600" text-anchor="start">OVID’S HOUSE  /  STRUCTURE</text>
+<text x="10" y="21" font-size="6.2" fill="#23383d" font-weight="600" text-anchor="start">COURT PORTAL  ·  R2 OPEN CAPTURE / P44</text>
+<text x="584" y="11" font-size="4.2" fill="#a73c2d" font-weight="600" text-anchor="end">G124  /  OPEN LOWER CONTINUITY</text>
+<text x="584" y="20" font-size="3.2" fill="#647479" font-weight="400" text-anchor="end">A2 · mm / kN / kNm · NOT RELEASED FOR CONSTRUCTION</text>
+<line x1="10" y1="28" x2="584" y2="28" stroke="#23383d" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="302" y1="33" x2="302" y2="391" stroke="#647479" stroke-width="0.3" stroke-dasharray=""/>
+<line x1="10" y1="273" x2="584" y2="273" stroke="#647479" stroke-width="0.3" stroke-dasharray=""/>
+<text x="10" y="38" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">A  LOCAL PLAN / EXISTING P44 DATUM</text>
+<text x="10" y="43" font-size="3" fill="#647479" font-weight="400" text-anchor="start">1:5 · North +Y up. Only north edge of moving profile shown; X along rail.</text>
+<rect x="45" y="198" width="180" height="31" fill="none" stroke="#738a92" stroke-width="0.35" stroke-dasharray="3 1"/>
+<rect x="45" y="213.7" width="180" height="15.3" fill="#eef2f2" stroke="#738a92" stroke-width="0.35" stroke-dasharray="1 1"/>
+<text x="41" y="205" font-size="3" fill="#738a92" font-weight="600" text-anchor="start">FULL ENVELOPE (CONSERVATIVE)</text>
+<rect x="45" y="65" width="180" height="130" fill="#e8e4d9" stroke="#647479" stroke-width="0.35" stroke-dasharray=""/>
+<circle cx="135" cy="130" r="40" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="2 1"/>
+<line x1="135" y1="65" x2="135" y2="229" stroke="#647479" stroke-width="0.22" stroke-dasharray="2 1"/>
+<line x1="45" y1="130" x2="225" y2="130" stroke="#647479" stroke-width="0.22" stroke-dasharray="2 1"/>
+<rect x="45" y="210" width="180" height="10" fill="#c4d9df" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="130" y="175" width="10" height="10" fill="#245b74" stroke="#245b74" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="130" y="175" width="10" height="45" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="2 1"/>
+<rect x="130" y="208" width="10" height="2" fill="none" stroke="#a73c2d" stroke-width="0.35" stroke-dasharray="1 1"/>
+<line x1="45" y1="198" x2="225" y2="198" stroke="#738a92" stroke-width="0.5" stroke-dasharray="3 1"/>
+<line x1="45" y1="213.7" x2="225" y2="213.7" stroke="#738a92" stroke-width="0.7" stroke-dasharray="1 1"/>
+<line x1="57" y1="227" x2="213" y2="227" stroke="#738a92" stroke-width="0.3" stroke-dasharray="2 1"/>
+<line x1="45" y1="58" x2="225" y2="58" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="44" y1="59" x2="46" y2="57" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="224" y1="59" x2="226" y2="57" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="135" y="56.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">900 cap</text>
+<line x1="38" y1="65" x2="38" y2="195" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="37" y1="66" x2="39" y2="64" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="37" y1="196" x2="39" y2="194" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="36.6" y="130" transform="rotate(-90 36.6 130)" font-size="2.8" fill="#647479" text-anchor="middle">650 cap</text>
+<line x1="231" y1="130" x2="231" y2="180" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="230" y1="131" x2="232" y2="129" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="230" y1="181" x2="232" y2="179" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="229.6" y="155" transform="rotate(-90 229.6 155)" font-size="2.8" fill="#647479" text-anchor="middle">250 shaft to post</text>
+<line x1="231" y1="180" x2="231" y2="215" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="230" y1="181" x2="232" y2="179" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="230" y1="216" x2="232" y2="214" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="229.6" y="197.5" transform="rotate(-90 229.6 197.5)" font-size="2.8" fill="#647479" text-anchor="middle">175 post to rail</text>
+<line x1="239" y1="130" x2="239" y2="215" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="238" y1="131" x2="240" y2="129" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="238" y1="216" x2="240" y2="214" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="237.6" y="172.5" transform="rotate(-90 237.6 172.5)" font-size="2.8" fill="#647479" text-anchor="middle">425 shaft to rail</text>
+<line x1="95" y1="122" x2="175" y2="122" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="94" y1="123" x2="96" y2="121" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="174" y1="123" x2="176" y2="121" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="135" y="120.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">Ø400 shaft</text>
+<line x1="130" y1="170" x2="140" y2="170" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="129" y1="171" x2="131" y2="169" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="139" y1="171" x2="141" y2="169" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="135" y="168.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">50 post</text>
+<text x="48" y="57" font-size="2.8" fill="#647479" font-weight="400" text-anchor="start">X8850</text>
+<text x="224" y="57" font-size="2.8" fill="#647479" font-weight="400" text-anchor="end">X9750</text>
+<text x="245" y="131" font-size="2.8" fill="#647479" font-weight="400" text-anchor="start">Y7700</text>
+<text x="245" y="181" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="start">Y7450</text>
+<text x="245" y="216" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="start">Y7275</text>
+<text x="39" y="193.5" font-size="3" fill="#23383d" font-weight="600" text-anchor="start">P44 cap</text>
+<text x="40" y="216.1" font-size="3" fill="#245b74" font-weight="600" text-anchor="start">North rail</text>
+<polyline points="140,180 188,172 207,172" fill="none" stroke="#245b74" stroke-width="0.3" stroke-dasharray=""/>
+<text x="207" y="170" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="start">50 × 50 × 5 RHS</text>
+<polyline points="140,209 173,224 205,224" fill="none" stroke="#a73c2d" stroke-width="0.25" stroke-dasharray=""/>
+<text x="173" y="222" font-size="2.8" fill="#a73c2d" font-weight="400" text-anchor="start">Open keeper zone</text>
+<text x="39" y="237" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Full 920 profile Y6440–7360; local carriage 763 width, north Y7281.5.</text>
+<text x="39" y="242" font-size="3" fill="#647479" font-weight="400" text-anchor="start">East-only full-width stock starts X9925; R2 crop Y7205.</text>
+<text x="39" y="247" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Red dashed rectangles = unselected arm / side-capture envelope, NOT fittings.</text>
+<text x="39" y="252" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Shaft projection dashed Ø400; no direct post-to-shaft contact.</text>
+<text x="39" y="263" font-size="3.2" fill="#a73c2d" font-weight="600" text-anchor="start">Cap and drop are source layout, not qualified as-built supports.</text>
+<text x="312" y="38" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">B  CAP / DROP / REVERSIBLE RAIL SECTION</text>
+<text x="312" y="43" font-size="3" fill="#647479" font-weight="400" text-anchor="start">1:5 · Y–Z at X9300; rail 50 × 100 × 5 RHS, grade -1.176%.</text>
+<rect x="344" y="169.6471" width="43" height="50" fill="none" stroke="#738a92" stroke-width="0.3" stroke-dasharray="2 1"/>
+<rect x="344" y="169.6471" width="27.3" height="50" fill="#eef2f2" stroke="#738a92" stroke-width="0.3" stroke-dasharray="1 1"/>
+<text x="348" y="177.6471" font-size="2.8" fill="#738a92" font-weight="600" text-anchor="start">MOVING</text>
+<text x="348" y="182.6471" font-size="2.8" fill="#738a92" font-weight="600" text-anchor="start">ENVELOPE</text>
+<rect x="390" y="62" width="130" height="114" fill="#e8e4d9" stroke="#647479" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="415" y="176" width="80" height="8" fill="#e8e4d9" stroke="#647479" stroke-width="0.3" stroke-dasharray="2 1"/>
+<rect x="400" y="176" width="10" height="63.6471" fill="none" stroke="#245b74" stroke-width="0.45" stroke-dasharray="2 1"/>
+<rect x="365" y="219.6471" width="10" height="20" fill="#c4d9df" stroke="#245b74" stroke-width="0.45" stroke-dasharray=""/>
+<rect x="366" y="220.6471" width="8" height="18" fill="#fff" stroke="#245b74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="365" y="239.6471" width="45" height="10" fill="none" stroke="#a73c2d" stroke-width="0.45" stroke-dasharray="2 1"/>
+<rect x="375" y="229.6471" width="2" height="10" fill="none" stroke="#a73c2d" stroke-width="0.45" stroke-dasharray="1 1"/>
+<line x1="387" y1="169.6471" x2="387" y2="219.6471" stroke="#738a92" stroke-width="0.5" stroke-dasharray="2 1"/>
+<line x1="371.3" y1="169.6471" x2="371.3" y2="219.6471" stroke="#738a92" stroke-width="0.55" stroke-dasharray="1 1"/>
+<line x1="455" y1="58" x2="455" y2="186" stroke="#647479" stroke-width="0.22" stroke-dasharray="2 1"/>
+<line x1="405" y1="166" x2="405" y2="252.6471" stroke="#647479" stroke-width="0.22" stroke-dasharray="2 1"/>
+<line x1="396" y1="176" x2="414" y2="176" stroke="#a73c2d" stroke-width="0.7" stroke-dasharray="1 1"/>
+<polyline points="414,176 451,181 480,181" fill="none" stroke="#a73c2d" stroke-width="0.25" stroke-dasharray=""/>
+<text x="481" y="182" font-size="3" fill="#a73c2d" font-weight="600" text-anchor="start">OPEN attachment</text>
+<line x1="527" y1="62" x2="527" y2="176" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="526" y1="63" x2="528" y2="61" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="526" y1="177" x2="528" y2="175" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="525.6" y="119" transform="rotate(-90 525.6 119)" font-size="2.8" fill="#647479" text-anchor="middle">570 cap depth</text>
+<line x1="527" y1="176" x2="527" y2="239.6471" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="526" y1="177" x2="528" y2="175" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="526" y1="240.6471" x2="528" y2="238.6471" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="525.6" y="207.8235" transform="rotate(-90 525.6 207.8235)" font-size="2.8" fill="#647479" text-anchor="middle">318.235 drop to rail bottom</text>
+<line x1="370" y1="256.6471" x2="405" y2="256.6471" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="369" y1="257.6471" x2="371" y2="255.6471" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="404" y1="257.6471" x2="406" y2="255.6471" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="387.5" y="255.1471" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">175 transverse arm</text>
+<line x1="405" y1="170" x2="455" y2="170" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="404" y1="171" x2="406" y2="169" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="454" y1="171" x2="456" y2="169" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="430" y="168.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">250 local cap eccentricity</text>
+<line x1="415" y1="188" x2="495" y2="188" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="414" y1="189" x2="416" y2="187" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="494" y1="189" x2="496" y2="187" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="455" y="186.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">Ø400 shaft</text>
+<text x="581" y="63" font-size="2.8" fill="#647479" font-weight="400" text-anchor="end">Z-180</text>
+<text x="581" y="177" font-size="2.8" fill="#647479" font-weight="400" text-anchor="end">Z-750</text>
+<text x="581" y="220.6471" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="end">Z-968.235</text>
+<text x="581" y="240.6471" font-size="2.8" fill="#245b74" font-weight="400" text-anchor="end">Z-1068.235</text>
+<polyline points="370,241.6471 358,254.6471 315,254.6471" fill="none" stroke="#a73c2d" stroke-width="0.3" stroke-dasharray=""/>
+<text x="315" y="260.6471" font-size="3" fill="#a73c2d" font-weight="600" text-anchor="start">Signed action at rail</text>
+<text x="316" y="87" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Rail-side positive shear</text>
+<text x="316" y="92" font-size="3" fill="#647479" font-weight="400" text-anchor="start">and uplift capture unselected.</text>
+<text x="316" y="97" font-size="3" fill="#647479" font-weight="400" text-anchor="start">No embedded attachment,</text>
+<text x="316" y="102" font-size="3" fill="#647479" font-weight="400" text-anchor="start">cap spread or site resistance.</text>
+<text x="316" y="107" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Central anchor would meet</text>
+<text x="316" y="112" font-size="3" fill="#647479" font-weight="400" text-anchor="start">NS reservation at Z-650.</text>
+<text x="10" y="285" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">C  SIGNED R2 WRENCH / P44</text>
+<text x="10" y="290" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Matched first-span point-budget only; R2 force sign = on receiver, +Z upwards.</text>
+<rect x="10" y="296" width="280" height="8" fill="#e8e4d9" stroke="none" stroke-width="0.3" stroke-dasharray=""/>
+<text x="11" y="301.3" font-size="3" fill="#23383d" font-weight="600" text-anchor="start">STATE</text>
+<text x="98" y="301.3" font-size="3" fill="#23383d" font-weight="600" text-anchor="start">R2 Fz / kN</text>
+<text x="142" y="301.3" font-size="3" fill="#23383d" font-weight="600" text-anchor="start">R1 DOWN / kN</text>
+<text x="189" y="301.3" font-size="3" fill="#23383d" font-weight="600" text-anchor="start">POST Mx / kNm</text>
+<text x="240" y="301.3" font-size="3" fill="#23383d" font-weight="600" text-anchor="start">SHAFT Mx / kNm</text>
+<line x1="10" y1="304" x2="290" y2="304" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="11" y="309.5" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">Bare rail</text>
+<text x="98" y="309.5" font-size="3.1" fill="#23383d" font-weight="600" text-anchor="start">-0.066</text>
+<text x="142" y="309.5" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">0.122</text>
+<text x="189" y="309.5" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">0.012</text>
+<text x="240" y="309.5" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">0.028</text>
+<line x1="10" y1="310.3" x2="290" y2="310.3" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="11" y="315.8" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">CHAR · western point</text>
+<text x="98" y="315.8" font-size="3.1" fill="#a73c2d" font-weight="600" text-anchor="start">1.415</text>
+<text x="142" y="315.8" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">6.604</text>
+<text x="189" y="315.8" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">-0.248</text>
+<text x="240" y="315.8" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">-0.601</text>
+<line x1="10" y1="316.6" x2="290" y2="316.6" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="11" y="322.1" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">CHAR · point at R2</text>
+<text x="98" y="322.1" font-size="3.1" fill="#23383d" font-weight="600" text-anchor="start">-5.066</text>
+<text x="142" y="322.1" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">0.122</text>
+<text x="189" y="322.1" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">0.887</text>
+<text x="240" y="322.1" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">2.153</text>
+<line x1="10" y1="322.9" x2="290" y2="322.9" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="11" y="328.4" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">ULS · western point</text>
+<text x="98" y="328.4" font-size="3.1" fill="#a73c2d" font-weight="600" text-anchor="start">2.133</text>
+<text x="142" y="328.4" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">9.887</text>
+<text x="189" y="328.4" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">-0.373</text>
+<text x="240" y="328.4" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">-0.906</text>
+<line x1="10" y1="329.2" x2="290" y2="329.2" stroke="#647479" stroke-width="0.2" stroke-dasharray=""/>
+<text x="11" y="334.7" font-size="3" fill="#23383d" font-weight="400" text-anchor="start">ULS · point at R2</text>
+<text x="98" y="334.7" font-size="3.1" fill="#23383d" font-weight="600" text-anchor="start">-7.590</text>
+<text x="142" y="334.7" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">0.165</text>
+<text x="189" y="334.7" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">1.328</text>
+<text x="240" y="334.7" font-size="3.1" fill="#23383d" font-weight="400" text-anchor="start">3.226</text>
+<text x="11" y="339" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Rail → drop needs both signed directions. Eccentric moments cannot be</text>
+<text x="11" y="344" font-size="3" fill="#647479" font-weight="400" text-anchor="start">replaced by a vertical action on the P44 shaft centre; finite connection missing.</text>
+<text x="11" y="349" font-size="3" fill="#647479" font-weight="400" text-anchor="start">Broad Y bound is rejected; exact east-only carriage phase clear in comparison.</text>
+<text x="11" y="360" font-size="2.8" fill="#23383d" font-weight="400" text-anchor="start">P44 broad 920 Y bound / actual carriage Y</text>
+<text x="289" y="360" font-size="2.8" fill="#a73c2d" font-weight="600" text-anchor="end">-30.000 / 48.500 mm</text>
+<text x="11" y="364.6" font-size="2.8" fill="#23383d" font-weight="400" text-anchor="start">East-only full stock X gap / post broad Y gap</text>
+<text x="289" y="364.6" font-size="2.8" fill="#a73c2d" font-weight="600" text-anchor="end">130.000 / 20.000 mm</text>
+<text x="11" y="369.2" font-size="2.8" fill="#23383d" font-weight="400" text-anchor="start">Arm / side zone clearance incl. grade</text>
+<text x="289" y="369.2" font-size="2.8" fill="#a73c2d" font-weight="600" text-anchor="end">54.471 / 4.471 mm</text>
+<text x="11" y="373.8" font-size="2.8" fill="#23383d" font-weight="400" text-anchor="start">Cap edge / shaft separation nominal &amp; adverse</text>
+<text x="289" y="373.8" font-size="2.8" fill="#a73c2d" font-weight="600" text-anchor="end">30.000 / 25.000 &amp; 5.000 mm</text>
+<text x="11" y="378.4" font-size="2.8" fill="#23383d" font-weight="400" text-anchor="start">Arm/rail nominal / adverse plan overlap</text>
+<text x="289" y="378.4" font-size="2.8" fill="#a73c2d" font-weight="600" text-anchor="end">2500 / 900 mm²</text>
+<text x="11" y="383" font-size="2.8" fill="#23383d" font-weight="400" text-anchor="start">Retained west-tool horizontal reach deficit</text>
+<text x="289" y="383" font-size="2.8" fill="#a73c2d" font-weight="600" text-anchor="end">-1280 mm</text>
+<text x="11" y="387.6" font-size="2.8" fill="#23383d" font-weight="400" text-anchor="start">HOLD: actual fitted capture / access / support</text>
+<text x="289" y="387.6" font-size="2.8" fill="#a73c2d" font-weight="600" text-anchor="end">UNPROVED</text>
+<text x="312" y="285" font-size="4.1" fill="#23383d" font-weight="600" text-anchor="start">D  BELOW-TOP RAIL-SIDE CAPTURE ZONE</text>
+<text x="312" y="290" font-size="3" fill="#647479" font-weight="400" text-anchor="start">1:2 · Y–Z. Dashed regions only; actual shear fitting and upper capture absent.</text>
+<rect x="335" y="294.5" width="67.5" height="7.5" fill="#eef2f2" stroke="#738a92" stroke-width="0.3" stroke-dasharray="2 1"/>
+<rect x="347.5" y="302" width="25" height="50" fill="#c4d9df" stroke="#245b74" stroke-width="0.45" stroke-dasharray=""/>
+<rect x="350" y="304.5" width="20" height="45" fill="#fff" stroke="#245b74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="347.5" y="352" width="112.5" height="25" fill="none" stroke="#a73c2d" stroke-width="0.45" stroke-dasharray="2 1"/>
+<rect x="372.5" y="327" width="5" height="25" fill="none" stroke="#a73c2d" stroke-width="0.45" stroke-dasharray="1 1"/>
+<rect x="435" y="302" width="25" height="50" fill="none" stroke="#245b74" stroke-width="0.4" stroke-dasharray="2 1"/>
+<line x1="335" y1="302" x2="402.5" y2="302" stroke="#738a92" stroke-width="0.5" stroke-dasharray="3 1"/>
+<line x1="402.5" y1="312" x2="402.5" y2="294.5" stroke="#738a92" stroke-width="0.3" stroke-dasharray="2 1"/>
+<line x1="363.25" y1="302" x2="363.25" y2="294.5" stroke="#738a92" stroke-width="0.55" stroke-dasharray="1 1"/>
+<line x1="347.5" y1="298" x2="372.5" y2="298" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="346.5" y1="299" x2="348.5" y2="297" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="371.5" y1="299" x2="373.5" y2="297" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="360" y="296.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">50 rail</text>
+<line x1="341.5" y1="302" x2="341.5" y2="352" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="340.5" y1="303" x2="342.5" y2="301" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="340.5" y1="353" x2="342.5" y2="351" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="340.1" y="327" transform="rotate(-90 340.1 327)" font-size="2.8" fill="#647479" text-anchor="middle">100 rail</text>
+<line x1="384.5" y1="327" x2="384.5" y2="352" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="383.5" y1="328" x2="385.5" y2="326" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="383.5" y1="353" x2="385.5" y2="351" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="383.1" y="339.5" transform="rotate(-90 383.1 339.5)" font-size="2.8" fill="#647479" text-anchor="middle">50 side zone</text>
+<line x1="466" y1="352" x2="466" y2="377" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="465" y1="353" x2="467" y2="351" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="465" y1="378" x2="467" y2="376" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="464.6" y="364.5" transform="rotate(-90 464.6 364.5)" font-size="2.8" fill="#647479" text-anchor="middle">50 arm zone</text>
+<line x1="402.5" y1="295" x2="435" y2="295" stroke="#647479" stroke-width="0.22" stroke-dasharray=""/>
+<line x1="401.5" y1="296" x2="403.5" y2="294" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<line x1="434" y1="296" x2="436" y2="294" stroke="#647479" stroke-width="0.24" stroke-dasharray=""/>
+<text x="418.75" y="293.5" font-size="2.8" fill="#647479" font-weight="400" text-anchor="middle">65 gross</text>
+<text x="493" y="305" font-size="3.2" fill="#a73c2d" font-weight="600" text-anchor="start">NOT METAL DETAILS</text>
+<text x="493" y="313" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">Moving lower boundary</text>
+<text x="493" y="318" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">at Z-968.235.</text>
+<text x="493" y="323" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">Keep all capture below top.</text>
+<text x="493" y="328" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">No weld / fastener or</text>
+<text x="493" y="333" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">sliding interface proven.</text>
+<text x="493" y="338" font-size="2.9" fill="#647479" font-weight="400" text-anchor="start">Actual combined motion unknown.</text>
+<text x="493" y="351" font-size="3.2" fill="#a73c2d" font-weight="600" text-anchor="start">Both directions held.</text>
+<text x="312" y="384" font-size="3" fill="#a73c2d" font-weight="600" text-anchor="start">Dashed drop = plan-defined source territory; no removable head credited.</text>
+<line x1="10" y1="391" x2="584" y2="391" stroke="#23383d" stroke-width="0.5" stroke-dasharray=""/>
+<text x="10" y="399" font-size="3.25" fill="#23383d" font-weight="600" text-anchor="start">SOURCE: R2 before release, P44 existing datum; reversible capture and all local/ground resistance remain open.</text>
+<text x="10" y="406" font-size="2.8" fill="#647479" font-weight="400" text-anchor="start">R2 drawing 845a7218a65c / source ce90b70c14f9 / geometry 6e6ce585e471</text>
+<text x="584" y="406" font-size="3.2" fill="#23383d" font-weight="600" text-anchor="end">STR-FLOOR-PORTAL  ·  R2  /  A2 / 03</text>
+</svg>

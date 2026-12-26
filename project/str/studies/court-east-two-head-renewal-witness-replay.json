@@ -1,0 +1,286 @@
+{
+  "schema": "str-court-east-two-head-renewal-witness/1",
+  "source": {
+    "schema": "str-court-east-renewal-witness-source/1",
+    "checkpoint": "f913af16bda0d1237dfd34fc8aeb5411848b911e",
+    "sourcePins": {
+      "court-east-pin-loaded-replay.json": "428aea70a13fb3c680fcf2efadedf7b8459f9e9634a031b28f8d574a4ec555c1",
+      "court-east-positive-pin-first-replay.json": "8cd0805b64f0d48e265cf76846cf48aa8ad62f479bc272b249ca58140ac6f184",
+      "court-east-positive-rail-host-replay.json": "496806f2d5b5a2525838ad131e5fa4fa8453ce5fedaee965a2ea1742b253fa59",
+      "court-east-rail-renewal-replay.json": "459ea8be2ce8a2e376d7bb1c0572b376ceed64d9790b32b003841401254c1606",
+      "court-east-two-head-access-replay.json": "b6c50ef3fd16e1cc92622245017da6a03ed92c55936e29eab476638451f2413a",
+      "court-east-two-head-split-adverse-replay.json": "113ac6452a6c9607b61719d5434ed5d76034b0649e45ee39a44fd952bc847d6d"
+    },
+    "pinReceipts": {
+      "railBudget": "037af58de3c9a2f19a1cf8c6826af17deb818753116d597fff345c83947f5b05",
+      "pinElastic": "3c77cfa15c74f854a77ed06e97deb258c504801f24d1802518a4ea1786a5ac79",
+      "signedHost": "4193c93eac9e4ac0ce7717e81d8df5a745917aa7d1b852be2938fe8ce1a5f273",
+      "priorSignedHost": "c02dc7d40da8d2da6054b28d4acf1401b7e1c63d56a228023108b9baaa51f265",
+      "retainedCollectorControl": "df4a8a3408747dfd3a83c2397f9d4d78fcbabad8790410709712825def406751",
+      "lockedWitness": "68846e75818aec5c4e859912d7670d6f279abe28a161d2389068c45850dcd8d2",
+      "retainedShoeAndTool": "0405d0ad4592b96b8acdd8c463b081421f009a7f6587248f3c972a9493b76d42",
+      "unrelatedHaunch": "50620520bb6ae551a02466d259c1d17ef4deb7a86fa25e22c99aa78fe7e213e4"
+    },
+    "accessReceipts": {
+      "access": "88ea2205036d78ac189f97d1a4c363d4afe5a10dd22e022449d5cf955facd397",
+      "railGeometry": "0f7c79b6982bd93be92661983816ec876a965a2e2207aaccae2e086fb2be03ac",
+      "independentRailDuty": "a575c0846590c1739729e53416f33cd9462f14fedb26500554a3c96fad65ef84",
+      "unrelated": {
+        "stage": "unrelated-source-unit",
+        "method": "str-court-east-joined-base/1",
+        "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+        "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+        "evidence": "comparison-only"
+      },
+      "conditionalRelease": null
+    },
+    "splitReceipts": {
+      "rootActions": "4e9f80cb5bf8c63665f79d4e27af65a01591a54f4c39f73a292e302f976a10f3",
+      "splitGeometry": "0bfdaf585b0cde7280c4c9ec058588dc6734158b6ca8d74df43aa777df96b6f7",
+      "splitStructural": "32ca3cc7b7643b5ca7a10c4781d09e4e4fd1b4bbcdd750073ec519d83e2b9945",
+      "finiteBase": "9f20e7bab002f911b51dbb2000c6569685b9574d0d036bd39d1204243c67ee2c",
+      "unrelated": {
+        "stage": "unrelated-source-unit",
+        "method": "str-court-east-joined-base/1",
+        "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+        "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+        "evidence": "comparison-only"
+      }
+    },
+    "selectedStock": {
+      "id": "21-inward-cheeks-compact",
+      "diameterMm": 21,
+      "cheekThicknessMm": 15,
+      "cheekBottomBelowRailMm": 96,
+      "cheekTopBelowRailMm": 48,
+      "axisBelowRailTopMm": 73,
+      "sideSpacingMm": 5,
+      "sideSpacerMm": 3,
+      "integralSleeveProjections": true
+    },
+    "geometry": {
+      "pinDiameterMm": 21,
+      "sleeveInnerMm": 23,
+      "sleeveLengthMm": 56,
+      "sleeveYmm": [
+        7247,
+        7303
+      ],
+      "cheekYmm": [
+        [
+          7230,
+          7245
+        ],
+        [
+          7305,
+          7320
+        ]
+      ],
+      "minimumCheekSpanMm": 60,
+      "maximumMeasuredDifferentialMm": 0.2,
+      "minimumOriginalCentreGapMm": 0.125,
+      "retainedIndependentWorstEdgeReserveMm": -0.10869791033731507,
+      "retainedMeasuredTrialReserveMm": 0.03160833349536889,
+      "freeSignReversalMm": 4,
+      "railAtMm": [
+        7950,
+        7275,
+        -1052.3529411764707
+      ],
+      "reliefMm": 3,
+      "retainedSeatBox": [
+        7925,
+        7140,
+        -1088.6470588235293,
+        7975,
+        7300,
+        -1052.0588235294117
+      ],
+      "reliefCornersMm": [
+        [
+          7925,
+          7229,
+          -1055.0588235294117
+        ],
+        [
+          7925,
+          7300,
+          -1055.0588235294117
+        ],
+        [
+          7975,
+          7229,
+          -1055.6470588235293
+        ],
+        [
+          7975,
+          7300,
+          -1055.6470588235293
+        ]
+      ],
+      "pinCentreMm": [
+        7950,
+        7275,
+        -1024.7279411764707
+      ],
+      "nominalCentreOffsetBoundMm": 0.875,
+      "slotRadiusMm": 11.5,
+      "slotCentreClearanceBoundMm": 0.125,
+      "cheekThicknessMm": 15,
+      "flatFaceComparisonMarginMm": 1.5,
+      "worstCheekEndDistanceMm": 45,
+      "sleeveSideReserveAfterShopMm": 1,
+      "pinHalfAxialLengthMm": 57,
+      "retainerRadiusMm": 14.5,
+      "retainerCheekGapAfterShopMm": 5,
+      "absoluteRailGrade": 0.011764705882352941
+    },
+    "loadComparison": {
+      "conditionalKnownClosingMmPerKn": 0.01437195215467606,
+      "initialGapAfterTakeupAndSlopeMm": 0.6676470588235294,
+      "rows": [
+        {
+          "name": "conditional bare rail reaction at first station, not measured release demand",
+          "loadKn": 0.12229510828418137,
+          "remainingAfterNarrowStripSensitivityMm": 0.6658894393785182
+        },
+        {
+          "name": "characteristic budget + nominal represented permanent",
+          "loadKn": 6.603776589765662,
+          "remainingAfterNarrowStripSensitivityMm": 0.5727378976352467
+        },
+        {
+          "name": "factored ULS design budget + nominal represented permanent",
+          "loadKn": 9.887320618405866,
+          "remainingAfterNarrowStripSensitivityMm": 0.525546959957857
+        }
+      ],
+      "maximumRepresentedDownKn": 9.887320618405866,
+      "actualRailDemandKn": null,
+      "actualProtectedStateSign": null,
+      "actualMaterialAndHostResistance": null
+    },
+    "route": {
+      "fittedGaugeMm": 196.58823529411757,
+      "adverseThroatMm": 230,
+      "liftReserveMm": 3,
+      "dockReserveMm": 3,
+      "cheekShoeReserveMm": 2.705882352940989,
+      "westFrameGapMm": 2007.5739062236917,
+      "spatiallySeparate": true,
+      "actualFittedRouteAccepted": false
+    },
+    "westCaseComparison": [
+      {
+        "id": "unit-normal-pressure",
+        "guideForcesKn": [
+          24.008385386038672,
+          -25.861815685249802
+        ],
+        "headNormalsKn": [
+          17.217852613358822,
+          -5.831090923517685
+        ],
+        "conditionalCapCentreSettlementMm": [
+          -0.17217852613358822,
+          0.05831090923517685
+        ]
+      },
+      {
+        "id": "unit-normal-suction",
+        "guideForcesKn": [
+          -23.77168010190813,
+          25.653947426336956
+        ],
+        "headNormalsKn": [
+          -1.3407270009008592,
+          12.727488690741998
+        ],
+        "conditionalCapCentreSettlementMm": [
+          0.013407270009008591,
+          -0.12727488690741998
+        ]
+      }
+    ],
+    "eastRailHost": {
+      "projectionPerDownKn": [
+        0.39743589743589747,
+        0.6025641025641025
+      ],
+      "eastHeadIds": [
+        "P36",
+        "P37-relocated"
+      ],
+      "westHeadIds": [
+        "P28",
+        "P29"
+      ],
+      "oldSignedAuthorityWithdrawn": true
+    },
+    "inheritedLockedWitness": {
+      "consistent": false,
+      "reason": "missing measured witness",
+      "actualReleaseAuthority": false
+    },
+    "unrelated": {
+      "stage": "unrelated-source-unit",
+      "method": "str-court-east-joined-base/1",
+      "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+      "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+      "evidence": "comparison-only"
+    },
+    "identity": "088c57842db5c1a84ba81eee6365737d641b665a5d2e343cdabb247bea1ff0f0"
+  },
+  "bindings": {
+    "checkpointSource": "088c57842db5c1a84ba81eee6365737d641b665a5d2e343cdabb247bea1ff0f0",
+    "sourcePins": {
+      "court-east-pin-loaded-replay.json": "428aea70a13fb3c680fcf2efadedf7b8459f9e9634a031b28f8d574a4ec555c1",
+      "court-east-positive-pin-first-replay.json": "8cd0805b64f0d48e265cf76846cf48aa8ad62f479bc272b249ca58140ac6f184",
+      "court-east-positive-rail-host-replay.json": "496806f2d5b5a2525838ad131e5fa4fa8453ce5fedaee965a2ea1742b253fa59",
+      "court-east-rail-renewal-replay.json": "459ea8be2ce8a2e376d7bb1c0572b376ceed64d9790b32b003841401254c1606",
+      "court-east-two-head-access-replay.json": "b6c50ef3fd16e1cc92622245017da6a03ed92c55936e29eab476638451f2413a",
+      "court-east-two-head-split-adverse-replay.json": "113ac6452a6c9607b61719d5434ed5d76034b0649e45ee39a44fd952bc847d6d"
+    },
+    "split": "9f20e7bab002f911b51dbb2000c6569685b9574d0d036bd39d1204243c67ee2c",
+    "railGeometry": "0f7c79b6982bd93be92661983816ec876a965a2e2207aaccae2e086fb2be03ac",
+    "externalReceipts": null
+  },
+  "inputIdentity": "fee0f51209568d2293c91f30a828ec633472fa2f0c0b2ac1c90e6dc93c591c6b",
+  "conditionalWitnessConsistent": false,
+  "reason": "No same-state measured witness; protected operation unqualified",
+  "states": null,
+  "receipts": {
+    "retainedRailGeometry": "0f7c79b6982bd93be92661983816ec876a965a2e2207aaccae2e086fb2be03ac",
+    "oldLocalPinComparison": "3c77cfa15c74f854a77ed06e97deb258c504801f24d1802518a4ea1786a5ac79",
+    "splitFiniteComparison": "9f20e7bab002f911b51dbb2000c6569685b9574d0d036bd39d1204243c67ee2c",
+    "protectedWitnessInput": "fee0f51209568d2293c91f30a828ec633472fa2f0c0b2ac1c90e6dc93c591c6b",
+    "conditionalWitness": null,
+    "unrelated": {
+      "stage": "unrelated-source-unit",
+      "method": "str-court-east-joined-base/1",
+      "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+      "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+      "evidence": "comparison-only"
+    }
+  },
+  "previousEvidence": null,
+  "sourceBudgetIsNotActualRailDemand": true,
+  "externalSameStateReceiptBound": false,
+  "actualJointLoadTransferAccepted": false,
+  "actualSameStateMeasurementAuthenticated": false,
+  "actualIndependentRailSupportVerified": false,
+  "actualCompleteFittedRenewalAccepted": false,
+  "actualMaterialAndAnchorResistance": null,
+  "actualRoofWallGridStateAccepted": false,
+  "actualFoundationResistance": null,
+  "actualReleaseAuthority": false,
+  "requirements": [
+    "Bind exact current geometry and correlated load ledger, including independent west cap/ground and relocated east host duties; never substitute horizontal guide loads for vertical rail demand.",
+    "Measure rail force, sleeve and BOTH correct-direction cheek resultants, and actual force plane positions while shoe remains positively locked. Record exact same-state token for every grouped measurement.",
+    "Measure full 2-axis finite insertion fit with uncertainty and loaded unintended contact separation; intended sleeve/cheek bearing is not an interference reserve.",
+    "Establish a strictly downward continuous protected operating envelope covering both roof signs and every intermediate stage. Reversal/open 4 mm travel has no qualified catch.",
+    "Bound every local, east-head, west-grid, wall, roof, thermal, disturbance and measurement closing contribution; positive unloaded standby gap across its entire stock and route must survive without cancellation credit.",
+    "Measure fitted route throat, body, lift, dock, cheek/shoe clearance and all swept noncontact margins. No underneath worker, carrier release, sliding slot resistance or temporary support credited.",
+    "Authenticate actual contact/stiffness/resistance, signed whole-house state and independent restraint separately. Even a consistent supplied interval example cannot authorize release."
+  ]
+}
