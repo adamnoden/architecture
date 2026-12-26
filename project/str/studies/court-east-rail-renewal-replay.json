@@ -1,0 +1,930 @@
+{
+  "schema": "str-court-east-rail-renewal-replay/1",
+  "sources": {
+    "water": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+    "mat": "213e122e6c9244d82178feee836cf04ed27fef0d",
+    "grid": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+    "restraint": "ba06a3c9f37bafdd1d9d670d77881d59bfb81a58",
+    "transition": "83b74ef9f1d1ffaf399cf6c2bcdaedde36b424a2",
+    "receiving": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
+    "upstreamReentry": "c7587ef71e79904f8514ed921529138355255d31601d803215a1aca94678904a"
+  },
+  "candidate": {
+    "schema": "str-court-east-rail-renewal/1",
+    "settingEachMm": 10,
+    "clearanceReserveMm": 25,
+    "shopRelativeMm": 1,
+    "head": {
+      "plateXYDepthMm": [
+        90,
+        80,
+        12
+      ],
+      "anchorOffsetsMm": [
+        25,
+        20
+      ],
+      "anchorDiameterMm": 16,
+      "anchorHoleDiameterMm": 18,
+      "anchorLengthMm": 135,
+      "anchorPositiveHeadXYDepthMm": [
+        30,
+        30,
+        10
+      ],
+      "flushWeldMouthMm": 26,
+      "flushWeldDepthMm": 6
+    },
+    "pin": {
+      "diameterMm": 16,
+      "sleeveInnerMm": 18,
+      "sleeveOuterMm": 24,
+      "axisBelowRailTopMm": 70,
+      "verticalOffsetMm": 1,
+      "cheekTopBelowRailMm": 50,
+      "cheekBottomBelowRailMm": 90,
+      "cheekThicknessMm": 10,
+      "sideSpacingMm": 10,
+      "sideSpacerMm": 8,
+      "slotLengthMm": 40,
+      "slotHeightMm": 18,
+      "movementMm": 5,
+      "longitudinalSettingMm": 2,
+      "closed": true,
+      "cheekSlotCentreAbovePinMm": 1,
+      "commonMeasuredPinSlotJigMm": 0.25,
+      "retainerDiameterMm": 24,
+      "endExtensionMm": 12,
+      "retainerDepthMm": 6
+    },
+    "seat": {
+      "lengthXmm": 50,
+      "tongueSouthMm": 110,
+      "minDepthMm": 20,
+      "slideMm": 130,
+      "slope": 0.1,
+      "guideWidthMm": 58,
+      "guideEndMarginMm": 10,
+      "pickupFromSouthMm": 25,
+      "lockPinMm": 12,
+      "lockBoreMm": 16,
+      "lockHeadMm": 24,
+      "collarMm": 22,
+      "engagementMm": 10,
+      "releaseStrokeMm": 15,
+      "raisedEyeMm": 35,
+      "latchBoreMm": 16,
+      "guideSideThicknessMm": 6,
+      "guideLipHeightMm": 8,
+      "lockHeadDepthMm": 6,
+      "collarDepthMm": 4,
+      "collarChamberDiameterMm": 26,
+      "collarChamberDepthRangeMm": [
+        5,
+        24
+      ]
+    },
+    "tool": {
+      "handleXmm": 7320,
+      "handleZmm": -300,
+      "shaftZmm": -725,
+      "shaftRadiusMm": 20,
+      "headRadiusMm": 30,
+      "leverMm": 80,
+      "horizontalCollapsedMm": 220,
+      "horizontalSegments": 4,
+      "horizontalOverlapMm": 60,
+      "verticalCollapsedMm": 95,
+      "verticalSegments": 5,
+      "verticalOverlapMm": 30,
+      "raiseMm": 200,
+      "bodyStartYmm": 6880,
+      "bodyFinishYmm": 6750,
+      "pivotWestMm": 85,
+      "cradleOffsetMm": [
+        -150,
+        185
+      ],
+      "cradleSizeMm": [
+        190,
+        70
+      ],
+      "cradleContactAboveDeckMm": 20,
+      "cradleClosed": true,
+      "captureClosed": true,
+      "horizontalOuterDiametersMm": [
+        40,
+        34,
+        28,
+        22
+      ],
+      "verticalOuterDiametersMm": [
+        40,
+        34,
+        28,
+        22,
+        16
+      ],
+      "tubeWallMm": 2,
+      "retainingFlangeIncrementMm": 1.5,
+      "stopBoreIncrementMm": 0.6,
+      "toolShopRelativeMm": 0.1,
+      "liftLineDiameterMm": 4,
+      "pulleyOuterDiameterMm": 40,
+      "pulleyEnclosureEachMm": 5,
+      "jawClosedWidthMm": 44,
+      "jawStrokeEachMm": 6,
+      "jawRetainingPinMm": 4,
+      "jawRetainingHoleMm": 5,
+      "assumedSteelDensityKgM3": 7850,
+      "jawDepthMm": 10
+    },
+    "preconditions": {
+      "NQualifiedBeforeEReleaseRequired": true,
+      "allWetPiecesClearRequired": true,
+      "allShieldAndWellCoversClearRequired": true,
+      "railContactBeforeSeatReleaseRequired": true
+    }
+  },
+  "head": {
+    "plateBox": [
+      7905,
+      7410,
+      -642,
+      7995,
+      7490,
+      -630
+    ],
+    "girderPlan": [
+      7650,
+      3950,
+      8250,
+      8050
+    ],
+    "girderZ": [
+      -630,
+      -180
+    ],
+    "plateEdgeAfterSettingMm": 235,
+    "plateToMovingAfter45Mm": 5,
+    "rods": [
+      {
+        "axisXYMm": [
+          7925,
+          7430
+        ],
+        "rodZMm": [
+          -642,
+          -495
+        ],
+        "diameterMm": 16,
+        "positiveHeadBox": [
+          7910,
+          7415,
+          -495,
+          7940,
+          7445,
+          -485
+        ],
+        "planMarginAfterSettingMm": 240,
+        "topCoverBudgetMm": 285
+      },
+      {
+        "axisXYMm": [
+          7925,
+          7470
+        ],
+        "rodZMm": [
+          -642,
+          -495
+        ],
+        "diameterMm": 16,
+        "positiveHeadBox": [
+          7910,
+          7455,
+          -495,
+          7940,
+          7485,
+          -485
+        ],
+        "planMarginAfterSettingMm": 240,
+        "topCoverBudgetMm": 285
+      },
+      {
+        "axisXYMm": [
+          7975,
+          7430
+        ],
+        "rodZMm": [
+          -642,
+          -495
+        ],
+        "diameterMm": 16,
+        "positiveHeadBox": [
+          7960,
+          7415,
+          -495,
+          7990,
+          7445,
+          -485
+        ],
+        "planMarginAfterSettingMm": 240,
+        "topCoverBudgetMm": 285
+      },
+      {
+        "axisXYMm": [
+          7975,
+          7470
+        ],
+        "rodZMm": [
+          -642,
+          -495
+        ],
+        "diameterMm": 16,
+        "positiveHeadBox": [
+          7960,
+          7455,
+          -495,
+          7990,
+          7485,
+          -485
+        ],
+        "planMarginAfterSettingMm": 240,
+        "topCoverBudgetMm": 285
+      }
+    ],
+    "retainedDropPlan": [
+      7925,
+      7425,
+      7975,
+      7475
+    ],
+    "flushGrooveWeldMouthMm": 26,
+    "flushGrooveWeldDepthMm": 6,
+    "actualConcreteCapacityAccepted": false
+  },
+  "pin": {
+    "pinAxialY": [
+      7218,
+      7332
+    ],
+    "retainerBoxes": [
+      [
+        7938,
+        7218,
+        -1033.3529411764707,
+        7962,
+        7224,
+        -1009.3529411764706
+      ],
+      [
+        7938,
+        7326,
+        -1033.3529411764707,
+        7962,
+        7332,
+        -1009.3529411764706
+      ]
+    ],
+    "retainerShoulderReserveMm": 2,
+    "retainerCheekAxialGapMm": 6,
+    "retainerTopToMovingAfter45Mm": 12,
+    "initialPinInsertionY": [
+      7104,
+      7332
+    ],
+    "initialPinInsertionOnlyBeforeEBody": true,
+    "railY": [
+      7250,
+      7300
+    ],
+    "railTube": [
+      50,
+      100,
+      5
+    ],
+    "sleeveZ": -1022.3529411764706,
+    "pinZ": -1021.3529411764706,
+    "slotZ": -1020.3529411764706,
+    "cheekDownGapMm": 0,
+    "cheekUpGapMm": 2,
+    "measuredPairSettingMm": 0.25,
+    "cheekY": [
+      [
+        7230,
+        7240
+      ],
+      [
+        7310,
+        7320
+      ]
+    ],
+    "cheekZ": [
+      -1042.3529411764707,
+      -1002.3529411764706
+    ],
+    "bottomLigamentMm": 18,
+    "topLigamentMm": 58,
+    "downGapMm": 0,
+    "upGapMm": 2,
+    "longitudinalReserveMm": 5,
+    "cheekLowerLigamentMm": 13,
+    "cheekUpperLigamentMm": 9,
+    "sidePlayMm": 2,
+    "cheekTopToMovingAfter45Mm": 5,
+    "sleeveTopToMovingAfter45Mm": 13,
+    "closed": true,
+    "loadPath": "Rail shop sleeve to permanently retained closed pin, double cheek to permanent low return/drop/plate and headed rods. No removable seat in this path. Actual down contact must be measured before release. Slot free travel is not longitudinal resistance."
+  },
+  "seat": {
+    "lockGeometry": {
+      "localShoeDepthMm": 33.5,
+      "chamberDiameterMm": 26,
+      "chamberZ": [
+        -1076.3529411764707,
+        -1057.3529411764707
+      ],
+      "collarEngagedZ": [
+        -1076.3529411764707,
+        -1072.3529411764707
+      ],
+      "collarRaisedZ": [
+        -1061.3529411764707,
+        -1057.3529411764707
+      ],
+      "collarTravelMm": 15,
+      "upperShoulderContactResidualMm": 0,
+      "chamberRadialFitAfterShopMm": 1,
+      "bottomWebMm": 8.5,
+      "upperWebMm": 4,
+      "edgeWebMm": 11,
+      "neckAvailableBeforeReleaseMm": 14,
+      "neckToJawReserveMm": 2
+    },
+    "bodyBox": [
+      7925,
+      7140,
+      -1088.6470588235293,
+      7975,
+      7300,
+      -1052.0588235294117
+    ],
+    "bearingPlan": [
+      7925,
+      7250,
+      7975,
+      7300
+    ],
+    "bearingTopZByX": [
+      -1052.0588235294117,
+      -1052.6470588235293
+    ],
+    "maxDepthMm": 36,
+    "guideY": [
+      7000,
+      7310
+    ],
+    "guideMinZ": -1109.6470588235293,
+    "guideWidthMm": 58,
+    "guideSideAfterShopMm": 3,
+    "guideSouthReserveMm": 10,
+    "bearingOverlapAfterSettingMm2": 900,
+    "pickupXY": [
+      7950,
+      7165
+    ],
+    "slideSouthMm": 130,
+    "slideDownMm": 13,
+    "withdrawnBox": [
+      7925,
+      7010,
+      -1101.6470588235293,
+      7975,
+      7170,
+      -1065.0588235294117
+    ],
+    "withdrawnRailClearAfter45Mm": 35,
+    "eyeToMovingAfter45Mm": 20,
+    "lockClearMm": 5,
+    "collarReserveMm": 2,
+    "toolLatchReserveMm": 3,
+    "supportScope": "Permanent 1:10 descending ledge supports the wedge-bottom shoe through the south translation. Captive lock is lifted from fixed ledge, not separated from shoe; closed tool latch is retained before lock withdrawal. Primary seat is not relied on once its face moves away from the independently contacted pin."
+  },
+  "fork": {
+    "guideSideBoxes": [
+      [
+        7915,
+        7000,
+        -1109.6470588235293,
+        7921,
+        7310,
+        -1063.0117647058823
+      ],
+      [
+        7979,
+        7000,
+        -1109.6470588235293,
+        7985,
+        7310,
+        -1063.0117647058823
+      ]
+    ],
+    "lockLedgeThicknessMm": 13.794117647058556,
+    "ledgeTopVertices": [
+      [
+        7921,
+        7000,
+        -1102.0117647058823
+      ],
+      [
+        7921,
+        7310,
+        -1071.0117647058823
+      ],
+      [
+        7979,
+        7000,
+        -1102.6941176470589
+      ],
+      [
+        7979,
+        7310,
+        -1071.6941176470589
+      ]
+    ],
+    "ledgeMinThicknessMm": 6.952941176470404,
+    "matchedUndersideResidualMm": 0,
+    "returnBox": [
+      7875,
+      7000,
+      -1129.6470588235293,
+      8025,
+      7475,
+      -1109.6470588235293
+    ],
+    "risers": [
+      [
+        7875,
+        7230,
+        -1109.6470588235293,
+        7905,
+        7240,
+        -1002.3529411764706
+      ],
+      [
+        7875,
+        7310,
+        -1109.6470588235293,
+        7905,
+        7320,
+        -1002.3529411764706
+      ],
+      [
+        7995,
+        7230,
+        -1109.6470588235293,
+        8025,
+        7240,
+        -1002.3529411764706
+      ],
+      [
+        7995,
+        7310,
+        -1109.6470588235293,
+        8025,
+        7320,
+        -1002.3529411764706
+      ]
+    ],
+    "cheeks": [
+      [
+        7875,
+        7230,
+        -1042.3529411764707,
+        8025,
+        7240,
+        -1002.3529411764706
+      ],
+      [
+        7875,
+        7310,
+        -1042.3529411764707,
+        8025,
+        7320,
+        -1002.3529411764706
+      ]
+    ],
+    "ledgeBox": [
+      7921,
+      7000,
+      -1109.6470588235293,
+      7979,
+      7310,
+      -1071.0117647058823
+    ],
+    "retainedDropBox": [
+      7925,
+      7425,
+      -1109.6470588235293,
+      7975,
+      7475,
+      -642
+    ],
+    "shoePassingSideReserveMm": 19,
+    "ledgePassingSideReserveMm": 9,
+    "cheekToShoeTopAfterShopMm": 8.70588235294099,
+    "shoeLiftClearOfAllRisersAfter45Mm": 3,
+    "localDRequiredMm": 1639.6470588235293,
+    "localDTrial": 1800,
+    "actualLocalGradeAndStockAccepted": false,
+    "scope": "Factory-connected flanking risers, closed cheek plates, and low return beneath the bearing. Actual welds, steel strength, development and local ground held."
+  },
+  "serviceChecks": [
+    {
+      "id": "RWT-buried-N-bypass",
+      "reserveMm": 730,
+      "scope": "Conservative complete polyline box plus maximum declared trunk fitting OD; conditional comparison, not physical site."
+    },
+    {
+      "id": "RWT-bypass-axis-south cup",
+      "reserveMm": 810,
+      "scope": "Axis only; branch fitting envelope unbound."
+    },
+    {
+      "id": "RWT-bypass-axis-hood pocket",
+      "reserveMm": 380,
+      "scope": "Axis only; branch fitting envelope unbound."
+    },
+    {
+      "id": "RWT-bypass-axis-north cup",
+      "reserveMm": 810,
+      "scope": "Axis only; branch fitting envelope unbound."
+    },
+    {
+      "id": "MAT-trial-void-air-crossing",
+      "reserveMm": 230,
+      "scope": "Separate unadmitted finite clear-air corridor below the retained water track. Plan overlap permitted only with actual Z clearance."
+    },
+    {
+      "id": "MAT-trial-void-air-band-0",
+      "reserveMm": 4555,
+      "scope": "Unadmitted transverse ventilated slice; actual air path and exposure not qualified."
+    },
+    {
+      "id": "MAT-trial-void-air-band-1",
+      "reserveMm": 2580,
+      "scope": "Unadmitted transverse ventilated slice; actual air path and exposure not qualified."
+    }
+  ],
+  "toolStock": {
+    "horizontalTubes": [
+      {
+        "parentOD": 40,
+        "parentID": 36,
+        "childOD": 34,
+        "flangeOD": 35.5,
+        "stopBore": 34.6,
+        "minOverlapMm": 60,
+        "tubeLengthMm": 220,
+        "nestReserveMm": 0.15,
+        "stopPassMm": 0.2000000000000007,
+        "positivePulloutShoulderMm": 0.3499999999999993
+      },
+      {
+        "parentOD": 34,
+        "parentID": 30,
+        "childOD": 28,
+        "flangeOD": 29.5,
+        "stopBore": 28.6,
+        "minOverlapMm": 60,
+        "tubeLengthMm": 220,
+        "nestReserveMm": 0.15,
+        "stopPassMm": 0.2000000000000007,
+        "positivePulloutShoulderMm": 0.3499999999999993
+      },
+      {
+        "parentOD": 28,
+        "parentID": 24,
+        "childOD": 22,
+        "flangeOD": 23.5,
+        "stopBore": 22.6,
+        "minOverlapMm": 60,
+        "tubeLengthMm": 220,
+        "nestReserveMm": 0.15,
+        "stopPassMm": 0.2000000000000007,
+        "positivePulloutShoulderMm": 0.3499999999999993
+      }
+    ],
+    "verticalGuideTubes": [
+      {
+        "parentOD": 40,
+        "parentID": 36,
+        "childOD": 34,
+        "flangeOD": 35.5,
+        "stopBore": 34.6,
+        "minOverlapMm": 30,
+        "tubeLengthMm": 95,
+        "nestReserveMm": 0.15,
+        "stopPassMm": 0.2000000000000007,
+        "positivePulloutShoulderMm": 0.3499999999999993
+      },
+      {
+        "parentOD": 34,
+        "parentID": 30,
+        "childOD": 28,
+        "flangeOD": 29.5,
+        "stopBore": 28.6,
+        "minOverlapMm": 30,
+        "tubeLengthMm": 95,
+        "nestReserveMm": 0.15,
+        "stopPassMm": 0.2000000000000007,
+        "positivePulloutShoulderMm": 0.3499999999999993
+      },
+      {
+        "parentOD": 28,
+        "parentID": 24,
+        "childOD": 22,
+        "flangeOD": 23.5,
+        "stopBore": 22.6,
+        "minOverlapMm": 30,
+        "tubeLengthMm": 95,
+        "nestReserveMm": 0.15,
+        "stopPassMm": 0.2000000000000007,
+        "positivePulloutShoulderMm": 0.3499999999999993
+      },
+      {
+        "parentOD": 22,
+        "parentID": 18,
+        "childOD": 16,
+        "flangeOD": 17.5,
+        "stopBore": 16.6,
+        "minOverlapMm": 30,
+        "tubeLengthMm": 95,
+        "nestReserveMm": 0.15,
+        "stopPassMm": 0.2000000000000007,
+        "positivePulloutShoulderMm": 0.3499999999999993
+      }
+    ],
+    "jaw": {
+      "openBoreMm": 28,
+      "openHeadReserveMm": 1,
+      "grossOpenWidthMm": 56,
+      "openToHeadGaugeReserveMm": 4,
+      "closedHeadShoulderMm": 3,
+      "keeperPinBoreReserveMm": 0.4
+    },
+    "shaftRadiusMm": 20,
+    "lineDiameterMm": 4,
+    "pulleyGaugeMm": 50,
+    "lineBoreReserveMm": 3.9,
+    "support": "Closed split jaws are retained in their sliding head and mechanically pinned across the captive pickup neck before release. Continuous lift line through hollow guides bends around enclosed pulley and returns to hand brake/positive drum lock. Telescope end collars give positive pullout restraint; telescopic drive, exact manufacture, brake/lock and line resistance remain unqualified.",
+    "representedStockMassKg": 5.824262186525694,
+    "representedStockWeightN": 57.136012049817055,
+    "farEndWeightMomentComparatorNm": 37.70976795287926,
+    "fullActualToolMassAndHandEffortBound": false
+  },
+  "transport": {
+    "rawThroatZ": [
+      -950,
+      -630
+    ],
+    "adverseThroatZ": [
+      -905,
+      -675
+    ],
+    "rawThroatMm": 320,
+    "adverseThroatMm": 230,
+    "originalWholeGaugeMm": 472.647059,
+    "originalStraightSeatToWellFloorMm": -138.64705882352928,
+    "fittedTransportZ": [
+      -891.5882352941176,
+      -695
+    ],
+    "fittedGaugeMm": 196.58823529411757,
+    "shoeTransportZ": [
+      -891.5882352941176,
+      -855
+    ],
+    "shaftZ": -725,
+    "lowerReserveMm": 13.411764705882433,
+    "upperReserveMm": 20,
+    "shoeTransportY": [
+      7010,
+      7170
+    ],
+    "YReserveMm": 135,
+    "dockingRailReserveMm": 3,
+    "dockingOpeningReserveMm": 110,
+    "shaftDeckReserveMm": 35,
+    "horizontalRequiredMm": 630,
+    "horizontalMaxMm": 700,
+    "horizontalReserveMm": 70,
+    "collapsedEndX": 7540,
+    "collapsedGirderReserveMm": 35,
+    "verticalRequiredMm": 305.3529411764707,
+    "verticalMaxMm": 355,
+    "verticalReserveMm": 49.64705882352928,
+    "raisedBottomZ": -691.5882352941176,
+    "raisedDeckReserveMm": 63.41176470588243,
+    "quarterTurnPivot": [
+      7235,
+      7035
+    ],
+    "quarterTurnSweep": [
+      7100,
+      7010,
+      7514.732014613987,
+      7314.732014613987
+    ],
+    "quarterTurnWellReserveMm": 40.2679853860127,
+    "quarterTurnShoeBodyReserveMm": 72.44426355853386,
+    "quarterTurnToolBodyReserveMm": 10.017856687341009,
+    "platform": [
+      6725,
+      6450,
+      7325,
+      7350
+    ],
+    "parkPlan": [
+      7100,
+      7230,
+      7260,
+      7280
+    ],
+    "cradlePlan": [
+      7085,
+      7220,
+      7275,
+      7290
+    ],
+    "cradlePlatformReserveMm": 5,
+    "cradleContainsSeatMarginMm": 10,
+    "cradleBodyReserveMm": 25.25353003264138,
+    "landingZ": -780,
+    "landingExtensionMm": 183.41176470588243,
+    "landingReserveMm": 171.58823529411757,
+    "workers": [
+      {
+        "stage": "dock",
+        "centre": [
+          7025,
+          6880
+        ],
+        "handle": [
+          7320,
+          7165,
+          -300
+        ],
+        "shoulderZ": 0,
+        "handUpperMm": 569.281009,
+        "reachReserveMm": 30.718991,
+        "bodyInsidePlatform": true,
+        "shaftBodyReserveMm": 70.182886
+      },
+      {
+        "stage": "slide-end",
+        "centre": [
+          7025,
+          6750
+        ],
+        "handle": [
+          7320,
+          7035,
+          -300
+        ],
+        "shoulderZ": 0,
+        "handUpperMm": 569.281009,
+        "reachReserveMm": 30.718991,
+        "bodyInsidePlatform": true,
+        "shaftBodyReserveMm": 70.182886
+      },
+      {
+        "stage": "pivot",
+        "centre": [
+          7025,
+          6750
+        ],
+        "handle": [
+          7235,
+          7035,
+          -100
+        ],
+        "shoulderZ": 0,
+        "handUpperMm": 433.077207,
+        "reachReserveMm": 166.922793,
+        "bodyInsidePlatform": true,
+        "shaftBodyReserveMm": 14.012712
+      }
+    ],
+    "workerNoUnderbeam": true,
+    "captureClosed": true,
+    "cradleClosed": true,
+    "scope": "New removable nested rigid-tube tool with positive shoe grip, telescoping avoids pulling handle through worker. It carries only unloaded shoe, not rail. Wedge-matched case on actual platform is new tool accessory, not load support to rail. Actual tool, platform resistance and task unqualified."
+  },
+  "ops": {
+    "preconditions": {
+      "NQualifiedBeforeEReleaseRequired": true,
+      "allWetPiecesClearRequired": true,
+      "allShieldAndWellCoversClearRequired": true,
+      "railContactBeforeSeatReleaseRequired": true
+    },
+    "sequence": [
+      {
+        "phase": "normal",
+        "rail": "bearing + permanently retained closed pin",
+        "shoe": "locked on ledge"
+      },
+      {
+        "phase": "verify independent N full duty; isolate E, then withdraw E bodies and hood/well covers by source sequence",
+        "rail": "unchanged",
+        "shoe": "locked"
+      },
+      {
+        "phase": "verify independent downward pin bearing contact and closed retained pin end; prove supports before any shoe release",
+        "rail": "independent contact required",
+        "shoe": "locked"
+      },
+      {
+        "phase": "insert collapsed tool, extend and lower closed tool head onto captive lock pin, draw lock out of fixed ledge but not shoe",
+        "rail": "independent pin",
+        "shoe": "ledge + closed tool"
+      },
+      {
+        "phase": "draw south on continuous 1:10 descending ledge",
+        "rail": "independent pin",
+        "shoe": "ledge + closed tool"
+      },
+      {
+        "phase": "raise clear, retract fitted assembly through throat",
+        "rail": "independent pin",
+        "shoe": "closed tool"
+      },
+      {
+        "phase": "clear girder, raise, turn, land in wedge-matched closed cradle on platform",
+        "rail": "independent pin",
+        "shoe": "tool retained until seated"
+      },
+      {
+        "phase": "reverse capture, turn, extend, lower, slide, restore bearing and lock before E reassembly",
+        "rail": "pin retained throughout",
+        "shoe": "tool + ledge then positive lock"
+      }
+    ],
+    "measuredPinContact": false,
+    "actualRenewalAccepted": false
+  },
+  "geometryChecks": {
+    "head": true,
+    "fork": true,
+    "independentPin": true,
+    "seat": true,
+    "toolStock": true,
+    "access": true,
+    "preconditions": true
+  },
+  "comparisonGeometryPass": true,
+  "receipts": [
+    {
+      "stage": "retained-head",
+      "inputDigest": "183467eaf33502a0be8808de9cf847fc5c9bb5173fa371df1f21b9ab931ea611",
+      "resultDigest": "68e3a20de82c6245523d0843b6d010f487721ef5fe1d72d1bdaa4128efbc377b"
+    },
+    {
+      "stage": "retained-pin",
+      "inputDigest": "1ab9ad759553234836380f021f3c324bd39fc04bb6bd23c79417a1660ee24a5a",
+      "resultDigest": "e6f5e02847eadaf4129efe9e6934c3953135adfdad95edb01551c104c764d5b7"
+    },
+    {
+      "stage": "withdrawable-seat",
+      "inputDigest": "afce0d0d415f02bb76abab5cd2f6ba81c3203a81d84416d30297fe9f312955b7",
+      "resultDigest": "80a7e76d664a6452254f20304de983acf30e7b1ab16eae18d7acaea478a99fd1"
+    },
+    {
+      "stage": "fitted-renewal",
+      "inputDigest": "74347ab1bddfbb9db45af01f6ffc3f24febfdfa438f32a0800f3d2b9c867e006",
+      "resultDigest": "d1300ee62c267c682000cd43bafa08c4f4bd51dcf27ea0e6e60fff87f2642da6"
+    },
+    {
+      "stage": "release-sequence",
+      "inputDigest": "fb148a1a3796c44d2524316f87b52836374a3025abcfda9bebc2a648681a704a",
+      "resultDigest": "bb2e129998a700126397d4a40afe33d530c19fe3d02dda296c368b59dd64f2fe"
+    },
+    {
+      "stage": "unrelated-haunch-source",
+      "inputDigest": "d3c732bc6ada1cc329423f59d6a0d7b628f1458fb8f3df12385f5cc20a1dbcce",
+      "resultDigest": "d3c732bc6ada1cc329423f59d6a0d7b628f1458fb8f3df12385f5cc20a1dbcce"
+    }
+  ],
+  "previousEvidence": [],
+  "holds": [
+    "Actual pin contact, rail steel and independent retained hanger capacity require actual force and fabrication evidence; no previous reactions credited. Free longitudinal travel is no longitudinal resistance.",
+    "Unqualified telescopic tool drive/strength, latch, guide, receiving cradle, actual operator task, platform support and well route/material. No invented rail shore or underbeam worker.",
+    "Actual wet-body removal and independent N full duty are preconditions, not attained facts. Actual HAD/MAT/RWT reentry including moisture, corrosion, solum, heave and receiving unresolved."
+  ],
+  "structuralAdequacyAccepted": false,
+  "physicalRenewalAccepted": false,
+  "HADadmitted": false,
+  "MATadmitted": false,
+  "RWTadmitted": false,
+  "constructionReadiness": false
+}

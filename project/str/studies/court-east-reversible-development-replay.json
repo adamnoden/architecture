@@ -1,0 +1,5421 @@
+{
+  "schema": "str-court-east-reversible-development-study/1",
+  "baseline": {
+    "schema": "str-court-east-reversible-development-replay/1",
+    "source": {
+      "cageSource": "38a990a6db7062acdac4136ee9e9dc75b93d78f475e237cd236454d8674156a0",
+      "retainedMechanical": "7540d9fef9d91f9410bf31aa7cc34c19e3e2a53821c847922836e7393d9bc2ae",
+      "retainedTransition": "97e06f2d192db18f7a2204b6c4e70fb4818a49888752871391f86d9cbbf8a650",
+      "upperCapture": "1ce9f1c190c39e7d78a2df91b369913afe296cda8047a0bf57651bea4d749637",
+      "authoredLayout": "00b02c6b45e6ee54ffb85868bdcf37b0fc6b248dbf37890d2e7019db6f142100"
+    },
+    "candidate": {
+      "schema": "str-court-east-reversible-development/1",
+      "bodyDiameterMm": 28,
+      "lowerReducedLengthMm": 130,
+      "upperReducedLengthMm": 100,
+      "illustrativeElasticModulusNmm2": 200000,
+      "minimumPositiveReserveMm": 1
+    },
+    "localDevelopment": {
+      "cutZ": -750,
+      "sourceShaftDiameterMm": 400,
+      "unboundShaftBaseOrContinuation": true,
+      "rows": [
+        {
+          "id": "P37-H22-0",
+          "headId": "P37-H22-head-0",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 721,
+          "shaftBelowCutCentrelineMm": 254.99999999999997,
+          "capAboveCutCentrelineMm": 466,
+          "minimumShaftCentrelineAfterSettingMm": 234.9999999999999,
+          "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        },
+        {
+          "id": "P37-H22-1",
+          "headId": "P37-H22-head-1",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 721,
+          "shaftBelowCutCentrelineMm": 254.99999999999997,
+          "capAboveCutCentrelineMm": 466,
+          "minimumShaftCentrelineAfterSettingMm": 234.9999999999999,
+          "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        },
+        {
+          "id": "P37-H22-2",
+          "headId": "P37-H22-head-2",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 721,
+          "shaftBelowCutCentrelineMm": 254.99999999999997,
+          "capAboveCutCentrelineMm": 466,
+          "minimumShaftCentrelineAfterSettingMm": 234.9999999999999,
+          "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        },
+        {
+          "id": "P37-H22-3",
+          "headId": "P37-H22-head-3",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 726.1071745206065,
+          "shaftBelowCutCentrelineMm": 257.6214416971178,
+          "capAboveCutCentrelineMm": 468.48573282348866,
+          "minimumShaftCentrelineAfterSettingMm": 237.3500239498589,
+          "minimumCapCentrelineAfterSettingMm": 448.2143150762296,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        },
+        {
+          "id": "P37-H22-4",
+          "headId": "P37-H22-head-4",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 726.1071745206065,
+          "shaftBelowCutCentrelineMm": 257.6214416971178,
+          "capAboveCutCentrelineMm": 468.48573282348866,
+          "minimumShaftCentrelineAfterSettingMm": 237.3500239498589,
+          "minimumCapCentrelineAfterSettingMm": 448.2143150762296,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        },
+        {
+          "id": "P37-H22-5",
+          "headId": "P37-H22-head-5",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 721,
+          "shaftBelowCutCentrelineMm": 254.99999999999997,
+          "capAboveCutCentrelineMm": 466,
+          "minimumShaftCentrelineAfterSettingMm": 234.9999999999999,
+          "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        },
+        {
+          "id": "P37-H22-6",
+          "headId": "P37-H22-head-6",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 721,
+          "shaftBelowCutCentrelineMm": 254.99999999999997,
+          "capAboveCutCentrelineMm": 466,
+          "minimumShaftCentrelineAfterSettingMm": 234.9999999999999,
+          "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        },
+        {
+          "id": "P37-H22-7",
+          "headId": "P37-H22-head-7",
+          "bottomZ": -1005,
+          "headUndersideZ": -284,
+          "totalCentrelineMm": 721,
+          "shaftBelowCutCentrelineMm": 254.99999999999997,
+          "capAboveCutCentrelineMm": 466,
+          "minimumShaftCentrelineAfterSettingMm": 234.9999999999999,
+          "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+          "shaftVerticalProjectionAfterSettingMm": 235,
+          "lowestLinkEndReserveMm": 0,
+          "highestLinkToHeadReserveMm": 16,
+          "headsNetAnnulusMm2": 2447.300677146449,
+          "headTopConcreteAfterIndependentSettingMm": 72,
+          "developmentAccepted": false
+        }
+      ],
+      "minimumShaftCentrelineAfterSettingMm": 234.9999999999999,
+      "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+      "lowestLinkEndReserveMm": 0,
+      "nativeLocalCageGeometryComparison": true,
+      "positiveEndReserve": false,
+      "siteResistanceAccepted": false,
+      "developmentAccepted": false
+    },
+    "localCageRecomputation": {
+      "revision": "bd68fbd3411b6c1c0702a13e15d54aadc77073912d34febab657406fbfe1e34a",
+      "geometry": {
+        "allPathC1": true,
+        "selfClearGeometry": true,
+        "loopGeometry": true,
+        "allStarterContinuations": true,
+        "localGeometryComparison": true,
+        "actualInstalledCageAccepted": false
+      },
+      "minimumShaftCoverMm": 40.910818655502396,
+      "previousEvidence": []
+    },
+    "gridDevelopment": {
+      "barId": "proposed-local-rear-form-enlargement",
+      "westEastStraightBeyondCapsNominalMm": [
+        750,
+        750
+      ],
+      "westEastStraightBeyondCapsAfterAdverse20Mm": [
+        730,
+        730
+      ],
+      "routeStockPass": true,
+      "routeConcretePass": true,
+      "haunchAdopted": false,
+      "actualGridBarInventoryBound": false,
+      "actualDevelopmentAccepted": false
+    },
+    "steppedGeometry": {
+      "bodyDiameterMm": 28,
+      "threadedEndsNominalDiameterMm": 20,
+      "authoredReducedEndsMm": [
+        130,
+        100
+      ],
+      "stepZ": [
+        650,
+        3544.6
+      ],
+      "shaftBoxScope": "lower outer removable assembly reservation, NOT a proven empty interior; subtract actual lining/fixings and motion before admission",
+      "boundLowerShaftZ": [
+        0,
+        2750
+      ],
+      "unboundUpperBodyLengthMm": 794.5999999999999,
+      "unboundCeilingToPlankZ": [
+        2750,
+        3470
+      ],
+      "fullHeightClearShaftBound": false,
+      "maxBodyDiameterForOuterGaugeMm": 28,
+      "maxBodyDiameterIncludingAdditionalKeyPlayMm": 25.5,
+      "additionalShopKeyPlayEachMm": 1.25,
+      "shaftOuterEnvelopeBudgetAfterOpposingAndMovementMm": 1,
+      "shaftOuterEnvelopeBudgetWithAdditionalKeyPlayMm": -0.25,
+      "openingReserveAfterOpposingAndMovementMm": 11,
+      "tiltOpeningAfterOpposingMm": 8.295661528544315,
+      "firstFixEastSweepMm": 311.4826624642712,
+      "firstFixEastReserveMm": 38.517337535728814,
+      "lowerToolPanelToStepReserveMm": 10,
+      "upperStepBelowMouthMm": 70,
+      "representedEnvelopeBudgetPass": false,
+      "wholeStemFitAccepted": false,
+      "actualClearShaftGaugeAccepted": false,
+      "fabricationThreadRootAndActualRenewalAccepted": false
+    },
+    "stability": {
+      "freeZ": [
+        550,
+        3614.6
+      ],
+      "freeLengthMm": 3064.6,
+      "rodGrossSlenderness": 612.92,
+      "illustrativeE_Nmm2": 200000,
+      "gross20IdealPinnedCriticalKn": 1.6507147346976498,
+      "gross20IdealFixedFixedCriticalKn": 6.602858938790599,
+      "steppedIdealPinnedRayleighUpperBoundKn": 6.339948236900896,
+      "steppedGrossIUpperBoundMm4": 30165.016381276157,
+      "scope": "ideal straight elastic comparison only; gross Ø20 (not thread root), zero field imperfections/preload, hypothetical end fixity; Rayleigh upper bound is not safe resistance",
+      "sourceActualCompressionActionKn": null,
+      "lateralGuideAdopted": false,
+      "actualBucklingOrEndFixityAccepted": false
+    },
+    "receipts": [
+      {
+        "stage": "shaft-head-development",
+        "inputDigest": "fd9ecbf920f92eb9150da589236066a2aaf24e0079bea28ab29c001c700f7332",
+        "resultDigest": "e9bed0f47e7c79c1c5fcc5c2677aa59e0211c8696fc684592cf1ced6e9f152b8",
+        "scope": "geometric-comparison-only"
+      },
+      {
+        "stage": "grid-development",
+        "inputDigest": "dac0be2791872af0c6ea0d97afe6df76a3d26bf416a4ca7dc1a96a9348bf7017",
+        "resultDigest": "a68884f4016a0c52f680d0b82f67c7a1ce8b60d9e1d6d132fc24028b2cbe4722",
+        "scope": "geometric-comparison-only"
+      },
+      {
+        "stage": "rod-envelope",
+        "inputDigest": "dfd1fb8a41f5ef856ee4f2bea02e624e0fe0eabf492a9548a766283ee41b09dc",
+        "resultDigest": "318b6bad5db1fc3a12383a69f9ca04d7693c9d5a72e381633c31c34bdd65f128",
+        "scope": "geometric-comparison-only"
+      },
+      {
+        "stage": "rod-stability",
+        "inputDigest": "d147a6e981520329bb3b7fe8802377236ca9b761d8c02f8e05827efe4dbc8f35",
+        "resultDigest": "0a500f172966b7cbc87664035049aa8de15ce53630113d35c31f4654987fceb4",
+        "scope": "geometric-comparison-only"
+      },
+      {
+        "stage": "retained-source-gravity",
+        "inputDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+        "resultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+        "scope": "geometric-comparison-only"
+      }
+    ],
+    "previousEvidence": [],
+    "holds": [
+      "source shaft length, actual starter continuation/cage joint and development, closure, confinement and head connection are unqualified",
+      "source lower H20 straight spaces require actual grid reinforcement and qualified bond/development; haunch not adopted",
+      "selected upper capture does not qualify compression resistance; no actual end stiffness, thread roots, steel properties, combined signed actions, preload or movement envelope",
+      "no ground resistance or construction acceptance"
+    ],
+    "structuralAdequacyAccepted": false,
+    "constructionReadiness": false
+  },
+  "controlledExtension": {
+    "extraP37StarterLengthMm": 10,
+    "authoredLayout": {
+      "schema": "str-court-east-anchor-cage-layout/1",
+      "scope": "new geometrical joined cage comparator; not selected reinforcement or permitted construction",
+      "groups": [
+        {
+          "id": "anchor-module",
+          "settingXYZMm": [
+            10,
+            10,
+            10
+          ],
+          "settingMeaning": "total-actual-stock-including-fabrication",
+          "withinGroupRelativeXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "fixture": "removable split lower/upper void former clamped to common steel template at stub; plate Ø22 pilot and paired nuts restrain Ø20 rod; ±10 total actual envelope inclusive of fabrication, not extra jig travel"
+        },
+        {
+          "id": "P37-cage",
+          "settingXYZMm": [
+            10,
+            10,
+            10
+          ],
+          "settingMeaning": "total-actual-stock-including-fabrication",
+          "withinGroupRelativeXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "fixture": "one preassembled rigid three-dimensional P37 bar/link/trimmer cage; independently set relative to anchor; ±10 total actual path envelope inclusive of fabrication, and 1 mm maximum relative per-axis centreline adjustment at free crossings; gauge actual assembly"
+        },
+        {
+          "id": "P30-comparison",
+          "settingXYZMm": [
+            10,
+            10,
+            10
+          ],
+          "settingMeaning": "total-actual-stock-including-fabrication",
+          "withinGroupRelativeXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "fixture": "unchanged historical challenge only, actual P30 cage unresolved"
+        }
+      ],
+      "anchor": {
+        "axisXYMm": [
+          7880,
+          8082.5
+        ],
+        "rodDiameterMm": 20,
+        "rodZMm": [
+          -580,
+          470
+        ],
+        "plateBoxXYZXYZMm": [
+          7835,
+          8030.5,
+          -555,
+          7925,
+          8134.5,
+          -535
+        ],
+        "plateHoleDiameterMm": 22,
+        "rodPlateRadialOffsetMaxMm": 1,
+        "upperNutBoxXYZXYZMm": [
+          7860,
+          8062.5,
+          -535,
+          7900,
+          8102.5,
+          -515
+        ],
+        "lowerNutBoxXYZXYZMm": [
+          7860,
+          8062.5,
+          -575,
+          7900,
+          8102.5,
+          -555
+        ],
+        "nutCircumscribedDiameterMm": 40,
+        "upperDuctBoxXYZXYZMm": [
+          7835,
+          8032.5,
+          -380,
+          7912.5,
+          8132.5,
+          0
+        ],
+        "lowerDuctBoxXYZXYZMm": [
+          7847.5,
+          8050,
+          -400,
+          7912.5,
+          8115,
+          -380
+        ],
+        "groupId": "anchor-module",
+        "ductGroupId": "anchor-module"
+      },
+      "shaftSetting": {
+        "radialMm": 8,
+        "fixture": "actual circumferential cage spacers in Ø400 casing; gauge at elevations, reject cage if radial offset exceeds8 mm; concentric jig allows 1 mm outer steel radial tolerance; no reliance on correlation between independent anchor and cage"
+      },
+      "ring": {
+        "sourceChallengeRadiusMm": 141,
+        "trialRadiusMm": 128,
+        "angleDeg": 22.5,
+        "barCount": 8,
+        "bendStartZ": -965,
+        "bendEndZ": -545,
+        "bendRadiusMm": 200,
+        "offsetXmm": 64,
+        "bendAngleDeg": 9.386430176171933,
+        "offsetIndices": [
+          3,
+          4
+        ],
+        "slope": 0.16530560701233216,
+        "hoopCentrelineOffsetMm": 18,
+        "lowerContinuationZ": -1015,
+        "barHeads": [
+          {
+            "id": "P37-H22-head-0",
+            "barId": "P37-H22-0",
+            "xyMm": [
+              8188.256580161445,
+              8098.983479342732
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          },
+          {
+            "id": "P37-H22-head-1",
+            "barId": "P37-H22-1",
+            "xyMm": [
+              8118.983479342732,
+              8168.256580161445
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          },
+          {
+            "id": "P37-H22-head-2",
+            "barId": "P37-H22-2",
+            "xyMm": [
+              8021.016520657268,
+              8168.256580161445
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          },
+          {
+            "id": "P37-H22-head-3",
+            "barId": "P37-H22-3",
+            "xyMm": [
+              8015.743419838555,
+              8098.983479342732
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          },
+          {
+            "id": "P37-H22-head-4",
+            "barId": "P37-H22-4",
+            "xyMm": [
+              8015.743419838555,
+              8001.016520657268
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          },
+          {
+            "id": "P37-H22-head-5",
+            "barId": "P37-H22-5",
+            "xyMm": [
+              8021.016520657268,
+              7931.743419838555
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          },
+          {
+            "id": "P37-H22-head-6",
+            "barId": "P37-H22-6",
+            "xyMm": [
+              8118.983479342732,
+              7931.743419838555
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          },
+          {
+            "id": "P37-H22-head-7",
+            "barId": "P37-H22-7",
+            "xyMm": [
+              8188.256580161445,
+              8001.016520657268
+            ],
+            "zMm": [
+              -284,
+              -272
+            ],
+            "diameterMm": 60,
+            "groupId": "P37-cage",
+            "detail": "integral geometrical enlarged end; actual manufacture/anchorage held"
+          }
+        ]
+      },
+      "bars": [
+        {
+          "id": "P37-H22-0",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8188.256580161445,
+                8098.983479342732,
+                -1015
+              ],
+              "b": [
+                8188.256580161445,
+                8098.983479342732,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 0
+        },
+        {
+          "id": "P37-H22-1",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8168.256580161445,
+                -1015
+              ],
+              "b": [
+                8118.983479342732,
+                8168.256580161445,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 1
+        },
+        {
+          "id": "P37-H22-2",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                8168.256580161445,
+                -1015
+              ],
+              "b": [
+                8021.016520657268,
+                8168.256580161445,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 2
+        },
+        {
+          "id": "P37-H22-3",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7951.743419838555,
+                8098.983479342732,
+                -1015
+              ],
+              "b": [
+                7951.743419838555,
+                8098.983479342732,
+                -965
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7951.743419838555,
+                8098.983479342732,
+                -965
+              ],
+              "b": [
+                7954.421256688873,
+                8098.983479342732,
+                -932.3815400435553
+              ],
+              "centre": [
+                8151.743419838555,
+                8098.983479342732,
+                -965
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "sweepRad": 0.16382411158275162
+            },
+            {
+              "kind": "line",
+              "a": [
+                7954.421256688873,
+                8098.983479342732,
+                -932.3815400435553
+              ],
+              "b": [
+                8013.065582988238,
+                8098.983479342732,
+                -577.6184599564447
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8013.065582988238,
+                8098.983479342732,
+                -577.6184599564447
+              ],
+              "b": [
+                8015.743419838555,
+                8098.983479342732,
+                -545
+              ],
+              "centre": [
+                7815.743419838555,
+                8098.983479342732,
+                -545
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "sweepRad": 0.16382411158275162
+            },
+            {
+              "kind": "line",
+              "a": [
+                8015.743419838555,
+                8098.983479342732,
+                -545
+              ],
+              "b": [
+                8015.743419838555,
+                8098.983479342732,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 3
+        },
+        {
+          "id": "P37-H22-4",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7951.743419838555,
+                8001.016520657268,
+                -1015
+              ],
+              "b": [
+                7951.743419838555,
+                8001.016520657268,
+                -965
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7951.743419838555,
+                8001.016520657268,
+                -965
+              ],
+              "b": [
+                7954.421256688873,
+                8001.016520657268,
+                -932.3815400435553
+              ],
+              "centre": [
+                8151.743419838555,
+                8001.016520657268,
+                -965
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "sweepRad": 0.16382411158275162
+            },
+            {
+              "kind": "line",
+              "a": [
+                7954.421256688873,
+                8001.016520657268,
+                -932.3815400435553
+              ],
+              "b": [
+                8013.065582988238,
+                8001.016520657268,
+                -577.6184599564447
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8013.065582988238,
+                8001.016520657268,
+                -577.6184599564447
+              ],
+              "b": [
+                8015.743419838555,
+                8001.016520657268,
+                -545
+              ],
+              "centre": [
+                7815.743419838555,
+                8001.016520657268,
+                -545
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "sweepRad": 0.16382411158275162
+            },
+            {
+              "kind": "line",
+              "a": [
+                8015.743419838555,
+                8001.016520657268,
+                -545
+              ],
+              "b": [
+                8015.743419838555,
+                8001.016520657268,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 4
+        },
+        {
+          "id": "P37-H22-5",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7931.743419838555,
+                -1015
+              ],
+              "b": [
+                8021.016520657268,
+                7931.743419838555,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 5
+        },
+        {
+          "id": "P37-H22-6",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                7931.743419838555,
+                -1015
+              ],
+              "b": [
+                8118.983479342732,
+                7931.743419838555,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 6
+        },
+        {
+          "id": "P37-H22-7",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8188.256580161445,
+                8001.016520657268,
+                -1015
+              ],
+              "b": [
+                8188.256580161445,
+                8001.016520657268,
+                -284
+              ]
+            }
+          ],
+          "headId": "P37",
+          "index": 7
+        },
+        {
+          "id": "P37-H8-link-0",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -1000
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -1000
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -1000
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -1000
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -1000
+              ],
+              "b": [
+                8008.28859859591,
+                8180.984502222803,
+                -1000
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8008.28859859591,
+                8180.984502222803,
+                -1000
+              ],
+              "b": [
+                7939.015497777197,
+                8111.71140140409,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7939.015497777197,
+                8111.71140140409,
+                -1000
+              ],
+              "b": [
+                7933.743419838555,
+                8098.983479342732,
+                -1000
+              ],
+              "centre": [
+                7951.743419838555,
+                8098.983479342732,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                7933.743419838555,
+                8098.983479342732,
+                -1000
+              ],
+              "b": [
+                7933.743419838555,
+                8001.016520657268,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7933.743419838555,
+                8001.016520657268,
+                -1000
+              ],
+              "b": [
+                7939.015497777197,
+                7988.28859859591,
+                -1000
+              ],
+              "centre": [
+                7951.743419838555,
+                8001.016520657268,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                7939.015497777197,
+                7988.28859859591,
+                -1000
+              ],
+              "b": [
+                8008.28859859591,
+                7919.015497777197,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8008.28859859591,
+                7919.015497777197,
+                -1000
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -1000
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -1000
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -1000
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -1000
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -1000
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -1000
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -1000
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -1000
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -1000
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -1000
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -1000
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -1000
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H8-link-1",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -900
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -900
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -900
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -900
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -900
+              ],
+              "b": [
+                8007.530947085573,
+                8180.1787991429255,
+                -900
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.8468512038707179
+            },
+            {
+              "kind": "line",
+              "a": [
+                8007.530947085573,
+                8180.1787991429255,
+                -900
+              ],
+              "b": [
+                7946.288533250072,
+                8110.905698324213,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7946.288533250072,
+                8110.905698324213,
+                -900
+              ],
+              "b": [
+                7941.774106821767,
+                8098.983479342732,
+                -900
+              ],
+              "centre": [
+                7959.774106821767,
+                8098.983479342732,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7239451229241787
+            },
+            {
+              "kind": "line",
+              "a": [
+                7941.774106821767,
+                8098.983479342732,
+                -900
+              ],
+              "b": [
+                7941.774106821767,
+                8001.016520657268,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7941.774106821767,
+                8001.016520657268,
+                -900
+              ],
+              "b": [
+                7946.288533250072,
+                7989.094301675787,
+                -900
+              ],
+              "centre": [
+                7959.774106821767,
+                8001.016520657268,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7239451229241787
+            },
+            {
+              "kind": "line",
+              "a": [
+                7946.288533250072,
+                7989.094301675787,
+                -900
+              ],
+              "b": [
+                8007.530947085573,
+                7919.8212008570745,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8007.530947085573,
+                7919.8212008570745,
+                -900
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -900
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.8468512038707179
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -900
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -900
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -900
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -900
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -900
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -900
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -900
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -900
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -900
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -900
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -900
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H8-link-2",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -800
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -800
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -800
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -800
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -800
+              ],
+              "b": [
+                8005.893123610269,
+                8178.017874223136,
+                -800
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.9976311405602069
+            },
+            {
+              "kind": "line",
+              "a": [
+                8005.893123610269,
+                8178.017874223136,
+                -800
+              ],
+              "b": [
+                7961.181270476001,
+                8108.744773404423,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7961.181270476001,
+                8108.744773404423,
+                -800
+              ],
+              "b": [
+                7958.304667523001,
+                8098.983479342732,
+                -800
+              ],
+              "centre": [
+                7976.304667523001,
+                8098.983479342732,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.5731651862346897
+            },
+            {
+              "kind": "line",
+              "a": [
+                7958.304667523001,
+                8098.983479342732,
+                -800
+              ],
+              "b": [
+                7958.304667523001,
+                8001.016520657268,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7958.304667523001,
+                8001.016520657268,
+                -800
+              ],
+              "b": [
+                7961.181270476001,
+                7991.255226595577,
+                -800
+              ],
+              "centre": [
+                7976.304667523001,
+                8001.016520657268,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.5731651862346897
+            },
+            {
+              "kind": "line",
+              "a": [
+                7961.181270476001,
+                7991.255226595577,
+                -800
+              ],
+              "b": [
+                8005.893123610269,
+                7921.982125776864,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8005.893123610269,
+                7921.982125776864,
+                -800
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -800
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.9976311405602069
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -800
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -800
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -800
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -800
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -800
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -800
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -800
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -800
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -800
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -800
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -800
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H8-link-3",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -700
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -700
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -700
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -700
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -700
+              ],
+              "b": [
+                8004.343405394938,
+                8175.039442938254,
+                -700
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.1844293366040481
+            },
+            {
+              "kind": "line",
+              "a": [
+                8004.343405394938,
+                8175.039442938254,
+                -700
+              ],
+              "b": [
+                7976.162112961903,
+                8105.766342119541,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7976.162112961903,
+                8105.766342119541,
+                -700
+              ],
+              "b": [
+                7974.835228224234,
+                8098.983479342732,
+                -700
+              ],
+              "centre": [
+                7992.835228224234,
+                8098.983479342732,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.3863669901908485
+            },
+            {
+              "kind": "line",
+              "a": [
+                7974.835228224234,
+                8098.983479342732,
+                -700
+              ],
+              "b": [
+                7974.835228224234,
+                8001.016520657268,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7974.835228224234,
+                8001.016520657268,
+                -700
+              ],
+              "b": [
+                7976.162112961903,
+                7994.233657880459,
+                -700
+              ],
+              "centre": [
+                7992.835228224234,
+                8001.016520657268,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.3863669901908485
+            },
+            {
+              "kind": "line",
+              "a": [
+                7976.162112961903,
+                7994.233657880459,
+                -700
+              ],
+              "b": [
+                8004.343405394938,
+                7924.960557061746,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8004.343405394938,
+                7924.960557061746,
+                -700
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -700
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.1844293366040481
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -700
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -700
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -700
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -700
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -700
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -700
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -700
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -700
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -700
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -700
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -700
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H8-link-4",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -600
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -600
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -600
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -600
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -600
+              ],
+              "b": [
+                8003.26582138173,
+                8171.241990556922,
+                -600
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4041702216547576
+            },
+            {
+              "kind": "line",
+              "a": [
+                8003.26582138173,
+                8171.241990556922,
+                -600
+              ],
+              "b": [
+                7991.615089649928,
+                8101.968889738209,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7991.615089649928,
+                8101.968889738209,
+                -600
+              ],
+              "b": [
+                7991.365788925466,
+                8098.983479342732,
+                -600
+              ],
+              "centre": [
+                8009.365788925466,
+                8098.983479342732,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.16662610514013898
+            },
+            {
+              "kind": "line",
+              "a": [
+                7991.365788925466,
+                8098.983479342732,
+                -600
+              ],
+              "b": [
+                7991.365788925466,
+                8001.016520657268,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7991.365788925466,
+                8001.016520657268,
+                -600
+              ],
+              "b": [
+                7991.615089649928,
+                7998.031110261791,
+                -600
+              ],
+              "centre": [
+                8009.365788925466,
+                8001.016520657268,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.16662610514013898
+            },
+            {
+              "kind": "line",
+              "a": [
+                7991.615089649928,
+                7998.031110261791,
+                -600
+              ],
+              "b": [
+                8003.26582138173,
+                7928.758009443078,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8003.26582138173,
+                7928.758009443078,
+                -600
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -600
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4041702216547576
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -600
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -600
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -600
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -600
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -600
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -600
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -600
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -600
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -600
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -600
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -600
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H8-link-5",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -500
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -500
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -500
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -500
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -500
+              ],
+              "b": [
+                8003.068444050263,
+                8169.622796143293,
+                -500
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4948223725323742
+            },
+            {
+              "kind": "line",
+              "a": [
+                8003.068444050263,
+                8169.622796143293,
+                -500
+              ],
+              "b": [
+                7997.79534323155,
+                8100.34969532458,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7997.79534323155,
+                8100.34969532458,
+                -500
+              ],
+              "b": [
+                7997.743419838555,
+                8098.983479342732,
+                -500
+              ],
+              "centre": [
+                8015.743419838555,
+                8098.983479342732,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.07597395426252251
+            },
+            {
+              "kind": "line",
+              "a": [
+                7997.743419838555,
+                8098.983479342732,
+                -500
+              ],
+              "b": [
+                7997.743419838555,
+                8001.016520657268,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7997.743419838555,
+                8001.016520657268,
+                -500
+              ],
+              "b": [
+                7997.79534323155,
+                7999.65030467542,
+                -500
+              ],
+              "centre": [
+                8015.743419838555,
+                8001.016520657268,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.07597395426252251
+            },
+            {
+              "kind": "line",
+              "a": [
+                7997.79534323155,
+                7999.65030467542,
+                -500
+              ],
+              "b": [
+                8003.068444050263,
+                7930.377203856707,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8003.068444050263,
+                7930.377203856707,
+                -500
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -500
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4948223725323742
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -500
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -500
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -500
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -500
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -500
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -500
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -500
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -500
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -500
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -500
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -500
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H8-link-6",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -400
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -400
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -400
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -400
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -400
+              ],
+              "b": [
+                8003.068444050263,
+                8169.622796143293,
+                -400
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4948223725323742
+            },
+            {
+              "kind": "line",
+              "a": [
+                8003.068444050263,
+                8169.622796143293,
+                -400
+              ],
+              "b": [
+                7997.79534323155,
+                8100.34969532458,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7997.79534323155,
+                8100.34969532458,
+                -400
+              ],
+              "b": [
+                7997.743419838555,
+                8098.983479342732,
+                -400
+              ],
+              "centre": [
+                8015.743419838555,
+                8098.983479342732,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.07597395426252251
+            },
+            {
+              "kind": "line",
+              "a": [
+                7997.743419838555,
+                8098.983479342732,
+                -400
+              ],
+              "b": [
+                7997.743419838555,
+                8001.016520657268,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7997.743419838555,
+                8001.016520657268,
+                -400
+              ],
+              "b": [
+                7997.79534323155,
+                7999.65030467542,
+                -400
+              ],
+              "centre": [
+                8015.743419838555,
+                8001.016520657268,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.07597395426252251
+            },
+            {
+              "kind": "line",
+              "a": [
+                7997.79534323155,
+                7999.65030467542,
+                -400
+              ],
+              "b": [
+                8003.068444050263,
+                7930.377203856707,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8003.068444050263,
+                7930.377203856707,
+                -400
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -400
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4948223725323742
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -400
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -400
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -400
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -400
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -400
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -400
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -400
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -400
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -400
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -400
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -400
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H8-link-7",
+          "kind": "hoop",
+          "diameterMm": 8,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                8200.984502222802,
+                8111.71140140409,
+                -305
+              ],
+              "b": [
+                8131.71140140409,
+                8180.984502222803,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8131.71140140409,
+                8180.984502222803,
+                -305
+              ],
+              "b": [
+                8118.983479342732,
+                8186.256580161445,
+                -305
+              ],
+              "centre": [
+                8118.983479342732,
+                8168.256580161445,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8118.983479342732,
+                8186.256580161445,
+                -305
+              ],
+              "b": [
+                8021.016520657268,
+                8186.256580161445,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8021.016520657268,
+                8186.256580161445,
+                -305
+              ],
+              "b": [
+                8003.068444050263,
+                8169.622796143293,
+                -305
+              ],
+              "centre": [
+                8021.016520657268,
+                8168.256580161445,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4948223725323742
+            },
+            {
+              "kind": "line",
+              "a": [
+                8003.068444050263,
+                8169.622796143293,
+                -305
+              ],
+              "b": [
+                7997.79534323155,
+                8100.34969532458,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7997.79534323155,
+                8100.34969532458,
+                -305
+              ],
+              "b": [
+                7997.743419838555,
+                8098.983479342732,
+                -305
+              ],
+              "centre": [
+                8015.743419838555,
+                8098.983479342732,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.07597395426252251
+            },
+            {
+              "kind": "line",
+              "a": [
+                7997.743419838555,
+                8098.983479342732,
+                -305
+              ],
+              "b": [
+                7997.743419838555,
+                8001.016520657268,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7997.743419838555,
+                8001.016520657268,
+                -305
+              ],
+              "b": [
+                7997.79534323155,
+                7999.65030467542,
+                -305
+              ],
+              "centre": [
+                8015.743419838555,
+                8001.016520657268,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.07597395426252251
+            },
+            {
+              "kind": "line",
+              "a": [
+                7997.79534323155,
+                7999.65030467542,
+                -305
+              ],
+              "b": [
+                8003.068444050263,
+                7930.377203856707,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8003.068444050263,
+                7930.377203856707,
+                -305
+              ],
+              "b": [
+                8021.016520657268,
+                7913.743419838555,
+                -305
+              ],
+              "centre": [
+                8021.016520657268,
+                7931.743419838555,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.4948223725323742
+            },
+            {
+              "kind": "line",
+              "a": [
+                8021.016520657268,
+                7913.743419838555,
+                -305
+              ],
+              "b": [
+                8118.983479342732,
+                7913.743419838555,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8118.983479342732,
+                7913.743419838555,
+                -305
+              ],
+              "b": [
+                8131.71140140409,
+                7919.015497777197,
+                -305
+              ],
+              "centre": [
+                8118.983479342732,
+                7931.743419838555,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8131.71140140409,
+                7919.015497777197,
+                -305
+              ],
+              "b": [
+                8200.984502222802,
+                7988.28859859591,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8200.984502222802,
+                7988.28859859591,
+                -305
+              ],
+              "b": [
+                8206.256580161444,
+                8001.016520657268,
+                -305
+              ],
+              "centre": [
+                8188.256580161445,
+                8001.016520657268,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            },
+            {
+              "kind": "line",
+              "a": [
+                8206.256580161444,
+                8001.016520657268,
+                -305
+              ],
+              "b": [
+                8206.256580161444,
+                8098.983479342732,
+                -305
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8206.256580161444,
+                8098.983479342732,
+                -305
+              ],
+              "b": [
+                8200.984502222802,
+                8111.71140140409,
+                -305
+              ],
+              "centre": [
+                8188.256580161445,
+                8098.983479342732,
+                -305
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 0.7853981633974483
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P30-historical-H22-0",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7630.267014084091,
+                8103.9583639634775,
+                -1005
+              ],
+              "b": [
+                7630.267014084091,
+                8103.9583639634775,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 0,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P30-historical-H22-1",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7553.9583639634775,
+                8180.267014084091,
+                -1005
+              ],
+              "b": [
+                7553.9583639634775,
+                8180.267014084091,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 1,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P30-historical-H22-2",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7446.0416360365225,
+                8180.267014084091,
+                -1005
+              ],
+              "b": [
+                7446.0416360365225,
+                8180.267014084091,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 2,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P30-historical-H22-3",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7369.732985915909,
+                8103.9583639634775,
+                -1005
+              ],
+              "b": [
+                7369.732985915909,
+                8103.9583639634775,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 3,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P30-historical-H22-4",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7369.732985915909,
+                7996.0416360365225,
+                -1005
+              ],
+              "b": [
+                7369.732985915909,
+                7996.0416360365225,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 4,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P30-historical-H22-5",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7446.0416360365225,
+                7919.732985915909,
+                -1005
+              ],
+              "b": [
+                7446.0416360365225,
+                7919.732985915909,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 5,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P30-historical-H22-6",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7553.9583639634775,
+                7919.732985915909,
+                -1005
+              ],
+              "b": [
+                7553.9583639634775,
+                7919.732985915909,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 6,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P30-historical-H22-7",
+          "kind": "starter",
+          "diameterMm": 22,
+          "groupId": "P30-comparison",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7630.267014084091,
+                7996.0416360365225,
+                -1005
+              ],
+              "b": [
+                7630.267014084091,
+                7996.0416360365225,
+                -240
+              ]
+            }
+          ],
+          "headId": "P30",
+          "index": 7,
+          "comparisonOnly": true
+        },
+        {
+          "id": "P37-H12-cap-upper",
+          "kind": "chord",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7836,
+                7965,
+                -466
+              ],
+              "b": [
+                8244,
+                7965,
+                -466
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8244,
+                7965,
+                -466
+              ],
+              "b": [
+                8280,
+                8001,
+                -466
+              ],
+              "centre": [
+                8244,
+                8001,
+                -466
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                8280,
+                8001,
+                -466
+              ],
+              "b": [
+                8280,
+                8164,
+                -466
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8280,
+                8164,
+                -466
+              ],
+              "b": [
+                8244,
+                8200,
+                -466
+              ],
+              "centre": [
+                8244,
+                8164,
+                -466
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                8244,
+                8200,
+                -466
+              ],
+              "b": [
+                7836,
+                8200,
+                -466
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7836,
+                8200,
+                -466
+              ],
+              "b": [
+                7800,
+                8164,
+                -466
+              ],
+              "centre": [
+                7836,
+                8164,
+                -466
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7800,
+                8164,
+                -466
+              ],
+              "b": [
+                7800,
+                8001,
+                -466
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7800,
+                8001,
+                -466
+              ],
+              "b": [
+                7836,
+                7965,
+                -466
+              ],
+              "centre": [
+                7836,
+                8001,
+                -466
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H12-cap-lower",
+          "kind": "chord",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7836,
+                7965,
+                -665
+              ],
+              "b": [
+                8244,
+                7965,
+                -665
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8244,
+                7965,
+                -665
+              ],
+              "b": [
+                8280,
+                8001,
+                -665
+              ],
+              "centre": [
+                8244,
+                8001,
+                -665
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                8280,
+                8001,
+                -665
+              ],
+              "b": [
+                8280,
+                8164,
+                -665
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                8280,
+                8164,
+                -665
+              ],
+              "b": [
+                8244,
+                8200,
+                -665
+              ],
+              "centre": [
+                8244,
+                8164,
+                -665
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                8244,
+                8200,
+                -665
+              ],
+              "b": [
+                7836,
+                8200,
+                -665
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7836,
+                8200,
+                -665
+              ],
+              "b": [
+                7800,
+                8164,
+                -665
+              ],
+              "centre": [
+                7836,
+                8164,
+                -665
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7800,
+                8164,
+                -665
+              ],
+              "b": [
+                7800,
+                8001,
+                -665
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7800,
+                8001,
+                -665
+              ],
+              "b": [
+                7836,
+                7965,
+                -665
+              ],
+              "centre": [
+                7836,
+                8001,
+                -665
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H12-vertical-west",
+          "kind": "trimmer",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7800,
+                7936,
+                -649
+              ],
+              "b": [
+                7800,
+                8244,
+                -649
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7800,
+                8244,
+                -649
+              ],
+              "b": [
+                7800,
+                8280,
+                -613
+              ],
+              "centre": [
+                7800,
+                8244,
+                -613
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7800,
+                8280,
+                -613
+              ],
+              "b": [
+                7800,
+                8280,
+                -518
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7800,
+                8280,
+                -518
+              ],
+              "b": [
+                7800,
+                8244,
+                -482
+              ],
+              "centre": [
+                7800,
+                8244,
+                -518
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7800,
+                8244,
+                -482
+              ],
+              "b": [
+                7800,
+                7936,
+                -482
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7800,
+                7936,
+                -482
+              ],
+              "b": [
+                7800,
+                7900,
+                -518
+              ],
+              "centre": [
+                7800,
+                7936,
+                -518
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7800,
+                7900,
+                -518
+              ],
+              "b": [
+                7800,
+                7900,
+                -613
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7800,
+                7900,
+                -613
+              ],
+              "b": [
+                7800,
+                7936,
+                -649
+              ],
+              "centre": [
+                7800,
+                7936,
+                -613
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H12-vertical-east",
+          "kind": "trimmer",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7955,
+                7936,
+                -649
+              ],
+              "b": [
+                7955,
+                8244,
+                -649
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7955,
+                8244,
+                -649
+              ],
+              "b": [
+                7955,
+                8280,
+                -613
+              ],
+              "centre": [
+                7955,
+                8244,
+                -613
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7955,
+                8280,
+                -613
+              ],
+              "b": [
+                7955,
+                8280,
+                -518
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7955,
+                8280,
+                -518
+              ],
+              "b": [
+                7955,
+                8244,
+                -482
+              ],
+              "centre": [
+                7955,
+                8244,
+                -518
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7955,
+                8244,
+                -482
+              ],
+              "b": [
+                7955,
+                7936,
+                -482
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7955,
+                7936,
+                -482
+              ],
+              "b": [
+                7955,
+                7900,
+                -518
+              ],
+              "centre": [
+                7955,
+                7936,
+                -518
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7955,
+                7900,
+                -518
+              ],
+              "b": [
+                7955,
+                7900,
+                -613
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7955,
+                7900,
+                -613
+              ],
+              "b": [
+                7955,
+                7936,
+                -649
+              ],
+              "centre": [
+                7955,
+                7936,
+                -613
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H12-duct-edge-0",
+          "kind": "trimmer",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7791.5,
+                7960,
+                -248
+              ],
+              "b": [
+                7956,
+                7960,
+                -248
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7956,
+                7960,
+                -248
+              ],
+              "b": [
+                7980,
+                7984,
+                -248
+              ],
+              "centre": [
+                7956,
+                7984,
+                -248
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7980,
+                7984,
+                -248
+              ],
+              "b": [
+                7980,
+                8181,
+                -248
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7980,
+                8181,
+                -248
+              ],
+              "b": [
+                7956,
+                8205,
+                -248
+              ],
+              "centre": [
+                7956,
+                8181,
+                -248
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7956,
+                8205,
+                -248
+              ],
+              "b": [
+                7791.5,
+                8205,
+                -248
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7791.5,
+                8205,
+                -248
+              ],
+              "b": [
+                7767.5,
+                8181,
+                -248
+              ],
+              "centre": [
+                7791.5,
+                8181,
+                -248
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7767.5,
+                8181,
+                -248
+              ],
+              "b": [
+                7767.5,
+                7984,
+                -248
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7767.5,
+                7984,
+                -248
+              ],
+              "b": [
+                7791.5,
+                7960,
+                -248
+              ],
+              "centre": [
+                7791.5,
+                7984,
+                -248
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H12-duct-edge-1",
+          "kind": "trimmer",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7791.5,
+                7960,
+                -264
+              ],
+              "b": [
+                7956,
+                7960,
+                -264
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7956,
+                7960,
+                -264
+              ],
+              "b": [
+                7980,
+                7984,
+                -264
+              ],
+              "centre": [
+                7956,
+                7984,
+                -264
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7980,
+                7984,
+                -264
+              ],
+              "b": [
+                7980,
+                8181,
+                -264
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7980,
+                8181,
+                -264
+              ],
+              "b": [
+                7956,
+                8205,
+                -264
+              ],
+              "centre": [
+                7956,
+                8181,
+                -264
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7956,
+                8205,
+                -264
+              ],
+              "b": [
+                7791.5,
+                8205,
+                -264
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7791.5,
+                8205,
+                -264
+              ],
+              "b": [
+                7767.5,
+                8181,
+                -264
+              ],
+              "centre": [
+                7791.5,
+                8181,
+                -264
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7767.5,
+                8181,
+                -264
+              ],
+              "b": [
+                7767.5,
+                7984,
+                -264
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7767.5,
+                7984,
+                -264
+              ],
+              "b": [
+                7791.5,
+                7960,
+                -264
+              ],
+              "centre": [
+                7791.5,
+                7984,
+                -264
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H12-duct-edge-2",
+          "kind": "trimmer",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7791.5,
+                7960,
+                -296
+              ],
+              "b": [
+                7956,
+                7960,
+                -296
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7956,
+                7960,
+                -296
+              ],
+              "b": [
+                7980,
+                7984,
+                -296
+              ],
+              "centre": [
+                7956,
+                7984,
+                -296
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7980,
+                7984,
+                -296
+              ],
+              "b": [
+                7980,
+                8181,
+                -296
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7980,
+                8181,
+                -296
+              ],
+              "b": [
+                7956,
+                8205,
+                -296
+              ],
+              "centre": [
+                7956,
+                8181,
+                -296
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7956,
+                8205,
+                -296
+              ],
+              "b": [
+                7791.5,
+                8205,
+                -296
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7791.5,
+                8205,
+                -296
+              ],
+              "b": [
+                7767.5,
+                8181,
+                -296
+              ],
+              "centre": [
+                7791.5,
+                8181,
+                -296
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7767.5,
+                8181,
+                -296
+              ],
+              "b": [
+                7767.5,
+                7984,
+                -296
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7767.5,
+                7984,
+                -296
+              ],
+              "b": [
+                7791.5,
+                7960,
+                -296
+              ],
+              "centre": [
+                7791.5,
+                7984,
+                -296
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        },
+        {
+          "id": "P37-H12-duct-edge-3",
+          "kind": "trimmer",
+          "diameterMm": 12,
+          "groupId": "P37-cage",
+          "segments": [
+            {
+              "kind": "line",
+              "a": [
+                7791.5,
+                7960,
+                -312
+              ],
+              "b": [
+                7956,
+                7960,
+                -312
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7956,
+                7960,
+                -312
+              ],
+              "b": [
+                7980,
+                7984,
+                -312
+              ],
+              "centre": [
+                7956,
+                7984,
+                -312
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7980,
+                7984,
+                -312
+              ],
+              "b": [
+                7980,
+                8181,
+                -312
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7980,
+                8181,
+                -312
+              ],
+              "b": [
+                7956,
+                8205,
+                -312
+              ],
+              "centre": [
+                7956,
+                8181,
+                -312
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7956,
+                8205,
+                -312
+              ],
+              "b": [
+                7791.5,
+                8205,
+                -312
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7791.5,
+                8205,
+                -312
+              ],
+              "b": [
+                7767.5,
+                8181,
+                -312
+              ],
+              "centre": [
+                7791.5,
+                8181,
+                -312
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            },
+            {
+              "kind": "line",
+              "a": [
+                7767.5,
+                8181,
+                -312
+              ],
+              "b": [
+                7767.5,
+                7984,
+                -312
+              ]
+            },
+            {
+              "kind": "arc",
+              "a": [
+                7767.5,
+                7984,
+                -312
+              ],
+              "b": [
+                7791.5,
+                7960,
+                -312
+              ],
+              "centre": [
+                7791.5,
+                7984,
+                -312
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "sweepRad": 1.5707963267948966
+            }
+          ],
+          "headId": "P37"
+        }
+      ],
+      "assembly": {
+        "order": [
+          "Form continuous H22 doglegs in the shop before placing the cage; no site bending/drilling. Place the two PRE-CLOSED broad cap rings into the datum jig first, then insert the individual H22s vertically through or outside each broad loop. Heads finish above both rings and do not pass through them.",
+          "Split each nominal H8 rounded polygon on east/west straight segments at Y8050, fit two half links horizontally from north/south, reserve outward-access butt seams in the free shop. Final closed path is seam geometry, not accepted weld.",
+          "After H22s and half-links are fixed, bring the PRE-CLOSED H12 duct loops horizontally from the west at their actual four levels (shop cage, no adjacent P30). The broad cap rings cannot simply enter from the south: the retained southern H22s would obstruct their sweep. Place the west and east vertical loops before final bracing. Gauge free intersections before closing the fixture.",
+          "Gauge the local cage; lower only shaft stem into cased shaft with radial locators, wider cap loops remain in open excavation. Actual lifting/support and full shaft continuation held.",
+          "On a separate site template lower stub/plate/two-nut module and split form vertically in cage, with full largest plate section swept through every overlying link. Set assemblies independently (opposing 10 each in each axis). Remove locating fixtures only after concrete retains position.",
+          "Use two removable formed-duct pieces around stub; reauthor four-layer retained mat continuity, seal, tool access and locking before closing."
+        ],
+        "anchorInsertionSweptBoxXYZXYZMm": [
+          7835,
+          8030.5,
+          -580,
+          7925,
+          8134.5,
+          470
+        ],
+        "removableShaftBoxXYZXYZMm": [
+          7835,
+          8032.5,
+          0,
+          7935,
+          8132.5,
+          2750
+        ],
+        "closure": {
+          "hoopSplitPlaneY": 8050,
+          "note": "shop butt seams on split straight segments; actual weld specification/inspection, seam approach fixtures, temporary stiffness and cage lifting held"
+        }
+      },
+      "holds": [
+        "source historical P30 ring is comparator only; neither P30 cap cage nor common beam long bars have a qualified authored full inventory",
+        "P37 straight lower continuation below comparison datum needs site shaft and actual development",
+        "continuous enlarged H22 head, actual steel/manufacture/local concrete breakout and head bearing not specified or proved",
+        "four local closed H12 edge loops need actual retained warm slab mat phasing, lap / fully developed continuation and material selection; do not remove an existing bar based on this geometry",
+        "fabricated closed H8/H12 link actual closure and bend stock, concrete placement and access require design and trial",
+        "no force interaction, pile section adequacy, reinforcement quantity adequacy or ground resistance acceptance"
+      ]
+    },
+    "localCageRecomputation": {
+      "revision": "4766a11a7978cb11209ada5043393882ea516ed0ea424e7315843e4f5b311cf0",
+      "geometry": {
+        "allPathC1": true,
+        "selfClearGeometry": true,
+        "loopGeometry": true,
+        "allStarterContinuations": true,
+        "localGeometryComparison": true,
+        "actualInstalledCageAccepted": false
+      },
+      "minimumShaftCoverMm": 40.910818655502396,
+      "previousEvidence": [
+        {
+          "stage": "anchor-module",
+          "state": "retained",
+          "previousResultDigest": "02616d6b81128202246b1def6c9ff7c189ac44779e1b4ef70fc7ff2c7e0c8eeb",
+          "currentResultDigest": "02616d6b81128202246b1def6c9ff7c189ac44779e1b4ef70fc7ff2c7e0c8eeb"
+        },
+        {
+          "stage": "starter-continuation",
+          "state": "withdrawn",
+          "previousResultDigest": "2d344f28aa340609aad5c8367bb9d1bb4f73c1a058a4c275ba94945589d45e50",
+          "currentResultDigest": "a16aa363a71948c9078d7ad2a317d6f5cd7512185cc5fcd4805e42f50acbd7da"
+        },
+        {
+          "stage": "bar-paths",
+          "state": "withdrawn",
+          "previousResultDigest": "d2aea07978308950d6ea98b1cf292649f874b80018b0a4e94db4d92e8463aa69",
+          "currentResultDigest": "28e7bd7bb0a3a0e553a0a81a2b576fc1f85187f5afc50a44eb04216f8bacf0d6"
+        },
+        {
+          "stage": "finite-stock",
+          "state": "withdrawn",
+          "previousResultDigest": "20803fc0497c37c049d090c1c2b2ad269b3b4aa84c6f39e073f4d978c10c411e",
+          "currentResultDigest": "2ec6ab2defe59837add5eb65e6b014e6aa4ce7ada09b590ab1cd4330d81365ca"
+        },
+        {
+          "stage": "cover",
+          "state": "withdrawn",
+          "previousResultDigest": "03177c6b86e0e680466f67acf5645a678c45b7d08f091bc649eb0b42593e06ac",
+          "currentResultDigest": "03177c6b86e0e680466f67acf5645a678c45b7d08f091bc649eb0b42593e06ac"
+        },
+        {
+          "stage": "first-fix-sweep",
+          "state": "withdrawn",
+          "previousResultDigest": "627eb49e5cfd29856c4d2168fa81c6a2faf8807b0a77b1f2077e9308548fd7ec",
+          "currentResultDigest": "627eb49e5cfd29856c4d2168fa81c6a2faf8807b0a77b1f2077e9308548fd7ec"
+        },
+        {
+          "stage": "rejected-controls",
+          "state": "withdrawn",
+          "previousResultDigest": "ccda170d49f09142bbba5c54121ab20d32db25e3127c4789886f8063fdc81303",
+          "currentResultDigest": "ccda170d49f09142bbba5c54121ab20d32db25e3127c4789886f8063fdc81303"
+        },
+        {
+          "stage": "closure",
+          "state": "withdrawn",
+          "previousResultDigest": "3106edce52a0411889fc8613c68a0aefea22a490f73b9d478dcc68286987d5c6",
+          "currentResultDigest": "3106edce52a0411889fc8613c68a0aefea22a490f73b9d478dcc68286987d5c6"
+        },
+        {
+          "stage": "unrelated-gravity",
+          "state": "retained",
+          "previousResultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+          "currentResultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df"
+        },
+        {
+          "stage": "unchanged-upper-web",
+          "state": "retained",
+          "previousResultDigest": "2e5d3d740d9145036ee35bec350db136a45d7f9ae413556ea24e26b4f0b41928",
+          "currentResultDigest": "2e5d3d740d9145036ee35bec350db136a45d7f9ae413556ea24e26b4f0b41928"
+        }
+      ]
+    },
+    "comparison": {
+      "schema": "str-court-east-reversible-development-replay/1",
+      "source": {
+        "cageSource": "38a990a6db7062acdac4136ee9e9dc75b93d78f475e237cd236454d8674156a0",
+        "retainedMechanical": "7540d9fef9d91f9410bf31aa7cc34c19e3e2a53821c847922836e7393d9bc2ae",
+        "retainedTransition": "97e06f2d192db18f7a2204b6c4e70fb4818a49888752871391f86d9cbbf8a650",
+        "upperCapture": "1ce9f1c190c39e7d78a2df91b369913afe296cda8047a0bf57651bea4d749637",
+        "authoredLayout": "242895ba9d51213b17eca4520fd2db2255708598ee384f1e7537ae9705e3f91e"
+      },
+      "candidate": {
+        "schema": "str-court-east-reversible-development/1",
+        "bodyDiameterMm": 28,
+        "lowerReducedLengthMm": 130,
+        "upperReducedLengthMm": 100,
+        "illustrativeElasticModulusNmm2": 200000,
+        "minimumPositiveReserveMm": 1
+      },
+      "localDevelopment": {
+        "cutZ": -750,
+        "sourceShaftDiameterMm": 400,
+        "unboundShaftBaseOrContinuation": true,
+        "rows": [
+          {
+            "id": "P37-H22-0",
+            "headId": "P37-H22-head-0",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 731,
+            "shaftBelowCutCentrelineMm": 264.99999999999994,
+            "capAboveCutCentrelineMm": 466.00000000000006,
+            "minimumShaftCentrelineAfterSettingMm": 244.99999999999991,
+            "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          },
+          {
+            "id": "P37-H22-1",
+            "headId": "P37-H22-head-1",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 731,
+            "shaftBelowCutCentrelineMm": 264.99999999999994,
+            "capAboveCutCentrelineMm": 466.00000000000006,
+            "minimumShaftCentrelineAfterSettingMm": 244.99999999999991,
+            "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          },
+          {
+            "id": "P37-H22-2",
+            "headId": "P37-H22-head-2",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 731,
+            "shaftBelowCutCentrelineMm": 264.99999999999994,
+            "capAboveCutCentrelineMm": 466.00000000000006,
+            "minimumShaftCentrelineAfterSettingMm": 244.99999999999991,
+            "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          },
+          {
+            "id": "P37-H22-3",
+            "headId": "P37-H22-head-3",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 736.1071745206065,
+            "shaftBelowCutCentrelineMm": 267.6214416971178,
+            "capAboveCutCentrelineMm": 468.48573282348866,
+            "minimumShaftCentrelineAfterSettingMm": 247.3500239498589,
+            "minimumCapCentrelineAfterSettingMm": 448.2143150762296,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          },
+          {
+            "id": "P37-H22-4",
+            "headId": "P37-H22-head-4",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 736.1071745206065,
+            "shaftBelowCutCentrelineMm": 267.6214416971178,
+            "capAboveCutCentrelineMm": 468.48573282348866,
+            "minimumShaftCentrelineAfterSettingMm": 247.3500239498589,
+            "minimumCapCentrelineAfterSettingMm": 448.2143150762296,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          },
+          {
+            "id": "P37-H22-5",
+            "headId": "P37-H22-head-5",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 731,
+            "shaftBelowCutCentrelineMm": 264.99999999999994,
+            "capAboveCutCentrelineMm": 466.00000000000006,
+            "minimumShaftCentrelineAfterSettingMm": 244.99999999999991,
+            "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          },
+          {
+            "id": "P37-H22-6",
+            "headId": "P37-H22-head-6",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 731,
+            "shaftBelowCutCentrelineMm": 264.99999999999994,
+            "capAboveCutCentrelineMm": 466.00000000000006,
+            "minimumShaftCentrelineAfterSettingMm": 244.99999999999991,
+            "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          },
+          {
+            "id": "P37-H22-7",
+            "headId": "P37-H22-head-7",
+            "bottomZ": -1015,
+            "headUndersideZ": -284,
+            "totalCentrelineMm": 731,
+            "shaftBelowCutCentrelineMm": 264.99999999999994,
+            "capAboveCutCentrelineMm": 466.00000000000006,
+            "minimumShaftCentrelineAfterSettingMm": 244.99999999999991,
+            "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+            "shaftVerticalProjectionAfterSettingMm": 245,
+            "lowestLinkEndReserveMm": 10,
+            "highestLinkToHeadReserveMm": 16,
+            "headsNetAnnulusMm2": 2447.300677146449,
+            "headTopConcreteAfterIndependentSettingMm": 72,
+            "developmentAccepted": false
+          }
+        ],
+        "minimumShaftCentrelineAfterSettingMm": 244.99999999999991,
+        "minimumCapCentrelineAfterSettingMm": 446.0000000000001,
+        "lowestLinkEndReserveMm": 10,
+        "nativeLocalCageGeometryComparison": true,
+        "positiveEndReserve": true,
+        "siteResistanceAccepted": false,
+        "developmentAccepted": false
+      },
+      "localCageRecomputation": {
+        "revision": "4766a11a7978cb11209ada5043393882ea516ed0ea424e7315843e4f5b311cf0",
+        "geometry": {
+          "allPathC1": true,
+          "selfClearGeometry": true,
+          "loopGeometry": true,
+          "allStarterContinuations": true,
+          "localGeometryComparison": true,
+          "actualInstalledCageAccepted": false
+        },
+        "minimumShaftCoverMm": 40.910818655502396,
+        "previousEvidence": [
+          {
+            "stage": "anchor-module",
+            "state": "retained",
+            "previousResultDigest": "02616d6b81128202246b1def6c9ff7c189ac44779e1b4ef70fc7ff2c7e0c8eeb",
+            "currentResultDigest": "02616d6b81128202246b1def6c9ff7c189ac44779e1b4ef70fc7ff2c7e0c8eeb"
+          },
+          {
+            "stage": "starter-continuation",
+            "state": "withdrawn",
+            "previousResultDigest": "2d344f28aa340609aad5c8367bb9d1bb4f73c1a058a4c275ba94945589d45e50",
+            "currentResultDigest": "a16aa363a71948c9078d7ad2a317d6f5cd7512185cc5fcd4805e42f50acbd7da"
+          },
+          {
+            "stage": "bar-paths",
+            "state": "withdrawn",
+            "previousResultDigest": "d2aea07978308950d6ea98b1cf292649f874b80018b0a4e94db4d92e8463aa69",
+            "currentResultDigest": "28e7bd7bb0a3a0e553a0a81a2b576fc1f85187f5afc50a44eb04216f8bacf0d6"
+          },
+          {
+            "stage": "finite-stock",
+            "state": "withdrawn",
+            "previousResultDigest": "20803fc0497c37c049d090c1c2b2ad269b3b4aa84c6f39e073f4d978c10c411e",
+            "currentResultDigest": "2ec6ab2defe59837add5eb65e6b014e6aa4ce7ada09b590ab1cd4330d81365ca"
+          },
+          {
+            "stage": "cover",
+            "state": "withdrawn",
+            "previousResultDigest": "03177c6b86e0e680466f67acf5645a678c45b7d08f091bc649eb0b42593e06ac",
+            "currentResultDigest": "03177c6b86e0e680466f67acf5645a678c45b7d08f091bc649eb0b42593e06ac"
+          },
+          {
+            "stage": "first-fix-sweep",
+            "state": "withdrawn",
+            "previousResultDigest": "627eb49e5cfd29856c4d2168fa81c6a2faf8807b0a77b1f2077e9308548fd7ec",
+            "currentResultDigest": "627eb49e5cfd29856c4d2168fa81c6a2faf8807b0a77b1f2077e9308548fd7ec"
+          },
+          {
+            "stage": "rejected-controls",
+            "state": "withdrawn",
+            "previousResultDigest": "ccda170d49f09142bbba5c54121ab20d32db25e3127c4789886f8063fdc81303",
+            "currentResultDigest": "ccda170d49f09142bbba5c54121ab20d32db25e3127c4789886f8063fdc81303"
+          },
+          {
+            "stage": "closure",
+            "state": "withdrawn",
+            "previousResultDigest": "3106edce52a0411889fc8613c68a0aefea22a490f73b9d478dcc68286987d5c6",
+            "currentResultDigest": "3106edce52a0411889fc8613c68a0aefea22a490f73b9d478dcc68286987d5c6"
+          },
+          {
+            "stage": "unrelated-gravity",
+            "state": "retained",
+            "previousResultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+            "currentResultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df"
+          },
+          {
+            "stage": "unchanged-upper-web",
+            "state": "retained",
+            "previousResultDigest": "2e5d3d740d9145036ee35bec350db136a45d7f9ae413556ea24e26b4f0b41928",
+            "currentResultDigest": "2e5d3d740d9145036ee35bec350db136a45d7f9ae413556ea24e26b4f0b41928"
+          }
+        ]
+      },
+      "gridDevelopment": {
+        "barId": "proposed-local-rear-form-enlargement",
+        "westEastStraightBeyondCapsNominalMm": [
+          750,
+          750
+        ],
+        "westEastStraightBeyondCapsAfterAdverse20Mm": [
+          730,
+          730
+        ],
+        "routeStockPass": true,
+        "routeConcretePass": true,
+        "haunchAdopted": false,
+        "actualGridBarInventoryBound": false,
+        "actualDevelopmentAccepted": false
+      },
+      "steppedGeometry": {
+        "bodyDiameterMm": 28,
+        "threadedEndsNominalDiameterMm": 20,
+        "authoredReducedEndsMm": [
+          130,
+          100
+        ],
+        "stepZ": [
+          650,
+          3544.6
+        ],
+        "shaftBoxScope": "lower outer removable assembly reservation, NOT a proven empty interior; subtract actual lining/fixings and motion before admission",
+        "boundLowerShaftZ": [
+          0,
+          2750
+        ],
+        "unboundUpperBodyLengthMm": 794.5999999999999,
+        "unboundCeilingToPlankZ": [
+          2750,
+          3470
+        ],
+        "fullHeightClearShaftBound": false,
+        "maxBodyDiameterForOuterGaugeMm": 28,
+        "maxBodyDiameterIncludingAdditionalKeyPlayMm": 25.5,
+        "additionalShopKeyPlayEachMm": 1.25,
+        "shaftOuterEnvelopeBudgetAfterOpposingAndMovementMm": 1,
+        "shaftOuterEnvelopeBudgetWithAdditionalKeyPlayMm": -0.25,
+        "openingReserveAfterOpposingAndMovementMm": 11,
+        "tiltOpeningAfterOpposingMm": 8.295661528544315,
+        "firstFixEastSweepMm": 311.4826624642712,
+        "firstFixEastReserveMm": 38.517337535728814,
+        "lowerToolPanelToStepReserveMm": 10,
+        "upperStepBelowMouthMm": 70,
+        "representedEnvelopeBudgetPass": false,
+        "wholeStemFitAccepted": false,
+        "actualClearShaftGaugeAccepted": false,
+        "fabricationThreadRootAndActualRenewalAccepted": false
+      },
+      "stability": {
+        "freeZ": [
+          550,
+          3614.6
+        ],
+        "freeLengthMm": 3064.6,
+        "rodGrossSlenderness": 612.92,
+        "illustrativeE_Nmm2": 200000,
+        "gross20IdealPinnedCriticalKn": 1.6507147346976498,
+        "gross20IdealFixedFixedCriticalKn": 6.602858938790599,
+        "steppedIdealPinnedRayleighUpperBoundKn": 6.339948236900896,
+        "steppedGrossIUpperBoundMm4": 30165.016381276157,
+        "scope": "ideal straight elastic comparison only; gross Ø20 (not thread root), zero field imperfections/preload, hypothetical end fixity; Rayleigh upper bound is not safe resistance",
+        "sourceActualCompressionActionKn": null,
+        "lateralGuideAdopted": false,
+        "actualBucklingOrEndFixityAccepted": false
+      },
+      "receipts": [
+        {
+          "stage": "shaft-head-development",
+          "inputDigest": "4c95c46e441a7291d4d983e87487cd5d83e9cf56d50e48e4a898588de928e649",
+          "resultDigest": "39d5dfc5485614c27b8a6bf93bdd77404b8542db7b0bc1d821b030ee3ccea97c",
+          "scope": "geometric-comparison-only"
+        },
+        {
+          "stage": "grid-development",
+          "inputDigest": "d1f95ed2f8bc1fde37a33daac4bee2abd2aa65b028228cab81650bf2b59b62f8",
+          "resultDigest": "a68884f4016a0c52f680d0b82f67c7a1ce8b60d9e1d6d132fc24028b2cbe4722",
+          "scope": "geometric-comparison-only"
+        },
+        {
+          "stage": "rod-envelope",
+          "inputDigest": "dfd1fb8a41f5ef856ee4f2bea02e624e0fe0eabf492a9548a766283ee41b09dc",
+          "resultDigest": "318b6bad5db1fc3a12383a69f9ca04d7693c9d5a72e381633c31c34bdd65f128",
+          "scope": "geometric-comparison-only"
+        },
+        {
+          "stage": "rod-stability",
+          "inputDigest": "d147a6e981520329bb3b7fe8802377236ca9b761d8c02f8e05827efe4dbc8f35",
+          "resultDigest": "0a500f172966b7cbc87664035049aa8de15ce53630113d35c31f4654987fceb4",
+          "scope": "geometric-comparison-only"
+        },
+        {
+          "stage": "retained-source-gravity",
+          "inputDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+          "resultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+          "scope": "geometric-comparison-only"
+        }
+      ],
+      "previousEvidence": [
+        {
+          "stage": "shaft-head-development",
+          "disposition": "withdrawn-stale"
+        },
+        {
+          "stage": "grid-development",
+          "disposition": "withdrawn-stale"
+        },
+        {
+          "stage": "rod-envelope",
+          "disposition": "preserved"
+        },
+        {
+          "stage": "rod-stability",
+          "disposition": "preserved"
+        },
+        {
+          "stage": "retained-source-gravity",
+          "disposition": "preserved"
+        }
+      ],
+      "holds": [
+        "source shaft length, actual starter continuation/cage joint and development, closure, confinement and head connection are unqualified",
+        "source lower H20 straight spaces require actual grid reinforcement and qualified bond/development; haunch not adopted",
+        "selected upper capture does not qualify compression resistance; no actual end stiffness, thread roots, steel properties, combined signed actions, preload or movement envelope",
+        "no ground resistance or construction acceptance"
+      ],
+      "structuralAdequacyAccepted": false,
+      "constructionReadiness": false
+    },
+    "requiredUnboundShaftContinuation": true,
+    "adopted": false
+  },
+  "smallerStemOuterOnly": {
+    "comparison": {
+      "bodyDiameterMm": 25,
+      "threadedEndsNominalDiameterMm": 20,
+      "authoredReducedEndsMm": [
+        130,
+        100
+      ],
+      "stepZ": [
+        650,
+        3544.6
+      ],
+      "shaftBoxScope": "lower outer removable assembly reservation, NOT a proven empty interior; subtract actual lining/fixings and motion before admission",
+      "boundLowerShaftZ": [
+        0,
+        2750
+      ],
+      "unboundUpperBodyLengthMm": 794.5999999999999,
+      "unboundCeilingToPlankZ": [
+        2750,
+        3470
+      ],
+      "fullHeightClearShaftBound": false,
+      "maxBodyDiameterForOuterGaugeMm": 28,
+      "maxBodyDiameterIncludingAdditionalKeyPlayMm": 25.5,
+      "additionalShopKeyPlayEachMm": 1.25,
+      "shaftOuterEnvelopeBudgetAfterOpposingAndMovementMm": 2.5,
+      "shaftOuterEnvelopeBudgetWithAdditionalKeyPlayMm": 1.25,
+      "openingReserveAfterOpposingAndMovementMm": 12.5,
+      "tiltOpeningAfterOpposingMm": 9.80139128485962,
+      "firstFixEastSweepMm": 311.4826624642712,
+      "firstFixEastReserveMm": 38.517337535728814,
+      "lowerToolPanelToStepReserveMm": 10,
+      "upperStepBelowMouthMm": 70,
+      "representedEnvelopeBudgetPass": true,
+      "wholeStemFitAccepted": false,
+      "actualClearShaftGaugeAccepted": false,
+      "fabricationThreadRootAndActualRenewalAccepted": false
+    },
+    "stability": {
+      "freeZ": [
+        550,
+        3614.6
+      ],
+      "freeLengthMm": 3064.6,
+      "rodGrossSlenderness": 612.92,
+      "illustrativeE_Nmm2": 200000,
+      "gross20IdealPinnedCriticalKn": 1.6507147346976498,
+      "gross20IdealFixedFixedCriticalKn": 6.602858938790599,
+      "steppedIdealPinnedRayleighUpperBoundKn": 4.029336102161453,
+      "steppedGrossIUpperBoundMm4": 19171.29051936574,
+      "scope": "ideal straight elastic comparison only; gross Ø20 (not thread root), zero field imperfections/preload, hypothetical end fixity; Rayleigh upper bound is not safe resistance",
+      "sourceActualCompressionActionKn": null,
+      "lateralGuideAdopted": false,
+      "actualBucklingOrEndFixityAccepted": false
+    },
+    "previousEvidence": [
+      {
+        "stage": "shaft-head-development",
+        "disposition": "preserved"
+      },
+      {
+        "stage": "grid-development",
+        "disposition": "preserved"
+      },
+      {
+        "stage": "rod-envelope",
+        "disposition": "withdrawn-stale"
+      },
+      {
+        "stage": "rod-stability",
+        "disposition": "withdrawn-stale"
+      },
+      {
+        "stage": "retained-source-gravity",
+        "disposition": "preserved"
+      }
+    ],
+    "adopted": false
+  },
+  "rejectedOversizeStem": {
+    "comparison": {
+      "bodyDiameterMm": 36,
+      "threadedEndsNominalDiameterMm": 20,
+      "authoredReducedEndsMm": [
+        130,
+        100
+      ],
+      "stepZ": [
+        650,
+        3544.6
+      ],
+      "shaftBoxScope": "lower outer removable assembly reservation, NOT a proven empty interior; subtract actual lining/fixings and motion before admission",
+      "boundLowerShaftZ": [
+        0,
+        2750
+      ],
+      "unboundUpperBodyLengthMm": 794.5999999999999,
+      "unboundCeilingToPlankZ": [
+        2750,
+        3470
+      ],
+      "fullHeightClearShaftBound": false,
+      "maxBodyDiameterForOuterGaugeMm": 28,
+      "maxBodyDiameterIncludingAdditionalKeyPlayMm": 25.5,
+      "additionalShopKeyPlayEachMm": 1.25,
+      "shaftOuterEnvelopeBudgetAfterOpposingAndMovementMm": -3,
+      "shaftOuterEnvelopeBudgetWithAdditionalKeyPlayMm": -4.25,
+      "openingReserveAfterOpposingAndMovementMm": 7,
+      "tiltOpeningAfterOpposingMm": 4.280382178371383,
+      "firstFixEastSweepMm": 311.4826624642712,
+      "firstFixEastReserveMm": 38.517337535728814,
+      "lowerToolPanelToStepReserveMm": 10,
+      "upperStepBelowMouthMm": 70,
+      "representedEnvelopeBudgetPass": false,
+      "wholeStemFitAccepted": false,
+      "actualClearShaftGaugeAccepted": false,
+      "fabricationThreadRootAndActualRenewalAccepted": false
+    },
+    "stability": {
+      "freeZ": [
+        550,
+        3614.6
+      ],
+      "freeLengthMm": 3064.6,
+      "rodGrossSlenderness": 612.92,
+      "illustrativeE_Nmm2": 200000,
+      "gross20IdealPinnedCriticalKn": 1.6507147346976498,
+      "gross20IdealFixedFixedCriticalKn": 6.602858938790599,
+      "steppedIdealPinnedRayleighUpperBoundKn": 17.323738422241835,
+      "steppedGrossIUpperBoundMm4": 82425.09777135216,
+      "scope": "ideal straight elastic comparison only; gross Ø20 (not thread root), zero field imperfections/preload, hypothetical end fixity; Rayleigh upper bound is not safe resistance",
+      "sourceActualCompressionActionKn": null,
+      "lateralGuideAdopted": false,
+      "actualBucklingOrEndFixityAccepted": false
+    },
+    "previousEvidence": [
+      {
+        "stage": "shaft-head-development",
+        "disposition": "preserved"
+      },
+      {
+        "stage": "grid-development",
+        "disposition": "preserved"
+      },
+      {
+        "stage": "rod-envelope",
+        "disposition": "withdrawn-stale"
+      },
+      {
+        "stage": "rod-stability",
+        "disposition": "withdrawn-stale"
+      },
+      {
+        "stage": "retained-source-gravity",
+        "disposition": "preserved"
+      }
+    ]
+  },
+  "acceptedStructuralOrSiteRelease": false
+}

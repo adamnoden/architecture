@@ -1,0 +1,499 @@
+{
+  "schema": "str-court-east-reverse-actions-inputs/1",
+  "scope": "explicit simultaneous interface controls, not actual roof/grid solver loads",
+  "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+  "cases": [
+    {
+      "id": "matched-stock-G+Q",
+      "kind": "correlated-interface-control",
+      "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+      "gf": 1,
+      "qf": 1,
+      "tieKn": 0,
+      "actions": [
+        {
+          "id": "portal-court",
+          "caseId": "matched-stock-G+Q",
+          "atXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            0,
+            0
+          ],
+          "momentKnm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "portal-garden",
+          "caseId": "matched-stock-G+Q",
+          "atXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            0,
+            0
+          ],
+          "momentKnm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "lower-grid",
+          "caseId": "matched-stock-G+Q",
+          "atXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "forceKn": [
+            0,
+            0,
+            0
+          ],
+          "momentKnm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "motion": {
+        "offsetXYMm": [
+          0,
+          0
+        ],
+        "bodyRiseMm": 0,
+        "rotationRad": [
+          0,
+          0
+        ]
+      },
+      "tieMomentKnm": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "unit-correlated-down",
+      "kind": "correlated-interface-control",
+      "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+      "gf": 1,
+      "qf": 1,
+      "tieKn": 1,
+      "actions": [
+        {
+          "id": "portal-court",
+          "caseId": "unit-correlated-down",
+          "atXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            0.2,
+            -0.3,
+            -1
+          ],
+          "momentKnm": [
+            0.03,
+            -0.04,
+            0.05
+          ]
+        },
+        {
+          "id": "portal-garden",
+          "caseId": "unit-correlated-down",
+          "atXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            -0.1,
+            0.25,
+            -1
+          ],
+          "momentKnm": [
+            -0.02,
+            0.03,
+            -0.01
+          ]
+        },
+        {
+          "id": "lower-grid",
+          "caseId": "unit-correlated-down",
+          "atXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "forceKn": [
+            0.1,
+            0.15,
+            -0.25
+          ],
+          "momentKnm": [
+            0.02,
+            -0.01,
+            0.03
+          ]
+        }
+      ],
+      "motion": {
+        "offsetXYMm": [
+          0.1,
+          0.2
+        ],
+        "bodyRiseMm": 0,
+        "rotationRad": [
+          0.001,
+          -0.002
+        ]
+      },
+      "tieMomentKnm": [
+        0.003,
+        0.025
+      ]
+    },
+    {
+      "id": "unit-correlated-up",
+      "kind": "correlated-interface-control",
+      "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+      "gf": 1,
+      "qf": 1,
+      "tieKn": -1,
+      "actions": [
+        {
+          "id": "portal-court",
+          "caseId": "unit-correlated-up",
+          "atXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            -0.2,
+            0.3,
+            1
+          ],
+          "momentKnm": [
+            -0.03,
+            0.04,
+            -0.05
+          ]
+        },
+        {
+          "id": "portal-garden",
+          "caseId": "unit-correlated-up",
+          "atXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            0.1,
+            -0.25,
+            1
+          ],
+          "momentKnm": [
+            0.02,
+            -0.03,
+            0.01
+          ]
+        },
+        {
+          "id": "lower-grid",
+          "caseId": "unit-correlated-up",
+          "atXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "forceKn": [
+            -0.1,
+            -0.15,
+            0.25
+          ],
+          "momentKnm": [
+            -0.02,
+            0.01,
+            -0.03
+          ]
+        }
+      ],
+      "motion": {
+        "offsetXYMm": [
+          0.1,
+          0.2
+        ],
+        "bodyRiseMm": 0.5,
+        "rotationRad": [
+          0.001,
+          -0.002
+        ]
+      },
+      "tieMomentKnm": [
+        -0.003,
+        -0.025
+      ]
+    },
+    {
+      "id": "factored-stock-signed-control",
+      "kind": "correlated-interface-control",
+      "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+      "gf": 1.35,
+      "qf": 1.5,
+      "tieKn": -1,
+      "actions": [
+        {
+          "id": "portal-court",
+          "caseId": "factored-stock-signed-control",
+          "atXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            -0.2,
+            0.3,
+            1
+          ],
+          "momentKnm": [
+            -0.03,
+            0.04,
+            -0.05
+          ]
+        },
+        {
+          "id": "portal-garden",
+          "caseId": "factored-stock-signed-control",
+          "atXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            0.1,
+            -0.25,
+            1
+          ],
+          "momentKnm": [
+            0.02,
+            -0.03,
+            0.01
+          ]
+        },
+        {
+          "id": "lower-grid",
+          "caseId": "factored-stock-signed-control",
+          "atXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "forceKn": [
+            -0.1,
+            -0.15,
+            0.25
+          ],
+          "momentKnm": [
+            -0.02,
+            0.01,
+            -0.03
+          ]
+        }
+      ],
+      "motion": {
+        "offsetXYMm": [
+          0,
+          0
+        ],
+        "bodyRiseMm": 0.5,
+        "rotationRad": [
+          0,
+          0
+        ]
+      },
+      "tieMomentKnm": [
+        -0.003,
+        -0.025
+      ]
+    },
+    {
+      "id": "adverse-suction-control",
+      "kind": "correlated-interface-control",
+      "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+      "gf": 1,
+      "qf": 1,
+      "tieKn": -1,
+      "actions": [
+        {
+          "id": "portal-court",
+          "caseId": "adverse-suction-control",
+          "atXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            -6,
+            9,
+            30
+          ],
+          "momentKnm": [
+            -0.8999999999999999,
+            1.2,
+            -1.5
+          ]
+        },
+        {
+          "id": "portal-garden",
+          "caseId": "adverse-suction-control",
+          "atXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            3,
+            -7.5,
+            30
+          ],
+          "momentKnm": [
+            0.6,
+            -0.8999999999999999,
+            0.3
+          ]
+        },
+        {
+          "id": "lower-grid",
+          "caseId": "adverse-suction-control",
+          "atXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "forceKn": [
+            -3,
+            -4.5,
+            7.5
+          ],
+          "momentKnm": [
+            -0.6,
+            0.3,
+            -0.8999999999999999
+          ]
+        }
+      ],
+      "motion": {
+        "offsetXYMm": [
+          2,
+          0
+        ],
+        "bodyRiseMm": 0.5,
+        "rotationRad": [
+          0,
+          0
+        ]
+      },
+      "tieMomentKnm": [
+        0,
+        -0.055
+      ]
+    },
+    {
+      "id": "zero-normal-pure-couple",
+      "kind": "correlated-interface-control",
+      "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+      "gf": 1,
+      "qf": 1,
+      "tieKn": 0,
+      "actions": [
+        {
+          "id": "portal-court",
+          "caseId": "zero-normal-pure-couple",
+          "atXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            0,
+            0
+          ],
+          "momentKnm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "portal-garden",
+          "caseId": "zero-normal-pure-couple",
+          "atXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            0,
+            0
+          ],
+          "momentKnm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "lower-grid",
+          "caseId": "zero-normal-pure-couple",
+          "atXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "forceKn": [
+            0,
+            0,
+            0
+          ],
+          "momentKnm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "motion": {
+        "offsetXYMm": [
+          0,
+          0
+        ],
+        "bodyRiseMm": 0,
+        "rotationRad": [
+          0,
+          0
+        ]
+      },
+      "tieMomentKnm": [
+        0.01,
+        -0.02
+      ]
+    }
+  ]
+}

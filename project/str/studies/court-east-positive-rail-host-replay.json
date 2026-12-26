@@ -1,0 +1,905 @@
+{
+  "schema": "str-positive-rail-host/1",
+  "scope": "positive finite contact and anchorage geometry comparison, NOT concrete or steel resistance",
+  "sourceIdentity": "7ce5fc9d6e71de057292f7bd09518ef5677ade76e9d9ed133fe773c7f42c8f73",
+  "candidate": {
+    "schema": "str-positive-rail-host-trial/1",
+    "id": "north-retained-head",
+    "centre": [
+      7950,
+      7450
+    ],
+    "plateBox": [
+      7905,
+      7410,
+      -642,
+      7995,
+      7490,
+      -630
+    ],
+    "rodDiameter": 16,
+    "rodPitchXY": [
+      50,
+      40
+    ],
+    "headSquare": 30,
+    "headDepth": 10,
+    "rodTopZ": -495,
+    "rodBottomZ": -642,
+    "holeDiameter": 18,
+    "grooveMouthDiameter": 26,
+    "grooveDepth": 6,
+    "continuousShopGroove": true,
+    "postSquare": 50,
+    "postWeldToe": 4,
+    "continuousPostSeam": true,
+    "measuredHoleRodRelativeMm": 0.5,
+    "settingMm": 10,
+    "relativeHeadSettingMm": 1,
+    "contactStripInsetY": [
+      32,
+      38
+    ],
+    "contactStripHalfX": 40,
+    "trialConcreteCoverMm": 40
+  },
+  "geometry": {
+    "girderBox": [
+      7650,
+      3950,
+      -630,
+      8250,
+      8050,
+      -180
+    ],
+    "plateBox": [
+      7905,
+      7410,
+      -642,
+      7995,
+      7490,
+      -630
+    ],
+    "rods": [
+      {
+        "id": "rod--1--1",
+        "axis": [
+          7925,
+          7430
+        ],
+        "rod": [
+          7917,
+          7422,
+          -642,
+          7933,
+          7438,
+          -495
+        ],
+        "head": [
+          7910,
+          7415,
+          -495,
+          7940,
+          7445,
+          -485
+        ]
+      },
+      {
+        "id": "rod--1-1",
+        "axis": [
+          7925,
+          7470
+        ],
+        "rod": [
+          7917,
+          7462,
+          -642,
+          7933,
+          7478,
+          -495
+        ],
+        "head": [
+          7910,
+          7455,
+          -495,
+          7940,
+          7485,
+          -485
+        ]
+      },
+      {
+        "id": "rod-1--1",
+        "axis": [
+          7975,
+          7430
+        ],
+        "rod": [
+          7967,
+          7422,
+          -642,
+          7983,
+          7438,
+          -495
+        ],
+        "head": [
+          7960,
+          7415,
+          -495,
+          7990,
+          7445,
+          -485
+        ]
+      },
+      {
+        "id": "rod-1-1",
+        "axis": [
+          7975,
+          7470
+        ],
+        "rod": [
+          7967,
+          7462,
+          -642,
+          7983,
+          7478,
+          -495
+        ],
+        "head": [
+          7960,
+          7455,
+          -495,
+          7990,
+          7485,
+          -485
+        ]
+      }
+    ],
+    "fabrication": {
+      "rodEngagementMm": 12,
+      "throughPlateAndSeam": true,
+      "grooveMouthDiameterMm": 26,
+      "grooveDepthMm": 6,
+      "grooveLigamentReserveMm": 3,
+      "grooveEdgeReserveMm": 6,
+      "postWeldEdgeReserveMm": 10,
+      "order": "shop fit integral heads through plate; continuous annular groove weld and inspect flush underside; attach permanent drop with continuous perimeter shop seam; re-inspect interacting heat-affected regions; cast on soffit form before rail installation",
+      "actualWeldQualityAndEffectiveThroatAccepted": false,
+      "formworkAndErectionAccepted": false
+    },
+    "contactStrips": [
+      [
+        7910,
+        7412,
+        -630,
+        7990,
+        7418,
+        -630
+      ],
+      [
+        7910,
+        7482,
+        -630,
+        7990,
+        7488,
+        -630
+      ]
+    ],
+    "plateAreaMm2": 7200,
+    "holeRodRadialReserveMm": 0.5,
+    "headSpacingMm": 9,
+    "headAnnulusMm2": 698.9380701702532,
+    "headLigamentReserveMm": 6,
+    "platePlanAfterOpposingMm": 235,
+    "embeddedHeadCoverAfterOpposingMm": 115,
+    "comparisonCoverReserveMm": 75,
+    "edgeHoleReserveMm": 10,
+    "stripPlanReserveMm": 1,
+    "stripHoleReserveMm": 2,
+    "retainedMovingProfileReserveMm": 5,
+    "minimumKnownStockReserveMm": 389,
+    "knownStockSeparations": [
+      {
+        "id": "P37-H22-0",
+        "y": [
+          8087.983479342732,
+          8109.983479342732
+        ],
+        "role": "P37-cage",
+        "reserveMm": 582.9834793427317
+      },
+      {
+        "id": "P37-H22-1",
+        "y": [
+          8157.256580161445,
+          8179.256580161445
+        ],
+        "role": "P37-cage",
+        "reserveMm": 652.2565801614446
+      },
+      {
+        "id": "P37-H22-2",
+        "y": [
+          8157.256580161445,
+          8179.256580161445
+        ],
+        "role": "P37-cage",
+        "reserveMm": 652.2565801614446
+      },
+      {
+        "id": "P37-H22-3",
+        "y": [
+          8087.983479342732,
+          8109.983479342732
+        ],
+        "role": "P37-cage",
+        "reserveMm": 582.9834793427317
+      },
+      {
+        "id": "P37-H22-4",
+        "y": [
+          7990.016520657268,
+          8012.016520657268
+        ],
+        "role": "P37-cage",
+        "reserveMm": 485.0165206572683
+      },
+      {
+        "id": "P37-H22-5",
+        "y": [
+          7920.743419838555,
+          7942.743419838555
+        ],
+        "role": "P37-cage",
+        "reserveMm": 415.7434198385554
+      },
+      {
+        "id": "P37-H22-6",
+        "y": [
+          7920.743419838555,
+          7942.743419838555
+        ],
+        "role": "P37-cage",
+        "reserveMm": 415.7434198385554
+      },
+      {
+        "id": "P37-H22-7",
+        "y": [
+          7990.016520657268,
+          8012.016520657268
+        ],
+        "role": "P37-cage",
+        "reserveMm": 485.0165206572683
+      },
+      {
+        "id": "P37-H8-link-0",
+        "y": [
+          7909.7434198385545,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385545
+      },
+      {
+        "id": "P37-H8-link-1",
+        "y": [
+          7909.743419838555,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385554
+      },
+      {
+        "id": "P37-H8-link-2",
+        "y": [
+          7909.743419838555,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385554
+      },
+      {
+        "id": "P37-H8-link-3",
+        "y": [
+          7909.743419838555,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385554
+      },
+      {
+        "id": "P37-H8-link-4",
+        "y": [
+          7909.743419838555,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385554
+      },
+      {
+        "id": "P37-H8-link-5",
+        "y": [
+          7909.743419838555,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385554
+      },
+      {
+        "id": "P37-H8-link-6",
+        "y": [
+          7909.743419838555,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385554
+      },
+      {
+        "id": "P37-H8-link-7",
+        "y": [
+          7909.743419838555,
+          8190.2565801614455
+        ],
+        "role": "P37-cage",
+        "reserveMm": 404.7434198385554
+      },
+      {
+        "id": "P30-historical-H22-0",
+        "y": [
+          8092.9583639634775,
+          8114.9583639634775
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 587.9583639634775
+      },
+      {
+        "id": "P30-historical-H22-1",
+        "y": [
+          8169.267014084091,
+          8191.267014084091
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 664.267014084091
+      },
+      {
+        "id": "P30-historical-H22-2",
+        "y": [
+          8169.267014084091,
+          8191.267014084091
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 664.267014084091
+      },
+      {
+        "id": "P30-historical-H22-3",
+        "y": [
+          8092.9583639634775,
+          8114.9583639634775
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 587.9583639634775
+      },
+      {
+        "id": "P30-historical-H22-4",
+        "y": [
+          7985.0416360365225,
+          8007.0416360365225
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 480.0416360365225
+      },
+      {
+        "id": "P30-historical-H22-5",
+        "y": [
+          7908.732985915909,
+          7930.732985915909
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 403.732985915909
+      },
+      {
+        "id": "P30-historical-H22-6",
+        "y": [
+          7908.732985915909,
+          7930.732985915909
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 403.732985915909
+      },
+      {
+        "id": "P30-historical-H22-7",
+        "y": [
+          7985.0416360365225,
+          8007.0416360365225
+        ],
+        "role": "P30-comparison",
+        "reserveMm": 480.0416360365225
+      },
+      {
+        "id": "P37-H12-cap-upper",
+        "y": [
+          7959,
+          8206
+        ],
+        "role": "P37-cage",
+        "reserveMm": 454
+      },
+      {
+        "id": "P37-H12-cap-lower",
+        "y": [
+          7959,
+          8206
+        ],
+        "role": "P37-cage",
+        "reserveMm": 454
+      },
+      {
+        "id": "P37-H12-vertical-west",
+        "y": [
+          7894,
+          8286
+        ],
+        "role": "P37-cage",
+        "reserveMm": 389
+      },
+      {
+        "id": "P37-H12-vertical-east",
+        "y": [
+          7894,
+          8286
+        ],
+        "role": "P37-cage",
+        "reserveMm": 389
+      },
+      {
+        "id": "P37-H12-duct-edge-0",
+        "y": [
+          7954,
+          8211
+        ],
+        "role": "P37-cage",
+        "reserveMm": 449
+      },
+      {
+        "id": "P37-H12-duct-edge-1",
+        "y": [
+          7954,
+          8211
+        ],
+        "role": "P37-cage",
+        "reserveMm": 449
+      },
+      {
+        "id": "P37-H12-duct-edge-2",
+        "y": [
+          7954,
+          8211
+        ],
+        "role": "P37-cage",
+        "reserveMm": 449
+      },
+      {
+        "id": "P37-H12-duct-edge-3",
+        "y": [
+          7954,
+          8211
+        ],
+        "role": "P37-cage",
+        "reserveMm": 449
+      },
+      {
+        "id": "P37-H22-head-0",
+        "y": [
+          8068.983479342732,
+          8128.983479342732
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 563.9834793427317
+      },
+      {
+        "id": "P37-H22-head-1",
+        "y": [
+          8138.256580161445,
+          8198.256580161444
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 633.2565801614446
+      },
+      {
+        "id": "P37-H22-head-2",
+        "y": [
+          8138.256580161445,
+          8198.256580161444
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 633.2565801614446
+      },
+      {
+        "id": "P37-H22-head-3",
+        "y": [
+          8068.983479342732,
+          8128.983479342732
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 563.9834793427317
+      },
+      {
+        "id": "P37-H22-head-4",
+        "y": [
+          7971.016520657268,
+          8031.016520657268
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 466.0165206572683
+      },
+      {
+        "id": "P37-H22-head-5",
+        "y": [
+          7901.743419838555,
+          7961.743419838555
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 396.7434198385554
+      },
+      {
+        "id": "P37-H22-head-6",
+        "y": [
+          7901.743419838555,
+          7961.743419838555
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 396.7434198385554
+      },
+      {
+        "id": "P37-H22-head-7",
+        "y": [
+          7971.016520657268,
+          8031.016520657268
+        ],
+        "role": "P37-headed-stock",
+        "reserveMm": 466.0165206572683
+      },
+      {
+        "id": "joined-P37-H20-grid-elevation-transition",
+        "y": [
+          8042,
+          8062
+        ],
+        "role": "continuous local H20",
+        "reserveMm": 537
+      }
+    ]
+  },
+  "railAt": [
+    7950,
+    7275,
+    -1052.3529411764707
+  ],
+  "renewalHeadMatches": true,
+  "geometricHostComparison": true,
+  "contactChecks": [
+    {
+      "railDownKn": 1,
+      "railForceZKn": -1,
+      "railMomentXKnm": 0.175,
+      "activeRodRowYmm": 7430,
+      "activeStripXYZXYZMm": [
+        7910,
+        7482,
+        -630,
+        7990,
+        7488,
+        -630
+      ],
+      "rodRowTensionKn": 3.8181818181818175,
+      "tensionEachKn": 1.9090909090909087,
+      "stripCompressionKn": 2.8181818181818175,
+      "nominalStripAreaMm2": 480,
+      "illustrativeUniformStripPressureMPa": 5.87121212121212,
+      "forceResidual": 0,
+      "momentResidual": 1.3877787807814457e-17,
+      "positiveMechanism": true,
+      "actualPressureLawAndResistanceAccepted": false
+    },
+    {
+      "railDownKn": -1,
+      "railForceZKn": 1,
+      "railMomentXKnm": -0.175,
+      "activeRodRowYmm": 7470,
+      "activeStripXYZXYZMm": [
+        7910,
+        7412,
+        -630,
+        7990,
+        7418,
+        -630
+      ],
+      "rodRowTensionKn": 2.545454545454545,
+      "tensionEachKn": 1.2727272727272725,
+      "stripCompressionKn": 3.545454545454545,
+      "nominalStripAreaMm2": 480,
+      "illustrativeUniformStripPressureMPa": 7.386363636363636,
+      "forceResidual": 0,
+      "momentResidual": 0,
+      "positiveMechanism": true,
+      "actualPressureLawAndResistanceAccepted": false
+    }
+  ],
+  "signed": [
+    {
+      "caseId": "unit-normal-pressure-strict-interior/rail-1",
+      "collectorAddedSteelKn": 5.180635945260002,
+      "exactCollectorControlId": "unit-normal-pressure-strict-interior",
+      "railDownKn": 1,
+      "railActionAtXYZMm": [
+        7950,
+        7275,
+        -1052.3529411764707
+      ],
+      "p36DirectProjectionKn": 0.39743589743589747,
+      "p37ProjectionKn": 0.6025641025641025,
+      "unresolvedLocalGirderMomentKnm": [
+        0,
+        -0.0723076923076923,
+        0
+      ],
+      "partitionForceResidualKn": [
+        0,
+        0,
+        0
+      ],
+      "partitionMomentResidualKnm": [
+        0,
+        0,
+        0
+      ],
+      "lowerProjection": [
+        {
+          "id": "P30",
+          "downKn": 23.162874086284834,
+          "atXYMm": [
+            7500,
+            8050
+          ]
+        },
+        {
+          "id": "P37-relocated",
+          "downKn": 4.722264977087726,
+          "atXYMm": [
+            8070,
+            8050
+          ]
+        },
+        {
+          "id": "P31",
+          "downKn": 1.2489785514812184,
+          "atXYMm": [
+            7500,
+            9875
+          ]
+        }
+      ],
+      "lowerStockContained": true,
+      "negativeHeadIds": [],
+      "p36UpliftUnqualified": false,
+      "accountingResidual": [
+        0,
+        0,
+        -1.4210854715202004e-14,
+        0,
+        1.1368683772161603e-13,
+        0
+      ],
+      "physicalClosureAccepted": false
+    },
+    {
+      "caseId": "unit-normal-pressure-strict-interior/rail--1",
+      "collectorAddedSteelKn": 5.180635945260002,
+      "exactCollectorControlId": "unit-normal-pressure-strict-interior",
+      "railDownKn": -1,
+      "railActionAtXYZMm": [
+        7950,
+        7275,
+        -1052.3529411764707
+      ],
+      "p36DirectProjectionKn": -0.39743589743589747,
+      "p37ProjectionKn": -0.6025641025641025,
+      "unresolvedLocalGirderMomentKnm": [
+        0,
+        0.0723076923076923,
+        0
+      ],
+      "partitionForceResidualKn": [
+        0,
+        0,
+        0
+      ],
+      "partitionMomentResidualKnm": [
+        0,
+        0,
+        0
+      ],
+      "lowerProjection": [
+        {
+          "id": "P30",
+          "downKn": 22.90916288520521,
+          "atXYMm": [
+            7500,
+            8050
+          ]
+        },
+        {
+          "id": "P37-relocated",
+          "downKn": 3.7708479730391447,
+          "atXYMm": [
+            8070,
+            8050
+          ]
+        },
+        {
+          "id": "P31",
+          "downKn": 1.2489785514812184,
+          "atXYMm": [
+            7500,
+            9875
+          ]
+        }
+      ],
+      "lowerStockContained": true,
+      "negativeHeadIds": [],
+      "p36UpliftUnqualified": true,
+      "accountingResidual": [
+        0,
+        0,
+        -2.842170943040401e-14,
+        -1.1368683772161603e-13,
+        1.1368683772161603e-13,
+        0
+      ],
+      "physicalClosureAccepted": false
+    },
+    {
+      "caseId": "unit-normal-suction-strict-interior/rail-1",
+      "collectorAddedSteelKn": 5.180635945260002,
+      "exactCollectorControlId": "unit-normal-suction-strict-interior",
+      "railDownKn": 1,
+      "railActionAtXYZMm": [
+        7950,
+        7275,
+        -1052.3529411764707
+      ],
+      "p36DirectProjectionKn": 0.39743589743589747,
+      "p37ProjectionKn": 0.6025641025641025,
+      "unresolvedLocalGirderMomentKnm": [
+        0,
+        -0.0723076923076923,
+        0
+      ],
+      "partitionForceResidualKn": [
+        0,
+        0,
+        0
+      ],
+      "partitionMomentResidualKnm": [
+        0,
+        0,
+        0
+      ],
+      "lowerProjection": [
+        {
+          "id": "P30",
+          "downKn": 15.088050723077199,
+          "atXYMm": [
+            7500,
+            8050
+          ]
+        },
+        {
+          "id": "P37-relocated",
+          "downKn": 5.008419438269606,
+          "atXYMm": [
+            8070,
+            8050
+          ]
+        },
+        {
+          "id": "P31",
+          "downKn": 1.137230047320366,
+          "atXYMm": [
+            7500,
+            9875
+          ]
+        }
+      ],
+      "lowerStockContained": true,
+      "negativeHeadIds": [],
+      "p36UpliftUnqualified": false,
+      "accountingResidual": [
+        0,
+        0,
+        -1.4210854715202004e-14,
+        -2.2737367544323206e-13,
+        -5.684341886080802e-14,
+        0
+      ],
+      "physicalClosureAccepted": false
+    },
+    {
+      "caseId": "unit-normal-suction-strict-interior/rail--1",
+      "collectorAddedSteelKn": 5.180635945260002,
+      "exactCollectorControlId": "unit-normal-suction-strict-interior",
+      "railDownKn": -1,
+      "railActionAtXYZMm": [
+        7950,
+        7275,
+        -1052.3529411764707
+      ],
+      "p36DirectProjectionKn": -0.39743589743589747,
+      "p37ProjectionKn": -0.6025641025641025,
+      "unresolvedLocalGirderMomentKnm": [
+        0,
+        0.0723076923076923,
+        0
+      ],
+      "partitionForceResidualKn": [
+        0,
+        0,
+        0
+      ],
+      "partitionMomentResidualKnm": [
+        0,
+        0,
+        0
+      ],
+      "lowerProjection": [
+        {
+          "id": "P30",
+          "downKn": 14.834339521997574,
+          "atXYMm": [
+            7500,
+            8050
+          ]
+        },
+        {
+          "id": "P37-relocated",
+          "downKn": 4.057002434221025,
+          "atXYMm": [
+            8070,
+            8050
+          ]
+        },
+        {
+          "id": "P31",
+          "downKn": 1.137230047320366,
+          "atXYMm": [
+            7500,
+            9875
+          ]
+        }
+      ],
+      "lowerStockContained": true,
+      "negativeHeadIds": [],
+      "p36UpliftUnqualified": true,
+      "accountingResidual": [
+        0,
+        0,
+        -1.4210854715202004e-14,
+        -1.1368683772161603e-13,
+        5.684341886080802e-14,
+        0
+      ],
+      "physicalClosureAccepted": false
+    }
+  ],
+  "receipts": {
+    "host": "c44e83c5463ef012f0495f0ff2a2359f6fbdcb281a57538f0b46987d80890ac0",
+    "railSigned": "3e4fee20d3d4f2a0d35050f3d77a7432ab6264f24d8a220ea5cd8595942a2222",
+    "unrelatedG120Collar": "1ce9f1c190c39e7d78a2df91b369913afe296cda8047a0bf57651bea4d749637",
+    "unrelatedNativeGravity": "2ab9053f190baa8f46ea2ba05e75955ac988bc368e07468d1638e28940be5dc8"
+  },
+  "previousEvidence": [],
+  "actualGirderReinforcementInventoryAvailable": false,
+  "actualAnchorDevelopmentAccepted": false,
+  "actualCombinedLoadsAccepted": false,
+  "foundationResistanceAccepted": false,
+  "structuralAdequacyAccepted": false
+}

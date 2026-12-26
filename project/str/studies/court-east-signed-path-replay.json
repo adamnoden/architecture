@@ -1,0 +1,1936 @@
+{
+  "schema": "str-court-east-signed-path/1",
+  "basis": {
+    "nativeCase": "d4c46188aaa394ca8ce8f74706f52af5760c8d2cf1027b20aa03c8d272d911b8",
+    "exactNativeSummaryIdentity": "e1a475f6885c73f73d15aed2d8d65f94ce7063a1b666b838588e42efc3988213",
+    "joinedIdentity": "871fc4c0c87c4c6d7030752e0f48a99194f1e352465e8cc1625e124963652413",
+    "geometryIdentity": "eb705f0aa6a103a46f89759c362c1f4499e62eacb329c26c04cd9575dd77485a",
+    "scope": "Live located loggia wall-boundary gravity through unchanged reference grid and ideal pinned heads. Local gross-wall and roof challenges are retained. No lower-wall transfer, full house mass/stiffness/compatibility, diaphragm, material strength, soil or pile acceptance."
+  },
+  "geometry": {
+    "axis": [
+      7880,
+      8082.5
+    ],
+    "plate": [
+      7835,
+      8030.5,
+      7925,
+      8134.5
+    ],
+    "plateZ": [
+      -555,
+      -535
+    ],
+    "nutCircumDiameter": 40,
+    "holeDiameter": 22,
+    "rodDiameter": 20,
+    "opposedNuts": true,
+    "upperNut": [
+      7860,
+      8062.5,
+      -535,
+      7900,
+      8102.5,
+      -515
+    ],
+    "lowerNut": [
+      7860,
+      8062.5,
+      -575,
+      7900,
+      8102.5,
+      -555
+    ],
+    "rodZMm": [
+      -580,
+      470
+    ],
+    "lowerDuct": [
+      7847.5,
+      8050,
+      -400,
+      7912.5,
+      8115,
+      -380
+    ],
+    "upperDuct": [
+      7835,
+      8032.5,
+      -380,
+      7912.5,
+      8132.5,
+      0
+    ],
+    "layoutIdentity": "00b02c6b45e6ee54ffb85868bdcf37b0fc6b248dbf37890d2e7019db6f142100"
+  },
+  "gravity": {
+    "scope": "matched source stock G plus retained Q budget; member reaction comparisons with per-origin preserved Y; actual section, compatible pressure, hardware mass/finish and roof not solved",
+    "originalPortal": [
+      {
+        "id": "retained portal wall envelope",
+        "downKn": 16.931615752973993,
+        "atXYMm": [
+          6026.7920284540605,
+          8082.500000000001
+        ]
+      },
+      {
+        "id": "source UC selfweight",
+        "downKn": 1.910007,
+        "atXYMm": [
+          6000,
+          8082.5
+        ]
+      },
+      {
+        "id": "WITHDRAWN old portal wall parcel",
+        "downKn": 0.9786700000000002,
+        "atXYMm": [
+          7571.249999999998,
+          8082.5
+        ]
+      }
+    ],
+    "revisedPortal": [
+      {
+        "id": "retained portal wall envelope",
+        "downKn": 16.931615752973993,
+        "atXYMm": [
+          6026.7920284540605,
+          8082.500000000001
+        ]
+      },
+      {
+        "id": "source UC selfweight",
+        "downKn": 1.910007,
+        "atXYMm": [
+          6000,
+          8082.5
+        ]
+      },
+      {
+        "id": "west",
+        "downKn": 2.7027268827930753,
+        "atXYMm": [
+          7560,
+          8080.047892720304
+        ]
+      }
+    ],
+    "originalP1": [
+      {
+        "id": "source P1 concrete and finish budget",
+        "downKn": 3.5595406249999995,
+        "atXYMm": [
+          8508.125,
+          8132.5
+        ]
+      },
+      {
+        "id": "WITHDRAWN old P1 wall parcel",
+        "downKn": 2.828595,
+        "atXYMm": [
+          7942.645042194094,
+          8090.770042194093
+        ]
+      }
+    ],
+    "revisedP1": [
+      {
+        "id": "source P1 concrete and finish budget",
+        "downKn": 3.5595406249999995,
+        "atXYMm": [
+          8508.125,
+          8132.5
+        ]
+      },
+      {
+        "id": "remove P1 opening",
+        "downKn": -0.0605,
+        "atXYMm": [
+          7880,
+          8082.5
+        ]
+      },
+      {
+        "id": "remove P1 trough",
+        "downKn": -0.0513046875,
+        "atXYMm": [
+          7810.625,
+          8082.5
+        ]
+      },
+      {
+        "id": "return overlapping cut once",
+        "downKn": 0.0226875,
+        "atXYMm": [
+          7880,
+          8082.5
+        ]
+      },
+      {
+        "id": "east",
+        "downKn": 3.527343117206925,
+        "atXYMm": [
+          8061.25,
+          8080.047892720304
+        ]
+      }
+    ],
+    "retainedP1Q": [
+      {
+        "id": "source P1 variable budget retained",
+        "downKn": 1.0026875,
+        "atXYMm": [
+          8508.125,
+          8132.5
+        ]
+      }
+    ],
+    "elsewhereWithdrawals": [
+      {
+        "id": "WITHDRAWN wall-junction/loggia-east-weather",
+        "downKn": 1.563485,
+        "atXYMm": [
+          7704.375,
+          8082.499999999999
+        ]
+      },
+      {
+        "id": "WITHDRAWN wall-junction/court-east",
+        "downKn": 0.85932,
+        "atXYMm": [
+          8082.5,
+          8037.499999999999
+        ]
+      },
+      {
+        "id": "WITHDRAWN rear-east",
+        "downKn": 2.88176,
+        "atXYMm": [
+          7632.5,
+          8290
+        ]
+      },
+      {
+        "id": "WITHDRAWN loggia-east-weather",
+        "downKn": 3.224,
+        "atXYMm": [
+          7622.5,
+          8292.5
+        ]
+      }
+    ],
+    "selectedStem": [
+      {
+        "id": "south",
+        "downKn": 4.2217993846154105,
+        "atXYMm": [
+          7643.828895998265,
+          8266.25
+        ]
+      },
+      {
+        "id": "north",
+        "downKn": 1.8839606153845894,
+        "atXYMm": [
+          7590,
+          8347.5
+        ]
+      }
+    ],
+    "axesBeam": [
+      4459.375,
+      7540.625
+    ],
+    "axesP1": [
+      7736.25,
+      9280
+    ],
+    "removedSolidM3": 0.0035646875000000006,
+    "removedSolidKn": 0.0891171875,
+    "sourceLedgerResidual": [
+      7.105427357601002e-15,
+      0,
+      -5.684341886080802e-14
+    ],
+    "portalGResult": [
+      {
+        "id": "portal west",
+        "downKn": 9.256593067560095,
+        "atXYMm": [
+          4459.375,
+          8082.504501997305
+        ]
+      },
+      {
+        "id": "portal east",
+        "downKn": 12.287756568206975,
+        "atXYMm": [
+          7540.625,
+          8081.9572606167485
+        ]
+      }
+    ],
+    "p1GResult": [
+      {
+        "id": "P1 left/loggia east",
+        "downKn": 4.481390457536843,
+        "atXYMm": [
+          7736.25,
+          8100.833600693934
+        ]
+      },
+      {
+        "id": "P1 right/service spine",
+        "downKn": 2.516376097170081,
+        "atXYMm": [
+          9280,
+          8117.140125699118
+        ]
+      }
+    ],
+    "sourceGQFactors": [
+      1.35,
+      1.5
+    ],
+    "missingWeightAndActions": [
+      "actual disjoint joined core at owner 2.75 ceiling/selected upper wall height",
+      "joined collector/feet, fitted dry bedding, cleat, segmented tie, dual nuts and plate",
+      "actual changed trimmer/cage, ground/shaft cut and concrete/finish reinstatement",
+      "rest of native floor, roof, lower wall and grid weights/reactions; outside these local cuts",
+      "actual roof, wind, movements, release and source-ground compatibility"
+    ],
+    "fullNativeLoadLedgerReissued": false,
+    "completeGravityAccepted": false
+  },
+  "stemPartial": {
+    "nominal": {
+      "shiftTowardEastMm": 0,
+      "loadedLengthMm": 93.51331200520599,
+      "peakMpa": 2.1245415006382773,
+      "forceKn": 4.2217993846154105,
+      "centroidX": 7643.828895998265
+    },
+    "adverse": {
+      "shiftTowardEastMm": 10,
+      "loadedLengthMm": 63.51331200520599,
+      "peakMpa": 3.1280515209301507,
+      "forceKn": 4.2217993846154105,
+      "centroidX": 7653.828895998265
+    },
+    "actualResistanceAccepted": false
+  },
+  "anchorPressure": {
+    "bothFaces": true,
+    "nominal": {
+      "netConcreteFaceAreaMm2": 8320.769515458673,
+      "idealNutFaceUpperBoundMm2": 659.0977734569615,
+      "centroidXYMm": [
+        7880,
+        8082.5
+      ],
+      "axisPlayMm": 1,
+      "relativeOffsetMm": [
+        0,
+        0
+      ],
+      "netSecondMomentsMm4": [
+        6231397.459621556,
+        8349877.459621556,
+        0
+      ],
+      "cornerMpa": [
+        0.12018119215322072,
+        0.12018119215322072,
+        0.12018119215322072,
+        0.12018119215322072
+      ],
+      "minimumMpa": 0.12018119215322072,
+      "maximumMpa": 0.12018119215322072,
+      "finiteFaceFit": true,
+      "fullFaceCompressionComparison": true,
+      "exactForceAndFirstMomentResidual": [
+        0,
+        0,
+        0
+      ],
+      "compressionAndLocalBearingResistanceAccepted": false
+    },
+    "axisPlayCases": [
+      {
+        "netConcreteFaceAreaMm2": 8320.769515458673,
+        "idealNutFaceUpperBoundMm2": 659.0977734569615,
+        "centroidXYMm": [
+          7879.875104041445,
+          8082.5
+        ],
+        "axisPlayMm": 1,
+        "relativeOffsetMm": [
+          1,
+          0
+        ],
+        "netSecondMomentsMm4": [
+          6230228.433449489,
+          8349877.459621556,
+          0
+        ],
+        "cornerMpa": [
+          0.11207878889222662,
+          0.11207878889222662,
+          0.12832869647608375,
+          0.12832869647608375
+        ],
+        "minimumMpa": 0.11207878889222662,
+        "maximumMpa": 0.12832869647608375,
+        "finiteFaceFit": true,
+        "fullFaceCompressionComparison": true,
+        "exactForceAndFirstMomentResidual": [
+          0,
+          2.2737367544323206e-13,
+          0
+        ],
+        "compressionAndLocalBearingResistanceAccepted": false
+      },
+      {
+        "netConcreteFaceAreaMm2": 8320.769515458673,
+        "idealNutFaceUpperBoundMm2": 659.0977734569615,
+        "centroidXYMm": [
+          7880,
+          8082.375104041445
+        ],
+        "axisPlayMm": 1,
+        "relativeOffsetMm": [
+          6.123233995736766e-17,
+          1
+        ],
+        "netSecondMomentsMm4": [
+          6231397.459621556,
+          8348708.433449489,
+          0
+        ],
+        "cornerMpa": [
+          0.11319159665459247,
+          0.12720444434500988,
+          0.11319159665459247,
+          0.12720444434500988
+        ],
+        "minimumMpa": 0.11319159665459247,
+        "maximumMpa": 0.12720444434500988,
+        "finiteFaceFit": true,
+        "fullFaceCompressionComparison": true,
+        "exactForceAndFirstMomentResidual": [
+          0,
+          0,
+          -2.2737367544323206e-13
+        ],
+        "compressionAndLocalBearingResistanceAccepted": false
+      },
+      {
+        "netConcreteFaceAreaMm2": 8320.769515458673,
+        "idealNutFaceUpperBoundMm2": 659.0977734569615,
+        "centroidXYMm": [
+          7880.124895958555,
+          8082.5
+        ],
+        "axisPlayMm": 1,
+        "relativeOffsetMm": [
+          -1,
+          1.2246467991473532e-16
+        ],
+        "netSecondMomentsMm4": [
+          6230228.433449489,
+          8349877.459621556,
+          0
+        ],
+        "cornerMpa": [
+          0.12832869647608375,
+          0.12832869647608375,
+          0.11207878889222662,
+          0.11207878889222662
+        ],
+        "minimumMpa": 0.11207878889222662,
+        "maximumMpa": 0.12832869647608375,
+        "finiteFaceFit": true,
+        "fullFaceCompressionComparison": true,
+        "exactForceAndFirstMomentResidual": [
+          0,
+          -2.2737367544323206e-13,
+          0
+        ],
+        "compressionAndLocalBearingResistanceAccepted": false
+      },
+      {
+        "netConcreteFaceAreaMm2": 8320.769515458673,
+        "idealNutFaceUpperBoundMm2": 659.0977734569615,
+        "centroidXYMm": [
+          7880,
+          8082.624895958555
+        ],
+        "axisPlayMm": 1,
+        "relativeOffsetMm": [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        "netSecondMomentsMm4": [
+          6231397.459621556,
+          8348708.433449489,
+          0
+        ],
+        "cornerMpa": [
+          0.12720444434500988,
+          0.11319159665459247,
+          0.12720444434500988,
+          0.11319159665459247
+        ],
+        "minimumMpa": 0.11319159665459247,
+        "maximumMpa": 0.12720444434500988,
+        "finiteFaceFit": true,
+        "fullFaceCompressionComparison": true,
+        "exactForceAndFirstMomentResidual": [
+          0,
+          0,
+          2.2737367544323206e-13
+        ],
+        "compressionAndLocalBearingResistanceAccepted": false
+      }
+    ],
+    "allRadialPlayPressureLowerBoundMpa": 0.10774231744668486,
+    "allRadialPlayLinearCompression": true,
+    "rejectIndependent20": {
+      "netConcreteFaceAreaMm2": 8320.769515458673,
+      "idealNutFaceUpperBoundMm2": 659.0977734569615,
+      "centroidXYMm": [
+        7877.502080828917,
+        8082.5
+      ],
+      "axisPlayMm": 1,
+      "relativeOffsetMm": [
+        20,
+        0
+      ],
+      "netSecondMomentsMm4": [
+        5763786.990794835,
+        8349877.459621556,
+        0
+      ],
+      "cornerMpa": [
+        -0.045718134213097075,
+        -0.045718134213097075,
+        0.3055808864882626,
+        0.3055808864882626
+      ],
+      "minimumMpa": -0.045718134213097075,
+      "maximumMpa": 0.3055808864882626,
+      "finiteFaceFit": false,
+      "fullFaceCompressionComparison": false,
+      "exactForceAndFirstMomentResidual": [
+        0,
+        -3.637978807091713e-12,
+        0
+      ],
+      "compressionAndLocalBearingResistanceAccepted": false
+    },
+    "rejectAddedCouple": {
+      "netConcreteFaceAreaMm2": 8320.769515458673,
+      "idealNutFaceUpperBoundMm2": 659.0977734569615,
+      "centroidXYMm": [
+        7880,
+        8082.5
+      ],
+      "axisPlayMm": 1,
+      "relativeOffsetMm": [
+        0,
+        0
+      ],
+      "netSecondMomentsMm4": [
+        6231397.459621556,
+        8349877.459621556,
+        0
+      ],
+      "cornerMpa": [
+        -0.06035616038925752,
+        -0.06035616038925752,
+        0.300718544695699,
+        0.300718544695699
+      ],
+      "minimumMpa": -0.06035616038925752,
+      "maximumMpa": 0.300718544695699,
+      "finiteFaceFit": true,
+      "fullFaceCompressionComparison": false,
+      "exactForceAndFirstMomentResidual": [
+        0,
+        3.637978807091713e-12,
+        0
+      ],
+      "compressionAndLocalBearingResistanceAccepted": false
+    },
+    "geometryOnly": true,
+    "loadIntroductionAndCageResistanceAccepted": false
+  },
+  "lowerReceiver": {
+    "positivePlateToCommonConcreteGeometricReservation": true,
+    "opposedCaptureGeometricReservation": true,
+    "plateCapEdgeMarginMm": 65,
+    "plateCapMarginAfterOpposing20Mm": 45,
+    "lowerDuctToUpperNutMm": 115,
+    "lowerNutToCapBottomMm": 175,
+    "lowerWall": [
+      7458.75,
+      7750,
+      7786.25,
+      12000
+    ],
+    "lowerWallOpeningRanges": [],
+    "westLowTie": {
+      "a": [
+        4500,
+        8050
+      ],
+      "b": [
+        7500,
+        8050
+      ],
+      "start": "loggia-W",
+      "end": "loggia-E",
+      "width": 600,
+      "z": [
+        -750,
+        -550
+      ]
+    },
+    "eastCommonCrossBeam": {
+      "a": [
+        7500,
+        8050
+      ],
+      "b": [
+        8070,
+        8050
+      ],
+      "start": "loggia-E",
+      "end": "court-E",
+      "width": 600,
+      "z": [
+        -630,
+        -180
+      ]
+    },
+    "rearEastArm": {
+      "a": [
+        7500,
+        8290
+      ],
+      "b": [
+        11667.5,
+        8290
+      ],
+      "start": "loggia-E",
+      "end": "outer-E",
+      "width": 600,
+      "z": [
+        -630,
+        -180
+      ]
+    },
+    "straightHorizontalOverlapDepthMm": 80,
+    "h20Cover40TrialDepthMm": 100,
+    "nominalStraightBarDeficitMm": 20,
+    "lowerGridConnectionAccepted": false,
+    "lowerMasonryDryDpcTransferAccepted": false,
+    "shaftDevelopmentAccepted": false,
+    "siteResistances": [
+      {
+        "id": "P30",
+        "siteResistance": null
+      },
+      {
+        "id": "P31",
+        "siteResistance": null
+      },
+      {
+        "id": "P37",
+        "siteResistance": null
+      }
+    ],
+    "siteResistanceAccepted": false
+  },
+  "simultaneousComparison": [
+    {
+      "TensionParameterKn": 0,
+      "Gfactor": 1,
+      "Qfactor": 1,
+      "scope": "simultaneous matched /10 budget plus internally balanced signed tie parameter; no external roof action or prescribed preload",
+      "portalSeats": [
+        {
+          "id": "portal west exit",
+          "downKn": 9.256593067560095,
+          "atXYMm": [
+            4459.375,
+            8082.504501997305
+          ]
+        },
+        {
+          "id": "portal east",
+          "downKn": 12.287756568206975,
+          "atXYMm": [
+            7540.625,
+            8081.9572606167485
+          ]
+        }
+      ],
+      "p1Seats": [
+        {
+          "id": "P1 loggia east",
+          "downKn": 4.9827342075368435,
+          "atXYMm": [
+            7736.25,
+            8104.019753259144
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 3.0177198471700812,
+          "atXYMm": [
+            9280,
+            8119.6919122702775
+          ]
+        }
+      ],
+      "retainedOtherExits": [
+        {
+          "id": "portal west exit",
+          "downKn": 9.256593067560095,
+          "atXYMm": [
+            4459.375,
+            8082.504501997305
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 3.0177198471700812,
+          "atXYMm": [
+            9280,
+            8119.6919122702775
+          ]
+        }
+      ],
+      "lowerActions": [
+        {
+          "id": "portal east",
+          "downKn": 12.287756568206975,
+          "atXYMm": [
+            7540.625,
+            8081.9572606167485
+          ]
+        },
+        {
+          "id": "P1 loggia east",
+          "downKn": 4.9827342075368435,
+          "atXYMm": [
+            7736.25,
+            8104.019753259144
+          ]
+        },
+        {
+          "id": "south",
+          "downKn": 4.2217993846154105,
+          "atXYMm": [
+            7643.828895998265,
+            8266.25
+          ]
+        },
+        {
+          "id": "north",
+          "downKn": 1.8839606153845894,
+          "atXYMm": [
+            7590,
+            8347.5
+          ]
+        },
+        {
+          "id": "lower equal/opposite tie action",
+          "downKn": 0,
+          "atXYMm": [
+            7880,
+            8082.5
+          ]
+        }
+      ],
+      "lowerAboutXYZMm": [
+        8070,
+        8050,
+        -750
+      ],
+      "lowerIncomingWrenchKnKnm": [
+        0,
+        0,
+        -23.376250775743813,
+        -2.1352915114923867,
+        -10.871328675059988,
+        0
+      ],
+      "upperConnectorWrenchAtFastenerCentroidKnKnm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "localAnchorWrenchAtP37CutKnKnm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lowerIdealAllocation": {
+        "heads": [
+          {
+            "id": "P30",
+            "downKn": 17.90248370145044,
+            "atXYMm": [
+              7500,
+              8050
+            ]
+          },
+          {
+            "id": "P37-relocated",
+            "downKn": 4.303744328270154,
+            "atXYMm": [
+              8070,
+              8050
+            ]
+          },
+          {
+            "id": "P31",
+            "downKn": 1.1700227460232255,
+            "atXYMm": [
+              7500,
+              9875
+            ]
+          }
+        ],
+        "perAction": [
+          {
+            "id": "portal east",
+            "weights": [
+              0.9112172424402339,
+              0.0712719298245614,
+              0.017510827735204657
+            ],
+            "downKn": [
+              11.196815655858432,
+              0.8757721238305409,
+              0.2151687885180019
+            ]
+          },
+          {
+            "id": "P1 loggia east",
+            "weights": [
+              0.5559264509899429,
+              0.4144736842105263,
+              0.02959986479953081
+            ],
+            "downKn": [
+              2.7700337442221428,
+              2.0652122044396126,
+              0.14748825887508785
+            ]
+          },
+          {
+            "id": "south",
+            "weights": [
+              0.6291754528268848,
+              0.25233139648818365,
+              0.1184931506849315
+            ],
+            "downKn": [
+              2.6562525395596643,
+              1.065292534412961,
+              0.5002543106427849
+            ]
+          },
+          {
+            "id": "north",
+            "weights": [
+              0.6790915645277578,
+              0.15789473684210525,
+              0.16301369863013698
+            ],
+            "downKn": [
+              1.2793817618101981,
+              0.2974674655870404,
+              0.3071113879873509
+            ]
+          },
+          {
+            "id": "lower equal/opposite tie action",
+            "weights": [
+              0.3155251141552512,
+              0.6666666666666666,
+              0.01780821917808219
+            ],
+            "downKn": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "residual": [
+          3.552713678800501e-15,
+          2.842170943040401e-14,
+          2.842170943040401e-14
+        ],
+        "siteResistanceAccepted": false,
+        "compatibleGridResponseAccepted": false
+      },
+      "completeSignedWrenchResidual": [
+        0,
+        0,
+        -7.105427357601002e-15,
+        -5.684341886080802e-14,
+        -2.842170943040401e-14,
+        0
+      ],
+      "upperTensionContactDirectionPossible": true,
+      "lowerOpposedNutContactDirectionPossible": true,
+      "portalNegativeSeatIds": [],
+      "negativeHeadIds": [],
+      "completeSignedJointPathAccepted": false,
+      "actualSimultaneousRoofAndGroundActionAccepted": false
+    },
+    {
+      "TensionParameterKn": 1,
+      "Gfactor": 1,
+      "Qfactor": 1,
+      "scope": "simultaneous matched /10 budget plus internally balanced signed tie parameter; no external roof action or prescribed preload",
+      "portalSeats": [
+        {
+          "id": "portal west exit",
+          "downKn": 9.14645107973048,
+          "atXYMm": [
+            4459.375,
+            8082.504556210567
+          ]
+        },
+        {
+          "id": "portal east",
+          "downKn": 13.397898556036589,
+          "atXYMm": [
+            7540.625,
+            8082.002231682568
+          ]
+        }
+      ],
+      "p1Seats": [
+        {
+          "id": "P1 loggia east",
+          "downKn": 4.9827342075368435,
+          "atXYMm": [
+            7736.25,
+            8104.019753259144
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 3.0177198471700812,
+          "atXYMm": [
+            9280,
+            8119.6919122702775
+          ]
+        }
+      ],
+      "retainedOtherExits": [
+        {
+          "id": "portal west exit",
+          "downKn": 9.14645107973048,
+          "atXYMm": [
+            4459.375,
+            8082.504556210567
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 3.0177198471700812,
+          "atXYMm": [
+            9280,
+            8119.6919122702775
+          ]
+        }
+      ],
+      "lowerActions": [
+        {
+          "id": "portal east",
+          "downKn": 13.397898556036589,
+          "atXYMm": [
+            7540.625,
+            8082.002231682568
+          ]
+        },
+        {
+          "id": "P1 loggia east",
+          "downKn": 4.9827342075368435,
+          "atXYMm": [
+            7736.25,
+            8104.019753259144
+          ]
+        },
+        {
+          "id": "south",
+          "downKn": 4.2217993846154105,
+          "atXYMm": [
+            7643.828895998265,
+            8266.25
+          ]
+        },
+        {
+          "id": "north",
+          "downKn": 1.8839606153845894,
+          "atXYMm": [
+            7590,
+            8347.5
+          ]
+        },
+        {
+          "id": "lower equal/opposite tie action",
+          "downKn": -1,
+          "atXYMm": [
+            7880,
+            8082.5
+          ]
+        }
+      ],
+      "lowerAboutXYZMm": [
+        8070,
+        8050,
+        -750
+      ],
+      "lowerIncomingWrenchKnKnm": [
+        0,
+        0,
+        -23.486392763573427,
+        -2.1388711260968587,
+        -11.269010089867292,
+        0
+      ],
+      "upperConnectorWrenchAtFastenerCentroidKnKnm": [
+        0,
+        0,
+        -1,
+        0,
+        0.3,
+        0
+      ],
+      "localAnchorWrenchAtP37CutKnKnm": [
+        0,
+        0,
+        1,
+        0.0325,
+        0.19,
+        0
+      ],
+      "lowerIdealAllocation": {
+        "heads": [
+          {
+            "id": "P30",
+            "downKn": 18.598208961434842,
+            "atXYMm": [
+              7500,
+              8050
+            ]
+          },
+          {
+            "id": "P37-relocated",
+            "downKn": 3.716199623455379,
+            "atXYMm": [
+              8070,
+              8050
+            ]
+          },
+          {
+            "id": "P31",
+            "downKn": 1.1719841786832104,
+            "atXYMm": [
+              7500,
+              9875
+            ]
+          }
+        ],
+        "perAction": [
+          {
+            "id": "portal east",
+            "weights": [
+              0.9111926007603328,
+              0.0712719298245614,
+              0.017535469415105743
+            ],
+            "downKn": [
+              12.208066029998086,
+              0.9548940856824323,
+              0.234938440356069
+            ]
+          },
+          {
+            "id": "P1 loggia east",
+            "weights": [
+              0.5559264509899429,
+              0.4144736842105263,
+              0.02959986479953081
+            ],
+            "downKn": [
+              2.7700337442221428,
+              2.0652122044396126,
+              0.14748825887508785
+            ]
+          },
+          {
+            "id": "south",
+            "weights": [
+              0.6291754528268848,
+              0.25233139648818365,
+              0.1184931506849315
+            ],
+            "downKn": [
+              2.6562525395596643,
+              1.065292534412961,
+              0.5002543106427849
+            ]
+          },
+          {
+            "id": "north",
+            "weights": [
+              0.6790915645277578,
+              0.15789473684210525,
+              0.16301369863013698
+            ],
+            "downKn": [
+              1.2793817618101981,
+              0.2974674655870404,
+              0.3071113879873509
+            ]
+          },
+          {
+            "id": "lower equal/opposite tie action",
+            "weights": [
+              0.3155251141552512,
+              0.6666666666666666,
+              0.01780821917808219
+            ],
+            "downKn": [
+              -0.3155251141552512,
+              -0.6666666666666666,
+              -0.01780821917808219
+            ]
+          }
+        ],
+        "residual": [
+          3.552713678800501e-15,
+          0,
+          0
+        ],
+        "siteResistanceAccepted": false,
+        "compatibleGridResponseAccepted": false
+      },
+      "completeSignedWrenchResidual": [
+        0,
+        0,
+        -7.105427357601002e-15,
+        -5.684341886080802e-14,
+        -2.842170943040401e-14,
+        0
+      ],
+      "upperTensionContactDirectionPossible": true,
+      "lowerOpposedNutContactDirectionPossible": true,
+      "portalNegativeSeatIds": [],
+      "negativeHeadIds": [],
+      "completeSignedJointPathAccepted": false,
+      "actualSimultaneousRoofAndGroundActionAccepted": false
+    },
+    {
+      "TensionParameterKn": -1,
+      "Gfactor": 1,
+      "Qfactor": 1,
+      "scope": "simultaneous matched /10 budget plus internally balanced signed tie parameter; no external roof action or prescribed preload",
+      "portalSeats": [
+        {
+          "id": "portal west exit",
+          "downKn": 9.366735055389709,
+          "atXYMm": [
+            4459.375,
+            8082.504449059016
+          ]
+        },
+        {
+          "id": "portal east",
+          "downKn": 11.17761458037736,
+          "atXYMm": [
+            7540.625,
+            8081.903356648825
+          ]
+        }
+      ],
+      "p1Seats": [
+        {
+          "id": "P1 loggia east",
+          "downKn": 4.9827342075368435,
+          "atXYMm": [
+            7736.25,
+            8104.019753259144
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 3.0177198471700812,
+          "atXYMm": [
+            9280,
+            8119.6919122702775
+          ]
+        }
+      ],
+      "retainedOtherExits": [
+        {
+          "id": "portal west exit",
+          "downKn": 9.366735055389709,
+          "atXYMm": [
+            4459.375,
+            8082.504449059016
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 3.0177198471700812,
+          "atXYMm": [
+            9280,
+            8119.6919122702775
+          ]
+        }
+      ],
+      "lowerActions": [
+        {
+          "id": "portal east",
+          "downKn": 11.17761458037736,
+          "atXYMm": [
+            7540.625,
+            8081.903356648825
+          ]
+        },
+        {
+          "id": "P1 loggia east",
+          "downKn": 4.9827342075368435,
+          "atXYMm": [
+            7736.25,
+            8104.019753259144
+          ]
+        },
+        {
+          "id": "south",
+          "downKn": 4.2217993846154105,
+          "atXYMm": [
+            7643.828895998265,
+            8266.25
+          ]
+        },
+        {
+          "id": "north",
+          "downKn": 1.8839606153845894,
+          "atXYMm": [
+            7590,
+            8347.5
+          ]
+        },
+        {
+          "id": "lower equal/opposite tie action",
+          "downKn": 1,
+          "atXYMm": [
+            7880,
+            8082.5
+          ]
+        }
+      ],
+      "lowerAboutXYZMm": [
+        8070,
+        8050,
+        -750
+      ],
+      "lowerIncomingWrenchKnKnm": [
+        0,
+        0,
+        -23.2661087879142,
+        -2.13171189688792,
+        -10.473647260252687,
+        0
+      ],
+      "upperConnectorWrenchAtFastenerCentroidKnKnm": [
+        0,
+        0,
+        1,
+        0,
+        -0.3,
+        0
+      ],
+      "localAnchorWrenchAtP37CutKnKnm": [
+        0,
+        0,
+        -1,
+        -0.0325,
+        -0.19,
+        0
+      ],
+      "lowerIdealAllocation": {
+        "heads": [
+          {
+            "id": "P30",
+            "downKn": 17.20675844146603,
+            "atXYMm": [
+              7500,
+              8050
+            ]
+          },
+          {
+            "id": "P37-relocated",
+            "downKn": 4.891289033084931,
+            "atXYMm": [
+              8070,
+              8050
+            ]
+          },
+          {
+            "id": "P31",
+            "downKn": 1.1680613133632438,
+            "atXYMm": [
+              7500,
+              9875
+            ]
+          }
+        ],
+        "perAction": [
+          {
+            "id": "portal east",
+            "weights": [
+              0.9112467788610138,
+              0.0712719298245614,
+              0.017481291314424732
+            ],
+            "downKn": [
+              10.185565281718771,
+              0.7966501619786496,
+              0.195399136679938
+            ]
+          },
+          {
+            "id": "P1 loggia east",
+            "weights": [
+              0.5559264509899429,
+              0.4144736842105263,
+              0.02959986479953081
+            ],
+            "downKn": [
+              2.7700337442221428,
+              2.0652122044396126,
+              0.14748825887508785
+            ]
+          },
+          {
+            "id": "south",
+            "weights": [
+              0.6291754528268848,
+              0.25233139648818365,
+              0.1184931506849315
+            ],
+            "downKn": [
+              2.6562525395596643,
+              1.065292534412961,
+              0.5002543106427849
+            ]
+          },
+          {
+            "id": "north",
+            "weights": [
+              0.6790915645277578,
+              0.15789473684210525,
+              0.16301369863013698
+            ],
+            "downKn": [
+              1.2793817618101981,
+              0.2974674655870404,
+              0.3071113879873509
+            ]
+          },
+          {
+            "id": "lower equal/opposite tie action",
+            "weights": [
+              0.3155251141552512,
+              0.6666666666666666,
+              0.01780821917808219
+            ],
+            "downKn": [
+              0.3155251141552512,
+              0.6666666666666666,
+              0.01780821917808219
+            ]
+          }
+        ],
+        "residual": [
+          3.552713678800501e-15,
+          0,
+          0
+        ],
+        "siteResistanceAccepted": false,
+        "compatibleGridResponseAccepted": false
+      },
+      "completeSignedWrenchResidual": [
+        0,
+        0,
+        -7.105427357601002e-15,
+        -5.684341886080802e-14,
+        0,
+        0
+      ],
+      "upperTensionContactDirectionPossible": false,
+      "lowerOpposedNutContactDirectionPossible": true,
+      "portalNegativeSeatIds": [],
+      "negativeHeadIds": [],
+      "completeSignedJointPathAccepted": false,
+      "actualSimultaneousRoofAndGroundActionAccepted": false
+    },
+    {
+      "TensionParameterKn": 0,
+      "Gfactor": 1.35,
+      "Qfactor": 1.5,
+      "scope": "simultaneous matched /10 budget plus internally balanced signed tie parameter; no external roof action or prescribed preload",
+      "portalSeats": [
+        {
+          "id": "portal west exit",
+          "downKn": 12.496400641206128,
+          "atXYMm": [
+            4459.375,
+            8082.504501997304
+          ]
+        },
+        {
+          "id": "portal east",
+          "downKn": 16.588471367079414,
+          "atXYMm": [
+            7540.625,
+            8081.95726061675
+          ]
+        }
+      ],
+      "p1Seats": [
+        {
+          "id": "P1 loggia east",
+          "downKn": 6.80189274267474,
+          "atXYMm": [
+            7736.25,
+            8104.334630181835
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 4.149123356179611,
+          "atXYMm": [
+            9280,
+            8119.92405485251
+          ]
+        }
+      ],
+      "retainedOtherExits": [
+        {
+          "id": "portal west exit",
+          "downKn": 12.496400641206128,
+          "atXYMm": [
+            4459.375,
+            8082.504501997304
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 4.149123356179611,
+          "atXYMm": [
+            9280,
+            8119.92405485251
+          ]
+        }
+      ],
+      "lowerActions": [
+        {
+          "id": "portal east",
+          "downKn": 16.588471367079414,
+          "atXYMm": [
+            7540.625,
+            8081.95726061675
+          ]
+        },
+        {
+          "id": "P1 loggia east",
+          "downKn": 6.80189274267474,
+          "atXYMm": [
+            7736.25,
+            8104.334630181835
+          ]
+        },
+        {
+          "id": "south",
+          "downKn": 5.699429169230805,
+          "atXYMm": [
+            7643.828895998265,
+            8266.25
+          ]
+        },
+        {
+          "id": "north",
+          "downKn": 2.5433468307691958,
+          "atXYMm": [
+            7590,
+            8347.5
+          ]
+        },
+        {
+          "id": "lower equal/opposite tie action",
+          "downKn": 0,
+          "atXYMm": [
+            7880,
+            8082.5
+          ]
+        }
+      ],
+      "lowerAboutXYZMm": [
+        8070,
+        8050,
+        -750
+      ],
+      "lowerIncomingWrenchKnKnm": [
+        0,
+        0,
+        -31.63314010975415,
+        -2.8888476694209917,
+        -14.70139223281536,
+        0
+      ],
+      "upperConnectorWrenchAtFastenerCentroidKnKnm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "localAnchorWrenchAtP37CutKnKnm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lowerIdealAllocation": {
+        "heads": [
+          {
+            "id": "P30",
+            "downKn": 24.20898596810196,
+            "atXYMm": [
+              7500,
+              8050
+            ]
+          },
+          {
+            "id": "P37-relocated",
+            "downKn": 5.841223911832473,
+            "atXYMm": [
+              8070,
+              8050
+            ]
+          },
+          {
+            "id": "P31",
+            "downKn": 1.5829302298197212,
+            "atXYMm": [
+              7500,
+              9875
+            ]
+          }
+        ],
+        "perAction": [
+          {
+            "id": "portal east",
+            "weights": [
+              0.9112172424402329,
+              0.0712719298245614,
+              0.017510827735205653
+            ],
+            "downKn": [
+              15.115701135408864,
+              1.1822923671712302,
+              0.29047786449931906
+            ]
+          },
+          {
+            "id": "P1 loggia east",
+            "weights": [
+              0.5557539156898382,
+              0.4144736842105263,
+              0.029772400099635426
+            ],
+            "downKn": [
+              3.78017852584378,
+              2.819205544661241,
+              0.2025086721697189
+            ]
+          },
+          {
+            "id": "south",
+            "weights": [
+              0.6291754528268848,
+              0.25233139648818365,
+              0.1184931506849315
+            ],
+            "downKn": [
+              3.5859409284055475,
+              1.4381449214574973,
+              0.6753433193677597
+            ]
+          },
+          {
+            "id": "north",
+            "weights": [
+              0.6790915645277578,
+              0.15789473684210525,
+              0.16301369863013698
+            ],
+            "downKn": [
+              1.7271653784437675,
+              0.4015810785425046,
+              0.4146003737829237
+            ]
+          },
+          {
+            "id": "lower equal/opposite tie action",
+            "weights": [
+              0.3155251141552512,
+              0.6666666666666666,
+              0.01780821917808219
+            ],
+            "downKn": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "residual": [
+          0,
+          0,
+          0
+        ],
+        "siteResistanceAccepted": false,
+        "compatibleGridResponseAccepted": false
+      },
+      "completeSignedWrenchResidual": [
+        0,
+        0,
+        -7.105427357601002e-15,
+        5.684341886080802e-14,
+        -5.684341886080802e-14,
+        0
+      ],
+      "upperTensionContactDirectionPossible": true,
+      "lowerOpposedNutContactDirectionPossible": true,
+      "portalNegativeSeatIds": [],
+      "negativeHeadIds": [],
+      "completeSignedJointPathAccepted": false,
+      "actualSimultaneousRoofAndGroundActionAccepted": false
+    },
+    {
+      "TensionParameterKn": 1,
+      "Gfactor": 1.35,
+      "Qfactor": 1.5,
+      "scope": "simultaneous matched /10 budget plus internally balanced signed tie parameter; no external roof action or prescribed preload",
+      "portalSeats": [
+        {
+          "id": "portal west exit",
+          "downKn": 12.386258653376514,
+          "atXYMm": [
+            4459.375,
+            8082.504542030292
+          ]
+        },
+        {
+          "id": "portal east",
+          "downKn": 17.69861335490903,
+          "atXYMm": [
+            7540.625,
+            8081.991303836167
+          ]
+        }
+      ],
+      "p1Seats": [
+        {
+          "id": "P1 loggia east",
+          "downKn": 6.80189274267474,
+          "atXYMm": [
+            7736.25,
+            8104.334630181835
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 4.149123356179611,
+          "atXYMm": [
+            9280,
+            8119.92405485251
+          ]
+        }
+      ],
+      "retainedOtherExits": [
+        {
+          "id": "portal west exit",
+          "downKn": 12.386258653376514,
+          "atXYMm": [
+            4459.375,
+            8082.504542030292
+          ]
+        },
+        {
+          "id": "P1 service spine exit",
+          "downKn": 4.149123356179611,
+          "atXYMm": [
+            9280,
+            8119.92405485251
+          ]
+        }
+      ],
+      "lowerActions": [
+        {
+          "id": "portal east",
+          "downKn": 17.69861335490903,
+          "atXYMm": [
+            7540.625,
+            8081.991303836167
+          ]
+        },
+        {
+          "id": "P1 loggia east",
+          "downKn": 6.80189274267474,
+          "atXYMm": [
+            7736.25,
+            8104.334630181835
+          ]
+        },
+        {
+          "id": "south",
+          "downKn": 5.699429169230805,
+          "atXYMm": [
+            7643.828895998265,
+            8266.25
+          ]
+        },
+        {
+          "id": "north",
+          "downKn": 2.5433468307691958,
+          "atXYMm": [
+            7590,
+            8347.5
+          ]
+        },
+        {
+          "id": "lower equal/opposite tie action",
+          "downKn": -1,
+          "atXYMm": [
+            7880,
+            8082.5
+          ]
+        }
+      ],
+      "lowerAboutXYZMm": [
+        8070,
+        8050,
+        -750
+      ],
+      "lowerIncomingWrenchKnKnm": [
+        0,
+        0,
+        -31.743282097583766,
+        -2.8924272840254788,
+        -15.099073647622662,
+        0
+      ],
+      "upperConnectorWrenchAtFastenerCentroidKnKnm": [
+        0,
+        0,
+        -1,
+        0,
+        0.3,
+        0
+      ],
+      "localAnchorWrenchAtP37CutKnKnm": [
+        0,
+        0,
+        1,
+        0.0325,
+        0.19,
+        0
+      ],
+      "lowerIdealAllocation": {
+        "heads": [
+          {
+            "id": "P30",
+            "downKn": 24.90471122808636,
+            "atXYMm": [
+              7500,
+              8050
+            ]
+          },
+          {
+            "id": "P37-relocated",
+            "downKn": 5.253679207017697,
+            "atXYMm": [
+              8070,
+              8050
+            ]
+          },
+          {
+            "id": "P31",
+            "downKn": 1.5848916624797147,
+            "atXYMm": [
+              7500,
+              9875
+            ]
+          }
+        ],
+        "perAction": [
+          {
+            "id": "portal east",
+            "weights": [
+              0.9111985886213743,
+              0.0712719298245614,
+              0.017529481554064322
+            ],
+            "downKn": [
+              16.126951509548512,
+              1.2614143290231215,
+              0.3102475163373943
+            ]
+          },
+          {
+            "id": "P1 loggia east",
+            "weights": [
+              0.5557539156898382,
+              0.4144736842105263,
+              0.029772400099635426
+            ],
+            "downKn": [
+              3.78017852584378,
+              2.819205544661241,
+              0.2025086721697189
+            ]
+          },
+          {
+            "id": "south",
+            "weights": [
+              0.6291754528268848,
+              0.25233139648818365,
+              0.1184931506849315
+            ],
+            "downKn": [
+              3.5859409284055475,
+              1.4381449214574973,
+              0.6753433193677597
+            ]
+          },
+          {
+            "id": "north",
+            "weights": [
+              0.6790915645277578,
+              0.15789473684210525,
+              0.16301369863013698
+            ],
+            "downKn": [
+              1.7271653784437675,
+              0.4015810785425046,
+              0.4146003737829237
+            ]
+          },
+          {
+            "id": "lower equal/opposite tie action",
+            "weights": [
+              0.3155251141552512,
+              0.6666666666666666,
+              0.01780821917808219
+            ],
+            "downKn": [
+              -0.3155251141552512,
+              -0.6666666666666666,
+              -0.01780821917808219
+            ]
+          }
+        ],
+        "residual": [
+          7.105427357601002e-15,
+          2.842170943040401e-14,
+          5.684341886080802e-14
+        ],
+        "siteResistanceAccepted": false,
+        "compatibleGridResponseAccepted": false
+      },
+      "completeSignedWrenchResidual": [
+        0,
+        0,
+        0,
+        5.684341886080802e-14,
+        -5.684341886080802e-14,
+        0
+      ],
+      "upperTensionContactDirectionPossible": true,
+      "lowerOpposedNutContactDirectionPossible": true,
+      "portalNegativeSeatIds": [],
+      "negativeHeadIds": [],
+      "completeSignedJointPathAccepted": false,
+      "actualSimultaneousRoofAndGroundActionAccepted": false
+    }
+  ],
+  "headAffine": [
+    {
+      "id": "P30",
+      "interceptKn": 17.90248370145044,
+      "perUnitTension": 0.6957252599844033,
+      "zeroTensionParameterKn": null
+    },
+    {
+      "id": "P37-relocated",
+      "interceptKn": 4.303744328270154,
+      "perUnitTension": -0.5875447048147753,
+      "zeroTensionParameterKn": 7.324964880122473
+    },
+    {
+      "id": "P31",
+      "interceptKn": 1.1700227460232255,
+      "perUnitTension": 0.0019614326599848297,
+      "zeroTensionParameterKn": null
+    }
+  ],
+  "receipts": {
+    "gravity": "473d70392c4f13a8beb1f52ec7bb9abf9cda602ae93ae5059fb2bdb9e30cbe54",
+    "anchor": "024faa8e1a9a9237bb14b3a73b34ec6c48c6f4fb6d3881d74338f6831ac082b0",
+    "signed": "c6cae8fad80e314d60883344ac3b10c616e476bc9971c5cf4f861301a65be97d",
+    "unrelated": {
+      "stage": "unrelated-source-unit",
+      "method": "str-court-east-joined-base/1",
+      "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+      "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+      "evidence": "comparison-only"
+    }
+  },
+  "holds": [
+    "actual joined bearing pressure/stiffness, physical core ownership and section masses",
+    "upper capture flange has no positive reverse/thrust stop or verified slack/release law",
+    "actual roof action/movement and lateral/rotation, cleat/web/anchor resistance and installed release",
+    "grid cage development and signed compatibility through masonry/DPC, head/site resistance"
+  ],
+  "structuralAcceptance": false,
+  "constructionReadiness": false
+}

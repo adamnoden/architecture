@@ -1,0 +1,15 @@
+{
+  "schema": "str-court-east-roof-normal-inputs/1",
+  "roofSourceIdentity": "1bde19395bdac35868f4eb878effc95fc4b66f0d592dcdc603cbcc26c45cf1e2",
+  "reverseSourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+  "clipXMm": [
+    4459.375,
+    7540.625
+  ],
+  "pressureMagnitudeKnM2": 1,
+  "controls": [
+    "unit-correlated-down",
+    "unit-correlated-up"
+  ],
+  "scope": "whole clipped field assignment hypothesis, signed unit normal pressure, not actual roof/heel demand"
+}

@@ -1,0 +1,2640 @@
+{
+  "schema": "str-court-east-haunch-reentry/1",
+  "scope": "Local external compatibility comparison and explicit reentry, no change to HAD/MAT/RWT active sources.",
+  "sources": {
+    "transition": {
+      "path": "project/str/studies/court-east-lower-grid-transition-replay.json",
+      "blob": "83b74ef9f1d1ffaf399cf6c2bcdaedde36b424a2",
+      "projectionSha256": "896bde90e366c919333095834b847ab74becf77c4e976b4be0d51e7df817200d"
+    },
+    "grid": {
+      "path": "project/str/studies/current-house-grid.json",
+      "blob": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+      "projectionSha256": "f8938d8c2cac5bc305a86531b32474d8fd9d3402129acb8f28288caf2db2f96f"
+    },
+    "restraint": {
+      "path": "project/str/studies/court-east-restraint-replay.json",
+      "blob": "ba06a3c9f37bafdd1d9d670d77881d59bfb81a58",
+      "projectionSha256": "d66fafab15856f0ab51b82aebabfcf6bc3771b0fe296e8f6f850a8c9f19f2f80"
+    },
+    "layout": {
+      "path": "project/str/studies/court-east-anchor-cage-layout.json",
+      "blob": "12b9f1fa845df270e2b0876b0415980dc7ec9b5d",
+      "projectionSha256": "de6c249aea7c3ce7a4866005986c599e50d8905759ee05e0bde1619731ec02fe"
+    },
+    "cage": {
+      "path": "project/str/studies/court-east-anchor-cage-replay.json",
+      "blob": "ec21a6b3ffe29e68416e15f268f1d1d6ad3ee362",
+      "projectionSha256": "9b51b3e5b2db88726689d9b8f14d77fa7011e28bec6929f5d152a79cd472e058"
+    },
+    "mechanical": {
+      "path": "project/str/studies/court-east-mechanical-replay.json",
+      "blob": "329044268c2580e18b8594e6b2ad22b9ea2a7918",
+      "projectionSha256": "f11b7a5c94802725c240f64ef60310b9e7834f7acc97417e0fb883918a201ecc"
+    },
+    "water": {
+      "path": "project/had/studies/water-replan.json",
+      "blob": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+      "projectionSha256": "e6c508501a93913f269df742b7936b1c8632323fb578a5314c0be65660c52fd5"
+    },
+    "had": {
+      "path": "project/had/studies/open-north-loggia.json",
+      "blob": "25faad2c4d40df2b7da7212f73808843a88d2f52",
+      "projectionSha256": "de39613299c00c89d9b583aa8efcf4c980143b68188d33418e0cb0bc8b06e4eb"
+    },
+    "intake": {
+      "path": "project/had/studies/court-intake-selection.json",
+      "blob": "d4e6c37dbac7777abeb83e85ee3232f608523bdc",
+      "projectionSha256": "0a2315ae095928359febbce9460e40cef96c004842af372a12471723122bf616"
+    },
+    "services": {
+      "path": "project/mat/studies/whole-house-service-baseline.json",
+      "blob": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "projectionSha256": "11a39e6fcd841392f8fe9ca80200f9ea85a695f84549db8fb732e73321a2fc11"
+    },
+    "occupied": {
+      "path": "project/had/studies/current-house-services.json",
+      "blob": "a6bd16642da10406f74bbd0d4cabb8224525a60b",
+      "projectionSha256": "c3b04eafb118e25b4736b5b5d698147383f318c71ce17068ed7ee49bb9a14bec"
+    },
+    "plant": {
+      "path": "project/mat/studies/east-water-plant.json",
+      "blob": "a79242dbe0118d393d906a7d01df9061fb2cdb5b",
+      "projectionSha256": "df3eb50add602184588a9d5a12d5e70904247960739b4f33336e84d1ce6aa834"
+    },
+    "joint": {
+      "path": "project/mat/studies/upper-access-renewal.json",
+      "blob": "213e122e6c9244d82178feee836cf04ed27fef0d",
+      "projectionSha256": "89dc2500487e5fa3450a17c681016dc10b8ed1bc550c152888deb0771be25d07"
+    },
+    "ground": {
+      "path": "project/str/studies/ground-interfaces.json",
+      "blob": "4110aab34d263fbc9f8ae44f8006aed85b797406",
+      "projectionSha256": "f5c2f4c35902a5a2d8efdb81754a0ce8e0a2ace1efb5a97f106d6c2a0ab6b426"
+    },
+    "receiving": {
+      "path": "project/rwt/studies/selected-receiving-interface.json",
+      "blob": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
+      "projectionSha256": "e3f67b6f80571131fe30a7f4207febbe0bddb564012e489d60d204712b937654"
+    },
+    "serviceSelection": {
+      "path": "project/rwt/studies/court-service-selection.json",
+      "blob": "96aa5b061c0fd38138ccb38dded3749355213b94",
+      "projectionSha256": "2f5dd1733cec3f06fb4e50ed94d5f874abe5d6597dca9905dbbcc215204359a1"
+    },
+    "bypass": {
+      "path": "project/rwt/studies/court-bypass-choice.json",
+      "blob": "ee11908156548b7c03daea8ddf0ad972ea0cf188",
+      "projectionSha256": "e90a9e784e19c1e16b4a3d4882bc6240d546990d9ceeaad8f416714653ce9f34"
+    },
+    "vent": {
+      "path": "project/mat/studies/floor-pour-boundary.json",
+      "blob": "3bb8ef81ba26a6b883aabc3df7fe8d26615a07cb",
+      "projectionSha256": "af4f1eaeb19013a6664f39ef345da4060b55674be6d369e0750d741f948066c3"
+    },
+    "boundary": {
+      "path": "project/mat/studies/ground-assembly-contract.json",
+      "blob": "540f32e182d7a88cc0905e53a9134a3029d52367",
+      "projectionSha256": "18bdab91dd52eed02164f3a12cdce2b33113526239f1633658fe57991f762fc6"
+    },
+    "pier": {
+      "path": "project/mat/studies/current-ground-pier-boundary.json",
+      "blob": "6e365a5c60e1b1f144afd5848fe8b3c681094967",
+      "projectionSha256": "fa0181baac2b1e01197b4e24a6329ffe0de445a1e493fa6553f7194f6fedb3aa"
+    },
+    "metal": {
+      "path": "project/mat/studies/ground-metal-field.json",
+      "blob": "3c07f8b20bad17b46d27f1cbb9af27a5a14cdfc0",
+      "projectionSha256": "19da4f10cc792d4d62f69fe4e929fefc666e136a8d86386894135bedf22afbf6"
+    },
+    "dryBridge": {
+      "path": "project/mat/studies/east-dry-bridge-envelope.results.json",
+      "blob": "b60a03f022ca92c88204006b0934f66bbbcae718",
+      "projectionSha256": "ba5b995382885689e32aaf7257ec7c9e4e259f7aeac5dd6764e0e586decde3e4"
+    },
+    "bridgeComparison": {
+      "path": "project/str/studies/current-house-bridge.json",
+      "blob": "aceadbc891a23f0dd5c4b2c49b0422881b44bd55",
+      "projectionSha256": "e49cae30d8d12a7ac980fd1c8946a5d8e3911b7adea2d67672b83ef08431c4ea"
+    },
+    "families": {
+      "path": "project/ccr/studies/source-coverage.json",
+      "blob": "7ceababb4e6d788cffd456fc2541e3128c191965",
+      "projectionSha256": "0e2f0504e99fc61c67bb02a8a5f3aee9078e4191831fca1619087a99fdf5ab24"
+    }
+  },
+  "haunch": {
+    "boxXYZXYZMm": [
+      8300,
+      7980,
+      -640,
+      9200,
+      8125,
+      -180
+    ],
+    "authoredReceiptDerived": true,
+    "formSettingMm": 10,
+    "otherSettingMm": 10,
+    "relativeSettingMm": 20
+  },
+  "checks": [
+    {
+      "id": "E-clear-opening",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          7750,
+          12000
+        ],
+        [
+          6450,
+          7350
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        -1450,
+        630,
+        null
+      ],
+      "nominalSeparatingAxisMm": 630,
+      "opposingSettingMm": 20,
+      "reserveMm": 610,
+      "demonstratedSeparation": true,
+      "identity": "a29fe78f42d11a59c4785586dfd6dfe41730b0a35712b87b55bacb63f9ff8396"
+    },
+    {
+      "id": "E-open-passage",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          9722.5,
+          12000
+        ],
+        [
+          6300,
+          7500
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        522.5,
+        480,
+        null
+      ],
+      "nominalSeparatingAxisMm": 522.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 502.5,
+      "demonstratedSeparation": true,
+      "identity": "34a029627a0d576f6ecf83c57c768a0ad77f3476d035c8a00ac224bc2783615f"
+    },
+    {
+      "id": "E-outboard-opening",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          12250,
+          14750.5
+        ],
+        [
+          6400,
+          7400
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3050,
+        580,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3050,
+      "opposingSettingMm": 20,
+      "reserveMm": 3030,
+      "demonstratedSeparation": true,
+      "identity": "d01c04915d186f09c1d4b8d9ffa1d2d0773e948819cb25568028cbf68835a8f9"
+    },
+    {
+      "id": "E-moving-complete-coupling-during-draw",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          7550,
+          14780.5
+        ],
+        [
+          6440,
+          7360
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        -1650,
+        620,
+        null
+      ],
+      "nominalSeparatingAxisMm": 620,
+      "opposingSettingMm": 20,
+      "reserveMm": 600,
+      "demonstratedSeparation": true,
+      "identity": "626d3f4fc0943fb7b33bfea0bf7b89a574850c8f11335bfa58df3830c502e8b1"
+    },
+    {
+      "id": "E-lift-and-north-translate",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          12250,
+          14780.5
+        ],
+        [
+          6440,
+          9160
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3050,
+        -1180,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3050,
+      "opposingSettingMm": 20,
+      "reserveMm": 3030,
+      "demonstratedSeparation": true,
+      "identity": "190f7660737d5c3a2971556b97a6574b2a8c5464c1c17173b83dbb8531a1accc"
+    },
+    {
+      "id": "E-stage",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          12250,
+          14950
+        ],
+        [
+          8100,
+          9300
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3050,
+        -25,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3050,
+      "opposingSettingMm": 20,
+      "reserveMm": 3030,
+      "demonstratedSeparation": true,
+      "identity": "3c3619f1e06a249d9f0f0628ff08255d0373e792ca94fdcdd3f8f2e638176936"
+    },
+    {
+      "id": "E-handover",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          12250,
+          14950
+        ],
+        [
+          9600,
+          10800
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3050,
+        1475,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3050,
+      "opposingSettingMm": 20,
+      "reserveMm": 3030,
+      "demonstratedSeparation": true,
+      "identity": "fea2f3bc14ef58406768caec6f7dcbcfef67f329867a7de83117722bf2fcb7a4"
+    },
+    {
+      "id": "E-access-operator-sweep",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          10875,
+          15600
+        ],
+        [
+          6850,
+          7950
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        1675,
+        30,
+        null
+      ],
+      "nominalSeparatingAxisMm": 1675,
+      "opposingSettingMm": 20,
+      "reserveMm": 1655,
+      "demonstratedSeparation": true,
+      "identity": "d6aebe2bca89c6240ba69170091b9391442486ff8a8d99d1ec07d9ee2a8591fd"
+    },
+    {
+      "id": "E-fixed-service-platform-0",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          9722.5,
+          12000
+        ],
+        [
+          6300,
+          7500
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        522.5,
+        480,
+        null
+      ],
+      "nominalSeparatingAxisMm": 522.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 502.5,
+      "demonstratedSeparation": true,
+      "identity": "8f3e46fccf085c48eb09c15acdc67ef5402ecd3818d47555675969404264158f"
+    },
+    {
+      "id": "E-fixed-service-platform-1",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          12000,
+          16200
+        ],
+        [
+          6000,
+          10800
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        2800,
+        -2125,
+        null
+      ],
+      "nominalSeparatingAxisMm": 2800,
+      "opposingSettingMm": 20,
+      "reserveMm": 2780,
+      "demonstratedSeparation": true,
+      "identity": "b51d364305ec7d8f6240832398cc7cdbd10e6e9380ec9d3158ed1c2dbd9e9a32"
+    },
+    {
+      "id": "E-joint-hatch-cover",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          9975,
+          10725
+        ],
+        [
+          6375,
+          7425
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        775,
+        555,
+        null
+      ],
+      "nominalSeparatingAxisMm": 775,
+      "opposingSettingMm": 20,
+      "reserveMm": 755,
+      "demonstratedSeparation": true,
+      "identity": "f427562da91dd501ecbc39f7b27a756438f8771a21eaede353552b601b93d3e3"
+    },
+    {
+      "id": "E-track-rail-6525",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          7950,
+          14950
+        ],
+        [
+          6500,
+          6550
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        -1250,
+        1430,
+        null
+      ],
+      "nominalSeparatingAxisMm": 1430,
+      "opposingSettingMm": 20,
+      "reserveMm": 1410,
+      "demonstratedSeparation": true,
+      "identity": "3506a460346787adc27305abb364b71fae9f9fc4c92b86b50671e098472eaa0c"
+    },
+    {
+      "id": "E-track-rail-7275",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d"
+      },
+      "axesXYZMm": [
+        [
+          7950,
+          14950
+        ],
+        [
+          7250,
+          7300
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        -1250,
+        680,
+        null
+      ],
+      "nominalSeparatingAxisMm": 680,
+      "opposingSettingMm": 20,
+      "reserveMm": 660,
+      "demonstratedSeparation": true,
+      "identity": "6683255554853998422c4c6040d677699fcc4f679a0160713cf3a277b4762e3b"
+    },
+    {
+      "id": "E-track-post-7950-6350",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          7925,
+          7975
+        ],
+        [
+          6325,
+          6375
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        325,
+        1605,
+        null
+      ],
+      "nominalSeparatingAxisMm": 1605,
+      "opposingSettingMm": 20,
+      "reserveMm": 1585,
+      "demonstratedSeparation": true,
+      "identity": "b46d37fb6cc5f9aeec98b2043d2b4ca2da00f527ea670d1130138461fd103569"
+    },
+    {
+      "id": "E-track-post-7950-7450",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          7925,
+          7975
+        ],
+        [
+          7425,
+          7475
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        325,
+        505,
+        null
+      ],
+      "nominalSeparatingAxisMm": 505,
+      "opposingSettingMm": 20,
+      "reserveMm": 485,
+      "demonstratedSeparation": true,
+      "identity": "2cee5705fa7049c26fe3974ea63d7e1f93fe13ce3d69df13ca4b0c3c21ac9c9c"
+    },
+    {
+      "id": "E-track-post-9300-6350",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          9275,
+          9325
+        ],
+        [
+          6325,
+          6375
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        75,
+        1605,
+        null
+      ],
+      "nominalSeparatingAxisMm": 1605,
+      "opposingSettingMm": 20,
+      "reserveMm": 1585,
+      "demonstratedSeparation": true,
+      "identity": "867161ea097620de8eaf205ff8a499692cf3198c5be35eba1bbf410bd17b0ff9"
+    },
+    {
+      "id": "E-track-post-9300-7450",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          9275,
+          9325
+        ],
+        [
+          7425,
+          7475
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        75,
+        505,
+        null
+      ],
+      "nominalSeparatingAxisMm": 505,
+      "opposingSettingMm": 20,
+      "reserveMm": 485,
+      "demonstratedSeparation": true,
+      "identity": "572b7f2d4a3ed57a991108a5ab02ed82190fa6b4569143a2571b9f033954635a"
+    },
+    {
+      "id": "E-track-post-11667.5-6350",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          11642.5,
+          11692.5
+        ],
+        [
+          6325,
+          6375
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        2442.5,
+        1605,
+        null
+      ],
+      "nominalSeparatingAxisMm": 2442.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 2422.5,
+      "demonstratedSeparation": true,
+      "identity": "8c2942d97be492d63b6d7a9ff313683e125de9ef13d949f8e3beefcf1e35139c"
+    },
+    {
+      "id": "E-track-post-11667.5-7450",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          11642.5,
+          11692.5
+        ],
+        [
+          7425,
+          7475
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        2442.5,
+        505,
+        null
+      ],
+      "nominalSeparatingAxisMm": 2442.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 2422.5,
+      "demonstratedSeparation": true,
+      "identity": "89e1917cd764d1b8b63da4c4909fe6416bf1eda1a686e60624e3de5e7884bb5a"
+    },
+    {
+      "id": "E-track-post-12250-6350",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          12225,
+          12275
+        ],
+        [
+          6325,
+          6375
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3025,
+        1605,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3025,
+      "opposingSettingMm": 20,
+      "reserveMm": 3005,
+      "demonstratedSeparation": true,
+      "identity": "803d4badaefecff233a05923bb8b786a8876d41c8ed20f4c6fec3983b2f0aee4"
+    },
+    {
+      "id": "E-track-post-12250-7450",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          12225,
+          12275
+        ],
+        [
+          7425,
+          7475
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3025,
+        505,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3025,
+      "opposingSettingMm": 20,
+      "reserveMm": 3005,
+      "demonstratedSeparation": true,
+      "identity": "6fdbf2aa4544edb9d89091f9fb1885325bb6ba9b9fb9176eda1ac459e13c2bcb"
+    },
+    {
+      "id": "E-track-post-13500-6350",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          13475,
+          13525
+        ],
+        [
+          6325,
+          6375
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        4275,
+        1605,
+        null
+      ],
+      "nominalSeparatingAxisMm": 4275,
+      "opposingSettingMm": 20,
+      "reserveMm": 4255,
+      "demonstratedSeparation": true,
+      "identity": "07d38a26b9acdcb9de937a3d5bf4d5a67623c7e31f39aa9c0d82e4226245f294"
+    },
+    {
+      "id": "E-track-post-13500-7450",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          13475,
+          13525
+        ],
+        [
+          7425,
+          7475
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        4275,
+        505,
+        null
+      ],
+      "nominalSeparatingAxisMm": 4275,
+      "opposingSettingMm": 20,
+      "reserveMm": 4255,
+      "demonstratedSeparation": true,
+      "identity": "7d5212f07921550380d617f11f8aaaf5ee1adf29af71b8174a6b81b7fe1e9a83"
+    },
+    {
+      "id": "E-track-post-14950-6350",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          14925,
+          14975
+        ],
+        [
+          6325,
+          6375
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        5725,
+        1605,
+        null
+      ],
+      "nominalSeparatingAxisMm": 5725,
+      "opposingSettingMm": 20,
+      "reserveMm": 5705,
+      "demonstratedSeparation": true,
+      "identity": "fc42236be96645e604acf00c046ddca32ca0ced24abf488e0ac563a8853f5cb8"
+    },
+    {
+      "id": "E-track-post-14950-7450",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/mat/studies/upper-access-renewal.json": "213e122e6c9244d82178feee836cf04ed27fef0d",
+        "project/had/studies/court-intake-selection.json": "d4e6c37dbac7777abeb83e85ee3232f608523bdc"
+      },
+      "axesXYZMm": [
+        [
+          14925,
+          14975
+        ],
+        [
+          7425,
+          7475
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        5725,
+        505,
+        null
+      ],
+      "nominalSeparatingAxisMm": 5725,
+      "opposingSettingMm": 20,
+      "reserveMm": 5705,
+      "demonstratedSeparation": true,
+      "identity": "a2d3cd07b572337e2ea31b254a18403ef65a16b11c36096fc971e3c8ff0893d0"
+    },
+    {
+      "id": "E-terminal-cartridge",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d",
+        "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29"
+      },
+      "axesXYZMm": [
+        [
+          12225,
+          12775
+        ],
+        [
+          6568.5,
+          7231.5
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3025,
+        748.5,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3025,
+      "opposingSettingMm": 20,
+      "reserveMm": 3005,
+      "demonstratedSeparation": true,
+      "identity": "38b5285dd3df9a89ad2c704573add5f01ee23c904d540757dfcb6c4c2ffd0f71"
+    },
+    {
+      "id": "E-conditional-receiver",
+      "sourceBlobs": {
+        "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29"
+      },
+      "axesXYZMm": [
+        [
+          12500,
+          14500
+        ],
+        [
+          6100,
+          7700
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3300,
+        280,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3300,
+      "opposingSettingMm": 20,
+      "reserveMm": 3280,
+      "demonstratedSeparation": true,
+      "identity": "e6fb787030402c74c3346f1b93606fcb19945038892f58f9e74e392bf802422b"
+    },
+    {
+      "id": "E-terminal-stage",
+      "sourceBlobs": {
+        "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29"
+      },
+      "axesXYZMm": [
+        [
+          15300,
+          16100
+        ],
+        [
+          8200,
+          9000
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        6100,
+        75,
+        null
+      ],
+      "nominalSeparatingAxisMm": 6100,
+      "opposingSettingMm": 20,
+      "reserveMm": 6080,
+      "demonstratedSeparation": true,
+      "identity": "e01b257c99494d8c51ea8d35d53a0399ca58fe113593418944f9f4dc24808507"
+    },
+    {
+      "id": "E-court-well-guard",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          6075,
+          7700
+        ],
+        [
+          6250,
+          7400
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        600,
+        580,
+        null
+      ],
+      "nominalSeparatingAxisMm": 600,
+      "opposingSettingMm": 20,
+      "reserveMm": 580,
+      "demonstratedSeparation": true,
+      "identity": "e0670443c0f1fea83096720ad727f41e625eca115feb20b2a4feb321873ab7d7"
+    },
+    {
+      "id": "E-court-collector",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          7300,
+          7650
+        ],
+        [
+          6300,
+          7750
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        650,
+        230,
+        null
+      ],
+      "nominalSeparatingAxisMm": 650,
+      "opposingSettingMm": 20,
+      "reserveMm": 630,
+      "demonstratedSeparation": true,
+      "identity": "edee5169cc466cea295aeb63dfa05bbaa3a2e11937964a373eb740c6c54bf823"
+    },
+    {
+      "id": "N-inlet-0",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          4250,
+          5250
+        ],
+        [
+          7300,
+          7695
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3050,
+        285,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3050,
+      "opposingSettingMm": 20,
+      "reserveMm": 3030,
+      "demonstratedSeparation": true,
+      "identity": "3549283c4fd4496ff9269e9f35bb4026c120c39fcf075980b67423b1800eb421"
+    },
+    {
+      "id": "N-inlet-1",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          5250,
+          7200
+        ],
+        [
+          7400,
+          7750
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        1100,
+        230,
+        null
+      ],
+      "nominalSeparatingAxisMm": 1100,
+      "opposingSettingMm": 20,
+      "reserveMm": 1080,
+      "demonstratedSeparation": true,
+      "identity": "757016dbd220f7be28e0be7222393d155550b3191513d9e7a44d5f5dd3137b4d"
+    },
+    {
+      "id": "N-bodyStage",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          5650,
+          6000
+        ],
+        [
+          7100,
+          11350
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        2300,
+        -1025,
+        null
+      ],
+      "nominalSeparatingAxisMm": 2300,
+      "opposingSettingMm": 20,
+      "reserveMm": 2280,
+      "demonstratedSeparation": true,
+      "identity": "0d839d902dc0b33454d38eb7c971111617238840d20552e89122cbcd124c8b84"
+    },
+    {
+      "id": "N-riggingStage",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          5625,
+          6025
+        ],
+        [
+          7100,
+          11350
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        2275,
+        -1025,
+        null
+      ],
+      "nominalSeparatingAxisMm": 2275,
+      "opposingSettingMm": 20,
+      "reserveMm": 2255,
+      "demonstratedSeparation": true,
+      "identity": "7bb63b9c6aa31b2c889c2b6fcb48f98352b2ed1c5dbb900e17a356c57ccb1882"
+    },
+    {
+      "id": "N-operatorLongEnvelope",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          6050,
+          6650
+        ],
+        [
+          7500,
+          11050
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        1650,
+        -625,
+        null
+      ],
+      "nominalSeparatingAxisMm": 1650,
+      "opposingSettingMm": 20,
+      "reserveMm": 1630,
+      "demonstratedSeparation": true,
+      "identity": "d5e687ab15977aa226170cf08cdba853c3bb42fb6ff271cbf4bba3e977e6fd5d"
+    },
+    {
+      "id": "N-coverStage",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          4550,
+          5150
+        ],
+        [
+          4600,
+          6300
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3150,
+        1680,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3150,
+      "opposingSettingMm": 20,
+      "reserveMm": 3130,
+      "demonstratedSeparation": true,
+      "identity": "1c93ce2d2cd86e574d164db62a7f6ff0fbeef02c0f1e6d17380bd22c3295c0b2"
+    },
+    {
+      "id": "N-long-carrier",
+      "sourceBlobs": {
+        "project/had/studies/water-replan.json": "089f0dac2f2e89272dc2ea85a10c2208f2fd797d"
+      },
+      "axesXYZMm": [
+        [
+          4825,
+          5225
+        ],
+        [
+          7750,
+          13200
+        ],
+        null
+      ],
+      "scope": "Source-defined phase/profile; XY separation valid at every Z, support/capacity/kit not admitted.",
+      "axisNominalSeparationMm": [
+        3075,
+        -375,
+        null
+      ],
+      "nominalSeparatingAxisMm": 3075,
+      "opposingSettingMm": 20,
+      "reserveMm": 3055,
+      "demonstratedSeparation": true,
+      "identity": "54912cd29894eec5b55586e0a2add4d502aa126091296e9e816a1a01891490a7"
+    },
+    {
+      "id": "RWT-east-wet-lane-normal",
+      "sourceBlobs": {
+        "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94"
+      },
+      "axesXYZMm": [
+        null,
+        [
+          7275,
+          7675
+        ],
+        null
+      ],
+      "scope": "Source conditional Y lane only, not full built route. Separation on Y; no site verdict.",
+      "axisNominalSeparationMm": [
+        null,
+        305,
+        null
+      ],
+      "nominalSeparatingAxisMm": 305,
+      "opposingSettingMm": 20,
+      "reserveMm": 285,
+      "demonstratedSeparation": true,
+      "identity": "f99746d35ff5560b78dc86e8a43cca50ab1da65df19b30e567f9572b3e4812c6"
+    },
+    {
+      "id": "RWT-east-wet-lane-bypass",
+      "sourceBlobs": {
+        "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94"
+      },
+      "axesXYZMm": [
+        null,
+        [
+          6125,
+          7225
+        ],
+        null
+      ],
+      "scope": "Source conditional Y lane only, not full built route. Separation on Y; no site verdict.",
+      "axisNominalSeparationMm": [
+        null,
+        755,
+        null
+      ],
+      "nominalSeparatingAxisMm": 755,
+      "opposingSettingMm": 20,
+      "reserveMm": 735,
+      "demonstratedSeparation": true,
+      "identity": "8db9638d86f600027e25d5d320a80f5d8d39c2077444ac545b88f7ccb4a7abca"
+    },
+    {
+      "id": "RWT-buried-N-bypass",
+      "sourceBlobs": {
+        "project/rwt/studies/court-bypass-choice.json": "ee11908156548b7c03daea8ddf0ad972ea0cf188"
+      },
+      "axesXYZMm": [
+        [
+          5200,
+          7100
+        ],
+        [
+          6840,
+          14200
+        ],
+        [
+          -1257.9,
+          -925
+        ]
+      ],
+      "scope": "Conservative complete polyline box plus maximum declared trunk fitting OD; conditional comparison, not physical site.",
+      "axisNominalSeparationMm": [
+        1200,
+        -1285,
+        285
+      ],
+      "nominalSeparatingAxisMm": 1200,
+      "opposingSettingMm": 20,
+      "reserveMm": 1180,
+      "demonstratedSeparation": true,
+      "identity": "db1d2b4f32e06e01ba5fec61849b2f227dfb10bf8bf2b28ef7d992fc468ac911"
+    },
+    {
+      "id": "RWT-bypass-axis-south cup",
+      "sourceBlobs": {
+        "project/rwt/studies/court-bypass-choice.json": "ee11908156548b7c03daea8ddf0ad972ea0cf188"
+      },
+      "axesXYZMm": [
+        [
+          7000,
+          7020
+        ],
+        [
+          6912.5,
+          6940
+        ],
+        [
+          -1025,
+          -960
+        ]
+      ],
+      "scope": "Axis only; branch fitting envelope unbound.",
+      "axisNominalSeparationMm": [
+        1280,
+        1040,
+        320
+      ],
+      "nominalSeparatingAxisMm": 1280,
+      "opposingSettingMm": 20,
+      "reserveMm": 1260,
+      "demonstratedSeparation": true,
+      "identity": "a47dd1a320989f6c32d4a2d4baf0e336d101d5859c416529aa405faa5603b09e"
+    },
+    {
+      "id": "RWT-bypass-axis-hood pocket",
+      "sourceBlobs": {
+        "project/rwt/studies/court-bypass-choice.json": "ee11908156548b7c03daea8ddf0ad972ea0cf188"
+      },
+      "axesXYZMm": [
+        [
+          7000,
+          7450
+        ],
+        [
+          7270,
+          7400
+        ],
+        [
+          -1031.9,
+          -1030
+        ]
+      ],
+      "scope": "Axis only; branch fitting envelope unbound.",
+      "axisNominalSeparationMm": [
+        850,
+        580,
+        390
+      ],
+      "nominalSeparatingAxisMm": 850,
+      "opposingSettingMm": 20,
+      "reserveMm": 830,
+      "demonstratedSeparation": true,
+      "identity": "1aa2125247755a3891b4ceab9cef6a495c85bf81296149941fc8da4fd99b5b48"
+    },
+    {
+      "id": "RWT-bypass-axis-north cup",
+      "sourceBlobs": {
+        "project/rwt/studies/court-bypass-choice.json": "ee11908156548b7c03daea8ddf0ad972ea0cf188"
+      },
+      "axesXYZMm": [
+        [
+          7000,
+          7020
+        ],
+        [
+          7180,
+          7312.5
+        ],
+        [
+          -1028.6,
+          -965
+        ]
+      ],
+      "scope": "Axis only; branch fitting envelope unbound.",
+      "axisNominalSeparationMm": [
+        1280,
+        667.5,
+        325
+      ],
+      "nominalSeparatingAxisMm": 1280,
+      "opposingSettingMm": 20,
+      "reserveMm": 1260,
+      "demonstratedSeparation": true,
+      "identity": "34e0762f38c052fd43e2339b4b2418f2ebc7303a3792856ab09d4f44f1ef1007"
+    },
+    {
+      "id": "MAT-trunk-ground-front-west",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          3070,
+          10670
+        ],
+        [
+          2880,
+          9520
+        ],
+        [
+          2180,
+          3265
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        -2370,
+        -1540,
+        2360
+      ],
+      "nominalSeparatingAxisMm": 2360,
+      "opposingSettingMm": 20,
+      "reserveMm": 2340,
+      "demonstratedSeparation": true,
+      "identity": "c368762b0bb025c99b475d34ae1c44c73a8ba46bd7be705e432555f7cc2d6c5c"
+    },
+    {
+      "id": "MAT-trunk-ground-rear-east",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          8180,
+          10820
+        ],
+        [
+          3180,
+          11120
+        ],
+        [
+          2180,
+          3265
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        -1020,
+        -3140,
+        2360
+      ],
+      "nominalSeparatingAxisMm": 2360,
+      "opposingSettingMm": 20,
+      "reserveMm": 2340,
+      "demonstratedSeparation": true,
+      "identity": "d250206ad2efdc5671fd2228f902e057c770a95221f73e95fc9672a0ab0f76f4"
+    },
+    {
+      "id": "MAT-trunk-upper-front-west",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          1480,
+          10120
+        ],
+        [
+          3180,
+          11120
+        ],
+        [
+          5630,
+          6715
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        -1820,
+        -3140,
+        5810
+      ],
+      "nominalSeparatingAxisMm": 5810,
+      "opposingSettingMm": 20,
+      "reserveMm": 5790,
+      "demonstratedSeparation": true,
+      "identity": "676430069f6528ce314269db11d4dd42dae56727a719991d5600ad045598a840"
+    },
+    {
+      "id": "MAT-trunk-upper-rear-east",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          8180,
+          11520
+        ],
+        [
+          5580,
+          9020
+        ],
+        [
+          5630,
+          6715
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        -1020,
+        -1040,
+        5810
+      ],
+      "nominalSeparatingAxisMm": 5810,
+      "opposingSettingMm": 20,
+      "reserveMm": 5790,
+      "demonstratedSeparation": true,
+      "identity": "3eea87e4ad8b7432bb28fa8203dcbb2f29c1e95c94574801a31976919402bfd1"
+    },
+    {
+      "id": "MAT-trunk-upper-bed4",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          3230,
+          4820
+        ],
+        [
+          8830,
+          11120
+        ],
+        [
+          6075,
+          6715
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        3480,
+        705,
+        6255
+      ],
+      "nominalSeparatingAxisMm": 6255,
+      "opposingSettingMm": 20,
+      "reserveMm": 6235,
+      "demonstratedSeparation": true,
+      "identity": "d4b38ce0b6a55d99b401af29a33aa9fc08e3e5e2612de92b531ccc7684e7cd2c"
+    },
+    {
+      "id": "MAT-trunk-upper-bed2",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          3180,
+          4220
+        ],
+        [
+          1980,
+          3820
+        ],
+        [
+          5630,
+          6715
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        4080,
+        4160,
+        5810
+      ],
+      "nominalSeparatingAxisMm": 5810,
+      "opposingSettingMm": 20,
+      "reserveMm": 5790,
+      "demonstratedSeparation": true,
+      "identity": "74e720b0308a8a314483b358f0a44213d1d14bf96b48c6af4e482c3bcee44e48"
+    },
+    {
+      "id": "MAT-trunk-upper-bed3",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          8180,
+          9020
+        ],
+        [
+          1980,
+          3820
+        ],
+        [
+          5630,
+          6715
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        -720,
+        4160,
+        5810
+      ],
+      "nominalSeparatingAxisMm": 5810,
+      "opposingSettingMm": 20,
+      "reserveMm": 5790,
+      "demonstratedSeparation": true,
+      "identity": "2c179841e9200eb1f9bc9db639e7872e6cdd004789c840aa7a29bbf77bf72334"
+    },
+    {
+      "id": "MAT-trunk-ground-study",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          1480,
+          3820
+        ],
+        [
+          2180,
+          3820
+        ],
+        [
+          2180,
+          3265
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        4480,
+        4160,
+        2360
+      ],
+      "nominalSeparatingAxisMm": 4480,
+      "opposingSettingMm": 20,
+      "reserveMm": 4460,
+      "demonstratedSeparation": true,
+      "identity": "e8bf59059fa8668d7fce56f19a03f3115eecc68bfe8d56c6e6ca60aaa41cf297"
+    },
+    {
+      "id": "MAT-trunk-ground-WC-branch",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          7780,
+          8820
+        ],
+        [
+          1480,
+          3820
+        ],
+        [
+          2180,
+          3265
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        -520,
+        4160,
+        2360
+      ],
+      "nominalSeparatingAxisMm": 4160,
+      "opposingSettingMm": 20,
+      "reserveMm": 4140,
+      "demonstratedSeparation": true,
+      "identity": "6486d3c64eead6624e1ba693526c205c5bffec558da0c5f6d1d6028026463cab"
+    },
+    {
+      "id": "MAT-trunk-ground-utility",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          10030,
+          11520
+        ],
+        [
+          1480,
+          3520
+        ],
+        [
+          2180,
+          3265
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        830,
+        4460,
+        2360
+      ],
+      "nominalSeparatingAxisMm": 4460,
+      "opposingSettingMm": 20,
+      "reserveMm": 4440,
+      "demonstratedSeparation": true,
+      "identity": "c24992dc18d6b72e8cf87f5b15511dbceb062a317254d6fb807024a6b18c3716"
+    },
+    {
+      "id": "MAT-trunk-upper-family-wet",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          9480,
+          11520
+        ],
+        [
+          4680,
+          5320
+        ],
+        [
+          6075,
+          6715
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        280,
+        2660,
+        6255
+      ],
+      "nominalSeparatingAxisMm": 6255,
+      "opposingSettingMm": 20,
+      "reserveMm": 6235,
+      "demonstratedSeparation": true,
+      "identity": "928cac0fdb30d673768fd0239caf7d0406c6772c8d54e111c561b5acea728315"
+    },
+    {
+      "id": "MAT-trunk-upper-principal-wet",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          10880,
+          11520
+        ],
+        [
+          6680,
+          7520
+        ],
+        [
+          6075,
+          6715
+        ]
+      ],
+      "scope": "Conservative complete spatial profile enlarged each axis by full gross band; actual fittings/supports unbound.",
+      "axisNominalSeparationMm": [
+        1680,
+        460,
+        6255
+      ],
+      "nominalSeparatingAxisMm": 6255,
+      "opposingSettingMm": 20,
+      "reserveMm": 6235,
+      "demonstratedSeparation": true,
+      "identity": "654ed87ace837e46e060fe596e0dfed859278ff240289052eb445080b0b90750"
+    },
+    {
+      "id": "MAT-duty-incoming-water",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          10400,
+          12000
+        ],
+        [
+          1000,
+          4300
+        ],
+        [
+          500,
+          500
+        ]
+      ],
+      "scope": "Axis-only screening; complete route, ports and hardware not bound.",
+      "axisNominalSeparationMm": [
+        1200,
+        3680,
+        680
+      ],
+      "nominalSeparatingAxisMm": 3680,
+      "opposingSettingMm": 20,
+      "reserveMm": 3660,
+      "demonstratedSeparation": true,
+      "identity": "7e87ff6980d56c2120155564d264720343742fb98100d58ab4b763dd7b283f5d"
+    },
+    {
+      "id": "MAT-duty-foul-ground-WC",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          8820,
+          8980
+        ],
+        [
+          -530,
+          730
+        ],
+        [
+          -2560,
+          260
+        ]
+      ],
+      "scope": "160 OD design comparator around complete above-floor exit axis/external tail; actual fittings and site unbound.",
+      "axisNominalSeparationMm": [
+        -380,
+        7250,
+        -900
+      ],
+      "nominalSeparatingAxisMm": 7250,
+      "opposingSettingMm": 20,
+      "reserveMm": 7230,
+      "demonstratedSeparation": true,
+      "identity": "10b87d6906d764a2abac5a136aa30b6b96d4d598d82ce6ff701c413f5565f07b"
+    },
+    {
+      "id": "MAT-duty-foul-utility",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          10620,
+          12530
+        ],
+        [
+          520,
+          680
+        ],
+        [
+          -2560,
+          730
+        ]
+      ],
+      "scope": "160 OD design comparator around complete above-floor exit axis/external tail; actual fittings and site unbound.",
+      "axisNominalSeparationMm": [
+        1420,
+        7300,
+        -1370
+      ],
+      "nominalSeparatingAxisMm": 7300,
+      "opposingSettingMm": 20,
+      "reserveMm": 7280,
+      "demonstratedSeparation": true,
+      "identity": "5d4ea2841b9d70dd7d0bc8597d7eea4442108be68f365ac84c92d46fb3a2f7f5"
+    },
+    {
+      "id": "MAT-duty-foul-kitchen",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          9070,
+          9230
+        ],
+        [
+          11202.5,
+          12530
+        ],
+        [
+          -2560,
+          480
+        ]
+      ],
+      "scope": "160 OD design comparator around complete above-floor exit axis/external tail; actual fittings and site unbound.",
+      "axisNominalSeparationMm": [
+        -130,
+        3077.5,
+        -1120
+      ],
+      "nominalSeparatingAxisMm": 3077.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 3057.5,
+      "demonstratedSeparation": true,
+      "identity": "f4cb759bc62735b5323275c1c740aeabcf803ed610a3b754ac1a2718776e94df"
+    },
+    {
+      "id": "MAT-duty-rear-soil",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          -530,
+          647.5
+        ],
+        [
+          11097.5,
+          11257.5
+        ],
+        [
+          -2560,
+          7880
+        ]
+      ],
+      "scope": "160 OD design comparator around complete above-floor exit axis/external tail; actual fittings and site unbound.",
+      "axisNominalSeparationMm": [
+        7652.5,
+        2972.5,
+        -2380
+      ],
+      "nominalSeparatingAxisMm": 7652.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 7632.5,
+      "demonstratedSeparation": true,
+      "identity": "48e942c7c6c2b0c9e6437a293935c613915f7b88c19df62007e17f7654c3a258"
+    },
+    {
+      "id": "MAT-duty-east-soil",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          9720,
+          12530
+        ],
+        [
+          5120,
+          5705
+        ],
+        [
+          -2560,
+          2762.5
+        ]
+      ],
+      "scope": "160 OD design comparator around complete above-floor exit axis/external tail; actual fittings and site unbound.",
+      "axisNominalSeparationMm": [
+        520,
+        2275,
+        -2380
+      ],
+      "nominalSeparatingAxisMm": 2275,
+      "opposingSettingMm": 20,
+      "reserveMm": 2255,
+      "demonstratedSeparation": true,
+      "identity": "549d8a29691ed003031ef0eee79d570ae12e773b6555254a78b17b18143f5dd4"
+    },
+    {
+      "id": "MAT-duty-power-incoming",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          9697,
+          12000
+        ],
+        [
+          2200,
+          2200
+        ],
+        [
+          1500,
+          1500
+        ]
+      ],
+      "scope": "Axis-only screening; complete route, ports and hardware not bound.",
+      "axisNominalSeparationMm": [
+        497,
+        5780,
+        1680
+      ],
+      "nominalSeparatingAxisMm": 5780,
+      "opposingSettingMm": 20,
+      "reserveMm": 5760,
+      "demonstratedSeparation": true,
+      "identity": "84847d73d50a6ed2cbe43cf2e2bc5d2c2a63fecd891ec347294bbb947817ef9f"
+    },
+    {
+      "id": "MAT-duty-power-distribution",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          9800,
+          11200
+        ],
+        [
+          1500,
+          5000
+        ],
+        [
+          2925,
+          2925
+        ]
+      ],
+      "scope": "Axis-only screening; complete route, ports and hardware not bound.",
+      "axisNominalSeparationMm": [
+        600,
+        2980,
+        3105
+      ],
+      "nominalSeparatingAxisMm": 3105,
+      "opposingSettingMm": 20,
+      "reserveMm": 3085,
+      "demonstratedSeparation": true,
+      "identity": "33ecea93e6a2d2dad78d194632a5d7807ce0ce02d3337bd76078801519fe0be7"
+    },
+    {
+      "id": "MAT-duty-cooking-power",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          11100,
+          11200
+        ],
+        [
+          1500,
+          11200
+        ],
+        [
+          900,
+          2925
+        ]
+      ],
+      "scope": "Axis-only screening; complete route, ports and hardware not bound.",
+      "axisNominalSeparationMm": [
+        1900,
+        -3220,
+        1080
+      ],
+      "nominalSeparatingAxisMm": 1900,
+      "opposingSettingMm": 20,
+      "reserveMm": 1880,
+      "demonstratedSeparation": true,
+      "identity": "8acbdffacb7ea422d5941ce8df6597891c97041aefef9b367ead67e45520fc57"
+    },
+    {
+      "id": "MAT-duty-PV-generation",
+      "sourceBlobs": {
+        "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2"
+      },
+      "axesXYZMm": [
+        [
+          9650,
+          11200
+        ],
+        [
+          650,
+          6000
+        ],
+        [
+          1600,
+          7200
+        ]
+      ],
+      "scope": "Axis-only screening; complete route, ports and hardware not bound.",
+      "axisNominalSeparationMm": [
+        450,
+        1980,
+        1780
+      ],
+      "nominalSeparatingAxisMm": 1980,
+      "opposingSettingMm": 20,
+      "reserveMm": 1960,
+      "demonstratedSeparation": true,
+      "identity": "8922ef8d8b1ba2a23da8a89f692db662bb85adf2945aaff3dd123e391c7b6a22"
+    },
+    {
+      "id": "MAT-trial-void-air-crossing",
+      "sourceBlobs": {
+        "project/mat/studies/floor-pour-boundary.json": "3bb8ef81ba26a6b883aabc3df7fe8d26615a07cb"
+      },
+      "axesXYZMm": [
+        [
+          8300,
+          8700
+        ],
+        [
+          5800,
+          8100
+        ],
+        [
+          -1400,
+          -1250
+        ]
+      ],
+      "scope": "Separate unadmitted finite clear-air corridor below the retained water track. Plan overlap permitted only with actual Z clearance.",
+      "axisNominalSeparationMm": [
+        -400,
+        -120,
+        610
+      ],
+      "nominalSeparatingAxisMm": 610,
+      "opposingSettingMm": 20,
+      "reserveMm": 590,
+      "demonstratedSeparation": true,
+      "identity": "c3dba2114a72a93929a748d2ae9a3140038f0120217f654cef312f51238c543d"
+    },
+    {
+      "id": "MAT-trial-void-air-band-0",
+      "sourceBlobs": {
+        "project/mat/studies/floor-pour-boundary.json": "3bb8ef81ba26a6b883aabc3df7fe8d26615a07cb"
+      },
+      "axesXYZMm": [
+        [
+          -150,
+          12150
+        ],
+        [
+          2000,
+          2400
+        ],
+        [
+          -1000,
+          -850
+        ]
+      ],
+      "scope": "Unadmitted transverse ventilated slice; actual air path and exposure not qualified.",
+      "axisNominalSeparationMm": [
+        -3850,
+        5580,
+        210
+      ],
+      "nominalSeparatingAxisMm": 5580,
+      "opposingSettingMm": 20,
+      "reserveMm": 5560,
+      "demonstratedSeparation": true,
+      "identity": "ab879c418ab055e3c75297f0b3127bd5909c2c4a57c3c8748df0b2eec24e5e76"
+    },
+    {
+      "id": "MAT-trial-void-air-band-1",
+      "sourceBlobs": {
+        "project/mat/studies/floor-pour-boundary.json": "3bb8ef81ba26a6b883aabc3df7fe8d26615a07cb"
+      },
+      "axesXYZMm": [
+        [
+          -150,
+          12150
+        ],
+        [
+          10100,
+          10500
+        ],
+        [
+          -1000,
+          -850
+        ]
+      ],
+      "scope": "Unadmitted transverse ventilated slice; actual air path and exposure not qualified.",
+      "axisNominalSeparationMm": [
+        -3850,
+        1975,
+        210
+      ],
+      "nominalSeparatingAxisMm": 1975,
+      "opposingSettingMm": 20,
+      "reserveMm": 1955,
+      "demonstratedSeparation": true,
+      "identity": "1c2f44d20a6fc8c10fc66ed4caaf1b4d97da56de9e296a8b2ab83c1f05379bf8"
+    },
+    {
+      "id": "STR-anchor-plateBoxXYZXYZMm",
+      "sourceBlobs": {
+        "project/str/studies/court-east-anchor-cage-layout.json": "12b9f1fa845df270e2b0876b0415980dc7ec9b5d"
+      },
+      "axesXYZMm": [
+        [
+          7835,
+          7925
+        ],
+        [
+          8030.5,
+          8134.5
+        ],
+        [
+          -555,
+          -535
+        ]
+      ],
+      "scope": "Finite authored trial stock. Separate module form/fixture and local concrete/ground boundary held.",
+      "axisNominalSeparationMm": [
+        375,
+        -94.5,
+        -105
+      ],
+      "nominalSeparatingAxisMm": 375,
+      "opposingSettingMm": 20,
+      "reserveMm": 355,
+      "demonstratedSeparation": true,
+      "identity": "517dd8710dfcc43592856e565baebbd451292df2af7ca20bfffa1436223cf293"
+    },
+    {
+      "id": "STR-anchor-upperDuctBoxXYZXYZMm",
+      "sourceBlobs": {
+        "project/str/studies/court-east-anchor-cage-layout.json": "12b9f1fa845df270e2b0876b0415980dc7ec9b5d"
+      },
+      "axesXYZMm": [
+        [
+          7835,
+          7912.5
+        ],
+        [
+          8032.5,
+          8132.5
+        ],
+        [
+          -380,
+          0
+        ]
+      ],
+      "scope": "Finite authored trial stock. Separate module form/fixture and local concrete/ground boundary held.",
+      "axisNominalSeparationMm": [
+        387.5,
+        -92.5,
+        -200
+      ],
+      "nominalSeparatingAxisMm": 387.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 367.5,
+      "demonstratedSeparation": true,
+      "identity": "7cf557a8c1d59ab0e3f8d2a40b3d9cda34a49b4a8bc208957f3b051cc9778c16"
+    },
+    {
+      "id": "STR-anchor-lowerDuctBoxXYZXYZMm",
+      "sourceBlobs": {
+        "project/str/studies/court-east-anchor-cage-layout.json": "12b9f1fa845df270e2b0876b0415980dc7ec9b5d"
+      },
+      "axesXYZMm": [
+        [
+          7847.5,
+          7912.5
+        ],
+        [
+          8050,
+          8115
+        ],
+        [
+          -400,
+          -380
+        ]
+      ],
+      "scope": "Finite authored trial stock. Separate module form/fixture and local concrete/ground boundary held.",
+      "axisNominalSeparationMm": [
+        387.5,
+        -75,
+        -220
+      ],
+      "nominalSeparatingAxisMm": 387.5,
+      "opposingSettingMm": 20,
+      "reserveMm": 367.5,
+      "demonstratedSeparation": true,
+      "identity": "bdc9dc080b353c3308973500a57f8b7896dc364fe361cf2800e56dc8784fed89"
+    },
+    {
+      "id": "STR-anchor-upperNutBoxXYZXYZMm",
+      "sourceBlobs": {
+        "project/str/studies/court-east-anchor-cage-layout.json": "12b9f1fa845df270e2b0876b0415980dc7ec9b5d"
+      },
+      "axesXYZMm": [
+        [
+          7860,
+          7900
+        ],
+        [
+          8062.5,
+          8102.5
+        ],
+        [
+          -535,
+          -515
+        ]
+      ],
+      "scope": "Finite authored trial stock. Separate module form/fixture and local concrete/ground boundary held.",
+      "axisNominalSeparationMm": [
+        400,
+        -62.5,
+        -125
+      ],
+      "nominalSeparatingAxisMm": 400,
+      "opposingSettingMm": 20,
+      "reserveMm": 380,
+      "demonstratedSeparation": true,
+      "identity": "32a372f2fdb9e08de949b98248714fc107398102536c45f19e9dbf40053cd0d9"
+    },
+    {
+      "id": "STR-anchor-lowerNutBoxXYZXYZMm",
+      "sourceBlobs": {
+        "project/str/studies/court-east-anchor-cage-layout.json": "12b9f1fa845df270e2b0876b0415980dc7ec9b5d"
+      },
+      "axesXYZMm": [
+        [
+          7860,
+          7900
+        ],
+        [
+          8062.5,
+          8102.5
+        ],
+        [
+          -575,
+          -555
+        ]
+      ],
+      "scope": "Finite authored trial stock. Separate module form/fixture and local concrete/ground boundary held.",
+      "axisNominalSeparationMm": [
+        400,
+        -62.5,
+        -85
+      ],
+      "nominalSeparatingAxisMm": 400,
+      "opposingSettingMm": 20,
+      "reserveMm": 380,
+      "demonstratedSeparation": true,
+      "identity": "077c6c129062c5be21b2c743296364b6f5de907e27866f1a6f02788059aed4e9"
+    },
+    {
+      "id": "STR-first-fix-east-sweep",
+      "sourceBlobs": {
+        "project/str/studies/court-east-mechanical-replay.json": "329044268c2580e18b8594e6b2ad22b9ea2a7918"
+      },
+      "axesXYZMm": [
+        [
+          7840.844171325061,
+          8191.482662464271
+        ],
+        [
+          8043.344171325061,
+          8121.655828674939
+        ],
+        null
+      ],
+      "scope": "Existing upper-bar first-fix sweep only; lower cast-in stub/plate not renewable. Actual finished removal/reassembly unproved.",
+      "axisNominalSeparationMm": [
+        108.517338,
+        -81.655829,
+        null
+      ],
+      "nominalSeparatingAxisMm": 108.517338,
+      "opposingSettingMm": 20,
+      "reserveMm": 88.517338,
+      "demonstratedSeparation": true,
+      "identity": "f87a3e323a7a4b02ffc78bf8de2d2c3389c86473cfa9590492b5a02b0f741d4a"
+    }
+  ],
+  "reentry": {
+    "oldRearArmBottomMm": -630,
+    "newLocalFormBottomMm": -640,
+    "oldRearArmSouthMm": 7990,
+    "newLocalFormSouthMm": 7980,
+    "sameAsHADLocalBeamZ": false,
+    "proposedFormExceedsHADBeamDepthMm": 10,
+    "nominalLocalDRequiredMm": 1140,
+    "comparisonWithFormToleranceDRequiredMm": 1150,
+    "nominalDIncreaseMm": 10,
+    "conditionalDTrialReserveMm": 650,
+    "uniformLocalSolumAdopted": false,
+    "grossSlabPlanOverlapMm2": 130500,
+    "supportReentry": {
+      "oldP37XYMm": [
+        7950,
+        7700
+      ],
+      "proposedP37XYMm": [
+        8070,
+        8050
+      ],
+      "shiftXYMm": [
+        120,
+        350
+      ],
+      "oldP36ToP37LongitudinalSpacingMm": 1600,
+      "newP36ToP37LongitudinalSpacingMm": 1950,
+      "newP37OffCourtGirderAxisMm": 120,
+      "oldP37ToWetClearNorthFaceMm": 25,
+      "newP37ToWetClearNorthFaceMm": 375,
+      "retainedNorthRailPostPlan": [
+        7925,
+        7425,
+        7975,
+        7475
+      ],
+      "northPostPlanOverlapOldCapMm2": 2500,
+      "northPostPlanOverlapNewCapMm2": 0,
+      "northPostPlanOverlapRetainedGirderMm2": 2500,
+      "northPostNewCapPlanGapMm": 250,
+      "northPostYDistanceOldHeadMm": 250,
+      "northPostYDistanceNewHeadMm": 600,
+      "haunchGrossOverlapHADNorthEastNodeM3": 0.00184,
+      "haunchGrossOverlapP44CapM3": 0.007245,
+      "railDropTrial": {
+        "status": "NEW minimal geometric reservation only; no selected support, no product, no adopted bracket or anchor. The reference had side-post/rail sections and axes but NO finite post head, arm, anchors or positive soffit connection.",
+        "supportXYMm": [
+          7950,
+          7450
+        ],
+        "relocationXYMm": [
+          0,
+          0
+        ],
+        "existingSourcePostSectionMm": [
+          50,
+          50,
+          5
+        ],
+        "existingSourceRailSectionMm": [
+          50,
+          100,
+          5
+        ],
+        "railBedAtPostMm": -802.352941,
+        "railTopAtPostMm": -952.352941,
+        "railBottomAtPostMm": -1052.352941,
+        "girderSoffitZMm": -630,
+        "oldGridUnionSoffitAtPostZMm": -750,
+        "lowerRailToConcreteOldNominalMm": 302.352941,
+        "lowerRailToConcreteNewNominalMm": 422.352941,
+        "dropLengthIncreaseAfterCapRelocationMm": 120,
+        "proposedDropPlan": [
+          7925,
+          7425,
+          7975,
+          7475
+        ],
+        "proposedDropLowerZByX": [
+          -1052.058824,
+          -1052.647059
+        ],
+        "dropLengthsMm": [
+          422.058824,
+          422.647059
+        ],
+        "lowerToUpperDatumLengthRangeAfterOpposingSettingMm": [
+          402.058824,
+          442.647059
+        ],
+        "proposedGrossSeatPlan": [
+          7925,
+          7250,
+          7975,
+          7475
+        ],
+        "proposedSeatTopZByX": [
+          -1052.058824,
+          -1052.647059
+        ],
+        "proposedSeatBottomZByX": [
+          -1102.058824,
+          -1102.647059
+        ],
+        "proposedSeatGrossDepthMm": 50,
+        "seatTopFollowsRailBottomFall": true,
+        "nominalSeatContactPlanMm2": 2500,
+        "seatPlanOverlapAfterOpposingSettingMm2": 900,
+        "girderSoffitPlanOverlapMm2": 2500,
+        "girderSoffitEdgeMarginNominalMm": 275,
+        "girderSoffitEdgeMarginAfterOpposingSettingMm": 255,
+        "dropToMovingBodyNominalMm": 65,
+        "dropToMovingBodyAfterOpposingSettingMm": 45,
+        "dropToStructuralOpeningAfterOpposingSettingMm": 55,
+        "seatTopToMovingBodyVerticalAfterOpposingSettingMm": 80,
+        "seatToHaunchNominalYGapMm": 505,
+        "seatToHaunchAfterOpposingSettingMm": 485,
+        "seatEndToTrialVentXGapMm": 325,
+        "seatEndToTrialVentAfterOpposingSettingMm": 305,
+        "unitVerticalComparison": {
+          "forceAtRailXYZKn": [
+            0,
+            0,
+            -1
+          ],
+          "opposingSupportForceXYZKn": [
+            0,
+            0,
+            1
+          ],
+          "railToPostAxisNSMm": 175,
+          "generatedMomentXYZKnm": [
+            0.175,
+            0,
+            0
+          ],
+          "requiredOpposingHeadCoupleXYZKnm": [
+            -0.175,
+            0,
+            0
+          ],
+          "forceResidualXYZKn": [
+            0,
+            0,
+            0
+          ],
+          "momentResidualXYZKnm": [
+            0,
+            0,
+            0
+          ],
+          "scope": "A unit downward rail action imposes hanger tension and a signed eccentric head couple. Opposed force plus couple balances only this isolated unit geometry; no actual action or capacity."
+        },
+        "geometryReserveOnly": true,
+        "adjustmentAndMovement": {
+          "opposingSetoutProbeMm": 20,
+          "exactRailFallContactRequiresSurveyedSlopedSeatAndPositiveAdjustment": true,
+          "operatingRelativeMovementAndRestraintAccepted": false
+        },
+        "oldBridgeCalculationSpanM": 1.6,
+        "P36ToRelocatedP37LongitudinalSpacingM": 1.95,
+        "retainedRailSupportXAxesMm": [
+          7950,
+          9300,
+          11667.5,
+          12250,
+          13500,
+          14950
+        ],
+        "actualRailSpanAndGirderReanalysisAccepted": false,
+        "oldSpanProofReusable": false,
+        "historicalRailDutyOnly": "5kN characteristic complete wet/carriage designbudget (7.5ULS), alltoonebridge andedge; actual combinedweight/water must stayinside orreopen. No hoist supportedovergallery.",
+        "concreteTopBearingClaimed": false,
+        "positiveTensionHeadAnchorageBound": false,
+        "actualRailSeatWeldBearingAndFixityAccepted": false,
+        "actualGirderStockAndAnchorCageClashBound": false,
+        "constructionRenewalAndMovementAccepted": false
+      },
+      "scope": "Plan/volume comparisons only. The post is NOT represented bearing directly onto either cap, and represented girder overlap is NOT a qualified replacement rail bracket, supporting beam or post anchorage. Retained support, tolerance, signed force and actual fixings must reenter.",
+      "actualRailSupportReplacementAccepted": false
+    },
+    "coverPositiveComparisonOnly": true,
+    "gridAddedUnionM3": 0.003206,
+    "gridAddedUnionBelowSlabM3": 0.002246,
+    "groundBoundary": {
+      "layerCuts": [
+        {
+          "id": "stone",
+          "zMm": [
+            -15,
+            0
+          ],
+          "ductCutM3": 0.000116
+        },
+        {
+          "id": "screed",
+          "zMm": [
+            -80,
+            -15
+          ],
+          "ductCutM3": 0.000504
+        },
+        {
+          "id": "bareCellularGlass",
+          "zMm": [
+            -180,
+            -80
+          ],
+          "ductCutM3": 0.000775
+        },
+        {
+          "id": "RC",
+          "zMm": [
+            -380,
+            -180
+          ],
+          "ductCutM3": 0.00155
+        }
+      ],
+      "lowerDuctCutM3": 0.000084,
+      "firstFixPanelZMm": [
+        350,
+        630
+      ],
+      "nominalRodDuctIndependentFitMm": 2.5,
+      "shaftOuterReservationBoxXYZXYZMm": [
+        7835,
+        8032.5,
+        0,
+        7935,
+        8132.5,
+        2750
+      ],
+      "shaftOuterReserveAfterOpposingMm": 1.75,
+      "shaftRoomClashes": [],
+      "shaftGeometryOnly": true,
+      "rejectedEarlier110ShaftControl": {
+        "planMm": [
+          7825,
+          8027.5,
+          7935,
+          8137.5
+        ],
+        "opposingClashes": [
+          "rear-east",
+          "loggia-east-weather"
+        ],
+        "scope": "Superseded mechanical 110-square shaft comparison; not the current 100-square outer reservation."
+      },
+      "sourceLowerPlate": [
+        7835,
+        8030.5,
+        -555,
+        7925,
+        8134.5,
+        -535
+      ],
+      "sourceUpperNut": [
+        7860,
+        8062.5,
+        -535,
+        7900,
+        8102.5,
+        -515
+      ],
+      "upperNutToDuctConcreteLigamentMm": 115,
+      "lowerDuctProjectedRimAfterOpposingMm": -7.5,
+      "minimumIntersectedSlabBarLayers": 2,
+      "lowerPlateBuried": true,
+      "finishedRenewalQualified": false,
+      "pressureAirFireCapillaryContinuityQualified": false,
+      "previousUpperPierBoundaryFalsified": true,
+      "metalSheetSoffitCandidateUnselected": true
+    },
+    "ownerCoordinationRequired": true,
+    "structureMaterialWaterGroundAdmission": false
+  },
+  "status": {
+    "allRepresentedComparisonsSeparated": true,
+    "nonSeparatedComparisons": [],
+    "completeActualFiniteServiceInventoryBound": false,
+    "actualSupportAndFixingsBound": false,
+    "materialBoundaryAdmission": false,
+    "finishedRenewalAdmission": false,
+    "HADadmitted": false,
+    "MATadmitted": false,
+    "RWTadmitted": false,
+    "structuralAdequacyAccepted": false,
+    "constructionReadiness": false
+  },
+  "holds": [
+    "The retained rail/post sections, liner, phase boxes and route axes do not bind every cantilever, bracket, fixture, penetration, installation tolerance or site service. An AABB overlap is withdrawal of separation proof, not proof of actual collision.",
+    "Reenter HAD water source and MAT dry bridge envelope with the actual larger rear-E beam form, shifted common cap, wet/dry boundary, signed load duties, support/fixing and complete clearance inventory. Water no-contact alone cannot adopt the support. The retained north rail post is below the court-E soffit; an adjustable positive hanger/head anchorage and a sloped seat with actual movement, rail restraint, cage clashes and erection/withdrawal are required, not compressive bearing on the moved cap.",
+    "Do not reuse historical upper pier plate or metal soffit comparator as a moisture/gas barrier. Continuous slab insulated field, local duct/sleeve and movement-qualified pressure/air/fire/capillary transition, casting/seam/repair and service renewal remain unadmitted.",
+    "The grade trial is local only: bind actual solum, vent circulation, heave, water and receiver exposure. No actual site, durability, hydraulic or structural qualification. Above-grade first-fix sweep is not embedded-anchor renewal."
+  ]
+}

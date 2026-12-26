@@ -1,0 +1,245 @@
+{
+  "schema": "str-court-east-loaded-native-receipt/1",
+  "sourceIdentity": "82760bf617e8792c176df0ed8de66854bf12ed54be6217449615d781f72682c3",
+  "nativeCaseDigest": "d4c46188aaa394ca8ce8f74706f52af5760c8d2cf1027b20aa03c8d272d911b8",
+  "exactG121CaseMatches": true,
+  "settings": {
+    "imposedLoadKnM2": 2,
+    "finishLoadKnM2": 2.1,
+    "plankSelfWeightKnM2": 3.1,
+    "permanentFactor": 1.35,
+    "variableFactor": 1.5,
+    "steelEMpa": 210000,
+    "steelYieldComparatorMpa": 275
+  },
+  "ledger": {
+    "source": {
+      "permanentKn": 1561.859411858215,
+      "variableKn": 218.26061342000003,
+      "permanentFirstMomentsKnm": [
+        9643.49365437787,
+        9538.119162409776
+      ],
+      "variableFirstMomentsKnm": [
+        1267.7829022047094,
+        1356.899765433301
+      ]
+    },
+    "delivered": {
+      "permanentKn": 1561.8594118582182,
+      "variableKn": 218.26061341999997,
+      "permanentFirstMomentsKnm": [
+        9644.369448702955,
+        9542.39484541969
+      ],
+      "variableFirstMomentsKnm": [
+        1267.9163292423855,
+        1358.104285672279
+      ]
+    },
+    "maximumAbsoluteResidual": 1.1368683772161603e-12,
+    "unlocatedCuts": 0,
+    "coupleObligations": 1336
+  },
+  "seats": [
+    {
+      "id": "portal-court/west",
+      "member": "portal-court",
+      "end": 0,
+      "geometry": {
+        "atXYMm": [
+          4459.375,
+          8082.5
+        ],
+        "rect": [
+          4341.25,
+          7932.5,
+          4541.25,
+          8232.5
+        ],
+        "contact": [
+          4377.5,
+          7979.6,
+          4541.25,
+          8185.4
+        ],
+        "planContactContained": true
+      },
+      "GKn": 9.263860755869732,
+      "QKn": 0,
+      "serviceGPlusQKn": 9.263860755869732,
+      "ULSKn": 12.50621202042414,
+      "terminalCutCount": 2,
+      "terminalDigest": "9d70480acfd5364140cb67ec9b5c2080f35317d65b93b5aa2f670ad74ee51bb7",
+      "completePadDemand": false,
+      "belowPadLoadPathAccepted": false,
+      "receiverResistanceAccepted": false
+    },
+    {
+      "id": "portal-court/east",
+      "member": "portal-court",
+      "end": 1,
+      "geometry": {
+        "atXYMm": [
+          7540.625,
+          8082.5
+        ],
+        "rect": [
+          7458.75,
+          7932.5,
+          7658.75,
+          8232.5
+        ],
+        "contact": [
+          7458.75,
+          7979.6,
+          7622.5,
+          8185.4
+        ],
+        "planContactContained": true
+      },
+      "GKn": 10.556431997104264,
+      "QKn": 0,
+      "serviceGPlusQKn": 10.556431997104264,
+      "ULSKn": 14.251183196090757,
+      "terminalCutCount": 2,
+      "terminalDigest": "20fc0d5c8f4c117d962a2c434c97db47e1265bd5f671cdf94a830f81a6722c43",
+      "completePadDemand": false,
+      "belowPadLoadPathAccepted": false,
+      "receiverResistanceAccepted": false
+    },
+    {
+      "id": "portal-garden/west",
+      "member": "portal-garden",
+      "end": 0,
+      "geometry": {
+        "atXYMm": [
+          4459.375,
+          11667.5
+        ],
+        "rect": [
+          4341.25,
+          11517.5,
+          4541.25,
+          11817.5
+        ],
+        "contact": [
+          4377.5,
+          11564.6,
+          4541.25,
+          11770.4
+        ],
+        "planContactContained": true
+      },
+      "GKn": 16.177952770837397,
+      "QKn": 0,
+      "serviceGPlusQKn": 16.177952770837397,
+      "ULSKn": 21.84023624063049,
+      "terminalCutCount": 2,
+      "terminalDigest": "ba0b483e5486ea15ac20b244c0b79292f3ac1a541c5bfeef8944c283f0587ca9",
+      "completePadDemand": false,
+      "belowPadLoadPathAccepted": false,
+      "receiverResistanceAccepted": false
+    },
+    {
+      "id": "portal-garden/east",
+      "member": "portal-garden",
+      "end": 1,
+      "geometry": {
+        "atXYMm": [
+          7540.625,
+          11667.5
+        ],
+        "rect": [
+          7458.75,
+          11517.5,
+          7658.75,
+          11817.5
+        ],
+        "contact": [
+          7458.75,
+          11564.6,
+          7622.5,
+          11770.4
+        ],
+        "planContactContained": true
+      },
+      "GKn": 15.73344841507557,
+      "QKn": 0,
+      "serviceGPlusQKn": 15.73344841507557,
+      "ULSKn": 21.24015536035202,
+      "terminalCutCount": 2,
+      "terminalDigest": "2be86f2085ac576fde080ba45facf1aea5a364210b16d61fea20b6f32e71b7a2",
+      "completePadDemand": false,
+      "belowPadLoadPathAccepted": false,
+      "receiverResistanceAccepted": false
+    }
+  ],
+  "p1": {
+    "id": "east-gallery-north/P1",
+    "G": {
+      "reactionsKn": [
+        4.230190099949394,
+        2.157945525050607
+      ],
+      "totalKn": 6.388135625000001,
+      "equilibriumResidualKn": 0,
+      "momentResidualKnm": 0,
+      "maximumMomentKnm": 0.9673114259146238,
+      "maxMomentAtMm": 647.238559200828,
+      "maximumShearKn": 4.121915099949394,
+      "minimumSignedMomentKnm": -0.0027068749999999996
+    },
+    "Q": {
+      "reactionsKn": [
+        0.50134375,
+        0.50134375
+      ],
+      "totalKn": 1.0026875,
+      "equilibriumResidualKn": 0,
+      "momentResidualKnm": 0,
+      "maximumMomentKnm": 0.180953759765625,
+      "maxMomentAtMm": 821.875,
+      "maximumShearKn": 0.47084375,
+      "minimumSignedMomentKnm": -0.0007625
+    },
+    "ULS": {
+      "reactionsKn": [
+        6.462772259931678,
+        3.6652420838183204
+      ],
+      "totalKn": 10.12801434375,
+      "equilibriumResidualKn": 0,
+      "momentResidualKnm": 0,
+      "maximumMomentKnm": 1.5666743323674193,
+      "maxMomentAtMm": 688.8682232769116,
+      "maximumShearKn": 6.270851009931678,
+      "minimumSignedMomentKnm": -0.0047980312500018624
+    },
+    "productResistanceAccepted": false
+  },
+  "receipts": {
+    "geometry": "59735ee1038ae39bb4e982eae5cb094cd382aaca1df78c2983d409a3d0092ddf",
+    "seatPermanent": "f71536316454b89462f9cb24e02e6505e96fa001b9529e11ef2fb806ae23182e",
+    "seatVariable": "8783f8fff197cfd63cc29cecd0201cbb4df67ebfefd6052f22e5100d64eef87c",
+    "floorP1Permanent": "2373134dadf2133853062712148d624fc7a60c4b9e1a1ffb3e93ca9d0c817a05",
+    "floorP1Variable": "46826efa4abbb572985916f594b19a01b039c029534c66e1e470de6dbfadeec2",
+    "factoredActions": "88482c0a820eec7798e9a702f689d4bae9b161e46015e1ccd29d3f99b3c181b0",
+    "nativeAccounting": "2a98ae9bcc1e4351d9f1de287ff8e31e0298c2334109890509313df9f7aa85ea",
+    "railPinGeometry": "26619bf42ed0cd2af85f500a77946f2bf1f2ef9f54b4534f30d26fc881bdca01"
+  },
+  "previousEvidence": [],
+  "priorComparison": {
+    "collectorCaseIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+    "railHostIdentity": "7ce5fc9d6e71de057292f7bd09518ef5677ade76e9d9ed133fe773c7f42c8f73",
+    "priorNormalizedControlsMatchNativeBasis": true,
+    "oldActionReceiptsApplicableToRealLoads": false,
+    "oldActionReceiptsAreNormalizedOnly": true,
+    "physicalAcceptance": false,
+    "scope": "Matches native basis; G121 wind and rail probes are still normalized comparisons only."
+  },
+  "actualRoofPressureAvailable": false,
+  "actualRailLoadsAvailable": false,
+  "actualReceiverResistanceAvailable": false,
+  "structuralAcceptance": false
+}

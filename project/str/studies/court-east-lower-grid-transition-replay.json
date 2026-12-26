@@ -1,0 +1,4549 @@
+{
+  "schema": "str-court-east-grid-transition-study/1",
+  "source": {
+    "gridIdentity": "f8938d8c2cac5bc305a86531b32474d8fd9d3402129acb8f28288caf2db2f96f",
+    "restraintIdentity": "d66fafab15856f0ab51b82aebabfcf6bc3771b0fe296e8f6f850a8c9f19f2f80",
+    "layoutIdentity": "de6c249aea7c3ce7a4866005986c599e50d8905759ee05e0bde1619731ec02fe"
+  },
+  "selected": {
+    "schema": "str-court-east-grid-transition/1",
+    "scope": "one uninterrupted H20 centreline, matching retained concrete and authored trial cage geometry; no actual grid bar inventory, bond, strength or site admission",
+    "candidate": {
+      "id": "joined-P37-H20-grid-elevation-transition",
+      "startX": 6450,
+      "endX": 9120,
+      "y": 8052,
+      "zWest": -630,
+      "zEast": -565,
+      "rampStartX": 7898,
+      "rampEndX": 8330,
+      "bendRadius": 200,
+      "diameterMm": 20,
+      "coverMm": 40,
+      "barSettingMm": 10,
+      "formSettingMm": 0,
+      "coJigP37": true
+    },
+    "route": {
+      "segments": [
+        {
+          "kind": "line",
+          "a": [
+            6450,
+            8052,
+            -630
+          ],
+          "b": [
+            7898,
+            8052,
+            -630
+          ]
+        },
+        {
+          "kind": "arc",
+          "a": [
+            7898,
+            8052,
+            -630
+          ],
+          "b": [
+            7930.103704942207,
+            8052,
+            -627.4065655670645
+          ],
+          "centre": [
+            7898,
+            8052,
+            -430
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "sweepRad": 0.16121596738147714
+        },
+        {
+          "kind": "line",
+          "a": [
+            7930.103704942207,
+            8052,
+            -627.4065655670645
+          ],
+          "b": [
+            8297.896295057793,
+            8052,
+            -567.5934344329355
+          ]
+        },
+        {
+          "kind": "arc",
+          "a": [
+            8297.896295057793,
+            8052,
+            -567.5934344329355
+          ],
+          "b": [
+            8330,
+            8052,
+            -565
+          ],
+          "centre": [
+            8330,
+            8052,
+            -765
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "sweepRad": 0.16121596738147714
+        },
+        {
+          "kind": "line",
+          "a": [
+            8330,
+            8052,
+            -565
+          ],
+          "b": [
+            9120,
+            8052,
+            -565
+          ]
+        }
+      ],
+      "slope": 0.16262734144625218,
+      "bendAngleDeg": 9.236994521077387,
+      "lateralShiftMm": 0,
+      "verticalRiseMm": 65
+    },
+    "assemblyTrial": {
+      "order": [
+        "shape the H20 transition on the same P37 jig before closing its local loops",
+        "locate both fixed R200 transitions and long arms with a common template; gauge crossings at 1 mm maximum relative per axis",
+        "lower the preassembled cage+bar within open cap/beam forms; keep H20 above shaft cut-off",
+        "place separate anchor module down from above after cage alignment; independent opposition retained",
+        "complete the actual P30 cage and retained beam arm bars only after their real inventory and assembly trial are issued"
+      ],
+      "preclosureCoJigRequired": true,
+      "clearanceAgainstHistoricalP30VerticalSweep": [
+        {
+          "id": "P30-historical-H22-0",
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-3",
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-4",
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P30-historical-H22-7",
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P30-historical-H22-1",
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-2",
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-5",
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-6",
+          "residualMm": 91.26701308409099
+        }
+      ],
+      "aboveShaftCutoffMm": 110,
+      "noThreadingBentBarThroughClosedHoops": true,
+      "completeActualAssemblyAndClosureQualified": false
+    },
+    "westLowTie": {
+      "a": [
+        4500,
+        8050
+      ],
+      "b": [
+        7500,
+        8050
+      ],
+      "start": "loggia-W",
+      "end": "loggia-E",
+      "width": 600,
+      "z": [
+        -750,
+        -550
+      ]
+    },
+    "eastRearArm": {
+      "a": [
+        7500,
+        8290
+      ],
+      "b": [
+        11667.5,
+        8290
+      ],
+      "start": "loggia-E",
+      "end": "outer-E",
+      "width": 600,
+      "z": [
+        -630,
+        -180
+      ]
+    },
+    "localRearFormComparison": null,
+    "commonCapsXY": [
+      [
+        7200,
+        7750,
+        7800,
+        8350
+      ],
+      [
+        7770,
+        7725,
+        8370,
+        8375
+      ]
+    ],
+    "coverEnvelopeRadiusMm": 60,
+    "coverReserveMm": {
+      "west": 20,
+      "commonCaps": 60,
+      "east": 1.9954877620821208
+    },
+    "eastSeamAdverseCentrelineMinZ": -566.0115247656737,
+    "eastSeamAdverseCentrelineYRange": [
+      8051.995487762082,
+      8052.004512237918
+    ],
+    "westAndEastStraightBeyondCapsMm": [
+      750,
+      750
+    ],
+    "independentCrossingReserve": [
+      {
+        "id": "P37-H12-vertical-west",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 2.999998999999999,
+        "residualMm": 1.999998999999999
+      },
+      {
+        "id": "P37-H8-link-4",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 3.2174795711974618,
+        "residualMm": 2.0699282186511034
+      },
+      {
+        "id": "P37-H12-vertical-east",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 9.309744204464575,
+        "residualMm": 8.162192851918213
+      },
+      {
+        "id": "P30-historical-H22-0",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 30.958362963477498,
+        "residualMm": 10.958362963477494
+      },
+      {
+        "id": "P30-historical-H22-3",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 30.958362963477498,
+        "residualMm": 10.958362963477494
+      },
+      {
+        "id": "rod-stub",
+        "groupId": "anchor-module",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 38.568335155298115,
+        "residualMm": 11.651308193064867
+      },
+      {
+        "id": "P30-historical-H22-4",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 34.9583629634775,
+        "residualMm": 14.958362963477498
+      },
+      {
+        "id": "P30-historical-H22-7",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 34.9583629634775,
+        "residualMm": 14.958362963477498
+      },
+      {
+        "id": "P37-H12-cap-lower",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 18.999999000000003,
+        "residualMm": 17.999999000000003
+      },
+      {
+        "id": "lower-nut",
+        "groupId": "anchor-module",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 45.84883359462908,
+        "residualMm": 23.395679277378306
+      },
+      {
+        "id": "P37-H22-0",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 25.9834783427317,
+        "residualMm": 24.9834783427317
+      },
+      {
+        "id": "P37-H22-3",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 25.9834783427317,
+        "residualMm": 24.9834783427317
+      },
+      {
+        "id": "P37-H22-4",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 29.9834783427317,
+        "residualMm": 28.9834783427317
+      },
+      {
+        "id": "P37-H22-7",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 29.9834783427317,
+        "residualMm": 28.9834783427317
+      },
+      {
+        "id": "plate",
+        "groupId": "anchor-module",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 62.286896353386794,
+        "residualMm": 39.33586930245954
+      },
+      {
+        "id": "upper-nut",
+        "groupId": "anchor-module",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 85.41882003064578,
+        "residualMm": 63.03524150519078
+      },
+      {
+        "id": "P37-H8-link-3",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 64.83233999592673,
+        "residualMm": 63.68478864338037
+      },
+      {
+        "id": "P37-H8-link-5",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 67.42680957154367,
+        "residualMm": 66.27925821899731
+      },
+      {
+        "id": "P37-H12-cap-upper",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 87.08546959182556,
+        "residualMm": 85.9303750648021
+      },
+      {
+        "id": "P30-historical-H22-1",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 107.26701308409099,
+        "residualMm": 87.26701308409099
+      },
+      {
+        "id": "P30-historical-H22-2",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 107.26701308409099,
+        "residualMm": 87.26701308409099
+      },
+      {
+        "id": "P30-historical-H22-5",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 111.26701308409099,
+        "residualMm": 91.26701308409099
+      },
+      {
+        "id": "P30-historical-H22-6",
+        "groupId": "P30-comparison",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 111.26701308409099,
+        "residualMm": 91.26701308409099
+      },
+      {
+        "id": "P37-H22-1",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 95.25657916144462,
+        "residualMm": 94.25657916144462
+      },
+      {
+        "id": "P37-H22-2",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 95.25657916144462,
+        "residualMm": 94.25657916144462
+      },
+      {
+        "id": "P37-H22-5",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 99.25657916144462,
+        "residualMm": 98.25657916144462
+      },
+      {
+        "id": "P37-H22-6",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 99.25657916144462,
+        "residualMm": 98.25657916144462
+      },
+      {
+        "id": "P37-H8-link-2",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 160.81001876731972,
+        "residualMm": 159.66381132263322
+      },
+      {
+        "id": "P37-H8-link-6",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 166.13009235507587,
+        "residualMm": 164.98254100252953
+      },
+      {
+        "id": "lower-duct",
+        "groupId": "anchor-module",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 217.28346622674962,
+        "residualMm": 194.3324391758225
+      },
+      {
+        "id": "upper-duct",
+        "groupId": "anchor-module",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 237.02412278345616,
+        "residualMm": 214.07309573252903
+      },
+      {
+        "id": "P37-H8-link-1",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 257.99891609436634,
+        "residualMm": 256.9213274372003
+      },
+      {
+        "id": "P37-H8-link-7",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 259.8982109994315,
+        "residualMm": 258.75065964688514
+      },
+      {
+        "id": "P37-H22-head-0",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 283.1919860918368,
+        "residualMm": 281.98992242651747
+      },
+      {
+        "id": "P37-H22-head-7",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 283.4508622294671,
+        "residualMm": 282.23617612024964
+      },
+      {
+        "id": "P37-H12-duct-edge-3",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 287.30735365826314,
+        "residualMm": 286.1598023057168
+      },
+      {
+        "id": "P37-H12-duct-edge-2",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 303.09987890362834,
+        "residualMm": 301.95232755108196
+      },
+      {
+        "id": "P37-H22-head-1",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 305.8264739623779,
+        "residualMm": 304.45010555476495
+      },
+      {
+        "id": "P37-H22-head-6",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 306.94228859021024,
+        "residualMm": 305.55811116923354
+      },
+      {
+        "id": "P37-H22-head-3",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 310.8410562342173,
+        "residualMm": 309.64355536442315
+      },
+      {
+        "id": "P37-H22-head-4",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 311.07764045512425,
+        "residualMm": 309.8685203654009
+      },
+      {
+        "id": "P37-H22-head-2",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 320.98199515611884,
+        "residualMm": 319.61416335016105
+      },
+      {
+        "id": "P37-H22-head-5",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 322.0468848804587,
+        "residualMm": 320.67136150915485
+      },
+      {
+        "id": "P37-H12-duct-edge-1",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 334.6849293943586,
+        "residualMm": 333.5373780418123
+      },
+      {
+        "id": "P37-H12-duct-edge-0",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 350.47745463972376,
+        "residualMm": 349.32990328717744
+      },
+      {
+        "id": "P37-H8-link-0",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 357.0595566080226,
+        "residualMm": 355.99563377654704
+      }
+    ],
+    "minimum": {
+      "id": "P37-H12-vertical-west",
+      "groupId": "P37-cage",
+      "requiredRelativeSetoutXYZMm": [
+        1,
+        1,
+        1
+      ],
+      "nominalSurfaceMm": 2.999998999999999,
+      "residualMm": 1.999998999999999
+    },
+    "concreteEnvelopeFits": true,
+    "authoredTrialStockClear": true,
+    "fullActualCageAndDevelopmentAccepted": false,
+    "structuralAdequacyAccepted": false
+  },
+  "requiredControl": {
+    "selectedComparisonOnly": true,
+    "eastCentrelineYToSouthFaceMm": 61.99548776208212,
+    "eastCentrelineZToBottomFaceMm": 63.9884752343263,
+    "relativeFormAndBarToleranceMm": 10,
+    "formAndCageGaugeRequired": "measure actual bar axis to common south/bottom forms over the complete crossing, and reject if bars shifted toward either face by more than 10 mm relative; not an independent form allowance or specified spacer product",
+    "actualGaugeAndFixtureAdmission": false
+  },
+  "adverse": {
+    "independentSamePath": {
+      "schema": "str-court-east-grid-transition/1",
+      "scope": "one uninterrupted H20 centreline, matching retained concrete and authored trial cage geometry; no actual grid bar inventory, bond, strength or site admission",
+      "candidate": {
+        "id": "independent-same-dogleg",
+        "startX": 6450,
+        "endX": 9120,
+        "y": 8052,
+        "zWest": -630,
+        "zEast": -565,
+        "rampStartX": 7898,
+        "rampEndX": 8330,
+        "bendRadius": 200,
+        "diameterMm": 20,
+        "coverMm": 40,
+        "barSettingMm": 10,
+        "formSettingMm": 0,
+        "coJigP37": false
+      },
+      "route": {
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              6450,
+              8052,
+              -630
+            ],
+            "b": [
+              7898,
+              8052,
+              -630
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              7898,
+              8052,
+              -630
+            ],
+            "b": [
+              7930.103704942207,
+              8052,
+              -627.4065655670645
+            ],
+            "centre": [
+              7898,
+              8052,
+              -430
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "sweepRad": 0.16121596738147714
+          },
+          {
+            "kind": "line",
+            "a": [
+              7930.103704942207,
+              8052,
+              -627.4065655670645
+            ],
+            "b": [
+              8297.896295057793,
+              8052,
+              -567.5934344329355
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              8297.896295057793,
+              8052,
+              -567.5934344329355
+            ],
+            "b": [
+              8330,
+              8052,
+              -565
+            ],
+            "centre": [
+              8330,
+              8052,
+              -765
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "sweepRad": 0.16121596738147714
+          },
+          {
+            "kind": "line",
+            "a": [
+              8330,
+              8052,
+              -565
+            ],
+            "b": [
+              9120,
+              8052,
+              -565
+            ]
+          }
+        ],
+        "slope": 0.16262734144625218,
+        "bendAngleDeg": 9.236994521077387,
+        "lateralShiftMm": 0,
+        "verticalRiseMm": 65
+      },
+      "assemblyTrial": {
+        "order": [
+          "shape the H20 transition on the same P37 jig before closing its local loops",
+          "locate both fixed R200 transitions and long arms with a common template; gauge crossings at 1 mm maximum relative per axis",
+          "lower the preassembled cage+bar within open cap/beam forms; keep H20 above shaft cut-off",
+          "place separate anchor module down from above after cage alignment; independent opposition retained",
+          "complete the actual P30 cage and retained beam arm bars only after their real inventory and assembly trial are issued"
+        ],
+        "preclosureCoJigRequired": false,
+        "clearanceAgainstHistoricalP30VerticalSweep": [
+          {
+            "id": "P30-historical-H22-0",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-3",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-4",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-7",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-1",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-2",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-5",
+            "residualMm": 91.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-6",
+            "residualMm": 91.26701308409099
+          }
+        ],
+        "aboveShaftCutoffMm": 110,
+        "noThreadingBentBarThroughClosedHoops": true,
+        "completeActualAssemblyAndClosureQualified": false
+      },
+      "westLowTie": {
+        "a": [
+          4500,
+          8050
+        ],
+        "b": [
+          7500,
+          8050
+        ],
+        "start": "loggia-W",
+        "end": "loggia-E",
+        "width": 600,
+        "z": [
+          -750,
+          -550
+        ]
+      },
+      "eastRearArm": {
+        "a": [
+          7500,
+          8290
+        ],
+        "b": [
+          11667.5,
+          8290
+        ],
+        "start": "loggia-E",
+        "end": "outer-E",
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ]
+      },
+      "localRearFormComparison": null,
+      "commonCapsXY": [
+        [
+          7200,
+          7750,
+          7800,
+          8350
+        ],
+        [
+          7770,
+          7725,
+          8370,
+          8375
+        ]
+      ],
+      "coverEnvelopeRadiusMm": 60,
+      "coverReserveMm": {
+        "west": 20,
+        "commonCaps": 60,
+        "east": 1.9954877620821208
+      },
+      "eastSeamAdverseCentrelineMinZ": -566.0115247656737,
+      "eastSeamAdverseCentrelineYRange": [
+        8051.995487762082,
+        8052.004512237918
+      ],
+      "westAndEastStraightBeyondCapsMm": [
+        750,
+        750
+      ],
+      "independentCrossingReserve": [
+        {
+          "id": "P37-H12-vertical-west",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 2.999998999999999,
+          "residualMm": -16
+        },
+        {
+          "id": "P37-H8-link-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 3.2174795711974618,
+          "residualMm": -14
+        },
+        {
+          "id": "P37-H12-vertical-east",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 9.309744204464575,
+          "residualMm": -13.641282846462566
+        },
+        {
+          "id": "P37-H12-cap-lower",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 18.999999000000003,
+          "residualMm": -1.0000009999999993
+        },
+        {
+          "id": "P37-H22-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 5.983478342731697
+        },
+        {
+          "id": "P37-H22-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 5.983478342731697
+        },
+        {
+          "id": "P37-H22-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 9.983478342731697
+        },
+        {
+          "id": "P37-H22-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 9.983478342731697
+        },
+        {
+          "id": "P30-historical-H22-0",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-3",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "rod-stub",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 38.568335155298115,
+          "residualMm": 11.651308193064867
+        },
+        {
+          "id": "P30-historical-H22-4",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P30-historical-H22-7",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "lower-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 45.84883359462908,
+          "residualMm": 23.395679277378306
+        },
+        {
+          "id": "plate",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 62.286896353386794,
+          "residualMm": 39.33586930245954
+        },
+        {
+          "id": "P37-H8-link-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 64.83233999592673,
+          "residualMm": 41.88131294499959
+        },
+        {
+          "id": "P37-H8-link-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 67.42680957154367,
+          "residualMm": 44.47578252061652
+        },
+        {
+          "id": "upper-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 85.41882003064578,
+          "residualMm": 63.03524150519078
+        },
+        {
+          "id": "P37-H12-cap-upper",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 87.08546959182556,
+          "residualMm": 64.53612075584431
+        },
+        {
+          "id": "P37-H22-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 75.25657916144462
+        },
+        {
+          "id": "P37-H22-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 75.25657916144462
+        },
+        {
+          "id": "P37-H22-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 79.25657916144462
+        },
+        {
+          "id": "P37-H22-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 79.25657916144462
+        },
+        {
+          "id": "P30-historical-H22-1",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-2",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-5",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-6",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P37-H8-link-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 160.81001876731972,
+          "residualMm": 138.25273396473133
+        },
+        {
+          "id": "P37-H8-link-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 166.13009235507587,
+          "residualMm": 143.17906530414876
+        },
+        {
+          "id": "lower-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 217.28346622674962,
+          "residualMm": 194.3324391758225
+        },
+        {
+          "id": "upper-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 237.02412278345616,
+          "residualMm": 214.07309573252903
+        },
+        {
+          "id": "P37-H8-link-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 257.99891609436634,
+          "residualMm": 236.55554317551326
+        },
+        {
+          "id": "P37-H8-link-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 259.8982109994315,
+          "residualMm": 236.94718394850437
+        },
+        {
+          "id": "P37-H22-head-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 283.1919860918368,
+          "residualMm": 259.7486520365138
+        },
+        {
+          "id": "P37-H22-head-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 283.4508622294671,
+          "residualMm": 259.75044486920456
+        },
+        {
+          "id": "P37-H12-duct-edge-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 287.30735365826314,
+          "residualMm": 264.35632660733603
+        },
+        {
+          "id": "P37-H22-head-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 305.8264739623779,
+          "residualMm": 278.577404475732
+        },
+        {
+          "id": "P37-H22-head-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 306.94228859021024,
+          "residualMm": 279.52196983172416
+        },
+        {
+          "id": "P37-H12-duct-edge-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 303.09987890362834,
+          "residualMm": 280.14885185270117
+        },
+        {
+          "id": "P37-H22-head-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 310.8410562342173,
+          "residualMm": 287.4402100247819
+        },
+        {
+          "id": "P37-H22-head-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 311.07764045512425,
+          "residualMm": 287.4418359464653
+        },
+        {
+          "id": "P37-H22-head-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 320.98199515611884,
+          "residualMm": 293.9042687230891
+        },
+        {
+          "id": "P37-H22-head-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 322.0468848804587,
+          "residualMm": 294.80134053085646
+        },
+        {
+          "id": "P37-H12-duct-edge-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 334.6849293943586,
+          "residualMm": 311.7339023434315
+        },
+        {
+          "id": "P37-H12-duct-edge-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 350.47745463972376,
+          "residualMm": 327.52642758879665
+        },
+        {
+          "id": "P37-H8-link-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 357.0595566080226,
+          "residualMm": 336.2244359412028
+        }
+      ],
+      "minimum": {
+        "id": "P37-H12-vertical-west",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": 2.999998999999999,
+        "residualMm": -16
+      },
+      "concreteEnvelopeFits": true,
+      "authoredTrialStockClear": false,
+      "fullActualCageAndDevelopmentAccepted": false,
+      "structuralAdequacyAccepted": false
+    },
+    "earlierIndependentElevation": {
+      "schema": "str-court-east-grid-transition/1",
+      "scope": "one uninterrupted H20 centreline, matching retained concrete and authored trial cage geometry; no actual grid bar inventory, bond, strength or site admission",
+      "candidate": {
+        "id": "continuous-H20-grid-elevation-transition",
+        "startX": 6450,
+        "endX": 9120,
+        "y": 8052,
+        "zWest": -610.5,
+        "zEast": -565,
+        "rampStartX": 7955,
+        "rampEndX": 8355,
+        "bendRadius": 200,
+        "diameterMm": 20,
+        "coverMm": 40,
+        "barSettingMm": 10,
+        "formSettingMm": 0
+      },
+      "route": {
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              6450,
+              8052,
+              -610.5
+            ],
+            "b": [
+              7955,
+              8052,
+              -610.5
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              7955,
+              8052,
+              -610.5
+            ],
+            "b": [
+              7979.0345293218315,
+              8052,
+              -609.0506016114733
+            ],
+            "centre": [
+              7955,
+              8052,
+              -410.5
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "sweepRad": 0.12046378747635247
+          },
+          {
+            "kind": "line",
+            "a": [
+              7979.0345293218315,
+              8052,
+              -609.0506016114733
+            ],
+            "b": [
+              8330.965470678168,
+              8052,
+              -566.4493983885267
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              8330.965470678168,
+              8052,
+              -566.4493983885267
+            ],
+            "b": [
+              8355,
+              8052,
+              -565
+            ],
+            "centre": [
+              8355,
+              8052,
+              -765
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "sweepRad": 0.12046378747635247
+          },
+          {
+            "kind": "line",
+            "a": [
+              8355,
+              8052,
+              -565
+            ],
+            "b": [
+              9120,
+              8052,
+              -565
+            ]
+          }
+        ],
+        "slope": 0.12104989421720731,
+        "bendAngleDeg": 6.902066606555899,
+        "lateralShiftMm": 0,
+        "verticalRiseMm": 45.5
+      },
+      "assemblyTrial": {
+        "order": [
+          "shape the H20 transition on the same P37 jig before closing its local loops",
+          "locate both fixed R200 transitions and long arms with a common template; gauge crossings at 1 mm maximum relative per axis",
+          "lower the preassembled cage+bar within open cap/beam forms; keep H20 above shaft cut-off",
+          "place separate anchor module down from above after cage alignment; independent opposition retained",
+          "complete the actual P30 cage and retained beam arm bars only after their real inventory and assembly trial are issued"
+        ],
+        "preclosureCoJigRequired": false,
+        "clearanceAgainstHistoricalP30VerticalSweep": [
+          {
+            "id": "P30-historical-H22-0",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-3",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-4",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-7",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-1",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-2",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-5",
+            "residualMm": 91.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-6",
+            "residualMm": 91.26701308409099
+          }
+        ],
+        "aboveShaftCutoffMm": 129.5,
+        "noThreadingBentBarThroughClosedHoops": true,
+        "completeActualAssemblyAndClosureQualified": false
+      },
+      "westLowTie": {
+        "a": [
+          4500,
+          8050
+        ],
+        "b": [
+          7500,
+          8050
+        ],
+        "start": "loggia-W",
+        "end": "loggia-E",
+        "width": 600,
+        "z": [
+          -750,
+          -550
+        ]
+      },
+      "eastRearArm": {
+        "a": [
+          7500,
+          8290
+        ],
+        "b": [
+          11667.5,
+          8290
+        ],
+        "start": "loggia-E",
+        "end": "outer-E",
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ]
+      },
+      "localRearFormComparison": null,
+      "commonCapsXY": [
+        [
+          7200,
+          7750,
+          7800,
+          8350
+        ],
+        [
+          7770,
+          7725,
+          8370,
+          8375
+        ]
+      ],
+      "coverEnvelopeRadiusMm": 60,
+      "coverReserveMm": {
+        "west": 0.5,
+        "commonCaps": 79.5,
+        "east": 1.0127336036671295
+      },
+      "eastSeamAdverseCentrelineMinZ": -568.9872663963329,
+      "eastSeamAdverseCentrelineYRange": [
+        8051.995521151256,
+        8052.004478848744
+      ],
+      "westAndEastStraightBeyondCapsMm": [
+        750,
+        750
+      ],
+      "independentCrossingReserve": [
+        {
+          "id": "P37-H8-link-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": -6.49686912807441,
+          "residualMm": -14.090690170830698
+        },
+        {
+          "id": "rod-stub",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 23.1335126523794,
+          "residualMm": -5.150758595082502
+        },
+        {
+          "id": "P37-H12-vertical-east",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 22.409308829169305,
+          "residualMm": 2.4093088291693014
+        },
+        {
+          "id": "P37-H12-vertical-west",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 22.499999000000003,
+          "residualMm": 2.499998999999999
+        },
+        {
+          "id": "lower-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 27.020264720825537,
+          "residualMm": 5.5
+        },
+        {
+          "id": "P37-H22-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 5.983478342731697
+        },
+        {
+          "id": "P37-H22-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 5.983478342731697
+        },
+        {
+          "id": "P37-H22-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 9.983478342731697
+        },
+        {
+          "id": "P37-H22-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 9.983478342731697
+        },
+        {
+          "id": "P30-historical-H22-0",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-3",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-4",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P30-historical-H22-7",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P37-H12-cap-lower",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 38.499999,
+          "residualMm": 18.499999000000003
+        },
+        {
+          "id": "plate",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 45.5,
+          "residualMm": 25.5
+        },
+        {
+          "id": "P37-H8-link-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 66.95443656289872,
+          "residualMm": 44.69592346956819
+        },
+        {
+          "id": "upper-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 66.22663576467218,
+          "residualMm": 45.5
+        },
+        {
+          "id": "P37-H8-link-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 76.1095341574875,
+          "residualMm": 55.409308829169305
+        },
+        {
+          "id": "P37-H12-cap-upper",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 89.84609690483954,
+          "residualMm": 67.58758381150903
+        },
+        {
+          "id": "P37-H22-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 75.25657916144462
+        },
+        {
+          "id": "P37-H22-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 75.25657916144462
+        },
+        {
+          "id": "P37-H22-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 79.25657916144462
+        },
+        {
+          "id": "P37-H22-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 79.25657916144462
+        },
+        {
+          "id": "P30-historical-H22-1",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-2",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-5",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-6",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P37-H8-link-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 166.22973736863537,
+          "residualMm": 143.97122427530488
+        },
+        {
+          "id": "P37-H8-link-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 175.4381214868694,
+          "residualMm": 155.4093088291693
+        },
+        {
+          "id": "lower-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 200.5,
+          "residualMm": 180.5
+        },
+        {
+          "id": "upper-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 220.5,
+          "residualMm": 200.5
+        },
+        {
+          "id": "P37-H8-link-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 260.54127313408526,
+          "residualMm": 238.28276004075474
+        },
+        {
+          "id": "P37-H8-link-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 275.499999,
+          "residualMm": 255.40930882916928
+        },
+        {
+          "id": "P37-H12-duct-edge-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 278.78185412842157,
+          "residualMm": 256.5233410350911
+        },
+        {
+          "id": "P37-H22-head-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 284.4372369755528,
+          "residualMm": 261.68850245064954
+        },
+        {
+          "id": "P37-H22-head-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 284.69501921908983,
+          "residualMm": 261.6902824826354
+        },
+        {
+          "id": "P37-H12-duct-edge-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 294.66590225733944,
+          "residualMm": 272.407389164009
+        },
+        {
+          "id": "P37-H22-head-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 304.3380455852377,
+          "residualMm": 277.7452793811866
+        },
+        {
+          "id": "P37-H22-head-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 305.4591249966286,
+          "residualMm": 278.6925673574723
+        },
+        {
+          "id": "P37-H22-head-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 305.1363522757966,
+          "residualMm": 282.4198655015611
+        },
+        {
+          "id": "P37-H22-head-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 305.37721598180934,
+          "residualMm": 282.4215193373577
+        },
+        {
+          "id": "P37-H22-head-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 315.675096957497,
+          "residualMm": 289.2141557752056
+        },
+        {
+          "id": "P37-H22-head-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 316.75728212170975,
+          "residualMm": 290.1252466180753
+        },
+        {
+          "id": "P37-H12-duct-edge-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 326.4339985151752,
+          "residualMm": 304.1754854218447
+        },
+        {
+          "id": "P37-H12-duct-edge-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 342.3180466440931,
+          "residualMm": 320.0595335507626
+        },
+        {
+          "id": "P37-H8-link-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 375.499999,
+          "residualMm": 355.4114454856467
+        }
+      ],
+      "minimum": {
+        "id": "P37-H8-link-4",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          20,
+          20,
+          20
+        ],
+        "nominalSurfaceMm": -6.49686912807441,
+        "residualMm": -14.090690170830698
+      },
+      "concreteEnvelopeFits": true,
+      "authoredTrialStockClear": false,
+      "fullActualCageAndDevelopmentAccepted": false,
+      "structuralAdequacyAccepted": false
+    },
+    "independentForms": {
+      "schema": "str-court-east-grid-transition/1",
+      "scope": "one uninterrupted H20 centreline, matching retained concrete and authored trial cage geometry; no actual grid bar inventory, bond, strength or site admission",
+      "candidate": {
+        "id": "independently-set-rear-form",
+        "startX": 6450,
+        "endX": 9120,
+        "y": 8052,
+        "zWest": -630,
+        "zEast": -565,
+        "rampStartX": 7898,
+        "rampEndX": 8330,
+        "bendRadius": 200,
+        "diameterMm": 20,
+        "coverMm": 40,
+        "barSettingMm": 10,
+        "formSettingMm": 10,
+        "coJigP37": true
+      },
+      "route": {
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              6450,
+              8052,
+              -630
+            ],
+            "b": [
+              7898,
+              8052,
+              -630
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              7898,
+              8052,
+              -630
+            ],
+            "b": [
+              7930.103704942207,
+              8052,
+              -627.4065655670645
+            ],
+            "centre": [
+              7898,
+              8052,
+              -430
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "sweepRad": 0.16121596738147714
+          },
+          {
+            "kind": "line",
+            "a": [
+              7930.103704942207,
+              8052,
+              -627.4065655670645
+            ],
+            "b": [
+              8297.896295057793,
+              8052,
+              -567.5934344329355
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              8297.896295057793,
+              8052,
+              -567.5934344329355
+            ],
+            "b": [
+              8330,
+              8052,
+              -565
+            ],
+            "centre": [
+              8330,
+              8052,
+              -765
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "sweepRad": 0.16121596738147714
+          },
+          {
+            "kind": "line",
+            "a": [
+              8330,
+              8052,
+              -565
+            ],
+            "b": [
+              9120,
+              8052,
+              -565
+            ]
+          }
+        ],
+        "slope": 0.16262734144625218,
+        "bendAngleDeg": 9.236994521077387,
+        "lateralShiftMm": 0,
+        "verticalRiseMm": 65
+      },
+      "assemblyTrial": {
+        "order": [
+          "shape the H20 transition on the same P37 jig before closing its local loops",
+          "locate both fixed R200 transitions and long arms with a common template; gauge crossings at 1 mm maximum relative per axis",
+          "lower the preassembled cage+bar within open cap/beam forms; keep H20 above shaft cut-off",
+          "place separate anchor module down from above after cage alignment; independent opposition retained",
+          "complete the actual P30 cage and retained beam arm bars only after their real inventory and assembly trial are issued"
+        ],
+        "preclosureCoJigRequired": true,
+        "clearanceAgainstHistoricalP30VerticalSweep": [
+          {
+            "id": "P30-historical-H22-0",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-3",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-4",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-7",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-1",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-2",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-5",
+            "residualMm": 91.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-6",
+            "residualMm": 91.26701308409099
+          }
+        ],
+        "aboveShaftCutoffMm": 110,
+        "noThreadingBentBarThroughClosedHoops": true,
+        "completeActualAssemblyAndClosureQualified": false
+      },
+      "westLowTie": {
+        "a": [
+          4500,
+          8050
+        ],
+        "b": [
+          7500,
+          8050
+        ],
+        "start": "loggia-W",
+        "end": "loggia-E",
+        "width": 600,
+        "z": [
+          -750,
+          -550
+        ]
+      },
+      "eastRearArm": {
+        "a": [
+          7500,
+          8290
+        ],
+        "b": [
+          11667.5,
+          8290
+        ],
+        "start": "loggia-E",
+        "end": "outer-E",
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ]
+      },
+      "localRearFormComparison": null,
+      "commonCapsXY": [
+        [
+          7200,
+          7750,
+          7800,
+          8350
+        ],
+        [
+          7770,
+          7725,
+          8370,
+          8375
+        ]
+      ],
+      "coverEnvelopeRadiusMm": 70,
+      "coverReserveMm": {
+        "west": 10,
+        "commonCaps": 50,
+        "east": -8.00451223791788
+      },
+      "eastSeamAdverseCentrelineMinZ": -567.270316142067,
+      "eastSeamAdverseCentrelineYRange": [
+        8051.995487762082,
+        8052.004512237918
+      ],
+      "westAndEastStraightBeyondCapsMm": [
+        750,
+        750
+      ],
+      "independentCrossingReserve": [
+        {
+          "id": "P37-H12-vertical-west",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 2.999998999999999,
+          "residualMm": 1.999998999999999
+        },
+        {
+          "id": "P37-H8-link-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 3.2174795711974618,
+          "residualMm": 2.0699282186511034
+        },
+        {
+          "id": "P37-H12-vertical-east",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 9.309744204464575,
+          "residualMm": 8.162192851918213
+        },
+        {
+          "id": "P30-historical-H22-0",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-3",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "rod-stub",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 38.568335155298115,
+          "residualMm": 11.651308193064867
+        },
+        {
+          "id": "P30-historical-H22-4",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P30-historical-H22-7",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P37-H12-cap-lower",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 18.999999000000003,
+          "residualMm": 17.999999000000003
+        },
+        {
+          "id": "lower-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 45.84883359462908,
+          "residualMm": 23.395679277378306
+        },
+        {
+          "id": "P37-H22-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 24.9834783427317
+        },
+        {
+          "id": "P37-H22-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 24.9834783427317
+        },
+        {
+          "id": "P37-H22-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 28.9834783427317
+        },
+        {
+          "id": "P37-H22-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 28.9834783427317
+        },
+        {
+          "id": "plate",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 62.286896353386794,
+          "residualMm": 39.33586930245954
+        },
+        {
+          "id": "upper-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 85.41882003064578,
+          "residualMm": 63.03524150519078
+        },
+        {
+          "id": "P37-H8-link-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 64.83233999592673,
+          "residualMm": 63.68478864338037
+        },
+        {
+          "id": "P37-H8-link-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 67.42680957154367,
+          "residualMm": 66.27925821899731
+        },
+        {
+          "id": "P37-H12-cap-upper",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 87.08546959182556,
+          "residualMm": 85.9303750648021
+        },
+        {
+          "id": "P30-historical-H22-1",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-2",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-5",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-6",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P37-H22-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 94.25657916144462
+        },
+        {
+          "id": "P37-H22-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 94.25657916144462
+        },
+        {
+          "id": "P37-H22-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 98.25657916144462
+        },
+        {
+          "id": "P37-H22-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 98.25657916144462
+        },
+        {
+          "id": "P37-H8-link-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 160.81001876731972,
+          "residualMm": 159.66381132263322
+        },
+        {
+          "id": "P37-H8-link-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 166.13009235507587,
+          "residualMm": 164.98254100252953
+        },
+        {
+          "id": "lower-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 217.28346622674962,
+          "residualMm": 194.3324391758225
+        },
+        {
+          "id": "upper-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 237.02412278345616,
+          "residualMm": 214.07309573252903
+        },
+        {
+          "id": "P37-H8-link-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 257.99891609436634,
+          "residualMm": 256.9213274372003
+        },
+        {
+          "id": "P37-H8-link-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 259.8982109994315,
+          "residualMm": 258.75065964688514
+        },
+        {
+          "id": "P37-H22-head-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 283.1919860918368,
+          "residualMm": 281.98992242651747
+        },
+        {
+          "id": "P37-H22-head-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 283.4508622294671,
+          "residualMm": 282.23617612024964
+        },
+        {
+          "id": "P37-H12-duct-edge-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 287.30735365826314,
+          "residualMm": 286.1598023057168
+        },
+        {
+          "id": "P37-H12-duct-edge-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 303.09987890362834,
+          "residualMm": 301.95232755108196
+        },
+        {
+          "id": "P37-H22-head-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 305.8264739623779,
+          "residualMm": 304.45010555476495
+        },
+        {
+          "id": "P37-H22-head-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 306.94228859021024,
+          "residualMm": 305.55811116923354
+        },
+        {
+          "id": "P37-H22-head-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 310.8410562342173,
+          "residualMm": 309.64355536442315
+        },
+        {
+          "id": "P37-H22-head-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 311.07764045512425,
+          "residualMm": 309.8685203654009
+        },
+        {
+          "id": "P37-H22-head-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 320.98199515611884,
+          "residualMm": 319.61416335016105
+        },
+        {
+          "id": "P37-H22-head-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 322.0468848804587,
+          "residualMm": 320.67136150915485
+        },
+        {
+          "id": "P37-H12-duct-edge-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 334.6849293943586,
+          "residualMm": 333.5373780418123
+        },
+        {
+          "id": "P37-H12-duct-edge-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 350.47745463972376,
+          "residualMm": 349.32990328717744
+        },
+        {
+          "id": "P37-H8-link-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 357.0595566080226,
+          "residualMm": 355.99563377654704
+        }
+      ],
+      "minimum": {
+        "id": "P37-H12-vertical-west",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 2.999998999999999,
+        "residualMm": 1.999998999999999
+      },
+      "concreteEnvelopeFits": false,
+      "authoredTrialStockClear": true,
+      "fullActualCageAndDevelopmentAccepted": false,
+      "structuralAdequacyAccepted": false
+    },
+    "obliqueIndependentCover": {
+      "schema": "str-court-east-grid-transition/1",
+      "scope": "one uninterrupted H20 centreline, matching retained concrete and authored trial cage geometry; no actual grid bar inventory, bond, strength or site admission",
+      "candidate": {
+        "id": "oblique-independent-cover-trial",
+        "startX": 6450,
+        "endX": 9120,
+        "y": 8052,
+        "zWest": -630,
+        "zEast": -556,
+        "rampStartX": 7850,
+        "rampEndX": 8335,
+        "bendRadius": 200,
+        "diameterMm": 20,
+        "coverMm": 40,
+        "barSettingMm": 10,
+        "formSettingMm": 10,
+        "coJigP37": true,
+        "yEast": 8063
+      },
+      "route": {
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              6450,
+              8052,
+              -630
+            ],
+            "b": [
+              7850,
+              8052,
+              -630
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              7850,
+              8052,
+              -630
+            ],
+            "b": [
+              7882.649684219946,
+              8052.394489870033,
+              -627.3461590561428
+            ],
+            "centre": [
+              7850,
+              8081.406614437298,
+              -432.173684694538
+            ],
+            "normal": [
+              0,
+              -0.9891315765273101,
+              0.14703307218649203
+            ],
+            "sweepRad": 0.1639823536754048
+          },
+          {
+            "kind": "line",
+            "a": [
+              7882.649684219946,
+              8052.394489870033,
+              -627.3461590561428
+            ],
+            "b": [
+              8302.350315780055,
+              8062.605510129967,
+              -558.6538409438572
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              8302.350315780055,
+              8062.605510129967,
+              -558.6538409438572
+            ],
+            "b": [
+              8335,
+              8063,
+              -556
+            ],
+            "centre": [
+              8335,
+              8033.593385562702,
+              -753.826315305462
+            ],
+            "normal": [
+              0,
+              0.9891315765273101,
+              -0.14703307218649203
+            ],
+            "sweepRad": 0.1639823536754048
+          },
+          {
+            "kind": "line",
+            "a": [
+              8335,
+              8063,
+              -556
+            ],
+            "b": [
+              9120,
+              8063,
+              -556
+            ]
+          }
+        ],
+        "slope": 0.16546817747342638,
+        "bendAngleDeg": 9.395496780222278,
+        "lateralShiftMm": 11,
+        "verticalRiseMm": 74
+      },
+      "assemblyTrial": {
+        "order": [
+          "shape the H20 transition on the same P37 jig before closing its local loops",
+          "locate both fixed R200 transitions and long arms with a common template; gauge crossings at 1 mm maximum relative per axis",
+          "lower the preassembled cage+bar within open cap/beam forms; keep H20 above shaft cut-off",
+          "place separate anchor module down from above after cage alignment; independent opposition retained",
+          "complete the actual P30 cage and retained beam arm bars only after their real inventory and assembly trial are issued"
+        ],
+        "preclosureCoJigRequired": true,
+        "clearanceAgainstHistoricalP30VerticalSweep": [
+          {
+            "id": "P30-historical-H22-0",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-3",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-4",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-7",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-1",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-2",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-5",
+            "residualMm": 91.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-6",
+            "residualMm": 91.26701308409099
+          }
+        ],
+        "aboveShaftCutoffMm": 110,
+        "noThreadingBentBarThroughClosedHoops": true,
+        "completeActualAssemblyAndClosureQualified": false
+      },
+      "westLowTie": {
+        "a": [
+          4500,
+          8050
+        ],
+        "b": [
+          7500,
+          8050
+        ],
+        "start": "loggia-W",
+        "end": "loggia-E",
+        "width": 600,
+        "z": [
+          -750,
+          -550
+        ]
+      },
+      "eastRearArm": {
+        "a": [
+          7500,
+          8290
+        ],
+        "b": [
+          11667.5,
+          8290
+        ],
+        "start": "loggia-E",
+        "end": "outer-E",
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ]
+      },
+      "localRearFormComparison": null,
+      "commonCapsXY": [
+        [
+          7200,
+          7750,
+          7800,
+          8350
+        ],
+        [
+          7770,
+          7725,
+          8370,
+          8375
+        ]
+      ],
+      "coverEnvelopeRadiusMm": 70,
+      "coverReserveMm": {
+        "west": 10,
+        "commonCaps": 50,
+        "east": 0.9614833442485633
+      },
+      "eastSeamAdverseCentrelineMinZ": -559.0385166557514,
+      "eastSeamAdverseCentrelineYRange": [
+        8062.548328605226,
+        8063.004668421477
+      ],
+      "westAndEastStraightBeyondCapsMm": [
+        750,
+        750
+      ],
+      "independentCrossingReserve": [
+        {
+          "id": "P37-H8-link-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": -4.572817284595503,
+          "residualMm": -5.721207312441651
+        },
+        {
+          "id": "P37-H12-vertical-west",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 2.999998999999999,
+          "residualMm": 1.999998999999999
+        },
+        {
+          "id": "rod-stub",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 35.87411381153998,
+          "residualMm": 6.015010398734109
+        },
+        {
+          "id": "P30-historical-H22-0",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-3",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-4",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P30-historical-H22-7",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "lower-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 39.76927715171808,
+          "residualMm": 15.888582810194748
+        },
+        {
+          "id": "P37-H12-vertical-east",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 17.055584315549545,
+          "residualMm": 15.907194287703394
+        },
+        {
+          "id": "P37-H22-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 18.142205597842626,
+          "residualMm": 17.118179326560316
+        },
+        {
+          "id": "P37-H12-cap-lower",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 18.999999000000003,
+          "residualMm": 17.999999000000003
+        },
+        {
+          "id": "P37-H22-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 22.519408229876568,
+          "residualMm": 21.490599172769024
+        },
+        {
+          "id": "plate",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 54.55575223942786,
+          "residualMm": 31.587951682504922
+        },
+        {
+          "id": "P37-H22-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 33.41609765980111,
+          "residualMm": 32.38728860269356
+        },
+        {
+          "id": "P37-H22-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 37.79576991765463,
+          "residualMm": 36.771743646372315
+        },
+        {
+          "id": "upper-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 78.82290807151576,
+          "residualMm": 55.36335575994032
+        },
+        {
+          "id": "P37-H8-link-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 59.404803184189376,
+          "residualMm": 58.25641315634323
+        },
+        {
+          "id": "P37-H8-link-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 72.58971985528737,
+          "residualMm": 71.44132982744124
+        },
+        {
+          "id": "P37-H12-cap-upper",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 79.04727109622303,
+          "residualMm": 77.89888106837687
+        },
+        {
+          "id": "P30-historical-H22-1",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-2",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P37-H22-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 89.07968072939254,
+          "residualMm": 88.05565445811024
+        },
+        {
+          "id": "P37-H22-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 91.4624426254382,
+          "residualMm": 90.43841635415589
+        },
+        {
+          "id": "P30-historical-H22-5",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-6",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P37-H22-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 102.98074896386532,
+          "residualMm": 101.95672269258303
+        },
+        {
+          "id": "P37-H22-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 105.36351085991099,
+          "residualMm": 104.33948458862868
+        },
+        {
+          "id": "P37-H8-link-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 158.09173555855347,
+          "residualMm": 156.94334553070735
+        },
+        {
+          "id": "P37-H8-link-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 168.6066244259791,
+          "residualMm": 167.45823439813293
+        },
+        {
+          "id": "lower-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 209.53950622097355,
+          "residualMm": 186.5717056640505
+        },
+        {
+          "id": "upper-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 229.2768926958464,
+          "residualMm": 206.30909213892335
+        },
+        {
+          "id": "P37-H8-link-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 251.84432131419936,
+          "residualMm": 250.6959312863532
+        },
+        {
+          "id": "P37-H8-link-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 264.6235289966708,
+          "residualMm": 263.4751389688247
+        },
+        {
+          "id": "P37-H22-head-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 274.7240115083284,
+          "residualMm": 273.551575440841
+        },
+        {
+          "id": "P37-H22-head-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 276.27611481662393,
+          "residualMm": 275.0306762149691
+        },
+        {
+          "id": "P37-H12-duct-edge-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 279.4813581834949,
+          "residualMm": 278.3329681556487
+        },
+        {
+          "id": "P37-H12-duct-edge-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 295.2712673633931,
+          "residualMm": 294.122877335547
+        },
+        {
+          "id": "P37-H22-head-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 295.980272601545,
+          "residualMm": 294.6102517143041
+        },
+        {
+          "id": "P37-H22-head-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 301.71316634614857,
+          "residualMm": 300.31494517833767
+        },
+        {
+          "id": "P37-H22-head-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 302.7022734511233,
+          "residualMm": 301.5190428680439
+        },
+        {
+          "id": "P37-H22-head-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 303.6219897526544,
+          "residualMm": 302.3959587567923
+        },
+        {
+          "id": "P37-H22-head-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 311.87659608428686,
+          "residualMm": 310.51044593437524
+        },
+        {
+          "id": "P37-H22-head-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 316.0777689999589,
+          "residualMm": 314.69244366248137
+        },
+        {
+          "id": "P37-H12-duct-edge-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 326.85108572318967,
+          "residualMm": 325.7026956953435
+        },
+        {
+          "id": "P37-H12-duct-edge-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 342.6409949030879,
+          "residualMm": 341.49260487524174
+        },
+        {
+          "id": "P37-H8-link-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 362.0655151733654,
+          "residualMm": 360.93964857439335
+        }
+      ],
+      "minimum": {
+        "id": "P37-H8-link-4",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": -4.572817284595503,
+        "residualMm": -5.721207312441651
+      },
+      "concreteEnvelopeFits": true,
+      "authoredTrialStockClear": false,
+      "fullActualCageAndDevelopmentAccepted": false,
+      "structuralAdequacyAccepted": false
+    }
+  },
+  "proposedLocalRearForm": {
+    "comparison": {
+      "schema": "str-court-east-grid-transition/1",
+      "scope": "one uninterrupted H20 centreline, matching retained concrete and authored trial cage geometry; no actual grid bar inventory, bond, strength or site admission",
+      "candidate": {
+        "id": "proposed-local-rear-form-enlargement",
+        "startX": 6450,
+        "endX": 9120,
+        "y": 8052,
+        "zWest": -630,
+        "zEast": -565,
+        "rampStartX": 7898,
+        "rampEndX": 8330,
+        "bendRadius": 200,
+        "diameterMm": 20,
+        "coverMm": 40,
+        "barSettingMm": 10,
+        "formSettingMm": 10,
+        "coJigP37": true,
+        "localRearSouthAdditionMm": 10,
+        "localRearBottomAdditionMm": 10,
+        "localRearNorthFaceMm": 8125,
+        "localRearX0": 8300,
+        "localRearX1": 9200
+      },
+      "route": {
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              6450,
+              8052,
+              -630
+            ],
+            "b": [
+              7898,
+              8052,
+              -630
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              7898,
+              8052,
+              -630
+            ],
+            "b": [
+              7930.103704942207,
+              8052,
+              -627.4065655670645
+            ],
+            "centre": [
+              7898,
+              8052,
+              -430
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "sweepRad": 0.16121596738147714
+          },
+          {
+            "kind": "line",
+            "a": [
+              7930.103704942207,
+              8052,
+              -627.4065655670645
+            ],
+            "b": [
+              8297.896295057793,
+              8052,
+              -567.5934344329355
+            ]
+          },
+          {
+            "kind": "arc",
+            "a": [
+              8297.896295057793,
+              8052,
+              -567.5934344329355
+            ],
+            "b": [
+              8330,
+              8052,
+              -565
+            ],
+            "centre": [
+              8330,
+              8052,
+              -765
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "sweepRad": 0.16121596738147714
+          },
+          {
+            "kind": "line",
+            "a": [
+              8330,
+              8052,
+              -565
+            ],
+            "b": [
+              9120,
+              8052,
+              -565
+            ]
+          }
+        ],
+        "slope": 0.16262734144625218,
+        "bendAngleDeg": 9.236994521077387,
+        "lateralShiftMm": 0,
+        "verticalRiseMm": 65
+      },
+      "assemblyTrial": {
+        "order": [
+          "shape the H20 transition on the same P37 jig before closing its local loops",
+          "locate both fixed R200 transitions and long arms with a common template; gauge crossings at 1 mm maximum relative per axis",
+          "lower the preassembled cage+bar within open cap/beam forms; keep H20 above shaft cut-off",
+          "place separate anchor module down from above after cage alignment; independent opposition retained",
+          "complete the actual P30 cage and retained beam arm bars only after their real inventory and assembly trial are issued"
+        ],
+        "preclosureCoJigRequired": true,
+        "clearanceAgainstHistoricalP30VerticalSweep": [
+          {
+            "id": "P30-historical-H22-0",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-3",
+            "residualMm": 10.958362963477494
+          },
+          {
+            "id": "P30-historical-H22-4",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-7",
+            "residualMm": 14.958362963477498
+          },
+          {
+            "id": "P30-historical-H22-1",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-2",
+            "residualMm": 87.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-5",
+            "residualMm": 91.26701308409099
+          },
+          {
+            "id": "P30-historical-H22-6",
+            "residualMm": 91.26701308409099
+          }
+        ],
+        "aboveShaftCutoffMm": 110,
+        "noThreadingBentBarThroughClosedHoops": true,
+        "completeActualAssemblyAndClosureQualified": false
+      },
+      "westLowTie": {
+        "a": [
+          4500,
+          8050
+        ],
+        "b": [
+          7500,
+          8050
+        ],
+        "start": "loggia-W",
+        "end": "loggia-E",
+        "width": 600,
+        "z": [
+          -750,
+          -550
+        ]
+      },
+      "eastRearArm": {
+        "a": [
+          7500,
+          8290
+        ],
+        "b": [
+          11667.5,
+          8290
+        ],
+        "start": "loggia-E",
+        "end": "outer-E",
+        "width": 600,
+        "z": [
+          -630,
+          -180
+        ]
+      },
+      "localRearFormComparison": [
+        8300,
+        7980,
+        -640,
+        9200,
+        8125,
+        -180
+      ],
+      "commonCapsXY": [
+        [
+          7200,
+          7750,
+          7800,
+          8350
+        ],
+        [
+          7770,
+          7725,
+          8370,
+          8375
+        ]
+      ],
+      "coverEnvelopeRadiusMm": 70,
+      "coverReserveMm": {
+        "west": 10,
+        "commonCaps": 50,
+        "east": 1.9954877620821208
+      },
+      "eastSeamAdverseCentrelineMinZ": -567.270316142067,
+      "eastSeamAdverseCentrelineYRange": [
+        8051.995487762082,
+        8052.004512237918
+      ],
+      "westAndEastStraightBeyondCapsMm": [
+        750,
+        750
+      ],
+      "independentCrossingReserve": [
+        {
+          "id": "P37-H12-vertical-west",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 2.999998999999999,
+          "residualMm": 1.999998999999999
+        },
+        {
+          "id": "P37-H8-link-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 3.2174795711974618,
+          "residualMm": 2.0699282186511034
+        },
+        {
+          "id": "P37-H12-vertical-east",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 9.309744204464575,
+          "residualMm": 8.162192851918213
+        },
+        {
+          "id": "P30-historical-H22-0",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "P30-historical-H22-3",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 30.958362963477498,
+          "residualMm": 10.958362963477494
+        },
+        {
+          "id": "rod-stub",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 38.568335155298115,
+          "residualMm": 11.651308193064867
+        },
+        {
+          "id": "P30-historical-H22-4",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P30-historical-H22-7",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 34.9583629634775,
+          "residualMm": 14.958362963477498
+        },
+        {
+          "id": "P37-H12-cap-lower",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 18.999999000000003,
+          "residualMm": 17.999999000000003
+        },
+        {
+          "id": "lower-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 45.84883359462908,
+          "residualMm": 23.395679277378306
+        },
+        {
+          "id": "P37-H22-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 24.9834783427317
+        },
+        {
+          "id": "P37-H22-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 25.9834783427317,
+          "residualMm": 24.9834783427317
+        },
+        {
+          "id": "P37-H22-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 28.9834783427317
+        },
+        {
+          "id": "P37-H22-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 29.9834783427317,
+          "residualMm": 28.9834783427317
+        },
+        {
+          "id": "plate",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 62.286896353386794,
+          "residualMm": 39.33586930245954
+        },
+        {
+          "id": "upper-nut",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 85.41882003064578,
+          "residualMm": 63.03524150519078
+        },
+        {
+          "id": "P37-H8-link-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 64.83233999592673,
+          "residualMm": 63.68478864338037
+        },
+        {
+          "id": "P37-H8-link-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 67.42680957154367,
+          "residualMm": 66.27925821899731
+        },
+        {
+          "id": "P37-H12-cap-upper",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 87.08546959182556,
+          "residualMm": 85.9303750648021
+        },
+        {
+          "id": "P30-historical-H22-1",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-2",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 107.26701308409099,
+          "residualMm": 87.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-5",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P30-historical-H22-6",
+          "groupId": "P30-comparison",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 111.26701308409099,
+          "residualMm": 91.26701308409099
+        },
+        {
+          "id": "P37-H22-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 94.25657916144462
+        },
+        {
+          "id": "P37-H22-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 95.25657916144462,
+          "residualMm": 94.25657916144462
+        },
+        {
+          "id": "P37-H22-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 98.25657916144462
+        },
+        {
+          "id": "P37-H22-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 99.25657916144462,
+          "residualMm": 98.25657916144462
+        },
+        {
+          "id": "P37-H8-link-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 160.81001876731972,
+          "residualMm": 159.66381132263322
+        },
+        {
+          "id": "P37-H8-link-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 166.13009235507587,
+          "residualMm": 164.98254100252953
+        },
+        {
+          "id": "lower-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 217.28346622674962,
+          "residualMm": 194.3324391758225
+        },
+        {
+          "id": "upper-duct",
+          "groupId": "anchor-module",
+          "requiredRelativeSetoutXYZMm": [
+            20,
+            20,
+            20
+          ],
+          "nominalSurfaceMm": 237.02412278345616,
+          "residualMm": 214.07309573252903
+        },
+        {
+          "id": "P37-H8-link-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 257.99891609436634,
+          "residualMm": 256.9213274372003
+        },
+        {
+          "id": "P37-H8-link-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 259.8982109994315,
+          "residualMm": 258.75065964688514
+        },
+        {
+          "id": "P37-H22-head-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 283.1919860918368,
+          "residualMm": 281.98992242651747
+        },
+        {
+          "id": "P37-H22-head-7",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 283.4508622294671,
+          "residualMm": 282.23617612024964
+        },
+        {
+          "id": "P37-H12-duct-edge-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 287.30735365826314,
+          "residualMm": 286.1598023057168
+        },
+        {
+          "id": "P37-H12-duct-edge-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 303.09987890362834,
+          "residualMm": 301.95232755108196
+        },
+        {
+          "id": "P37-H22-head-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 305.8264739623779,
+          "residualMm": 304.45010555476495
+        },
+        {
+          "id": "P37-H22-head-6",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 306.94228859021024,
+          "residualMm": 305.55811116923354
+        },
+        {
+          "id": "P37-H22-head-3",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 310.8410562342173,
+          "residualMm": 309.64355536442315
+        },
+        {
+          "id": "P37-H22-head-4",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 311.07764045512425,
+          "residualMm": 309.8685203654009
+        },
+        {
+          "id": "P37-H22-head-2",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 320.98199515611884,
+          "residualMm": 319.61416335016105
+        },
+        {
+          "id": "P37-H22-head-5",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 322.0468848804587,
+          "residualMm": 320.67136150915485
+        },
+        {
+          "id": "P37-H12-duct-edge-1",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 334.6849293943586,
+          "residualMm": 333.5373780418123
+        },
+        {
+          "id": "P37-H12-duct-edge-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 350.47745463972376,
+          "residualMm": 349.32990328717744
+        },
+        {
+          "id": "P37-H8-link-0",
+          "groupId": "P37-cage",
+          "requiredRelativeSetoutXYZMm": [
+            1,
+            1,
+            1
+          ],
+          "nominalSurfaceMm": 357.0595566080226,
+          "residualMm": 355.99563377654704
+        }
+      ],
+      "minimum": {
+        "id": "P37-H12-vertical-west",
+        "groupId": "P37-cage",
+        "requiredRelativeSetoutXYZMm": [
+          1,
+          1,
+          1
+        ],
+        "nominalSurfaceMm": 2.999998999999999,
+        "residualMm": 1.999998999999999
+      },
+      "concreteEnvelopeFits": true,
+      "authoredTrialStockClear": true,
+      "fullActualCageAndDevelopmentAccepted": false,
+      "structuralAdequacyAccepted": false
+    },
+    "dryStock": {
+      "entireAddedGridStockM3": 0.003206,
+      "addedGridStockBelowSlabM3": 0.002246,
+      "overlapsRetainedGrid": [
+        "spine",
+        "rear-E",
+        "P37",
+        "P44"
+      ],
+      "anchorAndDuctXGapMm": 375,
+      "newLowestPlaneUnchanged": true,
+      "topBelowGroundFflMm": 180,
+      "warmSlabUnionAndDrySealQualified": false,
+      "actualServicesAndHeaveLocalClearancesQualified": false,
+      "scope": "grid-only common union, no double count of existing spine/P44 concrete, not full slab or concrete quantity; new form entirely below FFL and outside anchor/duct plan, actual dry services/heave/geotechnical implementation held"
+    },
+    "adopted": false
+  },
+  "holds": [
+    "co-jig a new H20 geometric reservation only; actual retained beam/cap/slab bar inventory is unbound",
+    "straight continuation 750 is comparative space only, not development resistance",
+    "actual loop fabrication/closure, placement and tension anchorage must be qualified",
+    "no concrete, steel, site or member strength inferred"
+  ]
+}
