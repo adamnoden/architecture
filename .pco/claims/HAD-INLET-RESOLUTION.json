@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T02:13:54.000Z",
-  "heartbeatAt": "2026-12-26T02:22:24.000Z",
-  "expiresAt": "2026-12-26T06:22:24.000Z",
+  "heartbeatAt": "2026-12-26T03:19:11.000Z",
+  "expiresAt": "2026-12-26T07:19:11.000Z",
   "branch": "work/had-inlet-wet-terminal-g107-20261226",
   "note": "Explicit HAD recovery from released G106. Verify all 31 detached pavilion and wet-terminal evidence files. Retain physical holds.",
   "predecessor": {
@@ -35,7 +35,7 @@
   },
   "pr": 1884,
   "checkpoint": {
-    "evidence": "PR #1884 636d21be on 4626a8d9. 31 exact additions and 100 external pins. HAD 192/192, 38 focused, native write/check, source audit, preflight and TS passed. Route rejected.",
+    "evidence": "PR #1884 exact 636d21be, independent scope PASS and companion 51883352509 green. Five green in 51883352527, full health running. No physical closure.",
     "next": "All protected checks, independent review, immediate fresh canonical preflight and expected-head merge, then handoff only. Retain physical holds."
   }
 }
