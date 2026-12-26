@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 110,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "27dc400c-b2e5-4d60-88ed-a1df7270c474",
   "holder": {
     "kind": "codex",
     "label": "had-south-service-route-20261226"
   },
   "claimedAt": "2026-12-26T15:38:37.322Z",
-  "heartbeatAt": "2026-12-26T16:04:21.758Z",
-  "expiresAt": "2026-12-26T17:34:21.758Z",
+  "heartbeatAt": "2026-12-26T16:05:01.093Z",
+  "expiresAt": "2026-12-26T16:05:01.093Z",
   "branch": "work/had-south-service-route-20261226",
   "note": "Owner-directed G109 southern service route follow-up from exact 77a457e5; fixed bay, RWT and independent pedestrian structure; no competing protected run or merge.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "f06144a90c242d9a750fdc77e29f429190977378; tree e9cf84565a1327e8ffdd58893843b25befad3e02; 32 final focused tests, 61 initial combined, source-fed write/check and typecheck pass; issue #1477 comment 8097301397",
     "next": "Move indoor service reservation outside retained fan operation; qualify actual small fitted renewal module, support/capture and separately dry access; Wick review before any integration",
     "blocker": "Full gauge renewals negative, stationary-tail and fan-worker clash, platform/escape overlap, real independent site/receiving/fittings/load not evidenced; no operational acceptance"
-  }
+  },
+  "releasedAt": "2026-12-26T16:05:01.093Z",
+  "releaseReason": "handoff"
 }
