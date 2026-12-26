@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 43,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7ebf7efe-dbff-4cd4-911a-e635165e7867",
   "holder": {
     "kind": "chatgpt",
     "label": "giga-ias-dry-niche-20261226"
   },
   "claimedAt": "2026-12-26T16:04:12.698Z",
-  "heartbeatAt": "2026-12-26T16:42:35.767Z",
-  "expiresAt": "2026-12-26T17:27:35.767Z",
+  "heartbeatAt": "2026-12-26T16:43:07.854Z",
+  "expiresAt": "2026-12-26T16:43:07.854Z",
   "branch": "work/giga-ias-dry-niche-20261226",
   "note": "Owner-directed dry service niche alternative; preserve stair, prior binding and protected gate",
   "predecessor": {
@@ -39,5 +39,7 @@
     "evidence": "Remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec, parent main 77a457e5; fetched exact tree diff empty. Receipt abe65cb438bec4fbaed0dccb9fe77ed6864fcfa4d70e685cdc4c4fb65ac7fe7e, 27 hashes verified, 15/15 native-backed tests, byte-equal redraw/replay, typecheck, repo integrity, inventory 0 findings/1 test. Wick/CCR/HAD/STR review requested #1614 comment 8098069133.",
     "next": "Review held +125 Study–Cloak niche; test visible independently supported crossing with remote dry end access and no midpoint worker, actual 3D route/isolation/support/classification; coordinate CCR/HAD/STR before any authoritative source, PR or protected run.",
     "blocker": "Independent dry low worker crossover 185 mm short; actual upstream circuit/route, terminal and fitted door/closure/tools/positive supports unqualified. Preserve stair, stored negatives, 17.5 mm escape, and no physical acceptance."
-  }
+  },
+  "releasedAt": "2026-12-26T16:43:07.854Z",
+  "releaseReason": "handoff"
 }
