@@ -44,24 +44,22 @@
     "crop": "0 0 128 78"
   },
   {
-    "name": "study-fixed",
-    "path": "publication/current/study-fixed.svg",
-    "view": "fixed",
-    "composition": "project/ias/studies/crafted-study-eye-level-day.svg",
-    "sourceSha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
-    "sha256": "a8e70db7a981eb1feefd2bbdd8946809f519b6572dce0dd0875d71315c4bebfc",
-    "printSha256": "9d0c0399a9f5d32a15b7cda70df29dd177a99d57612f2475b046614fbc31e23f",
-    "crop": "0 0 1000 1000"
+    "name": "study-bay-context",
+    "path": "project/ias/studies/crafted-study-eye-level-day.svg",
+    "sha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
+    "composition": "publication/print-edition/study-bay-plates.ts",
+    "sourceSha256": "5dfd8bfcc42abdf17eccc0f186f321004f906e0a830c74925ba519b07eb8cc09",
+    "printSha256": "0f5de0db40c4b1bcf5004165b2538e317ed5fa78dead1bb071752d1afad939a3",
+    "crop": "0 0 138 152"
   },
   {
-    "name": "study-timber",
-    "path": "publication/current/study-timber.svg",
-    "view": "removable",
-    "composition": "project/ias/studies/crafted-study-eye-level-day.svg",
-    "sourceSha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
-    "sha256": "d6e471152dff1d8bef425c37ea0825f5a5ead963f4cc84bf8bd8dad11607a25c",
-    "printSha256": "c7574fea17456e8d8ee645aacaaafc9789e2aabd3ce255cb01fbaae568b4ef31",
-    "crop": "0 0 1000 1000"
+    "name": "study-bay-renewal",
+    "path": "project/ias/studies/crafted-study-eye-level-day.svg",
+    "sha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
+    "composition": "publication/print-edition/study-bay-plates.ts",
+    "sourceSha256": "5dfd8bfcc42abdf17eccc0f186f321004f906e0a830c74925ba519b07eb8cc09",
+    "printSha256": "5db8875e1f65b40bb86d20b1f618fd27f4e4a07a45fb9b26d239f1102d00e3c6",
+    "crop": "0 0 138 152"
   },
   {
     "name": "south-east",
@@ -75,19 +73,21 @@
     "path": "publication/current/ground-plan.svg",
     "sha256": "db4e435dd66644a019080f309e363cef9501828ba6673c70ee7ffab383f16012",
     "omittedLabels": [
-      "scale-label"
+      "scale-label",
+      "north"
     ],
-    "printSha256": "79ebdc720a2511e7893e7d30b046a4c0b69d906ae0e5ba8f1196d17546a618de",
+    "printSha256": "05d51f2d8a77bd12225f8a5a49491d48f7f26f4bff39702b24a6588f834b7496",
+    "composition": "Earlier nominal ground plan; reader-relative Entrance/Garden labels only",
     "crop": "0 0 168 176"
   },
   {
-    "name": "first-plan",
-    "path": "publication/current/first-plan.svg",
-    "sha256": "ec857210538af60dcb46b97c95bd1e406f03dd0dda7fd40f31b9353bd558e6a7",
-    "omittedLabels": [
-      "scale-label"
-    ],
-    "printSha256": "691b9af7249b45317b77d07b30fff313c1fd08b4d013cd83bbabdd1322535c9a",
+    "name": "first-floor-development",
+    "path": "project/had/studies/north-corridor/source.ts",
+    "view": "FIRST-DEVELOPMENT",
+    "sourceSha256": "e4c91089db3cd0cdc94751a07c26080be064612f11e6fb5bd52c8dd9ef8b96b4",
+    "sha256": "df07644942f176dc6c3577346ea4ee6e9f9d103a1b25491d802a808f6ffc04e4",
+    "printSha256": "c86aa7f46bf06f280656ff05a1f9d484a8c21a32ca7a0aabf261bb37805365c7",
+    "composition": "Owner-selected nominal corridor candidate; plan digest e7cbb2f2528d7adbfd01faf8acb3be46094973065b29e77e303e0eed8f8ea98f; stair opening withheld; reader-relative labels and inherited void reservation",
     "crop": "0 0 168 176"
   },
   {

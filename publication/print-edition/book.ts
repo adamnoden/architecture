@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { capturePublicationSourceSnapshot } from '../preparation.js'
+import { studyBaySourcePaths } from './study-bay-plates.js'
 
 type Reader = (path: string) => Buffer
 type Pins = Record<string, {sha256: string; anchors: Record<string, Record<string, string>>}>
@@ -8,13 +9,13 @@ const root = 'publication/print-edition/'
 const chapters = [
   'The Obvious, Eventually', 'The life of a house', 'What should remain', 'Where things meet',
   'When things go wrong', 'The geography of maintenance', 'The occupied room',
-  'Inheriting the house', 'A house in practice', 'Sources'
+  'Inheriting the house', 'A house in practice', 'After the work', 'Sources'
 ]
 const sequence = [
   '1:selective-permanence-platform', '3:designed-interface-functions',
   '3:window-in-place', '3:window-removed', '4:failure-architecture-sequence',
-  '5:maintenance-geography-route', '6:study-fixed', '6:study-timber',
-  '8:south-east', '8:ground-plan', '8:first-plan', '8:principal-section', '8:service-section'
+  '5:maintenance-geography-route', '6:study-bay-context', '6:study-bay-renewal',
+  '8:south-east', '8:ground-plan', '8:first-floor-development', '8:principal-section', '8:service-section'
 ]
 const hash = (s: string) => createHash('sha256').update(s).digest('hex')
 
@@ -37,8 +38,9 @@ export function composeBook(read: Reader = readSource) {
   const local = (file: string) => read(root + file).toString()
   const sources: Pins = JSON.parse(local('sources.json'))
   const files = ['opening.md', 'argument.md', 'closing.md', 'notes.md']
-  const snapshot = capturePublicationSourceSnapshot([...Object.keys(sources),
-    ...[...files, 'book.html', 'theme.css', 'sources.json', 'plates.json'].map(file => root + file)], read)
+  const snapshot = capturePublicationSourceSnapshot([...Object.keys(sources), ...studyBaySourcePaths,
+    'project/had/studies/north-corridor/source.ts', root + 'first-floor-development.ts',
+    ...[...files, 'book.html', 'theme.css', 'sources.json', 'plates.json', 'study-bay-plates.ts'].map(file => root + file)], read)
   const covered = new Set<string>()
   for (const [path, pin] of Object.entries(sources)) {
     const text = read(path).toString()
@@ -85,10 +87,10 @@ export function composeBook(read: Reader = readSource) {
   })
   const contents = leaves.filter(l => l.title)
   if (headings.join('|') !== chapters.join('|') ||
-      contents.map(l => l.chapter).join() !== 'Preface,1,2,3,4,5,6,7,8,Notes') throw new Error('Print chapter order')
+      contents.map(l => l.chapter).join() !== 'Preface,1,2,3,4,5,6,7,8,9,Notes') throw new Error('Print chapter order')
   const plates = leaves.filter(l => l.plate)
   if (plates.map(l => l.chapter + ':' + l.plate).join() !== sequence.join()) throw new Error('Print plate order')
-  for (const first of ['window-in-place', 'study-fixed', 'ground-plan', 'principal-section']) {
+  for (const first of ['window-in-place', 'study-bay-context', 'ground-plan', 'principal-section']) {
     const i = plates.findIndex(l => l.plate === first)
     if (plates[i].page % 2 || plates[i + 1].page !== plates[i].page + 1) throw new Error('Print pair must face: ' + first)
   }

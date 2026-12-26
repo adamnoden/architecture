@@ -148,21 +148,21 @@ A deep lintel with a visible bearing at either end gives an immediate account of
 
 People make rapid judgements about the stability of objects.[8] It is a further step to suggest that a particular expression of support contributes to ease over many hours in a room. That remains a hypothesis. Where a considerable weight appears to hang over a place of rest, it is reasonable to ask whether the effect is intended. The actual support needs to be verified in either case.
 
-The pair of views that follows holds the position of the observer and the furniture steady. Look at the wall below the window and at the way the divisions of the lining arrive at the corner. Those lines take part in the proportions of the room long before anybody has occasion to remove a panel.
+The following spread locates one lower bay beside the window, then shows what a proposed removable face would leave in place. The fixed treatment already gives access to the mapped services. The trial therefore has to earn its place as a way of renewing the decorative surface, without making the occupied room worse.
 
 ## fixed
 
-@study-fixed | Eye-level study with fixed treatment below the window and the desk in place | The study: fixed treatment. | A fixed lining below the window. The furniture and viewpoint are the same in the timber comparison opposite.
+@study-bay-context | Occupied Study showing the fixed treatment and the lower bay beside the window | The lower bay in the occupied room. | The outlined face lies beside the window and above independent skirting. The fixed treatment has its own cover for the mapped service access. The outline locates the trial comparison; it does not select it.
 
 ## timber
 
-@study-timber | The same eye-level view with a removable timber lining | The study: timber treatment. | Neither treatment is selected. This finish comparison does not depict the separate no-lift fixing proposal described overleaf. Handling under load and the tactile, lighting and acoustic qualities of a built interior remain unproved.
+@study-bay-renewal | Measured lower-bay elevation and roomward section of the guarded no-lift trial | What stays when the face changes. | An unbuilt guarded no-lift trial. The backing, service cover and supports remain; only the decorative face is intended to release. Neither finish nor hardware is selected. Local withdrawal is shown; loaded handling and reinstatement remain unproved.
 
 ## lining
 
-Before lifting a hanging panel one has to take hold of it. A dimensional screen of the window bay allowed twenty millimetres above the panel; the assumed grip required twenty-five, and neither the side joint nor the space behind would admit it. A longer lift would not supply that initial grip. No specimen was made or tested.
+The drawing concerns one lower decorative face, 343 millimetres wide and 726.5 millimetres high. The fixed treatment reaches the mapped services through its own screwed cover. Removing a larger finish face is not needed for that access.
 
-That hung arrangement was rejected for a prototype. A separate proposal for a guarded full-scale dry trial rests on independent lower supports and is released by five accessible screws and two ordinary pulls, with no lift. Neither handling under load nor the appearance of this detail has been established. On the mapped face, the fixed treatment provides equivalent access to the identified services through its own screwed cover. What the alternative must justify is the renewal of the decorative surface itself.
+The separate proposal is for a guarded full-scale dry trial. Independent lower supports carry the face; five room-facing screws retain it, and two ordinary pulls allow a straight initial draw without lifting. The backing, service cover and neighbouring work stay in place. No specimen has been made or tested. Forty millimetres of local withdrawal are drawn; the subsequent supported handling operation remains unproved.
 
 A lining intended for repeated removal has to work just as well between visits. Removable pieces must seat properly and remain quiet; a heavy lining needs a safe way to be handled. Continuous acoustic, fire and moisture performance cannot be surrendered simply in order to reach a fixing.
 
