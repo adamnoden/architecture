@@ -4,8 +4,10 @@
     "project/str/studies/floor-section-cuts-proof.json": "a56ab082bda8d7a64bf9ea5bb647bd9915e78b05f3a4c80cc7426dfe19553d0f",
     "project/str/studies/floor-interface-proof.ts": "2e91b1edd9bbf10f1a8e4ce0d5fb73ff6dd4922d278fc8e25cb9c42a20db343e",
     "compiler/reference-house/current-design/structural-floor-interfaces.ts": "00bb9ff47a49cf46b1ab785d561f71513d02b0b483d119ef3e9610446c8a5b84",
-    "compiler/reference-house/current-design/structural-floor-interface-adapter.ts": "4ff848629d482dfe00551dbe50f7faa4b08a1903f1f1e39146081f0891ff4c1d",
-    "project/str/studies/floor_interface_manifest.py": "0cc2e6db0c67094af334e59be2da2bc9425b26acf0b3785f8434adba26e57f06"
+    "compiler/reference-house/current-design/structural-floor-interface-adapter.ts": "fcdda28994f37f624d60bfad32f89abfcf15957b98d9c2fbac51a8e16348ef7e",
+    "project/str/studies/floor_interface_manifest.py": "0cc2e6db0c67094af334e59be2da2bc9425b26acf0b3785f8434adba26e57f06",
+    "compiler/reference-house/current-design/structural-floor-native-batch.ts": "27cd401826aa2ff730fd9ccf191b65d0569d35164f8b67e6e79921bcb6098288",
+    "compiler/reference-house/current-design/structural-floor-native-batch.py": "2adf5880a1312bdac38f6f3cc8759a104d1fcb40e05e721977c1e5a6df037df7"
   },
   "controls": [
     {
