@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PUB-PRINT-DRAFT-PAGES",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "3765a531-9b91-4acf-9f14-b56828df4d57",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-26T10:40:15.121Z",
+  "heartbeatAt": "2026-12-26T10:40:15.121Z",
+  "expiresAt": "2026-12-26T14:40:15.121Z",
+  "checkpoint": {
+    "evidence": "Issue #1889 records exceptional decision before CAS. Three dependencies complete, HAD/STR unrelated.",
+    "next": "Register one planned manual packet and three projections, verify exact checks and preflight, then release as handoff."
+  },
+  "branch": "work/pub-print-draft-pages-registry-g1-20261226",
+  "note": "#1889 delegated exceptional registration only, absent at f3119c03. Temporary fail-closed dispatch acknowledged. No publication."
+}
