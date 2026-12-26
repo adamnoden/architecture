@@ -1,0 +1,50 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {tsImport} from 'tsx/esm/api'
+const {readWetTerminalSource}=await tsImport('./wet-terminal-source.mjs',import.meta.url)
+import {compareWetTerminalFan,wetTerminalFanSettings} from './wet-terminal-fan.mjs'
+const src=readWetTerminalSource(), r=compareWetTerminalFan(src)
+test('actual 2300 cargo head preserved; compare rather than adopt 80 header',()=>{
+ assert.deepEqual(r.frame.old,{header:-50,spring:50})
+ assert.deepEqual(r.frame.raisedOldHeader,{header:0,spring:0})
+ assert.deepEqual(r.frame.candidate,{header:10,spring:10})
+ assert.equal(r.frame.requiredHeadMm,2300)
+ assert.equal(r.frame.exteriorPrimaryRawReserveMm,-22)
+ assert.equal(r.frame.actualHeaderQualified,false)
+ assert.equal(r.northPocket.oldBodyReserveMm,-100)
+ assert(r.northPocket.oldMastCollisionMm<0&&!r.northPocket.ordinaryAccess)
+})
+test('four finite bend reservations, aligned tiers, finite route comparisons',()=>{
+ assert.equal(r.lower.routes.length,4)
+ assert.deepEqual(r.lower.routes.map(p=>p.verticesMm[0][0]),[12650,12650,12650,12650])
+ assert.deepEqual(r.lower.routes.map(p=>p.verticesMm[0][2]).sort((a,b)=>a-b),[-330,-110,110,330])
+ assert.equal(r.lower.maxStraightLength,5080)
+ assert.equal(r.lower.requiredDrawDelta,30)
+ assert(r.lower.minimumPairReserveMm>25&&r.lower.minimumTurnReserveMm>27)
+ assert(r.exterior.minimumPairReserveMm>5&&r.exterior.minimumObstacleReserveMm>27)
+ assert(r.exterior.obstacles.filter(o=>o.id==='retained-2300-cargo-head').every(o=>o.reserveMm>87))
+ assert(r.routeJoins.every(j=>j.sameTransition&&j.verticalStemLengthMm===null&&!j.gradeAndJointProved))
+})
+test('local diameters and held actual trunk interface; no fabricated acceptance',()=>{
+ assert(r.interior.routes.every(p=>p.rawSleeveReserveMm>0))
+ assert(r.interior.minimumPairReserveMm>22&&r.interior.minimumCrossReserveMm>30)
+ assert(r.interior.retainedMargins.filter(o=>o.id.startsWith('full-ground-wall/')).every(o=>o.reserveMm>0))
+ assert.deepEqual(r.interior.actualSourceTrunkStartMm,[9800,5000,2945])
+ assert(r.interior.minimumPreElbowCoverReserveMm<0)
+ assert(r.interior.minimumColdPresegmentReserveMm<-90)
+ assert(r.interior.coldPresegmentMargins.filter(m=>m.route==='dhw-hot').every(m=>m.reserveMm<-90))
+ assert(r.interior.nativeStartApproaches.every(a=>a.reserveToRetainedRiserMm<0))
+ assert(r.interior.cutover.projectedTapRejected&&r.interior.cutover.actualWestFaceApproachRejected&&!r.interior.cutover.adopted)
+ assert(!r.interior.actualTakeoffProved&&!r.interior.actualSectionsAtTurnsAndManifold)
+ assert(!r.allReservationsPositive&&!r.completeRouteProved&&!r.physicalAcceptance&&!r.siteAcceptance)
+ assert(Object.values(r.actual).every(v=>v===null))
+})
+test('adverse old header, increased exterior diameter and stale edited opening',()=>{
+ const old=compareWetTerminalFan(src,{...wetTerminalFanSettings,proposedHeaderDepth:100})
+ assert.equal(old.frame.candidate.header,-10)
+ const big=compareWetTerminalFan(src,{...wetTerminalFanSettings,exteriorOD:150})
+ assert(big.exterior.minimumPairReserveMm<0)
+ const edited=structuredClone(src);edited.geometry.opening.rawY=[4300,4900]
+ assert.throws(()=>compareWetTerminalFan(edited),/Fitted frame evidence stale/)
+ assert.throws(()=>compareWetTerminalFan(src,{...wetTerminalFanSettings,actual:{...wetTerminalFanSettings.actual,independentFrameAndFoundations:true}}),/Actual evidence cannot be invented/)
+})

@@ -1,0 +1,17 @@
+{
+  "head": "0d2de840549738336203119f396935c9e52cf434",
+  "tree": "9658422eebd3704a8805033a8720917e2a29b085",
+  "paths": {
+    "compiler/reference-house/current-design-pavilion-upstream.test.ts": "9a6869beebf8e88005597aa3211ffac6fc524f88",
+    "project/had/detached-pavilion-arrangement.md": "8f450abafc0e3cbc1fc07d4d1d51e3839c8b6c54",
+    "project/had/studies/detached-pavilion-access.mjs": "9636fa809195a0b01c96e052bce22894e1ae2ce8",
+    "project/had/studies/detached-pavilion-access.test.mjs": "0fe4d69be3530ebd59d0b3292f81e8aee0f85c5d",
+    "project/had/studies/detached-pavilion-case.json": "b57842f89cf8ef0ad53e1937e33db56912376c60",
+    "project/had/studies/detached-pavilion-drawing.mjs": "cbca41e45a0e17f30683eb9f52c55217599718a3",
+    "project/had/studies/detached-pavilion-result.json": "06a8ef9e1a1d0ffde622e6b732fa0853ac85f89f",
+    "project/had/studies/detached-pavilion-utilities.mjs": "1367c7d2d79293973562e34f6e8d18c5c578e201",
+    "project/had/studies/detached-pavilion-utilities.test.mjs": "456b2725981c40f6fcd3c5ab0191064431af17ec",
+    "project/had/studies/detached-pavilion.mjs": "ebac6c4a2a2deb7ee7446d8eb94ace06d88cfdad",
+    "project/had/studies/detached-pavilion.svg": "c2f42fe17407637356878b6cb615e039cb0ce457"
+  }
+}
